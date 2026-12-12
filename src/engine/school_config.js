@@ -27,6 +27,19 @@ export const ARCADE_GAME_CATALOG_META = [
 
 const VALID_GAME_ID_SET = new Set(ARCADE_GAME_CATALOG_META.map((g) => g.id));
 
+export const LOCAL_HISTORY_PACKS_CATALOG = [
+  {
+    id: 'solent_hampshire',
+    emoji: '⚓',
+    title: 'Solent & South Hampshire',
+    regionLabel: 'Hampshire & Solent Coast',
+    description:
+      'Unlocks Solent & South Hampshire Go Deeper studies and local fieldwork maps (Fareham Red Brick & clay pits, Titchfield Abbey, Pompey Pals & Stubbington) while keeping the national core clean for other regions.',
+  },
+];
+
+const VALID_LOCAL_HISTORY_PACK_ID_SET = new Set(LOCAL_HISTORY_PACKS_CATALOG.map((p) => p.id));
+
 export const SCHOOL_CONFIG_CACHE_PREFIX = 'hh_school_cfg_cache_v1:';
 export const LOCAL_MOCK_STORE_KEY = 'hh_local_school_registry_v1';
 
@@ -64,7 +77,7 @@ function buildDefaultConfig(slug = 'default') {
   if (slug === 'demo') {
     return {
       slug: 'demo',
-      schoolName: 'The History Revision Hub — Full Catalogue Demo',
+      schoolName: 'HistoryStep — Full Catalogue Demo',
       enabledUnits: null,
       gamesHubEnabled: true,
       allowedGames: null,
@@ -72,6 +85,7 @@ function buildDefaultConfig(slug = 'default') {
       chessClubEnabled: true,
       rankingsBannerEnabled: false,
       vivaEnabled: true,
+      localHistoryPacks: [],
       requireAccessCode: false,
       hasCustomStaffKey: false,
       hasAccessCode: false,
@@ -89,6 +103,7 @@ function buildDefaultConfig(slug = 'default') {
     chessClubEnabled: true,
     rankingsBannerEnabled: false,
     vivaEnabled: true,
+    localHistoryPacks: cleanSlug === 'default' ? ['solent_hampshire'] : [],
     requireAccessCode: false,
     hasCustomStaffKey: false,
     hasAccessCode: false,
@@ -116,6 +131,15 @@ function sanitizeClientConfig(raw, slug) {
     chessClubEnabled: raw.chessClubEnabled !== false,
     rankingsBannerEnabled: false,
     vivaEnabled: raw.vivaEnabled !== false,
+    localHistoryPacks: Array.isArray(raw.localHistoryPacks)
+      ? Array.from(
+          new Set(
+            raw.localHistoryPacks.filter(
+              (p) => typeof p === 'string' && VALID_LOCAL_HISTORY_PACK_ID_SET.has(p),
+            ),
+          ),
+        )
+      : [...base.localHistoryPacks],
     requireAccessCode: Boolean(raw.requireAccessCode),
     hasCustomStaffKey: Boolean(raw.hasCustomStaffKey),
     hasAccessCode: Boolean(raw.hasAccessCode),
@@ -157,11 +181,13 @@ export function getActiveSchoolSlug() {
     }
 
     const host = (window.location.hostname || '').toLowerCase();
-    if (host.endsWith('.historyrevisionhub.co.uk')) {
-      const sub = host.slice(0, -'.historyrevisionhub.co.uk'.length);
-      const leftmost = sub.split('.')[0];
-      const normSub = normalizeSchoolSlug(leftmost);
-      if (normSub) return normSub;
+    for (const suffix of ['.historystep.co.uk', '.historyrevisionhub.co.uk']) {
+      if (host.endsWith(suffix)) {
+        const sub = host.slice(0, -suffix.length);
+        const leftmost = sub.split('.')[0];
+        const normSub = normalizeSchoolSlug(leftmost);
+        if (normSub) return normSub;
+      }
     }
 
     const sessSlug = normalizeSchoolSlug(sessionStorage.getItem(SESSION_SLUG_KEY) || '');
@@ -362,6 +388,25 @@ export function isVivaEnabledForSchool({ ignoreStaffOverride = false } = {}) {
   return cfg ? cfg.vivaEnabled !== false : true;
 }
 
+export function getEnabledLocalHistoryPacksForSchool() {
+  const cfg = getActiveSchoolConfig();
+  return Array.isArray(cfg?.localHistoryPacks) ? [...cfg.localHistoryPacks] : [];
+}
+
+/**
+ * Checks whether a regional Local History pack (e.g. 'solent_hampshire') is enabled
+ * for the active school profile. National content (empty/falsy packId) is always allowed.
+ * Intentionally does NOT bypass via Staff "Show All Units" override so teachers can
+ * preview the exact national vs regional toggle live in School Controls.
+ */
+export function isLocalHistoryPackEnabledForSchool(packId) {
+  const cleanPack = String(packId || '').trim();
+  if (!cleanPack) return true;
+  const cfg = getActiveSchoolConfig();
+  if (!cfg || !Array.isArray(cfg.localHistoryPacks)) return false;
+  return cfg.localHistoryPacks.includes(cleanPack);
+}
+
 // ============================================================================
 // DOM Branding & Navigation Guards
 // ============================================================================
@@ -372,7 +417,7 @@ export function applySchoolBrandingAndNavGuards() {
   const customBrand =
     cfg?.schoolName && cfg.schoolName !== 'The History Department' ? cfg.schoolName : '';
   const topPillLabel =
-    cfg?.slug === 'demo' && customBrand.startsWith('The History Revision Hub')
+    cfg?.slug === 'demo' && customBrand.startsWith('HistoryStep')
       ? 'Full Catalogue Demo'
       : customBrand;
 
@@ -598,6 +643,15 @@ export async function saveSchoolConfig(slug, patch) {
     }
     if (typeof patch?.escapeRoomsEnabled === 'boolean') next.escapeRoomsEnabled = patch.escapeRoomsEnabled;
     if (typeof patch?.chessClubEnabled === 'boolean') next.chessClubEnabled = patch.chessClubEnabled;
+    if (Array.isArray(patch?.localHistoryPacks)) {
+      next.localHistoryPacks = Array.from(
+        new Set(
+          patch.localHistoryPacks.filter(
+            (p) => typeof p === 'string' && VALID_LOCAL_HISTORY_PACK_ID_SET.has(p),
+          ),
+        ),
+      );
+    }
     if (typeof patch?.rankingsBannerEnabled === 'boolean') {
       next.rankingsBannerEnabled = patch.rankingsBannerEnabled;
     }
@@ -687,6 +741,15 @@ export async function createSchool(payload) {
     const rec = {
       ...buildDefaultConfig(slug),
       schoolName: (payload?.schoolName || slug).trim().slice(0, 80),
+      localHistoryPacks: Array.isArray(payload?.localHistoryPacks)
+        ? Array.from(
+            new Set(
+              payload.localHistoryPacks.filter(
+                (p) => typeof p === 'string' && VALID_LOCAL_HISTORY_PACK_ID_SET.has(p),
+              ),
+            ),
+          )
+        : [],
       staffKeyDigests: payload?.staffKey ? [computeStaffDigest(payload.staffKey)] : [],
       accessCodeDigest: payload?.accessCode ? computeAccessCodeDigestSync(payload.accessCode) : '',
       requireAccessCode: Boolean(payload?.requireAccessCode && payload?.accessCode),
@@ -842,7 +905,7 @@ export function ensureSchoolAccessGate() {
           Teacher at this school? <a href="#" id="hh-access-gate-staff-link" style="color:#2563eb;font-weight:700;text-decoration:underline;">Open Staff Login</a>
         </div>
         <div>
-          Visiting teacher or prospective school? <a href="https://demo.historyrevisionhub.co.uk" style="color:#059669;font-weight:700;text-decoration:underline;">Explore the open Demo Hub &rarr;</a>
+          Visiting teacher or prospective school? <a href="https://demo.historystep.co.uk" style="color:#059669;font-weight:700;text-decoration:underline;">Explore the open Demo Hub &rarr;</a>
         </div>
       </div>
     </div>

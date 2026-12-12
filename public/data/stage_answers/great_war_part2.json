@@ -95,8 +95,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "667606dc55",
-        "prose_fp": "46f2d6fa",
+        "prose_hash": "67eb9ea91b",
+        "prose_fp": "801d0493",
         "question_hash": "09ba2da86b",
         "passage": [
           {
@@ -104,8 +104,8 @@
             "bullet": "The War Office approved local Pals Battalions → friends, neighbours, and workmates trained and fought together"
           },
           {
-            "hint": "Portsmouth's Pompey Pals",
-            "bullet": "Dockers, clerks, and sportsmen formed Portsmouth's Pompey Pals → local pride boosted recruitment and morale"
+            "hint": "Town & workplace Pals",
+            "bullet": "Friends and workmates from Accrington, Bradford, Salford, and coastal towns formed Pals Battalions → local pride boosted recruitment and morale"
           },
           {
             "hint": "Danger to whole towns",
@@ -128,7 +128,7 @@
             "stem": "To organise the rush of recruits, the War Office approved ____________ so friends and ____________ could serve together."
           },
           {
-            "badge": "POMPEY PALS",
+            "badge": "PALS BATTALIONS",
             "stem": "In Portsmouth, dockers, clerks, and sportsmen joined the ____________, showing how local pride boosted ____________."
           },
           {

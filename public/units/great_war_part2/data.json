@@ -14,8 +14,8 @@
   "enquiry": "How did total industrialised war (1914–1919) shatter societies and transform the modern world?",
   "cover_image": "/images/sargent_gassed_1919.jpg",
   "cover_caption": "John Singer Sargent’s Gassed (1919), depicting British soldiers blinded by mustard gas guiding one another along wooden duckboards toward a Western Front dressing station in August 1918.",
-  "hero_image": "/images/stubbington_memorial_1.jpg",
-  "hero_caption": "The Stubbington War Memorial, built in 1922 over the village pump on the green. Designed by the mother of the only woman commemorated, its unique wooden shelter stands as a powerful and poignant local reminder of the devastating human cost of the conflict on tight-knit communities.",
+  "hero_image": "/images/sargent_gassed_1919.jpg",
+  "hero_caption": "John Singer Sargent, Gassed (1919, Imperial War Museums). Commissioned by the British War Memorials Committee, Sargent’s monumental canvas captures blinded British soldiers guiding one another to a dressing station in August 1918—a solemn national testament to the human cost of industrial warfare.",
   "workbooks": [
     {
       "id": "full",
@@ -79,7 +79,7 @@
             "trigger": "Lord Derby established the ‘Pals Battalions’ policy, allowing friends, neighbours, and workmates from the same factories, rugby teams, and towns to enlist and serve together.",
             "connective": "Provoked an avalanche of enlistment among close-knit working-class communities, binding local civic identity directly to military duty.",
             "question": "What were the strengths and dangers of joining a local Pals Battalion?",
-            "prose_hash": "2eabda17e7"
+            "prose_hash": "611e38f946"
           },
           {
             "step": 4,
@@ -179,7 +179,7 @@
           "heading": "What were the strengths and dangers of joining a local Pals Battalion?",
           "bullets": [
             "Pals Battalions Formed",
-            "Pompey Pals (14th & 15th)",
+            "Town & Workplace Pals",
             "High Civic Morale & Risk"
           ],
           "focus_clue": "What were the strengths and dangers of joining a local Pals Battalion?",
@@ -189,21 +189,21 @@
               "clue": "To manage the overwhelming influx of volunteers and harness local civic pride, Lord Derby and General Henry Rawlinson pioneered 'Pals Battalions', guaranteeing that friends, work colleagues, and neighbours could enlist, train, and fight together."
             },
             {
-              "term": "Pompey Pals (14th/15th Hants)",
-              "clue": "On the south coast, Portsmouth raised the 14th and 15th Battalions of the Hampshire Regiment—the celebrated 'Pompey Pals' —drawing dockyard workers, clerks, and sportsmen eager to serve together."
+              "term": "Town & Workplace Pals",
+              "clue": "Communities from Accrington, Bradford, and Salford to London offices and coastal dockyards raised Pals Battalions so friends, workmates, and neighbours could serve side by side."
             },
             {
               "term": "Fight Alongside Mates",
               "clue": "The popular recruitment appeal allowing friends, factory colleagues, and sports teammates to enlist and serve together in 'Pals Battalions'."
             }
           ],
-          "model_sentence": "To encourage enlistment, local <strong>Pals Battalions Formed</strong> across northern towns, including the <strong>Pompey Pals (14th/15th Hants)</strong> who volunteered to <strong>Fight Alongside Mates</strong>.",
+          "model_sentence": "To encourage enlistment, local <strong>Pals Battalions Formed</strong> across northern towns, including the <strong>Town & Workplace Pals (14th/15th Hants)</strong> who volunteered to <strong>Fight Alongside Mates</strong>.",
           "title": "Pals Battalions & Civic Camaraderie",
           "dates": "Sept 1914",
           "question": "What were the strengths and dangers of joining a local Pals Battalion?",
           "questionHeading": "What were the strengths and dangers of joining a local Pals Battalion?",
           "focusClue": "What were the strengths and dangers of joining a local Pals Battalion?",
-          "prose_hash": "2eabda17e7"
+          "prose_hash": "611e38f946"
         },
         {
           "step": 4,
@@ -276,7 +276,7 @@
         "overarching": "To analyse how propaganda, imperial patriotism, social pressure, and economic pragmatism drove mass voluntary enlistment in Britain in 1914.",
         "scaffolded": [
           "Explain why Britain’s lack of conscription forced the government to rely on Lord Kitchener’s recruitment campaign.",
-          "Analyse the concept of \"Pals Battalions\" and evaluate their tragic vulnerability using the local example of the Pompey Pals.",
+          "Analyse the concept of \"Pals Battalions\" and evaluate their tragic vulnerability using British examples such as the Accrington and Salford Pals.",
           "Evaluate the historians' debate between traditional \"naive victim\" interpretations and revisionist arguments on moral duty (Pennell) and economic pragmatism (Sheffield)."
         ]
       },
@@ -442,8 +442,8 @@
             "question": "If Britain had possessed a compulsory conscription law in August 1914 like Germany and France, would the government have needed to create the Pals Battalions?"
           },
           {
-            "objective": "Analyse how the \"Pals Battalions\" mobilised local communities like the Pompey Pals, and evaluate their tragic vulnerability to industrial warfare.",
-            "primer": "Focus on paragraphs [2.1] to [2.3] and the local history of the 14th & 15th Hampshires. Contrast the communal exhilaration of enlisting with friends against the catastrophic reality of 3 September 1916 at the Somme (457 casualties in hours).",
+            "objective": "Analyse how the \"Pals Battalions\" mobilised local communities like the local Pals Battalions, and evaluate their tragic vulnerability to industrial warfare.",
+            "primer": "Focus on paragraphs [2.1] to [2.3] and Britain’s Pals Battalions from Accrington and Salford to coastal towns. Contrast the communal exhilaration of enlisting with friends against the catastrophic reality of 3 September 1916 at the Somme (457 casualties in hours).",
             "question": "Why was the very feature that made Pals Battalions so successful in 1914—local concentration—the exact reason they caused such devastation in 1916?"
           },
           {
@@ -466,7 +466,7 @@
             "marks": "1–2 Marks",
             "title": "Emerging: Surface Paraphrase & Generalised Acceptance",
             "descriptor": "Paraphrases literal content with unsupported assertions of truth or simple bias dismissal without provenance context.",
-            "exemplar": "Source A is useful because it tells us that women said go and wanted their boys to fight for their honour. Source B is useful because Private Arthur Green says four of them from the dockyard joined the Pompey Pals because they wanted to be with their mates. Both sources are useful because they show people joining the army."
+            "exemplar": "Source A is useful because it tells us that women said go and wanted their boys to fight for their honour. Source B is useful because Private Arthur Green says four of them from the dockyard joined the local Pals Battalions because they wanted to be with their mates. Both sources are useful because they show people joining the army."
           },
           "level_2": {
             "marks": "3–4 Marks",
@@ -478,13 +478,13 @@
             "marks": "5–6 Marks",
             "title": "Secure: Contextualised Utility & Provenance Interrogation",
             "descriptor": "Evaluates each source against contextual knowledge of 1914 enlistment (Pals Battalions, lack of conscription, social shame), assessing usefulness in light of origin and purpose.",
-            "exemplar": "Source A is highly valuable for demonstrating how the Parliamentary Recruiting Committee weaponised domesticity and gender roles to drive voluntary enlistment before conscription was introduced in 1916. By depicting women gazing proudly at departing troops, the state deliberately induced guilt in civilian men, mirroring civilian campaigns like the Order of the White Feather. However, its utility is limited because as official propaganda it tells us what the state wanted men to think, rather than proving why individual men actually signed up.\n\nIn contrast, Source B provides direct, authentic insight into the psychology of working-class volunteers. As a private diary written at the time, Private Green reveals that enlistment was propelled by the communal magnetism of the Pals Battalions—specifically the 14th and 15th Hampshires (the Pompey Pals). Dockyard apprentices joined collectively because enlisting with friends removed the terror of military isolation. Therefore, Source B is more useful for understanding the genuine social motivation of recruits, whereas Source A explains the institutional propaganda machine."
+            "exemplar": "Source A is highly valuable for demonstrating how the Parliamentary Recruiting Committee weaponised domesticity and gender roles to drive voluntary enlistment before conscription was introduced in 1916. By depicting women gazing proudly at departing troops, the state deliberately induced guilt in civilian men, mirroring civilian campaigns like the Order of the White Feather. However, its utility is limited because as official propaganda it tells us what the state wanted men to think, rather than proving why individual men actually signed up.\n\nIn contrast, Source B provides direct, authentic insight into the psychology of working-class volunteers. As a private diary written at the time, Private Green reveals that enlistment was propelled by the communal magnetism of the Pals Battalions—specifically the 14th and 15th Hampshires (the local Pals Battalions). Dockyard apprentices joined collectively because enlisting with friends removed the terror of military isolation. Therefore, Source B is more useful for understanding the genuine social motivation of recruits, whereas Source A explains the institutional propaganda machine."
           },
           "level_4": {
             "marks": "7–8 Marks",
             "title": "Mastery: Evaluative Synthesis & Historical Judgement (Target Exemplar)",
             "descriptor": "Sustained, balanced comparative judgement cross-referencing both sources against specific historical knowledge to evaluate overall utility for the enquiry.",
-            "exemplar": "Both sources are exceptionally valuable for understanding 1914 recruitment because together they illuminate the crucial distinction between top-down state pressure and bottom-up working-class motivation. Source A is highly useful for demonstrating how the Parliamentary Recruiting Committee weaponised domestic shame and female expectation. By framing the decision to fight inside the front room of a home, it proves the state relied on emotional blackmail to overcome the absence of conscription. However, its utility is limited because propaganda posters cannot prove whether men enlisted willingly or out of fear of public disgrace.\n\nIn contrast, Source B provides superior historical utility by capturing the authentic, unvarnished voice of an ordinary worker. Private Green’s diary reveals that enlistment was driven by intense peer camaraderie and the powerful pull of the Pompey Pals. Working-class lads enlisted alongside their dockyard workmates to avoid being separated or branded slackers. While Source A illustrates official manipulation, Source B exposes the living reality: men volunteered because the Pals Battalions transformed military service into an irresistible communal adventure."
+            "exemplar": "Both sources are exceptionally valuable for understanding 1914 recruitment because together they illuminate the crucial distinction between top-down state pressure and bottom-up working-class motivation. Source A is highly useful for demonstrating how the Parliamentary Recruiting Committee weaponised domestic shame and female expectation. By framing the decision to fight inside the front room of a home, it proves the state relied on emotional blackmail to overcome the absence of conscription. However, its utility is limited because propaganda posters cannot prove whether men enlisted willingly or out of fear of public disgrace.\n\nIn contrast, Source B provides superior historical utility by capturing the authentic, unvarnished voice of an ordinary worker. Private Green’s diary reveals that enlistment was driven by intense peer camaraderie and the powerful pull of the local Pals Battalions. Working-class lads enlisted alongside their dockyard workmates to avoid being separated or branded slackers. While Source A illustrates official manipulation, Source B exposes the living reality: men volunteered because the Pals Battalions transformed military service into an irresistible communal adventure."
           }
         },
         "delivery_plan": {
@@ -542,7 +542,7 @@
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Voluntary recruitment in 1914, Belgian neutrality, Pals Battalions, working-class pragmatism, and social pressure — Multi-Causal Explanation.",
         "hinge_question": "Why does calling 1914 volunteers 'gullible victims of government posters' miss the real economic, community, and moral reasons young men enlisted?",
-        "hinge_guidance": "Strong responses weave together at least three genuine drivers from Blocks [1.2]–[1.5] and Source E (Private Arthur Savage): moral outrage at Germany invading neutral Belgium and burning Louvain library (Source A); civic pride and peer solidarity in local Pals Battalions like the Pompey Pals (Source C); guaranteed wages, boots, and three hot meals ('the King's shilling') for poorly paid labourers; alongside intense public shaming from Jessie Pope's verse and the White Feather campaign. Probe any pupil who assumes Britain conscripted men from day one—unlike France and Germany, Britain relied entirely on volunteers until January 1916.",
+        "hinge_guidance": "Strong responses weave together at least three genuine drivers from Blocks [1.2]–[1.5] and Source E (Private Arthur Savage): moral outrage at Germany invading neutral Belgium and burning Louvain library (Source A); civic pride and peer solidarity in local Pals Battalions like the local Pals Battalions (Source C); guaranteed wages, boots, and three hot meals ('the King's shilling') for poorly paid labourers; alongside intense public shaming from Jessie Pope's verse and the White Feather campaign. Probe any pupil who assumes Britain conscripted men from day one—unlike France and Germany, Britain relied entirely on volunteers until January 1916.",
         "misconceptions": [
           {
             "misconception": "Pupils often assume Britain enforced compulsory military conscription in August 1914 just like continental Germany and France.",
@@ -569,7 +569,7 @@
           "question": "Explain why young British men volunteered in such massive numbers in the autumn of 1914.",
           "stimulus": [
             "The moral outrage surrounding the German invasion of Belgium (1914)",
-            "The creation of civic Pals Battalions (e.g. Pompey Pals)"
+            "The creation of civic Pals Battalions (e.g. Accrington or Salford Pals)"
           ],
           "scaffolding": {
             "structure_strip": [
@@ -579,7 +579,7 @@
               },
               {
                 "col": "PEEL Paragraph 2: Pals Battalions, Pay & Social Pressure",
-                "prompt": "Choose a second factor—serving alongside friends in Pals Battalions (e.g. Pompey Pals), guaranteed daily army pay and boots, or White Feather shaming—and explain how it drove recruitment [3.1–5.2]."
+                "prompt": "Choose a second factor—serving alongside friends in Pals Battalions (e.g. Accrington or Salford Pals), guaranteed daily army pay and boots, or White Feather shaming—and explain how it drove recruitment [3.1–5.2]."
               }
             ],
             "sentence_starters": [
@@ -602,12 +602,12 @@
               "1839 Treaty of London",
               "Belgian atrocities",
               "Pals Battalions",
-              "Pompey Pals",
+              "Pals Battalions",
               "King’s Shilling",
               "White Feather Movement"
             ]
           },
-          "model_answer": "One major reason young British men volunteered in such massive numbers in autumn 1914 was moral outrage over Belgium alongside Lord Kitchener’s urgent appeal. Britain had no conscription and only 120,000 regular soldiers, so Kitchener called for 500,000 volunteers. When Germany broke the 1839 Treaty of London by invading neutral Belgium and burning Louvain, shocking stories of cruelty convinced recruits they were fighting a fair war for small nations. Therefore, anger and duty drove thousands to enlist immediately.\n\nAnother crucial reason was mateship, economic survival, and public pressure. Local Pals Battalions, such as Portsmouth’s Pompey Pals, let workmates serve side by side. Meanwhile, poor factory youths like Arthur Savage took the King’s shilling for steady wages, hot meals, and sturdy boots, while White Feather campaigners shamed men out of uniform. As a result, young British men volunteered in massive numbers in autumn 1914.",
+          "model_answer": "One major reason young British men volunteered in such massive numbers in autumn 1914 was moral outrage over Belgium alongside Lord Kitchener’s urgent appeal. Britain had no conscription and only 120,000 regular soldiers, so Kitchener called for 500,000 volunteers. When Germany broke the 1839 Treaty of London by invading neutral Belgium and burning Louvain, shocking stories of cruelty convinced recruits they were fighting a fair war for small nations. Therefore, anger and duty drove thousands to enlist immediately.\n\nAnother crucial reason was mateship, economic survival, and public pressure. Local Pals Battalions, such as the Accrington Pals, let workmates serve side by side. Meanwhile, poor factory youths like Arthur Savage took the King’s shilling for steady wages, hot meals, and sturdy boots, while White Feather campaigners shamed men out of uniform. As a result, young British men volunteered in massive numbers in autumn 1914.",
           "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "hints": [
             "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
@@ -631,11 +631,11 @@
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One major reason young British men volunteered in such massive numbers in autumn 1914 was moral outrage over Belgium alongside Lord Kitchener’s urgent appeal. Britain had no conscription and only 120,000 regular soldiers, so Kitchener called for 500,000 volunteers. When Germany broke the 1839 Treaty of London by invading neutral Belgium and burning Louvain, shocking stories of cruelty convinced recruits they were fighting a fair war for small nations. Therefore, anger and duty drove thousands to enlist immediately.\n\nAnother crucial reason was mateship, economic survival, and public pressure. Local Pals Battalions, such as Portsmouth’s Pompey Pals, let workmates serve side by side. Meanwhile, poor factory youths like Arthur Savage took the King’s shilling for steady wages, hot meals, and sturdy boots, while White Feather campaigners shamed men out of uniform. As a result, young British men volunteered in massive numbers in autumn 1914.",
-              "verdict": "Develops two crisp PEEL paragraphs with exact facts (120,000 BEF, 500,000 call, 1839 Treaty of London, Pompey Pals, Arthur Savage, White Feathers) and explicit question links."
+              "text": "One major reason young British men volunteered in such massive numbers in autumn 1914 was moral outrage over Belgium alongside Lord Kitchener’s urgent appeal. Britain had no conscription and only 120,000 regular soldiers, so Kitchener called for 500,000 volunteers. When Germany broke the 1839 Treaty of London by invading neutral Belgium and burning Louvain, shocking stories of cruelty convinced recruits they were fighting a fair war for small nations. Therefore, anger and duty drove thousands to enlist immediately.\n\nAnother crucial reason was mateship, economic survival, and public pressure. Local Pals Battalions, such as the Accrington Pals, let workmates serve side by side. Meanwhile, poor factory youths like Arthur Savage took the King’s shilling for steady wages, hot meals, and sturdy boots, while White Feather campaigners shamed men out of uniform. As a result, young British men volunteered in massive numbers in autumn 1914.",
+              "verdict": "Develops two crisp PEEL paragraphs with exact facts (120,000 BEF, 500,000 call, 1839 Treaty of London, Accrington Pals, Arthur Savage, White Feathers) and explicit question links."
             }
           },
-          "model": "One major reason young British men volunteered in such massive numbers in autumn 1914 was moral outrage over Belgium alongside Lord Kitchener’s urgent appeal. Britain had no conscription and only 120,000 regular soldiers, so Kitchener called for 500,000 volunteers. When Germany broke the 1839 Treaty of London by invading neutral Belgium and burning Louvain, shocking stories of cruelty convinced recruits they were fighting a fair war for small nations. Therefore, anger and duty drove thousands to enlist immediately.\n\nAnother crucial reason was mateship, economic survival, and public pressure. Local Pals Battalions, such as Portsmouth’s Pompey Pals, let workmates serve side by side. Meanwhile, poor factory youths like Arthur Savage took the King’s shilling for steady wages, hot meals, and sturdy boots, while White Feather campaigners shamed men out of uniform. As a result, young British men volunteered in massive numbers in autumn 1914."
+          "model": "One major reason young British men volunteered in such massive numbers in autumn 1914 was moral outrage over Belgium alongside Lord Kitchener’s urgent appeal. Britain had no conscription and only 120,000 regular soldiers, so Kitchener called for 500,000 volunteers. When Germany broke the 1839 Treaty of London by invading neutral Belgium and burning Louvain, shocking stories of cruelty convinced recruits they were fighting a fair war for small nations. Therefore, anger and duty drove thousands to enlist immediately.\n\nAnother crucial reason was mateship, economic survival, and public pressure. Local Pals Battalions, such as the Accrington Pals, let workmates serve side by side. Meanwhile, poor factory youths like Arthur Savage took the King’s shilling for steady wages, hot meals, and sturdy boots, while White Feather campaigners shamed men out of uniform. As a result, young British men volunteered in massive numbers in autumn 1914."
         }
       ],
       "vocab_cloze_text": "In August 1914, Britain entered the conflict with a small professional army known as the [British Expeditionary Force]. To meet the demand for millions of soldiers, War Secretary [Lord Kitchener] launched an unprecedented recruitment drive. Enthusiastic [Jingoism] swept the nation as entire towns formed [Pals Battalions] to fight side-by-side. Behind the patriotic fanfare, however, civilian groups weaponised social shame by handing out the [White Feather] to men out of uniform, while working-class recruits often volunteered out of economic [Pragmatism] to escape grinding factory poverty.",
@@ -717,13 +717,13 @@
           "date": "September 1914",
           "title": "The Invention of Pals Battalions: Comrades in Arms",
           "paras": [
-            "Long queues snaked past Portsmouth Guildhall’s oak tables as dockyard apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in identical units.",
-            "On the south coast, dockers, clerks, and sportsmen proudly formed the 14th and 15th Battalions of the Hampshire Regiment, known as the Pompey Pals. Municipal comradeship boosted unit morale, yet carried terrible risks: one day’s heavy fighting could devastate an entire community."
+            "Long queues snaked past town hall oak tables across Britain as factory workers, clerks, and apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in the same units.",
+            "From the Accrington, Bradford, and Salford Pals in the industrial north to London stockbrokers and coastal dockyard battalions, civic comradeship boosted unit morale. Yet it carried terrible risks: one day’s heavy fighting could devastate an entire town or community."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues snaked past Portsmouth Guildhall’s oak tables as dockyard apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in identical units.</p><p class=\"prose-p\">On the south coast, dockers, clerks, and sportsmen proudly formed the 14th and 15th Battalions of the Hampshire Regiment, known as the Pompey Pals. Municipal comradeship boosted unit morale, yet carried terrible risks: one day’s heavy fighting could devastate an entire community.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues snaked past town hall oak tables across Britain as factory workers, clerks, and apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in the same units.</p><p class=\"prose-p\">From the Accrington, Bradford, and Salford Pals in the industrial north to London stockbrokers and coastal dockyard battalions, civic comradeship boosted unit morale. Yet it carried terrible risks: one day’s heavy fighting could devastate an entire town or community.</p>",
           "heading": "The Invention of Pals Battalions: Comrades in Arms",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues snaked past Portsmouth Guildhall’s oak tables as dockyard apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in identical units.</p><p class=\"prose-p\">On the south coast, dockers, clerks, and sportsmen proudly formed the 14th and 15th Battalions of the Hampshire Regiment, known as the Pompey Pals. Municipal comradeship boosted unit morale, yet carried terrible risks: one day’s heavy fighting could devastate an entire community.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues snaked past Portsmouth Guildhall’s oak tables as dockyard apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in identical units.</p><p class=\"prose-p\">On the south coast, dockers, clerks, and sportsmen proudly formed the 14th and 15th Battalions of the Hampshire Regiment, known as the Pompey Pals. Municipal comradeship boosted unit morale, yet carried terrible risks: one day’s heavy fighting could devastate an entire community.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues snaked past town hall oak tables across Britain as factory workers, clerks, and apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in the same units.</p><p class=\"prose-p\">From the Accrington, Bradford, and Salford Pals in the industrial north to London stockbrokers and coastal dockyard battalions, civic comradeship boosted unit morale. Yet it carried terrible risks: one day’s heavy fighting could devastate an entire town or community.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues snaked past town hall oak tables across Britain as factory workers, clerks, and apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in the same units.</p><p class=\"prose-p\">From the Accrington, Bradford, and Salford Pals in the industrial north to London stockbrokers and coastal dockyard battalions, civic comradeship boosted unit morale. Yet it carried terrible risks: one day’s heavy fighting could devastate an entire town or community.</p>",
           "image": "/images/gw_recruitment_queue_1914.jpg",
           "caption": "August 1914 recruitment queue of civilian volunteers outside the Central London Recruiting Depot at Whitehall (Imperial War Museums): Comrades from the same offices, factories, and sports clubs enlisted side by side into local Pals Battalions.",
           "image_alt": "Dense crowd of hundreds of British men in flat caps, bowler hats, and straw boaters queuing shoulder-to-shoulder outside the Central London Recruiting Depot at Whitehall supervised by Metropolitan Police constables in August 1914"
@@ -895,17 +895,17 @@
         },
         {
           "stage": 3,
-          "question": "Which Hampshire regiment units were known locally as the 'Pompey Pals'?",
-          "q": "Which Hampshire regiment units were known locally as the 'Pompey Pals'?",
+          "question": "What promise did War Office Pals Battalions offer to recruits across Britain in September 1914?",
+          "q": "What promise did War Office Pals Battalions offer to recruits across Britain in September 1914?",
           "options": [
-            "The 14th and 15th Battalions",
-            "The 1st and 2nd Royal Marines",
-            "The 7th Southampton Rifles",
-            "The 10th Isle of Wight Volunteers"
+            "Friends, neighbours, and work colleagues could train and fight alongside mates in the same units",
+            "Recruits were guaranteed office jobs in London rather than overseas service",
+            "Volunteers could return home to their factories every weekend during the war",
+            "Soldiers would only serve inside coastal towns and never cross the Channel"
           ],
-          "answer": "The 14th and 15th Battalions",
-          "a": "The 14th and 15th Battalions",
-          "explanation": "The 14th and 15th Battalions of the Hampshire Regiment were popularly known as the Pompey Pals."
+          "answer": "Friends, neighbours, and work colleagues could train and fight alongside mates in the same units",
+          "a": "Friends, neighbours, and work colleagues could train and fight alongside mates in the same units",
+          "explanation": "Approving local Pals Battalions from Accrington, Bradford, and Salford to London offices and coastal dockyards let friends, neighbours, and workmates train and fight together, boosting recruitment and morale."
         },
         {
           "stage": 3,
@@ -915,10 +915,10 @@
             "New recruits often refused to follow orders from officers recruited in rival towns",
             "Local Pals Battalions were sent overseas without standard rifles or winter boots",
             "Home town councils had to pay and feed their own battalion solely from local parish taxes",
-            "A single day's heavy fighting could wipe out an entire community's young generation"
+            "One day’s heavy fighting could devastate an entire town or community"
           ],
-          "answer": "A single day's heavy fighting could wipe out an entire community's young generation",
-          "a": "A single day's heavy fighting could wipe out an entire community's young generation",
+          "answer": "One day’s heavy fighting could devastate an entire town or community",
+          "a": "One day’s heavy fighting could devastate an entire town or community",
           "explanation": "When a Pals Battalion suffered catastrophic losses in an attack, whole streets back home were plunged into mourning on the same day."
         },
         {
@@ -1058,7 +1058,7 @@
           "explanation": "Iconic posters and public shaming by campaigners turned staying out of uniform into a painful social stigma."
         }
       ],
-      "subtitle": "From the BEF Emergency to the Pompey Pals and the White Feather Campaign",
+      "subtitle": "From the BEF Emergency to Pals Battalions and the White Feather Campaign",
       "enquiry": "Why were young British men so desperate to volunteer for the slaughter of 1914?",
       "enquiry_question": "Why were young British men so desperate to volunteer for the slaughter of 1914?",
       "banner": {
@@ -1099,9 +1099,9 @@
         "rows": 3,
         "model_answer": "Enlistment in 1914 was driven by a powerful balance of negative push factors and positive pull factors. Push factors included the intense fear of social disgrace from white feathers, emotional guilt from posters like \"Women of Britain Say GO!\", and the grinding misery of factory poverty. In contrast, pull factors included the intoxicating camaraderie of joining Pals Battalions with friends, moral conviction to avenge Belgium, and the tangible economic benefit of guaranteed pay, hot food, and warm uniforms."
       },
-      "prologue": "In August 1914, Lord Kitchener pointed his finger from recruitment posters: 'Your Country Needs You.' Convinced the war would be over by Christmas, hundreds of thousands of young British men rushed to enlist alongside their friends and football teammates in Pals Battalions. Why were young men so desperate to join the slaughter?",
+      "prologue": "In August 1914, Britain entered a continental war with no conscription laws and a small professional army. Yet within weeks, hundreds of thousands of young men queued outside recruiting offices alongside workmates and neighbours, desperate to enlist before Christmas.",
       "versoSubtitle": "The Geopolitical Trap & Kitchener’s Mass Appeal",
-      "rectoSubtitle": "Civic Mobilisation, Social Shame & The Hampshire Experience",
+      "rectoSubtitle": "Civic Mobilisation, Pals Battalions & Social Pressure (1914)",
       "textbookTitle": "1914: The Outbreak, The Alliance Trap & The Pals’ Battalions",
       "sources": [
         {
@@ -1385,7 +1385,7 @@
         ]
       },
       "prologue_audio": "/audio/lessons/great_war_part2/lesson_1_enlistment_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner_image": "/images/upgraded/ks3-empire-gw/gw2_l1_banner_lincolnshire_recruits_1914_q53285.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/gw2_l1_banner_lincolnshire_recruits_1914_q53285.jpg",
       "banner_position": "center 56%",
@@ -2734,7 +2734,7 @@
         "rows": 3,
         "model_answer": "The historical record of Douglas Haig reveals a stark divide between the \"Butcher\" and \"Learning Curve\" interpretations. Critics highlight the catastrophic failure of 1 July 1916, where 57,470 men fell because Haig ordered them to walk slowly across No Man's Land following a defective artillery barrage, persisting for months at staggering human cost. In defence, revisionists emphasise that Haig operated under intense Allied pressure to save Verdun, dealt with unprecedented industrial defensive technology, and actively modernised his tactics—introducing tanks, creeping barrages, and air-ground integration that ultimately smashed the German Army in 1918."
       },
-      "prologue": "Across the Western Front, 400 miles of parallel barbed wire and muddy trenches stretched from the Swiss border to the North Sea. On 1 July 1916, sixty thousand British soldiers fell on the first morning of the Battle of the Somme. Did British generals make the horror of trench warfare worse?",
+      "prologue": "By late 1914, rapid mobile warfare in Flanders had stalled into four hundred miles of mud, barbed wire, and deep trenches stretching from Switzerland to the North Sea. Over four brutal years, British commanders struggled to break a deadly defensive stalemate.",
       "versoSubtitle": "The Deadlock of Firepower, Trench Architecture & Daily Horror",
       "rectoSubtitle": "The Somme Catastrophe, High Command & The Historians' Debate",
       "textbookTitle": "Blood, Mud & Steel: Did British Generals Make Trench Warfare Worse?",
@@ -3024,7 +3024,7 @@
         ]
       },
       "prologue_audio": "/audio/lessons/great_war_part2/lesson_2_trenches_haig_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner_image": "/images/upgraded/ks3-empire-gw/gw2_l2_banner_somme_advance_ginchy_1916_q1302.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/gw2_l2_banner_somme_advance_ginchy_1916_q1302.jpg",
       "banner_position": "center 42%",
@@ -4334,7 +4334,7 @@
           }
         }
       ],
-      "prologue": "While history books often focus on the Western Front, the First World War was a truly global conflict. Over four million non-white colonial soldiers from India, Africa, and the Caribbean served as combatants and labourers in France, Gallipoli, and Mesopotamia. How much of a 'World' War was it, and why were empire troops forgotten?",
+      "prologue": "Across wartime docks from Calcutta and Kingston to Sydney and Halifax, steamships loaded regiments and labourers drawn from every corner of the British Empire. More than four million colonial and dominion personnel answered Britain’s call across Europe, Africa, and the Middle East.",
       "versoSubtitle": "The Imperial Mobilisation & Frontline Sacrifice in Flanders",
       "rectoSubtitle": "The British West Indies Regiment, Labour Fronts & Imperial Memory",
       "textbookTitle": "The Forgotten Global Empire: Troops of Colour on the Western Front",
@@ -4622,7 +4622,7 @@
         ]
       },
       "prologue_audio": "/audio/lessons/great_war_part2/lesson_3_empire_troops_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner_image": "/images/upgraded/ks3-empire-gw/gw2_l3_banner_anzac_cove_gallipoli_1915.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/gw2_l3_banner_anzac_cove_gallipoli_1915.jpg",
       "banner_position": "center 50%",
@@ -5796,7 +5796,7 @@
           "model": "One key reason female munitions workers were vital to the British war effort between 1915 and 1918 was that their labour solved the 1915 shell famine. While millions of men fought abroad, nearly one million women joined heavy factories under David Lloyd George’s Ministry of Munitions, eventually making 80% of all British shells. Consequently, female workers were crucial for keeping frontline artillery firing.\n\nFurthermore, their willingness to endure deadly workplace hazards kept Britain fighting through 1918. Known as Canary Girls, workers like Lilian Miles at Chilwell packed poisonous TNT and cordite that caused yellow skin, green hair, and painful toxic jaundice. They also risked fatal blasts like the 1917 Silvertown explosion, which killed seventy-three people. As a result, female munitions workers were essential to Britain’s war effort."
         }
       ],
-      "prologue": "Total war transformed daily life in Britain. Under the Defence of the Realm Act (DORA), the government censored newspapers, watered down beer, rationed food, and took over munitions factories. As men fought in the trenches, women built shells and drove buses. How did a distant war completely control life at home?",
+      "prologue": "Four days after war broke out in August 1914, Parliament passed sweeping emergency powers under the Defence of the Realm Act. From blacked-out suburban streets to roaring munitions factories, total war reshaped daily life far behind the trenches.",
       "versoSubtitle": "State Intervention, Total Mobilisation & Daily Liberty",
       "rectoSubtitle": "Female Munitionettes, Conscription & Conscientious Objection",
       "textbookTitle": "The Total War Home Front: DORA, Canaries & The State Control of Civilian Life",
@@ -6086,7 +6086,7 @@
         ]
       },
       "prologue_audio": "/audio/lessons/great_war_part2/lesson_4_home_front_dora_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner_image": "/images/upgraded/ks3-empire-gw/gw2_l4_banner_chilwell_canary_girls_1917_q30018.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/gw2_l4_banner_chilwell_canary_girls_1917_q30018.jpg",
       "banner_position": "center 42%",
@@ -7218,7 +7218,7 @@
           "model": "On the one hand, the Treaty of Versailles was deeply humiliating and bred dangerous anger inside Germany. Forced upon the new Weimar Republic on 28 June 1919 as a “Diktat” without negotiation, Article 231 blamed Germany solely for the war and justified £6.6 billion in reparations. Germany lost 13% of its European land and all colonies, the Rhineland was demilitarised, and its army was capped at 100,000 men. Critics immediately saw danger: economist John Maynard Keynes warned this “Carthaginian peace” would breed extremism, while Will Dyson’s “1940 Class” cartoon predicted war in twenty years.\n\nOn the other hand, harshness alone did not make war bound to happen—Allied compromise and divisions mattered too. Woodrow Wilson and David Lloyd George softened Georges Clemenceau’s demands so Germany survived intact as a trading partner. Yet French Marshal Ferdinand Foch warned it was merely “an armistice for twenty years,” and in November 1919 the US Senate rejected both Versailles and the League of Nations.\n\nOverall, I mostly agree with the statement, because Versailles fell into the worst middle ground: harsh enough to poison German democracy with fury, yet leaving Germany intact and the Allies too divided to keep the peace."
         }
       ],
-      "prologue": "In June 1919, European leaders gathered in the glittering Hall of Mirrors at Versailles to dictate peace terms to a defeated Germany. Blamed entirely for the catastrophe under Article 231, Germany was forced to sign away land and pay £6.6 billion in reparations. Did Versailles resolve the conflicts of 1914, or create 1939?",
+      "prologue": "At dawn on 11 November 1918, exhausted German envoys signed the Armistice inside a railway carriage near Compiègne, ending four years of slaughter. Months later, victorious Allied leaders gathered at Versailles facing an impossible task: building a lasting peace from bitter ruins.",
       "versoSubtitle": "The German Spring Offensive, Allied Counter-Stroke & Armistice",
       "rectoSubtitle": "The Paris Peace Conference, Article 231 & A Fractured Legacy",
       "textbookTitle": "The Armistice (1918), The Versailles Diktat (1919) & The Fragile Peace",
@@ -7506,7 +7506,7 @@
         ]
       },
       "prologue_audio": "/audio/lessons/great_war_part2/lesson_5_versailles_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · British Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "banner_image": "/images/upgraded/ks3-empire-gw/gw2_l5_banner_versailles_signing_hall_of_mirrors_1919.jpg",
       "hero_image": "/images/upgraded/ks3-empire-gw/gw2_l5_banner_versailles_signing_hall_of_mirrors_1919.jpg",
       "banner_position": "center 55%",
@@ -8071,7 +8071,7 @@
       "significance": "Warned immediately that the war would last years and require millions of soldiers, launching the voluntary \"New Armies\" campaign and Pals Battalions before the 1915 Shell Scandal.",
       "achievements": [
         "Issued the August 1914 appeal for volunteers—immortalised on Alfred Leete’s September 1914 pointing poster—spurring over 750,000 men to enlist in eight weeks.",
-        "Authorised municipal Pals Battalions (such as the Pompey Pals, 14th/15th Hants) allowing neighbours and workmates to enlist and train together.",
+        "Authorised municipal Pals Battalions (such as the Accrington, Bradford, and Salford Pals) allowing neighbours and workmates to enlist and train together.",
         "Criticised by the Daily Mail during the May 1915 Shell Famine, which led to the creation of David Lloyd George’s Ministry of Munitions."
       ]
     },

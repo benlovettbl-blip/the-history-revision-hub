@@ -1,0 +1,97 @@
+{
+  "slug": "titchfield_abbey_dissolution",
+  "unitId": "monarchy_religion_power",
+  "lessonIndex": 0,
+  "keyStage": "KS3",
+  "keyStageLabel": "Key Stage 3 Local History Extension",
+  "localPack": "solent_hampshire",
+  "format": "global_local_bridge",
+  "badge": "Solent Local Study • 1537–1544",
+  "readingMinutes": 4,
+  "title": "Titchfield Abbey to Place House: The Dissolution on the River Meon",
+  "subtitle": "How Henry VIII’s secretary turned a dissolved Hampshire abbey into a Tudor mansion—and recycled monastic stone for Solent defences.",
+  "hookLabel": "01 • From Abbey Choir to Tudor Mansion",
+  "mysteryHook": "Between 1536 and 1540, Thomas Cromwell dissolved over 800 monasteries across England. Beside the River Meon in Hampshire, you can still see how brutally fast the Tudor state worked: within weeks of Titchfield Abbey’s closure in December 1537, builders were carving a royal official’s grand gatehouse straight through the middle of the medieval church.",
+  "pipelineEyebrow": "Royal Supremacy in Stone",
+  "pipelineHeading": "How the Dissolution Reshaped the Solent Landscape (1537–1544)",
+  "pipelineHelperNote": "Trace each stage below—and compare with the interactive 1890s OS Map slider inside Lesson 1.",
+  "supplyChainNodes": [
+    {
+      "step": "Stage 1",
+      "location": "Titchfield Abbey • Dec 1537",
+      "title": "Seizure & Royal Grant",
+      "detail": "Founded in 1232 for Premonstratensian canons, wealthy Titchfield Abbey was surrendered to Henry VIII’s commissioners in December 1537 and swiftly granted to his loyal secretary, Thomas Wriothesley.",
+      "globalLink": "Granting monastic land to Tudor insiders created a wealthy gentry class financially tied to defending Henry VIII’s Break with Rome."
+    },
+    {
+      "step": "Stage 2",
+      "location": "Place House • 1538–1542",
+      "title": "Carving a Mansion Through the Nave",
+      "detail": "Rather than knocking the whole church flat, Wriothesley punched an imposing four-turret Tudor gatehouse straight through the abbey nave, renaming the cloister 'Place House'—where Edward VI and Elizabeth I later stayed.",
+      "globalLink": "Across England, stripped cloisters became private country seats, visibly proving Crown power had replaced medieval papal authority."
+    },
+    {
+      "step": "Stage 3",
+      "location": "Southsea Castle • 1544",
+      "title": "Monastic Stone for Naval Defence",
+      "detail": "Fearing Catholic invasion from France and Spain after breaking with Rome, Henry VIII financed coastal forts—including Southsea Castle (1544) guarding Portsmouth Harbour—using salvaged stone and lead from dissolved religious houses.",
+      "globalLink": "The Dissolution funded England’s Tudor coastal defence chain, turning monastic wealth directly into gunpowder artillery forts."
+    }
+  ],
+  "scaleComparison": {
+    "eyebrow": "Monastic Estates to Crown Power",
+    "heading": "Before and After December 1537 on the Meon",
+    "beforeBtnLabel": "1232–1537: Abbey",
+    "afterBtnLabel": "1538–1544: Tudor Power",
+    "beforeLabel": "Medieval Monastery (1232–1537)",
+    "beforeStat": "305 Years",
+    "beforeNote": "Premonstratensian canons held extensive Hampshire manors, fishponds, and charity duties tied to Rome.",
+    "afterLabel": "Place House & Forts (1538–44)",
+    "afterStat": "1537 Seizure",
+    "afterNote": "Converted into Thomas Wriothesley’s private mansion while salvaged Solent monastic stone helped build coastal forts like Southsea Castle (1544).",
+    "takeaway": "Titchfield proves the Dissolution was never just a quiet theological change—it rebuilt England’s physical landscape and ruling elite in under a decade."
+  },
+  "localTrace": {
+    "siteName": "Titchfield Abbey (Place House) & Southsea Castle",
+    "location": "Titchfield & Portsmouth, Hampshire (Grade I Listed)",
+    "whatSurvives": "Walk straight through Thomas Wriothesley’s dramatic Tudor gatehouse punched through the 13th-century nave at English Heritage’s Titchfield Abbey, then trace the surviving monastic fishpond valley beside the River Meon.",
+    "archiveNote": "English Heritage Property Archive & Tudor Letters and Papers of Henry VIII"
+  },
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Weighing Henry VIII’s Motives",
+    "question": "What does the rapid conversion of Titchfield Abbey into 'Place House' prove most strongly about Henry VIII’s Dissolution of the Monasteries?",
+    "options": [
+      {
+        "label": "Buying Political Loyalty",
+        "summary": "Rewarding loyal servants like Thomas Wriothesley locked England’s elite financially into supporting the Break with Rome.",
+        "insight": "Once Tudor nobles lived inside former abbeys, even Catholic Queen Mary I found it impossible to return monastic lands to the Church."
+      },
+      {
+        "label": "Funding Coastal Warfare",
+        "summary": "Monastic wealth and salvaged stone helped finance urgent Tudor artillery forts like Southsea Castle (1544) against French invasion.",
+        "insight": "Breaking with Rome isolated England diplomatically, making monastic treasure a vital war chest."
+      },
+      {
+        "label": "Erasing Visible Papal Power",
+        "summary": "Punching a private Tudor gatehouse through a medieval church nave sent an unmistakable message that the King now ruled supreme.",
+        "insight": "Landscape architecture itself became propaganda—showing local villagers that Rome’s 300-year authority had vanished overnight."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "History of Titchfield Abbey & Place House",
+      "archiveOrMuseum": "English Heritage Official Guide",
+      "note": "Explore how Thomas Wriothesley transformed the 1232 abbey church into a grand Tudor courtyard house after 1537.",
+      "url": "https://www.english-heritage.org.uk/visit/places/titchfield-abbey/history/"
+    },
+    {
+      "title": "Southsea Castle & Henry VIII’s 1544 Solent Defences",
+      "archiveOrMuseum": "Historic England / Portsmouth Museums",
+      "note": "See how Henry VIII’s coastal artillery fort guarded Portsmouth Harbour in the decade after the Dissolution.",
+      "url": "https://southseacastle.co.uk/"
+    }
+  ],
+  "provenanceNote": "Grounded in English Heritage architectural surveys & Tudor Dissolution records (1537–1544)"
+}

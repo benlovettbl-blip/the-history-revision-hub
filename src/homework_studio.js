@@ -1,5 +1,5 @@
 /**
- * The History Revision Hub — Homework & Active Revision Studio
+ * HistoryStep — Homework & Active Revision Studio
  *
  * Calm, bright, 3-click teacher workflow designed for zero-login adoption and full UK VLE compatibility:
  *   1. Quick `HW` Slide-Over Drawer inside any lesson or Unit Overview (Lesson HW | Revision HW)
@@ -32,6 +32,11 @@ import {
 import { getLessonTextbookLocator } from './digital_textbook_reader.js';
 import { getWorkbookPageAnchor } from './engine/workbook_page_map.js';
 import { buildPublicShareUrl, showShareToast } from './engine/share_utils.js';
+import { getAssetUrl } from './engine/assets.js';
+import {
+  preloadExtensionIndex,
+  getExtensionsForLessonSync,
+} from './extension_registry.js';
 import {
   hasVerifiedStaffSession,
   verifyStaffPasskeyAsync,
@@ -111,7 +116,12 @@ function getAppOrigin() {
     if (host === 'localhost' || host === '127.0.0.1') {
       return window.location.origin;
     }
-    if (host === 'historyrevisionhub.co.uk' || host.endsWith('.historyrevisionhub.co.uk')) {
+    if (
+      host === 'historystep.co.uk' ||
+      host.endsWith('.historystep.co.uk') ||
+      host === 'historyrevisionhub.co.uk' ||
+      host.endsWith('.historyrevisionhub.co.uk')
+    ) {
       return window.location.origin;
     }
   }
@@ -800,6 +810,7 @@ export function extractLessonHomeworkModel(unitId, lessonIndex = 0, unitData = n
       pageRefSummary: '',
       stages: [],
       tasks: [],
+      extensions: [],
       hasQuiz: false,
       hasCloze: false,
       quizUrl: `${getAppOrigin()}/?view=interactive&unit=${encodeURIComponent(canonUnitId)}`,
@@ -937,6 +948,34 @@ export function extractLessonHomeworkModel(unitId, lessonIndex = 0, unitData = n
   const hasQuiz = Array.isArray(rawQuiz) && rawQuiz.length > 0;
   const hasCloze = Boolean(lesson.vocab_cloze_text && String(lesson.vocab_cloze_text).includes('['));
 
+  const rawExtensions = getExtensionsForLessonSync(canonUnitId, safeIdx);
+  const extensions = rawExtensions.map((ext) => {
+    let extUrl = lessonUrl;
+    try {
+      const u = new URL(lessonUrl);
+      u.searchParams.set('extension', ext.slug);
+      extUrl = u.toString();
+    } catch (_) {
+      extUrl = `${lessonUrl}${lessonUrl.includes('?') ? '&' : '?'}extension=${encodeURIComponent(ext.slug)}`;
+    }
+    const rawPdf = String(ext.pdfUrl || '').trim();
+    const resolvedPdfUrl =
+      rawPdf && (/^\/pdfs\//i.test(rawPdf) || /^https?:\/\//i.test(rawPdf))
+        ? toAbsoluteAppUrl(getAssetUrl(rawPdf))
+        : '';
+    return {
+      slug: ext.slug,
+      title: stripHtmlTags(ext.title || ext.pillTitle || ext.slug),
+      pillTitle: stripHtmlTags(ext.pillTitle || ext.title || ext.slug),
+      badge: stripHtmlTags(ext.badge || ''),
+      localPack: String(ext.localPack || '').trim(),
+      readingMinutes: Number(ext.readingMinutes) || 5,
+      url: extUrl,
+      pdfUrl: resolvedPdfUrl,
+      pdfLabel: stripHtmlTags(ext.pdfLabel || (resolvedPdfUrl ? 'Open Printable PDF Pack' : '')),
+    };
+  });
+
   return {
     unitId: canonUnitId,
     unitTitle,
@@ -950,6 +989,7 @@ export function extractLessonHomeworkModel(unitId, lessonIndex = 0, unitData = n
     pageRefSummary,
     stages,
     tasks,
+    extensions,
     hasQuiz,
     hasCloze,
     quizUrl: buildPublicShareUrl({
@@ -1308,6 +1348,47 @@ export function buildHomeworkPackage(hwState) {
       stepCounter++;
     }
 
+    // 2b. Optional Go Deeper / Stretch Reading (Default OFF, respects School Controls local packs)
+    const chosenExtSlugs = Array.isArray(hwState.selectedExtensions) ? hwState.selectedExtensions : [];
+    const selectedExtensions = (lessonModel.extensions || []).filter((ext) =>
+      chosenExtSlugs.includes(ext.slug),
+    );
+    if (selectedExtensions.length > 0) {
+      const extKindLabel = lessonModel.isKs2 ? 'History Detective' : 'Go Deeper';
+      const paperAction = lessonModel.isKs2
+        ? 'write your answer on paper'
+        : "note your Historian's Verdict on paper";
+      selectedExtensions.forEach((ext) => {
+        const minsLabel = `${ext.readingMinutes} min read`;
+        if (ext.pdfUrl) {
+          stepsPlain.push(
+            `${stepCounter}. ${extKindLabel} (${minsLabel}): Read "${ext.title}" and ${paperAction} (or on the printable PDF).\n   Open PDF pack: ${ext.pdfUrl}\n   Interactive sheet: ${ext.url}`,
+          );
+          stepsHtml.push(
+            `<li><strong>${escHtml(extKindLabel)} (${escHtml(minsLabel)}):</strong> Read <em>${escHtml(ext.title)}</em> and ${escHtml(paperAction)} (or on the printable PDF).<ul><li><a href="${escHtml(ext.pdfUrl)}">${escHtml(ext.pdfLabel || 'Open Printable PDF Pack')}</a></li><li><a href="${escHtml(ext.url)}">Open Interactive ${escHtml(extKindLabel)} Sheet</a></li></ul></li>`,
+          );
+          missionSteps.push({
+            l: `${extKindLabel}: ${ext.pillTitle || ext.title}`,
+            d: `Read & ${paperAction} (printable PDF)`,
+            u: ext.pdfUrl,
+          });
+        } else {
+          stepsPlain.push(
+            `${stepCounter}. ${extKindLabel} (${minsLabel}): Read "${ext.title}" and ${paperAction}.\n   Open sheet: ${ext.url}`,
+          );
+          stepsHtml.push(
+            `<li><strong>${escHtml(extKindLabel)} (${escHtml(minsLabel)}):</strong> Read <a href="${escHtml(ext.url)}">${escHtml(ext.title)}</a> and ${escHtml(paperAction)}.</li>`,
+          );
+          missionSteps.push({
+            l: `${extKindLabel}: ${ext.pillTitle || ext.title}`,
+            d: `Read & ${paperAction}`,
+            u: toRelativeAppUrl(ext.url),
+          });
+        }
+        stepCounter++;
+      });
+    }
+
     // 3. Retrieval Lock-In (Default ON)
     if (hwState.includeLockIn) {
       if (lessonModel.hasQuiz || lessonModel.hasCloze) {
@@ -1661,6 +1742,7 @@ function createInitialHomeworkState({
     dueDate: '',
     selectedStages: model.stages.map((s) => s.num),
     selectedTasks: model.tasks.length > 0 ? [model.tasks[0].id] : [],
+    selectedExtensions: [],
     includeLockIn: true,
     selectedRevisionSteps: rev.steps.filter((s) => s.defaultOn).map((s) => s.id),
     includeProof: initialTab === 'revision',
@@ -2132,6 +2214,9 @@ function recordDiaryAndCopy(hwState, pkg, copyModeOverride = null) {
     if (hwState.selectedTasks.length) {
       summaryParts.push(`${hwState.selectedTasks.length} Task${hwState.selectedTasks.length > 1 ? 's' : ''}`);
     }
+    if (Array.isArray(hwState.selectedExtensions) && hwState.selectedExtensions.length > 0) {
+      summaryParts.push(`+${hwState.selectedExtensions.length} Go Deeper`);
+    }
     if (hwState.includeLockIn) {
       summaryParts.push('5m Lock-In');
     }
@@ -2433,7 +2518,11 @@ function renderDrawerBodyHtml() {
       allStageNums.length > 0 &&
       allStageNums.every((n) => drawerState.selectedStages.includes(n));
     const isTaskOnly = drawerState.selectedStages.length === 0 && drawerState.selectedTasks.length > 0;
-    const isCleared = drawerState.selectedStages.length === 0 && drawerState.selectedTasks.length === 0;
+    const selectedDrawerExts = Array.isArray(drawerState.selectedExtensions) ? drawerState.selectedExtensions : [];
+    const isCleared =
+      drawerState.selectedStages.length === 0 &&
+      drawerState.selectedTasks.length === 0 &&
+      selectedDrawerExts.length === 0;
 
     return `
       ${classSectionHtml}
@@ -2494,6 +2583,43 @@ function renderDrawerBodyHtml() {
                             ${t.marks ? `<span style="font-size:0.68rem;font-weight:800;background:#fffbeb;color:#b45309;border:1px solid #fde68a;padding:1px 7px;border-radius:999px;white-space:nowrap;flex-shrink:0;">${escHtml(t.marks)}</span>` : ''}
                           </div>
                           ${(t.prompt || t.label) ? `<div style="font-size:0.74rem;color:#475569;margin-top:3px;line-height:1.35;word-break:break-word;">${escHtml(t.prompt || t.label)}</div>` : ''}
+                        </div>
+                      </label>
+                    `;
+                  })
+                  .join('')}
+              </div>
+            </div>`
+          : ''
+      }
+
+      ${
+        model.extensions && model.extensions.length > 0
+          ? `<div>
+              <div class="hh-hw-section-title">
+                <span>${model.isKs2 ? 'History Detective Challenge (Optional)' : 'Go Deeper / Stretch Reading (Optional)'}</span>
+                <span style="font-weight:600;text-transform:none;color:#64748b;">Off by default</span>
+              </div>
+              <div class="hh-hw-check-list">
+                ${model.extensions
+                  .map((ext) => {
+                    const checked = selectedDrawerExts.includes(ext.slug);
+                    const subNote = ext.pdfUrl
+                      ? `Links the printable PDF pack &amp; interactive sheet — pupils ${model.isKs2 ? 'write their answer' : "note their Historian's Verdict"} on paper.`
+                      : `Links the interactive sheet — pupils ${model.isKs2 ? 'write their answer' : "note their Historian's Verdict"} on paper.`;
+                    return `
+                      <label class="hh-hw-check-row ${checked ? 'is-checked' : ''}" data-hw-ext-slug="${escHtml(ext.slug)}">
+                        <input type="checkbox" ${checked ? 'checked' : ''} onchange="window.__hhHwDrawerToggleExtension('${escHtml(ext.slug)}')" />
+                        <div style="min-width:0;flex:1;">
+                          <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:6px;flex-wrap:wrap;">
+                            <span style="font-size:0.83rem;font-weight:700;color:#0f172a;line-height:1.3;flex:1;min-width:140px;word-break:break-word;">${escHtml(ext.title)}</span>
+                            <span style="display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;flex-shrink:0;">
+                              ${ext.localPack ? `<span style="font-size:0.66rem;font-weight:800;background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;padding:1px 6px;border-radius:999px;white-space:nowrap;">Local Study</span>` : ''}
+                              ${ext.pdfUrl ? `<span style="font-size:0.66rem;font-weight:800;background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;padding:1px 6px;border-radius:999px;white-space:nowrap;">PDF</span>` : ''}
+                              <span style="font-size:0.66rem;font-weight:700;background:#f1f5f9;color:#475569;border:1px solid #e2e8f0;padding:1px 6px;border-radius:999px;white-space:nowrap;">${ext.readingMinutes}m read</span>
+                            </span>
+                          </div>
+                          <div style="font-size:0.74rem;color:#475569;margin-top:3px;line-height:1.35;">${subNote}</div>
                         </div>
                       </label>
                     `;
@@ -2607,7 +2733,10 @@ export async function openLessonHomeworkDrawer({
   const targetUnit = resolveCanonicalUnitId(
     unitId || state.selectedUnitId || (typeof window !== 'undefined' && window.currentUnitId) || 'weimar_nazi_germany',
   );
-  const unitData = await fetchUnitDataSafely(targetUnit);
+  const [unitData] = await Promise.all([
+    fetchUnitDataSafely(targetUnit),
+    preloadExtensionIndex(),
+  ]);
   const resolvedIdx =
     typeof lessonIndex === 'number' && lessonIndex >= 0
       ? lessonIndex
@@ -2739,6 +2868,7 @@ if (typeof window !== 'undefined') {
     } else if (preset === 'clear') {
       drawerState.selectedStages = [];
       drawerState.selectedTasks = [];
+      drawerState.selectedExtensions = [];
     }
     updateDrawerDom();
   };
@@ -2756,6 +2886,14 @@ if (typeof window !== 'undefined') {
     if (set.has(id)) set.delete(id);
     else set.add(id);
     drawerState.selectedTasks = Array.from(set);
+    updateDrawerDom();
+  };
+  window.__hhHwDrawerToggleExtension = (slug) => {
+    if (!drawerState) return;
+    const set = new Set(Array.isArray(drawerState.selectedExtensions) ? drawerState.selectedExtensions : []);
+    if (set.has(slug)) set.delete(slug);
+    else set.add(slug);
+    drawerState.selectedExtensions = Array.from(set);
     updateDrawerDom();
   };
   window.__hhHwDrawerToggleLockIn = () => {
@@ -2956,6 +3094,46 @@ function renderStudioBuilderHtml() {
                                       ${t.marks ? `<span style="font-size:0.68rem;font-weight:800;background:#fffbeb;color:#b45309;border:1px solid #fde68a;padding:1px 7px;border-radius:999px;white-space:nowrap;flex-shrink:0;">${escHtml(t.marks)}</span>` : ''}
                                     </div>
                                     ${(t.prompt || t.label) ? `<div style="font-size:0.74rem;color:#475569;margin-top:2px;line-height:1.35;word-break:break-word;">${escHtml(t.prompt || t.label)}</div>` : ''}
+                                  </div>
+                                </label>
+                              `;
+                            })
+                            .join('')}
+                        </div>
+                      </div>`
+                    : ''
+                }
+
+                ${
+                  model.extensions && model.extensions.length > 0
+                    ? `<div style="margin-bottom:12px;">
+                        <div class="hh-hw-section-title">
+                          <span>${model.isKs2 ? 'History Detective Challenge (Optional)' : 'Go Deeper / Stretch Reading (Optional)'}</span>
+                          <span style="font-weight:600;text-transform:none;color:#64748b;">Off by default</span>
+                        </div>
+                        <div class="hh-hw-check-list">
+                          ${model.extensions
+                            .map((ext) => {
+                              const selectedStudioExts = Array.isArray(studioState.selectedExtensions)
+                                ? studioState.selectedExtensions
+                                : [];
+                              const checked = selectedStudioExts.includes(ext.slug);
+                              const subNote = ext.pdfUrl
+                                ? `Links the printable PDF pack &amp; interactive sheet — pupils ${model.isKs2 ? 'write their answer' : "note their Historian's Verdict"} on paper.`
+                                : `Links the interactive sheet — pupils ${model.isKs2 ? 'write their answer' : "note their Historian's Verdict"} on paper.`;
+                              return `
+                                <label class="hh-hw-check-row ${checked ? 'is-checked' : ''}" style="padding:8px 10px;" data-hw-ext-slug="${escHtml(ext.slug)}">
+                                  <input type="checkbox" ${checked ? 'checked' : ''} onchange="window.__hhStudioToggleExtension('${escHtml(ext.slug)}')" />
+                                  <div style="min-width:0;flex:1;">
+                                    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:6px;flex-wrap:wrap;">
+                                      <span style="font-size:0.81rem;font-weight:700;color:#0f172a;line-height:1.3;flex:1;min-width:140px;word-break:break-word;">${escHtml(ext.title)}</span>
+                                      <span style="display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;flex-shrink:0;">
+                                        ${ext.localPack ? `<span style="font-size:0.66rem;font-weight:800;background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;padding:1px 6px;border-radius:999px;white-space:nowrap;">Local Study</span>` : ''}
+                                        ${ext.pdfUrl ? `<span style="font-size:0.66rem;font-weight:800;background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;padding:1px 6px;border-radius:999px;white-space:nowrap;">PDF</span>` : ''}
+                                        <span style="font-size:0.66rem;font-weight:700;background:#f1f5f9;color:#475569;border:1px solid #e2e8f0;padding:1px 6px;border-radius:999px;white-space:nowrap;">${ext.readingMinutes}m read</span>
+                                      </span>
+                                    </div>
+                                    <div style="font-size:0.74rem;color:#475569;margin-top:2px;line-height:1.35;">${subNote}</div>
                                   </div>
                                 </label>
                               `;
@@ -3662,6 +3840,8 @@ export async function renderHomeworkStudioView(container, options = {}) {
     return;
   }
 
+  await preloadExtensionIndex();
+
   if (options && options.seedState) {
     studioState = JSON.parse(JSON.stringify(options.seedState));
     studioTab = 'build';
@@ -3706,7 +3886,7 @@ export async function renderHomeworkStudioView(container, options = {}) {
       <div class="hh-studio-topbar">
         <div>
           <div style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#2563eb;margin-bottom:3px;">
-            <i class="fa-solid fa-clipboard-list"></i> The History Revision Hub
+            <i class="fa-solid fa-clipboard-list"></i> HistoryStep
           </div>
           <h1 style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:1.5rem;font-weight:800;color:#0f172a;">Homework Studio &amp; Diary</h1>
           <div style="font-size:0.82rem;color:#475569;margin-top:2px;">Set clear, hyperlinked lesson or active-revision homework for any UK VLE in three clicks.</div>
@@ -3788,6 +3968,7 @@ if (typeof window !== 'undefined') {
       studioState.revScope = 'lesson';
       studioState.selectedStages = model.stages.map((s) => s.num);
       studioState.selectedTasks = model.tasks.length > 0 ? [model.tasks[0].id] : [];
+      studioState.selectedExtensions = [];
     }
     studioState.customPlainOverride = null;
     updateStudioDom();
@@ -3806,6 +3987,7 @@ if (typeof window !== 'undefined') {
     } else if (preset === 'clear') {
       studioState.selectedStages = [];
       studioState.selectedTasks = [];
+      studioState.selectedExtensions = [];
     }
     studioState.customPlainOverride = null;
     updateStudioDom();
@@ -3825,6 +4007,15 @@ if (typeof window !== 'undefined') {
     if (set.has(id)) set.delete(id);
     else set.add(id);
     studioState.selectedTasks = Array.from(set);
+    studioState.customPlainOverride = null;
+    updateStudioDom();
+  };
+  window.__hhStudioToggleExtension = (slug) => {
+    if (!studioState) return;
+    const set = new Set(Array.isArray(studioState.selectedExtensions) ? studioState.selectedExtensions : []);
+    if (set.has(slug)) set.delete(slug);
+    else set.add(slug);
+    studioState.selectedExtensions = Array.from(set);
     studioState.customPlainOverride = null;
     updateStudioDom();
   };
@@ -4451,6 +4642,7 @@ export function renderPupilHomeworkBanner(payload) {
         .map((step, idx) => {
           const isDone = Boolean(doneMap[idx]);
           const fullHref = toAbsoluteAppUrl(step.u);
+          const isExternalOrPdf = /\.pdf(?:$|\?)/i.test(fullHref);
           return `
             <div class="hh-pupil-hw-step ${isDone ? 'is-done' : ''}" data-step-idx="${idx}">
               <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;flex:1;min-width:0;">
@@ -4460,7 +4652,7 @@ export function renderPupilHomeworkBanner(payload) {
                   ${step.d ? `<div style="font-size:0.75rem;color:#475569;">${escHtml(step.d)}</div>` : ''}
                 </div>
               </label>
-              <a href="${escHtml(fullHref)}" style="background:#2563eb;color:#ffffff;text-decoration:none;padding:6px 12px;border-radius:8px;font-size:0.78rem;font-weight:700;white-space:nowrap;flex-shrink:0;">Go &rarr;</a>
+              <a href="${escHtml(fullHref)}"${isExternalOrPdf ? ' target="_blank" rel="noopener noreferrer"' : ''} style="background:#2563eb;color:#ffffff;text-decoration:none;padding:6px 12px;border-radius:8px;font-size:0.78rem;font-weight:700;white-space:nowrap;flex-shrink:0;">Go &rarr;</a>
             </div>
           `;
         })
@@ -4554,4 +4746,28 @@ export async function initPupilHomeworkMissionBanner() {
       renderPupilHomeworkBanner(payload);
     }, 180);
   } catch (_) {}
+}
+
+if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+  window.addEventListener('hh:school-config-updated', () => {
+    if (drawerState) {
+      const allowed = new Set(
+        getExtensionsForLessonSync(drawerState.unitId, drawerState.lessonIndex).map((e) => e.slug),
+      );
+      if (Array.isArray(drawerState.selectedExtensions)) {
+        drawerState.selectedExtensions = drawerState.selectedExtensions.filter((sl) => allowed.has(sl));
+      }
+      updateDrawerDom();
+    }
+    if (studioState) {
+      const allowed = new Set(
+        getExtensionsForLessonSync(studioState.unitId, studioState.lessonIndex).map((e) => e.slug),
+      );
+      if (Array.isArray(studioState.selectedExtensions)) {
+        studioState.selectedExtensions = studioState.selectedExtensions.filter((sl) => allowed.has(sl));
+      }
+      studioState.customPlainOverride = null;
+      updateStudioDom();
+    }
+  });
 }

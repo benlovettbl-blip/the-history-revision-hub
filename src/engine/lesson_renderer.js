@@ -73,7 +73,10 @@ import { isOcrAncientUnit, renderAncientLesson } from './ancient_lesson_renderer
 import { initLaptopModeForLesson } from './laptop_mode.js';
 import { translateKs2SourceBadge } from '../utils/ks2_mode.js';
 import { openCpBritainAtlasModal } from '../cp_britain_whitechapel_atlas.js';
-import { isVivaEnabledForSchool } from './school_config.js';
+import {
+  isVivaEnabledForSchool,
+  isLocalHistoryPackEnabledForSchool,
+} from './school_config.js';
 import './viva_studio.js';
 import './lesson_chrome_v2.css';
 import { initLessonChromeV2 } from './lesson_chrome_v2.js';
@@ -280,7 +283,7 @@ window.renderLessonByIndex = function (index, skipHistory = false) {
     }
 
     if (typeof document !== 'undefined') {
-      const unitTitleRaw = unitDataObj.title || 'The History Revision Hub';
+      const unitTitleRaw = unitDataObj.title || 'HistoryStep';
       const cleanUnitName = unitTitleRaw
         .replace(/^(?:Paper \d+:?|KS3:?|KS2:?|GCSE[^:]*:?)\s*/i, '')
         .trim();
@@ -4212,6 +4215,10 @@ export function renderLesson(lesson) {
     };
 
     const renderPhotoSliderHTML = (sliderBlock) => {
+      if (!sliderBlock) return '';
+      if (sliderBlock.localPack && !isLocalHistoryPackEnabledForSchool(sliderBlock.localPack)) {
+        return '';
+      }
       const sliderId = 'slider-' + Math.random().toString(36).substr(2, 9);
       const hasSat = !!sliderBlock.satellite_image;
       const isCollapsible = !!sliderBlock.collapsible;
@@ -7642,8 +7649,8 @@ export function renderLesson(lesson) {
               stimulus: [advTitle, limTitle].filter(Boolean),
               sourceExtract: '',
               projectorFooter: isLocalKs2
-                ? 'Key Stage 2 History &bull; Historian Writing Challenge &bull; The History Revision Hub'
-                : 'Key Stage 3 History &bull; Evaluative Writing &bull; The History Revision Hub',
+                ? 'Key Stage 2 History &bull; Historian Writing Challenge &bull; HistoryStep'
+                : 'Key Stage 3 History &bull; Evaluative Writing &bull; HistoryStep',
             });
 
             const hasDistinctTsaSubPrompt =
@@ -7828,7 +7835,7 @@ export function renderLesson(lesson) {
               questionText: tfStem,
               stimulus: [f1.prompt, f2.prompt].filter(Boolean),
               sourceExtract: '',
-              projectorFooter: 'Key Stage 3 History &bull; Two Key Features &bull; The History Revision Hub',
+              projectorFooter: 'Key Stage 3 History &bull; Two Key Features &bull; HistoryStep',
             });
 
             htmlTasks += `
@@ -8328,8 +8335,8 @@ export function renderLesson(lesson) {
               stimulus: stimulusList || [],
               sourceExtract: rectoProjectorExtract,
               projectorFooter: isKs2
-                ? 'Key Stage 2 History &bull; Historian Writing Challenge &bull; The History Revision Hub'
-                : 'Key Stage 3 History &bull; Enquiry Writing &bull; The History Revision Hub',
+                ? 'Key Stage 2 History &bull; Historian Writing Challenge &bull; HistoryStep'
+                : 'Key Stage 3 History &bull; Enquiry Writing &bull; HistoryStep',
             });
 
             const wbTitleLabel = isKs2
@@ -8431,8 +8438,8 @@ export function renderLesson(lesson) {
             stimulus: [],
             sourceExtract: '',
             projectorFooter: isKs2
-              ? 'Key Stage 2 History &bull; Historian Task &bull; The History Revision Hub'
-              : 'Key Stage 3 History &bull; Workbook Task &bull; The History Revision Hub',
+              ? 'Key Stage 2 History &bull; Historian Task &bull; HistoryStep'
+              : 'Key Stage 3 History &bull; Workbook Task &bull; HistoryStep',
           });
 
           htmlTasks += `
@@ -9094,9 +9101,9 @@ export function renderLesson(lesson) {
 
   const activeUnitEdition = (activeUnit && activeUnit.edition) || '2026.1';
   const hubPrefix = isKs2
-    ? 'The History Revision Hub &bull; Key Stage 2 History'
+    ? 'HistoryStep &bull; Key Stage 2 History'
     : isKs3
-      ? 'The History Revision Hub &bull; Key Stage 3'
+      ? 'HistoryStep &bull; Key Stage 3'
       : 'GCSE History Hub';
   html += `
     <div class="lesson-footer-meta" style="text-align: center; margin-top: 50px; padding: 16px; font-size: 0.8rem; color: #94a3b8; border-top: 1px solid #e2e8f0; font-family: 'Inter', sans-serif;">

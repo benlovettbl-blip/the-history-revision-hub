@@ -178,18 +178,18 @@
                 "dateChip": "Autumn 1914",
                 "lessonIndex": 0,
                 "stageIndex": 2,
-                "searchTerm": "Pompey Pals",
+                "searchTerm": "Pals Battalions",
                 "gloss": "Local Pals Battalions and guaranteed army pay drew working-class recruits hoping the war would end by Christmas.",
                 "children": [
                   {
                     "id": "kt1_l1_s2_c1",
                     "tier": 4,
                     "tag": "Event",
-                    "label": "Pals Battalions & Pompey Pals",
+                    "label": "Pals Battalions Across Britain",
                     "lessonIndex": 0,
                     "stageIndex": 2,
-                    "searchTerm": "Pompey Pals",
-                    "gloss": "Friends and neighbours trained together; Formed 14th/15th Hants Pompey Pals.",
+                    "searchTerm": "Pals Battalions",
+                    "gloss": "Friends and neighbours trained together; Towns from Accrington to coastal ports raised Pals.",
                     "children": [
                       {
                         "id": "kt1_l1_s2_c1_t1",
@@ -197,17 +197,17 @@
                         "label": "Friends and neighbours trained together",
                         "lessonIndex": 0,
                         "stageIndex": 2,
-                        "searchTerm": "Pompey Pals",
+                        "searchTerm": "Pals Battalions",
                         "gloss": "Friends and neighbours trained together"
                       },
                       {
                         "id": "kt1_l1_s2_c1_t2",
                         "tier": 5,
-                        "label": "Formed 14th/15th Hants Pompey Pals",
+                        "label": "Towns from Accrington to coastal ports raised Pals",
                         "lessonIndex": 0,
                         "stageIndex": 2,
-                        "searchTerm": "Pompey Pals",
-                        "gloss": "Formed 14th/15th Hants Pompey Pals"
+                        "searchTerm": "Pals Battalions",
+                        "gloss": "Towns from Accrington to coastal ports raised Pals"
                       }
                     ]
                   },

@@ -73,7 +73,7 @@ const enquiryConfigs = [
     enquiryQuestion:
       'Why were young British men so desperate to volunteer for the slaughter of 1914?',
     specAnchor:
-      'Lack of peacetime conscription; Lord Kitchener’s recruitment campaign; moral outrage over the invasion of neutral Belgium; Pals Battalions (Pompey Pals); economic poverty & the King’s Shilling; propaganda posters & White Feather shame.',
+      'Lack of peacetime conscription; Lord Kitchener’s recruitment campaign; moral outrage over the invasion of neutral Belgium; civic Pals Battalions; economic poverty & the King’s Shilling; propaganda posters & White Feather shame.',
     stages: [
       {
         step: 1,
@@ -103,7 +103,7 @@ const enquiryConfigs = [
           'Why did workplace camaraderie and local pride drive the formation of Pals Battalions?',
         bullets: [
           'Pals Battalions Formed',
-          'Pompey Pals (14th/15th Hants)',
+          'Town & Workplace Pals',
           'Fight Alongside Mates',
         ],
         focusClue:
@@ -137,12 +137,12 @@ const enquiryConfigs = [
         'Explain why young British men volunteered in such massive numbers in the autumn of 1914. [12 marks]',
       stimulus: [
         'The moral outrage surrounding the German invasion of Belgium (1914)',
-        'The creation of civic Pals Battalions (e.g. Pompey Pals)',
+        'The creation of civic Pals Battalions (e.g. Accrington or Salford Pals)',
       ],
       connectives:
         'One primary reason was... &bull; This encouraged enlistment because... &bull; Furthermore, social pressure contributed to... &bull; Crucially, shared identity ensured that... &bull; In consequence, this resulted in...',
       wordBank:
-        'Pals Battalions &bull; Lord Kitchener &bull; Treaty of London &bull; Pompey Pals &bull; King’s Shilling &bull; White Feather &bull; voluntary enlistment &bull; civic patriotism &bull; 750,000 recruits',
+        'Pals Battalions &bull; Lord Kitchener &bull; Treaty of London &bull; Accrington Pals &bull; King’s Shilling &bull; White Feather &bull; voluntary enlistment &bull; civic patriotism &bull; 750,000 recruits',
       timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
       timelineMission:
         '<strong>Milestone 1 (August 1914):</strong> Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out Lord Kitchener&rsquo;s recruiting appeal, 750,000 volunteers in eight weeks, and civic Pals Battalions.',
@@ -150,7 +150,7 @@ const enquiryConfigs = [
     leftPageQuip:
       'In August and September 1914 alone, over 750,000 British men volunteered—creating the largest citizen army in British history.',
     rightPageQuip:
-      'The Pompey Pals (14th & 15th Battalions, Hampshire Regiment) were formed by local Portsmouth and Fareham dockers, clerks, and sportsmen.',
+      'From the Accrington, Bradford, and Salford Pals to London offices and coastal dockyards, local Pals Battalions let neighbours and workmates train and fight side by side.',
   },
   {
     lessonNum: 2,
@@ -1666,7 +1666,7 @@ function compileGreatWarPart2Workbook() {
                 "focus": "Synoptic WWI Experience & Legacy Assessment Task"
           }
     ],
-    footerQuip: "The History Revision Hub • KS3 Course of the Great War Workbook • Independent Curriculum Resource",
+    footerQuip: "HistoryStep • KS3 Course of the Great War Workbook • Independent Curriculum Resource",
     renderFooterStrip,
   });
 

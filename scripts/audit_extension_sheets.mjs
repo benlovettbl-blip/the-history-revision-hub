@@ -111,7 +111,8 @@ const manifest = JSON.parse(fs.readFileSync(path.join(EXT_DIR, 'index.json'), 'u
 const entries = Array.isArray(manifest.extensions) ? manifest.extensions : [];
 
 const errors = [];
-const seenUnits = new Set();
+const seenNationalUnits = new Set();
+const seenScopedSlots = new Set();
 const seenSlugs = new Set();
 const loadedSheets = [];
 
@@ -120,9 +121,19 @@ for (const entry of entries) {
     errors.push(`Invalid manifest entry missing unitId/slug: ${JSON.stringify(entry)}`);
     continue;
   }
-  if (seenUnits.has(entry.unitId)) errors.push(`Duplicate unitId in manifest: ${entry.unitId}`);
+  const localPack = String(entry.localPack || '').trim();
+  const slotKey = `${entry.unitId}:${entry.lessonIndex}:${localPack || 'national'}`;
+  if (!localPack) {
+    if (seenNationalUnits.has(entry.unitId)) {
+      errors.push(`Duplicate national unitId in manifest: ${entry.unitId}`);
+    }
+    seenNationalUnits.add(entry.unitId);
+  }
+  if (seenScopedSlots.has(slotKey)) {
+    errors.push(`Duplicate scoped extension slot in manifest: ${slotKey}`);
+  }
   if (seenSlugs.has(entry.slug)) errors.push(`Duplicate slug in manifest: ${entry.slug}`);
-  seenUnits.add(entry.unitId);
+  seenScopedSlots.add(slotKey);
   seenSlugs.add(entry.slug);
 
   const sheetPath = path.join(EXT_DIR, `${entry.slug}.json`);
@@ -150,6 +161,10 @@ for (const entry of entries) {
   const sheetFmt = data.format || 'historiography_debate';
   if (sheetFmt !== entry.format) {
     errors.push(`${entry.slug}: format mismatch (${sheetFmt} vs ${entry.format})`);
+  }
+  const sheetLocalPack = String(data.localPack || '').trim();
+  if (sheetLocalPack !== localPack) {
+    errors.push(`${entry.slug}: localPack mismatch (${sheetLocalPack} vs ${localPack})`);
   }
 
   const isKs2Unit = entry.unitId.startsWith('ks2_');
@@ -208,8 +223,8 @@ for (const entry of entries) {
 }
 
 for (const uid of activeUnitIds) {
-  if (!seenUnits.has(uid)) {
-    errors.push(`Active unit missing extension sheet: ${uid}`);
+  if (!seenNationalUnits.has(uid)) {
+    errors.push(`Active unit missing national extension sheet: ${uid}`);
   }
 }
 

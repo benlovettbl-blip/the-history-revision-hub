@@ -35,7 +35,7 @@ async function run() {
 
   // 1. GET ?school=default returns open defaults with ZERO secret fields
   {
-    const req = new Request('https://historyrevisionhub.co.uk/api/school_config?school=default');
+    const req = new Request('https://historystep.co.uk/api/school_config?school=default');
     const res = await handleSchoolConfigRequest(req, env);
     assert.equal(res.status, 200);
     const data = await res.json();
@@ -44,25 +44,27 @@ async function run() {
     assert.equal(data.config.enabledUnits, null);
     assert.equal(data.config.gamesHubEnabled, true);
     assert.equal(data.config.requireAccessCode, false);
+    assert.deepEqual(data.config.localHistoryPacks, ['solent_hampshire']);
     assert.equal('staffKeyDigests' in data.config, false);
     assert.equal('accessCodeDigest' in data.config, false);
   }
 
-  // 2. GET ?school=demo returns full catalogue demo defaults
+  // 2. GET ?school=demo returns full catalogue demo defaults (100% national, zero local packs)
   {
-    const req = new Request('https://historyrevisionhub.co.uk/api/school_config?school=demo');
+    const req = new Request('https://historystep.co.uk/api/school_config?school=demo');
     const res = await handleSchoolConfigRequest(req, env);
     assert.equal(res.status, 200);
     const data = await res.json();
     assert.equal(data.ok, true);
     assert.equal(data.slug, 'demo');
     assert.equal(data.config.rankingsBannerEnabled, false);
+    assert.deepEqual(data.config.localHistoryPacks, []);
   }
 
   // 3. Subdomain Host resolution
   {
-    const req = new Request('https://oakwood.historyrevisionhub.co.uk/api/school_config', {
-      headers: { Host: 'oakwood.historyrevisionhub.co.uk' },
+    const req = new Request('https://oakwood.historystep.co.uk/api/school_config', {
+      headers: { Host: 'oakwood.historystep.co.uk' },
     });
     const res = await handleSchoolConfigRequest(req, env);
     const data = await res.json();
@@ -71,7 +73,7 @@ async function run() {
 
   // 3b. Security check: forged digest: header MUST be rejected (403)
   {
-    const req = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const req = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -85,7 +87,7 @@ async function run() {
 
   // 4. Super-admin creates pilot school oakwood
   {
-    const req = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const req = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -112,11 +114,12 @@ async function run() {
     assert.equal(data.config.requireAccessCode, true);
     assert.equal(data.config.hasCustomStaffKey, true);
     assert.equal(data.config.hasAccessCode, true);
+    assert.deepEqual(data.config.localHistoryPacks, []);
   }
 
   // 5. Super-admin list_schools returns default + oakwood
   {
-    const req = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const req = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -136,7 +139,7 @@ async function run() {
   // 6. Pilot school staff key verifies for oakwood and can save oakwood config
   const oakwoodStaffKey = 'oakwood-staff-99';
   {
-    const req = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const req = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -152,7 +155,7 @@ async function run() {
     assert.equal(data.role, 'school_staff');
     assert.equal('digest' in data, false, 'verify_staff must not leak digest');
 
-    const saveReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const saveReq = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -164,6 +167,7 @@ async function run() {
         patch: {
           gamesHubEnabled: true,
           allowedGames: ['timeline', 'sprint'],
+          localHistoryPacks: ['solent_hampshire', 'invalid_pack_should_strip'],
         },
       }),
     });
@@ -172,6 +176,32 @@ async function run() {
     const saveData = await saveRes.json();
     assert.equal(saveData.config.gamesHubEnabled, true);
     assert.deepEqual(saveData.config.allowedGames, ['timeline', 'sprint']);
+    assert.deepEqual(saveData.config.localHistoryPacks, ['solent_hampshire']);
+
+    // Verify explicitly clearing localHistoryPacks on default persists [] (does not snap back to default)
+    const clearDefaultReq = new Request('https://historystep.co.uk/api/school_config', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Staff-Auth': superKey,
+      },
+      body: JSON.stringify({
+        action: 'save_config',
+        slug: 'default',
+        patch: { localHistoryPacks: [] },
+      }),
+    });
+    const clearDefaultRes = await handleSchoolConfigRequest(clearDefaultReq, env);
+    assert.equal(clearDefaultRes.status, 200);
+    const clearDefaultData = await clearDefaultRes.json();
+    assert.deepEqual(clearDefaultData.config.localHistoryPacks, []);
+
+    const refetchDefRes = await handleSchoolConfigRequest(
+      new Request('https://historystep.co.uk/api/school_config?school=default'),
+      env,
+    );
+    const refetchDefData = await refetchDefRes.json();
+    assert.deepEqual(refetchDefData.config.localHistoryPacks, []);
   }
 
   // 7. Pilot school staff key is rejected (403) on default, list_schools, create_school, delete_school
@@ -182,7 +212,7 @@ async function run() {
       { action: 'create_school', slug: 'hacker', schoolName: 'Hacker' },
       { action: 'delete_school', slug: 'oakwood' },
     ]) {
-      const req = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+      const req = new Request('https://historystep.co.uk/api/school_config', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -197,7 +227,7 @@ async function run() {
 
   // 8. verify_access_code works directly AND cross-school from default, rejects bad code with 401
   {
-    const directReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const directReq = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ action: 'verify_access_code', slug: 'oakwood', code: 'oak26' }),
@@ -207,7 +237,7 @@ async function run() {
     const directData = await directRes.json();
     assert.equal(directData.slug, 'oakwood');
 
-    const crossReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const crossReq = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ action: 'verify_access_code', slug: 'default', code: 'OAK26' }),
@@ -217,7 +247,7 @@ async function run() {
     const crossData = await crossRes.json();
     assert.equal(crossData.slug, 'oakwood');
 
-    const badReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const badReq = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ action: 'verify_access_code', slug: 'oakwood', code: 'WRONG' }),
@@ -228,7 +258,7 @@ async function run() {
 
   // 9. delete_school deletes oakwood and refuses default (400)
   {
-    const delOakReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const delOakReq = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -239,7 +269,7 @@ async function run() {
     const delOakRes = await handleSchoolConfigRequest(delOakReq, env);
     assert.equal(delOakRes.status, 200);
 
-    const delDefReq = new Request('https://historyrevisionhub.co.uk/api/school_config', {
+    const delDefReq = new Request('https://historystep.co.uk/api/school_config', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

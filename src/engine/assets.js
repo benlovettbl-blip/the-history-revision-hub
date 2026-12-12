@@ -1,7 +1,8 @@
 const RAW_AUDIO_CDN_URL = import.meta.env?.VITE_AUDIO_CDN_URL;
+const IS_PROD = Boolean(import.meta.env && import.meta.env.PROD);
 export const AUDIO_CDN_ORIGIN =
   (typeof RAW_AUDIO_CDN_URL === 'string' && RAW_AUDIO_CDN_URL.trim().replace(/\/+$/, '')) ||
-  'https://media.historyrevisionhub.co.uk';
+  'https://media.historystep.co.uk';
 
 export function resolveAudioUrl(path) {
   if (!path || typeof path !== 'string') return '';
@@ -20,7 +21,7 @@ export function resolveAudioUrl(path) {
       ? `/${trimmed}`
       : trimmed;
 
-  if (import.meta.env.PROD && normalized.startsWith('/audio/')) {
+  if (IS_PROD && normalized.startsWith('/audio/')) {
     return `${AUDIO_CDN_ORIGIN}${normalized}`;
   }
   return normalized;
@@ -43,7 +44,7 @@ export function resolveVideoUrl(path) {
       ? `/${trimmed}`
       : trimmed;
 
-  if (import.meta.env.PROD && normalized.startsWith('/video/')) {
+  if (IS_PROD && normalized.startsWith('/video/')) {
     return `${AUDIO_CDN_ORIGIN}${normalized}`;
   }
   return normalized;
@@ -66,7 +67,7 @@ export function resolvePdfUrl(path) {
       ? `/${trimmed}`
       : trimmed;
 
-  if (import.meta.env.PROD && normalized.startsWith('/pdfs/')) {
+  if (IS_PROD && normalized.startsWith('/pdfs/')) {
     const ver = typeof __HRH_PDF_VER__ !== 'undefined' && __HRH_PDF_VER__ ? __HRH_PDF_VER__ : '';
     const sep = normalized.includes('?') ? '&' : '?';
     const suffix = ver && !/[?&]v=/.test(normalized) ? `${sep}v=${ver}` : '';

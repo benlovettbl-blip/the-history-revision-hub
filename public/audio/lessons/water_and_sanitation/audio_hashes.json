@@ -45,10 +45,11 @@
       "updatedAt": "2026-11-29T23:51:33.061Z"
     },
     "lesson_2_b3": {
-      "hash": "05f1a0f35772e562",
-      "bytes": 167660,
-      "words": 83,
-      "updatedAt": "2026-11-29T23:51:33.441Z"
+      "hash": "d3dc7f2df00fff07",
+      "bytes": 233136,
+      "words": 90,
+      "engine": "edge-tts:en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T11:57:00.000Z"
     },
     "lesson_2_b4": {
       "hash": "0a10d5a2542d83f1",

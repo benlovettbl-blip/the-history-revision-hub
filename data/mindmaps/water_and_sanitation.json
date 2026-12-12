@@ -470,7 +470,7 @@
                 "lessonIndex": 1,
                 "stageIndex": 2,
                 "searchTerm": "Canterbury Priory",
-                "gloss": "Wealthy monasteries like Canterbury Priory and Titchfield Abbey built lead conduits and five settling tanks for pure water.",
+                "gloss": "Wealthy monasteries like Canterbury Priory and Fountains Abbey built lead conduits and five settling tanks for pure water.",
                 "children": [
                   {
                     "id": "kt1_2_s2_c1",
@@ -509,8 +509,8 @@
                     "label": "Monks Lived Longer Than Towns",
                     "lessonIndex": 1,
                     "stageIndex": 2,
-                    "searchTerm": "Titchfield Abbey",
-                    "gloss": "Running water flushed latrines; Titchfield kept clean fishponds.",
+                    "searchTerm": "Fountains Abbey",
+                    "gloss": "Running water flushed latrines; Fountains Abbey built stone channels & fishponds.",
                     "children": [
                       {
                         "id": "kt1_2_s2_c2_t1",
@@ -518,17 +518,17 @@
                         "label": "Running water flushed latrines",
                         "lessonIndex": 1,
                         "stageIndex": 2,
-                        "searchTerm": "Titchfield Abbey",
+                        "searchTerm": "Fountains Abbey",
                         "gloss": "Running water flushed latrines"
                       },
                       {
                         "id": "kt1_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "Titchfield kept clean fishponds",
+                        "label": "Fountains Abbey built stone channels & fishponds",
                         "lessonIndex": 1,
                         "stageIndex": 2,
-                        "searchTerm": "Titchfield Abbey",
-                        "gloss": "Titchfield kept clean fishponds"
+                        "searchTerm": "Fountains Abbey",
+                        "gloss": "Fountains Abbey built stone channels & fishponds"
                       }
                     ]
                   },

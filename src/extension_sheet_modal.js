@@ -12,7 +12,11 @@
 
 import { getAssetUrl } from './engine/assets.js';
 import { shareCurrentPage } from './engine/share_utils.js';
-import { isExtensionBlockedContext, isKs2ExtensionEntry } from './extension_registry.js';
+import {
+  isExtensionAllowedByLocalPack,
+  isExtensionBlockedContext,
+  isKs2ExtensionEntry,
+} from './extension_registry.js';
 import {
   WAVE2_FORMATS,
   renderWave2BodyDialogHTML,
@@ -127,6 +131,9 @@ export async function loadExtensionSheetData(slug) {
   if (!cleanSlug) throw new Error('Missing extension sheet identifier.');
   if (sheetCache.has(cleanSlug)) {
     const cached = sheetCache.get(cleanSlug);
+    if (!isExtensionAllowedByLocalPack(cached)) {
+      throw new Error('This regional local history sheet is currently turned off in School Controls.');
+    }
     if (isExtensionBlockedContext(cached?.unitId, cached)) {
       throw new Error('This extension sheet is outside the active Key Stage 2 boundary.');
     }
@@ -139,6 +146,9 @@ export async function loadExtensionSheetData(slug) {
     throw new Error(`Extension sheet "${cleanSlug}" could not be loaded (${res.status}).`);
   }
   const data = await res.json();
+  if (!isExtensionAllowedByLocalPack(data)) {
+    throw new Error('This regional local history sheet is currently turned off in School Controls.');
+  }
   if (isExtensionBlockedContext(data?.unitId, data)) {
     throw new Error('This extension sheet is outside the active Key Stage 2 boundary.');
   }
@@ -1057,12 +1067,23 @@ export function renderExtensionSheetDialogHTML(data) {
   const section04Html = data.stancePrompt
     ? renderStancePromptDialogHTML(data.stancePrompt, data.slug || '', isKs2, { escHtml, renderSectionHead })
     : renderVerdictSectionHTML(data.verdictPrompt, data.slug || '', data);
+  const rawPdfUrl = String(data.pdfUrl || '').trim();
+  const safePdfHref =
+    rawPdfUrl && (/^\/pdfs\//i.test(rawPdfUrl) || /^https?:\/\//i.test(rawPdfUrl))
+      ? escHtml(getAssetUrl(rawPdfUrl))
+      : '';
+  const pdfDownloadBtnHtml = safePdfHref
+    ? `<a class="hh-ext-btn-print" href="${safePdfHref}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;display:inline-flex;align-items:center;gap:6px;">
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+            <span>${escHtml(data.pdfLabel || 'Download PDF Pack')}</span>
+          </a>`
+    : '';
 
   return `
     <div class="hh-ext-dialog-shell${isKs2 ? ' is-ks2-shell' : ''}">
       <header class="hh-ext-topbar">
         <div class="hh-ext-topbar-meta">
-          <span class="hh-ext-brand-tag">The History Revision Hub</span>
+          <span class="hh-ext-brand-tag">HistoryStep</span>
           ${data.badge ? `<span class="hh-ext-badge">${escHtml(data.badge)}</span>` : ''}
           <span class="hh-ext-time-pill"><i class="fa-regular fa-clock" aria-hidden="true"></i> ${mins}-min read</span>
         </div>
@@ -1071,6 +1092,7 @@ export function renderExtensionSheetDialogHTML(data) {
             <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
             <span>Share</span>
           </button>
+          ${pdfDownloadBtnHtml}
           <button type="button" class="hh-ext-btn-print" data-ext-print="${slug}">
             <i class="fa-solid fa-print" aria-hidden="true"></i>
             <span>Print A4 Sheet</span>
@@ -1104,9 +1126,10 @@ export function renderExtensionSheetDialogHTML(data) {
 
         <footer class="hh-ext-bottom-bar">
           <div class="hh-ext-bottom-note">
-            The History Revision Hub &bull; ${escHtml(ksFooter)}${data.provenanceNote ? ` &bull; ${escHtml(data.provenanceNote)}` : ''}
+            HistoryStep &bull; ${escHtml(ksFooter)}${data.provenanceNote ? ` &bull; ${escHtml(data.provenanceNote)}` : ''}
           </div>
           <div class="hh-ext-bottom-actions">
+            ${pdfDownloadBtnHtml}
             <button type="button" class="hh-ext-btn-print" data-ext-print="${slug}">
               <i class="fa-solid fa-print" aria-hidden="true"></i>
               <span>Print A4 Sheet</span>
@@ -1991,7 +2014,7 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
 <body>
   <main class="sheet">
     <header class="masthead">
-      <span>The History Revision Hub &bull; ${escHtml(kicker)}</span>
+      <span>HistoryStep &bull; ${escHtml(kicker)}</span>
       <span class="masthead-badge">${escHtml(data.badge || 'Stretch Reading')} &bull; ${Number(data.readingMinutes) || 5}-Min Read</span>
     </header>
 
@@ -2032,7 +2055,7 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
     }
 
     <footer class="footer-line">
-      <span><strong>The History Revision Hub</strong> &bull; ${escHtml(ksFooter)}</span>
+      <span><strong>HistoryStep</strong> &bull; ${escHtml(ksFooter)}</span>
       <span>${
         curiosity.length > 0
           ? `Further Curiosity: ${curiosity.map((c) => escHtml(c.archiveOrMuseum ? `${c.title} — ${c.archiveOrMuseum}` : c.title)).join(' | ')}`
@@ -2343,7 +2366,7 @@ export async function openExtensionSheetModal(slug, options = {}) {
     <div class="hh-ext-dialog-shell hh-ext-loading">
       <div class="hh-ext-topbar">
         <div class="hh-ext-topbar-meta">
-          <span class="hh-ext-brand-tag">The History Revision Hub</span>
+          <span class="hh-ext-brand-tag">HistoryStep</span>
         </div>
         <div class="hh-ext-topbar-actions">
           <button type="button" class="hh-ext-btn-close" data-ext-close="1" autofocus>
@@ -2392,7 +2415,7 @@ export async function openExtensionSheetModal(slug, options = {}) {
       } catch (_) {}
     }
 
-    document.title = `${data.title} | The History Revision Hub`;
+    document.title = `${data.title} | HistoryStep`;
     dialog.innerHTML = renderExtensionSheetDialogHTML(data);
     dialog.scrollTop = 0;
 
@@ -2467,7 +2490,7 @@ export async function openExtensionSheetModal(slug, options = {}) {
       <div class="hh-ext-dialog-shell">
         <div class="hh-ext-topbar">
           <div class="hh-ext-topbar-meta">
-            <span class="hh-ext-brand-tag">The History Revision Hub</span>
+            <span class="hh-ext-brand-tag">HistoryStep</span>
           </div>
           <div class="hh-ext-topbar-actions">
             <button type="button" class="hh-ext-btn-close" data-ext-close="1" autofocus>

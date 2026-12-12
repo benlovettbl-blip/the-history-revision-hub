@@ -1095,6 +1095,85 @@
         "Harry S. Truman",
         "Joseph Stalin"
       ]
+    },
+    {
+      "unitId": "industrialisation_and_empire",
+      "lessonIndex": 2,
+      "keyStage": "KS3",
+      "localPack": "solent_hampshire",
+      "format": "global_local_bridge",
+      "slug": "fareham_red_brick_chimneys",
+      "title": "Fareham Red Brick, Clay Pits & Tallboy Chimneys (1780–1914)",
+      "pillTitle": "Fareham Red Brick & Tallboy Chimneys",
+      "subtitle": "How Hampshire clay built the Royal Albert Hall’s facade, Palmerston’s forts, railway viaducts, and smoke-lifting chimney pots across southern Britain.",
+      "readingMinutes": 5,
+      "badge": "Local / National Bridge • c. 1780–1914",
+      "pdfUrl": "/pdfs/fareham_red_brick_chimneys_local_study.pdf",
+      "pdfLabel": "Download 4-Page PDF Pack",
+      "triggerKeywords": [
+        "cheap brick terraces",
+        "porous bricks",
+        "brick-lined interceptor tunnels",
+        "back-to-back"
+      ],
+      "personNames": []
+    },
+    {
+      "unitId": "great_war_part2",
+      "lessonIndex": 0,
+      "keyStage": "KS3",
+      "localPack": "solent_hampshire",
+      "format": "global_local_bridge",
+      "slug": "pompey_pals_stubbington_memorial",
+      "title": "The Pompey Pals & Stubbington War Memorial (1914–1922)",
+      "pillTitle": "Pompey Pals & Stubbington Memorial",
+      "subtitle": "How Portsmouth raised the 14th and 15th Hampshire Battalions in September 1914—and how one village memorial records the Great War’s human cost.",
+      "readingMinutes": 4,
+      "badge": "Solent Local Study • 1914–1922",
+      "triggerKeywords": [
+        "Pals Battalions",
+        "civic comradeship",
+        "train and fight"
+      ],
+      "personNames": []
+    },
+    {
+      "unitId": "monarchy_religion_power",
+      "lessonIndex": 0,
+      "keyStage": "KS3",
+      "localPack": "solent_hampshire",
+      "format": "global_local_bridge",
+      "slug": "titchfield_abbey_dissolution",
+      "title": "Titchfield Abbey to Place House: The Dissolution on the River Meon",
+      "pillTitle": "Titchfield Abbey & Place House (1537)",
+      "subtitle": "How Henry VIII’s secretary turned a dissolved Hampshire abbey into a Tudor mansion—and recycled monastic stone for Solent defences.",
+      "readingMinutes": 4,
+      "badge": "Solent Local Study • 1537–1544",
+      "triggerKeywords": [
+        "Over 800 Catholic monasteries",
+        "Thomas Cromwell",
+        "Act of Supremacy"
+      ],
+      "personNames": []
+    },
+    {
+      "unitId": "water_and_sanitation",
+      "lessonIndex": 1,
+      "keyStage": "KS3",
+      "localPack": "solent_hampshire",
+      "format": "global_local_bridge",
+      "slug": "titchfield_abbey_waterworks",
+      "title": "Titchfield Abbey’s River Channels & Stew Ponds (1232–1537)",
+      "pillTitle": "Titchfield Abbey Waterworks (1232)",
+      "subtitle": "How Hampshire’s Premonstratensian canons engineered clean water, stone drains, and managed fishponds beside the River Meon.",
+      "readingMinutes": 4,
+      "badge": "Solent Local Study • 1232–1537",
+      "triggerKeywords": [
+        "Christchurch Priory",
+        "settling tanks",
+        "diverted streams"
+      ],
+      "personNames": []
     }
   ]
 }

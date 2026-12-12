@@ -241,7 +241,7 @@
         "position": "centre 35%"
       },
       "cover_image": "/images/roman_aqueduct.jpg",
-      "prologue": "In AD 43, Roman legions landed on the shores of Britain, bringing not merely swords and armor, but an engineering revolution. In place of dispersed Celtic roundhouses drawing water from local streams, the conquerors erected stone-walled cities requiring vast volumes of freshwater. Through towering aqueducts, pressurized lead conduits, luxurious public thermae, and flushing latrines, Rome transformed the landscape. But did these monumental hydraulic feats stem from genuine medical understanding, or were they imperial displays of power and prestige?",
+      "prologue": "Before AD 43, Celtic Britons lived in scattered roundhouses where shallow field cesspits rarely fouled clean streams. When Roman conquerors packed thousands of residents into walled cities like Londinium and Eboracum, supplying pure water and drains became urgent to prevent deadly epidemics.",
       "margin_spine": [
         {
           "year": "AD 43",
@@ -2206,7 +2206,7 @@
       "enquiryQuestion": "Did Roman water engineering protect ordinary Britons or showcase imperial luxury?",
       "banner_caption": "The Great Roman Bath and Colonnade at Aquae Sulis (Bath, Somerset, c. AD 70): Fed continuously by geothermal hot springs through lead conduits, showcasing imperial Roman hydraulic engineering in Britain.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "causal_pie",
         "live_lab": true,
@@ -2256,7 +2256,7 @@
         "position": "centre 45%"
       },
       "cover_image": "/images/black_death.jpg",
-      "prologue": "When the Roman legions withdrew in AD 410, their monumental aqueducts and hypocausts fell into ruin. Across medieval Britain, newly expanding boroughs grew rapidly with narrow unpaved alleys, timber-framed houses, and overflowing cesspits. Yet the popular myth of the \"filthy dark ages\" overlooks the remarkable engineering of medieval monasteries like Canterbury and Titchfield, as well as municipal ordinances fining polluters. When the Black Death struck in 1348, wiping out nearly half the population, it exposed the tragic divide between medieval hygiene efforts and the limits of medical understanding. Did medieval public health collapse because town councils lacked the resources to act, or because mistaken medical beliefs like miasma blinded them to the real causes of disease?",
+      "prologue": "By 1200, medieval boroughs packed tall timber houses along muddy lanes without underground sewers, placing shallow wells beside backyard toilets. With butchers, tanners, and dyers fouling local rivers, towns struggled to stop daily trade from poisoning their own water.",
       "margin_spine": [
         {
           "year": "1100",
@@ -2311,13 +2311,13 @@
             "step": 3,
             "para_ref": "[2.3]",
             "date": "c.1165–1300",
-            "title": "Monastic Hydraulics: Canterbury & Titchfield Abbey",
-            "actor": "Monks of Christ Church & Premonstratensian Canons",
+            "title": "Monastic Hydraulics: Canterbury & Medieval Abbeys",
+            "actor": "Monks of Canterbury & Fountains Abbey",
             "tag": "⛪ MONASTIC HYDRAULICS",
             "trigger": "Wealthy monastic foundations engineered private five-stage settling tanks, lead pipes, and fresh spring water conduits feeding lavatorium washing basins.",
             "connective": "Enabled monks to live far healthier, longer lives than townspeople, proving clean water was achievable when funded by religious endowments.",
             "question": "Why did medieval monasteries have much cleaner water than busy towns?",
-            "prose_hash": "ef8ff73678"
+            "prose_hash": "940b713d37"
           },
           {
             "step": 4,
@@ -2424,7 +2424,7 @@
           "bullets": [
             "Settling Tanks & Lead Conduits",
             "Segregated Monastic Cloisters",
-            "Titchfield Abbey Fishponds"
+            "Diverted Streams & Fishponds"
           ],
           "focus_clue": "Why did medieval monasteries have much cleaner water than busy towns?",
           "focusClue": "Why did medieval monasteries have much cleaner water than busy towns?",
@@ -2438,15 +2438,15 @@
               "clue": "Monks lived in segregated monastic cloisters shielded from outside contagion."
             },
             {
-              "term": "Titchfield Abbey Fishponds",
-              "clue": "Local monasteries like Titchfield Abbey fishponds and Canterbury Priory managed advanced fishponds and fresh running conduits."
+              "term": "Diverted Streams & Fishponds",
+              "clue": "Wealthy abbeys like Canterbury Priory and Fountains Abbey built stone toilets over diverted running streams and managed clean freshwater fishponds."
             }
           ],
-          "model_sentence": "Equipped with sophisticated <strong>Settling Tanks & Lead Conduits</strong>, monks lived in <strong>Segregated Monastic Cloisters</strong> sustained by clean freshwater from <strong>Titchfield Abbey Fishponds</strong>.",
-          "title": "Monastic Hydraulics: Canterbury & Titchfield Abbey",
+          "model_sentence": "Equipped with sophisticated <strong>Settling Tanks & Lead Conduits</strong>, monks lived in <strong>Segregated Monastic Cloisters</strong> served by <strong>Diverted Streams & Fishponds</strong>.",
+          "title": "Monastic Hydraulics: Canterbury & Medieval Abbeys",
           "dates": "c.1165–1300",
           "question": "Why did medieval monasteries have much cleaner water than busy towns?",
-          "prose_hash": "ef8ff73678"
+          "prose_hash": "940b713d37"
         },
         {
           "step": 4,
@@ -2778,7 +2778,7 @@
           "act": 3,
           "title": "Monastic Hydraulics: Christchurch Priory and Five Settling Tanks (c.1165)",
           "theme_heading": "Monastic Hydraulics: Christchurch Priory and Five Settling Tanks (c.1165)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Inside high stone walls at Christchurch Priory in Canterbury, Benedictine monks drank far cleaner water than townsfolk outside. Pure hillside spring water flowed through underground lead conduits into the monastery. It passed through five successive settling tanks to trap grit before reaching the kitchens.</p><p class=\"prose-p\">Monks also built stone toilets over diverted streams so running water flushed the latrines clean. In Hampshire, Titchfield Abbey engineered clean fishponds and stone river channels, showing medieval builders could achieve high hygiene when Church wealth paid the cost.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Inside high stone walls at Christchurch Priory in Canterbury, Benedictine monks drank far cleaner water than townsfolk outside. Pure hillside spring water flowed through underground lead conduits into the monastery. It passed through five successive settling tanks to trap grit before reaching the kitchens.</p><p class=\"prose-p\">Monks also built stone toilets over diverted streams so running water flushed the latrines clean. Across England, wealthy abbeys such as Fountains Abbey in Yorkshire engineered stone river channels and clean fishponds. They proved medieval builders could achieve high hygiene when Church wealth paid the cost.</p>",
           "source": {
             "id": "water_l2_src_c",
             "letter": "C",
@@ -2823,7 +2823,7 @@
               "citation": "London Assize of Nuisance, 1301–1431: A Calendar, ed. Helena M. Chew & William Kellaway (London Record Society, 1973), British History Online (UK CDPA 1988 s.30(1ZA), 61 words)."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Inside high stone walls at Christchurch Priory in Canterbury, Benedictine monks drank far cleaner water than townsfolk outside. Pure hillside spring water flowed through underground lead conduits into the monastery. It passed through five successive settling tanks to trap grit before reaching the kitchens.</p><p class=\"prose-p\">Monks also built stone toilets over diverted streams so running water flushed the latrines clean. In Hampshire, Titchfield Abbey engineered clean fishponds and stone river channels, showing medieval builders could achieve high hygiene when Church wealth paid the cost.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Inside high stone walls at Christchurch Priory in Canterbury, Benedictine monks drank far cleaner water than townsfolk outside. Pure hillside spring water flowed through underground lead conduits into the monastery. It passed through five successive settling tanks to trap grit before reaching the kitchens.</p><p class=\"prose-p\">Monks also built stone toilets over diverted streams so running water flushed the latrines clean. Across England, wealthy abbeys such as Fountains Abbey in Yorkshire engineered stone river channels and clean fishponds. They proved medieval builders could achieve high hygiene when Church wealth paid the cost.</p>",
           "image": "/images/ks3_was/was_l2_b2_canterbury_priory_water_tower.jpg",
           "image_alt": "Twelfth-century two-storey Norman stone and flint Water Tower and lavatorium washhouse standing beside the cloister walls of Christ Church Priory at Canterbury Cathedral",
           "caption": "Prior Wibert’s Norman Water Tower (Lavatorium) at Christ Church Priory, Canterbury Cathedral (c. 1160): Clean hilltop spring water passed through five settling tanks before feeding monastic washbasins, kitchens, and running-water latrines."
@@ -3036,8 +3036,8 @@
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
-          "model_answer": "One reason medieval towns suffered worse public health was rapid, unplanned crowding paired with weak local funding. By 1200, growing boroughs like London and Coventry squeezed timber homes beside porous cesspits that leaked into drinking wells, while butchers and tanners fouled rivers. Even with gong farmers, Court Leet fines, and the 1388 Statute of Cambridge, councils lacked tax money and inspectors to enforce cleanliness. Consequently, overcrowding and poor funding explain why town living conditions stayed far worse than in monasteries.\n\nIn contrast, rich Church land gifts and strict religious rules gave monasteries clean water systems. Around 1165, Christchurch Priory in Canterbury piped pure hillside spring water through lead pipes into five settling tanks to trap grit, while diverted streams flushed stone toilets at Titchfield Abbey. Therefore, Church wealth and careful planning explain why monasteries achieved much better public health than medieval towns.",
-          "model": "One reason medieval towns suffered worse public health was rapid, unplanned crowding paired with weak local funding. By 1200, growing boroughs like London and Coventry squeezed timber homes beside porous cesspits that leaked into drinking wells, while butchers and tanners fouled rivers. Even with gong farmers, Court Leet fines, and the 1388 Statute of Cambridge, councils lacked tax money and inspectors to enforce cleanliness. Consequently, overcrowding and poor funding explain why town living conditions stayed far worse than in monasteries.\n\nIn contrast, rich Church land gifts and strict religious rules gave monasteries clean water systems. Around 1165, Christchurch Priory in Canterbury piped pure hillside spring water through lead pipes into five settling tanks to trap grit, while diverted streams flushed stone toilets at Titchfield Abbey. Therefore, Church wealth and careful planning explain why monasteries achieved much better public health than medieval towns.",
+          "model_answer": "One reason medieval towns suffered worse public health was rapid, unplanned crowding paired with weak local funding. By 1200, growing boroughs like London and Coventry squeezed timber homes beside porous cesspits that leaked into drinking wells, while butchers and tanners fouled rivers. Even with gong farmers, Court Leet fines, and the 1388 Statute of Cambridge, councils lacked tax money and inspectors to enforce cleanliness. Consequently, overcrowding and poor funding explain why town living conditions stayed far worse than in monasteries.\n\nIn contrast, rich Church land gifts and strict religious rules gave monasteries clean water systems. Around 1165, Christchurch Priory in Canterbury piped pure hillside spring water through lead pipes into five settling tanks to trap grit, while diverted streams flushed stone toilets at Fountains Abbey. Therefore, Church wealth and careful planning explain why monasteries achieved much better public health than medieval towns.",
+          "model": "One reason medieval towns suffered worse public health was rapid, unplanned crowding paired with weak local funding. By 1200, growing boroughs like London and Coventry squeezed timber homes beside porous cesspits that leaked into drinking wells, while butchers and tanners fouled rivers. Even with gong farmers, Court Leet fines, and the 1388 Statute of Cambridge, councils lacked tax money and inspectors to enforce cleanliness. Consequently, overcrowding and poor funding explain why town living conditions stayed far worse than in monasteries.\n\nIn contrast, rich Church land gifts and strict religious rules gave monasteries clean water systems. Around 1165, Christchurch Priory in Canterbury piped pure hillside spring water through lead pipes into five settling tanks to trap grit, while diverted streams flushed stone toilets at Fountains Abbey. Therefore, Church wealth and careful planning explain why monasteries achieved much better public health than medieval towns.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
@@ -3054,7 +3054,7 @@
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason medieval towns suffered worse public health was rapid, unplanned crowding paired with weak local funding. By 1200, growing boroughs like London and Coventry squeezed timber homes beside porous cesspits that leaked into drinking wells, while butchers and tanners fouled rivers. Even with gong farmers, Court Leet fines, and the 1388 Statute of Cambridge, councils lacked tax money and inspectors to enforce cleanliness. Consequently, overcrowding and poor funding explain why town living conditions stayed far worse than in monasteries.\n\nIn contrast, rich Church land gifts and strict religious rules gave monasteries clean water systems. Around 1165, Christchurch Priory in Canterbury piped pure hillside spring water through lead pipes into five settling tanks to trap grit, while diverted streams flushed stone toilets at Titchfield Abbey. Therefore, Church wealth and careful planning explain why monasteries achieved much better public health than medieval towns.",
+              "text": "One reason medieval towns suffered worse public health was rapid, unplanned crowding paired with weak local funding. By 1200, growing boroughs like London and Coventry squeezed timber homes beside porous cesspits that leaked into drinking wells, while butchers and tanners fouled rivers. Even with gong farmers, Court Leet fines, and the 1388 Statute of Cambridge, councils lacked tax money and inspectors to enforce cleanliness. Consequently, overcrowding and poor funding explain why town living conditions stayed far worse than in monasteries.\n\nIn contrast, rich Church land gifts and strict religious rules gave monasteries clean water systems. Around 1165, Christchurch Priory in Canterbury piped pure hillside spring water through lead pipes into five settling tanks to trap grit, while diverted streams flushed stone toilets at Fountains Abbey. Therefore, Church wealth and careful planning explain why monasteries achieved much better public health than medieval towns.",
               "verdict": "Balances urban crowding and weak funding against monastic wealth and hydraulic planning, finishing both PEEL paragraphs with explicit question links."
             }
           }
@@ -3162,7 +3162,7 @@
           },
           {
             "misconception": "Nobody in medieval England knew how to engineer clean piped water after the Romans left.",
-            "correction": "Monasteries such as Christ Church Priory in Canterbury (c. 1165, Source C) and Titchfield Abbey (Source B) engineered sophisticated lead conduits, five successive settling tanks, and running-water latrines."
+            "correction": "Monasteries such as Christ Church Priory in Canterbury (c. 1165, Source C) and Fountains Abbey in Yorkshire engineered sophisticated lead conduits, five successive settling tanks, and running-water latrines."
           },
           {
             "misconception": "Because medieval doctors blamed miasma and the stars for the 1348 Black Death, town councils took no practical action.",
@@ -3326,7 +3326,7 @@
           "question": "At which famous English priory was a sophisticated waterworks map drawn in c.1165?",
           "options": [
             "Christ Church Priory, Canterbury",
-            "Titchfield Abbey",
+            "Fountains Abbey",
             "Battle Abbey",
             "Waverley Abbey"
           ],
@@ -3371,16 +3371,17 @@
           "a": "A reredorter"
         },
         {
-          "question": "Which local abbey in Hampshire engineered fishponds and river diversions for clean water?",
+          "question": "How did wealthy medieval monasteries like Christ Church Priory and Fountains Abbey keep their stone toilets clean?",
           "options": [
-            "Netley Castle",
-            "Titchfield Abbey",
-            "Portchester Castle",
-            "Winchester College"
+            "They built stone latrines over diverted running streams to flush waste away",
+            "They banned all toilets inside monastery stone walls",
+            "They pumped chlorinated chemicals through iron steam engines",
+            "They dumped waste directly into their own kitchen wells"
           ],
-          "answer": "Titchfield Abbey",
-          "q": "Which local abbey in Hampshire engineered fishponds and river diversions for clean water?",
-          "a": "Titchfield Abbey"
+          "answer": "They built stone latrines over diverted running streams to flush waste away",
+          "q": "How did wealthy medieval monasteries like Christ Church Priory and Fountains Abbey keep their stone toilets clean?",
+          "a": "They built stone latrines over diverted running streams to flush waste away",
+          "explanation": "Wealthy monasteries diverted fresh running streams beneath stone latrines and engineered stone channels and clean fishponds, proving high medieval hygiene was possible when Church wealth paid the cost."
         },
         {
           "question": "In what year did the Black Death arrive in England?",
@@ -3601,17 +3602,17 @@
         },
         {
           "stage": 3,
-          "question": "Which local abbey in Hampshire engineered fishponds and river diversions for clean water?",
-          "q": "Which local abbey in Hampshire engineered fishponds and river diversions for clean water?",
+          "question": "How did wealthy medieval monasteries like Christ Church Priory and Fountains Abbey keep their stone toilets clean?",
+          "q": "How did wealthy medieval monasteries like Christ Church Priory and Fountains Abbey keep their stone toilets clean?",
           "options": [
-            "Netley Castle",
-            "Portchester Castle",
-            "Winchester College",
-            "Titchfield Abbey"
+            "They built stone latrines over diverted running streams to flush waste away",
+            "They banned all toilets inside monastery stone walls",
+            "They pumped chlorinated chemicals through iron steam engines",
+            "They dumped waste directly into their own kitchen wells"
           ],
-          "answer": "Titchfield Abbey",
-          "a": "Titchfield Abbey",
-          "explanation": "Establishments like Titchfield Abbey fishponds and Canterbury Priory managed advanced fisheries and clean running conduits, combining immense monastic wealth with technical literacy."
+          "answer": "They built stone latrines over diverted running streams to flush waste away",
+          "a": "They built stone latrines over diverted running streams to flush waste away",
+          "explanation": "Wealthy monasteries diverted fresh running streams beneath stone latrines and engineered stone channels and clean fishponds, proving high medieval hygiene was possible when Church wealth paid the cost."
         },
         {
           "stage": 3,
@@ -3747,7 +3748,7 @@
           ],
           "answer": "Church wealth funded hillside spring pipes, clean fishponds, and stone river channels",
           "a": "Church wealth funded hillside spring pipes, clean fishponds, and stone river channels",
-          "explanation": "Unlike cash-strapped boroughs lacking full-time inspectors, rich abbeys like Canterbury and Titchfield could afford closed spring systems and engineered drainage."
+          "explanation": "Unlike cash-strapped boroughs lacking full-time inspectors, rich abbeys like Canterbury and Fountains Abbey could afford closed spring systems and engineered drainage."
         },
         {
           "stage": 5,
@@ -3898,7 +3899,7 @@
         "topicLabel": "Enquiry 2: Medieval Towns, Monasteries & The Black Death (1100–1388)",
         "title": "Why Did Public Health Decline During the Middle Ages?",
         "spokenTitle": "Why did public health decline during the Middle Ages?",
-        "thumbUrl": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
+        "thumbUrl": "/images/ks3_was/was_l2_b2_canterbury_priory_water_tower.jpg",
         "provenanceNote": "Trinity College Cambridge, The National Archives UK, British Library & Historic England Archive (Zero AI Imagery)",
         "bridges": [
           "Dirty Trades",
@@ -4060,7 +4061,7 @@
             "isOutcome": true,
             "heading": "People Hated Dirt, Lacked Cash",
             "date": "By 1400",
-            "img": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
+            "img": "/images/ks3_was/was_l2_b2_canterbury_priory_water_tower.jpg",
             "mode": "landscape",
             "pos": "centre 45%",
             "stat": "Small Councils Lacked Taxes, Pumps & Pipes",
@@ -4094,7 +4095,7 @@
       "enquiryQuestion": "Why did medieval towns struggle so badly to keep streets and water clean?",
       "banner_caption": "Giuseppe Maria Crespi, Blessed Bernardo Tolomei Visiting Victims of the 1348 Plague (c. 1735): Depicting monastic charity amid the catastrophic Black Death pandemic that killed up to half of Europe’s population.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "historiography_spectrum",
         "live_lab": false,
@@ -4137,7 +4138,7 @@
         "position": "centre 48%"
       },
       "cover_image": "/images/harington_toilet.jpg",
-      "prologue": "Between 1500 and 1700, England underwent a staggering demographic surge. London exploded from 60,000 residents into a bustling metropolis of over half a million souls, packing families into cantilevered wooden tenements. In 1596, Sir John Harington invented the world's first flush toilet for Queen Elizabeth I—yet without running water networks, it remained an isolated palace curiosity. When Samuel Pepys stepped into his basement in 1660 only to find his neighbour's overflowing cesspit seeping through the wall, he documented the daily reality of early modern hygiene. When the Great Plague of 1665 struck, Londoners still turned to smoking tobacco and painting red crosses on doors, trapped between Renaissance innovation and medieval squalor. Why did rapid urban population growth make Early Modern towns filthier, and why did brilliant inventions like the flushing toilet fail to improve public health?",
+      "prologue": "Between 1500 and 1700, England’s population doubled as migrants crowded Tudor and Stuart London past half a million people. While leaky elm-trunk pipes carried water beneath overflowing cesspits, even clever palace inventions struggled to reach narrow alleys.",
       "margin_spine": [
         {
           "year": "1500",
@@ -4464,7 +4465,7 @@
             "tier": "schema",
             "question": "Why could wealthy medieval monasteries keep far cleaner water than crowded town boroughs?",
             "answer": "Church wealth funded hillside spring pipes, clean fishponds, and stone river channels",
-            "explanation": "Unlike cash-strapped boroughs lacking full-time inspectors, rich abbeys like Canterbury and Titchfield could afford closed spring systems and engineered drainage."
+            "explanation": "Unlike cash-strapped boroughs lacking full-time inspectors, rich abbeys like Canterbury and Fountains Abbey could afford closed spring systems and engineered drainage."
           }
         ]
       },
@@ -5959,7 +5960,7 @@
       "enquiryQuestion": "Why did rapid growth make Tudor and Stuart London filthier and deadlier?",
       "banner_caption": "Wenceslaus Hollar, Long View of London from Bankside (1647): Showing the densely packed gabled timber and brick tenements crowding the north bank of the River Thames between Blackfriars and Baynard’s Castle before the 1665 Plague and 1666 Fire.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -6014,7 +6015,7 @@
         "position": "centre 48%"
       },
       "cover_image": "/images/ks3_was/was_l4_s3_father_thames_punch_1858.jpg",
-      "prologue": "Between 1780 and 1858, the Industrial Revolution catapulted Britain into the modern era, but at a horrifying human cost. Millions of rural labourers flooded into factory boomtowns like Manchester, Leeds, and London, crammed into unventilated back-to-back slums where cesspools overflowed into drinking wells. When Asiatic cholera struck in 1831, the medical establishment was helpless, trapped by ancient miasma beliefs. Even when Edwin Chadwick proved in 1842 that filth caused disease and poverty, Victorian politicians clung to laissez-faire inaction. It took the terrifying heatwave of June 1858—the Great Stink—when the raw sewage of three million Londoners fermenting in the Thames threatened Parliament itself, to finally force the government to act and commission Sir Joseph Bazalgette’s brick revolution. Did the British government commission Sir Joseph Bazalgette’s sewer network out of compassion for the working class, or out of terror when the Great Stink reached the Palace of Westminster?",
+      "prologue": "By 1850, booming factory cities packed sixty people around a single courtyard privy, cutting Manchester’s working-class life span to nineteen years. Even as sewage poisoned street pumps, fierce debate raged over whether Parliament had any duty to intervene.",
       "did_you_know": "During the Great Stink of June 1858, Members of Parliament soaked their window curtains in chloride of lime to neutralize the river stench, but MPs still fled the committee rooms clutching handkerchiefs over their noses!",
       "do_now": {
         "type": "questions",
@@ -7574,7 +7575,7 @@
       "enquiryQuestion": "How did cholera and the 1858 ‘Great Stink’ force London to build sewers?",
       "banner_caption": "Section of the Thames Embankment Showing Sir Joseph Bazalgette’s Low-Level Intercepting Sewer (The Illustrated London News, 1867): Built after the 1858 Great Stink to carry London’s sewage eastward away from central drinking supplies.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "living_graph",
         "live_lab": true,
@@ -7643,7 +7644,7 @@
         "position": "centre 38%"
       },
       "cover_image": "/images/john_snow.jpg",
-      "prologue": "Between 1854 and 1884, a scientific revolution shattered centuries of medical ignorance. In September 1854, when Asiatic cholera struck Soho, Dr John Snow mapped every death around the Broad Street pump, deducing that cholera was waterborne long before bacteria could be seen. Though the medical establishment stubbornly defended miasma dogma, French chemist Louis Pasteur proved in 1861 that microscopic germs caused fermentation and disease. German microbiologist Robert Koch isolated Vibrio cholerae in 1884, providing undeniable laboratory proof. Armed with scientific certainty and galvanised by expanding working-class voting power, Disraeli’s government passed the landmark Public Health Act of 1875—compelling local councils to provide clean water, covered drainage, and sanitary inspections, permanently defeating epidemic cholera in Britain. Was epidemic cholera finally defeated by Dr John Snow’s epidemiological detective work, Pasteur’s Germ Theory, or the compulsory powers of the 1875 Public Health Act?",
+      "prologue": "In late August 1854, cholera killed over five hundred people within ten days around Soho’s Broad Street while senior doctors blamed poisonous miasma vapours. Rejecting medical orthodoxy, local physician Dr John Snow set out to trace the real killer hiding in plain sight.",
       "did_you_know": "When Dr John Snow presented his Soho spot map to the St James Parish Guardians on 7 September 1854, they reluctantly agreed to remove the pump handle the next day. The outbreak plummeted almost immediately!",
       "do_now": {
         "type": "questions",
@@ -9324,7 +9325,7 @@
       "enquiryQuestion": "How did science and government laws finally defeat water-borne cholera?",
       "banner_caption": "William Heath, \"Monster Soup Commonly Called Thames Water\" (1828, Wellcome Collection): Satirical print exposing the invisible sewage filth pumped into London homes decades before Dr John Snow and Louis Pasteur proved waterborne germs.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "weighing_pyramid",
         "live_lab": false,
@@ -9361,7 +9362,7 @@
         "position": "centre 42%"
       },
       "cover_image": "/images/water_local_eastney_opt.jpg",
-      "prologue": "Welcome to your Summative Assessment Masterclass! In this workshop, you will prepare for your 30-minute formal assessment: \"Explain why there was rapid progress in Public Health 1800–1900?\". You will write three developed PEEL paragraphs explaining how scientific investigation (Dr John Snow), civil engineering (Sir Joseph Bazalgette), laboratory microbiology (Louis Pasteur), and compulsory government legislation (the 1875 Public Health Act) transformed British public health from deadly squalor into modern sanitary safety. Over half term, you are permitted to prepare ONE single sheet of A4 lined paper containing bullet points, mind maps, statistics, and dates to bring directly into the assessment room! How will you combine evidence of scientific investigation, civil engineering, and government legislation to construct a compelling historical explanation?",
+      "prologue": "In 1800, Britain’s factory boomtowns were deadly slums where private firms pumped brown river water and half of urban infants died young. Explaining how clean piped water and sewers transformed cities by 1900 is your challenge in this thirty-minute assessment.",
       "did_you_know": "The 1875 Public Health Act was 150 pages long and contained 343 individual sections, establishing the framework for modern environmental health that still protects Britain today!",
       "assessment_notice": {
         "title": "Year 7 November Formal Assessment Timetable & Rules",
@@ -10437,7 +10438,7 @@
           "question": "Which Soho workplace provided a vital negative anomaly for Dr John Snow because its workers drank beer and suffered zero deaths?",
           "q": "Which Soho workplace provided a vital negative anomaly for Dr John Snow because its workers drank beer and suffered zero deaths?",
           "options": [
-            "Titchfield Abbey",
+            "Fountains Abbey",
             "Silvertown munitions works",
             "The Lion Brewery",
             "Richmond Palace"
@@ -10848,7 +10849,7 @@
       "enquiryQuestion": "Why was there rapid progress in public health between 1800 and 1900?",
       "banner_caption": "Opening of the Southern Embankment of the Thames at Lambeth (The Illustrated London News, 1869): Celebrating the monumental civil-engineering and sanitary transformation of Victorian London between 1858 and 1875.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "spine_mode": "thematic"
     }
   ],

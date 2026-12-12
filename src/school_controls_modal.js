@@ -8,6 +8,7 @@
 import { CANONICAL_COURSES } from './mobile_app_shell.js';
 import {
   ARCADE_GAME_CATALOG_META,
+  LOCAL_HISTORY_PACKS_CATALOG,
   getActiveSchoolSlug,
   getActiveSchoolConfig,
   getSavedSchoolStaffSession,
@@ -53,7 +54,7 @@ function escHtml(str) {
 }
 
 function getSchoolPreviewUrl(slug) {
-  if (typeof window === 'undefined') return `https://${slug}.historyrevisionhub.co.uk`;
+  if (typeof window === 'undefined') return `https://${slug}.historystep.co.uk`;
   const host = window.location.hostname || '';
   if (host === 'localhost' || host === '127.0.0.1') {
     const u = new URL(window.location.href);
@@ -65,8 +66,8 @@ function getSchoolPreviewUrl(slug) {
     return u.toString();
   }
   return slug === 'default'
-    ? 'https://historyrevisionhub.co.uk'
-    : `https://${slug}.historyrevisionhub.co.uk`;
+    ? 'https://historystep.co.uk'
+    : `https://${slug}.historystep.co.uk`;
 }
 
 function getInitialModalSlug() {
@@ -131,7 +132,7 @@ export async function openSchoolControlsModal() {
     overlay.style.padding = '16px';
     const slug = getActiveSchoolSlug();
     const hostHint =
-      slug === 'default' ? 'historyrevisionhub.co.uk' : `${slug}.historyrevisionhub.co.uk`;
+      slug === 'default' ? 'historystep.co.uk' : `${slug}.historystep.co.uk`;
 
     overlay.innerHTML = `
       <div style="background:#ffffff;color:#0f172a;border-radius:16px;max-width:440px;width:100%;padding:26px 24px;box-shadow:0 24px 56px rgba(0,0,0,0.34);border:1px solid #e2e8f0;">
@@ -204,6 +205,9 @@ export async function openSchoolControlsModal() {
     const allowedGameSet = Array.isArray(cfg.allowedGames)
       ? new Set(cfg.allowedGames)
       : new Set(ARCADE_GAME_CATALOG_META.map((g) => g.id));
+    const localPackSet = Array.isArray(cfg.localHistoryPacks)
+      ? new Set(cfg.localHistoryPacks)
+      : new Set();
 
     const schoolSwitcherHtml =
       isSuper && modalState.schoolsList.length > 0
@@ -229,6 +233,22 @@ export async function openSchoolControlsModal() {
       <label style="display:flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid #e2e8f0;border-radius:8px;background:#f8fafc;cursor:pointer;font-size:0.82rem;font-weight:600;">
         <input type="checkbox" class="hh-sc-game-cb" value="${escHtml(g.id)}" ${allowedGameSet.has(g.id) ? 'checked' : ''} style="width:16px;height:16px;accent-color:#2563eb;" />
         <span>${g.emoji} ${escHtml(g.title)}</span>
+      </label>
+    `,
+    ).join('');
+
+    const localPacksRowsHtml = LOCAL_HISTORY_PACKS_CATALOG.map(
+      (pack) => `
+      <label style="display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1.5px solid ${localPackSet.has(pack.id) ? '#86efac' : '#cbd5e1'};border-radius:10px;background:${localPackSet.has(pack.id) ? '#f0fdf4' : '#f8fafc'};cursor:pointer;">
+        <input type="checkbox" class="hh-sc-local-pack-cb" value="${escHtml(pack.id)}" ${localPackSet.has(pack.id) ? 'checked' : ''} style="margin-top:3px;width:17px;height:17px;accent-color:#059669;flex-shrink:0;" />
+        <span style="display:block;">
+          <strong style="display:inline-flex;align-items:center;gap:6px;font-size:0.85rem;color:#0f172a;">
+            <span>${pack.emoji}</span>
+            <span>${escHtml(pack.title)}</span>
+            <span style="font-size:0.7rem;font-weight:700;padding:1px 7px;border-radius:999px;background:#dcfce7;color:#166534;">${escHtml(pack.regionLabel)}</span>
+          </strong>
+          <span style="display:block;font-size:0.76rem;color:#475569;line-height:1.4;margin-top:3px;">${escHtml(pack.description)}</span>
+        </span>
       </label>
     `,
     ).join('');
@@ -304,11 +324,27 @@ export async function openSchoolControlsModal() {
           </div>
         </section>
 
+        <!-- Section B2: Regional Local History Packs (Go Deeper) -->
+        <section style="border:1px solid #e2e8f0;border-radius:12px;padding:14px;background:#ffffff;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <h4 style="margin:0;font-size:0.88rem;font-weight:800;color:#0f172a;">3. Regional Local History Packs (Go Deeper)</h4>
+            <span id="hh-sc-local-packs-pill" style="font-size:0.72rem;font-weight:700;background:${localPackSet.size > 0 ? '#ecfdf5' : '#f1f5f9'};color:${localPackSet.size > 0 ? '#047857' : '#475569'};border:1px solid ${localPackSet.size > 0 ? '#a7f3d0' : '#cbd5e1'};padding:2px 9px;border-radius:999px;">
+              ${localPackSet.size > 0 ? `${localPackSet.size} Regional Pack Active` : 'National Core Only (0 Local Packs)'}
+            </span>
+          </div>
+          <p style="margin:0 0 10px 0;font-size:0.77rem;color:#64748b;line-height:1.45;">
+            Toggle regional <strong>Go Deeper</strong> case studies ON for your local area or OFF for a 100% national view. Works immediately on the main site and transfers automatically to school subdomains.
+          </p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px;">
+            ${localPacksRowsHtml}
+          </div>
+        </section>
+
         <!-- Section C: Visible Courses -->
         <section style="border:1px solid #e2e8f0;border-radius:12px;padding:14px;background:#f8fafc;">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-              <h4 style="margin:0;font-size:0.88rem;font-weight:800;color:#0f172a;">3. Visible Courses &amp; Units</h4>
+              <h4 style="margin:0;font-size:0.88rem;font-weight:800;color:#0f172a;">4. Visible Courses &amp; Units</h4>
               <span id="hh-sc-unit-counter" style="font-size:0.74rem;font-weight:700;background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;padding:2px 8px;border-radius:999px;"></span>
             </div>
             <button type="button" id="hh-sc-units-all" style="padding:4px 10px;font-size:0.74rem;font-weight:700;background:#0f172a;color:#fff;border:none;border-radius:7px;cursor:pointer;">Enable All ${CANONICAL_COURSES.length} Courses</button>
@@ -318,7 +354,7 @@ export async function openSchoolControlsModal() {
 
         <!-- Section D: Access & Keys -->
         <section style="border:1px solid #e2e8f0;border-radius:12px;padding:14px;background:#ffffff;">
-          <h4 style="margin:0 0 10px 0;font-size:0.88rem;font-weight:800;color:#0f172a;">4. Pupil Access Code &amp; Staff Key</h4>
+          <h4 style="margin:0 0 10px 0;font-size:0.88rem;font-weight:800;color:#0f172a;">5. Pupil Access Code &amp; Staff Key</h4>
           <label style="display:flex;align-items:flex-start;gap:9px;margin-bottom:10px;cursor:pointer;font-size:0.83rem;">
             <input type="checkbox" id="hh-sc-require-code" ${cfg.requireAccessCode ? 'checked' : ''} style="margin-top:2px;width:16px;height:16px;accent-color:#2563eb;" />
             <span>
@@ -361,6 +397,9 @@ export async function openSchoolControlsModal() {
       .map((s) => {
         const unitCountLabel =
           s.enabledUnitsCount === null ? 'All courses' : `${s.enabledUnitsCount} courses`;
+        const localPacksCount = Array.isArray(s.localHistoryPacks) ? s.localHistoryPacks.length : 0;
+        const localPackLabel =
+          localPacksCount > 0 ? `${localPacksCount} Local Pack${localPacksCount > 1 ? 's' : ''}` : 'National Only';
         const canDelete = s.slug !== 'default' && s.slug !== 'demo';
         const previewUrl = getSchoolPreviewUrl(s.slug);
         return `
@@ -368,7 +407,7 @@ export async function openSchoolControlsModal() {
             <div style="min-width:200px;flex:1;">
               <div style="font-weight:800;font-size:0.92rem;color:#0f172a;">${escHtml(s.schoolName)}</div>
               <div style="font-size:0.75rem;color:#64748b;margin-top:2px;">
-                <code>${escHtml(s.slug)}</code> &bull; ${escHtml(unitCountLabel)} &bull; Games ${s.gamesHubEnabled ? 'ON' : 'OFF'} &bull; ${s.requireAccessCode ? 'Code Locked' : 'Open'}
+                <code>${escHtml(s.slug)}</code> &bull; ${escHtml(unitCountLabel)} &bull; ${escHtml(localPackLabel)} &bull; Games ${s.gamesHubEnabled ? 'ON' : 'OFF'} &bull; ${s.requireAccessCode ? 'Code Locked' : 'Open'}
               </div>
             </div>
             <div style="display:flex;gap:6px;flex-wrap:wrap;">
@@ -424,8 +463,8 @@ export async function openSchoolControlsModal() {
     const cfg = modalState.config || getActiveSchoolConfig();
     const slugBadge =
       modalState.editingSlug === 'default'
-        ? 'historyrevisionhub.co.uk'
-        : `${modalState.editingSlug}.historyrevisionhub.co.uk`;
+        ? 'historystep.co.uk'
+        : `${modalState.editingSlug}.historystep.co.uk`;
 
     overlay.innerHTML = `
       <div style="background:#f1f5f9;color:#0f172a;border-radius:0;max-width:none;width:100%;height:100%;max-height:none;display:flex;flex-direction:column;border:none;overflow:hidden;">
@@ -537,6 +576,27 @@ export async function openSchoolControlsModal() {
       overlay.querySelectorAll('.hh-sc-game-cb').forEach((cb) => (cb.checked = false));
     });
 
+    overlay.querySelectorAll('.hh-sc-local-pack-cb').forEach((cb) => {
+      cb.addEventListener('change', () => {
+        const lbl = cb.closest('label');
+        if (lbl) {
+          lbl.style.borderColor = cb.checked ? '#86efac' : '#cbd5e1';
+          lbl.style.background = cb.checked ? '#f0fdf4' : '#f8fafc';
+        }
+        const pill = overlay.querySelector('#hh-sc-local-packs-pill');
+        if (pill) {
+          const cnt = overlay.querySelectorAll('.hh-sc-local-pack-cb:checked').length;
+          pill.textContent =
+            cnt > 0
+              ? `${cnt} Regional Pack${cnt > 1 ? 's' : ''} Active`
+              : 'National Core Only (0 Local Packs)';
+          pill.style.background = cnt > 0 ? '#ecfdf5' : '#f1f5f9';
+          pill.style.color = cnt > 0 ? '#047857' : '#475569';
+          pill.style.borderColor = cnt > 0 ? '#a7f3d0' : '#cbd5e1';
+        }
+      });
+    });
+
     overlay.querySelector('#hh-sc-units-all')?.addEventListener('click', () => {
       overlay.querySelectorAll('.hh-sc-unit-cb').forEach((cb) => (cb.checked = true));
       updateUnitCounter();
@@ -585,6 +645,10 @@ export async function openSchoolControlsModal() {
       const checkedGames = allGameCbs.filter((cb) => cb.checked).map((cb) => cb.value);
       const allowedGames = checkedGames.length === allGameCbs.length ? null : checkedGames;
 
+      const localHistoryPacks = Array.from(
+        overlay.querySelectorAll('.hh-sc-local-pack-cb:checked'),
+      ).map((cb) => cb.value);
+
       const patch = {
         schoolName: overlay.querySelector('#hh-sc-school-name')?.value?.trim() || 'The History Department',
         enabledUnits,
@@ -592,6 +656,7 @@ export async function openSchoolControlsModal() {
         allowedGames,
         escapeRoomsEnabled: Boolean(overlay.querySelector('#hh-sc-escape-rooms')?.checked),
         chessClubEnabled: Boolean(overlay.querySelector('#hh-sc-chess-club')?.checked),
+        localHistoryPacks,
         requireAccessCode: Boolean(overlay.querySelector('#hh-sc-require-code')?.checked),
       };
 

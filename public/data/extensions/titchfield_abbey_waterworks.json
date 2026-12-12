@@ -1,0 +1,97 @@
+{
+  "slug": "titchfield_abbey_waterworks",
+  "unitId": "water_and_sanitation",
+  "lessonIndex": 1,
+  "keyStage": "KS3",
+  "keyStageLabel": "Key Stage 3 Local History Extension",
+  "localPack": "solent_hampshire",
+  "format": "global_local_bridge",
+  "badge": "Solent Local Study • 1232–1537",
+  "readingMinutes": 4,
+  "title": "Titchfield Abbey’s River Channels & Stew Ponds (1232–1537)",
+  "subtitle": "How Hampshire’s Premonstratensian canons engineered clean water, stone drains, and managed fishponds beside the River Meon.",
+  "hookLabel": "01 • Medieval Engineering on the Meon",
+  "mysteryHook": "Many people imagine medieval Britain as hopelessly filthy—yet just a few miles from crowded coastal ports, monks at Titchfield Abbey engineered stone water channels and managed freshwater fishponds beside the River Meon. Like Christ Church Priory in Canterbury and Fountains Abbey in Yorkshire, they proved medieval builders knew how to keep water clean.",
+  "pipelineEyebrow": "Monastic Hydraulics on Your Doorstep",
+  "pipelineHeading": "How Titchfield Abbey Managed Clean Water Beside the River Meon",
+  "pipelineHelperNote": "Trace each stage below to compare Hampshire’s medieval abbey waterworks with busy medieval market boroughs.",
+  "supplyChainNodes": [
+    {
+      "step": "Stage 1",
+      "location": "River Meon Valley • Founded 1232",
+      "title": "Diverting Fresh Chalk-Stream Water",
+      "detail": "Founded by Peter des Roches, Bishop of Winchester, Titchfield’s canons chose a valley beside the chalk-fed River Meon so gravity could feed clean running water straight through the abbey precinct.",
+      "globalLink": "Medieval religious orders across England carefully selected river valleys so flowing water could power mills, kitchens, and sanitation."
+    },
+    {
+      "step": "Stage 2",
+      "location": "Titchfield Stew Ponds",
+      "title": "Managed Freshwater Fishponds",
+      "detail": "Because religious rules banned meat on fast days, the abbey dug controlled fishponds ('stew ponds') supplied by clean channelled water—keeping fresh protein on hand without stagnant swamp filth.",
+      "globalLink": "Clean fishponds and separate fresh conduits gave monasteries reliable diets and far cleaner drinking water than crowded borough streets."
+    },
+    {
+      "step": "Stage 3",
+      "location": "Cloister & Stone Drains",
+      "title": "Flushed Latrines & Separate Cloisters",
+      "detail": "Stone drainage channels carried waste downstream below the abbey’s kitchens and washbasins, while high precinct walls separated the canons from crowded market-town trades like tanning and butchery.",
+      "globalLink": "Just like Canterbury’s five settling tanks, Titchfield shows medieval hygiene failed in towns not from ignorance, but from poverty and crowding."
+    }
+  ],
+  "scaleComparison": {
+    "eyebrow": "Monastery vs Market Borough",
+    "heading": "Why Abbeys Stayed Cleaner Than Medieval Towns",
+    "beforeBtnLabel": "Crowded Borough",
+    "afterBtnLabel": "Titchfield Abbey",
+    "beforeLabel": "Medieval Market Borough",
+    "beforeStat": "Cesspits & Gutters",
+    "beforeNote": "Crowded towns lacked central taxation, so leather tanners, butchers, and household privies polluted shared lanes and wells.",
+    "afterLabel": "Titchfield Abbey Precinct",
+    "afterStat": "Chalk-Stream Channels",
+    "afterNote": "Endowed Church wealth funded stone channels, clean fishponds, and downstream flushing latrines isolated from urban crowding.",
+    "takeaway": "Comparing Titchfield Abbey with Winchester’s 1421 Court Leet fines proves medieval people understood clean water—wealth decided who could afford it."
+  },
+  "localTrace": {
+    "siteName": "Titchfield Abbey Ruins & Meon Valley Water Channels",
+    "location": "Titchfield, Hampshire (English Heritage Grade I)",
+    "whatSurvives": "Walk around the ruined medieval cloister walls at Titchfield Abbey and inspect the low-lying Meon Valley meadow contours where the abbey’s historic stew ponds and water channels once operated.",
+    "archiveNote": "English Heritage Architectural Survey & Victoria County History of Hampshire"
+  },
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Testing the 'Filthy Middle Ages' Myth",
+    "question": "What does Titchfield Abbey’s hydraulic engineering prove most clearly about medieval public health?",
+    "options": [
+      {
+        "label": "Wealth, Not Ignorance, Divided Hygiene",
+        "summary": "Medieval builders knew how to engineer clean channels and flushed drains—only rich abbeys could afford to build them.",
+        "insight": "Pairing Titchfield Abbey with Canterbury and Fountains Abbey dismantles the lazy stereotype of the 'filthy Dark Ages.'"
+      },
+      {
+        "label": "Geography Mattered as Much as Law",
+        "summary": "Siting an abbey beside a clean chalk stream like the River Meon made gravity-fed flushing possible without steam pumps.",
+        "insight": "Unlike cramped hilltop or walled boroughs, rural valley monasteries designed their whole floor plan around clean water flow."
+      },
+      {
+        "label": "Separation Protected Monks From Towns",
+        "summary": "High precinct walls kept noisy, polluting crafts like tanning and butchery safely away from monastic drinking water.",
+        "insight": "Even without knowing germ theory, monastic rules on cleanliness and separation sharply reduced waterborne sickness."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Titchfield Abbey History & Monastic Plan",
+      "archiveOrMuseum": "English Heritage Official Guide",
+      "note": "Explore the medieval Premonstratensian abbey layout, cloister, and Meon Valley setting founded in 1232.",
+      "url": "https://www.english-heritage.org.uk/visit/places/titchfield-abbey/history/"
+    },
+    {
+      "title": "Fountains Abbey Watermill & Medieval Drainage",
+      "archiveOrMuseum": "National Trust (UNESCO World Heritage Site)",
+      "note": "Compare Hampshire’s Titchfield Abbey with Yorkshire’s vast Cistercian water engineering along the River Skell.",
+      "url": "https://www.nationaltrust.org.uk/visit/yorkshire/fountains-abbey-and-studley-royal-water-garden"
+    }
+  ],
+  "provenanceNote": "Grounded in English Heritage surveys, Victoria County History of Hampshire & medieval monastic archaeology"
+}

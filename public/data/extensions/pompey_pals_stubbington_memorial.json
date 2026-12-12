@@ -1,0 +1,97 @@
+{
+  "slug": "pompey_pals_stubbington_memorial",
+  "unitId": "great_war_part2",
+  "lessonIndex": 0,
+  "keyStage": "KS3",
+  "keyStageLabel": "Key Stage 3 Local History Extension",
+  "localPack": "solent_hampshire",
+  "format": "global_local_bridge",
+  "badge": "Solent Local Study • 1914–1922",
+  "readingMinutes": 4,
+  "title": "The Pompey Pals & Stubbington War Memorial (1914–1922)",
+  "subtitle": "How Portsmouth raised the 14th and 15th Hampshire Battalions in September 1914—and how one village memorial records the Great War’s human cost.",
+  "hookLabel": "01 • National War, Local Streets",
+  "mysteryHook": "Across Britain in autumn 1914, hundreds of thousands of young men enlisted alongside mates from their own streets and workplaces. On the south coast, long queues formed at Portsmouth Guildhall to join the 'Pompey Pals'—yet by 1922, small Hampshire villages like Stubbington were erecting permanent memorials to neighbours who never returned.",
+  "pipelineEyebrow": "From Solent Enlistment to Remembrance",
+  "pipelineHeading": "How Britain’s Volunteer Wave Shaped Solent Communities (1914–1922)",
+  "pipelineHelperNote": "Trace each stage below to connect Britain’s national Pals Battalion movement to Portsmouth and Stubbington.",
+  "supplyChainNodes": [
+    {
+      "step": "Stage 1",
+      "location": "Portsmouth Guildhall • Sept 1914",
+      "title": "Raising the 14th & 15th Hampshires",
+      "detail": "Dockyard apprentices, clerks, tram drivers, and sportsmen queued at Portsmouth Guildhall to enlist together in the 14th and 15th Battalions of the Hampshire Regiment—proudly nicknamed the 'Pompey Pals.'",
+      "globalLink": "Portsmouth mirrored industrial towns across Britain—from Accrington and Bradford to Salford—where civic pride drove mass voluntary enlistment."
+    },
+    {
+      "step": "Stage 2",
+      "location": "The Western Front • 1916–1918",
+      "title": "Morale and Community Risk",
+      "detail": "Fighting beside friends and neighbours boosted morale during training and under fire. Yet packing local men into the same battalions meant one day’s heavy assault could shatter multiple families on the same street.",
+      "globalLink": "After devastating 1916 Pals losses nationwide, Britain’s army stopped forming tightly grouped neighbourhood battalions and shifted to conscription."
+    },
+    {
+      "step": "Stage 3",
+      "location": "Stubbington Green • 1922",
+      "title": "Remembering the Lost at Home",
+      "detail": "Built in 1922 over the old village pump on Stubbington Green, the timber-sheltered war memorial was designed by the mother of the only woman commemorated on it—preserving every fallen villager’s name.",
+      "globalLink": "Thousands of parish memorials erected across Britain between 1919 and 1925 turned private family grief into permanent public history."
+    }
+  ],
+  "scaleComparison": {
+    "eyebrow": "Voluntary Pride vs Industrial War",
+    "heading": "Why Pals Battalions Were Both a Triumph and a Tragedy",
+    "beforeBtnLabel": "Sept 1914: Enlistment Wave",
+    "afterBtnLabel": "1916–1922: Community Impact",
+    "beforeLabel": "Civic Recruitment (1914)",
+    "beforeStat": "14th & 15th Hants",
+    "beforeNote": "Municipal backing at Portsmouth Guildhall turned local pride into two full volunteer battalions within weeks.",
+    "afterLabel": "Village Memorial (1922)",
+    "afterStat": "Permanent Grief",
+    "afterNote": "By 1922, memorials like Stubbington’s over the village green pump marked how deeply industrial warfare struck even quiet rural parishes.",
+    "takeaway": "Local Hampshire stories show why Pals Battalions worked so rapidly in 1914—and why Britain never used neighbourhood recruitment in the same way again."
+  },
+  "localTrace": {
+    "siteName": "Stubbington War Memorial (1922) & Portsmouth Guildhall",
+    "location": "Stubbington Green & Portsmouth, Hampshire",
+    "whatSurvives": "Visit the distinctive wooden-sheltered 1922 memorial standing over the former village pump on Stubbington Green, or inspect Portsmouth Guildhall’s Cenotaph Square commemorating the 14th and 15th Hampshires.",
+    "archiveNote": "Commonwealth War Graves Commission & Hampshire Local Heritage Records"
+  },
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Weighing Local Pals History",
+    "question": "What does pairing Portsmouth’s 'Pompey Pals' with Stubbington’s 1922 War Memorial reveal most clearly about Britain in the First World War?",
+    "options": [
+      {
+        "label": "Community Bonds Drove Enlistment",
+        "summary": "Friends, clerks, and dockyard workers signed up together out of shared civic pride, not simply government posters.",
+        "insight": "The speed of recruitment at Portsmouth Guildhall proves local identity and friendship networks powered Kitchener’s volunteer armies."
+      },
+      {
+        "label": "Shared Risk Hit Tight-Knit Towns Hardest",
+        "summary": "Putting neighbours in the same units meant heavy Western Front casualties struck whole streets and villages at once.",
+        "insight": "That concentrated grief explains why postwar village memorials became the emotional centre of British parish life."
+      },
+      {
+        "label": "War Touched Every Role, Not Just Soldiers",
+        "summary": "Stubbington’s memorial—designed by the mother of the only woman named on it—reminds us women and families bore the cost too.",
+        "insight": "Reading a real village memorial widens the First World War beyond trenches to include women’s service and grieving families."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Commonwealth War Graves Commission Archive",
+      "archiveOrMuseum": "CWGC Online Debt of Honour Register",
+      "note": "Search real service records for men of the 14th and 15th Battalions, Hampshire Regiment, and names inscribed on Hampshire village memorials.",
+      "url": "https://www.cwgc.org/find-records/find-war-dead/"
+    },
+    {
+      "title": "Imperial War Museums War Memorials Register",
+      "archiveOrMuseum": "IWM UK War Memorials Inventory",
+      "note": "Inspect historic records and architectural descriptions of Britain’s 1919–1925 community war memorials.",
+      "url": "https://www.iwm.org.uk/memorials"
+    }
+  ],
+  "provenanceNote": "Grounded in Hampshire Regiment records (1914–1918), CWGC registers & Stubbington War Memorial heritage records"
+}

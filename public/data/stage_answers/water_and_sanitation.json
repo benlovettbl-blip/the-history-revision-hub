@@ -321,7 +321,7 @@
       },
       {
         "stage": 3,
-        "prose_hash": "875fea9f93",
+        "prose_hash": "1d52981725",
         "question_hash": "9d926d2258",
         "passage": [
           {
@@ -339,8 +339,8 @@
         ],
         "context": [
           {
-            "hint": "Titchfield Abbey",
-            "bullet": "Titchfield Abbey in Hampshire built clean fishponds and stone channels → proved medieval skill existed"
+            "hint": "Fountains Abbey",
+            "bullet": "Wealthy abbeys like Fountains Abbey built stone channels and clean fishponds → proved medieval skill existed"
           },
           {
             "hint": "Church wealth",
@@ -362,7 +362,7 @@
           }
         ],
         "watch_out": "Medieval builders did know how to engineer clean water—monasteries had better hygiene than towns mainly because the Church could afford it.",
-        "prose_fp": "863bbd6c"
+        "prose_fp": "acd4b20e"
       },
       {
         "stage": 4,

@@ -25,7 +25,7 @@ export const WATER_AND_SANITATION_STANDOFFS = {
     title: "Monastic Water Masters vs. Medieval Town Gong Farmers",
     subtitle: "Monastic Hydraulics vs. Medieval Urban Filth & Cesspools (1100–1400)",
     roleA: {
-      name: "Monastic Hydraulic Master (Canterbury / Titchfield)",
+      name: "Monastic Hydraulic Master (Canterbury / Fountains Abbey)",
       title: "Monastic Hygiene: Settling Tanks, Piped Water & Clean Latrines",
       objective: "Argue that medieval monasteries preserved superior sanitation through lead piped spring water, octagonal settling reservoirs, separate infirmaries, and flushing reredorter latrines.",
       starter: "&ldquo;Our holy abbeys engineer clean water systems with gravel settling tanks and running flush ditches that keep our monastic brothers healthy and protected from town filth because...&rdquo;",

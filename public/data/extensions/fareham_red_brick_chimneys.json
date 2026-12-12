@@ -1,0 +1,105 @@
+{
+  "slug": "fareham_red_brick_chimneys",
+  "unitId": "industrialisation_and_empire",
+  "lessonIndex": 2,
+  "keyStage": "KS3",
+  "keyStageLabel": "Key Stage 3 Local History Extension",
+  "localPack": "solent_hampshire",
+  "format": "global_local_bridge",
+  "badge": "Local / National Bridge • c. 1780–1914",
+  "readingMinutes": 5,
+  "pdfUrl": "/pdfs/fareham_red_brick_chimneys_local_study.pdf",
+  "pdfLabel": "Download 4-Page PDF Pack",
+  "title": "Fareham Red Brick, Clay Pits & Tallboy Chimneys (1780–1914)",
+  "subtitle": "How Hampshire clay built the Royal Albert Hall’s facade, Palmerston’s forts, railway viaducts, and smoke-lifting chimney pots across southern Britain.",
+  "hookLabel": "01 • The Local-to-National Mystery",
+  "mysteryHook": "Victorian cities did not grow from northern cotton mills alone—by 1879, London needed roughly 700 million bricks every year. Around Fareham, iron-rich terracotta clay lay beside a tidal harbour and early railways. Yet local myth gets the Royal Albert Hall story half-wrong, and nine-year-olds hauled 43 lb of wet clay in brickyards decades after cotton mills were regulated.",
+  "pipelineEyebrow": "Hampshire Clay to Victorian Skylines",
+  "pipelineHeading": "From Fareham Clay Pits to London Landmarks — Three-Stage Supply Chain",
+  "pipelineHelperNote": "Trace each stage below to uncover how local clay pits, tidal creeks, and railways linked Hampshire to Victorian Britain.",
+  "supplyChainNodes": [
+    {
+      "step": "Stage 1",
+      "location": "Fareham Common, Funtley & North Hill",
+      "title": "Reading Beds Clay & Handcraft Kilns",
+      "detail": "Workers dug Reading Beds and sandy London Clay every winter, weathered it in 7-foot heaps, and fired Scotch kilns. North Hill Pottery wheel-threw 32-inch 'Long Fareham' and 5-foot tallboy chimney pots.",
+      "globalLink": "Royal Engineers Lt.-Col. Henry Scott praised William Cawte’s Fareham Reds as 'heavy and hard... little absorbent, and for beauty of tint unsurpassed.'"
+    },
+    {
+      "step": "Stage 2",
+      "location": "Fareham Creek & LSWR Viaducts (1841–48)",
+      "title": "Tidal Barges & Brick Viaducts",
+      "detail": "Barges carried fragile pots and bricks down tidal Fareham Creek. From 1841 and 1848, railways crossed the town on the 17-arch Quay Street and 16-arch Cams Hill brick viaducts, with a rail siding at Funtley.",
+      "globalLink": "Cheap sea freight and rail links sent Fareham clay across London, Portsmouth, Salisbury, Weymouth, Sussex, the Isle of Wight, and Guernsey."
+    },
+    {
+      "step": "Stage 3",
+      "location": "South Kensington, Portsdown & Rooftops",
+      "title": "Prestige Facades, Forts & Coal Smoke",
+      "detail": "William Cawte supplied Fareham Red facing bricks (£6/1,000) over Cowley stock walls on the Royal Albert Hall (1867–71). Funtley supplied Portsdown forts and St Thomas’s Hospital, while tall pots lifted coal smoke clear of roofs.",
+      "globalLink": "Small southern brickyards stayed uninspected until George Smith’s 1871 House of Lords testimony won the Factory and Workshop Act 1871."
+    }
+  ],
+  "scaleComparison": {
+    "eyebrow": "Craft Quality vs Industrial Volume",
+    "heading": "Why Fareham Competed on Craft, Not Tonnage",
+    "beforeBtnLabel": "Hand Brickmaker",
+    "afterBtnLabel": "Machine & Bulk Yards",
+    "beforeLabel": "Hand-Moulded Craft",
+    "beforeStat": "1,000 / Day",
+    "beforeNote": "A hand moulder shaped 1,000 bricks daily for full pay (April–October). Funtley Brickworks stayed hand-made until 1923.",
+    "afterLabel": "Machine & Bulk Giants",
+    "afterStat": "12k–15k / Day",
+    "afterNote": "One machine made 12,000–15,000 bricks daily. London used 700 million/year (1879), led by East Kent (200M+) and Fletton (5M/week).",
+    "takeaway": "Survey of London Vol. 38 corrects local myth: Cawte’s costly Fareham Reds formed the Royal Albert Hall’s outer facing skin over cheaper Cowley stock walls."
+  },
+  "localTrace": {
+    "siteName": "Quay Street Viaduct (1848), Wallington Pots & Funtley Pit",
+    "location": "Fareham, Funtley & Bursledon, Hampshire",
+    "whatSurvives": "Spot the 17-arch 1848 Quay Street Viaduct, hand-thrown Fareham chimney pots in Wallington, street fossils (Kiln Road, Potters Avenue), Funtley’s clay-pit lake, and nearby Bursledon Brickworks (1897, Grade II*—the UK’s only surviving Victorian steam brickworks).",
+    "archiveNote": "Survey of London Vol. 38 (1975); Hampshire Field Club; Hansard HL Deb 11 July 1871"
+  },
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Weighing Hidden Southern Industry",
+    "question": "“Hidden southern clay pits like Fareham’s were just as essential to Britain’s Industrial Revolution as northern cotton mills.” Where do the archives point?",
+    "options": [
+      {
+        "label": "Essential National Fabric",
+        "summary": "Urban Britain needed southern clayfields for viaducts, hospitals, forts, and smoke-lifting chimneys—and brickyard children waited until 1871 for protection.",
+        "insight": "London’s 700-million-brick annual demand proves extractive trades built the physical shell of Victorian cities."
+      },
+      {
+        "label": "Specialist Craft, Not Factory Scale",
+        "summary": "Northern mills drove steam mechanisation and exports, while Fareham yards stayed seasonal, hand-made until 1923, and focused on specialist facing bricks.",
+        "insight": "Cawte’s £6/1,000 Fareham Reds won prestige facades rather than bulk tonnage like East Kent or Fletton."
+      },
+      {
+        "label": "One Interconnected System",
+        "summary": "Northern steam factories generated wealth, while southern clay pits supplied the brickwork, defences, and coal-heated homes Britain relied on.",
+        "insight": "Railways, coastal barges, and coal smoke linked Hampshire’s clay pits straight into London’s skyline."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Survey of London Vol. 38: Royal Albert Hall Brickwork",
+      "archiveOrMuseum": "British History Online (1975)",
+      "note": "Read the archival record naming William Cawte of Fareham and Lt.-Col. Henry Scott’s verdict on Fareham Red facing bricks.",
+      "url": "https://www.british-history.ac.uk/survey-london/vol38/pp177-195"
+    },
+    {
+      "title": "The Brickworks Museum (Bursledon Brickworks, 1897)",
+      "archiveOrMuseum": "Lower Swanwick, Hampshire (Grade II*)",
+      "note": "Visit the UK’s only surviving Victorian steam-powered brickworks just outside Fareham, with drying floors and Fareham pottery history.",
+      "url": "https://thebrickworksmuseum.org/"
+    },
+    {
+      "title": "Victoria County History of Hampshire: Hundred of Fareham",
+      "archiveOrMuseum": "British History Online (Vol. 3)",
+      "note": "Read the county survey recording two and a half centuries of Fareham brickmaking and 'Fareham Reds'.",
+      "url": "https://www.british-history.ac.uk/vch/hants/vol3/pp209-216"
+    }
+  ],
+  "provenanceNote": "Grounded in BGS Sheet 316, Survey of London Vol. 38, Hansard HL Deb 11 July 1871 & Hampshire industrial archaeology"
+}

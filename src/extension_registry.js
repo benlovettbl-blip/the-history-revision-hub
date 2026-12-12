@@ -8,6 +8,7 @@
  */
 
 import { getAssetUrl } from './engine/assets.js';
+import { isLocalHistoryPackEnabledForSchool } from './engine/school_config.js';
 import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
 
 let indexLoaded = false;
@@ -31,23 +32,38 @@ export function isKs2ExtensionEntry(entryOrData) {
   return ks === 'KS2' && isKs2UnitId(uid);
 }
 
+export function isExtensionAllowedByLocalPack(entryOrData) {
+  if (!entryOrData) return true;
+  const pack = String(entryOrData.localPack || '').trim();
+  if (!pack) return true;
+  return isLocalHistoryPackEnabledForSchool(pack);
+}
+
 /**
- * Strict KS2 Safeguarding Fence:
- * - Outside KS2 context: allow all valid extension sheets.
+ * Strict KS2 Safeguarding Fence + Regional Local History Pack Gate:
+ * - Outside KS2 context: allow national sheets + regional sheets whose `localPack`
+ *   is enabled in School Controls (`localHistoryPacks`).
  * - Inside KS2 context (ks2_* unit, ?portal=ks2, or KS2-only pinned view):
- *   permit ONLY sheets explicitly tagged `keyStage === "KS2"` and bound to a `ks2_*` unitId.
+ *   permit ONLY sheets explicitly tagged `keyStage === "KS2"` and bound to a `ks2_*` unitId
+ *   (and permitted by `localPack`, if regional).
  *   All KS3/GCSE extension sheets remain strictly unreachable.
  */
 export function isExtensionBlockedContext(explicitUnitId = '', entryOrData = null) {
   const inKs2 = isKs2ActiveContext(explicitUnitId);
-  if (!inKs2) return false;
-  if (entryOrData) {
-    return !isKs2ExtensionEntry(entryOrData);
+  if (inKs2) {
+    if (entryOrData) {
+      if (!isKs2ExtensionEntry(entryOrData)) return true;
+      return !isExtensionAllowedByLocalPack(entryOrData);
+    }
+    if (explicitUnitId && isKs2UnitId(explicitUnitId)) {
+      return false;
+    }
+    return true;
   }
-  if (explicitUnitId && isKs2UnitId(explicitUnitId)) {
-    return false;
+  if (entryOrData && !isExtensionAllowedByLocalPack(entryOrData)) {
+    return true;
   }
-  return true;
+  return false;
 }
 
 export function isExtensionIndexLoaded() {
@@ -76,6 +92,9 @@ function registerManifestEntries(raw) {
       slug: String(item.slug).trim(),
       keyStage: String(item.keyStage || (isKs2UnitId(item.unitId) ? 'KS2' : 'KS3')).trim(),
       format: String(item.format || 'historiography_debate').trim(),
+      localPack: String(item.localPack || '').trim(),
+      pdfUrl: String(item.pdfUrl || '').trim(),
+      pdfLabel: String(item.pdfLabel || '').trim(),
       readingMinutes: Number(item.readingMinutes) || 5,
       triggerKeywords: Array.isArray(item.triggerKeywords) ? item.triggerKeywords : [],
       personNames: Array.isArray(item.personNames) ? item.personNames : [],
@@ -179,6 +198,23 @@ export function renderStretchBarHTML(ext) {
     ? `Open Detective Sheet (${mins}-min read)`
     : `Open Stretch Sheet (${mins}-min read)`;
 
+  const pdfHref =
+    ext.pdfUrl && (/^\/pdfs\//i.test(ext.pdfUrl) || /^https?:\/\//i.test(ext.pdfUrl))
+      ? escHtml(getAssetUrl(ext.pdfUrl))
+      : '';
+  const pdfBtnHtml = pdfHref
+    ? `<a
+          class="hh-ext-btn-print"
+          href="${pdfHref}"
+          target="_blank"
+          rel="noopener noreferrer"
+          style="text-decoration:none;display:inline-flex;align-items:center;gap:6px;"
+        >
+          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+          <span>${escHtml(ext.pdfLabel || 'Download PDF Pack')}</span>
+        </a>`
+    : '';
+
   return `
     <aside class="hh-ext-stretch-bar${isKs2Sheet ? ' is-ks2-detective' : ''} no-print" aria-label="${isKs2Sheet ? 'History Detective Extension Sheet' : 'Go Deeper Extension Sheet'}" data-extension-slug="${slug}">
       <div class="hh-ext-stretch-copy">
@@ -203,6 +239,7 @@ export function renderStretchBarHTML(ext) {
           <i class="fa-solid fa-book-open" aria-hidden="true"></i>
           <span>${openBtnLabel}</span>
         </button>
+        ${pdfBtnHtml}
         <button
           type="button"
           class="hh-ext-btn-print"
@@ -269,13 +306,22 @@ export function hydrateLessonExtensionSlots(container, unitId, lessonIndex) {
   preloadExtensionIndex().then((ok) => {
     if (!ok) return;
     const exts = getExtensionsForLessonSync(unitId, idx);
-    if (exts.length === 0) return;
 
     const slot = container.querySelector('#hh-extension-stretch-slot');
-    if (slot && slot.getAttribute('data-ext-hydrated') !== '1') {
+    if (slot) {
       slot.innerHTML = exts.map((ext) => renderStretchBarHTML(ext)).join('');
-      slot.setAttribute('data-ext-hydrated', '1');
+      slot.setAttribute('data-ext-hydrated', exts.length > 0 ? '1' : '0');
     }
+
+    // Remove any previously injected inline callouts whose regional pack is now switched off
+    const allowedSlugs = new Set(exts.map((e) => e.slug));
+    container.querySelectorAll('.hh-ext-inline-callout').forEach((node) => {
+      const btn = node.querySelector('[data-extension-slug]');
+      const sl = btn ? btn.getAttribute('data-extension-slug') : '';
+      if (sl && !allowedSlugs.has(sl)) node.remove();
+    });
+
+    if (exts.length === 0) return;
 
     // Hydrate inline block trigger on the first matching narrative block if not already rendered synchronously
     const renderedSlugs = new Set(
@@ -354,4 +400,17 @@ export async function printExtensionSheet(slug, options = {}) {
 if (typeof window !== 'undefined') {
   window.openExtensionSheet = openExtensionSheet;
   window.printExtensionSheet = printExtensionSheet;
+
+  // Keep mounted lesson Go Deeper slots in sync immediately if School Controls toggles a Local History pack
+  if (typeof window.addEventListener === 'function') {
+    window.addEventListener('hh:school-config-updated', () => {
+      const slot = document.getElementById('hh-extension-stretch-slot');
+      if (!slot) return;
+      const unitId = slot.getAttribute('data-ext-unit') || '';
+      const lessonIndex = Number(slot.getAttribute('data-ext-lesson-index'));
+      if (!unitId || !Number.isInteger(lessonIndex) || lessonIndex < 0) return;
+      const container = slot.closest('#lesson-content-area') || slot.parentElement || document;
+      hydrateLessonExtensionSlots(container, unitId, lessonIndex);
+    });
+  }
 }

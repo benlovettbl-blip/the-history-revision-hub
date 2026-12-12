@@ -18,6 +18,7 @@ const DEFAULT_MASTER_ADMIN_DIGESTS = [];
 
 const RESERVED_HOST_PREFIXES = new Set([
   'www',
+  'historystep',
   'historyrevisionhub',
   'pages',
   'api',
@@ -35,6 +36,8 @@ const VALID_ARCADE_GAME_IDS = new Set([
   'red_pen',
   'domino_chain',
 ]);
+
+const VALID_LOCAL_HISTORY_PACK_IDS = new Set(['solent_hampshire']);
 
 const RECORD_KEY_PREFIX = 'school_cfg:v1:';
 const INDEX_KEY = 'school_cfg:v1:__index__';
@@ -158,11 +161,13 @@ export function resolveSlugFromRequest(request, url) {
   }
 
   const hostRaw = (request.headers.get('Host') || url.hostname || '').split(':')[0].toLowerCase();
-  if (hostRaw.endsWith('.historyrevisionhub.co.uk')) {
-    const sub = hostRaw.slice(0, -'.historyrevisionhub.co.uk'.length);
-    const leftmost = sub.split('.')[0];
-    const normSub = normalizeSlug(leftmost);
-    if (normSub) return normSub;
+  for (const suffix of ['.historystep.co.uk', '.historyrevisionhub.co.uk']) {
+    if (hostRaw.endsWith(suffix)) {
+      const sub = hostRaw.slice(0, -suffix.length);
+      const leftmost = sub.split('.')[0];
+      const normSub = normalizeSlug(leftmost);
+      if (normSub) return normSub;
+    }
   }
 
   return 'default';
@@ -225,6 +230,7 @@ function buildDefaultConfig(slug) {
       chessClubEnabled: true,
       rankingsBannerEnabled: false,
       vivaEnabled: true,
+      localHistoryPacks: [],
       requireAccessCode: false,
       accessCodeDigest: '',
       staffKeyDigests: [],
@@ -242,6 +248,9 @@ function buildDefaultConfig(slug) {
     chessClubEnabled: true,
     rankingsBannerEnabled: false,
     vivaEnabled: true,
+    // Main site ('default') enables Solent & South Hampshire until switched off in School Controls;
+    // every newly provisioned commercial/pilot school starts 100% national ([]).
+    localHistoryPacks: cleanSlug === 'default' ? ['solent_hampshire'] : [],
     requireAccessCode: false,
     accessCodeDigest: '',
     staffKeyDigests: [],
@@ -266,6 +275,15 @@ function normalizeRecord(raw, slug) {
     chessClubEnabled: raw.chessClubEnabled !== false,
     rankingsBannerEnabled: false,
     vivaEnabled: raw.vivaEnabled !== false,
+    localHistoryPacks: Array.isArray(raw.localHistoryPacks)
+      ? Array.from(
+          new Set(
+            raw.localHistoryPacks.filter(
+              (id) => typeof id === 'string' && VALID_LOCAL_HISTORY_PACK_IDS.has(id),
+            ),
+          ),
+        )
+      : [...base.localHistoryPacks],
     requireAccessCode: Boolean(raw.requireAccessCode && raw.accessCodeDigest),
     accessCodeDigest: typeof raw.accessCodeDigest === 'string' ? raw.accessCodeDigest : '',
     staffKeyDigests: Array.isArray(raw.staffKeyDigests)
@@ -286,6 +304,9 @@ export function toPublicConfig(record) {
     chessClubEnabled: record.chessClubEnabled !== false,
     rankingsBannerEnabled: false,
     vivaEnabled: record.vivaEnabled !== false,
+    localHistoryPacks: Array.isArray(record.localHistoryPacks)
+      ? [...record.localHistoryPacks]
+      : [],
     requireAccessCode: Boolean(record.requireAccessCode && record.accessCodeDigest),
     hasCustomStaffKey: Array.isArray(record.staffKeyDigests) && record.staffKeyDigests.length > 0,
     hasAccessCode: Boolean(record.accessCodeDigest),
@@ -401,6 +422,17 @@ async function applyConfigPatch(kv, currentRecord, patch, role) {
   next.rankingsBannerEnabled = false;
   if (typeof patch.vivaEnabled === 'boolean') {
     next.vivaEnabled = patch.vivaEnabled;
+  }
+  if (Array.isArray(patch.localHistoryPacks)) {
+    const deduped = [];
+    const seen = new Set();
+    for (const p of patch.localHistoryPacks) {
+      if (typeof p === 'string' && VALID_LOCAL_HISTORY_PACK_IDS.has(p) && !seen.has(p)) {
+        seen.add(p);
+        deduped.push(p);
+      }
+    }
+    next.localHistoryPacks = deduped;
   }
 
   if (typeof patch.newStaffKey === 'string' && patch.newStaffKey.trim()) {
@@ -615,6 +647,7 @@ export async function handleSchoolConfigRequest(request, env) {
         chessClubEnabled:
           body?.chessClubEnabled !== undefined ? Boolean(body.chessClubEnabled) : true,
         rankingsBannerEnabled: false,
+        localHistoryPacks: Array.isArray(body?.localHistoryPacks) ? body.localHistoryPacks : [],
         ...(body?.staffKey ? { newStaffKey: body.staffKey } : {}),
         ...(body?.accessCode ? { newAccessCode: body.accessCode } : {}),
         requireAccessCode: Boolean(body?.requireAccessCode && body?.accessCode),

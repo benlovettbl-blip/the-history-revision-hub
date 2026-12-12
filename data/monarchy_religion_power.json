@@ -459,7 +459,7 @@
           }
         ]
       },
-      "prologue": "In 1527, King Henry VIII faced a desperate crisis: his queen had produced no surviving male heir. When the Pope refused to annul the marriage, Henry struck back. He severed ties with Rome, seized England’s wealthy monasteries, and declared himself Supreme Head. Was this break driven by faith, or by power and dynastic survival?",
+      "prologue": "In 1517, both England’s king and its Church still answered spiritually to the Pope in Rome, even as Martin Luther’s protests split western Christendom. When Henry VIII sought an annulment to secure a male heir, a personal crisis collided with Europe’s Reformation.",
       "narrative_blocks": [
         {
           "act": 1,
@@ -758,7 +758,8 @@
                 "url": "https://www.english-heritage.org.uk/visit/places/southsea-castle/",
                 "icon": "fa-solid fa-shield-halved"
               }
-            ]
+            ],
+            "localPack": "solent_hampshire"
           },
           "sources": [
             {
@@ -1715,30 +1716,30 @@
           "explanation": "Archbishop Thomas Cranmer annulled Henry's first marriage and officiated the coronation of Anne Boleyn."
         },
         {
-          "question": "What Hampshire abbey was granted to Thomas Wriothesley and converted into the grand mansion 'Place House'?",
-          "q": "What Hampshire abbey was granted to Thomas Wriothesley and converted into the grand mansion 'Place House'?",
+          "question": "Approximately how many Catholic monasteries did Thomas Cromwell dissolve across England between 1536 and 1540?",
+          "q": "Approximately how many Catholic monasteries did Thomas Cromwell dissolve across England between 1536 and 1540?",
           "options": [
-            "Titchfield Abbey",
-            "Netley Abbey",
-            "Beaulieu Abbey",
-            "Waverley Abbey"
+            "Over 800",
+            "Around 50",
+            "Exactly 120",
+            "Fewer than 200"
           ],
-          "answer": "Titchfield Abbey",
-          "a": "Titchfield Abbey",
-          "explanation": "Henry granted dissolved Titchfield Abbey on the River Meon to his secretary Thomas Wriothesley."
+          "answer": "Over 800",
+          "a": "Over 800",
+          "explanation": "Between 1536 and 1540, Cromwell surveyed and dissolved over 800 monasteries, redistributing their lands to the Crown and local gentry."
         },
         {
-          "question": "Which coastal fortress defending Portsmouth Harbour was constructed in 1544 using stone from dissolved monasteries?",
-          "q": "Which coastal fortress defending Portsmouth Harbour was constructed in 1544 using stone from dissolved monasteries?",
+          "question": "Who did Henry VIII sell confiscated monastic lands to after dissolving the monasteries, locking them into supporting the Reformation?",
+          "q": "Who did Henry VIII sell confiscated monastic lands to after dissolving the monasteries, locking them into supporting the Reformation?",
           "options": [
-            "Southsea Castle",
-            "Portchester Castle",
-            "Carisbrooke Castle",
-            "Hurst Castle"
+            "Local gentry and nobles",
+            "Foreign Catholic bishops",
+            "Peasant farmworkers",
+            "The Pope in Rome"
           ],
-          "answer": "Southsea Castle",
-          "a": "Southsea Castle",
-          "explanation": "Lead and stone salvaged from dissolved religious houses were reused to construct Southsea Castle."
+          "answer": "Local gentry and nobles",
+          "a": "Local gentry and nobles",
+          "explanation": "Selling monastic estates to local gentry created a wealthy ruling class with a direct financial stake in defending the Break with Rome."
         },
         {
           "question": "What was the mandatory legal oath called that all English subjects had to swear accepting royal supremacy over the Church?",
@@ -2091,7 +2092,7 @@
       "enquiryQuestion": "Why did Henry VIII break with Rome and destroy the monasteries?",
       "banner_caption": "The Embarkation of Henry VIII at Dover (c. 1540), showing the Tudor warship Henry Grace à Dieu and royal fleet sailing from Dover harbour beneath St George banners.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_cranach_luther_1529",
@@ -2294,7 +2295,7 @@
           }
         ]
       },
-      "prologue": "Elizabeth I inherited a kingdom torn apart by her siblings' violent religious swings. Protestant reformers demanded a total purge of Catholic rituals, while Catholic nobles plotted with Spain to depose her. Walking a dangerous tightrope, Elizabeth created the 'Middle Way'—a compromise church. Could she keep the peace without opening 'windows into men's souls'?",
+      "prologue": "When twenty-five-year-old Elizabeth Tudor took the throne in November 1558, England was scarred by decades of violent swings between Catholic and Protestant rule. Facing ardent reformers at home and Catholic rivals abroad, the new queen walked a perilous religious tightrope.",
       "narrative_blocks": [
         {
           "act": 1,
@@ -3991,7 +3992,7 @@
       "enquiryQuestion": "How did Elizabeth I try to settle England’s religious divisions after 1558?",
       "banner_caption": "Contemporary College of Arms manuscript drawing of Queen Elizabeth I’s coronation procession through London (14 January 1559), carried in an open royal litter beneath a canopy of state.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4165,7 +4166,7 @@
           }
         ]
       },
-      "prologue": "In July 1588, Philip II of Spain launched 130 warships into the English Channel to conquer Protestant England and depose Elizabeth I. Armed with faster galleons and long-range cannon, English captains shadowed the crescent fleet. When fireships scattered the Spanish at Calais, ferocious storms finished the invasion. Was England saved by naval genius, or sheer luck?",
+      "prologue": "By 1585, King Philip II of Spain was preparing a vast Catholic invasion fleet to topple Protestant England and depose Elizabeth I. When 130 Spanish warships entered the English Channel in July 1588, the survival of the Tudor realm hung in the balance.",
       "narrative_blocks": [
         {
           "act": 1,
@@ -5913,7 +5914,7 @@
       "enquiryQuestion": "Why did Philip II’s Spanish Armada fail to invade England in 1588?",
       "banner_caption": "Cornelis Claesz van Wieringen’s The Spanish Armada off the English Coast (c. 1620–1625), showing English race-built galleons engaging Philip II’s towering warships in the Channel in 1588.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_loutherbourg_gravelines_1588",
@@ -6119,7 +6120,7 @@
           }
         ]
       },
-      "prologue": "King Charles I believed he ruled by Divine Right, answering only to God. When he ruled without Parliament for eleven years, bitter distrust erupted into civil war. In January 1649, an English king was put on trial for treason against his own people and beheaded outside Whitehall. Who held ultimate power: the monarch, or Parliament?",
+      "prologue": "Crowned in 1625, King Charles I insisted he ruled by Divine Right, answerable to God alone rather than Parliament. After eleven years of ruling without MPs, bitter disputes over taxes, religion, and royal authority pushed England towards open civil war.",
       "narrative_blocks": [
         {
           "act": 1,
@@ -7705,7 +7706,7 @@
       "enquiryQuestion": "Why did conflict with Parliament cost King Charles I his head—and reshape monarchy?",
       "banner_caption": "William Miller after J. M. W. Turner, The Prince of Orange Landing at Torbay, November 1688 (published 1852 after 1832 Tate painting): William of Orange's Protestant fleet arriving off Devon during the Glorious Revolution.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_charles_i_execution",
@@ -7895,7 +7896,7 @@
           }
         ]
       },
-      "prologue": "Over two turbulent centuries, England was transformed by religious reformation, naval war, bloody regicide, and political revolution. Through every clash, one fundamental question tested the kingdom: where does supreme authority truly lie? In 1689, the Bill of Rights stripped monarchs of absolute power forever. Which turning point between 1517 and 1689 mattered most?",
+      "prologue": "Between 1517 and 1689, England endured religious reformation, foreign invasion threats, civil war, and the execution of an anointed king. Across every upheaval, rival claimants wrestled over the same fundamental struggle: where supreme authority over the nation truly lay.",
       "narrative_blocks": [
         {
           "act": 1,
@@ -9570,7 +9571,7 @@
       "enquiryQuestion": "Which turning point shifted power most decisively from monarchs to Parliament?",
       "banner_caption": "Wenceslaus Hollar, Sala Regalis cum Curia West-monasterij, vulgo Westminster Haall (1647, British Museum / Metropolitan Museum of Art): New Palace Yard and Westminster Hall, seat of England's royal law courts, parliamentary state trials, and constitutional struggle.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "prologue_voice_label": "Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_declaration_of_rights_1689",
