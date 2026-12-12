@@ -1482,6 +1482,7 @@ const bootHistoryHubApp = async () => {
         () => import('./fbe_empire_atlas.js').then((m) => m.initFbeEmpireAtlasHotkeys?.()),
         () => import('./aw_frontier_atlas.js').then((m) => m.initAwFrontierAtlasHotkeys?.()),
         () => import('./cp_britain_whitechapel_atlas.js').then((m) => m.initCpBritainAtlasHotkeys?.()),
+        () => import('./unit_era_atlas_modal.js').then((m) => m.initUnitEraAtlasHotkeys?.()),
         () => import('./ocr_prescribed_sources_vault.js'),
       ];
       let deadline = performance.now() + 50;

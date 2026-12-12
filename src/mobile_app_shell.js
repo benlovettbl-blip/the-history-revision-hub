@@ -1651,6 +1651,7 @@ export function closeAnyOpenMobileModalOrDrawer() {
     'ks2GuidanceModalOverlay',
     'langemarckModal',
     'hotspot-whiteboard-lightbox',
+    'unit-era-atlas-modal',
     'ehub-q-drawer-backdrop',
     'ehub-rescue-backdrop',
     'reading-qr-modal-overlay',

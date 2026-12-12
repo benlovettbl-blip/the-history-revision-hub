@@ -13,7 +13,7 @@ import {
   formatInteractiveTimestamps,
   formatShortChannelBadge,
 } from './video_utils.js';
-import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive, UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import {
   renderLessonExamPracticeHTML,
@@ -4529,6 +4529,41 @@ export function renderVocabLaunchpadPanelHTML(lesson, unitId = '', htmlVocabInne
   `;
 }
 
+export function openLessonEraAtlas(unitId, lessonIndex = 0, lessonTitle = '') {
+  if (typeof window === 'undefined' || !unitId) return;
+  const idx = Number.isFinite(Number(lessonIndex)) ? Number(lessonIndex) : 0;
+  if (unitId === 'cme_new' || unitId === 'gcse_middle_east_1945_1995') {
+    import('../cme_theater_map.js').then((m) => m.openCmeTheaterMapModal?.({ lessonIndex: idx }));
+    return;
+  }
+  if (unitId === 'first_british_empire') {
+    import('../fbe_empire_atlas.js').then((m) => m.openFbeEmpireAtlasModal?.({ lessonIndex: idx }));
+    return;
+  }
+  if (unitId === 'american_west') {
+    import('../aw_frontier_atlas.js').then((m) => m.openAwFrontierAtlasModal?.({ lessonIndex: idx }));
+    return;
+  }
+  if (unitId === 'crime_punishment') {
+    import('../cp_britain_whitechapel_atlas.js').then((m) => m.openCpBritainAtlasModal?.({ lessonIndex: idx }));
+    return;
+  }
+  if (UNIT_RESOURCES_CATALOG[unitId]?.eraAtlases?.length > 0) {
+    const lessons = Array.isArray(window.currentUnitLessons) ? window.currentUnitLessons : [];
+    import('../unit_era_atlas_modal.js').then((m) =>
+      m.openUnitEraAtlasModal?.(unitId, {
+        lessonIndex: idx,
+        lessonTitle: lessonTitle || (lessons[idx] && lessons[idx].title) || '',
+        totalLessons: lessons.length,
+      }),
+    );
+  }
+}
+
+if (typeof window !== 'undefined') {
+  window.openLessonEraAtlas = openLessonEraAtlas;
+}
+
 export function renderLessonLaunchpad({
   lesson,
   unitId,
@@ -4663,6 +4698,33 @@ export function renderLessonLaunchpad({
       externalAction: `window._ultFocusLessonIdx = ${resolvedLessonIndex}; if(typeof window.saveUnitReturnOrigin === 'function') window.saveUnitReturnOrigin(); if(typeof window.switchView === 'function') window.switchView('timeline', '${effectiveUnitId}');`,
       tooltip: 'Open interactive Living Timeline at this lesson (with 1-click return)',
     });
+
+    // 7. Unit Era Atlas (opens bespoke or shared multi-era historical atlas synced to this lesson)
+    const isCpWhitechapel =
+      effectiveUnitId === 'crime_punishment' &&
+      (resolvedLessonIndex >= 16 || /KT\s*5|Whitechapel/i.test(lesson.title || ''));
+    const isBespokeAtlas =
+      effectiveUnitId === 'cme_new' ||
+      effectiveUnitId === 'gcse_middle_east_1945_1995' ||
+      effectiveUnitId === 'first_british_empire' ||
+      effectiveUnitId === 'american_west' ||
+      isCpWhitechapel;
+    const hasCatalogAtlas = Boolean(UNIT_RESOURCES_CATALOG[effectiveUnitId]?.eraAtlases?.length > 0);
+    if (isBespokeAtlas || hasCatalogAtlas) {
+      const safeTitleJs = String(lesson.title || '')
+        .replace(/\\/g, '\\\\')
+        .replace(/'/g, "\\'")
+        .replace(/"/g, '&quot;');
+      tabs.push({
+        key: 'era_atlas',
+        label: effectiveUnitId === 'crime_punishment' ? 'Whitechapel Map' : 'Era Atlas',
+        mobileLabel: effectiveUnitId === 'crime_punishment' ? 'Street Map' : 'Era Atlas',
+        icon: 'fa-solid fa-map-location-dot',
+        iconStyle: 'color: #38bdf8;',
+        externalAction: `window.openLessonEraAtlas && window.openLessonEraAtlas('${effectiveUnitId}', ${resolvedLessonIndex}, '${safeTitleJs}');`,
+        tooltip: 'Open whole-unit Era Atlas & historical maps (Shortcut: M)',
+      });
+    }
   }
 
   if (tabs.length === 0) return '';
@@ -4721,13 +4783,14 @@ export function renderLessonLaunchpad({
       `
       : '';
 
+  const hasEraAtlasTab = overviewTabs.some((t) => t.key === 'era_atlas');
   const mobileMoreGroupHtml =
     overviewTabs.length > 1
       ? `
         <button type="button"
           class="launchpad-tab-btn hh-lp-more-trigger"
           popovertarget="${visualsPopId}"
-          title="Mind Map &amp; Timeline">
+          title="${hasEraAtlasTab ? 'Mind Map, Timeline &amp; Era Atlas' : 'Mind Map &amp; Timeline'}">
           <i class="fa-solid fa-layer-group" style="color: #38bdf8;"></i>
           <span>More</span>
           <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>

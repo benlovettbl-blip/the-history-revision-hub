@@ -1676,6 +1676,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       'ks2WorksheetModalOverlay',
       'ks2GuidanceModalOverlay',
       'hotspot-whiteboard-lightbox',
+      'unit-era-atlas-modal',
       'ehub-q-drawer-backdrop',
       'ehub-rescue-backdrop',
     ].forEach((id) => {
