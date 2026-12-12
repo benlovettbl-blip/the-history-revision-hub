@@ -1145,6 +1145,168 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonPdf": "/pdfs/aqa_health_people/aqa_health_people_lesson_16_workbook.pdf"
     }
   },
+  "aqa_migration_empires": {
+    "lesson_1": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 1: Conquered and Conquerors (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part1.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 1: Conquered and Conquerors (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part1.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 1: Conquered and Conquerors (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part1.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 1: Conquered and Conquerors (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part1.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 2: Looking West (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part2.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 2: Looking West (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part2.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 2: Looking West (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part2.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 2: Looking West (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part2.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 3: Expansion and Empire (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part3.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 3: Expansion and Empire (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part3.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 3: Expansion and Empire (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part3.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 3: Expansion and Empire (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part3.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_12_workbook.pdf"
+    },
+    "lesson_13": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 4: Britain in the 20th Century (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part4.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 12,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_13_workbook.pdf"
+    },
+    "lesson_14": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 4: Britain in the 20th Century (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part4.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 13,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_14_workbook.pdf"
+    },
+    "lesson_15": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 4: Britain in the 20th Century (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part4.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 14,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_15_workbook.pdf"
+    },
+    "lesson_16": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 4: Britain in the 20th Century (16p Workbook)",
+      "unitPdf": "/pdfs/aqa_migration_empires_pupil_workbook_part4.pdf",
+      "unitId": "aqa_migration_empires",
+      "lessonIndex": 15,
+      "lessonPdf": "/pdfs/aqa_migration_empires/aqa_migration_empires_lesson_16_workbook.pdf"
+    }
+  },
   "aqa_norman_england": {
     "lesson_1": {
       "page": 2,
@@ -5677,6 +5839,7 @@ export function getWorkbookPageAnchor(unitId, lessonOrId, fallbackIdx = 0) {
     'anglo_saxon_norman',
     'aqa_health_people',
     'aqa_power_people',
+    'aqa_migration_empires',
     'richard_and_john',
     'henry_viii_ministers',
     'cme_new',

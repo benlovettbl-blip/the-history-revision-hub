@@ -13337,6 +13337,286 @@
       "bytes": 1071139,
       "mtimeMs": 1797076632771,
       "uploadedAt": "2026-12-12T11:59:27.815Z"
+    },
+    "pdfs/aqa_migration_empires_pupil_workbook_part2_markscheme.pdf": {
+      "sha256": "9a5c83a53a7445647cbf9c3ab58bd4c537869e9c50009403caa2e1434aaf43d7",
+      "md5": "d629ccdaa4c66fcbf02d109297c57d39",
+      "bytes": 769559,
+      "mtimeMs": 1797076786774,
+      "uploadedAt": "2026-12-12T12:03:40.726Z"
+    },
+    "pdfs/aqa_migration_empires_mastery_pack_FULL.pdf": {
+      "sha256": "7234a2472e227377bf40a8480580f0f1a748eeca0aab6bfe76df592ae30a8637",
+      "md5": "571a72432c0c273ed46253c1dadbe4c7",
+      "bytes": 2867723,
+      "mtimeMs": 1797070182207,
+      "uploadedAt": "2026-12-12T10:23:06.308Z"
+    },
+    "pdfs/aqa_migration_empires_pupil_workbook_part3.pdf": {
+      "sha256": "7090b5a99e3dd7e1bbc8d2d52f0d9862622b629947170d853d824b1dd0a80bd0",
+      "md5": "808dbb4599e6dd1c2d8a5da9ed7cff96",
+      "bytes": 3187597,
+      "mtimeMs": 1797076777871,
+      "uploadedAt": "2026-12-12T11:59:39.692Z"
+    },
+    "pdfs/aqa_migration_empires_pupil_workbook_part1.pdf": {
+      "sha256": "654c17c6be92df332ae21860bd688545838c3d0e6e74b7041f8e7acd0e4d90e9",
+      "md5": "6e6cb55348e210c10a396dad5c38aae2",
+      "bytes": 2928806,
+      "mtimeMs": 1797076772086,
+      "uploadedAt": "2026-12-12T11:59:39.658Z"
+    },
+    "pdfs/aqa_migration_empires_pupil_workbook_part3_markscheme.pdf": {
+      "sha256": "93d21a605ca3578ee1a2a08911e59a06ef7f9e2a6585918ab5ca51a5da3a9d90",
+      "md5": "ecc91840b2b42f02537e433272856684",
+      "bytes": 785200,
+      "mtimeMs": 1797076788406,
+      "uploadedAt": "2026-12-12T12:03:40.755Z"
+    },
+    "pdfs/aqa_migration_empires_pupil_workbook_part1_markscheme.pdf": {
+      "sha256": "874002942801c99b954f392ce930f756f16e2216e66d92e60c000650e4c87740",
+      "md5": "0d7c49b81bd660d4697b7a8ea155b68e",
+      "bytes": 780606,
+      "mtimeMs": 1797076784797,
+      "uploadedAt": "2026-12-12T12:03:40.855Z"
+    },
+    "pdfs/aqa_migration_empires_pupil_workbook_part2.pdf": {
+      "sha256": "180be952ff3e0a01026be111ca25a4d2e4b06624556bd89aa2f41da79a6b2790",
+      "md5": "7962a4e0e925e1dabdf668c0c7b125d7",
+      "bytes": 3016387,
+      "mtimeMs": 1797076774913,
+      "uploadedAt": "2026-12-12T11:59:39.601Z"
+    },
+    "pdfs/aqa_migration_empires_pupil_workbook_part4_markscheme.pdf": {
+      "sha256": "97e3285f9321e4f4b2f1664f88dc5d75cb692818554d46cd156ec8249bc0a88f",
+      "md5": "5fde5de80846de17e8c6e8e6836c4a59",
+      "bytes": 786197,
+      "mtimeMs": 1797076789876,
+      "uploadedAt": "2026-12-12T12:03:40.805Z"
+    },
+    "pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_1_markscheme.pdf": {
+      "sha256": "3a2575dfae61afcaa5471b19d5ca7d8975fd08595dda38f02a47fdcb107437ae",
+      "md5": "b5d1625671e334109690a7d0fd291542",
+      "bytes": 335768,
+      "mtimeMs": 1797070168542,
+      "uploadedAt": "2026-12-12T10:23:08.725Z"
+    },
+    "pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_1_paper.pdf": {
+      "sha256": "f20363659b9451a320690b32b7672c785fae5bcf73487fca10acd3618cd165e7",
+      "md5": "27e6e5ea9335fe82efb14d41d5828a7e",
+      "bytes": 900804,
+      "mtimeMs": 1797070166216,
+      "uploadedAt": "2026-12-12T10:23:08.741Z"
+    },
+    "pdfs/aqa_migration_empires_textbook_part4.pdf": {
+      "sha256": "536333f30c32526bd53692ebd6dddf6514a6a220f2799c7441b8635faf40b2a8",
+      "md5": "52cb001c5e3b85560fb825fbe34658ef",
+      "bytes": 3712751,
+      "mtimeMs": 1797070495672,
+      "uploadedAt": "2026-12-12T10:23:07.290Z"
+    },
+    "pdfs/aqa_migration_empires_scheme_of_work.pdf": {
+      "sha256": "506ad7b77d81e2fb9676425c9c534d3d19427f357af0cbe1c0571dd5854f0648",
+      "md5": "3c368becd1086924337aee3822e6e1f9",
+      "bytes": 831599,
+      "mtimeMs": 1797076518026,
+      "uploadedAt": "2026-12-12T11:59:25.846Z"
+    },
+    "pdfs/aqa_migration_empires_textbook_part3.pdf": {
+      "sha256": "60d787bcbc28acba664039d5de71a68da9f59aff0987bc385d5e0b24cb831cf8",
+      "md5": "cb89f4622852568f1e57e19356cd18fc",
+      "bytes": 4861947,
+      "mtimeMs": 1797070493920,
+      "uploadedAt": "2026-12-12T10:23:07.030Z"
+    },
+    "pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_2_markscheme.pdf": {
+      "sha256": "451cbed06716fb862244efedf3ebfa25ae52dcfbed6a97a41bad621467a162df",
+      "md5": "dcdabb2e361da17371473c8d28e81691",
+      "bytes": 336684,
+      "mtimeMs": 1797070171922,
+      "uploadedAt": "2026-12-12T10:23:08.765Z"
+    },
+    "pdfs/aqa_migration_empires_textbook_part2.pdf": {
+      "sha256": "975884a6c70c2072daded4b9a17525cfd84d2b2e1f8a9b10116fa610bb97d0f5",
+      "md5": "4eff1ee3dbb1b225d32b451eafa9e938",
+      "bytes": 4571887,
+      "mtimeMs": 1797070492158,
+      "uploadedAt": "2026-12-12T10:23:07.014Z"
+    },
+    "pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_2_paper.pdf": {
+      "sha256": "46dde952008774397d43fd43d4cdcc183bdaa37d075fa8b7edfa57754574534f",
+      "md5": "c59803b503c67e729e6684cdc52e43bf",
+      "bytes": 816258,
+      "mtimeMs": 1797070170144,
+      "uploadedAt": "2026-12-12T10:23:08.753Z"
+    },
+    "pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_3_markscheme.pdf": {
+      "sha256": "d347c2d95fe97e5834983b696e8222e7bb3794cfc17dae8297444dcd557c4310",
+      "md5": "431d484d314863be6c069144640c9c8e",
+      "bytes": 334474,
+      "mtimeMs": 1797070175231,
+      "uploadedAt": "2026-12-12T10:23:08.834Z"
+    },
+    "pdfs/aqa_migration_empires_pupil_workbook_part4.pdf": {
+      "sha256": "2f2e6fb61a639b23f98c91570fdc4278a1a8b20ed81738b937ceeeec1ced4374",
+      "md5": "b153c73ead3ddc022e8cf592a89a0bd0",
+      "bytes": 2819548,
+      "mtimeMs": 1797076780516,
+      "uploadedAt": "2026-12-12T12:03:40.898Z"
+    },
+    "pdfs/mocks/aqa_migration_empires/aqa_migration_empires_mock_3_paper.pdf": {
+      "sha256": "b0e907ef37dd6492894b572672242b7acaa33bb4eba28c4b7976dc041402bdac",
+      "md5": "ed5a43e8371f708f2649e959b352f336",
+      "bytes": 630204,
+      "mtimeMs": 1797070173604,
+      "uploadedAt": "2026-12-12T10:23:08.793Z"
+    },
+    "pdfs/aqa_migration_empires_textbook_part1.pdf": {
+      "sha256": "7346434568a56b3af4983ae98caaa20c6858f30a4b499197cc29deb2ae6972f5",
+      "md5": "5aac6fc29ad52c8bd8ea183683f07c4f",
+      "bytes": 3577738,
+      "mtimeMs": 1797070490265,
+      "uploadedAt": "2026-12-12T10:23:07.008Z"
+    },
+    "pdfs/aqa_migration_empires_retrieval_companion.pdf": {
+      "sha256": "ca2434bb65eb36baf4347fbf6a3ed5aae2708e603cefae31aee1bf188ba36c92",
+      "md5": "fd5f0d0423c4cae8b8cf30fbef9a6046",
+      "bytes": 1879144,
+      "mtimeMs": 1797076542263,
+      "uploadedAt": "2026-12-12T11:59:25.859Z"
+    },
+    "pdfs/aqa_migration_empires_retrieval_answer_key.pdf": {
+      "sha256": "efbd28a2f0ff770a3d22c055789c8e3d3e5f4dca0853c0b9c63d3e87c3c94223",
+      "md5": "5748261ff5f1b80c6934c8c0a89797b6",
+      "bytes": 567686,
+      "mtimeMs": 1797076543690,
+      "uploadedAt": "2026-12-12T11:59:25.816Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_02_workbook.pdf": {
+      "sha256": "da6508c4d6dc6f985774d89c974bf9ab8531f20f596eb18e875cd65031216927",
+      "md5": "62306d38b339596fc747dc724bfe2303",
+      "bytes": 546880,
+      "mtimeMs": 1797076793596,
+      "uploadedAt": "2026-12-12T12:03:40.789Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_05_workbook.pdf": {
+      "sha256": "2feda49c77e6e8fefefd748c2dafd9c546cac624cc7ca49949fa923b76889673",
+      "md5": "9ac8313c54a7ca9e837e6c8f01f215bf",
+      "bytes": 645555,
+      "mtimeMs": 1797076795937,
+      "uploadedAt": "2026-12-12T12:03:40.937Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_01_workbook.pdf": {
+      "sha256": "4c9cb2f9051c8f151e21de56e6571daed51831d1e0a21cd2ee51f47faed2f4c6",
+      "md5": "2894a7a9a132f16afcbf9c57cde4c885",
+      "bytes": 698514,
+      "mtimeMs": 1797076792970,
+      "uploadedAt": "2026-12-12T12:03:40.925Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_03_workbook.pdf": {
+      "sha256": "8418a24d90ddf776391e19d4f4cc33905b3f11087d90f43b2e890305958d5592",
+      "md5": "a2a08c4f27be99ea1bf1e8311d0979ab",
+      "bytes": 540449,
+      "mtimeMs": 1797076794219,
+      "uploadedAt": "2026-12-12T12:03:40.826Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_06_workbook.pdf": {
+      "sha256": "93d3061c736c60cfcb8ef86a0e12f1658410c7f41799ffd51a5c00e058929f01",
+      "md5": "b975ee489917548db94d51c75dd0eeeb",
+      "bytes": 527626,
+      "mtimeMs": 1797076796562,
+      "uploadedAt": "2026-12-12T12:03:40.953Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_08_workbook.pdf": {
+      "sha256": "b6c32c3079cd01800b215ecdef64c6d88441e6fa280751d41ec0bc186a82af0f",
+      "md5": "2387c1bad39c0689f3915d802da171f5",
+      "bytes": 493460,
+      "mtimeMs": 1797076797741,
+      "uploadedAt": "2026-12-12T12:03:41.075Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_09_workbook.pdf": {
+      "sha256": "9fd72a50133759941783bf4d7072900b1607794f6f2201676c7e9dcce2cb2c46",
+      "md5": "d46d94578d86d17103c29692a4b5a1e1",
+      "bytes": 678589,
+      "mtimeMs": 1797076798859,
+      "uploadedAt": "2026-12-12T12:03:41.026Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_04_workbook.pdf": {
+      "sha256": "16e7927985a69e7310972ca537b6e69302ffddbcb5224172c6c9332f922bb04b",
+      "md5": "78ca410942e5b1511e277ce2ff15fcc0",
+      "bytes": 508615,
+      "mtimeMs": 1797076794861,
+      "uploadedAt": "2026-12-12T12:03:41.171Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_10_workbook.pdf": {
+      "sha256": "cec52fa31e74fe8f8effaba2469436693b5e9d1e9a5f4f4126a9a3e343fd2383",
+      "md5": "9c6d6c124d9e0a7b1df0d165d60d67d8",
+      "bytes": 543124,
+      "mtimeMs": 1797076799482,
+      "uploadedAt": "2026-12-12T12:03:41.096Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_12_workbook.pdf": {
+      "sha256": "fcfc0ff2b9f9590fb63d9ff494e5aa8bfbef7a19cbffeed06e4e4aa5df82dadc",
+      "md5": "dbac853ef74436f725996a475cb1dbba",
+      "bytes": 545101,
+      "mtimeMs": 1797076800699,
+      "uploadedAt": "2026-12-12T12:03:41.149Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_07_workbook.pdf": {
+      "sha256": "c075a5e73b26030ba1f1fce72efb99e77ee00b059e336c046a7aad4bd8138b67",
+      "md5": "4ed1b43d67b6e0d650826ef8eb8eed14",
+      "bytes": 603694,
+      "mtimeMs": 1797076797123,
+      "uploadedAt": "2026-12-12T12:03:41.006Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_11_workbook.pdf": {
+      "sha256": "2795e8f40184b719c2ba1bd07de54929167f8b0c73908aeebe1ec28c7451891e",
+      "md5": "7d8ab7137706dee8cecae9838f15d38e",
+      "bytes": 636125,
+      "mtimeMs": 1797076800076,
+      "uploadedAt": "2026-12-12T12:03:41.163Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_13_workbook.pdf": {
+      "sha256": "82cbeb3db849aefe60647783e2edc6593591a413e2d0db7c83441ca20c369f33",
+      "md5": "e7b9be700d56566677997ff672387a8d",
+      "bytes": 556642,
+      "mtimeMs": 1797076801990,
+      "uploadedAt": "2026-12-12T12:03:41.113Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_14_workbook.pdf": {
+      "sha256": "a804e93c402b9ff500bfe2bd1ad9a4454e6642fb937edbe6bbaf8ec8b2f3ecd7",
+      "md5": "e37e898689c55d3e94ee71ffcbb0cb66",
+      "bytes": 559906,
+      "mtimeMs": 1797076802695,
+      "uploadedAt": "2026-12-12T12:03:41.228Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_16_workbook.pdf": {
+      "sha256": "3e266512b74c938fea5498ec16925ae38d72fd4bc9cf58f216e1eab9620a1cb4",
+      "md5": "504ff9c6f9e53372507d8bae95d9d507",
+      "bytes": 498873,
+      "mtimeMs": 1797076803996,
+      "uploadedAt": "2026-12-12T12:03:41.294Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_Guided_Quick_Story_Pack.pdf": {
+      "sha256": "503bb645f0be46dcdbe20e1dae9b6017a3947e41faa188f1e6ba08c8f1fa40b6",
+      "md5": "94e4ed563254df1b00ec34b409604ac2",
+      "bytes": 13166058,
+      "mtimeMs": 1797076534725,
+      "uploadedAt": "2026-12-12T11:59:26.275Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_source_bibliography.pdf": {
+      "sha256": "e6f779a65d40d1349761ce00bd60a12c49c2be3bb18052d8769cd151d7f3c0ae",
+      "md5": "eb8be921c7ba99ee220879d38c3f5afc",
+      "bytes": 1255831,
+      "mtimeMs": 1797076106122,
+      "uploadedAt": "2026-12-12T11:59:25.982Z"
+    },
+    "pdfs/aqa_migration_empires/aqa_migration_empires_lesson_15_workbook.pdf": {
+      "sha256": "cc7a5a49ef83a466d11ebb94b588089229b3987adbf62177352d92846f2051d2",
+      "md5": "a6d8b29299d9b2c73940965c37c8aaa7",
+      "bytes": 591336,
+      "mtimeMs": 1797076803430,
+      "uploadedAt": "2026-12-12T12:03:41.220Z"
     }
   }
 }

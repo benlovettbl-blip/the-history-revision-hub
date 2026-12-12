@@ -80,10 +80,11 @@ const units = [
   'aqa_norman_england',
   'aqa_health_people',
   'aqa_power_people',
+  'aqa_migration_empires',
   'maos_china',
 ];
 
-const AUDIO_PENDING_UNITS = new Set(['aqa_conflict_ww1', 'aqa_conflict_asia', 'aqa_power_people', 'maos_china']); // Deferred in .agents/tts_backlog.md (TTS-002, TTS-021, TTS-008, TTS-009)
+const AUDIO_PENDING_UNITS = new Set(['aqa_conflict_ww1', 'aqa_conflict_asia', 'aqa_power_people', 'aqa_migration_empires', 'maos_china']); // Deferred in .agents/tts_backlog.md (TTS-002, TTS-021, TTS-008, TTS-018, TTS-009)
 
 // Runtime matcher parity helper
 function getLessonInfographicsSyncLocal(unitId, lessonIdOrIndex) {

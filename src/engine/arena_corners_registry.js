@@ -64,6 +64,7 @@ import { AQA_COLD_WAR_CORNERS } from './arena_corners/aqa_cold_war.js';
 import { AQA_CONFLICT_ASIA_CORNERS } from './arena_corners/aqa_conflict_asia.js';
 import { AQA_HEALTH_PEOPLE_CORNERS } from './arena_corners/aqa_health_people.js';
 import { AQA_POWER_PEOPLE_CORNERS } from './arena_corners/aqa_power_people.js';
+import { AQA_MIGRATION_EMPIRES_CORNERS } from './arena_corners/aqa_migration_empires.js';
 import { AQA_ELIZABETHAN_ENGLAND_CORNERS } from './arena_corners/aqa_elizabethan_england.js';
 import { AQA_NORMAN_ENGLAND_CORNERS } from './arena_corners/aqa_norman_england.js';
 
@@ -119,6 +120,7 @@ export const ARENA_CORNERS_REGISTRY = {
   aqa_health_people: AQA_HEALTH_PEOPLE_CORNERS,
   aqa_conflict_asia: AQA_CONFLICT_ASIA_CORNERS,
   aqa_power_people: AQA_POWER_PEOPLE_CORNERS,
+  aqa_migration_empires: AQA_MIGRATION_EMPIRES_CORNERS,
   aqa_elizabethan_england: AQA_ELIZABETHAN_ENGLAND_CORNERS,
   aqa_norman_england: AQA_NORMAN_ENGLAND_CORNERS,
 };

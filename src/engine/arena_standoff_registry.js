@@ -65,6 +65,7 @@ import { AQA_COLD_WAR_STANDOFFS } from './arena_standoffs/aqa_cold_war.js';
 import { AQA_CONFLICT_ASIA_STANDOFFS } from './arena_standoffs/aqa_conflict_asia.js';
 import { AQA_HEALTH_PEOPLE_STANDOFFS } from './arena_standoffs/aqa_health_people.js';
 import { AQA_POWER_PEOPLE_STANDOFFS } from './arena_standoffs/aqa_power_people.js';
+import { AQA_MIGRATION_EMPIRES_STANDOFFS } from './arena_standoffs/aqa_migration_empires.js';
 import { AQA_ELIZABETHAN_ENGLAND_STANDOFFS } from './arena_standoffs/aqa_elizabethan_england.js';
 import { AQA_NORMAN_ENGLAND_STANDOFFS } from './arena_standoffs/aqa_norman_england.js';
 
@@ -120,6 +121,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   aqa_health_people: AQA_HEALTH_PEOPLE_STANDOFFS,
   aqa_conflict_asia: AQA_CONFLICT_ASIA_STANDOFFS,
   aqa_power_people: AQA_POWER_PEOPLE_STANDOFFS,
+  aqa_migration_empires: AQA_MIGRATION_EMPIRES_STANDOFFS,
   aqa_elizabethan_england: AQA_ELIZABETHAN_ENGLAND_STANDOFFS,
   aqa_norman_england: AQA_NORMAN_ENGLAND_STANDOFFS,
 };

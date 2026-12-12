@@ -1,0 +1,1087 @@
+{
+  "unit_id": "aqa_migration_empires",
+  "unit_overview": {
+    "curriculum_focus": "AQA GCSE (9–1) History Paper 2 Section A Option AC: Britain: Migration, empires and the people: c790 to the present day (8145/2A/C).",
+    "disciplinary_threads": "Strict AQA Paper 2A Tariffs (44 marks, 60 mins): Q1 How useful is Source A? (8m), Q2 Explain the significance of X (8m), Q3 Compare X and Y in two ways (8m), Q4 Factor evaluation essay across >= 2 Parts (16m + 4 SPaG) weighing war, religion, government, economic resources, science and technology, ideas, and the role of individuals.",
+    "non_specialist_summary": "Option 2A/C spans four balanced Parts: Part 1 Conquered & Conquerors (c790–c1500), Part 2 Looking West (c1500–c1800), Part 3 Expansion & Empire (c1800–c1900), and Part 4 Britain in the 20th Century (c1900–Present)."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "Part 1: Conquered and conquerors — Invasion: Vikings, Danelaw and Alfred’s Wessex (c790–954) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Viking raids turn into permanent settlement, and how did Alfred’s Wessex reshape England?",
+      "discussion_guidance": "In June 793, Scandinavian raiders struck the rich monastery of Lindisfarne on the Northumberland coast. Their clinker-built longships had shallow hulls that crossed the rough North Sea and slipped far up rivers. Raiders beached fast on sandbanks and vanished before local English lords could gather horsemen. These early attacks targeted church silver, sacred books, and captives for slave markets. Rival Anglo-Saxon kingdoms like Northumbria and Mercia often fought each other instead of uniting. As a result, small Viking warbands hit coastal abbeys almost unopposed.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor Why could early Viking raiders strike Lindisfarne (793) almost unopposed? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the domino organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in Invasion: Vikings, Danelaw and Alfred’s Wessex (c790–954).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Hook with Lindisfarne Raider Stone"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Narrative Blocks 1–3 on longships, push/pull, and Alfred at Edington"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A & C inference"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "5m",
+              "label": "Narrative Consolidation",
+              "instruction": "Do Now recall"
+            },
+            {
+              "time": "20m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Narrative Blocks 4–5 on Watling Street Danelaw and Jorvik trade"
+            },
+            {
+              "time": "30m",
+              "label": "Review & Plenary",
+              "instruction": "Causal Domino widget + Q1 Utility 8m timed response"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "Carved stone monument surviving from Lindisfarne Priory showing armed Norse raiders marching in formation. Class Discussion: Why might monks have placed the hand of God above the warriors?",
+        "Source B": "Formal peace frontier drawn up after Edington, defining rivers and equal legal worth. Class Discussion: How does equal legal worth disprove myths of total separation?",
+        "Source C": "Eyewitness northern description recorded at Alfred’s Winchester court. Class Discussion: How does Ohthere’s farming struggle explain 865 settlement?",
+        "Source D": "Lancashire hoard weighing over 40 kg linking Baghdad to Anglo-Saxon Lancashire. Class Discussion: Why does Islamic silver appear in Viking Lancashire?",
+        "Source E": "Court biography written by Welsh monk Asser to champion Alfred’s Christian kingship. Class Discussion: Where would we cross-check Asser’s claims about Alfred’s ships?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "Part 1: Conquered and conquerors — North Sea Empire & Norman Kingdom: Cnut, Emma and 1066 (1002–1087) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why was eleventh-century England pulled between a Scandinavian North Sea Empire and a Norman Kingdom?",
+      "discussion_guidance": "Fresh Danish raids in the 990s exposed King Æthelred II’s weakness. England paid crushing silver tribute called Danegeld . After England ordered the bloody St Brice’s Day massacre of Danes in 1002, Danish king Sweyn Forkbeard invaded. His son King Cnut then won the throne in 1016. Ruling England, Denmark, and Norway from 1016 to 1035, Cnut forged a powerful North Sea Empire . He dismissed paid fleets, kept English earls and courts intact, and guarded northern sea lanes that enriched London and York merchants.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor How did King Cnut rule England inside his North Sea Empire (1016–1035)? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the clash organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in North Sea Empire & Norman Kingdom: Cnut, Emma and 1066 (1002–1087).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L1 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Cnut, Emma, and 1066"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A & B analysis"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "20m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on Harrying, Domesday & Rouen migration"
+            },
+            {
+              "time": "30m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Clash organiser + Q3 Difference 8m model workshop"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "York-minted silver penny adopting classic Anglo-Saxon royal imagery. Class Discussion: Why would a conqueror copy the exact coin look of his defeated enemy?",
+        "Source B": "Court chronicle sponsored directly by Queen Emma to defend her family claims. Class Discussion: What did Emma hope to prove to rival nobles in 1041?",
+        "Source C": "Royal tax register compiled by commissioners in 1086. Class Discussion: Why is \"Wasta est\" stronger evidence than a monk’s sermon?",
+        "Source D": "Memoir of Orderic Vitalis, son of a French priest and English mother. Class Discussion: How did mixed families transform conquered societies within two generations?",
+        "Source E": "York Castle motte dominating city trade and river crossings. Class Discussion: Why did stone keeps succeed where wooden halls failed?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "Part 1: Conquered and conquerors — The Angevin Empire, Ireland and Losses Under King John (1154–1216) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did the Angevin Empire stretch from Scotland to Spain, and why did losing it transform Britain?",
+      "discussion_guidance": "In 1154, Count Henry of Anjou inherited England as King Henry II , forging the huge Angevin Empire . His 1152 marriage to Eleanor of Aquitaine added wealthy southern lands from Gascony and Poitou to Bordeaux. As a result, England’s king ruled more French soil than France’s monarch. Yet this empire was never a single modern country. Henry’s relationship between England and France stayed awkward because he ruled England outright while kneeling as a feudal vassal to France’s king for Normandy, Anjou, and Aquitaine.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor How did Henry II and Eleanor assemble the Angevin Empire (1154)? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the scale organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in The Angevin Empire, Ireland and Losses Under King John (1154–1216).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L2 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Henry II, Eleanor & Ireland"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source B vs D comparison"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "20m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on 1204, Bouvines & Magna Carta"
+            },
+            {
+              "time": "30m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Weight Scale widget + Q2 Significance timed essay"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "English silver coin minted under Richard I to fund continental warfare. Class Discussion: How did high coin quality help Angevin armies fight abroad?",
+        "Source B": "Pro-Norman chronicle justifying Strongbow’s Leinster conquest to Henry II. Class Discussion: Which phrases reveal Gerald’s bias against Irish farmers?",
+        "Source C": "Double-sided wax Great Seal listing four competing realms around John. Class Discussion: Why was it impossible for one medieval king to guard Dublin and Bordeaux together?",
+        "Source D": "Indigenous Irish record reacting to armoured settlement in Leinster. Class Discussion: How does reading Source D alongside Source B reshape our verdict?",
+        "Source E": "French chronicle illustration of Philip II’s triumph at Bouvines in 1214. Class Discussion: How did victory in France change French kingship as well as English?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "Part 1: Conquered and conquerors — The Birth of English Identity: The Hundred Years’ War (1337–1453) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did England fight the Hundred Years’ War, and how did defeat spark the birth of English identity?",
+      "discussion_guidance": "In 1337 King Edward III began the Hundred Years’ War when French King Philip VI seized Aquitaine and threatened England’s vital wool trade with Flanders. Edward claimed the French throne through his French mother. Coastal merchants backed him eagerly to stop French Channel raids. Massed Welsh and English longbows stunned Europe at Crécy (1346) and Poitiers (1356). English forces captured French king John II and seized Calais as a walled Wool Staple port across the sea.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor Why did Edward III start the Hundred Years’ War (1337) and win at Crécy? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the ripple organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in The Birth of English Identity: The Hundred Years’ War (1337–1453).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L3 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Crécy, Agincourt, Joan of Arc & 1453"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A & C comparison"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "15m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on wool cloth & English identity"
+            },
+            {
+              "time": "35m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Ripple widget synthesis + Q4 16m + 4 SPaG timed essay"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "Fifteenth-century painting spotlighting yeoman archers beside noble banners. Class Discussion: How did ordinary archers gain higher status through longbow victories?",
+        "Source B": "Late nineteenth-century Panthéon painting romanticising Joan of Arc for French schoolchildren. Class Discussion: Why might an 1889 artist still care about 1429?",
+        "Source C": "Actual 1362 statute requiring English in royal courts across England. Class Discussion: Who stood to lose or gain most from ending courtroom French?",
+        "Source D": "Cargo vessel carrying raw wool and Gascon wine barrels in northern waters. Class Discussion: What happened to merchants when France took Gascony in 1453?",
+        "Source E": "Manuscript portrait commissioned by Chaucer’s admirer Thomas Hoccleve under Henry V. Class Discussion: Why did Chaucer choose English over Latin or French?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "Part 2: Looking west — Sugar and the Caribbean: Piracy, John Hawkins and the Slave Trade (c1550–1750) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did Tudor piracy turn into the Barbados sugar economy and Britain’s slave trade?",
+      "discussion_guidance": "Shut out of Spanish gold mines, Tudor sailors turned to piracy and plunder across the Atlantic. Captains such as Francis Drake and Walter Raleigh raided Spanish treasure ships under royal licences. Their stolen gold and silver filled Elizabeth I’s treasury and urged traders west. In 1562, Devon captain John Hawkins began the development of the slave trade in England. He seized 300 West Africans in Sierra Leone and sold them illegally in Spanish lands. Queen Elizabeth lent ships for his later trips, tying the Crown straight to human trafficking.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor How did Tudor piracy and John Hawkins launch England’s slave trade? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the pyramid organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in Sugar and the Caribbean: Piracy, John Hawkins and the Slave Trade (c1550–1750).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L4 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Hawkins, Barbados & Resistance"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source B & D analysis"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "20m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on Britain’s economy/diet"
+            },
+            {
+              "time": "30m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Pyramid organiser + Q2 Significance 8m timed essay"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "Coastal West African castle built by European companies to hold enslaved captives. Class Discussion: Why did stone forts make Atlantic slavery far larger than earlier raiding?",
+        "Source B": "Dictated testimony of Mary Prince linking colonial boiling houses directly to British consumers. Class Discussion: How does Mary Prince challenge British claims of moral goodness?",
+        "Source C": "Royal Navy-measured scale plan published by British abolitionists in 1788. Class Discussion: Why was a technical diagram sometimes more persuasive than an angry speech?",
+        "Source D": "Eyewitness survival testimony published in London in 1789 by Olaudah Equiano. Class Discussion: How does Equiano expose what ledgers leave blank?",
+        "Source E": "Jamaican national monument honouring Maroon guerrilla leader Queen Nanny. Class Discussion: What does the 1739 treaty prove about British military limits?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "Part 2: Looking west — Colonisation in North America: Raleigh, Jamestown and the Pilgrim Fathers (1584–c1750) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did early North American colonies nearly fail, and how did commodities and migrants make them thrive?",
+      "discussion_guidance": "Elizabethan courtier Sir Walter Raleigh backed the first English attempts at colonisation in North America in the 1580s. He named coastal lands Virginia to honour Elizabeth I and searched for bases to raid Spanish ships. Raleigh sent settlers to Roanoke Island in 1585 and 1587. Both efforts collapsed due to poor supply ships, drought, and violent clashes with local Algonquian tribes. By 1590, over 115 settlers vanished without trace, proving single courtiers lacked funds to keep distant colonies alive.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor Why did Sir Walter Raleigh’s 1580s Roanoke colonies vanish? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the matrix organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in Colonisation in North America: Raleigh, Jamestown and the Pilgrim Fathers (1584–c1750).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L5 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Raleigh, Jamestown, Powhatan & tobacco"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A & B cross-checking"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "20m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on Pilgrim Fathers & Frethorne’s indentured servants"
+            },
+            {
+              "time": "30m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Matrix widget + Q3 Similarity 8m timed comparison"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "Engraved 1616 portrait of Matoaka (Pocahontas) in Jacobean London. Class Discussion: Why did Virginia promoters dress Pocahontas like an English lady?",
+        "Source B": "Recorded challenge from Chief Powhatan defending Algonquian land and grain leverage. Class Discussion: What makes Powhatan’s warning logically clear to John Smith?",
+        "Source C": "Elizabethan court portrait showing Walter Raleigh’s wealth and ambition. Class Discussion: Why could single courtiers rarely sustain permanent colonies?",
+        "Source D": "Tobacco trade print contrasting leisured planter against Black field workers. Class Discussion: What shift in colonial labour does this label capture?",
+        "Source E": "Private teenage plea from Jamestown during the 1623 famine. Class Discussion: How does Source E balance heroic colonial stories?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "Part 2: Looking west — The War of Independence and Loss of the American Colonies (1754–1783) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Britain lose the American War of Independence, and did 1783 destroy British imperial power?",
+      "discussion_guidance": "Ironically, Britain’s crisis grew straight out of victory. In the Seven Years’ War (1756–63), British troops won French Canada, yet London ended deep in debt. To help pay for border forts, ministers passed the 1765 Stamp Act , taxing paper deeds, news sheets, and playing cards. Angry settlers shouted \"no taxation without representation\" because they elected zero MPs to Westminster. Worse, King George III’s 1763 Royal Proclamation stopped settlers grabbing Indigenous land west of the hills, angering rich planters like George Washington.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor Why did winning the Seven Years’ War (1763) spark colonial anger? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the domino organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in The War of Independence and Loss of the American Colonies (1754–1783).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L6 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on taxes, Paine & Saratoga"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A & B analysis"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "20m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on Dunmore, Yorktown & 1783 pivot"
+            },
+            {
+              "time": "30m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Domino organiser + Q2 Significance 8m response"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "Newspaper skull-and-crossbones border opposing Westminster’s Stamp Act. Class Discussion: How did printing presses amplify colonial unity?",
+        "Source B": "Plain-English best-seller by English-born radical Thomas Paine. Class Discussion: Why was Paine’s argument harder for George III to answer than tax petitions?",
+        "Source C": "Recorded appeal by Mohawk war leader Joseph Brant in London. Class Discussion: What happened to Iroquois lands after Britain signed peace in 1783?",
+        "Source D": "1775 royal decree offering freedom to rebels’ enslaved workers. Class Discussion: Did Dunmore act from hatred of slavery or war necessity?",
+        "Source E": "Eyewitness painting of a freed Black Loyalist cutting timber in cold Nova Scotia. Class Discussion: How did promises of freedom compare with post-1783 hardship?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "Part 2: Looking west — Migrants to and from Britain: Huguenots, Ulster Plantations and Highland Clearances (c1600–c1815) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did early modern migrants enter Britain, settle Ulster, and leave the Scottish Highlands?",
+      "discussion_guidance": "In October 1685, French king Louis XIV tore up the Edict of Nantes . Troops knocked down churches, ended Protestant rights, and stayed in homes. Over 50,000 skilled Huguenot migrants slipped across the sea to England, giving English the word \"refugee\". King William III welcomed Huguenot migration with public relief cash and shared Protestant faith. Weavers, clockmakers, and skilled craft workers settled in London, Dover, and Norwich. Their skill lifted British trades while testing some local guilds.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor Why did 50,000 Huguenots flee France for England after 1685? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the matrix organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in Migrants to and from Britain: Huguenots, Ulster Plantations and Highland Clearances (c1600–c1815).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L7 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Huguenots & Ulster"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A, B & C comparison"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "15m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on Culloden & Highland Clearances"
+            },
+            {
+              "time": "35m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Matrix organiser + Part 1–2 Q4 16m + 4 SPaG timed essay"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "1686 Dutch protest print exposing French dragoons enforcing conversion. Class Discussion: How does Source A explain why the word \"refugee\" began with Huguenots?",
+        "Source B": "Hogarth’s 1738 street scene outside a Soho Huguenot chapel. Class Discussion: What shows peaceful cultural identity without ghetto isolation?",
+        "Source C": "Thomas Raven’s 1622 plantation map of fortified Derry/Londonderry. Class Discussion: Why does the contrast between stone houses and outer cabins matter?",
+        "Source D": "Thomas Faed’s 1865 Highland embarkation painting showing all generations exiled together. Class Discussion: How did clearances change Canada and the empire?",
+        "Source E": "Eyewitness stonemason account of burning Strathnaver crofts in 1814. Class Discussion: Why do estate ledgers leave out stories like Donald MacLeod’s?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "Part 3: Expansion and empire — Expansion in India: The East India Company, Robert Clive and Warren Hastings (1600–1856) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did the East India Company build an Indian empire under Robert Clive and Warren Hastings?",
+      "discussion_guidance": "Founded in 1600 to buy Asian pepper and cotton, the East India Company (EIC) worked only by permission of Mughal emperors. Merchants held small coastal forts at Bombay, Madras, and Calcutta. Trade in Dhaka muslin, silk, and Chinese tea paid huge profits to London owners. By the 1740s, however, Mughal central rule weakened while French and British rivals clashed in southern India. Hiring Indian troops called sepoys armed with European muskets, merchants quietly turned into armed rulers.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor How did the East India Company turn merchant forts into military power? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the clash organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in Expansion in India: The East India Company, Robert Clive and Warren Hastings (1600–1856).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L8 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on EIC, Clive & Hastings"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A & B analysis"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "20m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on 1784 India Act & cloth shifts"
+            },
+            {
+              "time": "30m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Clash organiser + Q3 Similarity 8m response"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "18th-century Indian court miniature of young Nawab Siraj ud-Daulah. Class Discussion: Why did Siraj see Fort William’s new walls as breaking Bengal law?",
+        "Source B": "Benjamin West’s Company-paid oil painting of the 1765 Diwani scroll. Class Discussion: Which details turn armed defeat into calm consent?",
+        "Source C": "Edmund Burke’s 1788 speech prosecuting Warren Hastings in Westminster Hall. Class Discussion: Why did MPs fear Indian tyranny might harm British liberty?",
+        "Source D": "Hand-loomed Dhaka muslin jamdani cloth preserved at the Met. Class Discussion: How did British cotton duties change Indian towns?",
+        "Source E": "Company silver rupee coined in Calcutta bearing Mughal emperor Shah Alam’s name. Class Discussion: Why did the EIC pretend Mughal emperors still ruled?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "Part 3: Expansion and empire — The Indian Rebellion (1857): Causes, Impact and the British Raj (1848–1900) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "What caused the 1857 Indian Rebellion, and how did crushing it transform British rule in India?",
+      "discussion_guidance": "Beneath calm appearances, anger against East India Company arrogance ran deep long before 1857. Under Governor-General Lord Dalhousie (1848–56), the Doctrine of Lapse let Britain seize princely kingdoms lacking natural male heirs. Britain took Satara, Jhansi, and wealthy Muslim kingdom Oudh, home to thousands of Bengal sepoys. Meanwhile, British Christian missionaries built schools and banned ancient Hindu customs like sati. Many Indians feared forced Christian conversion. Worse, British officers dropped Persian for English and treated veteran Indian troops with racist scorn and low pay.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor What long-term Company policies angered Indian rulers, soldiers, and villagers? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the domino organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in The Indian Rebellion (1857): Causes, Impact and the British Raj (1848–1900).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L9 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Dalhousie, Meerut & Lakshmibai"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source B & C analysis"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "20m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on 1858 Act, Railways & 1885 Congress"
+            },
+            {
+              "time": "30m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Domino organiser + Q2 Significance 8m response"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "1858 post-assault photo of Delhi’s battered Cashmere Gate by Felice Beato. Class Discussion: How does early war photography shape our view differently from heroic paintings?",
+        "Source B": "Regional campaign map pinpointing northern uprising hubs vs loyal southern/Punjabi lands. Class Discussion: Why was geography decisive in 1857–58?",
+        "Source C": "Rebel manifesto issued in Mughal Delhi’s name appealing across Hindu and Muslim classes. Class Discussion: Which complaint in Source C mattered most to ordinary families?",
+        "Source D": "1877 British newspaper engraving of starving South Indian families at Bellary. Class Discussion: Why did huge food famines happen even after Britain built 25,000 miles of railway?",
+        "Source E": "Queen Victoria’s November 1858 imperial decree ending annexations. Class Discussion: How sincere was \"equal and fair protection\" inside the later Raj?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "Part 3: Expansion and empire — Expansion in Africa: Scramble, Cecil Rhodes, the Boer War and Propaganda (c1800–1902) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Britain join the Scramble for Africa, and how did the Boer War shatter imperial confidence?",
+      "discussion_guidance": "Before 1870, Britain mainly guarded sea ports in West Africa and the southern Cape taken from Dutch rule in 1806. Early trade and missionary activity saw Scottish explorer David Livingstone preach Christian faith and clean trade against inland slaving, while firms bought West African palm oil for UK mills. High stakes jumped in 1869 when Egypt opened the Suez Canal , cutting the steam voyage to India in half. When Egyptian army leaders rose up in 1882, British warships shelled Alexandria and seized Egypt to guard the canal.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor Why did the Suez Canal and missionaries pull Britain deeper into Africa? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the scale organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in Expansion in Africa: Scramble, Cecil Rhodes, the Boer War and Propaganda (c1800–1902).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L10 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Suez, Berlin & Rhodes"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A & D analysis"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "20m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on Boer War & Social Darwinism"
+            },
+            {
+              "time": "30m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Scale organiser + Q3 Similarity 8m response"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "1899 soap advert weaving hygiene imagery with Kipling’s poetry. Class Discussion: Why was consumer advertising stronger than government speeches?",
+        "Source B": "Press photo of Hiram Maxim’s rapid-fire gun. Class Discussion: How did Maxim guns shift odds sharply between 1879 and 1898?",
+        "Source C": "Recorded Zulu voice contesting British excuses for invading Zululand. Class Discussion: What changes when we hear Zulu motives beside British papers?",
+        "Source D": "1884 Belgian cartoon showing diplomats slicing Africa like a cake. Class Discussion: How accurately did this print predict 1885 borders?",
+        "Source E": "Eyewitness camp report by Emily Hobhouse exposing child deaths in Bloemfontein. Class Discussion: Why were Black African camp deaths still ignored in Britain?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "Part 3: Expansion and empire — Victorian Migration: Irish, Jewish, Convict Transportation and Asians in Africa (c1800–1905) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did millions migrate within Britain, flood into Victorian cities, or sail across the Empire after 1800?",
+      "discussion_guidance": "Inside Britain after 1800, mass migration from rural to urban settings turned a farming land into the world’s first town workshop. New ploughs, enclosed fields, and mill pay drew folk off Welsh, Norfolk, and Scottish farms into crowded towns like Manchester , Birmingham, and Glasgow. By 1851, over half of Britain lived in towns. Moving coal and cloth needed tough navvy gangs digging canals and rail cuts across Britain. Mobile work camps spread fast across shires long before steam liners raced across seas.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor Why did millions move from British villages into industrial cities after 1800? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the continuity organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in Victorian Migration: Irish, Jewish, Convict Transportation and Asians in Africa (c1800–1905).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L11 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Urban shift, Irish & Jewish Whitechapel"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source B, C & D comparison"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "15m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on Botany Bay & Uganda Railway"
+            },
+            {
+              "time": "35m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Continuity organiser + Parts 2–3 Q4 16m + 4 SPaG timed essay"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "1839 lithograph of migrant navvies cutting railway embankments by muscle power. Class Discussion: Why was internal migration needed before trains could run?",
+        "Source B": "1888 Whitechapel newspaper sketches blending real poverty with tabloid panic. Class Discussion: How can newspapers show truth and bias in the exact same drawing?",
+        "Source C": "East End MP’s 1905 Commons speech blaming poor refugees for low pay. Class Discussion: Who actually set low sweatshop wages—refugees or employers?",
+        "Source D": "Whitechapel community soup kitchen funded inside Anglo-Jewry. Class Discussion: How does Source D challenge Source C’s claim about taxpayer burdens?",
+        "Source E": "Early Nairobi Station postcard by Goan photographer D. V. Figueira. Class Discussion: Why does Nairobi’s early origin help explain 1970s migration from Uganda?"
+      }
+    },
+    "lesson_13": {
+      "curriculum_link": "Part 4: Britain in the 20th century — The End of Empire: World Wars, Suez, Gandhi, Nkrumah and Kenyatta (1914–1965) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Britain’s global empire collapse so rapidly between 1945 and 1965?",
+      "discussion_guidance": "To trace the end of Empire , start with the impact of the First and Second World Wars . Over 1.3 million Indian troops plus African and Caribbean units fought across Flanders, Burma, and Africa. Huge colonial losses proved Britain could no longer guard its empire alone. Broken home-rule vows after 1918 and Japan’s shocking fall of Singapore in 1942 smashed white imperial pride. By 1945, Britain stood deeply broke and in debt to anti-colonial America.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor How did the two World Wars weaken Britain’s hold on its empire by 1945? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the ripple organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in The End of Empire: World Wars, Suez, Gandhi, Nkrumah and Kenyatta (1914–1965).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L12 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on World Wars, Gandhi/Partition & Suez 1956"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source B & E evaluation"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "20m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on Nkrumah & Kenyatta"
+            },
+            {
+              "time": "30m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Ripple organiser + Q2 Significance 8m response"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "1915 Brighton photo showing wounded Indian troops far from Flanders trenches. Class Discussion: How did wartime loyalty raise self-rule hopes afterwards?",
+        "Source B": "1956 campaign map showing troops capturing Port Said before political collapse. Class Discussion: How can an army win battles on a map yet lose the crisis?",
+        "Source C": "Formal photo of Jomo Kenyatta after colonial prison to lead Kenya. Class Discussion: Why did London release and deal with Kenyatta?",
+        "Source D": "Accra midnight rally speech by Kwame Nkrumah tying Ghana to all Africa. Class Discussion: Why did London watch 1957 Ghana so nervously?",
+        "Source E": "August 1947 refugee train crowded with families across Punjab. Class Discussion: Why did rushing departure in 1947 cause huge human tragedy?"
+      }
+    },
+    "lesson_14": {
+      "curriculum_link": "Part 4: Britain in the 20th century — Legacy of Empire: Windrush, Claudia Jones and Migration from Asia and Africa (1948–1979) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Commonwealth citizens migrate to post-war Britain, and how did they reshape British life despite racism?",
+      "discussion_guidance": "Facing bombed towns and deep worker shortages in 1948, Britain passed the British Nationality Act . It confirmed 800 million Commonwealth people held full right to live and work in Britain. The new NHS , London buses, and British Rail recruited staff directly across Jamaica, Barbados, and Trinidad. On 22 June 1948, ‘Windrush’ and the Caribbean migrants became a lasting landmark when 492 passengers docked aboard HMT Empire Windrush at Tilbury. Many were Black RAF airmen coming back to rebuild the \"Mother Country\".",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor Why did Caribbean pioneers board Empire Windrush to Britain in 1948? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the pyramid organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in Legacy of Empire: Windrush, Claudia Jones and Migration from Asia and Africa (1948–1979).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L13 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Windrush, Claudia Jones & Bristol Boycott"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A, B & D analysis"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "15m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on Idi Amin/Uganda Asians & Grunwick"
+            },
+            {
+              "time": "35m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Pyramid organiser + Q3 Similarity 8m comparison"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "Archival portrait of Claudia Jones, founder of Britain’s first Black newspaper and Carnival. Class Discussion: Why was culture such an effective answer to 1958 violence?",
+        "Source B": "1989 Notting Hill Carnival masquerade in W11 streets. Class Discussion: How has Caribbean heritage reshaped London’s shared identity?",
+        "Source C": "Willesden street mural honouring tiny striker Jayaben Desai at Grunwick. Class Discussion: Why did white British miners and postmen march behind Desai?",
+        "Source D": "1948 Empire Windrush RAF veteran Sam King explaining his journey. Class Discussion: How does Sam King’s wartime service change views of 1948?",
+        "Source E": "1973 press portrait of Ugandan dictator Idi Amin. Class Discussion: How did Britain’s imperial Uganda Railway in the 1890s make Britain responsible in 1972?"
+      }
+    },
+    "lesson_15": {
+      "curriculum_link": "Part 4: Britain in the 20th century — Legacy of Empire: The Commonwealth and the Falklands War (1949–1999) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Empire become the Commonwealth, and how did the 1982 Falklands War shape Britain?",
+      "discussion_guidance": "To keep trade, goodwill, and shared law alive, Britain reshaped its empire via the 1949 London Declaration . By letting India stay as a free state without swearing oaths to the Crown, Britain launched the Commonwealth as a voluntary club of equal members. Guided politely by Queen Elizabeth II and backed from Marlborough House (1965), the Commonwealth linked 56 nations. Shared law, student grants, trade ties, and four-yearly Commonwealth Games bound a third of Earth’s folk calmly together.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor How did the 1949 London Declaration turn Empire into the Commonwealth? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the continuity organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in Legacy of Empire: The Commonwealth and the Falklands War (1949–1999).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L14 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Commonwealth & 1982 invasion"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A & E analysis"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "20m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on San Carlos, Stanley & 1997 Handover"
+            },
+            {
+              "time": "30m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Continuity organiser + Q2 Significance 8m response"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "1949 pledge creating equal voluntary Commonwealth membership. Class Discussion: Why did allowing an Indian Republic save the Commonwealth?",
+        "Source B": "Margaret Thatcher’s triumph claim framing 1982 as reversing post-Suez decline. Class Discussion: How did Thatcher use victory to reshape British politics?",
+        "Source C": "Front-line soldier letter exposing mud, sleet, and fear behind London headlines. Class Discussion: Why is infantry testimony needed beside press headlines?",
+        "Source D": "Brixton civic square renamed Windrush Square in 1998. Class Discussion: How does Windrush Square represent a different British identity than Falklands flags?",
+        "Source E": "President Nyerere of Tanzania pressing Britain over South Africa in 1985. Class Discussion: How did former colonies reshape Britain’s moral debate?"
+      }
+    },
+    "lesson_16": {
+      "curriculum_link": "Part 4: Britain in the 20th century — Britain and Europe: Cold War, EU Membership and Modern Migration (1945–Present) (AQA Paper 2 Sec A 8145/2A/C: Q1 Utility 8m, Q2 Significance 8m, Q3 Compare 8m, Q4 Factor Essay 16m + 4 SPaG).",
+      "discussion_question": "How did Britain’s relationship with Europe evolve from 1945 to Brexit, and how has modern migration reshaped Britain?",
+      "discussion_guidance": "Even before joining Europe formally, war pushed mainland refugees into British towns. Britain took 250,000 Belgian WWI refugees, 10,000 Kindertransport Jewish children, and 150,000 Polish soldiers under the 1947 Polish Resettlement Act. Still, Winston Churchill thought Britain belonged outside France and Germany’s 1957 Common Market. Yet slow 1950s–60s growth, lost colonies, and 1956 Suez shifted views fast. After President de Gaulle blocked two bids, Prime Minister Edward Heath won entry to the EEC (later called membership of European Union ) in January 1973. Voters backed staying in by 67% in 1975.",
+      "misconceptions": [
+        {
+          "misconception": "Dismissing biased posters or travel accounts on AQA Q1 (8m) as \"useless\".",
+          "correction": "Explain why contemporary bias itself reveals public attitudes, imperialist propaganda, or migrant pressures at that exact date."
+        },
+        {
+          "misconception": "Writing pure narrative stories on Q2 (8m) or covering only one Part on Q4 (16+4 SPaG).",
+          "correction": "Balance short-term vs long-term significance explicitly and evaluate at least two Parts across multiple AQA factors."
+        },
+        {
+          "misconception": "Treating migration as purely modern (post-1948) rather than continuous since c790.",
+          "correction": "Anchor Why did Britain pivot from post-war isolation to join the EEC in 1973? directly inside Britain’s 1,200-year arc of Vikings, Normans, Huguenots, and Commonwealth links."
+        }
+      ],
+      "send_adaptation": "Use the clash organiser drawer and worked Stage 1 notes to scaffold oral rehearsal before writing.",
+      "stretch_challenge": "Evaluate whether economic resources or government force played the bigger role in Britain and Europe: Cold War, EU Membership and Modern Migration (1945–Present).",
+      "safeguarding_impartiality": null,
+      "delivery_plan": {
+        "format": "2 × 50 mins",
+        "lesson_1": {
+          "title": "Lesson 1 (50 mins): Narrative & Chronological Notes",
+          "phases": [
+            {
+              "time": "10m",
+              "label": "Starter & Hook",
+              "instruction": "Do Now (L15 review)"
+            },
+            {
+              "time": "25m",
+              "label": "Core Narrative & Verso Notes",
+              "instruction": "Blocks 1–3 on Poles, EEC 1973, 1989 Berlin Wall & 2004 Poles"
+            },
+            {
+              "time": "15m",
+              "label": "Source Scrutiny",
+              "instruction": "Source A, B & D analysis"
+            }
+          ]
+        },
+        "lesson_2": {
+          "title": "Lesson 2 (50 mins): Sources & AQA Exam Practice",
+          "phases": [
+            {
+              "time": "15m",
+              "label": "Narrative Consolidation",
+              "instruction": "Blocks 4–5 on non-EU arrivals & 2016 Brexit"
+            },
+            {
+              "time": "35m",
+              "label": "Organiser & AQA Writing",
+              "instruction": "Clash organiser + Full-Course Q4 16m + 4 SPaG timed essay"
+            }
+          ]
+        }
+      },
+      "source_context": {
+        "Source A": "1938 photo of lone Jewish children landing at Harwich. Class Discussion: How did Kindertransport balance compassion against tight border limits?",
+        "Source B": "1945 British Army photo of displaced Polish refugees barred by Soviet rule. Class Discussion: Why did Polish families stay loyal to Britain across generations?",
+        "Source C": "European Union flag flying outside Westminster before 2020 Brexit. Class Discussion: Why did Parliament and Brussels clash over sovereignty?",
+        "Source D": "Paired Leave and Remain campaign arguments from 2016. Class Discussion: Which campaign claims held up to facts afterwards?",
+        "Source E": "Police photo of the 1970 Mangrove Nine march in Notting Hill. Class Discussion: Why did Black Britons keep fighting in courtrooms during the 1970s?"
+      }
+    }
+  }
+}

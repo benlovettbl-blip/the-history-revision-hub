@@ -82,6 +82,7 @@ const CANONICAL_UNITS = [
   'aqa_conflict_asia',
   'aqa_health_people',
   'aqa_power_people',
+  'aqa_migration_empires',
   'aqa_elizabethan_england',
   'aqa_norman_england',
   'aqa_america_opportunity',

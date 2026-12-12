@@ -310,6 +310,13 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'aqa-gcse',
     board: 'AQA',
   },
+  aqa_migration_empires: {
+    paperPrefix: 'Paper 2A',
+    title: 'Britain: Migration, Empires & the People (c790–Present)',
+    shortTitle: 'Britain: Migration, Empires & the People',
+    stage: 'aqa-gcse',
+    board: 'AQA',
+  },
   aqa_elizabethan_england: {
     paperPrefix: 'Paper 2B',
     title: 'Elizabethan England (c. 1568–1603)',

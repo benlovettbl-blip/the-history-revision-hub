@@ -227,6 +227,12 @@ export function renderDashboard() {
       paperBadge: 'Paper 2A • Thematic',
       stageLabel: 'AQA Paper 2 (Sec A)',
     },
+    aqa_migration_empires: {
+      paper: '8145/2A/C',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 2A • Thematic',
+      stageLabel: 'AQA Paper 2 (Sec A)',
+    },
     aqa_elizabethan_england: {
       paper: '8145/2B/C',
       stage: 'aqa-gcse',
@@ -3475,16 +3481,30 @@ const AQA_PORTAL_UNITS = {
     paperName: 'Paper 2 Section A (AA): Britain: Health and the people: c1000 to the present day',
     searchHint: 'Select GCSE History (8145) → Paper 2 Section A (AA: Health and the people) for Question Papers, Sources Booklets, and Mark Schemes.',
   },
-  aqa_power_people: {
   aqa_conflict_asia: {
-    paperCode: '8145/1B/D',
-    paperName: 'Paper 1 Section B (BD): Conflict and tension in Asia, 1950–1975',
-    searchHint: 'Select GCSE History (8145) → Paper 1 Section B (BD: Conflict and tension in Asia, 1950–1975) for Question Papers, Sources Booklets, and Mark Schemes.',
-  },
-    paperCode: '8145/2A/B',
-    paperName: 'Paper 2 Section A (AB): Britain: Power and the people: c1170 to the present day',
-    searchHint: 'Select GCSE History (8145) → Paper 2 Section A (AB: Power and the people) for Question Papers, Sources Booklets, and Mark Schemes.',
-  },
+      paper: '8145/1B/D',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 1B • Asia 1950–75',
+      stageLabel: 'AQA Paper 1 (Sec B)',
+    },
+    aqa_health_people: {
+      paper: '8145/2A/A',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 2A • Thematic',
+      stageLabel: 'AQA Paper 2 (Sec A)',
+    },
+    aqa_power_people: {
+      paper: '8145/2A/B',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 2A • Thematic',
+      stageLabel: 'AQA Paper 2 (Sec A)',
+    },
+    aqa_migration_empires: {
+      paper: '8145/2A/C',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 2A • Thematic',
+      stageLabel: 'AQA Paper 2 (Sec A)',
+    },
   aqa_elizabethan_england: {
     paperCode: '8145/2B/C',
     paperName: 'Paper 2 Section B (BC): Elizabethan England, c1568–1603',
@@ -3828,7 +3848,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '40 Marks + 4 SPaG';
     pacingSummary =
       'Section B Duration: 60 mins &bull; Q1 Source A (4m) &bull; Q2 Sources B &amp; C Utility (12m) &bull; Q3 Write an Account (8m) &bull; Q4 Essay (16m + 4 SPaG)';
-  } else if (unitId === 'aqa_health_people' || unitId === 'aqa_power_people' || unitId === 'aqa_elizabethan_england' || unitId === 'aqa_norman_england') {
+  } else if (unitId === 'aqa_health_people' || unitId === 'aqa_power_people' || unitId === 'aqa_migration_empires' || unitId === 'aqa_elizabethan_england' || unitId === 'aqa_norman_england') {
     if (unitId === 'aqa_health_people') {
       specTitle = 'AQA Paper 2 Sec A (AA): Britain: Health and the people: c1000 to the present day';
       specPaperRef = '8145/2A/A';
@@ -3836,6 +3856,10 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     } else if (unitId === 'aqa_power_people') {
       specTitle = 'AQA Paper 2 Sec A (AB): Britain: Power and the people: c1170 to the present day';
       specPaperRef = '8145/2A/B';
+      defaultMarks = '40 Marks + 4 SPaG';
+    } else if (unitId === 'aqa_migration_empires') {
+      specTitle = 'AQA Paper 2 Sec A (AC): Britain: Migration, empires and the people: c790 to the present day';
+      specPaperRef = '8145/2A/C';
       defaultMarks = '40 Marks + 4 SPaG';
     } else if (unitId === 'aqa_norman_england') {
       specTitle = 'AQA Paper 2 Sec B (BA): Norman England, c1066–c1100';

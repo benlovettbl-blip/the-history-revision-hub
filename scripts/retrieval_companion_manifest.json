@@ -1262,6 +1262,27 @@
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 10.4,
       "minAnswerPt": 9.8
+    },
+    "aqa_migration_empires": {
+      "unit": "aqa_migration_empires",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "Britain: Migration, empires and the people: c790 to the present day",
+      "pdf": "pdfs/aqa_migration_empires_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_migration_empires_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/aqa_migration_empires/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/aqa_migration_empires/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
+      "lessons": 16,
+      "questions": 190,
+      "throwbacks": 30,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
     }
   },
   "generatedAt": "2026-12-11T23:53:37.985Z"

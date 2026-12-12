@@ -173,6 +173,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'aqa_migration_empires',
+    slug: 'aqa-gcse-migration-empires-and-the-people-c790-present',
+    aliases: ['aqa-migration-and-empires', 'aqa-8145-migration-empires', 'britain-migration-empires-and-the-people'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 2 Sec A • 8145/2A/C)',
+    heading: 'Britain: Migration, empires and the people: c790 to the present day',
+    seoTitle:
+      'AQA GCSE Britain: Migration, Empires & the People (c790–Present) | Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 2 Section A Option AC (8145/2A/C) revision and classroom lessons for Britain: Migration, empires and the people, c790–Present: Vikings & Danelaw, Cnut & Emma, 1066, Angevin Empire & Ireland, Hundred Years’ War, Slavery & Queen Nanny, North America, US Independence, Huguenots & Clearances, East India Company, 1857 Rebellion, Scramble for Africa, Victorian Migrants, Decolonisation, Empire Windrush, Grunwick, Falklands, and EU Migration.',
+    priority: '0.9',
+  },
+  {
     unitId: 'aqa_elizabethan_england',
     slug: 'aqa-gcse-elizabethan-england-c1568-1603',
     aliases: ['aqa-elizabethan-england', 'aqa-8145-elizabethan-england', 'elizabethan-england-c1568-1603'],

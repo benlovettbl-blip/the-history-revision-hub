@@ -34,6 +34,7 @@ const GCSE_UNIT_IDS = new Set([
   'aqa_conflict_asia',
   'aqa_health_people',
   'aqa_power_people',
+  'aqa_migration_empires',
   'aqa_elizabethan_england',
   'aqa_norman_england',
   'american_west',
@@ -1071,9 +1072,10 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
   const tn = getMergedTeacherNotes(lesson, unitData, sidecar);
   const catEntry = getUnitCatalogEntry(canonicalId);
   const isOcr = canonicalId.startsWith('ocr_');
+  const isAqa = canonicalId.startsWith('aqa_');
   const cohortBadge = isGcse ? 'GCSE Teacher Companion' : 'KS3 Teacher Companion';
   const cohortSubtitle = isGcse
-    ? `${isOcr ? 'OCR GCSE Ancient History' : 'Pearson Edexcel'} • ${getCanonicalGcsePaperCode(canonicalId)} • ${meta.lessonLabel}`
+    ? `${isOcr ? 'OCR GCSE Ancient History' : isAqa ? 'AQA GCSE History (8145)' : 'Pearson Edexcel'} • ${getCanonicalGcsePaperCode(canonicalId)} • ${meta.lessonLabel}`
     : `${unitData?.year_group || 'Key Stage 3 History'} • ${meta.lessonLabel}`;
 
   const safeguardingHtml = renderSafeguardingCalloutHTML(tn);
@@ -1110,7 +1112,9 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
     (isGcse
       ? isOcr
         ? 'OCR J198 AO1 Historical Knowledge, AO2 Second-Order Analysis & AO3 Ancient Source Evaluation.'
-        : 'Edexcel AO1/AO2 Causal Explanation, AO3 Source Evidential Scrutiny & Substantiated Judgement.'
+        : isAqa
+          ? 'AQA 8145 AO1 Historical Knowledge, AO2 Second-Order Explanation & AO3/AO4 Source Evaluation.'
+          : 'Edexcel AO1/AO2 Causal Explanation, AO3 Source Evidential Scrutiny & Substantiated Judgement.'
       : 'Historical Enquiry (Sources A–E), Chronological Sequencing, Causation & Historical Interpretations.');
 
   ['ks2WorksheetModalOverlay', 'ks2TeacherGuidanceModalOverlay', 'unifiedTeacherGuidanceModalOverlay'].forEach(
@@ -1201,7 +1205,7 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 15px 18px;">
               <h4 style="margin: 0 0 7px 0; font-size: 0.87rem; font-weight: 800; color: #0f172a; display: flex; align-items: center; gap: 8px;">
                 <i class="fa-solid fa-landmark" style="color: #2563eb;"></i>
-                <span>${isGcse ? (isOcr ? 'OCR J198 Specification &amp; Exam Focus' : 'Edexcel Specification &amp; Exam Focus') : 'National Curriculum &amp; Enquiry Focus'}</span>
+                <span>${isGcse ? (isOcr ? 'OCR J198 Specification &amp; Exam Focus' : isAqa ? 'AQA 8145 Specification &amp; Exam Focus' : 'Edexcel Specification &amp; Exam Focus') : 'National Curriculum &amp; Enquiry Focus'}</span>
               </h4>
               <div style="font-size: 0.84rem; color: #334155; line-height: 1.58;">
                 ${formatRichText(tn.curriculum_link || lesson?.specification_anchor || catEntry?.specSubtitle || unitData?.title || '')}

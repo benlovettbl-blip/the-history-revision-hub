@@ -225,6 +225,12 @@
       "code": "8145/1B/D",
       "specFile": "aqa_8145_conflict_asia.json",
       "skipLesson0": false
+    },
+    "aqa_migration_empires": {
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "code": "8145/2A/C",
+      "specFile": "aqa_8145_migration_empires.json",
+      "skipLesson0": false
     }
   }
 }

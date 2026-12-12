@@ -834,6 +834,48 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  aqa_migration_empires: {
+    unitTitle: 'Britain: Migration, empires and the people: c790 to the present day',
+    shortTitle: 'AQA Migration, Empires & People (c790–Present)',
+    unitCode: 'AQA Paper 2 Sec A (8145/2A/C)',
+    badgeColor: '#0f284e',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: Conquered and conquerors (c790–c1500)',
+        shortTitle: 'Part 1: Conquered (12p)',
+        period: 'c790–c1500',
+        htmlUrl: '/units/aqa_migration_empires/textbook_part1.html',
+        pdfUrl: '/pdfs/aqa_migration_empires_textbook_part1.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: Looking west (c1500–c1800)',
+        shortTitle: 'Part 2: Looking West (12p)',
+        period: 'c1500–c1800',
+        htmlUrl: '/units/aqa_migration_empires/textbook_part2.html',
+        pdfUrl: '/pdfs/aqa_migration_empires_textbook_part2.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: Expansion and empire (c1800–c1900)',
+        shortTitle: 'Part 3: Expansion (12p)',
+        period: 'c1800–c1900',
+        htmlUrl: '/units/aqa_migration_empires/textbook_part3.html',
+        pdfUrl: '/pdfs/aqa_migration_empires_textbook_part3.pdf',
+      },
+      KT4: {
+        id: 'KT4',
+        title: 'Part 4: Britain in the 20th century (c1900–Present)',
+        shortTitle: 'Part 4: 20th Century (12p)',
+        period: 'c1900–Present',
+        htmlUrl: '/units/aqa_migration_empires/textbook_part4.html',
+        pdfUrl: '/pdfs/aqa_migration_empires_textbook_part4.pdf',
+      },
+    },
+  },
+
   aqa_elizabethan_england: {
     unitTitle: 'Elizabethan England, c1568–1603',
     shortTitle: 'AQA Elizabethan England (c1568–1603)',
