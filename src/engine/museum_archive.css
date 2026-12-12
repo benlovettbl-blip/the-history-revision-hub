@@ -704,3 +704,253 @@ dialog.hh-museum-lightbox-dialog::backdrop {
 .wsr-prof-museum-thumb-btn.locked img {
   filter: grayscale(1) opacity(0.35);
 }
+
+/* Archaeologist Mystery Lightbox & Evidence Split */
+.hh-museum-clue-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+}
+
+@media (max-width: 600px) {
+  .hh-museum-clue-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hh-museum-clue-chip {
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+
+.hh-museum-clue-chip span {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #fbbf24;
+}
+
+.hh-museum-clue-chip strong {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.hh-museum-mystery-prompt {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(251, 191, 36, 0.12);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #fef3c7;
+}
+
+.hh-museum-stw-row {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 0.78rem;
+  color: #cbd5e1;
+}
+
+.hh-museum-evidence-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .hh-museum-evidence-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hh-museum-evidence-box {
+  background: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.38);
+  border-radius: 11px;
+  padding: 10px 12px;
+}
+
+.hh-museum-evidence-box.limit {
+  background: rgba(30, 41, 59, 0.72);
+  border-color: rgba(148, 163, 184, 0.34);
+}
+
+.hh-museum-evidence-box strong {
+  display: block;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #fbbf24;
+  margin-bottom: 4px;
+}
+
+.hh-museum-evidence-box.limit strong {
+  color: #7dd3fc;
+}
+
+.hh-museum-evidence-box p {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.46;
+  color: #f1f5f9;
+}
+
+.hh-museum-note-box {
+  margin-top: 12px;
+}
+
+/* Curator's Debate Finale */
+.hh-museum-debate-card {
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1.5px solid rgba(251, 191, 36, 0.4);
+}
+
+.hh-museum-debate-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hh-museum-debate-eyebrow {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fbbf24;
+}
+
+.hh-museum-debate-title {
+  margin: 4px 0 4px;
+  font-size: 1.12rem;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+.hh-museum-debate-prompt {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  line-height: 1.45;
+}
+
+.hh-museum-claims-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+@media (max-width: 700px) {
+  .hh-museum-claims-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hh-museum-claim-box {
+  background: rgba(30, 41, 59, 0.68);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.hh-museum-claim-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #7dd3fc;
+}
+
+.hh-museum-claim-text {
+  margin: 5px 0 10px;
+  font-size: 0.86rem;
+  line-height: 1.48;
+  color: #f8fafc;
+}
+
+.hh-museum-field-lbl {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #cbd5e1;
+  margin-bottom: 5px;
+}
+
+.hh-museum-select,
+.hh-museum-input {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 16px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.38);
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.hh-museum-plaque-wrap {
+  margin-top: 12px;
+}
+
+.hh-museum-debate-actions {
+  margin-top: 12px;
+}
+
+.hh-museum-synthesis-box {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 11px;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  color: #ecfdf5;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+@media print {
+  .hh-museum-page {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .hh-museum-card,
+  .hh-museum-debate-card,
+  .hh-museum-claim-box,
+  .hh-museum-synthesis-box {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: 1px solid #94a3b8 !important;
+  }
+  .hh-museum-title,
+  .hh-museum-card-name,
+  .hh-museum-debate-title,
+  .hh-museum-claim-text,
+  .hh-museum-field-lbl,
+  .hh-museum-select,
+  .hh-museum-input {
+    color: #000000 !important;
+    background: #ffffff !important;
+  }
+}

@@ -152,78 +152,165 @@ export const UNIT_RELIC_COLLECTIONS = {
     title: 'Medieval Realms',
     era: '1066–1485',
     keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Who Really Shaped Medieval England?',
+      prompt:
+        'Using the six physical objects above rather than royal chronicles, pair one object that supports each interpretation below—then compare your verdict with the Historian’s Synthesis.',
+      claimA: {
+        label: 'Claim A · Power From Above',
+        text: 'Medieval England was shaped mainly from the top down—by kings, royal tax collectors, church shrines, and laws passed in Westminster.',
+      },
+      claimB: {
+        label: 'Claim B · Everyday Life From Below',
+        text: 'Ordinary villagers, merchants, spinners, and rebellious workers shaped Medieval England just as powerfully through daily trade, belief, and defiance.',
+      },
+      synthesis:
+        'Top-down laws and royal armies rarely tell the whole story. Even Edward the Confessor’s silver coins only worked because ordinary market traders trusted and snipped them into small change, while a single spindle whorl or pilgrim flask reveals an economy and spiritual life built by women and villagers whom royal monks seldom bothered to name.',
+    },
     exhibits: [
       {
         id: 'med_eng_01',
         tier: 1,
-        name: 'Silver Penny of King Harold II',
-        date: '1066',
-        image: 'images/medieval_england/harold_godwinson_penny.jpg',
-        archive: 'Yorkshire Museum / British Museum',
+        name: 'Cut Silver Halfpenny of Edward the Confessor',
+        date: 'AD 1044–1046',
+        lessonLink: 'Lesson 1 · 1066 & Hastings',
+        image: 'images/medieval_england/museum_01_cut_silver_halfpenny.jpg',
+        archive: 'Portable Antiquities Scheme (PAS FindID 987793)',
+        mysteryClues: [
+          { label: 'Material', value: 'Thin hammered silver' },
+          { label: 'Form', value: 'Snipped straight down the middle' },
+          { label: 'Find-spot', value: 'Ploughsoil in Suffolk, England' },
+        ],
+        mysteryPrompt:
+          'This coin has not snapped by accident. Why would someone take shears and deliberately cut a king’s silver penny cleanly in two?',
         placard:
-          'Struck during Harold Godwinson’s brief nine-month reign in 1066, this silver penny shows the crowned Anglo-Saxon king in profile holding a royal sceptre. Minting coins carrying his own portrait and title was one of the fastest ways a new medieval monarch proved his authority across the shires.',
+          'Struck at Norwich by a moneyer named Godwine two decades before 1066, this silver penny of Edward the Confessor was deliberately snipped down its cross to turn one penny into two halfpennies. Before small copper coins existed, ordinary market shoppers needed tiny denominations to buy bread, ale, or salt—so traders cut official silver pennies along the reverse cross lines.',
+        revealsWhatChroniclesMiss:
+          'Pre-1066 England was no backwards “Dark Age”: its tightly regulated silver coinage reached village markets and made the kingdom rich enough for three rivals to fight over in 1066.',
+        evidenceLimit:
+          'We cannot tell from a cut coin lost in Suffolk ploughsoil who snipped it—a wealthy tax collector, a baker giving change, or a traveller.',
         whyItMatters:
-          'Demonstrates how Anglo-Saxon kings relied on royal coinage and administrative control even under immediate threat of invasion in 1066.',
+          'Proves pre-1066 England ran a busy, trustworthy silver economy down to everyday halfpenny purchases.',
       },
       {
         id: 'med_eng_02',
         tier: 2,
-        name: 'Great Seal of William the Conqueror',
-        date: 'c. 1070–1080',
-        image: 'images/medieval_england/william_conqueror_seal.jpg',
-        archive: 'British Library / Archives Nationales de France',
+        name: 'Split Wooden Exchequer Tally Sticks',
+        date: 'Medieval',
+        lessonLink: 'Lesson 2 · Norman Control & Taxation',
+        image: 'images/medieval_england/museum_02_exchequer_tally_sticks.jpg',
+        archive: 'Winchester City Council Museums',
+        mysteryClues: [
+          { label: 'Material', value: 'Split timber with square peg-hole' },
+          { label: 'Markings', value: 'Sharp edge notches and faded Latin ink' },
+          { label: 'Origin', value: 'Hampshire museum collection' },
+        ],
+        mysteryPrompt:
+          'Look closely at the top edge and the flat face. Why cut notches into a stick and drill a square hole if clerks could already write?',
         placard:
-          'This double-sided royal wax seal authenticated King William I’s official charters after the Norman Conquest. On one side William rides armoured on horseback as Duke of Normandy; on the reverse he sits enthroned with sword and orb as King of England.',
+          'For centuries after the Norman Conquest, English tax collectors and landlords recorded payments by cutting different-sized notches across a wooden stick, writing the details in ink along the flat side, and splitting the wood lengthways down the middle. The sheriff took the long “stock” while the Treasury kept the shorter “foil”; neither half could be forged without failing to match the natural wood grain.',
+        revealsWhatChroniclesMiss:
+          'Shows how royal officials collected cash taxes reliably across a kingdom where most ordinary people could not read parchment charters.',
+        evidenceLimit:
+          'Worn ink and broken wood tips do not tell us whether the person paying felt fair relief or deep resentment at Norman taxation.',
         whyItMatters:
-          'Captures the dual cross-Channel power of the Norman monarchy and how royal writs enforced conquest across England.',
+          'Reveals the clever, tamper-proof wooden receipt system behind medieval English finance—still remembered in the phrase “stock market”.',
       },
       {
         id: 'med_eng_03',
         tier: 3,
-        name: 'Becket Limoges Enamel Reliquary Casket',
-        date: 'c. 1190–1200',
-        image: 'images/medieval_england/becket_limoges_chasse.jpg',
-        archive: 'British Museum / V&A, London',
+        name: 'Crushed Lead Pilgrim Ampulla',
+        date: 'c. AD 1350–1538',
+        lessonLink: 'Lesson 3 · Popular Faith & Pilgrimage',
+        image: 'images/medieval_england/museum_03_pilgrim_ampulla.jpg',
+        archive: 'Salisbury Museum / Portable Antiquities Scheme (FindID 767278)',
+        mysteryClues: [
+          { label: 'Material', value: 'Soft cast lead alloy (36.7 g)' },
+          { label: 'Size', value: '5.2 cm tall · flattened pocket flask' },
+          { label: 'Find-spot', value: 'Rural field in Wiltshire' },
+        ],
+        mysteryPrompt:
+          'Notice the crushed top rim and tiny relief patterns on the belly. What liquid might sit inside a pocket flask found out in farmland, nowhere near a church?',
         placard:
-          'Crafted in gilded copper and vibrant blue Limoges enamel within thirty years of 1170, this casket depicts the attack on Archbishop Thomas Becket beside the altar at Canterbury Cathedral on the lower panel and his burial above. Dozens of similar caskets spread Becket’s fame across medieval Europe.',
+          'Pilgrims bought miniature lead flasks like this—showing a cross-hatched heart and flower relief—at major English shrines such as Bromholm Priory to carry home a drop of holy shrine water. Many surviving ampullae have been squeezed, bitten open, or sliced across the neck right out in the countryside, likely so farmers could sprinkle blessed water across sick livestock or newly ploughed fields.',
+        revealsWhatChroniclesMiss:
+          'Chroniclers wrote about bishops and kings fighting over church power, yet excavated ampullae prove ordinary villagers blended Christian shrine relics directly into everyday survival and farming.',
+        evidenceLimit:
+          'Without an inscription inside the soft lead, archaeologists cannot be sure which individual pilgrim carried it or exactly what crisis drove them to open it.',
         whyItMatters:
-          'Shows how the clash between Henry II and Becket became an international cautionary tale about the limits of royal power over the Church.',
+          'Uncovers how ordinary villagers carried medieval church devotion out of the cathedrals and straight into their fields.',
       },
       {
         id: 'med_eng_04',
         tier: 4,
-        name: 'Magna Carta Manuscript',
-        date: '15 June 1215',
-        image: 'images/medieval_england/source_b_magna_carta_1215.jpg',
-        archive: 'British Library, London',
+        name: 'Merchant’s Double-Ended Personal Seal Matrix',
+        date: 'c. AD 1350–1500',
+        lessonLink: 'Lesson 4 · Law, Charters & Identity',
+        image: 'images/medieval_england/museum_04_personal_seal_matrix.jpg',
+        archive: 'St Albans Museum / Portable Antiquities Scheme (FindID 568494)',
+        mysteryClues: [
+          { label: 'Material', value: 'Dark copper alloy (15 g)' },
+          { label: 'Size', value: '2.3 cm tall · tiny star carved near base' },
+          { label: 'Detail', value: 'Two engraved stamp faces + cord hole' },
+        ],
+        mysteryPrompt:
+          'Why does a miniature brass weight the size of a thimble have a hole drilled through its waist and a tiny star scratched beside its wide foot?',
         placard:
-          'Written in dense Latin script on sheepskin parchment at Runnymede in June 1215, this surviving engrossment records the settlement forced on King John by rebellious barons. Its famous clauses promised that no free man would be imprisoned or dispossessed except by lawful judgement or the law of the land.',
+          'Look at the red wax test impression beside this tiny bronze stamp: its main face bears a double-M merchant’s mark and backwards lettering reading “Seal of Juriaen Sadelqwe”, likely a Dutch-born trader working in England. He wore it on a cord around his neck and used the tiny incised star on the foot like an arrow so every wax contract or bale seal stamped the right way up.',
+        revealsWhatChroniclesMiss:
+          'Textbooks focus on King John’s giant royal Great Seal at Runnymede, yet archaeologists find thousands of small personal seals showing written legal identity had reached everyday merchants and craftsmen.',
+        evidenceLimit:
+          'A lost seal matrix tells us Juriaen Sadelqwe traded near Hertfordshire, but leaves zero clue about his family life or whether his business prospered.',
         whyItMatters:
-          'Marks a turning point in medieval kingship by establishing in writing that even the monarch was subject to the law.',
+          'Proves legal signatures and sealed agreements filtered far below monarchs and barons into ordinary townsfolk’s daily trade.',
       },
       {
         id: 'med_eng_05',
         tier: 5,
-        name: 'Luttrell Psalter Watermill Illumination',
-        date: 'c. 1325–1335',
-        image: 'images/medieval_england/luttrell_psalter_watermill_detail_f181r.jpg',
-        archive: 'British Library, London',
+        name: 'Long-Toed Leather Shoe (Poulaine)',
+        date: '15th Century',
+        lessonLink: 'Lesson 5 · Black Death to Defiance',
+        image: 'images/medieval_england/museum_05_poulaine_shoe.jpg',
+        archive: 'Museum für Angewandte Kunst, Frankfurt (Inv. Nr. 6076)',
+        mysteryClues: [
+          { label: 'Material', value: 'Dark stitched calfskin & leather thongs' },
+          { label: 'Form', value: 'Pointed toe stretching well past the toes' },
+          { label: 'Condition', value: 'Preserved on a shaped wooden form' },
+        ],
+        mysteryPrompt:
+          'Why on earth would medieval shoemakers stitch leather into a stiff, impractical spike that made walking up stairs awkward?',
         placard:
-          'Painted in the lower margin of a richly illuminated Lincolnshire psalm book, this miniature shows a timber-framed watermill with its spoked wheel turning in a blue stream fitted with woven eel traps. Commissioned by landowner Sir Geoffrey Luttrell, the manuscript preserves rare eyewitness detail of rural manor life.',
+          'Extreme pointed shoes known as poulaines (or crakows) exploded across late-medieval Europe as status symbols stuffed with moss or wool to hold their sharp beak. After the Black Death wiped out a third of workers, surviving peasants and artisans suddenly had higher wages to buy bright clothes and pointed shoes—panicking noblemen into passing strict “sumptuary laws” from 1363 to ban lower ranks from dressing like lords.',
+        revealsWhatChroniclesMiss:
+          'Explains why social tension rose before the Peasants’ Revolt: rising wages gave ordinary people confidence in what they wore and bought, frightening an elite determined to keep them visibly “in their place”.',
+        evidenceLimit:
+          'Museum leather survives mainly in waterlogged towns or aristocratic collections, so we know less about how often poorer rural villagers actually wore such dramatic toes.',
         whyItMatters:
-          'Reveals the everyday labour, technology, and manorial economy that sustained medieval England long before the Black Death.',
+          'Turns a bizarre fashion craze into physical proof of the social upheaval and status anxiety that followed the Black Death.',
       },
       {
         id: 'med_eng_06',
         tier: 6,
-        name: 'Canterbury Pilgrim Badge of St Thomas Becket',
-        date: 'c. 1300–1350',
-        image: 'images/medieval_england/source_d_becket_pilgrim_badge.jpg',
-        archive: 'Metropolitan Museum of Art, New York',
+        name: 'Lead Spindle Whorl from Haxey',
+        date: 'c. AD 1450–1550',
+        lessonLink: 'Hidden History · What Chronicles Left Out',
+        image: 'images/medieval_england/museum_06_spindle_whorl.jpg',
+        archive: 'North Lincolnshire Museum / Portable Antiquities Scheme (FindID 453875)',
+        mysteryClues: [
+          { label: 'Material', value: 'Grey patinated lead (10.7 g)' },
+          { label: 'Size', value: '1.6 cm wide · 8.3 mm central hole' },
+          { label: 'Find-spot', value: 'Found near Haxey, Lincolnshire' },
+        ],
+        mysteryPrompt:
+          'Tiny lead discs like this turn up in almost every medieval village dig—far more often than swords. What daily tool could a 10-gram perforated weight make work?',
         placard:
-          'Cast cheaply in pewter-lead alloy and sold outside Canterbury Cathedral, this badge depicts Becket’s jewelled golden shrine raised on Gothic arches while a pilgrim kneels beside it. Travellers pinned badges like this to their hats or cloaks as visible proof of a completed pilgrimage.',
+          'Slipped onto the bottom of a wooden hand-spindle like a miniature flywheel, this 1.6 cm lead bead kept the stick spinning smoothly so a spinner could twist raw fleece into continuous woollen yarn while walking, minding livestock, or sitting by the hearth. Excavations recover huge numbers of spindle whorls across rural England, marking the ceaseless skilled work of medieval women.',
+        revealsWhatChroniclesMiss:
+          'Monastic chronicles obsess over kings, battles, and rebels while barely mentioning peasant women—yet English wool spun with cheap lead whorls like this bankrolled England’s castles, cathedrals, and royal armies.',
+        evidenceLimit:
+          'Archaeology rarely preserves the wooden shaft, the woven cloth, or the individual spinner’s name—only the heavy metal flywheel left behind in the soil.',
         whyItMatters:
-          'Illustrates the central role of medieval faith, pilgrimage, and popular devotion in ordinary people’s lives.',
+          'Gives physical voice to medieval working women whose daily textile labour underpinned the entire English economy.',
       },
     ],
   },
