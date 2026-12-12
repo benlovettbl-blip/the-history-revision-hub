@@ -68,11 +68,41 @@ function stripHtml(raw) {
 }
 
 /**
+ * Returns board-accurate labels so AQA 8145 and OCR J198 never show Edexcel text.
+ */
+function getBoardLabels(unitId) {
+  const id = String(unitId || '').toLowerCase();
+  if (id.startsWith('aqa_')) {
+    return {
+      shortName: 'AQA',
+      optionCode: '8145',
+      disclaimer:
+        'Aligned to AQA GCSE History (8145). Independent educational resource — not endorsed by AQA.',
+    };
+  }
+  if (id.startsWith('ocr_')) {
+    return {
+      shortName: 'OCR',
+      optionCode: 'J198',
+      disclaimer:
+        'Aligned to OCR GCSE Ancient History (J198). Independent educational resource — not endorsed by OCR.',
+    };
+  }
+  return {
+    shortName: 'Edexcel',
+    optionCode: '1HI0',
+    disclaimer:
+      'Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.',
+  };
+}
+
+/**
  * Loads `/data/spec_trees/<unitId>.json` with an automatic resilient fallback synthesized
  * from `unitData.lessons` if offline or mid-build.
  */
 export async function loadUnitSpecTree(rawUnitId) {
   const unitId = resolveGcseExamUnitId(rawUnitId);
+  const board = getBoardLabels(unitId);
   if (specTreeCache.has(unitId)) {
     return specTreeCache.get(unitId);
   }
@@ -112,7 +142,7 @@ export async function loadUnitSpecTree(rawUnitId) {
         recallPrompt: stripHtml(st.question || 'What happened at this turning point?'),
         facts: [stripHtml(st.summary || st.question || 'Review lesson narrative for core details.')],
         examLens: {
-          lensType: 'Edexcel Exam Focus',
+          lensType: `${board.shortName} Exam Focus`,
           points: [
             {
               label: 'Exam Application',
@@ -127,12 +157,11 @@ export async function loadUnitSpecTree(rawUnitId) {
 
   const fallbackTree = {
     unitId,
-    optionCode: '1HI0',
+    optionCode: board.optionCode,
     paperLabel: 'GCSE History',
     courseTitle: unitData.title || unitId,
     examDateBoundary: '',
-    disclaimer:
-      'Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.',
+    disclaimer: board.disclaimer,
     nonExaminedContextNote: null,
     rescueTop10: [],
     keyTopics: [fallbackKt],
@@ -336,7 +365,7 @@ function renderAnchorDetailsInnerHTML(unitId, anchor) {
         data-anchor-id="${escapeHtml(anchor.id)}"
       >
         <i class="fa-solid fa-bullseye"></i>
-        <span>${isLensOpen ? 'Hide Edexcel Exam Lens' : 'How Edexcel Examines This (Step 3) ▾'}</span>
+        <span>${isLensOpen ? `Hide ${getBoardLabels(unitId).shortName} Exam Lens` : `How ${getBoardLabels(unitId).shortName} Examines This (Step 3) ▾`}</span>
       </button>
 
       <div style="display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap;">
@@ -734,7 +763,7 @@ function renderSpotlightMindMapHTML(tree) {
           </div>
 
           <div>
-            <div style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;color:#d97706;margin-bottom:6px;">How Edexcel Examines This (AO2)</div>
+            <div style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.04em;color:#d97706;margin-bottom:6px;">How ${getBoardLabels(tree.unitId || explorerState.unitId).shortName} Examines This</div>
             <div class="sem-lens-grid" style="margin-bottom:10px;">
               ${(activeAnchor.examLens?.points || [])
                 .map(
@@ -818,7 +847,7 @@ function renderSpotlightMindMapHTML(tree) {
   return `
     <div class="sem-mindmap-stage">
       <div class="sem-mindmap-hint">
-        <span><i class="fa-solid fa-wand-magic-sparkles" style="color:#2563eb;margin-right:6px;"></i><strong>${explorerState.mmSubMode === 'overview' ? 'Whole-Course RAG Radar:' : 'Spotlight Mind Map:'}</strong> ${explorerState.mmSubMode === 'overview' ? 'Spot every Red, Shaky, or Unchecked sub-topic across the entire course at a glance — tap any tile to unpack its branch.' : 'Click any branch left-to-right; its 3 killer facts and Edexcel exam angles appear full-width right underneath.'}</span>
+        <span><i class="fa-solid fa-wand-magic-sparkles" style="color:#2563eb;margin-right:6px;"></i><strong>${explorerState.mmSubMode === 'overview' ? 'Whole-Course RAG Radar:' : 'Spotlight Mind Map:'}</strong> ${explorerState.mmSubMode === 'overview' ? 'Spot every Red, Shaky, or Unchecked sub-topic across the entire course at a glance — tap any tile to unpack its branch.' : `Click any branch left-to-right; its 3 killer facts and ${getBoardLabels(tree.unitId || explorerState.unitId).shortName} exam angles appear full-width right underneath.`}</span>
         <div style="display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;">
           <button type="button" class="sem-tool-btn ${explorerState.mmSubMode === 'spotlight' ? 'is-active' : ''}" data-sem-action="mm-set-submode" data-submode="spotlight">🌿 Spotlight Tree</button>
           <button type="button" class="sem-tool-btn ${explorerState.mmSubMode === 'overview' ? 'is-active' : ''}" data-sem-action="mm-set-submode" data-submode="overview">🗺️ Whole-Course RAG Map</button>
@@ -928,7 +957,7 @@ function rerenderSpecExplorerDOM() {
         ${bodyHtml}
       </div>
       <div class="sem-disclaimer-foot">
-        ${escapeHtml(tree.disclaimer || 'Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.')}
+        ${escapeHtml(tree.disclaimer || getBoardLabels(tree.unitId || explorerState.unitId).disclaimer)}
       </div>
     </div>
   `;

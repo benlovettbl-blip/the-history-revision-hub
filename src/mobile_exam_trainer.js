@@ -1271,7 +1271,14 @@ function attachTrainerDelegatedEvents(mainEl, { scopedQuestion = null, onActivit
       if (!isNaN(idx) && idx >= 0) {
         trainerState.selectedLessonIndex = idx;
         updateBodyRegionOnly();
-        if (!trainerState.embeddedInHub) {
+        if (trainerState.embeddedInHub) {
+          requestAnimationFrame(() => {
+            (root.querySelector('.met-viewb-topbar') || root)?.scrollIntoView?.({
+              block: 'start',
+              behavior: 'instant',
+            });
+          });
+        } else {
           window.scrollTo?.({ top: 0, behavior: 'instant' });
         }
       }
