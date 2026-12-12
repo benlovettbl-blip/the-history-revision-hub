@@ -13,7 +13,7 @@
  */
 
 import { MASTERPIECES_DATA } from './data/masterpieces_data.js';
-import { getLessonsForMasterpiece } from './data/lesson_masterpiece_map.js';
+import { getLessonsForMasterpiece, PENDING_STUDIO_AUDIO_IDS } from './data/lesson_masterpiece_map.js';
 import { getAssetUrl } from './engine/assets.js';
 import {
   recordGalleryCuratorStamp,
@@ -375,6 +375,7 @@ function getGalleryMeta(item) {
 
 export function getGalleryPassCatalog({ ks2Only = false } = {}) {
   return MASTERPIECES_DATA.filter((m) => {
+    if (PENDING_STUDIO_AUDIO_IDS.has(m.id)) return false;
     const hasTour = Boolean(MASTERPIECE_TOUR_IDS[m.id]);
     if (!hasTour) return false;
     if (ks2Only) {
@@ -479,6 +480,7 @@ export function buildDynamicStudioItem(payload) {
   const image = (source && (source.image || source.url || source.src)) || payload.image || '';
   const targetBase = image.split('/').pop().toLowerCase().replace(/\.[a-z0-9]+$/, '');
   const existing = MASTERPIECES_DATA.find((m) => {
+    if (PENDING_STUDIO_AUDIO_IDS.has(m.id)) return false;
     if (payload.id && m.id === payload.id) return true;
     const mb = (m.image || '').split('/').pop().toLowerCase().replace(/\.[a-z0-9]+$/, '');
     return targetBase && mb && (mb === targetBase || (targetBase.length > 5 && mb.includes(targetBase)));
@@ -2332,7 +2334,11 @@ export async function openProjectorMode(targetItemOrId) {
     ? tour?.archivalPrompt || 'Take a quiet moment with the full canvas before pressing Listen.'
     : null;
 
-  const comparePair = COMPARE_PAIRS[item.id] || null;
+  const rawComparePair = COMPARE_PAIRS[item.id] || null;
+  const comparePair =
+    rawComparePair && !PENDING_STUDIO_AUDIO_IDS.has(rawComparePair.compareId)
+      ? rawComparePair
+      : null;
   const bestLessonLink = pickBestLessonLink(item.id);
 
   const dialog = document.createElement('dialog');
@@ -3623,9 +3629,7 @@ function renderGalleryPieceCard(m) {
 }
 
 function renderGalleryHeroHtml() {
-  const pool = HOMEPAGE_SPOTLIGHT_POOL_ALL
-    .map((id) => MASTERPIECES_DATA.find((m) => m.id === id))
-    .filter(Boolean);
+  const pool = getSpotlightPool(isKs2GallerySafeguardActive());
   if (!pool.length) return '';
   if (galleryHeroIdx === null) {
     galleryHeroIdx = Math.floor(Date.now() / 86400000) % pool.length;
@@ -3683,6 +3687,7 @@ export function getMasterpieceStudioHtml() {
   const ks2Safeguard = isKs2GallerySafeguardActive();
   const ks2AllowedSet = ks2Safeguard ? new Set(HOMEPAGE_SPOTLIGHT_POOL_KS2) : null;
   const visiblePool = MASTERPIECES_DATA.filter((m) => {
+    if (PENDING_STUDIO_AUDIO_IDS.has(m.id)) return false;
     const kind = m.kind || getGalleryMeta(m).kind || 'painting';
     if (ks2Safeguard) {
       if (kind === 'parallel_witness' || kind === 'compare_canvas') return false;
@@ -3699,6 +3704,10 @@ export function getMasterpieceStudioHtml() {
     const k = m.kind || getGalleryMeta(m).kind;
     return k === 'cartoon' || k === 'artefact';
   }).length;
+  if (studioState.activeFilter === 'cartoons_artefacts' && cartoonsArtefactsCount === 0) {
+    studioState.activeFilter = 'all';
+  }
+  const compareCount = visiblePool.filter((m) => (m.kind || getGalleryMeta(m).kind) === 'compare_canvas').length;
   const parallelCount = visiblePool.filter((m) => {
     const k = m.kind || getGalleryMeta(m).kind;
     return k === 'parallel_witness' || k === 'compare_canvas';
@@ -3710,7 +3719,12 @@ export function getMasterpieceStudioHtml() {
       ? [{ key: 'cartoons_artefacts', label: `🗞️ Cartoons & Artefacts (${cartoonsArtefactsCount})` }]
       : []),
     ...(!ks2Safeguard && parallelCount > 0
-      ? [{ key: 'parallel_witness', label: `⚖️ Compare & Parallel (${parallelCount})` }]
+      ? [
+          {
+            key: 'parallel_witness',
+            label: compareCount > 0 ? `⚖️ Compare & Parallel (${parallelCount})` : `⚖️ Parallel Witness (${parallelCount})`,
+          },
+        ]
       : []),
     { key: 'KS2', label: 'KS2' },
     ...(!ks2Safeguard ? [{ key: 'KS3', label: 'KS3' }, { key: 'GCSE', label: 'GCSE' }] : []),
@@ -3804,7 +3818,7 @@ export function attachStudioEvents(container) {
   container.querySelectorAll('[data-hero-nav]').forEach((btn) => {
     btn.onclick = (e) => {
       e.stopPropagation();
-      const len = HOMEPAGE_SPOTLIGHT_POOL_ALL.length || 1;
+      const len = getSpotlightPool(isKs2GallerySafeguardActive()).length || 1;
       const delta = Number(btn.dataset.heroNav) || 1;
       const cur = galleryHeroIdx ?? 0;
       galleryHeroIdx = (((cur + delta) % len) + len) % len;
@@ -3899,7 +3913,9 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
 ];
 
 function getSpotlightPool(ks2Only = false) {
-  const ids = ks2Only ? HOMEPAGE_SPOTLIGHT_POOL_KS2 : HOMEPAGE_SPOTLIGHT_POOL_ALL;
+  const ids = (ks2Only ? HOMEPAGE_SPOTLIGHT_POOL_KS2 : HOMEPAGE_SPOTLIGHT_POOL_ALL).filter(
+    (id) => !PENDING_STUDIO_AUDIO_IDS.has(id)
+  );
   return ids.map((id) => MASTERPIECES_DATA.find((m) => m.id === id)).filter(Boolean);
 }
 

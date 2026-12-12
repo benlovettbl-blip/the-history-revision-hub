@@ -2,8 +2,24 @@
  * Canonical 1-to-1 / multi-unit mapping from curriculum lessons to voiced
  * Masterpiece Gallery Two-Voice Stories (`MASTERPIECES_DATA`).
  * Used by lesson_renderer.js to surface compact gold Hero Pills on matched lessons,
- * auto-upgrade voiced Layer 3 sources, and power Cinema Stage "Study in Unit" links.
+ * Auto-upgraded voiced Layer 3 sources, and Cinema Stage "Study in Unit" links.
  */
+
+/**
+ * Gallery items currently voiced only via Edge Neural fallback (`TTS-018`) and
+ * intentionally parked from public UI until upgraded to Gemini Studio Voices.
+ * To unpark once Studio TTS is synthesized & R2-synced, clear this Set.
+ */
+export const PENDING_STUDIO_AUDIO_IDS = new Set([
+  'compare_armada_1588_vs_1796',
+  'gillray_cow_pock_1802',
+  'heath_monster_soup_1828',
+  'sambourne_rhodes_colossus_1892',
+  'partridge_temporary_triangle_1933',
+  'raven_hill_gap_in_the_bridge_1919',
+  'cyrus_cylinder_539bce',
+  'coppergate_helmet_c775',
+]);
 
 export const UNIT_SHORT_LABELS = {
   henry_viii_ministers: 'Edexcel Henry VIII',
@@ -629,7 +645,8 @@ export function getMasterpiecesForLesson(unitId, lessonId) {
   if (!unitId || !lessonId) return [];
   const raw = LESSON_MASTERPIECE_MAP[unitId]?.[lessonId];
   if (!raw) return [];
-  return Array.isArray(raw) ? raw.slice(0, 2) : [raw];
+  const list = Array.isArray(raw) ? raw : [raw];
+  return list.filter((item) => item && !PENDING_STUDIO_AUDIO_IDS.has(item.id)).slice(0, 2);
 }
 
 export function getMasterpieceForLesson(unitId, lessonId) {
@@ -637,7 +654,7 @@ export function getMasterpieceForLesson(unitId, lessonId) {
 }
 
 export function getLessonsForMasterpiece(masterpieceId) {
-  if (!masterpieceId) return [];
+  if (!masterpieceId || PENDING_STUDIO_AUDIO_IDS.has(masterpieceId)) return [];
   const targetIds =
     masterpieceId === 'compare_armada_1588_vs_1796'
       ? new Set(['loutherbourg_gravelines_1588', 'gower_armada_portrait_1588'])
@@ -676,9 +693,14 @@ export function findMasterpieceByImagePath(imgPath = '') {
     .toLowerCase()
     .replace(/\.[a-z0-9]+$/, '');
   if (!stem) return null;
-  if (MASTERPIECE_IMAGE_INDEX[stem]) return MASTERPIECE_IMAGE_INDEX[stem];
+  if (MASTERPIECE_IMAGE_INDEX[stem]) {
+    const hit = MASTERPIECE_IMAGE_INDEX[stem];
+    return PENDING_STUDIO_AUDIO_IDS.has(hit.id) ? null : hit;
+  }
   for (const [key, val] of Object.entries(MASTERPIECE_IMAGE_INDEX)) {
-    if (key.length > 7 && stem.includes(key)) return val;
+    if (key.length > 7 && stem.includes(key)) {
+      return PENDING_STUDIO_AUDIO_IDS.has(val.id) ? null : val;
+    }
   }
   return null;
 }
