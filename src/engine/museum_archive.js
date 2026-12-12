@@ -749,16 +749,25 @@ let activeCabinetState = {
   externalIds: null,
 };
 
-function ensureDialog(id, cls) {
+let activeLightboxState = {
+  exhibitId: '',
+  isCuratedHint: true,
+  labelRevealed: false,
+  photoFocus: false,
+};
+
+function ensureDialog(id, cls, { lightDismiss = true } = {}) {
   if (typeof document === 'undefined') return null;
   let dlg = document.getElementById(id);
   if (!dlg) {
     dlg = document.createElement('dialog');
     dlg.id = id;
     dlg.className = cls;
-    dlg.addEventListener('click', (e) => {
-      if (e.target === dlg) dlg.close();
-    });
+    if (lightDismiss) {
+      dlg.addEventListener('click', (e) => {
+        if (e.target === dlg) dlg.close();
+      });
+    }
     document.body.appendChild(dlg);
   }
   return dlg;
@@ -879,21 +888,80 @@ export function openMuseumCabinetModal({ unitId = '', externalIds = null } = {})
   renderMuseumArchiveView(cleanUnit, { externalIds });
 }
 
-export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, labelRevealed = false) {
+export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, labelRevealed = false, options = {}) {
   if (typeof document === 'undefined') return;
   const ex = getExhibitById(exhibitId);
   if (!ex) return;
   if (isKs2MuseumScopeActive('') && !isKs2UnitId(ex.unitId)) return;
 
-  const dlg = ensureDialog('hh-museum-exhibit-dialog', 'hh-museum-lightbox-dialog');
+  const dlg = ensureDialog('hh-museum-exhibit-dialog', 'hh-museum-lightbox-dialog', { lightDismiss: false });
   if (!dlg) return;
 
+  dlg.setAttribute('aria-labelledby', 'hh-museum-lightbox-title');
+  dlg.tabIndex = -1;
+  if (!dlg.dataset.kbBound) {
+    dlg.dataset.kbBound = '1';
+    document.addEventListener('keydown', (e) => {
+      if (!dlg.open) return;
+      const tag = document.activeElement?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        window._hhStepMuseumExhibit && window._hhStepMuseumExhibit(-1);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        window._hhStepMuseumExhibit && window._hhStepMuseumExhibit(1);
+      }
+    });
+  }
+  const wasOpen = dlg.open;
+
   const museumState = loadUnitMuseumState();
-  const isCurated = Boolean(isCuratedHint || getUnlockedUnitExhibitIds().includes(ex.id));
+  const unlockedIds = getUnlockedUnitExhibitIds();
+  const isCurated = Boolean(isCuratedHint || unlockedIds.includes(ex.id));
   const hasMystery = Array.isArray(ex.mysteryClues) && ex.mysteryClues.length > 0;
   const showRevealed = !hasMystery || Boolean(labelRevealed);
+  const photoFocus = Boolean(options?.preservePhotoFocus ? activeLightboxState.photoFocus : false);
+
+  activeLightboxState = {
+    exhibitId: ex.id,
+    isCuratedHint: isCurated,
+    labelRevealed: Boolean(labelRevealed),
+    photoFocus,
+  };
+
+  const collection = getUnitRelicCollection(ex.unitId);
+  const orderedExhibits = collection ? [...collection.exhibits].sort((a, b) => a.tier - b.tier) : [ex];
+  const totalInUnit = orderedExhibits.length;
+  const hasMultipleExhibits = totalInUnit > 1;
   const safeId = escapeHtml(ex.id).replace(/'/g, "\\'");
   const imgUrl = escapeHtml(resolveExhibitImgUrl(ex.image));
+
+  const navButtonsHtml = hasMultipleExhibits
+    ? `<button type="button" class="hh-museum-action-pill secondary" onclick="window._hhStepMuseumExhibit && window._hhStepMuseumExhibit(-1);" aria-label="Previous exhibit">
+         &larr; Prev
+       </button>
+       <button type="button" class="hh-museum-action-pill secondary" onclick="window._hhStepMuseumExhibit && window._hhStepMuseumExhibit(1);" aria-label="Next exhibit">
+         Next &rarr;
+       </button>`
+    : '';
+
+  const photoToggleBtnHtml = `
+    <button
+      type="button"
+      class="hh-museum-action-pill ${photoFocus ? 'is-preview-active' : 'secondary'}"
+      onclick="window._hhToggleMuseumPhotoFocus && window._hhToggleMuseumPhotoFocus();"
+      aria-pressed="${photoFocus ? 'true' : 'false'}"
+    >
+      ${photoFocus ? '◧ Split View' : '⛶ Photo Focus'}
+    </button>
+  `;
+
+  const closeBtnHtml = `
+    <button type="button" class="hh-museum-action-pill secondary" onclick="document.getElementById('hh-museum-exhibit-dialog')?.close();">
+      <i class="fa-solid fa-xmark"></i> Close
+    </button>
+  `;
 
   if (hasMystery && !showRevealed) {
     const clueChipsHtml = ex.mysteryClues
@@ -908,41 +976,52 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
       .join('');
 
     dlg.innerHTML = `
-      <div class="hh-museum-lightbox-plate">
-        <img src="${imgUrl}" alt="Unidentified museum object — Exhibit ${ex.tier} of 6" />
+      <div class="hh-museum-lightbox-topbar">
+        <div class="hh-museum-lightbox-topbar-meta">
+          <span class="hh-museum-action-pill" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.unitTitle)}</span>
+          <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 10px;font-size:0.72rem;">Exhibit ${ex.tier}/${totalInUnit}</span>
+          ${ex.lessonLink ? `<span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.lessonLink)}</span>` : ''}
+        </div>
+        <div class="hh-museum-lightbox-topbar-actions">
+          ${navButtonsHtml}
+          ${photoToggleBtnHtml}
+          ${closeBtnHtml}
+        </div>
       </div>
-      <div class="hh-museum-lightbox-body">
-        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
-          <div>
-            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
-              <span class="hh-museum-action-pill" style="cursor:default;padding:3px 9px;font-size:0.68rem;">${escapeHtml(ex.unitTitle)}</span>
-              <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 9px;font-size:0.68rem;">Exhibit ${ex.tier}/6</span>
-              ${ex.lessonLink ? `<span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 9px;font-size:0.68rem;">${escapeHtml(ex.lessonLink)}</span>` : ''}
+      <div class="hh-museum-lightbox-stage ${photoFocus ? 'is-photo-focus' : ''}">
+        <div class="hh-museum-lightbox-plate">
+          <img
+            src="${imgUrl}"
+            alt="Unidentified museum object — Exhibit ${ex.tier} of ${totalInUnit}"
+            title="Click to toggle Photo Focus"
+            onclick="window._hhToggleMuseumPhotoFocus && window._hhToggleMuseumPhotoFocus();"
+          />
+        </div>
+        <div class="hh-museum-lightbox-body">
+          <div class="hh-museum-lightbox-body-inner">
+            <div>
+              <h1 id="hh-museum-lightbox-title" class="hh-museum-lightbox-title">Unidentified Excavation Find</h1>
+              <div class="hh-museum-lightbox-archive">Archaeologist’s Table &bull; Inspect the object before flipping the museum label</div>
             </div>
-            <h3 style="margin:0;font-size:1.25rem;font-weight:900;color:#ffffff;">Unidentified Excavation Find</h3>
-            <div style="font-size:0.78rem;color:#94a3b8;margin-top:3px;">Archaeologist’s Table &bull; Inspect the object before flipping the museum label</div>
+
+            <div class="hh-museum-clue-grid">${clueChipsHtml}</div>
+
+            <div class="hh-museum-mystery-prompt">
+              <strong>Archaeologist’s Question:</strong> ${escapeHtml(ex.mysteryPrompt)}
+            </div>
+
+            <div class="hh-museum-stw-row">
+              <span><strong>See:</strong> Notice its shape, wear, or marks</span>
+              <span><strong>Think:</strong> Who needed this and why?</span>
+              <span><strong>Wonder:</strong> What might written chronicles miss?</span>
+            </div>
+
+            <div class="hh-museum-lightbox-mystery-cta">
+              <button type="button" class="hh-museum-action-pill hh-museum-lightbox-flip-btn" onclick="window._hhRevealMuseumExhibitLabel('${safeId}', ${isCurated ? 'true' : 'false'});">
+                🔍 Flip Museum Label &rarr;
+              </button>
+            </div>
           </div>
-          <button type="button" class="hh-museum-action-pill secondary" onclick="document.getElementById('hh-museum-exhibit-dialog')?.close();">
-            <i class="fa-solid fa-xmark"></i> Close
-          </button>
-        </div>
-
-        <div class="hh-museum-clue-grid">${clueChipsHtml}</div>
-
-        <div class="hh-museum-mystery-prompt">
-          <strong>Archaeologist’s Question:</strong> ${escapeHtml(ex.mysteryPrompt)}
-        </div>
-
-        <div class="hh-museum-stw-row">
-          <span><strong>See:</strong> Notice its shape, wear, or marks</span>
-          <span><strong>Think:</strong> Who needed this and why?</span>
-          <span><strong>Wonder:</strong> What might written chronicles miss?</span>
-        </div>
-
-        <div style="display:flex;justify-content:flex-end;margin-top:16px;">
-          <button type="button" class="hh-museum-action-pill" style="font-size:0.86rem;padding:9px 18px;" onclick="window._hhRevealMuseumExhibitLabel('${safeId}', ${isCurated ? 'true' : 'false'});">
-            🔍 Flip Museum Label &rarr;
-          </button>
         </div>
       </div>
     `;
@@ -950,74 +1029,82 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
     const tiers = getUnitRelicTiersForCollection(ex);
     const tierDef = tiers.find((t) => t.tier === ex.tier) || UNIT_RELIC_TIERS.find((t) => t.tier === ex.tier);
     const savedNote = museumState.notes?.[ex.id] || '';
+    const mysteryReturnBtnHtml = hasMystery
+      ? `<button type="button" class="hh-museum-action-pill secondary" onclick="window.hhOpenMuseumExhibit('${safeId}', ${isCurated ? 'true' : 'false'}, false, { preservePhotoFocus: true });">
+           ↩ Mystery View
+         </button>`
+      : '';
 
     dlg.innerHTML = `
-      <div class="hh-museum-lightbox-plate">
-        <img src="${imgUrl}" alt="${escapeHtml(ex.name)}" />
+      <div class="hh-museum-lightbox-topbar">
+        <div class="hh-museum-lightbox-topbar-meta">
+          <span class="hh-museum-action-pill" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.unitTitle)}</span>
+          <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.date)}</span>
+          <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 10px;font-size:0.72rem;">Exhibit ${ex.tier}/${totalInUnit}</span>
+          <span class="hh-museum-action-pill ${isCurated ? '' : 'secondary'}" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${isCurated ? '✓ Curated' : 'Open Exhibit'}</span>
+        </div>
+        <div class="hh-museum-lightbox-topbar-actions">
+          ${navButtonsHtml}
+          ${photoToggleBtnHtml}
+          ${mysteryReturnBtnHtml}
+          ${closeBtnHtml}
+        </div>
       </div>
-      <div class="hh-museum-lightbox-body">
-        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
-          <div>
-            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
-              <span class="hh-museum-action-pill" style="cursor:default;padding:3px 9px;font-size:0.68rem;">${escapeHtml(ex.unitTitle)}</span>
-              <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 9px;font-size:0.68rem;">${escapeHtml(ex.date)}</span>
-              <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 9px;font-size:0.68rem;">Exhibit ${ex.tier}/6</span>
-              <span class="hh-museum-action-pill ${isCurated ? '' : 'secondary'}" style="cursor:default;padding:3px 9px;font-size:0.68rem;">${isCurated ? '✓ Curated' : 'Open Exhibit'}</span>
+      <div class="hh-museum-lightbox-stage ${photoFocus ? 'is-photo-focus' : ''}">
+        <div class="hh-museum-lightbox-plate">
+          <img
+            src="${imgUrl}"
+            alt="${escapeHtml(ex.name)}"
+            title="Click to toggle Photo Focus"
+            onclick="window._hhToggleMuseumPhotoFocus && window._hhToggleMuseumPhotoFocus();"
+          />
+        </div>
+        <div class="hh-museum-lightbox-body">
+          <div class="hh-museum-lightbox-body-inner">
+            <div>
+              <h1 id="hh-museum-lightbox-title" class="hh-museum-lightbox-title">${escapeHtml(ex.name)}</h1>
+              <div class="hh-museum-lightbox-archive">Holding Archive: ${escapeHtml(ex.archive)}</div>
             </div>
-            <h3 style="margin:0;font-size:1.25rem;font-weight:900;color:#ffffff;">${escapeHtml(ex.name)}</h3>
-            <div style="font-size:0.78rem;color:#94a3b8;margin-top:3px;">Holding Archive: ${escapeHtml(ex.archive)}</div>
-          </div>
-          <div style="display:flex;gap:6px;flex-shrink:0;">
+
+            <p class="hh-museum-lightbox-placard">${escapeHtml(ex.placard)}</p>
+
             ${
-              hasMystery
-                ? `<button type="button" class="hh-museum-action-pill secondary" onclick="window.hhOpenMuseumExhibit('${safeId}', ${isCurated ? 'true' : 'false'}, false);">
-                     ↩ Mystery View
-                   </button>`
-                : ''
+              ex.revealsWhatChroniclesMiss && ex.evidenceLimit
+                ? `<div class="hh-museum-evidence-split">
+                     <div class="hh-museum-evidence-box">
+                       <strong>What Written Chronicles Miss</strong>
+                       <p>${escapeHtml(ex.revealsWhatChroniclesMiss)}</p>
+                     </div>
+                     <div class="hh-museum-evidence-box limit">
+                       <strong>What This Object Can’t Tell Us</strong>
+                       <p>${escapeHtml(ex.evidenceLimit)}</p>
+                     </div>
+                   </div>
+                   <div class="hh-museum-note-box">
+                     <label for="hh-exhibit-note-${safeId}" class="hh-museum-field-lbl">My Curator’s Note (optional &middot; stays on this device only):</label>
+                     <input
+                       id="hh-exhibit-note-${safeId}"
+                       type="text"
+                       maxlength="240"
+                       class="hh-museum-input"
+                       value="${escapeHtml(savedNote)}"
+                       placeholder="e.g. Shows how..."
+                       oninput="window._hhSaveMuseumExhibitNote('${safeId}', this.value);"
+                     />
+                   </div>`
+                : `<div class="hh-museum-lightbox-significance">
+                     <strong style="color:#fbbf24;">Why This Object Matters:</strong> ${escapeHtml(ex.whyItMatters)}
+                   </div>
+                   ${
+                     !isCurated
+                       ? `<div class="hh-museum-lightbox-significance" style="border-color:rgba(148,163,184,0.32);background:rgba(30,41,59,0.65);color:#cbd5e1;">
+                            <strong style="color:#e2e8f0;">Curated Stamp Milestone:</strong> ${escapeHtml(tierDef?.requirement || 'Complete retrieval rounds in this unit to stamp this exhibit as Curated on this device.')}
+                          </div>`
+                       : ''
+                   }`
             }
-            <button type="button" class="hh-museum-action-pill secondary" onclick="document.getElementById('hh-museum-exhibit-dialog')?.close();">
-              <i class="fa-solid fa-xmark"></i> Close
-            </button>
           </div>
         </div>
-
-        <p class="hh-museum-lightbox-placard">${escapeHtml(ex.placard)}</p>
-
-        ${
-          ex.revealsWhatChroniclesMiss && ex.evidenceLimit
-            ? `<div class="hh-museum-evidence-split">
-                 <div class="hh-museum-evidence-box">
-                   <strong>What Written Chronicles Miss</strong>
-                   <p>${escapeHtml(ex.revealsWhatChroniclesMiss)}</p>
-                 </div>
-                 <div class="hh-museum-evidence-box limit">
-                   <strong>What This Object Can’t Tell Us</strong>
-                   <p>${escapeHtml(ex.evidenceLimit)}</p>
-                 </div>
-               </div>
-               <div class="hh-museum-note-box">
-                 <label for="hh-exhibit-note-${safeId}" class="hh-museum-field-lbl">My Curator’s Note (optional &middot; stays on this device only):</label>
-                 <input
-                   id="hh-exhibit-note-${safeId}"
-                   type="text"
-                   maxlength="240"
-                   class="hh-museum-input"
-                   value="${escapeHtml(savedNote)}"
-                   placeholder="e.g. Shows how..."
-                   oninput="window._hhSaveMuseumExhibitNote('${safeId}', this.value);"
-                 />
-               </div>`
-            : `<div class="hh-museum-lightbox-significance">
-                 <strong style="color:#fbbf24;">Why This Object Matters:</strong> ${escapeHtml(ex.whyItMatters)}
-               </div>
-               ${
-                 !isCurated
-                   ? `<div class="hh-museum-lightbox-significance" style="margin-top:10px;border-color:rgba(148,163,184,0.32);background:rgba(30,41,59,0.65);color:#cbd5e1;">
-                        <strong style="color:#e2e8f0;">Curated Stamp Milestone:</strong> ${escapeHtml(tierDef?.requirement || 'Complete retrieval rounds in this unit to stamp this exhibit as Curated on this device.')}
-                      </div>`
-                   : ''
-               }`
-        }
       </div>
     `;
   }
@@ -1026,6 +1113,9 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
     if (!dlg.open) dlg.showModal();
   } else {
     dlg.setAttribute('open', 'open');
+  }
+  if (wasOpen && !dlg.contains(document.activeElement)) {
+    dlg.focus({ preventScroll: true });
   }
 }
 
@@ -1094,6 +1184,38 @@ export function showExhibitUnlockToast(newlyUnlocked = []) {
 if (typeof window !== 'undefined') {
   window.hhOpenMuseumCabinet = openMuseumCabinetModal;
   window.hhOpenMuseumExhibit = openMuseumExhibitLightbox;
+  window._hhStepMuseumExhibit = function (delta) {
+    const current = getExhibitById(activeLightboxState.exhibitId);
+    if (!current) return;
+    const col = getUnitRelicCollection(current.unitId);
+    if (!col || !Array.isArray(col.exhibits) || col.exhibits.length <= 1) return;
+    const ordered = [...col.exhibits].sort((a, b) => a.tier - b.tier);
+    const idx = ordered.findIndex((item) => item.id === current.id);
+    if (idx === -1) return;
+    const step = Number(delta) < 0 ? -1 : 1;
+    const next = ordered[(idx + step + ordered.length) % ordered.length];
+    if (!next) return;
+    const unlockedIds = getUnlockedUnitExhibitIds();
+    const nextIsCurated = unlockedIds.includes(next.id);
+    const nextHasMystery = Array.isArray(next.mysteryClues) && next.mysteryClues.length > 0;
+    const nextRevealed = whiteboardMysteryMode
+      ? false
+      : nextHasMystery
+        ? Boolean(activeLightboxState.labelRevealed)
+        : true;
+    openMuseumExhibitLightbox(next.id, nextIsCurated, nextRevealed, { preservePhotoFocus: true });
+  };
+  window._hhToggleMuseumPhotoFocus = function () {
+    const dlg = document.getElementById('hh-museum-exhibit-dialog');
+    if (!dlg || !dlg.open || !activeLightboxState.exhibitId) return;
+    activeLightboxState.photoFocus = !activeLightboxState.photoFocus;
+    openMuseumExhibitLightbox(
+      activeLightboxState.exhibitId,
+      activeLightboxState.isCuratedHint,
+      activeLightboxState.labelRevealed,
+      { preservePhotoFocus: true },
+    );
+  };
   window._hhRevealMuseumExhibitLabel = function (exhibitId, isCuratedHint) {
     const state = loadUnitMuseumState();
     const cleanId = String(exhibitId || '').trim();
@@ -1103,7 +1225,7 @@ if (typeof window !== 'undefined') {
       state.inspectedIds = Array.from(set);
       saveUnitMuseumState(state);
     }
-    openMuseumExhibitLightbox(exhibitId, isCuratedHint, true);
+    openMuseumExhibitLightbox(exhibitId, isCuratedHint, true, { preservePhotoFocus: true });
     if (document.getElementById('hh-museum-page-root')) {
       renderMuseumArchiveView(activeCabinetState.unitId, {
         externalIds: activeCabinetState.externalIds,
