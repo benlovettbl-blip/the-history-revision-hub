@@ -159,6 +159,8 @@ import {
   injectArchivalAudioButtons,
   openHotspotWhiteboardModal,
   initCrummackInteractiveFeatures,
+  cleanSpotLabel,
+  cleanSpotTitle,
   assignQuestionNumbers,
   renderPoetryDossiersHTML,
   toggleAllAnswers,
@@ -2645,7 +2647,7 @@ export function renderLesson(lesson) {
       const rightPill = rootEl.querySelector('.sc-stage-pill.is-right');
       if (!stage || !beforeImg || !divider) return;
 
-      let currentSplit = 50;
+      let currentSplit = Number.isFinite(Number(scMeta.initialSplit)) ? Number(scMeta.initialSplit) : 50;
       const setSplit = (pct) => {
         const clamped = Math.max(0, Math.min(100, Number.isFinite(Number(pct)) ? Number(pct) : 50));
         currentSplit = clamped;
@@ -2655,8 +2657,8 @@ export function renderLesson(lesson) {
         divider.style.left = `${clamped}%`;
         stage.setAttribute('aria-valuenow', String(Math.round(clamped)));
         if (rangeInput) rangeInput.value = String(Math.round(clamped));
-        if (leftPill) leftPill.style.opacity = clamped < 22 ? '0' : '1';
-        if (rightPill) rightPill.style.opacity = clamped > 78 ? '0' : '1';
+        if (leftPill) leftPill.style.opacity = clamped < 12 ? '0.42' : '1';
+        if (rightPill) rightPill.style.opacity = clamped > 88 ? '0.42' : '1';
         presetBtns.forEach((btn) => {
           const pVal = Number(btn.dataset.scPreset);
           btn.classList.toggle('is-active', Math.abs(clamped - pVal) <= 4);
@@ -2686,6 +2688,9 @@ export function renderLesson(lesson) {
       stage.addEventListener('pointerdown', (e) => {
         if (e.button !== undefined && e.button !== 0) return;
         isDragging = true;
+        try {
+          stage.setPointerCapture?.(e.pointerId);
+        } catch (_) {}
         updateFromClientX(e.clientX);
         try {
           stage.focus({ preventScroll: true });
@@ -2739,7 +2744,7 @@ export function renderLesson(lesson) {
           setSplit(100);
         } else if (e.key === 'Enter' && scMeta.allowEnlarge) {
           e.preventDefault();
-          openSlideCompareLightboxModal(scMeta);
+          openSlideCompareLightboxModal({ ...scMeta, initialSplit: currentSplit });
         }
       };
       stage.addEventListener('keydown', onKey);
@@ -2756,91 +2761,118 @@ export function renderLesson(lesson) {
       if (enlargeBtn && scMeta.allowEnlarge) {
         enlargeBtn.addEventListener('click', (e) => {
           e.stopPropagation();
-          openSlideCompareLightboxModal(scMeta);
+          openSlideCompareLightboxModal({ ...scMeta, initialSplit: currentSplit });
         });
       }
       if (scMeta.allowEnlarge) {
-        stage.addEventListener('dblclick', () => openSlideCompareLightboxModal(scMeta));
+        stage.addEventListener('dblclick', () =>
+          openSlideCompareLightboxModal({ ...scMeta, initialSplit: currentSplit }),
+        );
       }
-      setSplit(50);
+      setSplit(currentSplit);
     };
 
     const openSlideCompareLightboxModal = (scMeta) => {
       if (typeof document === 'undefined' || !scMeta) return;
       const existing = document.getElementById('slide-compare-lightbox');
-      if (existing) existing.remove();
-      const prevOverflow = document.body.style.overflow || '';
-      document.body.style.overflow = 'hidden';
+      if (existing) {
+        try {
+          if (typeof existing.close === 'function' && existing.open) existing.close();
+        } catch (_) {}
+        existing.remove();
+      }
 
       const shortSideName = (lbl) => String(lbl || '').replace(/\s*\([^)]*\)\s*/g, '').trim();
       const beforeShort = shortSideName(scMeta.beforeLabel || 'Before');
       const afterShort = shortSideName(scMeta.afterLabel || 'After');
+      const startSplit = Number.isFinite(Number(scMeta.initialSplit)) ? Number(scMeta.initialSplit) : 50;
 
-      const modal = document.createElement('div');
+      const modal = document.createElement('dialog');
       modal.id = 'slide-compare-lightbox';
-      modal.className = 'slide-compare-lightbox no-print';
-      modal.setAttribute('role', 'dialog');
-      modal.setAttribute('aria-modal', 'true');
-      modal.setAttribute('aria-label', scMeta.title || 'Slide-Across Comparison');
+      modal.className = 'slide-compare-lightbox sc-map-dialog no-print';
+      modal.setAttribute('closedby', 'any');
+      modal.setAttribute('aria-labelledby', 'sc-lightbox-title');
       modal.innerHTML = `
-        <div class="sc-lightbox-header">
-          <div class="sc-lightbox-title-wrap">
-            <span class="sc-lightbox-badge"><i class="fa-solid fa-arrows-left-right"></i> ${escHtmlSafe(scMeta.eyebrow || 'Slide-Across Comparison')}</span>
-            <h2 class="sc-lightbox-title">${escHtmlSafe(scMeta.title || '')}</h2>
-          </div>
-          <div class="sc-lightbox-actions">
-            <div class="sc-preset-group" role="group" aria-label="Comparison Presets">
-              <button type="button" class="sc-preset-btn" data-sc-preset="100">Full ${escHtmlSafe(beforeShort)}</button>
-              <button type="button" class="sc-preset-btn is-active" data-sc-preset="50">50 / 50 Split</button>
-              <button type="button" class="sc-preset-btn" data-sc-preset="0">Full ${escHtmlSafe(afterShort)}</button>
+        <div class="sc-lightbox-shell">
+          <div class="sc-lightbox-header">
+            <div class="sc-lightbox-title-wrap">
+              <span class="sc-lightbox-badge"><i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i> ${escHtmlSafe(scMeta.eyebrow || 'Slide-Across Comparison')}</span>
+              <h1 id="sc-lightbox-title" class="sc-lightbox-title">${escHtmlSafe(scMeta.title || '')}</h1>
             </div>
-            <button type="button" class="sc-lightbox-close-btn" title="Close (Esc)">
-              <span>Esc</span> <span style="font-size: 1.15rem; line-height: 1;">&times;</span>
+            <div class="sc-lightbox-actions">
+              <div class="sc-preset-group" role="group" aria-label="Comparison Presets">
+                <button type="button" class="sc-preset-btn" data-sc-preset="100">Full ${escHtmlSafe(beforeShort)}</button>
+                <button type="button" class="sc-preset-btn" data-sc-preset="50">50 / 50</button>
+                <button type="button" class="sc-preset-btn" data-sc-preset="0">Full ${escHtmlSafe(afterShort)}</button>
+              </div>
+            </div>
+            <button type="button" class="sc-lightbox-close-btn" aria-label="Close Comparison" title="Close (Esc)" autofocus>
+              <span class="wb-close-esc-lbl">Esc</span> <span style="font-size: 1.15rem; line-height: 1;" aria-hidden="true">&times;</span>
             </button>
           </div>
-        </div>
-        <div class="sc-lightbox-body">
-          <div class="slide-compare-viewport is-lightbox">
-            <div class="slide-compare-stage" tabindex="0" role="slider" aria-label="${escAttrSafe(scMeta.title || 'Visual comparison')}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-              <img src="${scMeta.afterUrl}" alt="${escAttrSafe(scMeta.afterLabel || 'After')}" class="archival-image slide-compare-img slide-compare-after-img" draggable="false" />
-              <img src="${scMeta.beforeUrl}" alt="${escAttrSafe(scMeta.beforeLabel || 'Before')}" class="archival-image slide-compare-img slide-compare-before-img" draggable="false" style="clip-path: inset(0 50% 0 0); -webkit-clip-path: inset(0 50% 0 0);" />
-              <span class="sc-stage-pill is-left no-print">LEFT: ${escHtmlSafe(beforeShort)}</span>
-              <span class="sc-stage-pill is-right no-print">RIGHT: ${escHtmlSafe(afterShort)}</span>
-              <div class="slide-compare-divider" style="left: 50%;">
-                <div class="slide-compare-handle" title="Drag curtain left/right or use ArrowLeft / ArrowRight keys">
-                  <i class="fa-solid fa-arrows-left-right"></i>
+          <div class="sc-side-legend-bar sc-side-legend-lightbox no-print">
+            <span class="sc-stage-pill is-left"><i class="fa-solid fa-caret-left" aria-hidden="true"></i> LEFT: ${escHtmlSafe(beforeShort)}</span>
+            <span class="sc-stage-pill is-right">RIGHT: ${escHtmlSafe(afterShort)} <i class="fa-solid fa-caret-right" aria-hidden="true"></i></span>
+          </div>
+          <div class="sc-lightbox-body">
+            <div class="slide-compare-viewport is-lightbox">
+              <div class="slide-compare-stage" tabindex="0" role="slider" aria-label="${escAttrSafe(scMeta.title || 'Visual comparison')}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(startSplit)}">
+                <img src="${scMeta.afterUrl}" alt="${escAttrSafe(scMeta.afterLabel || 'After')}" class="archival-image slide-compare-img slide-compare-after-img" draggable="false" />
+                <img src="${scMeta.beforeUrl}" alt="${escAttrSafe(scMeta.beforeLabel || 'Before')}" class="archival-image slide-compare-img slide-compare-before-img" draggable="false" style="clip-path: inset(0 ${100 - startSplit}% 0 0); -webkit-clip-path: inset(0 ${100 - startSplit}% 0 0);" />
+                <div class="slide-compare-divider" style="left: ${startSplit}%;">
+                  <div class="slide-compare-handle" title="Drag curtain left/right or use ArrowLeft / ArrowRight keys">
+                    <i class="fa-solid fa-arrows-left-right" aria-hidden="true"></i>
+                  </div>
                 </div>
               </div>
             </div>
+            <div class="slide-compare-controls-bar is-lightbox">
+              <span class="slide-compare-side-label is-before"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> ${escHtmlSafe(afterShort)}</span>
+              <input type="range" min="0" max="100" value="${Math.round(startSplit)}" step="1" class="slide-compare-range" aria-label="Drag curtain between ${escAttrSafe(scMeta.beforeLabel || 'Before')} and ${escAttrSafe(scMeta.afterLabel || 'After')}" />
+              <span class="slide-compare-side-label is-after">${escHtmlSafe(beforeShort)} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+            ${scMeta.caption ? `<p class="slide-compare-caption is-lightbox">${typeof formatBold === 'function' ? formatBold(escHtmlSafe(scMeta.caption)) : escHtmlSafe(scMeta.caption)}</p>` : ''}
           </div>
-          <div class="slide-compare-controls-bar is-lightbox">
-            <span class="slide-compare-side-label is-before"><i class="fa-solid fa-arrow-left"></i> Slide left for ${escHtmlSafe(afterShort)}</span>
-            <input type="range" min="0" max="100" value="50" step="1" class="slide-compare-range" aria-label="Drag curtain between ${escAttrSafe(scMeta.beforeLabel || 'Before')} and ${escAttrSafe(scMeta.afterLabel || 'After')}" />
-            <span class="slide-compare-side-label is-after">Slide right for ${escHtmlSafe(beforeShort)} <i class="fa-solid fa-arrow-right"></i></span>
-          </div>
-          ${scMeta.caption ? `<p class="slide-compare-caption is-lightbox">${typeof formatBold === 'function' ? formatBold(escHtmlSafe(scMeta.caption)) : escHtmlSafe(scMeta.caption)}</p>` : ''}
         </div>
       `;
       document.body.appendChild(modal);
 
       const closeModal = () => {
-        document.removeEventListener('keydown', onEsc);
-        document.body.style.overflow = prevOverflow;
-        modal.remove();
-      };
-      const onEsc = (e) => {
-        if (e.key === 'Escape') {
-          e.preventDefault();
-          closeModal();
+        try {
+          if (modal.open) modal.close();
+          else modal.remove();
+        } catch (_) {
+          modal.remove();
         }
       };
-      document.addEventListener('keydown', onEsc);
-      modal.querySelector('.sc-lightbox-close-btn')?.addEventListener('click', closeModal);
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) closeModal();
+
+      modal.addEventListener('close', () => {
+        modal.remove();
       });
 
-      bindSlideCompareInstance(modal, { ...scMeta, allowEnlarge: false });
+      if (!('closedBy' in HTMLDialogElement.prototype)) {
+        const isOutside = (e) => {
+          const r = modal.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        let pressedOutside = false;
+        modal.addEventListener('pointerdown', (e) => {
+          pressedOutside = isOutside(e);
+        });
+        modal.addEventListener('pointerup', (e) => {
+          if (pressedOutside && isOutside(e)) closeModal();
+          pressedOutside = false;
+        });
+      }
+
+      modal.querySelector('.sc-lightbox-close-btn')?.addEventListener('click', closeModal);
+
+      bindSlideCompareInstance(modal, { ...scMeta, allowEnlarge: false, initialSplit: startSplit });
+      if (typeof modal.showModal === 'function') {
+        modal.showModal();
+      } else {
+        modal.setAttribute('open', 'open');
+      }
       const lbStage = modal.querySelector('.slide-compare-stage');
       if (lbStage) {
         try {
@@ -2905,12 +2937,14 @@ export function renderLesson(lesson) {
             <button type="button" class="sc-preset-btn is-active" data-sc-preset="50">50 / 50 Split</button>
             <button type="button" class="sc-preset-btn" data-sc-preset="0">Full ${escHtmlSafe(afterShort)}</button>
           </div>
+          <div class="sc-side-legend-bar no-print">
+            <span class="sc-stage-pill is-left"><i class="fa-solid fa-caret-left" aria-hidden="true"></i> LEFT: ${escHtmlSafe(beforeShort)}</span>
+            <span class="sc-stage-pill is-right">RIGHT: ${escHtmlSafe(afterShort)} <i class="fa-solid fa-caret-right" aria-hidden="true"></i></span>
+          </div>
           <div class="slide-compare-viewport">
             <div class="slide-compare-stage" tabindex="0" role="slider" aria-label="${escAttrSafe(scTitle)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" title="Drag curtain left/right or press ArrowLeft / ArrowRight">
               <img src="${afterUrl}" alt="${escAttrSafe(afterLabel)}" loading="lazy" decoding="async" class="archival-image slide-compare-img slide-compare-after-img" draggable="false" />
               <img src="${beforeUrl}" alt="${escAttrSafe(beforeLabel)}" loading="lazy" decoding="async" class="archival-image slide-compare-img slide-compare-before-img" draggable="false" style="clip-path: inset(0 50% 0 0); -webkit-clip-path: inset(0 50% 0 0);" />
-              <span class="sc-stage-pill is-left no-print">LEFT: ${escHtmlSafe(beforeShort)}</span>
-              <span class="sc-stage-pill is-right no-print">RIGHT: ${escHtmlSafe(afterShort)}</span>
               <div class="slide-compare-divider no-print" style="left: 50%;">
                 <div class="slide-compare-handle">
                   <i class="fa-solid fa-arrows-left-right"></i>
@@ -3912,23 +3946,27 @@ export function renderLesson(lesson) {
       ).replace(/[^a-zA-Z0-9_-]/g, '-');
       const mapImgSrc = getAssetUrl(mapBlock.image || mapBlock.src || mapBlock.image_url || '');
       const hotspots = (Array.isArray(mapBlock.hotspots) ? mapBlock.hotspots : []).map(
-        (s, sIdx) => ({
-          ...s,
-          id: String(s.id || `spot-${sIdx + 1}`),
-          num: sIdx + 1,
-          x: Number.isFinite(Number(s.x)) ? Number(s.x) : 50,
-          y: Number.isFinite(Number(s.y)) ? Number(s.y) : 50,
-          color: s.color || '#0284c7',
-          label:
-            s.label ||
-            (s.title ? String(s.title).split(':')[0].trim() : `Location ${sIdx + 1}`),
-          badge: s.badge || 'Historical Flashpoint',
-          date: s.date || '',
-          title: s.title || s.label || `Location ${sIdx + 1}`,
-          details: s.details || s.description || s.summary || '',
-          hinge: s.hinge || s.hinge_question || s.question || '',
-          align: s.align || '',
-        }),
+        (s, sIdx) => {
+          const x = Number.isFinite(Number(s.x)) ? Number(s.x) : 50;
+          const y = Number.isFinite(Number(s.y)) ? Number(s.y) : 50;
+          const rawTitle = cleanSpotTitle(s.title || s.label || `Location ${sIdx + 1}`);
+          const rawLabel = cleanSpotLabel(s.label || rawTitle.split(':')[0] || `Location ${sIdx + 1}`);
+          return {
+            ...s,
+            id: String(s.id || `spot-${sIdx + 1}`),
+            num: sIdx + 1,
+            x,
+            y,
+            color: s.color || '#0284c7',
+            label: rawLabel || `Location ${sIdx + 1}`,
+            badge: s.badge || 'Historical Flashpoint',
+            date: s.date || '',
+            title: rawTitle || rawLabel || `Location ${sIdx + 1}`,
+            details: s.details || s.description || s.summary || '',
+            hinge: s.hinge || s.hinge_question || s.question || '',
+            align: s.align || '',
+          };
+        },
       );
       const initialSpot = hotspots[0] || null;
       const viewportMaxH = isStageHook ? '300px' : '520px';
@@ -3979,9 +4017,19 @@ export function renderLesson(lesson) {
               ${hotspots
                 .map((spot, sIdx) => {
                   const isFirst = sIdx === 0;
-                  const isLeftAligned = spot.x > 66 || spot.align === 'left';
+                  const isLeftAligned = spot.x > 58 || spot.align === 'left';
+                  const isBelowAligned = spot.y < 18;
+                  const isAboveAligned = spot.y > 82;
+                  const posClasses = [
+                    isFirst ? 'active-pin' : '',
+                    isLeftAligned ? 'pin-align-left' : '',
+                    isBelowAligned ? 'pin-align-below' : '',
+                    isAboveAligned ? 'pin-align-above' : '',
+                  ]
+                    .filter(Boolean)
+                    .join(' ');
                   return `
-                <button type="button" class="map-hotspot-pin numbered-hotspot-pin ${isFirst ? 'active-pin' : ''} ${isLeftAligned ? 'pin-align-left' : ''}" id="${mapId}-pin-${spot.id}" data-spot-id="${escMapAttr(spot.id)}" data-spot-num="${spot.num}" aria-label="Open Pin ${spot.num}: ${escMapAttr(spot.label)}" style="left: ${spot.x}%; top: ${spot.y}%;" title="${escMapAttr(spot.title)}">
+                <button type="button" class="map-hotspot-pin numbered-hotspot-pin ${posClasses}" id="${mapId}-pin-${spot.id}" data-spot-id="${escMapAttr(spot.id)}" data-spot-num="${spot.num}" aria-label="Open Pin ${spot.num}: ${escMapAttr(spot.label)}" style="left: ${spot.x}%; top: ${spot.y}%;" title="${escMapAttr(spot.title)}">
                   <span class="pin-pulse" style="background: ${spot.color};"></span>
                   <span class="pin-marker" style="background: ${spot.color};">${spot.num}</span>
                 </button>
@@ -4030,9 +4078,19 @@ export function renderLesson(lesson) {
               ${hotspots
                 .map((spot, sIdx) => {
                   const isFirst = sIdx === 0;
-                  const isLeftAligned = spot.x > 66 || spot.align === 'left';
+                  const isLeftAligned = spot.x > 58 || spot.align === 'left';
+                  const isBelowAligned = spot.y < 18;
+                  const isAboveAligned = spot.y > 82;
+                  const posClasses = [
+                    isFirst ? 'active-pin' : '',
+                    isLeftAligned ? 'pin-align-left' : '',
+                    isBelowAligned ? 'pin-align-below' : '',
+                    isAboveAligned ? 'pin-align-above' : '',
+                  ]
+                    .filter(Boolean)
+                    .join(' ');
                   return `
-                <button type="button" class="map-hotspot-pin numbered-hotspot-pin ${isFirst ? 'active-pin' : ''} ${isLeftAligned ? 'pin-align-left' : ''}" id="${mapId}-pin-${spot.id}" data-spot-id="${escMapAttr(spot.id)}" data-spot-num="${spot.num}" aria-label="Pin ${spot.num}: ${escMapAttr(spot.label)}" style="left: ${spot.x}%; top: ${spot.y}%;" title="${escMapAttr(spot.title)}">
+                <button type="button" class="map-hotspot-pin numbered-hotspot-pin ${posClasses}" id="${mapId}-pin-${spot.id}" data-spot-id="${escMapAttr(spot.id)}" data-spot-num="${spot.num}" aria-label="Pin ${spot.num}: ${escMapAttr(spot.label)}" style="left: ${spot.x}%; top: ${spot.y}%;" title="${escMapAttr(spot.title)}">
                   <span class="pin-pulse" style="background: ${spot.color};"></span>
                   <span class="pin-marker" style="background: ${spot.color};">${spot.num}</span>
                   <span class="pin-label">${spot.label}</span>
