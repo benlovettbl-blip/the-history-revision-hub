@@ -5515,7 +5515,7 @@ export default {
           ],
           "answer": "A red cross with \"Lord Have Mercy Upon Us\"",
           "a": "A red cross with \"Lord Have Mercy Upon Us\"",
-          "explanation": "The Lord Mayor ordered the slaughter of over 40,000 dogs and 200,000 cats (the very predators that hunted plague rats), while watchmen locked infected families inside boarded-up houses marked with red crosses."
+          "explanation": "The Lord Mayor ordered the slaughter of around 240,000 animals (over 40,000 dogs and 200,000 cats—the very predators that hunted plague rats), while watchmen locked infected families inside boarded-up houses marked with red crosses."
         },
         {
           "stage": 5,

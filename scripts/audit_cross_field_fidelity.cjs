@@ -164,6 +164,20 @@ function extractNumbers(rawStr, options = {}) {
     if (Number.isFinite(v2)) results.push({ value: v2 * scale, raw: (m[2] || m[3]) + ' ' + m[4], index: start, end, hasScale: true });
   }
 
+  // 0d. TTS phonetic currency split: "21 pounds.5 million" -> 21.5 million, "6 pounds.6 billion" -> 6.6 billion
+  const ttsCurrencyRe = /\b(\d+)\s+(?:pounds?|dollars?|euros?)\.(\d+)\s*(thousand|million|billion|bn)\b/gi;
+  while ((m = ttsCurrencyRe.exec(text)) !== null) {
+    const start = m.index;
+    const end = start + m[0].length;
+    if (overlaps(start, end)) continue;
+    const valNum = parseFloat(`${m[1]}.${m[2]}`);
+    const scale = SCALE_MULT[m[3].toLowerCase()];
+    if (Number.isFinite(valNum) && scale) {
+      seenSpans.push([start, end]);
+      results.push({ value: valNum * scale, raw: m[0], index: start, end, hasScale: true });
+    }
+  }
+
   // 1. Written phrases: "twenty-seven million", "forty-five million", "half a million", "a million", "one hundred thousand", "four million"
   const writtenRe =
     /\b(?:(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)[-\s](one|two|three|four|five|six|seven|eight|nine)|(half\s+a|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:[-\s]+hundred)?|hundred)[-\s]+(thousand|million|billion)\b/gi;
