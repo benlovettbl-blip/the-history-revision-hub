@@ -1,6 +1,9 @@
 import { cleanQuestionText } from '../data_parser.js';
 import { CATCH_THE_AI_LESSON_MAP } from '../data/catch_the_ai_lesson_map.js';
-import { getMasterpieceForLesson } from '../data/lesson_masterpiece_map.js';
+import {
+  getMasterpiecesForLesson,
+  findMasterpieceByImagePath,
+} from '../data/lesson_masterpiece_map.js';
 import { generateKeyIndividualEmbedHTML } from '../key_individuals.js';
 import { appStore } from './store.js';
 import { getAssetUrl } from './assets.js';
@@ -84,6 +87,7 @@ import {
   renderEndOfLessonStretchSlotHTML,
   hydrateLessonExtensionSlots,
 } from '../extension_registry.js';
+import { renderLessonMuseumFieldFindHTML } from './museum_archive.js';
 
 function escSpineHtml(v) {
   return String(v ?? '')
@@ -1114,7 +1118,7 @@ export function renderLesson(lesson) {
 
   const bannerTour = getSourceTourForAsset(resolvedHeroImage, `${unitId}_${lesson.id}_banner`);
   const cameoTour = hasHeroCameo ? getSourceTourForAsset(cameoImageUrl, `${unitId}_${lesson.id}_cameo`) : null;
-  const lessonMasterpiece = getMasterpieceForLesson(unitId, lesson.id);
+  const lessonMasterpieces = getMasterpiecesForLesson(unitId, lesson.id);
 
   const heroZoomAttrs = bannerTour
     ? ` data-action="open-source-tour" data-tour-id="${bannerTour.id}" data-src="${resolvedHeroImage}" data-caption="${safeBannerCap}" data-banner-clue="${safeBannerCap}"`
@@ -1192,34 +1196,56 @@ export function renderLesson(lesson) {
       </button>`
     : '';
 
+  const formatMasterpiecePillMeta = (mp) => {
+    const isParallel = mp.kind === 'parallel_witness';
+    const isCartoon = mp.kind === 'cartoon';
+    const isArtefact = mp.kind === 'artefact';
+    const prefix = isParallel
+      ? 'Parallel Witness'
+      : isCartoon
+        ? 'Cartoon Story'
+        : isArtefact
+          ? 'Artefact Story'
+          : 'Masterpiece';
+    const mpIcon = isParallel
+      ? 'fas fa-scale-balanced'
+      : isCartoon
+        ? 'fas fa-newspaper'
+        : isArtefact
+          ? 'fas fa-landmark'
+          : 'fas fa-palette';
+    return {
+      isParallel,
+      mpIcon,
+      mpLabel: `${prefix}: ${mp.shortTitle} (${mp.duration})`,
+    };
+  };
+
   const splitHeroMasterpiecePillHtml =
-    useSplitHero && (lessonMasterpiece || heroListenLessonPillHtml)
+    useSplitHero && (lessonMasterpieces.length > 0 || heroListenLessonPillHtml)
       ? (() => {
-          let mpBtnHtml = '';
-          if (lessonMasterpiece) {
-            const isParallel = lessonMasterpiece.kind === 'parallel_witness';
-            const mpLabel = isParallel
-              ? `Parallel Witness: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`
-              : `Masterpiece: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`;
-            const mpIcon = isParallel ? 'fas fa-scale-balanced' : 'fas fa-palette';
-            mpBtnHtml = `
-              <button type="button" class="lesson-hero-inline-pill${isParallel ? ' is-parallel-witness' : ''}" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" title="Open ${mpLabel}">
-                <i class="${mpIcon}" aria-hidden="true"></i>
-                <span>${mpLabel}</span>
-              </button>
-            `;
-          }
+          const mpBtnsHtml = lessonMasterpieces
+            .map((mp) => {
+              const { isParallel, mpIcon, mpLabel } = formatMasterpiecePillMeta(mp);
+              return `
+                <button type="button" class="lesson-hero-inline-pill${isParallel ? ' is-parallel-witness' : ''}" data-action="open-masterpiece" data-source-id="${mp.id}" title="Open ${mpLabel}">
+                  <i class="${mpIcon}" aria-hidden="true"></i>
+                  <span>${mpLabel}</span>
+                </button>
+              `;
+            })
+            .join('');
           return `
             <div class="lesson-hero-inline-pills no-print">
               ${heroListenLessonPillHtml}
-              ${mpBtnHtml}
+              ${mpBtnsHtml}
             </div>
           `;
         })()
       : '';
 
   const bannerTourPillHtml =
-    !useSplitHero && (cameoTour || lessonMasterpiece || heroListenLessonPillHtml)
+    !useSplitHero && (cameoTour || lessonMasterpieces.length > 0 || heroListenLessonPillHtml)
       ? `
       <div style="margin-top: 8px; pointer-events: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
         ${heroListenLessonPillHtml}
@@ -1231,21 +1257,15 @@ export function renderLesson(lesson) {
               </button>`
             : ''
         }
-        ${
-          lessonMasterpiece
-            ? (() => {
-                const isParallel = lessonMasterpiece.kind === 'parallel_witness';
-                const mpLabel = isParallel
-                  ? `Parallel Witness: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`
-                  : `Masterpiece: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`;
-                const mpIcon = isParallel ? 'fas fa-scale-balanced' : 'fas fa-palette';
-                return `<button type="button" class="hrh-lesson-masterpiece-pill" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" style="background: rgba(15, 23, 42, 0.9); color: ${isParallel ? '#e2e8f0' : '#fef3c7'}; border: 1px solid ${isParallel ? 'rgba(148,163,184,0.55)' : 'rgba(251,191,36,0.55)'}; border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
-                <i class="${mpIcon}" style="color: ${isParallel ? '#cbd5e1' : '#fbbf24'};"></i>
-                <span>${mpLabel}</span>
-              </button>`;
-              })()
-            : ''
-        }
+        ${lessonMasterpieces
+          .map((mp) => {
+            const { isParallel, mpIcon, mpLabel } = formatMasterpiecePillMeta(mp);
+            return `<button type="button" class="hrh-lesson-masterpiece-pill" data-action="open-masterpiece" data-source-id="${mp.id}" style="background: rgba(15, 23, 42, 0.9); color: ${isParallel ? '#e2e8f0' : '#fef3c7'}; border: 1px solid ${isParallel ? 'rgba(148,163,184,0.55)' : 'rgba(251,191,36,0.55)'}; border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
+              <i class="${mpIcon}" style="color: ${isParallel ? '#cbd5e1' : '#fbbf24'};"></i>
+              <span>${mpLabel}</span>
+            </button>`;
+          })
+          .join('')}
       </div>
     `
       : '';
@@ -1453,15 +1473,25 @@ export function renderLesson(lesson) {
             })()
             : '';
 
+        const rawMatchedVoicedMp = findMasterpieceByImagePath(sourceImgUrl || source?.image || source?.src);
+        const matchedVoicedMp =
+          rawMatchedVoicedMp && (!isKs2 || rawMatchedVoicedMp.ks2Safe) ? rawMatchedVoicedMp : null;
         const isSourceArtwork = isPaintingSource(source, displayTitle);
-        const sourceSpotlightBtn = isSourceArtwork
+        const sourceSpotlightBtn = matchedVoicedMp
           ? `
+                    <button class="btn-source-spotlight-launch btn-art-spotlight-launch" data-action="open-masterpiece" data-source-id="${matchedVoicedMp.id}" title="Open Two-Voice Cinema Story (${matchedVoicedMp.shortTitle})" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fef3c7; border: 1px solid rgba(251,191,36,0.55);">
+                      <i class="fa-solid ${matchedVoicedMp.kind === 'cartoon' ? 'fa-newspaper' : matchedVoicedMp.kind === 'artefact' ? 'fa-landmark' : 'fa-palette'}" style="color: #fbbf24;"></i>
+                      <span>Two-Voice Story (${matchedVoicedMp.duration})</span>
+                    </button>
+          `
+          : isSourceArtwork
+            ? `
                     <button class="btn-source-spotlight-launch btn-art-spotlight-launch" data-action="open-masterpiece" data-lesson-id="${lesson.id}" data-source-index="${sIdx}" title="Launch Art Spotlight">
                       <i class="fa-solid fa-palette" style="color: #fbbf24;"></i>
                       <span>Art Spotlight</span>
                     </button>
           `
-          : '';
+            : '';
 
         const standaloneAudioHtml = sourceText
           ? renderAudioPlaybackBar('Read Aloud Primary Source Excerpt', 'source-audio-bar')
@@ -1476,11 +1506,13 @@ export function renderLesson(lesson) {
             : '';
 
         const drawerTourMatch = getSourceTourForAsset(sourceImgUrl, source?.id);
-        const drawerTourSummaryPill = drawerTourMatch
-          ? drawerTourMatch.mode === 'written_utility_note'
-            ? `<button type="button" class="no-print" onclick="event.preventDefault(); event.stopPropagation(); const det = this.closest('details'); if (det && !det.open) det.open = true; const innerBtn = det ? det.querySelector('.hrh-drawer-utility-btn') : null; window.playWrittenUtilityNote && window.playWrittenUtilityNote('${drawerTourMatch.id}', innerBtn || this);" style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fffbeb; border: 1px solid #f59e0b; padding: 2px 8px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; cursor: pointer;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Examiner's Provenance Note</button>`
-            : `<button type="button" class="no-print" onclick="event.preventDefault(); event.stopPropagation(); window.openSourceTour && window.openSourceTour('${drawerTourMatch.id}');" style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #f59e0b; padding: 2px 8px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; cursor: pointer;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Audio Tour</button>`
-          : '';
+        const drawerTourSummaryPill = matchedVoicedMp
+          ? `<button type="button" class="no-print" data-action="open-masterpiece" data-source-id="${matchedVoicedMp.id}" onclick="event.preventDefault();" style="font-size: 0.67rem; font-weight: 800; color: #fef3c7; background: #0f172a; border: 1px solid rgba(251,191,36,0.65); padding: 2px 9px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; cursor: pointer;"><i class="fa-solid ${matchedVoicedMp.kind === 'cartoon' ? 'fa-newspaper' : matchedVoicedMp.kind === 'artefact' ? 'fa-landmark' : 'fa-palette'}" style="color: #fbbf24; font-size: 0.62rem;"></i> Two-Voice Story (${matchedVoicedMp.duration})</button>`
+          : drawerTourMatch
+            ? drawerTourMatch.mode === 'written_utility_note'
+              ? `<button type="button" class="no-print" onclick="event.preventDefault(); event.stopPropagation(); const det = this.closest('details'); if (det && !det.open) det.open = true; const innerBtn = det ? det.querySelector('.hrh-drawer-utility-btn') : null; window.playWrittenUtilityNote && window.playWrittenUtilityNote('${drawerTourMatch.id}', innerBtn || this);" style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fffbeb; border: 1px solid #f59e0b; padding: 2px 8px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; cursor: pointer;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Examiner's Provenance Note</button>`
+              : `<button type="button" class="no-print" onclick="event.preventDefault(); event.stopPropagation(); window.openSourceTour && window.openSourceTour('${drawerTourMatch.id}');" style="font-size: 0.67rem; font-weight: 800; color: #92400e; background: #fef3c7; border: 1px solid #f59e0b; padding: 2px 8px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; cursor: pointer;"><i class="fas fa-headphones" style="font-size: 0.62rem;"></i> Audio Tour</button>`
+            : '';
 
         htmlSources1 += `
           <details class="cme-source-drawer eee-source-drawer archival-drawer gcse-source-container archival-source-box" ${cardIdAttr}${standaloneStudioAttr} style="margin: 6px 0; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.02); transition: all 0.25s ease;">
@@ -5532,9 +5564,21 @@ export function renderLesson(lesson) {
           `;
         } else {
           const rawSourceImgUrl = getAssetUrl(rawImgSrc);
+          const rawMatchedExamMp = findMasterpieceByImagePath(rawSourceImgUrl || rawSource?.image || rawSource?.src);
+          const matchedExamMp =
+            rawMatchedExamMp && (!isKs2 || rawMatchedExamMp.ks2Safe) ? rawMatchedExamMp : null;
           const isExamSrcArtwork = isPaintingSource(rawSource, sourceTitle);
-          const examSpotlightBtn = isExamSrcArtwork
+          const examSpotlightBtn = matchedExamMp
             ? `
+                <div style="display: flex; justify-content: center; margin-top: 8px;">
+                  <button class="btn-source-spotlight-launch btn-art-spotlight-launch" data-action="open-masterpiece" data-source-id="${matchedExamMp.id}" title="Open Two-Voice Cinema Story (${matchedExamMp.shortTitle})" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fef3c7; border: 1px solid rgba(251,191,36,0.55);">
+                    <i class="fa-solid ${matchedExamMp.kind === 'cartoon' ? 'fa-newspaper' : matchedExamMp.kind === 'artefact' ? 'fa-landmark' : 'fa-palette'}" style="color: #fbbf24;"></i>
+                    <span>Two-Voice Story (${matchedExamMp.duration})</span>
+                  </button>
+                </div>
+            `
+            : isExamSrcArtwork
+              ? `
                 <div style="display: flex; justify-content: center; margin-top: 8px;">
                   <button class="btn-source-spotlight-launch btn-art-spotlight-launch" data-action="open-masterpiece" data-src="${rawSourceImgUrl}" data-title="${sourceTitle || 'Historical Artwork'}" data-caption="${rawSource.caption || ''}" title="Launch Art Spotlight">
                     <i class="fa-solid fa-palette" style="color: #fbbf24;"></i>
@@ -5542,7 +5586,7 @@ export function renderLesson(lesson) {
                   </button>
                 </div>
             `
-            : '';
+              : '';
 
           let mediaCleanHtml = '';
           if (Array.isArray(rawSource.plates) && rawSource.plates.length > 0) {
@@ -9059,6 +9103,11 @@ export function renderLesson(lesson) {
   // --- EMBEDDED CHECK & CONSOLIDATE STATION (Quick Check 5 Qs / Deep Challenge 20 Qs / Vocab Flip Cards) ---
   if (appStore.state.activeUnitData.type !== 'trip') {
     html += renderConsolidateStationHTML(lesson);
+  }
+
+  // Quiet 1-line Archaeologist's Field Find bridge (driven purely by unit_relics.js)
+  if (!isTrip && currentIndex >= 0) {
+    html += renderLessonMuseumFieldFindHTML(unitId, currentIndex);
   }
 
   // Further Reading Cover-Card Row ('Further reading: two narratives')

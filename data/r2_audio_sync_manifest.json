@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-12T08:49:11.943Z",
+  "updatedAt": "2026-12-12T10:15:55.091Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -176472,6 +176472,62 @@
       "bytes": 105840,
       "mtimeMs": 1797065274398,
       "uploadedAt": "2026-12-12T08:49:11.942Z"
+    },
+    "audio/source_tours/cartoon_raven_hill_gap_in_the_bridge_1919_v7.mp3": {
+      "sha256": "00ac2a1e70cc92d82f53648cc3c1cfcb9a2041f31459890886d7eecdd2ef4097",
+      "md5": "2e68605ad2ed43e5e36d13558929fbca",
+      "bytes": 523436,
+      "mtimeMs": 1797070444982,
+      "uploadedAt": "2026-12-12T10:15:54.831Z"
+    },
+    "audio/source_tours/cartoon_partridge_temporary_triangle_1933_v7.mp3": {
+      "sha256": "e19b5c85ab64bfe9182dc538025eac052b024fbb05124ca63d4dd22ddcc2412d",
+      "md5": "ff94e768c04c7ce5d3d0eb747752aad9",
+      "bytes": 633644,
+      "mtimeMs": 1797070416468,
+      "uploadedAt": "2026-12-12T10:15:54.867Z"
+    },
+    "audio/source_tours/compare_armada_1588_vs_1796_v7.mp3": {
+      "sha256": "b3f61c6615c58c5bce6dc59e471531d5df4a67d9d3aab1fe3e2fc2727f350591",
+      "md5": "858916ea8c2f755fab31de99474feabc",
+      "bytes": 861356,
+      "mtimeMs": 1797070281500,
+      "uploadedAt": "2026-12-12T10:15:54.884Z"
+    },
+    "audio/source_tours/cartoon_heath_monster_soup_1828_v7.mp3": {
+      "sha256": "cbe9f62c7fd7725ab2294525c27b43b4f57d8ce82391617c69a9e541557c1562",
+      "md5": "4619e9c9b23a2b2e67da462fe8bfeecd",
+      "bytes": 625004,
+      "mtimeMs": 1797070346235,
+      "uploadedAt": "2026-12-12T10:15:54.893Z"
+    },
+    "audio/source_tours/cartoon_gillray_cow_pock_1802_v7.mp3": {
+      "sha256": "6579a525ed6a84c8d8dade7a4d82c46c094b6bd8aaa169849353310ce26f4d0b",
+      "md5": "6a429b239360482f0f56c4db52aed267",
+      "bytes": 697388,
+      "mtimeMs": 1797070310470,
+      "uploadedAt": "2026-12-12T10:15:54.906Z"
+    },
+    "audio/source_tours/cartoon_sambourne_rhodes_colossus_1892_v7.mp3": {
+      "sha256": "c50cef7f53dc1946d03689c0c0ba74da57538e0015b4a68e845878868cf71387",
+      "md5": "d102bcc39621a3c5904ef65c842d6e28",
+      "bytes": 631148,
+      "mtimeMs": 1797070377429,
+      "uploadedAt": "2026-12-12T10:15:54.928Z"
+    },
+    "audio/source_tours/artefact_coppergate_helmet_c775_v7.mp3": {
+      "sha256": "140e1e8023db36af6dbaf278bb0520bd9744c2071f75a8307ceaf23afeeabedb",
+      "md5": "60dd4051940c33473e2daefabfae08a3",
+      "bytes": 656108,
+      "mtimeMs": 1797070513253,
+      "uploadedAt": "2026-12-12T10:15:54.940Z"
+    },
+    "audio/source_tours/artefact_cyrus_cylinder_539bce_v7.mp3": {
+      "sha256": "207982dc570cb6d1e49410c25293142f27b4ef2c52cb3b0d855697f322612e80",
+      "md5": "d878b21e3df4c4eaf03e004a3beee614",
+      "bytes": 628268,
+      "mtimeMs": 1797070480857,
+      "uploadedAt": "2026-12-12T10:15:55.091Z"
     }
   }
 }

@@ -1,8 +1,36 @@
 /**
  * Canonical 1-to-1 / multi-unit mapping from curriculum lessons to voiced
  * Masterpiece Gallery Two-Voice Stories (`MASTERPIECES_DATA`).
- * Used by lesson_renderer.js to surface a compact gold Hero Pill on matched lessons.
+ * Used by lesson_renderer.js to surface compact gold Hero Pills on matched lessons,
+ * auto-upgrade voiced Layer 3 sources, and power Cinema Stage "Study in Unit" links.
  */
+
+export const UNIT_SHORT_LABELS = {
+  henry_viii_ministers: 'Edexcel Henry VIII',
+  monarchy_religion_power: 'KS3 Crown & Parliament',
+  eee: 'Edexcel Elizabeth',
+  aqa_elizabethan_england: 'AQA Elizabeth',
+  edexcel_medicine: 'Edexcel Medicine',
+  aqa_health_people: 'AQA Health & People',
+  water_and_sanitation: 'KS3 Water & Sanitation',
+  industrialisation_and_empire: 'KS3 Industrial Revolution',
+  crime_punishment: 'Edexcel Crime & Punishment',
+  migrants_britain: 'Edexcel Migrants',
+  anglo_saxon_norman: 'Edexcel Anglo-Saxon & Norman',
+  medieval_england: 'KS3 Medieval England',
+  ks2_anglo_saxons_vikings: 'KS2 Anglo-Saxons & Vikings',
+  great_war_part2: 'KS3 Great War Part 2',
+  great_war: 'KS3 Causes of Great War',
+  aqa_germany: 'AQA Germany',
+  weimar_nazi_germany: 'Edexcel Weimar & Nazi Germany',
+  aqa_conflict_interwar: 'AQA Inter-War Years',
+  aqa_migration_empires: 'AQA Migration & Empire',
+  second_british_empire: 'KS3 Second British Empire',
+  first_british_empire: 'KS3 First British Empire',
+  ocr_persian_empire: 'OCR Persian Empire',
+  cme_new: 'Edexcel Conflict in Middle East',
+  gcse_cold_war: 'Edexcel Cold War',
+};
 
 export const LESSON_MASTERPIECE_MAP = {
   henry_viii_ministers: {
@@ -28,11 +56,18 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'The Ambassadors',
       duration: '2:02',
     },
-    lesson_3: {
-      id: 'gower_armada_portrait_1588',
-      shortTitle: 'The Armada Portrait',
-      duration: '1:28',
-    },
+    lesson_3: [
+      {
+        id: 'gower_armada_portrait_1588',
+        shortTitle: 'The Armada Portrait',
+        duration: '1:28',
+      },
+      {
+        id: 'loutherbourg_gravelines_1588',
+        shortTitle: 'Battle of Gravelines',
+        duration: '2:02',
+      },
+    ],
     lesson_4: {
       id: 'execution_charles_i_1649',
       shortTitle: 'Execution of Charles I',
@@ -45,11 +80,18 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   eee: {
-    lesson_2_4: {
-      id: 'gower_armada_portrait_1588',
-      shortTitle: 'The Armada Portrait',
-      duration: '1:28',
-    },
+    lesson_2_4: [
+      {
+        id: 'gower_armada_portrait_1588',
+        shortTitle: 'The Armada Portrait',
+        duration: '1:28',
+      },
+      {
+        id: 'loutherbourg_gravelines_1588',
+        shortTitle: 'Battle of Gravelines',
+        duration: '2:02',
+      },
+    ],
   },
   aqa_elizabethan_england: {
     lesson_3: {
@@ -62,11 +104,18 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'Elizabeth’s Procession',
       duration: '1:54',
     },
-    lesson_12: {
-      id: 'gower_armada_portrait_1588',
-      shortTitle: 'The Armada Portrait',
-      duration: '1:28',
-    },
+    lesson_12: [
+      {
+        id: 'gower_armada_portrait_1588',
+        shortTitle: 'The Armada Portrait',
+        duration: '1:28',
+      },
+      {
+        id: 'loutherbourg_gravelines_1588',
+        shortTitle: 'Battle of Gravelines',
+        duration: '2:02',
+      },
+    ],
     lesson_13: {
       id: 'loutherbourg_gravelines_1588',
       shortTitle: 'Battle of Gravelines',
@@ -79,6 +128,18 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'The Air Pump',
       duration: '1:35',
     },
+    lesson_3_2: {
+      id: 'gillray_cow_pock_1802',
+      kind: 'cartoon',
+      shortTitle: 'Gillray: The Cow-Pock',
+      duration: '1:27',
+    },
+    lesson_3_5: {
+      id: 'heath_monster_soup_1828',
+      kind: 'cartoon',
+      shortTitle: 'Monster Soup (1828)',
+      duration: '1:18',
+    },
     lesson_5_3: {
       id: 'sargent_gassed',
       shortTitle: 'Gassed',
@@ -90,6 +151,26 @@ export const LESSON_MASTERPIECE_MAP = {
       id: 'wright_air_pump',
       shortTitle: 'The Air Pump',
       duration: '1:35',
+    },
+    lesson_8: {
+      id: 'gillray_cow_pock_1802',
+      kind: 'cartoon',
+      shortTitle: 'Gillray: The Cow-Pock',
+      duration: '1:27',
+    },
+    lesson_11: {
+      id: 'heath_monster_soup_1828',
+      kind: 'cartoon',
+      shortTitle: 'Monster Soup (1828)',
+      duration: '1:18',
+    },
+  },
+  water_and_sanitation: {
+    lesson_5: {
+      id: 'heath_monster_soup_1828',
+      kind: 'cartoon',
+      shortTitle: 'Monster Soup (1828)',
+      duration: '1:18',
     },
   },
   industrialisation_and_empire: {
@@ -122,8 +203,20 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'The Arnolfini Portrait',
       duration: '2:15',
     },
+    lesson_4: {
+      id: 'coppergate_helmet_c775',
+      kind: 'artefact',
+      shortTitle: 'Coppergate Helmet',
+      duration: '1:22',
+    },
   },
   anglo_saxon_norman: {
+    lesson_1: {
+      id: 'coppergate_helmet_c775',
+      kind: 'artefact',
+      shortTitle: 'Coppergate Helmet',
+      duration: '1:22',
+    },
     lesson_4: {
       id: 'bayeux_tapestry_1066',
       shortTitle: 'The Bayeux Tapestry',
@@ -143,6 +236,12 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   ks2_anglo_saxons_vikings: {
+    lesson_5: {
+      id: 'coppergate_helmet_c775',
+      kind: 'artefact',
+      shortTitle: 'Coppergate Helmet',
+      duration: '1:22',
+    },
     lesson_6: {
       id: 'bayeux_tapestry_1066',
       shortTitle: 'The Bayeux Tapestry',
@@ -179,6 +278,62 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'Proclamation of 1871',
       duration: '1:51',
     },
+    lesson_7: {
+      id: 'partridge_temporary_triangle_1933',
+      kind: 'cartoon',
+      shortTitle: 'The Temporary Triangle',
+      duration: '1:19',
+    },
+  },
+  weimar_nazi_germany: {
+    lesson_1_1: {
+      id: 'orpen_signing_treaty_versailles_1919',
+      shortTitle: 'Treaty of Versailles',
+      duration: '1:56',
+    },
+    lesson_2_4: {
+      id: 'partridge_temporary_triangle_1933',
+      kind: 'cartoon',
+      shortTitle: 'The Temporary Triangle',
+      duration: '1:19',
+    },
+  },
+  aqa_conflict_interwar: {
+    lesson_2: {
+      id: 'orpen_signing_treaty_versailles_1919',
+      shortTitle: 'Treaty of Versailles',
+      duration: '1:56',
+    },
+    lesson_5: {
+      id: 'raven_hill_gap_in_the_bridge_1919',
+      kind: 'cartoon',
+      shortTitle: 'The Gap in the Bridge',
+      duration: '1:05',
+    },
+  },
+  second_british_empire: {
+    lesson_4: {
+      id: 'sambourne_rhodes_colossus_1892',
+      kind: 'cartoon',
+      shortTitle: 'The Rhodes Colossus',
+      duration: '1:19',
+    },
+  },
+  aqa_migration_empires: {
+    lesson_11: {
+      id: 'sambourne_rhodes_colossus_1892',
+      kind: 'cartoon',
+      shortTitle: 'The Rhodes Colossus',
+      duration: '1:19',
+    },
+  },
+  ocr_persian_empire: {
+    lesson_1_2: {
+      id: 'cyrus_cylinder_539bce',
+      kind: 'artefact',
+      shortTitle: 'The Cyrus Cylinder',
+      duration: '1:18',
+    },
   },
   first_british_empire: {
     lesson_1: {
@@ -200,20 +355,6 @@ export const LESSON_MASTERPIECE_MAP = {
       id: 'trumbull_declaration_independence',
       shortTitle: 'Declaration of 1776',
       duration: '1:52',
-    },
-  },
-  aqa_conflict_interwar: {
-    lesson_2: {
-      id: 'orpen_signing_treaty_versailles_1919',
-      shortTitle: 'Treaty of Versailles',
-      duration: '1:56',
-    },
-  },
-  weimar_nazi_germany: {
-    lesson_1_1: {
-      id: 'orpen_signing_treaty_versailles_1919',
-      shortTitle: 'Treaty of Versailles',
-      duration: '1:56',
     },
   },
   cme_new: {
@@ -282,7 +423,262 @@ export const LESSON_MASTERPIECE_MAP = {
   },
 };
 
+/**
+ * Normalized image stem -> voiced Masterpiece entry for auto-upgrading Layer 3 sources.
+ */
+export const MASTERPIECE_IMAGE_INDEX = {
+  battle_of_gravelines_1588: {
+    id: 'loutherbourg_gravelines_1588',
+    shortTitle: 'Battle of Gravelines',
+    duration: '2:02',
+    kind: 'painting',
+    ks2Safe: false,
+  },
+  elizabeth_i_armada_portrait_woburn_hires: {
+    id: 'gower_armada_portrait_1588',
+    shortTitle: 'The Armada Portrait',
+    duration: '1:28',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  l08_b3_gillray_cow_pock_1802: {
+    id: 'gillray_cow_pock_1802',
+    shortTitle: 'Gillray: The Cow-Pock',
+    duration: '1:27',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  cow_pock_gillray: {
+    id: 'gillray_cow_pock_1802',
+    shortTitle: 'Gillray: The Cow-Pock',
+    duration: '1:27',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  gillray_cow_pock_1802: {
+    id: 'gillray_cow_pock_1802',
+    shortTitle: 'Gillray: The Cow-Pock',
+    duration: '1:27',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  was_l5_banner_monster_soup_thames_water: {
+    id: 'heath_monster_soup_1828',
+    shortTitle: 'Monster Soup (1828)',
+    duration: '1:18',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  l11_banner_monster_soup_thames: {
+    id: 'heath_monster_soup_1828',
+    shortTitle: 'Monster Soup (1828)',
+    duration: '1:18',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  l11_b3_rhodes_colossus_punch_1892: {
+    id: 'sambourne_rhodes_colossus_1892',
+    shortTitle: 'The Rhodes Colossus',
+    duration: '1:19',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  sbe_l5_card_rhodes_colossus_1892: {
+    id: 'sambourne_rhodes_colossus_1892',
+    shortTitle: 'The Rhodes Colossus',
+    duration: '1:19',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  rhodes_colossus: {
+    id: 'sambourne_rhodes_colossus_1892',
+    shortTitle: 'The Rhodes Colossus',
+    duration: '1:19',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  papen_hitler_cartoon: {
+    id: 'partridge_temporary_triangle_1933',
+    shortTitle: 'The Temporary Triangle',
+    duration: '1:19',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  l07_src_b_papen_hitler_punch_cartoon_1933: {
+    id: 'partridge_temporary_triangle_1933',
+    shortTitle: 'The Temporary Triangle',
+    duration: '1:19',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  l05_src_b_gap_in_the_bridge_1919: {
+    id: 'raven_hill_gap_in_the_bridge_1919',
+    shortTitle: 'The Gap in the Bridge',
+    duration: '1:05',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  persia_cyrus_cylinder_closeup: {
+    id: 'cyrus_cylinder_539bce',
+    shortTitle: 'The Cyrus Cylinder',
+    duration: '1:18',
+    kind: 'artefact',
+    ks2Safe: false,
+  },
+  l04_b1_york_coppergate_helmet: {
+    id: 'coppergate_helmet_c775',
+    shortTitle: 'Coppergate Helmet',
+    duration: '1:22',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  holbein_ambassadors: {
+    id: 'holbein_ambassadors',
+    shortTitle: 'The Ambassadors',
+    duration: '2:02',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  wright_air_pump: {
+    id: 'wright_air_pump',
+    shortTitle: 'The Air Pump',
+    duration: '1:35',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  sargent_gassed: {
+    id: 'sargent_gassed',
+    shortTitle: 'Gassed',
+    duration: '1:51',
+    kind: 'painting',
+    ks2Safe: false,
+  },
+  hogarth_gin_lane: {
+    id: 'hogarth_gin_lane',
+    shortTitle: 'Gin Lane',
+    duration: '1:36',
+    kind: 'painting',
+    ks2Safe: false,
+  },
+  bayeux_tapestry: {
+    id: 'bayeux_tapestry_1066',
+    shortTitle: 'The Bayeux Tapestry',
+    duration: '1:23',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  magna_carta: {
+    id: 'magna_carta_1215',
+    shortTitle: 'Magna Carta 1215',
+    duration: '1:55',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  west_grant_of_diwani: {
+    id: 'west_grant_of_diwani',
+    shortTitle: 'Grant of the Diwani',
+    duration: '1:54',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  brookes_slave_ship: {
+    id: 'brookes_slave_ship_broadside',
+    shortTitle: 'Slave Ship Brookes',
+    duration: '2:00',
+    kind: 'artefact',
+    ks2Safe: false,
+  },
+  revere_boston_massacre: {
+    id: 'revere_boston_massacre',
+    shortTitle: 'The Boston Massacre',
+    duration: '1:53',
+    kind: 'painting',
+    ks2Safe: false,
+  },
+  trumbull_declaration: {
+    id: 'trumbull_declaration_independence',
+    shortTitle: 'Declaration of 1776',
+    duration: '1:52',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  orpen_signing: {
+    id: 'orpen_signing_treaty_versailles_1919',
+    shortTitle: 'Treaty of Versailles',
+    duration: '1:56',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  werner_proclamation: {
+    id: 'werner_proclamation_german_empire_1871',
+    shortTitle: 'Proclamation of 1871',
+    duration: '1:51',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  leete_kitchener: {
+    id: 'leete_kitchener_wants_you_1914',
+    shortTitle: 'Kitchener Wants You',
+    duration: '1:44',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+};
+
+export function getMasterpiecesForLesson(unitId, lessonId) {
+  if (!unitId || !lessonId) return [];
+  const raw = LESSON_MASTERPIECE_MAP[unitId]?.[lessonId];
+  if (!raw) return [];
+  return Array.isArray(raw) ? raw.slice(0, 2) : [raw];
+}
+
 export function getMasterpieceForLesson(unitId, lessonId) {
-  if (!unitId || !lessonId) return null;
-  return LESSON_MASTERPIECE_MAP[unitId]?.[lessonId] || null;
+  return getMasterpiecesForLesson(unitId, lessonId)[0] || null;
+}
+
+export function getLessonsForMasterpiece(masterpieceId) {
+  if (!masterpieceId) return [];
+  const targetIds =
+    masterpieceId === 'compare_armada_1588_vs_1796'
+      ? new Set(['loutherbourg_gravelines_1588', 'gower_armada_portrait_1588'])
+      : new Set([masterpieceId]);
+
+  const results = [];
+  const seen = new Set();
+  for (const [unitId, lessonsObj] of Object.entries(LESSON_MASTERPIECE_MAP)) {
+    for (const [lessonId, entryOrList] of Object.entries(lessonsObj || {})) {
+      const list = Array.isArray(entryOrList) ? entryOrList : [entryOrList];
+      for (const item of list) {
+        if (!item || !targetIds.has(item.id)) continue;
+        const key = `${unitId}::${lessonId}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        results.push({
+          unitId,
+          lessonId,
+          unitLabel: UNIT_SHORT_LABELS[unitId] || unitId,
+          shortTitle: item.shortTitle || '',
+        });
+      }
+    }
+  }
+  return results;
+}
+
+export function findMasterpieceByImagePath(imgPath = '') {
+  const raw = String(imgPath || '').trim();
+  if (!raw) return null;
+  const stem = raw
+    .split('?')[0]
+    .split('#')[0]
+    .split('/')
+    .pop()
+    .toLowerCase()
+    .replace(/\.[a-z0-9]+$/, '');
+  if (!stem) return null;
+  if (MASTERPIECE_IMAGE_INDEX[stem]) return MASTERPIECE_IMAGE_INDEX[stem];
+  for (const [key, val] of Object.entries(MASTERPIECE_IMAGE_INDEX)) {
+    if (key.length > 7 && stem.includes(key)) return val;
+  }
+  return null;
 }

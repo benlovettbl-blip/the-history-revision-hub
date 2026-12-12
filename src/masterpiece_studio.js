@@ -13,13 +13,29 @@
  */
 
 import { MASTERPIECES_DATA } from './data/masterpieces_data.js';
+import { getLessonsForMasterpiece } from './data/lesson_masterpiece_map.js';
 import { getAssetUrl } from './engine/assets.js';
+import {
+  recordGalleryCuratorStamp,
+  hasGalleryCuratorStamp,
+} from './engine/museum_archive.js';
 import {
   preloadUnitSourceTours,
   SOURCE_TOUR_REGISTRY,
   stopActiveSourceTourAudio,
 } from './engine/source_tour_engine.js';
-import { isKs2ActiveContext, isKs2PortalSession } from './utils/ks2_mode.js';
+import { isKs2ActiveContext, isKs2PortalSession, isKs2UnitId } from './utils/ks2_mode.js';
+
+const COMPARE_PAIRS = {
+  gower_armada_portrait_1588: {
+    compareId: 'compare_armada_1588_vs_1796',
+    label: 'Compare 1588 vs 1796',
+  },
+  loutherbourg_gravelines_1588: {
+    compareId: 'compare_armada_1588_vs_1796',
+    label: 'Compare 1588 vs 1796',
+  },
+};
 
 const MASTERPIECE_TOUR_IDS = {
   holbein_ambassadors: 'masterpiece_holbein_ambassadors',
@@ -58,6 +74,14 @@ const MASTERPIECE_TOUR_IDS = {
   parallel_cw_1961_berlin_wall: 'parallel_cw_1961_berlin_wall',
   parallel_cw_1962_cuban_missile_crisis: 'parallel_cw_1962_cuban_missile_crisis',
   parallel_cw_1989_fall_of_wall: 'parallel_cw_1989_fall_of_wall',
+  compare_armada_1588_vs_1796: 'compare_armada_1588_vs_1796',
+  gillray_cow_pock_1802: 'cartoon_gillray_cow_pock_1802',
+  heath_monster_soup_1828: 'cartoon_heath_monster_soup_1828',
+  sambourne_rhodes_colossus_1892: 'cartoon_sambourne_rhodes_colossus_1892',
+  partridge_temporary_triangle_1933: 'cartoon_partridge_temporary_triangle_1933',
+  raven_hill_gap_in_the_bridge_1919: 'cartoon_raven_hill_gap_in_the_bridge_1919',
+  cyrus_cylinder_539bce: 'artefact_cyrus_cylinder_539bce',
+  coppergate_helmet_c775: 'artefact_coppergate_helmet_c775',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -220,6 +244,46 @@ const GALLERY_CURATION_META = {
     kind: 'parallel_witness',
     hook: 'Trabants pouring across Bornholmer Straße and midnight pedestrians strolling past Checkpoint Charlie.',
   },
+  compare_armada_1588_vs_1796: {
+    stage: 'GCSE',
+    kind: 'compare_canvas',
+    hook: 'Elizabeth’s calm 1588 court myth beside Loutherbourg’s fiery 1796 Georgian war drama.',
+  },
+  gillray_cow_pock_1802: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'Tiny cows burst from patients’ noses while Gillray skewers anti-vaccine panic.',
+  },
+  heath_monster_soup_1828: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'A dropped teacup reveals nightmare beasts swirling inside London’s tap water.',
+  },
+  sambourne_rhodes_colossus_1892: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'Cecil Rhodes spans an empty black silhouette of Africa clutching a telegraph wire.',
+  },
+  partridge_temporary_triangle_1933: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'Nine days after becoming Chancellor, Hitler already steers Hindenburg and von Papen.',
+  },
+  raven_hill_gap_in_the_bridge_1919: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'Uncle Sam lounges against the missing keystone while Europe’s peace arch wobbles.',
+  },
+  cyrus_cylinder_539bce: {
+    stage: 'GCSE',
+    kind: 'artefact',
+    hook: 'Forty-five lines of clay cuneiform — part Persian toleration, part royal Babylon spin.',
+  },
+  coppergate_helmet_c775: {
+    stage: 'KS2',
+    kind: 'artefact',
+    hook: 'Golden animal eyebrows and a secret Latin prayer hidden down a York water well.',
+  },
 };
 
 function isKs2GallerySafeguardActive() {
@@ -304,8 +368,62 @@ function getGalleryMeta(item) {
   if (m) return m;
   return {
     stage: 'GCSE',
+    kind: item?.kind || 'painting',
     hook: (item?.curatorHook || 'Look closer — every brushstroke hides a choice.').split('.')[0] + '.',
   };
+}
+
+export function getGalleryPassCatalog({ ks2Only = false } = {}) {
+  return MASTERPIECES_DATA.filter((m) => {
+    const hasTour = Boolean(MASTERPIECE_TOUR_IDS[m.id]);
+    if (!hasTour) return false;
+    if (ks2Only) {
+      const meta = getGalleryMeta(m);
+      if (m.kind === 'parallel_witness' || m.kind === 'compare_canvas' || meta.kind === 'parallel_witness' || meta.kind === 'compare_canvas') {
+        return false;
+      }
+      return HOMEPAGE_SPOTLIGHT_POOL_KS2.includes(m.id);
+    }
+    return true;
+  }).map((m) => ({
+    id: m.id,
+    title: m.title,
+    artist: cleanArtistName(m.artist),
+    date: m.date,
+    image: m.image,
+    kind: m.kind || getGalleryMeta(m).kind || 'painting',
+    stage: getGalleryMeta(m).stage,
+  }));
+}
+
+function pickBestLessonLink(masterpieceId) {
+  if (!masterpieceId) return null;
+  let links = getLessonsForMasterpiece(masterpieceId);
+  if (!links.length) return null;
+  const ks2Only = isKs2GallerySafeguardActive();
+  if (ks2Only) {
+    links = links.filter((l) => isKs2UnitId(l.unitId));
+    if (!links.length) return null;
+  }
+  const activeUnit = typeof window !== 'undefined' ? window.currentUnitId || '' : '';
+  const activeLessonId = typeof window !== 'undefined' ? window.currentActiveLesson?.id || '' : '';
+  const filtered = links.filter((l) => !(l.unitId === activeUnit && l.lessonId === activeLessonId));
+  if (!filtered.length) return null;
+
+  let pinnedSet = new Set();
+  try {
+    const raw =
+      localStorage.getItem('hh_pinned_units') || localStorage.getItem('hh_pinned_units_v1') || '[]';
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed)) pinnedSet = new Set(parsed.map((x) => String(x || '').trim()));
+  } catch (_) {}
+
+  const sorted = [...filtered].sort((a, b) => {
+    const ap = pinnedSet.has(a.unitId) ? 0 : 1;
+    const bp = pinnedSet.has(b.unitId) ? 0 : 1;
+    return ap - bp;
+  });
+  return sorted[0] || null;
 }
 
 function cleanShortTitle(raw = '') {
@@ -2214,6 +2332,9 @@ export async function openProjectorMode(targetItemOrId) {
     ? tour?.archivalPrompt || 'Take a quiet moment with the full canvas before pressing Listen.'
     : null;
 
+  const comparePair = COMPARE_PAIRS[item.id] || null;
+  const bestLessonLink = pickBestLessonLink(item.id);
+
   const dialog = document.createElement('dialog');
   dialog.className = `hrh-cinema-dialog ${isDiptych ? 'is-diptych' : ''} ${studioState.subtitlesEnabled ? '' : 'cc-off'}`.trim();
   dialog.setAttribute('aria-label', item.title);
@@ -2233,6 +2354,7 @@ export async function openProjectorMode(targetItemOrId) {
           </div>
           <div class="hrh-diptych-label">${escapeHtml(tour.labelB || 'Lens 2')}</div>
         </div>
+        <div class="hrh-stamp-toast" data-stamp-toast hidden style="position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:25;background:rgba(15,23,42,0.92);border:1px solid rgba(251,191,36,0.6);color:#fef3c7;padding:7px 14px;border-radius:999px;font-size:0.78rem;font-weight:800;display:none;align-items:center;gap:7px;box-shadow:0 8px 24px rgba(0,0,0,0.65);pointer-events:none;"></div>
       </div>
     `
     : `
@@ -2243,6 +2365,7 @@ export async function openProjectorMode(targetItemOrId) {
             ? `<div class="hrh-upnext-card" data-upnext-card role="region" aria-live="polite" hidden></div>`
             : ''
         }
+        <div class="hrh-stamp-toast" data-stamp-toast hidden style="position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:25;background:rgba(15,23,42,0.92);border:1px solid rgba(251,191,36,0.6);color:#fef3c7;padding:7px 14px;border-radius:999px;font-size:0.78rem;font-weight:800;display:none;align-items:center;gap:7px;box-shadow:0 8px 24px rgba(0,0,0,0.65);pointer-events:none;"></div>
       </div>
     `;
 
@@ -2419,6 +2542,22 @@ export async function openProjectorMode(targetItemOrId) {
           <span>Free Zoom</span>
         </button>
         ${
+          comparePair
+            ? `<button type="button" class="hrh-cbtn" data-open-compare="${comparePair.compareId}" style="border-color:rgba(251,191,36,0.42);background:rgba(251,191,36,0.12);color:#fde68a;" title="Compare side-by-side">
+                <i class="fa-solid fa-scale-balanced"></i>
+                <span>${escapeHtml(comparePair.label)}</span>
+              </button>`
+            : ''
+        }
+        ${
+          bestLessonLink
+            ? `<button type="button" class="hrh-cbtn" data-jump-lesson="${escapeHtml(bestLessonLink.unitId)}" data-jump-lesson-id="${escapeHtml(bestLessonLink.lessonId)}" style="border-color:rgba(56,189,248,0.4);background:rgba(56,189,248,0.1);color:#bae6fd;" title="Open the matching lesson">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Study: ${escapeHtml(bestLessonLink.unitLabel)} &rarr;</span>
+              </button>`
+            : ''
+        }
+        ${
           tour?.classChallenge
             ? `<button type="button" class="hrh-cbtn hrh-cbtn-challenge" data-open-challenge>Next: Class Challenge ▸</button>`
             : ''
@@ -2458,8 +2597,46 @@ export async function openProjectorMode(targetItemOrId) {
   const challengeOverlay = dialog.querySelector('[data-challenge-overlay]');
   const challengePanel = dialog.querySelector('[data-ch-panel]');
   const upNextCard = dialog.querySelector('[data-upnext-card]');
+  const stampToast = dialog.querySelector('[data-stamp-toast]');
+  const compareBtn = dialog.querySelector('[data-open-compare]');
+  const jumpLessonBtn = dialog.querySelector('[data-jump-lesson]');
   let beatDots = Array.from(dialog.querySelectorAll('.hrh-beat-dot'));
   let upNextTimer = null;
+  let stampRecorded = false;
+
+  const awardCuratorStampOnce = () => {
+    if (stampRecorded || activeTrackMode !== 'main') return;
+    stampRecorded = true;
+    const { newlyEarned } = recordGalleryCuratorStamp(item.id);
+    if (newlyEarned && stampToast) {
+      stampToast.innerHTML = `<i class="fa-solid fa-landmark" style="color:#fbbf24;"></i> Curator’s Stamp Earned &middot; Added to My Museum`;
+      stampToast.hidden = false;
+      stampToast.style.display = 'inline-flex';
+      setTimeout(() => {
+        if (stampToast) {
+          stampToast.style.display = 'none';
+          stampToast.hidden = true;
+        }
+      }, 4500);
+    }
+  };
+
+  if (compareBtn) {
+    compareBtn.onclick = () => {
+      const targetId = compareBtn.dataset.openCompare;
+      if (targetId) openProjectorMode(targetId);
+    };
+  }
+  if (jumpLessonBtn) {
+    jumpLessonBtn.onclick = () => {
+      const targetUnit = jumpLessonBtn.dataset.jumpLesson;
+      const targetLessonId = jumpLessonBtn.dataset.jumpLessonId;
+      closeProjectorMode();
+      if (typeof window !== 'undefined' && typeof window.switchView === 'function' && targetUnit) {
+        window.switchView('lessons', targetUnit, false, { lessonId: targetLessonId });
+      }
+    };
+  }
 
   const clearUpNext = (hideCard = true) => {
     if (upNextTimer) {
@@ -2898,6 +3075,14 @@ export async function openProjectorMode(targetItemOrId) {
       } else if (!audio.paused) {
         renderRollingCaption(currentBeatIdx, audio.currentTime);
       }
+      if (
+        activeTrackMode === 'main' &&
+        !stampRecorded &&
+        audio.duration > 0 &&
+        audio.currentTime / audio.duration >= 0.85
+      ) {
+        awardCuratorStampOnce();
+      }
       syncPlayUi();
     });
 
@@ -3030,6 +3215,7 @@ export async function openProjectorMode(targetItemOrId) {
     audio.addEventListener('pause', syncPlayUi);
     audio.addEventListener('ended', () => {
       syncPlayUi();
+      awardCuratorStampOnce();
       glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
       if (challengeBtn) {
         challengeBtn.classList.add('is-visible');
@@ -3381,10 +3567,15 @@ function renderGalleryPieceCard(m) {
   const tourId = getMasterpieceTourId(m);
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
   const meta = getGalleryMeta(m);
+  const kind = m.kind || meta.kind || 'painting';
   const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '1:45';
   const artistName = cleanArtistName(m.artist);
   const shortTitle = cleanShortTitle(m.title);
-  const isParallel = m.kind === 'parallel_witness' || meta.kind === 'parallel_witness';
+  const isParallel = kind === 'parallel_witness';
+  const isCompare = kind === 'compare_canvas';
+  const isCartoon = kind === 'cartoon';
+  const isArtefact = kind === 'artefact';
+  const isStamped = hasGalleryCuratorStamp(m.id);
 
   const frameInnerHtml = m.imageB
     ? `<div class="hrh-gal-diptych-thumb">
@@ -3395,9 +3586,19 @@ function renderGalleryPieceCard(m) {
 
   const badgeHtml = isParallel
     ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-scale-balanced"></i> Parallel Witness · ${durLabel}</span>`
-    : tourId
-      ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-headphones"></i> Two-Voice · ${durLabel}</span>`
-      : `<span class="hrh-gal-story-pill is-archive"><i class="fa-solid fa-magnifying-glass"></i> Canvas Study</span>`;
+    : isCompare
+      ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-scale-balanced"></i> Compare · ${durLabel}</span>`
+      : isCartoon && tourId
+        ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-newspaper"></i> Cartoon · ${durLabel}</span>`
+        : isArtefact && tourId
+          ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-landmark"></i> Artefact · ${durLabel}</span>`
+          : tourId
+            ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-headphones"></i> Two-Voice · ${durLabel}</span>`
+            : `<span class="hrh-gal-story-pill is-archive"><i class="fa-solid fa-magnifying-glass"></i> Canvas Study</span>`;
+
+  const stampPillHtml = isStamped
+    ? `<span class="hrh-gal-stage-pill" style="color:#fde68a;border-color:rgba(251,191,36,0.45);background:rgba(251,191,36,0.12);">✓ Stamped</span>`
+    : '';
 
   return `
     <article class="hrh-gal-piece" data-open-piece="${m.id}" tabindex="0" role="button" aria-label="Open ${escapeHtml(shortTitle)} in Cinema Stage">
@@ -3407,7 +3608,10 @@ function renderGalleryPieceCard(m) {
       </div>
       <div class="hrh-gal-plaque">
         <div class="hrh-gal-meta-row">
-          <span class="hrh-gal-stage-pill">${escapeHtml(meta.stage)}</span>
+          <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+            <span class="hrh-gal-stage-pill">${escapeHtml(meta.stage)}</span>
+            ${stampPillHtml}
+          </div>
           ${badgeHtml}
         </div>
         <h3 class="hrh-gal-title">${escapeHtml(shortTitle)}</h3>
@@ -3477,36 +3681,50 @@ function renderGalleryHeroHtml() {
 export function getMasterpieceStudioHtml() {
   ensureGalleryStyles();
   const ks2Safeguard = isKs2GallerySafeguardActive();
+  const ks2AllowedSet = ks2Safeguard ? new Set(HOMEPAGE_SPOTLIGHT_POOL_KS2) : null;
   const visiblePool = MASTERPIECES_DATA.filter((m) => {
-    if (ks2Safeguard && (m.kind === 'parallel_witness' || getGalleryMeta(m).kind === 'parallel_witness')) {
-      return false;
+    const kind = m.kind || getGalleryMeta(m).kind || 'painting';
+    if (ks2Safeguard) {
+      if (kind === 'parallel_witness' || kind === 'compare_canvas') return false;
+      return ks2AllowedSet.has(m.id);
     }
     return true;
   });
-  if (ks2Safeguard && studioState.activeFilter === 'parallel_witness') {
+  if (ks2Safeguard && (studioState.activeFilter === 'parallel_witness' || studioState.activeFilter === 'KS3' || studioState.activeFilter === 'GCSE')) {
     studioState.activeFilter = 'all';
   }
   const totalCount = visiblePool.length;
   const storiesCount = visiblePool.filter((m) => !!getMasterpieceTourId(m)).length;
-  const parallelCount = visiblePool.filter(
-    (m) => m.kind === 'parallel_witness' || getGalleryMeta(m).kind === 'parallel_witness'
-  ).length;
+  const cartoonsArtefactsCount = visiblePool.filter((m) => {
+    const k = m.kind || getGalleryMeta(m).kind;
+    return k === 'cartoon' || k === 'artefact';
+  }).length;
+  const parallelCount = visiblePool.filter((m) => {
+    const k = m.kind || getGalleryMeta(m).kind;
+    return k === 'parallel_witness' || k === 'compare_canvas';
+  }).length;
   const filters = [
     { key: 'all', label: `All (${totalCount})` },
     { key: 'stories', label: `🎧 Audio Stories (${storiesCount})` },
+    ...(cartoonsArtefactsCount > 0
+      ? [{ key: 'cartoons_artefacts', label: `🗞️ Cartoons & Artefacts (${cartoonsArtefactsCount})` }]
+      : []),
     ...(!ks2Safeguard && parallelCount > 0
-      ? [{ key: 'parallel_witness', label: `⚖️ Parallel Witness (${parallelCount})` }]
+      ? [{ key: 'parallel_witness', label: `⚖️ Compare & Parallel (${parallelCount})` }]
       : []),
     { key: 'KS2', label: 'KS2' },
-    { key: 'KS3', label: 'KS3' },
-    { key: 'GCSE', label: 'GCSE' },
+    ...(!ks2Safeguard ? [{ key: 'KS3', label: 'KS3' }, { key: 'GCSE', label: 'GCSE' }] : []),
   ];
 
   const filtered = visiblePool.filter((m) => {
+    const k = m.kind || getGalleryMeta(m).kind;
     if (studioState.activeFilter === 'all') return true;
     if (studioState.activeFilter === 'stories') return !!getMasterpieceTourId(m);
+    if (studioState.activeFilter === 'cartoons_artefacts') {
+      return k === 'cartoon' || k === 'artefact';
+    }
     if (studioState.activeFilter === 'parallel_witness') {
-      return m.kind === 'parallel_witness' || getGalleryMeta(m).kind === 'parallel_witness';
+      return k === 'parallel_witness' || k === 'compare_canvas';
     }
     return getGalleryMeta(m).stage === studioState.activeFilter;
   });
@@ -3651,12 +3869,20 @@ const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
   'brueghel_village_lawyer',
   'peake_elizabeth_procession_1601',
   'loutherbourg_gravelines_1588',
+  'gillray_cow_pock_1802',
+  'heath_monster_soup_1828',
+  'sambourne_rhodes_colossus_1892',
+  'partridge_temporary_triangle_1933',
+  'raven_hill_gap_in_the_bridge_1919',
+  'cyrus_cylinder_539bce',
+  'coppergate_helmet_c775',
 ];
 const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'holbein_ambassadors',
   'wright_air_pump',
   'gower_armada_portrait_1588',
   'bayeux_tapestry_1066',
+  'coppergate_helmet_c775',
   'orpen_signing_treaty_versailles_1919',
   'werner_proclamation_german_empire_1871',
   'west_grant_of_diwani',
@@ -3691,6 +3917,14 @@ export function getHomepageGallerySpotlightHtml({ ks2Only = false } = {}) {
   const tourId = getMasterpieceTourId(item);
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
   const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '';
+  const itemKind = item.kind || meta.kind || 'painting';
+  const spotlightEyebrow =
+    itemKind === 'cartoon'
+      ? 'TODAY’S CARTOON &bull; TWO-VOICE STORY'
+      : itemKind === 'artefact'
+        ? 'TODAY’S ARTEFACT &bull; TWO-VOICE STORY'
+        : 'TODAY’S PAINTING &bull; TWO-VOICE STORY';
+  const isStamped = hasGalleryCuratorStamp(item.id);
 
   return `
     <div class="hrh-home-gallery-strip no-print" data-ks2-only="${ks2Only ? '1' : '0'}" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;background:radial-gradient(ellipse 60% 120% at 12% 0%,rgba(251,191,36,0.08) 0%,rgba(9,13,22,0) 60%),linear-gradient(135deg,#070b14 0%,#111827 100%);border:1px solid rgba(251,191,36,0.28);border-radius:14px;padding:12px 16px;margin-bottom:18px;box-shadow:0 10px 28px rgba(2,6,23,0.22);color:#f8fafc;">
@@ -3700,8 +3934,9 @@ export function getHomepageGallerySpotlightHtml({ ks2Only = false } = {}) {
         </button>
         <div style="min-width:0;flex:1;">
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:3px;">
-            <span style="font-size:0.65rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">TODAY’S PAINTING &bull; TWO-VOICE STORY</span>
+            <span style="font-size:0.65rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">${spotlightEyebrow}</span>
             <span style="font-size:0.66rem;font-weight:700;color:#cbd5e1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);padding:1px 7px;border-radius:999px;">${safeIdx + 1} / ${pool.length}</span>
+            ${isStamped ? `<span style="font-size:0.64rem;font-weight:800;color:#fde68a;background:rgba(251,191,36,0.14);border:1px solid rgba(251,191,36,0.35);padding:1px 7px;border-radius:999px;">✓ Stamped</span>` : ''}
           </div>
           <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.02rem;font-weight:700;color:#f8fafc;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
             ${escapeHtml(cleanShortTitle(item.title))} <span style="font-family:'Inter',sans-serif;font-size:0.76rem;font-weight:500;color:#94a3b8;margin-left:4px;">${escapeHtml(cleanArtistName(item.artist))} &middot; ${escapeHtml(item.date)}</span>

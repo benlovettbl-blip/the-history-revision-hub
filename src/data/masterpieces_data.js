@@ -2704,4 +2704,353 @@ export const MASTERPIECES_DATA = [
         'In 1961 armed militia and tanks sealed the city; by November 1989 the exact same Allied sector sign and Checkpoint Charlie cabin stood beside open gates as Berliners strolled freely across the boundary.',
     },
   },
+  {
+    id: 'compare_armada_1588_vs_1796',
+    kind: 'compare_canvas',
+    weekTitle: 'Compare the Canvas · 1588 vs 1796',
+    title: 'Armada 1588 vs 1796: Court Myth vs War Drama',
+    artist: 'George Gower (c.1588) vs Philip James de Loutherbourg (1796)',
+    artistDates: '',
+    date: 'c. 1588 & 1796',
+    medium: 'Oil on oak panel & Oil on canvas',
+    location: 'National Maritime Museum, Greenwich / Woburn Abbey Collection',
+    dimensions: 'Side-by-Side Comparison Diptych',
+    image: '/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg',
+    imageB: '/images/battle_of_gravelines_1588.jpg',
+    curatorBadge: 'Compare the Canvas · Interpretations & Provenance',
+    curatorHook:
+      'Place Elizabeth’s calm 1588 court portrait beside Loutherbourg’s blazing 1796 sea battle — two rival memories of the same victory.',
+    thematicLinks: [
+      '1588 Elizabethan Court Propaganda & Divine Deliverance',
+      '1796 Georgian War Drama & French Invasion Scare',
+      'Provenance, Purpose & Historical Interpretations',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Side-by-Side',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Compare who stands at the centre of each painting: why is Elizabeth giant and motionless on the left, yet completely absent on the right?',
+        teacherHint:
+          'Contrast royal court authority in 1588 with naval theatre aimed at ordinary British audiences in 1796.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Provenance Trap',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Why did a London stage designer paint the 1588 Battle of Gravelines 208 years later in 1796?',
+        teacherHint:
+          'Link 1796 to the French Revolutionary Wars when France and Spain once again threatened invasion across the Channel.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Both paintings show the Spanish Armada’s defeat — which detail on the right proves it was painted two centuries after Elizabeth’s reign?',
+      reveal:
+        'Along the bottom-right rim, Loutherbourg signed and dated the canvas 1796 — turning 1588 naval history into patriotic Georgian theatre.',
+    },
+  },
+  {
+    id: 'gillray_cow_pock_1802',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Medicine & Public Health',
+    title: 'The Cow-Pock — or — the Wonderful Effects of the New Inoculation!',
+    artist: 'James Gillray',
+    artistDates: '1756–1815',
+    date: '1802',
+    medium: 'Hand-coloured etching',
+    location: 'Library of Congress / Wellcome Collection',
+    dimensions: '24.9 cm × 35.5 cm',
+    image: '/images/aqa_health_people/l08_b3_gillray_cow_pock_1802.jpg',
+    curatorBadge: 'Political Cartoon · Jenner & Anti-Vaccine Panic',
+    curatorHook:
+      'Tiny cows sprout from noses and cheeks while a calm Edward Jenner holds his lancet — mocking anti-vaccine scare stories.',
+    thematicLinks: [
+      'Edward Jenner & Smallpox Vaccination (1798)',
+      'Public Resistance, Superstition & Rival Inoculators',
+      'Satirical Prints as Historical Evidence',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Spot the difference between Jenner’s calm face in the brown coat and the terrified crowd around him. What is written on the boy’s wooden tub?',
+        teacherHint:
+          'The tub reads "VACCINE POCK hot from ye COW", capturing public shock at using animal matter.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Look at the tiny gold-framed painting on the wall above the crowd — why did Gillray put a biblical golden calf there?',
+      reveal:
+        'Gillray mocks both superstitious panic and rival inoculators worshipping greed like the biblical Golden Calf.',
+    },
+  },
+  {
+    id: 'heath_monster_soup_1828',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Water & Public Health',
+    title: 'Monster Soup commonly called Thames Water',
+    artist: 'William Heath',
+    artistDates: '1794–1840',
+    date: '1828',
+    medium: 'Hand-coloured etching',
+    location: 'Wellcome Collection, London',
+    dimensions: '27.5 cm × 37.9 cm',
+    image: '/images/upgraded/ks3-early/was_l5_banner_monster_soup_thames_water.jpg',
+    curatorBadge: 'Political Cartoon · London Water Scandal',
+    curatorHook:
+      'A horrified Londoner drops her teacup as a brass microscope reveals a swarm of monsters inside a single drop of tap water.',
+    thematicLinks: [
+      'Private Water Companies & Thames Sewage',
+      'Public Health Before Germ Theory (1828)',
+      'Laissez-Faire Government vs Reform',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Read the dedication along the very top frame: who is Heath blaming for the terrifying creatures inside this drop of Thames water?',
+        teacherHint:
+          'Dedicated to the London Water Companies who pumped untreated river water straight into homes.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Why did Heath draw fanged sea serpents instead of real bacteria inside the water drop?',
+      reveal:
+        'Published in 1828 — 33 years before Pasteur’s Germ Theory — Heath used nightmare monsters to make invisible sewage filth shocking.',
+    },
+  },
+  {
+    id: 'sambourne_rhodes_colossus_1892',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Empire & Africa',
+    title: 'The Rhodes Colossus — Striding from Cape Town to Cairo',
+    artist: 'Edward Linley Sambourne',
+    artistDates: '1844–1910',
+    date: '1892',
+    medium: 'Ink engraving (Punch)',
+    location: 'Punch Archive, London',
+    dimensions: 'Full-page Punch plate',
+    image: '/images/aqa_migration_empires/l11_b3_rhodes_colossus_punch_1892.jpg',
+    curatorBadge: 'Political Cartoon · Scramble for Africa',
+    curatorHook:
+      'Cecil Rhodes straddles an empty black silhouette of Africa from Cape Town to Cairo — satirising imperial ambition while erasing African voices.',
+    thematicLinks: [
+      'Cecil Rhodes & British South Africa Company',
+      'Scramble for Africa, Railways & Telegraph Lines',
+      'The Imperial Gaze in Victorian Media',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look beneath Rhodes’s boots: what is completely missing from the drawing of the African continent itself?',
+        teacherHint:
+          'Zero African kingdoms, borders, cities, or people — treating an entire continent as blank space.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'What thin black object is Rhodes pulling taut from his right hand to his left?',
+      reveal:
+        'A telegraph wire — mocking Rhodes’s 1892 boast that he would link Cape Town to Cairo under British control.',
+    },
+  },
+  {
+    id: 'partridge_temporary_triangle_1933',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Weimar & Nazi Germany',
+    title: 'The Temporary Triangle',
+    artist: 'Bernard Partridge',
+    artistDates: '1861–1945',
+    date: '8 February 1933',
+    medium: 'Ink illustration (Punch)',
+    location: 'Punch Archive, London',
+    dimensions: 'Full-page Punch plate',
+    image: '/images/papen_hitler_cartoon.jpg',
+    curatorBadge: 'Political Cartoon · Hitler’s Chancellorship',
+    curatorHook:
+      'Drawn nine days after Hitler became Chancellor — exposing Hindenburg and von Papen carrying the man they boasted they had “hired.”',
+    thematicLinks: [
+      'Hitler’s Appointment as Chancellor (30 January 1933)',
+      'Backstairs Intrigue: Hindenburg & Franz von Papen',
+      'SA Street Power Behind the Coalition',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look past von Papen’s shoulder: who is marching behind the three leaders, and what do their banners show?',
+        teacherHint:
+          'Uniformed SA stormtroopers carrying a swastika standard, underlining the threat of violence behind the coalition.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Look at the whispered stage direction in the caption beneath the drawing — what are Hindenburg and Papen really muttering?',
+      reveal:
+        'While singing "For he’s a jolly good fellow" in public, both men whisper "(Aside: Confound him!)" as Hitler grips their heads.',
+    },
+  },
+  {
+    id: 'raven_hill_gap_in_the_bridge_1919',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Inter-War Diplomacy',
+    title: 'The Gap in the Bridge',
+    artist: 'Leonard Raven-Hill',
+    artistDates: '1867–1942',
+    date: '10 December 1919',
+    medium: 'Ink illustration (Punch)',
+    location: 'Punch Archive, London',
+    dimensions: 'Full-page Punch plate',
+    image: '/images/aqa_conflict_interwar/l05_src_b_gap_in_the_bridge_1919.jpg',
+    curatorBadge: 'Political Cartoon · League of Nations Weakness',
+    curatorHook:
+      'Europe’s League of Nations arch strains over a chasm while Uncle Sam relaxes calmly against the missing American keystone.',
+    thematicLinks: [
+      'Formation of the League of Nations (1919–1920)',
+      'US Senate Rejection of the Treaty of Versailles',
+      'Structural Weaknesses of Collective Security',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Compare the signboard on the left bank with the large stone block on the right bank. Why is that contradiction so damning?',
+        teacherHint:
+          'The US President designed the bridge, yet the US Senate refused to supply the keystone needed to hold it up.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Why is a keystone shaped like a wedge at the exact top centre of a stone arch?',
+      reveal:
+        'Without the final centre wedge locking the sides together, gravity pulls the entire arch down — Britain and France could not replace US strength.',
+    },
+  },
+  {
+    id: 'cyrus_cylinder_539bce',
+    kind: 'artefact',
+    weekTitle: 'Material Artefact · Ancient Persia',
+    title: 'The Cyrus Cylinder — Royal Proclamation of Babylon',
+    artist: 'Persian Imperial Scribes (for Cyrus the Great)',
+    artistDates: 'c. 559–530 BCE',
+    date: '539 BCE',
+    medium: 'Baked clay cylinder with Akkadian cuneiform',
+    location: 'British Museum, London (BM 90920)',
+    dimensions: '22.5 cm × 10 cm',
+    image: '/images/ocr_ancient/persia_cyrus_cylinder_closeup.jpg',
+    curatorBadge: 'Material Artefact · Persia & Babylon',
+    curatorHook:
+      'Forty-five microscopic lines of cuneiform on baked clay — part genuine Persian toleration, part brilliant royal spin for conquered Babylon.',
+    thematicLinks: [
+      'Conquest of Babylon (539 BCE) & Fall of Nabonidus',
+      'Persian Imperial Toleration vs Royal Propaganda',
+      'Archaeological Fragmentation & Foundation Deposits',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Why did Cyrus’s scribes write this cylinder in Babylonian Akkadian rather than Persian, and bury it inside a temple wall?',
+        teacherHint:
+          'It followed traditional Mesopotamian foundation rituals to win Babylonian priests and present Cyrus as Marduk’s chosen king.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'What caused the jagged triangular gouge right across the middle of the clay lines?',
+      reveal:
+        'An excavator’s pickaxe damaged the cylinder in Babylon in 1879 — reminding historians how fragile physical evidence can be.',
+    },
+  },
+  {
+    id: 'coppergate_helmet_c775',
+    kind: 'artefact',
+    weekTitle: 'Material Artefact · Anglo-Saxon & Viking Britain',
+    title: 'The Coppergate Helmet of Anglo-Saxon York',
+    artist: 'Northumbrian Master Armourer',
+    artistDates: 'c. AD 750–775',
+    date: 'c. AD 750–775',
+    medium: 'Iron, gilded brass & woven mail neck-guard',
+    location: 'Yorkshire Museum / York Archaeological Trust',
+    dimensions: 'Height 24 cm (with mail)',
+    image: '/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg',
+    curatorBadge: 'Material Artefact · Anglo-Saxon York',
+    curatorHook:
+      'Iron plates, golden animal eyebrows, and a secret Latin prayer naming its owner Oshere — hidden safely at the bottom of a York well.',
+    thematicLinks: [
+      'Anglo-Saxon Northumbria & Royal Craftsmanship',
+      'Christian Faith & Warrior Culture Together',
+      'Hidden Treasures & Early Viking Threats',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look at the golden eyebrows, nose guard, and iron rings at the back. Why would someone tuck the cheek-pieces inside and hide this down a well?',
+        teacherHint:
+          'Carefully dismantling and hiding it in a water-well preserved the iron from rust and suggests someone hoped to come back for it.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'What secret clue runs along the raised golden brass strip over the top of the helmet?',
+      reveal:
+        'A Latin Christian prayer naming the helmet’s owner, Oshere — blending Christian faith with warrior armour.',
+    },
+  },
 ];

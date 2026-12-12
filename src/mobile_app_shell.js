@@ -12,7 +12,7 @@ import { isUnitAllowedForSchool, isGamesHubEnabledForSchool } from './engine/sch
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getAssetUrl } from './engine/assets.js';
-import { getScopedMuseumStats } from './engine/museum_archive.js';
+import { getScopedMuseumStats, getGalleryCuratorStamps } from './engine/museum_archive.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
@@ -1058,8 +1058,17 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
   }
 
   // Right Rail Card 1 (Returning or Museum Collectors): My Museum & Calm Study Progress
+  const galleryStampCount = getGalleryCuratorStamps().length;
+  const museumMetricLine =
+    museumUnlocked > 0 && galleryStampCount > 0
+      ? `${museumUnlocked} / ${museumTotal} artefacts &middot; ${galleryStampCount} Gallery ${galleryStampCount === 1 ? 'stamp' : 'stamps'}`
+      : museumUnlocked > 0
+        ? `${museumUnlocked} / ${museumTotal} artefacts collected`
+        : galleryStampCount > 0
+          ? `${galleryStampCount} Gallery ${galleryStampCount === 1 ? 'stamp' : 'stamps'} earned`
+          : 'Start your Museum';
   const progressRailCardHtml =
-    isReturning || museumUnlocked > 0
+    isReturning || museumUnlocked > 0 || galleryStampCount > 0
       ? `
       <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress">
         <div class="hh-rail-card-head">
@@ -1071,8 +1080,8 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         </div>
         <div class="hh-rail-progress-metric">
           <div class="hh-util-streak-std">
-            <strong>${museumUnlocked > 0 ? `${museumUnlocked} / ${museumTotal} artefacts collected` : 'Start your Museum'}</strong>
-            <span>${gStats.streak > 0 ? `${gStats.streak}-day study streak &bull; ` : ''}Complete quizzes &amp; Blitz rounds to unlock archival exhibits.</span>
+            <strong>${museumMetricLine}</strong>
+            <span>${gStats.streak > 0 ? `${gStats.streak}-day study streak &bull; ` : ''}Complete quizzes, Blitz rounds &amp; Gallery stories to curate your Museum.</span>
           </div>
           <div class="hh-util-streak-ks2">
             <strong>${exploredCount} ${exploredCount === 1 ? 'topic' : 'topics'} explored</strong>

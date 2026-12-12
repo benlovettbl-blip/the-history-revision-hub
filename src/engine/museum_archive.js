@@ -16,6 +16,7 @@ import {
   UNIT_RELIC_TIERS,
   getAllExhibitIds,
   getExhibitById,
+  getLessonMuseumExhibit,
   getUnitRelicCollection,
   getUnitRelicTiersForCollection,
   isMuseumExcludedUnit,
@@ -60,7 +61,14 @@ function createEmptyUnitProgress() {
 }
 
 export function loadUnitMuseumState() {
-  const fallback = { byUnit: {}, cloudIds: [], notes: {}, debates: {}, inspectedIds: [] };
+  const fallback = {
+    byUnit: {},
+    cloudIds: [],
+    debates: {},
+    inspectedIds: [],
+    hypothesisPicks: {},
+    galleryStamps: [],
+  };
   try {
     const raw = JSON.parse(localStorage.getItem(MUSEUM_STORAGE_KEY) || 'null');
     if (!raw || typeof raw !== 'object') return fallback;
@@ -84,21 +92,13 @@ export function loadUnitMuseumState() {
     const cloudIds = Array.isArray(raw.cloudIds)
       ? Array.from(new Set(raw.cloudIds.map((x) => String(x || '').trim()).filter(Boolean)))
       : [];
-    const notes = {};
-    if (raw.notes && typeof raw.notes === 'object') {
-      for (const [exId, val] of Object.entries(raw.notes)) {
-        const cleanVal = String(val || '').slice(0, 280);
-        if (cleanVal.trim()) notes[exId] = cleanVal;
-      }
-    }
     const debates = {};
     if (raw.debates && typeof raw.debates === 'object') {
       for (const [uId, dVal] of Object.entries(raw.debates)) {
         if (!dVal || typeof dVal !== 'object') continue;
         debates[uId] = {
-          claimAId: String(dVal.claimAId || ''),
-          claimBId: String(dVal.claimBId || ''),
-          plaque: String(dVal.plaque || '').slice(0, 280),
+          claimAId: String(dVal.claimAId || '').replace(/[^a-z0-9_]/gi, '').slice(0, 48),
+          claimBId: String(dVal.claimBId || '').replace(/[^a-z0-9_]/gi, '').slice(0, 48),
           synthesisOpen: Boolean(dVal.synthesisOpen),
         };
       }
@@ -106,10 +106,63 @@ export function loadUnitMuseumState() {
     const inspectedIds = Array.isArray(raw.inspectedIds)
       ? Array.from(new Set(raw.inspectedIds.map((x) => String(x || '').trim()).filter(Boolean)))
       : [];
-    return { byUnit, cloudIds, notes, debates, inspectedIds };
+    const hypothesisPicks = {};
+    if (raw.hypothesisPicks && typeof raw.hypothesisPicks === 'object') {
+      for (const [exId, pick] of Object.entries(raw.hypothesisPicks)) {
+        const cleanPick = String(pick || '').trim().toLowerCase();
+        if (/^[a-z0-9_]{3,48}$/.test(exId) && ['a', 'b', 'c'].includes(cleanPick)) {
+          hypothesisPicks[exId] = cleanPick;
+        }
+      }
+    }
+    const galleryStamps = Array.isArray(raw.galleryStamps)
+      ? Array.from(
+          new Set(
+            raw.galleryStamps
+              .map((x) => String(x || '').trim())
+              .filter((x) => /^[a-z0-9_]{3,56}$/.test(x)),
+          ),
+        ).slice(0, 120)
+      : [];
+    return { byUnit, cloudIds, debates, inspectedIds, hypothesisPicks, galleryStamps };
   } catch (_) {
     return fallback;
   }
+}
+
+export function getGalleryCuratorStamps() {
+  return loadUnitMuseumState().galleryStamps || [];
+}
+
+export function hasGalleryCuratorStamp(masterpieceId) {
+  const clean = String(masterpieceId || '').trim();
+  if (!clean) return false;
+  return getGalleryCuratorStamps().includes(clean);
+}
+
+export function recordGalleryCuratorStamp(masterpieceId) {
+  const clean = String(masterpieceId || '').trim();
+  if (!/^[a-z0-9_]{3,56}$/.test(clean) || clean.startsWith('dynamic_')) {
+    return { newlyEarned: false, totalStamps: getGalleryCuratorStamps().length };
+  }
+  const state = loadUnitMuseumState();
+  const current = Array.isArray(state.galleryStamps) ? state.galleryStamps : [];
+  const newlyEarned = !current.includes(clean);
+  if (newlyEarned) {
+    state.galleryStamps = [...current, clean].slice(0, 120);
+    saveUnitMuseumState(state);
+    refreshVisibleMuseumPills();
+    if (typeof window !== 'undefined' && typeof window.dispatchEvent === 'function') {
+      try {
+        window.dispatchEvent(
+          new CustomEvent('hrh-gallery-stamp-earned', {
+            detail: { id: clean, totalStamps: state.galleryStamps.length },
+          }),
+        );
+      } catch (_) {}
+    }
+  }
+  return { newlyEarned, totalStamps: (state.galleryStamps || []).length };
 }
 
 export function saveUnitMuseumState(state) {
@@ -281,6 +334,14 @@ export function refreshVisibleMuseumPills() {
       topEl.textContent = `${prog.unlockedCount}/${prog.total}`;
     }
   }
+  const fieldFindSlots = document.querySelectorAll('.hh-lesson-fieldfind-slot[data-museum-unit][data-museum-lesson-index]');
+  for (const slot of fieldFindSlots) {
+    const uid = slot.getAttribute('data-museum-unit') || '';
+    const lIdx = parseInt(slot.getAttribute('data-museum-lesson-index') || '', 10);
+    if (uid && Number.isInteger(lIdx)) {
+      slot.outerHTML = renderLessonMuseumFieldFindHTML(uid, lIdx);
+    }
+  }
 }
 
 export function getUnitCabinetProgress(unitId, externalIds = null) {
@@ -336,6 +397,7 @@ export function recordUnitRetrievalProgress({
   maxCombo = 0,
   totalCards = 0,
   source = 'quiz',
+  lessonIndex = null,
 } = {}) {
   const cleanUnit = String(unitId || '').trim();
   const collection = getUnitRelicCollection(cleanUnit);
@@ -359,6 +421,10 @@ export function recordUnitRetrievalProgress({
   const safeCombo = Math.max(0, Math.round(Number(maxCombo) || 0));
   const safeTotal = Math.max(1, Math.round(Number(totalCards) || safeCards || 1));
   const isCloze = String(source || '').toLowerCase() === 'cloze';
+  const parsedLessonIdx =
+    lessonIndex !== null && lessonIndex !== undefined && lessonIndex !== ''
+      ? Number(lessonIndex)
+      : null;
 
   stats.runs += 1;
   stats.cardsAnswered += Math.max(safeCards, safeCorrect);
@@ -373,22 +439,47 @@ export function recordUnitRetrievalProgress({
 
   const existingSet = new Set([...(stats.unlockedIds || []), ...(state.cloudIds || [])]);
   const newlyUnlocked = [];
-  const tiers = getUnitRelicTiersForCollection(collection);
-  const orderedExhibits = [...collection.exhibits].sort((a, b) => a.tier - b.tier);
 
-  for (const ex of orderedExhibits) {
-    if (existingSet.has(ex.id)) continue;
-    const tierDef = tiers.find((t) => t.tier === ex.tier);
-    if (tierDef && tierDef.check(stats, { source, accuracy: safeAcc, totalCards: safeTotal })) {
-      stats.unlockedIds.push(ex.id);
-      existingSet.add(ex.id);
+  // 1. Direct Lesson-Linked Accreditation (e.g., passing Lesson 2 Quick Check or Gap Fill mounts Exhibit 2 in brass)
+  if (
+    Number.isInteger(parsedLessonIdx) &&
+    parsedLessonIdx >= 0 &&
+    (isCloze || safeAcc >= 60)
+  ) {
+    const lessonEx = collection.exhibits.find(
+      (ex) => typeof ex.lessonIndex === 'number' && ex.lessonIndex === parsedLessonIdx,
+    );
+    if (lessonEx && !existingSet.has(lessonEx.id)) {
+      stats.unlockedIds.push(lessonEx.id);
+      existingSet.add(lessonEx.id);
       newlyUnlocked.push({
-        ...ex,
+        ...lessonEx,
         unitId: collection.unitId,
         unitTitle: collection.title,
       });
-    } else {
-      break;
+    }
+  }
+
+  // 2. Whole-Unit Retrieval Accreditation (Solo Blitz / Unit Quizzes / legacy collections)
+  const hasLessonLinkedSystem = collection.exhibits.some((ex) => typeof ex.lessonIndex === 'number');
+  if (!hasLessonLinkedSystem || !Number.isInteger(parsedLessonIdx)) {
+    const tiers = getUnitRelicTiersForCollection(collection);
+    const orderedExhibits = [...collection.exhibits].sort((a, b) => a.tier - b.tier);
+
+    for (const ex of orderedExhibits) {
+      if (existingSet.has(ex.id)) continue;
+      const tierDef = tiers.find((t) => t.tier === ex.tier);
+      if (tierDef && tierDef.check(stats, { source, accuracy: safeAcc, totalCards: safeTotal })) {
+        stats.unlockedIds.push(ex.id);
+        existingSet.add(ex.id);
+        newlyUnlocked.push({
+          ...ex,
+          unitId: collection.unitId,
+          unitTitle: collection.title,
+        });
+      } else {
+        break;
+      }
     }
   }
 
@@ -402,6 +493,91 @@ export function recordUnitRetrievalProgress({
     unitTotal: collection.exhibits.length,
     allSyncedIds: getAllSyncedRelicIds(),
   };
+}
+
+function accreditSynthesisExhibitIfEligible(unitId) {
+  const collection = getUnitRelicCollection(unitId);
+  if (!collection) return [];
+  const synthEx = collection.exhibits.find((ex) => ex.isSynthesisExhibit);
+  if (!synthEx) return [];
+
+  const state = loadUnitMuseumState();
+  const stats = state.byUnit[collection.unitId] || createEmptyUnitProgress();
+  const existingSet = new Set([...(stats.unlockedIds || []), ...(state.cloudIds || [])]);
+  if (existingSet.has(synthEx.id)) return [];
+
+  stats.unlockedIds.push(synthEx.id);
+  state.byUnit[collection.unitId] = stats;
+  saveUnitMuseumState(state);
+  refreshVisibleMuseumPills();
+  const unlocked = [{ ...synthEx, unitId: collection.unitId, unitTitle: collection.title }];
+  showExhibitUnlockToast(unlocked);
+  return unlocked;
+}
+
+/**
+ * Quiet 1-line "Field Find" bridge rendered inside lessons whose unit has
+ * lesson-linked Unexpected Museum exhibits (driven purely by unit_relics.js).
+ */
+export function renderLessonMuseumFieldFindHTML(unitId, lessonIndex) {
+  const ex = getLessonMuseumExhibit(unitId, lessonIndex);
+  if (!ex) return '';
+  if (isKs2MuseumScopeActive(unitId) && !isKs2UnitId(unitId)) return '';
+
+  const prog = getUnitCabinetProgress(unitId);
+  const museumState = loadUnitMuseumState();
+  const isCurated = prog.unlockedSet.has(ex.id);
+  const isExamined = (museumState.inspectedIds || []).includes(ex.id);
+  const imgUrl = escapeHtml(resolveExhibitImgUrl(ex.image));
+  const safeId = escapeHtml(ex.id).replace(/'/g, "\\'");
+  const safeUnit = escapeHtml(unitId).replace(/'/g, "\\'");
+  const showRealName = isExamined || isCurated;
+  const displayTitle = showRealName
+    ? ex.name
+    : `Unidentified Excavation Find — ${ex.lessonLink || `Lesson ${Number(lessonIndex) + 1}`}`;
+  const statusLabel = isCurated
+    ? '✓ Curated in Brass'
+    : isExamined
+      ? '🔍 Examined · Pass Quick Check to mount'
+      : 'Archival Tray · Open Anytime';
+  const statusCls = isCurated ? 'is-curated' : isExamined ? 'is-examined' : 'is-storage';
+
+  return `
+    <div
+      class="hh-lesson-fieldfind-slot no-print ${statusCls}"
+      data-museum-unit="${escapeHtml(unitId)}"
+      data-museum-lesson-index="${Number(lessonIndex)}"
+    >
+      <div class="hh-lesson-fieldfind-left">
+        <div class="hh-lesson-fieldfind-thumb">
+          <img src="${imgUrl}" alt="${escapeHtml(displayTitle)}" loading="lazy" decoding="async" />
+        </div>
+        <div class="hh-lesson-fieldfind-copy">
+          <div class="hh-lesson-fieldfind-eyebrow">
+            <span>🏛️ Archaeologist’s Field Find &bull; Material Culture</span>
+            <span class="hh-lesson-fieldfind-status ${statusCls}">${statusLabel}</span>
+          </div>
+          <div class="hh-lesson-fieldfind-title">${escapeHtml(displayTitle)}</div>
+        </div>
+      </div>
+      <div class="hh-lesson-fieldfind-actions">
+        <button
+          type="button"
+          class="hh-museum-action-pill"
+          onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit('${safeId}', ${isCurated ? 'true' : 'false'});"
+        >
+          ${showRealName ? 'Inspect Exhibit &rarr;' : 'Examine Mystery Find &rarr;'}
+        </button>
+        <button
+          type="button"
+          class="hh-museum-action-pill secondary"
+          onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${safeUnit}' });"
+        >
+          Unit Museum (${prog.unlockedCount}/${prog.total})
+        </button>
+      </div>
+    </div>
+  `;
 }
 
 /* ==========================================================================
@@ -476,17 +652,35 @@ export function renderUnitMuseumGridHTML(
         ? (ex.mysteryClues?.[2]?.value || ex.mysteryClues?.[0]?.value || 'Click to examine physical clues')
         : ex.archive;
 
+      const cardStateCls = isCurated
+        ? 'unlocked is-curated'
+        : isExamined
+          ? 'open-exhibit is-examined'
+          : 'open-exhibit is-storage';
+      const badgeCls = isCurated
+        ? 'unlocked'
+        : isExamined
+          ? 'examined'
+          : 'storage';
+      const badgeText = isCurated
+        ? '✓ Curated'
+        : isExamined
+          ? '🔍 Examined'
+          : hasMystery
+            ? 'Archival Tray'
+            : 'Open Exhibit';
+
       return `
         <button
           type="button"
-          class="hh-museum-card ${isCurated ? 'unlocked' : 'open-exhibit'}"
+          class="hh-museum-card ${cardStateCls}"
           onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit('${safeId}', ${isCurated ? 'true' : 'false'});"
         >
           <div class="hh-museum-thumb-wrap">
             <img src="${imgUrl}" alt="${escapeHtml(cardHeading)}" loading="lazy" decoding="async" />
             <span class="hh-museum-tier-corner">${mysteryHidden ? `Mystery ${ex.tier}/6` : `Exhibit ${ex.tier}`}</span>
-            <span class="hh-museum-badge-corner ${isCurated ? 'unlocked' : 'open-exhibit'}">
-              ${isCurated ? '✓ Curated' : isExamined ? '🔍 Inspected' : 'Open Exhibit'}
+            <span class="hh-museum-badge-corner ${badgeCls}">
+              ${badgeText}
             </span>
           </div>
           <div class="hh-museum-card-body">
@@ -494,17 +688,27 @@ export function renderUnitMuseumGridHTML(
             <div class="hh-museum-card-name">${escapeHtml(cardHeading)}</div>
             <div class="hh-museum-card-archive">${escapeHtml(cardArchive)}</div>
             <div class="hh-museum-card-foot">
-              <span class="hh-museum-inspect-cue">${hasMystery ? 'Examine &amp; Flip Label &rarr;' : 'Inspect Object &amp; Placard &rarr;'}</span>
+              <span class="hh-museum-inspect-cue">${
+                hasMystery
+                  ? isCurated
+                    ? 'Inspect Brass Exhibit &rarr;'
+                    : 'Examine &amp; Flip Label &rarr;'
+                  : 'Inspect Object &amp; Placard &rarr;'
+              }</span>
               ${
-                !isCurated && !hasMystery
-                  ? `<div class="hh-museum-req-text">Curated stamp: ${escapeHtml(tierDef?.requirement || '')}</div>
-                     ${
-                       pInfo
-                         ? `<div class="hh-museum-prog-track"><div class="hh-museum-prog-fill" style="width:${pct}%;"></div></div>
-                            <div class="hh-museum-prog-label">${escapeHtml(pInfo.label)}</div>`
-                         : ''
-                     }`
-                  : ''
+                hasMystery
+                  ? isCurated
+                    ? `<div class="hh-museum-accred-pill is-mounted">🏛️ Mounted in Brass &bull; Accredited via Study</div>`
+                    : `<div class="hh-museum-accred-pill">To mount in brass: ${escapeHtml(ex.accreditationCue || tierDef?.requirement || '')}</div>`
+                  : !isCurated
+                    ? `<div class="hh-museum-req-text">Curated stamp: ${escapeHtml(tierDef?.requirement || '')}</div>
+                       ${
+                         pInfo
+                           ? `<div class="hh-museum-prog-track"><div class="hh-museum-prog-fill" style="width:${pct}%;"></div></div>
+                              <div class="hh-museum-prog-label">${escapeHtml(pInfo.label)}</div>`
+                           : ''
+                       }`
+                    : ''
               }
             </div>
           </div>
@@ -514,6 +718,35 @@ export function renderUnitMuseumGridHTML(
     .join('');
 
   const debateHtml = col.curatorDebate ? renderCuratorDebateSectionHTML(col, museumState) : '';
+  const examinedInUnit = col.exhibits.filter((ex) => inspectedSet.has(ex.id)).length;
+  const savedDebate = museumState?.debates?.[col.unitId] || {};
+  const debateSettled = Boolean(savedDebate.claimAId && savedDebate.claimBId && savedDebate.synthesisOpen);
+
+  const ledgerStripHtml = hasMysteryFeatures
+    ? `
+      <div class="hh-museum-stats-strip hh-museum-ledger-strip">
+        <div class="hh-museum-stat-item">
+          <strong>${examinedInUnit}/${prog.total}</strong>
+          <span>Examined on Table</span>
+        </div>
+        <div class="hh-museum-stat-item is-brass">
+          <strong>${prog.unlockedCount}/${prog.total}</strong>
+          <span>Mounted in Brass (Study)</span>
+        </div>
+        <div class="hh-museum-stat-item">
+          <strong>${debateSettled ? 'Settled ✓' : savedDebate.claimAId || savedDebate.claimBId ? 'In Progress' : 'Open'}</strong>
+          <span>Curator’s Debate</span>
+        </div>
+      </div>
+    `
+    : `
+      <div class="hh-museum-stats-strip">
+        <div class="hh-museum-stat-item"><strong>${Math.max(0, Number(prog.stats.correctAnswered ?? prog.stats.cardsAnswered) || 0)}</strong><span>Correct Qs</span></div>
+        <div class="hh-museum-stat-item"><strong>${prog.stats.bestAccuracy}%</strong><span>Best Accuracy</span></div>
+        <div class="hh-museum-stat-item is-brass"><strong>${prog.unlockedCount}/${prog.total}</strong><span>Curated Stamps</span></div>
+        <div class="hh-museum-stat-item"><strong>${prog.stats.runs}</strong><span>Unit Rounds</span></div>
+      </div>
+    `;
 
   return `
     <div class="hh-museum-shell">
@@ -525,7 +758,7 @@ export function renderUnitMuseumGridHTML(
               col.keyStage === 'KS2'
                 ? `KS2 &bull; ${escapeHtml(col.era)} &bull; Explore all 6 real museum objects anytime. Complete Quick Recall or Quizzes to earn a Curated stamp on each exhibit.`
                 : hasMysteryFeatures
-                  ? `${escapeHtml(col.keyStage)} &bull; ${escapeHtml(col.era)} &bull; Six unexpected physical finds—examine the clues like an archaeologist before flipping each label.`
+                  ? `${escapeHtml(col.keyStage)} &bull; ${escapeHtml(col.era)} &bull; All 6 finds are open to examine anytime—pass each lesson’s Quick Check or Gap Fill to mount its exhibit in brass.`
                   : `${escapeHtml(col.keyStage)} &bull; ${escapeHtml(col.era)} &bull; Explore all 6 authentic archival objects anytime. Complete Solo Blitz or Unit Quizzes to earn a Curated stamp on each exhibit.`
             }
           </p>
@@ -555,12 +788,7 @@ export function renderUnitMuseumGridHTML(
         </div>
       </div>
 
-      <div class="hh-museum-stats-strip">
-        <div class="hh-museum-stat-item"><strong>${Math.max(0, Number(prog.stats.correctAnswered ?? prog.stats.cardsAnswered) || 0)}</strong><span>Correct Qs</span></div>
-        <div class="hh-museum-stat-item"><strong>${prog.stats.bestAccuracy}%</strong><span>Best Accuracy</span></div>
-        <div class="hh-museum-stat-item"><strong>${prog.stats.bestCombo}x</strong><span>Best Combo</span></div>
-        <div class="hh-museum-stat-item"><strong>${prog.stats.runs}</strong><span>Unit Rounds</span></div>
-      </div>
+      ${ledgerStripHtml}
 
       <div class="hh-museum-grid">${cardsHtml}</div>
       ${debateHtml}
@@ -575,7 +803,6 @@ function renderCuratorDebateSectionHTML(col, museumState) {
   const saved = museumState?.debates?.[unitId] || {
     claimAId: '',
     claimBId: '',
-    plaque: '',
     synthesisOpen: false,
   };
   const safeUid = escapeHtml(unitId).replace(/'/g, "\\'");
@@ -602,7 +829,7 @@ function renderCuratorDebateSectionHTML(col, museumState) {
           <p class="hh-museum-debate-prompt">${escapeHtml(deb.prompt)}</p>
         </div>
         <button type="button" class="hh-museum-action-pill secondary no-print" onclick="window.print();">
-          🖨️ Print My Mini-Exhibition
+          🖨️ Print Mini-Exhibition Sheet
         </button>
       </div>
 
@@ -634,19 +861,15 @@ function renderCuratorDebateSectionHTML(col, museumState) {
         </div>
       </div>
 
-      <div class="hh-museum-plaque-wrap">
-        <label for="hh-debate-plaque-${escapeHtml(unitId)}" class="hh-museum-field-lbl">
-          My Exhibition Wall Plaque (optional &middot; stays on this device only):
-        </label>
-        <input
-          id="hh-debate-plaque-${escapeHtml(unitId)}"
-          type="text"
-          maxlength="240"
-          class="hh-museum-input"
-          value="${escapeHtml(saved.plaque || '')}"
-          placeholder="e.g. Putting the tally stick beside the spindle whorl shows royal tax collectors relied on ordinary villagers' work."
-          oninput="window._hhSaveMuseumDebateField('${safeUid}', 'plaque', this.value, true);"
-        />
+      <div class="hh-museum-notebook-cue">
+        <strong>📓 Workbook / Exercise Book Verdict:</strong> Write 2 sentences on paper explaining how pairing your two chosen objects changes our picture of ${escapeHtml(col.title)}.
+      </div>
+
+      <div class="hh-museum-print-lines" aria-hidden="true">
+        <div class="hh-museum-print-line-label">My Curator’s Exhibition Plaque (2 sentences):</div>
+        <div class="hh-museum-print-rule"></div>
+        <div class="hh-museum-print-rule"></div>
+        <div class="hh-museum-print-rule"></div>
       </div>
 
       <div class="hh-museum-debate-actions no-print">
@@ -655,7 +878,7 @@ function renderCuratorDebateSectionHTML(col, museumState) {
           class="hh-museum-action-pill"
           onclick="window._hhToggleMuseumSynthesis('${safeUid}');"
         >
-          ${saved.synthesisOpen ? 'Hide Historian’s Synthesis' : canCompare ? '🏛️ Compare with Historian’s Synthesis' : '🏛️ Preview Historian’s Synthesis'}
+          ${saved.synthesisOpen ? 'Hide Historian’s Synthesis' : canCompare ? '🏛️ Compare with Historian’s Synthesis &amp; Mount Exhibit 6' : '🏛️ Preview Historian’s Synthesis'}
         </button>
       </div>
 
@@ -773,17 +996,119 @@ function ensureDialog(id, cls, { lightDismiss = true } = {}) {
   return dlg;
 }
 
+function renderGalleryPassTabHTML() {
+  const stamps = new Set(getGalleryCuratorStamps());
+  if (typeof window !== 'undefined') {
+    queueMicrotask(async () => {
+      const gridEl = document.getElementById('hh-gallery-pass-grid');
+      const countEl = document.getElementById('hh-gallery-pass-count');
+      if (!gridEl) return;
+      try {
+        const [{ getGalleryPassCatalog }, { MASTERPIECES_DATA }] = await Promise.all([
+          import('../masterpiece_studio.js'),
+          import('../data/masterpieces_data.js'),
+        ]);
+        const ks2Scope = isKs2MuseumScopeActive('');
+        const catalog =
+          typeof getGalleryPassCatalog === 'function'
+            ? getGalleryPassCatalog({ ks2Only: ks2Scope })
+            : MASTERPIECES_DATA.map((m) => ({
+                id: m.id,
+                title: m.title,
+                artist: m.artist,
+                date: m.date,
+                image: m.image,
+                kind: m.kind || 'painting',
+              }));
+        if (!document.body.contains(gridEl)) return;
+        const stampedCount = catalog.filter((c) => stamps.has(c.id)).length;
+        if (countEl) countEl.textContent = `${stampedCount}/${catalog.length} Curator’s Stamps Earned`;
+        gridEl.innerHTML = catalog
+          .map((item) => {
+            const earned = stamps.has(item.id);
+            const safeId = escapeHtml(item.id).replace(/'/g, "\\'");
+            const shortTitle = escapeHtml(String(item.title || '').split('(')[0].trim());
+            const badgeText = earned
+              ? '✓ Stamped'
+              : 'Listen to Earn';
+            const kindLabel =
+              item.kind === 'cartoon'
+                ? 'Political Cartoon'
+                : item.kind === 'artefact'
+                  ? 'Iconic Artefact'
+                  : item.kind === 'compare_canvas'
+                    ? 'Compare Diptych'
+                    : item.kind === 'parallel_witness'
+                      ? 'Parallel Witness'
+                      : 'Two-Voice Story';
+            return `
+              <button
+                type="button"
+                class="hh-museum-card ${earned ? 'unlocked' : 'open-exhibit'}"
+                data-action="open-masterpiece"
+                data-source-id="${safeId}"
+              >
+                <div class="hh-museum-thumb-wrap" style="padding:6px;background:#070a12;box-sizing:border-box;">
+                  <img src="${escapeHtml(resolveExhibitImgUrl(item.image))}" alt="${shortTitle}" loading="lazy" decoding="async" style="object-fit:contain;" />
+                  <span class="hh-museum-tier-corner">${kindLabel}</span>
+                  <span class="hh-museum-badge-corner ${earned ? 'unlocked' : 'open-exhibit'}">${badgeText}</span>
+                </div>
+                <div class="hh-museum-card-body">
+                  <div class="hh-museum-card-date">${escapeHtml(item.date || item.stage || '')}</div>
+                  <div class="hh-museum-card-name">${shortTitle}</div>
+                  <div class="hh-museum-card-archive">${escapeHtml(item.artist || '')}</div>
+                  <div class="hh-museum-card-foot">
+                    <span class="hh-museum-inspect-cue">${earned ? 'Rewatch Cinema Story &rarr;' : 'Listen to Earn Stamp &rarr;'}</span>
+                  </div>
+                </div>
+              </button>
+            `;
+          })
+          .join('');
+      } catch (err) {
+        if (gridEl) {
+          gridEl.innerHTML = `<div style="color:#94a3b8;font-size:0.86rem;">Could not load Gallery Pass right now.</div>`;
+        }
+      }
+    });
+  }
+
+  return `
+    <div class="hh-museum-shell">
+      <div class="hh-museum-header">
+        <div>
+          <h3 class="hh-museum-title">🎨 Gallery Curator’s Pass</h3>
+          <p class="hh-museum-subtitle">
+            Complete any Two-Voice Story in The Gallery to earn its Curator’s Stamp on this device.
+          </p>
+        </div>
+        <div class="hh-museum-header-actions">
+          <span class="hh-museum-action-pill" id="hh-gallery-pass-count">${stamps.size} Curator’s Stamps Earned</span>
+          <button type="button" class="hh-museum-action-pill secondary no-print" onclick="window.switchView && window.switchView('masterpiece');">
+            Open The Gallery &rarr;
+          </button>
+        </div>
+      </div>
+      <div class="hh-museum-grid" id="hh-gallery-pass-grid">
+        <div style="color:#94a3b8;font-size:0.86rem;padding:12px 0;">Loading Gallery stories&hellip;</div>
+      </div>
+    </div>
+  `;
+}
+
 function buildMuseumArchiveMarkup(unitId = 'ALL', externalIds = null) {
   let cleanUnit = String(unitId || 'ALL').trim() || 'ALL';
-  if (isKs2MuseumScopeActive('') && cleanUnit && cleanUnit !== 'ALL' && !isKs2UnitId(cleanUnit)) {
+  if (cleanUnit !== 'GALLERY_PASS' && isKs2MuseumScopeActive('') && cleanUnit && cleanUnit !== 'ALL' && !isKs2UnitId(cleanUnit)) {
     cleanUnit = 'ALL';
   }
-  const explicitScopeId = cleanUnit && cleanUnit !== 'ALL' ? cleanUnit : '';
+  const explicitScopeId = cleanUnit && cleanUnit !== 'ALL' && cleanUnit !== 'GALLERY_PASS' ? cleanUnit : '';
   const scopedUnitIds = getScopedMuseumUnitIds({ explicitUnitId: explicitScopeId });
   let resolvedUnit =
-    cleanUnit !== 'ALL' && getUnitRelicCollection(cleanUnit) && scopedUnitIds.includes(cleanUnit)
-      ? cleanUnit
-      : 'ALL';
+    cleanUnit === 'GALLERY_PASS'
+      ? 'GALLERY_PASS'
+      : cleanUnit !== 'ALL' && getUnitRelicCollection(cleanUnit) && scopedUnitIds.includes(cleanUnit)
+        ? cleanUnit
+        : 'ALL';
   if (resolvedUnit === 'ALL' && scopedUnitIds.length === 1) {
     resolvedUnit = scopedUnitIds[0];
   }
@@ -793,8 +1118,10 @@ function buildMuseumArchiveMarkup(unitId = 'ALL', externalIds = null) {
     externalIds: Array.isArray(externalIds) ? externalIds : null,
   };
 
+  const galleryStampCount = getGalleryCuratorStamps().length;
   const tabsList = [
     ...(scopedUnitIds.length > 1 ? [{ id: 'ALL', label: 'All Units' }] : []),
+    { id: 'GALLERY_PASS', label: `Gallery Pass (${galleryStampCount})` },
     ...scopedUnitIds.map((uid) => {
       const p = getUnitCabinetProgress(uid, activeCabinetState.externalIds);
       return { id: uid, label: `${p.collection.title} (${p.unlockedCount}/6)` };
@@ -817,15 +1144,17 @@ function buildMuseumArchiveMarkup(unitId = 'ALL', externalIds = null) {
     .join('');
 
   const bodyHtml =
-    activeCabinetState.unitId === 'ALL' || !getUnitRelicCollection(activeCabinetState.unitId)
-      ? renderMultiUnitMuseumShelfHTML({
-          externalIds: activeCabinetState.externalIds,
-          explicitUnitId: activeCabinetState.unitId === 'ALL' ? '' : activeCabinetState.unitId,
-        })
-      : renderUnitMuseumGridHTML(activeCabinetState.unitId, {
-          externalIds: activeCabinetState.externalIds,
-          showAllUnitsBtn: false,
-        });
+    activeCabinetState.unitId === 'GALLERY_PASS'
+      ? renderGalleryPassTabHTML()
+      : activeCabinetState.unitId === 'ALL' || !getUnitRelicCollection(activeCabinetState.unitId)
+        ? renderMultiUnitMuseumShelfHTML({
+            externalIds: activeCabinetState.externalIds,
+            explicitUnitId: activeCabinetState.unitId === 'ALL' ? '' : activeCabinetState.unitId,
+          })
+        : renderUnitMuseumGridHTML(activeCabinetState.unitId, {
+            externalIds: activeCabinetState.externalIds,
+            showAllUnitsBtn: false,
+          });
 
   return { tabsHtml, bodyHtml };
 }
@@ -975,6 +1304,35 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
       )
       .join('');
 
+    const savedHyp = museumState.hypothesisPicks?.[ex.id] || '';
+    const hasHypotheses = Array.isArray(ex.hypotheses) && ex.hypotheses.length > 0 && !whiteboardMysteryMode;
+    const hypothesesHtml = hasHypotheses
+      ? `
+        <div class="hh-museum-hyp-block" role="group" aria-label="Test a hunch before flipping the museum label">
+          <div class="hh-museum-hyp-eyebrow">Test an Archaeologist’s Hunch Before Flipping (Optional &middot; Zero Marks)</div>
+          <div class="hh-museum-hyp-list">
+            ${ex.hypotheses
+              .map((h) => {
+                const isSelected = savedHyp === h.id;
+                const letter = escapeHtml(String(h.id || '').toUpperCase());
+                return `
+                  <button
+                    type="button"
+                    class="hh-museum-hyp-btn ${isSelected ? 'is-selected' : ''}"
+                    aria-pressed="${isSelected ? 'true' : 'false'}"
+                    onclick="window._hhPickMuseumHypothesis && window._hhPickMuseumHypothesis('${safeId}', '${escapeHtml(h.id)}');"
+                  >
+                    <span class="hh-museum-hyp-key">${letter}</span>
+                    <span>${escapeHtml(h.text)}</span>
+                  </button>
+                `;
+              })
+              .join('')}
+          </div>
+        </div>
+      `
+      : '';
+
     dlg.innerHTML = `
       <div class="hh-museum-lightbox-topbar">
         <div class="hh-museum-lightbox-topbar-meta">
@@ -1001,7 +1359,7 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
           <div class="hh-museum-lightbox-body-inner">
             <div>
               <h1 id="hh-museum-lightbox-title" class="hh-museum-lightbox-title">Unidentified Excavation Find</h1>
-              <div class="hh-museum-lightbox-archive">Archaeologist’s Table &bull; Inspect the object before flipping the museum label</div>
+              <div class="hh-museum-lightbox-archive">Archaeologist’s Table &bull; Inspect the physical clues before flipping the label</div>
             </div>
 
             <div class="hh-museum-clue-grid">${clueChipsHtml}</div>
@@ -1013,12 +1371,14 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
             <div class="hh-museum-stw-row">
               <span><strong>See:</strong> Notice its shape, wear, or marks</span>
               <span><strong>Think:</strong> Who needed this and why?</span>
-              <span><strong>Wonder:</strong> What might written chronicles miss?</span>
+              <span><strong>Wonder:</strong> What might the official record miss?</span>
             </div>
+
+            ${hypothesesHtml}
 
             <div class="hh-museum-lightbox-mystery-cta">
               <button type="button" class="hh-museum-action-pill hh-museum-lightbox-flip-btn" onclick="window._hhRevealMuseumExhibitLabel('${safeId}', ${isCurated ? 'true' : 'false'});">
-                🔍 Flip Museum Label &rarr;
+                ${savedHyp && hasHypotheses ? '🔍 Flip Label &amp; Test Your Hunch &rarr;' : '🔍 Flip Museum Label &rarr;'}
               </button>
             </div>
           </div>
@@ -1028,12 +1388,57 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
   } else {
     const tiers = getUnitRelicTiersForCollection(ex);
     const tierDef = tiers.find((t) => t.tier === ex.tier) || UNIT_RELIC_TIERS.find((t) => t.tier === ex.tier);
-    const savedNote = museumState.notes?.[ex.id] || '';
     const mysteryReturnBtnHtml = hasMystery
       ? `<button type="button" class="hh-museum-action-pill secondary" onclick="window.hhOpenMuseumExhibit('${safeId}', ${isCurated ? 'true' : 'false'}, false, { preservePhotoFocus: true });">
            ↩ Mystery View
          </button>`
       : '';
+
+    const savedHyp = museumState.hypothesisPicks?.[ex.id] || '';
+    const pickedObj =
+      savedHyp && Array.isArray(ex.hypotheses)
+        ? ex.hypotheses.find((h) => h.id === savedHyp) || null
+        : null;
+    const hunchComparisonHtml = pickedObj
+      ? `
+        <div class="hh-museum-hunch-result ${pickedObj.isMatch ? 'is-match' : 'is-rethink'}">
+          <div class="hh-museum-hunch-result-head">
+            ${pickedObj.isMatch ? '✓ Sharp Deduction — Your Hunch Matched the Archive' : '🔍 Interesting Hunch — Here’s What Clued Archaeologists In'}
+          </div>
+          <p class="hh-museum-hunch-result-body">
+            <strong>Your hunch:</strong> ${escapeHtml(pickedObj.text)}. ${escapeHtml(pickedObj.note)}
+          </p>
+        </div>
+      `
+      : '';
+
+    const revealHeading = ex.revealHeading || 'What the Official Record Misses';
+    const limitHeading = ex.limitHeading || 'What This Object Can’t Prove';
+    const safeUnit = escapeHtml(ex.unitId || '').replace(/'/g, "\\'");
+    const hasLinkedLesson = typeof ex.lessonIndex === 'number' && ex.lessonIndex >= 0;
+
+    const accreditationFooterHtml = isCurated
+      ? `
+        <div class="hh-museum-accred-bar is-mounted">
+          <div>
+            <strong>🏛️ Mounted in Brass</strong> &mdash; Accredited through your study${ex.lessonLink ? ` (${escapeHtml(ex.lessonLink)})` : ''}.
+          </div>
+        </div>
+      `
+      : `
+        <div class="hh-museum-accred-bar">
+          <div>
+            <strong>Archival Tray (Open Anytime)</strong> &mdash; To mount this exhibit in brass: ${escapeHtml(ex.accreditationCue || tierDef?.requirement || 'Complete retrieval practice in this unit.')}
+          </div>
+          ${
+            hasLinkedLesson
+              ? `<button type="button" class="hh-museum-action-pill" onclick="window._hhOpenExhibitLesson && window._hhOpenExhibitLesson('${safeUnit}', ${ex.lessonIndex});">
+                   Study Lesson ${ex.lessonIndex + 1} &rarr;
+                 </button>`
+              : ''
+          }
+        </div>
+      `;
 
     dlg.innerHTML = `
       <div class="hh-museum-lightbox-topbar">
@@ -1041,7 +1446,7 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
           <span class="hh-museum-action-pill" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.unitTitle)}</span>
           <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${escapeHtml(ex.date)}</span>
           <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 10px;font-size:0.72rem;">Exhibit ${ex.tier}/${totalInUnit}</span>
-          <span class="hh-museum-action-pill ${isCurated ? '' : 'secondary'}" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${isCurated ? '✓ Curated' : 'Open Exhibit'}</span>
+          <span class="hh-museum-action-pill ${isCurated ? '' : 'secondary'}" style="cursor:default;padding:3px 10px;font-size:0.72rem;">${isCurated ? '✓ Curated' : 'Archival Tray'}</span>
         </div>
         <div class="hh-museum-lightbox-topbar-actions">
           ${navButtonsHtml}
@@ -1066,42 +1471,27 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
               <div class="hh-museum-lightbox-archive">Holding Archive: ${escapeHtml(ex.archive)}</div>
             </div>
 
+            ${hunchComparisonHtml}
+
             <p class="hh-museum-lightbox-placard">${escapeHtml(ex.placard)}</p>
 
             ${
               ex.revealsWhatChroniclesMiss && ex.evidenceLimit
                 ? `<div class="hh-museum-evidence-split">
                      <div class="hh-museum-evidence-box">
-                       <strong>What Written Chronicles Miss</strong>
+                       <strong>${escapeHtml(revealHeading)}</strong>
                        <p>${escapeHtml(ex.revealsWhatChroniclesMiss)}</p>
                      </div>
                      <div class="hh-museum-evidence-box limit">
-                       <strong>What This Object Can’t Tell Us</strong>
+                       <strong>${escapeHtml(limitHeading)}</strong>
                        <p>${escapeHtml(ex.evidenceLimit)}</p>
                      </div>
                    </div>
-                   <div class="hh-museum-note-box">
-                     <label for="hh-exhibit-note-${safeId}" class="hh-museum-field-lbl">My Curator’s Note (optional &middot; stays on this device only):</label>
-                     <input
-                       id="hh-exhibit-note-${safeId}"
-                       type="text"
-                       maxlength="240"
-                       class="hh-museum-input"
-                       value="${escapeHtml(savedNote)}"
-                       placeholder="e.g. Shows how..."
-                       oninput="window._hhSaveMuseumExhibitNote('${safeId}', this.value);"
-                     />
-                   </div>`
+                   ${accreditationFooterHtml}`
                 : `<div class="hh-museum-lightbox-significance">
                      <strong style="color:#fbbf24;">Why This Object Matters:</strong> ${escapeHtml(ex.whyItMatters)}
                    </div>
-                   ${
-                     !isCurated
-                       ? `<div class="hh-museum-lightbox-significance" style="border-color:rgba(148,163,184,0.32);background:rgba(30,41,59,0.65);color:#cbd5e1;">
-                            <strong style="color:#e2e8f0;">Curated Stamp Milestone:</strong> ${escapeHtml(tierDef?.requirement || 'Complete retrieval rounds in this unit to stamp this exhibit as Curated on this device.')}
-                          </div>`
-                       : ''
-                   }`
+                   ${accreditationFooterHtml}`
             }
           </div>
         </div>
@@ -1184,6 +1574,8 @@ export function showExhibitUnlockToast(newlyUnlocked = []) {
 if (typeof window !== 'undefined') {
   window.hhOpenMuseumCabinet = openMuseumCabinetModal;
   window.hhOpenMuseumExhibit = openMuseumExhibitLightbox;
+  window.hhGetGalleryCuratorStamps = getGalleryCuratorStamps;
+  window.hhRecordGalleryCuratorStamp = recordGalleryCuratorStamp;
   window._hhStepMuseumExhibit = function (delta) {
     const current = getExhibitById(activeLightboxState.exhibitId);
     if (!current) return;
@@ -1216,6 +1608,36 @@ if (typeof window !== 'undefined') {
       { preservePhotoFocus: true },
     );
   };
+  window._hhPickMuseumHypothesis = function (exhibitId, pickId) {
+    const cleanId = String(exhibitId || '').trim();
+    const cleanPick = String(pickId || '').trim().toLowerCase();
+    if (!cleanId || !['a', 'b', 'c'].includes(cleanPick)) return;
+    const state = loadUnitMuseumState();
+    if (!state.hypothesisPicks) state.hypothesisPicks = {};
+    state.hypothesisPicks[cleanId] = cleanPick;
+    saveUnitMuseumState(state);
+    openMuseumExhibitLightbox(
+      cleanId,
+      activeLightboxState.isCuratedHint,
+      false,
+      { preservePhotoFocus: true },
+    );
+  };
+  window._hhOpenExhibitLesson = function (unitId, lessonIndex) {
+    const dlg = document.getElementById('hh-museum-exhibit-dialog');
+    if (dlg && dlg.open) dlg.close();
+    const idx = Number(lessonIndex);
+    if (!unitId || !Number.isInteger(idx) || idx < 0) return;
+    if (typeof window.switchView === 'function') {
+      Promise.resolve(window.switchView('lessons', unitId)).then(() => {
+        setTimeout(() => {
+          if (typeof window.renderLessonByIndex === 'function') {
+            window.renderLessonByIndex(idx);
+          }
+        }, 60);
+      });
+    }
+  };
   window._hhRevealMuseumExhibitLabel = function (exhibitId, isCuratedHint) {
     const state = loadUnitMuseumState();
     const cleanId = String(exhibitId || '').trim();
@@ -1226,21 +1648,12 @@ if (typeof window !== 'undefined') {
       saveUnitMuseumState(state);
     }
     openMuseumExhibitLightbox(exhibitId, isCuratedHint, true, { preservePhotoFocus: true });
+    refreshVisibleMuseumPills();
     if (document.getElementById('hh-museum-page-root')) {
       renderMuseumArchiveView(activeCabinetState.unitId, {
         externalIds: activeCabinetState.externalIds,
       });
     }
-  };
-  window._hhSaveMuseumExhibitNote = function (exhibitId, text) {
-    const state = loadUnitMuseumState();
-    const cleanId = String(exhibitId || '').trim();
-    if (!cleanId) return;
-    if (!state.notes) state.notes = {};
-    const cleanText = String(text || '').slice(0, 280);
-    if (cleanText.trim()) state.notes[cleanId] = cleanText;
-    else delete state.notes[cleanId];
-    saveUnitMuseumState(state);
   };
   window._hhToggleMuseumMysteryMode = function () {
     whiteboardMysteryMode = !whiteboardMysteryMode;
@@ -1258,13 +1671,10 @@ if (typeof window !== 'undefined') {
     const cur = state.debates[unitId] || {
       claimAId: '',
       claimBId: '',
-      plaque: '',
       synthesisOpen: false,
     };
     if (field === 'claimAId' || field === 'claimBId') {
-      cur[field] = String(value || '');
-    } else if (field === 'plaque') {
-      cur.plaque = String(value || '').slice(0, 240);
+      cur[field] = String(value || '').replace(/[^a-z0-9_]/gi, '').slice(0, 48);
     }
     state.debates[unitId] = cur;
     saveUnitMuseumState(state);
@@ -1280,12 +1690,14 @@ if (typeof window !== 'undefined') {
     const cur = state.debates[unitId] || {
       claimAId: '',
       claimBId: '',
-      plaque: '',
       synthesisOpen: false,
     };
     cur.synthesisOpen = !cur.synthesisOpen;
     state.debates[unitId] = cur;
     saveUnitMuseumState(state);
+    if (cur.synthesisOpen && cur.claimAId && cur.claimBId) {
+      accreditSynthesisExhibitIfEligible(unitId);
+    }
     if (document.getElementById('hh-museum-page-root')) {
       renderMuseumArchiveView(activeCabinetState.unitId, {
         externalIds: activeCabinetState.externalIds,

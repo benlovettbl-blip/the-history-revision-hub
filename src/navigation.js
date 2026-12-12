@@ -1901,7 +1901,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const isPureUnitOverview =
       viewName === 'lessons' &&
       Boolean(cleanUnitPath) &&
-      (!options || typeof options.lessonIndex !== 'number') &&
+      (!options || (typeof options.lessonIndex !== 'number' && !options.lessonId)) &&
       !isLockedSession;
 
     if (isPureDashboard) {
@@ -2332,15 +2332,24 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     if (hasBlockTarget) window._suppressLessonAutoScrollTop = true;
     await loadUnit(targetUnit);
     await renderLessonsView();
-    if (options && typeof options.lessonIndex === 'number') {
+    let targetLessonIdx =
+      options && typeof options.lessonIndex === 'number' ? options.lessonIndex : null;
+    if (targetLessonIdx === null && options?.lessonId) {
+      const uLessons =
+        (state.activeUnitData && (state.activeUnitData.lessons || state.activeUnitData.subtopics)) ||
+        [];
+      const foundIdx = uLessons.findIndex((l) => l && l.id === options.lessonId);
+      if (foundIdx >= 0) targetLessonIdx = foundIdx;
+    }
+    if (targetLessonIdx !== null && targetLessonIdx >= 0) {
       if (typeof window.viewLessonDetail === 'function') {
-        await window.viewLessonDetail(options.lessonIndex, null, true);
+        await window.viewLessonDetail(targetLessonIdx, null, true);
       } else if (typeof window.renderLessonByIndex === 'function') {
-        await window.renderLessonByIndex(options.lessonIndex, true);
+        await window.renderLessonByIndex(targetLessonIdx, true);
       }
       window.hhRecordLastLesson?.({
         unitId: targetUnit,
-        lessonIndex: options.lessonIndex,
+        lessonIndex: targetLessonIdx,
       });
       if (hasBlockTarget) {
         highlightNarrativeBlockWhenReady(options.blockIndex);
@@ -2382,8 +2391,20 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       const museumNavEl = document.getElementById('nav-unit-museum');
       if (museumNavEl) museumNavEl.classList.add('active');
     }
-    const { renderMuseumArchiveView } = await import('./engine/museum_archive.js');
+    const { renderMuseumArchiveView, openMuseumExhibitLightbox } = await import('./engine/museum_archive.js');
     renderMuseumArchiveView(param || 'ALL');
+    const exhibitParam =
+      typeof window !== 'undefined'
+        ? new URLSearchParams(window.location.search).get('exhibit')
+        : null;
+    if (exhibitParam && typeof openMuseumExhibitLightbox === 'function') {
+      try {
+        const cleanUrl = new URL(window.location.href);
+        cleanUrl.searchParams.delete('exhibit');
+        window.history.replaceState(window.history.state || {}, '', cleanUrl);
+      } catch (_) {}
+      setTimeout(() => openMuseumExhibitLightbox(exhibitParam, false, false), 60);
+    }
   } else if (viewName === 'masterpiece' || viewName === 'gallery') {
     await ensureFullDatabaseLoaded();
     await renderMasterpieceView();

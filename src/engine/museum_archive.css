@@ -106,14 +106,23 @@
   padding: 10px 12px;
 }
 
+.hh-museum-stats-strip.hh-museum-ledger-strip {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 @media (max-width: 560px) {
-  .hh-museum-stats-strip {
+  .hh-museum-stats-strip,
+  .hh-museum-stats-strip.hh-museum-ledger-strip {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 .hh-museum-stat-item {
   text-align: center;
+}
+
+.hh-museum-stat-item.is-brass strong {
+  color: #fbbf24;
 }
 
 .hh-museum-stat-item strong {
@@ -180,16 +189,22 @@
   transition: transform 0.14s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.hh-museum-card.unlocked {
-  border-color: rgba(251, 191, 36, 0.62);
-  background: linear-gradient(180deg, rgba(251, 191, 36, 0.1) 0%, rgba(15, 23, 42, 0.94) 55%);
-  box-shadow: 0 6px 20px rgba(2, 6, 23, 0.35);
+.hh-museum-card.unlocked,
+.hh-museum-card.is-curated {
+  border: 1.5px solid rgba(251, 191, 36, 0.84);
+  background: linear-gradient(180deg, rgba(251, 191, 36, 0.16) 0%, rgba(15, 23, 42, 0.96) 52%);
+  box-shadow:
+    inset 0 0 0 1px rgba(253, 230, 138, 0.18),
+    0 8px 24px rgba(245, 158, 11, 0.16);
 }
 
-.hh-museum-card.unlocked:hover {
+.hh-museum-card.unlocked:hover,
+.hh-museum-card.is-curated:hover {
   transform: translateY(-2px);
   border-color: #fbbf24;
-  box-shadow: 0 10px 26px rgba(245, 158, 11, 0.22);
+  box-shadow:
+    inset 0 0 0 1px rgba(253, 230, 138, 0.34),
+    0 12px 28px rgba(245, 158, 11, 0.28);
 }
 
 .hh-museum-card.open-exhibit {
@@ -197,9 +212,22 @@
   background: rgba(15, 23, 42, 0.9);
 }
 
-.hh-museum-card.open-exhibit:hover {
+.hh-museum-card.is-storage {
+  border: 1.5px dashed rgba(148, 163, 184, 0.36);
+  background: rgba(15, 23, 42, 0.82);
+}
+
+.hh-museum-card.is-examined {
+  border: 1.5px solid rgba(56, 189, 248, 0.52);
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.1) 0%, rgba(15, 23, 42, 0.94) 55%);
+}
+
+.hh-museum-card.open-exhibit:hover,
+.hh-museum-card.is-storage:hover,
+.hh-museum-card.is-examined:hover {
   transform: translateY(-2px);
-  border-color: rgba(56, 189, 248, 0.65);
+  border-style: solid;
+  border-color: rgba(56, 189, 248, 0.72);
   box-shadow: 0 8px 22px rgba(2, 6, 23, 0.35);
 }
 
@@ -251,15 +279,22 @@
 }
 
 .hh-museum-badge-corner.unlocked {
-  background: rgba(15, 23, 42, 0.85);
-  border: 1px solid rgba(251, 191, 36, 0.7);
-  color: #fde68a;
+  background: linear-gradient(135deg, rgba(180, 83, 9, 0.92) 0%, rgba(120, 53, 15, 0.95) 100%);
+  border: 1px solid rgba(253, 224, 71, 0.85);
+  color: #fef3c7;
 }
 
+.hh-museum-badge-corner.examined {
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid rgba(56, 189, 248, 0.68);
+  color: #bae6fd;
+}
+
+.hh-museum-badge-corner.storage,
 .hh-museum-badge-corner.open-exhibit {
   background: rgba(15, 23, 42, 0.85);
   border: 1px solid rgba(148, 163, 184, 0.45);
-  color: #e2e8f0;
+  color: #cbd5e1;
 }
 
 .hh-museum-badge-corner.locked {
@@ -323,6 +358,24 @@
   font-size: 0.73rem;
   font-weight: 800;
   color: #fde68a;
+}
+
+.hh-museum-accred-pill {
+  margin-top: 6px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  background: rgba(30, 41, 59, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  font-size: 0.69rem;
+  line-height: 1.32;
+  color: #cbd5e1;
+}
+
+.hh-museum-accred-pill.is-mounted {
+  background: rgba(251, 191, 36, 0.14);
+  border-color: rgba(251, 191, 36, 0.48);
+  color: #fde68a;
+  font-weight: 700;
 }
 
 .hh-museum-req-text {
@@ -1187,6 +1240,265 @@ dialog.hh-museum-lightbox-dialog::backdrop {
   line-height: 1.5;
 }
 
+/* 1-Tap Archaeologist Hypothesis & Hunch Comparison */
+.hh-museum-hyp-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hh-museum-hyp-eyebrow {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #93c5fd;
+}
+
+.hh-museum-hyp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.hh-museum-hyp-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 10px 13px;
+  border-radius: 11px;
+  border: 1.5px solid rgba(148, 163, 184, 0.3);
+  background: rgba(15, 23, 42, 0.75);
+  color: #e2e8f0;
+  font-size: clamp(0.9rem, 1.04vw, 1rem);
+  font-weight: 600;
+  line-height: 1.38;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease, transform 0.12s ease;
+}
+
+.hh-museum-hyp-btn:hover {
+  border-color: rgba(56, 189, 248, 0.7);
+  background: rgba(30, 41, 59, 0.9);
+}
+
+.hh-museum-hyp-btn.is-selected {
+  border-color: #fbbf24;
+  background: rgba(251, 191, 36, 0.16);
+  color: #ffffff;
+  box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.35);
+}
+
+.hh-museum-hyp-key {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: rgba(30, 41, 59, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.42);
+  color: #cbd5e1;
+  font-size: 0.74rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hh-museum-hyp-btn.is-selected .hh-museum-hyp-key {
+  background: #fbbf24;
+  border-color: #fde68a;
+  color: #0f172a;
+}
+
+.hh-museum-hunch-result {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(56, 189, 248, 0.45);
+  background: rgba(14, 116, 144, 0.18);
+}
+
+.hh-museum-hunch-result.is-match {
+  border-color: rgba(52, 211, 153, 0.58);
+  background: rgba(16, 185, 129, 0.16);
+}
+
+.hh-museum-hunch-result-head {
+  font-size: 0.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #7dd3fc;
+  margin-bottom: 4px;
+}
+
+.hh-museum-hunch-result.is-match .hh-museum-hunch-result-head {
+  color: #6ee7b7;
+}
+
+.hh-museum-hunch-result-body {
+  margin: 0;
+  font-size: clamp(0.92rem, 1.05vw, 1.02rem);
+  line-height: 1.48;
+  color: #f1f5f9;
+}
+
+/* Lightbox Accreditation Footer Bar & Zero-Text Notebook Cue */
+.hh-museum-accred-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 15px;
+  border-radius: 12px;
+  background: rgba(30, 41, 59, 0.74);
+  border: 1px solid rgba(148, 163, 184, 0.34);
+  font-size: clamp(0.86rem, 0.98vw, 0.96rem);
+  line-height: 1.45;
+  color: #cbd5e1;
+}
+
+.hh-museum-accred-bar.is-mounted {
+  background: rgba(251, 191, 36, 0.13);
+  border-color: rgba(251, 191, 36, 0.55);
+  color: #fef3c7;
+}
+
+.hh-museum-notebook-cue {
+  margin-top: 12px;
+  padding: 10px 13px;
+  border-radius: 10px;
+  background: rgba(30, 41, 59, 0.65);
+  border: 1px dashed rgba(148, 163, 184, 0.38);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: #e2e8f0;
+}
+
+.hh-museum-print-lines {
+  display: none;
+}
+
+/* Quiet 1-Line Lesson "Field Find" Bridge */
+.hh-lesson-fieldfind-slot {
+  margin: 0 0 24px 0;
+  padding: 12px 16px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border: 1.5px dashed rgba(148, 163, 184, 0.42);
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.1);
+}
+
+.hh-lesson-fieldfind-slot.is-examined {
+  border-style: solid;
+  border-color: rgba(56, 189, 248, 0.58);
+}
+
+.hh-lesson-fieldfind-slot.is-curated {
+  border-style: solid;
+  border-color: rgba(251, 191, 36, 0.82);
+  background: linear-gradient(135deg, #1c1917 0%, #1e293b 100%);
+  box-shadow: 0 6px 20px rgba(217, 119, 6, 0.16);
+}
+
+.hh-lesson-fieldfind-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1 1 280px;
+}
+
+.hh-lesson-fieldfind-thumb {
+  width: 58px;
+  height: 44px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #070b14;
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  flex-shrink: 0;
+}
+
+.hh-lesson-fieldfind-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hh-lesson-fieldfind-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.hh-lesson-fieldfind-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #fbbf24;
+}
+
+.hh-lesson-fieldfind-status {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: none;
+  letter-spacing: 0;
+  background: rgba(30, 41, 59, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  color: #cbd5e1;
+}
+
+.hh-lesson-fieldfind-status.is-examined {
+  border-color: rgba(56, 189, 248, 0.65);
+  color: #bae6fd;
+}
+
+.hh-lesson-fieldfind-status.is-curated {
+  background: rgba(180, 83, 9, 0.85);
+  border-color: rgba(253, 224, 71, 0.78);
+  color: #fef3c7;
+}
+
+.hh-lesson-fieldfind-title {
+  margin-top: 3px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.3;
+}
+
+.hh-lesson-fieldfind-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .hh-lesson-fieldfind-slot {
+    padding: 12px;
+    gap: 10px;
+  }
+  .hh-lesson-fieldfind-actions {
+    width: 100%;
+  }
+}
+
 @media print {
   .hh-museum-page {
     background: #ffffff !important;
@@ -1199,7 +1511,8 @@ dialog.hh-museum-lightbox-dialog::backdrop {
   .hh-museum-card,
   .hh-museum-debate-card,
   .hh-museum-claim-box,
-  .hh-museum-synthesis-box {
+  .hh-museum-synthesis-box,
+  .hh-museum-notebook-cue {
     background: #ffffff !important;
     color: #000000 !important;
     border: 1px solid #94a3b8 !important;
@@ -1213,5 +1526,22 @@ dialog.hh-museum-lightbox-dialog::backdrop {
   .hh-museum-input {
     color: #000000 !important;
     background: #ffffff !important;
+  }
+  .hh-museum-notebook-cue {
+    display: none !important;
+  }
+  .hh-museum-print-lines {
+    display: block !important;
+    margin-top: 14px;
+  }
+  .hh-museum-print-line-label {
+    font-size: 9pt;
+    font-weight: 800;
+    color: #000000;
+    margin-bottom: 6px;
+  }
+  .hh-museum-print-rule {
+    height: 8.5mm;
+    border-bottom: 1px solid #000000;
   }
 }

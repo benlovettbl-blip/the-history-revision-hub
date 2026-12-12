@@ -8141,6 +8141,1303 @@
           "subtitle": "Step back and hold both crossings side by side: Trabants rolling into daylight at Bornholmer Straße, and pedestrians strolling past Checkpoint Charlie by night. How did Gorbachev’s New Thinking and ordinary East German protesters together bring down a forty-year Cold War?"
         }
       ]
+    },
+    "compare_armada_1588_vs_1796": {
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "compare_canvas",
+      "stageBanner": "COMPARE THE CANVAS · 1588 TUDOR COURT MYTH VS 1796 GEORGIAN WAR DRAMA",
+      "voice": "Two-Voice Studio Dialogue",
+      "voiceEngine": "edge_neural_fallback",
+      "ctaLabel": "Listen (1:48)",
+      "matchSourceIds": [
+        "compare_armada_1588_vs_1796"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Armada 1588 vs 1796: Court Myth vs War Drama",
+      "eyebrow": "George Gower (c.1588) · Philip James de Loutherbourg (1796)",
+      "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+      "imageA": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+      "imageB": "/images/battle_of_gravelines_1588.jpg",
+      "labelA": "1588 · Gower’s Armada Portrait (Court Propaganda)",
+      "labelB": "1796 · Loutherbourg’s Gravelines (Georgian Drama)",
+      "creditA": "Attributed to George Gower, The Armada Portrait of Queen Elizabeth I (c.1588), oil on oak panel. National Maritime Museum / Woburn Abbey Collection (Public Domain).",
+      "creditB": "Philip James de Loutherbourg, The Defeat of the Spanish Armada (1796), oil on canvas. National Maritime Museum, Greenwich (Public Domain).",
+      "audio": "/audio/source_tours/compare_armada_1588_vs_1796_v7.mp3",
+      "credit": "Left: Attributed to George Gower (c.1588). Right: Philip James de Loutherbourg (1796). National Maritime Museum, Greenwich (Public Domain).",
+      "durationSec": 107.6,
+      "archivalPrompt": null,
+      "visualDare": null,
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "Both canvases claim to show the defeat of the Spanish Armada — yet one is calm royal theatre from 1588 and the other is fiery war drama from 1796. Which single clue best explains why they look so completely different?",
+          "tip": "Compare Elizabeth’s motionless hand over the Americas with Loutherbourg’s 1796 signature and roaring Calais fireships."
+        },
+        "written": {
+          "title": "Paper 2 Interpretations Bridge",
+          "contextFacts": [
+            "George Gower’s c.1588 Armada Portrait was commissioned directly for Elizabethan court propaganda immediately after Spain’s invasion threat failed.",
+            "Philip James de Loutherbourg painted his Battle of Gravelines canvas in 1796 — 208 years later — when Britain faced a new invasion scare from Revolutionary France and Spain.",
+            "Real Armada tactics combined Drake’s 7 August Calais fireships, fast race-built galleon broadsides, and violent North Sea storms off Scotland and Ireland."
+          ],
+          "task": "Write 3 sharp sentences contrasting how 1588 court propaganda and 1796 Georgian drama remembered the same naval victory."
+        },
+        "spotter": {
+          "title": "Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on Elizabeth’s imperial symbol on Lens 1, and Pin 2 on the Georgian evidence or fireship shock on Lens 2."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 16,
+          "y": 83,
+          "cue": "Hand on the Americas",
+          "prompt": "Why does Elizabeth rest her fingers calmly on North America while her navy fights behind her?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 84,
+          "y": 22,
+          "cue": "Storm-wrecked window",
+          "prompt": "Notice the split windows — calm English ships on the left, shattered Spanish wrecks on the right."
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 74,
+          "y": 98,
+          "cue": "1796 date trap",
+          "prompt": "Spot Loutherbourg’s 1796 signature — why did Georgian Britons crave this 1588 story 208 years later?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 22,
+          "y": 48,
+          "cue": "Calais fireship furnace",
+          "prompt": "How does Loutherbourg put ordinary sailors and burning ships centre stage instead of the monarch?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. One Victory, Two Centuries",
+          "speaker": "Both Canvases",
+          "voiceKey": "female_historian",
+          "targetFrame": "both",
+          "startSec": 0,
+          "durSec": 10.33,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "One victory in 1588 — yet place these two famous Armada paintings side by side, and they tell completely different stories about why England won."
+        },
+        {
+          "id": "b1",
+          "label": "1. Lens 1: Hand on the Globe",
+          "speaker": "1588 · Gower",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 10.33,
+          "durSec": 13.96,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 16,
+          "originY": 83,
+          "subtitle": "Begin on the left in c.1588. Queen Elizabeth stands completely still in silk and pearls, resting her fingers calmly over the Americas while the closed imperial crown gleams beside her."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lens 1: Twin Sea Windows",
+          "speaker": "1588 · Gower",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 24.29,
+          "durSec": 12.66,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 20,
+          "originY": 21,
+          "subtitle": "Behind her left shoulder, English ships glide across sunlit calm. Look right behind her other shoulder — the same Spanish fleet snaps against black jagged rocks under a Protestant Wind."
+        },
+        {
+          "id": "b3",
+          "label": "3. Lens 1: Court Order",
+          "speaker": "1588 · Gower",
+          "voiceKey": "female_historian",
+          "targetFrame": "A",
+          "startSec": 36.94,
+          "durSec": 13.07,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 84,
+          "originY": 22,
+          "subtitle": "Notice what is missing in 1588: zero gunsmoke, zero drowning sailors, zero confusion. Tudor court propaganda credits God and an unshakeable Virgin Queen."
+        },
+        {
+          "id": "b4",
+          "label": "4. Lens 2: The 1796 Signature",
+          "speaker": "1796 · Loutherbourg",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 50.01,
+          "durSec": 14.54,
+          "isPullBack": false,
+          "scale": 3,
+          "originX": 74,
+          "originY": 98,
+          "subtitle": "Now jump across to the right and check the green waves along the bottom edge: P. J. de Loutherbourg, 1796. Two hundred and eight years have passed — and Elizabeth is nowhere in sight."
+        },
+        {
+          "id": "b5",
+          "label": "5. Lens 2: Fireship Inferno",
+          "speaker": "1796 · Loutherbourg",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 64.55,
+          "durSec": 11.81,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 22,
+          "originY": 48,
+          "subtitle": "Instead of a motionless monarch, a London theatre designer plunges us straight into orange Calais fireships, snapping masts, and Spanish crews scrambling into overloaded boats."
+        },
+        {
+          "id": "b6",
+          "label": "6. Lens 2: Georgian Morale",
+          "speaker": "1796 · Loutherbourg",
+          "voiceKey": "male_historian",
+          "targetFrame": "B",
+          "startSec": 76.36,
+          "durSec": 15.66,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 88,
+          "originY": 44,
+          "subtitle": "Right on cue, a patch of blue sky lights up the English warship’s broadsides. In 1796, with Revolutionary France and Spain threatening fresh invasion, Georgian audiences wanted heroic naval firepower."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Verdict on Provenance",
+          "speaker": "Both Canvases",
+          "voiceKey": "female_historian",
+          "targetFrame": "both",
+          "startSec": 92.02,
+          "durSec": 15.56,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back and hold both frames together. Gower’s 1588 portrait reveals how Elizabeth’s court wanted victory remembered; Loutherbourg’s 1796 blockbuster reveals what Georgian Britain needed to believe."
+        }
+      ]
+    },
+    "cartoon_gillray_cow_pock_1802": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "voiceEngine": "edge_neural_fallback",
+      "ctaLabel": "Listen (1:27)",
+      "matchSourceIds": [
+        "cartoon_gillray_cow_pock_1802"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Cow-Pock — or — the Wonderful Effects of the New Inoculation!",
+      "eyebrow": "James Gillray · 12 June 1802",
+      "image": "/images/aqa_health_people/l08_b3_gillray_cow_pock_1802.jpg",
+      "audio": "/audio/source_tours/cartoon_gillray_cow_pock_1802_v7.mp3",
+      "credit": "James Gillray, The Cow-Pock — or — the Wonderful Effects of the New Inoculation! (12 June 1802), hand-coloured etching. Public Domain.",
+      "durationSec": 87.1,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Hidden Clue: Tap the small gold-framed painting hanging on the back wall — or press Listen.",
+        "targetX": 50,
+        "targetY": 10,
+        "radius": 13,
+        "hitText": "Sharp eyes — the biblical Worship of the Golden Calf, mocking blind panic!",
+        "missText": "Look right near the top centre, above the panicked crowd on the clinic wall..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "People often assume Gillray drew this cartoon to attack Edward Jenner. Look closely at the bottom-right inscription and the horrified faces — is Gillray attacking Jenner, or mocking the Anti-Vaccine Society’s wild rumours?",
+          "tip": "Compare calm, upright Jenner in the brown coat with the absurd tiny cows bursting from patients’ noses and trousers."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "In 1798 Edward Jenner proved that harmless cowpox vaccination protected patients against deadly smallpox.",
+            "Old smallpox inoculators lost income, and the Anti-Vaccine Society spread pamphlets warning that cowpox turned humans into cattle.",
+            "James Gillray published this satirical etching in June 1802, subtitled Vide the Publications of the Anti-Vaccine Society."
+          ],
+          "task": "Write 3 sharp sentences explaining what this cartoon reveals about public fear AND why Gillray actually makes Jenner’s critics look ridiculous."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the calm vaccinator holding the lancet, and Pin 2 on a clue exposing anti-vaccine scaremongering."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 82,
+          "y": 97,
+          "cue": "Anti-Vaccine subtitle",
+          "prompt": "Read the tiny note in the bottom-right corner — whose pamphlets is Gillray quoting?"
+        },
+        {
+          "num": 2,
+          "x": 32,
+          "y": 56,
+          "cue": "Bucket & lancet",
+          "prompt": "Look at the boy’s bucket marked VACCINE POCK hot from ye COW — why did people fear animal matter?"
+        },
+        {
+          "num": 3,
+          "x": 62,
+          "y": 28,
+          "cue": "Sprouting cattle",
+          "prompt": "Why are miniature cows bursting from cheeks, noses, and arms?"
+        },
+        {
+          "num": 4,
+          "x": 50,
+          "y": 10,
+          "cue": "Golden Calf painting",
+          "prompt": "Why did Gillray hang a painting of people worshipping a golden cow directly above the clinic?"
+        },
+        {
+          "num": 5,
+          "x": 14,
+          "y": 56,
+          "cue": "Opening Mixture tub",
+          "prompt": "Spot the wooden tub and syringe on the left — what older, painful treatments are queued up beside vaccination?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. London Clinic, 1802",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 13.7,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "London, June 1802 — a crowded clinic erupts in chaos as tiny cows burst straight out of vaccinated patients. Yet look twice before deciding whose side this cartoon takes."
+        },
+        {
+          "id": "b1",
+          "label": "1. Read the Fine Print",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 13.7,
+          "durSec": 15,
+          "isPullBack": false,
+          "scale": 2.9,
+          "originX": 82,
+          "originY": 97,
+          "subtitle": "Zoom straight to the bottom-right caption: Vide the Publications of the Anti-Vaccine Society. James Gillray isn’t reporting medical fact — he’s quoting the absurd scare stories printed by Jenner’s loudest opponents."
+        },
+        {
+          "id": "b2",
+          "label": "2. Jenner & the Cowpox Tub",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 28.7,
+          "durSec": 16.47,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 32,
+          "originY": 56,
+          "subtitle": "In the brown coat stands a calm Edward Jenner, gripping his lancet beside a boy clutching a tub stamped Vaccine Pock hot from the Cow. Four years after his 1798 breakthrough, many Britons still mistrusted cutting animal matter into human skin."
+        },
+        {
+          "id": "b3",
+          "label": "3. Horns, Hooves & Hysteria",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 45.17,
+          "durSec": 13.1,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 62,
+          "originY": 28,
+          "subtitle": "Sweep right across the room and watch Gillray turn those rumours into slapstick horror: a calf sprouts from a woman’s cheek, another erupts from a man’s nose, and horns shoot straight out of a patient’s forehead."
+        },
+        {
+          "id": "b4",
+          "label": "4. The Golden Calf Clue",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 58.26,
+          "durSec": 12.91,
+          "isPullBack": false,
+          "scale": 2.7,
+          "originX": 50,
+          "originY": 10,
+          "subtitle": "Above their heads hangs a gold-framed painting of the biblical Israelites worshipping the Golden Calf — Gillray’s sly dig at both superstitious panic and rival smallpox doctors protecting their fees."
+        },
+        {
+          "id": "b5",
+          "label": "5. Double-Edged Evidence",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 71.17,
+          "durSec": 15.92,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back across the whole print. Even as Gillray mocks anti-vaccine hysteria, he preserves real Georgian fear of Jenner’s new medicine — explaining why Parliament still had to fund vaccination and later make it compulsory."
+        }
+      ]
+    },
+    "cartoon_heath_monster_soup_1828": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "voiceEngine": "edge_neural_fallback",
+      "ctaLabel": "Listen (1:18)",
+      "matchSourceIds": [
+        "cartoon_heath_monster_soup_1828"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Monster Soup commonly called Thames Water",
+      "eyebrow": "William Heath · 1828",
+      "image": "/images/upgraded/ks3-early/was_l5_banner_monster_soup_thames_water.jpg",
+      "audio": "/audio/source_tours/cartoon_heath_monster_soup_1828_v7.mp3",
+      "credit": "William Heath, Monster Soup commonly called Thames Water (1828), hand-coloured etching. Wellcome Collection (Public Domain).",
+      "durationSec": 78,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Shock Moment: Tap the object falling through mid-air on the left — or press Listen.",
+        "targetX": 30,
+        "targetY": 81,
+        "radius": 13,
+        "hitText": "Got it — her porcelain teacup slipping straight from her hand as she peeks through the microscope!",
+        "missText": "Look just below the lady’s trembling white-gloved left hand..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "This cartoon was published in 1828 — four years before Britain’s first cholera epidemic and thirty-three years before Pasteur’s Germ Theory. What does it prove Londoners already suspected about their drinking water, and why did nothing change yet?",
+          "tip": "Notice the top dedication to the London Water Companies — private profit vs public health."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "In 1828, eight private water companies pumped untreated sewage-polluted water straight from the River Thames into London homes.",
+            "William Heath etched Monster Soup in 1828 after public outrage over a Royal Commission report on London’s water supply.",
+            "Only after cholera outbreaks in 1831–54, John Snow’s Broad Street proof (1854), and the Great Stink (1858) did Parliament fund Bazalgette’s sewers."
+          ],
+          "task": "Write 3 sentences explaining how Heath’s 1828 cartoon attacked private water companies and why full public health reform still took decades."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the top border naming who Heath blames, and Pin 2 on a creature showing why people feared drinking Thames water."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 19,
+          "y": 42,
+          "cue": "Horrified drinker",
+          "prompt": "Why did Heath dress the drinker in silk, beads, and a fashionable bonnet?"
+        },
+        {
+          "num": 2,
+          "x": 30,
+          "y": 81,
+          "cue": "Dropped teacup",
+          "prompt": "What does the falling teacup tell us about polite Londoners discovering what was in their morning tea?"
+        },
+        {
+          "num": 3,
+          "x": 32,
+          "y": 4,
+          "cue": "Top dedication",
+          "prompt": "Read the line along the top frame: dedicated to the London Water Companies — who is the target?"
+        },
+        {
+          "num": 4,
+          "x": 66,
+          "y": 56,
+          "cue": "Microscope monsters",
+          "prompt": "Look inside the water drop — why draw fanged dragons and spiked beasts before Germ Theory existed?"
+        },
+        {
+          "num": 5,
+          "x": 50,
+          "y": 96,
+          "cue": "Bottom title",
+          "prompt": "Notice the words doled out to us in the bottom caption — why did ordinary families have no choice?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. One Drop Under Glass, 1828",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 9.8,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "London, 1828 — a fashionable lady raises a brass microscope to a single drop of tap water, and freezes in sheer terror."
+        },
+        {
+          "id": "b1",
+          "label": "1. The Falling Teacup",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 9.8,
+          "durSec": 12.28,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 22,
+          "originY": 60,
+          "subtitle": "Her mouth drops open and her porcelain teacup tumbles through mid-air, splashing brown Thames tea down her skirt. Heath makes sure rich and poor alike see the disgust on her face."
+        },
+        {
+          "id": "b2",
+          "label": "2. Naming the Culprits",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 22.09,
+          "durSec": 13.9,
+          "isPullBack": false,
+          "scale": 2.8,
+          "originX": 34,
+          "originY": 4,
+          "subtitle": "Slide up to the top border: Dedicated to the London Water Companies. In 1828, private firms pumped untreated water straight from the tidal Thames — right alongside raw cesspit sewage."
+        },
+        {
+          "id": "b3",
+          "label": "3. Monsters Before Germ Theory",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 35.99,
+          "durSec": 15.4,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 66,
+          "originY": 56,
+          "subtitle": "Sweep inside the glowing circle of water. Thirty-three years before Pasteur’s Germ Theory, nobody knew about microscopic bacteria — so Heath fills the drop with fanged sea serpents, giant shrimps, and a spiked pig-beast."
+        },
+        {
+          "id": "b4",
+          "label": "4. Doled Out to Us",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 51.39,
+          "durSec": 14.46,
+          "isPullBack": false,
+          "scale": 2.7,
+          "originX": 50,
+          "originY": 96,
+          "subtitle": "Drop to the bottom line: Monster Soup, commonly called Thames Water — that precious stuff doled out to us. Even after this scandal, laissez-faire governments let private companies stall clean water for decades."
+        },
+        {
+          "id": "b5",
+          "label": "5. A Warning Ignored",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 65.85,
+          "durSec": 12.18,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back across the full etching. Four years later, cholera struck London for the first time — proving Heath’s nightmare joke wasn’t an exaggeration at all."
+        }
+      ]
+    },
+    "cartoon_sambourne_rhodes_colossus_1892": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "voiceEngine": "edge_neural_fallback",
+      "ctaLabel": "Listen (1:19)",
+      "matchSourceIds": [
+        "cartoon_sambourne_rhodes_colossus_1892"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Rhodes Colossus — Striding from Cape Town to Cairo",
+      "eyebrow": "Edward Linley Sambourne · Punch, 10 December 1892",
+      "image": "/images/aqa_migration_empires/l11_b3_rhodes_colossus_punch_1892.jpg",
+      "audio": "/audio/source_tours/cartoon_sambourne_rhodes_colossus_1892_v7.mp3",
+      "credit": "Edward Linley Sambourne, The Rhodes Colossus, Punch (10 December 1892), ink engraving. Public Domain.",
+      "durationSec": 78.8,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Imperial Clue: Tap the thin black line Cecil Rhodes grips across the sky — or press Listen.",
+        "targetX": 71,
+        "targetY": 42,
+        "radius": 16,
+        "hitText": "Exact spot — a telegraph wire stretching from Cape Town to Cairo!",
+        "missText": "Follow the thin straight line running from Rhodes’s raised hands down toward the boots..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Is Punch mocking Cecil Rhodes’s giant ego, celebrating British imperial power over Africa — or doing both at once? Notice who is completely invisible on the map beneath his boots.",
+          "tip": "Look at the empty black landmass of Africa with zero borders, cities, or African people."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Cecil Rhodes led the British South Africa Company and became Prime Minister of the Cape Colony in 1890.",
+            "Published in Punch on 10 December 1892, this cartoon mocked Rhodes’s plan to build a British telegraph line and railway from Cape Town to Cairo.",
+            "European artists depicted Africa as empty territory during the Scramble for Africa, erasing established African kingdoms and resistance."
+          ],
+          "task": "Write 3 sharp sentences analysing BOTH Punch’s satire of Rhodes and the imperial assumptions built into the map."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on a symbol of British communications or force, and Pin 2 on how Africa itself is drawn."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 52,
+          "y": 6,
+          "cue": "Punch masthead & date",
+          "prompt": "Check the date: December 10, 1892 — right at the height of the Scramble for Africa."
+        },
+        {
+          "num": 2,
+          "x": 32,
+          "y": 86,
+          "cue": "Boot in Cape Town",
+          "prompt": "One boot stamps South Africa while the other reaches Egypt — why call him a Colossus?"
+        },
+        {
+          "num": 3,
+          "x": 48,
+          "y": 46,
+          "cue": "Pith helmet & rifle",
+          "prompt": "Spot the rifle slung across Rhodes’s back — what did imperial conquest rely on behind the scenes?"
+        },
+        {
+          "num": 4,
+          "x": 71,
+          "y": 42,
+          "cue": "Telegraph wire",
+          "prompt": "Why is Rhodes gripping a thin wire from north to south instead of a sword?"
+        },
+        {
+          "num": 5,
+          "x": 50,
+          "y": 74,
+          "cue": "Silenced continent",
+          "prompt": "Look at the black shaded map of Africa — what has the British cartoonist left completely blank?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Punch, December 1892",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 10.5,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "London, December 1892 — one British businessman stands taller than an entire continent, turning a massive landmass into a stepping stone."
+        },
+        {
+          "id": "b1",
+          "label": "1. Cape Town to Cairo",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 10.5,
+          "durSec": 12.46,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 46,
+          "originY": 76,
+          "subtitle": "Follow his colossal leather boots: one giant heel plants firmly on Cape Town in the south, while the other stretches five thousand miles north to Cairo, echoing the ancient Colossus of Rhodes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pith Helmet & Rifle",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 22.96,
+          "durSec": 15.63,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Notice the khaki uniform, cartridge belt, and rifle strapped down his leg. Cecil Rhodes was diamond magnate, Cape Prime Minister, and founder of the British South Africa Company — mixing private profit with armed empire."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Telegraph Wire",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 38.59,
+          "durSec": 13.87,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 68,
+          "originY": 40,
+          "subtitle": "Now trace the thin black line pulled taut from his raised sun-helmet across to Egypt: a telegraph wire. In late 1892, Rhodes pitched an unbroken British line linking south to north."
+        },
+        {
+          "id": "b4",
+          "label": "4. What the Map Erases",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 52.46,
+          "durSec": 13.36,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 74,
+          "subtitle": "Look down at the continent beneath his stride. Africa is drawn as empty black rock — zero kingdoms, zero cities, zero African voices resisting colonial rule."
+        },
+        {
+          "id": "b5",
+          "label": "5. Satire Inside Empire",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 65.82,
+          "durSec": 12.99,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back to the full Punch page. Even while poking fun at Rhodes’s oversized ambition, Sambourne still assumes Britain holds the natural right to stride across Africa."
+        }
+      ]
+    },
+    "cartoon_partridge_temporary_triangle_1933": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "voiceEngine": "edge_neural_fallback",
+      "ctaLabel": "Listen (1:19)",
+      "matchSourceIds": [
+        "cartoon_partridge_temporary_triangle_1933"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Temporary Triangle",
+      "eyebrow": "Bernard Partridge · Punch, 8 February 1933",
+      "image": "/images/papen_hitler_cartoon.jpg",
+      "audio": "/audio/source_tours/cartoon_partridge_temporary_triangle_1933_v7.mp3",
+      "credit": "Bernard Partridge, The Temporary Triangle, Punch (8 February 1933), ink illustration. Public Domain.",
+      "durationSec": 79.1,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Date Trap: Tap the exact publication date printed in the top-right corner — or press Listen.",
+        "targetX": 79,
+        "targetY": 2,
+        "radius": 15,
+        "hitText": "Bullseye — February 8, 1933! Drawn just nine days after Hitler became Chancellor.",
+        "missText": "Check the tiny black type right along the top-right white margin..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Franz von Papen famously boasted that conservatives had “hired” Hitler and boxed him in. How does Punch turn that boast completely upside down just nine days into Hitler’s Chancellorship?",
+          "tip": "Compare who sits on top, whose hands cover Hindenburg’s cap, and the whispered aside in the caption."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "President Hindenburg appointed Adolf Hitler Chancellor on 30 January 1933 after backstairs deals led by Franz von Papen.",
+            "Papen predicted conservatives could control Hitler within months, boasting “we have hired him.”",
+            "Published in Punch on 8 February 1933, Bernard Partridge’s cartoon shows Hitler gripping Hindenburg and Papen while SA stormtroopers march behind."
+          ],
+          "task": "Write 3 sharp sentences explaining how this cartoon exposes the fatal flaw in conservative calculations in early 1933."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the power grip on top, and Pin 2 on the background threat marching up the street."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 79,
+          "y": 2,
+          "cue": "8 February 1933 date",
+          "prompt": "Just nine days after 30 January 1933 — how fast did British observers spot who really held the whip hand?"
+        },
+        {
+          "num": 2,
+          "x": 44,
+          "y": 24,
+          "cue": "Hands on heads",
+          "prompt": "Where are Hitler’s boots and hands resting — who is carrying whom?"
+        },
+        {
+          "num": 3,
+          "x": 59,
+          "y": 42,
+          "cue": "Papen’s strained grin",
+          "prompt": "Look at Franz von Papen’s face and swept-off hat — does he look in control?"
+        },
+        {
+          "num": 4,
+          "x": 74,
+          "y": 26,
+          "cue": "Marching SA stormtroopers",
+          "prompt": "Spot the uniformed SA men carrying a swastika standard behind them — what backs Hitler’s leverage?"
+        },
+        {
+          "num": 5,
+          "x": 46,
+          "y": 92,
+          "cue": "The whispered aside",
+          "prompt": "Read the bottom caption: why is “Confound him!” printed as a quiet aside?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Nine Days After Appointment",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 12.09,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Berlin, early 1933 — Germany’s old conservative elites claimed they had trapped Adolf Hitler in a coalition. One British cartoonist saw straight through the boast."
+        },
+        {
+          "id": "b1",
+          "label": "1. Nine Days In",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 12.09,
+          "durSec": 13.58,
+          "isPullBack": false,
+          "scale": 3,
+          "originX": 79,
+          "originY": 4,
+          "subtitle": "Read the tiny print at the top-right corner: Punch, February 8, 1933. Hitler had been Chancellor for just nine days — weeks before the Reichstag Fire or the Enabling Act."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hands on the Steering Wheel",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 25.67,
+          "durSec": 13.81,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 44,
+          "originY": 24,
+          "subtitle": "Now look at who sits on top. Hitler clamps one boot and palm onto President Hindenburg’s peaked cap, and presses the other straight onto Vice-Chancellor von Papen’s head — steering both men from above."
+        },
+        {
+          "id": "b3",
+          "label": "3. Papen’s Strained Smile",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 39.48,
+          "durSec": 13.7,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 60,
+          "originY": 38,
+          "subtitle": "Check Papen’s gritted teeth and bowing top hat. And glance past his shoulder — rows of SA stormtroopers salute beneath a swastika standard, reminding everyone whose street army backs the new Chancellor."
+        },
+        {
+          "id": "b4",
+          "label": "4. The Whispered Aside",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 53.17,
+          "durSec": 12.13,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 46,
+          "originY": 92,
+          "subtitle": "Drop to the caption: The Temporary Triangle. Out loud, Hindenburg and Papen sing For he’s a jolly good fellow. Under their breath: Confound him!"
+        },
+        {
+          "id": "b5",
+          "label": "5. A Prophetic Title",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 65.3,
+          "durSec": 13.81,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back to the full page. Calling it a Temporary Triangle proved chillingly accurate — within eighteen months, Papen was sidelined, Hindenburg was dead, and Hitler ruled alone."
+        }
+      ]
+    },
+    "cartoon_raven_hill_gap_in_the_bridge_1919": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "voiceEngine": "edge_neural_fallback",
+      "ctaLabel": "Listen (1:05)",
+      "matchSourceIds": [
+        "cartoon_raven_hill_gap_in_the_bridge_1919"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Gap in the Bridge",
+      "eyebrow": "Leonard Raven-Hill · Punch, 10 December 1919",
+      "image": "/images/aqa_conflict_interwar/l05_src_b_gap_in_the_bridge_1919.jpg",
+      "audio": "/audio/source_tours/cartoon_raven_hill_gap_in_the_bridge_1919_v7.mp3",
+      "credit": "Leonard Raven-Hill, The Gap in the Bridge, Punch (10 December 1919), ink illustration. Public Domain.",
+      "durationSec": 65.4,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Structural Flaw: Tap the missing stone block on the right-hand riverbank — or press Listen.",
+        "targetX": 91,
+        "targetY": 32,
+        "radius": 14,
+        "hitText": "Spot on — the KEYSTONE U.S.A. block sitting idle behind Uncle Sam!",
+        "missText": "Look on the far right bank behind the reclining figure in the striped hat..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "What is a keystone in a stone bridge arch, and why did a British cartoonist draw Uncle Sam leaning calmly against it instead of lifting it into place?",
+          "tip": "Compare the left-hand billboard (\"Designed by the President of the U.S.A.\") with Uncle Sam’s relaxed posture on the right."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "US President Woodrow Wilson made the League of Nations his top priority at the 1919 Paris Peace Conference.",
+            "In November 1919 and March 1920, the US Senate rejected the Treaty of Versailles and refused to join the League.",
+            "Without the United States, the world’s strongest economic and military power stood outside the League from Day One."
+          ],
+          "task": "Write 3 crisp sentences explaining how Raven-Hill’s bridge metaphor captures the League of Nations’ fatal founding weakness."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clue blaming America’s own architect, and Pin 2 on the part of the bridge about to snap."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 17,
+          "y": 15,
+          "cue": "Architect billboard",
+          "prompt": "Read the sign on the left: who designed this League of Nations bridge?"
+        },
+        {
+          "num": 2,
+          "x": 48,
+          "y": 48,
+          "cue": "Straining stone blocks",
+          "prompt": "Only Belgium, France, England, and Italy hold up the arch — notice which defeated or excluded powers are absent."
+        },
+        {
+          "num": 3,
+          "x": 45,
+          "y": 42,
+          "cue": "The snapping gap",
+          "prompt": "Look at the thin iron rod buckling in the centre — why can’t an arch stand without its keystone?"
+        },
+        {
+          "num": 4,
+          "x": 84,
+          "y": 28,
+          "cue": "Uncle Sam & Keystone",
+          "prompt": "Why is Uncle Sam smoking a cigar with his feet up beside the KEYSTONE U.S.A. block?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. One Missing Stone, 1919",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 8.7,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "December 1919 — a brand-new bridge is already cracking over a rocky gorge before a single traveller steps onto it."
+        },
+        {
+          "id": "b1",
+          "label": "1. Designed in Washington",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 8.7,
+          "durSec": 11.88,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 17,
+          "originY": 16,
+          "subtitle": "Read the wooden signboard on the left bank: This League of Nations Bridge was designed by the President of the U.S.A. Woodrow Wilson himself drew the blueprint for global collective security."
+        },
+        {
+          "id": "b2",
+          "label": "2. Buckling Under Strain",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 20.58,
+          "durSec": 15.42,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 46,
+          "originY": 46,
+          "subtitle": "Now trace the heavy stone arch: Belgium, France, England, Italy — leaning dangerously inward across an empty gap. One thin metal tie-rod is all that stops four exhausted European powers from tumbling into the river."
+        },
+        {
+          "id": "b3",
+          "label": "3. Resting on the Keystone",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 36.01,
+          "durSec": 14.15,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 84,
+          "originY": 28,
+          "subtitle": "Pan to the right-hand cliff. Uncle Sam stretches out his legs, puffs calmly on a cigar, and uses the exact wedge-shaped block that completes the arch — stamped KEYSTONE U.S.A. — as a cosy backrest."
+        },
+        {
+          "id": "b4",
+          "label": "4. Built to Wobble",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 50.16,
+          "durSec": 15.19,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back to the full cartoon. When the US Senate voted down the Treaty of Versailles, it left Britain and France trying to enforce peace without the world’s richest superpower — a gap in the bridge from Day One."
+        }
+      ]
+    },
+    "artefact_cyrus_cylinder_539bce": {
+      "mode": "source_tour",
+      "kind": "artefact",
+      "voice": "Two-Voice Studio Dialogue",
+      "voiceEngine": "edge_neural_fallback",
+      "ctaLabel": "Listen (1:18)",
+      "matchSourceIds": [
+        "artefact_cyrus_cylinder_539bce"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Cyrus Cylinder — Royal Proclamation of Babylon",
+      "eyebrow": "Baked Clay Foundation Cylinder · 539 BCE",
+      "image": "/images/ocr_ancient/persia_cyrus_cylinder_closeup.jpg",
+      "audio": "/audio/source_tours/artefact_cyrus_cylinder_539bce_v7.mp3",
+      "credit": "Baked clay cylinder inscribed in Akkadian cuneiform for Cyrus the Great (c.539 BCE). British Museum, BM 90920 (CC BY-SA 3.0).",
+      "durationSec": 78.5,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Archaeology Clue: Tap the jagged triangular scar cut straight across the clay lines — or press Listen.",
+        "targetX": 64,
+        "targetY": 37,
+        "radius": 14,
+        "hitText": "Sharp spot — a worker’s pickaxe gouged this chunk out during its 1879 excavation in Babylon!",
+        "missText": "Look across the right-hand half of the clay barrel where the text suddenly breaks..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Modern admirers sometimes call this small clay barrel “the first charter of human rights.” Knowing it was buried unseen inside Babylon’s city wall and written for Babylonian priests, how would an ancient historian describe its real purpose?",
+          "tip": "Ask who actually gets praised on the cylinder — Cyrus and the Babylonian god Marduk, while defeated King Nabonidus is smeared."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Cyrus the Great conquered Babylon in 539 BCE and buried this baked-clay cylinder inside the Esagila temple foundation.",
+            "Written in Babylonian Akkadian cuneiform, it claims Babylon’s god Marduk chose Cyrus to replace the impious King Nabonidus.",
+            "It records Cyrus restoring sacred statues and allowing displaced peoples to return to their temples, without claiming modern universal rights."
+          ],
+          "task": "Write 3 precise sentences balancing what the Cyrus Cylinder really reveals about Persian imperial toleration and royal propaganda."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the microscopic Akkadian script showing its local Babylonian audience, and Pin 2 on the damage reminder of archaeological limits."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 50,
+          "y": 46,
+          "cue": "Barrel shape (22.5 cm)",
+          "prompt": "Why bake a royal speech onto a hollow clay barrel small enough to hold in two hands?"
+        },
+        {
+          "num": 2,
+          "x": 30,
+          "y": 42,
+          "cue": "Akkadian cuneiform",
+          "prompt": "It is written in Babylonian Akkadian, not Persian — who was meant to read or hear this message?"
+        },
+        {
+          "num": 3,
+          "x": 64,
+          "y": 37,
+          "cue": "Missing clay scar",
+          "prompt": "Look at the jagged gap in the text — how do missing fragments limit what historians know?"
+        },
+        {
+          "num": 4,
+          "x": 24,
+          "y": 66,
+          "cue": "Foundation deposit",
+          "prompt": "Buried beneath walls for gods and future kings — how does that affect how critically we judge its claims?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Buried Beneath Babylon, 539 BCE",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 16,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Babylon, 539 BCE — no gold crown, no marble statue, just a hollow baked-clay barrel barely longer than a ruler. Yet this modest lump of earth is one of the most argued-over artefacts from the ancient world."
+        },
+        {
+          "id": "b1",
+          "label": "1. Microscopic Wedges",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 16,
+          "durSec": 15.4,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 30,
+          "originY": 42,
+          "subtitle": "Move close to the pale clay surface. Forty-five tightly packed lines of wedge-shaped cuneiform march across the curve — written not in Persian, but in Babylonian Akkadian, the local language of the city Cyrus had just captured."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Pickaxe Scar",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 31.4,
+          "durSec": 14.34,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 64,
+          "originY": 37,
+          "subtitle": "Look right across this jagged triangular gouge — cracked open when excavators unearthed it in 1879. Missing wedges mean historians still have to piece broken lines together with fragments found later."
+        },
+        {
+          "id": "b3",
+          "label": "3. Marduk’s Chosen King",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 45.75,
+          "durSec": 15.59,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 58,
+          "subtitle": "Buried inside Babylon’s temple walls in an ancient Mesopotamian tradition, its lines declare that Babylon’s own god, Marduk, grew furious with King Nabonidus — and hand-picked Cyrus to march in peacefully and restore neglected shrines."
+        },
+        {
+          "id": "b4",
+          "label": "4. Toleration or Spin?",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 61.33,
+          "durSec": 17.12,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back to the whole cylinder. Cyrus genuinely allowed displaced peoples and temple statues to go home — yet this isn’t a modern human-rights charter. It’s brilliant Persian spin, winning over conquered Babylon without a bloody siege."
+        }
+      ]
+    },
+    "artefact_coppergate_helmet_c775": {
+      "mode": "source_tour",
+      "kind": "artefact",
+      "voice": "Two-Voice Studio Dialogue",
+      "voiceEngine": "edge_neural_fallback",
+      "ctaLabel": "Listen (1:22)",
+      "matchSourceIds": [
+        "artefact_coppergate_helmet_c775"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Coppergate Helmet of Anglo-Saxon York",
+      "eyebrow": "Northumbrian Iron & Brass Helmet · c. AD 750–775",
+      "image": "/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg",
+      "audio": "/audio/source_tours/artefact_coppergate_helmet_c775_v7.mp3",
+      "credit": "The Coppergate Helmet (c. AD 750–775), iron, brass, and mail neck-guard, excavated at Coppergate, York (1982). York Archaeological Trust / Yorkshire Museum (CC BY-SA).",
+      "durationSec": 81.9,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Secret Name: Tap the golden brass band running over the top of the helmet — or press Listen.",
+        "targetX": 41,
+        "targetY": 23,
+        "radius": 14,
+        "hitText": "Brilliant find — hidden Latin writing along that brass crest names the helmet’s owner, Oshere!",
+        "missText": "Look along the shiny gold-coloured ridge running down the forehead and over the crown..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "When builders dug a cellar in York in 1982, they found this helmet folded up neatly inside a wooden water well. Why would an Anglo-Saxon noble hide his prized helmet down a well instead of throwing it away?",
+          "tip": "Think about the timing — c.775 AD, right before Viking raids hit Northumbria — and how carefully the cheek-pieces were tucked inside."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Made around AD 750–775 in Northumbria from eight riveted iron plates, gilded brass trim, and iron mail.",
+            "A raised Latin Christian prayer runs along the brass crest naming its owner: Oshere.",
+            "Someone carefully detached the cheek-pieces, tucked them inside the cap, and hid it in a timber water-well in York."
+          ],
+          "task": "Write 3 clear sentences explaining what Oshere’s helmet reveals about Anglo-Saxon craftsmanship, Christian faith, and why it survived underground."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the Christian Latin prayer crest, and Pin 2 on a pagan-style animal or warrior protection feature."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 42,
+          "y": 37,
+          "cue": "Animal-head eyebrows",
+          "prompt": "Look at the curved brass eyebrows ending in tiny dragon or boar snouts — who wore armour this costly?"
+        },
+        {
+          "num": 2,
+          "x": 38,
+          "y": 52,
+          "cue": "Interlaced nose guard",
+          "prompt": "Spot the swirling animal knotwork between the eyes — why decorate battle gear with such skill?"
+        },
+        {
+          "num": 3,
+          "x": 41,
+          "y": 23,
+          "cue": "Latin prayer crest",
+          "prompt": "Why carve a Latin Christian blessing naming Oshere right over a fierce warrior helmet?"
+        },
+        {
+          "num": 4,
+          "x": 81,
+          "y": 62,
+          "cue": "Iron mail neck-guard",
+          "prompt": "Notice the woven iron rings hanging at the back — how did they protect the neck while letting the head turn?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Hidden Down a York Well",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 14.96,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "York, around AD 775 — only a handful of Anglo-Saxon helmets have ever survived from early England. This shining survivor lay undisturbed for twelve hundred years at the bottom of a wooden well."
+        },
+        {
+          "id": "b1",
+          "label": "1. Animal-Head Eyebrows",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 14.96,
+          "durSec": 12.88,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 42,
+          "originY": 37,
+          "subtitle": "Look right above the eye holes. Sweeping golden brass eyebrows end in fierce little animal snouts, framing eight dark iron plates bolted tightly together to turn aside an enemy axe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Swirling Knotwork",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 27.85,
+          "durSec": 14.24,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 38,
+          "originY": 52,
+          "subtitle": "Drop down onto the nose guard. An Anglo-Saxon master metalworker engraved tiny twisting creatures biting their own tails. Only a wealthy Northumbrian lord could afford gear like this."
+        },
+        {
+          "id": "b3",
+          "label": "3. Oshere’s Secret Prayer",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 42.09,
+          "durSec": 11.78,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 41,
+          "originY": 23,
+          "subtitle": "Now trace the raised brass strip climbing over the forehead. Embossed Latin letters spell out a Christian prayer for peace and safety — and name the helmet’s owner: Oshere."
+        },
+        {
+          "id": "b4",
+          "label": "4. Woven Iron Curtain",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 53.86,
+          "durSec": 12.05,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 78,
+          "originY": 62,
+          "subtitle": "Slide round to the back. Hinged iron cheek-flaps and a curtain of hundreds of tiny linked iron rings protected Oshere’s neck while still letting him turn his head fast in battle."
+        },
+        {
+          "id": "b5",
+          "label": "5. Packed Away Before Danger",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 65.91,
+          "durSec": 16.01,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back and imagine its final secret. Someone carefully unpinned those cheek-guards, tucked them inside, and lowered Oshere’s helmet down a wet well — perhaps hoping to return for it once Viking raiders sailed away."
+        }
+      ]
     }
   }
 }

@@ -26,10 +26,38 @@ const SPEC_PATH = path.join(ROOT, 'data', 'source_tours_specs', 'masterpiece_gal
 const OUT_JSON_PATH = path.join(ROOT, 'public', 'data', 'source_tours', 'masterpiece_gallery.json');
 const AUDIO_DIR = path.join(ROOT, 'public', 'audio', 'source_tours');
 const BEAT_CACHE_DIR = path.join(ROOT, 'data', 'source_tours_hashes', 'gallery_beat_wavs');
+const EDGE_CACHE_DIR = path.join(ROOT, 'data', 'source_tours_hashes', 'gallery_edge_wavs');
+const USE_EDGE_FALLBACK = process.argv.includes('--edge-fallback');
+const PYTHON_EXE = fs.existsSync(path.join(ROOT, '.venv', 'Scripts', 'python.exe'))
+  ? path.join(ROOT, '.venv', 'Scripts', 'python.exe')
+  : 'python';
 
 const BREATH_PAUSE_SEC = 0.2;
 const FINAL_LINGER_SEC = 1.85;
 let realtimeExhausted = false;
+
+function synthesizeEdgeBeatWav(vKey, text, outWavPath) {
+  const voice = vKey === 'male_historian' ? 'en-GB-RyanNeural' : 'en-GB-SoniaNeural';
+  const cleanText = expandBritishDatesForSpeech(
+    String(text || '')
+      .replace(/<(?:short|medium|long)\s+pause>/gi, ', ')
+      .replace(/\s{2,}/g, ' ')
+      .trim()
+  );
+  const tmpMp3 = outWavPath.replace(/\.wav$/i, '.mp3');
+  const pyCode = [
+    'import asyncio, sys, edge_tts',
+    'async def main():',
+    '  c = edge_tts.Communicate(sys.argv[1], sys.argv[2], rate="-2%")',
+    '  await c.save(sys.argv[3])',
+    'asyncio.run(main())',
+  ].join('\n');
+  execFileSync(PYTHON_EXE, ['-c', pyCode, cleanText, voice, tmpMp3], { stdio: 'pipe' });
+  execFileSync('ffmpeg', ['-y', '-i', tmpMp3, '-ar', '24000', '-ac', '1', outWavPath], { stdio: 'pipe' });
+  try {
+    fs.unlinkSync(tmpMp3);
+  } catch (_) {}
+}
 
 async function synthesizeBeatWav(apiKey, voiceId, stylePrompt, text, outWavPath) {
   if (realtimeExhausted) throw new Error('REALTIME_QUOTA_EXHAUSTED');
@@ -177,8 +205,9 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
     const normWavs = [];
     const beatDurations = [];
 
-    // Collect uncached beats and synthesize with concurrency=2 + Batch fallback
+    // Collect uncached beats and synthesize with concurrency=2 + Batch fallback (or Edge Neural fallback)
     const missingJobs = [];
+    let usedEdgeFallback = false;
     const beatMeta = beats.map((beat, idx) => {
       const vKey = beat.voiceKey || defaultVoice || 'female_historian';
       const vId = vKey === 'male_historian' ? maleId : femaleId;
@@ -188,43 +217,59 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
         .update(`${vKey}|${style}|${beat.text}`)
         .digest('hex')
         .slice(0, 20);
-      const cachedRawWav = path.join(BEAT_CACHE_DIR, `${beatHash}.wav`);
-      if (!fs.existsSync(cachedRawWav) || fs.statSync(cachedRawWav).size < 4000) {
-        missingJobs.push({ idx, vKey, vId, style, text: beat.text, cachedRawWav });
+      const cachedStudioWav = path.join(BEAT_CACHE_DIR, `${beatHash}.wav`);
+      const cachedEdgeWav = path.join(EDGE_CACHE_DIR, `${beatHash}.wav`);
+      if (fs.existsSync(cachedStudioWav) && fs.statSync(cachedStudioWav).size >= 4000) {
+        return { idx, cachedRawWav: cachedStudioWav };
       }
-      return { idx, cachedRawWav };
+      if (USE_EDGE_FALLBACK) {
+        usedEdgeFallback = true;
+        if (!fs.existsSync(cachedEdgeWav) || fs.statSync(cachedEdgeWav).size < 4000) {
+          missingJobs.push({ idx, vKey, vId, style, text: beat.text, cachedRawWav: cachedEdgeWav, edge: true });
+        }
+        return { idx, cachedRawWav: cachedEdgeWav };
+      }
+      missingJobs.push({ idx, vKey, vId, style, text: beat.text, cachedRawWav: cachedStudioWav, edge: false });
+      return { idx, cachedRawWav: cachedStudioWav };
     });
 
     if (missingJobs.length) {
-      const batchFallback = [];
-      let cursor = 0;
-      const runWorker = async () => {
-        while (cursor < missingJobs.length) {
-          const job = missingJobs[cursor++];
-          if (realtimeExhausted) {
-            batchFallback.push(job);
-            continue;
-          }
-          try {
-            await synthesizeBeatWav(apiKey, job.vId, job.style, job.text, job.cachedRawWav);
-          } catch (err) {
-            if (String(err.message).includes('REALTIME_QUOTA_EXHAUSTED')) {
-              realtimeExhausted = true;
+      if (USE_EDGE_FALLBACK) {
+        fs.mkdirSync(EDGE_CACHE_DIR, { recursive: true });
+        for (const job of missingJobs) {
+          synthesizeEdgeBeatWav(job.vKey, job.text, job.cachedRawWav);
+        }
+      } else {
+        const batchFallback = [];
+        let cursor = 0;
+        const runWorker = async () => {
+          while (cursor < missingJobs.length) {
+            const job = missingJobs[cursor++];
+            if (realtimeExhausted) {
               batchFallback.push(job);
-            } else {
-              throw err;
+              continue;
+            }
+            try {
+              await synthesizeBeatWav(apiKey, job.vId, job.style, job.text, job.cachedRawWav);
+            } catch (err) {
+              if (String(err.message).includes('REALTIME_QUOTA_EXHAUSTED')) {
+                realtimeExhausted = true;
+                batchFallback.push(job);
+              } else {
+                throw err;
+              }
             }
           }
+        };
+        await Promise.all(Array.from({ length: Math.min(3, missingJobs.length) }, () => runWorker()));
+        if (batchFallback.length) {
+          const maleJobs = batchFallback.filter((j) => j.vKey === 'male_historian');
+          const femaleJobs = batchFallback.filter((j) => j.vKey !== 'male_historian');
+          await Promise.all([
+            runBatchForBeats(apiKey, maleId, maleJobs),
+            runBatchForBeats(apiKey, femaleId, femaleJobs),
+          ]);
         }
-      };
-      await Promise.all(Array.from({ length: Math.min(3, missingJobs.length) }, () => runWorker()));
-      if (batchFallback.length) {
-        const maleJobs = batchFallback.filter((j) => j.vKey === 'male_historian');
-        const femaleJobs = batchFallback.filter((j) => j.vKey !== 'male_historian');
-        await Promise.all([
-          runBatchForBeats(apiKey, maleId, maleJobs),
-          runBatchForBeats(apiKey, femaleId, femaleJobs),
-        ]);
       }
     }
 
@@ -329,6 +374,7 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
       durFmt,
       computedBeats,
       audioPath: `/audio/source_tours/${outMp3Name}`,
+      usedEdgeFallback,
     };
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
@@ -395,10 +441,17 @@ async function prewarmAllMissingBeatsViaBatch(apiKey, maleId, femaleId, spec) {
 }
 
 async function main() {
-  const apiKey = resolveGeminiApiKey();
-  if (!apiKey) throw new Error('Missing GEMINI_API_KEY.');
-  const maleId = await ensureHouseVoiceId(apiKey, 'male_historian');
-  const femaleId = await ensureHouseVoiceId(apiKey, 'female_historian');
+  let apiKey = null;
+  let maleId = null;
+  let femaleId = null;
+  if (!USE_EDGE_FALLBACK) {
+    apiKey = resolveGeminiApiKey();
+    if (!apiKey) throw new Error('Missing GEMINI_API_KEY.');
+    maleId = await ensureHouseVoiceId(apiKey, 'male_historian');
+    femaleId = await ensureHouseVoiceId(apiKey, 'female_historian');
+  } else {
+    console.log('🎙️  Edge Neural TTS Fallback mode enabled (en-GB-SoniaNeural / en-GB-RyanNeural, separate cache).');
+  }
 
   const spec = JSON.parse(fs.readFileSync(SPEC_PATH, 'utf8'));
   fs.mkdirSync(AUDIO_DIR, { recursive: true });
@@ -411,7 +464,7 @@ async function main() {
     throw new Error(`Tour(s) not found in spec: ${[...ONLY_TOUR_IDS].join(', ')}`);
   }
 
-  if (FORCE_BATCH) {
+  if (FORCE_BATCH && !USE_EDGE_FALLBACK) {
     await prewarmAllMissingBeatsViaBatch(apiKey, maleId, femaleId, { tours: targetTours });
   }
 
@@ -471,6 +524,7 @@ async function main() {
       ...(tour.kind ? { kind: tour.kind } : {}),
       ...(tour.stageBanner ? { stageBanner: tour.stageBanner } : {}),
       voice: 'Two-Voice Studio Dialogue',
+      ...(mainRes.usedEdgeFallback ? { voiceEngine: 'edge_neural_fallback' } : {}),
       ...(tour.tone ? { tone: tour.tone } : {}),
       ctaLabel: `Listen (${mainRes.durFmt})`,
       matchSourceIds: tour.matchSourceIds || [tour.id],

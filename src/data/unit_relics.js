@@ -171,9 +171,11 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'med_eng_01',
         tier: 1,
+        lessonIndex: 0,
         name: 'Cut Silver Halfpenny of Edward the Confessor',
         date: 'AD 1044–1046',
         lessonLink: 'Lesson 1 · 1066 & Hastings',
+        accreditationCue: 'Complete Lesson 1 Quick Check (60%+) or Gap Fill',
         image: 'images/medieval_england/museum_01_cut_silver_halfpenny.jpg',
         archive: 'Portable Antiquities Scheme (PAS FindID 987793)',
         mysteryClues: [
@@ -183,10 +185,32 @@ export const UNIT_RELIC_COLLECTIONS = {
         ],
         mysteryPrompt:
           'This coin has not snapped by accident. Why would someone take shears and deliberately cut a king’s silver penny cleanly in two?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Clipped by a thief shaving off spare silver',
+            isMatch: false,
+            note: 'Coin clippers pared tiny strips around the outer rim rather than cutting cleanly down the centre cross.',
+          },
+          {
+            id: 'b',
+            text: 'Snipped on purpose to make smaller change',
+            isMatch: true,
+            note: 'Spot on — before low-value copper coins existed, shoppers and traders snipped silver pennies along the reverse cross to make halfpennies and farthings.',
+          },
+          {
+            id: 'c',
+            text: 'Broken in half as a good-luck battle token',
+            isMatch: false,
+            note: 'Medieval people sometimes bent coins as solemn vows, but a straight shear cut along the cross lines was everyday market currency.',
+          },
+        ],
         placard:
           'Struck at Norwich by a moneyer named Godwine two decades before 1066, this silver penny of Edward the Confessor was deliberately snipped down its cross to turn one penny into two halfpennies. Before small copper coins existed, ordinary market shoppers needed tiny denominations to buy bread, ale, or salt—so traders cut official silver pennies along the reverse cross lines.',
+        revealHeading: 'What 1066 Battle Chronicles Miss',
         revealsWhatChroniclesMiss:
           'Pre-1066 England was no backwards “Dark Age”: its tightly regulated silver coinage reached village markets and made the kingdom rich enough for three rivals to fight over in 1066.',
+        limitHeading: 'What This Object Can’t Prove',
         evidenceLimit:
           'We cannot tell from a cut coin lost in Suffolk ploughsoil who snipped it—a wealthy tax collector, a baker giving change, or a traveller.',
         whyItMatters:
@@ -195,9 +219,11 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'med_eng_02',
         tier: 2,
+        lessonIndex: 1,
         name: 'Split Wooden Exchequer Tally Sticks',
         date: 'Medieval',
         lessonLink: 'Lesson 2 · Norman Control & Taxation',
+        accreditationCue: 'Complete Lesson 2 Quick Check (60%+) or Gap Fill',
         image: 'images/medieval_england/museum_02_exchequer_tally_sticks.jpg',
         archive: 'Winchester City Council Museums',
         mysteryClues: [
@@ -207,10 +233,32 @@ export const UNIT_RELIC_COLLECTIONS = {
         ],
         mysteryPrompt:
           'Look closely at the top edge and the flat face. Why cut notches into a stick and drill a square hole if clerks could already write?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A carpenter’s wooden measuring ruler',
+            isMatch: false,
+            note: 'Good eye on the regular notches, yet splitting the timber lengthways into matching halves was done for security, not measuring.',
+          },
+          {
+            id: 'b',
+            text: 'A tamper-proof wooden receipt for royal taxes',
+            isMatch: true,
+            note: 'Spot on — each notch width stood for a different sum of money, and splitting the wood lengthways meant forged halves could never match the natural grain.',
+          },
+          {
+            id: 'c',
+            text: 'A calendar stick counting church feast days',
+            isMatch: false,
+            note: 'Medieval villagers did carve wooden calendars, but matched split halves inked in Latin were official financial receipts.',
+          },
+        ],
         placard:
           'For centuries after the Norman Conquest, English tax collectors and landlords recorded payments by cutting different-sized notches across a wooden stick, writing the details in ink along the flat side, and splitting the wood lengthways down the middle. The sheriff took the long “stock” while the Treasury kept the shorter “foil”; neither half could be forged without failing to match the natural wood grain.',
+        revealHeading: 'What Parchment Tax Rolls Miss',
         revealsWhatChroniclesMiss:
           'Shows how royal officials collected cash taxes reliably across a kingdom where most ordinary people could not read parchment charters.',
+        limitHeading: 'What This Object Can’t Prove',
         evidenceLimit:
           'Worn ink and broken wood tips do not tell us whether the person paying felt fair relief or deep resentment at Norman taxation.',
         whyItMatters:
@@ -219,9 +267,11 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'med_eng_03',
         tier: 3,
+        lessonIndex: 2,
         name: 'Crushed Lead Pilgrim Ampulla',
         date: 'c. AD 1350–1538',
         lessonLink: 'Lesson 3 · Popular Faith & Pilgrimage',
+        accreditationCue: 'Complete Lesson 3 Quick Check (60%+) or Gap Fill',
         image: 'images/medieval_england/museum_03_pilgrim_ampulla.jpg',
         archive: 'Salisbury Museum / Portable Antiquities Scheme (FindID 767278)',
         mysteryClues: [
@@ -231,10 +281,32 @@ export const UNIT_RELIC_COLLECTIONS = {
         ],
         mysteryPrompt:
           'Notice the crushed top rim and tiny relief patterns on the belly. What liquid might sit inside a pocket flask found out in farmland, nowhere near a church?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A soldier’s miniature gunpowder flask',
+            isMatch: false,
+            note: 'Smart deduction from the flask shape, but thin soft lead moulded with a heart and flower came from pilgrimage shrines, not battlefields.',
+          },
+          {
+            id: 'b',
+            text: 'A noblewoman’s pocket bottle of perfume',
+            isMatch: false,
+            note: 'Wealthy nobles used glass, ivory, or silver vials — cheap cast lead flasks were mass-produced souvenirs for ordinary travellers.',
+          },
+          {
+            id: 'c',
+            text: 'A shrine flask of holy water opened in the fields',
+            isMatch: true,
+            note: 'Spot on — pilgrims carried blessed shrine water home and squeezed or sliced the lead neck open over crops or sick livestock.',
+          },
+        ],
         placard:
           'Pilgrims bought miniature lead flasks like this—showing a cross-hatched heart and flower relief—at major English shrines such as Bromholm Priory to carry home a drop of holy shrine water. Many surviving ampullae have been squeezed, bitten open, or sliced across the neck right out in the countryside, likely so farmers could sprinkle blessed water across sick livestock or newly ploughed fields.',
+        revealHeading: 'What Cathedral Chronicles Miss',
         revealsWhatChroniclesMiss:
           'Chroniclers wrote about bishops and kings fighting over church power, yet excavated ampullae prove ordinary villagers blended Christian shrine relics directly into everyday survival and farming.',
+        limitHeading: 'What This Object Can’t Prove',
         evidenceLimit:
           'Without an inscription inside the soft lead, archaeologists cannot be sure which individual pilgrim carried it or exactly what crisis drove them to open it.',
         whyItMatters:
@@ -243,9 +315,11 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'med_eng_04',
         tier: 4,
+        lessonIndex: 3,
         name: 'Merchant’s Double-Ended Personal Seal Matrix',
         date: 'c. AD 1350–1500',
         lessonLink: 'Lesson 4 · Law, Charters & Identity',
+        accreditationCue: 'Complete Lesson 4 Quick Check (60%+) or Gap Fill',
         image: 'images/medieval_england/museum_04_personal_seal_matrix.jpg',
         archive: 'St Albans Museum / Portable Antiquities Scheme (FindID 568494)',
         mysteryClues: [
@@ -255,10 +329,32 @@ export const UNIT_RELIC_COLLECTIONS = {
         ],
         mysteryPrompt:
           'Why does a miniature brass weight the size of a thimble have a hole drilled through its waist and a tiny star scratched beside its wide foot?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A trader’s pocket stamp for sealing wax contracts',
+            isMatch: true,
+            note: 'Spot on — Juriaen Sadelqwe hung it on a cord and used the tiny incised star to stamp his backwards name right-way-up in hot wax.',
+          },
+          {
+            id: 'b',
+            text: 'An apothecary balance weight for measuring spices',
+            isMatch: false,
+            note: 'At 15 grams it looks just like a trade weight, yet the mirror-image lettering cut into both ends was carved to press into soft wax.',
+          },
+          {
+            id: 'c',
+            text: 'A decorative chess pawn lost from a tavern board',
+            isMatch: false,
+            note: 'The upright handle resembles a chess piece, but the neck-cord hole and personal merchant’s mark show it was a working legal stamp.',
+          },
+        ],
         placard:
           'Look at the red wax test impression beside this tiny bronze stamp: its main face bears a double-M merchant’s mark and backwards lettering reading “Seal of Juriaen Sadelqwe”, likely a Dutch-born trader working in England. He wore it on a cord around his neck and used the tiny incised star on the foot like an arrow so every wax contract or bale seal stamped the right way up.',
+        revealHeading: 'What Royal Charter Stories Miss',
         revealsWhatChroniclesMiss:
           'Textbooks focus on King John’s giant royal Great Seal at Runnymede, yet archaeologists find thousands of small personal seals showing written legal identity had reached everyday merchants and craftsmen.',
+        limitHeading: 'What This Object Can’t Prove',
         evidenceLimit:
           'A lost seal matrix tells us Juriaen Sadelqwe traded near Hertfordshire, but leaves zero clue about his family life or whether his business prospered.',
         whyItMatters:
@@ -267,9 +363,11 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'med_eng_05',
         tier: 5,
+        lessonIndex: 4,
         name: 'Long-Toed Leather Shoe (Poulaine)',
         date: '15th Century',
         lessonLink: 'Lesson 5 · Black Death to Defiance',
+        accreditationCue: 'Complete Lesson 5 Quick Check (60%+) or Gap Fill',
         image: 'images/medieval_england/museum_05_poulaine_shoe.jpg',
         archive: 'Museum für Angewandte Kunst, Frankfurt (Inv. Nr. 6076)',
         mysteryClues: [
@@ -279,10 +377,32 @@ export const UNIT_RELIC_COLLECTIONS = {
         ],
         mysteryPrompt:
           'Why on earth would medieval shoemakers stitch leather into a stiff, impractical spike that made walking up stairs awkward?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A status fashion proving you avoided muddy manual labour',
+            isMatch: true,
+            note: 'Spot on — stuffed with moss to hold its beak, it broadcast wealth and leisure, triggering noble panic and strict 1363 sumptuary laws.',
+          },
+          {
+            id: 'b',
+            text: 'A reinforced battle boot for kicking through armour',
+            isMatch: false,
+            note: 'Knights wore steel sabatons with pointed toes on horseback, but this soft calfskin shoe stuffed with moss was pure civilian fashion.',
+          },
+          {
+            id: 'c',
+            text: 'A stirrup-hook shoe worn only by royal messengers',
+            isMatch: false,
+            note: 'Long toes did echo horse-riding fashion, yet urban artisans and gentry wore them mainly to flaunt rising wealth and rank.',
+          },
+        ],
         placard:
           'Extreme pointed shoes known as poulaines (or crakows) exploded across late-medieval Europe as status symbols stuffed with moss or wool to hold their sharp beak. After the Black Death wiped out a third of workers, surviving peasants and artisans suddenly had higher wages to buy bright clothes and pointed shoes—panicking noblemen into passing strict “sumptuary laws” from 1363 to ban lower ranks from dressing like lords.',
+        revealHeading: 'What Law Codes & Chronicles Miss',
         revealsWhatChroniclesMiss:
           'Explains why social tension rose before the Peasants’ Revolt: rising wages gave ordinary people confidence in what they wore and bought, frightening an elite determined to keep them visibly “in their place”.',
+        limitHeading: 'What This Object Can’t Prove',
         evidenceLimit:
           'Museum leather survives mainly in waterlogged towns or aristocratic collections, so we know less about how often poorer rural villagers actually wore such dramatic toes.',
         whyItMatters:
@@ -291,9 +411,12 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'med_eng_06',
         tier: 6,
+        lessonIndex: null,
+        isSynthesisExhibit: true,
         name: 'Lead Spindle Whorl from Haxey',
         date: 'c. AD 1450–1550',
         lessonLink: 'Hidden History · What Chronicles Left Out',
+        accreditationCue: 'Settle the Curator’s Debate below or finish a unit retrieval round',
         image: 'images/medieval_england/museum_06_spindle_whorl.jpg',
         archive: 'North Lincolnshire Museum / Portable Antiquities Scheme (FindID 453875)',
         mysteryClues: [
@@ -303,10 +426,32 @@ export const UNIT_RELIC_COLLECTIONS = {
         ],
         mysteryPrompt:
           'Tiny lead discs like this turn up in almost every medieval village dig—far more often than swords. What daily tool could a 10-gram perforated weight make work?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A heavy metal button from a knight’s cloak',
+            isMatch: false,
+            note: 'Good visual comparison, yet its wide 8.3 mm tapered centre hole was shaped to grip a wooden shaft rather than stitched thread.',
+          },
+          {
+            id: 'b',
+            text: 'A fishing sinker tied to a river net',
+            isMatch: false,
+            note: 'River net weights were usually folded lead strips — balanced discs like this turn up on dry farmland across almost every medieval village.',
+          },
+          {
+            id: 'c',
+            text: 'A spinning flywheel twisting raw fleece into woollen yarn',
+            isMatch: true,
+            note: 'Spot on — slipped onto a wooden spindle, this 10-gram flywheel kept raw wool twisting smoothly in the hands of medieval working women.',
+          },
+        ],
         placard:
           'Slipped onto the bottom of a wooden hand-spindle like a miniature flywheel, this 1.6 cm lead bead kept the stick spinning smoothly so a spinner could twist raw fleece into continuous woollen yarn while walking, minding livestock, or sitting by the hearth. Excavations recover huge numbers of spindle whorls across rural England, marking the ceaseless skilled work of medieval women.',
+        revealHeading: 'What Monastic Chronicles Leave Out',
         revealsWhatChroniclesMiss:
           'Monastic chronicles obsess over kings, battles, and rebels while barely mentioning peasant women—yet English wool spun with cheap lead whorls like this bankrolled England’s castles, cathedrals, and royal armies.',
+        limitHeading: 'What This Object Can’t Prove',
         evidenceLimit:
           'Archaeology rarely preserves the wooden shaft, the woven cloth, or the individual spinner’s name—only the heavy metal flywheel left behind in the soil.',
         whyItMatters:
@@ -1396,4 +1541,26 @@ export function getExhibitById(exhibitId) {
 
 export function getAllExhibitIds() {
   return Array.from(EXHIBIT_BY_ID.keys());
+}
+
+export function getLessonMuseumExhibit(unitId, lessonIndex) {
+  const col = getUnitRelicCollection(unitId);
+  if (!col || !Array.isArray(col.exhibits)) return null;
+  const idx = Number(lessonIndex);
+  if (!Number.isInteger(idx) || idx < 0) return null;
+  const match = col.exhibits.find(
+    (ex) =>
+      typeof ex.lessonIndex === 'number' &&
+      ex.lessonIndex === idx &&
+      Array.isArray(ex.mysteryClues) &&
+      ex.mysteryClues.length > 0,
+  );
+  if (!match) return null;
+  return {
+    ...match,
+    unitId: col.unitId,
+    unitTitle: col.title,
+    era: col.era,
+    keyStage: col.keyStage,
+  };
 }
