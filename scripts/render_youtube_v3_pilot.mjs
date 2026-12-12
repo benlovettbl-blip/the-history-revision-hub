@@ -2,49 +2,84 @@
 /**
  * scripts/render_youtube_v3_pilot.mjs
  *
- * V3 High-Retention YouTube Instructional Video Compiler (Pilot: Weimar KT1.1, 1918–19).
- * Implements 100% of both Deep Research blueprints:
- *   - 00:00 Exam-Stakes Cold Open (zero dead opening title card)
- *   - Modern British 40s History Teacher voice (yt_teacher_male, 160–175 WPM, -14 LUFS)
- *   - 15–20s Senior Female Examiner Trap cut-in over pure silence (yt_examiner_female)
- *   - 5-Second Active Recall ("Blurt") Countdown + Model Answer Reveal over pure silence
- *   - True jitter-free 30fps ffmpeg zoompan Ken Burns (2x pre-scaled) in 55% Left Visual Frame
- *   - 45% Dark-Mode (#1A1F2B) Right Telegraphic Notes Panel:
- *       * Headings >= 60px, Bullets >= 45px, <= 4 bullets/slide, <= 8 words/bullet
- *       * Progressive reveal synced exactly to each spoken clause
- *   - Lyria 3.5 period score (-16 LUFS, -4 dB vocal EQ carve @ 1800 Hz, dynamic sidechaincompress)
- *   - Exact .SRT soft captions (zero burned-in subtitles) + 120px+ ultra-bold sans-serif thumbnail
- *   - 100% Public Domain archival plates (0 CC BY-SA, 0 AI imagery)
+ * V3.2 Gold-Standard YouTube GCSE Revision Compiler (Data-Driven: Weimar KT 1.1–1.4+).
+ * Classroom-tested upgrade built on all 3 Deep Research reports + Caviglioli Dual-Coding:
+ *   - 00:00 EXAM QUESTION FIRST: displays the exact 12-mark exam question + 3 note headings
+ *     immediately so pupils with a pen know what they are making notes on from second 1.
+ *   - Persistent Top Note-Taking Breadcrumb Bar (4 lesson-specific pills)
+ *   - Diagram-Led 55% Left Visual Panel across ALL teaching slides (Zero random photo circles!)
+ *   - 45% Dark-Mode (#1A1F2B) Right Telegraphic Notes Panel (60px headings, 45px progressive bullets)
+ *   - 160–175 WPM British Teacher (Google Cloud Chirp 3: HD Charon) + Senior Examiner (Google Cloud Studio B) over pure silence + 5s Active Recall
+ *   - 48 kHz audio master + Lyria 3.5 period score (-16 LUFS, -4 dB vocal EQ carve @ 1800 Hz, dynamic sidechaincompress)
+ *   - Exact .SRT soft captions + 120px+ ultra-bold sans-serif thumbnail + 100% PD/CC0/CC-BY-4.0 plates
+ *   - Optional --preview-edge flag: $0.00 local preview via British Edge Neural TTS.
  *
  * Usage:
- *   node scripts/render_youtube_v3_pilot.mjs
+ *   node scripts/render_youtube_v3_pilot.mjs                           # Default: kt1_1 (Production Cloud TTS)
+ *   node scripts/render_youtube_v3_pilot.mjs --lesson kt1_2,kt1_3,kt1_4 # Render KT 1.2–1.4
+ *   node scripts/render_youtube_v3_pilot.mjs --lesson all              # Render all Weimar KT1 lessons
+ *   node scripts/render_youtube_v3_pilot.mjs --preview-edge            # $0.00 Local Edge Neural Fallback
  */
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, execSync, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import {
-  ensureHouseVoiceId,
-  HOUSE_VOICES,
-  YOUTUBE_REVISION_VOICES,
-  resolveGeminiApiKey,
-} from './studio_voice_registry.mjs';
+import { WEIMAR_KT1_LESSONS } from './youtube_v3_weimar_kt1_lessons.mjs';
+import { WAVE1_ANCHOR_LESSONS } from './youtube_v3_wave1_anchors.mjs';
+
+const ALL_LESSONS = { ...WEIMAR_KT1_LESSONS, ...WAVE1_ANCHOR_LESSONS };
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
-const UNIT_ID = 'weimar_nazi_germany';
-const OUT_FOLDER = 'V3_PILOT_KT1_1_Origins_1918-19';
-const OUT_DIR = path.join(ROOT, 'exports', 'youtube', UNIT_ID, OUT_FOLDER);
-const PREVIEW_DIR = path.join(OUT_DIR, '_previews');
-const SAMPLE_DIR = path.join(PREVIEW_DIR, 'mp4_samples');
-const CACHE_DIR = path.join(OUT_DIR, '_tts_cache');
-const TMP_DIR = path.join(OUT_DIR, '_tmp');
+const PREVIEW_EDGE = process.argv.includes('--preview-edge');
+const VENV_PYTHON = path.join(ROOT, '.venv', 'Scripts', 'python.exe');
+
+function parseLessonIds(argv) {
+  let raw = 'kt1_1';
+  for (let i = 0; i < argv.length; i++) {
+    if (argv[i] === '--lesson' && argv[i + 1]) {
+      raw = argv[i + 1];
+      break;
+    }
+    if (argv[i].startsWith('--lesson=')) {
+      raw = argv[i].slice('--lesson='.length);
+      break;
+    }
+  }
+  if (raw === 'wave1') return Object.keys(WAVE1_ANCHOR_LESSONS);
+  if (raw === 'kt1') return Object.keys(WEIMAR_KT1_LESSONS);
+  if (raw === 'all') return Object.keys(ALL_LESSONS);
+  const ids = raw.split(',').map((s) => s.trim()).filter(Boolean);
+  for (const id of ids) {
+    if (!ALL_LESSONS[id]) {
+      throw new Error(`Unknown --lesson "${id}". Available: ${Object.keys(ALL_LESSONS).join(', ')}`);
+    }
+  }
+  return ids;
+}
+
+const GCP_PROJECT_ID = process.env.GCP_TTS_PROJECT || 'gen-lang-client-0414196479';
+const AUDIO_SAMPLE_RATE = 48000;
+
+const CLOUD_VOICE_MAP = {
+  yt_teacher_male: {
+    voice: 'en-GB-Chirp3-HD-Charon',
+    languageCode: 'en-GB',
+    rate: 1.02,
+    label: 'Lead British Teacher (Chirp 3: HD Charon)',
+  },
+  yt_examiner: {
+    voice: 'en-GB-Studio-B',
+    languageCode: 'en-GB',
+    rate: 1.04,
+    label: 'Senior Examiner Cut-In (Studio B)',
+  },
+};
 
 const SEO_MAP = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'youtube_seo_map.json'), 'utf8'));
-const SEO = SEO_MAP[UNIT_ID];
 const RIGHTS_DB = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'master_rights_database.json'), 'utf8'));
 
 const PALETTE = {
@@ -57,244 +92,16 @@ const PALETTE = {
   gold: '#D4AF37',
   brightGold: '#FBBF24',
   crimson: '#991B1B',
+  redBright: '#EF4444',
   emerald: '#059669',
+  emeraldBright: '#34D399',
   emeraldBg: '#0B241D',
 };
 
-// ---------------------------------------------------------------------------
-// PILOT SCRIPT: WEIMAR KT1.1 — THE ORIGINS OF THE REPUBLIC, 1918–1919
-// Strictly <= 4 bullets/slide, <= 8 words/bullet, 100% PD archival plates.
-// ---------------------------------------------------------------------------
-
-const PILOT_SEGMENTS = [
-  {
-    id: 'hook_stakes',
-    kind: 'split',
-    chapter: '00:00 Hook: Why Weimar Fractured From Week One',
-    voiceKey: 'yt_teacher_male',
-    style: 'urgent, crisp, authoritative 40-year-old UK History teacher opening a high-stakes GCSE revision session',
-    image: '/images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg',
-    credit: 'Berlin Pro-Government Lorry, Winter 1918–19 • U.S. NARA (Public Domain)',
-    tag: 'EXAM STAKES • 1HI0/31 & 8145',
-    heading: 'Weimar Origins (1918–19)',
-    zoomMode: 'in',
-    clauses: [
-      {
-        bullet: 'Two constitutional flaws decide 12 & 16-markers',
-        spoken:
-          'If you miss the two hidden flaws inside Germany’s nineteen-nineteen constitution, a Weimar twelve-mark or sixteen-mark question will cap you in Level Two.',
-      },
-    ],
-  },
-  {
-    id: 'hook_tension',
-    kind: 'split',
-    voiceKey: 'yt_teacher_male',
-    style: 'analytical, brisk UK History teacher challenging a common misconception with sharp diction',
-    image: '/images/upgraded/gcse-p3/weimar_l01_s4_weimar_constitution_1919.jpg',
-    credit: 'Weimar Constitution Draft & Signatures, Aug 1919 • Public Domain / CC0',
-    tag: 'THE HIDDEN TRAP',
-    heading: 'Why Weimar Looked Fragile',
-    zoomMode: 'out',
-    clauses: [
-      {
-        bullet: 'Looks democratic on paper',
-        spoken: 'Most revision notes blame Versailles alone for Weimar’s collapse.',
-      },
-      {
-        bullet: 'Wired to fracture from week one',
-        spoken:
-          'Yet Germany’s new democracy was already wired to fracture in its very first week—long before a single peace term was signed.',
-      },
-    ],
-  },
-  {
-    id: 'hook_roadmap',
-    kind: 'split',
-    voiceKey: 'yt_teacher_male',
-    style: 'energetic, brisk, clear UK History teacher laying out a tight 3-point revision roadmap',
-    image: '/images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg',
-    credit: 'Berlin Pro-Government Lorry, Winter 1918–19 • U.S. NARA (Public Domain)',
-    tag: '3-MINUTE ROADMAP',
-    heading: 'Three Exam Essentials',
-    zoomMode: 'in',
-    clauses: [
-      {
-        bullet: '1. Kiel Mutiny & Kaiser’s flight',
-        spoken: 'In the next three minutes, we’ll lock in three exam essentials: the Kiel Mutiny and abdication,',
-      },
-      {
-        bullet: '2. Armistice & Ebert-Groener Pact',
-        spoken: 'Ebert’s secret army deal,',
-      },
-      {
-        bullet: '3. PR & Article 48 flaws',
-        spoken: 'and the two constitutional traps examiners test every year.',
-      },
-    ],
-  },
-  {
-    id: 'slide_1_kiel',
-    kind: 'split',
-    chapter: 'Kiel Mutiny & the Kaiser’s Flight (Oct–Nov 1918)',
-    voiceKey: 'yt_teacher_male',
-    style: 'sombre, brisk UK History teacher explaining wartime starvation and revolution clearly, slowing slightly on Wilhelm the Second',
-    image: '/images/kiel_mutiny_1918.jpg',
-    credit: 'Mutiny of German Sailors at Kiel, Nov 1918 • Bundesarchiv (Public Domain)',
-    tag: 'OCT–NOV 1918',
-    heading: 'Kiel Mutiny & Collapse',
-    zoomMode: 'in',
-    clauses: [
-      {
-        bullet: 'British blockade starved over 750,000 civilians',
-        spoken: 'By late nineteen-eighteen, Britain’s naval blockade had starved over seven hundred and fifty thousand German civilians.',
-      },
-      {
-        bullet: 'Oct 1918: Kiel sailors refused suicide orders',
-        spoken: 'In October nineteen-eighteen, sailors at Kiel mutinied rather than sail into a hopeless final battle.',
-      },
-      {
-        bullet: 'Workers’ and soldiers’ councils seized German cities',
-        spoken: 'Armed workers’ and soldiers’ councils rapidly seized major ports and cities across Germany.',
-      },
-      {
-        bullet: '9 Nov: Kaiser Wilhelm II abdicated, fled',
-        spoken: 'With his generals refusing to fight, Kaiser Wilhelm the Second abdicated on the ninth of November and fled to Holland.',
-      },
-    ],
-  },
-  {
-    id: 'slide_2_armistice',
-    kind: 'split',
-    chapter: 'Armistice & the Ebert-Groener Pact (10–11 Nov 1918)',
-    voiceKey: 'yt_teacher_male',
-    style: 'measured, authoritative UK History teacher articulating Scheidemann and Ebert-Groener Pact cleanly',
-    image: '/images/weimar_nazi_germany/kt1/wng_l01_b2_compiegne_armistice_1918.jpg',
-    credit: 'Signing the Armistice at Compiègne, 11 Nov 1918 • Public Domain',
-    tag: '10–11 NOV 1918',
-    heading: 'Armistice & Army Pact',
-    zoomMode: 'out',
-    clauses: [
-      {
-        bullet: 'Scheidemann proclaimed Republic from Reichstag balcony',
-        spoken: 'To block a communist takeover, Philipp Scheidemann proclaimed a new German Republic from a Reichstag balcony.',
-      },
-      {
-        bullet: '11 Nov 1918: Ebert signed WWI Armistice',
-        spoken: 'Two days later, socialist leader Friedrich Ebert took power and signed the Armistice ending the First World War.',
-      },
-      {
-        bullet: 'Right-wing myth branded politicians “November Criminals”',
-        spoken: 'Army leaders shifted blame onto civilians, poisoning politics with the stab-in-the-back myth against the November Criminals.',
-      },
-      {
-        bullet: 'Ebert-Groener Pact kept old monarchist army',
-        spoken: 'In the secret Ebert-Groener Pact, the army backed Ebert against communists—only if he left old nationalist officers untouched.',
-      },
-    ],
-  },
-  {
-    id: 'slide_3_assembly',
-    kind: 'split',
-    chapter: 'Weimar National Assembly & Constitution (Jan–Aug 1919)',
-    voiceKey: 'yt_teacher_male',
-    style: 'engaging, crisp UK History teacher highlighting democratic strengths clearly',
-    image: '/images/weimar_assembly_1919.jpg',
-    credit: 'Opening Session of the National Assembly, Weimar 1919 • Bundesarchiv (Public Domain)',
-    tag: 'JAN–AUG 1919',
-    heading: 'Weimar’s Democratic Charter',
-    zoomMode: 'in',
-    clauses: [
-      {
-        bullet: 'Jan 1919: 83% voted, including all women',
-        spoken: 'In January nineteen-nineteen, eighty-three percent of Germans voted—giving women full equal voting rights for the first time.',
-      },
-      {
-        bullet: 'Assembly fled Berlin street violence to Weimar',
-        spoken: 'Because armed clashes shook Berlin, the new National Assembly met in the quiet town of Weimar.',
-      },
-      {
-        bullet: 'Aug 1919: President elected every 7 years',
-        spoken: 'Its August nineteen-nineteen constitution created an elected President every seven years to guard democracy.',
-      },
-      {
-        bullet: 'Chancellor needed majority support in Reichstag',
-        spoken: 'Meanwhile, the Chancellor ran daily government and needed majority backing inside the Reichstag.',
-      },
-    ],
-  },
-  {
-    id: 'slide_4_flaws',
-    kind: 'split',
-    chapter: 'Two Fatal Flaws: PR & Article 48',
-    voiceKey: 'yt_teacher_male',
-    style: 'focused, incisive UK History teacher emphasizing Proportional Representation and Article 48 sharply',
-    image: '/images/upgraded/gcse-p3/weimar_l01_s4_weimar_constitution_1919.jpg',
-    credit: 'Die Verfassung des Deutschen Reichs, 11 Aug 1919 • Public Domain / CC0',
-    tag: '11 AUG 1919',
-    heading: 'Two Fatal Flaws',
-    zoomMode: 'out',
-    clauses: [
-      {
-        bullet: 'Proportional Representation gave tiny parties seats',
-        spoken: 'First, Proportional Representation handed Reichstag seats to dozens of tiny, rival parties.',
-      },
-      {
-        bullet: 'Fragmented coalitions collapsed again and again',
-        spoken: 'No single party could govern alone, so fragile coalitions broke apart repeatedly during crises.',
-      },
-      {
-        bullet: 'Article 48 allowed rule by presidential decree',
-        spoken: 'Second, Article Forty-Eight let the President pass emergency laws by decree in a crisis.',
-      },
-      {
-        bullet: 'Emergency powers bypassed Reichstag during crises',
-        spoken: 'Overused, it trained Germans to accept one-man rule bypassing the elected Reichstag altogether.',
-      },
-    ],
-  },
-  {
-    id: 'examiner_trap',
-    kind: 'examiner',
-    chapter: 'Examiner Trap: Linking Flaws to Instability',
-    voiceKey: 'yt_examiner_female',
-    style: 'crisp, sharp, decisive UK senior GCSE History examiner delivering an urgent mark-scheme warning over silence',
-    image: '/images/weimar_nazi_germany/kt1/wng_l01_cameo_friedrich_ebert.jpg',
-    credit: 'Reich President Friedrich Ebert • Library of Congress (Public Domain)',
-    tag: 'EXAMINER TRAP • EDEXCEL & AQA',
-    heading: 'Don’t Just Describe Laws',
-    zoomMode: 'in',
-    pureSilence: true,
-    clauses: [
-      {
-        bullet: 'Trap: listing Article 48 without explaining impact',
-        spoken: 'Examiner Trap. Students constantly describe Proportional Representation and Article Forty-Eight without explaining their political impact.',
-      },
-      {
-        bullet: 'Link PR directly to weak coalition governments',
-        spoken: 'To hit Level Four, link Proportional Representation directly to weak, short-lived coalitions,',
-      },
-      {
-        bullet: 'Link Article 48 to bypassing Reichstag democracy',
-        spoken: 'and show how Article Forty-Eight normalized bypassing parliamentary democracy.',
-      },
-    ],
-  },
-  {
-    id: 'recall_check',
-    kind: 'recall',
-    chapter: '5-Second Active Recall Check',
-    question: 'Name the two structural flaws in the August 1919 Weimar Constitution—and one consequence of each.',
-    answer: 'Proportional Representation & Article 48',
-    feedback: 'PR forced fragile, collapsing coalitions; Article 48 allowed emergency rule by decree, bypassing the Reichstag.',
-    pureSilence: true,
-  },
-  {
-    id: 'endcard',
-    kind: 'endcard',
-    pureSilence: true,
-  },
-];
+const EDGE_VOICE_MAP = {
+  yt_teacher_male: { voice: 'en-GB-RyanNeural', rate: '-6%' },
+  yt_examiner: { voice: 'en-GB-SoniaNeural', rate: '+4%' },
+};
 
 // ---------------------------------------------------------------------------
 // HELPERS & STRICT SPEC GATES
@@ -346,9 +153,9 @@ function resolvePublicImage(relUrl) {
   return full;
 }
 
-function lookupStrictPdRights(relUrl) {
+function lookupStrictPdRights(unitId, relUrl) {
   const base = path.basename(relUrl);
-  const allSources = RIGHTS_DB.units?.[UNIT_ID]?.sources || [];
+  const allSources = RIGHTS_DB.units?.[unitId]?.sources || [];
   let rec = allSources.find((s) => JSON.stringify(s).includes(base));
   if (!rec) {
     for (const u of Object.values(RIGHTS_DB.units || {})) {
@@ -362,103 +169,194 @@ function lookupStrictPdRights(relUrl) {
     throw new Error(`Image "${base}" is NOT cleared for commercial use (${rs})`);
   }
   if (/BY-SA/i.test(rs)) {
-    throw new Error(`Image "${base}" carries ShareAlike (${rs}) — excluded from v3 YouTube Pilot`);
+    throw new Error(`Image "${base}" carries ShareAlike (${rs}) — excluded from v3.2 YouTube`);
   }
   return rec;
 }
 
-function validateSpecGates() {
+function assertNoCharterDrift(label, text) {
+  if (/\bcharter\b/i.test(String(text || ''))) {
+    throw new Error(`Terminology drift detected ("Charter") in ${label}: "${String(text).slice(0, 120)}"`);
+  }
+}
+
+function scanObjectForCharterDrift(prefix, val) {
+  if (typeof val === 'string') {
+    assertNoCharterDrift(prefix, val);
+  } else if (Array.isArray(val)) {
+    val.forEach((v, idx) => scanObjectForCharterDrift(`${prefix}[${idx}]`, v));
+  } else if (val && typeof val === 'object') {
+    for (const [k, v] of Object.entries(val)) {
+      if (k === 'image' || k === 'id' || k === 'visualMode' || k === 'voiceKey') continue;
+      scanObjectForCharterDrift(`${prefix}.${k}`, v);
+    }
+  }
+}
+
+function validateSpecGates(lesson) {
+  assertNoCharterDrift(`${lesson.id}.examQuestion`, lesson.examQuestion);
+  assertNoCharterDrift(`${lesson.id}.headerTitle`, lesson.headerTitle);
+  assertNoCharterDrift(`${lesson.id}.youtubeTitle`, lesson.youtubeTitle);
+  assertNoCharterDrift(`${lesson.id}.youtubeDescriptionLead`, lesson.youtubeDescriptionLead);
+  assertNoCharterDrift(`${lesson.id}.pinnedComment`, lesson.pinnedComment);
+  for (const b of lesson.breadcrumbs || []) {
+    assertNoCharterDrift(`${lesson.id}.breadcrumb[${b.id}]`, b.label);
+  }
   const seenImages = new Map();
-  for (const seg of PILOT_SEGMENTS) {
+  for (const seg of lesson.segments) {
+    scanObjectForCharterDrift(`${lesson.id}.${seg.id}`, seg);
+    if (seg.image) {
+      if (seenImages.has(seg.image)) {
+        throw new Error(`Duplicate slide image in "${lesson.id}" (${seg.id}): ${seg.image}`);
+      }
+      resolvePublicImage(seg.image);
+      const rec = lookupStrictPdRights(lesson.unitId, seg.image);
+      seenImages.set(seg.image, rec);
+    }
     if (!seg.clauses) continue;
     if (seg.clauses.length > 4) {
-      throw new Error(`Slide "${seg.id}" exceeds max 4 bullets (${seg.clauses.length})`);
+      throw new Error(`Slide "${lesson.id}.${seg.id}" exceeds max 4 bullets (${seg.clauses.length})`);
     }
     for (const cl of seg.clauses) {
       const wc = String(cl.bullet || '').trim().split(/\s+/).filter(Boolean).length;
       if (wc > 8) {
-        throw new Error(`Bullet in "${seg.id}" exceeds 8 words (${wc}w): "${cl.bullet}"`);
+        throw new Error(`Bullet in "${lesson.id}.${seg.id}" exceeds 8 words (${wc}w): "${cl.bullet}"`);
       }
     }
-    if (seg.image) {
-      resolvePublicImage(seg.image);
-      const rec = lookupStrictPdRights(seg.image);
-      seenImages.set(seg.image, rec);
+    const hLines = wrapLines(seg.heading, 20, 2);
+    const divY = 260 + hLines.length * 66 - 20;
+    const bLens = seg.clauses.map((cl) => wrapLines(cl.bullet, 24, 3).length);
+    const totalBLines = bLens.reduce((a, b) => a + b, 0);
+    const gap = totalBLines >= 9 ? 20 : 28;
+    let cursorY = divY + 60;
+    for (const len of bLens) cursorY += len * 50 + gap;
+    if (cursorY > 978) {
+      throw new Error(`Pre-flight right-panel bullet overflow on "${lesson.id}.${seg.id}" (cursorY=${cursorY} > 978)`);
     }
   }
-  console.log(`✅ Spec Gates Passed: all bullets <= 8 words, <= 4 bullets/slide, ${seenImages.size} 100% PD/CC0 plates (0 CC BY-SA).`);
+  if (lesson.thumb?.image) {
+    resolvePublicImage(lesson.thumb.image);
+    lookupStrictPdRights(lesson.unitId, lesson.thumb.image);
+  }
+  console.log(`✅ Spec Gates Passed [${lesson.id}]: all bullets <= 8 words, <= 4 bullets/slide, 0 "Charter" drift, ${seenImages.size} unique PD/CC-BY-4.0 plates (0 CC BY-SA).`);
   return seenImages;
 }
 
 // ---------------------------------------------------------------------------
-// GEMINI 3.8 FLASH TTS SYNTHESIS & WPM CALIBRATION
+// TTS SYNTHESIS: GOOGLE CLOUD TTS (CHIRP 3: HD + STUDIO) OR FREE EDGE FALLBACK
 // ---------------------------------------------------------------------------
 
-async function synthesizeRawWav(apiKey, voiceId, text, style, outWavPath) {
+let cachedGcpToken = null;
+
+function resolveGcpAccessToken(forceRefresh = false) {
+  if (!forceRefresh && cachedGcpToken) return cachedGcpToken;
+  if (!forceRefresh && process.env.GCP_TTS_ACCESS_TOKEN) {
+    cachedGcpToken = process.env.GCP_TTS_ACCESS_TOKEN.trim();
+    return cachedGcpToken;
+  }
+  const tok = execSync('gcloud auth print-access-token', { encoding: 'utf8' }).trim();
+  if (!tok) throw new Error('gcloud auth print-access-token returned an empty token');
+  cachedGcpToken = tok;
+  return tok;
+}
+
+function isTtsCacheValid(rawWav, metaPath, expectedMeta) {
+  if (!fs.existsSync(rawWav) || !fs.existsSync(metaPath)) return false;
+  try {
+    const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+    return (
+      meta.text === expectedMeta.text &&
+      meta.voice === expectedMeta.voice &&
+      meta.rate === expectedMeta.rate &&
+      meta.sampleRateHertz === expectedMeta.sampleRateHertz
+    );
+  } catch {
+    return false;
+  }
+}
+
+async function synthesizeCloudTtsRawWav(voiceCfg, text, outWavPath) {
+  let forceRefresh = false;
   for (let attempt = 1; attempt <= 5; attempt++) {
-    const res = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
+    const token = resolveGcpAccessToken(forceRefresh);
+    forceRefresh = false;
+    const res = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
       method: 'POST',
       headers: {
-        'x-goog-api-key': apiKey,
+        Authorization: `Bearer ${token}`,
+        'X-Goog-User-Project': GCP_PROJECT_ID,
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        model: 'gemini-3.8-flash-tts',
-        store: false,
-        input: [
-          {
-            type: 'user_input',
-            content: [
-              {
-                type: 'text',
-                text,
-                annotations: [{ type: 'speech_metadata', style }],
-              },
-            ],
-          },
-        ],
-        response_format: { type: 'audio' },
-        generation_config: {
-          speech_config: [{ voice: voiceId }],
+        input: { text },
+        voice: {
+          languageCode: voiceCfg.languageCode,
+          name: voiceCfg.voice,
+        },
+        audioConfig: {
+          audioEncoding: 'LINEAR16',
+          speakingRate: voiceCfg.rate,
+          sampleRateHertz: AUDIO_SAMPLE_RATE,
         },
       }),
     });
 
     if (res.ok) {
       const json = await res.json();
-      const audioPart = (json.steps || [])
-        .filter((s) => s.type === 'model_output')
-        .flatMap((s) => s.content || [])
-        .filter((c) => c.type === 'audio')
-        .pop();
-      if (!audioPart?.data) throw new Error('Empty audio payload from Gemini TTS');
-      fs.writeFileSync(outWavPath, Buffer.from(audioPart.data, 'base64'));
+      if (!json?.audioContent) throw new Error('Empty audioContent payload from Google Cloud TTS');
+      const buf = Buffer.from(json.audioContent, 'base64');
+      if (buf.length < 44 || buf.subarray(0, 4).toString('ascii') !== 'RIFF') {
+        throw new Error(`Invalid LINEAR16 WAV payload from Google Cloud TTS (${buf.length} bytes)`);
+      }
+      fs.writeFileSync(outWavPath, buf);
       return;
     }
 
     const errText = await res.text();
+    if (res.status === 401 && attempt < 5) {
+      console.warn(`  [Cloud TTS Retry ${attempt}/5] HTTP 401 — refreshing gcloud access token...`);
+      forceRefresh = true;
+      continue;
+    }
     if ((res.status === 429 || res.status >= 500) && attempt < 5) {
-      const waitMs = 6000 * attempt;
-      console.warn(`  [TTS Retry ${attempt}/5] HTTP ${res.status}, waiting ${waitMs / 1000}s...`);
+      const waitMs = 3000 * attempt;
+      console.warn(`  [Cloud TTS Retry ${attempt}/5] HTTP ${res.status}, waiting ${waitMs / 1000}s...`);
       await new Promise((r) => setTimeout(r, waitMs));
       continue;
     }
-    throw new Error(`Gemini TTS HTTP ${res.status}: ${errText.slice(0, 300)}`);
+    throw new Error(`Google Cloud TTS HTTP ${res.status}: ${errText.slice(0, 400)}`);
   }
+}
+
+function synthesizeEdgeRawWav(voiceCfg, text, outWavPath) {
+  if (!fs.existsSync(VENV_PYTHON)) {
+    throw new Error(`Missing Python venv for Edge TTS preview: ${VENV_PYTHON}`);
+  }
+  const tmpMp3 = outWavPath.replace(/\.wav$/, '.edge.mp3');
+  const pyCode = [
+    'import asyncio, sys, edge_tts',
+    'async def run():',
+    '    comm = edge_tts.Communicate(sys.argv[1], sys.argv[2], rate=sys.argv[3])',
+    '    await comm.save(sys.argv[4])',
+    'asyncio.run(run())',
+  ].join('\n');
+
+  execFileSync(VENV_PYTHON, ['-c', pyCode, text, voiceCfg.voice, voiceCfg.rate, tmpMp3], { stdio: 'inherit' });
+  runFfmpeg(['-i', tmpMp3, '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le', outWavPath]);
+  if (fs.existsSync(tmpMp3)) fs.unlinkSync(tmpMp3);
 }
 
 function calibrateSpeechWav(rawWav, outWav, spokenText, isLastOnSlide) {
   const trimmedWav = rawWav.replace(/\.raw\.wav$/, '.trim.wav');
   runFfmpeg([
     '-i', rawWav,
-    '-af', 'silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_threshold=-42dB',
-    '-ar', '44100', '-ac', '2',
+    '-af', 'silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_duration=0.18:stop_threshold=-42dB:stop_silence=0.06',
+    '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le',
     trimmedWav,
   ]);
   let speechDur = getDuration(trimmedWav);
   if (speechDur < 0.4) {
-    // Fallback if silence trim was too aggressive
-    fs.copyFileSync(rawWav, trimmedWav);
+    runFfmpeg(['-i', rawWav, '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le', trimmedWav]);
     speechDur = getDuration(trimmedWav);
   }
   const words = String(spokenText).trim().split(/\s+/).filter(Boolean).length;
@@ -466,14 +364,14 @@ function calibrateSpeechWav(rawWav, outWav, spokenText, isLastOnSlide) {
 
   let tempo = 1.0;
   if (rawWpm < 158) {
-    tempo = Math.min(1.18, 165 / Math.max(80, rawWpm));
-  } else if (rawWpm > 180) {
-    tempo = Math.max(0.92, 170 / rawWpm);
+    tempo = Math.min(1.18, 166 / Math.max(80, rawWpm));
+  } else if (rawWpm > 176) {
+    tempo = Math.max(0.84, 168 / rawWpm);
   }
 
-  const padSec = isLastOnSlide ? 0.35 : 0.18;
-  const filter = `atempo=${tempo.toFixed(3)},loudnorm=I=-14:TP=-1.5:LRA=11,apad=pad_dur=${padSec}`;
-  runFfmpeg(['-i', trimmedWav, '-af', filter, '-ar', '44100', '-ac', '2', outWav]);
+  const padSec = isLastOnSlide ? 0.42 : 0.22;
+  const filter = `aformat=sample_fmts=fltp:sample_rates=${AUDIO_SAMPLE_RATE}:channel_layouts=stereo,highpass=f=80,atempo=${tempo.toFixed(3)},loudnorm=I=-14:TP=-1.5:LRA=11,apad=pad_dur=${padSec}`;
+  runFfmpeg(['-i', trimmedWav, '-af', filter, '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le', outWav]);
   const finalDur = getDuration(outWav);
   const effWpm = (words / Math.max(0.4, finalDur - padSec)) * 60;
   if (fs.existsSync(trimmedWav)) fs.unlinkSync(trimmedWav);
@@ -481,29 +379,8 @@ function calibrateSpeechWav(rawWav, outWav, spokenText, isLastOnSlide) {
 }
 
 // ---------------------------------------------------------------------------
-// JITTER-FREE 30FPS KEN BURNS + TRANSPARENT SPLIT-SCREEN COMPOSITING
+// SHARED UI CHROME: CREST & PERSISTENT TOP NOTE-TAKING BREADCRUMBS
 // ---------------------------------------------------------------------------
-
-async function buildPreScaled2xPlate(imgPath, targetW, targetH, outPng) {
-  const W2 = targetW * 2;
-  const H2 = targetH * 2;
-  const blurredBg = await sharp(imgPath)
-    .resize(W2, H2, { fit: 'cover', position: 'centre' })
-    .blur(26)
-    .modulate({ brightness: 0.32, saturation: 0.65 })
-    .png()
-    .toBuffer();
-
-  const fg = await sharp(imgPath)
-    .resize(W2, H2, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
-    .png()
-    .toBuffer();
-
-  await sharp(blurredBg)
-    .composite([{ input: fg, left: 0, top: 0 }])
-    .png({ compressionLevel: 5 })
-    .toFile(outPng);
-}
 
 function crestMarkup(x, y, scale) {
   return `
@@ -518,11 +395,494 @@ function crestMarkup(x, y, scale) {
   </g>`;
 }
 
+function buildBreadcrumbsSvg(breadcrumbs, activeStep) {
+  // Aligns cleanly above the Right Notes Panel (x=1088..1872, total 784px)
+  const pillW = 188;
+  const gap = 10;
+  const startX = 1088;
+  return breadcrumbs.map((b) => {
+    const idx = b.id - 1;
+    const x = startX + idx * (pillW + gap);
+    const isActive = b.id === activeStep;
+    const isDone = activeStep > 0 && b.id < activeStep;
+    const fill = isActive ? '#FBBF24' : isDone ? '#0F2E24' : '#111827';
+    const stroke = isActive ? '#FEF3C7' : isDone ? '#34D399' : '#334155';
+    const textFill = isActive ? '#0F172A' : isDone ? '#6EE7B7' : '#64748B';
+    const prefix = isDone ? '✓ ' : '';
+    return `
+      <rect x="${x}" y="28" width="${pillW}" height="42" rx="21" fill="${fill}" stroke="${stroke}" stroke-width="2"/>
+      <text x="${x + pillW / 2}" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="14.5" font-weight="900" letter-spacing="0.4" fill="${textFill}">${escXml(prefix + b.label)}</text>`;
+  }).join('\n');
+}
+
+async function buildPhotoInsetBuffer(relUrl, w, h, position = 'centre') {
+  const abs = resolvePublicImage(relUrl);
+  const meta = await sharp(abs).metadata();
+  const srcAspect = (meta.width && meta.height) ? meta.width / meta.height : 1;
+  const targetAspect = w / h;
+
+  let imgBuf;
+  // Prevent severe portrait/vertical cropping inside ultra-wide inset banners
+  if (srcAspect < targetAspect * 0.65) {
+    const bgBuf = await sharp(abs)
+      .resize(w, h, { fit: 'cover', position: 'centre' })
+      .blur(18)
+      .modulate({ brightness: 0.38 })
+      .png()
+      .toBuffer();
+    const fgBuf = await sharp(abs)
+      .resize(w, Math.max(40, h - 10), {
+        fit: 'contain',
+        background: { r: 0, g: 0, b: 0, alpha: 0 },
+      })
+      .png()
+      .toBuffer();
+    imgBuf = await sharp(bgBuf)
+      .composite([{ input: fgBuf, gravity: 'centre' }])
+      .png()
+      .toBuffer();
+  } else {
+    imgBuf = await sharp(abs)
+      .resize(w, h, { fit: 'cover', position })
+      .png()
+      .toBuffer();
+  }
+
+  // Apply crisp rounded mask
+  const maskSvg = `<svg width="${w}" height="${h}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="${w}" height="${h}" rx="12" ry="12" fill="#ffffff"/></svg>`;
+  return sharp(imgBuf)
+    .composite([{ input: Buffer.from(maskSvg), blend: 'dest-in' }])
+    .png()
+    .toBuffer();
+}
+
+// ---------------------------------------------------------------------------
+// LEFT 55% CAVIGLIOLI DUAL-CODING DIAGRAMS (ZERO RANDOM PHOTO CIRCLES!)
+// All coordinates stay strictly inside Left Box (x=48..1056, y=108..944)
+// ---------------------------------------------------------------------------
+
 /**
- * Renders an RGBA 1920x1080 overlay with a 100% transparent cutout at (48, 108, 1008, 880)
- * so the smooth 30fps Ken Burns video underneath shines through unobstructed.
+ * 00:00 HOOK: Actual 12-Mark Exam Question FIRST + 3-Pillar Note Map + clean archival banner
  */
-async function renderSplitOverlayPng(seg, visibleBulletCount, progressPct, outPng) {
+function buildHookExamMapSvg(lesson, seg, visibleStep) {
+  const stemLines = wrapLines(lesson.examQuestion, 48, 3);
+  const stemSvg = stemLines
+    .map((line, i) => `<text x="104" y="${252 + i * 44}" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" font-style="italic" fill="#FFFFFF">${escXml(line)}</text>`)
+    .join('\n');
+
+  const showPillars = visibleStep >= 3;
+  const showTrapBanner = visibleStep >= 2;
+  const pillars = seg.pillars || [];
+
+  const pillarsSvg = pillars
+    .map((p, idx) => {
+      const px = 80 + idx * 320;
+      const op = showPillars ? 1 : 0.28;
+      return `
+        <g opacity="${op}">
+          <rect x="${px}" y="688" width="304" height="226" rx="16" fill="${p.bg}" stroke="${p.col}" stroke-width="${showPillars ? 3.5 : 2}"/>
+          <circle cx="${px + 42}" cy="734" r="22" fill="${p.col}"/>
+          <text x="${px + 42}" y="742" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="900" fill="#0F172A">${p.num}</text>
+          <text x="${px + 78}" y="742" font-family="Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="0.8" fill="#FFFFFF">${escXml(p.title)}</text>
+          <line x1="${px + 20}" y1="774" x2="${px + 284}" y2="774" stroke="${p.col}" stroke-opacity="0.4" stroke-width="2"/>
+          ${wrapLines(p.sub, 20, 3)
+            .map((l, li) => `<text x="${px + 22}" y="${814 + li * 34}" font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#E2E8F0">${escXml(l)}</text>`)
+            .join('\n')}
+        </g>`;
+    })
+    .join('\n');
+
+  const mythBanner = showTrapBanner
+    ? `<rect x="80" y="616" width="944" height="50" rx="12" fill="#450A0A" stroke="#EF4444" stroke-width="2"/>
+       <text x="552" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="18.5" font-weight="900" letter-spacing="0.6" fill="#FECACA">${escXml(seg.mythBannerText)}</text>`
+    : `<rect x="80" y="616" width="944" height="50" rx="12" fill="#131C2E" stroke="#334155" stroke-width="2"/>
+       <text x="552" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="19.5" font-weight="700" fill="#94A3B8">${escXml(seg.preMythBannerText)}</text>`;
+
+  return {
+    insetSpec: { x: 80, y: 390, w: 944, h: 204, position: seg.insetPosition || 'centre' },
+    svg: `
+      <g>
+        <rect x="48" y="108" width="1008" height="880" rx="12" fill="#0D1320"/>
+        <!-- Top 12-Mark Exam Question Card -->
+        <rect x="80" y="136" width="944" height="232" rx="18" fill="#182238" stroke="#FBBF24" stroke-width="4"/>
+        <rect x="104" y="158" width="590" height="40" rx="20" fill="#991B1B" stroke="#FBBF24" stroke-width="2"/>
+        <text x="399" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="1.6" fill="#FEF3C7">GCSE EXAM QUESTION  •  EDEXCEL &amp; AQA</text>
+        ${stemSvg}
+
+        <!-- Crisp gold frame around archival banner (composited cleanly via sharp) -->
+        <rect x="78" y="388" width="948" height="208" rx="14" fill="none" stroke="#D4AF37" stroke-width="3"/>
+
+        ${mythBanner}
+        ${pillarsSvg}
+      </g>`,
+  };
+}
+
+/**
+ * 4-Step Caviglioli Causal Domino Chain + Right Archival Inset & 12-Mark Link
+ */
+function buildCaviglioliDominoSvg(seg, visibleStep) {
+  const steps = seg.dominoSteps || [];
+
+  const cardX = 76;
+  const cardW = 604;
+  const cardH = 148;
+  const gapY = 26;
+  const startY = 226;
+
+  const dominoSvg = steps
+    .map((s, idx) => {
+      const y = startY + idx * (cardH + gapY);
+      const isLit = idx < visibleStep;
+      const isCurrent = idx === visibleStep - 1;
+      const stroke = isLit ? s.col : '#253145';
+      const bg = isLit ? s.fill : '#111827';
+      const titleCol = isLit ? '#FFFFFF' : '#64748B';
+      const detailCol = isLit ? '#E2E8F0' : '#475569';
+
+      const arrowSvg =
+        idx < steps.length - 1
+          ? `<line x1="${cardX + 46}" y1="${y + cardH}" x2="${cardX + 46}" y2="${y + cardH + gapY - 6}" stroke="${isLit ? s.col : '#334155'}" stroke-width="5"/>
+             <polygon points="${cardX + 46},${y + cardH + gapY} ${cardX + 36},${y + cardH + gapY - 12} ${cardX + 56},${y + cardH + gapY - 12}" fill="${isLit ? s.col : '#334155'}"/>`
+          : '';
+
+      return `
+        <g>
+          <rect x="${cardX}" y="${y}" width="${cardW}" height="${cardH}" rx="16" fill="${bg}" stroke="${stroke}" stroke-width="${isCurrent ? 4.5 : 2.5}"/>
+          <circle cx="${cardX + 46}" cy="${y + 44}" r="24" fill="${isLit ? s.col : '#1E293B'}"/>
+          <text x="${cardX + 46}" y="${y + 52}" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="${isLit ? '#0F172A' : '#64748B'}">${s.num}</text>
+          <rect x="${cardX + 86}" y="${y + 24}" width="176" height="30" rx="15" fill="${isLit ? '#0F172A' : '#1E293B'}" stroke="${stroke}" stroke-width="1.5"/>
+          <text x="${cardX + 174}" y="${y + 45}" text-anchor="middle" font-family="Arial, sans-serif" font-size="14.5" font-weight="900" letter-spacing="1" fill="${isLit ? s.col : '#64748B'}">${escXml(s.badge)}</text>
+          <text x="${cardX + 86}" y="${y + 88}" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="${titleCol}">${escXml(s.title)}</text>
+          <text x="${cardX + 86}" y="${y + 122}" font-family="Arial, sans-serif" font-size="18.5" font-weight="600" fill="${detailCol}">${escXml(s.detail)}</text>
+          ${arrowSvg}
+        </g>`;
+    })
+    .join('\n');
+
+  const linkLines = (seg.linkLines || []).slice(0, 4);
+  const linkSvg = linkLines
+    .map((line, i) => {
+      const y = 738 + i * 32 + (i === 3 ? 4 : 0);
+      const size = i === 3 ? 22 : 24;
+      const weight = i === 3 ? 700 : 800;
+      const fill = visibleStep >= 4 ? (i === 3 ? '#FDE68A' : '#FFFFFF') : i === 3 ? '#475569' : '#64748B';
+      return `<text x="726" y="${y}" font-family="Arial, sans-serif" font-size="${size}" font-weight="${weight}" fill="${fill}">${escXml(line)}</text>`;
+    })
+    .join('\n');
+
+  return {
+    insetSpec: { x: 706, y: 244, w: 320, h: 256, position: seg.insetPosition || 'centre' },
+    svg: `
+      <g>
+        <rect x="48" y="108" width="1008" height="880" rx="12" fill="#0D1320"/>
+        <line x1="48" y1="206" x2="1056" y2="206" stroke="#1E293B" stroke-width="1.5"/>
+        <text x="76" y="150" font-family="Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="2.2" fill="#FBBF24">${escXml(seg.diagramEyebrow)}</text>
+        <text x="76" y="188" font-family="Arial, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">${escXml(seg.diagramTitle)}</text>
+
+        ${dominoSvg}
+
+        <!-- Right Archival Evidence Box (clean un-circled photo + caption + instability link) -->
+        <rect x="704" y="242" width="324" height="260" rx="14" fill="none" stroke="#D4AF37" stroke-width="3"/>
+        <rect x="704" y="514" width="324" height="114" rx="12" fill="#131B2E" stroke="#334155" stroke-width="2"/>
+        <text x="722" y="544" font-family="Arial, sans-serif" font-size="15" font-weight="900" letter-spacing="1.2" fill="#FBBF24">ARCHIVE EVIDENCE</text>
+        <text x="722" y="576" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#E2E8F0">${escXml(seg.insetTitle)}</text>
+        <text x="722" y="604" font-family="Arial, sans-serif" font-size="17" font-weight="500" fill="#94A3B8">${escXml(seg.insetMeta)}</text>
+
+        <rect x="704" y="652" width="324" height="244" rx="16" fill="${visibleStep >= 4 ? '#331118' : '#111827'}" stroke="${visibleStep >= 4 ? '#EF4444' : '#334155'}" stroke-width="3"/>
+        <text x="726" y="694" font-family="Arial, sans-serif" font-size="16" font-weight="900" letter-spacing="1.4" fill="${visibleStep >= 4 ? '#FCA5A5' : '#64748B'}">${escXml(seg.linkHeading || 'LINK TO 12-MARK QUESTION')}</text>
+        ${linkSvg}
+      </g>`,
+  };
+}
+
+/**
+ * Caviglioli Two-Way Deal / Clash Diagram + Clean Archival Inset & 3 Top Beats
+ */
+function buildCaviglioliClashSvg(seg, visibleStep) {
+  const showBeat1 = visibleStep >= 1;
+  const showBeat2 = visibleStep >= 2;
+  const showBeat3 = visibleStep >= 3;
+  const showClash = visibleStep >= 4;
+  const beatFlags = [showBeat1, showBeat2, showBeat3];
+  const beatY = [238, 300, 362];
+  const beatH = [50, 50, 58];
+  const beatTextY = [270, 332, 398];
+
+  const beatsSvg = (seg.topBeats || [])
+    .slice(0, 3)
+    .map((b, i) => {
+      const lit = beatFlags[i];
+      return `
+        <rect x="456" y="${beatY[i]}" width="550" height="${beatH[i]}" rx="10" fill="${lit ? b.bg : '#0F172A'}" stroke="${lit ? b.stroke : '#1E293B'}" stroke-width="${lit && b.bold ? 3 : 2}"/>
+        <text x="476" y="${beatTextY[i]}" font-family="Arial, sans-serif" font-size="21" font-weight="${b.bold ? '900' : '800'}" fill="${lit ? b.col : '#64748B'}">${escXml(b.text)}</text>`;
+    })
+    .join('\n');
+
+  const lc = seg.leftCard;
+  const rc = seg.rightCard;
+  const centerLines = seg.centerLabel || ['SECRET', 'DEAL'];
+
+  return {
+    insetSpec: { x: 76, y: 222, w: 332, h: 214, position: seg.insetPosition || 'centre' },
+    svg: `
+      <g>
+        <rect x="48" y="108" width="1008" height="880" rx="12" fill="#0D1320"/>
+        <line x1="48" y1="206" x2="1056" y2="206" stroke="#1E293B" stroke-width="1.5"/>
+        <text x="76" y="150" font-family="Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="2.2" fill="#38BDF8">${escXml(seg.diagramEyebrow)}</text>
+        <text x="76" y="188" font-family="Arial, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">${escXml(seg.diagramTitle)}</text>
+
+        <!-- Top Left: Clean Archival Inset -->
+        <rect x="74" y="220" width="336" height="218" rx="14" fill="none" stroke="#D4AF37" stroke-width="3"/>
+
+        <!-- Top Right: 3-Beat Progression Box -->
+        <rect x="434" y="220" width="594" height="218" rx="16" fill="#131B2E" stroke="#334155" stroke-width="2.5"/>
+        ${beatsSvg}
+
+        <!-- Bottom Half: TWO-WAY CLASH / TRADE-OFF PANEL -->
+        <rect x="76" y="464" width="952" height="456" rx="18" fill="${showClash ? '#12192A' : '#0F1522'}" stroke="${showClash ? '#FBBF24' : '#253145'}" stroke-width="${showClash ? 4 : 2}"/>
+        <rect x="242" y="482" width="620" height="40" rx="20" fill="${showClash ? '#D97706' : '#1E293B'}"/>
+        <text x="552" y="509" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="900" letter-spacing="1.2" fill="${showClash ? '#FFFFFF' : '#64748B'}">${escXml(seg.clashBanner)}</text>
+
+        <!-- Left Party Card -->
+        <rect x="104" y="544" width="384" height="252" rx="16" fill="${showClash ? '#0E243B' : '#111827'}" stroke="${showClash ? '#38BDF8' : '#334155'}" stroke-width="3"/>
+        <text x="128" y="586" font-family="Arial, sans-serif" font-size="16" font-weight="900" letter-spacing="1.4" fill="${showClash ? '#38BDF8' : '#64748B'}">${escXml(lc.eyebrow)}</text>
+        <text x="128" y="624" font-family="Arial, sans-serif" font-size="29" font-weight="800" fill="${showClash ? '#FFFFFF' : '#64748B'}">${escXml(lc.title)}</text>
+        <text x="128" y="668" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="${showClash ? '#BAE6FD' : '#475569'}">${escXml(lc.verb)}</text>
+        ${(lc.lines || []).slice(0, 3).map((l, i) => `<text x="128" y="${704 + i * 32}" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="${showClash ? '#E2E8F0' : '#475569'}">${escXml(l)}</text>`).join('\n')}
+
+        <!-- Center Exchange Arrows -->
+        <text x="552" y="662" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="900" fill="${showClash ? '#FBBF24' : '#334155'}">⇄</text>
+        <text x="552" y="700" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="900" letter-spacing="1" fill="${showClash ? '#FDE68A' : '#475569'}">${escXml(centerLines[0] || '')}</text>
+        <text x="552" y="722" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="900" letter-spacing="1" fill="${showClash ? '#FDE68A' : '#475569'}">${escXml(centerLines[1] || '')}</text>
+
+        <!-- Right Party Card -->
+        <rect x="616" y="544" width="384" height="252" rx="16" fill="${showClash ? '#2E1117' : '#111827'}" stroke="${showClash ? '#F87171' : '#334155'}" stroke-width="3"/>
+        <text x="640" y="586" font-family="Arial, sans-serif" font-size="16" font-weight="900" letter-spacing="1.4" fill="${showClash ? '#FCA5A5' : '#64748B'}">${escXml(rc.eyebrow)}</text>
+        <text x="640" y="624" font-family="Arial, sans-serif" font-size="29" font-weight="800" fill="${showClash ? '#FFFFFF' : '#64748B'}">${escXml(rc.title)}</text>
+        <text x="640" y="668" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="${showClash ? '#FECACA' : '#475569'}">${escXml(rc.verb)}</text>
+        ${(rc.lines || []).slice(0, 3).map((l, i) => `<text x="640" y="${704 + i * 32}" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="${showClash ? '#E2E8F0' : '#475569'}">${escXml(l)}</text>`).join('\n')}
+
+        <!-- Outcome Bar -->
+        <rect x="104" y="822" width="896" height="72" rx="14" fill="${showClash ? '#450A0A' : '#111827'}" stroke="${showClash ? '#EF4444' : '#1E293B'}" stroke-width="2.5"/>
+        <text x="552" y="866" text-anchor="middle" font-family="Arial, sans-serif" font-size="18.5" font-weight="900" letter-spacing="0.4" fill="${showClash ? '#FEF2F2' : '#475569'}">${escXml(seg.outcomeBar)}</text>
+      </g>`,
+  };
+}
+
+/**
+ * Hero Stat + Context Callout + Clean Archival Inset + Dual Split Comparison Card
+ */
+function buildCaviglioliStatSplitSvg(seg, visibleStep) {
+  const showStat = visibleStep >= 1;
+  const showWhy = visibleStep >= 2;
+  const showLeft = visibleStep >= 3;
+  const showRight = visibleStep >= 4;
+
+  const statFontSize = seg.statFontSize || 80;
+  const statY = 286 + Math.round(statFontSize * 0.48);
+  const ls = seg.leftSplit;
+  const rs = seg.rightSplit;
+
+  return {
+    insetSpec: { x: 564, y: 224, w: 460, h: 288, position: seg.insetPosition || 'centre' },
+    svg: `
+      <g>
+        <rect x="48" y="108" width="1008" height="880" rx="12" fill="#0D1320"/>
+        <line x1="48" y1="206" x2="1056" y2="206" stroke="#1E293B" stroke-width="1.5"/>
+        <text x="76" y="150" font-family="Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="2.2" fill="#34D399">${escXml(seg.diagramEyebrow)}</text>
+        <text x="76" y="188" font-family="Arial, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">${escXml(seg.diagramTitle)}</text>
+
+        <!-- Top Left: Hero Stat Card (Clause 1) + Context Callout (Clause 2) -->
+        <rect x="76" y="224" width="462" height="162" rx="16" fill="${showStat ? '#0B2B22' : '#111827'}" stroke="${showStat ? '#34D399' : '#334155'}" stroke-width="3.5"/>
+        <text x="96" y="${statY}" font-family="Arial, sans-serif" font-size="${statFontSize}" font-weight="900" fill="${showStat ? '#34D399' : '#475569'}">${escXml(seg.statBig)}</text>
+        <text x="306" y="274" font-family="Arial, sans-serif" font-size="20" font-weight="900" fill="${showStat ? '#FFFFFF' : '#64748B'}">${escXml(seg.statTitle)}</text>
+        ${(seg.statLines || []).slice(0, 3).map((l, i) => `<text x="306" y="${308 + i * 28}" font-family="Arial, sans-serif" font-size="19" font-weight="600" fill="${showStat ? '#A7F3D0' : '#475569'}">${escXml(l)}</text>`).join('\n')}
+
+        <rect x="76" y="404" width="462" height="110" rx="16" fill="${showWhy ? '#262012' : '#111827'}" stroke="${showWhy ? '#FBBF24' : '#334155'}" stroke-width="3"/>
+        <text x="102" y="444" font-family="Arial, sans-serif" font-size="16.5" font-weight="900" letter-spacing="1.2" fill="${showWhy ? '#FBBF24' : '#64748B'}">${escXml(seg.whyTitle)}</text>
+        <text x="102" y="482" font-family="Arial, sans-serif" font-size="19.5" font-weight="700" fill="${showWhy ? '#FFFFFF' : '#475569'}">${escXml(seg.whyBody)}</text>
+
+        <!-- Top Right: Clean Un-Circled Archival Inset -->
+        <rect x="562" y="222" width="464" height="292" rx="14" fill="none" stroke="#D4AF37" stroke-width="3"/>
+
+        <!-- Bottom: Dual Split Card -->
+        <rect x="76" y="544" width="950" height="370" rx="18" fill="#111827" stroke="#334155" stroke-width="2.5"/>
+        <text x="551" y="588" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="1.8" fill="#FBBF24">${escXml(seg.splitBanner)}</text>
+
+        <!-- Left Split Card -->
+        <rect x="104" y="612" width="424" height="272" rx="16" fill="${showLeft ? '#172554' : '#0F172A'}" stroke="${showLeft ? '#60A5FA' : '#1E293B'}" stroke-width="${showLeft ? 4 : 2}"/>
+        <rect x="128" y="636" width="248" height="34" rx="17" fill="${showLeft ? '#2563EB' : '#1E293B'}"/>
+        <text x="252" y="659" text-anchor="middle" font-family="Arial, sans-serif" font-size="15.5" font-weight="900" fill="#FFFFFF">${escXml(ls.badge)}</text>
+        <text x="128" y="714" font-family="Arial, sans-serif" font-size="31" font-weight="800" fill="${showLeft ? '#FFFFFF' : '#64748B'}">${escXml(ls.title)}</text>
+        ${(ls.bullets || []).slice(0, 3).map((b, i) => `<text x="128" y="${758 + i * 36}" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="${showLeft ? '#DBEAFE' : '#475569'}">${escXml(b)}</text>`).join('\n')}
+
+        <!-- Balance Icon -->
+        <text x="551" y="762" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="${showRight ? '#FBBF24' : '#334155'}">⇄</text>
+
+        <!-- Right Split Card -->
+        <rect x="574" y="612" width="424" height="272" rx="16" fill="${showRight ? '#1F2937' : '#0F172A'}" stroke="${showRight ? '#FBBF24' : '#1E293B'}" stroke-width="${showRight ? 4 : 2}"/>
+        <rect x="598" y="636" width="268" height="34" rx="17" fill="${showRight ? '#D97706' : '#1E293B'}"/>
+        <text x="732" y="659" text-anchor="middle" font-family="Arial, sans-serif" font-size="15.5" font-weight="900" fill="#FFFFFF">${escXml(rs.badge)}</text>
+        <text x="598" y="714" font-family="Arial, sans-serif" font-size="31" font-weight="800" fill="${showRight ? '#FFFFFF' : '#64748B'}">${escXml(rs.title)}</text>
+        ${(rs.bullets || []).slice(0, 3).map((b, i) => `<text x="598" y="${758 + i * 36}" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="${showRight ? '#FEF3C7' : '#475569'}">${escXml(b)}</text>`).join('\n')}
+      </g>`,
+  };
+}
+
+/**
+ * SLIDE 4: Hub Caviglioli Dual-Coding Constitutional Pyramid (Progressive PR splinter + Article 48 bypass)
+ */
+function buildCaviglioliPyramidSvg(visibleStep) {
+  const prActive = visibleStep >= 1;
+  const fractureActive = visibleStep >= 2;
+  const art48Active = visibleStep >= 3;
+  const bypassActive = visibleStep >= 4;
+
+  const topStroke = art48Active ? '#EF4444' : '#334155';
+  const topFill = art48Active ? '#3B1117' : '#141B29';
+  const midStroke = prActive ? '#FBBF24' : '#334155';
+  const midFill = prActive ? '#262012' : '#141B29';
+  const baseStroke = '#38BDF8';
+  const baseFill = '#0F2238';
+
+  const splinterSvg = fractureActive
+    ? `
+      <g>
+        <rect x="238" y="554" width="580" height="44" rx="10" fill="#18120B" stroke="#FBBF24" stroke-width="2"/>
+        <rect x="248" y="562" width="104" height="28" rx="5" fill="#DC2626"/><text x="300" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">SPD</text>
+        <rect x="358" y="562" width="80" height="28" rx="5" fill="#2563EB"/><text x="398" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">ZP</text>
+        <rect x="444" y="562" width="76" height="28" rx="5" fill="#7C3AED"/><text x="482" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">DDP</text>
+        <rect x="526" y="562" width="70" height="28" rx="5" fill="#D97706"/><text x="561" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">DVP</text>
+        <rect x="602" y="562" width="78" height="28" rx="5" fill="#475569"/><text x="641" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">DNVP</text>
+        <rect x="686" y="562" width="60" height="28" rx="5" fill="#991B1B"/><text x="716" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">KPD</text>
+        <rect x="752" y="562" width="56" height="28" rx="5" fill="#64748B"/><text x="780" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">+20</text>
+      </g>
+      <rect x="238" y="610" width="580" height="36" rx="18" fill="#FBBF24"/>
+      <text x="528" y="634" text-anchor="middle" font-family="Arial, sans-serif" font-size="16.5" font-weight="900" letter-spacing="0.8" fill="#0F172A">NO SINGLE MAJORITY → COLLAPSING COALITIONS</text>
+    `
+    : `<text x="528" y="576" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#CBD5E1">1 seat per 60,000 votes → dozens of rival parties</text>`;
+
+  const bypassSvg = bypassActive
+    ? `
+      <g>
+        <path d="M 832 330 L 952 330 L 952 762 L 906 762" fill="none" stroke="#EF4444" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <polygon points="890,762 914,746 914,778" fill="#EF4444"/>
+        <rect x="868" y="458" width="166" height="148" rx="14" fill="#7F1D1D" stroke="#FCA5A5" stroke-width="3"/>
+        <text x="951" y="494" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="900" fill="#FEF2F2">ARTICLE 48</text>
+        <text x="951" y="524" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#FDE68A">BYPASSES</text>
+        <text x="951" y="552" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#FDE68A">REICHSTAG</text>
+        <text x="951" y="584" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FECACA">Rule by Decree</text>
+      </g>
+    `
+    : '';
+
+  return {
+    insetSpec: null,
+    svg: `
+      <g>
+        <rect x="48" y="108" width="1008" height="880" rx="12" fill="#0D1320"/>
+        <line x1="48" y1="218" x2="1056" y2="218" stroke="#1E293B" stroke-width="1.5"/>
+
+        <text x="84" y="156" font-family="Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="2.4" fill="#FBBF24">CONSTITUTIONAL HIERARCHY  •  AUGUST 1919</text>
+        <text x="84" y="198" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">How Two Built-In Clauses Undermined Democracy</text>
+
+        <path d="M 136 790 L 136 330 L 234 330" fill="none" stroke="#38BDF8" stroke-width="5" stroke-dasharray="10 7"/>
+        <polygon points="248,330 226,318 226,342" fill="#38BDF8"/>
+        <rect x="68" y="492" width="132" height="96" rx="12" fill="#0C2438" stroke="#38BDF8" stroke-width="2"/>
+        <text x="134" y="528" text-anchor="middle" font-family="Arial, sans-serif" font-size="16.5" font-weight="800" fill="#BAE6FD">UNIVERSAL</text>
+        <text x="134" y="552" text-anchor="middle" font-family="Arial, sans-serif" font-size="16.5" font-weight="800" fill="#BAE6FD">VOTES FLOW</text>
+        <text x="134" y="576" text-anchor="middle" font-family="Arial, sans-serif" font-size="16.5" font-weight="800" fill="#38BDF8">UPWARD ↑</text>
+
+        <rect x="256" y="248" width="568" height="162" rx="18" fill="${topFill}" stroke="${topStroke}" stroke-width="${art48Active ? 5 : 3}"/>
+        <rect x="282" y="268" width="268" height="34" rx="17" fill="${art48Active ? '#DC2626' : '#334155'}"/>
+        <text x="416" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="16.5" font-weight="900" letter-spacing="1.1" fill="#FFFFFF">FLAW 2: ARTICLE 48</text>
+        <text x="282" y="344" font-family="Arial, sans-serif" font-size="33" font-weight="800" fill="${art48Active ? '#FFFFFF' : '#94A3B8'}">Reich President (7-Year Term)</text>
+        <text x="282" y="384" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="${art48Active ? '#FECACA' : '#64748B'}">Directly elected; emergency decree powers in crises</text>
+
+        <line x1="528" y1="410" x2="528" y2="446" stroke="#64748B" stroke-width="4"/>
+
+        <rect x="212" y="448" width="632" height="214" rx="18" fill="${midFill}" stroke="${midStroke}" stroke-width="${prActive ? 5 : 3}"/>
+        <rect x="238" y="468" width="468" height="34" rx="17" fill="${prActive ? '#D97706' : '#334155'}"/>
+        <text x="472" y="491" text-anchor="middle" font-family="Arial, sans-serif" font-size="16.5" font-weight="900" letter-spacing="1" fill="#FFFFFF">FLAW 1: PROPORTIONAL REPRESENTATION</text>
+        <text x="238" y="538" font-family="Arial, sans-serif" font-size="31" font-weight="800" fill="${prActive ? '#FFFFFF' : '#94A3B8'}">Reichstag Deputies &amp; Coalitions</text>
+        ${splinterSvg}
+
+        <line x1="528" y1="662" x2="528" y2="700" stroke="#38BDF8" stroke-width="4"/>
+
+        <rect x="170" y="702" width="716" height="148" rx="18" fill="${baseFill}" stroke="${baseStroke}" stroke-width="3"/>
+        <rect x="198" y="722" width="256" height="32" rx="16" fill="#0284C7"/>
+        <text x="326" y="744" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="900" letter-spacing="1.1" fill="#FFFFFF">UNIVERSAL SUFFRAGE</text>
+        <text x="198" y="792" font-family="Arial, sans-serif" font-size="31" font-weight="800" fill="#FFFFFF">All German Citizens Aged 20 &amp; Over</text>
+        <text x="198" y="828" font-family="Arial, sans-serif" font-size="20.5" font-weight="600" fill="#BAE6FD">Equal men &amp; women’s vote • secret ballot • guaranteed rights</text>
+
+        ${bypassSvg}
+      </g>`,
+  };
+}
+
+/**
+ * SLIDE 5: Full-Circle Grade 4 Trap vs Grade 9 Upgrade Mark-Scheme Diagnostic Card
+ */
+function buildGradeCompareSvg(seg, visibleStep) {
+  const showG4 = visibleStep >= 1;
+  const showG9P1 = visibleStep >= 2;
+  const showG9P2 = visibleStep >= 3;
+
+  const stemLines = wrapLines(seg.examStem, 54, 2);
+  const stemSvg = stemLines
+    .map((line, i) => `<text x="104" y="${238 + i * 38}" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" font-style="italic" fill="#FEF3C7">${escXml(line)}</text>`)
+    .join('\n');
+
+  const g4Lines = wrapLines(`“${seg.grade4Text}”`, 50, 3);
+  const g4Svg = g4Lines
+    .map((line, i) => `<text x="108" y="${418 + i * 38}" font-family="Arial, sans-serif" font-size="28" font-weight="600" fill="#FECACA">${escXml(line)}</text>`)
+    .join('\n');
+
+  const g9Text = showG9P2 ? `“${seg.grade9Part1} ${seg.grade9Part2}”` : `“${seg.grade9Part1} …”`;
+  const g9Lines = wrapLines(g9Text, 49, 4);
+  const g9Svg = g9Lines
+    .map((line, i) => `<text x="108" y="${688 + i * 38}" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ECFDF5">${escXml(line)}</text>`)
+    .join('\n');
+
+  return {
+    insetSpec: null,
+    svg: `
+      <g>
+        <rect x="48" y="108" width="1008" height="880" rx="12" fill="#160A0D"/>
+
+        <rect x="80" y="136" width="944" height="162" rx="16" fill="#231216" stroke="#D4AF37" stroke-width="2.5"/>
+        <rect x="104" y="156" width="564" height="36" rx="18" fill="#991B1B" stroke="#FBBF24" stroke-width="1.5"/>
+        <text x="386" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="900" letter-spacing="1.6" fill="#FEF3C7">ANSWERING TODAY’S 12-MARK QUESTION</text>
+        ${stemSvg}
+
+        <g opacity="${showG4 ? 1 : 0.25}">
+          <rect x="80" y="318" width="944" height="244" rx="18" fill="#2B0E14" stroke="#EF4444" stroke-width="4"/>
+          <rect x="108" y="338" width="376" height="38" rx="19" fill="#DC2626"/>
+          <text x="296" y="364" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="900" letter-spacing="1.4" fill="#FFFFFF">✕  GRADE 4 TRAP (LEVEL 2)</text>
+          ${g4Svg}
+          <rect x="108" y="506" width="888" height="40" rx="10" fill="#450A0A" stroke="#EF4444" stroke-width="1.5"/>
+          <text x="552" y="533" text-anchor="middle" font-family="Arial, sans-serif" font-size="19.5" font-weight="900" letter-spacing="1" fill="#FCA5A5">✕  ${escXml(seg.grade4Verdict)}</text>
+        </g>
+
+        <g opacity="${showG9P1 ? 1 : 0.16}">
+          <rect x="80" y="582" width="944" height="340" rx="18" fill="#09241B" stroke="${showG9P1 ? '#34D399' : '#1E3A32'}" stroke-width="4"/>
+          <rect x="108" y="606" width="424" height="40" rx="20" fill="#059669"/>
+          <text x="320" y="633" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="1.4" fill="#FFFFFF">✓  GRADE 9 UPGRADE (LEVEL 4)</text>
+          ${showG9P1 ? g9Svg : `<text x="108" y="704" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#6EE7B7">Watch how to turn description into Level 4 causation…</text>`}
+          ${showG9P2
+            ? `<rect x="108" y="858" width="888" height="44" rx="10" fill="#064E3B" stroke="#34D399" stroke-width="2"/>
+               <text x="552" y="887" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="1" fill="#A7F3D0">✓  ${escXml(seg.grade9Verdict)}</text>`
+            : ''}
+        </g>
+      </g>`,
+  };
+}
+
+/**
+ * Renders a complete 1920x1080 V3.2 split-screen frame (Caviglioli diagram + optional clean archival inset + Right Notes Panel).
+ */
+async function renderSplitFramePng({ lesson, seo, seg, visibleBulletCount, progressPct, outPng }) {
   const W = 1920;
   const H = 1080;
   const isExaminer = seg.kind === 'examiner';
@@ -531,82 +891,152 @@ async function renderSplitOverlayPng(seg, visibleBulletCount, progressPct, outPn
   const accent = isExaminer ? '#FBBF24' : PALETTE.gold;
   const pillBg = isExaminer ? '#991B1B' : '#1E293B';
 
-  const headingLines = wrapLines(seg.heading, 21, 2);
+  const headingLines = wrapLines(seg.heading, 20, 2);
   const headingSvg = headingLines
     .map(
       (line, i) =>
-        `<text x="1124" y="${262 + i * 68}" font-family="Arial, 'Segoe UI', sans-serif" font-size="60" font-weight="800" fill="${PALETTE.text}">${escXml(line)}</text>`
+        `<text x="1124" y="${260 + i * 66}" font-family="Arial, 'Segoe UI', sans-serif" font-size="60" font-weight="800" fill="${PALETTE.text}">${escXml(line)}</text>`
     )
     .join('\n');
 
-  const divY = 262 + headingLines.length * 68 - 22;
-  let bulletCursorY = divY + 64;
+  const divY = 260 + headingLines.length * 66 - 20;
+
+  const bulletSpecs = [];
+  let totalBulletLines = 0;
+  for (let i = 0; i < Math.min(visibleBulletCount, seg.clauses.length); i++) {
+    const bLines = wrapLines(seg.clauses[i].bullet, 24, 3);
+    bulletSpecs.push({ idx: i, lines: bLines });
+    totalBulletLines += bLines.length;
+  }
+
+  const lineStep = 50;
+  const bulletGap = totalBulletLines >= 9 ? 20 : 28;
+  let bulletCursorY = divY + 60;
   const bulletsSvgParts = [];
 
-  for (let i = 0; i < seg.clauses.length; i++) {
-    if (i >= visibleBulletCount) break;
-    const isLatest = i === visibleBulletCount - 1;
-    const bText = seg.clauses[i].bullet;
-    const bLines = wrapLines(bText, 28, 3);
+  for (const bs of bulletSpecs) {
+    const isLatest = bs.idx === visibleBulletCount - 1;
     const bulletFill = isLatest ? '#FFFFFF' : '#CBD5E1';
     const dotFill = isLatest ? '#FBBF24' : '#64748B';
 
     bulletsSvgParts.push(`<circle cx="1138" cy="${bulletCursorY - 14}" r="9" fill="${dotFill}"/>`);
-    bLines.forEach((line, li) => {
+    bs.lines.forEach((line, li) => {
       bulletsSvgParts.push(
-        `<text x="1166" y="${bulletCursorY + li * 52}" font-family="Arial, 'Segoe UI', sans-serif" font-size="45" font-weight="${isLatest ? '700' : '600'}" fill="${bulletFill}">${escXml(line)}</text>`
+        `<text x="1166" y="${bulletCursorY + li * lineStep}" font-family="Arial, 'Segoe UI', sans-serif" font-size="45" font-weight="${isLatest ? '700' : '600'}" fill="${bulletFill}">${escXml(line)}</text>`
       );
     });
-    bulletCursorY += bLines.length * 52 + 28;
+    bulletCursorY += bs.lines.length * lineStep + bulletGap;
+  }
+
+  if (bulletCursorY > 978) {
+    throw new Error(`Right-panel bullet overflow on "${seg.id}" (cursorY=${bulletCursorY} > 978)`);
   }
 
   const barW = Math.max(24, Math.round(W * Math.min(1, Math.max(0, progressPct))));
 
-  // Draw surrounding opaque regions ONLY (never a full-screen background rect!)
-  // Cutout is x=48..1056, y=108..988 (width=1008, height=880).
-  const svg = `
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
-    <!-- Top bar (0..108) -->
-    <rect x="0" y="0" width="${W}" height="108" fill="${bg}"/>
-    <!-- Bottom bar (988..1080) -->
-    <rect x="0" y="988" width="${W}" height="92" fill="${bg}"/>
-    <!-- Left margin (0..48, 108..988) -->
-    <rect x="0" y="108" width="48" height="880" fill="${bg}"/>
-    <!-- Right zone (1056..1920, 108..988) -->
-    <rect x="1056" y="108" width="864" height="880" fill="${bg}"/>
+  let leftSpec = { insetSpec: null, svg: '' };
+  if (seg.visualMode === 'hook_exam_map') leftSpec = buildHookExamMapSvg(lesson, seg, visibleBulletCount);
+  else if (seg.visualMode === 'caviglioli_domino') leftSpec = buildCaviglioliDominoSvg(seg, visibleBulletCount);
+  else if (seg.visualMode === 'caviglioli_clash') leftSpec = buildCaviglioliClashSvg(seg, visibleBulletCount);
+  else if (seg.visualMode === 'caviglioli_stat_split' || seg.visualMode === 'caviglioli_constitution') {
+    leftSpec = buildCaviglioliStatSplitSvg(seg, visibleBulletCount);
+  } else if (seg.visualMode === 'caviglioli_pyramid') leftSpec = buildCaviglioliPyramidSvg(visibleBulletCount);
+  else if (seg.visualMode === 'grade_compare') leftSpec = buildGradeCompareSvg(seg, visibleBulletCount);
 
-    <!-- Top header content -->
+  const tagText = String(seg.tag || '');
+  const tagPillW = Math.min(712, Math.max(360, Math.round(tagText.length * 15.5 + 64)));
+  const tagTextX = Math.round(1124 + tagPillW / 2);
+
+  const baseSvg = `
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
+    <rect width="${W}" height="${H}" fill="${bg}"/>
+
+    <!-- Top header + persistent 4-step note-taking breadcrumbs -->
     ${crestMarkup(36, 12, 0.36)}
-    <text x="122" y="44" font-family="Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="2.5" fill="${accent}">${escXml(SEO.boardBadge)}</text>
-    <text x="122" y="80" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="${PALETTE.text}">KT 1.1: The Origins of the Republic, 1918–1919</text>
-    <text x="1872" y="64" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="${PALETTE.muted}">historyrevisionhub.co.uk</text>
+    <text x="122" y="42" font-family="Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="2.4" fill="${accent}">${escXml(seo.boardBadge)}</text>
+    <text x="122" y="78" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="${PALETTE.text}">${escXml(lesson.headerTitle)}</text>
+    ${buildBreadcrumbsSvg(lesson.breadcrumbs, seg.crumbStep || 0)}
     <rect x="0" y="96" width="${W}" height="2" fill="${accent}" fill-opacity="0.5"/>
 
-    <!-- Subtle archival caption strip overlapping bottom 42px of left window -->
-    <rect x="48" y="944" width="1008" height="44" fill="#090D16" fill-opacity="0.86"/>
-    <text x="66" y="973" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#E2E8F0">${escXml(seg.credit || '')}</text>
+    <!-- Left 55% Caviglioli Diagram -->
+    ${leftSpec.svg}
 
-    <!-- Hollow gold border around 55% Left Visual Window -->
+    <!-- Credit strip along bottom of Left Frame -->
+    <rect x="48" y="944" width="1008" height="44" fill="#090D16" fill-opacity="0.9"/>
+    <text x="66" y="973" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="#CBD5E1">${escXml(seg.credit || '')}</text>
+
+    <!-- Hollow gold frame border around Left 55% Visual Window -->
     <rect x="48" y="108" width="1008" height="880" rx="12" fill="none" stroke="${accent}" stroke-width="4"/>
 
-    <!-- 45% Right Notes Panel (x=1088, w=784, y=108, h=880) -->
+    <!-- 45% Right Notes Panel -->
     <rect x="1088" y="108" width="784" height="880" rx="16" fill="${panelBg}" stroke="${isExaminer ? '#FBBF24' : '#334155'}" stroke-width="3"/>
 
-    <!-- Date / Mode Pill -->
-    <rect x="1124" y="136" width="520" height="48" rx="24" fill="${pillBg}" stroke="${accent}" stroke-width="2"/>
-    <text x="1384" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#FEF3C7">${escXml(seg.tag)}</text>
+    <!-- Note Heading Tag Pill -->
+    <rect x="1124" y="136" width="${tagPillW}" height="48" rx="24" fill="${pillBg}" stroke="${accent}" stroke-width="2"/>
+    <text x="${tagTextX}" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="22.5" font-weight="800" letter-spacing="1.6" fill="#FEF3C7">${escXml(tagText)}</text>
 
     ${headingSvg}
     <rect x="1124" y="${divY}" width="712" height="4" rx="2" fill="${accent}" fill-opacity="0.75"/>
     ${bulletsSvgParts.join('\n')}
 
-    <!-- Bottom footer & progress -->
-    <text x="48" y="1032" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="${PALETTE.muted}">${isExaminer ? 'EXAMINER MARK-SCHEME INTERVENTION • PURE AUDIO FOCUS' : 'PAUSE TO COPY REVISION NOTES • SOFT CAPTIONS AVAILABLE [CC]'}</text>
+    <!-- Bottom footer & progress bar -->
+    <text x="48" y="1032" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="${PALETTE.muted}">${escXml(seg.noteSectionLabel || 'PAUSE TO COPY REVISION NOTES')}  •  historyrevisionhub.co.uk</text>
     <rect x="0" y="1070" width="${W}" height="10" fill="#090E1C"/>
     <rect x="0" y="1070" width="${barW}" height="10" fill="${accent}"/>
   </svg>`;
 
-  await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPng);
+  if (leftSpec.insetSpec && seg.image) {
+    const { x, y, w, h, position } = leftSpec.insetSpec;
+    const insetBuf = await buildPhotoInsetBuffer(seg.image, w, h, position || 'centre');
+    await sharp(Buffer.from(baseSvg))
+      .composite([{ input: insetBuf, left: x, top: y }])
+      .png({ compressionLevel: 6 })
+      .toFile(outPng);
+  } else {
+    await sharp(Buffer.from(baseSvg)).png({ compressionLevel: 6 }).toFile(outPng);
+  }
+}
+
+function encodeStaticFadeSegment(frames, outMp4, fadeSec = 0.25) {
+  if (!frames.length) return;
+  if (frames.length === 1 || fadeSec <= 0) {
+    runFfmpeg([
+      '-loop', '1', '-framerate', '30', '-t', frames[0].dur.toFixed(3), '-i', frames[0].png,
+      '-vf', 'format=yuv420p',
+      '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1',
+      '-r', '30', '-g', '30', '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-crf', '20', '-an',
+      outMp4,
+    ]);
+    return;
+  }
+
+  const args = [];
+  for (let i = 0; i < frames.length; i++) {
+    const isLast = i === frames.length - 1;
+    const fDur = Math.min(fadeSec, frames[i].dur * 0.35, !isLast ? frames[i + 1].dur * 0.35 : fadeSec);
+    const inDur = isLast ? frames[i].dur : frames[i].dur + fDur;
+    args.push('-loop', '1', '-framerate', '30', '-t', inDur.toFixed(3), '-i', frames[i].png);
+  }
+
+  const filterParts = [];
+  let accOffset = 0;
+  let prevLabel = '[0:v]';
+  for (let i = 1; i < frames.length; i++) {
+    const fDur = Math.min(fadeSec, frames[i - 1].dur * 0.35, frames[i].dur * 0.35);
+    accOffset += frames[i - 1].dur;
+    const outLabel = i === frames.length - 1 ? '[vout]' : `[x${i}]`;
+    filterParts.push(`${prevLabel}[${i}:v]xfade=transition=fade:duration=${fDur.toFixed(3)}:offset=${accOffset.toFixed(3)}${outLabel}`);
+    prevLabel = outLabel;
+  }
+
+  args.push(
+    '-filter_complex', filterParts.join(';') + ';[vout]format=yuv420p[vf]',
+    '-map', '[vf]',
+    '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1',
+    '-r', '30', '-g', '30', '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-crf', '20', '-an',
+    outMp4
+  );
+  runFfmpeg(args);
 }
 
 async function renderRecallPng({ question, countNum, outPng }) {
@@ -632,9 +1062,10 @@ async function renderRecallPng({ question, countNum, outPng }) {
   await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPng);
 }
 
-async function renderAnswerPng({ answer, feedback, outPng }) {
+async function renderAnswerPng({ answer, feedback, unitUrl, outPng }) {
   const W = 1920;
   const H = 1080;
+  const displayUrl = String(unitUrl || 'https://historyrevisionhub.co.uk/').replace(/^https?:\/\//, '');
   const ansLines = wrapLines(answer, 32, 2);
   const fbLines = wrapLines(feedback, 42, 3);
   const ansSvg = ansLines
@@ -653,49 +1084,49 @@ async function renderAnswerPng({ answer, feedback, outPng }) {
     ${ansSvg}
     <rect x="260" y="546" width="1400" height="4" fill="#34D399" fill-opacity="0.45"/>
     ${fbSvg}
-    <text x="960" y="922" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#6EE7B7">20-Question Quiz &amp; Workbook at historyrevisionhub.co.uk/weimar-nazi-germany/</text>
+    <text x="960" y="922" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#6EE7B7">20-Question Quiz &amp; Workbook at ${escXml(displayUrl)}</text>
   </svg>`;
   await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPng);
 }
 
-async function renderEndCardPng(outPng) {
+async function renderEndCardPng(lesson, seo, outPng) {
   const W = 1920;
   const H = 1080;
+  const displayUrl = String(seo?.unitUrl || 'https://historyrevisionhub.co.uk/').replace(/^https?:\/\//, '');
+  const endcardSub = lesson.endcardSub || 'Full quizzes, primary sources & printable workbooks';
+  const endcardBoard = lesson.endcardBoard || 'GCSE Edexcel & AQA Course';
   const svg = `
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
     <rect width="${W}" height="${H}" fill="${PALETTE.bg}"/>
     <rect x="110" y="84" width="1700" height="912" rx="28" fill="${PALETTE.panel}" stroke="${PALETTE.gold}" stroke-width="4"/>
     ${crestMarkup(888, 128, 0.72)}
     <text x="960" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="56" font-weight="800" fill="#FFFFFF">The History Revision Hub</text>
-    <text x="960" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="600" fill="#CBD5E1">Full Weimar quizzes, primary sources &amp; printable workbooks</text>
+    <text x="960" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="600" fill="#CBD5E1">${escXml(endcardSub)}</text>
     <rect x="520" y="426" width="880" height="72" rx="36" fill="${PALETTE.brightGold}"/>
-    <text x="960" y="473" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="900" fill="#0F172A">historyrevisionhub.co.uk/weimar-nazi-germany/</text>
+    <text x="960" y="473" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="900" fill="#0F172A">${escXml(displayUrl)}</text>
 
     <rect x="220" y="556" width="600" height="320" rx="22" fill="#1E293B" fill-opacity="0.45" stroke="${PALETTE.gold}" stroke-width="2.5" stroke-dasharray="14 10"/>
-    <text x="520" y="708" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#FDE68A">NEXT: KT 1.2 CHALLENGES</text>
-    <text x="520" y="748" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#94A3B8">Coups &amp; 1923 Hyperinflation</text>
+    <text x="520" y="708" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#FDE68A">${escXml(lesson.nextCardTitle)}</text>
+    <text x="520" y="748" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#94A3B8">${escXml(lesson.nextCardSub)}</text>
 
     <rect x="1100" y="556" width="600" height="320" rx="22" fill="#1E293B" fill-opacity="0.45" stroke="${PALETTE.gold}" stroke-width="2.5" stroke-dasharray="14 10"/>
     <text x="1400" y="708" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#FDE68A">SUBSCRIBE &amp; REVISE</text>
-    <text x="1400" y="748" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#94A3B8">GCSE Edexcel &amp; AQA Course</text>
+    <text x="1400" y="748" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#94A3B8">${escXml(endcardBoard)}</text>
   </svg>`;
   await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outPng);
 }
 
-/**
- * 1280x720 Thumbnail obeying Deep Research CTR rules:
- *  - Max 4 words ("WEIMAR ORIGINS / IN 3 MINS")
- *  - Ultra-bold sans-serif Impact/Arial Black >= 120px height
- *  - 4px dark stroke + drop shadow
- *  - Stark yellow/navy contrast + iconic Berlin 1918 photograph
- */
-async function renderV3Thumbnail(outPath, squintPath) {
+async function renderV3Thumbnail(thumb, outPath, squintPath) {
   const W = 1280;
   const H = 720;
-  const heroPath = resolvePublicImage('/images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg');
+  const heroPath = resolvePublicImage(thumb.image);
+
+  const badgeStr = String(thumb.badge || 'IN 3 MINS');
+  const badgeFont = badgeStr.length >= 10 ? 96 : 122;
+  const badgeY = badgeStr.length >= 10 ? 610 : 620;
 
   const rightHero = await sharp(heroPath)
-    .resize(W, H, { fit: 'cover', position: 'right' })
+    .resize(W, H, { fit: 'cover', position: thumb.position || 'right' })
     .modulate({ brightness: 1.06, saturation: 1.08 })
     .png()
     .toBuffer();
@@ -716,16 +1147,14 @@ async function renderV3Thumbnail(outPath, squintPath) {
     <rect width="${W}" height="${H}" fill="url(#v3ThGrad)"/>
     <rect x="14" y="14" width="1252" height="692" rx="16" fill="none" stroke="#FBBF24" stroke-width="8"/>
 
-    <!-- Top Badge (clean sans-serif) -->
     <rect x="48" y="48" width="380" height="58" rx="10" fill="#991B1B" stroke="#FBBF24" stroke-width="3"/>
     <text x="238" y="87" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="28" font-weight="900" letter-spacing="1.5" fill="#FFFFFF">GCSE HISTORY 2027</text>
 
-    <!-- 4 WORDS MAX, >= 120px ULTRA-BOLD SANS-SERIF -->
     <g filter="url(#v3Shadow)">
-      <text x="48" y="302" font-family="Impact, Arial Black, sans-serif" font-size="136" font-weight="900" letter-spacing="1" fill="#FFFFFF" stroke="#000000" stroke-width="5" paint-order="stroke">WEIMAR</text>
-      <text x="48" y="454" font-family="Impact, Arial Black, sans-serif" font-size="136" font-weight="900" letter-spacing="1" fill="#FFFFFF" stroke="#000000" stroke-width="5" paint-order="stroke">ORIGINS</text>
+      <text x="48" y="302" font-family="Impact, Arial Black, sans-serif" font-size="136" font-weight="900" letter-spacing="1" fill="#FFFFFF" stroke="#000000" stroke-width="5" paint-order="stroke">${escXml(thumb.line1)}</text>
+      <text x="48" y="454" font-family="Impact, Arial Black, sans-serif" font-size="136" font-weight="900" letter-spacing="1" fill="#FFFFFF" stroke="#000000" stroke-width="5" paint-order="stroke">${escXml(thumb.line2)}</text>
       <rect x="48" y="502" width="486" height="148" rx="16" fill="#FBBF24" stroke="#000000" stroke-width="4"/>
-      <text x="291" y="620" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="122" font-weight="900" letter-spacing="2" fill="#090D16">IN 3 MINS</text>
+      <text x="291" y="${badgeY}" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="${badgeFont}" font-weight="900" letter-spacing="2" fill="#090D16">${escXml(badgeStr)}</text>
     </g>
   </svg>`;
 
@@ -753,18 +1182,104 @@ function formatSrtTime(sec) {
   return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')},${String(ms).padStart(3, '0')}`;
 }
 
+function wrapAllLines(text, maxChars = 42) {
+  const words = String(text || '').trim().split(/\s+/).filter(Boolean);
+  const lines = [];
+  let cur = '';
+  for (const w of words) {
+    if (!cur) cur = w;
+    else if ((cur + ' ' + w).length <= maxChars) cur += ' ' + w;
+    else {
+      lines.push(cur);
+      cur = w;
+    }
+  }
+  if (cur) lines.push(cur);
+  return lines;
+}
+
+function splitCueForSrt(cue, maxCharsPerLine = 42, maxLinesPerCue = 2) {
+  const fullLines = wrapAllLines(cue.text, maxCharsPerLine);
+  if (fullLines.length <= maxLinesPerCue) {
+    return [{ start: cue.start, end: cue.end, text: fullLines.join('\n') }];
+  }
+
+  const words = String(cue.text || '').trim().split(/\s+/).filter(Boolean);
+  const chunkCount = Math.ceil(fullLines.length / maxLinesPerCue);
+  const targetChars = Math.ceil(String(cue.text || '').length / chunkCount);
+  const chunks = [];
+  let curWords = [];
+
+  for (let i = 0; i < words.length; i++) {
+    curWords.push(words[i]);
+    const curStr = curWords.join(' ');
+    const remainingChunks = chunkCount - chunks.length;
+    const remainingWords = words.length - 1 - i;
+    const wrappedLen = wrapAllLines(curStr, maxCharsPerLine).length;
+    if (wrappedLen > maxLinesPerCue && curWords.length > 1) {
+      const popped = curWords.pop();
+      chunks.push(curWords.join(' '));
+      curWords = [popped];
+    } else if (
+      remainingChunks > 1 &&
+      remainingWords >= remainingChunks - 1 &&
+      curStr.length >= targetChars &&
+      wrappedLen <= maxLinesPerCue
+    ) {
+      chunks.push(curStr);
+      curWords = [];
+    }
+  }
+
+  if (curWords.length) {
+    const tailLines = wrapAllLines(curWords.join(' '), maxCharsPerLine);
+    for (let k = 0; k < tailLines.length; k += maxLinesPerCue) {
+      chunks.push(tailLines.slice(k, k + maxLinesPerCue).join(' '));
+    }
+  }
+
+  const totalChars = chunks.reduce((s, ch) => s + Math.max(1, ch.length), 0);
+  const span = Math.max(0.4, cue.end - cue.start);
+  const out = [];
+  let cursor = cue.start;
+  for (let idx = 0; idx < chunks.length; idx++) {
+    const ch = chunks[idx];
+    const dur = idx === chunks.length - 1 ? cue.end - cursor : span * (Math.max(1, ch.length) / totalChars);
+    const end = idx === chunks.length - 1 ? cue.end : Math.min(cue.end - 0.05, cursor + dur);
+    out.push({
+      start: cursor,
+      end,
+      text: wrapAllLines(ch, maxCharsPerLine).join('\n'),
+    });
+    cursor = end + 0.02;
+  }
+  return out;
+}
+
 function buildSrtText(cues) {
-  return cues
-    .map((c, idx) => {
-      const lines = wrapLines(c.text, 44, 3).slice(0, 2).join('\n');
-      return `${idx + 1}\n${formatSrtTime(c.start)} --> ${formatSrtTime(c.end)}\n${lines}\n`;
-    })
+  const expanded = cues.flatMap((c) => splitCueForSrt(c, 42, 2));
+  return expanded
+    .map((c, idx) => `${idx + 1}\n${formatSrtTime(c.start)} --> ${formatSrtTime(c.end)}\n${c.text}\n`)
     .join('\n');
+}
+
+function verifySrtVerbatim(srtText, cues) {
+  const norm = (s) => String(s || '').replace(/\s+/g, ' ').trim();
+  const expected = norm(cues.map((c) => c.text).join(' '));
+  const actual = norm(
+    srtText
+      .split(/\r?\n/)
+      .filter((line) => line.trim() !== '' && !/^\d+$/.test(line.trim()) && !/^\d{2}:\d{2}:\d{2},\d{3}\s+-->/.test(line.trim()))
+      .join(' ')
+  );
+  if (actual !== expected) {
+    throw new Error(`SRT verbatim verification failed!\nExpected: ${expected.slice(0, 140)}...\nActual:   ${actual.slice(0, 140)}...`);
+  }
 }
 
 function buildTickWav(outPath) {
   runFfmpeg([
-    '-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100',
+    '-f', 'lavfi', '-i', `anullsrc=channel_layout=stereo:sample_rate=${AUDIO_SAMPLE_RATE}`,
     '-filter_complex',
     [
       'sine=f=1000:d=0.04,volume=0.08,afade=t=out:st=0.01:d=0.03[t0]',
@@ -775,50 +1290,63 @@ function buildTickWav(outPath) {
       '[a4]adelay=4000|4000[d4]',
       '[0:a][a0][d1][d2][d3][d4]amix=inputs=6:duration=first:normalize=0',
     ].join(';'),
-    '-t', '5.000', '-ar', '44100', '-ac', '2', outPath,
+    '-t', '5.000', '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le', outPath,
   ]);
 }
 
 function buildRevealChimeWav(outPath, durSec = 4.0) {
   runFfmpeg([
-    '-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100',
+    '-f', 'lavfi', '-i', `anullsrc=channel_layout=stereo:sample_rate=${AUDIO_SAMPLE_RATE}`,
     '-filter_complex',
     'sine=f=523.25:d=0.6,volume=0.08,afade=t=in:ss=0:d=0.02,afade=t=out:st=0.1:d=0.5[c1];sine=f=659.25:d=0.6,volume=0.07,adelay=100|100,afade=t=out:st=0.15:d=0.45[c2];[0:a][c1][c2]amix=inputs=3:duration=first:normalize=0',
-    '-t', durSec.toFixed(3), '-ar', '44100', '-ac', '2', outPath,
+    '-t', durSec.toFixed(3), '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le', outPath,
+  ]);
+}
+
+function buildExaminerCueWav(outPath, durSec = 0.65) {
+  // Subtle crisp two-tone attention cue (0.35s) followed by 0.30s clean silence before Examiner cuts in
+  runFfmpeg([
+    '-f', 'lavfi', '-i', `anullsrc=channel_layout=stereo:sample_rate=${AUDIO_SAMPLE_RATE}`,
+    '-filter_complex',
+    'sine=f=440:d=0.22,volume=0.06,afade=t=in:ss=0:d=0.015,afade=t=out:st=0.05:d=0.17[s1];sine=f=659.25:d=0.24,volume=0.055,adelay=110|110,afade=t=in:ss=0:d=0.015,afade=t=out:st=0.06:d=0.18[s2];[0:a][s1][s2]amix=inputs=3:duration=first:normalize=0',
+    '-t', durSec.toFixed(3), '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le', outPath,
   ]);
 }
 
 function buildSilenceWav(outPath, durSec) {
-  runFfmpeg(['-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100', '-t', durSec.toFixed(3), outPath]);
+  runFfmpeg([
+    '-f', 'lavfi', '-i', `anullsrc=channel_layout=stereo:sample_rate=${AUDIO_SAMPLE_RATE}`,
+    '-t', durSec.toFixed(3), '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le', outPath,
+  ]);
 }
 
 // ---------------------------------------------------------------------------
 // MAIN
 // ---------------------------------------------------------------------------
 
-async function main() {
-  const seenImages = validateSpecGates();
-  const apiKey = resolveGeminiApiKey();
-  if (!apiKey) throw new Error('GEMINI_API_KEY missing from .env.local or environment');
+async function renderLesson(lesson) {
+  const seo = SEO_MAP[lesson.unitId];
+  const outDir = path.join(ROOT, 'exports', 'youtube', lesson.unitId, lesson.outFolder);
+  const previewDir = path.join(outDir, '_previews');
+  const sampleDir = path.join(previewDir, 'mp4_samples');
+  const cacheDir = path.join(outDir, PREVIEW_EDGE ? '_tts_cache_edge_v32' : '_tts_cache_gcp_v32');
+  const tmpDir = path.join(outDir, '_tmp');
 
-  fs.mkdirSync(OUT_DIR, { recursive: true });
-  fs.mkdirSync(PREVIEW_DIR, { recursive: true });
-  fs.mkdirSync(SAMPLE_DIR, { recursive: true });
-  fs.mkdirSync(CACHE_DIR, { recursive: true });
-  fs.mkdirSync(TMP_DIR, { recursive: true });
+  const seenImages = validateSpecGates(lesson);
 
-  // 1. Ensure permanent YouTube teacher & examiner Voice IDs
-  const voiceIds = {
-    yt_teacher_male: await ensureHouseVoiceId(apiKey, 'yt_teacher_male'),
-    yt_examiner_female: await ensureHouseVoiceId(apiKey, 'yt_examiner_female'),
-  };
-  console.log('🎙️  YouTube Studio Voices Ready:', voiceIds);
+  fs.mkdirSync(outDir, { recursive: true });
+  fs.mkdirSync(previewDir, { recursive: true });
+  fs.mkdirSync(sampleDir, { recursive: true });
+  fs.mkdirSync(cacheDir, { recursive: true });
+  fs.mkdirSync(tmpDir, { recursive: true });
 
-  // 2. Synthesize & WPM-calibrate every spoken clause (cached in _tts_cache/)
+  console.log(`\n==================== RENDERING V3.2: ${lesson.id} (${lesson.outFolder}) ====================`);
+
+  // 1. Synthesize & WPM-calibrate every spoken clause
   const wpmTelemetry = [];
   let clipCounter = 0;
 
-  for (const seg of PILOT_SEGMENTS) {
+  for (const seg of lesson.segments) {
     if (!seg.clauses) continue;
     seg.clauseTimings = [];
     let segCursor = 0;
@@ -827,15 +1355,37 @@ async function main() {
       clipCounter++;
       const cl = seg.clauses[ci];
       const clipId = `${seg.id}_c${ci + 1}`;
-      const rawWav = path.join(CACHE_DIR, `${clipId}.raw.wav`);
-      const calWav = path.join(TMP_DIR, `${clipId}.wav`);
+      const rawWav = path.join(cacheDir, `${clipId}.raw.wav`);
+      const metaPath = path.join(cacheDir, `${clipId}.meta.json`);
+      const calWav = path.join(tmpDir, `${clipId}.wav`);
 
-      if (!fs.existsSync(rawWav)) {
-        console.log(`  [TTS Synth ${clipCounter}] ${clipId} (${seg.voiceKey})...`);
-        await synthesizeRawWav(apiKey, voiceIds[seg.voiceKey], cl.spoken, seg.style, rawWav);
-        await new Promise((r) => setTimeout(r, 1500));
+      const voiceCfg = PREVIEW_EDGE
+        ? (EDGE_VOICE_MAP[seg.voiceKey] || EDGE_VOICE_MAP.yt_teacher_male)
+        : (CLOUD_VOICE_MAP[seg.voiceKey] || CLOUD_VOICE_MAP.yt_teacher_male);
+
+      const expectedMeta = {
+        text: cl.spoken,
+        voice: voiceCfg.voice,
+        rate: voiceCfg.rate,
+        sampleRateHertz: AUDIO_SAMPLE_RATE,
+        provider: PREVIEW_EDGE ? 'edge-tts' : 'gcp-tts',
+        ...(PREVIEW_EDGE ? {} : { project: GCP_PROJECT_ID }),
+      };
+
+      if (!isTtsCacheValid(rawWav, metaPath, expectedMeta)) {
+        console.log(`  [TTS Synth ${clipCounter}] ${clipId} (${voiceCfg.voice} @ ${voiceCfg.rate})...`);
+        if (PREVIEW_EDGE) {
+          synthesizeEdgeRawWav(voiceCfg, cl.spoken, rawWav);
+        } else {
+          await synthesizeCloudTtsRawWav(voiceCfg, cl.spoken, rawWav);
+        }
+        fs.writeFileSync(
+          metaPath,
+          JSON.stringify({ ...expectedMeta, synthesizedAt: new Date().toISOString() }, null, 2),
+          'utf8'
+        );
       } else {
-        console.log(`  [TTS Cache] ${clipId}`);
+        console.log(`  [TTS Cache Hit] ${clipId} (${voiceCfg.voice})`);
       }
 
       const isLast = ci === seg.clauses.length - 1;
@@ -862,21 +1412,21 @@ async function main() {
     );
   }
 
-  // 3. Render v3 Mobile-Proof Thumbnail + 168px Squint Test
-  const thumbName = `${OUT_FOLDER}_THUMBNAIL.png`;
-  const thumbOut = path.join(OUT_DIR, thumbName);
-  const squintOut = path.join(PREVIEW_DIR, 'thumb_168px_squint_test.png');
-  await renderV3Thumbnail(thumbOut, squintOut);
-  console.log(`\n🖼️  Saved Thumbnail -> ${thumbOut}`);
+  // 2. Render v3 Mobile-Proof Thumbnail + 168px Squint Test
+  const thumbName = `${lesson.outFolder}_THUMBNAIL.png`;
+  const thumbOut = path.join(outDir, thumbName);
+  const squintOut = path.join(previewDir, 'thumb_168px_squint_test.png');
+  await renderV3Thumbnail(lesson.thumb, thumbOut, squintOut);
 
-  // 4. Compute timeline, chapters, SRT cues, and progress totals
+  // 3. Compute timeline, chapters, SRT cues, and render progressive diagram segments
   const RECALL_DUR = 5.0;
   const ANSWER_DUR = 4.0;
   const ENDCARD_DUR = 6.0;
 
   let grandTotal = 0;
-  for (const seg of PILOT_SEGMENTS) {
-    if (seg.kind === 'split' || seg.kind === 'examiner') grandTotal += seg.totalDur;
+  for (const seg of lesson.segments) {
+    if (seg.kind === 'split') grandTotal += seg.totalDur;
+    else if (seg.kind === 'examiner') grandTotal += seg.totalDur + 0.65;
     else if (seg.kind === 'recall') grandTotal += RECALL_DUR + ANSWER_DUR;
     else if (seg.kind === 'endcard') grandTotal += ENDCARD_DUR;
   }
@@ -885,12 +1435,12 @@ async function main() {
   const chapters = [];
   const segmentMp4s = [];
   const voiceWavs = [];
-  const musicSegments = []; // Track exact durations where music is active vs pure silence
+  const musicSegments = [];
 
   let globalTime = 0;
   let segSeq = 0;
 
-  for (const seg of PILOT_SEGMENTS) {
+  for (const seg of lesson.segments) {
     segSeq++;
     if (seg.chapter) {
       const ts = segSeq === 1 ? '00:00' : `${String(Math.floor(globalTime / 60)).padStart(2, '0')}:${String(Math.round(globalTime % 60)).padStart(2, '0')}`;
@@ -899,21 +1449,25 @@ async function main() {
     }
 
     if (seg.kind === 'split' || seg.kind === 'examiner') {
-      const T = seg.totalDur;
-      const totalFrames = Math.max(30, Math.round(T * 30));
+      const cueDur = seg.kind === 'examiner' ? 0.65 : 0;
+      const T = seg.totalDur + cueDur;
 
-      // Record SRT cues & voice WAVs
+      if (cueDur > 0) {
+        const cueWav = path.join(tmpDir, `examiner_cue_${segSeq}.wav`);
+        buildExaminerCueWav(cueWav, cueDur);
+        voiceWavs.push(cueWav);
+      }
+
       for (const ct of seg.clauseTimings) {
         srtCues.push({
-          start: globalTime + ct.startOffset,
-          end: globalTime + ct.startOffset + Math.max(0.5, ct.dur - 0.15),
+          start: globalTime + cueDur + ct.startOffset,
+          end: globalTime + cueDur + ct.startOffset + Math.max(0.5, ct.dur - 0.15),
           text: ct.spoken,
         });
         voiceWavs.push(ct.wav);
       }
 
-      // Music is ON for Hook + Slides 1-4, PURE SILENCE for Examiner Trap
-      const segSil = path.join(TMP_DIR, `mus_sil_${segSeq}.wav`);
+      const segSil = path.join(tmpDir, `mus_sil_${segSeq}.wav`);
       if (seg.pureSilence) {
         buildSilenceWav(segSil, T);
         musicSegments.push({ active: false, wav: segSil, dur: T });
@@ -921,95 +1475,54 @@ async function main() {
         musicSegments.push({ active: true, dur: T });
       }
 
-      // Build 2x pre-scaled master plate -> smooth jitter-free 30fps zoompan left_kb.mp4
-      const plate2x = path.join(TMP_DIR, `${seg.id}_plate2x.png`);
-      const kbMp4 = path.join(TMP_DIR, `${seg.id}_kb.mp4`);
-      await buildPreScaled2xPlate(resolvePublicImage(seg.image), 1008, 880, plate2x);
-
-      const zoomExpr =
-        seg.zoomMode === 'out'
-          ? `max(1.07-(on/${totalFrames})*0.07,1.0)`
-          : `min(1.0+(on/${totalFrames})*0.07,1.07)`;
-
-      runFfmpeg([
-        '-i', plate2x,
-        '-vf', `zoompan=z='${zoomExpr}':d=${totalFrames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1008x880:fps=30,format=yuv420p`,
-        '-t', T.toFixed(3),
-        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
-        kbMp4,
-      ]);
-
-      // Render progressive transparent PNG overlays (one per bullet reveal)
-      const overlayPaths = [];
-      const overlayWindows = [];
+      const stageFrames = [];
       for (let ci = 0; ci < seg.clauseTimings.length; ci++) {
         const ct = seg.clauseTimings[ci];
-        const ovPng = path.join(TMP_DIR, `${seg.id}_ov_${ci + 1}.png`);
-        const pct = (globalTime + ct.startOffset + ct.dur) / grandTotal;
-        await renderSplitOverlayPng(seg, ci + 1, pct, ovPng);
-        overlayPaths.push(ovPng);
-        const winStart = ci === 0 ? 0 : ct.startOffset;
-        const winEnd = ci === seg.clauseTimings.length - 1 ? T + 0.5 : seg.clauseTimings[ci + 1].startOffset;
-        overlayWindows.push({ start: winStart, end: winEnd });
+        const stagePng = path.join(tmpDir, `${seg.id}_stage_${ci + 1}.png`);
+        const pct = (globalTime + cueDur + ct.startOffset + ct.dur) / grandTotal;
+        await renderSplitFramePng({
+          lesson,
+          seo,
+          seg,
+          visibleBulletCount: ci + 1,
+          progressPct: pct,
+          outPng: stagePng,
+        });
+        stageFrames.push({ png: stagePng, dur: ci === 0 ? ct.dur + cueDur : ct.dur });
       }
 
-      // Composite left_kb.mp4 onto #1A1F2B canvas + timed progressive overlays
-      const segMp4 = path.join(TMP_DIR, `seg_${String(segSeq).padStart(2, '0')}_${seg.id}.mp4`);
-      const ffInputs = ['-f', 'lavfi', '-i', `color=c=${PALETTE.bg}:s=1920x1080:r=30:d=${T.toFixed(3)}`, '-i', kbMp4];
-      overlayPaths.forEach((p) => ffInputs.push('-i', p));
-
-      const filterSteps = [`[0:v][1:v]overlay=48:108:shortest=1[base]`];
-      let prevLabel = 'base';
-      for (let i = 0; i < overlayPaths.length; i++) {
-        const nextLabel = i === overlayPaths.length - 1 ? 'vout' : `v${i}`;
-        const w = overlayWindows[i];
-        filterSteps.push(
-          `[${prevLabel}][${i + 2}:v]overlay=0:0:enable='between(t,${w.start.toFixed(3)},${w.end.toFixed(3)})'[${nextLabel}]`
-        );
-        prevLabel = nextLabel;
-      }
-
-      runFfmpeg([
-        ...ffInputs,
-        '-filter_complex', filterSteps.join(';'),
-        '-map', '[vout]',
-        '-t', T.toFixed(3),
-        '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1',
-        '-r', '30', '-g', '30', '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-crf', '20',
-        segMp4,
-      ]);
-
+      const segMp4 = path.join(tmpDir, `seg_${String(segSeq).padStart(2, '0')}_${seg.id}.mp4`);
+      encodeStaticFadeSegment(stageFrames, segMp4, 0.25);
       segmentMp4s.push(segMp4);
       globalTime += T;
     } else if (seg.kind === 'recall') {
-      // 5s Active Recall Countdown (pure silence + 1s ticks) + 4s Answer Reveal (pure silence + soft chime)
-      const tickWav = path.join(TMP_DIR, 'recall_tick.wav');
-      const ansWav = path.join(TMP_DIR, 'recall_ans.wav');
-      const silWav = path.join(TMP_DIR, 'recall_sil.wav');
+      const tickWav = path.join(tmpDir, 'recall_tick.wav');
+      const ansWav = path.join(tmpDir, 'recall_ans.wav');
+      const silWav = path.join(tmpDir, 'recall_sil.wav');
       buildTickWav(tickWav);
       buildRevealChimeWav(ansWav, ANSWER_DUR);
       buildSilenceWav(silWav, RECALL_DUR + ANSWER_DUR);
       voiceWavs.push(tickWav, ansWav);
       musicSegments.push({ active: false, wav: silWav, dur: RECALL_DUR + ANSWER_DUR });
 
-      const rcConcat = path.join(TMP_DIR, 'recall_concat.txt');
-      const rcLines = [];
+      const recallInputs = [];
       for (let sec = 5; sec >= 1; sec--) {
-        const png = path.join(TMP_DIR, `recall_${sec}.png`);
+        const png = path.join(tmpDir, `recall_${sec}.png`);
         await renderRecallPng({ question: seg.question, countNum: sec, outPng: png });
-        rcLines.push(`file '${png.replace(/\\/g, '/')}'`, 'duration 1.000');
+        recallInputs.push('-loop', '1', '-framerate', '30', '-t', '1.000', '-i', png);
       }
-      const ansPng = path.join(TMP_DIR, 'recall_answer.png');
-      await renderAnswerPng({ answer: seg.answer, feedback: seg.feedback, outPng: ansPng });
-      rcLines.push(`file '${ansPng.replace(/\\/g, '/')}'`, `duration ${ANSWER_DUR.toFixed(3)}`, `file '${ansPng.replace(/\\/g, '/')}'`);
-      fs.writeFileSync(rcConcat, rcLines.join('\n'), 'utf8');
+      const ansPng = path.join(tmpDir, 'recall_answer.png');
+      await renderAnswerPng({ answer: seg.answer, feedback: seg.feedback, unitUrl: seo.unitUrl, outPng: ansPng });
+      recallInputs.push('-loop', '1', '-framerate', '30', '-t', ANSWER_DUR.toFixed(3), '-i', ansPng);
 
-      const segMp4 = path.join(TMP_DIR, `seg_${String(segSeq).padStart(2, '0')}_recall.mp4`);
+      const segMp4 = path.join(tmpDir, `seg_${String(segSeq).padStart(2, '0')}_recall.mp4`);
       runFfmpeg([
-        '-f', 'concat', '-safe', '0', '-i', rcConcat,
+        ...recallInputs,
+        '-filter_complex', '[0:v][1:v][2:v][3:v][4:v][5:v]concat=n=6:v=1:a=0,format=yuv420p[v]',
+        '-map', '[v]',
         '-t', (RECALL_DUR + ANSWER_DUR).toFixed(3),
         '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1',
-        '-r', '30', '-g', '30', '-fps_mode', 'cfr', '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-crf', '20',
+        '-r', '30', '-g', '30', '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-crf', '20', '-an',
         segMp4,
       ]);
       segmentMp4s.push(segMp4);
@@ -1026,16 +1539,16 @@ async function main() {
       });
       globalTime += RECALL_DUR + ANSWER_DUR;
     } else if (seg.kind === 'endcard') {
-      const ecPng = path.join(TMP_DIR, 'endcard.png');
-      const ecWav = path.join(TMP_DIR, 'endcard_sil.wav');
-      const ecMus = path.join(TMP_DIR, 'endcard_mus.wav');
-      await renderEndCardPng(ecPng);
+      const ecPng = path.join(tmpDir, 'endcard.png');
+      const ecWav = path.join(tmpDir, 'endcard_sil.wav');
+      const ecMus = path.join(tmpDir, 'endcard_mus.wav');
+      await renderEndCardPng(lesson, seo, ecPng);
       buildSilenceWav(ecWav, ENDCARD_DUR);
       buildSilenceWav(ecMus, ENDCARD_DUR);
       voiceWavs.push(ecWav);
       musicSegments.push({ active: false, wav: ecMus, dur: ENDCARD_DUR });
 
-      const segMp4 = path.join(TMP_DIR, `seg_${String(segSeq).padStart(2, '0')}_endcard.mp4`);
+      const segMp4 = path.join(tmpDir, `seg_${String(segSeq).padStart(2, '0')}_endcard.mp4`);
       runFfmpeg([
         '-loop', '1', '-i', ecPng,
         '-t', ENDCARD_DUR.toFixed(3),
@@ -1048,36 +1561,60 @@ async function main() {
     }
   }
 
-  // 5. Concatenate Video Segments -> video_only.mp4
-  const vidConcat = path.join(TMP_DIR, 'vid_concat.txt');
+  // 4. Concatenate Video Segments -> video_only.mp4 (and verify exact timeline duration)
+  const vidConcat = path.join(tmpDir, 'vid_concat.txt');
   fs.writeFileSync(vidConcat, segmentMp4s.map((f) => `file '${f.replace(/\\/g, '/')}'`).join('\n'), 'utf8');
-  const videoOnlyMp4 = path.join(TMP_DIR, 'video_only.mp4');
+  const videoOnlyMp4 = path.join(tmpDir, 'video_only.mp4');
   runFfmpeg(['-f', 'concat', '-safe', '0', '-i', vidConcat, '-c', 'copy', videoOnlyMp4]);
+  const videoOnlyDur = getDuration(videoOnlyMp4);
+  if (Math.abs(videoOnlyDur - grandTotal) > 0.35) {
+    throw new Error(`Video timeline drift: videoOnly=${videoOnlyDur.toFixed(2)}s vs expected grandTotal=${grandTotal.toFixed(2)}s`);
+  }
 
-  // 6. Build Continuous Voice Track & Dynamic Sidechain-Ducked Lyria 3.5 Music Track
-  const voxConcat = path.join(TMP_DIR, 'vox_concat.txt');
+  // 5. Build Continuous Voice Track & Dynamic Sidechain-Ducked Lyria 3.5 Music Track (48 kHz)
+  const voxConcat = path.join(tmpDir, 'vox_concat.txt');
   fs.writeFileSync(voxConcat, voiceWavs.map((f) => `file '${f.replace(/\\/g, '/')}'`).join('\n'), 'utf8');
-  const voiceMaster = path.join(TMP_DIR, 'voice_master.wav');
-  runFfmpeg(['-f', 'concat', '-safe', '0', '-i', voxConcat, '-ar', '44100', '-ac', '2', voiceMaster]);
+  const voiceMaster = path.join(tmpDir, 'voice_master.wav');
+  runFfmpeg(['-f', 'concat', '-safe', '0', '-i', voxConcat, '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le', voiceMaster]);
 
-  const activeMusicDur = musicSegments.filter((m) => m.active).reduce((s, m) => s + m.dur, 0);
-  const scorePath = path.join(ROOT, 'public', 'audio', 'source_tours', 'gw2_unit_cover_score.mp3');
-  const activeMusicWav = path.join(TMP_DIR, 'active_music.wav');
-  runFfmpeg([
-    '-stream_loop', '-1', '-i', scorePath,
-    '-t', activeMusicDur.toFixed(3),
-    '-af', `loudnorm=I=-16:TP=-2:LRA=11,equalizer=f=1800:t=q:w=1.2:g=-4,afade=t=in:ss=0:d=0.4,afade=t=out:st=${Math.max(0.5, activeMusicDur - 0.8).toFixed(3)}:d=0.7`,
-    '-ar', '44100', '-ac', '2',
-    activeMusicWav,
-  ]);
+  const scorePath = path.join(ROOT, 'public', 'audio', 'source_tours', lesson.scoreFile || 'gw2_unit_cover_score.mp3');
+  const musConcatList = [];
+  let activeRunDur = 0;
+  let activeRunIdx = 0;
+  const flushActiveMusicRun = () => {
+    if (activeRunDur <= 0.01) return;
+    activeRunIdx++;
+    const runWav = path.join(tmpDir, `active_music_${activeRunIdx}.wav`);
+    const fadeOutStart = Math.max(0.5, activeRunDur - 0.8).toFixed(3);
+    runFfmpeg([
+      '-stream_loop', '-1', '-i', scorePath,
+      '-t', activeRunDur.toFixed(3),
+      '-af',
+      `aformat=sample_fmts=fltp:sample_rates=${AUDIO_SAMPLE_RATE}:channel_layouts=stereo,` +
+        `loudnorm=I=-16:TP=-2:LRA=11,equalizer=f=1800:t=q:w=1.2:g=-4,` +
+        `afade=t=in:ss=0:d=0.4,afade=t=out:st=${fadeOutStart}:d=0.7`,
+      '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le',
+      runWav,
+    ]);
+    musConcatList.push(runWav);
+    activeRunDur = 0;
+  };
+  for (const m of musicSegments) {
+    if (m.active) {
+      activeRunDur += m.dur;
+    } else {
+      flushActiveMusicRun();
+      musConcatList.push(m.wav);
+    }
+  }
+  flushActiveMusicRun();
 
-  const musConcatList = [activeMusicWav, ...musicSegments.filter((m) => !m.active).map((m) => m.wav)];
-  const musConcat = path.join(TMP_DIR, 'mus_concat.txt');
+  const musConcat = path.join(tmpDir, 'mus_concat.txt');
   fs.writeFileSync(musConcat, musConcatList.map((f) => `file '${f.replace(/\\/g, '/')}'`).join('\n'), 'utf8');
-  const musicMaster = path.join(TMP_DIR, 'music_master.wav');
-  runFfmpeg(['-f', 'concat', '-safe', '0', '-i', musConcat, '-ar', '44100', '-ac', '2', musicMaster]);
+  const musicMaster = path.join(tmpDir, 'music_master.wav');
+  runFfmpeg(['-f', 'concat', '-safe', '0', '-i', musConcat, '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le', musicMaster]);
 
-  const mixedAudio = path.join(TMP_DIR, 'audio_master.wav');
+  const mixedAudio = path.join(tmpDir, 'audio_master.wav');
   runFfmpeg([
     '-i', voiceMaster,
     '-i', musicMaster,
@@ -1086,128 +1623,237 @@ async function main() {
       '[1:a]volume=0.28[bed_pre];' +
       '[bed_pre][vox_sc]sidechaincompress=threshold=0.015:ratio=6:attack=350:release=500:makeup=1[bed_ducked];' +
       '[vox_mix][bed_ducked]amix=inputs=2:duration=first:normalize=0',
-    '-ar', '44100', '-ac', '2',
+    '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-c:a', 'pcm_s16le',
     mixedAudio,
   ]);
 
-  // 7. Mux Final 1080p MP4 + Write Exact .SRT Soft Captions
-  const mp4FileName = `${OUT_FOLDER}.mp4`;
-  const mp4Out = path.join(OUT_DIR, mp4FileName);
+  // 6. Mux Final 1080p MP4 (48 kHz AAC) + Write & Verify Exact .SRT Soft Captions
+  const suffix = PREVIEW_EDGE ? '_V3_2_EDGE_PREVIEW' : '_V3_2';
+  const mp4FileName = `${lesson.outFolder}${suffix}.mp4`;
+  const mp4Out = path.join(outDir, mp4FileName);
   runFfmpeg([
     '-i', videoOnlyMp4,
     '-i', mixedAudio,
     '-c:v', 'copy',
-    '-c:a', 'aac', '-ar', '44100', '-ac', '2', '-b:a', '192k',
+    '-c:a', 'aac', '-ar', String(AUDIO_SAMPLE_RATE), '-ac', '2', '-b:a', '192k',
     '-shortest', '-movflags', '+faststart',
     mp4Out,
   ]);
 
-  const srtFileName = `${OUT_FOLDER}.srt`;
-  const srtOut = path.join(OUT_DIR, srtFileName);
-  fs.writeFileSync(srtOut, buildSrtText(srtCues), 'utf8');
+  const srtFileName = `${lesson.outFolder}${suffix}.srt`;
+  const srtOut = path.join(outDir, srtFileName);
+  const srtText = buildSrtText(srtCues);
+  verifySrtVerbatim(srtText, srtCues);
+  assertNoCharterDrift('SRT', srtText);
+  fs.writeFileSync(srtOut, srtText, 'utf8');
 
-  // 8. Extract Actual MP4 Verification Frames directly from final encoded MP4
-  const hookStakesDur = PILOT_SEGMENTS[0].totalDur;
-  const hookTensionDur = PILOT_SEGMENTS[1].totalDur;
-  const hookRoadmapDur = PILOT_SEGMENTS[2].totalDur;
-  const slide1Dur = PILOT_SEGMENTS[3].totalDur;
-  const slide2Dur = PILOT_SEGMENTS[4].totalDur;
-  const slide3Dur = PILOT_SEGMENTS[5].totalDur;
-  const slide4Dur = PILOT_SEGMENTS[6].totalDur;
-  const examDur = PILOT_SEGMENTS[7].totalDur;
+  // 7. Extract 9 Key Verification Frames directly from final encoded MP4 + 3x3 QA Contact Sheet
+  const segStarts = [];
+  let cursor = 0;
+  for (const seg of lesson.segments) {
+    segStarts.push({ id: seg.id, start: cursor, seg });
+    if (seg.kind === 'split') cursor += seg.totalDur;
+    else if (seg.kind === 'examiner') cursor += seg.totalDur + 0.65;
+    else if (seg.kind === 'recall') cursor += RECALL_DUR + ANSWER_DUR;
+    else if (seg.kind === 'endcard') cursor += ENDCARD_DUR;
+  }
+  const byId = Object.fromEntries(segStarts.map((x) => [x.id, x]));
 
-  const tSlide1 = hookStakesDur + hookTensionDur + hookRoadmapDur;
-  const tSlide2 = tSlide1 + slide1Dur;
-  const tSlide3 = tSlide2 + slide2Dur;
-  const tSlide4 = tSlide3 + slide3Dur;
-  const tExam = tSlide4 + slide4Dur;
-  const tRecall = tExam + examDur;
+  const clauseMid = (id, ci) => {
+    const rec = byId[id];
+    const ct = rec.seg.clauseTimings[ci];
+    const cueOffset = rec.seg.kind === 'examiner' ? 0.65 : 0;
+    return rec.start + cueOffset + ct.startOffset + ct.dur * 0.55;
+  };
 
-  const sampleTimestamps = [
-    { name: '01_hook_stakes.png', sec: Math.min(2.0, hookStakesDur * 0.5) },
-    { name: '02_hook_tension.png', sec: hookStakesDur + hookTensionDur * 0.7 },
-    { name: '03_slide1_kiel_all4.png', sec: tSlide1 + slide1Dur - 0.6 },
-    { name: '04_slide2_armistice_all4.png', sec: tSlide2 + slide2Dur - 0.6 },
-    { name: '05_slide3_assembly_all4.png', sec: tSlide3 + slide3Dur - 0.6 },
-    { name: '06_slide4_flaws_all4.png', sec: tSlide4 + slide4Dur - 0.6 },
-    { name: '07_examiner_trap.png', sec: tExam + examDur - 0.6 },
-    { name: '08_recall_countdown.png', sec: tRecall + 0.5 },
-    { name: '09_recall_answer.png', sec: tRecall + 6.5 },
-  ];
-
-  for (const s of sampleTimestamps) {
-    runFfmpeg([
-      '-ss', s.sec.toFixed(2),
-      '-i', mp4Out,
-      '-frames:v', '1',
-      path.join(SAMPLE_DIR, s.name),
-    ]);
+  for (const f of fs.readdirSync(sampleDir)) {
+    if (f.endsWith('.png')) fs.unlinkSync(path.join(sampleDir, f));
   }
 
-  // 9. Write UPLOAD_GUIDE.md compatible with upload_youtube_api.mjs
+  const sampleTimestamps = (lesson.samplePlan || []).map((sp) => ({
+    name: sp.name,
+    sec: sp.recallOffset !== undefined ? byId.recall_check.start + sp.recallOffset : clauseMid(sp.segId, sp.clauseIdx),
+  }));
+
+  const extractedPaths = [];
+  for (const s of sampleTimestamps) {
+    const outFrame = path.join(sampleDir, s.name);
+    runFfmpeg(['-ss', s.sec.toFixed(2), '-i', mp4Out, '-frames:v', '1', outFrame]);
+    extractedPaths.push(outFrame);
+  }
+
+  const tileW = 640;
+  const tileH = 360;
+  const composites = [];
+  for (let i = 0; i < extractedPaths.length; i++) {
+    const buf = await sharp(extractedPaths[i]).resize(tileW, tileH).png().toBuffer();
+    composites.push({ input: buf, left: (i % 3) * tileW, top: Math.floor(i / 3) * tileH });
+  }
+  const contactSheetOut = path.join(previewDir, 'QA_CONTACT_SHEET_V3_2.png');
+  await sharp({
+    create: { width: tileW * 3, height: tileH * 3, channels: 4, background: { r: 9, g: 13, b: 22, alpha: 1 } },
+  })
+    .composite(composites)
+    .png({ compressionLevel: 6 })
+    .toFile(contactSheetOut);
+
+  const vidDur = parseFloat(
+    execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=duration', '-of', 'default=noprint_wrappers=1:nokey=1', mp4Out], { encoding: 'utf8' }).trim()
+  );
+  const audDur = parseFloat(
+    execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=duration', '-of', 'default=noprint_wrappers=1:nokey=1', mp4Out], { encoding: 'utf8' }).trim()
+  );
+  const avDiff = Math.abs(vidDur - audDur);
+  if (avDiff >= 0.25) {
+    throw new Error(`A/V drift exceeded 0.25s on ${lesson.id}: video=${vidDur.toFixed(2)}s vs audio=${audDur.toFixed(2)}s`);
+  }
+
+  // Loudness parity check (-14/-16 LUFS target) on final encoded MP4
+  const lnProbe = spawnSync(
+    'ffmpeg',
+    ['-hide_banner', '-i', mp4Out, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'],
+    { encoding: 'utf8' }
+  );
+  const lnMatch = (lnProbe.stderr || '').match(/\{[\s\S]*"input_i"[\s\S]*\}/);
+  if (!lnMatch) throw new Error(`Loudness verification probe failed on ${lesson.id}`);
+  const lnStats = JSON.parse(lnMatch[0]);
+  const measuredI = parseFloat(lnStats.input_i);
+  const measuredTP = parseFloat(lnStats.input_tp);
+  if (measuredI < -16.5 || measuredI > -13.0) {
+    throw new Error(`Loudness parity outside -14/-16 LUFS range on ${lesson.id}: ${measuredI.toFixed(2)} LUFS`);
+  }
+  if (measuredTP > -1.0) {
+    throw new Error(`True peak clipping risk (> -1.0 dBTP) on ${lesson.id}: ${measuredTP.toFixed(2)} dBTP`);
+  }
+
   const finalDur = getDuration(mp4Out);
   const mb = (fs.statSync(mp4Out).size / (1024 * 1024)).toFixed(1);
   const avgWpm = wpmTelemetry.reduce((s, x) => s + x.effWpm, 0) / wpmTelemetry.length;
+  const voiceEngineNote = PREVIEW_EDGE
+    ? 'Microsoft Edge Neural TTS (`en-GB-RyanNeural` / `en-GB-SoniaNeural`, 48 kHz) — **LOCAL PREVIEW ONLY ($0.00); re-run without `--preview-edge` for Google Cloud TTS before YouTube upload!**'
+    : `Google Cloud TTS (\`${CLOUD_VOICE_MAP.yt_teacher_male.voice}\` @ \`${CLOUD_VOICE_MAP.yt_teacher_male.rate}x\` Teacher + \`${CLOUD_VOICE_MAP.yt_examiner.voice}\` @ \`${CLOUD_VOICE_MAP.yt_examiner.rate}x\` Senior Examiner, 48 kHz WAV) — Production Master`;
 
   const provenanceRows = [...seenImages.entries()].map(([rel, rec]) => {
-    return `| \`${path.basename(rel)}\` | ${rec.repository}${rec.accession_id ? ` (${rec.accession_id})` : ''} | ${rec.rights_status} | ✅ 100% PD / CC0 |`;
+    const statusLabel = /CC\s*BY\s*4\.0/i.test(rec.rights_status || '')
+      ? '✅ Commercial-Cleared (CC BY 4.0)'
+      : '✅ 100% PD / CC0';
+    return `| \`${path.basename(rel)}\` | ${rec.repository}${rec.accession_id ? ` (${rec.accession_id})` : ''} | ${rec.rights_status} | ${statusLabel} |`;
   });
 
-  const guide = `# Upload Pack — ${UNIT_ID} (V3 High-Retention Pilot)
+  const shortsRows = (lesson.relatedShorts || []).map((sh) => {
+    const linkCol = sh.videoId ? `https://youtube.com/shorts/${sh.videoId}` : '*(To render in V4 Shorts batch)*';
+    return `| ${sh.title} | \`${sh.videoId || 'TBD'}\` | ${sh.status} | ${linkCol} | \`${sh.bridgeCue}\` |`;
+  });
 
-## V3 Pilot Video (16:9 — Split-Screen + Purpose-Written Teacher TTS)
-* **File:** \`${mp4FileName}\` (${Math.floor(finalDur / 60)}:${String(Math.round(finalDur % 60)).padStart(2, '0')} • ${Math.round(finalDur)}s)
+  const guide = `# Upload Pack — ${lesson.unitId} / ${lesson.id.toUpperCase()} (V3.2 Gold-Standard${PREVIEW_EDGE ? ' — LOCAL EDGE PREVIEW' : ''})
+
+## V3.2 Long-Form Video (16:9 — Exam Question First + Caviglioli Dual-Coding Diagrams + Right Notes Panel)
+* **Voice Engine:** ${voiceEngineNote}
+* **File:** \`${mp4FileName}\` (${Math.floor(finalDur / 60)}:${String(Math.round(finalDur % 60)).padStart(2, '0')} • ${Math.round(finalDur)}s • A/V diff ${avDiff.toFixed(2)}s • ${measuredI.toFixed(2)} LUFS / ${measuredTP.toFixed(2)} dBTP • 48 kHz)
 * **Thumbnail:** \`${thumbName}\`
-* **Captions (.SRT):** \`${srtFileName}\`
-* **Playlist:** \`${SEO.playlist}\`
+* **Captions (.SRT):** \`${srtFileName}\` (100% verbatim soft captions)
+* **Playlist:** \`${lesson.playlistOverride || seo.playlist}\`
 * **Title:**
 \`\`\`text
-How the Weimar Republic Was Born (1918–19) & Its 2 Fatal Flaws | Edexcel & AQA GCSE (2027)
+${lesson.youtubeTitle}
 \`\`\`
 * **Description:**
 \`\`\`text
-Master KT 1.1: The Origins of the Weimar Republic (1918–1919) in 3 minutes — Kiel Mutiny, Kaiser’s abdication, Ebert-Groener Pact, Proportional Representation & Article 48 (Updated for Edexcel 1HI0/31 Issue 6 & AQA 8145 2027).
+${lesson.youtubeDescriptionLead}
 
 👉 Interactive 20-question quiz, primary sources & workbooks:
-${SEO.unitUrl}
+${seo.unitUrl}
 
 CHAPTERS:
 ${chapters.join('\n')}
 
 Independent educational publisher — not affiliated with or endorsed by Pearson Edexcel, AQA, or OCR.
 
-${SEO.hashtags}
+${seo.hashtags}
 \`\`\`
 * **PINNED COMMENT:**
 \`\`\`text
-Quick GCSE Recall Check: How did Proportional Representation AND Article 48 weaken Weimar democracy? Write your 2-sentence answer below, then test yourself on all 20 questions at ${SEO.unitUrl}
+${lesson.pinnedComment}
 \`\`\`
 
 ---
 
-## V3 Telemetry & Deep Research Spec Verification
+## Matching Shorts — 1-to-1 Native Related Video Links (YouTube Studio)
+Attach this V3.2 long-form video as the clickable **Related Video** inside YouTube Studio for each Short below:
+
+| Short Title | YouTube Video ID | Status | Shorts URL | V4 Zone D Bridge Cue |
+| :--- | :--- | :--- | :--- | :--- |
+${shortsRows.join('\n')}
+
+---
+
+## V3.2 Telemetry & Spec Verification
 * **Average Spoken Rate:** ${avgWpm.toFixed(1)} WPM (Target: 160–175 WPM)
-* **Visuals:** Smooth 30fps \`zoompan\` (2x pre-scaled) + 55/45 Dark Mode (\`#1A1F2B\`) + \`60px\` Headings / \`45px\` Progressive Bullets
-* **Audio Mix:** \`-14 LUFS\` dialogue, \`-4 dB\` EQ vocal carve (\`1800 Hz\`), dynamic \`sidechaincompress\` ducking, pure silence on Examiner Trap & Active Recall
-* **Archival Rights:** ${seenImages.size} / ${seenImages.size} 100% Public Domain / CC0 (\`0\` \`CC BY-SA\`, \`0\` AI imagery)
+* **Visuals:** 00:00 Exam Question + Persistent Top Breadcrumb Bar + Caviglioli Dual-Coding Diagrams with clean un-circled archival insets + Grade 4 vs Grade 9 Upgrade Card + 45% Dark-Mode Progressive Notes (\`60px\` / \`45px\`)
+* **Audio Mix:** \`${measuredI.toFixed(2)} LUFS\` integrated (\`${measuredTP.toFixed(2)} dBTP\`, \`48 kHz\`), \`-14 LUFS\` dialogue / \`-16 LUFS\` music bed, \`-4 dB\` EQ vocal carve (\`1800 Hz\`), dynamic \`sidechaincompress\` ducking, \`.65s\` dual-tone stinger + pure silence on Examiner Trap & Active Recall
+* **Archival Rights:** ${seenImages.size} / ${seenImages.size} unique commercial-cleared plates (\`0\` \`CC BY-SA\`, \`0\` AI imagery, \`Constitution\` terminology locked)
 
 | File | Repository & Accession | Licence | YouTube Status |
 | :--- | :--- | :--- | :--- |
 ${provenanceRows.join('\n')}
 `;
-  fs.writeFileSync(path.join(OUT_DIR, 'UPLOAD_GUIDE.md'), guide, 'utf8');
+  assertNoCharterDrift(`${lesson.id}.UPLOAD_GUIDE.md`, guide);
+  fs.writeFileSync(path.join(outDir, 'UPLOAD_GUIDE.md'), guide, 'utf8');
 
-  // Keep _tts_cache for $0.00 re-renders; remove _tmp
-  fs.rmSync(TMP_DIR, { recursive: true, force: true });
+  fs.rmSync(tmpDir, { recursive: true, force: true });
 
-  console.log(`\n🎉 V3 PILOT RENDER COMPLETE!`);
-  console.log(`   MP4:     ${mp4Out} (${mb} MiB, ${finalDur.toFixed(1)}s)`);
-  console.log(`   SRT:     ${srtOut}`);
-  console.log(`   Thumb:   ${thumbOut}`);
-  console.log(`   Samples: ${SAMPLE_DIR} (${sampleTimestamps.length} frames extracted from MP4)`);
+  console.log(`\n🎉 V3.2 RENDER COMPLETE [${lesson.id}]! (${PREVIEW_EDGE ? 'EDGE PREVIEW' : 'CLOUD TTS PRODUCTION'})`);
+  console.log(`   MP4:           ${mp4Out} (${mb} MiB, ${finalDur.toFixed(1)}s, A/V diff ${avDiff.toFixed(2)}s, ${measuredI.toFixed(2)} LUFS / ${measuredTP.toFixed(2)} dBTP @ 48 kHz)`);
+  console.log(`   SRT:           ${srtOut} (100% verbatim verified)`);
+  console.log(`   Thumb:         ${thumbOut}`);
+  console.log(`   Contact Sheet: ${contactSheetOut}`);
+  console.log(`   Samples:       ${sampleDir} (${sampleTimestamps.length} frames extracted from MP4)`);
+
+  return {
+    id: lesson.id,
+    outFolder: lesson.outFolder,
+    mp4FileName,
+    srtFileName,
+    thumbName,
+    durationSec: Number(finalDur.toFixed(2)),
+    sizeMiB: Number(mb),
+    avDiffSec: Number(avDiff.toFixed(2)),
+    lufs: Number(measuredI.toFixed(2)),
+    truePeakDbtp: Number(measuredTP.toFixed(2)),
+    avgWpm: Number(avgWpm.toFixed(1)),
+    relatedShorts: lesson.relatedShorts || [],
+  };
+}
+
+async function main() {
+  const lessonIds = parseLessonIds(process.argv.slice(2));
+  if (PREVIEW_EDGE) {
+    console.log('🎧 MODE: $0.00 LOCAL PREVIEW (British Edge Neural TTS: en-GB-RyanNeural / en-GB-SoniaNeural @ 48 kHz)');
+  } else {
+    resolveGcpAccessToken(true);
+    console.log(
+      `🎙️  MODE: PRODUCTION GOOGLE CLOUD TTS (project=${GCP_PROJECT_ID}, 48 kHz WAV): ` +
+        `Teacher=${CLOUD_VOICE_MAP.yt_teacher_male.voice} (${CLOUD_VOICE_MAP.yt_teacher_male.rate}x), ` +
+        `Examiner=${CLOUD_VOICE_MAP.yt_examiner.voice} (${CLOUD_VOICE_MAP.yt_examiner.rate}x)`
+    );
+  }
+  console.log(`📚 Target Lessons: ${lessonIds.join(', ')}`);
+  for (const id of lessonIds) {
+    validateSpecGates(ALL_LESSONS[id]);
+  }
+
+  const results = [];
+  for (const id of lessonIds) {
+    results.push(await renderLesson(ALL_LESSONS[id]));
+  }
+
+  console.log('\n✅ ALL REQUESTED V3.2 RENDERS FINISHED:');
+  for (const r of results) {
+    console.log(`   - ${r.id}: ${r.mp4FileName} (${r.durationSec}s, ${r.sizeMiB} MiB, A/V ${r.avDiffSec}s, ${r.lufs} LUFS, ${r.avgWpm} WPM)`);
+  }
 }
 
 main().catch((err) => {
-  console.error('❌ V3 Pilot failed:', err);
+  console.error('❌ V3.2 Render failed:', err);
   process.exit(1);
 });

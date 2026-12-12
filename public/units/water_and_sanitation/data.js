@@ -1193,52 +1193,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 2–3) (50 mins)",
+            "focus": "Celtic Settlement and the Roman Conquest, Gravity Hydraulics: Aqueducts and Water Towers, The Thermae: Public Baths and Hypocaust Heating • Open Cornell Notes (pp. 2–3)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving foundational prior knowledge (pre-Roman Iron Age hillfort settlements and why fresh running water matters for preventing disease—strictly zero self-testing of today's new content)."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Pre-Roman Iron Age hillfort settlements and why fresh running water reduces disease (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Pre-Roman Iron Age hillfort settlements and why fresh running water reduces disease (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Celtic Settlement & the Roman Conquest\", \"Gravity Hydraulics: Aqueducts & Water Towers\", and \"The Thermae: Public Baths & Hypocaust Heating\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 2–3) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 2–3)",
+                "instruction": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (Celtic Settlement and the Roman Conquest, Gravity Hydraulics: Aqueducts and Water Towers, The Thermae: Public Baths and Hypocaust Heating) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3.",
+                "activity": "Open Workbook pp. 2–3 and model Stage 1 worked shorthand lines 1–3 on the board; read Stages 1–3 (Celtic Settlement and the Roman Conquest, Gravity Hydraulics: Aqueducts and Water Towers, The Thermae: Public Baths and Hypocaust Heating) aloud, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 2–3."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Inscribed Roman Lead Water Pipe (Fistula) from Aquae…) and Source C (Architectural Cutaway Reconstruction of a Roman…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)) and Source B (Bath Curse Tablet of Docilianus (Tab. Sulis 10)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)) and Source B (Bath Curse Tablet of Docilianus (Tab. Sulis 10)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"If Roman towns had stone aqueducts, heated thermae baths, and flushed latrines, why did ordinary townsfolk still suffer from dysentery, whipworm, and lead poisoning?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"If Roman towns had stone aqueducts, heated thermae baths, and flushed latrines, why did ordinary townsfolk still suffer from dysentery, whipworm, and lead poisoning?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 4) & Extended Writing (p. 5) (50 mins)",
+            "focus": "Stages 4–5 (Public Latrines, the Tersorium and the Lead Paradox & Romanitas and the AD 410 Collapse), Causal Contribution Pie: Why Did Rome Build Aqueducts, Baths & Latrines? (p. 4) & Writing (p. 5)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Celtic Settlement & the Roman Conquest\" → \"The Thermae: Public Baths & Hypocaust Heating\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (Celtic Settlement and the Roman Conquest, Gravity Hydraulics: Aqueducts and Water Towers, The Thermae: Public Baths and Hypocaust Heating) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 2–3 covering Stages 1–3 (Celtic Settlement and the Roman Conquest, Gravity Hydraulics: Aqueducts and Water Towers, The Thermae: Public Baths and Hypocaust Heating) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Public Latrines, the Tersorium & the Lead Paradox\" and \"Historical Verdict: Romanitas, Imperial Prestige & The AD 410 Collapse\") to complete the Verso spine, then interrogate Source B (Roman Bronze Strigils and Oil Flask (Aryballos)), Source D (Seneca the Younger, Letters from a Stoic: Life Above…), Source E (Cupid on a Dolphin Mosaic from the Bath Suite at…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Public Latrines, the Tersorium and the Lead Paradox & Romanitas and the AD 410 Collapse) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"Did Roman Public Health Help Everyone?\" visual organiser, then compare Source C (Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)), Source D (Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)), Source E (Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD)).",
+                "activity": "Read Stages 4–5 (Public Latrines, the Tersorium and the Lead Paradox & Romanitas and the AD 410 Collapse) to complete Workbook pp. 2–3 plus the summary lines and unpack the \"Did Roman Public Health Help Everyone?\" visual organiser, then compare Source C (Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)), Source D (Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)), Source E (Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Causal Contribution Pie: Why Did Rome Build Aqueducts, Baths & Latrines? (p. 4) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 4)",
+                "instruction": "Complete Causal Contribution Pie: Why Did Rome Build Aqueducts, Baths & Latrines? (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Causal Contribution Pie: Why Did Rome Build Aqueducts, Baths & Latrines? (p. 4) facing pp. 2–3, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 5) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 5)",
+                "instruction": "Write KS3 PEEL explanation on Roman water and sanitation systems on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27)).",
+                "activity": "Write KS3 PEEL explanation on Roman water and sanitation systems on Workbook p. 5 using notes from pp. 2–3 and p. 4, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27))."
               }
             ]
           }
@@ -1688,7 +1706,7 @@ export default {
           ],
           "answer": "Thermae",
           "a": "Thermae",
-          "explanation": "The centerpiece of Roman urban hygiene was the communal public bathhouse (thermae), open to all citizens for a tiny copper coin."
+          "explanation": "The centrepiece of Roman urban hygiene was the communal public bathhouse (thermae), open to all citizens for a tiny copper coin."
         },
         {
           "stage": 3,
@@ -2526,7 +2544,7 @@ export default {
             "stage": 3,
             "question": "What were large public bathhouses called in Roman Britain?",
             "answer": "Thermae",
-            "explanation": "The centerpiece of Roman urban hygiene was the communal public bathhouse (thermae), open to all citizens for a tiny copper coin."
+            "explanation": "The centrepiece of Roman urban hygiene was the communal public bathhouse (thermae), open to all citizens for a tiny copper coin."
           },
           {
             "stage": 4,
@@ -3066,52 +3084,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 6–7) (50 mins)",
+            "focus": "The Medieval Borough Boom and Polluted Lanes, Municipal Waste Battles: Rakers, Gong Farmers and Court Leet Fines, Monastic Hydraulics: Christchurch Priory and Five Settling Tanks • Open Cornell Notes (pp. 6–7)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"How much progress did the Romans make in public health?\": Celtic Settlement & the Roman Conquest, Gravity Hydraulics: Aqueducts & Water Towers, The Thermae: Public Baths & Hypocaust Heating) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (Roman aqueducts, heated thermae, public latrines, lead pipes, and AD 410 collapse) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 1 (Roman aqueducts, heated thermae, public latrines, lead pipes, and AD 410 collapse) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Medieval Borough Boom & Overhanging Jetties\", \"Municipal Waste Battles: Rakers, Gong Farmers & Court Leet Fines\", and \"Monastic Hydraulics: Canterbury Priory’s Five Settling Tanks\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 6–7) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 6–7)",
+                "instruction": "Open Workbook pp. 6–7 and read Stages 1–3 (The Medieval Borough Boom and Polluted Lanes, Municipal Waste Battles: Rakers, Gong Farmers and Court Leet Fines, Monastic Hydraulics: Christchurch Priory and Five Settling Tanks) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7.",
+                "activity": "Open Workbook pp. 6–7 and read Stages 1–3 (The Medieval Borough Boom and Polluted Lanes, Municipal Waste Battles: Rakers, Gong Farmers and Court Leet Fines, Monastic Hydraulics: Christchurch Priory and Five Settling Tanks) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 6–7."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Winchester Court Leet Presentments for Public…) and Source C (Waterworks Plan of Christ Church Priory, Canterbury…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Winchester Court Leet Presentments for Public Nuisance (1421)) and Source B (London Assize of Nuisance — Alice Wade’s Wooden Privy Pipe (1314)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Winchester Court Leet Presentments for Public Nuisance (1421)) and Source B (London Assize of Nuisance — Alice Wade’s Wooden Privy Pipe (1314)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why were small municipal fines of 6d or 12d ineffective at permanently keeping medieval streets clean?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did Christ Church Priory in Canterbury enjoy five-stage filtered spring water in c. 1165 while nearby medieval market boroughs struggled with polluted rivers and overflowing gutters?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did Christ Church Priory in Canterbury enjoy five-stage filtered spring water in c. 1165 while nearby medieval market boroughs struggled with polluted rivers and overflowing gutters?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 8) & Extended Writing (p. 9) (50 mins)",
+            "focus": "Stages 4–5 (The Black Death Catastrophe and Miasma Belief & The 1388 Statute of Cambridge and Civic Effort), Clash of Historians Spectrum: Did Medieval People Care About Dirt? (p. 8) & Writing (p. 9)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Medieval Borough Boom & Overhanging Jetties\" → \"Monastic Hydraulics: Canterbury Priory’s Five Settling Tanks\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The Medieval Borough Boom and Polluted Lanes, Municipal Waste Battles: Rakers, Gong Farmers and Court Leet Fines, Monastic Hydraulics: Christchurch Priory and Five Settling Tanks) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 6–7 covering Stages 1–3 (The Medieval Borough Boom and Polluted Lanes, Municipal Waste Battles: Rakers, Gong Farmers and Court Leet Fines, Monastic Hydraulics: Christchurch Priory and Five Settling Tanks) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Black Death Catastrophe: Bubonic Plague & Miasma Dogma\" and \"Historical Verdict: The 1388 Statute of Cambridge & Peasant Realities\") to complete the Verso spine, then interrogate Source B (Monastic Water Management and Fish Ponds at…), Source D (Toggenburg Bible Illumination: Lancing a Plague Bubo…), Source E (The 1388 Statute of Cambridge (Parliament of Richard II)) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The Black Death Catastrophe and Miasma Belief & The 1388 Statute of Cambridge and Civic Effort) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Monasteries vs Crowded Medieval Towns\" visual organiser, then compare Source C (Waterworks Plan of Christ Church Priory, Canterbury (Eadwine Psalter, c.1165)), Source D (Toggenburg Bible Illumination: Plague Sufferers Covered in Boils (1411)), Source E (The 1388 Statute of Cambridge (Parliament of Richard II)).",
+                "activity": "Read Stages 4–5 (The Black Death Catastrophe and Miasma Belief & The 1388 Statute of Cambridge and Civic Effort) to complete Workbook pp. 6–7 plus the summary lines and unpack the \"Monasteries vs Crowded Medieval Towns\" visual organiser, then compare Source C (Waterworks Plan of Christ Church Priory, Canterbury (Eadwine Psalter, c.1165)), Source D (Toggenburg Bible Illumination: Plague Sufferers Covered in Boils (1411)), Source E (The 1388 Statute of Cambridge (Parliament of Richard II))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Clash of Historians Spectrum: Did Medieval People Care About Dirt? (p. 8) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 8)",
+                "instruction": "Complete Clash of Historians Spectrum: Did Medieval People Care About Dirt? (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Clash of Historians Spectrum: Did Medieval People Care About Dirt? (p. 8) facing pp. 6–7, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 9) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 9)",
+                "instruction": "Write KS3 PEEL comparing medieval towns and monastic hydraulics on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27)).",
+                "activity": "Write KS3 PEEL comparing medieval towns and monastic hydraulics on Workbook p. 9 using notes from pp. 6–7 and p. 8, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27))."
               }
             ]
           }
@@ -4802,7 +4838,37 @@ export default {
               "studio_voice_label": "London Bill of Mortality for the…"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> During the Scientific Revolution, royal doctor William Harvey mapped blood flow and Robert Hooke built microscopes, yet epidemic medicine remained trapped in medieval miasma theory. When the Great Plague killed nearly 100,000 Londoners in 1665, officials still blamed foul night air.</p><p class=\"prose-p\">Watchmen locked infected families behind doors painted with a red cross with \"Lord Have Mercy Upon Us\". Meanwhile, schoolboys at Eton College were ordered to smoke tobacco against bad air. Killing cats and dogs only helped rat fleas spread, proving doctors still missed the real cause.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> During the Scientific Revolution, royal doctor William Harvey mapped blood flow and Robert Hooke built microscopes, yet epidemic medicine remained trapped in medieval miasma theory. When the Great Plague killed nearly 100,000 Londoners in 1665, officials still blamed foul night air.</p><p class=\"prose-p\">Watchmen locked infected families behind doors painted with a red cross with \"Lord Have Mercy Upon Us\". Meanwhile, schoolboys at Eton College were ordered to smoke tobacco against bad air. Killing cats and dogs only helped rat fleas spread, proving doctors still missed the real cause.</p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Tudor & Stuart London • 1500–1665",
+            "title": "Early Modern Innovations vs Everyday Squalor",
+            "cards": [
+              {
+                "badge": "1500–1700",
+                "title": "500,000+ Londoners",
+                "summary": "Population doubled; families crowded into timber overhangs and damp cellars with leaky elm pipes and backyard cesspits."
+              },
+              {
+                "badge": "1596",
+                "title": "Harington’s Flush Toilet",
+                "summary": "Queen Elizabeth kept one working \"Ajax\" valve toilet at Richmond Palace, yet without street mains or sewers it remained a novelty."
+              },
+              {
+                "badge": "1613",
+                "title": "Myddelton’s New River",
+                "summary": "A 38-mile channel carried fresh Hertfordshire spring water into Islington, though only wealthy fee-paying homes got piped taps."
+              },
+              {
+                "badge": "1660 & 1665",
+                "title": "Pepys’s Cellar & Great Plague",
+                "summary": "Cracked brick cesspits leaked raw sewage into Samuel Pepys’s basement, and miasma dogma failed to halt 100,000 plague deaths."
+              }
+            ],
+            "discussion_prompt": "Why did clever inventions like Harington’s toilet and the New River leave ordinary Stuart Londoners just as exposed to disease?",
+            "prose_hash": "210ac61f67ba"
+          }
         }
       ],
       "tasks": [
@@ -4907,52 +4973,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 10–11) (50 mins)",
+            "focus": "The Great Metropolis: Tudor and Stuart London's Population Boom, Royal Curiosity: Sir John Harington's Flush Toilet, Private Water for Paying Homes: Hugh Myddelton and the New River • Open Cornell Notes (pp. 10–11) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"Why did public health decline during the Middle Ages?\": The Medieval Borough Boom & Overhanging Jetties, Municipal Waste Battles: Rakers, Gong Farmers & Court Leet Fines, Monastic Hydraulics: Canterbury Priory’s Five Settling Tanks) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (Medieval rakers & Court Leet fines, Canterbury Priory tanks, 1348 plague, and 1388 Statute) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 2 (Medieval rakers & Court Leet fines, Canterbury Priory tanks, 1348 plague, and 1388 Statute) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Great Metropolis: Tudor London’s Population Boom & Overhangs\", \"The Royal Novelty: Sir John Harington’s Flush Toilet\", and \"Private Water for the Wealthy: Sir Hugh Myddelton & The New River\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 10–11) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 10–11)",
+                "instruction": "Open Workbook pp. 10–11 and read Stages 1–3 (The Great Metropolis: Tudor and Stuart London's Population Boom, Royal Curiosity: Sir John Harington's Flush Toilet, Private Water for Paying Homes: Hugh Myddelton and the New River) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Josse Lieferinxe’s Saint Sebastian Interceding for the Plague-Stricken (1497) with Albert Edelfelt’s Louis Pasteur in His Laboratory (1885) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 10–11 and read Stages 1–3 (The Great Metropolis: Tudor and Stuart London's Population Boom, Royal Curiosity: Sir John Harington's Flush Toilet, Private Water for Paying Homes: Hugh Myddelton and the New River) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 10–11. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Josse Lieferinxe’s Saint Sebastian Interceding for the Plague-Stricken (1497) with Albert Edelfelt’s Louis Pasteur in His Laboratory (1885) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (John Stow, 'A Survey of London' on Overcrowded…) and Source B (Technical Schematic from 'The Metamorphosis of Ajax'…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Lord Mayor’s Orders on Female \"Women Searchers\" (1665)) and Source B (Technical Schematic from 'The Metamorphosis of Ajax' by Sir John Harington (1596)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Lord Mayor’s Orders on Female \"Women Searchers\" (1665)) and Source B (Technical Schematic from 'The Metamorphosis of Ajax' by Sir John Harington (1596)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did the construction of cantilevered overhanging houses make street sanitation and disease outbreaks far worse in Tudor London?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"If Sir John Harington invented a working flush toilet in 1596 and Sir Hugh Myddelton opened the 38-mile New River in 1613, why was Samuel Pepys still stepping in raw sewage in his cellar in 1660?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"If Sir John Harington invented a working flush toilet in 1596 and Sir Hugh Myddelton opened the 38-mile New River in 1613, why was Samuel Pepys still stepping in raw sewage in his cellar in 1660?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 12) & Extended Writing (p. 13) (50 mins)",
+            "focus": "Stages 4–5 (Nightsoil and Leaking Vaults: Samuel Pepys's Cellar & The 1665 Great Plague and Red Plague Crosses), Invention vs Everyday Squalor Lab (p. 12) & Writing (p. 13)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Great Metropolis: Tudor London’s Population Boom & Overhangs\" → \"Private Water for the Wealthy: Sir Hugh Myddelton & The New River\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (The Great Metropolis: Tudor and Stuart London's Population Boom, Royal Curiosity: Sir John Harington's Flush Toilet, Private Water for Paying Homes: Hugh Myddelton and the New River) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 10–11 covering Stages 1–3 (The Great Metropolis: Tudor and Stuart London's Population Boom, Royal Curiosity: Sir John Harington's Flush Toilet, Private Water for Paying Homes: Hugh Myddelton and the New River) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Nightsoil and Leaking Cesspits: The Misery of Samuel Pepys’ Cellar\" and \"Historical Verdict: The Great Plague of 1665 & The Limits of Science\") to complete the Verso spine, then interrogate Source C (Contemporary Etching of the New River Head and Water…), Source D (Diary Entry of Samuel Pepys, London (20 October 1660)), Source E (London Bill of Mortality for the Week Ending 19…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Nightsoil and Leaking Vaults: Samuel Pepys's Cellar & The 1665 Great Plague and Red Plague Crosses) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"Early Modern Innovations vs Everyday Squalor\" visual organiser, then compare Source C (Thomas Dekker, The Wonderfull Yeare (1603)), Source D (Diary Entry of Samuel Pepys, London (20 October 1660)), Source E (London Bill of Mortality for the Week Ending 19 September 1665).",
+                "activity": "Read Stages 4–5 (Nightsoil and Leaking Vaults: Samuel Pepys's Cellar & The 1665 Great Plague and Red Plague Crosses) to complete Workbook pp. 10–11 plus the summary lines and unpack the \"Early Modern Innovations vs Everyday Squalor\" visual organiser, then compare Source C (Thomas Dekker, The Wonderfull Yeare (1603)), Source D (Diary Entry of Samuel Pepys, London (20 October 1660)), Source E (London Bill of Mortality for the Week Ending 19 September 1665)."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Evaluative Historical Essay • Balanced Judgement (3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Invention vs Everyday Squalor Lab (p. 12) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 12)",
+                "instruction": "Complete Invention vs Everyday Squalor Lab (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Invention vs Everyday Squalor Lab (p. 12) facing pp. 10–11, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 13) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 13)",
+                "instruction": "Write KS3 PEEL evaluating Early Modern progress in water and sanitation (1500–1700) on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27)).",
+                "activity": "Write KS3 PEEL evaluating Early Modern progress in water and sanitation (1500–1700) on Workbook p. 13 using notes from pp. 10–11 and p. 12, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27))."
               }
             ]
           }
@@ -6487,52 +6571,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 16–17) (50 mins)",
+            "focus": "Boomtown Squalor: Back-to-Backs and Overflowing Privies, The Blue Death: Asiatic Cholera and the Miasma Trap, Edwin Chadwick's 1842 Lifespan Tables and the Permissive 1848 Act • Open Cornell Notes (pp. 16–17) & Centrefold Bridge",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"To what extent did towns become filthier during the Early Modern period?\": The Great Metropolis: Tudor London’s Population Boom & Overhangs, The Royal Novelty: Sir John Harington’s Flush Toilet, Private Water for the Wealthy: Sir Hugh Myddelton & The New River) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (Overcrowded Tudor London, Harington’s 1596 toilet, Myddelton’s 1613 New River, and 1665 plague) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 3 (Overcrowded Tudor London, Harington’s 1596 toilet, Myddelton’s 1613 New River, and 1665 plague) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Boomtown Squalor: Back-to-Backs, Cellar Dwellings & Privy Middens\", \"The Blue Death: Asiatic Cholera Strikes & The Miasma Trap\", and \"Edwin Chadwick’s Sanitary Report & The Permissive 1848 Act\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 16–17) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 16–17)",
+                "instruction": "Open Workbook pp. 16–17 and read Stages 1–3 (Boomtown Squalor: Back-to-Backs and Overflowing Privies, The Blue Death: Asiatic Cholera and the Miasma Trap, Edwin Chadwick's 1842 Lifespan Tables and the Permissive 1848 Act) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 16–17. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Josse Lieferinxe’s Saint Sebastian Interceding for the Plague-Stricken (1497) with Albert Edelfelt’s Louis Pasteur in His Laboratory (1885) alongside the lesson narrative.",
+                "activity": "Open Workbook pp. 16–17 and read Stages 1–3 (Boomtown Squalor: Back-to-Backs and Overflowing Privies, The Blue Death: Asiatic Cholera and the Miasma Trap, Edwin Chadwick's 1842 Lifespan Tables and the Permissive 1848 Act) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 16–17. Introduce or consolidate Sheet Centrefold (pp. 14–15) contrasting Josse Lieferinxe’s Saint Sebastian Interceding for the Plague-Stricken (1497) with Albert Edelfelt’s Louis Pasteur in His Laboratory (1885) alongside the lesson narrative."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Dr James Phillips Kay-Shuttleworth on Manchester Slum…) and Source B ('A Court for King Cholera' by John Leech (Punch…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Dr James Phillips Kay-Shuttleworth on Manchester Slum Courts & Cellar Dwellings (1832)) and Source B ('A Court for King Cholera' by John Leech (Punch Magazine, September 1852)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Dr James Phillips Kay-Shuttleworth on Manchester Slum Courts & Cellar Dwellings (1832)) and Source B ('A Court for King Cholera' by John Leech (Punch Magazine, September 1852)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why were speculative landlords permitted to construct unventilated back-to-backs and cellars without any legal sanitary regulations before 1848?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did Edwin Chadwick's shocking 1842 Sanitary Report fail to force councils to build sewers, whereas the eighteen-day 'Great Stink' of summer 1858 unlocked £3 million immediately?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Why did Edwin Chadwick's shocking 1842 Sanitary Report fail to force councils to build sewers, whereas the eighteen-day 'Great Stink' of summer 1858 unlocked £3 million immediately?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 18) & Extended Writing (p. 19) (50 mins)",
+            "focus": "Stages 4–5 (The Toxic Thames and the Great Stink of June 1858 & Joseph Bazalgette's 318 Million Bricks and Intercepting Sewers), Crisis-to-Action Living Graph: From 1800 Slums to the 1858 Great Stink (p. 18) & Writing (p. 19)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Boomtown Squalor: Back-to-Backs, Cellar Dwellings & Privy Middens\" → \"Edwin Chadwick’s Sanitary Report & The Permissive 1848 Act\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 16–17 covering Stages 1–3 (Boomtown Squalor: Back-to-Backs and Overflowing Privies, The Blue Death: Asiatic Cholera and the Miasma Trap, Edwin Chadwick's 1842 Lifespan Tables and the Permissive 1848 Act) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 16–17 covering Stages 1–3 (Boomtown Squalor: Back-to-Backs and Overflowing Privies, The Blue Death: Asiatic Cholera and the Miasma Trap, Edwin Chadwick's 1842 Lifespan Tables and the Permissive 1848 Act) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Toxic Tide & The Great Stink of London\" and \"Sir Joseph Bazalgette’s Civil Engineering Triumph: 82 Miles of Sewers\") to complete the Verso spine, then interrogate Source C (Edwin Chadwick's 'Report on the Sanitary Condition of…), Source D ('Father Thames Introducing His Offspring to the Fair…), Source E (Construction of the Low-Level Intercepting Sewer (The…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (The Toxic Thames and the Great Stink of June 1858 & Joseph Bazalgette's 318 Million Bricks and Intercepting Sewers) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"Miasma \"Bad Air\" vs Waterborne Reality\" visual organiser, then compare Source C (Edwin Chadwick's 'Report on the Sanitary Condition of the Labouring Population' (1842)), Source D (Henry Mayhew on Jacob’s Island, Bermondsey (24 September 1849)), Source E (Twin Outfall Sewer Tunnels at Wick Lane, Old Ford (The Illustrated London News, 1859)).",
+                "activity": "Read Stages 4–5 (The Toxic Thames and the Great Stink of June 1858 & Joseph Bazalgette's 318 Million Bricks and Intercepting Sewers) to complete Workbook pp. 16–17 plus the summary lines and unpack the \"Miasma \"Bad Air\" vs Waterborne Reality\" visual organiser, then compare Source C (Edwin Chadwick's 'Report on the Sanitary Condition of the Labouring Population' (1842)), Source D (Henry Mayhew on Jacob’s Island, Bermondsey (24 September 1849)), Source E (Twin Outfall Sewer Tunnels at Wick Lane, Old Ford (The Illustrated London News, 1859))."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Crisis-to-Action Living Graph: From 1800 Slums to the 1858 Great Stink (p. 18) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 18)",
+                "instruction": "Complete Crisis-to-Action Living Graph: From 1800 Slums to the 1858 Great Stink (p. 18) facing pp. 16–17, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Crisis-to-Action Living Graph: From 1800 Slums to the 1858 Great Stink (p. 18) facing pp. 16–17, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 19) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 19)",
+                "instruction": "Write KS3 PEEL explaining industrial urban decline and the 1858 turning point on Workbook p. 19 using notes from pp. 16–17 and p. 18, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27)).",
+                "activity": "Write KS3 PEEL explaining industrial urban decline and the 1858 turning point on Workbook p. 19 using notes from pp. 16–17 and p. 18, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27))."
               }
             ]
           }
@@ -7918,7 +8020,40 @@ export default {
           "image_alt": "Victorian red-brick gable facade of Eastney Beam Engine House in Portsmouth with tall arched industrial windows and carved stone date plaque reading 1887 above the doorway",
           "caption": "Eastney Beam Engine House, Portsmouth (1887): Built as British councils invested heavily in steam sewage pumping stations, Medical Officers of Health, and clean piped water under the compulsory Public Health Act of 1875.",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Once working-class town men won the vote in 1867 alongside Pasteur’s germ proof, politicians could no longer ignore filthy slums. In 1875, Prime Minister Benjamin Disraeli steered the Public Health Act of 1875 through Parliament, ending laissez-faire excuses in sanitation.</p><p class=\"prose-p\">Unlike the weak 1848 Act, the new law succeeded because it was strictly compulsory across Great Britain. Councils had to appoint Medical Officers of Health and water inspectors, and provide clean piped water, refuse collection, and covered sewers. Two millennia after Roman aqueducts, clean water had become a legal right for every street.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Once working-class town men won the vote in 1867 alongside Pasteur’s germ proof, politicians could no longer ignore filthy slums. In 1875, Prime Minister Benjamin Disraeli steered the Public Health Act of 1875 through Parliament, ending laissez-faire excuses in sanitation.</p><p class=\"prose-p\">Unlike the weak 1848 Act, the new law succeeded because it was strictly compulsory across Great Britain. Councils had to appoint Medical Officers of Health and water inspectors, and provide clean piped water, refuse collection, and covered sewers. Two millennia after Roman aqueducts, clean water had become a legal right for every street.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Once working-class town men won the vote in 1867 alongside Pasteur’s germ proof, politicians could no longer ignore filthy slums. In 1875, Prime Minister Benjamin Disraeli steered the Public Health Act of 1875 through Parliament, ending laissez-faire excuses in sanitation.</p><p class=\"prose-p\">Unlike the weak 1848 Act, the new law succeeded because it was strictly compulsory across Great Britain. Councils had to appoint Medical Officers of Health and water inspectors, and provide clean piped water, refuse collection, and covered sewers. Two millennia after Roman aqueducts, clean water had become a legal right for every street.</p>",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Defeating Cholera • 1854–1875",
+            "title": "From Soho’s Spot Map to Compulsory Clean Water",
+            "nodes": [
+              {
+                "date": "Aug 1854",
+                "title": "John Snow’s Spot Map",
+                "detail": "Over 500 Soho deaths clustered near Broad Street pump; Lion Brewery workers drinking beer escaped.",
+                "hinge": "Snow traced deaths straight to one well."
+              },
+              {
+                "date": "8 Sept 1854",
+                "title": "Pump Handle Removed",
+                "detail": "Workmen removed the handle; Rev. Whitehead traced Baby Frances’s cesspool three feet from the well.",
+                "hinge": "Outbreaks stopped, yet national officials doubted."
+              },
+              {
+                "date": "1861 & 1884",
+                "title": "Germ Theory & Cholera",
+                "detail": "Pasteur proved germs cause disease, and Koch isolated the comma-shaped cholera microbe.",
+                "hinge": "Microscope proof buried miasma theory."
+              },
+              {
+                "date": "1875",
+                "title": "Public Health Act",
+                "detail": "After 1867 votes, Disraeli forced councils to supply clean water and sewers."
+              }
+            ],
+            "discussion_prompt": "Why did both Pasteur’s proof and working-class votes matter for the 1875 Act?",
+            "prose_hash": "449701d360b7"
+          }
         }
       ],
       "video": [
@@ -8186,52 +8321,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 20–21) (50 mins)",
+            "focus": "Panic in Soho and the Miasma Blind Spot, Detective Epidemiology: Dr John Snow's Soho Spot Map, Baby Frances Lewis, 40 Broad Street and the Pump Handle • Open Cornell Notes (pp. 20–21)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"How did industrial growth and the 'Great Stink' force Britain to build modern sewers?\": Boomtown Squalor: Back-to-Backs, Cellar Dwellings & Privy Middens, The Blue Death: Asiatic Cholera Strikes & The Miasma Trap, Edwin Chadwick’s Sanitary Report & The Permissive 1848 Act) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (Back-to-backs, 1831 cholera, Chadwick 1842/1848, Great Stink 1858, and Bazalgette) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiry 4 (Back-to-backs, 1831 cholera, Chadwick 1842/1848, Great Stink 1858, and Bazalgette) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"The Soho Cholera Outbreak & Miasma Dogma\", \"The Medical Detective: Dr John Snow & The Broad Street Investigation\", and \"The Cesspool Revelation: 40 Broad Street & The Removed Handle\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 20–21) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 20–21)",
+                "instruction": "Open Workbook pp. 20–21 and read Stages 1–3 (Panic in Soho and the Miasma Blind Spot, Detective Epidemiology: Dr John Snow's Soho Spot Map, Baby Frances Lewis, 40 Broad Street and the Pump Handle) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21.",
+                "activity": "Open Workbook pp. 20–21 and read Stages 1–3 (Panic in Soho and the Miasma Blind Spot, Detective Epidemiology: Dr John Snow's Soho Spot Map, Baby Frances Lewis, 40 Broad Street and the Pump Handle) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 20–21."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source B (Dr John Snow's 1854 Cholera Spot Map of Soho (Broad…) and Source A (Dr John Snow's Published Case Study: The Lion Brewery…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (John Snow on Susannah Eley of Hampstead (1855)) and Source B (Dr John Snow's 1854 Cholera Spot Map of Soho (Broad Street Area)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (John Snow on Susannah Eley of Hampstead (1855)) and Source B (Dr John Snow's 1854 Cholera Spot Map of Soho (Broad Street Area)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why did Snow use a geographical spot map rather than a conventional statistical table to present his findings to the Board of Health?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"If Dr John Snow proved the Broad Street pump spread cholera in September 1854, why did doctors and town councils across Britain still resist water reform until Pasteur (1861), Koch (1884), and the 1875 Public Health Act?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"If Dr John Snow proved the Broad Street pump spread cholera in September 1854, why did doctors and town councils across Britain still resist water reform until Pasteur (1861), Koch (1884), and the 1875 Public Health Act?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 22) & Extended Writing (p. 23) (50 mins)",
+            "focus": "Stages 4–5 (Pasteur's Swan-Neck Flasks (1861) and Koch's Cholera Microbe & Disraeli's Compulsory 1875 Public Health Act), Cholera Conquest Priority Pyramid (p. 22) & Writing (p. 23)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"The Soho Cholera Outbreak & Miasma Dogma\" → \"The Cesspool Revelation: 40 Broad Street & The Removed Handle\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (Panic in Soho and the Miasma Blind Spot, Detective Epidemiology: Dr John Snow's Soho Spot Map, Baby Frances Lewis, 40 Broad Street and the Pump Handle) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 20–21 covering Stages 1–3 (Panic in Soho and the Miasma Blind Spot, Detective Epidemiology: Dr John Snow's Soho Spot Map, Baby Frances Lewis, 40 Broad Street and the Pump Handle) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Louis Pasteur’s Germ Theory (1861) & Robert Koch’s Cholera Bacterium\" and \"The Public Health Act of 1875 & The Fall of Laissez-Faire\") to complete the Verso spine, then interrogate Source C (Reverend Henry Whitehead's Vestry Report on the 40…), Source D (Louis Pasteur's Swan-Neck Flask Microbiology…), Source E (The Public Health Act 1875 (38 & 39 Vict. c. 55):…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Pasteur's Swan-Neck Flasks (1861) and Koch's Cholera Microbe & Disraeli's Compulsory 1875 Public Health Act) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"From Soho’s Spot Map to Compulsory Clean Water\" visual organiser, then compare Source C (Reverend Henry Whitehead's Vestry Report on the 40 Broad Street Cesspool (1855)), Source D (Diagram of Louis Pasteur's Swan-Neck Flask Experiment (1861)), Source E (The Public Health Act 1875 (38 & 39 Vict. c. 55): Compulsory Municipal Sanitary Provision).",
+                "activity": "Read Stages 4–5 (Pasteur's Swan-Neck Flasks (1861) and Koch's Cholera Microbe & Disraeli's Compulsory 1875 Public Health Act) to complete Workbook pp. 20–21 plus the summary lines and unpack the \"From Soho’s Spot Map to Compulsory Clean Water\" visual organiser, then compare Source C (Reverend Henry Whitehead's Vestry Report on the 40 Broad Street Cesspool (1855)), Source D (Diagram of Louis Pasteur's Swan-Neck Flask Experiment (1861)), Source E (The Public Health Act 1875 (38 & 39 Vict. c. 55): Compulsory Municipal Sanitary Provision)."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Extended Historical Writing • Causal Explanation (2–3 Paragraphs • 15 mins))."
+                "phase": "Phase 3: Cholera Conquest Priority Pyramid (p. 22) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 22)",
+                "instruction": "Complete Cholera Conquest Priority Pyramid (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Cholera Conquest Priority Pyramid (p. 22) facing pp. 20–21, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 23) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 23)",
+                "instruction": "Write KS3 PEEL explaining why public health transformed between 1854 and 1900 on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27)).",
+                "activity": "Write KS3 PEEL explaining why public health transformed between 1854 and 1900 on Workbook p. 23 using notes from pp. 20–21 and p. 22, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27))."
               }
             ]
           }
@@ -9786,52 +9939,70 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • 50 mins)",
+            "title": "Lesson 1: Context, Shared Reading & Early Evidence (Stages 1–3 • pp. 26–27) (50 mins)",
+            "focus": "From Cholera Death Traps to Clean Piped Cities, Detective Epidemiology: Dr John Snow and the Broad Street Pump, Monumental Engineering: Joseph Bazalgette and the Great Stink • Open Cornell Notes (pp. 26–27)",
             "phases": [
               {
-                "time": "00–08m",
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Complete the 5-question Do Now starter retrieving last lesson (\"How did Dr John Snow, Germ Theory, and the 1875 Public Health Act conquer water-borne disease?\": The Soho Cholera Outbreak & Miasma Dogma, The Medical Detective: Dr John Snow & The Broad Street Investigation, The Cesspool Revelation: 40 Broad Street & The Removed Handle) alongside earlier unit recall."
+                "instruction": "Complete the 5-question spaced Do Now retrieving Enquiries 1–5 (Snow 1854, Bazalgette 1858, Pasteur 1861, Koch 1884, and the compulsory 1875 Public Health Act) (strictly zero pre-testing of today’s new content).",
+                "activity": "Complete the 5-question spaced Do Now retrieving Enquiries 1–5 (Snow 1854, Bazalgette 1858, Pasteur 1861, Koch 1884, and the compulsory 1875 Public Health Act) (strictly zero pre-testing of today’s new content)."
               },
               {
-                "time": "08–28m",
-                "label": "Modelled Shared Reading & Verso Spine (Stages 1–3)",
-                "instruction": "Read Stages 1–3 (\"Deconstructing the Question: The 19th-Century Transformation\", \"Reason 1: Dr John Snow & Scientific Epidemiology\", and \"Reason 2: Sir Joseph Bazalgette & Civil Engineering\") aloud or with 1.0x studio audio, guiding pupils to summarise each stage on their Verso Pupil Workbook spine."
+                "phase": "Phase 2: Shared Reading & Open Cornell Notes (pp. 26–27) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Cornell (pp. 26–27)",
+                "instruction": "Open Workbook pp. 26–27 and read Stages 1–3 (From Cholera Death Traps to Clean Piped Cities, Detective Epidemiology: Dr John Snow and the Broad Street Pump, Monumental Engineering: Joseph Bazalgette and the Great Stink) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 26–27.",
+                "activity": "Open Workbook pp. 26–27 and read Stages 1–3 (From Cholera Death Traps to Clean Piped Cities, Detective Epidemiology: Dr John Snow and the Broad Street Pump, Monumental Engineering: Joseph Bazalgette and the Great Stink) aloud or with studio audio, guiding pupils to record concise Stage 1–3 bullet notes and recall cues in the 35mm margin on Workbook pp. 26–27."
               },
               {
-                "time": "28–44m",
-                "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Portrait and Sanitary Campaign of Edwin Chadwick…) and Source B (Microscopic Examination of Broad Street Pump Water by…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Interrogate Source A (Octavia Hill, Homes of the London Poor (1875)) and Source B (Microscopic Examination of Broad Street Pump Water by Dr Arthur Hill Hassall (1854)), cross-referencing provenance and specific evidence against Stages 1–3.",
+                "activity": "Interrogate Source A (Octavia Hill, Homes of the London Poor (1875)) and Source B (Microscopic Examination of Broad Street Pump Water by Dr Arthur Hill Hassall (1854)), cross-referencing provenance and specific evidence against Stages 1–3."
               },
               {
-                "time": "44–50m",
-                "label": "Formative Hinge Plenary",
-                "instruction": "Check whole-class understanding before Lesson 2 using the Hinge Question: \"Why is Chadwick considered the father of British public health despite his mistaken belief in miasma?\""
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Which single factor turned scientific ideas and engineering blueprints into clean water for every town across Great Britain—not just London—by 1900, and how did the four factors lock together?\"",
+                "activity": "Check whole-class understanding before Lesson 2 via Class Discussion: \"Which single factor turned scientific ideas and engineering blueprints into clean water for every town across Great Britain—not just London—by 1900, and how did the four factors lock together?\""
               }
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Turning Points, Disciplinary Sources & Extended Writing (Stages 4–5 • 50 mins)",
+            "title": "Lesson 2: Stages 4–5, Thinking Lab (p. 26) & Extended Writing (p. 27) (50 mins)",
+            "focus": "Stages 4–5 (Laboratory Proof: Louis Pasteur's Germ Theory and Robert Koch & The Compulsory State: Votes and the 1875 Public Health Act), Enquiry 6 Masterclass Prep: Three-Factor Essay Plan (p. 26) & Writing (p. 27)",
             "phases": [
               {
-                "time": "00–08m",
-                "label": "Part 1 Retrieval & Vocabulary Anchor",
-                "instruction": "Rapid recall of Lesson 1 Stages 1–3 (\"Deconstructing the Question: The 19th-Century Transformation\" → \"Reason 2: Sir Joseph Bazalgette & Civil Engineering\") and core lesson vocabulary before completing the enquiry."
+                "phase": "Phase 1: Cornell Fold Check & Vocabulary Anchor (8 mins)",
+                "time": "8m",
+                "label": "Cornell Fold & Vocab Check",
+                "instruction": "Run a 2-minute fold-margin recall check on Workbook pp. 26–27 covering Stages 1–3 (From Cholera Death Traps to Clean Piped Cities, Detective Epidemiology: Dr John Snow and the Broad Street Pump, Monumental Engineering: Joseph Bazalgette and the Great Stink) and core Tier-3 terms before finishing the enquiry.",
+                "activity": "Run a 2-minute fold-margin recall check on Workbook pp. 26–27 covering Stages 1–3 (From Cholera Death Traps to Clean Piped Cities, Detective Epidemiology: Dr John Snow and the Broad Street Pump, Monumental Engineering: Joseph Bazalgette and the Great Stink) and core Tier-3 terms before finishing the enquiry."
               },
               {
-                "time": "08–24m",
-                "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Reason 3: Louis Pasteur & The Germ Theory\" and \"Reason 4: Government Legislation & The 1875 Public Health Act\") to complete the Verso spine, then interrogate Source C (Construction of the Low-Level Intercepting Sewer (1862)), Source D (Louis Pasteur's Original Glass Swan-Neck Flask…), Source E (The Public Health Act 1875 (38 & 39 Vict. c. 55):…) to weigh competing perspectives."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E Cross-Referencing (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5 (Laboratory Proof: Louis Pasteur's Germ Theory and Robert Koch & The Compulsory State: Votes and the 1875 Public Health Act) to complete Workbook pp. 26–27 plus the summary lines and unpack the \"How Science Ended Britain’s Water Crisis\" visual organiser, then compare Source C (Mary Seacole on Cholera Contagion (1857)), Source D (Louis Pasteur's Original Glass Swan-Neck Flask (Institut Pasteur, Paris)), Source E (The Public Health Act 1875 (38 & 39 Vict. c. 55): Compulsory Municipal Sanitary Provision).",
+                "activity": "Read Stages 4–5 (Laboratory Proof: Louis Pasteur's Germ Theory and Robert Koch & The Compulsory State: Votes and the 1875 Public Health Act) to complete Workbook pp. 26–27 plus the summary lines and unpack the \"How Science Ended Britain’s Water Crisis\" visual organiser, then compare Source C (Mary Seacole on Cholera Contagion (1857)), Source D (Louis Pasteur's Original Glass Swan-Neck Flask (Institut Pasteur, Paris)), Source E (The Public Health Act 1875 (38 & 39 Vict. c. 55): Compulsory Municipal Sanitary Provision)."
               },
               {
-                "time": "24–44m",
-                "label": "Recto Workbook Extended Writing",
-                "instruction": "Model using the Word Bank and Analytical Connectives, then have pupils complete their Recto writing task (Extended Enquiry Essay • Causal Explanation (3 Paragraphs • 30 mins))."
+                "phase": "Phase 3: Enquiry 6 Masterclass Prep: Three-Factor Essay Plan (p. 26) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 26)",
+                "instruction": "Complete Enquiry 6 Masterclass Prep: Three-Factor Essay Plan (p. 26) facing pp. 26–27, weighing causal drivers and primary evidence directly on the worksheet before drafting.",
+                "activity": "Complete Enquiry 6 Masterclass Prep: Three-Factor Essay Plan (p. 26) facing pp. 26–27, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "time": "44–50m",
-                "label": "Tap-Tile Consolidation & Live Critique",
-                "instruction": "Review one pupil paragraph under the visualiser against the model answer and complete the end-of-lesson Tap-Tile Summary Cloze."
+                "phase": "Phase 4: Extended Writing (p. 27) & Consolidation (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 27)",
+                "instruction": "Write Extended Summative Draft & Teacher Marking Notes (p. 27) on Workbook p. 27 using notes from pp. 26–27 and p. 26, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27)).",
+                "activity": "Write Extended Summative Draft & Teacher Marking Notes (p. 27) on Workbook p. 27 using notes from pp. 26–27 and p. 26, review one model answer under the visualiser, and set the p. 28 Home Read-Aloud QR (Mind-Map Spine (pp. 24–25) & Summative Synthesis Spread (pp. 26–27))."
               }
             ]
           }
