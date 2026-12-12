@@ -289,6 +289,13 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'aqa-gcse',
     board: 'AQA',
   },
+  aqa_conflict_asia: {
+    paperPrefix: 'Paper 1B',
+    title: 'Conflict & Tension in Asia (1950–1975)',
+    shortTitle: 'Conflict & Tension in Asia',
+    stage: 'aqa-gcse',
+    board: 'AQA',
+  },
   aqa_health_people: {
     paperPrefix: 'Paper 2A',
     title: 'Britain: Health & the People (c. 1000–Present)',

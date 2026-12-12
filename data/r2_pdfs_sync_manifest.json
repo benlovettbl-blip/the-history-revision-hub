@@ -12840,6 +12840,216 @@
       "bytes": 1209532,
       "mtimeMs": 1797029633748,
       "uploadedAt": "2026-12-11T22:54:22.007Z"
+    },
+    "pdfs/aqa_conflict_asia_retrieval_answer_key.pdf": {
+      "sha256": "028dbc1daa90492d8674aa452992f39b8bae06d572d28b5664dd8d0d1a14cc76",
+      "md5": "91adcc3afbd863339f4a699faca4d882",
+      "bytes": 493865,
+      "mtimeMs": 1797075820731,
+      "uploadedAt": "2026-12-12T11:59:24.381Z"
+    },
+    "pdfs/aqa_conflict_asia_retrieval_companion.pdf": {
+      "sha256": "ad9868278d7920c145ff9359114d42d55527cc98a0eb08021287659b20df9dbd",
+      "md5": "6ed316aabe6e60a5f67ee9c3a1544b17",
+      "bytes": 1595099,
+      "mtimeMs": 1797075818378,
+      "uploadedAt": "2026-12-12T11:59:24.493Z"
+    },
+    "pdfs/aqa_conflict_asia_pupil_workbook_markscheme.pdf": {
+      "sha256": "f322789fdb8ddd608cbe4370d69fbb0085b6d51c29d85e1beeff6b9d1c155768",
+      "md5": "4276389772dabc2380de46ca63098f5f",
+      "bytes": 1059968,
+      "mtimeMs": 1797076518198,
+      "uploadedAt": "2026-12-12T11:59:24.551Z"
+    },
+    "pdfs/aqa_conflict_asia_textbook_KT1.pdf": {
+      "sha256": "3556001adb587d928e8dce2fd7c56aeb741b6ae704cc19795ceda59bae95b7c0",
+      "md5": "414338d2f72232edc4f26a13adc13802",
+      "bytes": 1681714,
+      "mtimeMs": 1797076301750,
+      "uploadedAt": "2026-12-12T11:59:24.652Z"
+    },
+    "pdfs/aqa_conflict_asia_scheme_of_work.pdf": {
+      "sha256": "19c0d0bfd3ec957012c689cd0afe6dc39e0c4ec862df1b8332b6a69fd082edf3",
+      "md5": "769d56648763e6e6c55eb55964f57204",
+      "bytes": 979101,
+      "mtimeMs": 1797075972731,
+      "uploadedAt": "2026-12-12T11:59:24.670Z"
+    },
+    "pdfs/aqa_conflict_asia_pupil_workbook.pdf": {
+      "sha256": "cc33f8e11f5e7295a1862cf1f262f446f8f48638adeaf533285d9c76e4cdf531",
+      "md5": "36bd3878d6bafb5a5fe8b962ec44da95",
+      "bytes": 4952993,
+      "mtimeMs": 1797076512356,
+      "uploadedAt": "2026-12-12T11:59:24.683Z"
+    },
+    "pdfs/aqa_conflict_asia_mastery_pack_FULL.pdf": {
+      "sha256": "e6bd5f09a2acdbaca43fbc76d513242c29681a77f26b5d4c2fb2e699e2b2df03",
+      "md5": "ddcecc26b50d2b50bb6dfc4514d77637",
+      "bytes": 4248341,
+      "mtimeMs": 1797076636236,
+      "uploadedAt": "2026-12-12T11:59:24.701Z"
+    },
+    "pdfs/aqa_conflict_asia_textbook_KT2.pdf": {
+      "sha256": "905101db23fea8bdca643eb3b1d1e136e175cc2fd14386a38a6e11f7e0db23bd",
+      "md5": "b7d248acabf606ac501e739b415045ef",
+      "bytes": 1764713,
+      "mtimeMs": 1797076310145,
+      "uploadedAt": "2026-12-12T11:59:24.866Z"
+    },
+    "pdfs/aqa_conflict_asia_textbook_KT3.pdf": {
+      "sha256": "51c8b2f6f582e68787551116a1e270ff98f2937f099118faa10a4d25a196e6cf",
+      "md5": "de40b791a6ff87f1f741e81ccf1f9baf",
+      "bytes": 1639284,
+      "mtimeMs": 1797076318479,
+      "uploadedAt": "2026-12-12T11:59:24.911Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_01_workbook.pdf": {
+      "sha256": "0da401174cbb2d556b801d4259c47163c605fb73d2dde64a314fb878d75de8ee",
+      "md5": "a610f06a746da82a79bee2f1771ac608",
+      "bytes": 870675,
+      "mtimeMs": 1797076172810,
+      "uploadedAt": "2026-12-12T11:59:24.934Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_03_workbook.pdf": {
+      "sha256": "adb08c17b9222bc6436b211f3a3fdee6a61d15546f08fbbbc1f89a34b1800e80",
+      "md5": "acb285162195ea4d7b75ecf8d0123815",
+      "bytes": 663785,
+      "mtimeMs": 1797076174413,
+      "uploadedAt": "2026-12-12T11:59:24.944Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_02_workbook.pdf": {
+      "sha256": "9c3a69883d0df39a590021f8f5462c8462afa91528658decf9d9323a9160ab50",
+      "md5": "96871d511d711c496b9bbfa40c018ea0",
+      "bytes": 779787,
+      "mtimeMs": 1797076173605,
+      "uploadedAt": "2026-12-12T11:59:24.962Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_04_workbook.pdf": {
+      "sha256": "511b5aba500e0b78696e88d5c8cdab45a812c0b88db4288d77da2653ef6423b7",
+      "md5": "0af012f338973c8848f600a8dcbc4ccc",
+      "bytes": 546433,
+      "mtimeMs": 1797076175080,
+      "uploadedAt": "2026-12-12T11:59:24.971Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_06_workbook.pdf": {
+      "sha256": "7493a96b8b17682c949641657a5436c547e70130615b65970a58e057d36e6f71",
+      "md5": "74d60fedbecf9011b89fe57033a6a38c",
+      "bytes": 678365,
+      "mtimeMs": 1797076176385,
+      "uploadedAt": "2026-12-12T11:59:25.063Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_05_workbook.pdf": {
+      "sha256": "d71b651eba13429e6b78a2b76efff68dcd8a7074b847a7b621d1288a056f2baa",
+      "md5": "b0219d2fc94c1a7592e2d1aa35f1202c",
+      "bytes": 808133,
+      "mtimeMs": 1797076175721,
+      "uploadedAt": "2026-12-12T11:59:25.104Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_08_workbook.pdf": {
+      "sha256": "278663c1113a86531070f6fdaeb090afd6344762c44f056a7bbb9f76bfdbc90b",
+      "md5": "5cf59e4af2c198845d62b127c1f20cd2",
+      "bytes": 806913,
+      "mtimeMs": 1797076177849,
+      "uploadedAt": "2026-12-12T11:59:25.189Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_10_workbook.pdf": {
+      "sha256": "1060163010b52a4c11078917790437169185d890ee6669ede9717eca5e633fb7",
+      "md5": "eac900dc213b314f550a0221699a08c8",
+      "bytes": 546448,
+      "mtimeMs": 1797076179357,
+      "uploadedAt": "2026-12-12T11:59:25.267Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_09_workbook.pdf": {
+      "sha256": "a06fda65a558e3e79ae0b52b874da963c844eaadaed8117d52ab06c6daf152f4",
+      "md5": "1a625ffc05e859ab9f2e5f6f28c46dca",
+      "bytes": 929313,
+      "mtimeMs": 1797076178617,
+      "uploadedAt": "2026-12-12T11:59:25.284Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_Guided_Quick_Story_Pack.pdf": {
+      "sha256": "cc6b2d3c4edf4ee916aa3110df245c4446b7808faba1c2416a5ff72eb45fab7e",
+      "md5": "0841e54e0221aee1803897ae39f6291c",
+      "bytes": 12795827,
+      "mtimeMs": 1797075827068,
+      "uploadedAt": "2026-12-12T11:59:25.314Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_11_workbook.pdf": {
+      "sha256": "8ad0a0ff6adf4e42ff8b82dfcfe68866dce4fd0192f78b10314cd01ab51cad2c",
+      "md5": "3d91cbb694524695ab266af41cd3c253",
+      "bytes": 678809,
+      "mtimeMs": 1797076180177,
+      "uploadedAt": "2026-12-12T11:59:25.328Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_12_workbook.pdf": {
+      "sha256": "efe1506d5a9784476f7ad85700691b037b9dcfdfe16281b64810263d55bb4ff9",
+      "md5": "7b8419cf4fba34e4eba4f66f43af7c9d",
+      "bytes": 588712,
+      "mtimeMs": 1797076180865,
+      "uploadedAt": "2026-12-12T11:59:25.349Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_source_bibliography.pdf": {
+      "sha256": "ad01a63bc1f50efdc2ba89bb82b1117aeb5c39e4bea179238b62446fe4f51197",
+      "md5": "0d7122625a7c9bc016b484884bea64d9",
+      "bytes": 465347,
+      "mtimeMs": 1797075973329,
+      "uploadedAt": "2026-12-12T11:59:25.360Z"
+    },
+    "pdfs/aqa_conflict_asia_textbook.pdf": {
+      "sha256": "9556e99fc514f30ccdf7d15714e09f1051982722282d77efeb083e34a3c448f1",
+      "md5": "9690d1c14d6d6a9e4b188bc6b18cecad",
+      "bytes": 2076107,
+      "mtimeMs": 1797076293581,
+      "uploadedAt": "2026-12-12T11:59:25.399Z"
+    },
+    "pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_07_workbook.pdf": {
+      "sha256": "e405228aea22fe4daf4bd4da244079bc0271ef769c374eed7cbb412b9371f822",
+      "md5": "c5d33154791c7cfe5ee6069b53d31d0f",
+      "bytes": 555708,
+      "mtimeMs": 1797076177120,
+      "uploadedAt": "2026-12-12T11:59:25.430Z"
+    },
+    "pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_1_markscheme.pdf": {
+      "sha256": "26bdc077ec5eb95c604f43cfc463225f66e0840bd0cad48b3414a17f5b390e8a",
+      "md5": "078260b217bb271b3b2530d475d29dc0",
+      "bytes": 317374,
+      "mtimeMs": 1797076628274,
+      "uploadedAt": "2026-12-12T11:59:27.636Z"
+    },
+    "pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_1_paper.pdf": {
+      "sha256": "330172cdab6e7b6caa4a25df88f7f600752f1ae8b6d9add23bd098e6f7e9790b",
+      "md5": "6a8b2227886b9223d00b0ebf69087069",
+      "bytes": 1032025,
+      "mtimeMs": 1797076626049,
+      "uploadedAt": "2026-12-12T11:59:27.747Z"
+    },
+    "pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_2_markscheme.pdf": {
+      "sha256": "0755915547b20e69c9107427819c67946a9ceb4f339f25eb0c23a7bb8a5e830d",
+      "md5": "d02a6e7a8edacf94124b1b737468291b",
+      "bytes": 364817,
+      "mtimeMs": 1797076631263,
+      "uploadedAt": "2026-12-12T11:59:27.767Z"
+    },
+    "pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_2_paper.pdf": {
+      "sha256": "319a8362f926832449d622798003cbc89bc21a82a2a468f7432fb78e62a17285",
+      "md5": "6f7d74c7745ed1a69824867e8ec255ed",
+      "bytes": 1454119,
+      "mtimeMs": 1797076629883,
+      "uploadedAt": "2026-12-12T11:59:27.795Z"
+    },
+    "pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_3_markscheme.pdf": {
+      "sha256": "63259f2d76710cf243a56d908a150de52c19ea28ed767d67e1580a98572edb1b",
+      "md5": "d580e804a58227afb25007101fda7db6",
+      "bytes": 334751,
+      "mtimeMs": 1797076634066,
+      "uploadedAt": "2026-12-12T11:59:27.806Z"
+    },
+    "pdfs/mocks/aqa_conflict_asia/aqa_conflict_asia_mock_3_paper.pdf": {
+      "sha256": "231371cc5e0985811de50f42e150533a701a790b36146f9536b22aabc7470a19",
+      "md5": "a62f5c453626efd0245a00018a934bac",
+      "bytes": 1071139,
+      "mtimeMs": 1797076632771,
+      "uploadedAt": "2026-12-12T11:59:27.815Z"
     }
   }
 }

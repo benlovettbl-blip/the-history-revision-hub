@@ -134,6 +134,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'aqa_conflict_asia',
+    slug: 'aqa-gcse-conflict-in-asia-1950-1975',
+    aliases: ['aqa-conflict-and-tension-in-asia-1950-1975', 'aqa-8145-conflict-asia'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 1 Sec B • 8145/1B/D)',
+    heading: 'Conflict and Tension in Asia, 1950–1975',
+    seoTitle:
+      'AQA GCSE Conflict & Tension in Asia (1950–1975) | Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 1 Section B Option BD (8145/1B/D) revision and classroom lessons for Conflict and Tension in Asia, 1950–1975: Korean War 38th parallel, UN Resolution 83, Inchon, Chinese intervention, MacArthur dismissal, Dien Bien Phu, Geneva Accords, Ngô Đình Diệm, Gulf of Tonkin, Vietcong guerrilla war, Rolling Thunder, Tet Offensive, My Lai, Vietnamisation, Kent State, Paris Peace Accords, and Fall of Saigon.',
+    priority: '0.9',
+  },
+  {
     unitId: 'aqa_health_people',
     slug: 'aqa-gcse-health-and-the-people-c1000-present',
     aliases: ['aqa-health-and-the-people', 'aqa-8145-health-people', 'britain-health-and-the-people'],

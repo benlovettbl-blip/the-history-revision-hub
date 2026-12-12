@@ -2073,6 +2073,72 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
   // =========================================================================
+  // aqa_conflict_asia (AQA 8145/1B/D)
+  // =========================================================================
+  aqa_conflict_asia: {
+    lesson_1: {
+      cardImage: "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
+      cardPosition: "center 30%",
+      heroCameo: "/images/aqa_conflict_asia/ki_harry_truman.jpg",
+      cameoAlt: "President Harry S. Truman — President of the United States (1945–1953)",
+    },
+    lesson_2: {
+      cardImage: "/images/aqa_conflict_asia/l02_banner_inchon_landing_1950.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_douglas_macarthur.jpg",
+      cameoAlt: "General Douglas MacArthur — Commander-in-Chief, UN Command in Korea (1950–1951)",
+    },
+    lesson_3: {
+      cardImage: "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_peng_dehuai.jpg",
+      cameoAlt: "Marshal Peng Dehuai — Commander, Chinese People’s Volunteer Army (1950–1953)",
+    },
+    lesson_4: {
+      cardImage: "/images/aqa_conflict_asia/l04_banner_panmunjom_armistice_1953.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_mao_zedong.jpg",
+      cameoAlt: "Mao Zedong — Chairman of the Chinese Communist Party (1949–1976)",
+    },
+    lesson_5: {
+      cardImage: "/images/aqa_conflict_asia/l05_banner_geneva_conference_1954.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_ho_chi_minh.jpg",
+      cameoAlt: "Ho Chi Minh — President of North Vietnam (1945–1969)",
+    },
+    lesson_6: {
+      cardImage: "/images/aqa_conflict_asia/l06_banner_uss_maddox_1964.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_ngo_dinh_diem.jpg",
+      cameoAlt: "President Ngo Dinh Diem — President of South Vietnam (1955–1963)",
+    },
+    lesson_7: {
+      cardImage: "/images/aqa_conflict_asia/l07_banner_search_and_destroy_1966.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_vo_nguyen_giap.jpg",
+      cameoAlt: "General Vo Nguyen Giap — Commander of Viet Minh and North Vietnamese Forces",
+    },
+    lesson_8: {
+      cardImage: "/images/aqa_conflict_asia/l08_banner_tet_hue_marines_1968.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_hugh_thompson.jpg",
+      cameoAlt: "Warrant Officer Hugh Thompson Jr — US Army Observation Helicopter Pilot at My Lai (1968)",
+    },
+    lesson_9: {
+      cardImage: "/images/aqa_conflict_asia/l09_banner_cambodia_incursion_1970.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_richard_nixon.jpg",
+      cameoAlt: "President Richard Nixon — President of the United States (1969–1974)",
+    },
+    lesson_10: {
+      cardImage: "/images/aqa_conflict_asia/l10_banner_pentagon_protest_1967.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_muhammad_ali.jpg",
+      cameoAlt: "Muhammad Ali — World Heavyweight Champion and Anti-War Conscientious Objector",
+    },
+    lesson_11: {
+      cardImage: "/images/aqa_conflict_asia/l11_banner_frequent_wind_1975.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_le_duc_tho.jpg",
+      cameoAlt: "Lê Đức Thọ — North Vietnamese Chief Negotiator at the Paris Peace Talks",
+    },
+    lesson_12: {
+      cardImage: "/images/aqa_conflict_asia/l12_banner_vietnam_veterans_memorial.jpg",
+      heroCameo: "/images/aqa_conflict_asia/ki_william_westmoreland.jpg",
+      cameoAlt: "General William Westmoreland — Commander of US Military Assistance Command, Vietnam (1964–1968)",
+    },
+  },
+  // =========================================================================
   // Queue #09: aqa_conflict_interwar
   // =========================================================================
   aqa_conflict_interwar: {

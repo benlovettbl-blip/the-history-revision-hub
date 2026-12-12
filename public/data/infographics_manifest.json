@@ -11264,5 +11264,259 @@
         "Stage 6 (Edexcel 1HI0/32 • KT 4.4): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
       ]
     }
+  ],
+  "aqa_conflict_asia": [
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_1",
+      "slug": "aqa_conflict_asia_l01_visual_story_sheet",
+      "title": "Origins of the Korean War: Division, Containment & the 1950 Invasion (1945–1950)",
+      "topic": "Korea Origins • 1945–1950",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1945–1950): Partition at the 38th Parallel — KT 1.1 • Stage 1",
+        "Stage 2 (1945–1950): Kim Il Sung Versus Syngman Rhee — KT 1.1 • Stage 2",
+        "Stage 3 (1945–1950): Chinese Revolution and Domino Theory — KT 1.1 • Stage 3",
+        "Stage 4 (1945–1950): Stalin and Mao Back Kim’s Plan — KT 1.1 • Stage 4",
+        "Stage 5 (1945–1950): June 1950 Invasion Across the Line — KT 1.1 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 1.1): KT 1.1 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_2",
+      "slug": "aqa_conflict_asia_l02_visual_story_sheet",
+      "title": "UN Intervention, the Inchon Landings & the Push to the Yalu River (1950) (Jun–Oct 1950)",
+      "topic": "UN, Inchon & Yalu • 1950",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l02_banner_inchon_landing_1950.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Jun–Oct 1950): Truman and the Soviet UN Boycott — KT 1.2 • Stage 1",
+        "Stage 2 (Jun–Oct 1950): Holdout Behind the Pusan Perimeter — KT 1.2 • Stage 2",
+        "Stage 3 (Jun–Oct 1950): MacArthur’s Gamble at Inchon — KT 1.2 • Stage 3",
+        "Stage 4 (Jun–Oct 1950): Civilian Hardship and Crossing North — KT 1.2 • Stage 4",
+        "Stage 5 (Jun–Oct 1950): Pushing North to the Yalu River — KT 1.2 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 1.2): KT 1.2 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_3",
+      "slug": "aqa_conflict_asia_l03_visual_story_sheet",
+      "title": "China Enters the War & the Dismissal of General MacArthur (1950–1951) (Oct 1950–Apr 1951)",
+      "topic": "China & MacArthur • 1950–1951",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Oct 1950–Apr 1951): Why Mao Sent China Into Korea — KT 1.3 • Stage 1",
+        "Stage 2 (Oct 1950–Apr 1951): Bugles at Chosin and UN Retreat — KT 1.3 • Stage 2",
+        "Stage 3 (Oct 1950–Apr 1951): Limited War Versus Total Escalation — KT 1.3 • Stage 3",
+        "Stage 4 (Oct 1950–Apr 1951): MacArthur Goes Over Truman’s Head — KT 1.3 • Stage 4",
+        "Stage 5 (Oct 1950–Apr 1951): Truman Sacks MacArthur in April 1951 — KT 1.3 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 1.3): KT 1.3 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_4",
+      "slug": "aqa_conflict_asia_l04_visual_story_sheet",
+      "title": "Trench Stalemate, Peace Talks & the Impact of the Korean War (1951–1953) (1951–1953)",
+      "topic": "Stalemate & Armistice • 1951–1953",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1951–1953): Grinding Stalemate and Air Devastati — KT 1.4 • Stage 1",
+        "Stage 2 (1951–1953): Deadlock at Panmunjom Over POWs — KT 1.4 • Stage 2",
+        "Stage 3 (1951–1953): Eisenhower and the Death of Stalin — KT 1.4 • Stage 3",
+        "Stage 4 (1951–1953): The July 1953 Armistice at Panmunjom — KT 1.4 • Stage 4",
+        "Stage 5 (1951–1953): Human Cost and Cold War Impact — KT 1.4 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 1.4): KT 1.4 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_5",
+      "slug": "aqa_conflict_asia_l05_visual_story_sheet",
+      "title": "Dien Bien Phu, the Geneva Accords & Diem’s South Vietnam (1954–1960) (1954–1960)",
+      "topic": "Dien Bien Phu & Geneva • 1954–1960",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l05_banner_geneva_conference_1954.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1954–1960): French Defeat at Dien Bien Phu — KT 2.1 • Stage 1",
+        "Stage 2 (1954–1960): The 1954 Geneva Conference Split — KT 2.1 • Stage 2",
+        "Stage 3 (1954–1960): Domino Theory and Cancelled Election — KT 2.1 • Stage 3",
+        "Stage 4 (1954–1960): Diem’s Unpopular Regime in the South — KT 2.1 • Stage 4",
+        "Stage 5 (1954–1960): Birth of the Vietcong in 1960 — KT 2.1 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 2.1): KT 2.1 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_6",
+      "slug": "aqa_conflict_asia_l06_visual_story_sheet",
+      "title": "Kennedy, Strategic Hamlets & the Gulf of Tonkin Escalation (1961–1965) (1961–1965)",
+      "topic": "JFK to Tonkin • 1961–1965",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l06_banner_uss_maddox_1964.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1961–1965): Kennedy’s Advisers and Strategic Ham — KT 2.2 • Stage 1",
+        "Stage 2 (1961–1965): The 1963 Buddhist Crisis and Diem’s  — KT 2.2 • Stage 2",
+        "Stage 3 (1961–1965): The August 1964 Gulf of Tonkin Incid — KT 2.2 • Stage 3",
+        "Stage 4 (1961–1965): The Gulf of Tonkin Resolution — KT 2.2 • Stage 4",
+        "Stage 5 (1961–1965): Rolling Thunder and Da Nang Marines — KT 2.2 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 2.2): KT 2.2 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_7",
+      "slug": "aqa_conflict_asia_l07_visual_story_sheet",
+      "title": "Guerrilla Warfare Versus US High-Tech Tactics in Vietnam (1965–1968) (1965–1968)",
+      "topic": "Tactics & Weapons • 1965–1968",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l07_banner_search_and_destroy_1966.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1965–1968): Vietcong Guerrilla Warfare and Tunne — KT 2.3 • Stage 1",
+        "Stage 2 (1965–1968): Peasant Support and the Ho Chi Minh  — KT 2.3 • Stage 2",
+        "Stage 3 (1965–1968): Search and Destroy and Zippo Raids — KT 2.3 • Stage 3",
+        "Stage 4 (1965–1968): Rolling Thunder, Napalm and Agent Or — KT 2.3 • Stage 4",
+        "Stage 5 (1965–1968): Dr Đặng Thùy Trâm and Lived Enduranc — KT 2.3 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 2.3): KT 2.3 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_8",
+      "slug": "aqa_conflict_asia_l08_visual_story_sheet",
+      "title": "The Tet Offensive & the My Lai Massacre: Turning Points of 1968 (1968–1969)",
+      "topic": "Tet & My Lai • 1968",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l08_banner_tet_hue_marines_1968.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_08_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1968–1969): Surprise Attacks Across South Vietna — KT 2.4 • Stage 1",
+        "Stage 2 (1968–1969): Heavy Vietcong Losses Yet Media Shoc — KT 2.4 • Stage 2",
+        "Stage 3 (1968–1969): Walter Cronkite and Johnson Steps Do — KT 2.4 • Stage 3",
+        "Stage 4 (1968–1969): Tragedy at My Lai on 16 March 1968 — KT 2.4 • Stage 4",
+        "Stage 5 (1968–1969): Hugh Thompson’s Rescue and 1969 Expo — KT 2.4 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 2.4): KT 2.4 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_9",
+      "slug": "aqa_conflict_asia_l09_visual_story_sheet",
+      "title": "Nixon, Vietnamisation & Expansion Into Cambodia and Laos (1969–1972) (1969–1972)",
+      "topic": "Nixon & Vietnamisation • 1969–1972",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l09_banner_cambodia_incursion_1970.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_09_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1969–1972): Nixon, Kissinger and Peace With Hono — KT 3.1 • Stage 1",
+        "Stage 2 (1969–1972): Vietnamisation: Drawdown and ARVN Bu — KT 3.1 • Stage 2",
+        "Stage 3 (1969–1972): Secret Bombing of Cambodia — KT 3.1 • Stage 3",
+        "Stage 4 (1969–1972): Invasions of Cambodia and Laos — KT 3.1 • Stage 4",
+        "Stage 5 (1969–1972): Madman Theory, China, USSR and Lineb — KT 3.1 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 3.1): KT 3.1 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_10",
+      "slug": "aqa_conflict_asia_l10_visual_story_sheet",
+      "title": "US Media Coverage, the Anti-War Movement & Kent State (1965–1971) (1965–1971)",
+      "topic": "Media & Anti-War Movement • 1965–1971",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l10_banner_pentagon_protest_1967.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_10_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1965–1971): Television and the Fulbright Hearing — KT 3.2 • Stage 1",
+        "Stage 2 (1965–1971): Draft Inequality, Civil Rights and M — KT 3.2 • Stage 2",
+        "Stage 3 (1965–1971): Kent State University Shootings (May — KT 3.2 • Stage 3",
+        "Stage 4 (1965–1971): The Pentagon Papers Expose Decades o — KT 3.2 • Stage 4",
+        "Stage 5 (1965–1971): The Silent Majority Divide — KT 3.2 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 3.2): KT 3.2 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_11",
+      "slug": "aqa_conflict_asia_l11_visual_story_sheet",
+      "title": "The Paris Peace Accords & the Fall of Saigon (1973–1975) (1973–1975)",
+      "topic": "Paris Accords & Fall of Saigon • 1973–1975",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l11_banner_frequent_wind_1975.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_11_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1973–1975): Four-Party Peace Signing in Paris — KT 3.3 • Stage 1",
+        "Stage 2 (1973–1975): Withdrawal of US Forces and Homecomi — KT 3.3 • Stage 2",
+        "Stage 3 (1973–1975): Watergate and Congress Cuts the Purs — KT 3.3 • Stage 3",
+        "Stage 4 (1973–1975): The 1975 North Vietnamese Spring Off — KT 3.3 • Stage 4",
+        "Stage 5 (1973–1975): Operation Frequent Wind and Fall of  — KT 3.3 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 3.3): KT 3.3 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+      ]
+    },
+    {
+      "unit": "aqa_conflict_asia",
+      "lessonId": "lesson_12",
+      "slug": "aqa_conflict_asia_l12_visual_story_sheet",
+      "title": "Why the USA Failed in Vietnam: Factors & Legacy (1954–1975) (1954–1975)",
+      "topic": "Why the USA Failed & Legacy • 1954–1975",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_conflict_asia/l12_banner_vietnam_veterans_memorial.jpg",
+      "interactiveUrl": "/units/aqa_conflict_asia/visual_sheets/lesson_12_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1954–1975): Vietcong Willpower and Communist Bac — KT 3.4 • Stage 1",
+        "Stage 2 (1954–1975): Flawed US Tactics and Fragile Saigon — KT 3.4 • Stage 2",
+        "Stage 3 (1954–1975): Media Opposition, Protests and Econo — KT 3.4 • Stage 3",
+        "Stage 4 (1954–1975): Weighing the Main Factors for Failur — KT 3.4 • Stage 4",
+        "Stage 5 (1954–1975): Human Legacy and the Vietnam Syndrom — KT 3.4 • Stage 5",
+        "Stage 6 (AQA 8145/1B/D • KT 3.4): KT 3.4 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+      ]
+    }
   ]
 }

@@ -176528,6 +176528,97 @@
       "bytes": 628268,
       "mtimeMs": 1797070480857,
       "uploadedAt": "2026-12-12T10:15:55.091Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_10_prologue.mp3": {
+      "sha256": "166a5967915f321edd953c5c3fcca8f9944521a468f65755ccca1e2eaf2e68bd",
+      "md5": "82fb466877c3f071f2f17b3e5976036e",
+      "bytes": 123408,
+      "mtimeMs": 1797074154067,
+      "uploadedAt": "2026-12-12T11:25:21.414Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_1_prologue.mp3": {
+      "sha256": "e9f1c8f6daac64f4c9a103add43cfdc3d7db1926c388d863cad9d7f6f6eb226c",
+      "md5": "d977c83779605e1f8005abcd0367d5be",
+      "bytes": 118512,
+      "mtimeMs": 1797074150742,
+      "uploadedAt": "2026-12-12T11:25:21.440Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_11_prologue.mp3": {
+      "sha256": "6985bf8ecfa5c63d02d17805fbdd89b4befceda359bab7e10ed15136a33c1fec",
+      "md5": "ab22e4fb316b06f7276180633b937dd8",
+      "bytes": 110736,
+      "mtimeMs": 1797074154455,
+      "uploadedAt": "2026-12-12T11:25:21.446Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_12_prologue.mp3": {
+      "sha256": "f1678995f18c89e08dec3f88edf3b5f82c129af5570c9f44c9fcd9d09052e7d9",
+      "md5": "f400c5154feb4cda7eebd051cd017d59",
+      "bytes": 115056,
+      "mtimeMs": 1797074154683,
+      "uploadedAt": "2026-12-12T11:25:21.449Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_3_prologue.mp3": {
+      "sha256": "5e53478bccd172d462ac01719a1e81bd33c6205279798ab9bccad9e33fff2fa1",
+      "md5": "98533375b256d5f6dfbbe8edfcbc0b3d",
+      "bytes": 112032,
+      "mtimeMs": 1797074151277,
+      "uploadedAt": "2026-12-12T11:25:21.456Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_2_prologue.mp3": {
+      "sha256": "85570aee565755579ff1f3a2328af2e76928ad7ada9374bb9a8fa40e21311c0d",
+      "md5": "9d93ec4b77174dd0afb8ba66313b6472",
+      "bytes": 118800,
+      "mtimeMs": 1797074150514,
+      "uploadedAt": "2026-12-12T11:25:21.459Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_4_prologue.mp3": {
+      "sha256": "3685a404243198335ae764b89f5d07ba41684344840a1e7f82762325bb313db9",
+      "md5": "4dfef683b2204498fc71b3d11b0a6530",
+      "bytes": 111312,
+      "mtimeMs": 1797074151575,
+      "uploadedAt": "2026-12-12T11:25:21.464Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_5_prologue.mp3": {
+      "sha256": "d2347a90ffd79e6e5891b9a1d9f6c1999678d6cf2a9df33b11434152b51261ed",
+      "md5": "ab5deebd60231285d6d36204a8742af1",
+      "bytes": 105984,
+      "mtimeMs": 1797074152014,
+      "uploadedAt": "2026-12-12T11:25:21.472Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_6_prologue.mp3": {
+      "sha256": "7d2166e305a8f754f421a71b0549b081d30595f875f19ca9f648441e1ba31e07",
+      "md5": "dd82d647b3a7b821584544c368988875",
+      "bytes": 113184,
+      "mtimeMs": 1797074151860,
+      "uploadedAt": "2026-12-12T11:25:21.474Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_9_prologue.mp3": {
+      "sha256": "e8dd4f0687bb74961b78745861a94e8b0e59e05ff7c56ab85abcc0ef96a0d85c",
+      "md5": "49762a6c59a609465d0c5597b4d0aee7",
+      "bytes": 114192,
+      "mtimeMs": 1797074153797,
+      "uploadedAt": "2026-12-12T11:25:21.580Z"
+    },
+    "audio/lessons/aqa_conflict_asia/timings.json": {
+      "sha256": "4611e927d19de8f8e4b3c79233e1de76a32703b5fd483fae00917e25220fdaa3",
+      "md5": "225a756c5870c74ecf68944603c0cd15",
+      "bytes": 1939,
+      "mtimeMs": 1797074577681,
+      "uploadedAt": "2026-12-12T11:25:21.583Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_8_prologue.mp3": {
+      "sha256": "003115c790af7dc065e6a9e365fcbd774a4ff1ad75a023ab449bad877e63b497",
+      "md5": "5b96fc7823d145f4bf149bbcd4b8d1b6",
+      "bytes": 115920,
+      "mtimeMs": 1797074152911,
+      "uploadedAt": "2026-12-12T11:25:21.590Z"
+    },
+    "audio/lessons/aqa_conflict_asia/lesson_7_prologue.mp3": {
+      "sha256": "32383136d78af8df73f69c1be878d1be206c8134ef2711386c1756192eed7718",
+      "md5": "e2326cc7c0e7f054a8fbf0f55481944a",
+      "bytes": 118800,
+      "mtimeMs": 1797074154272,
+      "uploadedAt": "2026-12-12T11:25:21.649Z"
     }
   }
 }

@@ -43,6 +43,7 @@ export const CANONICAL_COURSES = [
   { id: 'aqa_conflict_ww1', title: 'Conflict & Tension: First World War (1894–1918)', group: 'gcse', badge: 'AQA Paper 1B' },
   { id: 'aqa_conflict_interwar', title: 'Conflict & Tension: Inter-War Years (1918–1939)', group: 'gcse', badge: 'AQA Paper 1B' },
   { id: 'aqa_cold_war', title: 'Conflict & Tension: East & West (1945–1972)', group: 'gcse', badge: 'AQA Paper 1B' },
+  { id: 'aqa_conflict_asia', title: 'Conflict & Tension in Asia (1950–1975)', group: 'gcse', badge: 'AQA Paper 1B' },
   { id: 'aqa_health_people', title: 'Britain: Health & the People (c1000–Present)', group: 'gcse', badge: 'AQA Paper 2A' },
   { id: 'aqa_power_people', title: 'Britain: Power & the People (c1170–Present)', group: 'gcse', badge: 'AQA Paper 2A' },
   { id: 'aqa_elizabethan_england', title: 'Elizabethan England (c1568–1603)', group: 'gcse', badge: 'AQA Paper 2B' },

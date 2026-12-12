@@ -306,6 +306,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'aqa_conflict_ww1' ||
     currentUnitId === 'aqa_conflict_interwar' ||
     currentUnitId === 'aqa_cold_war' ||
+    currentUnitId === 'aqa_conflict_asia' ||
     currentUnitId === 'aqa_health_people' ||
     currentUnitId === 'aqa_power_people' ||
     currentUnitId === 'aqa_elizabethan_england' ||
@@ -1294,6 +1295,39 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         },
       ];
     } else if (currentUnitId === 'aqa_health_people') {
+    } else if (currentUnitId === 'aqa_conflict_asia') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: Conflict in Korea, 1950–1953',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#3b82f6',
+          image: '/images/aqa_conflict_asia/l02_banner_inchon_landing_1950.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'Why did the Korean War break out in 1950, escalate through Inchon and China’s intervention, and settle into the 1953 armistice?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: Escalation of conflict in Vietnam, 1954–1968',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+          border: '#ef4444',
+          image: '/images/aqa_conflict_asia/l08_banner_tet_hue_marines_1968.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did Dien Bien Phu, Diem’s fall, the Gulf of Tonkin, guerrilla tactics, Tet Offensive, and My Lai deepen America’s Vietnam War?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: The ending of conflict in Vietnam, 1969–1975',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #065f46, #0d9488)',
+          border: '#14b8a6',
+          image: '/images/aqa_conflict_asia/l11_banner_frequent_wind_1975.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'Why did Nixon’s Vietnamisation, anti-war protest, Kent State, and the Paris Peace Accords end in the 1975 Fall of Saigon?',
+        },
+      ];
       periods = [
         {
           id: 'KT1',

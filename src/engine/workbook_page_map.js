@@ -440,6 +440,116 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonPdf": "/pdfs/aqa_cold_war/aqa_cold_war_lesson_12_workbook.pdf"
     }
   },
+  "aqa_conflict_asia": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Conflict & Tension in Asia Workbook (32p)",
+      "unitId": "aqa_conflict_asia",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/aqa_conflict_asia/aqa_conflict_asia_lesson_12_workbook.pdf"
+    }
+  },
   "aqa_conflict_interwar": {
     "lesson_1": {
       "page": 2,

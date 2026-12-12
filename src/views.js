@@ -209,6 +209,12 @@ export function renderDashboard() {
       paperBadge: 'Paper 1B • East & West',
       stageLabel: 'AQA Paper 1 (Sec B)',
     },
+    aqa_conflict_asia: {
+      paper: '8145/1B/D',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 1B • Asia 1950–75',
+      stageLabel: 'AQA Paper 1 (Sec B)',
+    },
     aqa_health_people: {
       paper: '8145/2A/A',
       stage: 'aqa-gcse',
@@ -3470,6 +3476,11 @@ const AQA_PORTAL_UNITS = {
     searchHint: 'Select GCSE History (8145) → Paper 2 Section A (AA: Health and the people) for Question Papers, Sources Booklets, and Mark Schemes.',
   },
   aqa_power_people: {
+  aqa_conflict_asia: {
+    paperCode: '8145/1B/D',
+    paperName: 'Paper 1 Section B (BD): Conflict and tension in Asia, 1950–1975',
+    searchHint: 'Select GCSE History (8145) → Paper 1 Section B (BD: Conflict and tension in Asia, 1950–1975) for Question Papers, Sources Booklets, and Mark Schemes.',
+  },
     paperCode: '8145/2A/B',
     paperName: 'Paper 2 Section A (AB): Britain: Power and the people: c1170 to the present day',
     searchHint: 'Select GCSE History (8145) → Paper 2 Section A (AB: Power and the people) for Question Papers, Sources Booklets, and Mark Schemes.',
@@ -3804,13 +3815,15 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '40 Marks (0 SPaG)';
     pacingSummary =
       'Section A Duration: 60 mins &bull; Q1–Q3 Interpretations A &amp; B (16m) &bull; Q4 Describe (4m) &bull; Q5 In What Ways (8m) &bull; Q6 Two-Bullet Essay (12m, 0 SPaG)';
-  } else if (unitId === 'aqa_conflict_ww1' || unitId === 'aqa_conflict_interwar' || unitId === 'aqa_cold_war') {
+  } else if (unitId === 'aqa_conflict_ww1' || unitId === 'aqa_conflict_interwar' || unitId === 'aqa_cold_war' || unitId === 'aqa_conflict_asia') {
     specTitle = unitId === 'aqa_cold_war'
       ? 'AQA Paper 1 Sec B (BC): Conflict and tension between East and West, 1945–1972'
-      : unitId === 'aqa_conflict_ww1'
-        ? 'AQA Paper 1 Sec B (BA): Conflict and tension: The First World War, 1894–1918'
-        : 'AQA Paper 1 Sec B (BB): Conflict and tension: The inter-war years, 1918–1939';
-    specPaperRef = unitId === 'aqa_cold_war' ? '8145/1B/C' : unitId === 'aqa_conflict_ww1' ? '8145/1B/A' : '8145/1B/B';
+      : unitId === 'aqa_conflict_asia'
+        ? 'AQA Paper 1 Sec B (BD): Conflict and tension in Asia, 1950–1975'
+        : unitId === 'aqa_conflict_ww1'
+          ? 'AQA Paper 1 Sec B (BA): Conflict and tension: The First World War, 1894–1918'
+          : 'AQA Paper 1 Sec B (BB): Conflict and tension: The inter-war years, 1918–1939';
+    specPaperRef = unitId === 'aqa_cold_war' ? '8145/1B/C' : unitId === 'aqa_conflict_asia' ? '8145/1B/D' : unitId === 'aqa_conflict_ww1' ? '8145/1B/A' : '8145/1B/B';
     defaultTime = '60 Minutes';
     defaultMarks = '40 Marks + 4 SPaG';
     pacingSummary =

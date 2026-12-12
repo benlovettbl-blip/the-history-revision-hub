@@ -1,0 +1,990 @@
+{
+  "unitId": "aqa_conflict_asia",
+  "audioPending": true,
+  "tours": [
+    {
+      "id": "aqaca_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_1_banner"
+      ],
+      "title": "KT 1.1: Origins of the Korean War: Division, Containment & the 1950 Invasion",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.1 (1945–1950)",
+      "image": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
+      "credit": "UN Military Observers at the 38th Parallel Prior to June 1950 • Wikimedia Commons / Archival Collection",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Partition at the 38th Parallel",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. As part of the Cold War background in Asia, Japan’s defeat in August 1945 ended harsh colonial rule in Korea."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chinese Revolution and Domino Theory",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "In October 1949, Mao Zedong led China’s Communist Revolution to victory, forming the People’s Republic of China."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: June 1950 Invasion Across the Line",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did the division of Korea at the 38th parallel erupt into war in June 1950?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l01_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l1_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l01_s1_syngman_rhee_macarthur_1948.jpg"
+      ],
+      "title": "Syngman Rhee Speaking at a Nationalist Rally in Seoul (October 1945)",
+      "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH & SPEECH RECORD",
+      "image": "/images/aqa_conflict_asia/l01_s1_syngman_rhee_macarthur_1948.jpg",
+      "credit": "US Army Signal Corps photograph of Syngman Rhee addressing crowds in Seoul beside US commanders, October 1945.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at Syngman Rhee Speaking at a Nationalist Rally in Seoul (October 1945). Archival US Army photograph showing 70-year-old Korean nationalist Syngman Rhee speaking in Seoul before becoming President of South Korea with US backing."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "As part of the Cold War background in Asia, Japan’s defeat in August 1945 ended harsh colonial rule in Korea."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Uniformed US officers sit right beside Syngman Rhee at a public microphone, showing that American commanders openly promoted him as South Korea’s leading non-communist figure. That backing helped Rhee take power in 1948 even while facing fierce political opponents inside Korea."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_2_banner"
+      ],
+      "title": "KT 1.2: UN Intervention, the Inchon Landings & the Push to the Yalu River (1950)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.2 (Jun–Oct 1950)",
+      "image": "/images/aqa_conflict_asia/l02_banner_inchon_landing_1950.jpg",
+      "credit": "Four LSTs Unloading Supplies on Red Beach at Inchon (16 September 1950) • Wikimedia Commons / Archival Collection",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Truman and the Soviet UN Boycott",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. News of the invasion reached President Harry S."
+        },
+        {
+          "id": "b2",
+          "label": "2. MacArthur’s Gamble at Inchon",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "As northern troops wore themselves out around Pusan, UN chief General Douglas MacArthur planned a bold counter-stroke."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Pushing North to the Yalu River",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "How did the United Nations turn near-defeat at Pusan into an advance to the Yalu River?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l02_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l2_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l02_s1_pusan_perimeter_nakdong_1950.jpg"
+      ],
+      "title": "5th Regimental Combat Team Crossing the Naktong River on Assault Boats (August 1950)",
+      "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
+      "image": "/images/aqa_conflict_asia/l02_s1_pusan_perimeter_nakdong_1950.jpg",
+      "credit": "Official US Army Signal Corps photograph during defence of the Pusan Perimeter, August 1950.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at 5th Regimental Combat Team Crossing the Naktong River on Assault Boats (August 1950). US infantry soldiers paddling small canvas assault boats across the wide Naktong River to plug gaps along the Pusan Perimeter."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "News of the invasion reached President Harry S."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source A shows UN troops stretched thin and crossing the wide Naktong River in small canvas boats without heavy bridges. With northern troops pressing from three sides, units had to rush constantly across sectors to hold Pusan."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_3_banner"
+      ],
+      "title": "KT 1.3: China Enters the War & the Dismissal of General MacArthur (1950–1951)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.3 (Oct 1950–Apr 1951)",
+      "image": "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
+      "credit": "US Marines Retreating From the Chosin Reservoir in Sub-Zero Winter (December 1950) • Wikimedia Commons / Archival Repository",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Why Mao Sent China Into Korea",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. As UN forces neared the Yalu River in October 1950, Mao Zedong feared US bases would threaten Manchuria, China’s key industrial belt."
+        },
+        {
+          "id": "b2",
+          "label": "2. Limited War Versus Total Escalation",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "In March 1951, US General Matthew Ridgway rallied UN troops to retake Seoul and hold near the 38th parallel."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Truman Sacks MacArthur in April 1951",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Chinese entry reverse the war and lead Truman to dismiss MacArthur?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l03_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l3_source_b"
+      ],
+      "matchImageSubstrings": [
+        "era_1_korea_1950_1953.svg"
+      ],
+      "title": "Reference Map: Chosin Reservoir, the Yalu River & the Winter Retreat (1950–1951)",
+      "eyebrow": "GUIDED SOURCE TOUR • CARTOGRAPHIC MAP",
+      "image": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "credit": "The History Revision Hub GIS Atlas using Natural Earth coasts and 1950–1951 campaign fronts.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at Reference Map: Chosin Reservoir, the Yalu River & the Winter Retreat (1950–1951). Reference map showing Korea’s mountain terrain between the Yalu River, Chosin Reservoir, Pyongyang and Seoul."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "As UN forces neared the Yalu River in October 1950, Mao Zedong feared US bases would threaten Manchuria, China’s key industrial belt."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "The map shows how far north the Chosin Reservoir lay inside steep mountains close to Manchuria and far from Pusan supply bases. With east and west columns split across ridges, Chinese troops pouring across the Yalu trapped them swiftly."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_4_banner"
+      ],
+      "title": "KT 1.4: Trench Stalemate, Peace Talks & the Impact of the Korean War (1951–1953)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.4 (1951–1953)",
+      "image": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
+      "credit": "US Soldiers in Bunker and Trench Line Along the 38th Parallel Stalemate Front (1952) • Wikimedia Commons / Archival Collection",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Grinding Stalemate and Air Devastation",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. From July 1951, neither army could break through without huge losses."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eisenhower and the Death of Stalin",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "In November 1952, the election of President Dwight D."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Human Cost and Cold War Impact",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did the Korean War drag on until 1953 and what impact did it leave on the world?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l04_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l04_banner_panmunjom_armistice_1953.jpg"
+      ],
+      "title": "Signature Page of the Korean Armistice Agreement (27 July 1953)",
+      "eyebrow": "GUIDED SOURCE TOUR • TREATY SIGNATURE PAGE",
+      "image": "/images/aqa_conflict_asia/l04_banner_panmunjom_armistice_1953.jpg",
+      "credit": "Authenticated Panmunjom truce text signed by Kim Il Sung, Peng Dehuai and Mark W. Clark, 27 July 1953.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at Signature Page of the Korean Armistice Agreement (27 July 1953). Official 27 July 1953 Panmunjom truce page printed in English, Korean and Chinese and signed by North Korean, Chinese and UN representatives."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "From July 1951, neither army could break through without huge losses."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source A shows the ceasefire was sealed directly by North Korea’s Kim Il Sung, China’s Peng Dehuai and UN chief Mark Clark, proving China’s key role. Noticeably missing is South Korea’s Syngman Rhee, who boycotted signing because Korea stayed split."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_5_banner"
+      ],
+      "title": "KT 2.1: Dien Bien Phu, the Geneva Accords & Diem’s South Vietnam (1954–1960)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.1 (1954–1960)",
+      "image": "/images/aqa_conflict_asia/l05_banner_geneva_conference_1954.jpg",
+      "credit": "International delegations at the Palais des Nations during the final Indochina plenary session of the Geneva Conference (21 July 1954) • Wikimedia Commons / Palais des Nations Historical Archive",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. French Defeat at Dien Bien Phu",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. Since 1946, leader Ho Chi Minh had fought to end harsh French colonial rule in Vietnam."
+        },
+        {
+          "id": "b2",
+          "label": "2. Domino Theory and Cancelled Elections",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "In April 1954, President Dwight D."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Birth of the Vietcong in 1960",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did the end of French rule in 1954 fail to bring lasting peace to Vietnam?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l05_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l5_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l05_s1_ho_chi_minh_dien_bien_phu_1954.jpg"
+      ],
+      "title": "Viet Minh Soldiers Raising Their Flag Over the Captured French Command Bunker at Dien Bien Phu (7 May 1954)",
+      "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
+      "image": "/images/aqa_conflict_asia/l05_s1_ho_chi_minh_dien_bien_phu_1954.jpg",
+      "credit": "Archival Vietnamese photograph captured on 7 May 1954 at Dien Bien Phu.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at Viet Minh Soldiers Raising Their Flag Over the Captured French Command Bunker at Dien Bien Phu (7 May 1954). Viet Minh troops waving their gold-star red flag atop General de Castries’ battered command bunker."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Since 1946, leader Ho Chi Minh had fought to end harsh French colonial rule in Vietnam."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source A shows lightly armed Viet Minh fighters taking France’s main fort, proving a colonised Asian movement could defeat a Western power. That triumph boosted Ho Chi Minh across Vietnam and alarmed Washington into backing the South."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_6_banner"
+      ],
+      "title": "KT 2.2: Kennedy, Strategic Hamlets & the Gulf of Tonkin Escalation (1961–1965)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.2 (1961–1965)",
+      "image": "/images/aqa_conflict_asia/l06_banner_uss_maddox_1964.jpg",
+      "credit": "Destroyer USS Maddox (DD-731) Underway in the Gulf of Tonkin • Naval History and Heritage Command / National Archives Still Picture Branch",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Kennedy’s Advisers and Strategic Hamlets",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. Young Cold War president John F."
+        },
+        {
+          "id": "b2",
+          "label": "2. The August 1964 Gulf of Tonkin Incident",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Taking office after Kennedy’s death, President Lyndon B."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Rolling Thunder and Da Nang Marines",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "How did Kennedy’s advisers and Johnson’s Tonkin Resolution turn South Vietnam into a US war?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l06_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l6_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l06_s1_cable_243_1963.jpg"
+      ],
+      "title": "US State Department Telegram No. 243 to Ambassador Lodge in Saigon (24 August 1963)",
+      "eyebrow": "GUIDED SOURCE TOUR • STATE DEPARTMENT CABLE",
+      "image": "/images/aqa_conflict_asia/l06_s1_cable_243_1963.jpg",
+      "credit": "Declassified Department of State telegram, Record Group 59, 24 August 1963.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at US State Department Telegram No. 243 to Ambassador Lodge in Saigon (24 August 1963). “The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”"
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Young Cold War president John F."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Cable 243 proves Washington lost patience with Diem after Nhu’s temple raids, telling envoys the USA would accept Saigon generals removing him if he stayed stubborn. It confirms US diplomacy cleared the path for Diem’s November 1963 overthrow."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_7_banner"
+      ],
+      "title": "KT 2.3: Guerrilla Warfare Versus US High-Tech Tactics in Vietnam (1965–1968)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.3 (1965–1968)",
+      "image": "/images/aqa_conflict_asia/l07_banner_search_and_destroy_1966.jpg",
+      "credit": "Sergeant Richard McConchie of the 28th Infantry, 1st Infantry Division watching flames burn a suspected Vietcong village structure and rice cache near Bien Hoa during Operation Crimp (14 January 1966) • National Archives and Records Administration (NARA), Record Group 111",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Vietcong Guerrilla Warfare and Tunnels",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. Outgunned by jets and choppers, the Vietcong fought a patient guerrilla war ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Search and Destroy and Zippo Raids",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "US commander General William Westmoreland measured war gains through enemy body counts ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Dr Đặng Thùy Trâm and Lived Endurance",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did overwhelming US firepower fail to defeat Vietcong guerrilla warfare (1965–1968)?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l07_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l7_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l07_s1_b52_rolling_thunder.jpg"
+      ],
+      "title": "US Air Force B-52 Stratofortress Dropping Bombs During Operation Rolling Thunder",
+      "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
+      "image": "/images/aqa_conflict_asia/l07_s1_b52_rolling_thunder.jpg",
+      "credit": "Official US Air Force photograph of B-52 bombing operations over Indochina.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at US Air Force B-52 Stratofortress Dropping Bombs During Operation Rolling Thunder. A giant eight-engine US B-52 bomber releasing dozens of heavy bombs from high above clouds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Outgunned by jets and choppers, the Vietcong fought a patient guerrilla war ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source A shows giant high-altitude B-52 bombers built for industrial targets dropping dense rows of bombs blindly through clouds. Against dispersed guerrillas, Cu Chi tunnels and jungle bikes, heavy bombing ruined land at huge cost without halting supplies."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_8_banner"
+      ],
+      "title": "KT 2.4: The Tet Offensive & the My Lai Massacre: Turning Points of 1968",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.4 (1968–1969)",
+      "image": "/images/aqa_conflict_asia/l08_banner_tet_hue_marines_1968.jpg",
+      "credit": "US Marines Advancing Through Ruined Hue During the Tet Offensive (February 1968) • Wikimedia Commons / Archival Repository",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Surprise Attacks Across South Vietnam",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. US hopes vanished before dawn on 31 January 1968 ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Walter Cronkite and Johnson Steps Down",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Visiting ruined Hue, trusted CBS TV anchor Walter Cronkite broadcast on 27 February 1968 that the war was “mired in stalemate”."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Hugh Thompson’s Rescue and 1969 Exposure",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did the 1968 Tet Offensive and My Lai Massacre shatter US belief in victory?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l08_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l8_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l08_s3_my_lai_burning_1968.jpg"
+      ],
+      "title": "US Army Combat Photographer Ronald Haeberle’s Picture of Burning Homes at My Lai (16 March 1968)",
+      "eyebrow": "GUIDED SOURCE TOUR • OFFICIAL ARMY PHOTOGRAPH",
+      "image": "/images/aqa_conflict_asia/l08_s3_my_lai_burning_1968.jpg",
+      "credit": "Taken by US Army photographer Sgt Ronald Haeberle on 16 March 1968; entered as evidence in 1969.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at US Army Combat Photographer Ronald Haeberle’s Picture of Burning Homes at My Lai (16 March 1968). Official US Army black-and-white print showing a US soldier setting fire to a villager’s thatched hut during the 16 March 1968 My Lai sweep."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "US hopes vanished before dawn on 31 January 1968 ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source C is rock-solid visual proof captured on the spot by an official US Army photographer with Charlie Company, showing soldiers torching homes rather than fighting crossfire. Its concealment until Haeberle gave his own colour shots to reporters in 1969 highlights both the atrocity and its cover-up."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_9_banner"
+      ],
+      "title": "KT 3.1: Nixon, Vietnamisation & Expansion Into Cambodia and Laos (1969–1972)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.1 (1969–1972)",
+      "image": "/images/aqa_conflict_asia/l09_banner_cambodia_incursion_1970.jpg",
+      "credit": "Column of South Vietnamese Army (ARVN) M113 armored cavalry vehicles advancing along a dirt road into Cambodia during the Spring 1970 Cambodian Campaign • Department of Defense / National Archives and Records Administration (NARA)",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Nixon, Kissinger and Peace With Honour",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. In November 1968, Richard Nixon won the presidency promising “Peace with Honour” in Vietnam."
+        },
+        {
+          "id": "b2",
+          "label": "2. Secret Bombing of Cambodia",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Even as Nixon brought US troops home, he used secret bombing to scare Hanoi."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Madman Theory, China, USSR and Linebacker",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did President Nixon widen the war into Cambodia and Laos while withdrawing US troops?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l09_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l9_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l09_s2_nixon_beijing_1972.jpg"
+      ],
+      "title": "President Nixon Shaking Hands With Chairman Mao Zedong in Beijing (February 1972)",
+      "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
+      "image": "/images/aqa_conflict_asia/l09_s2_nixon_beijing_1972.jpg",
+      "credit": "Official White House photo during Nixon’s visit to China, February 1972.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at President Nixon Shaking Hands With Chairman Mao Zedong in Beijing (February 1972). White House photo showing President Richard Nixon shaking hands warmly with Chinese Chairman Mao Zedong in Beijing (February 1972)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "In November 1968, Richard Nixon won the presidency promising “Peace with Honour” in Vietnam."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source B shows Nixon using the China–USSR split by opening friendly ties directly with Hanoi’s vital supplier. Seeing Mao greet the US president alarmed Hanoi and pressed Beijing to urge North Vietnam towards truce talks."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_10_banner"
+      ],
+      "title": "KT 3.2: US Media Coverage, the Anti-War Movement & Kent State (1965–1971)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.2 (1965–1971)",
+      "image": "/images/aqa_conflict_asia/l10_banner_pentagon_protest_1967.jpg",
+      "credit": "Demonstrator Offering a Flower to Military Police at the March on the Pentagon • U.S. National Archives and Records Administration (NARA)",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Television and the Fulbright Hearings",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers to film burning huts and wounded troops."
+        },
+        {
+          "id": "b2",
+          "label": "2. Kent State University Shootings (May 1970)",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Angered by Nixon’s April 1970 Cambodia raid, student strikes closed four hundred colleges across the USA."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: The Silent Majority Divide",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "How deeply did media coverage and anti-war protests weaken the US war effort?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l10_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l10_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l10_s1_draft_lottery_1969.jpg"
+      ],
+      "title": "Selective Service Drawing Birth-Date Capsules in the First Vietnam Draft Lottery (1 December 1969)",
+      "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
+      "image": "/images/aqa_conflict_asia/l10_s1_draft_lottery_1969.jpg",
+      "credit": "Library of Congress photo of officials drawing draft lottery capsules in Washington, 1 December 1969.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at Selective Service Drawing Birth-Date Capsules in the First Vietnam Draft Lottery (1 December 1969). Drawing blue birth-date capsules out of a glass bowl on live TV to set army call-up order."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers to film burning huts and wounded troops."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source A shows US officials turning army call-up into a public TV lottery based strictly on birthdates to prove fairness after anger over college exemptions. Still, working-class and Black critics kept attacking draft flaws until conscription ended in 1973."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_11_banner"
+      ],
+      "title": "KT 3.3: The Paris Peace Accords & the Fall of Saigon (1973–1975)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.3 (1973–1975)",
+      "image": "/images/aqa_conflict_asia/l11_banner_frequent_wind_1975.jpg",
+      "credit": "South Vietnamese Evacuees Disembarking Helicopter Aboard USS Midway During Operation Frequent Wind • National Archives and Records Administration (NARA) / US Naval History and Heritage Command",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four-Party Peace Signing in Paris",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. After Linebacker II bombing, Henry Kissinger, Hanoi’s Le Duc Tho , and southern diplomat Nguyễn Thị Bình wrapped up the Paris Peace Accords on 27 January 1973 ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watergate and Congress Cuts the Purse",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Any secret Nixon pledge to resume air strikes soon collapsed under the Watergate scandal ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Operation Frequent Wind and Fall of Saigon",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did South Vietnam collapse so rapidly after the 1973 Paris Peace Accords?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l11_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l11_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l11_s1_paris_peace_accords_signing_1973.jpg"
+      ],
+      "title": "Signing of the Paris Peace Accords Ending Direct US Involvement (27 January 1973)",
+      "eyebrow": "GUIDED SOURCE TOUR • OFFICIAL CEREMONY PHOTOGRAPH",
+      "image": "/images/aqa_conflict_asia/l11_s1_paris_peace_accords_signing_1973.jpg",
+      "credit": "NARA photo of US Secretary of State William Rogers signing the Paris Accords, 27 January 1973.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at Signing of the Paris Peace Accords Ending Direct US Involvement (27 January 1973). US Secretary of State William Rogers signing the Paris Peace Accords on 27 January 1973."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "After Linebacker II bombing, Henry Kissinger, Hanoi’s Le Duc Tho , and southern diplomat Nguyễn Thị Bình wrapped up the Paris Peace Accords on 27 January 1973 ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source A displays a formal Paris signing meant to project “Peace with Honour” and wrap up US combat. Yet Kissinger and Le Duc Tho settled core terms in secret leaving NVA divisions inside South Vietnam—meaning only a pause, not lasting safety for Saigon."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_12_banner"
+      ],
+      "title": "KT 3.4: Why the USA Failed in Vietnam: Factors & Legacy (1954–1975)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.4 (1954–1975)",
+      "image": "/images/aqa_conflict_asia/l12_banner_vietnam_veterans_memorial.jpg",
+      "credit": "The Vietnam Veterans Memorial Wall in Washington, D.C. • Wikimedia Commons / Archival Repository",
+      "styleSuffix": "speaking with atmospheric historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Vietcong Willpower and Communist Backing",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "text": "Step into the opening scene of undefined. For Washington, Vietnam was a limited Cold War test; for Ho Chi Minh, Giap and Trail crews, it was a thirty-year fight for unity powered by deep nationalist commitment ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Media Opposition, Protests and Economic Strain",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "text": "Fighting Vietnam drained $168 billion from the US budget, driving inflation while starving home reforms."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Human Legacy and the Vietnam Syndrome",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why was the world’s mightiest superpower unable to win in Vietnam between 1954 and 1975?"
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l12_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_conflict_asia_l12_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l06_b3_f105_rolling_thunder_1965.jpg"
+      ],
+      "title": "US Air Force F-105 Thunderchief Bombers Dropping Heavy Bombs Over North Vietnam",
+      "eyebrow": "GUIDED SOURCE TOUR • OPERATIONAL PHOTOGRAPH",
+      "image": "/images/aqa_conflict_asia/l06_b3_f105_rolling_thunder_1965.jpg",
+      "credit": "Official USAF photo of Operation Rolling Thunder strikes over North Vietnam, c. 1966.",
+      "styleSuffix": "speaking with crisp analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Observe the Evidence",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at US Air Force F-105 Thunderchief Bombers Dropping Heavy Bombs Over North Vietnam. Four supersonic US F-105 Thunderchief jets dropping strings of heavy bombs across hazy hills."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.7,
+          "originX": 64,
+          "originY": 55,
+          "text": "For Washington, Vietnam was a limited Cold War test; for Ho Chi Minh, Giap and Trail crews, it was a thirty-year fight for unity powered by deep nationalist commitment ."
+        },
+        {
+          "id": "b3",
+          "label": "3. Provenance Verdict",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source A shows supersonic US jets dropping rows of bombs over forested hills, displaying huge technical power. Yet against dispersed rural guerrillas, Soviet air defence missiles and hidden jungle trails, colossal bomb loads failed to break Hanoi’s resolve and drained billions."
+        }
+      ]
+    }
+  ]
+}

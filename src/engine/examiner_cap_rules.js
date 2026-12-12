@@ -40,6 +40,7 @@ export const EXAMINER_CAP_ENABLED_UNITS = new Set([
   'aqa_conflict_ww1',
   'aqa_conflict_interwar',
   'aqa_cold_war',
+  'aqa_conflict_asia',
 
   // AQA 8145 Paper 2A: Thematic Study (44m incl. +4 SPaG)
   'aqa_health_people',
@@ -84,7 +85,7 @@ const EDEXCEL_P2_DEPTH_UNITS = new Set([
 ]);
 const EDEXCEL_P3_UNITS = new Set(['russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa']);
 const AQA_1A_UNITS = new Set(['aqa_germany', 'aqa_america_opportunity']);
-const AQA_1B_UNITS = new Set(['aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war']);
+const AQA_1B_UNITS = new Set(['aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_conflict_asia']);
 const AQA_2A_UNITS = new Set(['aqa_health_people', 'aqa_power_people']);
 const AQA_2B_UNITS = new Set(['aqa_elizabethan_england', 'aqa_norman_england']);
 const OCR_PERIOD_UNITS = new Set(['ocr_persian_empire', 'ocr_foundations_of_rome']);

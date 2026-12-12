@@ -1,0 +1,1183 @@
+{
+  "unitId": "aqa_conflict_asia",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Conflict and Tension in Asia, 1950–1975",
+  "eyebrow": "AQA GCSE 8145/1B/D (PAPER 1B) • CHRONOLOGICAL & THEMATIC TIMELINE • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Trigger / Cause",
+    "turningPoint": "2. Key Crisis / Turning Point",
+    "impact": "3. Military & Diplomatic Consequence (Q3/Q4)",
+    "bridgeBadge": "🔗 Chronological Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "korea_war",
+      "label": "Part 1: Conflict in Korea (1945–1953)"
+    },
+    {
+      "id": "vietnam_escalation",
+      "label": "Part 2: Escalation in Vietnam (1954–1968)"
+    },
+    {
+      "id": "ending_vietnam",
+      "label": "Part 3: Ending of Conflict (1969–1975)"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "Part 1",
+      "badge": "PART 1 (KT1)",
+      "pillLabel": "Part 1: Korea (1950–53)",
+      "title": "Part 1: Conflict in Korea, 1950–1953",
+      "color": "#1d4ed8",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt2",
+      "code": "Part 2",
+      "badge": "PART 2 (KT2)",
+      "pillLabel": "Part 2: Vietnam (1954–68)",
+      "title": "Part 2: Escalation of Conflict in Vietnam, 1954–1968",
+      "color": "#b91c1c",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "kt3",
+      "code": "Part 3",
+      "badge": "PART 3 (KT3)",
+      "pillLabel": "Part 3: Endgame (1969–75)",
+      "title": "Part 3: The Ending of Conflict in Vietnam, 1969–1975",
+      "color": "#047857",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "aqa_conflict_asia_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "kt1",
+      "stream": "korea_war",
+      "date": "1945–1949",
+      "shortDate": "1945–1949",
+      "shortTitle": "38th Parallel & Cold War Shifts",
+      "title": "Division of Korea at the 38th Parallel (1945) and Mao’s 1949 Revolution",
+      "specTag": "Part 1.1 • Partition & Containment",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "image": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "caption": "Reference Map: Korea’s 1945 division along the 38th parallel and the main flashpoints of the 1950–1953 Korean War.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "mapCaption": "Reference Map: 38th Parallel, Pyongyang, Seoul, Pusan Perimeter, Inchon, Chosin Reservoir & Yalu River (1950–1953).",
+      "catalyst": "Japan’s defeat in August 1945 split Korea along the 38th parallel into northern Soviet and southern US zones, hardening into rival regimes under Kim Il Sung and Syngman Rhee by 1948.",
+      "turningPoint": "Mao Zedong’s 1949 Communist victory in China and Moscow’s atomic bomb convinced US planners behind Domino Theory and NSC-68 to halt Asian communism.",
+      "impact": "Dean Acheson’s January 1950 speech omitting Korea reassured Stalin and Kim Il Sung that Washington might stay out.",
+      "bridgeToNext": "Armed with Soviet T-34 tanks, Kim prepared to reunify Korea by force.",
+      "keyAgents": [
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "Mao Zedong"
+      ],
+      "keyTerms": [
+        {
+          "term": "38th parallel",
+          "definition": "The line chosen in 1945 to split US and Soviet occupation zones in Korea."
+        },
+        {
+          "term": "Kim Il Sung",
+          "definition": "The communist ruler of North Korea who launched the June 1950 invasion."
+        },
+        {
+          "term": "Syngman Rhee",
+          "definition": "The fierce anti-communist leader of South Korea backed by the United States."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"38th Parallel & Cold War Shifts\" (1945–1949) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "kt1",
+      "stream": "korea_war",
+      "date": "25 Jun 1950",
+      "shortDate": "Jun 1950",
+      "shortTitle": "North Korea Invades South",
+      "title": "90,000 North Korean Troops Smash Across the 38th Parallel (25 June 1950)",
+      "specTag": "Part 1.1 • Outbreak of War",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
+      "image": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
+      "caption": "United Nations observers patrolling by jeep along the 38th parallel boundary between North and South Korea just before war broke out in June 1950.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "mapCaption": "Reference Map: 38th Parallel, Pyongyang, Seoul, Pusan Perimeter, Inchon, Chosin Reservoir & Yalu River (1950–1953).",
+      "catalyst": "Having signed the 1950 Sino-Soviet pact and urged Kim to win Mao’s approval, Stalin sent T-34 tanks and heavy guns to Pyongyang.",
+      "turningPoint": "At dawn on 25 June 1950, 90,000 North Korean soldiers rolled over the 38th parallel and took Seoul within three days.",
+      "impact": "President Truman treated the invasion as an immediate test of US containment and appealed to the United Nations.",
+      "bridgeToNext": "Moscow’s UN Security Council boycott handed Truman a rare diplomatic opening.",
+      "keyAgents": [
+        "Joseph Stalin",
+        "Kim Il Sung",
+        "Harry S. Truman"
+      ],
+      "keyTerms": [
+        {
+          "term": "Seoul",
+          "definition": "The capital of South Korea, captured twice in the first year of war."
+        },
+        {
+          "term": "T-34 tanks",
+          "definition": "Heavy Soviet tanks that gave North Korea a strong edge in June 1950."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"North Korea Invades South\" (Jun 1950) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "kt1",
+      "stream": "korea_war",
+      "date": "Jun–Aug 1950",
+      "shortDate": "Summer 1950",
+      "shortTitle": "UN Resolution 83 & Pusan Holdout",
+      "title": "Soviet UN Boycott Enables Resolution 83 & Defence of the Pusan Perimeter",
+      "specTag": "Part 1.2 • UN & Pusan",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_conflict_asia/l02_b2_un_security_council_korea_1950.jpg",
+      "image": "/images/aqa_conflict_asia/l02_b2_un_security_council_korea_1950.jpg",
+      "caption": "US envoy Warren Austin showing a captured Soviet gun at the UN Security Council (1950) to argue Moscow armed Pyongyang.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "mapCaption": "Reference Map: 38th Parallel, Pyongyang, Seoul, Pusan Perimeter, Inchon, Chosin Reservoir & Yalu River (1950–1953).",
+      "catalyst": "Boycotting the Security Council because Beijing was unseated, Moscow could not veto US-backed Resolution 83 on 27 June 1950.",
+      "turningPoint": "Though the USA provided 90% of foreign arms and money, a 16-nation UN coalition pinned back northern tanks inside the southeastern Pusan Perimeter.",
+      "impact": "Control of Pusan’s sea docks and Allied skies preserved South Korea long enough for a bold counter-stroke.",
+      "bridgeToNext": "General MacArthur targeted enemy rear lines far to the north at Inchon.",
+      "keyAgents": [
+        "Harry S. Truman",
+        "Warren Austin",
+        "16 UN Allies"
+      ],
+      "keyTerms": [
+        {
+          "term": "Resolution 83",
+          "definition": "The June 1950 UN vote backing a US-led force to defend South Korea."
+        },
+        {
+          "term": "Soviet boycott",
+          "definition": "Moscow’s 1950 UN Security Council walkout, letting Resolution 83 pass unvetoed."
+        },
+        {
+          "term": "Pusan Perimeter",
+          "definition": "The small southeastern pocket of South Korea held by UN forces in summer 1950."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"UN Resolution 83 & Pusan Holdout\" (Summer 1950) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "kt1",
+      "stream": "korea_war",
+      "date": "Sep–Oct 1950",
+      "shortDate": "Autumn 1950",
+      "shortTitle": "Inchon Surprise & Rollback North",
+      "title": "MacArthur’s Inchon Landings Free Seoul & Push North to the Yalu River",
+      "specTag": "Part 1.2 • Inchon & Rollback",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_conflict_asia/l02_banner_inchon_landing_1950.jpg",
+      "image": "/images/aqa_conflict_asia/l02_banner_inchon_landing_1950.jpg",
+      "caption": "First Lieutenant Baldomero Lopez leading US Marines up a wooden ladder onto the Inchon seawall on 15 September 1950.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "mapCaption": "Reference Map: 38th Parallel, Pyongyang, Seoul, Pusan Perimeter, Inchon, Chosin Reservoir & Yalu River (1950–1953).",
+      "catalyst": "On 15 September 1950, 260 UN ships defied Inchon’s thirty-foot tides to land Marines behind North Korean supply lines.",
+      "turningPoint": "Allied pincers freed Seoul in two weeks, tempting Truman from containment to rollback across the 38th parallel toward Pyongyang and China’s Yalu River.",
+      "impact": "Shifting front lines uprooted millions of civilians amidst bombings and executions, while MacArthur ignored Zhou Enlai’s clear warnings.",
+      "bridgeToNext": "300,000 Chinese soldiers crossed quietly into northern Korean ridges.",
+      "keyAgents": [
+        "General Douglas MacArthur",
+        "Zhou Enlai",
+        "Korean Civilians"
+      ],
+      "keyTerms": [
+        {
+          "term": "Douglas MacArthur",
+          "definition": "The daring yet headstrong US general who led UN forces in Korea."
+        },
+        {
+          "term": "Inchon landings",
+          "definition": "MacArthur’s September 1950 sea landing behind northern lines near Seoul."
+        },
+        {
+          "term": "Rollback",
+          "definition": "The switch to pushing north to destroy communism in North Korea, beyond containment."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Inchon Surprise & Rollback North\" (Autumn 1950) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "kt1",
+      "stream": "korea_war",
+      "date": "Oct–Dec 1950",
+      "shortDate": "Winter 1950",
+      "shortTitle": "China Enters & Chosin Retreat",
+      "title": "Peng Dehuai’s People’s Volunteer Army Surrounds UN Forces at Chosin Reservoir",
+      "specTag": "Part 1.3 • Chinese Intervention",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_conflict_asia/l03_b2_chinese_pva_korea_1950.jpg",
+      "image": "/images/aqa_conflict_asia/l03_b2_chinese_pva_korea_1950.jpg",
+      "caption": "Soldiers of China’s People’s Volunteer Army in Korea (c. 1951), whose night marches negated US air power.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "mapCaption": "Reference Map: 38th Parallel, Pyongyang, Seoul, Pusan Perimeter, Inchon, Chosin Reservoir & Yalu River (1950–1953).",
+      "catalyst": "Fearing US bases near Manchuria’s industrial belt and the US Seventh Fleet near Taiwan, Mao Zedong sent Peng Dehuai’s PVA south across the Yalu.",
+      "turningPoint": "Marching at night and hiding under snow sheets by day, 300,000 Chinese troops ambushed split UN columns at Chosin Reservoir in November 1950 and retook Seoul by January 1951.",
+      "impact": "The retreat shattered MacArthur’s “home by Christmas” boast and proved China could fight superpower armies.",
+      "bridgeToNext": "Command conflict erupted between Washington and Tokyo.",
+      "keyAgents": [
+        "Mao Zedong",
+        "Peng Dehuai",
+        "US Marines"
+      ],
+      "keyTerms": [
+        {
+          "term": "People’s Volunteer Army",
+          "definition": "The Chinese force sent into Korea in October 1950 to fight without formal war."
+        },
+        {
+          "term": "Peng Dehuai",
+          "definition": "The Chinese commander who led the PVA surprise attacks across Korea."
+        },
+        {
+          "term": "Chosin Reservoir",
+          "definition": "Frozen northern valley where Chinese forces trapped UN Marines in late 1950."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"China Enters & Chosin Retreat\" (Winter 1950) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "kt1",
+      "stream": "korea_war",
+      "date": "11 Apr 1951",
+      "shortDate": "Apr 1951",
+      "shortTitle": "Truman Sacks General MacArthur",
+      "title": "Limited War Clash Forces Truman to Dismiss MacArthur (11 April 1951)",
+      "specTag": "Part 1.3 • Limited War",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
+      "image": "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
+      "caption": "US Marine aircraft on a frozen airstrip at the Chosin Reservoir in December 1950 during sub-zero Chinese encirclement.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "mapCaption": "Reference Map: 38th Parallel, Pyongyang, Seoul, Pusan Perimeter, Inchon, Chosin Reservoir & Yalu River (1950–1953).",
+      "catalyst": "After General Ridgway stabilised lines near the 38th parallel, MacArthur publicly urged bombing China and preparing thirty atomic bombs.",
+      "turningPoint": "Defying gag rules to wreck Truman’s peace feelers with “No substitute for victory”, MacArthur forced Truman to fire him on 11 April 1951.",
+      "impact": "Though briefly unpopular, Truman protected elected civilian supremacy over generals and avoided World War Three with the USSR.",
+      "bridgeToNext": "Two years of bloody hilltop trench warfare settled along the 38th parallel.",
+      "keyAgents": [
+        "Harry S. Truman",
+        "General Douglas MacArthur",
+        "Matthew Ridgway"
+      ],
+      "keyTerms": [
+        {
+          "term": "Limited war",
+          "definition": "War kept inside clear borders and weapons limits to prevent World War Three."
+        },
+        {
+          "term": "Civilian supremacy",
+          "definition": "The rule that elected civilian leaders hold final power over generals."
+        },
+        {
+          "term": "Atomic weapons",
+          "definition": "Nuclear arms MacArthur urged preparing against China, alarming Truman and allies."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Truman Sacks General MacArthur\" (Apr 1951) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "kt1",
+      "stream": "korea_war",
+      "date": "1951–Mar 1953",
+      "shortDate": "1951–1953",
+      "shortTitle": "Panmunjom & Stalin’s Death",
+      "title": "Stalemate, Bombing of the North, Eisenhower & Stalin’s Death (1953)",
+      "specTag": "Part 1.4 • Deadlock & Diplomacy",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_conflict_asia/l04_s2_korean_pow_exchange_1953.jpg",
+      "image": "/images/aqa_conflict_asia/l04_s2_korean_pow_exchange_1953.jpg",
+      "caption": "Guard units overseeing Korean War prisoner of war exchanges near ships at Inchon harbour in 1953.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "mapCaption": "Reference Map: 38th Parallel, Pyongyang, Seoul, Pusan Perimeter, Inchon, Chosin Reservoir & Yalu River (1950–1953).",
+      "catalyst": "Heavy US aerial bombing flattened Pyongyang as hilltop trenches stalled near the 38th parallel, while Panmunjom truce talks froze over voluntary repatriation of POWs.",
+      "turningPoint": "Eisenhower’s November 1952 election brought atomic pressure, yet Joseph Stalin’s death on 5 March 1953 made Moscow urge compromise in Beijing and Pyongyang.",
+      "impact": "Neutral POW screening via Operation Big Switch cleared the way for a final truce.",
+      "bridgeToNext": "Commanders signed an armistice separating Korea without a formal peace treaty.",
+      "keyAgents": [
+        "Dwight D. Eisenhower",
+        "Joseph Stalin",
+        "Panmunjom Envoys"
+      ],
+      "keyTerms": [
+        {
+          "term": "Stalemate",
+          "definition": "A deadlock where neither side can break through the other’s lines."
+        },
+        {
+          "term": "Panmunjom",
+          "definition": "Truce village near the 38th parallel where Korean peace talks stalled."
+        },
+        {
+          "term": "Voluntary repatriation",
+          "definition": "US demand that prisoners of war should choose whether to go home."
+        },
+        {
+          "term": "Dwight D. Eisenhower",
+          "definition": "The US president elected in 1952 who pushed hard to end Korea."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Panmunjom & Stalin’s Death\" (1951–1953) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "kt1",
+      "stream": "korea_war",
+      "date": "27 Jul 1953",
+      "shortDate": "Jul 1953",
+      "shortTitle": "Korean Armistice & DMZ",
+      "title": "July 1953 Armistice Sets the DMZ After 3 Million Korean Deaths",
+      "specTag": "Part 1.4 • Impact of Korea",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
+      "image": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
+      "caption": "UN tank and gun crews firing across rugged hillside trenches near the 38th parallel during the 1951–1953 stalemate.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
+      "mapCaption": "Reference Map: 38th Parallel, Pyongyang, Seoul, Pusan Perimeter, Inchon, Chosin Reservoir & Yalu River (1950–1953).",
+      "catalyst": "Though Syngman Rhee boycotted signing because Korea stayed split, UN, North Korean and Chinese chiefs signed the 27 July 1953 Armistice.",
+      "turningPoint": "Fighting ceased along a four-kilometre Demilitarised Zone near the 38th parallel, after roughly three million Korean deaths and 36,000 US dead.",
+      "impact": "Containment held South Korea and boosted UN prestige, yet quadrupled US defence budgets and spurred Washington to back SEATO and French forces in Vietnam.",
+      "bridgeToNext": "Attention shifted south to French colonial collapse at Dien Bien Phu.",
+      "keyAgents": [
+        "Korean Civilians",
+        "SEATO Allies",
+        "UN Command"
+      ],
+      "keyTerms": [
+        {
+          "term": "Joseph Stalin",
+          "definition": "Soviet ruler whose March 1953 death helped unlock Panmunjom peace talks."
+        },
+        {
+          "term": "Armistice",
+          "definition": "A truce stopping active fighting, signed at Panmunjom on 27 July 1953."
+        },
+        {
+          "term": "Demilitarised Zone",
+          "definition": "Four-kilometre guarded strip splitting North and South Korea since 1953."
+        },
+        {
+          "term": "SEATO",
+          "definition": "The Southeast Asia Treaty Organisation formed in 1954 to contain Asian communism."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Korean Armistice & DMZ\" (Jul 1953) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "kt2",
+      "stream": "vietnam_escalation",
+      "date": "May–Jul 1954",
+      "shortDate": "1954",
+      "shortTitle": "Dien Bien Phu & Geneva Accords",
+      "title": "Vo Nguyen Giap’s Dien Bien Phu Triumph & the 1954 Geneva Accords",
+      "specTag": "Part 2.1 • Dien Bien Phu & Geneva",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_conflict_asia/l05_banner_geneva_conference_1954.jpg",
+      "image": "/images/aqa_conflict_asia/l05_banner_geneva_conference_1954.jpg",
+      "caption": "Envoys gathered at the Palace of Nations in Geneva (July 1954) to end French rule in Indochina.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg",
+      "mapCaption": "Reference Map: Dien Bien Phu, 17th Parallel, Strategic Hamlets, Gulf of Tonkin, Ho Chi Minh Trail, Da Nang, Hue & Tet (1954–1968).",
+      "catalyst": "After France ruled Indochina and Ho Chi Minh’s Viet Minh fought independence, General Vo Nguyen Giap hauled heavy guns across hills around Dien Bien Phu.",
+      "turningPoint": "French troops surrendered on 7 May 1954; the July 1954 Geneva Accords split Vietnam temporarily at the 17th parallel with national elections pledged for July 1956.",
+      "impact": "Neither Washington nor Saigon signed Geneva’s declaration, fearing Domino Theory defeat if Ho Chi Minh won democratic polls.",
+      "bridgeToNext": "Eisenhower funded Ngo Dinh Diem to build an anti-communist southern state.",
+      "keyAgents": [
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "French Garrison"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ho Chi Minh",
+          "definition": "The nationalist and communist leader who won independence and led North Vietnam."
+        },
+        {
+          "term": "Vo Nguyen Giap",
+          "definition": "The Viet Minh general who defeated France at Dien Bien Phu in 1954."
+        },
+        {
+          "term": "Dien Bien Phu",
+          "definition": "The May 1954 battle that ended French colonial rule in Indochina."
+        },
+        {
+          "term": "Geneva Accords",
+          "definition": "The 1954 deal dividing Vietnam temporarily at the 17th parallel."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Dien Bien Phu & Geneva Accords\" (1954) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "kt2",
+      "stream": "vietnam_escalation",
+      "date": "1955–1960",
+      "shortDate": "1955–1960",
+      "shortTitle": "Diem Cancels Vote & NLF Forms",
+      "title": "Diem Blocks 1956 Elections as Rural Grievances Spark the Vietcong (1960)",
+      "specTag": "Part 2.1 • Diem & Vietcong",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_asia/l05_b5_nlf_vietcong_guerrillas.jpg",
+      "image": "/images/aqa_conflict_asia/l05_b5_nlf_vietcong_guerrillas.jpg",
+      "caption": "National Liberation Front (Vietcong) guerrilla fighters gathered under jungle cover after 1960.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg",
+      "mapCaption": "Reference Map: Dien Bien Phu, 17th Parallel, Strategic Hamlets, Gulf of Tonkin, Ho Chi Minh Trail, Da Nang, Hue & Tet (1954–1968).",
+      "catalyst": "Backed by US aid and military advisers, Catholic dictator Ngo Dinh Diem rigged votes, returned land to landlords, and curbed 70% Buddhist traditions.",
+      "turningPoint": "Cancelling 1956 national unity polls pushed southern dissidents and women organisers like Nguyen Thi Dinh into forming the National Liberation Front (Vietcong) in December 1960.",
+      "impact": "Reopening mountain trails from Hanoi in 1959 supplied guns to guerrilla units across southern villages.",
+      "bridgeToNext": "President Kennedy stepped in with thousands of advisers and fenced hamlets.",
+      "keyAgents": [
+        "Ngo Dinh Diem",
+        "Nguyen Thi Dinh",
+        "Vietcong (NLF)"
+      ],
+      "keyTerms": [
+        {
+          "term": "17th parallel",
+          "definition": "The provisional 1954 truce line between North and South Vietnam."
+        },
+        {
+          "term": "Ngo Dinh Diem",
+          "definition": "The US-backed authoritarian ruler of South Vietnam until 1963."
+        },
+        {
+          "term": "Vietcong",
+          "definition": "South Vietnamese communist-led guerrillas (the National Liberation Front) formed in 1960."
+        },
+        {
+          "term": "Advisers",
+          "definition": "US troops sent to train and equip South Vietnam’s army before combat units."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Diem Cancels Vote & NLF Forms\" (1955–1960) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "kt2",
+      "stream": "vietnam_escalation",
+      "date": "1961–1963",
+      "shortDate": "1961–1963",
+      "shortTitle": "Advisers & Buddhist Crisis",
+      "title": "JFK’s 16,000 Advisers, Strategic Hamlets & Diem’s 1963 Overthrow",
+      "specTag": "Part 2.2 • Kennedy & Buddhist Crisis",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_conflict_asia/l06_b2_buddhist_protest_1963.jpg",
+      "image": "/images/aqa_conflict_asia/l06_b2_buddhist_protest_1963.jpg",
+      "caption": "Armed troops outside a Saigon pagoda during the 1963 Buddhist Crisis that destroyed Diem’s US support.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg",
+      "mapCaption": "Reference Map: Dien Bien Phu, 17th Parallel, Strategic Hamlets, Gulf of Tonkin, Ho Chi Minh Trail, Da Nang, Hue & Tet (1954–1968).",
+      "catalyst": "Fearing Cold War setbacks after Cuba and Berlin, President Kennedy raised US advisers to 16,000 and backed forced Strategic Hamlets that angered villagers.",
+      "turningPoint": "After temple crackdowns and monk Thich Quang Duc’s protest during the 1963 Buddhist Crisis, Washington sent Cable 243 and Saigon generals killed Diem on 2 November 1963.",
+      "impact": "Unstable rotating coups left Saigon weaker than ever when Lyndon B. Johnson entered the White House.",
+      "bridgeToNext": "Tensions at sea in August 1964 gave Johnson sweeping war authority.",
+      "keyAgents": [
+        "John F. Kennedy",
+        "Thich Quang Duc",
+        "Saigon Generals"
+      ],
+      "keyTerms": [
+        {
+          "term": "John F. Kennedy",
+          "definition": "US president (1961–63) who raised US advisers in South Vietnam to 16,000."
+        },
+        {
+          "term": "Strategic Hamlet Program",
+          "definition": "1962 scheme moving farmers into fenced camps, breeding anger."
+        },
+        {
+          "term": "Buddhist Crisis",
+          "definition": "1963 wave of pagoda protests and monk self-immolations that doomed Diem."
+        },
+        {
+          "term": "Cable 243",
+          "definition": "August 1963 US telegram signalling acceptance if generals removed Diem."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Advisers & Buddhist Crisis\" (1961–1963) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "kt2",
+      "stream": "vietnam_escalation",
+      "date": "Aug 1964–Mar 1965",
+      "shortDate": "1964–1965",
+      "shortTitle": "Tonkin & Da Nang Marines",
+      "title": "Gulf of Tonkin Resolution (1964), Rolling Thunder & Marines at Da Nang (1965)",
+      "specTag": "Part 2.2 • Tonkin & Combat Troops",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_asia/l06_b4_lbj_tonkin_resolution_1964.jpg",
+      "image": "/images/aqa_conflict_asia/l06_b4_lbj_tonkin_resolution_1964.jpg",
+      "caption": "President Lyndon B. Johnson signing the Gulf of Tonkin Resolution (10 August 1964).",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg",
+      "mapCaption": "Reference Map: Dien Bien Phu, 17th Parallel, Strategic Hamlets, Gulf of Tonkin, Ho Chi Minh Trail, Da Nang, Hue & Tet (1954–1968).",
+      "catalyst": "Clashes involving USS Maddox on 2 August 1964 and unverified 4 August radar tracks let Johnson ask Congress for war powers while campaigning against Barry Goldwater.",
+      "turningPoint": "Passing 88 to 2 in the Senate, the Gulf of Tonkin Resolution became a blank cheque; by March 1965 Rolling Thunder jets bombed North Vietnam and combat Marines waded ashore at Da Nang.",
+      "impact": "US forces climbed from 16,000 advisers to 184,000 combat troops in 1965 and 536,000 by 1968.",
+      "bridgeToNext": "High-tech firepower soon collided with adaptable guerrilla tactics.",
+      "keyAgents": [
+        "Lyndon B. Johnson",
+        "Barry Goldwater",
+        "US Marines"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lyndon B. Johnson",
+          "definition": "US president (1963–69) who escalated US air and ground war after Tonkin."
+        },
+        {
+          "term": "Gulf of Tonkin Resolution",
+          "definition": "August 1964 law giving Johnson blank-cheque power to wage war."
+        },
+        {
+          "term": "Operation Rolling Thunder",
+          "definition": "Long US bombing campaign over North Vietnam started in March 1965."
+        },
+        {
+          "term": "Da Nang",
+          "definition": "Coastal South Vietnamese airbase where US combat Marines landed in March 1965."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Tonkin & Da Nang Marines\" (1964–1965) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "kt2",
+      "stream": "vietnam_escalation",
+      "date": "1965–1968",
+      "shortDate": "1965–1968",
+      "shortTitle": "Cu Chi Tunnels & Trail",
+      "title": "Vietcong Guerrillas, Booby Traps, Cu Chi Tunnels & the Ho Chi Minh Trail",
+      "specTag": "Part 2.3 • Guerrilla Tactics",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_asia/l07_b1_cu_chi_tunnel_1967.jpg",
+      "image": "/images/aqa_conflict_asia/l07_b1_cu_chi_tunnel_1967.jpg",
+      "caption": "An American soldier inspecting a narrow Vietcong tunnel shaft in the Cu Chi area during 1967 sweeps.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg",
+      "mapCaption": "Reference Map: Dien Bien Phu, 17th Parallel, Strategic Hamlets, Gulf of Tonkin, Ho Chi Minh Trail, Da Nang, Hue & Tet (1954–1968).",
+      "catalyst": "Outgunned in open battles, Vietcong units wore civilian peasant black, lived under strict village codes, and struck patrols with bamboo punji booby traps.",
+      "turningPoint": "Hidden bunker complexes like the Cu Chi tunnels sheltered clinics and workshops, while porters pushed heavy Soviet weapons and rice on bicycles down the bombed Ho Chi Minh Trail.",
+      "impact": "Unbreakable guerrilla resilience turned General Westmoreland’s Search and Destroy body counts into a costly stalemate.",
+      "bridgeToNext": "Frustrated US commanders turned toward burning huts and chemical defoliants.",
+      "keyAgents": [
+        "Vietcong Fighters",
+        "Ho Chi Minh Trail Crews",
+        "General William Westmoreland"
+      ],
+      "keyTerms": [
+        {
+          "term": "Guerrilla warfare",
+          "definition": "Hit-and-run ambushes and village cover used by smaller forces against big armies."
+        },
+        {
+          "term": "Cu Chi tunnels",
+          "definition": "Deep underground Vietcong tunnel complex near Saigon with clinics and workshops."
+        },
+        {
+          "term": "Booby traps",
+          "definition": "Hidden devices like bamboo punji stakes placed to maim US patrols."
+        },
+        {
+          "term": "Ho Chi Minh Trail",
+          "definition": "Jungle supply route winding through Laos and Cambodia into South Vietnam."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Cu Chi Tunnels & Trail\" (1965–1968) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "kt2",
+      "stream": "vietnam_escalation",
+      "date": "1965–1970",
+      "shortDate": "1965–1970",
+      "shortTitle": "Napalm, Agent Orange & Diary",
+      "title": "Zippo Raids, Chemical Weapons & Dr Đặng Thùy Trâm’s Trail Clinic Diary",
+      "specTag": "Part 2.3 • US Firepower vs Resolve",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_asia/l07_b4_agent_orange_c123.jpg",
+      "image": "/images/aqa_conflict_asia/l07_b4_agent_orange_c123.jpg",
+      "caption": "US aircraft spraying Agent Orange over forested valleys in South Vietnam.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg",
+      "mapCaption": "Reference Map: Dien Bien Phu, 17th Parallel, Strategic Hamlets, Gulf of Tonkin, Ho Chi Minh Trail, Da Nang, Hue & Tet (1954–1968).",
+      "catalyst": "Chasing body counts across villages, anxious US troops burned thatched homes in Zippo raids as Rolling Thunder dropped more explosives than Allies dropped in WWII.",
+      "turningPoint": "US planes deployed chemical weapons—napalm and 20 million gallons of toxic Agent Orange—ruining forests and harming civilians without breaking clinics like Dr Đặng Thùy Trâm’s.",
+      "impact": "Burning villages and civilian deaths (25,000 yearly) alienated farmers and strengthened Vietcong support.",
+      "bridgeToNext": "Communist planners prepared a shocking nationwide offensive across lunar New Year.",
+      "keyAgents": [
+        "Dr Đặng Thùy Trâm",
+        "South Vietnamese Villagers",
+        "USAF Crews"
+      ],
+      "keyTerms": [
+        {
+          "term": "Search and Destroy",
+          "definition": "Westmoreland’s chopper sweep tactic chasing enemy body counts."
+        },
+        {
+          "term": "Zippo raids",
+          "definition": "Sweeps where US troops burned villagers’ thatched huts with lighters."
+        },
+        {
+          "term": "Napalm",
+          "definition": "Sticky burning petrol dropped from US planes causing severe burns."
+        },
+        {
+          "term": "Agent Orange",
+          "definition": "Toxic plant spray used to clear forest cover, causing birth defects and cancer."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Napalm, Agent Orange & Diary\" (1965–1970) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "kt2",
+      "stream": "vietnam_escalation",
+      "date": "Jan–Mar 1968",
+      "shortDate": "Early 1968",
+      "shortTitle": "Tet Offensive & LBJ Steps Aside",
+      "title": "Tet Offensive (1968), Walter Cronkite’s Stalemate Call & Johnson’s Exit",
+      "specTag": "Part 2.4 • Tet & Credibility Gap",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_conflict_asia/l08_s1_tet_saigon_embassy_1968.jpg",
+      "image": "/images/aqa_conflict_asia/l08_s1_tet_saigon_embassy_1968.jpg",
+      "caption": "Guards and reporters outside the Saigon US Embassy following the 31 January 1968 Tet raid.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg",
+      "mapCaption": "Reference Map: Dien Bien Phu, 17th Parallel, Strategic Hamlets, Gulf of Tonkin, Ho Chi Minh Trail, Da Nang, Hue & Tet (1954–1968).",
+      "catalyst": "On 31 January 1968, 70,000 communist fighters struck over 100 targets including Saigon’s US Embassy courtyard on live television and held ancient Hue for 25 days.",
+      "turningPoint": "Though ~40,000 NLF fighters died, TV scenes blew open a massive credibility gap; CBS anchor Walter Cronkite declared stalemate, and on 31 March Johnson announced talks and dropped re-election.",
+      "impact": "Military setbacks for the NLF still scored a decisive psychological victory inside American living rooms.",
+      "bridgeToNext": "Weeks before Johnson’s speech, US soldiers committed an atrocity hidden until 1969.",
+      "keyAgents": [
+        "Walter Cronkite",
+        "Lyndon B. Johnson",
+        "NLF & NVA Troops"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tet Offensive",
+          "definition": "Surprise January 1968 communist attacks across over 100 southern towns and bases."
+        },
+        {
+          "term": "Hue",
+          "definition": "Ancient city where brutal 25-day Tet street fighting destroyed buildings and lives."
+        },
+        {
+          "term": "Credibility gap",
+          "definition": "Wide gulf between upbeat White House boasts and grim TV war pictures."
+        },
+        {
+          "term": "Walter Cronkite",
+          "definition": "Trusted CBS anchor who said in February 1968 that Vietnam was a stalemate."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Tet Offensive & LBJ Steps Aside\" (Early 1968) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "kt2",
+      "stream": "vietnam_escalation",
+      "date": "16 Mar 1968–1969",
+      "shortDate": "1968–1969",
+      "shortTitle": "My Lai & 1969 Exposure",
+      "title": "My Lai Massacre (1968), Hugh Thompson’s Rescue & Seymour Hersh’s Exposure (1969)",
+      "specTag": "Part 2.4 • My Lai",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_asia/l08_b4_lbj_withdrawal_1968.jpg",
+      "image": "/images/aqa_conflict_asia/l08_b4_lbj_withdrawal_1968.jpg",
+      "caption": "President Lyndon B. Johnson on 31 March 1968 announcing partial bombing halts and his decision not to seek re-election.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg",
+      "mapCaption": "Reference Map: Dien Bien Phu, 17th Parallel, Strategic Hamlets, Gulf of Tonkin, Ho Chi Minh Trail, Da Nang, Hue & Tet (1954–1968).",
+      "catalyst": "Frustrated by hidden mines and false briefing orders, US Charlie Company under Lt William Calley murdered ~500 unarmed villagers at My Lai on 16 March 1968.",
+      "turningPoint": "Chopper pilot Warrant Officer Hugh Thompson landed between troops and villagers to rescue ten lives before Ronald Ridenhour and reporter Seymour Hersh broke senior officers’ cover-up in 1969.",
+      "impact": "Graphic photographs left official US moral justifications shattered across the globe.",
+      "bridgeToNext": "Incoming president Richard Nixon promised “Peace with Honour” via phased troop cuts.",
+      "keyAgents": [
+        "Hugh Thompson Jr",
+        "Ronald Ridenhour",
+        "Seymour Hersh"
+      ],
+      "keyTerms": [
+        {
+          "term": "My Lai Massacre",
+          "definition": "March 1968 murder of around 500 unarmed villagers by US troops."
+        },
+        {
+          "term": "William Calley",
+          "definition": "US platoon leader convicted for ordering executions at My Lai."
+        },
+        {
+          "term": "Hugh Thompson",
+          "definition": "US chopper pilot who landed between troops and villagers to halt My Lai killings."
+        },
+        {
+          "term": "Seymour Hersh",
+          "definition": "Journalist who exposed the My Lai cover-up worldwide in November 1969."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"My Lai & 1969 Exposure\" (1968–1969) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "kt3",
+      "stream": "ending_vietnam",
+      "date": "1969–1971",
+      "shortDate": "1969–1971",
+      "shortTitle": "Vietnamisation, Cambodia & Laos",
+      "title": "Nixon’s Vietnamisation, Secret Cambodia Raids (1969) & Laos Collapse (1971)",
+      "specTag": "Part 3.1 • Vietnamisation & Borders",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_conflict_asia/l09_banner_cambodia_incursion_1970.jpg",
+      "image": "/images/aqa_conflict_asia/l09_banner_cambodia_incursion_1970.jpg",
+      "caption": "South Vietnamese and US armoured vehicles crossing the border into Cambodia during May 1970 raids.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
+      "mapCaption": "Reference Map: Cambodia Raids, Laos 1971, Linebacker II Bombing, Paris Peace Accords & Fall of Saigon (1969–1975).",
+      "catalyst": "While cutting US ground troops from 536,000 toward under 30,000 and arming ARVN under Vietnamisation, Nixon hid 3,600 Operation Menu B-52 raids over neutral Cambodia.",
+      "turningPoint": "Sending troops into Cambodia in April 1970 ignited US college strikes, while ARVN’s panicked flight during the 1971 Laos incursions proved Saigon remained fragile without US infantry.",
+      "impact": "Bombing destabilised Cambodian rural society and fuelled Pol Pot’s Khmer Rouge rise.",
+      "bridgeToNext": "Nixon combined Beijing and Moscow summits with heavy air attacks in 1972.",
+      "keyAgents": [
+        "Richard Nixon",
+        "Henry Kissinger",
+        "ARVN Forces"
+      ],
+      "keyTerms": [
+        {
+          "term": "Vietnamisation",
+          "definition": "Nixon’s policy of pulling US ground troops out while arming and training ARVN."
+        },
+        {
+          "term": "ARVN",
+          "definition": "Army of the Republic of Vietnam, South Vietnam’s government force."
+        },
+        {
+          "term": "Operation Menu",
+          "definition": "Secret 1969–1970 US B-52 bombing raids inside neutral Cambodia."
+        },
+        {
+          "term": "Lam Son 719",
+          "definition": "1971 ARVN incursion into Laos without US ground troops that ended in panic."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Vietnamisation, Cambodia & Laos\" (1969–1971) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "kt3",
+      "stream": "ending_vietnam",
+      "date": "1972",
+      "shortDate": "1972",
+      "shortTitle": "1972 Summits & Linebacker",
+      "title": "1972 Beijing & Moscow Diplomacy Plus Operation Linebacker II Force Paris Talks",
+      "specTag": "Part 3.1 • Détente & Linebacker",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_asia/l09_banner_cambodia_incursion_1970.jpg",
+      "image": "/images/aqa_conflict_asia/l09_banner_cambodia_incursion_1970.jpg",
+      "caption": "South Vietnamese and US armoured vehicles crossing the border into Cambodia during May 1970 raids.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
+      "mapCaption": "Reference Map: Cambodia Raids, Laos 1971, Linebacker II Bombing, Paris Peace Accords & Fall of Saigon (1969–1975).",
+      "catalyst": "To break stalemate after stopping Hanoi’s 1972 Easter Offensive with Linebacker I, Nixon visited Mao in Beijing and Brezhnev in Moscow to leverage the Sino-Soviet split.",
+      "turningPoint": "When Paris talks broke down again, eleven days of fierce December 1972 Linebacker II Christmas Bombing struck Hanoi until delegates returned to sign.",
+      "impact": "Superpower summits and fierce air pressure delivered terms, though not true stability for Saigon.",
+      "bridgeToNext": "Meanwhile, uncensored media and campus anger constrained Washington at home.",
+      "keyAgents": [
+        "Richard Nixon",
+        "Mao Zedong",
+        "North Vietnamese Envoys"
+      ],
+      "keyTerms": [
+        {
+          "term": "Peace with Honour",
+          "definition": "Nixon’s slogan promising US withdrawal while keeping South Vietnam intact."
+        },
+        {
+          "term": "Madman Theory",
+          "definition": "Nixon’s tactic of making Hanoi fear he might use extreme force wildly."
+        },
+        {
+          "term": "Operation Linebacker",
+          "definition": "Heavy 1972 US bombing campaigns over North Vietnam to force peace talks."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"1972 Summits & Linebacker\" (1972) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "kt3",
+      "stream": "ending_vietnam",
+      "date": "1965–1971",
+      "shortDate": "1965–1971",
+      "shortTitle": "TV War, Draft & Kent State",
+      "title": "Living-Room War Television, Draft Protest & Kent State Shootings (May 1970)",
+      "specTag": "Part 3.2 • Media & Anti-War Protests",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_conflict_asia/l10_banner_pentagon_protest_1967.jpg",
+      "image": "/images/aqa_conflict_asia/l10_banner_pentagon_protest_1967.jpg",
+      "caption": "Anti-war protesters holding flowers in front of armed guards at the Pentagon in Washington (October 1967).",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
+      "mapCaption": "Reference Map: Cambodia Raids, Laos 1971, Linebacker II Bombing, Paris Peace Accords & Fall of Saigon (1969–1975).",
+      "catalyst": "Nightly TV clips, Senator Fulbright’s hearings, draft inequality rallies led by Muhammad Ali and Martin Luther King Jr, and protesting veterans steadily eroded support.",
+      "turningPoint": "Following April 1970 Cambodia raids, 400 colleges went on strike and Ohio National Guardsmen shot dead four unarmed students at Kent State University on 4 May 1970.",
+      "impact": "Live bloodshed on a US campus deeply polarised towns, campuses, and blue-collar families.",
+      "bridgeToNext": "Secret government files leaked in 1971 stripped away executive credibility.",
+      "keyAgents": [
+        "Muhammad Ali",
+        "Martin Luther King Jr",
+        "Kent State Students"
+      ],
+      "keyTerms": [
+        {
+          "term": "Living-room war",
+          "definition": "Label for Vietnam because raw TV combat film entered family homes nightly."
+        },
+        {
+          "term": "Fulbright Hearings",
+          "definition": "Televised Senate sessions raising tough criticism of Vietnam policy."
+        },
+        {
+          "term": "Draft inequality",
+          "definition": "Unfair call-up rules shielding college students while sending working-class and Black youth."
+        },
+        {
+          "term": "Muhammad Ali",
+          "definition": "World boxing champion stripped of his crown in 1967 for refusing army call-up."
+        },
+        {
+          "term": "Kent State",
+          "definition": "Ohio campus where National Guardsmen shot dead four students in May 1970."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"TV War, Draft & Kent State\" (1965–1971) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "kt3",
+      "stream": "ending_vietnam",
+      "date": "1971–1972",
+      "shortDate": "1971–1972",
+      "shortTitle": "Pentagon Papers & 1972 Vote",
+      "title": "Ellsberg’s 1971 Pentagon Papers vs Nixon’s 1972 Silent Majority Landslide",
+      "specTag": "Part 3.2 • Trust vs Silent Majority",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_asia/l10_banner_pentagon_protest_1967.jpg",
+      "image": "/images/aqa_conflict_asia/l10_banner_pentagon_protest_1967.jpg",
+      "caption": "Anti-war protesters holding flowers in front of armed guards at the Pentagon in Washington (October 1967).",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
+      "mapCaption": "Reference Map: Cambodia Raids, Laos 1971, Linebacker II Bombing, Paris Peace Accords & Fall of Saigon (1969–1975).",
+      "catalyst": "In June 1971, analyst Daniel Ellsberg leaked the 47-volume Pentagon Papers proving four presidents had hidden war expansion plans from voters, prompting Congress to repeal Tonkin.",
+      "turningPoint": "Yet blue-collar Hard Hat workers angered by militant flags helped Nixon’s Silent Majority win 49 states in November 1972.",
+      "impact": "Even after Nixon’s landslide, domestic divisions barred Congress from funding another long Asian combat war.",
+      "bridgeToNext": "Envoys finalised peace terms in Paris in January 1973.",
+      "keyAgents": [
+        "Daniel Ellsberg",
+        "Richard Nixon",
+        "Hard Hat Voters"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pentagon Papers",
+          "definition": "Secret 1971 study leaked by Daniel Ellsberg showing four presidents misled voters."
+        },
+        {
+          "term": "Daniel Ellsberg",
+          "definition": "Analyst who leaked the Pentagon Papers to top US papers in 1971."
+        },
+        {
+          "term": "Silent Majority",
+          "definition": "Nixon’s phrase for quieter patriotic voters who disliked radical protesters."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Pentagon Papers & 1972 Vote\" (1971–1972) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "kt3",
+      "stream": "ending_vietnam",
+      "date": "Jan–Nov 1973",
+      "shortDate": "1973",
+      "shortTitle": "Paris Accords & War Powers",
+      "title": "1973 Paris Peace Accords, Operation Homecoming, Watergate & War Powers Act",
+      "specTag": "Part 3.3 • Paris Accords & Watergate",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_conflict_asia/l11_banner_frequent_wind_1975.jpg",
+      "image": "/images/aqa_conflict_asia/l11_banner_frequent_wind_1975.jpg",
+      "caption": "US Marine aircrew lifting South Vietnamese civilians aboard a chopper over USS Midway during Operation Frequent Wind (April 1975).",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
+      "mapCaption": "Reference Map: Cambodia Raids, Laos 1971, Linebacker II Bombing, Paris Peace Accords & Fall of Saigon (1969–1975).",
+      "catalyst": "Kissinger, Le Duc Tho and PRG Foreign Minister Nguyễn Thị Bình signed the 27 January 1973 Paris Peace Accords, bringing US troops out by 29 March and freeing 591 POWs in Operation Homecoming.",
+      "turningPoint": "Over 100,000 NVA soldiers remained inside South Vietnam while Watergate forced Nixon to quit in 1974 and the 1973 War Powers Act plus funding cuts starved ARVN.",
+      "impact": "President Gerald Ford lacked both legal power and voter support to send bombers back.",
+      "bridgeToNext": "Hanoi tested US resolve at Phuoc Long before launching its 1975 offensive.",
+      "keyAgents": [
+        "Henry Kissinger",
+        "Nguyễn Thị Bình",
+        "Gerald Ford"
+      ],
+      "keyTerms": [
+        {
+          "term": "Paris Peace Accords",
+          "definition": "January 1973 treaty ending direct US fighting and freeing American POWs."
+        },
+        {
+          "term": "Le Duc Tho",
+          "definition": "Top North Vietnamese diplomat who hammered out the Paris Accords with Kissinger."
+        },
+        {
+          "term": "Nguyễn Thị Bình",
+          "definition": "Prominent female PRG Foreign Minister representing southern fighters at Paris."
+        },
+        {
+          "term": "Operation Homecoming",
+          "definition": "Early 1973 release and return of 591 US POWs from Hanoi prisons."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Paris Accords & War Powers\" (1973) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "kt3",
+      "stream": "ending_vietnam",
+      "date": "Mar–30 Apr 1975",
+      "shortDate": "Apr 1975",
+      "shortTitle": "Spring Offensive & Saigon",
+      "title": "1975 Spring Offensive, Frequent Wind & Fall of Saigon (30 April 1975)",
+      "specTag": "Part 3.3 • Fall of Saigon",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_asia/l11_b5_vc_plaf_fighters_1973.jpg",
+      "image": "/images/aqa_conflict_asia/l11_b5_vc_plaf_fighters_1973.jpg",
+      "caption": "Provisional Revolutionary Government (NLF) fighters gathered under their banner during 1973 swaps.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
+      "mapCaption": "Reference Map: Cambodia Raids, Laos 1971, Linebacker II Bombing, Paris Peace Accords & Fall of Saigon (1969–1975).",
+      "catalyst": "After Phuoc Long fell in January 1975 with zero US strikes, General Van Tien Dung’s March 1975 Spring Offensive shattered fuel-starved ARVN armies in fifty-five days.",
+      "turningPoint": "Operation Frequent Wind choppers evacuated 7,000 people to fleet ships before NVA tank 843 crashed through Saigon’s Palace gates on 30 April 1975.",
+      "impact": "Vietnam united under Hanoi as Ho Chi Minh City after thirty years of conflict.",
+      "bridgeToNext": "Historians weighed why the superpower failed—and measured the devastating regional human toll.",
+      "keyAgents": [
+        "General Van Tien Dung",
+        "President Nguyen Van Thieu",
+        "Saigon Evacuees"
+      ],
+      "keyTerms": [
+        {
+          "term": "Watergate scandal",
+          "definition": "White House cover-up scandal that ruined Nixon and forced his 1974 exit."
+        },
+        {
+          "term": "War Powers Act",
+          "definition": "1973 law blocking US presidents from waging long wars without Congress voting yes."
+        },
+        {
+          "term": "Spring Offensive",
+          "definition": "North Vietnam’s swift 55-day push that overran South Vietnam in 1975."
+        },
+        {
+          "term": "Operation Frequent Wind",
+          "definition": "Frantic April 1975 US chopper airlift rescuing evacuees from Saigon."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Spring Offensive & Saigon\" (Apr 1975) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "kt3",
+      "stream": "ending_vietnam",
+      "date": "1954–1975",
+      "shortDate": "1954–1975",
+      "shortTitle": "Weighing Failure in Vietnam",
+      "title": "Nationalist Resolve, Saigon Corruption, Tactical Flaws & $168bn Strain Explain Defeat",
+      "specTag": "Part 3.4 • Reasons for US Failure",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_asia/l12_b4_saigon_evacuation_1975.jpg",
+      "image": "/images/aqa_conflict_asia/l12_b4_saigon_evacuation_1975.jpg",
+      "caption": "South Vietnamese evacuees boarding helicopters in Operation Frequent Wind (April 1975).",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
+      "mapCaption": "Reference Map: Cambodia Raids, Laos 1971, Linebacker II Bombing, Paris Peace Accords & Fall of Saigon (1969–1975).",
+      "catalyst": "While 12-month US tours fought an unpopular limited war costing $168 billion, Ho Chi Minh’s troops waged a thirty-year nationalist fight backed by Chinese and Soviet weapons.",
+      "turningPoint": "Search and Destroy Zippo raids, napalm, Agent Orange and My Lai pushed villages toward the NLF, while backing corrupt regimes from Diem to Thieu left Saigon hollow without US air cover.",
+      "impact": "McNamara himself later admitted Washington fatally misread Vietnamese nationalism purely through Domino Cold War eyes.",
+      "bridgeToNext": "Indochina and the United States carried lasting scars into subsequent decades.",
+      "keyAgents": [
+        "Robert McNamara",
+        "Le Ly Hayslip",
+        "Ho Chi Minh"
+      ],
+      "keyTerms": [
+        {
+          "term": "Nationalist revolution",
+          "definition": "Fight driven by pride for unity and freedom, not just foreign communism."
+        },
+        {
+          "term": "Attrition",
+          "definition": "Trying to win by wearing down enemy numbers rather than a quick knockout."
+        },
+        {
+          "term": "ARVN desertion",
+          "definition": "High rates of South Vietnamese soldiers quitting corrupt, demoralised units."
+        },
+        {
+          "term": "$168 billion",
+          "definition": "Direct financial cost of the Vietnam War to the United States."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Weighing Failure in Vietnam\" (1954–1975) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    },
+    {
+      "id": "aqa_conflict_asia_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "kt3",
+      "stream": "ending_vietnam",
+      "date": "1975 Onwards",
+      "shortDate": "1975 Legacy",
+      "shortTitle": "Human Toll & Vietnam Syndrome",
+      "title": "2–3 Million Indochinese Dead, 58,000 US Dead, Boat People & the Vietnam Syndrome",
+      "specTag": "Part 3.4 • Legacy of Conflict",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
+      "image": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
+      "caption": "Reference Map: Final stage across Vietnam, Laos and Cambodia ending in Saigon’s fall on 30 April 1975.",
+      "mapUrl": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
+      "mapCaption": "Reference Map: Cambodia Raids, Laos 1971, Linebacker II Bombing, Paris Peace Accords & Fall of Saigon (1969–1975).",
+      "catalyst": "Twenty-five years of Asian wars left roughly three million Koreans and 2–3 million Indochinese dead across bombed landscapes.",
+      "turningPoint": "Millions fled Indochina as boat people refugees while Agent Orange devastation scarred soil and children; 58,000 US dead filled Washington’s Memorial Wall.",
+      "impact": "Defeat created the lasting “Vietnam Syndrome”, making future US governments cautious about large foreign ground wars.",
+      "bridgeToNext": "Review how containment held along Korea’s 38th parallel yet unravelled across Vietnam by 1975.",
+      "keyAgents": [
+        "Indochinese Civilians",
+        "Boat People Refugees",
+        "US Veterans"
+      ],
+      "keyTerms": [
+        {
+          "term": "58,000 US dead",
+          "definition": "US service lives lost in Vietnam, carved on Washington’s Memorial Wall."
+        },
+        {
+          "term": "Boat people",
+          "definition": "Hundreds of thousands of refugees fleeing Indochina across seas after 1975."
+        },
+        {
+          "term": "Vietnam Syndrome",
+          "definition": "Long-term US caution against entering complex foreign ground wars."
+        },
+        {
+          "term": "Credibility",
+          "definition": "Belief by allies and rivals that a superpower keeps pledges and wins."
+        }
+      ],
+      "examTip": "AQA Paper 1B: link \"Human Toll & Vietnam Syndrome\" (1975 Legacy) straight into Q3 (8m Account) causal chains or Q4 (16+4 SPaG) factor weighing."
+    }
+  ]
+}

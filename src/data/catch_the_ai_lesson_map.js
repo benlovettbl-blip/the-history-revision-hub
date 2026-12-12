@@ -4,6 +4,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "anglo_saxon_norman",
   "aqa_america_opportunity",
   "aqa_cold_war",
+  "aqa_conflict_asia",
   "aqa_conflict_interwar",
   "aqa_conflict_ww1",
   "aqa_elizabethan_england",
@@ -1174,5 +1175,17 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "maos_china::9": {
     "id": "mc_cultural_revolution_red_guards_1966_69",
     "label": "Evidence Audit: Were Red Guard Attacks Strictly Controlled, Peaceful Student Debates?"
+  },
+  "aqa_conflict_asia::0": {
+    "id": "aqa_ca_korea_origins_1950",
+    "label": "Evidence Audit: Was North Korea Only a Passive Moscow Tool in June 1950?"
+  },
+  "aqa_conflict_asia::6": {
+    "id": "aqa_ca_vietnam_guerrillas_1965_68",
+    "label": "Evidence Audit: Was US Victory in Sight Under Search and Destroy by Late 1967?"
+  },
+  "aqa_conflict_asia::10": {
+    "id": "aqa_ca_paris_saigon_1973_75",
+    "label": "Evidence Audit: Did the 1973 Paris Peace Accords Guarantee Lasting Safety for South Vietnam?"
   }
 };

@@ -1,0 +1,184 @@
+{
+  "unitId": "aqa_conflict_asia",
+  "id": "aqaca_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "audioPending": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "aqa_conflict_asia_unit_cover"
+  ],
+  "title": "Conflict and Tension in Asia, 1950–1975",
+  "eyebrow": "AQA GCSE HISTORY 8145/1B/D • UNIT TRAILER",
+  "image": "/images/aqa_conflict_asia/unit_cover_conflict_asia.jpg",
+  "credit": "US Marine Corps / NARA (Public Domain)",
+  "coldOpenSec": 3.2,
+  "actSwellSec": 1.1,
+  "turnPauseSec": 0.35,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "AQA GCSE 8145/1B/D · 1950–1975",
+    "title": "Cold War in East Asia",
+    "subtitle": "From the 38th Parallel and Inchon to Guerrilla Warfare, Tet, and Saigon"
+  },
+  "closingTitle": {
+    "eyebrow": "Unit Trailer Complete",
+    "title": "Why Did Containment Hold in Korea Yet Fail in Vietnam?",
+    "tagline": "Twelve Enquiries • You Decide"
+  },
+  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for a GCSE Asian Cold War unit spanning 1950 to 1975: austere low strings and muted brass opening into urgent rhythmic tension for Korea and Vietnam escalation, settling into sombre reflective cello for April 1975. Strictly instrumental, zero vocals.",
+  "endDilemma": {
+    "eyebrow": "Three Parts • Twelve Enquiries",
+    "question": "Why did American containment hold South Korea in 1953 yet unravel in Vietnam by April 1975?",
+    "tip": "Compare Asian nationalism, terrain and supply lines, superpower intervention, and US home-front support across all 12 enquiries.",
+    "bookendNote": "Return to that 15 September 1950 wooden ladder on Inchon’s seawall—where bold US firepower first collided with Asian Cold War politics.",
+    "enquiries": [
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Origins of the Korean War: Division, Containment & the 1950 Invasion"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "UN Intervention, the Inchon Landings & the Push to the Yalu River (1950)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "China Enters the War & the Dismissal of General MacArthur (1950–1951)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Trench Stalemate, Peace Talks & the Impact of the Korean War (1951–1953)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Dien Bien Phu, the Geneva Accords & Diem’s South Vietnam (1954–1960)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Kennedy, Strategic Hamlets & the Gulf of Tonkin Escalation (1961–1965)"
+      },
+      {
+        "index": 6,
+        "num": "7",
+        "title": "Guerrilla Warfare Versus US High-Tech Tactics in Vietnam (1965–1968)"
+      },
+      {
+        "index": 7,
+        "num": "8",
+        "title": "The Tet Offensive & the My Lai Massacre: Turning Points of 1968"
+      },
+      {
+        "index": 8,
+        "num": "9",
+        "title": "Nixon, Vietnamisation & Expansion Into Cambodia and Laos (1969–1972)"
+      },
+      {
+        "index": 9,
+        "num": "10",
+        "title": "US Media Coverage, the Anti-War Movement & Kent State (1965–1971)"
+      },
+      {
+        "index": 10,
+        "num": "11",
+        "title": "The Paris Peace Accords & the Fall of Saigon (1973–1975)"
+      },
+      {
+        "index": 11,
+        "num": "12",
+        "title": "Why the USA Failed in Vietnam: Factors & Legacy (1954–1975)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "A Divided Peninsula Ignites",
+      "eraBadge": "JUNE–SEPTEMBER 1950",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
+      "image": "/images/aqa_conflict_asia/unit_cover_conflict_asia.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.03,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 40,
+      "text": "When Soviet T-34 tanks swept across Korea’s 38th parallel in June 1950, Washington rushed a 16-nation UN coalition onto Inchon’s sea walls—gambling that containment could turn back communism in Asia."
+    },
+    {
+      "id": "b2",
+      "label": "China Enters and Stalemate Freezes",
+      "eraBadge": "1950–1953",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
+      "image": "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.04,
+      "scale": 1.18,
+      "originX": 48,
+      "originY": 45,
+      "text": "Pushing to China’s Yalu River brought 300,000 Chinese troops into frozen mountain ridges around Chosin, forcing Truman to sack MacArthur before the 1953 Panmunjom Armistice drew the DMZ."
+    },
+    {
+      "id": "b3",
+      "label": "Vietnam Replaces Colonial France",
+      "eraBadge": "1954–1965",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
+      "image": "/images/aqa_conflict_asia/l05_banner_dien_bien_phu_1954.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.03,
+      "scale": 1.18,
+      "originX": 50,
+      "originY": 45,
+      "text": "Once Dien Bien Phu ended French rule in 1954 and Diem cancelled promised elections, the Tonkin Resolution handed Lyndon Johnson blank-cheque power to send bombers and Marines into Vietnam."
+    },
+    {
+      "id": "b4",
+      "label": "Guerrilla Endurance Versus High-Tech War",
+      "eraBadge": "1965–1968",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
+      "image": "/images/aqa_conflict_asia/l07_banner_cuchi_tunnels.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.03,
+      "scale": 1.16,
+      "originX": 52,
+      "originY": 48,
+      "text": "Inside deep Cu Chi tunnels and down bicycle tracks along the Ho Chi Minh Trail, Vietcong resilience outlasted Search and Destroy sweeps, napalm and Agent Orange."
+    },
+    {
+      "id": "b5",
+      "label": "Living-Room Television and Fractured Trust",
+      "eraBadge": "1968–1971",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
+      "image": "/images/aqa_conflict_asia/l10_b1_vvaw_veterans_protest_1971.jpg",
+      "objectPosition": "50% 40%",
+      "startScale": 1.03,
+      "scale": 1.16,
+      "originX": 50,
+      "originY": 42,
+      "text": "Television scenes of the 1968 Tet Offensive, My Lai, the 1970 Kent State shootings and leaked Pentagon Papers shattered American trust even as Nixon won his Silent Majority."
+    },
+    {
+      "id": "b6",
+      "label": "Paris Peace and the Fall of Saigon",
+      "eraBadge": "1973–1975",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
+      "image": "/images/aqa_conflict_asia/l11_banner_frequent_wind_1975.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.02,
+      "scale": 1.15,
+      "originX": 50,
+      "originY": 45,
+      "text": "After the 1973 Paris Peace Accords sent US troops home and Watergate tied Congress’s purse strings, Operation Frequent Wind choppers lifted evacuees off Saigon rooftops in April 1975."
+    }
+  ]
+}

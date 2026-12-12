@@ -1,0 +1,310 @@
+{
+  "unit_id": "aqa_conflict_asia",
+  "unit_overview": {
+    "curriculum_focus": "AQA GCSE (9–1) History Paper 1 Section B Option BD: Conflict and Tension in Asia, 1950–1975 (8145/1B/D).",
+    "disciplinary_threads": "Strict AQA Paper 1B Tariffs (40 marks + 4 SPaG = 44 marks, 60 mins): Q1 Source A supports/opposes — How do you know? (4m), Q2 How useful are Sources B and C? (12m), Q3 Write an account of how X caused crisis/escalation/failure (8m), Q4 Statement evaluation essay (16m + 4 SPaG).",
+    "non_specialist_summary": "AQA Option 1B/D traces Asia’s major Cold War conflicts: Part 1 Conflict in Korea (38th parallel partition, UN Resolution 83, Inchon, Chinese entry, MacArthur dismissal, Panmunjom Armistice), Part 2 Escalation in Vietnam (Dien Bien Phu, Geneva, Diem & NLF, JFK advisers, Tonkin, guerrilla vs high-tech tactics, Tet & My Lai), and Part 3 Ending Conflict in Vietnam (Vietnamisation, Cambodia & Laos, US TV/protests & Kent State, Paris Peace Accords, Watergate & Fall of Saigon, failure assessment)."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "Part 1.1: Cold War background in Asia; 38th parallel division; Kim Il Sung and Syngman Rhee; US foreign policy, containment and Domino Theory after 1949 Chinese Communist Revolution; Stalin and Mao backing June 1950 invasion. (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the division of Korea at the 38th parallel erupt into war in June 1950?",
+      "discussion_guidance": "Before dawn on 25 June 1950 , 90,000 North Korean soldiers and 150 Soviet T-34 tanks smashed across the 38th parallel in heavy rain. Outnumbered South Korean forces lacked heavy anti-tank guns and quickly fell back southwards. Within three days, northern units seized Seoul and forced Syngman Rhee’s government to flee south. A bitter local struggle between two rival states had become the Cold War’s first hot battleground.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across 1945–1950 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: Why did the division of Korea at the 38th parallel erupt into war in June 1950?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "After decades in US exile, Rhee relied on American support to build an anti-communist state south of the 38th parallel. **Class Discussion:** Why might ordinary Koreans view US armed guards on stage differently from Washington officials?",
+        "Source B": "Though aimed first at Europe and the eastern Mediterranean, this 1947 speech forged the language of containment used in Korea and Vietnam. **Class Discussion:** Once Truman promised global containment, could he afford to let South Korea fall?",
+        "Source C": "Stalin stalled Kim throughout 1949 before meeting him in Moscow in April 1950. **Class Discussion:** Why did Kim need Stalin’s permission before sending tanks south?",
+        "Source D": "Kim led Korean fighters along Manchuria’s border against Japan before returning with Soviet officers in 1945. **Class Discussion:** Why do historians argue the Korean War had deep Korean roots alongside superpower rivalry?",
+        "Source E": "Hundreds of Korean civilians died on 28 June 1950 when southern engineers blew the Han River bridges early to slow enemy tanks. **Class Discussion:** What voices get left out if we study only Washington and Moscow telegrams?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "Part 1.2: President Truman’s response and role of the UN (Soviet boycott, Resolution 83); US-led UN coalition defending Pusan Perimeter, General MacArthur’s Inchon landings (September 1950); crossing 38th parallel, pushing north to Yalu River, and severe hardship for Korean civilians. (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did the United Nations turn near-defeat at Pusan into an advance to the Yalu River?",
+      "discussion_guidance": "In October 1950, MacArthur split UN forces to race up both sides of Korea’s snowy central ridge, pushing north to the Yalu River on China’s border. Stretched thin across icy valleys, troops heard promises they would be “home by Christmas”. Yet Chinese Premier Zhou Enlai warned via Indian diplomats that China would step in if US forces neared the Yalu. MacArthur brushed him off—even as 300,000 Chinese soldiers crossed secretly into those hills.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across Jun–Oct 1950 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: How did the United Nations turn near-defeat at Pusan into an advance to the Yalu River?",
+      "safeguarding_impartiality": "Handle Korean civilian displacement, bombing, and three million war deaths sensitively alongside Cold War containment analysis.",
+      "source_context": {
+        "Source A": "In August 1950 the Pusan Perimeter shrank to a defensive arc only about 140 miles long. **Class Discussion:** Why was holding the port of Pusan vital for MacArthur’s later counter-attack?",
+        "Source B": "With Moscow absent protesting Taiwan’s UN seat, Resolution 83 passed 7–1. **Class Discussion:** Should the UN have halted as soon as South Korean soil was cleared?",
+        "Source C": "After Inchon, MacArthur became a press hero in the USA, making civilian restraint risky for Truman. **Class Discussion:** How can battlefield success become a political trap?",
+        "Source D": "Beijing used India because Washington did not recognise communist China in 1950. **Class Discussion:** Why was having no direct talks between Washington and Beijing so perilous?",
+        "Source E": "Over five million Koreans became refugees during the war as towns changed hands repeatedly. **Class Discussion:** How do civilian voices challenge neat arrow lines on military maps?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "Part 1.3: Reasons for Chinese intervention; Mao Zedong’s People’s Volunteer Army under Peng Dehuai and Battle of the Chosin Reservoir; disagreements between President Truman and General MacArthur over limited war, bombing China and atomic weapons; dismissal of MacArthur (April 1951). (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Chinese entry reverse the war and lead Truman to dismiss MacArthur?",
+      "discussion_guidance": "Backed by the Joint Chiefs of Staff, Truman sacked MacArthur on 11 April 1951 . Returning home to huge parades, MacArthur told Congress, “Old soldiers never die; they just fade away.” Voters initially raged at Truman for firing a war hero. Yet historians praise his firmness: dismissing MacArthur upheld US civilian supremacy over generals and kept Korea from sparking a nuclear world war.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across Oct 1950–Apr 1951 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: Why did Chinese entry reverse the war and lead Truman to dismiss MacArthur?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Mao overruled wary generals who feared US weapons, betting high morale and Soviet air cover could check UN forces. **Class Discussion:** How differently did Beijing and Washington view crossing the 38th parallel?",
+        "Source B": "East of Chosin, US Marines relied on one icy mountain track in bitter cold. **Class Discussion:** Why was Inchon-style speed ineffective in northern mountains against huge infantry armies?",
+        "Source C": "Both sides suffered severe frostbite at Chosin; many Chinese troops wore thin cotton coats and rubber shoes. **Class Discussion:** Why did US commanders fail to spot 300,000 troops entering Korea?",
+        "Source D": "Polls showed sixty-nine per cent of Americans backed MacArthur right after his dismissal, though Senate hearings shifted views later. **Class Discussion:** Why did Truman accept short-term unpopularity rather than widen the war?",
+        "Source E": "General Omar Bradley told Congress that fighting China would be “the wrong war, at the wrong place, at the wrong time”. **Class Discussion:** What does Bradley’s quote show about US priorities between Europe and Asia?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "Part 1.4: Trench stalemate near the 38th parallel and heavy US aerial bombing of North Korea; Panmunjom peace talks, disputes over prisoners of war, election of Eisenhower, death of Stalin (March 1953), July 1953 Armistice; impact on the UN, USA, China and the Korean people. (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the Korean War drag on until 1953 and what impact did it leave on the world?",
+      "discussion_guidance": "The Korean people paid a terrible price: roughly three million died, mostly civilians, alongside 36,000 US troops, over 1,000 British soldiers and huge Chinese losses. Cities lay in ash and families stayed split. Abroad, containment held South Korea and boosted UN prestige , though the USA drove policy. Washington quadrupled defence budgets, set up SEATO , funded French troops in Vietnam, and left China proud yet shut out of the UN for decades.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across 1951–1953 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: Why did the Korean War drag on until 1953 and what impact did it leave on the world?",
+      "safeguarding_impartiality": "Handle Korean civilian displacement, bombing, and three million war deaths sensitively alongside Cold War containment analysis.",
+      "source_context": {
+        "Source A": "Because South Korea refused to sign and 1954 talks failed, the 1953 Armistice gave only a truce, not a final treaty. **Class Discussion:** Why was leaving the DMZ without a peace treaty so unstable?",
+        "Source B": "Between 1950 and 1953 US aircraft dropped over 600,000 tons of bombs and 32,000 tons of napalm on Korea. **Class Discussion:** Why did heavy bombing fail to force North Korea or China to quit?",
+        "Source C": "Over 140,000 US dead and wounded by 1953 turned Korea into a heavy political burden for Truman’s party. **Class Discussion:** Which broke the Panmunjom deadlock more—Eisenhower’s pressure or Stalin’s death?",
+        "Source D": "Over ten million Korean family members were cut off across the 38th parallel after July 1953. **Class Discussion:** How do civilian voices reshape our judgement on whether Korea was a “success”?",
+        "Source E": "US annual arms spending jumped from $13 billion before Korea to over $50 billion by 1953, funding French troops in Vietnam. **Class Discussion:** How did Korea pull the USA into Vietnam?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "Part 2.1: End of French colonial rule; Viet Minh victory at Dien Bien Phu (May 1954), Ho Chi Minh, Vo Nguyen Giap; Geneva Conference (division at 17th parallel, cancelled 1956 elections); Ngo Dinh Diem regime, Eisenhower Domino Theory, US financial and military advisers, rise of Vietcong (National Liberation Front). (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the end of French rule in 1954 fail to bring lasting peace to Vietnam?",
+      "discussion_guidance": "Diem’s police jailed thousands of critics under harsh laws, pushing survivors underground. In 1959, Hanoi quietly reopened mountain trails through Laos to send guns and southern veterans back home. In December 1960, southern fighters formed the National Liberation Front (NLF) , called the Vietcong by Diem, marking the rise of a broad southern insurgency. Promising land reform and fair rules, the Vietcong soon controlled wide parts of the countryside at night.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across 1954–1960 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: Why did the end of French rule in 1954 fail to bring lasting peace to Vietnam?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "French commanders thought heavy cannon could never reach the steep rim above Dien Bien Phu; Giap proved them wrong with bicycle convoys and porters. **Class Discussion:** Why did US leaders see Dien Bien Phu through a Cold War lens rather than an anti-colonial one?",
+        "Source B": "Notice that Eisenhower opposed sending US ground combat troops in 1954, preferring aid and advisers. **Class Discussion:** Why was the Domino Theory so persuasive right after the Korean War?",
+        "Source C": "Neither the USA nor Diem signed the Final Declaration, giving Diem an excuse to ignore the 1956 poll. **Class Discussion:** How might Vietnam’s story have changed if the 1956 vote had happened?",
+        "Source D": "Nguyen Thi Dinh lost her husband in colonial jail and helped lead the 1960 Ben Tre uprising. **Class Discussion:** Why do Cold War accounts often ignore village land grievances?",
+        "Source E": "Because Laos and Cambodia were neutral under Geneva, southern troops could not easily patrol mountain trails along the border. **Class Discussion:** How did geography help guerrilla fighters from the start?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "Part 2.2: President Kennedy’s expansion of US advisers and Strategic Hamlet Program; 1963 Buddhist Crisis and Diem’s overthrow; Johnson, Gulf of Tonkin incident & Resolution (August 1964); Operation Rolling Thunder (March 1965) and landing of US combat Marines at Da Nang. (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did Kennedy’s advisers and Johnson’s Tonkin Resolution turn South Vietnam into a US war?",
+      "discussion_guidance": "In February 1965, Vietcong sappers hit a US base at Pleiku as Saigon neared collapse. Johnson launched Operation Rolling Thunder in March 1965, beginning three and a half years of heavy air raids over North Vietnam. Days later on 8 March 1965 , the landing of 3,500 US combat Marines at Da Nang turned advice into ground war. By year’s end 184,000 US troops were fighting, peaking at 536,000 in 1968.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across 1961–1965 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: How did Kennedy’s advisers and Johnson’s Tonkin Resolution turn South Vietnam into a US war?",
+      "safeguarding_impartiality": "Present Thich Quang Duc’s June 1963 self-immolation respectfully through historical causes rather than graphic images.",
+      "source_context": {
+        "Source A": "President Kennedy was reportedly shocked when Diem and Nhu were murdered during the coup rather than exiled. **Class Discussion:** Once Washington helped remove Diem, did the USA inherit direct responsibility for South Vietnam?",
+        "Source B": "Later NSA files (2005) confirmed Captain John Herrick of USS Maddox had wired warnings that storm weather and “overeager sonarmen” made a second attack doubtful. **Class Discussion:** Why was McNamara willing to act on uncertain radar reports in 1964?",
+        "Source C": "Johnson joked in private that the resolution was “like grandma’s nightshirt—it covered everything.” **Class Discussion:** Why did US lawmakers later repeal the Tonkin Resolution in 1971?",
+        "Source D": "Diem banned Buddhist flags on Vesak while allowing Vatican flags weeks earlier during his brother Archbishop Thuc’s celebrations. **Class Discussion:** Why was losing urban Buddhist trust as damaging to Diem as rural guerrilla war?",
+        "Source E": "Saigon commanders had not even been warned beforehand that 3,500 Marines would storm Da Nang beach in full combat gear. **Class Discussion:** Why did friendly coastal welcomes hide rural anger?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "Part 2.3: Vietcong guerrilla tactics, booby traps, Cu Chi tunnels, peasant support, Ho Chi Minh Trail; US tactics (Operation Rolling Thunder, Search and Destroy, Zippo raids, napalm, Agent Orange); lived medical and civilian experience along the trail including Dr Đặng Thùy Trâm’s wartime field diary. (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did overwhelming US firepower fail to defeat Vietcong guerrilla warfare (1965–1968)?",
+      "discussion_guidance": "Twenty-five-year-old Hanoi doctor Dr Đặng Thùy Trâm ran a hidden jungle clinic in Quang Ngai from 1968 until her death in 1970. Her story shows lived medical and civilian experience along the trail. Operating by torchlight with scarce bandages as raids shook the earth, she kept a moving wartime field diary . Preserved after 1970 by a US translator, her notebooks show deep Vietnamese courage that bombs could never break.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across 1965–1968 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: Why did overwhelming US firepower fail to defeat Vietcong guerrilla warfare (1965–1968)?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Operation Rolling Thunder cost roughly $900 million for around $600 million of North Vietnamese damage. **Class Discussion:** Why could massive air power not win a guerrilla war on the ground?",
+        "Source B": "Dr Đặng Thùy Trâm was killed aged twenty-seven during a US patrol in June 1970; an American translator kept her notebooks safe for thirty-five years. **Class Discussion:** Why did an enemy combatant preserve her diaries?",
+        "Source C": "Historians note that the Vietcong paired village respect with targeted killings of Saigon officials and informers. **Class Discussion:** Did NLF village support rest mainly on persuasion or also fear?",
+        "Source D": "Around a third of US casualties came from mines and booby traps rather than pitched battles. **Class Discussion:** How did invisible enemies harm the discipline and stress of young US troops?",
+        "Source E": "Eight weeks after Westmoreland’s claim, 70,000 fighters attacked over 100 towns in Tet. **Class Discussion:** Why can body-count numbers mislead commanders?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "Part 2.4: January 1968 Tet Offensive (Saigon US Embassy, Hue), heavy Vietcong losses vs shock on US television (Walter Cronkite, credibility gap); President Johnson’s March 1968 decision not to seek re-election and opening of peace talks; My Lai Massacre (March 1968, Lieutenant William Calley), Warrant Officer Hugh Thompson’s rescue, 1969 exposure. (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the 1968 Tet Offensive and My Lai Massacre shatter US belief in victory?",
+      "discussion_guidance": "Flying overhead at My Lai, US chopper pilot Warrant Officer Hugh Thompson saw ditches full of bodies. Setting his aircraft down between trapped villagers and US troops, Thompson ordered his gunner to shoot Americans if they fired on civilians, carrying out a brave rescue of ten survivors. Senior officers hid the crime until soldier Ronald Ridenhour alerted Congress in 1969. Journalist Seymour Hersh broke the cover-up in November 1969’s exposure; Calley was later convicted, leaving US moral claims shattered.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across 1968–1969 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: Why did the 1968 Tet Offensive and My Lai Massacre shatter US belief in victory?",
+      "safeguarding_impartiality": "Teach the March 1968 My Lai Massacre with solemn historical dignity, contrasting Lt Calley’s orders with Warrant Officer Hugh Thompson’s rescue.",
+      "source_context": {
+        "Source A": "Cronkite urged talks rather than instant surrender, giving moderate voters permission to doubt the war. **Class Discussion:** Why did mainstream news anchors sway Middle America more than student marches?",
+        "Source B": "Almost every victim at My Lai was an elderly person, woman or child; virtually no enemy weapons were found. **Class Discussion:** Why was the Army’s year-long cover-up almost as damaging as the massacre?",
+        "Source C": "Haeberle carried two cameras at My Lai: an official Army camera and his own 35mm colour camera whose prints horrified LIFE magazine readers in 1969. **Class Discussion:** Why are photos harder for officials to deny than letters?",
+        "Source D": "Thompson faced death threats at home after testifying against Calley before receiving the Soldier’s Medal in 1998. **Class Discussion:** Why was Hugh Thompson shunned by some fellow troops for saving civilians?",
+        "Source E": "The 1970 Peers Inquiry charged fourteen officers with hiding My Lai, though only Calley served house arrest. **Class Discussion:** How did Tet and My Lai work together to reshape US politics after 1968?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "Part 3.1: Richard Nixon and Henry Kissinger’s policy of Vietnamisation (ARVN training + US drawdown); secret Operation Menu bombing of Cambodia (1969); 1970 Cambodia and 1971 Laos incursions; Madman Theory, diplomacy with China/USSR, Operation Linebacker I and II (Christmas Bombing 1972). (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did President Nixon widen the war into Cambodia and Laos while withdrawing US troops?",
+      "discussion_guidance": "Nixon practised Madman Theory , letting Hanoi wonder if he might strike with extreme force. In 1972, Nixon used the split between Beijing and Moscow via summit diplomacy with China and the USSR , pressing both backers to urge Hanoi to settle. When Hanoi attacked south during the 1972 Easter Offensive , Nixon hit back with heavy Operation Linebacker I air raids. After talks stalled again, eleven days of fierce Linebacker II Christmas Bombing struck Hanoi in December 1972 until envoys returned to Paris.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across 1969–1972 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: Why did President Nixon widen the war into Cambodia and Laos while withdrawing US troops?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Days after this speech, four students died at Kent State University and Congress later repealed the Gulf of Tonkin Resolution. **Class Discussion:** Why did voters see the Cambodia raid as clashing with “Peace with Honour”?",
+        "Source B": "Three months later in May 1972, Nixon also met Brezhnev in Moscow to sign SALT I—squeezing both Hanoi backers at once. **Class Discussion:** How did Nixon’s 1972 summits shatter 1950s Domino fears of united communism?",
+        "Source C": "Over 500,000 tons of US bombs hit Cambodia in 1969–1973; early raids stayed secret from Congress until 1973 leaks. **Class Discussion:** Should historians weigh civilian ruin in Cambodia and Laos when judging Vietnamisation?",
+        "Source D": "ARVN lost around 7,700 men in six weeks during Lam Son 719 while failing to cut the Trail. **Class Discussion:** Why could modern rifles and choppers not fix ARVN leadership flaws?",
+        "Source E": "From 1969 to 1972, Nixon tried to hold South Vietnam across three nations while halving US troops yearly. **Class Discussion:** How does Source E link 1969–72 border raids directly to Saigon’s 1975 fall?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "Part 3.2: Television coverage of the living-room war and criticism from the Fulbright Hearings; opposition to the war and draft inequality (civil rights, Muhammad Ali, student marches, Silent Majority); Kent State University shootings (May 1970) and 1971 Pentagon Papers. (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How deeply did media coverage and anti-war protests weaken the US war effort?",
+      "discussion_guidance": "Not all voters cheered campus strikes. Many blue-collar families grew angry when small militant groups waved Vietcong flags or insulted returning drafted soldiers. Speaking directly to his Silent Majority in November 1969, Nixon won heaps of backing—including New York Hard Hat workers who fought campus marchers in 1970. Nixon’s landslide 1972 re-election showed opposition to the war split Americans deeply without forcing instant surrender.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across 1965–1971 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: How deeply did media coverage and anti-war protests weaken the US war effort?",
+      "safeguarding_impartiality": "Handle the May 1970 Kent State shootings calmly using official inquiry mapping rather than graphic photography.",
+      "source_context": {
+        "Source A": "In 1965–1967, Black soldiers made up 11% of US people yet suffered over 16% of battle deaths before 1969–72 lottery changes. **Class Discussion:** Why was the draft such a strong driver of anti-war anger?",
+        "Source B": "Union leaders handed Nixon a white hard hat at the White House days after Kent State. **Class Discussion:** Why did class anger divide builders from student protesters?",
+        "Source C": "Ten days after Kent State, police shot dead two Black students at Jackson State College in Mississippi, receiving far less press notice. **Class Discussion:** Why did civil rights groups and student strikers unite against the war?",
+        "Source D": "A 1970 Gallup poll showed 58% of Americans initially blamed the students rather than Guardsmen, exposing stark national divides. **Class Discussion:** Why did voters split so harshly over Kent State?",
+        "Source E": "Days after Nixon’s broadcast, over 500,000 people marched in the November 1969 Moratorium. **Class Discussion:** Who shaped Washington policy more in 1969–73: street marchers or the Silent Majority?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "Part 3.3: Paris Peace talks (Kissinger, Le Duc Tho, Nguyễn Thị Bình) and January 1973 Paris Peace Accords; withdrawal of US forces and Operation Homecoming; Watergate and 1973 War Powers Act cutting US aid to South Vietnam; 1975 Spring Offensive, Operation Frequent Wind, Fall of Saigon (30 April 1975). (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did South Vietnam collapse so rapidly after the 1973 Paris Peace Accords?",
+      "discussion_guidance": "As northern shells hit Saigon’s airport, US aircrews launched Operation Frequent Wind on 29 April 1975. Over eighteen frantic hours, choppers lifted seven thousand Americans and threatened South Vietnamese out to fleet ships like USS Midway . On 30 April 1975 , North Vietnamese tank 843 smashed through Saigon’s Palace gates during the Fall of Saigon . Renamed Ho Chi Minh City, Vietnam united under communist rule after thirty years of conflict.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across 1973–1975 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: Why did South Vietnam collapse so rapidly after the 1973 Paris Peace Accords?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Kissinger and Le Duc Tho won the 1973 Nobel Peace Prize jointly, though Le Duc Tho declined because real peace had not reached Vietnam. **Class Discussion:** Why was leaving 100,000 NVA soldiers inside South Vietnam fatal to Saigon?",
+        "Source B": "Hanoi freed 591 US POWs between February and April 1973 under Operation Homecoming. **Class Discussion:** Why did US leaders care more about POW return than Saigon’s future?",
+        "Source C": "Because of the 60-day War Powers rule and budget cuts, President Ford could not rescue Thieu in spring 1975. **Class Discussion:** Why did Congress pass this law over a presidential veto right after Watergate?",
+        "Source D": "Leading the PRG team from 1969 to 1973, Nguyễn Thị Bình became one of the Cold War’s top women diplomats and later Vietnam’s Vice President. **Class Discussion:** How does Source D contrast with US claims of “Peace with Honour”?",
+        "Source E": "Over 130,000 refugees fled during spring 1975, followed by hundreds of thousands of boat people later in the decade. **Class Discussion:** What human debts did Washington leave behind when Saigon fell?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "Part 3.4: Weighing Vietcong guerrilla tactics, nationalist commitment and Soviet/Chinese supplies against US tactical weaknesses; corruption of South Vietnamese regimes and ARVN alongside US media opposition; human, economic and political legacy (58,000 US dead, 2–3 million Indochinese dead, Agent Orange devastation, refugees, Vietnam Syndrome). (AQA Paper 1 Sec B 8145/1B/D: Q1 Source Analysis 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why was the world’s mightiest superpower unable to win in Vietnam between 1954 and 1975?",
+      "discussion_guidance": "Indochina paid a grim human and economic toll: roughly 2–3 million Indochinese people died across Vietnam, Cambodia and Laos. Millions more fled as boat people refugees, while toxic Agent Orange devastation poisoned forests, farms and newborn health for generations. In America, 58,000 names fill the black Vietnam Memorial Wall alongside traumatised veterans. Above all, defeat produced the Vietnam Syndrome —decades of US caution against entering complex foreign ground wars.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming the USA and USSR fought directly in Asia without recognising local Korean and Vietnamese nationalism.",
+          "correction": "Balance superpower containment against Korean ambitions (Kim/Rhee) and Vietnamese independence nationalism (Ho Chi Minh/NLF)."
+        },
+        {
+          "misconception": "Turning AQA Q3 “Write an account” (8m) into a simple story without explaining how events escalated tension.",
+          "correction": "Anchor every phase across 1954–1975 to explicit cause-and-effect links showing why conflict expanded or shifted."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
+      "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: Why was the world’s mightiest superpower unable to win in Vietnam between 1954 and 1975?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "North Vietnam shot down over 900 US jets during Rolling Thunder using Soviet radar and SAM-2 missiles. **Class Discussion:** Why was Korea’s narrow peninsula easier to isolate by sea and air than Vietnam’s jungle trails?",
+        "Source B": "McNamara secretly commissioned the Pentagon Papers in 1967 once he privately doubted victory was possible. **Class Discussion:** How does thirty years of hindsight affect memoir reliability?",
+        "Source C": "Over half of South Vietnam’s rural population was uprooted into slums or refugee camps during the war. **Class Discussion:** Why could US money never win rural trust under heavy bombing?",
+        "Source D": "Paris talks dragged on for nearly five years from May 1968 to January 1973 while fighting continued. **Class Discussion:** Why do democratic governments struggle against determined nationalist foes in long wars?",
+        "Source E": "Loud cheers interrupted Ford’s Tulane speech when he called Vietnam finished—a sharp contrast to 1965 optimism. **Class Discussion:** How did Korea (1953) and Vietnam (1975) reshape Cold War Asia differently?"
+      }
+    }
+  }
+}

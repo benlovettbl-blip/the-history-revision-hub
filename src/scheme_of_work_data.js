@@ -3601,6 +3601,114 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "aqa_conflict_asia": {
+    "unitId": "aqa_conflict_asia",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Conflict and Tension in Asia, 1950–1975",
+    "specCode": "AQA Paper 1 Sec B (8145/1B/D)",
+    "overarchingEnquiry": "Why did Cold War rivalry ignite conventional war in Korea (1950–53) and escalate into prolonged guerrilla conflict and US withdrawal in Vietnam (1954–75)?",
+    "textbookPdf": "/pdfs/aqa_conflict_asia_textbook.pdf",
+    "workbookPdf": "/pdfs/aqa_conflict_asia_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Origins of the Korean War: Division, Containment & the 1950 Invasion",
+        "enquiryQuestion": "Why did the division of Korea at the 38th parallel erupt into war in June 1950?",
+        "keyTopic": "Part 1 (KT1): Conflict in Korea, 1950–1953",
+        "stages": ["Partition at the 38th Parallel", "Kim Il Sung Versus Syngman Rhee", "Chinese Revolution and Domino Theory", "Stalin and Mao Back Kim’s Plan", "June 1950 Invasion Across the Line"],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q2: Source Utility (12m)"
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: UN Intervention, the Inchon Landings & the Push to the Yalu River (1950)",
+        "enquiryQuestion": "How did the United Nations turn near-defeat at Pusan into an advance to the Yalu River?",
+        "keyTopic": "Part 1 (KT1): Conflict in Korea, 1950–1953",
+        "stages": ["Truman and the Soviet UN Boycott", "Holdout Behind the Pusan Perimeter", "MacArthur’s Gamble at Inchon", "Civilian Hardship and Crossing North", "Pushing North to the Yalu River"],
+        "examFocus": "AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m)"
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: China Enters the War & the Dismissal of General MacArthur (1950–1951)",
+        "enquiryQuestion": "Why did Chinese entry reverse the war and lead Truman to dismiss MacArthur?",
+        "keyTopic": "Part 1 (KT1): Conflict in Korea, 1950–1953",
+        "stages": ["Why Mao Sent China Into Korea", "Bugles at Chosin and UN Retreat", "Limited War Versus Total Escalation", "MacArthur Goes Over Truman’s Head", "Truman Sacks MacArthur in April 1951"],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q2: Source Utility (12m)"
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Trench Stalemate, Peace Talks & the Impact of the Korean War (1951–1953)",
+        "enquiryQuestion": "Why did the Korean War drag on until 1953 and what impact did it leave on the world?",
+        "keyTopic": "Part 1 (KT1): Conflict in Korea, 1950–1953",
+        "stages": ["Grinding Stalemate and Air Devastation", "Deadlock at Panmunjom Over POWs", "Eisenhower and the Death of Stalin", "The July 1953 Armistice at Panmunjom", "Human Cost and Cold War Impact"],
+        "examFocus": "AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG) • AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m)"
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Dien Bien Phu, the Geneva Accords & Diem’s South Vietnam (1954–1960)",
+        "enquiryQuestion": "Why did the end of French rule in 1954 fail to bring lasting peace to Vietnam?",
+        "keyTopic": "Part 2 (KT2): Escalation of Conflict in Vietnam, 1954–1968",
+        "stages": ["French Defeat at Dien Bien Phu", "The 1954 Geneva Conference Split", "Domino Theory and Cancelled Elections", "Diem’s Unpopular Regime in the South", "Birth of the Vietcong in 1960"],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q2: Source Utility (12m)"
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Kennedy, Strategic Hamlets & the Gulf of Tonkin Escalation (1961–1965)",
+        "enquiryQuestion": "How did Kennedy’s advisers and Johnson’s Tonkin Resolution turn South Vietnam into a US war?",
+        "keyTopic": "Part 2 (KT2): Escalation of Conflict in Vietnam, 1954–1968",
+        "stages": ["Kennedy’s Advisers and Strategic Hamlets", "The 1963 Buddhist Crisis and Diem’s Fall", "The August 1964 Gulf of Tonkin Incident", "The Gulf of Tonkin Resolution", "Rolling Thunder and Da Nang Marines"],
+        "examFocus": "AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m)"
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Guerrilla Warfare Versus US High-Tech Tactics in Vietnam (1965–1968)",
+        "enquiryQuestion": "Why did overwhelming US firepower fail to defeat Vietcong guerrilla warfare (1965–1968)?",
+        "keyTopic": "Part 2 (KT2): Escalation of Conflict in Vietnam, 1954–1968",
+        "stages": ["Vietcong Guerrilla Warfare and Tunnels", "Peasant Support and the Ho Chi Minh Trail", "Search and Destroy and Zippo Raids", "Rolling Thunder, Napalm and Agent Orange", "Dr Đặng Thùy Trâm and Lived Endurance"],
+        "examFocus": "AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG) • AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m)"
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: The Tet Offensive & the My Lai Massacre: Turning Points of 1968",
+        "enquiryQuestion": "Why did the 1968 Tet Offensive and My Lai Massacre shatter US belief in victory?",
+        "keyTopic": "Part 2 (KT2): Escalation of Conflict in Vietnam, 1954–1968",
+        "stages": ["Surprise Attacks Across South Vietnam", "Heavy Vietcong Losses Yet Media Shockwave", "Walter Cronkite and Johnson Steps Down", "Tragedy at My Lai on 16 March 1968", "Hugh Thompson’s Rescue and 1969 Exposure"],
+        "examFocus": "AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m)"
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Nixon, Vietnamisation & Expansion Into Cambodia and Laos (1969–1972)",
+        "enquiryQuestion": "Why did President Nixon widen the war into Cambodia and Laos while withdrawing US troops?",
+        "keyTopic": "Part 3 (KT3): The Ending of Conflict in Vietnam, 1969–1975",
+        "stages": ["Nixon, Kissinger and Peace With Honour", "Vietnamisation: Drawdown and ARVN Buildup", "Secret Bombing of Cambodia", "Invasions of Cambodia and Laos", "Madman Theory, China, USSR and Linebacker"],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q2: Source Utility (12m)"
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: US Media Coverage, the Anti-War Movement & Kent State (1965–1971)",
+        "enquiryQuestion": "How deeply did media coverage and anti-war protests weaken the US war effort?",
+        "keyTopic": "Part 3 (KT3): The Ending of Conflict in Vietnam, 1969–1975",
+        "stages": ["Television and the Fulbright Hearings", "Draft Inequality, Civil Rights and Muhammad Ali", "Kent State University Shootings (May 1970)", "The Pentagon Papers Expose Decades of Deceit", "The Silent Majority Divide"],
+        "examFocus": "AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG) • AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m)"
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: The Paris Peace Accords & the Fall of Saigon (1973–1975)",
+        "enquiryQuestion": "Why did South Vietnam collapse so rapidly after the 1973 Paris Peace Accords?",
+        "keyTopic": "Part 3 (KT3): The Ending of Conflict in Vietnam, 1969–1975",
+        "stages": ["Four-Party Peace Signing in Paris", "Withdrawal of US Forces and Homecoming", "Watergate and Congress Cuts the Purse", "The 1975 North Vietnamese Spring Offensive", "Operation Frequent Wind and Fall of Saigon"],
+        "examFocus": "AQA Paper 1B Q1: Source Analysis (4m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q2: Source Utility (12m)"
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Why the USA Failed in Vietnam: Factors & Legacy (1954–1975)",
+        "enquiryQuestion": "Why was the world’s mightiest superpower unable to win in Vietnam between 1954 and 1975?",
+        "keyTopic": "Part 3 (KT3): The Ending of Conflict in Vietnam, 1969–1975",
+        "stages": ["Vietcong Willpower and Communist Backing", "Flawed US Tactics and Fragile Saigon Allies", "Media Opposition, Protests and Economic Strain", "Weighing the Main Factors for Failure", "Human Legacy and the Vietnam Syndrome"],
+        "examFocus": "AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG) • AQA Paper 1B Q2: Source Utility (12m) • AQA Paper 1B Q1: Source Analysis (4m)"
+      }
+    ]
+  },
   "aqa_germany": {
     "unitId": "aqa_germany",
     "yearGroup": "GCSE (9–1)",

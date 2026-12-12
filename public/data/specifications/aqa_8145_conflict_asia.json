@@ -1,0 +1,154 @@
+{
+  "id": "aqa_8145_conflict_asia",
+  "code": "8145/1B/D",
+  "examBoard": "AQA GCSE (9–1) History (8145)",
+  "paper": "Paper 1 Section B (Wider World Depth Study)",
+  "paperType": "AQA Wider World Depth Study",
+  "title": "Hub GCSE History Topic Checklist (Aligned to AQA 8145)",
+  "subtitle": "Option 1B/D: Conflict and tension in Asia, 1950–1975",
+  "shortTitle": "Conflict & Tension in Asia, 1950–1975 (AQA)",
+  "exam_structure": {
+    "paper_code": "8145/1B/D",
+    "paper_name": "Paper 1 Section B: Wider World Depth Study (1950–1975)",
+    "total_marks": 44,
+    "duration_minutes": 60,
+    "weighting": "25% of total GCSE (40m + 4 SPaG)",
+    "overview": "Q1 Source A supports/opposes statement — how do you know? (4m), Q2 How useful are Sources B and C? (12m), Q3 Write an account of how X led to international crisis or escalation (8m), Q4 Statement evaluation essay (16m + 4 SPaG)."
+  },
+  "stats": {
+    "sectionsCount": 3,
+    "topicsCount": 12,
+    "pointsCount": 34
+  },
+  "sections": [
+    {
+      "id": "part-1",
+      "keyTopicNumber": 1,
+      "title": "Part one: Conflict in Korea, 1950–1953",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Origins of the Korean War: division, containment, and the 1950 invasion",
+          "points": [
+            "The Cold War background in Asia: the 38th parallel division of Korea, Kim Il Sung in the North, and Syngman Rhee in the South",
+            "US foreign policy, containment, and the Domino Theory after the 1949 Chinese Communist Revolution",
+            "Stalin’s and Mao’s support for North Korea and the June 1950 invasion across the 38th parallel"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. UN intervention, Inchon landings, and the advance to the Yalu River",
+          "points": [
+            "President Truman’s response and the role of the United Nations (Resolution 83 during the Soviet boycott)",
+            "The US-led UN coalition defending the Pusan Perimeter and General MacArthur’s amphibious Inchon landings (September 1950)",
+            "Crossing the 38th parallel, pushing north to the Yalu River, and severe hardship for Korean civilians"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. China enters the war and the dismissal of General MacArthur, 1950–1951",
+          "points": [
+            "Reasons for Chinese intervention: Mao Zedong’s People’s Volunteer Army under Peng Dehuai and the Battle of the Chosin Reservoir",
+            "Disagreements between President Truman and General MacArthur over limited war, bombing China, and atomic weapons",
+            "The dismissal of General MacArthur in April 1951"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Stalemate, peace talks, and the impact of the Korean War, 1951–1953",
+          "points": [
+            "Trench stalemate near the 38th parallel and heavy US aerial bombing of North Korea",
+            "Peace talks at Panmunjom, disputes over prisoners of war, the election of President Eisenhower, and the death of Stalin (March 1953)",
+            "The July 1953 Armistice and the impact of the Korean War on the UN, the USA, China, and the Korean people"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "keyTopicNumber": 2,
+      "title": "Part two: Escalation of conflict in Vietnam, 1954–1968",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Dien Bien Phu, the Geneva Accords, and Diem’s South Vietnam, 1954–1960",
+          "points": [
+            "The end of French colonial rule in Indochina and the Viet Minh victory at Dien Bien Phu (May 1954) under Ho Chi Minh and Vo Nguyen Giap",
+            "The 1954 Geneva Conference: division at the 17th parallel and cancelled 1956 national elections",
+            "Ngo Dinh Diem’s unpopular regime in South Vietnam, Eisenhower’s Domino Theory, US financial and military advisers, and the rise of the Vietcong (National Liberation Front)"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Kennedy, Strategic Hamlets, and the Gulf of Tonkin escalation, 1961–1965",
+          "points": [
+            "President Kennedy’s expansion of US advisers, the Strategic Hamlet Program, the 1963 Buddhist Crisis, and Diem’s overthrow",
+            "President Johnson’s escalation after the August 1964 Gulf of Tonkin incident and the Gulf of Tonkin Resolution",
+            "Operation Rolling Thunder (March 1965) and the landing of US combat Marines at Da Nang"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Vietcong guerrilla tactics versus US high-tech warfare, 1965–1968",
+          "points": [
+            "Vietcong guerrilla tactics: booby traps, Cu Chi tunnels, peasant support, and the Ho Chi Minh Trail",
+            "US tactics and chemical weapons: Operation Rolling Thunder, Search and Destroy, Zippo raids, napalm, and Agent Orange",
+            "Lived medical and civilian experience along the trail, including Dr Đặng Thùy Trâm’s wartime field diary"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The Tet Offensive and the My Lai Massacre: turning points of 1968",
+          "points": [
+            "The January 1968 Tet Offensive: attacks on Saigon and Hue, heavy Vietcong losses, and shock on US television (Walter Cronkite and the credibility gap)",
+            "President Johnson’s March 1968 decision not to seek re-election and opening of peace talks",
+            "The March 1968 My Lai Massacre (Lieutenant William Calley), Warrant Officer Hugh Thompson’s rescue, and its 1969 exposure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "keyTopicNumber": 3,
+      "title": "Part three: The ending of conflict in Vietnam, 1969–1975",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Nixon’s Vietnamisation and expansion into Cambodia and Laos, 1969–1972",
+          "points": [
+            "President Nixon and Henry Kissinger’s policy of Vietnamisation: withdrawing US troops while training the ARVN",
+            "Expanding the war into Laos and Cambodia: secret Operation Menu bombing (1969) and the 1970 Cambodia and 1971 Laos incursions",
+            "Nixon’s Madman Theory, diplomacy with China and the USSR, and Operation Linebacker I and II (the 1972 Christmas Bombing)"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. US media coverage, the anti-war movement, and Kent State, 1965–1971",
+          "points": [
+            "Television coverage of the living-room war and criticism from the Fulbright Hearings",
+            "Opposition to the war and draft inequality: civil rights protests, Muhammad Ali, student marches, and the Silent Majority",
+            "The Kent State University shootings (May 1970) and the 1971 Pentagon Papers"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. The Paris Peace Accords and the Fall of Saigon, 1973–1975",
+          "points": [
+            "The Paris Peace talks between Henry Kissinger, Le Duc Tho, and Nguyễn Thị Bình leading to the January 1973 Paris Peace Accords",
+            "The withdrawal of US forces, return of US prisoners of war, Watergate, and the 1973 War Powers Act cutting US aid to South Vietnam",
+            "The 1975 North Vietnamese Spring Offensive, Operation Frequent Wind, and the Fall of Saigon (30 April 1975)"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Why did the USA fail in Vietnam? Evaluating the outcome and legacy, 1954–1975",
+          "points": [
+            "Weighing Vietcong guerrilla tactics, nationalist commitment, and Soviet and Chinese supplies against US tactical weaknesses",
+            "The weakness and corruption of South Vietnamese regimes and ARVN alongside US media opposition and anti-war protest",
+            "The human, economic, and political legacy: 58,000 US dead, 2–3 million Indochinese dead, Agent Orange devastation, refugees, and the Vietnam Syndrome"
+          ]
+        }
+      ]
+    }
+  ]
+}

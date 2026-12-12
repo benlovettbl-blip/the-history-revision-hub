@@ -27,6 +27,7 @@ const ALL_CURATED_TIMELINE_UNITS = [
   'ocr_persian_empire',
   'aqa_health_people',
   'aqa_power_people',
+  'aqa_conflict_asia',
   // 12 KS3 units
   'medieval_england',
   'monarchy_religion_power',

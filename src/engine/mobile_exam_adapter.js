@@ -219,6 +219,15 @@ export const GCSE_EXAM_COURSES = [
     examBoard: 'AQA_8145',
   },
   {
+    id: 'aqa_conflict_asia',
+    pillLabel: 'Asia 1950–75',
+    shortTitle: 'Conflict & Tension in Asia, 1950–75',
+    fullTitle: 'Conflict and tension in Asia, 1950–1975',
+    paperLabel: 'AQA 8145/1B/D · Paper 1 Sec B Wider World Depth',
+    optionCode: '44m (inc. 4 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
+  {
     id: 'aqa_health_people',
     pillLabel: 'Health & People',
     shortTitle: 'Britain: Health and the People, c1000–Present',
@@ -444,6 +453,11 @@ const CANONICAL_KT_TITLES = {
   aqa_power_people: {
     KT1: 'Part 1: Challenging authority and feudalism (c1170–1381)',
     KT2: 'Part 2: Challenging royal authority (c1500–c1800)',
+  aqa_conflict_asia: {
+    KT1: 'Part 1: Conflict in Korea, 1950–1953',
+    KT2: 'Part 2: Escalation of conflict in Vietnam, 1954–1968',
+    KT3: 'Part 3: The ending of conflict in Vietnam, 1969–1975',
+  },
     KT3: 'Part 3: Reform and reformers (1789–1900)',
     KT4: 'Part 4: Equality and rights (c1900–Present)',
   },

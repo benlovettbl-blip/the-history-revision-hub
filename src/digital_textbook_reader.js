@@ -716,6 +716,40 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  aqa_conflict_asia: {
+    unitTitle: 'Conflict and Tension in Asia, 1950–1975',
+    shortTitle: 'AQA Conflict in Asia (1950–1975)',
+    unitCode: 'AQA Paper 1 Sec B (8145/1B/D)',
+    badgeColor: '#1e3a5f',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: Conflict in Korea (1950–1953)',
+        shortTitle: 'Part 1: 1950–1953 (12p)',
+        period: '1950–1953',
+        htmlUrl: '/units/aqa_conflict_asia/textbook_KT1.html',
+        pdfUrl: '/pdfs/aqa_conflict_asia_textbook_KT1.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: Escalation of Conflict in Vietnam (1954–1968)',
+        shortTitle: 'Part 2: 1954–1968 (12p)',
+        period: '1954–1968',
+        htmlUrl: '/units/aqa_conflict_asia/textbook_KT2.html',
+        pdfUrl: '/pdfs/aqa_conflict_asia_textbook_KT2.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: The Ending of Conflict in Vietnam (1969–1975)',
+        shortTitle: 'Part 3: 1969–1975 (12p)',
+        period: '1969–1975',
+        htmlUrl: '/units/aqa_conflict_asia/textbook_KT3.html',
+        pdfUrl: '/pdfs/aqa_conflict_asia_textbook_KT3.pdf',
+      },
+    },
+  },
+
   aqa_health_people: {
     unitTitle: 'Britain: Health and the People, c1000 to the Present Day',
     shortTitle: 'AQA Health & the People (c1000–Present)',

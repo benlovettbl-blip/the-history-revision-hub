@@ -43,6 +43,7 @@ const AQA_SPAG_16_UNITS = new Set([
   'aqa_conflict_ww1',
   'aqa_conflict_interwar',
   'aqa_cold_war',
+  'aqa_conflict_asia',
   'aqa_health_people',
   'aqa_power_people',
 ]);

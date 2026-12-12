@@ -8668,6 +8668,237 @@
           "correctedSentence": "Official magazine images project orderly enthusiasm, whereas survivor schoolteacher accounts and former Red Guard memoirs uncover violent struggle sessions and armed urban anarchy."
         }
       ]
+    },
+    {
+      "id": "aqa_ca_korea_origins_1950",
+      "unitId": "aqa_conflict_asia",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Conflict & Tension in Asia, 1950–1975",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "KT 1.1: Origins of the Korean War: Division, Containment & Invasion",
+      "title": "Was North Korea Only a Passive Moscow Tool in June 1950?",
+      "examLink": "AQA Paper 1B Q1/Q2/Q3: Causes of the Korean War (1945–1950)",
+      "missingVoicesPrompt": "Diplomatic cables and presidential speeches reveal Washington and Moscow calculations, whereas ordinary villagers separated across the 38th parallel or trapped behind blown Han River bridges rarely shape policy records.",
+      "sourceUids": [
+        "aqa_conflict_asia::0::A",
+        "aqa_conflict_asia::0::B",
+        "aqa_conflict_asia::0::C",
+        "aqa_conflict_asia::0::D",
+        "aqa_conflict_asia::0::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "President Truman’s March 1947 congressional speech framed US policy as supporting free peoples resisting armed minorities or outside pressures.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_conflict_asia::0::B"
+          ],
+          "historianNote": "Supported! Source B records Truman’s exact March 1947 containment pledge to support free peoples against subjugation."
+        },
+        {
+          "id": "s2",
+          "text": "Kim Il Sung showed zero personal ambition before June 1950 and only attacked South Korea because Stalin forced him against his wishes.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_conflict_asia::0::C",
+            "aqa_conflict_asia::0::D"
+          ],
+          "historianNote": "Contradicted! Soviet envoy Shtykov’s January 1950 cable (Source C) records Kim Il Sung actively pressing Moscow for “armed liberation”, while Source D shows Kim projecting local Korean nationalist authority.",
+          "correctedSentence": "While Stalin supplied Soviet weapons, Shtykov’s January 1950 cable proves Kim Il Sung pressed repeatedly to unify Korea by force."
+        },
+        {
+          "id": "s3",
+          "text": "Because Syngman Rhee appeared beside uniformed US commanders in Seoul in October 1945, every South Korean citizen happily accepted partition and welcomed retreating bridges.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "aqa_conflict_asia::0::A",
+            "aqa_conflict_asia::0::E"
+          ],
+          "historianNote": "Overstated! While Source A shows US officers backing Rhee in Seoul, Lee Yong-su’s testimony (Source E) shows frightened residents trapped behind blown Han River bridges in June 1950 panic.",
+          "correctedSentence": "Although US backing helped Rhee consolidate power in Seoul, June 1950 fighting panicked ordinary residents when the Han River bridge blew apart."
+        },
+        {
+          "id": "s4",
+          "text": "Official White House speeches and coded Kremlin diplomatic telegrams directly explain the full suffering of Korean farm families separated by the 38th parallel.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "aqa_conflict_asia::0::B",
+            "aqa_conflict_asia::0::C",
+            "aqa_conflict_asia::0::E"
+          ],
+          "historianNote": "Beyond the Archive! State addresses (Source B) and diplomatic cables (Source C) track superpower leaders—requiring civilian oral testimony like teenager Lee Yong-su (Source E) to hear ordinary Koreans.",
+          "correctedSentence": "High-level Washington speeches and Moscow telegrams miss civilian panic, making witness recollections like Lee Yong-su’s essential to recover everyday Korean experience."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ca_vietnam_guerrillas_1965_68",
+      "unitId": "aqa_conflict_asia",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Conflict & Tension in Asia, 1950–1975",
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "lessonLabel": "KT 2.3: Guerrilla Warfare Versus US High-Tech Firepower (1965–1968)",
+      "title": "Was US Victory in Sight Under Search and Destroy by Late 1967?",
+      "examLink": "AQA Paper 1B Q2/Q4: Guerrilla Tactics vs US High-Tech Firepower",
+      "missingVoicesPrompt": "Official air-force shots and general briefings focus on bombs dropped and enemy body counts, obscuring rural farmers displaced in villages and underground clinic staff.",
+      "sourceUids": [
+        "aqa_conflict_asia::6::A",
+        "aqa_conflict_asia::6::B",
+        "aqa_conflict_asia::6::C",
+        "aqa_conflict_asia::6::D",
+        "aqa_conflict_asia::6::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Vietcong cadre instructions ordered guerrillas to treat peasants as their eyes and shield, pay fairly for rice, and respect village elders.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_conflict_asia::6::C"
+          ],
+          "historianNote": "Supported! Source C directly instructs Vietcong fighters to pay fairly for rice, greet elders politely, and repair broken bamboo fences."
+        },
+        {
+          "id": "s2",
+          "text": "US high-altitude B-52 bombing smashed Vietnamese medical resolve so completely by late 1967 that General Westmoreland had victory within easy reach.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_conflict_asia::6::B",
+            "aqa_conflict_asia::6::E"
+          ],
+          "historianNote": "Contradicted! While Westmoreland claimed “light at the end of the tunnel” (Source E), Dr Đặng Thùy Trâm’s Quang Ngai clinic diary (Source B) shows villagers carrying rice through night air raids to keep resistance clinics open.",
+          "correctedSentence": "Despite Westmoreland’s optimistic late-1967 claims and B-52 raids, hidden clinics like Dr Đặng Thùy Trâm’s kept operating through village solidarity."
+        },
+        {
+          "id": "s3",
+          "text": "Heavy US B-52 bombers flying above clouds destroyed guerrilla shelter so reliably that ordinary US combat troops and medics rarely faced ambush or trap danger.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_conflict_asia::6::A",
+            "aqa_conflict_asia::6::D"
+          ],
+          "historianNote": "Overstated! High-altitude B-52 bombs (Source A) could not stop ground traps, shown as a medic bandages a soldier in grass (Source D).",
+          "correctedSentence": "Even with high-altitude B-52 firepower overhead, US troops and medics on the ground faced constant strain from hidden booby traps and grass ambushes."
+        },
+        {
+          "id": "s4",
+          "text": "General Westmoreland’s 1967 attrition briefings give the unfiltered personal thoughts of ordinary South Vietnamese peasant women caught between air strikes and guerrilla marches.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "aqa_conflict_asia::6::E",
+            "aqa_conflict_asia::6::B"
+          ],
+          "historianNote": "Beyond the Archive! General Westmoreland’s public progress report (Source E) relies on body-count metrics—requiring personal clinic diaries like Dr Trâm’s (Source B) to glimpse local human endurance.",
+          "correctedSentence": "Military attrition reports track estimated casualties while leaving rural villagers’ and medics’ lived endurance largely unrecorded outside personal diaries."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ca_paris_saigon_1973_75",
+      "unitId": "aqa_conflict_asia",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Conflict & Tension in Asia, 1950–1975",
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "lessonLabel": "KT 3.3: The Paris Peace Accords & the Fall of Saigon (1973–1975)",
+      "title": "Did the 1973 Paris Peace Accords Guarantee Lasting Safety for South Vietnam?",
+      "examLink": "AQA Paper 1B Q1/Q2/Q3: Paris Peace Accords to the Fall of Saigon",
+      "missingVoicesPrompt": "Official signing photos and congressional statutes centre diplomats and Washington politics while ordinary Saigon refugees fleeing on final helicopters appear only briefly in witness testimony.",
+      "sourceUids": [
+        "aqa_conflict_asia::10::A",
+        "aqa_conflict_asia::10::B",
+        "aqa_conflict_asia::10::C",
+        "aqa_conflict_asia::10::D",
+        "aqa_conflict_asia::10::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Public Law 93-148 (the 1973 War Powers Resolution) required collective judgment from both Congress and the President before committing US forces into hostilities.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_conflict_asia::10::C"
+          ],
+          "historianNote": "Supported! Source C quotes Public Law 93-148 directly affirming collective judgment from Congress and the President."
+        },
+        {
+          "id": "s2",
+          "text": "Every side at the January 1973 Paris signing agreed with Nixon that the Accords represented an American victory keeping US power permanently inside Saigon.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_conflict_asia::10::A",
+            "aqa_conflict_asia::10::D"
+          ],
+          "historianNote": "Contradicted! Nguyễn Thị Bình’s Paris statement (Source D) saw the deal (Source A) as forcing foreign armies off Vietnamese soil.",
+          "correctedSentence": "Whereas Washington framed Paris as “Peace with Honour”, PRG Foreign Minister Nguyễn Thị Bình signed it as a step ensuring foreign armies departed Vietnam."
+        },
+        {
+          "id": "s3",
+          "text": "Because freed American POWs cheered aboard Operation Homecoming planes in early 1973, evacuation ended safely for every South Vietnamese civilian teacher and family.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "acceptedTags": [
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "aqa_conflict_asia::10::B",
+            "aqa_conflict_asia::10::E"
+          ],
+          "historianNote": "Overstated! While Operation Homecoming brought joy for 591 US captives (Source B), the South Vietnamese teacher’s April 1975 testimony (Source E) shows panic amid tear gas outside embassy walls during Operation Frequent Wind.",
+          "correctedSentence": "Although Operation Homecoming returned US POWs in early 1973, Saigon’s rapid 1975 collapse plunged fleeing families into tear-gas chaos around helicopter roofs."
+        },
+        {
+          "id": "s4",
+          "text": "Formal Paris ceremony shots and congressional legal acts capture the fear of South Vietnamese families hearing Bing Crosby’s radio cue in April 1975.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "aqa_conflict_asia::10::A",
+            "aqa_conflict_asia::10::C",
+            "aqa_conflict_asia::10::E"
+          ],
+          "historianNote": "Beyond the Archive! State signing ceremonies (Source A) and US statutes (Source C) document law and diplomacy—requiring evacuee testimony (Source E) to hear ordinary civilians fleeing Saigon.",
+          "correctedSentence": "Ceremonial treaty photographs and US statutes record formal legal turning points while relying on civilian witness accounts to express refugee terror in April 1975."
+        }
+      ]
     }
   ]
 }

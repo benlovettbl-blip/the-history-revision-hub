@@ -1,0 +1,2969 @@
+{
+  "unit_id": "aqa_conflict_asia",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "38th parallel",
+            "bullet": "38th parallel -> Japan’s defeat split Korea along the 38th parallel in 1945 into Pyongyang and Seoul"
+          },
+          {
+            "hint": "Pyongyang",
+            "bullet": "Pyongyang -> As part of the Cold War background in Asia, Japan’s defeat in August 1945"
+          },
+          {
+            "hint": "Seoul",
+            "bullet": "Seoul -> Soviet forces entered the north while US troops planned to occupy the south"
+          },
+          {
+            "hint": "Kim Il Sung",
+            "bullet": "Kim Il Sung -> By 1948, rival states stood in Pyongyang and Seoul, each claiming the whole land"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Kim Il Sung Versus Syngman -> Why did Kim Il Sung and Syngman Rhee clash before 1950?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from 1945–1950 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within 1945–1950 and link 38th parallel clearly to wider Cold War tension",
+        "prose_hash": "20c7ab707f",
+        "prose_fp": "25891ba6",
+        "question_hash": "ceda7859a6"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Kim Il Sung",
+            "bullet": "Kim Il Sung -> Kim Il Sung and Syngman Rhee wanted forced unity and fought deadly border clashes"
+          },
+          {
+            "hint": "Syngman Rhee",
+            "bullet": "Syngman Rhee -> In North Korea, Soviet officers backed former rebel fighter Kim Il Sung"
+          },
+          {
+            "hint": "38th parallel",
+            "bullet": "38th parallel -> He built a strict communist state in Pyongyang with a strong army and Soviet"
+          },
+          {
+            "hint": "Containment",
+            "bullet": "Containment -> Thousands died in these clashes before full war even started"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Chinese Revolution and Domino Theory -> How did 1949 events in China reshape US policy in Asia?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Partition at the 38th Parallel to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within 1945–1950 and link Kim Il Sung clearly to wider Cold War tension",
+        "prose_hash": "62c93967fe",
+        "prose_fp": "b7732451",
+        "question_hash": "a906fc5fb5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Mao Zedong",
+            "bullet": "Mao Zedong -> Mao’s 1949 victory in China and Soviet A-bomb fears drove US containment and the"
+          },
+          {
+            "hint": "Domino Theory",
+            "bullet": "Domino Theory -> In October 1949, Mao Zedong led China’s Communist Revolution to victory, forming the People’s"
+          },
+          {
+            "hint": "containment",
+            "bullet": "containment -> Weeks earlier, the USSR had tested its first atomic bomb"
+          },
+          {
+            "hint": "38th parallel",
+            "bullet": "38th parallel -> Although Dean Acheson omitted Korea from America’s 1950 defence line, secret paper NSC-68 urged"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Stalin and Mao Back Kim’s -> Why did Stalin and Mao back Kim Il Sung’s attack in 1950?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from Kim Il Sung Versus Syngman to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within 1945–1950 and link Mao Zedong clearly to wider Cold War tension",
+        "prose_hash": "e807ed989c",
+        "prose_fp": "fd1c2a05",
+        "question_hash": "3e30528f93"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Joseph Stalin",
+            "bullet": "Joseph Stalin -> Stalin sent T-34 tanks and backed Kim Il Sung alongside Mao once Acheson left"
+          },
+          {
+            "hint": "T-34 tanks",
+            "bullet": "T-34 tanks -> Through 1949, Joseph Stalin barred Kim Il Sung from invading South Korea, fearing direct"
+          },
+          {
+            "hint": "Mao Zedongs",
+            "bullet": "Mao Zedongs -> Early in 1950, Stalin changed course after signing a pact with China"
+          },
+          {
+            "hint": "38th parallel",
+            "bullet": "38th parallel -> Hoping to spread communism without risking Soviet troops, both leaders backed Kim’s strike"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "June 1950 Invasion Across the -> What happened when North Korea invaded South Korea on 25 June 1950?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from Chinese Revolution and Domino Theory to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within 1945–1950 and link Joseph Stalin clearly to wider Cold War tension",
+        "prose_hash": "b27e7aeab0",
+        "prose_fp": "c64d8307",
+        "question_hash": "6fe17c8466"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "25 June 1950",
+            "bullet": "25 June 1950 -> 90,000 North Korean troops invaded across the 38th parallel on 25 June 1950 and"
+          },
+          {
+            "hint": "Seoul",
+            "bullet": "Seoul -> Before dawn on 25 June 1950, 90,000 North Korean soldiers and 150 Soviet T-34"
+          },
+          {
+            "hint": "38th parallel",
+            "bullet": "38th parallel -> Outnumbered South Korean forces lacked heavy anti-tank guns and quickly fell back southwards"
+          },
+          {
+            "hint": "Kim Il Sung",
+            "bullet": "Kim Il Sung -> A bitter local struggle between two rival states had become the Cold War’s first"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 1.2",
+            "bullet": "KT 1.2 -> How did the United Nations turn near-defeat at Pusan into an advance to"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from Stalin and Mao Back Kim’s to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within 1945–1950 and link 25 June 1950 clearly to wider Cold War tension",
+        "prose_hash": "e1e56f15e1",
+        "prose_fp": "249da159",
+        "question_hash": "5853ba0d14"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Harry S. Truman",
+            "bullet": "Harry S. Truman -> Moscow’s UN boycott let Truman pass Resolution 83 in June 1950 for a 16-nation"
+          },
+          {
+            "hint": "boycotting",
+            "bullet": "boycotting -> News of the invasion reached President Harry S"
+          },
+          {
+            "hint": "Resolution 83",
+            "bullet": "Resolution 83 -> Truman in June 1950"
+          },
+          {
+            "hint": "Soviet boycott",
+            "bullet": "Soviet boycott -> That let the US pass Resolution 83 and raise troops from sixteen UN states"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Holdout Behind the Pusan Perimeter -> How did the US-led UN coalition defend Pusan in 1950?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from Jun–Oct 1950 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within Jun–Oct 1950 and link Harry S. Truman clearly to wider Cold War tension",
+        "prose_hash": "19322a56c5",
+        "prose_fp": "e83056e9",
+        "question_hash": "70538d0e3f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Pusan",
+            "bullet": "Pusan -> The US-led UN coalition held the Pusan Perimeter using port supplies and US air"
+          },
+          {
+            "hint": "Pusan Perimeter",
+            "bullet": "Pusan Perimeter -> In summer 1950, North Korean divisions pushed southern troops into a small corner around"
+          },
+          {
+            "hint": "90 per cent",
+            "bullet": "90 per cent -> Inside the Pusan Perimeter, a US-led UN coalition fought hard behind the Naktong River"
+          },
+          {
+            "hint": "Resolution 83",
+            "bullet": "Resolution 83 -> Though sixteen nations joined, America gave 90 per cent of foreign troops, guns and"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "MacArthur’s Gamble at Inchon -> Why was MacArthur’s landing at Inchon in September 1950 decisive?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Truman and the Soviet UN to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within Jun–Oct 1950 and link Pusan clearly to wider Cold War tension",
+        "prose_hash": "cfca10a6da",
+        "prose_fp": "51296630",
+        "question_hash": "839c6cfabe"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "General Douglas MacArthur",
+            "bullet": "General Douglas MacArthur -> MacArthur’s amphibious Inchon landings on 15 September 1950 cut enemy lines and freed Seoul"
+          },
+          {
+            "hint": "Inchon",
+            "bullet": "Inchon -> As northern troops wore themselves out around Pusan, UN chief General Douglas MacArthur planned"
+          },
+          {
+            "hint": "15 September 1950",
+            "bullet": "15 September 1950 -> Naval experts warned that Inchon, near Seoul, had thirty-foot tides, deep mudflats and high"
+          },
+          {
+            "hint": "Resolution 83",
+            "bullet": "Resolution 83 -> Allies also broke out from Pusan, trapping northern armies in a pincer and freeing"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Civilian Hardship and Crossing North -> How did 1950 fighting bring severe hardship to Korean civilians?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from Holdout Behind the Pusan Perimeter to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within Jun–Oct 1950 and link General Douglas MacArthur clearly to wider Cold War tension",
+        "prose_hash": "013f8bc109",
+        "prose_fp": "6b070e81",
+        "question_hash": "f85e867d94"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "severe hardship",
+            "bullet": "severe hardship -> Shifting 1950 fronts brought mass killings, bombed roads and severe hardship for Korean civilians"
+          },
+          {
+            "hint": "rollback",
+            "bullet": "rollback -> Back-and-forth battles in 1950 caused severe hardship for Korean civilians"
+          },
+          {
+            "hint": "Resolution 83",
+            "bullet": "Resolution 83 -> Fleeing northern troops executed local rivals, while Rhee’s police carried out mass killings of"
+          },
+          {
+            "hint": "Soviet boycott",
+            "bullet": "Soviet boycott -> UN and South Korean units crossed the 38th parallel in October and captured Pyongyang"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Pushing North to the Yalu -> Why were UN troops exposed near the Yalu River in October 1950?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from MacArthur’s Gamble at Inchon to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within Jun–Oct 1950 and link severe hardship clearly to wider Cold War tension",
+        "prose_hash": "7ffdacdbfc",
+        "prose_fp": "42bc6135",
+        "question_hash": "9cee98ecfe"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Yalu River",
+            "bullet": "Yalu River -> Splitting UN columns while pushing north to the Yalu River in October 1950 left"
+          },
+          {
+            "hint": "Zhou Enlai",
+            "bullet": "Zhou Enlai -> In October 1950, MacArthur split UN forces to race up both sides of Korea’s"
+          },
+          {
+            "hint": "Resolution 83",
+            "bullet": "Resolution 83 -> Stretched thin across icy valleys, troops heard promises they would be “home by Christmas”"
+          },
+          {
+            "hint": "Soviet boycott",
+            "bullet": "Soviet boycott -> MacArthur brushed him off—even as 300,000 Chinese soldiers crossed secretly into those hills"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 1.3",
+            "bullet": "KT 1.3 -> Why did Chinese entry reverse the war and lead Truman to dismiss MacArthur?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from Civilian Hardship and Crossing North to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within Jun–Oct 1950 and link Yalu River clearly to wider Cold War tension",
+        "prose_hash": "9d9270c45f",
+        "prose_fp": "bfa820cb",
+        "question_hash": "edb8c02330"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Mao Zedong",
+            "bullet": "Mao Zedong -> Mao Zedong sent Peng Dehuai’s PVA to Korea in 1950 to shield Manchuria’s industry"
+          },
+          {
+            "hint": "Peoples Volunteer Army",
+            "bullet": "Peoples Volunteer Army -> As UN forces neared the Yalu River in October 1950, Mao Zedong feared US"
+          },
+          {
+            "hint": "Peng Dehuai",
+            "bullet": "Peng Dehuai -> Truman had also sent the US Seventh Fleet near Taiwan, deepening Mao’s alarm"
+          },
+          {
+            "hint": "Chosin Reservoir",
+            "bullet": "Chosin Reservoir -> Shielded by Soviet MiG-15 jets up north, Chinese troops crossed quietly into Korea in"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Bugles at Chosin and UN -> How did Chinese forces break UN lines at Chosin Reservoir?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from Oct 1950–Apr 1951 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within Oct 1950–Apr 1951 and link Mao Zedong clearly to wider Cold War tension",
+        "prose_hash": "70abdc19dd",
+        "prose_fp": "a9c7e632",
+        "question_hash": "e25abd2d76"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Chosin Reservoir",
+            "bullet": "Chosin Reservoir -> 300,000 Chinese troops hid by day, broke UN lines at Chosin Reservoir and retook"
+          },
+          {
+            "hint": "Seoul",
+            "bullet": "Seoul -> Marching only at night along icy tracks and hiding beneath snow sheets by day"
+          },
+          {
+            "hint": "Peoples Volunteer Army",
+            "bullet": "Peoples Volunteer Army -> Late in November 1950, bugles and mortar fire struck in minus thirty cold"
+          },
+          {
+            "hint": "Peng Dehuai",
+            "bullet": "Peng Dehuai -> By January 1951, Chinese and northern troops had retaken Seoul once again"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Limited War Versus Total Escalation -> Why did Truman and MacArthur clash over war aims in 1951?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Why Mao Sent China Into to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within Oct 1950–Apr 1951 and link Chosin Reservoir clearly to wider Cold War tension",
+        "prose_hash": "1a2e812116",
+        "prose_fp": "ffb886a2",
+        "question_hash": "120e4318d6"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "disagreements",
+            "bullet": "disagreements -> Sharp disagreements split Truman, who insisted on limited war inside Korea, from MacArthur, who"
+          },
+          {
+            "hint": "MacArthur",
+            "bullet": "MacArthur -> In March 1951, US General Matthew Ridgway rallied UN troops to retake Seoul and"
+          },
+          {
+            "hint": "atomic weapons",
+            "bullet": "atomic weapons -> Yet sharp disagreements broke out between Truman’s White House and MacArthur’s Tokyo headquarters"
+          },
+          {
+            "hint": "Truman",
+            "bullet": "Truman -> President Truman insisted on limited war inside Korea, fearing attacks on China would pull"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "MacArthur Goes Over Truman’s Head -> How did MacArthur’s public letters spark a crisis in 1951?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from Bugles at Chosin and UN to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within Oct 1950–Apr 1951 and link disagreements clearly to wider Cold War tension",
+        "prose_hash": "77a2c95507",
+        "prose_fp": "2312ab0e",
+        "question_hash": "ade10a72e1"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Wake Island",
+            "bullet": "Wake Island -> MacArthur ignored orders and sent public letters in 1951 undermining Truman’s truce plans"
+          },
+          {
+            "hint": "victory",
+            "bullet": "victory -> Earlier, Truman and MacArthur had met at Wake Island in October 1950, where the"
+          },
+          {
+            "hint": "Peoples Volunteer Army",
+            "bullet": "Peoples Volunteer Army -> Now stung by defeat, MacArthur ignored White House orders banning unauthorised public comments"
+          },
+          {
+            "hint": "Peng Dehuai",
+            "bullet": "Peng Dehuai -> Soon a Congressman read aloud MacArthur’s public letter slamming Truman’s caution: “There is no"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Truman Sacks MacArthur in April -> Why did President Truman sack General MacArthur in April 1951?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from Limited War Versus Total Escalation to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within Oct 1950–Apr 1951 and link Wake Island clearly to wider Cold War tension",
+        "prose_hash": "21010cb3ca",
+        "prose_fp": "b86c847a",
+        "question_hash": "39cdf3980f"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "11 April 1951",
+            "bullet": "11 April 1951 -> Truman sacked MacArthur on 11 April 1951 to guard civilian supremacy and stop nuclear"
+          },
+          {
+            "hint": "civilian supremacy",
+            "bullet": "civilian supremacy -> Backed by the Joint Chiefs of Staff, Truman sacked MacArthur on 11 April 1951"
+          },
+          {
+            "hint": "Peoples Volunteer Army",
+            "bullet": "Peoples Volunteer Army -> Returning home to huge parades, MacArthur told Congress, “Old soldiers never die; they just"
+          },
+          {
+            "hint": "Peng Dehuai",
+            "bullet": "Peng Dehuai -> Yet historians praise his firmness: dismissing MacArthur upheld US civilian supremacy over generals and"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 1.4",
+            "bullet": "KT 1.4 -> Why did the Korean War drag on until 1953 and what impact did"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from MacArthur Goes Over Truman’s Head to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within Oct 1950–Apr 1951 and link 11 April 1951 clearly to wider Cold War tension",
+        "prose_hash": "c379148492",
+        "prose_fp": "a1ba01eb",
+        "question_hash": "ee0f9e9d03"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "38th parallel",
+            "bullet": "38th parallel -> From July 1951 both sides dug deep bunkers, sandbag trenches and minefields near the"
+          },
+          {
+            "hint": "heavy aerial bombing",
+            "bullet": "heavy aerial bombing -> From July 1951, neither army could break through without huge losses"
+          },
+          {
+            "hint": "Pyongyang",
+            "bullet": "Pyongyang -> Both sides dug deep bunkers, sandbag trenches and minefields on rocky hills like Pork"
+          },
+          {
+            "hint": "Stalemate",
+            "bullet": "Stalemate -> They flattened cities like Pyongyang, dams and rail tracks, yet northern troops held out"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Deadlock at Panmunjom Over POWs -> Why did peace talks at Panmunjom stall for two years?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from 1951–1953 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within 1951–1953 and link 38th parallel clearly to wider Cold War tension",
+        "prose_hash": "8aa1198d91",
+        "prose_fp": "b20b25a4",
+        "question_hash": "fb3f2ca5b4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Panmunjom",
+            "bullet": "Panmunjom -> Panmunjom peace talks stalled for two years over disputes over prisoners of war and"
+          },
+          {
+            "hint": "peace talks",
+            "bullet": "peace talks -> Truce talks opened in July 1951 and moved to tents at Panmunjom near the"
+          },
+          {
+            "hint": "prisoners of war",
+            "bullet": "prisoners of war -> Envoys soon backed a border near current lines, yet peace talks stalled for two"
+          },
+          {
+            "hint": "voluntary repatriation",
+            "bullet": "voluntary repatriation -> Nearly half of northern and Chinese captives rejected return home; Truman demanded free choice"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Eisenhower and the Death of -> How did Eisenhower and Stalin’s death unlock peace in 1953?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Grinding Stalemate and Air Devastation to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within 1951–1953 and link Panmunjom clearly to wider Cold War tension",
+        "prose_hash": "7fc8deec9d",
+        "prose_fp": "adc0d847",
+        "question_hash": "5b79dd6b3c"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Dwight D. Eisenhower",
+            "bullet": "Dwight D. Eisenhower -> Eisenhower’s election and Stalin’s death on 5 March 1953 pushed Moscow and Beijing to"
+          },
+          {
+            "hint": "5 March 1953",
+            "bullet": "5 March 1953 -> In November 1952, the election of President Dwight D"
+          },
+          {
+            "hint": "death of Stalin",
+            "bullet": "death of Stalin -> Eisenhower gave war-weary US voters hope"
+          },
+          {
+            "hint": "Stalemate",
+            "bullet": "Stalemate -> Moscow’s new leaders wanted calmer Cold War ties and told Mao and Kim Il"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The July 1953 Armistice at -> What did the July 1953 Armistice agree along the DMZ?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from Deadlock at Panmunjom Over POWs to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within 1951–1953 and link Dwight D. Eisenhower clearly to wider Cold War tension",
+        "prose_hash": "d575c097d6",
+        "prose_fp": "9e25e0da",
+        "question_hash": "6c6b287667"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "27 July 1953",
+            "bullet": "27 July 1953 -> The 27 July 1953 Armistice stopped fighting along the DMZ without a formal peace"
+          },
+          {
+            "hint": "July 1953 Armistice",
+            "bullet": "July 1953 Armistice -> On 27 July 1953, UN, North Korean and Chinese chiefs signed the July 1953"
+          },
+          {
+            "hint": "Demilitarised Zone",
+            "bullet": "Demilitarised Zone -> Syngman Rhee refused to sign because Korea stayed split"
+          },
+          {
+            "hint": "Stalemate",
+            "bullet": "Stalemate -> Since no formal peace treaty followed, North and South stayed technically at war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Human Cost and Cold War -> How did the Korean War affect Korea, China and the USA?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from Eisenhower and the Death of to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within 1951–1953 and link 27 July 1953 clearly to wider Cold War tension",
+        "prose_hash": "90f5b42b8a",
+        "prose_fp": "a9ef83de",
+        "question_hash": "44ba9c1564"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "three million",
+            "bullet": "three million -> Roughly three million civilians and troops died; containment boosted UN prestige while Washington set"
+          },
+          {
+            "hint": "UN prestige",
+            "bullet": "UN prestige -> The Korean people paid a terrible price: roughly three million died, mostly civilians, alongside"
+          },
+          {
+            "hint": "SEATO",
+            "bullet": "SEATO -> Cities lay in ash and families stayed split"
+          },
+          {
+            "hint": "Stalemate",
+            "bullet": "Stalemate -> Washington quadrupled defence budgets, set up SEATO, funded French troops in Vietnam, and left"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 2.1",
+            "bullet": "KT 2.1 -> Why did the end of French rule in 1954 fail to bring lasting"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from The July 1953 Armistice at to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within 1951–1953 and link three million clearly to wider Cold War tension",
+        "prose_hash": "fd196ab8d2",
+        "prose_fp": "14933607",
+        "question_hash": "898429e4ca"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Ho Chi Minh",
+            "bullet": "Ho Chi Minh -> Giap hauled cannon onto hilltops to win the May 1954 Viet Minh victory at"
+          },
+          {
+            "hint": "Dien Bien Phu",
+            "bullet": "Dien Bien Phu -> Since 1946, leader Ho Chi Minh had fought to end harsh French colonial rule"
+          },
+          {
+            "hint": "Vo Nguyen Giap",
+            "bullet": "Vo Nguyen Giap -> Even though the USA paid eighty per cent of France’s war costs after Korea"
+          },
+          {
+            "hint": "7 May 1954",
+            "bullet": "7 May 1954 -> On 7 May 1954, the trapped French fort fell, securing a decisive Viet Minh"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The 1954 Geneva Conference Split -> What did the 1954 Geneva Accords agree for Vietnam?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from 1954–1960 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within 1954–1960 and link Ho Chi Minh clearly to wider Cold War tension",
+        "prose_hash": "ef2469e41a",
+        "prose_fp": "bfcc489f",
+        "question_hash": "a3a7633c0c"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Geneva Conference",
+            "bullet": "Geneva Conference -> Geneva created a temporary division at the 17th parallel and promised 1956 votes"
+          },
+          {
+            "hint": "Geneva Accords",
+            "bullet": "Geneva Accords -> World powers met at the Geneva Conference in July 1954 to settle Indochina"
+          },
+          {
+            "hint": "17th parallel",
+            "bullet": "17th parallel -> Pressed by China and the USSR to accept compromise, Ho Chi Minh’s Viet Minh"
+          },
+          {
+            "hint": "Ho Chi Minh",
+            "bullet": "Ho Chi Minh -> Free national votes were set for July 1956 to unite Vietnam, banning foreign army"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Domino Theory and Cancelled Elections -> Why did Eisenhower and Diem block the 1956 national vote?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from French Defeat at Dien Bien to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within 1954–1960 and link Geneva Conference clearly to wider Cold War tension",
+        "prose_hash": "27da9bc2bf",
+        "prose_fp": "8b3dc617",
+        "question_hash": "2073da8249"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Dwight D. Eisenhower",
+            "bullet": "Dwight D. Eisenhower -> Guided by Domino Theory, Eisenhower gave Diem US financial aid to cancel the 1956"
+          },
+          {
+            "hint": "Domino Theory",
+            "bullet": "Domino Theory -> In April 1954, President Dwight D"
+          },
+          {
+            "hint": "SEATO",
+            "bullet": "SEATO -> Eisenhower warned under his Domino Theory that losing Vietnam would topple Burma, Thailand and"
+          },
+          {
+            "hint": "Ho Chi Minh",
+            "bullet": "Ho Chi Minh -> Therefore Washington backed South Vietnam’s new ruler Ngo Dinh Diem when he cancelled the"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Diem’s Unpopular Regime in the -> Why was Ngo Dinh Diem’s rule unpopular in South Vietnam?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from The 1954 Geneva Conference Split to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within 1954–1960 and link Dwight D. Eisenhower clearly to wider Cold War tension",
+        "prose_hash": "b13f7e6163",
+        "prose_fp": "2b40b0e3",
+        "question_hash": "d4fc08e15c"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "military advisers",
+            "bullet": "military advisers -> US financial aid and military advisers propped up Diem’s unpopular regime in South Vietnam"
+          },
+          {
+            "hint": "Buddhist",
+            "bullet": "Buddhist -> Backed by one billion dollars in US financial aid and nine hundred US military"
+          },
+          {
+            "hint": "Ho Chi Minh",
+            "bullet": "Ho Chi Minh -> His rule relied on rigged votes and arrests by his brother Ngo Dinh Nhu’s"
+          },
+          {
+            "hint": "Vo Nguyen Giap",
+            "bullet": "Vo Nguyen Giap -> He also returned village farms from Viet Minh reforms to rich landlords, driving angry"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Birth of the Vietcong in -> Why did southern resistance grow into the Vietcong in 1960?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from Domino Theory and Cancelled Elections to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within 1954–1960 and link military advisers clearly to wider Cold War tension",
+        "prose_hash": "5f8d14236f",
+        "prose_fp": "26eed605",
+        "question_hash": "ddf73d3879"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "National Liberation Front",
+            "bullet": "National Liberation Front -> Diem’s police state sparked the rise of the Vietcong in December 1960"
+          },
+          {
+            "hint": "Vietcong",
+            "bullet": "Vietcong -> Diem’s police jailed thousands of critics under harsh laws, pushing survivors underground"
+          },
+          {
+            "hint": "Ho Chi Minh",
+            "bullet": "Ho Chi Minh -> In 1959, Hanoi quietly reopened mountain trails through Laos to send guns and southern"
+          },
+          {
+            "hint": "Vo Nguyen Giap",
+            "bullet": "Vo Nguyen Giap -> Promising land reform and fair rules, the Vietcong soon controlled wide parts of the"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 2.2",
+            "bullet": "KT 2.2 -> How did Kennedy’s advisers and Johnson’s Tonkin Resolution turn South Vietnam into a"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from Diem’s Unpopular Regime in the to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within 1954–1960 and link National Liberation Front clearly to wider Cold War tension",
+        "prose_hash": "9fc687f6a3",
+        "prose_fp": "64f722b5",
+        "question_hash": "9a9833b9f1"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "John F. Kennedy",
+            "bullet": "John F. Kennedy -> Kennedy led a 16,000-strong expansion of US advisers while Strategic Hamlets angered villagers"
+          },
+          {
+            "hint": "expansion of US advisers",
+            "bullet": "expansion of US advisers -> Young Cold War president John F"
+          },
+          {
+            "hint": "16,000",
+            "bullet": "16,000 -> Kennedy feared looking weak after clashes over Berlin and Cuba"
+          },
+          {
+            "hint": "Strategic Hamlet Program",
+            "bullet": "Strategic Hamlet Program -> Tearing families away from sacred village graves angered peasants and drove more recruits straight"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The 1963 Buddhist Crisis and -> How did the 1963 Buddhist Crisis lead to Diem’s overthrow?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from 1961–1965 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within 1961–1965 and link John F. Kennedy clearly to wider Cold War tension",
+        "prose_hash": "93be3b369f",
+        "prose_fp": "54727970",
+        "question_hash": "5581ef76ec"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1963 Buddhist Crisis",
+            "bullet": "1963 Buddhist Crisis -> The 1963 Buddhist Crisis brought US Cable 243 and Diem’s overthrow by generals in"
+          },
+          {
+            "hint": "Thich Quang Duc",
+            "bullet": "Thich Quang Duc -> In May 1963, Diem’s troops fired on unarmed Buddhists in Hue during the 1963"
+          },
+          {
+            "hint": "Cable 243",
+            "bullet": "Cable 243 -> Weeks later, elderly monk Thich Quang Duc burned himself to death in Saigon while"
+          },
+          {
+            "hint": "2 November 1963",
+            "bullet": "2 November 1963 -> On 2 November 1963, Saigon generals carried out Diem’s overthrow and killed both brothers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The August 1964 Gulf of -> What happened in the Gulf of Tonkin in August 1964?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Kennedy’s Advisers and Strategic Hamlets to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within 1961–1965 and link 1963 Buddhist Crisis clearly to wider Cold War tension",
+        "prose_hash": "2cf678c9f2",
+        "prose_fp": "b1e43292",
+        "question_hash": "f21b7f03b5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Lyndon B. Johnson",
+            "bullet": "Lyndon B. Johnson -> An unverified August 1964 radar clash in the Gulf of Tonkin gave Johnson reason"
+          },
+          {
+            "hint": "USS Maddox",
+            "bullet": "USS Maddox -> Taking office after Kennedy’s death, President Lyndon B"
+          },
+          {
+            "hint": "Gulf of Tonkin",
+            "bullet": "Gulf of Tonkin -> Johnson vowed he would not lose Vietnam"
+          },
+          {
+            "hint": "never took place",
+            "bullet": "never took place -> Even with doubts on board, Johnson told Congress the US Navy faced clear open-sea"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Gulf of Tonkin Resolution -> Why was the 1964 Gulf of Tonkin Resolution a turning point?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from The 1963 Buddhist Crisis and to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within 1961–1965 and link Lyndon B. Johnson clearly to wider Cold War tension",
+        "prose_hash": "d197f5391c",
+        "prose_fp": "1538c5f2",
+        "question_hash": "6bbc760d1f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "7 August 1964",
+            "bullet": "7 August 1964 -> Passed 88–2 in the Senate, the 1964 Gulf of Tonkin Resolution gave LBJ blank-cheque"
+          },
+          {
+            "hint": "Gulf of Tonkin Resolution",
+            "bullet": "Gulf of Tonkin Resolution -> Running against hawk Barry Goldwater in 1964, Johnson asked Congress for broad war powers"
+          },
+          {
+            "hint": "all necessary measures",
+            "bullet": "all necessary measures -> On 7 August 1964, the House backed the Gulf of Tonkin Resolution unanimously and"
+          },
+          {
+            "hint": "John F. Kennedy",
+            "bullet": "John F. Kennedy -> Without formally declaring war, Johnson held a blank cheque to widen US fighting"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Rolling Thunder and Da Nang -> How did US forces escalate sharply at Da Nang in March 1965?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from The August 1964 Gulf of to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within 1961–1965 and link 7 August 1964 clearly to wider Cold War tension",
+        "prose_hash": "17af9bc5ac",
+        "prose_fp": "5ee56f98",
+        "question_hash": "a2df1867af"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Operation Rolling Thunder",
+            "bullet": "Operation Rolling Thunder -> March 1965 began Operation Rolling Thunder and the landing of US combat Marines at"
+          },
+          {
+            "hint": "8 March 1965",
+            "bullet": "8 March 1965 -> In February 1965, Vietcong sappers hit a US base at Pleiku as Saigon neared"
+          },
+          {
+            "hint": "Marines",
+            "bullet": "Marines -> Johnson launched Operation Rolling Thunder in March 1965, beginning three and a half years"
+          },
+          {
+            "hint": "Da Nang",
+            "bullet": "Da Nang -> By year’s end 184,000 US troops were fighting, peaking at 536,000 in 1968"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 2.3",
+            "bullet": "KT 2.3 -> Why did overwhelming US firepower fail to defeat Vietcong guerrilla warfare?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from The Gulf of Tonkin Resolution to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within 1961–1965 and link Operation Rolling Thunder clearly to wider Cold War tension",
+        "prose_hash": "37088c207b",
+        "prose_fp": "fa8204a1",
+        "question_hash": "e634cec2f0"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Vietcong",
+            "bullet": "Vietcong -> Vietcong guerrillas wore no uniforms and used booby traps and Cu Chi tunnels to"
+          },
+          {
+            "hint": "guerrilla war",
+            "bullet": "guerrilla war -> Outgunned by jets and choppers, the Vietcong fought a patient guerrilla war"
+          },
+          {
+            "hint": "booby traps",
+            "bullet": "booby traps -> Fighters wore everyday peasant black clothes, struck patrols swiftly at night, and melted back"
+          },
+          {
+            "hint": "Cu Chi tunnels",
+            "bullet": "Cu Chi tunnels -> Outside Saigon, the deep Cu Chi tunnels held bunk rooms, workshops and clinics safe"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Peasant Support and the Ho -> Why could US bombs never close the Ho Chi Minh Trail?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from 1965–1968 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within 1965–1968 and link Vietcong clearly to wider Cold War tension",
+        "prose_hash": "37c1e7f1f1",
+        "prose_fp": "31da6a68",
+        "question_hash": "0719e0f1fe"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "peasant support",
+            "bullet": "peasant support -> Peasant support and bicycle convoys defied US bombs to keep the Ho Chi Minh"
+          },
+          {
+            "hint": "Ho Chi Minh Trail",
+            "bullet": "Ho Chi Minh Trail -> Vietcong fighters obeyed strict rules of village respect, helping plant rice while targeting Saigon"
+          },
+          {
+            "hint": "bicycles",
+            "bullet": "bicycles -> Ho Chi Minh called fighters fish in the sea of peasant support, gaining food"
+          },
+          {
+            "hint": "Guerrilla warfare",
+            "bullet": "Guerrilla warfare -> Pushing heavy Soviet guns and Chinese rice on tough bicycles, young crews repaired bombed"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Search and Destroy and Zippo -> Why did Search and Destroy anger South Vietnamese civilians?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Vietcong Guerrilla Warfare and Tunnels to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within 1965–1968 and link peasant support clearly to wider Cold War tension",
+        "prose_hash": "b4ac573ef2",
+        "prose_fp": "08dfb1e5",
+        "question_hash": "a89e1c64ed"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "General William Westmoreland",
+            "bullet": "General William Westmoreland -> Search and Destroy sweeps chased body counts but burned huts in Zippo raids, angering"
+          },
+          {
+            "hint": "body counts",
+            "bullet": "body counts -> US commander General William Westmoreland measured war gains through enemy body counts"
+          },
+          {
+            "hint": "Search and Destroy",
+            "bullet": "Search and Destroy -> Fleets of Huey choppers dropped troops onto suspected South Vietnamese hamlets in fast Search"
+          },
+          {
+            "hint": "Zippo raids",
+            "bullet": "Zippo raids -> Around twenty-five thousand civilians died each year, driving grieving South Vietnamese villagers straight to"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Rolling Thunder, Napalm and Agent -> Why did Rolling Thunder, napalm and Agent Orange fail?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from Peasant Support and the Ho to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within 1965–1968 and link General William Westmoreland clearly to wider Cold War tension",
+        "prose_hash": "500c8830b1",
+        "prose_fp": "75bdd8c9",
+        "question_hash": "6c2903999e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Operation Rolling Thunder",
+            "bullet": "Operation Rolling Thunder -> Operation Rolling Thunder plus chemical weapons like napalm and Agent Orange ruined crops without"
+          },
+          {
+            "hint": "chemical weapons",
+            "bullet": "chemical weapons -> In Operation Rolling Thunder, US bombers dropped more explosive tonnage on Vietnam than Allies"
+          },
+          {
+            "hint": "napalm",
+            "bullet": "napalm -> Yet rural North Vietnam lacked big factories to wreck, and raids stiffened popular defiance"
+          },
+          {
+            "hint": "Agent Orange",
+            "bullet": "Agent Orange -> Chemicals ruined crops and caused cancers without beating the NLF"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Dr Đặng Thùy Trâm and -> What does Dr Đặng Thùy Trâm’s diary show about wartime resolve?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from Search and Destroy and Zippo to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within 1965–1968 and link Operation Rolling Thunder clearly to wider Cold War tension",
+        "prose_hash": "6553f389bc",
+        "prose_fp": "a2003044",
+        "question_hash": "310e2b39ea"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Dr Đặng Thùy Trâm",
+            "bullet": "Dr Đặng Thùy Trâm -> Dr Đặng Thùy Trâm’s wartime field diary shows lived medical and civilian experience and"
+          },
+          {
+            "hint": "wartime field diary",
+            "bullet": "wartime field diary -> Twenty-five-year-old Hanoi doctor Dr Đặng Thùy Trâm ran a hidden jungle clinic in Quang"
+          },
+          {
+            "hint": "Guerrilla warfare",
+            "bullet": "Guerrilla warfare -> Her story shows lived medical and civilian experience along the trail"
+          },
+          {
+            "hint": "Cu Chi tunnels",
+            "bullet": "Cu Chi tunnels -> Preserved after 1970 by a US translator, her notebooks show deep Vietnamese courage that"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 2.4",
+            "bullet": "KT 2.4 -> Why did the 1968 Tet Offensive and My Lai Massacre shatter US belief"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from Rolling Thunder, Napalm and Agent to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within 1965–1968 and link Dr Đặng Thùy Trâm clearly to wider Cold War tension",
+        "prose_hash": "e8d94a34a2",
+        "prose_fp": "cd2e1c1f",
+        "question_hash": "f79ac24a80"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "31 January 1968",
+            "bullet": "31 January 1968 -> On 31 January 1968 the Tet Offensive saw 70,000 fighters hit 100+ towns including"
+          },
+          {
+            "hint": "Tet Offensive",
+            "bullet": "Tet Offensive -> US hopes vanished before dawn on 31 January 1968"
+          },
+          {
+            "hint": "US Embassy",
+            "bullet": "US Embassy -> Breaking the lunar New Year truce, 70,000 Vietcong and North Vietnamese troops launched the"
+          },
+          {
+            "hint": "Hue",
+            "bullet": "Hue -> Farther north in ancient Hue, communist troops held the old citadel for twenty-five brutal"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Heavy Vietcong Losses Yet Media -> Why did the Tet Offensive shock the USA despite NLF losses?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from 1968–1969 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within 1968–1969 and link 31 January 1968 clearly to wider Cold War tension",
+        "prose_hash": "1c80a13e44",
+        "prose_fp": "cb7a87f9",
+        "question_hash": "ea1f48f7d3"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Tet Offensive",
+            "bullet": "Tet Offensive -> Despite 40,000 heavy Vietcong losses, Tet Offensive TV scenes exposed a huge US credibility"
+          },
+          {
+            "hint": "Vietcong",
+            "bullet": "Vietcong -> In combat terms, the Tet Offensive brought heavy Vietcong losses with no southern mass"
+          },
+          {
+            "hint": "40,000",
+            "bullet": "40,000 -> Combined US and ARVN troops killed roughly 40,000 NLF fighters, forcing Hanoi’s army to"
+          },
+          {
+            "hint": "credibility gap",
+            "bullet": "credibility gap -> After Westmoreland had promised victory was near, seeing guerrillas inside Saigon’s US Embassy blew"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Walter Cronkite and Johnson Steps -> How did Walter Cronkite and 1968 pressure change Johnson’s rule?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Surprise Attacks Across South Vietnam to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within 1968–1969 and link Tet Offensive clearly to wider Cold War tension",
+        "prose_hash": "f727cfe278",
+        "prose_fp": "05dc2bf5",
+        "question_hash": "0c52a1db95"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Walter Cronkite",
+            "bullet": "Walter Cronkite -> Walter Cronkite called a stalemate; Johnson’s March 1968 decision ended his re-election bid and"
+          },
+          {
+            "hint": "31 March 1968",
+            "bullet": "31 March 1968 -> Visiting ruined Hue, trusted CBS TV anchor Walter Cronkite broadcast on 27 February 1968"
+          },
+          {
+            "hint": "re-election",
+            "bullet": "re-election -> Watching him, President Johnson sighed, “If I’ve lost Cronkite, I’ve lost Middle America.” Facing"
+          },
+          {
+            "hint": "Tet Offensive",
+            "bullet": "Tet Offensive -> He announced the opening of peace talks, trimmed northern air raids, and gave his"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Tragedy at My Lai on -> What happened at the village of My Lai in March 1968?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from Heavy Vietcong Losses Yet Media to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within 1968–1969 and link Walter Cronkite clearly to wider Cold War tension",
+        "prose_hash": "1fd1ab5c48",
+        "prose_fp": "0aa0799b",
+        "question_hash": "a0a0a89415"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "16 March 1968",
+            "bullet": "16 March 1968 -> On 16 March 1968, Charlie Company under Lieutenant William Calley murdered 500 civilians at"
+          },
+          {
+            "hint": "My Lai",
+            "bullet": "My Lai -> Just before Johnson’s speech, on 16 March 1968, US Charlie Company entered the hamlet"
+          },
+          {
+            "hint": "Lieutenant William Calley",
+            "bullet": "Lieutenant William Calley -> Exhausted by hidden mines and told everyone inside was an enemy, troops found only"
+          },
+          {
+            "hint": "500 unarmed civilians",
+            "bullet": "500 unarmed civilians -> Troops shot roughly 500 unarmed civilians dead without taking a single enemy shot in"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Hugh Thompson’s Rescue and 1969 -> How did Hugh Thompson stop My Lai and how was it exposed?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from Walter Cronkite and Johnson Steps to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within 1968–1969 and link 16 March 1968 clearly to wider Cold War tension",
+        "prose_hash": "0087f92ecb",
+        "prose_fp": "6205115b",
+        "question_hash": "94bda874c9"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Warrant Officer Hugh Thompson",
+            "bullet": "Warrant Officer Hugh Thompson -> Warrant Officer Hugh Thompson’s rescue saved survivors at My Lai before Ridenhour and Hersh’s"
+          },
+          {
+            "hint": "rescue",
+            "bullet": "rescue -> Flying overhead at My Lai, US chopper pilot Warrant Officer Hugh Thompson saw ditches"
+          },
+          {
+            "hint": "Ronald Ridenhour",
+            "bullet": "Ronald Ridenhour -> Setting his aircraft down between trapped villagers and US troops, Thompson ordered his gunner"
+          },
+          {
+            "hint": "Seymour Hersh",
+            "bullet": "Seymour Hersh -> Journalist Seymour Hersh broke the cover-up in November 1969’s exposure; Calley was later convicted"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 3.1",
+            "bullet": "KT 3.1 -> Why did President Nixon widen the war into Cambodia and Laos while withdrawing"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from Tragedy at My Lai on to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within 1968–1969 and link Warrant Officer Hugh Thompson clearly to wider Cold War tension",
+        "prose_hash": "050f98e299",
+        "prose_fp": "efc13ffc",
+        "question_hash": "bf3c632943"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Richard Nixon",
+            "bullet": "Richard Nixon -> Nixon and Kissinger sought “Peace with Honour” by holding South Vietnam while pulling US"
+          },
+          {
+            "hint": "Henry Kissinger",
+            "bullet": "Henry Kissinger -> In November 1968, Richard Nixon won the presidency promising “Peace with Honour” in Vietnam"
+          },
+          {
+            "hint": "Nixon Doctrine",
+            "bullet": "Nixon Doctrine -> Aided by adviser Henry Kissinger, Nixon refused a sudden pullout that might hurt US"
+          },
+          {
+            "hint": "Vietnamisation",
+            "bullet": "Vietnamisation -> Behind the scenes, Kissinger held secret Paris talks with North Vietnam’s Le Duc Tho"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Vietnamisation: Drawdown and ARVN Buildup -> How did Vietnamisation change US troop numbers and ARVN?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from 1969–1972 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within 1969–1972 and link Richard Nixon clearly to wider Cold War tension",
+        "prose_hash": "5aca87780e",
+        "prose_fp": "0ca73b9c",
+        "question_hash": "70ac9843dd"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "policy of Vietnamisation",
+            "bullet": "policy of Vietnamisation -> The policy of Vietnamisation cut US troops under 30,000 by 1972 while leaving ARVN"
+          },
+          {
+            "hint": "ARVN",
+            "bullet": "ARVN -> Nixon and Kissinger launched their policy of Vietnamisation: steadily pulling US troops home while"
+          },
+          {
+            "hint": "Vietnamisation",
+            "bullet": "Vietnamisation -> US troop levels fell sharply from 536,000 in 1968 to under 30,000 by late"
+          },
+          {
+            "hint": "Peace with Honour",
+            "bullet": "Peace with Honour -> Remaining US soldiers grew bitter and refused risky patrols since nobody wished to die"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Secret Bombing of Cambodia -> Why did Nixon bomb Cambodia in secret from 1969?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Nixon, Kissinger and Peace With to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within 1969–1972 and link policy of Vietnamisation clearly to wider Cold War tension",
+        "prose_hash": "fd36285033",
+        "prose_fp": "7297941b",
+        "question_hash": "d3ea154001"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Cambodia",
+            "bullet": "Cambodia -> Secret 1969 Operation Menu bombing hit Cambodia with 110,000 tons and strengthened the Khmer"
+          },
+          {
+            "hint": "Operation Menu",
+            "bullet": "Operation Menu -> Even as Nixon brought US troops home, he used secret bombing to scare Hanoi"
+          },
+          {
+            "hint": "Khmer Rouge",
+            "bullet": "Khmer Rouge -> Believing Vietcong bases hid inside neutral Cambodia, Nixon approved Operation Menu in March 1969"
+          },
+          {
+            "hint": "Vietnamisation",
+            "bullet": "Vietnamisation -> Rather than sealing the border, bombing tore Cambodia apart and drove peasants towards Pol"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Invasions of Cambodia and Laos -> Why did the 1970 Cambodia and 1971 Laos incursions fail?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from Vietnamisation: Drawdown and ARVN Buildup to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within 1969–1972 and link Cambodia clearly to wider Cold War tension",
+        "prose_hash": "349488b44c",
+        "prose_fp": "ee56e161",
+        "question_hash": "1b90275190"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Cambodia",
+            "bullet": "Cambodia -> The 1970 Cambodia and 1971 Laos incursions failed as ARVN retreated in panic"
+          },
+          {
+            "hint": "expanding the war into",
+            "bullet": "expanding the war into -> In April 1970, Nixon stunned TV viewers by sending US and ARVN troops into"
+          },
+          {
+            "hint": "1971 Laos incursions",
+            "bullet": "1971 Laos incursions -> Furious strikes erupted at US colleges right away, ending in shootings at Kent State"
+          },
+          {
+            "hint": "Vietnamisation",
+            "bullet": "Vietnamisation -> Without US infantry beside them, ARVN divisions suffered heavy losses and fled in panic"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Madman Theory, China, USSR and -> How did 1972 diplomacy and Linebacker bombing force talks?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from Secret Bombing of Cambodia to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within 1969–1972 and link Cambodia clearly to wider Cold War tension",
+        "prose_hash": "c9c6384d92",
+        "prose_fp": "305a6af6",
+        "question_hash": "a70e21fe57"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Madman Theory",
+            "bullet": "Madman Theory -> Diplomacy with China and the USSR plus 1972 Christmas Bombing forced Hanoi back to"
+          },
+          {
+            "hint": "diplomacy with China",
+            "bullet": "diplomacy with China -> Nixon practised Madman Theory, letting Hanoi wonder if he might strike with extreme force"
+          },
+          {
+            "hint": "USSR",
+            "bullet": "USSR -> In 1972, Nixon used the split between Beijing and Moscow via summit diplomacy with"
+          },
+          {
+            "hint": "1972 Easter Offensive",
+            "bullet": "1972 Easter Offensive -> After talks stalled again, eleven days of fierce Linebacker II Christmas Bombing struck Hanoi"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 3.2",
+            "bullet": "KT 3.2 -> How deeply did media coverage and anti-war protests weaken the US war effort?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from Invasions of Cambodia and Laos to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within 1969–1972 and link Madman Theory clearly to wider Cold War tension",
+        "prose_hash": "b32be81346",
+        "prose_fp": "bfcc680d",
+        "question_hash": "ead281dc5d"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "television",
+            "bullet": "television -> Uncensored TV living-room war clips and sharp criticism from the Fulbright Hearings shook US"
+          },
+          {
+            "hint": "living-room war",
+            "bullet": "living-room war -> Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers"
+          },
+          {
+            "hint": "J. William Fulbright",
+            "bullet": "J. William Fulbright -> Nightly television news turned Vietnam into a shocking living-room war inside family homes"
+          },
+          {
+            "hint": "Fulbright Hearings",
+            "bullet": "Fulbright Hearings -> Soon scarred veterans in Vietnam Veterans Against the War threw back medals on Capitol"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Draft Inequality, Civil Rights and -> Why did the US draft spark protest from students and Black youth?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from 1965–1971 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within 1965–1971 and link television clearly to wider Cold War tension",
+        "prose_hash": "9441cec4e2",
+        "prose_fp": "748e8ea0",
+        "question_hash": "5aecbedf67"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "draft inequality",
+            "bullet": "draft inequality -> Opposition to the war surged over draft inequality hitting Black youth and sparking Muhammad"
+          },
+          {
+            "hint": "Black youth",
+            "bullet": "Black youth -> Opposition to the war grew fierce over draft inequality"
+          },
+          {
+            "hint": "Muhammad Ali",
+            "bullet": "Muhammad Ali -> College rules let wealthier students skip the call-up, while working-class and Black youth fought"
+          },
+          {
+            "hint": "Martin Luther King Jr",
+            "bullet": "Martin Luther King Jr -> Student marches spread coast to coast as over 50,000 youths fled to Canada"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Kent State University Shootings -> What happened at Kent State University on 4 May 1970?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Television and the Fulbright Hearings to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within 1965–1971 and link draft inequality clearly to wider Cold War tension",
+        "prose_hash": "2f111e2478",
+        "prose_fp": "a9c03151",
+        "question_hash": "5bd59ec66e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Kent State University",
+            "bullet": "Kent State University -> On 4 May 1970 the Kent State University shootings by National Guardsmen killed four"
+          },
+          {
+            "hint": "National Guard",
+            "bullet": "National Guard -> Angered by Nixon’s April 1970 Cambodia raid, student strikes closed four hundred colleges across"
+          },
+          {
+            "hint": "4 May 1970",
+            "bullet": "4 May 1970 -> After protesters torched the training hut at Ohio’s Kent State University, the state governor"
+          },
+          {
+            "hint": "shootings",
+            "bullet": "shootings -> The Kent State University shootings killed four unarmed students and wounded nine, shocking the"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Pentagon Papers Expose Decades -> Why did the 1971 Pentagon Papers shock US voters?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from Draft Inequality, Civil Rights and to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within 1965–1971 and link Kent State University clearly to wider Cold War tension",
+        "prose_hash": "20b624a0e4",
+        "prose_fp": "e4d686a3",
+        "question_hash": "14a94cd8bb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Daniel Ellsberg",
+            "bullet": "Daniel Ellsberg -> Daniel Ellsberg’s 1971 Pentagon Papers proved official deceit, leading Congress to cancel Tonkin"
+          },
+          {
+            "hint": "Pentagon Papers",
+            "bullet": "Pentagon Papers -> Trust cracked deeper in June 1971 when analyst Daniel Ellsberg leaked a secret forty-seven-volume"
+          },
+          {
+            "hint": "Living-room war",
+            "bullet": "Living-room war -> Called the Pentagon Papers, these files proved four presidents had secretly planned wider fighting"
+          },
+          {
+            "hint": "Fulbright Hearings",
+            "bullet": "Fulbright Hearings -> Proven deceit over Tonkin and Diem led Congress to scrap the 1964 Gulf of"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The Silent Majority Divide -> How well did Nixon’s Silent Majority counter protests?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from Kent State University Shootings to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within 1965–1971 and link Daniel Ellsberg clearly to wider Cold War tension",
+        "prose_hash": "28f6c74206",
+        "prose_fp": "d313c35e",
+        "question_hash": "a2e0ce8b59"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Silent Majority",
+            "bullet": "Silent Majority -> Nixon’s Silent Majority swept 1972, yet protests and media stopped Congress backing fresh war"
+          },
+          {
+            "hint": "Hard Hat",
+            "bullet": "Hard Hat -> Not all voters cheered campus strikes"
+          },
+          {
+            "hint": "Living-room war",
+            "bullet": "Living-room war -> Many blue-collar families grew angry when small militant groups waved Vietcong flags or insulted"
+          },
+          {
+            "hint": "Fulbright Hearings",
+            "bullet": "Fulbright Hearings -> Nixon’s landslide 1972 re-election showed opposition to the war split Americans deeply without forcing"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 3.3",
+            "bullet": "KT 3.3 -> Why did South Vietnam collapse so rapidly after the 1973 Paris Peace Accords?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from The Pentagon Papers Expose Decades to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within 1965–1971 and link Silent Majority clearly to wider Cold War tension",
+        "prose_hash": "63266a063d",
+        "prose_fp": "6633c6ac",
+        "question_hash": "68ba174cfa"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Le Duc Tho",
+            "bullet": "Le Duc Tho -> Signed 27 Jan 1973 by Kissinger, Le Duc Tho and Nguyễn Thị Bình, the"
+          },
+          {
+            "hint": "Nguyễn Thị Bình",
+            "bullet": "Nguyễn Thị Bình -> After Linebacker II bombing, Henry Kissinger, Hanoi’s Le Duc Tho, and southern diplomat Nguyễn"
+          },
+          {
+            "hint": "Paris Peace Accords",
+            "bullet": "Paris Peace Accords -> Saigon chief Nguyen Van Thieu signed only after Nixon secretly promised renewed bombing if"
+          },
+          {
+            "hint": "27 January 1973",
+            "bullet": "27 January 1973 -> Critically, over 100,000 North Vietnamese soldiers stayed inside South Vietnam"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Withdrawal of US Forces and -> How did direct US combat involvement end in March 1973?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from 1973–1975 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within 1973–1975 and link Le Duc Tho clearly to wider Cold War tension",
+        "prose_hash": "926a6ebbac",
+        "prose_fp": "7b563f58",
+        "question_hash": "9c01ad4cc0"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "withdrawal of US forces",
+            "bullet": "withdrawal of US forces -> The withdrawal of US forces ended on 29 March 1973 as Operation Homecoming freed"
+          },
+          {
+            "hint": "29 March 1973",
+            "bullet": "29 March 1973 -> Following the treaty, bases shut down and the full withdrawal of US forces finished"
+          },
+          {
+            "hint": "Operation Homecoming",
+            "bullet": "Operation Homecoming -> Only a tiny Marine embassy guard remained"
+          },
+          {
+            "hint": "ARVN",
+            "bullet": "ARVN -> To most US families, Vietnam seemed finished—leaving ARVN completely alone"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Watergate and Congress Cuts the -> Why could the US not rescue South Vietnam in 1973–1975?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Four-Party Peace Signing in Paris to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within 1973–1975 and link withdrawal of US forces clearly to wider Cold War tension",
+        "prose_hash": "50ee14296c",
+        "prose_fp": "d17be46e",
+        "question_hash": "b50c5d4571"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Watergate scandal",
+            "bullet": "Watergate scandal -> Watergate toppled Nixon while the 1973 War Powers Act began cutting US aid to"
+          },
+          {
+            "hint": "Gerald Ford",
+            "bullet": "Gerald Ford -> Any secret Nixon pledge to resume air strikes soon collapsed under the Watergate scandal"
+          },
+          {
+            "hint": "1973 War Powers Act",
+            "bullet": "1973 War Powers Act -> Disgraced by White House cover-ups, Nixon quit in August 1974 and Gerald Ford took"
+          },
+          {
+            "hint": "cutting US aid",
+            "bullet": "cutting US aid -> Congress began cutting US aid to South Vietnam through 1975 too, starving ARVN of"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The 1975 North Vietnamese Spring -> Why did ARVN collapse inside eight weeks in spring 1975?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from Withdrawal of US Forces and to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within 1973–1975 and link Watergate scandal clearly to wider Cold War tension",
+        "prose_hash": "286c082b87",
+        "prose_fp": "2583163e",
+        "question_hash": "560a999b3a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "1975 Spring Offensive",
+            "bullet": "1975 Spring Offensive -> Seeing zero US strikes after Phuoc Long, Hanoi’s March 1975 Spring Offensive crushed ARVN"
+          },
+          {
+            "hint": "Paris Peace Accords",
+            "bullet": "Paris Peace Accords -> Testing Washington’s nerve after Nixon quit, North Vietnamese general Van Tien Dung seized Phuoc"
+          },
+          {
+            "hint": "Le Duc Tho",
+            "bullet": "Le Duc Tho -> Seeing Washington would stay out, Hanoi launched its full 1975 Spring Offensive in March"
+          },
+          {
+            "hint": "Nguyễn Thị Bình",
+            "bullet": "Nguyễn Thị Bình -> Northern tanks swept through Hue and Da Nang as troops and families poured southwards"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Operation Frequent Wind and Fall -> What happened during the April 1975 Fall of Saigon?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from Watergate and Congress Cuts the to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within 1973–1975 and link 1975 Spring Offensive clearly to wider Cold War tension",
+        "prose_hash": "dfb6a7c1db",
+        "prose_fp": "feaa1ab9",
+        "question_hash": "f8cd45f361"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Operation Frequent Wind",
+            "bullet": "Operation Frequent Wind -> Operation Frequent Wind evacuated 7,000+ before NVA tanks sealed the Fall of Saigon on"
+          },
+          {
+            "hint": "30 April 1975",
+            "bullet": "30 April 1975 -> As northern shells hit Saigon’s airport, US aircrews launched Operation Frequent Wind on 29"
+          },
+          {
+            "hint": "Fall of Saigon",
+            "bullet": "Fall of Saigon -> Over eighteen frantic hours, choppers lifted seven thousand Americans and threatened South Vietnamese out"
+          },
+          {
+            "hint": "Paris Peace Accords",
+            "bullet": "Paris Peace Accords -> Renamed Ho Chi Minh City, Vietnam united under communist rule after thirty years of"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Next KT 3.4",
+            "bullet": "KT 3.4 -> Why was the world’s mightiest superpower unable to win in Vietnam between 1954"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from The 1975 North Vietnamese Spring to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within 1973–1975 and link Operation Frequent Wind clearly to wider Cold War tension",
+        "prose_hash": "5b721ee53b",
+        "prose_fp": "093d544b",
+        "question_hash": "97eb2aaf46"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "nationalist commitment",
+            "bullet": "nationalist commitment -> Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours"
+          },
+          {
+            "hint": "Chinese supplies",
+            "bullet": "Chinese supplies -> For Washington, Vietnam was a limited Cold War test; for Ho Chi Minh, Giap"
+          },
+          {
+            "hint": "Vietcong guerrilla tactics",
+            "bullet": "Vietcong guerrilla tactics -> Whereas US troops went home after 12-month tours, Vietnamese fighters stayed for decades"
+          },
+          {
+            "hint": "Nationalist revolution",
+            "bullet": "Nationalist revolution -> Both the Soviet Union and Chinese supplies sent missiles, radar, artillery, rifles and rice"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Flawed US Tactics and Fragile -> How did US tactics and weak South Vietnamese allies reinforce failure?"
+          },
+          {
+            "hint": "AQA Paper 1B",
+            "bullet": "Anchor exact names and dates from 1954–1975 for top exam marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CRISIS TRIGGER",
+            "stem": "Triggered by ____________, policymakers in Washington"
+          },
+          {
+            "badge": "TACTICAL SHIFT",
+            "stem": "By pairing ____________ with ____________, local forces"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ undermined public trust by"
+          }
+        ],
+        "watch_out": "Keep within 1954–1975 and link nationalist commitment clearly to wider Cold War tension",
+        "prose_hash": "c25f02cb39",
+        "prose_fp": "4744058b",
+        "question_hash": "c3674be068"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Search and Destroy",
+            "bullet": "Search and Destroy -> US tactical weaknesses and corruption of South Vietnamese regimes and ARVN drove villagers away"
+          },
+          {
+            "hint": "napalm",
+            "bullet": "napalm -> US tactical weaknesses tried to solve a political war through raw firepower"
+          },
+          {
+            "hint": "Agent Orange",
+            "bullet": "Agent Orange -> Search and Destroy body counts, burned huts, napalm, Agent Orange and atrocities like My"
+          },
+          {
+            "hint": "My Lai",
+            "bullet": "My Lai -> Nepotism and high ARVN desertion meant Saigon allies struggled to hold villages once foreign"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Media Opposition, Protests and Economic -> How did US TV, protest and cost weaken the war effort?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Links from Vietcong Willpower and Communist Backing to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A central flaw of ____________ was ____________, which"
+          },
+          {
+            "badge": "BATTLEFIELD TEST",
+            "stem": "Faced with ____________, commanders responded by"
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "For ordinary villagers and soldiers, ____________ meant"
+          }
+        ],
+        "watch_out": "Keep within 1954–1975 and link Search and Destroy clearly to wider Cold War tension",
+        "prose_hash": "4d15d4842a",
+        "prose_fp": "46163df6",
+        "question_hash": "d08fc8093d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "$168 billion",
+            "bullet": "$168 billion -> Alongside US media opposition, $168 billion cost, Kent State and Pentagon Papers stripped Congress’s"
+          },
+          {
+            "hint": "Kent State",
+            "bullet": "Kent State -> Fighting Vietnam drained $168 billion from the US budget, driving inflation while starving home"
+          },
+          {
+            "hint": "opposition",
+            "bullet": "opposition -> Unfair draft rules stirred fierce anger from civil rights voices, Muhammad Ali and student"
+          },
+          {
+            "hint": "Pentagon Papers",
+            "bullet": "Pentagon Papers -> By 1973, Congress stripped the White House war cheque"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Weighing the Main Factors for -> Which factor best explains why US policy failed in Vietnam?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Links from Flawed US Tactics and Fragile to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Confronted with ____________, US presidents gambled on"
+          },
+          {
+            "badge": "LINKED FACTORS",
+            "stem": "Connecting ____________ directly to ____________ explains why"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Keep within 1954–1975 and link $168 billion clearly to wider Cold War tension",
+        "prose_hash": "23cb9ec111",
+        "prose_fp": "0d3a062d",
+        "question_hash": "135fe9595e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Vietnamese nationalist revolution",
+            "bullet": "Vietnamese nationalist revolution -> Weighing causes shows US leaders misread a nationalist revolution, locking corrupt Saigon onto flawed"
+          },
+          {
+            "hint": "Nationalist revolution",
+            "bullet": "Nationalist revolution -> Historians weigh how all these causes locked together"
+          },
+          {
+            "hint": "Attrition",
+            "bullet": "Attrition -> Protests at home only gained force because US forces failed to win inside Vietnam"
+          },
+          {
+            "hint": "ARVN desertion",
+            "bullet": "ARVN desertion -> Backing corrupt regimes with heavy bombs alienated villagers and handed victory to Ho Chi"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Human Legacy and the Vietnam -> What lasting human and political legacy did Vietnam leave?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Links from Media Opposition, Protests and Economic to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, Washington and regional leaders moved to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, armed conflict"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ shifted the balance of war by"
+          }
+        ],
+        "watch_out": "Keep within 1954–1975 and link Vietnamese nationalist revolution clearly to wider Cold War tension",
+        "prose_hash": "5980491082",
+        "prose_fp": "3dad6d99",
+        "question_hash": "9969095dfa"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "2–3 million Indochinese",
+            "bullet": "2–3 million Indochinese -> The human and economic legacy left 2–3 million Indochinese dead, 58,000 US dead, Agent"
+          },
+          {
+            "hint": "boat people",
+            "bullet": "boat people -> Indochina paid a grim human and economic toll: roughly 2–3 million Indochinese people died"
+          },
+          {
+            "hint": "Agent Orange devastation",
+            "bullet": "Agent Orange devastation -> Millions more fled as boat people refugees, while toxic Agent Orange devastation poisoned forests"
+          },
+          {
+            "hint": "58,000",
+            "bullet": "58,000 -> Above all, defeat produced the Vietnam Syndrome —decades of US caution against entering complex"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Course Synthesis",
+            "bullet": "Completes the arc from 1950 Korea through US escalation in Vietnam to April 1975"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Links from Weighing the Main Factors for to show clear causal escalation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Whereas ____________ sought ____________, ____________ instead"
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Once ____________ occurred, containment strategy"
+          },
+          {
+            "badge": "SIGNIFICANCE",
+            "stem": "This proved decisive for ____________ by revealing"
+          }
+        ],
+        "watch_out": "Keep within 1954–1975 and link 2–3 million Indochinese clearly to wider Cold War tension",
+        "prose_hash": "6d479d6491",
+        "prose_fp": "5a97ee3d",
+        "question_hash": "b494c89701"
+      }
+    ]
+  }
+}

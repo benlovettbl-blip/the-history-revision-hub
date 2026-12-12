@@ -40,6 +40,7 @@ const ACCENTS = {
   post_war_britain: '#115e59',
   cold_war: '#991b1b',
   // GCSE (only where the unit JSON colour is missing or too light)
+  aqa_conflict_asia: '#1e3a5f',
   cme_new: '#0c4a6e',
   edexcel_medicine: '#4c1d95',
   eee: '#6b1d2f',

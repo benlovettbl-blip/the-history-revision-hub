@@ -76,6 +76,7 @@ export const OCR_RETRIEVAL_UNITS = [
   { id: 'aqa_conflict_ww1', label: 'AQA WWI', title: 'AQA Paper 1B: Conflict & Tension — The First World War, 1894–1918', bg: '#fef2f2', border: '#fecaca', text: '#7f1d1d' },
   { id: 'aqa_conflict_interwar', label: 'AQA Inter-War', title: 'AQA Paper 1B: Conflict & Tension — The Inter-War Years, 1918–1939', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
   { id: 'aqa_cold_war', label: 'AQA Cold War', title: 'AQA Paper 1B: Conflict & Tension — East and West, 1945–1972', bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8' },
+  { id: 'aqa_conflict_asia', label: 'AQA Conflict Asia', title: 'AQA Paper 1B: Conflict & Tension in Asia, 1950–1975', bg: '#eff6ff', border: '#93c5fd', text: '#1e3a5f' },
   { id: 'aqa_health_people', label: 'AQA Health & People', title: 'AQA Paper 2A: Britain — Health and the People, c1000–Present', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
   { id: 'aqa_power_people', label: 'AQA Power & People', title: 'AQA Paper 2A: Britain — Power and the People, c1170–Present', bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8' },
   { id: 'aqa_elizabethan_england', label: 'AQA Elizabeth', title: 'AQA Paper 2B: Elizabethan England, c1568–1603', bg: '#fdf2f4', border: '#fbcfe8', text: '#6b1d2f' },

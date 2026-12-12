@@ -41,6 +41,7 @@ const STRICT_EXAM_STEM_UNITS = new Set([
   'aqa_germany',
   'aqa_conflict_interwar',
   'aqa_conflict_ww1',
+  'aqa_conflict_asia',
   'aqa_cold_war',
   'aqa_health_people',
   'aqa_elizabethan_england',

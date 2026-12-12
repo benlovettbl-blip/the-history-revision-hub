@@ -72,6 +72,8 @@ export function getCanonicalGcsePaperCode(unitId) {
       return 'AQA Paper 1B (8145/1B/B)';
     case 'aqa_cold_war':
       return 'AQA Paper 1B (8145/1B/C)';
+    case 'aqa_conflict_asia':
+      return 'AQA Paper 1B (8145/1B/D)';
     case 'aqa_health_people':
       return 'AQA Paper 2A (8145/2A/A)';
     case 'aqa_power_people':
@@ -618,7 +620,7 @@ export function initLessonExamPractice(unitId, lesson) {
     const paperCode = q.paperCode || getCanonicalGcsePaperCode(unitId);
 
     const isOcrUnit = String(unitId || '').startsWith('ocr_');
-    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa', 'aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people', 'aqa_power_people'].includes(unitId);
+    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa', 'aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_conflict_asia', 'aqa_health_people', 'aqa_power_people'].includes(unitId);
     const hasSpag =
       isSpagPaper &&
       (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(`${q.type || ''} ${q.marksDisplay || ''}`) ||

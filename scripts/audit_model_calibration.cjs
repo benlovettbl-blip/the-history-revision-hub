@@ -45,6 +45,7 @@ const AQA_UNITS = [
   'aqa_america_opportunity',
   'aqa_conflict_ww1',
   'aqa_conflict_interwar',
+  'aqa_conflict_asia',
   'aqa_cold_war',
   'aqa_health_people',
   'aqa_power_people',

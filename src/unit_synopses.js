@@ -373,6 +373,18 @@ export const unitSynopses = {
       'Prague Spring, Soviet Dissidents & SALT I Détente (1968–72)',
     ],
   },
+  aqa_conflict_asia: {
+    period: '1950 – 1975 (AQA 8145/1B/D)',
+    synopsis:
+      'Trace twenty-five turbulent years of Cold War conflict in East and Southeast Asia—from Korea’s partition along the 38th parallel, UN Resolution 83, the Inchon landings, China’s winter entry at Chosin, Truman’s dismissal of MacArthur, and the 1953 Panmunjom truce to Dien Bien Phu, the 1954 Geneva Accords, Diem’s collapse, the Gulf of Tonkin, Vietcong tunnel warfare versus Operation Rolling Thunder, the 1968 Tet Offensive and My Lai, Nixon’s Vietnamisation and Cambodia incursion, Kent State and the Pentagon Papers, the 1973 Paris Peace Accords, and the 1975 Fall of Saigon.',
+    tags: [
+      'Korea 38th Parallel, Inchon & UN Intervention (1950)',
+      'Chinese Entry, MacArthur Dismissal & 1953 Truce',
+      'Dien Bien Phu, Geneva, Diem & Gulf of Tonkin (1954–65)',
+      'Guerrilla Warfare, Rolling Thunder, Tet & My Lai (1965–68)',
+      'Vietnamisation, Anti-War Protest, Paris Accords & Saigon (1969–75)',
+    ],
+  },
   aqa_health_people: {
     period: 'c1000 – Present (AQA 8145/2A/A)',
     synopsis:
@@ -822,6 +834,8 @@ export const UNIT_HOME_HOOKS = {
     'Trace twelve centuries of migration shaping Britain’s cities, economy, and identity—from Viking York and Huguenot Spitalfields to Irish Liverpool and Bristol’s Bus Boycott. Includes a Historic Environment study of post-war Notting Hill (c1948–c1970).',
   warfare_british_society:
     'Trace eight centuries of war and society—from Falkirk and Agincourt longbows, Cromwell’s New Model Army, Waterloo, Balaclava, and Cardwell’s reforms to the Somme, Conscientious Objectors, and Iraq (2003)—alongside London in the Second World War (1939–45).',
+  aqa_conflict_asia:
+    'Trace twenty-five years of Cold War conflict across Korea and Vietnam—from the 38th parallel, Inchon, Chinese intervention, MacArthur’s dismissal, and Panmunjom through Dien Bien Phu, the Gulf of Tonkin, Vietcong guerrilla war, the Tet Offensive, My Lai, Vietnamisation, Kent State, the Paris Accords, and the 1975 Fall of Saigon.',
   henry_viii_ministers:
     'Investigate how Henry VIII and two common-born chief ministers—Cardinal Wolsey and Thomas Cromwell—rebuilt the English state. Track the Great Matter, the Break with Rome, the Dissolution of the Monasteries, and the Pilgrimage of Grace.',
   richard_and_john:

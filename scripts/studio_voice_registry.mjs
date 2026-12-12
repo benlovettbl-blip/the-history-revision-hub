@@ -266,6 +266,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   aqa_conflict_ww1: 'female_historian',
   aqa_conflict_interwar: 'male_historian',
   aqa_cold_war: 'male_historian',
+  aqa_conflict_asia: 'female_historian',
   aqa_health_people: 'female_historian',
   aqa_elizabethan_england: 'male_historian',
   aqa_norman_england: 'male_historian',
