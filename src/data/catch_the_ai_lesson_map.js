@@ -1200,5 +1200,17 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "aqa_conflict_asia::10": {
     "id": "aqa_ca_paris_saigon_1973_75",
     "label": "Evidence Audit: Did the 1973 Paris Peace Accords Guarantee Lasting Safety for South Vietnam?"
+  },
+  "aqa_migration_empires::0": {
+    "id": "aqa_me_danelaw_878",
+    "label": "Evidence Audit: Were Vikings Purely Violent Monastery Looters After 793?"
+  },
+  "aqa_migration_empires::9": {
+    "id": "aqa_me_1857_india",
+    "label": "Evidence Audit: Was the 1857 Uprising Just a Tiny Mutiny Over Rifle Cartridges?"
+  },
+  "aqa_migration_empires::13": {
+    "id": "aqa_me_windrush_1948",
+    "label": "Evidence Audit: Did Post-1948 Commonwealth Migrants Receive Easy Welcome Without Protesting?"
   }
 };

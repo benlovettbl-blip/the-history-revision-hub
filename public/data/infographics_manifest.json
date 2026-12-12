@@ -11856,5 +11856,343 @@
         "Stage 6 (AQA 8145/1B/D • KT 3.4): KT 3.4 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
       ]
     }
+  ],
+  "aqa_migration_empires": [
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_1",
+      "slug": "aqa_migration_empires_l01_visual_story_sheet",
+      "title": "Vikings, Danelaw and Alfred’s Wessex (c790–954)",
+      "topic": "Vikings, Danelaw and Alfred’s Wessex",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l01_banner_viking_longship.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • c790–954): Coastal Raids and Longships — 793 Lindisfarne raid · Shallow-hulled longships",
+        "Stage 2 (Stage 2 • c790–954): Land Hunger and Conquest — Scarce Nordic farmland · Fertile eastern plains",
+        "Stage 3 (Stage 3 • c790–954): Alfred Survives the Crisis — 878 Athelney retreat · Edington victory",
+        "Stage 4 (Stage 4 • c790–954): The Danelaw and Burhs — Watling Street boundary · Norse law and place-names",
+        "Stage 5 (Stage 5 • c790–954): Jorvik and English Unity — Jorvik Coppergate crafts · North Sea commerce",
+        "Stage 6 (AQA 8145/2A/C • KT 1.1): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_2",
+      "slug": "aqa_migration_empires_l02_visual_story_sheet",
+      "title": "Cnut, Emma and 1066 (1002–1087)",
+      "topic": "Cnut, Emma and 1066",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1002–1087): Cnut and North Sea Empire — Danegeld & 1016 conquest · England, Denmark & Norway",
+        "Stage 2 (Stage 2 • 1002–1087): Emma of Normandy’s Bridge — Married Æthelred & Cnut · Winchester church patron",
+        "Stage 3 (Stage 3 • 1002–1087): 1066: Stamford Bridge to Hastings — Hardrada killed Stamford Bridge · William invades October 1066",
+        "Stage 4 (Stage 4 • 1002–1087): Norman Conquest and French Ties — Harrying of the North · 200 Anglo-Norman barons",
+        "Stage 5 (Stage 5 • 1002–1087): Domesday and New Migrants — 1086 Domesday tax survey · Rouen Jewish financiers",
+        "Stage 6 (AQA 8145/2A/C • KT 1.2): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_3",
+      "slug": "aqa_migration_empires_l03_visual_story_sheet",
+      "title": "The Angevin Empire, Ireland and Losses Under King John (1154–1216)",
+      "topic": "The Angevin Empire, Ireland and Losses Under King",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l03_banner_chateau_gaillard.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1154–1216): Henry II and Angevin Reach — 1154 Henry II crown · Eleanor adds Aquitaine",
+        "Stage 2 (Stage 2 • 1154–1216): Cross-Channel Trade and Finance — English silver funds France · Gascon wine & wool trade",
+        "Stage 3 (Stage 3 • 1154–1216): Anglo-Norman Invasion of Ireland — 1169 Dermot MacMurrough plea · Strongbow marries Aoife",
+        "Stage 4 (Stage 4 • 1154–1216): Loss of Normandy and Bouvines — Philip II outmanoeuvres John · 1204 Château Gaillard falls",
+        "Stage 5 (Stage 5 • 1154–1216): Magna Carta and Looking Inward — Split Channel estates · 1215 Magna Carta limits tax",
+        "Stage 6 (AQA 8145/2A/C • KT 1.3): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_4",
+      "slug": "aqa_migration_empires_l04_visual_story_sheet",
+      "title": "The Hundred Years’ War (1337–1453)",
+      "topic": "The Hundred Years’ War",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l04_banner_agincourt_battle.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1337–1453): Wool Trade, Crécy and Calais — 1337 Aquitaine & wool clash · Edward III claims French crown",
+        "Stage 2 (Stage 2 • 1337–1453): Henry V and Agincourt (1415) — 1415 Harfleur & Agincourt stakes · Mud-trapped French knights",
+        "Stage 3 (Stage 3 • 1337–1453): Joan of Arc and 1453 Defeat — 1429 Joan relieves Orléans · French royal cannons",
+        "Stage 4 (Stage 4 • 1337–1453): Parliament and English Cloth — Commons control war taxes · Flemish weavers migrate here",
+        "Stage 5 (Stage 5 • 1337–1453): Language and English Nationhood — 1362 Statute of Pleading · Chaucer & Henry V English",
+        "Stage 6 (AQA 8145/2A/C • KT 1.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_5",
+      "slug": "aqa_migration_empires_l05_visual_story_sheet",
+      "title": "Piracy, John Hawkins and the Slave Trade (c1550–1750)",
+      "topic": "Piracy, John Hawkins and the Slave Trade",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l05_banner_slave_trade_biard.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • c1550–1750): Piracy and John Hawkins (1562) — Spanish treasure raids · 1562 Hawkins Sierra Leone",
+        "Stage 2 (Stage 2 • c1550–1750): Sugar Settlements in Barbados — 1620s Barbados & 1655 Jamaica · Tobacco replaced by cane sugar",
+        "Stage 3 (Stage 3 • c1550–1750): Middle Passage and Resistance — 1672 Royal African Company · Crowded Middle Passage decks",
+        "Stage 4 (Stage 4 • c1550–1750): Economic Impact on British Ports — Liverpool & Bristol docks · Lloyd’s insurance & banks",
+        "Stage 5 (Stage 5 • c1550–1750): Sugar, Diet and Black Britain — Cheap sweetened tea · Coffee house trade",
+        "Stage 6 (AQA 8145/2A/C • KT 2.1): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_6",
+      "slug": "aqa_migration_empires_l06_visual_story_sheet",
+      "title": "Raleigh, Jamestown and the Pilgrim Fathers (1584–c1750)",
+      "topic": "Raleigh, Jamestown and the Pilgrim Fathers",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l06_banner_mayflower_plymouth_harbor.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1584–c1750): Raleigh and Roanoke’s Failure — 1585 & 1587 Roanoke drops · Short of funds & supplies",
+        "Stage 2 (Stage 2 • 1584–c1750): Jamestown and Chief Powhatan — 1607 Chesapeake swamp site · Powhatan maize & Pocahontas",
+        "Stage 3 (Stage 3 • 1584–c1750): Tobacco and Trade Commodities — 1612 Rolfe sweet tobacco · London tax & tavern boom",
+        "Stage 4 (Stage 4 • 1584–c1750): Pilgrim Fathers and Massachusetts — Puritan religious escape · Mayflower Compact self-rule",
+        "Stage 5 (Stage 5 • 1584–c1750): Indentured Servants to Slavery — 4–7 year fare contracts · High swamp death rates",
+        "Stage 6 (AQA 8145/2A/C • KT 2.2): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_7",
+      "slug": "aqa_migration_empires_l07_visual_story_sheet",
+      "title": "The War of Independence and Loss of the American Colonies (1754–1783)",
+      "topic": "The War of Independence and Loss of the American",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l07_banner_boston_tea_party.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1754–1783): Debt, Stamp Act and Proclamation — 1763 war debt & border line · 1765 Stamp Act taxes",
+        "Stage 2 (Stage 2 • 1754–1783): Boston Outrage and Thomas Paine — 1770 Boston Massacre print · 1773 Boston Tea Party",
+        "Stage 3 (Stage 3 • 1754–1783): Saratoga Brings In France (1777) — 3,000-mile supply gap · 1777 Burgoyne surrender",
+        "Stage 4 (Stage 4 • 1754–1783): Loyalists and Yorktown Defeat (1781) — Dunmore’s Black Loyalists · Iroquois Crown alliance",
+        "Stage 5 (Stage 5 • 1754–1783): 1783 Peace and Empire’s Second Act — 80,000 Loyalists reach Canada · Australia & India turn",
+        "Stage 6 (AQA 8145/2A/C • KT 2.3): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_8",
+      "slug": "aqa_migration_empires_l08_visual_story_sheet",
+      "title": "Huguenots, Ulster Plantations and Highland Clearances (c1600–c1815)",
+      "topic": "Huguenots, Ulster Plantations and Highland",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l08_banner_christ_church_spitalfields.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_08_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • c1600–c1815): 1685 Huguenot Flight to Britain — 1685 Edict of Nantes ended · Louis XIV troop bullying",
+        "Stage 2 (Stage 2 • c1600–c1815): Spitalfields Silk and Finance — Spitalfields silk weavers · Bank of England (1694) ties",
+        "Stage 3 (Stage 3 • c1600–c1815): The Ulster Plantations (1609) — Seized Catholic Gaelic lands · London guilds build Londonderry",
+        "Stage 4 (Stage 4 • c1600–c1815): Culloden Breaks Highland Clans — 1746 Jacobite defeat · Tartan & arms banned",
+        "Stage 5 (Stage 5 • c1600–c1815): Highland Clearances and Sheep — Profitable Cheviot sheep wool · Burned crofts & coastal kelp",
+        "Stage 6 (AQA 8145/2A/C • KT 2.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_9",
+      "slug": "aqa_migration_empires_l09_visual_story_sheet",
+      "title": "The East India Company, Robert Clive and Warren Hastings (1600–1856)",
+      "topic": "The East India Company, Robert Clive and Warren",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l09_banner_fort_william_calcutta.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_09_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1600–1856): East India Company Forts & Sepoys — 1600 charter & 3 forts · Mughal weakness & French clash",
+        "Stage 2 (Stage 2 • 1600–1856): Robert Clive and Plassey (1757) — Bribed Mir Jafar at Plassey · 1765 Diwani tax rights",
+        "Stage 3 (Stage 3 • 1600–1856): Warren Hastings and Nabob Scandals — 1770 Bengal famine & greed · Reformed courts & tolls",
+        "Stage 4 (Stage 4 • 1600–1856): India Act and Subsidiary Alliances — 1784 India Act board · Princes pay British troops",
+        "Stage 5 (Stage 5 • 1600–1856): Economic Shift: Dhaka to Lancashire — Duties crush Bengal cloth · Lancashire cotton floods India",
+        "Stage 6 (AQA 8145/2A/C • KT 3.1): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_10",
+      "slug": "aqa_migration_empires_l10_visual_story_sheet",
+      "title": "Causes, Impact and the British Raj (1848–1900)",
+      "topic": "Causes, Impact and the British Raj",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l10_banner_relief_of_lucknow_1857.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_10_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1848–1900): Dalhousie and Deep Grievances — Doctrine of Lapse grabs Oudh · Missionary conversion fears",
+        "Stage 2 (Stage 2 • 1848–1900): Enfield Cartridges and Meerut (1857) — Cow & pig fat rumour · May 1857 Meerut chains",
+        "Stage 3 (Stage 3 • 1848–1900): Rani Lakshmibai and Bloody War — Rani Lakshmibai & Kanpur · Farmers & princes revolt",
+        "Stage 4 (Stage 4 • 1848–1900): Queen Victoria’s 1858 British Raj — East India Company ended · Victoria promises religious peace",
+        "Stage 5 (Stage 5 • 1848–1900): Railways, Famines and 1885 Congress — Railways carry troops & crops · 1877 famine grain exports",
+        "Stage 6 (AQA 8145/2A/C • KT 3.2): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_11",
+      "slug": "aqa_migration_empires_l11_visual_story_sheet",
+      "title": "Scramble, Cecil Rhodes, the Boer War and Propaganda (c1800–1902)",
+      "topic": "Scramble, Cecil Rhodes, the Boer War and Propaganda",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l11_banner_suez_canal_1869.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_11_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • c1800–1902): Trade, Egypt and Suez (1869–82) — Livingstone trade & faith · 1869 Suez route to India",
+        "Stage 2 (Stage 2 • c1800–1902): Berlin Conference & Scramble (1884) — 1884 Berlin zero Africans · European imperial race",
+        "Stage 3 (Stage 3 • c1800–1902): Cecil Rhodes and South African Gold — Kimberley & Transvaal gold · De Beers & Cape-to-Cairo",
+        "Stage 4 (Stage 4 • c1800–1902): The Boer War (1899–1902) Crisis — Guerrilla Black Week losses · Scorched-earth concentration camps",
+        "Stage 5 (Stage 5 • c1800–1902): Social Darwinism & Propaganda — Pears Soap & 1897 Jubilee · Social Darwinist hierarchy",
+        "Stage 6 (AQA 8145/2A/C • KT 3.3): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_12",
+      "slug": "aqa_migration_empires_l12_visual_story_sheet",
+      "title": "Irish, Jewish, Convict Transportation and Asians in Africa (c1800–1905)",
+      "topic": "Irish, Jewish, Convict Transportation and Asians in",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_12_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • c1800–1905): Rural-to-Urban Shift Inside Britain — Farm machines & enclosures · Mill wages Manchester & Glasgow",
+        "Stage 2 (Stage 2 • c1800–1905): Irish Famine Migration to Ports — 1845 potato blight starvation · Liverpool & Glasgow cellars",
+        "Stage 3 (Stage 3 • c1800–1905): Jewish Refugees and the 1905 Aliens Act — 1881 Russian pogroms · Whitechapel tailoring & charities",
+        "Stage 4 (Stage 4 • c1800–1905): Transportation to Botany Bay (1788) — Lost US convict ports · 162,000 convicts & rebels",
+        "Stage 5 (Stage 5 • c1800–1905): Indentured Indians in East & South Africa — Post-1833 plantation gap · Natal sugar & 1890s Uganda Railway",
+        "Stage 6 (AQA 8145/2A/C • KT 3.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_13",
+      "slug": "aqa_migration_empires_l13_visual_story_sheet",
+      "title": "World Wars, Suez, Gandhi, Nkrumah and Kenyatta (1914–1965)",
+      "topic": "World Wars, Suez, Gandhi, Nkrumah and Kenyatta",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_13_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1914–1965): Two World Wars Bankrupt Empire — Colonial troops defend Britain · 1942 fall of Singapore",
+        "Stage 2 (Stage 2 • 1914–1965): Gandhi and 1947 Indian Partition — Gandhi peaceful Salt March · 1942 Quit India pressure",
+        "Stage 3 (Stage 3 • 1914–1965): The 1956 Suez Humiliation — Nasser takes Suez Canal · Secret Eden invasion plot",
+        "Stage 4 (Stage 4 • 1914–1965): Kwame Nkrumah Wins Freedom in Ghana — Positive Action strikes & rallies · 1951 prison election sweep",
+        "Stage 5 (Stage 5 • 1914–1965): Jomo Kenyatta and Kenya (1963) — White Highlands & Mau Mau · Harsh British camps outcry",
+        "Stage 6 (AQA 8145/2A/C • KT 4.1): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_14",
+      "slug": "aqa_migration_empires_l14_visual_story_sheet",
+      "title": "Windrush, Claudia Jones and Migration from Asia and Africa (1948–1979)",
+      "topic": "Windrush, Claudia Jones and Migration from Asia and",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_14_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1948–1979): Windrush and the 1948 Nationality Act — 1948 British Nationality Act · NHS & bus worker gaps",
+        "Stage 2 (Stage 2 • 1948–1979): Colour Bar and Claudia Jones — Housing colour bar signs · 1958 Gazette newspaper",
+        "Stage 3 (Stage 3 • 1948–1979): Bristol Boycott and Race Laws — Bristol bus colour bar broken · 1962–71 immigration curbs",
+        "Stage 4 (Stage 4 • 1948–1979): South Asians & Idi Amin’s Uganda (1972) — Mill & motor works shifts · 1972 Idi Amin expels Asians",
+        "Stage 5 (Stage 5 • 1948–1979): Jayaben Desai and Equal Status — 1976–78 Grunwick strike · Union support in London",
+        "Stage 6 (AQA 8145/2A/C • KT 4.2): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_15",
+      "slug": "aqa_migration_empires_l15_visual_story_sheet",
+      "title": "The Commonwealth and the Falklands War (1949–1999)",
+      "topic": "The Commonwealth and the Falklands War",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l15_banner_falklands_san_carlos_1982.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_15_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1949–1999): 1949 Declaration Launches Commonwealth — 1949 India Republic rule · Equal voluntary 56-state club",
+        "Stage 2 (Stage 2 • 1949–1999): Apartheid Disputes and Post-Colonial Voice — 1961 South Africa leaves · 1980 Zimbabwe freedom",
+        "Stage 3 (Stage 3 • 1949–1999): Argentina Invades Falklands (April 1982) — Galtieri invades British islands · 1,800 islanders’ wishes",
+        "Stage 4 (Stage 4 • 1949–1999): High-Cost Victory at Sea and Stanley — Belgrano & Exocet ship losses · Marines yomp across peat bogs",
+        "Stage 5 (Stage 5 • 1949–1999): 1983 Election Bounce and 1997 Handover — 1983 Thatcher win & Suez cure · 1997 Hong Kong handed back",
+        "Stage 6 (AQA 8145/2A/C • KT 4.3): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    },
+    {
+      "unit": "aqa_migration_empires",
+      "lessonId": "lesson_16",
+      "slug": "aqa_migration_empires_l16_visual_story_sheet",
+      "title": "Cold War, EU Membership and Modern Migration (1945–Present)",
+      "topic": "Cold War, EU Membership and Modern Migration",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_migration_empires/l16_banner_edward_heath_eec.jpg",
+      "interactiveUrl": "/units/aqa_migration_empires/visual_sheets/lesson_16_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Stage 1 • 1945–Present): WWII Poles to 1973 EEC Entry — 1947 Polish Resettlement · Slow growth & Suez shock",
+        "Stage 2 (Stage 2 • 1945–Present): Fall of Berlin Wall and Maastricht EU — 1989 Berlin Wall falls · 1992 Maastricht creates EU",
+        "Stage 3 (Stage 3 • 1945–Present): Post-2004 European Workers in Britain — Blair skips 7-year curb · Polish skills aid farms & NHS",
+        "Stage 4 (Stage 4 • 1945–Present): Non-European Migrants and Global Crisis — Indian IT & Filipino nurses · Iraq/Syria asylum seekers",
+        "Stage 5 (Stage 5 • 1945–Present): The 2016 Brexit Pivot and Full Arc — Sovereignty & EU law anger · Free movement border fears",
+        "Stage 6 (AQA 8145/2A/C • KT 4.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
+      ]
+    }
   ]
 }
