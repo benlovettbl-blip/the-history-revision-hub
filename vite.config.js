@@ -1487,7 +1487,7 @@ export default defineConfig({
             },
             {
               name: 'core-boot-utils',
-              test: /(?:src[\\/](?:state|storage|extension_registry)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:staff_auth|ios_audio_unlock|source_tour_engine|events|school_config|yield_helper))\.js/,
+              test: /(?:src[\\/](?:state|storage|extension_registry)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:store|staff_auth|ios_audio_unlock|source_tour_engine|events|school_config|yield_helper))\.js/,
               priority: 98,
             },
             {
@@ -1502,7 +1502,7 @@ export default defineConfig({
             },
             {
               name: 'shared-runtime',
-              test: /(?:src[\\/]data[\\/](?:seo_routes|iconic_lesson_visuals|unit_titles)|src[\\/]engine[\\/](?:speech|video_utils|store|assets|share_utils|hero_launchpad|home_renderer)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
+              test: /(?:src[\\/]data[\\/](?:seo_routes|iconic_lesson_visuals|unit_titles)|src[\\/]engine[\\/](?:speech|video_utils|assets|share_utils|hero_launchpad|home_renderer)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
               priority: 95,
             },
             {
