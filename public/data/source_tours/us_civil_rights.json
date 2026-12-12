@@ -1,0 +1,429 @@
+{
+  "unitId": "us_civil_rights",
+  "version": 1,
+  "tours": {
+    "uscr_r1_oklahoma_water_cooler_1939": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour: 1939 Oklahoma Water Cooler (0:55)",
+      "watchQuestion": "Inspect the printed sign, the paper cup, and the doors behind: how did everyday Jim Crow signs enforce separation before a single word was spoken?",
+      "matchSourceIds": [
+        "l1_jim_crow_brown_till_source_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_l01_b1_colored_water_cooler_oklahoma_1939"
+      ],
+      "title": "Russell Lee’s Segregated Water Cooler Photograph (1939)",
+      "eyebrow": "Enquiry 1 · Visual Evidence Tour · Oklahoma City, 1939",
+      "image": "/images/usa/kt1/usa_l01_b1_colored_water_cooler_oklahoma_1939.jpg",
+      "audio": "/audio/source_tours/uscr_r1_oklahoma_water_cooler_1939.mp3",
+      "credit": "Russell Lee, Segregated drinking water cooler at a streetcar terminal, Oklahoma City (July 1939, FSA / Library of Congress, Public Domain).",
+      "durationSec": 54.8,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "The Stark Printed Wall Sign",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 78,
+          "originY": 22,
+          "subtitle": "Start in the top-right corner with the dark framed sign reading COLORED. Jim Crow laws did not leave segregation to chance—state rules nailed permanent labels onto waiting rooms, stairs, and even drinking coolers."
+        },
+        {
+          "id": "b1",
+          "label": "Cup, Cooler & Separate Utility",
+          "startSec": 16.4,
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 62,
+          "subtitle": "Now look down at the young man leaning beside the cheap white enamel water cooler with a paper cup. White travellers used a smarter plumbed drinking fountain nearby, showing how 'separate but equal' always hid unequal respect and funding."
+        },
+        {
+          "id": "b2",
+          "label": "Everyday Architecture Behind Him",
+          "startSec": 35.8,
+          "scale": 1.65,
+          "originX": 22,
+          "originY": 48,
+          "subtitle": "Look left toward the wooden doorframes inside the Oklahoma City terminal. Photographed by Russell Lee in July 1939, this streetcar station reveals why Brown v. Board in 1954 could not erase daily Southern segregation on paper alone."
+        }
+      ]
+    },
+    "uscr_r2_parks_bus_diagram_1955": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour: Bus 2857 Court Diagram (0:49)",
+      "watchQuestion": "Follow the arrow pointing to Rosa Parks’s seat behind the front white rows: why does this court plan shatter myths about her December 1955 arrest?",
+      "matchSourceIds": [
+        "l2_montgomery_little_rock_source_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_l03_rosa_parks_bus_diagram_nara_1955"
+      ],
+      "title": "Federal Court Exhibit 'A': Montgomery Bus 2857 Plan",
+      "eyebrow": "Enquiry 2 · Forensic Court Evidence · Montgomery, 1956",
+      "image": "/images/usa/kt1/usa_l03_rosa_parks_bus_diagram_nara_1955.jpg",
+      "audio": "/audio/source_tours/uscr_r2_parks_bus_diagram_1955.mp3",
+      "credit": "Official seating diagram entered in Browder v. Gayle (22 February 1956, US National Archives, Public Domain).",
+      "durationSec": 49.2,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Front White Section (Rows 1–4)",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 48,
+          "subtitle": "Look at the left side of this 1956 court exhibit, next to the driver’s wheel. The first four rows were reserved strictly for white passengers—proving Rosa Parks did not sit at the very front of Bus 2857."
+        },
+        {
+          "id": "b1",
+          "label": "The Arrow: Rosa Parks in Row 5",
+          "startSec": 14.8,
+          "scale": 2.3,
+          "originX": 52,
+          "originY": 44,
+          "subtitle": "Follow the ink arrow dead centre to the fifth row, neatly labelled 'Rosa Parks'. She sat in the middle 'neutral' section, where Black riders were allowed to sit unless white seats filled up and drivers ordered an entire Black row to stand."
+        },
+        {
+          "id": "b2",
+          "label": "Rear Door & Legal Proof in Browder v. Gayle",
+          "startSec": 31.7,
+          "scale": 1.75,
+          "originX": 82,
+          "originY": 52,
+          "subtitle": "Notice the rear door on the right. Bus drivers forced Black passengers to pay at the front, step back into the rain, and re-board from behind. Federal lawyers used this exact diagram in Browder v. Gayle to win integrated buses in 1956."
+        }
+      ]
+    },
+    "uscr_r3_durham_sitin_1960": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour: Durham Sit-In Photo (1960) (0:52)",
+      "watchQuestion": "Study the students’ clothes, posture, and open study book beside an empty waitress counter: why did disciplined calm give shop owners no excuse to arrest them?",
+      "matchSourceIds": [
+        "l3_sit_ins_freedom_rides_source_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_l2_1_s0_durham_woolworth_sitin_1960"
+      ],
+      "title": "Durham Woolworth Lunch Counter Sit-In (10 February 1960)",
+      "eyebrow": "Enquiry 3 · Direct Action Tour · North Carolina, Feb 1960",
+      "image": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+      "audio": "/audio/source_tours/uscr_r3_durham_sitin_1960.mp3",
+      "credit": "Black college students seated at a segregated Woolworth’s counter in Durham, North Carolina (10 February 1960, Herald-Sun / Public Domain).",
+      "durationSec": 51.7,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Coats, Hats & Smart Student Dress",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 46,
+          "subtitle": "Look first at how carefully these three students in Durham, North Carolina dressed on 10 February 1960—just nine days after Greensboro. Wearing tailored coats, ties, and smart hats showed newspapers they were polite, serious customers."
+        },
+        {
+          "id": "b1",
+          "label": "Open Book & Unserved Counter",
+          "startSec": 15.8,
+          "scale": 2.15,
+          "originX": 78,
+          "originY": 62,
+          "subtitle": "Follow your eye down to the open textbook beside the clean counter and glass cake cover. Students often studied for university classes for hours while staff refused to pour a cup of coffee, turning silence into unstoppable visual theatre."
+        },
+        {
+          "id": "b2",
+          "label": "Empty Counter, Rising Youth Movement",
+          "startSec": 33.4,
+          "scale": 1.6,
+          "originX": 22,
+          "originY": 38,
+          "subtitle": "Look behind the counter on the left: the row stands deserted because managers refused service rather than integrate. Guided soon after by Ella Baker into SNCC, calm sit-in teams cost Southern chain stores thousands of dollars until counters opened."
+        }
+      ]
+    },
+    "uscr_r4_birmingham_jail_1963": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour: Children’s Crusade (Birmingham, 1963) (0:50)",
+      "watchQuestion": "Contrast the white policeman’s grip and lunging German Shepherd against the unarmed Black teenager in neat clothes: why did this photograph shock President Kennedy?",
+      "matchSourceIds": [
+        "l4_birmingham_march_washington_source_b"
+      ],
+      "matchImageSubstrings": [
+        "birmingham-protests-dogs-1963"
+      ],
+      "title": "Police Dogs Turned on Teenagers in Birmingham (May 1963)",
+      "eyebrow": "Enquiry 4 · Media Shock Tour · Birmingham, May 1963",
+      "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+      "audio": "/audio/source_tours/uscr_r4_birmingham_jail_1963.mp3",
+      "credit": "Associated Press / Birmingham civil rights demonstration, 3 May 1963 (Fair Dealing Educational Study Record / Public Press Archive).",
+      "durationSec": 50.1,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "The Police Officer & Gripped Shirt",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 30,
+          "originY": 35,
+          "subtitle": "Focus on the left hand of the uniformed officer grabbing teenager Walter Gadsden’s jacket inside Kelly Ingram Park on 3 May 1963. Public Safety Commissioner Bull Connor ordered officers to halt young marchers after adult arrests had slowed."
+        },
+        {
+          "id": "b1",
+          "label": "The Lunging Police Dog & Bystander Contrast",
+          "startSec": 16.3,
+          "scale": 2.25,
+          "originX": 52,
+          "originY": 62,
+          "subtitle": "Look down at the German Shepherd lunging inches from the boy’s stomach while the teenager stays upright with hands lowered. Printed on front pages from New York to London, this stark contrast echoed King’s warning from Birmingham Jail that 'Wait' meant 'Never'."
+        },
+        {
+          "id": "b2",
+          "label": "Watching Crowds & Federal Turning Point",
+          "startSec": 34.4,
+          "scale": 1.65,
+          "originX": 82,
+          "originY": 42,
+          "subtitle": "Notice the watching officers and bystanders on the right. President John F. Kennedy later admitted this single image made him 'sick', helping persuade the White House to propose the sweeping Civil Rights Bill weeks later."
+        }
+      ]
+    },
+    "uscr_r5_edmund_pettus_1965": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour: Selma Edmund Pettus Bridge (1965) (0:59)",
+      "watchQuestion": "Compare the wall of white helmets and clubs in the foreground against the unarmed column topping the bridge behind: why did television cameras decide the outcome?",
+      "matchSourceIds": [
+        "l5_selma_voting_rights_source_c"
+      ],
+      "matchImageSubstrings": [
+        "usa_l2_2_s3_bloody_sunday_troopers_doj_1965"
+      ],
+      "title": "Alabama State Troopers Blocking Edmund Pettus Bridge",
+      "eyebrow": "Enquiry 5 · Confrontation Tour · Selma, 7 March 1965",
+      "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
+      "audio": "/audio/source_tours/uscr_r5_edmund_pettus_1965.mp3",
+      "credit": "State troopers confronting voting-rights marchers on Edmund Pettus Bridge, Selma (7 March 1965, US Department of Justice / NARA, Public Domain).",
+      "durationSec": 58.8,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "The Foreground Wall of State Troopers",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 62,
+          "subtitle": "Look first across the lower foreground of this Justice Department photo from 7 March 1965. A dense phalanx of Alabama state troopers stands shoulder to shoulder in riot helmets with wooden batons raised before a single step is taken."
+        },
+        {
+          "id": "b1",
+          "label": "Over the Arch: Unarmed Marchers",
+          "startSec": 19.5,
+          "scale": 2.2,
+          "originX": 62,
+          "originY": 40,
+          "subtitle": "Follow the sloping tarmac up past the bridge arch. Six hundred peaceful marchers led by John Lewis and Hosea Williams appear walking two by two in overcoats and dresses—carrying only rucksacks for a fifty-four-mile walk to Montgomery."
+        },
+        {
+          "id": "b2",
+          "label": "Mounted Force & National TV Shock",
+          "startSec": 38.1,
+          "scale": 1.75,
+          "originX": 82,
+          "originY": 55,
+          "subtitle": "Glance right toward the waiting vehicles and mounted possemen standing ready along Highway 80. Minutes after this standoff, ABC cut into Sunday night television with footage of the Bloody Sunday charge, forcing Congress toward the August 1965 Voting Rights Act."
+        }
+      ]
+    },
+    "uscr_r6_mlk_malcolm_1964": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour: MLK & Malcolm X (26 March 1964) (0:50)",
+      "watchQuestion": "Look at the shared handshake and open smiles beside press microphones inside Congress: how fair is it to see King and Malcolm X as pure opposites?",
+      "matchSourceIds": [
+        "l6_malcolm_x_black_power_source_a"
+      ],
+      "matchImageSubstrings": [
+        "usa_l07_banner_mlk_malcolm_x_capitol_1964"
+      ],
+      "title": "Martin Luther King Jr. Meets Malcolm X at the US Capitol",
+      "eyebrow": "Enquiry 6 · Leadership Contrast · US Capitol, March 1964",
+      "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
+      "audio": "/audio/source_tours/uscr_r6_mlk_malcolm_1964.mp3",
+      "credit": "Marion S. Trikosko, Dr Martin Luther King Jr. and Malcolm X smiling during a brief meeting at the US Capitol (26 March 1964, Library of Congress, Public Domain).",
+      "durationSec": 49.9,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "The Only Meeting: Washington, March 1964",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Pause on this famous Capitol corridor scene from 26 March 1964—the only time Martin Luther King Jr. and Malcolm X ever met face to face. Both men had travelled to Washington to hear Senate debates on the Civil Rights Bill."
+        },
+        {
+          "id": "b1",
+          "label": "Handclasp & Mutual Warmth",
+          "startSec": 17.6,
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Zoom closely into their handshake and bright expressions. Although newspapers loved painting them as bitter enemies, they respected one another deeply—sharing pride in African freedom and disgust at American racism."
+        },
+        {
+          "id": "b2",
+          "label": "Press Surround & Shared Turning Point",
+          "startSec": 30.8,
+          "scale": 1.85,
+          "originX": 24,
+          "originY": 55,
+          "subtitle": "Look at the crowded corridor of photographers and reporters around them. Weeks later Malcolm X warned of 'The Ballot or the Bullet', while after 1965 King himself moved north into Chicago slums—proving both saw Southern laws could not heal northern poverty alone."
+        }
+      ]
+    },
+    "uscr_r7_bristol_march_1963": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour: Bristol Bus Boycott March (1963) (0:51)",
+      "watchQuestion": "Read the hand-painted placards carried down a wet British street: how did local student allies help Black and Asian Bristolians win on the exact day of King’s Washington speech?",
+      "matchSourceIds": [
+        "l7_global_protest_bristol_mexico_source_a"
+      ],
+      "matchImageSubstrings": [
+        "bristol_bus_boycott_student_march_1963"
+      ],
+      "title": "University of Bristol Students Marching Against the Colour Bar",
+      "eyebrow": "Enquiry 7 · Transatlantic Tour · Bristol, May 1963",
+      "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+      "audio": "/audio/source_tours/uscr_r7_bristol_march_1963.mp3",
+      "credit": "Bristol University students marching through Bristol with handmade placards supporting the Bristol Bus Boycott (May 1963, Public Domain).",
+      "durationSec": 51.5,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Lead Placards: 'NO COLOUR BAR'",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 38,
+          "originY": 38,
+          "subtitle": "Read the tall white banner on the left: NO COLOUR BAR, BOYCOTT THE BUSES. Held aloft by students in suits and college scarves in May 1963, it shows Bristol’s local boycott winning white British student backing."
+        },
+        {
+          "id": "b1",
+          "label": "Job Rights Placards Behind",
+          "startSec": 16.6,
+          "scale": 2.2,
+          "originX": 68,
+          "originY": 36,
+          "subtitle": "Shift right to read the hand-painted sign behind: EVERY MAN HAS A RIGHT TO WORK. Unlike US lunch counters, Britain’s colour bar blocked Commonwealth citizens like eighteen-year-old Guy Bailey from skilled driving and crew jobs."
+        },
+        {
+          "id": "b2",
+          "label": "British Terraced Street & 28 August Echo",
+          "startSec": 32.8,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 72,
+          "subtitle": "Notice the British terraced shops and coats along the pavement. Inspired by Rosa Parks yet organised by Paul Stephenson, Roy Hackett, and Owen Henry, Bristol Omnibus ended its ban on 28 August 1963—the same day King spoke in Washington."
+        }
+      ]
+    },
+    "uscr_cf_little_rock_1957": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Centrefold Tour A · Little Rock (1957) (0:53)",
+      "watchQuestion": "Look at the steel helmets, rifles, and classroom walk: what forced reluctant President Eisenhower to send federal soldiers to enforce school integration?",
+      "matchSourceIds": [
+        "l2_montgomery_little_rock_centrefold"
+      ],
+      "matchImageSubstrings": [
+        "usa_l02_101st_airborne_little_rock_1957"
+      ],
+      "title": "101st Airborne Soldiers Escorting the Little Rock Nine",
+      "eyebrow": "Centrefold Compare A · Arkansas, September 1957",
+      "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+      "audio": "/audio/source_tours/uscr_cf_little_rock_1957.mp3",
+      "credit": "Troops of the 101st Airborne Division escorting Black students at Central High School, Little Rock (September 1957, NARA, Public Domain).",
+      "durationSec": 52.9,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Fixed Bayonets & Federal Paratroopers",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 30,
+          "originY": 52,
+          "subtitle": "Notice the combat-helmeted paratroopers gripping rifles beside school lockers in September 1957. After Governor Orval Faubus defied federal courts and white mobs attacked reporters, Eisenhower sent 1,000 elite soldiers of the 101st Airborne."
+        },
+        {
+          "id": "b1",
+          "label": "The Nine Teenagers in Neat School Clothes",
+          "startSec": 18.1,
+          "scale": 2.2,
+          "originX": 54,
+          "originY": 44,
+          "subtitle": "Look closely at the teenagers walking calmly up the stone staircase carrying school notebooks. Nine pupils integrated Central High under constant daily hostility until Ernest Green graduated in May 1958."
+        },
+        {
+          "id": "b2",
+          "label": "1957 vs 1965: When Troops Arrived",
+          "startSec": 34.6,
+          "scale": 1.65,
+          "originX": 78,
+          "originY": 45,
+          "subtitle": "Compare this 1957 scene with Selma eight years later in your centrefold: whether defending nine teenagers or 25,000 voting marchers, federal force moved only when local courage exposed crisis on world television."
+        }
+      ]
+    },
+    "uscr_cf_selma_frontline_1965": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Centrefold Tour B · Selma to Montgomery (1965) (0:54)",
+      "watchQuestion": "Look along the linked arms stretching down Highway 80 two weeks after Bloody Sunday: how did ordinary families turn state terror into the 1965 Voting Rights Act?",
+      "matchSourceIds": [
+        "l5_selma_voting_rights_centrefold"
+      ],
+      "matchImageSubstrings": [
+        "usa_l2_2_b3_selma_march_frontline_1965"
+      ],
+      "title": "Front Line of the Selma to Montgomery March (March 1965)",
+      "eyebrow": "Centrefold Compare B · Highway 80, March 1965",
+      "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
+      "audio": "/audio/source_tours/uscr_cf_selma_frontline_1965.mp3",
+      "credit": "Martin Luther King Jr., Coretta Scott King, Ralph Bunche, and civil rights leaders marching along Highway 80 (March 1965, LOC, Public Domain).",
+      "durationSec": 54.3,
+      "beats": [
+        {
+          "id": "b0",
+          "label": "Locked Arms Across Races & Faiths",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 44,
+          "subtitle": "Study the front rank walking beneath white flower garlands: Dr King and Coretta Scott King link hands alongside UN Nobel laureate Ralph Bunche, clergy, nuns, and Black Alabama voters days after Bloody Sunday."
+        },
+        {
+          "id": "b1",
+          "label": "Highway 80 Crowd Behind the Leaders",
+          "startSec": 17.7,
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 50,
+          "subtitle": "Look further back down the tarmac road. Twenty-five thousand marchers arrived at Alabama’s Capitol steps on 25 March 1965 under federal protection after President Johnson pledged 'And we shall overcome' on live television."
+        },
+        {
+          "id": "b2",
+          "label": "From 1957 Escort to 1965 Mass Victory",
+          "startSec": 35.4,
+          "scale": 1.65,
+          "originX": 82,
+          "originY": 58,
+          "subtitle": "Compare this joyful column with the tense bayonets at Little Rock in 1957. Eight years of grassroots boycotts, sit-ins, and bravery turned lonely federal protection of nine pupils into 250,000 newly registered Black voters."
+        }
+      ]
+    }
+  }
+}

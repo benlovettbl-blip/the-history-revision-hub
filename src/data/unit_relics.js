@@ -16,6 +16,7 @@
  *  - australia (The History of Australia, KS3)
  *  - great_war (Causes of the Great War, KS3)
  *  - great_war_part2 (The Great War: Western Front & Aftermath, KS3)
+ *  - interwar_ww2 (Interwar Dictatorships & The Second World War, KS3)
  *  - ks2_ww2 (World War II & The Home Front, KS2 Primary Pilot — KS2-fenced)
  *
  * Ethical & Provenance Guardrails:
@@ -1664,6 +1665,320 @@ export const UNIT_RELIC_COLLECTIONS = {
     ],
   },
 
+  interwar_ww2: {
+    unitId: 'interwar_ww2',
+    title: 'Interwar Dictatorships & WWII',
+    era: '1919–1945',
+    keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Who Really Decided 1919–1945—States & Machines, or Ordinary People?',
+      prompt:
+        'Using the six physical objects across this unit rather than official speeches alone, pair one object that supports each claim below—then write your own Curator’s Plaque.',
+      writtenRecordsTerm: 'official speeches',
+      claimA: {
+        label: 'Claim A · States, Scientists & High Command',
+        text: 'Between 1919 and 1945, history was shaped mainly from the top down—by state propaganda, cabinet choices, breakthrough science like radar, and atomic power.',
+      },
+      claimB: {
+        label: 'Claim B · Everyday Citizens, Soldiers & Witnesses',
+        text: 'Ordinary workers, street wardens, paratroopers, Commonwealth families writing Airgraphs, and civilian survivors bore the real weight—and truth—of total war.',
+      },
+      synthesis:
+        'Top-down state propaganda and scientific breakthroughs reshaped the 1930s and 1940s, from Leningrad porcelain plates to Birmingham’s copper cavity magnetron. Yet every major shift rested on everyday people: air-raid wardens drilling with wooden rattles, paratroopers signalling in Normandy darkness with penny brass clickers, families shrinking letters onto Commonwealth Airgraphs, and civilian survivors whose frozen watches bear quiet witness to August 1945.',
+    },
+    exhibits: [
+      {
+        id: 'iww2_01',
+        tier: 1,
+        lessonIndex: 0,
+        name: 'Soviet Agitprop Porcelain Plate (Leningrad State Porcelain Factory)',
+        date: '1925',
+        lessonLink: 'Enquiry 1 · Interwar Dictatorships',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/interwar_ww2/museum_01_soviet_agitprop_plate_1925.jpg',
+        archive: 'British Museum, London (MLA 1990,0506.2)',
+        mysteryClues: [
+          { label: 'Material', value: 'Fine glazed white porcelain with gold rim and painted flowers' },
+          { label: 'Centre', value: 'Bold red banner and star stamped “КИМ” (Communist Youth)' },
+          { label: 'Rim', value: 'Russian slogan calling youth into the Communist Party' },
+        ],
+        mysteryPrompt:
+          'This looks like delicate floral china made for a royal palace—yet a bold red star and party slogan are painted straight across the middle! Why did Soviet factories paint political slogans onto dinner plates in the 1920s?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Leftover luxury plates painted with Communist Youth slogans to carry state propaganda onto everyday tables',
+            isMatch: true,
+            note: 'Spot on — Soviet artists took stacked blank plates from the former Imperial Porcelain Factory and painted bright revolutionary slogans over them so ideology reached kitchens, canteens, and museums.',
+          },
+          {
+            id: 'b',
+            text: 'A wartime ration token handed out in 1941 Moscow soup kitchens',
+            isMatch: false,
+            note: 'Notice the gold rim and hand-painted flowers—this 1925 Leningrad plate was agitational porcelain (“agitfarfor”), not a metal or paper ration token.',
+          },
+          {
+            id: 'c',
+            text: 'A secret anti-Stalin protest plate smuggled out of Siberia',
+            isMatch: false,
+            note: 'Its rim openly urges youth to join the Communist Party (“Through Leninist study into the ranks of the RCP(b)”)—it was state propaganda, not underground resistance.',
+          },
+        ],
+        placard:
+          'Produced at the Leningrad State Porcelain Factory in 1925 after a design by Sergei Chekhonin, this dish repurposed old pre-revolutionary white porcelain blanks. Painted with a bright red banner bearing the Youth International emblem and a bold Cyrillic rim slogan, “agitprop porcelain” carried single-party political messages out of rallies and straight into domestic parlours and public exhibitions.',
+        revealHeading: 'What Election Posters Miss',
+        revealsWhatChroniclesMiss:
+          'Interwar dictatorships did not stop at speeches or police decrees: they tried to reshape daily home life—even what citizens saw when setting a dining table.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving museum exhibition plate cannot tell us whether ordinary families believed its slogans or simply kept it locked in a cupboard.',
+        whyItMatters:
+          'Shows how interwar one-party states blended everyday household objects with relentless political propaganda.',
+      },
+      {
+        id: 'iww2_02',
+        tier: 2,
+        lessonIndex: 1,
+        name: 'British ARP Warden’s Wooden Gas-Warning Rattle',
+        date: '1938–1941',
+        lessonLink: 'Enquiry 2 · Appeasement & Road to War',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/interwar_ww2/museum_02_arp_gas_rattle_iwm.jpg',
+        archive: 'Imperial War Museums, London (D 3938)',
+        mysteryClues: [
+          { label: 'Material', value: 'Simple turned wooden handle with rotating slatted clacker' },
+          { label: 'Sound', value: 'Produces a sharp, rapid cracking noise when swung overhead' },
+          { label: 'Timing', value: 'Stockpiled across British towns from 1938 onwards' },
+        ],
+        mysteryPrompt:
+          'Before the Second World War, this wooden clacker was used by excited football fans on Saturday afternoons. Why did the British government stockpile millions of them for street wardens in 1938–1939?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'An urgent street-level poison-gas alarm carried by Air Raid Precautions (ARP) wardens',
+            isMatch: true,
+            note: 'Spot on — after Mussolini used mustard gas in Abyssinia (1935) and German bombers flattened Guernica (1937), British planners feared poison-gas raids and armed wardens with loud wooden rattles.',
+          },
+          {
+            id: 'b',
+            text: 'A percussion instrument issued to RAF military marching bands',
+            isMatch: false,
+            note: 'Look at the heavy protective rubber glove holding it in this official Ministry of Information photo—it was Civil Defence equipment, not band kit.',
+          },
+          {
+            id: 'c',
+            text: 'A mechanical Morse-code tapper used inside Bletchley Park',
+            isMatch: false,
+            note: 'Codebreakers used silent electrical relays and Bombes—a swinging wooden ratchet was designed to wake an entire street in seconds.',
+          },
+        ],
+        placard:
+          'Photographed here in a warden’s gas-proof gloved hand for the Ministry of Information in 1941, this simple wooden rattle became Britain’s standard local warning for poison gas. Memories of First World War trenches, alongside newsreels of Italian mustard gas in Abyssinia and air raids on Guernica, convinced British voters and leaders in 1938 that cities faced immediate chemical devastation.',
+        revealHeading: 'What Munich Headlines Miss',
+        revealsWhatChroniclesMiss:
+          'Appeasement was not decided in abstract Whitehall memos alone: genuine public dread of bombers and poison gas shaped every 1938 street drill and diplomatic compromise.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Because poison gas was thankfully never dropped on British cities, a surviving rattle shows what planners feared rather than how civilians actually experienced Blitz high explosives.',
+        whyItMatters:
+          'Captures the real civilian fear of gas and air raids driving Britain’s 1938 Munich crisis.',
+      },
+      {
+        id: 'iww2_03',
+        tier: 3,
+        lessonIndex: 2,
+        name: 'Randall & Boot Copper Cavity Magnetron',
+        date: '1940–1941',
+        lessonLink: 'Enquiry 3 · 1940 Survival & The Blitz',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/interwar_ww2/museum_03_cavity_magnetron_1940.jpg',
+        archive: 'Thinktank Birmingham Science Museum (1972S02605.00004)',
+        mysteryClues: [
+          { label: 'Material', value: 'Fist-sized solid copper block drilled with eight neat round cavities' },
+          { label: 'Origin', value: 'University of Birmingham physics lab, February 1940' },
+          { label: 'Papers', value: 'Rests on handwritten 9.1 cm microwave wavelength notes' },
+        ],
+        mysteryPrompt:
+          'This palm-sized disc of drilled copper looks like an ordinary piece of Victorian plumbing—yet historians call it one of the most decisive inventions of the Second World War. What did it help Allied ships and aircraft do?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A heavy brass pressure valve from a London Underground air-raid shelter',
+            isMatch: false,
+            note: 'Look at the handwritten sheets beneath it—“9.1 cm” and “wavelength due to slots”—these are physics calculations, not shelter plumbing.',
+          },
+          {
+            id: 'b',
+            text: 'A compact high-power microwave generator that shrank radar to fit inside aircraft and escort ships',
+            isMatch: true,
+            note: 'Spot on — invented by John Randall and Harry Boot in Birmingham in February 1940, the cavity magnetron boosted radar power a thousandfold, hunting night bombers and later U-boats.',
+          },
+          {
+            id: 'c',
+            text: 'A rotary cipher wheel captured from a German Enigma machine',
+            isMatch: false,
+            note: 'Enigma rotors were wired Bakelite wheels for letters; eight precision cavities machined into solid copper generated powerful short-wave radar beams.',
+          },
+        ],
+        placard:
+          'Developed in February 1940 by John Randall and Harry Boot at the University of Birmingham and photographed beside 1941 laboratory calculations, the cavity magnetron generated high-powered centimetre-wavelength microwaves inside a device small enough to mount in planes and destroyers. While tall Chain Home coastal masts protected the Battle of Britain, this breakthrough opened night-fighter interception and mid-Atlantic U-boat hunting.',
+        revealHeading: 'What “Blitz Spirit” Posters Miss',
+        revealsWhatChroniclesMiss:
+          'Britain’s 1940–43 survival relied as heavily on university laboratories, precision workshops, and secret electronics as on Churchill’s speeches.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A silent copper component on a lab desk leaves out the thousands of WAAF radar plotters, aircraft mechanics, and convoy sailors who turned raw signals into survival.',
+        whyItMatters:
+          'Demonstrates how rapid British scientific teamwork—beginning in 1940 Birmingham—gave Allied radar a decisive edge.',
+      },
+      {
+        id: 'iww2_04',
+        tier: 4,
+        lessonIndex: 3,
+        name: 'Allied Paratrooper Brass “Cricket” Clicker',
+        date: 'June 1944',
+        lessonLink: 'Enquiry 4 · Global Turning Points',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/interwar_ww2/museum_04_dday_cricket_clicker_1944.jpg',
+        archive: 'Normandy Airborne Material Collection (Operation Overlord)',
+        mysteryClues: [
+          { label: 'Material', value: 'Stamped brass casing with an inner spring-steel tongue' },
+          { label: 'Scale', value: 'Fits neatly between a thumb and forefinger inside a uniform pocket' },
+          { label: 'Sound', value: 'One sharp double “click-clack” when pressed' },
+        ],
+        mysteryPrompt:
+          'In peacetime Birmingham, toy factories sold these tiny brass snappers for a penny to children. Why were thousands shipped urgently to Allied paratroopers hours before dropping into Normandy on the night of 5–6 June 1944?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A silent-night recognition signal so scattered D-Day paratroopers could find friendly soldiers without shouting',
+            isMatch: true,
+            note: 'Spot on — dropped over flooded Normandy fields in pitch darkness, US 101st Airborne paratroopers clicked once and waited for two clicks back before approaching.',
+          },
+          {
+            id: 'b',
+            text: 'A telegraph key strapped to landing craft on Omaha Beach',
+            isMatch: false,
+            note: 'This has no electrical wires or battery—it is a mechanical thumb-snapper small enough to hold silently in one palm.',
+          },
+          {
+            id: 'c',
+            text: 'A clip used to hold ration coupons together on British troopships',
+            isMatch: false,
+            note: 'Notice the curved spring-steel tongue tucked inside the brass shell—pressing it snaps a sharp metallic “click-clack” heard across dark hedgerows.',
+          },
+        ],
+        placard:
+          'Originally manufactured in Birmingham by J. Hudson & Co. (Acme) as a children’s toy clicker and band cue, thousands of these miniature brass snappers were issued to US 101st Airborne paratroopers before the night drop into Normandy on 5–6 June 1944. Scattered across dark hedgerows and flooded fields behind Utah Beach, troopers clicked once in the dark—listening anxiously for two crisp clicks in reply.',
+        revealHeading: 'What Campaign Arrows Miss',
+        revealsWhatChroniclesMiss:
+          'Textbooks show D-Day as neat sweeping arrows across the English Channel, yet on the ground in Normandy survival depended on terrified nineteen-year-olds finding one another in pitch blackness.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A single brass clicker cannot show how D-Day depended just as heavily on Soviet victories bleeding German divisions at Stalingrad and Allied escorts winning the 1943 Atlantic.',
+        whyItMatters:
+          'Brings the human tension of 6 June 1944 alive inside the wider story of Allied turning points.',
+      },
+      {
+        id: 'iww2_05',
+        tier: 5,
+        lessonIndex: 4,
+        name: 'Commonwealth “Airgraph” Microfilm Family Letter',
+        date: '3 November 1943',
+        lessonLink: 'Enquiry 5 · Empire & Commonwealth Forces',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/interwar_ww2/museum_05_airgraph_letter_1943.png',
+        archive: 'Royal Australian Air Force / Commonwealth Postal Archive',
+        mysteryClues: [
+          { label: 'Header', value: 'Addressed to “F/O W. M. Wilson, c/o RAAF Base Post Office, Middle East”' },
+          { label: 'Format', value: 'Single printed sheet with striped edges and censor stamp' },
+          { label: 'Scale', value: 'Shrunk onto 16mm film so 1,600 letters weighed just 5 ounces' },
+        ],
+        mysteryPrompt:
+          'Notice the striped border and tiny address box at the top of this mother’s 1943 letter to her airman son in the Middle East. Why did Commonwealth post offices photograph millions of ordinary family letters onto tiny cinema film strips?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'To save vital ship and aircraft cargo space for tanks, food, and medicine across continents',
+            isMatch: true,
+            note: 'Spot on — launched across Britain, India, East Africa, Australia, and Egypt in 1941–1943, the Airgraph service shrunk 1,600 letters onto one 5-ounce microfilm reel before printing them back out near the front.',
+          },
+          {
+            id: 'b',
+            text: 'A top-secret military invasion order sent only to generals',
+            isMatch: false,
+            note: 'Read Edith Wilson’s loving handwriting: “Thank you so much for the parcel... take care of yourself. With all my love.” It is ordinary family news.',
+          },
+          {
+            id: 'c',
+            text: 'A newspaper clipping printed in London after VE Day',
+            isMatch: false,
+            note: 'The date reads “Nov 3rd 1943” and carries a Western Australia postmark sending news from Shenton Park straight to the Middle East.',
+          },
+        ],
+        placard:
+          'Written on 3 November 1943 by Edith Wilson in Western Australia to her son William serving with the RAAF in the Middle East, this Airgraph form was photographed onto 16mm microfilm, flown across oceans in tiny reels alongside military cargo, and enlarged back onto photographic paper near the recipient. Over 330 million Airgraphs linked soldiers from India, Kenya, Australia, Canada, and the Caribbean with home.',
+        revealHeading: 'What Troop Totals Miss',
+        revealsWhatChroniclesMiss:
+          'Behind raw statistics of 2.5 million Indian, African, and Dominion volunteers stood millions of families anxiously exchanging parcels, worries, and love across wartime oceans.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Surviving Commonwealth family Airgraphs seldom capture the voices of Indian peasants facing the 1943 Bengal Famine or colonial soldiers barred from equal officer pay.',
+        whyItMatters:
+          'Illuminates both the global logistical reach of the Commonwealth war effort and the human bonds sustaining distant troops.',
+      },
+      {
+        id: 'iww2_06',
+        tier: 6,
+        lessonIndex: 5,
+        isSynthesisExhibit: true,
+        name: 'Stopped Wristwatch Frozen at 8:15 am',
+        date: '6 August 1945',
+        lessonLink: 'Enquiry 6 · Pacific War & 1945 Aftermath',
+        accreditationCue: 'Complete Enquiry 6 Quick Check (60%+) or Gap Fill',
+        image: 'images/interwar_ww2/museum_06_hiroshima_stopped_watch_1945.jpg',
+        archive: 'Hiroshima Peace Memorial Museum, Japan',
+        mysteryClues: [
+          { label: 'Object', value: 'Everyday leather-strapped timepiece with scorched dial' },
+          { label: 'Hands', value: 'Both hands permanently halted at exactly 8:15' },
+          { label: 'Date', value: 'Recovered from ruined city streets, August 1945' },
+        ],
+        mysteryPrompt:
+          'Look gently at the cracked face and frozen hands on this ordinary wristwatch. Why do both hands sit permanently stopped at 8:15 on a morning in August 1945—and what does a personal timepiece reveal that government cables leave out?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A wristwatch halted by the heat and shockwave of the 6 August 1945 Hiroshima atomic bombing at 8:15 am',
+            isMatch: true,
+            note: 'Yes — preserved at the Hiroshima Peace Memorial Museum, this timepiece froze at the exact minute the first atomic bomb detonated overhead, bearing silent witness to tens of thousands of ordinary civilian lives caught in a single morning.',
+          },
+          {
+            id: 'b',
+            text: 'A ceremonial clock presented aboard USS Missouri on 2 September 1945',
+            isMatch: false,
+            note: 'The scorched leather strap and blistered dial mark sudden blast heat on a street morning, not a formal naval surrender table.',
+          },
+          {
+            id: 'c',
+            text: 'A British navigator’s stopwatch timed for D-Day landings in June 1944',
+            isMatch: false,
+            note: 'The August 1945 date and exact 8:15 halt belong to the morning of 6 August 1945 in Japan.',
+          },
+        ],
+        placard:
+          'Displayed in silent witness at the Hiroshima Peace Memorial Museum, this leather-strapped wristwatch stopped permanently at 8:15 am on 6 August 1945, when the first atomic bomb detonated above the city. While Potsdam summit records track Truman’s strategic calculations and superpower rivalry with Stalin, a scorched watch holds the exact second that civilian city life was shattered.',
+        revealHeading: 'What Summit Transcripts Miss',
+        revealsWhatChroniclesMiss:
+          'Military invasion estimates and Big Three diplomacy never capture the human reality of 8:15 am on an ordinary Monday morning for schoolchildren, commuters, and families.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A frozen watch bears solemn witness to the moment of impact—yet cannot by itself settle the historical debate over Truman’s invasion estimates, Soviet entry into Manchuria, or the start of the Cold War.',
+        whyItMatters:
+          'Anchors the closing chapter of the Second World War and the dawn of the nuclear age in dignified human witness.',
+      },
+    ],
+  },
+
   ks2_ww2: {
     unitId: 'ks2_ww2',
     title: 'World War II & The Home Front',
@@ -1741,6 +2056,634 @@ export const UNIT_RELIC_COLLECTIONS = {
           'Built to the designs of mathematicians Alan Turing and Gordon Welchman and operated day and night by Women’s Royal Naval Service (WRNS) teams at Bletchley Park, this giant wall of spinning colour-coded drums tested thousands of secret Enigma cipher settings every hour.',
         whyItMatters:
           'Reveals how teamwork, maths, and secret codebreaking at Bletchley Park saved countless lives and helped shorten the war.',
+      },
+    ],
+  },
+
+  age_of_revolutions: {
+    unitId: 'age_of_revolutions',
+    title: 'Age of Revolutions & Votes for Women',
+    era: '1789–1928',
+    keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Were Rights Won Mainly Inside Parliaments — or Through Everyday Protest & Objects?',
+      prompt:
+        'Using these six everyday objects alongside official speeches, match one object supporting each claim below—then write your own Curator’s Plaque.',
+      writtenRecordsTerm: 'parliamentary speeches',
+      claimA: {
+        label: 'Claim A · Ideas, Money & Parliamentary Laws',
+        text: 'Big shifts from 1789 to 1928 depended on new state institutions—written paper currency, decimal timekeeping, or winning parliamentary statutes.',
+      },
+      claimB: {
+        label: 'Claim B · Everyday Citizens, Kitchens & Street Defiance',
+        text: 'Ordinary buyers, street sellers, board-game families, and hunger strikers forced old regimes to move through daily symbols of protest.',
+      },
+      synthesis:
+        'Formal laws like France’s 1792 Republic and Britain’s 1918–1928 Acts changed constitutions on paper. Yet revolutions lived inside ordinary kitchens and pockets too—whether French families eating off tricolour pottery, spending paper assignats, checking decimal watches, playing suffrage parlour games, pinning Holloway prison badges, or passing defaced copper pennies from hand to hand.',
+    },
+    exhibits: [
+      {
+        id: 'aor_01',
+        tier: 1,
+        lessonIndex: 0,
+        name: 'Nevers Scalloped Tricolour Faience Plate',
+        date: '1789–1792',
+        lessonLink: 'Enquiry 1 · Fall of the Old Regime',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/age_of_revolutions/museum_01_tricolour_plate_carnavalet.jpg',
+        archive: 'Musée Carnavalet, Paris (CC0)',
+        mysteryClues: [
+          { label: 'Shape', value: 'Scalloped tin-glazed earthenware dinner plate from Nevers' },
+          { label: 'Centre', value: 'Hand-painted central cockade rosette flanked by green leaves' },
+          { label: 'Use', value: 'Cheap domestic crockery sold during the first years of 1789–1792' },
+        ],
+        mysteryPrompt:
+          'Long before television or T-shirts, French potters painted a bold rosette surrounded by green leaves onto ordinary dinner plates. Why did everyday kitchens suddenly buy patriotic crockery in 1789?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Patriotic domestic faience turning family mealtimes into daily support for the 1789 Revolution',
+            isMatch: true,
+            note: 'Spot on — Nevers potters made affordable “faïence patriotique” stamped with tricolour cockades so citizens showed loyalty at the supper table.',
+          },
+          {
+            id: 'b',
+            text: 'Silver banquet china commissioned for Louis XVI’s private Versailles hunting lodge',
+            isMatch: false,
+            note: 'Notice it is cheap glazed earthenware with revolutionary cockade colours—not royal silver.',
+          },
+          {
+            id: 'c',
+            text: 'An early twentieth-century commemorative dish made for Britain’s 1918 election',
+            isMatch: false,
+            note: 'Look at its scalloped French Nevers style—made right at the birth of the French Revolution in 1789–1792.',
+          },
+        ],
+        placard:
+          'Fired by workshops in Nevers between 1789 and 1792, “faïence patriotique” put revolutionary cockades and slogans straight onto soup bowls and supper plates. When royal silver was melted down to fund wars, glazed pottery let artisans, bakers, and village families signal daily political allegiance across France.',
+        revealHeading: 'What Assembly Debates Miss',
+        revealsWhatChroniclesMiss:
+          'The French Revolution was not merely speeches in Versailles: ordinary potters turned kitchen tables into quiet spaces of political pride.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving Museum plate shows what workshops sold—not whether every household felt enthusiastic or bought dishes simply to look safe.',
+        whyItMatters:
+          'Proves revolutionary identity spread into everyday kitchens and market towns across France.',
+      },
+      {
+        id: 'aor_02',
+        tier: 2,
+        lessonIndex: 1,
+        name: 'French Republic 10-Livres Paper Assignat',
+        date: '24 October 1792 (Year I)',
+        lessonLink: 'Enquiry 2 · Liberty, Equality — or Terror?',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/age_of_revolutions/museum_02_assignat_10_livres_1792.jpg',
+        archive: 'Rijksmuseum, Amsterdam (RP-P-OB-207.295, CC0)',
+        mysteryClues: [
+          { label: 'Text', value: 'Printed “Assignat de dix livres” dated October 1792, Year 1 of the Republic' },
+          { label: 'Guarantee', value: 'Backed originally by seized Church lands rather than gold coins' },
+          { label: 'Problem', value: 'Printed in millions of sheets until loaf prices spiralled' },
+        ],
+        mysteryPrompt:
+          'This thin printed banknote carries no king’s face—only the law of October 1792, Year 1 of the Republic. Why did printing millions of these notes fuel anger in Paris bread queues?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Paper money backed by seized Church land whose value sank as wartime printing drove inflation',
+            isMatch: true,
+            note: 'Exactly right — printing too many assignats made their buying power plummet, forcing Robespierre’s government to pass strict Law of the Maximum price caps in 1793.',
+          },
+          {
+            id: 'b',
+            text: 'A free railway ticket printed for Chartist marchers visiting London in 1848',
+            isMatch: false,
+            note: 'Look at the French phrase “L’An 1er de la République” and “dix livres” from October 1792.',
+          },
+          {
+            id: 'c',
+            text: 'An English Suffragette fine receipt from Holloway Prison',
+            isMatch: false,
+            note: 'This is French paper currency from Month 2 of the brand-new French Republic.',
+          },
+        ],
+        placard:
+          'Issued on 24 October 1792—just weeks after France abolished the monarchy—this 10-livre assignat replaced royal gold currency with paper notes guaranteed by confiscated Church lands. As foreign war forced ministers to print billions of livres, notes collapsed in value, bread soared, and starving sans-culottes forced price controls and Terror.',
+        revealHeading: 'What War Speeches Miss',
+        revealsWhatChroniclesMiss:
+          'Inflation in ordinary pockets pushed bakers and shoppers toward radical Jacobin controls just as powerfully as speeches.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A crisp banknote in a museum keeps its face value of 10 livres—only shopkeepers’ ledgers prove how little bread it actually bought by 1794.',
+        whyItMatters:
+          'Connects royal bankruptcy, Church land seizures, bread queues, and emergency economic Terror.',
+      },
+      {
+        id: 'aor_03',
+        tier: 3,
+        lessonIndex: 2,
+        name: 'French Decimal Pocket Watch (10-Hour & Traditional Dial)',
+        date: '1794–1795',
+        lessonLink: 'Enquiry 3 · Napoleon Bonaparte',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/age_of_revolutions/museum_03_decimal_watch_cnam.jpg',
+        archive: 'Musée des Arts et Métiers, Paris (Inv. 04215, CC BY-SA 3.0)',
+        mysteryClues: [
+          { label: 'Outer Ring', value: 'Familiar Roman numbers I to XII for traditional 12-hour days' },
+          { label: 'Inner Ring', value: 'Decimal numbers 1 to 10 dividing each day into 10 hours of 100 minutes' },
+          { label: 'Bottom Dial', value: 'Counts a 30-day Republican month and 10-day “Décade” week' },
+        ],
+        mysteryPrompt:
+          'Look closely at both rings on this strange silver pocket watch: why does its face run to TWELVE on the outside and TEN on the inside?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A dual-dial Republican watch pairing old 12-hour time with revolutionary 10-hour decimal time',
+            isMatch: true,
+            note: 'Spot on — revolutionaries tried wiping out Sunday and old clocks using 10-hour days and 10-day weeks, though citizens disliked losing weekly rest until Napoleon officially restored traditional calendars.',
+          },
+          {
+            id: 'b',
+            text: 'A Royal Navy sea compass built for Lord Nelson before Trafalgar',
+            isMatch: false,
+            note: 'Look at the Arabic numerals 1–10 and Roman I–XII—this measures hours and Republican calendar days, not compass bearings.',
+          },
+          {
+            id: 'c',
+            text: 'A stopwatch used to time horse races at the 1913 Epsom Derby',
+            isMatch: false,
+            note: 'The 1–30 calendar subdial tracks French Republican 30-day months.',
+          },
+        ],
+        placard:
+          'Revolutionaries wanted a complete break from Church time as well as kings: renaming months after seasons, swapping seven-day weeks for ten-day Décades, and dividing days into ten decimal hours. Watchmakers squeezed both rings onto one dial so confused buyers could translate old and new hours until Napoleon restored the familiar calendar alongside metric weights.',
+        revealHeading: 'What Law Books Miss',
+        revealsWhatChroniclesMiss:
+          'Napoleon’s popularity rested partly on knowing which revolutionary changes citizens welcomed (metric metres, clear courts) and which daily disruptions (like decimal clocks) they quietly hated.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Expensive gold or silver dual-dial watches belonged mainly to rich officials—ordinary villagers kept setting life by church bells.',
+        whyItMatters:
+          'Reveals how fiercely 1790s revolutions tried remaking everyday habits—and why some changes lasted while others vanished.',
+      },
+      {
+        id: 'aor_04',
+        tier: 4,
+        lessonIndex: 4,
+        name: '“Pank-A-Squith” Suffragette Board Game',
+        date: 'c. 1909',
+        lessonLink: 'Enquiry 5 · Petitions to “Deeds, Not Words”',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/age_of_revolutions/museum_04_pank_a_squith_game_phm.jpg',
+        archive: 'People’s History Museum, Manchester (CC BY 2.0)',
+        mysteryClues: [
+          { label: 'Title Pun', value: 'Named after Emmeline Pankhurst and Prime Minister Herbert Asquith' },
+          { label: 'Format', value: 'Spiral illustrated board-game squares for family sitting-room tables' },
+          { label: 'Hazards', value: 'Squares make players dodge police lines, jail, or cheering rallies to reach Parliament' },
+        ],
+        mysteryPrompt:
+          'Sold in WSPU shops for two shillings and sixpence, this bright illustrated game let families roll dice from a woman’s home toward Parliament. Why did suffragettes turn bitter political conflict into a family parlour board game?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A fundraising parlour game teaching young players and families about suffrage obstacles while raising campaign cash',
+            isMatch: true,
+            note: 'Spot on — the WSPU ran profitable high-street merchandise shops selling games, scarves, tea sets, and badges to fund organisers and keep Votes for Women normal inside living rooms.',
+          },
+          {
+            id: 'b',
+            text: 'A training board invented by Prime Minister Asquith to teach policemen how to arrest marchers',
+            isMatch: false,
+            note: 'Sold by WSPU branches, Pank-A-Squith clearly celebrates brave suffragettes outsmarting Westminster politicians.',
+          },
+          {
+            id: 'c',
+            text: 'A Napoleon War board game tracking troops across Moscow in 1812',
+            isMatch: false,
+            note: 'Look at the game cards beneath modern wooden figures: they show 1909 London streets, Edwardian suffragettes, and Parliament.',
+          },
+        ],
+        placard:
+          'Sold across WSPU branches around 1909, Pank-A-Squith invited families to race counters down a swirling Edwardian spiral—landing on setbacks like hostile MPs or Holloway Prison before reaching the House of Commons. Merchandising turned kitchen tables and Christmas gifts into smart fundraising for full-time suffrage organisers.',
+        revealHeading: 'What Marches Miss',
+        revealsWhatChroniclesMiss:
+          'Winning women’s votes was also a brilliant consumer and fundraising movement that reached kitchens, tea parties, and children’s games—not just Hyde Park rallies.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'At two shillings and sixpence, middle-class parlours bought this box easily—lower-paid mill workers rarely had spare money for board games.',
+        whyItMatters:
+          'Exposes the clever organisation, money, and cultural persuasion driving Edwardian Votes for Women.',
+      },
+      {
+        id: 'aor_05',
+        tier: 5,
+        lessonIndex: 5,
+        name: 'Margaret Haly’s Holloway Prison Brooch',
+        date: '1912',
+        lessonLink: 'Enquiry 6 · Militancy, Martyrdom & Backlash',
+        accreditationCue: 'Complete Enquiry 6 Quick Check (60%+) or Gap Fill',
+        image: 'images/age_of_revolutions/museum_05_holloway_brooch_1912.jpg',
+        archive: 'National Library of Wales / Museum Collections (CC BY 4.0)',
+        mysteryClues: [
+          { label: 'Metal', value: 'Small silver brooch shaped like Parliament’s chained portcullis gate' },
+          { label: 'Enamel', value: 'Broad convict prison arrow painted in purple, white, and green' },
+          { label: 'Awarded', value: 'Presented exclusively at grand ceremonies to women who served time in Holloway Prison' },
+        ],
+        mysteryPrompt:
+          'Governments locked suffragettes away hoping prison shame would silence them. Why did suffragettes instead invent this silver jewel—featuring a convict’s arrow—and wear it proudly on Sunday coats?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A WSPU "Victoria Cross" badge turning shameful prison terms into an honour worn in public',
+            isMatch: true,
+            note: 'Exactly right — Christabel Pankhurst called the Holloway Brooch the women’s “Victoria Cross,” flipping prison disgrace into badge-of-courage prestige.',
+          },
+          {
+            id: 'b',
+            text: 'A silver House of Commons pass worn exclusively by male cabinet ministers',
+            isMatch: false,
+            note: 'Over the Parliament gate sits a purple, white, and green prison broad arrow—it celebrated imprisoned WSPU activists like Margaret Haly.',
+          },
+          {
+            id: 'c',
+            text: 'A Chartist badge distributed at Kennington Common in 1848',
+            isMatch: false,
+            note: 'The purple, white, and green enamel belongs strictly to the WSPU and 1909–1914 Holloway prisoners.',
+          },
+        ],
+        placard:
+          'Awarded here to Cardiff teacher Margaret Haly after her 1912 imprisonment, the silver Holloway Brooch joined Westminster’s iron portcullis symbol with a colourful prison broad-arrow across the centre. By calling imprisonment Britain’s “Victoria Cross” for women, the WSPU stripped away jail stigma and bonded ex-prisoners across the nation.',
+        revealHeading: 'What Prison Records Miss',
+        revealsWhatChroniclesMiss:
+          'Inside the WSPU, jail and hunger strikes became social honour rather than shame—explaining why the 1913 Cat and Mouse Act failed to break morale.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A treasured prison badge captures deep pride among militant veterans, yet hides how thousands of constitutional NUWSS suffragists rejected prison tactics.',
+        whyItMatters:
+          'Reveals how militant camaraderie reversed state punishment during 1909–1914.',
+      },
+      {
+        id: 'aor_06',
+        tier: 6,
+        lessonIndex: 6,
+        isSynthesisExhibit: true,
+        name: 'Edward VII Copper Penny Defaced “VOTES FOR WOMEN”',
+        date: 'c. 1913',
+        lessonLink: 'Enquiry 7 & Full 1789–1928 Synthesis',
+        accreditationCue: 'Complete Enquiry 7 Quick Check (60%+) to Unlock Finale',
+        image: 'images/age_of_revolutions/museum_06_votes_for_women_penny_bm.jpg',
+        archive: 'The British Museum, London (2004,1112.1, Public Domain)',
+        mysteryClues: [
+          { label: 'Base Object', value: 'Everyday 1903 bronze coin circulating in British shops and trams' },
+          { label: 'Hidden Alteration', value: 'Three defiant words hammered letter-by-letter straight across the king’s profile' },
+          { label: 'Why It Worked', value: 'Banks rarely destroyed metal currency, carrying the secret slogan from pocket to pocket' },
+        ],
+        mysteryPrompt:
+          'Why did militants secretly hammer a three-word slogan across an everyday 1903 coin before spending it at bakers and bus conductors?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'An unstoppable pocket-sized protest circulating daily inside ordinary shoppers’ change',
+            isMatch: true,
+            note: 'Spot on — smashing glass drew arrest, whereas stamping cheap pennies carried “Votes for Women” safely through thousands of bakers, trams, and pockets.',
+          },
+          {
+            id: 'b',
+            text: 'Official commemorative coins minted by Stanley Baldwin’s government in 1928',
+            isMatch: false,
+            note: 'Look closely at the uneven hand-hammered letters struck directly over the dead king’s profile on a 1903 penny.',
+          },
+          {
+            id: 'c',
+            text: 'An assignat token used during the 1793 Reign of Terror in Paris',
+            isMatch: false,
+            note: 'The stamped English words VOTES FOR WOMEN cross a British 1903 Edward VII copper coin.',
+          },
+        ],
+        placard:
+          'Held today in the British Museum, this worn 1903 penny bears bold letter punches hammered directly across King Edward VII’s portrait: VOTES FOR WOMEN. Unlike smashed windows or torched sheds, stamped pennies were awkward to pull from circulation—turning everyday tram fares and bread coins into silent ambassadors of citizenship.',
+        revealHeading: 'What Laws & Statutes Miss',
+        revealsWhatChroniclesMiss:
+          'Rights battles from 1789 to 1928 unfolded not just in statutes and barricades, but through cheap, indestructible everyday tricks in pockets and kitchens.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Few defaced coins survive compared with millions spent—we cannot measure whether stamped pennies changed MPs’ votes as directly as WWI service and pre-war lobbies.',
+        whyItMatters:
+          'Unites the full 1789–1928 arc: everyday objects forced citizens’ demands straight into rulers’ sight.',
+      },
+    ],
+  },
+  us_civil_rights: {
+    unitId: 'us_civil_rights',
+    title: 'US Civil Rights & Global Protest',
+    era: '1954–1968',
+    keyStage: 'KS3 · Year 9',
+    themeColor: '#1d4ed8',
+    curatorDebate: {
+      heading: 'The Curator’s Challenge · What Forced Change From 1954 to 1968?',
+      prompt:
+        'Using these six physical objects instead of laws and speeches alone, pair one object that supports each historical claim below—then write your own Curator’s Plaque.',
+      writtenRecordsTerm: 'speeches and statutes',
+      claimA: {
+        label: 'Claim A · Ordinary People & Daily Survival',
+        text: 'Everyday travellers, bus commuters, student diners, and British passengers endured daily humiliation and forced change through quiet organisation from below.',
+      },
+      claimB: {
+        label: 'Claim B · National Laws & Historic Ceremonies',
+        text: 'Washington rallies, White House signings, and national legal victories were needed to turn local bravery into enforceable rights across whole countries.',
+      },
+      synthesis:
+        'From the 1954 Green Book guiding safe family travel to Rosa Parks’s preserved Montgomery Bus #2857, Woolworth’s Greensboro lunch counter, the 1963 March on Washington programme, President Johnson’s 1965 signing pen, and Bristol’s 1960s Setright bus ticket, freedom required both fearless everyday persistence and decisive legal change on both sides of the Atlantic.',
+    },
+    exhibits: [
+      {
+        id: 'uscr_01',
+        tier: 1,
+        lessonIndex: 0,
+        name: 'The Negro Travelers’ Green Book (1954 Edition)',
+        date: '1954',
+        lessonLink: 'Enquiry 1 · Jim Crow & Emmett Till',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/us_civil_rights/museum_01_green_book_1954.jpg',
+        archive: 'New York Public Library / Schomburg Center (CC0)',
+        mysteryClues: [
+          { label: 'Format', value: '80-page pocket travel handbook costing under one dollar' },
+          { label: 'Author', value: 'Published yearly from 1936 by New York postman Victor Hugo Green' },
+          { label: 'Rule', value: 'Subtitled "Never leave home without it" for Black motorists' },
+        ],
+        mysteryPrompt:
+          'This worn 1954 booklet looks like an ordinary holiday map guide—yet Black parents across America would not drive across state lines without locking it in their glovebox. Why was this small green handbook essential?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A survival directory listing hotels, cafes, and petrol stations safe for Black travellers under Jim Crow',
+            isMatch: true,
+            note: 'Spot on — because whites-only towns ("sundown towns") and segregated motels put Black drivers in real danger, Victor Hugo Green listed safe Black-owned rooms and friendly businesses city by city.',
+          },
+          {
+            id: 'b',
+            text: 'A federal railway timetable printed free for Supreme Court lawyers in Washington',
+            isMatch: false,
+            note: 'Look at its 1954 cover and Victor Hugo Green’s Harlem address—Black motorists needed it because state road guides left them stranded at night.',
+          },
+          {
+            id: 'c',
+            text: 'A school textbook issued after the 1954 Brown v. Board ruling',
+            isMatch: false,
+            note: 'Notice it lists "Hotels, Tourist Homes, Barber Shops, Restaurants"—practical roadside shelters for travellers, not classroom lessons.',
+          },
+        ],
+        placard:
+          'Compiled by Harlem postman Victor Hugo Green from 1936 to 1966, the Green Book became an indispensable survival kit for Black motorists during the Jim Crow era. In the very year the Supreme Court handed down Brown v. Board, Black drivers still risked refusal, arrest, or mob attack after dark if they entered an unknown town without checking Green’s verified list of safe homes and cafes.',
+        revealHeading: 'What Court Rulings Miss',
+        revealsWhatChroniclesMiss:
+          'Even as NAACP lawyers won headline court battles in Washington, daily travel and family holidays stayed dangerous and humbling for ordinary families across America.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'The Green Book shows where safe havens existed for car owners—not the deeper isolation of poorer rural sharecroppers who could not afford a car or leave their county.',
+        whyItMatters:
+          'Reveals the hidden geography of everyday fear that drove families toward the civil rights struggle.',
+      },
+      {
+        id: 'uscr_02',
+        tier: 2,
+        lessonIndex: 1,
+        name: 'Montgomery City Lines Bus No. 2857 (Preserved 1948 GM Coach)',
+        date: '1955',
+        lessonLink: 'Enquiry 2 · Montgomery & Little Rock',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/us_civil_rights/museum_02_montgomery_bus_2857_henry_ford.jpg',
+        archive: 'The Henry Ford Museum, Dearborn, Michigan (CC BY 2.0)',
+        mysteryClues: [
+          { label: 'Vehicle', value: 'Yellow-and-green General Motors transit bus, fleet number 2857' },
+          { label: 'Layout', value: 'Ten front rows behind the driver plus middle row behind "White Only"' },
+          { label: 'Condition', value: 'Rescued from a rusting Alabama cotton field in 2001 and restored' },
+        ],
+        mysteryPrompt:
+          'Restored down to its green metal seats and overhead hand straps, this heavy 1948 city bus spent thirty years rotting beside an Alabama farm field. Why did museum curators spend hundreds of thousands of pounds saving this exact vehicle?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'It is the actual Montgomery Bus 2857 on which Rosa Parks refused to give up her seat in December 1955',
+            isMatch: true,
+            note: 'Spot on — serial plates and Alabama state records confirmed this exact GM coach ran the Cleveland Avenue line where driver James Blake ordered Rosa Parks to stand on 1 December 1955.',
+          },
+          {
+            id: 'b',
+            text: 'A US Army troop carrier used by the 101st Airborne in Little Rock in 1957',
+            isMatch: false,
+            note: 'Look at the bright yellow-and-green city transit paint and fare box by the door—this was a civilian municipal bus in Alabama, not an Arkansas Army truck.',
+          },
+          {
+            id: 'c',
+            text: 'The Greyhound coach firebombed by Klansmen in Anniston in May 1961',
+            isMatch: false,
+            note: 'The Anniston Greyhound bus burned down to a twisted metal shell in 1961; Bus 2857 was a local city transit bus preserved intact.',
+          },
+        ],
+        placard:
+          'Built in Pontiac, Michigan in 1948 and shipped south to Montgomery City Lines, Bus 2857 carried hundreds of domestic maids, factory hands, and schoolchildren daily. When Rosa Parks sat calmly in row five on 1 December 1955—legally in the middle section, yet ordered back so a white man could sit—this narrow steel aisle became the starting line of a 381-day mass boycott.',
+        revealHeading: 'What Trial Transcripts Miss',
+        revealsWhatChroniclesMiss:
+          'Stepping inside the cramped aisle proves segregation was not an abstract court clause: drivers controlled tiny everyday movements down to the exact row where tired workers could rest.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Looking at a quiet museum bus today cannot capture the bitter rain walks, 300 church carpool dispatchers, and Jo Ann Robinson’s 52,000 leaflets that kept this bus empty for over a year.',
+        whyItMatters:
+          'Anchors the Montgomery Bus Boycott inside the real, physical space where one woman’s "No" changed history.',
+      },
+      {
+        id: 'uscr_03',
+        tier: 3,
+        lessonIndex: 2,
+        name: 'Greensboro F. W. Woolworth Porcelain Lunch Counter & Chrome Stools',
+        date: '1960',
+        lessonLink: 'Enquiry 3 · Sit-Ins & Freedom Rides',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/us_civil_rights/museum_03_woolworth_lunch_counter_nmah.jpg',
+        archive: 'Smithsonian National Museum of American History, Washington D.C. (CC BY 2.0)',
+        mysteryClues: [
+          { label: 'Fixtures', value: 'Four fixed chrome-plated swivel stools facing a marble-effect bar' },
+          { label: 'Rule', value: 'Black customers could buy notebooks and toothpaste, yet never sit here' },
+          { label: 'Moment', value: 'Four students ordered coffee and apple pie at 4:30 p.m. in winter 1960' },
+        ],
+        mysteryPrompt:
+          'Why did four padded diner stools and a clean plastic-topped counter earn a place of honour inside America’s national history museum in Washington D.C.?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Four Black college freshmen launched the 1960 Greensboro sit-in wave by sitting politely at these stools',
+            isMatch: true,
+            note: 'Spot on — Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond sat quietly at this exact counter on 1 February 1960, sparking sit-ins across 55 cities.',
+          },
+          {
+            id: 'b',
+            text: 'A Northern diner opened exclusively for Black Panther Free Breakfasts in 1966',
+            isMatch: false,
+            note: 'The Panthers served hot breakfasts inside church halls and community centres in Oakland and Chicago, not commercial F. W. Woolworth department stores.',
+          },
+          {
+            id: 'c',
+            text: 'An integrated Birmingham cafeteria closed by Bull Connor in 1963',
+            isMatch: false,
+            note: 'This exact four-seat section comes from Greensboro, North Carolina, saved when the Woolworth store closed decades later.',
+          },
+        ],
+        placard:
+          'In February 1960, Black shoppers at F. W. Woolworth’s Greensboro branch could spend their wages freely at stationery and clothing counters—yet staff barred them from sitting on these four chrome stools for coffee. By staying dressed in suits and remaining calm until closing time, four teenage students turned an everyday dime-store counter into the spark of student-led direct action.',
+        revealHeading: 'What National Laws Miss',
+        revealsWhatChroniclesMiss:
+          'Jim Crow humiliation often hit young customers inside ordinary shops they already funded—making commercial lunch counters an ideal stage for non-violent pressure.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Four quiet stools behind museum glass do not show the spitting, ketchup poured over student heads, or Ella Baker’s crucial organising conference that turned one store protest into SNCC.',
+        whyItMatters:
+          'Shows how ordinary nineteen-year-old students used consumer spaces to transform civil rights tactics.',
+      },
+      {
+        id: 'uscr_04',
+        tier: 4,
+        lessonIndex: 3,
+        name: 'Official Programme: March on Washington for Jobs and Freedom (28 August 1963)',
+        date: '28 Aug 1963',
+        lessonLink: 'Enquiry 4 · Birmingham & March on Washington',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/us_civil_rights/museum_04_march_on_washington_program_1963.jpg',
+        archive: 'Library of Congress / National Museum of African American History & Culture (Public Domain)',
+        mysteryClues: [
+          { label: 'Format', value: 'Folded black-and-white printed handout handed out on the National Mall' },
+          { label: 'Details', value: 'Lists hymns, speakers, and "For Jobs and Freedom" alongside full 10 demands' },
+          { label: 'Design', value: 'Planned carefully in Harlem by Bayard Rustin for 250,000 arrivals' },
+        ],
+        mysteryPrompt:
+          'Most textbooks remember only four famous words—"I Have a Dream"—from August 1963. Look closely at this original folded programme handed to marchers: what else does it prove was central to that day?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'The march demanded real wages, decent housing, and voting rights as fiercely as ending public bans',
+            isMatch: true,
+            note: 'Spot on — printed inside the title "For Jobs and Freedom", the flyer lists a higher minimum wage, fair hiring, and ending segregation in every school and ballot box.',
+          },
+          {
+            id: 'b',
+            text: 'A ticket brochure for Bristol Omnibus passengers in western England',
+            isMatch: false,
+            note: 'Its cover clearly names the "Lincoln Memorial, Washington, D.C., August 28, 1963"—though Bristol protesters won their own bus battle on that very same date!',
+          },
+          {
+            id: 'c',
+            text: 'An official White House banquet menu prepared by President Lyndon Johnson',
+            isMatch: false,
+            note: 'Civil rights organiser Bayard Rustin and union leader A. Philip Randolph printed this programme for 250,000 citizens pressing Congress from the street.',
+          },
+        ],
+        placard:
+          'Distributed along Constitution Avenue to 250,000 marchers on 28 August 1963, this simple folded programme captures the sheer discipline behind the March on Washington. Bayard Rustin’s team arranged trains, first-aid tents, marshals, and strict timings—uniting churches, student SNCC activists, and trade unions behind both federal laws and economic justice.',
+        revealHeading: 'What One Speech Misses',
+        revealsWhatChroniclesMiss:
+          'Martin Luther King Jr.’s "I Have a Dream" soared last on the bill, yet the march was built equally around Bayard Rustin’s union planning and the fight for jobs and fair pay.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A tidy printed timetable hides last-minute tensions—such as leaders forcing young SNCC chair John Lewis to soften his angry speech minutes before stepping up to the microphones.',
+        whyItMatters:
+          'Restores the economic demands ("For Jobs and Freedom") and hidden organisation behind 28 August 1963.',
+      },
+      {
+        id: 'uscr_05',
+        tier: 5,
+        lessonIndex: 4,
+        name: 'President Johnson’s Signing Pen (Voting Rights Act, 6 August 1965)',
+        date: '6 Aug 1965',
+        lessonLink: 'Enquiry 5 · Freedom Summer & Selma',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/us_civil_rights/museum_05_lbj_voting_rights_pen_1965.jpg',
+        archive: 'National Museum of American History, Smithsonian / The White House (CC0)',
+        mysteryClues: [
+          { label: 'Object', value: 'Blue-and-silver Esterbrook fountain pen stamped "THE PRESIDENT — THE WHITE HOUSE"' },
+          { label: 'Customs', value: 'Lyndon Johnson used dozens of pens, writing one tiny stroke of his name with each' },
+          { label: 'Recipient', value: 'Presented after signing to pioneering Black journalist Ethel L. Payne' },
+        ],
+        mysteryPrompt:
+          'Why did President Lyndon Johnson swap between dozens of almost identical blue pens during a single ceremony in the Capitol Rotunda on 6 August 1965?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'To gift a historic pen to campaigners, reporters, and allies like Rosa Parks and Ethel Payne who fought for the Act',
+            isMatch: true,
+            note: 'Spot on — Johnson signed the Voting Rights Act slowly using multiple pens so key activists, lawmakers, and Black press reporter Ethel Payne could keep the instruments that ended Southern literacy tests.',
+          },
+          {
+            id: 'b',
+            text: 'Because fountain pen ink dried instantly in Montgomery’s bus offices',
+            isMatch: false,
+            note: 'Stamped "THE PRESIDENT — THE WHITE HOUSE", this ceremonial gift pen was kept by journalist Ethel Payne as a keepsake of federal voting law.',
+          },
+          {
+            id: 'c',
+            text: 'It belonged to Chief Justice Earl Warren when he signed Brown v. Board in 1954',
+            isMatch: false,
+            note: 'Notice "THE PRESIDENT — THE WHITE HOUSE" stamped on its blue barrel—President Johnson awarded these pens on 6 August 1965.',
+          },
+        ],
+        placard:
+          'On 6 August 1965, inside the US Capitol room where Abraham Lincoln had signed wartime emancipation measures a century earlier, President Lyndon Johnson used over fifty Esterbrook pens to sign the Voting Rights Act. He handed this pen to Ethel L. Payne—the "First Lady of the Black Press"—honouring the reporters and Selma marchers whose persistence forced Washington to act.',
+        revealHeading: 'What Street Photos Miss',
+        revealsWhatChroniclesMiss:
+          'Signing ceremonies turned five months of terror on Selma’s bridge into permanent federal power—banning literacy tests immediately and sending registrars across the Deep South.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A shiny White House pen cannot show why six months later Alice Irby still paid a Selma poll tax, or why federal ballot laws never ended urban unemployment in northern cities.',
+        whyItMatters:
+          'Connects grassroots courage on Edmund Pettus Bridge directly to the pen strokes that rewrote Southern voting.',
+      },
+      {
+        id: 'uscr_06',
+        tier: 6,
+        isSynthesisExhibit: true,
+        lessonIndex: 6,
+        name: 'Bristol Omnibus Company Setright Paper Ticket (1960s)',
+        date: '1960–1963',
+        lessonLink: 'Enquiry 7 · Global Protest: Bristol & 1968',
+        accreditationCue: 'Complete Enquiry 7 Quick Check (60%+) or Gap Fill',
+        image: 'images/us_civil_rights/museum_06_bristol_omnibus_setright_ticket_1960.jpg',
+        archive: 'Bristol Transport Collection / Wikimedia Commons (CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Currency', value: 'British pre-decimal fare stamped "1s 3d" (one shilling and threepence)' },
+          { label: 'Machine', value: 'Cranked out on a chest-strapped mechanical roll dispenser used by uniformed UK ticket staff' },
+          { label: 'Detail', value: 'Serial code "390" printed atop narrow paper strip from a western city route' },
+        ],
+        mysteryPrompt:
+          'Look closely at the currency ("1s 3d") and torn paper edge. This cheap travel slip never crossed an American highway—yet it sits directly beside Montgomery and Selma in our global civil rights story. How could refusing to buy slips like this force a British city to drop an unwritten colour bar?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A four-month commuter boycott hit ticket takings so hard that western UK transit bosses dropped their ban on Black and Asian crews',
+            isMatch: true,
+            note: 'Spot on — in April 1963, Paul Stephenson, Guy Bailey, Roy Hackett, and Owen Henry launched a Bristol Omnibus boycott inspired by Rosa Parks, forcing the company to end its whites-only crew rule on 28 August 1963.',
+          },
+          {
+            id: 'b',
+            text: 'An Alabama poll tax receipt proving voters paid to register in Dallas County',
+            isMatch: false,
+            note: 'Check the pre-decimal British coin price ("1s 3d")—this ticket came from British daily transit, not US county tax offices.',
+          },
+          {
+            id: 'c',
+            text: 'A pass issued to students entering Little Rock Central High in 1957',
+            isMatch: false,
+            note: 'A mechanical Setright machine printed fare tickets for paying UK passengers, not Arkansas school security passes.',
+          },
+        ],
+        placard:
+          'Cranked from a Setright Speed ticket machine worn around a conductor’s chest, this narrow paper slip reminds us how British transport looked during the early 1960s. Because an unwritten union and company colour bar excluded qualified Caribbean and Asian staff like eighteen-year-old Guy Bailey, Bristolians stopped buying these tickets until the ban fell on 28 August 1963—the exact day Dr King spoke in Washington.',
+        revealHeading: 'What US-Only Timelines Miss',
+        revealsWhatChroniclesMiss:
+          'Civil rights was never solely an American story: Black and Asian Britons adapted US boycott tactics to win real British change before Westminster passed the 1965 Race Relations Act.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A single surviving fare ticket shows everyday revenue on city streets—not the older anti-colonial roots of Claudia Jones’s West Indian Gazette or Indian Workers’ Associations.',
+        whyItMatters:
+          'Crowns the 1954–1968 unit by proving how cheap everyday choices across the Atlantic linked global freedom struggles.',
       },
     ],
   },

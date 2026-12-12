@@ -2135,7 +2135,7 @@ export default {
       "enquiryQuestion": "How did women’s campaigning and wartime work win the vote in 1918?",
       "banner_caption": "Women’s Coronation Suffrage Procession Through London (17 June 1911, LSE Women’s Library): Marching behind a banner recording '690 Imprisonments to Win Freedom for Women', over 40,000 suffragists and suffragettes united ahead of King George V’s coronation.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "causal_pie",
         "live_lab": true,
@@ -4062,7 +4062,7 @@ export default {
       "enquiryQuestion": "Why and how did post-war Britain create the Welfare State and free NHS?",
       "banner_caption": "VE Day Crowds Packed Across Whitehall, London (8 May 1945, Ministry of Information): Shared sacrifice through six years of total war forged a popular determination never to return to 1930s poverty—powering the creation of Britain’s Welfare State and NHS.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "weighing_pyramid",
         "live_lab": false,
@@ -6106,7 +6106,7 @@ export default {
       "enquiryQuestion": "Why did the Windrush generation come to Britain, and what hostility did they face?",
       "banner_caption": "Tate Central Library and Civic Plaza at Windrush Square, Brixton, South London: Heart of Britain’s post-war Caribbean community, where Windrush pioneers settled from June 1948 despite the informal housing colour bar.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "historiography_spectrum",
         "live_lab": true,
@@ -7994,7 +7994,7 @@ export default {
       "enquiryQuestion": "How did the 1963 Bristol Bus Boycott help win Britain’s first Race Relations laws?",
       "banner_caption": "1960s Green-and-Cream Bristol Omnibus Company Bus 2934 ('City Centre Circle — Temple Meads'): State-owned operator whose refusal to employ Black or Asian drivers and conductors sparked the landmark four-month 1963 Bristol Bus Boycott.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -10028,7 +10028,7 @@ export default {
       "enquiryQuestion": "How did the threat of nuclear war spark protest and shape British life?",
       "banner_caption": "Royal Air Force Avro Vulcan B.2 Strategic Nuclear V-Bomber (XL426): Backbone of Britain’s airborne nuclear deterrent during the Cold War, kept on four-minute readiness while CND campaigners marched for nuclear disarmament.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "living_graph",
         "live_lab": true,
@@ -10091,7 +10091,7 @@ export default {
       "enquiryQuestion": "How did grassroots protest win equal pay, LGBTQ+, union, and disability rights (1967–1995)?",
       "prologue": "Between 1967 and 1995, waves of ordinary Britons refused to wait quietly for Westminster to grant equal rights. From sewing machinists walking out at Ford Dagenham to Pride marchers and disabled campaigners blocking London buses, grassroots protest forced historic changes in the law.",
       "prologue_audio": "/audio/lessons/post_war_britain/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
@@ -10317,7 +10317,9 @@ export default {
           "context": "The 1967 Act applied only to England and Wales (excluding Scotland until 1980 and Northern Ireland until 1982), prompting activists to stage Britain’s first open Pride march in London on 1 July 1972.",
           "question": "What two strict legal limits in Source B show why many activists kept protesting after 1967—such as at the first Pride march in 1972?",
           "model_answer": "Source B shows the 1967 Act only decriminalised private acts between men aged twenty-one or over, and lost protection if more than two people were present. These tight restrictions—alongside ongoing police club raids and exclusions in Scotland and Northern Ireland—drove campaigners to march openly at Pride 1972.",
-          "audio": "/audio/sources/post_war_britain/lesson_6_sB.mp3"
+          "audio": "/audio/sources/post_war_britain/lesson_6_sB.mp3",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_6_sB.mp3",
+          "studio_voice_label": "The Sexual Offences Act 1967"
         },
         {
           "id": "pwb_l6_src_c",
@@ -10330,7 +10332,9 @@ export default {
           "context": "An East African Asian migrant, Jayaben Desai led fellow female workers—dubbed the “Strikers in Saris”—in a nearly two-year picket over low wages, compulsory overtime, and union recognition.",
           "question": "Why did Jayaben Desai compare her fellow Grunwick strikers to “lions” in Source C, and how did British unions respond?",
           "model_answer": "Desai used the “lions” metaphor to warn managers that South Asian women workers refused to stay obedient or intimidated. Her bold defiance rallied postal boycotts and 20,000 trade union pickets outside the Willesden gates.",
-          "audio": "/audio/sources/post_war_britain/lesson_6_sC.mp3"
+          "audio": "/audio/sources/post_war_britain/lesson_6_sC.mp3",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_6_sC.mp3",
+          "studio_voice_label": "Jayaben Desai Confronts Grunwick…"
         },
         {
           "id": "pwb_l6_src_d",
@@ -10357,7 +10361,9 @@ export default {
           "context": "Championing the social model of disability, DAN activists handcuffed wheelchairs to inaccessible London buses to shame Parliament into making physical access a legal right.",
           "question": "How do DAN’s slogans and the 1995 Act wording in Source E prove a shift from charity to enforceable civil rights?",
           "model_answer": "Rejecting patronising pity and charity tins with “Rights not charity”, DAN activists argued society’s steps and buses blocked equality. Source E shows the 1995 Act finally making discrimination in jobs and services unlawful by statute.",
-          "audio": "/audio/sources/post_war_britain/lesson_6_sE.mp3"
+          "audio": "/audio/sources/post_war_britain/lesson_6_sE.mp3",
+          "studio_audio": "/audio/sources/post_war_britain/lesson_6_sE.mp3",
+          "studio_voice_label": "The Disability Discrimination Ac…"
         }
       ],
       "workbook_stages": [

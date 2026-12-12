@@ -31,6 +31,7 @@ const ACCENTS = {
   monarchy_religion_power: '#5b21b6',
   water_and_sanitation: '#075985',
   first_british_empire: '#7c2d12',
+  age_of_revolutions: '#1e3a8a',
   industrialisation_and_empire: '#44403c',
   second_british_empire: '#1e3a8a',
   australia: '#92400e',
@@ -40,6 +41,7 @@ const ACCENTS = {
   medieval_world_connected: '#163a5f',
   the_shoah: '#1e293b',
   post_war_britain: '#115e59',
+  us_civil_rights: '#1d4ed8',
   cold_war: '#991b1b',
   // GCSE (only where the unit JSON colour is missing or too light)
   aqa_conflict_asia: '#1e3a5f',
@@ -59,6 +61,7 @@ const KS3_UNITS = new Set([
   'monarchy_religion_power',
   'water_and_sanitation',
   'first_british_empire',
+  'age_of_revolutions',
   'industrialisation_and_empire',
   'second_british_empire',
   'australia',
@@ -68,6 +71,7 @@ const KS3_UNITS = new Set([
   'medieval_world_connected',
   'the_shoah',
   'post_war_britain',
+  'us_civil_rights',
   'cold_war',
 ]);
 

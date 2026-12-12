@@ -143,6 +143,7 @@ export function renderDashboard() {
     medieval_world_connected: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • World Study', stageLabel: 'KS3 • World Study' },
     monarchy_religion_power: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Early Modern', stageLabel: 'KS3 • Early Modern' },
     first_british_empire: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Global & Empire', stageLabel: 'KS3 • Global & Empire' },
+    age_of_revolutions: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Revolutions & Rights', stageLabel: 'KS3 • Revolutions & Rights' },
     industrialisation_and_empire: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Industry & Reform', stageLabel: 'KS3 • Industry & Reform' },
     second_british_empire: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Global & Empire', stageLabel: 'KS3 • Global & Empire' },
     australia: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • World Study', stageLabel: 'KS3 • World Study' },
@@ -152,6 +153,7 @@ export function renderDashboard() {
     the_shoah: { year: 9, eraGroup: 'ks3-modern', stage: 'ks3', eraBadge: 'KS3 • Holocaust Study', stageLabel: 'KS3 • Holocaust Study' },
     cold_war: { year: 9, eraGroup: 'ks3-modern', stage: 'ks3', eraBadge: 'KS3 • Modern World', stageLabel: 'KS3 • Modern World' },
     post_war_britain: { year: 9, eraGroup: 'ks3-modern', stage: 'ks3', eraBadge: 'KS3 • Modern Britain', stageLabel: 'KS3 • Modern Britain' },
+    us_civil_rights: { year: 9, eraGroup: 'ks3-modern', stage: 'ks3', eraBadge: 'KS3 • Modern World', stageLabel: 'KS3 • Modern World' },
   };
   const ks3Order = Object.keys(ks3Meta);
   const ks3Units = units
@@ -378,6 +380,7 @@ export function renderDashboard() {
       great_war_part2: 'center 25%',
       interwar_ww2: 'center 25%',
       medieval_world_connected: 'center 35%',
+      age_of_revolutions: 'center 35%',
       australia: 'center 70%',
       weimar_nazi_germany: 'center 20%',
       russia_soviet_union: 'center 25%',
@@ -385,6 +388,7 @@ export function renderDashboard() {
       usa: 'center 22%',
       cold_war: 'center 25%',
       post_war_britain: 'center 20%',
+      us_civil_rights: 'center 25%',
       ks2_crime_and_punishment: '24% 38%',
     };
     const bgPos = String(unit.cover_image_position || positionFallbacks[unit.id] || 'center 22%').replace(/\bcentre\b/gi, 'center');

@@ -104,6 +104,7 @@ export function refreshSidebarUnits() {
       'medieval_world_connected',
       'monarchy_religion_power',
       'first_british_empire',
+      'age_of_revolutions',
       'industrialisation_and_empire',
       'second_british_empire',
       'australia',
@@ -113,6 +114,7 @@ export function refreshSidebarUnits() {
       'the_shoah',
       'cold_war',
       'post_war_britain',
+      'us_civil_rights',
     ]);
     const gcseUnits = getOrderedUnits([
       'crime_punishment',

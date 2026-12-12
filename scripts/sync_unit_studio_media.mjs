@@ -175,7 +175,7 @@ function formatBridgeHtml(label) {
 }
 
 function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
-  const prefix = `l${sheet.num}`;
+  const prefix = `l${sheet.num || (sheet.lessonNum != null ? String(sheet.lessonNum).padStart(2, '0') : '01')}`;
   const c = sheet.cards;
   const b = sheet.bridges;
   const audioBase = `/audio/visual_sheets/${unitId}`;
@@ -538,7 +538,7 @@ function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
 
     <footer class="sheet-footer">
       <span>HistoryStep • ${escHtml(courseFooterTitle)} (${escHtml(sheet.ktBadge)})</span>
-      <span>Authentic Archival Sources: ${escHtml(sheet.provenanceNote)}</span>
+      <span>Authentic Archival Sources: ${escHtml(sheet.provenanceNote || 'Verified Archival Collections')}</span>
     </footer>
   </main>
 
@@ -1221,11 +1221,26 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
     };
     sheetHashes.voiceKey = persona.key;
 
+    const infoManifestPath = path.join(ROOT, 'public', 'data', 'infographics_manifest.json');
+    const infoManifest = fs.existsSync(infoManifestPath)
+      ? JSON.parse(fs.readFileSync(infoManifestPath, 'utf8'))
+      : null;
+    const prevManifestByLesson = new Map(
+      ((infoManifest && infoManifest[unitId]) || []).map((item) => [item.lessonId, item]),
+    );
+
     let rebuiltHtmlCount = 0;
     let coAdaptWarnings = 0;
     const manifestItems = [];
 
-    for (const { lesson, sheet } of sheetsWithLessons) {
+    for (let sIdx = 0; sIdx < sheetsWithLessons.length; sIdx++) {
+      const { lesson, sheet: rawSheet } = sheetsWithLessons[sIdx];
+      const resolvedNum =
+        rawSheet.num ||
+        (rawSheet.lessonNum != null
+          ? String(rawSheet.lessonNum).padStart(2, '0')
+          : String(sIdx + 1).padStart(2, '0'));
+      const sheet = rawSheet.num ? rawSheet : { ...rawSheet, num: resolvedNum };
       const nBlocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
 
       sheet.cards.forEach((card, idx) => {
@@ -1268,28 +1283,31 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
         }
       });
 
-      const fileName = `lesson_${sheet.num}_visual_story.html`;
+      const fileName = `lesson_${resolvedNum}_visual_story.html`;
       const html = renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet);
       const changedPub = writeIfChanged(path.join(pubSheetDir, fileName), html);
       const changedSrc = writeIfChanged(path.join(srcSheetDir, fileName), html);
       if (changedPub || changedSrc) rebuiltHtmlCount++;
 
-      manifestItems.push({
+      const prevItem = prevManifestByLesson.get(lesson.id) || {};
+      const nextItem = {
         unit: unitId,
         lessonId: lesson.id,
-        slug: sheet.slug,
+        ...((sheet.slug || prevItem.slug) ? { slug: sheet.slug || prevItem.slug } : {}),
         title: `${sheet.title} (${sheet.datesBadge})`,
         topic: sheet.topicLabel,
         type: 'visual_story_sheet',
+        ...(prevItem.cinemaMode ? { cinemaMode: true } : {}),
         aspect: 'landscape',
         image: '',
-        thumbUrl: sheet.thumbUrl,
+        ...((sheet.thumbUrl || prevItem.thumbUrl) ? { thumbUrl: sheet.thumbUrl || prevItem.thumbUrl } : {}),
         interactiveUrl: `/units/${unitId}/visual_sheets/${fileName}`,
         keyPoints: sheet.cards.map((c) => `${c.badge} (${c.date}): ${c.heading} — ${c.stat}`),
-      });
+      };
+      manifestItems.push(nextItem);
 
       // Audio hash checks for the cards (Connective + Word-for-Word Card Text) + 1 takeaway
-      const prefix = `l${sheet.num}`;
+      const prefix = `l${resolvedNum}`;
       const expectedClips = [
         ...sheet.cards.map((c, idx) => ({
           id: `${prefix}_s${idx + 1}`,
@@ -1340,9 +1358,7 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
     saveHashManifest(sheetHashPath, sheetHashes);
 
     // Sync public/data/infographics_manifest.json
-    const infoManifestPath = path.join(ROOT, 'public', 'data', 'infographics_manifest.json');
-    if (fs.existsSync(infoManifestPath)) {
-      const infoManifest = JSON.parse(fs.readFileSync(infoManifestPath, 'utf8'));
+    if (infoManifest) {
       infoManifest[unitId] = manifestItems;
       writeIfChanged(infoManifestPath, JSON.stringify(infoManifest, null, 2) + '\n');
     }

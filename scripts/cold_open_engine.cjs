@@ -36,6 +36,7 @@ const KS3_UNITS = new Set([
   'post_war_britain',
   'second_british_empire',
   'the_shoah',
+  'us_civil_rights',
   'water_and_sanitation',
 ]);
 

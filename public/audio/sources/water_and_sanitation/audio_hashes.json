@@ -16,11 +16,11 @@
       "updatedAt": "2026-11-23T23:07:32.096Z"
     },
     "lesson_3_sA": {
-      "hash": "75465463f97b8777",
-      "bytes": 124460,
+      "hash": "0313b2b914c0c847",
+      "bytes": 103724,
       "voiceKey": "male_historian",
-      "badge": "John Stow (1598)",
-      "updatedAt": "2026-11-23T23:07:33.237Z"
+      "badge": "Lord Mayor’s Orders on Female \"W…",
+      "updatedAt": "2026-12-12T22:12:56.074Z"
     },
     "lesson_3_sD": {
       "hash": "763a03ec8384eedd",
@@ -77,6 +77,55 @@
       "voiceKey": "female_historian",
       "badge": "Seneca the Younger",
       "updatedAt": "2026-11-23T23:12:19.946Z"
+    },
+    "lesson_3_sC": {
+      "hash": "c93eb9dd13fdfcc0",
+      "bytes": 138572,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Dekker (1603)",
+      "updatedAt": "2026-12-12T22:12:56.612Z"
+    },
+    "lesson_5_sSOURCEB": {
+      "hash": "19e0cb893e848c44",
+      "bytes": 154796,
+      "voiceKey": "male_historian",
+      "badge": "John Snow on Susannah Eley of Ha…",
+      "updatedAt": "2026-12-12T22:12:58.309Z"
+    },
+    "lesson_6_sA": {
+      "hash": "58b60778ef09c245",
+      "bytes": 136076,
+      "voiceKey": "male_historian",
+      "badge": "Octavia Hill (1875)",
+      "updatedAt": "2026-12-12T22:13:25.728Z"
+    },
+    "lesson_6_sC": {
+      "hash": "e672bfd7022ef8cc",
+      "bytes": 118316,
+      "voiceKey": "female_historian",
+      "badge": "Mary Seacole on Cholera Contagio…",
+      "updatedAt": "2026-12-12T22:19:23.755Z"
+    },
+    "lesson_1_sC": {
+      "hash": "49950ae5fb392669",
+      "bytes": 114668,
+      "voiceKey": "female_historian",
+      "badge": "Bath Curse Tablet of Docilianus…",
+      "updatedAt": "2026-12-12T22:19:29.444Z"
+    },
+    "lesson_2_sC": {
+      "hash": "96167245a222469c",
+      "bytes": 107948,
+      "voiceKey": "female_historian",
+      "badge": "London Assize of Nuisance (1314)",
+      "updatedAt": "2026-12-12T22:19:29.843Z"
+    },
+    "lesson_4_sSOURCED": {
+      "hash": "3578de83ad0b58ec",
+      "bytes": 153548,
+      "voiceKey": "female_historian",
+      "badge": "Henry Mayhew on Jacob’s Island…",
+      "updatedAt": "2026-12-12T22:19:30.443Z"
     }
   }
 }

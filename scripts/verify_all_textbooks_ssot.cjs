@@ -58,6 +58,15 @@ const CATALOG = [
   },
   {
     tier: 'KS3',
+    id: 'age_of_revolutions',
+    title: 'Age of Revolutions & Votes for Women, 1789–1928',
+    pages: 20,
+    pdf: 'public/pdfs/age_of_revolutions_textbook.pdf',
+    html: 'public/units/age_of_revolutions/textbook.html',
+    standard: '20-Page 7-Spread Master Saddle-Stitch',
+  },
+  {
+    tier: 'KS3',
     id: 'the_shoah',
     title: 'The Holocaust / The Shoah, 1933–1948',
     pages: 20,
@@ -90,6 +99,15 @@ const CATALOG = [
     pages: 20,
     pdf: 'public/pdfs/first_british_empire_textbook.pdf',
     html: 'public/units/first_british_empire/textbook.html',
+    standard: '20-Page 7-Spread Master Saddle-Stitch',
+  },
+  {
+    tier: 'KS3',
+    id: 'us_civil_rights',
+    title: 'US Civil Rights & Global Protest, 1954–1968',
+    pages: 20,
+    pdf: 'public/pdfs/us_civil_rights_textbook.pdf',
+    html: 'public/units/us_civil_rights/textbook.html',
     standard: '20-Page 7-Spread Master Saddle-Stitch',
   },
   {

@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_sC": {
+      "hash": "e6864681c4418c3c",
+      "bytes": 56684,
+      "voiceKey": "female_historian",
+      "badge": "Soviet Ambassador Shtykov’s Code…",
+      "updatedAt": "2026-12-12T21:31:18.202Z"
+    },
+    "lesson_1_sE": {
+      "hash": "8bc7d7a7515efcd5",
+      "bytes": 63500,
+      "voiceKey": "female_historian",
+      "badge": "Testimony of Lee Yong-su",
+      "updatedAt": "2026-12-12T21:31:18.594Z"
+    },
+    "lesson_2_sE": {
+      "hash": "961672d38c0189c8",
+      "bytes": 66860,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of Kim Sung-ok",
+      "updatedAt": "2026-12-12T21:31:19.601Z"
+    },
+    "lesson_3_sA": {
+      "hash": "e981b74d91e68a54",
+      "bytes": 69740,
+      "voiceKey": "female_historian",
+      "badge": "Mao Zedong’s Telegram Explaining…",
+      "updatedAt": "2026-12-12T21:31:20.359Z"
+    },
+    "lesson_3_sC": {
+      "hash": "09fd566ab1015f74",
+      "bytes": 71564,
+      "voiceKey": "female_historian",
+      "badge": "Account of a Chinese People’s Vo…",
+      "updatedAt": "2026-12-12T21:31:20.829Z"
+    },
+    "lesson_12_sB": {
+      "hash": "71543f8d1d746200",
+      "bytes": 62828,
+      "voiceKey": "male_historian",
+      "badge": "Former Defense Secretary Robert…",
+      "updatedAt": "2026-12-12T21:31:22.721Z"
+    },
+    "lesson_4_sE": {
+      "hash": "9f9bdd92e9bb2345",
+      "bytes": 57740,
+      "voiceKey": "female_historian",
+      "badge": "Excerpt from President Truman’s…",
+      "updatedAt": "2026-12-12T21:31:24.067Z"
+    },
+    "lesson_5_sC": {
+      "hash": "3c9bc820f46a13d5",
+      "bytes": 96428,
+      "voiceKey": "female_historian",
+      "badge": "Final Declaration of the Geneva…",
+      "updatedAt": "2026-12-12T21:31:25.153Z"
+    },
+    "lesson_6_sA": {
+      "hash": "801c4db5a2569129",
+      "bytes": 77804,
+      "voiceKey": "female_historian",
+      "badge": "US State Department Telegram No.…",
+      "updatedAt": "2026-12-12T21:31:25.961Z"
+    },
+    "lesson_6_sC": {
+      "hash": "f0418292abfee16b",
+      "bytes": 83852,
+      "voiceKey": "female_historian",
+      "badge": "The Gulf of Tonkin Resolution —…",
+      "updatedAt": "2026-12-12T21:31:26.342Z"
+    },
+    "lesson_6_sE": {
+      "hash": "67de42c428f2a91f",
+      "bytes": 72140,
+      "voiceKey": "female_historian",
+      "badge": "Diary Entry of a US Marine Landi…",
+      "updatedAt": "2026-12-12T21:31:26.760Z"
+    },
+    "lesson_7_sC": {
+      "hash": "d8cf2cccc62af231",
+      "bytes": 82028,
+      "voiceKey": "female_historian",
+      "badge": "Vietcong Political Cadre Instruc…",
+      "updatedAt": "2026-12-12T21:31:30.728Z"
+    },
+    "lesson_9_sA": {
+      "hash": "987b46b7af89aa27",
+      "bytes": 101324,
+      "voiceKey": "female_historian",
+      "badge": "President Nixon’s Speech Announc…",
+      "updatedAt": "2026-12-12T21:31:32.551Z"
+    },
+    "lesson_9_sC": {
+      "hash": "f0d464e2ce7e71e6",
+      "bytes": 83276,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of Cambodian Villag…",
+      "updatedAt": "2026-12-12T21:31:33.414Z"
+    },
+    "lesson_11_sC": {
+      "hash": "efe62293958fcff8",
+      "bytes": 76844,
+      "voiceKey": "female_historian",
+      "badge": "The War Powers Resolution",
+      "updatedAt": "2026-12-12T21:31:37.480Z"
+    },
+    "lesson_11_sE": {
+      "hash": "16527c9c4bece6c4",
+      "bytes": 91436,
+      "voiceKey": "female_historian",
+      "badge": "Account of a South Vietnamese Te…",
+      "updatedAt": "2026-12-12T21:31:38.065Z"
+    },
+    "lesson_12_sC": {
+      "hash": "545aa99367e349d5",
+      "bytes": 84140,
+      "voiceKey": "female_historian",
+      "badge": "Testimony of Vietnamese Writer L…",
+      "updatedAt": "2026-12-12T21:31:39.409Z"
+    },
+    "lesson_12_sE": {
+      "hash": "640b2fc25d02dbc0",
+      "bytes": 56684,
+      "voiceKey": "female_historian",
+      "badge": "President Gerald Ford’s Remarks…",
+      "updatedAt": "2026-12-12T21:31:39.895Z"
+    },
+    "lesson_1_sB": {
+      "hash": "eda9ea8a0afd76eb",
+      "bytes": 50060,
+      "voiceKey": "male_historian",
+      "badge": "President Harry S. Truman’s “Tru…",
+      "updatedAt": "2026-12-12T21:31:40.919Z"
+    },
+    "lesson_2_sB": {
+      "hash": "91632f652fa7a0c1",
+      "bytes": 73292,
+      "voiceKey": "male_historian",
+      "badge": "United Nations Security Council…",
+      "updatedAt": "2026-12-12T21:31:41.514Z"
+    },
+    "lesson_2_sD": {
+      "hash": "8d4b0ea0b617224e",
+      "bytes": 62156,
+      "voiceKey": "male_historian",
+      "badge": "Chinese Premier Zhou Enlai’s Mid…",
+      "updatedAt": "2026-12-12T21:31:42.012Z"
+    },
+    "lesson_3_sE": {
+      "hash": "fa3bbc61932bfcc7",
+      "bytes": 64172,
+      "voiceKey": "male_historian",
+      "badge": "President Harry S. Truman’s Radi…",
+      "updatedAt": "2026-12-12T21:31:43.263Z"
+    },
+    "lesson_4_sB": {
+      "hash": "707af29b2125cbac",
+      "bytes": 80588,
+      "voiceKey": "male_historian",
+      "badge": "Statement by US General Emmett O…",
+      "updatedAt": "2026-12-12T21:31:44.514Z"
+    },
+    "lesson_4_sC": {
+      "hash": "cdc217f7990f3366",
+      "bytes": 83852,
+      "voiceKey": "male_historian",
+      "badge": "Dwight D. Eisenhower’s Campaign…",
+      "updatedAt": "2026-12-12T21:31:46.418Z"
+    },
+    "lesson_4_sD": {
+      "hash": "6e43371730312075",
+      "bytes": 75980,
+      "voiceKey": "male_historian",
+      "badge": "Pak Wan-so’s Account of Wartime…",
+      "updatedAt": "2026-12-12T21:31:47.258Z"
+    },
+    "lesson_5_sB": {
+      "hash": "332a53d9b68efe2a",
+      "bytes": 75692,
+      "voiceKey": "male_historian",
+      "badge": "President Eisenhower Explaining…",
+      "updatedAt": "2026-12-12T21:31:47.985Z"
+    },
+    "lesson_5_sD": {
+      "hash": "fdacec91a057d1cb",
+      "bytes": 72140,
+      "voiceKey": "male_historian",
+      "badge": "Memoir of Nguyen Thi Dinh Descri…",
+      "updatedAt": "2026-12-12T21:31:48.772Z"
+    },
+    "lesson_6_sD": {
+      "hash": "d4b6134a16ae0546",
+      "bytes": 71372,
+      "voiceKey": "male_historian",
+      "badge": "Statement From the Buddhist Comm…",
+      "updatedAt": "2026-12-12T21:31:49.557Z"
+    },
+    "lesson_7_sB": {
+      "hash": "a8064199c36df86e",
+      "bytes": 79052,
+      "voiceKey": "male_historian",
+      "badge": "Diary of Hanoi Surgeon Dr Đặng T…",
+      "updatedAt": "2026-12-12T21:31:50.552Z"
+    },
+    "lesson_7_sE": {
+      "hash": "ad540930ab4d1604",
+      "bytes": 67052,
+      "voiceKey": "male_historian",
+      "badge": "Assessment by General William We…",
+      "updatedAt": "2026-12-12T21:31:51.331Z"
+    },
+    "lesson_8_sA": {
+      "hash": "749f675ebdb52642",
+      "bytes": 70316,
+      "voiceKey": "male_historian",
+      "badge": "CBS News Anchor Walter Cronkite’…",
+      "updatedAt": "2026-12-12T21:31:52.114Z"
+    },
+    "lesson_8_sB": {
+      "hash": "277657dd688b9271",
+      "bytes": 94796,
+      "voiceKey": "male_historian",
+      "badge": "Testimony of Pham Thi Thuan",
+      "updatedAt": "2026-12-12T21:31:52.926Z"
+    },
+    "lesson_8_sD": {
+      "hash": "b2905552feab97bd",
+      "bytes": 83756,
+      "voiceKey": "male_historian",
+      "badge": "US Helicopter Pilot Warrant Offi…",
+      "updatedAt": "2026-12-12T21:31:53.587Z"
+    },
+    "lesson_9_sD": {
+      "hash": "04e547ab1c4d4d42",
+      "bytes": 80012,
+      "voiceKey": "male_historian",
+      "badge": "South Vietnamese Officer’s Refle…",
+      "updatedAt": "2026-12-12T21:31:54.516Z"
+    }
+  }
+}

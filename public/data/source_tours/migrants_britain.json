@@ -2,197 +2,11 @@
   "unitId": "migrants_britain",
   "version": 1,
   "tours": {
-    "migrants_britain_unit_cover": {
-      "mode": "unit_cover_intro",
-      "isOverture": true,
-      "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (1:40)",
-      "matchSourceIds": [
-        "migrants_britain_unit_cover"
-      ],
-      "title": "Migrants in Britain & Notting Hill — The Big Story (c800–present)",
-      "eyebrow": "UNIT OVERTURE • c800–PRESENT",
-      "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
-      "audio": "/audio/source_tours/migrants_britain_unit_cover_voice.mp3",
-      "scoreAudio": "/audio/source_tours/migrants_britain_unit_cover_score.mp3",
-      "credit": "Archival plates: Clifford’s Tower York (Public Domain), Visscher London Bridge (1616), Petticoat Lane Market (Archival), HMT Empire Windrush (1948), 'Hands Off the Mangrove' March (1970, TNA) • Public Domain",
-      "durationSec": 100.1,
-      "openingTitle": {
-        "eyebrow": "EDEXCEL GCSE PAPER 1 • c800–PRESENT",
-        "title": "Migrants in Britain & Notting Hill",
-        "subtitle": "Why have people migrated to Britain from c800 to the present day—and how have they shaped society?"
-      },
-      "closingTitle": {
-        "eyebrow": "MIGRANTS IN BRITAIN • c800–PRESENT",
-        "title": "Why did migrants come to Britain—and how did Britain respond?",
-        "tagline": "Four Eras & Notting Hill • You Decide"
-      },
-      "endDilemma": {
-        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-        "question": "Before we open Key Topic 1: From the scenes you have just seen, what shaped migrant life in Britain most—government invitations for trade and labour, or grassroots solidarity and resistance?",
-        "tip": "Compare two scenes from the trailer—for example the crowded Petticoat Lane market and the 1970 Notting Hill march—and tell your partner your 60-second first impression of Britain’s changing welcome.",
-        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
-        "keyTopics": [
-          {
-            "index": 0,
-            "num": "KT1",
-            "title": "Medieval England (c800–c1500)"
-          },
-          {
-            "index": 4,
-            "num": "KT2",
-            "title": "Early Modern England (c1500–c1700)"
-          },
-          {
-            "index": 8,
-            "num": "KT3",
-            "title": "18th & 19th Century (c1700–c1900)"
-          },
-          {
-            "index": 12,
-            "num": "KT4",
-            "title": "Modern Britain (c1900–present)"
-          },
-          {
-            "index": 16,
-            "num": "HE",
-            "title": "Notting Hill (c1948–c1970)"
-          }
-        ]
-      },
-      "beats": [
-        {
-          "id": "b1",
-          "label": "1. Jorvik & the North Sea",
-          "eraBadge": "MEDIEVAL • c800–1066",
-          "voiceKey": "male_historian",
-          "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
-          "objectPosition": "50% 48%",
-          "startScale": 1.03,
-          "startSec": 0,
-          "speechStartSec": 3.2,
-          "speechEndSec": 14.12,
-          "durSec": 14.12,
-          "isPullBack": false,
-          "scale": 1.2,
-          "originX": 46,
-          "originY": 54,
-          "subtitle": "York, across more than a thousand years. Viking longships turned this northern river town into Jorvik, a bustling hub of Scandinavian craft and trade."
-        },
-        {
-          "id": "b2",
-          "label": "2. Welcome & Expulsion",
-          "eraBadge": "YORK • 1066–1290",
-          "voiceKey": "male_historian",
-          "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
-          "objectPosition": "50% 48%",
-          "startSec": 14.47,
-          "speechStartSec": 14.47,
-          "speechEndSec": 27.65,
-          "durSec": 13.18,
-          "isPullBack": false,
-          "scale": 1.28,
-          "originX": 49,
-          "originY": 40,
-          "subtitle": "After 1066, Norman kings invited Jewish financiers beneath castle walls like Clifford’s Tower—yet royal greed and hatred ended in the 1190 massacre and 1290 expulsion."
-        },
-        {
-          "id": "b3",
-          "label": "3. Global Port & Strangers",
-          "eraBadge": "EARLY MODERN • c1500–1700",
-          "voiceKey": "female_historian",
-          "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.04,
-          "startSec": 28.2,
-          "speechStartSec": 28.75,
-          "speechEndSec": 42.38,
-          "durSec": 14.18,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 62,
-          "originY": 46,
-          "subtitle": "In Tudor and Stuart London, Protestant refugees fled persecution in Europe. Skilled Flemish weavers, Huguenot silk-makers, and African mariners reshaped bustling city streets."
-        },
-        {
-          "id": "b4",
-          "label": "4. Docks & Petticoat Lane",
-          "eraBadge": "INDUSTRIAL • c1700–1900",
-          "voiceKey": "male_historian",
-          "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
-          "objectPosition": "50% 58%",
-          "startScale": 1.03,
-          "startSec": 42.93,
-          "speechStartSec": 43.48,
-          "speechEndSec": 55.26,
-          "durSec": 12.33,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 52,
-          "originY": 64,
-          "subtitle": "Industrial Britain drew millions more across oceans. In London’s East End, Jewish tailors crowded Petticoat Lane while Irish dockers and Indian sailors built imperial trade."
-        },
-        {
-          "id": "b5",
-          "label": "5. War, Windrush & the NHS",
-          "eraBadge": "MODERN • c1900–PRESENT",
-          "voiceKey": "female_historian",
-          "image": "/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg",
-          "objectPosition": "50% 54%",
-          "startScale": 1.03,
-          "startSec": 55.81,
-          "speechStartSec": 56.36,
-          "speechEndSec": 70.53,
-          "durSec": 14.72,
-          "isPullBack": false,
-          "scale": 1.2,
-          "originX": 56,
-          "originY": 52,
-          "subtitle": "After 1945, war and empire changed Britain again. Polish airmen and Windrush pioneers aboard troopships rebuilt Britain’s transport, factories, and new NHS."
-        },
-        {
-          "id": "b6",
-          "label": "6. Notting Hill, 1948–70",
-          "eraBadge": "NOTTING HILL • c1948–70",
-          "voiceKey": "male_historian",
-          "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
-          "objectPosition": "50% 52%",
-          "startScale": 1.04,
-          "startSec": 71.08,
-          "speechStartSec": 71.63,
-          "speechEndSec": 84.07,
-          "durSec": 12.99,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 56,
-          "originY": 58,
-          "subtitle": "In Notting Hill between 1948 and 1970, hostility clashed with Caribbean resilience—sparking Carnival, community self-help, and the 1970 Mangrove Nine march."
-        },
-        {
-          "id": "b7",
-          "label": "7. The Big Question",
-          "eraBadge": "c800–PRESENT",
-          "voiceKey": "female_historian",
-          "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
-          "objectPosition": "50% 48%",
-          "startScale": 1.16,
-          "startSec": 84.62,
-          "speechStartSec": 85.17,
-          "speechEndSec": 96.46,
-          "durSec": 11.84,
-          "isPullBack": true,
-          "scale": 1,
-          "originX": 50,
-          "originY": 48,
-          "subtitle": "Why did migrants come to Britain, and how did Britain respond—with welcome, exploitation, or resistance? Investigate five topics across twelve centuries."
-        }
-      ]
-    },
     "mb_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "This ninth-century longship drew barely a metre of water and could carry crews deep upriver. What might draw raiders to swap seasonal attacks for permanent English farms?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "This ninth-century longship drew barely a metre of water and could carry crews deep upriver. What might draw raiders to swap seasonal attacks for permanent English farms?",
       "matchSourceIds": [
         "migrants_britain_lesson_1_banner"
       ],
@@ -235,6 +49,10 @@
     "mb_l1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the central cross and Latin lettering around the coin’s silver rim.",
+        "question": "What does a Viking king stamping Christian symbols and Latin letters onto Yorkshire silver suggest about how newcomers secured political authority?"
+      },
       "matchSourceIds": [
         "mb_l1_source_a"
       ],
@@ -275,17 +93,13 @@
           "originY": 76,
           "subtitle": "Striking thousands of uniform silver pennies shows how quickly Scandinavian rulers adapted to English Christianity and governed Jorvik as a thriving market capital."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look closely at the central cross and Latin lettering around the coin’s silver rim.",
-        "question": "What does a Viking king stamping Christian symbols and Latin letters onto Yorkshire silver suggest about how newcomers secured political authority?"
-      }
+      ]
     },
     "mb_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Built in costly limestone, this Lincoln house kept chests of silver and royal loan tallies safely upstairs. Why might medieval kings actively invite newcomers to manage such wealth?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Built in costly limestone, this Lincoln house kept chests of silver and royal loan tallies safely upstairs. Why might medieval kings actively invite newcomers to manage such wealth?",
       "matchSourceIds": [
         "migrants_britain_lesson_2_banner"
       ],
@@ -330,6 +144,10 @@
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
+      "watchQuestion": {
+        "watchCue": "Observe the steep earth mound beneath the stone tower rising high above York.",
+        "question": "How does seeing a later limestone castle built over the burned 1190 timber tower reveal the tension between royal protection and indebted nobles’ violence?"
+      },
       "matchSourceIds": [
         "mb_l2_source_b"
       ],
@@ -370,17 +188,13 @@
           "originY": 47,
           "subtitle": "After the community perished inside the keep, attackers marched to York Minster to burn their loan bonds, exposing how financial greed fuelled religious violence."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Observe the steep earth mound beneath the stone tower rising high above York.",
-        "question": "How does seeing a later limestone castle built over the burned 1190 timber tower reveal the tension between royal protection and indebted nobles’ violence?"
-      }
+      ]
     },
     "mb_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Continental masons raised these fortress-thick sandstone arches for Norman bishops. If migrant skill reshaped England so deeply, what could turn royal welcome into hostility by 1290?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Continental masons raised these fortress-thick sandstone arches for Norman bishops. If migrant skill reshaped England so deeply, what could turn royal welcome into hostility by 1290?",
       "matchSourceIds": [
         "migrants_britain_lesson_3_banner"
       ],
@@ -423,6 +237,10 @@
     "mb_l3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the rich gold plaster and delicate figures painted inside the arched Gothic frames.",
+        "question": "Why did medieval English monarchs welcome skilled continental artists to Westminster while treating other migrant communities as disposable?"
+      },
       "matchSourceIds": [
         "mb_l3_source_c"
       ],
@@ -463,17 +281,13 @@
           "originY": 48,
           "subtitle": "Beside Christ in Majesty on the right, French and Italian painting techniques show how continental craftsmen transformed English royal patronage at Westminster."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the rich gold plaster and delicate figures painted inside the arched Gothic frames.",
-        "question": "Why did medieval English monarchs welcome skilled continental artists to Westminster while treating other migrant communities as disposable?"
-      }
+      ]
     },
     "mb_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Nestled between two rivers, York’s Viking ramparts sheltered merchants trading goods from Ireland to Samarkand. What does this tell us about why conquerors prized this northern crossroads?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Nestled between two rivers, York’s Viking ramparts sheltered merchants trading goods from Ireland to Samarkand. What does this tell us about why conquerors prized this northern crossroads?",
       "matchSourceIds": [
         "migrants_britain_lesson_4_banner"
       ],
@@ -516,6 +330,10 @@
     "mb_l4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the mass-produced ceramic jar with the wooden bowls and worn leather shoes.",
+        "question": "How do humble everyday goods dug from York’s soil challenge monastic stories that reduced Scandinavian migrants solely to violent raiders?"
+      },
       "matchSourceIds": [
         "mb_l4_source_a"
       ],
@@ -556,17 +374,13 @@
           "originY": 80,
           "subtitle": "Down at the front sit stitched leather shoes from crowded tenements whose street name, Coppergate, comes from Old Norse for the cup-makers’ street."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the mass-produced ceramic jar with the wooden bowls and worn leather shoes.",
-        "question": "How do humble everyday goods dug from York’s soil challenge monastic stories that reduced Scandinavian migrants solely to violent raiders?"
-      }
+      ]
     },
     "mb_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Square-rigged ships crowd below London Bridge in 1616, linking the Thames to Antwerp and India. What does this bustling port suggest was drawing newcomers from across the globe?",
       "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Square-rigged ships crowd below London Bridge in 1616, linking the Thames to Antwerp and India. What does this bustling port suggest was drawing newcomers from across the globe?",
       "matchSourceIds": [
         "migrants_britain_lesson_5_banner"
       ],
@@ -609,6 +423,10 @@
     "mb_l5_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare John Blanke’s royal trumpet banner and livery coat with the horsemen beside him.",
+        "question": "What does John Blanke’s place on a royal celebration roll reveal about African status at Henry VIII’s court, and what everyday lives does it omit?"
+      },
       "matchSourceIds": [
         "mb_l5_source_a"
       ],
@@ -649,17 +467,13 @@
           "originY": 50,
           "subtitle": "Dressed in yellow-and-grey Tudor livery, Blanke was a free salaried professional who petitioned the King in writing and won double daily pay."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare John Blanke’s royal trumpet banner and livery coat with the horsemen beside him.",
-        "question": "What does John Blanke’s place on a royal celebration roll reveal about African status at Henry VIII’s court, and what everyday lives does it omit?"
-      }
+      ]
     },
     "mb_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "London’s Royal Exchange copied Antwerp’s design and was even etched by a Bohemian migrant — so why did English guilds resent foreign merchants trading below?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "London’s Royal Exchange copied Antwerp’s design and was even etched by a Bohemian migrant — so why did English guilds resent foreign merchants trading below?",
       "matchSourceIds": [
         "migrants_britain_lesson_6_banner"
       ],
@@ -702,6 +516,10 @@
     "mb_l6_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look back and forth between the crowded foreign ships and the workshops along Southwark’s bank.",
+        "question": "Why did operating just across the river outside City guild rules help migrant makers thrive while stirring resentment among London freemen?"
+      },
       "matchSourceIds": [
         "mb_l6_source_d"
       ],
@@ -742,17 +560,13 @@
           "originY": 82,
           "subtitle": "Along the foreground bank at Southwark, migrant brewers, hatmakers, and weavers set up workshops just beyond strict City guild controls."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look back and forth between the crowded foreign ships and the workshops along Southwark’s bank.",
-        "question": "Why did operating just across the river outside City guild rules help migrant makers thrive while stirring resentment among London freemen?"
-      }
+      ]
     },
     "mb_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "New brickwork dated 1571 crowns this gate above Sandwich’s silted harbour. What kind of trouble forced an English town to invite Flemish Protestant exiles ashore a decade earlier?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "New brickwork dated 1571 crowns this gate above Sandwich’s silted harbour. What kind of trouble forced an English town to invite Flemish Protestant exiles ashore a decade earlier?",
       "matchSourceIds": [
         "migrants_britain_lesson_7_banner"
       ],
@@ -795,6 +609,10 @@
     "mb_l7_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the long rows of upper-floor windows rising directly above the clear river channel.",
+        "question": "Why were English towns willing to reshape local streets and laws to attract skilled textile migrants during the late sixteenth century?"
+      },
       "matchSourceIds": [
         "mb_l7_source_e"
       ],
@@ -835,17 +653,13 @@
           "originY": 76,
           "subtitle": "Down at the brick foundations, the clear River Stour washed and dyed lightweight new draperies that employed English spinners across Kent."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the long rows of upper-floor windows rising directly above the clear river channel.",
-        "question": "Why were English towns willing to reshape local streets and laws to attract skilled textile migrants during the late sixteenth century?"
-      }
+      ]
     },
     "mb_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Wide attic windows flooded Spitalfields silk looms with daylight above grand Georgian doorcases. What enabled penniless French Protestant exiles to prosper so visibly in London?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Wide attic windows flooded Spitalfields silk looms with daylight above grand Georgian doorcases. What enabled penniless French Protestant exiles to prosper so visibly in London?",
       "matchSourceIds": [
         "migrants_britain_lesson_8_banner"
       ],
@@ -890,6 +704,10 @@
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
+      "watchQuestion": {
+        "watchCue": "Compare the church demolition above with the crowded escape boats and solemn welcome below.",
+        "question": "Why did Protestant prints depicting French persecution move English congregations to donate generously in 1686, and whose perspective do these engravings leave unrepresented?"
+      },
       "matchSourceIds": [
         "mb_l8_source_a"
       ],
@@ -930,17 +748,13 @@
           "originY": 51,
           "subtitle": "In the central scene dated 1686, Protestant rulers welcome the exiles: prints like this inspired English churchgoers to donate generously to the Royal Bounty fund."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the church demolition above with the crowded escape boats and solemn welcome below.",
-        "question": "Why did Protestant prints depicting French persecution move English congregations to donate generously in 1686, and whose perspective do these engravings leave unrepresented?"
-      }
+      ]
     },
     "mb_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Heavy iron lock gates opened Liverpool’s docks to Irish packets, Atlantic cargo, and imperial crews. Why might industrial growth and empire transform migration on such a vast scale?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Heavy iron lock gates opened Liverpool’s docks to Irish packets, Atlantic cargo, and imperial crews. Why might industrial growth and empire transform migration on such a vast scale?",
       "matchSourceIds": [
         "migrants_britain_lesson_9_banner"
       ],
@@ -983,6 +797,10 @@
     "mb_l9_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the composed women seated at the centre beneath the missionary’s printed group caption.",
+        "question": "How does comparing the dignified posture of these women with the patronising printed caption expose the tension inside Victorian imperial charity?"
+      },
       "matchSourceIds": [
         "mb_l9_source_c"
       ],
@@ -1023,17 +841,13 @@
           "originY": 93,
           "subtitle": "Read the printed caption calling experienced working women daughters of India, revealing how Victorian charity blended genuine shelter with patronising imperial attitudes."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the composed women seated at the centre beneath the missionary’s printed group caption.",
-        "question": "How does comparing the dignified posture of these women with the patronising printed caption expose the tension inside Victorian imperial charity?"
-      }
+      ]
     },
     "mb_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Beneath this starry Clerkenwell vault, a bilingual noticeboard welcomed Italian musicians and craftworkers. Why might migrant communities build such strong parish networks in Victorian Britain?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Beneath this starry Clerkenwell vault, a bilingual noticeboard welcomed Italian musicians and craftworkers. Why might migrant communities build such strong parish networks in Victorian Britain?",
       "matchSourceIds": [
         "migrants_britain_lesson_10_banner"
       ],
@@ -1076,6 +890,10 @@
     "mb_l10_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look out across the vast packed crowd toward the small speakers’ wagon and flags.",
+        "question": "What can an early wide-angle crowd photograph prove about Chartist scale in 1848, and why must historians pair it with written records to trace migrant leaders?"
+      },
       "matchSourceIds": [
         "mb_l10_source_b"
       ],
@@ -1116,17 +934,13 @@
           "originY": 45,
           "subtitle": "This democratic rally was led jointly by Irish MP Feargus O’Connor and Black London tailor William Cuffay, proving migrants stood at the forefront of British reform."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look out across the vast packed crowd toward the small speakers’ wagon and flags.",
-        "question": "What can an early wide-angle crowd photograph prove about Chartist scale in 1848, and why must historians pair it with written records to trace migrant leaders?"
-      }
+      ]
     },
     "mb_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Seven miles of Mersey docks handled forty percent of world trade alongside crowded ferries from Dublin. What dual role might this port play for millions arriving in nineteenth-century Britain?",
       "ctaLabel": "Enter the Scene (0:31)",
+      "watchQuestion": "Seven miles of Mersey docks handled forty percent of world trade alongside crowded ferries from Dublin. What dual role might this port play for millions arriving in nineteenth-century Britain?",
       "matchSourceIds": [
         "migrants_britain_lesson_11_banner"
       ],
@@ -1169,6 +983,10 @@
     "mb_l11_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look up the towering brick warehouse walls above the narrow loading bays along the water.",
+        "question": "Why did imperial port trade draw Irish, Chinese, and West African migrants to Liverpool while trapping many in insecure, divided labour?"
+      },
       "matchSourceIds": [
         "mb_l11_source_a"
       ],
@@ -1209,17 +1027,13 @@
           "originY": 68,
           "subtitle": "Meanwhile, steamship lines berthed in these basins paid Chinese and Kru mariners lower colonial wages, anchoring Britain’s oldest Chinatown and Black port community."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look up the towering brick warehouse walls above the narrow loading bays along the water.",
-        "question": "Why did imperial port trade draw Irish, Chinese, and West African migrants to Liverpool while trapping many in insecure, divided labour?"
-      }
+      ]
     },
     "mb_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Barrows of tailored coats pack Petticoat Lane while a trader shouts bargains in Yiddish and English. What drove over a hundred thousand families to rebuild life in Whitechapel after 1881?",
       "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Barrows of tailored coats pack Petticoat Lane while a trader shouts bargains in Yiddish and English. What drove over a hundred thousand families to rebuild life in Whitechapel after 1881?",
       "matchSourceIds": [
         "migrants_britain_lesson_12_banner"
       ],
@@ -1262,6 +1076,10 @@
     "mb_l12_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look from the bright stage apron up toward the steep, curved wooden seating galleries.",
+        "question": "How does the thriving culture of Whitechapel’s Yiddish theatre contradict anti-alien campaigns that portrayed East European migrants solely as helpless paupers?"
+      },
       "matchSourceIds": [
         "mb_l12_source_b"
       ],
@@ -1302,17 +1120,13 @@
           "originY": 82,
           "subtitle": "Alongside Yiddish newspapers, soup kitchens, and trade unions, this crowded auditorium shows how East End migrants sustained proud cultural life."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look from the bright stage apron up toward the steep, curved wooden seating galleries.",
-        "question": "How does the thriving culture of Whitechapel’s Yiddish theatre contradict anti-alien campaigns that portrayed East European migrants solely as helpless paupers?"
-      }
+      ]
     },
     "mb_l13_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Exiled Polish pilots stand beside their Hurricane in 1940, years before Parliament let them settle permanently. Why did war and law repeatedly reshape Britain’s borders after 1900?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Exiled Polish pilots stand beside their Hurricane in 1940, years before Parliament let them settle permanently. Why did war and law repeatedly reshape Britain’s borders after 1900?",
       "matchSourceIds": [
         "migrants_britain_lesson_13_banner"
       ],
@@ -1357,6 +1171,10 @@
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:43)",
+      "watchQuestion": {
+        "watchCue": "Notice the small suitcases in the children’s hands and the adults waiting beside the gangplank.",
+        "question": "How does this photograph capture both Britain’s urgent humanitarian rescue of children and the painful border limits that barred their parents?"
+      },
       "matchSourceIds": [
         "mb_l13_source_a"
       ],
@@ -1397,17 +1215,13 @@
           "originY": 58,
           "subtitle": "At the foot stands a refugee-committee escort, because voluntary charities had to guarantee fifty pounds per child so none relied on state funds."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the small suitcases in the children’s hands and the adults waiting beside the gangplank.",
-        "question": "How does this photograph capture both Britain’s urgent humanitarian rescue of children and the painful border limits that barred their parents?"
-      }
+      ]
     },
     "mb_l14_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Two weeks after the Windrush docked, Bevan launched the NHS amid a shortage of thirty thousand nurses. What suggests post-war Britain relied heavily on overseas workers from the very start?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Two weeks after the Windrush docked, Bevan launched the NHS amid a shortage of thirty thousand nurses. What suggests post-war Britain relied heavily on overseas workers from the very start?",
       "matchSourceIds": [
         "migrants_britain_lesson_14_banner"
       ],
@@ -1450,6 +1264,10 @@
     "mb_l14_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the wounded soldiers seated in front with the uniformed British officer standing behind.",
+        "question": "Why did wartime officials publicise Brighton’s Pavilion hospital as proof of imperial care while restricting soldiers from mixing freely with townspeople?"
+      },
       "matchSourceIds": [
         "mb_l14_source_a"
       ],
@@ -1490,17 +1308,13 @@
           "originY": 50,
           "subtitle": "Notice the British officer standing watch beside the wheelchairs: official publicity praised loyal empire troops, yet high fences restricted soldiers from meeting local residents."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the wounded soldiers seated in front with the uniformed British officer standing behind.",
-        "question": "Why did wartime officials publicise Brighton’s Pavilion hospital as proof of imperial care while restricting soldiers from mixing freely with townspeople?"
-      }
+      ]
     },
     "mb_l15_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Bristol’s bus company faced severe crew shortages in 1963, yet barred Black and Asian workers — how could one cancelled interview spark a city-wide boycott?",
       "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Bristol’s bus company faced severe crew shortages in 1963, yet barred Black and Asian workers — how could one cancelled interview spark a city-wide boycott?",
       "matchSourceIds": [
         "migrants_britain_lesson_15_banner"
       ],
@@ -1543,6 +1357,10 @@
     "mb_l15_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look past the towering handcrafted sea figure to the mixed street crowd gathered below.",
+        "question": "Why did transforming Bristol’s streets through carnival in 1968 matter politically to communities who had already fought the 1963 bus boycott?"
+      },
       "matchSourceIds": [
         "mb_l15_source_d"
       ],
@@ -1583,17 +1401,13 @@
           "originY": 66,
           "subtitle": "Launched in 1968 by Carmen Beckford alongside boycott veterans Roy Hackett and Owen Henry, St Paul’s Festival united Black and white Bristolians through shared pride."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past the towering handcrafted sea figure to the mixed street crowd gathered below.",
-        "question": "Why did transforming Bristol’s streets through carnival in 1968 matter politically to communities who had already fought the 1963 bus boycott?"
-      }
+      ]
     },
     "mb_l16_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Glowing Diwali lights now span Victorian shopfronts rescued from 1970s industrial decline. Why would a council that once warned Ugandan Asians away later celebrate this street’s renewal?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Glowing Diwali lights now span Victorian shopfronts rescued from 1970s industrial decline. Why would a council that once warned Ugandan Asians away later celebrate this street’s renewal?",
       "matchSourceIds": [
         "migrants_britain_lesson_16_banner"
       ],
@@ -1636,6 +1450,10 @@
     "mb_l16_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how the raised fist and pink sari stand bold against the protest placards behind.",
+        "question": "Why does commemorating Jayaben Desai on a street mural challenge older assumptions about both South Asian women and British trade unionism?"
+      },
       "matchSourceIds": [
         "mb_l16_source_d"
       ],
@@ -1676,17 +1494,13 @@
           "originY": 63,
           "subtitle": "Notice the sea of raised fists behind her: when some local union officials hesitated, Asian women strikers forced Britain’s labour movement to confront workplace racism."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice how the raised fist and pink sari stand bold against the protest placards behind.",
-        "question": "Why does commemorating Jayaben Desai on a street mural challenge older assumptions about both South Asian women and British trade unionism?"
-      }
+      ]
     },
     "mb_l17_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Grand stucco terraces above Portobello Road hid cramped single-room lets beside vibrant Caribbean stalls. What housing crisis awaited Windrush arrivals in post-war Notting Hill?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Grand stucco terraces above Portobello Road hid cramped single-room lets beside vibrant Caribbean stalls. What housing crisis awaited Windrush arrivals in post-war Notting Hill?",
       "matchSourceIds": [
         "migrants_britain_lesson_17_banner"
       ],
@@ -1729,6 +1543,10 @@
     "mb_l17_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the Edwardian station archway framing the pavement along Ladbroke Grove.",
+        "question": "Why did transport links like Ladbroke Grove anchor Caribbean settlement in North Kensington despite fierce overcrowding and landlords’ racism?"
+      },
       "matchSourceIds": [
         "mb_l17_source_a"
       ],
@@ -1769,17 +1587,13 @@
           "originY": 24,
           "subtitle": "Living beside Ladbroke Grove meant early-morning workers reached Paddington railway terminus, St Mary’s Hospital, and Westbourne Park bus garage within minutes."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the Edwardian station archway framing the pavement along Ladbroke Grove.",
-        "question": "Why did transport links like Ladbroke Grove anchor Caribbean settlement in North Kensington despite fierce overcrowding and landlords’ racism?"
-      }
+      ]
     },
     "mb_l18_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Behind these basement steps on All Saints Road lay calypso cafes and pardner savings pools. When white pubs and banks shut them out, how did Notting Hill residents support one another?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Behind these basement steps on All Saints Road lay calypso cafes and pardner savings pools. When white pubs and banks shut them out, how did Notting Hill residents support one another?",
       "matchSourceIds": [
         "migrants_britain_lesson_18_banner"
       ],
@@ -1822,6 +1636,10 @@
     "mb_l18_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how the tall stone church spire rises directly behind the lively modern shopfronts.",
+        "question": "How did religious halls and underground basement music venues together help Caribbean residents turn a hostile neighbourhood into a shared cultural home?"
+      },
       "matchSourceIds": [
         "mb_l18_source_b"
       ],
@@ -1862,18 +1680,14 @@
           "originY": 79,
           "subtitle": "Down at pavement level sits Rough Trade’s famous record shopfront, testifying to how Caribbean calypso, ska, and reggae permanently transformed West London’s music culture."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice how the tall stone church spire rises directly behind the lively modern shopfronts.",
-        "question": "How did religious halls and underground basement music venues together help Caribbean residents turn a hostile neighbourhood into a shared cultural home?"
-      }
+      ]
     },
     "mb_l19_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Over twelve hundred Black and white mourners walked quietly behind Kelso Cochrane’s coffin in June 1959. What does that shared silence suggest about how North Kensington answered racist violence?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:41)",
+      "watchQuestion": "Over twelve hundred Black and white mourners walked quietly behind Kelso Cochrane’s coffin in June 1959. What does that shared silence suggest about how North Kensington answered racist violence?",
       "matchSourceIds": [
         "migrants_britain_lesson_19_banner"
       ],
@@ -1916,6 +1730,10 @@
     "mb_l19_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the crisp modernist concrete entrance built directly over old Golborne streets.",
+        "question": "How does the contrast between Trellick Tower’s concrete ambition and older slum terraces explain both hopes and tensions in post-war Notting Hill?"
+      },
       "matchSourceIds": [
         "mb_l19_source_b"
       ],
@@ -1956,17 +1774,13 @@
           "originY": 48,
           "subtitle": "Understanding Kensal New Town’s acute housing shortage explains how fascist agitators exploited slum neglect during the 1958 riots and 1959 campaign."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the crisp modernist concrete entrance built directly over old Golborne streets.",
-        "question": "How does the contrast between Trellick Tower’s concrete ambition and older slum terraces explain both hopes and tensions in post-war Notting Hill?"
-      }
+      ]
     },
     "mb_l20_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Feathered headdresses and Carnival masqueraders now fill the very streets scarred by the 1958 riots. Why might music and street art become such powerful tools of Black activism in Britain?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Feathered headdresses and Carnival masqueraders now fill the very streets scarred by the 1958 riots. Why might music and street art become such powerful tools of Black activism in Britain?",
       "matchSourceIds": [
         "migrants_britain_lesson_20_banner"
       ],
@@ -2009,6 +1823,10 @@
     "mb_l20_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the single Black Panther banner carrier with the packed line of uniformed officers.",
+        "question": "Why did a photograph taken by detectives to build a prosecution case end up strengthening the Mangrove Nine’s argument about heavy over-policing?"
+      },
       "matchSourceIds": [
         "mb_l20_source_a"
       ],
@@ -2049,11 +1867,7 @@
           "originY": 48,
           "subtitle": "Filed as prosecution evidence against the Mangrove Nine, this photograph witnessed the protest whose 1971 trial forced the first judicial admission of police racial hatred."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the single Black Panther banner carrier with the packed line of uniformed officers.",
-        "question": "Why did a photograph taken by detectives to build a prosecution case end up strengthening the Mangrove Nine’s argument about heavy over-policing?"
-      }
+      ]
     },
     "mb_l1_cameo": {
       "mode": "cameo_intro",
@@ -2096,8 +1910,7 @@
           "originY": 74,
           "subtitle": "Scandinavian farmers settled Yorkshire and East Anglia in thousands, whereas 1066 Normans arrived as a tiny ruling elite. Why did those two migrations reshape England so differently?"
         }
-      ],
-      "targetStage": 5
+      ]
     },
     "mb_l2_cameo": {
       "mode": "cameo_intro",
@@ -2140,8 +1953,7 @@
           "originY": 50,
           "subtitle": "Flemish weavers boosted England’s wool boom while Lombard bankers served kings, yet medieval status depended strictly on royal charters. What happened when royal favour turned sour?"
         }
-      ],
-      "targetStage": 1
+      ]
     },
     "mb_l3_cameo": {
       "mode": "cameo_intro",
@@ -2185,8 +1997,7 @@
           "originY": 48,
           "subtitle": "Having turned to Italian Ricciardi bankers and banned Jewish lending in 1275, Edward signed Europe’s first state-wide Edict of Expulsion in July 1290 in return for parliamentary taxes."
         }
-      ],
-      "targetStage": 1
+      ]
     },
     "mb_l4_cameo": {
       "mode": "cameo_intro",
@@ -2229,8 +2040,7 @@
           "originY": 50,
           "subtitle": "From Jorvik’s packed workshops came Baltic amber, Red Sea cowrie shells, and Old Norse street-names ending in “-gate.” How thoroughly had raiders become Yorkshire townsfolk?"
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "mb_l5_cameo": {
       "mode": "cameo_intro",
@@ -2273,8 +2083,7 @@
           "originY": 66,
           "subtitle": "Tudor and Stuart governments welcomed Protestant “Strangers” not out of charity alone, but for silk-weaving, printing, drainage, and ironworking skills England lacked."
         }
-      ],
-      "targetStage": 1
+      ]
     },
     "mb_l6_cameo": {
       "mode": "cameo_intro",
@@ -2317,8 +2126,7 @@
           "originY": 48,
           "subtitle": "While African artisans were baptised in parish churches and Cromwell allowed Jewish resettlement in 1656, Tudor statutes harshly persecuted Romani Gypsies. Why did early modern experiences diverge so sharply?"
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "mb_l7_cameo": {
       "mode": "cameo_intro",
@@ -2361,8 +2169,7 @@
           "originY": 56,
           "subtitle": "Booming textile exports enriched Kentish ports, yet English apprentices and guilds soon complained Strangers undercut local trades. How did Sandwich and Canterbury authorities balance boom with backlash?"
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "mb_l8_cameo": {
       "mode": "cameo_intro",
@@ -2405,8 +2212,7 @@
           "originY": 48,
           "subtitle": "King James II reluctantly authorised a national church-brief charity collection raising huge sums for Protestant refugees. Why did Huguenots integrate faster than almost any earlier migrant group?"
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "mb_l9_cameo": {
       "mode": "cameo_intro",
@@ -2449,8 +2255,7 @@
           "originY": 50,
           "subtitle": "Between 1700 and 1900, transatlantic Empire, the 1845 Irish Great Famine, Russian pogroms, and cheap steamships transformed migration’s scale. What pulled—and pushed—millions toward industrial Britain?"
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "mb_l10_cameo": {
       "mode": "cameo_intro",
@@ -2493,8 +2298,7 @@
           "originY": 50,
           "subtitle": "Alongside Seacole, Irish navvies dug Britain’s canals and railways, Lascars crewed East India steamships, German scholars enriched science, and Italian street musicians animated Clerkenwell."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "mb_l11_cameo": {
       "mode": "cameo_intro",
@@ -2537,8 +2341,7 @@
           "originY": 30,
           "subtitle": "Down by Liverpool’s docks Irish dockers worked alongside Kru sailors from West Africa, Chinese seamen on Pitt Street, and Indian Lascars—forging Britain’s most global port city."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "mb_l12_cameo": {
       "mode": "cameo_intro",
@@ -2581,8 +2384,7 @@
           "originY": 48,
           "subtitle": "Though Jewish Board of Guardians charities and tailoring workshops kept newcomers off parish poor relief, anti-immigrant British Brothers’ League rallies pressured Parliament into passing peacetime immigration controls in 1905."
         }
-      ],
-      "targetStage": 5
+      ]
     },
     "mb_l13_cameo": {
       "mode": "cameo_intro",
@@ -2625,8 +2427,7 @@
           "originY": 50,
           "subtitle": "Alongside Belgian and Kindertransport war refugees, Polish airmen, South Asian workers, and post-2004 EU citizens, why did Parliament swing after 1962 toward strict voucher and points laws?"
         }
-      ],
-      "targetStage": 5
+      ]
     },
     "mb_l14_cameo": {
       "mode": "cameo_intro",
@@ -2669,8 +2470,7 @@
           "originY": 50,
           "subtitle": "From Race Relations Acts in 1965, 1968, and 1976 to Jayaben Desai’s Grunwick strikers and Rock Against Racism, how did migrant activism reshape British law and culture?"
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "mb_l15_cameo": {
       "mode": "cameo_intro",
@@ -2713,8 +2513,7 @@
           "originY": 52,
           "subtitle": "After sixty days the company scrapped its colour bar on 28 August 1963, directly inspiring Harold Wilson’s 1965 Race Relations Act."
         }
-      ],
-      "targetStage": 5
+      ]
     },
     "mb_l16_cameo": {
       "mode": "cameo_intro",
@@ -2757,8 +2556,7 @@
           "originY": 34,
           "subtitle": "Arriving anyway with business skills and family networks, Ugandan Asian families overcame National Front marches and turned Belgrave Road into a thriving cultural hub."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "mb_l17_cameo": {
       "mode": "cameo_intro",
@@ -2801,8 +2599,7 @@
           "originY": 74,
           "subtitle": "Exploited in Notting Dale slums by landlord Peter Rachman, how did Caribbean families pool weekly “pardner” savings to buy houses of their own?"
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "mb_l18_cameo": {
       "mode": "cameo_intro",
@@ -2845,8 +2642,7 @@
           "originY": 50,
           "subtitle": "From Trinidadian cafés, barbershops, and churches to Frank Crichlow’s El Rio and Mangrove restaurants on All Saints Road, how did culture sustain Notting Hill?"
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "mb_l19_cameo": {
       "mode": "cameo_intro",
@@ -2890,8 +2686,7 @@
           "originY": 50,
           "subtitle": "No killer was ever convicted, yet twelve hundred Black and white mourners walked behind his coffin—galvanising Claudia Jones’s West Indian Gazette and community defence."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "mb_l20_cameo": {
       "mode": "cameo_intro",
@@ -2934,338 +2729,325 @@
           "originY": 56,
           "subtitle": "For the first time in British history, the judge acknowledged “racial hatred” inside the Metropolitan Police—alongside Notting Hill Carnival, transforming West London forever."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "mb_l17_wb_src_a": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour (1:07)",
+      "ctaLabel": "Guided Source Tour (0:47)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "What can this modern photograph of Notting Hill’s tall Victorian terraces still show about 1950s multi-occupation—and what does its modern date hide?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "mb_l17_wb_source_a"
       ],
       "title": "Multi-Storey Victorian Stucco Terraces in Notting Hill (W11)",
-      "eyebrow": "TRIANGLE SOURCE TOUR • PAPER 1 SECTION A VISUAL SOURCE A (KT 5.1)",
+      "eyebrow": "PAPER 1 SOURCE TOUR • NOTTING HILL TERRACES (W11)",
       "image": "/images/migrants_britain/l17_src_c_portobello_stalls_w11.jpg",
       "audio": "/audio/source_tours/mb_l17_wb_src_a.mp3",
       "credit": "Multi-storey Victorian stucco terraces in North Kensington W11 • Wikimedia Commons (CC BY-SA 2.0)",
-      "durationSec": 67.4,
+      "durationSec": 46.7,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Four-Storey Subdivisions (Content)",
+          "label": "1. Tall Multi-Storey Shell",
           "startSec": 0,
           "scale": 2,
           "originX": 52,
           "originY": 22,
-          "subtitle": "Start with the sheer vertical height of these four- and five-storey mid-Victorian stucco terraces. Built for a single wealthy Victorian family with servants, after 1945 landlords split every upper floor into cramped single bedsits."
+          "subtitle": "Look up at the sheer height of these four- and five-storey Victorian stucco terraces. Built for single wealthy families with servants, their many floors made them easy to divide into cramped single-room bedsits after 1945."
         },
         {
           "id": "b2",
-          "label": "2. Porticoes & Hidden Slum Rooms (Own Knowledge)",
+          "label": "2. Fresh Paint vs 1950s Decay",
           "startSec": 16.8,
-          "scale": 2.1,
-          "originX": 46,
-          "originY": 60,
-          "subtitle": "Behind grand classical porch columns, Peter Rachman exploited the 1957 Rent Act’s furnished loophole—putting a worn bed and table in damp upper or basement rooms to charge Caribbean tenants four to six pounds a week."
-        },
-        {
-          "id": "b3",
-          "label": "3. Modern Street vs 1950s Interior (Provenance)",
-          "startSec": 34.1,
           "scale": 1.9,
           "originX": 60,
           "originY": 78,
-          "subtitle": "Now test the provenance carefully: those gleaming pastel facades and parked modern cars show later gentrification. A street photo alone cannot reveal the rotting floors, broken yard toilets, and single basement cold tap inside 1958 HMOs."
+          "subtitle": "Now spot the provenance catch: gleaming pastel paint and modern parked cars reflect decades of later gentrification, hiding the damp plaster, shared yard toilets, and Rachman-era overcrowding inside 1950s HMOs."
         },
         {
-          "id": "b4",
-          "label": "4. Examiner Verdict (Judgement)",
-          "startSec": 51.9,
-          "scale": 1.3,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "For Question 2a, explain that Source A vividly illustrates why Notting Hill’s tall Victorian houses suited multi-occupation, while Pearl Jephcott’s interior survey in Source B supplies the hard living-conditions data."
+          "id": "b3",
+          "label": "3. Utility & Follow-Up",
+          "startSec": 31.2,
+          "scale": 1.5,
+          "originX": 46,
+          "originY": 60,
+          "subtitle": "A modern street exterior shows the building layout, never tenants’ rents or repairs. Which feature here would you follow up, and which 1950s council or housing record would prove interior conditions?"
         }
-      ],
-      "hidden": true,
-      "watchQuestion": {
-        "watchCue": "Look up past the painted front porches toward the four storeys of upper windows.",
-        "question": "Why can modern pastel facades along these terraces mislead historians studying 1958 housing, and what inside details must written surveys supply?"
-      }
+      ]
     },
     "mb_l17_wb_src_b_note": {
       "mode": "written_utility_note",
       "voice": "British Female Historian",
-      "ctaLabel": "Examiner's Provenance Note (0:35)",
+      "ctaLabel": "Examiner's Provenance Note (0:32)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why do Pearl Jephcott’s 1962–63 LSE fieldwork counts carry strong authority—and how might focusing on one extreme Colville house limit typicality?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "mb_l17_wb_source_b"
       ],
       "title": "Examiner's Provenance Note: Pearl Jephcott’s Field Study (1964)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B (KT 5.1)",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "audio": "/audio/source_tours/mb_l17_wb_src_b_note.mp3",
       "credit": "Pearl Jephcott, A Troubled Area: Notes on Notting Hill (1964) • LSE North Kensington Study",
-      "durationSec": 35.2,
+      "durationSec": 32.4,
       "beats": [
         {
           "id": "b1",
-          "label": "Provenance & Utility",
+          "label": "Utility & Follow-Up",
           "startSec": 0,
-          "scale": 1.85,
+          "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "In Paper 1 Question 2a, evaluate Pearl Jephcott’s A Troubled Area (1964) by examining its Nature, Origin, and Purpose alongside Source A. Recorded during LSE North Kensington fieldwork across Colville and Golborne wards in 1962–63, its purpose was to persuade Parliament and reformers to tackle slum exploitation—explaining why her exact numbers of nineteen adults, eleven children, and four-pound-ten rents provide highly credible evidence."
+          "subtitle": "Pearl Jephcott gathered this evidence on the ground during LSE fieldwork across Colville and Golborne wards in 1962 and 1963. Exact counts—nineteen adults and eleven children sharing one cold tap—give her study hard sociological weight. Yet she aimed to spur housing reform by spotlighting severe overcrowding. Which detail here would you follow up, and which wider Kensington housing survey would test how typical it was?"
         }
-      ],
-      "hidden": true
+      ]
     },
     "mb_l18_wb_src_a": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Guided Source Tour (1:05)",
+      "ctaLabel": "Guided Source Tour (0:44)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "What does this 2010 photograph of Talbot Road and All Saints Church still reveal about Notting Hill’s music quarter—and what 1960s culture is invisible?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "mb_l18_wb_source_a"
       ],
       "title": "All Saints Church & The All Saints Road Music Quarter (W11)",
-      "eyebrow": "TRIANGLE SOURCE TOUR • PAPER 1 SECTION A VISUAL SOURCE A (KT 5.1)",
+      "eyebrow": "PAPER 1 SOURCE TOUR • ALL SAINTS & TALBOT ROAD (W11)",
       "image": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
       "audio": "/audio/source_tours/mb_l18_wb_src_a.mp3",
       "credit": "All Saints Church and Talbot Road shopfronts near All Saints Road • Wikimedia Commons (CC BY-SA 2.0)",
-      "durationSec": 65.4,
+      "durationSec": 44.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. All Saints Landmark (Content)",
+          "label": "1. Tight Neighbourhood Spine",
           "startSec": 0,
           "scale": 2,
           "originX": 43,
           "originY": 32,
-          "subtitle": "Focus on the stone Gothic tower of All Saints Church rising directly above Talbot Road and All Saints Road—marking the tight neighbourhood landmarks that anchored post-war Caribbean community life in North Kensington."
+          "subtitle": "Look past the brick terraces to All Saints Church tower rising over Talbot Road. Just yards from All Saints Road, this compact cluster of streets anchored Caribbean shops, cafés, and community life."
         },
         {
           "id": "b2",
-          "label": "2. Music Heritage & Self-Help (Own Knowledge)",
-          "startSec": 15.7,
-          "scale": 2.15,
+          "label": "2. 2010 Street vs 1960s Nightlife",
+          "startSec": 14.9,
+          "scale": 2.1,
           "originX": 16,
           "originY": 64,
-          "subtitle": "At street level, independent record shops like Rough Trade reflect a music corridor shaped by Count Suckle’s sound systems, ska records, shebeens, and Frank Crichlow’s Mangrove Restaurant just round the corner at 8 All Saints Road."
+          "subtitle": "Independent music shops like Rough Trade echo a long local musical corridor. Yet check the date: taken by day in 2010 with CCTV and modern vans, it cannot show 1960s sound systems or shebeens."
         },
         {
           "id": "b3",
-          "label": "3. 2010 Street vs 1960s Interiors (Provenance)",
-          "startSec": 33.3,
-          "scale": 1.85,
+          "label": "3. Utility & Follow-Up",
+          "startSec": 30.7,
+          "scale": 1.5,
           "originX": 48,
           "originY": 68,
-          "subtitle": "Check the provenance: taken in November 2010 by day with modern CCTV and vans, this photograph proves enduring urban layout rather than showing night-time basement blues parties, pardner clubs, or police licensing tensions directly."
-        },
-        {
-          "id": "b4",
-          "label": "4. Examiner Verdict (Judgement)",
-          "startSec": 50,
-          "scale": 1.3,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Pair this W11 streetscape with Source B’s 1961 police report: together they explain how Caribbean music and enterprise turned a handful of Notting Hill blocks into an enduring cultural powerhouse."
+          "subtitle": "A modern daytime view maps the lasting streets, not lived Caribbean self-help. Which landmark here would you follow up, and which contemporary source would capture 1960s community life?"
         }
-      ],
-      "hidden": true,
-      "watchQuestion": {
-        "watchCue": "Notice the bright daytime street cameras beneath the tall Gothic church tower.",
-        "question": "Why must historians combine a daytime layout photograph like this with 1961 police reports to understand night-time tensions along All Saints Road?"
-      }
+      ]
     },
     "mb_l18_wb_src_b_note": {
       "mode": "written_utility_note",
       "voice": "British Male Historian",
-      "ctaLabel": "Examiner's Provenance Note (0:31)",
+      "ctaLabel": "Examiner's Provenance Note (0:28)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why is a private 1961 Metropolitan Police report unusually revealing about blues parties—even though its officers viewed them with suspicion?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "mb_l18_wb_source_b"
       ],
       "title": "Examiner's Provenance Note: Met Police F Division Report (1961)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B (KT 5.1)",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "audio": "/audio/source_tours/mb_l18_wb_src_b_note.mp3",
       "credit": "Metropolitan Police F Division Observation Report (1961) • The National Archives, MEPO 2",
-      "durationSec": 31.4,
+      "durationSec": 28.4,
       "beats": [
         {
           "id": "b1",
-          "label": "Provenance & Utility",
+          "label": "Utility & Follow-Up",
           "startSec": 0,
-          "scale": 1.85,
+          "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Notice the provenance of Source B: an internal 1961 Metropolitan Police F Division file preserved in MEPO 2, never written for newspapers. That makes it reliable on Powis Terrace and Talbot Road addresses, custom-built sound systems, and young white Londoners joining ska nights—yet officers’ focus on unlicensed beer shows why police treated Black cultural venues primarily as targets for raids."
+          "subtitle": "This 1961 F Division report was written for internal police files, not newspapers. Its details—forty to eighty guests, custom-built gramophones, imported Jamaican records, and mixed crowds—are rich cultural evidence. Yet officers framed those nights around unlicensed drink and raids. Which detail would you follow up, and which community source would balance the police view?"
         }
-      ],
-      "hidden": true
+      ]
     },
     "mb_l19_wb_src_a": {
       "mode": "source_tour",
       "voice": "British Male Historian",
       "tone": "solemn",
-      "ctaLabel": "Guided Source Tour (1:03)",
+      "ctaLabel": "Guided Source Tour (0:44)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "What does this modern Golborne Road blue plaque reliably tell us about community memory—and why can a retrospective memorial not prove what happened in 1959?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "mb_l19_wb_source_a"
       ],
       "title": "Kelso Cochrane Memorial Blue Plaque (Golborne Road W10)",
-      "eyebrow": "TRIANGLE SOURCE TOUR • PAPER 1 SECTION A VISUAL SOURCE A (KT 5.1)",
+      "eyebrow": "PAPER 1 SOURCE TOUR • KELSO COCHRANE PLAQUE (W10)",
       "image": "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg",
       "audio": "/audio/source_tours/mb_l19_wb_src_a.mp3",
       "credit": "Nubian Jak Community Trust Blue Plaque, 59 Golborne Road W10 • Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 63.1,
+      "durationSec": 44,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Exact W10 Murder Site (Content)",
+          "label": "1. Marking the Site",
           "startSec": 0,
           "scale": 2,
           "originX": 28,
           "originY": 50,
-          "subtitle": "Look beside the Golborne Road street sign at the circular Nubian Jak plaque marking where thirty-two-year-old Antiguan carpenter Kelso Cochrane was fatally stabbed walking home from hospital on 17 May 1959."
+          "subtitle": "Beside the Golborne Road street sign sits the circular blue plaque marking where Antiguan carpenter Kelso Cochrane was fatally wounded in May 1959."
         },
         {
           "id": "b2",
-          "label": "2. Public Memory & Solidarity (Own Knowledge)",
-          "startSec": 15.1,
+          "label": "2. Decades-Later Tribute",
+          "startSec": 11.7,
           "scale": 2.25,
           "originX": 52,
           "originY": 42,
-          "subtitle": "Read the inscription closely: his death “outraged and unified the community.” Twelve hundred Black and white mourners marched past Notting Hill Police Station to Kensal Green Cemetery, helping crush Oswald Mosley at the October 1959 poll."
+          "subtitle": "Read the inscription: his death \"outraged and unified the community.\" Installed decades later by the Nubian Jak Community Trust, this celebratory plaque reflects modern civic memory rather than 1959 eyewitness evidence."
         },
         {
           "id": "b3",
-          "label": "3. Decades-Later Retrospective (Provenance)",
-          "startSec": 32.7,
-          "scale": 2,
+          "label": "3. Utility & Follow-Up",
+          "startSec": 27.5,
+          "scale": 1.5,
           "originX": 52,
           "originY": 28,
-          "subtitle": "Test its provenance: installed decades later by the Nubian Jak Community Trust and Kensington Housing Trust, a celebratory blue plaque teaches us how North Kensington chose to remember Cochrane’s legacy rather than 1959 CID failings."
-        },
-        {
-          "id": "b4",
-          "label": "4. Examiner Verdict (Judgement)",
-          "startSec": 49.7,
-          "scale": 1.35,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "In Question 2a, balance Source A’s evidence of enduring cross-racial civic solidarity against Source B’s fiery June 1959 West Indian Gazette protest over unpunished racial violence."
+          "subtitle": "It highlights lasting solidarity while leaving out unsolved CID enquiries and White Defence League tension. Which claim on the plaque would you follow up, and which 1959 record would test it?"
         }
-      ],
-      "hidden": true,
-      "watchQuestion": {
-        "watchCue": "Read the circular plaque mounted quietly beside the Golborne Road street sign.",
-        "question": "Why does a later memorial plaque emphasise civic unity and resistance, whereas 1959 newspapers expose urgent grief and anger over unpunished violence?"
-      }
+      ]
     },
     "mb_l19_wb_src_b_note": {
       "mode": "written_utility_note",
       "voice": "British Female Historian",
       "tone": "solemn",
-      "ctaLabel": "Examiner's Provenance Note (0:34)",
+      "ctaLabel": "Examiner's Provenance Note (0:30)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why does Claudia Jones’s campaigning June 1959 editorial matter for studying community anger—even though it speaks from one committed viewpoint?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "mb_l19_wb_source_b"
       ],
       "title": "Examiner's Provenance Note: West Indian Gazette Editorial (June 1959)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B (KT 5.1)",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "audio": "/audio/source_tours/mb_l19_wb_src_b_note.mp3",
       "credit": "West Indian Gazette Editorial, Claudia Jones (June 1959)",
-      "durationSec": 33.8,
+      "durationSec": 29.8,
       "beats": [
         {
           "id": "b1",
-          "label": "Provenance & Utility",
+          "label": "Utility & Follow-Up",
           "startSec": 0,
-          "scale": 1.85,
+          "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "When evaluating Source B, examine Claudia Jones’s West Indian Gazette editorial from June 1959. Written within weeks of the killing for Britain’s Caribbean community, its purpose was openly to campaign against police claims of “attempted robbery.” That campaigning tone reveals genuine Black anger over untouched wallet evidence and local White Defence League slogans—even though it speaks for victims’ allies rather than CID detectives."
+          "subtitle": "Claudia Jones published this West Indian Gazette editorial in June 1959 to challenge police claims of \"attempted robbery.\" That campaigning purpose makes it priceless evidence of Caribbean anger over Cochrane’s untouched wallet and nearby racist slogans. Still, it cannot give CID’s internal reasoning. Which detail would you follow up, and which 1959 police file would test it?"
         }
-      ],
-      "hidden": true
+      ]
     },
     "mb_l20_wb_src_a": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Guided Source Tour (1:08)",
+      "ctaLabel": "Guided Source Tour (0:46)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "How does knowing detectives submitted this 9 August 1970 photograph as prosecution evidence sharpen what it proves about the Mangrove march?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "mb_l20_wb_source_a"
       ],
       "title": "9 August 1970 ‘Hands Off the Mangrove’ March (TNA CRIM 1/5261)",
-      "eyebrow": "TRIANGLE SOURCE TOUR • PAPER 1 SECTION A VISUAL SOURCE A (KT 5.1–5.2)",
+      "eyebrow": "PAPER 1 SOURCE TOUR • OLD BAILEY PROSECUTION EXHIBIT (1970)",
       "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
       "audio": "/audio/source_tours/mb_l20_wb_src_a.mp3",
       "credit": "Central Criminal Court exhibit R v Boyce and Others (1970) • The National Archives, CRIM 1/5261",
-      "durationSec": 68,
+      "durationSec": 46.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. British Black Panthers Marching (Content)",
+          "label": "1. Banner & Protest Symbols",
           "startSec": 0,
           "scale": 2.05,
           "originX": 64,
           "originY": 62,
-          "subtitle": "Focus first on the demonstrator in the centre carrying the leaping-panther banner of the British Black Panther Movement, surrounded by calm local marchers protesting twelve police raids on Frank Crichlow’s Mangrove Restaurant."
+          "subtitle": "In the centre, a demonstrator carries the Black Panther flag past Lansdowne Lodge, while behind him another marcher raises a pig’s head protesting twelve police raids on the Mangrove Restaurant."
         },
         {
           "id": "b2",
-          "label": "2. Tight Police Cordon (Own Knowledge)",
-          "startSec": 16.8,
+          "label": "2. Tight Police Cordon",
+          "startSec": 14.6,
           "scale": 2.05,
           "originX": 28,
           "originY": 54,
-          "subtitle": "Notice uniformed Metropolitan Police officers hemmed tightly against the pavement line. On 9 August 1970, over five hundred officers—including Special Branch—policed roughly one hundred and fifty marchers past three local police stations."
+          "subtitle": "Look at the uniformed Metropolitan officers marching shoulder-to-shoulder beside the demonstrators. Preserved in Old Bailey file CRIM 1/5261, the prosecution used march photos to allege riot—yet this frame shows calm, disciplined movement."
         },
         {
           "id": "b3",
-          "label": "3. Old Bailey Prosecution Exhibit (Provenance)",
-          "startSec": 33.7,
-          "scale": 1.9,
+          "label": "3. Utility & Follow-Up",
+          "startSec": 30.3,
+          "scale": 1.5,
           "originX": 58,
           "originY": 32,
-          "subtitle": "Look at the Lansdowne Lodge flats and placard details, then apply provenance: preserved in Old Bailey prosecution file CRIM 1/5261, detectives photographed the march expecting proof of ‘riot’—yet this frame captures orderly protest before scuffles broke out."
-        },
-        {
-          "id": "b4",
-          "label": "4. Examiner Verdict (Judgement)",
-          "startSec": 53.1,
-          "scale": 1.3,
-          "originX": 50,
-          "originY": 52,
-          "subtitle": "For Question 2a, combine Source A’s street-level visual proof of heavy over-policing with Source B’s confidential Home Office memo recording the Mangrove Nine’s historic 55-day trial victory."
+          "subtitle": "One frozen street frame cannot show how scuffles later erupted or how the jury ruled. Which detail here would you follow up, and which trial or police record would test it?"
         }
-      ],
-      "hidden": true,
-      "watchQuestion": {
-        "watchCue": "Compare the calm marchers carrying placards with the dense line of police helmets beside them.",
-        "question": "When evaluating TNA file CRIM 1/5261, why does the contrast between orderly protestors and heavy police numbers undermine claims of premeditated riot?"
-      }
+      ]
     },
     "mb_l20_wb_src_b_note": {
       "mode": "written_utility_note",
       "voice": "British Male Historian",
       "ctaLabel": "Examiner's Provenance Note (0:34)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why is a confidential December 1971 Whitehall and Scotland Yard memo such damaging insider evidence on police harassment in Notting Hill?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "mb_l20_wb_source_b"
       ],
       "title": "Examiner's Provenance Note: Confidential Home Office / Met Police Memo (1970)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B (KT 5.1–5.2)",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "audio": "/audio/source_tours/mb_l20_wb_src_b_note.mp3",
       "credit": "Whitehall & New Scotland Yard Correspondence (Dec 1970) • The National Archives, HO 325 / MEPO 31",
-      "durationSec": 33.5,
+      "durationSec": 33.9,
       "beats": [
         {
           "id": "b1",
-          "label": "Provenance & Utility",
+          "label": "Utility & Follow-Up",
           "startSec": 0,
-          "scale": 1.85,
+          "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source B is extraordinarily valuable because of its confidential provenance in TNA HO 325 and MEPO 31. Written privately between Whitehall and New Scotland Yard in December 1970, officials had zero public-relations reason to exaggerate defeat. Their “grave concern” over twelve fruitless Mangrove raids, nine riot acquittals, and Judge Clarke’s admission of police “racial hatred” makes Source B devastating insider proof."
+          "subtitle": "Look at the provenance: a confidential December 1971 memorandum passed privately between the Home Office and New Scotland Yard right after the Mangrove Nine verdicts. Officials had zero publicity motive to exaggerate defeat, making their alarm over twelve fruitless raids, nine riot acquittals, and Judge Clarke’s warning on police racial hatred devastating insider proof. Which detail would you follow up, and which court record would test it?"
         }
-      ],
-      "hidden": true
+      ]
     }
   }
 }

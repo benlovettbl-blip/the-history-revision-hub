@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (1:35)",
+      "ctaLabel": "Unit Trailer · The Big Story (1:34)",
       "matchSourceIds": [
         "industrialisation_and_empire_unit_cover"
       ],
@@ -16,7 +16,7 @@
       "audio": "/audio/source_tours/iae_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/iae_unit_cover_score.mp3",
       "credit": "Archival plates: Loutherbourg (1801), Allom (1835), Doré (1872), Carlile (1819), Kilburn Daguerreotype (1848) • Public Domain",
-      "durationSec": 94.6,
+      "durationSec": 94,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1750–1872",
         "title": "The Industrial Revolution",
@@ -71,8 +71,8 @@
           "startScale": 1.03,
           "startSec": 0,
           "speechStartSec": 3.2,
-          "speechEndSec": 16.55,
-          "durSec": 16.55,
+          "speechEndSec": 16.94,
+          "durSec": 16.94,
           "isPullBack": false,
           "scale": 1.22,
           "originX": 30,
@@ -86,10 +86,10 @@
           "voiceKey": "male_historian",
           "image": "/images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg",
           "objectPosition": "50% 56%",
-          "startSec": 16.9,
-          "speechStartSec": 16.9,
-          "speechEndSec": 26.45,
-          "durSec": 9.55,
+          "startSec": 17.29,
+          "speechStartSec": 17.29,
+          "speechEndSec": 26.97,
+          "durSec": 9.68,
           "isPullBack": false,
           "scale": 1.32,
           "originX": 58,
@@ -104,10 +104,10 @@
           "image": "/images/ks3_ind/ind_l2_s0_allom_powerloom_weaving_1835.jpg",
           "objectPosition": "50% 54%",
           "startScale": 1.03,
-          "startSec": 27,
-          "speechStartSec": 27.55,
-          "speechEndSec": 39.68,
-          "durSec": 12.68,
+          "startSec": 27.52,
+          "speechStartSec": 28.07,
+          "speechEndSec": 39.27,
+          "durSec": 11.75,
           "isPullBack": false,
           "scale": 1.18,
           "originX": 52,
@@ -122,10 +122,10 @@
           "image": "/images/ks3_ind/ind_l3_s0_dore_over_london_by_rail_1872.jpg",
           "objectPosition": "50% 34%",
           "startScale": 1.04,
-          "startSec": 40.23,
-          "speechStartSec": 40.78,
-          "speechEndSec": 51.1,
-          "durSec": 10.87,
+          "startSec": 39.82,
+          "speechStartSec": 40.37,
+          "speechEndSec": 51.15,
+          "durSec": 11.33,
           "isPullBack": false,
           "scale": 1.2,
           "originX": 52,
@@ -140,10 +140,10 @@
           "image": "/images/upgraded/ks3-empire-gw/ind_l4_banner_peterloo_st_peters_field_1819.jpg",
           "objectPosition": "50% 42%",
           "startScale": 1.04,
-          "startSec": 51.65,
-          "speechStartSec": 52.2,
-          "speechEndSec": 65.12,
-          "durSec": 13.47,
+          "startSec": 51.7,
+          "speechStartSec": 52.25,
+          "speechEndSec": 64.68,
+          "durSec": 12.98,
           "isPullBack": false,
           "scale": 1.2,
           "originX": 50,
@@ -158,10 +158,10 @@
           "image": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
           "objectPosition": "50% 52%",
           "startScale": 1.03,
-          "startSec": 65.67,
-          "speechStartSec": 66.22,
-          "speechEndSec": 78.03,
-          "durSec": 12.36,
+          "startSec": 65.23,
+          "speechStartSec": 65.78,
+          "speechEndSec": 77.2,
+          "durSec": 11.97,
           "isPullBack": false,
           "scale": 1.16,
           "originX": 48,
@@ -176,10 +176,10 @@
           "image": "/images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg",
           "objectPosition": "50% 48%",
           "startScale": 1.16,
-          "startSec": 78.58,
-          "speechStartSec": 79.13,
-          "speechEndSec": 90.97,
-          "durSec": 12.39,
+          "startSec": 77.75,
+          "speechStartSec": 78.3,
+          "speechEndSec": 90.4,
+          "durSec": 12.65,
           "isPullBack": true,
           "scale": 1,
           "originX": 50,
@@ -191,8 +191,8 @@
     "iae_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Pack-horses still plod beside the river while founders join thirty metres of cast iron like giant timber beams. What breakthrough allowed Britain to build on this scale for the first time?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Pack-horses still plod beside the river while founders join thirty metres of cast iron like giant timber beams. What breakthrough allowed Britain to build on this scale for the first time?",
       "matchSourceIds": [
         "industrialisation_and_empire_lesson_1_banner"
       ],
@@ -273,12 +273,15 @@
           "originY": 44,
           "subtitle": "Behind him sits raw mineral ore under glass — a quiet boast that British coal, metal, and steam now sold power to the world."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "iae_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Follow how heat rises over the brick barrier without letting coal touch the metal.",
+        "question": "Technical diagrams celebrate the inventor’s clever design. What human costs of working beside white-hot furnaces does a neat engineering drawing leave invisible?"
+      },
       "matchSourceIds": [
         "iae_l1_src_c"
       ],
@@ -304,7 +307,7 @@
         {
           "id": "b2",
           "label": "2. The Reverberating Roof",
-          "startSec": 12.8,
+          "startSec": 12.4,
           "scale": 2.1,
           "originX": 40,
           "originY": 18,
@@ -313,23 +316,19 @@
         {
           "id": "b3",
           "label": "3. Stirring the Puddle",
-          "startSec": 24.5,
+          "startSec": 23.8,
           "scale": 2,
           "originX": 36,
           "originY": 73,
           "subtitle": "Down in the lower plan, exhausted workers called puddlers stirred the glowing pool through a narrow doorway until brittle pig iron turned into tough wrought iron."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Follow how heat rises over the brick barrier without letting coal touch the metal.",
-        "question": "Technical diagrams celebrate the inventor’s clever design. What human costs of working beside white-hot furnaces does a neat engineering drawing leave invisible?"
-      }
+      ]
     },
     "iae_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "A river waterwheel and a tall coal chimney power the same four-storey brick mill. Why might a building like this pull children as young as nine away from cottage work forever?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "A river waterwheel and a tall coal chimney power the same four-storey brick mill. Why might a building like this pull children as young as nine away from cottage work forever?",
       "matchSourceIds": [
         "industrialisation_and_empire_lesson_2_banner"
       ],
@@ -410,12 +409,15 @@
           "originY": 48,
           "subtitle": "Arkwright did not invent spinning from scratch, yet his strict twelve-hour shifts and locked mill gates created the modern factory system."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "iae_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the crawling children under the spinning machine with the watching man in top hat.",
+        "question": "Novelist Frances Trollope published this dramatic engraving to campaign for factory reform. How might a mill owner have challenged its accuracy in 1839?"
+      },
       "matchSourceIds": [
         "iae_l2_src_c"
       ],
@@ -456,17 +458,13 @@
           "originY": 45,
           "subtitle": "Behind them watches the top-hatted mill owner. Novelist Frances Trollope published this 1839 engraving to shock middle-class readers into demanding tougher factory laws."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the crawling children under the spinning machine with the watching man in top hat.",
-        "question": "Novelist Frances Trollope published this dramatic engraving to campaign for factory reform. How might a mill owner have challenged its accuracy in 1839?"
-      }
+      ]
     },
     "iae_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Couples stroll on a green hillside while dozens of mill chimneys blacken Manchester’s skyline below — so what hidden dangers might be building inside those crowded streets?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Couples stroll on a green hillside while dozens of mill chimneys blacken Manchester’s skyline below — so what hidden dangers might be building inside those crowded streets?",
       "matchSourceIds": [
         "industrialisation_and_empire_lesson_3_banner"
       ],
@@ -547,12 +545,15 @@
           "originY": 90,
           "subtitle": "Look at his signature from 1856 below. Snow died just two years later, moments before London’s Great Stink finally proved him right."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "iae_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look past the crowned woman’s horrified posture to the three thin figures beside the river.",
+        "question": "London’s poor had suffered filthy water for decades without action. Why did the Great Stink of 1858 finally force MPs to fund Bazalgette’s sewers?"
+      },
       "matchSourceIds": [
         "iae_l3_src_d"
       ],
@@ -593,17 +594,13 @@
           "originY": 54,
           "subtitle": "Crowned Lady London recoils in horror. Because the stench filled Westminster’s brand-new riverside Parliament, MPs rushed through funding for Joseph Bazalgette’s giant sewers."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past the crowned woman’s horrified posture to the three thin figures beside the river.",
-        "question": "London’s poor had suffered filthy water for decades without action. Why did the Great Stink of 1858 finally force MPs to fund Bazalgette’s sewers?"
-      }
+      ]
     },
     "iae_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Sixty thousand people dressed in their Sunday best carry banners for the vote, yet armed cavalry charge straight into the crowd. Why would magistrates fear a peaceful gathering this much?",
       "ctaLabel": "Enter the Scene (0:42)",
+      "watchQuestion": "Sixty thousand people dressed in their Sunday best carry banners for the vote, yet armed cavalry charge straight into the crowd. Why would magistrates fear a peaceful gathering this much?",
       "matchSourceIds": [
         "industrialisation_and_empire_lesson_4_banner"
       ],
@@ -684,12 +681,15 @@
           "originY": 72,
           "subtitle": "Even after Parliament jailed Hunt and gagged radical newspapers, the words Hunt and Liberty turned cottage kitchen shelves into quiet acts of protest."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "iae_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the uneven handwriting, phonetic spelling, and bold signature at the bottom.",
+        "question": "Why did farmworkers invent a mythical leader named Captain Swing instead of signing their real names when protesting threshing machines?"
+      },
       "matchSourceIds": [
         "iae_l4_src_c"
       ],
@@ -730,17 +730,13 @@
           "originY": 74,
           "subtitle": "At the bottom sits the signature Swing, Head Quarters, beside a government archive stamp. Captain Swing never existed, hiding every villager behind one name."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look closely at the uneven handwriting, phonetic spelling, and bold signature at the bottom.",
-        "question": "Why did farmworkers invent a mythical leader named Captain Swing instead of signing their real names when protesting threshing machines?"
-      }
+      ]
     },
     "iae_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Nearly four hundred MPs pack this ‘reformed’ 1833 Parliament, yet every face belongs to a wealthy gentleman. What does that reveal about who still held power — and who was left out?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Nearly four hundred MPs pack this ‘reformed’ 1833 Parliament, yet every face belongs to a wealthy gentleman. What does that reveal about who still held power — and who was left out?",
       "matchSourceIds": [
         "industrialisation_and_empire_lesson_5_banner"
       ],
@@ -821,12 +817,15 @@
           "originY": 48,
           "subtitle": "Engraved in 1847 when Nottingham voters elected him an MP, he carried the Chartists’ giant 1848 petition for working-class votes straight into Parliament."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "iae_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Examine the heavy brass keyhole, narrow top slot, and red wax seals on the lid.",
+        "question": "Before 1872, voters shouted their choices aloud in public. How did a locked wooden box change the balance of power between landlords and working voters?"
+      },
       "matchSourceIds": [
         "iae_l5_src_e"
       ],
@@ -867,11 +866,101 @@
           "originY": 46,
           "subtitle": "Once that brass lock clicked shut, no landlord or factory boss could see how a worker voted — fulfilling a key Chartist demand."
         }
+      ]
+    },
+    "iae_cf_cottonopolis_1852": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Guide (0:39)",
+      "matchSourceIds": [
+        "iae_cf_cottonopolis_1852"
       ],
-      "watchQuestion": {
-        "watchCue": "Examine the heavy brass keyhole, narrow top slot, and red wax seals on the lid.",
-        "question": "Before 1872, voters shouted their choices aloud in public. How did a locked wooden box change the balance of power between landlords and working voters?"
-      }
+      "matchImageSubstrings": [
+        "ind_l3_banner_manchester_cottonopolis_1852"
+      ],
+      "title": "Industrial Splendour: Manchester from Kersal Moor (1852)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • WILLIAM WYLD, 1852",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l3_banner_manchester_cottonopolis_1852.jpg",
+      "audio": "/audio/source_tours/iae_cf_cottonopolis_1852.mp3",
+      "credit": "William Wyld, Manchester from Kersal Moor (1852) • Royal Collection Trust RCIN 920223 (Public Domain)",
+      "durationSec": 39.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Golden Kersal Moor",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 16,
+          "originY": 68,
+          "subtitle": "Start on the left slope of Kersal Moor. Well-dressed strollers pause in warm golden sunlight above the winding River Irwell, enjoying a calm hillside view."
+        },
+        {
+          "id": "b2",
+          "label": "2. Forest of Chimneys",
+          "startSec": 13,
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 52,
+          "subtitle": "Now scan across the far horizon. Dozens of tall brick mill chimneys pump coal smoke into the sky above the booming factory city nicknamed Cottonopolis."
+        },
+        {
+          "id": "b3",
+          "label": "3. Distance From the Slums",
+          "startSec": 26,
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 60,
+          "subtitle": "Commissioned as a royal view in 1852, this lofty panorama keeps distance from Manchester’s cramped cellar dwellings, overflowing privies, and cholera-stricken lanes down below."
+        }
+      ]
+    },
+    "iae_cf_over_london_1872": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Audio Guide (0:41)",
+      "matchSourceIds": [
+        "iae_l3_src_a",
+        "iae_cf_over_london_1872"
+      ],
+      "matchImageSubstrings": [
+        "ind_l3_s0_dore_over_london_by_rail_1872"
+      ],
+      "title": "Lived Reality: Over London by Rail (1872)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • GUSTAVE DORÉ, 1872",
+      "image": "/images/ks3_ind/ind_l3_s0_dore_over_london_by_rail_1872.jpg",
+      "audio": "/audio/source_tours/iae_cf_over_london_1872.mp3",
+      "credit": "Gustave Doré, Over London by Rail from London: A Pilgrimage (1872) • Yale Center for British Art / Heritage Archive (Public Domain)",
+      "durationSec": 41.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Viaduct Overhead",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 52,
+          "originY": 22,
+          "subtitle": "Look high across the upper arches. A giant brick railway viaduct slices past crowded rooftops while steam locomotives pour pale smoke over Victorian London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Boxed Back-to-Backs",
+          "startSec": 13.5,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 64,
+          "subtitle": "Now drop your gaze into repeated rows of tiny walled yards below. Washing lines dangle just feet from smoking chimneys and cramped brick privies."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shadowed Lives Below",
+          "startSec": 27,
+          "scale": 2.05,
+          "originX": 25,
+          "originY": 78,
+          "subtitle": "Look closely into the shadowed yards near the front. Tiny solitary figures sit boxed between identical soot-blackened walls, capturing everyday life beneath railway-age triumph."
+        }
+      ]
     }
   }
 }

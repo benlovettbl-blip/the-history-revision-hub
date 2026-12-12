@@ -2397,7 +2397,7 @@
       "enquiryQuestion": "How did a London trading company seize military control of Mughal Bengal?",
       "banner_caption": "Fort William in the Kingdom of Bengal, Belonging to the East India Company of England (Jan van Ryne, London, 1754): Armed Indiamen moored before the fortified Calcutta trading post that became the launchpad for Company rule across Bengal.",
       "prologue_audio": "/audio/lessons/first_british_empire/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "chronological_causal_web",
         "kicker": "Causation Map",
@@ -4444,7 +4444,7 @@
       "enquiryQuestion": "How did the transatlantic slave trade operate, and what did the 1783 Zong trial expose?",
       "banner_caption": "The Slave Trade (Slaves on the West Coast of Africa, François-Auguste Biard, c. 1833, Wilberforce House Museum): Captive Africans chained, inspected, and branded on the coast before forced embarkation on the Middle Passage.",
       "prologue_audio": "/audio/lessons/first_british_empire/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "kicker": "Spatial Map & Forensic Court Record",
@@ -6430,7 +6430,7 @@
       "enquiryQuestion": "How did enslaved Africans and Queen Nanny resist plantation slavery in Jamaica?",
       "banner_caption": "A View in the Island of Jamaica, of the Spring-Head of Roaring River on the Estate of William Beckford (engraved by James Mason after George Robertson, 1778): Lush tropical mountain valleys bordering the sugar estates of eighteenth-century Jamaica.",
       "prologue_audio": "/audio/lessons/first_british_empire/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "historian_extract_audit",
         "kicker": "Historians’ Debate",
@@ -8512,7 +8512,7 @@
       "enquiryQuestion": "Why did British taxes push the Thirteen Colonies toward open rebellion by 1773?",
       "banner_caption": "A View of Part of the Town of Boston in New-England and Brittish Ships of War Landing Their Troops! (Paul Revere, 1768–1770): Royal Navy warships landing redcoat regiments along Boston’s Long Wharf to enforce imperial customs duties.",
       "prologue_audio": "/audio/lessons/first_british_empire/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "dual_track_living_graph",
         "kicker": "Dual-Track Living Graph",
@@ -10472,7 +10472,7 @@
       "enquiryQuestion": "How did the American Revolution win independence while leaving slavery intact?",
       "banner_caption": "Washington Crossing the Delaware (Emanuel Leutze, 1851, Metropolitan Museum of Art): General George Washington leading Continental troops across the ice-choked Delaware River on Christmas night 1776 during the War of American Independence.",
       "prologue_audio": "/audio/lessons/first_british_empire/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "paradox_comparison_matrix",
         "kicker": "Paradox & Causation Matrix",
@@ -12054,7 +12054,7 @@
         ]
       },
       "prologue_audio": "/audio/lessons/first_british_empire/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_brookes_slave_ship",
@@ -13602,7 +13602,7 @@
         ]
       },
       "prologue_audio": "/audio/lessons/first_british_empire/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "homepage_background": "/images/first_british_empire/battle_of_plassey_1757.jpg",

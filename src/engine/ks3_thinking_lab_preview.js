@@ -894,8 +894,21 @@ function renderParadoxComparisonMatrixPreview(r) {
   const cols = Array.isArray(r.columns) ? r.columns : ['Group', 'Promise', 'Lived Reality'];
   const rows = Array.isArray(r.rows) ? r.rows : [];
   const sides = Array.isArray(r.debateSides) ? r.debateSides : [];
+  const mapPanel = r.mapPanel || null;
+  const mapImgUrl = mapPanel
+    ? (mapPanel.svgUrl || (mapPanel.mapId === 'enq3_napoleon' ? '/images/age_of_revolutions/maps/aor_enq3_napoleonic_europe_1812_mono.svg' : ''))
+    : '';
   return `
     <div>
+      ${
+        mapImgUrl
+          ? `<div class="ks3-tlab-source-box" style="margin-bottom: 10px;">
+               ${mapPanel.heading ? `<div style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #9a3412; margin-bottom: 4px;">${esc(mapPanel.heading)}</div>` : ''}
+               <img src="${esc(mapImgUrl)}" alt="${esc(mapPanel.caption || mapPanel.heading || 'Historical Map')}" style="width: 100%; max-height: 240px; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff; display: block;">
+               ${mapPanel.caption ? `<div style="font-size: 0.75rem; color: #475569; font-style: italic; margin-top: 5px;">${esc(mapPanel.caption)}</div>` : ''}
+             </div>`
+          : ''
+      }
       <div style="overflow-x: auto; border: 1.2px solid #cbd5e1; border-radius: 8px; margin-bottom: 10px;">
         <table style="width: 100%; border-collapse: collapse; font-size: 0.81rem; line-height: 1.4;">
           <thead>
@@ -956,7 +969,7 @@ function renderThreeArenaInteractionMapPreview(r) {
         ${arenaRows
           .map(
             (rw) => `<div style="border: 1px solid #cbd5e1; border-radius: 6px; padding: 7px 10px; background: #f8fafc; font-size: 0.81rem;">
-              <strong style="color: #0f284e;">${esc(rw.label)}:</strong> <span style="color: #334155;">${esc(rw.prompt)}</span>
+              <strong style="color: #0f284e;">${esc(rw.label || rw.arena || '')}:</strong> <span style="color: #334155;">${esc(rw.prompt)}</span>
             </div>`,
           )
           .join('')}
@@ -1006,6 +1019,92 @@ function renderMythRealitySortPreview(r) {
   `;
 }
 
+function renderCentrepieceSourceHaloPreview(r) {
+  const cues = Array.isArray(r.annotateCues) ? r.annotateCues : [];
+  const paired = r.pairedExtract || null;
+  const voices = Array.isArray(r.pairedVoices) ? r.pairedVoices : [];
+  const forensic = r.forensicAudit || null;
+  const extractText = r.extract || (Array.isArray(r.lines) ? r.lines.join(' ') : '');
+  return `
+    <div>
+      ${r.annotatePrompt ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; margin-bottom: 8px; line-height: 1.4;">${esc(r.annotatePrompt)}</div>` : ''}
+      ${
+        cues.length
+          ? `<div style="display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 0.78rem; color: #334155; margin-bottom: 10px;">
+               ${cues.map((c) => `<span>&#9711; <strong>${esc(c.label || '')}:</strong> ${esc(c.hint || c.detail || '')}</span>`).join('')}
+             </div>`
+          : ''
+      }
+      ${
+        r.image
+          ? `<div class="ks3-tlab-source-box" style="margin-top: 0; margin-bottom: 10px; text-align: center;">
+               <img src="${esc(r.image)}" alt="${esc(r.imageAlt || r.caption || 'Primary source')}" style="max-width: 100%; max-height: 290px; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff; display: block; margin: 0 auto;">
+               ${r.caption ? `<div style="font-size: 0.76rem; color: #475569; font-style: italic; margin-top: 6px;">${esc(r.caption)}</div>` : ''}
+               ${
+                 r.tourId
+                   ? `<div style="margin-top: 8px;"><button type="button" class="ks3-tlab-pdf-btn" onclick="window.openSourceTour && window.openSourceTour('${esc(r.tourId)}')"><i class="fa-solid fa-headphones"></i><span>Listen: Guided Audio Tour</span></button></div>`
+                   : ''
+               }
+             </div>`
+          : extractText
+            ? `<blockquote style="margin: 0 0 10px 0; font-family: 'Lora', Georgia, serif; font-size: 0.9rem; line-height: 1.5; padding: 10px 12px; border-left: 3.5px solid #0f284e; background: #f8fafc; border-radius: 6px;">${esc(extractText)}</blockquote>`
+            : ''
+      }
+      ${
+        voices.length > 0
+          ? `<div class="ks3-tlab-2col" style="margin-bottom: 10px;">
+               ${voices
+                 .map(
+                   (v) => `<div class="ks3-tlab-source-box">
+                     <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #9a3412;">${esc(v.badge || v.label || '')}</div>
+                     <div style="font-size: 0.77rem; font-weight: 700; color: #0f284e; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-bottom: 5px;">${esc(v.attribution || '')}</div>
+                     <div style="font-family: 'Lora', Georgia, serif; font-size: 0.85rem; line-height: 1.48; color: #0f172a;">${esc(v.quote || v.extract || '')}</div>
+                     ${v.prompt ? `<div style="border-top: 1px dashed #94a3b8; padding-top: 5px; margin-top: 6px; font-size: 0.77rem; font-weight: 700; color: #334155;">${esc(v.prompt)}</div>` : ''}
+                   </div>`,
+                 )
+                 .join('')}
+             </div>`
+          : ''
+      }
+      ${
+        paired && (paired.text || paired.quote)
+          ? `<div class="ks3-tlab-source-box" style="margin-bottom: 10px;">
+               ${paired.heading ? `<div style="font-size: 0.74rem; font-weight: 800; color: #9a3412; text-transform: uppercase; margin-bottom: 4px;">${esc(paired.heading)}</div>` : ''}
+               <div style="font-family: 'Lora', Georgia, serif; font-size: 0.88rem; line-height: 1.5; color: #0f172a;">${esc(paired.text || paired.quote)}</div>
+               ${paired.attribution ? `<div style="font-size: 0.74rem; color: #475569; font-style: italic; margin-top: 4px;">${esc(paired.attribution)}</div>` : ''}
+             </div>`
+          : ''
+      }
+      ${
+        forensic
+          ? `<div class="ks3-tlab-source-box" style="margin-bottom: 10px; border-left-color: #0f284e;">
+               ${forensic.heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #0f284e; margin-bottom: 6px;">${esc(forensic.heading)}</div>` : ''}
+               ${
+                 (() => {
+                   const fItems = (Array.isArray(forensic.rows) && forensic.rows.length) ? forensic.rows : (Array.isArray(forensic.clues) ? forensic.clues : []);
+                   return fItems.length
+                     ? `<div class="ks3-tlab-2col" style="margin-bottom: 6px;">
+                        ${fItems
+                          .map(
+                            (cl) => `<div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 5px; padding: 6px 8px;">
+                              <div style="font-size: 0.76rem; font-weight: 800; color: #9a3412;">${esc(cl.clue || cl.label || '')}</div>
+                              <div style="font-size: 0.8rem; color: #1e293b; margin-top: 2px;">${esc(cl.prompt || cl.detail || '')}</div>
+                            </div>`,
+                          )
+                          .join('')}
+                      </div>`
+                     : '';
+                 })()
+               }
+               ${forensic.prompt ? `<div style="font-size: 0.8rem; font-weight: 700; color: #0f284e;">${esc(forensic.prompt)}</div>` : ''}
+             </div>`
+          : ''
+      }
+      ${r.closingQuestion || r.question ? `<div style="font-size: 0.86rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.closingQuestion || r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
 function renderD3GeoSignificanceMatrixPreview(r, unitId) {
   const mapSrc = unitId === 'interwar_ww2'
     ? '/images/interwar_ww2/maps/iww2_enq5_commonwealth_theatres_mono.svg'
@@ -1013,6 +1112,7 @@ function renderD3GeoSignificanceMatrixPreview(r, unitId) {
       ? (r.svg_url || r.map_svg_url || '/images/medieval_world_connected/maps/mwc_enq6_connected_worlds_mono.svg')
       : r.svg_url || r.map_svg_url || '';
   const rows = Array.isArray(r.significanceRows) ? r.significanceRows : [];
+  const splitCols = Array.isArray(r.splitColumns) ? r.splitColumns : [];
   const voices = Array.isArray(r.pairedVoices) ? r.pairedVoices : [];
   const voicesHtml = voices.length > 0
     ? `<div class="ks3-tlab-2col" style="margin-bottom: 10px;">
@@ -1024,25 +1124,39 @@ function renderD3GeoSignificanceMatrixPreview(r, unitId) {
            </div>`).join('')}
        </div>`
     : '';
+  const splitHtml = splitCols.length > 0
+    ? `<div class="ks3-tlab-2col" style="margin-bottom: 10px;">
+         ${splitCols.map((sc) => `
+           <div class="ks3-tlab-factor-card">
+             <div style="font-size: 0.83rem; font-weight: 800; color: #0f284e;">${esc(sc.heading || '')}</div>
+             ${sc.prompt ? `<div style="font-size: 0.78rem; color: #334155; margin-top: 2px;">${esc(sc.prompt)}</div>` : ''}
+           </div>`).join('')}
+       </div>`
+    : '';
   return `
     <div>
       ${mapSrc ? `<div style="margin-bottom: 10px;"><img src="${esc(mapSrc)}" alt="${esc(r.mapTitle || 'Global Theatre Map')}" style="width: 100%; max-height: 300px; object-fit: contain; border: 1.2px solid #cbd5e1; border-radius: 8px; background: #ffffff;"></div>` : ''}
       ${voicesHtml}
-      <div style="overflow-x: auto; border: 1.2px solid #cbd5e1; border-radius: 8px; margin-bottom: 10px;">
-        <table style="width: 100%; border-collapse: collapse; font-size: 0.82rem; line-height: 1.4;">
-          <tbody>
-            ${rows
-              .map(
-                (sr) => `
-              <tr style="border-top: 1px solid #cbd5e1;">
-                <td style="width: 185px; padding: 8px 10px; font-weight: 800; color: #0f284e; background: #f8fafc; border-right: 1px solid #cbd5e1;">${esc(sr.criterion)}</td>
-                <td style="padding: 8px 10px; color: #334155;">${esc(sr.prompt)}</td>
-              </tr>`,
-              )
-              .join('')}
-          </tbody>
-        </table>
-      </div>
+      ${splitHtml}
+      ${
+        rows.length > 0
+          ? `<div style="overflow-x: auto; border: 1.2px solid #cbd5e1; border-radius: 8px; margin-bottom: 10px;">
+               <table style="width: 100%; border-collapse: collapse; font-size: 0.82rem; line-height: 1.4;">
+                 <tbody>
+                   ${rows
+                     .map(
+                       (sr) => `
+                     <tr style="border-top: 1px solid #cbd5e1;">
+                       <td style="width: 185px; padding: 8px 10px; font-weight: 800; color: #0f284e; background: #f8fafc; border-right: 1px solid #cbd5e1;">${esc(sr.criterion)}</td>
+                       <td style="padding: 8px 10px; color: #334155;">${esc(sr.prompt)}</td>
+                     </tr>`,
+                     )
+                     .join('')}
+                 </tbody>
+               </table>
+             </div>`
+          : ''
+      }
       ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
     </div>
   `;
@@ -1165,6 +1279,9 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
     case 'primary_extract_margin_audit':
       bodyHtml = renderPrimaryExtractMarginAuditPreview(r);
       break;
+    case 'centrepiece_source_halo':
+      bodyHtml = renderCentrepieceSourceHaloPreview(r);
+      break;
     case 'chronological_causal_web':
       bodyHtml = renderChronologicalCausalWebPreview(r);
       break;
@@ -1186,10 +1303,44 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
     case 'myth_reality_sort':
       bodyHtml = renderMythRealitySortPreview(r);
       break;
+    case 'centrepiece_source_halo':
+      bodyHtml = `
+        <div class="ks3-tlab-source-box" style="margin-top: 0; border-left-color: #9a3412;">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px;">
+            <span style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #9a3412;">${esc(r.stepHeading || 'Visual Source Annotation')}</span>
+            ${
+              r.tourId
+                ? `<button type="button" class="ks3-tlab-pdf-btn" onclick="window.openSourceTour && window.openSourceTour('${esc(r.tourId)}')"><i class="fa-solid fa-headphones"></i><span>Audio Tour</span></button>`
+                : ''
+            }
+          </div>
+          ${r.image ? `<div style="margin-bottom: 8px;"><img src="${esc(r.image)}" alt="${esc(r.imageAlt || r.caption || 'Visual source')}" style="max-width: 100%; max-height: 260px; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff;">${r.caption ? `<div style="font-size: 0.74rem; color: #475569; font-style: italic; margin-top: 4px;">${esc(r.caption)}</div>` : ''}</div>` : ''}
+          ${Array.isArray(r.annotateCues) && r.annotateCues.length ? `<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px;">${r.annotateCues.map((c) => `<span style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 999px; padding: 2px 9px; font-size: 0.75rem; font-weight: 700; color: #0f284e;">&#9711; ${esc(typeof c === 'string' ? c : c.label || '')}</span>`).join('')}</div>` : ''}
+          ${r.closingQuestion ? `<div style="font-size: 0.84rem; font-weight: 800; color: #0f284e; margin-top: 4px;">${esc(r.closingQuestion)}</div>` : ''}
+        </div>
+      `;
+      break;
     default:
       bodyHtml = renderGenericThinkingLabFallback(r);
       break;
   }
+
+  const bottomSrc = r.bottomSource;
+  const bottomSrcHtml = bottomSrc
+    ? `<div class="ks3-tlab-source-box" style="margin-top: 12px; border-left-color: #9a3412;">
+         <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px;">
+           <span style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #9a3412;">${esc(bottomSrc.heading || 'Primary Source Focus')}</span>
+           ${
+             bottomSrc.tourId
+               ? `<button type="button" class="ks3-tlab-pdf-btn" onclick="window.openSourceTour && window.openSourceTour('${esc(bottomSrc.tourId)}')"><i class="fa-solid fa-headphones"></i><span>Audio Tour</span></button>`
+               : ''
+           }
+         </div>
+         ${bottomSrc.image ? `<div style="margin-bottom: 8px;"><img src="${esc(bottomSrc.image)}" alt="${esc(bottomSrc.imageAlt || bottomSrc.caption || 'Primary source')}" style="max-width: 100%; max-height: 220px; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff;">${bottomSrc.caption ? `<div style="font-size: 0.74rem; color: #475569; font-style: italic; margin-top: 4px;">${esc(bottomSrc.caption)}</div>` : ''}</div>` : ''}
+         ${bottomSrc.extract ? `<div style="font-family: 'Lora', Georgia, serif; font-size: 0.88rem; line-height: 1.5; color: #0f172a; margin-bottom: 6px;">${esc(bottomSrc.extract)}</div>` : ''}
+         ${bottomSrc.prompt ? `<div style="font-size: 0.82rem; font-weight: 700; color: #0f284e;">${esc(bottomSrc.prompt)}</div>` : ''}
+       </div>`
+    : '';
 
   const bridgeHtml = (r.evidentialFilter || r.partnerCheck || r.verdictPrompt)
     ? `<div style="margin-top: 10px; border-top: 1.5px solid #e2e8f0; padding-top: 9px; display: grid; gap: 6px; font-size: 0.8rem; color: #1e293b;">
@@ -1245,6 +1396,7 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
       </div>
       <div class="ks3-tlab-body">
         ${bodyHtml}
+        ${bottomSrcHtml}
         ${bridgeHtml}
       </div>
     </div>

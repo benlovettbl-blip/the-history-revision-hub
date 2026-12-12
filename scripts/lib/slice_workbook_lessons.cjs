@@ -94,9 +94,29 @@ async function sliceWorkbookLessons({
     const sliceBytes = await sliceDoc.save();
     const fileName = `${unitId}_lesson_${paddedNum}_workbook.pdf`;
     const filePath = path.join(targetDir, fileName);
-    fs.writeFileSync(filePath, sliceBytes);
+    const tmpPath = `${filePath}.tmp-${process.pid}`;
+    let wroteFile = false;
+    fs.writeFileSync(tmpPath, sliceBytes);
+    for (let attempt = 1; attempt <= 4; attempt++) {
+      try {
+        fs.renameSync(tmpPath, filePath);
+        wroteFile = true;
+        break;
+      } catch (err) {
+        if (!['EBUSY', 'EPERM', 'UNKNOWN'].includes(err.code) || attempt === 4) {
+          if (['EBUSY', 'EPERM', 'UNKNOWN'].includes(err.code)) {
+            try { fs.unlinkSync(tmpPath); } catch (_) {}
+            console.log(`  [WARN] Skipped locked slice ${fileName} (${err.code}); existing file kept.`);
+            break;
+          }
+          try { fs.unlinkSync(tmpPath); } catch (_) {}
+          throw err;
+        }
+        Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 400);
+      }
+    }
 
-    const parsed = await pdfParse(fs.readFileSync(filePath));
+    const parsed = await pdfParse(wroteFile ? fs.readFileSync(filePath) : Buffer.from(sliceBytes));
     if (parsed.numpages !== expectedPages) {
       throw new Error(
         `Page count mismatch on ${fileName}: expected ${expectedPages}, got ${parsed.numpages}.`,

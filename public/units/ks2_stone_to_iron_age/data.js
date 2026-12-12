@@ -3275,7 +3275,7 @@ window.UNIT_DATA = {
           "text": "Artefact note: Potters pressed a toothed bone comb into soft wet clay to stamp neat zig-zag stripes around these bell-shaped drinking cups before baking them.",
           "provenance": "Bronze Age pottery, bronze spearheads, leaf-shaped sword, and hafted stone axe displayed in a museum case (c. 3000–1000 BC).",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_4_sA.mp3",
-          "studio_voice_label": "Decorated Bell Beaker Clay Pots…",
+          "studio_voice_label": "Bronze Age Pots",
           "image_alt": "Museum display case of Bronze Age artefacts including a large cracked urn, a pinkish Beaker pot, a bronze sword, spearheads, and a hafted stone axe."
         },
         {
@@ -3906,7 +3906,7 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Bronze Age round barrow burial mounds on the chalk landscape near Stonehenge in Wiltshire (New King Barrows).",
       "prologue_audio": "/audio/lessons/ks2_stone_to_iron_age/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -4159,7 +4159,7 @@ window.UNIT_DATA = {
               "text": "Artefact note: Thick river mud kept the carved ash and oak handles still slotted tightly inside these shiny bronze axe blades for 3,000 years!",
               "provenance": "Early, Middle, and Late Bronze Age bronze axes and spearhead from the Flag Fen Basin, Peterborough Museum.",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sA.mp3",
-              "studio_voice_label": "Bronze Axes with Wooden Handles…",
+              "studio_voice_label": "Bronze Age Axes and Spearhead fr…",
               "image_alt": "Four dark bronze axe heads and a spearhead on an orange museum shelf above a Flag Fen Basin label at Peterborough Museum."
             }
           ]
@@ -4255,7 +4255,7 @@ window.UNIT_DATA = {
           "text": "Artefact note: Thick river mud kept the carved ash and oak handles still slotted tightly inside these shiny bronze axe blades for 3,000 years!",
           "provenance": "Early, Middle, and Late Bronze Age bronze axes and spearhead from the Flag Fen Basin, Peterborough Museum.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sA.mp3",
-          "studio_voice_label": "Bronze Axes with Wooden Handles…",
+          "studio_voice_label": "Bronze Age Axes and Spearhead fr…",
           "image_alt": "Four dark bronze axe heads and a spearhead on an orange museum shelf above a Flag Fen Basin label at Peterborough Museum."
         },
         {
@@ -4885,7 +4885,7 @@ window.UNIT_DATA = {
         "caption": "A reconstructed Bronze Age family home at Flag Fen in Cambridgeshire, built with woven wattle-and-daub walls, stacked logs, and a thick turf-and-thatch roof."
       },
       "prologue_audio": "/audio/lessons/ks2_stone_to_iron_age/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [
         {
@@ -5911,7 +5911,7 @@ window.UNIT_DATA = {
         "caption": "Reconstructed Iron Age roundhouses with steep cone-shaped thatched roofs behind woven hazel fences and a timber gateway at Butser Ancient Farm in Hampshire."
       },
       "prologue_audio": "/audio/lessons/ks2_stone_to_iron_age/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",

@@ -50,14 +50,26 @@ const PDF_ROOT_DIR = path.join(ROOT, 'public', 'pdfs');
 const HAS_PDF_FILES =
   fs.existsSync(PDF_ROOT_DIR) && fs.readdirSync(PDF_ROOT_DIR).some((f) => f.endsWith('.pdf'));
 
+const R2_PDF_MANIFEST_PATH = path.join(ROOT, 'data', 'r2_pdfs_sync_manifest.json');
+const r2PdfKeys = new Set();
+if (fs.existsSync(R2_PDF_MANIFEST_PATH)) {
+  try {
+    const r2 = JSON.parse(fs.readFileSync(R2_PDF_MANIFEST_PATH, 'utf8'));
+    for (const key of Object.keys((r2 && r2.files) || {})) {
+      r2PdfKeys.add(String(key).replace(/^\/+/, ''));
+    }
+  } catch (_) {}
+}
+
 function checkPdfExists(ctx, relUrl) {
   if (!relUrl || !String(relUrl).startsWith('/pdfs/')) {
     errors.push(`${ctx}: invalid PDF URL "${relUrl}"`);
     return;
   }
   if (!HAS_PDF_FILES) return;
-  const full = path.join(ROOT, 'public', relUrl.replace(/^\//, ''));
-  if (!fs.existsSync(full)) {
+  const cleanRel = String(relUrl).replace(/^\/+/, '');
+  const full = path.join(ROOT, 'public', cleanRel);
+  if (!fs.existsSync(full) && !r2PdfKeys.has(cleanRel)) {
     errors.push(`${ctx}: missing PDF on disk: ${full}`);
   }
 }

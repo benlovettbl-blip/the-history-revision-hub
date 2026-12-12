@@ -2,197 +2,11 @@
   "unitId": "crime_punishment",
   "version": 1,
   "tours": {
-    "crime_punishment_unit_cover": {
-      "mode": "unit_cover_intro",
-      "isOverture": true,
-      "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (1:35)",
-      "matchSourceIds": [
-        "crime_punishment_unit_cover"
-      ],
-      "title": "Crime & Punishment in Britain & Whitechapel — The Big Story (c1000–present)",
-      "eyebrow": "UNIT OVERTURE • c1000–PRESENT",
-      "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
-      "audio": "/audio/source_tours/crime_punishment_unit_cover_voice.mp3",
-      "scoreAudio": "/audio/source_tours/crime_punishment_unit_cover_score.mp3",
-      "credit": "Archival plates: West Stow Village (CC BY 3.0), Claes Jansz Visscher (1606), Royal Mail Stagecoach (Public Domain), Old Bailey Lady Justice (CC BY-SA 3.0), Dorset Street Spitalfields (1902, Public Domain)",
-      "durationSec": 95.3,
-      "openingTitle": {
-        "eyebrow": "EDEXCEL GCSE PAPER 1 • c1000–PRESENT",
-        "title": "Crime & Punishment in Britain",
-        "subtitle": "From Saxon tithings to DNA and Whitechapel: How did British justice transform?"
-      },
-      "closingTitle": {
-        "eyebrow": "CRIME & PUNISHMENT • c1000–PRESENT",
-        "title": "From Saxon tithings to DNA and Whitechapel: How did British justice transform?",
-        "tagline": "Four Eras & Whitechapel • You Decide"
-      },
-      "endDilemma": {
-        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-        "question": "Before we open Key Topic 1: Judging from the scenes you have just seen, what changed British justice most—fear of crime on dark streets and lonely roads, or new rulers tightening control?",
-        "tip": "Pick one contrast from the trailer—the quiet Saxon village versus the 1606 crowd, or the galloping mail coach versus Whitechapel’s gaslit alley—and share your 60-second gut instinct.",
-        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
-        "keyTopics": [
-          {
-            "index": 0,
-            "num": "KT1",
-            "title": "Medieval England (c1000–c1500)"
-          },
-          {
-            "index": 4,
-            "num": "KT2",
-            "title": "Early Modern England (c1500–c1700)"
-          },
-          {
-            "index": 8,
-            "num": "KT3",
-            "title": "18th & 19th Century (c1700–c1900)"
-          },
-          {
-            "index": 12,
-            "num": "KT4",
-            "title": "Modern Britain (c1900–present)"
-          },
-          {
-            "index": 16,
-            "num": "HE",
-            "title": "Whitechapel (c1870–c1900)"
-          }
-        ]
-      },
-      "beats": [
-        {
-          "id": "b1",
-          "label": "1. 1000: The King’s Peace",
-          "eraBadge": "ANGLO-SAXON • c1000",
-          "voiceKey": "male_historian",
-          "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
-          "objectPosition": "50% 58%",
-          "startScale": 1.03,
-          "startSec": 0,
-          "speechStartSec": 3.2,
-          "speechEndSec": 12.93,
-          "durSec": 12.93,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 42,
-          "originY": 58,
-          "subtitle": "England, around the year 1000. In quiet thatched villages, no police force existed—every neighbour had to raise the hue and cry."
-        },
-        {
-          "id": "b2",
-          "label": "2. Norman Royal Justice",
-          "eraBadge": "MEDIEVAL • 1066–1500",
-          "voiceKey": "male_historian",
-          "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
-          "objectPosition": "50% 58%",
-          "startSec": 13.28,
-          "speechStartSec": 13.28,
-          "speechEndSec": 24.58,
-          "durSec": 11.3,
-          "isPullBack": false,
-          "scale": 1.26,
-          "originX": 74,
-          "originY": 54,
-          "subtitle": "Then Norman conquest turned justice into royal power. Kings outlawed forest hunting, replaced Saxon compensation with harsh penalties, and built Royal Courts."
-        },
-        {
-          "id": "b3",
-          "label": "3. Theatre of Deterrence",
-          "eraBadge": "EARLY MODERN • 1606",
-          "voiceKey": "female_historian",
-          "image": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.04,
-          "startSec": 25.13,
-          "speechStartSec": 25.68,
-          "speechEndSec": 37.57,
-          "durSec": 12.44,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 36,
-          "originY": 48,
-          "subtitle": "By 1606, punishment became bloody street theatre. Beneath London gables, huge crowds watched traitors dragged on hurdles toward the gallows under the Bloody Code."
-        },
-        {
-          "id": "b4",
-          "label": "4. Coaches, Police & Prisons",
-          "eraBadge": "INDUSTRIAL • c1700–1900",
-          "voiceKey": "male_historian",
-          "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
-          "objectPosition": "50% 56%",
-          "startScale": 1.03,
-          "startSec": 38.12,
-          "speechStartSec": 38.67,
-          "speechEndSec": 50.73,
-          "durSec": 12.61,
-          "isPullBack": false,
-          "scale": 1.2,
-          "originX": 62,
-          "originY": 56,
-          "subtitle": "As mail stagecoaches crossed lonely heaths, highwaymen mocked the gallows. Britain searched for new answers—from Robert Peel’s police to silent separate-system prisons."
-        },
-        {
-          "id": "b5",
-          "label": "5. Science & Conscience",
-          "eraBadge": "MODERN • c1900–PRESENT",
-          "voiceKey": "female_historian",
-          "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
-          "objectPosition": "50% 42%",
-          "startScale": 1.04,
-          "startSec": 51.28,
-          "speechStartSec": 51.83,
-          "speechEndSec": 65.08,
-          "durSec": 13.8,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 25,
-          "originY": 40,
-          "subtitle": "In the twentieth century, science and conscience reshaped justice. Beneath Lady Justice’s golden scales at the Old Bailey, DNA and fierce trials finally ended hanging."
-        },
-        {
-          "id": "b6",
-          "label": "6. Whitechapel, 1888",
-          "eraBadge": "WHITECHAPEL • c1870–1900",
-          "voiceKey": "male_historian",
-          "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
-          "objectPosition": "50% 54%",
-          "startScale": 1.03,
-          "startSec": 65.63,
-          "speechStartSec": 66.18,
-          "speechEndSec": 78.12,
-          "durSec": 12.49,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 36,
-          "originY": 60,
-          "subtitle": "Yet one Victorian square mile still tests every rule. Inside Whitechapel’s gaslit cobbled alleys, overcrowding and poverty pushed beat policing to breaking point."
-        },
-        {
-          "id": "b7",
-          "label": "7. The Big Question",
-          "eraBadge": "c1000–PRESENT",
-          "voiceKey": "female_historian",
-          "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
-          "objectPosition": "50% 56%",
-          "startScale": 1.16,
-          "startSec": 78.67,
-          "speechStartSec": 79.22,
-          "speechEndSec": 91.73,
-          "durSec": 13.06,
-          "isPullBack": true,
-          "scale": 1,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "What drove changes in crime and justice across a thousand years—new rulers, fearful elites, or changing public beliefs? Explore five topics to decide."
-        }
-      ]
-    },
     "cp_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "What does a tight village of eighty neighbours suggest about how an Anglo-Saxon king could keep order without any police force?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "What does a tight village of eighty neighbours suggest about how an Anglo-Saxon king could keep order without any police force?",
       "matchSourceIds": [
         "crime_punishment_lesson_1_1_banner"
       ],
@@ -273,12 +87,15 @@
           "originY": 52,
           "subtitle": "Opposite sits armed Count Robert. Before these Norman warlords arrived in 1066, English shires already ran one of Europe’s most organised legal systems."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "cp_l1_1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the cross lines stamped across the coin’s face next to the scale bar.",
+        "question": "Why did Anglo-Saxon kings care so deeply about standard silver pennies when most crimes were settled locally through wergild?"
+      },
       "matchSourceIds": [
         "cp_lesson_1_1_source_d"
       ],
@@ -319,17 +136,13 @@
           "originY": 82,
           "subtitle": "Barely nineteen millimetres across against the millimetre scale below, silver coins and cattle measured Anglo-Saxon wergild compensation to prevent kinship blood feuds."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the cross lines stamped across the coin’s face next to the scale bar.",
-        "question": "Why did Anglo-Saxon kings care so deeply about standard silver pennies when most crimes were settled locally through wergild?"
-      }
+      ]
     },
     "cp_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Norman lords kept English villagers blowing the hue and cry horn after 1066. Why might conquering rulers also need harsher collective punishments from above?",
       "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Norman lords kept English villagers blowing the hue and cry horn after 1066. Why might conquering rulers also need harsher collective punishments from above?",
       "matchSourceIds": [
         "crime_punishment_lesson_1_2_banner"
       ],
@@ -410,12 +223,15 @@
           "originY": 54,
           "subtitle": "Entries below even tally ruined houses in Barnstaple, showing why Norman kings could scrap family wergild and divert heavy murdrum fines straight into royal coffers."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "cp_l1_2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the deer standing freely among dense oak trunks and thick undergrowth.",
+        "question": "How does a quiet modern woodland photograph help explain why Norman Forest Laws felt so oppressive, and what human conflict can it not show?"
+      },
       "matchSourceIds": [
         "cp_lesson_1_2_source_a"
       ],
@@ -456,17 +272,13 @@
           "originY": 42,
           "subtitle": "Overnight, hunting wild meat for a hungry cottage became poaching — a despised crime against royal authority punished by blinding or hanging."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the deer standing freely among dense oak trunks and thick undergrowth.",
-        "question": "How does a quiet modern woodland photograph help explain why Norman Forest Laws felt so oppressive, and what human conflict can it not show?"
-      }
+      ]
     },
     "cp_l1_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Scarlet royal judges sit high above chained prisoners and busy court clerks — what suggests the king is pulling justice out of local hands?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Scarlet royal judges sit high above chained prisoners and busy court clerks — what suggests the king is pulling justice out of local hands?",
       "matchSourceIds": [
         "crime_punishment_lesson_1_3_banner"
       ],
@@ -509,6 +321,10 @@
     "cp_l1_3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Trace the long wooden seesaw beam from the heavy wheeled axle out to the chair.",
+        "question": "Why did towns invest in building heavy wheeled machines like this rather than quietly fining dishonest traders and accused scolds?"
+      },
       "matchSourceIds": [
         "cp_lesson_1_3_source_d"
       ],
@@ -549,17 +365,13 @@
           "originY": 67,
           "subtitle": "Out on the right end hangs the wooden chair where local courts plunged dishonest ale-wives, short-weight bakers, and women accused of scolding neighbours."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Trace the long wooden seesaw beam from the heavy wheeled axle out to the chair.",
-        "question": "Why did towns invest in building heavy wheeled machines like this rather than quietly fining dishonest traders and accused scolds?"
-      }
+      ]
     },
     "cp_l1_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "A fugitive touching that stone church porch gained forty days of royal-free Sanctuary. Why might a medieval king resent the Church holding such power?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "A fugitive touching that stone church porch gained forty days of royal-free Sanctuary. Why might a medieval king resent the Church holding such power?",
       "matchSourceIds": [
         "crime_punishment_lesson_1_4_banner"
       ],
@@ -640,12 +452,15 @@
           "originY": 43,
           "subtitle": "At the Fourth Lateran Council in November 1215, Innocent banned clergy from blessing water or hot iron — forcing Henry III’s judges toward trial by jury."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "cp_l1_4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Contrast the armed soldiers around the timber platform with the cheering crowd below.",
+        "question": "What did scenes like this warn rulers about the risk of relying on angry or sympathetic street crowds to deliver punishment?"
+      },
       "matchSourceIds": [
         "cp_lesson_1_4_source_d"
       ],
@@ -686,17 +501,13 @@
           "originY": 62,
           "subtitle": "Yet look below as Londoners raise tankards and scatter flower garlands — proving public shaming failed whenever ordinary onlookers backed the prisoner."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Contrast the armed soldiers around the timber platform with the cheering crowd below.",
-        "question": "What did scenes like this warn rulers about the risk of relying on angry or sympathetic street crowds to deliver punishment?"
-      }
+      ]
     },
     "cp_l2_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Why would a monarch’s sudden change of church turn yesterday’s loyal subject into a suspect rowed quietly through these Tower water-gates?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Why would a monarch’s sudden change of church turn yesterday’s loyal subject into a suspect rowed quietly through these Tower water-gates?",
       "matchSourceIds": [
         "crime_punishment_lesson_2_1_banner"
       ],
@@ -777,12 +588,15 @@
           "originY": 91,
           "subtitle": "Reprinted in London in 1603, James’s royal book prepared Parliament to pass the harsher 1604 Witchcraft Act within a single year."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "cp_l2_1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at who kneels beside the throne as the sealed royal charter changes hands.",
+        "question": "Why did Tudor rulers want Londoners to see Church bishops, City merchants, and the King uniting behind Bridewell’s new workhouse regime?"
+      },
       "matchSourceIds": [
         "cp_lesson_2_1_source_d"
       ],
@@ -820,17 +634,13 @@
           "originY": 56,
           "subtitle": "Edward places the sealed royal charter into the Lord Mayor’s hands, turning Bridewell Palace into England’s first House of Correction to reform vagrants through hard labour."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at who kneels beside the throne as the sealed royal charter changes hands.",
-        "question": "Why did Tudor rulers want Londoners to see Church bishops, City merchants, and the King uniting behind Bridewell’s new workhouse regime?"
-      }
+      ]
     },
     "cp_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Tudor London turned a former royal palace into a hard-labour prison for wandering families. What kind of social panic could drive magistrates to do that?",
       "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Tudor London turned a former royal palace into a hard-labour prison for wandering families. What kind of social panic could drive magistrates to do that?",
       "matchSourceIds": [
         "crime_punishment_lesson_2_2_banner"
       ],
@@ -873,6 +683,10 @@
     "cp_l2_2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the iron padlock staple between the twin ankle notches and granite posts.",
+        "question": "Why did humble stone-and-timber village stocks outlast so many changing Tudor vagrancy laws without needing paid prison staff?"
+      },
       "matchSourceIds": [
         "cp_lesson_2_2_source_d"
       ],
@@ -910,17 +724,13 @@
           "originY": 53,
           "subtitle": "Wedged between rough granite posts, village stocks enforced the 1495 Vagabonds Act before Elizabethan Poor Laws split deserving paupers from sturdy beggars."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the iron padlock staple between the twin ankle notches and granite posts.",
-        "question": "Why did humble stone-and-timber village stocks outlast so many changing Tudor vagrancy laws without needing paid prison staff?"
-      }
+      ]
     },
     "cp_l2_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Armed oarsmen rowed Guy Fawkes straight off the Thames behind oak bars — why did rulers hide treason suspects here while making their executions so public?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Armed oarsmen rowed Guy Fawkes straight off the Thames behind oak bars — why did rulers hide treason suspects here while making their executions so public?",
       "matchSourceIds": [
         "crime_punishment_lesson_2_3_banner"
       ],
@@ -1001,12 +811,15 @@
           "originY": 45,
           "subtitle": "On the left platform beside billowing brazier smoke, hanging, drawing, and quartering turned treason punishment into an unforgettable public warning."
         }
-      ],
-      "targetStage": 5
+      ]
     },
     "cp_l2_3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the tarnished brass band wrapped around the blackened iron cylinder.",
+        "question": "Why did keepers engrave a Latin inscription onto Fawkes’s lantern thirty-six years later in 1641 rather than leaving the plain object unmarked?"
+      },
       "matchSourceIds": [
         "cp_lesson_2_3_source_c"
       ],
@@ -1047,17 +860,13 @@
           "originY": 78,
           "subtitle": "Beside it rest the detached iron dome and candle socket — ingenious hardware that let Fawkes check thirty-six gunpowder barrels without stray sparks or light."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look closely at the tarnished brass band wrapped around the blackened iron cylinder.",
-        "question": "Why did keepers engrave a Latin inscription onto Fawkes’s lantern thirty-six years later in 1641 rather than leaving the plain object unmarked?"
-      }
+      ]
     },
     "cp_l2_4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "What does this cramped 1645 Manningtree room suggest about how Civil War fear and village distrust could turn elderly neighbours into accused witches?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "What does this cramped 1645 Manningtree room suggest about how Civil War fear and village distrust could turn elderly neighbours into accused witches?",
       "matchSourceIds": [
         "crime_punishment_lesson_2_4_banner"
       ],
@@ -1138,12 +947,15 @@
           "originY": 83,
           "subtitle": "Above horned Vinegar Tom, Hopkins published this 1647 pamphlet to justify his steep town payments once clergymen like John Gaule exposed his abuses."
         }
-      ],
-      "targetStage": 5
+      ]
     },
     "cp_l2_4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the sturdy iron straps and wooden seat designed to hold a seated townswoman.",
+        "question": "Why did wartime panic in the 1640s allow Matthew Hopkins to turn familiar river ducking traditions into fatal illegal witchcraft trials?"
+      },
       "matchSourceIds": [
         "cp_lesson_2_4_source_d"
       ],
@@ -1181,17 +993,13 @@
           "originY": 56,
           "subtitle": "Unlike this traditional parish shaming chair, Matthew Hopkins bound suspected witches’ thumbs to toes and dragged them across ponds in an illegal swimming test before assize hangings."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the sturdy iron straps and wooden seat designed to hold a seated townswoman.",
-        "question": "Why did wartime panic in the 1640s allow Matthew Hopkins to turn familiar river ducking traditions into fatal illegal witchcraft trials?"
-      }
+      ]
     },
     "cp_l3_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "One lone guard rides behind a Royal Mail coach carrying coin across unlit Georgian roads. What made faster travel such a gift to eighteenth-century highwaymen?",
       "ctaLabel": "Enter the Scene (0:31)",
+      "watchQuestion": "One lone guard rides behind a Royal Mail coach carrying coin across unlit Georgian roads. What made faster travel such a gift to eighteenth-century highwaymen?",
       "matchSourceIds": [
         "crime_punishment_lesson_3_1_banner"
       ],
@@ -1272,12 +1080,15 @@
           "originY": 68,
           "subtitle": "Waiting packhorses and a covered cart show organised distribution: even parsons and squires bought smuggled tea, making Bloody Code hangings powerless until duties fell."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "cp_l3_1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare Turpin’s gentlemanly scarlet coat and relaxed pose with his woodland hideout.",
+        "question": "Why did Georgian printmakers sell romantic images of gentleman highwaymen when the real gangs terrified rural travellers and farmworkers?"
+      },
       "matchSourceIds": [
         "cp_lesson_3_1_source_d"
       ],
@@ -1318,17 +1129,13 @@
           "originY": 95,
           "subtitle": "Stamped Dick Turpin below, cheap prints hid the truth: the real Turpin tortured Essex farmfolk with the Gregory Gang before hanging for horse-theft in 1739."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare Turpin’s gentlemanly scarlet coat and relaxed pose with his woodland hideout.",
-        "question": "Why did Georgian printmakers sell romantic images of gentleman highwaymen when the real gangs terrified rural travellers and farmworkers?"
-      }
+      ]
     },
     "cp_l3_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "A Dorset farm labourer’s headstone stands thousands of miles away in Canada — why might landowners treat union-forming workers as dangerous criminals in 1834?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "A Dorset farm labourer’s headstone stands thousands of miles away in Canada — why might landowners treat union-forming workers as dangerous criminals in 1834?",
       "matchSourceIds": [
         "crime_punishment_lesson_3_2_banner"
       ],
@@ -1371,6 +1178,10 @@
     "cp_l3_2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look along the dark hull where rows of tiny barred openings replace tall sails.",
+        "question": "Why did Britain keep crowded prison hulks moored in busy harbours for decades even after inspectors condemned their lethal filth?"
+      },
       "matchSourceIds": [
         "cp_lesson_3_2_source_d"
       ],
@@ -1411,17 +1222,13 @@
           "originY": 68,
           "subtitle": "Before sailing south for New South Wales and Van Diemen’s Land in 1834, the six Tolpuddle Martyrs endured weeks chained aboard Portsmouth and Woolwich hulks."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look along the dark hull where rows of tiny barred openings replace tall sails.",
-        "question": "Why did Britain keep crowded prison hulks moored in busy harbours for decades even after inspectors condemned their lethal filth?"
-      }
+      ]
     },
     "cp_l3_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Look at the crowds cramming Bow Street’s floorboards in 1808: what suggests a handful of hired Runners could no longer cope with industrial London?",
       "ctaLabel": "Enter the Scene (0:31)",
+      "watchQuestion": "Look at the crowds cramming Bow Street’s floorboards in 1808: what suggests a handful of hired Runners could no longer cope with industrial London?",
       "matchSourceIds": [
         "crime_punishment_lesson_3_3_banner"
       ],
@@ -1502,12 +1309,15 @@
           "originY": 94,
           "subtitle": "Armed only with a hidden wooden truncheon and rattle, Peel’s three thousand Peelers patrolled set beats to prevent crime before it happened."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "cp_l3_3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the officer’s towering, still silhouette and empty hands against the sunlit columns.",
+        "question": "Whose view of late-Victorian policing does Nicholson’s calm, unarmed 1898 portrait represent, and which Londoners might have remembered the police very differently?"
+      },
       "matchSourceIds": [
         "cp_lesson_3_3_source_c"
       ],
@@ -1548,17 +1358,13 @@
           "originY": 76,
           "subtitle": "Once jeered in 1829 as Blue Devils and raw lobsters, uniformed Bobbies — backed from 1878 by plain-clothes CID detectives — had become Victorian icons."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the officer’s towering, still silhouette and empty hands against the sunlit columns.",
-        "question": "Whose view of late-Victorian policing does Nicholson’s calm, unarmed 1898 portrait represent, and which Londoners might have remembered the police very differently?"
-      }
+      ]
     },
     "cp_l3_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Windowless stone walls replaced rowdy public gallows and rotting prison hulks in 1842. Why did Victorian reformers believe locking men alone in cells could change them?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Windowless stone walls replaced rowdy public gallows and rotting prison hulks in 1842. Why did Victorian reformers believe locking men alone in cells could change them?",
       "matchSourceIds": [
         "crime_punishment_lesson_3_4_banner"
       ],
@@ -1639,12 +1445,15 @@
           "originY": 66,
           "subtitle": "Inspired by John Howard and Elizabeth Fry yet taken to extremes, twenty-three hours of daily solitude triggered hallucinations, psychosis, and suicides."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "cp_l3_4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the tiny numbered prisoners clinging to the rail above the revolving wheel.",
+        "question": "Why would working-class Londoners buy a penny street sheet praising the treadwheel as a terror to evil-doers in 1822?"
+      },
       "matchSourceIds": [
         "cp_lesson_3_4_source_c"
       ],
@@ -1685,17 +1494,13 @@
           "originY": 56,
           "subtitle": "Praised in the left column as a terror to evil-doers, pointless exhaustion like treadwheels and cranks dominated harsh deterrence under the 1865 Prisons Act."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the tiny numbered prisoners clinging to the rail above the revolving wheel.",
-        "question": "Why would working-class Londoners buy a penny street sheet praising the treadwheel as a terror to evil-doers in 1822?"
-      }
+      ]
     },
     "cp_l4_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "If microscopic fingerprints show how catching criminals changed after 1900, what new technologies do you think changed the crimes people committed?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "If microscopic fingerprints show how catching criminals changed after 1900, what new technologies do you think changed the crimes people committed?",
       "matchSourceIds": [
         "crime_punishment_lesson_4_1_banner"
       ],
@@ -1776,12 +1581,15 @@
           "originY": 18,
           "subtitle": "Beneath roof sirens and blue lightbars, mass car ownership created new statutory offences — from joyriding and uninsured driving to the 1967 breathalyser limit."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "cp_l4_1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how the modern camera sign sits directly above the yellow community watch emblem.",
+        "question": "What does pairing automated camera warnings with a local Neighbourhood Watch badge suggest about continuity in British crime prevention?"
+      },
       "matchSourceIds": [
         "cp_lesson_4_1_source_d"
       ],
@@ -1819,17 +1627,13 @@
           "originY": 56,
           "subtitle": "Looking down an empty country road beside fenced fields, the sign pairs digital technology with community reporting to deter vehicle and farm theft."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice how the modern camera sign sits directly above the yellow community watch emblem.",
-        "question": "What does pairing automated camera warnings with a local Neighbourhood Watch badge suggest about continuity in British crime prevention?"
-      }
+      ]
     },
     "cp_l4_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Sergeants once flashed that roof lantern just to reach a beat officer — how might radios, patrol cars, and DNA later alter policing’s link with streets?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Sergeants once flashed that roof lantern just to reach a beat officer — how might radios, patrol cars, and DNA later alter policing’s link with streets?",
       "matchSourceIds": [
         "crime_punishment_lesson_4_2_banner"
       ],
@@ -1910,12 +1714,15 @@
           "originY": 64,
           "subtitle": "Refined by Edward Henry’s filing code, Galton’s classification allowed Scotland Yard to launch its Fingerprint Branch in 1901 and secure its first murder conviction by 1905."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "cp_l4_2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look past the scientist’s casual shirt to the striped genetic film hanging behind him.",
+        "question": "How did DNA profiling change police investigations for both catching violent offenders and protecting innocent suspects from false confessions?"
+      },
       "matchSourceIds": [
         "cp_lesson_4_2_source_c"
       ],
@@ -1956,17 +1763,13 @@
           "originY": 18,
           "subtitle": "In Leicestershire’s 1986–88 Narborough inquiry, Jeffreys’s DNA test cleared an innocent youth who had confessed before mass screening caught killer Colin Pitchfork."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past the scientist’s casual shirt to the striped genetic film hanging behind him.",
-        "question": "How did DNA profiling change police investigations for both catching violent offenders and protecting innocent suspects from false confessions?"
-      }
+      ]
     },
     "cp_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Why might two world wars push British courts away from Victorian hard labour towards judging an offender’s age, conscience, and chance of reform?",
       "ctaLabel": "Enter the Scene (0:39)",
+      "watchQuestion": "Why might two world wars push British courts away from Victorian hard labour towards judging an offender’s age, conscience, and chance of reform?",
       "matchSourceIds": [
         "crime_punishment_lesson_4_3_banner"
       ],
@@ -2047,12 +1850,15 @@
           "originY": 88,
           "subtitle": "Yet that giant Attest Now banner below betrays the poster’s real aim: wartime tribunals rejected most absolutists, sending over a thousand to solitary hard labour."
         }
-      ],
-      "targetStage": 1
+      ]
     },
     "cp_l4_3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Study the calm eighteenth-century portrait of a county sheriff who inspected Britain’s darkest gaols.",
+        "question": "Why did reforming prisons from places of punishment into places of rehabilitation meet such fierce political resistance for over 150 years?"
+      },
       "matchSourceIds": [
         "cp_lesson_4_3_source_e"
       ],
@@ -2090,17 +1896,13 @@
           "originY": 50,
           "subtitle": "Twentieth-century Commissioner Alexander Paterson carried that humanitarian baton forward—rejecting Victorian hard labour to open unlocked farm prisons like New Hall in 1933."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Study the calm eighteenth-century portrait of a county sheriff who inspected Britain’s darkest gaols.",
-        "question": "Why did reforming prisons from places of punishment into places of rehabilitation meet such fierce political resistance for over 150 years?"
-      }
+      ]
     },
     "cp_l4_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Twelve ordinary jurors decide life or death beneath the Old Bailey’s upright sword. What kind of courtroom mistake could turn the British public against hanging?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Twelve ordinary jurors decide life or death beneath the Old Bailey’s upright sword. What kind of courtroom mistake could turn the British public against hanging?",
       "matchSourceIds": [
         "crime_punishment_lesson_4_4_banner"
       ],
@@ -2143,6 +1945,10 @@
     "cp_l4_4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the bronze statue’s uncovered eyes above the scales and upright sword.",
+        "question": "Why did individual miscarriages of justice in the 1950s persuade MPs to abolish capital punishment when moral debates alone had failed?"
+      },
       "matchSourceIds": [
         "cp_lesson_4_4_source_a"
       ],
@@ -2183,17 +1989,13 @@
           "originY": 78,
           "subtitle": "Below this copper dome, innocent Timothy Evans, nineteen-year-old Derek Bentley, and Ruth Ellis were condemned — driving MPs to abolish murder hangings in 1965 and quash Bentley’s conviction in 1998."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look closely at the bronze statue’s uncovered eyes above the scales and upright sword.",
-        "question": "Why did individual miscarriages of justice in the 1950s persuade MPs to abolish capital punishment when moral debates alone had failed?"
-      }
+      ]
     },
     "cp_l5_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Those five-storey Peabody flats offered clean water and light, yet carters stayed outside — how could model housing actually worsen overcrowding nearby?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Those five-storey Peabody flats offered clean water and light, yet carters stayed outside — how could model housing actually worsen overcrowding nearby?",
       "matchSourceIds": [
         "crime_punishment_lesson_5_1_banner"
       ],
@@ -2274,12 +2076,15 @@
           "originY": 28,
           "subtitle": "Compiled from School Board visitor books and H Division police escorts, Booth’s map offers rich street evidence while branding black blocks vicious and semi-criminal."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "cp_l5_1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Trace the ghostly figure’s path out of the dark brick steps toward the foreground.",
+        "question": "Why did Punch frame Whitechapel’s poverty as a terrifying threat to wealthy West End readers rather than focusing on slum residents’ suffering?"
+      },
       "matchSourceIds": [
         "cp_lesson_5_1_source_c"
       ],
@@ -2320,17 +2125,13 @@
           "originY": 94,
           "subtitle": "At his feet lie a cracked plate, cast-off boot, and rotting street filth — warning West End readers that ignoring East End poverty bred deadly violence."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Trace the ghostly figure’s path out of the dark brick steps toward the foreground.",
-        "question": "Why did Punch frame Whitechapel’s poverty as a terrifying threat to wealthy West End readers rather than focusing on slum residents’ suffering?"
-      }
+      ]
     },
     "cp_l5_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "When daily wages were scarce and lodging beds filled quickly, why might sudden 1880s migration sharpen suspicion across Whitechapel’s crowded workshops?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "When daily wages were scarce and lodging beds filled quickly, why might sudden 1880s migration sharpen suspicion across Whitechapel’s crowded workshops?",
       "matchSourceIds": [
         "crime_punishment_lesson_5_2_banner"
       ],
@@ -2411,12 +2212,15 @@
           "originY": 72,
           "subtitle": "Down that narrow cobbled canyon off Miller’s Court, up to three shifts used the same mattress daily — making fixed addresses and witness tracing nearly impossible."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "cp_l5_2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Follow how closely dockyards, garment streets, and socialist meeting halls pack into one district.",
+        "question": "How could fierce competition for casual work and rising anti-immigrant prejudice obstruct H Division detectives hunting a killer in 1888?"
+      },
       "matchSourceIds": [
         "cp_lesson_5_2_source_d"
       ],
@@ -2454,17 +2258,13 @@
           "originY": 66,
           "subtitle": "South-east at Berner Street met Jewish and international socialist clubs, where language barriers, press stereotyping, and economic strain sparked ugly 1888 street tensions."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Follow how closely dockyards, garment streets, and socialist meeting halls pack into one district.",
-        "question": "How could fierce competition for casual work and rising anti-immigrant prejudice obstruct H Division detectives hunting a killer in 1888?"
-      }
+      ]
     },
     "cp_l5_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "A blindfolded constable reaches blindly past jeering locals while a Murder poster curls behind him. What does this 1888 cartoon suggest about police standing in Whitechapel?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "A blindfolded constable reaches blindly past jeering locals while a Murder poster curls behind him. What does this 1888 cartoon suggest about police standing in Whitechapel?",
       "matchSourceIds": [
         "crime_punishment_lesson_5_3_banner"
       ],
@@ -2507,6 +2307,10 @@
     "cp_l5_3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look past the packed street crowd into the shadowy doorway and the upper window.",
+        "question": "Doré engraved this dramatic street scene sixteen years before 1888; how reliable is his artistic vision as evidence for Whitechapel policing?"
+      },
       "matchSourceIds": [
         "cp_lesson_5_3_source_d"
       ],
@@ -2544,17 +2348,13 @@
           "originY": 11,
           "subtitle": "High at the brick casement leans a watcher overhead — ready to whistle warnings down the lane whenever heavy police boots approached from Leman Street."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past the packed street crowd into the shadowy doorway and the upper window.",
-        "question": "Doré engraved this dramatic street scene sixteen years before 1888; how reliable is his artistic vision as evidence for Whitechapel policing?"
-      }
+      ]
     },
     "cp_l5_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "What does printing 80,000 door-to-door handbills reveal about the limits facing detectives when neither fingerprints nor DNA existed in 1888?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "What does printing 80,000 door-to-door handbills reveal about the limits facing detectives when neither fingerprints nor DNA existed in 1888?",
       "matchSourceIds": [
         "crime_punishment_lesson_5_4_banner"
       ],
@@ -2597,6 +2397,10 @@
     "cp_l5_4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the slanted red signature and the sideways handwriting squeezed along the margin.",
+        "question": "Why did printing facsimiles of the ‘Dear Boss’ letter create more obstacles than breakthroughs for Scotland Yard detectives in 1888?"
+      },
       "matchSourceIds": [
         "cp_lesson_5_4_source_b"
       ],
@@ -2637,11 +2441,7 @@
           "originY": 72,
           "subtitle": "Along the left margin runs a vertical postscript mocking rumours of a doctor: reproducing this facsimile buried Scotland Yard beneath hundreds of journalist and crank hoaxes."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the slanted red signature and the sideways handwriting squeezed along the margin.",
-        "question": "Why did printing facsimiles of the ‘Dear Boss’ letter create more obstacles than breakthroughs for Scotland Yard detectives in 1888?"
-      }
+      ]
     },
     "cp_l1_3_cameo": {
       "mode": "cameo_intro",
@@ -2684,8 +2484,7 @@
           "originY": 50,
           "subtitle": "Later medieval monarchs added Justices of the Peace in 1361 and the 1351 Statute of Labourers after the Black Death. How rapidly was royal authority replacing local community custom?"
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "cp_l2_2_cameo": {
       "mode": "cameo_intro",
@@ -2728,8 +2527,7 @@
           "originY": 48,
           "subtitle": "Population growth, bad harvests, and closed monasteries flooded roads with jobless poor until Elizabeth’s 1601 Poor Law split “deserving” local elderly from whipped “idle” wanderers."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "cp_l3_2_cameo": {
       "mode": "cameo_intro",
@@ -2772,8 +2570,7 @@
           "originY": 50,
           "subtitle": "Sentenced to seven years’ transportation in Australia, the six Tolpuddle Martyrs sparked eight-hundred-thousand-signature petitions and huge London marches demanding a royal pardon."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "cp_l4_4_cameo": {
       "mode": "cameo_intro",
@@ -2816,8 +2613,7 @@
           "originY": 50,
           "subtitle": "Craig was too young to hang, so joint-enterprise law condemned Bentley. Despite the jury’s mercy plea and two hundred MPs, Maxwell Fyfe refused a reprieve."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "cp_l5_3_cameo": {
       "mode": "cameo_intro",
@@ -2860,8 +2656,7 @@
           "originY": 50,
           "subtitle": "With under six hundred officers covering violent rookeries, hostility after 1887 Bloody Sunday, and predictable beat routes, why was H Division stretched so thin?"
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "cp_l5_4_cameo": {
       "mode": "cameo_intro",
@@ -2904,13 +2699,18 @@
           "originY": 84,
           "subtitle": "Lacking fingerprinting or blood-typing—and hindered by press hoax letters and rivalry between Met and City Police—how fairly does Punch judge 1888 detectives?"
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "cp_l5_1_wb_src_a": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour (0:49)",
+      "ctaLabel": "Guided Source Tour (0:41)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "What does Charles Booth’s 1889 colour-coded map reliably reveal about Whitechapel’s geography—and why must you question his black-street label?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "cp_l5_1_wb_source_a",
         "cp_lesson_5_1_source_a"
@@ -2919,76 +2719,82 @@
         "kt5_booth_poverty_map_whitechapel_1889.jpg"
       ],
       "title": "Charles Booth’s Descriptive Map of London Poverty — Whitechapel (1889)",
-      "eyebrow": "EDEXCEL UTILITY & FOLLOW-UP TOUR • SOURCE A",
+      "eyebrow": "PAPER 1 SOURCE TOUR • CHARLES BOOTH POVERTY MAP (1889)",
       "image": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
       "audio": "/audio/source_tours/cp_l5_1_wb_src_a.mp3",
       "credit": "Charles Booth’s Descriptive Map of London Poverty (1889) • LSE Charles Booth Archive / Wikimedia Commons (Public Domain)",
-      "durationSec": 49,
+      "durationSec": 41.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Black-Shaded Rookeries",
+          "label": "1. Black Rookeries Behind Red Streets",
           "startSec": 0,
           "scale": 2.1,
           "originX": 44,
           "originY": 42,
-          "subtitle": "Start with Content. Look straight at those solid black blocks along Flower and Dean Street and Dorset Street, just behind the wealthier red-shaded shopfronts on Commercial Street and Whitechapel High Street."
+          "subtitle": "Look straight at those solid black blocks around Dorset Street and Flower and Dean Street, tucked yards behind the red-shaded shopfronts of Commercial Street and Whitechapel High Street."
         },
         {
           "id": "b2",
-          "label": "2. Booth’s Survey Provenance",
-          "startSec": 15,
+          "label": "2. Survey Data & Victorian Bias",
+          "startSec": 12.7,
           "scale": 1.9,
           "originX": 65,
           "originY": 54,
-          "subtitle": "Now test Provenance. Charles Booth compiled this 1889 street map using School Board visitors and police reports—brilliant for pinpointing where poverty clustered, yet his black label \"vicious, semi-criminal\" mixed poverty with moral blame."
+          "subtitle": "Booth’s investigators walked every street with School Board visitors and police in 1886 to 1889. That maps poverty reliably, yet his black label \"vicious, semi-criminal\" unfairly blamed the poor for crime."
         },
         {
           "id": "b3",
-          "label": "3. Own Knowledge Cross-Check",
-          "startSec": 30.9,
+          "label": "3. Utility & Follow-Up",
+          "startSec": 26.8,
           "scale": 1.85,
           "originX": 30,
           "originY": 32,
-          "subtitle": "Anchor your Own Knowledge. Even after the 1875 Artisans’ Dwellings Act cleared land nearby, the 1881 Peabody Estate charged 3 to 6 shillings a week—pricing out casual hawkers and forcing families back into these black-shaded rookeries."
+          "subtitle": "A street-level map cannot show conditions inside crowded rooms or why model flats failed the poorest. Which detail here would you follow up, and which local record would test it?"
         }
-      ],
-      "hidden": true,
-      "watchQuestion": {
-        "watchCue": "Contrast the solid black streets right behind the red-shaded main roads on Booth’s map.",
-        "question": "How can a historian still use Booth’s street-by-street map reliably once they strip away his middle-class judgement linking poverty to crime?"
-      }
+      ]
     },
     "cp_l5_1_wb_src_b_note": {
       "mode": "written_utility_note",
       "voice": "British Female Historian",
-      "ctaLabel": "Examiner's Provenance Note (0:34)",
+      "ctaLabel": "Examiner's Provenance Note (0:31)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why do Dr John Liddle’s exact room measurements carry strong weight—yet how might his campaign for slum clearance narrow what he chose to describe?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "cp_l5_1_wb_source_b",
         "cp_lesson_5_1_source_b"
       ],
       "title": "Examiner's Provenance Note: Dr John Liddle’s Sanitary Report on Whitechapel Rookeries (1881)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "audio": "/audio/source_tours/cp_l5_1_wb_src_b_note.mp3",
       "credit": "Whitechapel District Board of Works Sanitary Reports, London Metropolitan Archives (1881, Public Domain)",
-      "durationSec": 33.5,
+      "durationSec": 30.7,
       "beats": [
         {
           "id": "b1",
-          "label": "Utility & Provenance",
+          "label": "Utility & Follow-Up",
           "startSec": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Look closely at who wrote Source B: Dr John Liddle was Whitechapel’s official Medical Officer of Health inspecting these courts in 1881. Specific measurements like ten-foot rooms for eight people and twenty minutes of daily stand-pipe water make his report highly reliable on physical squalor. Yet remember his purpose—he was urging reluctant vestrymen to fund slum clearance, so he spotlighted the worst condemned courts rather than typical artisan streets."
+          "subtitle": "Dr John Liddle inspected these courts in 1881 as Whitechapel’s Medical Officer of Health. Specific measurements—eight people in a ten-foot room sharing one brief stand-pipe—give his official report real precision. Still, he was pressing reluctant local vestrymen to fund clearance, spotlighting the worst condemned alleys. Which detail would you follow up, and which wider record would show how typical these courts were?"
         }
-      ],
-      "hidden": true
+      ]
     },
     "cp_l5_2_wb_src_a": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Guided Source Tour (0:50)",
+      "ctaLabel": "Guided Source Tour (0:39)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "What does this daylight photograph of Dorset Street genuinely reveal about life outside the doss-houses—and what remains hidden behind those dark doorways?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "cp_l5_2_wb_source_a",
         "cp_lesson_5_2_source_a"
@@ -2997,76 +2803,82 @@
         "kt5_dorset_street_spitalfields_1900.jpg"
       ],
       "title": "Common Lodging Houses on Dorset Street, Spitalfields/Whitechapel (c1900)",
-      "eyebrow": "EDEXCEL UTILITY & FOLLOW-UP TOUR • SOURCE A",
+      "eyebrow": "PAPER 1 SOURCE TOUR • DORSET STREET PHOTOGRAPH (c.1900)",
       "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
       "audio": "/audio/source_tours/cp_l5_2_wb_src_a.mp3",
       "credit": "Dorset Street, Whitechapel/Spitalfields (c1900) • Museum of London / Wikimedia Commons (Public Domain)",
-      "durationSec": 50,
+      "durationSec": 39.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Street & Tenement Fronts",
+          "label": "1. Kerbside Crowding",
           "startSec": 0,
           "scale": 2,
           "originX": 18,
           "originY": 74,
-          "subtitle": "Begin with Content. On the left, a barefoot woman cradles an infant beside another resident on the littered cobbles outside tall multi-storey brick tenements—nearly every doorway on Dorset Street let fourpenny doss-house beds."
+          "subtitle": "On the left kerb, a mother in a shawl cradles an infant beside a woman in an apron, surrounded by litter-strewn cobbles and tall brick lodging-house fronts."
         },
         {
           "id": "b2",
           "label": "2. Daylight Camera Limits",
-          "startSec": 16.4,
+          "startSec": 12.2,
           "scale": 1.9,
           "originX": 42,
           "originY": 42,
-          "subtitle": "Now judge Provenance. Because early street photography required bright daylight around 1900, this lens captures external crowding reliably—yet it cannot take us indoors after dark into the packed kitchens and eightpenny dormitories."
+          "subtitle": "Taken around 1900 for social investigation, early cameras needed bright daylight. The lens proves street-level poverty and narrow alleys, yet cannot step indoors after dark into packed fourpenny kitchens."
         },
         {
           "id": "b3",
-          "label": "3. Transience & Own Knowledge",
-          "startSec": 32.4,
+          "label": "3. Utility & Follow-Up",
+          "startSec": 25.4,
           "scale": 1.9,
           "originX": 76,
           "originY": 46,
-          "subtitle": "Bring in Own Knowledge. Whitechapel held over two hundred common lodging houses sleeping around eight thousand five hundred transient lodgers nightly, so police struggled to trace suspects or witnesses who moved on before dawn."
+          "subtitle": "One quiet daytime frame also misses nightly turnover among thousands of transient lodgers. Which detail here would you follow up, and which inspection or police record would test it?"
         }
-      ],
-      "hidden": true,
-      "watchQuestion": {
-        "watchCue": "Notice the barefoot mother on the cobbles beneath tall doorways packed side by side.",
-        "question": "Why would an outsider’s daytime camera photograph Dorset Street’s pavement while missing the unstable nightly turnover inside the lodging houses?"
-      }
+      ]
     },
     "cp_l5_2_wb_src_b_note": {
       "mode": "written_utility_note",
       "voice": "British Male Historian",
-      "ctaLabel": "Examiner's Provenance Note (0:34)",
+      "ctaLabel": "Examiner's Provenance Note (0:29)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "How does Hugh Edward Hoare’s September 1888 eyewitness visit add indoor detail a camera missed—and how does his middle-class audience shape his tone?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "cp_l5_2_wb_source_b",
         "cp_lesson_5_2_source_b"
       ],
       "title": "Examiner's Provenance Note: Hugh Edward Hoare Inside a Whitechapel Lodging House (1888)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "audio": "/audio/source_tours/cp_l5_2_wb_src_b_note.mp3",
       "credit": "Hugh Edward Hoare, National Review / Cambridge Independent Press (14 September 1888, Public Domain)",
-      "durationSec": 34,
+      "durationSec": 29.2,
       "beats": [
         {
           "id": "b1",
-          "label": "Utility & Provenance",
+          "label": "Utility & Follow-Up",
           "startSec": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Notice the exact date of Source B: 14 September 1888, printed right in the middle of the Whitechapel murder panic. Hugh Edward Hoare gives priceless eyewitness detail on the deputy’s window, the fourpenny nightly fee, and strangers never asking real names—explaining why H Division could not trace suspects. Still, he visited as a middle-class outsider writing for shocked newspaper readers, so we must cross-check his impressions against Leman Street police records."
+          "subtitle": "Check that date: 14 September 1888, right amid the Whitechapel murder panic. Hugh Edward Hoare’s eyewitness detail on the deputy’s window, fourpenny beds, and strangers giving no real names explains why police struggled to trace suspects. Yet he wrote as an outsider for shocked middle-class readers. Which detail here would you follow up, and which police record would verify it?"
         }
-      ],
-      "hidden": true
+      ]
     },
     "cp_l5_3_wb_src_a": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour (0:51)",
+      "ctaLabel": "Guided Source Tour (0:42)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why is John Tenniel’s satirical Punch cartoon strong evidence of public anger in September 1888, yet risky as a literal record of H Division policing?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "cp_l5_3_wb_source_a",
         "cp_lesson_5_3_source_a"
@@ -3075,76 +2887,82 @@
         "kt5_punch_blind_mans_buff_1888.jpg"
       ],
       "title": "“Blind-Man’s Buff (As Played by the Police)” — Punch Cartoon (22 September 1888)",
-      "eyebrow": "EDEXCEL UTILITY & FOLLOW-UP TOUR • SOURCE A",
+      "eyebrow": "PAPER 1 SOURCE TOUR • PUNCH CARTOON (22 SEPTEMBER 1888)",
       "image": "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
       "audio": "/audio/source_tours/cp_l5_3_wb_src_a.mp3",
       "credit": "John Tenniel, Punch Magazine (22 September 1888) • British Library / Wikimedia Commons (Public Domain)",
-      "durationSec": 51.3,
+      "durationSec": 41.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Blindfolded Constable",
+          "label": "1. Blindfolded in the Alley",
           "startSec": 0,
           "scale": 2,
           "originX": 48,
           "originY": 32,
-          "subtitle": "Start with Content. John Tenniel draws a uniformed Metropolitan Police constable stumbling blindfolded with arms outstretched while street toughs pick his pocket and jeer beside a torn \"MURDER\" wall poster."
+          "subtitle": "John Tenniel draws a Metropolitan constable groping blindfolded with outstretched hands while laughing roughs duck under his arm and point to a \"MURDER\" poster behind his back."
         },
         {
           "id": "b2",
-          "label": "2. Satirical Punch Provenance",
-          "startSec": 14.9,
+          "label": "2. Satire for Wealthy Readers",
+          "startSec": 13.1,
           "scale": 1.9,
           "originX": 50,
           "originY": 88,
-          "subtitle": "Test Provenance carefully. Published in Punch on 22 September 1888 for wealthy middle-class readers, this satire deliberately mocks Commissioner Sir Charles Warren—making it great evidence of press outrage, not an objective record of daily patrol work."
+          "subtitle": "Published in Punch on 22 September 1888, the caption mocks the force playing \"Blind-Man’s Buff.\" Satire exaggerates to shame Commissioner Warren, rather than recording real patrol numbers or tactics."
         },
         {
           "id": "b3",
-          "label": "3. Real H Division Constraints",
-          "startSec": 32.7,
+          "label": "3. Utility & Follow-Up",
+          "startSec": 27.1,
           "scale": 2,
           "originX": 68,
           "originY": 28,
-          "subtitle": "Apply Own Knowledge. In reality, H Division had roughly 575 officers policing 176,000 residents on fixed, predictable night beats without radios or forensic science, while hostility after 1887’s Bloody Sunday made crowds reluctant to help police."
+          "subtitle": "It captures middle-class outrage vividly, yet hides why under-staffed night beats struggled without radios or forensics. Which detail would you follow up, and which police record would test it?"
         }
-      ],
-      "hidden": true,
-      "watchQuestion": {
-        "watchCue": "Compare the stumbling blindfolded officer with the grinning figures slipping past behind him.",
-        "question": "Why was it easier for middle-class newspapers to mock Commissioner Warren’s blindfolded constables than to confront Whitechapel’s understaffing and bitter crowd hostility?"
-      }
+      ]
     },
     "cp_l5_3_wb_src_b_note": {
       "mode": "written_utility_note",
       "voice": "British Female Historian",
-      "ctaLabel": "Examiner's Provenance Note (0:32)",
+      "ctaLabel": "Examiner's Provenance Note (0:33)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "How does an H Division night sergeant’s internal report balance Punch’s satire—and what personal motive might colour his account of hostile crowds?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "cp_l5_3_wb_source_b",
         "cp_lesson_5_3_source_b"
       ],
       "title": "Examiner's Provenance Note: H Division Night Sergeant’s Beat Report (1888)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "audio": "/audio/source_tours/cp_l5_3_wb_src_b_note.mp3",
       "credit": "Metropolitan Police H Division Records / East End Policing Inquiries (1888, Public Domain)",
-      "durationSec": 31.6,
+      "durationSec": 33.2,
       "beats": [
         {
           "id": "b1",
-          "label": "Utility & Provenance",
+          "label": "Utility & Follow-Up",
           "startSec": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Unlike Punch’s outsider satire in Source A, Source B is an internal operational account from an H Division night sergeant who actually walked Flower and Dean Street. His details on regulation boots alerting lookouts, escape through back courts, and flying brickbats show why beat policing broke down in dark alleys. Just remember a sergeant reporting to superiors had every reason to blame hostile crowds when explaining why arrests failed."
+          "subtitle": "Unlike Punch’s outsider mockery, this operational account comes from an H Division night sergeant who actually patrolled Flower and Dean Street. Echoing boots warning window lookouts and suspects vanishing through back courts show real tactical barriers. Still, a sergeant explaining failed arrests to superiors had reason to emphasise crowd hostility. Which detail would you follow up, and which station log would test it?"
         }
-      ],
-      "hidden": true
+      ]
     },
     "cp_l5_4_wb_src_a": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Guided Source Tour (0:50)",
+      "ctaLabel": "Guided Source Tour (0:43)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "What does this 30 September 1888 house-to-house handbill reveal about CID’s methods—and what glaring absences expose why the killer escaped?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "cp_l5_4_wb_source_a",
         "cp_lesson_5_4_source_a"
@@ -3153,70 +2971,70 @@
         "kt5_whitechapel_police_notice_handbill_1888.jpg"
       ],
       "title": "Metropolitan Police Handbill — “POLICE NOTICE. TO THE OCCUPIER.” (30 September 1888)",
-      "eyebrow": "EDEXCEL UTILITY & FOLLOW-UP TOUR • SOURCE A",
+      "eyebrow": "PAPER 1 SOURCE TOUR • METROPOLITAN POLICE HANDBILL (1888)",
       "image": "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
       "audio": "/audio/source_tours/cp_l5_4_wb_src_a.mp3",
       "credit": "Metropolitan Police Office Handbill (30 September 1888) • The National Archives, MEPO 3/140 (Public Domain)",
-      "durationSec": 50.3,
+      "durationSec": 43.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Appeal to Neighbours",
+          "label": "1. Appealing to Neighbours",
           "startSec": 0,
           "scale": 2,
           "originX": 50,
           "originY": 42,
-          "subtitle": "Read Content closely. Issued after the 30 September double murder, this leaflet begs every Whitechapel householder to report \"any person to whom suspicion is attached\" at the nearest police station."
+          "subtitle": "Issued right after the 30 September double murder, this leaflet urges every Whitechapel occupier to report \"any person to whom suspicion is attached\" at the nearest police station."
         },
         {
           "id": "b2",
-          "label": "2. Official CID Provenance",
-          "startSec": 15,
+          "label": "2. No Description, No Reward",
+          "startSec": 14.3,
           "scale": 2.1,
           "originX": 35,
           "originY": 86,
-          "subtitle": "Check Provenance at the foot: printed by the Metropolitan Police Office on 30 September 1888, 80,000 copies went door-to-door. It proves CID launched massive householder enquiries, yet exposes that detectives had no prime suspect or description."
+          "subtitle": "Check the foot: printed officially by the Metropolitan Police Office for 80,000 doorways. It proves massive house-to-house effort—yet offers no suspect description and no cash reward."
         },
         {
           "id": "b3",
-          "label": "3. Investigation Limits",
-          "startSec": 33.1,
+          "label": "3. Utility & Follow-Up",
+          "startSec": 27.6,
           "scale": 1.9,
           "originX": 50,
           "originY": 66,
-          "subtitle": "Weigh Own Knowledge. Without fingerprints or blood-typing, Abberline’s team relied on public tip-offs and 2,000 interviews—while Sir Charles Warren’s fear of antisemitic riots and rivalry with City of London Police slowed the hunt."
+          "subtitle": "One handbill shows detectives pleading for tip-offs, not how police handled 2,000 interviews or inter-force rivalry. Which detail would you follow up, and which CID file would test it?"
         }
-      ],
-      "hidden": true,
-      "watchQuestion": {
-        "watchCue": "Look at the urgent capitalised headline addressed directly to every local Whitechapel householder.",
-        "question": "Why might distributing eighty thousand printed English handbills bring far fewer useful leads in 1888 Whitechapel than detectives hoped?"
-      }
+      ]
     },
     "cp_l5_4_wb_src_b_note": {
       "mode": "written_utility_note",
       "voice": "British Male Historian",
-      "ctaLabel": "Examiner's Provenance Note (0:31)",
+      "ctaLabel": "Examiner's Provenance Note (0:30)",
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why can a suspected hoax letter like \"Dear Boss\" still be genuinely useful for explaining why police failed—even if the killer never wrote it?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      },
       "matchSourceIds": [
         "cp_l5_4_wb_source_b"
       ],
       "title": "Examiner's Provenance Note: The Red-Ink “Dear Boss” Letter (25 September 1888)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "audio": "/audio/source_tours/cp_l5_4_wb_src_b_note.mp3",
       "credit": "Central News Agency Letter (25 September 1888) • The National Archives, MEPO 3/142 (Public Domain)",
-      "durationSec": 30.8,
+      "durationSec": 29.8,
       "beats": [
         {
           "id": "b1",
-          "label": "Utility & Provenance",
+          "label": "Utility & Follow-Up",
           "startSec": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Here is a classic Edexcel Provenance trap. The \"Dear Boss\" letter coined the name \"Jack the Ripper\" and taunted police in red ink—so it is genuinely useful for showing how sensational newspapers sparked a flood of copycat hoax mail that wasted hundreds of hours of CID time. However, detectives themselves quickly suspected a journalist or prankster wrote it, meaning it cannot be trusted as real evidence of the killer’s identity or motives."
+          "subtitle": "Do not dismiss the red-ink \"Dear Boss\" letter just because detectives suspected a journalist hoax. Sent to the Central News Agency in September 1888, its publication coined \"Jack the Ripper\" and unleashed hundreds of copycat letters that drowned CID in false leads. It cannot reveal the killer’s mind—so which detail would you follow up, and which police file would measure how much time hoaxes wasted?"
         }
-      ],
-      "hidden": true
+      ]
     }
   }
 }

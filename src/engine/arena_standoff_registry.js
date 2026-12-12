@@ -39,6 +39,7 @@ import { GREAT_WAR_PART2_STANDOFFS } from './arena_standoffs/great_war_part2.js'
 import { FIRST_BRITISH_EMPIRE_STANDOFFS } from './arena_standoffs/first_british_empire.js';
 import { SECOND_BRITISH_EMPIRE_STANDOFFS } from './arena_standoffs/second_british_empire.js';
 import { POST_WAR_BRITAIN_STANDOFFS } from './arena_standoffs/post_war_britain.js';
+import { US_CIVIL_RIGHTS_STANDOFFS } from './arena_standoffs/us_civil_rights.js';
 import { WATER_AND_SANITATION_STANDOFFS } from './arena_standoffs/water_and_sanitation.js';
 import { AUSTRALIA_STANDOFFS } from './arena_standoffs/australia.js';
 import { KS2_WW2_STANDOFFS } from './arena_standoffs/ks2_ww2.js';
@@ -95,6 +96,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   first_british_empire: FIRST_BRITISH_EMPIRE_STANDOFFS,
   second_british_empire: SECOND_BRITISH_EMPIRE_STANDOFFS,
   post_war_britain: POST_WAR_BRITAIN_STANDOFFS,
+  us_civil_rights: US_CIVIL_RIGHTS_STANDOFFS,
   water_and_sanitation: WATER_AND_SANITATION_STANDOFFS,
   australia: AUSTRALIA_STANDOFFS,
   ks2_ww2: KS2_WW2_STANDOFFS,

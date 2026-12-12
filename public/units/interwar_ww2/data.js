@@ -41,7 +41,7 @@ const interwar_ww2_data = {
     {
       "id": "full",
       "name": "full",
-      "title": "Complete Unit (16-Page Slim KS3 Pupil Workbook)",
+      "title": "Complete Unit (16-Page Core KS3 Edition v2 Pupil Workbook)",
       "file": "pupil_workbook.html"
     }
   ],
@@ -319,7 +319,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Delivered days before 30,000 Blackshirts converged on Rome. **Class Discussion:** Why might middle-class Italians terrified of factory strikes find Mussolini’s promise of “order” tempting despite his open threat of violence?",
                 "discussion_question": "Why might middle-class Italians terrified of factory strikes find Mussolini’s promise of “order” tempting despite his open threat of violence?"
-              }
+              },
+              "studio_voice_label": "Benito Mussolini Boasts of Fasci…"
             }
           ],
           "source": {
@@ -369,7 +370,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s. **Class Discussion:** Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?",
                 "discussion_question": "Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?"
-              }
+              },
+              "studio_voice_label": "Forced Labour in a Soviet Gulag…"
             }
           ],
           "source": {
@@ -422,7 +424,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler. **Class Discussion:** How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?",
                 "discussion_question": "How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?"
-              }
+              },
+              "studio_voice_label": "“The Temporary Triangle”"
             }
           ],
           "source": {
@@ -475,7 +478,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Two days after this carefully staged ceremony, Hitler’s Enabling Act ended parliamentary rule. **Class Discussion:** What clues show that Source D was created to reassure conservative Germans right before a ruthless seizure of power?",
                 "discussion_question": "What clues show that Source D was created to reassure conservative Germans right before a ruthless seizure of power?"
-              }
+              },
+              "studio_voice_label": "Hitler Bows to President Hindenb…"
             }
           ],
           "source": {
@@ -525,7 +529,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber. **Class Discussion:** Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?",
                 "discussion_question": "Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?"
-              }
+              },
+              "studio_voice_label": "The Reichstag Fire Decree (28 Fe…"
             }
           ],
           "source": {
@@ -573,7 +578,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Delivered days before 30,000 Blackshirts converged on Rome. **Class Discussion:** Why might middle-class Italians terrified of factory strikes find Mussolini’s promise of “order” tempting despite his open threat of violence?",
             "discussion_question": "Why might middle-class Italians terrified of factory strikes find Mussolini’s promise of “order” tempting despite his open threat of violence?"
-          }
+          },
+          "studio_voice_label": "Benito Mussolini Boasts of Fasci…"
         },
         {
           "id": "l1_collapse_of_democracy_src_b",
@@ -593,7 +599,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Thousands died digging Stalin’s showcase White Sea–Baltic Canal during the early 1930s. **Class Discussion:** Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?",
             "discussion_question": "Why did Stalin’s government need both giant construction parades and secret Gulag camps at the same time?"
-          }
+          },
+          "studio_voice_label": "Forced Labour in a Soviet Gulag…"
         },
         {
           "id": "l1_collapse_of_democracy_src_c",
@@ -613,7 +620,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Published in London shortly after Franz von Papen boasted that conservatives had “hired” Hitler. **Class Discussion:** How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?",
             "discussion_question": "How accurately did this February 1933 cartoon predict what happened to German democracy just weeks later?"
-          }
+          },
+          "studio_voice_label": "“The Temporary Triangle”"
         },
         {
           "id": "l1_collapse_of_democracy_src_d",
@@ -633,7 +641,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Two days after this carefully staged ceremony, Hitler’s Enabling Act ended parliamentary rule. **Class Discussion:** What clues show that Source D was created to reassure conservative Germans right before a ruthless seizure of power?",
             "discussion_question": "What clues show that Source D was created to reassure conservative Germans right before a ruthless seizure of power?"
-          }
+          },
+          "studio_voice_label": "Hitler Bows to President Hindenb…"
         },
         {
           "id": "l1_collapse_of_democracy_src_e",
@@ -653,7 +662,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Otto Wels was the only party leader to speak openly against the Enabling Act while armed SA men lined the chamber. **Class Discussion:** Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?",
             "discussion_question": "Why did dictators in both Italy and Germany bother passing “legal” decrees rather than simply ruling by open gunpoint alone?"
-          }
+          },
+          "studio_voice_label": "The Reichstag Fire Decree (28 Fe…"
         }
       ],
       "comprehension": [
@@ -702,7 +712,7 @@ const interwar_ww2_data = {
             "question": "Why did conservative ministers believe they could control Hitler on 30 January 1933?"
           }
         ],
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1A covers Do Now spaced recall from 1918–1919, shared reading of Blocks [1.1]–[1.5] onto the Lesson Notes page, and Source A–C comparison. Lesson 1B completes Sources D–E, the 3-Regime Comparison Matrix + Partner Check on Page 3, and extended writing on pp. 14–15 or in exercise books."
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1A covers Do Now spaced recall from 1918–1919, shared reading of Blocks [1.1]–[1.5] onto the Lesson Notes page (p. 2, with worked Stage 1 model), and Source A–C comparison. Lesson 1B completes Sources D–E, the 3-Regime Comparison Matrix + Punch 1933 Cartoon Source Focus on Page 3, and extended writing in the digital app (or p. 15 Open Response page)."
       },
       "pair_share": [
         "Why did American bank failures in October 1929 hit Berlin factories so quickly?",
@@ -783,7 +793,8 @@ const interwar_ww2_data = {
               "text": "Democracy collapsed across much of Europe primarily because severe post-war hardship and the 1929 Wall Street Crash shattered public faith in elected parliaments. In Italy, wartime resentment and factory strikes left middle-class citizens fearing socialist revolution, helping Benito Mussolini seize power after the 1922 March on Rome. Even more sharply, when American banks recalled loans after 1929, six million Germans lost work and moderate coalition cabinets paralysed. Without economic stability, desperate voters turned away from democracy toward leaders promising swift recovery.\n\nHowever, economic crisis only toppled democracy when combined with political violence, propaganda, and elite miscalculation. In the Soviet Union, Joseph Stalin enforced rapid Five-Year Plans through secret police terror and Siberian Gulag camps that crushed all rival voices. Similarly, Adolf Hitler used Goebbels’s mass propaganda and SA Stormtroopers to intimidate communists while conservative elites handed him the Chancellorship in January 1933. Once the March 1933 Enabling Act abolished parliamentary checks, German democracy died from within.",
               "verdict": "Two sharp Year 9 analytical paragraphs weaving economic breakdown and elite miscalculation/terror across Italy, the USSR, and Germany with precise evidence."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -1517,46 +1528,57 @@ const interwar_ww2_data = {
       "banner_caption": "Blackshirt columns marching toward Rome in October 1922, forcing King Victor Emmanuel III to appoint Benito Mussolini as Prime Minister.",
       "workbook_recto": {
         "archetype": "regime_comparison_matrix",
-        "kicker": "Comparison Matrix",
-        "title": "Testing the Claim: Were All Interwar Dictatorships the Same?",
-        "cornellBridge": "Pull key details from [1.1] Italy, [1.3] Stalin’s USSR, and [1.4–1.5] Nazi Germany to test how similar these three regimes really were.",
-        "question": "Complete the 3-regime matrix, choose your strongest differences, and test whether “all dictatorships ruled the same way.”",
+        "kicker": "Comparison Matrix & Cartoon Source",
+        "title": "Were Interwar Dictatorships Really the Same?",
+        "cornellBridge": "Compare [1.1] Italy, [1.3] Stalin’s USSR, and [1.4–1.5] Nazi Germany from your notes.",
+        "question": "Complete the 3-regime matrix, then examine Bernard Partridge’s February 1933 cartoon below.",
         "columns": [
           "Dimension",
-          "Mussolini’s Italy (Fascist)",
-          "Stalin’s USSR (Communist)",
-          "Hitler’s Germany (Nazi)"
+          "Mussolini’s Italy",
+          "Stalin’s USSR",
+          "Hitler’s Germany"
         ],
         "rows": [
           {
             "label": "Path to Power",
-            "c1": "King invited after 1922 March on Rome",
-            "c2": "Revolution & party control (1920s)",
+            "c1": "Invited by King (Oct 1922)",
+            "c2": "",
             "c3": ""
           },
           {
             "label": "Economic Control",
-            "c1": "Kept private business under state orders",
-            "c2": "",
-            "c3": "Big business funded; state rearmament"
-          },
-          {
-            "label": "Terror & Enemies",
-            "c1": "Blackshirts; rivals jailed/exiled",
+            "c1": "",
             "c2": "",
             "c3": ""
           },
           {
-            "label": "Propaganda & Youth",
-            "c1": "Rallies & school obedience",
+            "label": "Terror & Enemies",
+            "c1": "",
             "c2": "",
             "c3": ""
           }
         ],
-        "evidentialFilter": "Choose Your Best Evidence: Circle the 3 sharpest differences in your matrix for your write-up, and cross out 2 weaker facts you do not need.",
-        "partnerCheck": "Partner Check: State your biggest similarity and sharpest difference between Stalin and Hitler; your partner tests whether your claim fits Italy too.",
-        "verdictPrompt": "My Main Answer: In one sentence, explain why economic crisis opened the door for dictatorships—yet force and elite deals closed it."
-      }
+        "evidentialFilter": "",
+        "partnerCheck": "",
+        "verdictPrompt": "",
+        "bottomSource": {
+          "heading": "Step 2 • Primary Source Focus: Punch Cartoon (8 February 1933)",
+          "accessNote": "View on Class Whiteboard or scan at home",
+          "image": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
+          "imageAlt": "Bernard Partridge Punch cartoon The Temporary Triangle, 8 February 1933",
+          "caption": "Bernard Partridge, “The Temporary Triangle”, Punch (8 Feb 1933, PD).",
+          "sourceLetter": "C",
+          "qrLabel": "Source C",
+          "imageWidthMm": 46,
+          "imageMaxHeightMm": 58,
+          "fullWidthLines": false,
+          "prompt": "How does this February 1933 cartoon expose why conservative elites failed to “box Hitler in”—and how did Hitler’s path to power differ from Stalin’s?",
+          "lines": 4,
+          "autoFill": true
+        }
+      },
+      "prologue_audio": "/audio/lessons/interwar_ww2/l1_collapse_of_democracy_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l2_appeasement_road_to_war",
@@ -1700,7 +1722,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Delivered in Amharic while Italian journalists jeered from the gallery; Ethiopia received no effective League help. **Class Discussion:** Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?",
                 "discussion_question": "Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?"
-              }
+              },
+              "studio_voice_label": "Emperor Haile Selassie Appeals t…"
             }
           ],
           "source": {
@@ -1753,7 +1776,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s. **Class Discussion:** Compare Source A and Source B: how do an African emperor and a London cartoonist reach the same verdict on Western inaction?",
                 "discussion_question": "Compare Source A and Source B: how do an African emperor and a London cartoonist reach the same verdict on Western inaction?"
-              }
+              },
+              "studio_voice_label": "David Low on Britain & France Fa…"
             }
           ],
           "source": {
@@ -1806,7 +1830,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Huge cheering crowds filled Downing Street when Chamberlain returned from Munich with a signed piece of paper. **Class Discussion:** Was Chamberlain’s fear of air raids genuine caution for British civilians—or a blind failure to see Hitler’s true aims?",
                 "discussion_question": "Was Chamberlain’s fear of air raids genuine caution for British civilians—or a blind failure to see Hitler’s true aims?"
-              }
+              },
+              "studio_voice_label": "Neville Chamberlain Returns from…"
             }
           ],
           "source": {
@@ -1856,7 +1881,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic. **Class Discussion:** How useful is an American newspaper cartoon from 1938 when judging British public mood at Munich?",
                 "discussion_question": "How useful is an American newspaper cartoon from 1938 when judging British public mood at Munich?"
-              }
+              },
+              "studio_voice_label": "Clifford Berryman Reacts to Muni…"
             }
           ],
           "source": {
@@ -1909,7 +1935,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland. **Class Discussion:** Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?",
                 "discussion_question": "Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?"
-              }
+              },
+              "studio_voice_label": "“Wonder How Long the Honeymoon W…"
             }
           ],
           "source": {
@@ -1954,7 +1981,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Delivered in Amharic while Italian journalists jeered from the gallery; Ethiopia received no effective League help. **Class Discussion:** Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?",
             "discussion_question": "Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?"
-          }
+          },
+          "studio_voice_label": "Emperor Haile Selassie Appeals t…"
         },
         {
           "id": "l2_appeasement_road_to_war_src_b",
@@ -1974,7 +2002,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "David Low was one of appeasement’s sharpest British newspaper critics throughout the 1930s. **Class Discussion:** Compare Source A and Source B: how do an African emperor and a London cartoonist reach the same verdict on Western inaction?",
             "discussion_question": "Compare Source A and Source B: how do an African emperor and a London cartoonist reach the same verdict on Western inaction?"
-          }
+          },
+          "studio_voice_label": "David Low on Britain & France Fa…"
         },
         {
           "id": "l2_appeasement_road_to_war_src_c",
@@ -1994,7 +2023,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Huge cheering crowds filled Downing Street when Chamberlain returned from Munich with a signed piece of paper. **Class Discussion:** Was Chamberlain’s fear of air raids genuine caution for British civilians—or a blind failure to see Hitler’s true aims?",
             "discussion_question": "Was Chamberlain’s fear of air raids genuine caution for British civilians—or a blind failure to see Hitler’s true aims?"
-          }
+          },
+          "studio_voice_label": "Neville Chamberlain Returns from…"
         },
         {
           "id": "l2_appeasement_road_to_war_src_d",
@@ -2014,7 +2044,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Drawn for American newspaper readers watching Europe’s crisis from across the Atlantic. **Class Discussion:** How useful is an American newspaper cartoon from 1938 when judging British public mood at Munich?",
             "discussion_question": "How useful is an American newspaper cartoon from 1938 when judging British public mood at Munich?"
-          }
+          },
+          "studio_voice_label": "Clifford Berryman Reacts to Muni…"
         },
         {
           "id": "l2_appeasement_road_to_war_src_e",
@@ -2034,7 +2065,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "German and Soviet forces met at Brest-Litovsk in September 1939 after dividing Poland. **Class Discussion:** Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?",
             "discussion_question": "Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?"
-          }
+          },
+          "studio_voice_label": "“Wonder How Long the Honeymoon W…"
         }
       ],
       "comprehension": [
@@ -2083,7 +2115,7 @@ const interwar_ww2_data = {
             "question": "Why did Stalin sign a non-aggression pact with Hitler in August 1939?"
           }
         ],
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 2A handles spaced Do Now recall from Enquiry 1, guided reading of Blocks [2.1]–[2.5] onto Lesson Notes, and visual cartoon analysis (Sources A–E). Lesson 2B runs the Historians’ Debate audit + Partner Check on Page 5, moving into extended writing on pp. 14–15 or in exercise books."
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 2A handles spaced Do Now recall from Enquiry 1, guided reading of Blocks [2.1]–[2.5] onto Lesson Notes (p. 4), and primary source analysis (Sources A–E). Lesson 2B runs the Historians’ Debate audit + Partner Check + verdict paragraph on Page 5, followed by digital extended writing (or p. 15 Open Response page)."
       },
       "pair_share": [
         "Why did Britain and France hesitate to cut off Italian oil in 1935?",
@@ -2169,7 +2201,8 @@ const interwar_ww2_data = {
               "text": "There is strong evidence that appeasement was a catastrophic mistake because every concession fed Hitler’s confidence while costing Britain vital allies. Ignoring Haile Selassie’s 1936 warning over Abyssinia and letting German troops re-enter the Rhineland taught Hitler that Britain and France would not fight. Worse still, the September 1938 Munich Agreement handed Hitler Czechoslovakia’s Sudetenland forts and thirty-five divisions without Czech consent. By March 1939 Hitler occupied Prague anyway, and Soviet suspicion of Western weakness pushed Stalin into the August 1939 Nazi–Soviet Pact.\n\nHowever, many modern historians argue that Chamberlain made a desperate gamble for survival rather than simple cowardice. In 1938, British radar stations and Spitfire squadrons were still incomplete, Commonwealth Dominions opposed war, and memories of 1914 trenches alongside Guernica’s bombed ruins terrified voters. Chamberlain’s eleven-month delay between Munich and September 1939 allowed Britain’s aircraft factories and coastal radar chain to near readiness just in time for 1940.\n\nOverall, while buying rearmament time gave Britain a vital shield by 1940, appeasement still proved a grave strategic mistake. Surrendering Czech borders without consulting Prague destroyed trust in Moscow and left Britain facing Germany with far fewer European allies in 1939.",
               "verdict": "Sustained Year 9 evaluative argument integrating Traditional and Modern views into a clear, criteria-weighted verdict."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -2904,9 +2937,15 @@ const interwar_ww2_data = {
       "workbook_recto": {
         "archetype": "historian_extract_audit",
         "kicker": "Historians’ Debate",
-        "title": "Traditional “Guilty Men” vs Modern Defence: How Do Historians Disagree on Munich?",
-        "cornellBridge": "Read both scholarly extracts carefully using [2.3]–[2.5] to check each historian’s main claim, tone, and chosen evidence.",
-        "question": "Audit both historians’ claims, tone, and omitted facts—never reducing their argument to a simple right-or-wrong label.",
+        "title": "Appeasement: Fatal Mistake or Desperate Gamble for Time?",
+        "cornellBridge": "Test both interpretations against your Lesson Notes [2.1–2.5] (p. 4).",
+        "question": "Audit both historians’ claims, tone, and omitted 1939 evidence, then write one clear judgement paragraph.",
+        "step1Heading": "Step 1 • Audit Both Historians Against Your Notes ([2.1–2.5])",
+        "colHeaders": [
+          "Audit Lens",
+          "1940 “Guilty Men”",
+          "Modern Archives"
+        ],
         "extracts": [
           {
             "label": "Historian A — The Traditional View (After “Guilty Men”, 1940)",
@@ -2919,10 +2958,27 @@ const interwar_ww2_data = {
             "quote": "“Cabinet files from 1938 reveal that Britain’s Dominions refused to fight over Prague and Fighter Command still lacked radar-guided Spitfires; however flawed morally, Munich bought eleven priceless months for air defence.”"
           }
         ],
-        "evidentialFilter": "Choose Your Best Evidence: Underline 2 facts each historian highlights, then list 1 key 1939 fact (such as Stalin’s Pact or Prague) that weakens their case.",
-        "partnerCheck": "Partner Check: Explain aloud why 1940 writers and later archive historians asked different questions about Chamberlain’s choices.",
-        "verdictPrompt": "My Main Answer: In one sentence, state whether appeasement’s strategic cost outweighed the eleven months of rearmament time it bought."
-      }
+        "auditRows": [
+          {
+            "dim": "Core Claim & Tone",
+            "prompt": "What is the main argument and loaded language?"
+          },
+          {
+            "dim": "1938 Evidence Used",
+            "prompt": "Which facts from [2.2–2.3] support this view?"
+          },
+          {
+            "dim": "1939 Evidence Left Out",
+            "prompt": "Which facts from [2.4–2.5] weaken this case?"
+          }
+        ],
+        "factorBar": null,
+        "evidentialFilter": "",
+        "partnerCheck": "Partner Check: Explain aloud why writers in 1940 and historians reading secret Cabinet files decades later judged Chamberlain so differently.",
+        "verdictPrompt": "Step 2 • Your Verdict: Write one clear paragraph judging which interpretation is more convincing and why secret 1938 files changed historians’ views."
+      },
+      "prologue_audio": "/audio/lessons/interwar_ww2/l2_appeasement_road_to_war_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l3_1940_survival_and_blitz",
@@ -3066,7 +3122,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit. **Class Discussion:** Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?",
                 "discussion_question": "Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?"
-              }
+              },
+              "studio_voice_label": "No. 303 Polish Fighter Squadron…"
             }
           ],
           "source": {
@@ -3119,7 +3176,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background. **Class Discussion:** Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?",
                 "discussion_question": "Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?"
-              }
+              },
+              "studio_voice_label": "WAAF Operators in Fighter Comman…"
             }
           ],
           "source": {
@@ -3172,7 +3230,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo. **Class Discussion:** Is a staged photograph still useful primary evidence for a historian studying the Blitz?",
                 "discussion_question": "Is a staged photograph still useful primary evidence for a historian studying the Blitz?"
-              }
+              },
+              "studio_voice_label": "“London Milkman Steps Over Blitz…"
             }
           ],
           "source": {
@@ -3222,7 +3281,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters. **Class Discussion:** Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?",
                 "discussion_question": "Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?"
-              }
+              },
+              "studio_voice_label": "Mass Observation Account from Lo…"
             }
           ],
           "source": {
@@ -3272,7 +3332,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz. **Class Discussion:** How could both real neighbourly courage (Source E) and deep class resentment (Source D) exist in the very same streets?",
                 "discussion_question": "How could both real neighbourly courage (Source E) and deep class resentment (Source D) exist in the very same streets?"
-              }
+              },
+              "studio_voice_label": "Ministry of Information “Britain…"
             }
           ],
           "source": {
@@ -3320,7 +3381,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "No. 303 Polish Squadron scored 126 confirmed victories during the Battle of Britain, the highest of any Hurricane unit. **Class Discussion:** Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?",
             "discussion_question": "Why does popular British memory often overlook Polish, Czech, and Caribbean airmen when celebrating 1940?"
-          }
+          },
+          "studio_voice_label": "No. 303 Polish Fighter Squadron…"
         },
         {
           "id": "l3_1940_survival_and_blitz_src_b",
@@ -3340,7 +3402,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Notice the “Careless Talk Costs Lives” poster pinned on the operations room wall in the background. **Class Discussion:** Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?",
             "discussion_question": "Why were female WAAF operators kept off official hero posters compared with male Spitfire pilots?"
-          }
+          },
+          "studio_voice_label": "WAAF Operators in Fighter Comman…"
         },
         {
           "id": "l3_1940_survival_and_blitz_src_c",
@@ -3360,7 +3423,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "London’s fire brigade had blocked the street, so Morley dressed his assistant as a milkman to capture a hopeful headline photo. **Class Discussion:** Is a staged photograph still useful primary evidence for a historian studying the Blitz?",
             "discussion_question": "Is a staged photograph still useful primary evidence for a historian studying the Blitz?"
-          }
+          },
+          "studio_voice_label": "“London Milkman Steps Over Blitz…"
         },
         {
           "id": "l3_1940_survival_and_blitz_src_d",
@@ -3380,7 +3444,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Mass Observation volunteers wrote anonymous, uncensored diaries about daily wartime life, later forcing councils to open Tube stations as shelters. **Class Discussion:** Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?",
             "discussion_question": "Which gives a truer picture of morale in 1940: an uncensored Mass Observation diary or an official news photograph?"
-          }
+          },
+          "studio_voice_label": "Mass Observation Account from Lo…"
         },
         {
           "id": "l3_1940_survival_and_blitz_src_e",
@@ -3400,7 +3465,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Distributed across British railway stations, factories, and post offices during the height of the night Blitz. **Class Discussion:** How could both real neighbourly courage (Source E) and deep class resentment (Source D) exist in the very same streets?",
             "discussion_question": "How could both real neighbourly courage (Source E) and deep class resentment (Source D) exist in the very same streets?"
-          }
+          },
+          "studio_voice_label": "Ministry of Information “Britain…"
         }
       ],
       "comprehension": [
@@ -3449,7 +3515,7 @@ const interwar_ww2_data = {
             "question": "Why was Bletchley Park’s Enigma breakthrough kept secret until the 1970s?"
           }
         ],
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 3A completes Enquiry 2 spaced recall, shared reading of Blocks [3.1]–[3.5] onto Lesson Notes, and Sources A–B. Lesson 3B conducts the Primary Source Analysis task on Page 7 (Churchill + Aldwych photo alongside Sources C–E), Partner Check, and extended writing on pp. 14–15 or in exercise books."
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 3A completes Enquiry 2 spaced recall, shared reading of Blocks [3.1]–[3.5] onto Lesson Notes (p. 6), and Sources A–B. Lesson 3B plays the Aldwych Shelter Audio Tour (iww2_cf_aldwych_blitz_1940) on the whiteboard while pupils annotate the open margins on Page 7, weigh Churchill’s broadcast against radar/Bletchley Park, and complete digital extended writing (or p. 15)."
       },
       "pair_share": [
         "Why was WAAF plotting as vital to Fighter Command as Spitfire speed?",
@@ -3535,7 +3601,8 @@ const interwar_ww2_data = {
               "text": "Civilian endurance certainly helped Britain withstand 1940, though it was far less united than wartime propaganda claimed. Following the Dunkirk rescue of 338,000 troops, rationing, ARP fire-watchers, and millions of women in munitions and ATS batteries kept production moving even as night raids killed forty thousand people. Yet Mass Observation diaries and staged Ministry of Information photos reveal that East End dockers resented damp railway arches while wealthier guests slept in hotel basements. Ordinary stamina mattered deeply, even without simple cheer.\n\nHowever, civilian grit alone could not stop a German invasion; Britain survived primarily because the Dowding System and Bletchley Park won the battle in the air and on codebreaking desks. Chain Home radar stations and WAAF operations plotters guided Spitfire and Hurricane pilots—including Polish No. 303 Squadron and Commonwealth flyers—to break Luftwaffe raids by September 1940. Meanwhile, Alan Turing, Joan Clarke, and Wrens at Bletchley Park cracked Enigma ciphers to protect Atlantic lifelines.\n\nOverall, I disagree that “Blitz Spirit” alone saved Britain. Civilian endurance kept factories turning through harsh divisions, but Fighter Command’s radar network and Bletchley Park’s secret intelligence stopped Hitler ever crossing the Channel.",
               "verdict": "Forensic Year 9 judgement balancing real civilian effort, propaganda vs Mass Observation evidence, and technological/Allied air defence."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -4275,34 +4342,47 @@ const interwar_ww2_data = {
       "enquiryQuestion": "How did Britain survive 1940—and did the \"Blitz Spirit\" really unite the nation?",
       "banner_caption": "Londoners sleeping along the platform of Aldwych Underground station during the 1940–1941 Blitz.",
       "workbook_recto": {
-        "archetype": "primary_extract_margin_audit",
-        "kicker": "Primary Source Analysis",
-        "title": "Broadcast Speech vs Shelter Photograph: What Do Real 1940 Sources Prove?",
-        "cornellBridge": "Read Churchill’s genuine 1940 radio broadcast alongside the Aldwych shelter photograph and your notes on [3.2]–[3.5].",
-        "question": "Compare both authentic 1940 sources for purpose, what they leave out, and what really saved Britain alongside [3.2–3.5].",
-        "extracts": [
+        "archetype": "centrepiece_source_halo",
+        "kicker": "Primary Source Annotation Halo",
+        "title": "Aldwych Shelter (1940) vs Churchill’s Broadcast: What Saved Britain?",
+        "cornellBridge": "Pair this official 1940 photograph with Churchill’s speech and your notes on Dunkirk, radar, WAAF plotters, and Bletchley Park ([3.1–3.5]).",
+        "question": "Annotate key details directly around the Aldwych Tube photograph, then weigh civilian morale against military and codebreaking shields.",
+        "stepHeading": "Step 1 • Annotate the Aldwych Shelter Photograph in the Open Margins",
+        "annotatePrompt": "Circle 3–4 clues on the photograph and draw arrows into the blank white margins left and right to explain what each reveals:",
+        "annotateCues": [
           {
-            "label": "Source 1 — Winston Churchill, BBC Radio Broadcast (11 September 1940)",
-            "lines": [
-              "1  “This wicked man, the repository and embodiment of many forms of soul-destroying",
-              "2   hatred... has now resolved to try to break our famous Island race by a process of",
-              "3   indiscriminate slaughter and destruction. What he has done is to kindle a fire in",
-              "4   British hearts, here and all over the world, which will glow long after all traces",
-              "5   of the conflagration he has caused in London have been removed.”"
-            ],
-            "marginPrompt": "Purpose & Silences: Why did Churchill broadcast this on 11 Sept 1940, and what daily hardships from [3.3] are left out?"
+            "label": "Station wall",
+            "hint": "Aldwych sign & hanging coats"
           },
           {
-            "label": "Source 2 — Ministry of Information / IWM Photograph: Aldwych Tube Shelter (Autumn 1940)",
-            "image": "/images/interwar_ww2/l03_banner_tube_shelter_1940.jpg",
-            "caption": "Londoners sleeping shoulder to shoulder on concrete Tube platforms after East Enders demanded deep shelters.",
-            "marginPrompt": "Evidence & Nuance: How does this photograph both support AND challenge the official “Blitz Spirit” message?"
+            "label": "Platform floor",
+            "hint": "sleepers & suitcases"
+          },
+          {
+            "label": "Camera angle",
+            "hint": "official calm vs hidden strain"
           }
         ],
-        "evidentialFilter": "Choose Your Best Evidence: Pick 1 sharp phrase from Churchill’s broadcast, 1 visual detail from the shelter photo, and 2 facts from [3.2/3.5] (radar/Bletchley).",
-        "partnerCheck": "Partner Check: Explain aloud how a defiant radio speech and an overcrowded Tube photograph can BOTH tell us true things about 1940.",
-        "verdictPrompt": "My Main Answer: In one sentence, state what saved Britain in 1940 and how far the “Blitz Spirit” united civilians."
-      }
+        "accessNote": "Inspect on Class Whiteboard or scan at home to hear the 46-second Audio Tour.",
+        "image": "/images/interwar_ww2/l03_banner_tube_shelter_1940.jpg",
+        "imageAlt": "Londoners sheltering on concrete platforms inside Aldwych Underground Station, October 1940",
+        "caption": "Ministry of Information / Imperial War Museums (D 1568): Aldwych Underground Station Air-Raid Shelter, October 1940 (PD).",
+        "tourId": "iww2_cf_aldwych_blitz_1940",
+        "qrLabel": "Audio Tour",
+        "haloHeightMm": 94,
+        "centerWidthMm": 104,
+        "imageMaxHeightMm": 72,
+        "pairedExtract": {
+          "heading": "Compare With • Winston Churchill, BBC Radio Broadcast (11 September 1940)",
+          "text": "“This wicked man... has now resolved to try to break our famous Island race by indiscriminate slaughter and destruction. What he has done is to kindle a fire in British hearts which will glow long after all traces of the conflagration in London have been removed.”",
+          "attribution": "BBC Home Service Broadcast (11 Sept 1940) • Crown Copyright Expired (Public Domain)"
+        },
+        "closingStepHeading": "Step 2 • Weigh Morale Against Radar, WAAF Plotters & Bletchley Park ([3.2–3.5])",
+        "closingQuestion": "Compare this photograph with Churchill’s broadcast and [3.2–3.5]: what really saved Britain in 1940, and how far does the “Blitz Spirit” hold up?",
+        "closingLines": 5
+      },
+      "prologue_audio": "/audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l4_global_turning_points",
@@ -4446,7 +4526,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides. **Class Discussion:** How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?",
                 "discussion_question": "How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?"
-              }
+              },
+              "studio_voice_label": "Lieutenant Vasily Chuikov & Stre…"
             }
           ],
           "source": {
@@ -4496,7 +4577,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR. **Class Discussion:** Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?",
                 "discussion_question": "Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?"
-              }
+              },
+              "studio_voice_label": "Convoy JW.51B & RA.51 Movements…"
             }
           ],
           "source": {
@@ -4549,7 +4631,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.” **Class Discussion:** Look at who stood beside the writer in Source C: why is it inaccurate to describe El Alamein as purely a “British” battle?",
                 "discussion_question": "Look at who stood beside the writer in Source C: why is it inaccurate to describe El Alamein as purely a “British” battle?"
-              }
+              },
+              "studio_voice_label": "British Eighth Army Trooper Afte…"
             }
           ],
           "source": {
@@ -4602,7 +4685,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference. **Class Discussion:** Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?",
                 "discussion_question": "Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?"
-              }
+              },
+              "studio_voice_label": "Ruins of the Reichstag in Berlin…"
             }
           ],
           "source": {
@@ -4652,7 +4736,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Over 950 railway and telegraph sabotage operations occurred across France on the night before D-Day. **Class Discussion:** Compare Sources A, C, and E: how does looking at civilian workers and resistance fighters change how we explain military turning points?",
                 "discussion_question": "Compare Sources A, C, and E: how does looking at civilian workers and resistance fighters change how we explain military turning points?"
-              }
+              },
+              "studio_voice_label": "French Resistance Sabotage Befor…"
             }
           ],
           "source": {
@@ -4700,7 +4785,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Stalingrad became one of the costliest battles in human history, killing or wounding nearly two million people on both sides. **Class Discussion:** How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?",
             "discussion_question": "How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?"
-          }
+          },
+          "studio_voice_label": "Lieutenant Vasily Chuikov & Stre…"
         },
         {
           "id": "l4_global_turning_points_src_b",
@@ -4720,7 +4806,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Western Arctic and Atlantic convoys shipped over four million tonnes of vital trucks, aircraft, boots, and fuel to the USSR. **Class Discussion:** Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?",
             "discussion_question": "Could Stalingrad and D-Day have succeeded without Britain and Canada first winning the Battle of the Atlantic?"
-          }
+          },
+          "studio_voice_label": "Convoy JW.51B & RA.51 Movements…"
         },
         {
           "id": "l4_global_turning_points_src_c",
@@ -4740,7 +4827,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Churchill famously wrote: “Before Alamein we never had a victory. After Alamein we never had a defeat.” **Class Discussion:** Look at who stood beside the writer in Source C: why is it inaccurate to describe El Alamein as purely a “British” battle?",
             "discussion_question": "Look at who stood beside the writer in Source C: why is it inaccurate to describe El Alamein as purely a “British” battle?"
-          }
+          },
+          "studio_voice_label": "British Eighth Army Trooper Afte…"
         },
         {
           "id": "l4_global_turning_points_src_d",
@@ -4760,7 +4848,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Taken by British forces entering Berlin in summer 1945 shortly before the Potsdam Conference. **Class Discussion:** Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?",
             "discussion_question": "Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?"
-          }
+          },
+          "studio_voice_label": "Ruins of the Reichstag in Berlin…"
         },
         {
           "id": "l4_global_turning_points_src_e",
@@ -4780,7 +4869,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Over 950 railway and telegraph sabotage operations occurred across France on the night before D-Day. **Class Discussion:** Compare Sources A, C, and E: how does looking at civilian workers and resistance fighters change how we explain military turning points?",
             "discussion_question": "Compare Sources A, C, and E: how does looking at civilian workers and resistance fighters change how we explain military turning points?"
-          }
+          },
+          "studio_voice_label": "French Resistance Sabotage Befor…"
         }
       ],
       "comprehension": [
@@ -4829,7 +4919,7 @@ const interwar_ww2_data = {
             "question": "If Stalingrad caused four-fifths of German army losses, why was D-Day still crucial in 1944?"
           }
         ],
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 4A runs Enquiry 3 Do Now recall, reading of Blocks [4.1]–[4.5] onto Lesson Notes, and Source A–C comparison. Lesson 4B runs Sources D–E, the Causation Map + What If Check on Page 9, and extended writing on pp. 14–15 or in exercise books."
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 4A runs Enquiry 3 Do Now recall, reading of Blocks [4.1]–[4.5] onto Lesson Notes (p. 8), and Source A–C comparison. Lesson 4B completes Sources D–E, the Open Causation Web + What If Check + Partner Check on Page 9, and extended writing in the digital app (or p. 15 Open Response page)."
       },
       "pair_share": [
         "Why did Hitler’s invasion of the USSR and Japan’s attack on Pearl Harbor change the balance of industrial power?",
@@ -4910,7 +5000,8 @@ const interwar_ww2_data = {
               "text": "The Battle of Stalingrad dealt the heaviest single blow to Nazi Germany, yet its impact depended on Allied supply lifelines. After Hitler launched Operation Barbarossa in June 1941, roughly four-fifths of German military casualties occurred on the Eastern Front. When Soviet troops encircled Germany’s Sixth Army and forced ninety-one thousand survivors to surrender in February 1943, Germany lost the power to launch major offensives. At the same time, escort carriers, radar, and Bletchley Park defeated German U-boats in May 1943—keeping Arctic and Atlantic convoys flowing to both Britain and the USSR.\n\nVictories at El Alamein and Normandy then closed an inescapable two-front vice around Germany. At El Alamein in October 1942, British and Commonwealth forces protected Egypt’s Suez Canal and Middle Eastern oil before opening a southern front into Italy. That Mediterranean pressure and Soviet stamina enabled 156,000 Allied troops—backed by French Resistance railway sabotage—to storm Normandy beaches on D-Day, 6 June 1944. Squeezed from east, south, and west, Nazi Germany collapsed by VE Day on 8 May 1945.",
               "verdict": "Two crisp Year 9 analytical paragraphs showing true causal interdependence across Russia, the Atlantic, Egypt, and Normandy."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -5644,39 +5735,24 @@ const interwar_ww2_data = {
       "banner_caption": "Soviet soldiers advancing through shattered factory ruins during the Battle of Stalingrad (1942–1943).",
       "workbook_recto": {
         "archetype": "chronological_causal_web",
-        "kicker": "Causation Map",
-        "title": "How Did Turning Points Enable One Another (1941–1944)?",
-        "cornellBridge": "Map how [4.1]–[4.5] connected across time—never treating 1942–1944 victories as separate isolated islands.",
-        "question": "Draw causal arrows across the three time bands, label each arrow with a causal verb (enabled, shielded, bled, cleared), and test counterfactual removal.",
-        "timeBands": [
-          {
-            "period": "Precondition (1941)",
-            "boxes": [
-              "Barbarossa opens Eastern Front",
-              "US joins Grand Alliance (Dec 1941)"
-            ]
-          },
-          {
-            "period": "Turning Shift (1942–1943)",
-            "boxes": [
-              "El Alamein protects Suez (Oct 1942)",
-              "Stalingrad breaks Sixth Army (Feb 1943)",
-              "Atlantic U-boats beaten (May 1943)"
-            ]
-          },
-          {
-            "period": "Decisive Blow (1944–1945)",
-            "boxes": [
-              "D-Day opens Western Front (June 1944)",
-              "Two-front vice reaches Berlin (May 1945)"
-            ]
-          }
+        "kicker": "Open Causation Web",
+        "title": "How Did Allied Turning Points Enable One Another (1941–1945)?",
+        "cornellBridge": "Draw on [4.1–4.5] (p. 8) to map how victories across Eastern Europe, North Africa, the Atlantic, and Normandy locked together.",
+        "question": "Annotate around all four turning points and draw your own labelled arrows showing how one made the next possible.",
+        "canvasPrompt": "Make notes around these four turning points and draw arrows showing how one shielded, supplied, or enabled another:",
+        "milestones": [
+          "1941 • Barbarossa & US Entry",
+          "Oct 1942–Feb 1943 • El Alamein & Stalingrad",
+          "May 1943 • Atlantic U-Boat Lifeline Won",
+          "June 1944–May 1945 • D-Day & Two-Front Vice"
         ],
-        "counterfactualPrompt": "What If Check: If Britain had LOST the Battle of the Atlantic in May 1943, what would have happened to D-Day in June 1944?",
-        "evidentialFilter": "Choose Your Best Evidence: Select 2 causal links for Paragraph 1 and 2 links for Paragraph 2; cross out 2 weaker details from your notes.",
-        "partnerCheck": "Partner Check: Defend your choice of the single most vital turning point aloud; your partner asks “What if the Atlantic or Stalingrad had failed instead?”",
-        "verdictPrompt": "My Main Answer: In one sentence, state which turning point dealt the heaviest blow—and how it depended on another theatre."
-      }
+        "counterfactual": "Step 2 • What If Check: Remove Allied victory in the Battle of the Atlantic (May 1943). Could D-Day still have succeeded in June 1944?",
+        "evidentialFilter": "",
+        "partnerCheck": "Partner Check: Point to one causal arrow on your web; your partner tests whether Nazi Germany would still have fallen without that link.",
+        "verdictPrompt": "Step 3 • Your Argument: In one paragraph, argue which turning point dealt the heaviest blow to Nazi Germany—and prove how it depended on another theatre."
+      },
+      "prologue_audio": "/audio/lessons/interwar_ww2/l4_global_turning_points_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l5_empire_commonwealth_victory",
@@ -5820,7 +5896,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "British military censors read thousands of Indian soldiers’ letters home to monitor morale and political unrest. **Class Discussion:** How does Source A challenge the textbook phrase that “Britain stood alone” in 1940–1941?",
                 "discussion_question": "How does Source A challenge the textbook phrase that “Britain stood alone” in 1940–1941?"
-              }
+              },
+              "studio_voice_label": "Indian Sikh Troops Serving in No…"
             }
           ],
           "source": {
@@ -5870,7 +5947,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Over 40,000 East African troops served in Burma alongside West African, Indian, and British brigades. **Class Discussion:** Compare Sources A and B: how did wartime service across Asia and Africa undermine European empires from within?",
                 "discussion_question": "Compare Sources A and B: how did wartime service across Asia and Africa undermine European empires from within?"
-              }
+              },
+              "studio_voice_label": "11th East African Division Cross…"
             }
           ],
           "source": {
@@ -5923,7 +6001,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "When Japan struck Pearl Harbor and Singapore months later, Australian leaders had to bring troops home to defend Australia itself. **Class Discussion:** Why did the Fall of Singapore in 1942 strain trust between Australia and Winston Churchill’s government in London?",
                 "discussion_question": "Why did the Fall of Singapore in 1942 strain trust between Australia and Winston Churchill’s government in London?"
-              }
+              },
+              "studio_voice_label": "Australian 2/13th Infantry Batta…"
             }
           ],
           "source": {
@@ -5976,7 +6055,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London. **Class Discussion:** Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?",
                 "discussion_question": "Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?"
-              }
+              },
+              "studio_voice_label": "Ulric Cross"
             }
           ],
           "source": {
@@ -6029,7 +6109,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine. **Class Discussion:** Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?",
                 "discussion_question": "Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?"
-              }
+              },
+              "studio_voice_label": "Winston Churchill vs Bengal Reli…"
             }
           ],
           "source": {
@@ -6077,7 +6158,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "British military censors read thousands of Indian soldiers’ letters home to monitor morale and political unrest. **Class Discussion:** How does Source A challenge the textbook phrase that “Britain stood alone” in 1940–1941?",
             "discussion_question": "How does Source A challenge the textbook phrase that “Britain stood alone” in 1940–1941?"
-          }
+          },
+          "studio_voice_label": "Indian Sikh Troops Serving in No…"
         },
         {
           "id": "l5_empire_commonwealth_victory_src_b",
@@ -6097,7 +6179,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Over 40,000 East African troops served in Burma alongside West African, Indian, and British brigades. **Class Discussion:** Compare Sources A and B: how did wartime service across Asia and Africa undermine European empires from within?",
             "discussion_question": "Compare Sources A and B: how did wartime service across Asia and Africa undermine European empires from within?"
-          }
+          },
+          "studio_voice_label": "11th East African Division Cross…"
         },
         {
           "id": "l5_empire_commonwealth_victory_src_c",
@@ -6117,7 +6200,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "When Japan struck Pearl Harbor and Singapore months later, Australian leaders had to bring troops home to defend Australia itself. **Class Discussion:** Why did the Fall of Singapore in 1942 strain trust between Australia and Winston Churchill’s government in London?",
             "discussion_question": "Why did the Fall of Singapore in 1942 strain trust between Australia and Winston Churchill’s government in London?"
-          }
+          },
+          "studio_voice_label": "Australian 2/13th Infantry Batta…"
         },
         {
           "id": "l5_empire_commonwealth_victory_src_d",
@@ -6137,7 +6221,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Ulric Cross received both the Distinguished Service Order (DSO) and Distinguished Flying Cross (DFC) before later serving as Trinidad’s High Commissioner in London. **Class Discussion:** Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?",
             "discussion_question": "Why are individual testimonies like Ulric Cross’s essential alongside government troop statistics?"
-          }
+          },
+          "studio_voice_label": "Ulric Cross"
         },
         {
           "id": "l5_empire_commonwealth_victory_src_e",
@@ -6157,7 +6242,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Historians still debate how heavily Japanese occupation of Burma, cyclones, local hoarding, and London shipping refusals each contributed to the Bengal Famine. **Class Discussion:** Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?",
             "discussion_question": "Why should a balanced Year 9 study include BOTH the 2.5 million Indian Army’s triumphs AND the 1943 Bengal Famine?"
-          }
+          },
+          "studio_voice_label": "Winston Churchill vs Bengal Reli…"
         }
       ],
       "comprehension": [
@@ -6206,7 +6292,7 @@ const interwar_ww2_data = {
             "question": "How did wartime RAF service link Caribbean veterans directly to post-war British civil rights?"
           }
         ],
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 5A opens with Enquiry 4 recall, shared reading of Blocks [5.1]–[5.5] onto Lesson Notes, and Sources A–C. Lesson 5B inspects Sources D–E, completes the Global Map & Significance task on Page 11 + Partner Check, and drafts extended writing on pp. 14–15 or in exercise books."
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 5A opens with Enquiry 4 recall, shared reading of Blocks [5.1]–[5.5] onto Lesson Notes (p. 10), and Sources A–C. Lesson 5B inspects Sources D–E, completes the Global Commonwealth Map + Victory vs Price split + 1944 Burma Audio Tour (iww2_cf_indian_african_1944) on Page 11, and extended writing in the app (or p. 15)."
       },
       "pair_share": [
         "Why is the popular phrase “Britain stood alone in 1940” historically misleading?",
@@ -6289,7 +6375,8 @@ const interwar_ww2_data = {
               "text": "Britain could not have won the Second World War without Empire and Commonwealth forces, who provided decisive manpower and supplies across every theatre. Between 1939 and 1945, 2.5 million Indian volunteers fought from North Africa and Italy to Burma—inflicting Japan’s worst land defeat at Kohima and Imphal in 1944. Alongside them, half a million East and West African troops helped liberate Ethiopia and crossed Burma’s Chindwin River, one million Canadians guarded Atlantic convoys and stormed Juno Beach, Australian troops held Tobruk, and ten thousand Caribbean volunteers like RAF navigator Ulric Cross flew over Europe. Without global soldiers, Britain lacked the numbers to hold three continents.\n\nJust as importantly, wartime sacrifice and suffering accelerated decolonisation and reshaped Britain itself. During the war, Gandhi’s 1942 Quit India campaign and the tragic 1943 Bengal Famine—killing up to three million people—exposed the harsh cost of rule without consent. When peace returned in 1945, African, Indian, and Caribbean veterans rejected second-class status. Within three years, India won independence in 1947 while Caribbean RAF veterans returned aboard HMT Empire Windrush in 1948, permanently transforming both the former empire and modern Britain.",
               "verdict": "Two authoritative Year 9 analytical paragraphs balancing military indispensability with subaltern cost and post-war decolonisation."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -7023,67 +7110,43 @@ const interwar_ww2_data = {
       "banner_caption": "Indian Army soldiers of the Fourteenth Army in Burma, 1944—part of the 2.5-million-strong volunteer force that turned the war across Africa, Italy, and Asia.",
       "workbook_recto": {
         "archetype": "d3_geo_significance_matrix",
-        "kicker": "Global Map & Significance",
-        "title": "Where Did the Commonwealth Fight—and Why Does It Reveal So Much About 1945?",
-        "cornellBridge": "Plot global theatres from [5.1]–[5.5] on the world outline and judge significance across Impact, Scale, and what it Reveals.",
-        "question": "Trace three Commonwealth routes onto the map, then score significance criteria (Resulting Change, Remarkable Scale, Revealing).",
+        "kicker": "Global Map & Audio-Tour Source",
+        "title": "Why Could Britain Not Have Won Without the Empire & Commonwealth?",
+        "cornellBridge": "Use [5.1–5.5] (p. 10) to trace global Commonwealth routes onto the map, weigh victory against wartime strain, and inspect the 1944 Burma photograph.",
+        "question": "Trace three regional contributions onto the map, contrast military impact with anti-colonial fallout, and analyse the 1944 Burma coalition photograph.",
         "mapTitle": "Global Commonwealth War Contribution (1939–1945)",
-        "mapTheatres": [
+        "mapPrompt": "On the map below, trace 3 routes (India/Burma, West & East Africa, Caribbean/Dominions) from [5.1–5.3] and note 1 cost of war (1943 Bengal Famine) in the margin:",
+        "splitColumns": [
           {
-            "id": "uk_europe",
-            "label": "Britain & Normandy (June 1944)",
-            "coords": [
-              50.5,
-              -1.5
-            ],
-            "note": "10k Caribbean RAF/workers; Canadian Juno Beach"
+            "heading": "Vital to Allied Victory ([5.1–5.3])",
+            "prompt": "Key numbers, theatres & roles:"
           },
           {
-            "id": "north_africa",
-            "label": "Tobruk & El Alamein (1941–42)",
-            "coords": [
-              31.5,
-              27
-            ],
-            "note": "Australian, Indian, NZ & South African troops"
-          },
-          {
-            "id": "ethiopia",
-            "label": "Ethiopia (1941)",
-            "coords": [
-              9,
-              39
-            ],
-            "note": "African & Indian forces freed Addis Ababa"
-          },
-          {
-            "id": "burma",
-            "label": "Kohima, Imphal & Chindwin (1944)",
-            "coords": [
-              24.8,
-              94
-            ],
-            "note": "14th Army: 2.5m Indian & 81st/11th African divisions"
+            "heading": "Price of War & Independence ([5.4–5.5])",
+            "prompt": "Bengal Famine, Quit India, 1947–48:"
           }
         ],
-        "significanceRows": [
-          {
-            "criterion": "Remarkable Scale",
-            "prompt": "Which numbers from [5.1–5.3] best shatter the myth that “Britain stood alone”?"
-          },
-          {
-            "criterion": "Resulting in Change",
-            "prompt": "How did service and the 1943 Bengal Famine speed up independence after 1945?"
-          },
-          {
-            "criterion": "Revealing",
-            "prompt": "What does Ulric Cross’s or East African soldiers’ testimony reveal about British attitudes to race and empire?"
-          }
-        ],
-        "evidentialFilter": "Choose Your Best Evidence: Pick 3 contrasting regional forces for Paragraph 1 and 2 post-war consequences for Paragraph 2; cross out 2 repetitive stats.",
-        "partnerCheck": "Partner Check: Explain which criterion (Scale, Change, or Revealing) best proves why this enquiry belongs in every WWII unit.",
-        "verdictPrompt": "My Main Answer: In one sentence, explain why Commonwealth participation was decisive both for winning 1945 and ending empire."
-      }
+        "evidentialFilter": "",
+        "partnerCheck": "",
+        "verdictPrompt": "",
+        "bottomSource": {
+          "heading": "Step 3 • Audio-Tour Focus: Indian & 81st West African Troops (India, 1944)",
+          "accessNote": "View on Class Whiteboard or scan at home",
+          "image": "/images/interwar_ww2/l05_b3_indian_west_african_training_1944.jpg",
+          "imageAlt": "Indian Army soldiers and 81st West African Division troops together in India, 1944",
+          "caption": "IWM (IND 2864): Indian & West African troops training for Burma, 1944 (PD).",
+          "tourId": "iww2_cf_indian_african_1944",
+          "qrLabel": "Audio Tour",
+          "imageWidthMm": 46,
+          "imageMaxHeightMm": 34,
+          "fullWidthLines": true,
+          "prompt": "Using this 1944 photograph and your map above, explain why the claim that “Britain stood alone” is misleading—and why veterans returned home demanding freedom:",
+          "lines": 4,
+          "autoFill": true
+        }
+      },
+      "prologue_audio": "/audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l6_pacific_atomic_aftermath",
@@ -7227,7 +7290,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945. **Class Discussion:** Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?",
                 "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?"
-              }
+              },
+              "studio_voice_label": "US Interim Committee Recommends…"
             }
           ],
           "source": {
@@ -7277,7 +7341,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria. **Class Discussion:** Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?",
                 "discussion_question": "Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?"
-              }
+              },
+              "studio_voice_label": "Emperor Hirohito’s Surrender Bro…"
             }
           ],
           "source": {
@@ -7330,7 +7395,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Setsuko Thurlow spent seventy years campaigning worldwide for nuclear disarmament, accepting the 2017 Nobel Peace Prize on behalf of ICAN. **Class Discussion:** Why must historians listen to Hibakusha voices like Setsuko Thurlow alongside official government justifications?",
                 "discussion_question": "Why must historians listen to Hibakusha voices like Setsuko Thurlow alongside official government justifications?"
-              }
+              },
+              "studio_voice_label": "Setsuko Thurlow (1945)"
             }
           ],
           "source": {
@@ -7383,7 +7449,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri. **Class Discussion:** Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?",
                 "discussion_question": "Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?"
-              }
+              },
+              "studio_voice_label": "Japanese Foreign Minister Shigem…"
             }
           ],
           "source": {
@@ -7436,7 +7503,8 @@ const interwar_ww2_data = {
               "teacher_notes": {
                 "source_context": "Just four years later, in August 1949, the Soviet Union tested its first atomic bomb—launching a forty-year nuclear standoff. **Class Discussion:** Compare Sources A, C, and E: can an event simultaneously end one global war and spark the next superpower conflict?",
                 "discussion_question": "Compare Sources A, C, and E: can an event simultaneously end one global war and spark the next superpower conflict?"
-              }
+              },
+              "studio_voice_label": "Truman"
             }
           ],
           "source": {
@@ -7484,7 +7552,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Written weeks before the first successful Trinity atomic test in New Mexico on 16 July 1945. **Class Discussion:** Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?",
             "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?"
-          }
+          },
+          "studio_voice_label": "US Interim Committee Recommends…"
         },
         {
           "id": "l6_pacific_atomic_aftermath_src_b",
@@ -7504,7 +7573,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "In a separate message to soldiers days later, Hirohito also pointed directly to the Soviet Union’s invasion of Manchuria. **Class Discussion:** Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?",
             "discussion_question": "Why might Hirohito emphasise an unstoppable new weapon to Japanese listeners rather than admitting military defeat?"
-          }
+          },
+          "studio_voice_label": "Emperor Hirohito’s Surrender Bro…"
         },
         {
           "id": "l6_pacific_atomic_aftermath_src_c",
@@ -7524,7 +7594,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Setsuko Thurlow spent seventy years campaigning worldwide for nuclear disarmament, accepting the 2017 Nobel Peace Prize on behalf of ICAN. **Class Discussion:** Why must historians listen to Hibakusha voices like Setsuko Thurlow alongside official government justifications?",
             "discussion_question": "Why must historians listen to Hibakusha voices like Setsuko Thurlow alongside official government justifications?"
-          }
+          },
+          "studio_voice_label": "Setsuko Thurlow (1945)"
         },
         {
           "id": "l6_pacific_atomic_aftermath_src_d",
@@ -7544,7 +7615,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Notice both civilian diplomats and Allied commanders standing together aboard the American battleship USS Missouri. **Class Discussion:** Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?",
             "discussion_question": "Why did US planners insist on a formal public surrender ceremony aboard an American warship in Tokyo Bay?"
-          }
+          },
+          "studio_voice_label": "Japanese Foreign Minister Shigem…"
         },
         {
           "id": "l6_pacific_atomic_aftermath_src_e",
@@ -7564,7 +7636,8 @@ const interwar_ww2_data = {
           "teacher_notes": {
             "source_context": "Just four years later, in August 1949, the Soviet Union tested its first atomic bomb—launching a forty-year nuclear standoff. **Class Discussion:** Compare Sources A, C, and E: can an event simultaneously end one global war and spark the next superpower conflict?",
             "discussion_question": "Compare Sources A, C, and E: can an event simultaneously end one global war and spark the next superpower conflict?"
-          }
+          },
+          "studio_voice_label": "Truman"
         }
       ],
       "comprehension": [
@@ -7613,7 +7686,7 @@ const interwar_ww2_data = {
             "question": "Why did Truman’s Potsdam hint about a “new weapon” fail to force Stalin out of Eastern Europe?"
           }
         ],
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 6A covers Enquiry 5 spaced recall, guided reading of Blocks [6.1]–[6.5] onto Lesson Notes, and Sources A–B. Lesson 6B examines Setsuko Thurlow’s testimony (Source C) and Sources D–E, completes the calm Concentric Shockwave Audit on Page 13, and sets extended writing on pp. 14–15 or in exercise books."
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 6A covers Enquiry 5 spaced recall, guided reading of Blocks [6.1]–[6.5] onto Lesson Notes (p. 12), and Sources A–B. Lesson 6B examines Setsuko Thurlow’s testimony (Source C) and Sources D–E, completes the solemn 3-Ring Shockwave Audit + Potsdam Source Focus on Page 13, and concludes with the Unexpected Museum Finale (p. 14) and Open Response page (p. 15)."
       },
       "pair_share": [
         "Why did the Fall of Singapore in 1942 damage European colonial authority permanently across Asia?",
@@ -7699,7 +7772,8 @@ const interwar_ww2_data = {
               "text": "There is strong evidence that ending the Pacific War quickly was Washington’s main immediate aim. Following Pearl Harbor and Singapore’s fall, bloody island-hopping across Iwo Jima and Okinawa in spring 1945 killed over one hundred thousand troops and civilians. US planners warned that invading mainland Japan could cost massive Allied and Japanese lives, and June 1945 Interim Committee advisers urged shock strikes to break deadlock. After atomic bombs killed over two hundred thousand people at Hiroshima and Nagasaki, Emperor Hirohito cited the “new and most cruel bomb” to announce surrender on 15 August 1945.\n\nHowever, the bombs also acted alongside Soviet intervention to ignite the Cold War. Japan was already reeling from Allied blockades and Stalin’s 8 August invasion of Manchuria. At the July 1945 Potsdam Conference—amid bitter disputes over Yalta’s broken Polish election promises—Truman hinted at America’s new weapon directly to Stalin. Rather than yielding in Eastern Europe, Stalin immediately ordered Soviet scientists to rush their own nuclear bomb, achieved by 1949.\n\nOverall, while ending the Second World War drove the August 1945 decision most directly, the bombings simultaneously reshaped the post-war world. For Hibakusha survivors and rival superpowers alike, Hiroshima both closed the 1939–1945 war and launched the nuclear Cold War.",
               "verdict": "Solemn, nuanced Year 9 evaluation weighing invasion-cost evidence, Hibakusha reality, Soviet Manchuria entry, and Potsdam atomic diplomacy."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -8441,38 +8515,47 @@ const interwar_ww2_data = {
       "workbook_recto": {
         "archetype": "consequence_shockwave_audit",
         "solemn": true,
-        "kicker": "Consequence Ripple Audit",
-        "title": "August 1945: Mapping the Human, Military & Superpower Ripples",
-        "cornellBridge": "Trace immediate human tragedy, medium-term Japanese surrender, and long-term Cold War ripples from [6.3]–[6.5] without losing solemnity.",
-        "question": "Sort consequences across the three concentric shockwave rings, separating intended outcomes from unintended long-term legacies.",
+        "kicker": "Solemn Consequence Audit & Primary Source",
+        "title": "August 1945: Ending the Second World War—and Opening the Cold War",
+        "cornellBridge": "Trace immediate human tragedy, Japan’s surrender, and superpower rivalry from [6.3–6.5] (p. 12) with solemn historical care.",
+        "question": "Log immediate, post-war, and long-term ripples across the three rings, then weigh the July 1945 Potsdam source below.",
         "rings": [
           {
             "ring": "Ring 1 — Immediate Human & Military Shock (Aug 1945)",
             "prompt": "What happened in Hiroshima, Nagasaki, and Japan between 6 and 15 August 1945?"
           },
           {
-            "ring": "Ring 2 — Medium-Term Post-War Order (1945–1949)",
+            "ring": "Ring 2 — Post-War Order & Superpower Split (1945–1949)",
             "prompt": "How did Japan’s surrender and Allied talks reshape USA–USSR relations?"
           },
           {
-            "ring": "Ring 3 — Long-Term Nuclear & Global Legacy (1949+)",
+            "ring": "Ring 3 — Long-Term Nuclear & Survivor Legacy (1949+)",
             "prompt": "How did atomic weapons reshape global politics and survivor memory after 1949?"
           }
         ],
-        "intendedVsUnintended": [
-          {
-            "label": "Intended Aim (US Planners)",
-            "note": "What did Truman and US planners intend the bombs to achieve?"
-          },
-          {
-            "label": "Unintended / Long-Term Fallout",
-            "note": "What unintended human or superpower consequences followed?"
-          }
-        ],
-        "evidentialFilter": "Choose Your Best Evidence: Select 2 facts from Rings 1–2 showing Japan’s impact and 2 from Rings 2–3 showing superpower tension; cross out 1 weaker detail.",
-        "partnerCheck": "Partner Check: Discuss quietly with a partner why historians treat atomic bombings as both a closing act of WWII and an opening shock of the Cold War.",
-        "verdictPrompt": "My Main Answer: In one dignified sentence, weigh whether ending the Pacific War or sparking nuclear rivalry was the deeper consequence."
-      }
+        "intendedVsUnintended": [],
+        "evidentialFilter": "",
+        "partnerCheck": "",
+        "verdictPrompt": "",
+        "bottomSource": {
+          "heading": "Step 2 • Primary Source: Truman & Stalin at Potsdam (July 1945)",
+          "accessNote": "View on Class Whiteboard or scan at home",
+          "image": "/images/interwar_ww2/l06_src_e_potsdam_truman_stalin_1945.jpg",
+          "imageAlt": "President Harry Truman, Joseph Stalin, and diplomats on the balcony at Cecilienhof Palace, Potsdam, July 1945",
+          "caption": "US Army Signal Corps: Truman, Stalin & Molotov at Potsdam, July 1945 (PD).",
+          "extract": "“We have a new weapon of unusual destructive force.” — President Harry Truman’s brief remark to Stalin at Potsdam, 24 July 1945.",
+          "sourceLetter": "E",
+          "qrLabel": "Source E",
+          "imageWidthMm": 48,
+          "imageMaxHeightMm": 34,
+          "fullWidthLines": true,
+          "prompt": "Weighing the human toll of Hiroshima and Nagasaki against Truman and Stalin’s encounter at Potsdam, how far did the atomic bomb end one war while opening the Cold War?",
+          "lines": 4,
+          "autoFill": true
+        }
+      },
+      "prologue_audio": "/audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "glossary": [

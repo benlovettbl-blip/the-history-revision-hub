@@ -42,6 +42,7 @@ const ALL_CURATED_TIMELINE_UNITS = [
   'the_shoah',
   'cold_war',
   'post_war_britain',
+  'us_civil_rights',
   // 12 KS2 units
   'ks2_stone_to_iron_age',
   'ks2_ancient_egypt',

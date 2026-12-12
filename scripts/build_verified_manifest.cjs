@@ -16,8 +16,27 @@ function getPdfs(dir) {
   return res;
 }
 
-const list = getPdfs('public');
-console.log('Total verified PDFs in public/:', list.length);
+const localList = getPdfs('public');
+const merged = new Set(localList);
+
+const r2ManifestPath = path.join('data', 'r2_pdfs_sync_manifest.json');
+if (fs.existsSync(r2ManifestPath)) {
+  try {
+    const r2 = JSON.parse(fs.readFileSync(r2ManifestPath, 'utf8'));
+    for (const key of Object.keys((r2 && r2.files) || {})) {
+      const cleanKey = String(key).replace(/^\/+/, '');
+      if (!cleanKey.endsWith('.pdf')) continue;
+      if (cleanKey.includes('/past_papers/') || cleanKey.includes('/cme_workbooks/')) continue;
+      if (cleanKey.startsWith('past_papers/') || cleanKey.startsWith('cme_workbooks/')) continue;
+      merged.add('/' + cleanKey);
+    }
+  } catch (e) {
+    console.warn('⚠️ Failed to read data/r2_pdfs_sync_manifest.json:', e.message);
+  }
+}
+
+const list = Array.from(merged).sort();
+console.log('Total verified PDFs (local + R2 manifest):', list.length);
 
 const code = `// Auto-generated verified static PDF manifest
 export const VERIFIED_PDFS = new Set(${JSON.stringify(list, null, 2)});

@@ -567,6 +567,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
   {
+    unitId: 'age_of_revolutions',
+    slug: 'age-of-revolutions-votes-for-women-1789-1928',
+    aliases: ['french-revolution-napoleon', 'votes-for-women-suffragettes'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History',
+    heading: 'Age of Revolutions & Votes for Women (1789–1928)',
+    seoTitle:
+      'Age of Revolutions & Votes for Women (1789–1928) | KS3 History Lessons & Sources | HistoryStep',
+    metaDescription:
+      'Interactive UK Key Stage 3 History enquiries, primary sources, audio tours, and Core KS3 workbooks on the French Revolution, 1794 Abolition, Napoleon, 1830–1848 barricades, Chartism, Suffragists, Suffragettes, and Equal Franchise 1928.',
+    priority: '0.85',
+  },
+  {
     unitId: 'the_shoah',
     slug: 'the-holocaust-shoah',
     aliases: ['the-shoah'],
@@ -603,6 +616,19 @@ export const SEO_UNIT_ROUTES = [
       'Rights, Protest & Post-War Britain (1900–Present) | KS3 History Revision | HistoryStep',
     metaDescription:
       'Interactive UK Key Stage 3 History lessons, primary sources, audio read-alouds, and retrieval quizzes on Modern & Post-War Britain: Suffragettes, creation of the Welfare State and NHS, the Windrush generation, and civil rights.',
+    priority: '0.85',
+  },
+  {
+    unitId: 'us_civil_rights',
+    slug: 'us-civil-rights',
+    aliases: ['us-civil-rights-global-protest-1954-1968'],
+    keyStage: 'Key Stage 3',
+    examBoard: 'UK National Curriculum Key Stage 3 History (Year 9)',
+    heading: 'US Civil Rights & Global Protest (1954–1968)',
+    seoTitle:
+      'US Civil Rights & Global Protest (1954–1968) | KS3 History Revision | HistoryStep',
+    metaDescription:
+      'Interactive Year 9 KS3 History lessons, primary sources, Edge Neural audio, and retrieval quizzes on US Civil Rights (1954–1968): Jim Crow, Brown v. Board, Montgomery Bus Boycott, Sit-Ins, Birmingham, Selma, Black Power, and Britain’s 1963 Bristol Bus Boycott.',
     priority: '0.85',
   },
 

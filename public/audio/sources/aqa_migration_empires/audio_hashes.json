@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_4_sA": {
+      "hash": "1364fbc53eeabfc3",
+      "bytes": 44108,
+      "voiceKey": "female_historian",
+      "badge": "15th-Century Miniature of Englis…",
+      "updatedAt": "2026-12-12T21:48:13.467Z"
+    },
+    "lesson_4_sC": {
+      "hash": "67f22aeb0bb8266f",
+      "bytes": 55916,
+      "voiceKey": "female_historian",
+      "badge": "The Statute of Pleading (1362)",
+      "updatedAt": "2026-12-12T21:48:14.203Z"
+    },
+    "lesson_5_sA": {
+      "hash": "2294811cae46fbeb",
+      "bytes": 52076,
+      "voiceKey": "female_historian",
+      "badge": "Elmina Castle Coastal Slave Fort…",
+      "updatedAt": "2026-12-12T21:48:15.924Z"
+    },
+    "lesson_5_sB": {
+      "hash": "ec70bb7daf1bfe09",
+      "bytes": 50924,
+      "voiceKey": "female_historian",
+      "badge": "The History of Mary Prince (1831)",
+      "updatedAt": "2026-12-12T21:48:16.770Z"
+    },
+    "lesson_5_sC": {
+      "hash": "79b59f558215044e",
+      "bytes": 72524,
+      "voiceKey": "female_historian",
+      "badge": "Plan and Cross-Section of the Sl…",
+      "updatedAt": "2026-12-12T21:48:17.521Z"
+    },
+    "lesson_5_sE": {
+      "hash": "14787dc59644ffa8",
+      "bytes": 87116,
+      "voiceKey": "female_historian",
+      "badge": "Monument to Queen Nanny of the W…",
+      "updatedAt": "2026-12-12T21:48:18.440Z"
+    },
+    "lesson_16_sC": {
+      "hash": "df8a5324a3fc90ea",
+      "bytes": 40748,
+      "voiceKey": "female_historian",
+      "badge": "European Union and Union Flags O…",
+      "updatedAt": "2026-12-12T21:48:22.256Z"
+    },
+    "lesson_16_sE": {
+      "hash": "fda397d510fe7dc5",
+      "bytes": 62444,
+      "voiceKey": "female_historian",
+      "badge": "National Archives Evidence Photo…",
+      "updatedAt": "2026-12-12T21:48:23.592Z"
+    },
+    "lesson_6_sA": {
+      "hash": "cfc1d067083dfea8",
+      "bytes": 75020,
+      "voiceKey": "female_historian",
+      "badge": "Portrait Engraving of Matoaka /…",
+      "updatedAt": "2026-12-12T21:48:28.250Z"
+    },
+    "lesson_6_sE": {
+      "hash": "a45dce04428335fe",
+      "bytes": 118892,
+      "voiceKey": "female_historian",
+      "badge": "Richard Frethorne (1623)",
+      "updatedAt": "2026-12-12T21:48:29.068Z"
+    },
+    "lesson_7_sA": {
+      "hash": "a4336c4788e81809",
+      "bytes": 57260,
+      "voiceKey": "female_historian",
+      "badge": "Pennsylvania Journal \"Skull & Cr…",
+      "updatedAt": "2026-12-12T21:48:30.605Z"
+    },
+    "lesson_7_sC": {
+      "hash": "311fcca234ffb43a",
+      "bytes": 64556,
+      "voiceKey": "female_historian",
+      "badge": "Mohawk Leader Joseph Brant Addre…",
+      "updatedAt": "2026-12-12T21:48:31.323Z"
+    },
+    "lesson_7_sE": {
+      "hash": "a09d0f1d0c9f8b4d",
+      "bytes": 51116,
+      "voiceKey": "female_historian",
+      "badge": "A Black Wood Cutter at Shelburne…",
+      "updatedAt": "2026-12-12T21:48:32.075Z"
+    },
+    "lesson_8_sA": {
+      "hash": "3ae39ee387272951",
+      "bytes": 56876,
+      "voiceKey": "female_historian",
+      "badge": "Persecution of French Protestant…",
+      "updatedAt": "2026-12-12T21:48:34.027Z"
+    },
+    "lesson_13_sA": {
+      "hash": "d06bfd7fda26607e",
+      "bytes": 47564,
+      "voiceKey": "female_historian",
+      "badge": "Wounded Indian Soldiers at Brigh…",
+      "updatedAt": "2026-12-12T21:48:37.973Z"
+    },
+    "lesson_13_sC": {
+      "hash": "a774c0ba6fe7d3bb",
+      "bytes": 69740,
+      "voiceKey": "female_historian",
+      "badge": "Archival Photograph of Jomo Keny…",
+      "updatedAt": "2026-12-12T21:48:38.621Z"
+    },
+    "lesson_13_sE": {
+      "hash": "b06a860a6f3b83a1",
+      "bytes": 58796,
+      "voiceKey": "female_historian",
+      "badge": "Refugees Travelling by Train Acr…",
+      "updatedAt": "2026-12-12T21:48:39.265Z"
+    },
+    "lesson_14_sA": {
+      "hash": "12c4fe2e57d64457",
+      "bytes": 72140,
+      "voiceKey": "female_historian",
+      "badge": "Archival Press Portrait of Claud…",
+      "updatedAt": "2026-12-12T21:48:40.984Z"
+    },
+    "lesson_14_sB": {
+      "hash": "3aebb85a9b3a98e2",
+      "bytes": 49100,
+      "voiceKey": "female_historian",
+      "badge": "Notting Hill Carnival Masquerade…",
+      "updatedAt": "2026-12-12T21:48:41.764Z"
+    },
+    "lesson_14_sC": {
+      "hash": "45ccf8850d981e9c",
+      "bytes": 53996,
+      "voiceKey": "female_historian",
+      "badge": "Willesden Mural Honouring Jayabe…",
+      "updatedAt": "2026-12-12T21:48:42.490Z"
+    },
+    "lesson_11_sA": {
+      "hash": "116c40d67e54b29f",
+      "bytes": 69164,
+      "voiceKey": "female_historian",
+      "badge": "Pears’ Soap Advertisement (1899)",
+      "updatedAt": "2026-12-12T21:48:44.614Z"
+    },
+    "lesson_11_sC": {
+      "hash": "bc5d8cad697b3cb4",
+      "bytes": 74252,
+      "voiceKey": "female_historian",
+      "badge": "Zulu Commander Mehlokazulu Speak…",
+      "updatedAt": "2026-12-12T21:48:45.846Z"
+    },
+    "lesson_11_sE": {
+      "hash": "3b47f82990af4e20",
+      "bytes": 75980,
+      "voiceKey": "female_historian",
+      "badge": "Emily Hobhouse’s Report on Boer…",
+      "updatedAt": "2026-12-12T21:48:46.726Z"
+    },
+    "lesson_12_sA": {
+      "hash": "48cbb73765ab657a",
+      "bytes": 44876,
+      "voiceKey": "female_historian",
+      "badge": "Railway Navvies Excavating the T…",
+      "updatedAt": "2026-12-12T21:48:48.752Z"
+    },
+    "lesson_12_sC": {
+      "hash": "5a64a6c8bc77ecb2",
+      "bytes": 56876,
+      "voiceKey": "female_historian",
+      "badge": "House of Commons Speech Supporti…",
+      "updatedAt": "2026-12-12T21:48:49.513Z"
+    },
+    "lesson_12_sE": {
+      "hash": "793a4da0e6f70590",
+      "bytes": 61100,
+      "voiceKey": "female_historian",
+      "badge": "Nairobi Station on the Uganda Ra…",
+      "updatedAt": "2026-12-12T21:48:50.321Z"
+    },
+    "lesson_14_sE": {
+      "hash": "7ac6068d5bbba0ce",
+      "bytes": 63980,
+      "voiceKey": "female_historian",
+      "badge": "Archival Photograph of General I…",
+      "updatedAt": "2026-12-12T21:48:51.154Z"
+    },
+    "lesson_15_sA": {
+      "hash": "533343c67f91b345",
+      "bytes": 71756,
+      "voiceKey": "female_historian",
+      "badge": "The London Declaration (April 1949)",
+      "updatedAt": "2026-12-12T21:48:52.707Z"
+    },
+    "lesson_15_sB": {
+      "hash": "5c655bb1993357d8",
+      "bytes": 70124,
+      "voiceKey": "female_historian",
+      "badge": "Prime Minister Margaret Thatcher…",
+      "updatedAt": "2026-12-12T21:48:53.415Z"
+    },
+    "lesson_15_sC": {
+      "hash": "13c3e3cad117d02b",
+      "bytes": 61580,
+      "voiceKey": "female_historian",
+      "badge": "Letter From a British Royal Mari…",
+      "updatedAt": "2026-12-12T21:48:54.308Z"
+    },
+    "lesson_15_sE": {
+      "hash": "187fb4486a98e38e",
+      "bytes": 64844,
+      "voiceKey": "female_historian",
+      "badge": "President Julius Nyerere of Tanz…",
+      "updatedAt": "2026-12-12T21:48:55.276Z"
+    },
+    "lesson_16_sA": {
+      "hash": "7a5b2319e3bc4611",
+      "bytes": 50828,
+      "voiceKey": "female_historian",
+      "badge": "Jewish Refugee Children Arriving…",
+      "updatedAt": "2026-12-12T21:48:56.751Z"
+    },
+    "lesson_8_sC": {
+      "hash": "dd2d0ef244087bdf",
+      "bytes": 68108,
+      "voiceKey": "female_historian",
+      "badge": "Thomas Raven’s Fortified Plan of…",
+      "updatedAt": "2026-12-12T21:48:57.456Z"
+    },
+    "lesson_8_sE": {
+      "hash": "38d6fe069c9bc992",
+      "bytes": 67820,
+      "voiceKey": "female_historian",
+      "badge": "Donald MacLeod’s Eyewitness Acco…",
+      "updatedAt": "2026-12-12T21:48:58.066Z"
+    },
+    "lesson_9_sA": {
+      "hash": "4803dba0e18d7b80",
+      "bytes": 61100,
+      "voiceKey": "female_historian",
+      "badge": "Contemporary Indian Portrait of…",
+      "updatedAt": "2026-12-12T21:48:59.663Z"
+    },
+    "lesson_10_sA": {
+      "hash": "a8f4fb0dc1f523a6",
+      "bytes": 55052,
+      "voiceKey": "female_historian",
+      "badge": "Felice Beato (1858)",
+      "updatedAt": "2026-12-12T21:49:00.983Z"
+    },
+    "lesson_10_sC": {
+      "hash": "b2b2d440e98b9110",
+      "bytes": 84716,
+      "voiceKey": "female_historian",
+      "badge": "The Azamgarh Rebel Proclamation…",
+      "updatedAt": "2026-12-12T21:49:01.720Z"
+    },
+    "lesson_10_sE": {
+      "hash": "cefa54df87964d71",
+      "bytes": 58604,
+      "voiceKey": "female_historian",
+      "badge": "Queen Victoria’s Proclamation to…",
+      "updatedAt": "2026-12-12T21:49:02.410Z"
+    },
+    "lesson_1_sA": {
+      "hash": "929e1d026ce7c9cd",
+      "bytes": 53996,
+      "voiceKey": "female_historian",
+      "badge": "The Carved \"Viking Raider\" Stone…",
+      "updatedAt": "2026-12-12T21:49:04.329Z"
+    },
+    "lesson_2_sC": {
+      "hash": "c1c6be4eab5ccecf",
+      "bytes": 65132,
+      "voiceKey": "female_historian",
+      "badge": "Great Domesday Book Folio for Yo…",
+      "updatedAt": "2026-12-12T21:49:05.952Z"
+    },
+    "lesson_2_sE": {
+      "hash": "d9ca8b420efb73d6",
+      "bytes": 64076,
+      "voiceKey": "female_historian",
+      "badge": "Clifford’s Tower Motte, York Castle",
+      "updatedAt": "2026-12-12T21:49:06.639Z"
+    },
+    "lesson_3_sA": {
+      "hash": "5ebfafe5dda87edf",
+      "bytes": 47564,
+      "voiceKey": "female_historian",
+      "badge": "Silver Short Cross Penny of Rich…",
+      "updatedAt": "2026-12-12T21:49:08.023Z"
+    },
+    "lesson_9_sD": {
+      "hash": "b5ad8d6e98e11519",
+      "bytes": 51404,
+      "voiceKey": "male_historian",
+      "badge": "Handwoven Dhaka Muslin Jamdani S…",
+      "updatedAt": "2026-12-12T21:49:30.429Z"
+    },
+    "lesson_9_sE": {
+      "hash": "098e8f8d0bc3e368",
+      "bytes": 54956,
+      "voiceKey": "male_historian",
+      "badge": "Bengal Presidency Silver Rupee S…",
+      "updatedAt": "2026-12-12T21:49:30.884Z"
+    },
+    "lesson_10_sB": {
+      "hash": "cce605c69839a6fb",
+      "bytes": 60140,
+      "voiceKey": "male_historian",
+      "badge": "Campaign Map",
+      "updatedAt": "2026-12-12T21:49:31.297Z"
+    },
+    "lesson_10_sD": {
+      "hash": "85ae3ef4a1ffe0e2",
+      "bytes": 47372,
+      "voiceKey": "male_historian",
+      "badge": "Distribution of Famine Relief at…",
+      "updatedAt": "2026-12-12T21:49:31.803Z"
+    },
+    "lesson_11_sB": {
+      "hash": "902d4597bf52c4c7",
+      "bytes": 52652,
+      "voiceKey": "male_historian",
+      "badge": "Hiram Maxim Seated at His Automa…",
+      "updatedAt": "2026-12-12T21:49:32.186Z"
+    },
+    "lesson_11_sD": {
+      "hash": "83b21bf0626be1d0",
+      "bytes": 53900,
+      "voiceKey": "male_historian",
+      "badge": "À Quand le Réveillon des Peuples…",
+      "updatedAt": "2026-12-12T21:49:32.587Z"
+    },
+    "lesson_12_sB": {
+      "hash": "6a5e3d4a146ce955",
+      "bytes": 53228,
+      "voiceKey": "male_historian",
+      "badge": "Illustrated London News Sketches…",
+      "updatedAt": "2026-12-12T21:49:32.987Z"
+    },
+    "lesson_12_sD": {
+      "hash": "48feec706d7cd25d",
+      "bytes": 44396,
+      "voiceKey": "male_historian",
+      "badge": "The Jewish Soup Kitchen",
+      "updatedAt": "2026-12-12T21:49:33.334Z"
+    },
+    "lesson_3_sC": {
+      "hash": "bf6f457c6df52ba2",
+      "bytes": 64844,
+      "voiceKey": "male_historian",
+      "badge": "Royal Great Seal of King John (c…",
+      "updatedAt": "2026-12-12T21:49:36.731Z"
+    },
+    "lesson_3_sD": {
+      "hash": "6a94d0fb4b703306",
+      "bytes": 54572,
+      "voiceKey": "male_historian",
+      "badge": "Gaelic Annals of Loch Cé on Engl…",
+      "updatedAt": "2026-12-12T21:49:37.121Z"
+    },
+    "lesson_3_sE": {
+      "hash": "e7a5cc65f4f3fc2a",
+      "bytes": 41708,
+      "voiceKey": "male_historian",
+      "badge": "Illumination of the Battle of Bo…",
+      "updatedAt": "2026-12-12T21:49:37.435Z"
+    },
+    "lesson_4_sB": {
+      "hash": "884e4c3fa85327ba",
+      "bytes": 50156,
+      "voiceKey": "male_historian",
+      "badge": "Joan of Arc Relieving Orléans (L…",
+      "updatedAt": "2026-12-12T21:49:37.778Z"
+    },
+    "lesson_4_sD": {
+      "hash": "99e9b8ed6e857a34",
+      "bytes": 44204,
+      "voiceKey": "male_historian",
+      "badge": "Northern European Merchant Cog T…",
+      "updatedAt": "2026-12-12T21:49:38.118Z"
+    },
+    "lesson_4_sE": {
+      "hash": "9df40eb1ead45532",
+      "bytes": 55148,
+      "voiceKey": "male_historian",
+      "badge": "Hoccleve’s Portrait of Geoffrey…",
+      "updatedAt": "2026-12-12T21:49:38.453Z"
+    },
+    "lesson_5_sD": {
+      "hash": "3f254ed250f27781",
+      "bytes": 49676,
+      "voiceKey": "male_historian",
+      "badge": "Olaudah Equiano (1789)",
+      "updatedAt": "2026-12-12T21:49:38.801Z"
+    },
+    "lesson_6_sB": {
+      "hash": "5192d9a221dae88e",
+      "bytes": 66572,
+      "voiceKey": "male_historian",
+      "badge": "Chief Powhatan Speaks to Captain…",
+      "updatedAt": "2026-12-12T21:49:39.157Z"
+    },
+    "lesson_6_sC": {
+      "hash": "0641a8c56ab1993b",
+      "bytes": 64076,
+      "voiceKey": "male_historian",
+      "badge": "Sir Walter Raleigh (1588 Portrait)",
+      "updatedAt": "2026-12-12T21:49:42.716Z"
+    },
+    "lesson_6_sD": {
+      "hash": "680420c5fc79e08f",
+      "bytes": 46604,
+      "voiceKey": "male_historian",
+      "badge": "The Virginia Planters Best Tobac…",
+      "updatedAt": "2026-12-12T21:49:43.062Z"
+    },
+    "lesson_7_sB": {
+      "hash": "64168b5627620552",
+      "bytes": 54284,
+      "voiceKey": "male_historian",
+      "badge": "Title Page of Thomas Paine",
+      "updatedAt": "2026-12-12T21:49:43.423Z"
+    },
+    "lesson_7_sD": {
+      "hash": "5f0ee1f4afae6e14",
+      "bytes": 61004,
+      "voiceKey": "male_historian",
+      "badge": "Lord Dunmore’s Emancipation Proc…",
+      "updatedAt": "2026-12-12T21:49:43.799Z"
+    },
+    "lesson_8_sB": {
+      "hash": "434c2052ad6e31b2",
+      "bytes": 47756,
+      "voiceKey": "male_historian",
+      "badge": "William Hogarth",
+      "updatedAt": "2026-12-12T21:49:44.133Z"
+    },
+    "lesson_8_sD": {
+      "hash": "73395df098a0df5d",
+      "bytes": 45356,
+      "voiceKey": "male_historian",
+      "badge": "Thomas Faed (1865)",
+      "updatedAt": "2026-12-12T21:49:44.448Z"
+    },
+    "lesson_9_sB": {
+      "hash": "efbb6b8879e5cfa1",
+      "bytes": 59468,
+      "voiceKey": "male_historian",
+      "badge": "Shah Alam Conveying the Grant of…",
+      "updatedAt": "2026-12-12T21:49:44.807Z"
+    },
+    "lesson_9_sC": {
+      "hash": "b8ee2c30fb40bea1",
+      "bytes": 58796,
+      "voiceKey": "male_historian",
+      "badge": "Edmund Burke Opening the Impeach…",
+      "updatedAt": "2026-12-12T21:49:45.173Z"
+    },
+    "lesson_1_sB": {
+      "hash": "fcb048d4b2c1dd3c",
+      "bytes": 65516,
+      "voiceKey": "male_historian",
+      "badge": "Treaty of Alfred and Guthrum (c886)",
+      "updatedAt": "2026-12-12T21:49:46.121Z"
+    },
+    "lesson_1_sC": {
+      "hash": "aec44f3cc72004e3",
+      "bytes": 61196,
+      "voiceKey": "male_historian",
+      "badge": "Ohthere of Hålogaland Tells Alfr…",
+      "updatedAt": "2026-12-12T21:49:46.479Z"
+    },
+    "lesson_1_sD": {
+      "hash": "a0d243c37b11c801",
+      "bytes": 59276,
+      "voiceKey": "male_historian",
+      "badge": "The Cuerdale Hoard",
+      "updatedAt": "2026-12-12T21:49:47.023Z"
+    },
+    "lesson_1_sE": {
+      "hash": "ab8925305c9b5f85",
+      "bytes": 64844,
+      "voiceKey": "male_historian",
+      "badge": "Asser’s Life of King Alfred (c893)",
+      "updatedAt": "2026-12-12T21:49:47.488Z"
+    },
+    "lesson_2_sA": {
+      "hash": "ce39821a7dd67219",
+      "bytes": 47852,
+      "voiceKey": "male_historian",
+      "badge": "Silver Penny of King Cnut",
+      "updatedAt": "2026-12-12T21:49:47.891Z"
+    },
+    "lesson_2_sB": {
+      "hash": "14a0b127ac4170ae",
+      "bytes": 58700,
+      "voiceKey": "male_historian",
+      "badge": "Encomium Emmae Reginae (c1041)",
+      "updatedAt": "2026-12-12T21:49:48.276Z"
+    },
+    "lesson_2_sD": {
+      "hash": "51163a78d428a2ec",
+      "bytes": 71468,
+      "voiceKey": "male_historian",
+      "badge": "Orderic Vitalis on Anglo-Norman…",
+      "updatedAt": "2026-12-12T21:49:48.666Z"
+    },
+    "lesson_3_sB": {
+      "hash": "afd8401535ae4d23",
+      "bytes": 57356,
+      "voiceKey": "male_historian",
+      "badge": "Gerald of Wales on the Invasion…",
+      "updatedAt": "2026-12-12T21:49:49.020Z"
+    },
+    "lesson_13_sOF": {
+      "hash": "cb316cf3e7aefff4",
+      "bytes": 47372,
+      "voiceKey": "male_historian",
+      "badge": "USMA / British Operational Map o…",
+      "updatedAt": "2026-12-12T21:50:16.484Z"
+    },
+    "lesson_13_sD": {
+      "hash": "882522e5b1ac1a99",
+      "bytes": 63692,
+      "voiceKey": "male_historian",
+      "badge": "Kwame Nkrumah’s Independence Mid…",
+      "updatedAt": "2026-12-12T21:50:16.912Z"
+    },
+    "lesson_14_sD": {
+      "hash": "35467a41d8141358",
+      "bytes": 63116,
+      "voiceKey": "male_historian",
+      "badge": "Sam King Recalls Arriving on Emp…",
+      "updatedAt": "2026-12-12T21:50:17.335Z"
+    },
+    "lesson_15_sD": {
+      "hash": "f178cbb609ce20b1",
+      "bytes": 54956,
+      "voiceKey": "male_historian",
+      "badge": "Windrush Square",
+      "updatedAt": "2026-12-12T21:50:17.693Z"
+    },
+    "lesson_16_sB": {
+      "hash": "f51af682b8ee3478",
+      "bytes": 58988,
+      "voiceKey": "male_historian",
+      "badge": "Displaced Polish Family Register…",
+      "updatedAt": "2026-12-12T21:50:18.220Z"
+    },
+    "lesson_16_sD": {
+      "hash": "4c4108e04d6adddd",
+      "bytes": 83276,
+      "voiceKey": "male_historian",
+      "badge": "Eurosceptic and Pro-European Arg…",
+      "updatedAt": "2026-12-12T21:50:18.721Z"
+    }
+  }
+}

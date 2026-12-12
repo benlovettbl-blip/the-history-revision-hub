@@ -107,11 +107,11 @@
       "updatedAt": "2026-12-05T18:54:21.586Z"
     },
     "lesson_12_sC": {
-      "hash": "365f2bc5eeedc021",
-      "bytes": 102188,
-      "voiceKey": "female_historian",
+      "hash": "15826b3643427e1c",
+      "bytes": 87980,
+      "voiceKey": "male_historian",
       "badge": "William Marshal’s Bristol Reissu…",
-      "updatedAt": "2026-12-05T18:54:22.516Z"
+      "updatedAt": "2026-12-12T22:11:23.069Z"
     },
     "lesson_7_sD": {
       "hash": "fd2ea5d7302c4eba",
@@ -268,11 +268,11 @@
       "updatedAt": "2026-12-05T18:55:18.690Z"
     },
     "lesson_12_sD": {
-      "hash": "0fe628ffacc63cbe",
-      "bytes": 99404,
-      "voiceKey": "male_historian",
+      "hash": "362c662283467685",
+      "bytes": 97196,
+      "voiceKey": "female_historian",
       "badge": "Contemporary Verse History of Wi…",
-      "updatedAt": "2026-12-05T18:55:19.981Z"
+      "updatedAt": "2026-12-12T22:19:09.517Z"
     }
   }
 }

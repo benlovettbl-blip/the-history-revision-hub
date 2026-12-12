@@ -1,0 +1,2239 @@
+{
+  "unitId": "us_civil_rights",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "l1_jim_crow_brown_till",
+      "num": "01",
+      "shortTitle": "Jim Crow, Brown & Emmett Till",
+      "takeaway": "Between 1954 and 1955, court rulings outlawed school segregation on paper while White Citizens’ Councils and Emmett Till’s 67-minute acquittal proved mass action was essential.",
+      "cover": {
+        "title": "Why was segregation so hard to break, and why did 1954–55 spark mass anger?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why was segregation so hard to break, and why did 1954–55 spark mass anger?",
+        "hookSub": "Step inside segregated Southern towns in 1954 to uncover why Supreme Court wins clashed with Emmett Till’s brutal murder in Mississippi.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Segregated cinema stairs in Belzoni, Mississippi (FSA / Library of Congress, Public Domain).",
+        "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 1",
+          "date": "c. 1954",
+          "kicker": "JIM CROW LAWS & EVERYDAY FEAR (C. 1954)",
+          "num": "17 STATES",
+          "sub": "How did Jim Crow laws keep Black citizens powerless?",
+          "tone": "blue",
+          "bullets": [
+            "Southern state lawmakers & police",
+            "Separate schools, literacy tests, and mob fear"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 2",
+          "date": "17 May 1954",
+          "kicker": "BROWN V. BOARD OF EDUCATION (MAY 1954)",
+          "num": "9–0 VOTE",
+          "sub": "Why was Brown v. Board a major win—yet slow to work?",
+          "tone": "gold",
+          "bullets": [
+            "Thurgood Marshall & Earl Warren",
+            "NAACP courtroom victory met \"deliberate speed\" delay"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 3",
+          "date": "1954–1956",
+          "kicker": "WHITE CITIZENS’ COUNCILS & POLITICAL DEFIANCE ",
+          "num": "101 SIGNERS",
+          "sub": "How did White Citizens’ Councils and lawmakers fight back in 1956?",
+          "tone": "blue",
+          "bullets": [
+            "White Citizens’ Councils & 101 politicians",
+            "Economic threats, Ku Klux Klan terror, and Southern Manifesto"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 4",
+          "date": "Aug–Sept 1955",
+          "kicker": "THE MURDER OF EMMETT TILL (AUGUST 1955)",
+          "num": "67 MINS",
+          "sub": "How did Emmett Till’s murder and trial expose Southern injustice?",
+          "tone": "gold",
+          "bullets": [
+            "Emmett Till & Mamie Till-Mobley",
+            "Open-casket funeral and all-white jury acquittal"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 5",
+          "date": "Late 1955",
+          "kicker": "WHY 1954–1955 MARKED A TURNING POINT",
+          "num": "MASS ANGER",
+          "sub": "Why did 1955 prove that courtrooms were not enough?",
+          "tone": "blue",
+          "bullets": [
+            "Young Black Americans & NAACP members",
+            "Local white juries, police, and governors broke federal law"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Verdict",
+          "date": "1954–1955",
+          "kicker": "ENQUIRY TAKEAWAY",
+          "num": "Enquiry 1",
+          "sub": "Between 1954 and 1955, court rulings outlawed school segregation on paper while White Citizens’ Councils and Emmett Till’s 67-minute acquittal proved mass action was essential.",
+          "tone": "red",
+          "bullets": [
+            "Separate Schools Outlawed",
+            "White Resistance Rises"
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Belzoni, Mississippi (1954)",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
+          "caption": "Segregated cinema entrance in Belzoni, Mississippi.",
+          "sourceTag": "JIM CROW SOUTH · 1954",
+          "sourceMeta": "17 states separated public life",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.25,
+          "text": "Enquiry 1 opens in 1954 across seventeen Southern states. Why was segregation so hard to break, and why did 1954 to 1955 spark mass anger?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Oklahoma Water Cooler",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt1/usa_l01_b1_colored_water_cooler_oklahoma_1939.jpg",
+          "caption": "Russell Lee photograph of a segregated terminal water cooler (1939).",
+          "sourceTag": "CLOSE EYE · SEPARATE BUT UNEQUAL",
+          "sourceMeta": "Worn schools vs fair cash",
+          "graphicIdx": 0,
+          "scale": 1.35,
+          "originX": 62,
+          "originY": 55,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "White lawmakers called separate facilities equal. In reality, Black schools received worn textbooks, fewer buses, and weak funding while signs marked daily life."
+        },
+        {
+          "id": "b2",
+          "label": "3. Loss of the Vote",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/units/usa/assets/sources/colored-waiting-room-sign.jpg",
+          "caption": "Permanent COLORED WAITING ROOM railway sign.",
+          "sourceTag": "NO BALLOT, NO JURIES",
+          "sourceMeta": "Literacy tests & poll taxes",
+          "graphicIdx": 0,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Behind daily separation stood total loss of voting rights. Rigged reading tests and cash poll taxes barred Black adults from ballots, juries, and sheriff elections."
+        },
+        {
+          "id": "b3",
+          "label": "4. Thurgood Marshall Wins Brown",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt1/usa_l02_b1_brown_ii_deliberate_speed_nara.jpg",
+          "caption": "Original US Supreme Court decree in Brown II (May 1955).",
+          "sourceTag": "17 MAY 1954 · BROWN v. BOARD",
+          "sourceMeta": "Unanimous 9–0 Supreme Court ban",
+          "graphicIdx": 1,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "NAACP lawyer Thurgood Marshall fought for nine-year-old Linda Brown of Topeka. On 17 May 1954, Chief Justice Earl Warren ruled separate schools were never equal."
+        },
+        {
+          "id": "b4",
+          "label": "5. The \"Deliberate Speed\" Delay",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt1/usa_l02_b1_brown_ii_deliberate_speed_nara.jpg",
+          "caption": "Brown II order signed E.W. by Chief Justice Warren.",
+          "sourceTag": "BROWN II · MAY 1955",
+          "sourceMeta": "Zero deadline let states stall",
+          "graphicIdx": 1,
+          "scale": 1.5,
+          "originX": 48,
+          "originY": 60,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Families hoped mixed classrooms would open that autumn. Instead, Brown II set no firm closing date—telling judges to act with all deliberate speed while governors stalled."
+        },
+        {
+          "id": "b5",
+          "label": "6. Councils & Southern Manifesto",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt1/usa_l01_b3_naacp_leaders_poster_1956.jpg",
+          "caption": "NAACP 1956 protest poster against Southern terror.",
+          "sourceTag": "BACKLASH · 1954–1956",
+          "sourceMeta": "101 politicians signed Manifesto",
+          "graphicIdx": 2,
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "White Citizens Councils sacked Black workers and blocked loans, while Klan bombs hit churches. In 1956, 101 politicians signed the Southern Manifesto while Eisenhower stayed quiet."
+        },
+        {
+          "id": "b6",
+          "label": "7. Emmett Till in Mississippi",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt1/usa_l04_b1_mamie_till_funeral_burr_oak_1955.jpg",
+          "caption": "Mamie Till-Mobley grieving beside family at Emmett Till’s funeral (Sept 1955).",
+          "sourceTag": "AUGUST 1955 · SUMNER TRIAL",
+          "sourceMeta": "Chicago boy visiting relatives",
+          "graphicIdx": 3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "In August 1955, fourteen-year-old Emmett Till left Chicago to visit Mississippi. Two white men, Roy Bryant and J. W. Milam, kidnapped the boy at night and killed him."
+        },
+        {
+          "id": "b7",
+          "label": "8. Mamie Till’s Open Casket",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt1/usa_l04_b1_mamie_till_funeral_burr_oak_1955.jpg",
+          "caption": "Over 50,000 mourners filed past Emmett Till’s casket in Chicago.",
+          "sourceTag": "OPEN CASKET · WORLD WITNESS",
+          "sourceMeta": "Jet magazine printed the truth",
+          "graphicIdx": 3,
+          "scale": 1.38,
+          "originX": 48,
+          "originY": 38,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "His mother Mamie Till-Mobley refused to hide his battered face. Crowds filed past his open casket in Chicago, and Jet magazine printed photographs worldwide."
+        },
+        {
+          "id": "b8",
+          "label": "9. Sixty-Seven Minutes",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt1/usa_l01_b3_naacp_leaders_poster_1956.jpg",
+          "caption": "NAACP poster naming Emmett Till among four 1955 murder victims.",
+          "sourceTag": "SUMNER COURT · 67 MINUTES",
+          "sourceMeta": "Mose Wright pointed at killers",
+          "graphicIdx": 3,
+          "scale": 1.45,
+          "originX": 52,
+          "originY": 54,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Great-uncle Mose Wright pointed directly at both killers in court. Even so, an all-white Mississippi jury freed Roy Bryant and J. W. Milam in sixty-seven minutes."
+        },
+        {
+          "id": "b9",
+          "label": "10. Why Courts Were Not Enough",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
+          "caption": "Ten weeks after Till’s trial, Montgomery riders began their boycott.",
+          "sourceTag": "TURNING POINT · LATE 1955",
+          "sourceMeta": "Ordinary citizens prepare to march",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 1.8,
+          "text": "Courts had failed to shield a child from local juries and police. Young Americans vowed never to bow quietly—and ten weeks later Montgomery riders acted."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which 1954 Supreme Court ruling outlawed segregated public schools?",
+          "opts": [
+            "Plessy v. Ferguson",
+            "Brown v. Board",
+            "Browder v. Gayle"
+          ],
+          "ans": 1,
+          "fb": "Brown v. Board of Education (17 May 1954) declared separate public schools unequal."
+        },
+        {
+          "q": "Who led the NAACP legal team in Brown v. Board?",
+          "opts": [
+            "Thurgood Marshall",
+            "Mose Wright",
+            "Orval Faubus"
+          ],
+          "ans": 0,
+          "fb": "Thurgood Marshall argued the case before Chief Justice Earl Warren’s Supreme Court."
+        },
+        {
+          "q": "What 1955 wording let Southern states stall school integration?",
+          "opts": [
+            "With all deliberate speed",
+            "One man, one vote",
+            "By any means necessary"
+          ],
+          "ans": 0,
+          "fb": "Brown II told local courts to integrate \"with all deliberate speed\", setting no fixed deadline."
+        }
+      ]
+    },
+    {
+      "lessonId": "l2_montgomery_little_rock",
+      "num": "02",
+      "shortTitle": "Montgomery & Little Rock Nine",
+      "takeaway": "In Montgomery (1955–56) and Little Rock (1957), disciplined Black women, carpool drivers, and nine teenagers proved sustained economic pressure and televised crisis could force federal action.",
+      "cover": {
+        "title": "How did a city bus boycott and nine teenagers force Washington to intervene?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did a city bus boycott and nine teenagers force Washington to intervene?",
+        "hookSub": "Discover how Jo Ann Robinson’s 52,000 flyers, 381 days of empty buses, and nine Arkansas teenagers pushed a hesitant president to intervene.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Central High School in Little Rock, Arkansas (Library of Congress, Public Domain).",
+        "image": "/images/usa/kt1/usa_l02_banner_central_high_little_rock_loc.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 1",
+          "date": "1–4 Dec 1955",
+          "kicker": "ROSA PARKS & JO ANN ROBINSON’S OVERNIGHT PLAN ",
+          "num": "52,000 FLYERS",
+          "sub": "Why did Rosa Parks’s arrest spark an instant boycott on 5 December?",
+          "tone": "blue",
+          "bullets": [
+            "Rosa Parks & Jo Ann Robinson",
+            "Trained NAACP activist + 52,000 mimeographed flyers"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 2",
+          "date": "Dec 1955–Dec 1956",
+          "kicker": "CARPOOLS, ENDURANCE & BROWDER V. GAYLE (1955–1",
+          "num": "381 DAYS",
+          "sub": "How did Montgomery’s Black community sustain the boycott for 381 days?",
+          "tone": "gold",
+          "bullets": [
+            "MIA, volunteer drivers & 40,000 walkers",
+            "300-car carpool network + federal Browder v. Gayle win"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 3",
+          "date": "2–4 Sept 1957",
+          "kicker": "GOVERNOR FAUBUS BLOCKS THE LITTLE ROCK NINE (S",
+          "num": "9 STUDENTS",
+          "sub": "How did Governor Orval Faubus defy the federal court in Little Rock?",
+          "tone": "blue",
+          "bullets": [
+            "Orval Faubus & Elizabeth Eckford",
+            "Arkansas National Guard + screaming white mob on TV"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 4",
+          "date": "24–25 Sept 1957",
+          "kicker": "EISENHOWER SENDS THE 101ST AIRBORNE (24 SEPT 1",
+          "num": "1,000 TROOPS",
+          "sub": "Why did President Eisenhower send the 101st Airborne to Central High?",
+          "tone": "gold",
+          "bullets": [
+            "President Eisenhower & 101st Airborne",
+            "Mob violence forced Eisenhower to federalise Guard & send 1,000 troops"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 5",
+          "date": "1957–1958",
+          "kicker": "WHAT MONTGOMERY & LITTLE ROCK PROVED (1955–195",
+          "num": "CIVIC PRESSURE",
+          "sub": "What did Montgomery and Little Rock show about forcing a president to act?",
+          "tone": "blue",
+          "bullets": [
+            "Ernest Green, Minnijean Brown & US Congress",
+            "Mass boycotts & crisis TV forced federal action despite local shutdowns"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Verdict",
+          "date": "1955–1957",
+          "kicker": "ENQUIRY TAKEAWAY",
+          "num": "Enquiry 2",
+          "sub": "In Montgomery (1955–56) and Little Rock (1957), disciplined Black women, carpool drivers, and nine teenagers proved sustained economic pressure and televised crisis could force federal action.",
+          "tone": "red",
+          "bullets": [
+            "52,000 Flyers Overnight",
+            "381-Day Carpools"
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Montgomery & Arkansas (1955–57)",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt1/usa_l02_banner_central_high_little_rock_loc.jpg",
+          "caption": "Little Rock Central High School building.",
+          "sourceTag": "ENQUIRY 2 · 1955–1957",
+          "sourceMeta": "Two turning points in two states",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.25,
+          "text": "Enquiry 2 asks how a city bus boycott in Montgomery and nine teenagers in Arkansas forced Washington leaders to step in."
+        },
+        {
+          "id": "b1",
+          "label": "2. Rosa Parks on Bus 2857",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt1/usa_l03_rosa_parks_bus_diagram_nara_1955.jpg",
+          "caption": "Federal court diagram Exhibit A showing Rosa Parks in Row 5.",
+          "sourceTag": "1 DECEMBER 1955 · ROW 5",
+          "sourceMeta": "Trained NAACP branch secretary",
+          "graphicIdx": 0,
+          "scale": 1.4,
+          "originX": 52,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "On 1 December 1955, seamstress Rosa Parks kept her seat in Bus 2857’s middle section. She was no accidental rebel, but a trained NAACP branch worker."
+        },
+        {
+          "id": "b2",
+          "label": "3. 52,000 Flyers Overnight",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+          "caption": "MIA boycott pamphlet distributed across Montgomery.",
+          "sourceTag": "WOMEN’S POLITICAL COUNCIL",
+          "sourceMeta": "Jo Ann Robinson acted overnight",
+          "graphicIdx": 0,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Behind the scenes, Black women had prepared for months. That night, Jo Ann Robinson and college teachers printed 52,000 leaflets urging riders off buses on Monday."
+        },
+        {
+          "id": "b3",
+          "label": "4. 300 Carpool Cars for 381 Days",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt1/usa_l03_b0_rosa_parks_ed_nixon_trial_1955.jpg",
+          "caption": "Rosa Parks and E. D. Nixon arriving at Montgomery court (1955).",
+          "sourceTag": "MIA & CARPOOL SYSTEM",
+          "sourceMeta": "90% of Black riders walked",
+          "graphicIdx": 1,
+          "scale": 1.2,
+          "originX": 48,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Ninety per cent of Black commuters stayed off buses, starving the bus firm of cash. Young pastor Martin Luther King Jr. spoke for the MIA while churches ran 300 carpool cars."
+        },
+        {
+          "id": "b4",
+          "label": "5. Browder v. Gayle Breaks Buses",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt1/usa_l03_b3_mlk_coretta_montgomery_court_1956.jpg",
+          "caption": "Dr King and Coretta Scott King outside court in Montgomery (1956).",
+          "sourceTag": "DEC 1956 · BROWDER v. GAYLE",
+          "sourceMeta": "381-day stamina defeated arrests",
+          "graphicIdx": 1,
+          "scale": 1.18,
+          "originX": 52,
+          "originY": 40,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "White attackers bombed King’s porch and arrested eighty-nine boycott leaders. Even so, walkers held out for 381 days until Browder v. Gayle opened mixed buses on 21 December 1956."
+        },
+        {
+          "id": "b5",
+          "label": "6. Governor Faubus Bars Nine Teens",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt1/usa_l02_banner_central_high_little_rock_loc.jpg",
+          "caption": "Central High School in Little Rock, Arkansas.",
+          "sourceTag": "SEPTEMBER 1957 · LITTLE ROCK NINE",
+          "sourceMeta": "National Guard surrounded gates",
+          "graphicIdx": 2,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "In September 1957, nine Black teens enrolled at Central High in Little Rock. Seeking white votes, Governor Orval Faubus deployed Arkansas National Guardsmen to bar them."
+        },
+        {
+          "id": "b6",
+          "label": "7. Elizabeth Eckford & Global TV",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt1/usa_l02_b2_eisenhower_faubus_newport_1957.jpg",
+          "caption": "President Eisenhower meeting Governor Faubus during the stalemate.",
+          "sourceTag": "4 SEPTEMBER 1957 · COLD WAR SHAME",
+          "sourceMeta": "Mob screamed at 15-year-old",
+          "graphicIdx": 2,
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Fifteen-year-old Elizabeth Eckford missed a phone warning and walked calmly past bayonets and screaming crowds alone—handing Soviet newspapers an easy taunt worldwide."
+        },
+        {
+          "id": "b7",
+          "label": "8. Eisenhower Sends 101st Airborne",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+          "caption": "US paratroopers flanking Little Rock teenagers outside Central High.",
+          "sourceTag": "25 SEPT 1957 · 1,000 PARATROOPERS",
+          "sourceMeta": "Federal command protected courts",
+          "graphicIdx": 3,
+          "scale": 1.15,
+          "originX": 48,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "When mobs beat Black journalists on 23 September, President Eisenhower sent 1,000 soldiers of the 101st Airborne to guard the Little Rock Nine through school doors."
+        },
+        {
+          "id": "b8",
+          "label": "9. Ernest Green & The Lost Year",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+          "caption": "Escorted entry along Little Rock Central High steps.",
+          "sourceTag": "MAY 1958 · HARSH ENDURANCE",
+          "sourceMeta": "City closed schools for one year",
+          "graphicIdx": 4,
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Inside school, white teens kicked and bullied the nine pupils daily. Ernest Green became Central High’s first Black graduate in May 1958 before Faubus closed every school for a year."
+        },
+        {
+          "id": "b9",
+          "label": "10. Boycotts Plus Television Cameras",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt1/usa_l03_b3_mlk_coretta_montgomery_court_1956.jpg",
+          "caption": "Twin levers of economic pressure and public shame forced Washington to act.",
+          "sourceTag": "TURNING POINT · TWO LEVERS",
+          "sourceMeta": "Economic pain + Cold War prestige",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 1.8,
+          "text": "Montgomery hit white bus profits directly, while Little Rock’s cameras shamed the White House globally—proving presidents moved fastest when local action forced a crisis."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who organised 52,000 flyers overnight to start the Montgomery Bus Boycott?",
+          "opts": [
+            "Jo Ann Robinson",
+            "Mamie Till-Mobley",
+            "Daisy Bates"
+          ],
+          "ans": 0,
+          "fb": "Jo Ann Robinson and the Women’s Political Council printed 52,000 flyers on 2 December 1955."
+        },
+        {
+          "q": "Which court ruling outlawed segregated buses in Montgomery in 1956?",
+          "opts": [
+            "Brown v. Board",
+            "Browder v. Gayle",
+            "Plessy v. Ferguson"
+          ],
+          "ans": 1,
+          "fb": "Browder v. Gayle (1956) declared segregated Montgomery city buses unconstitutional."
+        },
+        {
+          "q": "Which Arkansas governor used the National Guard to block the Little Rock Nine?",
+          "opts": [
+            "Orval Faubus",
+            "Bull Connor",
+            "Earl Warren"
+          ],
+          "ans": 0,
+          "fb": "Governor Orval Faubus barred the nine teenagers until Eisenhower stepped in."
+        }
+      ]
+    },
+    {
+      "lessonId": "l3_sit_ins_freedom_rides",
+      "num": "03",
+      "shortTitle": "Sit-Ins & Freedom Rides",
+      "takeaway": "Between 1960 and 1961, student sit-ins, Ella Baker’s SNCC, and interracial Freedom Riders replaced slow court appeals with fearless direct action that forced a federal terminal ban.",
+      "cover": {
+        "title": "Why did students and young activists transform the pace of civil rights protest?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did students and young activists transform the pace of civil rights protest?",
+        "hookSub": "Follow four freshmen at a Greensboro lunch counter as student sit-ins, Ella Baker’s SNCC, and Alabama Freedom Rides force a 1961 federal ban.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Historic F. W. Woolworth Co. facade in Greensboro, North Carolina (Public Domain).",
+        "image": "/images/upgraded/gcse-p3/usa_l05_banner_woolworth_greensboro_facade.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 1",
+          "date": "Feb–May 1960",
+          "kicker": "THE GREENSBORO FOUR & NASHVILLE SIT-INS (FEB–M",
+          "num": "55 CITIES",
+          "sub": "Why did four students in Greensboro trigger sit-ins across 55 cities?",
+          "tone": "blue",
+          "bullets": [
+            "Greensboro Four & Diane Nash",
+            "Polite lunch-counter protests + disciplined Nashville training"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 2",
+          "date": "15–17 Apr 1960",
+          "kicker": "ELLA BAKER & THE FOUNDING OF SNCC (APRIL 1960)",
+          "num": "EASTER 1960",
+          "sub": "Why did Ella Baker encourage students to build SNCC independently?",
+          "tone": "gold",
+          "bullets": [
+            "Ella Baker & student leaders",
+            "Raleigh conference built grassroots youth democracy"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 3",
+          "date": "4–14 May 1961",
+          "kicker": "THE FREEDOM RIDES & ANNISTON FIREBOMBING (MAY ",
+          "num": "14 MAY 1961",
+          "sub": "Why did CORE send interracial Freedom Riders to test Southern bus terminals?",
+          "tone": "blue",
+          "bullets": [
+            "James Farmer & Freedom Riders",
+            "Testing federal station bans met KKK firebombs in Anniston"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 4",
+          "date": "May–Aug 1961",
+          "kicker": "FILLING THE JAILS & PARCHMAN FARM (SUMMER 1961",
+          "num": "300+ JAILED",
+          "sub": "How did SNCC riders turn Alabama beatings into a national crisis?",
+          "tone": "gold",
+          "bullets": [
+            "Diane Nash, John Lewis & 300+ riders",
+            "Refused to halt; \"Jail, No Bail\" flooded Mississippi prisons"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 5",
+          "date": "Sept–Nov 1961",
+          "kicker": "THE ICC BAN & YOUTH TRANSFORMATION (SEPT 1961)",
+          "num": "1 NOV 1961",
+          "sub": "How did youth tactics change the speed of civil rights reform by late 1961?",
+          "tone": "blue",
+          "bullets": [
+            "Interstate Commerce Commission & SNCC",
+            "Sept 1961 ICC ban + bold direct action replaced slow lawsuits"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Verdict",
+          "date": "1960–1961",
+          "kicker": "ENQUIRY TAKEAWAY",
+          "num": "Enquiry 3",
+          "sub": "Between 1960 and 1961, student sit-ins, Ella Baker’s SNCC, and interracial Freedom Riders replaced slow court appeals with fearless direct action that forced a federal terminal ban.",
+          "tone": "red",
+          "bullets": [
+            "55 Cities Sit In",
+            "Ella Baker Guides SNCC"
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Student Direct Action (1960–61)",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/upgraded/gcse-p3/usa_l05_banner_woolworth_greensboro_facade.jpg",
+          "caption": "F. W. Woolworth store in Greensboro, North Carolina.",
+          "sourceTag": "ENQUIRY 3 · 1960–1961",
+          "sourceMeta": "Students took charge of the pace",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.25,
+          "text": "Enquiry 3 traces how college students in 1960 and 1961 moved civil rights out of slow courts into restaurants and interstate buses."
+        },
+        {
+          "id": "b1",
+          "label": "2. The Greensboro Four Sit Down",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/units/usa/assets/sources/greensboro_four_1960.jpg",
+          "caption": "Four A&T freshmen leaving Woolworth’s after their February 1960 sit-in.",
+          "sourceTag": "1 FEBRUARY 1960 · WOOLWORTH’S",
+          "sourceMeta": "Neatly dressed in suits & ties",
+          "graphicIdx": 0,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "On 1 February 1960, four Black college freshmen sat politely at Woolworth’s whites-only counter in Greensboro and stayed calmly until closing time."
+        },
+        {
+          "id": "b2",
+          "label": "3. Fifty Cities in Two Months",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+          "caption": "Students seated calmly reading books at Durham Woolworth’s, Feb 1960.",
+          "sourceTag": "SPRING 1960 · 50,000 MARCHERS",
+          "sourceMeta": "Polite calm defeated white abuse",
+          "graphicIdx": 0,
+          "scale": 1.28,
+          "originX": 48,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Sit-ins raced across fifty-five Southern cities as fifty thousand young people joined. Smart dress and calm study exposed white cruelty without hitting back."
+        },
+        {
+          "id": "b3",
+          "label": "4. Diane Nash Breaks Nashville",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+          "caption": "Strict non-violent rules held even when abused at counters.",
+          "sourceTag": "NASHVILLE · MAY 1960 VICTORY",
+          "sourceMeta": "Downtown stores served Black diners",
+          "graphicIdx": 0,
+          "scale": 1.4,
+          "originX": 72,
+          "originY": 55,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "In Nashville, leader Diane Nash trained volunteers never to strike back or curse. Facing boycotts and press pressure, downtown lunch counters opened in May 1960."
+        },
+        {
+          "id": "b4",
+          "label": "5. Ella Baker Founds SNCC",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/units/usa/assets/sources/greensboro_four_1960.jpg",
+          "caption": "Students gathered at Shaw University in Raleigh at Easter 1960.",
+          "sourceTag": "EASTER 1960 · SHAW UNIVERSITY",
+          "sourceMeta": "Group rule over one leader",
+          "graphicIdx": 1,
+          "scale": 1.22,
+          "originX": 48,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Veteran organiser Ella Baker gathered two hundred student leaders in Raleigh. She urged them to build SNCC independently rather than obeying older pastors."
+        },
+        {
+          "id": "b5",
+          "label": "6. CORE Sends Freedom Riders",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/units/usa/assets/sources/freedom_riders_anniston_nps_1961.jpg",
+          "caption": "CORE Greyhound bus burning outside Anniston, Alabama (14 May 1961).",
+          "sourceTag": "MAY 1961 · INTERSTATE BUSES",
+          "sourceMeta": "Testing ignored court rulings",
+          "graphicIdx": 2,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Southern states ignored Supreme Court orders banning bus depot separation. In May 1961, CORE leader James Farmer sent thirteen Black and white Freedom Riders south from Washington."
+        },
+        {
+          "id": "b6",
+          "label": "7. Firebomb in Anniston",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/units/usa/assets/sources/freedom_riders_anniston_nps_1961.jpg",
+          "caption": "Thick smoke pouring from the firebombed Greyhound bus, Mother’s Day 1961.",
+          "sourceTag": "14 MAY 1961 · KLAN MOB",
+          "sourceMeta": "Birmingham police stood aside",
+          "graphicIdx": 2,
+          "scale": 1.4,
+          "originX": 48,
+          "originY": 52,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Outside Anniston on Mother’s Day, Klansmen slashed tyres and threw a firebomb inside. As passengers stumbled out choking, mobs beat them while Birmingham police stepped back."
+        },
+        {
+          "id": "b7",
+          "label": "8. Diane Nash Keeps Buses Rolling",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/upgraded/gcse-p3/usa_l05_banner_woolworth_greensboro_facade.jpg",
+          "caption": "Nashville SNCC students stepped straight onto Southern buses.",
+          "sourceTag": "REINFORCEMENTS FROM NASHVILLE",
+          "sourceMeta": "Never let violence win",
+          "graphicIdx": 3,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Pro-ban politicians thought firebombs would halt the rides. Diane Nash refused to let mob terror destroy non-violence, sending fresh SNCC riders straight into Alabama."
+        },
+        {
+          "id": "b8",
+          "label": "9. Jail, No Bail at Parchman Farm",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+          "caption": "Over 300 activists crowded Mississippi prison cells.",
+          "sourceTag": "SUMMER 1961 · JACKSON, MS",
+          "sourceMeta": "Global summit pressure on Kennedy",
+          "graphicIdx": 3,
+          "scale": 1.32,
+          "originX": 45,
+          "originY": 45,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Fearing Cold War shame before a Vienna summit, Robert Kennedy pushed Alabama for guards. Yet Mississippi jailed over three hundred riders choosing Jail, No Bail at Parchman Farm."
+        },
+        {
+          "id": "b9",
+          "label": "10. Strict ICC Ban Takes Effect",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/upgraded/gcse-p3/usa_l05_banner_woolworth_greensboro_facade.jpg",
+          "caption": "From 1 November 1961, interstate terminals tore down signs.",
+          "sourceTag": "SEPTEMBER 1961 · ICC RULING",
+          "sourceMeta": "Youth action set Birmingham’s blueprint",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 1.8,
+          "text": "Pushed by Robert Kennedy, federal regulators forced every bus and rail depot to strip White and Colored signs by 1 November—proving student direct action worked fast."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Where did four Black students launch the famous February 1960 sit-in?",
+          "opts": [
+            "Greensboro, North Carolina",
+            "Montgomery, Alabama",
+            "Selma, Alabama"
+          ],
+          "ans": 0,
+          "fb": "Four A&T freshmen sat at Woolworth’s counter in Greensboro on 1 February 1960."
+        },
+        {
+          "q": "Who helped sit-in students found SNCC as an independent youth group in April 1960?",
+          "opts": [
+            "Ella Baker",
+            "Rosa Parks",
+            "Mamie Till-Mobley"
+          ],
+          "ans": 0,
+          "fb": "Ella Baker urged students at Shaw University to run SNCC without relying on older ministers."
+        },
+        {
+          "q": "Which group launched the May 1961 Freedom Rides from Washington D.C.?",
+          "opts": [
+            "CORE",
+            "KKK",
+            "MIA"
+          ],
+          "ans": 0,
+          "fb": "CORE director James Farmer launched the interracial 1961 Freedom Rides."
+        }
+      ]
+    },
+    {
+      "lessonId": "l4_birmingham_march_washington",
+      "num": "04",
+      "shortTitle": "Birmingham & March on Washington",
+      "takeaway": "From Birmingham’s Children’s Crusade and 250,000 marchers in Washington to the tragedy of the 16th Street bombing, 1963’s moral crisis enabled the landmark 1964 Civil Rights Act.",
+      "cover": {
+        "title": "How did children, television, and 250,000 marchers force a federal Civil Rights Bill?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did children, television, and 250,000 marchers force a federal Civil Rights Bill?",
+        "hookSub": "Witness how Project C, Birmingham schoolchildren, 250,000 Washington marchers, and grief forged the landmark 1964 Civil Rights Act.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Civil rights leaders linking arms during the March on Washington, 28 August 1963 (NARA, Public Domain).",
+        "image": "/images/usa_march_on_washington_leaders.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 1",
+          "date": "Apr 1963",
+          "kicker": "WHY BIRMINGHAM & \"LETTER FROM BIRMINGHAM JAIL\"",
+          "num": "18 BOMBS",
+          "sub": "Why did civil rights leaders target Birmingham, and what did King defend in jail?",
+          "tone": "blue",
+          "bullets": [
+            "Fred Shuttlesworth & Martin Luther King Jr.",
+            "Bombed city + Bull Connor provocation + Jail Letter"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 2",
+          "date": "2–7 May 1963",
+          "kicker": "THE CHILDREN’S CRUSADE & TELEVISION SHOCK (MAY",
+          "num": "1,000+ JAILED",
+          "sub": "How did the Children’s Crusade turn Bull Connor’s crackdown into victory?",
+          "tone": "gold",
+          "bullets": [
+            "James Bevel, school pupils & Bull Connor",
+            "Over 1,000 pupils marched; police dogs & fire hoses shocked JFK"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 3",
+          "date": "11–12 June 1963",
+          "kicker": "KENNEDY CALLS CIVIL RIGHTS A MORAL ISSUE (JUNE",
+          "num": "11 JUNE 1963",
+          "sub": "Why did President Kennedy finally propose a strong Civil Rights Bill in June 1963?",
+          "tone": "blue",
+          "bullets": [
+            "President Kennedy & Medgar Evers",
+            "Birmingham shock + Wallace standoff + Medgar Evers’s murder"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 4",
+          "date": "28 Aug 1963",
+          "kicker": "THE MARCH ON WASHINGTON FOR JOBS AND FREEDOM (",
+          "num": "250,000 PEOPLE",
+          "sub": "Why did 250,000 marchers gather at the Lincoln Memorial in August 1963?",
+          "tone": "gold",
+          "bullets": [
+            "A. Philip Randolph, Bayard Rustin & 250,000 marchers",
+            "Unified coalition demanded Civil Rights Bill + fair wages"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 5",
+          "date": "Sept 1963–July 1964",
+          "kicker": "BIRMINGHAM BOMBING & PASSING THE 1964 CIVIL RI",
+          "num": "2 JULY 1964",
+          "sub": "How did 1963 tragedy and Johnson turn a bill into law?",
+          "tone": "blue",
+          "bullets": [
+            "Four Birmingham girls, JFK & Lyndon Johnson",
+            "16th Street bombing + JFK’s assassination + LBJ’s July 1964 Act"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Verdict",
+          "date": "1963",
+          "kicker": "ENQUIRY TAKEAWAY",
+          "num": "Enquiry 4",
+          "sub": "From Birmingham’s Children’s Crusade and 250,000 marchers in Washington to the tragedy of the 16th Street bombing, 1963’s moral crisis enabled the landmark 1964 Civil Rights Act.",
+          "tone": "red",
+          "bullets": [
+            "Project C & Jail Letter",
+            "Children’s Crusade TV"
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Birmingham & Washington (1963)",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa_march_on_washington_leaders.jpg",
+          "caption": "March on Washington leaders walking together in August 1963.",
+          "sourceTag": "ENQUIRY 4 · 1963",
+          "sourceMeta": "Year of crisis & turning point",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.25,
+          "text": "Enquiry 4 investigates how schoolchildren in Birmingham, television cameras, and 250,000 Washington marchers forced a federal Civil Rights Act."
+        },
+        {
+          "id": "b1",
+          "label": "2. Bombingham & Bull Connor",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+          "caption": "Kelly Ingram Park clash between officers and protesters in May 1963.",
+          "sourceTag": "APRIL 1963 · PROJECT C",
+          "sourceMeta": "18 bombings in 6 years",
+          "graphicIdx": 0,
+          "scale": 1.2,
+          "originX": 46,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Nicknamed Bombingham after eighteen bombings, Birmingham became Project C’s target. Local pastor Fred Shuttlesworth and Martin Luther King Jr. tested brutal police chief Bull Connor."
+        },
+        {
+          "id": "b2",
+          "label": "3. Letter From Birmingham Jail",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa_march_on_washington_leaders.jpg",
+          "caption": "King wrote his famous reply on newspaper scraps from jail.",
+          "sourceTag": "16 APRIL 1963 · WAIT MEANS NEVER",
+          "sourceMeta": "Answered moderate white clergy",
+          "graphicIdx": 0,
+          "scale": 1.25,
+          "originX": 52,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Locked in jail on Good Friday, King answered eight local white priests begging protesters to wait. Justice too long delayed is justice denied, King warned."
+        },
+        {
+          "id": "b3",
+          "label": "4. The Children’s Crusade",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+          "caption": "Over a thousand Black pupils marched peacefully from Sixteenth Street church.",
+          "sourceTag": "2 MAY 1963 · JAMES BEVEL",
+          "sourceMeta": "Parents feared job sackings",
+          "graphicIdx": 1,
+          "scale": 1.32,
+          "originX": 34,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Adult marches slowed because parents feared losing jobs. SCLC leader James Bevel trained over a thousand schoolchildren to step cleanly out of church on 2 May."
+        },
+        {
+          "id": "b4",
+          "label": "5. Police Dogs & Fire Hoses",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+          "caption": "Front-page photograph of a police dog lunging at a teenager (3 May 1963).",
+          "sourceTag": "3 MAY 1963 · GLOBAL SHOCK",
+          "sourceMeta": "Shops integrated on 10 May",
+          "graphicIdx": 1,
+          "scale": 1.45,
+          "originX": 52,
+          "originY": 58,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Bull Connor turned German Shepherds and blast-strength water hoses on unarmed children. Front-page photographs sickened President Kennedy, forcing city stores to mix counters on 10 May."
+        },
+        {
+          "id": "b5",
+          "label": "6. Kennedy Backs a Civil Rights Bill",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/units/usa/assets/sources/mlk-waving-washington-1963.jpg",
+          "caption": "President Kennedy spoke live on 11 June 1963.",
+          "sourceTag": "11–12 JUNE 1963 · MEDGAR EVERS",
+          "sourceMeta": "Moral issue vs sniper hate",
+          "graphicIdx": 2,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "On 11 June 1963, federal troops cleared Governor George Wallace from a college doorway and Kennedy promised a sweeping bill—hours before gunmen shot NAACP leader Medgar Evers dead."
+        },
+        {
+          "id": "b6",
+          "label": "7. Quarter Million on the Mall",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/units/usa/assets/sources/march-on-washington-crowd.jpg",
+          "caption": "Over 250,000 marchers filling the National Mall toward the Lincoln Memorial.",
+          "sourceTag": "28 AUG 1963 · JOBS AND FREEDOM",
+          "sourceMeta": "Randolph & Rustin united 6 groups",
+          "graphicIdx": 3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Union pioneer A. Philip Randolph and Bayard Rustin planned the 28 August March on Washington, gathering 250,000 Black and white marchers before Abraham Lincoln’s memorial."
+        },
+        {
+          "id": "b7",
+          "label": "8. I Have a Dream & Voter Plea",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/units/usa/assets/sources/mlk-waving-washington-1963.jpg",
+          "caption": "Dr King waving before crowds at the Lincoln Memorial, 28 August 1963.",
+          "sourceTag": "LINCOLN MEMORIAL STEPS",
+          "sourceMeta": "John Lewis warned bill stayed weak",
+          "graphicIdx": 3,
+          "scale": 1.32,
+          "originX": 50,
+          "originY": 38,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Mahalia Jackson sang gospel hymns while young SNCC chair John Lewis warned voters still lacked protection—before Dr King inspired the world with I Have a Dream."
+        },
+        {
+          "id": "b8",
+          "label": "9. Church Bombing & Dallas Tragedy",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/units/usa/assets/sources/march-on-washington-crowd.jpg",
+          "caption": "Four Birmingham girls murdered just eighteen days after Washington.",
+          "sourceTag": "SEPT–NOV 1963 · DEEP GRIEF",
+          "sourceMeta": "JFK shot in Dallas, Nov 1963",
+          "graphicIdx": 4,
+          "scale": 1.28,
+          "originX": 50,
+          "originY": 52,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Victory carried terrible grief. Eighteen days later, Klan bombs killed four young girls in Birmingham’s Sixteenth Street church before JFK was shot in Dallas."
+        },
+        {
+          "id": "b9",
+          "label": "10. LBJ Signs the 1964 Civil Rights Act",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
+          "caption": "President Johnson shaking hands with Dr King after signing the 1964 Act.",
+          "sourceTag": "2 JULY 1964 · FEDERAL LAW",
+          "sourceMeta": "Broke 83-day Senate delay",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 1.8,
+          "text": "New President Lyndon Johnson broke an eighty-three-day Southern Senate talk-out and signed the Civil Rights Act on 2 July 1964, outlawing public segregation and job bias."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who led Birmingham’s police and fire hoses against young marchers in May 1963?",
+          "opts": [
+            "Bull Connor",
+            "Orval Faubus",
+            "George Wallace"
+          ],
+          "ans": 0,
+          "fb": "Public Safety Commissioner Bull Connor unleashed dogs and high-pressure hoses on 3 May."
+        },
+        {
+          "q": "What did Martin Luther King Jr. defend in his April 1963 Letter from Birmingham Jail?",
+          "opts": [
+            "Why peaceful protest could not wait any longer",
+            "Why schools should stay closed",
+            "Why boycotts should stop"
+          ],
+          "ans": 0,
+          "fb": "King replied to moderate clergymen that \"justice too long delayed is justice denied.\""
+        },
+        {
+          "q": "How many people gathered at the March on Washington on 28 August 1963?",
+          "opts": [
+            "50,000",
+            "250,000",
+            "2,500,000"
+          ],
+          "ans": 1,
+          "fb": "Over 250,000 demonstrators rallied at the Lincoln Memorial for Jobs and Freedom."
+        }
+      ]
+    },
+    {
+      "lessonId": "l5_selma_voting_rights",
+      "num": "05",
+      "shortTitle": "Freedom Summer & Selma",
+      "takeaway": "Because voting power threatened white Southern control, it took Freedom Summer murders, Fannie Lou Hamer’s testimony, and Bloody Sunday in Selma to pass the 1965 Voting Rights Act.",
+      "cover": {
+        "title": "Why was winning the vote even harder than passing the 1964 Civil Rights Act?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why was winning the vote even harder than passing the 1964 Civil Rights Act?",
+        "hookSub": "Follow Freedom Summer volunteers and marchers onto Selma’s Edmund Pettus Bridge as Bloody Sunday forces the 1965 Voting Rights Act.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Selma to Montgomery march front line along Highway 80 (March 1965, LOC, Public Domain).",
+        "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 1",
+          "date": "Summer 1964",
+          "kicker": "WHY THE VOTE REMAINED LOCKED IN 1964",
+          "num": "6.7% VOTED",
+          "sub": "Why did most Black adults still lack votes after July 1964?",
+          "tone": "blue",
+          "bullets": [
+            "White registrars & Bob Moses",
+            "6.7% Black turnout + rigged literacy tests in Mississippi"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 2",
+          "date": "June–Aug 1964",
+          "kicker": "FREEDOM SUMMER & FANNIE LOU HAMER (JUNE–AUG 19",
+          "num": "1,000 VOLUNTEERS",
+          "sub": "How did Freedom Summer and Fannie Lou Hamer expose Mississippi voter terror?",
+          "tone": "gold",
+          "bullets": [
+            "Bob Moses, 3 slain workers & Fannie Lou Hamer",
+            "1,000 volunteers, 3 murders & Hamer’s live TV testimony"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 3",
+          "date": "Jan–7 Mar 1965",
+          "kicker": "SELMA & BLOODY SUNDAY ON EDMUND PETTUS BRIDGE ",
+          "num": "7 MARCH 1965",
+          "sub": "What happened on Selma’s Edmund Pettus Bridge on Bloody Sunday?",
+          "tone": "blue",
+          "bullets": [
+            "Amelia Boynton, John Lewis & State Troopers",
+            "Sheriff Jim Clark + state troopers beat peaceful marchers on TV"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 4",
+          "date": "9–25 Mar 1965",
+          "kicker": "TURNAROUND TUESDAY TO MONTGOMERY (MARCH 1965)",
+          "num": "54 MILES",
+          "sub": "How did Bloody Sunday push President Lyndon Johnson to back the march?",
+          "tone": "gold",
+          "bullets": [
+            "Thousands of clergy, LBJ & 25,000 marchers",
+            "National outrage + LBJ’s \"We Shall Overcome\" speech + 54-mile march"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 5",
+          "date": "Aug 1965–1966",
+          "kicker": "THE VOTING RIGHTS ACT & LASTING CHANGE (1965–1",
+          "num": "250,000 NEW VOTERS",
+          "sub": "Why did the 1965 Voting Rights Act succeed where earlier laws failed?",
+          "tone": "blue",
+          "bullets": [
+            "US Congress, federal examiners & Black voters",
+            "Banned literacy tests + sent federal registrars + ended poll taxes in 1966"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Verdict",
+          "date": "1964–1965",
+          "kicker": "ENQUIRY TAKEAWAY",
+          "num": "Enquiry 5",
+          "sub": "Because voting power threatened white Southern control, it took Freedom Summer murders, Fannie Lou Hamer’s testimony, and Bloody Sunday in Selma to pass the 1965 Voting Rights Act.",
+          "tone": "red",
+          "bullets": [
+            "6.7% Voter Lockout",
+            "Freedom Summer & Hamer"
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. The Ballot Battle (1964–1965)",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_2_b4_voter_education_project_loc.jpg",
+          "caption": "Voter Education Project workers campaigning across the Deep South.",
+          "sourceTag": "ENQUIRY 5 · 1964–1965",
+          "sourceMeta": "Why votes proved harder than cafes",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.25,
+          "text": "Enquiry 5 asks why winning the vote proved even harder than passing the 1964 Civil Rights Act—until Selma broke Southern resistance."
+        },
+        {
+          "id": "b1",
+          "label": "2. Only 6.7% in Mississippi",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt2/usa_l2_2_b4_voter_education_project_loc.jpg",
+          "caption": "GO REGISTER TO VOTE poster behind Voter Education Project desk.",
+          "sourceTag": "1964 · LITERACY TESTS",
+          "sourceMeta": "Clerks fired Black applicants",
+          "graphicIdx": 0,
+          "scale": 1.32,
+          "originX": 60,
+          "originY": 40,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Cafes opened in 1964, yet only 6.7 per cent of Black Mississippians could vote. White clerks set impossible literacy tests and printed applicants’ names so bosses sacked them."
+        },
+        {
+          "id": "b2",
+          "label": "3. Freedom Summer Murders",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_2_b4_voter_education_project_loc.jpg",
+          "caption": "Bob Moses led 1,000 northern volunteers to run Freedom Schools.",
+          "sourceTag": "JUNE 1964 · FREEDOM SUMMER",
+          "sourceMeta": "Chaney, Goodman & Schwerner killed",
+          "graphicIdx": 1,
+          "scale": 1.25,
+          "originX": 42,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "SNCC leader Bob Moses brought roughly a thousand volunteers south for Freedom Summer in June 1964. Days in, Klan police murdered Chaney, Goodman, and Schwerner."
+        },
+        {
+          "id": "b3",
+          "label": "4. Fannie Lou Hamer on Live TV",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
+          "caption": "Live TV testimony shamed Democratic Party leaders in August 1964.",
+          "sourceTag": "AUG 1964 · FANNIE LOU HAMER",
+          "sourceMeta": "37 Black churches burned",
+          "graphicIdx": 1,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Thirty-seven churches burned that summer, yet sharecropper Fannie Lou Hamer went on national television to describe jail beatings for seeking a vote."
+        },
+        {
+          "id": "b4",
+          "label": "5. Selma: Two Per Cent Registered",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
+          "caption": "Sheriff Jim Clark blocked Black voters across Dallas County, Alabama.",
+          "sourceTag": "EARLY 1965 · SELMA CRISIS",
+          "sourceMeta": "Jimmie Lee Jackson shot dead",
+          "graphicIdx": 2,
+          "scale": 1.18,
+          "originX": 35,
+          "originY": 58,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "In Selma, Alabama, just two per cent held votes. Local activist Amelia Boynton and SNCC called in Dr King after state troopers shot dead young Jimmie Lee Jackson."
+        },
+        {
+          "id": "b5",
+          "label": "6. Walking Onto Pettus Bridge",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
+          "caption": "Alabama troopers blocking marchers on Edmund Pettus Bridge (7 Mar 1965).",
+          "sourceTag": "7 MARCH 1965 · SIX HUNDRED",
+          "sourceMeta": "John Lewis & Hosea Williams led",
+          "graphicIdx": 2,
+          "scale": 1.38,
+          "originX": 60,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "On Sunday 7 March 1965, John Lewis and Hosea Williams led six hundred peaceful marchers up Selma’s Edmund Pettus Bridge toward Montgomery."
+        },
+        {
+          "id": "b6",
+          "label": "7. Bloody Sunday Interrupts TV",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
+          "caption": "Troopers in helmets and gas masks formed an armed wall across Highway 80.",
+          "sourceTag": "BLOODY SUNDAY · ABC TV",
+          "sourceMeta": "Clubs, whips & tear gas",
+          "graphicIdx": 2,
+          "scale": 1.42,
+          "originX": 32,
+          "originY": 62,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "State troopers and horsemen charged with clubs, whips, and tear gas. Television networks cut into Sunday night films, bringing Southern police terror into every home."
+        },
+        {
+          "id": "b7",
+          "label": "8. We Shall Overcome on Highway 80",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
+          "caption": "Clergy, children, and 25,000 marchers along Highway 80, March 1965.",
+          "sourceTag": "15–25 MAR 1965 · HIGHWAY 80",
+          "sourceMeta": "Johnson backed voting law on TV",
+          "graphicIdx": 3,
+          "scale": 1.18,
+          "originX": 52,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Priests and nuns rushed to Selma even as Klansmen killed James Reeb and Viola Liuzzo. On 15 March, President Johnson promised We Shall Overcome as troops protected 25,000 marchers."
+        },
+        {
+          "id": "b8",
+          "label": "9. 250,000 New Black Voters",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/units/usa/assets/sources/lbj-signing-voting-rights-1965.jpg",
+          "caption": "President Johnson signing the Voting Rights Act (6 August 1965).",
+          "sourceTag": "6 AUG 1965 · VOTING RIGHTS ACT",
+          "sourceMeta": "Banned reading tests immediately",
+          "graphicIdx": 4,
+          "scale": 1.2,
+          "originX": 52,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Signed on 6 August 1965, the Voting Rights Act banned literacy tests overnight and sent federal registrars straight south, signing on 250,000 Black voters within months."
+        },
+        {
+          "id": "b9",
+          "label": "10. Alice Irby’s 1966 Poll Tax Receipt",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/us_civil_rights/uscr_l5_s5_alice_irby_poll_tax_receipt_1966.jpg",
+          "caption": "Three-dollar Alabama poll tax receipt dated 29 January 1966.",
+          "sourceTag": "JAN 1966 · UNFINISHED CHANGE",
+          "sourceMeta": "Poll taxes banned in 1966",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 1.8,
+          "text": "Even in 1966, Selma voter Alice Irby paid a poll tax until Supreme Court judges struck it down—and northern poverty stayed unresolved."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What percentage of eligible Black Mississippians were registered to vote in 1964?",
+          "opts": [
+            "6.7%",
+            "46.7%",
+            "76.7%"
+          ],
+          "ans": 0,
+          "fb": "Only 6.7% of Black adults in Mississippi could vote because of rigged tests and threats."
+        },
+        {
+          "q": "Who exposed Mississippi voter terror on national television in August 1964?",
+          "opts": [
+            "Fannie Lou Hamer",
+            "Jo Ann Robinson",
+            "Daisy Bates"
+          ],
+          "ans": 0,
+          "fb": "Sharecropper Fannie Lou Hamer described being beaten in jail for trying to register."
+        },
+        {
+          "q": "Where did Alabama state troopers beat peaceful marchers on Bloody Sunday (7 March 1965)?",
+          "opts": [
+            "Edmund Pettus Bridge",
+            "Lincoln Memorial",
+            "Central High School"
+          ],
+          "ans": 0,
+          "fb": "Troopers attacked 600 marchers crossing Edmund Pettus Bridge in Selma."
+        }
+      ]
+    },
+    {
+      "lessonId": "l6_malcolm_x_black_power",
+      "num": "06",
+      "shortTitle": "Malcolm X, Black Power & North",
+      "takeaway": "Because 1964–65 laws left northern housing, jobs, and policing unbroken, Malcolm X, Stokely Carmichael, and the Black Panthers reshaped Black protest before King’s 1968 murder.",
+      "cover": {
+        "title": "Why did many Black Americans challenge non-violence after 1965?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did many Black Americans challenge non-violence after 1965?",
+        "hookSub": "Examine why Malcolm X, northern urban uprisings, Stokely Carmichael, and the Black Panthers challenged non-violence between 1964 and 1968.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Dr Martin Luther King Jr. and Malcolm X at the US Capitol, 26 March 1964 (Library of Congress, Public Domain).",
+        "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 1",
+          "date": "1964–Feb 1965",
+          "kicker": "MALCOLM X & THE CHALLENGE TO NON-VIOLENCE (196",
+          "num": "APRIL 1964",
+          "sub": "Why did Malcolm X argue that non-violence failed Black citizens?",
+          "tone": "blue",
+          "bullets": [
+            "Malcolm X & Nation of Islam",
+            "Rejected turning the other cheek; urged pride & self-defence"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 2",
+          "date": "1965–1967",
+          "kicker": "NORTHERN DE FACTO SEGREGATION & URBAN UPRISING",
+          "num": "150+ CITIES",
+          "sub": "Why did Watts, Newark, and Detroit erupt even after the 1964 and 1965 laws?",
+          "tone": "gold",
+          "bullets": [
+            "Watts & Detroit residents, Kerner Commission",
+            "Housing segregation, joblessness & police abuse sparked riots"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 3",
+          "date": "June 1966",
+          "kicker": "STOKELY CARMICHAEL & \"BLACK POWER\" (JUNE 1966)",
+          "num": "JUNE 1966",
+          "sub": "Why did SNCC chief Stokely Carmichael turn toward Black Power in 1966?",
+          "tone": "blue",
+          "bullets": [
+            "James Meredith & Stokely Carmichael",
+            "Meredith ambush sparked Carmichael’s \"Black Power\" cry"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 4",
+          "date": "1966–1968",
+          "kicker": "THE BLACK PANTHER PARTY: PATROLS & SURVIVAL (1",
+          "num": "10-POINT PLAN",
+          "sub": "How did the Black Panthers combine armed patrols with community help?",
+          "tone": "gold",
+          "bullets": [
+            "Huey Newton & Bobby Seale",
+            "Legal gun patrols against police brutality + free breakfasts"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 5",
+          "date": "4–11 Apr 1968",
+          "kicker": "KING’S POOR PEOPLE’S CAMPAIGN & ASSASSINATION ",
+          "num": "4 APRIL 1968",
+          "sub": "How did King’s final year shift—and what followed his murder in April 1968?",
+          "tone": "blue",
+          "bullets": [
+            "Martin Luther King Jr. & Memphis strikers",
+            "King marched for sanitation wages; killed 4 Apr → Fair Housing Act"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Verdict",
+          "date": "1964–1968",
+          "kicker": "ENQUIRY TAKEAWAY",
+          "num": "Enquiry 6",
+          "sub": "Because 1964–65 laws left northern housing, jobs, and policing unbroken, Malcolm X, Stokely Carmichael, and the Black Panthers reshaped Black protest before King’s 1968 murder.",
+          "tone": "red",
+          "bullets": [
+            "Malcolm X’s Self-Defence",
+            "Watts & Detroit Slums"
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. A Divided Movement After 1965",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
+          "caption": "Dr King and Malcolm X meeting briefly in Congress (26 March 1964).",
+          "sourceTag": "ENQUIRY 6 · 1964–1968",
+          "sourceMeta": "North vs Southern focus",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.25,
+          "text": "Enquiry 6 explores why many Black Americans challenged patient non-violence after 1965—even as Southern legal segregation fell."
+        },
+        {
+          "id": "b1",
+          "label": "2. Malcolm X Speaks to the North",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/units/usa/assets/sources/malcolm-x-newspaper.jpg",
+          "caption": "Malcolm X holding newspaper reporting civil rights strife.",
+          "sourceTag": "MALCOLM X · SELF-DEFENCE",
+          "sourceMeta": "By any means necessary",
+          "graphicIdx": 0,
+          "scale": 1.25,
+          "originX": 48,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Having grown up facing white terror in Michigan, former Nation of Islam speaker Malcolm X warned that staying peaceful while churches burned left Black families unsafe."
+        },
+        {
+          "id": "b2",
+          "label": "3. Ballot or the Bullet & Mecca",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
+          "caption": "Malcolm X widened his vision in 1964 before his Feb 1965 murder.",
+          "sourceTag": "APRIL 1964 – FEB 1965",
+          "sourceMeta": "Black pride & global human rights",
+          "graphicIdx": 0,
+          "scale": 1.38,
+          "originX": 52,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "He urged Black-owned shops, pride in Africa, and self-defence in The Ballot or the Bullet. After visiting Mecca and breaking with old allies, gunmen killed him in February 1965."
+        },
+        {
+          "id": "b3",
+          "label": "4. De Facto Northern Segregation",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_4_b1_chicago_west_side_housing_nara.jpg",
+          "caption": "Overcrowded West Side Chicago street in the mid-1960s.",
+          "sourceTag": "DE FACTO SEGREGATION",
+          "sourceMeta": "Banks, suburbs & harsh policing",
+          "graphicIdx": 1,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Outside the South, de facto segregation needed no signs. Banks denied mortgages, suburbs closed doors, and rough policing hit slums—problems 1964 laws left untouched."
+        },
+        {
+          "id": "b4",
+          "label": "5. Watts & Detroit Erupt",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt2/usa_l2_4_s0_watts_avalon_blvd_fire_1965.jpg",
+          "caption": "Watts neighbourhood burning in Los Angeles, August 1965.",
+          "sourceTag": "1965–1967 · KERNER COMMISSION",
+          "sourceMeta": "34 dead in Watts; 43 in Detroit",
+          "graphicIdx": 1,
+          "scale": 1.28,
+          "originX": 48,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Six days after the Voting Rights Act, Watts exploded in Los Angeles. Unrest hit Newark and Detroit in 1967, prompting the Kerner Commission to warn of two unequal societies."
+        },
+        {
+          "id": "b5",
+          "label": "6. James Meredith Ambushed",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_3_b1_meredith_march_against_fear_1966.jpg",
+          "caption": "March Against Fear along Mississippi Highway 51 (June 1966).",
+          "sourceTag": "6 JUNE 1966 · HIGHWAY 51",
+          "sourceMeta": "Shot walking solo for voters",
+          "graphicIdx": 2,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Young Southern workers lost patience too. On 6 June 1966, a sniper shot James Meredith—the man who integrated Mississippi’s university—during his solo voting walk."
+        },
+        {
+          "id": "b6",
+          "label": "7. Greenwood & \"Black Power!\"",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt2/usa_l2_4_b2_detroit_free_press_paratroopers_1967.jpg",
+          "caption": "Troops patrolling Detroit during 1967 urban unrest.",
+          "sourceTag": "STOKELY CARMICHAEL · 1966",
+          "sourceMeta": "Arrested 27 times before call",
+          "graphicIdx": 2,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Rushing south after Meredith’s shooting, SNCC chairman Stokely Carmichael used his speech in Greenwood to spark chants of Black Power—demanding Black political control and pride."
+        },
+        {
+          "id": "b7",
+          "label": "8. Panthers Patrol Oakland Streets",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_3_b2_huey_newton_black_panthers.jpg",
+          "caption": "Black Panther leaders Huey Newton and Bobby Seale at press desk.",
+          "sourceTag": "OCTOBER 1966 · OAKLAND",
+          "sourceMeta": "Law books & legal unloaded guns",
+          "graphicIdx": 3,
+          "scale": 1.2,
+          "originX": 48,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "In Oakland, California, Huey Newton and Bobby Seale founded the Black Panther Party for Self-Defense, carrying law books and legal unloaded guns to watch police arrests."
+        },
+        {
+          "id": "b8",
+          "label": "9. Ten-Point Program & Breakfasts",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/usa/kt2/usa_l2_3_b2_huey_newton_black_panthers.jpg",
+          "caption": "Panthers ran clinics and Free Breakfast for Children clubs.",
+          "sourceTag": "COMMUNITY SURVIVAL PROGRAMMES",
+          "sourceMeta": "Targeted fiercely by FBI",
+          "graphicIdx": 3,
+          "scale": 1.36,
+          "originX": 56,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Their Ten-Point Program went far beyond weapons—running Free Breakfast for Children clubs and health clinics across cities even as FBI director Hoover targeted them."
+        },
+        {
+          "id": "b9",
+          "label": "10. Memphis & Fair Housing Act",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_4_b4_mlk_memphis_sanitation_march_1968.jpg",
+          "caption": "Martin Luther King Jr. leading striking Memphis dustmen, March 1968.",
+          "sourceTag": "4 APRIL 1968 · MEMPHIS & HOUSING",
+          "sourceMeta": "King slain; Fair Housing passed",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 45,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 1.8,
+          "text": "Joining striking Memphis dustmen, King was shot dead on 4 April 1968. Fury across a hundred cities pushed Congress days later to pass the Fair Housing Act, though poverty remained."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What kind of segregation worked through mortgages, housing, and poverty without written laws?",
+          "opts": [
+            "De facto segregation",
+            "Jim Crow statutes",
+            "Federal mandates"
+          ],
+          "ans": 0,
+          "fb": "De facto segregation trapped northern Black families in poorer districts without written laws."
+        },
+        {
+          "q": "Which SNCC leader launched the chant \"Black Power!\" in Mississippi in June 1966?",
+          "opts": [
+            "Stokely Carmichael",
+            "Bob Moses",
+            "Bayard Rustin"
+          ],
+          "ans": 0,
+          "fb": "Stokely Carmichael called for Black Power after James Meredith was shot."
+        },
+        {
+          "q": "Who co-founded the Black Panther Party in Oakland in October 1966?",
+          "opts": [
+            "Huey Newton and Bobby Seale",
+            "Malcolm X and John Lewis",
+            "Medgar Evers and James Bevel"
+          ],
+          "ans": 0,
+          "fb": "Newton and Seale paired legal police patrols with Free Breakfast programmes."
+        }
+      ]
+    },
+    {
+      "lessonId": "l7_global_protest_bristol_mexico",
+      "num": "07",
+      "shortTitle": "Global Protest: Bristol & 1968",
+      "takeaway": "From Claudia Jones’s London carnival and Bristol’s 1963 Bus Boycott to the 1968 Mexico City Olympics, US Civil Rights and British-Commonwealth activism formed a two-way global struggle.",
+      "cover": {
+        "title": "How far did US Civil Rights inspire—and connect with—protest beyond America?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How far did US Civil Rights inspire—and connect with—protest beyond America?",
+        "hookSub": "Cross the Atlantic to uncover Claudia Jones’s London carnival, Bristol’s victorious 1963 bus boycott, British Race Laws, and the 1968 Mexico City salute.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "University of Bristol students marching with NO COLOUR BAR placards, May 1963 (Public Domain).",
+        "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg"
+      },
+      "graphics": [
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 1",
+          "date": "1948–1962",
+          "kicker": "BRITAIN’S UNWRITTEN COLOUR BAR & CLAUDIA JONES",
+          "num": "1958–1959",
+          "sub": "Why did Britain’s unwritten \"colour bar\" spark resistance in 1958–1959?",
+          "tone": "blue",
+          "bullets": [
+            "Windrush generation & Claudia Jones",
+            "Unwritten job/housing bans + Notting Hill riots & West Indian Gazette"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 2",
+          "date": "Apr–28 Aug 1963",
+          "kicker": "THE 1963 BRISTOL BUS BOYCOTT (APRIL–AUGUST 196",
+          "num": "28 AUG 1963",
+          "sub": "How did the 1963 Bristol Bus Boycott directly echo Rosa Parks?",
+          "tone": "gold",
+          "bullets": [
+            "Paul Stephenson, Roy Hackett & Guy Bailey",
+            "Guy Bailey turned away; 4-month boycott won on 28 Aug 1963"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 3",
+          "date": "1965–1968",
+          "kicker": "BRITAIN’S RACE RELATIONS ACTS (1965 & 1968)",
+          "num": "1965 & 1968 ACTS",
+          "sub": "What pushed Harold Wilson to pass Britain’s 1965 Race Relations Act?",
+          "tone": "blue",
+          "bullets": [
+            "Harold Wilson, CARD & Roy Jenkins",
+            "MLK London stop + CARD campaign led to 1965 & 1968 Race Relations Acts"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 4",
+          "date": "1965 & 1968",
+          "kicker": "MALCOLM X IN BRITAIN & THE 1968 MEXICO CITY OL",
+          "num": "16 OCT 1968",
+          "sub": "How did Malcolm X and the 1968 Olympics share human rights protest globally?",
+          "tone": "gold",
+          "bullets": [
+            "Malcolm X, Tommie Smith, John Carlos & Peter Norman",
+            "1965 Smethwick visit + 1968 Olympic podium human-rights salute"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Stage 5",
+          "date": "1963–1968",
+          "kicker": "TWO-WAY EXCHANGE: INSPIRATION OR HOME-GROWN AG",
+          "num": "TWO-WAY LINK",
+          "sub": "What balance explains US links versus proud anti-colonial British roots?",
+          "tone": "blue",
+          "bullets": [
+            "Black & Asian campaigners worldwide",
+            "Rosa Parks inspired Bristol and King sparked CARD, while local groups drew on anti-colonial roots"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Verdict",
+          "date": "1963–1968",
+          "kicker": "ENQUIRY TAKEAWAY",
+          "num": "Enquiry 7",
+          "sub": "From Claudia Jones’s London carnival and Bristol’s 1963 Bus Boycott to the 1968 Mexico City Olympics, US Civil Rights and British-Commonwealth activism formed a two-way global struggle.",
+          "tone": "red",
+          "bullets": [
+            "UK Colour Bar & Jones",
+            "Bristol 1963 Victory"
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Global Protest (1963–1968)",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+          "caption": "Bristol student march backing the 1963 bus boycott.",
+          "sourceTag": "ENQUIRY 7 · TRANSATLANTIC LINKS",
+          "sourceMeta": "Copy or two-way exchange?",
+          "graphicIdx": 0,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.25,
+          "text": "Our final enquiry asks how far US Civil Rights inspired protest beyond America—and how Black and Asian Britons drove change from below."
+        },
+        {
+          "id": "b1",
+          "label": "2. Britain’s Unwritten Colour Bar",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
+          "caption": "Bristol Omnibus Company bus from the 1960s fleet.",
+          "sourceTag": "POST-WAR BRITAIN · COLOUR BAR",
+          "sourceMeta": "Legal Windrush citizenship vs bias",
+          "graphicIdx": 0,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Unlike America, post-war Britain had no written Jim Crow laws. Yet an unwritten colour bar hung No Coloureds signs, barred Black workers, and fuelled 1958 Notting Hill mob attacks."
+        },
+        {
+          "id": "b2",
+          "label": "3. Claudia Jones & 1959 Carnival",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+          "caption": "Early Black British activism linked Caribbean and US experience.",
+          "sourceTag": "CLAUDIA JONES · 1955–1959",
+          "sourceMeta": "West Indian Gazette in London",
+          "graphicIdx": 0,
+          "scale": 1.25,
+          "originX": 38,
+          "originY": 42,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Deported from Cold War America in 1955, journalist Claudia Jones built London’s West Indian Gazette and staged Britain’s first indoor Caribbean carnival in 1959 to unite communities."
+        },
+        {
+          "id": "b3",
+          "label": "4. Guy Bailey Tests Bristol Buses",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
+          "caption": "Bristol Omnibus secretly kept Black and Asian crews off buses.",
+          "sourceTag": "APRIL 1963 · PAUL STEPHENSON",
+          "sourceMeta": "Bosses cancelled Bailey’s slot",
+          "graphicIdx": 1,
+          "scale": 1.32,
+          "originX": 52,
+          "originY": 50,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "In April 1963, Bristol youth worker Paul Stephenson booked skilled teenager Guy Bailey a bus crew interview—only for bosses to cancel once they heard he was Black."
+        },
+        {
+          "id": "b4",
+          "label": "5. 28 August 1963: Double Victory",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/post_war_britain/bristol_bus_boycott_plaque.jpg",
+          "caption": "Memorial plaque at Bristol Bus Station honouring boycott leaders.",
+          "sourceTag": "28 AUG 1963 · BRISTOL & WASHINGTON",
+          "sourceMeta": "Inspired by Rosa Parks",
+          "graphicIdx": 1,
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Inspired openly by Rosa Parks, Stephenson, Roy Hackett, and Owen Henry boycotted buses with Bristol students and MP Tony Benn—winning on 28 August 1963, the day Dr King spoke."
+        },
+        {
+          "id": "b5",
+          "label": "6. Sikh Crewman & King in London",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
+          "caption": "Dr King urged Black and Asian Britons to unite in Dec 1964.",
+          "sourceTag": "1963–1964 · RAGHBIR SINGH & CARD",
+          "sourceMeta": "First non-white Bristol conductor",
+          "graphicIdx": 2,
+          "scale": 1.22,
+          "originX": 46,
+          "originY": 46,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Sikh conductor Raghbir Singh broke Bristol’s crew barrier in September 1963. Stopping in London for his Nobel Prize in late 1964, Dr King sparked campaigners to form CARD."
+        },
+        {
+          "id": "b6",
+          "label": "7. Britain’s Race Relations Acts",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/post_war_britain/bristol_bus_boycott_plaque.jpg",
+          "caption": "Bristol triumph and CARD pressure reshaped British Parliament law.",
+          "sourceTag": "WESTMINSTER · 1965 & 1968 ACTS",
+          "sourceMeta": "Outlawed venue, job & home bias",
+          "graphicIdx": 2,
+          "scale": 1.38,
+          "originX": 52,
+          "originY": 48,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Backed by Bristol’s victory and CARD’s lobbying, Prime Minister Harold Wilson passed Britain’s 1965 Race Relations Act banning public bias, before 1968 covered jobs and homes."
+        },
+        {
+          "id": "b7",
+          "label": "8. Malcolm X in Smethwick",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
+          "caption": "Malcolm X visited Smethwick nine days before his assassination.",
+          "sourceTag": "FEBRUARY 1965 · SMETHWICK",
+          "sourceMeta": "Backed Asian & Black Britons",
+          "graphicIdx": 3,
+          "scale": 1.3,
+          "originX": 55,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "Transatlantic exchange flowed both ways. Nine days before his 1965 murder, Malcolm X stood in Smethwick near Birmingham backing Indian and Caribbean workers fighting street racism."
+        },
+        {
+          "id": "b8",
+          "label": "9. Mexico City Olympic Salute",
+          "speaker": "Close Eye",
+          "voiceKey": "female_historian",
+          "style": "forensic",
+          "image": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
+          "caption": "Memorial plaque to Tommie Smith and John Carlos, 1968 Olympics.",
+          "sourceTag": "16 OCT 1968 · OLYMPIC PODIUM",
+          "sourceMeta": "Peter Norman wore rights badge",
+          "graphicIdx": 3,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 44,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.25,
+          "text": "On 16 October 1968 in Mexico City, sprinters Tommie Smith and John Carlos raised black-gloved fists for human rights beside white Australian medallist Peter Norman."
+        },
+        {
+          "id": "b9",
+          "label": "10. Two-Way Global Solidarity",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "broadcaster",
+          "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+          "caption": "Handmade Bristol placards linking British jobs and Montgomery tactics.",
+          "sourceTag": "VERDICT · TWO-WAY EXCHANGE",
+          "sourceMeta": "US methods + anti-colonial roots",
+          "graphicIdx": 5,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "isPullBack": true,
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 1.8,
+          "text": "Rosa Parks and Black Power clearly shaped global headlines, yet Claudia Jones, Indian Workers’ Associations, and Bristol youth led from home-grown anti-colonial roots."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who founded Britain’s West Indian Gazette and the 1959 Caribbean Carnival?",
+          "opts": [
+            "Claudia Jones",
+            "Rosa Parks",
+            "Jo Ann Robinson"
+          ],
+          "ans": 0,
+          "fb": "Trinidad-born activist Claudia Jones built Caribbean media and unity in London."
+        },
+        {
+          "q": "On what historic day did the Bristol Omnibus Company end its colour bar?",
+          "opts": [
+            "28 August 1963",
+            "7 March 1965",
+            "4 April 1968"
+          ],
+          "ans": 0,
+          "fb": "Bristol dropped its bus ban on 28 August 1963—the same day as King’s Washington speech."
+        },
+        {
+          "q": "Which two areas did Britain’s 1968 Race Relations Act add after the 1965 Act?",
+          "opts": [
+            "Jobs and housing",
+            "Schools and trains",
+            "Armies and courts"
+          ],
+          "ans": 0,
+          "fb": "The 1965 Act covered public venues; the 1968 Act covered employment and housing."
+        }
+      ]
+    }
+  ]
+}

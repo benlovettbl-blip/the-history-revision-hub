@@ -1981,7 +1981,7 @@ const unitData = {
       "card_image": "/images/weimar_assembly_1919.jpg",
       "banner_caption": "Crowds along Unter den Linden in Berlin during a pro-republican demonstration (\"Für die Regierung Ebert-Scheidemann, gegen den Terror!\"), winter 1918–1919.",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_1_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_2",
@@ -4324,7 +4324,7 @@ const unitData = {
       "card_image": "/images/upgraded/gcse-p3/weimar_l02_b4_hyperinflation_berlin_bread_1923.jpg",
       "banner_caption": "French troops and an armoured car patrolling a street in Dortmund during the Franco-Belgian occupation of the industrial Ruhr (1923).",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_1_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_versailles_1919",
@@ -6229,7 +6229,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt1/wng_l03_b3_stresemann_geneva_league_1926.jpg",
       "banner_caption": "European statesmen including German Chancellor Hans Luther and Foreign Minister Gustav Stresemann gathered at the Locarno Pact negotiations in October 1925.",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_1_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_4",
@@ -8480,7 +8480,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt1/wng_l04_b2_bauhaus_dessau_gropius.jpg",
       "banner_caption": "Modernist traffic tower, electric trams, and motor cabs on Potsdamer Platz in Berlin during the Golden Twenties (April 1927, Landesarchiv Baden-Württemberg / Staatsarchiv Freiburg).",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_1_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -10368,7 +10368,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt2/wng_l2_1_cameo_hitler_early_1923.jpg",
       "banner_caption": "Armed government and Freikorps troops escorting captured Red Guards across Max-Joseph-Platz in Munich during the suppression of the Bavarian Soviet Republic (May 1919)—the polarised Bavarian garrison city where army intelligence agent Adolf Hitler infiltrated the tiny German Workers’ Party four months later.",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_2_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_2",
@@ -12528,7 +12528,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt2/wng_l2_2_cameo_erich_ludendorff.jpg",
       "banner_caption": "Uniformed Nazi Party (NSDAP) stormtroopers marching with swastika banner and brass band in Munich on 4 November 1923, four days before Adolf Hitler and General Erich Ludendorff launched the Munich Beer Hall Putsch.",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_2_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_3",
@@ -15030,7 +15030,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt2/wng_l2_3_cameo_heinrich_bruning_1931.jpg",
       "banner_caption": "Adolf Hitler and NSDAP officials walking past massed ranks of supporters during the October 1932 Potsdam rally, illustrating the choreographed mass politics that propelled the Nazis to 230 Reichstag seats.",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_2_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_4",
@@ -17430,7 +17430,7 @@ const unitData = {
       "banner_image": "/images/upgraded/gcse-p3/weimar_l08_banner_papen_schleicher_cabinet_1932.jpg",
       "banner_caption": "Chancellor Franz von Papen’s conservative \"Cabinet of Barons\" in Berlin (November 1932), showing Foreign Minister Konstantin von Neurath and Franz von Papen seated front left with Defence Minister General Kurt von Schleicher standing behind.",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_2_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_1",
@@ -19486,7 +19486,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt3/wng_l9_iconic_potsdam_hitler_hindenburg_1933.jpg",
       "banner_caption": "Police officers inspecting the gutted, waterlogged plenary chamber of the Reichstag in Berlin on the morning after the Reichstag Fire (28 February 1933).",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_3_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_2",
@@ -21473,7 +21473,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt3/wng_l10_iconic_himmler_heydrich_1938.jpg",
       "banner_caption": "Cardinal Secretary of State Eugenio Pacelli (centre) and German Vice-Chancellor Franz von Papen (second from left) at the signing of the Reichskonkordat in the Vatican (20 July 1933).",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_3_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -23733,7 +23733,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt3/wng_l11_b0_hitler_goebbels_1934.jpg",
       "banner_caption": "Adolf Hitler saluting marching SA columns from his open staff car beneath swastika-draped facades and newsreel cameras during the September 1934 Nuremberg Party Rally.",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_3_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -26000,7 +26000,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt3/wng_l12_b4_galen_monument_muenster.jpg",
       "banner_caption": "Shipyard workers at the Blohm+Voss dockyard in Hamburg giving the Nazi salute during the launch of the training vessel Horst Wessel (13 June 1936), while a lone worker (widely identified as August Landmesser or Gustav Wegert) stands with arms folded in quiet defiance.",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_3_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -27889,7 +27889,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt4/wng_kt4_l13_cameo_mutter_und_kind_1934.jpg",
       "banner_caption": "Mass assembly of the National Socialist Women’s League (NS-Frauenschaft) giving the Hitler salute inside the swastika-draped Sigmaringen municipal hall (mid-1930s).",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_4_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -29667,7 +29667,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_cameo_baldur_von_schirach_1937.jpg",
       "banner_caption": "Adolf Hitler, Rudolf Hess, and Reich Youth Leader Baldur von Schirach inspecting uniformed Hitlerjugend formations at the Nuremberg Rally (September 1935).",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_4_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -31981,7 +31981,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt4/wng_kt4_l15_cameo_robert_ley_1930s.jpg",
       "banner_caption": "German holidaymakers listening to a shipboard brass band on the deck of a Kraft durch Freude ('Strength Through Joy', KdF) cruise vessel (c. 1934–1935).",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_4_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -34226,7 +34226,7 @@ const unitData = {
       "card_image": "/images/weimar_nazi_germany/kt4/wng_kt4_l16_cameo_kindertransport_harwich_1938.jpg",
       "banner_caption": "Charred interior ruins of the Old Synagogue in Aachen on 10 November 1938 following its destruction during the Kristallnacht pogrom.",
       "prologue_audio": "/audio/lessons/weimar_nazi_germany/lesson_4_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "key_individuals": [

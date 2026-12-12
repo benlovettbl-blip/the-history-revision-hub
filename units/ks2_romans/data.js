@@ -1949,7 +1949,7 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Panoramic Sea View of the White Cliffs of Dover Across the English Channel",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -3941,7 +3941,7 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Panoramic View of Hadrian's Wall Skirting the Volcanic Crags at Steel Rigg, Northumberland",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -4223,7 +4223,7 @@ window.UNIT_DATA = {
               "source_context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
               "text": "Artefact note: With the upper room floor slabs now missing, dozens of short, sturdy square pillars stand in neat grid rows with open air gaps all around them inside Chedworth Villa's stone walls.",
               "studio_audio": "/audio/sources/ks2_romans/lesson_5_sB.mp3",
-              "studio_voice_label": "Underfloor Hypocaust Brick Pilla…"
+              "studio_voice_label": "Underfloor Hypocaust Stone Pilla…"
             }
           ]
         },
@@ -4326,7 +4326,7 @@ window.UNIT_DATA = {
           "source_context": "Public bathhouses like Aquae Sulis and wealthy villas used hypocaust heating: enslaved workers stoked a wood furnace so hot air flowed between brick tile stacks under the floor. **Hinge Question:** Who did the hard, smoky work needed to keep luxurious Roman bathhouses and villa floors warm?",
           "text": "Artefact note: With the upper room floor slabs now missing, dozens of short, sturdy square pillars stand in neat grid rows with open air gaps all around them inside Chedworth Villa's stone walls.",
           "studio_audio": "/audio/sources/ks2_romans/lesson_5_sB.mp3",
-          "studio_voice_label": "Underfloor Hypocaust Brick Pilla…"
+          "studio_voice_label": "Underfloor Hypocaust Stone Pilla…"
         },
         {
           "id": "ks2_romans_l5_src_c",
@@ -4934,7 +4934,7 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Excavated Stone Granaries, Columns, and Paved Main Street at Corbridge Roman Town (Coria), Northumberland",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [
         {
@@ -5922,7 +5922,7 @@ window.UNIT_DATA = {
       },
       "banner_caption": "Late-Roman Saxon Shore Stone Fort Walls and Defensive Towers at Burgh Castle (Gariannonum), Norfolk",
       "prologue_audio": "/audio/lessons/ks2_romans/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",

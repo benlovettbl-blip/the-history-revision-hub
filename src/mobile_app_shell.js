@@ -60,6 +60,7 @@ export const CANONICAL_COURSES = [
   { id: 'medieval_world_connected', title: 'The Medieval World Connected (c. 900–1500)', group: 'ks3', badge: 'KS3 World Study' },
   { id: 'monarchy_religion_power', title: 'Crown, Church & Parliament (1517–1689)', group: 'ks3', badge: 'KS3 Early Modern' },
   { id: 'first_british_empire', title: 'The First British Empire (1600–1838)', group: 'ks3', badge: 'KS3 Empire' },
+  { id: 'age_of_revolutions', title: 'Age of Revolutions & Votes for Women (1789–1928)', group: 'ks3', badge: 'KS3 Revolutions' },
   { id: 'industrialisation_and_empire', title: 'The Industrial Revolution (1750–1872)', group: 'ks3', badge: 'KS3 Industry' },
   { id: 'second_british_empire', title: 'The Second British Empire (1783–1914)', group: 'ks3', badge: 'KS3 Empire' },
   { id: 'australia', title: 'Invasion & Survival in Australia', group: 'ks3', badge: 'KS3 World' },
@@ -69,6 +70,7 @@ export const CANONICAL_COURSES = [
   { id: 'the_shoah', title: 'The Shoah (1933–1948)', group: 'ks3', badge: 'KS3 Holocaust' },
   { id: 'cold_war', title: 'The Cold War (1945–1991)', group: 'ks3', badge: 'KS3 Modern' },
   { id: 'post_war_britain', title: 'Rights, Protest & Post-War Britain', group: 'ks3', badge: 'KS3 Modern Britain' },
+  { id: 'us_civil_rights', title: 'US Civil Rights & Global Protest (1954–1968)', group: 'ks3', badge: 'KS3 Modern World' },
 
   // Key Stage 2 (12 Units)
   { id: 'ks2_stone_to_iron_age', title: 'Stone Age to Iron Age (c. 800,000 BC–AD 43)', group: 'ks2', badge: 'KS2 Prehistory' },
@@ -977,6 +979,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           great_war_part2: 'center 25%',
           interwar_ww2: 'center 25%',
           medieval_world_connected: 'center 35%',
+          age_of_revolutions: 'center 35%',
           australia: 'center 70%',
           weimar_nazi_germany: 'center 20%',
           russia_soviet_union: 'center 25%',
@@ -984,6 +987,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           usa: 'center 22%',
           cold_war: 'center 25%',
           post_war_britain: 'center 20%',
+          us_civil_rights: 'center 25%',
           ks2_crime_and_punishment: '24% 38%',
         };
         const rawThumbPos = liveUnit.cover_image_position || pinnedPositionFallbacks[uId] || 'center 22%';

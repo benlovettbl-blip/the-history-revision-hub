@@ -481,7 +481,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
     .p-card-outcome { border-color: #0f172a; background: #f8fafc; }
     .p-card-top {
       display: flex; justify-content: space-between; align-items: center;
-      padding: 3px 7px 1px; background: #f8fafc;
+      padding: 3px 7px 1px; background: #f8fafc; flex-shrink: 0;
     }
     .p-badge {
       font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.04em;
@@ -490,7 +490,7 @@ function buildBookletHtml(unitId, unitTitle, dateRange, lessons) {
     .p-date { font-size: 7pt; font-weight: 800; color: #334155; }
     .p-heading {
       font-size: 9.8pt; font-weight: 900; color: #0f172a; padding: 1.5px 7px 3.5px;
-      background: #f8fafc; border-bottom: 1px solid #cbd5e1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      background: #f8fafc; border-bottom: 1px solid #cbd5e1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex-shrink: 0;
     }
     .p-visual {
       height: 29mm; flex-shrink: 0; background: #f8fafc; border-bottom: 1px solid #cbd5e1;

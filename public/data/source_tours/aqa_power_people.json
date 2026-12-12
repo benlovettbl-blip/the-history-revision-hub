@@ -1,0 +1,724 @@
+{
+  "unitId": "aqa_power_people",
+  "version": 1,
+  "tours": {
+    "aqapp_l01_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_1_banner"
+      ],
+      "title": "Magna Charta Island on the River Thames at Runnymede",
+      "eyebrow": "LESSON SCENE SETTER • RUNNYMEDE WATERMEADOWS, c1215",
+      "image": "/images/aqa_power_people/l01_banner_runnymede.jpg",
+      "audio": "/audio/source_tours/aqapp_l01_banner.mp3",
+      "credit": "Henry B. Wimbush, Magna Charta Island (c1903) • Newberry Library NBY 440217 (Public Domain)",
+      "durationSec": 39.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Open River Frontier",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 58,
+          "subtitle": "Look at this quiet willow island mid-stream between Windsor’s royal fortress upstream and rebel London downstream—neutral soggy turf neither side could ambush easily."
+        },
+        {
+          "id": "b2",
+          "label": "2. Meadow Camp Ground",
+          "startSec": 14,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 64,
+          "subtitle": "On flat Thames watermeadows here in June 1215 pitched armed English barons backing Fitzwalter, facing King John’s shrinking household force."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Kings Yielded",
+          "startSec": 26.2,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "How did eleven punitive scutage demands, lost Normandy castles, and defeat at Bouvines drive an absolute king onto Runnymede grass?"
+        }
+      ]
+    },
+    "aqapp_l01_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_pp_l1_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l01_s1_john_great_seal.jpg"
+      ],
+      "title": "Double-Sided Wax Great Seal of King John (c.1200)",
+      "eyebrow": "GUIDED SOURCE TOUR • ROYAL ARCHIVE, LONDON",
+      "image": "/images/aqa_power_people/l01_s1_john_great_seal.jpg",
+      "audio": "/audio/source_tours/aqapp_l01_src_a.mp3",
+      "credit": "Wax Impression of King John’s Great Seal • British Library (Public Domain)",
+      "durationSec": 31.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowned Judge Enthroned",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 26,
+          "originY": 48,
+          "subtitle": "On the left obverse sits King John enthroned with sword raised and orb balanced—broadcasting unchecked feudal law across his realm."
+        },
+        {
+          "id": "b2",
+          "label": "2. Armed Warlord Galloping",
+          "startSec": 9.8,
+          "scale": 2,
+          "originX": 74,
+          "originY": 52,
+          "subtitle": "Turn the disc right to find him charging on horseback in chainmail—reminding subjects why Bouvines defeat shattered his warrior reputation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Seal Means Binding Law",
+          "startSec": 19.7,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Because royal ink needed this beeswax impression to carry legal force, barons had to wrench John’s own Great Seal onto parchment in 1215."
+        }
+      ]
+    },
+    "aqapp_l02_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_pp_l2_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l02_s1_articles_of_barons.jpg"
+      ],
+      "title": "Magna Carta Memorial Rotunda Overlooking Runnymede Meadow",
+      "eyebrow": "GUIDED SOURCE TOUR • RUNNYMEDE HERITAGE MEMORIAL, 1957",
+      "image": "/images/aqa_power_people/l02_s1_articles_of_barons.jpg",
+      "audio": "/audio/source_tours/aqapp_l02_src_a.mp3",
+      "credit": "Classical Stone Magna Carta Memorial Rotunda, Runnymede Meadow • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 34.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Eight Classical Pillars",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 56,
+          "subtitle": "Zoom right inside the white Portland stone colonnade sheltering a dark central granite pillar inscribed Freedom Under Law beneath spreading English oak branches."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pasture Beneath the Hill",
+          "startSec": 11.9,
+          "scale": 1.9,
+          "originX": 18,
+          "originY": 44,
+          "subtitle": "Spread across open Surrey hillside pastures lies calm meadow grass—hiding how quickly First Barons’ War fighting exploded months after Runnymede."
+        },
+        {
+          "id": "b3",
+          "label": "3. Echo Beyond 1215",
+          "startSec": 22.2,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Though Pope Innocent III annulled Magna Carta in ten weeks, international lawyers raised this monument proving Clause 39 outlived every royal cancellation."
+        }
+      ]
+    },
+    "aqapp_l04_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_pp_l4_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l04_s1_richard_ii_mile_end.jpg"
+      ],
+      "title": "Froissart Chronicle Miniature: Richard II & Peasants (1381)",
+      "eyebrow": "GUIDED SOURCE TOUR • MEDIEVAL CHRONICLE MINIATURE",
+      "image": "/images/aqa_power_people/l04_s1_richard_ii_mile_end.jpg",
+      "audio": "/audio/source_tours/aqapp_l04_src_a.mp3",
+      "credit": "Jean Froissart Chronicles Miniature depicting 1381 Thames & Mile End Encounters • Bibliothèque nationale de France (Public Domain)",
+      "durationSec": 36.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Boy King Rowed Out",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 30,
+          "originY": 52,
+          "subtitle": "Spot fourteen-year-old King Richard II crowned inside the gilded royal barge, protected on open Thames water while London gates opened behind."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rebels Along the Bank",
+          "startSec": 11.8,
+          "scale": 2,
+          "originX": 74,
+          "originY": 60,
+          "subtitle": "Facing him stand Essex and Kent villagers beneath tall red English and royal banners—drawn cautiously by aristocratic chroniclers to look orderly yet threatening."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mile End & Betrayal",
+          "startSec": 24.8,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Richard granted freedom charters at Mile End before breaking them after Smithfield—yet within seventy years English serfdom virtually vanished."
+        }
+      ]
+    },
+    "aqapp_l05_src_c": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_pp_l5_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l05_s3_pilgrimage_ricketts.jpg"
+      ],
+      "title": "Charles Ricketts: The Pilgrimage of Grace (1536)",
+      "eyebrow": "GUIDED SOURCE TOUR • FIVE WOUNDS CRUSADING EMBLEM",
+      "image": "/images/aqa_power_people/l05_s3_pilgrimage_ricketts.jpg",
+      "audio": "/audio/source_tours/aqapp_l05_src_c.mp3",
+      "credit": "Charles Ricketts, Illustration of the Pilgrimage of Grace • Archival Collection (Public Domain)",
+      "durationSec": 35.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Banner of Five Wounds",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 28,
+          "subtitle": "Follow the tall white standard hoisted overhead displaying bleeding hands, feet, and pierced heart—echoing medieval crusader badges worn by thirty thousand pilgrims."
+        },
+        {
+          "id": "b2",
+          "label": "2. Disciplined Host Marching",
+          "startSec": 11.5,
+          "scale": 2,
+          "originX": 56,
+          "originY": 68,
+          "subtitle": "Look along closed ranks of Yorkshire farmers, monks, and gentry stepping deliberately southward without looting villages along the road to Doncaster."
+        },
+        {
+          "id": "b3",
+          "label": "3. Devotion Meets Tudor Steel",
+          "startSec": 22.5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Though Robert Aske trusted Henry VIII’s winter truce, Bigod’s tiny 1537 rising gave the Crown an excuse to execute two hundred and sixteen rebels."
+        }
+      ]
+    },
+    "aqapp_l06_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_pp_l6_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l06_s1_charles_i_vandyck.jpg"
+      ],
+      "title": "Anthony van Dyck: Triple Portrait of King Charles I (1635–36)",
+      "eyebrow": "GUIDED SOURCE TOUR • ROYAL STUDIO PROPAGANDA, 1635",
+      "image": "/images/aqa_power_people/l06_s1_charles_i_vandyck.jpg",
+      "audio": "/audio/source_tours/aqapp_l06_src_a.mp3",
+      "credit": "Anthony van Dyck, Charles I in Three Positions (1635–36) • Royal Collection Trust (Public Domain)",
+      "durationSec": 36.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Unbroken Gaze at Subjects",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Fix on the central full-face stare draped in rich Garter lace—commissioned midway through eleven years without Parliament to broadcast serene Divine Right."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sculptural Royal Profile",
+          "startSec": 12.1,
+          "scale": 1.95,
+          "originX": 20,
+          "originY": 46,
+          "subtitle": "Notice how three viewpoints turn a short king into Roman imperial majesty for Bernini’s marble bust—completely masking fierce anger over inland Ship Money."
+        },
+        {
+          "id": "b3",
+          "label": "3. Splendour Before Collapse",
+          "startSec": 24.8,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Behind gilded silk collars lay bankrupt treasuries, Archbishop Laud’s altars, and Scottish war that pulled Charles inside Parliament’s 1640 trap."
+        }
+      ]
+    },
+    "aqapp_l07_src_b": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_pp_l7_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l07_s2_death_warrant_1649.jpg"
+      ],
+      "title": "Death Warrant of King Charles I Signed by 59 Judges (1649)",
+      "eyebrow": "GUIDED SOURCE TOUR • PARLIAMENTARY ARCHIVES, JAN 1649",
+      "image": "/images/aqa_power_people/l07_s2_death_warrant_1649.jpg",
+      "audio": "/audio/source_tours/aqapp_l07_src_b.mp3",
+      "credit": "Death Warrant of King Charles I (29 January 1649) • UK Parliamentary Archives (Public Domain)",
+      "durationSec": 36.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Parchment Charging the King",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 28,
+          "subtitle": "Read across tight legal engrossment naming Charles Stuart traitor, tyrant, murderer, and public enemy to be executed outside Whitehall next morning."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fifty-Nine Wax Signatures",
+          "startSec": 11.8,
+          "scale": 2,
+          "originX": 46,
+          "originY": 72,
+          "subtitle": "Scan the clustered rows of signatures and crimson wax seals at the base—Oliver Cromwell signing third above hesitant regicides fearing future vengeance."
+        },
+        {
+          "id": "b3",
+          "label": "3. Death of Divine Right",
+          "startSec": 24.2,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Though monarchy returned in 1660, putting an anointed king legally on trial shattered absolute Divine Right permanently across British history."
+        }
+      ]
+    },
+    "aqapp_l08_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_pp_l8_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l08_s1_stamp_act_skull_1765.jpg"
+      ],
+      "title": "Colonial Newspaper Emblem: O! The Fatal Stamp (1765)",
+      "eyebrow": "GUIDED SOURCE TOUR • PENNSYLVANIA JOURNAL WOODCUT, 1765",
+      "image": "/images/aqa_power_people/l08_s1_stamp_act_skull_1765.jpg",
+      "audio": "/audio/source_tours/aqapp_l08_src_a.mp3",
+      "credit": "William Bradford, Pennsylvania Journal Anti-Stamp Act Woodcut (Oct 1765) • Library of Congress (Public Domain)",
+      "durationSec": 29.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Skull Emblem In Print",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 78,
+          "originY": 32,
+          "subtitle": "Zoom right onto the grim grinning skull and crossbones etched exactly where royal treasury clerks expected every colonial sheet taxed a penny."
+        },
+        {
+          "id": "b2",
+          "label": "2. No Unrepresented Tax",
+          "startSec": 10.8,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 58,
+          "subtitle": "See the headline declaring this newspaper expired rather than bow to parliamentary duties voted in London without one colonial MP."
+        },
+        {
+          "id": "b3",
+          "label": "3. Press Fires Independence",
+          "startSec": 20.6,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Cheap colonial print united lawyers, tavern crowds, and merchants inside boycotts—ten years before Thomas Paine’s Common Sense."
+        }
+      ]
+    },
+    "aqapp_l08_src_c": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_pp_l8_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l08_s5_treaty_of_paris_1783.jpg"
+      ],
+      "title": "Signed Parchment & Wax Seals of the Treaty of Paris (1783)",
+      "eyebrow": "GUIDED SOURCE TOUR • DIPLOMATIC SIGNATURE LEAF, 1783",
+      "image": "/images/aqa_power_people/l08_s5_treaty_of_paris_1783.jpg",
+      "audio": "/audio/source_tours/aqapp_l08_src_c.mp3",
+      "credit": "Definitive Treaty of Peace (3 September 1783) • U.S. National Archives (Public Domain)",
+      "durationSec": 34.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Article 10th Ratification",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Trace flowing copperplate ink under Article Tenth setting six months for ratified peace—concluding Britain’s humiliating defeat at Yorktown."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Crimson Wax Seals",
+          "startSec": 10.3,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 84,
+          "subtitle": "Look along the bottom blue ribbon linking David Hartley’s British seal cleanly alongside John Adams, Benjamin Franklin, and John Jay’s signatures."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shockwaves Inside Britain",
+          "startSec": 22.4,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Losing thirteen colonies humbled George III in Parliament and armed Manchester reformers asking why giant industrial cities held zero MPs."
+        }
+      ]
+    },
+    "aqapp_l09_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_pp_l9_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l09_s1_peterloo_dreadful_scene.jpg"
+      ],
+      "title": "Dreadful Scene at Manchester, 16 August 1819 (Peterloo)",
+      "eyebrow": "GUIDED SOURCE TOUR • RADICAL BROADSIDE PRINT, 1819",
+      "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
+      "audio": "/audio/source_tours/aqapp_l09_src_a.mp3",
+      "credit": "Contemporary London Engraving of Peterloo (1819) • British Museum / People’s History Museum (Public Domain)",
+      "durationSec": 35.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raised Swords on Crowds",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 52,
+          "subtitle": "Look right at mounted yeomanry horsemen hacking downward with raised sabres through dense unarmed crowds clutching Liberty or Death standards."
+        },
+        {
+          "id": "b2",
+          "label": "2. Women & Children Trampled",
+          "startSec": 11.5,
+          "scale": 2,
+          "originX": 28,
+          "originY": 72,
+          "subtitle": "Down near the foreground corner, women in pale Sunday dresses shield fallen neighbours—highlighting peaceful family protest betrayed by panicked magistrates."
+        },
+        {
+          "id": "b3",
+          "label": "3. Backlash Built 1832 Reform",
+          "startSec": 23,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Though Tory ministers passed the repressive Six Acts after Peterloo, national revulsion swelled the Political Unions driving 1832’s Reform Act."
+        }
+      ]
+    },
+    "aqapp_l10_src_b": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_pp_l10_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l10_s2_kennington_daguerreotype.jpg"
+      ],
+      "title": "Kennington Common Chartist Meeting Daguerreotype (1848)",
+      "eyebrow": "GUIDED SOURCE TOUR • WORLD’S FIRST PROTEST PHOTOGRAPH, 1848",
+      "image": "/images/aqa_power_people/l10_s2_kennington_daguerreotype.jpg",
+      "audio": "/audio/source_tours/aqapp_l10_src_b.mp3",
+      "credit": "William Edward Kilburn Daguerreotype of Kennington Common (10 April 1848) • Royal Collection / Wikimedia Commons (Public Domain)",
+      "durationSec": 35.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Open Speaker Wagons",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Push closely toward the raised horse-drawn wagons packed across the centre where Feargus O’Connor and Black chair William Cuffay addressed tens of thousands."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sea of Stovepipe Hats",
+          "startSec": 13.1,
+          "scale": 2,
+          "originX": 24,
+          "originY": 62,
+          "subtitle": "Examine orderly rows of artisans standing calmly in Sunday coats—contradicting Tory newspaper lies painting Chartists as violent incendiaries."
+        },
+        {
+          "id": "b3",
+          "label": "3. Short Defeat, Long Triumph",
+          "startSec": 23.3,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Wellington’s 85,000 constables kept them south of the Thames—yet five of Chartism’s Six Points quietly became British law by 1918."
+        }
+      ]
+    },
+    "aqapp_l11_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_pp_l11_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l11_s1_sugar_boycott_1792.jpg"
+      ],
+      "title": "James Gillray: The Anti-Saccharrites (1792)",
+      "eyebrow": "GUIDED SOURCE TOUR • BRITISH MUSEUM SATIRE, 1792",
+      "image": "/images/aqa_power_people/l11_s1_sugar_boycott_1792.jpg",
+      "audio": "/audio/source_tours/aqapp_l11_src_a.mp3",
+      "credit": "James Gillray, The Anti-Saccharrites (1792) • British Museum (Public Domain)",
+      "durationSec": 33.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Royal Tea & Bitter Sugar",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 48,
+          "subtitle": "Spot George III and Queen Charlotte beaming gleefully at unsweetened tea, praising penny savings while secretly mocking royal miserliness."
+        },
+        {
+          "id": "b2",
+          "label": "2. Grimacing Young Princesses",
+          "startSec": 10.4,
+          "scale": 2,
+          "originX": 74,
+          "originY": 50,
+          "subtitle": "Over right sit their young princesses gagging on bitter cups—a cynical cartoonist twisting Britain’s real moral boycott of Caribbean slave sugar."
+        },
+        {
+          "id": "b3",
+          "label": "3. Unwitting Proof of Scale",
+          "startSec": 21.9,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "A London comic joke only landed if buyers already knew 300,000 British households boycotted slave sugar—proving women’s shopping reshaped politics."
+        }
+      ]
+    },
+    "aqapp_l12_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_pp_l12_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l12_s1_tolpuddle_martyrs_portraits.jpg"
+      ],
+      "title": "Gravestone of Tolpuddle Leader George Loveless (1874)",
+      "eyebrow": "GUIDED SOURCE TOUR • SILOAM CEMETERY MEMORIAL, ONTARIO",
+      "image": "/images/aqa_power_people/l12_s1_tolpuddle_martyrs_portraits.jpg",
+      "audio": "/audio/source_tours/aqapp_l12_src_a.mp3",
+      "credit": "Headstone of George and Elizabeth Loveless, Ontario • Wikimedia Commons (Public Domain)",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved Twin Oval Plaques",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 34,
+          "originY": 46,
+          "subtitle": "Read the weathered marble inscription honouring George Loveless, Dorset ploughman transported to Australia in 1834 for swearing an early farm union oath."
+        },
+        {
+          "id": "b2",
+          "label": "2. Buried Far From Dorset",
+          "startSec": 12.5,
+          "scale": 2,
+          "originX": 68,
+          "originY": 48,
+          "subtitle": "Beside him lies his wife Elizabeth in Ontario, Canada—revealing why five pardoned Tolpuddle families emigrated when angry Dorset landlords blacklisted them."
+        },
+        {
+          "id": "b3",
+          "label": "3. Legacy Across British Labour",
+          "startSec": 24.5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Eight hundred thousand signatures had forced their 1836 pardon, turning six pious rural farmworkers into the immortal conscience of British trade unions."
+        }
+      ]
+    },
+    "aqapp_l13_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_pp_l13_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l13_s1_suffragette_punch_1910.jpg"
+      ],
+      "title": "Punch Cartoon: The Suffragette That Knew Jiu-Jitsu (1910)",
+      "eyebrow": "GUIDED SOURCE TOUR • PUNCH MAGAZINE SATIRE, JULY 1910",
+      "image": "/images/aqa_power_people/l13_s1_suffragette_punch_1910.jpg",
+      "audio": "/audio/source_tours/aqapp_l13_src_a.mp3",
+      "credit": "Arthur Wallis Mills Cartoon in Punch (6 July 1910) • British Library Archive (Public Domain)",
+      "durationSec": 38.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Helmeted Bobbies",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 34,
+          "originY": 48,
+          "subtitle": "Spot twenty huge burly London policemen huddled nervously behind wooden railings, exaggerating official male panic over Edith Garrud’s Suffragette self-defence classes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lone Small Woman Front",
+          "startSec": 12.3,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 62,
+          "subtitle": "Out front stands one calm small Suffragette clutching her reticule—simultaneously mocking weak police and casting militant women as unnatural street brawlers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Real Violence Hidden",
+          "startSec": 24.6,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Four months after this cartoon joked gently about Parliament Square, Black Friday saw real mounted constables batter peaceful women for six hours."
+        }
+      ]
+    },
+    "aqapp_l13_src_b": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_pp_l13_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l13_s2_wspu_hunger_medal.jpg"
+      ],
+      "title": "WSPU Silver Hunger Strike Medal of Helen MacRae (c.1912)",
+      "eyebrow": "GUIDED SOURCE TOUR • SUFFRAGETTE ARTEFACT, MUSEUM OF LONDON",
+      "image": "/images/aqa_power_people/l13_s2_wspu_hunger_medal.jpg",
+      "audio": "/audio/source_tours/aqapp_l13_src_b.mp3",
+      "credit": "Silver WSPU Hunger Strike Medal Awarded to Helen MacRae • Museum of London / Wikimedia Commons (CC)",
+      "durationSec": 35.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Purple, White & Green",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 30,
+          "subtitle": "Examine the faded silk ribbon—purple for dignity, white for purity, green for hope—crowned with silver bars marking separate prison sentences."
+        },
+        {
+          "id": "b2",
+          "label": "2. For Valour & Fed By Force",
+          "startSec": 11.2,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 72,
+          "subtitle": "Look closely at the engraved silver disc reading For Valour—deliberately copying military Victoria Crosses to honour women force-fed inside Holloway Gaol."
+        },
+        {
+          "id": "b3",
+          "label": "3. Moral Sacrifice Changes Politics",
+          "startSec": 22.9,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Turning prison suffering into public military honour shamed Asquith’s Cat and Mouse Act and kept votes for women unignorable until 1918."
+        }
+      ]
+    },
+    "aqapp_l16_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_pp_l16_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l16_s1_windrush_passenger_list.jpg"
+      ],
+      "title": "Board of Trade Passenger List: M.V. Empire Windrush (1948)",
+      "eyebrow": "GUIDED SOURCE TOUR • THE NATIONAL ARCHIVES BT 26/1237",
+      "image": "/images/aqa_power_people/l16_s1_windrush_passenger_list.jpg",
+      "audio": "/audio/source_tours/aqapp_l16_src_a.mp3",
+      "credit": "Board of Trade Inward Passenger Manifest, Tilbury (22 June 1948) • The National Archives BT 26/1237 (OGL v3.0)",
+      "durationSec": 40.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Official British Citizens Stamp",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 34,
+          "originY": 32,
+          "subtitle": "Check the official London port stamp confirming Empire Windrush docked at Tilbury from Kingston on 22 June 1948 carrying legal British subjects."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nurses, Veterans & Trades",
+          "startSec": 13.3,
+          "scale": 2,
+          "originX": 62,
+          "originY": 66,
+          "subtitle": "Down typed rows wait carpenters, clerks, RAF servicemen, and nurses answering postwar Britain’s urgent calls to rebuild transport and the new NHS."
+        },
+        {
+          "id": "b3",
+          "label": "3. Legal Rights vs Daily Racism",
+          "startSec": 26.6,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Legal entry could not stop No Blacks signs or police bias—sparking Claudia Jones, the 1963 Bristol Bus Boycott, and post-1965 Race Acts."
+        }
+      ]
+    }
+  }
+}

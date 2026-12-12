@@ -2,124 +2,88 @@
   "version": 1,
   "clips": {
     "aqa_america_opportunity_l01_prologue": {
-      "hash": "c260cac53f919699",
-      "textHash": "c260cac53f919699",
-      "bytes": 106560,
+      "hash": "8deacc630efb3f54",
+      "bytes": 80396,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.286Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:13:14.353Z"
     },
     "aqa_america_opportunity_l02_prologue": {
-      "hash": "ae036dc4e85cf1a2",
-      "textHash": "ae036dc4e85cf1a2",
-      "bytes": 114048,
+      "hash": "b5447fdb26f16e73",
+      "bytes": 88268,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.288Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:13:15.614Z"
     },
     "aqa_america_opportunity_l03_prologue": {
-      "hash": "a7e647681a8e9bc9",
-      "textHash": "a7e647681a8e9bc9",
-      "bytes": 114768,
+      "hash": "4499b3a8d36d44fd",
+      "bytes": 90668,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.288Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:14:08.025Z"
     },
     "aqa_america_opportunity_l04_prologue": {
-      "hash": "edff4b17cdf5c255",
-      "textHash": "edff4b17cdf5c255",
-      "bytes": 107280,
+      "hash": "97002530291444a4",
+      "bytes": 78764,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.288Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:14:08.465Z"
     },
     "aqa_america_opportunity_l05_prologue": {
-      "hash": "29547e24e6789590",
-      "textHash": "29547e24e6789590",
-      "bytes": 104400,
+      "hash": "02a3fcf7db8e2eba",
+      "bytes": 86060,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.289Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:14:09.494Z"
     },
     "aqa_america_opportunity_l06_prologue": {
-      "hash": "6aaa6b9581113ead",
-      "textHash": "6aaa6b9581113ead",
-      "bytes": 114480,
+      "hash": "fb5e0384b2f4dbff",
+      "bytes": 84716,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.289Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:14:09.977Z"
     },
     "aqa_america_opportunity_l07_prologue": {
-      "hash": "d712a391a16e9e66",
-      "textHash": "d712a391a16e9e66",
-      "bytes": 110592,
+      "hash": "923b594674931b0f",
+      "bytes": 82988,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.291Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:14:10.586Z"
     },
     "aqa_america_opportunity_l08_prologue": {
-      "hash": "a11ae5ff36b77314",
-      "textHash": "a11ae5ff36b77314",
-      "bytes": 118656,
+      "hash": "c31b4f06b5b6af1e",
+      "bytes": 94220,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.294Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:14:11.142Z"
     },
     "aqa_america_opportunity_l09_prologue": {
-      "hash": "6812285ce645a845",
-      "textHash": "6812285ce645a845",
-      "bytes": 110016,
+      "hash": "69ce15953273705e",
+      "bytes": 91724,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.297Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:14:11.809Z"
     },
     "aqa_america_opportunity_l10_prologue": {
-      "hash": "6af5ff8222b7a281",
-      "textHash": "6af5ff8222b7a281",
-      "bytes": 112032,
+      "hash": "71cf839e4ad3bb43",
+      "bytes": 86060,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.297Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:14:03.979Z"
     },
     "aqa_america_opportunity_l11_prologue": {
-      "hash": "c0d08949abee6007",
-      "textHash": "c0d08949abee6007",
-      "bytes": 129024,
+      "hash": "4d1a431f2e035e2f",
+      "bytes": 102380,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.299Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:14:04.467Z"
     },
     "aqa_america_opportunity_l12_prologue": {
-      "hash": "acfc26eb8c6eb872",
-      "textHash": "acfc26eb8c6eb872",
-      "bytes": 112464,
+      "hash": "5c3d9336966c8797",
+      "bytes": 93356,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:22:43.300Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:14:04.861Z"
     }
   }
 }

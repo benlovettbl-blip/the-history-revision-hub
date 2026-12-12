@@ -59,6 +59,7 @@ const ALL_SECONDARY_UNITS = [
   'the_shoah',
   'cold_war',
   'post_war_britain',
+  'us_civil_rights',
   // GCSE Units
   'american_west',
   'anglo_saxon_norman',
@@ -252,6 +253,22 @@ const UNIT_META = {
       'Social Change & Continuity, Grassroots vs Legislative Agency, Oral History & Contemporary Media Scrutiny.',
     summaryFallback:
       'Examines how Britain rebuilt after 1945 through women’s suffrage legacies, the 1948 NHS and Welfare State, Windrush and Commonwealth migration, the 1963 Bristol Bus Boycott, Race Relations legislation, and late-20th-century social change.',
+  },
+  us_civil_rights: {
+    stage: 'KS3',
+    cohortBadge: 'Year 9 • KS3 Modern World & Transatlantic Rights (1954–1968)',
+    accent: '#1e3a8a',
+    accentDark: '#172554',
+    accentSoft: '#eff6ff',
+    accentBorder: '#bfdbfe',
+    curriculumFocus:
+      'KS3 National Curriculum: Modern world & transatlantic rights (1954–1968) — Brown v. Board, Montgomery Bus Boycott, Little Rock, Sit-Ins & SNCC, Birmingham & Washington, Selma & Voting Rights, Malcolm X & Black Power, and Britain’s 1963 Bristol Bus Boycott.',
+    disciplinaryThreads:
+      'Cause & Consequence, Evidential Weight across Visual/Material Sources, Historical Interpretations, and Transatlantic Comparison.',
+    summaryFallback:
+      'Traces how Black Americans and allies broke written Jim Crow segregation from 1954 to 1968 through courtroom breakthroughs, boycotts, student sit-ins, Freedom Rides, and Northern urban campaigns—while inspiring British protest from the 1963 Bristol Bus Boycott to the 1968 Mexico City Olympics.',
+    safeguardingDefault:
+      'Pastoral & Pedagogical Framing: Teach Jim Crow violence, Emmett Till (1955), Birmingham (1963), and Bloody Sunday (1965) with solemn dignity and human agency; never simulate racist slurs, lynchings, or white-supremacist/KKK roleplay.',
   },
 
   // --- PEARSON EDEXCEL GCSE (9–1) ---

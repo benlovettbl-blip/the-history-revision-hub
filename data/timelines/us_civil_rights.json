@@ -1,0 +1,652 @@
+{
+  "unitId": "us_civil_rights",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "US Civil Rights & Global Protest (1954–1968)",
+  "eyebrow": "KEY STAGE 3 HISTORY • YEAR 9 ENQUIRY CHRONOLOGY • 18 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "part_1",
+      "code": "Part 1",
+      "badge": "PART 1 • 1954–1957",
+      "pillLabel": "Part 1: Courts & Boycotts",
+      "title": "Part 1: Jim Crow Lawsuits, Emmett Till, Montgomery & Little Rock (1954–1957)",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "part_2",
+      "code": "Part 2",
+      "badge": "PART 2 • 1960–1963",
+      "pillLabel": "Part 2: Direct Action",
+      "title": "Part 2: Sit-Ins, Freedom Rides, Birmingham & March on Washington (1960–1963)",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "part_3",
+      "code": "Part 3",
+      "badge": "PART 3 • 1964–1968",
+      "pillLabel": "Part 3: Voting & Black Power",
+      "title": "Part 3: Freedom Summer, Selma, Voting Rights & Black Power (1964–1968)",
+      "color": "#0f766e",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "part_4",
+      "code": "Part 4",
+      "badge": "PART 4 • 1963–1968",
+      "pillLabel": "Part 4: Britain & Global Links",
+      "title": "Part 4: Bristol Bus Boycott, UK Race Relations Acts & Mexico City 1968",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "uscr_ms_1",
+      "era": "part_1",
+      "date": "1896 – May 1954",
+      "shortDate": "May 1954",
+      "shortTitle": "Jim Crow & Brown v. Board",
+      "title": "Overturning 'Separate but Equal' at the US Supreme Court",
+      "specTag": "Enquiry 1 • Constitutional Landmark",
+      "enquiryQuestion": "Why was Jim Crow so hard to break—and how did Brown and Emmett Till start change?",
+      "lessonIndex": 0,
+      "stageNum": 2,
+      "imageUrl": "/units/usa/assets/sources/thurgood_marshall_naacp_counsel.jpg",
+      "imageCaption": "NAACP legal counsel Thurgood Marshall alongside George Hayes and James Nabrit Jr. outside the Supreme Court after the unanimous Brown v. Board ruling (17 May 1954).",
+      "catalyst": "For decades, the 1896 **Plessy v. Ferguson** ruling let Southern states enforce **Jim Crow segregation** under **'separate but equal'**.",
+      "turningPoint": "On **17 May 1954**, NAACP lawyer **Thurgood Marshall** won a unanimous **9–0 Brown v. Board** ruling declaring segregated schools **'inherently unequal'**.",
+      "impact": "When **Brown II (1955)** only told districts to integrate with **'all deliberate speed'**, white **Citizens’ Councils** stalled school desegregation.",
+      "bridgeToNext": "Meanwhile, brutal violence in Mississippi showed how little court rulings alone protected Black lives.",
+      "keyAgents": [
+        "Thurgood Marshall"
+      ],
+      "keyTerms": [
+        {
+          "term": "Jim Crow Laws",
+          "definition": "Southern state and local laws enforcing racial segregation and restricting Black voting rights."
+        },
+        {
+          "term": "Brown v. Board (1954)",
+          "definition": "Unanimous US Supreme Court judgment declaring segregated public schools unconstitutional."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "uscr_ms_2",
+      "era": "part_1",
+      "date": "August – September 1955",
+      "shortDate": "Aug–Sep 1955",
+      "shortTitle": "Murder of Emmett Till",
+      "title": "Emmett Till’s Open-Casket Funeral & An All-White Acquittal",
+      "specTag": "Enquiry 1 • Moral Shockwave",
+      "enquiryQuestion": "Why was Jim Crow so hard to break—and how did Brown and Emmett Till start change?",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/usa/kt1/usa_l04_b1_mamie_till_funeral_burr_oak_1955.jpg",
+      "imageCaption": "Mamie Till Bradley outside her son Emmett’s Chicago funeral in September 1955: Demanding an open casket so the nation saw racist violence first-hand.",
+      "catalyst": "Visiting family in Mississippi, fourteen-year-old **Emmett Till** was abducted and murdered after a white shopkeeper’s accusation.",
+      "turningPoint": "**Mamie Till-Mobley** insisted on an **open-casket funeral** in Chicago seen by 50,000 mourners and printed across **Jet magazine**.",
+      "impact": "An **all-white jury** freed the killers in **67 minutes** despite **Mose Wright**’s testimony, radicalising a generation across America.",
+      "bridgeToNext": "Months later in Montgomery, Rosa Parks remembered Emmett Till when she refused to give up her bus seat.",
+      "keyAgents": [
+        "Mamie Till-Mobley",
+        "Mose Wright"
+      ],
+      "keyTerms": [
+        {
+          "term": "All-White Jury",
+          "definition": "Court jury picked only from white registered voters, blocking convictions for racist murders."
+        },
+        {
+          "term": "Jet Magazine",
+          "definition": "African American news weekly that published unretouched funeral photographs seen nationwide."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "uscr_ms_3",
+      "era": "part_1",
+      "date": "1–5 December 1955",
+      "shortDate": "Dec 1955",
+      "shortTitle": "Rosa Parks & Bus Boycott",
+      "title": "Rosa Parks’s Arrest & Jo Ann Robinson’s 35,000 Flyers",
+      "specTag": "Enquiry 2 • Mass Organising",
+      "enquiryQuestion": "How did ordinary citizens win in Montgomery and Little Rock despite fierce white resistance?",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
+      "imageCaption": "Montgomery Police booking card and fingerprints of seamstress and NAACP secretary Rosa Parks, 1 December 1955 (Public Domain).",
+      "catalyst": "Segregated buses forced Black passengers to pay at the front, step outside, and reboard at the back despite paying full fares.",
+      "turningPoint": "When **Rosa Parks** refused her seat on **1 December 1955**, **Jo Ann Robinson** printed **35,000 flyers** overnight as **E.D. Nixon** and churches rallied **MIA**.",
+      "impact": "Ninety percent of Black commuters stayed off Montgomery buses on Monday 5 December, electing **Dr Martin Luther King** president.",
+      "bridgeToNext": "Organised carpools and Supreme Court lawyers kept pressure on Montgomery for 381 days.",
+      "keyAgents": [
+        "Rosa Parks",
+        "Jo Ann Robinson"
+      ],
+      "keyTerms": [
+        {
+          "term": "Montgomery Improvement Association",
+          "definition": "Community coalition led by Dr Martin Luther King that coordinated the 381-day bus boycott."
+        },
+        {
+          "term": "Economic Boycott",
+          "definition": "Organised refusal to buy goods or bus tickets until discriminatory rules are scrapped."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "uscr_ms_4",
+      "era": "part_1",
+      "date": "November – December 1956",
+      "shortDate": "Nov 1956",
+      "shortTitle": "Browder v. Gayle Victory",
+      "title": "381-Day Carpool Resilience & Supreme Court Desegregation",
+      "specTag": "Enquiry 2 • Boycott Victory",
+      "enquiryQuestion": "How did ordinary citizens win in Montgomery and Little Rock despite fierce white resistance?",
+      "lessonIndex": 1,
+      "stageNum": 2,
+      "imageUrl": "/images/usa/kt1/usa_l03_b3_mlk_coretta_montgomery_court_1956.jpg",
+      "imageCaption": "Dr Martin Luther King and Coretta Scott King outside Montgomery courthouse in 1956 during legal battles supporting the 381-day boycott.",
+      "catalyst": "City officials fined carpool drivers, bombed **King’s** home, and tried to starve out the boycott economically.",
+      "turningPoint": "**325 volunteer drivers** sustained **381 days** of walks and carpools while **Browder v. Gayle** challenged Alabama bus laws in court.",
+      "impact": "The US Supreme Court upheld **Browder v. Gayle (1956)**, forcing Montgomery buses to integrate on **21 December 1956**.",
+      "bridgeToNext": "Less than a year later, Arkansas showed that white state governors would still defy federal court orders.",
+      "keyAgents": [
+        "Dr Martin Luther King",
+        "Fred Gray"
+      ],
+      "keyTerms": [
+        {
+          "term": "Browder v. Gayle (1956)",
+          "definition": "Supreme Court ruling that Montgomery’s segregated city bus laws were unconstitutional."
+        },
+        {
+          "term": "Church Carpools",
+          "definition": "Dispatch network of Black-owned station wagons and drivers replacing segregated public buses."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "uscr_ms_5",
+      "era": "part_1",
+      "date": "September 1957",
+      "shortDate": "Sep 1957",
+      "shortTitle": "Little Rock Nine & Troops",
+      "title": "Governor Faubus’s Blockade vs Eisenhower’s 101st Airborne",
+      "specTag": "Enquiry 2 • Federal Enforcement",
+      "enquiryQuestion": "How did ordinary citizens win in Montgomery and Little Rock despite fierce white resistance?",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+      "imageCaption": "Soldiers of the US 101st Airborne Division escorting Little Rock Nine pupils outside Central High School, September 1957 (NARA).",
+      "catalyst": "Arkansas Governor **Orval Faubus** used National Guard bayonets to bar nine Black teenagers—including **Elizabeth Eckford**—from Central High.",
+      "turningPoint": "Global television images forced **President Eisenhower** to deploy **1,000 paratroopers** of the **101st Airborne** to protect the **Little Rock Nine**.",
+      "impact": "Eight of the nine completed the year under guard, though Faubus closed Little Rock high schools in **1958** to stall integration.",
+      "bridgeToNext": "Impatient with slow court battles, college students launched bold new direct action in 1960.",
+      "keyAgents": [
+        "Elizabeth Eckford",
+        "President Dwight Eisenhower"
+      ],
+      "keyTerms": [
+        {
+          "term": "Little Rock Nine",
+          "definition": "Nine Black teenagers who braved hostile crowds to desegregate Central High School in Arkansas."
+        },
+        {
+          "term": "Federal Intervention",
+          "definition": "Use of national troops or US marshals by a president to enforce Supreme Court civil rights orders."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "uscr_ms_6",
+      "era": "part_2",
+      "date": "February – April 1960",
+      "shortDate": "Feb 1960",
+      "shortTitle": "Greensboro Sit-Ins & SNCC",
+      "title": "Four Freshmen at Woolworth’s & Birth of Student SNCC",
+      "specTag": "Enquiry 3 • Youth Direct Action",
+      "enquiryQuestion": "How did students transform non-violent direct action during the Sit-Ins and Freedom Rides?",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/units/usa/assets/sources/greensboro_four_1960.jpg",
+      "imageCaption": "The Greensboro Four (Joseph McNeil, Franklin McCain, Ezell Blair Jr., David Richmond) leaving Woolworth’s in February 1960 (Public Domain).",
+      "catalyst": "Young Black students saw segregated store counters accept their money for notebooks while barring them from sitting down for coffee.",
+      "turningPoint": "On **1 February 1960**, four **Greensboro** freshmen sat politely at Woolworth’s, inspiring **sit-ins in 55 cities** and **Ella Baker’s** April **SNCC** launch.",
+      "impact": "Over **50,000 students** tested lunch counters, libraries, and pools, forcing Woolworth’s Greensboro branch to integrate by **July 1960**.",
+      "bridgeToNext": "The next spring, student and CORE volunteers took direct action onto interstate Greyhound buses.",
+      "keyAgents": [
+        "Ella Baker",
+        "Franklin McCain"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sit-In Protest",
+          "definition": "Calmly occupying whites-only seats and refusing to leave until served or arrested."
+        },
+        {
+          "term": "SNCC",
+          "definition": "Student Nonviolent Coordinating Committee formed in 1960 to empower local student activists."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "uscr_ms_7",
+      "era": "part_2",
+      "date": "May – November 1961",
+      "shortDate": "May 1961",
+      "shortTitle": "Freedom Rides & ICC Ban",
+      "title": "Anniston Firebombing, Diane Nash’s Riders & Interstate Ruling",
+      "specTag": "Enquiry 3 • Highway Direct Action",
+      "enquiryQuestion": "How did students transform non-violent direct action during the Sit-Ins and Freedom Rides?",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/units/usa/assets/sources/freedom_riders_anniston_nps_1961.jpg",
+      "imageCaption": "Flaming Greyhound bus outside Anniston, Alabama after white supremacists slashed its tyres and threw an incendiary bomb, 14 May 1961 (NPS).",
+      "catalyst": "**CORE** launched mixed-race **Freedom Rides** from Washington in **May 1961** to test compliance with Supreme Court rulings on interstate buses.",
+      "turningPoint": "After Klansmen firebombed a bus in **Anniston**, **Diane Nash** sent fresh **SNCC** students to ride into **Jackson** jail rather than let mobs win.",
+      "impact": "Over **400 riders** filled Mississippi prisons, compelling **Robert Kennedy** and the **ICC** to outlaw segregated terminals from **November 1961**.",
+      "bridgeToNext": "By 1963, organisers targeted Alabama’s most violently segregated city to force a federal Civil Rights Act.",
+      "keyAgents": [
+        "Diane Nash",
+        "John Lewis"
+      ],
+      "keyTerms": [
+        {
+          "term": "Freedom Rides (1961)",
+          "definition": "Interracial bus journeys testing whether Southern states obeyed federal desegregation rulings."
+        },
+        {
+          "term": "ICC Desegregation Order",
+          "definition": "November 1961 federal rule banning 'Whites Only' signs across interstate buses and terminals."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "uscr_ms_8",
+      "era": "part_2",
+      "date": "April – May 1963",
+      "shortDate": "May 1963",
+      "shortTitle": "Birmingham Children’s Crusade",
+      "title": "Project C, Letter from Birmingham Jail & Fire Hoses",
+      "specTag": "Enquiry 4 • Media Confrontation",
+      "enquiryQuestion": "Why did Birmingham and the March on Washington break the deadlock on federal civil rights law?",
+      "lessonIndex": 3,
+      "stageNum": 2,
+      "imageUrl": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+      "imageCaption": "Police deploying high-pressure fire hoses and police dogs against young marchers in Birmingham, Alabama, May 1963.",
+      "catalyst": "Police chief **Bull Connor** enforced harsh segregation in Birmingham, prompting **Fred Shuttlesworth** and **SCLC** to launch boycotts and marches.",
+      "turningPoint": "**King** penned **Letter from Birmingham Jail** before **James Bevel** led schoolchildren in the **Children’s Crusade**, met with **fire hoses** and **dogs**.",
+      "impact": "Shamed by front-page photos worldwide, **President Kennedy** announced a federal **Civil Rights Bill** in **June 1963**.",
+      "bridgeToNext": "Campaigners united in August 1963 to show massive national support for Kennedy’s bill.",
+      "keyAgents": [
+        "Dr Martin Luther King",
+        "Fred Shuttlesworth"
+      ],
+      "keyTerms": [
+        {
+          "term": "Children’s Crusade (1963)",
+          "definition": "Peaceful May 1963 marches of Birmingham school pupils that filled jails and exposed police brutality."
+        },
+        {
+          "term": "Letter from Birmingham Jail",
+          "definition": "King’s April 1963 defence of urgent non-violent direct action against unjust segregation laws."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "uscr_ms_9",
+      "era": "part_2",
+      "date": "28 August 1963",
+      "shortDate": "28 Aug 1963",
+      "shortTitle": "March on Washington",
+      "title": "250,000 Marchers for Jobs & Freedom on the National Mall",
+      "specTag": "Enquiry 4 • National Coalition",
+      "enquiryQuestion": "Why did Birmingham and the March on Washington break the deadlock on federal civil rights law?",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/units/usa/assets/sources/mlk-waving-washington-1963.jpg",
+      "imageCaption": "Dr Martin Luther King waving beside fellow leaders at the Lincoln Memorial on 28 August 1963 during the March on Washington.",
+      "catalyst": "Southern senators stalled Congress while **A. Philip Randolph** and **Bayard Rustin** organised a peaceful national rally for jobs and laws.",
+      "turningPoint": "On **28 August 1963**, **250,000 people** filled Washington to hear **John Lewis**, **Mahalia Jackson**, and **King’s** **'I Have a Dream'** speech.",
+      "impact": "Television viewers nationwide saw an orderly, multi-racial coalition—though weeks later Klansmen murdered four girls at **16th Street Baptist Church**.",
+      "bridgeToNext": "After Kennedy’s assassination, Lyndon Johnson steered the landmark Civil Rights Act through Congress.",
+      "keyAgents": [
+        "Bayard Rustin",
+        "Dr Martin Luther King"
+      ],
+      "keyTerms": [
+        {
+          "term": "March on Washington (1963)",
+          "definition": "250,000-strong peaceful rally uniting civil rights and labour groups behind federal reform."
+        },
+        {
+          "term": "16th Street Bombing",
+          "definition": "September 1963 racist Klan bomb attack in Birmingham that killed four Black girls."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "uscr_ms_10",
+      "era": "part_2",
+      "date": "2 July 1964",
+      "shortDate": "2 Jul 1964",
+      "shortTitle": "Civil Rights Act 1964",
+      "title": "Federal Ban on Public Segregation & Workplace Discrimination",
+      "specTag": "Enquiry 4 • Legislative Breakthrough",
+      "enquiryQuestion": "Why did Birmingham and the March on Washington break the deadlock on federal civil rights law?",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
+      "imageCaption": "President Lyndon B. Johnson shaking hands with Dr Martin Luther King as he signs the Civil Rights Act on 2 July 1964.",
+      "catalyst": "Birmingham protests and Kennedy’s death pushed **President Lyndon B. Johnson** to demand sweeping federal anti-segregation laws.",
+      "turningPoint": "Johnson broke a **57-day Senate filibuster** and signed the **Civil Rights Act on 2 July 1964**, outlawing **Jim Crow public signs**.",
+      "impact": "Hotels, cafés, schools, and employers could no longer segregate by race—yet Southern **voting barriers** remained untouched.",
+      "bridgeToNext": "Across Mississippi, volunteers risked lives during Freedom Summer to demand ballots next.",
+      "keyAgents": [
+        "President Lyndon B. Johnson",
+        "Dr Martin Luther King"
+      ],
+      "keyTerms": [
+        {
+          "term": "Civil Rights Act (1964)",
+          "definition": "Federal law banning racial segregation in public accommodations, schools, and employment."
+        },
+        {
+          "term": "Filibuster",
+          "definition": "Marathon Senate delaying speeches used by segregationist politicians to try to block civil rights bills."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "uscr_ms_11",
+      "era": "part_3",
+      "date": "June – August 1964",
+      "shortDate": "Summer 1964",
+      "shortTitle": "Freedom Summer & Hamer",
+      "title": "Mississippi Freedom Schools & Fannie Lou Hamer’s MFDP Speech",
+      "specTag": "Enquiry 5 • Grassroots Voting",
+      "enquiryQuestion": "How did Freedom Summer and Selma secure the Voting Rights Act of 1965?",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/usa/kt2/usa_l2_2_b4_voter_education_project_loc.jpg",
+      "imageCaption": "SNCC Voter Education Project rally in 1964 encouraging Black citizens across the rural South to register and challenge rigged literacy tests (LOC).",
+      "catalyst": "Rigged **literacy tests**, **poll taxes**, and threats kept under **7%** of Mississippi’s Black adults registered to vote in **1964**.",
+      "turningPoint": "**SNCC** and **CORE** ran **Freedom Summer** schools despite murders of three volunteers, before **Fannie Lou Hamer** testified live for the **MFDP**.",
+      "impact": "Hamer’s raw speech exposed violent voter suppression nationwide, laying bare why another major voting crisis was coming in Alabama.",
+      "bridgeToNext": "Early in 1965, organisers marched toward Selma’s courthouse to win a federal Voting Rights Act.",
+      "keyAgents": [
+        "Fannie Lou Hamer",
+        "Bob Moses"
+      ],
+      "keyTerms": [
+        {
+          "term": "Freedom Summer (1964)",
+          "definition": "Mississippi voter registration, Freedom School, and MFDP campaign led by SNCC and local residents."
+        },
+        {
+          "term": "Literacy Test",
+          "definition": "Unfairly administered reading or constitutional exam used by white registrars to disqualify Black voters."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "uscr_ms_12",
+      "era": "part_3",
+      "date": "7 March 1965",
+      "shortDate": "7 Mar 1965",
+      "shortTitle": "Selma Bloody Sunday",
+      "title": "Trooper Attack on Edmund Pettus Bridge Stuns TV Audiences",
+      "specTag": "Enquiry 5 • Turning Point",
+      "enquiryQuestion": "How did Freedom Summer and Selma secure the Voting Rights Act of 1965?",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
+      "imageCaption": "Alabama state troopers advancing with clubs and tear gas against peaceful marchers at Edmund Pettus Bridge, Selma, 7 March 1965 (DOJ).",
+      "catalyst": "Only **383** of Dallas County’s **15,000** eligible Black citizens could vote; police murdered **Jimmie Lee Jackson** during protests.",
+      "turningPoint": "On **7 March 1965**, **John Lewis** and **600 marchers** walked over **Edmund Pettus Bridge**, where troopers charged with clubs and tear gas.",
+      "impact": "ABC interrupted its Sunday film to broadcast **Bloody Sunday**, uniting millions in outrage behind federal voting protection.",
+      "bridgeToNext": "Twenty-five thousand marchers soon walked safely to Montgomery before Congress acted.",
+      "keyAgents": [
+        "John Lewis",
+        "Amelia Boynton"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bloody Sunday (1965)",
+          "definition": "7 March 1965 police assault on peaceful voting rights marchers at Selma’s Edmund Pettus Bridge."
+        },
+        {
+          "term": "Dallas County Voter Roll",
+          "definition": "Selma county roll where registrars kept 97% of Black adults disenfranchised before 1965."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "uscr_ms_13",
+      "era": "part_3",
+      "date": "6 August 1965",
+      "shortDate": "6 Aug 1965",
+      "shortTitle": "Voting Rights Act 1965",
+      "title": "Outlawing Literacy Tests & Sending Federal Voter Registrars",
+      "specTag": "Enquiry 5 • Ballot Breakthrough",
+      "enquiryQuestion": "How did Freedom Summer and Selma secure the Voting Rights Act of 1965?",
+      "lessonIndex": 4,
+      "stageNum": 5,
+      "imageUrl": "/units/usa/assets/sources/lbj-signing-voting-rights-1965.jpg",
+      "imageCaption": "President Lyndon B. Johnson signing the Voting Rights Act in Washington on 6 August 1965 with Dr Martin Luther King watching.",
+      "catalyst": "Bloody Sunday and King’s **25,000-strong Selma-to-Montgomery march** forced President Johnson to ask Congress for voting protection.",
+      "turningPoint": "On **6 August 1965**, Johnson signed the **Voting Rights Act**, banning **literacy tests** and sending federal officials into Southern counties.",
+      "impact": "Within three years, **Mississippi Black voter registration** leaped from **6.7%** to nearly **60%**, and Southern courts soon struck down **poll taxes**.",
+      "bridgeToNext": "Yet new laws could not reach housing traps, joblessness, and biased policing in Northern cities.",
+      "keyAgents": [
+        "President Lyndon B. Johnson",
+        "John Lewis"
+      ],
+      "keyTerms": [
+        {
+          "term": "Voting Rights Act (1965)",
+          "definition": "Law outlawing discriminatory literacy tests and deploying federal voter registrars across the South."
+        },
+        {
+          "term": "Poll Tax",
+          "definition": "Annual cash fee required before voting, finally banned across state elections in 1966."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "uscr_ms_14",
+      "era": "part_3",
+      "date": "1964 – February 1965",
+      "shortDate": "1964–1965",
+      "shortTitle": "Malcolm X & Urban Critique",
+      "title": "Malcolm X Speaks for Self-Defence, Pride & Economic Justice",
+      "specTag": "Enquiry 6 • Northern Challenge",
+      "enquiryQuestion": "Why did Malcolm X and Black Power challenge King’s method in the late 1960s?",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
+      "imageCaption": "Dr Martin Luther King and Malcolm X meeting warmly at the US Capitol in March 1964 (Marion S. Trikosko, LOC).",
+      "catalyst": "In Harlem, Chicago, and Watts, **de facto segregation** in cramped tenements and job markets left families poor even without Jim Crow signs.",
+      "turningPoint": "**Malcolm X** urged Black pride, community self-reliance, and **self-defence** 'by any means necessary' before **his 1965 assassination**.",
+      "impact": "His speeches—and his **February 1965 visit to Smethwick, Britain**—deeply inspired younger Black activists on both sides of the Atlantic.",
+      "bridgeToNext": "Months later, anger over urban policing sparked major uprisings across Watts and Detroit.",
+      "keyAgents": [
+        "Malcolm X"
+      ],
+      "keyTerms": [
+        {
+          "term": "De Facto Segregation",
+          "definition": "Segregation created in practice by housing blocks, barred mortgages, and job bias rather than state signs."
+        },
+        {
+          "term": "Self-Defence",
+          "definition": "Malcolm X’s insistence that Black citizens had a right to protect themselves against racist attacks."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "uscr_ms_15",
+      "era": "part_3",
+      "date": "1966 – April 1968",
+      "shortDate": "1966–1968",
+      "shortTitle": "Black Power & Fair Housing",
+      "title": "Black Panthers, Memphis Strike & the 1968 Fair Housing Act",
+      "specTag": "Enquiry 6 • Black Power & Reform",
+      "enquiryQuestion": "Why did Malcolm X and Black Power challenge King’s method in the late 1960s?",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/usa/kt2/usa_l2_4_b4_mlk_memphis_sanitation_march_1968.jpg",
+      "imageCaption": "Dr Martin Luther King marching alongside Memphis sanitation workers carrying 'I AM A MAN' placards, 28 March 1968 (Public Domain).",
+      "catalyst": "Urban riots in **Watts (1965)** and **Detroit (1967)** exposed deep economic divides while **Stokely Carmichael** rallied **'Black Power'** in **1966**.",
+      "turningPoint": "**Huey Newton** and **Bobby Seale** built **Black Panther** free breakfasts and police patrols; **King** backed striking **Memphis** dustmen before his **1968 murder**.",
+      "impact": "Days after King’s death on **4 April 1968**, Congress passed the **Fair Housing Act (1968)** outlawing racial bias in homes and mortgages.",
+      "bridgeToNext": "Meanwhile, British and global protesters were already adapting American civil rights tactics.",
+      "keyAgents": [
+        "Stokely Carmichael",
+        "Huey Newton"
+      ],
+      "keyTerms": [
+        {
+          "term": "Black Power",
+          "definition": "1966 call for Black political strength, cultural pride, economic control, and community self-defence."
+        },
+        {
+          "term": "Fair Housing Act (1968)",
+          "definition": "US law passed in April 1968 barring racial discrimination in selling, renting, or financing homes."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "uscr_ms_16",
+      "era": "part_4",
+      "date": "April – August 1963",
+      "shortDate": "Apr–Aug 1963",
+      "shortTitle": "Bristol Bus Boycott",
+      "title": "Guy Bailey, Roy Hackett & Bristol’s Colour Bar Defeated",
+      "specTag": "Enquiry 7 • British Civil Rights",
+      "enquiryQuestion": "How did American civil rights inspire global protest—from Bristol in 1963 to Mexico City in 1968?",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+      "imageCaption": "Bristol University students marching in spring 1963 against the Bristol Omnibus Company colour bar (Public Domain / Bristol Archive).",
+      "catalyst": "Britain’s **1950s colour bar** blocked Black citizens from buses and housing, exposed when **Guy Bailey’s** April 1963 bus interview was abruptly cancelled.",
+      "turningPoint": "**Roy Hackett** and **Paul Stephenson** led a **60-day Bristol Bus Boycott**, winning the same afternoon as Washington (**28 August 1963**).",
+      "impact": "Weeks later, **Raghbir Singh** became Bristol’s first non-white conductor, exposing why Parliament needed national anti-discrimination laws.",
+      "bridgeToNext": "Pressure from Bristol, Claudia Jones, and CARD drove Britain’s first Race Relations Acts.",
+      "keyAgents": [
+        "Roy Hackett",
+        "Paul Stephenson"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bristol Bus Boycott (1963)",
+          "definition": "Peaceful boycott inspired by Montgomery that ended the Bristol Omnibus Company’s racial hiring ban."
+        },
+        {
+          "term": "Colour Bar",
+          "definition": "Unwritten British practice barring Black and Asian citizens from certain jobs, pubs, and housing."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "uscr_ms_17",
+      "era": "part_4",
+      "date": "1965 – 1968",
+      "shortDate": "1965–1968",
+      "shortTitle": "UK Race Relations Acts",
+      "title": "From Public Colour Bars to British Legal Protections",
+      "specTag": "Enquiry 7 • UK Legislation",
+      "enquiryQuestion": "How did American civil rights inspire global protest—from Bristol in 1963 to Mexico City in 1968?",
+      "lessonIndex": 6,
+      "stageNum": 3,
+      "imageUrl": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
+      "imageCaption": "Bristol South East MP Tony Benn, who backed the 1963 Bristol Bus Boycott and supported UK Race Relations legislation in Parliament.",
+      "catalyst": "**Claudia Jones**, Bristol campaigners, and the **Campaign Against Racial Discrimination (CARD)** pushed Westminster to follow US laws.",
+      "turningPoint": "Parliament passed Britain’s **Race Relations Act (1965)** banning public colour bars, expanded in **1968** to cover jobs and housing.",
+      "impact": "Although enforcement began slowly, racial discrimination was outlawed in British public life and workplaces for the first time.",
+      "bridgeToNext": "Months later, athletes at the Mexico City Olympics carried human rights protest to a global TV audience.",
+      "keyAgents": [
+        "Claudia Jones",
+        "Tony Benn"
+      ],
+      "keyTerms": [
+        {
+          "term": "Race Relations Act (1965)",
+          "definition": "First UK law banning racial discrimination in public places like hotels, pubs, and transport."
+        },
+        {
+          "term": "Race Relations Act (1968)",
+          "definition": "Expanded UK statute outlawing racial discrimination in jobs, housing, and mortgages."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "uscr_ms_18",
+      "era": "part_4",
+      "date": "16 October 1968",
+      "shortDate": "Oct 1968",
+      "shortTitle": "Mexico City Olympic Salute",
+      "title": "Tommie Smith, John Carlos & Peter Norman on the World Stage",
+      "specTag": "Enquiry 7 • Global Solidarity",
+      "enquiryQuestion": "How did American civil rights inspire global protest—from Bristol in 1963 to Mexico City in 1968?",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
+      "imageCaption": "Commemorative relief honouring Tommie Smith, John Carlos, and silver medallist Peter Norman at the 1968 Mexico City Olympic 200m podium (CC0).",
+      "catalyst": "Even after US and UK civil rights laws passed, poverty, unequal housing, and global anti-racist struggles remained urgent in **1968**.",
+      "turningPoint": "On **16 October 1968**, Black US sprinters **Tommie Smith** and **John Carlos** raised gloved fists on the podium beside white Australian **Peter Norman**.",
+      "impact": "Worn with Norman’s **OPHR badge** and black socks for poverty, their silent protest became one of history’s defining global human rights images.",
+      "keyAgents": [
+        "Tommie Smith",
+        "John Carlos"
+      ],
+      "keyTerms": [
+        {
+          "term": "Olympic Project for Human Rights",
+          "definition": "Athlete movement founded in 1967 using the 1968 Games to spotlight racism and poverty worldwide."
+        },
+        {
+          "term": "Transatlantic Protest",
+          "definition": "Cross-border exchange of tactics and solidarity linking American, British, and Australian campaigners."
+        }
+      ]
+    }
+  ]
+}

@@ -1916,158 +1916,158 @@
     ]
   },
   "aqa_america_opportunity_l01_prologue": {
-    "dur": 17.76,
+    "dur": 19.97,
     "sentences": [
       [
-        0.21,
-        8.9
+        0.08,
+        9.59
       ],
       [
-        9.37,
-        17.35
+        10.04,
+        19.65
       ]
     ]
   },
   "aqa_america_opportunity_l02_prologue": {
-    "dur": 19.01,
+    "dur": 21.94,
     "sentences": [
       [
         0.2,
-        8.69
+        9.85
       ],
       [
-        9.16,
-        18.61
+        10.65,
+        21.65
       ]
     ]
   },
   "aqa_america_opportunity_l03_prologue": {
-    "dur": 19.13,
+    "dur": 22.54,
     "sentences": [
       [
-        0.21,
-        8.89
+        0.08,
+        9.44
       ],
       [
-        9.38,
-        18.71
+        10.06,
+        22.25
       ]
     ]
   },
   "aqa_america_opportunity_l04_prologue": {
-    "dur": 17.88,
+    "dur": 19.58,
     "sentences": [
       [
-        0.2,
-        8.99
+        0.08,
+        9.84
       ],
       [
-        9.48,
-        17.49
+        10.34,
+        19.27
       ]
     ]
   },
   "aqa_america_opportunity_l05_prologue": {
-    "dur": 17.4,
+    "dur": 21.4,
     "sentences": [
       [
-        0.22,
-        8.4
+        0.19,
+        10.08
       ],
       [
-        8.91,
-        17.05
-      ]
-    ]
-  },
-  "aqa_america_opportunity_l06_prologue": {
-    "dur": 19.08,
-    "sentences": [
-      [
-        0.2,
-        9.19
-      ],
-      [
-        9.71,
-        18.69
-      ]
-    ]
-  },
-  "aqa_america_opportunity_l07_prologue": {
-    "dur": 18.43,
-    "sentences": [
-      [
-        0.2,
-        8.58
-      ],
-      [
-        9.08,
-        18.04
-      ]
-    ]
-  },
-  "aqa_america_opportunity_l08_prologue": {
-    "dur": 19.78,
-    "sentences": [
-      [
-        0.24,
-        10.28
-      ],
-      [
-        10.76,
-        19.38
-      ]
-    ]
-  },
-  "aqa_america_opportunity_l09_prologue": {
-    "dur": 18.34,
-    "sentences": [
-      [
-        0.2,
-        9.71
-      ],
-      [
-        10.18,
-        17.97
-      ]
-    ]
-  },
-  "aqa_america_opportunity_l10_prologue": {
-    "dur": 18.67,
-    "sentences": [
-      [
-        0.2,
-        10.06
-      ],
-      [
-        10.53,
-        18.3
-      ]
-    ]
-  },
-  "aqa_america_opportunity_l11_prologue": {
-    "dur": 21.5,
-    "sentences": [
-      [
-        0.24,
-        11.03
-      ],
-      [
-        11.53,
+        10.97,
         21.08
       ]
     ]
   },
-  "aqa_america_opportunity_l12_prologue": {
-    "dur": 18.74,
+  "aqa_america_opportunity_l06_prologue": {
+    "dur": 21.07,
     "sentences": [
       [
-        0.21,
-        10.31
+        0.19,
+        9.78
       ],
       [
-        10.79,
-        18.34
+        10.37,
+        20.77
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l07_prologue": {
+    "dur": 20.64,
+    "sentences": [
+      [
+        0.08,
+        9.75
+      ],
+      [
+        10.36,
+        20.33
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l08_prologue": {
+    "dur": 23.44,
+    "sentences": [
+      [
+        0.08,
+        11.94
+      ],
+      [
+        12.64,
+        23.09
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l09_prologue": {
+    "dur": 22.82,
+    "sentences": [
+      [
+        0.08,
+        11.76
+      ],
+      [
+        12.4,
+        22.52
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l10_prologue": {
+    "dur": 21.4,
+    "sentences": [
+      [
+        0.08,
+        11.55
+      ],
+      [
+        11.89,
+        21.09
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l11_prologue": {
+    "dur": 25.48,
+    "sentences": [
+      [
+        0.08,
+        13.29
+      ],
+      [
+        13.81,
+        25.15
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l12_prologue": {
+    "dur": 23.21,
+    "sentences": [
+      [
+        0.24,
+        12.45
+      ],
+      [
+        13.06,
+        22.84
       ]
     ]
   }

@@ -837,7 +837,9 @@ const UNIT_DATA = {
           "context": "Monastic chroniclers preserved rich political detail from baronial guests passing through abbey guesthouses, though they often wrote with anti-royal bias.",
           "source_context": "Monastic chroniclers preserved rich political detail from baronial guests passing through abbey guesthouses, though they often wrote with anti-royal bias.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_1_sB.mp3",
+          "studio_voice_label": "Roger of Wendover’s Chronicle on…"
         },
         {
           "id": "aqa_pp_l1_source_c",
@@ -890,7 +892,9 @@ const UNIT_DATA = {
           "context": "Baronial reformers rarely questioned lords’ private authority over serfs, focusing Magna Carta’s main protections on barons, knights, and free citizens.",
           "source_context": "Baronial reformers rarely questioned lords’ private authority over serfs, focusing Magna Carta’s main protections on barons, knights, and free citizens.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_1_sE.mp3",
+          "studio_voice_label": "Manorial Customary Roll Entry fo…"
         }
       ],
       "do_now": {
@@ -1796,7 +1800,7 @@ const UNIT_DATA = {
       },
       "prologue": "Under medieval feudalism, English kings claimed every acre and relied on leading barons for armed knights and war taxes. When King John lost French lands in 1204 and squeezed estates relentlessly for cash, feudal loyalty snapped into rebellion.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -2092,7 +2096,9 @@ const UNIT_DATA = {
           "context": "In 1216 and 1225, William Marshal kept Clauses 39 and 40 almost word-for-word while permanently removing Clause 61.",
           "source_context": "In 1216 and 1225, William Marshal kept Clauses 39 and 40 almost word-for-word while permanently removing Clause 61.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_2_sB.mp3",
+          "studio_voice_label": "Clauses 39"
         },
         {
           "id": "aqa_pp_l2_source_c",
@@ -2145,7 +2151,9 @@ const UNIT_DATA = {
           "context": "The 1217 Forest Charter accompanied Magna Carta until the nineteenth century and first gave the great charter its name, \"Magna\" (Great), to distinguish the larger document from the smaller forest text.",
           "source_context": "The 1217 Forest Charter accompanied Magna Carta until the nineteenth century and first gave the great charter its name, \"Magna\" (Great), to distinguish the larger document from the smaller forest text.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_2_sE.mp3",
+          "studio_voice_label": "1217 Charter of the Forest"
         }
       ],
       "do_now": {
@@ -2994,7 +3002,7 @@ const UNIT_DATA = {
       },
       "prologue": "Sealed at Runnymede in June 1215, Magna Carta packed sixty-three Latin clauses curbing arbitrary royal taxes, unjust imprisonment, and feudal abuses. Yet drafted for elite barons and quickly annulled by war, the charter seemed dead on arrival before summer ended.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -3290,7 +3298,9 @@ const UNIT_DATA = {
           "context": "In October 1258, Henry’s government also sent proclamations in English—for the first time since the Norman Conquest—so ordinary county knights understood the reforms.",
           "source_context": "In October 1258, Henry’s government also sent proclamations in English—for the first time since the Norman Conquest—so ordinary county knights understood the reforms.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_3_sB.mp3",
+          "studio_voice_label": "Provisions of Oxford"
         },
         {
           "id": "aqa_pp_l3_source_c",
@@ -3325,7 +3335,9 @@ const UNIT_DATA = {
           "context": "Friars travelled on foot through marketplaces, spreading popular stories of \"Saint Simon the Righteous\" even after Henry III banned Montfort’s veneration.",
           "source_context": "Friars travelled on foot through marketplaces, spreading popular stories of \"Saint Simon the Righteous\" even after Henry III banned Montfort’s veneration.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_3_sD.mp3",
+          "studio_voice_label": "The Song of Lewes"
         },
         {
           "id": "aqa_pp_l3_source_e",
@@ -3342,7 +3354,9 @@ const UNIT_DATA = {
           "context": "Notice that Montfort bypassed hostile earls by writing directly to loyal trading cities like York, Lincoln, London, and Dover.",
           "source_context": "Notice that Montfort bypassed hostile earls by writing directly to loyal trading cities like York, Lincoln, London, and Dover.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_3_sE.mp3",
+          "studio_voice_label": "Montfort’s Royal Writ Summoning…"
         }
       ],
       "do_now": {
@@ -4191,7 +4205,7 @@ const UNIT_DATA = {
       },
       "prologue": "Even after Henry III reissued Magna Carta in 1225, English barons seethed as French courtiers filled royal castles and debts soared for Sicily’s crown. Demanding a third of baronial incomes in 1258 pushed armed nobles to force bold new limits onto kingship.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -4491,7 +4505,9 @@ const UNIT_DATA = {
           "context": "After his trial and execution at St Albans in July 1381, John Ball’s egalitarian couplet echoed down to the Levellers (1647) and Chartists (1838).",
           "source_context": "After his trial and execution at St Albans in July 1381, John Ball’s egalitarian couplet echoed down to the Levellers (1647) and Chartists (1838).",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_4_sB.mp3",
+          "studio_voice_label": "John Ball’s Sermon & Rebel Verse…"
         },
         {
           "id": "aqa_pp_l4_source_c",
@@ -4544,7 +4560,9 @@ const UNIT_DATA = {
           "context": "Many village rebellions in Norfolk, Suffolk, Essex, and Hertfordshire were led not by starving beggars, but by literate reeves, carpenters, and smallholders.",
           "source_context": "Many village rebellions in Norfolk, Suffolk, Essex, and Hertfordshire were led not by starving beggars, but by literate reeves, carpenters, and smallholders.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_4_sE.mp3",
+          "studio_voice_label": "Suffolk & Essex Royal Trial Roll…"
         }
       ],
       "do_now": {
@@ -5396,7 +5414,7 @@ const UNIT_DATA = {
       },
       "prologue": "After the Black Death wiped out roughly forty per cent of England’s people, surviving ploughmen suddenly demanded higher wages and greater freedom. When Parliament froze pay and levied harsh war poll taxes, simmering village anger exploded into open revolt.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -5692,7 +5710,9 @@ const UNIT_DATA = {
           "context": "Sixteenth-century rebels almost always framed protests as rescuing a misled king from wicked advisers—making treason harder to prove at first yet trusting royal pardons too easily.",
           "source_context": "Sixteenth-century rebels almost always framed protests as rescuing a misled king from wicked advisers—making treason harder to prove at first yet trusting royal pardons too easily.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_5_sB.mp3",
+          "studio_voice_label": "The Pilgrims’ Oath Drafted by Ro…"
         },
         {
           "id": "aqa_pp_l5_source_c",
@@ -5745,7 +5765,9 @@ const UNIT_DATA = {
           "context": "Notice Henry privately ordered Norfolk in 1536 to stall \"till our forces be increased,\" proving the Doncaster pardon was tactical from day one.",
           "source_context": "Notice Henry privately ordered Norfolk in 1536 to stall \"till our forces be increased,\" proving the Doncaster pardon was tactical from day one.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_5_sE.mp3",
+          "studio_voice_label": "Robert Aske’s Tower Interrogatio…"
         }
       ],
       "do_now": {
@@ -6593,7 +6615,7 @@ const UNIT_DATA = {
       },
       "prologue": "In 1536, Thomas Cromwell began shutting smaller northern monasteries that fed travellers, sheltered widows, and anchored rural parish life. As harvest failure and peacetime taxes deepened anger, tens of thousands of northerners marched to challenge Henry VIII’s religious revolution.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -6925,7 +6947,9 @@ const UNIT_DATA = {
           "context": "By 1645, higher Parliamentarian Excise and Monthly Assessment taxes far exceeded Charles I’s pre-war Ship Money—paying reliably for New Model redcoats and ending unpaid looting.",
           "source_context": "By 1645, higher Parliamentarian Excise and Monthly Assessment taxes far exceeded Charles I’s pre-war Ship Money—paying reliably for New Model redcoats and ending unpaid looting.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_6_sD.mp3",
+          "studio_voice_label": "Parliamentary Ordinance for Rais…"
         },
         {
           "id": "aqa_pp_l6_source_e",
@@ -6942,7 +6966,9 @@ const UNIT_DATA = {
           "context": "Once ordinary artisans gained officer ranks in the New Model Army, they inevitably expected a voice in post-war English government—leading directly to the 1647 Putney Debates.",
           "source_context": "Once ordinary artisans gained officer ranks in the New Model Army, they inevitably expected a voice in post-war English government—leading directly to the 1647 Putney Debates.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_6_sE.mp3",
+          "studio_voice_label": "Parliamentary Petition of Glouce…"
         }
       ],
       "do_now": {
@@ -7791,7 +7817,7 @@ const UNIT_DATA = {
       },
       "prologue": "King Charles I preached that God alone appointed monarchs, locking Parliament’s doors in 1629 to rule for eleven personal years. Bypassing MPs through archaic Ship Money levies and church reforms pushed ancient Crown authority and parliamentary pride toward civil war.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -8108,7 +8134,9 @@ const UNIT_DATA = {
           "context": "Hidden inside a dusty cupboard at Worcester College for over two centuries until 1891, Clarke’s shorthand notebooks proved ordinary English soldiers discussed democratic theory nearly 200 years before Universal Suffrage.",
           "source_context": "Hidden inside a dusty cupboard at Worcester College for over two centuries until 1891, Clarke’s shorthand notebooks proved ordinary English soldiers discussed democratic theory nearly 200 years before Universal Suffrage.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_7_sC.mp3",
+          "studio_voice_label": "The Putney Debates Transcript: R…"
         },
         {
           "id": "aqa_pp_l7_source_d",
@@ -8143,7 +8171,9 @@ const UNIT_DATA = {
           "context": "When MPs told the women petitioners to \"go home and wash your dishes,\" female Levellers shot back that Parliament’s broken oaths left wives no safety at home either.",
           "source_context": "When MPs told the women petitioners to \"go home and wash your dishes,\" female Levellers shot back that Parliament’s broken oaths left wives no safety at home either.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_7_sE.mp3",
+          "studio_voice_label": "The Women’s Petition to the Rump…"
         }
       ],
       "do_now": {
@@ -8992,7 +9022,7 @@ const UNIT_DATA = {
       },
       "prologue": "Parliamentary victory in 1646 unleashed unpaid New Model Army troopers who began demanding male votes, equal seats, and religious liberty. With Levellers challenging property-owning generals at Putney, winning the Civil War opened fierce battles over who should actually rule England.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -9319,7 +9349,9 @@ const UNIT_DATA = {
           "context": "Interestingly, British abolitionist Granville Sharp and anti-slavery printers in London championed Wheatley’s book in 1773 specifically to question colonial hypocrisy.",
           "source_context": "Interestingly, British abolitionist Granville Sharp and anti-slavery printers in London championed Wheatley’s book in 1773 specifically to question colonial hypocrisy.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_8_sD.mp3",
+          "studio_voice_label": "Phillis Wheatley’s Letter to Sam…"
         },
         {
           "id": "aqa_pp_l8_source_e",
@@ -10189,7 +10221,7 @@ const UNIT_DATA = {
       },
       "prologue": "Winning French Canada in 1763 saddled George III’s government with staggering war debts, prompting Westminster to pass the 1765 Stamp Act across America. Taxing settlers who elected zero MPs turned an imperial budget dispute into a battle over political representation.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -10543,7 +10575,9 @@ const UNIT_DATA = {
           "context": "Female Reform Societies across Lancashire sent thousands of women into St Peter’s Field; roughly 100 of the 600 injured at Peterloo were women, targeted especially by cavalry.",
           "source_context": "Female Reform Societies across Lancashire sent thousands of women into St Peter’s Field; roughly 100 of the 600 injured at Peterloo were women, targeted especially by cavalry.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_9_sE.mp3",
+          "studio_voice_label": "Mary Fildes’s Eyewitness Account…"
         }
       ],
       "do_now": {
@@ -11392,7 +11426,7 @@ const UNIT_DATA = {
       },
       "prologue": "Before 1832, fewer than four hundred thousand wealthy landowners could vote, while booming industrial cities like Manchester sent zero MPs to Westminster. Terrified of French-style guillotine chaos, ministers clamped down on radical reform clubs even as peaceful crowds demanded change.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_9_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -11724,7 +11758,9 @@ const UNIT_DATA = {
           "context": "Racist Tory papers mocked Cuffay viciously in 1848 as a \"black Chartist\"—yet thousands of London artisans packed streets supporting him and his loyal wife Mary Ann.",
           "source_context": "Racist Tory papers mocked Cuffay viciously in 1848 as a \"black Chartist\"—yet thousands of London artisans packed streets supporting him and his loyal wife Mary Ann.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_10_sD.mp3",
+          "studio_voice_label": "William Cuffay’s Courtroom Defen…"
         },
         {
           "id": "aqa_pp_l10_source_e",
@@ -11741,7 +11777,9 @@ const UNIT_DATA = {
           "context": "In 1851, Anne Knight’s Sheffield Female Political Association sent the very first parliamentary petition for women’s votes to the House of Lords.",
           "source_context": "In 1851, Anne Knight’s Sheffield Female Political Association sent the very first parliamentary petition for women’s votes to the House of Lords.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_10_sE.mp3",
+          "studio_voice_label": "Female Chartists of Sheffield &…"
         }
       ],
       "do_now": {
@@ -12589,7 +12627,7 @@ const UNIT_DATA = {
       },
       "prologue": "After the 1832 Reform Act excluded working men and ushered in hated prison-like workhouses, disillusioned artisans formed the London Working Men’s Association. Uniting millions behind six bold democratic demands soon exposed fierce splits over whether peaceful petitions or force could move Parliament.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_10_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -12922,7 +12960,9 @@ const UNIT_DATA = {
           "context": "Notice that free-trade bosses like Richard Cobden opposed Ten Hours limits fiercely on economic grounds—showing how campaigning groups sometimes clashed with one another.",
           "source_context": "Notice that free-trade bosses like Richard Cobden opposed Ten Hours limits fiercely on economic grounds—showing how campaigning groups sometimes clashed with one another.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_11_sD.mp3",
+          "studio_voice_label": "Elizabeth Cooper’s Testimony to…"
         },
         {
           "id": "aqa_pp_l11_source_e",
@@ -13789,7 +13829,7 @@ const UNIT_DATA = {
       },
       "prologue": "While sweeping rebellions often met troops and defeat, nineteenth-century campaigners like Equiano, Wilberforce, and Cobden rallied public pressure behind clear single causes. Organising boycotts, pamphlets, and railway tours tested whether disciplined persuasion could force Parliament to overturn entrenched wealth and cruelty.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_11_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -14085,7 +14125,9 @@ const UNIT_DATA = {
           "context": "Notice Loveless carefully dropped the note onto the Dorchester courtroom floor so his words bypassed hostile Tory newspapers and reached British unions.",
           "source_context": "Notice Loveless carefully dropped the note onto the Dorchester courtroom floor so his words bypassed hostile Tory newspapers and reached British unions.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_12_sB.mp3",
+          "studio_voice_label": "George Loveless’s Courtroom Addr…"
         },
         {
           "id": "aqa_pp_l12_source_c",
@@ -14991,7 +15033,7 @@ const UNIT_DATA = {
       },
       "prologue": "After Parliament repealed the anti-union Combination Acts in 1824, low-paid workers rushed to build nationwide trade unions for shorter hours and fair pay. Yet when six Dorset farm labourers formed a friendly society in 1834, panicked authorities struck back with savage repression.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_12_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_13",
@@ -15305,7 +15347,9 @@ const UNIT_DATA = {
           "context": "Hannah Mitchell later broke with autocratic WSPU rule and went on to serve as a respected Manchester city councillor and magistrate.",
           "source_context": "Hannah Mitchell later broke with autocratic WSPU rule and went on to serve as a respected Manchester city councillor and magistrate.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_13_sC.mp3",
+          "studio_voice_label": "Lancashire Seamstress & Suffrage…"
         },
         {
           "id": "aqa_pp_l13_source_d",
@@ -16142,7 +16186,7 @@ const UNIT_DATA = {
       },
       "prologue": "By 1900, British women could keep earned wages yet remained barred from voting, serving on juries, or sitting as MPs. Facing claims that Parliament belonged solely to men, patient constitutional suffragists and militant protesters soon split over how to win citizenship.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_13_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_14",
@@ -16419,7 +16463,9 @@ const UNIT_DATA = {
           "context": "Notice how the machinists actually had to strike a second time in 1984 before Ford finally upgraded their skill pay to Grade C!",
           "source_context": "Notice how the machinists actually had to strike a second time in 1984 before Ford finally upgraded their skill pay to Grade C!",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_14_sA.mp3",
+          "studio_voice_label": "1968 Ford Dagenham Sewing Machin…"
         },
         {
           "id": "aqa_pp_l14_source_b",
@@ -16454,7 +16500,9 @@ const UNIT_DATA = {
           "context": "Check the mention of \"married person\": before 1975, banks routinely demanded husbands’ permission before granting women mortgages.",
           "source_context": "Check the mention of \"married person\": before 1975, banks routinely demanded husbands’ permission before granting women mortgages.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_14_sC.mp3",
+          "studio_voice_label": "Key Clauses of the Sex Discrimin…"
         },
         {
           "id": "aqa_pp_l14_source_d",
@@ -16489,7 +16537,9 @@ const UNIT_DATA = {
           "context": "Ruskin College was an adult trade-union college—yet even male conference stewards had to be pushed to make room for childcare discussions!",
           "source_context": "Ruskin College was an adult trade-union college—yet even male conference stewards had to be pushed to make room for childcare discussions!",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_14_sE.mp3",
+          "studio_voice_label": "Founding Manifesto"
         }
       ],
       "do_now": {
@@ -17290,7 +17340,7 @@ const UNIT_DATA = {
       },
       "prologue": "Equal voting rights in 1928 did not end post-war workplace barriers, as returning soldiers replaced women and female factory pay lagged far behind. When female sewing machinists walked out at Ford Dagenham in 1968, quiet post-war frustration erupted into a national fight for equal pay.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_14_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_15",
@@ -17581,7 +17631,9 @@ const UNIT_DATA = {
           "context": "Notice how peaceful TUC leaders worked hard to reassure middle-class readers—yet still lost the propaganda war.",
           "source_context": "Notice how peaceful TUC leaders worked hard to reassure middle-class readers—yet still lost the propaganda war.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_15_sB.mp3",
+          "studio_voice_label": "TUC \"The British Worker\" Appeal…"
         },
         {
           "id": "aqa_pp_l15_source_c",
@@ -18436,7 +18488,7 @@ const UNIT_DATA = {
       },
       "prologue": "By 1925, falling coal exports drove mine owners to demand steep pay cuts and longer shifts, uniting miners under a defiant slogan. After Stanley Baldwin’s government secretly stockpiled supplies for nine months, May 1926 tested whether a nationwide strike could bend Westminster.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_15_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_16",
@@ -18753,7 +18805,9 @@ const UNIT_DATA = {
           "context": "Notice how every era of Power and the People—from Cobbett in 1816 to Claudia Jones in 1958—used independent print to fight exclusion!",
           "source_context": "Notice how every era of Power and the People—from Cobbett in 1816 to Claudia Jones in 1958—used independent print to fight exclusion!",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_16_sB.mp3",
+          "studio_voice_label": "Claudia Jones Founding Editorial…"
         },
         {
           "id": "aqa_pp_l16_source_c",
@@ -18806,7 +18860,9 @@ const UNIT_DATA = {
           "context": "Ask pupils: compare how Scarman (1981) framed racism as \"a few bad apples + unemployment\" versus Macpherson (1999) diagnosing \"institutional racism\".",
           "source_context": "Ask pupils: compare how Scarman (1981) framed racism as \"a few bad apples + unemployment\" versus Macpherson (1999) diagnosing \"institutional racism\".",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/aqa_power_people/lesson_16_sE.mp3",
+          "studio_voice_label": "Lord Scarman’s Judicial Inquiry…"
         }
       ],
       "do_now": {
@@ -19608,7 +19664,7 @@ const UNIT_DATA = {
       },
       "prologue": "Post-war labour shortages led Britain’s 1948 Nationality Act to welcome Commonwealth workers from the Caribbean, Asia, and Africa into hospitals and transport. Yet daily colour bars, racist lodging signs, and street violence soon forced Black and Asian Britons to organise for equal civil rights.",
       "prologue_audio": "/audio/lessons/aqa_power_people/lesson_16_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
 };

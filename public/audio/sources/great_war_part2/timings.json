@@ -258,6 +258,19 @@
       ]
     ]
   },
+  "lesson_4_home_front_dora_sE": {
+    "dur": 31.76,
+    "sentences": [
+      [
+        0.29,
+        13.16
+      ],
+      [
+        15.3,
+        31.28
+      ]
+    ]
+  },
   "lesson_4_home_front_dora_sC": {
     "dur": 43.92,
     "sentences": [
@@ -321,19 +334,6 @@
       [
         48.18,
         50.16
-      ]
-    ]
-  },
-  "lesson_4_home_front_dora_sE": {
-    "dur": 31.76,
-    "sentences": [
-      [
-        0.29,
-        13.16
-      ],
-      [
-        15.3,
-        31.28
       ]
     ]
   },

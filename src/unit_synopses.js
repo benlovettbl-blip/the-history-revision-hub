@@ -224,6 +224,20 @@ export const unitSynopses = {
       'Songhai, Benin & Great Zimbabwe Before 1500',
     ],
   },
+  age_of_revolutions: {
+    period: '1789 – 1928',
+    synopsis:
+      'Trace how excluded citizens reshaped politics across barricades, abolition decrees, petitions, and ballots from 1789 to 1928. Begin with Paris commoners, market women, and Saint-Domingue’s 1794 abolition victory before weighing Napoleon’s Code Civil paradox and Waterloo. Contrast 1830 and 1848 European street barricades with Britain’s cautious male compromises and 1832 “male person” ban, then follow Fawcett’s Suffragists, Pankhurst’s Suffragettes, Canary Girls, and the final 1918–1928 Votes for Women triumph.',
+    tags: [
+      'Fall of the Old Regime & Women’s March (1789)',
+      'Terror, Olympe de Gouges & 1794 Abolition Decree',
+      'Napoleon’s Code Civil, Goya & Waterloo (1799–1815)',
+      '1830 & 1848 Barricades vs 1832 & Chartism',
+      'Suffragists vs Suffragettes: NUWSS & WSPU (1866–1910)',
+      'Census Boycott, Cat & Mouse & Derby 1913',
+      'WWI Canary Girls, 1918 Act & Equal Franchise 1928',
+    ],
+  },
   the_shoah: {
     period: '1933 – 1945',
     synopsis:
@@ -262,6 +276,19 @@ export const unitSynopses = {
       'Youth Culture, Pop Art & 1960s Liberation',
       'Brixton Uprisings & The Race Relations Acts',
       'Thatcherism, The Miners’ Strike & Deindustrialisation',
+    ],
+  },
+  us_civil_rights: {
+    period: '1954 – 1968',
+    synopsis:
+      'Between 1954 and 1968, ordinary Black citizens dismantled legal Jim Crow segregation across the American South through courtroom breakthroughs, 381-day bus boycotts, student sit-ins, and Freedom Rides. Trace how children marching in Birmingham and voters braving Bloody Sunday forced federal civil rights and voting laws, how Malcolm X and the Black Panthers challenged northern injustice, and how Bristol’s 1963 Bus Boycott carried the movement across the Atlantic.',
+    tags: [
+      'Brown v. Board (1954) & Emmett Till (1955)',
+      'Montgomery Bus Boycott & Little Rock Nine',
+      'Greensboro Sit-Ins, SNCC & Freedom Rides',
+      'Birmingham Children’s Crusade & 1963 March',
+      'Selma Bloody Sunday & Voting Rights Act (1965)',
+      'Malcolm X, Black Power & Bristol 1963 Boycott',
     ],
   },
 
@@ -834,12 +861,16 @@ export const UNIT_HOME_HOOKS = {
     'Trace the rise of Mussolini, Stalin, and Hitler out of 1920s crisis, the fierce debate over appeasement, and Britain’s 1940 survival in the skies and Blitz shelters. Connect El Alamein, Stalingrad, the Atlantic, and D-Day alongside millions of Commonwealth soldiers and the solemn 1945 atomic aftermath.',
   medieval_world_connected:
     'Journey from Abbasid Baghdad, Fatimid Cairo, and Umayyad Córdoba across monsoon Indian Ocean sea lanes and Mongol highways to Mansa Musa’s Mali, Great Zimbabwe, and Benin—testing chronicles against manuscripts, coins, and maps to see why Western Europe sat on the outer edge before 1500.',
+  age_of_revolutions:
+    'From 1789 Paris streets and Haiti’s 1794 emancipation decree through Napoleon’s Code Civil, 1830–1848 barricades, and the 1832 “male person” bar, follow Suffragists and Suffragettes across sixty years of marches, prison force-feeding, and wartime shell factories until equal voting passed in 1928.',
   the_shoah:
     'Begin with vibrant pre-war European Jewish life before tracing how Nazi racial laws stripped citizens of rights and led to industrial mass murder. Confront the Warsaw Ghetto, Auschwitz-Birkenau, armed resistance, rescue, and post-war justice.',
   cold_war:
     'Track the forty-five-year ideological standoff between the USA and USSR, from the Berlin Airlift and proxy wars to the Cuban Missile Crisis. Discover how deterrence, the Berlin Wall, and Gorbachev’s reforms ended the Cold War.',
   post_war_britain:
     'Trace a century of democratic transformation from the Suffragettes and the 1948 NHS to Windrush, the Bristol Bus Boycott, and CND nuclear protests. Investigate how grassroots strikes and direct action—at Ford Dagenham, London Pride, Grunwick, the Miners’ Strike, and DAN—drove equal pay, LGBTQ+, and disability rights.',
+  us_civil_rights:
+    'Trace how grassroots courage and legal victories broke Southern Jim Crow segregation from Brown v. Board (1954) and Montgomery (1955) to Birmingham, Selma, Malcolm X, Black Power, and Britain’s 1963 Bristol Bus Boycott.',
 
   // === GCSE (EDEXCEL, AQA, OCR) ===
   crime_punishment:

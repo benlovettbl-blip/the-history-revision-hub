@@ -2034,7 +2034,7 @@ export default {
       "banner_image": "/images/eee/kt1/banner_l1_whitehall_palace_hollar.jpg",
       "banner_caption": "Tudor West Front and Great Gatehouse of Hampton Court Palace: Royal Thames-side palace of the Tudor dynasty where Queen Elizabeth I presided over her Royal Court and Privy Council.",
       "prologue_audio": "/audio/lessons/eee/lesson_1_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_2",
@@ -3865,7 +3865,7 @@ export default {
       "banner_image": "/images/eee/kt1/banner_l2_coronation_procession_1559.jpg",
       "banner_caption": "Tudor Interior of King’s College Chapel, Cambridge: Completed under the Tudors with soaring stone fan vaulting, stained glass, and carved oak rood screen, illustrating the sacred architectural heritage contested during Elizabeth I’s 1559 Religious Settlement.",
       "prologue_audio": "/audio/lessons/eee/lesson_1_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_3",
@@ -5648,7 +5648,7 @@ export default {
       "banner_image": "/images/eee/kt1/banner_l3_hogenberg_reformation_1566.jpg",
       "banner_caption": "Frans Hogenberg, \"The Iconoclastic Fury (Beeldenstorm) in Antwerp, 20 August 1566\" (contemporary engraving): Escalating Calvinist agitation in the Low Countries that provoked Philip II to dispatch the Duke of Alba’s Spanish army across the Channel.",
       "prologue_audio": "/audio/lessons/eee/lesson_1_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -8078,7 +8078,7 @@ export default {
       "banner_image": "/images/eee/kt1/banner_l4_lochleven_castle_panorama.jpg",
       "banner_caption": "Lochleven Castle on Castle Island, Kinross-shire: The isolated island fortress where Scottish Protestant lords imprisoned Mary, Queen of Scots and forced her abdication in July 1567.",
       "prologue_audio": "/audio/lessons/eee/lesson_1_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_1",
@@ -10015,7 +10015,7 @@ export default {
       "banner_image": "/images/eee/kt2/durham_cathedral_exterior_banner.jpg",
       "banner_caption": "Durham Cathedral: Stronghold of the Prince-Bishops where 4,600 northern rebels tore up the English Bible and celebrated a defiant Latin Mass in November 1569.",
       "prologue_audio": "/audio/lessons/eee/lesson_2_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_2",
@@ -11790,7 +11790,7 @@ export default {
       "banner_image": "/images/eee/kt2/boazio_drake_west_indies_raid.jpg",
       "banner_caption": "San Lorenzo de El Escorial, Spain: Vast granite palace-monastery outside Madrid from which King Philip II directed the Catholic Counter-Reformation and governed Spain’s global empire.",
       "prologue_audio": "/audio/lessons/eee/lesson_2_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_3",
@@ -13535,7 +13535,7 @@ export default {
       "banner_image": "/images/eee/kt2/siege_of_antwerp_1585_banner.jpg",
       "banner_caption": "Hendrick Cornelisz Vroom’s Dutch Ships Ramming Spanish Galleys off the Flemish Coast (1617), depicting the Dutch Revolt naval warfare that drew Elizabeth I into open conflict with Spain.",
       "prologue_audio": "/audio/lessons/eee/lesson_2_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_4",
@@ -16080,7 +16080,7 @@ export default {
       "banner_image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
       "banner_caption": "Cornelis Claesz van Wieringen’s The Spanish Armada off the English Coast (c. 1620–1625), capturing English agile galleons engaging Philip II’s crescent fleet across the Channel in July–August 1588.",
       "prologue_audio": "/audio/lessons/eee/lesson_2_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_1",
@@ -17933,7 +17933,7 @@ export default {
       "banner_image": "/images/eee/kt3/l9_banner_visscher_southwark.jpg",
       "banner_caption": "Hardwick Hall, Derbyshire (built 1590–1597 for Bess of Hardwick, Countess of Shrewsbury, designed by Robert Smythson). Famous as “Hardwick Hall, more glass than wall”, its soaring mullioned windows and rooftop initials embodied rising Elizabethan noble wealth, classical taste, and renaissance culture.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -19754,7 +19754,7 @@ export default {
       "banner_image": "/images/eee/kt3/l10_banner_saxton_england_1579.jpg",
       "banner_caption": "Pieter Bruegel the Elder, The Harvesters (1565, Metropolitan Museum of Art). Depicting sixteenth-century seasonal grain reapers whose livelihood depended on bountiful summer harvests and labour-intensive arable farming before sheep enclosure.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -21676,7 +21676,7 @@ export default {
       "banner_image": "/images/eee/kt3/l11_banner_ortelius_world_map_1570.jpg",
       "banner_caption": "Hendrick Cornelisz Vroom, Ocean-Going Galleons Setting Sail (1600, Rijksmuseum, Amsterdam). Illustrating the sleek, multi-masted hulls, combined square and lateen rigging, and low gun decks that enabled late sixteenth-century transoceanic voyages.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_4",
@@ -24126,7 +24126,7 @@ export default {
       "banner_image": "/images/eee/kt3/l12_banner_debry_virginia_coast_1590.jpg",
       "banner_caption": "Barrier-Island Dunes and Shallow Atlantic Shoals of the Outer Banks (Cape Hatteras National Seashore, North Carolina). These shifting barrier sandbars sheltered Roanoke Island inside Pamlico Sound yet grounded heavy supply ships like the Tiger in June 1585.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "key_individuals": [

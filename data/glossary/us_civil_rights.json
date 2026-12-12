@@ -1,0 +1,300 @@
+{
+  "unit_id": "us_civil_rights",
+  "title": "US Civil Rights & Global Protest (1954–1968) — Glossary",
+  "terms": [
+    {
+      "term": "Jim Crow Laws",
+      "definition": "Southern state laws enforcing racial separation in schools, buses, cafes, and public buildings.",
+      "syllables": "jim crow laws",
+      "phonetic": "dʒɪm krəʊ lɔːz",
+      "tier": "3"
+    },
+    {
+      "term": "Segregation",
+      "definition": "The forced legal or social separation of people by race in daily public life.",
+      "syllables": "seg-re-ga-tion",
+      "phonetic": "ˌseɡrɪˈɡeɪʃən",
+      "tier": "3"
+    },
+    {
+      "term": "NAACP",
+      "definition": "National Association for the Advancement of Colored People, founded in 1909 to fight injustice in the courts.",
+      "syllables": "n-a-a-c-p",
+      "phonetic": "ˌɛn eɪ eɪ siː ˈpiː",
+      "tier": "3"
+    },
+    {
+      "term": "Brown v. Board",
+      "definition": "The May 1954 US Supreme Court ruling that segregated public schools were unequal and unlawful.",
+      "syllables": "brown v. board",
+      "phonetic": "braʊn ˈvɜːsəs bɔːd",
+      "tier": "3"
+    },
+    {
+      "term": "Lynching",
+      "definition": "An unlawful mob murder, often used as racial terror across the American South.",
+      "syllables": "lynch-ing",
+      "phonetic": "ˈlɪntʃɪŋ",
+      "tier": "3"
+    },
+    {
+      "term": "White Citizens’ Councils",
+      "definition": "Local white groups formed after 1954 to sack, evict, and scare Black families who pushed for integration.",
+      "syllables": "white cit-i-zens coun-cils",
+      "phonetic": "waɪt ˈsɪtɪzənz ˈkaʊnsəlz",
+      "tier": "3"
+    },
+    {
+      "term": "Bus Boycott",
+      "definition": "Refusing to ride city buses for 381 days to hit the bus company’s profits and force fair seating.",
+      "syllables": "bus boy-cott",
+      "phonetic": "bʌs ˈbɔɪkɒt",
+      "tier": "3"
+    },
+    {
+      "term": "MIA",
+      "definition": "Montgomery Improvement Association, the local Black group led by Martin Luther King Jr. running the carpools.",
+      "syllables": "m-i-a",
+      "phonetic": "ɛm aɪ eɪ",
+      "tier": "3"
+    },
+    {
+      "term": "Browder v. Gayle",
+      "definition": "The 1956 federal court ruling that made segregated city buses in Montgomery unlawful.",
+      "syllables": "brow-der v. gayle",
+      "phonetic": "ˈbraʊdə ˈvɜːsəs ɡeɪl",
+      "tier": "3"
+    },
+    {
+      "term": "Little Rock Nine",
+      "definition": "Nine Black teenagers who braved racist mobs to integrate Central High School in Arkansas in 1957.",
+      "syllables": "lit-tle rock nine",
+      "phonetic": "ˈlɪtəl rɒk naɪn",
+      "tier": "3"
+    },
+    {
+      "term": "National Guard",
+      "definition": "State soldiers controlled by a governor unless taken over by the US President.",
+      "syllables": "na-tion-al guard",
+      "phonetic": "ˈnæʃənəl ɡɑːd",
+      "tier": "3"
+    },
+    {
+      "term": "101st Airborne",
+      "definition": "Elite US Army paratroopers sent by President Eisenhower in September 1957 to protect the Little Rock Nine.",
+      "syllables": "one-oh-first air-borne",
+      "phonetic": "wʌn əʊ fɜːst ˈɛəbɔːn",
+      "tier": "3"
+    },
+    {
+      "term": "Sit-In",
+      "definition": "A peaceful protest where activists sit politely at segregated counters and refuse to move until served.",
+      "syllables": "sit-in",
+      "phonetic": "ˈsɪt ɪn",
+      "tier": "3"
+    },
+    {
+      "term": "SNCC",
+      "definition": "Student Nonviolent Coordinating Committee, founded by student activists and Ella Baker in April 1960.",
+      "syllables": "snick",
+      "phonetic": "snɪk",
+      "tier": "3"
+    },
+    {
+      "term": "Ella Baker",
+      "definition": "Veteran civil rights organiser who urged students to run their own independent campaigns.",
+      "syllables": "el-la ba-ker",
+      "phonetic": "ˈɛlə ˈbeɪkə",
+      "tier": "3"
+    },
+    {
+      "term": "CORE",
+      "definition": "Congress of Racial Equality, which launched the interracial 1961 Freedom Rides.",
+      "syllables": "core",
+      "phonetic": "kɔː",
+      "tier": "3"
+    },
+    {
+      "term": "Freedom Rides",
+      "definition": "1961 bus journeys testing whether Southern terminals obeyed federal bans on interstate segregation.",
+      "syllables": "free-dom rides",
+      "phonetic": "ˈfriːdəm raɪdz",
+      "tier": "3"
+    },
+    {
+      "term": "ICC Ruling",
+      "definition": "The September 1961 Interstate Commerce Commission order banning segregation in all bus and train stations.",
+      "syllables": "i-c-c rul-ing",
+      "phonetic": "aɪ siː siː ˈruːlɪŋ",
+      "tier": "3"
+    },
+    {
+      "term": "Project C",
+      "definition": "The SCLC and Fred Shuttlesworth’s 1963 campaign of sit-ins and marches in Birmingham (\"Confrontation\").",
+      "syllables": "proj-ect c",
+      "phonetic": "ˈprɒdʒɛkt siː",
+      "tier": "3"
+    },
+    {
+      "term": "Bull Connor",
+      "definition": "Birmingham’s Public Safety Commissioner who unleashed police dogs and high-pressure hoses on marchers.",
+      "syllables": "bull con-nor",
+      "phonetic": "bʊl ˈkɒnə",
+      "tier": "3"
+    },
+    {
+      "term": "Children’s Crusade",
+      "definition": "May 1963 marches in Birmingham where thousands of school pupils risked arrest after adults lost jobs.",
+      "syllables": "chil-dren’s cru-sade",
+      "phonetic": "ˈtʃɪldrənz kruːˈseɪd",
+      "tier": "3"
+    },
+    {
+      "term": "Letter from Birmingham Jail",
+      "definition": "Martin Luther King Jr.’s April 1963 defence of urgent non-violent protest against waiting.",
+      "syllables": "let-ter from bir-ming-ham jail",
+      "phonetic": "ˈlɛtə frɒm ˈbɜːmɪŋhəm dʒeɪl",
+      "tier": "3"
+    },
+    {
+      "term": "March on Washington",
+      "definition": "The 28 August 1963 rally of 250,000 Americans at the Lincoln Memorial for jobs and civil rights.",
+      "syllables": "march on wash-ing-ton",
+      "phonetic": "mɑːtʃ ɒn ˈwɒʃɪŋtən",
+      "tier": "3"
+    },
+    {
+      "term": "Civil Rights Bill",
+      "definition": "Kennedy’s June 1963 law proposal—later passed in 1964—to ban segregation in shops, cafes, and jobs.",
+      "syllables": "civ-il rights bill",
+      "phonetic": "ˈsɪvəl raɪts bɪl",
+      "tier": "3"
+    },
+    {
+      "term": "Freedom Summer",
+      "definition": "The 1964 Mississippi voter registration drive and Freedom Schools led by Bob Moses and SNCC.",
+      "syllables": "free-dom sum-mer",
+      "phonetic": "ˈfriːdəm ˈsʌmə",
+      "tier": "3"
+    },
+    {
+      "term": "Literacy Test",
+      "definition": "Impossible reading or constitution questions rigged by white clerks to reject Black voters.",
+      "syllables": "lit-er-a-cy test",
+      "phonetic": "ˈlɪtərəsi tɛst",
+      "tier": "3"
+    },
+    {
+      "term": "Fannie Lou Hamer",
+      "definition": "Mississippi sharecropper beaten in jail who exposed voter terror on national television in August 1964.",
+      "syllables": "fan-nie lou ha-mer",
+      "phonetic": "ˈfæni luː ˈheɪmə",
+      "tier": "3"
+    },
+    {
+      "term": "Bloody Sunday",
+      "definition": "7 March 1965, when Alabama troopers beat and tear-gassed peaceful voting marchers on Edmund Pettus Bridge.",
+      "syllables": "blood-y sun-day",
+      "phonetic": "ˈblʌdi ˈsʌndeɪ",
+      "tier": "3"
+    },
+    {
+      "term": "Voting Rights Act",
+      "definition": "The August 1965 law that banned literacy tests and sent federal registrars to enrol Black voters.",
+      "syllables": "vot-ing rights act",
+      "phonetic": "ˈvəʊtɪŋ raɪts ækt",
+      "tier": "3"
+    },
+    {
+      "term": "Poll Tax",
+      "definition": "A cash fee charged to voters before elections to block poor Black citizens from casting ballots.",
+      "syllables": "poll tax",
+      "phonetic": "pəʊl tæks",
+      "tier": "3"
+    },
+    {
+      "term": "De Facto Segregation",
+      "definition": "Separation caused in practice by unfair housing, low pay, and poverty rather than state laws.",
+      "syllables": "de fac-to seg-re-ga-tion",
+      "phonetic": "deɪ ˈfæktəʊ ˌseɡrɪˈɡeɪʃən",
+      "tier": "3"
+    },
+    {
+      "term": "Malcolm X",
+      "definition": "Spokesman who urged Black pride, self-defence against attack, and later global human rights before his 1965 murder.",
+      "syllables": "mal-colm ex",
+      "phonetic": "ˈmælkəm ɛks",
+      "tier": "3"
+    },
+    {
+      "term": "Kerner Commission",
+      "definition": "The 1968 government inquiry warning America was splitting into \"two societies, one black, one white\".",
+      "syllables": "ker-ner com-mis-sion",
+      "phonetic": "ˈkɜːnə kəˈmɪʃən",
+      "tier": "3"
+    },
+    {
+      "term": "Black Power",
+      "definition": "A late-1960s call by Stokely Carmichael and others for Black political control, pride, and self-reliance.",
+      "syllables": "black pow-er",
+      "phonetic": "blæk ˈpaʊə",
+      "tier": "3"
+    },
+    {
+      "term": "Black Panther Party",
+      "definition": "Founded in Oakland in 1966 by Huey Newton and Bobby Seale to patrol police and feed hungry children.",
+      "syllables": "black pan-ther par-ty",
+      "phonetic": "blæk ˈpænθə ˈpɑːti",
+      "tier": "3"
+    },
+    {
+      "term": "Fair Housing Act",
+      "definition": "The April 1968 federal law banning racial discrimination in selling or renting homes.",
+      "syllables": "fair hous-ing act",
+      "phonetic": "fɛə ˈhaʊzɪŋ ækt",
+      "tier": "3"
+    },
+    {
+      "term": "Colour Bar",
+      "definition": "An unwritten ban stopping Black and Asian workers in Britain from getting certain jobs, housing, or pub service.",
+      "syllables": "col-our bar",
+      "phonetic": "ˈkʌlə bɑː",
+      "tier": "3"
+    },
+    {
+      "term": "Bristol Bus Boycott",
+      "definition": "The 1963 four-month protest led by Paul Stephenson and Guy Bailey that ended Bristol’s bus job ban.",
+      "syllables": "bris-tol bus boy-cott",
+      "phonetic": "ˈbrɪstəl bʌs ˈbɔɪkɒt",
+      "tier": "3"
+    },
+    {
+      "term": "Paul Stephenson",
+      "definition": "Black British youth worker who organised the 1963 Bristol Bus Boycott after Guy Bailey was turned away.",
+      "syllables": "paul ste-phen-son",
+      "phonetic": "pɔːl ˈstiːvənsən",
+      "tier": "3"
+    },
+    {
+      "term": "Claudia Jones",
+      "definition": "Trinidad-born journalist who founded the West Indian Gazette and Notting Hill’s early carnival in 1959.",
+      "syllables": "clau-di-a jones",
+      "phonetic": "ˈklɔːdiə dʒəʊnz",
+      "tier": "3"
+    },
+    {
+      "term": "Race Relations Act 1965",
+      "definition": "Britain’s first law banning racial discrimination in public places such as hotels, pubs, and cinemas.",
+      "syllables": "race re-la-tions act",
+      "phonetic": "reɪs rɪˈleɪʃənz ækt",
+      "tier": "3"
+    },
+    {
+      "term": "Olympic Salute 1968",
+      "definition": "Tommie Smith and John Carlos’s gloved black-power protest at Mexico City, backed by Australian Peter Norman.",
+      "syllables": "o-lym-pic sa-lute",
+      "phonetic": "əˈlɪmpɪk səˈluːt",
+      "tier": "3"
+    }
+  ]
+}

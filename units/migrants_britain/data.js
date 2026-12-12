@@ -1833,7 +1833,7 @@ export default {
       },
       "prologue": "Steep Norwegian valleys and sandy Danish soils pushed coastal farmers to launch longships toward England’s silver coins and mild pastures after 793. What began as summer raiding turned in 865 into permanent invasion, forcing Anglo-Saxon rulers to confront conquerors who meant to stay.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3209,7 +3209,7 @@ export default {
       ],
       "prologue": "Stone castles and continental wars cost Norman kings far more silver than annual taxes supplied, while Church law forbade Christians from charging loan interest. To unlock credit and turn raw English wool into royal revenue, medieval monarchs invited skilled European communities into English towns.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4592,7 +4592,7 @@ export default {
       },
       "prologue": "Once valued as royal financiers, England’s Jewish communities suffered blood-libel rumours, yellow badges, and crushing taxes before Edward I expelled them in 1290. When plague later killed over a third of the kingdom, sharp worker shortages reshaped how English guilds treated newcomers.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -6166,7 +6166,7 @@ export default {
       },
       "prologue": "Before 866, Anglian Eoforwic stood as northern England’s cathedral port where two navigable rivers met Roman highways, until civil war split Northumbria’s kings. Striking on All Saints’ Day, Viking commanders seized this strategic crossroads and turned a quiet church town into a northern boomtown.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -7559,7 +7559,7 @@ export default {
       },
       "prologue": "After Elizabeth I’s 1559 religious settlement, Protestant England became Europe’s prime sanctuary just as Catholic Spain crushed Flemish towns in 1567. Alongside European clothmakers, expanding Atlantic and Mediterranean voyages brought hundreds of African residents into a changing society where serfdom was fading.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -8947,7 +8947,7 @@ export default {
       },
       "prologue": "In Tudor London, apprentice anger over inflation and guild rules exploded on Evil May Day in 1517 against Flemish, French, and Italian artisans. Yet even after rioters hanged for attacking foreigners, royal ministers granted Protestant refugees special charters that reshaped English crafts and farming.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -10341,7 +10341,7 @@ export default {
       },
       "prologue": "By 1560, river silt had choked Sandwich’s medieval harbour and emptied its Kent workshops, just as Spanish persecution threatened Protestant weavers across the Channel in Flanders. Inviting twenty-five foreign households in 1561 promised mutual rescue—yet tested how fiercely local craftsmen would guard old rules.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -11924,7 +11924,7 @@ export default {
       },
       "prologue": "From 1681, Catholic King Louis XIV billeted violent soldiers inside French Protestant homes before revoking all religious protections in 1685. Tens of thousands of Huguenots risked the galleys to flee across the Channel, arriving in an England ruled ironically by a Catholic monarch.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -13303,7 +13303,7 @@ export default {
       },
       "prologue": "Between 1700 and 1900, steamships, railways, and sprawling mill towns replaced quiet manor life with booming factories and docks hungry for workers. At the same time, Britain’s dominance in transatlantic slavery and global empire drew diverse newcomers whose legal status remained bitterly contested.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_9_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -14682,7 +14682,7 @@ export default {
       },
       "prologue": "Throughout Victorian Britain, open-border laws stood uneasily beside anti-Irish riots, racist caricatures in Punch, and shipping rules denying Indian lascars full sailor pay. Yet despite street hostility and legal barriers, migrants stepped straight into the heart of British radical politics and Westminster.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_10_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -16081,7 +16081,7 @@ export default {
       },
       "prologue": "After the 1807 slave-trade ban, Liverpool built seven miles of granite docks handling forty per cent of world sea trade in cotton and palm oil. When potato blight struck Ireland in 1845, hundreds of thousands of starving families crowded steamers toward the Mersey’s booming wharves.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_11_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -17656,7 +17656,7 @@ export default {
       },
       "prologue": "Following the 1881 assassination of Tsar Alexander II, mob pogroms and harsh May Laws drove over a hundred thousand Yiddish-speaking Jews out of the Russian Empire. Packing tightly into two square miles of Whitechapel, destitute newcomers worried established Anglo-Jewish leaders who feared fresh antisemitism.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_12_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_13",
@@ -19006,7 +19006,7 @@ export default {
       },
       "prologue": "Until 1905, Britain maintained eighty years of open borders without peacetime entry checks, welcoming both job-seekers and refugees. Starting with Arthur Balfour’s Aliens Act, twentieth-century governments spent a turbulent century swinging between wartime welcomes, Commonwealth calls for labour, and ever tighter border controls.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_13_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_14",
@@ -20387,7 +20387,7 @@ export default {
       },
       "prologue": "Thirteen days after Windrush docked in 1948, Britain’s brand-new NHS opened fifty thousand nurses short, sparking direct recruitment across Ireland, the Caribbean, and South Asia. Yet the very newcomers keeping hospitals and buses running often confronted hostile mobs, colour bars, and violent port riots.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_14_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_15",
@@ -21764,7 +21764,7 @@ export default {
       },
       "prologue": "Post-war rebuilding left Bristol’s docks, hospitals, and buses desperately short of staff, drawing roughly three thousand Caribbean British citizens to the city by 1962. Though arriving legally as fellow citizens, newcomers found Clifton landlords barring doors and state-owned bus garages hiding them from passengers.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_15_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_16",
@@ -23333,7 +23333,7 @@ export default {
       },
       "prologue": "After 1945, booming Leicester textile and engineering factories drew South Asian workers into Highfields, followed by educated families fleeing East Africa. When dictator Idi Amin expelled Ugandan Asians in 1972, Leicester’s city council took a shocking step to warn newcomers away.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_16_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_17",
@@ -24373,7 +24373,7 @@ export default {
                 "text": "[Visual Photograph: Four- and five-storey pastel Victorian terraced houses in Notting Hill showing tall upper storeys, porch columns, basement stairs, and modern parked cars.]",
                 "caption": "Four- and five-storey Victorian terraced houses in Notting Hill W11 — grand single-family townhouses that landlords subdivided into overcrowded HMOs in the 1950s.",
                 "studio_voice_label": "Photograph of multi-storey Victo…",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_17_ep2_sA.mp3"
+                "studio_audio": "/audio/sources/migrants_britain/lesson_17_ep3_sA.mp3"
               },
               {
                 "id": "mb_l17_wb_source_b",
@@ -24512,7 +24512,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study) (1964). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study) (1964). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study) (1964). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_17_sB.mp3",
+                "studio_voice_label": "Social Researcher Pearl Jephcott…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -24583,7 +24585,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal (1958 / 1963). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal (1958 / 1963). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal (1958 / 1963). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_17_ep5_sD.mp3",
+                "studio_voice_label": "From Oral Memoir of a Trinidadia…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -24948,7 +24952,7 @@ export default {
       "key_individual": "org_notting_hill_housing_trust",
       "prologue": "After 1948, post-war reconstruction at Paddington Station and St Mary’s Hospital drew Trinidadians, Jamaicans, and Antiguans to North Kensington as fellow British citizens. Barred from council lists and mortgages, families crowded into decaying Victorian terraces where ruthless landlords profited from desperate overcrowding.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_17_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_18",
@@ -25987,7 +25991,7 @@ export default {
                 "text": "[Visual Photograph: Gothic tower of All Saints Church framed by Victorian terraced shopfronts and independent record store in Notting Hill W11.]",
                 "caption": "All Saints Church tower and Talbot Road shopfronts beside All Saints Road — the physical streetscape that anchored Caribbean music, shops, and the Mangrove Restaurant.",
                 "studio_voice_label": "Street photograph looking along…",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_18_ep2_sA.mp3"
+                "studio_audio": "/audio/sources/migrants_britain/lesson_18_ep3_sA.mp3"
               },
               {
                 "id": "mb_l18_wb_source_b",
@@ -26126,7 +26130,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2) (1961). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2) (1961). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2) (1961). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_18_sC.mp3",
+                "studio_voice_label": "Notting Hill Police Officer’s Re…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -26197,7 +26203,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings (c1962 (1998 Archive)). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings (c1962 (1998 Archive)). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings (c1962 (1998 Archive)). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_18_sA.mp3",
+                "studio_voice_label": "Jamaican London Transport Conduc…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -26561,7 +26569,7 @@ export default {
       "workbook_badge": "Notting Hill Workbook (20p) • Pages 8–11",
       "prologue": "Cramped Notting Hill bedsits with one stair gas ring made entertaining impossible, while local pubs slammed doors with colour bars. Forced out of mainstream social spaces, Caribbean residents turned All Saints Road and basement rooms into thriving hubs of food, music, and mutual savings.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_18_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_19",
@@ -27597,7 +27605,7 @@ export default {
                 "text": "[Visual Photograph: Nubian Jak Community Trust blue plaque on Golborne Road W10 honouring Antiguan carpenter Kelso Cochrane (1927–1959) and noting how his murder “outraged and unified the community”.]",
                 "caption": "Nubian Jak Blue Plaque at 59 Golborne Road W10 commemorating Kelso Cochrane’s May 1959 killing and its unifying civic legacy.",
                 "studio_voice_label": "Nubian Jak Community Trust memor…",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sA.mp3"
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep3_sA.mp3"
               },
               {
                 "id": "mb_l19_wb_source_b",
@@ -27608,7 +27616,7 @@ export default {
                 "citation": "Published in London in June 1959 by Trinidadian activist and editor Claudia Jones for Britain’s Caribbean readership.",
                 "content": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
                 "text": "Kelso Cochrane walked home from hospital with a bandaged thumb and empty pockets, his wallet and clothes untouched upon the Southam Street pavement while “Keep Britain White” slogans of the White Defence League disfigured walls yards away. Yet within hours senior police officers assured reporters the killing was merely an attempted robbery! Denying racial murder neither calms fear nor catches fascist killers.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep2_sB.mp3",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep3_sB.mp3",
                 "studio_voice_label": "From an editorial in the West In…",
                 "provenance_clue": "Editorial in Claudia Jones’s West Indian Gazette (June 1959) — campaigning Black journalism that captures immediate eyewitness contradictions of the police ‘robbery’ claim."
               }
@@ -27736,7 +27744,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones) (June 1959). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones) (June 1959). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones) (June 1959). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep3_sB.mp3",
+                "studio_voice_label": "From an editorial in the West In…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -27807,7 +27817,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Kensington News and West London Times Report on Kelso Cochrane’s Funeral (6 June 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Kensington News and West London Times Report on Kelso Cochrane’s Funeral (6 June 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Kensington News and West London Times Report on Kelso Cochrane’s Funeral (6 June 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_19_ep5_sD.mp3",
+                "studio_voice_label": "From Kensington News and West Lo…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -28171,7 +28183,7 @@ export default {
       "workbook_badge": "Notting Hill Workbook (20p) • Pages 12–15",
       "prologue": "By the late 1950s, Notting Hill’s Black shift workers faced routine ‘sus’ arrests from Ladbroke Road police while fascist agitators plastered ‘Keep Britain White’ across overcrowded streets. In August 1958, racist taunts outside Latimer Road Station ignited nights of mob violence and community peril.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_19_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_20",
@@ -29202,7 +29214,7 @@ export default {
                 "text": "[Visual Photograph: 9 August 1970 ‘Hands Off the Mangrove’ marchers carrying Black Panther flags closely flanked by uniformed Metropolitan Police officers outside Lansdowne Lodge, W11.]",
                 "caption": "9 August 1970 ‘Hands Off the Mangrove’ demonstration in Notting Hill preserved in Old Bailey trial exhibit TNA CRIM 1/5261.",
                 "studio_voice_label": "Evidentiary street photograph fr…",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sA.mp3"
+                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep3_sA.mp3"
               },
               {
                 "id": "mb_l20_wb_source_b",
@@ -29213,7 +29225,7 @@ export default {
                 "citation": "Internal Whitehall / New Scotland Yard correspondence, The National Archives, Kew (HO 325 / MEPO 31).",
                 "content": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
                 "text": "Following twelve searches of Frank Crichlow’s Mangrove restaurant on All Saints Road which yielded no prohibited drugs, the acquittal of all nine defendants on the count of incitement to riot—coupled with Judge Clarke’s public remark that the trial had “regrettably shown evidence of racial hatred on both sides”—has caused grave concern at New Scotland Yard, as Black Power speakers are already hailing the verdict as proof of police prejudice in F Division.",
-                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep2_sB.mp3",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep3_sB.mp3",
                 "studio_voice_label": "From a confidential Home Office…",
                 "provenance_clue": "Confidential internal Whitehall / New Scotland Yard correspondence (HO 325 / MEPO 31, Dec 1970) — candid private admission of “grave concern” after Judge Clarke’s historic finding."
               }
@@ -29341,7 +29353,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31) (December 1970). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31) (December 1970). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31) (December 1970). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_20_ep3_sB.mp3",
+                "studio_voice_label": "From a confidential Home Office…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -29412,7 +29426,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall) (January 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall) (January 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall) (January 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/migrants_britain/lesson_20_sC.mp3",
+                "studio_voice_label": "Claudia Jones Explains Why She O…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -29777,7 +29793,7 @@ export default {
       "key_individual": "org_mangrove_black_panthers",
       "prologue": "Out of Notting Hill’s 1958 riots stepped deported Trinidadian journalist Claudia Jones, launching the West Indian Gazette to unite Britain’s Caribbean communities. Believing a people’s art could spark freedom, local activists began turning cultural pride and courtroom defiance against entrenched racism.",
       "prologue_audio": "/audio/lessons/migrants_britain/lesson_20_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
 }

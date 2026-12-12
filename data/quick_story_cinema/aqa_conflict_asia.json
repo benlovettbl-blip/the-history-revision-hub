@@ -242,8 +242,8 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_conflict_asia/l01_banner_38th_parallel_1950.jpg",
-          "caption": "United Nations observers patrolling by jeep along the 38th parallel boundary between North and South Korea just before war broke out in June 1950.",
+          "image": "/images/aqa_conflict_asia/l01_s4_kim_il_sung_1950.jpg",
+          "caption": "Kim Il Sung addressing a rally in North Korea prior to the June 1950 invasion.",
           "sourceTag": "STAGE 4 · RESPONSE",
           "sourceMeta": "AQA 8145/1B/D Archive",
           "graphicIdx": 4,
@@ -643,7 +643,7 @@
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_conflict_asia/l01_banner_38th_parallel_1950.jpg",
+          "image": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
           "caption": "First Lieutenant Baldomero Lopez leading US Marines up a wooden ladder onto the Inchon seawall on 15 September 1950.",
           "sourceTag": "STAGE 5 · IMPACT",
           "sourceMeta": "AQA 8145/1B/D Archive",
@@ -688,7 +688,7 @@
               "tone": "blue"
             },
             {
-              "src": "/images/aqa_conflict_asia/l01_banner_38th_parallel_1950.jpg",
+              "src": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
               "label": "PUSHING NORTH TO T",
               "sub": "Jun–Oct 1950",
               "tone": "red"
@@ -987,7 +987,7 @@
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_conflict_asia/l01_banner_38th_parallel_1950.jpg",
+          "image": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
           "caption": "US Marine aircraft on a frozen airstrip at the Chosin Reservoir in December 1950 during sub-zero Chinese encirclement.",
           "sourceTag": "STAGE 3 · TURNING POINT",
           "sourceMeta": "AQA 8145/1B/D Archive",
@@ -1064,7 +1064,7 @@
               "tone": "gold"
             },
             {
-              "src": "/images/aqa_conflict_asia/l01_banner_38th_parallel_1950.jpg",
+              "src": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
               "label": "LIMITED WAR VERSUS",
               "sub": "Oct 1950–Apr 1951",
               "tone": "blue"
@@ -1407,7 +1407,7 @@
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_conflict_asia/l01_banner_38th_parallel_1950.jpg",
+          "image": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
           "caption": "UN tank and gun crews firing across rugged hillside trenches near the 38th parallel during the 1951–1953 stalemate.",
           "sourceTag": "STAGE 5 · IMPACT",
           "sourceMeta": "AQA 8145/1B/D Archive",
@@ -1452,7 +1452,7 @@
               "tone": "blue"
             },
             {
-              "src": "/images/aqa_conflict_asia/l01_banner_38th_parallel_1950.jpg",
+              "src": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
               "label": "HUMAN COST AND COL",
               "sub": "1951–1953",
               "tone": "red"
@@ -4463,7 +4463,7 @@
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_conflict_asia/l01_banner_38th_parallel_1950.jpg",
+          "image": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
           "caption": "Over 58,000 names carved into the black wall of the Vietnam Veterans Memorial in Washington, D.C.",
           "sourceTag": "STAGE 5 · IMPACT",
           "sourceMeta": "AQA 8145/1B/D Archive",
@@ -4508,7 +4508,7 @@
               "tone": "blue"
             },
             {
-              "src": "/images/aqa_conflict_asia/l01_banner_38th_parallel_1950.jpg",
+              "src": "/images/aqa_conflict_asia/l01_banner_korea_38th_parallel_1950.jpg",
               "label": "HUMAN LEGACY AND T",
               "sub": "1954–1975",
               "tone": "red"

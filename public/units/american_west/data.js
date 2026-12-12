@@ -1724,7 +1724,7 @@ export default {
       "enquiry_question": "How did buffalo hunting, social structures, and spiritual beliefs sustain Indigenous nations on the Plains?",
       "prologue": "Across North America’s treeless grasslands, nations such as the Lakota Sioux and Cheyenne lived in mobile bands led by consensus councils rather than hereditary kings. Yet feeding entire communities across those vast plains depended almost entirely on migrating buffalo and strict seasonal rules.",
       "prologue_audio": "/audio/lessons/american_west/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3078,7 +3078,7 @@ export default {
       "enquiry_question": "Why did pioneers risk the Oregon Trail, and why did Brigham Young’s Mormons succeed?",
       "prologue": "Until the late 1830s, white Americans dismissed the Plains as an impassable desert, until bank failures and crowded eastern farms pushed families toward Oregon. Crossing 3,200 kilometres before winter blizzards struck the mountains demanded near-impossible timing, yet some pioneers thrived where others perished.",
       "prologue_audio": "/audio/lessons/american_west/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4562,7 +4562,7 @@ export default {
       "enquiry_question": "Why was early Plains farming so hard, and why were mining camps so lawless?",
       "prologue": "After 1849, thousands of armed, unmarried prospectors flooded California’s gold valleys overnight, crowding into wooden camps without jails, families, or churches. With one federal marshal policing hundreds of thousands of square kilometres, disputes over shrinking creek beds quickly pushed boomtowns toward anarchy.",
       "prologue_audio": "/audio/lessons/american_west/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -6115,7 +6115,7 @@ export default {
       "enquiry_question": "Why did mass migration break the Permanent Indian Frontier and destabilise the 1851 treaties?",
       "prologue": "In 1834, Washington drew a permanent line along the 95th meridian promising that the Plains would stay unceded Indigenous country forever. Within fourteen years, American expansion to the Pacific placed US territory on both sides of that frontier and unleashed destructive trail traffic.",
       "prologue_audio": "/audio/lessons/american_west/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -7471,7 +7471,7 @@ export default {
       "enquiry_question": "How far did the 1862 Acts, railroads, and new technology solve homesteaders’ problems?",
       "prologue": "Once Southern states seceded in 1861, Northern lawmakers passed bold federal laws in 1862 to span the continent by rail and fill the Plains with family farms. Yet turning dry, treeless prairie into lasting homesteads demanded far more than cheap acres and iron track.",
       "prologue_audio": "/audio/lessons/american_west/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -8896,7 +8896,7 @@ export default {
       "enquiry_question": "How did railroads, Abilene, and open-range ranching transform cowboys and the cattle industry?",
       "prologue": "Returning Texas soldiers in 1865 found five million wild Longhorn cattle worth barely four dollars a head locally, yet fetching forty dollars in northern cities. Armed homesteaders soon blocked the Missouri trails over cattle fever, forcing cattlemen to gamble on brand-new routes west.",
       "prologue_audio": "/audio/lessons/american_west/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -10384,7 +10384,7 @@ export default {
       "enquiry_question": "How effectively did marshals, gun bans, and federal courts tame cow towns by 1876?",
       "prologue": "As rail tracks crossed Kansas and Nebraska in the late 1860s, temporary saloon camps and autumn cattle towns filled with newly paid cowboys carrying Colt revolvers. Town mayors soon faced a sharp choice between welcoming wild cattle money and imposing strict gun laws.",
       "prologue_audio": "/audio/lessons/american_west/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -12046,7 +12046,7 @@ export default {
       "enquiry_question": "Why did broken treaties and gold rushes trigger Plains wars between 1862 and 1875?",
       "prologue": "Between 1862 and 1875, steel rails, commercial hide hunters, and Montana gold trails tore straight across Plains hunting grounds protected by earlier treaties. When crop failure and delayed government rations left Dakota families starving in 1862, simmering treaty resentment erupted into open warfare.",
       "prologue_audio": "/audio/lessons/american_west/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -13399,7 +13399,7 @@ export default {
       "enquiry_question": "Why did the open range end while dry farming, Exodusters, and Oklahoma closed the frontier?",
       "prologue": "After 1876, cheap steel wind pumps, barbed wire, and mechanical reapers turned tough prairie sod into booming wheat fields while eastern investors packed cattle onto northern ranges. Yet overstocked pastures and a brutal summer drought left both ranchers and settlers exposed to disaster.",
       "prologue_audio": "/audio/lessons/american_west/lesson_9_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -14754,7 +14754,7 @@ export default {
       "enquiry_question": "Why did rivalries between cattle barons and small settlers spark Tombstone and Johnson County violence?",
       "prologue": "Across late-frontier territories like Lincoln County and Tombstone, local lawmen rarely stood above rival business and political factions. When monopolists and cattle barons bent sheriffs to their side, disputes over land, silver, and cattle quickly turned into deadly vendettas.",
       "prologue_audio": "/audio/lessons/american_west/lesson_10_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -15185,7 +15185,7 @@ export default {
             "hinge_question": "How does Source B correct textbook accounts that describe only male cavalrymen and chiefs?"
           },
           "studio_audio": "/audio/sources/american_west/lesson_11_sB.mp3",
-          "studio_voice_label": "Moving Robe Woman (*Tashenamani*…"
+          "studio_voice_label": "Moving Robe Woman (Tashenamani…"
         },
         {
           "id": "aw_l11_source_c",
@@ -16133,7 +16133,7 @@ export default {
       "enquiry_question": "How did victory at the Little Bighorn in 1876 lead to Wounded Knee by 1890?",
       "prologue": "When snowbound Lakota and Cheyenne bands missed a January 1876 deadline to surrender the Black Hills, three US Army columns marched into Montana to trap them. Overconfident cavalry leaders expected a swift sweep, yet thousands of united warriors waited along the Greasy Grass.",
       "prologue_audio": "/audio/lessons/american_west/lesson_11_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -17744,7 +17744,7 @@ export default {
       "enquiry_question": "How did buffalo extermination, reservations, and the 1887 Dawes Act destroy Plains independence?",
       "prologue": "After 1871, tanners turned buffalo hides into factory drive-belts, sending rifle teams across the Plains to leave millions of carcasses rotting on the grass. Stripped of the herds that fed them, reservation communities soon faced officials determined to break tribal power altogether.",
       "prologue_audio": "/audio/lessons/american_west/lesson_12_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
 };

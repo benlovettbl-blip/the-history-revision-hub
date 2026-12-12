@@ -43,6 +43,7 @@ const KS2_KS3_UNITS = [
   'medieval_england',
   'monarchy_religion_power',
   'first_british_empire',
+  'age_of_revolutions',
   'industrialisation_and_empire',
   'second_british_empire',
   'australia',
@@ -51,6 +52,7 @@ const KS2_KS3_UNITS = [
   'the_shoah',
   'cold_war',
   'post_war_britain',
+  'us_civil_rights',
 ];
 
 const GCSE_UNITS = [

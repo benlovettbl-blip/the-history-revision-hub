@@ -1660,7 +1660,7 @@ export default {
       "enquiry_question": "How do Aeneas and Romulus myths compare with Palatine archaeology and geography?",
       "prologue": "Roman tradition traced the city’s bloodline from Trojan refugee Aeneas across the Alban Hills to twin outcasts Romulus and Remus in 753 BC. Yet digging beneath the Palatine huts raises a sharper puzzle over where proud imperial myth ends and real hilltop villages begin.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_1_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_2",
@@ -3037,7 +3037,7 @@ export default {
       "enquiry_question": "How did Romulus shape Rome’s Senate, Sabine union, religion, and citizen army?",
       "prologue": "Founding a settlement on the Palatine Hill solved little for Romulus while his rough refuge lacked elders, soldiers, and wives. Opening a sacred asylum and seizing neighbouring Sabine women quickly forged Rome’s earliest institutions out of survival and violence.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_1_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_3",
@@ -4401,7 +4401,7 @@ export default {
       "enquiry_question": "How did Numa, Tullus Hostilius, and Ancus Marcius expand royal Rome?",
       "prologue": "After Romulus vanished, Rome’s senators invited Sabine sage Numa Pompilius to tame warlike citizens with sacred priesthoods, augury, and farmland. Yet peaceful altars could not hold back third king Tullus Hostilius once cattle raids rekindled rivalry with neighbouring Alba Longa.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_1_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_1",
@@ -5762,7 +5762,7 @@ export default {
       "enquiry_question": "How did Tarquinius Priscus win power and transform Rome into a city?",
       "prologue": "In 616 BC, wealthy immigrant Lucumo left Etruscan Tarquinii with his ambitious wife Tanaquil, hoping an eagle omen would win him Rome’s crown. Once an outsider bypassed royal sons to seize the throne, keeping patrician support demanded reshaping Rome’s Senate and skyline.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_2_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_2",
@@ -7135,7 +7135,7 @@ export default {
       "enquiry_question": "How did omens, the Census, and hoplite reform reshape Servius Tullius’ Rome?",
       "prologue": "When assassins axed Tarquinius Priscus in 579 BC, Tanaquil barred the palace doors and ordered citizens to obey palace-raised Servius Tullius. Securing a doubtful claim meant replacing old clan loyalties with a new property census and citizen army.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_2_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_3",
@@ -8513,7 +8513,7 @@ export default {
       "enquiry_question": "Was Tarquinius Superbus a bloody tyrant or builder, according to our evidence?",
       "prologue": "In 534 BC, Lucius Tarquinius seized power by hurling aged King Servius down the Senate steps and denying his corpse a burial. Ruling through terror and forced labour earned him the name Superbus, yet archaeology hints Rome grew grander under his reign.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_2_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_1",
@@ -9865,7 +9865,7 @@ export default {
       "enquiry_question": "How did Lucretia’s death trigger Superbus’ removal and the early Roman Republic?",
       "prologue": "During the siege of Ardea in 509 BC, Prince Sextus Tarquinius assaulted noble Lucretia, whose tragic death shocked Collatia’s leading men into oath-bound fury. Riding straight for Rome with her body, Brutus seized a rare chance to tear down kingship forever.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_3_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_2",
@@ -11214,7 +11214,7 @@ export default {
       },
       "prologue": "Exiled from Rome in 509 BC, Tarquinius Superbus immediately rallied Etruscan cities and King Lars Porsena to crush the infant Republic by force. Surrounded by foreign armies and royalist plots, untried Roman consuls fought desperately to keep freedom alive.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_3_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_3",
@@ -12579,7 +12579,7 @@ export default {
       "enquiry_question": "Why did the young Republic divide patricians and plebeians so bitterly?",
       "prologue": "Removing kingship in 509 BC handed consuls, Senate, and sacred omens exclusively to hereditary patrician clans claiming descent from Rome’s first fathers. Once exiled Tarquin died in 495 BC and border wars flared, unpaid plebeian soldiers faced crushing debt and noble arrogance.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_3_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4_1",
@@ -13923,7 +13923,7 @@ export default {
       },
       "prologue": "In 494 BC, desperate plebeians answered Sabine and Volscian raids by refusing the military levy until Dictator Valerius promised relief from debt chains. When hardline senators broke that pledge after victory, armed citizen-soldiers led by Sicinius held Rome’s survival in their hands.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_4_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4_2",
@@ -15267,7 +15267,7 @@ export default {
       "enquiry_question": "How did Volero Publilius reform plebeian elections in 471 BC despite Claudian opposition?",
       "prologue": "For twenty years after Mons Sacer, patricians fenced off conquered public land and mobilised dependents inside assemblies to elect compliant tribunes. When reformers ended up executed or dead in bed, one defiant centurion’s refusal to bow sparked a fresh plebeian storm.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_4_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4_3",
@@ -16620,7 +16620,7 @@ export default {
       "enquiry_question": "How far had the Twelve Tables and Valerio-Horatian laws transformed Rome by 440 BC?",
       "prologue": "Exhausted by arbitrary patrician courts, Rome suspended consuls in 451 BC and handed supreme power to ten lawgivers under Appius Claudius Crassus. Yet after publishing ten fair legal tables, the second board paraded with execution axes like ten new kings.",
       "prologue_audio": "/audio/lessons/ocr_foundations_of_rome/lesson_4_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "mock_exams": [

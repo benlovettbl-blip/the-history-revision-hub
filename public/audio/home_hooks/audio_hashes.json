@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "clips": {
+    "ks2_stone_to_iron_age": {
+      "hash": "54411105aaa01f79",
+      "bytes": 93836,
+      "voiceKey": "male_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:20.849Z"
+    },
+    "ks2_anglo_saxons_vikings": {
+      "hash": "aa780f8c1af34697",
+      "bytes": 96236,
+      "voiceKey": "male_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:21.315Z"
+    },
+    "ks2_ancient_greece": {
+      "hash": "37a55ba23d74da45",
+      "bytes": 89324,
+      "voiceKey": "male_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:21.755Z"
+    },
+    "ks2_maya_civilisation": {
+      "hash": "5be82497de9d9dbd",
+      "bytes": 102476,
+      "voiceKey": "male_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:22.343Z"
+    },
+    "ks2_kingdom_of_benin": {
+      "hash": "c9da1c31f32bccdf",
+      "bytes": 92108,
+      "voiceKey": "male_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:22.839Z"
+    },
+    "ks2_local_history_detective": {
+      "hash": "6b85f22b72b319c0",
+      "bytes": 85580,
+      "voiceKey": "male_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:23.211Z"
+    },
+    "ks2_romans": {
+      "hash": "261fdf763c264349",
+      "bytes": 97388,
+      "voiceKey": "female_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:24.627Z"
+    },
+    "ks2_ww2": {
+      "hash": "dfd0300d813d178c",
+      "bytes": 103532,
+      "voiceKey": "female_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:25.152Z"
+    },
+    "ks2_ancient_egypt": {
+      "hash": "7f1eb3c8eada7220",
+      "bytes": 83372,
+      "voiceKey": "female_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:25.512Z"
+    },
+    "ks2_early_islamic_baghdad": {
+      "hash": "c09bad01735a698a",
+      "bytes": 93740,
+      "voiceKey": "female_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:25.968Z"
+    },
+    "ks2_crime_and_punishment": {
+      "hash": "e459d9708cf65e7d",
+      "bytes": 99212,
+      "voiceKey": "female_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:26.487Z"
+    },
+    "ks2_victorian_britain": {
+      "hash": "a79c3665835031d3",
+      "bytes": 100556,
+      "voiceKey": "female_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-12T21:50:27.138Z"
+    }
+  }
+}

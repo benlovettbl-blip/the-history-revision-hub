@@ -119,6 +119,27 @@
       "voiceKey": "male_historian",
       "badge": "Roy Hackett Confronts the Bristo…",
       "updatedAt": "2026-12-06T11:30:43.036Z"
+    },
+    "lesson_6_sB": {
+      "hash": "2af31b11bd53b7e5",
+      "bytes": 100460,
+      "voiceKey": "male_historian",
+      "badge": "The Sexual Offences Act 1967",
+      "updatedAt": "2026-12-12T21:55:46.355Z"
+    },
+    "lesson_6_sC": {
+      "hash": "ef65a35ecbe58e16",
+      "bytes": 72332,
+      "voiceKey": "female_historian",
+      "badge": "Jayaben Desai Confronts Grunwick…",
+      "updatedAt": "2026-12-12T21:55:56.708Z"
+    },
+    "lesson_6_sE": {
+      "hash": "18dd5b8f2efb9503",
+      "bytes": 128396,
+      "voiceKey": "female_historian",
+      "badge": "The Disability Discrimination Ac…",
+      "updatedAt": "2026-12-12T21:55:57.244Z"
     }
   }
 }

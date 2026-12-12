@@ -1,0 +1,486 @@
+{
+  "unitId": "maos_china",
+  "voiceKey": "male_historian",
+  "blocks": {
+    "lesson_1_b1": {
+      "hash": "6012f162d2c349c9",
+      "bytes": 213644,
+      "words": 101,
+      "updatedAt": "2026-12-12T21:45:32.709Z"
+    },
+    "lesson_1_b2": {
+      "hash": "3aa287f8d08243a6",
+      "bytes": 202124,
+      "words": 90,
+      "updatedAt": "2026-12-12T21:45:34.328Z"
+    },
+    "lesson_1_b3": {
+      "hash": "ff60a0afcff06f3f",
+      "bytes": 204908,
+      "words": 97,
+      "updatedAt": "2026-12-12T21:45:35.997Z"
+    },
+    "lesson_1_b4": {
+      "hash": "87d83743b073e7a1",
+      "bytes": 198284,
+      "words": 94,
+      "updatedAt": "2026-12-12T21:45:38.479Z"
+    },
+    "lesson_1_b5": {
+      "hash": "7170fbcf9be4ed46",
+      "bytes": 194540,
+      "words": 95,
+      "updatedAt": "2026-12-12T21:45:40.230Z"
+    },
+    "lesson_2_b1": {
+      "hash": "80a39ac0fb0256a6",
+      "bytes": 215372,
+      "words": 102,
+      "updatedAt": "2026-12-12T21:45:42.520Z"
+    },
+    "lesson_2_b2": {
+      "hash": "748624b3515dfdf5",
+      "bytes": 224492,
+      "words": 105,
+      "updatedAt": "2026-12-12T21:45:44.332Z"
+    },
+    "lesson_2_b3": {
+      "hash": "c74859e40dff0348",
+      "bytes": 185996,
+      "words": 89,
+      "updatedAt": "2026-12-12T21:45:46.086Z"
+    },
+    "lesson_2_b4": {
+      "hash": "ad9dcefa5b6919c5",
+      "bytes": 192716,
+      "words": 98,
+      "updatedAt": "2026-12-12T21:46:17.587Z"
+    },
+    "lesson_2_b5": {
+      "hash": "a02943a4441fae8d",
+      "bytes": 190508,
+      "words": 95,
+      "updatedAt": "2026-12-12T21:46:18.322Z"
+    },
+    "lesson_3_b1": {
+      "hash": "edcca282fd730356",
+      "bytes": 204140,
+      "words": 95,
+      "updatedAt": "2026-12-12T21:46:19.241Z"
+    },
+    "lesson_3_b2": {
+      "hash": "9419c6ddaed2122c",
+      "bytes": 187340,
+      "words": 87,
+      "updatedAt": "2026-12-12T21:46:20.540Z"
+    },
+    "lesson_3_b3": {
+      "hash": "facb2d9c2694bf5d",
+      "bytes": 196940,
+      "words": 92,
+      "updatedAt": "2026-12-12T21:46:21.646Z"
+    },
+    "lesson_3_b4": {
+      "hash": "9b781bff37abe700",
+      "bytes": 179948,
+      "words": 85,
+      "updatedAt": "2026-12-12T21:46:22.569Z"
+    },
+    "lesson_3_b5": {
+      "hash": "4ef050cce19a8820",
+      "bytes": 185228,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:46:23.884Z"
+    },
+    "lesson_4_b1": {
+      "hash": "6895730ea40d89a0",
+      "bytes": 183308,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:46:25.027Z"
+    },
+    "lesson_4_b2": {
+      "hash": "1f794234751f9f5b",
+      "bytes": 193772,
+      "words": 87,
+      "updatedAt": "2026-12-12T21:46:26.424Z"
+    },
+    "lesson_4_b3": {
+      "hash": "8365ff4e7fe33728",
+      "bytes": 184268,
+      "words": 87,
+      "updatedAt": "2026-12-12T21:46:27.585Z"
+    },
+    "lesson_4_b4": {
+      "hash": "64b59941fd97dad5",
+      "bytes": 155468,
+      "words": 77,
+      "updatedAt": "2026-12-12T21:46:28.649Z"
+    },
+    "lesson_4_b5": {
+      "hash": "760529676ad89333",
+      "bytes": 183116,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:46:29.594Z"
+    },
+    "lesson_5_b1": {
+      "hash": "502bf3b8bfa56eaf",
+      "bytes": 194156,
+      "words": 92,
+      "updatedAt": "2026-12-12T21:46:31.052Z"
+    },
+    "lesson_5_b2": {
+      "hash": "6cbcb4113c8c07bd",
+      "bytes": 211532,
+      "words": 102,
+      "updatedAt": "2026-12-12T21:46:33.111Z"
+    },
+    "lesson_5_b3": {
+      "hash": "ee845d7ea4db0632",
+      "bytes": 202988,
+      "words": 88,
+      "updatedAt": "2026-12-12T21:46:34.903Z"
+    },
+    "lesson_5_b4": {
+      "hash": "f92beebe9f28c33b",
+      "bytes": 204428,
+      "words": 92,
+      "updatedAt": "2026-12-12T21:46:37.375Z"
+    },
+    "lesson_5_b5": {
+      "hash": "19d7255bfe20a5b1",
+      "bytes": 186476,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:46:38.707Z"
+    },
+    "lesson_6_b1": {
+      "hash": "872c3827cf132eaa",
+      "bytes": 183692,
+      "words": 87,
+      "updatedAt": "2026-12-12T21:46:39.962Z"
+    },
+    "lesson_6_b2": {
+      "hash": "5fc4e01370b1b6a8",
+      "bytes": 204716,
+      "words": 95,
+      "updatedAt": "2026-12-12T21:46:41.411Z"
+    },
+    "lesson_6_b3": {
+      "hash": "f2556ea09a785032",
+      "bytes": 187724,
+      "words": 94,
+      "updatedAt": "2026-12-12T21:46:42.929Z"
+    },
+    "lesson_6_b4": {
+      "hash": "fc5ae3c2a815ee51",
+      "bytes": 178988,
+      "words": 88,
+      "updatedAt": "2026-12-12T21:46:43.996Z"
+    },
+    "lesson_6_b5": {
+      "hash": "dcc6a0b2c3a55390",
+      "bytes": 185132,
+      "words": 88,
+      "updatedAt": "2026-12-12T21:46:45.562Z"
+    },
+    "lesson_7_b1": {
+      "hash": "3a31b97bdedf4ce3",
+      "bytes": 201356,
+      "words": 90,
+      "updatedAt": "2026-12-12T21:46:46.996Z"
+    },
+    "lesson_7_b2": {
+      "hash": "d00055573e9ea793",
+      "bytes": 217676,
+      "words": 97,
+      "updatedAt": "2026-12-12T21:46:48.695Z"
+    },
+    "lesson_7_b3": {
+      "hash": "9f77ba78062fdb20",
+      "bytes": 202316,
+      "words": 92,
+      "updatedAt": "2026-12-12T21:46:50.171Z"
+    },
+    "lesson_7_b4": {
+      "hash": "8172b5cbabac3ebb",
+      "bytes": 208844,
+      "words": 91,
+      "updatedAt": "2026-12-12T21:46:51.427Z"
+    },
+    "lesson_7_b5": {
+      "hash": "0f4e0f9d10a32fbc",
+      "bytes": 218732,
+      "words": 96,
+      "updatedAt": "2026-12-12T21:46:52.808Z"
+    },
+    "lesson_8_b1": {
+      "hash": "7caf84909e89b402",
+      "bytes": 179948,
+      "words": 92,
+      "updatedAt": "2026-12-12T21:46:54.066Z"
+    },
+    "lesson_8_b2": {
+      "hash": "9d6d2ab052617606",
+      "bytes": 165068,
+      "words": 80,
+      "updatedAt": "2026-12-12T21:46:55.404Z"
+    },
+    "lesson_8_b3": {
+      "hash": "36adf32b91cb3daa",
+      "bytes": 174764,
+      "words": 87,
+      "updatedAt": "2026-12-12T21:46:57.054Z"
+    },
+    "lesson_8_b4": {
+      "hash": "9e1f85e930196757",
+      "bytes": 207116,
+      "words": 90,
+      "updatedAt": "2026-12-12T21:47:28.912Z"
+    },
+    "lesson_8_b5": {
+      "hash": "6992893c4324dd00",
+      "bytes": 176396,
+      "words": 82,
+      "updatedAt": "2026-12-12T21:47:30.032Z"
+    },
+    "lesson_9_b1": {
+      "hash": "f16e4223211c22bf",
+      "bytes": 186668,
+      "words": 100,
+      "updatedAt": "2026-12-12T21:47:31.417Z"
+    },
+    "lesson_9_b2": {
+      "hash": "43ba4d0871249747",
+      "bytes": 191564,
+      "words": 89,
+      "updatedAt": "2026-12-12T21:47:32.729Z"
+    },
+    "lesson_9_b3": {
+      "hash": "abc4746b5bdfe1dd",
+      "bytes": 163148,
+      "words": 90,
+      "updatedAt": "2026-12-12T21:47:33.859Z"
+    },
+    "lesson_9_b4": {
+      "hash": "0bfddc02292c09c7",
+      "bytes": 186668,
+      "words": 94,
+      "updatedAt": "2026-12-12T21:47:35.294Z"
+    },
+    "lesson_9_b5": {
+      "hash": "8651a9a64793c9db",
+      "bytes": 171884,
+      "words": 83,
+      "updatedAt": "2026-12-12T21:47:36.694Z"
+    },
+    "lesson_10_b1": {
+      "hash": "333865b63e80be4e",
+      "bytes": 180716,
+      "words": 90,
+      "updatedAt": "2026-12-12T21:47:37.938Z"
+    },
+    "lesson_10_b2": {
+      "hash": "dad3b916851520ae",
+      "bytes": 193868,
+      "words": 91,
+      "updatedAt": "2026-12-12T21:47:38.875Z"
+    },
+    "lesson_10_b3": {
+      "hash": "c3a254ac92a6a807",
+      "bytes": 175916,
+      "words": 87,
+      "updatedAt": "2026-12-12T21:47:39.869Z"
+    },
+    "lesson_10_b4": {
+      "hash": "fc3397e19b341b76",
+      "bytes": 166508,
+      "words": 81,
+      "updatedAt": "2026-12-12T21:47:40.770Z"
+    },
+    "lesson_10_b5": {
+      "hash": "280ed8fea45357b3",
+      "bytes": 183980,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:47:41.841Z"
+    },
+    "lesson_11_b1": {
+      "hash": "893f6235f310d653",
+      "bytes": 200396,
+      "words": 98,
+      "updatedAt": "2026-12-12T21:47:43.008Z"
+    },
+    "lesson_11_b2": {
+      "hash": "264877a67bbcb6dd",
+      "bytes": 177068,
+      "words": 92,
+      "updatedAt": "2026-12-12T21:47:43.896Z"
+    },
+    "lesson_11_b3": {
+      "hash": "31bba622c230ba0b",
+      "bytes": 175916,
+      "words": 84,
+      "updatedAt": "2026-12-12T21:47:44.968Z"
+    },
+    "lesson_11_b4": {
+      "hash": "cc8dd0c427685765",
+      "bytes": 172076,
+      "words": 83,
+      "updatedAt": "2026-12-12T21:47:54.061Z"
+    },
+    "lesson_11_b5": {
+      "hash": "774faa1c3856f03c",
+      "bytes": 185996,
+      "words": 88,
+      "updatedAt": "2026-12-12T21:47:54.910Z"
+    },
+    "lesson_12_b1": {
+      "hash": "58e44b5de5acbbb6",
+      "bytes": 166604,
+      "words": 84,
+      "updatedAt": "2026-12-12T21:47:55.865Z"
+    },
+    "lesson_12_b2": {
+      "hash": "f278e2f977289514",
+      "bytes": 176684,
+      "words": 85,
+      "updatedAt": "2026-12-12T21:47:56.871Z"
+    },
+    "lesson_12_b3": {
+      "hash": "d79ef64e220b2308",
+      "bytes": 181676,
+      "words": 81,
+      "updatedAt": "2026-12-12T21:47:57.594Z"
+    },
+    "lesson_12_b4": {
+      "hash": "e56604af4755963b",
+      "bytes": 181580,
+      "words": 93,
+      "updatedAt": "2026-12-12T21:47:58.422Z"
+    },
+    "lesson_12_b5": {
+      "hash": "67518de17a519ad0",
+      "bytes": 165452,
+      "words": 87,
+      "updatedAt": "2026-12-12T21:47:59.352Z"
+    },
+    "lesson_13_b1": {
+      "hash": "3429431f838f26a7",
+      "bytes": 191948,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:48:00.485Z"
+    },
+    "lesson_13_b2": {
+      "hash": "f64a88aacd28697b",
+      "bytes": 180236,
+      "words": 85,
+      "updatedAt": "2026-12-12T21:48:02.106Z"
+    },
+    "lesson_13_b3": {
+      "hash": "1ad8ffb272d0d255",
+      "bytes": 178988,
+      "words": 90,
+      "updatedAt": "2026-12-12T21:48:03.086Z"
+    },
+    "lesson_13_b4": {
+      "hash": "b26ca5a3a8c70f3d",
+      "bytes": 197036,
+      "words": 87,
+      "updatedAt": "2026-12-12T21:48:04.197Z"
+    },
+    "lesson_13_b5": {
+      "hash": "a368f0a82af4db49",
+      "bytes": 201548,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:48:05.282Z"
+    },
+    "lesson_14_b1": {
+      "hash": "c0515b70926a1387",
+      "bytes": 183020,
+      "words": 94,
+      "updatedAt": "2026-12-12T21:48:06.366Z"
+    },
+    "lesson_14_b2": {
+      "hash": "3c4e3b455da92150",
+      "bytes": 192812,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:48:07.702Z"
+    },
+    "lesson_14_b3": {
+      "hash": "ac40c6ac09638205",
+      "bytes": 197228,
+      "words": 90,
+      "updatedAt": "2026-12-12T21:48:08.853Z"
+    },
+    "lesson_14_b4": {
+      "hash": "abb9fefc23bea18a",
+      "bytes": 194444,
+      "words": 85,
+      "updatedAt": "2026-12-12T21:48:27.639Z"
+    },
+    "lesson_14_b5": {
+      "hash": "da29aedb0e26d88c",
+      "bytes": 186092,
+      "words": 92,
+      "updatedAt": "2026-12-12T21:48:29.011Z"
+    },
+    "lesson_15_b1": {
+      "hash": "6909a731df29492a",
+      "bytes": 191948,
+      "words": 90,
+      "updatedAt": "2026-12-12T21:48:30.054Z"
+    },
+    "lesson_15_b2": {
+      "hash": "05fa53fcf5288947",
+      "bytes": 194636,
+      "words": 87,
+      "updatedAt": "2026-12-12T21:48:31.211Z"
+    },
+    "lesson_15_b3": {
+      "hash": "71fc4c01e25695fd",
+      "bytes": 203276,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:48:33.156Z"
+    },
+    "lesson_15_b4": {
+      "hash": "d3500a170e653e55",
+      "bytes": 182348,
+      "words": 83,
+      "updatedAt": "2026-12-12T21:48:34.650Z"
+    },
+    "lesson_15_b5": {
+      "hash": "986bbf8f7f689350",
+      "bytes": 194636,
+      "words": 88,
+      "updatedAt": "2026-12-12T21:48:36.056Z"
+    },
+    "lesson_16_b1": {
+      "hash": "732fee1deb66b6eb",
+      "bytes": 205292,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:48:37.541Z"
+    },
+    "lesson_16_b2": {
+      "hash": "4a111b22a40a311b",
+      "bytes": 183404,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:48:39.018Z"
+    },
+    "lesson_16_b3": {
+      "hash": "6d322f39ebc2c3e6",
+      "bytes": 190796,
+      "words": 85,
+      "updatedAt": "2026-12-12T21:48:40.330Z"
+    },
+    "lesson_16_b4": {
+      "hash": "d142f5237fc0a95e",
+      "bytes": 197900,
+      "words": 91,
+      "updatedAt": "2026-12-12T21:48:41.507Z"
+    },
+    "lesson_16_b5": {
+      "hash": "6b79e817552df511",
+      "bytes": 180428,
+      "words": 86,
+      "updatedAt": "2026-12-12T21:48:42.692Z"
+    }
+  }
+}

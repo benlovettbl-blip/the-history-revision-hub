@@ -1,0 +1,55 @@
+{
+  "unitId": "us_civil_rights",
+  "voiceKey": "edge_neural_mixed",
+  "tracks": {
+    "r2": {
+      "hash": "3f6584153b12ca7a",
+      "bytes": 644976,
+      "dur": 107.5,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+    },
+    "r5": {
+      "hash": "2ed8b1111110e0ce",
+      "bytes": 669312,
+      "dur": 111.55,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+    },
+    "r0": {
+      "hash": "92112c6eaa5bb132",
+      "bytes": 581328,
+      "dur": 96.89,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+    },
+    "r3": {
+      "hash": "24333e6210c15167",
+      "bytes": 583776,
+      "dur": 97.3,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+    },
+    "r1": {
+      "hash": "f000e0bed7755d09",
+      "bytes": 651744,
+      "dur": 108.62,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+    },
+    "r6": {
+      "hash": "0ee5cf8c97263e57",
+      "bytes": 697680,
+      "dur": 116.28,
+      "voice": "en-GB-RyanNeural",
+      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+    },
+    "r4": {
+      "hash": "a23f8e4725ea9057",
+      "bytes": 601920,
+      "dur": 100.32,
+      "voice": "en-GB-SoniaNeural",
+      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+    }
+  }
+}

@@ -513,7 +513,6 @@ function normaliseLesson(raw, idx, prevNormalised) {
     quiz: (raw.quiz || []).map((q) => ({ ...q, answer: q.answer || q.a })),
     four_corners: raw.four_corners,
     exam_practice: ep,
-    narrative_audio_pending: true,
     teacher_notes: {
       ...(raw.teacher_notes || {}),
       delivery_plan: parseDeliveryPlanObject(raw.teacher_notes?.delivery_plan),

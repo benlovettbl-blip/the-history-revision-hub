@@ -2,214 +2,214 @@
   "version": 1,
   "clips": {
     "l1_baghdad_cairo_cordoba_sB": {
-      "hash": "704dc0b0da39464b",
-      "bytes": 75888,
+      "hash": "ffe74cdf6262a2fb",
+      "bytes": 68876,
       "voiceKey": "male_historian",
-      "badge": "Source B (Carved Ivory Artefact): Islamic Cylind",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l1_baghdad_cairo_cordoba_sC": {
-      "hash": "607e9bbbe5b94200",
-      "bytes": 75456,
-      "voiceKey": "female_historian",
-      "badge": "Source C (Merchant Letter): Cairo Genizah Paper ",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+      "badge": "Islamic Cylindrical Ivory Box (P…",
+      "updatedAt": "2026-12-12T22:01:17.059Z"
     },
     "l1_baghdad_cairo_cordoba_sD": {
-      "hash": "24bc0e6a3e67d2b2",
-      "bytes": 79200,
+      "hash": "4c3b85c1ba711435",
+      "bytes": 61580,
       "voiceKey": "male_historian",
-      "badge": "Source D (Biographical Entry): Ibn Bashkuwal on ",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l1_baghdad_cairo_cordoba_sA": {
-      "hash": "e079a300f7ff984f",
-      "bytes": 89280,
-      "voiceKey": "female_historian",
-      "badge": "Source A (Treatise): Al-Biruni Explains How Scie",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l2_silk_roads_indian_ocean_sA": {
-      "hash": "f1906f60f0272bc6",
-      "bytes": 83520,
-      "voiceKey": "male_historian",
-      "badge": "Source A (World Map): Muhammad al-Idrisi\u2019s World",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l1_baghdad_cairo_cordoba_sE": {
-      "hash": "641a0e8e6821de38",
-      "bytes": 63648,
-      "voiceKey": "female_historian",
-      "badge": "Source E (Signed Ceramic): Fatimid Lustreware Bo",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l2_silk_roads_indian_ocean_sC": {
-      "hash": "34247bf4ab05e6c9",
-      "bytes": 70560,
-      "voiceKey": "male_historian",
-      "badge": "Source C (Imperial Passport): Yuan Dynasty Safe-",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l2_silk_roads_indian_ocean_sD": {
-      "hash": "efea09c5b565b9b4",
-      "bytes": 73008,
-      "voiceKey": "female_historian",
-      "badge": "Source D (Travel Diary): Rabban Bar Sauma Meets ",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l2_silk_roads_indian_ocean_sE": {
-      "hash": "bd9622e02fd7d039",
-      "bytes": 77472,
-      "voiceKey": "male_historian",
-      "badge": "Source E (Scientific Manuscript): Arabic Dioscor",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+      "badge": "Ibn Bashkuwal on Lubna of Córdob…",
+      "updatedAt": "2026-12-12T22:01:17.404Z"
     },
     "l2_silk_roads_indian_ocean_sB": {
-      "hash": "54b7ce76867bd946",
-      "bytes": 70560,
-      "voiceKey": "female_historian",
-      "badge": "Source B (Maritime Official Record): Zhao Rugua ",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l3_first_crusade_1095_1099_sC": {
-      "hash": "ba5263cce600a3ad",
-      "bytes": 88560,
-      "voiceKey": "female_historian",
-      "badge": "Source C (Hebrew Narrative): Solomon bar Simson ",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l3_first_crusade_1095_1099_sD": {
-      "hash": "42427e74683e2c4c",
-      "bytes": 99648,
+      "hash": "9c175287b7ffceba",
+      "bytes": 62540,
       "voiceKey": "male_historian",
-      "badge": "Source D (Contemporary Letter): Karaite Elders o",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+      "badge": "Zhao Rugua on Song Sea Trade (1225)",
+      "updatedAt": "2026-12-12T22:01:17.710Z"
     },
-    "l3_first_crusade_1095_1099_sB": {
-      "hash": "78a740b095ad6840",
-      "bytes": 119232,
+    "l2_silk_roads_indian_ocean_sD": {
+      "hash": "1b66a31610d52592",
+      "bytes": 52652,
       "voiceKey": "male_historian",
-      "badge": "Source B (Byzantine Portrait & History): Alexios",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l4_crusader_states_coexistence_sA": {
-      "hash": "54ba6d2fdf7ecd89",
-      "bytes": 112320,
-      "voiceKey": "male_historian",
-      "badge": "Source A (Noble Memoirs): Usama ibn Munqidh on F",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l3_first_crusade_1095_1099_sE": {
-      "hash": "3e1c6b465c083acb",
-      "bytes": 85248,
-      "voiceKey": "female_historian",
-      "badge": "Source E (Damascene Legal Sermon): Ali ibn Tahir",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l4_crusader_states_coexistence_sC": {
-      "hash": "7b3f35028041a18b",
-      "bytes": 146016,
-      "voiceKey": "male_historian",
-      "badge": "Source C (Diplomatic Letters): Richard I & Salad",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l4_crusader_states_coexistence_sE": {
-      "hash": "16062660676356e5",
-      "bytes": 78048,
-      "voiceKey": "male_historian",
-      "badge": "Source E (Royal Coinage): Gold Dinar of Sultan S",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+      "badge": "Rabban Bar Sauma Meets King Edwa…",
+      "updatedAt": "2026-12-12T22:01:17.983Z"
     },
     "l3_first_crusade_1095_1099_sA": {
-      "hash": "879aae291e3347c8",
-      "bytes": 114480,
-      "voiceKey": "female_historian",
-      "badge": "Source A (Chronicle): Pope Urban II at Clermont ",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l5_mansa_musa_mali_timbuktu_sB": {
-      "hash": "5ffbf3367507cb79",
-      "bytes": 148032,
+      "hash": "1e27850b75dd62c1",
+      "bytes": 92780,
       "voiceKey": "male_historian",
-      "badge": "Source B (Maghribi Travelogue): Ibn Battuta\u2019s Pr",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+      "badge": "Pope Urban II at Clermont (1095)",
+      "updatedAt": "2026-12-12T22:01:18.347Z"
+    },
+    "l3_first_crusade_1095_1099_sB": {
+      "hash": "c76f8c01b189ba31",
+      "bytes": 105836,
+      "voiceKey": "male_historian",
+      "badge": "Alexios I & Anna Komnene’s Alexi…",
+      "updatedAt": "2026-12-12T22:01:18.771Z"
+    },
+    "l3_first_crusade_1095_1099_sD": {
+      "hash": "33ed6961ba596100",
+      "bytes": 79532,
+      "voiceKey": "male_historian",
+      "badge": "Karaite Elders of Ascalon to Cai…",
+      "updatedAt": "2026-12-12T22:01:19.164Z"
     },
     "l4_crusader_states_coexistence_sB": {
-      "hash": "eac230732246f4b7",
-      "bytes": 115344,
-      "voiceKey": "female_historian",
-      "badge": "Source B (Reluctant Witness): Ibn Jubayr\u2019s Trave",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l4_crusader_states_coexistence_sD": {
-      "hash": "86346366a4de6732",
-      "bytes": 76320,
-      "voiceKey": "female_historian",
-      "badge": "Source D (Later English Myth-Making): Luttrell P",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l5_mansa_musa_mali_timbuktu_sD": {
-      "hash": "20670941f59dc7ff",
-      "bytes": 87408,
+      "hash": "a5c9b1a6db9cd3e1",
+      "bytes": 94892,
       "voiceKey": "male_historian",
-      "badge": "Source D (Timbuktu Library): Maghrebi-Script Qur",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l6_connected_worlds_before_1500_sA": {
-      "hash": "8fed9207fba7c739",
-      "bytes": 74304,
-      "voiceKey": "male_historian",
-      "badge": "Source A (Archaeology): Great Zimbabwe Great Enc",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l5_mansa_musa_mali_timbuktu_sC": {
-      "hash": "9f12be3f1f81cb76",
-      "bytes": 108432,
-      "voiceKey": "female_historian",
-      "badge": "Source C (Living Oral Epic): The Sunjata Oral Tr",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l6_connected_worlds_before_1500_sB": {
-      "hash": "b175f035711f3cdd",
-      "bytes": 87552,
-      "voiceKey": "female_historian",
-      "badge": "Source B (Swahili Coinage): Medieval Kilwa Sulta",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l6_connected_worlds_before_1500_sC": {
-      "hash": "1e9f333350e1142a",
-      "bytes": 63648,
-      "voiceKey": "male_historian",
-      "badge": "Source C (Portuguese Royal Chronicle): Oba Ozolu",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l5_mansa_musa_mali_timbuktu_sE": {
-      "hash": "a6e3a50a65af1260",
-      "bytes": 78912,
-      "voiceKey": "female_historian",
-      "badge": "Source E (Earthen Architecture): The Great Mosqu",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
-    },
-    "l6_connected_worlds_before_1500_sD": {
-      "hash": "7f375bd0e5803c77",
-      "bytes": 105264,
-      "voiceKey": "female_historian",
-      "badge": "Source D (Mamluk & Timbuktu Records): Askia Muha",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+      "badge": "Ibn Jubayr’s Travelogue in Crusa…",
+      "updatedAt": "2026-12-12T22:01:19.600Z"
     },
     "l5_mansa_musa_mali_timbuktu_sA": {
-      "hash": "71f203f3d1d103f0",
-      "bytes": 155232,
+      "hash": "c5b2739d5506402f",
+      "bytes": 116492,
       "voiceKey": "female_historian",
-      "badge": "Source A (Mamluk Encyclopaedia): Al-Umari on Man",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+      "badge": "Al-Umari on Mansa Musa in Cairo…",
+      "updatedAt": "2026-12-12T22:01:23.249Z"
+    },
+    "l5_mansa_musa_mali_timbuktu_sC": {
+      "hash": "53b910e8cb6034af",
+      "bytes": 92684,
+      "voiceKey": "female_historian",
+      "badge": "The Sunjata Oral Tradition of Ma…",
+      "updatedAt": "2026-12-12T22:01:23.602Z"
+    },
+    "l5_mansa_musa_mali_timbuktu_sE": {
+      "hash": "266cb7f9331ae89d",
+      "bytes": 73388,
+      "voiceKey": "female_historian",
+      "badge": "The Great Mosque of Djenné",
+      "updatedAt": "2026-12-12T22:01:23.922Z"
+    },
+    "l6_connected_worlds_before_1500_sA": {
+      "hash": "c060da405b43e077",
+      "bytes": 71660,
+      "voiceKey": "female_historian",
+      "badge": "Great Zimbabwe Great Enclosure &…",
+      "updatedAt": "2026-12-12T22:01:24.680Z"
     },
     "l6_connected_worlds_before_1500_sE": {
-      "hash": "d3ccd199bee601ed",
-      "bytes": 82800,
+      "hash": "660655ab5a5caf65",
+      "bytes": 79148,
+      "voiceKey": "female_historian",
+      "badge": "Fra Mauro’s Mappa Mundi",
+      "updatedAt": "2026-12-12T22:01:25.097Z"
+    },
+    "l4_crusader_states_coexistence_sD": {
+      "hash": "b1607fc043837ec3",
+      "bytes": 62252,
       "voiceKey": "male_historian",
-      "badge": "Source E (Venetian World Map): Fra Mauro\u2019s Mappa",
-      "updatedAt": "2026-12-12T17:28:20.668661+00:00"
+      "badge": "Luttrell Psalter Duel of Richard…",
+      "updatedAt": "2026-12-12T22:01:25.851Z"
+    },
+    "l5_mansa_musa_mali_timbuktu_sB": {
+      "hash": "52e3f3270796c6b9",
+      "bytes": 116684,
+      "voiceKey": "male_historian",
+      "badge": "Ibn Battuta’s Praise & Bias in M…",
+      "updatedAt": "2026-12-12T22:01:26.286Z"
+    },
+    "l5_mansa_musa_mali_timbuktu_sD": {
+      "hash": "ff0ab00a8e283ec0",
+      "bytes": 74444,
+      "voiceKey": "male_historian",
+      "badge": "Maghrebi-Script Qur’an Folio",
+      "updatedAt": "2026-12-12T22:01:26.643Z"
+    },
+    "l6_connected_worlds_before_1500_sB": {
+      "hash": "ea8b3ceb4ccfd5cb",
+      "bytes": 74828,
+      "voiceKey": "male_historian",
+      "badge": "Medieval Kilwa Sultanate Coins (…",
+      "updatedAt": "2026-12-12T22:01:26.982Z"
+    },
+    "l6_connected_worlds_before_1500_sC": {
+      "hash": "8e679b6dff883a10",
+      "bytes": 61772,
+      "voiceKey": "male_historian",
+      "badge": "Oba Ozolua’s Benin Embassy to Li…",
+      "updatedAt": "2026-12-12T22:01:27.459Z"
+    },
+    "l6_connected_worlds_before_1500_sD": {
+      "hash": "b91213d557d2dffe",
+      "bytes": 94796,
+      "voiceKey": "male_historian",
+      "badge": "Askia Muhammad’s Hajj & Songhai…",
+      "updatedAt": "2026-12-12T22:01:27.935Z"
+    },
+    "l1_baghdad_cairo_cordoba_sA": {
+      "hash": "e43552166c02da43",
+      "bytes": 86348,
+      "voiceKey": "female_historian",
+      "badge": "Al-Biruni Explains How Scientist…",
+      "updatedAt": "2026-12-12T22:01:28.949Z"
+    },
+    "l1_baghdad_cairo_cordoba_sC": {
+      "hash": "84cc23b16b5fd5f4",
+      "bytes": 59564,
+      "voiceKey": "female_historian",
+      "badge": "Cairo Genizah Paper Document fro…",
+      "updatedAt": "2026-12-12T22:01:29.364Z"
+    },
+    "l1_baghdad_cairo_cordoba_sE": {
+      "hash": "cb529256b75abc82",
+      "bytes": 56396,
+      "voiceKey": "female_historian",
+      "badge": "Fatimid Lustreware Bowl with Eag…",
+      "updatedAt": "2026-12-12T22:01:29.709Z"
+    },
+    "l2_silk_roads_indian_ocean_sA": {
+      "hash": "5824f492ebe628d1",
+      "bytes": 71276,
+      "voiceKey": "female_historian",
+      "badge": "Muhammad al-Idrisi’s World Map /…",
+      "updatedAt": "2026-12-12T22:01:31.015Z"
+    },
+    "l2_silk_roads_indian_ocean_sC": {
+      "hash": "a6ef2ec16b9402ea",
+      "bytes": 65516,
+      "voiceKey": "female_historian",
+      "badge": "Yuan Dynasty Safe-Conduct Pass (…",
+      "updatedAt": "2026-12-12T22:01:31.685Z"
+    },
+    "l2_silk_roads_indian_ocean_sE": {
+      "hash": "1286ed895e99cf1c",
+      "bytes": 67436,
+      "voiceKey": "female_historian",
+      "badge": "Arabic Dioscorides Medical Folio…",
+      "updatedAt": "2026-12-12T22:01:32.152Z"
+    },
+    "l3_first_crusade_1095_1099_sC": {
+      "hash": "71d9ba8948d40856",
+      "bytes": 70700,
+      "voiceKey": "female_historian",
+      "badge": "Solomon bar Simson on Mainz Resi…",
+      "updatedAt": "2026-12-12T22:01:35.182Z"
+    },
+    "l3_first_crusade_1095_1099_sE": {
+      "hash": "76fbcc6c5be4dda9",
+      "bytes": 74732,
+      "voiceKey": "female_historian",
+      "badge": "Ali ibn Tahir al-Sulami (c. 1105)",
+      "updatedAt": "2026-12-12T22:01:35.494Z"
+    },
+    "l4_crusader_states_coexistence_sA": {
+      "hash": "defe28807a86e4d7",
+      "bytes": 97004,
+      "voiceKey": "female_historian",
+      "badge": "Usama ibn Munqidh on Frankish Fr…",
+      "updatedAt": "2026-12-12T22:01:36.462Z"
+    },
+    "l4_crusader_states_coexistence_sC": {
+      "hash": "d0e040289554e991",
+      "bytes": 127436,
+      "voiceKey": "female_historian",
+      "badge": "Richard I & Saladin Reported by…",
+      "updatedAt": "2026-12-12T22:01:36.940Z"
+    },
+    "l4_crusader_states_coexistence_sE": {
+      "hash": "bcd575c60b57e13c",
+      "bytes": 82508,
+      "voiceKey": "female_historian",
+      "badge": "Gold Dinar of Sultan Shajar al-D…",
+      "updatedAt": "2026-12-12T22:01:37.347Z"
     }
   }
 }

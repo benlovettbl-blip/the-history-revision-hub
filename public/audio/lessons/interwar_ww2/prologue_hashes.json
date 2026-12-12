@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "clips": {
+    "l5_empire_commonwealth_victory_prologue": {
+      "hash": "50c0a02805d5d975",
+      "bytes": 89708,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T21:55:05.542Z"
+    },
+    "l6_pacific_atomic_aftermath_prologue": {
+      "hash": "d0324ffdbef91048",
+      "bytes": 88940,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T21:55:07.792Z"
+    },
+    "l3_1940_survival_and_blitz_prologue": {
+      "hash": "7c170b4116a37607",
+      "bytes": 94988,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T21:55:22.502Z"
+    },
+    "l4_global_turning_points_prologue": {
+      "hash": "d1b55357308b2123",
+      "bytes": 82988,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T21:55:24.012Z"
+    },
+    "l1_collapse_of_democracy_prologue": {
+      "hash": "6613ebe01652d7dc",
+      "bytes": 86540,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T21:55:25.721Z"
+    },
+    "l2_appeasement_road_to_war_prologue": {
+      "hash": "03ea05b3ccbb7922",
+      "bytes": 79436,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T21:55:27.435Z"
+    }
+  }
+}

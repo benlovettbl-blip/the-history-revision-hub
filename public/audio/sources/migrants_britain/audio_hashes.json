@@ -469,6 +469,62 @@
       "voiceKey": "male_historian",
       "badge": "Street photograph looking along…",
       "updatedAt": "2026-12-06T08:52:58.868Z"
+    },
+    "lesson_20_ep3_sB": {
+      "hash": "3e29ccff3d2ff921",
+      "bytes": 128588,
+      "voiceKey": "male_historian",
+      "badge": "From a confidential Home Office…",
+      "updatedAt": "2026-12-12T22:10:46.531Z"
+    },
+    "lesson_19_ep5_sD": {
+      "hash": "4aec3dfd745bd007",
+      "bytes": 118316,
+      "voiceKey": "female_historian",
+      "badge": "From Kensington News and West Lo…",
+      "updatedAt": "2026-12-12T22:16:41.868Z"
+    },
+    "lesson_20_ep3_sA": {
+      "hash": "40cd98a0126ceb83",
+      "bytes": 68876,
+      "voiceKey": "female_historian",
+      "badge": "Evidentiary street photograph fr…",
+      "updatedAt": "2026-12-12T22:16:42.848Z"
+    },
+    "lesson_17_ep3_sA": {
+      "hash": "00b7daea904c334a",
+      "bytes": 61676,
+      "voiceKey": "female_historian",
+      "badge": "Photograph of multi-storey Victo…",
+      "updatedAt": "2026-12-12T22:17:01.758Z"
+    },
+    "lesson_17_ep5_sD": {
+      "hash": "062fab9be9f59e2a",
+      "bytes": 119468,
+      "voiceKey": "female_historian",
+      "badge": "From Oral Memoir of a Trinidadia…",
+      "updatedAt": "2026-12-12T22:17:03.239Z"
+    },
+    "lesson_18_ep3_sA": {
+      "hash": "fe9df5b8dad461f4",
+      "bytes": 52172,
+      "voiceKey": "female_historian",
+      "badge": "Street photograph looking along…",
+      "updatedAt": "2026-12-12T22:17:04.728Z"
+    },
+    "lesson_19_ep3_sA": {
+      "hash": "e6a7bb492a52382a",
+      "bytes": 87788,
+      "voiceKey": "female_historian",
+      "badge": "Nubian Jak Community Trust memor…",
+      "updatedAt": "2026-12-12T22:17:07.721Z"
+    },
+    "lesson_19_ep3_sB": {
+      "hash": "367c47d2580655aa",
+      "bytes": 130604,
+      "voiceKey": "female_historian",
+      "badge": "From an editorial in the West In…",
+      "updatedAt": "2026-12-12T22:17:09.610Z"
     }
   }
 }

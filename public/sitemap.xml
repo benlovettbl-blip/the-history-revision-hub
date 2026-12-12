@@ -337,6 +337,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://historystep.co.uk/age-of-revolutions-votes-for-women-1789-1928/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://historystep.co.uk/the-holocaust-shoah/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -350,6 +356,12 @@
   </url>
   <url>
     <loc>https://historystep.co.uk/post-war-britain/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/us-civil-rights/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -3379,6 +3391,48 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://historystep.co.uk/age-of-revolutions-votes-for-women-1789-1928/enquiry-1-the-fall-of-the-old-regime-1789/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/age-of-revolutions-votes-for-women-1789-1928/enquiry-2-liberty-equality-and-the-terror-1791-1794/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/age-of-revolutions-votes-for-women-1789-1928/enquiry-3-napoleon-bonaparte-1799-1815/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/age-of-revolutions-votes-for-women-1789-1928/enquiry-4-revolution-abroad-and-reform-at-home-1792-1848/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/age-of-revolutions-votes-for-women-1789-1928/enquiry-5-from-petitions-to-deeds-not-words-1866-1910/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/age-of-revolutions-votes-for-women-1789-1928/enquiry-6-militancy-martyrdom-and-backlash-1909-1914/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/age-of-revolutions-votes-for-women-1789-1928/enquiry-7-war-1918-and-the-ten-year-wait-1914-1928/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://historystep.co.uk/the-holocaust-shoah/pre-war-diversity-and-antisemitism/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -3494,6 +3548,48 @@
   </url>
   <url>
     <loc>https://historystep.co.uk/post-war-britain/equal-pay-lgbtq-unions-and-disability-1967-1995/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/us-civil-rights/enquiry-1-jim-crow-brown-v-board-and-emmett-till-1954-1955/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/us-civil-rights/enquiry-2-montgomery-and-the-little-rock-nine-1955-1957/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/us-civil-rights/enquiry-3-sit-ins-and-freedom-rides-1960-1961/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/us-civil-rights/enquiry-4-birmingham-and-the-march-on-washington-1963/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/us-civil-rights/enquiry-5-freedom-summer-selma-and-the-vote-1964-1965/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/us-civil-rights/enquiry-6-malcolm-x-black-power-and-the-north-1964-1968/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/us-civil-rights/enquiry-7-global-protest-bristol-britain-and-mexico-city-1963-1968/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -4255,6 +4351,48 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://historystep.co.uk/reading/bread-pikes-and-the-road-to-versailles/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/rumble-of-the-tumbrils/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/frozen-tears-on-the-moscow-road/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/ye-are-many/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/the-princess-on-the-pavement/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/disguised-as-jane-warton/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/yellow-hands-at-the-polling-booth/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://historystep.co.uk/reading/the-golden-tradition-and-yivo-youth/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -4364,6 +4502,48 @@
   </url>
   <url>
     <loc>https://historystep.co.uk/reading/four-abreast-in-the-rain/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/let-the-people-see-what-they-did/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/walk-together-children/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/four-seats-at-woolworths/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/lift-every-voice-and-sing/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/i-question-america/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/sympathy/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/not-on-our-buses/</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>

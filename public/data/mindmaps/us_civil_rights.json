@@ -1,0 +1,1179 @@
+{
+  "unitId": "us_civil_rights",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3",
+  "paperType": "KS3",
+  "paperLabel": "Key Stage 3 History",
+  "courseTitle": "US Civil Rights & Global Protest, 1954–1968",
+  "examDateBoundary": "1954–1968",
+  "disclaimer": "HistoryStep — Key Stage 3 Curriculum Knowledge & Revision Mind Map.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "US Civil Rights & Global Protest",
+    "subLabel": "KS3 Year 9",
+    "dateChip": "1954–1968",
+    "gloss": "Breaking Jim Crow through courts, boycotts, sit-ins, Birmingham, Selma, Black Power, and Britain’s 1963 Bristol Bus Boycott.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#2563eb",
+        "label": "Part 1: Courts & Mass Boycotts",
+        "dateChip": "1954–1957",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Brown v. Board",
+        "gloss": "Challenging Plessy via Brown v. Board, Emmett Till’s shockwave, Montgomery’s 381-day boycott, and the Little Rock Nine.",
+        "children": [
+          {
+            "id": "kt1_l1",
+            "code": "1",
+            "tier": 2,
+            "label": "1. Jim Crow, Brown & Emmett Till",
+            "dateChip": "1954–1955",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Jim Crow",
+            "gloss": "Southern segregation, Thurgood Marshall’s 9–0 Brown ruling, white Citizens’ Councils, and Emmett Till’s open-casket funeral.",
+            "children": [
+              {
+                "id": "kt1_l1_s1",
+                "tier": 3,
+                "label": "Jim Crow & Brown v. Board",
+                "dateChip": "1954–1955",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "Thurgood Marshall",
+                "gloss": "Brown v. Board overturned separate schools in 1954, though Brown II allowed states to delay.",
+                "children": [
+                  {
+                    "id": "kt1_l1_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Jim Crow Laws Enforced Segregation",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Plessy",
+                    "gloss": "1896 Plessy v. Ferguson backing; Barred Black voters with tests.",
+                    "children": [
+                      {
+                        "id": "kt1_l1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "1896 Plessy v. Ferguson backing",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Plessy",
+                        "gloss": "1896 Plessy v. Ferguson backing"
+                      },
+                      {
+                        "id": "kt1_l1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Barred Black voters with tests",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Plessy",
+                        "gloss": "Barred Black voters with tests"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_l1_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "9–0 Brown v. Board Victory (1954)",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Brown v. Board",
+                    "gloss": "Thurgood Marshall won NAACP case; Segregated schools ruled unequal.",
+                    "children": [
+                      {
+                        "id": "kt1_l1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Thurgood Marshall won NAACP case",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Brown v. Board",
+                        "gloss": "Thurgood Marshall won NAACP case"
+                      },
+                      {
+                        "id": "kt1_l1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Segregated schools ruled unequal",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Brown v. Board",
+                        "gloss": "Segregated schools ruled unequal"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_l1_s1_c3",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Sparks White Citizens’ Councils",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Citizens' Councils",
+                    "gloss": "Brown II lacked clear deadline; Southern councils fired activists.",
+                    "children": [
+                      {
+                        "id": "kt1_l1_s1_c3_t1",
+                        "tier": 5,
+                        "label": "Brown II lacked clear deadline",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Citizens' Councils",
+                        "gloss": "Brown II lacked clear deadline"
+                      },
+                      {
+                        "id": "kt1_l1_s1_c3_t2",
+                        "tier": 5,
+                        "label": "Southern councils fired activists",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Citizens' Councils",
+                        "gloss": "Southern councils fired activists"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_l1_s2",
+                "tier": 3,
+                "label": "Emmett Till & Open-Casket Shock",
+                "dateChip": "Aug–Sep 1955",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "searchTerm": "Emmett Till",
+                "gloss": "Mamie Till-Mobley held an open-casket funeral seen in Jet before an all-white jury acquitted the killers.",
+                "children": [
+                  {
+                    "id": "kt1_l1_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Mamie Till-Mobley’s Open Casket",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "Mamie Till",
+                    "gloss": "50,000 mourners in Chicago; Printed nationwide in Jet magazine.",
+                    "children": [
+                      {
+                        "id": "kt1_l1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "50,000 mourners in Chicago",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Mamie Till",
+                        "gloss": "50,000 mourners in Chicago"
+                      },
+                      {
+                        "id": "kt1_l1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Printed nationwide in Jet magazine",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Mamie Till",
+                        "gloss": "Printed nationwide in Jet magazine"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_l1_s2_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ All-White Jury Freed Killers",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Mose Wright",
+                    "gloss": "Ignored Mose Wright’s brave witness; Inspired Rosa Parks three months later.",
+                    "children": [
+                      {
+                        "id": "kt1_l1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Ignored Mose Wright’s brave witness",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Mose Wright",
+                        "gloss": "Ignored Mose Wright’s brave witness"
+                      },
+                      {
+                        "id": "kt1_l1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Inspired Rosa Parks three months later",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Rosa Parks",
+                        "gloss": "Inspired Rosa Parks three months later"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_l2",
+            "code": "2",
+            "tier": 2,
+            "label": "2. Montgomery & Little Rock Nine",
+            "dateChip": "1955–1957",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Montgomery",
+            "gloss": "381-day Montgomery Bus Boycott, Browder v. Gayle victory, and federal troops protecting the Little Rock Nine.",
+            "children": [
+              {
+                "id": "kt1_l2_s1",
+                "tier": 3,
+                "label": "Montgomery Bus Boycott Victory",
+                "dateChip": "1955–1956",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Rosa Parks",
+                "gloss": "Jo Ann Robinson’s overnight flyers and 325 carpool drivers sustained a 381-day boycott until Browder v. Gayle won.",
+                "children": [
+                  {
+                    "id": "kt1_l2_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Rosa Parks & 35,000 Night Flyers",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Jo Ann Robinson",
+                    "gloss": "Jo Ann Robinson printed leaflets; E.D. Nixon and King led MIA.",
+                    "children": [
+                      {
+                        "id": "kt1_l2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Jo Ann Robinson printed leaflets",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Jo Ann Robinson",
+                        "gloss": "Jo Ann Robinson printed leaflets"
+                      },
+                      {
+                        "id": "kt1_l2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "E.D. Nixon and King led MIA",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "MIA",
+                        "gloss": "E.D. Nixon and King led MIA"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_l2_s1_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 381 Days Won Browder v. Gayle",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Browder v. Gayle",
+                    "gloss": "325 drivers ran church carpools; Supreme Court ended bus bias.",
+                    "children": [
+                      {
+                        "id": "kt1_l2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "325 drivers ran church carpools",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "carpools",
+                        "gloss": "325 drivers ran church carpools"
+                      },
+                      {
+                        "id": "kt1_l2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Supreme Court ended bus bias",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Browder v. Gayle",
+                        "gloss": "Supreme Court ended bus bias"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_l2_s2",
+                "tier": 3,
+                "label": "Little Rock Nine & Paratroopers",
+                "dateChip": "Sep 1957",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "searchTerm": "Little Rock",
+                "gloss": "Governor Faubus blocked nine Black teenagers until Eisenhower deployed the 101st Airborne Division.",
+                "children": [
+                  {
+                    "id": "kt1_l2_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Elizabeth Eckford Braved Mobs",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Elizabeth Eckford",
+                    "gloss": "Faubus used state bayonets; Worldwide TV shamed Arkansas.",
+                    "children": [
+                      {
+                        "id": "kt1_l2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Faubus used state bayonets",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Faubus",
+                        "gloss": "Faubus used state bayonets"
+                      },
+                      {
+                        "id": "kt1_l2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Worldwide TV shamed Arkansas",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Little Rock",
+                        "gloss": "Worldwide TV shamed Arkansas"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_l2_s2_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Eisenhower Sent 101st Airborne",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "Eisenhower",
+                    "gloss": "1,000 paratroopers escorted pupils; Proved federal troops back courts.",
+                    "children": [
+                      {
+                        "id": "kt1_l2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "1,000 paratroopers escorted pupils",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "101st Airborne",
+                        "gloss": "1,000 paratroopers escorted pupils"
+                      },
+                      {
+                        "id": "kt1_l2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Proved federal troops back courts",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Eisenhower",
+                        "gloss": "Proved federal troops back courts"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#dc2626",
+        "label": "Part 2: Direct Action & 1964 Act",
+        "dateChip": "1960–1964",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "Sit-Ins",
+        "gloss": "Student sit-ins and SNCC, Freedom Rides, Birmingham’s Children’s Crusade, March on Washington, and the 1964 Civil Rights Act.",
+        "children": [
+          {
+            "id": "kt2_l3",
+            "code": "3",
+            "tier": 2,
+            "label": "3. Sit-Ins & Freedom Rides",
+            "dateChip": "1960–1961",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "SNCC",
+            "gloss": "Greensboro Woolworth’s sit-ins, Ella Baker’s SNCC network, and Diane Nash’s Freedom Riders winning the 1961 ICC ban.",
+            "children": [
+              {
+                "id": "kt2_l3_s1",
+                "tier": 3,
+                "label": "Greensboro Sit-Ins & SNCC",
+                "dateChip": "1960",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Greensboro",
+                "gloss": "Four students sat at Woolworth’s in February 1960, sparking sit-ins in 55 cities and SNCC.",
+                "children": [
+                  {
+                    "id": "kt2_l3_s1_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Greensboro Four at Woolworth’s",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Woolworth",
+                    "gloss": "50,000 youths protested in 55 cities; Hit store profits via boycotts.",
+                    "children": [
+                      {
+                        "id": "kt2_l3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "50,000 youths protested in 55 cities",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Greensboro",
+                        "gloss": "50,000 youths protested in 55 cities"
+                      },
+                      {
+                        "id": "kt2_l3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Hit store profits via boycotts",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "boycotts",
+                        "gloss": "Hit store profits via boycotts"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_l3_s1_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ Ella Baker Built Student SNCC",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Ella Baker",
+                    "gloss": "Independent youth-led direct action; Trained non-violent discipline.",
+                    "children": [
+                      {
+                        "id": "kt2_l3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Independent youth-led direct action",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Ella Baker",
+                        "gloss": "Independent youth-led direct action"
+                      },
+                      {
+                        "id": "kt2_l3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Trained non-violent discipline",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "SNCC",
+                        "gloss": "Trained non-violent discipline"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_l3_s2",
+                "tier": 3,
+                "label": "Freedom Rides & Nov 1961 ICC Ban",
+                "dateChip": "May–Nov 1961",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Freedom Rides",
+                "gloss": "Diane Nash sent fresh riders after the Anniston firebombing, forcing federal interstate desegregation.",
+                "children": [
+                  {
+                    "id": "kt2_l3_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Anniston Bus Bombing & Mob Attack",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Anniston",
+                    "gloss": "Klan bombed CORE Greyhound bus; Diane Nash refused to cancel rides.",
+                    "children": [
+                      {
+                        "id": "kt2_l3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Klan bombed CORE Greyhound bus",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Anniston",
+                        "gloss": "Klan bombed CORE Greyhound bus"
+                      },
+                      {
+                        "id": "kt2_l3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Diane Nash refused to cancel rides",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Diane Nash",
+                        "gloss": "Diane Nash refused to cancel rides"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_l3_s2_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 400 Arrests Forced ICC Rule",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "ICC",
+                    "gloss": "Jackson Parchman jail overflowed; Nov 1961 ICC banned signs.",
+                    "children": [
+                      {
+                        "id": "kt2_l3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Jackson Parchman jail overflowed",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Jackson",
+                        "gloss": "Jackson Parchman jail overflowed"
+                      },
+                      {
+                        "id": "kt2_l3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Nov 1961 ICC banned signs",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "ICC",
+                        "gloss": "Nov 1961 ICC banned signs"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_l4",
+            "code": "4",
+            "tier": 2,
+            "label": "4. Birmingham, Washington & 1964",
+            "dateChip": "1963–1964",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Birmingham",
+            "gloss": "Bull Connor’s fire hoses, 250,000 at the March on Washington, and Lyndon Johnson signing the 1964 Civil Rights Act.",
+            "children": [
+              {
+                "id": "kt2_l4_s1",
+                "tier": 3,
+                "label": "Birmingham Children’s Crusade",
+                "dateChip": "May 1963",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Bull Connor",
+                "gloss": "Young pupils faced hoses and dogs in Birmingham, compelling President Kennedy to propose a bill.",
+                "children": [
+                  {
+                    "id": "kt2_l4_s1_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Fire Hoses & Dogs Shocked Nation",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Children's Crusade",
+                    "gloss": "James Bevel’s pupils filled jails; Front-page photos shamed USA.",
+                    "children": [
+                      {
+                        "id": "kt2_l4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "James Bevel’s pupils filled jails",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Birmingham",
+                        "gloss": "James Bevel’s pupils filled jails"
+                      },
+                      {
+                        "id": "kt2_l4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Front-page photos shamed USA",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Birmingham",
+                        "gloss": "Front-page photos shamed USA"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_l4_s1_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ JFK Announced Civil Rights Bill",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Civil Rights Act",
+                    "gloss": "Called civil rights moral issue; King defended urgency in jail.",
+                    "children": [
+                      {
+                        "id": "kt2_l4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Called civil rights moral issue",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Kennedy",
+                        "gloss": "Called civil rights moral issue"
+                      },
+                      {
+                        "id": "kt2_l4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "King defended urgency in jail",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Birmingham Jail",
+                        "gloss": "King defended urgency in jail"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_l4_s2",
+                "tier": 3,
+                "label": "Washington Rally & 1964 Act",
+                "dateChip": "1963–1964",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "searchTerm": "March on Washington",
+                "gloss": "250,000 marchers backed federal reform before LBJ broke a 57-day filibuster to pass the 1964 Act.",
+                "children": [
+                  {
+                    "id": "kt2_l4_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "250,000 Heard 'I Have a Dream'",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Bayard Rustin",
+                    "gloss": "Bayard Rustin organised march; 16th St bombing killed four girls.",
+                    "children": [
+                      {
+                        "id": "kt2_l4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Bayard Rustin organised march",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Bayard Rustin",
+                        "gloss": "Bayard Rustin organised march"
+                      },
+                      {
+                        "id": "kt2_l4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "16th St bombing killed four girls",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "16th Street",
+                        "gloss": "16th St bombing killed four girls"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_l4_s2_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ LBJ Passed Civil Rights Act 1964",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Civil Rights Act",
+                    "gloss": "Broke 57-day Senate filibuster; Ended public and job racial signs.",
+                    "children": [
+                      {
+                        "id": "kt2_l4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Broke 57-day Senate filibuster",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "filibuster",
+                        "gloss": "Broke 57-day Senate filibuster"
+                      },
+                      {
+                        "id": "kt2_l4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Ended public and job racial signs",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Civil Rights Act",
+                        "gloss": "Ended public and job racial signs"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#0f766e",
+        "label": "Part 3: Votes & Black Power",
+        "dateChip": "1964–1968",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Selma",
+        "gloss": "Freedom Summer, Selma Bloody Sunday winning the 1965 Voting Rights Act, Malcolm X, Black Power, and 1968 Fair Housing.",
+        "children": [
+          {
+            "id": "kt3_l5",
+            "code": "5",
+            "tier": 2,
+            "label": "5. Freedom Summer & Selma (1965)",
+            "dateChip": "1964–1965",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Voting Rights Act",
+            "gloss": "Mississippi voter barriers, Fannie Lou Hamer’s testimony, Bloody Sunday at Selma, and the 1965 Voting Rights Act.",
+            "children": [
+              {
+                "id": "kt3_l5_s1",
+                "tier": 3,
+                "label": "Freedom Summer & Hamer (1964)",
+                "dateChip": "1964",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Fannie Lou Hamer",
+                "gloss": "Rigged tests blocked 93% of Mississippi Black adults until Freedom Schools and Hamer testified live.",
+                "children": [
+                  {
+                    "id": "kt3_l5_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Literacy Tests & KKK Murders",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Freedom Summer",
+                    "gloss": "Three civil rights workers murdered; Only 6.7% Black Mississippians registered.",
+                    "children": [
+                      {
+                        "id": "kt3_l5_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Three civil rights workers murdered",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Freedom Summer",
+                        "gloss": "Three civil rights workers murdered"
+                      },
+                      {
+                        "id": "kt3_l5_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Under 7% registered in Mississippi",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "literacy",
+                        "gloss": "Under 7% registered in Mississippi"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_l5_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Fannie Lou Hamer’s MFDP Speech",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Fannie Lou Hamer",
+                    "gloss": "Evicted and beaten for registering; Asked 'Is this America?' on TV.",
+                    "children": [
+                      {
+                        "id": "kt3_l5_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Evicted and beaten for registering",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Fannie Lou Hamer",
+                        "gloss": "Evicted and beaten for registering"
+                      },
+                      {
+                        "id": "kt3_l5_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Asked 'Is this America?' on TV",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "MFDP",
+                        "gloss": "Asked 'Is this America?' on TV"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_l5_s2",
+                "tier": 3,
+                "label": "Selma Bridge & 1965 Voting Act",
+                "dateChip": "1965",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Bloody Sunday",
+                "gloss": "Bloody Sunday attacks on Edmund Pettus Bridge forced Congress to pass the 1965 Voting Rights Act.",
+                "children": [
+                  {
+                    "id": "kt3_l5_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Bloody Sunday at Pettus Bridge",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Edmund Pettus",
+                    "gloss": "Troopers clubbed John Lewis’s march; 25,000 later marched safely.",
+                    "children": [
+                      {
+                        "id": "kt3_l5_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Troopers clubbed John Lewis’s march",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "John Lewis",
+                        "gloss": "Troopers clubbed John Lewis’s march"
+                      },
+                      {
+                        "id": "kt3_l5_s2_c1_t2",
+                        "tier": 5,
+                        "label": "25,000 later marched safely",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Selma",
+                        "gloss": "25,000 later marched safely"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_l5_s2_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 1965 Voting Rights Act Passed",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Voting Rights Act",
+                    "gloss": "Banned biased literacy tests; Mississippi voting jumped to 60%.",
+                    "children": [
+                      {
+                        "id": "kt3_l5_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Banned biased literacy tests",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Voting Rights Act",
+                        "gloss": "Banned biased literacy tests"
+                      },
+                      {
+                        "id": "kt3_l5_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Mississippi voting jumped to 60%",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "poll tax",
+                        "gloss": "Mississippi voting jumped to 60%"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_l6",
+            "code": "6",
+            "tier": 2,
+            "label": "6. Malcolm X, Black Power & 1968",
+            "dateChip": "1964–1968",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Black Power",
+            "gloss": "Malcolm X’s Northern critique, urban riots, Black Panther programmes, Memphis strike, and the 1968 Fair Housing Act.",
+            "children": [
+              {
+                "id": "kt3_l6_s1",
+                "tier": 3,
+                "label": "Malcolm X & Northern De Facto",
+                "dateChip": "1964–1966",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Malcolm X",
+                "gloss": "Unwritten housing and job barriers drove support for Malcolm X’s pride and urban unrest.",
+                "children": [
+                  {
+                    "id": "kt3_l6_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Northern Poverty & Barred Loans",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "de facto",
+                    "gloss": "1965 Watts and 1967 Detroit riots; Barred mortgages trapped families.",
+                    "children": [
+                      {
+                        "id": "kt3_l6_s1_c1_t1",
+                        "tier": 5,
+                        "label": "1965 Watts and 1967 Detroit riots",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Watts",
+                        "gloss": "1965 Watts and 1967 Detroit riots"
+                      },
+                      {
+                        "id": "kt3_l6_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Barred mortgages trapped families",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Chicago",
+                        "gloss": "Barred mortgages trapped families"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_l6_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Malcolm X Urged Pride & Defence",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Malcolm X",
+                    "gloss": "Challenged slow integration pace; Assassinated February 1965.",
+                    "children": [
+                      {
+                        "id": "kt3_l6_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Challenged slow integration pace",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Malcolm X",
+                        "gloss": "Challenged slow integration pace"
+                      },
+                      {
+                        "id": "kt3_l6_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Assassinated February 1965",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Malcolm X",
+                        "gloss": "Assassinated February 1965"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_l6_s2",
+                "tier": 3,
+                "label": "Black Panthers & 1968 Housing",
+                "dateChip": "1966–1968",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Black Panthers",
+                "gloss": "Carmichael’s Black Power and Panther survival programmes ran alongside King’s final Memphis march.",
+                "children": [
+                  {
+                    "id": "kt3_l6_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Carmichael & Panther Breakfasts",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Huey Newton",
+                    "gloss": "Stokely Carmichael coined Black Power; Panthers fed schoolchildren.",
+                    "children": [
+                      {
+                        "id": "kt3_l6_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Stokely Carmichael coined Black Power",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Stokely Carmichael",
+                        "gloss": "Stokely Carmichael coined Black Power"
+                      },
+                      {
+                        "id": "kt3_l6_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Panthers fed schoolchildren",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Black Panthers",
+                        "gloss": "Panthers fed schoolchildren"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_l6_s2_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ King’s Death & Fair Housing Act",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Fair Housing Act",
+                    "gloss": "King murdered in Memphis Apr 1968; Fair Housing barred home bias.",
+                    "children": [
+                      {
+                        "id": "kt3_l6_s2_c2_t1",
+                        "tier": 5,
+                        "label": "King murdered in Memphis Apr 1968",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Memphis",
+                        "gloss": "King murdered in Memphis Apr 1968"
+                      },
+                      {
+                        "id": "kt3_l6_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Fair Housing barred home bias",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Fair Housing Act",
+                        "gloss": "Fair Housing barred home bias"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#b45309",
+        "label": "Part 4: Britain & Global 1968",
+        "dateChip": "1963–1968",
+        "lessonIndex": 6,
+        "stageIndex": 0,
+        "searchTerm": "Bristol",
+        "gloss": "The 1963 Bristol Bus Boycott, Claudia Jones & Race Relations Acts (1965/1968), and the 1968 Mexico City Olympics.",
+        "children": [
+          {
+            "id": "kt4_l7",
+            "code": "7",
+            "tier": 2,
+            "label": "7. Bristol 1963 & Global Protest",
+            "dateChip": "1963–1968",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Bristol Bus Boycott",
+            "gloss": "Guy Bailey & Roy Hackett ending Bristol’s colour bar, UK Race Relations Acts, and Smith, Carlos & Peter Norman.",
+            "children": [
+              {
+                "id": "kt4_l7_s1",
+                "tier": 3,
+                "label": "Bristol Bus Boycott (1963)",
+                "dateChip": "Apr–Aug 1963",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Paul Stephenson",
+                "gloss": "Guy Bailey’s test sparked Roy Hackett and Paul Stephenson’s boycott winning on 28 August 1963.",
+                "children": [
+                  {
+                    "id": "kt4_l7_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Guy Bailey Exposed UK Colour Bar",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Guy Bailey",
+                    "gloss": "Bristol Omnibus barred Black crews; Roy Hackett rallied boycott.",
+                    "children": [
+                      {
+                        "id": "kt4_l7_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Bristol Omnibus barred Black crews",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Colour Bar",
+                        "gloss": "Bristol Omnibus barred Black crews"
+                      },
+                      {
+                        "id": "kt4_l7_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Roy Hackett rallied boycott",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "Roy Hackett",
+                        "gloss": "Roy Hackett rallied boycott"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt4_l7_s1_c2",
+                    "tier": 4,
+                    "tag": "Conseq",
+                    "label": "→ 28 Aug 1963 Victory & UK Acts",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Race Relations Act",
+                    "gloss": "Same day as King’s DC speech; Drove 1965 & 1968 UK Acts.",
+                    "children": [
+                      {
+                        "id": "kt4_l7_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Same day as King’s DC speech",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "28 August 1963",
+                        "gloss": "Same day as King’s DC speech"
+                      },
+                      {
+                        "id": "kt4_l7_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Drove 1965 & 1968 UK Acts",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "Race Relations Act",
+                        "gloss": "Drove 1965 & 1968 UK Acts"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt4_l7_s2",
+                "tier": 3,
+                "label": "Mexico City Podium Solidarity",
+                "dateChip": "Oct 1968",
+                "lessonIndex": 6,
+                "stageIndex": 3,
+                "searchTerm": "Mexico City",
+                "gloss": "Tommie Smith, John Carlos, and Australian Peter Norman staged a global human rights protest at the 1968 Olympics.",
+                "children": [
+                  {
+                    "id": "kt4_l7_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Smith, Carlos & Norman in 1968",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "Tommie Smith",
+                    "gloss": "Raised gloved fists for rights; Peter Norman wore OPHR badge.",
+                    "children": [
+                      {
+                        "id": "kt4_l7_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Raised gloved fists for rights",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Tommie Smith",
+                        "gloss": "Raised gloved fists for rights"
+                      },
+                      {
+                        "id": "kt4_l7_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Peter Norman wore OPHR badge",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Peter Norman",
+                        "gloss": "Peter Norman wore OPHR badge"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

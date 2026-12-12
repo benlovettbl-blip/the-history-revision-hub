@@ -200,6 +200,7 @@ function getYearStageBadge(unitId) {
       'medieval_world_connected',
       'monarchy_religion_power',
       'first_british_empire',
+      'age_of_revolutions',
       'industrialisation_and_empire',
       'second_british_empire',
       'australia',
@@ -209,6 +210,7 @@ function getYearStageBadge(unitId) {
       'the_shoah',
       'cold_war',
       'post_war_britain',
+      'us_civil_rights',
     ].includes(id)
   )
     return 'Key Stage 3';

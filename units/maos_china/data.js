@@ -627,7 +627,9 @@ window.UNIT_DATA = {
           "context": "In August 1948, Chiang’s government introduced the Gold Yuan currency, which lost over 99 per cent of its value within eight months.",
           "source_context": "In August 1948, Chiang’s government introduced the Gold Yuan currency, which lost over 99 per cent of its value within eight months.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_1_sB.mp3",
+          "studio_voice_label": "Diary of Shanghai Resident & Sho…"
         },
         {
           "id": "mc_l1_source_c",
@@ -662,7 +664,9 @@ window.UNIT_DATA = {
           "context": "Over two million Nationalist soldiers surrendered or defected during the final eighteen months of the Civil War.",
           "source_context": "Over two million Nationalist soldiers surrendered or defected during the final eighteen months of the Civil War.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_1_sD.mp3",
+          "studio_voice_label": "Account of a Conscripted Peasant…"
         },
         {
           "id": "mc_l1_source_e",
@@ -679,7 +683,9 @@ window.UNIT_DATA = {
           "context": "President Truman halted major new military grants in 1949 after vast quantities of US rifles and artillery ended up captured by the PLA.",
           "source_context": "President Truman halted major new military grants in 1949 after vast quantities of US rifles and artillery ended up captured by the PLA.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_1_sE.mp3",
+          "studio_voice_label": "US State Department White Paper…"
         }
       ],
       "do_now": {
@@ -1528,7 +1534,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 32",
       "prologue_audio": "/audio/lessons/maos_china/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -1806,7 +1812,9 @@ window.UNIT_DATA = {
           "context": "Mao invoked central committee supremacy whenever curbing regional independence—most dramatically when purging Gao Gang in 1954.",
           "source_context": "Mao invoked central committee supremacy whenever curbing regional independence—most dramatically when purging Gao Gang in 1954.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_2_sB.mp3",
+          "studio_voice_label": "From Article 2 of the CCP Consti…"
         },
         {
           "id": "mc_l2_source_c",
@@ -1841,7 +1849,9 @@ window.UNIT_DATA = {
           "context": "Neighbourhood street committees often enlisted elderly women volunteers to monitor hygiene, literacy attendance, and suspicious strangers.",
           "source_context": "Neighbourhood street committees often enlisted elderly women volunteers to monitor hygiene, literacy attendance, and suspicious strangers.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_2_sD.mp3",
+          "studio_voice_label": "Recollection of an Alleyway Resi…"
         },
         {
           "id": "mc_l2_source_e",
@@ -1858,7 +1868,9 @@ window.UNIT_DATA = {
           "context": "Mao’s essay warned Western diplomats and domestic moderates alike that China would \"lean to one side\" alongside the Soviet Union.",
           "source_context": "Mao’s essay warned Western diplomats and domestic moderates alike that China would \"lean to one side\" alongside the Soviet Union.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_2_sE.mp3",
+          "studio_voice_label": "Mao Zedong’s Speech \"On the Peop…"
         }
       ],
       "quiz": [
@@ -2708,7 +2720,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -2981,7 +2993,9 @@ window.UNIT_DATA = {
           "context": "Provincial officials competed to meet or exceed Beijing’s targets until Zhou Enlai warned in late 1951 against excessive killing.",
           "source_context": "Provincial officials competed to meet or exceed Beijing’s targets until Zhou Enlai warned in late 1951 against excessive killing.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_3_sB.mp3",
+          "studio_voice_label": "Mao Zedong’s Telegram on Executi…"
         },
         {
           "id": "mc_l3_source_c",
@@ -2998,7 +3012,9 @@ window.UNIT_DATA = {
           "context": "In Shanghai, five-antis classification labels sorted private capitalists from \"law-abiding\" to \"completely criminal,\" ruining independent owners.",
           "source_context": "In Shanghai, five-antis classification labels sorted private capitalists from \"law-abiding\" to \"completely criminal,\" ruining independent owners.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_3_sC.mp3",
+          "studio_voice_label": "Testimony of a Shanghai Textile…"
         },
         {
           "id": "mc_l3_source_d",
@@ -3033,7 +3049,9 @@ window.UNIT_DATA = {
           "context": "By 1956, surviving private firms were converted almost entirely into joint state-private enterprises.",
           "source_context": "By 1956, surviving private firms were converted almost entirely into joint state-private enterprises.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_3_sE.mp3",
+          "studio_voice_label": "Speech by Mayor Chen Yi Reportin…"
         }
       ],
       "quiz": [
@@ -3883,7 +3901,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -4161,7 +4179,9 @@ window.UNIT_DATA = {
           "context": "Lin Zhao refused to sign false confessions in 1957, endured years in prison, wrote protests in her own blood, and was shot in 1968.",
           "source_context": "Lin Zhao refused to sign false confessions in 1957, endured years in prison, wrote protests in her own blood, and was shot in 1968.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_4_sB.mp3",
+          "studio_voice_label": "Peking University Student Lin Zh…"
         },
         {
           "id": "mc_l4_source_c",
@@ -4178,7 +4198,9 @@ window.UNIT_DATA = {
           "context": "Ge Peiqi was promptly branded a bitter Rightist and spent eighteen years in prison and forced labour.",
           "source_context": "Ge Peiqi was promptly branded a bitter Rightist and spent eighteen years in prison and forced labour.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_4_sC.mp3",
+          "studio_voice_label": "Peking University Professor Ge P…"
         },
         {
           "id": "mc_l4_source_d",
@@ -4213,7 +4235,9 @@ window.UNIT_DATA = {
           "context": "Within weeks of this June 1957 editorial, Mao claimed he had used an \"open conspiracy\" to trap hidden enemies.",
           "source_context": "Within weeks of this June 1957 editorial, Mao claimed he had used an \"open conspiracy\" to trap hidden enemies.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_4_sE.mp3",
+          "studio_voice_label": "People’s Daily Editorial Announc…"
         }
       ],
       "quiz": [
@@ -4624,7 +4648,9 @@ window.UNIT_DATA = {
                 "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
                 "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
                 "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
-                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
+                "studio_audio": "/audio/sources/maos_china/lesson_4_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of People’s Liberat…"
               },
               {
                 "id": "mc_kt1_wb_source_c",
@@ -4633,7 +4659,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
                 "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
                 "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
-                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
+                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
+                "studio_audio": "/audio/sources/maos_china/lesson_4_ep3_sC.mp3",
+                "studio_voice_label": "From a diary entry by an America…"
               }
             ],
             "supporting_sources": [
@@ -4834,7 +4862,9 @@ window.UNIT_DATA = {
                 "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
                 "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
                 "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
-                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
+                "studio_audio": "/audio/sources/maos_china/lesson_4_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of People’s Liberat…"
               },
               {
                 "id": "mc_kt1_wb_source_c",
@@ -4843,7 +4873,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
                 "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
                 "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
-                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
+                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
+                "studio_audio": "/audio/sources/maos_china/lesson_4_ep3_sC.mp3",
+                "studio_voice_label": "From a diary entry by an America…"
               }
             ],
             "supporting_sources": [
@@ -4958,7 +4990,9 @@ window.UNIT_DATA = {
                 "caption": "Columns of People’s Liberation Army soldiers march calmly past Shanghai shopfronts without looting or seizing civilian property under Mao’s Eight Points for Attention.",
                 "content": "Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.",
                 "citation": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
-                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated."
+                "provenance": "From a contemporary photograph taken in May 1949 showing People’s Liberation Army soldiers marching down Nanjing Road in Shanghai after Guomindang forces retreated.",
+                "studio_audio": "/audio/sources/maos_china/lesson_4_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of People’s Liberat…"
               },
               {
                 "id": "mc_kt1_wb_source_c",
@@ -4967,7 +5001,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)",
                 "content": "“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”",
                 "citation": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
-                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces."
+                "provenance": "From the eyewitness diary of an American resident in Nationalist-held Shanghai in December 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.",
+                "studio_audio": "/audio/sources/maos_china/lesson_4_ep3_sC.mp3",
+                "studio_voice_label": "From a diary entry by an America…"
               }
             ],
             "supporting_sources": [
@@ -5514,7 +5550,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -5792,7 +5828,9 @@ window.UNIT_DATA = {
           "context": "For the first time, land redistribution granted rural women written shares in family land alongside men.",
           "source_context": "For the first time, land redistribution granted rural women written shares in family land alongside men.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_5_sB.mp3",
+          "studio_voice_label": "Recollection of a Poor Shanxi Pe…"
         },
         {
           "id": "mc_l5_source_c",
@@ -5827,7 +5865,9 @@ window.UNIT_DATA = {
           "context": "Within months of Mao’s speech, provincial secretaries raced to outdo each other, enrolling over 90% of households by spring 1956.",
           "source_context": "Within months of Mao’s speech, provincial secretaries raced to outdo each other, enrolling over 90% of households by spring 1956.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_5_sD.mp3",
+          "studio_voice_label": "From Mao Zedong’s Speech \"On the…"
         },
         {
           "id": "mc_l5_source_e",
@@ -5844,7 +5884,9 @@ window.UNIT_DATA = {
           "context": "Pig numbers dropped sharply across parts of central China in 1955–56 as reluctant families slaughtered livestock before joining collectives.",
           "source_context": "Pig numbers dropped sharply across parts of central China in 1955–56 as reluctant families slaughtered livestock before joining collectives.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_5_sE.mp3",
+          "studio_voice_label": "Rural Middle Peasant’s Complaint…"
         }
       ],
       "quiz": [
@@ -6694,7 +6736,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -6975,7 +7017,9 @@ window.UNIT_DATA = {
           "context": "State spending allocated roughly 88% of industrial investment to heavy industry and barely 12% to light consumer manufacturing.",
           "source_context": "State spending allocated roughly 88% of industrial investment to heavy industry and barely 12% to light consumer manufacturing.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_6_sB.mp3",
+          "studio_voice_label": "From Premier Zhou Enlai’s Report…"
         },
         {
           "id": "mc_l6_source_c",
@@ -7010,7 +7054,9 @@ window.UNIT_DATA = {
           "context": "While urban wages rose roughly a third between 1952 and 1957, grain, edible oil, and cotton cloth remained strictly rationed.",
           "source_context": "While urban wages rose roughly a third between 1952 and 1957, grain, edible oil, and cotton cloth remained strictly rationed.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_6_sD.mp3",
+          "studio_voice_label": "Testimony of a Female Shanghai C…"
         },
         {
           "id": "mc_l6_source_e",
@@ -7027,7 +7073,9 @@ window.UNIT_DATA = {
           "context": "Around 10,000 Soviet advisers worked across China during the 1950s until political friction ended cooperation in 1960.",
           "source_context": "Around 10,000 Soviet advisers worked across China during the 1950s until political friction ended cooperation in 1960.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_6_sE.mp3",
+          "studio_voice_label": "Recollection of a Chinese Engine…"
         }
       ],
       "quiz": [
@@ -7878,7 +7926,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -8156,7 +8204,9 @@ window.UNIT_DATA = {
           "context": "Mao circulated Peng’s private letter across the Lushan summit and accused him of conspiring with Moscow to undermine the Great Leap.",
           "source_context": "Mao circulated Peng’s private letter across the Lushan summit and accused him of conspiring with Moscow to undermine the Great Leap.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_7_sB.mp3",
+          "studio_voice_label": "Peng Dehuai’s Private Letter to…"
         },
         {
           "id": "mc_l7_source_c",
@@ -8191,7 +8241,9 @@ window.UNIT_DATA = {
           "context": "In Xinyang prefecture, Henan, internal CCP investigators later confirmed around one million residents perished between 1959 and 1960.",
           "source_context": "In Xinyang prefecture, Henan, internal CCP investigators later confirmed around one million residents perished between 1959 and 1960.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_7_sD.mp3",
+          "studio_voice_label": "Testimony of a Henan Commune Vil…"
         },
         {
           "id": "mc_l7_source_e",
@@ -8208,7 +8260,9 @@ window.UNIT_DATA = {
           "context": "Mao resented Liu’s \"seventy per cent man-made\" verdict deeply, nursing anger that helped ignite the Cultural Revolution four years later.",
           "source_context": "Mao resented Liu’s \"seventy per cent man-made\" verdict deeply, nursing anger that helped ignite the Cultural Revolution four years later.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_7_sE.mp3",
+          "studio_voice_label": "Statement by Liu Shaoqi to the S…"
         }
       ],
       "quiz": [
@@ -9058,7 +9112,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -9333,7 +9387,9 @@ window.UNIT_DATA = {
           "context": "During the Cultural Revolution, Red Guards later quoted Deng’s \"black cat, white cat\" remark as proof he was a \"capitalist roader.\"",
           "source_context": "During the Cultural Revolution, Red Guards later quoted Deng’s \"black cat, white cat\" remark as proof he was a \"capitalist roader.\"",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_8_sB.mp3",
+          "studio_voice_label": "Deng Xiaoping’s Pragmatic Remark…"
         },
         {
           "id": "mc_l8_source_c",
@@ -9368,7 +9424,9 @@ window.UNIT_DATA = {
           "context": "Anhui Party leader Zeng Xisheng pioneered contracting plots to families in 1961, though Mao later criticised the practice as capitalist.",
           "source_context": "Anhui Party leader Zeng Xisheng pioneered contracting plots to families in 1961, though Mao later criticised the practice as capitalist.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_8_sD.mp3",
+          "studio_voice_label": "Recollection of an Anhui Village…"
         },
         {
           "id": "mc_l8_source_e",
@@ -9385,7 +9443,9 @@ window.UNIT_DATA = {
           "context": "Mao launched the Socialist Education Movement shortly after this September 1962 speech to challenge rural private enterprise.",
           "source_context": "Mao launched the Socialist Education Movement shortly after this September 1962 speech to challenge rural private enterprise.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_8_sE.mp3",
+          "studio_voice_label": "Mao Zedong’s Warning to the CCP…"
         }
       ],
       "quiz": [
@@ -9796,7 +9856,9 @@ window.UNIT_DATA = {
                 "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
                 "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
                 "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
-                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
+                "studio_audio": "/audio/sources/maos_china/lesson_8_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of rural backyard c…"
               },
               {
                 "id": "mc_kt2_wb_source_c",
@@ -9805,7 +9867,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
                 "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
                 "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
-                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
+                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
+                "studio_audio": "/audio/sources/maos_china/lesson_8_ep3_sC.mp3",
+                "studio_voice_label": "From Marshal Peng Dehuai’s priva…"
               }
             ],
             "supporting_sources": [
@@ -10006,7 +10070,9 @@ window.UNIT_DATA = {
                 "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
                 "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
                 "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
-                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
+                "studio_audio": "/audio/sources/maos_china/lesson_8_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of rural backyard c…"
               },
               {
                 "id": "mc_kt2_wb_source_c",
@@ -10015,7 +10081,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
                 "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
                 "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
-                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
+                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
+                "studio_audio": "/audio/sources/maos_china/lesson_8_ep3_sC.mp3",
+                "studio_voice_label": "From Marshal Peng Dehuai’s priva…"
               }
             ],
             "supporting_sources": [
@@ -10130,7 +10198,9 @@ window.UNIT_DATA = {
                 "caption": "Peasants and commune workers gather around hand-built clay blast furnaces constructed to meet Beijing’s 1958 steel quotas.",
                 "content": "Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.",
                 "citation": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
-                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward."
+                "provenance": "From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built during the Great Leap Forward.",
+                "studio_audio": "/audio/sources/maos_china/lesson_8_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of rural backyard c…"
               },
               {
                 "id": "mc_kt2_wb_source_c",
@@ -10139,7 +10209,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)",
                 "content": "“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”",
                 "citation": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
-                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes."
+                "provenance": "From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting at Lushan, Jiangxi province, in July 1959 after inspecting rural communes.",
+                "studio_audio": "/audio/sources/maos_china/lesson_8_ep3_sC.mp3",
+                "studio_voice_label": "From Marshal Peng Dehuai’s priva…"
               }
             ],
             "supporting_sources": [
@@ -10686,7 +10758,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -10964,7 +11036,9 @@ window.UNIT_DATA = {
           "context": "In June 1966, university entrance examinations were cancelled across China, closing higher education for years.",
           "source_context": "In June 1966, university entrance examinations were cancelled across China, closing higher education for years.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_9_sB.mp3",
+          "studio_voice_label": "Mao Zedong’s Criticism of Elitis…"
         },
         {
           "id": "mc_l9_source_c",
@@ -10999,7 +11073,9 @@ window.UNIT_DATA = {
           "context": "Immediately after this poster circulated, Lin Biao rose to become Mao’s sole official deputy while Liu Shaoqi plunged from second to eighth in rank.",
           "source_context": "Immediately after this poster circulated, Lin Biao rose to become Mao’s sole official deputy while Liu Shaoqi plunged from second to eighth in rank.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_9_sD.mp3",
+          "studio_voice_label": "Mao Zedong’s \"Bombard the Headqu…"
         },
         {
           "id": "mc_l9_source_e",
@@ -11016,7 +11092,9 @@ window.UNIT_DATA = {
           "context": "Suspending school exams left millions of restless urban teenagers free to travel, rally, and form Red Guard units.",
           "source_context": "Suspending school exams left millions of restless urban teenagers free to travel, rally, and form Red Guard units.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_9_sE.mp3",
+          "studio_voice_label": "Recollection of a Beijing Second…"
         }
       ],
       "quiz": [
@@ -11866,7 +11944,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_9_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -12142,7 +12220,9 @@ window.UNIT_DATA = {
           "context": "In August 1966 alone, Red Guards carried out tens of thousands of home searches across Beijing and Shanghai.",
           "source_context": "In August 1966 alone, Red Guards carried out tens of thousands of home searches across Beijing and Shanghai.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_10_sB.mp3",
+          "studio_voice_label": "Red Guard Proclamation on Smashi…"
         },
         {
           "id": "mc_l10_source_c",
@@ -12177,7 +12257,9 @@ window.UNIT_DATA = {
           "context": "Over 1,700 people were beaten to death or driven to suicide in Beijing alone during August and September 1966.",
           "source_context": "Over 1,700 people were beaten to death or driven to suicide in Beijing alone during August and September 1966.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_10_sD.mp3",
+          "studio_voice_label": "Account by a Surviving Beijing T…"
         },
         {
           "id": "mc_l10_source_e",
@@ -12194,7 +12276,9 @@ window.UNIT_DATA = {
           "context": "In Chongqing and Wuhan during 1967, pitched battles between rival factions involved tanks, artillery, and thousands of casualties.",
           "source_context": "In Chongqing and Wuhan during 1967, pitched battles between rival factions involved tanks, artillery, and thousands of casualties.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_10_sE.mp3",
+          "studio_voice_label": "Confidential Warning From a Form…"
         }
       ],
       "quiz": [
@@ -13044,7 +13128,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_10_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -13329,7 +13413,9 @@ window.UNIT_DATA = {
           "context": "Industrial output plunged roughly fourteen per cent in 1967 before PLA order restored minimal technical management.",
           "source_context": "Industrial output plunged roughly fourteen per cent in 1967 before PLA order restored minimal technical management.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_11_sB.mp3",
+          "studio_voice_label": "Recollection of a Former Senior…"
         },
         {
           "id": "mc_l11_source_c",
@@ -13364,7 +13450,9 @@ window.UNIT_DATA = {
           "context": "Millions of citizens quietly tore Lin Biao’s handwritten foreword pages out of their Little Red Books after September 1971.",
           "source_context": "Millions of citizens quietly tore Lin Biao’s handwritten foreword pages out of their Little Red Books after September 1971.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_11_sD.mp3",
+          "studio_voice_label": "Official CCP Central Committee C…"
         },
         {
           "id": "mc_l11_source_e",
@@ -13381,7 +13469,9 @@ window.UNIT_DATA = {
           "context": "Entrance exams based on academic merit were only restored by Deng Xiaoping in late 1977 after Mao’s death.",
           "source_context": "Entrance exams based on academic merit were only restored by Deng Xiaoping in late 1977 after Mao’s death.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_11_sE.mp3",
+          "studio_voice_label": "Diary Extract of a Shanghai Scho…"
         }
       ],
       "quiz": [
@@ -14231,7 +14321,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_11_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -14512,7 +14602,9 @@ window.UNIT_DATA = {
           "context": "Millions of sent-down youth staged protests and hunger strikes in 1978–79 demanding permission to return home to cities.",
           "source_context": "Millions of sent-down youth staged protests and hunger strikes in 1978–79 demanding permission to return home to cities.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_12_sB.mp3",
+          "studio_voice_label": "Recollection of a Sent-Down Shan…"
         },
         {
           "id": "mc_l12_source_c",
@@ -14547,7 +14639,9 @@ window.UNIT_DATA = {
           "context": "Following the April 1976 Tiananmen crackdown, the Gang of Four blamed Deng Xiaoping and purged him again until October.",
           "source_context": "Following the April 1976 Tiananmen crackdown, the Gang of Four blamed Deng Xiaoping and purged him again until October.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_12_sD.mp3",
+          "studio_voice_label": "Anonymous Protest Poem Pasted at…"
         },
         {
           "id": "mc_l12_source_e",
@@ -14564,7 +14658,9 @@ window.UNIT_DATA = {
           "context": "Arresting the Gang of Four ended a decade of ideological chaos with virtually zero street resistance anywhere in China.",
           "source_context": "Arresting the Gang of Four ended a decade of ideological chaos with virtually zero street resistance anywhere in China.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_12_sE.mp3",
+          "studio_voice_label": "CCP Central Committee Notice Con…"
         }
       ],
       "quiz": [
@@ -14975,7 +15071,9 @@ window.UNIT_DATA = {
                 "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
                 "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
                 "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
-                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
+                "studio_audio": "/audio/sources/maos_china/lesson_12_ep3_sB.mp3",
+                "studio_voice_label": "A 1966 photograph of Mao Zedong…"
               },
               {
                 "id": "mc_kt3_wb_source_c",
@@ -14984,7 +15082,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
                 "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
                 "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
-                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
+                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
+                "studio_audio": "/audio/sources/maos_china/lesson_12_ep3_sC.mp3",
+                "studio_voice_label": "From the CCP Central Committee’s…"
               }
             ],
             "supporting_sources": [
@@ -15185,7 +15285,9 @@ window.UNIT_DATA = {
                 "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
                 "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
                 "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
-                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
+                "studio_audio": "/audio/sources/maos_china/lesson_12_ep3_sB.mp3",
+                "studio_voice_label": "A 1966 photograph of Mao Zedong…"
               },
               {
                 "id": "mc_kt3_wb_source_c",
@@ -15194,7 +15296,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
                 "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
                 "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
-                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
+                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
+                "studio_audio": "/audio/sources/maos_china/lesson_12_ep3_sC.mp3",
+                "studio_voice_label": "From the CCP Central Committee’s…"
               }
             ],
             "supporting_sources": [
@@ -15309,7 +15413,9 @@ window.UNIT_DATA = {
                 "caption": "Surrounded by young swimmers carrying loyalty banners in July 1966, Mao signals vigour and readiness to bypass Beijing’s party apparatus.",
                 "content": "Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.",
                 "citation": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
-                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan."
+                "provenance": "From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao swimming in the Yangtze River at Wuhan.",
+                "studio_audio": "/audio/sources/maos_china/lesson_12_ep3_sB.mp3",
+                "studio_voice_label": "A 1966 photograph of Mao Zedong…"
               },
               {
                 "id": "mc_kt3_wb_source_c",
@@ -15318,7 +15424,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)",
                 "content": "“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”",
                 "citation": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
-                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution."
+                "provenance": "From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the aims of the Great Proletarian Cultural Revolution.",
+                "studio_audio": "/audio/sources/maos_china/lesson_12_ep3_sC.mp3",
+                "studio_voice_label": "From the CCP Central Committee’s…"
               }
             ],
             "supporting_sources": [
@@ -15865,7 +15973,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_12_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_13",
@@ -16147,7 +16255,9 @@ window.UNIT_DATA = {
           "context": "Posthumously exonerated in 1980, Lin Zhao remains one of the bravest individual voices against Maoist censorship and Laogai terror.",
           "source_context": "Posthumously exonerated in 1980, Lin Zhao remains one of the bravest individual voices against Maoist censorship and Laogai terror.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_13_sB.mp3",
+          "studio_voice_label": "Secret Letter Written in Blood b…"
         },
         {
           "id": "mc_l13_source_c",
@@ -16182,7 +16292,9 @@ window.UNIT_DATA = {
           "context": "Historians estimate tens of millions passed through Laogai and Re-education Through Labour facilities during Mao’s rule.",
           "source_context": "Historians estimate tens of millions passed through Laogai and Re-education Through Labour facilities during Mao’s rule.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_13_sD.mp3",
+          "studio_voice_label": "Recollection of a Former \"Righti…"
         },
         {
           "id": "mc_l13_source_e",
@@ -16199,7 +16311,9 @@ window.UNIT_DATA = {
           "context": "In reality, local Public Security bureaus could send citizens to Labour Re-education camps without any formal court trial.",
           "source_context": "In reality, local Public Security bureaus could send citizens to Labour Re-education camps without any formal court trial.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_13_sE.mp3",
+          "studio_voice_label": "State Regulations on Reform Thro…"
         }
       ],
       "quiz": [
@@ -17049,7 +17163,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_13_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_14",
@@ -17353,7 +17467,9 @@ window.UNIT_DATA = {
           "context": "Despite clear legal wording, older rural families often disguised traditional payments as \"gifts\" for decades after 1950.",
           "source_context": "Despite clear legal wording, older rural families often disguised traditional payments as \"gifts\" for decades after 1950.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_14_sB.mp3",
+          "studio_voice_label": "Articles 1 and 2 of the Marriage…"
         },
         {
           "id": "mc_l14_source_c",
@@ -17388,7 +17504,9 @@ window.UNIT_DATA = {
           "context": "Cultural Revolution campaigns praised physical stamina on fields but banned discussion of unequal housework as \"bourgeois.\"",
           "source_context": "Cultural Revolution campaigns praised physical stamina on fields but banned discussion of unequal housework as \"bourgeois.\"",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_14_sD.mp3",
+          "studio_voice_label": "Recollection of a Shanxi Commune…"
         },
         {
           "id": "mc_l14_source_e",
@@ -17405,7 +17523,9 @@ window.UNIT_DATA = {
           "context": "Paid 56-day maternity leave and on-site nurseries appeared far more reliably in large state factories than in small urban workshops or rural brigades.",
           "source_context": "Paid 56-day maternity leave and on-site nurseries appeared far more reliably in large state factories than in small urban workshops or rural brigades.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_14_sE.mp3",
+          "studio_voice_label": "Recollection of a Shanghai Cotto…"
         }
       ],
       "quiz": [
@@ -18255,7 +18375,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_14_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_15",
@@ -18573,7 +18693,9 @@ window.UNIT_DATA = {
           "context": "Mao’s June 26 Directive directly triggered the nationwide barefoot doctor movement and commune cooperative clinics.",
           "source_context": "Mao’s June 26 Directive directly triggered the nationwide barefoot doctor movement and commune cooperative clinics.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_15_sB.mp3",
+          "studio_voice_label": "Mao Zedong’s \"June 26 Directive\"…"
         },
         {
           "id": "mc_l15_source_c",
@@ -18608,7 +18730,9 @@ window.UNIT_DATA = {
           "context": "Many former barefoot doctors later praised the real comfort they brought neglected villages despite strict shortages of specialist care.",
           "source_context": "Many former barefoot doctors later praised the real comfort they brought neglected villages despite strict shortages of specialist care.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_15_sD.mp3",
+          "studio_voice_label": "Recollection of a Teenage Barefo…"
         },
         {
           "id": "mc_l15_source_e",
@@ -18625,7 +18749,9 @@ window.UNIT_DATA = {
           "context": "Deng Xiaoping finally restored nationwide Gaokao university entrance examinations in late 1977, drawing over five million eager applicants.",
           "source_context": "Deng Xiaoping finally restored nationwide Gaokao university entrance examinations in late 1977, drawing over five million eager applicants.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_15_sE.mp3",
+          "studio_voice_label": "Recollection of a Former Beijing…"
         }
       ],
       "quiz": [
@@ -19475,7 +19601,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_15_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_16",
@@ -19779,7 +19905,9 @@ window.UNIT_DATA = {
           "context": "Within months of this February 1966 Forum, Jiang Qing’s circle blacklisted thousands of authors, musicians, and traditional opera troupes.",
           "source_context": "Within months of this February 1966 Forum, Jiang Qing’s circle blacklisted thousands of authors, musicians, and traditional opera troupes.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_16_sB.mp3",
+          "studio_voice_label": "Jiang Qing’s Speech to Military…"
         },
         {
           "id": "mc_l16_source_c",
@@ -19814,7 +19942,9 @@ window.UNIT_DATA = {
           "context": "When churches finally reopened in 1979, Chinese Christian membership rapidly outgrew its 1949 numbers.",
           "source_context": "When churches finally reopened in 1979, Chinese Christian membership rapidly outgrew its 1949 numbers.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_16_sD.mp3",
+          "studio_voice_label": "Recollection of a Chinese Protes…"
         },
         {
           "id": "mc_l16_source_e",
@@ -19831,7 +19961,9 @@ window.UNIT_DATA = {
           "context": "Nearly seven thousand cultural relics, steles, and historic volumes were damaged or destroyed at Qufu during November 1966.",
           "source_context": "Nearly seven thousand cultural relics, steles, and historic volumes were damaged or destroyed at Qufu during November 1966.",
           "image": null,
-          "src": null
+          "src": null,
+          "studio_audio": "/audio/sources/maos_china/lesson_16_sE.mp3",
+          "studio_voice_label": "Statement From Tan Houlan’s Red…"
         }
       ],
       "quiz": [
@@ -20244,7 +20376,9 @@ window.UNIT_DATA = {
                 "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
                 "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
                 "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
-                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
+                "studio_audio": "/audio/sources/maos_china/lesson_16_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of women textile wo…"
               },
               {
                 "id": "mc_kt4_wb_source_c",
@@ -20253,7 +20387,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
                 "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
                 "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
-                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
+                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
+                "studio_audio": "/audio/sources/maos_china/lesson_16_ep3_sC.mp3",
+                "studio_voice_label": "From oral memories of a rural vi…"
               }
             ],
             "supporting_sources": [
@@ -20454,7 +20590,9 @@ window.UNIT_DATA = {
                 "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
                 "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
                 "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
-                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
+                "studio_audio": "/audio/sources/maos_china/lesson_16_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of women textile wo…"
               },
               {
                 "id": "mc_kt4_wb_source_c",
@@ -20463,7 +20601,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
                 "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
                 "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
-                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
+                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
+                "studio_audio": "/audio/sources/maos_china/lesson_16_ep3_sC.mp3",
+                "studio_voice_label": "From oral memories of a rural vi…"
               }
             ],
             "supporting_sources": [
@@ -20578,7 +20718,9 @@ window.UNIT_DATA = {
                 "caption": "Uniformed young women operate modern spinning machines at a state textile plant, reflecting CCP drives to bring women into paid urban industry.",
                 "content": "Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.",
                 "citation": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
-                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill."
+                "provenance": "From an official China Pictorial photograph published in 1966 showing young female operatives inside Wuhan’s state cotton mill.",
+                "studio_audio": "/audio/sources/maos_china/lesson_16_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of women textile wo…"
               },
               {
                 "id": "mc_kt4_wb_source_c",
@@ -20587,7 +20729,9 @@ window.UNIT_DATA = {
                 "title": "Source C: From oral memories of a rural village woman recalling life in a 1958 commune",
                 "content": "“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”",
                 "citation": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
-                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province."
+                "provenance": "From a later oral testimony recorded by a rural woman who lived through collectivisation and the Great Leap Forward in Henan province.",
+                "studio_audio": "/audio/sources/maos_china/lesson_16_ep3_sC.mp3",
+                "studio_voice_label": "From oral memories of a rural vi…"
               }
             ],
             "supporting_sources": [
@@ -21134,7 +21278,7 @@ window.UNIT_DATA = {
         ]
       },
       "prologue_audio": "/audio/lessons/maos_china/lesson_16_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "key_individuals": [

@@ -1,215 +1,215 @@
 {
   "version": 1,
   "clips": {
-    "l1_collapse_of_democracy_sA": {
-      "hash": "3f568f6db7ba0e5d",
-      "bytes": 124848,
-      "voiceKey": "female_historian",
-      "badge": "Source A (Speech): Benito Mussolini Boasts of Fa",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l1_collapse_of_democracy_sB": {
-      "hash": "ea73f32ce81a3653",
-      "bytes": 132048,
-      "voiceKey": "male_historian",
-      "badge": "Source B (Photograph & Testimony): Forced Labour",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l1_collapse_of_democracy_sC": {
-      "hash": "7f7381d1c8d146c4",
-      "bytes": 73584,
-      "voiceKey": "female_historian",
-      "badge": "Source C (Political Cartoon): \u201cThe Temporary Tri",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l1_collapse_of_democracy_sD": {
-      "hash": "8f209cdfa918b00c",
-      "bytes": 72288,
-      "voiceKey": "male_historian",
-      "badge": "Source D (Photograph): Hitler Bows to President ",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l2_appeasement_road_to_war_sB": {
-      "hash": "5c4c2b2eef4c0456",
-      "bytes": 73008,
-      "voiceKey": "female_historian",
-      "badge": "Source B (Cartoon): David Low on Britain & Franc",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l2_appeasement_road_to_war_sC": {
-      "hash": "89d740d8eb936e13",
-      "bytes": 116640,
-      "voiceKey": "male_historian",
-      "badge": "Source C (Broadcast & Photograph): Neville Chamb",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l2_appeasement_road_to_war_sE": {
-      "hash": "dcc83fe4bb2ea352",
-      "bytes": 67968,
-      "voiceKey": "male_historian",
-      "badge": "Source E (Cartoon): \u201cWonder How Long the Honeymo",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l2_appeasement_road_to_war_sA": {
-      "hash": "e0df176c6ba6e0e2",
-      "bytes": 127728,
-      "voiceKey": "male_historian",
-      "badge": "Source A (Speech): Emperor Haile Selassie Appeal",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l2_appeasement_road_to_war_sD": {
-      "hash": "c6d5c806bb07acfe",
-      "bytes": 67392,
-      "voiceKey": "female_historian",
-      "badge": "Source D (Political Cartoon): Clifford Berryman ",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l3_1940_survival_and_blitz_sB": {
-      "hash": "ad4864733825cc66",
-      "bytes": 77040,
-      "voiceKey": "male_historian",
-      "badge": "Source B (Photograph): WAAF Operators in Fighter",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l3_1940_survival_and_blitz_sA": {
-      "hash": "40739e553de18745",
-      "bytes": 114912,
-      "voiceKey": "female_historian",
-      "badge": "Source A (Photograph & Testimony): No. 303 Polis",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l3_1940_survival_and_blitz_sE": {
-      "hash": "411ba12e05c6b58e",
-      "bytes": 64080,
-      "voiceKey": "female_historian",
-      "badge": "Source E (Propaganda Poster): Ministry of Inform",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l3_1940_survival_and_blitz_sD": {
-      "hash": "24b9c49b18aa7888",
-      "bytes": 162000,
-      "voiceKey": "male_historian",
-      "badge": "Source D (Diary & Relief Photo): Mass Observatio",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l3_1940_survival_and_blitz_sC": {
-      "hash": "6289dc1f719a02d3",
-      "bytes": 71568,
-      "voiceKey": "female_historian",
-      "badge": "Source C (Staged Photograph): \u201cLondon Milkman St",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l4_global_turning_points_sC": {
-      "hash": "3a1cab574471af5a",
-      "bytes": 117360,
-      "voiceKey": "male_historian",
-      "badge": "Source C (Soldier\u2019s Letter): British Eighth Army",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l4_global_turning_points_sA": {
-      "hash": "af832ec440cc3af1",
-      "bytes": 93456,
-      "voiceKey": "male_historian",
-      "badge": "Source A (Diary): Lieutenant Vasily Chuikov & St",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l4_global_turning_points_sD": {
-      "hash": "322c522038ec5389",
-      "bytes": 57312,
-      "voiceKey": "female_historian",
-      "badge": "Source D (Photograph): Ruins of the Reichstag in",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l1_collapse_of_democracy_sE": {
-      "hash": "90195741a0ca4280",
-      "bytes": 213552,
-      "voiceKey": "female_historian",
-      "badge": "Source E (State Decree & Testimony): The Reichst",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l5_empire_commonwealth_victory_sB": {
-      "hash": "ea7289868b513122",
-      "bytes": 99072,
-      "voiceKey": "male_historian",
-      "badge": "Source B (Photograph & Testimony): 11th East Afr",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l4_global_turning_points_sB": {
-      "hash": "112c93bade8175bb",
-      "bytes": 80064,
-      "voiceKey": "female_historian",
-      "badge": "Source B (Naval Map & Log): Convoy JW.51B & RA.5",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l4_global_turning_points_sE": {
-      "hash": "2d857585709c388f",
-      "bytes": 122400,
-      "voiceKey": "male_historian",
-      "badge": "Source E (Eyewitness Account): French Resistance",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
     "l5_empire_commonwealth_victory_sA": {
-      "hash": "fffe8a4002a5cf41",
-      "bytes": 140544,
-      "voiceKey": "female_historian",
-      "badge": "Source A (Letter & Photograph): Indian Sikh Troo",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+      "hash": "d1a758ab099523b1",
+      "bytes": 114956,
+      "voiceKey": "male_historian",
+      "badge": "Indian Sikh Troops Serving in No…",
+      "updatedAt": "2026-12-12T21:55:06.068Z"
     },
     "l5_empire_commonwealth_victory_sC": {
-      "hash": "47c97a3204a84f42",
-      "bytes": 65520,
-      "voiceKey": "female_historian",
-      "badge": "Source C (Photograph): Australian 2/13th Infantr",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l6_pacific_atomic_aftermath_sA": {
-      "hash": "0a97f562a5c3a1ed",
-      "bytes": 87840,
+      "hash": "8add543d226215e1",
+      "bytes": 55916,
       "voiceKey": "male_historian",
-      "badge": "Source A (Memorandum): US Interim Committee Reco",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l5_empire_commonwealth_victory_sD": {
-      "hash": "87f0c41f2fd3144e",
-      "bytes": 127872,
-      "voiceKey": "male_historian",
-      "badge": "Source D (Testimony): Ulric Cross, Trinidadian R",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l6_pacific_atomic_aftermath_sC": {
-      "hash": "77adaa195f626036",
-      "bytes": 124416,
-      "voiceKey": "male_historian",
-      "badge": "Source C (Survivor Testimony & Photograph): Sets",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
-    },
-    "l6_pacific_atomic_aftermath_sD": {
-      "hash": "5f2d62748e3ab0a3",
-      "bytes": 83808,
-      "voiceKey": "female_historian",
-      "badge": "Source D (Photograph): Japanese Foreign Minister",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+      "badge": "Australian 2/13th Infantry Batta…",
+      "updatedAt": "2026-12-12T21:55:06.507Z"
     },
     "l5_empire_commonwealth_victory_sE": {
-      "hash": "dcc5527d8787a20b",
-      "bytes": 166752,
-      "voiceKey": "female_historian",
-      "badge": "Source E (Speech & Evidence): Winston Churchill ",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+      "hash": "31752d6b14e8b297",
+      "bytes": 123116,
+      "voiceKey": "male_historian",
+      "badge": "Winston Churchill vs Bengal Reli…",
+      "updatedAt": "2026-12-12T21:55:07.093Z"
     },
-    "l6_pacific_atomic_aftermath_sB": {
-      "hash": "dcd768bbbf906d35",
-      "bytes": 129744,
-      "voiceKey": "female_historian",
-      "badge": "Source B (Cabinet Record): Emperor Hirohito\u2019s Su",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+    "l6_pacific_atomic_aftermath_sA": {
+      "hash": "3bd48274617969df",
+      "bytes": 67148,
+      "voiceKey": "male_historian",
+      "badge": "US Interim Committee Recommends…",
+      "updatedAt": "2026-12-12T21:55:08.581Z"
+    },
+    "l6_pacific_atomic_aftermath_sC": {
+      "hash": "d3ed04fcdfddd66f",
+      "bytes": 117836,
+      "voiceKey": "male_historian",
+      "badge": "Setsuko Thurlow (1945)",
+      "updatedAt": "2026-12-12T21:55:09.242Z"
     },
     "l6_pacific_atomic_aftermath_sE": {
-      "hash": "b8aa0ee3b5eba2a1",
-      "bytes": 160848,
+      "hash": "f9501b2f7b2d05df",
+      "bytes": 102572,
       "voiceKey": "male_historian",
-      "badge": "Source E (Photograph & Diary): Truman, Stalin & ",
-      "updatedAt": "2026-12-12T15:17:07.547307+00:00"
+      "badge": "Truman",
+      "updatedAt": "2026-12-12T21:55:09.743Z"
+    },
+    "l5_empire_commonwealth_victory_sB": {
+      "hash": "78d3819d6bff8a32",
+      "bytes": 83756,
+      "voiceKey": "female_historian",
+      "badge": "11th East African Division Cross…",
+      "updatedAt": "2026-12-12T21:55:11.755Z"
+    },
+    "l5_empire_commonwealth_victory_sD": {
+      "hash": "e3629763699abf3c",
+      "bytes": 101324,
+      "voiceKey": "female_historian",
+      "badge": "Ulric Cross",
+      "updatedAt": "2026-12-12T21:55:12.406Z"
+    },
+    "l6_pacific_atomic_aftermath_sB": {
+      "hash": "687986bc601fba71",
+      "bytes": 96908,
+      "voiceKey": "female_historian",
+      "badge": "Emperor Hirohito’s Surrender Bro…",
+      "updatedAt": "2026-12-12T21:55:13.065Z"
+    },
+    "l6_pacific_atomic_aftermath_sD": {
+      "hash": "60fb92be79d52fa8",
+      "bytes": 69740,
+      "voiceKey": "female_historian",
+      "badge": "Japanese Foreign Minister Shigem…",
+      "updatedAt": "2026-12-12T21:55:13.480Z"
+    },
+    "l1_collapse_of_democracy_sB": {
+      "hash": "c50b3e09246bd08d",
+      "bytes": 103916,
+      "voiceKey": "female_historian",
+      "badge": "Forced Labour in a Soviet Gulag…",
+      "updatedAt": "2026-12-12T21:55:14.956Z"
+    },
+    "l1_collapse_of_democracy_sD": {
+      "hash": "5fdc3b8d1031eb90",
+      "bytes": 60524,
+      "voiceKey": "female_historian",
+      "badge": "Hitler Bows to President Hindenb…",
+      "updatedAt": "2026-12-12T21:55:15.466Z"
+    },
+    "l2_appeasement_road_to_war_sB": {
+      "hash": "e5118759cf98e5b4",
+      "bytes": 64652,
+      "voiceKey": "female_historian",
+      "badge": "David Low on Britain & France Fa…",
+      "updatedAt": "2026-12-12T21:55:15.909Z"
+    },
+    "l2_appeasement_road_to_war_sD": {
+      "hash": "0ca8abd162e2189b",
+      "bytes": 58316,
+      "voiceKey": "female_historian",
+      "badge": "Clifford Berryman Reacts to Muni…",
+      "updatedAt": "2026-12-12T21:55:16.240Z"
+    },
+    "l3_1940_survival_and_blitz_sB": {
+      "hash": "5f041aaa784c172e",
+      "bytes": 61964,
+      "voiceKey": "female_historian",
+      "badge": "WAAF Operators in Fighter Comman…",
+      "updatedAt": "2026-12-12T21:55:16.577Z"
+    },
+    "l3_1940_survival_and_blitz_sD": {
+      "hash": "64c1fd98c77bccce",
+      "bytes": 120044,
+      "voiceKey": "female_historian",
+      "badge": "Mass Observation Account from Lo…",
+      "updatedAt": "2026-12-12T21:55:17.036Z"
+    },
+    "l4_global_turning_points_sB": {
+      "hash": "5205e359f73b57fb",
+      "bytes": 69644,
+      "voiceKey": "female_historian",
+      "badge": "Convoy JW.51B & RA.51 Movements…",
+      "updatedAt": "2026-12-12T21:55:17.404Z"
+    },
+    "l4_global_turning_points_sD": {
+      "hash": "2940d5e9bacf5ca1",
+      "bytes": 53996,
+      "voiceKey": "female_historian",
+      "badge": "Ruins of the Reichstag in Berlin…",
+      "updatedAt": "2026-12-12T21:55:17.853Z"
+    },
+    "l3_1940_survival_and_blitz_sA": {
+      "hash": "239b256462669eab",
+      "bytes": 86540,
+      "voiceKey": "male_historian",
+      "badge": "No. 303 Polish Fighter Squadron…",
+      "updatedAt": "2026-12-12T21:55:22.872Z"
+    },
+    "l3_1940_survival_and_blitz_sC": {
+      "hash": "164ed1016a300d69",
+      "bytes": 57164,
+      "voiceKey": "male_historian",
+      "badge": "“London Milkman Steps Over Blitz…",
+      "updatedAt": "2026-12-12T21:55:23.229Z"
+    },
+    "l3_1940_survival_and_blitz_sE": {
+      "hash": "2fc0803e756e4454",
+      "bytes": 52940,
+      "voiceKey": "male_historian",
+      "badge": "Ministry of Information “Britain…",
+      "updatedAt": "2026-12-12T21:55:23.595Z"
+    },
+    "l4_global_turning_points_sA": {
+      "hash": "eba73aa2acaf1c4d",
+      "bytes": 90188,
+      "voiceKey": "male_historian",
+      "badge": "Lieutenant Vasily Chuikov & Stre…",
+      "updatedAt": "2026-12-12T21:55:24.431Z"
+    },
+    "l4_global_turning_points_sC": {
+      "hash": "04d8716c91185556",
+      "bytes": 102668,
+      "voiceKey": "male_historian",
+      "badge": "British Eighth Army Trooper Afte…",
+      "updatedAt": "2026-12-12T21:55:24.859Z"
+    },
+    "l4_global_turning_points_sE": {
+      "hash": "1c3a46e1371b4516",
+      "bytes": 98252,
+      "voiceKey": "male_historian",
+      "badge": "French Resistance Sabotage Befor…",
+      "updatedAt": "2026-12-12T21:55:25.263Z"
+    },
+    "l1_collapse_of_democracy_sA": {
+      "hash": "e48722c5befde494",
+      "bytes": 101996,
+      "voiceKey": "male_historian",
+      "badge": "Benito Mussolini Boasts of Fasci…",
+      "updatedAt": "2026-12-12T21:55:26.115Z"
+    },
+    "l1_collapse_of_democracy_sC": {
+      "hash": "6a9c60abcf2117d9",
+      "bytes": 61004,
+      "voiceKey": "male_historian",
+      "badge": "“The Temporary Triangle”",
+      "updatedAt": "2026-12-12T21:55:26.506Z"
+    },
+    "l1_collapse_of_democracy_sE": {
+      "hash": "f67f5c25edd3164a",
+      "bytes": 154604,
+      "voiceKey": "male_historian",
+      "badge": "The Reichstag Fire Decree (28 Fe…",
+      "updatedAt": "2026-12-12T21:55:27.060Z"
+    },
+    "l2_appeasement_road_to_war_sA": {
+      "hash": "396213d8c2b608e7",
+      "bytes": 96812,
+      "voiceKey": "male_historian",
+      "badge": "Emperor Haile Selassie Appeals t…",
+      "updatedAt": "2026-12-12T21:55:27.812Z"
+    },
+    "l2_appeasement_road_to_war_sC": {
+      "hash": "5aab2d2b205ed523",
+      "bytes": 104396,
+      "voiceKey": "male_historian",
+      "badge": "Neville Chamberlain Returns from…",
+      "updatedAt": "2026-12-12T21:55:28.241Z"
+    },
+    "l2_appeasement_road_to_war_sE": {
+      "hash": "704f90e055533bc7",
+      "bytes": 56204,
+      "voiceKey": "male_historian",
+      "badge": "“Wonder How Long the Honeymoon W…",
+      "updatedAt": "2026-12-12T21:55:28.564Z"
     }
   }
 }

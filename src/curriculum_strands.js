@@ -78,6 +78,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'medieval_world_connected', phase: 'KS3', cohort: 'Year 7/8', displayTitle: 'The Medieval World Connected (c. 900–1500)' },
   { unitId: 'monarchy_religion_power', phase: 'KS3', cohort: 'Year 7', displayTitle: 'Crown, Church & Parliament (1517–1689)' },
   { unitId: 'first_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The First British Empire (1600–1838)' },
+  { unitId: 'age_of_revolutions', phase: 'KS3', cohort: 'Year 8/9', displayTitle: 'Age of Revolutions & Votes for Women (1789–1928)' },
   { unitId: 'industrialisation_and_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Industrialisation, Empire & Power (1750–1900)' },
   { unitId: 'second_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The Second British Empire (1783–1914)' },
   { unitId: 'australia', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Invasion & Survival in Australia (1770–1901)' },
@@ -87,6 +88,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'the_shoah', phase: 'KS3', cohort: 'Year 9', displayTitle: 'The Shoah (1933–1948)' },
   { unitId: 'cold_war', phase: 'KS3', cohort: 'Year 9', displayTitle: 'The Cold War (1945–1991)' },
   { unitId: 'post_war_britain', phase: 'KS3', cohort: 'Year 9', displayTitle: 'Rights, Protest & Post-War Britain (1945–1990s)' },
+  { unitId: 'us_civil_rights', phase: 'KS3', cohort: 'Year 9', displayTitle: 'US Civil Rights & Global Protest (1954–1968)' },
 
   // Key Stage 4 / GCSE (9 Edexcel Courses)
   { unitId: 'crime_punishment', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Crime & Punishment in Britain & Whitechapel (c1000–Present)' },
@@ -826,6 +828,37 @@ export const UNIT_THEMATIC_STRANDS = {
     },
   ],
 
+  age_of_revolutions: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Absolute Crown to Republic, Empire & Commons',
+      color: '#1e3a8a',
+      trajectory: 'Tennis Court Oath & 1793 Republic → Napoleon’s self-coronation → 1832 “Male Person” barrier & 1918–1928 Acts (L1, L2, L3, L4, L7)',
+      lessonsCovered: [1, 2, 3, 4, 7],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Debt, Sugar Abolition & Wartime Industry',
+      color: '#0369a1',
+      trajectory: '1788 famine debt & assignat inflation → Haiti’s 1794 decree vs 1802 slavery rollback → 900k WWI munitions “Canary Girls” (L1, L2, L3, L7)',
+      lessonsCovered: [1, 2, 3, 7],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Rights Charters, Code Civil & Political Backlash',
+      color: '#b91c1c',
+      trajectory: '1789 Rights vs Olympe de Gouges → Code Civil paradox → 1830/1848 barricades & Anti-Suffrage reaction (L1, L2, L3, L4, L6)',
+      lessonsCovered: [1, 2, 3, 4, 6],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Market Women, Barricades, Suffragists & Suffragettes',
+      color: '#15803d',
+      trajectory: 'Oct 1789 Versailles & Toussaint Louverture → Peterloo & Female Chartists → Fawcett, Kenney, Duleep Singh & Sylvia Pankhurst (L1, L2, L4, L5, L6, L7)',
+      lessonsCovered: [1, 2, 4, 5, 6, 7],
+    },
+  ],
+
   the_shoah: [
     {
       id: 'sovereignty_state_power',
@@ -916,6 +949,37 @@ export const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: '1948 HMT Empire Windrush → 1963 Bristol Bus Boycott → Dagenham women’s strike, LGBTQ+ & disability rights (L2, L3, L4, L5)',
       lessonsCovered: [2, 3, 4, 5],
+    },
+  ],
+
+  us_civil_rights: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Federal Courts, Presidents & Landmark Civil Rights Acts',
+      color: '#1e3a8a',
+      trajectory: 'Brown v. Board (1954) & Little Rock 101st Airborne → Civil Rights Act (1964) & Voting Rights Act (1965) → Fair Housing & UK Race Acts (L1, L2, L4, L5, L7)',
+      lessonsCovered: [1, 2, 4, 5, 7],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Economic Boycotts, Television Cameras & Urban Poverty',
+      color: '#0369a1',
+      trajectory: '381-day Montgomery carpools & consumer sit-ins → Televised Birmingham hoses & Selma → De facto northern housing & job gaps (L2, L3, L4, L5, L6)',
+      lessonsCovered: [2, 3, 4, 5, 6],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Non-Violent Direct Action vs Self-Defence & Black Power',
+      color: '#b91c1c',
+      trajectory: 'MLK’s Letter from Birmingham Jail & Christian non-violence → Malcolm X’s Ballot or the Bullet → Stokely Carmichael & Black Panther Ten-Point Program (L3, L4, L6)',
+      lessonsCovered: [3, 4, 6],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Grassroots Students, Black Women & Transatlantic Protest',
+      color: '#15803d',
+      trajectory: 'Mamie Till, Rosa Parks & Jo Ann Robinson → Diane Nash, Fannie Lou Hamer & Ella Baker’s SNCC → Claudia Jones, Bristol 1963 & Mexico City 1968 (L1, L2, L3, L5, L7)',
+      lessonsCovered: [1, 2, 3, 5, 7],
     },
   ],
 

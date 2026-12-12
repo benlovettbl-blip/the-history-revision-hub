@@ -807,7 +807,9 @@
           "caption": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”",
           "quote": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”",
           "text": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”",
-          "content": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”"
+          "content": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_1_sB.mp3",
+          "studio_voice_label": "President Harry S. Truman’s “Tru…"
         },
         {
           "id": "aqa_conflict_asia_l1_source_c",
@@ -828,7 +830,9 @@
           },
           "quote": "“Kim Il Sung said that now, when China is completing its liberation, the turn has come to liberate the people of South Korea. The people of the South trust him and wait for our armed liberation.”",
           "text": "“Kim Il Sung said that now, when China is completing its liberation, the turn has come to liberate the people of South Korea. The people of the South trust him and wait for our armed liberation.”",
-          "content": "“Kim Il Sung said that now, when China is completing its liberation, the turn has come to liberate the people of South Korea. The people of the South trust him and wait for our armed liberation.”"
+          "content": "“Kim Il Sung said that now, when China is completing its liberation, the turn has come to liberate the people of South Korea. The people of the South trust him and wait for our armed liberation.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_1_sC.mp3",
+          "studio_voice_label": "Soviet Ambassador Shtykov’s Code…"
         },
         {
           "id": "aqa_conflict_asia_l1_source_d",
@@ -871,7 +875,9 @@
           },
           "quote": "“Before dawn on Sunday we heard thunder north of Seoul, though the sky was clear. By Tuesday the Han River bridge blew apart while civilians were still crossing, trapping families behind tank columns.”",
           "text": "“Before dawn on Sunday we heard thunder north of Seoul, though the sky was clear. By Tuesday the Han River bridge blew apart while civilians were still crossing, trapping families behind tank columns.”",
-          "content": "“Before dawn on Sunday we heard thunder north of Seoul, though the sky was clear. By Tuesday the Han River bridge blew apart while civilians were still crossing, trapping families behind tank columns.”"
+          "content": "“Before dawn on Sunday we heard thunder north of Seoul, though the sky was clear. By Tuesday the Han River bridge blew apart while civilians were still crossing, trapping families behind tank columns.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_1_sE.mp3",
+          "studio_voice_label": "Testimony of Lee Yong-su"
         }
       ],
       "vocab": [
@@ -1919,7 +1925,7 @@
       },
       "prologue": "When Japanese rule collapsed in August 1945, American planners hastily split Korea along the 38th parallel into rival Soviet and US occupation zones. By 1948, two hostile dictators ruled Pyongyang and Seoul, each claiming authority over the entire peninsula and waiting for a chance to strike.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -2289,7 +2295,9 @@
           },
           "quote": "“Having determined that the armed attack upon the Republic of Korea by forces from North Korea constitutes a breach of the peace… recommends that the Members of the United Nations furnish such assistance to the Republic of Korea as may be necessary to repel the armed attack.”",
           "text": "“Having determined that the armed attack upon the Republic of Korea by forces from North Korea constitutes a breach of the peace… recommends that the Members of the United Nations furnish such assistance to the Republic of Korea as may be necessary to repel the armed attack.”",
-          "content": "“Having determined that the armed attack upon the Republic of Korea by forces from North Korea constitutes a breach of the peace… recommends that the Members of the United Nations furnish such assistance to the Republic of Korea as may be necessary to repel the armed attack.”"
+          "content": "“Having determined that the armed attack upon the Republic of Korea by forces from North Korea constitutes a breach of the peace… recommends that the Members of the United Nations furnish such assistance to the Republic of Korea as may be necessary to repel the armed attack.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_2_sB.mp3",
+          "studio_voice_label": "United Nations Security Council…"
         },
         {
           "id": "aqa_conflict_asia_l2_source_c",
@@ -2332,7 +2340,9 @@
           },
           "quote": "“The American forces are intent on crossing the 38th parallel and expanding the war. If US troops enter North Korea, China must take matters into its own hands and will not sit back with folded arms.”",
           "text": "“The American forces are intent on crossing the 38th parallel and expanding the war. If US troops enter North Korea, China must take matters into its own hands and will not sit back with folded arms.”",
-          "content": "“The American forces are intent on crossing the 38th parallel and expanding the war. If US troops enter North Korea, China must take matters into its own hands and will not sit back with folded arms.”"
+          "content": "“The American forces are intent on crossing the 38th parallel and expanding the war. If US troops enter North Korea, China must take matters into its own hands and will not sit back with folded arms.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_2_sD.mp3",
+          "studio_voice_label": "Chinese Premier Zhou Enlai’s Mid…"
         },
         {
           "id": "aqa_conflict_asia_l2_source_e",
@@ -2353,7 +2363,9 @@
           },
           "quote": "“In the freezing dark we scrambled over twisted steel girders above the icy river because bombs had broken the bridge. Half a million neighbours trudged south without coats or rice as armies came and went.”",
           "text": "“In the freezing dark we scrambled over twisted steel girders above the icy river because bombs had broken the bridge. Half a million neighbours trudged south without coats or rice as armies came and went.”",
-          "content": "“In the freezing dark we scrambled over twisted steel girders above the icy river because bombs had broken the bridge. Half a million neighbours trudged south without coats or rice as armies came and went.”"
+          "content": "“In the freezing dark we scrambled over twisted steel girders above the icy river because bombs had broken the bridge. Half a million neighbours trudged south without coats or rice as armies came and went.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_2_sE.mp3",
+          "studio_voice_label": "Recollection of Kim Sung-ok"
         }
       ],
       "vocab": [
@@ -3350,7 +3362,7 @@
       },
       "prologue": "In June 1950, North Korean armies poured across the 38th parallel, driving South Korean and hastily flown American units into a shrinking corner around Pusan. Recalling 1930s appeasement, Harry Truman seized a rare Soviet boycott at the United Nations to test whether collective action could reverse invasion.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -3698,7 +3710,9 @@
           },
           "quote": "“If the US forces advance right up to the Yalu River, international and domestic reactionaries will grow arrogant. We conclude that to enter the war is greatly advantageous to China, to Korea, and to the East.”",
           "text": "“If the US forces advance right up to the Yalu River, international and domestic reactionaries will grow arrogant. We conclude that to enter the war is greatly advantageous to China, to Korea, and to the East.”",
-          "content": "“If the US forces advance right up to the Yalu River, international and domestic reactionaries will grow arrogant. We conclude that to enter the war is greatly advantageous to China, to Korea, and to the East.”"
+          "content": "“If the US forces advance right up to the Yalu River, international and domestic reactionaries will grow arrogant. We conclude that to enter the war is greatly advantageous to China, to Korea, and to the East.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_3_sA.mp3",
+          "studio_voice_label": "Mao Zedong’s Telegram Explaining…"
         },
         {
           "id": "aqa_conflict_asia_l3_source_b",
@@ -3741,7 +3755,9 @@
           },
           "quote": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
           "text": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
-          "content": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”"
+          "content": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_3_sC.mp3",
+          "studio_voice_label": "Account of a Chinese People’s Vo…"
         },
         {
           "id": "aqa_conflict_asia_l3_source_d",
@@ -3784,7 +3800,9 @@
           },
           "quote": "“We do not want to see the conflict in Korea extended. We are trying to prevent a world war—not to start one. I could not let a military commander publicly oppose the policy of his own government.”",
           "text": "“We do not want to see the conflict in Korea extended. We are trying to prevent a world war—not to start one. I could not let a military commander publicly oppose the policy of his own government.”",
-          "content": "“We do not want to see the conflict in Korea extended. We are trying to prevent a world war—not to start one. I could not let a military commander publicly oppose the policy of his own government.”"
+          "content": "“We do not want to see the conflict in Korea extended. We are trying to prevent a world war—not to start one. I could not let a military commander publicly oppose the policy of his own government.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_3_sE.mp3",
+          "studio_voice_label": "President Harry S. Truman’s Radi…"
         }
       ],
       "vocab": [
@@ -4780,7 +4798,7 @@
       },
       "prologue": "By October 1950, triumphant UN armies were marching straight toward China’s industrial border along the Yalu River. While General MacArthur promised victory by Christmas, Beijing quietly massed hundreds of thousands of disguised troops in freezing mountains, ready to transform a local conflict into a wider war.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -5115,7 +5133,9 @@
           },
           "quote": "“I would say that the entire, almost the entire Korean peninsula is just a terrible mess. Everything is destroyed. There is nothing standing worthy of the name… Just before the Chinese came in we were grounded; there were no more targets in Korea.”",
           "text": "“I would say that the entire, almost the entire Korean peninsula is just a terrible mess. Everything is destroyed. There is nothing standing worthy of the name… Just before the Chinese came in we were grounded; there were no more targets in Korea.”",
-          "content": "“I would say that the entire, almost the entire Korean peninsula is just a terrible mess. Everything is destroyed. There is nothing standing worthy of the name… Just before the Chinese came in we were grounded; there were no more targets in Korea.”"
+          "content": "“I would say that the entire, almost the entire Korean peninsula is just a terrible mess. Everything is destroyed. There is nothing standing worthy of the name… Just before the Chinese came in we were grounded; there were no more targets in Korea.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_4_sB.mp3",
+          "studio_voice_label": "Statement by US General Emmett O…"
         },
         {
           "id": "aqa_conflict_asia_l4_source_c",
@@ -5136,7 +5156,9 @@
           },
           "quote": "“The first task of a new Administration will be to review and re-examine every course of action open to us with one goal in view: to bring the Korean War to an early and honourable end. That job requires a personal trip to Korea. I shall go to Korea.”",
           "text": "“The first task of a new Administration will be to review and re-examine every course of action open to us with one goal in view: to bring the Korean War to an early and honourable end. That job requires a personal trip to Korea. I shall go to Korea.”",
-          "content": "“The first task of a new Administration will be to review and re-examine every course of action open to us with one goal in view: to bring the Korean War to an early and honourable end. That job requires a personal trip to Korea. I shall go to Korea.”"
+          "content": "“The first task of a new Administration will be to review and re-examine every course of action open to us with one goal in view: to bring the Korean War to an early and honourable end. That job requires a personal trip to Korea. I shall go to Korea.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_4_sC.mp3",
+          "studio_voice_label": "Dwight D. Eisenhower’s Campaign…"
         },
         {
           "id": "aqa_conflict_asia_l4_source_d",
@@ -5157,7 +5179,9 @@
           },
           "quote": "“Each time Seoul changed hands, we hid behind false walls in terror of both armies’ police. After the 1953 ceasefire silenced the guns, my brother and millions of relatives remained vanished behind barbed wire nobody could cross.”",
           "text": "“Each time Seoul changed hands, we hid behind false walls in terror of both armies’ police. After the 1953 ceasefire silenced the guns, my brother and millions of relatives remained vanished behind barbed wire nobody could cross.”",
-          "content": "“Each time Seoul changed hands, we hid behind false walls in terror of both armies’ police. After the 1953 ceasefire silenced the guns, my brother and millions of relatives remained vanished behind barbed wire nobody could cross.”"
+          "content": "“Each time Seoul changed hands, we hid behind false walls in terror of both armies’ police. After the 1953 ceasefire silenced the guns, my brother and millions of relatives remained vanished behind barbed wire nobody could cross.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_4_sD.mp3",
+          "studio_voice_label": "Pak Wan-so’s Account of Wartime…"
         },
         {
           "id": "aqa_conflict_asia_l4_source_e",
@@ -5178,7 +5202,9 @@
           },
           "quote": "“We have blocked the Soviet design in Korea, proved the collective strength of the United Nations, and woken the free world to rearm against Communist aggression across Europe and Asia.”",
           "text": "“We have blocked the Soviet design in Korea, proved the collective strength of the United Nations, and woken the free world to rearm against Communist aggression across Europe and Asia.”",
-          "content": "“We have blocked the Soviet design in Korea, proved the collective strength of the United Nations, and woken the free world to rearm against Communist aggression across Europe and Asia.”"
+          "content": "“We have blocked the Soviet design in Korea, proved the collective strength of the United Nations, and woken the free world to rearm against Communist aggression across Europe and Asia.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_4_sE.mp3",
+          "studio_voice_label": "Excerpt from President Truman’s…"
         }
       ],
       "vocab": [
@@ -6157,7 +6183,7 @@
       },
       "prologue": "By July 1951, mobile warfare in Korea had frozen into bitter hilltop trenches near the 38th parallel while American bombers flattened northern cities overhead. Yet even after diplomats pitched truce tents at Panmunjom, one stubborn dispute kept armies bleeding in the mud for eighteen more months.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -6541,7 +6567,9 @@
           "caption": "“You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly… Asia, after all, has already lost some 450 million of its peoples to the Communist dictatorship.”",
           "quote": "“You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly… Asia, after all, has already lost some 450 million of its peoples to the Communist dictatorship.”",
           "text": "“You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly… Asia, after all, has already lost some 450 million of its peoples to the Communist dictatorship.”",
-          "content": "“You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly… Asia, after all, has already lost some 450 million of its peoples to the Communist dictatorship.”"
+          "content": "“You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly… Asia, after all, has already lost some 450 million of its peoples to the Communist dictatorship.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_5_sB.mp3",
+          "studio_voice_label": "President Eisenhower Explaining…"
         },
         {
           "id": "aqa_conflict_asia_l5_source_c",
@@ -6562,7 +6590,9 @@
           },
           "quote": "“The Conference recognizes that the essential purpose of the agreement relating to Viet-Nam is to settle military questions… and that the military demarcation line is provisional and should not in any way be interpreted as constituting a political or territorial boundary… general elections shall be held in July 1956.”",
           "text": "“The Conference recognizes that the essential purpose of the agreement relating to Viet-Nam is to settle military questions… and that the military demarcation line is provisional and should not in any way be interpreted as constituting a political or territorial boundary… general elections shall be held in July 1956.”",
-          "content": "“The Conference recognizes that the essential purpose of the agreement relating to Viet-Nam is to settle military questions… and that the military demarcation line is provisional and should not in any way be interpreted as constituting a political or territorial boundary… general elections shall be held in July 1956.”"
+          "content": "“The Conference recognizes that the essential purpose of the agreement relating to Viet-Nam is to settle military questions… and that the military demarcation line is provisional and should not in any way be interpreted as constituting a political or territorial boundary… general elections shall be held in July 1956.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_5_sC.mp3",
+          "studio_voice_label": "Final Declaration of the Geneva…"
         },
         {
           "id": "aqa_conflict_asia_l5_source_d",
@@ -6583,7 +6613,9 @@
           },
           "quote": "“Diem’s district chiefs marched in with landowners’ deeds, demanding three years of back-rent for rice fields villagers had farmed since the French left. When women petitioned peacefully at the town gate, troops arrested husbands and beat village elders.”",
           "text": "“Diem’s district chiefs marched in with landowners’ deeds, demanding three years of back-rent for rice fields villagers had farmed since the French left. When women petitioned peacefully at the town gate, troops arrested husbands and beat village elders.”",
-          "content": "“Diem’s district chiefs marched in with landowners’ deeds, demanding three years of back-rent for rice fields villagers had farmed since the French left. When women petitioned peacefully at the town gate, troops arrested husbands and beat village elders.”"
+          "content": "“Diem’s district chiefs marched in with landowners’ deeds, demanding three years of back-rent for rice fields villagers had farmed since the French left. When women petitioned peacefully at the town gate, troops arrested husbands and beat village elders.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_5_sD.mp3",
+          "studio_voice_label": "Memoir of Nguyen Thi Dinh Descri…"
         },
         {
           "id": "aqa_conflict_asia_l5_source_e",
@@ -7601,7 +7633,7 @@
       },
       "prologue": "In May 1954, Ho Chi Minh’s nationalist fighters shattered France’s colonial army inside the remote valley of Dien Bien Phu. Two months later, world powers gathered in Geneva to draw a temporary border across Vietnam, leaving unanswered whether diplomatic compromise could prevent a Cold War showdown.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -7965,7 +7997,9 @@
           "caption": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”",
           "quote": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”",
           "text": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”",
-          "content": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”"
+          "content": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sA.mp3",
+          "studio_voice_label": "US State Department Telegram No.…"
         },
         {
           "id": "aqa_conflict_asia_l6_source_b",
@@ -8012,7 +8046,9 @@
           "caption": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.”",
           "quote": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.”",
           "text": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.”",
-          "content": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.”"
+          "content": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sC.mp3",
+          "studio_voice_label": "The Gulf of Tonkin Resolution —…"
         },
         {
           "id": "aqa_conflict_asia_l6_source_d",
@@ -8033,7 +8069,9 @@
           },
           "quote": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
           "text": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
-          "content": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”"
+          "content": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sD.mp3",
+          "studio_voice_label": "Statement From the Buddhist Comm…"
         },
         {
           "id": "aqa_conflict_asia_l6_source_e",
@@ -8054,7 +8092,9 @@
           },
           "quote": "“We splashed ashore in full combat gear expecting mortar fire on Red Beach, only to find South Vietnamese girls waving and placing flower garlands round our necks. Nobody realised we had just stepped into an endless jungle war.”",
           "text": "“We splashed ashore in full combat gear expecting mortar fire on Red Beach, only to find South Vietnamese girls waving and placing flower garlands round our necks. Nobody realised we had just stepped into an endless jungle war.”",
-          "content": "“We splashed ashore in full combat gear expecting mortar fire on Red Beach, only to find South Vietnamese girls waving and placing flower garlands round our necks. Nobody realised we had just stepped into an endless jungle war.”"
+          "content": "“We splashed ashore in full combat gear expecting mortar fire on Red Beach, only to find South Vietnamese girls waving and placing flower garlands round our necks. Nobody realised we had just stepped into an endless jungle war.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sE.mp3",
+          "studio_voice_label": "Diary Entry of a US Marine Landi…"
         }
       ],
       "vocab": [
@@ -9050,7 +9090,7 @@
       },
       "prologue": "Haunted by crises in Cuba and Berlin, President John Kennedy sent thousands of military advisers to rescue an unpopular Saigon regime by 1962. Yet barbed-wire village relocations and religious crackdowns soon deepened rural anger, raising the stakes for Washington’s next fateful steps.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -9441,7 +9481,9 @@
           },
           "quote": "“The bombs shake the dirt floor of our clinic every night while we operate without painkillers on eighteen-year-old boys with shattered legs. Yet though helicopters hunt us over every ridge, our villagers still carry rice through darkness so the clinic stays open.”",
           "text": "“The bombs shake the dirt floor of our clinic every night while we operate without painkillers on eighteen-year-old boys with shattered legs. Yet though helicopters hunt us over every ridge, our villagers still carry rice through darkness so the clinic stays open.”",
-          "content": "“The bombs shake the dirt floor of our clinic every night while we operate without painkillers on eighteen-year-old boys with shattered legs. Yet though helicopters hunt us over every ridge, our villagers still carry rice through darkness so the clinic stays open.”"
+          "content": "“The bombs shake the dirt floor of our clinic every night while we operate without painkillers on eighteen-year-old boys with shattered legs. Yet though helicopters hunt us over every ridge, our villagers still carry rice through darkness so the clinic stays open.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_7_sB.mp3",
+          "studio_voice_label": "Diary of Hanoi Surgeon Dr Đặng T…"
         },
         {
           "id": "aqa_conflict_asia_l7_source_c",
@@ -9462,7 +9504,9 @@
           },
           "quote": "“Remember that peasants are our eyes and shield. Pay fairly for every grain of rice borrowed, treat elders politely, and repair bamboo fences broken during marches. Never fire inside a hamlet unless villagers are safe or victory is certain.”",
           "text": "“Remember that peasants are our eyes and shield. Pay fairly for every grain of rice borrowed, treat elders politely, and repair bamboo fences broken during marches. Never fire inside a hamlet unless villagers are safe or victory is certain.”",
-          "content": "“Remember that peasants are our eyes and shield. Pay fairly for every grain of rice borrowed, treat elders politely, and repair bamboo fences broken during marches. Never fire inside a hamlet unless villagers are safe or victory is certain.”"
+          "content": "“Remember that peasants are our eyes and shield. Pay fairly for every grain of rice borrowed, treat elders politely, and repair bamboo fences broken during marches. Never fire inside a hamlet unless villagers are safe or victory is certain.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_7_sC.mp3",
+          "studio_voice_label": "Vietcong Political Cadre Instruc…"
         },
         {
           "id": "aqa_conflict_asia_l7_source_d",
@@ -9505,7 +9549,9 @@
           },
           "quote": "“Our Search and Destroy operations and superior firepower are grinding the enemy down faster than Hanoi can replace them. We have reached the point where the end begins to come into view—there is light at the end of the tunnel.”",
           "text": "“Our Search and Destroy operations and superior firepower are grinding the enemy down faster than Hanoi can replace them. We have reached the point where the end begins to come into view—there is light at the end of the tunnel.”",
-          "content": "“Our Search and Destroy operations and superior firepower are grinding the enemy down faster than Hanoi can replace them. We have reached the point where the end begins to come into view—there is light at the end of the tunnel.”"
+          "content": "“Our Search and Destroy operations and superior firepower are grinding the enemy down faster than Hanoi can replace them. We have reached the point where the end begins to come into view—there is light at the end of the tunnel.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_7_sE.mp3",
+          "studio_voice_label": "Assessment by General William We…"
         }
       ],
       "vocab": [
@@ -10484,7 +10530,7 @@
       },
       "prologue": "From 1965, American helicopters, jet bombers, and heavy artillery poured into South Vietnam to crush a communist insurgency. Yet against invisible fighters in black pyjamas who vanished into village fields and deep underground tunnels, overwhelming industrial firepower struggled to find an enemy it could pin down.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -10840,7 +10886,9 @@
           },
           "quote": "“To say that we are close to victory today is to believe, in the face of the evidence, the optimists who have been wrong in the past… It seems now more certain than ever that the bloody experience of Vietnam is to end in a stalemate.”",
           "text": "“To say that we are close to victory today is to believe, in the face of the evidence, the optimists who have been wrong in the past… It seems now more certain than ever that the bloody experience of Vietnam is to end in a stalemate.”",
-          "content": "“To say that we are close to victory today is to believe, in the face of the evidence, the optimists who have been wrong in the past… It seems now more certain than ever that the bloody experience of Vietnam is to end in a stalemate.”"
+          "content": "“To say that we are close to victory today is to believe, in the face of the evidence, the optimists who have been wrong in the past… It seems now more certain than ever that the bloody experience of Vietnam is to end in a stalemate.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_8_sA.mp3",
+          "studio_voice_label": "CBS News Anchor Walter Cronkite’…"
         },
         {
           "id": "aqa_conflict_asia_l8_source_b",
@@ -10861,7 +10909,9 @@
           },
           "quote": "“We ran from our cooking fires believing the soldiers had come only to search houses. They drove everyone—grandmothers, mothers and toddlers—into the muddy ditch. When bullets erupted, my mother fell on top of me to shield me, and I lay silent under bodies until dusk.”",
           "text": "“We ran from our cooking fires believing the soldiers had come only to search houses. They drove everyone—grandmothers, mothers and toddlers—into the muddy ditch. When bullets erupted, my mother fell on top of me to shield me, and I lay silent under bodies until dusk.”",
-          "content": "“We ran from our cooking fires believing the soldiers had come only to search houses. They drove everyone—grandmothers, mothers and toddlers—into the muddy ditch. When bullets erupted, my mother fell on top of me to shield me, and I lay silent under bodies until dusk.”"
+          "content": "“We ran from our cooking fires believing the soldiers had come only to search houses. They drove everyone—grandmothers, mothers and toddlers—into the muddy ditch. When bullets erupted, my mother fell on top of me to shield me, and I lay silent under bodies until dusk.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_8_sB.mp3",
+          "studio_voice_label": "Testimony of Pham Thi Thuan"
         },
         {
           "id": "aqa_conflict_asia_l8_source_c",
@@ -10904,7 +10954,9 @@
           },
           "quote": "“When I saw a ditch choked with bleeding children and women and an officer firing at wounded survivors, I set my helicopter right down between my own countrymen and a bunker of civilians. I told my crew chief if any American shot at those villagers while we lifted them out, open fire on them.”",
           "text": "“When I saw a ditch choked with bleeding children and women and an officer firing at wounded survivors, I set my helicopter right down between my own countrymen and a bunker of civilians. I told my crew chief if any American shot at those villagers while we lifted them out, open fire on them.”",
-          "content": "“When I saw a ditch choked with bleeding children and women and an officer firing at wounded survivors, I set my helicopter right down between my own countrymen and a bunker of civilians. I told my crew chief if any American shot at those villagers while we lifted them out, open fire on them.”"
+          "content": "“When I saw a ditch choked with bleeding children and women and an officer firing at wounded survivors, I set my helicopter right down between my own countrymen and a bunker of civilians. I told my crew chief if any American shot at those villagers while we lifted them out, open fire on them.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_8_sD.mp3",
+          "studio_voice_label": "US Helicopter Pilot Warrant Offi…"
         },
         {
           "id": "aqa_conflict_asia_l8_source_e",
@@ -11918,7 +11970,7 @@
       },
       "prologue": "By late 1967, American commanders assured voters at home that victory in Vietnam was finally in sight. On 31 January 1968, seventy thousand communist fighters shattered that confidence overnight, launching shock attacks across more than a hundred towns and straight into the American Embassy.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -12302,7 +12354,9 @@
           },
           "quote": "“If, when the chips are down, the world’s most powerful nation acts like a pitiful, helpless giant, the forces of totalitarianism and anarchy will threaten free nations everywhere… We take this action not for the purpose of expanding the war into Cambodia, but for ending the war in Vietnam.”",
           "text": "“If, when the chips are down, the world’s most powerful nation acts like a pitiful, helpless giant, the forces of totalitarianism and anarchy will threaten free nations everywhere… We take this action not for the purpose of expanding the war into Cambodia, but for ending the war in Vietnam.”",
-          "content": "“If, when the chips are down, the world’s most powerful nation acts like a pitiful, helpless giant, the forces of totalitarianism and anarchy will threaten free nations everywhere… We take this action not for the purpose of expanding the war into Cambodia, but for ending the war in Vietnam.”"
+          "content": "“If, when the chips are down, the world’s most powerful nation acts like a pitiful, helpless giant, the forces of totalitarianism and anarchy will threaten free nations everywhere… We take this action not for the purpose of expanding the war into Cambodia, but for ending the war in Vietnam.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_9_sA.mp3",
+          "studio_voice_label": "President Nixon’s Speech Announc…"
         },
         {
           "id": "aqa_conflict_asia_l9_source_b",
@@ -12345,7 +12399,9 @@
           },
           "quote": "“We never saw an American soldier in our rice village, only tiny silver dots so high in the sky we heard nothing until the earth erupted and blew cattle and grandparents into craters. Soon black-clad Khmer Rouge recruits walked into terrified villages promising revenge.”",
           "text": "“We never saw an American soldier in our rice village, only tiny silver dots so high in the sky we heard nothing until the earth erupted and blew cattle and grandparents into craters. Soon black-clad Khmer Rouge recruits walked into terrified villages promising revenge.”",
-          "content": "“We never saw an American soldier in our rice village, only tiny silver dots so high in the sky we heard nothing until the earth erupted and blew cattle and grandparents into craters. Soon black-clad Khmer Rouge recruits walked into terrified villages promising revenge.”"
+          "content": "“We never saw an American soldier in our rice village, only tiny silver dots so high in the sky we heard nothing until the earth erupted and blew cattle and grandparents into craters. Soon black-clad Khmer Rouge recruits walked into terrified villages promising revenge.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_9_sC.mp3",
+          "studio_voice_label": "Recollection of Cambodian Villag…"
         },
         {
           "id": "aqa_conflict_asia_l9_source_d",
@@ -12366,7 +12422,9 @@
           },
           "quote": "“Without US ground troops beside us, North Vietnamese tanks and anti-aircraft guns cut our supply road quickly. Television crews filmed frightened ARVN soldiers clinging to US helicopter skids to escape Laos—proving our army was not yet ready to stand alone.”",
           "text": "“Without US ground troops beside us, North Vietnamese tanks and anti-aircraft guns cut our supply road quickly. Television crews filmed frightened ARVN soldiers clinging to US helicopter skids to escape Laos—proving our army was not yet ready to stand alone.”",
-          "content": "“Without US ground troops beside us, North Vietnamese tanks and anti-aircraft guns cut our supply road quickly. Television crews filmed frightened ARVN soldiers clinging to US helicopter skids to escape Laos—proving our army was not yet ready to stand alone.”"
+          "content": "“Without US ground troops beside us, North Vietnamese tanks and anti-aircraft guns cut our supply road quickly. Television crews filmed frightened ARVN soldiers clinging to US helicopter skids to escape Laos—proving our army was not yet ready to stand alone.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_9_sD.mp3",
+          "studio_voice_label": "South Vietnamese Officer’s Refle…"
         },
         {
           "id": "aqa_conflict_asia_l9_source_e",
@@ -13384,7 +13442,7 @@
       },
       "prologue": "Taking office in 1969, Richard Nixon vowed to bring half a million American troops home from Vietnam without suffering a humiliating defeat. Yet handing combat back to South Vietnamese forces while secretly widening operations across neighbouring borders exposed a dangerous contradiction at the heart of his strategy.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_9_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -14795,7 +14853,7 @@
       },
       "prologue": "Unlike earlier wars, journalists in Vietnam faced no military censorship and beamed burnt villages and wounded teenagers straight into American living rooms. As unequal conscription rules fell heaviest on working-class and Black families, television screens soon fuelled bitter unrest across universities, streets, and Congress.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_10_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -15165,7 +15223,9 @@
           "caption": "“It is the purpose of this joint resolution to fulfill the intent of the framers of the Constitution… and insure that the collective judgment of both the Congress and the President will apply to the introduction of United States Armed Forces into hostilities…”",
           "quote": "“It is the purpose of this joint resolution to fulfill the intent of the framers of the Constitution… and insure that the collective judgment of both the Congress and the President will apply to the introduction of United States Armed Forces into hostilities…”",
           "text": "“It is the purpose of this joint resolution to fulfill the intent of the framers of the Constitution… and insure that the collective judgment of both the Congress and the President will apply to the introduction of United States Armed Forces into hostilities…”",
-          "content": "“It is the purpose of this joint resolution to fulfill the intent of the framers of the Constitution… and insure that the collective judgment of both the Congress and the President will apply to the introduction of United States Armed Forces into hostilities…”"
+          "content": "“It is the purpose of this joint resolution to fulfill the intent of the framers of the Constitution… and insure that the collective judgment of both the Congress and the President will apply to the introduction of United States Armed Forces into hostilities…”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_11_sC.mp3",
+          "studio_voice_label": "The War Powers Resolution"
         },
         {
           "id": "aqa_conflict_asia_l11_source_d",
@@ -15208,7 +15268,9 @@
           },
           "quote": "“We heard Bing Crosby’s ‘White Christmas’ over US Armed Forces Radio—the secret signal to hurry towards roof pickup points. Waiting amid tear gas and panicked crowds outside the embassy wall, we clutched single bags as helicopters lifted us out to sea forever.”",
           "text": "“We heard Bing Crosby’s ‘White Christmas’ over US Armed Forces Radio—the secret signal to hurry towards roof pickup points. Waiting amid tear gas and panicked crowds outside the embassy wall, we clutched single bags as helicopters lifted us out to sea forever.”",
-          "content": "“We heard Bing Crosby’s ‘White Christmas’ over US Armed Forces Radio—the secret signal to hurry towards roof pickup points. Waiting amid tear gas and panicked crowds outside the embassy wall, we clutched single bags as helicopters lifted us out to sea forever.”"
+          "content": "“We heard Bing Crosby’s ‘White Christmas’ over US Armed Forces Radio—the secret signal to hurry towards roof pickup points. Waiting amid tear gas and panicked crowds outside the embassy wall, we clutched single bags as helicopters lifted us out to sea forever.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_11_sE.mp3",
+          "studio_voice_label": "Account of a South Vietnamese Te…"
         }
       ],
       "vocab": [
@@ -16204,7 +16266,7 @@
       },
       "prologue": "Signed in January 1973, the Paris Peace Accords allowed American troops and prisoners of war to return home after years of brutal fighting. Yet over a hundred thousand northern soldiers remained dug inside South Vietnam, leaving Saigon’s fragile government facing an uncertain future alone.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_11_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -16607,7 +16669,9 @@
           },
           "quote": "“We of the Kennedy and Johnson administrations acted according to what we thought were the principles of the Cold War… Yet we underestimated the power of nationalism to motivate a people to fight and die for their beliefs and values.”",
           "text": "“We of the Kennedy and Johnson administrations acted according to what we thought were the principles of the Cold War… Yet we underestimated the power of nationalism to motivate a people to fight and die for their beliefs and values.”",
-          "content": "“We of the Kennedy and Johnson administrations acted according to what we thought were the principles of the Cold War… Yet we underestimated the power of nationalism to motivate a people to fight and die for their beliefs and values.”"
+          "content": "“We of the Kennedy and Johnson administrations acted according to what we thought were the principles of the Cold War… Yet we underestimated the power of nationalism to motivate a people to fight and die for their beliefs and values.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_12_sB.mp3",
+          "studio_voice_label": "Former Defense Secretary Robert…"
         },
         {
           "id": "aqa_conflict_asia_l12_source_c",
@@ -16628,7 +16692,9 @@
           },
           "quote": "“American helicopters bombed us by day to destroy the Vietcong; Vietcong cadres taxed us by night to fight the Americans. In the middle stood the farmers whose ancestral rice paddies were poisoned, until surviving families fled across cities and oceans to survive.”",
           "text": "“American helicopters bombed us by day to destroy the Vietcong; Vietcong cadres taxed us by night to fight the Americans. In the middle stood the farmers whose ancestral rice paddies were poisoned, until surviving families fled across cities and oceans to survive.”",
-          "content": "“American helicopters bombed us by day to destroy the Vietcong; Vietcong cadres taxed us by night to fight the Americans. In the middle stood the farmers whose ancestral rice paddies were poisoned, until surviving families fled across cities and oceans to survive.”"
+          "content": "“American helicopters bombed us by day to destroy the Vietcong; Vietcong cadres taxed us by night to fight the Americans. In the middle stood the farmers whose ancestral rice paddies were poisoned, until surviving families fled across cities and oceans to survive.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_12_sC.mp3",
+          "studio_voice_label": "Testimony of Vietnamese Writer L…"
         },
         {
           "id": "aqa_conflict_asia_l12_source_d",
@@ -16671,7 +16737,9 @@
           },
           "quote": "“Today, America can regain the sense of pride that existed before Vietnam. But it cannot be achieved by re-fighting a war that is finished as far as America is concerned.”",
           "text": "“Today, America can regain the sense of pride that existed before Vietnam. But it cannot be achieved by re-fighting a war that is finished as far as America is concerned.”",
-          "content": "“Today, America can regain the sense of pride that existed before Vietnam. But it cannot be achieved by re-fighting a war that is finished as far as America is concerned.”"
+          "content": "“Today, America can regain the sense of pride that existed before Vietnam. But it cannot be achieved by re-fighting a war that is finished as far as America is concerned.”",
+          "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_12_sE.mp3",
+          "studio_voice_label": "President Gerald Ford’s Remarks…"
         }
       ],
       "vocab": [
@@ -17673,7 +17741,7 @@
       },
       "prologue": "In 1975, the world’s richest military superpower finally watched its thirty-year effort in Indochina end in Saigon’s fall. Weighing jungle guerrillas, Cold War aid, domestic protests, and flawed American tactics reveals why unmatched firepower could not secure lasting political victory.",
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_12_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
 }

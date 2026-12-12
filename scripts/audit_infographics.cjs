@@ -84,7 +84,7 @@ const units = [
   'maos_china',
 ];
 
-const AUDIO_PENDING_UNITS = new Set(['aqa_conflict_ww1', 'aqa_conflict_asia', 'aqa_power_people', 'aqa_migration_empires', 'maos_china']); // Deferred in .agents/tts_backlog.md (TTS-002, TTS-021, TTS-008, TTS-018, TTS-009)
+const AUDIO_PENDING_UNITS = new Set([]); // All 5 cleared on 12 Dec 2026 (TTS-002, TTS-021, TTS-008, TTS-018b, TTS-009)
 
 // Runtime matcher parity helper
 function getLessonInfographicsSyncLocal(unitId, lessonIdOrIndex) {

@@ -2206,7 +2206,7 @@ export default {
       "enquiryQuestion": "Why did Britain claim eastern Australia and declare the land ‘terra nullius’?",
       "banner_caption": "The 29 April 1770 landing of Lieutenant James Cook at Kamay (Botany Bay), painted by E. Phillips Fox (1902, National Gallery of Victoria): Armed marines advance up the shore as two Gweagal warriors raise spears in defence of Country.",
       "prologue_audio": "/audio/lessons/australia/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "causal_pie",
         "live_lab": true,
@@ -4256,7 +4256,7 @@ export default {
       "enquiryQuestion": "Whose story do we tell about the founding of the first British penal colony in Australia?",
       "banner_caption": "The 26 January 1788 arrival of the First Fleet at the entrance of Port Jackson (Sydney Heads), painted in watercolour by HMS Sirius officer Lieutenant William Bradley (Mitchell Library, State Library of New South Wales).",
       "prologue_audio": "/audio/lessons/australia/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -6160,7 +6160,7 @@ export default {
       "enquiryQuestion": "Was the colonisation of Australia a story of ‘amity and kindness’ or violent frontier resistance?",
       "banner_caption": "The Nepean-Hawkesbury River valley in Dharug Country (Joseph Lycett, Views in Australia, 1825, National Library of Australia): Fertile riverbanks cleared by armed colonists became a major flashpoint of the Sydney Basin Frontier Wars.",
       "prologue_audio": "/audio/lessons/australia/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "living_graph",
         "live_lab": true,
@@ -8229,7 +8229,7 @@ export default {
       "enquiryQuestion": "How did pastoral expansion and frontier conflict transform colonial Australia?",
       "banner_caption": "The River Nile, Van Diemen's Land, from Mr Glover's Farm (John Glover, 1837, National Gallery of Victoria): Painted shortly after Tasmanian Palawa clans were dispossessed of these ancestral hunting grounds during the Black War.",
       "prologue_audio": "/audio/lessons/australia/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "historiography_spectrum",
         "live_lab": true,
@@ -10133,7 +10133,7 @@ export default {
       "enquiryQuestion": "How did the 1851 Gold Rush and the Eureka Stockade transform Australian society and democracy?",
       "banner_caption": "The 3 December 1854 dawn assault on the Eureka Stockade at Ballarat (watercolour by eyewitness artist John Black Henderson, Mitchell Library, State Library of New South Wales).",
       "prologue_audio": "/audio/lessons/australia/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "weighing_pyramid",
         "live_lab": false,

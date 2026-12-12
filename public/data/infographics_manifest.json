@@ -12112,5 +12112,296 @@
         "⚡ Outcome (c. 1350–1500): A Multi-Centred World at 1500 — Great Zimbabwe • Songhai • Benin (1485) • Threshold of Year 8"
       ]
     }
+  ],
+  "age_of_revolutions": [
+    {
+      "unit": "age_of_revolutions",
+      "lessonId": "l1_fall_of_old_regime",
+      "slug": "age_of_revolutions_l01_visual_story_sheet",
+      "title": "Why did France explode into revolution in 1789? (1789)",
+      "topic": "Enquiry 01: Fall of the Old Regime (1789)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/age_of_revolutions/l01_b1_awakening_third_estate_1789.jpg",
+      "interactiveUrl": "/units/age_of_revolutions/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Pre-1789): Three Estates & Debt — 98% Taxed",
+        "Stage 2 (May 1789): Harvest Crisis & Estates-General — 2 vs 1 Vote",
+        "Stage 3 (20 June 1789): Tennis Court Oath — 20 June 1789",
+        "Stage 4 (Jul–Aug 1789): Bastille & Rights of Man — 14 July 1789",
+        "Stage 5 (5 Oct 1789): March on Versailles — 7,000 Marchers",
+        "Outcome (End 1789): A Shattered Old Order — 1789 Pivot"
+      ]
+    },
+    {
+      "unit": "age_of_revolutions",
+      "lessonId": "l2_liberty_equality_or_terror",
+      "slug": "age_of_revolutions_l02_visual_story_sheet",
+      "title": "Why did the French Revolution turn radical and violent? (1791–1794)",
+      "topic": "Enquiry 02: Liberty, Equality — or Terror? (1791–1794)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
+      "interactiveUrl": "/units/age_of_revolutions/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1791–1792): Royal Flight & War — June 1791",
+        "Stage 2 (Aug 1792–Jan 1793): A Republic Born — 21 Jan 1793",
+        "Stage 3 (1793): Terror Emergency Laws — 40,000+ Dead",
+        "Stage 4 (1793–1794): Marat & Guillotine — July 1794 End",
+        "Stage 5 (4 Feb 1794): 1794 Paris Abolition — 4 Feb 1794",
+        "Outcome (1794): Terror Ended, Freedoms Tested — Two Legacies"
+      ]
+    },
+    {
+      "unit": "age_of_revolutions",
+      "lessonId": "l3_napoleon_bonaparte",
+      "slug": "age_of_revolutions_l03_visual_story_sheet",
+      "title": "Was Napoleon the heir to the French Revolution or a new European tyrant? (1799–1815)",
+      "topic": "Enquiry 03: Napoleon Bonaparte (1799–1815)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/age_of_revolutions/l03_b1_coronation_napoleon_david.jpg",
+      "interactiveUrl": "/units/age_of_revolutions/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1799–1804): Coup & Self-Coronation — 2 Dec 1804",
+        "Stage 2 (1802–1804): Code Civil & 1802 Rollback — Code Civil 1804",
+        "Stage 3 (1805–1808): Trafalgar & Spain 1808 — 1808 Spain",
+        "Stage 4 (1812): Retreat from Moscow — 500k+ Lost",
+        "Stage 5 (18 June 1815): Waterloo & Legacy — 18 June 1815",
+        "Outcome (1815): A Divided European Legacy — 1815 Legacy"
+      ]
+    },
+    {
+      "unit": "age_of_revolutions",
+      "lessonId": "l4_revolution_abroad_reform_home",
+      "slug": "age_of_revolutions_l04_visual_story_sheet",
+      "title": "Why did revolutions shake Europe (1830 & 1848) while Britain chose gradual reform? (1792–1848)",
+      "topic": "Enquiry 04: Revolution Abroad, Reform at Home (1792–1848)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/age_of_revolutions/l04_b1_delacroix_liberty_1830.jpg",
+      "interactiveUrl": "/units/age_of_revolutions/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1792–1830): Wollstonecraft & 1830 — 28 July 1830",
+        "Stage 2 (1819–1832): Peterloo & 1832 Act — 1832 \"Male Person\"",
+        "Stage 3 (1838–1848): Chartism & Women’s Unions — 100+ Women’s Unions",
+        "Stage 4 (1848): 1848 European Revolts — 50+ Countries Shaken",
+        "Stage 5 (1832–1884): Britain’s Gradual Path — 1832 → 1884",
+        "Outcome (1848): Two Paths Diverge — Barricade vs Bill"
+      ]
+    },
+    {
+      "unit": "age_of_revolutions",
+      "lessonId": "l5_petitions_to_deeds_not_words",
+      "slug": "age_of_revolutions_l05_visual_story_sheet",
+      "title": "Why did the Votes for Women movement split into Suffragists and Suffragettes? (1866–1910)",
+      "topic": "Enquiry 05: Petitions to “Deeds, Not Words” (1866–1910)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/age_of_revolutions/l05_banner_womens_sunday_1908.jpg",
+      "interactiveUrl": "/units/age_of_revolutions/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1866–1896): Mill, Becker & Local Votes — 1866–1896 Wait",
+        "Stage 2 (1897): Fawcett & NUWSS (1897) — 50,000+ Members",
+        "Stage 3 (1903–1905): WSPU & Annie Kenney — 1903 WSPU Split",
+        "Stage 4 (1908–1909): Women’s Sunday & Duleep Singh — 500k Hyde Park",
+        "Stage 5 (18 Nov 1910): Black Friday (1910) — 18 Nov 1910",
+        "Outcome (1910): Two Rival Tactics Locked In — Split Tactics"
+      ]
+    },
+    {
+      "unit": "age_of_revolutions",
+      "lessonId": "l6_militancy_martyrdom_backlash",
+      "slug": "age_of_revolutions_l06_visual_story_sheet",
+      "title": "Did Suffragette militancy help or harm the fight for the vote? (1909–1914)",
+      "topic": "Enquiry 06: Militancy, Martyrdom & Backlash (1909–1914)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
+      "interactiveUrl": "/units/age_of_revolutions/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1911–1913): Census Boycott & Militancy — April 1911",
+        "Stage 2 (1909–1913): Hunger Strikes & Force-Feeding — 1909–1913 Jails",
+        "Stage 3 (April 1913): Cat and Mouse Act (1913) — April 1913 Act",
+        "Stage 4 (4 June 1913): Emily Davison (1913) — 4 June 1913",
+        "Stage 5 (1912–1914): Backlash & The 1914 Impasse — 1914 Deadlock",
+        "Outcome (July 1914): Stalemate in Summer 1914 — 0 National Votes"
+      ]
+    },
+    {
+      "unit": "age_of_revolutions",
+      "lessonId": "l7_war_1918_and_equal_vote",
+      "slug": "age_of_revolutions_l07_visual_story_sheet",
+      "title": "Why did women win partial votes in 1918 before gaining equal votes in 1928? (1914–1928)",
+      "topic": "Enquiry 07: War, 1918 & the Ten-Year Wait (1914–1928)",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
+      "interactiveUrl": "/units/age_of_revolutions/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1914–1917): Wartime Truce & Munitions — 900k+ Workers",
+        "Stage 2 (1916–1917): Sylvia & Soldiers’ Franchise — 1917 Pivot",
+        "Stage 3 (6 Feb 1918): The Partial 1918 Victory — 8.4m Women (Age 30+)",
+        "Stage 4 (1919–1927): Astor & Ten-Year Wait — 1919 First Seated MP",
+        "Stage 5 (2 July 1928): Equal Franchise Act (1928) — 2 July 1928",
+        "Outcome (2 July 1928): Equal Citizenship Won (1928) — Equal at 21"
+      ]
+    }
+  ],
+  "us_civil_rights": [
+    {
+      "unit": "us_civil_rights",
+      "lessonId": "l1_jim_crow_brown_till",
+      "slug": "us_civil_rights_l01_visual_story_sheet",
+      "title": "Why was segregation so hard to break, and why did 1954–55 spark mass anger? (1954–1955)",
+      "topic": "Enquiry 1: Jim Crow, Brown v. Board and Emmett Till (1954–1955)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/usa/kt1/usa_l01_b1_colored_water_cooler_oklahoma_1939.jpg",
+      "interactiveUrl": "/units/us_civil_rights/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (c. 1954): Jim Crow & Everyday Fear — 17 STATES",
+        "Stage 2 (17 May 1954): Brown v. Board Ruling — 9–0 VOTE",
+        "Stage 3 (1954–1956): White Resistance Rises — 101 SIGNERS",
+        "Stage 4 (Aug–Sept 1955): Murder of Emmett Till — 67 MINS",
+        "Stage 5 (Late 1955): Anger Sparks a Movement — MASS ANGER",
+        "Verdict (Late 1955): Why 1954–1955 Ignited Mass Protest — TURNING POINT"
+      ]
+    },
+    {
+      "unit": "us_civil_rights",
+      "lessonId": "l2_montgomery_little_rock",
+      "slug": "us_civil_rights_l02_visual_story_sheet",
+      "title": "How did a city bus boycott and nine teenagers force Washington to intervene? (1955–1957)",
+      "topic": "Enquiry 2: Montgomery and the Little Rock Nine (1955–1957)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/units/usa/assets/sources/rosa-parks-bus-1956.jpg",
+      "interactiveUrl": "/units/us_civil_rights/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1–4 Dec 1955): Rosa Parks & WPC Flyers — 52,000 FLYERS",
+        "Stage 2 (Dec 1955–Dec 1956): 381-Day Bus Boycott — 381 DAYS",
+        "Stage 3 (2–4 Sept 1957): Governor Blocks Central High — 9 STUDENTS",
+        "Stage 4 (24–25 Sept 1957): 101st Airborne Intervention — 1,000 TROOPS",
+        "Stage 5 (1957–1958): Cost & Lesson of 1957 — CIVIC PRESSURE",
+        "Verdict (1955–1957): Local Pressure Forced Washington’s Hand — 2 LEVERS"
+      ]
+    },
+    {
+      "unit": "us_civil_rights",
+      "lessonId": "l3_sit_ins_freedom_rides",
+      "slug": "us_civil_rights_l03_visual_story_sheet",
+      "title": "Why did students and young activists transform the pace of civil rights protest? (1960–1961)",
+      "topic": "Enquiry 3: Sit-Ins and Freedom Rides (1960–1961)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+      "interactiveUrl": "/units/us_civil_rights/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Feb–May 1960): Greensboro & Nashville Sit-Ins — 55 CITIES",
+        "Stage 2 (15–17 Apr 1960): Ella Baker & SNCC — EASTER 1960",
+        "Stage 3 (4–14 May 1961): Freedom Rides & Anniston — 14 MAY 1961",
+        "Stage 4 (May–Aug 1961): Diane Nash & Parchman — 300+ JAILED",
+        "Stage 5 (Sept–Nov 1961): ICC Ban & Youth Pace — 1 NOV 1961",
+        "Verdict (1960–1961): Youth Direct Action Forced Federal Enforcement — 1 NOV 1961"
+      ]
+    },
+    {
+      "unit": "us_civil_rights",
+      "lessonId": "l4_birmingham_march_washington",
+      "slug": "us_civil_rights_l04_visual_story_sheet",
+      "title": "How did children, television, and 250,000 marchers force a federal Civil Rights Bill? (1963)",
+      "topic": "Enquiry 4: Birmingham and the March on Washington (1963)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+      "interactiveUrl": "/units/us_civil_rights/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Apr 1963): Project C & Jail Letter — 18 BOMBS",
+        "Stage 2 (2–7 May 1963): Children’s Crusade on TV — 1,000+ JAILED",
+        "Stage 3 (11–12 June 1963): JFK’s Civil Rights Bill — 11 JUNE 1963",
+        "Stage 4 (28 Aug 1963): March on Washington — 250,000 PEOPLE",
+        "Stage 5 (Sept 1963–July 1964): 1963 Tragedy & 1964 Law — 2 JULY 1964",
+        "Verdict (2 July 1964): 1963 Crisis Won the 1964 Civil Rights Act — 2 JULY 1964"
+      ]
+    },
+    {
+      "unit": "us_civil_rights",
+      "lessonId": "l5_selma_voting_rights",
+      "slug": "us_civil_rights_l05_visual_story_sheet",
+      "title": "Why was winning the vote even harder than passing the 1964 Civil Rights Act? (1964–1965)",
+      "topic": "Enquiry 5: Freedom Summer, Selma and the Vote (1964–1965)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
+      "interactiveUrl": "/units/us_civil_rights/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Summer 1964): Mississippi Voter Lockout — 6.7% VOTED",
+        "Stage 2 (June–Aug 1964): Freedom Summer & Hamer — 1,000 VOLUNTEERS",
+        "Stage 3 (Jan–7 Mar 1965): Selma & Bloody Sunday — 7 MARCH 1965",
+        "Stage 4 (9–25 Mar 1965): March to Montgomery — 54 MILES",
+        "Stage 5 (Aug 1965–1966): 1965 Voting Rights Act — 250,000 NEW VOTERS",
+        "Verdict (1965–1966): Selma Won the Ballot—Yet Poverty Remained — 250,000 VOTERS"
+      ]
+    },
+    {
+      "unit": "us_civil_rights",
+      "lessonId": "l6_malcolm_x_black_power",
+      "slug": "us_civil_rights_l06_visual_story_sheet",
+      "title": "Why did many Black Americans challenge non-violence after 1965? (1964–1968)",
+      "topic": "Enquiry 6: Malcolm X, Black Power and the North (1964–1968)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/usa/kt2/usa_l2_4_b1_chicago_west_side_housing_nara.jpg",
+      "interactiveUrl": "/units/us_civil_rights/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1964–Feb 1965): Malcolm X’s Challenge — APRIL 1964",
+        "Stage 2 (1965–1967): Watts & Detroit Riots — 150+ CITIES",
+        "Stage 3 (June 1966): Carmichael & Black Power — JUNE 1966",
+        "Stage 4 (1966–1968): The Black Panthers — 10-POINT PLAN",
+        "Stage 5 (4–11 Apr 1968): Memphis & April 1968 — 4 APRIL 1968",
+        "Verdict (1965–1968): Northern Reality Forced a Second Protest Wave — 1968 ACT"
+      ]
+    },
+    {
+      "unit": "us_civil_rights",
+      "lessonId": "l7_global_protest_bristol_mexico",
+      "slug": "us_civil_rights_l07_visual_story_sheet",
+      "title": "How far did US Civil Rights inspire—and connect with—protest beyond America? (1963–1968)",
+      "topic": "Enquiry 7: Global Protest — Bristol, Britain and Mexico City (1963–1968)",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
+      "interactiveUrl": "/units/us_civil_rights/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1948–1962): Britain’s Colour Bar — 1958–1959",
+        "Stage 2 (Apr–28 Aug 1963): Bristol Bus Boycott — 28 AUG 1963",
+        "Stage 3 (1965–1968): UK Race Relations Acts — 1965 & 1968 ACTS",
+        "Stage 4 (1965 & 1968): Smethwick & Mexico 1968 — 16 OCT 1968",
+        "Stage 5 (1963–1968): US Links vs Local Agency — TWO-WAY LINK",
+        "Verdict (1963–1968): A Two-Way Global Civil Rights Exchange — GLOBAL ECHO"
+      ]
+    }
   ]
 }

@@ -24,6 +24,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'industrialisation_and_empire',
   'australia',
   'post_war_britain',
+  'us_civil_rights',
   'great_war',
   'great_war_part2',
   'interwar_ww2',
@@ -63,7 +64,14 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'aqa_cold_war',
   'aqa_america_opportunity',
   'aqa_norman_england',
+  'aqa_elizabethan_england',
+  'aqa_health_people',
+  'aqa_conflict_ww1',
+  'aqa_conflict_asia',
+  'aqa_power_people',
+  'aqa_migration_empires',
   'russia_soviet_union',
+  'age_of_revolutions',
   'masterpiece_gallery',
 ]);
 
@@ -88,6 +96,7 @@ export const UNITS_WITH_OVERTURES = new Set([
   'anglo_saxon_norman',
   'eee',
   'aqa_norman_england',
+  'aqa_conflict_asia',
   'russia_soviet_union',
 ]);
 

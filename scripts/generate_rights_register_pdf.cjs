@@ -1930,6 +1930,8 @@ async function renderRegister() {
     'aqa_migration_empires',
     'interwar_ww2',
     'medieval_world_connected',
+    'age_of_revolutions',
+    'us_civil_rights',
   ]) {
     if (db.units && db.units[extraUnitId]) {
       console.log(`🖨️ Rendering Standalone ${extraUnitId} Unit Source Bibliography...`);

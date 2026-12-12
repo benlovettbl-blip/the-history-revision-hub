@@ -165,7 +165,7 @@ async function compileOne(browser, unitId, variantKind, opts, catalogUrls) {
   }
 
   const catalogUrls = await loadCatalogHtmlUrls();
-  const manifest = readManifest();
+  const updatedCompanions = {};
   const browser = await puppeteer.launch({ headless: 'new', executablePath: resolveChromePath(), args: ['--no-sandbox', '--disable-setuid-sandbox', '--font-render-hinting=none'] });
   const failures = [];
   const rows = [];
@@ -184,7 +184,7 @@ async function compileOne(browser, unitId, variantKind, opts, catalogUrls) {
               `✅ ${label} ${String(result.pages).padStart(2)}p + AK ${String(result.akPages).padStart(2)}p · ${String(built.totalQuestions).padStart(3)} Qs · ${built.sets.length}L · min Q ${result.minQuestionPt}pt · min A ${result.minAnswerPt}pt · fit L${result.maxLevel} · ${(result.bytes / 1024 / 1024).toFixed(2)} MB · ${((Date.now() - t0) / 1000).toFixed(1)}s`,
             );
             if (!opts.dry) {
-              manifest.companions[built.outName] = {
+              updatedCompanions[built.outName] = {
                 unit: unitId,
                 variant: v,
                 stage: built.meta.stage,
@@ -220,10 +220,33 @@ async function compileOne(browser, unitId, variantKind, opts, catalogUrls) {
   }
 
   if (!opts.dry) {
+    const manifest = readManifest();
     manifest.engine = 'scripts/lib/retrieval_companion_engine.cjs';
     manifest.generatedAt = new Date().toISOString();
+    Object.assign(manifest.companions, updatedCompanions);
     manifest.companions = Object.fromEntries(Object.entries(manifest.companions).sort(([a], [b]) => a.localeCompare(b)));
-    fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+    const payload = JSON.stringify(manifest, null, 2) + '\n';
+    const tmp = `${MANIFEST}.tmp.${process.pid}`;
+    const waitBuf = new Int32Array(new SharedArrayBuffer(4));
+    try {
+      fs.writeFileSync(tmp, payload, 'utf8');
+      let lastErr = null;
+      for (let attempt = 0; attempt < 8; attempt++) {
+        try {
+          fs.renameSync(tmp, MANIFEST);
+          lastErr = null;
+          break;
+        } catch (err) {
+          lastErr = err;
+          if (!['EBUSY', 'EPERM', 'UNKNOWN', 'EACCES'].includes(err.code) || attempt === 7) throw err;
+          Atomics.wait(waitBuf, 0, 0, 300);
+        }
+      }
+      if (lastErr) throw lastErr;
+    } catch (err) {
+      try { if (fs.existsSync(tmp)) fs.unlinkSync(tmp); } catch (_) {}
+      throw err;
+    }
   }
 
   console.log(`\n${rows.length} compiled · ${failures.length} failed`);

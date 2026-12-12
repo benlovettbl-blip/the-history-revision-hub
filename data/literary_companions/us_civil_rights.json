@@ -1,0 +1,723 @@
+[
+  {
+    "lesson_index": 0,
+    "lesson_id": "lesson_1",
+    "lesson_label": "Enquiry 1",
+    "short_tab_title": "1. Mamie Till-Mobley",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "eyewitness_testimony",
+    "source_type_label": "Eyewitness Testimony & Funeral Record (1955)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "\"Let the People See What They Did\": Mamie Till-Mobley’s Open-Casket Stand (1955)",
+    "author": "Mamie Till-Mobley (Chicago Funeral Record & Oral Testimony, September 1955)",
+    "provenance_note": "Adapted for oral reading from Mamie Till-Mobley’s recorded memories and September 1955 Chicago funeral records following the lynching of fourteen-year-old Emmett Till in Mississippi.",
+    "author_context": "In August 1955, fourteen-year-old Emmett Till travelled from Chicago to visit his great-uncle Mose Wright in Money, Mississippi. After a white shopkeeper’s wife accused him of whistling, two armed white men abducted and murdered him. Despite state pressure to seal the coffin quickly, Emmett’s mother, Mamie Till-Mobley, demanded a public open-casket funeral at Roberts Temple Church in Chicago.",
+    "cover_image": "/images/usa/kt1/usa_l04_b1_mamie_till_funeral_burr_oak_1955.jpg",
+    "cover_caption": "Mamie Till Bradley supported by mourners outside Emmett Till’s funeral service in Chicago, September 1955 (Public Domain archive).",
+    "vocabVault": [
+      {
+        "term": "Mamie Till-Mobley",
+        "pronunciation": "MAY-mee TIL MOB-lee",
+        "def": "Chicago mother whose decision to hold an open-casket funeral in September 1955 forced America to confront racist lynching."
+      },
+      {
+        "term": "Jim Crow Laws",
+        "pronunciation": "JIM KROH",
+        "def": "State and local laws in the American South that separated Black and white citizens in schools, buses, and courts."
+      },
+      {
+        "term": "Jet Magazine",
+        "pronunciation": "JET mag-uh-ZEEN",
+        "def": "Widely read African American news weekly that printed unretouched photographs from Emmett Till’s Chicago funeral."
+      },
+      {
+        "term": "All-White Jury",
+        "pronunciation": "JOO-ree",
+        "def": "Court jury chosen only from white registered voters, which freed Emmett Till’s killers in September 1955 despite Mose Wright’s testimony."
+      }
+    ],
+    "extract": "When the pine crate arrived at Chicago’s railway station in September 1955, police orders were clear. State officials in Mississippi had padlocked the coffin and instructed the undertaker never to break the seal. Mamie Till-Mobley stood beside the wooden box and shook her head.\n\n\"Open it,\" she told the funeral director. Friends begged her to spare herself the sight of what two white men had done to fourteen-year-old Emmett in Mississippi. Mamie knew the pain would break her heart, yet she refused to hide the truth behind closed boards.\n\nShe looked for a long time at her only child’s battered face, then made one of the bravest decisions of the twentieth century. \"I want the world to see what they did to my baby,\" she said. \"There is no way I can describe this. People have to see it with their own eyes.\"\n\nFor four days at Roberts Temple Church in Chicago, over fifty thousand people filed past the open casket in tearful silence. Teenagers, mothers, and veterans wept, fainted, and clutched one another outside on the pavement. When <em>Jet</em> magazine printed the photographs, millions across the nation could no longer look away.\n\nWeeks later, an all-white jury in Mississippi freed Emmett’s killers in just sixty-seven minutes. Yet Mamie Till-Mobley’s grief had lit a spark. Months after she opened that casket, Rosa Parks later remembered thinking of Emmett Till the afternoon she refused to surrender her bus seat.",
+    "parent_discussion": [
+      {
+        "question": "What did Mississippi officials order on the pine crate arriving in Chicago in September 1955, and why did Mamie Till-Mobley tell the funeral director to open it?",
+        "answer": "They padlocked the coffin and ordered it never to be opened; Mamie insisted on opening it so the whole world could see with their own eyes what had been done to fourteen-year-old Emmett."
+      },
+      {
+        "question": "How did ordinary visitors at Roberts Temple Church and readers of Jet magazine respond to seeing Emmett’s open casket?",
+        "answer": "Over fifty thousand people filed past in tearful silence for four days, weeping and comforting one another, while millions more saw the printed photographs in Jet magazine and could no longer ignore Jim Crow violence."
+      },
+      {
+        "question": "Even though an all-white jury freed the killers in sixty-seven minutes, how did Mamie’s courage echo into Montgomery months later?",
+        "answer": "Rosa Parks later said she thought of Emmett Till the afternoon she refused to give up her bus seat, showing how Mamie’s stand inspired others to fight back."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What had Mississippi officials done to Emmett Till’s coffin before it reached Chicago in September 1955?",
+        "options": [
+          "They left it open at the railway station",
+          "They padlocked it and instructed the undertaker never to break the seal",
+          "They sent it straight to Jet magazine",
+          "They buried it in Mississippi first"
+        ],
+        "correctIndex": 1,
+        "feedback": "Mississippi officials padlocked the pine crate and ordered it kept sealed so the murder would not shock the public."
+      },
+      {
+        "question": "How long did the all-white jury in Mississippi take to free Emmett Till’s killers?",
+        "options": [
+          "Four full days",
+          "Six months",
+          "Just sixty-seven minutes",
+          "Ten days"
+        ],
+        "correctIndex": 2,
+        "feedback": "The all-white jury acquitted both men in sixty-seven minutes, sharpening Black Americans’ anger at Southern courts."
+      },
+      {
+        "question": "Who later remembered thinking of Emmett Till on the day she refused to give up her bus seat?",
+        "options": [
+          "Mose Wright",
+          "The funeral director",
+          "Rosa Parks",
+          "The editor of Jet"
+        ],
+        "correctIndex": 2,
+        "feedback": "Rosa Parks recalled Emmett Till when she refused to move to the back of a Montgomery bus in December 1955."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did Mamie Till-Mobley insist on an open-casket funeral in September 1955 despite officials padlocking the coffin?",
+      "answer": "She wanted the world to see the truth with its own eyes, prompting fifty thousand mourners in Chicago and millions reading Jet magazine to confront racist violence—and inspiring Rosa Parks months later."
+    },
+    "hinge_question": "<strong>Think:</strong> Why did Mississippi officials padlock Emmett Till’s coffin before sending it north?<br><br><strong>Pair:</strong> Why was <em>Jet</em> magazine’s decision to print the funeral photograph so important for Black families across America?<br><br><strong>Share:</strong> How did Mamie Till-Mobley turn private grief into public pressure for change?",
+    "questions": [
+      "What did Mamie Till-Mobley demand when Emmett’s padlocked coffin arrived in Chicago?",
+      "How many people filed past the open casket at Roberts Temple Church?",
+      "How did Rosa Parks later connect her own protest to Emmett Till?"
+    ],
+    "audio_file": "/audio/reading/us_civil_rights/r0.mp3",
+    "studio_audio": "/audio/reading/us_civil_rights/r0.mp3",
+    "studio_voice_label": "British Female Historian · Eyewitness Story"
+  },
+  {
+    "lesson_index": 1,
+    "lesson_id": "lesson_2",
+    "lesson_label": "Enquiry 2",
+    "short_tab_title": "2. Montgomery & Little Rock",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "micro_history",
+    "source_type_label": "True Historical Story (Alabama & Arkansas, 1955–1957)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "\"Walk Together, Children\": Jo Ann Robinson’s Leaflets and Elizabeth Eckford’s Walk (1955–1957)",
+    "author": "HistoryStep (True Historical Story • Montgomery & Little Rock Archive Records)",
+    "provenance_note": "Original true micro-history grounded in Jo Ann Robinson’s 1955 Women’s Political Council records and Elizabeth Eckford’s September 1957 school desegregation ordeal in Little Rock, Arkansas.",
+    "author_context": "Before the Montgomery Bus Boycott began, Black women teachers led by Jo Ann Robinson spent months planning a boycott whenever the next arrest occurred. Two years later in Little Rock, Arkansas, nine Black teenagers braved screaming crowds to test the Supreme Court’s ruling on integrated schools—eventually needing the US 101st Airborne Division to escort them inside.",
+    "cover_image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+    "cover_caption": "Soldiers of the US 101st Airborne Division escorting Little Rock Nine students outside Central High School, September 1957 (US National Archives).",
+    "vocabVault": [
+      {
+        "term": "Jo Ann Robinson",
+        "pronunciation": "joh AN ROB-in-sun",
+        "def": "English professor and leader of the Women’s Political Council who printed over 35,000 Montgomery boycott flyers overnight."
+      },
+      {
+        "term": "Elizabeth Eckford",
+        "pronunciation": "ih-LIZ-uh-beth EK-ford",
+        "def": "Fifteen-year-old Little Rock Nine pupil who walked alone past a hostile crowd on 4 September 1957."
+      },
+      {
+        "term": "101st Airborne Division",
+        "pronunciation": "wun HUN-dred furst AIR-born",
+        "def": "Elite US Army paratroopers sent by President Eisenhower in 1957 to protect the nine Black students at Central High."
+      },
+      {
+        "term": "Boycott",
+        "pronunciation": "BOY-kot",
+        "def": "Refusing to buy a service or ride a company’s buses in peaceful protest to force unfair rules to change."
+      }
+    ],
+    "extract": "On Thursday night, 1 December 1955, English professor Jo Ann Robinson slipped quietly into a dark basement room at Alabama State College. Police had just arrested Rosa Parks on a Montgomery bus. While the city slept, Robinson and two trusted students fired up a humming mimeograph machine.\n\nSheet by inked sheet, they rolled out over thirty-five thousand leaflets calling on Black citizens to stay off every bus on Monday morning. Before dawn, volunteers tucked bundles beneath church doors and barbershop mats. For 381 days, maids and builders walked miles in rain and frost—or climbed into organised church carpools—until Montgomery’s buses nearly went broke and judges ended segregated seating.\n\nTwo autumns later, another quiet teenager showed the same iron nerve in Little Rock, Arkansas. On 4 September 1957, fifteen-year-old Elizabeth Eckford ironed her crisp black-and-white skirt and walked to Central High School.\n\nNobody had reached Elizabeth’s phone to tell her the other eight Black students were arriving together with ministers. Stepping off the bus alone, she walked calmly into a wall of jeering white faces and National Guard bayonets blocking the gate. She sat silently on a bus bench until a kind white journalist and bystander shielded her onto a bus.\n\nWeeks later, after television cameras beamed that cruelty around the world, President Eisenhower ordered the US 101st Airborne Division to Little Rock. Flanked by paratroopers, nine teenagers finally climbed the front steps of Central High.",
+    "parent_discussion": [
+      {
+        "question": "How did Jo Ann Robinson and two students turn Rosa Parks’s arrest into a citywide Montgomery boycott before dawn?",
+        "answer": "Working overnight on a college mimeograph machine, they printed over thirty-five thousand leaflets and delivered bundles to churches and barbershops before morning."
+      },
+      {
+        "question": "Why did fifteen-year-old Elizabeth Eckford end up walking into Central High School alone on 4 September 1957?",
+        "answer": "Nobody had reached her family’s phone to tell her that the other eight students were arriving together with ministers, leaving her to face the hostile crowd and bayonets by herself."
+      },
+      {
+        "question": "What finally forced open the doors of Central High School for all nine Black teenagers later that September?",
+        "answer": "After television cameras showed the hostility around the world, President Eisenhower sent the US 101st Airborne Division paratroopers to protect and escort the nine students inside."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Roughly how many boycott leaflets did Jo Ann Robinson and her students print on the night of 1 December 1955?",
+        "options": [
+          "Three hundred",
+          "Over thirty-five thousand",
+          "One thousand",
+          "One hundred thousand"
+        ],
+        "correctIndex": 1,
+        "feedback": "Robinson and two students worked through the night to roll out more than 35,000 mimeographed leaflets across Montgomery."
+      },
+      {
+        "question": "How long did Black residents keep up the Montgomery Bus Boycott through walks and church carpools?",
+        "options": [
+          "Thirty days",
+          "Six months",
+          "381 days",
+          "Two weeks"
+        ],
+        "correctIndex": 2,
+        "feedback": "Montgomery’s Black community sustained the boycott for 381 days until a Supreme Court ruling integrated the buses."
+      },
+      {
+        "question": "Which US military force did President Eisenhower send to escort the Little Rock Nine into Central High in 1957?",
+        "options": [
+          "The US Coast Guard",
+          "The Arkansas National Guard",
+          "The US 101st Airborne Division",
+          "Local Montgomery police"
+        ],
+        "correctIndex": 2,
+        "feedback": "Eisenhower sent elite paratroopers of the US 101st Airborne Division after Arkansas guardsmen had blocked the teenagers."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What do Jo Ann Robinson’s 35,000 leaflets (1955) and Elizabeth Eckford’s walk at Little Rock (1957) show about how ordinary people broke segregation?",
+      "answer": "Careful secret organising—35,000 flyers and carpools—kept Montgomery’s boycott alive for 381 days, while teenagers’ calm courage on TV forced President Eisenhower to send the 101st Airborne to Central High."
+    },
+    "hinge_question": "<strong>Think:</strong> Why did Jo Ann Robinson’s rapid overnight printing matter so much between Thursday night and Monday morning?<br><br><strong>Pair:</strong> Compare walking peacefully in 381-day carpools with Elizabeth Eckford’s calm silence at Central High—what gave both tactics power?<br><br><strong>Share:</strong> Why did global television coverage force President Eisenhower to intervene in Little Rock?",
+    "questions": [
+      "What did Jo Ann Robinson print and distribute before dawn in Montgomery?",
+      "Why did Elizabeth Eckford face the Little Rock crowd alone on 4 September 1957?",
+      "How did the nine Black teenagers eventually enter Central High School?"
+    ],
+    "audio_file": "/audio/reading/us_civil_rights/r1.mp3",
+    "studio_audio": "/audio/reading/us_civil_rights/r1.mp3",
+    "studio_voice_label": "British Female Historian · Storied History"
+  },
+  {
+    "lesson_index": 2,
+    "lesson_id": "lesson_3",
+    "lesson_label": "Enquiry 3",
+    "short_tab_title": "3. Greensboro & Diane Nash",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "micro_history",
+    "source_type_label": "True Historical Story (Greensboro & Nashville, 1960–1961)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "\"Four Seats at Woolworth’s\": The Greensboro Students and Diane Nash’s Freedom Rides (1960–1961)",
+    "author": "HistoryStep (True Historical Story • Greensboro & SNCC Records)",
+    "provenance_note": "Original true micro-history based on the 1 February 1960 Greensboro Woolworth’s sit-in and Diane Nash’s May 1961 decision to continue the Freedom Rides after Anniston and Birmingham.",
+    "author_context": "By 1960, young Black college students grew impatient with slow court appeals. When four freshmen took seats at a segregated Greensboro Woolworth’s lunch counter, non-violent direct action spread across the South—led by organisers like Diane Nash and the new Student Nonviolent Coordinating Committee (SNCC).",
+    "cover_image": "/units/usa/assets/sources/greensboro_four_1960.jpg",
+    "cover_caption": "North Carolina A&T freshmen Joseph McNeil, Franklin McCain, Ezell Blair Jr., and David Richmond leaving Woolworth’s in Greensboro, February 1960.",
+    "vocabVault": [
+      {
+        "term": "Sit-In",
+        "pronunciation": "SIT-in",
+        "def": "Peaceful direct-action protest where students sat politely at segregated lunch counters and refused to leave until served."
+      },
+      {
+        "term": "SNCC",
+        "pronunciation": "SNIK",
+        "def": "Student Nonviolent Coordinating Committee, formed in 1960 to unite student campaigners across the South."
+      },
+      {
+        "term": "Diane Nash",
+        "pronunciation": "dye-AN NASH",
+        "def": "Nashville student leader who kept the 1961 Freedom Rides rolling after buses were firebombed in Alabama."
+      },
+      {
+        "term": "Freedom Rides (1961)",
+        "pronunciation": "FREE-dum RYDZE",
+        "def": "Bus journeys by mixed-race volunteers testing whether Southern states obeyed federal rulings banning segregated waiting rooms."
+      }
+    ],
+    "extract": "At half past four on Monday, 1 February 1960, four seventeen-year-old freshmen walked into F. W. Woolworth’s store in Greensboro, North Carolina. Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond wore sharp coats and ties. First they bought toothpaste and school notebooks, keeping their paper receipts safely in their pockets.\n\nThen the four young men walked across to the long L-shaped lunch counter, sat on empty stools, and ordered coffee and doughnuts. \"We don’t serve Negroes here,\" the waitress snapped. Still clutching their store receipts, Franklin McCain asked politely why their money was good enough at the notebook counter, yet not for coffee three paces away.\n\nThey stayed silently in their seats until closing time. The next morning, twenty-five students returned. Within weeks, thousands of teenagers in fifty-five cities were launching sit-ins at lunch counters, libraries, and beaches, forming a bold new student network called SNCC.\n\nOne year later, in May 1961, segregationist mobs tried to crush the Freedom Rides by firebombing a bus in Anniston and beating riders in Birmingham. Fearing deaths, national leaders urged students to halt the rides.\n\nIn Nashville, twenty-two-year-old Diane Nash picked up the telephone and refused. If mobs stopped the rides by violence, she warned, racism would triumph forever. Before hanging up, Nash sent a fresh busload of trained students down the highway—and forced federal rules to ban segregated travel.",
+    "parent_discussion": [
+      {
+        "question": "Why did the four Greensboro freshmen buy toothpaste and notebooks first—and keep the paper receipts—before sitting at the Woolworth’s lunch counter in 1960?",
+        "answer": "Keeping their receipts let them ask why their money was welcome at one counter inside Woolworth’s yet refused three paces away at the coffee stools."
+      },
+      {
+        "question": "How quickly did the four young men’s silent protest grow across the South?",
+        "answer": "Twenty-five students joined the very next morning, and within weeks thousands across fifty-five cities launched sit-ins and built the student group SNCC."
+      },
+      {
+        "question": "Why did Diane Nash refuse to call off the 1961 Freedom Rides even after buses were firebombed and riders beaten in Alabama?",
+        "answer": "She warned that stopping because of mob violence would hand victory to racism, so she sent fresh trained students down the highway until federal rules banned segregated travel."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "What smart detail did Franklin McCain point to when the Greensboro Woolworth’s waitress refused to serve the four students in February 1960?",
+        "options": [
+          "A letter from the President",
+          "Receipts showing Woolworth’s had just taken their money for notebooks and toothpaste",
+          "A ticket from Montgomery",
+          "A newspaper headline"
+        ],
+        "correctIndex": 1,
+        "feedback": "Holding up their store receipts exposed the unfairness of welcoming Black customers’ money at one counter while refusing coffee three steps away."
+      },
+      {
+        "question": "What student civil rights organisation grew out of the 1960 wave of sit-ins across fifty-five cities?",
+        "options": [
+          "SNCC (Student Nonviolent Coordinating Committee)",
+          "The 101st Airborne",
+          "The British Omnibus Union",
+          "The Women’s Political Council"
+        ],
+        "correctIndex": 0,
+        "feedback": "Sit-in organisers met in April 1960 to found SNCC, giving young campaigners a South-wide network."
+      },
+      {
+        "question": "What did Diane Nash do in May 1961 after mobs firebombed a Freedom Ride bus in Anniston and beat riders in Birmingham?",
+        "options": [
+          "She cancelled all future bus journeys",
+          "She sent a fresh group of trained Nashville students to continue the rides",
+          "She moved the protest to New York City",
+          "She closed Woolworth’s stores permanently"
+        ],
+        "correctIndex": 1,
+        "feedback": "Diane Nash insisted violence must not stop the movement, dispatching fresh Freedom Riders who forced federal desegregation of interstate travel."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "How did students shift civil rights protest forward between the Greensboro sit-in (1960) and Diane Nash’s Freedom Rides (1961)?",
+      "answer": "Four polite freshmen sparked sit-ins in fifty-five cities and formed SNCC, and when mobs firebombed a bus in 1961, Diane Nash sent fresh student riders down the highway until federal rules ended travel segregation."
+    },
+    "hinge_question": "<strong>Think:</strong> Why did wearing smart coats and buying notebooks first make the Greensboro students’ protest so hard for critics to dismiss?<br><br><strong>Pair:</strong> What might have happened to civil rights momentum in 1961 if Diane Nash had agreed to cancel the Freedom Rides after Anniston?<br><br><strong>Share:</strong> Why were young students often willing to take faster risks than older adult leaders?",
+    "questions": [
+      "What did the four freshmen buy before sitting at Greensboro’s Woolworth lunch counter?",
+      "How many cities saw sit-in protests within weeks of February 1960?",
+      "Why did Diane Nash send fresh student volunteers into Alabama in May 1961?"
+    ],
+    "audio_file": "/audio/reading/us_civil_rights/r2.mp3",
+    "studio_audio": "/audio/reading/us_civil_rights/r2.mp3",
+    "studio_voice_label": "British Male Historian · Storied History"
+  },
+  {
+    "lesson_index": 3,
+    "lesson_id": "lesson_4",
+    "lesson_label": "Enquiry 4",
+    "short_tab_title": "4. Black National Anthem",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "verbatim_primary",
+    "source_type": "public_domain_verse",
+    "source_type_label": "Public-Domain Heritage Anthem (1900)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "\"Lift Every Voice and Sing\" (1900) — James Weldon Johnson’s Anthem at Birmingham and Washington (1963)",
+    "author": "James Weldon Johnson (1900 • Public Domain Heritage Anthem)",
+    "provenance_note": "Original 1900 Public Domain poem by James Weldon Johnson (1871–1938), adopted as the NAACP’s anthem and sung by young marchers in Birmingham and across the March on Washington in 1963.",
+    "author_context": "Written in 1900 by Florida headteacher and poet James Weldon Johnson (and set to music by his brother Rosamond Johnson) for five hundred schoolchildren celebrating Abraham Lincoln’s birthday, 'Lift Every Voice and Sing' became known as the Black National Anthem. When children marched into police hoses in Birmingham and 250,000 gathered in Washington in August 1963, these lines carried their courage.",
+    "cover_image": "/units/usa/assets/sources/march-on-washington-crowd.jpg",
+    "cover_caption": "250,000 marchers stretching from the Lincoln Memorial along the Reflecting Pool during the March on Washington for Jobs and Freedom, 28 August 1963 (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "James Weldon Johnson",
+        "pronunciation": "JAYMZ WEL-dun JON-sun",
+        "def": "Poet, headteacher, and NAACP leader who wrote 'Lift Every Voice and Sing' in 1900."
+      },
+      {
+        "term": "Chastening Rod",
+        "pronunciation": "CHAY-sun-ing ROD",
+        "def": "Poetic phrase for harsh punishment and suffering—from slavery through Jim Crow terror."
+      },
+      {
+        "term": "Stately",
+        "pronunciation": "STAYT-lee",
+        "def": "With calm dignity, honour, and unbreakable pride in the face of threats."
+      },
+      {
+        "term": "March on Washington (1963)",
+        "pronunciation": "WOSH-ing-tun",
+        "def": "Historic peaceful gathering of 250,000 citizens demanding jobs, civil rights laws, and voting equality."
+      }
+    ],
+    "extract": "In May 1963, schoolchildren locked inside Birmingham’s jail cells held hands and sang. Months later, on 28 August 1963, two hundred and fifty thousand marchers in Washington lifted the same 1900 hymn by James Weldon Johnson across the Lincoln Memorial pool:<br /><br />Lift every voice and sing,<br />Till earth and heaven ring,<br />Ring with the harmonies of Liberty;<br />Let our rejoicing rise<br />High as the listening skies,<br />Let it resound loud as the rolling sea.<br />Sing a song full of the faith that the dark past has taught us,<br />Sing a song full of the hope that the present has brought us;<br />Facing the rising sun of our new day begun,<br />Let us march on till victory is won.<br /><br />Stony the road we trod,<br />Bitter the chastening rod,<br />Felt in the days when hope unborn had died;<br />Yet with a steady beat,<br />Have not our weary feet<br />Come to the place for which our fathers sighed?<br />We have come over a way that with tears has been watered,<br />We have come, treading our path through the blood of the slaughtered,<br />Out from the gloomy past,<br />Till now we stand at last<br />Where the white gleam of our bright star is cast.<br /><br />Written before any 1963 marcher was born, Johnson’s song turned terror into resolve—carrying protesters past Birmingham fire hoses and straight onto the steps of Washington.",
+    "parent_discussion": [
+      {
+        "question": "When did James Weldon Johnson write these lines, and where did young protesters sing them in May and August 1963?",
+        "answer": "Johnson wrote them in 1900; protesters sang them while locked inside Birmingham’s jail cells in May 1963 and again during the 250,000-strong March on Washington in August 1963."
+      },
+      {
+        "question": "Look closely at the second verse: what hardships do the lines 'stony the road we trod' and 'with tears has been watered' describe?",
+        "answer": "They remember generations of slavery, bloodshed, and harsh Jim Crow punishment—described as 'the chastening rod'—endured by Black families on the long journey toward freedom."
+      },
+      {
+        "question": "Why does the poem join together 'faith that the dark past has taught us' with 'Facing the rising sun of our new day begun'?",
+        "answer": "Honouring past suffering without giving up hope gave ordinary children and adults the courage to keep marching together 'till victory is won'."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "In what year did James Weldon Johnson write the hymn 'Lift Every Voice and Sing'?",
+        "options": [
+          "1963",
+          "1955",
+          "1900",
+          "1957"
+        ],
+        "correctIndex": 2,
+        "feedback": "James Weldon Johnson wrote the lyrics in 1900—more than sixty years before the 1963 Birmingham campaign and March on Washington."
+      },
+      {
+        "question": "What does the poet say the marchers’ path has come through in the second stanza?",
+        "options": [
+          "A quiet, easy road without struggle",
+          "A path 'with tears has been watered' and 'through the blood of the slaughtered'",
+          "An empty desert in California",
+          "A railway line through Chicago"
+        ],
+        "correctIndex": 1,
+        "feedback": "Johnson’s second verse honours past ancestors’ tears and bloodshed while affirming that 'now we stand at last where the white gleam of our bright star is cast'."
+      },
+      {
+        "question": "How many marchers gathered at the March on Washington on 28 August 1963?",
+        "options": [
+          "Fifty thousand",
+          "Five hundred",
+          "Thirty-five thousand",
+          "Two hundred and fifty thousand"
+        ],
+        "correctIndex": 3,
+        "feedback": "Two hundred and fifty thousand people filled the National Mall on 28 August 1963, demanding federal civil rights and voting laws."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did James Weldon Johnson’s 1900 poem 'Lift Every Voice and Sing' mean so much to children in Birmingham jails and marchers in Washington in 1963?",
+      "answer": "The anthem remembered centuries of 'tears' and 'the chastening rod' while urging marchers to stay united and march on toward a 'new day begun' until victory was won."
+    },
+    "hinge_question": "<strong>Think:</strong> Why did singing together keep frightened children calm inside Birmingham’s jail cells in May 1963?<br><br><strong>Pair:</strong> Pick two images from Johnson’s second verse that show both pain and pride.<br><br><strong>Share:</strong> How did music and shared songs help unite 250,000 strangers at Washington in 1963?",
+    "questions": [
+      "Why did James Weldon Johnson write 'Lift Every Voice and Sing' in 1900?",
+      "Which lines in the second verse recall suffering and loss before 1963?",
+      "How does the end of the first verse urge listeners to act?"
+    ],
+    "audio_file": "/audio/reading/us_civil_rights/r3.mp3",
+    "studio_audio": "/audio/reading/us_civil_rights/r3.mp3",
+    "studio_voice_label": "British Female Historian · Heritage Anthem"
+  },
+  {
+    "lesson_index": 4,
+    "lesson_id": "lesson_5",
+    "lesson_label": "Enquiry 5",
+    "short_tab_title": "5. Fannie Lou Hamer",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "eyewitness_testimony",
+    "source_type_label": "Eyewitness Testimony & Selma Record (1964–1965)",
+    "is_primary": true,
+    "is_adapted": true,
+    "book_title": "\"I Question America\": Fannie Lou Hamer’s Testimony and the Bridge at Selma (1964–1965)",
+    "author": "Fannie Lou Hamer (Democratic National Convention Testimony, August 1964)",
+    "provenance_note": "Adapted directly from sharecropper Fannie Lou Hamer’s televised 22 August 1964 testimony at the Democratic National Convention alongside authenticated 1965 Selma Voting Rights details.",
+    "author_context": "Even after the 1964 Civil Rights Act outlawed segregated public spaces, state officials across Mississippi and Alabama kept Black citizens off electoral rolls through impossible literacy tests, poll taxes, and violence. Sharecropper Fannie Lou Hamer was evicted from her plantation and savagely beaten in jail simply for trying to register—yet spoke live on television in August 1964 to demand the vote.",
+    "cover_image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
+    "cover_caption": "Coretta Scott King, Dr Martin Luther King Jr., and young marchers singing at the front of the Selma-to-Montgomery voting rights march, March 1965 (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Fannie Lou Hamer",
+        "pronunciation": "FAN-ee LOO HAY-mur",
+        "def": "Mississippi sharecropper and Freedom Summer organiser whose 1964 televised testimony exposed brutal violence against Black voters."
+      },
+      {
+        "term": "Sharecropper",
+        "pronunciation": "SHAIR-krop-ur",
+        "def": "Poor tenant farmer who worked a white landlord’s plantation in exchange for a small share of the cotton harvest."
+      },
+      {
+        "term": "Edmund Pettus Bridge",
+        "pronunciation": "ED-mund PET-us BRIJ",
+        "def": "Bridge in Selma, Alabama, where state troopers attacked peaceful voting rights marchers with clubs and tear gas on Bloody Sunday (1965)."
+      },
+      {
+        "term": "Voting Rights Act (1965)",
+        "pronunciation": "VOH-ting RYTS AKT",
+        "def": "Federal law banning discriminatory literacy tests and empowering federal officials to register voters in Southern counties."
+      }
+    ],
+    "extract": "In August 1964, a forty-six-year-old Mississippi sharecropper named Fannie Lou Hamer sat before glowing television cameras at the Democratic National Convention. She spoke in a plain cotton-field voice that made the whole country stop and listen.\n\n\"On August 31, 1962, eighteen of us travelled to Indianola, Mississippi, to try to register to become first-class citizens,\" Hamer testified. That very night, the plantation landlord ordered her off the land where she had picked cotton for eighteen years. \"If you don’t go down and withdraw your name,\" he warned, \"you will have to leave.\"\n\nHamer stayed on the voter roll. Weeks later, returning from a voter workshop in 1963, police dragged her into a Winona jail cell and ordered two frightened Black prisoners to beat her with a heavy leather blackjack until her kidneys bled. \"I couldn’t turn over,\" she remembered.\n\nLooking straight into the camera in August 1964, Fannie Lou Hamer asked a question politicians could not dodge. \"Is this America, the land of the free and the home of the brave?\" She spoke of sleeping with telephones off their hooks under daily death threats, just for wanting to live as decent human beings.\n\nOne year later, in March 1965, peaceful marchers crossed Selma’s Edmund Pettus Bridge on Bloody Sunday and endured clubs and tear gas. Together, Hamer’s testimony and Selma’s bridge forced Washington to pass the Voting Rights Act of 1965.",
+    "parent_discussion": [
+      {
+        "question": "What happened to Fannie Lou Hamer the very night she travelled to Indianola in August 1962 to register to vote?",
+        "answer": "The white plantation landlord ordered her off the land where she had picked cotton for eighteen years unless she went back and removed her name from the voter list."
+      },
+      {
+        "question": "Why did Hamer ask live on television in August 1964, 'Is this America, the land of the free and the home of the brave?'",
+        "answer": "After enduring eviction and a savage jail beating in 1963, she exposed how families lived in daily danger simply for claiming their basic voting rights."
+      },
+      {
+        "question": "How did Hamer’s 1964 testimony and the 1965 Selma march across the Edmund Pettus Bridge lead to lasting change?",
+        "answer": "Together they shocked millions watching on television and forced Washington to pass the Voting Rights Act of 1965, banning biased literacy tests and registering Black voters."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "How long had Fannie Lou Hamer picked cotton on the Mississippi plantation before being evicted in August 1962?",
+        "options": [
+          "Two years",
+          "Eighteen years",
+          "Four months",
+          "Five years"
+        ],
+        "correctIndex": 1,
+        "feedback": "Hamer had worked the plantation for eighteen years, yet was evicted the very night she tried to register to vote."
+      },
+      {
+        "question": "Why did Fannie Lou Hamer say families in Mississippi slept with their telephones off the hooks in 1964?",
+        "options": [
+          "Because they could not hear the television",
+          "Because their lives were threatened daily simply for trying to register and vote",
+          "Because lines were busy with election results",
+          "Because plantation bosses paid for new phones"
+        ],
+        "correctIndex": 1,
+        "feedback": "Racist callers threatened voter-registration activists day and night, forcing families to take their phones off the hook."
+      },
+      {
+        "question": "Which federal law was passed in 1965 after Hamer’s testimony and the Bloody Sunday march across Selma’s Edmund Pettus Bridge?",
+        "options": [
+          "The Voting Rights Act (1965)",
+          "The Stamp Act",
+          "The Clean Air Act",
+          "The Railway Safety Act"
+        ],
+        "correctIndex": 0,
+        "feedback": "President Johnson signed the Voting Rights Act in August 1965, outlawing rigged literacy tests and sending federal registrars into the South."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did Fannie Lou Hamer’s 1964 TV testimony and the 1965 Selma march show that the 1964 Civil Rights Act was not enough on its own?",
+      "answer": "Even after public segregation was banned, Black citizens in Mississippi and Alabama faced eviction, jail beatings, and state trooper attacks on the Edmund Pettus Bridge just for registering to vote—making the 1965 Voting Rights Act essential."
+    },
+    "hinge_question": "<strong>Think:</strong> Why was trying to register to vote in Mississippi often even more dangerous than sitting at a lunch counter?<br><br><strong>Pair:</strong> How did live television make Fannie Lou Hamer’s plain speech in 1964 and Bloody Sunday in 1965 impossible for politicians to bury?<br><br><strong>Share:</strong> What changed in Southern counties once the 1965 Voting Rights Act became law?",
+    "questions": [
+      "What did Fannie Lou Hamer’s landlord threaten on 31 August 1962?",
+      "What happened to Hamer in a Winona jail cell in 1963?",
+      "How did Selma and Hamer’s speech drive the Voting Rights Act of 1965?"
+    ],
+    "audio_file": "/audio/reading/us_civil_rights/r4.mp3",
+    "studio_audio": "/audio/reading/us_civil_rights/r4.mp3",
+    "studio_voice_label": "British Female Historian · Eyewitness Testimony"
+  },
+  {
+    "lesson_index": 5,
+    "lesson_id": "lesson_6",
+    "lesson_label": "Enquiry 6",
+    "short_tab_title": "6. Caged Bird & North",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "verbatim_primary",
+    "source_type": "public_domain_verse",
+    "source_type_label": "Public-Domain Poem (1899) & Northern Context",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "\"Sympathy\" (1899) — Paul Laurence Dunbar’s \"Caged Bird\" and the Northern Struggle (1964–1968)",
+    "author": "Paul Laurence Dunbar (1899 • Public Domain Verse)",
+    "provenance_note": "Original 1899 Public Domain poem by Dayton poet Paul Laurence Dunbar (1872–1906), paired with verified historical context on why Black Power, Malcolm X, and Chicago housing campaigns echoed its cry.",
+    "author_context": "Born to formerly enslaved parents in Ohio, Paul Laurence Dunbar became one of America’s finest nineteenth-century poets. His 1899 poem 'Sympathy' gave the world the famous phrase 'I know why the caged bird sings.' Seventy years later in 1960s Northern cities—where de facto housing and job barriers persisted even after 1965 voting laws—activists from Malcolm X to Memphis sanitation strikers fought to break those hidden bars.",
+    "cover_image": "/images/usa/kt2/usa_l2_4_b4_mlk_memphis_sanitation_march_1968.jpg",
+    "cover_caption": "Dr Martin Luther King Jr. marching arm-in-arm with sanitation workers and strikers carrying 'I AM A MAN' placards in Memphis, 28 March 1968 (Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Paul Laurence Dunbar",
+        "pronunciation": "PAWL LOR-ens DUN-bar",
+        "def": "Celebrated African American poet (1872–1906) whose 1899 verse 'Sympathy' inspired generations of freedom campaigners."
+      },
+      {
+        "term": "De Facto Segregation",
+        "pronunciation": "day FAK-toh",
+        "def": "Unwritten segregation in Northern cities caused by unfair bank loans, crowded housing blocks, and low-paid jobs rather than state signs."
+      },
+      {
+        "term": "Black Power",
+        "pronunciation": "BLAK POW-ur",
+        "def": "1966 movement championed after Malcolm X by Stokely Carmichael and the Black Panthers calling for pride, self-defence, and economic control."
+      },
+      {
+        "term": "Fair Housing Act (1968)",
+        "pronunciation": "FAIR HOW-zing AKT",
+        "def": "Federal law passed days after Dr King’s assassination in Memphis making it illegal to refuse homes or mortgages on racial grounds."
+      }
+    ],
+    "extract": "By 1966, civil rights laws had torn down 'Whites Only' signs across the South. Yet in crowded Chicago, Harlem, and Watts tenements, Black families still faced unseen cages of poverty, biased police, and barred mortgages. Campaigners like Malcolm X and the Black Panthers—and Memphis dustmen marching with Dr King in 1968—echoed Paul Laurence Dunbar’s 1899 poem <em>Sympathy</em>:<br /><br />I know what the caged bird feels, alas!<br />When the sun is bright on the upland slopes;<br />When the wind stirs soft through the springing grass,<br />And the river flows like a stream of glass;<br />When the first bird sings and the first bud opes,<br />And the faint perfume from its chalice steals—<br />I know what the caged bird feels!<br /><br />I know why the caged bird beats his wing<br />Till its blood is red on the cruel bars;<br />For he must fly back to his perch and cling<br />When he fain would be on the bough a-swing;<br />And a pain still throbs in the old, old scars<br />And they pulse again with a keener sting—<br />I know why he beats his wing!<br /><br />I know why the caged bird sings, ah me,<br />When his wing is bruised and his bosom sore,—<br />It is not a carol of joy or glee,<br />But a prayer that he sends from his heart’s deep core,<br />A plea, that upward to Heaven he flings—<br />I know why the caged bird sings.<br /><br />In April 1968, days after Dr King’s murder in Memphis, Congress finally passed the Fair Housing Act to unlock Northern neighbourhoods.",
+    "parent_discussion": [
+      {
+        "question": "Why does Paul Laurence Dunbar say in 1899 that the caged bird’s song is 'not a carol of joy or glee', even when the sun is shining outside?",
+        "answer": "Because the bird sees the bright grass and flowing river just beyond reach while old scars throb against the 'cruel bars', turning its song into an urgent prayer for freedom."
+      },
+      {
+        "question": "What 'unseen cages' did Black families in Northern cities like Chicago and Harlem still face by 1966 even after Southern signs were removed?",
+        "answer": "They faced crowded tenements, poverty, biased policing, and barred housing mortgages—a pattern of unwritten segregation challenged by Malcolm X, Black Power, and the Black Panthers."
+      },
+      {
+        "question": "What tragic event in April 1968 finally pushed Congress to pass the Fair Housing Act?",
+        "answer": "Following Dr Martin Luther King’s murder while supporting striking Memphis dustmen in April 1968, Congress passed the Fair Housing Act to make racial discrimination in homes and mortgages illegal."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "According to Paul Laurence Dunbar’s 1899 poem 'Sympathy', what is the caged bird’s song really?",
+        "options": [
+          "A simple song about spring sunshine",
+          "A happy carol of joy and glee",
+          "A heartfelt prayer and plea for freedom from cruel bars",
+          "A warning to other birds in the forest"
+        ],
+        "correctIndex": 2,
+        "feedback": "Dunbar stresses that the bruised bird sings 'not a carol of joy or glee, But a prayer... A plea' for freedom."
+      },
+      {
+        "question": "Which Northern city problems did Malcolm X, the Black Panthers, and 1966 campaigns challenge after Southern legal signs fell?",
+        "options": [
+          "Bus laws in Greensboro only",
+          "Poverty, crowded housing, barred mortgages, and biased policing",
+          "School prayers in Washington",
+          "Cotton taxes in Mississippi"
+        ],
+        "correctIndex": 1,
+        "feedback": "By 1966, Northern cities suffered deep economic and housing barriers that Southern voting laws alone had not solved."
+      },
+      {
+        "question": "Which law did Congress pass in April 1968 shortly after Dr Martin Luther King’s assassination in Memphis?",
+        "options": [
+          "The Voting Rights Act",
+          "The Fair Housing Act",
+          "The Clean Water Act",
+          "The Homestead Act"
+        ],
+        "correctIndex": 1,
+        "feedback": "Days after Dr King’s murder in Memphis, the Fair Housing Act of 1968 outlawed racial discrimination in buying or renting homes."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why does Dunbar’s 1899 image of the 'caged bird' explain why Black Power and Northern housing protests grew in the late 1960s?",
+      "answer": "Even after Southern signs came down, Black families in cities like Chicago and Harlem could still see freedom outside while trapped by poverty, barred mortgages, and biased policing—driving Malcolm X’s ideas, Black Power, and finally the 1968 Fair Housing Act."
+    },
+    "hinge_question": "<strong>Think:</strong> Why did Dunbar contrast bright spring grass outside with 'cruel bars' inside the cage?<br><br><strong>Pair:</strong> Explain why winning the right to vote in 1965 did not automatically end unfairness in Chicago or Harlem by 1966.<br><br><strong>Share:</strong> What links the 1899 poem <em>Sympathy</em> to the Memphis sanitation workers’ placards ('I AM A MAN') in 1968?",
+    "questions": [
+      "What does the caged bird see beyond the bars in Dunbar’s first verse?",
+      "Why does the bird sing in the final verse?",
+      "Which 1968 law targeted housing discrimination in Northern cities?"
+    ],
+    "audio_file": "/audio/reading/us_civil_rights/r5.mp3",
+    "studio_audio": "/audio/reading/us_civil_rights/r5.mp3",
+    "studio_voice_label": "British Male Historian · Public Domain Verse"
+  },
+  {
+    "lesson_index": 6,
+    "lesson_id": "lesson_7",
+    "lesson_label": "Enquiry 7",
+    "short_tab_title": "7. Bristol & Mexico 1968",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "micro_history",
+    "source_type_label": "True Transatlantic Story (Bristol 1963 & Mexico City 1968)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "\"Not on Our Buses\": Guy Bailey, Roy Hackett’s Bristol Boycott, and the 1968 Podium (1963–1968)",
+    "author": "HistoryStep (True Historical Story • Bristol Bus Boycott & Olympic Records)",
+    "provenance_note": "Original true micro-history grounded in the recorded testimonies of Guy Bailey, Roy Hackett, and Paul Stephenson in Bristol (1963) alongside Tommie Smith and John Carlos in Mexico City (1968).",
+    "author_context": "US Civil Rights victories never stopped at America’s coastline. In 1963, Jamaican-born campaigners in Bristol—inspired directly by Rosa Parks in Montgomery—exposed a racial hiring ban at the Bristol Omnibus Company and won on the exact day of Dr King’s Washington speech. Five years later in Mexico City, two Black American sprinters raised gloved fists on the Olympic podium while white Australian Peter Norman stood beside them wearing a human rights badge.",
+    "cover_image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+    "cover_caption": "Bristol University students marching against the Bristol Omnibus Company colour bar in spring 1963 with placards reading 'No Colour Bar Boycott The Buses' (Public Domain / Bristol Archive).",
+    "vocabVault": [
+      {
+        "term": "Roy Hackett & Guy Bailey",
+        "pronunciation": "ROY HAK-it / GAI BAY-lee",
+        "def": "Bristol campaigners who organised the 1963 bus boycott and exposed the company’s racist ban on Black crews."
+      },
+      {
+        "term": "Colour Bar",
+        "pronunciation": "KUL-ur BAR",
+        "def": "Unwritten British rule used by some 1960s bosses and landlords to turn away Black and Asian applicants."
+      },
+      {
+        "term": "Race Relations Acts (1965 & 1968)",
+        "pronunciation": "RAYSS rih-LAY-shunz",
+        "def": "First UK laws banning racial discrimination in public places (1965) and in employment and housing (1968)."
+      },
+      {
+        "term": "Tommie Smith & John Carlos",
+        "pronunciation": "TOM-ee SMITH / JON KAR-los",
+        "def": "US Olympic 200-metre medallists who raised black-gloved fists on the 1968 Mexico City podium alongside silver medallist Peter Norman."
+      }
+    ],
+    "extract": "In April 1963, eighteen-year-old warehouseman Guy Bailey put on his best pressed suit for a bus conductor interview in Bristol. Youth worker Paul Stephenson had booked the slot over the phone—without mentioning that Guy was born in Jamaica. As Guy stepped inside, a clerk gasped, \"Your two o’clock appointment is here—and he’s coloured!\" Within sixty seconds, the manager lied that every vacancy was gone.\n\nOutraged, Jamaican community leader Roy Hackett joined Stephenson and Bailey to launch the Bristol Bus Boycott on 29 April 1963. Inspired directly by Rosa Parks in Montgomery, Bristol’s Black families refused to ride city buses for four months. University students marched with placards, Labour MP Tony Benn walked alongside them, and West Indian cricket hero Sir Learie Constantine condemned the ban on television.\n\nOn 28 August 1963—the very same afternoon Martin Luther King spoke at the March on Washington—the Bristol bus company surrendered. Weeks later, Sikh graduate Raghbir Singh became Bristol’s first non-white conductor, helping push Parliament to pass Britain’s Race Relations Acts of 1965 and 1968.\n\nFive Octobers later, on 16 October 1968, that global struggle stepped onto the Mexico City Olympic podium. As the American anthem played, Black sprinters Tommie Smith and John Carlos bowed their heads, stood in black socks for poverty, and raised gloved fists for human rights. Beside them stood white Australian silver medallist Peter Norman—who had quietly borrowed a human rights badge to wear over his heart in solidarity.",
+    "parent_discussion": [
+      {
+        "question": "How did Paul Stephenson and eighteen-year-old Guy Bailey expose the Bristol Omnibus Company’s colour bar in April 1963?",
+        "answer": "Stephenson booked the interview by phone without mentioning Guy was Jamaican-born, so when the manager claimed every job was gone within sixty seconds of seeing Guy’s skin colour, the hidden ban was caught red-handed."
+      },
+      {
+        "question": "Which date in 1963 connected Bristol’s bus victory directly with Washington, and what British laws followed?",
+        "answer": "On 28 August 1963—the exact afternoon Martin Luther King spoke in Washington—Bristol’s bus company surrendered, helping drive Britain’s 1965 and 1968 Race Relations Acts."
+      },
+      {
+        "question": "Why did white Australian sprinter Peter Norman ask to wear a human rights badge alongside Tommie Smith and John Carlos in Mexico City in 1968?",
+        "answer": "Seeing their silent protest against poverty and racism in their black socks and gloved fists, Norman chose to stand publicly in solidarity on the Olympic podium."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Why did eighteen-year-old Guy Bailey get turned away within sixty seconds of arriving for his Bristol bus interview in April 1963?",
+        "options": [
+          "He arrived an hour late",
+          "Staff realised he was Black and immediately claimed every vacancy was gone",
+          "He could not read a bus timetable",
+          "All buses in Bristol had broken down"
+        ],
+        "correctIndex": 1,
+        "feedback": "Although newspapers begged for crews, the manager cancelled Guy’s interview the instant a clerk saw he was Black."
+      },
+      {
+        "question": "What remarkable coincidence happened on 28 August 1963?",
+        "options": [
+          "The Mexico City Olympics opened",
+          "Bristol’s bus company surrendered on the exact afternoon Martin Luther King spoke at the March on Washington",
+          "Montgomery’s buses stopped running",
+          "Parliament repealed the 1968 Race Relations Act"
+        ],
+        "correctIndex": 1,
+        "feedback": "Both the Bristol Bus Boycott victory and the March on Washington happened on the same afternoon—28 August 1963."
+      },
+      {
+        "question": "How did Australian silver medallist Peter Norman support Tommie Smith and John Carlos on the 1968 Mexico City podium?",
+        "options": [
+          "He wore a human rights badge over his heart alongside them",
+          "He left the stadium before the anthem",
+          "He gave a speech in Bristol",
+          "He drove a bus for the Olympic team"
+        ],
+        "correctIndex": 0,
+        "feedback": "Peter Norman stood beside Smith and Carlos wearing an Olympic Project for Human Rights badge in quiet solidarity."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "How does linking the 1963 Bristol Bus Boycott to the 1968 Mexico City podium prove that civil rights was a global movement?",
+      "answer": "Bristol activists borrowed Montgomery’s peaceful bus boycott to end a British colour bar and win the 1965 and 1968 Race Relations Acts—the same week as Washington in 1963—and athletes from the USA and Australia turned the 1968 Olympics into a world stage for human rights."
+    },
+    "hinge_question": "<strong>Think:</strong> Why did Roy Hackett and Paul Stephenson choose Rosa Parks’s Montgomery method for Bristol in 1963?<br><br><strong>Pair:</strong> What did the white Australian sprinter Peter Norman risk by wearing a human rights badge on the 1968 Olympic podium?<br><br><strong>Share:</strong> Why does studying Bristol 1963 change how people understand modern British history?",
+    "questions": [
+      "How did Guy Bailey’s interview expose discrimination in Bristol in April 1963?",
+      "Who helped Black Bristolians sustain the four-month boycott?",
+      "What did Tommie Smith, John Carlos, and Peter Norman show the world in October 1968?"
+    ],
+    "audio_file": "/audio/reading/us_civil_rights/r6.mp3",
+    "studio_audio": "/audio/reading/us_civil_rights/r6.mp3",
+    "studio_voice_label": "British Male Historian · Transatlantic Story"
+  }
+]

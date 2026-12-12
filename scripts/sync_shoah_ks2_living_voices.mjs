@@ -751,7 +751,9 @@ export async function syncShoahKs2LivingVoices(unitId, { forceAudio = false, ski
     (lesson.sources || []).forEach((src, sIdx) => {
       const rawSrcText = String(src.text || src.extract || src.quote || src.content || '').trim();
       if (!rawSrcText) return;
-      const letter = String(src.letter || String.fromCharCode(65 + sIdx)).toUpperCase();
+      const letter = String(
+        unitId === 'ks2_ww2' && src.source_letter ? src.source_letter : src.letter || String.fromCharCode(65 + sIdx),
+      ).toUpperCase();
       const castKey = `${unitId}:${lesson.id}:${letter}`;
       const cast = SOURCE_CAST[castKey] || {
         voiceKey: 'male_historian',

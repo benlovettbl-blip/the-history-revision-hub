@@ -632,7 +632,10 @@
           "question_badge": "Source Inference",
           "question": "Look closely at the children, their teacher, and the brick school building. What clues show how air raids changed school life?",
           "model_answer": "The teacher and pupils wear rubber gas masks as they march past shattered school windows and a brick blast wall. This shows air raids forced schools to practise emergency drills every day.",
-          "source_context": "From the outbreak of war, the British government feared enemy bombers would drop poison gas on civilian cities. Over 38 million gas masks were distributed, and children practised putting them on in seconds. **Hinge Question:** Why did the government make carrying a gas mask compulsory for every child, even though poison gas was never actually used against British cities?"
+          "source_context": "From the outbreak of war, the British government feared enemy bombers would drop poison gas on civilian cities. Over 38 million gas masks were distributed, and children practised putting them on in seconds. **Hinge Question:** Why did the government make carrying a gas mask compulsory for every child, even though poison gas was never actually used against British cities?",
+          "text": "Artefact note: Look closely at the brick school behind this line of pupils wearing rubber gas masks. Shattered upper panes and a brick blast wall across the ground-floor windows show how air-raid precautions changed everyday school life.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_1_sA.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l1_src_b",
@@ -884,7 +887,7 @@
       },
       "vocab_cloze_text": "When Britain entered the Second World War on 3 September 1939, families prepared for enemy air raids. Every child carried a boxed [Gas Mask] on a shoulder string, and houses covered windows at night to obey the [Blackout]. Out in the dark streets, volunteer patrols led by each local [ARP Warden] checked for chinks of light while listening for the wailing [Air Raid Siren].",
       "prologue_audio": "/audio/lessons/ks2_ww2/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg",
         "caption": "Anti-Aircraft Searchlight and Sandbagged Emplacement at Royal Hospital Chelsea, London (17 April 1940)",
@@ -1526,7 +1529,10 @@
           "question_badge": "Reliability & Provenance",
           "question": "Look at the children's faces and luggage on the platform. How trustworthy is this photo for showing how every evacuee felt?",
           "model_answer": "The photo captures real coats, suitcases, and gas-mask bags beside the steam train. However, one boy smiles for the camera while others look worried, so one snapshot cannot show every child's private feelings.",
-          "source_context": "When evacuee trains arrived in rural villages, children were led to village halls or church rooms where local families picked which children they would take into their homes. Some children were picked immediately, while others felt unwanted as foster parents picked older boys or girls first. **Hinge Question:** Why did the 'billeting' system in village halls sometimes create heartbreak and culture clash between city children and wealthy rural hosts?"
+          "source_context": "When evacuee trains arrived in rural villages, children were led to village halls or church rooms where local families picked which children they would take into their homes. Some children were picked immediately, while others felt unwanted as foster parents picked older boys or girls first. **Hinge Question:** Why did the 'billeting' system in village halls sometimes create heartbreak and culture clash between city children and wealthy rural hosts?",
+          "text": "Artefact note: On the platform at Brent station, children in heavy coats carry small suitcases, canvas bags, and square gas-mask boxes beside the railway carriages. Notice how one boy grins for the camera while younger children wait quietly near the doors.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_2_sC.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l2_src_c",
@@ -2415,7 +2421,10 @@
           "question_badge": "Historical Significance",
           "question": "Look at the two teams shaking hands, the club pennants, and the packed stadium. Why does this 1927 photograph matter before studying Nazi laws?",
           "model_answer": "The Vienna Jewish team is exchanging pennants with an American club before thousands of fans. Remembering their proud, ordinary sporting life shows how much Jewish communities later lost.",
-          "source_context": "Before Nazi persecution, Jewish sports clubs like Hakoah Vienna and Maccabi brought thousands of young athletes, swimmers, and footballers together across Central Europe. **Hinge Question:** Why do historians study pre-war photographs of thriving sports clubs and family life before examining Nazi anti-Jewish laws?"
+          "source_context": "Before Nazi persecution, Jewish sports clubs like Hakoah Vienna and Maccabi brought thousands of young athletes, swimmers, and footballers together across Central Europe. **Hinge Question:** Why do historians study pre-war photographs of thriving sports clubs and family life before examining Nazi anti-Jewish laws?",
+          "text": "Artefact note: Two football teams line up before a packed stadium in 1927 as SC Hakoah Vienna in white shirts shake hands and swap club pennants with American hosts Indiana Flooring. The photograph captures thriving pre-war Jewish sporting and community life.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_3_sA.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l3_src_b",
@@ -2432,7 +2441,10 @@
           "question": "Look closely at this rusted metal sign and its four corner screw holes. How did signs like this shut Jewish families out of town life?",
           "model_answer": "The bold black letters read 'Jews are not served here' and were screwed onto shop doors or benches. Everyday signs like this publicly turned Jewish families away from local bakeries and cafés.",
           "src": "/units/ks2_ww2/assets/anti_jewish_sign_germany_1935.jpg",
-          "source_context": "Between 1933 and 1938, anti-Jewish exclusion signs like this one (\"Juden werden hier nicht bedient\" — \"Jews are not served here\") spread across bakeries, cafés, shops, public parks, and swimming pools in Nazi Germany. Ordinary Jewish families and children were publicly turned away in the neighbourhoods where they had lived happily for generations. **Hinge Question:** How did everyday exclusion signs in local shops and parks make Jewish children feel isolated in their own hometowns?"
+          "source_context": "Between 1933 and 1938, anti-Jewish exclusion signs like this one (\"Juden werden hier nicht bedient\" — \"Jews are not served here\") spread across bakeries, cafés, shops, public parks, and swimming pools in Nazi Germany. Ordinary Jewish families and children were publicly turned away in the neighbourhoods where they had lived happily for generations. **Hinge Question:** How did everyday exclusion signs in local shops and parks make Jewish children feel isolated in their own hometowns?",
+          "text": "Artefact note: Four corner screw holes show where this rusted white enamel sign was fixed to a German shop or café wall. Its bold black lettering reads 'Juden werden hier nicht bedient', meaning 'Jews are not served here'.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_3_sC.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l3_src_c",
@@ -2689,7 +2701,7 @@
       },
       "vocab_cloze_text": "Before 1933, Jewish children in Germany enjoyed ordinary schooldays and carried a sweet-filled [Schultüte] cone on their first morning at school. Once Adolf Hitler took power, cruel [Discrimination] spread across daily life and stripped Jewish families of their equal [Civil Rights]. By November 1938, state-backed [Persecution] banned Jewish pupils from German schools altogether.",
       "prologue_audio": "/audio/lessons/ks2_ww2/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg",
         "caption": "Pre-War Everyday Street Life on Nalewki Street in Warsaw's Jewish Quarter (1934)",
@@ -3349,7 +3361,10 @@
           "question_badge": "Reliability & Provenance",
           "question": "Look at the girls' faces along the ship's gangway in Source C. Why might a harbour photo not tell the whole story of the Kindertransport?",
           "model_answer": "The photo captures young refugees stepping off the boat with an escort at the port. Most girls look serious and tired, and a photo cannot show their fear or the parents left behind.",
-          "source_context": "Following the violent Kristallnacht pogroms in Nazi Germany in November 1938, the British Parliament agreed to allow 10,000 unaccompanied refugee children under seventeen to enter Britain, provided private charities guaranteed £50 per child. **Hinge Question:** Why did the British government agree to accept refugee children on the Kindertransport, but refuse to admit their adult parents?"
+          "source_context": "Following the violent Kristallnacht pogroms in Nazi Germany in November 1938, the British Parliament agreed to allow 10,000 unaccompanied refugee children under seventeen to enter Britain, provided private charities guaranteed £50 per child. **Hinge Question:** Why did the British government agree to accept refugee children on the Kindertransport, but refuse to admit their adult parents?",
+          "text": "Artefact note: Young refugee girls in dark winter coats and hats stand along a ship's rope-railed gangway at Harwich port in December 1938, carrying small handbags as an adult escort waits at the foot of the ramp.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_4_sA.mp3",
+          "studio_voice_label": "Living Archive Voice"
         }
       ],
       "workbook_stages": [
@@ -4222,7 +4237,10 @@
           "question_badge": "Historical Significance",
           "question": "Look at the bronze children, suitcase, and two languages carved on the stone. Why was this memorial placed at Liverpool Street Station?",
           "model_answer": "Kindertransport trains arrived at Liverpool Street Station to meet British foster families. Carving 'For the Child' in German and Czech honours both the rescuers and the parents left behind.",
-          "source_context": "In December 1938, Nicholas Winton visited refugee camps in the Sudetenland where families lived in freezing conditions after fleeing the Nazis. Realising children were in mortal danger, Winton set up a desk in a Prague hotel dining room, taking down names of children whose parents were begging him to save them. **Hinge Question:** What motivated a young 29-year-old stockbroker to risk his job and reputation to save children he had never met?"
+          "source_context": "In December 1938, Nicholas Winton visited refugee camps in the Sudetenland where families lived in freezing conditions after fleeing the Nazis. Realising children were in mortal danger, Winton set up a desk in a Prague hotel dining room, taking down names of children whose parents were begging him to save them. **Hinge Question:** What motivated a young 29-year-old stockbroker to risk his job and reputation to save children he had never met?",
+          "text": "Artefact note: Bronze statues of a girl standing and a boy sitting beside a strapped suitcase rest on a pale stone plinth at Liverpool Street Station. The words 'Für Das Kind' and 'Pro Dítě' carve 'For the Child' in German and Czech.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_5_sA.mp3",
+          "studio_voice_label": "Living Archive Voice"
         }
       ],
       "workbook_stages": [
@@ -4428,7 +4446,7 @@
       },
       "vocab_cloze_text": "In December 1938, stockbroker Nicholas Winton refused to be a silent [Bystander] when he saw families in danger in Prague. Choosing to act as a determined [Upstander], he worked with volunteers in Prague and London to build a life-saving [Rescue Chain]. Together they arranged foster homes and every official [Visa] needed to bring 669 children safely to Britain.",
       "prologue_audio": "/audio/lessons/ks2_ww2/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks2-ww2/l05_banner_winton_train_locomotive_cc0.jpg",
         "caption": "Commemorative 'The Winton Train (1939–2009): Prague – London' Steam Locomotive at Liverpool Street Station",
@@ -5089,7 +5107,10 @@
           "question_badge": "Author’s Purpose",
           "question": "Look at the dark red shaded zones and the 'MOST SECRET' stamp on this map. Why were the docks hit hardest, and why was it kept secret?",
           "model_answer": "The darkest red zones follow the River Thames around the London docks, factories, and railways. Officials stamped the map 'MOST SECRET' so German spies could not see how accurate their bombing was.",
-          "source_context": "Between September 1940 and May 1941, London was bombed for fifty-seven consecutive nights. The Luftwaffe dropped over 100,000 explosive bombs and millions of incendiaries, targeting docks, railways, and factories. **Hinge Question:** Why did the British government keep detailed bomb damage maps classified as 'MOST SECRET' during the war?"
+          "source_context": "Between September 1940 and May 1941, London was bombed for fifty-seven consecutive nights. The Luftwaffe dropped over 100,000 explosive bombs and millions of incendiaries, targeting docks, railways, and factories. **Hinge Question:** Why did the British government keep detailed bomb damage maps classified as 'MOST SECRET' during the war?",
+          "text": "Artefact note: Stamped 'MOST SECRET' in red ink at the top right, this November 1941 Ministry of Home Security map shades London by bomb density. The darkest red band hugs the winding River Thames around the docks, where up to 256 bombs fell per square kilometre.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_6_sA.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l6_src_b",
@@ -5127,7 +5148,10 @@
           "question_badge": "Reliability & Provenance",
           "question": "Look at the smiling faces in the bunks at Swiss Cottage station. Why might this wartime photo make shelter life look cheerier than it really was?",
           "model_answer": "The photo shows real details like triple-tier bunks, blankets, and a suitcase tucked beside the wall. However, people often smiled for official cameras, hiding how damp, noisy, and cramped the station felt.",
-          "source_context": "Initially, the government banned citizens from using London Underground stations as shelters, fearing disease and train disruption. However, thousands of citizens bought tickets and refused to leave, turning deep tube stations into underground subterranean cities with tea canteens and libraries. **Hinge Question:** How did spending every night in crowded Underground stations foster a famous sense of community and the 'Blitz Spirit'?"
+          "source_context": "Initially, the government banned citizens from using London Underground stations as shelters, fearing disease and train disruption. However, thousands of citizens bought tickets and refused to leave, turning deep tube stations into underground subterranean cities with tea canteens and libraries. **Hinge Question:** How did spending every night in crowded Underground stations foster a famous sense of community and the 'Blitz Spirit'?",
+          "text": "Artefact note: Beneath curved station tiles marked 'SWISS COTTAGE' and 'BAKERLOO LINE', Londoners rest under blankets in three-tier metal bunks with a suitcase wedged between the frames.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_6_sC.mp3",
+          "studio_voice_label": "Living Archive Voice"
         }
       ],
       "workbook_stages": [
@@ -6019,7 +6043,10 @@
           "question": "What dangers in Source A explain why wartime families could not waste even a crust of bread?",
           "model_answer": "Towering Atlantic storm waves crash over a Royal Navy ship guarding merchant food convoys. Sailors risked freezing storms and U-boat torpedoes to bring wheat to Britain, so saving food at home helped save sailors' lives.",
           "source_context": "Before 1939, island Britain imported over two-thirds (around 70%) of its food and fuel by sea. During the Battle of the Atlantic, Royal Navy escort ships and Merchant Navy crews braved freezing storms and German U-boat submarine torpedoes to bring vital wheat, bacon, and supplies safely to British ports. **Hinge Question:** Why did Prime Minister Winston Churchill later write that the Battle of the Atlantic was the one threat that worried him most during the entire war?",
-          "provenance": "Official Royal Navy photograph (IWM A 15393) taken aboard escort destroyer HMS Inglefield as towering North Atlantic storm waves crash across her forward gun while protecting merchant food ships."
+          "provenance": "Official Royal Navy photograph (IWM A 15393) taken aboard escort destroyer HMS Inglefield as towering North Atlantic storm waves crash across her forward gun while protecting merchant food ships.",
+          "text": "Artefact note: A towering white North Atlantic wave crashes straight over the forward gun turret and lashed life raft of Royal Navy escort destroyer HMS Inglefield while guarding merchant food ships in 1943.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_7_sA.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l7_src_b",
@@ -6057,7 +6084,10 @@
           "question_badge": "Author’s Purpose",
           "question": "Why did the poster artist show a young child from behind holding a hoe and spade under 'DIG FOR VICTORY'?",
           "model_answer": "Showing an ordinary child in a sunhat proved that even young pupils could dig school gardens. The bold red word 'VICTORY' turned planting carrots and potatoes into helping win the war.",
-          "source_context": "Designed by artist Mary Tunbridge, this cheerful poster showed that even young children could take part in the 'Dig for Victory' campaign. Schools dug up playing-field corners to plant rows of potatoes, carrots, and cabbages, turning gardening lessons into practical war work that reduced Britain's reliance on imported food. **Hinge Question:** Why did choosing a young child in a sunhat — rather than a soldier — make this 'Dig for Victory' poster so persuasive for British families?"
+          "source_context": "Designed by artist Mary Tunbridge, this cheerful poster showed that even young children could take part in the 'Dig for Victory' campaign. Schools dug up playing-field corners to plant rows of potatoes, carrots, and cabbages, turning gardening lessons into practical war work that reduced Britain's reliance on imported food. **Hinge Question:** Why did choosing a young child in a sunhat — rather than a soldier — make this 'Dig for Victory' poster so persuasive for British families?",
+          "text": "Artefact note: Seen from behind in white shorts and a wide sunhat, a young child carries a garden hoe and spade towards bold black and red lettering that reads 'DIG FOR VICTORY'.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_7_sC.mp3",
+          "studio_voice_label": "Living Archive Voice"
         }
       ],
       "workbook_stages": [
@@ -6932,7 +6962,10 @@
           "question_badge": "Reliability & Provenance",
           "question": "Compare this war artist's painting with the sunny poster in Source A. How trustworthy is an official painting for showing what farm work really felt like?",
           "model_answer": "The painting shows pitchforks, heavy boots, and Land Girls resting tired in the shade of a tree. However, an official wartime painting could still leave out freezing winter rain and aching backs.",
-          "source_context": "Over 80,000 women joined the Women's Land Army (WLA). Leaving city jobs and offices, 'Land Girls' moved into farm cottages, doing tough physical work: driving tractors, ploughing fields, milking cows, and felling timber for the war effort. **Hinge Question:** Why did many farmers who were initially sceptical of female workers come to rely completely on the Women's Land Army?"
+          "source_context": "Over 80,000 women joined the Women's Land Army (WLA). Leaving city jobs and offices, 'Land Girls' moved into farm cottages, doing tough physical work: driving tractors, ploughing fields, milking cows, and felling timber for the war effort. **Hinge Question:** Why did many farmers who were initially sceptical of female workers come to rely completely on the Women's Land Army?",
+          "text": "Artefact note: Painted in soft watercolours, Women's Land Army workers rest together in the shade of a tall tree beside a haystack, with long wooden pitchforks propped beside them during the harvest.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_8_sA.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l8_src_c",
@@ -7179,7 +7212,7 @@
       },
       "vocab_cloze_text": "In December 1941, Parliament passed [Conscription] calling unmarried women up for vital wartime service. Over 80,000 Land Girls joined the [Women's Land Army] to plough fields and harvest crops, while hardy [Lumberjills] felled timber in British forests. Hundreds of thousands more worked inside dangerous factories making [Munitions] such as shells, bullets, and aircraft parts.",
       "prologue_audio": "/audio/lessons/ks2_ww2/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks2-ww2/l08_banner_land_girls_flax_harvest_d9617.jpg",
         "caption": "Three Women's Land Army 'Land Girls' Harvesting Flax by Tractor in Huntingdonshire (1942)",
@@ -7826,7 +7859,10 @@
           "question_badge": "Cause & Consequence",
           "question": "Look closely at the typewriter keys, glowing letters, and three spinning wheels. Why was the Enigma code so hard to crack?",
           "model_answer": "Each keypress turned the notched rotor wheels and lit up a scrambled letter. Because German operators changed wheel settings every midnight, codebreakers faced billions of combinations every day.",
-          "source_context": "The Enigma machine scrambled secret military radio messages into random letters using three or four rotors and a plugboard, producing 158 million million million (158,962,555,217,826,360,000) possible daily settings. The German military believed it was 100% unbreakable. **Hinge Question:** Why were German military commanders so utterly convinced that no human or machine could ever crack the Enigma code?"
+          "source_context": "The Enigma machine scrambled secret military radio messages into random letters using three or four rotors and a plugboard, producing 158 million million million (158,962,555,217,826,360,000) possible daily settings. The German military believed it was 100% unbreakable. **Hinge Question:** Why were German military commanders so utterly convinced that no human or machine could ever crack the Enigma code?",
+          "text": "Artefact note: Inside its open oak carrying case at Bletchley Park, this German Enigma machine reveals its silver badge in the lid, round typewriter keys, and three notched metal cipher rotors.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_9_sA.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l9_src_b",
@@ -8721,7 +8757,10 @@
           "question_badge": "Source Inference",
           "question": "Look closely at the huge crowd and the banners on Nelson's Column. What clues show both public joy and wartime shortages continuing?",
           "model_answer": "Thousands packed shoulder-to-shoulder beneath 'VICTORY OVER GERMANY 1945' to celebrate peace in Europe. Yet the side banner 'GIVE THANKS BY SAVING' reminds us that rationing and war in Asia continued.",
-          "source_context": "On Tuesday 8 May 1945, Victory in Europe (VE Day) was declared following Nazi Germany's unconditional surrender. Millions celebrated in streets draped with Union Jacks and bunting, dancing, singing, and pooling ration coupons to bake cakes for children. **Hinge Question:** Why were VE Day street party celebrations both joyous and deeply bittersweet for families who had lost loved ones?"
+          "source_context": "On Tuesday 8 May 1945, Victory in Europe (VE Day) was declared following Nazi Germany's unconditional surrender. Millions celebrated in streets draped with Union Jacks and bunting, dancing, singing, and pooling ration coupons to bake cakes for children. **Hinge Question:** Why were VE Day street party celebrations both joyous and deeply bittersweet for families who had lost loved ones?",
+          "text": "Artefact note: Dense crowds fill Trafalgar Square around the base of Nelson's Column on 8 May 1945. Giant painted banners read 'VICTORY OVER GERMANY 1945' on the front and 'GIVE THANKS BY SAVING' on the side.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_10_sA.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l10_src_b",
@@ -8738,7 +8777,10 @@
           "question_badge": "Reliability & Provenance",
           "question": "Compare the two children's faces and the brick rubble behind them. Why is this photo better than a crowd shot for showing mixed feelings on VE Day?",
           "model_answer": "While the older girl cheers with her Union Flag, the younger child in dungarees looks quiet amid shattered bricks. Showing both excitement and ruins proves peace arrived alongside terrible loss.",
-          "source_context": "Even amidst the joy of VE Day, the landscape of Britain was scarred by ruins, and thousands of fathers, brothers, and sons were still fighting in the Far East or would never return. Children celebrated peace surrounded by the physical reminders of the Blitz. **Hinge Question:** How does the contrast between cheerful party flags and shattered brick rubble symbolise Britain's wartime experience?"
+          "source_context": "Even amidst the joy of VE Day, the landscape of Britain was scarred by ruins, and thousands of fathers, brothers, and sons were still fighting in the Far East or would never return. Children celebrated peace surrounded by the physical reminders of the Blitz. **Hinge Question:** How does the contrast between cheerful party flags and shattered brick rubble symbolise Britain's wartime experience?",
+          "text": "Artefact note: Two young children stand atop loose bricks and bombed-out rubble in Battersea in May 1945. The older girl cheers with a Union Flag while the younger child in dungarees holds a smaller flag looking quiet and serious.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_10_sB.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l10_src_c",
@@ -8982,7 +9024,7 @@
       },
       "vocab_cloze_text": "Street parties filled Britain on 8 May 1945 as crowds celebrated [VE Day] and the end of war in Europe. Victory depended on millions of men and women from across the [Commonwealth], including India, Canada, Australia, and the Caribbean. Every November, wreaths of red poppies are laid at [The Cenotaph] in Whitehall in quiet [Remembrance] of all who served.",
       "prologue_audio": "/audio/lessons/ks2_ww2/lesson_10_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "banner": {
         "image": "/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg",
         "caption": "VE Day Crowds Gathered Around the Flag-Draped Cenotaph on Whitehall, London (8 May 1945)",
@@ -9620,7 +9662,10 @@
           "question_badge": "Historical Significance",
           "question": "Why did the Royal Air Force fly orphaned children to Britain inside converted bomber planes like this Short Stirling?",
           "model_answer": "In August 1945, peacetime passenger planes were scarce, so RAF bombers carried 300 child survivors to safety. Using bombers to rescue children turned machines of war into lifelines of peace.",
-          "source_context": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source A capture the transition from wartime terror to peacetime care?"
+          "source_context": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source A capture the transition from wartime terror to peacetime care?",
+          "text": "Artefact note: Smiling from the oval doorway of a converted RAF Short Stirling bomber in August 1945, four young camp survivors hold a small suitcase as a British helper lifts the youngest child onto the boarding ladder.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_11_sC.mp3",
+          "studio_voice_label": "Living Archive Voice"
         },
         {
           "id": "ks2_ww2_l11_src_b",

@@ -6,20 +6,10 @@
  */
 
 /**
- * Gallery items currently voiced only via Edge Neural fallback (`TTS-018`) and
- * intentionally parked from public UI until upgraded to Gemini Studio Voices.
- * To unpark once Studio TTS is synthesized & R2-synced, clear this Set.
+ * Gallery items awaiting Gemini Studio Voice synthesis.
+ * Cleared on 12 Dec 2026 after TTS-018 Wave 1 Studio compilation.
  */
-export const PENDING_STUDIO_AUDIO_IDS = new Set([
-  'compare_armada_1588_vs_1796',
-  'gillray_cow_pock_1802',
-  'heath_monster_soup_1828',
-  'sambourne_rhodes_colossus_1892',
-  'partridge_temporary_triangle_1933',
-  'raven_hill_gap_in_the_bridge_1919',
-  'cyrus_cylinder_539bce',
-  'coppergate_helmet_c775',
-]);
+export const PENDING_STUDIO_AUDIO_IDS = new Set([]);
 
 export const UNIT_SHORT_LABELS = {
   henry_viii_ministers: 'Edexcel Henry VIII',
@@ -46,6 +36,7 @@ export const UNIT_SHORT_LABELS = {
   ocr_persian_empire: 'OCR Persian Empire',
   cme_new: 'Edexcel Conflict in Middle East',
   gcse_cold_war: 'Edexcel Cold War',
+  age_of_revolutions: 'KS3 Revolutions & Suffrage',
 };
 
 export const LESSON_MASTERPIECE_MAP = {
@@ -435,6 +426,23 @@ export const LESSON_MASTERPIECE_MAP = {
       kind: 'parallel_witness',
       shortTitle: '1989: Open Crossings',
       duration: '2:25',
+    },
+  },
+  age_of_revolutions: {
+    l2_liberty_equality_or_terror: {
+      id: 'david_death_of_marat',
+      shortTitle: 'The Death of Marat',
+      duration: '2:13',
+    },
+    l3_napoleon_bonaparte: {
+      id: 'goya_third_of_may',
+      shortTitle: 'The Third of May 1808',
+      duration: '2:13',
+    },
+    l4_revolution_abroad_reform_home: {
+      id: 'delacroix_liberty_leading_people',
+      shortTitle: 'Liberty Leading the People',
+      duration: '2:19',
     },
   },
 };

@@ -27,6 +27,7 @@ const KS3_UNITS = [
   'great_war',
   'great_war_part2',
   'industrialisation_and_empire',
+  'age_of_revolutions',
   'interwar_ww2',
   'medieval_england',
   'medieval_world_connected',
@@ -34,6 +35,7 @@ const KS3_UNITS = [
   'post_war_britain',
   'second_british_empire',
   'the_shoah',
+  'us_civil_rights',
   'water_and_sanitation',
 ];
 

@@ -1798,7 +1798,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_1_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_2",
@@ -3183,7 +3183,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_1_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_3",
@@ -4571,7 +4571,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_1_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_4",
@@ -5640,7 +5640,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official group photograph taken outside the Vulkan engineering works in Petrograd in October 1917, showing armed factory workers assembled beneath the banner of their Red Guard unit. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the success of the Bolshevik seizure of power in October 1917?"
                 },
-                "source_context": "From an official group photograph taken outside the Vulkan engineering works in Petrograd in October 1917, showing armed factory workers assembled beneath the banner of their Red Guard unit. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the success of the Bolshevik seizure of power in October 1917?"
+                "source_context": "From an official group photograph taken outside the Vulkan engineering works in Petrograd in October 1917, showing armed factory workers assembled beneath the banner of their Red Guard unit. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the success of the Bolshevik seizure of power in October 1917?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of Armed Red Guards…"
               },
               {
                 "id": "rsu_kt1_wb_source_c",
@@ -5653,7 +5655,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an article by Bolshevik leader Vladimir Lenin published in the party newspaper Rabochy Put in October 1917, urging workers, soldiers, and peasants to overthrow Alexander Kerensky’s Provisional Government. Class Discussion: What does Source C reveal about the reasons for the success of the Bolshevik seizure of power in October 1917, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From an article by Bolshevik leader Vladimir Lenin published in the party newspaper Rabochy Put in October 1917, urging workers, soldiers, and peasants to overthrow Alexander Kerensky’s Provisional Government. Class Discussion: What does Source C reveal about the reasons for the success of the Bolshevik seizure of power in October 1917, and what limitations arise from its author’s motive?"
+                "source_context": "From an article by Bolshevik leader Vladimir Lenin published in the party newspaper Rabochy Put in October 1917, urging workers, soldiers, and peasants to overthrow Alexander Kerensky’s Provisional Government. Class Discussion: What does Source C reveal about the reasons for the success of the Bolshevik seizure of power in October 1917, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_ep3_sC.mp3",
+                "studio_voice_label": "From a newspaper article by Vlad…"
               }
             ],
             "supporting_sources": [
@@ -5816,7 +5820,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official group photograph taken outside the Vulkan engineering works in Petrograd in October 1917, showing armed factory workers assembled beneath the banner of their Red Guard unit. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the success of the Bolshevik seizure of power in October 1917?"
                 },
-                "source_context": "From an official group photograph taken outside the Vulkan engineering works in Petrograd in October 1917, showing armed factory workers assembled beneath the banner of their Red Guard unit. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the success of the Bolshevik seizure of power in October 1917?"
+                "source_context": "From an official group photograph taken outside the Vulkan engineering works in Petrograd in October 1917, showing armed factory workers assembled beneath the banner of their Red Guard unit. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the success of the Bolshevik seizure of power in October 1917?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of Armed Red Guards…"
               },
               {
                 "id": "rsu_kt1_wb_source_c",
@@ -5829,7 +5835,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an article by Bolshevik leader Vladimir Lenin published in the party newspaper Rabochy Put in October 1917, urging workers, soldiers, and peasants to overthrow Alexander Kerensky’s Provisional Government. Class Discussion: What does Source C reveal about the reasons for the success of the Bolshevik seizure of power in October 1917, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From an article by Bolshevik leader Vladimir Lenin published in the party newspaper Rabochy Put in October 1917, urging workers, soldiers, and peasants to overthrow Alexander Kerensky’s Provisional Government. Class Discussion: What does Source C reveal about the reasons for the success of the Bolshevik seizure of power in October 1917, and what limitations arise from its author’s motive?"
+                "source_context": "From an article by Bolshevik leader Vladimir Lenin published in the party newspaper Rabochy Put in October 1917, urging workers, soldiers, and peasants to overthrow Alexander Kerensky’s Provisional Government. Class Discussion: What does Source C reveal about the reasons for the success of the Bolshevik seizure of power in October 1917, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_ep3_sC.mp3",
+                "studio_voice_label": "From a newspaper article by Vlad…"
               }
             ],
             "supporting_sources": [
@@ -5933,7 +5941,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official group photograph taken outside the Vulkan engineering works in Petrograd in October 1917, showing armed factory workers assembled beneath the banner of their Red Guard unit. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the success of the Bolshevik seizure of power in October 1917?"
                 },
-                "source_context": "From an official group photograph taken outside the Vulkan engineering works in Petrograd in October 1917, showing armed factory workers assembled beneath the banner of their Red Guard unit. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the success of the Bolshevik seizure of power in October 1917?"
+                "source_context": "From an official group photograph taken outside the Vulkan engineering works in Petrograd in October 1917, showing armed factory workers assembled beneath the banner of their Red Guard unit. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the success of the Bolshevik seizure of power in October 1917?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_ep3_sB.mp3",
+                "studio_voice_label": "A photograph of Armed Red Guards…"
               },
               {
                 "id": "rsu_kt1_wb_source_c",
@@ -5946,7 +5956,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an article by Bolshevik leader Vladimir Lenin published in the party newspaper Rabochy Put in October 1917, urging workers, soldiers, and peasants to overthrow Alexander Kerensky’s Provisional Government. Class Discussion: What does Source C reveal about the reasons for the success of the Bolshevik seizure of power in October 1917, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From an article by Bolshevik leader Vladimir Lenin published in the party newspaper Rabochy Put in October 1917, urging workers, soldiers, and peasants to overthrow Alexander Kerensky’s Provisional Government. Class Discussion: What does Source C reveal about the reasons for the success of the Bolshevik seizure of power in October 1917, and what limitations arise from its author’s motive?"
+                "source_context": "From an article by Bolshevik leader Vladimir Lenin published in the party newspaper Rabochy Put in October 1917, urging workers, soldiers, and peasants to overthrow Alexander Kerensky’s Provisional Government. Class Discussion: What does Source C reveal about the reasons for the success of the Bolshevik seizure of power in October 1917, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_ep3_sC.mp3",
+                "studio_voice_label": "From a newspaper article by Vlad…"
               }
             ],
             "supporting_sources": [
@@ -6358,7 +6370,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_1_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_1",
@@ -7800,7 +7812,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_2_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_2",
@@ -9274,7 +9286,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_2_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_3",
@@ -10739,7 +10751,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_2_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_4",
@@ -11845,7 +11857,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official Red Army recruitment poster designed by graphic artist Dmitry Moor for the Political Department of the Revolutionary Military Council, published in Moscow in June 1920. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Bolshevik victory in the Russian Civil War, 1918–21?"
                 },
-                "source_context": "From an official Red Army recruitment poster designed by graphic artist Dmitry Moor for the Political Department of the Revolutionary Military Council, published in Moscow in June 1920. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Bolshevik victory in the Russian Civil War, 1918–21?"
+                "source_context": "From an official Red Army recruitment poster designed by graphic artist Dmitry Moor for the Political Department of the Revolutionary Military Council, published in Moscow in June 1920. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Bolshevik victory in the Russian Civil War, 1918–21?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_ep3_sB.mp3",
+                "studio_voice_label": "“Have You Volunteered?”"
               },
               {
                 "id": "rsu_kt2_wb_source_c",
@@ -11858,7 +11872,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From The Russian Turmoil, memoirs published in 1922 by White Army commander General Anton Denikin, reflecting on why White forces failed to defeat the Red Army between 1918 and 1920. Class Discussion: What does Source C reveal about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From The Russian Turmoil, memoirs published in 1922 by White Army commander General Anton Denikin, reflecting on why White forces failed to defeat the Red Army between 1918 and 1920. Class Discussion: What does Source C reveal about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21, and what limitations arise from its author’s motive?"
+                "source_context": "From The Russian Turmoil, memoirs published in 1922 by White Army commander General Anton Denikin, reflecting on why White forces failed to defeat the Red Army between 1918 and 1920. Class Discussion: What does Source C reveal about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_ep3_sC.mp3",
+                "studio_voice_label": "From a report by General Anton D…"
               }
             ],
             "supporting_sources": [
@@ -12021,7 +12037,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official Red Army recruitment poster designed by graphic artist Dmitry Moor for the Political Department of the Revolutionary Military Council, published in Moscow in June 1920. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Bolshevik victory in the Russian Civil War, 1918–21?"
                 },
-                "source_context": "From an official Red Army recruitment poster designed by graphic artist Dmitry Moor for the Political Department of the Revolutionary Military Council, published in Moscow in June 1920. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Bolshevik victory in the Russian Civil War, 1918–21?"
+                "source_context": "From an official Red Army recruitment poster designed by graphic artist Dmitry Moor for the Political Department of the Revolutionary Military Council, published in Moscow in June 1920. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Bolshevik victory in the Russian Civil War, 1918–21?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_ep3_sB.mp3",
+                "studio_voice_label": "“Have You Volunteered?”"
               },
               {
                 "id": "rsu_kt2_wb_source_c",
@@ -12034,7 +12052,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From The Russian Turmoil, memoirs published in 1922 by White Army commander General Anton Denikin, reflecting on why White forces failed to defeat the Red Army between 1918 and 1920. Class Discussion: What does Source C reveal about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From The Russian Turmoil, memoirs published in 1922 by White Army commander General Anton Denikin, reflecting on why White forces failed to defeat the Red Army between 1918 and 1920. Class Discussion: What does Source C reveal about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21, and what limitations arise from its author’s motive?"
+                "source_context": "From The Russian Turmoil, memoirs published in 1922 by White Army commander General Anton Denikin, reflecting on why White forces failed to defeat the Red Army between 1918 and 1920. Class Discussion: What does Source C reveal about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_ep3_sC.mp3",
+                "studio_voice_label": "From a report by General Anton D…"
               }
             ],
             "supporting_sources": [
@@ -12138,7 +12158,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official Red Army recruitment poster designed by graphic artist Dmitry Moor for the Political Department of the Revolutionary Military Council, published in Moscow in June 1920. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Bolshevik victory in the Russian Civil War, 1918–21?"
                 },
-                "source_context": "From an official Red Army recruitment poster designed by graphic artist Dmitry Moor for the Political Department of the Revolutionary Military Council, published in Moscow in June 1920. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Bolshevik victory in the Russian Civil War, 1918–21?"
+                "source_context": "From an official Red Army recruitment poster designed by graphic artist Dmitry Moor for the Political Department of the Revolutionary Military Council, published in Moscow in June 1920. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Bolshevik victory in the Russian Civil War, 1918–21?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_ep3_sB.mp3",
+                "studio_voice_label": "“Have You Volunteered?”"
               },
               {
                 "id": "rsu_kt2_wb_source_c",
@@ -12151,7 +12173,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From The Russian Turmoil, memoirs published in 1922 by White Army commander General Anton Denikin, reflecting on why White forces failed to defeat the Red Army between 1918 and 1920. Class Discussion: What does Source C reveal about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From The Russian Turmoil, memoirs published in 1922 by White Army commander General Anton Denikin, reflecting on why White forces failed to defeat the Red Army between 1918 and 1920. Class Discussion: What does Source C reveal about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21, and what limitations arise from its author’s motive?"
+                "source_context": "From The Russian Turmoil, memoirs published in 1922 by White Army commander General Anton Denikin, reflecting on why White forces failed to defeat the Red Army between 1918 and 1920. Class Discussion: What does Source C reveal about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_ep3_sC.mp3",
+                "studio_voice_label": "From a report by General Anton D…"
               }
             ],
             "supporting_sources": [
@@ -12594,7 +12618,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_2_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_1",
@@ -14042,7 +14066,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_3_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_2",
@@ -15475,7 +15499,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_3_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_3",
@@ -16933,7 +16957,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_3_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_4",
@@ -18035,7 +18059,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official extract of Protocol No. 2.23 of the Special NKVD Troika in Kharkiv, dated 8 November 1937, sentencing a 63-year-old Ukrainian prisoner to execution by firing squad and confiscation of property. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Purges and the Great Terror of the 1930s?"
                 },
-                "source_context": "From an official extract of Protocol No. 2.23 of the Special NKVD Troika in Kharkiv, dated 8 November 1937, sentencing a 63-year-old Ukrainian prisoner to execution by firing squad and confiscation of property. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Purges and the Great Terror of the 1930s?"
+                "source_context": "From an official extract of Protocol No. 2.23 of the Special NKVD Troika in Kharkiv, dated 8 November 1937, sentencing a 63-year-old Ukrainian prisoner to execution by firing squad and confiscation of property. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Purges and the Great Terror of the 1930s?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_ep3_sB.mp3",
+                "studio_voice_label": "A Secret NKVD Troika Execution O…"
               },
               {
                 "id": "rsu_kt3_wb_source_c",
@@ -18048,7 +18074,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From the memoir Eastern Approaches by British diplomat Fitzroy Maclean, who sat in the courtroom of Moscow’s House of Unions in March 1938 as an eyewitness to the final major Show Trial of Bukharin and Rykov. Class Discussion: What does Source C reveal about the reasons for the Purges and the Great Terror of the 1930s, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From the memoir Eastern Approaches by British diplomat Fitzroy Maclean, who sat in the courtroom of Moscow’s House of Unions in March 1938 as an eyewitness to the final major Show Trial of Bukharin and Rykov. Class Discussion: What does Source C reveal about the reasons for the Purges and the Great Terror of the 1930s, and what limitations arise from its author’s motive?"
+                "source_context": "From the memoir Eastern Approaches by British diplomat Fitzroy Maclean, who sat in the courtroom of Moscow’s House of Unions in March 1938 as an eyewitness to the final major Show Trial of Bukharin and Rykov. Class Discussion: What does Source C reveal about the reasons for the Purges and the Great Terror of the 1930s, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_ep3_sC.mp3",
+                "studio_voice_label": "From the memoirs of British dipl…"
               }
             ],
             "supporting_sources": [
@@ -18211,7 +18239,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official extract of Protocol No. 2.23 of the Special NKVD Troika in Kharkiv, dated 8 November 1937, sentencing a 63-year-old Ukrainian prisoner to execution by firing squad and confiscation of property. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Purges and the Great Terror of the 1930s?"
                 },
-                "source_context": "From an official extract of Protocol No. 2.23 of the Special NKVD Troika in Kharkiv, dated 8 November 1937, sentencing a 63-year-old Ukrainian prisoner to execution by firing squad and confiscation of property. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Purges and the Great Terror of the 1930s?"
+                "source_context": "From an official extract of Protocol No. 2.23 of the Special NKVD Troika in Kharkiv, dated 8 November 1937, sentencing a 63-year-old Ukrainian prisoner to execution by firing squad and confiscation of property. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Purges and the Great Terror of the 1930s?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_ep3_sB.mp3",
+                "studio_voice_label": "A Secret NKVD Troika Execution O…"
               },
               {
                 "id": "rsu_kt3_wb_source_c",
@@ -18224,7 +18254,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From the memoir Eastern Approaches by British diplomat Fitzroy Maclean, who sat in the courtroom of Moscow’s House of Unions in March 1938 as an eyewitness to the final major Show Trial of Bukharin and Rykov. Class Discussion: What does Source C reveal about the reasons for the Purges and the Great Terror of the 1930s, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From the memoir Eastern Approaches by British diplomat Fitzroy Maclean, who sat in the courtroom of Moscow’s House of Unions in March 1938 as an eyewitness to the final major Show Trial of Bukharin and Rykov. Class Discussion: What does Source C reveal about the reasons for the Purges and the Great Terror of the 1930s, and what limitations arise from its author’s motive?"
+                "source_context": "From the memoir Eastern Approaches by British diplomat Fitzroy Maclean, who sat in the courtroom of Moscow’s House of Unions in March 1938 as an eyewitness to the final major Show Trial of Bukharin and Rykov. Class Discussion: What does Source C reveal about the reasons for the Purges and the Great Terror of the 1930s, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_ep3_sC.mp3",
+                "studio_voice_label": "From the memoirs of British dipl…"
               }
             ],
             "supporting_sources": [
@@ -18328,7 +18360,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official extract of Protocol No. 2.23 of the Special NKVD Troika in Kharkiv, dated 8 November 1937, sentencing a 63-year-old Ukrainian prisoner to execution by firing squad and confiscation of property. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Purges and the Great Terror of the 1930s?"
                 },
-                "source_context": "From an official extract of Protocol No. 2.23 of the Special NKVD Troika in Kharkiv, dated 8 November 1937, sentencing a 63-year-old Ukrainian prisoner to execution by firing squad and confiscation of property. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Purges and the Great Terror of the 1930s?"
+                "source_context": "From an official extract of Protocol No. 2.23 of the Special NKVD Troika in Kharkiv, dated 8 November 1937, sentencing a 63-year-old Ukrainian prisoner to execution by firing squad and confiscation of property. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the reasons for the Purges and the Great Terror of the 1930s?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_ep3_sB.mp3",
+                "studio_voice_label": "A Secret NKVD Troika Execution O…"
               },
               {
                 "id": "rsu_kt3_wb_source_c",
@@ -18341,7 +18375,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From the memoir Eastern Approaches by British diplomat Fitzroy Maclean, who sat in the courtroom of Moscow’s House of Unions in March 1938 as an eyewitness to the final major Show Trial of Bukharin and Rykov. Class Discussion: What does Source C reveal about the reasons for the Purges and the Great Terror of the 1930s, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From the memoir Eastern Approaches by British diplomat Fitzroy Maclean, who sat in the courtroom of Moscow’s House of Unions in March 1938 as an eyewitness to the final major Show Trial of Bukharin and Rykov. Class Discussion: What does Source C reveal about the reasons for the Purges and the Great Terror of the 1930s, and what limitations arise from its author’s motive?"
+                "source_context": "From the memoir Eastern Approaches by British diplomat Fitzroy Maclean, who sat in the courtroom of Moscow’s House of Unions in March 1938 as an eyewitness to the final major Show Trial of Bukharin and Rykov. Class Discussion: What does Source C reveal about the reasons for the Purges and the Great Terror of the 1930s, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_ep3_sC.mp3",
+                "studio_voice_label": "From the memoirs of British dipl…"
               }
             ],
             "supporting_sources": [
@@ -18780,7 +18816,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_3_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4_1",
@@ -20221,7 +20257,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_4_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4_2",
@@ -21645,7 +21681,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_4_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4_3",
@@ -23115,7 +23151,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_4_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4_4",
@@ -24249,7 +24285,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official Soviet state construction photograph taken in 1932 at the Dnieper Hydroelectric Station (Dnieproges) in Soviet Ukraine, showing cranes, concrete buttresses, and construction rail lines spanning the river. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the achievements and human cost of Stalin’s Five-Year Plans, 1928–41?"
                 },
-                "source_context": "From an official Soviet state construction photograph taken in 1932 at the Dnieper Hydroelectric Station (Dnieproges) in Soviet Ukraine, showing cranes, concrete buttresses, and construction rail lines spanning the river. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the achievements and human cost of Stalin’s Five-Year Plans, 1928–41?"
+                "source_context": "From an official Soviet state construction photograph taken in 1932 at the Dnieper Hydroelectric Station (Dnieproges) in Soviet Ukraine, showing cranes, concrete buttresses, and construction rail lines spanning the river. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the achievements and human cost of Stalin’s Five-Year Plans, 1928–41?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_ep3_sB.mp3",
+                "studio_voice_label": "Photograph of the Dnieproges Hyd…"
               },
               {
                 "id": "rsu_kt4_wb_source_c",
@@ -24262,7 +24300,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an unpublished diplomatic dispatch sent on 21 June 1932 by British Embassy staff in Moscow to the Foreign Office in London, reporting conditions observed across industrial and rural districts during the First Five-Year Plan. Class Discussion: What does Source C reveal about the achievements and human cost of Stalin’s Five-Year Plans, 1928–41, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From an unpublished diplomatic dispatch sent on 21 June 1932 by British Embassy staff in Moscow to the Foreign Office in London, reporting conditions observed across industrial and rural districts during the First Five-Year Plan. Class Discussion: What does Source C reveal about the achievements and human cost of Stalin’s Five-Year Plans, 1928–41, and what limitations arise from its author’s motive?"
+                "source_context": "From an unpublished diplomatic dispatch sent on 21 June 1932 by British Embassy staff in Moscow to the Foreign Office in London, reporting conditions observed across industrial and rural districts during the First Five-Year Plan. Class Discussion: What does Source C reveal about the achievements and human cost of Stalin’s Five-Year Plans, 1928–41, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_ep3_sC.mp3",
+                "studio_voice_label": "From a confidential report sent…"
               }
             ],
             "supporting_sources": [
@@ -24425,7 +24465,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official Soviet state construction photograph taken in 1932 at the Dnieper Hydroelectric Station (Dnieproges) in Soviet Ukraine, showing cranes, concrete buttresses, and construction rail lines spanning the river. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the achievements and human cost of Stalin’s Five-Year Plans, 1928–41?"
                 },
-                "source_context": "From an official Soviet state construction photograph taken in 1932 at the Dnieper Hydroelectric Station (Dnieproges) in Soviet Ukraine, showing cranes, concrete buttresses, and construction rail lines spanning the river. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the achievements and human cost of Stalin’s Five-Year Plans, 1928–41?"
+                "source_context": "From an official Soviet state construction photograph taken in 1932 at the Dnieper Hydroelectric Station (Dnieproges) in Soviet Ukraine, showing cranes, concrete buttresses, and construction rail lines spanning the river. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the achievements and human cost of Stalin’s Five-Year Plans, 1928–41?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_ep3_sB.mp3",
+                "studio_voice_label": "Photograph of the Dnieproges Hyd…"
               },
               {
                 "id": "rsu_kt4_wb_source_c",
@@ -24438,7 +24480,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an unpublished diplomatic dispatch sent on 21 June 1932 by British Embassy staff in Moscow to the Foreign Office in London, reporting conditions observed across industrial and rural districts during the First Five-Year Plan. Class Discussion: What does Source C reveal about the achievements and human cost of Stalin’s Five-Year Plans, 1928–41, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From an unpublished diplomatic dispatch sent on 21 June 1932 by British Embassy staff in Moscow to the Foreign Office in London, reporting conditions observed across industrial and rural districts during the First Five-Year Plan. Class Discussion: What does Source C reveal about the achievements and human cost of Stalin’s Five-Year Plans, 1928–41, and what limitations arise from its author’s motive?"
+                "source_context": "From an unpublished diplomatic dispatch sent on 21 June 1932 by British Embassy staff in Moscow to the Foreign Office in London, reporting conditions observed across industrial and rural districts during the First Five-Year Plan. Class Discussion: What does Source C reveal about the achievements and human cost of Stalin’s Five-Year Plans, 1928–41, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_ep3_sC.mp3",
+                "studio_voice_label": "From a confidential report sent…"
               }
             ],
             "supporting_sources": [
@@ -24542,7 +24586,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an official Soviet state construction photograph taken in 1932 at the Dnieper Hydroelectric Station (Dnieproges) in Soviet Ukraine, showing cranes, concrete buttresses, and construction rail lines spanning the river. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the achievements and human cost of Stalin’s Five-Year Plans, 1928–41?"
                 },
-                "source_context": "From an official Soviet state construction photograph taken in 1932 at the Dnieper Hydroelectric Station (Dnieproges) in Soviet Ukraine, showing cranes, concrete buttresses, and construction rail lines spanning the river. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the achievements and human cost of Stalin’s Five-Year Plans, 1928–41?"
+                "source_context": "From an official Soviet state construction photograph taken in 1932 at the Dnieper Hydroelectric Station (Dnieproges) in Soviet Ukraine, showing cranes, concrete buttresses, and construction rail lines spanning the river. Class Discussion: How does Source B’s nature, origin, and purpose shape its usefulness for investigating the achievements and human cost of Stalin’s Five-Year Plans, 1928–41?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_ep3_sB.mp3",
+                "studio_voice_label": "Photograph of the Dnieproges Hyd…"
               },
               {
                 "id": "rsu_kt4_wb_source_c",
@@ -24555,7 +24601,9 @@ window.UNIT_DATA = {
                 "teacher_notes": {
                   "source_context": "From an unpublished diplomatic dispatch sent on 21 June 1932 by British Embassy staff in Moscow to the Foreign Office in London, reporting conditions observed across industrial and rural districts during the First Five-Year Plan. Class Discussion: What does Source C reveal about the achievements and human cost of Stalin’s Five-Year Plans, 1928–41, and what limitations arise from its author’s motive?"
                 },
-                "source_context": "From an unpublished diplomatic dispatch sent on 21 June 1932 by British Embassy staff in Moscow to the Foreign Office in London, reporting conditions observed across industrial and rural districts during the First Five-Year Plan. Class Discussion: What does Source C reveal about the achievements and human cost of Stalin’s Five-Year Plans, 1928–41, and what limitations arise from its author’s motive?"
+                "source_context": "From an unpublished diplomatic dispatch sent on 21 June 1932 by British Embassy staff in Moscow to the Foreign Office in London, reporting conditions observed across industrial and rural districts during the First Five-Year Plan. Class Discussion: What does Source C reveal about the achievements and human cost of Stalin’s Five-Year Plans, 1928–41, and what limitations arise from its author’s motive?",
+                "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_ep3_sC.mp3",
+                "studio_voice_label": "From a confidential report sent…"
               }
             ],
             "supporting_sources": [
@@ -25021,7 +25069,7 @@ window.UNIT_DATA = {
       "guided_reading": true,
       "edition": "GCSE Edexcel Paper 3 Option 30",
       "prologue_audio": "/audio/lessons/russia_soviet_union/lesson_4_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "key_individuals": [

@@ -15,6 +15,19 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'data', 'ks2_workbook_tasks');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
+const R2_PDF_MANIFEST_PATH = path.join(ROOT, 'data', 'r2_pdfs_sync_manifest.json');
+const r2PdfKeys = new Set();
+if (fs.existsSync(R2_PDF_MANIFEST_PATH)) {
+  try {
+    const r2 = JSON.parse(fs.readFileSync(R2_PDF_MANIFEST_PATH, 'utf8'));
+    for (const key of Object.keys((r2 && r2.files) || {})) {
+      r2PdfKeys.add(String(key).replace(/^\/+/, ''));
+    }
+  } catch (e) {
+    console.warn('⚠️ Could not parse r2_pdfs_sync_manifest.json:', e.message);
+  }
+}
+
 function writeJsonIfChanged(filePath, outObj) {
   const nextJson = JSON.stringify(outObj, null, 2);
   const existing = fs.existsSync(filePath) ? fs.readFileSync(filePath, 'utf8') : '';
@@ -251,8 +264,9 @@ function parseSpinePages(unitId, unitData, guidance, spineT1ForUnit) {
 }
 
 function assertFileExists(relUrl) {
-  const full = path.join(ROOT, 'public', relUrl.replace(/^\//, ''));
-  if (!fs.existsSync(full)) {
+  const cleanRel = String(relUrl || '').replace(/^\/+/, '');
+  const full = path.join(ROOT, 'public', cleanRel);
+  if (!fs.existsSync(full) && !r2PdfKeys.has(cleanRel)) {
     throw new Error(`Missing PDF asset referenced in sidecar: ${full}`);
   }
   return relUrl;

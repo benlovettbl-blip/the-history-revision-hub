@@ -187,22 +187,26 @@ function renderCaviglioliSvg(cfg) {
     <rect x="8" y="8" width="148" height="22" rx="6" fill="${leftHdrBg}"/>
     <text x="82" y="22.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#ffffff">${escHtml(lh)}</text>
     ${leftItems
-      .map(
-        (it, i) => `
-      <text class="${i === 0 ? 'svg-recall' : ''}" x="16" y="${46 + i * 30}" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="${leftTitleCol}">${leftGlyph} ${escHtml(it.title)}</text>
-      <text x="27" y="${58 + i * 30}" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">${escHtml(it.sub || '')}</text>`,
-      )
+      .map((it, i) => {
+        const tTxt = typeof it === 'string' ? it : it?.title || '';
+        const sTxt = it && typeof it === 'object' && typeof it.sub === 'string' ? it.sub : '';
+        return `
+      <text class="${i === 0 ? 'svg-recall' : ''}" x="16" y="${46 + i * 30}" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="${leftTitleCol}">${leftGlyph} ${escHtml(tTxt)}</text>
+      <text x="27" y="${58 + i * 30}" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">${escHtml(sTxt)}</text>`;
+      })
       .join('')}
 
     <rect x="164" y="8" width="148" height="96" rx="7" fill="#ffffff" stroke="#ef4444" stroke-width="1.8"/>
     <rect x="164" y="8" width="148" height="22" rx="6" fill="#dc2626"/>
     <text x="238" y="22.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.6" font-weight="900" fill="#ffffff">${escHtml(rh)}</text>
     ${rightItems
-      .map(
-        (it, i) => `
-      <text class="${i === 1 ? 'svg-recall' : ''}" x="172" y="${46 + i * 30}" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#991b1b">${rightGlyph} ${escHtml(it.title)}</text>
-      <text x="183" y="${58 + i * 30}" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">${escHtml(it.sub || '')}</text>`,
-      )
+      .map((it, i) => {
+        const tTxt = typeof it === 'string' ? it : it?.title || '';
+        const sTxt = it && typeof it === 'object' && typeof it.sub === 'string' ? it.sub : '';
+        return `
+      <text class="${i === 1 ? 'svg-recall' : ''}" x="172" y="${46 + i * 30}" font-family="Inter,sans-serif" font-size="9.2" font-weight="900" fill="#991b1b">${rightGlyph} ${escHtml(tTxt)}</text>
+      <text x="183" y="${58 + i * 30}" font-family="Inter,sans-serif" font-size="8.2" font-weight="600" fill="#334155">${escHtml(sTxt)}</text>`;
+      })
       .join('')}
   </svg>`;
 }

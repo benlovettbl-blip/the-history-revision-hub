@@ -1811,7 +1811,7 @@ export default {
       "enquiryQuestion": "How did steam power and Hampshire ironmaking drive Britain’s Industrial Revolution?",
       "banner_caption": "Thomas Frederick Burney’s watercolour of The Iron Bridge at Coalbrookdale (c. 1780s), the world’s first major cast-iron arch bridge spanning the River Severn Gorge in Shropshire.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "causal_pie",
         "live_lab": true,
@@ -3377,7 +3377,7 @@ export default {
       "enquiryQuestion": "How harsh was factory life, and why did Parliament pass the 1833 Act?",
       "banner_caption": "Quarry Bank Mill, Styal, Cheshire (founded by Samuel Greg in 1784): Preserved multi-storey red-brick textile factory where waterwheels, Boulton & Watt steam engines, and pauper apprentices drove relentless cotton production.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "weighing_pyramid",
         "live_lab": false,
@@ -4944,7 +4944,7 @@ export default {
       "enquiryQuestion": "Did rapid industrial growth make Victorian cities unlivable—and how did they change?",
       "banner_caption": "William Wyld’s Manchester from Kersal Moor (1852), showing scores of coal-fired cotton-mill chimneys smoking across 'Cottonopolis' as rapid industrial urbanisation transformed northern England.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "living_graph",
         "live_lab": true,
@@ -6581,7 +6581,7 @@ export default {
       "enquiryQuestion": "Why did working people protest between 1811 and 1834, and how did rulers respond?",
       "banner_caption": "Richard Carlile, St Peter’s Field, Manchester, 16 August 1819 (October 1819): Manchester Yeomanry cavalry charging with drawn sabres into 60,000 unarmed men, women, and children gathered around Henry Hunt’s hustings to demand parliamentary reform.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -8317,7 +8317,7 @@ export default {
       "enquiryQuestion": "How did protest and reform gradually expand the right to vote by 1872?",
       "banner_caption": "Sir George Hayter’s The House of Commons, 1833, commemorating the opening session of Britain’s newly reformed Parliament at Westminster in February 1833 after the Great Reform Act.",
       "prologue_audio": "/audio/lessons/industrialisation_and_empire/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "historiography_spectrum",
         "live_lab": true,

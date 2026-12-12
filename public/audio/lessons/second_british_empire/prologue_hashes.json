@@ -2,54 +2,39 @@
   "version": 1,
   "clips": {
     "lesson_1_prologue": {
-      "hash": "b66c30b8d5dae37b",
-      "textHash": "b66c30b8d5dae37b",
-      "bytes": 107856,
+      "hash": "f71e784891d31f57",
+      "bytes": 90956,
       "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:24:41.000Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:11:37.389Z"
     },
     "lesson_2_prologue": {
-      "hash": "a12266179e0aedc6",
-      "textHash": "a12266179e0aedc6",
-      "bytes": 97056,
+      "hash": "7e70d032b847724e",
+      "bytes": 80780,
       "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:24:41.000Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:11:37.821Z"
     },
     "lesson_3_prologue": {
-      "hash": "0d796a13e6cdb4fd",
-      "textHash": "0d796a13e6cdb4fd",
-      "bytes": 99360,
+      "hash": "65705684fc005315",
+      "bytes": 81932,
       "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:24:41.000Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:11:38.261Z"
     },
     "lesson_4_prologue": {
-      "hash": "d6622bd4f958e7ff",
-      "textHash": "d6622bd4f958e7ff",
-      "bytes": 99216,
+      "hash": "b6b2248bf7df0494",
+      "bytes": 83564,
       "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:24:41.000Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:11:38.685Z"
     },
     "lesson_5_prologue": {
-      "hash": "7372a2af96a22b0c",
-      "textHash": "7372a2af96a22b0c",
-      "bytes": 110880,
+      "hash": "f96eb3f2e5b1a30a",
+      "bytes": 93164,
       "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:24:41.000Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:11:39.133Z"
     }
   }
 }

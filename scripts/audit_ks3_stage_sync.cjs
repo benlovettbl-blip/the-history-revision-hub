@@ -34,6 +34,7 @@ const KS3_UNITS = [
   'cold_war',
   'post_war_britain',
   'australia',
+  'us_civil_rights',
 ];
 
 function auditUnit(unitId) {

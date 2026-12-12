@@ -406,6 +406,62 @@
       "voiceKey": "female_historian",
       "badge": "Historian 1 · Academic View",
       "updatedAt": "2026-12-05T19:08:03.748Z"
+    },
+    "lesson_1_4_ep3_sC": {
+      "hash": "0cac801807c3cdf0",
+      "bytes": 119276,
+      "voiceKey": "male_historian",
+      "badge": "From a newspaper article by Vlad…",
+      "updatedAt": "2026-12-12T22:11:23.649Z"
+    },
+    "lesson_2_4_ep3_sC": {
+      "hash": "a204bda35f351e4d",
+      "bytes": 123212,
+      "voiceKey": "male_historian",
+      "badge": "From a report by General Anton D…",
+      "updatedAt": "2026-12-12T22:11:35.288Z"
+    },
+    "lesson_3_4_ep3_sC": {
+      "hash": "675d767c24d5bb7e",
+      "bytes": 131468,
+      "voiceKey": "male_historian",
+      "badge": "From the memoirs of British dipl…",
+      "updatedAt": "2026-12-12T22:11:35.995Z"
+    },
+    "lesson_4_4_ep3_sC": {
+      "hash": "8fc17326766f1416",
+      "bytes": 129548,
+      "voiceKey": "male_historian",
+      "badge": "From a confidential report sent…",
+      "updatedAt": "2026-12-12T22:11:36.850Z"
+    },
+    "lesson_2_4_ep3_sB": {
+      "hash": "0947582a05af48b1",
+      "bytes": 120620,
+      "voiceKey": "female_historian",
+      "badge": "“Have You Volunteered?”",
+      "updatedAt": "2026-12-12T22:18:34.206Z"
+    },
+    "lesson_3_4_ep3_sB": {
+      "hash": "9c2a518028e9a209",
+      "bytes": 138380,
+      "voiceKey": "female_historian",
+      "badge": "A Secret NKVD Troika Execution O…",
+      "updatedAt": "2026-12-12T22:18:37.102Z"
+    },
+    "lesson_1_4_ep3_sB": {
+      "hash": "4687653566494131",
+      "bytes": 124748,
+      "voiceKey": "female_historian",
+      "badge": "A photograph of Armed Red Guards…",
+      "updatedAt": "2026-12-12T22:18:53.667Z"
+    },
+    "lesson_4_4_ep3_sB": {
+      "hash": "7920afab1479f687",
+      "bytes": 121772,
+      "voiceKey": "female_historian",
+      "badge": "Photograph of the Dnieproges Hyd…",
+      "updatedAt": "2026-12-12T22:18:58.941Z"
     }
   }
 }

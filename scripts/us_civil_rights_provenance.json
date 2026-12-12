@@ -1,0 +1,86 @@
+[
+  {
+    "asset_path": "/images/us_civil_rights/museum_01_green_book_1954.jpg",
+    "role": "museum_1",
+    "commons_title": "File:The Negro Travelers' Green Book 1954.pdf",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Negro_Travelers%27_Green_Book_1954.pdf",
+    "license": "CC0",
+    "artist": "Victor Hugo Green",
+    "date": "1954",
+    "description": "The Green Book was a travel guide published between 1936 and 1966 that listed hotels, restaurants, bars, gas stations, etc. where Black travelers would be welcome.\n21 volumes, 1937 - 1964. According to legal research done by NYPL staff, those 21 volumes have n",
+    "width": 960,
+    "height": 1302
+  },
+  {
+    "asset_path": "/images/us_civil_rights/museum_02_montgomery_bus_2857_henry_ford.jpg",
+    "role": "museum_2",
+    "commons_title": "File:Rosa Parks Bus - The Henry Ford Museum (53624306174).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_Bus_-_The_Henry_Ford_Museum_(53624306174).jpg",
+    "license": "CC BY 2.0",
+    "artist": "ajay_suresh",
+    "date": "2024-03-28 11:22",
+    "description": "Dearborn, Michigan",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "asset_path": "/images/us_civil_rights/museum_03_woolworth_lunch_counter_nmah.jpg",
+    "role": "museum_3",
+    "commons_title": "File:Greensboro Lunch Counter at American History Museum (4848853380).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Greensboro_Lunch_Counter_at_American_History_Museum_(4848853380).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Eric Chan from Hollywood, United States",
+    "date": "2010-07-21 08:09",
+    "description": "I think they actually up and lifted the famous counter where protesters first challenged the separate-but-equal rule.",
+    "width": 1280,
+    "height": 852
+  },
+  {
+    "asset_path": "/images/us_civil_rights/museum_04_march_on_washington_program_1963.jpg",
+    "role": "museum_4",
+    "commons_title": "File:March on Washington for Jobs and Freedom - Lincoln Memorial Program 1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:March_on_Washington_for_Jobs_and_Freedom_-_Lincoln_Memorial_Program_1.jpg",
+    "license": "Public domain",
+    "artist": "Uncredited",
+    "date": "1963",
+    "description": "Program from the March on Washington for Jobs and Freedom at the Lincoln Memorial. The program is a single page folded in half to create a booklet. The top of the front page has the march title and date in large black letters underlined by a black decorative b",
+    "width": 700,
+    "height": 1042
+  },
+  {
+    "asset_path": "/images/us_civil_rights/museum_05_lbj_voting_rights_pen_1965.jpg",
+    "role": "museum_5",
+    "commons_title": "File:Ceremonial Pen Used By President Lyndon Johnson To Sign The Voting Rights Act.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ceremonial_Pen_Used_By_President_Lyndon_Johnson_To_Sign_The_Voting_Rights_Act.jpg",
+    "license": "CC0",
+    "artist": "The White House",
+    "date": "1965",
+    "description": "When a U.S. President signs a bill, a select number of people receive pens used for the occasion. This ceremonial pen was given to journalist Ethel L. Payne (1911-1991) in recognition for her civil rights activism. The fountain pen’s metal nib connects to a bl",
+    "width": 1280,
+    "height": 764
+  },
+  {
+    "asset_path": "/images/us_civil_rights/museum_06_bristol_omnibus_setright_ticket_1960.jpg",
+    "role": "museum_6",
+    "commons_title": "File:Setright ticket BOC 1960.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Setright_ticket_BOC_1960.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Gcsspullin",
+    "date": "2019-05-25 22:32:58",
+    "description": "Setright bus ticket showing a single fare paid of 1s 3d, issued at stage 26 on July 28 (1960), ticket serial 390 by machine BT976",
+    "width": 1280,
+    "height": 587
+  },
+  {
+    "asset_path": "/images/us_civil_rights/uscr_l5_s5_alice_irby_poll_tax_receipt_1966.jpg",
+    "role": "lesson_5_source_e",
+    "commons_title": "File:Poll tax receipt for Alice Irby in Selma, Alabama, January 29, 1966.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Poll_tax_receipt_for_Alice_Irby_in_Selma,_Alabama,_January_29,_1966.jpg",
+    "license": "CC0",
+    "artist": "Unknown authorUnknown author",
+    "date": "1966-01-29",
+    "description": "Poll tax receipt for Alice Irby in Selma, Alabama, January 29, 1966",
+    "width": 1280,
+    "height": 929
+  }
+]

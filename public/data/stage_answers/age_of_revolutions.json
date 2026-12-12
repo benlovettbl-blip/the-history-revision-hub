@@ -1,0 +1,1149 @@
+{
+  "unit_id": "age_of_revolutions",
+  "lessons": {
+    "l1_fall_of_old_regime": [
+      {
+        "stage": 1,
+        "prose_hash": "a4e4b5384b",
+        "question_hash": "1d164ee242",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "The First Estate and Second Estate owned vast lands yet dodged most direct taxes"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Bad harvests in 1788 pushed bread prices sky-high just as Louis XVI ran out of cash.",
+        "prose_fp": "ebb80609"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "11a6241974",
+        "question_hash": "47373dc95c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "By spring 1789, a Paris labourer spent four fifths of his wages just to buy loaves of bread"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Blocked inside the hall, Third Estate lawyers refused to back down.",
+        "prose_fp": "22f75a3e"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "fc7fb7699f",
+        "question_hash": "ad561ae8fe",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Three days later, royal guards locked their usual meeting room in Versailles"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Alarmed by the oath, the king surrounded Paris with troops—sparking panic on the streets.",
+        "prose_fp": "84ce841a"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "06e3b4b47c",
+        "question_hash": "6cd36f03a5",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "On 14 July 1789, Paris crowds seized muskets and stormed the medieval Bastille fortress for gunpowder"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Still, King Louis stalled on signing the new rights while Paris grew hungry again.",
+        "prose_fp": "9cfe4b31"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "d0439749d4",
+        "question_hash": "0294ad7105",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "On 5 October 1789, nearly seven thousand angry Paris market women marched twelve miles through rain dragging cannons"
+          }
+        ],
+        "context": [],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Living inside Paris under crowd watch, Louis XVI faced harder choices as European monarchs grew alarmed.",
+        "prose_fp": "fb2cb9b1"
+      }
+    ],
+    "l2_liberty_equality_or_terror": [
+      {
+        "stage": 1,
+        "prose_hash": "1340cc8711",
+        "question_hash": "dfbe77f085",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Guards caught him at Varennes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Three Estates & Debt",
+            "bullet": "Three Estates & Debt → Bad harvests in 1788 pushed bread prices sky-high just as Louis XVI ran out of cash"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: As foreign armies closed on Paris, working crowds toppled the monarchy altogether.",
+        "prose_fp": "f7a510c6"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "15ff598ee7",
+        "question_hash": "86cab2cefe",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Their name mocked noble silk knee-breeches, since poor tradesmen wore long wool trousers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Three Estates & Debt",
+            "bullet": "Three Estates & Debt → Bad harvests in 1788 pushed bread prices sky-high just as Louis XVI ran out of cash"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Beheading a king shocked Britain, Spain, and Austria into joining a grand war against France.",
+        "prose_fp": "340432d0"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "7fd45fe3f7",
+        "question_hash": "25fb6f47b3",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "At the same time, devout western peasants rose up in the Vendée civil war"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Three Estates & Debt",
+            "bullet": "Three Estates & Debt → Bad harvests in 1788 pushed bread prices sky-high just as Louis XVI ran out of cash"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: In July 1793, the murder of radical writer Marat convinced leaders that enemies hid everywhere.",
+        "prose_fp": "ccbf7136"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "2287b81722",
+        "question_hash": "a3ffcdccbf",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Artist Jacques-Louis David painted him like a calm saint, sparking wild fury"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Three Estates & Debt",
+            "bullet": "Three Estates & Debt → Bad harvests in 1788 pushed bread prices sky-high just as Louis XVI ran out of cash"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Yet even amidst the Terror, radical delegates in Paris passed one breathtaking law of freedom.",
+        "prose_fp": "8f648bc4"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "aa75733011",
+        "question_hash": "a9e9cf76b9",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Rising in 1791, rebel troops led by Toussaint Louverture beat French planters"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Three Estates & Debt",
+            "bullet": "Three Estates & Debt → Bad harvests in 1788 pushed bread prices sky-high just as Louis XVI ran out of cash"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Years later, however, Napoleon Bonaparte would try to drag Caribbean colonies back into bondage.",
+        "prose_fp": "94303fb4"
+      }
+    ],
+    "l3_napoleon_bonaparte": [
+      {
+        "stage": 1,
+        "prose_hash": "30974d3a46",
+        "question_hash": "7eff92e538",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In November 1799, young army hero Napoleon Bonaparte led a coup d’état and seized rule"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Flight & War",
+            "bullet": "Royal Flight & War → As foreign armies closed on Paris, working crowds toppled the monarchy altogether"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Yet as First Consul and Emperor, he kept key parts of 1789 while rolling others backwards.",
+        "prose_fp": "2fed4184"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "ab7bf1d088",
+        "question_hash": "ca98a7798c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Men gained equal courts, faiths gained protection, and army posts went by talent rather than noble birth"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Flight & War",
+            "bullet": "Royal Flight & War → As foreign armies closed on Paris, working crowds toppled the monarchy altogether"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Beyond France’s borders, Napoleon exported that legal code on the point of bayonets.",
+        "prose_fp": "7ab69e1d"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "671ae5cd44",
+        "question_hash": "9f4313c184",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Napoleon tried starving British trade with his 1806 Continental System"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Flight & War",
+            "bullet": "Royal Flight & War → As foreign armies closed on Paris, working crowds toppled the monarchy altogether"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Unwilling to stop expanding, Napoleon made a fatal gamble eastwards in 1812.",
+        "prose_fp": "056ddee1"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "42664c2c11",
+        "question_hash": "3a54f5d5ba",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Russian armies drew back, burned grain, and left Moscow in flames"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Flight & War",
+            "bullet": "Royal Flight & War → As foreign armies closed on Paris, working crowds toppled the monarchy altogether"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Sensing weakness, Britain, Prussia, Austria, and Russia united to push Napoleon back into Paris.",
+        "prose_fp": "955082c3"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "783d897dcf",
+        "question_hash": "dc0dad82a3",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "On 18 June 1815 at Waterloo, the Duke of Wellington held firm until Blücher’s Prussians broke the French flank"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Royal Flight & War",
+            "bullet": "Royal Flight & War → As foreign armies closed on Paris, working crowds toppled the monarchy altogether"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Even with restored kings back on their thrones after 1815, ideas of constitutions refused to die.",
+        "prose_fp": "d62d90fa"
+      }
+    ],
+    "l4_revolution_abroad_reform_home": [
+      {
+        "stage": 1,
+        "prose_hash": "c547ffc94b",
+        "question_hash": "071a2a26c7",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Yet after 1815, crowned kings across Europe banned critics again"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Coup & Self-Coronation",
+            "bullet": "Coup & Self-Coronation → Yet as First Consul and Emperor, he kept key parts of 1789 while rolling others backwards"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Across Belgium and Poland, crowds watched Paris—forcing European monarchs to tighten or yield.",
+        "prose_fp": "26b9e4b3"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "f3154b12c0",
+        "question_hash": "fe1ff12fe2",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In August 1819, cavalry charged sixty thousand peaceful marchers at Peterloo, killing eighteen"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Coup & Self-Coronation",
+            "bullet": "Coup & Self-Coronation → Yet as First Consul and Emperor, he kept key parts of 1789 while rolling others backwards"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Shut out again, British working-class men and women launched their biggest peaceful movement yet.",
+        "prose_fp": "d562ac9e"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "2395f41747",
+        "question_hash": "b5efc76ee8",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "They wanted votes for all men, secret ballots, and paid MPs"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Coup & Self-Coronation",
+            "bullet": "Coup & Self-Coronation → Yet as First Consul and Emperor, he kept key parts of 1789 while rolling others backwards"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Meanwhile, continental Europe erupted far more violently in the spring of 1848.",
+        "prose_fp": "de9bcbf4"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "18db2c967a",
+        "question_hash": "3a4c79af5c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Crop blight and high bread prices hit states where kings banned unions and blocked free votes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Coup & Self-Coronation",
+            "bullet": "Coup & Self-Coronation → Yet as First Consul and Emperor, he kept key parts of 1789 while rolling others backwards"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Even where 1848 soldiers recaptured streets, democratic reform kept widening in Britain.",
+        "prose_fp": "50aed3e5"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "f7ea1af389",
+        "question_hash": "a78565f385",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In 1846, they scrapped the Corn Laws to make bread cheaper"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Coup & Self-Coronation",
+            "bullet": "Coup & Self-Coronation → Yet as First Consul and Emperor, he kept key parts of 1789 while rolling others backwards"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Leaving British women completely excluded from 1867 and 1884 sparked a dedicated movement for Votes for Women.",
+        "prose_fp": "f6fb5eb6"
+      }
+    ],
+    "l5_petitions_to_deeds_not_words": [
+      {
+        "stage": 1,
+        "prose_hash": "64ec84a635",
+        "question_hash": "65449ddcdf",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "MPs voted it down, even while giving more men the ballot in 1867 and 1884"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wollstonecraft & 1830",
+            "bullet": "Wollstonecraft & 1830 → Across Belgium and Poland, crowds watched Paris—forcing European monarchs to tighten or yield"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Faced with endless parliamentary talk-outs, divided local clubs formed one national federation in 1897.",
+        "prose_fp": "be87c60d"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "7c1acba8ef",
+        "question_hash": "dec95e9200",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Her calm wing argued only lawful pressure could win trust"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wollstonecraft & 1830",
+            "bullet": "Wollstonecraft & 1830 → Across Belgium and Poland, crowds watched Paris—forcing European monarchs to tighten or yield"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: When peaceful persuasion still brought zero parliamentary bills, younger Manchester women lost patience.",
+        "prose_fp": "9ee8ce06"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "96d4b111c1",
+        "question_hash": "81ec1b3cc5",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Her group’s bold motto cried: “Deeds, not words"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wollstonecraft & 1830",
+            "bullet": "Wollstonecraft & 1830 → Across Belgium and Poland, crowds watched Paris—forcing European monarchs to tighten or yield"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Arrests in Manchester electrified national newspapers, turning \"Suffragette\" from a sneer into pride.",
+        "prose_fp": "205c8647"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c4cfaa0b01",
+        "question_hash": "652c706457",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "On Women’s Sunday, up to half a million gathered in Hyde Park beneath purple, white, and green flags"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wollstonecraft & 1830",
+            "bullet": "Wollstonecraft & 1830 → Across Belgium and Poland, crowds watched Paris—forcing European monarchs to tighten or yield"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Yet Prime Minister Asquith kept blocking bills—leading directly to violent clashes by 1910.",
+        "prose_fp": "182490bc"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "9a616f24b2",
+        "question_hash": "77d39bf5c2",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Instead, Prime Minister Herbert Asquith dropped the bill and called an election"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Wollstonecraft & 1830",
+            "bullet": "Wollstonecraft & 1830 → Across Belgium and Poland, crowds watched Paris—forcing European monarchs to tighten or yield"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: After Black Friday, suffragettes vowed never again to offer only their bodies to police batons.",
+        "prose_fp": "0baae0ab"
+      }
+    ],
+    "l6_militancy_martyrdom_backlash": [
+      {
+        "stage": 1,
+        "prose_hash": "ba96ed04d8",
+        "question_hash": "2e213c0ae3",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "On 2 April 1911, thousands joined the Census Boycott"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mill, Becker & Local Votes",
+            "bullet": "Mill, Becker & Local Votes → Faced with endless parliamentary talk-outs, divided local clubs formed one national federation in 1897"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Inside Britain’s jails, locked-up militants turned their own bodies into the next battleground.",
+        "prose_fp": "3e4b72d5"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "a6df892e91",
+        "question_hash": "93db1581c6",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Ministers replied with brutal force-feeding"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mill, Becker & Local Votes",
+            "bullet": "Mill, Becker & Local Votes → Faced with endless parliamentary talk-outs, divided local clubs formed one national federation in 1897"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of hunger strikes & prison force-feeding was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Terrified a prisoner might die under their tubes inside jail, ministers rushed through a cruel legal fix.",
+        "prose_fp": "3bb99121"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f58b4c4326",
+        "question_hash": "5390e6cc88",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "It let starving prisoners out temporarily on licence"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mill, Becker & Local Votes",
+            "bullet": "Mill, Becker & Local Votes → Faced with endless parliamentary talk-outs, divided local clubs formed one national federation in 1897"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Less than two months later, one dramatic afternoon at Epsom Downs stunned the entire country.",
+        "prose_fp": "bb67c78a"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "168e95805e",
+        "question_hash": "8d5a9d7a46",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "She stepped right into the path of King George V’s galloping horse, Anmer"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mill, Becker & Local Votes",
+            "bullet": "Mill, Becker & Local Votes → Faced with endless parliamentary talk-outs, divided local clubs formed one national federation in 1897"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of emily wilding davison at the derby was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Six thousand white-clad marchers attended her London funeral, yet anti-suffrage opponents also shouted back.",
+        "prose_fp": "31db5875"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "07834b754a",
+        "question_hash": "254d43cb83",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Voters felt disgust at police blows on Black Friday, force-feeding tubes, and Cat and Mouse chases"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Mill, Becker & Local Votes",
+            "bullet": "Mill, Becker & Local Votes → Faced with endless parliamentary talk-outs, divided local clubs formed one national federation in 1897"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of did militancy help or spark deadly backlash? was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Then in August 1914, sudden European war changed Britain’s entire political landscape overnight.",
+        "prose_fp": "c24ca7eb"
+      }
+    ],
+    "l7_war_1918_and_equal_vote": [
+      {
+        "stage": 1,
+        "prose_hash": "1cf1bc507a",
+        "question_hash": "19bab2f475",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Ministers freed jailed suffragettes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Census Boycott & Militancy",
+            "bullet": "Census Boycott & Militancy → Inside Britain’s jails, locked-up militants turned their own bodies into the next battleground"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Yet not every suffragette backed the war truce—one Pankhurst kept pushing inside London’s East End.",
+        "prose_fp": "c3d79382"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "0d75a2ba5d",
+        "question_hash": "0a94b1692c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Modern scholars stress two deeper causes"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Census Boycott & Militancy",
+            "bullet": "Census Boycott & Militancy → Inside Britain’s jails, locked-up militants turned their own bodies into the next battleground"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of sylvia pankhurst & soldiers’ votes crisis was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Reopening Britain’s voting rules for soldiers created an unstoppable opening for women too.",
+        "prose_fp": "7d2093eb"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "d4be3fe81e",
+        "question_hash": "91ef0ee192",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Around 8"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Census Boycott & Militancy",
+            "bullet": "Census Boycott & Militancy → Inside Britain’s jails, locked-up militants turned their own bodies into the next battleground"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: MPs kept women at thirty purposely to ensure women would not outnumber men at ballot boxes.",
+        "prose_fp": "2a67f9fe"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "b8e295956f",
+        "question_hash": "27e820e7d8",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In 1918, Constance Markievicz became the first woman elected to Parliament, though she refused her seat for Irish freedom"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Census Boycott & Militancy",
+            "bullet": "Census Boycott & Militancy → Inside Britain’s jails, locked-up militants turned their own bodies into the next battleground"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Slowly, fear that young women voters would ruin Parliament faded away in the 1920s.",
+        "prose_fp": "c88549d9"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "7df81e0b57",
+        "question_hash": "d4162e66c8",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Prime Minister Stanley Baldwin passed the Equal Franchise Act on 2 July 1928"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Census Boycott & Militancy",
+            "bullet": "Census Boycott & Militancy → Inside Britain’s jails, locked-up militants turned their own bodies into the next battleground"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: One hundred and thirty-nine years after 1789, ordinary men and women stood legally equal at the British ballot box.",
+        "prose_fp": "7c0dde9f"
+      }
+    ]
+  }
+}

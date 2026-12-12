@@ -5,8 +5,8 @@
     "cw_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
       "watchQuestion": "These American and Soviet officers are grinning like old friends in April 1945. Why might their wartime handshake fall apart the moment Nazi Germany surrenders?",
-      "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "cold_war_lesson_1_banner"
       ],
@@ -15,7 +15,7 @@
       "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
       "audio": "/audio/source_tours/cw_l1_banner.mp3",
       "credit": "Pfc. William E. Poulson, U.S. Army Signal Corps, 'East Meets West' at Torgau (April 1945) • U.S. National Archives, NARA 111-SC-205228 (Public Domain)",
-      "durationSec": 41,
+      "durationSec": 38.2,
       "beats": [
         {
           "id": "b1",
@@ -29,7 +29,7 @@
         {
           "id": "b2",
           "label": "2. 'East Meets West'",
-          "startSec": 13.2,
+          "startSec": 12.3,
           "scale": 2.15,
           "originX": 84,
           "originY": 46,
@@ -38,7 +38,7 @@
         {
           "id": "b3",
           "label": "3. The Last Warm Embrace",
-          "startSec": 25.9,
+          "startSec": 24.2,
           "scale": 2,
           "originX": 58,
           "originY": 64,
@@ -87,12 +87,15 @@
           "originY": 31,
           "subtitle": "Beside his wooden desk rack sits neat paperwork. Circulated to Western allies in 1942, this reassuring 'Uncle Joe' portrait masked ruthless one-party police terror."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "cw_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Watch the wooden steps just beside Lenin’s podium as the camera moves closer.",
+        "question": "Stalin later erased Trotsky from copies of this famous photograph. What does altering an archival image reveal about how Soviet rulers protected their authority?"
+      },
       "matchSourceIds": [
         "cw_l1_src_b"
       ],
@@ -133,17 +136,13 @@
           "originY": 78,
           "subtitle": "Packed soldiers and workers listen across the square. By replacing multi-party democracy with iron one-party rule, Lenin forged the system Western capitalism feared."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Watch the wooden steps just beside Lenin’s podium as the camera moves closer.",
-        "question": "Stalin later erased Trotsky from copies of this famous photograph. What does altering an archival image reveal about how Soviet rulers protected their authority?"
-      }
+      ]
     },
     "cw_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Three small flags still share one table at Potsdam, yet the Americans hold an atomic secret while Stalin’s army holds half of Europe. What could break this alliance next?",
       "ctaLabel": "Enter the Scene (0:41)",
+      "watchQuestion": "Three small flags still share one table at Potsdam, yet the Americans hold an atomic secret while Stalin’s army holds half of Europe. What could break this alliance next?",
       "matchSourceIds": [
         "cold_war_lesson_2_banner"
       ],
@@ -224,12 +223,15 @@
           "originY": 44,
           "subtitle": "Look at the firm, unsmiling set of his mouth. Armed with atomic power at Potsdam, Truman vowed to stop Soviet expansion in Eastern Europe."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "cw_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the contrast between Roosevelt’s sunken face, Churchill’s grip, and Stalin’s calm posture.",
+        "question": "All three leaders posed together as victorious allies in February 1945. Why did outward unity in this photograph hide deep mistrust over post-war Europe?"
+      },
       "matchSourceIds": [
         "cw_l2_src_a"
       ],
@@ -270,17 +272,13 @@
           "originY": 52,
           "subtitle": "On the right, Stalin smiles calmly in his greatcoat and boots. With Red Army tanks already standing across Poland, promises made at Yalta soon unravelled."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the contrast between Roosevelt’s sunken face, Churchill’s grip, and Stalin’s calm posture.",
-        "question": "All three leaders posed together as victorious allies in February 1945. Why did outward unity in this photograph hide deep mistrust over post-war Europe?"
-      }
+      ]
     },
     "cw_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Why are Western pilots landing coal and flour over bombed rubble instead of sending supply trains into West Berlin, and what kind of standoff has Stalin created?",
       "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "Why are Western pilots landing coal and flour over bombed rubble instead of sending supply trains into West Berlin, and what kind of standoff has Stalin created?",
       "matchSourceIds": [
         "cold_war_lesson_3_banner"
       ],
@@ -323,7 +321,7 @@
     "cw_l3_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Fulton Clue (0:39)",
+      "ctaLabel": "Fulton Clue (0:40)",
       "matchSourceIds": [
         "cold_war_lesson_3_cameo"
       ],
@@ -332,7 +330,7 @@
       "image": "/images/gcse_cold_war/kt1/cw_l2_iconic_truman_churchill_fulton_1946.jpg",
       "audio": "/audio/source_tours/cw_l3_cameo.mp3",
       "credit": "Abbie Rowe, National Park Service, Truman and Churchill Aboard the B&O Special Train (4 March 1946) • Harry S. Truman Library / NARA NAID 199350 (Public Domain)",
-      "durationSec": 39,
+      "durationSec": 40.5,
       "beats": [
         {
           "id": "b1",
@@ -346,7 +344,7 @@
         {
           "id": "b2",
           "label": "2. Truman’s Quiet Endorsement",
-          "startSec": 12.8,
+          "startSec": 13.3,
           "scale": 2.05,
           "originX": 66,
           "originY": 44,
@@ -355,18 +353,21 @@
         {
           "id": "b3",
           "label": "3. Bound for the Iron Curtain Speech",
-          "startSec": 25.5,
+          "startSec": 26.5,
           "scale": 2,
           "originX": 50,
           "originY": 75,
           "subtitle": "Below the railing hangs the Capitol badge of the Baltimore and Ohio Special. Next afternoon in Fulton, Churchill declared an Iron Curtain had split Europe."
         }
-      ],
-      "targetStage": 1
+      ]
     },
     "cw_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the humble barracks cot, knotted handkerchiefs, and ration box beside the pilot.",
+        "question": "American press photographers widely published images of pilots tying sweets to handkerchiefs. Why were stories like this so valuable to the United States in 1948?"
+      },
       "matchSourceIds": [
         "cw_l3_src_d"
       ],
@@ -407,17 +408,13 @@
           "originY": 20,
           "subtitle": "Spare parachute silk hangs from the ceiling rafters above. Dropping twenty-three tons of sweets over blockaded Berlin turned former wartime foes into lifelong Western allies."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the humble barracks cot, knotted handkerchiefs, and ration box beside the pilot.",
-        "question": "American press photographers widely published images of pilots tying sweets to handkerchiefs. Why were stories like this so valuable to the United States in 1948?"
-      }
+      ]
     },
     "cw_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Inside this tense Cabinet Room, advisers lean over maps while Robert Kennedy watches from the shadows. What kind of crisis forces leaders to negotiate in secret at DEFCON 2?",
       "ctaLabel": "Enter the Scene (0:41)",
+      "watchQuestion": "Inside this tense Cabinet Room, advisers lean over maps while Robert Kennedy watches from the shadows. What kind of crisis forces leaders to negotiate in secret at DEFCON 2?",
       "matchSourceIds": [
         "cold_war_lesson_4_banner"
       ],
@@ -498,12 +495,15 @@
           "originY": 40,
           "subtitle": "Notice the fine tension lines around his eyes. Judging young Kennedy inexperienced, Khrushchev gambled on sneaking Soviet nuclear missiles ninety miles from Florida."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "cw_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the white analyst lines and typed labels stamped over the grey aerial clearing.",
+        "question": "Without those intelligence labels, this clearing looks almost ordinary. Why did Kennedy later release declassified U-2 photographs publicly at the United Nations?"
+      },
       "matchSourceIds": [
         "cw_l4_src_a"
       ],
@@ -544,17 +544,13 @@
           "originY": 56,
           "subtitle": "On the right, tidy rows labelled 'TENT AREAS' betray secret Red Army crews. Shown to Kennedy two mornings later, this photograph ignited the Cuban Missile Crisis."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Follow the white analyst lines and typed labels stamped over the grey aerial clearing.",
-        "question": "Without those intelligence labels, this clearing looks almost ordinary. Why did Kennedy later release declassified U-2 photographs publicly at the United Nations?"
-      }
+      ]
     },
     "cw_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "If the Cold War kept Europe peaceful, why are five American helicopters banking over tropical jungle above a sandbagged airstrip in Vietnam?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "If the Cold War kept Europe peaceful, why are five American helicopters banking over tropical jungle above a sandbagged airstrip in Vietnam?",
       "matchSourceIds": [
         "cold_war_lesson_5_banner"
       ],
@@ -635,12 +631,15 @@
           "originY": 46,
           "subtitle": "Turned away by Western democracies, he embraced Lenin’s anti-colonial communism—building a movement that defeated both French empire and American containment."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "cw_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the cramped dark earth opening with the heavy explosives hauled by hand.",
+        "question": "What does an American engineer climbing into narrow hand-dug tunnels reveal about the limits of superpower bombers and modern military technology?"
+      },
       "matchSourceIds": [
         "cw_l5_src_d"
       ],
@@ -681,17 +680,13 @@
           "originY": 48,
           "subtitle": "Beside the scrub, another soldier readies spare charges. Stretching over a hundred miles underground with hospitals and kitchens, Viet Cong tunnels blunted American airpower."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the cramped dark earth opening with the heavy explosives hauled by hand.",
-        "question": "What does an American engineer climbing into narrow hand-dug tunnels reveal about the limits of superpower bombers and modern military technology?"
-      }
+      ]
     },
     "cw_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Why is an armed East German border guard standing calmly inside a smashed gap in the wall while Berliners balance on rubbish bins to look across?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Why is an armed East German border guard standing calmly inside a smashed gap in the wall while Berliners balance on rubbish bins to look across?",
       "matchSourceIds": [
         "cold_war_lesson_6_banner"
       ],
@@ -772,12 +767,15 @@
           "originY": 42,
           "subtitle": "Crucially, when Eastern Europeans marched for freedom in 1989, Gorbachev refused to send Red Army tanks—ending the Cold War peacefully before the USSR itself dissolved."
         }
-      ],
-      "targetStage": 5
+      ]
     },
     "cw_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look past the multilingual border sign toward the two rows of parked tanks.",
+        "question": "Neither side fired a shot during this sixteen-hour standoff. Why did both superpowers risk bringing heavy tanks to the border while stopping short of war?"
+      },
       "matchSourceIds": [
         "cw_l6_src_a"
       ],
@@ -818,17 +816,13 @@
           "originY": 31,
           "subtitle": "Peer a hundred yards up the misty street: Soviet tanks wait with live shells loaded—showing how close divided Berlin came to World War Three."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past the multilingual border sign toward the two rows of parked tanks.",
-        "question": "Neither side fired a shot during this sixteen-hour standoff. Why did both superpowers risk bringing heavy tanks to the border while stopping short of war?"
-      }
+      ]
     },
     "cw_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
       "watchQuestion": "Tiny battleships sit like specks beneath a mile-wide atomic blast in the Pacific — so why do historians question calling this era a peaceful ‘Cold’ War?",
-      "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "cold_war_lesson_7_banner"
       ],
@@ -837,7 +831,7 @@
       "image": "/images/upgraded/ks3-modern/cw_l7_banner_crossroads_baker_1946.jpg",
       "audio": "/audio/source_tours/cw_l7_banner.mp3",
       "credit": "Joint Task Force One Photographer, U.S. Department of Defense, Operation Crossroads 'Baker' Test at Bikini Atoll (25 July 1946) • U.S. National Archives (Public Domain)",
-      "durationSec": 35.8,
+      "durationSec": 38.5,
       "beats": [
         {
           "id": "b1",
@@ -851,7 +845,7 @@
         {
           "id": "b2",
           "label": "2. Warships Like Toy Boats",
-          "startSec": 12,
+          "startSec": 12.9,
           "scale": 2.25,
           "originX": 38,
           "originY": 60,
@@ -860,7 +854,7 @@
         {
           "id": "b3",
           "label": "3. Frozen Europe, Global Fire",
-          "startSec": 23.1,
+          "startSec": 24.8,
           "scale": 1.95,
           "originX": 52,
           "originY": 84,
@@ -909,12 +903,15 @@
           "originY": 54,
           "subtitle": "Yet Gagarin rode into space atop a modified R-7 intercontinental ballistic missile—proving every Space Race triumph also measured nuclear strike reach."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "cw_l7_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the ordinary tables, suitcases, and wooden doors used in these diagrams.",
+        "question": "Why would the British government instruct families to build shelters from kitchen tables and books, even when officials knew hydrogen bombs could flatten whole cities?"
+      },
       "matchSourceIds": [
         "cw_l7_src_b"
       ],
@@ -955,16 +952,16 @@
           "originY": 70,
           "subtitle": "Below, earth bags barricade the under-stairs cupboard. Against multi-megaton hydrogen bombs, such fragile household shelters brought Cold War dread straight indoors."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look closely at the ordinary tables, suitcases, and wooden doors used in these diagrams.",
-        "question": "Why would the British government instruct families to build shelters from kitchen tables and books, even when officials knew hydrogen bombs could flatten whole cities?"
-      }
+      ]
     },
     "cw_cf_stalin_poster_1946": {
       "mode": "source_tour",
-      "voice": "British Male Historian (Edge Neural)",
-      "ctaLabel": "Audio Guide (1:08)",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Guide (1:13)",
+      "watchQuestion": {
+        "watchCue": "Compare Stalin’s calm painted uniform and red slogan with the single-candidate 1946 ballot.",
+        "question": "How did official Soviet state posters build unquestioned obedience—and why would Western democracies view this poster with alarm?"
+      },
       "matchSourceIds": [
         "cw_cf_stalin_poster_1946"
       ],
@@ -976,13 +973,13 @@
       "image": "/images/cold_war/soviet_election_poster_1946.jpg",
       "audio": "/audio/source_tours/cw_cf_stalin_poster_1946.mp3",
       "credit": "Official Soviet State Lithograph Poster for the 1946 Supreme Soviet Elections (Moscow, Feb 1946) • USSR Pre-1954 Publication (Public Domain)",
-      "durationSec": 68.5,
+      "durationSec": 72.5,
       "beats": [
         {
           "id": "b1",
           "label": "1. Marshal’s Uniform & Gold Star",
-          "startSec": 0.0,
-          "scale": 2.0,
+          "startSec": 0,
+          "scale": 2,
           "originX": 74,
           "originY": 63,
           "subtitle": "Look first at Joseph Stalin’s grey military tunic and gleaming shoulder boards. Pinned over his heart hangs the single Gold Star of a Hero of Socialist Labour. Following the Soviet Union’s victory over Nazi Germany in 1945, state artists deliberately dressed Stalin as a conquering wartime marshal—reminding voters across ruined cities that the Communist Party alone had saved the homeland and earned their total loyalty."
@@ -990,7 +987,7 @@
         {
           "id": "b2",
           "label": "2. The Serene Fatherly Gaze",
-          "startSec": 26.63,
+          "startSec": 29.4,
           "scale": 1.9,
           "originX": 52,
           "originY": 28,
@@ -999,22 +996,22 @@
         {
           "id": "b3",
           "label": "3. Crimson Banner & One-Party Rule",
-          "startSec": 46.84,
+          "startSec": 51,
           "scale": 1.9,
           "originX": 50,
           "originY": 85,
           "subtitle": "Read the bold white Cyrillic lettering stamped across the crimson band below: Long live our teacher, our father, our leader, Comrade Stalin! Printed for the February 1946 elections, where only Communist-approved candidates stood on each ballot, this poster reveals an authoritarian state tolerating zero political rivals."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare Stalin’s calm painted uniform and red slogan with the single-candidate 1946 ballot.",
-        "question": "How did official Soviet state posters build unquestioned obedience—and why would Western democracies view this poster with alarm?"
-      }
+      ]
     },
     "cw_cf_berryman_aid_1947": {
       "mode": "source_tour",
-      "voice": "British Female Historian (Edge Neural)",
-      "ctaLabel": "Audio Guide (1:04)",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Guide (1:12)",
+      "watchQuestion": {
+        "watchCue": "Compare Vandenberg’s Senate sack, Truman’s chair, and Wallace’s mocked speech bubble.",
+        "question": "What does Berryman’s cartoon reveal both about press freedom in Washington and the hardening American attitude toward the Soviet Union in 1947?"
+      },
       "matchSourceIds": [
         "cw_cf_berryman_aid_1947"
       ],
@@ -1026,12 +1023,12 @@
       "image": "/images/gcse_cold_war/kt1/cw_l2_b2_truman_greek_turkish_aid_1947.jpg",
       "audio": "/audio/source_tours/cw_cf_berryman_aid_1947.mp3",
       "credit": "Clifford K. Berryman, Political Cartoon on Greek–Turkish Aid & The Truman Doctrine (Washington Evening Star, April 1947) • U.S. National Archives (Public Domain)",
-      "durationSec": 64.2,
+      "durationSec": 72.4,
       "beats": [
         {
           "id": "b1",
           "label": "1. The $400 Million Aid Sack",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.9,
           "originX": 35,
           "originY": 48,
@@ -1040,7 +1037,7 @@
         {
           "id": "b2",
           "label": "2. Henry Wallace’s $17 Billion Plea",
-          "startSec": 23.56,
+          "startSec": 26.7,
           "scale": 1.95,
           "originX": 74,
           "originY": 40,
@@ -1049,17 +1046,13 @@
         {
           "id": "b3",
           "label": "3. Free-Press Mockery & Cold War Consensus",
-          "startSec": 44.44,
+          "startSec": 50.9,
           "scale": 1.55,
           "originX": 50,
           "originY": 50,
           "subtitle": "Step back to notice the medium itself. Unlike Moscow’s reverent state posters, an independent American newspaper could openly caricature the sitting President, Senators, and critics at once—yet Wallace’s ridicule also proves how sharply American public opinion had turned against Stalin by spring 1947."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare Vandenberg’s Senate sack, Truman’s chair, and Wallace’s mocked speech bubble.",
-        "question": "What does Berryman’s cartoon reveal both about press freedom in Washington and the hardening American attitude toward the Soviet Union in 1947?"
-      }
+      ]
     }
   }
 }

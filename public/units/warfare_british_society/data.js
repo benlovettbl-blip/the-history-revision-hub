@@ -1737,7 +1737,7 @@ export default {
       },
       "prologue": "Across medieval England, battle lines mirrored social rank, placing wealthy barons and armoured knights above peasant spearmen and foot archers. Before 1300, commanders trusted thundering cavalry charges to break enemy lines—until dense spear circles and yew bows began turning social rank on its head.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3003,7 +3003,7 @@ export default {
       },
       "prologue": "In 1250, kings raised armies by demanding forty days of unpaid feudal service from barons alongside shire drafts of villagers. Once wars in Scotland and France stretched far past six weeks, knights slipped home mid-campaign, forcing monarchs to rethink how soldiers were hired and paid.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4292,7 +4292,7 @@ export default {
       },
       "prologue": "After William Wallace humiliated an English army at Stirling Bridge in 1297, furious King Edward I marched north with fifteen thousand troops while Scots burned crops ahead of him. Betrayed to English scouts, Wallace positioned dense spear formations behind a boggy Falkirk stream.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -5755,7 +5755,7 @@ export default {
       },
       "prologue": "Invading Normandy in 1415, King Henry V lost five miserable weeks besieging Harfleur while dysentery hollowed out his ranks. Marching starving survivors toward Calais across flooded rivers, scarcely seven thousand exhausted Englishmen found twenty-five thousand French nobles barring their path near Agincourt.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -7022,7 +7022,7 @@ export default {
       },
       "prologue": "Early in the sixteenth century, English monarchs prized yew longbows that took ten years of growth to master. When clumsy matchlock muskets crossed from Europe needing only three weeks’ drill, commanders had to reinvent tactics to keep slow-loading gunners alive against cavalry.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -8289,7 +8289,7 @@ export default {
       },
       "prologue": "Outside London’s drilled citizens, county Trained Bands in 1642 drilled rarely, hated leaving home shires, and spent musters drinking while forced conscripts deserted both sides. After bloody draws in 1644 proved aristocratic generals lacked steel, Parliament gambled on building an entirely different army.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -9560,7 +9560,7 @@ export default {
       },
       "prologue": "Unlike Tudor wars fought safely overseas, the English Civil Wars marched directly across home shires after 1642, pulling one in four adult men into uniform. As ploughmen vanished and camp fevers spread, villages faced demands for cash and food unlike anything England had known.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -11033,7 +11033,7 @@ export default {
       },
       "prologue": "By June 1645, King Charles I desperately needed one decisive victory over Parliament’s newly forged army. Outside Naseby, nine thousand veteran Royalists climbed a shallow valley toward fourteen thousand troops hidden along a grassy ridge, unaware of ambushers waiting behind the flank hedges.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -12305,7 +12305,7 @@ export default {
       },
       "prologue": "Before 1800, gunsmiths filed every musket lock by hand, leaving broken parts impossible to swap on campaign. Over the next century, Enfield lathes, Bessemer steel, and hollow rifle bullets transformed battlefield range and firepower—posing a deadly question for traditional horse cavalry.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_9_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -13550,7 +13550,7 @@ export default {
       },
       "prologue": "Before 1870, Britain shunned conscription and tricked poor recruits into twenty-one years of grim barracks and flogging under wealthy officers who bought their ranks. Humiliations in Crimea and Prussia’s swift victory over France soon exposed how badly Britain’s Victorian army needed reform.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_10_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -14834,7 +14834,7 @@ export default {
       },
       "prologue": "Escaping Elba in March 1815, Napoleon rushed into Belgium hoping to split British and Prussian armies before they could unite. Choosing Mont-Saint-Jean’s ridge after soaking overnight rain turned wheatfields to mud, the Duke of Wellington hid his redcoats and prayed Blücher’s Prussians arrived.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_11_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -16297,7 +16297,7 @@ export default {
       },
       "prologue": "In October 1854, twenty-five thousand Russians swept toward Balaclava, the narrow harbour feeding every biscuit and shell to troops besieging Sevastopol. Watching from six-hundred-foot cliffs above blind cavalry dips, aging Lord Raglan issued orders across ridges that invited both heroism and disaster.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_12_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_13",
@@ -17543,7 +17543,7 @@ export default {
       },
       "prologue": "By 1914, Vickers machine guns firing five hundred rounds a minute scythed upright infantry across open ground, soon joined by poison gas, tracked tanks, and military aircraft. As industrial firepower multiplied, keeping modern armies supplied and safe from hidden bombs grew as vital as fighting.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_13_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_14",
@@ -18815,7 +18815,7 @@ export default {
       },
       "prologue": "Britain resisted compulsory military drafts until heavy 1915 losses dried up volunteer queues, forcing Parliament to pass conscription in January 1916. Once twentieth-century total wars drained male ranks at the front, factories, anti-aircraft batteries, and civilian consciences alike were pulled into national service.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_14_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_15",
@@ -20087,7 +20087,7 @@ export default {
       },
       "prologue": "By late 1914, rapid firepower locked the Western Front into four hundred miles of muddy trenches. Ordered to relieve bleeding French forces at Verdun in July 1916, Sir Douglas Haig staked his opening Somme assault on a week-long barrage and newly trained civilian Pals.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_15_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_16",
@@ -21550,7 +21550,7 @@ export default {
       },
       "prologue": "In March 2003, Britain sent forty-six thousand full-time career soldiers into southern Iraq alongside American forces claiming Saddam Hussein hid banned weapons. Facing outdated 1970s Soviet equipment, high-tech stealth jets and precision bombs promised a swift victory—yet raised far harder questions once Baghdad fell.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_16_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_17",
@@ -22742,7 +22742,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Stepney Borough Council ARP Shelter Construction Inspection Log (Tower Hamlets Archive) (August 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Stepney Borough Council ARP Shelter Construction Inspection Log (Tower Hamlets Archive) (August 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Stepney Borough Council ARP Shelter Construction Inspection Log (Tower Hamlets Archive) (August 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/warfare_british_society/lesson_17_ep5_sC.mp3",
+                "studio_voice_label": "From Stepney Borough Council ARP…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -23003,7 +23005,7 @@ export default {
       },
       "prologue": "When war began in September 1939, air theorists warned bombers would always break through to shatter cities overnight. Housing Westminster, the Bank of England, over eight million citizens, and docks handling nearly half of Britain’s imports, London offered German navigators an unmistakable target.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_17_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_18",
@@ -24025,7 +24027,7 @@ export default {
                 "image": "/images/warfare_british_society/l18_src_a_v2_rocket_damage.jpg",
                 "image_url": "/images/warfare_british_society/l18_src_a_v2_rocket_damage.jpg",
                 "src": "/images/warfare_british_society/l18_src_a_v2_rocket_damage.jpg",
-                "studio_audio": "/audio/sources/warfare_british_society/lesson_18_ep2_sA.mp3",
+                "studio_audio": "/audio/sources/warfare_british_society/lesson_18_ep3_sA.mp3",
                 "studio_voice_label": "Aerial V2 Devastation Survey Pho…"
               },
               {
@@ -24232,7 +24234,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Auxiliary Fire Service Sub-Officer Diary on Surrey Commercial Docks (\"Black Saturday Night\") (8 September 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Auxiliary Fire Service Sub-Officer Diary on Surrey Commercial Docks (\"Black Saturday Night\") (8 September 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Auxiliary Fire Service Sub-Officer Diary on Surrey Commercial Docks (\"Black Saturday Night\") (8 September 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/warfare_british_society/lesson_18_ep5_sC.mp3",
+                "studio_voice_label": "From Auxiliary Fire Service Sub-…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -24493,7 +24497,7 @@ export default {
       },
       "prologue": "Saturday 7 September 1940 dawned warm before three hundred and forty-eight German bombers turned onto East End timber wharves, rum barrels, and paint stores. Igniting fifty-seven straight nights of fire and blast, the raids soon tested new bombs designed to overwhelm London’s firefighters.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_18_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_19",
@@ -25507,7 +25511,7 @@ export default {
                 "citation": "Newspaper report in The Daily Record and Sunday Mail, 11 September 1940, reporting on South Hallsville School.",
                 "content": "“Many bodies have so far been recovered from the school in East London wrecked by a direct hit... Rescue squads found two babies, aged nine months and six months, alive beneath twisted girders and rushed them to hospital.”",
                 "text": "“Many bodies have so far been recovered from the school in East London wrecked by a direct hit... Rescue squads found two babies, aged nine months and six months, alive beneath twisted girders and rushed them to hospital.”",
-                "studio_audio": "/audio/sources/warfare_british_society/lesson_19_ep2_sA.mp3",
+                "studio_audio": "/audio/sources/warfare_british_society/lesson_19_ep3_sA.mp3",
                 "studio_voice_label": "Daily Record Report on Bombed Ea…"
               },
               {
@@ -25714,7 +25718,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234) (November 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234) (November 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234) (November 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/warfare_british_society/lesson_19_ep5_sC.mp3",
+                "studio_voice_label": "From Report of Lord Horder’s Min…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -25975,7 +25981,7 @@ export default {
       },
       "prologue": "Days after Black Saturday shattered East End homes, Londoners forced open Underground stations, buying cheap platform tickets to sleep beneath rushing trains. Yet as crowds packed into deep railway tunnels and converted warehouse cellars, improvised shelters carried hidden dangers alongside safety from bombs.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_19_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_20",
@@ -26993,7 +26999,7 @@ export default {
                 "image": "/images/warfare_british_society/l20_src_a_holland_house_library.jpg",
                 "image_url": "/images/warfare_british_society/l20_src_a_holland_house_library.jpg",
                 "src": "/images/warfare_british_society/l20_src_a_holland_house_library.jpg",
-                "studio_audio": "/audio/sources/warfare_british_society/lesson_20_ep2_sA.mp3",
+                "studio_audio": "/audio/sources/warfare_british_society/lesson_20_ep3_sA.mp3",
                 "studio_voice_label": "Holland House Bombed Library Cal…"
               },
               {
@@ -27200,7 +27206,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals) (Autumn 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals) (Autumn 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals) (Autumn 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/warfare_british_society/lesson_20_ep5_sC.mp3",
+                "studio_voice_label": "From National Gallery Trustees’…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -27461,7 +27469,7 @@ export default {
       },
       "prologue": "Early dusk sirens, burst tube mains, and evacuating Bank of England clerks upended London’s working rhythm overnight during autumn 1940. While City clerks dashed down to basement strongrooms and East End families fought street fires, observers wondered how long ordinary Londoners could endure.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_20_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_21",
@@ -28485,7 +28493,7 @@ export default {
                 "image": "/images/warfare_british_society/l21_src_a_dig_for_victory_poster.jpg",
                 "image_url": "/images/warfare_british_society/l21_src_a_dig_for_victory_poster.jpg",
                 "src": "/images/warfare_british_society/l21_src_a_dig_for_victory_poster.jpg",
-                "studio_audio": "/audio/sources/warfare_british_society/lesson_21_ep2_sA.mp3",
+                "studio_audio": "/audio/sources/warfare_british_society/lesson_21_ep3_sA.mp3",
                 "studio_voice_label": "Ministry of Agriculture \"Dig for…"
               },
               {
@@ -28692,7 +28700,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club (March 1942). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club (March 1942). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club (March 1942). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/warfare_british_society/lesson_21_ep5_sC.mp3",
+                "studio_voice_label": "From H.M. Office of Works Memora…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -28953,7 +28963,7 @@ export default {
       },
       "prologue": "Pre-war plans proposed evacuating Britain’s leaders out of London, until a chaotic 1938 trial showed scattering ministries shattered communication and hurt morale. Choosing instead to stay in bombed Westminster and Buckingham Palace, the Crown and Cabinet faced the challenge of rallying a besieged capital.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_21_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_22",
@@ -30175,7 +30185,9 @@ export default {
                 "teacher_notes": {
                   "source_context": "Contemporary primary extract from Chief Press Censor’s Confidential D-Notice Circular to London Newspaper Editors (HMSO / TNA INF 1) (November 1944). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
                 },
-                "source_context": "Contemporary primary extract from Chief Press Censor’s Confidential D-Notice Circular to London Newspaper Editors (HMSO / TNA INF 1) (November 1944). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
+                "source_context": "Contemporary primary extract from Chief Press Censor’s Confidential D-Notice Circular to London Newspaper Editors (HMSO / TNA INF 1) (November 1944). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?",
+                "studio_audio": "/audio/sources/warfare_british_society/lesson_22_ep5_sC.mp3",
+                "studio_voice_label": "From Chief Press Censor’s Confid…"
               }
             ],
             "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
@@ -30436,7 +30448,7 @@ export default {
       },
       "prologue": "Failing to crush RAF airfields by September 1940, Hitler switched daylight dogfights into city bombing aimed at breaking British morale and paving the way for invasion. Behind cheerful slogans like ‘Keep Calm and Carry On’, wartime photographs and censorship left historians tricky clues to untangle.",
       "prologue_audio": "/audio/lessons/warfare_british_society/lesson_22_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
 }

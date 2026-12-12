@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_4_sC": {
+      "hash": "84ab45affce7002d",
+      "bytes": 84236,
+      "voiceKey": "male_historian",
+      "badge": "Peking University Professor Ge P…",
+      "updatedAt": "2026-12-12T21:50:16.229Z"
+    },
+    "lesson_4_sE": {
+      "hash": "8a99f1b03c14eaab",
+      "bytes": 80300,
+      "voiceKey": "male_historian",
+      "badge": "People’s Daily Editorial Announc…",
+      "updatedAt": "2026-12-12T21:50:16.681Z"
+    },
+    "lesson_4_ep3_sB": {
+      "hash": "6bfa0892a7dd8e2a",
+      "bytes": 98828,
+      "voiceKey": "male_historian",
+      "badge": "A photograph of People’s Liberat…",
+      "updatedAt": "2026-12-12T21:50:17.204Z"
+    },
+    "lesson_5_sE": {
+      "hash": "45c838ceef2327ce",
+      "bytes": 96140,
+      "voiceKey": "male_historian",
+      "badge": "Rural Middle Peasant’s Complaint…",
+      "updatedAt": "2026-12-12T21:50:18.164Z"
+    },
+    "lesson_6_sE": {
+      "hash": "fd0c19ec32b34a7d",
+      "bytes": 87596,
+      "voiceKey": "male_historian",
+      "badge": "Recollection of a Chinese Engine…",
+      "updatedAt": "2026-12-12T21:50:19.349Z"
+    },
+    "lesson_15_sE": {
+      "hash": "59d406994b437be2",
+      "bytes": 93452,
+      "voiceKey": "male_historian",
+      "badge": "Recollection of a Former Beijing…",
+      "updatedAt": "2026-12-12T21:50:24.167Z"
+    },
+    "lesson_16_sE": {
+      "hash": "f7877c2bb00e4755",
+      "bytes": 87500,
+      "voiceKey": "male_historian",
+      "badge": "Statement From Tan Houlan’s Red…",
+      "updatedAt": "2026-12-12T21:50:25.462Z"
+    },
+    "lesson_7_sE": {
+      "hash": "a046caf873e57b1e",
+      "bytes": 78668,
+      "voiceKey": "male_historian",
+      "badge": "Statement by Liu Shaoqi to the S…",
+      "updatedAt": "2026-12-12T21:50:30.406Z"
+    },
+    "lesson_8_sE": {
+      "hash": "4bec86908b3a1359",
+      "bytes": 84620,
+      "voiceKey": "male_historian",
+      "badge": "Mao Zedong’s Warning to the CCP…",
+      "updatedAt": "2026-12-12T21:50:31.653Z"
+    },
+    "lesson_8_ep3_sB": {
+      "hash": "f2c130c00397c59c",
+      "bytes": 102956,
+      "voiceKey": "male_historian",
+      "badge": "A photograph of rural backyard c…",
+      "updatedAt": "2026-12-12T21:50:32.266Z"
+    },
+    "lesson_9_sE": {
+      "hash": "0e63aff51b9ecb51",
+      "bytes": 89132,
+      "voiceKey": "male_historian",
+      "badge": "Recollection of a Beijing Second…",
+      "updatedAt": "2026-12-12T21:50:33.554Z"
+    },
+    "lesson_10_sE": {
+      "hash": "15b8824a8b6511ef",
+      "bytes": 97964,
+      "voiceKey": "male_historian",
+      "badge": "Confidential Warning From a Form…",
+      "updatedAt": "2026-12-12T21:50:34.750Z"
+    },
+    "lesson_11_sE": {
+      "hash": "0f95ca2fdf17519a",
+      "bytes": 82700,
+      "voiceKey": "male_historian",
+      "badge": "Diary Extract of a Shanghai Scho…",
+      "updatedAt": "2026-12-12T21:50:36.103Z"
+    },
+    "lesson_12_sE": {
+      "hash": "a377cfb7241ef3cb",
+      "bytes": 96620,
+      "voiceKey": "male_historian",
+      "badge": "CCP Central Committee Notice Con…",
+      "updatedAt": "2026-12-12T21:50:37.221Z"
+    },
+    "lesson_12_ep3_sB": {
+      "hash": "1e77bd25670c6e0d",
+      "bytes": 93356,
+      "voiceKey": "male_historian",
+      "badge": "A 1966 photograph of Mao Zedong…",
+      "updatedAt": "2026-12-12T21:50:37.735Z"
+    },
+    "lesson_13_sE": {
+      "hash": "9f07e96b2bb6f3af",
+      "bytes": 79148,
+      "voiceKey": "male_historian",
+      "badge": "State Regulations on Reform Thro…",
+      "updatedAt": "2026-12-12T21:50:39.177Z"
+    },
+    "lesson_1_sE": {
+      "hash": "e453cedce1161de1",
+      "bytes": 97100,
+      "voiceKey": "male_historian",
+      "badge": "US State Department White Paper…",
+      "updatedAt": "2026-12-12T21:50:41.243Z"
+    },
+    "lesson_2_sE": {
+      "hash": "abb945a14d3d8b6c",
+      "bytes": 90668,
+      "voiceKey": "male_historian",
+      "badge": "Mao Zedong’s Speech \"On the Peop…",
+      "updatedAt": "2026-12-12T21:50:42.174Z"
+    },
+    "lesson_3_sC": {
+      "hash": "33f35428b21645d0",
+      "bytes": 84716,
+      "voiceKey": "male_historian",
+      "badge": "Testimony of a Shanghai Textile…",
+      "updatedAt": "2026-12-12T21:50:43.023Z"
+    },
+    "lesson_3_sE": {
+      "hash": "7faace198cde9d1f",
+      "bytes": 87596,
+      "voiceKey": "male_historian",
+      "badge": "Speech by Mayor Chen Yi Reportin…",
+      "updatedAt": "2026-12-12T21:50:43.448Z"
+    },
+    "lesson_9_sB": {
+      "hash": "b2ec01007b9a62c9",
+      "bytes": 92300,
+      "voiceKey": "female_historian",
+      "badge": "Mao Zedong’s Criticism of Elitis…",
+      "updatedAt": "2026-12-12T21:50:45.489Z"
+    },
+    "lesson_9_sD": {
+      "hash": "e0856f7d4e44e63a",
+      "bytes": 96428,
+      "voiceKey": "female_historian",
+      "badge": "Mao Zedong’s \"Bombard the Headqu…",
+      "updatedAt": "2026-12-12T21:50:46.048Z"
+    },
+    "lesson_10_sB": {
+      "hash": "1ebb6d6a2d0c1007",
+      "bytes": 100652,
+      "voiceKey": "female_historian",
+      "badge": "Red Guard Proclamation on Smashi…",
+      "updatedAt": "2026-12-12T21:50:46.853Z"
+    },
+    "lesson_10_sD": {
+      "hash": "404ed4bacffd9c22",
+      "bytes": 97484,
+      "voiceKey": "female_historian",
+      "badge": "Account by a Surviving Beijing T…",
+      "updatedAt": "2026-12-12T21:50:47.518Z"
+    },
+    "lesson_11_sB": {
+      "hash": "7a1051f864ce00c5",
+      "bytes": 89612,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of a Former Senior…",
+      "updatedAt": "2026-12-12T21:50:48.222Z"
+    },
+    "lesson_11_sD": {
+      "hash": "769c873849e01d9f",
+      "bytes": 102188,
+      "voiceKey": "female_historian",
+      "badge": "Official CCP Central Committee C…",
+      "updatedAt": "2026-12-12T21:50:49.136Z"
+    },
+    "lesson_12_sB": {
+      "hash": "8a45002587072e9e",
+      "bytes": 91628,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of a Sent-Down Shan…",
+      "updatedAt": "2026-12-12T21:50:49.998Z"
+    },
+    "lesson_12_sD": {
+      "hash": "4153b80d35dc60a8",
+      "bytes": 92684,
+      "voiceKey": "female_historian",
+      "badge": "Anonymous Protest Poem Pasted at…",
+      "updatedAt": "2026-12-12T21:50:50.689Z"
+    },
+    "lesson_1_sB": {
+      "hash": "a9bc446c02e961dc",
+      "bytes": 80204,
+      "voiceKey": "female_historian",
+      "badge": "Diary of Shanghai Resident & Sho…",
+      "updatedAt": "2026-12-12T21:50:51.404Z"
+    },
+    "lesson_1_sD": {
+      "hash": "0be86975e05a4caa",
+      "bytes": 98828,
+      "voiceKey": "female_historian",
+      "badge": "Account of a Conscripted Peasant…",
+      "updatedAt": "2026-12-12T21:50:52.246Z"
+    },
+    "lesson_2_sB": {
+      "hash": "63746694a52213d2",
+      "bytes": 97196,
+      "voiceKey": "female_historian",
+      "badge": "From Article 2 of the CCP Consti…",
+      "updatedAt": "2026-12-12T21:50:53.096Z"
+    },
+    "lesson_2_sD": {
+      "hash": "2fb5b827733a4130",
+      "bytes": 90476,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of an Alleyway Resi…",
+      "updatedAt": "2026-12-12T21:50:53.620Z"
+    },
+    "lesson_3_sB": {
+      "hash": "49f409d9d6f2be65",
+      "bytes": 93644,
+      "voiceKey": "female_historian",
+      "badge": "Mao Zedong’s Telegram on Executi…",
+      "updatedAt": "2026-12-12T21:50:54.069Z"
+    },
+    "lesson_4_sB": {
+      "hash": "dad4378f6d81d9aa",
+      "bytes": 90188,
+      "voiceKey": "female_historian",
+      "badge": "Peking University Student Lin Zh…",
+      "updatedAt": "2026-12-12T21:50:54.492Z"
+    },
+    "lesson_4_ep3_sC": {
+      "hash": "fe893ceb3e959a05",
+      "bytes": 108812,
+      "voiceKey": "female_historian",
+      "badge": "From a diary entry by an America…",
+      "updatedAt": "2026-12-12T21:50:54.982Z"
+    },
+    "lesson_5_sB": {
+      "hash": "26ec542c47b54ae3",
+      "bytes": 92300,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of a Poor Shanxi Pe…",
+      "updatedAt": "2026-12-12T21:50:55.434Z"
+    },
+    "lesson_5_sD": {
+      "hash": "93f098dde0b8e3b6",
+      "bytes": 109388,
+      "voiceKey": "female_historian",
+      "badge": "From Mao Zedong’s Speech \"On the…",
+      "updatedAt": "2026-12-12T21:50:56.329Z"
+    },
+    "lesson_6_sB": {
+      "hash": "578608d88165d9ca",
+      "bytes": 103244,
+      "voiceKey": "female_historian",
+      "badge": "From Premier Zhou Enlai’s Report…",
+      "updatedAt": "2026-12-12T21:50:56.885Z"
+    },
+    "lesson_6_sD": {
+      "hash": "9fe010ea844fd004",
+      "bytes": 85484,
+      "voiceKey": "female_historian",
+      "badge": "Testimony of a Female Shanghai C…",
+      "updatedAt": "2026-12-12T21:50:57.391Z"
+    },
+    "lesson_7_sB": {
+      "hash": "916381c740d411a2",
+      "bytes": 100076,
+      "voiceKey": "female_historian",
+      "badge": "Peng Dehuai’s Private Letter to…",
+      "updatedAt": "2026-12-12T21:50:58.047Z"
+    },
+    "lesson_7_sD": {
+      "hash": "0d4255e18b041e43",
+      "bytes": 93836,
+      "voiceKey": "female_historian",
+      "badge": "Testimony of a Henan Commune Vil…",
+      "updatedAt": "2026-12-12T21:50:59.254Z"
+    },
+    "lesson_8_sB": {
+      "hash": "dec48421fa1a8ca5",
+      "bytes": 86636,
+      "voiceKey": "female_historian",
+      "badge": "Deng Xiaoping’s Pragmatic Remark…",
+      "updatedAt": "2026-12-12T21:51:00.330Z"
+    },
+    "lesson_8_sD": {
+      "hash": "4d89fe39847d6a82",
+      "bytes": 96716,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of an Anhui Village…",
+      "updatedAt": "2026-12-12T21:51:01.377Z"
+    },
+    "lesson_8_ep3_sC": {
+      "hash": "15a82bd184cd403b",
+      "bytes": 99116,
+      "voiceKey": "female_historian",
+      "badge": "From Marshal Peng Dehuai’s priva…",
+      "updatedAt": "2026-12-12T21:51:02.386Z"
+    },
+    "lesson_16_sB": {
+      "hash": "58245cdabc3a95b0",
+      "bytes": 101324,
+      "voiceKey": "female_historian",
+      "badge": "Jiang Qing’s Speech to Military…",
+      "updatedAt": "2026-12-12T21:51:37.159Z"
+    },
+    "lesson_16_sD": {
+      "hash": "42d7e49b4ffd0b7e",
+      "bytes": 99308,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of a Chinese Protes…",
+      "updatedAt": "2026-12-12T21:51:38.000Z"
+    },
+    "lesson_16_ep3_sB": {
+      "hash": "66b0b398b63a6415",
+      "bytes": 114668,
+      "voiceKey": "female_historian",
+      "badge": "A photograph of women textile wo…",
+      "updatedAt": "2026-12-12T21:51:38.666Z"
+    },
+    "lesson_16_ep3_sC": {
+      "hash": "55139fdd0741e7e3",
+      "bytes": 115820,
+      "voiceKey": "female_historian",
+      "badge": "From oral memories of a rural vi…",
+      "updatedAt": "2026-12-12T21:51:39.418Z"
+    },
+    "lesson_12_ep3_sC": {
+      "hash": "62e572c2fcc0ca3d",
+      "bytes": 111116,
+      "voiceKey": "female_historian",
+      "badge": "From the CCP Central Committee’s…",
+      "updatedAt": "2026-12-12T21:51:49.629Z"
+    },
+    "lesson_13_sB": {
+      "hash": "34d677e7183c0a08",
+      "bytes": 88268,
+      "voiceKey": "female_historian",
+      "badge": "Secret Letter Written in Blood b…",
+      "updatedAt": "2026-12-12T21:51:50.138Z"
+    },
+    "lesson_13_sD": {
+      "hash": "ee87fcd2c0f747df",
+      "bytes": 94604,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of a Former \"Righti…",
+      "updatedAt": "2026-12-12T21:51:51.120Z"
+    },
+    "lesson_14_sB": {
+      "hash": "5e2f77da65141a50",
+      "bytes": 129836,
+      "voiceKey": "female_historian",
+      "badge": "Articles 1 and 2 of the Marriage…",
+      "updatedAt": "2026-12-12T21:51:52.153Z"
+    },
+    "lesson_14_sD": {
+      "hash": "07f6452905c1606e",
+      "bytes": 109004,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of a Shanxi Commune…",
+      "updatedAt": "2026-12-12T21:51:53.045Z"
+    },
+    "lesson_14_sE": {
+      "hash": "7f69126befe831d0",
+      "bytes": 84428,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of a Shanghai Cotto…",
+      "updatedAt": "2026-12-12T21:51:53.702Z"
+    },
+    "lesson_15_sB": {
+      "hash": "25a4e5962da6f50a",
+      "bytes": 92588,
+      "voiceKey": "female_historian",
+      "badge": "Mao Zedong’s \"June 26 Directive\"…",
+      "updatedAt": "2026-12-12T21:51:54.299Z"
+    },
+    "lesson_15_sD": {
+      "hash": "7ebb83b1f3e9f9fa",
+      "bytes": 100172,
+      "voiceKey": "female_historian",
+      "badge": "Recollection of a Teenage Barefo…",
+      "updatedAt": "2026-12-12T21:51:54.968Z"
+    }
+  }
+}

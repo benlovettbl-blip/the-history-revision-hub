@@ -136,6 +136,11 @@ export const UNIT_TITLE_REGISTRY = {
     shortTitle: 'The Medieval World Connected',
     stage: 'ks3',
   },
+  age_of_revolutions: {
+    title: 'Age of Revolutions & Votes for Women (1789–1928)',
+    shortTitle: 'Revolutions & Suffrage',
+    stage: 'ks3',
+  },
   the_shoah: {
     title: 'The Shoah (1933–1948)',
     shortTitle: 'The Shoah',
@@ -149,6 +154,11 @@ export const UNIT_TITLE_REGISTRY = {
   post_war_britain: {
     title: 'Rights, Protest & Post-War Britain (1900–Present)',
     shortTitle: 'Rights, Protest & Post-War Britain',
+    stage: 'ks3',
+  },
+  us_civil_rights: {
+    title: 'US Civil Rights & Global Protest (1954–1968)',
+    shortTitle: 'US Civil Rights & Global Protest',
     stage: 'ks3',
   },
 

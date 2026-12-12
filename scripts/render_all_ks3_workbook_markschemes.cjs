@@ -40,6 +40,7 @@ const ALL_KS3_UNITS = [
   { id: 'monarchy_religion_power', year: 'Year 8', accent: '#6d28d9', light: '#f5f3ff', border: '#ddd6fe', label: 'Crown, Church, or Parliament?' },
   { id: 'first_british_empire', year: 'Year 8', accent: '#991b1b', light: '#fef2f2', border: '#fecaca', label: 'The First British Empire (1600–1838)' },
   { id: 'industrialisation_and_empire', year: 'Year 8', accent: '#b45309', light: '#fffbeb', border: '#fde68a', label: 'The Industrial Revolution (1750–1872)' },
+  { id: 'age_of_revolutions', year: 'Year 8/9', accent: '#1e3a8a', light: '#eff6ff', border: '#bfdbfe', label: 'Age of Revolutions & Votes for Women (1789–1928)' },
   { id: 'second_british_empire', year: 'Year 8', accent: '#9a3412', light: '#fff7ed', border: '#fed7aa', label: 'The Second British Empire (1783–1914)' },
   { id: 'australia', year: 'Year 8', accent: '#047857', light: '#ecfdf5', border: '#a7f3d0', label: 'The History of Australia (1770–1901)' },
   { id: 'great_war', year: 'Year 9', accent: '#475569', light: '#f8fafc', border: '#cbd5e1', label: 'Causes of the Great War (1871–1914)' },
@@ -47,6 +48,7 @@ const ALL_KS3_UNITS = [
   { id: 'interwar_ww2', year: 'Year 9', accent: '#1e3a5f', light: '#f8fafc', border: '#cbd5e1', label: 'Interwar Dictatorships & The Second World War (1919–1945)' },
   { id: 'the_shoah', year: 'Year 9', accent: '#1e293b', light: '#f8fafc', border: '#cbd5e1', label: 'The Shoah (1933–1948)', solemn: true },
   { id: 'post_war_britain', year: 'Year 9', accent: '#1d4ed8', light: '#eff6ff', border: '#bfdbfe', label: 'Rights, Protest & Post-War Britain' },
+  { id: 'us_civil_rights', year: 'Year 9', accent: '#1d4ed8', light: '#eff6ff', border: '#bfdbfe', label: 'US Civil Rights & Global Protest (1954–1968)' },
   { id: 'cold_war', year: 'Year 9', accent: '#0f766e', light: '#f0fdfa', border: '#99f6e4', label: 'The Cold War & Global Flashpoints' },
 ];
 
@@ -382,13 +384,27 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
       <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
       <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody>${rows}</tbody></table>
       ${cf ? `<div class="clue-box" style="margin-bottom: 0;">${esc(stripTags(cf))}</div>` : ''}`;
-  } else if (a === 'd3_geo_significance_matrix' && Array.isArray(r.significanceRows)) {
-    const rows = r.significanceRows
-      .map((sr) => `<tr><td style="width: 26%; font-weight: 800;">${esc(stripTags(sr.criterion || ''))}</td><td>${esc(stripTags(sr.prompt || ''))}</td></tr>`)
-      .join('\n');
+  } else if (a === 'centrepiece_source_halo') {
+    const cues = (r.annotateCues || []).map((c) => `<li><strong>${esc(stripTags(c.label || ''))}:</strong> ${esc(stripTags(c.hint || c.detail || ''))}</li>`).join('');
+    const paired = r.pairedExtract || {};
+    detailHtml = `
+      <div class="stem-line">${esc(stripTags(r.closingQuestion || r.question || r.title || ''))}</div>
+      <div class="clue-box" style="margin-bottom: 6px;">
+        <strong>Centrepiece Source:</strong> ${esc(stripTags(r.caption || r.imageAlt || ''))}
+        ${cues ? `<ul style="margin: 4px 0 0 0; padding-left: 18px;">${cues}</ul>` : ''}
+      </div>
+      ${paired.text ? `<div class="clue-box" style="margin-bottom: 0;"><strong>${esc(stripTags(paired.heading || 'Paired Extract'))}:</strong> <em>${esc(stripTags(paired.text))}</em></div>` : ''}`;
+  } else if (a === 'd3_geo_significance_matrix' && (Array.isArray(r.significanceRows) || Array.isArray(r.splitColumns))) {
+    const rows = Array.isArray(r.significanceRows) && r.significanceRows.length
+      ? r.significanceRows
+          .map((sr) => `<tr><td style="width: 26%; font-weight: 800;">${esc(stripTags(sr.criterion || ''))}</td><td>${esc(stripTags(sr.prompt || ''))}</td></tr>`)
+          .join('\n')
+      : (r.splitColumns || [])
+          .map((sc) => `<tr><td style="width: 34%; font-weight: 800;">${esc(stripTags(sc.heading || ''))}</td><td>${esc(stripTags(sc.prompt || ''))}</td></tr>`)
+          .join('\n');
     detailHtml = `
       <div class="stem-line">${esc(stripTags(r.question || r.title || ''))}</div>
-      <table class="level-table"><thead><tr><th>Counsell Criterion</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody>${rows}</tbody></table>`;
+      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody>${rows}</tbody></table>`;
   } else if (a === 'consequence_shockwave_audit' && Array.isArray(r.rings)) {
     const rows = r.rings
       .map((rg) => `<tr><td style="width: 34%; font-weight: 800;">${esc(stripTags(rg.ring || ''))}</td><td>${esc(stripTags(rg.prompt || ''))}</td></tr>`)
@@ -446,6 +462,10 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
     detailHtml = `<div class="stem-line">${esc(stripTags(r.question || r.cornellBridge || r.title || ''))}</div>`;
   }
 
+  const bottomSrcHtml = r.bottomSource
+    ? `<div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>${esc(stripTags(r.bottomSource.heading || 'Primary Source Focus'))}:</strong> ${esc(stripTags(r.bottomSource.caption || r.bottomSource.extract || ''))}${r.bottomSource.prompt ? `<div style="margin-top: 3px; font-weight: 700;">Prompt: ${esc(stripTags(r.bottomSource.prompt))}</div>` : ''}</div>`
+    : '';
+
   const bridgeHtml = (r.evidentialFilter || r.verdictPrompt)
     ? `<div style="margin-top: 7px; font-size: 0.78rem; color: #334155;">${r.evidentialFilter ? `<div><strong>${esc(stripTags(r.evidentialFilter))}</strong></div>` : ''}${r.verdictPrompt ? `<div style="margin-top: 3px;">${esc(stripTags(r.verdictPrompt))}</div>` : ''}</div>`
     : '';
@@ -457,6 +477,7 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
         <span class="tariff-chip">${esc(chipLabel)}</span>
       </div>
       ${detailHtml}
+      ${bottomSrcHtml}
       ${bridgeHtml}
     </div>`;
 }

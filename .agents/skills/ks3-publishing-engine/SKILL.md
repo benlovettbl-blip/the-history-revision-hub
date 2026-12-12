@@ -63,6 +63,15 @@ To guarantee teachers and pupils can immediately match the 5 workbook enquiry st
 
 ---
 
+## 3B. Mandatory Home Read-Aloud Literary Companion Requirement
+Every new KS2 or KS3 unit MUST include a complete, creative **Home Read-Aloud Literary Companion** before the unit is considered finished or printed (so Outside Back Cover `p. N` always carries real named stories and working QR codes, never generic placeholders):
+1. Author `data/literary_companions/<unit_id>.json` with 1-to-1 coverage across all lessons rotating across the **3-Voice Literary Diet** (`storied_micro_history` Robert Lacey-style true historical stories, `verbatim_literature` public-domain poetry/novels/myth, and `intimate_eyewitness` diaries/memoirs/letters) with zero invented fiction and zero dry statutes.
+2. Register `<unit_id>` in `scripts/audit_literary_companions.cjs`, `scripts/sync_literary_companion.cjs`, `scripts/render_literary_companion_booklets.cjs`, `src/guided_reading.js`, `src/data/seo_routes.js`, `src/data/unit_resources_catalog.js` (`literaryAnthology`), and `src/verified_pdf_manifest.js`.
+3. Synthesize `public/audio/reading/<unit_id>/r0.mp3..r{N-1}.mp3` + `timings.json` + `audio_hashes.json` (Gemini Studio TTS or British Edge Neural TTS `$0.00` fallback logged in `.agents/tts_backlog.md`) and sync to R2.
+4. Run and pass `node scripts/audit_literary_companions.cjs <unit_id>`, `node scripts/sync_literary_companion.cjs <unit_id>`, and `node scripts/render_literary_companion_booklets.cjs <unit_id>` (`pdf-parse` exact 8p/12p/16p gate).
+
+---
+
 ## 4. Safe Unit Synchronization, Studio Audio & Full-Colour Textbook Pipeline
 Whenever modifying or compiling a KS3 unit, run the unit-scoped pipeline (never global `npm run sync` unless explicitly requested, and **never overwrite prose or PDFs of classroom-frozen units** where desk copies are already printed):
 ```bash

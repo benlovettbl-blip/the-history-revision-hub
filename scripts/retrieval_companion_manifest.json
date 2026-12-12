@@ -1,6 +1,28 @@
 {
   "engine": "scripts/lib/retrieval_companion_engine.cjs",
   "companions": {
+    "age_of_revolutions": {
+      "unit": "age_of_revolutions",
+      "variant": "main",
+      "stage": "ks3",
+      "title": "Age of Revolutions & Votes for Women",
+      "pdf": "pdfs/age_of_revolutions_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/age_of_revolutions_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/age_of_revolutions/quiz_pack.html",
+        "public/units/age_of_revolutions/age_of_revolutions_retrieval_companion.html"
+      ],
+      "answerKeyWebHtml": "public/units/age_of_revolutions/retrieval_answers.html",
+      "pages": 12,
+      "answerKeyPages": 4,
+      "lessons": 7,
+      "questions": 82,
+      "throwbacks": 12,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
     "american_west": {
       "unit": "american_west",
       "variant": "main",
@@ -1219,6 +1241,28 @@
       "minQuestionPt": 9.6,
       "minAnswerPt": 9.8
     },
+    "us_civil_rights": {
+      "unit": "us_civil_rights",
+      "variant": "main",
+      "stage": "ks3",
+      "title": "US Civil Rights & Global Protest",
+      "pdf": "pdfs/us_civil_rights_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/us_civil_rights_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/us_civil_rights/quiz_pack.html",
+        "public/units/us_civil_rights/us_civil_rights_retrieval_companion.html"
+      ],
+      "answerKeyWebHtml": "public/units/us_civil_rights/retrieval_answers.html",
+      "pages": 12,
+      "answerKeyPages": 4,
+      "lessons": 7,
+      "questions": 82,
+      "throwbacks": 12,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
     "usa": {
       "unit": "usa",
       "variant": "main",
@@ -1329,5 +1373,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-12T17:42:49.516Z"
+  "generatedAt": "2026-12-12T21:40:33.687Z"
 }

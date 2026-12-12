@@ -2,187 +2,11 @@
   "unitId": "eee",
   "version": 1,
   "tours": {
-    "eee_unit_cover": {
-      "mode": "unit_cover_intro",
-      "isOverture": true,
-      "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (1:37)",
-      "matchSourceIds": [
-        "eee_unit_cover"
-      ],
-      "title": "Early Elizabethan England — The Big Story (1558–88)",
-      "eyebrow": "UNIT OVERTURE • 1558–88",
-      "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
-      "audio": "/audio/source_tours/eee_unit_cover_voice.mp3",
-      "scoreAudio": "/audio/source_tours/eee_unit_cover_score.mp3",
-      "credit": "Archival plates: Hampton Court Palace (CC BY-SA 4.0), Frans Hogenberg (1566), Pieter Bruegel the Elder (1565, Met CC0), John White 'La Virginea Pars' (1585, BM), Cornelis van Wieringen (c. 1620–25, Rijksmuseum CC0)",
-      "durationSec": 96.6,
-      "openingTitle": {
-        "eyebrow": "EDEXCEL GCSE PAPER 2 • 1558–88",
-        "title": "Early Elizabethan England",
-        "subtitle": "From religious division to the Armada: How did Elizabeth secure her throne?"
-      },
-      "closingTitle": {
-        "eyebrow": "EARLY ELIZABETHAN ENGLAND • 1558–88",
-        "title": "From religious division to the Armada: How did Elizabeth secure her throne?",
-        "tagline": "Three Key Topics • You Decide"
-      },
-      "endDilemma": {
-        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-        "question": "Before we open Key Topic 1: Based on the crises shown in this trailer, what looked like the greatest threat to Elizabeth’s crown—religious plots at home, poverty in the countryside, or Spanish invasion from abroad?",
-        "tip": "Choose one scene you just saw—the ruined church statues, the hungry countryside harvest, or the Spanish Armada galleons—and give your partner a 60-second prediction of which crisis would be hardest to survive.",
-        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
-        "keyTopics": [
-          {
-            "index": 0,
-            "num": "KT1",
-            "title": "Queen, Government & Religion (1558–69)"
-          },
-          {
-            "index": 4,
-            "num": "KT2",
-            "title": "Challenges at Home & Abroad (1569–88)"
-          },
-          {
-            "index": 8,
-            "num": "KT3",
-            "title": "Society & Exploration (1558–88)"
-          }
-        ]
-      },
-      "beats": [
-        {
-          "id": "b1",
-          "label": "1. Hampton Court, 1558",
-          "eraBadge": "ACCESSION • NOV 1558",
-          "voiceKey": "male_historian",
-          "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
-          "objectPosition": "50% 46%",
-          "startScale": 1.03,
-          "startSec": 0,
-          "speechStartSec": 3.2,
-          "speechEndSec": 16.28,
-          "durSec": 16.28,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 72,
-          "originY": 44,
-          "subtitle": "Hampton Court, November 1558. At twenty-five, Elizabeth inherited a bankrupt treasury, bitter religious hatred, and rival Catholic kings expecting a young queen to fail."
-        },
-        {
-          "id": "b2",
-          "label": "2. Fragile Settlement",
-          "eraBadge": "SETTLEMENT • 1559–69",
-          "voiceKey": "male_historian",
-          "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
-          "objectPosition": "50% 46%",
-          "startSec": 16.63,
-          "speechStartSec": 16.63,
-          "speechEndSec": 27.96,
-          "durSec": 11.33,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 28,
-          "originY": 44,
-          "subtitle": "First she forged a fragile Religious Settlement—yet secret Catholic plots and her cousin Mary, Queen of Scots, soon shadowed her Protestant throne from within."
-        },
-        {
-          "id": "b3",
-          "label": "3. Plots & Espionage",
-          "eraBadge": "PLOTS • 1569–87",
-          "voiceKey": "female_historian",
-          "image": "/images/eee/kt1/banner_l3_hogenberg_reformation_1566.jpg",
-          "objectPosition": "50% 46%",
-          "startScale": 1.05,
-          "startSec": 28.51,
-          "speechStartSec": 29.06,
-          "speechEndSec": 42.3,
-          "durSec": 13.79,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 52,
-          "originY": 42,
-          "subtitle": "Across Europe, religious fury tore churches apart. Papal excommunication turned quiet English loyalty into open rebellion, coded plots, and ruthless state espionage."
-        },
-        {
-          "id": "b4",
-          "label": "4. Harvests & the Poor",
-          "eraBadge": "SOCIETY • 1558–88",
-          "voiceKey": "male_historian",
-          "image": "/images/eee/kt3/eee_l10_banner_bruegel_harvesters_1565.jpg",
-          "objectPosition": "50% 56%",
-          "startScale": 1.03,
-          "startSec": 42.85,
-          "speechStartSec": 43.4,
-          "speechEndSec": 54.65,
-          "durSec": 11.8,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 66,
-          "originY": 74,
-          "subtitle": "Meanwhile across English fields, bad harvests and rising rents drove hungry vagabonds onto the roads—forcing Parliament to invent England’s first national Poor Laws."
-        },
-        {
-          "id": "b5",
-          "label": "5. Drake & Roanoke",
-          "eraBadge": "EXPLORATION • 1577–87",
-          "voiceKey": "female_historian",
-          "image": "/images/john_white_roanoke_map_1585_authentic.jpg",
-          "objectPosition": "50% 42%",
-          "startScale": 1.1,
-          "startSec": 55.2,
-          "speechStartSec": 55.75,
-          "speechEndSec": 66.43,
-          "durSec": 11.23,
-          "isPullBack": false,
-          "scale": 1.26,
-          "originX": 58,
-          "originY": 36,
-          "subtitle": "Audacious sailors like Francis Drake raided Spanish treasure ships, while Walter Raleigh mapped Roanoke across the Atlantic in a daring colonial gamble."
-        },
-        {
-          "id": "b6",
-          "label": "6. The Spanish Armada",
-          "eraBadge": "ARMADA • 1588",
-          "voiceKey": "male_historian",
-          "image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
-          "objectPosition": "50% 54%",
-          "startScale": 1.03,
-          "startSec": 66.98,
-          "speechStartSec": 67.53,
-          "speechEndSec": 79.15,
-          "durSec": 12.17,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 54,
-          "originY": 56,
-          "subtitle": "In 1588, King Philip launched the Spanish Armada up the Channel—testing English galleons, fireships, and Protestant survival against Europe’s greatest superpower."
-        },
-        {
-          "id": "b7",
-          "label": "7. The Big Question",
-          "eraBadge": "1558–88",
-          "voiceKey": "female_historian",
-          "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
-          "objectPosition": "50% 46%",
-          "startScale": 1.16,
-          "startSec": 79.7,
-          "speechStartSec": 80.25,
-          "speechEndSec": 92.99,
-          "durSec": 13.29,
-          "isPullBack": true,
-          "scale": 1,
-          "originX": 50,
-          "originY": 46,
-          "subtitle": "Did Elizabeth survive through brilliant statecraft, Walsingham’s spies, or sheer good fortune? Across three Key Topics, test the legend of Gloriana against evidence."
-        }
-      ]
-    },
     "eee_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Couriers rode into Hampton Court in November 1558 to serve a twenty-five-year-old queen. Behind this palace splendour, what hidden crises at home and abroad made her throne fragile?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Couriers rode into Hampton Court in November 1558 to serve a twenty-five-year-old queen. Behind this palace splendour, what hidden crises at home and abroad made her throne fragile?",
       "matchSourceIds": [
         "eee_lesson_1_1_banner"
       ],
@@ -263,12 +87,15 @@
           "originY": 52,
           "subtitle": "Gold braid and looped pearls project unshakeable majesty, deliberately hiding how fragile her legitimacy and finances really were at her accession."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "eee_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the huge black diamond and hanging pearl pinned across her bodice.",
+        "question": "What does a Habsburg court portrait featuring Philip’s Spanish jewels suggest about why Mary’s foreign marriage alarmed ordinary English subjects before Elizabeth’s accession?"
+      },
       "matchSourceIds": [
         "eee_l1_source_e"
       ],
@@ -309,17 +136,13 @@
           "originY": 62,
           "subtitle": "Clutching a red Tudor rose, Mary died four years later leaving Elizabeth humbling defeat at Calais and three hundred thousand pounds of debt."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the huge black diamond and hanging pearl pinned across her bodice.",
-        "question": "What does a Habsburg court portrait featuring Philip’s Spanish jewels suggest about why Mary’s foreign marriage alarmed ordinary English subjects before Elizabeth’s accession?"
-      }
+      ]
     },
     "eee_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Catholics cherished this glowing stained glass while returning Protestant exiles condemned it as superstition. How could Elizabeth design one national church around such clashing beliefs in 1559?",
       "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Catholics cherished this glowing stained glass while returning Protestant exiles condemned it as superstition. How could Elizabeth design one national church around such clashing beliefs in 1559?",
       "matchSourceIds": [
         "eee_lesson_1_2_banner"
       ],
@@ -400,12 +223,15 @@
           "originY": 24,
           "subtitle": "Under her 1559 Act of Supremacy, Elizabeth chose the title Supreme Governor rather than Supreme Head, calming moderates while ending papal authority."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "eee_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the seated white-sleeved bishops on the left with the crowded gallery below.",
+        "question": "If Elizabeth sat high above Parliament as God’s anointed queen, why did passing her 1559 Religious Settlement still depend on a narrow three-vote margin?"
+      },
       "matchSourceIds": [
         "eee_l2_source_d"
       ],
@@ -446,17 +272,13 @@
           "originY": 84,
           "subtitle": "Crowded behind the wooden bar at the bottom stand elected Protestant MPs, whose firm backing helped push Elizabeth’s compromise Church settlement into law."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the seated white-sleeved bishops on the left with the crowded gallery below.",
-        "question": "If Elizabeth sat high above Parliament as God’s anointed queen, why did passing her 1559 Religious Settlement still depend on a narrow three-vote margin?"
-      }
+      ]
     },
     "eee_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Calvinists smash church statues in Antwerp in 1566, prompting Philip II to march an army toward the Channel. Why would a riot across the sea rattle Elizabeth’s Protestant settlement at home?",
       "ctaLabel": "Enter the Scene (0:31)",
+      "watchQuestion": "Calvinists smash church statues in Antwerp in 1566, prompting Philip II to march an army toward the Channel. Why would a riot across the sea rattle Elizabeth’s Protestant settlement at home?",
       "matchSourceIds": [
         "eee_lesson_1_3_banner"
       ],
@@ -537,21 +359,24 @@
           "originY": 78,
           "subtitle": "Although the papacy forbade attending Protestant services in 1566, lack of firm papal action kept English Catholic resistance largely passive during Elizabeth’s first decade."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "eee_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the shaded counties around London with the distant upland borders and southern ports.",
+        "question": "How does mapping England’s trade routes and uplands explain why Elizabeth treated northern noble rebellions and Channel ports as linked Catholic threats?"
+      },
       "matchSourceIds": [
         "eee_l3_source_c"
       ],
       "matchImageSubstrings": [
-        "elizabethan_england_catholic_revolt_mary_scots_map.jpg"
+        "eee_map_l3_catholic_strongholds_mary_scots_1569_87"
       ],
       "title": "Geography of Religious Loyalty — North, South-East, and Channel Ports",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1558–1588",
-      "image": "/images/elizabethan_england_catholic_revolt_mary_scots_map.jpg",
+      "image": "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg",
       "audio": "/audio/source_tours/eee_l3_src.mp3",
       "credit": "The History Revision Hub Cartographic Archive • Reference Map of Elizabethan Religious Strongholds and Castle Custodies (Hub IP)",
       "durationSec": 34.4,
@@ -583,17 +408,13 @@
           "originY": 82,
           "subtitle": "Along the southern coast at Dover, Portsmouth, and Plymouth, sea lanes connected England to Catholic France and Spanish-ruled Flanders, keeping royal officials vigilant."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the shaded counties around London with the distant upland borders and southern ports.",
-        "question": "How does mapping England’s trade routes and uplands explain why Elizabeth treated northern noble rebellions and Channel ports as linked Catholic threats?"
-      }
+      ]
     },
     "eee_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Mary, Queen of Scots escaped this island tower by boat in 1568 and fled straight into England. Why might her arrival create an impossible dilemma for her cousin Elizabeth?",
       "ctaLabel": "Enter the Scene (0:39)",
+      "watchQuestion": "Mary, Queen of Scots escaped this island tower by boat in 1568 and fled straight into England. Why might her arrival create an impossible dilemma for her cousin Elizabeth?",
       "matchSourceIds": [
         "eee_lesson_1_4_banner"
       ],
@@ -674,12 +495,15 @@
           "originY": 91,
           "subtitle": "Look at her ringed hand below: freeing Mary risked a French or Spanish alliance, yet keeping her captive made her the magnet for Catholic plots."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "eee_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look past his plain black cloak down to the folded paper in his hand.",
+        "question": "Why might a devout Puritan spymaster choose dark plain dress for his court portrait while privately pushing harder than Elizabeth for Mary Stuart’s execution?"
+      },
       "matchSourceIds": [
         "eee_l4_source_b"
       ],
@@ -720,17 +544,13 @@
           "originY": 78,
           "subtitle": "Because Elizabeth refused to execute an anointed monarch without undeniable proof, men like Walsingham kept Mary under strict manor-house surveillance."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past his plain black cloak down to the folded paper in his hand.",
-        "question": "Why might a devout Puritan spymaster choose dark plain dress for his court portrait while privately pushing harder than Elizabeth for Mary Stuart’s execution?"
-      }
+      ]
     },
     "eee_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Rebels stormed Durham Cathedral in 1569 to tear up the English Bible and hear an illegal Latin Mass. What does this defiant act tell us about why northern nobles risked treason?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Rebels stormed Durham Cathedral in 1569 to tear up the English Bible and hear an illegal Latin Mass. What does this defiant act tell us about why northern nobles risked treason?",
       "matchSourceIds": [
         "eee_lesson_2_1_banner"
       ],
@@ -811,12 +631,15 @@
           "originY": 19,
           "subtitle": "Beside the crossed papal keys on his throne, that decree arrived too late for the Northern Earls, yet inspired the Ridolfi, Throckmorton, and Babington plots."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "eee_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the neat forged cipher line at the top with the signature below.",
+        "question": "Why did Walsingham’s team risk forging an extra postscript onto an intercepted cipher letter instead of arresting Mary on her earlier words alone?"
+      },
       "matchSourceIds": [
         "eee_l5_source_e"
       ],
@@ -828,7 +651,7 @@
       "image": "/images/babington_cipher_postscript.jpg",
       "audio": "/audio/source_tours/eee_l5_src.mp3",
       "credit": "The National Archives, Kew (SP 12/193) • Deciphered Babington Plot Key and Forged Postscript Signed by Anthony Babington, 1586 (Public Domain)",
-      "durationSec": 37.1,
+      "durationSec": 36.5,
       "beats": [
         {
           "id": "b1",
@@ -842,7 +665,7 @@
         {
           "id": "b2",
           "label": "2. The Cracked Alphabet Key",
-          "startSec": 12.5,
+          "startSec": 12.3,
           "scale": 2.05,
           "originX": 45,
           "originY": 55,
@@ -851,23 +674,19 @@
         {
           "id": "b3",
           "label": "3. Babington’s Signed Confession",
-          "startSec": 24.5,
+          "startSec": 24.1,
           "scale": 2.1,
           "originX": 48,
           "originY": 90,
           "subtitle": "At the very bottom stands Anthony Babington’s own signature, acknowledging the cipher under interrogation on 1 September 1586 and sealing Mary Stuart’s execution."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the neat forged cipher line at the top with the signature below.",
-        "question": "Why did Walsingham’s team risk forging an extra postscript onto an intercepted cipher letter instead of arresting Mary on her earlier words alone?"
-      }
+      ]
     },
     "eee_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "From this granite palace near Madrid, Philip II ruled Spain, the Netherlands, and American silver. What competing interests could push Catholic Spain toward war with England?",
       "ctaLabel": "Enter the Scene (0:41)",
+      "watchQuestion": "From this granite palace near Madrid, Philip II ruled Spain, the Netherlands, and American silver. What competing interests could push Catholic Spain toward war with England?",
       "matchSourceIds": [
         "eee_lesson_2_2_banner"
       ],
@@ -948,12 +767,15 @@
           "originY": 42,
           "subtitle": "Behind her left shoulder glows a globe crowded with ships and an Italian motto meaning I see everything, signalling bold English commercial ambition."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "eee_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the royal coat of arms placed squarely between the two global hemispheres.",
+        "question": "Why did publishing a celebratory map of Drake’s route fifteen years after his voyage serve English national pride as much as geographical accuracy?"
+      },
       "matchSourceIds": [
         "eee_l6_source_d"
       ],
@@ -994,17 +816,13 @@
           "originY": 84,
           "subtitle": "Down at bottom centre sails the Golden Hind: when Elizabeth knighted Drake aboard her deck in 1581, Philip II saw an open royal insult."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the royal coat of arms placed squarely between the two global hemispheres.",
-        "question": "Why did publishing a celebratory map of Drake’s route fifteen years after his voyage serve English national pride as much as geographical accuracy?"
-      }
+      ]
     },
     "eee_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Off the Flemish coast, rebel warships ram Spanish galleys in freezing North Sea surf. Why might the collapse of Dutch resistance finally force Elizabeth to send English troops in 1585?",
       "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Off the Flemish coast, rebel warships ram Spanish galleys in freezing North Sea surf. Why might the collapse of Dutch resistance finally force Elizabeth to send English troops in 1585?",
       "matchSourceIds": [
         "eee_lesson_2_3_banner"
       ],
@@ -1085,12 +903,15 @@
           "originY": 87,
           "subtitle": "Read the coffin inscription copied at the foot: it honours him as General of Queen Elizabeth’s Navy Royal against Spain’s self-styled Invincible Navy."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "eee_l7_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look past Drake’s plumed steel helmet toward the fortified port in the arched window.",
+        "question": "Why would an English print celebrate Drake’s maritime daring with royal heraldry when Spanish merchants viewed the exact same captain as an unlicensed pirate?"
+      },
       "matchSourceIds": [
         "eee_l7_source_a"
       ],
@@ -1131,17 +952,13 @@
           "originY": 76,
           "subtitle": "Hand resting on his plumed steel helmet, in April 1587 Drake raided Cadiz, burning warships and seasoned barrel staves and delaying the Armada for a year."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past Drake’s plumed steel helmet toward the fortified port in the arched window.",
-        "question": "Why would an English print celebrate Drake’s maritime daring with royal heraldry when Spanish merchants viewed the exact same captain as an unlicensed pirate?"
-      }
+      ]
     },
     "eee_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Lower English galleons hammer a towering Spanish flagship while jettisoned warhorses struggle in the waves. What does this clash suggest about why Spain’s grand invasion plan unravelled in 1588?",
       "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Lower English galleons hammer a towering Spanish flagship while jettisoned warhorses struggle in the waves. What does this clash suggest about why Spain’s grand invasion plan unravelled in 1588?",
       "matchSourceIds": [
         "eee_lesson_2_4_banner"
       ],
@@ -1222,12 +1039,15 @@
           "originY": 24,
           "subtitle": "Hardened in Atlantic storms, Frobisher fought so fiercely off Portland Bill and Gravelines that Lord Howard knighted him at sea immediately afterward."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "eee_l8_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the calm sunlit scene on the left window with the storm opposite.",
+        "question": "Why does placing Elizabeth’s palm across the Americas overstate England’s real naval power in 1588 while revealing how the regime used art as propaganda?"
+      },
       "matchSourceIds": [
         "eee_l8_source_b"
       ],
@@ -1268,17 +1088,13 @@
           "originY": 78,
           "subtitle": "Beside a carved golden mermaid luring sailors to destruction, ropes of pearls proclaim that God’s Protestant wind defended England’s unconquered Virgin Queen."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the calm sunlit scene on the left window with the storm opposite.",
-        "question": "Why does placing Elizabeth’s palm across the Americas overstate England’s real naval power in 1588 while revealing how the regime used art as propaganda?"
-      }
+      ]
     },
     "eee_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Hardwick Hall’s walls are mostly glass, crowned with giant stone initials — no moat or battlements in sight. What can we infer about changing noble life and hierarchy in Elizabethan England?",
       "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Hardwick Hall’s walls are mostly glass, crowned with giant stone initials — no moat or battlements in sight. What can we infer about changing noble life and hierarchy in Elizabethan England?",
       "matchSourceIds": [
         "eee_lesson_3_1_banner"
       ],
@@ -1359,12 +1175,15 @@
           "originY": 75,
           "subtitle": "Her steady hands checked every household ledger personally, showing how educated noblewomen exercised immense economic power even while universities barred women."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "eee_l9_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the open standing yard in front with the three tiered roofed galleries.",
+        "question": "Why did bringing all social ranks together in open-air Bankside theatres excite ordinary Londoners yet worry magistrates and Puritan preachers?"
+      },
       "matchSourceIds": [
         "eee_l9_source_e"
       ],
@@ -1405,17 +1224,13 @@
           "originY": 15,
           "subtitle": "High beneath the Swan flag stands a trumpeter announcing the play in the only surviving eyewitness interior drawing of an Elizabethan London theatre."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the open standing yard in front with the three tiered roofed galleries.",
-        "question": "Why did bringing all social ranks together in open-air Bankside theatres excite ordinary Londoners yet worry magistrates and Puritan preachers?"
-      }
+      ]
     },
     "eee_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Farmhands strain to gather wheat while bad harvests and sheep enclosures squeezed the poor. Why might rising populations and changing farming leave ordinary families destitute?",
       "ctaLabel": "Enter the Scene (0:30)",
+      "watchQuestion": "Farmhands strain to gather wheat while bad harvests and sheep enclosures squeezed the poor. Why might rising populations and changing farming leave ordinary families destitute?",
       "matchSourceIds": [
         "eee_lesson_3_2_banner"
       ],
@@ -1496,12 +1311,15 @@
           "originY": 12,
           "subtitle": "Spot the tiny hand mintmark at top right: despite purer silver, rapid population growth from three to four million still pushed food prices past wages."
         }
-      ],
-      "targetStage": 1
+      ]
     },
     "eee_l10_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the tall wooden staff and bulging pouch as two town women turn away.",
+        "question": "Why might cheap London pamphlets exaggerate wandering beggars as organised criminals, and how could that panic shape MPs’ laws in 1572?"
+      },
       "matchSourceIds": [
         "eee_l10_source_d"
       ],
@@ -1542,17 +1360,13 @@
           "originY": 58,
           "subtitle": "As two parish women recoil on the right, Parliament paired harsh 1572 punishments for vagabonds with compulsory poor rates and 1576 raw-material work schemes."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice the tall wooden staff and bulging pouch as two town women turn away.",
-        "question": "Why might cheap London pamphlets exaggerate wandering beggars as organised criminals, and how could that panic shape MPs’ laws in 1572?"
-      }
+      ]
     },
     "eee_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "John Hawkins trimmed high castles off English ships, blending square and triangular sails with low gunports. How might hull design and new navigation tools unlock the world’s oceans?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "John Hawkins trimmed high castles off English ships, blending square and triangular sails with low gunports. How might hull design and new navigation tools unlock the world’s oceans?",
       "matchSourceIds": [
         "eee_lesson_3_3_banner"
       ],
@@ -1633,12 +1447,15 @@
           "originY": 71,
           "subtitle": "Down at the bottom-left table rests a gridded globe, reflecting how printed charts, compasses, and astrolabes opened the Americas and Asia to English trade."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "eee_l11_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the wide triangular cut-outs carved straight through the heavy brass disc.",
+        "question": "Why does an instrument engineered purely for open-ocean latitude show both England’s sudden leap in Atlantic ambition and its limits without reliable longitude?"
+      },
       "matchSourceIds": [
         "eee_l11_source_a"
       ],
@@ -1679,17 +1496,13 @@
           "originY": 72,
           "subtitle": "Four wide cut-out spokes let fierce Atlantic winds blow straight through the weighted brass frame, giving sailors reliable latitude far out of sight of land."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the wide triangular cut-outs carved straight through the heavy brass disc.",
-        "question": "Why does an instrument engineered purely for open-ocean latitude show both England’s sudden leap in Atlantic ambition and its limits without reliable longitude?"
-      }
+      ]
     },
     "eee_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Roanoke’s sandbars hid settlers from Spain, yet wrecked their supply ship Tiger in 1585. What chain of problems might that disaster trigger for newcomers needing Algonquian food?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Roanoke’s sandbars hid settlers from Spain, yet wrecked their supply ship Tiger in 1585. What chain of problems might that disaster trigger for newcomers needing Algonquian food?",
       "matchSourceIds": [
         "eee_lesson_3_4_banner"
       ],
@@ -1770,12 +1583,15 @@
           "originY": 42,
           "subtitle": "Instead, he raised merchant investment, hired scientist Thomas Harriot and painter John White, and promoted Virginia as an English base against Spanish shipping."
         }
-      ],
-      "targetStage": 5
+      ]
     },
     "eee_l12_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look beneath the pale rectangular paper patch placed beside Raleigh’s painted coat of arms.",
+        "question": "Why did English mapmakers erase a planned fort under a paper patch while stamping Raleigh’s heraldry squarely over thriving Algonquian towns?"
+      },
       "matchSourceIds": [
         "eee_l12_source_b"
       ],
@@ -1816,11 +1632,7 @@
           "originY": 33,
           "subtitle": "Out in the Atlantic sail English ships: when the 1588 Armada requisitioned every vessel, John White’s 1587 Roanoke settlers were stranded and vanished."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look beneath the pale rectangular paper patch placed beside Raleigh’s painted coat of arms.",
-        "question": "Why did English mapmakers erase a planned fort under a paper patch while stamping Raleigh’s heraldry squarely over thriving Algonquian towns?"
-      }
+      ]
     }
   }
 }

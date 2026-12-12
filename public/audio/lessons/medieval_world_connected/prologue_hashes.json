@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "clips": {
+    "l6_connected_worlds_before_1500_prologue": {
+      "hash": "8e6ef1784edf306b",
+      "bytes": 85196,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:01:24.291Z"
+    },
+    "l1_baghdad_cairo_cordoba_prologue": {
+      "hash": "dbc955b005d1e56b",
+      "bytes": 91916,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:01:28.432Z"
+    },
+    "l2_silk_roads_indian_ocean_prologue": {
+      "hash": "86c22bf19c87dd40",
+      "bytes": 85004,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:01:30.457Z"
+    },
+    "l3_first_crusade_1095_1099_prologue": {
+      "hash": "a19a67a2118ddf02",
+      "bytes": 88460,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:01:34.801Z"
+    },
+    "l4_crusader_states_coexistence_prologue": {
+      "hash": "d0dd392de22731cd",
+      "bytes": 102476,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:01:36.017Z"
+    },
+    "l5_mansa_musa_mali_timbuktu_prologue": {
+      "hash": "0202e0daa50c1757",
+      "bytes": 95180,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:01:37.764Z"
+    }
+  }
+}

@@ -5159,7 +5159,7 @@
           "graphicIdx": 2,
           "graphicPart": null,
           "startSec": 58.85,
-          "durSec": 23.58,
+          "durSec": 24.41,
           "isPullBack": false,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -5178,8 +5178,8 @@
           "sourceMeta": "Aventine Hill & Mons Sacer",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 82.43,
-          "durSec": 18.45,
+          "startSec": 83.26,
+          "durSec": 19.4,
           "isPullBack": false,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -5198,7 +5198,7 @@
           "sourceMeta": "Valerio-Horatian Laws & Consular Tribunes · CC BY-SA 4.0",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 100.88,
+          "startSec": 102.66,
           "durSec": 29.11,
           "isPullBack": false,
           "scale": 1.14,
@@ -5218,8 +5218,8 @@
           "sourceMeta": "Twelve Tables vs Augustan Mirrors",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 129.99,
-          "durSec": 22.28,
+          "startSec": 131.77,
+          "durSec": 23.1,
           "isPullBack": false,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -5238,7 +5238,7 @@
           "sourceMeta": "Twelve Tables, Uprising & 440s Laws",
           "graphicIdx": 6,
           "graphicPart": null,
-          "startSec": 152.27,
+          "startSec": 154.87,
           "durSec": 22.37,
           "isPullBack": false,
           "scale": 1.12,
@@ -5284,7 +5284,7 @@
           "sourceMeta": "From 753 BC Villages to 440 BC Republic",
           "graphicIdx": 7,
           "graphicPart": null,
-          "startSec": 174.64,
+          "startSec": 177.24,
           "durSec": 22.2,
           "isPullBack": true,
           "scale": 1,
@@ -5304,7 +5304,7 @@
           "sourceMeta": "From Kingship to Contested Republic",
           "graphicIdx": 7,
           "graphicPart": null,
-          "startSec": 196.84,
+          "startSec": 199.44,
           "durSec": 20.44,
           "isPullBack": true,
           "scale": 1,
@@ -5346,8 +5346,8 @@
           "fb": "Archaic legal rules on thirty-day debt grace and talio (\"an eye for an eye\") survived in Roman education and jurisprudence."
         }
       ],
-      "audio": "/audio/visual_sheets/ocr_foundations_of_rome/l12_cinema.mp3?v=3dc5e906",
-      "durationSec": 217.3
+      "audio": "/audio/visual_sheets/ocr_foundations_of_rome/l12_cinema.mp3?v=062d6818",
+      "durationSec": 219.9
     }
   ]
 }

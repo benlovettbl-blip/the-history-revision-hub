@@ -76,6 +76,7 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'medieval_world_connected', phase: 'KS3', cohort: 'Year 7/8', displayTitle: 'The Medieval World Connected (c. 900–1500)' },
   { unitId: 'monarchy_religion_power', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Crown, Church & Parliament (1517–1689)' },
   { unitId: 'first_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The First British Empire (1600–1838)' },
+  { unitId: 'age_of_revolutions', phase: 'KS3', cohort: 'Year 8/9', displayTitle: 'Age of Revolutions & Votes for Women (1789–1928)' },
   { unitId: 'industrialisation_and_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Industrialisation, Empire & Power (1750–1900)' },
   { unitId: 'second_british_empire', phase: 'KS3', cohort: 'Year 8', displayTitle: 'The Second British Empire (1783–1914)' },
   { unitId: 'australia', phase: 'KS3', cohort: 'Year 8', displayTitle: 'Invasion & Survival in Australia (1770–1901)' },
@@ -821,6 +822,37 @@ const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Lubna of Córdoba & Kalonymos at Mainz → Usama & Shajar al-Durr → Griots, Timbuktu families & Oba Ozolua’s “trade of equals” (L1, L3, L4, L5, L6)',
       lessonsCovered: [1, 3, 4, 5, 6],
+    },
+  ],
+
+  age_of_revolutions: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Absolute Crown to Republic, Empire & Commons',
+      color: '#1e3a8a',
+      trajectory: 'Tennis Court Oath & 1793 Republic → Napoleon’s self-coronation → 1832 “Male Person” barrier & 1918–1928 Acts (L1, L2, L3, L4, L7)',
+      lessonsCovered: [1, 2, 3, 4, 7],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Debt, Sugar Abolition & Wartime Industry',
+      color: '#0369a1',
+      trajectory: '1788 famine debt & assignat inflation → Haiti’s 1794 decree vs 1802 slavery rollback → 900k WWI munitions “Canary Girls” (L1, L2, L3, L7)',
+      lessonsCovered: [1, 2, 3, 7],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Rights Charters, Code Civil & Political Backlash',
+      color: '#b91c1c',
+      trajectory: '1789 Rights vs Olympe de Gouges → Code Civil paradox → 1830/1848 barricades & Anti-Suffrage reaction (L1, L2, L3, L4, L6)',
+      lessonsCovered: [1, 2, 3, 4, 6],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Market Women, Barricades, Suffragists & Suffragettes',
+      color: '#15803d',
+      trajectory: 'Oct 1789 Versailles & Toussaint Louverture → Peterloo & Female Chartists → Fawcett, Kenney, Duleep Singh & Sylvia Pankhurst (L1, L2, L4, L5, L6, L7)',
+      lessonsCovered: [1, 2, 4, 5, 6, 7],
     },
   ],
 

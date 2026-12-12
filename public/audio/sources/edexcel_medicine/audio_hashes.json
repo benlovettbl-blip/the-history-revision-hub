@@ -422,25 +422,25 @@
       "updatedAt": "2026-11-23T23:05:30.033Z"
     },
     "root_xams_1_section_a_questions_3_s1": {
-      "hash": "3b3ff2ca7b29a2e0",
-      "bytes": 167372,
+      "hash": "77aca2255bf5948a",
+      "bytes": 107084,
       "voiceKey": "male_historian",
       "badge": "Living Archive · Primary Record",
-      "updatedAt": "2026-11-23T23:05:30.578Z"
+      "updatedAt": "2026-12-12T22:09:35.827Z"
     },
     "root_xams_2_section_a_questions_3_s1": {
-      "hash": "77aca2255bf5948a",
-      "bytes": 116300,
+      "hash": "b01b36866fcae087",
+      "bytes": 115436,
       "voiceKey": "male_historian",
       "badge": "Living Archive · Primary Record",
-      "updatedAt": "2026-11-23T23:05:30.997Z"
+      "updatedAt": "2026-12-12T22:09:36.269Z"
     },
     "root_xams_3_section_a_questions_3_s1": {
-      "hash": "b01b36866fcae087",
-      "bytes": 121388,
+      "hash": "e9884992234dadd0",
+      "bytes": 172556,
       "voiceKey": "male_historian",
       "badge": "Living Archive · Primary Record",
-      "updatedAt": "2026-11-23T23:05:31.413Z"
+      "updatedAt": "2026-12-12T22:09:36.815Z"
     },
     "lesson_1_2_sE": {
       "hash": "42ffb061c3cc3ebf",
@@ -478,25 +478,25 @@
       "updatedAt": "2026-11-23T23:09:59.921Z"
     },
     "root_xams_1_section_a_questions_3_s2": {
-      "hash": "27d2ebcaca24a07d",
-      "bytes": 169580,
+      "hash": "0fb328d1be7273b7",
+      "bytes": 94412,
       "voiceKey": "female_historian",
       "badge": "Living Archive · Primary Record",
-      "updatedAt": "2026-11-23T23:10:00.435Z"
+      "updatedAt": "2026-12-12T22:15:34.238Z"
     },
     "root_xams_2_section_a_questions_3_s2": {
-      "hash": "0fb328d1be7273b7",
-      "bytes": 102188,
+      "hash": "20d990aaf0c0bf1b",
+      "bytes": 133580,
       "voiceKey": "female_historian",
       "badge": "Living Archive · Primary Record",
-      "updatedAt": "2026-11-23T23:10:00.818Z"
+      "updatedAt": "2026-12-12T22:15:34.758Z"
     },
     "root_xams_3_section_a_questions_3_s2": {
-      "hash": "20d990aaf0c0bf1b",
-      "bytes": 131468,
+      "hash": "1748fadcd187dadb",
+      "bytes": 96236,
       "voiceKey": "female_historian",
       "badge": "Living Archive · Primary Record",
-      "updatedAt": "2026-11-23T23:10:01.262Z"
+      "updatedAt": "2026-12-12T22:15:35.153Z"
     },
     "root_xams_4_section_a_questions_3_s2": {
       "hash": "1748fadcd187dadb",
@@ -700,6 +700,13 @@
       "voiceKey": "female_historian",
       "badge": "Nicholas Culpeper",
       "updatedAt": "2026-12-05T23:16:01.977Z"
+    },
+    "lesson_5_4_ep5_sD": {
+      "hash": "c647f450075e5305",
+      "bytes": 108908,
+      "voiceKey": "female_historian",
+      "badge": "From a Memoir of a FANY Ambulanc…",
+      "updatedAt": "2026-12-12T22:16:17.782Z"
     }
   }
 }

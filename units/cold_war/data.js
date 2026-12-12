@@ -2163,7 +2163,7 @@ export default {
       "enquiry_question": "Why did rival ideas turn the USA and USSR into enemies after 1945?",
       "banner_caption": "American and Soviet Officers Embracing at Torgau on Elbe Day (\"East Meets West\", 25 April 1945, U.S. Army Signal Corps): Wartime allies meeting across ruined Germany on the eve of the Cold War ideological divide.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "causal_pie",
         "live_lab": true,
@@ -3901,7 +3901,7 @@ export default {
       "enquiry_question": "Why did wartime allies turn into bitter rivals between Yalta and Potsdam?",
       "banner_caption": "Plenary Session Around the Round Table at Cecilienhof Palace, Potsdam (July 1945): Within five months of Yalta, clashes over Poland, German reparations, and America’s atomic monopoly fractured the Grand Alliance.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "summit_shift_matrix",
         "live_lab": false,
@@ -5790,7 +5790,7 @@ export default {
       "enquiry_question": "How did containment and the Berlin Blockade divide Europe into rival blocs?",
       "banner_caption": "Expanding Tempelhof Runway Under Approaching USAF C-54 Skymaster During the Berlin Airlift (1948, U.S. Air Force): Western airpower supplied 2.5 million West Berliners for 324 days to defeat Stalin’s land blockade.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -7670,7 +7670,7 @@ export default {
       "enquiry_question": "How close did Cuba bring nuclear war in 1962—and how was it avoided?",
       "banner_caption": "White House ExComm Deliberations During the Cuban Missile Crisis (29 October 1962, Cecil Stoughton, JFK Library): Thirteen days on the brink of nuclear war at DEFCON 2.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "living_graph",
         "live_lab": true,
@@ -8078,7 +8078,7 @@ export default {
               "hinge_question": "How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?"
             },
             "studio_audio": "/audio/sources/cold_war/lesson_5_sC.mp3",
-            "studio_voice_label": "Frontline Medical Evacuation and…"
+            "studio_voice_label": "Dr Đặng Thùy Trâm’s Field Hospit…"
           },
           "act_title": "Stage 3: Indochina Escalation: Geneva to Tonkin — Why did the 1964 Gulf of Tonkin incident escalate US war in Vietnam?",
           "date_badge": "1954–1964",
@@ -8279,7 +8279,7 @@ export default {
             "hinge_question": "How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_5_sC.mp3",
-          "studio_voice_label": "Frontline Medical Evacuation and…"
+          "studio_voice_label": "Dr Đặng Thùy Trâm’s Field Hospit…"
         },
         {
           "id": "cw_l5_src_d",
@@ -9545,7 +9545,7 @@ export default {
       "enquiry_question": "Why did the Cold War turn into deadly wars in Korea and Vietnam?",
       "banner_caption": "U.S. Army UH-1 Huey Helicopters Lifting Off Over Lai Khe, South Vietnam (1967, U.S. Army): Superpower containment turned hot across Cold War battlefields in Korea and Vietnam.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "map_and_source",
         "live_lab": false,
@@ -11276,7 +11276,7 @@ export default {
       "enquiry_question": "Why did Soviet rule in Eastern Europe—and the USSR itself—collapse by 1991?",
       "banner_caption": "Crowds Gathered Beside the Breached Berlin Wall at Potsdamer Platz (November 1989, U.S. Department of Defense): People power and Gorbachev’s reforms brought down the Iron Curtain peacefully.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "workbook_recto": {
         "archetype": "weighing_pyramid",
         "live_lab": true,
@@ -13003,7 +13003,7 @@ export default {
       "enquiry_question": "Why do historians argue the ‘Cold War’ was never truly cold outside Europe?",
       "banner_caption": "Operation Crossroads \"Baker\" Atomic Detonation at Bikini Atoll (25 July 1946, Joint Task Force One): Nuclear terror kept Europe frozen in a \"Long Peace\" while proxy wars raged across four continents.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
       "workbook_recto": {
         "archetype": "historiography_spectrum",

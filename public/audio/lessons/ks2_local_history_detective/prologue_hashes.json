@@ -37,14 +37,11 @@
       "updatedAt": "2026-11-27T14:33:24.953Z"
     },
     "lesson_2_prologue": {
-      "hash": "1f33bf2692cff358",
-      "textHash": "1f33bf2692cff358",
-      "bytes": 95040,
+      "hash": "363b2fc977e33de0",
+      "bytes": 79436,
       "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:24:12.803Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:10:40.549Z"
     }
   }
 }

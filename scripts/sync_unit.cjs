@@ -281,12 +281,14 @@ async function runSync(preferDataJs = false) {
     'medieval_england',
     'monarchy_religion_power',
     'first_british_empire',
+    'age_of_revolutions',
     'second_british_empire',
     'water_and_sanitation',
     'the_shoah',
     'cold_war',
     'post_war_britain',
     'australia',
+    'us_civil_rights',
   ];
   if (KS3_UNITS.includes(unitId)) {
     console.log(
@@ -669,6 +671,13 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
       }
+      if (unitId === 'age_of_revolutions') {
+        console.log(`\n📚 Compiling 20-page Core KS3 pupil workbook for [age_of_revolutions]...`);
+        execSync(`node scripts/render_age_of_revolutions_workbook.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
       if (unitId === 'second_british_empire') {
         console.log(`\n📚 Compiling 28-page pupil workbook for [second_british_empire]...`);
         execSync(`node scripts/render_second_british_empire_workbook.cjs`, {
@@ -714,6 +723,13 @@ async function runSync(preferDataJs = false) {
       if (unitId === 'medieval_world_connected') {
         console.log(`\n📚 Compiling pupil workbook for [medieval_world_connected]...`);
         execSync(`node scripts/render_medieval_world_connected_workbook.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'us_civil_rights') {
+        console.log(`\n📚 Compiling 20-page Core KS3 v2 pupil workbook for [us_civil_rights]...`);
+        execSync(`node scripts/render_us_civil_rights_workbook.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });

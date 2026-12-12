@@ -541,6 +541,88 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "age_of_revolutions": {
+    "unitId": "age_of_revolutions",
+    "yearGroup": "Key Stage 3",
+    "keyStage": "KS3",
+    "title": "Age of Revolutions & Votes for Women (1789–1928)",
+    "subtitle": "French Revolution, 1794 Abolition, Napoleon, 1830–1848 Barricades & Suffrage Campaigns",
+    "overarchingEnquiry": "How did people win rights across barricades, abolition decrees, petitions, and ballots from 1789 to 1928?",
+    "textbookPdf": "/pdfs/age_of_revolutions_textbook.pdf",
+    "workbookPdf": "/pdfs/age_of_revolutions_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "The Fall of the Old Regime (1789)",
+        "enquiryQuestion": "Why did France explode into revolution in 1789?",
+        "disciplinaryFocus": "Chronological Causal Web & Primary Etching Tour",
+        "sources": "Awakening of the Third Estate (1789); Estates Cahier (1789); Sieyès (Jan 1789); Declaration of Rights of Man; Arthur Young & Market Women",
+        "keyFigure": "Louis XVI & Paris Market Women",
+        "figureRole": "Monarch & Working-Class Crowd Actors",
+        "vocabulary": ["Ancien Régime", "Estates-General", "Third Estate", "Bastille", "Sans-culottes", "National Assembly"]
+      },
+      {
+        "num": 2,
+        "title": "Liberty, Equality — or Terror? (1791–1794)",
+        "enquiryQuestion": "Why did the French Revolution turn radical and violent?",
+        "disciplinaryFocus": "Centrepiece Art Halo (David’s Marat) & Contrasting Voices",
+        "sources": "Olympe de Gouges (1791); Law of Suspects (1793); Robespierre Speech (Feb 1794); Toussaint Louverture & Abolition Decree (4 Feb 1794); Corday Letter",
+        "keyFigure": "Olympe de Gouges, Maximilien Robespierre & Toussaint Louverture",
+        "figureRole": "Feminist Playwright, Committee Leader & Haitian General",
+        "vocabulary": ["Jacobin", "Sans-culottes", "Guillotine", "Reign of Terror", "Committee of Public Safety", "Abolition Decree"]
+      },
+      {
+        "num": 3,
+        "title": "Napoleon Bonaparte (1799–1815)",
+        "enquiryQuestion": "Was Napoleon the heir to the French Revolution or a new European tyrant?",
+        "disciplinaryFocus": "1812 GIS Map + Paradox Matrix + Goya Witness Tour",
+        "sources": "Code Civil (1804); 1802 Slavery Law & Louverture Warning; Goya Third of May (1808); Sgt Bourgogne (1812); Turner Trafalgar & Waterloo",
+        "keyFigure": "Napoleon Bonaparte & Francisco de Goya",
+        "figureRole": "Emperor of the French & Spanish Eyewitness Painter",
+        "vocabulary": ["Coup d’État", "Code Civil", "Emperor", "Guerrilla War", "Continental System", "Waterloo"]
+      },
+      {
+        "num": 4,
+        "title": "Revolution Abroad, Reform at Home? (1792–1848)",
+        "enquiryQuestion": "Why did revolutions shake Europe (1830 & 1848) while Britain chose gradual reform?",
+        "disciplinaryFocus": "Centrepiece Art Halo (Delacroix) & British Women’s Petitions",
+        "sources": "Mary Wollstonecraft (1792); Bamford Peterloo Memoir (1819); Newcastle Female Political Union (1839); Kennington Daguerreotype (1848); Vienna Leaflet",
+        "keyFigure": "Mary Wollstonecraft & Female Chartists",
+        "figureRole": "Rights Pioneer & Northern Women’s Unions",
+        "vocabulary": ["July Revolution", "Peterloo", "Great Reform Act", "Chartism", "Barricade", "Springtime of Peoples"]
+      },
+      {
+        "num": 5,
+        "title": "From Petitions to “Deeds, Not Words” (1866–1910)",
+        "enquiryQuestion": "Why did the Votes for Women movement split into Suffragists and Suffragettes?",
+        "disciplinaryFocus": "Dual-Track Living Graph & Women’s Sunday Programme",
+        "sources": "Lydia Becker (1868); Women’s Sunday Programme (1908); Millicent Fawcett (1909); Annie Kenney Memoir (1905); Sophia Duleep Singh Tax Record",
+        "keyFigure": "Millicent Fawcett, Emmeline Pankhurst, Annie Kenney & Sophia Duleep Singh",
+        "figureRole": "NUWSS Leader, WSPU Founder, Mill Worker & Tax Resister",
+        "vocabulary": ["Suffrage", "Suffragist", "Suffragette", "NUWSS", "WSPU", "Black Friday"]
+      },
+      {
+        "num": 6,
+        "title": "Militancy, Martyrdom & Backlash (1909–1914)",
+        "enquiryQuestion": "Did Suffragette militancy help or harm the fight for the vote?",
+        "disciplinaryFocus": "Cat & Mouse Poster Halo & 1913 Derby Forensic Clues",
+        "sources": "Constance Lytton (“Jane Warton”); Epsom Pathé Film (1913); Punch Jiu-Jitsu (1910); Anti-Suffrage Poster; Cat & Mouse Debate (1913)",
+        "keyFigure": "Emily Wilding Davison & Edith Garrud",
+        "figureRole": "Martyr at Epsom Derby & Bodyguard Jiu-Jitsu Instructor",
+        "vocabulary": ["Census Boycott", "Hunger Strike", "Force-Feeding", "Cat and Mouse Act", "Jiu-jitsu", "Backlash"]
+      },
+      {
+        "num": 7,
+        "title": "War, 1918 & the Ten-Year Wait (1914–1928)",
+        "enquiryQuestion": "Why did women win partial votes in 1918 before gaining equal votes in 1928?",
+        "disciplinaryFocus": "Three-Arena Synthesis & 1918 vs 1928 Statute Audit",
+        "sources": "Caroline Webb Woolwich Testimony (1917); Fawcett (1917); Sylvia Pankhurst East End; Hansard Walter Long (1918); Equal Franchise Editorial (1928)",
+        "keyFigure": "Sylvia Pankhurst & Lady Nancy Astor",
+        "figureRole": "East London Campaigner & First Seated Woman MP",
+        "vocabulary": ["Canary Girls", "Representation of the People Act (1918)", "Sylvia Pankhurst", "Equal Franchise Act (1928)", "Nancy Astor", "Revisionist View"]
+      }
+    ]
+  },
   "second_british_empire": {
     "unitId": "second_british_empire",
     "yearGroup": "Key Stage 3",
@@ -1465,6 +1547,88 @@ export const SCHEMES_OF_WORK_DATA = {
           "LGSM Solidarity",
           "Social Model of Disability"
         ]
+      }
+    ]
+  },
+  "us_civil_rights": {
+    "unitId": "us_civil_rights",
+    "yearGroup": "Key Stage 3 (Year 9)",
+    "keyStage": "KS3",
+    "title": "US Civil Rights & Global Protest (1954–1968)",
+    "subtitle": "Jim Crow, Montgomery, Student Sit-Ins, Birmingham, Selma, Black Power & Britain’s 1963 Bristol Bus Boycott",
+    "overarchingEnquiry": "How did ordinary campaigners break segregation in the USA—and how far did their struggle reshape protest across the Atlantic?",
+    "textbookPdf": "/pdfs/us_civil_rights_textbook.pdf",
+    "workbookPdf": "/pdfs/us_civil_rights_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "Jim Crow, Brown v. Board and Emmett Till (1954–1955)",
+        "enquiryQuestion": "Why was segregation so hard to break, and why did 1954–55 spark mass anger?",
+        "disciplinaryFocus": "Law vs Lived Reality & Visual Source Halo",
+        "sources": "Russell Lee Oklahoma Water Cooler (1939); Brown v. Board Opinion (1954); Mose Wright Trial Testimony (1955)",
+        "keyFigure": "Thurgood Marshall & Mamie Till-Mobley",
+        "figureRole": "NAACP Chief Counsel & Activist Mother",
+        "vocabulary": ["Jim Crow Laws", "Segregation", "NAACP", "Brown v. Board", "Lynching", "White Citizens’ Councils"]
+      },
+      {
+        "num": 2,
+        "title": "Montgomery and the Little Rock Nine (1955–1957)",
+        "enquiryQuestion": "How did a city bus boycott and nine teenagers force Washington to intervene?",
+        "disciplinaryFocus": "Myth Refutation & Federal Intervention",
+        "sources": "Federal Court Exhibit A Bus 2857 Seating Plan (1956); MIA Boycott Flyer; Eisenhower Little Rock Speech (1957)",
+        "keyFigure": "Rosa Parks & Martin Luther King Jr.",
+        "figureRole": "Montgomery NAACP Secretary & MIA Spokesman",
+        "vocabulary": ["Bus Boycott", "Jo Ann Robinson", "Browder v. Gayle", "Little Rock Nine", "Orval Faubus", "101st Airborne"]
+      },
+      {
+        "num": 3,
+        "title": "Sit-Ins and Freedom Rides (1960–1961)",
+        "enquiryQuestion": "Why did students and young activists transform the pace of civil rights protest?",
+        "disciplinaryFocus": "Spatial Route Mapping & Direct Action",
+        "sources": "Durham Woolworth Sit-In Photo (1960); SNCC Rules of Protest; Core Freedom Riders Anniston Ruins (1961)",
+        "keyFigure": "Ella Baker & Diane Nash",
+        "figureRole": "SNCC Mentor & Nashville Student Leader",
+        "vocabulary": ["Sit-In", "SNCC", "Ella Baker", "CORE", "Freedom Rides", "Parchman Farm"]
+      },
+      {
+        "num": 4,
+        "title": "Birmingham and the March on Washington (1963)",
+        "enquiryQuestion": "How did children, television, and 250,000 marchers force a federal Civil Rights Bill?",
+        "disciplinaryFocus": "Causal Escalation & Moral Crisis",
+        "sources": "Letter from Birmingham Jail (16 Apr 1963); Kelly Ingram Park Dogs Photo; March on Washington Crowd",
+        "keyFigure": "Fred Shuttlesworth & Lyndon B. Johnson",
+        "figureRole": "Birmingham Pastor & 36th US President",
+        "vocabulary": ["Project C", "Bull Connor", "Children’s Crusade", "March on Washington", "Filibuster", "Civil Rights Act 1964"]
+      },
+      {
+        "num": 5,
+        "title": "Freedom Summer, Selma and the Vote (1964–1965)",
+        "enquiryQuestion": "Why was winning the vote even harder than passing the 1964 Civil Rights Act?",
+        "disciplinaryFocus": "Law vs Danger Tracking & Voting Rights",
+        "sources": "DOJ Edmund Pettus Bridge Photo (7 Mar 1965); Fannie Lou Hamer Testimony; Alice Irby Poll Tax Receipt (1966)",
+        "keyFigure": "Fannie Lou Hamer & John Lewis",
+        "figureRole": "MFDP Vice-Chair & SNCC Chairman",
+        "vocabulary": ["Literacy Tests", "Freedom Summer", "Fannie Lou Hamer", "Bloody Sunday", "Voting Rights Act 1965", "Poll Tax"]
+      },
+      {
+        "num": 6,
+        "title": "Malcolm X, Black Power and the North (1964–1968)",
+        "enquiryQuestion": "Why did many Black Americans challenge non-violence after 1965?",
+        "disciplinaryFocus": "Regional Paradox (South vs North) & Ideology",
+        "sources": "MLK & Malcolm X at US Capitol (1964); Watts Uprising Photo; Kerner Commission Findings (1968)",
+        "keyFigure": "Malcolm X & Stokely Carmichael",
+        "figureRole": "Northern Spokesman & Black Power Leader",
+        "vocabulary": ["Malcolm X", "De Facto Segregation", "Black Power", "Black Panther Party", "Kerner Commission", "Fair Housing Act 1968"]
+      },
+      {
+        "num": 7,
+        "title": "Global Protest — Bristol, Britain and Mexico City (1963–1968)",
+        "enquiryQuestion": "How far did US Civil Rights inspire—and connect with—protest beyond America?",
+        "disciplinaryFocus": "Historians’ Debate & Transatlantic Agency",
+        "sources": "Bristol University Student March Photo (1963); Claudia Jones Gazette; Mexico City Olympic Salute Plaque",
+        "keyFigure": "Claudia Jones & Paul Stephenson",
+        "figureRole": "Carnival Founder & Bristol Boycott Leader",
+        "vocabulary": ["Colour Bar", "Claudia Jones", "Bristol Bus Boycott", "Paul Stephenson", "Race Relations Act 1965", "Olympic Salute 1968"]
       }
     ]
   },

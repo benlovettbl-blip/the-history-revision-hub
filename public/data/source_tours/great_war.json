@@ -2,202 +2,11 @@
   "unitId": "great_war",
   "version": 1,
   "tours": {
-    "gw1_unit_cover": {
-      "mode": "unit_cover_intro",
-      "isOverture": true,
-      "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (1:40)",
-      "matchSourceIds": [
-        "great_war_unit_cover"
-      ],
-      "title": "Causes of the Great War — The Big Story (1871–1914)",
-      "eyebrow": "UNIT OVERTURE • 1871–1914",
-      "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-      "audio": "/audio/source_tours/gw1_unit_cover_voice.mp3",
-      "scoreAudio": "/audio/source_tours/gw1_unit_cover_score.mp3",
-      "credit": "Archival plates: Anton von Werner (1885, Bismarck Museum), Bundesarchiv (SMS Panther, 1911), Alma Claude Burlton Cull (1910), Nelson Harding (Brooklyn Daily Eagle, 1914), W. Tausch (Sarajevo, 1914) • Public Domain",
-      "durationSec": 100,
-      "openingTitle": {
-        "eyebrow": "KS3 HISTORY • 1871–1914",
-        "title": "Causes of the Great War",
-        "subtitle": "How did decades of imperial rivalry and fear culminate in thirty days of madness?"
-      },
-      "closingTitle": {
-        "eyebrow": "CAUSES OF THE GREAT WAR • 1871–1914",
-        "title": "How did decades of imperial rivalry and fear culminate in thirty days of madness?",
-        "tagline": "Six Enquiries • You Decide"
-      },
-      "endDilemma": {
-        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-        "question": "Before we open Enquiry 1: Looking at the battleships, imperial rivalries, alliance cartoon, and Sarajevo motorcar you just saw, did the 1914 catastrophe build slowly over forty years—or explode in five chaotic weeks?",
-        "tip": "Partner A picks one long-term rivalry scene from the trailer that looks most dangerous; Partner B points to the final Sarajevo spark. Lock in your gut-instinct prediction before Enquiry 1.",
-        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
-        "enquiries": [
-          {
-            "index": 0,
-            "num": "1",
-            "title": "German Unification & Bismarck (1871–90)"
-          },
-          {
-            "index": 1,
-            "num": "2",
-            "title": "Scramble for Africa & Morocco (1884–1911)"
-          },
-          {
-            "index": 2,
-            "num": "3",
-            "title": "Naval Race & HMS Dreadnought (1898–1914)"
-          },
-          {
-            "index": 3,
-            "num": "4",
-            "title": "Alliances & Balkan Powder Keg (1879–1913)"
-          },
-          {
-            "index": 4,
-            "num": "5",
-            "title": "The July Crisis & Sarajevo (1914)"
-          },
-          {
-            "index": 5,
-            "num": "6",
-            "title": "Masterclass: Outbreak of War in 1914"
-          }
-        ]
-      },
-      "beats": [
-        {
-          "id": "b1",
-          "label": "1. Versailles, 1871",
-          "eraBadge": "VERSAILLES • 1871",
-          "voiceKey": "male_historian",
-          "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-          "objectPosition": "50% 48%",
-          "startScale": 1.03,
-          "startSec": 0,
-          "speechStartSec": 3.2,
-          "speechEndSec": 16.73,
-          "durSec": 16.73,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 56,
-          "originY": 52,
-          "subtitle": "Versailles, January 1871. Beneath glittering mirrors and drawn Prussian swords, Otto von Bismarck proclaimed a powerful new German Empire—after humbling France in war."
-        },
-        {
-          "id": "b2",
-          "label": "2. Bitter Fracture",
-          "eraBadge": "ALSACE-LORRAINE",
-          "voiceKey": "male_historian",
-          "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-          "objectPosition": "50% 48%",
-          "startSec": 17.08,
-          "speechStartSec": 17.08,
-          "speechEndSec": 25.93,
-          "durSec": 8.85,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 30,
-          "originY": 42,
-          "subtitle": "France lost Alsace-Lorraine and vowed revenge, planting forty-three years of fear and suspicion right across the continent."
-        },
-        {
-          "id": "b3",
-          "label": "3. Agadir, 1911",
-          "eraBadge": "IMPERIAL RIVALRY • 1911",
-          "voiceKey": "female_historian",
-          "image": "/units/great_war/assets/sms_panther_agadir_1911.jpg",
-          "objectPosition": "50% 54%",
-          "startScale": 1.03,
-          "startSec": 26.48,
-          "speechStartSec": 27.03,
-          "speechEndSec": 40.95,
-          "durSec": 14.47,
-          "isPullBack": false,
-          "scale": 1.2,
-          "originX": 48,
-          "originY": 54,
-          "subtitle": "Soon Europe’s powers scrambled across Africa for empire and prestige. In 1911, the German gunboat SMS Panther anchored off Morocco—pushing rivals closer to war."
-        },
-        {
-          "id": "b4",
-          "label": "4. Dreadnought Race",
-          "eraBadge": "NAVAL ARMS RACE",
-          "voiceKey": "male_historian",
-          "image": "/images/upgraded/ks3-empire-gw/gw1_l3_banner_first_battle_squadron_dreadnoughts.jpg",
-          "objectPosition": "50% 56%",
-          "startScale": 1.03,
-          "startSec": 41.5,
-          "speechStartSec": 42.05,
-          "speechEndSec": 52.39,
-          "durSec": 10.89,
-          "isPullBack": false,
-          "scale": 1.2,
-          "originX": 42,
-          "originY": 58,
-          "subtitle": "Out on the North Sea, Britain and Germany built giant steel Dreadnought battleships. Every new keel launched made the other capital fear sudden attack."
-        },
-        {
-          "id": "b5",
-          "label": "5. Armed Alliances",
-          "eraBadge": "ALLIANCES • 1914",
-          "voiceKey": "female_historian",
-          "image": "/images/great_war/gw1_l6_b4_chain_of_friendship_1914.jpg",
-          "objectPosition": "50% 46%",
-          "startScale": 1.03,
-          "startSec": 52.94,
-          "speechStartSec": 53.49,
-          "speechEndSec": 64.56,
-          "durSec": 11.62,
-          "isPullBack": false,
-          "scale": 1.18,
-          "originX": 48,
-          "originY": 46,
-          "subtitle": "By 1914, Europe stood wired into two armed alliance blocs. One spark in the Balkans, warned this cartoon, could drag every empire down."
-        },
-        {
-          "id": "b6",
-          "label": "6. Sarajevo, 1914",
-          "eraBadge": "JULY CRISIS • 1914",
-          "voiceKey": "male_historian",
-          "image": "/images/great_war/gw1_l5_b0_franz_ferdinand_sarajevo_car_1914.jpg",
-          "objectPosition": "50% 46%",
-          "startScale": 1.03,
-          "startSec": 65.11,
-          "speechStartSec": 65.66,
-          "speechEndSec": 81.76,
-          "durSec": 16.65,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 50,
-          "originY": 48,
-          "subtitle": "Sarajevo, 28 June 1914. Minutes after this photograph, Archduke Franz Ferdinand was shot dead—lighting a five-week fuse of ultimatums, railway timetables, and total mobilisation."
-        },
-        {
-          "id": "b7",
-          "label": "7. The Big Question",
-          "eraBadge": "1871–1914",
-          "voiceKey": "female_historian",
-          "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-          "objectPosition": "50% 48%",
-          "startScale": 1.16,
-          "startSec": 82.31,
-          "speechStartSec": 82.86,
-          "speechEndSec": 96.4,
-          "durSec": 14.09,
-          "isPullBack": true,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Did Europe sleepwalk into catastrophe through rival alliances—or did ambitious leaders deliberately gamble on war? Test the 1914 evidence across six enquiries."
-        }
-      ]
-    },
     "gw1_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "French soldiers are barricading a suburban garden wall with household furniture while smashed bell-jars litter the snow. How could a sudden defeat like this reshape all of Europe?",
       "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "French soldiers are barricading a suburban garden wall with household furniture while smashed bell-jars litter the snow. How could a sudden defeat like this reshape all of Europe?",
       "matchSourceIds": [
         "great_war_lesson_1_banner"
       ],
@@ -278,12 +87,15 @@
           "originY": 10,
           "subtitle": "Notice Franz von Lenbach’s 1890 signature in the top corner. That very year, young Kaiser Wilhelm II forced this cautious alliance-builder from office."
         }
-      ],
-      "targetStage": 5
+      ]
     },
     "gw1_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look past the map pointer to the boys’ uniforms and the rack behind them.",
+        "question": "Sixteen years after losing Alsace-Lorraine, why would a French painter place military uniforms and rifles inside an ordinary primary schoolroom?"
+      },
       "matchSourceIds": [
         "gw_l1_src_d"
       ],
@@ -324,17 +136,13 @@
           "originY": 36,
           "subtitle": "Spot the rack of training rifles behind the desks. Artist Albert Bettannier, himself from lost Metz, showed France raising a generation to reclaim that border."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look past the map pointer to the boys’ uniforms and the rack behind them.",
-        "question": "Sixteen years after losing Alsace-Lorraine, why would a French painter place military uniforms and rifles inside an ordinary primary schoolroom?"
-      }
+      ]
     },
     "gw1_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "European diplomats sit arguing across a crowded Spanish table while Moroccan envoys sit quietly in the foreground. What does that seating tell us about how empires treated Africa?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "European diplomats sit arguing across a crowded Spanish table while Moroccan envoys sit quietly in the foreground. What does that seating tell us about how empires treated Africa?",
       "matchSourceIds": [
         "great_war_lesson_2_banner"
       ],
@@ -415,12 +223,15 @@
           "originY": 84,
           "subtitle": "Beneath heavy braided shoulder boards hangs Prussia’s crowned Pour le Mérite cross — worn by a ruler whose theatrical threats repeatedly rattled his neighbours."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "gw1_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the tiny flag on the pudding with John Bull’s empty plate and face.",
+        "question": "Punch readers laughed at Bismarck’s greed in 1885. What double standard does this cartoon reveal about how Victorian Britons viewed their own empire?"
+      },
       "matchSourceIds": [
         "gw_l2_src_a"
       ],
@@ -461,17 +272,13 @@
           "originY": 24,
           "subtitle": "Spot the tiny Union Jack stuck atop the steaming pudding. British cartoonist John Tenniel mocked German greed, yet assumed overseas lands belonged to Britain first."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the tiny flag on the pudding with John Bull’s empty plate and face.",
-        "question": "Punch readers laughed at Bismarck’s greed in 1885. What double standard does this cartoon reveal about how Victorian Britons viewed their own empire?"
-      }
+      ]
     },
     "gw1_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Seven towering battleships steam in line past a tiny wooden fishing boat. Why might a new fleet like this make an island nation feel both mighty and deeply nervous?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Seven towering battleships steam in line past a tiny wooden fishing boat. Why might a new fleet like this make an island nation feel both mighty and deeply nervous?",
       "matchSourceIds": [
         "great_war_lesson_3_banner"
       ],
@@ -552,12 +359,15 @@
           "originY": 88,
           "subtitle": "At his throat hangs the crossed-sword badge reading ‘For Merit’. HMS Dreadnought had been built at Portsmouth in just a year and a day."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "gw1_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Count the weapons stacked like poker chips in front of each national leader.",
+        "question": "Drawn in New York rather than London or Berlin, how does this outsider view treat Britain’s naval build-up differently from British newspapers?"
+      },
       "matchSourceIds": [
         "gw_l3_src_d"
       ],
@@ -598,17 +408,13 @@
           "originY": 66,
           "subtitle": "Across the baize, cigar-smoking Uncle Sam guards white battleships, a balloon, and an early biplane — warning that no great power dared fold first."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Count the weapons stacked like poker chips in front of each national leader.",
-        "question": "Drawn in New York rather than London or Berlin, how does this outsider view treat Britain’s naval build-up differently from British newspapers?"
-      }
+      ]
     },
     "gw1_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "At this 1878 summit, great-power leaders shake hands at the centre while Ottoman envoys are pushed to the edge. What kind of resentment might deals made like this leave behind?",
       "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "At this 1878 summit, great-power leaders shake hands at the centre while Ottoman envoys are pushed to the edge. What kind of resentment might deals made like this leave behind?",
       "matchSourceIds": [
         "great_war_lesson_4_banner"
       ],
@@ -689,12 +495,15 @@
           "originY": 72,
           "subtitle": "In 1905, Schlieffen planned to knock France out in six weeks by sweeping through neutral Belgium. That gamble risked dragging Britain into war."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "gw1_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Watch the leaders’ uneasy faces perched atop the rattling iron lid above the flames.",
+        "question": "In 1912, Punch showed Europe’s Great Powers struggling to hold the lid down together. Why did that fragile cooperation collapse completely by August 1914?"
+      },
       "matchSourceIds": [
         "gw_l4_src_d"
       ],
@@ -735,17 +544,13 @@
           "originY": 52,
           "subtitle": "Look at the white steam already hissing beneath the tilted rim. Raven-Hill warned that rival alliances might soon fail to hold Balkan nationalism down."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Watch the leaders’ uneasy faces perched atop the rattling iron lid above the flames.",
-        "question": "In 1912, Punch showed Europe’s Great Powers struggling to hold the lid down together. Why did that fragile cooperation collapse completely by August 1914?"
-      }
+      ]
     },
     "gw1_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Armed police wrestle a teenager outside a sunlit doorway while crowds in fezzes surge forward. Why might two pistol shots on this single street pull an entire continent into war?",
       "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Armed police wrestle a teenager outside a sunlit doorway while crowds in fezzes surge forward. Why might two pistol shots on this single street pull an entire continent into war?",
       "matchSourceIds": [
         "great_war_lesson_5_banner"
       ],
@@ -754,7 +559,7 @@
       "image": "/images/upgraded/ks3-empire-gw/gw1_l5_banner_sarajevo_arrest_28_june_1914.jpg",
       "audio": "/audio/source_tours/gw1_l5_banner.mp3",
       "credit": "Contemporary Press Photograph, Arrest of a Suspect in Sarajevo, 28 June 1914 (published in Het Leven, 7 July 1914) • Nationaal Archief / Spaarnestad Photo SFA022822425 (Public Domain)",
-      "durationSec": 38.4,
+      "durationSec": 37.9,
       "beats": [
         {
           "id": "b1",
@@ -768,7 +573,7 @@
         {
           "id": "b2",
           "label": "2. Sabres and Crowd Panic",
-          "startSec": 13.3,
+          "startSec": 13.1,
           "scale": 2.05,
           "originX": 46,
           "originY": 62,
@@ -777,7 +582,7 @@
         {
           "id": "b3",
           "label": "3. Five Weeks to World War",
-          "startSec": 25.5,
+          "startSec": 25.2,
           "scale": 1.85,
           "originX": 26,
           "originY": 38,
@@ -826,12 +631,15 @@
           "originY": 68,
           "subtitle": "Here lies the cruel irony of June 1914: inside Vienna’s court, Franz Ferdinand had actually opposed war with Serbia — until his murder silenced restraint."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "gw1_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Trace the dotted route from the riverside arrow into the narrow side street.",
+        "question": "Austro-Hungarian detectives drew this map to prosecute the assassins. Why might a historian argue the events shown here were partly sheer accident, not just conspiracy?"
+      },
       "matchSourceIds": [
         "gw_l5_src_a"
       ],
@@ -872,17 +680,13 @@
           "originY": 72,
           "subtitle": "As recorded in the police key below, dot 7 marks where Gavrilo Princip stood just paces away — turning a driver’s mistake into global catastrophe."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Trace the dotted route from the riverside arrow into the narrow side street.",
-        "question": "Austro-Hungarian detectives drew this map to prosecute the assassins. Why might a historian argue the events shown here were partly sheer accident, not just conspiracy?"
-      }
+      ]
     },
     "gw1_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Thousands are cheering and waving straw hats outside Buckingham Palace on the night Britain enters war. What could make so many people greet a catastrophe with celebration?",
       "ctaLabel": "Enter the Scene (0:39)",
+      "watchQuestion": "Thousands are cheering and waving straw hats outside Buckingham Palace on the night Britain enters war. What could make so many people greet a catastrophe with celebration?",
       "matchSourceIds": [
         "great_war_lesson_6_banner"
       ],
@@ -891,7 +695,7 @@
       "image": "/images/upgraded/ks3-empire-gw/gw1_l6_banner_outbreak_first_world_war_1914_q81832.jpg",
       "audio": "/audio/source_tours/gw1_l6_banner.mp3",
       "credit": "British Press Photograph, Crowds Cheering Outside Buckingham Palace on the Outbreak of the First World War (August 1914) • Imperial War Museums, IWM Q 81832 (Public Domain)",
-      "durationSec": 39.1,
+      "durationSec": 38.6,
       "beats": [
         {
           "id": "b1",
@@ -905,7 +709,7 @@
         {
           "id": "b2",
           "label": "2. Figures on the Balcony",
-          "startSec": 12.8,
+          "startSec": 12.6,
           "scale": 2.3,
           "originX": 53,
           "originY": 43,
@@ -914,7 +718,7 @@
         {
           "id": "b3",
           "label": "3. Lamps Going Out",
-          "startSec": 25.6,
+          "startSec": 25.2,
           "scale": 1.95,
           "originX": 85,
           "originY": 50,
@@ -934,7 +738,7 @@
       "image": "/images/great_war/gw1_l6_cameo_tsar_nicholas_ii.jpg",
       "audio": "/audio/source_tours/gw1_l6_cameo.mp3",
       "credit": "Valentin Serov, Portrait of Emperor Nicholas II (1900) • State Tretyakov Gallery, Moscow, Inv. 1522 (Public Domain)",
-      "durationSec": 39,
+      "durationSec": 38.5,
       "beats": [
         {
           "id": "b1",
@@ -948,7 +752,7 @@
         {
           "id": "b2",
           "label": "2. Plain Grey Tunic",
-          "startSec": 12.9,
+          "startSec": 12.8,
           "scale": 1.95,
           "originX": 56,
           "originY": 54,
@@ -957,18 +761,21 @@
         {
           "id": "b3",
           "label": "3. Tightly Clasped Hands",
-          "startSec": 25.9,
+          "startSec": 25.5,
           "scale": 2.15,
           "originX": 18,
           "originY": 86,
           "subtitle": "Notice his tightly interlaced fingers on the table. On 30 July 1914, after agonised hesitation, Nicholas signed Russia’s general mobilisation order to defend Serbia."
         }
-      ],
-      "targetStage": 5
+      ]
     },
     "gw1_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how the arrows speed up from weeks of delay into days of mobilisation.",
+        "question": "A timeline like this makes August 1914 look almost automatic. Which human choices or moments of hesitation does a simple flowchart leave out?"
+      },
       "matchSourceIds": [
         "gw_l6_src_e"
       ],
@@ -980,7 +787,7 @@
       "image": "/units/great_war/assets/july_crisis.svg",
       "audio": "/audio/source_tours/gw1_l6_src.mp3",
       "credit": "Chronological Causal Flowchart: The Domino Collapse of the July Crisis (28 June – 4 August 1914) • The History Revision Hub Cartographic & Diagram Archive (HRH-JULY-CRISIS-2026-SVG)",
-      "durationSec": 38,
+      "durationSec": 40.7,
       "beats": [
         {
           "id": "b1",
@@ -994,7 +801,7 @@
         {
           "id": "b2",
           "label": "2. Balkan Spark to Alliance Trigger",
-          "startSec": 13.7,
+          "startSec": 14.7,
           "scale": 1.9,
           "originX": 50,
           "originY": 54,
@@ -1003,22 +810,22 @@
         {
           "id": "b3",
           "label": "3. Timetables Overrule Diplomacy",
-          "startSec": 25.2,
+          "startSec": 27,
           "scale": 1.9,
           "originX": 50,
           "originY": 85,
           "subtitle": "At the bottom, Schlieffen’s timetable forced Germany against Russia, France, and Belgium between 1 and 4 August — pulling Britain into continental war."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice how the arrows speed up from weeks of delay into days of mobilisation.",
-        "question": "A timeline like this makes August 1914 look almost automatic. Which human choices or moments of hesitation does a simple flowchart leave out?"
-      }
+      ]
     },
     "gw1_cf_versailles_1871": {
       "mode": "source_tour",
-      "voice": "British Male Historian (Edge Neural)",
-      "ctaLabel": "Audio Guide (0:33)",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Guide (0:40)",
+      "watchQuestion": {
+        "watchCue": "Connect the visual clues across 1871 Versailles and 1887 France.",
+        "question": "Compare Bismarck’s central white uniform with the French palace setting—how does Anton von Werner turn 1871 into lasting fuel for revenge?"
+      },
       "matchSourceIds": [
         "gw1_cf_versailles_1871"
       ],
@@ -1030,13 +837,13 @@
       "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
       "audio": "/audio/source_tours/gw1_cf_versailles_1871.mp3",
       "credit": "Anton von Werner, Proclamation of the German Empire at Versailles (1885 version) • Bismarck Museum, Friedrichsruh (Public Domain)",
-      "durationSec": 33.4,
+      "durationSec": 40,
       "beats": [
         {
           "id": "b1",
           "label": "1. Bismarck in White",
-          "startSec": 0.0,
-          "scale": 2.0,
+          "startSec": 0,
+          "scale": 2,
           "originX": 58,
           "originY": 58,
           "subtitle": "Look dead centre beneath the golden chandelier: Otto von Bismarck stands in his gleaming white cuirassier uniform, holding the proclamation that united thirty-nine German states."
@@ -1044,7 +851,7 @@
         {
           "id": "b2",
           "label": "2. Kaiser on French Marble",
-          "startSec": 11.13,
+          "startSec": 12.6,
           "scale": 1.9,
           "originX": 28,
           "originY": 42,
@@ -1053,22 +860,22 @@
         {
           "id": "b3",
           "label": "3. Raised Swords & Helmets",
-          "startSec": 23.49,
+          "startSec": 27.2,
           "scale": 1.9,
           "originX": 84,
           "originY": 52,
           "subtitle": "Across the right, Prussian generals thrust swords and spiked helmets skyward—celebrating a superpower created through blood and iron that upset Europe’s balance of power."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Connect the visual clues across 1871 Versailles and 1887 France.",
-        "question": "Compare Bismarck’s central white uniform with the French palace setting—how does Anton von Werner turn 1871 into lasting fuel for revenge?"
-      }
+      ]
     },
     "gw1_cf_tache_noire_1887": {
       "mode": "source_tour",
-      "voice": "British Female Historian (Edge Neural)",
-      "ctaLabel": "Audio Guide (0:33)",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Guide (0:41)",
+      "watchQuestion": {
+        "watchCue": "Connect the visual clues across 1871 Versailles and 1887 France.",
+        "question": "Notice both the blackened map and the boy’s uniform—why did French schools keep 1871 grief alive for sixteen years?"
+      },
       "matchSourceIds": [
         "gw1_cf_tache_noire_1887"
       ],
@@ -1080,13 +887,13 @@
       "image": "/units/great_war/assets/la_tache_noire_1887.jpg",
       "audio": "/audio/source_tours/gw1_cf_tache_noire_1887.mp3",
       "credit": "Albert Bettannier, La Tache Noire (1887) • Musée de la Cour d’Or, Metz Métropole (Public Domain)",
-      "durationSec": 33.3,
+      "durationSec": 40.6,
       "beats": [
         {
           "id": "b1",
           "label": "1. The Blackened Border",
-          "startSec": 0.0,
-          "scale": 2.0,
+          "startSec": 0,
+          "scale": 2,
           "originX": 18,
           "originY": 36,
           "subtitle": "Follow the schoolmaster’s wooden cane onto the tall classroom map of France: the lost border provinces of Alsace and Lorraine, seized by Germany in 1871, are shaded pitch black like mourning crepe."
@@ -1094,8 +901,8 @@
         {
           "id": "b2",
           "label": "2. Boy in Cadet Uniform",
-          "startSec": 12.74,
-          "scale": 2.0,
+          "startSec": 15,
+          "scale": 2,
           "originX": 48,
           "originY": 56,
           "subtitle": "Beside the teacher stands a French schoolboy dressed in a dark-blue military cadet uniform, while a classmate in white wears a red-ribboned merit badge on his chest."
@@ -1103,17 +910,13 @@
         {
           "id": "b3",
           "label": "3. Rifles Behind the Desks",
-          "startSec": 22.77,
+          "startSec": 27.7,
           "scale": 2.1,
           "originX": 84,
           "originY": 44,
           "subtitle": "Spot the wooden training rifles and military drum along the back wall. Sixteen years after Versailles, French schools were raising a generation to win back Alsace-Lorraine."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Connect the visual clues across 1871 Versailles and 1887 France.",
-        "question": "Notice both the blackened map and the boy’s uniform—why did French schools keep 1871 grief alive for sixteen years?"
-      }
+      ]
     }
   }
 }

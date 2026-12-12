@@ -1,0 +1,692 @@
+{
+  "unit_id": "age_of_revolutions",
+  "fetched_at": "2026-12-12T20:27:21.894Z",
+  "local_copies": [
+    {
+      "asset_path": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
+      "copied_from": "/images/masterpieces/david_death_of_marat.jpg",
+      "master_meta": {
+        "lesson_num": 3,
+        "lesson_title": "Masterpiece Gallery — The Death of Marat",
+        "source_id": "MG-03",
+        "artifact_title": "The Death of Marat (La Mort de Marat)",
+        "date": "1793",
+        "creator": "Jacques-Louis David (1748–1825)",
+        "repository": "Royal Museums of Fine Arts of Belgium, Brussels",
+        "accession_id": "Inv. 3260",
+        "rights_status": "Public Domain (Artist died 1825 — Copyright expired worldwide; 2D faithful scan)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg",
+        "asset_path": "/images/masterpieces/david_death_of_marat.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l03_b3_goya_third_of_may_1808.jpg",
+      "copied_from": "/images/masterpieces/goya_third_of_may.jpg",
+      "master_meta": {
+        "lesson_num": 7,
+        "lesson_title": "Masterpiece Gallery — The Third of May 1808",
+        "source_id": "MG-07",
+        "artifact_title": "The Third of May 1808 in Madrid (El tres de mayo de 1808)",
+        "date": "1814",
+        "creator": "Francisco de Goya (1746–1828)",
+        "repository": "Museo Nacional del Prado, Madrid",
+        "accession_id": "P000749",
+        "rights_status": "Public Domain (Artist died 1828 — Copyright expired worldwide; 2D faithful scan)",
+        "commercial_use_permitted": true,
+        "source_url": "https://www.museodelprado.es/en/the-collection/art-work/the-3rd-of-may-1808-in-madrid-or-the-executions/5e177409-2993-4240-97fb-847a02c6496c",
+        "asset_path": "/images/masterpieces/goya_third_of_may.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l04_b1_delacroix_liberty_1830.jpg",
+      "copied_from": "/images/masterpieces/delacroix_liberty.jpg",
+      "master_meta": {
+        "lesson_num": 4,
+        "lesson_title": "Masterpiece Gallery — Liberty Leading the People",
+        "source_id": "MG-04",
+        "artifact_title": "Liberty Leading the People (La Liberté guidant le peuple, 28 July 1830)",
+        "date": "1830",
+        "creator": "Eugène Delacroix (1798–1863)",
+        "repository": "Musée du Louvre, Paris",
+        "accession_id": "RF 129",
+        "rights_status": "Public Domain (Artist died 1863 — Copyright expired worldwide; 2D faithful scan)",
+        "commercial_use_permitted": true,
+        "source_url": "https://collections.louvre.fr/en/ark:/53355/cl010065872",
+        "asset_path": "/images/masterpieces/delacroix_liberty.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l04_b3_peterloo_cruikshank_1819.jpg",
+      "copied_from": "/images/aqa_power_people/l09_b2_peterloo_cruikshank.jpg",
+      "master_meta": {
+        "lesson_num": 9,
+        "lesson_title": "Lesson 9 Narrative: Radical Protest & the Great Reform Act of 1832 (1789–1867)",
+        "source_id": "l09_b2_peterloo_cruikshank",
+        "artifact_title": "George Cruikshank, The Massacre of Peterloo or Britains in Search of Liberty (1819)",
+        "date": "1819",
+        "creator": "George Cruikshank (1792–1878)",
+        "repository": "The British Museum, London",
+        "accession_id": "BM 1868,0808.8576",
+        "rights_status": "Public Domain (Created 1819 / Term Expired — CDPA 1988)",
+        "commercial_use_permitted": true,
+        "source_url": "https://www.britishmuseum.org/collection/object/P_1868-0808-8576",
+        "asset_path": "/images/aqa_power_people/l09_b2_peterloo_cruikshank.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l04_src_d_kennington_1848.jpg",
+      "copied_from": "/images/aqa_power_people/l10_banner_kennington_common_1848.jpg",
+      "master_meta": {
+        "lesson_num": 10,
+        "lesson_title": "Lesson 10: Chartism: Causes, Actions & Democratic Legacy (1836–1850s)",
+        "source_id": "Lesson 10 Banner",
+        "artifact_title": "View of the Great Chartist Meeting on Kennington Common, 10 April 1848 (Daguerreotype)",
+        "date": "10 April 1848",
+        "creator": "William Edward Kilburn (1818–1891)",
+        "repository": "Royal Collection Trust / Google Art Project / Wikimedia Commons",
+        "accession_id": "RCIN 2932484 (File:William_Edward_Kilburn_-_View_of_the_Great_Chartist_Meeting_on_Kennington_Common_-_Google_Art_Project.jpg)",
+        "rights_status": "Public Domain (Photographed 10 April 1848; photographer died 1891)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/File:William_Edward_Kilburn_-_View_of_the_Great_Chartist_Meeting_on_Kennington_Common_-_Google_Art_Project.jpg",
+        "asset_path": "/images/aqa_power_people/l10_banner_kennington_common_1848.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/ki_millicent_fawcett.jpg",
+      "copied_from": "/images/post_war_britain/millicent_fawcett_portrait.jpg",
+      "master_meta": {
+        "lesson_num": 1,
+        "lesson_title": "Enquiry 1: Votes for Women: Suffragists vs Suffragettes (1897–1918)",
+        "source_id": "Plate 1.1",
+        "artifact_title": "Studio Portrait of Dame Millicent Garrett Fawcett (NUWSS President)",
+        "date": "c. 1913",
+        "creator": "Bassano Ltd",
+        "repository": "National Portrait Gallery, London",
+        "accession_id": "NPG x3815",
+        "rights_status": "Public Domain (Life + 70 Years — CDPA 1988)",
+        "commercial_use_permitted": true,
+        "source_url": "https://www.npg.org.uk/collections/search/portrait/mw02173",
+        "asset_path": "/images/post_war_britain/millicent_fawcett_portrait.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/ki_emmeline_pankhurst.jpg",
+      "copied_from": "/images/aqa_power_people/l13_s3_pankhurst_arrest.jpg",
+      "master_meta": {
+        "lesson_num": 13,
+        "lesson_title": "Lesson 13 Story Sheet: Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928)",
+        "source_id": "l13_s3_pankhurst_arrest",
+        "artifact_title": "Formal Seated Studio Portrait of WSPU Founder Emmeline Pankhurst (November 1913)",
+        "date": "November 1913",
+        "creator": "Underwood & Underwood / Restoration by Adam Cuerden",
+        "repository": "Library of Congress Prints and Photographs Division / Wikimedia Commons",
+        "accession_id": "LoC mnwp.275016 / File:Emmeline_Pankhurst,_seated_(1913).jpg",
+        "rights_status": "Public Domain (Published November 1913; Pre-1929 US & UK Expired Term)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst,_seated_(1913).jpg",
+        "asset_path": "/images/aqa_power_people/l13_s3_pankhurst_arrest.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/ki_sophia_duleep_singh.jpg",
+      "copied_from": "/images/aqa_power_people/ki_sophia_duleep_singh.jpg",
+      "master_meta": {
+        "lesson_num": 0,
+        "lesson_title": "Key Individual: Princess Sophia Duleep Singh",
+        "source_id": "Key Individual Portrait",
+        "artifact_title": "Princess Sophia Duleep Singh Selling The Suffragette Newspaper Outside Hampton Court Palace",
+        "date": "April 1913",
+        "creator": "Contemporary UK Press Photographer",
+        "repository": "British Library Newspaper Archive / The Women’s Library (LSE)",
+        "accession_id": "British Library Suffrage Press Photograph (April 1913)",
+        "rights_status": "Public Domain (>70 Years / Pre-1929 Press Photograph)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sophia_Duleep_Singh_selling_The_Suffragette_outside_Hampton_Court.jpg",
+        "asset_path": "/images/aqa_power_people/ki_sophia_duleep_singh.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/ki_sylvia_pankhurst.jpg",
+      "copied_from": "/images/aqa_power_people/ki_sylvia_pankhurst.jpg",
+      "master_meta": {
+        "lesson_num": 0,
+        "lesson_title": "Key Individual: Sylvia Pankhurst",
+        "source_id": "Key Individual Portrait",
+        "artifact_title": "Studio Portrait Photograph of Socialist & Suffragette Campaigner Estelle Sylvia Pankhurst",
+        "date": "c.1914",
+        "creator": "Contemporary Portrait Studio",
+        "repository": "National Portrait Gallery / LSE Women’s Library / Wikimedia Commons",
+        "accession_id": "NPG / Sylvia Pankhurst Archival Portrait",
+        "rights_status": "Public Domain (>70 Years / Pre-1929 Portrait Photograph)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/Category:Sylvia_Pankhurst",
+        "asset_path": "/images/aqa_power_people/ki_sylvia_pankhurst.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l05_b3_kenney_pankhurst_1906.jpg",
+      "copied_from": "/images/suffragettes_kenney_pankhurst.jpg",
+      "master_meta": {
+        "lesson_num": 4,
+        "lesson_title": "How did a war fought miles away completely control daily life in Britain?",
+        "source_id": "Narrative Plate 5",
+        "artifact_title": "Suffragette leaders Annie Kenney and Christabel Pankhurst in 1906; the wartime mobilization of over 1.6 million women directly accelerated the passage of the Representation of the People Act 1918.",
+        "date": "1906",
+        "creator": "Official Archival Record / Contemporary Artist",
+        "repository": "The National Archives, Kew / Wikimedia Commons",
+        "accession_id": "COMMONS-PD",
+        "rights_status": "Public Domain (Life of author + 70 years / Pre-1976 Crown Copyright Expired)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org",
+        "asset_path": "/images/suffragettes_kenney_pankhurst.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l06_b4_davison_funeral_1913.jpg",
+      "copied_from": "/images/post_war_britain/pwb_l1_b3_emily_davison_funeral_1913_q81834.jpg",
+      "master_meta": {
+        "asset_path": "/images/post_war_britain/pwb_l1_b3_emily_davison_funeral_1913_q81834.jpg",
+        "artifact_title": "Suffragette Funeral Cortege of Emily Wilding Davison Carrying Banner 'Fight On & God Will Give the Victory'",
+        "date": "14 June 1913",
+        "creator": "Contemporary British Press Photographer",
+        "repository": "Imperial War Museums / Wikimedia Commons",
+        "accession_id": "IWM Q 81834",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Britain_Before_the_First_World_War_Q81834.jpg",
+        "rights_status": "Public Domain (1913 Pre-1946 Archival Photograph, Imperial War Museums Q 81834)",
+        "commercial_use_permitted": true
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l06_src_c_jiujitsu_punch_1910.jpg",
+      "copied_from": "/images/aqa_power_people/l13_s1_suffragette_punch_1910.jpg",
+      "master_meta": {
+        "lesson_num": 13,
+        "lesson_title": "Lesson 13 Source A: Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928)",
+        "source_id": "l13_s1_suffragette_punch_1910",
+        "artifact_title": "Arthur Wallis Mills Cartoon: 'The Suffragette That Knew Jiu-Jitsu'",
+        "date": "6 July 1910",
+        "creator": "Arthur Wallis Mills",
+        "repository": "Punch Magazine Historical Archive / British Library",
+        "accession_id": "PUNCH-1910-07-06-P14",
+        "rights_status": "Public Domain (Published 1910 — CDPA 1988)",
+        "commercial_use_permitted": true,
+        "source_url": "https://www.punch.co.uk/",
+        "asset_path": "/images/aqa_power_people/l13_s1_suffragette_punch_1910.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
+      "copied_from": "/images/aqa_power_people/l13_s4_canary_girls_1917.jpg",
+      "master_meta": {
+        "lesson_num": 13,
+        "lesson_title": "Lesson 13 Source E: Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928)",
+        "source_id": "l13_s4_canary_girls_1917",
+        "artifact_title": "Female Munitions Workers ('Canary Girls') at National Shell Filling Factory No. 6, Chilwell",
+        "date": "1917",
+        "creator": "Official British Photographic Bureau / Ministry of Munitions",
+        "repository": "Imperial War Museum, London",
+        "accession_id": "IWM Q 30040",
+        "rights_status": "Crown Copyright Expired / Public Domain (CDPA 1988)",
+        "commercial_use_permitted": true,
+        "source_url": "https://www.iwm.org.uk/collections/item/object/205244517",
+        "asset_path": "/images/aqa_power_people/l13_s4_canary_girls_1917.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/ki_toussaint_louverture.jpg",
+      "copied_from": "/images/ks3_fbe/fbe_ki_toussaint_louverture_portrait.jpg",
+      "master_meta": {
+        "lesson_num": 6,
+        "lesson_title": "The Haitian Revolution & The 1807 Abolition Act (1787–1807)",
+        "source_id": "Dossier 6",
+        "artifact_title": "Bust-Length Lithographic Portrait of Toussaint Louverture in Plumed Bicorne",
+        "date": "1832 (after Nicolas Eustache Maurin)",
+        "creator": "Nicolas Eustache Maurin (1799–1850)",
+        "repository": "Bibliothèque nationale de France / Gallica",
+        "accession_id": "CC0 Portrait Print",
+        "rights_status": "CC0 1.0 Public Domain (Creator died 1850)",
+        "commercial_use_permitted": true,
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toussaint_Louverture,_homme_politique_ha%C3%AFtien_(1743-1803).jpg",
+        "asset_path": "/images/ks3_fbe/fbe_ki_toussaint_louverture_portrait.jpg"
+      }
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l02_src_d_toussaint_louverture.jpg",
+      "copied_from": "/images/toussaint_louverture.jpg",
+      "master_meta": {}
+    }
+  ],
+  "wikimedia_downloads": [
+    {
+      "asset_path": "/images/age_of_revolutions/l01_banner_bastille_1789.jpg",
+      "commons_title": "File:Prise de la Bastille clean.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille_clean.jpg",
+      "license": "Public domain",
+      "artist": "Jean-Pierre Houël",
+      "date": "1789",
+      "desc": "Visible in the center is the arrest of Bernard René Jourdan, marquis de Launay (1740-1789).",
+      "width": 8133,
+      "height": 6181
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l01_b1_awakening_third_estate_1789.jpg",
+      "commons_title": "File:Reveil du tiers etat LCCN2009633461.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Reveil_du_tiers_etat_LCCN2009633461.jpg",
+      "license": "Public domain",
+      "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+      "date": "1789",
+      "desc": "Title: Reveil du tiers etat Abstract/medium: 1 print : etching, hand-colored, on off-white laid paper ; on sheet 20.6 x 25.3 cm.",
+      "width": 1536,
+      "height": 1210
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l01_src_c_declaration_rights_1789.jpg",
+      "commons_title": "File:Declaration of the Rights of Man and of the Citizen in 1789.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg",
+      "license": "Public domain",
+      "artist": "Historical / Archival Creator",
+      "date": "2020-07-04 12:30:53",
+      "desc": "La Déclaration des droits de l'homme et du citoyen de 1789, une des premières consécration juridiques de droits fondamentaux.",
+      "width": 3657,
+      "height": 4636
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l01_b5_womens_march_versailles_1789.jpg",
+      "commons_title": "File:Marche des femmes sur Versailles 5 et 6 oct 1789.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Marche_des_femmes_sur_Versailles_5_et_6_oct_1789.jpg",
+      "license": "Public domain",
+      "artist": "Valentine Cameron Prinsep",
+      "date": "circa 1895 date QS:P,+1895-00-00T00:00:00Z/9,P1480,Q5727902",
+      "desc": "To Versailles, an Incident in the French Revolution , d'après X (?), huile sur toile de Valentine Cameron Prinsep, vers 1895, Sheffield Museums.",
+      "width": 1600,
+      "height": 1073
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l02_banner_execution_louis_xvi_1793.jpg",
+      "commons_title": "File:Execution of Louis XVI.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Execution_of_Louis_XVI.jpg",
+      "license": "Public domain",
+      "artist": "Isidore Stanislas Helman / After Charles Monnet",
+      "date": "1794 date QS:P571,+1794-00-00T00:00:00Z/9",
+      "desc": "إعدام الملك لويس السادس عشر في الميدان الذي عُرف لاحقًا بميدان الكونكورد، يوم 21 كانون الثاني (يناير) 1793م",
+      "width": 5043,
+      "height": 3016
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l02_b2_sans_culottes_lesueur.jpg",
+      "commons_title": "File:Sans-culottes en armes - Lesueur.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Sans-culottes_en_armes_-_Lesueur.jpg",
+      "license": "Public domain",
+      "artist": "Jean-Baptiste Lesueur (1749-1826) / Pierre-Etienne Lesueur († 1802)",
+      "date": "circa 1793-1794",
+      "desc": "Sans-culottes en armes .",
+      "width": 5651,
+      "height": 3761
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l02_b5_abolition_decree_1794.jpg",
+      "commons_title": "File:Décret d'abolition de l’esclavage par la Convention- Archives nationales-BB-34-1-58.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:D%C3%A9cret_d%27abolition_de_l%E2%80%99esclavage_par_la_Convention-_Archives_nationales-BB-34-1-58.jpg",
+      "license": "Public domain",
+      "artist": "République française, Convention nationale, 16 pluviose, an II",
+      "date": "16 pluviôse an II [4 février 1794]",
+      "desc": "Décret d'abolition de l’esclavage par la Convention. Archives nationales, cote BB/34/1/58",
+      "width": 1732,
+      "height": 2607
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/ki_olympe_de_gouges.jpg",
+      "commons_title": "File:Olympe de Gouges - portrait.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges_-_portrait.jpg",
+      "license": "Public domain",
+      "artist": "Unknown author Unknown author",
+      "date": "1793 date QS:P571,+1793-00-00T00:00:00Z/9",
+      "desc": "Olympe de Gouges assise sur un fauteuil Louis XV, tenant un livre de la main droite",
+      "width": 1005,
+      "height": 1400
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/ki_maximilien_robespierre.jpg",
+      "commons_title": "File:Robespierre.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Robespierre.jpg",
+      "license": "CC0",
+      "artist": "Unidentified painter",
+      "date": "circa 1790 date QS:P571,+1790-00-00T00:00:00Z/9,P1480,Q5727902",
+      "desc": "Portrait of Maximilien Robespierre (1758-1794)",
+      "width": 2426,
+      "height": 3000
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l03_banner_napoleon_alps_david.jpg",
+      "commons_title": "File:Napoleon at the Great St. Bernard - Jacques-Louis David - Google Cultural Institute.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google_Cultural_Institute.jpg",
+      "license": "Public domain",
+      "artist": "Jacques-Louis David",
+      "date": "1800 / from 1802 until 1803 date QS:P,+1802-00-00T00:00:00Z/8,P580,+1802-00-00T0",
+      "desc": "File:Napoleon at the Great St. Bernard - Jacques-Louis David - Google Cultural Institute.jpg",
+      "width": 4897,
+      "height": 5850
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l03_b1_coronation_napoleon_david.jpg",
+      "commons_title": "File:Jacques-Louis David - The Coronation of Napoleon (1805-1807).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_(1805-1807).jpg",
+      "license": "Public domain",
+      "artist": "Jacques-Louis David / Georges Rouget",
+      "date": "between 1805 and 1807 date QS:P571,+1805-00-00T00:00:00Z/8,P1319,+1805-00-00T00:",
+      "desc": "Joséphine kneels before Napoléon during his coronation at Notre Dame. Behind him sits pope Pius VII.",
+      "width": 6000,
+      "height": 3773
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l03_b2_code_civil_1804.jpg",
+      "commons_title": "File:Code civil des Français (1804).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Code_civil_des_Fran%C3%A7ais_(1804).jpg",
+      "license": "CC BY 2.0",
+      "artist": "De l'Imprimiere de la République",
+      "date": "1804",
+      "desc": "Code civil des Français",
+      "width": 2751,
+      "height": 3714
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l03_b4_retreat_from_moscow_1812.jpg",
+      "commons_title": "File:January Suchodolski - Retreat from Moscow in 1812 - MP 2605 - National Museum in Warsaw.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:January_Suchodolski_-_Retreat_from_Moscow_in_1812_-_MP_2605_-_National_Museum_in_Warsaw.jpg",
+      "license": "Public domain",
+      "artist": "January Suchodolski",
+      "date": "1853",
+      "desc": "File:January Suchodolski - Retreat from Moscow in 1812 - MP 2605 - National Museum in Warsaw.jpg",
+      "width": 2500,
+      "height": 1738
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l03_b5_battle_of_waterloo_1815.jpg",
+      "commons_title": "File:Battle of Waterloo 1815 (cropped).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Waterloo_1815_(cropped).jpg",
+      "license": "Public domain",
+      "artist": "William Sadler",
+      "date": "June 1815",
+      "desc": "File:Battle of Waterloo 1815 (cropped).jpg",
+      "width": 1033,
+      "height": 636
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l03_src_e_trafalgar_turner_1822.jpg",
+      "commons_title": "File:Turner, The Battle of Trafalgar (1822).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Turner,_The_Battle_of_Trafalgar_(1822).jpg",
+      "license": "Public domain",
+      "artist": "J. M. W. Turner",
+      "date": "between 1822 and 1824 date QS:P,+1822-00-00T00:00:00Z/8,P1319,+1822-00-00T00:00:",
+      "desc": "The painting combines events from several times during the battle. Nelson 's famous signal \"England expects...\" flies from the Victory (11:50); the top-mizzenmast falls (13:00); the Achille is on fire in the background (",
+      "width": 1800,
+      "height": 1269
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l04_b4_paris_barricade_1848.jpg",
+      "commons_title": "File:Attack on a Barricade in Paris, 1848 WDL2946.png",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Attack_on_a_Barricade_in_Paris,_1848_WDL2946.png",
+      "license": "Public domain",
+      "artist": "Millais, John Everett (1829-1896)",
+      "date": "1848 date QS:P571,+1848-00-00T00:00:00Z/9",
+      "desc": "This unsigned early pencil sketch by British artist John Everett Millais (1829-96) shows the chaos of the February 1848 revolution in Paris that ended the reign of Louis-Philippe and established the French Second Republi",
+      "width": 1598,
+      "height": 1024
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/ki_mary_wollstonecraft.jpg",
+      "commons_title": "File:Mary Wollstonecraft by John Opie (c. 1797).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_by_John_Opie_(c._1797).jpg",
+      "license": "Public domain",
+      "artist": "John Opie",
+      "date": "circa 1797 date QS:P571,+1797-00-00T00:00:00Z/9,P1480,Q5727902",
+      "desc": "File:Mary Wollstonecraft by John Opie (c. 1797).jpg",
+      "width": 1020,
+      "height": 1244
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l05_banner_womens_sunday_1908.jpg",
+      "commons_title": "File:Women's Sunday, head of procession, Hyde Park, 21 June 1908.jpeg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Women%27s_Sunday,_head_of_procession,_Hyde_Park,_21_June_1908.jpeg",
+      "license": "Public domain",
+      "artist": "Unknown author Unknown author",
+      "date": "1908-06-21",
+      "desc": "Head of the procession, Women's Sunday (suffragette march), Hyde Park, London, 21 June 1908. At the front: Emmeline Pankhurst and Elizabeth Wolstenholme Elmy of the Women's Social and Political Union",
+      "width": 964,
+      "height": 560
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/ki_lydia_becker.jpg",
+      "commons_title": "File:Lydia Becker 1873.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Lydia_Becker_1873.jpg",
+      "license": "Public domain",
+      "artist": "Isaac Wilde",
+      "date": "1873",
+      "desc": "1873 photo of British suffragist Lydia Becker",
+      "width": 2653,
+      "height": 4232
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l05_b5_black_friday_1910.jpg",
+      "commons_title": "File:Black Friday, London, 18 November 1910, suffragette attacked.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Black_Friday,_London,_18_November_1910,_suffragette_attacked.jpg",
+      "license": "Public domain",
+      "artist": "Victor Consolé (probably 1886–1941 ), variously written as Victor Consul and Victor Console, of London News Agency Photos Ltd. See Michael H",
+      "date": "1910-11-18",
+      "desc": "A suffragette, believed to be Ada Wright , lies on the ground with gloved hands over her face near the entrance to the House of Commons, London, during the Black Friday protests of 18 November 1910. The photograph was ta",
+      "width": 498,
+      "height": 619
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l05_src_b_womens_sunday_programme_1908.jpg",
+      "commons_title": "File:Official Programme & Souvenir of the Women's Sunday March on 21 June 1908 in Hyde Park.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Official_Programme_%26_Souvenir_of_the_Women%27s_Sunday_March_on_21_June_1908_in_Hyde_Park.jpg",
+      "license": "Public domain",
+      "artist": "Women's Social and Political Union",
+      "date": "1908",
+      "desc": "Official Programme &amp; Souvenir of the Women's Sunday March on 21 June 1908 in Hyde Park",
+      "width": 7450,
+      "height": 5951
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l06_banner_coronation_procession_1911.jpg",
+      "commons_title": "File:The Coronation Procession, 1911. (22897605656).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:The_Coronation_Procession,_1911._(22897605656).jpg",
+      "license": "No restrictions",
+      "artist": "Historical / Archival Creator",
+      "date": "1911 date QS:P571,+1911-00-00T00:00:00Z/9",
+      "desc": "7JCC/O/02/018Photograph, printed, paper, monochrome, view from above looking along the Embankment of the Coronation Procession, 17 Jun 1911; printed inscription on reverse: 'This photograph is the copyright of the Illust",
+      "width": 3279,
+      "height": 4585
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l06_b1_census_boycott_1911.jpg",
+      "commons_title": "File:Suffragettes boycotting 1911 census in Manchester.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Suffragettes_boycotting_1911_census_in_Manchester.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Johnny Cyprus",
+      "date": "1911-01-01",
+      "desc": "suffragettes gathered in Manchester Census Lodge to Boycott the 1911 Census",
+      "width": 4478,
+      "height": 6237
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
+      "commons_title": "File:Cat and Mouse Act Poster - 1914.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Cat_and_Mouse_Act_Poster_-_1914.jpg",
+      "license": "Public domain",
+      "artist": "Women's Social and Political Union...NOR.",
+      "date": "1914",
+      "desc": "Cat and Mouse Act poster",
+      "width": 390,
+      "height": 600
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l06_src_b_emily_davison_derby_1913.jpg",
+      "commons_title": "File:Emily Davison at the Derby The Sketch, 11 June 1913.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Emily_Davison_at_the_Derby_The_Sketch,_11_June_1913.jpg",
+      "license": "Public domain",
+      "artist": "Unclear. There are five photographs on the page, credited to C.N., Topical and Farringdon Photo Co.",
+      "date": "1913-06-11",
+      "desc": "The English suffragette Emily Davison after she was hit by a horse at the Epsom Derby on 4 June 1913",
+      "width": 1292,
+      "height": 500
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l06_src_d_anti_suffrage_1910.jpg",
+      "commons_title": "File:A Suffragettes Home c.1910 (National League Opposing Woman Suffrage).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:A_Suffragettes_Home_c.1910_(National_League_Opposing_Woman_Suffrage).jpg",
+      "license": "Public domain",
+      "artist": "John Hassall",
+      "date": "1910",
+      "desc": "A Suffragette's Home c,1910 (National League Opposing Woman Suffrage) On display at the People's History Museum, Manchester. Pictures of John Hassal are in public domain from 2019 on (1948+70)",
+      "width": 3067,
+      "height": 4758
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l07_banner_equal_franchise_1928.jpg",
+      "commons_title": "File:Officers and members of National Union of Societies to Equal Citizenship after Royal Assent to the Equal Franchise Act on 2 July 1928.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Officers_and_members_of_National_Union_of_Societies_to_Equal_Citizenship_after_Royal_Assent_to_the_Equal_Franchise_Act_on_2_July_1928.jpg",
+      "license": "No restrictions",
+      "artist": "Historical / Archival Creator",
+      "date": "2 July 1928",
+      "desc": "Postcard depicting officers and members of the National Union of Societies for Equal Citizenship after the Royal Assent to the Equal Franchise Act on 2 July 1928. The group includes Millicent Garrett Fawcett , Ray Strach",
+      "width": 3297,
+      "height": 2088
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l07_b3_act_1918_document.jpg",
+      "commons_title": "File:Representation of the People Act 1918 (22792705701).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Representation_of_the_People_Act_1918_(22792705701).jpg",
+      "license": "No restrictions",
+      "artist": "Historical / Archival Creator",
+      "date": "1918 date QS:P571,+1918-00-00T00:00:00Z/9",
+      "desc": "JN1014 S43",
+      "width": 2623,
+      "height": 4300
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l07_b4_nancy_astor_mp.jpg",
+      "commons_title": "File:Nancy-Astor-Viscountess-Astor.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Nancy-Astor-Viscountess-Astor.jpg",
+      "license": "Public domain",
+      "artist": "Bassano Ltd",
+      "date": "18 June 1923 date QS:P571,+1923-06-18T00:00:00Z/11",
+      "desc": "Depicted person: Nancy Astor, Viscountess Astor – first female Member of Parliament to take her seat (1879-1964)",
+      "width": 2400,
+      "height": 3258
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l07_b5_equal_franchise_postcard_1928.jpg",
+      "commons_title": "File:Equal Franchise postcard1928-08-03 (22596993870).jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Equal_Franchise_postcard1928-08-03_(22596993870).jpg",
+      "license": "No restrictions",
+      "artist": "Historical / Archival Creator",
+      "date": "2 July 1928 date QS:P571,+1928-07-02T00:00:00Z/11",
+      "desc": "Group portrait of Millicent Fawcett, Agnes Garrett, and Ray Strachey seated in a car parked on the road, after the Royal Assent to the Equal Franchise Act 1928, 2 July 1928.",
+      "width": 2883,
+      "height": 1895
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/museum_01_tricolour_plate_carnavalet.jpg",
+      "commons_title": "File:Assiette à la cocarde tricolore, C763.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Assiette_%C3%A0_la_cocarde_tricolore,_C763.jpg",
+      "license": "CC0",
+      "artist": "Anonyme",
+      "date": "Entre 1789 et 1792",
+      "desc": "Auteur(s): Anonyme Date de production: Entre 1789 et 1792 Datation en siècle: 18e siècle Type(s) d'objet(s): Céramique Dénomination(s): Assiette Lieu(x) d'exécution / réalisation: Nevers Dimensions - Oeuvre: Diamètre : 2",
+      "width": 5937,
+      "height": 4382
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/museum_02_assignat_10_livres_1792.jpg",
+      "commons_title": "File:Assignat van tien livres, serie 14253 uitgegeven 24 oktober 1792, NG-33-G.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Assignat_van_tien_livres,_serie_14253_uitgegeven_24_oktober_1792,_NG-33-G.jpg",
+      "license": "CC0",
+      "artist": "Rijksmuseum",
+      "date": "1792-10-24",
+      "desc": "Identificatie Titel(s): Assignat van tien livres, serie 14253 uitgegeven 24 oktober 1792 Objecttype: assignaat Objectnummer: NG-33-G Opschriften / Merken: signatuur: ‘Caisane’ Omschrijving: Eenzijdig bedrukte assignat: v",
+      "width": 2332,
+      "height": 1452
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/museum_03_decimal_watch_cnam.jpg",
+      "commons_title": "File:Watch-CnAM 21976-IMG 6688-black.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Watch-CnAM_21976-IMG_6688-black.jpg",
+      "license": "CC BY-SA 3.0 fr",
+      "artist": "Rama",
+      "date": "Taken on 13 November 2016, 17:03 (according to Exif data)",
+      "desc": "File:Watch-CnAM 21976-IMG 6688-black.jpg",
+      "width": 6000,
+      "height": 6000
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/museum_04_pank_a_squith_game_phm.jpg",
+      "commons_title": "File:Pank-a-Squith game at the People's History Museum.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Pank-a-Squith_game_at_the_People%27s_History_Museum.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Dunk 🐝",
+      "date": "2024-03-08",
+      "desc": "Pank-a-Squith game with Selina Cooper, Millicent Garett-Fawcett, Christabel Pankhurst, Emmeline Pankhurst, Hannah Mitchell and Sophia Duleep Singh",
+      "width": 4032,
+      "height": 2268
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/museum_05_holloway_brooch_1912.jpg",
+      "commons_title": "File:Margaret Haly Holloway Brooch 1912 - 54833734766.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Margaret_Haly_Holloway_Brooch_1912_-_54833734766.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Tim Sheerman-Chase",
+      "date": "2025-10-05 15:21:16",
+      "desc": "This brooch was presented by the WSPU with an Illuminated certificate in recognition of those women who were imprisoned for the cause. Designed by Sylvia Pankhurst and produced by Toye &amp; Co. London. The portcullis sy",
+      "width": 992,
+      "height": 1323
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/museum_06_votes_for_women_penny_bm.jpg",
+      "commons_title": "File:Suffragette-defaced penny.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Suffragette-defaced_penny.jpg",
+      "license": "Public domain",
+      "artist": "Photograph by Mike Peel ( www.mikepeel.net ).",
+      "date": "2010-10-28",
+      "desc": "This coin is listed in the Standard Catalogue of British Coins under the ID 3990.",
+      "width": 1622,
+      "height": 1622
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l07_src_c_sylvia_pankhurst_1909.jpg",
+      "commons_title": "File:Sylvia Pankhurst and her son Richard c. 1932.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Sylvia_Pankhurst_and_her_son_Richard_c._1932.jpg",
+      "license": "No restrictions",
+      "artist": "Historical Photographer",
+      "date": "circa 1932 date QS:P571,+1932-00-00T00:00:00Z/9,P1480,Q5727902",
+      "desc": "Sylvia Pankhurst seated on a carved chest, with her young son Richard leaning against her, c. 1932. Modern reproduction of a photograph.",
+      "width": 4708,
+      "height": 3513
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l05_b1_john_stuart_mill.jpg",
+      "commons_title": "File:John Stuart Mill by London Stereoscopic Company, c1870.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg",
+      "license": "Public domain",
+      "artist": "London Stereoscopic Company",
+      "date": "circa 1870 date QS:P,+1870-00-00T00:00:00Z/9,P1480,Q5727902",
+      "desc": "John Stuart Mill",
+      "width": 1274,
+      "height": 1600
+    },
+    {
+      "asset_path": "/images/age_of_revolutions/l01_b3_tennis_court_oath_1789.jpg",
+      "commons_title": "File:Jacques-Louis David - Serment du Jeu de paume, le 20 juin 1789 - P67 - musée Carnavalet - 0.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Serment_du_Jeu_de_paume,_le_20_juin_1789_-_P67_-_mus%C3%A9e_Carnavalet_-_0.jpg",
+      "license": "CC0",
+      "artist": "Jacques-Louis David",
+      "date": "1791 (depicting 20 June 1789)",
+      "desc": "File:Jacques-Louis David - Serment du Jeu de paume, le 20 juin 1789 - P67 - musée Carnavalet - 0.jpg",
+      "width": 5004,
+      "height": 3303
+    }
+  ],
+  "failed": []
+}

@@ -251,8 +251,8 @@ function ktTitleMap(data) {
       if (m) put(Number(m[1]), g.name || g.title);
     }
   }
-  if (map.size === 0) {
-    for (const w of data.workbooks || []) {
+  if (map.size === 0 && Array.isArray(data.workbooks)) {
+    for (const w of data.workbooks) {
       const m = String(w.id || '').match(/^KT(\d+)$/i);
       if (m) put(Number(m[1]), w.title || w.name);
     }

@@ -1,0 +1,155 @@
+{
+  "unit_id": "age_of_revolutions",
+  "terms": [
+    {
+      "term": "Ancien Régime",
+      "definition": "France’s old royal order before 1789, splitting society into three unequal ranks under an absolute king.",
+      "lesson": 1
+    },
+    {
+      "term": "Estates-General",
+      "definition": "France’s rare three-part assembly of clergy, nobles, and commoners summoned by Louis XVI in May 1789.",
+      "lesson": 1
+    },
+    {
+      "term": "Third Estate",
+      "definition": "Everyone outside the clergy and nobility—roughly 98 in every 100 French people, from lawyers to poor peasants.",
+      "lesson": 1
+    },
+    {
+      "term": "Bastille",
+      "definition": "A stone medieval fortress and royal prison in eastern Paris stormed by crowds seeking gunpowder on 14 July 1789.",
+      "lesson": 1
+    },
+    {
+      "term": "National Assembly",
+      "definition": "The breakaway lawmaking body formed by Third Estate deputies in June 1789 to speak for the nation.",
+      "lesson": 1
+    },
+    {
+      "term": "Sans-culottes",
+      "definition": "Working Parisians in long wool trousers who rejected silk breeches and pushed for radical revolutionary change.",
+      "lesson": 2
+    },
+    {
+      "term": "Jacobin",
+      "definition": "Radical political club led by figures like Robespierre that backed a strong Republic and price caps.",
+      "lesson": 2
+    },
+    {
+      "term": "Guillotine",
+      "definition": "Weighted falling blade adopted in 1792 to execute all condemned prisoners quickly and identically.",
+      "lesson": 2
+    },
+    {
+      "term": "Reign of Terror",
+      "definition": "The harsh period (1793–1794) when emergency committees executed suspected traitors to save the French Republic.",
+      "lesson": 2
+    },
+    {
+      "term": "Abolition Decree",
+      "definition": "The historic law of 4 February 1794 ending slavery across every French colony after Haiti’s uprising.",
+      "lesson": 2
+    },
+    {
+      "term": "Coup d’État",
+      "definition": "A sudden takeover of government backed by troops, as when Napoleon toppled France’s Directory in 1799.",
+      "lesson": 3
+    },
+    {
+      "term": "Code Civil",
+      "definition": "Napoleon’s 1804 legal book establishing equal male rights while placing wives under husbands.",
+      "lesson": 3
+    },
+    {
+      "term": "Continental System",
+      "definition": "Napoleon’s 1806 trade ban trying to starve Britain by closing European ports to British ships.",
+      "lesson": 3
+    },
+    {
+      "term": "Guerrilla War",
+      "definition": "Small surprise ambushes by local Spanish and Portuguese fighters draining Napoleon’s occupying army after 1808.",
+      "lesson": 3
+    },
+    {
+      "term": "Waterloo",
+      "definition": "The Belgian battlefield where British, Dutch, and Prussian armies finally crushed Napoleon on 18 June 1815.",
+      "lesson": 3
+    },
+    {
+      "term": "July Revolution",
+      "definition": "Three days of Paris street fighting in July 1830 that toppled King Charles X and inspired Delacroix’s famous painting.",
+      "lesson": 4
+    },
+    {
+      "term": "Peterloo",
+      "definition": "The August 1819 Manchester rally where cavalry charged 60,000 peaceful reform campaigners, killing eighteen.",
+      "lesson": 4
+    },
+    {
+      "term": "Great Reform Act",
+      "definition": "The 1832 British Act that scrapped rotten boroughs, widened middle-class male votes, and wrote “male person” into law.",
+      "lesson": 4
+    },
+    {
+      "term": "Chartism",
+      "definition": "Britain’s vast working-class movement (1838–1848) demanding universal male votes, secret ballots, and fairer parliaments.",
+      "lesson": 4
+    },
+    {
+      "term": "Springtime of Peoples",
+      "definition": "The continent-wide wave of 1848 uprisings stretching from Paris to Vienna, Berlin, and Prague.",
+      "lesson": 4
+    },
+    {
+      "term": "Suffrage",
+      "definition": "The legal right to vote in public parliamentary elections.",
+      "lesson": 5
+    },
+    {
+      "term": "Suffragist",
+      "definition": "A peaceful NUWSS campaigner led by Millicent Fawcett who used speeches, petitions, and MPs’ bills.",
+      "lesson": 5
+    },
+    {
+      "term": "Suffragette",
+      "definition": "A militant WSPU member led by the Pankhursts using public disruption, window-smashing, and prison strikes.",
+      "lesson": 5
+    },
+    {
+      "term": "Black Friday",
+      "definition": "18 November 1910, when police and crowds battered women marching on Parliament for six hours.",
+      "lesson": 5
+    },
+    {
+      "term": "Census Boycott",
+      "definition": "April 1911 protest when thousands stayed out all night or wrote “No vote, no census” across state forms.",
+      "lesson": 6
+    },
+    {
+      "term": "Cat and Mouse Act",
+      "definition": "The 1913 law releasing starving hunger strikers until well enough to be re-arrested to finish prison sentences.",
+      "lesson": 6
+    },
+    {
+      "term": "Jiu-jitsu",
+      "definition": "Japanese martial art taught by Edith Garrud to a secret Suffragette bodyguard protecting leaders from arrest.",
+      "lesson": 6
+    },
+    {
+      "term": "Canary Girls",
+      "definition": "Munitions factory women whose skin and hair turned yellow from handling toxic TNT powder during WWI.",
+      "lesson": 7
+    },
+    {
+      "term": "Representation of the People Act (1918)",
+      "definition": "February 1918 law giving men aged 21+ the vote—plus women aged 30+ who met property rules.",
+      "lesson": 7
+    },
+    {
+      "term": "Equal Franchise Act (1928)",
+      "definition": "July 1928 Act lowering women’s voting age from thirty to twenty-one on completely equal terms with men.",
+      "lesson": 7
+    }
+  ]
+}

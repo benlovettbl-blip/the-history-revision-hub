@@ -1554,7 +1554,7 @@ export default {
       "enquiryQuestion": "How did naval power and Portsmouth Dockyard sustain the British Empire?",
       "banner_caption": "A View of Part of the British Fleet at Portsmouth (Royal Collection): Guarded by wooden battleships and later steam ironclads, Portsmouth Royal Dockyard served as the industrial nerve centre of Britain’s maritime empire.",
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -2947,7 +2947,7 @@ export default {
       "enquiryQuestion": "How did East India Company rule ruin India’s world-leading textile industry?",
       "banner_caption": "Calcutta from the Garden Reach (Thomas & William Daniell, 1797): East India Company merchant vessels crowded the Hooghly River as Company tax extraction and unequal tariffs transformed Bengal’s economy.",
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4469,7 +4469,7 @@ export default {
       "enquiryQuestion": "Why did corporate military rule spark the 1857 Rebellion and establish the British Raj?",
       "banner_caption": "The Relief of Lucknow, November 1857 (Thomas Jones Barker, 1859, National Portrait Gallery): Fierce fighting raged across northern and central India during the 1857–1858 Uprising before Parliament dissolved the East India Company.",
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -5977,7 +5977,7 @@ export default {
       "enquiryQuestion": "How did European industrial powers partition Africa, and how was conquest justified?",
       "banner_caption": "The Defence of Rorke’s Drift, January 1879 (Alphonse de Neuville, 1880, Art Gallery of New South Wales): Fierce Zulu resistance during the 1879 Anglo-Zulu War preceded the 1884–1885 Berlin Conference and the Maxim-gun partition of Africa.",
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -7337,7 +7337,7 @@ export default {
       "enquiryQuestion": "How and why do historians disagree fiercely over the legacy of the British Empire?",
       "banner_caption": "Inauguration of the Suez Canal at Port Said (17 November 1869, Édouard Riou): Slashing sea voyages between Britain and India by over 4,000 miles, global imperial infrastructure bound colonial raw materials tightly to British industry.",
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "glossary": [

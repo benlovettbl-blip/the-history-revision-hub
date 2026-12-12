@@ -504,6 +504,76 @@
       "voiceKey": "female_historian",
       "badge": "Holland House Bombed Library Cal…",
       "updatedAt": "2026-12-05T19:45:29.388Z"
+    },
+    "lesson_17_ep5_sC": {
+      "hash": "3e276acd8bb5e920",
+      "bytes": 85868,
+      "voiceKey": "male_historian",
+      "badge": "From Stepney Borough Council ARP…",
+      "updatedAt": "2026-12-12T22:12:41.013Z"
+    },
+    "lesson_18_ep3_sA": {
+      "hash": "eadd6e46e5d7b106",
+      "bytes": 52556,
+      "voiceKey": "male_historian",
+      "badge": "Aerial V2 Devastation Survey Pho…",
+      "updatedAt": "2026-12-12T22:12:41.743Z"
+    },
+    "lesson_18_ep5_sC": {
+      "hash": "b7083769bffc8dab",
+      "bytes": 89996,
+      "voiceKey": "male_historian",
+      "badge": "From Auxiliary Fire Service Sub-…",
+      "updatedAt": "2026-12-12T22:12:42.131Z"
+    },
+    "lesson_19_ep3_sA": {
+      "hash": "be19e76049587b1d",
+      "bytes": 70028,
+      "voiceKey": "male_historian",
+      "badge": "Daily Record Report on Bombed Ea…",
+      "updatedAt": "2026-12-12T22:12:42.911Z"
+    },
+    "lesson_19_ep5_sC": {
+      "hash": "245dfe8dea92b976",
+      "bytes": 103148,
+      "voiceKey": "male_historian",
+      "badge": "From Report of Lord Horder’s Min…",
+      "updatedAt": "2026-12-12T22:12:43.363Z"
+    },
+    "lesson_20_ep3_sA": {
+      "hash": "ed2403d0f65ae664",
+      "bytes": 41420,
+      "voiceKey": "male_historian",
+      "badge": "Holland House Bombed Library Cal…",
+      "updatedAt": "2026-12-12T22:13:20.085Z"
+    },
+    "lesson_20_ep5_sC": {
+      "hash": "4237e6147bf97d18",
+      "bytes": 95468,
+      "voiceKey": "male_historian",
+      "badge": "From National Gallery Trustees’…",
+      "updatedAt": "2026-12-12T22:13:20.525Z"
+    },
+    "lesson_21_ep3_sA": {
+      "hash": "24ae6891fe744f66",
+      "bytes": 37388,
+      "voiceKey": "male_historian",
+      "badge": "Ministry of Agriculture \"Dig for…",
+      "updatedAt": "2026-12-12T22:13:21.624Z"
+    },
+    "lesson_21_ep5_sC": {
+      "hash": "ca186c6322fb829a",
+      "bytes": 82892,
+      "voiceKey": "male_historian",
+      "badge": "From H.M. Office of Works Memora…",
+      "updatedAt": "2026-12-12T22:13:22.321Z"
+    },
+    "lesson_22_ep5_sC": {
+      "hash": "53f4b9053fa8de3e",
+      "bytes": 79628,
+      "voiceKey": "male_historian",
+      "badge": "From Chief Press Censor’s Confid…",
+      "updatedAt": "2026-12-12T22:13:23.304Z"
     }
   }
 }

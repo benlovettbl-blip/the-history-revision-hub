@@ -319,6 +319,23 @@ const UNIT_ANTHOLOGY_CONFIG = {
       'Eighteenth-century engraved battle plan of the Battle of Plassey along the Bhagirathi River in Bengal (23 June 1757).',
     expectedPages: 12,
   },
+  age_of_revolutions: {
+    stage: 'KS3',
+    unitWord: 'Enquiry',
+    stageLabel: 'Key Stage 3 · Years 8 & 9 Home & Tutor-Time Anthology',
+    cleanTitle: 'Age of Revolutions & Votes for Women',
+    dates: '1789 – 1928',
+    subtitle: 'Versailles, Dickens, Moscow 1812, Shelley, Princess Sophia, Jane Warton & Canary Girls',
+    accent: '#991b1b',
+    accentDark: '#7f1d1d',
+    accentSoft: '#fee2e2',
+    accentTint: '#fef2f2',
+    heroBg: '#1c1917',
+    heroImage: '/images/age_of_revolutions/l01_banner_bastille_1789.jpg',
+    heroCaption:
+      'Jean-Pierre Houël, The Storming of the Bastille, 14 July 1789 (Bibliothèque nationale de France, Public Domain).',
+    expectedPages: 12,
+  },
   industrialisation_and_empire: {
     stage: 'KS3',
     unitWord: 'Enquiry',
@@ -454,6 +471,23 @@ const UNIT_ANTHOLOGY_CONFIG = {
     heroCaption:
       'Abram Games’s 1951 South Bank Exhibition guide cover for the Festival of Britain in London, celebrating post-war national renewal.',
     expectedPages: 8,
+  },
+  us_civil_rights: {
+    stage: 'KS3',
+    unitWord: 'Enquiry',
+    stageLabel: 'Key Stage 3 · Year 9 Literary & Eyewitness Anthology',
+    cleanTitle: 'US Civil Rights & Global Protest',
+    dates: '1954 – 1968',
+    subtitle: 'Jim Crow, Montgomery, Sit-Ins, Birmingham, Selma, Black Power & Bristol 1963',
+    accent: '#1e3a8a',
+    accentDark: '#172554',
+    accentSoft: '#dbeafe',
+    accentTint: '#eff6ff',
+    heroBg: '#0f172a',
+    heroImage: '/images/usa_march_on_washington_leaders.jpg',
+    heroCaption:
+      'Civil rights and labour leaders linking arms ahead of signs reading "End Segregated Rules in Public Schools" and "We Demand Voting Rights Now!" at the 28 August 1963 March on Washington (NARA).',
+    expectedPages: 12,
   },
 };
 

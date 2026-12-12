@@ -76,7 +76,7 @@
                 "id": "Source A",
                 "provenance": "A clinical extract from an RAMC medical officer logbook at an Advanced Dressing Station (ADS) near Ypres, May 1915.",
                 "content": "The men were brought in stumbling, clutching their throats and gasping violently for air. Their eyes were severely inflamed and streaming with tears. We immediately began washing out the blinded eyes of the chlorine gas casualties using simple bicarbonate of soda solutions. It provides some relief, but the respiratory damage is profound. Many will not survive the night.",
-                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_2_section_a_questions_3_s1.mp3",
+                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_1_section_a_questions_3_s1.mp3",
                 "studio_voice_label": "Living Archive · Primary Record"
               },
               {
@@ -85,7 +85,7 @@
                 "image": "/images/med_banner_kt5_3_vickers_gas_helmets.jpg",
                 "caption": "Source B: Official War Office photograph taken near Ovillers on the Somme (July 1916) showing a British Vickers machine-gun crew wearing flannel PH gas helmets.",
                 "content": "[Archival Photograph: Two British Machine Gun Corps soldiers in a trench near Ovillers on the Somme, July 1916, wearing chemically treated flannel Phenate-Hexamine (PH) hoods tucked into their tunics with glass eyepieces and rubber exhalation valves while operating a Vickers machine gun.]",
-                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_2_section_a_questions_3_s2.mp3",
+                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_1_section_a_questions_3_s2.mp3",
                 "studio_voice_label": "Living Archive · Primary Record"
               }
             ],
@@ -188,14 +188,14 @@
                 "id": "Source A",
                 "provenance": "A private diary entry from an RAMC surgeon at a Casualty Clearing Station (CCS) near the Somme, August 1916.",
                 "content": "Gas gangrene is claiming too many of our men with deep shrapnel wounds. Today we fully implemented the Carrel-Dakin method of chemical wound irrigation. By inserting rubber tubes directly into the deep tissue, we can flush the wound continuously with a sterilised salt solution. It is labour-intensive and requires the solution to be mixed fresh, but the reduction in severe infections and subsequent amputations is already noticeable.",
-                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_3_section_a_questions_3_s1.mp3",
+                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_2_section_a_questions_3_s1.mp3",
                 "studio_voice_label": "Living Archive · Primary Record"
               },
               {
                 "id": "Source B",
                 "provenance": "An official British Army medical directive issued to RAMC units in late 1915.",
                 "content": "URGENT: PREVENTATIVE MEASURES FOR TETANUS.\n\nIt is strictly ordered that all stretcher bearers and medical personnel at Regimental Aid Posts must ensure the immediate administration of anti-tetanus serum to any casualty presenting with shrapnel or gunshot wounds. The high concentration of manure in the French soil has led to unacceptable mortality rates from tetanus infection. Immediate injection is mandatory before evacuation down the line.",
-                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_3_section_a_questions_3_s2.mp3",
+                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_2_section_a_questions_3_s2.mp3",
                 "studio_voice_label": "Living Archive · Primary Record"
               }
             ],
@@ -298,7 +298,7 @@
                 "id": "Source A",
                 "provenance": "From a clinical report by Captain Oswald Hope Robertson (US Army Medical Officer attached to the British Third Army RAMC), published in the British Medical Journal in June 1918, describing the first \"blood depot\" during the Battle of Cambrai in November 1917.",
                 "content": "To prepare for the anticipated casualties before the Cambrai offensive, we established a forward blood depot at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance into sterilised glass bottles containing sodium citrate and dextrose (glucose) solution, packed in insulated wooden ammunition cases with ice and sawdust for up to twenty-six days. During the heavy fighting, we transfused twenty severely wounded British soldiers suffering from extreme haemorrhagic shock who had been judged too weak to survive surgery; eleven made a complete recovery.",
-                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_4_section_a_questions_3_s1.mp3",
+                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_3_section_a_questions_3_s1.mp3",
                 "studio_voice_label": "Living Archive · Primary Record"
               },
               {
@@ -307,7 +307,7 @@
                 "image": "/images/med_stage_peyton_rous_blood_storage.jpg",
                 "caption": "Source B: Contemporary WWI photograph of a graduated \"500 C.C. BLOOD / 150 C.C. CITRATE\" storage bottle, rubber tubing, and portable \"TRANSFUSION SET\" chest (1917–1918).",
                 "content": "[Archival Photograph: A First World War graduated glass blood-storage bottle stencilled \"500 C.C. BLOOD\" and \"150 C.C. CITRATE\" fitted with rubber delivery tubing and needle cannula, displayed alongside a compartmentalised wooden \"TRANSFUSION SET\" field carrying chest.]",
-                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_4_section_a_questions_3_s2.mp3",
+                "studio_audio": "/audio/sources/edexcel_medicine/root_xams_3_section_a_questions_3_s2.mp3",
                 "studio_voice_label": "Living Archive · Primary Record"
               }
             ],
@@ -2241,7 +2241,7 @@
       "enquiry": "Why did the medieval Catholic Church hold an unshakeable monopoly over beliefs about the causes of disease?",
       "banner_caption": "Public Penitential Procession of the Flagellants (1349, Chronicles of Gilles Li Muisis): Convinced epidemic pestilence was divine punishment for human sin, medieval Christians turned to public penance, prayer, and saintly intercession.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [
         {
@@ -2255,7 +2255,6 @@
           "teacher_guidance": "Concise Edexcel GCSE explainer covering medieval beliefs in divine punishment, astrology, pilgrimage, and the Catholic Church's control over medical learning (c1250–c1500)."
         }
       ],
-      "narrative_audio_pending": true,
       "prologue": "Between 1250 and 1500, the Roman Catholic Church stood at the centre of English parish life and learning. When sudden sickness or leprosy struck, ordinary families and learned priests alike saw a spiritual test whose deeper rules bound medicine to faith."
     },
     {
@@ -4062,9 +4061,8 @@
       "enquiry": "Why did ancient ideas like the Four Humours and miasma dominate medieval medicine?",
       "banner_caption": "Claudius Galen enthroned holding his medical codex in an illuminated Greek edition printed in Venice (1500), reflecting how Galenic humoral theory dominated European university medicine for over 1,400 years.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true,
       "prologue": "In medieval England, university physicians at Oxford and Cambridge learned their craft from hand-copied Greek and Roman texts. Armed with ancient logic about bodily fluids and foul air, doctors treated classical authority as untouchable even when patients still died."
     },
     {
@@ -5859,9 +5857,8 @@
       "enquiry": "Why did standard medieval medical treatments frequently endanger the lives of the patients they were meant to cure?",
       "banner_caption": "Early modern German medical manuscript painting of phlebotomy (bloodletting), showing a red tourniquet constricting the upper arm as venous blood streams into graduated bowls to rebalance the Four Humours.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true,
       "prologue": "Across medieval England, families facing sudden fever turned first to Latin prayers, fasting, and parish processions for divine mercy. Alongside spiritual penance, healers opened veins and dosed stomachs with harsh mixtures, raising a troubling puzzle about treatments that weakened bodies further."
     },
     {
@@ -7697,9 +7694,8 @@
       "enquiry": "How did social hierarchy and the Catholic Church shape who provided medical care in medieval England?",
       "banner_caption": "Hospital Ward Care in Late-Medieval Europe — Care of the Sick (Domenico di Bartolo fresco, 1440–1441, Ospedale di Santa Maria della Scala, Siena): Religious brothers wash patients and tend beds alongside visiting physicians.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true,
       "prologue": "In thirteenth-century England, fewer than a hundred university-trained physicians served kings, bishops, and wealthy lords for steep fees. Meanwhile, town guilds, village healers, and monastic houses filled the gap, creating a sharp divide over who received care and who was turned away."
     },
     {
@@ -9577,8 +9573,7 @@
       "enquiry": "Why were medieval communities, doctors, and civic authorities completely powerless to stop the Black Death?",
       "banner_caption": "The Plague of Florence in 1348, as Described in Giovanni Boccaccio’s Decameron (Etching by Luigi Sabatelli, Wellcome Collection): Between 1348 and 1349, bubonic and pneumonic plague killed between one-third and one-half of England’s population.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_1_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "In June 1348, a trading ship from Gascony docked at Melcombe Regis in Dorset with infected rats and fleas hidden in its hold. Within months, agonising swellings and fevers tore through crowded English towns whose churches and healers stood defenceless against the catastrophe."
     },
     {
@@ -11406,7 +11401,7 @@
       "enquiry": "How did the invention of printing and the scientific method challenge 1,500 years of medical orthodoxy?",
       "banner_caption": "Historical engraving of an early modern Dutch printing workshop, where compositors set movable metal type and pressmen pull a wooden screw press to multiply new anatomical and medical texts.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_wright_air_pump",
@@ -11423,7 +11418,6 @@
           "channel": "The History Revision Hub"
         }
       ],
-      "narrative_audio_pending": true,
       "prologue": "By 1500, Gutenberg's movable-type press and Caxton's Westminster workshop were replacing slow monastic copying across Europe. Yet even as printed anatomical woodcuts and ancient Greek scrolls undermined Church orthodoxy, everyday patients saw stubbornly little change at the sickbed."
     },
     {
@@ -13208,8 +13202,7 @@
       "enquiry": "How did Thomas Sydenham's focus on direct observation challenge traditional medical practice?",
       "banner_caption": "A Seventeenth-Century Apothecary’s Dispensary (Wellcome Collection): While traditional apothecaries still compounded classical Theriac alongside New World remedies like Peruvian cinchona bark, Dr Thomas Sydenham championed direct bedside observation.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "In seventeenth-century London, physician Thomas Sydenham turned away from ancient star charts and Galenic rulebooks to watch feverish patients closely. Recording pulse, skin, and breathing day by day brought fresh clinical precision, even while old traditions still clung to London sickrooms."
     },
     {
@@ -15061,8 +15054,7 @@
       "enquiry": "Why did Andreas Vesalius succeed in overturning 1,400 years of Galenic anatomical authority?",
       "banner_caption": "Andreas Vesalius Performing Direct Human Dissection (After Edouard Hamman, Wellcome Collection): By descending from the professorial chair at Padua in 1537 to dissect human corpses himself, Vesalius exposed over 300 errors in Galenic anatomy.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "In 1537, twenty-two-year-old Andreas Vesalius became Professor of Surgery and Anatomy at Padua, where senior lecturers usually read Latin while barbers cut below. Stepping down to dissect human corpses himself exposed hundreds of Galenic errors, yet doctors still struggled to turn anatomy into cures."
     },
     {
@@ -16877,7 +16869,7 @@
       "enquiry": "Why did William Harvey's discovery of blood circulation meet fierce medical resistance?",
       "banner_caption": "The Entrance of the Royal College of Physicians, Warwick Lane, London (Wellcome Collection): As Lumleian Lecturer to the College from 1615, Dr William Harvey demonstrated that the heart acts as a mechanical pump driving blood in a continuous circle.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -16890,7 +16882,6 @@
           "teacher_guidance": "Structured Edexcel GCSE revision guide examining William Harvey's 1628 proof of blood circulation, his challenge to Galen, and why immediate impact on treatment remained limited."
         }
       ],
-      "narrative_audio_pending": true,
       "prologue": "Trained at Padua before returning to London as a royal doctor, William Harvey examined tiny flap-like valves inside human veins. Dissecting cold-blooded animals and measuring heartbeats led him to challenge fourteen centuries of Galenic teaching, sparking fierce backlash from conservative physicians."
     },
     {
@@ -18788,7 +18779,7 @@
       "enquiry": "Why did the Great Plague of 1665 reveal the severe limitations of Renaissance medical progress?",
       "banner_caption": "Eighteenth-century copperplate engraving titled 'The Great Plague in London, 1665', showing stricken victims in the street as a dead-cart carries bodies away during London’s last major bubonic plague epidemic.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_2_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "type": "youtube",
@@ -18802,7 +18793,6 @@
           "teacher_guidance": "Museum of London curatorial study exploring 1665 plague remedies, miasma smoke fires, Lord Mayor quarantine orders, and Bills of Mortality in Restoration London."
         }
       ],
-      "narrative_audio_pending": true,
       "prologue": "In spring 1665, bubonic plague erupted in the crowded wooden slums of St Giles outside London's city walls. As the royal court fled and death tolls climbed, the crisis exposed how little Renaissance science had changed daily beliefs and remedies."
     },
     {
@@ -20658,8 +20648,7 @@
       "enquiry": "Why did it take over two decades for British doctors to accept Louis Pasteur’s Germ Theory?",
       "banner_caption": "Nineteenth-century engraving of Louis Pasteur peering through a microscope beside a curved swan-neck glass flask in his Paris laboratory, where his 1861 experiments disproved spontaneous generation.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "Into the 1850s, most British doctors blamed cholera and typhus on foul smells and believed rotting food created its own tiny germs. Even after a French chemist studied soured beetroot vats in Lille in 1861, British medicine proved fiercely reluctant to abandon old certainty."
     },
     {
@@ -22492,8 +22481,7 @@
       "enquiry": "Why did Edward Jenner’s smallpox vaccine face ferocious opposition despite proving scientifically successful?",
       "banner_caption": "Dr Edward Jenner Vaccinating Eight-Year-Old James Phipps, 14 May 1796 (Oil painting by Ernest Board, Wellcome Collection): Using cowpox matter from dairymaid Sarah Nelmes’s hand, Jenner proved empirically that cowpox conferred immunity against lethal smallpox.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "Across eighteenth-century Britain, smallpox claimed roughly forty thousand lives each year, while costly inoculation with live pus risked sparking fresh outbreaks. When Gloucestershire country doctor Edward Jenner tested a local milkmaid belief in 1796, his breakthrough met fierce hostility from clerics and rival physicians."
     },
     {
@@ -24303,8 +24291,7 @@
       "enquiry": "How did nursing pioneers and sanitary reform transform 19th-century hospital care?",
       "banner_caption": "Samuel Bellin’s 1857 engraving after Jerry Barrett’s The Mission of Mercy, depicting Florence Nightingale receiving wounded Crimean War soldiers at Scutari Barrack Hospital, where her nurses transformed ward hygiene.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "In early nineteenth-century Britain, overcrowded wards with unwashed sheets and blood-stiff surgeons' coats made hospitals more dangerous than staying home. When Crimean War reports from Scutari outraged London in 1854, reforming filthy military wards meant confronting rigid army resistance and prejudice."
     },
     {
@@ -26150,8 +26137,7 @@
       "enquiry": "How did 19th-century surgeons overcome the twin killers of pain and infection?",
       "banner_caption": "Ernest Board’s painting of Robert Liston performing Europe’s first public operation under ether anaesthetic at University College Hospital, London (21 December 1846), watched from the packed surgical gallery.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "Before 1846, British operating theatres were places of terror where conscious patients were pinned down and surgeons raced the clock to prevent shock. New painkilling gases promised calmer operations, yet deeper cutting without clean wards soon triggered a deadly crisis on the surgical table."
     },
     {
@@ -28099,8 +28085,7 @@
       "enquiry": "Why did the British government abandon its laissez-faire policy to pass the compulsory 1875 Public Health Act?",
       "banner_caption": "Cutaway engineering engraving from The Illustrated London News (22 June 1867) showing Sir Joseph Bazalgette’s Thames Embankment and low-level intercepting sewer built after the 1858 Great Stink.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_3_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "Rapid factory growth packed working-class families into damp British cellars without drains or clean water, fuelling lethal cholera waves from 1831. Despite Edwin Chadwick's 1842 warnings, landlords and laissez-faire ministers resisted spending until a deadly Soho outbreak and a summer stench forced change."
     },
     {
@@ -29900,8 +29885,7 @@
       "enquiry": "How did unlocking the double helix and mapping the human genome revolutionise our understanding of disease causation?",
       "banner_caption": "National Cancer Institute researchers inspecting backlit X-ray autoradiograph DNA sequencing columns (late twentieth century), reading the chemical base-pair code first unlocked by Crick, Watson, Franklin, and Wilkins in 1953.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "By the 1940s, inherited disorders like haemophilia proved that germs could not explain every illness, yet the molecule carrying family traits remained unseen. In a King's College London basement in 1951, X-ray shadows on glass plates opened a race to crack the code of life."
     },
     {
@@ -31714,9 +31698,8 @@
       "enquiry": "How did the shift toward lifestyle diseases and the rise of diagnostic scanning transform 20th-century medicine?",
       "banner_caption": "Non-Invasive 3D Clinical Imaging: A hospital CT control console displays four axial cross-sectional scans while a radiographer prepares a patient inside the rotating scanner gantry behind leaded observation glass.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true,
       "prologue": "In November 1895, Wilhelm Röntgen's discovery of invisible X-rays let doctors see shadows of bone and shrapnel without cutting open flesh. Over the next century, new scanning tools and shifting habits reshaped how British hospitals detected hidden illness long before symptoms turned fatal."
     },
     {
@@ -33543,8 +33526,7 @@
       "enquiry": "How did synthetic magic bullets and the foundation of the NHS dismantle medical inequality in Britain?",
       "banner_caption": "Uniformed nurses tending a ward at St Bartholomew’s Hospital, London (c. 1908), one of Britain’s voluntary hospitals later brought into the free National Health Service in July 1948.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "Even after Robert Koch stained single microbes, doctors in 1900 still lacked chemical drugs safe enough to kill germs inside patients. Searching for targeted compounds and equal hospital care meant overcoming both toxic lab failures and fierce political resistance."
     },
     {
@@ -35378,8 +35360,7 @@
       "enquiry": "How did an accidental laboratory mould transform into humanity’s first mass-produced antibiotic wonder drug?",
       "banner_caption": "Chemist Dr Wilson Baker purifying experimental penicillin extracts with a glass separating funnel in Oxford University’s Dyson Perrins Laboratory (1944), helping turn Alexander Fleming’s mould discovery into a mass-produced antibiotic.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "In September 1928, a stray green mould spore drifted onto an old germ dish on Alexander Fleming's bench at St Mary's Hospital in London. Although the mould dissolved surrounding bacteria, crude extracts stayed weak, leaving a life-saving puzzle that demanded wartime chemistry and industrial scale."
     },
     {
@@ -37181,9 +37162,8 @@
       "enquiry": "How have modern science and government action combined to fight lung cancer?",
       "banner_caption": "Epidemiology Confronts Big Tobacco (11 January 1964): Surgeon General Dr Luther Terry (at lectern) and his medical advisory panel unveil the landmark Smoking and Health report confirming the causal link between cigarette smoking and lung cancer first established in Britain by Richard Doll and Austin Bradford Hill (National Institutes of Health).",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_4_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true,
       "prologue": "By the mid-twentieth century, mass cigarette smoking had turned lung cancer into Britain's deadliest malignancy, yet spongy lung tissue hid growing tumours for months. Confronting a silent killer meant pairing sharp new hospital scanners with a political battle over personal choice and tobacco advertising."
     },
     {
@@ -38659,7 +38639,7 @@
                 "citation": "Account by a British Army Medical Officer at Arras (April 1917), Wellcome Collection / RAMC Historical Records.",
                 "provenance": "Account by a British Army Medical Officer at Arras (April 1917), Wellcome Collection / RAMC Historical Records.",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_1_sD.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "From an Account by a British Arm…",
                 "teacher_notes": {
                   "source_context": "Carved 30 feet beneath Arras in dry chalk quarries, Thompson’s Cave housed 700 beds, piped water, and electric operating theatres before shell damage severed its water supply in 1917. Class Discussion: Why could the British build a 700-bed underground hospital at Arras but never at Ypres?"
                 },
@@ -39230,7 +39210,7 @@
       "enquiry": "How did the geography of the British sector and trench design shape medical challenges on the Western Front?",
       "banner_caption": "Casualties Awaiting Evacuation Along the Menin Road, Ypres Sector (September 1917): Stretcher cases and walking wounded gather beside a ditched lorry along the shell-swept Menin Road during the Third Battle of Ypres.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [
         {
@@ -39256,7 +39236,6 @@
           "teacher_guidance": "BBC 29-minute documentary exploring the Battle of the Somme through archival records, personal stories, and battlefield footage in northern France — ideal background depth for KT5.1 British Sector battles."
         }
       ],
-      "narrative_audio_pending": true,
       "prologue": "From autumn 1914, British troops in Flanders held the low-lying Ypres salient beneath German artillery observers on higher ground. As shellfire smashed farmland drains and winter rain turned clay soil into liquid mud, every battlefield rescue became a brutal struggle against terrain."
     },
     {
@@ -40437,7 +40416,7 @@
                 "citation": "2nd Battalion Routine Standing Orders on Trench Foot (Dec 1915), The National Archives, Kew (WO 95).",
                 "provenance": "2nd Battalion Routine Standing Orders on Trench Foot (Dec 1915), The National Archives, Kew (WO 95).",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_2_sB.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "From 2nd Battalion Routine Stand…",
                 "teacher_notes": {
                   "source_context": "Official battalion standing orders from December 1915 requiring whale oil, dry socks, and officer-supervised foot inspections. Class Discussion: Why did the British Army make foot care a strict military order supervised by officers rather than leaving it to individual soldiers?"
                 },
@@ -40509,7 +40488,7 @@
                 "citation": "Report by the British War Office Committee on Trench Fever (Feb 1918), British Medical Journal.",
                 "provenance": "Report by the British War Office Committee on Trench Fever (Feb 1918), British Medical Journal.",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_2_sC.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "From a Report by the British War…",
                 "teacher_notes": {
                   "source_context": "In February 1918 the War Office Trench Fever Committee proved that body lice transmitted trench fever, which caused over 15% of all non-combat hospital admissions. Class Discussion: Why did it take almost four years of trench warfare to prove the link between body lice and trench fever?"
                 },
@@ -40581,7 +40560,7 @@
                 "citation": "Medical Case Notes of an RAMC Medical Officer (1917), Wellcome Collection / RAMC Clinical Archives.",
                 "provenance": "Medical Case Notes of an RAMC Medical Officer (1917), Wellcome Collection / RAMC Clinical Archives.",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_2_sE.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "From Medical Case Notes of an RA…",
                 "teacher_notes": {
                   "source_context": "Clinical admission notes recording a 21-year-old private classified as NYDN after 48 hours of heavy bombardment near Sanctuary Wood. Class Discussion: Why did the army introduce the clinical label NYDN instead of immediately using the term \"shell shock\"?"
                 },
@@ -41147,10 +41126,9 @@
       "enquiry": "How did the horrific physical environment of the trenches create widespread non-combat medical crises?",
       "banner_caption": "An exhausted horse team and regimental water cart bogged down in liquid Flanders mud during Passchendaele (11 August 1917), illustrating waterlogged conditions that caused trench foot and delayed evacuation.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
       "extra_videos": [],
-      "narrative_audio_pending": true,
       "prologue": "During the freezing winter of 1914–15, British infantrymen stood for days in flooded Flanders trenches while wet wool puttees choked blood flow to their feet. Long before shells struck, rotting limbs and swarming lice drained frontline strength faster than military doctors could treat the sick."
     },
     {
@@ -42479,7 +42457,7 @@
                 "citation": "RAMC Surgical Report on Wound Infections in Flanders (1916), The National Archives, Kew (WO 222).",
                 "provenance": "RAMC Surgical Report on Wound Infections in Flanders (1916), The National Archives, Kew (WO 222).",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_3_sB.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "From an RAMC Surgical Report on…",
                 "teacher_notes": {
                   "source_context": "Official RAMC surgical analysis explaining how manured Flanders soil and mud-caked uniform cloth seeded deep shrapnel wounds with anaerobic gas gangrene spores. Class Discussion: Why did pre-1914 aseptic theatre techniques fail to stop wounds arriving already infected with gas gangrene?"
                 },
@@ -42551,7 +42529,7 @@
                 "citation": "Report of RAMC Consulting Surgeons to the War Office Medical Department (1916).",
                 "provenance": "Report of RAMC Consulting Surgeons to the War Office Medical Department (1916).",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_3_sD.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "Report of RAMC Consulting Surgeo…",
                 "teacher_notes": {
                   "source_context": "Consulting surgeons reported to the War Office in 1916 that replacing soft cloth caps with Brodie steel helmets sharply cut fatal head injuries. Class Discussion: Why did hospitals actually see MORE surviving head-wound patients after the Brodie helmet was issued?"
                 },
@@ -43109,7 +43087,7 @@
       "enquiry": "How did industrialised weaponry and manured soil create terrifying new forms of wound trauma and infection?",
       "banner_caption": "John Singer Sargent’s Gassed (1919), depicting blinded mustard-gas casualties led by a medical orderly along wooden duckboards toward a Western Front dressing station in August 1918.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_sargent_gassed",
@@ -43136,7 +43114,6 @@
           "duration": "12 mins 30 secs"
         }
       ],
-      "narrative_audio_pending": true,
       "prologue": "Across the Western Front, high-explosive shells inflicted most British wounds, blasting jagged shrapnel and muddy uniform cloth deep into torn muscle. Worse still, heavily manured Flanders soil carried lethal bacteria that turned even minor cuts into deadly infections within hours."
     },
     {
@@ -44509,7 +44486,7 @@
                 "citation": "Captain J. C. Dunn, Medical Officer, 2nd Bn Royal Welch Fusiliers (1916), The War the Infantry Knew.",
                 "provenance": "Captain J. C. Dunn, Medical Officer, 2nd Bn Royal Welch Fusiliers (1916), The War the Infantry Knew.",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_4_sB.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "From the Diary of Captain J. C.…",
                 "teacher_notes": {
                   "source_context": "Captain J. C. Dunn describes running an RAP in a collapsed dugout 200 yards behind the line, focused on tourniquets, dressings, anti-tetanus serum, and morphine rather than surgery. Class Discussion: Why would attempting surgery inside an RAP actually have cost more lives than rapid triage?"
                 },
@@ -44581,7 +44558,7 @@
                 "citation": "Wartime nursing journal of a Surgical Sister at No. 10 Casualty Clearing Station, Third Ypres (August 1917).",
                 "provenance": "Wartime nursing journal of a Surgical Sister at No. 10 Casualty Clearing Station, Third Ypres (August 1917).",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_4_sD.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "Surgical Sister’s Triage & Opera…",
                 "teacher_notes": {
                   "source_context": "A QAIMNS Surgical Sister at Remy Siding CCS describes three-stream triage sorting urgent abdominal, chest, and compound-fracture wounds straight into warmed resuscitation wards and operating theatres. Class Discussion: Why were Casualty Clearing Stations expanded into major surgical centres by 1917 instead of acting merely as transit tents?"
                 },
@@ -44655,7 +44632,9 @@
                 "teacher_notes": {
                   "source_context": "Memoir of a FANY driver in Calais describing how women ambulance drivers overcame initial War Office resistance and drove heavy ambulances at night without headlights. Class Discussion: Why did the British military authorities change their minds and accept FANY motor ambulance convoys by 1916?"
                 },
-                "source_context": "Memoir of a FANY driver in Calais describing how women ambulance drivers overcame initial War Office resistance and drove heavy ambulances at night without headlights. Class Discussion: Why did the British military authorities change their minds and accept FANY motor ambulance convoys by 1916?"
+                "source_context": "Memoir of a FANY driver in Calais describing how women ambulance drivers overcame initial War Office resistance and drove heavy ambulances at night without headlights. Class Discussion: Why did the British military authorities change their minds and accept FANY motor ambulance convoys by 1916?",
+                "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_4_ep5_sD.mp3",
+                "studio_voice_label": "From a Memoir of a FANY Ambulanc…"
               }
             ],
             "inWorkbook": true,
@@ -45237,9 +45216,8 @@
       "enquiry": "How did the Chain of Evacuation move wounded soldiers from frontline trenches to hospitals?",
       "banner_caption": "Loading Stretcher Cases into a Motor Ambulance at Bertrancourt Casualty Clearing Station (6 April 1918, Official Photograph by H. A. Sanders): Motorised ambulance convoys linked forward dressing stations with railhead surgical hubs.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true,
       "prologue": "When a soldier fell in No Man's Land, unarmed battalion stretcher bearers crawled out through shell craters and wire with morphine and bandages. Moving wounded men alive from exposed frontline dugouts to distant operating tables tested British medical organisation to its limits."
     },
     {
@@ -46623,7 +46601,7 @@
                 "citation": "Dr Alexis Carrel & Dr Henry Dakin, Paper on Wound Treatment (1916), The Lancet / British Medical Journal.",
                 "provenance": "Dr Alexis Carrel & Dr Henry Dakin, Paper on Wound Treatment (1916), The Lancet / British Medical Journal.",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_5_sB.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "From a Paper by Dr Alexis Carrel…",
                 "teacher_notes": {
                   "source_context": "Carrel and Dakin explain why traditional carbolic acid failed in deep battlefield wounds and set out their two-stage debridement and continuous sodium hypochlorite irrigation method. Class Discussion: Why might a paper written by the inventors themselves need cross-checking against independent hospital records?"
                 },
@@ -47206,9 +47184,8 @@
       "enquiry": "How did pioneering surgical techniques and mechanical innovations conquer the crisis of compound fractures and wound sepsis?",
       "banner_caption": "A British surgical team operating beneath electric lighting inside the 34th (West Lancashire) Casualty Clearing Station on the Western Front, where prompt wound excision combated deadly gas gangrene.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "narrative_audio_pending": true,
       "prologue": "In 1914, clean peacetime operating rules collapsed in Flanders mud as carbolic washes burned flesh and stitched wounds trapped deadly soil bacteria inside. Faced with soaring losses from broken thighs and wound sepsis, frontline surgeons had to reinvent trauma care under shellfire."
     },
     {
@@ -48453,7 +48430,7 @@
                 "citation": "Captain Oswald H. Robertson, Report on Stored Blood Transfusions at Cambrai (BMJ, June 1918).",
                 "provenance": "Captain Oswald H. Robertson, Report on Stored Blood Transfusions at Cambrai (BMJ, June 1918).",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sC.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "From a Report by Captain Oswald…",
                 "teacher_notes": {
                   "source_context": "Captain Oswald Robertson’s June 1918 BMJ report detailing the first wartime blood depot at Cambrai (Nov 1917), storing 22 units of universal Group O blood in citrate-dextrose ice chests. Class Discussion: Why was collecting blood in advance before an offensive a turning point compared with direct donor-to-patient transfusions?"
                 },
@@ -48525,7 +48502,7 @@
                 "citation": "Major Harvey Cushing, From a Surgeon’s Journal: 1915–1918 (CCS No. 46, Mendinghem, August 1917).",
                 "provenance": "Major Harvey Cushing, From a Surgeon’s Journal: 1915–1918 (CCS No. 46, Mendinghem, August 1917).",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sD.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "From the Western Front War Diary…",
                 "teacher_notes": {
                   "source_context": "Major Harvey Cushing’s Passchendaele journal describes replacing rough surgical probing with electromagnets and local anaesthetic at CCS No. 46. Class Discussion: Why was local anaesthetic safer than general anaesthetic like chloroform or ether when operating on a damaged brain?"
                 },
@@ -48597,7 +48574,7 @@
                 "citation": "Sir Harold Gillies, Plastic Surgery of the Face (Oxford University Press, 1920).",
                 "provenance": "Sir Harold Gillies, Plastic Surgery of the Face (Oxford University Press, 1920).",
                 "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sE.mp3",
-                "studio_voice_label": "Studio Historian",
+                "studio_voice_label": "From an Account by Sir Harold Gi…",
                 "teacher_notes": {
                   "source_context": "Sir Harold Gillies describes opening Queen’s Hospital, Sidcup in 1917 and pioneering the tubed pedicle skin graft to rebuild faces shattered by bullets, shrapnel, and gas. Class Discussion: Why did facial reconstruction require surgeons, dentists, and artists working together rather than a single surgeon operating alone?"
                 },
@@ -49182,8 +49159,7 @@
       "enquiry": "How did Western Front casualties drive lifesaving breakthroughs in blood storage and specialist surgery?",
       "banner_caption": "John Hodgson Lobley’s painting The Commercial Class (1918), showing wounded servicemen undergoing facial plastic reconstruction under Harold Gillies at the Queen’s Hospital, Sidcup while retraining for civilian employment.",
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_6_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
-      "narrative_audio_pending": true,
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "prologue": "In 1914, Western Front medics could only attempt emergency blood transfusions using direct tubes beside the wounded man before blood clotted inside glass. As shattered skulls, severed faces, and fatal shock mounted, wartime surgery faced an urgent race to preserve blood and rebuild broken bodies."
     }
   ],

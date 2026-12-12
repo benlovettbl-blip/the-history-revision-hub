@@ -711,6 +711,51 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  age_of_revolutions: {
+    l1_fall_of_old_regime: {
+      cardImage: "/images/age_of_revolutions/l01_b1_awakening_third_estate_1789.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/age_of_revolutions/l01_b5_womens_march_versailles_1789.jpg",
+      cameoAlt: "Parisian market women armed with pikes dragging artillery along the road to Versailles on 5 October 1789 (BnF / Wikimedia, Public Domain)",
+    },
+    l2_liberty_equality_or_terror: {
+      cardImage: "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/age_of_revolutions/ki_olympe_de_gouges.jpg",
+      cameoAlt: "Olympe de Gouges (1748–1793), French playwright and author of the 1791 Declaration of the Rights of Woman",
+    },
+    l3_napoleon_bonaparte: {
+      cardImage: "/images/age_of_revolutions/l03_b1_coronation_napoleon_david.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/age_of_revolutions/l03_b3_goya_third_of_may_1808.jpg",
+      cameoAlt: "Francisco de Goya, The Third of May 1808 in Madrid (1814, Museo del Prado, Public Domain)",
+    },
+    l4_revolution_abroad_reform_home: {
+      cardImage: "/images/age_of_revolutions/l04_b1_delacroix_liberty_1830.jpg",
+      cardPosition: "center 30%",
+      heroCameo: "/images/age_of_revolutions/ki_mary_wollstonecraft.jpg",
+      cameoAlt: "Mary Wollstonecraft (1759–1797), British philosopher and author of A Vindication of the Rights of Woman (1792)",
+    },
+    l5_petitions_to_deeds_not_words: {
+      cardImage: "/images/age_of_revolutions/l05_banner_womens_sunday_1908.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/age_of_revolutions/ki_sophia_duleep_singh.jpg",
+      cameoAlt: "Princess Sophia Duleep Singh (1876–1948), Indian suffragette and Women’s Tax Resistance League campaigner",
+    },
+    l6_militancy_martyrdom_backlash: {
+      cardImage: "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/age_of_revolutions/l06_b4_davison_funeral_1913.jpg",
+      cameoAlt: "Six thousand women marching through London in the funeral procession of Emily Wilding Davison, 14 June 1913 (Library of Congress, Public Domain)",
+    },
+    l7_war_1918_and_equal_vote: {
+      cardImage: "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
+      cardPosition: "center 35%",
+      heroCameo: "/images/age_of_revolutions/ki_sylvia_pankhurst.jpg",
+      cameoAlt: "Sylvia Pankhurst (1882–1960), East London working-class suffrage organiser and campaigner for full adult equality",
+    },
+  },
+
   first_british_empire: {
     lesson_1: {
       cardImage: "/images/ks3_fbe/fbe_l1_card_clive_mir_jafar_plassey_hayman.jpg",
@@ -946,6 +991,44 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
       heroCameo: "/images/aqa_power_people/l14_b4_betty_boothroyd.jpg",
       cameoAlt: "Betty Boothroyd (1929–2023), who made history in 1992 as the first female Speaker of the House of Commons after more than 700 years of men holding the chair (UK Parliament / CC BY 3.0)",
+    },
+  },
+
+  us_civil_rights: {
+    l1_jim_crow_brown_till: {
+      cardImage: "/images/usa/kt1/usa_l01_b1_colored_water_cooler_oklahoma_1939.jpg",
+      heroCameo: "/units/usa/assets/sources/portraits/thurgood_marshall.jpg",
+      cameoAlt: "Thurgood Marshall (1908–1993), NAACP Chief Counsel who won Brown v. Board of Education in 1954",
+    },
+    l2_montgomery_little_rock: {
+      cardImage: "/units/usa/assets/sources/rosa-parks-bus-1956.jpg",
+      heroCameo: "/units/usa/assets/sources/portraits/rosa_parks.jpg",
+      cameoAlt: "Rosa Parks (1913–2005), Montgomery NAACP branch secretary whose December 1955 stand launched the 381-day bus boycott",
+    },
+    l3_sit_ins_freedom_rides: {
+      cardImage: "/images/usa/kt2/usa_l2_1_s0_durham_woolworth_sitin_1960.jpg",
+      heroCameo: "/images/usa/kt2/usa_l2_1_b1_ella_baker_sncc.jpg",
+      cameoAlt: "Ella Baker (1903–1986), veteran organiser who mentored students in founding SNCC in April 1960",
+    },
+    l4_birmingham_march_washington: {
+      cardImage: "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
+      heroCameo: "/units/usa/assets/sources/portraits/mlk.jpg",
+      cameoAlt: "Dr Martin Luther King Jr. (1929–1968), champion of non-violent direct action at Birmingham and the March on Washington",
+    },
+    l5_selma_voting_rights: {
+      cardImage: "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
+      heroCameo: "/images/usa/kt2/usa_l2_1_cameo_john_lewis_1964.jpg",
+      cameoAlt: "John Lewis (1940–2020), SNCC chairman who led voting-rights marchers across Selma’s Edmund Pettus Bridge on Bloody Sunday",
+    },
+    l6_malcolm_x_black_power: {
+      cardImage: "/images/usa/kt2/usa_l2_4_b1_chicago_west_side_housing_nara.jpg",
+      heroCameo: "/units/usa/assets/sources/portraits/malcolm_x.jpg",
+      cameoAlt: "Malcolm X (1925–1965), leading voice for Black pride, self-defence, and human rights",
+    },
+    l7_global_protest_bristol_mexico: {
+      cardImage: "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
+      heroCameo: "/images/post_war_britain/claudia_jones_portrait.jpg",
+      cameoAlt: "Claudia Jones (1915–1964), founder of London’s West Indian Gazette and the 1959 Caribbean Carnival",
     },
   },
 

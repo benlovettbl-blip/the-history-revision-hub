@@ -1,0 +1,464 @@
+{
+  "l1_collapse_of_democracy_sA": {
+    "dur": 25.38,
+    "sentences": [
+      [
+        0.08,
+        5.5
+      ],
+      [
+        6.38,
+        8.34
+      ],
+      [
+        9.16,
+        11.23
+      ],
+      [
+        12.09,
+        14.24
+      ],
+      [
+        15.37,
+        25.03
+      ]
+    ]
+  },
+  "l1_collapse_of_democracy_sB": {
+    "dur": 25.87,
+    "sentences": [
+      [
+        0.25,
+        6.69
+      ],
+      [
+        7.62,
+        11.84
+      ],
+      [
+        12.62,
+        19.08
+      ],
+      [
+        20.07,
+        25.59
+      ]
+    ]
+  },
+  "l1_collapse_of_democracy_sC": {
+    "dur": 15.13,
+    "sentences": [
+      [
+        0.08,
+        14.84
+      ]
+    ]
+  },
+  "l1_collapse_of_democracy_sD": {
+    "dur": 15.02,
+    "sentences": [
+      [
+        0.08,
+        14.72
+      ]
+    ]
+  },
+  "l1_collapse_of_democracy_sE": {
+    "dur": 38.54,
+    "sentences": [
+      [
+        0.08,
+        10.75
+      ],
+      [
+        11.19,
+        14.99
+      ],
+      [
+        15.76,
+        22.07
+      ],
+      [
+        22.84,
+        27.22
+      ],
+      [
+        28.03,
+        38.22
+      ]
+    ]
+  },
+  "l2_appeasement_road_to_war_sA": {
+    "dur": 24.09,
+    "sentences": [
+      [
+        0.08,
+        5.6
+      ],
+      [
+        6.36,
+        9.87
+      ],
+      [
+        10.67,
+        15.61
+      ],
+      [
+        16.39,
+        19.54
+      ],
+      [
+        20.29,
+        21.4
+      ],
+      [
+        22.12,
+        23.78
+      ]
+    ]
+  },
+  "l2_appeasement_road_to_war_sB": {
+    "dur": 16.04,
+    "sentences": [
+      [
+        0.08,
+        15.73
+      ]
+    ]
+  },
+  "l2_appeasement_road_to_war_sC": {
+    "dur": 25.97,
+    "sentences": [
+      [
+        0.23,
+        16.06
+      ],
+      [
+        16.92,
+        19.23
+      ],
+      [
+        19.94,
+        22.24
+      ],
+      [
+        23.06,
+        25.58
+      ]
+    ]
+  },
+  "l2_appeasement_road_to_war_sD": {
+    "dur": 14.46,
+    "sentences": [
+      [
+        0.08,
+        14.14
+      ]
+    ]
+  },
+  "l2_appeasement_road_to_war_sE": {
+    "dur": 13.94,
+    "sentences": [
+      [
+        0.08,
+        13.62
+      ]
+    ]
+  },
+  "l3_1940_survival_and_blitz_sA": {
+    "dur": 21.51,
+    "sentences": [
+      [
+        0.22,
+        3.67
+      ],
+      [
+        4.36,
+        16.9
+      ],
+      [
+        17.89,
+        21.16
+      ]
+    ]
+  },
+  "l3_1940_survival_and_blitz_sB": {
+    "dur": 15.38,
+    "sentences": [
+      [
+        0.18,
+        15.05
+      ]
+    ]
+  },
+  "l3_1940_survival_and_blitz_sC": {
+    "dur": 14.17,
+    "sentences": [
+      [
+        0.08,
+        13.86
+      ]
+    ]
+  },
+  "l3_1940_survival_and_blitz_sD": {
+    "dur": 29.9,
+    "sentences": [
+      [
+        0.08,
+        6.43
+      ],
+      [
+        7.01,
+        11.76
+      ],
+      [
+        12.66,
+        19.81
+      ],
+      [
+        20.9,
+        26.05
+      ],
+      [
+        27,
+        29.53
+      ]
+    ]
+  },
+  "l3_1940_survival_and_blitz_sE": {
+    "dur": 13.11,
+    "sentences": [
+      [
+        0.08,
+        12.78
+      ]
+    ]
+  },
+  "l4_global_turning_points_sA": {
+    "dur": 22.42,
+    "sentences": [
+      [
+        0.08,
+        7.34
+      ],
+      [
+        8.57,
+        13.45
+      ],
+      [
+        14.6,
+        21.84
+      ]
+    ]
+  },
+  "l4_global_turning_points_sB": {
+    "dur": 17.29,
+    "sentences": [
+      [
+        0.08,
+        17
+      ]
+    ]
+  },
+  "l4_global_turning_points_sC": {
+    "dur": 25.54,
+    "sentences": [
+      [
+        0.28,
+        8.45
+      ],
+      [
+        9.7,
+        16.44
+      ],
+      [
+        17.88,
+        25.23
+      ]
+    ]
+  },
+  "l4_global_turning_points_sD": {
+    "dur": 13.39,
+    "sentences": [
+      [
+        0.27,
+        13.09
+      ]
+    ]
+  },
+  "l4_global_turning_points_sE": {
+    "dur": 24.44,
+    "sentences": [
+      [
+        0.08,
+        9.36
+      ],
+      [
+        10.62,
+        18.56
+      ],
+      [
+        19.73,
+        24.01
+      ]
+    ]
+  },
+  "l5_empire_commonwealth_victory_sA": {
+    "dur": 28.61,
+    "sentences": [
+      [
+        0.31,
+        10.55
+      ],
+      [
+        12.31,
+        21.14
+      ],
+      [
+        22.64,
+        27.84
+      ]
+    ]
+  },
+  "l5_empire_commonwealth_victory_sB": {
+    "dur": 20.81,
+    "sentences": [
+      [
+        0.08,
+        6.66
+      ],
+      [
+        7.7,
+        16.05
+      ],
+      [
+        17.05,
+        20.25
+      ]
+    ]
+  },
+  "l5_empire_commonwealth_victory_sC": {
+    "dur": 13.87,
+    "sentences": [
+      [
+        0.08,
+        13.54
+      ]
+    ]
+  },
+  "l5_empire_commonwealth_victory_sD": {
+    "dur": 25.21,
+    "sentences": [
+      [
+        0.08,
+        5.65
+      ],
+      [
+        6.44,
+        16.82
+      ],
+      [
+        17.73,
+        24.89
+      ]
+    ]
+  },
+  "l5_empire_commonwealth_victory_sE": {
+    "dur": 30.65,
+    "sentences": [
+      [
+        0.08,
+        4.08
+      ],
+      [
+        5.02,
+        16.43
+      ],
+      [
+        17.27,
+        30.32
+      ]
+    ]
+  },
+  "l6_pacific_atomic_aftermath_sA": {
+    "dur": 16.67,
+    "sentences": [
+      [
+        0.08,
+        11.75
+      ],
+      [
+        12.51,
+        16.36
+      ]
+    ]
+  },
+  "l6_pacific_atomic_aftermath_sB": {
+    "dur": 24.1,
+    "sentences": [
+      [
+        0.08,
+        12.85
+      ],
+      [
+        13.31,
+        18.3
+      ],
+      [
+        19.14,
+        23.74
+      ]
+    ]
+  },
+  "l6_pacific_atomic_aftermath_sC": {
+    "dur": 29.33,
+    "sentences": [
+      [
+        0.08,
+        6.6
+      ],
+      [
+        7.92,
+        14.78
+      ],
+      [
+        16.27,
+        28.58
+      ]
+    ]
+  },
+  "l6_pacific_atomic_aftermath_sD": {
+    "dur": 17.32,
+    "sentences": [
+      [
+        0.23,
+        17.03
+      ]
+    ]
+  },
+  "l6_pacific_atomic_aftermath_sE": {
+    "dur": 25.52,
+    "sentences": [
+      [
+        0.21,
+        4.29
+      ],
+      [
+        4.91,
+        10.01
+      ],
+      [
+        11.26,
+        17.08
+      ],
+      [
+        17.93,
+        21.53
+      ],
+      [
+        22.46,
+        25.16
+      ]
+    ]
+  }
+}

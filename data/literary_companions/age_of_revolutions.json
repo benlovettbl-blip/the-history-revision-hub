@@ -1,0 +1,712 @@
+[
+  {
+    "lesson_index": 0,
+    "lesson_id": "l1_fall_of_old_regime",
+    "lesson_label": "Enquiry 1",
+    "short_tab_title": "1. Road to Versailles",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Revolutionary Paris (1789)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Bread, Pikes & the Road to Versailles: Reine Audu’s Rainy March (1789)",
+    "author": "HistoryStep · Grounded in October 1789 Paris Châtelet Depositions",
+    "provenance_note": "Original historical narrative grounded in eyewitness court records of the Châtelet inquiry (1789–1790) into market women Louise-Reine Audu and the 5 October march.",
+    "author_context": "By early October 1789, the Bastille fortress had already fallen, yet bread ovens across Paris still ran empty. Hungry market women decided that distant royal promises meant nothing—King Louis XVI had to be brought face to face with ordinary citizens.",
+    "cover_image": "/images/age_of_revolutions/l01_b5_womens_march_versailles_1789.jpg",
+    "cover_caption": "Contemporary French hand-coloured etching showing Paris market women striding with pikes and hauling brass cannon toward Versailles on 5 October 1789.",
+    "vocabVault": [
+      {
+        "term": "Les Halles",
+        "pronunciation": "lay AHL",
+        "def": "Paris’s central open-air food market, where tough fruit-sellers and fishwives traded daily news alongside bread prices."
+      },
+      {
+        "term": "Reine Audu",
+        "pronunciation": "ren oh-DOO",
+        "def": "Paris market fruit-seller recorded in 1789 witness testimonies helping lead armed women along the muddy road to Versailles."
+      },
+      {
+        "term": "Versailles",
+        "pronunciation": "vair-SYE",
+        "def": "The vast golden royal palace twelve miles outside Paris where King Louis XVI lived surrounded by courtiers and guards."
+      },
+      {
+        "term": "The Baker",
+        "def": "Crowds’ sharp nickname for Louis XVI, insisting the king himself was responsible for keeping loaves affordable."
+      }
+    ],
+    "extract": "At dawn on 5 October 1789, cold autumn rain drummed across Paris’s great market at Les Halles. Once again, bakers’ wooden shutters stayed bolted while mothers queued with shrinking coins. Fruit-seller Reine Audu dropped her basket, seized a wooden staff, and joined a rising beat of kettledrums.\n\nWithin hours, nearly seven thousand market women, laundresses, and needlewomen poured westward from City Hall. Some shouldered iron pikes; others gripped thick hemp ropes to drag heavy brass cannon through ankle-deep mud. Every mile along the twelve-mile road toward Versailles, soaked skirts grew heavier, yet nobody turned back. When tired marchers paused beside roadside inns, Audu kept the column moving with cries for bread.\n\nOutside the gilded palace gates that evening, drenched women faced confused royal bodyguards until King Louis XVI agreed to sign grain decrees and food orders. Still, the crowd refused to leave empty-handed. After tense clashes at dawn on 6 October, the royal family stepped into a waiting carriage.\n\nWalking triumphantly ahead of the royal coach, soaked market women lifted fresh loaves high upon iron bayonets. Together they sang out: \"We bring you the baker, the baker’s wife, and the baker’s little boy!\" From that rainy morning onward, French monarchs lived under watch inside Paris itself.",
+    "parent_discussion": [
+      {
+        "question": "Why did Reine Audu and thousands of market women gather at City Hall before marching in heavy rain on 5 October 1789?",
+        "answer": "Paris bakers’ shutters stayed bolted while bread stayed too costly for working mothers, turning daily hunger into organised street protest."
+      },
+      {
+        "question": "What weapons and equipment did ordinary women bring on the twelve-mile trek to Versailles?",
+        "answer": "They marched behind beating kettledrums carrying wooden staffs, iron pikes, and heavy brass cannon hauled through mud with hemp ropes."
+      },
+      {
+        "question": "Why did crowds sing that they were bringing back 'the baker, the baker’s wife, and the baker’s little boy' on 6 October?",
+        "answer": "Forcing the royal family out of isolated Versailles and back into Paris meant ordinary citizens could watch the king closely whenever food or reform stalled."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Where did fruit-seller Reine Audu and other hungry mothers first start gathering at dawn on 5 October 1789?",
+        "options": [
+          "Inside Notre-Dame Cathedral",
+          "At Paris’s central food market at Les Halles",
+          "Outside Waterloo farmhouse gates",
+          "Along the docks of Calais"
+        ],
+        "correctIndex": 1,
+        "feedback": "Exact match — Paris’s market stalls at Les Halles sparked the march once bakers’ shutters stayed closed."
+      },
+      {
+        "question": "Roughly how far did the seven thousand women trudge through autumn mud to reach Louis XVI’s palace?",
+        "options": [
+          "Two miles",
+          "Twelve miles",
+          "Fifty miles",
+          "Two hundred miles"
+        ],
+        "correctIndex": 1,
+        "feedback": "Yes — they marched twelve rain-soaked miles westward from Paris to Versailles, pulling heavy brass cannon by rope."
+      },
+      {
+        "question": "What lasting political shift did bringing the royal family back to Paris achieve on 6 October?",
+        "options": [
+          "It crowned Napoleon inside Versailles",
+          "It doubled wheat prices across Normandy",
+          "It ended royal isolation and kept Louis XVI under Paris’s close watch",
+          "It closed every market across France"
+        ],
+        "correctIndex": 2,
+        "feedback": "Spot on. From that morning onward, French kings governed directly beneath the watchful eyes of Paris’s streets."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Who marched twelve muddy miles to Versailles on 5 October 1789, and why did they sing about 'the baker' on the walk home?",
+      "answer": "Seven thousand Paris market women led by organisers like Reine Audu marched with pikes and cannon to bring Louis XVI ('the baker') inside Paris so he could no longer ignore hungry families."
+    },
+    "hinge_question": "Why did marching on Versailles achieve in two days what polite petitions had failed to win for months?",
+    "questions": [
+      "What daily crisis sparked the march at Les Halles on 5 October 1789?",
+      "How did market women move heavy brass cannon along the muddy road?",
+      "Why did forcing Louis XVI into Paris change royal power forever?"
+    ],
+    "audio_file": "/audio/reading/age_of_revolutions/r0.mp3",
+    "studio_audio": "/audio/reading/age_of_revolutions/r0.mp3",
+    "studio_voice_label": "British Female Historian · Storied History"
+  },
+  {
+    "lesson_index": 1,
+    "lesson_id": "l2_liberty_equality_or_terror",
+    "lesson_label": "Enquiry 2",
+    "short_tab_title": "2. Dickens: Two Cities",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "verbatim_literature",
+    "source_type": "verbatim_literature",
+    "source_type_label": "Classic Historical Novel · Public Domain (1859)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "Rumble of the Tumbrils: Charles Dickens’s A Tale of Two Cities (1859)",
+    "author": "Charles Dickens (1812–1870) · Public-Domain Excerpt",
+    "provenance_note": "Public-domain excerpt drawn verbatim (using short clause splits from Dickens’s original 1859 Book I Chapter 1 and Book III Chapter 15) depicting Revolutionary Paris during the 1793–1794 Reign of Terror.",
+    "author_context": "Writing sixty-five years after the Reign of Terror, Victorian novelist Charles Dickens studied Thomas Carlyle’s histories of the French Revolution closely. He captured how a movement born with bright ideals of liberty sank into daily carts rolling through crowded streets toward the guillotine.",
+    "cover_image": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
+    "cover_caption": "Jacques-Louis David’s 1793 painting The Death of Marat (Brussels), created weeks before mass trials swept Revolutionary Paris into the Terror.",
+    "vocabVault": [
+      {
+        "term": "Tumbril",
+        "pronunciation": "TUM-bril",
+        "def": "An open two-wheeled wooden farm cart used during the Terror to carry prisoners through Paris streets to the scaffold."
+      },
+      {
+        "term": "Guillotine",
+        "pronunciation": "GIL-uh-teen",
+        "def": "The tall timber frame with a heavy diagonal iron blade adopted in 1792 as France’s standard execution machine."
+      },
+      {
+        "term": "Epoch",
+        "pronunciation": "EE-pok",
+        "def": "A distinct period of history marked by sweeping upheaval or new ideas."
+      },
+      {
+        "term": "Scaffold",
+        "def": "A raised wooden platform built in public squares where revolutionary executions took place before huge crowds."
+      }
+    ],
+    "extract": "In 1859, Charles Dickens opened his famous novel about 1790s Paris with stark contrasts: \"It was the best of times, it was the worst of times. It was the age of wisdom, it was the age of foolishness. It was the epoch of belief, it was the epoch of incredulity. It was the season of Light, it was the season of Darkness.\"\n\nLater, as 1793 and 1794 brought the Reign of Terror, Dickens showed ordinary citizens watching prison carts rumble past doorways every afternoon:\n\n\"Along the Paris streets, the death-carts rumble, hollow and harsh. Six tumbrils carry the day’s wine to La Guillotine.\"\n\nHe then warned readers how centuries of earlier royal greed and poverty had fuelled that violent fury:\n\n\"Six tumbrils roll along the streets. Change these back again to what they were, thou powerful enchanter, Time. They shall be seen to be the carriages of absolute monarchs, and the equipages of feudal nobles. They shall be the churches that are dens of thieves, and the huts of millions of starving peasants!\"\n\nDickens’s sharp warning leaves us with 1794’s deepest puzzle: how did a revolution promising freedom build both slave emancipation and deadly fear side by side?",
+    "parent_discussion": [
+      {
+        "question": "Why did Charles Dickens open his story with opposite pairs like 'season of Light' and 'season of Darkness'?",
+        "answer": "To capture how the French Revolution sparked inspiring hopes of equality and human rights while sinking simultaneously into fear and bloodshed."
+      },
+      {
+        "question": "What grim sound echoed along Paris streets every afternoon in Dickens’s second passage?",
+        "answer": "The hollow, harsh rumble of six wooden tumbrils rolling through the city carrying condemned prisoners to the guillotine."
+      },
+      {
+        "question": "In Dickens’s metaphor, what past abuses had turned into those six death-carts over time?",
+        "answer": "He wrote that absolute monarchs’ carriages, greedy feudal nobles, corrupt churches, and millions of starving peasants’ huts had all bred the violent explosion."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "According to Dickens’s opening paragraph from 1859, how did the same historical moment look to people living through it?",
+        "options": [
+          "Calm, peaceful, and completely predictable",
+          "Full of clashing opposites—light and darkness, hope and despair",
+          "Quiet except for distant sea battles",
+          "Exactly like Victorian London factories"
+        ],
+        "correctIndex": 1,
+        "feedback": "Spot on — Dickens’s famous opening pairs light and darkness, wisdom and foolishness, to show a world torn in two."
+      },
+      {
+        "question": "How many open wooden death-carts does Dickens count rolling past Paris streets toward La Guillotine?",
+        "options": [
+          "Two carts",
+          "Six tumbrils",
+          "Forty carriages",
+          "One gold coach"
+        ],
+        "correctIndex": 1,
+        "feedback": "Correct! 'Six tumbrils roll along the streets'—Dickens calls their harsh rattle the daily wine feeding the blade."
+      },
+      {
+        "question": "Why does Dickens tell Time to trace those carts back to palaces, nobles’ coaches, and starving huts?",
+        "options": [
+          "To show the Terror grew out of centuries of old injustice and peasant hunger",
+          "To prove the peasants loved paying taxes",
+          "To praise wooden cart builders",
+          "To argue no king ever ruled France"
+        ],
+        "correctIndex": 0,
+        "feedback": "Well noticed! Dickens saw both the horror of the scaffold and the deep old cruelty that had helped spark it."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did Charles Dickens compare the six tumbrils rolling toward the guillotine to old royal coaches and starving huts?",
+      "answer": "He meant the violent Terror of 1793–1794 did not appear from nowhere—it grew from years of royal greed, feudal injustice, and starving peasant villages."
+    },
+    "hinge_question": "Does explaining why the Terror happened forgive its bloodshed, or help us see the cost of ignoring injustice?",
+    "questions": [
+      "How does Dickens’s rhythm make both hope and fear feel real side by side?",
+      "What words make the tumbrils sound menacing as they pass Paris shops?",
+      "What old injustices does Dickens blame inside his closing paragraph?"
+    ],
+    "audio_file": "/audio/reading/age_of_revolutions/r1.mp3",
+    "studio_audio": "/audio/reading/age_of_revolutions/r1.mp3",
+    "studio_voice_label": "British Male Historian · Classic Literature"
+  },
+  {
+    "lesson_index": 2,
+    "lesson_id": "l3_napoleon_bonaparte",
+    "lesson_label": "Enquiry 3",
+    "short_tab_title": "3. Moscow Winter 1812",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Soldier’s Winter Memoir · Adapted Primary Record (1812)",
+    "is_primary": false,
+    "is_adapted": true,
+    "book_title": "Frozen Tears on the Moscow Road: Sergeant Bourgogne’s Retreat (1812)",
+    "author": "Sergeant Adrien Bourgogne (1785–1867) · Adapted for KS3",
+    "provenance_note": "Adapted for Year 8/9 oral readability from Grenadier Sergeant Adrien Bourgogne’s eyewitness Memoirs of 1812–1813 recorded from his notebooks of the Grande Armée’s Moscow retreat.",
+    "author_context": "In June 1812, Emperor Napoleon marched over 600,000 troops across Russia expecting a swift victory. Instead, Russian forces burned crops, emptied villages, and left burning Moscow behind him—forcing his army into a deadly winter retreat.",
+    "cover_image": "/images/age_of_revolutions/l03_b4_retreat_from_moscow_1812.jpg",
+    "cover_caption": "Nineteenth-century painting depicting Napoleon’s frostbitten Grande Armée trudging through snow during the disastrous winter retreat from Moscow in late 1812.",
+    "vocabVault": [
+      {
+        "term": "Grande Armée",
+        "pronunciation": "grahnd ahr-MAY",
+        "def": "Napoleon’s vast multinational army of over 600,000 soldiers drawn from France and allied European states in 1812."
+      },
+      {
+        "term": "Cossacks",
+        "pronunciation": "KOSS-aks",
+        "def": "Swift, fierce Russian cavalry horsemen armed with lances who raided straggling French columns in the snow."
+      },
+      {
+        "term": "Scorched Earth",
+        "def": "A military strategy of burning grain, farms, and barns while retreating so an invading army finds no food or shelter."
+      },
+      {
+        "term": "Knapsack",
+        "def": "A heavy canvas or fur-lined backpack soldiers carried to hold spare boots, powder, and any scraps of ration."
+      }
+    ],
+    "extract": "In November 1812, Sergeant Adrien Bourgogne trudged west through knee-deep snow along the ruined road out of Moscow. Back in June, over 600,000 soldiers of Napoleon’s Grande Armée had crossed into Russia singing marching tunes. Now, burned empty villages gave zero food or roof.\n\n\"Each morning grew colder than the last,\" Bourgogne later recalled from his notebooks. \"The wind howled across white plains where not one cottage wall stood intact. Our breath froze in ragged icicles along our beards, and tears actually turned to solid ice upon our cheeks before hitting the wool collars.\"\n\nBy dusk, starving horses slipped down frozen hills and died in their traces. Soldiers hacked pieces of tough horseflesh with pocketknives, roasting them on iron ramrods over smouldering broken wagon wheels. Because Russian scorched earth left no oats or hay, hungry cavalrymen walked on blistered feet beside infantry boys wrapped in looted curtains and horse blankets.\n\nAll day long, distant Cossack horsemen watched silently from dark pine trees, waiting with lowered lances for anyone who dropped behind. When Sergeant Bourgogne staggered across the frozen Niemen border weeks later, barely one in ten fighting soldiers still held his musket. A single Russian winter had broken Europe’s mightiest general.",
+    "parent_discussion": [
+      {
+        "question": "How did Russian scorched-earth tactics make Napoleon’s march back from Moscow unbearable even before heavy fighting?",
+        "answer": "Retreating Russian forces burned villages and left zero food, oats, or warm roofs along the road—starving both men and horses."
+      },
+      {
+        "question": "What startling physical details did Sergeant Bourgogne remember about the November cold?",
+        "answer": "Soldiers’ breath froze into icicles on their beards, tears froze onto their cheeks, and freezing men wrapped themselves in looted curtains and horse blankets."
+      },
+      {
+        "question": "Why was crossing back over the Niemen river a bitter turning point for Napoleon’s empire?",
+        "answer": "Barely one in ten fighting soldiers came out armed, shattering the invincible army Napoleon needed to hold Europe."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Roughly how many troops had entered Russia in June 1812 before the disastrous winter retreat?",
+        "options": [
+          "About 60,000 sailors",
+          "Over 600,000 soldiers",
+          "Exactly 12,000 guards",
+          "Three million volunteers"
+        ],
+        "correctIndex": 1,
+        "feedback": "Correct! Over 600,000 troops marched into Russia—making the November collapse one of history’s greatest disasters."
+      },
+      {
+        "question": "What did starving soldiers in Sergeant Bourgogne’s column cook over broken wagon wheels when rations ran dry?",
+        "options": [
+          "Loaves bought in Russian bakeries",
+          "Fresh oats from roadside barns",
+          "Pieces of dead horseflesh roasted on iron ramrods",
+          "Salted fish from naval ships"
+        ],
+        "correctIndex": 2,
+        "feedback": "True to his memoir — with towns and grain burned, men hacked meat from fallen horses and roasted it over shattered wagons."
+      },
+      {
+        "question": "Who shadowed the struggling French column from the pine trees during the day?",
+        "options": [
+          "British naval marines",
+          "Prussian tax clerks",
+          "Cossack cavalry horsemen with lowered lances",
+          "Paris market women"
+        ],
+        "correctIndex": 2,
+        "feedback": "Spot on. Swift Russian Cossacks waited in the woods to pick off stragglers who fell behind."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What did Sergeant Adrien Bourgogne’s November 1812 memoir reveal about why Napoleon lost his Grande Armée?",
+      "answer": "Burned villages left zero shelter or horse feed, freezing cold turned tears to ice on cheeks, and Cossack raids left barely one in ten fighting soldiers armed by the border."
+    },
+    "hinge_question": "Why does reading one ordinary sergeant’s diary reveal a side of Napoleon’s rule that grand coronation oil paintings hide?",
+    "questions": [
+      "What sensory details make the November cold feel real when read aloud?",
+      "Why did starving horses doom cavalry as badly as infantry?",
+      "How did distance and supply failure defeat Napoleon in 1812?"
+    ],
+    "audio_file": "/audio/reading/age_of_revolutions/r2.mp3",
+    "studio_audio": "/audio/reading/age_of_revolutions/r2.mp3",
+    "studio_voice_label": "British Male Historian · Soldier’s Memoir"
+  },
+  {
+    "lesson_index": 3,
+    "lesson_id": "l4_revolution_abroad_reform_home",
+    "lesson_label": "Enquiry 4",
+    "short_tab_title": "4. Shelley’s Peterloo",
+    "literary_mode": "verbatim_literature",
+    "provenance_tier": "verbatim_literature",
+    "source_type": "verbatim_literature",
+    "source_type_label": "Classic Protest Poetry · Public Domain (1819)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "“Ye Are Many—They Are Few”: Percy Bysshe Shelley’s Peterloo Verse (1819)",
+    "author": "Percy Bysshe Shelley (1792–1822) · Public-Domain Poem",
+    "provenance_note": "Authentic public-domain stanzas from Percy Bysshe Shelley’s The Masque of Anarchy (written in September 1819 in response to the Peterloo Massacre and published in 1832).",
+    "author_context": "Shocked by news from Manchester in August 1819—when armed cavalry slashed peaceful marchers demanding votes—poet Percy Bysshe Shelley (husband of Mary Shelley and son-in-law of pioneer feminist Mary Wollstonecraft) wrote ninety-one fiery stanzas urging workers to stay brave yet peaceful.",
+    "cover_image": "/images/age_of_revolutions/l04_b3_peterloo_cruikshank_1819.jpg",
+    "cover_caption": "George Cruikshank’s 1819 etching showing cavalry charges into unarmed families and Manchester Female Reformers at St Peter’s Field (Peterloo).",
+    "vocabVault": [
+      {
+        "term": "Peterloo Massacre",
+        "def": "The 16 August 1819 charge by cavalry against sixty thousand peaceful parliamentary reform marchers in Manchester, killing eighteen."
+      },
+      {
+        "term": "Percy Bysshe Shelley",
+        "pronunciation": "PUR-see bish SHEL-ee",
+        "def": "Romantic poet and radical thinker who wrote The Masque of Anarchy in 1819 and married writer Mary Shelley."
+      },
+      {
+        "term": "Anarchy",
+        "pronunciation": "AN-uh-kee",
+        "def": "Chaotic lawlessness—Shelley mocked brutal rulers who feared protesters yet unleashed cavalry sabres themselves."
+      },
+      {
+        "term": "Resolute",
+        "pronunciation": "REZ-uh-loot",
+        "def": "Firm, determined, and steady without flinching even when armed soldiers approach."
+      }
+    ],
+    "extract": "In September 1819, news reached poet Percy Bysshe Shelley that cavalry had charged sixty thousand unarmed protesters in Manchester, killing eighteen citizens. Fury turned straight into verse. Publishers feared jail and hid these bold stanzas until 1832, yet British Chartist workers later chanted them by heart:\n\n<div class=\"reading-stanza\">What is Freedom?—ye can tell<br>That which slavery is, too well—<br>For its very name has grown<br>To an echo of your own.</div>\n\n<div class=\"reading-stanza\">Stand ye calm and resolute,<br>Like a forest close and mute,<br>With folded arms and looks which are<br>Weapons of unvanquished war.</div>\n\n<div class=\"reading-stanza\">And if then the tyrants dare,<br>Let them ride among you there,<br>Slash, and stab, and maim, and hew,<br>What they like, that let them do.</div>\n\n<div class=\"reading-stanza\">With folded arms and steady eyes,<br>And little fear, and less surprise,<br>Look upon them as they slay<br>Till their rage has died away.</div>\n\n<div class=\"reading-stanza\">Rise like Lions after slumber<br>In unvanquishable number—<br>Shake your chains to earth like dew<br>Which in sleep had fallen on you—<br>Ye are many—they are few.</div>\n\nUnlike Paris barricade fighters in 1830 or 1848, Shelley argued that standing united with folded arms could shame ruthless ministers far more deeply than throwing stones.",
+    "parent_discussion": [
+      {
+        "question": "How did Shelley ask unarmed protesters to stand if cavalry charged them again?",
+        "answer": "He urged them to stand calm and resolute with 'folded arms and steady eyes', meeting swords with silent courage rather than fighting back with weapons."
+      },
+      {
+        "question": "Why did British printers hide Shelley’s 1819 poem until 1832 before Chartists chanted it?",
+        "answer": "Publishers feared jail under strict treason and press laws after Peterloo, until the 1832 Reform Act era allowed it in print."
+      },
+      {
+        "question": "What is the famous final message of Shelley’s closing line: 'Ye are many—they are few'?",
+        "answer": "It reminded working families that a tiny handful of powerful rulers only kept control while ordinary millions felt divided and asleep."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Which shocking Manchester event in August 1819 inspired Shelley to write these stanzas?",
+        "options": [
+          "The Storming of the Bastille",
+          "The Peterloo Massacre, when cavalry slashed peaceful reform marchers",
+          "The 1848 Kennington Common picnic",
+          "Black Friday in Westminster"
+        ],
+        "correctIndex": 1,
+        "feedback": "Correct! Eighteen people died and hundreds were wounded on St Peter’s Field in Manchester—nicknamed 'Peterloo' in bitter irony."
+      },
+      {
+        "question": "In Shelley’s poem, what posture do ordinary protesters hold while watching rulers’ anger die away?",
+        "options": [
+          "Fleeing across rooftops",
+          "Standing 'calm and resolute' with 'folded arms and steady eyes'",
+          "Firing hidden cannon from alleys",
+          "Signing tax cheques"
+        ],
+        "correctIndex": 1,
+        "feedback": "Spot on. Shelley pictured quiet solidarity—'folded arms and looks which are weapons of unvanquished war'—as stronger than bullets."
+      },
+      {
+        "question": "To what natural wonder does Shelley compare ordinary people’s old chains when they wake and rise together?",
+        "options": [
+          "Heavy iron anchors",
+          "Morning dew shaken easily off after sleep",
+          "Winter frost from Moscow",
+          "Bricks from Paris walls"
+        ],
+        "correctIndex": 1,
+        "feedback": "Yes! 'Shake your chains to earth like dew / Which in sleep had fallen on you'—meaning fear vanishes once people stand united."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did British Chartists memorise Shelley’s 1819 closing line 'Ye are many—they are few' after 1832?",
+      "answer": "Because Shelley captured Britain’s democratic spirit: uniting huge, peaceful crowds ('like a forest close and mute') rather than building bloody street barricades."
+    },
+    "hinge_question": "Why might standing still with 'folded arms' embarrass an armed government more deeply than fighting back with stones?",
+    "questions": [
+      "Read the third stanza aloud: why does Shelley slow the rhythm right down?",
+      "Who were the 'many' and the 'few' in 1819 Britain?",
+      "How does Shelley connect 1819 Peterloo to peaceful Chartist marches in 1838–1848?"
+    ],
+    "audio_file": "/audio/reading/age_of_revolutions/r3.mp3",
+    "studio_audio": "/audio/reading/age_of_revolutions/r3.mp3",
+    "studio_voice_label": "British Female Historian · Protest Poetry"
+  },
+  {
+    "lesson_index": 4,
+    "lesson_id": "l5_petitions_to_deeds_not_words",
+    "lesson_label": "Enquiry 5",
+    "short_tab_title": "5. Princess Sophia’s Stand",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Suffrage Tax Resistance (1911–1913)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "The Princess on the Pavement: Sophia Duleep Singh & the Tax Bailiffs (1911–1913)",
+    "author": "HistoryStep · Grounded in Kew Palace & Women’s Tax Resistance League Records",
+    "provenance_note": "True biographical story grounded in The National Archives (Kew court & Home Office files) and LSE Women’s Library suffrage records of Princess Sophia Duleep Singh.",
+    "author_context": "Born to deposed Sikh Maharaja Duleep Singh of the Punjab and made Queen Victoria’s god-daughter, Princess Sophia Duleep Singh lived rent-free at Faraday House beside Hampton Court Palace—yet she stunned royal officials by backing Britain’s Votes for Women campaign on the cold streets outside.",
+    "cover_image": "/images/age_of_revolutions/ki_sophia_duleep_singh.jpg",
+    "cover_caption": "Princess Sophia Duleep Singh photographed wearing her WSPU newspaper satchel outside Hampton Court Palace around 1913 (British Library / LSE).",
+    "vocabVault": [
+      {
+        "term": "Sophia Duleep Singh",
+        "pronunciation": "so-FEE-uh doo-LEEP sing",
+        "def": "Indian princess, Queen Victoria’s god-daughter, and tireless London suffrage activist who fought tax demands until women won votes."
+      },
+      {
+        "term": "Tax Resistance",
+        "def": "Refusing to pay government taxes while barred from voting—echoing 'no taxation without representation'."
+      },
+      {
+        "term": "Bailiffs",
+        "pronunciation": "BAY-lifs",
+        "def": "Court officers sent to enter debtors’ homes, seize silver or jewellery, and auction goods to pay unpaid taxes."
+      },
+      {
+        "term": "Faraday House",
+        "def": "The elegant grace-and-favour home at Hampton Court gifted by Queen Victoria to Princess Sophia and her sisters."
+      }
+    ],
+    "extract": "Royal visitors arriving at Hampton Court Palace in April 1913 stared twice at the small, poised woman standing right beside the iron gates. Dressed in a dark winter coat with a leather satchel slung across her chest, she held up copies of The Suffragette crying \"Votes for Women!\" It was Queen Victoria’s own god-daughter, Princess Sophia Duleep Singh.\n\nCourt officials wrote frantic letters begging King George V to stop her. \"Could not someone tell the Princess to step inside?\" one aide worried. Sophia refused to budge. As daughter of Maharaja Duleep Singh, whose Sikh kingdom Britain had taken years before, she knew exactly how empty royal flattery felt without real political power.\n\nSoon Sophia struck an even sharper blow alongside the Women’s Tax Resistance League. Why pay licences on her carriage, dogs, and footman when MPs treated her as unfit to cast one ballot? Whenever tax bills dropped onto Faraday House’s doormat, she tore them up and returned blank notes declaring: \"Until women help make the laws, I shall pay nothing.\"\n\nIn 1911 and 1913, court bailiffs knocked and seized a diamond ring and pearl bangle for auction. Smiling calmly as fellow campaigners bid them back for her on the steps, Princess Sophia showed Edwardian Britain that silence belonged to the past.",
+    "parent_discussion": [
+      {
+        "question": "Why did palace officials feel deeply embarrassed when Princess Sophia stood outside Hampton Court Palace gates?",
+        "answer": "She was Queen Victoria’s own god-daughter living in royal grace-and-favour housing, yet she openly sold militant suffrage papers right outside palace doors."
+      },
+      {
+        "question": "Why did Sophia refuse to pay carriage, dog, and servant licences in 1911 and 1913?",
+        "answer": "She stood by the democratic rule of no taxation without representation—refusing to fund laws that women could not help vote on."
+      },
+      {
+        "question": "How did her background as daughter of Maharaja Duleep Singh sharpen her fight for women’s votes?",
+        "answer": "Watching Britain seize her family’s Punjab kingdom taught her early on that polite titles meant little without real legal and political rights."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Where did Princess Sophia Duleep Singh famously stand selling copies of The Suffragette in April 1913?",
+        "options": [
+          "Inside Westminster Abbey",
+          "Beside the public iron gates outside Hampton Court Palace",
+          "At Epsom Downs stables",
+          "Inside Manchester cotton mills"
+        ],
+        "correctIndex": 1,
+        "feedback": "Exact match — standing right at the royal gates of Hampton Court made King George V’s courtiers frantic."
+      },
+      {
+        "question": "What possessions did court bailiffs seize from Faraday House when Sophia refused to pay royal taxes?",
+        "options": [
+          "Her brass cannon",
+          "Her library of Dickens novels",
+          "A diamond ring and pearl bangle for public auction",
+          "Her winter coat"
+        ],
+        "correctIndex": 2,
+        "feedback": "Yes — bailiffs auctioned her diamond ring and pearl bangle, and fellow suffrage supporters promptly bought them back for her!"
+      },
+      {
+        "question": "What principle united Sophia’s tax strike with earlier American and British democratic protests?",
+        "options": [
+          "Ending all dog ownership in London",
+          "No taxation without a vote in making the laws",
+          "Banning newspapers across palaces",
+          "Moving Parliament to Portsmouth"
+        ],
+        "correctIndex": 1,
+        "feedback": "Spot on — her tax stand proved Votes for Women reached from Lancashire mill workers all the way to royal households."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did Princess Sophia Duleep Singh sell suffrage papers at Hampton Court and let bailiffs auction her jewellery?",
+      "answer": "As a Sikh princess and Queen Victoria’s god-daughter, she used tax resistance and public visibility to refuse paying for British laws while women remained shut out from voting."
+    },
+    "hinge_question": "Why was standing calmly at palace gates with a newspaper bag such a clever protest compared with breaking a palace window?",
+    "questions": [
+      "Why couldn’t court aides easily arrest Princess Sophia outside Hampton Court?",
+      "How did auctioning her ring backfire on tax collectors?",
+      "What does Sophia’s story reveal about diversity inside Edwardian suffrage?"
+    ],
+    "audio_file": "/audio/reading/age_of_revolutions/r4.mp3",
+    "studio_audio": "/audio/reading/age_of_revolutions/r4.mp3",
+    "studio_voice_label": "British Female Historian · Storied History"
+  },
+  {
+    "lesson_index": 5,
+    "lesson_id": "l6_militancy_martyrdom_backlash",
+    "lesson_label": "Enquiry 6",
+    "short_tab_title": "6. Jane Warton’s Disguise",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "adapted_primary",
+    "source_type": "intimate_eyewitness",
+    "source_type_label": "Prison Memoir · Adapted Primary Record (1910 / 1914)",
+    "is_primary": false,
+    "is_adapted": true,
+    "book_title": "Disguised as “Jane Warton”: Lady Constance Lytton Inside Walton Gaol (1910)",
+    "author": "Lady Constance Lytton (1869–1923) · Adapted for KS3",
+    "provenance_note": "Adapted for KS3 oral reading from Lady Constance Lytton’s 1914 prison memoir Prisons and Prisoners, describing her January 1910 undercover arrest in Liverpool.",
+    "author_context": "Born into a famous titled family—her father had served as Viceroy of India—Lady Constance Lytton noticed a shameful double standard inside British jails. Aristocratic suffragettes were declared 'unfit' for prison cells, while working-class women were held down and brutally force-fed.",
+    "cover_image": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
+    "cover_caption": "WSPU 1914 propaganda poster protesting prison brutality and the 1913 Cat and Mouse Act (Museum of London).",
+    "vocabVault": [
+      {
+        "term": "Constance Lytton",
+        "pronunciation": "KON-stans LIT-un",
+        "def": "Aristocratic suffragette who disguised herself as a poor seamstress in 1910 to test whether prisons treated rich and poor women differently."
+      },
+      {
+        "term": "Jane Warton",
+        "def": "The plain working-class alias Constance Lytton invented, cutting her hair and buying cheap spectacles in Liverpool."
+      },
+      {
+        "term": "Walton Gaol",
+        "pronunciation": "WAWL-tun JAYL",
+        "def": "Liverpool prison where 'Jane Warton' endured fourteen days’ hard labour and brutal forced feeding."
+      },
+      {
+        "term": "Double Standard",
+        "def": "Treating titled or wealthy people gently under the exact same law that punishes poor citizens harshly."
+      }
+    ],
+    "extract": "In 1909, doctors in Newcastle took one look at titled prisoner Lady Constance Lytton and spared her forced feeding because of a 'weak heart'. Months earlier, working-class friends beside her had been pinned to wooden chairs with steel gags.\n\nDetermined to test British justice, Constance cut off her long hair in January 1910. Wearing a plain coat and wire-rimmed spectacles, she walked into Liverpool as Jane Warton, a shabby London seamstress. Carrying a pebble wrapped in paper, she tossed it gently toward a magistrate’s carriage—and went into Walton Gaol for fourteen days’ hard labour.\n\nNo doctor checked Jane Warton’s heart. On the fourth day of her hunger strike, the cell door clanged open. \"Six wardresses held me down,\" she wrote later in her 1914 memoir. \"One sat across my knees while another gripped my hair back over the edge of a chair. A wide steel gag forced my teeth apart, and a rubber tube slid painfully down my throat.\"\n\nPrisoners cried in agony eight separate times before her sister’s telegram finally revealed who 'Jane Warton' really was. Shaken authorities rushed her out in shock. Although the ordeal left her paralysed by a stroke soon after, Constance Lytton’s brave disguise exposed Britain’s hidden prison cruelty to millions of shocked readers.",
+    "parent_discussion": [
+      {
+        "question": "Why did Lady Constance Lytton feel uneasy about the gentle treatment she received during her 1909 arrest in Newcastle?",
+        "answer": "Doctors freed her on grounds of a weak heart solely because of her noble title, while working-class women in nearby cells suffered brutal forced feeding."
+      },
+      {
+        "question": "How did Constance turn herself into 'Jane Warton' in January 1910 inside Liverpool?",
+        "answer": "She cut her hair short, wore plain clothes and cheap wire-rimmed spectacles, and called herself a shabby London seamstress."
+      },
+      {
+        "question": "What happened inside Walton Gaol—and why did officials rush to release her the instant her real name leaked?",
+        "answer": "Nobody bothered to check poor Jane Warton’s heart before force-feeding her eight times; revealing her aristocratic title proved prison cruelty had depended purely on social class."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Why did Lady Constance Lytton adopt the disguise of seamstress 'Jane Warton' in January 1910?",
+        "options": [
+          "To audition for a Liverpool play",
+          "To test whether poor prisoners suffered forced feeding while titled women escaped it",
+          "To dodge train ticket inspectors",
+          "To sneak into Hyde Park rallies"
+        ],
+        "correctIndex": 1,
+        "feedback": "Spot on! She wanted undeniable proof of the class bias hiding inside Edwardian prison cells."
+      },
+      {
+        "question": "Inside Walton Gaol, what happened to 'Jane Warton' that had NOT happened when she gave her real noble name in 1909?",
+        "options": [
+          "Guards brought her warm soup and soft pillows",
+          "Ministers gave her a free pardon at the gate",
+          "Six wardresses pinned her down and force-fed her eight times without checking her heart",
+          "The prison governor let her paint banners"
+        ],
+        "correctIndex": 2,
+        "feedback": "Yes — nobody checked her weak heart until her family revealed 'Jane Warton' was an aristocrat."
+      },
+      {
+        "question": "What lasting impact did Constance Lytton’s 1914 memoir about Walton Gaol have on British readers?",
+        "options": [
+          "It persuaded newspapers prison cells were comfortable",
+          "It exposed brutal forced feeding and class injustice across Britain",
+          "It ended all newspaper printing during WWI",
+          "It closed Liverpool harbour"
+        ],
+        "correctIndex": 1,
+        "feedback": "Exact match — her eyewitness account disgusted neutral readers and stripped away government excuses."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "What did Lady Constance Lytton’s 'Jane Warton' disguise expose inside Walton Gaol in 1910?",
+      "answer": "Disguised as a poor seamstress, she received no heart check and was pinned down for brutal force-feeding eight times—proving working-class women suffered cruel double standards in British prisons."
+    },
+    "hinge_question": "Why did an aristocrat enduring forced feeding undercover shock Edwardian MPs more than dozens of anonymous newspaper letters?",
+    "questions": [
+      "Notice how Lytton describes her own disguise ('shabby', 'ugly'): why did appearances change prison behaviour?",
+      "How does her memoir help explain why ministers passed the 1913 Cat and Mouse Act later?",
+      "What moral courage drove her to risk her health on purpose?"
+    ],
+    "audio_file": "/audio/reading/age_of_revolutions/r5.mp3",
+    "studio_audio": "/audio/reading/age_of_revolutions/r5.mp3",
+    "studio_voice_label": "British Male Historian · Prison Memoir"
+  },
+  {
+    "lesson_index": 6,
+    "lesson_id": "l7_war_1918_and_equal_vote",
+    "lesson_label": "Enquiry 7",
+    "short_tab_title": "7. Canary Girls & 1928",
+    "literary_mode": "storied_micro_history",
+    "provenance_tier": "storied_micro_history",
+    "source_type": "storied_micro_history",
+    "source_type_label": "True Historical Story · Wartime Factory to Equal Ballot (1917–1928)",
+    "is_primary": false,
+    "is_adapted": false,
+    "book_title": "Yellow Hands at the Polling Booth: Munitions Workers & the Long Wait to 1928",
+    "author": "HistoryStep · Grounded in IWM Woolwich Oral Histories & Hansard (1918–1928)",
+    "provenance_note": "True social history grounded in Imperial War Museum recorded oral histories of WWI Woolwich munitions workers (including Caroline Rennles) and 1918–1928 parliamentary debates.",
+    "author_context": "Over 900,000 women filled First World War shell plants between 1914 and 1918—often earning half a man’s wage while breathing toxic TNT dust. Yet even after Britain passed the February 1918 Reform Act, most young factory workers were told they were still too young to cast one ballot.",
+    "cover_image": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
+    "cover_caption": "Female munitions workers rolling heavy artillery shells in a British First World War factory (Imperial War Museum, Crown Copyright Public Domain).",
+    "vocabVault": [
+      {
+        "term": "Woolwich Arsenal",
+        "pronunciation": "WOOL-itch AHR-suh-nul",
+        "def": "Britain’s vast royal armaments works in south-east London where tens of thousands of women built shells during WWI."
+      },
+      {
+        "term": "TNT / Cordite",
+        "pronunciation": "KOR-dyte",
+        "def": "Yellow chemical explosives packed into wartime artillery shells that dyed workers’ skin and hair bright marigold."
+      },
+      {
+        "term": "Age-Thirty Barrier",
+        "def": "The unfair 1918 rule allowing men to vote at 21 (or 19 for soldiers) while barring every British woman aged 21–29."
+      },
+      {
+        "term": "Equal Franchise Act (1928)",
+        "def": "The historic law passed on 2 July 1928 granting all British women equal voting rights from age 21 alongside men."
+      }
+    ],
+    "extract": "Every afternoon at Woolwich Arsenal in 1917, eighteen-year-old girls scrubbed their fingers with pumice stone until their knuckles bled, yet nothing shifted the bright marigold stain. Breathing yellow TNT powder inside warm shell huts turned hair orange and skin deep canary gold—earning over 900,000 war workers the proud, gritty nickname \"Canary Girls.\"\n\n\"When they mixed cordite,\" London munitions worker Caroline Rennles recalled years later, \"you tasted bitter yellow dust on your tongue all week.\" One stray nail spark could blow an entire brick shed sky-high. Girls wore wooden-pegged leather boots, tied hair tightly under white mob caps, and still joked on noisy late shifts while filling shells bound for the Western Front.\n\nYet in February 1918, Parliament’s celebration felt strangely hollow along Woolwich streets. Yes, the new law let 8.4 million women aged thirty and over cast ballots—provided they or their husbands met strict property rules. Meanwhile, nineteen-year-old wounded soldiers voted freely at twenty-one, while the twenty-year-old \"Canary Girls\" who armed those very guns were locked outside the polling booth.\n\nFor ten patient years, young office clerks, Sylvia Pankhurst, first seated woman MP Nancy Astor, and Millicent Fawcett’s campaigners pressed Westminster. Finally, on 2 July 1928, Stanley Baldwin signed the Equal Franchise Act. At last, Britain’s \"flappers\"—women aged twenty-one—walked beside their grandmothers to drop equal ballots into wooden boxes.",
+    "parent_discussion": [
+      {
+        "question": "Why couldn’t young shell workers at Woolwich Arsenal wash the bright yellow colour off their skin in 1917?",
+        "answer": "Handling toxic TNT explosive powder and cordite all day dyed workers’ hands, faces, and hair permanent marigold yellow as 'Canary Girls'."
+      },
+      {
+        "question": "Why did February 1918 feel strangely unfair to twenty-something munitions workers?",
+        "answer": "While nineteen-year-old soldiers and twenty-one-year-old men voted freely, Parliament set an age-thirty and property barrier that left young factory women locked out."
+      },
+      {
+        "question": "Who helped win that ten-year battle between 1918 and the Equal Franchise Act of 2 July 1928?",
+        "answer": "Young working women, campaigner Sylvia Pankhurst, early MP Nancy Astor, and Millicent Fawcett’s equality groups pressed MPs until Baldwin signed equal voting at age 21 in 1928."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Why did munitions workers wear special wooden-pegged boots inside Woolwich shell huts in 1917?",
+        "options": [
+          "To look smart for royal parades",
+          "Because steel nails might strike a fatal spark near TNT and cordite explosives",
+          "Because wool shoes were too warm",
+          "To march faster to Trafalgar Square"
+        ],
+        "correctIndex": 1,
+        "feedback": "Exact match — iron boot nails could ignite yellow explosive dust, showing the daily courage behind WWI shell work."
+      },
+      {
+        "question": "According to the February 1918 Reform Act, what minimum age did British women still have to reach before voting?",
+        "options": [
+          "Age eighteen",
+          "Age twenty-one",
+          "Age thirty (plus property rules)",
+          "Age fifty"
+        ],
+        "correctIndex": 2,
+        "feedback": "Spot on! That age-thirty wall excluded millions of the very twenty-something women who ran wartime factories and buses."
+      },
+      {
+        "question": "What final breakthrough arrived on 2 July 1928 when Stanley Baldwin signed the Equal Franchise Act?",
+        "options": [
+          "Women aged twenty-one and over gained equal voting rights beside men without property tests",
+          "Only munitions workers over thirty kept the vote",
+          "Local councils closed all London polling booths",
+          "Voting was restricted back to wealthy landowners"
+        ],
+        "correctIndex": 0,
+        "feedback": "Yes! At last—139 years after 1789—young women walked into British polling booths on equal legal footing."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "How does the story of Woolwich’s twenty-something 'Canary Girls' prove that Britain’s Votes for Women battle wasn’t finished in 1918?",
+      "answer": "Even after risking TNT explosions and toxic yellow skin for war shells, women under thirty were blocked from voting until 2 July 1928’s Equal Franchise Act lowered the bar to 21."
+    },
+    "hinge_question": "Why is forgetting the ten-year fight between 1918 and 1928 just as misleading as ignoring pre-1914 protests?",
+    "questions": [
+      "What daily risks did munitions worker Caroline Rennles describe in her memory?",
+      "Why did war-depleted male MPs fear young women voters in 1918?",
+      "How does this closing story tie all the way back to Paris market women in 1789?"
+    ],
+    "audio_file": "/audio/reading/age_of_revolutions/r6.mp3",
+    "studio_audio": "/audio/reading/age_of_revolutions/r6.mp3",
+    "studio_voice_label": "British Female Historian · Storied History"
+  }
+]

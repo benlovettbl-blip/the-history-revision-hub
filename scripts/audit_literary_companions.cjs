@@ -66,6 +66,7 @@ const COHORT_SPECS = {
     units: [
       'monarchy_religion_power',
       'first_british_empire',
+      'age_of_revolutions',
       'industrialisation_and_empire',
       'second_british_empire',
       'australia',
@@ -79,7 +80,7 @@ const COHORT_SPECS = {
     maxSingleSent: 35,
     maxFk: 11.5,
     requirePronunciation: false,
-    units: ['great_war', 'great_war_part2', 'the_shoah', 'cold_war', 'post_war_britain'],
+    units: ['great_war', 'great_war_part2', 'the_shoah', 'cold_war', 'post_war_britain', 'us_civil_rights'],
   },
 };
 

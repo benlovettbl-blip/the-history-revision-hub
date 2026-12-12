@@ -97,6 +97,7 @@ function getFileHash(filePath) {
         'great_war_part2',
         'australia',
         'ks2_ww2',
+        'us_civil_rights',
       ];
       if (dedicatedUnits.includes(unit)) {
         files = files.filter((f) => !f.startsWith('pupil_workbook') && !f.startsWith('textbook'));

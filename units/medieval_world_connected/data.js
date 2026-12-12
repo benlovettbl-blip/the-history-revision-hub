@@ -148,7 +148,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side. **Class Discussion:** Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?",
                 "discussion_question": "Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?"
-              }
+              },
+              "studio_voice_label": "Al-Biruni Explains How Scientist…"
             }
           ],
           "source": {
@@ -201,7 +202,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
                 "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
-              }
+              },
+              "studio_voice_label": "Islamic Cylindrical Ivory Box (P…"
             }
           ],
           "source": {
@@ -254,7 +256,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom. **Class Discussion:** Why can private trade letters sometimes be more trustworthy than royal chronicles?",
                 "discussion_question": "Why can private trade letters sometimes be more trustworthy than royal chronicles?"
-              }
+              },
+              "studio_voice_label": "Cairo Genizah Paper Document fro…"
             }
           ],
           "source": {
@@ -304,7 +307,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
                 "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
-              }
+              },
+              "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…"
             }
           ],
           "source": {
@@ -357,7 +361,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
                 "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
-              }
+              },
+              "studio_voice_label": "Fatimid Lustreware Bowl with Eag…"
             }
           ],
           "source": {
@@ -402,7 +407,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Al-Biruni worked in Central Asia and northern India around 1030, testing Greek and Indian science side by side. **Class Discussion:** Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?",
             "discussion_question": "Why does Al-Biruni’s approach challenge the myth of a closed-off medieval world?"
-          }
+          },
+          "studio_voice_label": "Al-Biruni Explains How Scientist…"
         },
         {
           "id": "l1_baghdad_cairo_cordoba_src_b",
@@ -422,7 +428,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Madinat al-Zahra outside Córdoba displayed royal wealth through imported African ivory and fine metalwork. **Class Discussion:** Why are objects like this ivory box as useful to historians as written chronicles?",
             "discussion_question": "Why are objects like this ivory box as useful to historians as written chronicles?"
-          }
+          },
+          "studio_voice_label": "Islamic Cylindrical Ivory Box (P…"
         },
         {
           "id": "l1_baghdad_cairo_cordoba_src_c",
@@ -442,7 +449,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Over 300,000 medieval fragments survived inside Cairo’s Ben Ezra Synagogue dry storeroom. **Class Discussion:** Why can private trade letters sometimes be more trustworthy than royal chronicles?",
             "discussion_question": "Why can private trade letters sometimes be more trustworthy than royal chronicles?"
-          }
+          },
+          "studio_voice_label": "Cairo Genizah Paper Document fro…"
         },
         {
           "id": "l1_baghdad_cairo_cordoba_src_d",
@@ -462,7 +470,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Lubna rose from palace enslavement to serve as royal secretary under Caliph al-Hakam II. **Class Discussion:** How should historians handle exciting details on websites that do not appear in medieval sources?",
             "discussion_question": "How should historians handle exciting details on websites that do not appear in medieval sources?"
-          }
+          },
+          "studio_voice_label": "Ibn Bashkuwal on Lubna of Córdob…"
         },
         {
           "id": "l1_baghdad_cairo_cordoba_src_e",
@@ -482,7 +491,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Fatimid lustreware used complex twice-fired metal glazes prized from Egypt to European churches. **Class Discussion:** Why did skilled artists often follow rich royal courts when political capitals shifted?",
             "discussion_question": "Why did skilled artists often follow rich royal courts when political capitals shifted?"
-          }
+          },
+          "studio_voice_label": "Fatimid Lustreware Bowl with Eag…"
         }
       ],
       "comprehension": [
@@ -1383,7 +1393,9 @@ const UNIT_DATA = {
           "seal": "NN",
           "tag": "CAIRO GENIZAH"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l2_silk_roads_indian_ocean",
@@ -1527,7 +1539,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers. **Class Discussion:** How does placing South at the top change what looks like the “centre” of the world?",
                 "discussion_question": "How does placing South at the top change what looks like the “centre” of the world?"
-              }
+              },
+              "studio_voice_label": "Muhammad al-Idrisi’s World Map /…"
             }
           ],
           "source": {
@@ -1580,7 +1593,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Zhao Rugua served as Inspector of Maritime Trade in Fujian during the Southern Song dynasty. **Class Discussion:** Why could wooden ships carry far heavier trade goods than overland camel trains?",
                 "discussion_question": "Why could wooden ships carry far heavier trade goods than overland camel trains?"
-              }
+              },
+              "studio_voice_label": "Zhao Rugua on Song Sea Trade (1225)"
             }
           ],
           "source": {
@@ -1630,7 +1644,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Mongol rulers enforced strict postal relay security across conquered territories during the Pax Mongolica. **Class Discussion:** How do you balance Mongol brutality in 1258 Baghdad against this strict protection of travellers?",
                 "discussion_question": "How do you balance Mongol brutality in 1258 Baghdad against this strict protection of travellers?"
-              }
+              },
+              "studio_voice_label": "Yuan Dynasty Safe-Conduct Pass (…"
             }
           ],
           "source": {
@@ -1683,7 +1698,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Rabban Bar Sauma was a Uyghur Turk born in Zhongdu (modern Beijing) around 1220. **Class Discussion:** Why do school textbooks usually teach Marco Polo while leaving out Rabban Bar Sauma?",
                 "discussion_question": "Why do school textbooks usually teach Marco Polo while leaving out Rabban Bar Sauma?"
-              }
+              },
+              "studio_voice_label": "Rabban Bar Sauma Meets King Edwa…"
             }
           ],
           "source": {
@@ -1736,7 +1752,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Paper allowed medical schools from Baghdad to Cairo to share illustrated herb manuals. **Class Discussion:** Why does the label “Dark Ages” hide this long chain of shared scientific work?",
                 "discussion_question": "Why does the label “Dark Ages” hide this long chain of shared scientific work?"
-              }
+              },
+              "studio_voice_label": "Arabic Dioscorides Medical Folio…"
             }
           ],
           "source": {
@@ -1781,7 +1798,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Note that medieval Arabic world maps placed South at the top—this 1929 copy rotates it North-up for modern readers. **Class Discussion:** How does placing South at the top change what looks like the “centre” of the world?",
             "discussion_question": "How does placing South at the top change what looks like the “centre” of the world?"
-          }
+          },
+          "studio_voice_label": "Muhammad al-Idrisi’s World Map /…"
         },
         {
           "id": "l2_silk_roads_indian_ocean_src_b",
@@ -1801,7 +1819,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Zhao Rugua served as Inspector of Maritime Trade in Fujian during the Southern Song dynasty. **Class Discussion:** Why could wooden ships carry far heavier trade goods than overland camel trains?",
             "discussion_question": "Why could wooden ships carry far heavier trade goods than overland camel trains?"
-          }
+          },
+          "studio_voice_label": "Zhao Rugua on Song Sea Trade (1225)"
         },
         {
           "id": "l2_silk_roads_indian_ocean_src_c",
@@ -1821,7 +1840,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Mongol rulers enforced strict postal relay security across conquered territories during the Pax Mongolica. **Class Discussion:** How do you balance Mongol brutality in 1258 Baghdad against this strict protection of travellers?",
             "discussion_question": "How do you balance Mongol brutality in 1258 Baghdad against this strict protection of travellers?"
-          }
+          },
+          "studio_voice_label": "Yuan Dynasty Safe-Conduct Pass (…"
         },
         {
           "id": "l2_silk_roads_indian_ocean_src_d",
@@ -1841,7 +1861,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Rabban Bar Sauma was a Uyghur Turk born in Zhongdu (modern Beijing) around 1220. **Class Discussion:** Why do school textbooks usually teach Marco Polo while leaving out Rabban Bar Sauma?",
             "discussion_question": "Why do school textbooks usually teach Marco Polo while leaving out Rabban Bar Sauma?"
-          }
+          },
+          "studio_voice_label": "Rabban Bar Sauma Meets King Edwa…"
         },
         {
           "id": "l2_silk_roads_indian_ocean_src_e",
@@ -1861,7 +1882,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Paper allowed medical schools from Baghdad to Cairo to share illustrated herb manuals. **Class Discussion:** Why does the label “Dark Ages” hide this long chain of shared scientific work?",
             "discussion_question": "Why does the label “Dark Ages” hide this long chain of shared scientific work?"
-          }
+          },
+          "studio_voice_label": "Arabic Dioscorides Medical Folio…"
         }
       ],
       "comprehension": [
@@ -2764,7 +2786,9 @@ const UNIT_DATA = {
           "seal": "RB",
           "tag": "EURASIAN ENVOY"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l3_first_crusade_1095_1099",
@@ -2908,7 +2932,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later. **Class Discussion:** Why must historians always check the exact date a speech was written down?",
                 "discussion_question": "Why must historians always check the exact date a speech was written down?"
-              }
+              },
+              "studio_voice_label": "Pope Urban II at Clermont (1095)"
             }
           ],
           "source": {
@@ -2961,7 +2986,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
                 "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
-              }
+              },
+              "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…"
             }
           ],
           "source": {
@@ -3011,7 +3037,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Emperor Henry IV later condemned the 1096 attacks and allowed forcibly baptised Jews to return openly to Judaism. **Class Discussion:** Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?",
                 "discussion_question": "Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?"
-              }
+              },
+              "studio_voice_label": "Solomon bar Simson on Mainz Resi…"
             }
           ],
           "source": {
@@ -3064,7 +3091,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Later Latin and Muslim chronicles used dramatic symbolic numbers (70,000; blood to the knees) to shock readers. **Class Discussion:** Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?",
                 "discussion_question": "Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?"
-              }
+              },
+              "studio_voice_label": "Karaite Elders of Ascalon to Cai…"
             }
           ],
           "source": {
@@ -3117,7 +3145,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Al-Sulami preached in the Great Mosque of Damascus around 1105, decades before Saladin’s victories. **Class Discussion:** Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?",
                 "discussion_question": "Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?"
-              }
+              },
+              "studio_voice_label": "Ali ibn Tahir al-Sulami (c. 1105)"
             }
           ],
           "source": {
@@ -3162,7 +3191,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "No word-for-word shorthand transcript of Urban II’s November 1095 speech exists; all versions were written years later. **Class Discussion:** Why must historians always check the exact date a speech was written down?",
             "discussion_question": "Why must historians always check the exact date a speech was written down?"
-          }
+          },
+          "studio_voice_label": "Pope Urban II at Clermont (1095)"
         },
         {
           "id": "l3_first_crusade_1095_1099_src_b",
@@ -3182,7 +3212,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Anna Komnene was a teenager in Constantinople when Frankish armies camped outside the city walls in 1097. **Class Discussion:** How does Anna’s reaction disrupt the idea of a single united Christendom?",
             "discussion_question": "How does Anna’s reaction disrupt the idea of a single united Christendom?"
-          }
+          },
+          "studio_voice_label": "Alexios I & Anna Komnene’s Alexi…"
         },
         {
           "id": "l3_first_crusade_1095_1099_src_c",
@@ -3202,7 +3233,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Emperor Henry IV later condemned the 1096 attacks and allowed forcibly baptised Jews to return openly to Judaism. **Class Discussion:** Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?",
             "discussion_question": "Why is it important to notice both the bishop’s attempted shelter and Jewish self-defence alongside Count Emicho’s cruelty?"
-          }
+          },
+          "studio_voice_label": "Solomon bar Simson on Mainz Resi…"
         },
         {
           "id": "l3_first_crusade_1095_1099_src_d",
@@ -3222,7 +3254,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Later Latin and Muslim chronicles used dramatic symbolic numbers (70,000; blood to the knees) to shock readers. **Class Discussion:** Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?",
             "discussion_question": "Why is a 1100 fundraising letter more reliable on survivor numbers than a chronicle written 120 years later?"
-          }
+          },
+          "studio_voice_label": "Karaite Elders of Ascalon to Cai…"
         },
         {
           "id": "l3_first_crusade_1095_1099_src_e",
@@ -3242,7 +3275,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Al-Sulami preached in the Great Mosque of Damascus around 1105, decades before Saladin’s victories. **Class Discussion:** Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?",
             "discussion_question": "Why did it take nearly fifty years for Muslim rulers to mount a united response to the First Crusade?"
-          }
+          },
+          "studio_voice_label": "Ali ibn Tahir al-Sulami (c. 1105)"
         }
       ],
       "comprehension": [
@@ -4128,7 +4162,9 @@ const UNIT_DATA = {
           "seal": "AS",
           "tag": "DAMASCUS"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l4_crusader_states_coexistence",
@@ -4272,7 +4308,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt. **Class Discussion:** Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?",
                 "discussion_question": "Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?"
-              }
+              },
+              "studio_voice_label": "Usama ibn Munqidh on Frankish Fr…"
             }
           ],
           "source": {
@@ -4325,7 +4362,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Ibn Jubayr sailed from Granada to Mecca and travelled through Acre in September 1184. **Class Discussion:** Why did Frankish ports keep their tax accounts in Arabic rather than Latin?",
                 "discussion_question": "Why did Frankish ports keep their tax accounts in Arabic rather than Latin?"
-              }
+              },
+              "studio_voice_label": "Ibn Jubayr’s Travelogue in Crusa…"
             }
           ],
           "source": {
@@ -4375,7 +4413,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Baha al-Din served directly beside Saladin and recorded both battles and messenger letters. **Class Discussion:** Why did these letters eventually lead to a shared truce (hudna) rather than total victory?",
                 "discussion_question": "Why did these letters eventually lead to a shared truce (hudna) rather than total victory?"
-              }
+              },
+              "studio_voice_label": "Richard I & Saladin Reported by…"
             }
           ],
           "source": {
@@ -4428,7 +4467,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Compare this 1330s English storybook image with Baha al-Din’s eyewitness letters in Source C. **Class Discussion:** What does Source D tell us about how 14th-century English nobles wanted to remember the Crusades?",
                 "discussion_question": "What does Source D tell us about how 14th-century English nobles wanted to remember the Crusades?"
-              }
+              },
+              "studio_voice_label": "Luttrell Psalter Duel of Richard…"
             }
           ],
           "source": {
@@ -4481,7 +4521,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Later Mamluk sultans Baybars and Qalawun captured Krak des Chevaliers (1271) and Acre (1291). **Class Discussion:** How does Shajar al-Durr’s story show medieval enslavement differed from later Atlantic slavery?",
                 "discussion_question": "How does Shajar al-Durr’s story show medieval enslavement differed from later Atlantic slavery?"
-              }
+              },
+              "studio_voice_label": "Gold Dinar of Sultan Shajar al-D…"
             }
           ],
           "source": {
@@ -4526,7 +4567,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Usama ibn Munqidh (1095–1188) was a Syrian Arab diplomat and poet who served rulers in Damascus and Egypt. **Class Discussion:** Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?",
             "discussion_question": "Why does Usama distinguish between Franks who settled long-term and aggressive newcomers from Europe?"
-          }
+          },
+          "studio_voice_label": "Usama ibn Munqidh on Frankish Fr…"
         },
         {
           "id": "l4_crusader_states_coexistence_src_b",
@@ -4546,7 +4588,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Ibn Jubayr sailed from Granada to Mecca and travelled through Acre in September 1184. **Class Discussion:** Why did Frankish ports keep their tax accounts in Arabic rather than Latin?",
             "discussion_question": "Why did Frankish ports keep their tax accounts in Arabic rather than Latin?"
-          }
+          },
+          "studio_voice_label": "Ibn Jubayr’s Travelogue in Crusa…"
         },
         {
           "id": "l4_crusader_states_coexistence_src_c",
@@ -4566,7 +4609,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Baha al-Din served directly beside Saladin and recorded both battles and messenger letters. **Class Discussion:** Why did these letters eventually lead to a shared truce (hudna) rather than total victory?",
             "discussion_question": "Why did these letters eventually lead to a shared truce (hudna) rather than total victory?"
-          }
+          },
+          "studio_voice_label": "Richard I & Saladin Reported by…"
         },
         {
           "id": "l4_crusader_states_coexistence_src_d",
@@ -4586,7 +4630,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Compare this 1330s English storybook image with Baha al-Din’s eyewitness letters in Source C. **Class Discussion:** What does Source D tell us about how 14th-century English nobles wanted to remember the Crusades?",
             "discussion_question": "What does Source D tell us about how 14th-century English nobles wanted to remember the Crusades?"
-          }
+          },
+          "studio_voice_label": "Luttrell Psalter Duel of Richard…"
         },
         {
           "id": "l4_crusader_states_coexistence_src_e",
@@ -4606,7 +4651,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Later Mamluk sultans Baybars and Qalawun captured Krak des Chevaliers (1271) and Acre (1291). **Class Discussion:** How does Shajar al-Durr’s story show medieval enslavement differed from later Atlantic slavery?",
             "discussion_question": "How does Shajar al-Durr’s story show medieval enslavement differed from later Atlantic slavery?"
-          }
+          },
+          "studio_voice_label": "Gold Dinar of Sultan Shajar al-D…"
         }
       ],
       "comprehension": [
@@ -5499,7 +5545,9 @@ const UNIT_DATA = {
           "seal": "SD",
           "tag": "MAMLUK CAIRO"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l5_mansa_musa_mali_timbuktu",
@@ -5643,7 +5691,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
                 "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
-              }
+              },
+              "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…"
             }
           ],
           "source": {
@@ -5693,7 +5742,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Ibn Battuta also recorded Taghaza salt slabs, Takedda copper bars, and red European cloth worn by the Mansa. **Class Discussion:** How can a source be reliable on law and trade yet biased on social customs?",
                 "discussion_question": "How can a source be reliable on law and trade yet biased on social customs?"
-              }
+              },
+              "studio_voice_label": "Ibn Battuta’s Praise & Bias in M…"
             }
           ],
           "source": {
@@ -5746,7 +5796,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
                 "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
-              }
+              },
+              "studio_voice_label": "The Sunjata Oral Tradition of Ma…"
             }
           ],
           "source": {
@@ -5796,7 +5847,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Timbuktu’s oldest surviving manuscripts date from the 11th century, growing rapidly from Mansa Musa’s era through Songhai. **Class Discussion:** Why were these books kept safe inside private family libraries rather than one single palace?",
                 "discussion_question": "Why were these books kept safe inside private family libraries rather than one single palace?"
-              }
+              },
+              "studio_voice_label": "Maghrebi-Script Qur’an Folio"
             }
           ],
           "source": {
@@ -5849,7 +5901,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Annual community Crépissage plastering festivals keep banco walls strong against seasonal rains. **Class Discussion:** Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?",
                 "discussion_question": "Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?"
-              }
+              },
+              "studio_voice_label": "The Great Mosque of Djenné"
             }
           ],
           "source": {
@@ -5897,7 +5950,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Monetary historian Warren C. Schultz showed Cairo merchants actually profited from this local shift rather than suffering an economic collapse. **Class Discussion:** Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?",
             "discussion_question": "Why did Mansa Musa risk delaying his meeting with Cairo’s Sultan rather than kiss the ground?"
-          }
+          },
+          "studio_voice_label": "Al-Umari on Mansa Musa in Cairo…"
         },
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_b",
@@ -5917,7 +5971,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Ibn Battuta also recorded Taghaza salt slabs, Takedda copper bars, and red European cloth worn by the Mansa. **Class Discussion:** How can a source be reliable on law and trade yet biased on social customs?",
             "discussion_question": "How can a source be reliable on law and trade yet biased on social customs?"
-          }
+          },
+          "studio_voice_label": "Ibn Battuta’s Praise & Bias in M…"
         },
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_c",
@@ -5937,7 +5992,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Oak National Academy warns against confusing griots with merchants—they were trained constitutional keepers of royal memory. **Class Discussion:** Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?",
             "discussion_question": "Why did older European scholars wrongly dismiss African history as “missing” just because much of it was spoken?"
-          }
+          },
+          "studio_voice_label": "The Sunjata Oral Tradition of Ma…"
         },
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_d",
@@ -5957,7 +6013,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Timbuktu’s oldest surviving manuscripts date from the 11th century, growing rapidly from Mansa Musa’s era through Songhai. **Class Discussion:** Why were these books kept safe inside private family libraries rather than one single palace?",
             "discussion_question": "Why were these books kept safe inside private family libraries rather than one single palace?"
-          }
+          },
+          "studio_voice_label": "Maghrebi-Script Qur’an Folio"
         },
         {
           "id": "l5_mansa_musa_mali_timbuktu_src_e",
@@ -5977,7 +6034,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Annual community Crépissage plastering festivals keep banco walls strong against seasonal rains. **Class Discussion:** Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?",
             "discussion_question": "Why were earlier colonial writers so eager to credit a European-born poet for West Africa’s finest buildings?"
-          }
+          },
+          "studio_voice_label": "The Great Mosque of Djenné"
         }
       ],
       "comprehension": [
@@ -6861,7 +6919,9 @@ const UNIT_DATA = {
           "seal": "IB",
           "tag": "TANGIER TO MALI"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l6_connected_worlds_before_1500",
@@ -7005,7 +7065,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Archaeologist Shadreck Chirikure shows Great Zimbabwe did not mysteriously vanish after 1450; trade and power simply shifted regionally. **Class Discussion:** Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?",
                 "discussion_question": "Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?"
-              }
+              },
+              "studio_voice_label": "Great Zimbabwe Great Enclosure &…"
             }
           ],
           "source": {
@@ -7058,7 +7119,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Ibn Battuta visited Kilwa around 1331 and called it one of the finest, best-built wooden-and-coral towns in the world. **Class Discussion:** How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?",
                 "discussion_question": "How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?"
-              }
+              },
+              "studio_voice_label": "Medieval Kilwa Sultanate Coins (…"
             }
           ],
           "source": {
@@ -7111,7 +7173,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
                 "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
-              }
+              },
+              "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…"
             }
           ],
           "source": {
@@ -7164,7 +7227,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Askia Muhammad took power in 1493, one year after Columbus’s 1492 voyage. **Class Discussion:** How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?",
                 "discussion_question": "How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?"
-              }
+              },
+              "studio_voice_label": "Askia Muhammad’s Hajj & Songhai…"
             }
           ],
           "source": {
@@ -7214,7 +7278,8 @@ const UNIT_DATA = {
               "teacher_notes": {
                 "source_context": "Fra Mauro relied on Arab, Indian Ocean, and Ethiopian sailor reports nearly forty years before Vasco da Gama sailed to India in 1498. **Class Discussion:** Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?",
                 "discussion_question": "Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?"
-              }
+              },
+              "studio_voice_label": "Fra Mauro’s Mappa Mundi"
             }
           ],
           "source": {
@@ -7259,7 +7324,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Archaeologist Shadreck Chirikure shows Great Zimbabwe did not mysteriously vanish after 1450; trade and power simply shifted regionally. **Class Discussion:** Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?",
             "discussion_question": "Why did nineteenth-century colonial writers try to deny that African builders raised these granite walls?"
-          }
+          },
+          "studio_voice_label": "Great Zimbabwe Great Enclosure &…"
         },
         {
           "id": "l6_connected_worlds_before_1500_src_b",
@@ -7279,7 +7345,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Ibn Battuta visited Kilwa around 1331 and called it one of the finest, best-built wooden-and-coral towns in the world. **Class Discussion:** How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?",
             "discussion_question": "How does finding Kilwa coins alongside Great Zimbabwe ruins help historians link African regions together?"
-          }
+          },
+          "studio_voice_label": "Medieval Kilwa Sultanate Coins (…"
         },
         {
           "id": "l6_connected_worlds_before_1500_src_c",
@@ -7299,7 +7366,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Early Benin brass shrine heads like Met 1979.206.86 reflect Benin’s confident court before later European brass imports surged. **Class Discussion:** Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?",
             "discussion_question": "Why does Toby Green describe pre-1500 Atlantic trade as a “trade of equals”?"
-          }
+          },
+          "studio_voice_label": "Oba Ozolua’s Benin Embassy to Li…"
         },
         {
           "id": "l6_connected_worlds_before_1500_src_d",
@@ -7319,7 +7387,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Askia Muhammad took power in 1493, one year after Columbus’s 1492 voyage. **Class Discussion:** How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?",
             "discussion_question": "How does comparing Askia Muhammad (1493) with Mansa Musa (1324) show continuity across West African states?"
-          }
+          },
+          "studio_voice_label": "Askia Muhammad’s Hajj & Songhai…"
         },
         {
           "id": "l6_connected_worlds_before_1500_src_e",
@@ -7339,7 +7408,8 @@ const UNIT_DATA = {
           "teacher_notes": {
             "source_context": "Fra Mauro relied on Arab, Indian Ocean, and Ethiopian sailor reports nearly forty years before Vasco da Gama sailed to India in 1498. **Class Discussion:** Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?",
             "discussion_question": "Compare Fra Mauro (1450s) with the London Psalter Map (1265): how had European mapmakers’ aims changed?"
-          }
+          },
+          "studio_voice_label": "Fra Mauro’s Mappa Mundi"
         }
       ],
       "comprehension": [
@@ -8231,7 +8301,9 @@ const UNIT_DATA = {
           "seal": "AM",
           "tag": "SONGHAI EMPIRE"
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
 };

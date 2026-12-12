@@ -3,54 +3,29 @@
   "unitId": "great_war_part2",
   "clips": {
     "lesson_1_enlistment_prologue": {
-      "hash": "d10c51c600ab9c4d",
-      "textHash": "d10c51c600ab9c4d",
-      "bytes": 101664,
-      "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:34:11.730Z"
+      "hash": "402059eb649b890b8e52ca181686159655366f33cbbe61d178703d23f2e827db",
+      "bytes": 77228,
+      "updatedAt": "2026-12-12T22:41:13.549Z"
     },
     "lesson_2_trenches_haig_prologue": {
-      "hash": "2ed7252e8108c831",
-      "textHash": "2ed7252e8108c831",
-      "bytes": 101232,
-      "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:34:11.732Z"
+      "hash": "4ed02c9367e7b345759289253af454f6dc567a7850833f4b45748a2212943947",
+      "bytes": 85868,
+      "updatedAt": "2026-12-12T22:41:14.078Z"
     },
     "lesson_3_empire_troops_prologue": {
-      "hash": "f37a19f7ed2217ee",
-      "textHash": "f37a19f7ed2217ee",
-      "bytes": 102960,
-      "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:34:11.732Z"
+      "hash": "79ae4f6816f8de78d6a08fc718b2796a320b2ff5c2ed22ecb4c367cda65ce566",
+      "bytes": 87308,
+      "updatedAt": "2026-12-12T22:41:15.242Z"
     },
     "lesson_4_home_front_dora_prologue": {
-      "hash": "b668731a52382461",
-      "textHash": "b668731a52382461",
-      "bytes": 95472,
-      "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:34:11.732Z"
+      "hash": "7cd50a219e229d30e901d49ccd417442da032c7840a50758d0be4baad879204e",
+      "bytes": 86828,
+      "updatedAt": "2026-12-12T22:41:16.157Z"
     },
     "lesson_5_versailles_prologue": {
-      "hash": "0ed513fd2c9ae99a",
-      "textHash": "0ed513fd2c9ae99a",
-      "bytes": 111600,
-      "voiceKey": "male_historian",
-      "voice": "en-GB-RyanNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:34:11.732Z"
+      "hash": "def4cab097a228e8ee28bb08911ca9fafb537cc7740c105c55ebe659683c2a44",
+      "bytes": 101420,
+      "updatedAt": "2026-12-12T22:41:17.208Z"
     }
   }
 }

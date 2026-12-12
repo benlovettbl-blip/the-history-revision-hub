@@ -30,24 +30,18 @@
       "updatedAt": "2026-11-23T23:11:58.426Z"
     },
     "lesson_2_prologue": {
-      "hash": "2c7c400aaa6a1b02",
-      "textHash": "2c7c400aaa6a1b02",
-      "bytes": 113472,
+      "hash": "7ede81fef0c1b516",
+      "bytes": 108044,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:24:11.126Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:16:57.508Z"
     },
     "lesson_3_prologue": {
-      "hash": "75c3e4acc96b9e61",
-      "textHash": "75c3e4acc96b9e61",
-      "bytes": 86544,
+      "hash": "a4507abdd77b1a81",
+      "bytes": 83372,
       "voiceKey": "female_historian",
-      "voice": "en-GB-SoniaNeural",
-      "badge": "Cold-Open · Historian",
-      "engine": "edge-neural",
-      "updatedAt": "2026-12-12T11:24:11.126Z"
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-12T22:16:58.181Z"
     }
   }
 }

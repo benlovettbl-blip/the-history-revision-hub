@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_12_sD": {
+      "hash": "1e542b462e8cc2ef",
+      "bytes": 90380,
+      "voiceKey": "male_historian",
+      "badge": "German Sailor Explains the Kiel…",
+      "updatedAt": "2026-12-12T21:36:36.683Z"
+    },
+    "lesson_12_sE": {
+      "hash": "cbfcd093113ea298",
+      "bytes": 64364,
+      "voiceKey": "male_historian",
+      "badge": "General Hindenburg Urges Civilia…",
+      "updatedAt": "2026-12-12T21:36:37.827Z"
+    },
+    "lesson_3_sE": {
+      "hash": "816d377e4506f90e",
+      "bytes": 70412,
+      "voiceKey": "female_historian",
+      "badge": "Austrian Foreign Minister Count…",
+      "updatedAt": "2026-12-12T21:36:46.772Z"
+    },
+    "lesson_4_sA": {
+      "hash": "7d5b0b9c542693c9",
+      "bytes": 87116,
+      "voiceKey": "female_historian",
+      "badge": "The Black Hand Constitution & Oa…",
+      "updatedAt": "2026-12-12T21:36:48.295Z"
+    },
+    "lesson_4_sC": {
+      "hash": "ebd0102917313ae2",
+      "bytes": 91052,
+      "voiceKey": "female_historian",
+      "badge": "Serbia’s Official Reply to the A…",
+      "updatedAt": "2026-12-12T21:36:49.083Z"
+    },
+    "lesson_4_sE": {
+      "hash": "6c557a04552e0ca5",
+      "bytes": 63308,
+      "voiceKey": "female_historian",
+      "badge": "Diary of a German Student in Ber…",
+      "updatedAt": "2026-12-12T21:36:49.681Z"
+    },
+    "lesson_5_sA": {
+      "hash": "8e2881bc70b4187f",
+      "bytes": 77324,
+      "voiceKey": "female_historian",
+      "badge": "Private Letter of a German Soldi…",
+      "updatedAt": "2026-12-12T21:36:51.586Z"
+    },
+    "lesson_5_sC": {
+      "hash": "7ebf3de8e45bf20d",
+      "bytes": 65708,
+      "voiceKey": "female_historian",
+      "badge": "General Helmuth von Moltke’s Des…",
+      "updatedAt": "2026-12-12T21:36:52.160Z"
+    },
+    "lesson_10_sE": {
+      "hash": "6c810204b087ed0c",
+      "bytes": 99500,
+      "voiceKey": "female_historian",
+      "badge": "French Citizen Watches US and Fr…",
+      "updatedAt": "2026-12-12T21:36:53.468Z"
+    },
+    "lesson_11_sA": {
+      "hash": "8516dc4c5a304b52",
+      "bytes": 81356,
+      "voiceKey": "female_historian",
+      "badge": "General Erich Ludendorff Reflect…",
+      "updatedAt": "2026-12-12T21:36:55.275Z"
+    },
+    "lesson_11_sE": {
+      "hash": "4c99b189a81326d3",
+      "bytes": 68588,
+      "voiceKey": "female_historian",
+      "badge": "French Marshal Ferdinand Foch’s…",
+      "updatedAt": "2026-12-12T21:36:56.636Z"
+    },
+    "lesson_12_sA": {
+      "hash": "ea92bf1a44ed2018",
+      "bytes": 80396,
+      "voiceKey": "female_historian",
+      "badge": "Berlin Mother Describes the \"Tur…",
+      "updatedAt": "2026-12-12T21:36:58.079Z"
+    },
+    "lesson_8_sA": {
+      "hash": "329622062f7bb1d6",
+      "bytes": 73196,
+      "voiceKey": "female_historian",
+      "badge": "ANZAC Corporal Recalls the Galli…",
+      "updatedAt": "2026-12-12T21:37:04.533Z"
+    },
+    "lesson_8_sC": {
+      "hash": "a22ba15ba584dd55",
+      "bytes": 59468,
+      "voiceKey": "female_historian",
+      "badge": "Mustafa Kemal’s Order to His Tur…",
+      "updatedAt": "2026-12-12T21:37:05.153Z"
+    },
+    "lesson_8_sE": {
+      "hash": "198c9af2adf6cd2f",
+      "bytes": 72620,
+      "voiceKey": "female_historian",
+      "badge": "US Secretary of State Condemns t…",
+      "updatedAt": "2026-12-12T21:37:05.942Z"
+    },
+    "lesson_9_sA": {
+      "hash": "0e4165143f754a58",
+      "bytes": 73292,
+      "voiceKey": "female_historian",
+      "badge": "Lenin’s Bolshevik Decree on Peac…",
+      "updatedAt": "2026-12-12T21:37:07.396Z"
+    },
+    "lesson_9_sE": {
+      "hash": "5c6ed1cab54f718b",
+      "bytes": 73580,
+      "voiceKey": "female_historian",
+      "badge": "American Doughboy Letter After A…",
+      "updatedAt": "2026-12-12T21:37:07.963Z"
+    },
+    "lesson_10_sC": {
+      "hash": "7f7a18f2f09394fa",
+      "bytes": 73868,
+      "voiceKey": "female_historian",
+      "badge": "British Officer Recalls Stormtro…",
+      "updatedAt": "2026-12-12T21:37:09.388Z"
+    },
+    "lesson_1_sB": {
+      "hash": "375db618411059a1",
+      "bytes": 79148,
+      "voiceKey": "male_historian",
+      "badge": "Sir Eyre Crowe’s Foreign Office…",
+      "updatedAt": "2026-12-12T21:37:13.022Z"
+    },
+    "lesson_1_sD": {
+      "hash": "fae47a32313745cc",
+      "bytes": 71660,
+      "voiceKey": "male_historian",
+      "badge": "Kaiser Wilhelm II Complains of E…",
+      "updatedAt": "2026-12-12T21:37:13.676Z"
+    },
+    "lesson_1_sE": {
+      "hash": "5b5000f01bb7bd36",
+      "bytes": 75692,
+      "voiceKey": "male_historian",
+      "badge": "British Foreign Secretary Sir Ed…",
+      "updatedAt": "2026-12-12T21:37:14.343Z"
+    },
+    "lesson_2_sD": {
+      "hash": "81f22ae82996db69",
+      "bytes": 72812,
+      "voiceKey": "male_historian",
+      "badge": "British Admiralty Argument for E…",
+      "updatedAt": "2026-12-12T21:37:14.842Z"
+    },
+    "lesson_3_sD": {
+      "hash": "fd9b463756624f07",
+      "bytes": 63116,
+      "voiceKey": "male_historian",
+      "badge": "Serbian Prime Minister Nikola Pa…",
+      "updatedAt": "2026-12-12T21:37:15.384Z"
+    },
+    "lesson_4_sD": {
+      "hash": "7b4425d74fcf8fa3",
+      "bytes": 49772,
+      "voiceKey": "male_historian",
+      "badge": "German Chancellor Bethmann-Hollw…",
+      "updatedAt": "2026-12-12T21:37:15.799Z"
+    },
+    "lesson_6_sB": {
+      "hash": "a0438724db427a5f",
+      "bytes": 91436,
+      "voiceKey": "male_historian",
+      "badge": "German Gas Attack Report at Seco…",
+      "updatedAt": "2026-12-12T21:37:16.261Z"
+    },
+    "lesson_6_sD": {
+      "hash": "e5885092a3207ac0",
+      "bytes": 74060,
+      "voiceKey": "male_historian",
+      "badge": "Captain Albert Ball on Air Recon…",
+      "updatedAt": "2026-12-12T21:37:16.687Z"
+    },
+    "lesson_7_sE": {
+      "hash": "995e62158b2bd945",
+      "bytes": 72524,
+      "voiceKey": "male_historian",
+      "badge": "General Sir Douglas Haig Defends…",
+      "updatedAt": "2026-12-12T21:37:17.295Z"
+    },
+    "lesson_9_sB": {
+      "hash": "060d614a2c987adb",
+      "bytes": 104876,
+      "voiceKey": "male_historian",
+      "badge": "Text of the Zimmermann Telegram…",
+      "updatedAt": "2026-12-12T21:37:17.890Z"
+    },
+    "lesson_9_sD": {
+      "hash": "26da6d63f505fdb6",
+      "bytes": 59084,
+      "voiceKey": "male_historian",
+      "badge": "British War Cabinet Memo on US F…",
+      "updatedAt": "2026-12-12T21:37:18.342Z"
+    },
+    "lesson_10_sA": {
+      "hash": "46e73a0074a827f0",
+      "bytes": 76172,
+      "voiceKey": "male_historian",
+      "badge": "General Sir Douglas Haig’s \"Back…",
+      "updatedAt": "2026-12-12T21:37:18.774Z"
+    },
+    "lesson_10_sB": {
+      "hash": "e4efc402f6bddbda",
+      "bytes": 91436,
+      "voiceKey": "male_historian",
+      "badge": "German Soldier Herbert Sulzbach…",
+      "updatedAt": "2026-12-12T21:37:19.324Z"
+    },
+    "lesson_10_sD": {
+      "hash": "b33f11c9eb58e05b",
+      "bytes": 83948,
+      "voiceKey": "male_historian",
+      "badge": "German General Staff Assessment…",
+      "updatedAt": "2026-12-12T21:37:19.798Z"
+    },
+    "lesson_11_sC": {
+      "hash": "65014eb552b8495a",
+      "bytes": 75212,
+      "voiceKey": "male_historian",
+      "badge": "Sir John Monash Describes Austra…",
+      "updatedAt": "2026-12-12T21:37:20.239Z"
+    },
+    "lesson_11_sD": {
+      "hash": "30fb5f146f0aa265",
+      "bytes": 78188,
+      "voiceKey": "male_historian",
+      "badge": "British Corporal Crosses the St…",
+      "updatedAt": "2026-12-12T21:37:20.707Z"
+    },
+    "lesson_1_sA": {
+      "hash": "ca5cdeef64af7e29",
+      "bytes": 91148,
+      "voiceKey": "female_historian",
+      "badge": "Terms of the Franco-Russian Mili…",
+      "updatedAt": "2026-12-12T21:37:21.903Z"
+    },
+    "lesson_2_sA": {
+      "hash": "c61264b6ec3672d0",
+      "bytes": 77036,
+      "voiceKey": "female_historian",
+      "badge": "Kaiser Wilhelm II Demands \"A Pla…",
+      "updatedAt": "2026-12-12T21:37:23.408Z"
+    },
+    "lesson_2_sE": {
+      "hash": "0bbb1515ff3ecf8f",
+      "bytes": 74060,
+      "voiceKey": "female_historian",
+      "badge": "Admiral Tirpitz Defends the Germ…",
+      "updatedAt": "2026-12-12T21:37:24.050Z"
+    },
+    "lesson_3_sA": {
+      "hash": "24e6eb3d3e5a12e7",
+      "bytes": 75020,
+      "voiceKey": "female_historian",
+      "badge": "French Diplomat Watches the 1906…",
+      "updatedAt": "2026-12-12T21:37:26.369Z"
+    },
+    "lesson_3_sC": {
+      "hash": "d6859552fb8970e0",
+      "bytes": 98348,
+      "voiceKey": "female_historian",
+      "badge": "David Lloyd George’s Mansion Hou…",
+      "updatedAt": "2026-12-12T21:37:27.342Z"
+    },
+    "lesson_5_sE": {
+      "hash": "1de9b04c26f3efb9",
+      "bytes": 73196,
+      "voiceKey": "female_historian",
+      "badge": "Sepoy Khudadad Khan Recalls the…",
+      "updatedAt": "2026-12-12T21:37:28.351Z"
+    },
+    "lesson_6_sA": {
+      "hash": "62e30efc30598e7f",
+      "bytes": 76172,
+      "voiceKey": "female_historian",
+      "badge": "Private Ernest Shephard Describe…",
+      "updatedAt": "2026-12-12T21:37:29.911Z"
+    },
+    "lesson_6_sE": {
+      "hash": "590aa93675f00492",
+      "bytes": 83084,
+      "voiceKey": "female_historian",
+      "badge": "Tank Commander Recalls First Tan…",
+      "updatedAt": "2026-12-12T21:37:30.432Z"
+    },
+    "lesson_7_sA": {
+      "hash": "d069beb374e3a7c8",
+      "bytes": 78956,
+      "voiceKey": "female_historian",
+      "badge": "German Commander Erich von Falke…",
+      "updatedAt": "2026-12-12T21:37:31.441Z"
+    },
+    "lesson_7_sC": {
+      "hash": "97582f4c326511c2",
+      "bytes": 92684,
+      "voiceKey": "female_historian",
+      "badge": "Private George Coppard Describes…",
+      "updatedAt": "2026-12-12T21:37:31.975Z"
+    }
+  }
+}
