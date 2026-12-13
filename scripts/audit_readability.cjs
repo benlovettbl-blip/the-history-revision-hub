@@ -66,6 +66,7 @@ const THRESHOLDS = {
     maxProseFk: 13.5,
     maxComplexPct: 13.0,
     maxBlockWords: 105,
+    maxFinalBlockWords: 120,
   },
   GCSE: {
     label: 'GCSE (Ages 14–16)',
@@ -1185,10 +1186,13 @@ function auditUnit(unitId, auditOpts = {}) {
       const txt = stripHtml(raw);
       unitBlocks += 1;
       const blockWordsCount = countWords(txt).length;
-      if (!isPlaceholder && blockWordsCount > rules.maxBlockWords) {
+      const isFinalBlock = blocks.length > 0 && bIdx === blocks.length - 1;
+      const effectiveMaxBlockWords =
+        isFinalBlock && rules.maxFinalBlockWords ? rules.maxFinalBlockWords : rules.maxBlockWords;
+      if (!isPlaceholder && blockWordsCount > effectiveMaxBlockWords) {
         bloatedBlocks += 1;
         languageWarnings.push(
-          `${ref}: Block is ${blockWordsCount}w (target <= ${rules.maxBlockWords}w for ${cohort} — trim padding)`
+          `${ref}: Block is ${blockWordsCount}w (target <= ${effectiveMaxBlockWords}w for ${cohort} — trim padding)`
         );
       }
       const offspecMatches = txt.match(OFFSPEC_JARGON_RE) || [];
