@@ -243,6 +243,7 @@ function stripHtml(html) {
   return String(html || '')
     .replace(/<span\s+class=["']para-ref["']>[\s\S]*?<\/span>/gi, ' ')
     .replace(/\[\s*\d+\.\d+\s*\]/g, ' ')
+    .replace(/\s*\[(?=[A-Za-z' -]*[A-Z]{2,})[A-Za-z' -]+\]/g, '')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/gi, ' ')
     .replace(/&amp;/gi, 'and')

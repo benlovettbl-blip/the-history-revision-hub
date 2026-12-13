@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T19:36:21.026Z",
+  "updatedAt": "2026-12-13T20:45:00.701Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -5975,11 +5975,11 @@
       "uploadedAt": "2026-12-11T12:09:53.017Z"
     },
     "pdfs/ks2_romans_textbook.pdf": {
-      "sha256": "f776f6051abb35f7bb4968476307f1b9da7ce7019eafd927bdbda01080e78368",
-      "md5": "9097b6454935d8d4d1a6d8bbe0873f68",
-      "bytes": 2043124,
-      "mtimeMs": 1796058870936,
-      "uploadedAt": "2026-12-09T23:55:14.482Z"
+      "sha256": "9f1d64028c82f5754583b1626780e81aec707c3d75f8c45b4fc6fc4f2dc8b6df",
+      "md5": "408b2764cda5cc8e6dceda4608b079ee",
+      "bytes": 2067870,
+      "mtimeMs": 1797193933206,
+      "uploadedAt": "2026-12-13T20:32:29.273Z"
     },
     "pdfs/ks2_romans/ks2_romans_pupil_workbook_spine.pdf": {
       "sha256": "c213b564647bbf4c3c1ec83877f631d12502e7d832be9e7d22c6359c42d23fbb",
@@ -6017,11 +6017,11 @@
       "uploadedAt": "2026-12-09T23:55:14.619Z"
     },
     "pdfs/ks2_romans/ks2_romans_textbook.pdf": {
-      "sha256": "f776f6051abb35f7bb4968476307f1b9da7ce7019eafd927bdbda01080e78368",
-      "md5": "9097b6454935d8d4d1a6d8bbe0873f68",
-      "bytes": 2043124,
-      "mtimeMs": 1796058870834,
-      "uploadedAt": "2026-12-09T23:55:14.643Z"
+      "sha256": "9f1d64028c82f5754583b1626780e81aec707c3d75f8c45b4fc6fc4f2dc8b6df",
+      "md5": "408b2764cda5cc8e6dceda4608b079ee",
+      "bytes": 2067870,
+      "mtimeMs": 1797193933207,
+      "uploadedAt": "2026-12-13T20:32:29.280Z"
     },
     "pdfs/ks2_romans/ks2_romans_pupil_workbook.pdf": {
       "sha256": "3b06a7c775a97295565785a2cd29d77a3416550530fa7ba90beda5d6da0ce99b",
@@ -6031,39 +6031,39 @@
       "uploadedAt": "2026-12-11T12:09:53.113Z"
     },
     "pdfs/ks2_romans/lesson_03_boudicca_rebellion_worksheet.pdf": {
-      "sha256": "c8b756256084cee374326ec7d4786f96267b32d6687c61ad4d4a729b7c1a0509",
-      "md5": "60a36d44f3fc71c7ff84e21e6c5f2e52",
-      "bytes": 741608,
-      "mtimeMs": 1796990881285,
-      "uploadedAt": "2026-12-11T12:09:52.618Z"
+      "sha256": "86b78a50aadc626f690a1e861801a9f6dd01c627b23e17be2a4efbd12f897809",
+      "md5": "aa94d44f98298efe9f1ebe5b55391023",
+      "bytes": 738686,
+      "mtimeMs": 1797191784962,
+      "uploadedAt": "2026-12-13T19:59:09.973Z"
     },
     "pdfs/ks2_romans/lesson_02_claudius_invasion_worksheet.pdf": {
-      "sha256": "5ae832a2a5d74e4a65441b8e4be879ce425a214fb633d63e671487242417178b",
-      "md5": "8f97562f9a71772b3ed8e63f81def111",
-      "bytes": 683992,
-      "mtimeMs": 1796990881278,
-      "uploadedAt": "2026-12-11T12:09:52.516Z"
+      "sha256": "7116e7c94fc403c5b331ffdaa801713aacb57e018239dd0212371a861c0cf685",
+      "md5": "8e217677e84984952403e7f90692f9c4",
+      "bytes": 681070,
+      "mtimeMs": 1797191783628,
+      "uploadedAt": "2026-12-13T19:59:09.936Z"
     },
     "pdfs/ks2_romans/lesson_06_roman_legacy_worksheet.pdf": {
-      "sha256": "aa0c75b45a6e967e7c7a9af109f32cbb235dc0bfb23c15c6aa1d24dfd29713ef",
-      "md5": "2ec3171fea3f80c2199449a585d1df97",
-      "bytes": 723635,
-      "mtimeMs": 1796990881298,
-      "uploadedAt": "2026-12-11T12:09:52.787Z"
+      "sha256": "35650e1ca3b700317841ca125e934d34d1968bab5e753a600a208528ebe307f2",
+      "md5": "68e2712ca681e91d88ba4710e78c07c0",
+      "bytes": 720715,
+      "mtimeMs": 1797191789111,
+      "uploadedAt": "2026-12-13T19:59:09.867Z"
     },
     "pdfs/ks2_romans/lesson_04_hadrians_wall_worksheet.pdf": {
-      "sha256": "cf1bcaef966402dc471cd47b20d64c84611f1e48eeb9ac319ee5a0a36c96c65f",
-      "md5": "4ed1b30735937f62f548c060ce39b1ce",
-      "bytes": 779625,
-      "mtimeMs": 1796990881289,
-      "uploadedAt": "2026-12-11T12:09:52.968Z"
+      "sha256": "1907073e62d755ecef47d4672fd59cadfea053a797d039fc624b2f23c26d704e",
+      "md5": "af3dbe6a6c0a293f2ce411422eb0ff34",
+      "bytes": 777116,
+      "mtimeMs": 1797191786254,
+      "uploadedAt": "2026-12-13T19:59:09.885Z"
     },
     "pdfs/ks2_romans/lesson_01_celtic_britain_worksheet.pdf": {
-      "sha256": "68aa7ee1d17ff8fe3473c6b83655455611e4931847d690d33ab0a51a0de09b50",
-      "md5": "70438118364d4d0a7389fef0a54f0763",
-      "bytes": 935049,
-      "mtimeMs": 1796990881269,
-      "uploadedAt": "2026-12-11T12:09:52.717Z"
+      "sha256": "98c5eab5079e695250571b93685585e2c602a7b45782e631e979e57a96c938da",
+      "md5": "05bb0c156a074c407326ca71d3c4e83f",
+      "bytes": 932124,
+      "mtimeMs": 1797191782383,
+      "uploadedAt": "2026-12-13T19:59:09.855Z"
     },
     "pdfs/ks2_stone_to_iron_age_literary_companion.pdf": {
       "sha256": "72beabc5bd141678fb624210159ca3d02c498fc43bcab1f57b55b6c954bfc957",
@@ -6073,11 +6073,11 @@
       "uploadedAt": "2026-12-13T10:31:50.848Z"
     },
     "pdfs/ks2_romans/lesson_05_roman_towns_baths_worksheet.pdf": {
-      "sha256": "00514f833b48a92e2b4e585f3a80cbfeb9257bf1fce74281921d6238b486db2f",
-      "md5": "779819952232855d0d6e4ec429778b35",
-      "bytes": 661801,
-      "mtimeMs": 1796990881292,
-      "uploadedAt": "2026-12-11T12:09:52.762Z"
+      "sha256": "090581cd442a3b9d70fa2027b66eff7671557298f3408ffa810ab6a35e90b5b6",
+      "md5": "9c49a716afaa5ba6359e3bfb60a67bec",
+      "bytes": 658880,
+      "mtimeMs": 1797191787707,
+      "uploadedAt": "2026-12-13T19:59:09.988Z"
     },
     "pdfs/ks2_stone_to_iron_age_pupil_workbook_spine.pdf": {
       "sha256": "0937b9ac864d2d4ccf05759e48c4ecc8af406f911945ae799c1ef991a0cbf251",

@@ -180,8 +180,8 @@
           }
         ],
         "watch_out": "Claudius did not invade for just one reason. He wanted glory to impress Roman senators, plus Britain’s metals, wheat, and taxes.",
-        "prose_hash": "0ddc44cace",
-        "prose_fp": "e0069fc3",
+        "prose_hash": "9633b0cd48",
+        "prose_fp": "e4683ee1",
         "question_hash": "8ac1e3372c"
       },
       {
@@ -225,8 +225,8 @@
           }
         ],
         "watch_out": "Roman soldiers did not swing giant swords wildly. They stayed calm behind locked shields and stabbed neatly with a short gladius.",
-        "prose_hash": "3a0f5f50bb",
-        "prose_fp": "9a1b8943",
+        "prose_hash": "bab9bd5857",
+        "prose_fp": "5b1c0c83",
         "question_hash": "3dd87d4200"
       },
       {
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Emperor Claudius did not fight the whole invasion himself. General Aulus Plautius won at the River Medway before Claudius arrived.",
-        "prose_hash": "49e8ad05b4",
-        "prose_fp": "58f2a566",
+        "prose_hash": "37ff09a933",
+        "prose_fp": "e4f321c2",
         "question_hash": "1dd6081579"
       }
     ],
@@ -317,8 +317,8 @@
           }
         ],
         "watch_out": "The Iceni were not always enemies of Rome. King Prasutagus was a peaceful ally until Roman officials broke his will in AD 60.",
-        "prose_hash": "fec97c4eee",
-        "prose_fp": "6a784840",
+        "prose_hash": "53c7d7a73f",
+        "prose_fp": "84fc1e37",
         "question_hash": "9c4e2c4011"
       },
       {
@@ -362,24 +362,22 @@
           }
         ],
         "watch_out": "Boudicca did not burn just one city—her rebel alliance destroyed three separate Roman settlements: Camulodunum, Londinium, and Verulamium.",
-        "prose_hash": "2123ac5f7f",
-        "prose_fp": "f20c567d",
+        "prose_hash": "fd57087953",
+        "prose_fp": "0da2c2a6",
         "question_hash": "0df460c0a7"
       },
       {
         "stage": 3,
+        "prose_hash": "e6cc045130",
+        "question_hash": "9ee8d4cc31",
         "passage": [
           {
-            "hint": "Clever valley ground",
-            "bullet": "Paulinus positioned 10,000 legionaries inside a narrow wooded valley → funnelled and squashed charging Britons"
+            "hint": "narrow wooded valley",
+            "bullet": "narrow wooded valley → suetonius Paulinus positioned his 10,000 legionaries inside a narrow wooded funnel that protected his flanks and squashed the Britons"
           },
           {
-            "hint": "Disciplined wedge attack",
-            "bullet": "Legionaries hurled javelins and advanced in tight wedges → defeated warriors unable to swing long swords"
-          },
-          {
-            "hint": "Blocked escape route",
-            "bullet": "Parked spectator wagons trapped retreating rebels behind the field → sealed Roman victory and stone-walled Londinium"
+            "hint": "tight wedges",
+            "bullet": "tight wedges → disciplined Roman soldiers hurled javelins and advanced shoulder-to-shoulder in sharp, unstoppable wedges"
           }
         ],
         "context": [
@@ -394,22 +392,20 @@
         ],
         "stems": [
           {
-            "badge": "CLEVER TERRAIN",
-            "stem": "Outnumbered in AD 61, Paulinus chose a ____________ so the huge rebel army could not surround his ____________ legionaries."
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
           },
           {
-            "badge": "TACTICAL ADVANTAGE",
-            "stem": "Squashed together, Britons could barely swing ____________ while disciplined Romans threw javelins and pushed in ____________."
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
           },
           {
-            "badge": "BLOCKED RETREAT",
-            "stem": "Confidence turned into disaster when a ring of ____________ trapped retreating rebels, allowing Rome to rebuild Londinium with ____________."
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
           }
         ],
-        "watch_out": "A much bigger army did not guarantee victory. Narrow valley ground and parked family wagons trapped Boudicca’s fighters.",
-        "prose_hash": "42cf0ac8d7",
-        "prose_fp": "795ecb50",
-        "question_hash": "9ee8d4cc31"
+        "watch_out": "Link facts directly to the question: Ended the revolt and led Rome to rebuild Londinium inside strong stone walls.",
+        "prose_fp": "23c97d3b"
       }
     ],
     "lesson_4": [
@@ -454,8 +450,8 @@
           }
         ],
         "watch_out": "The Vindolanda tablets were not carved in stone. They were postcard-thin wooden sheets written in ink, saved by wet mud.",
-        "prose_hash": "720d904dfc",
-        "prose_fp": "ed24a053",
+        "prose_hash": "7fa96e4fda",
+        "prose_fp": "295d154d",
         "question_hash": "2b67d1c56d"
       },
       {
@@ -499,8 +495,8 @@
           }
         ],
         "watch_out": "Hadrian's Wall does not follow the modern England–Scotland border, and its milecastle gates controlled trade and taxes rather than sealing everyone out.",
-        "prose_hash": "4eb8d1d8ed",
-        "prose_fp": "750c8206",
+        "prose_hash": "0f391448aa",
+        "prose_fp": "65c36d85",
         "question_hash": "56de82c838"
       },
       {
@@ -544,8 +540,8 @@
           }
         ],
         "watch_out": "Not every soldier on Hadrian’s Wall came from Italy. Troops arrived from across Europe, Syria, and North Africa.",
-        "prose_hash": "353f5d7126",
-        "prose_fp": "6a7264c7",
+        "prose_hash": "279994f792",
+        "prose_fp": "0a0610e9",
         "question_hash": "924e365479"
       }
     ],
@@ -591,8 +587,8 @@
           }
         ],
         "watch_out": "Roman roads were built first to march armies and supplies fast. Faster trade for merchants was a useful bonus.",
-        "prose_hash": "ef15be3f97",
-        "prose_fp": "ddea9f2e",
+        "prose_hash": "01b4ae7ad9",
+        "prose_fp": "727bd409",
         "question_hash": "1808ef5c18"
       },
       {
@@ -636,8 +632,8 @@
           }
         ],
         "watch_out": "Roman bathers did not wash with bubbly soap. They rubbed oil on their skin and scraped dirt off with a curved metal strigil.",
-        "prose_hash": "21dd87cef0",
-        "prose_fp": "91fda3d9",
+        "prose_hash": "1fb3710249",
+        "prose_fp": "e52a53b2",
         "question_hash": "242741d89e"
       },
       {
@@ -681,8 +677,8 @@
           }
         ],
         "watch_out": "Not every Briton moved into a mosaic villa. Around nine out of ten people still farmed from smoky thatched roundhouses.",
-        "prose_hash": "d0f3481391",
-        "prose_fp": "785b20a4",
+        "prose_hash": "b4e9f96457",
+        "prose_fp": "346dc12c",
         "question_hash": "5632951f32"
       }
     ],
@@ -728,8 +724,8 @@
           }
         ],
         "watch_out": "Britons did not defeat and drive the Romans out in AD 410. Rome pulled its armies back to defend Italy from invaders.",
-        "prose_hash": "f1f25a8493",
-        "prose_fp": "c27634dd",
+        "prose_hash": "97a85c2650",
+        "prose_fp": "5227fa79",
         "question_hash": "0252bb0bdd"
       },
       {
@@ -773,8 +769,8 @@
           }
         ],
         "watch_out": "Treasures like the Hoxne Hoard were not thrown away as rubbish. Families hid silver underground for safety and never returned.",
-        "prose_hash": "21b507e1c3",
-        "prose_fp": "ef7eb6e4",
+        "prose_hash": "ebfdd52569",
+        "prose_fp": "18088da3",
         "question_hash": "edeed6026c"
       },
       {
@@ -818,8 +814,8 @@
           }
         ],
         "watch_out": "Roman influence did not vanish when soldiers left in AD 410. Our capital city, alphabet, calendar, and town names still show it.",
-        "prose_hash": "77d7191963",
-        "prose_fp": "972c92cf",
+        "prose_hash": "57e5987352",
+        "prose_fp": "c52cbe58",
         "question_hash": "7107d6fcb0"
       }
     ]

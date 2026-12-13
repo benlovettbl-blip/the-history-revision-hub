@@ -71,6 +71,9 @@ export function cleanNarrativeBlockForTts(rawText) {
   s = s.replace(/(?:<br\s*\/?>\s*){2,}|<\/p>\s*<p[^>]*>/gi, ' <short pause> ');
   s = s.replace(/\[\s*\d+(?:\.\d+)?\s*\]/g, ' <short pause> ');
 
+  // 2b. Strip inline phonetic pronunciation guides (e.g. "[vin-doh-LAN-duh]", "[DRAFT]") so TTS never reads names twice
+  s = s.replace(/\s*\[(?=[A-Za-z' -]*[A-Z]{2,})[A-Za-z' -]+\]/g, '');
+
   // 3. Strip Markdown bold/italics & HTML tags while preserving entities cleanly
   s = s.replace(/\*\*([^*]+)\*\*/g, '$1');
   s = s.replace(/\*([^*]+)\*/g, '$1');

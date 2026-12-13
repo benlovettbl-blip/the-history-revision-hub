@@ -323,10 +323,10 @@ function buildTextbookHtml(unitData) {
     .prose-para, .single-reading-col p {
       font-family: 'Lora', Georgia, serif; font-size: 11.5pt; line-height: 1.54; color: #0f172a;
     }
-    .quiz-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.2mm; flex: 1; margin: 3mm 0; }
-    .quiz-card { border: 1.2px solid #cbd5e1; border-top: 3px solid #7c2d12; border-radius: 5px; padding: 2.5mm 3mm; background: #fdfbf7; }
-    .quiz-card-hdr { font-size: 8.2pt; font-weight: 800; color: #7c2d12; margin-bottom: 1.5mm; border-bottom: 1px solid #e2e8f0; padding-bottom: 1mm; }
-    .quiz-card ol { padding-left: 4.5mm; font-size: 7.8pt; line-height: 1.34; color: #1e293b; display: flex; flex-direction: column; gap: 1.2mm; }
+    .quiz-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm; flex: 1; margin: 2mm 0; }
+    .quiz-card { border: 1.2px solid #cbd5e1; border-top: 3px solid #7c2d12; border-radius: 5px; padding: 2mm 2.8mm; background: #fdfbf7; display: flex; flex-direction: column; }
+    .quiz-card-hdr { font-size: 9pt; font-weight: 800; color: #7c2d12; margin-bottom: 1.2mm; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.8mm; line-height: 1.22; }
+    .quiz-card ol { padding-left: 4.8mm; font-size: 8.8pt; line-height: 1.32; color: #0f172a; display: flex; flex-direction: column; gap: 1.1mm; }
     .vocab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm 3.5mm; flex: 1; margin: 3mm 0; align-content: space-between; }
     .vocab-item { border: 1px solid #cbd5e1; border-left: 3px solid #b45309; border-radius: 4px; padding: 1.6mm 2.4mm; background: #fff; }
     .vocab-top { display: flex; justify-content: space-between; align-items: baseline; font-size: 8.2pt; margin-bottom: 0.6mm; }
@@ -452,7 +452,7 @@ function buildTextbookHtml(unitData) {
       <span>MASTER KNOWLEDGE RETRIEVAL QUIZ (30 QUESTIONS)</span>
       <span>PARTNER &amp; WHITEBOARD CHECK • ZERO WRITE-IN</span>
     </div>
-    <div style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:5px; padding:2.2mm 3.5mm; margin-top:2mm; font-size:8pt; color:#1e3a8a;">
+    <div style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:5px; padding:1.8mm 3.2mm; margin-top:1.5mm; font-size:8.6pt; line-height:1.3; color:#1e3a8a;">
       <strong>How to Use:</strong> Test a partner aloud or write answers on mini-whiteboards! Every answer can be found inside Pages 4–9. Please keep this classroom textbook clean—do not write on this page.
     </div>
     <div class="quiz-grid">
@@ -485,14 +485,16 @@ function buildTextbookHtml(unitData) {
       <span>ATLAS OF ROMAN BRITAIN &amp; BIG PICTURE LEGACY</span>
       <span>BACK COVER REFERENCE</span>
     </div>
-    <div style="flex:1; display:flex; flex-direction:column; justify-content:space-between; margin:2.5mm 0;">
-      <div style="text-align:center; border:1.5px solid #cbd5e1; border-radius:7px; padding:2.5mm; background:#f8fafc;">
-        <img src="${mapImg}" alt="Map of Roman Britain" style="max-height:178mm; width:auto; max-width:100%; object-fit:contain;" />
+    <div style="flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:4mm; margin:2.5mm 0;">
+      <div style="text-align:center; border:1.5px solid #cbd5e1; border-radius:7px; padding:3mm; background:#f8fafc; flex:1; display:flex; align-items:center; justify-content:center;">
+        <img src="${mapImg}" alt="Map of Roman Britain" style="max-height:178mm; width:100%; height:auto; max-width:100%; object-fit:contain;" />
       </div>
-      <div style="background:#fdfbf7; border:1.5px solid #fcd34d; border-left:5px solid #7c2d12; border-radius:6px; padding:3.5mm 4.5mm;">
-        <div style="font-size:8pt; font-weight:800; color:#7c2d12; text-transform:uppercase; margin-bottom:1mm;">Big Picture Historian Discussion</div>
-        <p style="font-family:'Lora',serif; font-size:8.6pt; line-height:1.42; color:#1e293b;">
-          <strong>1. Change vs. Continuity:</strong> Why did life change dramatically for rich people in stone villas and towns like Londinium and Aquae Sulis, yet stay much more similar for farmers in countryside roundhouses?<br>
+      <div style="background:#fdfbf7; border:1.5px solid #fcd34d; border-left:5px solid #7c2d12; border-radius:6px; padding:4.5mm 5.5mm;">
+        <div style="font-size:10.2pt; font-weight:800; color:#7c2d12; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:2mm;">Big Picture Historian Discussion</div>
+        <p style="font-family:'Lora',serif; font-size:11pt; line-height:1.55; color:#0f172a; margin-bottom:2.2mm;">
+          <strong>1. Change vs. Continuity:</strong> Why did life change dramatically for rich people in stone villas and towns like Londinium and Aquae Sulis, yet stay much more similar for farmers in countryside roundhouses?
+        </p>
+        <p style="font-family:'Lora',serif; font-size:11pt; line-height:1.55; color:#0f172a;">
           <strong>2. Spot the Roman Clue:</strong> Look at a modern map of Britain—how many towns ending in <em>-chester</em>, <em>-caster</em>, or <em>-cester</em> can your class find?
         </p>
       </div>
