@@ -9,6 +9,10 @@ const UNIT_DATA = {
   "year_group": "Year 7 / Year 8",
   "dates": "c. 900–1500",
   "enquiry": "Why was the medieval world far more connected—and less centred on Western Europe—than old textbooks claimed?",
+  "cover_image": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
+  "homepage_background": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
+  "cover_image_position": "center 35%",
+  "cover_caption": "Mansa Musa of Mali enthroned holding a gold orb, detail from Sheet 6 of the Catalan Atlas attributed to Abraham Cresques (1375, Bibliothèque nationale de France, Public Domain).",
   "synopsis": "Between 900 and 1500, global learning, gold, spices, and power flowed across Baghdad, Cairo, Córdoba, monsoon seas, Mongol highways, Levantine ports, Mansa Musa’s Mali, Songhai, Benin, and Great Zimbabwe.",
   "era_atlas": {
     "title": "Pre-1500 Connected Worlds Atlas (c. 900–1500)",
