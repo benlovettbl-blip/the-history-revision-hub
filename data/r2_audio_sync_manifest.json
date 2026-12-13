@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T17:36:34.739Z",
+  "updatedAt": "2026-12-13T18:28:40.291Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -11365,18 +11365,18 @@
       "uploadedAt": "2026-11-30T09:23:41.147Z"
     },
     "audio/lessons/ks2_ww2/lesson_1_b1.mp3": {
-      "sha256": "336ecd12c48c28e31fc94699bc917a6e0347b01450570fe293cdfb14d1370498",
-      "md5": "a3e92d554985dc7268ab1eb67349bd23",
-      "bytes": 177548,
-      "mtimeMs": 1796024703282,
-      "uploadedAt": "2026-11-30T09:23:41.167Z"
+      "sha256": "8dbe2e6304a8708addc322ddf9a48c42fb4c690a8e092fe6966a746ec622d039",
+      "md5": "4031a9a92f6aaad5a0c6c13e58141020",
+      "bytes": 164876,
+      "mtimeMs": 1797186490952,
+      "uploadedAt": "2026-12-13T18:28:40.016Z"
     },
     "audio/lessons/ks2_ww2/lesson_1_b2.mp3": {
-      "sha256": "f8d3d3e64bca263dcc46daf4b0f5144f6271130541b1e35fd90ae170743e4cc5",
-      "md5": "13ced5b8c514eac16610fd9713650205",
-      "bytes": 156716,
-      "mtimeMs": 1796024703660,
-      "uploadedAt": "2026-11-30T09:23:41.170Z"
+      "sha256": "95a816ac1eb2a1660055ed80a26fc5ebbaac5e6ecd71bca40b81046954305f7f",
+      "md5": "cabe78cd15bb0e9dda319769ea14342e",
+      "bytes": 156044,
+      "mtimeMs": 1797186491295,
+      "uploadedAt": "2026-12-13T18:28:39.990Z"
     },
     "audio/lessons/ks2_ww2/lesson_1_prologue.mp3": {
       "sha256": "520760f5d9ae8c101e5c91cb1a06ae1ff3bafab8fedbccbd3bff4bcd63c113ac",
@@ -11393,18 +11393,18 @@
       "uploadedAt": "2026-11-30T09:23:41.177Z"
     },
     "audio/lessons/ks2_ww2/lesson_10_b3.mp3": {
-      "sha256": "2f1f7df168d55aea7c44f5245194e4de67394f4b47c51d662c0ae96212741a3a",
-      "md5": "58b4aec42222f987707b5bda1957fbd6",
-      "bytes": 146924,
-      "mtimeMs": 1796024700658,
-      "uploadedAt": "2026-11-30T09:23:41.201Z"
+      "sha256": "096ea757028c9d80bb45570f6baf00ea4ab14f7351a129a2b64fa136e5b00349",
+      "md5": "098468bd6e3265ce47d22b93c2869d98",
+      "bytes": 148844,
+      "mtimeMs": 1797186490256,
+      "uploadedAt": "2026-12-13T18:28:40.009Z"
     },
     "audio/lessons/ks2_ww2/lesson_10_b2.mp3": {
-      "sha256": "af1495aac37b43581e79871195391a615a72376d737ee09e9938532bf595cfa3",
-      "md5": "c881512fc594b4b16a74b7f2894156fc",
-      "bytes": 170828,
-      "mtimeMs": 1796024700268,
-      "uploadedAt": "2026-11-30T09:23:41.206Z"
+      "sha256": "21c65740c35724a0aa308e7fa61231a56e64214ee7a054a98209da532499315e",
+      "md5": "5173697822f1d1a3c267e3196e7ece73",
+      "bytes": 160460,
+      "mtimeMs": 1797186489830,
+      "uploadedAt": "2026-12-13T18:28:39.940Z"
     },
     "audio/lessons/ks2_victorian_britain/lesson_5_b1.mp3": {
       "sha256": "894df72c9e74151ce2fdfef554742afbfeb8de4af81515b319ba3cd81594e803",
@@ -11414,25 +11414,25 @@
       "uploadedAt": "2026-11-30T09:23:41.210Z"
     },
     "audio/lessons/ks2_ww2/lesson_10_b1.mp3": {
-      "sha256": "c8a6ac12bf7158026ec4f5387a3943bd1232e3f6d07e1ab089e174524466d415",
-      "md5": "4449a003e1e534507cb3c40cc23131ea",
-      "bytes": 179276,
-      "mtimeMs": 1796024699852,
-      "uploadedAt": "2026-11-30T09:23:41.215Z"
+      "sha256": "a9eb647eadd73278c0d4d6a8d617eb0dc1bb8965efccffb89a0072bd093fe1cf",
+      "md5": "310fdd064ca11709689cc1ec173333f5",
+      "bytes": 171980,
+      "mtimeMs": 1797186489483,
+      "uploadedAt": "2026-12-13T18:28:39.956Z"
     },
     "audio/lessons/ks2_ww2/lesson_11_b3.mp3": {
-      "sha256": "9c11da5ff1c5ba5406fbefd529cfb3c8c17d3e6e8422a6a7e432193812e4e099",
-      "md5": "0192f90efe7ac656622c7d3c713cc2e1",
-      "bytes": 155468,
-      "mtimeMs": 1796024673257,
-      "uploadedAt": "2026-11-30T09:23:41.220Z"
+      "sha256": "58e010acf4df59fbfc147745fe11b45b16c4330a4020aeedc8c8b03dd09abfe0",
+      "md5": "20964b03ae0f11e808751b719c19271c",
+      "bytes": 148460,
+      "mtimeMs": 1797186457210,
+      "uploadedAt": "2026-12-13T18:27:47.707Z"
     },
     "audio/lessons/ks2_ww2/lesson_11_b1.mp3": {
-      "sha256": "e0db8cfea8fe2add1135f15ffe22d606e77f6ecaf2aa19943131fd03b48aeb31",
-      "md5": "3d2d1702e8d9ea631c3fa6bc1358592c",
-      "bytes": 147692,
-      "mtimeMs": 1796024669138,
-      "uploadedAt": "2026-11-30T09:23:41.225Z"
+      "sha256": "7cf7602702ee064e7837bc8731b26104ba566f564993fafe77f1c3c704ccea15",
+      "md5": "f18b153bf214db4b773e4e6c27cb7011",
+      "bytes": 147980,
+      "mtimeMs": 1797186456332,
+      "uploadedAt": "2026-12-13T18:27:47.682Z"
     },
     "audio/lessons/ks2_ww2/lesson_10_prologue.mp3": {
       "sha256": "d6e5c78f67938cbf8ebc5994a7992d5caa0ff9ca7312603e7d42623398363f41",
@@ -11449,18 +11449,18 @@
       "uploadedAt": "2026-11-30T09:23:41.243Z"
     },
     "audio/lessons/ks2_ww2/lesson_2_b1.mp3": {
-      "sha256": "6945df7af7668a295649bec625a625f5c984baa52bef68c521435da01ce05254",
-      "md5": "6727627107b76189640c83d1ff15f9c3",
-      "bytes": 162668,
-      "mtimeMs": 1796024704471,
-      "uploadedAt": "2026-11-30T09:23:41.247Z"
+      "sha256": "456c0d610984727010d75ed99c581394a939b8f5aa5228500d1f04e21b5fe0e8",
+      "md5": "496db4630fe6d24a4e34e1e844ef73ed",
+      "bytes": 152684,
+      "mtimeMs": 1797186492093,
+      "uploadedAt": "2026-12-13T18:28:39.949Z"
     },
     "audio/lessons/ks2_ww2/lesson_11_b2.mp3": {
-      "sha256": "e34062e27a5a8025d4b108e1bac791a03c05e89a45d4786a92fb110c57753674",
-      "md5": "e8d63b86b8878a16de04056d101beeab",
-      "bytes": 153836,
-      "mtimeMs": 1796024672447,
-      "uploadedAt": "2026-11-30T09:23:41.251Z"
+      "sha256": "84def9c1f60c6fa82b1d91424785add601a7015891c0ee6ab0edb08d1bc7a7ea",
+      "md5": "c98009140d44ae9608de49b82dbd373f",
+      "bytes": 141260,
+      "mtimeMs": 1797186456696,
+      "uploadedAt": "2026-12-13T18:27:47.765Z"
     },
     "audio/lessons/ks2_ww2/lesson_3_prologue.mp3": {
       "sha256": "b36a47e1d1af38da5a9d4adae4934bc013926bdfd699b18d8a80741d8fcc6dd8",
@@ -11470,18 +11470,18 @@
       "uploadedAt": "2026-12-12T21:28:04.581Z"
     },
     "audio/lessons/ks2_ww2/lesson_2_b3.mp3": {
-      "sha256": "0f1325a0d8aa6e8a04fd1e2286a2fa37c70f175b4e062795f1581e81e98bfe57",
-      "md5": "96cf832b52d85845c3870cb59ae6eb41",
-      "bytes": 159500,
-      "mtimeMs": 1796024705359,
-      "uploadedAt": "2026-11-30T09:23:41.259Z"
+      "sha256": "991206ed77186703917be9ee96df010e9718b138a0ff7276273f85adf2a1f387",
+      "md5": "8ec6f6a3330c8863c1008b6b68fc5b7e",
+      "bytes": 151436,
+      "mtimeMs": 1797186492883,
+      "uploadedAt": "2026-12-13T18:28:39.953Z"
     },
     "audio/lessons/ks2_ww2/lesson_3_b1.mp3": {
-      "sha256": "4033fd3c90075f1332d7f3d80e54de133915b8c38ff7122966f74a5df658679b",
-      "md5": "3f7bff0b1b614b5c1a8c2fa433af9c9e",
-      "bytes": 161516,
-      "mtimeMs": 1796024705792,
-      "uploadedAt": "2026-11-30T09:23:41.278Z"
+      "sha256": "917bfe88173ae35f868d8e47a1f070b187653c057af04452951a20832b42ae8e",
+      "md5": "da6b66e0caf66f93314d96e7f5cece47",
+      "bytes": 143756,
+      "mtimeMs": 1797186493266,
+      "uploadedAt": "2026-12-13T18:28:39.998Z"
     },
     "audio/lessons/ks2_ww2/lesson_2_prologue.mp3": {
       "sha256": "b02a4992ca3ca4c4eba477ebb4080bee689fed44f231e44883cab5f0eceb0986",
@@ -11491,25 +11491,25 @@
       "uploadedAt": "2026-11-30T09:23:41.285Z"
     },
     "audio/lessons/ks2_ww2/lesson_2_b2.mp3": {
-      "sha256": "4a8be247b940a02b9165308cab0dddfad52c71a180959df71144a70946e5e49c",
-      "md5": "4152f046a9c57156b241a3dea70d2b74",
-      "bytes": 150668,
-      "mtimeMs": 1796024704925,
-      "uploadedAt": "2026-11-30T09:23:41.287Z"
+      "sha256": "15d2face926e6de402ea54730080a7b788cfc787ba847c006ca321309cae109f",
+      "md5": "e7d1beacc8ff7241177484e457bb66ce",
+      "bytes": 152972,
+      "mtimeMs": 1797186492473,
+      "uploadedAt": "2026-12-13T18:28:39.978Z"
     },
     "audio/lessons/ks2_ww2/lesson_4_b1.mp3": {
-      "sha256": "1d18a0361ce0eea47ebdccc153fe473f8782f1a001f4e3a0416dd283acdf0815",
-      "md5": "b8e0a7ddd25752c4ee2f2f223a14b151",
-      "bytes": 172076,
-      "mtimeMs": 1796024706973,
-      "uploadedAt": "2026-11-30T09:23:41.294Z"
+      "sha256": "7b2f3dbaf2aec86bdcd3c624778fe8ceb523ba30452d32f1ffb2221a1fb0e10c",
+      "md5": "efa297aed9291dabf976685e721f6dfa",
+      "bytes": 171980,
+      "mtimeMs": 1797186494394,
+      "uploadedAt": "2026-12-13T18:28:39.969Z"
     },
     "audio/lessons/ks2_ww2/lesson_5_b1.mp3": {
-      "sha256": "67e247a4942077792e192d2d089ba1860664d966b5f5068b267b3639f9a1061e",
-      "md5": "ac62e878775c334b9e7c83ad39f38cc9",
-      "bytes": 159980,
-      "mtimeMs": 1796024708054,
-      "uploadedAt": "2026-11-30T09:23:41.311Z"
+      "sha256": "7cf69c6e79af29e2768dc558c0a13e71f2a9562a8a919135621e6efc506ef27e",
+      "md5": "43a40fcecd25b03d98946f5f95769739",
+      "bytes": 157964,
+      "mtimeMs": 1797186495536,
+      "uploadedAt": "2026-12-13T18:28:40.030Z"
     },
     "audio/lessons/ks2_ww2/lesson_4_prologue.mp3": {
       "sha256": "001653c7688f02d3666e9a69ded1b5dedbfdaf0e965df16230b170f1f8c57428",
@@ -11519,46 +11519,46 @@
       "uploadedAt": "2026-11-30T09:23:41.317Z"
     },
     "audio/lessons/ks2_ww2/lesson_3_b3.mp3": {
-      "sha256": "9a82d6835c32b7031407c5fd8e7545889a03f5d1f6a2328e8ee4485d27f7e3b3",
-      "md5": "237a65f53b1e90e78b99644a1588e735",
-      "bytes": 183980,
-      "mtimeMs": 1796024706583,
-      "uploadedAt": "2026-11-30T09:23:41.320Z"
+      "sha256": "cf65126b19fb885a5464ad6009232b3ca7884b2995d99e7c805a173df1787a25",
+      "md5": "9c59ef1c33fcd168bb85cf083ac6bae4",
+      "bytes": 171692,
+      "mtimeMs": 1797186494004,
+      "uploadedAt": "2026-12-13T18:28:39.944Z"
     },
     "audio/lessons/ks2_ww2/lesson_1_b3.mp3": {
-      "sha256": "f6c7a1c47236d60c8934c7ea9c10f1d6e5d65c09ef0b1b9b07aa510fd41e27bb",
-      "md5": "4fd7ad7923c2ff0947b2d603a78ce1a1",
-      "bytes": 172076,
-      "mtimeMs": 1796024704072,
-      "uploadedAt": "2026-11-30T09:23:41.321Z"
+      "sha256": "327e5f38221da9137ddb26e33da2e67ac09255a215c99d893db525ba5c2f86f2",
+      "md5": "13605f742e8df3bf5d8e802cc577351d",
+      "bytes": 163916,
+      "mtimeMs": 1797186491709,
+      "uploadedAt": "2026-12-13T18:28:39.973Z"
     },
     "audio/lessons/ks2_ww2/lesson_4_b2.mp3": {
-      "sha256": "22cf4b33541436ac45aae590ed71e661d92572e372f0fe4ae5e79ec1b740f999",
-      "md5": "7b692636775d1267d8c480b25e5c693a",
-      "bytes": 169964,
-      "mtimeMs": 1796024707341,
-      "uploadedAt": "2026-11-30T09:23:41.325Z"
+      "sha256": "f4c67c3566a14d1e4d9f3374c927abdb4b944b1a39a062e300cef0f5cadff78c",
+      "md5": "1fefc3b99e4fe114aa40025e4f86b158",
+      "bytes": 165836,
+      "mtimeMs": 1797186494774,
+      "uploadedAt": "2026-12-13T18:28:39.961Z"
     },
     "audio/lessons/ks2_ww2/lesson_5_b2.mp3": {
-      "sha256": "142b62873c721842844bce76a3ed106b79a42bcefab3dbdca29381d4a0aab5e1",
-      "md5": "4f1851cd9b74ae9a02112cbf3b19b9e0",
-      "bytes": 148940,
-      "mtimeMs": 1796024708427,
-      "uploadedAt": "2026-11-30T09:23:41.329Z"
+      "sha256": "568dae6a89117f3d171ffb7e3e4f72593ac7bc7654166c021f79a75bd8e86349",
+      "md5": "8ff81737620a99c1db805a868d7195a4",
+      "bytes": 136172,
+      "mtimeMs": 1797186495887,
+      "uploadedAt": "2026-12-13T18:28:40.219Z"
     },
     "audio/lessons/ks2_ww2/lesson_4_b3.mp3": {
-      "sha256": "6aeade687e71528027c90366f39aadffe6a98f0ca81a7fb4e393d7ca48aa7e2f",
-      "md5": "99a38cf917a5a222274c838673cae3d2",
-      "bytes": 154796,
-      "mtimeMs": 1796024707693,
-      "uploadedAt": "2026-11-30T09:23:41.334Z"
+      "sha256": "ef341329f08ff2e473b861ae067d9212637a45e437e4a85423f3c192a77fe29a",
+      "md5": "db6fa78ec8014c52966835e1939b99a7",
+      "bytes": 164876,
+      "mtimeMs": 1797186495184,
+      "uploadedAt": "2026-12-13T18:28:40.003Z"
     },
     "audio/lessons/ks2_ww2/lesson_3_b2.mp3": {
-      "sha256": "a9e6af76c52a93acca5a83a7fa725da9381624909854caef7bef400e6a50b581",
-      "md5": "b8fa72a5da88f5824e4ad623e0bec93e",
-      "bytes": 167948,
-      "mtimeMs": 1796024706169,
-      "uploadedAt": "2026-11-30T09:23:41.347Z"
+      "sha256": "8b8e51e9e2dbd4964dd70f88a5c5777f9290e4756b86e77d422b53dac70d6db2",
+      "md5": "336592c4e77e883e9a14683a4c224de5",
+      "bytes": 162188,
+      "mtimeMs": 1797186493612,
+      "uploadedAt": "2026-12-13T18:28:39.966Z"
     },
     "audio/lessons/ks2_ww2/lesson_5_prologue.mp3": {
       "sha256": "a35b44e2056c2f8ca37686f55db487909ac3187d01da6b96da07354980eeff0e",
@@ -11575,46 +11575,46 @@
       "uploadedAt": "2026-11-30T09:23:41.356Z"
     },
     "audio/lessons/ks2_ww2/lesson_6_b2.mp3": {
-      "sha256": "9475ffa9ac2bc143df26a6f67d09e7dfecfb366e12a0bf02dc97a8b486b0e429",
-      "md5": "22f0aa17f81645f7c8d6bc5d75b6ef0c",
-      "bytes": 150668,
-      "mtimeMs": 1796024694466,
-      "uploadedAt": "2026-11-30T09:23:41.368Z"
+      "sha256": "1acc1c350fdefa7b774dacb050784b34ece2e43e58da91668d14cae8fdc8286e",
+      "md5": "aa99236ad8681c9de7656ad0ae492dfc",
+      "bytes": 135596,
+      "mtimeMs": 1797186485320,
+      "uploadedAt": "2026-12-13T18:28:40.252Z"
     },
     "audio/lessons/ks2_ww2/lesson_7_b1.mp3": {
-      "sha256": "71ac01115dcf43c8b8f9e6d22e51cf0382e62d6a0da74a79b1067bee4cfd159d",
-      "md5": "d6b81fdac8d891b20aa80cf059309cfc",
-      "bytes": 176876,
-      "mtimeMs": 1796024695588,
-      "uploadedAt": "2026-11-30T09:23:41.373Z"
+      "sha256": "1ab9ceb7cddc66ead6b9702d19fc7e2c67b828cc8f0f28eb77484c215fe03f55",
+      "md5": "22608f9c3f34ccdbc88c2360e46f5ba6",
+      "bytes": 171020,
+      "mtimeMs": 1797186486079,
+      "uploadedAt": "2026-12-13T18:28:40.229Z"
     },
     "audio/lessons/ks2_ww2/lesson_7_b2.mp3": {
-      "sha256": "9db38ae25cec4d39e1fee78097671130e84695587888aeca6643e61e671cb6a9",
-      "md5": "6828928a789aeef2e8ca73e31ddf4e35",
-      "bytes": 147596,
-      "mtimeMs": 1796024696080,
-      "uploadedAt": "2026-11-30T09:23:41.381Z"
+      "sha256": "fc87ae34bb9cb54bb9e8fead2a4941ff7cdf1e3634dfa0d5fc6c7072e23f9ccd",
+      "md5": "ccc0334e6b62cfe8d8abe9863f2d9aed",
+      "bytes": 143180,
+      "mtimeMs": 1797186486413,
+      "uploadedAt": "2026-12-13T18:28:40.218Z"
     },
     "audio/lessons/ks2_ww2/lesson_5_b3.mp3": {
-      "sha256": "54af0c23e7bbb3468615d699dab0e0926986e9b1d032f33b823a541bca248d88",
-      "md5": "4127a2c2424a7e05e83463abbb175e97",
-      "bytes": 173036,
-      "mtimeMs": 1796024708848,
-      "uploadedAt": "2026-11-30T09:23:41.385Z"
+      "sha256": "ff5ce13a348fc6d12f7d43cbd773f106d91d18adb442f78de783dfdcb76ef8e0",
+      "md5": "19d0d59624d4f6b365c6d8fb20186d9e",
+      "bytes": 169676,
+      "mtimeMs": 1797186496262,
+      "uploadedAt": "2026-12-13T18:28:40.137Z"
     },
     "audio/lessons/ks2_ww2/lesson_6_b1.mp3": {
-      "sha256": "f867fa9fc48ff27eb3a795fc729b69bfe1e07c55defff33cd63ff31433814d06",
-      "md5": "45e1a912ab6c762fb7410afe41278b88",
-      "bytes": 177260,
-      "mtimeMs": 1796024694034,
-      "uploadedAt": "2026-11-30T09:23:41.389Z"
+      "sha256": "dd79430822a8a6a66471753e6e136bf146498a6a05cf4d2bebc3d28977e794d0",
+      "md5": "99c8e3eca5cbadbb50f0139cd5d7def5",
+      "bytes": 162956,
+      "mtimeMs": 1797186484961,
+      "uploadedAt": "2026-12-13T18:28:40.226Z"
     },
     "audio/lessons/ks2_ww2/lesson_7_b3.mp3": {
-      "sha256": "7619a3b36f182889eea529a22a461685c8686c4a9e77482a928a99fa9717feaf",
-      "md5": "483178a06d298b89865f8d1659221350",
-      "bytes": 149036,
-      "mtimeMs": 1796024696580,
-      "uploadedAt": "2026-11-30T09:23:41.392Z"
+      "sha256": "7b470a840cf2d8a0a9d8f41db679482e4841ace67a77cf61b094f8a51a3fef6f",
+      "md5": "027d7ed9c222d0286cdbb60725abc832",
+      "bytes": 141740,
+      "mtimeMs": 1797186486761,
+      "uploadedAt": "2026-12-13T18:28:40.158Z"
     },
     "audio/lessons/ks2_ww2/lesson_7_prologue.mp3": {
       "sha256": "d522d3fa69fa82c65d75dd057c193af2d9a7395b3bcb572095cee2972d3ccc65",
@@ -11624,25 +11624,25 @@
       "uploadedAt": "2026-11-30T09:23:41.395Z"
     },
     "audio/lessons/ks2_ww2/lesson_8_b1.mp3": {
-      "sha256": "51342be16bc4a4781fd58e902a4b0fb44989355f67d7b958f358a8a8f05b2924",
-      "md5": "c16d3dd5716d9ff4ac749deaeb876ddd",
-      "bytes": 158732,
-      "mtimeMs": 1796024697088,
-      "uploadedAt": "2026-11-30T09:23:41.412Z"
+      "sha256": "6e5aa0bc9c8364c251f0dec6542ce6fa8e0a6c61dfc52bc130f2bd9681941c9d",
+      "md5": "988245bdb4b0af0f05eb1e873319ac37",
+      "bytes": 161420,
+      "mtimeMs": 1797186487235,
+      "uploadedAt": "2026-12-13T18:28:40.155Z"
     },
     "audio/lessons/ks2_ww2/lesson_8_b2.mp3": {
-      "sha256": "4a778e2c4f8897a26031b98e49850663c72a8e3fb2bbc3ebb9d36233a8845b0f",
-      "md5": "bc8c321e2bda770e65094ca20292a16a",
-      "bytes": 150476,
-      "mtimeMs": 1796024697542,
-      "uploadedAt": "2026-11-30T09:23:41.422Z"
+      "sha256": "8e8b4ee40a010eb67c614bb33444499356faff6e6adc12439b67191dc500864d",
+      "md5": "a21b47e755c3f92b300d60735f547b90",
+      "bytes": 125420,
+      "mtimeMs": 1797186487661,
+      "uploadedAt": "2026-12-13T18:28:40.163Z"
     },
     "audio/lessons/ks2_ww2/lesson_9_b1.mp3": {
-      "sha256": "2bc63969c1d0a9503f6f6ce5682b609207ed5acbe2fe50bc4ad493aee65a34fe",
-      "md5": "6a998230c037af043511550a6455a531",
-      "bytes": 163724,
-      "mtimeMs": 1796024698477,
-      "uploadedAt": "2026-11-30T09:23:41.436Z"
+      "sha256": "0aae231b5062910c38a2cb332b1129516da53c7281ec0e76c8e3f902ff766405",
+      "md5": "8911852652e735397f470c50945bc135",
+      "bytes": 150476,
+      "mtimeMs": 1797186488404,
+      "uploadedAt": "2026-12-13T18:28:40.219Z"
     },
     "audio/lessons/ks2_ww2/lesson_8_prologue.mp3": {
       "sha256": "5e18d8d2454e0201374ae1fb590956724815e94ca053adf6150c4861015310fe",
@@ -11652,32 +11652,32 @@
       "uploadedAt": "2026-12-12T21:28:04.518Z"
     },
     "audio/lessons/ks2_ww2/lesson_6_b3.mp3": {
-      "sha256": "630c4df7e7aaacf74e0ce40e6077ab87214e6eb3954ff358e196fa53620ee162",
-      "md5": "d065f6c555316c0a288662513cfdfd95",
-      "bytes": 178220,
-      "mtimeMs": 1796024694964,
-      "uploadedAt": "2026-11-30T09:23:41.448Z"
+      "sha256": "dfa66c8b9f494e9169b39e48d76b113d02f315ccc5657cfa13883b27563bc533",
+      "md5": "818233a78fbe674f122a0719f45b3913",
+      "bytes": 170924,
+      "mtimeMs": 1797186485694,
+      "uploadedAt": "2026-12-13T18:28:40.169Z"
     },
     "audio/lessons/ks2_ww2/timings.json": {
-      "sha256": "f3c6096bbb70ba2a0627d79f0440a5b1f6c16b8d2c94f1669fc3df2b45cc2332",
-      "md5": "bd05395c34c867cd7e2cb1b09f3923d9",
-      "bytes": 12373,
-      "mtimeMs": 1797110641145,
-      "uploadedAt": "2026-12-12T21:28:04.521Z"
+      "sha256": "11659925e3151b92108e04a816e6588d1792051cb1e1e4a9fc3f0816cb3aa244",
+      "md5": "c3a67418a78f8a0117ba8a414d2ce8a5",
+      "bytes": 12556,
+      "mtimeMs": 1797186501931,
+      "uploadedAt": "2026-12-13T18:28:40.290Z"
     },
     "audio/lessons/ks2_ww2/lesson_9_b2.mp3": {
-      "sha256": "247dcde95216ba5b2e0c70e1d92952f5de5c8916607428415b09c9e74457452a",
-      "md5": "2b58c0168cc13fc923d7639da3b2c68d",
-      "bytes": 169292,
-      "mtimeMs": 1796024698983,
-      "uploadedAt": "2026-11-30T09:23:41.465Z"
+      "sha256": "e5eaf1dc2062ae86cf0aa0300e73b9be4e2a4d0d0e7e0ca1a0ef1943f188061e",
+      "md5": "cf2223a67b55223f1b0748580e7ad819",
+      "bytes": 136748,
+      "mtimeMs": 1797186488758,
+      "uploadedAt": "2026-12-13T18:28:40.218Z"
     },
     "audio/lessons/ks2_ww2/lesson_8_b3.mp3": {
-      "sha256": "90a0c8822373da16aca72aa02d705255c990c722959ab0702f900d8658956aa1",
-      "md5": "284331d87155814b9466e762d0a9f001",
-      "bytes": 175148,
-      "mtimeMs": 1796024697970,
-      "uploadedAt": "2026-11-30T09:23:41.471Z"
+      "sha256": "2f1cb7657b72ce7ea2800f7daefe4f1021106e85bae9cdff0350598f3585db57",
+      "md5": "d85fa7e252ff261426881c066dc4998d",
+      "bytes": 162380,
+      "mtimeMs": 1797186488047,
+      "uploadedAt": "2026-12-13T18:28:40.233Z"
     },
     "audio/lessons/medieval_england/lesson_1_b1.mp3": {
       "sha256": "d36053a6d12847a31ce49fdd24f6b468015b9b1f772d6b7ede5bb5d76078014b",
@@ -11729,11 +11729,11 @@
       "uploadedAt": "2026-11-30T09:23:41.525Z"
     },
     "audio/lessons/ks2_ww2/lesson_9_b3.mp3": {
-      "sha256": "8496744b96f9c0ffd0b4854d2f548573b800f88118020756f17d3fd6bb01154a",
-      "md5": "af9dceaf9d386629a58cc9523d2a4dc2",
-      "bytes": 173324,
-      "mtimeMs": 1796024699428,
-      "uploadedAt": "2026-11-30T09:23:41.529Z"
+      "sha256": "e1d10740f379e47ef99a8bd4cfe4f01b5040f2bfee8d3a38c0cebb35f70d6ccc",
+      "md5": "0c6f49954b4e292854caab1fe16553c5",
+      "bytes": 165356,
+      "mtimeMs": 1797186489113,
+      "uploadedAt": "2026-12-13T18:28:40.219Z"
     },
     "audio/lessons/medieval_england/lesson_2_b2.mp3": {
       "sha256": "bbdfdf799c8fcd480c76f19286694258303d3b6919f204665ad862ad51ff2df2",

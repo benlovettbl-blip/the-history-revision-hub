@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "That first air raid siren on 3 September 1939 was a false alarm. Heavy Blitz bombing did not hit London until September 1940.",
-        "prose_hash": "7b43dc0900",
-        "prose_fp": "18401a08",
+        "prose_hash": "7729789b9d",
+        "prose_fp": "cf0cd723",
         "question_hash": "941445ab3a"
       },
       {
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Millions of people carried gas masks everywhere in 1939. Thankfully, poison gas bombs were never dropped on British towns.",
-        "prose_hash": "db72d9b956",
-        "prose_fp": "c44c2731",
+        "prose_hash": "c52e41a16a",
+        "prose_fp": "9b9dd87e",
         "question_hash": "cd1b2bd505"
       },
       {
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "The Blackout began on 1 September 1939, two nights before war started. ARP wardens were local volunteers, not armed soldiers.",
-        "prose_hash": "2c2032d2e6",
-        "prose_fp": "f5fc3072",
+        "prose_hash": "43fa506841",
+        "prose_fp": "1e45dfba",
         "question_hash": "337d42427f"
       }
     ],
@@ -180,13 +180,13 @@
           }
         ],
         "watch_out": "Operation Pied Piper was voluntary for parents rather than forced by law, and it moved teachers and mothers with infants alongside schoolchildren.",
-        "prose_hash": "24d87ce990",
-        "prose_fp": "76b9a2c4",
+        "prose_hash": "cef0c35475",
+        "prose_fp": "0838b0ff",
         "question_hash": "bcf3f9bb36"
       },
       {
         "stage": 2,
-        "prose_hash": "eeaf57a5b0",
+        "prose_hash": "eeccc07792",
         "question_hash": "6fe84fbd41",
         "passage": [
           {
@@ -227,7 +227,7 @@
           }
         ],
         "watch_out": "Not every host family volunteered freely. People with spare bedrooms had to take evacuees by law and got a small food payment.",
-        "prose_fp": "39ed76aa"
+        "prose_fp": "89ab106a"
       },
       {
         "stage": 3,
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Evacuation was never just one story. Many children loved warm country homes, while others felt homesick and went back early.",
-        "prose_hash": "cc0490642d",
-        "prose_fp": "750272ad",
+        "prose_hash": "ab451c53ba",
+        "prose_fp": "c3fe01bc",
         "question_hash": "f88b91f265"
       }
     ],
@@ -317,8 +317,8 @@
           }
         ],
         "watch_out": "Jewish families in Germany were not outsiders. They made up under one percent of people and had lived as German citizens for centuries.",
-        "prose_hash": "4c0e22b479",
-        "prose_fp": "06cd31c5",
+        "prose_hash": "bc3905814f",
+        "prose_fp": "c0899783",
         "question_hash": "33c2de41e8"
       },
       {
@@ -362,8 +362,8 @@
           }
         ],
         "watch_out": "Nazi persecution did not start overnight with camps. After 1933, over 400 laws took away jobs, rights, and freedoms step by step.",
-        "prose_hash": "77427b4887",
-        "prose_fp": "2d76fcbe",
+        "prose_hash": "3c8e8b895d",
+        "prose_fp": "c2c8f079",
         "question_hash": "a295cab502"
       },
       {
@@ -407,8 +407,8 @@
           }
         ],
         "watch_out": "The November Pogrom, or Kristallnacht, was not an accidental riot. Nazi gangs organised attacks across Germany and Austria, followed by a school ban.",
-        "prose_hash": "28b5aef084",
-        "prose_fp": "7b02f47d",
+        "prose_hash": "73cd80b2bd",
+        "prose_fp": "7026da14",
         "question_hash": "22a902f60a"
       }
     ],
@@ -454,8 +454,8 @@
           }
         ],
         "watch_out": "Do not mix up the Kindertransport with British evacuation. Kindertransport children were refugees fleeing Nazi danger in Europe without their parents.",
-        "prose_hash": "71233cd604",
-        "prose_fp": "56d9db6a",
+        "prose_hash": "51cfe70e34",
+        "prose_fp": "781cfc96",
         "question_hash": "ebc36efab3"
       },
       {
@@ -499,8 +499,8 @@
           }
         ],
         "watch_out": "Vera’s parents did not send her away easily. Nazi troops occupied Prague in March 1939, and strict rules stopped parents boarding rescue trains.",
-        "prose_hash": "f2456b2258",
-        "prose_fp": "09b48ff2",
+        "prose_hash": "16b59803c7",
+        "prose_fp": "1b152cf1",
         "question_hash": "9bd7dde6d7"
       },
       {
@@ -544,8 +544,8 @@
           }
         ],
         "watch_out": "Kindertransport children did not fly to Britain. They rode trains across Germany to the Netherlands, sailed to Harwich, and reached London by rail.",
-        "prose_hash": "7da7b115fb",
-        "prose_fp": "9fe31d62",
+        "prose_hash": "924949dfc5",
+        "prose_fp": "f58bb229",
         "question_hash": "dc08132fae"
       }
     ],
@@ -591,8 +591,8 @@
           }
         ],
         "watch_out": "Nicholas Winton was not a politician or soldier. He was a 29-year-old London stockbroker who gave up his skiing holiday to help.",
-        "prose_hash": "adf64bf310",
-        "prose_fp": "0b0f04eb",
+        "prose_hash": "7c9acab6b5",
+        "prose_fp": "84cdf01c",
         "question_hash": "fc6324f874"
       },
       {
@@ -636,8 +636,8 @@
           }
         ],
         "watch_out": "Nicholas Winton never claimed he worked alone. Brave teammates in Prague like Doreen Warriner and Trevor Chadwick put children onto trains.",
-        "prose_hash": "25decf862f",
-        "prose_fp": "7fe0f7bc",
+        "prose_hash": "8e4ab500b8",
+        "prose_fp": "c52619d1",
         "question_hash": "cff3f71a15"
       },
       {
@@ -681,15 +681,15 @@
           }
         ],
         "watch_out": "Eight trains saved 669 children from Prague. The largest ninth train on 1 September 1939 was stopped when Germany invaded Poland.",
-        "prose_hash": "857101afc3",
-        "prose_fp": "7b02ce9f",
+        "prose_hash": "1beb42465a",
+        "prose_fp": "a5602185",
         "question_hash": "7776fbb5bc"
       }
     ],
     "lesson_6": [
       {
         "stage": 1,
-        "prose_hash": "4368f37496",
+        "prose_hash": "47a8c99775",
         "question_hash": "88f58d3333",
         "passage": [
           {
@@ -730,11 +730,11 @@
           }
         ],
         "watch_out": "The Blitz did not only hit London. Cities right across the UK, including Coventry, Liverpool, Clydebank, and Belfast, suffered heavy raids.",
-        "prose_fp": "c2d80820"
+        "prose_fp": "f31c479c"
       },
       {
         "stage": 2,
-        "prose_hash": "d2cca5d287",
+        "prose_hash": "2da08deb00",
         "question_hash": "908f03dfbd",
         "passage": [
           {
@@ -771,7 +771,7 @@
           }
         ],
         "watch_out": "Do not mix up the two shelters. Anderson shelters went outside in back gardens, while Morrison shelters stood indoors like a steel table.",
-        "prose_fp": "92043ad5"
+        "prose_fp": "fe736907"
       },
       {
         "stage": 3,
@@ -814,8 +814,8 @@
           }
         ],
         "watch_out": "Home Anderson and Morrison shelters blocked flying shrapnel and rubble. Neither could stop a direct hit, so 150,000 Londoners slept in Tube stations.",
-        "prose_hash": "65fd4c1fbc",
-        "prose_fp": "40f894d7",
+        "prose_hash": "a9b074885f",
+        "prose_fp": "0febad12",
         "question_hash": "9401dfb927"
       }
     ],
@@ -861,8 +861,8 @@
           }
         ],
         "watch_out": "Rationing did not give out free food. Families still paid shopkeepers with money and handed over coupons from their ration books.",
-        "prose_hash": "524e8251fb",
-        "prose_fp": "263aac74",
+        "prose_hash": "533fecab9e",
+        "prose_fp": "4bf26b54",
         "question_hash": "77dc647cbf"
       },
       {
@@ -906,8 +906,8 @@
           }
         ],
         "watch_out": "Not every ration book looked the same. Expectant mothers and young children got green books for extra milk and vitamins.",
-        "prose_hash": "e69189a154",
-        "prose_fp": "531180d8",
+        "prose_hash": "145f4a3541",
+        "prose_fp": "d87cf3e3",
         "question_hash": "e5a422d746"
       },
       {
@@ -951,8 +951,8 @@
           }
         ],
         "watch_out": "Fresh home-grown fruit and vegetables were never rationed, and wartime rationing actually improved British children's health rather than making them weaker.",
-        "prose_hash": "bb689eb1f8",
-        "prose_fp": "46e14972",
+        "prose_hash": "367260fc45",
+        "prose_fp": "3f791f1b",
         "question_hash": "5eed9e4275"
       }
     ],
@@ -998,8 +998,8 @@
           }
         ],
         "watch_out": "The 1941 National Service Act called up unmarried women aged twenty to thirty. They joined factories, farms, or support units, not frontline combat.",
-        "prose_hash": "9ddd052310",
-        "prose_fp": "e3e6d6ec",
+        "prose_hash": "5d0554b18b",
+        "prose_fp": "51b1f77b",
         "question_hash": "170cca9726"
       },
       {
@@ -1043,8 +1043,8 @@
           }
         ],
         "watch_out": "Do not mix up the two countryside teams. Land Girls grew food on farms, while Lumberjills felled trees in forests for timber.",
-        "prose_hash": "a3361b441d",
-        "prose_fp": "7cdeba43",
+        "prose_hash": "815012b543",
+        "prose_fp": "4d1be54e",
         "question_hash": "d5e144d482"
       },
       {
@@ -1088,8 +1088,8 @@
           }
         ],
         "watch_out": "ATA women pilots did not fly armed combat dogfights. They ferried Spitfires and Lancaster bombers solo from factories to airfields without radios.",
-        "prose_hash": "4e688492fe",
-        "prose_fp": "4b3d5303",
+        "prose_hash": "e184fe840e",
+        "prose_fp": "043e1bb4",
         "question_hash": "700987af32"
       }
     ],
@@ -1135,8 +1135,8 @@
           }
         ],
         "watch_out": "Breaking Enigma once did not solve it forever—German operators changed the rotor and plugboard settings every single night at midnight.",
-        "prose_hash": "3ee804bc25",
-        "prose_fp": "5289694c",
+        "prose_hash": "9ba4e83f67",
+        "prose_fp": "eab6b80d",
         "question_hash": "b67cf10c75"
       },
       {
@@ -1180,8 +1180,8 @@
           }
         ],
         "watch_out": "Do not mix up the two Bletchley machines. Turing and Welchman built the Bombe for Enigma, while Tommy Flowers built Colossus in 1944.",
-        "prose_hash": "8cba8d2f39",
-        "prose_fp": "42ed0584",
+        "prose_hash": "44952bb78b",
+        "prose_fp": "b7280cde",
         "question_hash": "1667c2c6fc"
       },
       {
@@ -1225,15 +1225,15 @@
           }
         ],
         "watch_out": "If even one worker boasted about Station X, Germany would have changed Enigma. Strict silence under the Official Secrets Act saved lives.",
-        "prose_hash": "42a6db483d",
-        "prose_fp": "8849b520",
+        "prose_hash": "7acccd82c6",
+        "prose_fp": "22bdd9c8",
         "question_hash": "23ea92a32c"
       }
     ],
     "lesson_10": [
       {
         "stage": 1,
-        "prose_hash": "3f207d57fe",
+        "prose_hash": "0ca0eba64e",
         "question_hash": "73ba017b4d",
         "passage": [
           {
@@ -1270,11 +1270,11 @@
           }
         ],
         "watch_out": "VE Day did not end the whole Second World War. Fighting against Japan continued in Asia until VJ Day on 15 August 1945.",
-        "prose_fp": "e14a50f7"
+        "prose_fp": "47996790"
       },
       {
         "stage": 2,
-        "prose_hash": "bb065b9d32",
+        "prose_hash": "15b9e173af",
         "question_hash": "d0aa82a472",
         "passage": [
           {
@@ -1311,7 +1311,7 @@
           }
         ],
         "watch_out": "Hardship did not end on VE Day in 1945. Rebuilding two million damaged homes took years, and food rationing lasted until 1954.",
-        "prose_fp": "b742eec4"
+        "prose_fp": "81a92916"
       },
       {
         "stage": 3,
@@ -1354,8 +1354,8 @@
           }
         ],
         "watch_out": "Red poppies began after the First World War in 1918. Today, Remembrance Sunday honours everyone from Britain and the Commonwealth who served.",
-        "prose_hash": "1f276dc016",
-        "prose_fp": "d674e1eb",
+        "prose_hash": "e9b9d31bd0",
+        "prose_fp": "d4f1f16c",
         "question_hash": "6524cabc4a"
       }
     ],
@@ -1401,8 +1401,8 @@
           }
         ],
         "watch_out": "Do not confuse the 1945 Windermere Children with the earlier Kindertransport. The Windermere group were older orphans flown in after surviving Nazi camps.",
-        "prose_hash": "d33f818229",
-        "prose_fp": "2f24093a",
+        "prose_hash": "dcf5e9e9f4",
+        "prose_fp": "1e2f9593",
         "question_hash": "7d67081bee"
       },
       {
@@ -1446,8 +1446,8 @@
           }
         ],
         "watch_out": "Hiding bread under pillows was not greed or bad behaviour. After years of starvation in camps, children feared food might vanish tomorrow.",
-        "prose_hash": "85ea9bc2fa",
-        "prose_fp": "bb71675c",
+        "prose_hash": "ad1ff8a8aa",
+        "prose_fp": "d487f242",
         "question_hash": "a4d3659661"
       },
       {
@@ -1491,8 +1491,8 @@
           }
         ],
         "watch_out": "Although the Windermere survivors called their lifelong group The Boys, that affectionate nickname included the girls rescued alongside them in August 1945.",
-        "prose_hash": "2b04a64ea8",
-        "prose_fp": "86899623",
+        "prose_hash": "9c23420c4c",
+        "prose_fp": "f12d3cd2",
         "question_hash": "87dca801d1"
       }
     ]
