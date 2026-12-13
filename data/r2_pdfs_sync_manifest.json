@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T20:45:00.701Z",
+  "updatedAt": "2026-12-13T21:00:42.213Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -4841,11 +4841,11 @@
       "uploadedAt": "2026-12-11T13:18:10.124Z"
     },
     "pdfs/ks2_ancient_egypt_textbook.pdf": {
-      "sha256": "85cdfd7d439dec0a16aa43d1ca9901f54b7ef6d75172c20c4e852f4c322588fa",
-      "md5": "4baad46289a8e65297f41bdc7b171c0a",
-      "bytes": 1279194,
-      "mtimeMs": 1796990825335,
-      "uploadedAt": "2026-12-11T12:09:43.518Z"
+      "sha256": "c083b6b1222080995731c9feb7ab975fa957a7c10cb9c18d08eb77e4384c02df",
+      "md5": "3b50083e2e178394db257381e8952589",
+      "bytes": 1935952,
+      "mtimeMs": 1797195501544,
+      "uploadedAt": "2026-12-13T21:00:41.904Z"
     },
     "pdfs/ks2_ancient_egypt_pupil_workbook.pdf": {
       "sha256": "c56c060994e11ade6e8586da0c54d00e514a946c13a408410ee58080dbb2c5e0",
@@ -4904,53 +4904,53 @@
       "uploadedAt": "2026-12-11T12:09:44.339Z"
     },
     "pdfs/ks2_ancient_egypt/ks2_ancient_egypt_textbook.pdf": {
-      "sha256": "85cdfd7d439dec0a16aa43d1ca9901f54b7ef6d75172c20c4e852f4c322588fa",
-      "md5": "4baad46289a8e65297f41bdc7b171c0a",
-      "bytes": 1279194,
-      "mtimeMs": 1796990825231,
-      "uploadedAt": "2026-12-11T12:09:43.863Z"
+      "sha256": "c083b6b1222080995731c9feb7ab975fa957a7c10cb9c18d08eb77e4384c02df",
+      "md5": "3b50083e2e178394db257381e8952589",
+      "bytes": 1935952,
+      "mtimeMs": 1797195501544,
+      "uploadedAt": "2026-12-13T21:00:41.777Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_02_giza_pyramids_sphinx_worksheet.pdf": {
-      "sha256": "dc935c4ac9b2f2adabb79327b74ec0b2f4d088a62f602142a8391ae4a0ea587f",
-      "md5": "1d59a8710655fd1b2b1034ec7b701845",
-      "bytes": 887882,
-      "mtimeMs": 1796990825247,
-      "uploadedAt": "2026-12-11T12:09:43.925Z"
+      "sha256": "6f4a868653ccc7494391bf64ff678b3212264622bc62b4da0326d2bfb44bd545",
+      "md5": "e645c6b10a141435a3384c429a0072f0",
+      "bytes": 885975,
+      "mtimeMs": 1797195506624,
+      "uploadedAt": "2026-12-13T21:00:41.670Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_01_nile_cradles_worksheet.pdf": {
-      "sha256": "c35025c4153209c8a0930971f2c9ec27a53f6db963141041f67e2a2ead86c81e",
-      "md5": "b501b4b2f447c695af8e0e502e7d8ad8",
-      "bytes": 985750,
-      "mtimeMs": 1796990825239,
-      "uploadedAt": "2026-12-11T12:09:43.992Z"
+      "sha256": "8ae7e49184fcf6d471cdf0a3fbf187869a1914dec4dffe8bb95b3f53cc6c4c85",
+      "md5": "43dbd95b84e52c725830dbef83e5e9e0",
+      "bytes": 983006,
+      "mtimeMs": 1797195505357,
+      "uploadedAt": "2026-12-13T21:00:41.819Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_03_scribes_hieroglyphs_rosetta_worksheet.pdf": {
-      "sha256": "8102d7271b3c1e6b290dea60ab3ea6fbfa1c746afc5c5a64dc5d451486e5ab3a",
-      "md5": "fe8286876180a9178f65c6a3929032a2",
-      "bytes": 1218795,
-      "mtimeMs": 1796990825259,
-      "uploadedAt": "2026-12-11T12:09:44.250Z"
+      "sha256": "9829a77fb1e823574ca31aa43e6000235263a4b37196d5d9e9bbd9f26dc3adf9",
+      "md5": "8ee3154abd64ea9c9635665d68b744ae",
+      "bytes": 1216089,
+      "mtimeMs": 1797195507912,
+      "uploadedAt": "2026-12-13T21:00:41.878Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_05_hatshepsut_ramesses_pharaohs_worksheet.pdf": {
-      "sha256": "20cc4926013735676f7404051a4f5a457fa46c705a044774e02431fa1a87af63",
-      "md5": "36910ae838420cd97fbc0bd3c68e9f43",
-      "bytes": 983688,
-      "mtimeMs": 1796990825274,
-      "uploadedAt": "2026-12-11T12:09:44.271Z"
+      "sha256": "8ecc84be7b3ce6c1be08d5197f23ea532cf5257ea0ebac63aa84aba93c2b74a0",
+      "md5": "5c09a60d584aff7a6089a7791eddfbb4",
+      "bytes": 980712,
+      "mtimeMs": 1797195510488,
+      "uploadedAt": "2026-12-13T21:00:41.966Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_04_gods_mummies_afterlife_worksheet.pdf": {
-      "sha256": "bb297a06a21f7e992d2b113f333fc695678e2b778ff3d6863f4959ad55838e23",
-      "md5": "28599fb3eef9428be4775160e236b7cb",
-      "bytes": 745242,
-      "mtimeMs": 1796990825266,
-      "uploadedAt": "2026-12-11T12:09:44.215Z"
+      "sha256": "7dd1dcfc6bea9851f233163e1efcca58bf322811b04b2c375e7d99c96bf09b8a",
+      "md5": "295fbb17f71999d4c92ce2a9f14294f7",
+      "bytes": 744360,
+      "mtimeMs": 1797195509147,
+      "uploadedAt": "2026-12-13T21:00:41.847Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_06_tutankhamun_cleopatra_worksheet.pdf": {
-      "sha256": "76988982c0703ad01bf9e674a5914415ca63bb38df4fe9e94429d5dad4888b74",
-      "md5": "d10cedf3e2c717cc797ad63a13129769",
-      "bytes": 1150596,
-      "mtimeMs": 1796990825283,
-      "uploadedAt": "2026-12-11T12:09:44.394Z"
+      "sha256": "6ee87dd97ebe752374f2609ffea29eea21e4bc54bb5f22641836f9e0c467c823",
+      "md5": "af014f4dc99baf966abd8301eac151a3",
+      "bytes": 1148388,
+      "mtimeMs": 1797195511848,
+      "uploadedAt": "2026-12-13T21:00:41.869Z"
     },
     "pdfs/ks2_ancient_greece_literary_companion.pdf": {
       "sha256": "d1f00522449bbf84f9407a26233be2feb56e3ed0318df09dc79a1c2d3d323829",

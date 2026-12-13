@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T20:34:38.732Z",
+  "updatedAt": "2026-12-13T21:00:40.205Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -9440,11 +9440,11 @@
       "uploadedAt": "2026-12-13T19:24:50.023Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_1_b1.mp3": {
-      "sha256": "02eab8aa09ae66296b45389908329845eddb505873dd88586b739dbdb2f2b4d5",
-      "md5": "61a19e0606641f7af96ec57b65d7f245",
-      "bytes": 176204,
-      "mtimeMs": 1795998178322,
-      "uploadedAt": "2026-11-30T09:23:39.018Z"
+      "sha256": "b5e5f166814629880955299b20fd8ace0560637454ad35aaecbc34b1114c9ad3",
+      "md5": "e2e49a9a72824a9e6230195b98103352",
+      "bytes": 173228,
+      "mtimeMs": 1797195614108,
+      "uploadedAt": "2026-12-13T21:00:40.070Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_4_prologue.mp3": {
       "sha256": "105d023742944cfd0a206bb07481dae2a909522b8e8c7f22083aff9846426ea7",
@@ -9461,11 +9461,11 @@
       "uploadedAt": "2026-12-13T18:27:47.693Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_2_b2.mp3": {
-      "sha256": "85499f78cbfeb46cd6b816566d37802d075fa87dd8d99dc6b65b90130aae3c1e",
-      "md5": "89ac8de983d93932474db8752f16ec3e",
-      "bytes": 173228,
-      "mtimeMs": 1795466191546,
-      "uploadedAt": "2026-11-30T09:23:39.038Z"
+      "sha256": "89ca9693d86375dee09428b5a03729e1301e1d3fa50389dc7e810b9f8a3bbb33",
+      "md5": "03d96aa63fcc7ed432bc2d2707402866",
+      "bytes": 157772,
+      "mtimeMs": 1797195615694,
+      "uploadedAt": "2026-12-13T21:00:40.005Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_2_prologue.mp3": {
       "sha256": "4c119dc369bc54e31da6ec6e252efdfb56de623f29b6d7b6df986789b61a5fad",
@@ -9475,46 +9475,46 @@
       "uploadedAt": "2026-12-12T22:30:40.453Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_1_b2.mp3": {
-      "sha256": "9e14415f76aa516791dd21b8e534d57bddfc8523636475ef9faee0d219dcc42e",
-      "md5": "81215054421f8668e25362a34f55284a",
-      "bytes": 164300,
-      "mtimeMs": 1795466189976,
-      "uploadedAt": "2026-11-30T09:23:39.051Z"
+      "sha256": "b84b5d1d150735bd192da1a37868aa02c4079c9a8e40da37324457e03f255aac",
+      "md5": "f7f2b8565245cba8702a934be3535790",
+      "bytes": 155180,
+      "mtimeMs": 1797195614463,
+      "uploadedAt": "2026-12-13T21:00:40.056Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_3_b1.mp3": {
-      "sha256": "ee8834616263ca62922b52c04792846ec906245a36ed8c1d634d73e721e915a1",
-      "md5": "543f3470db2ab53154e5608a70726766",
-      "bytes": 157292,
-      "mtimeMs": 1795466192573,
-      "uploadedAt": "2026-11-30T09:23:39.063Z"
+      "sha256": "ce38ca9f20ad1a0a470630f8681888c837894a12fdd191bffe9f66c2605aed24",
+      "md5": "48946783792227edf3f670e8a231d9d6",
+      "bytes": 163340,
+      "mtimeMs": 1797195616438,
+      "uploadedAt": "2026-12-13T21:00:40.028Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_2_b1.mp3": {
-      "sha256": "7f5a4cbd346939db90ba82c2f16bf0336e085c99c104d62be0fcbfcfffdfe674",
-      "md5": "be64017570e21a9745a11b36061c0c62",
-      "bytes": 179180,
-      "mtimeMs": 1795466191085,
-      "uploadedAt": "2026-11-30T09:23:39.067Z"
+      "sha256": "09b33dd3bbb940c88e440898ae7bff1cbb7225672eb07143e3759ea70670325d",
+      "md5": "0f2438d5bfc2ad90704e5ddaebb57e4e",
+      "bytes": 181484,
+      "mtimeMs": 1797195615311,
+      "uploadedAt": "2026-12-13T21:00:40.040Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_2_b3.mp3": {
-      "sha256": "8dcf928e5287237337bf889c03db4d2ed223d41038d575f38de921184a7edbc7",
-      "md5": "5ff2cb123e1371a48c82810246582d9f",
-      "bytes": 158444,
-      "mtimeMs": 1795998179211,
-      "uploadedAt": "2026-11-30T09:23:39.072Z"
+      "sha256": "bb21371ce1be3fa583c3013caf032babe631e54a29d1e68ac8d3a85f4e70e486",
+      "md5": "0bdd2c078d225f0a39e24a16f7e45dd4",
+      "bytes": 145964,
+      "mtimeMs": 1797195616032,
+      "uploadedAt": "2026-12-13T21:00:40.016Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_1_b3.mp3": {
-      "sha256": "8bea4fec6fae0a31b5ea87005682dfee8dd853782a99640d13f1b1c99164615c",
-      "md5": "6df14ae6cea4435e36eea53e384c2724",
-      "bytes": 164012,
-      "mtimeMs": 1795466190500,
-      "uploadedAt": "2026-11-30T09:23:39.076Z"
+      "sha256": "8b4bb7814df643b6642335d1ef121b1ce6b640a522629a1a06dd36df65dfef19",
+      "md5": "f249060846f676423ecd60ae6b74ae8c",
+      "bytes": 151724,
+      "mtimeMs": 1797195614879,
+      "uploadedAt": "2026-12-13T21:00:40.071Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_3_b3.mp3": {
-      "sha256": "f9917ec65f3f3f0e75b8b40970f84d4712709f9e66d38581cf6a537b34bb23fd",
-      "md5": "9c7be183865bd4fa2a8cc7651aae6dab",
-      "bytes": 166700,
-      "mtimeMs": 1795998179556,
-      "uploadedAt": "2026-11-30T09:23:39.080Z"
+      "sha256": "41552d9107a70fa6ab3655e99c0dcc13d334962ea87fdee189d0455e7c9f31cd",
+      "md5": "c7233fc5fa9a649671e5572ca279ab7b",
+      "bytes": 156716,
+      "mtimeMs": 1797195617305,
+      "uploadedAt": "2026-12-13T21:00:40.011Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_3_prologue.mp3": {
       "sha256": "6ff4959b9388bd865aff2dc03f2256702d8a9b068626fa65db3693484f640042",
@@ -9524,32 +9524,32 @@
       "uploadedAt": "2026-12-12T22:30:40.449Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_4_b3.mp3": {
-      "sha256": "3d3f187de1fdd03f715dab6cc7ff76553da02649038a574d5ebce565e8589caa",
-      "md5": "42c672416b2d1090e50937be755d38db",
-      "bytes": 144620,
-      "mtimeMs": 1795466194903,
-      "uploadedAt": "2026-11-30T09:23:39.090Z"
+      "sha256": "f6dd043cdae289cdc646955a1c9f875f1189ee0b43097944c0e5c7270c1c9dc7",
+      "md5": "bd25f07bf17e3d7833db22e5f5007b71",
+      "bytes": 143852,
+      "mtimeMs": 1797195618493,
+      "uploadedAt": "2026-12-13T21:00:39.988Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_4_b1.mp3": {
-      "sha256": "a7b83f7b38c748a34511f5eede35f5e27b382a76a1410d8059fbeaea80ae642d",
-      "md5": "624f53162f951bbaf5e7fbb1eae36a6a",
-      "bytes": 180332,
-      "mtimeMs": 1795466194028,
-      "uploadedAt": "2026-11-30T09:23:39.097Z"
+      "sha256": "ce35c4bb9cee89c97fcf9e45ab97322f214c2a8a46aa01e1fa6c4d5c9aa0b097",
+      "md5": "3676099a99248842a714115f6b9f1975",
+      "bytes": 164876,
+      "mtimeMs": 1797195617741,
+      "uploadedAt": "2026-12-13T21:00:40.013Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_4_b2.mp3": {
-      "sha256": "c69efb858652c6fd85eef687e58ef99dd7e932b8cb2e6bce64b8d7ea82b13a6e",
-      "md5": "c3a19bb709a4b8ff6ba6b4a40990f70e",
-      "bytes": 163628,
-      "mtimeMs": 1795466194488,
-      "uploadedAt": "2026-11-30T09:23:39.105Z"
+      "sha256": "163070166b39b00c8846fc6cfa8e14640479c150446a4f5e31a0324565890ffa",
+      "md5": "bc9c5cd8820eba052d0fa1e1124bbb40",
+      "bytes": 160748,
+      "mtimeMs": 1797195618126,
+      "uploadedAt": "2026-12-13T21:00:40.040Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_3_b2.mp3": {
-      "sha256": "b997130b52cbd142854debfe4853c5e6e814141a6b840639fd3db1f38f033358",
-      "md5": "c1faa53477a891b3a13c157e98fc2117",
-      "bytes": 174380,
-      "mtimeMs": 1795466193034,
-      "uploadedAt": "2026-11-30T09:23:39.108Z"
+      "sha256": "5e0f2d1bedbc0832422b8347242725eb6e8bbaed747dfb1b2d3b0acb2c663f55",
+      "md5": "61b3dfa7b1f57a06be34e026bb4c6694",
+      "bytes": 155852,
+      "mtimeMs": 1797195616819,
+      "uploadedAt": "2026-12-13T21:00:40.050Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_4_prologue.mp3": {
       "sha256": "ff29b7b1a410949af15f40130a6608d302b3528d5d9c91593bc681c26f369a32",
@@ -9559,11 +9559,11 @@
       "uploadedAt": "2026-11-30T09:23:39.111Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_5_b2.mp3": {
-      "sha256": "d3740c859af9250a0e1844fdc9c9eca7b6827ccd1804dabc0a025362d7400083",
-      "md5": "8215e59baad5e951bd6dc255e6ce7f80",
-      "bytes": 177068,
-      "mtimeMs": 1795466195849,
-      "uploadedAt": "2026-11-30T09:23:39.115Z"
+      "sha256": "a23cff0a49bd982f3fa98effc61e6f64fc55d27116a2ba168130e0d052ad7476",
+      "md5": "f98c0b62ed2ea072c0e36a7c96dcc63a",
+      "bytes": 164780,
+      "mtimeMs": 1797195619316,
+      "uploadedAt": "2026-12-13T21:00:40.099Z"
     },
     "audio/lessons/industrialisation_and_empire/timings.json": {
       "sha256": "55854c5a2e4d575ffe1df68df968f26db28d1b79b0a068cddff2f397ed89e118",
@@ -9573,32 +9573,32 @@
       "uploadedAt": "2026-12-13T19:24:50.007Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_5_b1.mp3": {
-      "sha256": "11fa6226b1c0d562b2bcdf8d36b9f0e6b1c252bfb4e62e51313acaf2a3f9a9a3",
-      "md5": "01c1899063fdf6e6796548371d9cc22b",
-      "bytes": 172268,
-      "mtimeMs": 1795998179962,
-      "uploadedAt": "2026-11-30T09:23:39.137Z"
+      "sha256": "d8bed6fba537f9b0b082d82e37b3d3a53c8f3213c46c2364160d7fcdcbff1346",
+      "md5": "4d5cf1f3a45018b6b7f89accdbd8c651",
+      "bytes": 179948,
+      "mtimeMs": 1797195618906,
+      "uploadedAt": "2026-12-13T21:00:40.053Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_6_b1.mp3": {
-      "sha256": "2f12dc5e357c220a6f5d5a006aeaebadab251563283b06223c8770f63aa2195d",
-      "md5": "d841126c01055e8cb3c6b1967cae2252",
-      "bytes": 176300,
-      "mtimeMs": 1795998180825,
-      "uploadedAt": "2026-11-30T09:23:39.154Z"
+      "sha256": "7139f212e7993a8a6d0b1ff6a1c7eb535e35144d02b93da7b69a7eef3c664f0c",
+      "md5": "0f7275022457a7cebcc3814ed1a3001c",
+      "bytes": 158924,
+      "mtimeMs": 1797195598341,
+      "uploadedAt": "2026-12-13T21:00:40.120Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_5_b3.mp3": {
-      "sha256": "2f196bf93f1442e03dd24c3de49ce957aadfb0ca493f4ab99dd843871aece1cb",
-      "md5": "9a4f2d4d61f0b4ec7b798c6bfe493a20",
-      "bytes": 168716,
-      "mtimeMs": 1795998180393,
-      "uploadedAt": "2026-11-30T09:23:39.158Z"
+      "sha256": "655921dc491cca22b679447786ddcc998cc1d93fd47dcca9da58ce96de66ea3c",
+      "md5": "25ff1c9b9e43523fa7f28ae1cd87c345",
+      "bytes": 158252,
+      "mtimeMs": 1797195619716,
+      "uploadedAt": "2026-12-13T21:00:40.079Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_6_b3.mp3": {
-      "sha256": "82f42b2d1af9b826f4aea2c8b5979a5e21b51f8d66f0415fd6ab8e0422e71af2",
-      "md5": "08ed9e40f446f3df64e91aa1354fe1bf",
-      "bytes": 176876,
-      "mtimeMs": 1795998181856,
-      "uploadedAt": "2026-11-30T09:23:39.170Z"
+      "sha256": "647a3327c6aa56c3e4f4d1a1896dc8661a444907df3e31eeb49c2186678dae66",
+      "md5": "92d5d1c74f70c771df2d543a8ca77858",
+      "bytes": 185516,
+      "mtimeMs": 1797195599235,
+      "uploadedAt": "2026-12-13T21:00:40.204Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_6_prologue.mp3": {
       "sha256": "63cc3c3169c1a92089c03fc3668fa0bd1f2b48163b101735d992ef3ababa52b8",
@@ -9615,11 +9615,11 @@
       "uploadedAt": "2026-11-30T09:23:39.177Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_6_b2.mp3": {
-      "sha256": "5d63d8a8946f58982aaa955cbc274cdb6a668679689822cbee7b495df07714e0",
-      "md5": "32f9427e04093ffdb8f52dacf4428f3a",
-      "bytes": 175340,
-      "mtimeMs": 1795998181279,
-      "uploadedAt": "2026-11-30T09:23:39.185Z"
+      "sha256": "40c8b734799347d3fdc16acfbfa0ba238d85803b20362b4f5ad29c2a521ebe57",
+      "md5": "92e9d198995a1d6324a409acc857061d",
+      "bytes": 167180,
+      "mtimeMs": 1797195598785,
+      "uploadedAt": "2026-12-13T21:00:40.180Z"
     },
     "audio/lessons/ks2_ancient_greece/lesson_1_b1.mp3": {
       "sha256": "ee3bc14e102cfc2b4e85e195a4a6f8826aee298d7ac378e22e77288fd40b3109",
@@ -9629,11 +9629,11 @@
       "uploadedAt": "2026-11-30T09:23:39.190Z"
     },
     "audio/lessons/ks2_ancient_egypt/timings.json": {
-      "sha256": "77a33aa055e298698c37f4155160169365bd9185536f3d18e4ffdb011d545c5a",
-      "md5": "27ced6f03ec6598665aa2a8caf022bb8",
-      "bytes": 6957,
-      "mtimeMs": 1797114179389,
-      "uploadedAt": "2026-12-12T22:30:40.530Z"
+      "sha256": "b3231d055600ce1104749b63e74fbc4ab4900d266b65e6ea4ca6dcd0daa8b92d",
+      "md5": "27fc9568322439b3f979dbb11ff3c81f",
+      "bytes": 6912,
+      "mtimeMs": 1797195623038,
+      "uploadedAt": "2026-12-13T21:00:40.201Z"
     },
     "audio/lessons/ks2_ancient_greece/lesson_1_b3.mp3": {
       "sha256": "9e2b7b1a6957f9db0adbbb89ed5b530ef545d380fe0f658080966c7d99857b84",

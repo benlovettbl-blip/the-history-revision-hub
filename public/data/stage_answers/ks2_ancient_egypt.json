@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Kemet meant fertile Black Land from dark river mud, whereas Deshret meant the scorching Red Land desert.",
-        "prose_hash": "2709df651f",
-        "prose_fp": "99a7426b",
+        "prose_hash": "ca763d7c1f",
+        "prose_fp": "7f47e43f",
         "question_hash": "1eb643d2bd"
       },
       {
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "The Nile flows northwards to the sea, so boats drifted north on the current and sailed south with the wind.",
-        "prose_hash": "8e941509f4",
-        "prose_fp": "415f9bc8",
+        "prose_hash": "ae7a96142c",
+        "prose_fp": "06cc8363",
         "question_hash": "bc15056fc3"
       },
       {
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "Upper Egypt is in the south and Lower Egypt is in the north because the River Nile flows downhill northwards.",
-        "prose_hash": "e84f4bc424",
-        "prose_fp": "933ad6d7",
+        "prose_hash": "6a5c6f3e3c",
+        "prose_fp": "4e05c084",
         "question_hash": "a061c0d569"
       }
     ],
@@ -180,8 +180,8 @@
           }
         ],
         "watch_out": "Pyramids were giant royal tombs built for the afterlife rather than palaces where living families stayed.",
-        "prose_hash": "adbfad98fe",
-        "prose_fp": "2ef1af7c",
+        "prose_hash": "52bc272b84",
+        "prose_fp": "96d4ab47",
         "question_hash": "0c98362dd7"
       },
       {
@@ -225,8 +225,8 @@
           }
         ],
         "watch_out": "Pyramid builders had no iron tools or wheeled trucks—they used copper chisels, wooden sledges, and wet sand.",
-        "prose_hash": "b5897d8bfd",
-        "prose_fp": "47988281",
+        "prose_hash": "d83370c17b",
+        "prose_fp": "915928b6",
         "question_hash": "e07da5841d"
       },
       {
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Paid farmers and skilled craftworkers built the Giza pyramids—evidence of beef rations and medical care disproved the slave myth.",
-        "prose_hash": "6ee3b28385",
-        "prose_fp": "a57e55c1",
+        "prose_hash": "3a3397a27e",
+        "prose_fp": "7bdfc940",
         "question_hash": "69066d5258"
       }
     ],
@@ -317,8 +317,8 @@
           }
         ],
         "watch_out": "Peasant farmers formed the largest group at the bottom of the social pyramid, yet their grain kept all Egypt alive.",
-        "prose_hash": "eed1f16daa",
-        "prose_fp": "c9a55c77",
+        "prose_hash": "2fe0f35c88",
+        "prose_fp": "05620dfc",
         "question_hash": "f8ef9d1fee"
       },
       {
@@ -362,8 +362,8 @@
           }
         ],
         "watch_out": "Ordinary Egyptians lived in whitewashed mud-brick houses rather than inside stone pyramids or limestone temples.",
-        "prose_hash": "8aaa1ecdda",
-        "prose_fp": "7be8dce1",
+        "prose_hash": "994a188b4c",
+        "prose_fp": "4f70ceae",
         "question_hash": "c79beafbd5"
       },
       {
@@ -407,8 +407,8 @@
           }
         ],
         "watch_out": "Do not mix up these three dates. The Rosetta Stone was carved in 196 BC, found in 1799, and decoded in 1822.",
-        "prose_hash": "9fb3df2a10",
-        "prose_fp": "2bbf6f1f",
+        "prose_hash": "189f2ff2e3",
+        "prose_fp": "05308561",
         "question_hash": "6af9661cb6"
       }
     ],
@@ -454,8 +454,8 @@
           }
         ],
         "watch_out": "Polytheistic means worshipping many different gods and goddesses, unlike monotheism which worships only one god.",
-        "prose_hash": "ccf55bbecf",
-        "prose_fp": "26e5157c",
+        "prose_hash": "c711233b51",
+        "prose_fp": "be2b3813",
         "question_hash": "5491a1e46d"
       },
       {
@@ -499,8 +499,8 @@
           }
         ],
         "watch_out": "Priests never placed the heart into a Canopic jar—it stayed inside the chest so it could be weighed in the afterlife.",
-        "prose_hash": "d1c148f905",
-        "prose_fp": "34cd876e",
+        "prose_hash": "cff51977aa",
+        "prose_fp": "8c3cbc55",
         "question_hash": "0eb717a7b0"
       },
       {
@@ -544,8 +544,8 @@
           }
         ],
         "watch_out": "The Book of the Dead was not one bound book. It was a painted papyrus scroll of spells placed inside a coffin.",
-        "prose_hash": "68074b7f74",
-        "prose_fp": "6a4c1584",
+        "prose_hash": "2db7fd2b25",
+        "prose_fp": "816bcee0",
         "question_hash": "8ea04db74f"
       }
     ],
@@ -591,24 +591,22 @@
           }
         ],
         "watch_out": "Hatshepsut ruled as a full crowned pharaoh in her own right rather than merely serving as a king's wife.",
-        "prose_hash": "92b2989aeb",
-        "prose_fp": "d377ebfd",
+        "prose_hash": "df5fd119b7",
+        "prose_fp": "237bb1c0",
         "question_hash": "18622db1b1"
       },
       {
         "stage": 2,
+        "prose_hash": "eb50b165ef",
+        "question_hash": "2e977063f3",
         "passage": [
           {
-            "hint": "Single sun-disc worship",
-            "bullet": "Akhenaten and Nefertiti rejected traditional gods → worshipped only the golden sun-disc called Aten"
+            "hint": "Nefertiti",
+            "bullet": "Nefertiti → powerful New Kingdom queen immortalised in sculptor Thutmose's painted limestone bust wearing a tall blue crown"
           },
           {
-            "hint": "New desert capital",
-            "bullet": "Royal court abandoned Thebes and Karnak's priests → built a brand-new Nile city at Amarna"
-          },
-          {
-            "hint": "Powerful royal partner",
-            "bullet": "Nefertiti led sun offerings and wore a tall blue crown → priests restored old gods afterwards"
+            "hint": "Aten",
+            "bullet": "Aten → the single shining sun-disc worshipped by Akhenaten and Nefertiti in place of traditional gods"
           }
         ],
         "context": [
@@ -623,22 +621,20 @@
         ],
         "stems": [
           {
-            "badge": "RELIGIOUS UPHEAVAL",
-            "stem": "Shocking Egypt's temple priests, Pharaoh ____________ and Queen Nefertiti turned away from old gods to worship ____________."
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
           },
           {
-            "badge": "DESERT CAPITAL",
-            "stem": "Leaving Thebes behind, the royal couple constructed a brand-new capital city beside the Nile at ____________."
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
           },
           {
-            "badge": "SHORT-LIVED CHANGE",
-            "stem": "Although sculptor Thutmose immortalised ____________ in limestone, priests quickly restored traditional worship at ____________ after Akhenaten died."
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
           }
         ],
-        "watch_out": "Akhenaten's worship of the sun-disc Aten did not last permanently—priests restored Egypt's traditional gods soon after his death.",
-        "prose_hash": "06456ed03f",
-        "prose_fp": "3f428b03",
-        "question_hash": "2e977063f3"
+        "watch_out": "Link facts directly to the question: Once traditional worship resumed, warrior pharaohs set out to secure Egypt's northern borders.",
+        "prose_fp": "989a8e3b"
       },
       {
         "stage": 3,
@@ -681,8 +677,8 @@
           }
         ],
         "watch_out": "Ramesses II did not crush the Hittites outright at Kadesh—neither army won clearly, leading to their 1259 BC peace treaty.",
-        "prose_hash": "91b45a546c",
-        "prose_fp": "b2fed617",
+        "prose_hash": "e10cd1e01b",
+        "prose_fp": "1d56f343",
         "question_hash": "b260b79320"
       }
     ],
@@ -728,8 +724,8 @@
           }
         ],
         "watch_out": "Tutankhamun was buried in a small underground cliff tomb in the Valley of the Kings rather than inside a pyramid.",
-        "prose_hash": "0d13e36c67",
-        "prose_fp": "07cf191e",
+        "prose_hash": "d294d19a9b",
+        "prose_fp": "66947a81",
         "question_hash": "8d21afe774"
       },
       {
@@ -773,13 +769,13 @@
           }
         ],
         "watch_out": "Cleopatra VII lived closer in time to us today than to Khufu's Great Pyramid—and came from the Greek Ptolemaic dynasty.",
-        "prose_hash": "843cae5a3c",
-        "prose_fp": "c582fe03",
+        "prose_hash": "a35ef9a3f3",
+        "prose_fp": "4730e6b9",
         "question_hash": "5be4043b2a"
       },
       {
         "stage": 3,
-        "prose_hash": "b8a4643bb4",
+        "prose_hash": "6394183c81",
         "question_hash": "9473ad2950",
         "passage": [
           {
@@ -820,7 +816,7 @@
           }
         ],
         "watch_out": "Howard Carter did not dig alone. Egyptian workers and water-boy Hussein Abdel Rassoul helped uncover Tutankhamun’s tomb.",
-        "prose_fp": "0e098644"
+        "prose_fp": "bebd2b61"
       }
     ]
   }

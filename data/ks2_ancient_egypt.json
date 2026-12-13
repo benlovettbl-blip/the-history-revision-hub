@@ -158,6 +158,31 @@
             "question": "Why have wooden models, woven sandals, and painted tombs survived so well in Egypt for 5,000 years?",
             "answer": "Hot, bone-dry desert sand and sealed stone tombs stopped wood and cloth from rotting",
             "explanation": "In damp British soil wood usually rots, unless waterlogged, whereas Egypt’s dry sand preserves delicate clues!"
+          },
+          {
+            "question": "What does an archaeologist do to learn about people who lived thousands of years ago?",
+            "answer": "Carefully digs up and studies old objects, buildings, and remains left in the ground",
+            "explanation": "Archaeologists uncover physical clues like pots, tools, and foundations when few written records survive."
+          },
+          {
+            "question": "What is the difference between a primary source and a modern textbook?",
+            "answer": "A primary source comes from the time being studied, while a textbook is written later",
+            "explanation": "Carvings, coins, tools, and letters made in the past give historians direct evidence from that era."
+          },
+          {
+            "question": "Why did Stone Age and Bronze Age families stop moving around once they learned to farm?",
+            "answer": "Crops needed people to stay in one place to plant, water, and harvest food",
+            "explanation": "Settled farming let small camps grow into permanent villages and eventually busy towns."
+          },
+          {
+            "question": "Which sea lies to the north of Africa, separating North Africa from southern Europe?",
+            "answer": "The Mediterranean Sea",
+            "explanation": "Ancient traders sailed across the Mediterranean Sea carrying grain, timber, and metals between continents."
+          },
+          {
+            "question": "What does the word 'trade' mean when talking about early towns and kingdoms?",
+            "answer": "Swapping or buying and selling goods such as food, cloth, wood, and metals",
+            "explanation": "No single place had every useful material, so rivers and seas became busy highways for swapping goods."
           }
         ]
       },
@@ -203,8 +228,8 @@
         {
           "act": 1,
           "title": "c. 3500 BC: Four River Cradles & The Gift of Black Silt",
-          "text": "<span class=\"para-ref\">[1.1]</span> Around 3500 BC, four early **civilisations** grew beside great rivers in Africa and Asia. Farmers built cities in Ancient Sumer between the Tigris and Euphrates rivers, and in the Indus Valley. China's Shang Dynasty rose by the Yellow River, while **Ancient Egypt** grew along the River Nile.<br><br><span class=\"para-ref\">[1.2]</span> Without river water, desert sand would cover Egypt! Each summer, southern rains brought a flood called the **inundation** [in-un-DAY-shun]. Sinking waters left fertile black mud called **Kemet** [KEM-et], meaning Black Land, beside Deshret [DESH-ret], the Red Land desert.",
-          "content": "<span class=\"para-ref\">[1.1]</span> Around 3500 BC, four early **civilisations** grew beside great rivers in Africa and Asia. Farmers built cities in Ancient Sumer between the Tigris and Euphrates rivers, and in the Indus Valley. China's Shang Dynasty rose by the Yellow River, while **Ancient Egypt** grew along the River Nile.<br><br><span class=\"para-ref\">[1.2]</span> Without river water, desert sand would cover Egypt! Each summer, southern rains brought a flood called the **inundation** [in-un-DAY-shun]. Sinking waters left fertile black mud called **Kemet** [KEM-et], meaning Black Land, beside Deshret [DESH-ret], the Red Land desert.",
+          "text": "<span class=\"para-ref\">[1.1]</span> Around 3500 BC, four early **civilisations** grew beside great rivers in Africa and Asia. Farmers built cities in Ancient Sumer between the Tigris and Euphrates rivers, and in the Indus Valley. China's Shang Dynasty rose by the Yellow River, while **Ancient Egypt** grew along the River Nile.<br><br><span class=\"para-ref\">[1.2]</span> Without river water, dry sand would cover Egypt! Each summer, southern rains brought a flood called the **inundation** [in-un-DAY-shun]. Falling waters left fertile black mud called **Kemet** [KEM-et], the Black Land, beside Deshret [DESH-ret], the Red Land desert.",
+          "content": "<span class=\"para-ref\">[1.1]</span> Around 3500 BC, four early **civilisations** grew beside great rivers in Africa and Asia. Farmers built cities in Ancient Sumer between the Tigris and Euphrates rivers, and in the Indus Valley. China's Shang Dynasty rose by the Yellow River, while **Ancient Egypt** grew along the River Nile.<br><br><span class=\"para-ref\">[1.2]</span> Without river water, dry sand would cover Egypt! Each summer, southern rains brought a flood called the **inundation** [in-un-DAY-shun]. Falling waters left fertile black mud called **Kemet** [KEM-et], the Black Land, beside Deshret [DESH-ret], the Red Land desert.",
           "image": "/units/ks2_ancient_egypt/assets/nile_black_red_land_luxor.jpg",
           "image_alt": "Satellite photograph near Luxor showing the bright green ribbon of fertile Nile Kemet fields cutting sharply through arid red-brown Deshret desert",
           "caption": "View from space near Luxor showing Egypt’s green Nile valley (Kemet, Black Land) beside dry desert cliffs (Deshret, Red Land).",
@@ -238,8 +263,8 @@
         {
           "act": 2,
           "title": "c. 3500–3100 BC: Shaduf Levers, Papyrus Marshes & Nile Boats",
-          "text": "<span class=\"para-ref\">[1.3]</span> As dark mud dried, villagers ploughed fields and dug **irrigation** ditches. Farmers swung a wooden lever called a **shaduf** [shah-DOOF] to lift cool Nile water. Its mud weight watered higher gardens easily! Damp Kemet soil grew golden wheat for bread and barley for soup.<br><br><span class=\"para-ref\">[1.4]</span> Families picked blue flax for linen and cut tall **papyrus** [puh-PY-rus] reeds in marshes. Meanwhile, wooden boats carried grain between towns. Boats drifted north on the river current, then raised square sails to blow south!",
-          "content": "<span class=\"para-ref\">[1.3]</span> As dark mud dried, villagers ploughed fields and dug **irrigation** ditches. Farmers swung a wooden lever called a **shaduf** [shah-DOOF] to lift cool Nile water. Its mud weight watered higher gardens easily! Damp Kemet soil grew golden wheat for bread and barley for soup.<br><br><span class=\"para-ref\">[1.4]</span> Families picked blue flax for linen and cut tall **papyrus** [puh-PY-rus] reeds in marshes. Meanwhile, wooden boats carried grain between towns. Boats drifted north on the river current, then raised square sails to blow south!",
+          "text": "<span class=\"para-ref\">[1.3]</span> As dark mud dried, farmers ploughed fields and dug **irrigation** ditches. They swung a wooden lever called a **shaduf** [shah-DOOF] to lift cool Nile water and water higher gardens easily! Damp Kemet soil grew golden wheat and barley that fed Nile towns.<br><br><span class=\"para-ref\">[1.4]</span> Families picked blue flax for linen and cut tall **papyrus** [puh-PY-rus] reeds in marshes. Wooden boats carried grain between towns. Boats drifted north on the river current, then raised square sails to catch the wind south!",
+          "content": "<span class=\"para-ref\">[1.3]</span> As dark mud dried, farmers ploughed fields and dug **irrigation** ditches. They swung a wooden lever called a **shaduf** [shah-DOOF] to lift cool Nile water and water higher gardens easily! Damp Kemet soil grew golden wheat and barley that fed Nile towns.<br><br><span class=\"para-ref\">[1.4]</span> Families picked blue flax for linen and cut tall **papyrus** [puh-PY-rus] reeds in marshes. Wooden boats carried grain between towns. Boats drifted north on the river current, then raised square sails to catch the wind south!",
           "image": "/units/ks2_ancient_egypt/assets/sennedjem_tomb_mural_deir.jpg",
           "image_alt": "Vibrant Ancient Egyptian tomb mural from Sennedjem’s tomb at Deir el-Medina showing harvesting golden wheat, pulling flax, and canals lined with trees",
           "caption": "Painted tomb wall from Deir el-Medina showing golden wheat, green flax, and date palms growing beside blue water canals.",
@@ -273,8 +298,8 @@
         {
           "act": 3,
           "title": "c. 3100 BC: Upper & Lower Egypt United Under King Narmer",
-          "text": "<span class=\"para-ref\">[1.5]</span> On a map of Egypt, the names can look upside down! High southern hills formed narrow **Upper Egypt**, because the Nile flows downhill northwards. Near the sea, it fanned into marshy **Lower Egypt**. For centuries, rival kings ruled these two lands.<br><br><span class=\"para-ref\">[1.6]</span> Around 3100 BC, southern warrior **King Narmer** marched north and united both lands! Carvers made the Narmer Palette to celebrate his victory. Rulers joined white and red crowns into one **Double Crown**, uniting one kingdom along the Nile.",
-          "content": "<span class=\"para-ref\">[1.5]</span> On a map of Egypt, the names can look upside down! High southern hills formed narrow **Upper Egypt**, because the Nile flows downhill northwards. Near the sea, it fanned into marshy **Lower Egypt**. For centuries, rival kings ruled these two lands.<br><br><span class=\"para-ref\">[1.6]</span> Around 3100 BC, southern warrior **King Narmer** marched north and united both lands! Carvers made the Narmer Palette to celebrate his victory. Rulers joined white and red crowns into one **Double Crown**, uniting one kingdom along the Nile.",
+          "text": "<span class=\"para-ref\">[1.5]</span> On a map of Egypt, the names can look upside down! High southern hills formed narrow **Upper Egypt**, since the Nile flows downhill north. Near the sea, it split into marshy **Lower Egypt**. For long years, rival kings ruled these two lands.<br><br><span class=\"para-ref\">[1.6]</span> Around 3100 BC, southern warrior **King Narmer** marched north and joined both lands! Carvers made the Narmer Palette to mark his win. Rulers joined white and red crowns into one **Double Crown**, uniting one kingdom along the Nile.",
+          "content": "<span class=\"para-ref\">[1.5]</span> On a map of Egypt, the names can look upside down! High southern hills formed narrow **Upper Egypt**, since the Nile flows downhill north. Near the sea, it split into marshy **Lower Egypt**. For long years, rival kings ruled these two lands.<br><br><span class=\"para-ref\">[1.6]</span> Around 3100 BC, southern warrior **King Narmer** marched north and joined both lands! Carvers made the Narmer Palette to mark his win. Rulers joined white and red crowns into one **Double Crown**, uniting one kingdom along the Nile.",
           "image": "/units/ks2_ancient_egypt/assets/ancient_egypt_nile_map_ks2.png",
           "image_alt": "Illustrated Key Stage 2 map of Ancient Egypt showing southern Upper Egypt, northern Lower Egypt, the fan-shaped Nile Delta, and the River Nile flowing north into the Mediterranean Sea",
           "caption": "Key Stage 2 Reference Map of Ancient Egypt showing the River Nile flowing north from Upper Egypt to Lower Egypt’s fan-shaped delta.",
@@ -388,7 +413,7 @@
             "trigger": "Like Ancient Sumer, the Indus Valley, and Shang China, Egypt grew beside a river whose annual inundation left fertile black Kemet mud.",
             "connective": "Rich damp silt next to scorching red Deshret desert invited clever year-round farming.",
             "question": "Why did Egypt grow beside the Nile like three other early river civilisations?",
-            "prose_hash": "1e20d5d38c",
+            "prose_hash": "2fa0fe9602",
             "questionHeading": "Why did Egypt grow beside the Nile like three other early river civilisations?",
             "focusClue": "Why did Egypt grow beside the Nile like three other early river civilisations?",
             "dates": "c. 3500 BC",
@@ -404,7 +429,7 @@
             "trigger": "Villagers lifted canal water with wooden shadufs, harvested wheat, barley, flax, and papyrus reeds, and sailed wooden boats up and down the Nile.",
             "connective": "Busy river trade linked southern valley towns with northern delta villages.",
             "question": "How did shadufs, crops, and wooden boats help Nile villages thrive?",
-            "prose_hash": "46beb37dcc",
+            "prose_hash": "4c5e303745",
             "questionHeading": "How did shadufs, crops, and wooden boats help Nile villages thrive?",
             "focusClue": "How did shadufs, crops, and wooden boats help Nile villages thrive?",
             "dates": "c. 3500–3100 BC",
@@ -420,7 +445,7 @@
             "trigger": "Around 3100 BC, King Narmer united southern Upper Egypt and northern Lower Egypt, commemorated on the Narmer Palette.",
             "connective": "Created one powerful kingdom ruled by monarchs wearing the red-and-white Double Crown.",
             "question": "How did King Narmer unite Upper and Lower Egypt around 3100 BC?",
-            "prose_hash": "0513ff70ba",
+            "prose_hash": "ac11f2902a",
             "questionHeading": "How did King Narmer unite Upper and Lower Egypt around 3100 BC?",
             "focusClue": "How did King Narmer unite Upper and Lower Egypt around 3100 BC?",
             "dates": "c. 3100 BC",
@@ -456,7 +481,7 @@
           "dates": "c. 3500 BC",
           "para_ref": "[1.1]",
           "paraRef": "[1.1]",
-          "prose_hash": "1e20d5d38c"
+          "prose_hash": "2fa0fe9602"
         },
         {
           "step": 2,
@@ -485,7 +510,7 @@
           "dates": "c. 3500–3100 BC",
           "para_ref": "[1.3]",
           "paraRef": "[1.3]",
-          "prose_hash": "46beb37dcc"
+          "prose_hash": "4c5e303745"
         },
         {
           "step": 3,
@@ -514,7 +539,7 @@
           "dates": "c. 3100 BC",
           "para_ref": "[1.5]",
           "paraRef": "[1.5]",
-          "prose_hash": "0513ff70ba"
+          "prose_hash": "ac11f2902a"
         }
       ],
       "tasks": [
@@ -1207,8 +1232,8 @@
         {
           "act": 1,
           "title": "c. 2670–2560 BC: Living Gods, Imhotep & Khufu’s Great Pyramid",
-          "text": "<span class=\"para-ref\">[2.1]</span> During Egypt's Old Kingdom, people believed each **Pharaoh** [FAIR-oh] was a living god! Honouring the Pharaoh kept order and brought good floods. Early kings lay under low mud-brick tombs until builder **Imhotep** [im-HOH-tep] tried a bold plan.<br><br><span class=\"para-ref\">[2.2]</span> Around 2670 BC, Imhotep stacked six stone layers at Saqqara [suh-KAH-ruh] for Pharaoh Djoser's [JOH-zerz] **Step Pyramid**. Later, Pharaoh Khufu [KOO-foo] built the **Great Pyramid** at Giza [GEE-zuh]. Standing 146 metres tall from 2.3 million limestone blocks, it stayed Earth's tallest building for nearly four thousand years!",
-          "content": "<span class=\"para-ref\">[2.1]</span> During Egypt's Old Kingdom, people believed each **Pharaoh** [FAIR-oh] was a living god! Honouring the Pharaoh kept order and brought good floods. Early kings lay under low mud-brick tombs until builder **Imhotep** [im-HOH-tep] tried a bold plan.<br><br><span class=\"para-ref\">[2.2]</span> Around 2670 BC, Imhotep stacked six stone layers at Saqqara [suh-KAH-ruh] for Pharaoh Djoser's [JOH-zerz] **Step Pyramid**. Later, Pharaoh Khufu [KOO-foo] built the **Great Pyramid** at Giza [GEE-zuh]. Standing 146 metres tall from 2.3 million limestone blocks, it stayed Earth's tallest building for nearly four thousand years!",
+          "text": "<span class=\"para-ref\">[2.1]</span> During Egypt's Old Kingdom, people believed each **Pharaoh** [FAIR-oh] was a living god! Serving the Pharaoh kept order and brought good floods. Early kings lay under flat mud-brick tombs until builder **Imhotep** [im-HOH-tep] tried a bold new plan.<br><br><span class=\"para-ref\">[2.2]</span> Around 2670 BC, Imhotep stacked six stone layers at Saqqara [suh-KAH-ruh] for Pharaoh Djoser's [JOH-zerz] **Step Pyramid**. Later, Pharaoh Khufu [KOO-foo] built the **Great Pyramid** at Giza [GEE-zuh]. Rising 146 metres high from 2.3 million limestone blocks, it stayed Earth's tallest building for nearly four thousand years!",
+          "content": "<span class=\"para-ref\">[2.1]</span> During Egypt's Old Kingdom, people believed each **Pharaoh** [FAIR-oh] was a living god! Serving the Pharaoh kept order and brought good floods. Early kings lay under flat mud-brick tombs until builder **Imhotep** [im-HOH-tep] tried a bold new plan.<br><br><span class=\"para-ref\">[2.2]</span> Around 2670 BC, Imhotep stacked six stone layers at Saqqara [suh-KAH-ruh] for Pharaoh Djoser's [JOH-zerz] **Step Pyramid**. Later, Pharaoh Khufu [KOO-foo] built the **Great Pyramid** at Giza [GEE-zuh]. Rising 146 metres high from 2.3 million limestone blocks, it stayed Earth's tallest building for nearly four thousand years!",
           "image": "/units/ks2_ancient_egypt/assets/step_pyramid_djoser_saqqara.jpg",
           "image_alt": "Six-tiered limestone Step Pyramid of Pharaoh Djoser rising above desert sands at Saqqara, designed by royal architect Imhotep around 2670 BC",
           "caption": "Pharaoh Djoser’s six-stepped Step Pyramid at Saqqara (c. 2670 BC), designed by Imhotep as the world’s first giant stone building.",
@@ -1242,8 +1267,8 @@
         {
           "act": 2,
           "title": "c. 2560 BC: Copper Chisels, Nile Barges & Wet-Sand Sledges",
-          "text": "<span class=\"para-ref\">[2.3]</span> Egyptians raised giant pyramids without iron tools, tall cranes, or wheeled trucks! Inside a rocky quarry, masons tapped **copper chisels** with wooden mallets and soaked wooden wedges to split rock. Smooth white **Tura limestone** floated across the flooded Nile on wooden barges.<br><br><span class=\"para-ref\">[2.4]</span> At Giza's harbour, teams tied heavy two-tonne blocks onto wooden **sledges**. Workers poured jars of water onto the desert sand right ahead of the runners! Wet sand halved rubbing friction so crews could haul blocks smoothly up sloping **ramps**.",
-          "content": "<span class=\"para-ref\">[2.3]</span> Egyptians raised giant pyramids without iron tools, tall cranes, or wheeled trucks! Inside a rocky quarry, masons tapped **copper chisels** with wooden mallets and soaked wooden wedges to split rock. Smooth white **Tura limestone** floated across the flooded Nile on wooden barges.<br><br><span class=\"para-ref\">[2.4]</span> At Giza's harbour, teams tied heavy two-tonne blocks onto wooden **sledges**. Workers poured jars of water onto the desert sand right ahead of the runners! Wet sand halved rubbing friction so crews could haul blocks smoothly up sloping **ramps**.",
+          "text": "<span class=\"para-ref\">[2.3]</span> Egyptians built giant pyramids without iron tools, tall cranes, or wheeled trucks! Inside a rocky quarry, masons tapped **copper chisels** with wooden mallets and soaked wood wedges to split rock. Smooth white **Tura limestone** sailed across the flooded Nile on wooden barges.<br><br><span class=\"para-ref\">[2.4]</span> At Giza's dock, teams tied heavy two-tonne blocks onto wooden **sledges**. Men poured jars of water onto the sand right ahead of the runners! Wet sand halved rubbing drag so crews could pull blocks smoothly up sloping **ramps**.",
+          "content": "<span class=\"para-ref\">[2.3]</span> Egyptians built giant pyramids without iron tools, tall cranes, or wheeled trucks! Inside a rocky quarry, masons tapped **copper chisels** with wooden mallets and soaked wood wedges to split rock. Smooth white **Tura limestone** sailed across the flooded Nile on wooden barges.<br><br><span class=\"para-ref\">[2.4]</span> At Giza's dock, teams tied heavy two-tonne blocks onto wooden **sledges**. Men poured jars of water onto the sand right ahead of the runners! Wet sand halved rubbing drag so crews could pull blocks smoothly up sloping **ramps**.",
           "image": "/units/ks2_ancient_egypt/assets/khufu_great_pyramid_temple.jpg",
           "image_alt": "Pharaoh Khufu’s towering Great Pyramid at Giza rising behind stone temple ruins under a bright blue Egyptian sky",
           "caption": "Pharaoh Khufu’s Great Pyramid at Giza (c. 2560 BC), originally 146 metres tall and built from 2.3 million limestone blocks.",
@@ -1277,8 +1302,8 @@
         {
           "act": 3,
           "title": "c. 2560–2500 BC: Paid Tomb Builders & Khafre’s Great Sphinx",
-          "text": "<span class=\"para-ref\">[2.5]</span> Old stories once claimed unpaid slaves were whipped to build the pyramids. Modern **archaeology** beside Giza proved that myth wrong. Diggers uncovered neat walled **builders' villages** with giant bread bakeries, cattle bones, and daily fish rations.<br><br><span class=\"para-ref\">[2.6]</span> Skeletons even showed broken bones set straight and healed by doctors. Paid skilled workers and farmers built the tombs in proud teams. Nearby, Khufu's son **Pharaoh Khafre** [KAH-fray] carved the **Great Sphinx**, with a lion's body and royal human head linked to Horus.",
-          "content": "<span class=\"para-ref\">[2.5]</span> Old stories once claimed unpaid slaves were whipped to build the pyramids. Modern **archaeology** beside Giza proved that myth wrong. Diggers uncovered neat walled **builders' villages** with giant bread bakeries, cattle bones, and daily fish rations.<br><br><span class=\"para-ref\">[2.6]</span> Skeletons even showed broken bones set straight and healed by doctors. Paid skilled workers and farmers built the tombs in proud teams. Nearby, Khufu's son **Pharaoh Khafre** [KAH-fray] carved the **Great Sphinx**, with a lion's body and royal human head linked to Horus.",
+          "text": "<span class=\"para-ref\">[2.5]</span> Old tales once claimed unpaid slaves were whipped to build the pyramids. Modern **archaeology** beside Giza proved that myth wrong. Diggers found neat walled **builders' villages** with huge bread ovens, cattle bones, and daily fish shares.<br><br><span class=\"para-ref\">[2.6]</span> Bones even showed broken arms set straight and healed by doctors. Paid skilled teams and farmers built the tombs with pride. Nearby, Khufu's son **Pharaoh Khafre** [KAH-fray] carved the **Great Sphinx**, with a lion's body and royal human head linked to Horus.",
+          "content": "<span class=\"para-ref\">[2.5]</span> Old tales once claimed unpaid slaves were whipped to build the pyramids. Modern **archaeology** beside Giza proved that myth wrong. Diggers found neat walled **builders' villages** with huge bread ovens, cattle bones, and daily fish shares.<br><br><span class=\"para-ref\">[2.6]</span> Bones even showed broken arms set straight and healed by doctors. Paid skilled teams and farmers built the tombs with pride. Nearby, Khufu's son **Pharaoh Khafre** [KAH-fray] carved the **Great Sphinx**, with a lion's body and royal human head linked to Horus.",
           "image": "/units/ks2_ancient_egypt/assets/deir_el_medina_workers_village.jpg",
           "image_alt": "Archaeological ruins of neat stone-walled houses along narrow streets in the Egyptian royal tomb-builders’ village at Deir el-Medina",
           "caption": "Ruins of a royal tomb-builders’ village, showing the neat stone homes built for skilled, well-fed Egyptian craftworkers.",
@@ -1392,7 +1417,7 @@
             "trigger": "Revering Pharaohs as living gods, architect Imhotep built Djoser’s Step Pyramid at Saqqara before Khufu raised Giza’s 146-metre Great Pyramid.",
             "connective": "Stacking 2.3 million heavy limestone blocks demanded clever engineering without cranes or wheels.",
             "question": "How did tombs grow from Imhotep's Step Pyramid to Khufu's Great Pyramid?",
-            "prose_hash": "5918fb4a86",
+            "prose_hash": "0b88dc3d75",
             "questionHeading": "How did tombs grow from Imhotep's Step Pyramid to Khufu's Great Pyramid?",
             "focusClue": "How did tombs grow from Imhotep's Step Pyramid to Khufu's Great Pyramid?",
             "dates": "c. 2670–2560 BC",
@@ -1408,7 +1433,7 @@
             "trigger": "Workers cut stone with copper chisels, floated white Tura limestone on Nile flood barges, and pulled wooden sledges over wet sand up ramps.",
             "connective": "Feeding, housing, and healing thousands of skilled builders left rich clues in the sand.",
             "question": "How did Egyptian builders quarry, float, and haul two-tonne limestone blocks?",
-            "prose_hash": "ad2150fbb0",
+            "prose_hash": "ad283ba549",
             "questionHeading": "How did Egyptian builders quarry, float, and haul two-tonne limestone blocks?",
             "focusClue": "How did Egyptian builders quarry, float, and haul two-tonne limestone blocks?",
             "dates": "c. 2560 BC",
@@ -1424,7 +1449,7 @@
             "trigger": "Excavated builders’ villages with bakeries, beef, medical care, and fish rations proved paid workers — not slaves — built Giza and Khafre’s Great Sphinx.",
             "connective": "Showed Egypt’s society relied on organised royal officials, scribes, craftworkers, and farmers.",
             "question": "How do archaeologists know paid skilled workers — not slaves — built the pyramids?",
-            "prose_hash": "e19b082a3e",
+            "prose_hash": "d3734192b5",
             "questionHeading": "How do archaeologists know paid skilled workers — not slaves — built the pyramids?",
             "focusClue": "How do archaeologists know paid skilled workers — not slaves — built the pyramids?",
             "dates": "c. 2560–2500 BC",
@@ -1460,7 +1485,7 @@
           "dates": "c. 2670–2560 BC",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "5918fb4a86"
+          "prose_hash": "0b88dc3d75"
         },
         {
           "step": 2,
@@ -1489,7 +1514,7 @@
           "dates": "c. 2560 BC",
           "para_ref": "[2.3]",
           "paraRef": "[2.3]",
-          "prose_hash": "ad2150fbb0"
+          "prose_hash": "ad283ba549"
         },
         {
           "step": 3,
@@ -1518,7 +1543,7 @@
           "dates": "c. 2560–2500 BC",
           "para_ref": "[2.5]",
           "paraRef": "[2.5]",
-          "prose_hash": "e19b082a3e"
+          "prose_hash": "d3734192b5"
         }
       ],
       "tasks": [
@@ -2206,8 +2231,8 @@
         {
           "act": 1,
           "title": "Pharaohs to Farmers on the Social Pyramid",
-          "text": "<span class=\"para-ref\">[3.1]</span> Ancient Egyptian society worked like a tall **social pyramid**, with the god-king Pharaoh at the top. Below him stood chief ministers called **viziers** [vih-ZEERZ], rich nobles, and temple priests. Next came respected **scribes**, trained to read, count taxes, and measure grain.<br><br><span class=\"para-ref\">[3.2]</span> Lower down worked skilled craftworkers such as potters, weavers, jewellers, and blue-glaze makers. One workshop even made William, a cheerful blue hippopotamus! At the wide base worked millions of **peasant farmers**, whose yearly grain taxes fed all Egypt.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Ancient Egyptian society worked like a tall **social pyramid**, with the god-king Pharaoh at the top. Below him stood chief ministers called **viziers** [vih-ZEERZ], rich nobles, and temple priests. Next came respected **scribes**, trained to read, count taxes, and measure grain.<br><br><span class=\"para-ref\">[3.2]</span> Lower down worked skilled craftworkers such as potters, weavers, jewellers, and blue-glaze makers. One workshop even made William, a cheerful blue hippopotamus! At the wide base worked millions of **peasant farmers**, whose yearly grain taxes fed all Egypt.",
+          "text": "<span class=\"para-ref\">[3.1]</span> Ancient Egyptian life worked like a tall **social pyramid**, with the god-king Pharaoh at the top. Below him stood chief leaders called **viziers** [vih-ZEERZ], rich nobles, and temple priests. Next came trained **scribes**, who read scrolls, counted taxes, and weighed grain.<br><br><span class=\"para-ref\">[3.2]</span> Below them worked skilled makers like potters, weavers, jewellers, and blue-glaze artists. One workshop even made a blue hippopotamus nicknamed William! At the wide base worked millions of **peasant farmers**, whose yearly grain taxes fed all Egypt.",
+          "content": "<span class=\"para-ref\">[3.1]</span> Ancient Egyptian life worked like a tall **social pyramid**, with the god-king Pharaoh at the top. Below him stood chief leaders called **viziers** [vih-ZEERZ], rich nobles, and temple priests. Next came trained **scribes**, who read scrolls, counted taxes, and weighed grain.<br><br><span class=\"para-ref\">[3.2]</span> Below them worked skilled makers like potters, weavers, jewellers, and blue-glaze artists. One workshop even made a blue hippopotamus nicknamed William! At the wide base worked millions of **peasant farmers**, whose yearly grain taxes fed all Egypt.",
           "image": "/units/ks2_ancient_egypt/assets/egyptian_social_pyramid_ks2.png",
           "image_alt": "Illustrated Key Stage 2 Egyptian Social Pyramid diagram showing the Pharaoh at the peak, followed by viziers, priests, and scribes, then craftworkers, and peasant farmers at the wide base",
           "caption": "Key Stage 2 Egyptian Social Pyramid showing how power and population ran from the Pharaoh down to millions of peasant farmers.",
@@ -2265,14 +2290,14 @@
             "eyebrow": "Ancient Egyptian Society",
             "placement": "stage",
             "left_flow": "Royal Rule",
-            "prose_hash": "9740e4303016"
+            "prose_hash": "1ff27142eb59"
           }
         },
         {
           "act": 2,
           "title": "Whitewashed Mud-Brick Homes, Linen & Senet",
-          "text": "<span class=\"para-ref\">[3.3]</span> Ordinary Egyptian families built clever homes to stay cool under blazing desert sun! Villagers shaped Nile mud and straw into **mud-brick houses**, painting walls white to bounce away heat. Small high windows kept rooms shady, and families slept on flat roofs at night.<br><br><span class=\"para-ref\">[3.4]</span> People wore airy **white linen** woven from flax and woven reed sandals made of papyrus. Mothers baked warm flatbread with figs, onions, and lentils. In the evenings, players tossed sticks to race counters across thirty-square **Senet** [SEN-et] boards!",
-          "content": "<span class=\"para-ref\">[3.3]</span> Ordinary Egyptian families built clever homes to stay cool under blazing desert sun! Villagers shaped Nile mud and straw into **mud-brick houses**, painting walls white to bounce away heat. Small high windows kept rooms shady, and families slept on flat roofs at night.<br><br><span class=\"para-ref\">[3.4]</span> People wore airy **white linen** woven from flax and woven reed sandals made of papyrus. Mothers baked warm flatbread with figs, onions, and lentils. In the evenings, players tossed sticks to race counters across thirty-square **Senet** [SEN-et] boards!",
+          "text": "<span class=\"para-ref\">[3.3]</span> Ordinary Egyptian homes were built to stay cool under hot desert sun! Farmers shaped Nile mud and straw into **mud-brick houses**, painting walls white to bounce back heat. Small high windows kept rooms cool, and families slept on flat roofs at night.<br><br><span class=\"para-ref\">[3.4]</span> People wore airy **white linen** clothes and woven reed sandals made of papyrus. Mothers baked warm flatbread with figs, onions, and beans. At dusk, players tossed sticks to race counters across thirty-square **Senet** [SEN-et] boards!",
+          "content": "<span class=\"para-ref\">[3.3]</span> Ordinary Egyptian homes were built to stay cool under hot desert sun! Farmers shaped Nile mud and straw into **mud-brick houses**, painting walls white to bounce back heat. Small high windows kept rooms cool, and families slept on flat roofs at night.<br><br><span class=\"para-ref\">[3.4]</span> People wore airy **white linen** clothes and woven reed sandals made of papyrus. Mothers baked warm flatbread with figs, onions, and beans. At dusk, players tossed sticks to race counters across thirty-square **Senet** [SEN-et] boards!",
           "image": "/units/ks2_ancient_egypt/assets/karnak_carved_hieroglyphs.jpg",
           "image_alt": "Crisply carved stone hieroglyphs on a temple wall at Karnak showing owls, reeds, water ripples, and oval royal cartouches",
           "caption": "Sacred hieroglyphs carved into temple sandstone at Karnak — part of a writing system with over 700 picture and sound signs.",
@@ -2306,8 +2331,8 @@
         {
           "act": 3,
           "title": "Scribe School & Cracking the Rosetta Stone",
-          "text": "<span class=\"para-ref\">[3.5]</span> Few children attended strict scribe school, where mostly wealthy boys studied for years. Pupils practised over **700 hieroglyphs** [HY-ruh-glifs] with reed brushes on pottery scraps and papyrus scrolls. Centuries after Egypt's empire ended, nobody alive could read those sacred signs.<br><br><span class=\"para-ref\">[3.6]</span> In 1799, French soldiers dug up the **Rosetta Stone**, carved in 196 BC in three scripts including Ancient Greek. French scholar **Jean-François Champollion** [shom-pol-YON] matched Greek royal names to oval **cartouches** [kar-TOOSH-ez], cracking hieroglyphs in 1822.",
-          "content": "<span class=\"para-ref\">[3.5]</span> Few children attended strict scribe school, where mostly wealthy boys studied for years. Pupils practised over **700 hieroglyphs** [HY-ruh-glifs] with reed brushes on pottery scraps and papyrus scrolls. Centuries after Egypt's empire ended, nobody alive could read those sacred signs.<br><br><span class=\"para-ref\">[3.6]</span> In 1799, French soldiers dug up the **Rosetta Stone**, carved in 196 BC in three scripts including Ancient Greek. French scholar **Jean-François Champollion** [shom-pol-YON] matched Greek royal names to oval **cartouches** [kar-TOOSH-ez], cracking hieroglyphs in 1822.",
+          "text": "<span class=\"para-ref\">[3.5]</span> Few children went to strict scribe school, where mostly rich boys trained for years. Pupils copied over **700 hieroglyphs** [HY-ruh-glifs] with reed pens on pot scraps and papyrus scrolls. Long after Egypt's rule ended, nobody alive could read those old signs.<br><br><span class=\"para-ref\">[3.6]</span> In 1799, French troops dug up the **Rosetta Stone**, carved in 196 BC in three scripts with Ancient Greek. French scholar **Jean-François Champollion** [shom-pol-YON] matched Greek royal names to oval **cartouches** [kar-TOOSH-ez], cracking hieroglyphs in 1822.",
+          "content": "<span class=\"para-ref\">[3.5]</span> Few children went to strict scribe school, where mostly rich boys trained for years. Pupils copied over **700 hieroglyphs** [HY-ruh-glifs] with reed pens on pot scraps and papyrus scrolls. Long after Egypt's rule ended, nobody alive could read those old signs.<br><br><span class=\"para-ref\">[3.6]</span> In 1799, French troops dug up the **Rosetta Stone**, carved in 196 BC in three scripts with Ancient Greek. French scholar **Jean-François Champollion** [shom-pol-YON] matched Greek royal names to oval **cartouches** [kar-TOOSH-ez], cracking hieroglyphs in 1822.",
           "image": "/units/ks2_ancient_egypt/assets/william_blue_faience_hippo.jpg",
           "image_alt": "Bright turquoise-blue glazed faience hippopotamus statuette nicknamed William, painted in black ink with Nile lotus flowers and reeds",
           "caption": "\"William\", a cheerful bright blue-green glazed clay hippopotamus painted with Nile lotus flowers by an Egyptian craftworker.",
@@ -2421,7 +2446,7 @@
             "trigger": "Below the Pharaoh stood viziers, priests, and literate scribes, followed by skilled craftworkers and millions of peasant farmers at the wide base.",
             "connective": "Across these ranks, families adapted clever homes, clothes, and games to desert heat.",
             "question": "How was Ancient Egyptian society organised from top to bottom?",
-            "prose_hash": "83215b311a",
+            "prose_hash": "a4cf7eb755",
             "questionHeading": "How was Ancient Egyptian society organised from top to bottom?",
             "focusClue": "How was Ancient Egyptian society organised from top to bottom?",
             "dates": "Social Pyramid",
@@ -2438,7 +2463,7 @@
             "trigger": "Families lived in whitewashed mud-brick houses with flat roofs for cool night sleeping, wore white linen and reed sandals, and played Senet.",
             "connective": "Meanwhile, elite scribes recorded every detail of Egyptian life in sacred hieroglyphs.",
             "question": "How did ordinary Egyptian homes, clothes, and games suit life beside the Nile?",
-            "prose_hash": "95771247e1",
+            "prose_hash": "5fafab855f",
             "questionHeading": "How did ordinary Egyptian homes, clothes, and games suit life beside the Nile?",
             "focusClue": "How did ordinary Egyptian homes, clothes, and games suit life beside the Nile?",
             "dates": "Homes & Daily Life",
@@ -2455,7 +2480,7 @@
             "trigger": "Scribes wrote 700+ hieroglyphs on papyrus; after the Rosetta Stone (196 BC) was found in 1799, Champollion cracked the code in 1822 using Greek and cartouches.",
             "connective": "Unlocked three thousand years of Egyptian royal names, prayers, and everyday voices!",
             "question": "How did Champollion use the Rosetta Stone to crack hieroglyphs in 1822?",
-            "prose_hash": "a05c376f0f",
+            "prose_hash": "1509ed2dfe",
             "questionHeading": "How did Champollion use the Rosetta Stone to crack hieroglyphs in 1822?",
             "focusClue": "How did Champollion use the Rosetta Stone to crack hieroglyphs in 1822?",
             "dates": "Scribes & Hieroglyphs",
@@ -2492,7 +2517,7 @@
           "dates": "Social Pyramid",
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "prose_hash": "83215b311a",
+          "prose_hash": "a4cf7eb755",
           "theme": "Social Pyramid"
         },
         {
@@ -2522,7 +2547,7 @@
           "dates": "Homes & Daily Life",
           "para_ref": "[3.3]",
           "paraRef": "[3.3]",
-          "prose_hash": "95771247e1",
+          "prose_hash": "5fafab855f",
           "theme": "Homes & Daily Life"
         },
         {
@@ -2552,7 +2577,7 @@
           "dates": "Scribes & Hieroglyphs",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "a05c376f0f",
+          "prose_hash": "1509ed2dfe",
           "theme": "Scribes & Hieroglyphs"
         }
       ],
@@ -3257,8 +3282,8 @@
         {
           "act": 1,
           "title": "Gods of Sky, Magic & the Underworld",
-          "text": "<span class=\"para-ref\">[4.1]</span> Ancient Egyptians were **polytheistic** [pol-ee-thee-ISS-tik], worshipping many gods and goddesses every single day! Bright sun god Ra sailed across the sky, while green-skinned **Osiris** [oh-SY-ris] ruled the underworld beside magic goddess Isis. Their brave falcon-headed son Horus guarded every living pharaoh.<br><br><span class=\"para-ref\">[4.2]</span> Jackal-headed **Anubis** [uh-NYOO-bis] watched over sandy tombs, while ibis-headed Thoth wrote sacred wisdom. Egyptians believed every person had twin spirits called the **ka** and winged ba. Both spirits needed a lasting body inside the tomb to live forever!",
-          "content": "<span class=\"para-ref\">[4.1]</span> Ancient Egyptians were **polytheistic** [pol-ee-thee-ISS-tik], worshipping many gods and goddesses every single day! Bright sun god Ra sailed across the sky, while green-skinned **Osiris** [oh-SY-ris] ruled the underworld beside magic goddess Isis. Their brave falcon-headed son Horus guarded every living pharaoh.<br><br><span class=\"para-ref\">[4.2]</span> Jackal-headed **Anubis** [uh-NYOO-bis] watched over sandy tombs, while ibis-headed Thoth wrote sacred wisdom. Egyptians believed every person had twin spirits called the **ka** and winged ba. Both spirits needed a lasting body inside the tomb to live forever!",
+          "text": "<span class=\"para-ref\">[4.1]</span> Ancient Egyptians were **polytheistic** [pol-ee-thee-ISS-tik], worshipping many different gods and goddesses! Bright sun god Ra sailed across the sky, while green-skinned **Osiris** [oh-SY-ris] ruled the dead beside magic goddess Isis. Their brave falcon-headed son Horus guarded each living pharaoh.<br><br><span class=\"para-ref\">[4.2]</span> Jackal-headed **Anubis** [uh-NYOO-bis] watched over tombs, while ibis-headed Thoth wrote down wise laws. Egyptians thought each person had twin spirits called the **ka** and winged ba. Both spirits needed a safe body inside the tomb to live on!",
+          "content": "<span class=\"para-ref\">[4.1]</span> Ancient Egyptians were **polytheistic** [pol-ee-thee-ISS-tik], worshipping many different gods and goddesses! Bright sun god Ra sailed across the sky, while green-skinned **Osiris** [oh-SY-ris] ruled the dead beside magic goddess Isis. Their brave falcon-headed son Horus guarded each living pharaoh.<br><br><span class=\"para-ref\">[4.2]</span> Jackal-headed **Anubis** [uh-NYOO-bis] watched over tombs, while ibis-headed Thoth wrote down wise laws. Egyptians thought each person had twin spirits called the **ka** and winged ba. Both spirits needed a safe body inside the tomb to live on!",
           "image": "/units/ks2_ancient_egypt/assets/osiris_isis_horus_gold_triad.jpg",
           "image_alt": "Solid gold and blue lapis lazuli triad statuette showing Osiris flanked by goddess Isis and falcon-headed Horus",
           "caption": "Golden sacred statue showing underworld ruler Osiris between magic goddess Isis and their falcon-headed son Horus.",
@@ -3292,8 +3317,8 @@
         {
           "act": 2,
           "title": "Seventy Days: Natron Salt, Canopic Jars & Shabti Servants",
-          "text": "<span class=\"para-ref\">[4.3]</span> To stop bodies rotting, priests carried out **mummification** over seventy days. They stored the lungs, stomach, liver, and intestines inside four **Canopic jars** [kuh-NOP-ik]. Yet priests left the heart inside the chest because they believed it held memories! Next, dry **natron** [NAY-tron] salt covered the body for forty days.<br><br><span class=\"para-ref\">[4.4]</span> Priests then rubbed sweet oils on the skin and wrapped tight linen bandages. They tucked a heart scarab charm over the chest, plus blue **shabti** [SHAB-tee] figures to farm in the afterlife!",
-          "content": "<span class=\"para-ref\">[4.3]</span> To stop bodies rotting, priests carried out **mummification** over seventy days. They stored the lungs, stomach, liver, and intestines inside four **Canopic jars** [kuh-NOP-ik]. Yet priests left the heart inside the chest because they believed it held memories! Next, dry **natron** [NAY-tron] salt covered the body for forty days.<br><br><span class=\"para-ref\">[4.4]</span> Priests then rubbed sweet oils on the skin and wrapped tight linen bandages. They tucked a heart scarab charm over the chest, plus blue **shabti** [SHAB-tee] figures to farm in the afterlife!",
+          "text": "<span class=\"para-ref\">[4.3]</span> To stop bodies rotting, priests did **mummification** over seventy days. They placed the lungs, stomach, liver, and guts inside four **Canopic jars** [kuh-NOP-ik]. Yet priests left the heart in the chest because they believed it held memories and had to be weighed! Next, dry **natron** [NAY-tron] salt dried the body for forty days.<br><br><span class=\"para-ref\">[4.4]</span> Priests then rubbed sweet oils on the skin and wrapped tight linen strips. They tucked a heart scarab charm on the chest, plus blue **shabti** [SHAB-tee] figures to farm in the afterlife!",
+          "content": "<span class=\"para-ref\">[4.3]</span> To stop bodies rotting, priests did **mummification** over seventy days. They placed the lungs, stomach, liver, and guts inside four **Canopic jars** [kuh-NOP-ik]. Yet priests left the heart in the chest because they believed it held memories and had to be weighed! Next, dry **natron** [NAY-tron] salt dried the body for forty days.<br><br><span class=\"para-ref\">[4.4]</span> Priests then rubbed sweet oils on the skin and wrapped tight linen strips. They tucked a heart scarab charm on the chest, plus blue **shabti** [SHAB-tee] figures to farm in the afterlife!",
           "image": "/units/ks2_ancient_egypt/assets/gilded_wooden_mummy_coffin.jpg",
           "image_alt": "Richly painted and gilded Egyptian wooden mummy coffin decorated with protective wings and hieroglyphs",
           "caption": "A painted and gold-trimmed wooden mummy coffin covered with protective wings and prayers for safety in the afterlife.",
@@ -3327,8 +3352,8 @@
         {
           "act": 3,
           "title": "The Book of the Dead & Weighing the Heart",
-          "text": "<span class=\"para-ref\">[4.5]</span> Painted papyrus **Book of the Dead** scrolls guided spirits safely into the Hall of Two Truths. There, Anubis led each dead person to **Weighing the Heart** on golden scales! He balanced their heart against the light feather of truth from **Ma'at** [mah-AHT], while Thoth wrote the result.<br><br><span class=\"para-ref\">[4.6]</span> Any heart heavy with mean deeds was gobbled up by Ammit [AM-it] — part crocodile, lion, and hippo! Yet a kind, light heart passed Osiris into the sunny **Field of Reeds** forever.",
-          "content": "<span class=\"para-ref\">[4.5]</span> Painted papyrus **Book of the Dead** scrolls guided spirits safely into the Hall of Two Truths. There, Anubis led each dead person to **Weighing the Heart** on golden scales! He balanced their heart against the light feather of truth from **Ma'at** [mah-AHT], while Thoth wrote the result.<br><br><span class=\"para-ref\">[4.6]</span> Any heart heavy with mean deeds was gobbled up by Ammit [AM-it] — part crocodile, lion, and hippo! Yet a kind, light heart passed Osiris into the sunny **Field of Reeds** forever.",
+          "text": "<span class=\"para-ref\">[4.5]</span> Painted papyrus **Book of the Dead** scrolls led spirits safely into the Hall of Two Truths. There, Anubis brought each dead soul to **Weighing the Heart** on gold scales! He weighed their heart against the light feather of truth from **Ma'at** [mah-AHT], while Thoth wrote the score.<br><br><span class=\"para-ref\">[4.6]</span> Any heart heavy with bad deeds was eaten by Ammit [AM-it], part croc, lion, and hippo! Yet a kind, light heart passed Osiris into the sunny **Field of Reeds** forever.",
+          "content": "<span class=\"para-ref\">[4.5]</span> Painted papyrus **Book of the Dead** scrolls led spirits safely into the Hall of Two Truths. There, Anubis brought each dead soul to **Weighing the Heart** on gold scales! He weighed their heart against the light feather of truth from **Ma'at** [mah-AHT], while Thoth wrote the score.<br><br><span class=\"para-ref\">[4.6]</span> Any heart heavy with bad deeds was eaten by Ammit [AM-it], part croc, lion, and hippo! Yet a kind, light heart passed Osiris into the sunny **Field of Reeds** forever.",
           "image": "/units/ks2_ancient_egypt/assets/dendera_hathor_temple_corridor.jpg",
           "image_alt": "Carved sandstone temple corridor at Dendera covered from floor to ceiling in sacred Egyptian reliefs",
           "caption": "Carved stone temple walls at Dendera showing pharaohs and priests making offerings to Egypt’s gods and goddesses.",
@@ -3385,7 +3410,7 @@
             "layout": "clash",
             "eyebrow": "Hall of Two Truths",
             "placement": "stage",
-            "prose_hash": "5ce4a5459b3e"
+            "prose_hash": "705ed0d6ad26"
           }
         }
       ],
@@ -3471,7 +3496,7 @@
             "trigger": "Polytheistic Egyptians worshipped Ra, Osiris, Isis, Horus, Anubis, and Thoth, believing the ka and ba spirits needed a preserved body.",
             "connective": "If a body rotted away in desert sand, its spirit could not recognise its tomb home.",
             "question": "Why did Egyptian beliefs about the ka and ba require preserving dead bodies?",
-            "prose_hash": "336c800aeb",
+            "prose_hash": "0bdd16ea90",
             "questionHeading": "Why did Egyptian beliefs about the ka and ba require preserving dead bodies?",
             "focusClue": "Why did Egyptian beliefs about the ka and ba require preserving dead bodies?",
             "dates": "Gods & Ka / Ba",
@@ -3488,7 +3513,7 @@
             "trigger": "Priests stored four organs in Canopic jars, left the heart inside, dried the body in natron salt, and wrapped amulets and shabtis.",
             "connective": "Once safely mummified with a heart scarab, the spirit travelled into the Hall of Two Truths.",
             "question": "How did priests prepare a mummy and tomb for the journey after death?",
-            "prose_hash": "cac2578ae8",
+            "prose_hash": "3f01c56711",
             "questionHeading": "How did priests prepare a mummy and tomb for the journey after death?",
             "focusClue": "How did priests prepare a mummy and tomb for the journey after death?",
             "dates": "70-Day Mummification",
@@ -3505,7 +3530,7 @@
             "trigger": "Anubis weighed the heart against Ma'at's feather of truth while Thoth took notes and monster Ammit crouched hungry beside the scales.",
             "connective": "Kind, honest hearts passed Osiris into the sunny Field of Reeds to live forever!",
             "question": "What happened during the Weighing of the Heart ceremony?",
-            "prose_hash": "6a643f488f",
+            "prose_hash": "932fbb4d71",
             "questionHeading": "What happened during the Weighing of the Heart ceremony?",
             "focusClue": "What happened during the Weighing of the Heart ceremony?",
             "dates": "Weighing the Heart",
@@ -3542,7 +3567,7 @@
           "dates": "Gods & Ka / Ba",
           "para_ref": "[4.1]",
           "paraRef": "[4.1]",
-          "prose_hash": "336c800aeb",
+          "prose_hash": "0bdd16ea90",
           "theme": "Gods & Ka / Ba"
         },
         {
@@ -3572,7 +3597,7 @@
           "dates": "70-Day Mummification",
           "para_ref": "[4.3]",
           "paraRef": "[4.3]",
-          "prose_hash": "cac2578ae8",
+          "prose_hash": "3f01c56711",
           "theme": "70-Day Mummification"
         },
         {
@@ -3602,7 +3627,7 @@
           "dates": "Weighing the Heart",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "6a643f488f",
+          "prose_hash": "932fbb4d71",
           "theme": "Weighing the Heart"
         }
       ],
@@ -4294,8 +4319,8 @@
         {
           "act": 1,
           "title": "c. 1500–1458 BC: Pharaoh Hatshepsut & the Voyage to Punt",
-          "text": "<span class=\"para-ref\">[5.1]</span> Around 1550 BC, Egypt entered its New Kingdom golden age, ruled from Thebes [THEEBZ] beside giant Karnak temple. Around 1479 BC, royal woman **Hatshepsut** [hat-SHEP-soot] crowned herself full pharaoh. Statues show her wearing the striped headcloth and royal false beard to show kingly power.<br><br><span class=\"para-ref\">[5.2]</span> Choosing trade over war, Hatshepsut sent five Red Sea ships to the **Land of Punt**. Sailors brought back gold, ebony, and living frankincense trees. Carvers recorded the voyage along her cliff temple at **Deir el-Bahari** [dair el-bah-HAH-ree].",
-          "content": "<span class=\"para-ref\">[5.1]</span> Around 1550 BC, Egypt entered its New Kingdom golden age, ruled from Thebes [THEEBZ] beside giant Karnak temple. Around 1479 BC, royal woman **Hatshepsut** [hat-SHEP-soot] crowned herself full pharaoh. Statues show her wearing the striped headcloth and royal false beard to show kingly power.<br><br><span class=\"para-ref\">[5.2]</span> Choosing trade over war, Hatshepsut sent five Red Sea ships to the **Land of Punt**. Sailors brought back gold, ebony, and living frankincense trees. Carvers recorded the voyage along her cliff temple at **Deir el-Bahari** [dair el-bah-HAH-ree].",
+          "text": "<span class=\"para-ref\">[5.1]</span> Around 1550 BC, Egypt began its New Kingdom golden age, ruled from Thebes [THEEBZ] beside giant Karnak temple. Around 1479 BC, royal woman **Hatshepsut** [hat-SHEP-soot] crowned herself full pharaoh. Statues show her in the striped headcloth and royal false beard to show she held traditional kingly power.<br><br><span class=\"para-ref\">[5.2]</span> Choosing trade over war, Hatshepsut sent five Red Sea ships to the **Land of Punt**. Crews brought back gold, dark wood, and live frankincense trees. Carvers told the trip along her cliff temple at **Deir el-Bahari** [dair el-bah-HAH-ree].",
+          "content": "<span class=\"para-ref\">[5.1]</span> Around 1550 BC, Egypt began its New Kingdom golden age, ruled from Thebes [THEEBZ] beside giant Karnak temple. Around 1479 BC, royal woman **Hatshepsut** [hat-SHEP-soot] crowned herself full pharaoh. Statues show her in the striped headcloth and royal false beard to show she held traditional kingly power.<br><br><span class=\"para-ref\">[5.2]</span> Choosing trade over war, Hatshepsut sent five Red Sea ships to the **Land of Punt**. Crews brought back gold, dark wood, and live frankincense trees. Carvers told the trip along her cliff temple at **Deir el-Bahari** [dair el-bah-HAH-ree].",
           "image": "/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg",
           "image_alt": "Three-tiered colonnaded mortuary temple of Pharaoh Hatshepsut set beneath towering golden cliffs at Deir el-Bahari",
           "caption": "Pharaoh Hatshepsut’s sweeping terraced temple built beneath tall limestone cliffs at Deir el-Bahari near Thebes.",
@@ -4329,8 +4354,8 @@
         {
           "act": 2,
           "title": "c. 1353–1336 BC: Akhenaten, Queen Nefertiti & the Sun-Disc Aten",
-          "text": "<span class=\"para-ref\">[5.3]</span> Over a century later, Pharaoh **Akhenaten** [ak-uh-NAH-ten] and **Queen Nefertiti** [nef-er-TEE-tee] shocked Egypt's temple priests! Turning away from old gods, they worshipped one golden sun-disc called **Aten** [AH-ten]. Together they built a brand-new desert capital city at **Amarna** beside the Nile.<br><br><span class=\"para-ref\">[5.4]</span> Powerful Nefertiti rode fast chariots and led offerings beside her husband beneath bright sunbeams. Royal sculptor Thutmose shaped her famous painted limestone bust wearing a tall blue crown. After Akhenaten died, however, priests quickly returned Egypt to traditional gods at Karnak.",
-          "content": "<span class=\"para-ref\">[5.3]</span> Over a century later, Pharaoh **Akhenaten** [ak-uh-NAH-ten] and **Queen Nefertiti** [nef-er-TEE-tee] shocked Egypt's temple priests! Turning away from old gods, they worshipped one golden sun-disc called **Aten** [AH-ten]. Together they built a brand-new desert capital city at **Amarna** beside the Nile.<br><br><span class=\"para-ref\">[5.4]</span> Powerful Nefertiti rode fast chariots and led offerings beside her husband beneath bright sunbeams. Royal sculptor Thutmose shaped her famous painted limestone bust wearing a tall blue crown. After Akhenaten died, however, priests quickly returned Egypt to traditional gods at Karnak.",
+          "text": "<span class=\"para-ref\">[5.3]</span> Over a hundred years later, Pharaoh **Akhenaten** [ak-uh-NAH-ten] and **Queen Nefertiti** [nef-er-TEE-tee] shocked Egypt's priests! Turning from the old gods, they prayed to one bright sun-disc called **Aten** [AH-ten]. Together they built a brand-new desert city at **Amarna** by the Nile.<br><br><span class=\"para-ref\">[5.4]</span> Bold Nefertiti rode fast chariots and led prayers beside her husband under bright sunbeams. Royal carver Thutmose made her famous painted stone bust in a tall blue crown. After Akhenaten died, priests quickly returned Egypt to worshipping traditional gods at Karnak.",
+          "content": "<span class=\"para-ref\">[5.3]</span> Over a hundred years later, Pharaoh **Akhenaten** [ak-uh-NAH-ten] and **Queen Nefertiti** [nef-er-TEE-tee] shocked Egypt's priests! Turning from the old gods, they prayed to one bright sun-disc called **Aten** [AH-ten]. Together they built a brand-new desert city at **Amarna** by the Nile.<br><br><span class=\"para-ref\">[5.4]</span> Bold Nefertiti rode fast chariots and led prayers beside her husband under bright sunbeams. Royal carver Thutmose made her famous painted stone bust in a tall blue crown. After Akhenaten died, priests quickly returned Egypt to worshipping traditional gods at Karnak.",
           "image": "/units/ks2_ancient_egypt/assets/karnak_giant_hypostyle_columns.jpg",
           "image_alt": "Towering sandstone papyrus-shaped columns covered with carved hieroglyphs inside the Great Hypostyle Hall at Karnak Temple",
           "caption": "Giant carved sandstone columns inside the Great Pillared Hall at Karnak Temple in Thebes (modern Luxor).",
@@ -4364,8 +4389,8 @@
         {
           "act": 3,
           "title": "1279–1213 BC: Ramesses II, Kadesh Chariots & Abu Simbel",
-          "text": "<span class=\"para-ref\">[5.5]</span> Next ruled **Ramesses II** [RAM-uh-seez], called Ramesses the Great, for sixty-six years. In 1274 BC, young Ramesses raced horse-drawn chariots against the Hittites [HIT-ytes] at **Kadesh**. Neither army won outright, and border fighting dragged on.<br><br><span class=\"para-ref\">[5.6]</span> Around 1259 BC, Ramesses and the Hittite king signed the world's oldest surviving written **peace treaty**. Ramesses also carved four twenty-metre statues of himself into southern cliffs at **Abu Simbel** [AH-boo SIM-bel]. Twice each year, sunbeams shone deep inside onto the king's stone face.",
-          "content": "<span class=\"para-ref\">[5.5]</span> Next ruled **Ramesses II** [RAM-uh-seez], called Ramesses the Great, for sixty-six years. In 1274 BC, young Ramesses raced horse-drawn chariots against the Hittites [HIT-ytes] at **Kadesh**. Neither army won outright, and border fighting dragged on.<br><br><span class=\"para-ref\">[5.6]</span> Around 1259 BC, Ramesses and the Hittite king signed the world's oldest surviving written **peace treaty**. Ramesses also carved four twenty-metre statues of himself into southern cliffs at **Abu Simbel** [AH-boo SIM-bel]. Twice each year, sunbeams shone deep inside onto the king's stone face.",
+          "text": "<span class=\"para-ref\">[5.5]</span> Next ruled **Ramesses II** [RAM-uh-seez], called Ramesses the Great, for sixty-six years. In 1274 BC, young Ramesses raced horse chariots against the Hittites [HIT-ytes] at **Kadesh**. Neither side won outright, and border fights dragged on.<br><br><span class=\"para-ref\">[5.6]</span> Around 1259 BC, Ramesses and the Hittite king signed the world's oldest known written **peace treaty**. Ramesses also carved four twenty-metre statues of himself into cliff rock at **Abu Simbel** [AH-boo SIM-bel]. Twice a year, sunbeams shone deep inside onto the king's stone face.",
+          "content": "<span class=\"para-ref\">[5.5]</span> Next ruled **Ramesses II** [RAM-uh-seez], called Ramesses the Great, for sixty-six years. In 1274 BC, young Ramesses raced horse chariots against the Hittites [HIT-ytes] at **Kadesh**. Neither side won outright, and border fights dragged on.<br><br><span class=\"para-ref\">[5.6]</span> Around 1259 BC, Ramesses and the Hittite king signed the world's oldest known written **peace treaty**. Ramesses also carved four twenty-metre statues of himself into cliff rock at **Abu Simbel** [AH-boo SIM-bel]. Twice a year, sunbeams shone deep inside onto the king's stone face.",
           "image": "/units/ks2_ancient_egypt/assets/luxor_avenue_of_sphinxes.jpg",
           "image_alt": "Stone avenue lined on both sides with carved ram-headed and human-headed sphinxes linking Luxor and Karnak temples",
           "caption": "The grand Avenue of Sphinxes at Thebes (Luxor), where New Kingdom pharaohs held bright temple festivals.",
@@ -4479,7 +4504,7 @@
             "trigger": "Hatshepsut crowned herself full pharaoh, wore the royal false beard, sailed to Punt for frankincense trees, and built Deir el-Bahari.",
             "connective": "Peaceful Red Sea trade poured gold, ebony, and incense into New Kingdom temples at Thebes.",
             "question": "How did Hatshepsut rule successfully as a female pharaoh?",
-            "prose_hash": "cf4c000e8a",
+            "prose_hash": "78d5525c52",
             "questionHeading": "How did Hatshepsut rule successfully as a female pharaoh?",
             "focusClue": "How did Hatshepsut rule successfully as a female pharaoh?",
             "dates": "c. 1479–1458 BC",
@@ -4495,7 +4520,7 @@
             "trigger": "Akhenaten and powerful Queen Nefertiti built desert Amarna to worship one sun-disc, Aten, before Egypt returned to old gods at Karnak.",
             "connective": "Once traditional worship resumed, warrior pharaohs set out to secure Egypt's northern borders.",
             "question": "How did Akhenaten and Queen Nefertiti shock Egypt during the Amarna period?",
-            "prose_hash": "23614a8f92",
+            "prose_hash": "a3371a4b83",
             "questionHeading": "How did Akhenaten and Queen Nefertiti shock Egypt during the Amarna period?",
             "focusClue": "How did Akhenaten and Queen Nefertiti shock Egypt during the Amarna period?",
             "dates": "c. 1353–1336 BC",
@@ -4511,7 +4536,7 @@
             "trigger": "Ruling 66 years, Ramesses II fought Hittite chariots at Kadesh, signed the c. 1259 BC peace treaty, and carved 20m statues at Abu Simbel.",
             "connective": "Secured decades of peaceful prosperity and left Egypt's grandest surviving cliff temples!",
             "question": "Why did Ramesses II earn the nickname \"Ramesses the Great\"?",
-            "prose_hash": "12575c4689",
+            "prose_hash": "9dc49964fe",
             "questionHeading": "Why did Ramesses II earn the nickname \"Ramesses the Great\"?",
             "focusClue": "Why did Ramesses II earn the nickname \"Ramesses the Great\"?",
             "dates": "1279–1213 BC",
@@ -4547,7 +4572,7 @@
           "dates": "c. 1479–1458 BC",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "cf4c000e8a"
+          "prose_hash": "78d5525c52"
         },
         {
           "step": 2,
@@ -4576,7 +4601,7 @@
           "dates": "c. 1353–1336 BC",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "23614a8f92"
+          "prose_hash": "a3371a4b83"
         },
         {
           "step": 3,
@@ -4605,7 +4630,7 @@
           "dates": "1279–1213 BC",
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "prose_hash": "12575c4689"
+          "prose_hash": "9dc49964fe"
         }
       ],
       "tasks": [
@@ -5294,8 +5319,8 @@
         {
           "act": 1,
           "title": "1332–1323 BC: Boy-Pharaoh Tutankhamun & Secret Cliff Tombs",
-          "text": "<span class=\"para-ref\">[6.1]</span> Giant pyramids stood out across the desert and tempted greedy tomb robbers. So New Kingdom rulers cut secret rock tombs inside the **Valley of the Kings**. Boy-king **Tutankhamun** [too-tahn-KAH-moon] became pharaoh aged nine around 1332 BC and restored traditional gods.<br><br><span class=\"para-ref\">[6.2]</span> He died suddenly aged nineteen in 1323 BC. Later builders dumped heavy limestone rubble right over the entrance steps to his tomb, **KV62**. While thieves robbed nearby tombs, Tutankhamun's treasures lay safely hidden for three thousand years.",
-          "content": "<span class=\"para-ref\">[6.1]</span> Giant pyramids stood out across the desert and tempted greedy tomb robbers. So New Kingdom rulers cut secret rock tombs inside the **Valley of the Kings**. Boy-king **Tutankhamun** [too-tahn-KAH-moon] became pharaoh aged nine around 1332 BC and restored traditional gods.<br><br><span class=\"para-ref\">[6.2]</span> He died suddenly aged nineteen in 1323 BC. Later builders dumped heavy limestone rubble right over the entrance steps to his tomb, **KV62**. While thieves robbed nearby tombs, Tutankhamun's treasures lay safely hidden for three thousand years.",
+          "text": "<span class=\"para-ref\">[6.1]</span> Giant pyramids stood out across the desert and drew greedy tomb robbers. So New Kingdom kings cut hidden rock tombs in the **Valley of the Kings**. Boy-king **Tutankhamun** [too-tahn-KAH-moon] became pharaoh aged nine around 1332 BC and brought back the old gods.<br><br><span class=\"para-ref\">[6.2]</span> He died young aged nineteen in 1323 BC. Later builders dumped heavy stone rubble right over the steps to his tomb, **KV62**. While thieves robbed nearby tombs, Tutankhamun's gold lay safely hidden for three thousand years.",
+          "content": "<span class=\"para-ref\">[6.1]</span> Giant pyramids stood out across the desert and drew greedy tomb robbers. So New Kingdom kings cut hidden rock tombs in the **Valley of the Kings**. Boy-king **Tutankhamun** [too-tahn-KAH-moon] became pharaoh aged nine around 1332 BC and brought back the old gods.<br><br><span class=\"para-ref\">[6.2]</span> He died young aged nineteen in 1323 BC. Later builders dumped heavy stone rubble right over the steps to his tomb, **KV62**. While thieves robbed nearby tombs, Tutankhamun's gold lay safely hidden for three thousand years.",
           "image": "/units/ks2_ancient_egypt/assets/valley_of_the_kings_cliffs.jpg",
           "image_alt": "Sun-baked limestone cliffs and rock-cut tomb entrances in the Valley of the Kings on the West Bank near Luxor",
           "caption": "High desert cliffs in the Valley of the Kings near Thebes, where New Kingdom pharaohs hid rock-cut tombs.",
@@ -5329,8 +5354,8 @@
         {
           "act": 2,
           "title": "332–30 BC: Ptolemaic Alexandria, Cleopatra VII & Rome",
-          "text": "<span class=\"para-ref\">[6.3]</span> Centuries later, Greek general **Alexander the Great** marched into Egypt in 332 BC. He founded coastal **Alexandria**, famous for its tall lighthouse and library. Next, his general Ptolemy began the Greek-speaking **Ptolemaic** [tol-uh-MAY-ik] royal family, or dynasty, of pharaohs.<br><br><span class=\"para-ref\">[6.4]</span> Its cleverest ruler, **Queen Cleopatra VII** [klee-oh-PAT-ruh], governed from 51 BC. She learned to speak Egyptian alongside eight other languages, and her own coins showed her ruling fairly. Yet Roman armies defeated Cleopatra's fleet in 30 BC, turning Egypt into a Roman province.",
-          "content": "<span class=\"para-ref\">[6.3]</span> Centuries later, Greek general **Alexander the Great** marched into Egypt in 332 BC. He founded coastal **Alexandria**, famous for its tall lighthouse and library. Next, his general Ptolemy began the Greek-speaking **Ptolemaic** [tol-uh-MAY-ik] royal family, or dynasty, of pharaohs.<br><br><span class=\"para-ref\">[6.4]</span> Its cleverest ruler, **Queen Cleopatra VII** [klee-oh-PAT-ruh], governed from 51 BC. She learned to speak Egyptian alongside eight other languages, and her own coins showed her ruling fairly. Yet Roman armies defeated Cleopatra's fleet in 30 BC, turning Egypt into a Roman province.",
+          "text": "<span class=\"para-ref\">[6.3]</span> Long after, Greek general **Alexander the Great** marched into Egypt in 332 BC. He built coastal **Alexandria**, famed for its tall lighthouse and grand library. Next, his general Ptolemy began the Greek-speaking **Ptolemaic** [tol-uh-MAY-ik] dynasty of royal pharaohs.<br><br><span class=\"para-ref\">[6.4]</span> Its sharpest ruler, **Queen Cleopatra VII** [klee-oh-PAT-ruh], ruled from 51 BC. She learned to speak Egyptian plus eight other languages, and her coins showed her strong rule. Yet Roman armies beat Cleopatra's fleet in 30 BC, turning Egypt into a Roman province.",
+          "content": "<span class=\"para-ref\">[6.3]</span> Long after, Greek general **Alexander the Great** marched into Egypt in 332 BC. He built coastal **Alexandria**, famed for its tall lighthouse and grand library. Next, his general Ptolemy began the Greek-speaking **Ptolemaic** [tol-uh-MAY-ik] dynasty of royal pharaohs.<br><br><span class=\"para-ref\">[6.4]</span> Its sharpest ruler, **Queen Cleopatra VII** [klee-oh-PAT-ruh], ruled from 51 BC. She learned to speak Egyptian plus eight other languages, and her coins showed her strong rule. Yet Roman armies beat Cleopatra's fleet in 30 BC, turning Egypt into a Roman province.",
           "image": "/images/upgraded/ks2-world/egypt_l6_blk3_philae_temple_of_isis.jpg",
           "image_alt": "Carved stone pylons of the Ptolemaic Temple of Isis at Philae (Agilkia Island, Aswan)",
           "caption": "The Temple of Isis at Philae, built with giant carved stone gateways while Ptolemaic rulers governed Egypt from Alexandria.",
@@ -5364,8 +5389,8 @@
         {
           "act": 3,
           "title": "November 1922: Howard Carter, Egyptian Excavators & KV62",
-          "text": "<span class=\"para-ref\">[6.5]</span> Nearly two thousand years later, British archaeologist **Howard Carter** and Egyptian excavators searched the valley. In November 1922, water-boy **Hussein Abdel Rassoul** uncovered a stone step in the sand. Clearing sixteen steps revealed sealed doors, where Carter gasped: \"Wonderful things!\"<br><br><span class=\"para-ref\">[6.6]</span> Careful excavation recorded over 5,000 treasures, including gilded chariots and Senet boards. Inside a stone **sarcophagus** [sar-KOF-uh-gus] shone an 11-kilogram solid gold **death mask**. Cataloguing the boy-king's forgotten tomb took Carter's team ten years.",
-          "content": "<span class=\"para-ref\">[6.5]</span> Nearly two thousand years later, British archaeologist **Howard Carter** and Egyptian excavators searched the valley. In November 1922, water-boy **Hussein Abdel Rassoul** uncovered a stone step in the sand. Clearing sixteen steps revealed sealed doors, where Carter gasped: \"Wonderful things!\"<br><br><span class=\"para-ref\">[6.6]</span> Careful excavation recorded over 5,000 treasures, including gilded chariots and Senet boards. Inside a stone **sarcophagus** [sar-KOF-uh-gus] shone an 11-kilogram solid gold **death mask**. Cataloguing the boy-king's forgotten tomb took Carter's team ten years.",
+          "text": "<span class=\"para-ref\">[6.5]</span> Nearly two thousand years later, British archaeologist **Howard Carter** and Egyptian teams searched the valley. In November 1922, water-boy **Hussein Abdel Rassoul** found a stone step in the sand. Clearing sixteen steps showed sealed doors, where Carter gasped: \"Wonderful things!\"<br><br><span class=\"para-ref\">[6.6]</span> Careful excavation logged over 5,000 finds, from gold chariots to Senet boards. Inside a stone **sarcophagus** [sar-KOF-uh-gus] shone an 11-kilogram solid gold **death mask**. Recording the boy-king's lost tomb took Carter's team ten full years.",
+          "content": "<span class=\"para-ref\">[6.5]</span> Nearly two thousand years later, British archaeologist **Howard Carter** and Egyptian teams searched the valley. In November 1922, water-boy **Hussein Abdel Rassoul** found a stone step in the sand. Clearing sixteen steps showed sealed doors, where Carter gasped: \"Wonderful things!\"<br><br><span class=\"para-ref\">[6.6]</span> Careful excavation logged over 5,000 finds, from gold chariots to Senet boards. Inside a stone **sarcophagus** [sar-KOF-uh-gus] shone an 11-kilogram solid gold **death mask**. Recording the boy-king's lost tomb took Carter's team ten full years.",
           "image": "/units/ks2_ancient_egypt/assets/tutankhamun_painted_chariot_chest.jpg",
           "image_alt": "Finely painted wooden chest from Tutankhamun’s tomb KV62 showing the young pharaoh riding a horse-drawn chariot",
           "caption": "Painted wooden chest from tomb KV62 showing young Pharaoh Tutankhamun riding fast in his horse-drawn chariot.",
@@ -5479,7 +5504,7 @@
             "trigger": "Dying suddenly aged nineteen in 1323 BC, Tutankhamun was sealed inside rock tomb KV62 in the Valley of the Kings and buried under rubble.",
             "connective": "Limestone rubble hid KV62's sixteen steps from tomb robbers for over 3,200 years!",
             "question": "Why did Tutankhamun's tomb escape ancient grave robbers?",
-            "prose_hash": "12934b756e",
+            "prose_hash": "742fd99f64",
             "questionHeading": "Why did Tutankhamun's tomb escape ancient grave robbers?",
             "focusClue": "Why did Tutankhamun's tomb escape ancient grave robbers?",
             "dates": "1332–1323 BC",
@@ -5495,7 +5520,7 @@
             "trigger": "Greek Ptolemaic rulers governed from Alexandria until nine-language Queen Cleopatra VII was defeated by Rome in 30 BC.",
             "connective": "Pharaonic rule ended in 30 BC, yet Tutankhamun's buried tomb still waited silently beneath Valley rubble.",
             "question": "How did pharaohs' rule in Egypt finally end under Cleopatra VII in 30 BC?",
-            "prose_hash": "64ccca4bd4",
+            "prose_hash": "f069a96748",
             "questionHeading": "How did pharaohs' rule in Egypt finally end under Cleopatra VII in 30 BC?",
             "focusClue": "How did pharaohs' rule in Egypt finally end under Cleopatra VII in 30 BC?",
             "dates": "332–30 BC",
@@ -5511,7 +5536,7 @@
             "trigger": "In November 1922, Hussein Abdel Rassoul spotted the top step and Howard Carter's team catalogued over 5,000 treasures inside KV62.",
             "connective": "Brought Tutankhamun's 11kg gold death mask and Ancient Egypt's story vividly back to life!",
             "question": "What made the November 1922 discovery of KV62 world-famous?",
-            "prose_hash": "9a0cb565d2",
+            "prose_hash": "2c1d651fb0",
             "questionHeading": "What made the November 1922 discovery of KV62 world-famous?",
             "focusClue": "What made the November 1922 discovery of KV62 world-famous?",
             "dates": "November 1922",
@@ -5547,7 +5572,7 @@
           "dates": "1332–1323 BC",
           "para_ref": "[6.1]",
           "paraRef": "[6.1]",
-          "prose_hash": "12934b756e"
+          "prose_hash": "742fd99f64"
         },
         {
           "step": 2,
@@ -5576,7 +5601,7 @@
           "dates": "332–30 BC",
           "para_ref": "[6.3]",
           "paraRef": "[6.3]",
-          "prose_hash": "64ccca4bd4"
+          "prose_hash": "f069a96748"
         },
         {
           "step": 3,
@@ -5605,7 +5630,7 @@
           "dates": "November 1922",
           "para_ref": "[6.5]",
           "paraRef": "[6.5]",
-          "prose_hash": "9a0cb565d2"
+          "prose_hash": "2c1d651fb0"
         }
       ],
       "tasks": [

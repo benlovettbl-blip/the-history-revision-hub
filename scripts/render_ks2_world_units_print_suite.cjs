@@ -1506,11 +1506,11 @@ function buildTextbookHtml(spec, unitData) {
       margin-bottom: 1.0mm; line-height: 1.26;
     }
     .prose-para { text-align: left; }
-    .quiz-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; flex: 1; align-content: center; }
-    .quiz-card { border: 1.2px solid #cbd5e1; border-top: 3px solid ${spec.themePrimary}; border-radius: 6px; padding: 2.4mm 3.2mm; background: #f8fafc; }
-    .quiz-card-hdr { font-size: 8pt; font-weight: 800; color: ${spec.themePrimary}; margin-bottom: 1.2mm; }
-    .quiz-card ol { padding-left: 4.2mm; font-size: 7.4pt; line-height: 1.3; color: #1e293b; }
-    .quiz-card li { margin-bottom: 0.8mm; }
+    .quiz-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm; flex: 1; margin: 1.5mm 0; }
+    .quiz-card { border: 1.2px solid #cbd5e1; border-top: 3px solid ${spec.themePrimary}; border-radius: 6px; padding: 2mm 2.8mm; background: #f8fafc; display: flex; flex-direction: column; }
+    .quiz-card-hdr { font-size: 9pt; font-weight: 800; color: ${spec.themePrimary}; margin-bottom: 1.1mm; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.7mm; line-height: 1.22; }
+    .quiz-card ol { padding-left: 4.8mm; font-size: 8.7pt; line-height: 1.32; color: #0f172a; display: flex; flex-direction: column; gap: 0.9mm; }
+    .quiz-card li { margin-bottom: 0; }
     .vocab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 3.8mm; flex: 1; align-content: center; }
     .vocab-item { border: 1px solid #e2e8f0; border-left: 3px solid ${spec.themePrimary}; border-radius: 4px; padding: 1.4mm 2.4mm; background: #fdfbf7; }
     .vocab-top { display: flex; justify-content: space-between; align-items: baseline; font-size: 7.9pt; margin-bottom: 0.4mm; gap: 4px; }
@@ -1633,7 +1633,7 @@ function buildTextbookHtml(spec, unitData) {
     </div>
     <div style="margin:1.2mm 0;">
       <h2 style="font-family:'Playfair Display',serif; font-size:13.8pt; color:${spec.themeDark};">Whole-Unit Knowledge Check (Lessons 1–6)</h2>
-      <p style="font-size:8pt; color:#475569;"><em>Please do not write inside this reusable textbook — answer orally with your partner or in your exercise book!</em></p>
+      <p style="font-size:8.6pt; color:#334155;"><em>Please do not write inside this reusable textbook — answer orally with your partner or in your exercise book!</em></p>
     </div>
     <div class="quiz-grid">
       ${quizCardsHtml}
@@ -1672,23 +1672,21 @@ function buildTextbookHtml(spec, unitData) {
     <div style="margin:1.2mm 0;">
       <h2 style="font-family:'Playfair Display',serif; font-size:14pt; color:${spec.themeDark};">10 Turning Points Across ${escapeHtml(spec.shortTitle)}</h2>
     </div>
-    <div style="display:flex; flex-direction:column; gap:2mm; flex:1; justify-content:center;">
+    <div style="display:flex; flex-direction:column; gap:2.2mm; flex:1; justify-content:center;">
       ${spec.milestonesSpine
         .map(
           (m) => `
-        <div style="display:grid; grid-template-columns:32mm 1fr; gap:3mm; align-items:center; border-bottom:1px solid #e2e8f0; padding-bottom:1.6mm;">
-          <div style="background:${spec.themePrimary}; color:#fff; font-size:7.1pt; font-weight:800; padding:2.5px 5px; border-radius:4px; text-align:center;">${escapeHtml(m.date)}</div>
-          <div style="font-size:8pt; line-height:1.3; color:#1e293b;"><strong>${escapeHtml(m.title)}:</strong> ${escapeHtml(m.desc)}</div>
+        <div style="display:grid; grid-template-columns:34mm 1fr; gap:3.2mm; align-items:center; border-bottom:1px solid #e2e8f0; padding-bottom:1.8mm;">
+          <div style="background:${spec.themePrimary}; color:#fff; font-size:8pt; font-weight:800; padding:3px 6px; border-radius:4px; text-align:center;">${escapeHtml(m.date)}</div>
+          <div style="font-size:9.2pt; line-height:1.35; color:#0f172a;"><strong>${escapeHtml(m.title)}:</strong> ${escapeHtml(m.desc)}</div>
         </div>`
         )
         .join('')}
     </div>
-    <div style="background:#fdfbf7; border:1.5px solid #fcd34d; border-left:5px solid ${spec.themePrimary}; border-radius:6px; padding:2.6mm 3.8mm;">
-      <div style="font-size:7.8pt; font-weight:800; color:${spec.themePrimary}; text-transform:uppercase; margin-bottom:0.8mm;">Big Picture Historian Discussion</div>
-      <p style="font-family:'Lora',serif; font-size:8.2pt; line-height:1.36; color:#1e293b;">
-        ${spec.bigDiscussion1}<br>
-        ${spec.bigDiscussion2}
-      </p>
+    <div style="background:#fdfbf7; border:1.5px solid #fcd34d; border-left:5px solid ${spec.themePrimary}; border-radius:6px; padding:3.6mm 4.8mm; margin-top:2mm;">
+      <div style="font-size:9.6pt; font-weight:800; color:${spec.themePrimary}; text-transform:uppercase; letter-spacing:0.04em; margin-bottom:1.4mm;">Big Picture Historian Discussion</div>
+      <p style="font-family:'Lora',serif; font-size:10.2pt; line-height:1.48; color:#0f172a; margin-bottom:1.6mm;">${spec.bigDiscussion1}</p>
+      <p style="font-family:'Lora',serif; font-size:10.2pt; line-height:1.48; color:#0f172a;">${spec.bigDiscussion2}</p>
     </div>
     <div class="tb-foot">
       <span>HistoryStep • 100% Commercially Cleared Primary Curriculum</span>
