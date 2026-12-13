@@ -4,7 +4,7 @@
     "l1_fall_of_old_regime": [
       {
         "stage": 1,
-        "prose_hash": "6310616476",
+        "prose_hash": "acc0dbbdf8",
         "question_hash": "1d164ee242",
         "passage": [
           {
@@ -28,7 +28,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Bad harvests in 1788 pushed bread prices sky-high just as Louis XVI ran out of cash.",
-        "prose_fp": "bc5f7639"
+        "prose_fp": "2db6c07b"
       },
       {
         "stage": 2,
@@ -116,7 +116,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "2cb3ff37a8",
+        "prose_hash": "88372892e3",
         "question_hash": "0294ad7105",
         "passage": [
           {
@@ -140,13 +140,13 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Living inside Paris under crowd watch, Louis XVI faced harder choices as European monarchs grew alarmed.",
-        "prose_fp": "8f70af1a"
+        "prose_fp": "9cd2e327"
       }
     ],
     "l2_liberty_equality_or_terror": [
       {
         "stage": 1,
-        "prose_hash": "1d332622fa",
+        "prose_hash": "9bc6d08f92",
         "question_hash": "dfbe77f085",
         "passage": [
           {
@@ -175,7 +175,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: As foreign armies closed on Paris, working crowds toppled the monarchy altogether.",
-        "prose_fp": "1367462b"
+        "prose_fp": "abcbe247"
       },
       {
         "stage": 2,
@@ -245,7 +245,7 @@
       },
       {
         "stage": 4,
-        "prose_hash": "8b66dad126",
+        "prose_hash": "87655b460c",
         "question_hash": "a3ffcdccbf",
         "passage": [
           {
@@ -274,11 +274,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Yet even amidst the Terror, radical delegates in Paris passed one breathtaking law of freedom.",
-        "prose_fp": "aafea8f4"
+        "prose_fp": "c9aad256"
       },
       {
         "stage": 5,
-        "prose_hash": "2d3200e08e",
+        "prose_hash": "79d10c4ab0",
         "question_hash": "a9e9cf76b9",
         "passage": [
           {
@@ -307,7 +307,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Years later, however, Napoleon Bonaparte would try to drag Caribbean colonies back into bondage.",
-        "prose_fp": "bb9a589e"
+        "prose_fp": "5571685f"
       }
     ],
     "l3_napoleon_bonaparte": [
@@ -445,7 +445,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "125ca5f9d8",
+        "prose_hash": "0604bb4097",
         "question_hash": "dc0dad82a3",
         "passage": [
           {
@@ -474,7 +474,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Even with restored kings back on their thrones after 1815, ideas of constitutions refused to die.",
-        "prose_fp": "33c87326"
+        "prose_fp": "80a2100f"
       }
     ],
     "l4_revolution_abroad_reform_home": [
@@ -612,7 +612,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "41dfac600b",
+        "prose_hash": "d92ee34904",
         "question_hash": "a78565f385",
         "passage": [
           {
@@ -641,7 +641,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Leaving British women completely excluded from 1867 and 1884 sparked a dedicated movement for Votes for Women.",
-        "prose_fp": "1f9feaac"
+        "prose_fp": "a52485ce"
       }
     ],
     "l5_petitions_to_deeds_not_words": [
@@ -746,7 +746,7 @@
       },
       {
         "stage": 4,
-        "prose_hash": "0da9fed716",
+        "prose_hash": "dcb46044cb",
         "question_hash": "652c706457",
         "passage": [
           {
@@ -775,11 +775,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Yet Prime Minister Asquith kept blocking bills—leading directly to violent clashes by 1910.",
-        "prose_fp": "8b86a838"
+        "prose_fp": "8d25f116"
       },
       {
         "stage": 5,
-        "prose_hash": "bdcc25c75d",
+        "prose_hash": "9108f84983",
         "question_hash": "77d39bf5c2",
         "passage": [
           {
@@ -808,7 +808,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: After Black Friday, suffragettes vowed never again to offer only their bodies to police batons.",
-        "prose_fp": "ae1b4717"
+        "prose_fp": "98738f30"
       }
     ],
     "l6_militancy_martyrdom_backlash": [
@@ -880,7 +880,7 @@
       },
       {
         "stage": 3,
-        "prose_hash": "548f227c1c",
+        "prose_hash": "112420f6ff",
         "question_hash": "5390e6cc88",
         "passage": [
           {
@@ -909,7 +909,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Less than two months later, one dramatic afternoon at Epsom Downs stunned the entire country.",
-        "prose_fp": "c87b51b7"
+        "prose_fp": "72877066"
       },
       {
         "stage": 4,
@@ -946,7 +946,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "5299e72077",
+        "prose_hash": "4dda0fc5a6",
         "question_hash": "254d43cb83",
         "passage": [
           {
@@ -975,7 +975,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Then in August 1914, sudden European war changed Britain’s entire political landscape overnight.",
-        "prose_fp": "74c25502"
+        "prose_fp": "773e5159"
       }
     ],
     "l7_war_1918_and_equal_vote": [
@@ -1047,7 +1047,7 @@
       },
       {
         "stage": 3,
-        "prose_hash": "1962298287",
+        "prose_hash": "25ca8a27c0",
         "question_hash": "91ef0ee192",
         "passage": [
           {
@@ -1076,7 +1076,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: MPs kept women at thirty purposely to ensure women would not outnumber men at ballot boxes.",
-        "prose_fp": "acb36d69"
+        "prose_fp": "5c0c357d"
       },
       {
         "stage": 4,
@@ -1113,7 +1113,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "463c6925a7",
+        "prose_hash": "65501663ce",
         "question_hash": "d4162e66c8",
         "passage": [
           {
@@ -1142,7 +1142,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: One hundred and thirty-nine years after 1789, ordinary men and women stood legally equal at the British ballot box.",
-        "prose_fp": "21b16923"
+        "prose_fp": "df1b1bb2"
       }
     ]
   }

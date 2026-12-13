@@ -3,10 +3,10 @@
   "voiceKey": "female_historian",
   "blocks": {
     "l1_fall_of_old_regime_b1": {
-      "hash": "2580ab291c70ecb2",
-      "bytes": 190508,
-      "words": 88,
-      "updatedAt": "2026-12-12T23:30:15.445Z"
+      "hash": "6a8a27b5732a3886",
+      "bytes": 182348,
+      "words": 91,
+      "updatedAt": "2026-12-13T17:34:11.218Z"
     },
     "l1_fall_of_old_regime_b2": {
       "hash": "7e46edb46ddb3e93",
@@ -27,16 +27,16 @@
       "updatedAt": "2026-12-12T23:30:16.783Z"
     },
     "l1_fall_of_old_regime_b5": {
-      "hash": "4eb09b452ecf81d7",
-      "bytes": 158348,
-      "words": 81,
-      "updatedAt": "2026-12-12T23:30:17.210Z"
+      "hash": "bafaabe25bbe3568",
+      "bytes": 218156,
+      "words": 107,
+      "updatedAt": "2026-12-13T17:34:11.750Z"
     },
     "l2_liberty_equality_or_terror_b1": {
-      "hash": "c800f64b05b6bb91",
-      "bytes": 149036,
-      "words": 78,
-      "updatedAt": "2026-12-12T23:30:17.605Z"
+      "hash": "347c7e2b671339c1",
+      "bytes": 155468,
+      "words": 79,
+      "updatedAt": "2026-12-13T17:34:12.242Z"
     },
     "l2_liberty_equality_or_terror_b2": {
       "hash": "baf8f3abcac6a7d6",
@@ -51,16 +51,16 @@
       "updatedAt": "2026-12-12T23:30:18.401Z"
     },
     "l2_liberty_equality_or_terror_b4": {
-      "hash": "591376f41c1fc1f5",
-      "bytes": 165836,
-      "words": 78,
-      "updatedAt": "2026-12-12T23:30:18.825Z"
+      "hash": "cf33f1302d540726",
+      "bytes": 176300,
+      "words": 77,
+      "updatedAt": "2026-12-13T17:34:12.793Z"
     },
     "l2_liberty_equality_or_terror_b5": {
-      "hash": "a3e46e47eec48a6e",
-      "bytes": 158636,
-      "words": 75,
-      "updatedAt": "2026-12-12T23:30:19.256Z"
+      "hash": "09595409b20c08a0",
+      "bytes": 230636,
+      "words": 116,
+      "updatedAt": "2026-12-13T17:34:13.358Z"
     },
     "l3_napoleon_bonaparte_b1": {
       "hash": "44fc128185bcd072",
@@ -75,10 +75,10 @@
       "updatedAt": "2026-12-12T23:30:27.577Z"
     },
     "l6_militancy_martyrdom_backlash_b3": {
-      "hash": "8157157767709772",
-      "bytes": 134924,
+      "hash": "15e46688323022bb",
+      "bytes": 135788,
       "words": 67,
-      "updatedAt": "2026-12-12T23:30:27.941Z"
+      "updatedAt": "2026-12-13T17:34:15.860Z"
     },
     "l6_militancy_martyrdom_backlash_b4": {
       "hash": "04cd88ebc8482121",
@@ -87,10 +87,10 @@
       "updatedAt": "2026-12-12T23:30:28.343Z"
     },
     "l6_militancy_martyrdom_backlash_b5": {
-      "hash": "50a224c7d2aae5d8",
-      "bytes": 163244,
-      "words": 73,
-      "updatedAt": "2026-12-12T23:30:28.766Z"
+      "hash": "eef6adce80149183",
+      "bytes": 227756,
+      "words": 112,
+      "updatedAt": "2026-12-13T17:34:16.426Z"
     },
     "l7_war_1918_and_equal_vote_b1": {
       "hash": "f12f62289b1116d1",
@@ -105,10 +105,10 @@
       "updatedAt": "2026-12-12T23:29:55.657Z"
     },
     "l7_war_1918_and_equal_vote_b3": {
-      "hash": "39f519036f88df3b",
-      "bytes": 146252,
-      "words": 72,
-      "updatedAt": "2026-12-12T23:29:56.071Z"
+      "hash": "9b5170a79b5059e7",
+      "bytes": 143948,
+      "words": 69,
+      "updatedAt": "2026-12-13T17:34:16.859Z"
     },
     "l7_war_1918_and_equal_vote_b4": {
       "hash": "dbaa1bfc0f14657b",
@@ -117,10 +117,10 @@
       "updatedAt": "2026-12-12T23:29:56.478Z"
     },
     "l7_war_1918_and_equal_vote_b5": {
-      "hash": "c8ec167c6b78e6cf",
-      "bytes": 151244,
-      "words": 72,
-      "updatedAt": "2026-12-12T23:29:56.910Z"
+      "hash": "344f92f92f9a64dd",
+      "bytes": 229484,
+      "words": 109,
+      "updatedAt": "2026-12-13T17:34:17.416Z"
     },
     "l3_napoleon_bonaparte_b2": {
       "hash": "81415ff427528003",
@@ -141,10 +141,10 @@
       "updatedAt": "2026-12-12T23:30:21.022Z"
     },
     "l3_napoleon_bonaparte_b5": {
-      "hash": "2aea37bf5a903a7c",
-      "bytes": 164876,
-      "words": 78,
-      "updatedAt": "2026-12-12T23:30:21.455Z"
+      "hash": "5a74c12bd6e1469b",
+      "bytes": 227084,
+      "words": 110,
+      "updatedAt": "2026-12-13T17:34:13.887Z"
     },
     "l4_revolution_abroad_reform_home_b1": {
       "hash": "8c9db2962c1b26bc",
@@ -171,10 +171,10 @@
       "updatedAt": "2026-12-12T23:30:24.069Z"
     },
     "l4_revolution_abroad_reform_home_b5": {
-      "hash": "c0cb3a0264555271",
-      "bytes": 142700,
-      "words": 67,
-      "updatedAt": "2026-12-12T23:30:24.475Z"
+      "hash": "737e0f733241a95c",
+      "bytes": 228524,
+      "words": 104,
+      "updatedAt": "2026-12-13T17:34:14.434Z"
     },
     "l5_petitions_to_deeds_not_words_b1": {
       "hash": "00f146120cd68250",
@@ -195,16 +195,16 @@
       "updatedAt": "2026-12-12T23:30:25.894Z"
     },
     "l5_petitions_to_deeds_not_words_b4": {
-      "hash": "0bf189008266fe8e",
-      "bytes": 160940,
+      "hash": "3dfd68ce2877b14c",
+      "bytes": 154508,
       "words": 77,
-      "updatedAt": "2026-12-12T23:30:26.321Z"
+      "updatedAt": "2026-12-13T17:34:14.884Z"
     },
     "l5_petitions_to_deeds_not_words_b5": {
-      "hash": "282c9337e0396226",
-      "bytes": 148460,
-      "words": 70,
-      "updatedAt": "2026-12-12T23:30:26.711Z"
+      "hash": "b703e94734ad752b",
+      "bytes": 224780,
+      "words": 104,
+      "updatedAt": "2026-12-13T17:34:15.412Z"
     },
     "l6_militancy_martyrdom_backlash_b1": {
       "hash": "31934b3a1cff8f0c",

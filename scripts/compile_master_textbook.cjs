@@ -526,7 +526,7 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
       return `
         <div class="block-section">
           <div class="block-hdr">
-            <span class="stage-pill">${isKs2 ? `STAGE ${bIdx + 1}` : `[${lIdx + 1}.${bIdx + 1}] STAGE ${bIdx + 1}`}</span>
+            <span class="stage-pill">STAGE ${bIdx + 1}</span>
             <span class="block-title">${esc(bTitle)}</span>
             ${bDate ? `<span class="block-date">${esc(bDate)}</span>` : ''}
           </div>
@@ -642,7 +642,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
         return `
           <div class="block-section spread-block">
             <div class="block-hdr">
-              <span class="stage-pill">[${lIdx + 1}.${bIdx + 1}] STAGE ${bIdx + 1}</span>
+              <span class="stage-pill">STAGE ${bIdx + 1}</span>
               <span class="block-title">${esc(bTitle)}</span>
               ${bDate ? `<span class="block-date">${esc(bDate)}</span>` : ''}
             </div>

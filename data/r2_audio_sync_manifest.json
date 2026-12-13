@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T13:36:02.812Z",
+  "updatedAt": "2026-12-13T17:36:34.739Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -180016,32 +180016,32 @@
       "uploadedAt": "2026-12-12T23:36:59.727Z"
     },
     "audio/lessons/age_of_revolutions/l2_liberty_equality_or_terror_b1.mp3": {
-      "sha256": "5abcf52394673ce86d745d46705d6d2bf003cede35572dc5908bc24f83e2880a",
-      "md5": "75d5866d306ff92fcdaaca9f4dd3f6e5",
-      "bytes": 149036,
-      "mtimeMs": 1797118217594,
-      "uploadedAt": "2026-12-12T23:36:59.814Z"
+      "sha256": "51c9383e00d8f0d227afc0983709df8fd0cb8d49250e86d4c773fa0519bd0271",
+      "md5": "82bf6462e91172e95228776867887fd4",
+      "bytes": 155468,
+      "mtimeMs": 1797183252231,
+      "uploadedAt": "2026-12-13T17:36:34.465Z"
     },
     "audio/lessons/age_of_revolutions/l1_fall_of_old_regime_b5.mp3": {
-      "sha256": "19325c902dbe474ae2840eaefe6eab07efa4ee141fefb143b66ceddc89e23ee3",
-      "md5": "2957d4160d855627af2c7456258649ad",
-      "bytes": 158348,
-      "mtimeMs": 1797118217200,
-      "uploadedAt": "2026-12-12T23:36:59.796Z"
+      "sha256": "3944178b119d26092ffbeadc2c7b781709179be64674ae823cac38f3e3387c55",
+      "md5": "af6b3cffa03d8d9d14d3baa99ea05123",
+      "bytes": 218156,
+      "mtimeMs": 1797183251739,
+      "uploadedAt": "2026-12-13T17:36:34.484Z"
     },
     "audio/lessons/age_of_revolutions/l2_liberty_equality_or_terror_b5.mp3": {
-      "sha256": "9d4ec81f87ec563e95c8159c8eaa90f19b3e4de06cb3c999a2f8e3d1cdc72635",
-      "md5": "b0650d6fda7a483eb8602b7bc51a0e86",
-      "bytes": 158636,
-      "mtimeMs": 1797118219237,
-      "uploadedAt": "2026-12-12T23:36:59.775Z"
+      "sha256": "89cefdc3115b41a9a6763f8e004dfb7757f06b61d95169b9e17b6ad309a13547",
+      "md5": "6e4cd634d10b9291acaea0917de07406",
+      "bytes": 230636,
+      "mtimeMs": 1797183253345,
+      "uploadedAt": "2026-12-13T17:36:34.475Z"
     },
     "audio/lessons/age_of_revolutions/l1_fall_of_old_regime_b1.mp3": {
-      "sha256": "bf60f3f9b72a882704f9e79cbc8486f3c980dcc5599eef8fb53fa164cd46d1b3",
-      "md5": "754da42406c8d2902e5b7baf7601669b",
-      "bytes": 190508,
-      "mtimeMs": 1797118215434,
-      "uploadedAt": "2026-12-12T23:36:59.849Z"
+      "sha256": "149f89d8b71aab0faa9f8af22761a139e1743cecc6d1fd4adb26ee1895241f2e",
+      "md5": "87dd49a089ae2496b97fa19d4ca0df6e",
+      "bytes": 182348,
+      "mtimeMs": 1797183251207,
+      "uploadedAt": "2026-12-13T17:36:34.615Z"
     },
     "audio/lessons/age_of_revolutions/l1_fall_of_old_regime_b4.mp3": {
       "sha256": "a5d94863eb2bdb3cc682444a390cdb211c195691056823add1ce0c71101a56bc",
@@ -180051,18 +180051,18 @@
       "uploadedAt": "2026-12-12T23:36:59.758Z"
     },
     "audio/lessons/age_of_revolutions/l1_fall_of_old_regime_prologue.mp3": {
-      "sha256": "5855d7fc4f9ad54ddfe2b4c25c367fc692092d6499127d0200f9134d92ef81af",
-      "md5": "e87814058f10e7790bfe7d69d0e21c9d",
-      "bytes": 77612,
-      "mtimeMs": 1797112294585,
-      "uploadedAt": "2026-12-12T22:30:36.904Z"
+      "sha256": "2a41495bc51a7e3fd58952bbba0272b2665296817d6dfde817904500401ed934",
+      "md5": "c6a8e637af192160e0cca8b06cd98e73",
+      "bytes": 84812,
+      "mtimeMs": 1797183384559,
+      "uploadedAt": "2026-12-13T17:36:34.484Z"
     },
     "audio/lessons/age_of_revolutions/l2_liberty_equality_or_terror_prologue.mp3": {
-      "sha256": "343ead85c502bad44070afbf4ada088f412999792ad623a8ed2f2c763b8ac328",
-      "md5": "e89c23597cd243a9d7658ebff234fa55",
-      "bytes": 76940,
-      "mtimeMs": 1797112297125,
-      "uploadedAt": "2026-12-12T22:30:36.981Z"
+      "sha256": "c0788799ef7fa12fe5c7a4a4c1de29e7fb3b6c54f70e04a7141781ca75a1e763",
+      "md5": "be2debfcd37e339e1e7db3b93a1dae02",
+      "bytes": 83948,
+      "mtimeMs": 1797183384968,
+      "uploadedAt": "2026-12-13T17:36:34.571Z"
     },
     "audio/lessons/age_of_revolutions/l3_napoleon_bonaparte_b3.mp3": {
       "sha256": "c54cf7c99f54f3445c5b6c67dbfa5f35b864658cd681c1ad13d297ad7c8fc5db",
@@ -180072,11 +180072,11 @@
       "uploadedAt": "2026-12-12T23:36:59.886Z"
     },
     "audio/lessons/age_of_revolutions/l2_liberty_equality_or_terror_b4.mp3": {
-      "sha256": "37d3d9b3012a0f2632641ca9b34110e472efb073816c39bbb5b6caf283902a04",
-      "md5": "fdebb8c9f4d327ba571c371c1e54a1d2",
-      "bytes": 165836,
-      "mtimeMs": 1797118218808,
-      "uploadedAt": "2026-12-12T23:36:59.794Z"
+      "sha256": "1e01ccfa27973edc1fcc93f6dfa0b2e8f87c110b886e3cc5341f54468767a5ba",
+      "md5": "1fb1b3a16cfaa10c6cbb72f2a82c1c8b",
+      "bytes": 176300,
+      "mtimeMs": 1797183252783,
+      "uploadedAt": "2026-12-13T17:36:34.485Z"
     },
     "audio/lessons/age_of_revolutions/l3_napoleon_bonaparte_b2.mp3": {
       "sha256": "5cf570781337750fdf0550a36b3f11bea1f9b3cf60e297d65a53ee89391382d8",
@@ -180107,11 +180107,11 @@
       "uploadedAt": "2026-12-12T23:36:59.720Z"
     },
     "audio/lessons/age_of_revolutions/l3_napoleon_bonaparte_prologue.mp3": {
-      "sha256": "e27cf85c21e917917cc9a2b2142217f6a778ab4eabbfc70044dd312858fac55f",
-      "md5": "ef6ae37be51d6c9899d4adf9e0ec8907",
-      "bytes": 95084,
-      "mtimeMs": 1797112299160,
-      "uploadedAt": "2026-12-12T22:30:37.028Z"
+      "sha256": "ee4aba922811db6550ef0d0a4e710f082431bd1e53a8ad59314bc3b5dcd5f29b",
+      "md5": "23552b9fedf27c3afe014271cc370d0a",
+      "bytes": 88076,
+      "mtimeMs": 1797183385319,
+      "uploadedAt": "2026-12-13T17:36:34.446Z"
     },
     "audio/lessons/age_of_revolutions/l4_revolution_abroad_reform_home_b1.mp3": {
       "sha256": "fa473c74a8082f9f8ff208b4cc4fe3776d9bc612adcb47abba83899d1f484182",
@@ -180121,11 +180121,11 @@
       "uploadedAt": "2026-12-12T23:36:59.788Z"
     },
     "audio/lessons/age_of_revolutions/l4_revolution_abroad_reform_home_b5.mp3": {
-      "sha256": "dd24be4944c3f08f939899e6837068f3270bf83307825d6d12d07c08edd527c6",
-      "md5": "7275ff841f35d7c638a6838f06f6a623",
-      "bytes": 142700,
-      "mtimeMs": 1797118224465,
-      "uploadedAt": "2026-12-12T23:36:59.926Z"
+      "sha256": "bccd04f4f277c681b5bf2930f39efda68d10ba7c4ad15af58055f5701062591b",
+      "md5": "f17b60cdd9f1253db853f1b65358415c",
+      "bytes": 228524,
+      "mtimeMs": 1797183254423,
+      "uploadedAt": "2026-12-13T17:36:34.470Z"
     },
     "audio/lessons/age_of_revolutions/l4_revolution_abroad_reform_home_b2.mp3": {
       "sha256": "644f29364b76074849ceaaf078e14acf59ee6fbea864d97241cb9cc6e7ee5e37",
@@ -180142,11 +180142,11 @@
       "uploadedAt": "2026-12-12T23:36:59.923Z"
     },
     "audio/lessons/age_of_revolutions/l3_napoleon_bonaparte_b5.mp3": {
-      "sha256": "c1f2f3d53b8c96e8b76a1f66ece09bc58bc0e146b2c905e69c6ea98804493f70",
-      "md5": "3117be59f7501099f0ce7d6d948caf89",
-      "bytes": 164876,
-      "mtimeMs": 1797118221440,
-      "uploadedAt": "2026-12-12T23:36:59.805Z"
+      "sha256": "bfdc736869fac1b37c3af4c759a36b56f54d5836323fc2544a55bad6a1fa89a5",
+      "md5": "c2294417637e0fcf3728508535312e72",
+      "bytes": 227084,
+      "mtimeMs": 1797183253876,
+      "uploadedAt": "2026-12-13T17:36:34.525Z"
     },
     "audio/lessons/age_of_revolutions/l5_petitions_to_deeds_not_words_b2.mp3": {
       "sha256": "2e4a3c449e685d346771a76b58b9cea5d346bd1da015ffcbc534345272e7fc06",
@@ -180156,18 +180156,18 @@
       "uploadedAt": "2026-12-12T23:36:59.966Z"
     },
     "audio/lessons/age_of_revolutions/l4_revolution_abroad_reform_home_prologue.mp3": {
-      "sha256": "319f195a2ec5567bcc70730b96499844f453c6f8b7a504413d77bad8806554f5",
-      "md5": "1bba3732fe284a534efed37c67a212a1",
-      "bytes": 98732,
-      "mtimeMs": 1797112285130,
-      "uploadedAt": "2026-12-12T22:30:37.100Z"
+      "sha256": "52e014e60bd87a4cc2aa47d0b01c3edfd979105bb9b6e27638d0c6f4a4b7866e",
+      "md5": "c70318b539b3ea3290900f222e12a32a",
+      "bytes": 82220,
+      "mtimeMs": 1797183385653,
+      "uploadedAt": "2026-12-13T17:36:34.587Z"
     },
     "audio/lessons/age_of_revolutions/l5_petitions_to_deeds_not_words_prologue.mp3": {
-      "sha256": "5e451730e9d4d37fbdccc9002aa4d84d2772b9e67a6f973ebd34aa368cbfd343",
-      "md5": "94c1066147fe7b93b6d8558970d38d42",
-      "bytes": 97868,
-      "mtimeMs": 1797112265763,
-      "uploadedAt": "2026-12-12T22:30:37.149Z"
+      "sha256": "f574c2e0b61c1c8bd9318ce46f5fc9ca59b143153a24ba1a773c0123468ea38c",
+      "md5": "209ad53528839de06f4c7746abd2d4ed",
+      "bytes": 86924,
+      "mtimeMs": 1797183385993,
+      "uploadedAt": "2026-12-13T17:36:34.479Z"
     },
     "audio/lessons/age_of_revolutions/l5_petitions_to_deeds_not_words_b1.mp3": {
       "sha256": "92e4989f9a8bfa50a4498489136a474fd462cbf312ecebae77ab58ca600c75a9",
@@ -180191,11 +180191,11 @@
       "uploadedAt": "2026-12-12T23:36:59.893Z"
     },
     "audio/lessons/age_of_revolutions/l5_petitions_to_deeds_not_words_b5.mp3": {
-      "sha256": "0812e18f007835013c57b1db0f9a1865961e10f40303ac24f66e4bee85793928",
-      "md5": "ece16c5453b044511bd0846e7ce2c2f2",
-      "bytes": 148460,
-      "mtimeMs": 1797118226701,
-      "uploadedAt": "2026-12-12T23:37:00.025Z"
+      "sha256": "06fcec37479aea9a5281c7770c26c3d12289a476db0cc93cf451039f5df5bcdd",
+      "md5": "d43a5284d7536e806005a7697b5df839",
+      "bytes": 224780,
+      "mtimeMs": 1797183255401,
+      "uploadedAt": "2026-12-13T17:36:34.515Z"
     },
     "audio/lessons/age_of_revolutions/l4_revolution_abroad_reform_home_b3.mp3": {
       "sha256": "86d2b739efefe0bc4c304164aef12b59b6ef9c0f21c01ccfd21e1444ebd028c9",
@@ -180212,32 +180212,32 @@
       "uploadedAt": "2026-12-12T23:36:59.943Z"
     },
     "audio/lessons/age_of_revolutions/l6_militancy_martyrdom_backlash_b3.mp3": {
-      "sha256": "c807643159b281be8b0b00a5e9ffb9910079333aa3e414b32a623574df473dda",
-      "md5": "5b19fa9fe1c346596eba6ffc463e19b3",
-      "bytes": 134924,
-      "mtimeMs": 1797118227929,
-      "uploadedAt": "2026-12-12T23:36:59.974Z"
+      "sha256": "9efa3dcc567231ba285690665f895f3ea0049c71ebe3a040585d4710747c2bd4",
+      "md5": "761fa0443b40dad1b8bb882cbdaf7200",
+      "bytes": 135788,
+      "mtimeMs": 1797183255848,
+      "uploadedAt": "2026-12-13T17:36:34.484Z"
     },
     "audio/lessons/age_of_revolutions/l5_petitions_to_deeds_not_words_b4.mp3": {
-      "sha256": "318d392578bf21d667d71af1e4f1f691f64ddbdbd5b3d8ccc73f45371b6774ab",
-      "md5": "9502e8c7161fee35b23fc39681c19e9a",
-      "bytes": 160940,
-      "mtimeMs": 1797118226308,
-      "uploadedAt": "2026-12-12T23:36:59.991Z"
+      "sha256": "5bf91c1d4439eb2ca4b685afb34b4443fbc72de45bbd94b3928654f470b6b22b",
+      "md5": "d43e3f78fe95732e3cecbe48bad0beaf",
+      "bytes": 154508,
+      "mtimeMs": 1797183254874,
+      "uploadedAt": "2026-12-13T17:36:34.552Z"
     },
     "audio/lessons/age_of_revolutions/l6_militancy_martyrdom_backlash_prologue.mp3": {
-      "sha256": "f9c5707d8633230a9e0276ebc1195df9d50c60af019c88e46567c5aee3eec23c",
-      "md5": "d69ccddc422596cceb01b7526001bb61",
-      "bytes": 94796,
-      "mtimeMs": 1797112271310,
-      "uploadedAt": "2026-12-12T22:30:37.209Z"
+      "sha256": "b0625138551d5f8077c4cd96e4213b5a60395a54ec6f7d83c7fa90c7e934b9ac",
+      "md5": "d7b6b15109b6d0c86dfe8f05ce803a87",
+      "bytes": 91148,
+      "mtimeMs": 1797183386363,
+      "uploadedAt": "2026-12-13T17:36:34.668Z"
     },
     "audio/lessons/age_of_revolutions/l6_militancy_martyrdom_backlash_b5.mp3": {
-      "sha256": "2c47f2363ae7e7a3f286777ee7187d63ab9548aba4b780f3fd3bbb3c4680d888",
-      "md5": "96659516bba1c8dbfde2e95bb0b7f29d",
-      "bytes": 163244,
-      "mtimeMs": 1797118228755,
-      "uploadedAt": "2026-12-12T23:37:00.028Z"
+      "sha256": "9b28dbb69e1662785c7373c913d4d6863de7e6e3d7e1f4c39c75e485aa1f3354",
+      "md5": "9c4d5d85119ed701c5ec00453f6e60c9",
+      "bytes": 227756,
+      "mtimeMs": 1797183256416,
+      "uploadedAt": "2026-12-13T17:36:34.485Z"
     },
     "audio/lessons/age_of_revolutions/l6_militancy_martyrdom_backlash_b4.mp3": {
       "sha256": "a99713aacef2c8ffcd47d0a148bdec10c4561885590ff14173dc0166f5a10c34",
@@ -180247,11 +180247,11 @@
       "uploadedAt": "2026-12-12T23:36:59.970Z"
     },
     "audio/lessons/age_of_revolutions/timings.json": {
-      "sha256": "3a172dd1ea47fc26688215d22dbac7372fc532f712eb507eacee5ae19b0ea4fb",
-      "md5": "684d2d07e0407280b257a913d0fc117c",
-      "bytes": 12170,
-      "mtimeMs": 1797118234911,
-      "uploadedAt": "2026-12-12T23:37:00.081Z"
+      "sha256": "a89b543fb72adc63884fb20e9b6432eb6869914ee2908981ded05a736ca40ea8",
+      "md5": "e7c5a940abf79b985d07ef1baf5727d9",
+      "bytes": 12789,
+      "mtimeMs": 1797183387582,
+      "uploadedAt": "2026-12-13T17:36:34.736Z"
     },
     "audio/lessons/age_of_revolutions/l7_war_1918_and_equal_vote_b1.mp3": {
       "sha256": "621b272894c1a918f59a149df41f2156146e235a8b0e83980471fdb3bb51484f",
@@ -180268,18 +180268,18 @@
       "uploadedAt": "2026-12-12T23:37:00.045Z"
     },
     "audio/lessons/age_of_revolutions/l7_war_1918_and_equal_vote_prologue.mp3": {
-      "sha256": "d3ce6723625acf606ff2315bf5536f37a8ebac3af5e9e71d6f3083d065797036",
-      "md5": "e6e5378a89c4cfc1fa8a70a814fcd5c2",
-      "bytes": 87692,
-      "mtimeMs": 1797112290591,
-      "uploadedAt": "2026-12-12T22:30:37.264Z"
+      "sha256": "3b1778697d7828763d3df38bacd577ed5c67a7ba7c784bdd33fec9c0d1ae9a21",
+      "md5": "f1edef5876f4a647e90546684b62e688",
+      "bytes": 91148,
+      "mtimeMs": 1797183386760,
+      "uploadedAt": "2026-12-13T17:36:34.689Z"
     },
     "audio/lessons/age_of_revolutions/l7_war_1918_and_equal_vote_b5.mp3": {
-      "sha256": "ee1418e76bf10a2ad6307fb4e3001871481ac0e7d28756e86591d2973dd61a10",
-      "md5": "fd65d589a7d0cabda5713a5a301e09ad",
-      "bytes": 151244,
-      "mtimeMs": 1797118196895,
-      "uploadedAt": "2026-12-12T23:37:00.077Z"
+      "sha256": "efa8e7ec99ee1a60b0178bfb5ac546ccd3ee482ba3a16fdcf5c04db7c09f081b",
+      "md5": "ffca80cb5690cac9f5b0350fcb3e1b71",
+      "bytes": 229484,
+      "mtimeMs": 1797183257405,
+      "uploadedAt": "2026-12-13T17:36:34.739Z"
     },
     "audio/lessons/age_of_revolutions/l7_war_1918_and_equal_vote_b2.mp3": {
       "sha256": "61e575aca940bcebbab1885ebcc994ad732644e2c4aa8e91e65155d3bf499ee0",
@@ -180289,11 +180289,11 @@
       "uploadedAt": "2026-12-12T23:37:00.042Z"
     },
     "audio/lessons/age_of_revolutions/l7_war_1918_and_equal_vote_b3.mp3": {
-      "sha256": "a6132d5af9fe598347a7c7a1f565c299ff4115e0c56c0577ce223a35506db7dc",
-      "md5": "0b988f3ac7ddfd3f508d9b86789988c5",
-      "bytes": 146252,
-      "mtimeMs": 1797118196059,
-      "uploadedAt": "2026-12-12T23:37:00.086Z"
+      "sha256": "e8ebaae7fe9cfb424f1e45d4d09815386ac9768afa6dff569eceb33d260cc0db",
+      "md5": "3fbf5fa9f0a3b06c20e87e9500856148",
+      "bytes": 143948,
+      "mtimeMs": 1797183256849,
+      "uploadedAt": "2026-12-13T17:36:34.702Z"
     },
     "audio/lessons/us_civil_rights/l1_jim_crow_brown_till_b2.mp3": {
       "sha256": "165336b975fd269a44603ba0c8e757e8faf772844d33223e732afabbeb3e217f",
@@ -190876,7 +190876,7 @@
       "sha256": "d825d3a6dcd0421cacfabd8751c6296e63a69f40ac82ae25548ab79b5fc5f6b9",
       "md5": "de0f38dcf84599dd66faabc9d6a23c41",
       "bytes": 6063,
-      "mtimeMs": 1797112309347,
+      "mtimeMs": 1797183391647,
       "uploadedAt": "2026-12-12T22:30:46.891Z"
     },
     "audio/sources/aqa_migration_empires/lesson_1_sA.mp3": {

@@ -22,7 +22,7 @@
           "title": "Enquiry 1: The Fall of the Old Regime (1789)",
           "card_image": "/images/age_of_revolutions/l01_b1_awakening_third_estate_1789.jpg",
           "card_position": "center 25%",
-          "prologue": "In spring 1789, King Louis XVI owed mountains of debt while French loaves doubled in price. Within five months, angry peasants, Paris crowds, and marching market women shattered a thousand years of royal rule.",
+          "prologue": "In spring 1789, France’s royal treasury stood nearly empty while bread doubled in price across hungry Paris streets. Within five months, defiant lawmakers, storming crowds, and marching market women shattered a thousand years of absolute royal rule.",
           "do_now": {
             "type": "questions",
             "is_baseline": true,
@@ -128,7 +128,7 @@
               "act": 1,
               "title": "Three Estates & Broken Finances (Before May 1789)",
               "theme_heading": "Three Estates & Broken Finances (Before May 1789)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Silk robes rustled inside gilded church halls while ragged farm families worked muddy fields just miles away. Under France’s <strong>Ancien Régime</strong>, law divided society into three rigid orders. The <strong>First Estate</strong> (clergy) and <strong>Second Estate</strong> (nobles) owned vast estates yet skipped most direct taxes.</p><p class=\"prose-p\">Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens. Exhausted peasants paid church tithes, noble rents, and steep salt taxes to the crown. Meanwhile, costly wars helping American rebels left King <strong>Louis XVI</strong> sinking deeply into debt.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Silk robes rustled inside gilded church halls while ragged farm families worked muddy fields just miles away. Under France’s <strong>Ancien Régime</strong>, law divided society into three rigid orders. Clergy of the <strong>First Estate</strong> and nobles of the <strong>Second Estate</strong> owned vast lands yet skipped most direct taxes.</p><p class=\"prose-p\">Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens. Exhausted peasants paid church tithes, noble rents, and steep salt taxes to the crown. Meanwhile, costly wars helping American rebels left King <strong>Louis XVI</strong> sinking deeply into debt.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -149,7 +149,8 @@
                   "teacher_notes": {
                     "source_context": "Before the Estates-General met in May 1789, parishes across France wrote thousands of complaint notebooks called cahiers de doléances. **Class Discussion:** Why did most rural villages ask the king for fairness in April 1789 instead of calling for a republic?",
                     "discussion_question": "Why did most rural villages ask the king for fairness in April 1789 instead of calling for a republic?"
-                  }
+                  },
+                  "studio_voice_label": "Peasant Demands from Northern Fr…"
                 }
               ],
               "source": {
@@ -175,7 +176,7 @@
               "image": "/images/age_of_revolutions/l01_b1_awakening_third_estate_1789.jpg",
               "image_alt": "1789 satirical print showing a Third Estate peasant throwing off chains while a frightened priest and nobleman recoil",
               "caption": "Anonymous 1789 French etching, The Awakening of the Third Estate (Le Réveil du Tiers État), showing a shackled commoner rising while a clergyman and noble shrink back (Musée Carnavalet, CC0).",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Silk robes rustled inside gilded church halls while ragged farm families worked muddy fields just miles away. Under France’s <strong>Ancien Régime</strong>, law divided society into three rigid orders. The <strong>First Estate</strong> (clergy) and <strong>Second Estate</strong> (nobles) owned vast estates yet skipped most direct taxes.</p><p class=\"prose-p\">Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens. Exhausted peasants paid church tithes, noble rents, and steep salt taxes to the crown. Meanwhile, costly wars helping American rebels left King <strong>Louis XVI</strong> sinking deeply into debt.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Silk robes rustled inside gilded church halls while ragged farm families worked muddy fields just miles away. Under France’s <strong>Ancien Régime</strong>, law divided society into three rigid orders. Clergy of the <strong>First Estate</strong> and nobles of the <strong>Second Estate</strong> owned vast lands yet skipped most direct taxes.</p><p class=\"prose-p\">Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens. Exhausted peasants paid church tithes, noble rents, and steep salt taxes to the crown. Meanwhile, costly wars helping American rebels left King <strong>Louis XVI</strong> sinking deeply into debt.</p>"
             },
             {
               "act": 2,
@@ -202,7 +203,8 @@
                   "teacher_notes": {
                     "source_context": "Sieyès was a lower-ranking priest who spoke up for Third Estate commoners and helped plan the National Assembly. **Class Discussion:** How does Sieyès’s pamphlet change how we see 1789—was it only about bread, or also about ideas?",
                     "discussion_question": "How does Sieyès’s pamphlet change how we see 1789—was it only about bread, or also about ideas?"
-                  }
+                  },
+                  "studio_voice_label": "Abbé Sieyès Challenges the Nobil…"
                 }
               ],
               "source": {
@@ -252,7 +254,8 @@
                   "teacher_notes": {
                     "source_context": "Adopted on 26 August 1789, the Declaration became the foundation stone of modern human rights law in Europe. **Class Discussion:** Look closely at the broken chain on the left side of the painted tablet—who was excluded from those broken chains in 1789?",
                     "discussion_question": "Look closely at the broken chain on the left side of the painted tablet—who was excluded from those broken chains in 1789?"
-                  }
+                  },
+                  "studio_voice_label": "Declaration of the Rights of Man…"
                 }
               ],
               "source": {
@@ -305,7 +308,8 @@
                   "teacher_notes": {
                     "source_context": "Arthur Young toured France’s farms between 1787 and 1789 comparing French farming and taxes against Britain. **Class Discussion:** Why does hearing an ordinary peasant woman’s voice inside Young’s diary add detail missing from Versailles decrees?",
                     "discussion_question": "Why does hearing an ordinary peasant woman’s voice inside Young’s diary add detail missing from Versailles decrees?"
-                  }
+                  },
+                  "studio_voice_label": "English Writer Arthur Young Visi…"
                 }
               ],
               "source": {
@@ -334,7 +338,7 @@
               "act": 5,
               "title": "Women’s March on Versailles (October 1789)",
               "theme_heading": "Women’s March on Versailles (October 1789)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Autumn brought empty ovens again to Paris, while angry whispers claimed royal guards had trampled the new national badge during a lavish banquet at Versailles. Market mothers stood in soaking bread queues shouting that the king must feed the city.</p><p class=\"prose-p\">On <strong>5 October 1789</strong>, seven thousand <strong>Paris market women</strong> marched twelve muddy miles clutching pikes and dragging brass cannons. Bursting past palace gates, they forced Louis XVI and his family back inside Paris under watchful city streets forever.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Autumn brought empty ovens again to Paris, while angry whispers claimed royal guards had trampled the new national badge at Versailles. Market mothers stood in soaking bread queues shouting that the king must feed the city.</p><p class=\"prose-p\">On <strong>5 October 1789</strong>, seven thousand <strong>Paris market women</strong> marched twelve miles through rain clutching pikes and dragging brass cannons. Bursting past palace gates, they forced Louis XVI and his family back to Paris under crowd watch.</p><p class=\"prose-p\">In five fierce months, royal debt, failed harvests, defiant deputies, and street courage had toppled absolute rule. France’s king now lived inside his capital, answering to citizens rather than gilded courtiers.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -355,7 +359,8 @@
                   "teacher_notes": {
                     "source_context": "Hundreds of Paris market women gave statements to city magistrates weeks after bringing Louis XVI from Versailles to the Tuileries Palace. **Class Discussion:** Why do historians treat 5 October 1789 as proof that working women shaped the Revolution from its earliest months?",
                     "discussion_question": "Why do historians treat 5 October 1789 as proof that working women shaped the Revolution from its earliest months?"
-                  }
+                  },
+                  "studio_voice_label": "Paris Woman Explains the March t…"
                 }
               ],
               "source": {
@@ -381,7 +386,7 @@
               "image": "/images/age_of_revolutions/l01_b5_womens_march_versailles_1789.jpg",
               "image_alt": "1789 colour print of armed Parisian women marching with pikes and dragging a cannon toward Versailles",
               "caption": "Contemporary 1789 French etching showing Parisian market women armed with pikes and hauling artillery along the road to Versailles on 5 October 1789 (BnF / Wikimedia, Public Domain).",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Autumn brought empty ovens again to Paris, while angry whispers claimed royal guards had trampled the new national badge during a lavish banquet at Versailles. Market mothers stood in soaking bread queues shouting that the king must feed the city.</p><p class=\"prose-p\">On <strong>5 October 1789</strong>, seven thousand <strong>Paris market women</strong> marched twelve muddy miles clutching pikes and dragging brass cannons. Bursting past palace gates, they forced Louis XVI and his family back inside Paris under watchful city streets forever.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Autumn brought empty ovens again to Paris, while angry whispers claimed royal guards had trampled the new national badge at Versailles. Market mothers stood in soaking bread queues shouting that the king must feed the city.</p><p class=\"prose-p\">On <strong>5 October 1789</strong>, seven thousand <strong>Paris market women</strong> marched twelve miles through rain clutching pikes and dragging brass cannons. Bursting past palace gates, they forced Louis XVI and his family back to Paris under crowd watch.</p><p class=\"prose-p\">In five fierce months, royal debt, failed harvests, defiant deputies, and street courage had toppled absolute rule. France’s king now lived inside his capital, answering to citizens rather than gilded courtiers.</p>"
             }
           ],
           "sources": [
@@ -403,7 +408,8 @@
               "teacher_notes": {
                 "source_context": "Before the Estates-General met in May 1789, parishes across France wrote thousands of complaint notebooks called cahiers de doléances. **Class Discussion:** Why did most rural villages ask the king for fairness in April 1789 instead of calling for a republic?",
                 "discussion_question": "Why did most rural villages ask the king for fairness in April 1789 instead of calling for a republic?"
-              }
+              },
+              "studio_voice_label": "Peasant Demands from Northern Fr…"
             },
             {
               "id": "l1_fall_of_old_regime_src_b",
@@ -423,7 +429,8 @@
               "teacher_notes": {
                 "source_context": "Sieyès was a lower-ranking priest who spoke up for Third Estate commoners and helped plan the National Assembly. **Class Discussion:** How does Sieyès’s pamphlet change how we see 1789—was it only about bread, or also about ideas?",
                 "discussion_question": "How does Sieyès’s pamphlet change how we see 1789—was it only about bread, or also about ideas?"
-              }
+              },
+              "studio_voice_label": "Abbé Sieyès Challenges the Nobil…"
             },
             {
               "id": "l1_fall_of_old_regime_src_c",
@@ -443,7 +450,8 @@
               "teacher_notes": {
                 "source_context": "Adopted on 26 August 1789, the Declaration became the foundation stone of modern human rights law in Europe. **Class Discussion:** Look closely at the broken chain on the left side of the painted tablet—who was excluded from those broken chains in 1789?",
                 "discussion_question": "Look closely at the broken chain on the left side of the painted tablet—who was excluded from those broken chains in 1789?"
-              }
+              },
+              "studio_voice_label": "Declaration of the Rights of Man…"
             },
             {
               "id": "l1_fall_of_old_regime_src_d",
@@ -463,7 +471,8 @@
               "teacher_notes": {
                 "source_context": "Arthur Young toured France’s farms between 1787 and 1789 comparing French farming and taxes against Britain. **Class Discussion:** Why does hearing an ordinary peasant woman’s voice inside Young’s diary add detail missing from Versailles decrees?",
                 "discussion_question": "Why does hearing an ordinary peasant woman’s voice inside Young’s diary add detail missing from Versailles decrees?"
-              }
+              },
+              "studio_voice_label": "English Writer Arthur Young Visi…"
             },
             {
               "id": "l1_fall_of_old_regime_src_e",
@@ -483,7 +492,8 @@
               "teacher_notes": {
                 "source_context": "Hundreds of Paris market women gave statements to city magistrates weeks after bringing Louis XVI from Versailles to the Tuileries Palace. **Class Discussion:** Why do historians treat 5 October 1789 as proof that working women shaped the Revolution from its earliest months?",
                 "discussion_question": "Why do historians treat 5 October 1789 as proof that working women shaped the Revolution from its earliest months?"
-              }
+              },
+              "studio_voice_label": "Paris Woman Explains the March t…"
             }
           ],
           "comprehension": [
@@ -975,7 +985,7 @@
               "focusClue": "Why did royal debt and unfair taxes anger the Third Estate?",
               "para_ref": "[1.1]",
               "paraRef": "[1.1]",
-              "prose_hash": "1f7815b209",
+              "prose_hash": "d88bd6b373",
               "heading": "Why did royal debt and unfair taxes anger the Third Estate?",
               "date": "Pre-1789"
             },
@@ -1027,7 +1037,7 @@
               "focusClue": "Why did the October 1789 Women’s March change where royal power lived?",
               "para_ref": "[1.5]",
               "paraRef": "[1.5]",
-              "prose_hash": "218d8d7bc8",
+              "prose_hash": "44bc7f53c4",
               "heading": "Why did the October 1789 Women’s March change where royal power lived?",
               "date": "5 Oct 1789"
             }
@@ -1045,7 +1055,7 @@
                 "desc": "France’s First and Second Estates held land and avoided major taxes while 27 million commoners paid royal, church, and noble dues amidst soaring debt.",
                 "connective": "Bad harvests in 1788 pushed bread prices sky-high just as Louis XVI ran out of cash.",
                 "question": "Why did royal debt and unfair taxes anger the Third Estate?",
-                "prose_hash": "1f7815b209"
+                "prose_hash": "d88bd6b373"
               },
               {
                 "step": 2,
@@ -1097,7 +1107,7 @@
                 "desc": "Armed with pikes in pouring rain, seven thousand Paris market women marched twelve miles to Versailles and forced Louis XVI and his family back to Paris.",
                 "connective": "Living inside Paris under crowd watch, Louis XVI faced harder choices as European monarchs grew alarmed.",
                 "question": "Why did the October 1789 Women’s March change where royal power lived?",
-                "prose_hash": "218d8d7bc8"
+                "prose_hash": "44bc7f53c4"
               }
             ]
           },
@@ -1128,7 +1138,7 @@
                 "stat": "98% Taxed",
                 "html": "<li><strong>Three Estates:</strong> Clergy and nobles skipped direct taxes.</li><li><strong>Royal Debt:</strong> Helping the USA broke the French treasury.</li><li><strong>Third Estate Burden:</strong> Peasants paid king, church, and landlord.</li>",
                 "spoken": "Three Estates & Debt. Three Estates: Clergy and nobles skipped direct taxes. Royal Debt: Helping the USA broke the French treasury. Third Estate Burden: Peasants paid king, church, and landlord.",
-                "paired_prose_hash": "1f7815b209",
+                "paired_prose_hash": "d88bd6b373",
                 "prose_hash": "1f7815b209",
                 "connective": "Bad harvests in 1788 pushed bread prices sky-high just as Louis XVI ran out of cash.",
                 "svgConfig": {
@@ -1217,7 +1227,7 @@
                 "stat": "7,000 Marchers",
                 "html": "<li><strong>5 October 1789:</strong> 7,000 Paris women marched 12 miles in rain.</li><li><strong>Bread & Politics:</strong> Demanded food and royal approval of rights.</li><li><strong>Captive Court:</strong> Forced Louis XVI to move from Versailles to Paris.</li>",
                 "spoken": "March on Versailles. 5 October 1789: 7,000 Paris women marched 12 miles in rain. Bread & Politics: Demanded food and royal approval of rights. Captive Court: Forced Louis XVI to move from Versailles to Paris.",
-                "paired_prose_hash": "218d8d7bc8",
+                "paired_prose_hash": "44bc7f53c4",
                 "prose_hash": "218d8d7bc8",
                 "connective": "Living inside Paris under crowd watch, Louis XVI faced harder choices as European monarchs grew alarmed.",
                 "svgConfig": {
@@ -1369,14 +1379,16 @@
               "seal": "PM",
               "tag": "CROWD AGENCY"
             }
-          ]
+          ],
+          "prologue_audio": "/audio/lessons/age_of_revolutions/l1_fall_of_old_regime_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "l2_liberty_equality_or_terror",
           "title": "Enquiry 2: Liberty, Equality and the Terror (1791–1794)",
           "card_image": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
           "card_position": "center 25%",
-          "prologue": "Two years after declaring liberty, France’s revolution fractured. Royal flight, European wars, bread riots, and civil war turned hopeful reformers into ruthless guardians of the new Republic—even as Paris outlawed slavery across French colonies.",
+          "prologue": "When a royal coach slipped out of Paris by night in June 1791, trust in Louis XVI died at the border. Surrounded by invading armies and civil war, France’s Republic turned to the guillotine—yet also voted to abolish colonial slavery.",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -1492,7 +1504,7 @@
               "act": 1,
               "title": "Flight, War & Olympe de Gouges (1791–1792)",
               "theme_heading": "Flight, War & Olympe de Gouges (1791–1792)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Late on a warm June night in 1791, a heavy coach slipped out of Paris toward Austrian-held borders. Inside rode Louis XVI dressed as a servant. Guards spotted him at <strong>Varennes</strong>, so many townsfolk viewed the king as a traitor.</p><p class=\"prose-p\">Months later, writer <strong>Olympe de Gouges</strong> published the bold <em>Rights of Woman</em> (1791). She urged MPs to give women equal votes and fair courts. War with Austria and Prussia began in April 1792, gripping Paris with fear.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Late on a warm June night in 1791, a heavy coach slipped out of Paris toward Austrian-held borders. Inside rode Louis XVI dressed as a servant. Guards spotted him at <strong>Varennes</strong>, so many townsfolk viewed the king as a traitor.</p><p class=\"prose-p\">In September 1791, writer <strong>Olympe de Gouges</strong> published the bold <em>Rights of Woman</em>. She urged MPs to give women equal votes and fair courts. War with Austria and Prussia began in April 1792, gripping Paris with fear.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -1513,7 +1525,8 @@
                   "teacher_notes": {
                     "source_context": "Daughter of a butcher in southern France, Olympe de Gouges wrote plays against slavery and campaigned for divorce, welfare, and female political equality. **Class Discussion:** Why did the same Jacobin movement that praised liberty still execute a leading feminist writer in November 1793?",
                     "discussion_question": "Why did the same Jacobin movement that praised liberty still execute a leading feminist writer in November 1793?"
-                  }
+                  },
+                  "studio_voice_label": "Olympe de Gouges"
                 }
               ],
               "source": {
@@ -1536,7 +1549,7 @@
                   "discussion_question": "Why did the same Jacobin movement that praised liberty still execute a leading feminist writer in November 1793?"
                 }
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Late on a warm June night in 1791, a heavy coach slipped out of Paris toward Austrian-held borders. Inside rode Louis XVI dressed as a servant. Guards spotted him at <strong>Varennes</strong>, so many townsfolk viewed the king as a traitor.</p><p class=\"prose-p\">Months later, writer <strong>Olympe de Gouges</strong> published the bold <em>Rights of Woman</em> (1791). She urged MPs to give women equal votes and fair courts. War with Austria and Prussia began in April 1792, gripping Paris with fear.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Late on a warm June night in 1791, a heavy coach slipped out of Paris toward Austrian-held borders. Inside rode Louis XVI dressed as a servant. Guards spotted him at <strong>Varennes</strong>, so many townsfolk viewed the king as a traitor.</p><p class=\"prose-p\">In September 1791, writer <strong>Olympe de Gouges</strong> published the bold <em>Rights of Woman</em>. She urged MPs to give women equal votes and fair courts. War with Austria and Prussia began in April 1792, gripping Paris with fear.</p>"
             },
             {
               "act": 2,
@@ -1563,7 +1576,8 @@
                   "teacher_notes": {
                     "source_context": "Local watch committees used the Law of Suspects to fill Paris prisons before fast trials at the Revolutionary Tribunal. **Class Discussion:** How does the Law of Suspects help explain why frightened moderates turned violent—or why lawmakers turned on Robespierre himself?",
                     "discussion_question": "How does the Law of Suspects help explain why frightened moderates turned violent—or why lawmakers turned on Robespierre himself?"
-                  }
+                  },
+                  "studio_voice_label": "The Law of Suspects Passed by th…"
                 }
               ],
               "source": {
@@ -1616,7 +1630,8 @@
                   "teacher_notes": {
                     "source_context": "Robespierre delivered this speech in the exact same month that the Convention abolished colonial slavery, showing both sides of 1794 Jacobin politics. **Class Discussion:** Can a historian understand Robespierre’s reasoning in 1794 without agreeing that state terror was justified?",
                     "discussion_question": "Can a historian understand Robespierre’s reasoning in 1794 without agreeing that state terror was justified?"
-                  }
+                  },
+                  "studio_voice_label": "Maximilien Robespierre Defends V…"
                 }
               ],
               "source": {
@@ -1645,7 +1660,7 @@
               "act": 4,
               "title": "Marat’s Murder & Mass Trials (1793–July 1794)",
               "theme_heading": "Marat’s Murder & Mass Trials (1793–July 1794)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> On 13 July 1793, Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath and stabbed him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful MPs finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful MPs finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
               "isReversed": true,
               "sources": [
                 {
@@ -1666,7 +1681,8 @@
                   "teacher_notes": {
                     "source_context": "In May 1794, months after the Paris abolition decree, Louverture brought his veteran army to fight for the French Republic against Spain and Britain. **Class Discussion:** How does Source D show that events outside Paris shaped the French Revolution just as strongly as Paris crowds?",
                     "discussion_question": "How does Source D show that events outside Paris shaped the French Revolution just as strongly as Paris crowds?"
-                  }
+                  },
+                  "studio_voice_label": "Toussaint Louverture & Saint-Dom…"
                 }
               ],
               "source": {
@@ -1692,13 +1708,13 @@
               "image": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
               "image_alt": "Jacques-Louis David 1793 oil painting The Death of Marat showing Marat slumped in his draped wooden bath",
               "caption": "Jacques-Louis David, The Death of Marat (1793, oil on canvas, Royal Museums of Fine Arts of Belgium, Brussels, Public Domain).",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> On 13 July 1793, Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath and stabbed him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful MPs finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful MPs finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>"
             },
             {
               "act": 5,
               "title": "February 1794: Paris Abolishes Slavery",
               "theme_heading": "February 1794: Paris Abolishes Slavery",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across Caribbean sugar plains, enslaved families in <strong>Saint-Domingue</strong> refused to wait for speeches in Paris. Rising from 1791 in a huge revolt, Black troops led by <strong>Toussaint Louverture</strong> beat colonial armies and forced France to act.</p><p class=\"prose-p\">On <strong>4 February 1794</strong>, three colonial envoys entered the hall, including freed soldier <strong>Jean-Baptiste Belley</strong>. Deputies leaped up cheering as they voted to end slavery across every French land, making all Black people equal citizens.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across Caribbean sugar plains, enslaved families in <strong>Saint-Domingue</strong> refused to wait for speeches in Paris. Rising from 1791 in a huge revolt, Black troops led by <strong>Toussaint Louverture</strong> beat colonial armies and forced France to act.</p><p class=\"prose-p\">On <strong>4 February 1794</strong>, three colonial envoys entered the hall, including freed soldier <strong>Jean-Baptiste Belley</strong>. Deputies leaped up cheering as they voted to end slavery across every French land, making all Black people equal citizens.</p><p class=\"prose-p\">Foreign invasion and panic had pushed the revolution far past 1789’s mild dreams, breeding both bloody Terror and daring freedom across the sea. Yet with Robespierre dead and wars still raging, bruised citizens wondered who could hold liberty and order together.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -1719,7 +1735,8 @@
                   "teacher_notes": {
                     "source_context": "Twenty-four-year-old Charlotte Corday travelled from Caen in Normandy after reading how Jacobins had expelled moderate Girondin MPs. **Class Discussion:** When two sincere eyewitnesses produce opposite propaganda on the exact same murder, how should historians use both?",
                     "discussion_question": "When two sincere eyewitnesses produce opposite propaganda on the exact same murder, how should historians use both?"
-                  }
+                  },
+                  "studio_voice_label": "Charlotte Corday Explains Killin…"
                 }
               ],
               "source": {
@@ -1745,7 +1762,7 @@
               "image": "/images/age_of_revolutions/l02_b5_abolition_decree_1794.jpg",
               "image_alt": "Print of the 4 February 1794 Abolition Decree in Paris with Black delegates cheered by the National Convention",
               "caption": "Engraving commemorating the National Convention’s Abolition Decree of 16 Pluviôse Year II (4 February 1794), Musée Carnavalet / Wikimedia Commons (Public Domain).",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across Caribbean sugar plains, enslaved families in <strong>Saint-Domingue</strong> refused to wait for speeches in Paris. Rising from 1791 in a huge revolt, Black troops led by <strong>Toussaint Louverture</strong> beat colonial armies and forced France to act.</p><p class=\"prose-p\">On <strong>4 February 1794</strong>, three colonial envoys entered the hall, including freed soldier <strong>Jean-Baptiste Belley</strong>. Deputies leaped up cheering as they voted to end slavery across every French land, making all Black people equal citizens.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across Caribbean sugar plains, enslaved families in <strong>Saint-Domingue</strong> refused to wait for speeches in Paris. Rising from 1791 in a huge revolt, Black troops led by <strong>Toussaint Louverture</strong> beat colonial armies and forced France to act.</p><p class=\"prose-p\">On <strong>4 February 1794</strong>, three colonial envoys entered the hall, including freed soldier <strong>Jean-Baptiste Belley</strong>. Deputies leaped up cheering as they voted to end slavery across every French land, making all Black people equal citizens.</p><p class=\"prose-p\">Foreign invasion and panic had pushed the revolution far past 1789’s mild dreams, breeding both bloody Terror and daring freedom across the sea. Yet with Robespierre dead and wars still raging, bruised citizens wondered who could hold liberty and order together.</p>"
             }
           ],
           "sources": [
@@ -1767,7 +1784,8 @@
               "teacher_notes": {
                 "source_context": "Daughter of a butcher in southern France, Olympe de Gouges wrote plays against slavery and campaigned for divorce, welfare, and female political equality. **Class Discussion:** Why did the same Jacobin movement that praised liberty still execute a leading feminist writer in November 1793?",
                 "discussion_question": "Why did the same Jacobin movement that praised liberty still execute a leading feminist writer in November 1793?"
-              }
+              },
+              "studio_voice_label": "Olympe de Gouges"
             },
             {
               "id": "l2_liberty_equality_or_terror_src_b",
@@ -1787,7 +1805,8 @@
               "teacher_notes": {
                 "source_context": "Local watch committees used the Law of Suspects to fill Paris prisons before fast trials at the Revolutionary Tribunal. **Class Discussion:** How does the Law of Suspects help explain why frightened moderates turned violent—or why lawmakers turned on Robespierre himself?",
                 "discussion_question": "How does the Law of Suspects help explain why frightened moderates turned violent—or why lawmakers turned on Robespierre himself?"
-              }
+              },
+              "studio_voice_label": "The Law of Suspects Passed by th…"
             },
             {
               "id": "l2_liberty_equality_or_terror_src_c",
@@ -1807,7 +1826,8 @@
               "teacher_notes": {
                 "source_context": "Robespierre delivered this speech in the exact same month that the Convention abolished colonial slavery, showing both sides of 1794 Jacobin politics. **Class Discussion:** Can a historian understand Robespierre’s reasoning in 1794 without agreeing that state terror was justified?",
                 "discussion_question": "Can a historian understand Robespierre’s reasoning in 1794 without agreeing that state terror was justified?"
-              }
+              },
+              "studio_voice_label": "Maximilien Robespierre Defends V…"
             },
             {
               "id": "l2_liberty_equality_or_terror_src_d",
@@ -1827,7 +1847,8 @@
               "teacher_notes": {
                 "source_context": "In May 1794, months after the Paris abolition decree, Louverture brought his veteran army to fight for the French Republic against Spain and Britain. **Class Discussion:** How does Source D show that events outside Paris shaped the French Revolution just as strongly as Paris crowds?",
                 "discussion_question": "How does Source D show that events outside Paris shaped the French Revolution just as strongly as Paris crowds?"
-              }
+              },
+              "studio_voice_label": "Toussaint Louverture & Saint-Dom…"
             },
             {
               "id": "l2_liberty_equality_or_terror_src_e",
@@ -1847,7 +1868,8 @@
               "teacher_notes": {
                 "source_context": "Twenty-four-year-old Charlotte Corday travelled from Caen in Normandy after reading how Jacobins had expelled moderate Girondin MPs. **Class Discussion:** When two sincere eyewitnesses produce opposite propaganda on the exact same murder, how should historians use both?",
                 "discussion_question": "When two sincere eyewitnesses produce opposite propaganda on the exact same murder, how should historians use both?"
-              }
+              },
+              "studio_voice_label": "Charlotte Corday Explains Killin…"
             }
           ],
           "comprehension": [
@@ -2339,7 +2361,7 @@
               "focusClue": "How did the king’s 1791 escape attempt and foreign war shatter trust in 1791–1792?",
               "para_ref": "[2.1]",
               "paraRef": "[2.1]",
-              "prose_hash": "18776049c1",
+              "prose_hash": "9d79f312d2",
               "heading": "How did the king’s 1791 escape attempt and foreign war shatter trust in 1791–1792?",
               "date": "1791–1792"
             },
@@ -2378,7 +2400,7 @@
               "focusClue": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
               "para_ref": "[2.4]",
               "paraRef": "[2.4]",
-              "prose_hash": "6e2cfda920",
+              "prose_hash": "e3894b5a61",
               "heading": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
               "date": "1793–1794"
             },
@@ -2391,7 +2413,7 @@
               "focusClue": "Why did Paris deputies vote to end slavery across French lands in 1794?",
               "para_ref": "[2.5]",
               "paraRef": "[2.5]",
-              "prose_hash": "15a1d8cbf8",
+              "prose_hash": "f45e6f7b0a",
               "heading": "Why did Paris deputies vote to end slavery across French lands in 1794?",
               "date": "4 Feb 1794"
             }
@@ -2409,7 +2431,7 @@
                 "desc": "Caught fleeing toward Austria in June 1791, Louis XVI lost public trust; by 1792 war with Austria and Prussia turned fear of traitors violent while playwright Olympe de Gouges demanded equal women’s rights.",
                 "connective": "As foreign armies closed on Paris, working crowds toppled the monarchy altogether.",
                 "question": "How did the king’s 1791 escape attempt and foreign war shatter trust in 1791–1792?",
-                "prose_hash": "18776049c1"
+                "prose_hash": "9d79f312d2"
               },
               {
                 "step": 2,
@@ -2448,7 +2470,7 @@
                 "desc": "After Charlotte Corday stabbed Marat in July 1793, mass trials killed Queen Marie Antoinette, Olympe de Gouges, and fellow Jacobins until lawmakers arrested Robespierre in July 1794.",
                 "connective": "Yet even amidst the Terror, radical delegates in Paris passed one breathtaking law of freedom.",
                 "question": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
-                "prose_hash": "6e2cfda920"
+                "prose_hash": "e3894b5a61"
               },
               {
                 "step": 5,
@@ -2461,7 +2483,7 @@
                 "desc": "Driven by Black rebels in Saint-Domingue and deputies led by freed soldier Jean-Baptiste Belley, the Convention outlawed colonial slavery on 4 February 1794.",
                 "connective": "Years later, however, Napoleon Bonaparte would try to drag Caribbean colonies back into bondage.",
                 "question": "Why did Paris deputies vote to end slavery across French lands in 1794?",
-                "prose_hash": "15a1d8cbf8"
+                "prose_hash": "f45e6f7b0a"
               }
             ]
           },
@@ -2492,7 +2514,7 @@
                 "stat": "June 1791",
                 "html": "<li><strong>Varennes Escape:</strong> Royal trust died when Louis fled.</li><li><strong>Olympe de Gouges:</strong> Issued 1791 Rights of Woman charter.</li><li><strong>April 1792 War:</strong> Austria and Prussia invaded France.</li>",
                 "spoken": "Royal Flight & War. Varennes Escape: Royal trust died when Louis fled. Olympe de Gouges: Issued 1791 Rights of Woman charter. April 1792 War: Austria and Prussia invaded France.",
-                "paired_prose_hash": "18776049c1",
+                "paired_prose_hash": "9d79f312d2",
                 "prose_hash": "18776049c1",
                 "connective": "As foreign armies closed on Paris, working crowds toppled the monarchy altogether.",
                 "svgConfig": {
@@ -2561,7 +2583,7 @@
                 "stat": "July 1794 End",
                 "html": "<li><strong>Marat’s Martyrdom:</strong> David’s 1793 canvas fired Jacobin anger.</li><li><strong>Broad Sweep:</strong> Queen, feminists, and rival Jacobins died.</li><li><strong>Thermidor 1794:</strong> Lawmakers turned on Robespierre himself.</li>",
                 "spoken": "Marat & Guillotine. Marat’s Martyrdom: David’s 1793 canvas fired Jacobin anger. Broad Sweep: Queen, feminists, and rival Jacobins died. Thermidor 1794: Lawmakers turned on Robespierre himself.",
-                "paired_prose_hash": "6e2cfda920",
+                "paired_prose_hash": "e3894b5a61",
                 "prose_hash": "6e2cfda920",
                 "connective": "Yet even amidst the Terror, radical delegates in Paris passed one breathtaking law of freedom.",
                 "svgConfig": {
@@ -2581,7 +2603,7 @@
                 "stat": "4 Feb 1794",
                 "html": "<li><strong>Saint-Domingue Force:</strong> Rebel armies forced Paris’s hand.</li><li><strong>Colonial Envoys:</strong> Jean-Baptiste Belley spoke in Paris.</li><li><strong>Full Citizens:</strong> Outlawed slavery across every French colony.</li>",
                 "spoken": "1794 Paris Abolition. Saint-Domingue Force: Rebel armies forced Paris’s hand. Colonial Envoys: Jean-Baptiste Belley spoke in Paris. Full Citizens: Outlawed slavery across every French colony.",
-                "paired_prose_hash": "15a1d8cbf8",
+                "paired_prose_hash": "f45e6f7b0a",
                 "prose_hash": "15a1d8cbf8",
                 "connective": "Years later, however, Napoleon Bonaparte would try to drag Caribbean colonies back into bondage.",
                 "svgConfig": {
@@ -2727,14 +2749,16 @@
               "seal": "MR",
               "tag": "REIGN OF TERROR"
             }
-          ]
+          ],
+          "prologue_audio": "/audio/lessons/age_of_revolutions/l2_liberty_equality_or_terror_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "l3_napoleon_bonaparte",
           "title": "Enquiry 3: Napoleon Bonaparte (1799–1815)",
           "card_image": "/images/age_of_revolutions/l03_b1_coronation_napoleon_david.jpg",
           "card_position": "center 25%",
-          "prologue": "After years of weak Directory rule, artillery general Napoleon Bonaparte seized power in 1799. He wrote one clear rulebook for citizens, crowned himself Emperor in 1804, restored colonial slavery, and marched across Europe until Moscow and Waterloo broke him.",
+          "prologue": "Inside candlelit Notre-Dame in December 1804, an ambitious artillery general lifted the golden crown onto his own head. For fifteen years, Napoleon Bonaparte promised citizens equality under law while ruling like a conqueror from Madrid to Moscow.",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -2871,7 +2895,8 @@
                   "teacher_notes": {
                     "source_context": "Across France, Belgium, Italy, and western Germany, Napoleon’s Code Civil swept away chaotic feudal dues and survived long after Waterloo. **Class Discussion:** Did Napoleon preserve the French Revolution, or mainly preserve equality for property-owning men?",
                     "discussion_question": "Did Napoleon preserve the French Revolution, or mainly preserve equality for property-owning men?"
-                  }
+                  },
+                  "studio_voice_label": "Selections from Napoleon’s Code…"
                 }
               ],
               "source": {
@@ -2924,7 +2949,8 @@
                   "teacher_notes": {
                     "source_context": "Napoleon sent his brother-in-law General Leclerc with massive armies to subdue Saint-Domingue, losing tens of thousands of French troops to yellow fever and Black resistance. **Class Discussion:** Why is remembering Haiti’s 1804 victory vital whenever textbooks judge Napoleon’s record?",
                     "discussion_question": "Why is remembering Haiti’s 1804 victory vital whenever textbooks judge Napoleon’s record?"
-                  }
+                  },
+                  "studio_voice_label": "Restoring Slavery vs Saint-Domin…"
                 }
               ],
               "source": {
@@ -2977,7 +3003,8 @@
                   "teacher_notes": {
                     "source_context": "Adrien Bourgogne marched inside Napoleon’s elite Imperial Guard across Poland into Moscow and recorded the nightmare retreat in vivid detail. **Class Discussion:** Compare Bourgogne’s frozen memoir with Jacques-Louis David’s grand oil paintings of Napoleon—which image tells more truth about imperial war?",
                     "discussion_question": "Compare Bourgogne’s frozen memoir with Jacques-Louis David’s grand oil paintings of Napoleon—which image tells more truth about imperial war?"
-                  }
+                  },
+                  "studio_voice_label": "Sergeant Adrien Bourgogne on the…"
                 }
               ],
               "source": {
@@ -3030,7 +3057,8 @@
                   "teacher_notes": {
                     "source_context": "Over 45,000 soldiers lay dead or wounded within a few square miles of Belgian farmland after Waterloo. **Class Discussion:** Why did Wellington call Waterloo “the nearest-run thing you ever saw in your life”?",
                     "discussion_question": "Why did Wellington call Waterloo “the nearest-run thing you ever saw in your life”?"
-                  }
+                  },
+                  "studio_voice_label": "A British Officer Writes Home Af…"
                 }
               ],
               "source": {
@@ -3062,7 +3090,7 @@
               "act": 5,
               "title": "Waterloo & Napoleon’s Legacy (1815)",
               "theme_heading": "Waterloo & Napoleon’s Legacy (1815)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Exiled to tiny Elba island after allied armies took Paris in 1814, Napoleon slipped past British ships in March 1815. Cheering veterans soon rallied to his eagle banners for one last Hundred Days gamble.</p><p class=\"prose-p\">Muddy fields near <strong>Waterloo</strong> ended that dream on <strong>18 June 1815</strong>. There, the <strong>Duke of Wellington</strong> held firm until <strong>Blücher’s Prussians</strong> crushed the French flank. Exiled to Saint Helena until 1821, Napoleon still left merit schools and his <em>Code Civil</em> behind.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Exiled to tiny Elba island after allied armies took Paris in 1814, Napoleon slipped past British ships in March 1815. Cheering veterans soon rallied to his eagle banners for one last Hundred Days gamble.</p><p class=\"prose-p\">Muddy fields near <strong>Waterloo</strong> ended that dream on <strong>18 June 1815</strong>. There, the <strong>Duke of Wellington</strong> held firm until <strong>Blücher’s Prussians</strong> crushed the French flank, banishing Napoleon to remote Saint Helena until 1821.</p><p class=\"prose-p\">Even on that lonely rock, Napoleon claimed he had saved 1789’s equal courts and merit schools through his <em>Code Civil</em>. Yet millions across Europe and Haiti saw a tyrant who ended free votes, restored slavery, and bled Europe dry.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -3083,7 +3111,8 @@
                   "teacher_notes": {
                     "source_context": "Commissioned for St James’s Palace in the 1820s, this remains the largest painting Turner ever completed. **Class Discussion:** Why did losing control of the sea at Trafalgar force Napoleon into the risky trade boycott that led to Spain and Russia?",
                     "discussion_question": "Why did losing control of the sea at Trafalgar force Napoleon into the risky trade boycott that led to Spain and Russia?"
-                  }
+                  },
+                  "studio_voice_label": "J. M. W. Turner"
                 }
               ],
               "source": {
@@ -3109,7 +3138,7 @@
               "image": "/images/age_of_revolutions/l03_b5_battle_of_waterloo_1815.jpg",
               "image_alt": "William Sadler 1815 painting of dense squares of infantry and smoke at the Battle of Waterloo",
               "caption": "William Sadler II, The Battle of Waterloo, 18 June 1815 (oil on canvas, Wikimedia Commons, Public Domain).",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Exiled to tiny Elba island after allied armies took Paris in 1814, Napoleon slipped past British ships in March 1815. Cheering veterans soon rallied to his eagle banners for one last Hundred Days gamble.</p><p class=\"prose-p\">Muddy fields near <strong>Waterloo</strong> ended that dream on <strong>18 June 1815</strong>. There, the <strong>Duke of Wellington</strong> held firm until <strong>Blücher’s Prussians</strong> crushed the French flank. Exiled to Saint Helena until 1821, Napoleon still left merit schools and his <em>Code Civil</em> behind.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Exiled to tiny Elba island after allied armies took Paris in 1814, Napoleon slipped past British ships in March 1815. Cheering veterans soon rallied to his eagle banners for one last Hundred Days gamble.</p><p class=\"prose-p\">Muddy fields near <strong>Waterloo</strong> ended that dream on <strong>18 June 1815</strong>. There, the <strong>Duke of Wellington</strong> held firm until <strong>Blücher’s Prussians</strong> crushed the French flank, banishing Napoleon to remote Saint Helena until 1821.</p><p class=\"prose-p\">Even on that lonely rock, Napoleon claimed he had saved 1789’s equal courts and merit schools through his <em>Code Civil</em>. Yet millions across Europe and Haiti saw a tyrant who ended free votes, restored slavery, and bled Europe dry.</p>"
             }
           ],
           "sources": [
@@ -3131,7 +3160,8 @@
               "teacher_notes": {
                 "source_context": "Across France, Belgium, Italy, and western Germany, Napoleon’s Code Civil swept away chaotic feudal dues and survived long after Waterloo. **Class Discussion:** Did Napoleon preserve the French Revolution, or mainly preserve equality for property-owning men?",
                 "discussion_question": "Did Napoleon preserve the French Revolution, or mainly preserve equality for property-owning men?"
-              }
+              },
+              "studio_voice_label": "Selections from Napoleon’s Code…"
             },
             {
               "id": "l3_napoleon_bonaparte_src_b",
@@ -3151,7 +3181,8 @@
               "teacher_notes": {
                 "source_context": "Napoleon sent his brother-in-law General Leclerc with massive armies to subdue Saint-Domingue, losing tens of thousands of French troops to yellow fever and Black resistance. **Class Discussion:** Why is remembering Haiti’s 1804 victory vital whenever textbooks judge Napoleon’s record?",
                 "discussion_question": "Why is remembering Haiti’s 1804 victory vital whenever textbooks judge Napoleon’s record?"
-              }
+              },
+              "studio_voice_label": "Restoring Slavery vs Saint-Domin…"
             },
             {
               "id": "l3_napoleon_bonaparte_src_c",
@@ -3171,7 +3202,8 @@
               "teacher_notes": {
                 "source_context": "Adrien Bourgogne marched inside Napoleon’s elite Imperial Guard across Poland into Moscow and recorded the nightmare retreat in vivid detail. **Class Discussion:** Compare Bourgogne’s frozen memoir with Jacques-Louis David’s grand oil paintings of Napoleon—which image tells more truth about imperial war?",
                 "discussion_question": "Compare Bourgogne’s frozen memoir with Jacques-Louis David’s grand oil paintings of Napoleon—which image tells more truth about imperial war?"
-              }
+              },
+              "studio_voice_label": "Sergeant Adrien Bourgogne on the…"
             },
             {
               "id": "l3_napoleon_bonaparte_src_d",
@@ -3191,7 +3223,8 @@
               "teacher_notes": {
                 "source_context": "Over 45,000 soldiers lay dead or wounded within a few square miles of Belgian farmland after Waterloo. **Class Discussion:** Why did Wellington call Waterloo “the nearest-run thing you ever saw in your life”?",
                 "discussion_question": "Why did Wellington call Waterloo “the nearest-run thing you ever saw in your life”?"
-              }
+              },
+              "studio_voice_label": "A British Officer Writes Home Af…"
             },
             {
               "id": "l3_napoleon_bonaparte_src_e",
@@ -3211,7 +3244,8 @@
               "teacher_notes": {
                 "source_context": "Commissioned for St James’s Palace in the 1820s, this remains the largest painting Turner ever completed. **Class Discussion:** Why did losing control of the sea at Trafalgar force Napoleon into the risky trade boycott that led to Spain and Russia?",
                 "discussion_question": "Why did losing control of the sea at Trafalgar force Napoleon into the risky trade boycott that led to Spain and Russia?"
-              }
+              },
+              "studio_voice_label": "J. M. W. Turner"
             }
           ],
           "comprehension": [
@@ -3760,7 +3794,7 @@
               "focusClue": "How did the Battle of Waterloo end Napoleon’s rule—and what ideas survived him?",
               "para_ref": "[3.5]",
               "paraRef": "[3.5]",
-              "prose_hash": "800747e856",
+              "prose_hash": "c41626de8f",
               "heading": "How did the Battle of Waterloo end Napoleon’s rule—and what ideas survived him?",
               "date": "18 June 1815"
             }
@@ -3830,7 +3864,7 @@
                 "desc": "Returning from exile on Elba, Napoleon lost at Waterloo on 18 June 1815 to Wellington and Blücher, ending his wars while leaving Europe’s old monarchs unable to erase revolutionary law codes.",
                 "connective": "Even with restored kings back on their thrones after 1815, ideas of constitutions refused to die.",
                 "question": "How did the Battle of Waterloo end Napoleon’s rule—and what ideas survived him?",
-                "prose_hash": "800747e856"
+                "prose_hash": "c41626de8f"
               }
             ]
           },
@@ -3950,7 +3984,7 @@
                 "stat": "18 June 1815",
                 "html": "<li><strong>Hundred Days:</strong> Escaped Elba for one last gamble.</li><li><strong>Allied Victory:</strong> Wellington and Blücher broke Napoleon’s Guard.</li><li><strong>Lasting Legacy:</strong> Kings returned, yet Code Civil laws endured.</li>",
                 "spoken": "Waterloo & Legacy. Hundred Days: Escaped Elba for one last gamble. Allied Victory: Wellington and Blücher broke Napoleon’s Guard. Lasting Legacy: Kings returned, yet Code Civil laws endured.",
-                "paired_prose_hash": "800747e856",
+                "paired_prose_hash": "c41626de8f",
                 "prose_hash": "800747e856",
                 "connective": "Even with restored kings back on their thrones after 1815, ideas of constitutions refused to die.",
                 "svgConfig": {
@@ -4088,14 +4122,16 @@
               "seal": "FG",
               "tag": "EYEWITNESS ART"
             }
-          ]
+          ],
+          "prologue_audio": "/audio/lessons/age_of_revolutions/l3_napoleon_bonaparte_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "l4_revolution_abroad_reform_home",
           "title": "Enquiry 4: Revolution Abroad and Reform at Home (1792–1848)",
           "card_image": "/images/age_of_revolutions/l04_b1_delacroix_liberty_1830.jpg",
           "card_position": "center 25%",
-          "prologue": "In 1830 and 1848, Paris streets echoed once more with gunfire and Tricolour flags, sparking revolts from Vienna to Berlin. Yet across the Channel, Britain avoided barricades—granting cautious male reform in 1832 while explicitly locking women out of Parliament.",
+          "prologue": "Twice within twenty years, Paris cobblestones piled into smoking barricades as Tricolour flags inspired uprisings from Vienna to Berlin. Across the Channel, British protesters packed torchlit moors instead—winning cautious male ballots while women remained barred in law.",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -4232,7 +4268,8 @@
                   "teacher_notes": {
                     "source_context": "Inspired by the French Revolution, British writer Mary Wollstonecraft finished her landmark book in six weeks during late 1791–1792. **Class Discussion:** Compare Source A with Olympe de Gouges in Enquiry 2: why did male reformers in both London and Paris resist these arguments?",
                     "discussion_question": "Compare Source A with Olympe de Gouges in Enquiry 2: why did male reformers in both London and Paris resist these arguments?"
-                  }
+                  },
+                  "studio_voice_label": "Mary Wollstonecraft"
                 }
               ],
               "source": {
@@ -4285,7 +4322,8 @@
                   "teacher_notes": {
                     "source_context": "Manchester’s Female Reform Society carried its own white silk banner onto St Peter’s Field on 16 August 1819. **Class Discussion:** Compare Bamford’s peaceful portrait with Cruikshank’s 1819 etching in Block [4.3]—what shared detail proves women were central targets?",
                     "discussion_question": "Compare Bamford’s peaceful portrait with Cruikshank’s 1819 etching in Block [4.3]—what shared detail proves women were central targets?"
-                  }
+                  },
+                  "studio_voice_label": "Samuel Bamford on Women’s Presen…"
                 }
               ],
               "source": {
@@ -4335,7 +4373,8 @@
                   "teacher_notes": {
                     "source_context": "Published in the Chartist newspaper Northern Star, this address helped inspire over a hundred women’s unions nationwide. **Class Discussion:** Notice the tone of Source C—were Newcastle women asking mainly for men’s Chartist vote in 1839, or building women’s own political voice too?",
                     "discussion_question": "Notice the tone of Source C—were Newcastle women asking mainly for men’s Chartist vote in 1839, or building women’s own political voice too?"
-                  }
+                  },
+                  "studio_voice_label": "The Newcastle Female Political U…"
                 }
               ],
               "source": {
@@ -4388,7 +4427,8 @@
                   "teacher_notes": {
                     "source_context": "Fearing Paris-style street fighting, London posted 85,000 special constables and hid troops—yet the Chartist crowd dispersed peacefully in the rain. **Class Discussion:** How could police readiness and peaceful Chartist leadership BOTH explain why Kennington did not become another Paris barricade?",
                     "discussion_question": "How could police readiness and peaceful Chartist leadership BOTH explain why Kennington did not become another Paris barricade?"
-                  }
+                  },
+                  "studio_voice_label": "The Great Chartist Meeting on Ke…"
                 }
               ],
               "source": {
@@ -4417,7 +4457,7 @@
               "act": 5,
               "title": "Gradual Reform vs Sudden Barricades (1832–1884)",
               "theme_heading": "Gradual Reform vs Sudden Barricades (1832–1884)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Watching Paris burn in 1830 and 1848 taught cautious British MPs one clear lesson: not to block every change. In 1846, Parliament cooled street anger by scrapping the Corn Laws so bread prices fell.</p><p class=\"prose-p\">Step by step, the <strong>1867</strong> and <strong>1884 Reform Acts</strong> gave votes to town workers and farm hands without bloodshed. Yet every single new British voter remained male. All women stayed completely shut out.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Watching Paris burn in 1830 and 1848 taught cautious British MPs one clear lesson: not to block every change. In 1846, Parliament cooled street anger by scrapping the Corn Laws so bread prices fell.</p><p class=\"prose-p\">Step by step, the <strong>1867</strong> and <strong>1884 Reform Acts</strong> gave votes to town workers and farm hands without bloodshed. Yet every single new British voter remained male. All women stayed completely shut out.</p><p class=\"prose-p\">Where rigid European kings answered demands with silence and troops, British MPs bent just enough to stop barricades from rising. Yet over fifty years after Wollstonecraft’s 1792 book, Westminster’s careful compromise still left every woman waiting outside.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -4438,7 +4478,8 @@
                   "teacher_notes": {
                     "source_context": "Within days of Vienna’s March 1848 uprising, Austria’s powerful chancellor Prince Metternich fled the city in disguise. **Class Discussion:** Compare Metternich’s refusal to bend until 1848 with Britain’s 1832 Great Reform Act—which elite strategy survived better?",
                     "discussion_question": "Compare Metternich’s refusal to bend until 1848 with Britain’s 1832 Great Reform Act—which elite strategy survived better?"
-                  }
+                  },
+                  "studio_voice_label": "Citizens Demand Constitutional F…"
                 }
               ],
               "source": {
@@ -4461,7 +4502,7 @@
                   "discussion_question": "Compare Metternich’s refusal to bend until 1848 with Britain’s 1832 Great Reform Act—which elite strategy survived better?"
                 }
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Watching Paris burn in 1830 and 1848 taught cautious British MPs one clear lesson: not to block every change. In 1846, Parliament cooled street anger by scrapping the Corn Laws so bread prices fell.</p><p class=\"prose-p\">Step by step, the <strong>1867</strong> and <strong>1884 Reform Acts</strong> gave votes to town workers and farm hands without bloodshed. Yet every single new British voter remained male. All women stayed completely shut out.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Watching Paris burn in 1830 and 1848 taught cautious British MPs one clear lesson: not to block every change. In 1846, Parliament cooled street anger by scrapping the Corn Laws so bread prices fell.</p><p class=\"prose-p\">Step by step, the <strong>1867</strong> and <strong>1884 Reform Acts</strong> gave votes to town workers and farm hands without bloodshed. Yet every single new British voter remained male. All women stayed completely shut out.</p><p class=\"prose-p\">Where rigid European kings answered demands with silence and troops, British MPs bent just enough to stop barricades from rising. Yet over fifty years after Wollstonecraft’s 1792 book, Westminster’s careful compromise still left every woman waiting outside.</p>"
             }
           ],
           "sources": [
@@ -4483,7 +4524,8 @@
               "teacher_notes": {
                 "source_context": "Inspired by the French Revolution, British writer Mary Wollstonecraft finished her landmark book in six weeks during late 1791–1792. **Class Discussion:** Compare Source A with Olympe de Gouges in Enquiry 2: why did male reformers in both London and Paris resist these arguments?",
                 "discussion_question": "Compare Source A with Olympe de Gouges in Enquiry 2: why did male reformers in both London and Paris resist these arguments?"
-              }
+              },
+              "studio_voice_label": "Mary Wollstonecraft"
             },
             {
               "id": "l4_revolution_abroad_reform_home_src_b",
@@ -4503,7 +4545,8 @@
               "teacher_notes": {
                 "source_context": "Manchester’s Female Reform Society carried its own white silk banner onto St Peter’s Field on 16 August 1819. **Class Discussion:** Compare Bamford’s peaceful portrait with Cruikshank’s 1819 etching in Block [4.3]—what shared detail proves women were central targets?",
                 "discussion_question": "Compare Bamford’s peaceful portrait with Cruikshank’s 1819 etching in Block [4.3]—what shared detail proves women were central targets?"
-              }
+              },
+              "studio_voice_label": "Samuel Bamford on Women’s Presen…"
             },
             {
               "id": "l4_revolution_abroad_reform_home_src_c",
@@ -4523,7 +4566,8 @@
               "teacher_notes": {
                 "source_context": "Published in the Chartist newspaper Northern Star, this address helped inspire over a hundred women’s unions nationwide. **Class Discussion:** Notice the tone of Source C—were Newcastle women asking mainly for men’s Chartist vote in 1839, or building women’s own political voice too?",
                 "discussion_question": "Notice the tone of Source C—were Newcastle women asking mainly for men’s Chartist vote in 1839, or building women’s own political voice too?"
-              }
+              },
+              "studio_voice_label": "The Newcastle Female Political U…"
             },
             {
               "id": "l4_revolution_abroad_reform_home_src_d",
@@ -4543,7 +4587,8 @@
               "teacher_notes": {
                 "source_context": "Fearing Paris-style street fighting, London posted 85,000 special constables and hid troops—yet the Chartist crowd dispersed peacefully in the rain. **Class Discussion:** How could police readiness and peaceful Chartist leadership BOTH explain why Kennington did not become another Paris barricade?",
                 "discussion_question": "How could police readiness and peaceful Chartist leadership BOTH explain why Kennington did not become another Paris barricade?"
-              }
+              },
+              "studio_voice_label": "The Great Chartist Meeting on Ke…"
             },
             {
               "id": "l4_revolution_abroad_reform_home_src_e",
@@ -4563,7 +4608,8 @@
               "teacher_notes": {
                 "source_context": "Within days of Vienna’s March 1848 uprising, Austria’s powerful chancellor Prince Metternich fled the city in disguise. **Class Discussion:** Compare Metternich’s refusal to bend until 1848 with Britain’s 1832 Great Reform Act—which elite strategy survived better?",
                 "discussion_question": "Compare Metternich’s refusal to bend until 1848 with Britain’s 1832 Great Reform Act—which elite strategy survived better?"
-              }
+              },
+              "studio_voice_label": "Citizens Demand Constitutional F…"
             }
           ],
           "comprehension": [
@@ -5107,7 +5153,7 @@
               "focusClue": "Why did MPs pass the 1867 and 1884 Reform Acts slowly after 1848?",
               "para_ref": "[4.5]",
               "paraRef": "[4.5]",
-              "prose_hash": "a1b06bc4cb",
+              "prose_hash": "f0c6508d45",
               "heading": "Why did MPs pass the 1867 and 1884 Reform Acts slowly after 1848?",
               "date": "1832–1884"
             }
@@ -5177,7 +5223,7 @@
                 "desc": "Remembering 1789, 1830, and 1848, British elites gave ground step-by-step in 1867 and 1884 to male workers while refusing every bill for women.",
                 "connective": "Leaving British women completely excluded from 1867 and 1884 sparked a dedicated movement for Votes for Women.",
                 "question": "Why did MPs pass the 1867 and 1884 Reform Acts slowly after 1848?",
-                "prose_hash": "a1b06bc4cb"
+                "prose_hash": "f0c6508d45"
               }
             ]
           },
@@ -5297,7 +5343,7 @@
                 "stat": "1832 → 1884",
                 "html": "<li><strong>Safety Valve:</strong> Compromises in 1832, 1867, 1884 cooled anger.</li><li><strong>Living Standards:</strong> Repealing Corn Laws eased bread costs.</li><li><strong>Unfinished Work:</strong> All British women stayed locked out until 1918.</li>",
                 "spoken": "Britain’s Gradual Path. Safety Valve: Compromises in 1832, 1867, 1884 cooled anger. Living Standards: Repealing Corn Laws eased bread costs. Unfinished Work: All British women stayed locked out until 1918.",
-                "paired_prose_hash": "a1b06bc4cb",
+                "paired_prose_hash": "f0c6508d45",
                 "prose_hash": "a1b06bc4cb",
                 "connective": "Leaving British women completely excluded from 1867 and 1884 sparked a dedicated movement for Votes for Women.",
                 "svgConfig": {
@@ -5429,14 +5475,16 @@
               "seal": "FR",
               "tag": "WORKING WOMEN"
             }
-          ]
+          ],
+          "prologue_audio": "/audio/lessons/age_of_revolutions/l4_revolution_abroad_reform_home_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "l5_petitions_to_deeds_not_words",
           "title": "Enquiry 5: From Petitions to “Deeds, Not Words” (1866–1910)",
           "card_image": "/images/age_of_revolutions/l05_banner_womens_sunday_1908.jpg",
           "card_position": "center 25%",
-          "prologue": "From 1866 to 1897, polite committees gathered thousands of signatures, won local school and town votes, yet hit a stone wall in Westminster. In 1903, impatient Manchester women coined “Deeds, not words”—splitting Britain’s suffrage movement into two fierce tactics.",
+          "prologue": "For nearly forty years, polite women’s committees rolled giant parchment petitions into Westminster only to watch MPs block every bill. In a Manchester parlour in October 1903, frustrated campaigners chose a sharper cry: “Deeds, not words.”",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -5573,7 +5621,8 @@
                   "teacher_notes": {
                     "source_context": "Manchester botanist and educator Lydia Becker led the Women’s Suffrage Journal for twenty years and turned the cause into a national movement. **Class Discussion:** Why did calm speeches like Source A succeed locally in 1869–1870 yet take fifty more years to move Parliament?",
                     "discussion_question": "Why did calm speeches like Source A succeed locally in 1869–1870 yet take fifty more years to move Parliament?"
-                  }
+                  },
+                  "studio_voice_label": "Lydia Becker Defends Votes for W…"
                 }
               ],
               "source": {
@@ -5626,7 +5675,8 @@
                   "teacher_notes": {
                     "source_context": "Organisers even ran special railway trains bringing women from Manchester, Leeds, and Wales into London for the afternoon. **Class Discussion:** How does Source B challenge the common stereotype that Suffragettes only ever threw stones and smashed windows?",
                     "discussion_question": "How does Source B challenge the common stereotype that Suffragettes only ever threw stones and smashed windows?"
-                  }
+                  },
+                  "studio_voice_label": "Official Programme of Women’s Su…"
                 }
               ],
               "source": {
@@ -5676,7 +5726,8 @@
                   "teacher_notes": {
                     "source_context": "Millicent Fawcett’s husband Henry had backed the 1866 petition, giving her forty years of quiet experience inside Westminster politics. **Class Discussion:** Who read Parliament’s mood more accurately in 1909—Fawcett or Pankhurst? Keep this question in mind for Enquiry 6.",
                     "discussion_question": "Who read Parliament’s mood more accurately in 1909—Fawcett or Pankhurst? Keep this question in mind for Enquiry 6."
-                  }
+                  },
+                  "studio_voice_label": "Millicent Fawcett Explains Why N…"
                 }
               ],
               "source": {
@@ -5708,7 +5759,7 @@
               "act": 4,
               "title": "1908 Banners & Indian Princess Sophia Duleep Singh",
               "theme_heading": "1908 Banners & Indian Princess Sophia Duleep Singh",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Before turning to arson, the WSPU dazzled London with vast peaceful pageants. On sunny <strong>Women’s Sunday</strong> (21 June 1908), brass bands led seven coloured routes into Hyde Park. Up to half a million watched beneath purple, white, and green flags.</p><p class=\"prose-p\">Allies arrived from across the Empire too. Indian princess <strong>Sophia Duleep Singh</strong> sold papers outside Hampton Court Palace and refused taxes without votes. Blocking bailiffs at her door, she declared sharply: <strong>“No vote, no tax!”</strong></p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Before turning to arson, the WSPU dazzled London with vast peaceful pageants. On <strong>Women’s Sunday</strong>, 21 June 1908, brass bands led seven coloured routes into Hyde Park. Up to half a million watched beneath purple, white, and green flags.</p><p class=\"prose-p\">Allies arrived from across the Empire too. Indian princess <strong>Sophia Duleep Singh</strong> sold papers outside Hampton Court Palace and refused taxes without votes. Blocking bailiffs at her door, she declared sharply: <strong>“No vote, no tax!”</strong></p>",
               "isReversed": true,
               "sources": [
                 {
@@ -5729,7 +5780,8 @@
                   "teacher_notes": {
                     "source_context": "Annie Kenney started part-time work in a Lancashire cotton mill at age ten and became the WSPU’s most famous working-class organiser. **Class Discussion:** Why does Annie Kenney’s Lancashire background prove Votes for Women was never just a wealthy London ladies’ campaign?",
                     "discussion_question": "Why does Annie Kenney’s Lancashire background prove Votes for Women was never just a wealthy London ladies’ campaign?"
-                  }
+                  },
+                  "studio_voice_label": "Mill Worker Annie Kenney Describ…"
                 }
               ],
               "source": {
@@ -5752,13 +5804,13 @@
                   "discussion_question": "Why does Annie Kenney’s Lancashire background prove Votes for Women was never just a wealthy London ladies’ campaign?"
                 }
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Before turning to arson, the WSPU dazzled London with vast peaceful pageants. On sunny <strong>Women’s Sunday</strong> (21 June 1908), brass bands led seven coloured routes into Hyde Park. Up to half a million watched beneath purple, white, and green flags.</p><p class=\"prose-p\">Allies arrived from across the Empire too. Indian princess <strong>Sophia Duleep Singh</strong> sold papers outside Hampton Court Palace and refused taxes without votes. Blocking bailiffs at her door, she declared sharply: <strong>“No vote, no tax!”</strong></p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Before turning to arson, the WSPU dazzled London with vast peaceful pageants. On <strong>Women’s Sunday</strong>, 21 June 1908, brass bands led seven coloured routes into Hyde Park. Up to half a million watched beneath purple, white, and green flags.</p><p class=\"prose-p\">Allies arrived from across the Empire too. Indian princess <strong>Sophia Duleep Singh</strong> sold papers outside Hampton Court Palace and refused taxes without votes. Blocking bailiffs at her door, she declared sharply: <strong>“No vote, no tax!”</strong></p>"
             },
             {
               "act": 5,
               "title": "Broken Promises & Black Friday (1910)",
               "theme_heading": "Broken Promises & Black Friday (1910)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Suffragettes paused protests through 1910, hoping cross-party MPs would pass a compromise <strong>Conciliation Bill</strong>. Instead, Prime Minister <strong>Herbert Asquith</strong> dropped the bill and called an election, crushing hopes in one afternoon.</p><p class=\"prose-p\">On <strong>18 November 1910</strong>, three hundred angry women marched to Parliament on <strong>Black Friday</strong>. Police and hostile men battered marchers for six brutal hours. Trust snapped that night, driving militants to attack property next.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Suffragettes paused protests through 1910, hoping cross-party MPs would pass a compromise <strong>Conciliation Bill</strong>. Instead, Prime Minister <strong>Herbert Asquith</strong> dropped the bill and called an election, crushing hopes in one afternoon.</p><p class=\"prose-p\">On <strong>18 November 1910</strong>, three hundred angry women marched to Parliament on <strong>Black Friday</strong>. Police and hostile men battered marchers for six brutal hours. Trust snapped that night, driving militants to attack property next.</p><p class=\"prose-p\">Forty years of unanswered petitions had already split lawful Suffragists from impatient Suffragettes. Now, after Asquith’s broken promise and Black Friday’s police blows, militants turned toward smashed windows, prison fasts, and fiercer clashes ahead.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -5779,7 +5831,8 @@
                   "teacher_notes": {
                     "source_context": "Daughter of the deposed Maharaja of Lahore, Duleep Singh was also photographed selling Suffragette papers outside Hampton Court Palace. **Class Discussion:** How does hearing Duleep Singh alongside Annie Kenney and Millicent Fawcett widen our picture of the 1900s suffrage movement?",
                     "discussion_question": "How does hearing Duleep Singh alongside Annie Kenney and Millicent Fawcett widen our picture of the 1900s suffrage movement?"
-                  }
+                  },
+                  "studio_voice_label": "Princess Sophia Duleep Singh Con…"
                 }
               ],
               "source": {
@@ -5805,7 +5858,7 @@
               "image": "/images/age_of_revolutions/l05_b5_black_friday_1910.jpg",
               "image_alt": "Newspaper photograph from 18 November 1910 showing policemen grabbing suffragette Ada Wright on the ground outside Parliament",
               "caption": "Police officers overpowering suffragette Ada Wright outside Parliament on Black Friday, 18 November 1910 (Daily Mirror / Wikimedia Commons, Public Domain).",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Suffragettes paused protests through 1910, hoping cross-party MPs would pass a compromise <strong>Conciliation Bill</strong>. Instead, Prime Minister <strong>Herbert Asquith</strong> dropped the bill and called an election, crushing hopes in one afternoon.</p><p class=\"prose-p\">On <strong>18 November 1910</strong>, three hundred angry women marched to Parliament on <strong>Black Friday</strong>. Police and hostile men battered marchers for six brutal hours. Trust snapped that night, driving militants to attack property next.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Suffragettes paused protests through 1910, hoping cross-party MPs would pass a compromise <strong>Conciliation Bill</strong>. Instead, Prime Minister <strong>Herbert Asquith</strong> dropped the bill and called an election, crushing hopes in one afternoon.</p><p class=\"prose-p\">On <strong>18 November 1910</strong>, three hundred angry women marched to Parliament on <strong>Black Friday</strong>. Police and hostile men battered marchers for six brutal hours. Trust snapped that night, driving militants to attack property next.</p><p class=\"prose-p\">Forty years of unanswered petitions had already split lawful Suffragists from impatient Suffragettes. Now, after Asquith’s broken promise and Black Friday’s police blows, militants turned toward smashed windows, prison fasts, and fiercer clashes ahead.</p>"
             }
           ],
           "sources": [
@@ -5827,7 +5880,8 @@
               "teacher_notes": {
                 "source_context": "Manchester botanist and educator Lydia Becker led the Women’s Suffrage Journal for twenty years and turned the cause into a national movement. **Class Discussion:** Why did calm speeches like Source A succeed locally in 1869–1870 yet take fifty more years to move Parliament?",
                 "discussion_question": "Why did calm speeches like Source A succeed locally in 1869–1870 yet take fifty more years to move Parliament?"
-              }
+              },
+              "studio_voice_label": "Lydia Becker Defends Votes for W…"
             },
             {
               "id": "l5_petitions_to_deeds_not_words_src_b",
@@ -5847,7 +5901,8 @@
               "teacher_notes": {
                 "source_context": "Organisers even ran special railway trains bringing women from Manchester, Leeds, and Wales into London for the afternoon. **Class Discussion:** How does Source B challenge the common stereotype that Suffragettes only ever threw stones and smashed windows?",
                 "discussion_question": "How does Source B challenge the common stereotype that Suffragettes only ever threw stones and smashed windows?"
-              }
+              },
+              "studio_voice_label": "Official Programme of Women’s Su…"
             },
             {
               "id": "l5_petitions_to_deeds_not_words_src_c",
@@ -5867,7 +5922,8 @@
               "teacher_notes": {
                 "source_context": "Millicent Fawcett’s husband Henry had backed the 1866 petition, giving her forty years of quiet experience inside Westminster politics. **Class Discussion:** Who read Parliament’s mood more accurately in 1909—Fawcett or Pankhurst? Keep this question in mind for Enquiry 6.",
                 "discussion_question": "Who read Parliament’s mood more accurately in 1909—Fawcett or Pankhurst? Keep this question in mind for Enquiry 6."
-              }
+              },
+              "studio_voice_label": "Millicent Fawcett Explains Why N…"
             },
             {
               "id": "l5_petitions_to_deeds_not_words_src_d",
@@ -5887,7 +5943,8 @@
               "teacher_notes": {
                 "source_context": "Annie Kenney started part-time work in a Lancashire cotton mill at age ten and became the WSPU’s most famous working-class organiser. **Class Discussion:** Why does Annie Kenney’s Lancashire background prove Votes for Women was never just a wealthy London ladies’ campaign?",
                 "discussion_question": "Why does Annie Kenney’s Lancashire background prove Votes for Women was never just a wealthy London ladies’ campaign?"
-              }
+              },
+              "studio_voice_label": "Mill Worker Annie Kenney Describ…"
             },
             {
               "id": "l5_petitions_to_deeds_not_words_src_e",
@@ -5907,7 +5964,8 @@
               "teacher_notes": {
                 "source_context": "Daughter of the deposed Maharaja of Lahore, Duleep Singh was also photographed selling Suffragette papers outside Hampton Court Palace. **Class Discussion:** How does hearing Duleep Singh alongside Annie Kenney and Millicent Fawcett widen our picture of the 1900s suffrage movement?",
                 "discussion_question": "How does hearing Duleep Singh alongside Annie Kenney and Millicent Fawcett widen our picture of the 1900s suffrage movement?"
-              }
+              },
+              "studio_voice_label": "Princess Sophia Duleep Singh Con…"
             }
           ],
           "comprehension": [
@@ -6438,7 +6496,7 @@
               "focusClue": "How did 1908 Women’s Sunday and Sophia Duleep Singh widen support?",
               "para_ref": "[5.4]",
               "paraRef": "[5.4]",
-              "prose_hash": "33475c3b0e",
+              "prose_hash": "7bcd30eacc",
               "heading": "How did 1908 Women’s Sunday and Sophia Duleep Singh widen support?",
               "date": "1908–1909"
             },
@@ -6451,7 +6509,7 @@
               "focusClue": "Why did Black Friday and the failed 1910 Conciliation Bill end trust?",
               "para_ref": "[5.5]",
               "paraRef": "[5.5]",
-              "prose_hash": "d4e701256a",
+              "prose_hash": "11e48a9209",
               "heading": "Why did Black Friday and the failed 1910 Conciliation Bill end trust?",
               "date": "18 Nov 1910"
             }
@@ -6508,7 +6566,7 @@
                 "desc": "On Women’s Sunday (June 1908), up to 500,000 rallied in Hyde Park behind purple, white, and green banners, while Indian princess Sophia Duleep Singh sold papers and resisted taxes.",
                 "connective": "Yet Prime Minister Asquith kept blocking bills—leading directly to violent clashes by 1910.",
                 "question": "How did 1908 Women’s Sunday and Sophia Duleep Singh widen support?",
-                "prose_hash": "33475c3b0e"
+                "prose_hash": "7bcd30eacc"
               },
               {
                 "step": 5,
@@ -6521,7 +6579,7 @@
                 "desc": "When Prime Minister Asquith shelved the 1910 Conciliation Bill, 300 women marching on Parliament on 18 November met six hours of police and crowd brutality, pushing militants toward direct destruction.",
                 "connective": "After Black Friday, suffragettes vowed never again to offer only their bodies to police batons.",
                 "question": "Why did Black Friday and the failed 1910 Conciliation Bill end trust?",
-                "prose_hash": "d4e701256a"
+                "prose_hash": "11e48a9209"
               }
             ]
           },
@@ -6621,7 +6679,7 @@
                 "stat": "500k Hyde Park",
                 "html": "<li><strong>Purple, White, Green:</strong> Dignity, purity, and hope banners.</li><li><strong>Sophia Duleep Singh:</strong> Indian princess who refused tax without vote.</li><li><strong>Mass Turnout:</strong> Up to 500,000 gathered in Hyde Park in 1908.</li>",
                 "spoken": "Women’s Sunday & Duleep Singh. Purple, White, Green: Dignity, purity, and hope banners. Sophia Duleep Singh: Indian princess who refused tax without vote. Mass Turnout: Up to 500,000 gathered in Hyde Park in 1908.",
-                "paired_prose_hash": "33475c3b0e",
+                "paired_prose_hash": "7bcd30eacc",
                 "prose_hash": "33475c3b0e",
                 "connective": "Yet Prime Minister Asquith kept blocking bills—leading directly to violent clashes by 1910.",
                 "svgConfig": {
@@ -6641,7 +6699,7 @@
                 "stat": "18 Nov 1910",
                 "html": "<li><strong>1910 Truce Broken:</strong> Asquith dropped the Conciliation Bill.</li><li><strong>Black Friday:</strong> 6 hours of brutal street assaults on marchers.</li><li><strong>Turning Point:</strong> Pushed WSPU militants toward window-smashing and arson.</li>",
                 "spoken": "Black Friday (1910). 1910 Truce Broken: Asquith dropped the Conciliation Bill. Black Friday: 6 hours of brutal street assaults on marchers. Turning Point: Pushed WSPU militants toward window-smashing and arson.",
-                "paired_prose_hash": "d4e701256a",
+                "paired_prose_hash": "11e48a9209",
                 "prose_hash": "d4e701256a",
                 "connective": "After Black Friday, suffragettes vowed never again to offer only their bodies to police batons.",
                 "svgConfig": {
@@ -6813,14 +6871,16 @@
               "seal": "SD",
               "tag": "TAX RESISTANCE"
             }
-          ]
+          ],
+          "prologue_audio": "/audio/lessons/age_of_revolutions/l5_petitions_to_deeds_not_words_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "l6_militancy_martyrdom_backlash",
           "title": "Enquiry 6: Militancy, Martyrdom & Backlash (1909–1914)",
           "card_image": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
           "card_position": "center 25%",
-          "prologue": "Between 1909 and 1914, Suffragettes boycotted the census, smashed shop windows, chained railings, and endured brutal force-feeding. Ministers passed the harsh Cat and Mouse Act, while Emily Wilding Davison’s death at the 1913 Derby split public sympathy right down the middle.",
+          "prologue": "By 1912, Suffragettes were hiding hammers in fur muffs, smashing West End glass, and starving behind Holloway’s iron doors. As force-feeding shocked voters and arson angered MPs, Britain divided fiercely over whether militancy helped or harmed the cause.",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -6957,7 +7017,8 @@
                   "teacher_notes": {
                     "source_context": "Sister of the Earl of Lytton, Constance cut her hair and wore cheap spectacles in Liverpool in January 1910 to test whether working women faced rougher treatment. **Class Discussion:** Why did a noblewoman’s testimony about prison tubes shock polite Edwardian readers more than earlier working-class warnings?",
                     "discussion_question": "Why did a noblewoman’s testimony about prison tubes shock polite Edwardian readers more than earlier working-class warnings?"
-                  }
+                  },
+                  "studio_voice_label": "Lady Constance Lytton on Disguis…"
                 }
               ],
               "source": {
@@ -7010,7 +7071,8 @@
                   "teacher_notes": {
                     "source_context": "Modern slow-motion frame checks of the 1913 Pathé film show Davison reaching upward with a folded WSPU banner toward Anmer’s bridle just before impact. **Class Discussion:** Why did journalists call her a martyr within hours while jury verdicts and modern historians read the exact same clues differently?",
                     "discussion_question": "Why did journalists call her a martyr within hours while jury verdicts and modern historians read the exact same clues differently?"
-                  }
+                  },
+                  "studio_voice_label": "Emily Wilding Davison on the Eps…"
                 }
               ],
               "source": {
@@ -7039,7 +7101,7 @@
               "act": 3,
               "title": "The 1913 Cat and Mouse Act (1913)",
               "theme_heading": "The 1913 Cat and Mouse Act (1913)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fearing deaths in jail would make martyrs, MPs passed the April 1913 <strong>Cat and Mouse Act</strong>. Weakened prisoners went home temporarily on licence just long enough to eat, wash, and walk again.</p><p class=\"prose-p\">Once strong enough, waiting police seized her again to finish jail terms. Clever WSPU posters showed a fierce black cat gripping a limp woman in bloody jaws. Public pity swung sharply against Liberal ministers.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fearing deaths in jail would make martyrs, MPs passed the April 1913 <strong>Cat and Mouse Act</strong>. Weakened prisoners went home temporarily on licence just long enough to eat, wash, and walk again.</p><p class=\"prose-p\">Once strong enough, waiting police seized them again to finish jail terms. Clever WSPU posters showed a fierce black cat gripping a limp woman in bloody jaws. Public pity swung sharply against Liberal ministers.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -7060,7 +7122,8 @@
                   "teacher_notes": {
                     "source_context": "Small five-foot martial arts teacher Edith Garrud secretly trained Emmeline Pankhurst’s thirty-woman “Bodyguard” armed with hidden Indian clubs. **Class Discussion:** How could a cartoon meant to laugh at Suffragettes also make the WSPU look clever and fearless?",
                     "discussion_question": "How could a cartoon meant to laugh at Suffragettes also make the WSPU look clever and fearless?"
-                  }
+                  },
+                  "studio_voice_label": "Punch Jokes About Edith Garrud’s…"
                 }
               ],
               "source": {
@@ -7086,7 +7149,7 @@
               "image": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
               "image_alt": "1914 WSPU poster showing an enraged black Liberal cat holding a bruised suffragette in its jaws",
               "caption": "WSPU poster, The Cat and Mouse Act Passed by the Liberal Government (1914, Museum of London / Wikimedia Commons, Public Domain).",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fearing deaths in jail would make martyrs, MPs passed the April 1913 <strong>Cat and Mouse Act</strong>. Weakened prisoners went home temporarily on licence just long enough to eat, wash, and walk again.</p><p class=\"prose-p\">Once strong enough, waiting police seized her again to finish jail terms. Clever WSPU posters showed a fierce black cat gripping a limp woman in bloody jaws. Public pity swung sharply against Liberal ministers.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fearing deaths in jail would make martyrs, MPs passed the April 1913 <strong>Cat and Mouse Act</strong>. Weakened prisoners went home temporarily on licence just long enough to eat, wash, and walk again.</p><p class=\"prose-p\">Once strong enough, waiting police seized them again to finish jail terms. Clever WSPU posters showed a fierce black cat gripping a limp woman in bloody jaws. Public pity swung sharply against Liberal ministers.</p>"
             },
             {
               "act": 4,
@@ -7113,7 +7176,8 @@
                   "teacher_notes": {
                     "source_context": "Backed by prominent MPs and even several wealthy conservative women writers like Mrs Humphry Ward, the Anti-Suffrage League ran rival branches nationwide. **Class Discussion:** Why did anti-suffragists fear female voters even more after WSPU arson and window-smashing ramped up in 1912?",
                     "discussion_question": "Why did anti-suffragists fear female voters even more after WSPU arson and window-smashing ramped up in 1912?"
-                  }
+                  },
+                  "studio_voice_label": "National League for Opposing Wom…"
                 }
               ],
               "source": {
@@ -7145,7 +7209,7 @@
               "act": 5,
               "title": "Did Militancy Help or Spark Deadly Backlash? (1912–1914)",
               "theme_heading": "Did Militancy Help or Spark Deadly Backlash? (1912–1914)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By hot July 1914, militancy left Britain torn down the middle. Many voters felt disgust at police blows on Black Friday, force-feeding tubes, and frail women hunted day and night under Cat and Mouse chases.</p><p class=\"prose-p\">Yet arson and slashed museum paintings angered swing MPs into voting down bills in 1912 and 1913. Loud <strong>Anti-Suffrage</strong> posters smeared militants as wild wreckers. When world war began in August 1914, women still held zero national votes.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By hot July 1914, militancy left Britain torn down the middle. Many voters felt disgust at police blows on Black Friday, force-feeding tubes, and frail women hunted day and night under Cat and Mouse chases.</p><p class=\"prose-p\">Yet arson and slashed museum paintings angered swing MPs into voting down bills in 1912 and 1913. Loud <strong>Anti-Suffrage</strong> posters smeared militants as wild wreckers. When world war began in August 1914, women still held zero national votes.</p><p class=\"prose-p\">Militancy had kept votes for women on every British front page, forcing uneasy respect for women’s grit. Yet it had also handed MPs a ready excuse to vote No, leaving Britain locked in stalemate on the eve of war.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -7166,7 +7230,8 @@
                   "teacher_notes": {
                     "source_context": "Every major Conciliation or Suffrage Bill brought before the Commons between 1911 and 1913 suffered defeat once arson escalated. **Class Discussion:** Were MPs genuinely disgusted by arson—or simply using militancy as a convenient excuse to delay change?",
                     "discussion_question": "Were MPs genuinely disgusted by arson—or simply using militancy as a convenient excuse to delay change?"
-                  }
+                  },
+                  "studio_voice_label": "MPs Debate the Cat and Mouse Bil…"
                 }
               ],
               "source": {
@@ -7189,7 +7254,7 @@
                   "discussion_question": "Were MPs genuinely disgusted by arson—or simply using militancy as a convenient excuse to delay change?"
                 }
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By hot July 1914, militancy left Britain torn down the middle. Many voters felt disgust at police blows on Black Friday, force-feeding tubes, and frail women hunted day and night under Cat and Mouse chases.</p><p class=\"prose-p\">Yet arson and slashed museum paintings angered swing MPs into voting down bills in 1912 and 1913. Loud <strong>Anti-Suffrage</strong> posters smeared militants as wild wreckers. When world war began in August 1914, women still held zero national votes.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By hot July 1914, militancy left Britain torn down the middle. Many voters felt disgust at police blows on Black Friday, force-feeding tubes, and frail women hunted day and night under Cat and Mouse chases.</p><p class=\"prose-p\">Yet arson and slashed museum paintings angered swing MPs into voting down bills in 1912 and 1913. Loud <strong>Anti-Suffrage</strong> posters smeared militants as wild wreckers. When world war began in August 1914, women still held zero national votes.</p><p class=\"prose-p\">Militancy had kept votes for women on every British front page, forcing uneasy respect for women’s grit. Yet it had also handed MPs a ready excuse to vote No, leaving Britain locked in stalemate on the eve of war.</p>"
             }
           ],
           "sources": [
@@ -7211,7 +7276,8 @@
               "teacher_notes": {
                 "source_context": "Sister of the Earl of Lytton, Constance cut her hair and wore cheap spectacles in Liverpool in January 1910 to test whether working women faced rougher treatment. **Class Discussion:** Why did a noblewoman’s testimony about prison tubes shock polite Edwardian readers more than earlier working-class warnings?",
                 "discussion_question": "Why did a noblewoman’s testimony about prison tubes shock polite Edwardian readers more than earlier working-class warnings?"
-              }
+              },
+              "studio_voice_label": "Lady Constance Lytton on Disguis…"
             },
             {
               "id": "l6_militancy_martyrdom_backlash_src_b",
@@ -7231,7 +7297,8 @@
               "teacher_notes": {
                 "source_context": "Modern slow-motion frame checks of the 1913 Pathé film show Davison reaching upward with a folded WSPU banner toward Anmer’s bridle just before impact. **Class Discussion:** Why did journalists call her a martyr within hours while jury verdicts and modern historians read the exact same clues differently?",
                 "discussion_question": "Why did journalists call her a martyr within hours while jury verdicts and modern historians read the exact same clues differently?"
-              }
+              },
+              "studio_voice_label": "Emily Wilding Davison on the Eps…"
             },
             {
               "id": "l6_militancy_martyrdom_backlash_src_c",
@@ -7251,7 +7318,8 @@
               "teacher_notes": {
                 "source_context": "Small five-foot martial arts teacher Edith Garrud secretly trained Emmeline Pankhurst’s thirty-woman “Bodyguard” armed with hidden Indian clubs. **Class Discussion:** How could a cartoon meant to laugh at Suffragettes also make the WSPU look clever and fearless?",
                 "discussion_question": "How could a cartoon meant to laugh at Suffragettes also make the WSPU look clever and fearless?"
-              }
+              },
+              "studio_voice_label": "Punch Jokes About Edith Garrud’s…"
             },
             {
               "id": "l6_militancy_martyrdom_backlash_src_d",
@@ -7271,7 +7339,8 @@
               "teacher_notes": {
                 "source_context": "Backed by prominent MPs and even several wealthy conservative women writers like Mrs Humphry Ward, the Anti-Suffrage League ran rival branches nationwide. **Class Discussion:** Why did anti-suffragists fear female voters even more after WSPU arson and window-smashing ramped up in 1912?",
                 "discussion_question": "Why did anti-suffragists fear female voters even more after WSPU arson and window-smashing ramped up in 1912?"
-              }
+              },
+              "studio_voice_label": "National League for Opposing Wom…"
             },
             {
               "id": "l6_militancy_martyrdom_backlash_src_e",
@@ -7291,7 +7360,8 @@
               "teacher_notes": {
                 "source_context": "Every major Conciliation or Suffrage Bill brought before the Commons between 1911 and 1913 suffered defeat once arson escalated. **Class Discussion:** Were MPs genuinely disgusted by arson—or simply using militancy as a convenient excuse to delay change?",
                 "discussion_question": "Were MPs genuinely disgusted by arson—or simply using militancy as a convenient excuse to delay change?"
-              }
+              },
+              "studio_voice_label": "MPs Debate the Cat and Mouse Bil…"
             }
           ],
           "comprehension": [
@@ -7814,7 +7884,7 @@
               "focusClue": "How did the 1913 Cat and Mouse Act work—and backfire on ministers?",
               "para_ref": "[6.3]",
               "paraRef": "[6.3]",
-              "prose_hash": "55bc410033",
+              "prose_hash": "256f4184c4",
               "heading": "How did the 1913 Cat and Mouse Act work—and backfire on ministers?",
               "date": "April 1913"
             },
@@ -7840,7 +7910,7 @@
               "focusClue": "Did militancy help or trigger backlash before August 1914?",
               "para_ref": "[6.5]",
               "paraRef": "[6.5]",
-              "prose_hash": "4a5350269d",
+              "prose_hash": "1a781d29af",
               "heading": "Did militancy help or trigger backlash before August 1914?",
               "date": "1912–1914"
             }
@@ -7884,7 +7954,7 @@
                 "desc": "Passed in April 1913, the Prisoners’ Temporary Discharge Act freed starving women to recover at home before rearresting them, yet WSPU posters used the cruelty to win sympathy.",
                 "connective": "Less than two months later, one dramatic afternoon at Epsom Downs stunned the entire country.",
                 "question": "How did the 1913 Cat and Mouse Act work—and backfire on ministers?",
-                "prose_hash": "55bc410033"
+                "prose_hash": "256f4184c4"
               },
               {
                 "step": 4,
@@ -7910,7 +7980,7 @@
                 "desc": "While militancy kept women’s votes in daily headlines, arson attacks disgusted swing MPs and boosted the Anti-Suffrage League—leaving women without a single vote when war erupted in 1914.",
                 "connective": "Then in August 1914, sudden European war changed Britain’s entire political landscape overnight.",
                 "question": "Did militancy help or trigger backlash before August 1914?",
-                "prose_hash": "4a5350269d"
+                "prose_hash": "1a781d29af"
               }
             ]
           },
@@ -7989,7 +8059,7 @@
                 "stat": "April 1913 Act",
                 "html": "<li><strong>Temporary Release:</strong> Starving women sent home until stronger.</li><li><strong>Endless Trap:</strong> Re-arrested as soon as health returned.</li><li><strong>Propaganda Coup:</strong> Famous cat poster won sympathy across Britain.</li>",
                 "spoken": "Cat and Mouse Act (1913). Temporary Release: Starving women sent home until stronger. Endless Trap: Re-arrested as soon as health returned. Propaganda Coup: Famous cat poster won sympathy across Britain.",
-                "paired_prose_hash": "55bc410033",
+                "paired_prose_hash": "256f4184c4",
                 "prose_hash": "55bc410033",
                 "connective": "Less than two months later, one dramatic afternoon at Epsom Downs stunned the entire country.",
                 "svgConfig": {
@@ -8030,7 +8100,7 @@
                 "stat": "1914 Deadlock",
                 "html": "<li><strong>Helped Argument:</strong> Forced headlines and proved fierce grit.</li><li><strong>Harmed Argument:</strong> Gave undecided MPs excuses to vote No.</li><li><strong>1914 Verdict:</strong> Still zero national votes when war began.</li>",
                 "spoken": "Backlash & The 1914 Impasse. Helped Argument: Forced headlines and proved fierce grit. Harmed Argument: Gave undecided MPs excuses to vote No. 1914 Verdict: Still zero national votes when war began.",
-                "paired_prose_hash": "4a5350269d",
+                "paired_prose_hash": "1a781d29af",
                 "prose_hash": "4a5350269d",
                 "connective": "Then in August 1914, sudden European war changed Britain’s entire political landscape overnight.",
                 "svgConfig": {
@@ -8170,14 +8240,16 @@
               "seal": "EG",
               "tag": "BODYGUARD"
             }
-          ]
+          ],
+          "prologue_audio": "/audio/lessons/age_of_revolutions/l6_militancy_martyrdom_backlash_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "l7_war_1918_and_equal_vote",
           "title": "Enquiry 7: War, 1918 & the Ten-Year Wait (1914–1928)",
           "card_image": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
           "card_position": "center 25%",
-          "prologue": "When war broke out in August 1914, militants halted protests while millions of women built shells and ran buses. In 1918 Parliament granted votes—but only to women over thirty, forcing another ten-year struggle until full equality in 1928.",
+          "prologue": "When war arrived in August 1914, Suffragette prisoners walked free while nearly a million women stepped onto buses, farms, and shell floors. Yet victory in 1918 stopped at age thirty, launching one last ten-year campaign for equal votes.",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -8314,7 +8386,8 @@
                   "teacher_notes": {
                     "source_context": "Over 400 British munitions workers died in factory explosions or from toxic chemical poisoning between 1914 and 1918. **Class Discussion:** How does knowing Canary Girls earned half wages challenge the simple claim that 1918 was purely a \"reward\"?",
                     "discussion_question": "How does knowing Canary Girls earned half wages challenge the simple claim that 1918 was purely a \"reward\"?"
-                  }
+                  },
+                  "studio_voice_label": "Munitions Worker Caroline Webb o…"
                 }
               ],
               "source": {
@@ -8367,7 +8440,8 @@
                   "teacher_notes": {
                     "source_context": "Prime Minister Lloyd George and former opponent Herbert Asquith both publicly cited women’s wartime contribution to justify switching sides gracefully in 1917. **Class Discussion:** Why was praising women’s war service a polite, face-saving reason for former anti-suffrage MPs who didn’t want to admit Suffragette pressure worked?",
                     "discussion_question": "Why was praising women’s war service a polite, face-saving reason for former anti-suffrage MPs who didn’t want to admit Suffragette pressure worked?"
-                  }
+                  },
+                  "studio_voice_label": "Millicent Fawcett Welcomes the 1…"
                 }
               ],
               "source": {
@@ -8396,7 +8470,7 @@
               "act": 3,
               "title": "The 1918 Representation of the People Act (Feb 1918)",
               "theme_heading": "The 1918 Representation of the People Act (Feb 1918)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> Ink dried on the <strong>Representation of the People Act</strong> on <strong>6 February 1918</strong>, wiping out the 1832 male-only lock at last. Overnight, around <strong>8.4 million British women</strong> won parliamentary votes at last.</p><p class=\"prose-p\">Yet deep unfairness stayed inside that law. All men could vote at twenty-one, or nineteen if soldiers. Women had to be <strong>aged thirty</strong> with property links—cruelly shutting out the young twenty-something “Canary Girls” who made war shells.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> Ink dried on the <strong>Representation of the People Act</strong> on <strong>6 February 1918</strong>, breaking the 1832 male-only lock. Overnight, around <strong>8.4 million British women</strong> won parliamentary votes at last.</p><p class=\"prose-p\">Yet deep unfairness stayed inside that law. All men could vote at twenty-one, or nineteen if soldiers. Women had to be <strong>aged thirty</strong> with property links—cruelly shutting out the young twenty-something “Canary Girls” who made war shells.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -8417,7 +8491,8 @@
                   "teacher_notes": {
                     "source_context": "Running the Women’s Dreadnought newspaper from Bow in East London, Sylvia kept working-class votes alive throughout 1914–1928. **Class Discussion:** Who did the 1918 Act include—and why does hearing Sylvia’s voice explain the extra ten-year wait until 1928?",
                     "discussion_question": "Who did the 1918 Act include—and why does hearing Sylvia’s voice explain the extra ten-year wait until 1928?"
-                  }
+                  },
+                  "studio_voice_label": "Sylvia Pankhurst Organising Work…"
                 }
               ],
               "source": {
@@ -8443,7 +8518,7 @@
               "image": "/images/age_of_revolutions/l07_b3_act_1918_document.jpg",
               "image_alt": "First printed page of the Representation of the People Act 1918 in the UK Parliamentary Archives",
               "caption": "Title page of the Representation of the People Act, 6 February 1918 (Parliamentary Archives / Open Government Licence).",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> Ink dried on the <strong>Representation of the People Act</strong> on <strong>6 February 1918</strong>, wiping out the 1832 male-only lock at last. Overnight, around <strong>8.4 million British women</strong> won parliamentary votes at last.</p><p class=\"prose-p\">Yet deep unfairness stayed inside that law. All men could vote at twenty-one, or nineteen if soldiers. Women had to be <strong>aged thirty</strong> with property links—cruelly shutting out the young twenty-something “Canary Girls” who made war shells.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.3]</span> Ink dried on the <strong>Representation of the People Act</strong> on <strong>6 February 1918</strong>, breaking the 1832 male-only lock. Overnight, around <strong>8.4 million British women</strong> won parliamentary votes at last.</p><p class=\"prose-p\">Yet deep unfairness stayed inside that law. All men could vote at twenty-one, or nineteen if soldiers. Women had to be <strong>aged thirty</strong> with property links—cruelly shutting out the young twenty-something “Canary Girls” who made war shells.</p>"
             },
             {
               "act": 4,
@@ -8470,7 +8545,8 @@
                   "teacher_notes": {
                     "source_context": "Parliament deliberately excluded unmarried working women aged 21–29 until worries about a “flapper vote” subsided in the late 1920s. **Class Discussion:** Compare Source D against Block [7.1]: why was locking out young 20-something women in 1918 such a sharp blow to former munitions workers?",
                     "discussion_question": "Compare Source D against Block [7.1]: why was locking out young 20-something women in 1918 such a sharp blow to former munitions workers?"
-                  }
+                  },
+                  "studio_voice_label": "Why Parliament Set Women’s Age a…"
                 }
               ],
               "source": {
@@ -8502,7 +8578,7 @@
               "act": 5,
               "title": "1928: The Equal Franchise Act Completes the Journey (1928)",
               "theme_heading": "1928: The Equal Franchise Act Completes the Journey (1928)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, Prime Minister <strong>Stanley Baldwin</strong> finally signed the <strong>Equal Franchise Act</strong> into law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, Prime Minister <strong>Stanley Baldwin</strong> finally signed the <strong>Equal Franchise Act</strong> into law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p><p class=\"prose-p\">War needs and fear of unrest unlocked partial votes in 1918, yet ten steady years finally broke the age-thirty bar. Almost a century after 1832 shut women out, every adult citizen could now vote on equal terms.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -8523,7 +8599,8 @@
                   "teacher_notes": {
                     "source_context": "In May 1929, British women aged 21–29 voted in a general election for the very first time—sometimes called the \"Flapper Election\". **Class Discussion:** Once women could vote equally at twenty-one in 1928, was equality in workplaces and Parliament finished—or just beginning?",
                     "discussion_question": "Once women could vote equally at twenty-one in 1928, was equality in workplaces and Parliament finished—or just beginning?"
-                  }
+                  },
+                  "studio_voice_label": "Reacting to the Equal Franchise…"
                 }
               ],
               "source": {
@@ -8549,7 +8626,7 @@
               "image": "/images/age_of_revolutions/l07_b5_equal_franchise_postcard_1928.jpg",
               "image_alt": "Suffrage illustration showing a woman reaching the summit inscribed Votes for Women and 1928 Victory",
               "caption": "Equal Franchise victory postcard celebrating Votes for Women achieved on equal terms with men in 1928 (LSE Women’s Library / Wikimedia Commons, Public Domain).",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, Prime Minister <strong>Stanley Baldwin</strong> finally signed the <strong>Equal Franchise Act</strong> into law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, Prime Minister <strong>Stanley Baldwin</strong> finally signed the <strong>Equal Franchise Act</strong> into law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p><p class=\"prose-p\">War needs and fear of unrest unlocked partial votes in 1918, yet ten steady years finally broke the age-thirty bar. Almost a century after 1832 shut women out, every adult citizen could now vote on equal terms.</p>"
             }
           ],
           "sources": [
@@ -8571,7 +8648,8 @@
               "teacher_notes": {
                 "source_context": "Over 400 British munitions workers died in factory explosions or from toxic chemical poisoning between 1914 and 1918. **Class Discussion:** How does knowing Canary Girls earned half wages challenge the simple claim that 1918 was purely a \"reward\"?",
                 "discussion_question": "How does knowing Canary Girls earned half wages challenge the simple claim that 1918 was purely a \"reward\"?"
-              }
+              },
+              "studio_voice_label": "Munitions Worker Caroline Webb o…"
             },
             {
               "id": "l7_war_1918_and_equal_vote_src_b",
@@ -8591,7 +8669,8 @@
               "teacher_notes": {
                 "source_context": "Prime Minister Lloyd George and former opponent Herbert Asquith both publicly cited women’s wartime contribution to justify switching sides gracefully in 1917. **Class Discussion:** Why was praising women’s war service a polite, face-saving reason for former anti-suffrage MPs who didn’t want to admit Suffragette pressure worked?",
                 "discussion_question": "Why was praising women’s war service a polite, face-saving reason for former anti-suffrage MPs who didn’t want to admit Suffragette pressure worked?"
-              }
+              },
+              "studio_voice_label": "Millicent Fawcett Welcomes the 1…"
             },
             {
               "id": "l7_war_1918_and_equal_vote_src_c",
@@ -8611,7 +8690,8 @@
               "teacher_notes": {
                 "source_context": "Running the Women’s Dreadnought newspaper from Bow in East London, Sylvia kept working-class votes alive throughout 1914–1928. **Class Discussion:** Who did the 1918 Act include—and why does hearing Sylvia’s voice explain the extra ten-year wait until 1928?",
                 "discussion_question": "Who did the 1918 Act include—and why does hearing Sylvia’s voice explain the extra ten-year wait until 1928?"
-              }
+              },
+              "studio_voice_label": "Sylvia Pankhurst Organising Work…"
             },
             {
               "id": "l7_war_1918_and_equal_vote_src_d",
@@ -8631,7 +8711,8 @@
               "teacher_notes": {
                 "source_context": "Parliament deliberately excluded unmarried working women aged 21–29 until worries about a “flapper vote” subsided in the late 1920s. **Class Discussion:** Compare Source D against Block [7.1]: why was locking out young 20-something women in 1918 such a sharp blow to former munitions workers?",
                 "discussion_question": "Compare Source D against Block [7.1]: why was locking out young 20-something women in 1918 such a sharp blow to former munitions workers?"
-              }
+              },
+              "studio_voice_label": "Why Parliament Set Women’s Age a…"
             },
             {
               "id": "l7_war_1918_and_equal_vote_src_e",
@@ -8651,7 +8732,8 @@
               "teacher_notes": {
                 "source_context": "In May 1929, British women aged 21–29 voted in a general election for the very first time—sometimes called the \"Flapper Election\". **Class Discussion:** Once women could vote equally at twenty-one in 1928, was equality in workplaces and Parliament finished—or just beginning?",
                 "discussion_question": "Once women could vote equally at twenty-one in 1928, was equality in workplaces and Parliament finished—or just beginning?"
-              }
+              },
+              "studio_voice_label": "Reacting to the Equal Franchise…"
             }
           ],
           "comprehension": [
@@ -9169,7 +9251,7 @@
               "focusClue": "Why was the February 1918 Act a huge breakthrough—yet still deeply unequal?",
               "para_ref": "[7.3]",
               "paraRef": "[7.3]",
-              "prose_hash": "4525dd57d5",
+              "prose_hash": "5bf77c357b",
               "heading": "Why was the February 1918 Act a huge breakthrough—yet still deeply unequal?",
               "date": "6 Feb 1918"
             },
@@ -9195,7 +9277,7 @@
               "focusClue": "How did the July 1928 Equal Franchise Act give women equal ballots?",
               "para_ref": "[7.5]",
               "paraRef": "[7.5]",
-              "prose_hash": "a6f4333dbd",
+              "prose_hash": "b9a40b5e75",
               "heading": "How did the July 1928 Equal Franchise Act give women equal ballots?",
               "date": "2 July 1928"
             }
@@ -9239,7 +9321,7 @@
                 "desc": "Passed on 6 February 1918, the Act gave every man aged 21+ (and 19-year-old soldiers) the vote, while limiting votes only to 8.4 million women aged 30+ who met property rules.",
                 "connective": "MPs kept women at thirty purposely to ensure women would not outnumber men at ballot boxes.",
                 "question": "Why was the February 1918 Act a huge breakthrough—yet still deeply unequal?",
-                "prose_hash": "4525dd57d5"
+                "prose_hash": "5bf77c357b"
               },
               {
                 "step": 4,
@@ -9265,7 +9347,7 @@
                 "desc": "Signed into law on 2 July 1928 weeks after Emmeline Pankhurst’s death, Stanley Baldwin’s government lowered women’s voting age to 21 without property tests—adding 5.2 million more women as full equal citizens.",
                 "connective": "One hundred and thirty-nine years after 1789, ordinary men and women stood legally equal at the British ballot box.",
                 "question": "How did the July 1928 Equal Franchise Act give women equal ballots?",
-                "prose_hash": "a6f4333dbd"
+                "prose_hash": "b9a40b5e75"
               }
             ]
           },
@@ -9344,7 +9426,7 @@
                 "stat": "8.4m Women (Age 30+)",
                 "html": "<li><strong>Men 21+:</strong> Universal male vote (19+ for serving soldiers).</li><li><strong>Women 30+:</strong> Needed property link; millions of workers left out.</li><li><strong>Age Fear:</strong> MPs set age 30 so women stayed a minority of voters.</li>",
                 "spoken": "The Partial 1918 Victory. Men 21+: Universal male vote (19+ for serving soldiers). Women 30+: Needed property link; millions of workers left out. Age Fear: MPs set age 30 so women stayed a minority of voters.",
-                "paired_prose_hash": "4525dd57d5",
+                "paired_prose_hash": "5bf77c357b",
                 "prose_hash": "4525dd57d5",
                 "connective": "MPs kept women at thirty purposely to ensure women would not outnumber men at ballot boxes.",
                 "svgConfig": {
@@ -9385,7 +9467,7 @@
                 "stat": "2 July 1928",
                 "html": "<li><strong>Equal Terms (21+):</strong> Dropped age 30 rule and property bar forever.</li><li><strong>5.2 Million Added:</strong> Over 15 million women now held national votes.</li><li><strong>Long Arc Closed:</strong> Completed 1789–1928 democratic transformation.</li>",
                 "spoken": "Equal Franchise Act (1928). Equal Terms (21+): Dropped age 30 rule and property bar forever. 5.2 Million Added: Over 15 million women now held national votes. Long Arc Closed: Completed 1789–1928 democratic transformation.",
-                "paired_prose_hash": "a6f4333dbd",
+                "paired_prose_hash": "b9a40b5e75",
                 "prose_hash": "a6f4333dbd",
                 "connective": "One hundred and thirty-nine years after 1789, ordinary men and women stood legally equal at the British ballot box.",
                 "svgConfig": {
@@ -9531,7 +9613,9 @@
               "seal": "NA",
               "tag": "FIRST SEATED MP"
             }
-          ]
+          ],
+          "prologue_audio": "/audio/lessons/age_of_revolutions/l7_war_1918_and_equal_vote_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         }
       ],
       "guided_reading": [

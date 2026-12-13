@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T16:03:37.409Z",
+  "updatedAt": "2026-12-13T18:02:05.159Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -11897,39 +11897,39 @@
       "uploadedAt": "2026-12-13T16:03:37.372Z"
     },
     "pdfs/whole_school_curriculum_overview.pdf": {
-      "sha256": "749504c29f14a6ae00c06ca3d60018f75d07ec1f3b9a3275ca020d7b7e2c9fdc",
-      "md5": "c371e494381fddd1dd2ec6b977ece5d3",
+      "sha256": "e753edb4cd15761f71112cf2fae3609885703de497f108dbf181422dc3c27415",
+      "md5": "4f3404db98eefda205a4855ad3a09704",
       "bytes": 339448,
-      "mtimeMs": 1797176029335,
-      "uploadedAt": "2026-12-13T15:37:23.744Z"
+      "mtimeMs": 1797183522187,
+      "uploadedAt": "2026-12-13T17:39:30.141Z"
     },
     "pdfs/year_10_sow.pdf": {
-      "sha256": "606eb9a995cbb5fb65def5c9935d67a8698449be947f266f234bf88f1155c0db",
-      "md5": "28c79ecf1c3b59107b6e1558ca8c0622",
+      "sha256": "ccb4928e4811f52513c9807765e70e4c841262f5f0e5ac2775cdc1baf4c9ba6d",
+      "md5": "11af187facffc3bfe58227580eadd880",
       "bytes": 1469814,
-      "mtimeMs": 1797176037190,
-      "uploadedAt": "2026-12-13T15:37:23.814Z"
+      "mtimeMs": 1797183536036,
+      "uploadedAt": "2026-12-13T17:39:30.432Z"
     },
     "pdfs/year_11_sow.pdf": {
-      "sha256": "d6813bba93ebf7eca95f549797d7f0c384851d3777cd4acad40733cea9900c47",
-      "md5": "e82caec989ce490da1acab2b3715074f",
+      "sha256": "f8ecab721020584092643bb452229bdce1f1754f3a4663a6f0a2c13568a36568",
+      "md5": "43fc2ba6ba54c4e9dfb3c72395d9066b",
       "bytes": 1681895,
-      "mtimeMs": 1797176039168,
-      "uploadedAt": "2026-12-13T15:37:23.698Z"
+      "mtimeMs": 1797183539007,
+      "uploadedAt": "2026-12-13T17:39:30.475Z"
     },
     "pdfs/year_7_sow.pdf": {
-      "sha256": "f7696323c306a77f77ef9fcc8bab0173494dcbf1f005d730239a9146e9f89317",
-      "md5": "21d89acc1f6f74d3bd1392c7d5656663",
+      "sha256": "4f53d06b84275cc3abb3b182a295f0c7ba48e5f535fd7a1ac0bba24d69f909cd",
+      "md5": "ecd84c258fbfb7b11db9310010a55edc",
       "bytes": 1113720,
-      "mtimeMs": 1797176031208,
-      "uploadedAt": "2026-12-13T15:37:23.805Z"
+      "mtimeMs": 1797183525581,
+      "uploadedAt": "2026-12-13T17:39:30.211Z"
     },
     "pdfs/year_8_sow.pdf": {
-      "sha256": "aef1766db2327ab610fd50b49026cf20412c1ee74ee72256493149e1c2464035",
-      "md5": "4adbb37a6601e2e3f5262096d7c7d8de",
+      "sha256": "b475e94148cf0edafd71bf8411147dd233232c2b8ca7a6a989fa7c851591c103",
+      "md5": "05776a9dd04e1ddea43a22aae961a768",
       "bytes": 1323279,
-      "mtimeMs": 1797176032933,
-      "uploadedAt": "2026-12-13T15:37:23.714Z"
+      "mtimeMs": 1797183529141,
+      "uploadedAt": "2026-12-13T17:39:30.257Z"
     },
     "pdfs/year11_usa_overdue_booster.pdf": {
       "sha256": "ce69e5c59be33e680023d738c2e710d9477908fb33f59f626a6ddeed7b5ba5ee",
@@ -11946,11 +11946,11 @@
       "uploadedAt": "2026-12-09T23:56:01.411Z"
     },
     "pdfs/year_9_sow.pdf": {
-      "sha256": "03f64bfb791ea0836e586ee4423d3992e2978f5cec0df8dd8e7006e96897d643",
-      "md5": "943daea48dd95a2bc4ad18ba87c3c33a",
+      "sha256": "8c54dfea3b6d9904c6625f13567235b4afe503f20d6d658bbc1ab54db1f3bdc7",
+      "md5": "5220fda56b078e871cbaf24d58cbe1e7",
       "bytes": 1512263,
-      "mtimeMs": 1797176035217,
-      "uploadedAt": "2026-12-13T15:37:23.710Z"
+      "mtimeMs": 1797183532343,
+      "uploadedAt": "2026-12-13T17:39:30.257Z"
     },
     "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
@@ -13577,11 +13577,11 @@
       "uploadedAt": "2026-12-13T16:03:33.302Z"
     },
     "pdfs/age_of_revolutions_textbook.pdf": {
-      "sha256": "b4892955d0b5c45888c9cc2816b7720c1427148780da6f5659a7c860139a9635",
-      "md5": "0a621e054d506812391f67c2d70dd323",
-      "bytes": 2884118,
-      "mtimeMs": 1797176019485,
-      "uploadedAt": "2026-12-13T15:37:22.252Z"
+      "sha256": "1427748e6d51352f375a191c31882bd0b4d3a80f3992f08a17f74c854dfd07fc",
+      "md5": "0e6bf679869a8a314c3ce4e7351fa8f3",
+      "bytes": 3502017,
+      "mtimeMs": 1797184922349,
+      "uploadedAt": "2026-12-13T18:02:05.159Z"
     },
     "pdfs/age_of_revolutions/age_of_revolutions_lesson_06_workbook.pdf": {
       "sha256": "8559064520d054c66e084c0099891b39857c7ee2d802551dc8315ea2daebda43",
