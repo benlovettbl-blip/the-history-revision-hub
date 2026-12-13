@@ -38,6 +38,37 @@ function makeKs2TwelvePageBook(unitId, shortTitle, title, period, enquiryTitles)
   };
 }
 
+function makeKs2SixteenPageIllustratedBook(unitId, shortTitle, title, period, enquiryTitles) {
+  return {
+    unitTitle: title,
+    shortTitle,
+    unitCode: 'Key Stage 2 History',
+    badgeColor: '#0284c7',
+    lessonPageType: 'ks2_16p_illustrated',
+    keyTopics: {
+      MAIN: {
+        id: 'MAIN',
+        title: `${shortTitle} (${period})`,
+        shortTitle,
+        period,
+        htmlUrl: `/units/${unitId}/textbook.html`,
+        pdfUrl: `/pdfs/${unitId}_textbook.pdf`,
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: `${shortTitle} Overview`, isCover: true },
+          { index: 1, pages: [2, 3], label: 'Lesson 1', subtitle: enquiryTitles[0] },
+          { index: 2, pages: [4, 5], label: 'Lesson 2', subtitle: enquiryTitles[1] },
+          { index: 3, pages: [6, 7], label: 'Lesson 3', subtitle: enquiryTitles[2] },
+          { index: 4, pages: [8, 9], label: 'Lesson 4', subtitle: enquiryTitles[3] },
+          { index: 5, pages: [10, 11], label: 'Lesson 5', subtitle: enquiryTitles[4] },
+          { index: 6, pages: [12, 13], label: 'Lesson 6', subtitle: enquiryTitles[5] },
+          { index: 7, pages: [14, 15], label: 'Summary & Words', subtitle: 'How Britain Changed & Picture Word Bank' },
+          { index: 8, pages: [16], label: 'Back Cover', subtitle: 'Timeline & Big Ideas', isBackCover: true },
+        ],
+      },
+    },
+  };
+}
+
 function makeKs3EightPageBook(unitId, shortTitle, title, yearLabel, period, enquiryTitles) {
   return {
     unitTitle: title,
@@ -154,7 +185,7 @@ export const TEXTBOOK_CATALOG = {
   // =========================================================================
   // KEY STAGE 2 (8 UNITS)
   // =========================================================================
-  ks2_stone_to_iron_age: makeKs2TwelvePageBook(
+  ks2_stone_to_iron_age: makeKs2SixteenPageIllustratedBook(
     'ks2_stone_to_iron_age',
     'Stone Age to Iron Age',
     'Stone Age to Iron Age Britain (c. 800,000 BC–AD 43)',
@@ -1987,6 +2018,12 @@ export function getLessonTextbookLocator(unitId, lessonIndex = 0, lesson = null)
     const page = Math.min(9, idx + 4);
     const spreadIdx = Math.floor(page / 2); // 4,5 -> 2; 6,7 -> 3; 8,9 -> 4
     return buildResult('MAIN', page, page, spreadIdx, 'Textbook');
+  }
+
+  if (type === 'ks2_16p_illustrated') {
+    const startPage = Math.min(12, 2 + idx * 2);
+    const spreadIdx = Math.min(6, 1 + idx); // L1: pp. 2-3 (spread 1) .. L6: pp. 12-13 (spread 6)
+    return buildResult('MAIN', startPage, startPage + 1, spreadIdx, 'Textbook');
   }
 
   if (type === 'ks2_16p') {

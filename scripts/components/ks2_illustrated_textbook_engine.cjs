@@ -1,0 +1,2416 @@
+/**
+ * scripts/components/ks2_illustrated_textbook_engine.cjs
+ *
+ * HISTORYSTEP — KS2 ILLUSTRATED CLASSROOM TEXTBOOK ENGINE v4 (16-Page / 4 A3 Sheets)
+ *
+ * Shared, unit-agnostic compiler for Key Stage 2 Illustrated Classroom Textbooks:
+ *  - Self-hosted Lexend (400..700) variable font embedded inline (zero external font calls,
+ *    zero Cinzel, zero uppercase display headings, zero italic reading prose or prompts)
+ *  - Page 1: Illustrated Front Cover ("Stone Age to Iron Age Britain", 72mm hero plate, Big Question, 2x3 contents)
+ *  - Pages 2-13: 6 Facing 2-Page Lesson Spreads (mirrored spine margins, unboxed Left Page editorial opener,
+ *    12.5-13.0pt Lexend prose, Pause & Check questions placed cleanly BELOW each paragraph,
+ *    print-native vector diagrams for dense infographics, sharp header-cropped large print maps,
+ *    uncropped portrait frames, and single-row Words to Spot)
+ *  - Page 14: Visual Consolidation Spread — "How Britain Changed: Four Ages at a Glance" + "6 Quick Partner Checks" (>= 10pt)
+ *  - Page 15: Illustrated Glossary — "Picture Word Bank" (12 Dual-Coded artefact/place cards >= 10pt)
+ *  - Page 16: Outside Back Cover — Chronological Timeline Spine w/ spread pills & Two Big Ideas (>= 10pt)
+ */
+
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const sharp = require('sharp');
+const d3Geo = require('d3-geo');
+const topojson = require('topojson-client');
+const { normalizeUnitLessonEnquiries } = require('./resolve_unit_enquiries.cjs');
+
+const ROOT_DIR = path.resolve(__dirname, '..', '..');
+const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
+
+const DEFAULT_THEME = {
+  primary: '#78350f',
+  dark: '#292524',
+  ink: '#0f172a',
+  accent: '#d97706',
+  tint: '#fffbeb',
+  tintBorder: '#fde68a',
+  surface: '#fafaf9',
+  border: '#d6d3d1',
+  muted: '#57534e',
+};
+
+function esc(s) {
+  return String(s || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function stripTags(s) {
+  return String(s || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function getImageDimensions(absPath) {
+  if (!absPath || !fs.existsSync(absPath)) return { width: 0, height: 0, aspectRatio: 1.5, ext: '' };
+  const ext = path.extname(absPath).toLowerCase();
+  const buf = fs.readFileSync(absPath);
+  if (ext === '.png' && buf.length >= 24 && buf[0] === 0x89 && buf[1] === 0x50) {
+    const width = buf.readUInt32BE(16);
+    const height = buf.readUInt32BE(20);
+    return { width, height, aspectRatio: height ? width / height : 1.5, ext };
+  }
+  if ((ext === '.jpg' || ext === '.jpeg') && buf.length > 4) {
+    let i = 2;
+    while (i + 9 < buf.length) {
+      if (buf[i] !== 0xff) break;
+      const marker = buf[i + 1];
+      const len = buf.readUInt16BE(i + 2);
+      if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+        const height = buf.readUInt16BE(i + 5);
+        const width = buf.readUInt16BE(i + 7);
+        return { width, height, aspectRatio: height ? width / height : 1.5, ext };
+      }
+      if (len < 2) break;
+      i += 2 + len;
+    }
+  }
+  return { width: 0, height: 0, aspectRatio: 1.5, ext };
+}
+
+async function resolveImageSrc(relUrl, embedAssets = 'inline', maxDim = 1400) {
+  if (!relUrl) return '';
+  if (String(relUrl).startsWith('data:')) return relUrl;
+  const clean = String(relUrl).replace(/^\//, '');
+  const abs = path.join(PUBLIC_DIR, clean);
+  if (!fs.existsSync(abs)) {
+    throw new Error(`Missing visual asset: ${abs} (from ${relUrl})`);
+  }
+  if (embedAssets === 'web') {
+    return '/' + clean.replace(/\\/g, '/');
+  }
+  const ext = path.extname(abs).toLowerCase();
+  if (ext === '.svg') {
+    return `data:image/svg+xml;base64,${fs.readFileSync(abs).toString('base64')}`;
+  }
+  const pipeline = sharp(abs)
+    .rotate()
+    .resize({ width: maxDim, height: maxDim, fit: 'inside', withoutEnlargement: true });
+  if (ext === '.png') {
+    const outBuf = await pipeline.png({ compressionLevel: 9 }).toBuffer();
+    return `data:image/png;base64,${outBuf.toString('base64')}`;
+  }
+  const outBuf = await pipeline.jpeg({ quality: 86, mozjpeg: true }).toBuffer();
+  return `data:image/jpeg;base64,${outBuf.toString('base64')}`;
+}
+
+async function prepareGraphicDataUri(relUrl, cropRegion = null, embedAssets = 'inline') {
+  const clean = String(relUrl || '').replace(/^\//, '');
+  const abs = path.join(PUBLIC_DIR, clean);
+  if (!fs.existsSync(abs)) {
+    throw new Error(`Missing graphic asset: ${abs} (from ${relUrl})`);
+  }
+  if (cropRegion) {
+    const croppedBuf = await sharp(abs)
+      .extract(cropRegion)
+      .resize({ width: 280, height: 224, fit: 'cover' })
+      .jpeg({ quality: 86, mozjpeg: true })
+      .toBuffer();
+    return {
+      dataUri: `data:image/jpeg;base64,${croppedBuf.toString('base64')}`,
+      width: 280,
+      height: 224,
+      aspectRatio: 280 / 224,
+    };
+  }
+  const dims = getImageDimensions(abs);
+  return {
+    dataUri: await resolveImageSrc(relUrl, embedAssets),
+    width: dims.width,
+    height: dims.height,
+    aspectRatio: dims.aspectRatio,
+  };
+}
+
+function getLexendFontCss(embedAssets = 'inline') {
+  const latinPath = path.join(PUBLIC_DIR, 'fonts', 'lexend-normal-latin-doq2_v-6QU.woff2');
+  const extPath = path.join(PUBLIC_DIR, 'fonts', 'lexend-normal-latin-ext-2_v9aQU4Wc.woff2');
+  if (!fs.existsSync(latinPath) || !fs.existsSync(extPath)) {
+    throw new Error(`Self-hosted Lexend .woff2 fonts missing in ${path.join(PUBLIC_DIR, 'fonts')}`);
+  }
+  if (embedAssets === 'web') {
+    return `
+    @font-face {
+      font-family: 'Lexend';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url('/fonts/lexend-normal-latin-ext-2_v9aQU4Wc.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    @font-face {
+      font-family: 'Lexend';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url('/fonts/lexend-normal-latin-doq2_v-6QU.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+  `;
+  }
+  const latinB64 = fs.readFileSync(latinPath).toString('base64');
+  const extB64 = fs.readFileSync(extPath).toString('base64');
+  return `
+    @font-face {
+      font-family: 'Lexend';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: block;
+      src: url(data:font/woff2;base64,${extB64}) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    @font-face {
+      font-family: 'Lexend';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: block;
+      src: url(data:font/woff2;base64,${latinB64}) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+  `;
+}
+
+function cleanLessonDisplayTitle(rawTitle) {
+  const withoutPrefix = String(rawTitle || '')
+    .replace(/^(?:Enquiry|Lesson)\s*\d+\s*:\s*/i, '')
+    .trim();
+  const dateMatch = withoutPrefix.match(/\(([^)]+)\)\s*$/);
+  const dateLabel = dateMatch ? dateMatch[1].trim() : '';
+  const cleanTitle = withoutPrefix.replace(/\s*\([^)]+\)\s*$/, '').trim();
+  return { cleanTitle, dateLabel };
+}
+
+function cleanBlockDisplayTitle(rawTitle, stageDate = '') {
+  let title = String(rawTitle || '')
+    .replace(/^\[\d+\.\d+\]\s*/, '')
+    .trim();
+  let dateChip = '';
+
+  const leadMatch = title.match(/^((?:c\.?\s*)?\d[\d,\s–\-]*(?:BC|AD)(?:\s*[–\-]\s*(?:c\.?\s*)?\d[\d,\s]*(?:BC|AD))?)\s*:\s*(.+)$/i);
+  if (leadMatch) {
+    dateChip = leadMatch[1].trim();
+    title = leadMatch[2].trim();
+  }
+
+  const trailMatch = title.match(/\(([^)]*(?:BC|AD|\d{3,4})[^)]*)\)\s*$/i);
+  if (trailMatch) {
+    if (!dateChip) dateChip = trailMatch[1].trim();
+    title = title.replace(/\s*\([^)]*\)\s*$/, '').trim();
+  }
+
+  // Only accept stageDate if it actually contains a numeric date (avoids non-date labels on Lesson 5)
+  if (!dateChip && stageDate && /\d/.test(String(stageDate))) {
+    dateChip = String(stageDate).trim();
+  }
+
+  return { title, dateChip };
+}
+
+function formatStoryParagraphs(rawText) {
+  if (!rawText) return '';
+  let cleaned = String(rawText)
+    .replace(/<span\s+class=["'](?:para-ref|para-pill|archival-meta-tag)["'][^>]*>[\s\S]*?<\/span>\s*/gi, '')
+    .replace(/^\s*\[\d+\.\d+[A-Z]?\]\s*/gm, '')
+    .trim();
+
+  const parts = cleaned.split(/<br\s*\/?>\s*<br\s*\/?>/i).map((p) => p.trim()).filter(Boolean);
+  return parts
+    .map((p) => {
+      let html = p
+        .replace(/<br\s*\/?>/gi, ' ')
+        .replace(/\*\*\*(.*?)\*\*\*/g, '<strong>$1</strong>')
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.*?)\*/g, '$1')
+        .replace(/\[([A-Za-z][A-Za-z\-\s]{1,36})\]/g, '<span class="phonetic-guide">[$1]</span>')
+        .replace(/\s+/g, ' ')
+        .trim();
+      return `<p class="story-p">${html}</p>`;
+    })
+    .join('\n');
+}
+
+const SVG_FLINT_AXE = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3C8.5 7 6.5 11.5 7 16c.3 2.7 2.2 5 5 5s4.7-2.3 5-5c.5-4.5-1.5-9-5-13z"/><path d="M9.5 11.5l2.5 1.5 2.5-1.5"/><path d="M9 15.5l3 1.5 3-1.5"/></svg>`;
+const SVG_BRONZE_AXE = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16"/><path d="M7 7h8l3-2v8l-3-2H7z"/><circle cx="13" cy="9" r="1.2"/></svg>`;
+const SVG_IRON_PLOUGH = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h10l5-6-3-2-6 5H4z"/><path d="M9 14L6 6h5"/></svg>`;
+
+function rewindPolygonRingForD3(ring) {
+  const a = d3Geo.geoArea({ type: 'Polygon', coordinates: [ring] });
+  return a > 2 * Math.PI ? ring.slice().reverse() : ring;
+}
+
+function buildDoggerlandVectorMapSvg() {
+  const worldPath = path.join(ROOT_DIR, 'node_modules', 'world-atlas', 'countries-50m.json');
+  const worldTopo = JSON.parse(fs.readFileSync(worldPath, 'utf8'));
+  const byName = new Map();
+  for (const g of worldTopo.objects.countries.geometries) {
+    if (g.properties && g.properties.name) byName.set(g.properties.name, g);
+  }
+
+  const proj = d3Geo.geoMercator().center([1.2, 53.35]).scale(1160).translate([340, 152]);
+  const geoPath = d3Geo.geoPath(proj);
+
+  const europeNames = ['Ireland', 'France', 'Belgium', 'Netherlands', 'Germany', 'Denmark', 'Norway', 'Luxembourg'];
+  const europePaths = europeNames
+    .map((n) => byName.get(n))
+    .filter(Boolean)
+    .map((g) => geoPath(topojson.feature(worldTopo, g)))
+    .filter(Boolean)
+    .join(' ');
+
+  const ukGeom = byName.get('United Kingdom');
+  const ukPath = ukGeom ? geoPath(topojson.feature(worldTopo, ukGeom)) : '';
+
+  const doggerRing = rewindPolygonRingForD3([
+    [-1.6, 55.3],
+    [1.6, 55.9],
+    [5.2, 56.1],
+    [8.3, 55.6],
+    [8.2, 53.8],
+    [5.2, 52.8],
+    [2.6, 51.1],
+    [1.4, 51.1],
+    [1.8, 52.7],
+    [0.2, 53.6],
+    [-0.7, 54.6],
+    [-1.6, 55.3],
+  ]);
+  const doggerPath = geoPath({ type: 'Polygon', coordinates: [doggerRing] });
+
+  const sites = [
+    { name: 'Star Carr', coords: [-0.41, 54.21], lx: 204, ly: 112, boxW: 76 },
+    { name: 'Creswell Crags', coords: [-1.20, 53.26], lx: 204, ly: 154, boxW: 112 },
+    { name: 'Happisburgh', coords: [1.53, 52.82], lx: 320, ly: 196, boxW: 94 },
+    { name: 'Cheddar Gorge', coords: [-2.76, 51.28], lx: 222, ly: 224, boxW: 114 },
+  ];
+
+  const sitesSvg = sites
+    .map((s) => {
+      const [dx, dy] = proj(s.coords);
+      const pillX = s.lx - s.boxW;
+      const pillY = s.ly - 12;
+      return `
+        <line x1="${s.lx}" y1="${s.ly - 2}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="#78350f" stroke-width="1.4" />
+        <rect x="${pillX}" y="${pillY}" width="${s.boxW}" height="20" rx="4" fill="#ffffff" fill-opacity="0.94" stroke="#b45309" stroke-width="1" />
+        <text x="${s.lx - 6}" y="${s.ly + 2}" text-anchor="end" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#292524">${esc(s.name)}</text>
+        <circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="4.8" fill="#b45309" stroke="#ffffff" stroke-width="1.6" />`;
+    })
+    .join('\n');
+
+  return `
+    <svg viewBox="0 0 700 306" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map showing Britain joined to mainland Europe by green Doggerland before melting ice flooded the North Sea">
+      <defs>
+        <marker id="floodArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+          <path d="M0,1 L7,4 L0,7 Z" fill="#1d4ed8" />
+        </marker>
+      </defs>
+      <rect x="0" y="0" width="700" height="306" fill="#dbeafe" />
+      <g>
+        <path d="${doggerPath}" fill="#bbf7d0" stroke="#15803d" stroke-width="2" stroke-dasharray="7 4" />
+        <path d="${europePaths}" fill="#f5f5f4" stroke="#78716c" stroke-width="1.1" />
+        <path d="${ukPath}" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" />
+      </g>
+      <g>
+        <text x="382" y="34" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#1e40af">North Sea</text>
+        <text x="252" y="280" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#1e40af">English Channel</text>
+        <text x="492" y="254" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#57534e">Mainland Europe</text>
+
+        <text x="436" y="128" text-anchor="middle" font-family="Lexend, sans-serif" font-size="15.5" font-weight="700" fill="#14532d">Doggerland</text>
+        <text x="436" y="148" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#166534">(dry land before 6500 BC)</text>
+
+        <path d="M 432 42 Q 440 74 438 104" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-dasharray="5 3" marker-end="url(#floodArrow)" />
+        <rect x="456" y="41" width="224" height="50" rx="5" fill="#ffffff" fill-opacity="0.94" stroke="#93c5fd" stroke-width="1.1" />
+        <text x="568" y="59" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#1e3a8a">Melting ice flooded</text>
+        <text x="568" y="82" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#1e3a8a">Doggerland (c. 6500 BC)</text>
+
+        ${sitesSvg}
+      </g>
+    </svg>`;
+}
+
+const NATIVE_PRINT_GRAPHICS = {
+  'prehistoric_britain_doggerland_map_ks2.png': (captionText) => `
+    <figure class="native-graphic-card d3-doggerland-map">
+      <div class="d3-map-svg-wrap">
+        ${buildDoggerlandVectorMapSvg()}
+      </div>
+      <div class="d3-map-key">
+        <span class="d3-key-item"><span class="d3-swatch d3-swatch-land"></span>Britain &amp; Europe today</span>
+        <span class="d3-key-item"><span class="d3-swatch d3-swatch-dogger"></span>Doggerland (before 6500 BC)</span>
+        <span class="d3-key-item"><span class="d3-dot-swatch"></span>Lesson 1 site</span>
+      </div>
+      <figcaption class="plate-caption">${esc(captionText)}</figcaption>
+    </figure>`,
+  'stone_bronze_iron_tools_comparison_ks2.png': (captionText) => `
+    <figure class="native-graphic-card">
+      <div class="ng-banner">
+        <span class="ng-banner-title">How Tools Changed Britain</span>
+        <span class="ng-banner-sub">From Chipped Flint to Cast Bronze &amp; Hammered Iron</span>
+      </div>
+      <div class="ng-cols">
+        <div class="ng-col ng-col-stone">
+          <div class="ng-col-hdr">
+            <span class="ng-icon">${SVG_FLINT_AXE}</span>
+            <div>
+              <div class="ng-col-title">1. Stone Age</div>
+              <div class="ng-col-dates">c. 800,000–2500 BC</div>
+            </div>
+          </div>
+          <div class="ng-rows">
+            <div class="ng-row"><strong>Made from:</strong> Hard flint stone, antler &amp; wood</div>
+            <div class="ng-row"><strong>Made by:</strong> Chipped (knapped) or rubbed smooth</div>
+            <div class="ng-row"><strong>Star tools:</strong> Handaxes, sickles &amp; stone axes</div>
+          </div>
+          <div class="ng-pill">Sharp, but snapped easily</div>
+        </div>
+
+        <div class="ng-col ng-col-bronze">
+          <div class="ng-col-hdr">
+            <span class="ng-icon">${SVG_BRONZE_AXE}</span>
+            <div>
+              <div class="ng-col-title">2. Bronze Age</div>
+              <div class="ng-col-dates">c. 2500–800 BC</div>
+            </div>
+          </div>
+          <div class="ng-rows">
+            <div class="ng-row"><strong>Made from:</strong> 9 parts copper + 1 part tin</div>
+            <div class="ng-row"><strong>Made by:</strong> Melted (smelted) &amp; poured in moulds</div>
+            <div class="ng-row"><strong>Star tools:</strong> Cast axes, daggers &amp; shields</div>
+          </div>
+          <div class="ng-pill">Could be re-cast, but rare</div>
+        </div>
+
+        <div class="ng-col ng-col-iron">
+          <div class="ng-col-hdr">
+            <span class="ng-icon">${SVG_IRON_PLOUGH}</span>
+            <div>
+              <div class="ng-col-title">3. Iron Age</div>
+              <div class="ng-col-dates">c. 800 BC–AD 43</div>
+            </div>
+          </div>
+          <div class="ng-rows">
+            <div class="ng-row"><strong>Made from:</strong> Common reddish iron ore rock</div>
+            <div class="ng-row"><strong>Made by:</strong> Heated in furnaces &amp; hammered</div>
+            <div class="ng-row"><strong>Star tools:</strong> Heavy ploughs, saws &amp; swords</div>
+          </div>
+          <div class="ng-pill">Harder &amp; easy to find locally</div>
+        </div>
+      </div>
+      <figcaption class="plate-caption">${esc(captionText)}</figcaption>
+    </figure>`,
+};
+
+async function classifyBlockVisual(relUrl, embedAssets = 'inline') {
+  const clean = String(relUrl || '').replace(/^\//, '');
+  const abs = path.join(PUBLIC_DIR, clean);
+  const filename = path.basename(clean).toLowerCase();
+
+  if (NATIVE_PRINT_GRAPHICS[filename]) {
+    return {
+      width: 0,
+      height: 0,
+      aspectRatio: 1.5,
+      ext: '.png',
+      isGraphic: true,
+      isNativeGraphic: true,
+      nativeRenderer: NATIVE_PRINT_GRAPHICS[filename],
+      isPortrait: false,
+      dataUri: '',
+    };
+  }
+
+  const dims = getImageDimensions(abs);
+  const isGraphic =
+    dims.ext === '.png' || /(?:map|comparison|chart|timeline|diagram)/i.test(filename);
+  const isPortrait = !isGraphic && dims.aspectRatio > 0 && dims.aspectRatio < 0.85;
+
+  if (isGraphic) {
+    const prepped = await prepareGraphicDataUri(relUrl, null, embedAssets);
+    return {
+      ...dims,
+      width: prepped.width || dims.width,
+      height: prepped.height || dims.height,
+      aspectRatio: prepped.aspectRatio || dims.aspectRatio,
+      isGraphic: true,
+      isNativeGraphic: false,
+      isPortrait: false,
+      dataUri: prepped.dataUri,
+    };
+  }
+
+  return {
+    ...dims,
+    isGraphic: false,
+    isNativeGraphic: false,
+    isPortrait,
+    dataUri: await resolveImageSrc(relUrl, embedAssets),
+  };
+}
+
+const DEFAULT_STONE_AGE_FOUR_AGES = [
+  {
+    num: 1,
+    title: '1. Old & Middle Stone Age',
+    dates: 'c. 850,000–4000 BC',
+    color: '#78350f',
+    bgTint: '#fffbeb',
+    image: '/units/ks2_stone_to_iron_age/assets/star_carr_antler_headdress.jpg',
+    imagePos: 'center center',
+    homes: 'Limestone caves and seasonal lakeside camps.',
+    tools: 'Chipped flint handaxes; hunted mammoths and red deer.',
+    change: 'Melting ice drowned Doggerland and made Britain an island.',
+  },
+  {
+    num: 2,
+    title: '2. New Stone Age (Neolithic)',
+    dates: 'c. 4000–2500 BC',
+    color: '#3f6212',
+    bgTint: '#f7fee7',
+    image: '/units/ks2_stone_to_iron_age/assets/skara_brae_orkney_village.jpg',
+    imagePos: 'center center',
+    homes: 'Permanent stone villages like Skara Brae and thatched farms.',
+    tools: 'Polished stone axes and flint sickles; grew wheat and kept sheep.',
+    change: 'Farming let families stay in one place and build Stonehenge.',
+  },
+  {
+    num: 3,
+    title: '3. The Bronze Age',
+    dates: 'c. 2500–800 BC',
+    color: '#b45309',
+    bgTint: '#fff7ed',
+    image: '/units/ks2_stone_to_iron_age/assets/mold_bronze_age_gold_cape.jpg',
+    imagePos: 'center center',
+    homes: 'Wooden stilt roundhouses built above Fenland rivers (Must Farm).',
+    tools: 'Melted copper and tin in stone moulds to cast tough bronze axes.',
+    change: 'Metal trade across the Channel created wealthy leaders.',
+  },
+  {
+    num: 4,
+    title: '4. The Iron Age',
+    dates: 'c. 800 BC–AD 43',
+    color: '#1e40af',
+    bgTint: '#eff6ff',
+    image: '/units/ks2_stone_to_iron_age/assets/castell_henllys_hillfort_roundhouse.jpg',
+    imagePos: 'center center',
+    homes: 'Cosy wattle-and-daub roundhouses inside giant hilltop forts.',
+    tools: 'Hammered local iron ore into heavy ploughs and rotary querns.',
+    change: 'Celtic tribes grew stronger until Rome invaded in AD 43.',
+  },
+];
+
+const DEFAULT_STONE_AGE_PARTNER_CHECKS = [
+  { q: 'How did melting ice turn Britain into an island?', page: 'p. 3' },
+  { q: 'Why did Skara Brae families make furniture from stone?', page: 'p. 5' },
+  { q: "How did builders move Stonehenge's 25-tonne sarsens?", page: 'p. 7' },
+  { q: 'Which two metals did smiths melt to cast bronze?', page: 'p. 9' },
+  { q: "Why did wet mud save Must Farm's wood and cloth?", page: 'p. 11' },
+  { q: 'Why could more villages own iron tools than bronze?', page: 'p. 13' },
+];
+
+const DEFAULT_STONE_AGE_PICTURE_WORD_BANK = [
+  {
+    term: 'Knapping',
+    helper: 'Knap-ping',
+    def: 'Chipping sharp flakes off flint stone to make handaxes and blades.',
+    image: '/units/ks2_stone_to_iron_age/assets/palaeolithic_flint_handaxe.jpg',
+    imgStyle: 'object-fit: cover; object-position: 22% center;',
+  },
+  {
+    term: 'Doggerland',
+    helper: 'Dog-ger-land',
+    def: 'Green land bridge linking Britain to Europe before rising seas flooded it.',
+    image: '/units/ks2_stone_to_iron_age/assets/prehistoric_britain_doggerland_map_ks2.png',
+    cropRegion: { left: 1080, top: 680, width: 1120, height: 900 },
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Sickle',
+    helper: 'Sick-le',
+    def: 'Curved sharp flint blade used by early farmers to slice ripe wheat.',
+    image: '/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg',
+    imgStyle: 'object-fit: contain; background: #ffffff;',
+  },
+  {
+    term: 'Long Barrow',
+    helper: 'Long Bar-row',
+    def: 'Long earth-and-chalk mound with stone chambers built for ancestors.',
+    image: '/units/ks2_stone_to_iron_age/assets/west_kennet_long_barrow_stones.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Skara Brae',
+    helper: 'Ska-ra Brae',
+    def: '5,000-year-old Neolithic stone village on Orkney, uncovered by a storm.',
+    image: '/units/ks2_stone_to_iron_age/assets/skara_brae_orkney_village.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Trilithon',
+    helper: 'Tri-li-thon',
+    def: 'Giant three-stone arch at Stonehenge: two uprights holding one top lintel.',
+    image: '/units/ks2_stone_to_iron_age/assets/stonehenge_sarsen_trilithons.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Solstice',
+    helper: 'Sol-stice',
+    def: 'Longest summer day or shortest winter day, lined up with Stonehenge.',
+    image: '/units/ks2_stone_to_iron_age/assets/banner_unit_hero.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 75%;',
+  },
+  {
+    term: 'Mould',
+    helper: 'Lesson 4',
+    isLessonTag: true,
+    def: 'Hollow two-piece stone shape used to cast glowing liquid bronze.',
+    image: '/units/ks2_stone_to_iron_age/assets/bronze_age_two_piece_axe_mould.jpg',
+    imgStyle: 'object-fit: cover; background: #1c1917;',
+  },
+  {
+    term: 'Waterlogged',
+    helper: 'Wa-ter-logged',
+    def: 'Soaked in airless river mud, stopping ancient wood and pots from rotting.',
+    image: '/units/ks2_stone_to_iron_age/assets/must_farm_charred_storage_pot.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 20%;',
+  },
+  {
+    term: 'Sewn-plank boat',
+    helper: 'Lesson 5',
+    isLessonTag: true,
+    def: 'Seagoing Bronze Age oak ship stitched together with twisted yew branches.',
+    image: '/units/ks2_stone_to_iron_age/assets/dover_bronze_age_oak_boat.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Hillfort',
+    helper: 'Hill-fort',
+    def: 'Hilltop settlement ringed by giant earth ramparts to guard a Celtic tribe.',
+    image: '/units/ks2_stone_to_iron_age/assets/maiden_castle_earth_ramparts.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Torc',
+    helper: 'Lesson 6',
+    isLessonTag: true,
+    def: 'Heavy neck ring twisted from gleaming gold wire and worn by Celtic leaders.',
+    image: '/units/ks2_stone_to_iron_age/assets/snettisham_twisted_gold_torc.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+];
+
+const DEFAULT_STONE_AGE_MILESTONES = [
+  {
+    date: 'c. 850,000–6500 BC',
+    title: 'Ice Age Hunters & Sunken Doggerland',
+    pages: 'pp. 2–3',
+    desc: 'Early families left footprints at Happisburgh, chipped flint handaxes, and walked green Doggerland before rising meltwaters turned Britain into an island.',
+  },
+  {
+    date: 'c. 4000–2500 BC',
+    title: 'First Farmers & Skara Brae',
+    pages: 'pp. 4–5',
+    desc: 'Boats brought wheat, barley, sheep, and cattle to Britain, letting families build stone tombs and cosy flagstone homes at Skara Brae in Orkney.',
+  },
+  {
+    date: 'c. 3000–2200 BC',
+    title: 'Stonehenge & Solstice Feasts',
+    pages: 'pp. 6–7',
+    desc: 'Teams hauled spotted bluestones from Wales, locked 25-tonne sarsen trilithons together, and aligned the Heel Stone with the Midsummer and Midwinter sun.',
+  },
+  {
+    date: 'c. 2400–1500 BC',
+    title: 'Beaker Settlers & Cast Bronze',
+    pages: 'pp. 8–9',
+    desc: 'Newcomers like the Amesbury Archer brought copper and tin smelting so smiths could pour tough liquid bronze into moulds for sharper axes and shields.',
+  },
+  {
+    date: 'c. 1550–850 BC',
+    title: 'Must Farm & Seagoing Oak Boats',
+    pages: 'pp. 10–11',
+    desc: 'Wet Cambridgeshire mud preserved Must Farm’s burnt stilt roundhouses, porridge bowls, woven cloth, and oldest wheel, while sewn oak boats crossed the Channel.',
+  },
+  {
+    date: 'c. 800 BC–AD 43',
+    title: 'Iron Age Celts & Giant Hillforts',
+    pages: 'pp. 12–13',
+    desc: 'Blacksmiths hammered local iron ore into strong ploughs and tools as Celtic tribes built giant hillforts like Maiden Castle before Rome invaded in AD 43.',
+  },
+];
+
+const DEFAULT_STONE_AGE_BIG_IDEAS = [
+  {
+    label: '1. Busting the "Clumsy Caveman" Myth:',
+    text: 'Look back at Stonehenge’s mortise-and-tenon joints, Skara Brae’s indoor stone drains, Must Farm’s woven cloth, and Snettisham gold torcs. What evidence best proves prehistoric people were skilled engineers and artists?',
+  },
+  {
+    label: '2. Next Stop — Roman Britain (AD 43):',
+    text: 'When Emperor Claudius’s legions arrive in AD 43, Britain has rich iron farms, gold coins, and hilltop forts. Which strengths and weaknesses will Celtic tribes face when they meet the Roman army?',
+  },
+];
+
+const SPEECH_BUBBLE_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-2px;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>`;
+const ARROW_DOWN_SVG = `<svg width="14" height="12" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v14"/><path d="M6 11l6 6 6-6"/></svg>`;
+
+async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
+  if (!unitData || !Array.isArray(unitData.lessons) || unitData.lessons.length !== 6) {
+    throw new Error('KS2 Illustrated 16-Page Textbook requires a 6-lesson unit.');
+  }
+
+  normalizeUnitLessonEnquiries(unitData);
+
+  const unitId = unitData.id || options.unitId || 'ks2_stone_to_iron_age';
+  const embedAssets = options.embedAssets || 'inline';
+  const theme = { ...DEFAULT_THEME, ...(options.theme || {}) };
+  const fontCss = getLexendFontCss(embedAssets);
+
+  const unitCoverTitle = options.unitTitle || 'Stone Age to Iron Age Britain';
+  const unitHeaderTitle = unitData.shortTitle || 'Stone Age to Iron Age';
+  const unitSubtitle =
+    options.unitSubtitle || 'Hunter-Gatherers to Hillforts • c. 800,000 BC – AD 43';
+  const periodLabel = options.periodLabel || unitData.period || 'c. 800,000 BC – AD 43';
+
+  const coverUri = await resolveImageSrc(unitData.cover_image, embedAssets);
+  const coverPos = unitData.cover_image_position || 'center 76%';
+  const coverCaption = unitData.cover_caption || '';
+
+  const lessons = unitData.lessons;
+
+  // Build 6 Facing 2-Page Lesson Spreads (Pages 2..13)
+  const spreadHtmlParts = [];
+  for (let idx = 0; idx < lessons.length; idx++) {
+    const lesson = lessons[idx];
+    const lessonNum = idx + 1;
+    const leftPageNum = 2 + idx * 2;
+    const rightPageNum = leftPageNum + 1;
+    const { cleanTitle, dateLabel } = cleanLessonDisplayTitle(lesson.title);
+    const blocks = lesson.narrative_blocks || [];
+    if (blocks.length < 3) {
+      throw new Error(`Lesson ${lessonNum} has fewer than 3 narrative_blocks.`);
+    }
+
+    const wbs = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages : [];
+    const b1 = blocks[0];
+    const b2 = blocks[1];
+    const b3 = blocks[2];
+
+    const v1 = await classifyBlockVisual(b1.image, embedAssets);
+    const v2 = await classifyBlockVisual(b2.image, embedAssets);
+    const v3 = await classifyBlockVisual(b3.image, embedAssets);
+
+    const h1 = cleanBlockDisplayTitle(b1.title, wbs[0]?.date || wbs[0]?.dates);
+    const h2 = cleanBlockDisplayTitle(b2.title, wbs[1]?.date || wbs[1]?.dates);
+    const h3 = cleanBlockDisplayTitle(b3.title, wbs[2]?.date || wbs[2]?.dates);
+
+    const q1 = stripTags(wbs[0]?.question || '');
+    const q2 = stripTags(wbs[1]?.question || '');
+    const q3 = stripTags(wbs[2]?.question || '');
+
+    // Crisp single-row Words to Spot chips (term only; Picture Word Bank on p. 15 teaches definitions & syllables)
+    const wordsList = (lesson.vocab || [])
+      .map((v) => `<span class="spot-pill"><strong>${esc(v.term)}</strong></span>`)
+      .join('');
+
+    const hasRightGraphic = v2.isGraphic || v3.isGraphic;
+
+    const renderPartHeader = (partNum, hdrObj) => `
+      <div class="part-hdr-row">
+        <span class="part-pill">Part ${partNum}</span>
+        <h3 class="part-title">${esc(hdrObj.title)}</h3>
+        ${hdrObj.dateChip ? `<span class="part-date-tag">${esc(hdrObj.dateChip)}</span>` : ''}
+      </div>`;
+
+    const renderPauseCheck = (qText) =>
+      qText
+        ? `<div class="pause-check">${SPEECH_BUBBLE_SVG}<span class="pause-label">Pause &amp; Check:</span> <span class="pause-q">${esc(qText)}</span></div>`
+        : '';
+
+    const renderSideBySideBlock = (partNum, block, hdrObj, visual, qText, imageFirst) => {
+      const mediaClass = visual.isPortrait ? 'side-media portrait-media' : 'side-media landscape-media';
+      const imgStyle = visual.isPortrait ? 'object-fit: contain;' : 'object-fit: cover;';
+      const mediaHtml = `
+        <figure class="${mediaClass}">
+          <div class="side-img-wrap">
+            <img src="${visual.dataUri}" alt="${esc(block.image_alt || block.caption)}" style="${imgStyle}" />
+          </div>
+          <figcaption class="plate-caption">${esc(block.caption || block.image_caption)}</figcaption>
+        </figure>`;
+      const proseHtml = `
+        <div class="side-prose">
+          ${formatStoryParagraphs(block.text || block.content)}
+        </div>`;
+
+      const rowClass = visual.isPortrait
+        ? 'split-row split-row-portrait'
+        : imageFirst
+        ? 'split-row split-row-img-left'
+        : 'split-row split-row-img-right';
+
+      return `
+        <section class="part-block">
+          ${renderPartHeader(partNum, hdrObj)}
+          <div class="${rowClass}">
+            ${imageFirst ? mediaHtml + proseHtml : proseHtml + mediaHtml}
+          </div>
+          ${renderPauseCheck(qText)}
+        </section>`;
+    };
+
+    const renderFullWidthGraphicBlock = (partNum, block, hdrObj, visual, qText) => {
+      const cap = block.caption || block.image_caption;
+      const graphicHtml = visual.isNativeGraphic
+        ? visual.nativeRenderer(cap)
+        : `
+          <figure class="graphic-feature">
+            <div class="graphic-img-wrap">
+              <img src="${visual.dataUri}" alt="${esc(block.image_alt || cap)}" style="object-fit: contain;" />
+            </div>
+            <figcaption class="plate-caption">${esc(cap)}</figcaption>
+          </figure>`;
+
+      return `
+        <section class="part-block part-block-graphic ${visual.isNativeGraphic ? 'part-block-native' : 'part-block-map'}">
+          ${renderPartHeader(partNum, hdrObj)}
+          <div class="full-prose">
+            ${formatStoryParagraphs(block.text || block.content)}
+          </div>
+          ${renderPauseCheck(qText)}
+          ${graphicHtml}
+        </section>`;
+    };
+
+    const renderFullWidthPhotoShowcaseBlock = (partNum, block, hdrObj, visual, qText, sizeClass = 'showcase-tall') => {
+      const cap = block.caption || block.image_caption;
+      return `
+        <section class="part-block part-block-photo-showcase ${sizeClass}">
+          ${renderPartHeader(partNum, hdrObj)}
+          <div class="full-prose">
+            ${formatStoryParagraphs(block.text || block.content)}
+          </div>
+          ${renderPauseCheck(qText)}
+          <figure class="showcase-feature">
+            <div class="showcase-img-wrap">
+              <img src="${visual.dataUri}" alt="${esc(block.image_alt || cap)}" style="object-fit: cover; object-position: center 45%;" />
+            </div>
+            <figcaption class="plate-caption">${esc(cap)}</figcaption>
+          </figure>
+        </section>`;
+    };
+
+    const bigQuestionBridgeHtml = `
+      <div class="big-q-bridge">
+        <span class="bridge-label">Answer Our Big Question:</span> ${esc(lesson.enquiryQuestion)} <span class="bridge-hint">(Use Parts 1–3!)</span>
+      </div>`;
+
+    let rightContentHtml = '';
+    if (v2.isGraphic && !v3.isGraphic) {
+      rightContentHtml = `
+        ${renderFullWidthGraphicBlock(2, b2, h2, v2, q2)}
+        <div class="part-divider"></div>
+        ${renderSideBySideBlock(3, b3, h3, v3, q3, false)}
+        ${bigQuestionBridgeHtml}`;
+    } else if (v3.isGraphic && !v2.isGraphic) {
+      rightContentHtml = `
+        ${renderSideBySideBlock(2, b2, h2, v2, q2, false)}
+        <div class="part-divider"></div>
+        ${renderFullWidthGraphicBlock(3, b3, h3, v3, q3)}
+        ${bigQuestionBridgeHtml}`;
+    } else if (v3.isPortrait) {
+      // Portrait Part 3 (Lesson 3 Heel Stone): Part 2 wide panoramic showcase above, enlarged 60mm portrait side-by-side below
+      rightContentHtml = `
+        ${renderFullWidthPhotoShowcaseBlock(2, b2, h2, v2, q2, 'showcase-pano')}
+        <div class="part-divider"></div>
+        ${renderSideBySideBlock(3, b3, h3, v3, q3, false)}
+        ${bigQuestionBridgeHtml}`;
+    } else {
+      // Standard 2-photo right page (Lessons 2, 5, 6): Part 2 bigger side-by-side (60mm photo) + Part 3 full-width showcase photo (68mm)
+      rightContentHtml = `
+        ${renderSideBySideBlock(2, b2, h2, v2, q2, false)}
+        <div class="part-divider"></div>
+        ${renderFullWidthPhotoShowcaseBlock(3, b3, h3, v3, q3, 'showcase-tall')}
+        ${bigQuestionBridgeHtml}`;
+    }
+
+    const p1ImgStyle = v1.isGraphic || v1.isPortrait ? 'object-fit: contain;' : 'object-fit: cover; object-position: center 45%;';
+
+    spreadHtmlParts.push(`
+  <!-- LESSON ${lessonNum} SPREAD: PAGES ${leftPageNum}–${rightPageNum} -->
+  <div class="tb-page page-verso lesson-verso" data-page="${leftPageNum}" id="page-${leftPageNum}">
+    <div class="tb-head">
+      <span>${esc(unitHeaderTitle)} • ${esc(periodLabel)}</span>
+      <span>Lesson ${lessonNum} of 6</span>
+    </div>
+
+    <header class="chapter-opener">
+      <div class="chapter-meta-row">
+        <span class="lesson-kicker">Lesson ${lessonNum} • ${esc(lesson.skill || 'Historical Enquiry')}</span>
+        ${dateLabel ? `<span class="lesson-date-pill">${esc(dateLabel)}</span>` : ''}
+      </div>
+      <h2 class="lesson-title">${esc(cleanTitle)}</h2>
+      <div class="lesson-big-q"><strong>Big Question:</strong> ${esc(lesson.enquiryQuestion)}</div>
+    </header>
+
+    <section class="part-block part-block-lead">
+      ${renderPartHeader(1, h1)}
+      <div class="lead-prose">
+        ${formatStoryParagraphs(b1.text || b1.content)}
+      </div>
+      ${renderPauseCheck(q1)}
+      <figure class="lead-feature">
+        <div class="lead-img-wrap">
+          <img src="${v1.dataUri}" alt="${esc(b1.image_alt || b1.caption)}" style="${p1ImgStyle}" />
+        </div>
+        <figcaption class="plate-caption">${esc(b1.caption || b1.image_caption)}</figcaption>
+      </figure>
+    </section>
+
+    <div class="words-spot-strip">
+      <div class="words-spot-hdr">
+        <span>Words to Spot</span>
+        <span class="words-spot-ref">Picture Word Bank • Page 15</span>
+      </div>
+      <div class="words-spot-list">${wordsList}</div>
+    </div>
+
+    <div class="tb-foot">
+      <span>HistoryStep • Key Stage 2 Illustrated Textbook</span>
+      <span class="tb-pg-pill">Page ${leftPageNum} of 16</span>
+    </div>
+  </div>
+
+  <div class="tb-page page-recto lesson-recto ${hasRightGraphic ? 'has-right-graphic' : 'has-two-photos'} ${v3.isGraphic ? 'has-map-bottom' : ''} ${v2.isNativeGraphic ? 'has-native-diagram' : ''}" data-page="${rightPageNum}" id="page-${rightPageNum}">
+    <div class="tb-head">
+      <span>${esc(cleanTitle)}</span>
+      <span>Lesson ${lessonNum} • Parts 2 &amp; 3</span>
+    </div>
+
+    <div class="recto-body">
+      ${rightContentHtml}
+    </div>
+
+    <div class="tb-foot">
+      <span>HistoryStep • Key Stage 2 Illustrated Textbook</span>
+      <span class="tb-pg-pill">Page ${rightPageNum} of 16</span>
+    </div>
+  </div>`);
+  }
+  const spreadsHtml = spreadHtmlParts.join('\n');
+
+  // Page 14: Visual Consolidation Spread — "How Britain Changed: Four Ages at a Glance" + "6 Quick Partner Checks"
+  const fourAges = options.fourAges || DEFAULT_STONE_AGE_FOUR_AGES;
+  const partnerChecks = options.partnerChecks || DEFAULT_STONE_AGE_PARTNER_CHECKS;
+
+  const fourAgesHtmlParts = [];
+  for (let idx = 0; idx < fourAges.length; idx++) {
+    const era = fourAges[idx];
+    const uri = await resolveImageSrc(era.image, embedAssets, 400);
+    const arrowHtml =
+      idx < fourAges.length - 1
+        ? `<div class="era-arrow-row" aria-hidden="true">${ARROW_DOWN_SVG}</div>`
+        : '';
+    fourAgesHtmlParts.push(`
+      <div class="era-row" style="border-left: 5px solid ${esc(era.color)};">
+        <div class="era-thumb">
+          <img src="${uri}" alt="${esc(era.title)}" style="object-position: ${esc(era.imagePos || 'center center')};" />
+        </div>
+        <div class="era-content">
+          <div class="era-hdr">
+            <span class="era-title" style="color: ${esc(era.color)};">${esc(era.title)}</span>
+            <span class="era-date-pill" style="background: ${esc(era.color)};">${esc(era.dates)}</span>
+          </div>
+          <div class="era-bullets">
+            <div class="era-bullet"><strong>Homes:</strong> ${esc(era.homes)}</div>
+            <div class="era-bullet"><strong>Food &amp; Tools:</strong> ${esc(era.tools)}</div>
+            <div class="era-bullet"><strong>Big Change:</strong> ${esc(era.change)}</div>
+          </div>
+        </div>
+      </div>
+      ${arrowHtml}`);
+  }
+  const fourAgesHtml = fourAgesHtmlParts.join('\n');
+
+  const partnerChecksHtml = partnerChecks
+    .map(
+      (pc, idx) => `
+      <div class="pc-item">
+        <span class="pc-num">${idx + 1}.</span>
+        <span class="pc-text">${esc(pc.q)} <span class="pc-page">(${esc(pc.page)})</span></span>
+      </div>`
+    )
+    .join('\n');
+
+  // Page 15: Illustrated Glossary — "Picture Word Bank" (12 Dual-Coded Cards >= 10pt)
+  const wordBankEntries = options.pictureWordBank || DEFAULT_STONE_AGE_PICTURE_WORD_BANK;
+  const wordBankHtmlParts = [];
+  for (const item of wordBankEntries) {
+    let uri = '';
+    if (item.cropRegion) {
+      const prepped = await prepareGraphicDataUri(item.image, item.cropRegion, embedAssets);
+      uri = prepped.dataUri;
+    } else {
+      uri = await resolveImageSrc(item.image, embedAssets, 400);
+    }
+    const rightClass = item.isLessonTag ? 'pwb-lesson-tag' : 'pwb-syl';
+    wordBankHtmlParts.push(`
+      <div class="pwb-card">
+        <div class="pwb-thumb">
+          <img src="${uri}" alt="${esc(item.term)}" style="${esc(item.imgStyle || 'object-fit: cover;')}" />
+        </div>
+        <div class="pwb-body">
+          <div class="pwb-top">
+            <span class="pwb-term">${esc(item.term)}</span>
+            <span class="${rightClass}">${esc(item.helper)}</span>
+          </div>
+          <div class="pwb-def">${esc(item.def)}</div>
+        </div>
+      </div>`);
+  }
+  const wordBankHtml = wordBankHtmlParts.join('\n');
+
+  // Page 16: Back Cover Timeline Spine & Big Ideas (>= 10pt Lexend everywhere)
+  const milestones = options.milestones || DEFAULT_STONE_AGE_MILESTONES;
+  const bigIdeas = options.bigIdeas || DEFAULT_STONE_AGE_BIG_IDEAS;
+
+  const milestonesHtml = milestones
+    .map(
+      (m, idx) => `
+      <div class="ms-row">
+        <div class="ms-node">${idx + 1}</div>
+        <div class="ms-card">
+          <div class="ms-top">
+            <span class="ms-date-pill">${esc(m.date)}</span>
+            <span class="ms-title">${esc(m.title)}</span>
+            ${m.pages ? `<span class="ms-pages-pill">${esc(m.pages)}</span>` : ''}
+          </div>
+          <div class="ms-desc">${esc(m.desc)}</div>
+        </div>
+      </div>`
+    )
+    .join('\n');
+
+  const tocHtml = lessons
+    .map((lesson, idx) => {
+      const { cleanTitle, dateLabel } = cleanLessonDisplayTitle(lesson.title);
+      const pStart = 2 + idx * 2;
+      const pEnd = pStart + 1;
+      return `
+      <div class="toc-card">
+        <div class="toc-top">
+          <span class="toc-num">Lesson ${idx + 1}</span>
+          <span class="toc-pages">Pages ${pStart}–${pEnd}</span>
+        </div>
+        <div class="toc-title">${esc(cleanTitle)}</div>
+        ${dateLabel ? `<div class="toc-date">${esc(dateLabel)}</div>` : ''}
+      </div>`;
+    })
+    .join('\n');
+
+  return `<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <title>${esc(unitCoverTitle)} • 16-Page Illustrated KS2 Classroom Textbook</title>
+  <style>
+    ${fontCss}
+
+    :root {
+      --tb-primary: ${theme.primary};
+      --tb-dark: ${theme.dark};
+      --tb-ink: ${theme.ink};
+      --tb-accent: ${theme.accent};
+      --tb-tint: ${theme.tint};
+      --tb-tint-border: ${theme.tintBorder};
+      --tb-surface: ${theme.surface};
+      --tb-border: ${theme.border};
+      --tb-muted: ${theme.muted};
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    svg g {
+      opacity: 1 !important;
+    }
+
+    @page {
+      size: 210mm 297mm;
+      margin: 0;
+    }
+
+    body {
+      background: #cbd5e1;
+      font-family: 'Lexend', 'Segoe UI', Arial, sans-serif;
+      font-style: normal;
+      color: var(--tb-ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      letter-spacing: 0.005em;
+    }
+
+    .screen-toolbar {
+      width: 100%;
+      background: #1c1917;
+      color: #ffffff;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 3px solid var(--tb-accent);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      font-size: 10pt;
+      font-weight: 600;
+    }
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .screen-toolbar a {
+      background: #44403c;
+      color: #ffffff;
+      border: 1px solid #78716c;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-family: 'Lexend', sans-serif;
+      font-size: 9pt;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .screen-toolbar button {
+      background: var(--tb-accent);
+      color: #1c1917;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-family: 'Lexend', sans-serif;
+      font-size: 9.5pt;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tb-page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      margin: 8mm auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+      page-break-inside: avoid;
+      break-inside: avoid;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.16);
+    }
+
+    .page-cover, .page-back-cover {
+      padding: 10mm 12.5mm;
+    }
+    .page-verso {
+      padding: 9mm 14mm 9mm 11mm;
+    }
+    .page-recto {
+      padding: 9mm 11mm 9mm 14mm;
+    }
+
+    @media print {
+      body { background: #ffffff; }
+      .screen-toolbar { display: none !important; }
+      .tb-page {
+        margin: 0 !important;
+        box-shadow: none !important;
+      }
+      .tb-page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+    }
+
+    /* Running Header & Footer */
+    .tb-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px solid var(--tb-primary);
+      padding-bottom: 1.5mm;
+      font-size: 8.8pt;
+      font-weight: 700;
+      color: var(--tb-primary);
+      flex-shrink: 0;
+    }
+    .tb-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--tb-border);
+      padding-top: 1.5mm;
+      font-size: 8.8pt;
+      font-weight: 600;
+      color: var(--tb-muted);
+      flex-shrink: 0;
+    }
+    .tb-pg-pill {
+      background: var(--tb-primary);
+      color: #ffffff;
+      padding: 1.5px 8px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 8.8pt;
+    }
+
+    .ref-page .tb-head,
+    .ref-page .tb-foot,
+    .ref-page .tb-pg-pill {
+      font-size: 10pt;
+    }
+
+    /* ==================== PAGE 1: ILLUSTRATED FRONT COVER ==================== */
+    .cover-frame {
+      flex: 1;
+      border: 2px solid var(--tb-tint-border);
+      border-radius: 10px;
+      background: linear-gradient(180deg, #fffdf9 0%, #ffffff 55%, #fffbeb 100%);
+      padding: 6.5mm 8mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 3.2mm;
+    }
+    .cover-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid var(--tb-primary);
+      padding-bottom: 2.8mm;
+      gap: 4mm;
+    }
+    .cover-badge {
+      display: inline-block;
+      background: var(--tb-primary);
+      color: #ffffff;
+      font-size: 9.8pt;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .cover-dept {
+      font-size: 9.8pt;
+      font-weight: 600;
+      color: var(--tb-muted);
+    }
+    .cover-title-block h1 {
+      font-size: 24.5pt;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--tb-dark);
+      margin-bottom: 1.6mm;
+      white-space: nowrap;
+    }
+    .cover-subtitle {
+      font-size: 13pt;
+      font-weight: 600;
+      color: var(--tb-primary);
+      line-height: 1.24;
+    }
+    .cover-hero-figure {
+      border: 1.5px solid var(--tb-border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #f5f5f4;
+    }
+    .cover-hero-figure img {
+      width: 100%;
+      height: 72mm;
+      display: block;
+      object-fit: cover;
+    }
+    .cover-hero-cap {
+      background: #fafaf9;
+      border-top: 1px solid var(--tb-border);
+      padding: 2mm 3.5mm;
+      font-size: 9.5pt;
+      font-weight: 500;
+      line-height: 1.32;
+      color: var(--tb-dark);
+    }
+    .cover-enquiry-box {
+      background: var(--tb-tint);
+      border: 1.4px solid var(--tb-tint-border);
+      border-left: 5px solid var(--tb-primary);
+      border-radius: 7px;
+      padding: 2.6mm 3.8mm;
+    }
+    .cover-enquiry-label {
+      font-size: 10pt;
+      font-weight: 700;
+      color: var(--tb-primary);
+      margin-bottom: 0.6mm;
+    }
+    .cover-enquiry-text {
+      font-size: 10.6pt;
+      font-weight: 500;
+      line-height: 1.36;
+      color: var(--tb-ink);
+    }
+    .cover-toc-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+    .cover-toc-hdr {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--tb-dark);
+    }
+    .toc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.2mm;
+    }
+    .toc-card {
+      background: #ffffff;
+      border: 1.2px solid var(--tb-border);
+      border-left: 4px solid var(--tb-accent);
+      border-radius: 6px;
+      padding: 2mm 3mm;
+    }
+    .toc-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5mm;
+    }
+    .toc-num {
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--tb-primary);
+    }
+    .toc-pages {
+      font-size: 8.8pt;
+      font-weight: 700;
+      background: var(--tb-tint);
+      color: var(--tb-primary);
+      border: 1px solid var(--tb-tint-border);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .toc-title {
+      font-size: 10pt;
+      font-weight: 700;
+      line-height: 1.22;
+      color: var(--tb-ink);
+    }
+    .toc-date {
+      font-size: 8.6pt;
+      font-weight: 500;
+      color: var(--tb-muted);
+      margin-top: 0.4mm;
+    }
+    .cover-ref-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--tb-surface);
+      border: 1px solid var(--tb-border);
+      border-radius: 6px;
+      padding: 1.8mm 3mm;
+      font-size: 8.9pt;
+      font-weight: 600;
+      color: var(--tb-dark);
+      gap: 1.8mm;
+    }
+    .cover-ref-item { white-space: nowrap; }
+    .cover-ref-sep { color: var(--tb-accent); font-weight: 700; }
+    .cover-imprint {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--tb-border);
+      padding-top: 1.8mm;
+      font-size: 9.2pt;
+      font-weight: 600;
+      color: var(--tb-muted);
+    }
+    .cover-sheets-pill {
+      background: var(--tb-dark);
+      color: #ffffff;
+      padding: 2.5px 9px;
+      border-radius: 4px;
+      font-size: 9pt;
+      font-weight: 700;
+    }
+
+    /* ==================== LESSON VERSO (LEFT PAGE — EDITORIAL OPENER) ==================== */
+    .chapter-opener {
+      margin-top: 2.8mm;
+      padding-bottom: 2.6mm;
+      border-bottom: 1.5px solid var(--tb-tint-border);
+      flex-shrink: 0;
+    }
+    .chapter-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1mm;
+      gap: 3mm;
+    }
+    .lesson-kicker {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: var(--tb-primary);
+    }
+    .lesson-date-pill {
+      font-size: 9.2pt;
+      font-weight: 700;
+      background: var(--tb-tint);
+      color: var(--tb-primary);
+      border: 1px solid var(--tb-tint-border);
+      padding: 1.5px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .lesson-title {
+      font-size: 18.5pt;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--tb-dark);
+      margin-bottom: 1.8mm;
+    }
+    .lesson-big-q {
+      font-size: 10.6pt;
+      font-weight: 500;
+      line-height: 1.34;
+      color: var(--tb-primary);
+      background: var(--tb-tint);
+      border-left: 4.5px solid var(--tb-primary);
+      border-radius: 4px;
+      padding: 1.5mm 3mm;
+    }
+
+    .part-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+    .part-block-lead {
+      flex: 1;
+      justify-content: flex-start;
+      gap: 2.5mm;
+      margin: 2.8mm 0 2mm 0;
+      min-height: 0;
+    }
+    .part-hdr-row {
+      display: flex;
+      align-items: center;
+      gap: 2.2mm;
+      flex-shrink: 0;
+    }
+    .part-pill {
+      background: var(--tb-primary);
+      color: #ffffff;
+      font-size: 9pt;
+      font-weight: 700;
+      padding: 1.5px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .part-title {
+      font-size: 11.4pt;
+      font-weight: 700;
+      line-height: 1.22;
+      color: var(--tb-dark);
+    }
+    .part-date-tag {
+      margin-left: auto;
+      font-size: 9.2pt;
+      font-weight: 600;
+      color: var(--tb-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .story-p {
+      font-size: 12.8pt;
+      font-weight: 400;
+      line-height: 1.54;
+      color: var(--tb-ink);
+      margin-bottom: 2.4mm;
+    }
+    .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .lead-prose .story-p {
+      font-size: 13pt;
+      line-height: 1.58;
+      margin-bottom: 2.6mm;
+    }
+    .lead-prose .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .has-right-graphic .story-p {
+      font-size: 12.6pt;
+      line-height: 1.48;
+      margin-bottom: 2mm;
+    }
+    .has-map-bottom .story-p {
+      font-size: 12.5pt;
+      line-height: 1.46;
+      margin-bottom: 1.6mm;
+    }
+    .has-right-graphic .story-p:last-child,
+    .has-map-bottom .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .phonetic-guide {
+      font-size: 0.85em;
+      color: #57534e;
+      font-weight: 500;
+    }
+
+    /* Post-paragraph Pause & Check prompt */
+    .pause-check {
+      background: var(--tb-tint);
+      border-left: 3.5px solid var(--tb-accent);
+      border-radius: 4px;
+      padding: 1.3mm 2.4mm;
+      font-size: 10pt;
+      line-height: 1.3;
+      color: var(--tb-dark);
+      flex-shrink: 0;
+    }
+    .pause-label {
+      font-weight: 700;
+      color: var(--tb-primary);
+      margin-left: 1mm;
+    }
+    .pause-q {
+      font-weight: 500;
+      color: #1e293b;
+    }
+
+    .lead-feature {
+      border: 1.2px solid var(--tb-border);
+      border-radius: 7px;
+      overflow: hidden;
+      background: var(--tb-surface);
+      display: flex;
+      flex-direction: column;
+      flex: none;
+      margin: auto 0;
+    }
+    .lead-img-wrap {
+      width: 100%;
+      height: 104mm;
+      background: #f5f5f4;
+      overflow: hidden;
+    }
+    .lead-img-wrap img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .plate-caption {
+      font-size: 9.5pt;
+      font-weight: 500;
+      line-height: 1.32;
+      color: #1e293b;
+      padding: 1.7mm 2.8mm;
+      background: var(--tb-surface);
+      border-top: 1px solid var(--tb-border);
+    }
+
+    .words-spot-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2.5mm;
+      background: var(--tb-surface);
+      border: 1.2px solid var(--tb-border);
+      border-radius: 6px;
+      padding: 1.5mm 2.6mm;
+      margin-bottom: 1.5mm;
+      flex-shrink: 0;
+    }
+    .words-spot-hdr {
+      display: flex;
+      flex-direction: column;
+      font-size: 8.8pt;
+      font-weight: 700;
+      color: var(--tb-primary);
+      line-height: 1.18;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .words-spot-ref {
+      font-size: 8pt;
+      font-weight: 600;
+      color: var(--tb-muted);
+    }
+    .words-spot-list {
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 1.5mm;
+      font-size: 8.8pt;
+      line-height: 1.2;
+      color: var(--tb-dark);
+    }
+    .spot-pill {
+      background: #ffffff;
+      border: 1px solid var(--tb-border);
+      border-radius: 4px;
+      padding: 0.9mm 2.2mm;
+      white-space: nowrap;
+    }
+
+    /* ==================== LESSON RECTO (RIGHT PAGE) ==================== */
+    .recto-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      margin: 2.4mm 0 2mm 0;
+      min-height: 0;
+      gap: 3.8mm;
+    }
+    .has-right-graphic .recto-body {
+      gap: 2.2mm;
+    }
+    .has-map-bottom .recto-body {
+      margin: 1.6mm 0 2mm 0;
+      gap: 1.4mm;
+    }
+    .has-map-bottom .part-block {
+      gap: 1.4mm;
+    }
+    .has-map-bottom .pause-check {
+      padding: 1.1mm 2.4mm;
+      font-size: 10pt;
+      line-height: 1.28;
+    }
+    .part-divider {
+      height: 1px;
+      background: var(--tb-border);
+      flex-shrink: 0;
+    }
+    .split-row {
+      display: grid;
+      gap: 4.5mm;
+      align-items: start;
+    }
+    .split-row-img-right {
+      grid-template-columns: 100.5mm 80mm;
+    }
+    .split-row-img-left {
+      grid-template-columns: 80mm 100.5mm;
+    }
+    .split-row-portrait {
+      grid-template-columns: 120.5mm 60mm;
+    }
+    .has-map-bottom .split-row-img-right {
+      grid-template-columns: 129mm 52mm;
+      gap: 4mm;
+    }
+    .has-native-diagram .split-row-img-right {
+      grid-template-columns: 114mm 66.5mm;
+    }
+    .side-media {
+      border: 1.2px solid var(--tb-border);
+      border-radius: 7px;
+      overflow: hidden;
+      background: var(--tb-surface);
+      display: flex;
+      flex-direction: column;
+    }
+    .landscape-media .side-img-wrap {
+      width: 100%;
+      height: 60mm;
+      background: #f5f5f4;
+      overflow: hidden;
+    }
+    .has-map-bottom .landscape-media .side-img-wrap {
+      height: 36mm;
+    }
+    .has-native-diagram .landscape-media .side-img-wrap {
+      height: 52mm;
+    }
+    .portrait-media .side-img-wrap {
+      width: 100%;
+      height: 88mm;
+      background: #ffffff;
+      padding: 0;
+      overflow: hidden;
+    }
+    .side-img-wrap img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Full-width Photo Showcase Blocks on Right Pages (pp. 5, 7, 11, 13) */
+    .showcase-feature {
+      border: 1.2px solid var(--tb-border);
+      border-radius: 7px;
+      overflow: hidden;
+      background: var(--tb-surface);
+      display: flex;
+      flex-direction: column;
+    }
+    .showcase-tall .showcase-img-wrap {
+      width: 100%;
+      height: 68mm;
+      background: #f5f5f4;
+      overflow: hidden;
+    }
+    .showcase-pano .showcase-img-wrap {
+      width: 100%;
+      height: 52mm;
+      background: #f5f5f4;
+      overflow: hidden;
+    }
+    .showcase-img-wrap img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Native d3-geo Doggerland Map Card (Page 3) */
+    .d3-map-svg-wrap {
+      width: 100%;
+      height: 75mm;
+      background: #dbeafe;
+      overflow: hidden;
+    }
+    .d3-map-svg-wrap svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .d3-map-key {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6mm;
+      padding: 1.5mm 3mm;
+      background: #ffffff;
+      border-top: 1px solid var(--tb-border);
+      font-size: 9.6pt;
+      font-weight: 600;
+      color: var(--tb-dark);
+    }
+    .d3-key-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.8mm;
+      white-space: nowrap;
+    }
+    .d3-swatch {
+      width: 4.5mm;
+      height: 3.2mm;
+      border-radius: 2px;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .d3-swatch-land {
+      background: #fef3c7;
+      border: 1.2px solid #92400e;
+    }
+    .d3-swatch-dogger {
+      background: #bbf7d0;
+      border: 1.4px dashed #15803d;
+    }
+    .d3-dot-swatch {
+      width: 3mm;
+      height: 3mm;
+      border-radius: 999px;
+      background: #b45309;
+      border: 1px solid #ffffff;
+      box-shadow: 0 0 0 1px #b45309;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    /* Full-width raster Map graphic (Page 3 Doggerland Map) */
+    .graphic-feature {
+      border: 1.2px solid var(--tb-border);
+      border-radius: 7px;
+      overflow: hidden;
+      background: var(--tb-surface);
+      display: flex;
+      flex-direction: column;
+      width: 149mm;
+      margin: 0 auto;
+    }
+    .graphic-img-wrap {
+      width: 100%;
+      height: 98mm;
+      background: #ffffff;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .graphic-img-wrap img {
+      max-width: 100%;
+      max-height: 100%;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Simplified Print-Native 3-Column Vector Card Deck (Page 9 Tools Comparison >= 9.6pt) */
+    .native-graphic-card {
+      border: 1.4px solid var(--tb-border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+    .ng-banner {
+      background: linear-gradient(90deg, #431407 0%, #92400e 50%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 1.8mm 3.2mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 3mm;
+    }
+    .ng-banner-title {
+      font-size: 10.6pt;
+      font-weight: 700;
+    }
+    .ng-banner-sub {
+      font-size: 9.6pt;
+      font-weight: 500;
+      color: #fef3c7;
+    }
+    .ng-cols {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5mm;
+      padding: 2.4mm;
+      background: #fafaf9;
+    }
+    .ng-col {
+      background: #ffffff;
+      border: 1.3px solid var(--tb-border);
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .ng-col-hdr {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+      padding: 1.8mm 2.2mm;
+      color: #ffffff;
+    }
+    .ng-col-stone .ng-col-hdr { background: #78350f; }
+    .ng-col-bronze .ng-col-hdr { background: #b45309; }
+    .ng-col-iron .ng-col-hdr { background: #1e40af; }
+    .ng-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .ng-col-title {
+      font-size: 10.2pt;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .ng-col-dates {
+      font-size: 9.6pt;
+      font-weight: 500;
+      opacity: 0.94;
+      line-height: 1.15;
+    }
+    .ng-rows {
+      padding: 1.8mm 2.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4mm;
+      flex: 1;
+    }
+    .ng-row {
+      font-size: 9.6pt;
+      line-height: 1.28;
+      color: var(--tb-ink);
+      border-bottom: 1px solid #f1f5f9;
+      padding-bottom: 1.1mm;
+    }
+    .ng-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .ng-pill {
+      margin: 0 2mm 2mm 2mm;
+      padding: 1.2mm 2mm;
+      border-radius: 4px;
+      font-size: 9.6pt;
+      font-weight: 700;
+      text-align: center;
+    }
+    .ng-col-stone .ng-pill { background: #fef3c7; color: #78350f; }
+    .ng-col-bronze .ng-pill { background: #ffedd5; color: #9a3412; }
+    .ng-col-iron .ng-pill { background: #dbeafe; color: #1e3a8a; }
+
+    .big-q-bridge {
+      margin-top: auto;
+      background: var(--tb-tint);
+      border: 1.3px solid var(--tb-tint-border);
+      border-left: 4.5px solid var(--tb-primary);
+      border-radius: 5px;
+      padding: 1.7mm 3mm;
+      font-size: 10pt;
+      font-weight: 500;
+      line-height: 1.32;
+      color: var(--tb-dark);
+      flex-shrink: 0;
+    }
+    .bridge-label {
+      font-weight: 700;
+      color: var(--tb-primary);
+    }
+    .bridge-hint {
+      font-weight: 600;
+      color: var(--tb-muted);
+      white-space: nowrap;
+    }
+
+    /* ==================== PAGE 14: HOW BRITAIN CHANGED + 6 PARTNER CHECKS (>= 10pt) ==================== */
+    .ref-hdr-block {
+      margin: 1.8mm 0 1.4mm 0;
+      flex-shrink: 0;
+    }
+    .ref-title {
+      font-size: 16pt;
+      font-weight: 700;
+      color: var(--tb-dark);
+      line-height: 1.18;
+      margin-bottom: 0.6mm;
+    }
+    .ref-subtitle {
+      font-size: 10pt;
+      font-weight: 500;
+      color: #334155;
+      line-height: 1.3;
+    }
+
+    .four-ages-wrap {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.6mm;
+      margin: 1mm 0 1.8mm 0;
+      min-height: 0;
+    }
+    .era-row {
+      display: grid;
+      grid-template-columns: 45mm 1fr;
+      gap: 3mm;
+      align-items: center;
+      background: var(--tb-surface);
+      border: 1.2px solid var(--tb-border);
+      border-radius: 7px;
+      padding: 2mm 2.8mm;
+    }
+    .era-thumb {
+      width: 45mm;
+      height: 33mm;
+      border-radius: 5px;
+      overflow: hidden;
+      border: 1px solid var(--tb-border);
+      background: #e7e5e4;
+    }
+    .era-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .era-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1mm;
+    }
+    .era-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2mm;
+    }
+    .era-title {
+      font-size: 10.8pt;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .era-date-pill {
+      color: #ffffff;
+      font-size: 10pt;
+      font-weight: 700;
+      padding: 0.6mm 2.2mm;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .era-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6mm;
+    }
+    .era-bullet {
+      font-size: 10pt;
+      line-height: 1.26;
+      color: var(--tb-ink);
+    }
+    .era-arrow-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: var(--tb-accent);
+      height: 3.4mm;
+      flex-shrink: 0;
+    }
+
+    .partner-checks-card {
+      background: var(--tb-tint);
+      border: 1.4px solid var(--tb-tint-border);
+      border-left: 5px solid var(--tb-primary);
+      border-radius: 7px;
+      padding: 2.2mm 3.2mm;
+      margin-bottom: 1.6mm;
+      flex-shrink: 0;
+    }
+    .pc-hdr {
+      font-size: 10.8pt;
+      font-weight: 700;
+      color: var(--tb-primary);
+      margin-bottom: 1.4mm;
+    }
+    .pc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.3mm 3.5mm;
+    }
+    .pc-item {
+      display: flex;
+      align-items: baseline;
+      gap: 1.4mm;
+      font-size: 10pt;
+      line-height: 1.28;
+      color: var(--tb-ink);
+    }
+    .pc-num {
+      font-weight: 700;
+      color: var(--tb-primary);
+      flex-shrink: 0;
+    }
+    .pc-page {
+      font-weight: 700;
+      color: var(--tb-primary);
+      white-space: nowrap;
+    }
+
+    /* ==================== PAGE 15: PICTURE WORD BANK (12 DUAL-CODED CARDS >= 10pt) ==================== */
+    .pwb-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: repeat(6, 1fr);
+      gap: 2.4mm 2.8mm;
+      margin: 0.8mm 0 1.6mm 0;
+      min-height: 0;
+    }
+    .pwb-card {
+      border: 1.2px solid var(--tb-border);
+      border-left: 4px solid var(--tb-primary);
+      border-radius: 6px;
+      padding: 1.8mm 2.2mm;
+      background: #fffdf9;
+      display: grid;
+      grid-template-columns: 25mm 1fr;
+      gap: 2.4mm;
+      align-items: center;
+      min-height: 0;
+    }
+    .pwb-thumb {
+      width: 25mm;
+      height: 29mm;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid var(--tb-border);
+      background: #f5f5f4;
+    }
+    .pwb-thumb img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .pwb-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1mm;
+      min-width: 0;
+    }
+    .pwb-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1.5mm;
+      flex-wrap: wrap;
+    }
+    .pwb-term {
+      font-size: 10.6pt;
+      font-weight: 700;
+      color: var(--tb-dark);
+      line-height: 1.18;
+    }
+    .pwb-syl {
+      font-size: 10pt;
+      font-weight: 600;
+      color: var(--tb-primary);
+      line-height: 1.18;
+    }
+    .pwb-lesson-tag {
+      font-size: 10pt;
+      font-weight: 600;
+      color: var(--tb-muted);
+      line-height: 1.18;
+    }
+    .pwb-def {
+      font-size: 10pt;
+      font-weight: 400;
+      line-height: 1.24;
+      color: #1e293b;
+    }
+
+    /* ==================== PAGE 16: BACK COVER TIMELINE & BIG IDEAS (>= 10pt) ==================== */
+    .spine-wrap {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      flex: 1;
+      margin: 1mm 0 2.5mm 0;
+      padding-left: 2mm;
+    }
+    .spine-list {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2.8mm;
+    }
+    .spine-list::before {
+      content: '';
+      position: absolute;
+      left: 3.6mm;
+      top: 5mm;
+      bottom: 8mm;
+      width: 2.5px;
+      background: var(--tb-tint-border);
+    }
+    .ms-row {
+      position: relative;
+      display: grid;
+      grid-template-columns: 7.5mm 1fr;
+      gap: 3mm;
+      align-items: start;
+    }
+    .ms-node {
+      width: 7.5mm;
+      height: 7.5mm;
+      border-radius: 999px;
+      background: var(--tb-primary);
+      color: #ffffff;
+      font-size: 10pt;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 2;
+      margin-top: 1.8mm;
+    }
+    .ms-card {
+      background: var(--tb-surface);
+      border: 1.2px solid var(--tb-border);
+      border-radius: 6px;
+      padding: 2.4mm 3.4mm;
+    }
+    .ms-top {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 2.2mm;
+      margin-bottom: 0.7mm;
+    }
+    .ms-date-pill {
+      background: var(--tb-primary);
+      color: #ffffff;
+      font-size: 10pt;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 4px;
+    }
+    .ms-title {
+      font-size: 10.8pt;
+      font-weight: 700;
+      color: var(--tb-dark);
+    }
+    .ms-pages-pill {
+      margin-left: auto;
+      font-size: 10pt;
+      font-weight: 700;
+      color: var(--tb-primary);
+      background: var(--tb-tint);
+      border: 1px solid var(--tb-tint-border);
+      padding: 0.5px 7px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .ms-desc {
+      font-size: 10pt;
+      font-weight: 400;
+      line-height: 1.32;
+      color: #1e293b;
+    }
+    .big-ideas-box {
+      background: var(--tb-tint);
+      border: 1.5px solid var(--tb-tint-border);
+      border-left: 5px solid var(--tb-primary);
+      border-radius: 7px;
+      padding: 2.8mm 3.8mm;
+      margin-bottom: 2.2mm;
+      flex-shrink: 0;
+    }
+    .big-ideas-hdr {
+      font-size: 11pt;
+      font-weight: 700;
+      color: var(--tb-primary);
+      margin-bottom: 1.2mm;
+    }
+    .big-idea-p {
+      font-size: 10pt;
+      font-weight: 400;
+      line-height: 1.34;
+      color: var(--tb-ink);
+      margin-bottom: 1.2mm;
+    }
+    .big-idea-p:last-child {
+      margin-bottom: 0;
+    }
+    .imprint-box {
+      background: var(--tb-surface);
+      border: 1.2px solid var(--tb-border);
+      border-radius: 6px;
+      padding: 2.2mm 3.4mm;
+      font-size: 10pt;
+      font-weight: 500;
+      line-height: 1.34;
+      color: var(--tb-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4mm;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <div>${esc(unitCoverTitle)} • 16-Page Illustrated KS2 Classroom Textbook</div>
+    <div class="toolbar-actions">
+      <a href="/?view=lessons&amp;unit=${esc(unitId)}">← Back to Unit Hub</a>
+      <a href="/pdfs/${esc(unitId)}_textbook.pdf" download>⬇ Download PDF</a>
+      <button onclick="window.print()">🖨 Print A3 Booklet (4 Sheets)</button>
+    </div>
+  </div>
+
+  <!-- PAGE 1: ILLUSTRATED FRONT COVER -->
+  <div class="tb-page page-cover page-recto" data-page="1" id="page-1">
+    <div class="cover-frame">
+      <div class="cover-top-bar">
+        <span class="cover-badge">Key Stage 2 • Illustrated Classroom Textbook</span>
+        <span class="cover-dept" data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span>
+      </div>
+
+      <div class="cover-title-block">
+        <h1>${esc(unitCoverTitle)}</h1>
+        <div class="cover-subtitle">${esc(unitSubtitle)}</div>
+      </div>
+
+      <figure class="cover-hero-figure">
+        <img src="${coverUri}" alt="${esc(coverCaption)}" style="object-position: ${esc(coverPos)};" />
+        <figcaption class="cover-hero-cap">${esc(coverCaption)}</figcaption>
+      </figure>
+
+      <div class="cover-enquiry-box">
+        <div class="cover-enquiry-label">Our Big Question</div>
+        <div class="cover-enquiry-text">${esc(unitData.enquiry || unitData.enquiry_question)}</div>
+      </div>
+
+      <div class="cover-toc-wrap">
+        <div class="cover-toc-hdr">Inside This Textbook</div>
+        <div class="toc-grid">
+          ${tocHtml}
+        </div>
+      </div>
+
+      <div class="cover-ref-strip">
+        <span class="cover-ref-item">Page 14: How Britain Changed</span>
+        <span class="cover-ref-sep">•</span>
+        <span class="cover-ref-item">Page 15: Picture Word Bank</span>
+        <span class="cover-ref-sep">•</span>
+        <span class="cover-ref-item">Page 16: Timeline &amp; Big Ideas</span>
+      </div>
+
+      <div class="cover-imprint">
+        <span>HistoryStep • Reusable Classroom Reading Edition</span>
+        <span class="cover-sheets-pill">16 Pages • 4 A3 Sheets</span>
+      </div>
+    </div>
+  </div>
+
+  ${spreadsHtml}
+
+  <!-- PAGE 14: HOW BRITAIN CHANGED + 6 QUICK PARTNER CHECKS -->
+  <div class="tb-page page-verso ref-page" data-page="14" id="page-14">
+    <div class="tb-head">
+      <span>The Big Picture • Four Ages</span>
+      <span>How Britain Changed</span>
+    </div>
+
+    <div class="ref-hdr-block">
+      <h2 class="ref-title">How Britain Changed</h2>
+      <p class="ref-subtitle">Compare homes, tools, and big breakthroughs across 800,000 years of prehistory.</p>
+    </div>
+
+    <div class="four-ages-wrap">
+      ${fourAgesHtml}
+    </div>
+
+    <div class="partner-checks-card">
+      <div class="pc-hdr">6 Quick Partner Checks (Talk Together — Do Not Write in This Book)</div>
+      <div class="pc-grid">
+        ${partnerChecksHtml}
+      </div>
+    </div>
+
+    <div class="tb-foot">
+      <span>HistoryStep • Key Stage 2 Illustrated Textbook</span>
+      <span class="tb-pg-pill">Page 14 of 16</span>
+    </div>
+  </div>
+
+  <!-- PAGE 15: PICTURE WORD BANK (12 DUAL-CODED CARDS) -->
+  <div class="tb-page page-recto ref-page" data-page="15" id="page-15">
+    <div class="tb-head">
+      <span>Illustrated Glossary</span>
+      <span>Picture Word Bank</span>
+    </div>
+
+    <div class="ref-hdr-block">
+      <h2 class="ref-title">Picture Word Bank</h2>
+      <p class="ref-subtitle">Match each key prehistoric word with its real artefact or place, and clap the syllable parts aloud.</p>
+    </div>
+
+    <div class="pwb-grid">
+      ${wordBankHtml}
+    </div>
+
+    <div class="tb-foot">
+      <span>HistoryStep • Key Stage 2 Illustrated Textbook</span>
+      <span class="tb-pg-pill">Page 15 of 16</span>
+    </div>
+  </div>
+
+  <!-- PAGE 16: OUTSIDE BACK COVER — TIMELINE & BIG IDEAS -->
+  <div class="tb-page page-back-cover page-verso ref-page" data-page="16" id="page-16">
+    <div class="tb-head">
+      <span>Prehistoric Britain Timeline</span>
+      <span>${esc(periodLabel)}</span>
+    </div>
+
+    <div class="ref-hdr-block">
+      <h2 class="ref-title">Prehistoric Britain Timeline</h2>
+      <p class="ref-subtitle">Six Big Turning Points from Ice Age Footprints to Roman Britain</p>
+    </div>
+
+    <div class="spine-wrap">
+      <div class="spine-list">
+        ${milestonesHtml}
+      </div>
+    </div>
+
+    <div class="big-ideas-box">
+      <div class="big-ideas-hdr">Two Big Ideas to Talk About</div>
+      ${bigIdeas
+        .map(
+          (b) =>
+            `<p class="big-idea-p"><strong>${esc(b.label)}</strong> ${esc(b.text)}</p>`
+        )
+        .join('\n')}
+    </div>
+
+    <div class="imprint-box">
+      <div>
+        <strong>HistoryStep • Key Stage 2 Illustrated Classroom Textbook</strong><br>
+        <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • Reusable Classroom Copy (Please Do Not Write Inside)
+      </div>
+      <div style="text-align:right; white-space:nowrap;">
+        16 Pages • 4 A3 Sheets<br>
+        100% Commercially Cleared
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var school = (params.get('school') || '').trim().slice(0, 80);
+        if (school) {
+          document.querySelectorAll('.school-brand-target').forEach(function (el) {
+            el.textContent = school;
+          });
+        }
+      } catch (_) {}
+    })();
+  </script>
+</body>
+</html>`;
+}
+
+module.exports = {
+  buildKs2IllustratedTextbookHtml,
+};

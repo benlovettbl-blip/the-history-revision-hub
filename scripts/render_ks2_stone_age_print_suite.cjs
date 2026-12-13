@@ -3,7 +3,7 @@
  *
  * HISTORYSTEP — COMPLETE PRINT REPROGRAPHICS COMPILER FOR KS2 STONE AGE TO IRON AGE
  * Dynamically compiles 100% synchronized HTML & PDF print editions from canonical data/ks2_stone_to_iron_age.json:
- *   1. 12-Page Master Classroom Textbook (Single Wide-Margin Column, 3 Folded A3 Sheets)
+ *   1. 16-Page Illustrated Classroom Textbook (4 Folded A3 Sheets, v4)
  *   2. 6 × 2-Page A4 Primary Enquiry Worksheets (L01–L06)
  *   3. 16-Page Master Pupil Workbook (4 Folded A3 Sheets, Primary Ruled Lines + Universal Historian Scaffolding)
  *   4. 4-Page Knowledge Retrieval Companion (24 Questions + Marking Bank, 1 Folded A3 Sheet)
@@ -24,6 +24,7 @@ const {
   auditAndPrintKs2Pdf,
   resolveChromeExecutablePath,
 } = require('./components/ks2_worksheet_engine.cjs');
+const { compileKs2IllustratedTextbook } = require('./render_ks2_illustrated_textbook.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT_DIR, 'data', 'ks2_stone_to_iron_age.json');
@@ -1001,7 +1002,7 @@ function buildSchemeOfWorkHtml(unitData) {
     <div class="panel" style="border-left-color:#b45309; background:#fffbeb;">
       <h3>3. Complete Print &amp; Digital Classroom Suite</h3>
       <ul>
-        <li><strong>12-Page Classroom Textbook:</strong> Reusable single-column reading book (3 folded A3 sheets).</li>
+        <li><strong>16-Page Illustrated Classroom Textbook:</strong> Reusable illustrated reading book (4 folded A3 sheets).</li>
         <li><strong>16-Page Master Pupil Workbook OR 6 Standalone 2-Page A4 Worksheets:</strong> Generous primary ruled lines.</li>
         <li><strong>4-Page Retrieval Companion (24 Questions) + Interactive Chronology Slider &amp; Oracy Arena.</strong></li>
       </ul>
@@ -1218,14 +1219,8 @@ async function main() {
   const worksheetsOnly = process.argv.includes('--worksheets-only');
   try {
     if (buildAll || textbookOnly) {
-      console.log('🖨️  1/6 Compiling 12-Page Classroom Textbook...');
-      await auditAndPrintPdf(
-        browser,
-        buildTextbookHtml(unitData),
-        [path.join(PUB_UNIT_DIR, 'textbook.html'), path.join(SRC_UNIT_DIR, 'textbook.html')],
-        [path.join(PUB_PDF_DIR, 'ks2_stone_to_iron_age_textbook.pdf'), path.join(PUB_STONE_PDF_DIR, 'ks2_stone_to_iron_age_textbook.pdf')],
-        '.tb-page'
-      );
+      console.log('🖨️  1/6 Compiling 16-Page Illustrated Classroom Textbook (v4)...');
+      await compileKs2IllustratedTextbook('ks2_stone_to_iron_age');
       if (textbookOnly) return;
     }
 

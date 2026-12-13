@@ -211,7 +211,7 @@ const UNIT_HEALTH_DATA = [
     enquiries: '6 Enquiries',
     hours: '6–9 Hours',
     workbookText: '16-Page Pupil Workbook',
-    textbookText: '12-Page Classroom Textbook',
+    textbookText: '16-Page Illustrated Textbook',
     mapText: 'Doggerland, Skara Brae, Stonehenge & Hillforts Map',
     workbookPdf: '/pdfs/ks2_stone_to_iron_age_pupil_workbook.pdf',
     textbookPdf: '/pdfs/ks2_stone_to_iron_age_textbook.pdf',

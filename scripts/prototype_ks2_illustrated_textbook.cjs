@@ -1,0 +1,594 @@
+/**
+ * scripts/prototype_ks2_illustrated_textbook.cjs
+ *
+ * Prototype CLI compiler, automated 5-gate QA auditor, and 2x spread screenshot generator
+ * for the 16-Page Illustrated KS2 Classroom Textbook (v2).
+ *
+ * Prototype outputs live strictly inside gitignored `temp_backups/ks2_illustrated_textbook_prototype/`
+ * without modifying any unit JSON, public/pdfs/, public/units/, or R2 manifests.
+ */
+
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const puppeteer = require('puppeteer');
+const sharp = require('sharp');
+const pdfParse = require('pdf-parse');
+const { resolveChromeExecutablePath } = require('./components/ks2_worksheet_engine.cjs');
+const { buildKs2IllustratedTextbookHtml } = require('./components/ks2_illustrated_textbook_engine.cjs');
+
+const ROOT_DIR = path.resolve(__dirname, '..');
+const OUT_DIR = path.join(ROOT_DIR, 'temp_backups', 'ks2_illustrated_textbook_prototype');
+const SPREADS_DIR = path.join(OUT_DIR, 'spreads');
+
+function stripTags(s) {
+  return String(s || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+async function stitchSpreadPng(leftPngBuf, rightPngBuf, outPath) {
+  const targetPageW = 1080;
+  const leftResized = await sharp(leftPngBuf)
+    .resize({ width: targetPageW })
+    .toBuffer({ resolveWithObject: true });
+  const rightResized = await sharp(rightPngBuf)
+    .resize({ width: targetPageW })
+    .toBuffer({ resolveWithObject: true });
+
+  const pageH = Math.max(leftResized.info.height, rightResized.info.height);
+  const padX = 28;
+  const padY = 26;
+  const totalW = targetPageW * 2 + padX * 2;
+  const totalH = pageH + padY * 2;
+
+  const spineX = padX + targetPageW;
+  const spineOverlaySvg = Buffer.from(`
+    <svg width="${totalW}" height="${totalH}" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="spineLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#0f172a" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#0f172a" stop-opacity="0.16"/>
+        </linearGradient>
+        <linearGradient id="spineRight" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#0f172a" stop-opacity="0.16"/>
+          <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <rect x="${padX - 2}" y="${padY - 2}" width="${targetPageW * 2 + 4}" height="${pageH + 4}" fill="none" stroke="#94a3b8" stroke-width="2"/>
+      <rect x="${spineX - 22}" y="${padY}" width="22" height="${pageH}" fill="url(#spineLeft)"/>
+      <rect x="${spineX}" y="${padY}" width="22" height="${pageH}" fill="url(#spineRight)"/>
+      <line x1="${spineX}" y1="${padY}" x2="${spineX}" y2="${padY + pageH}" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.5"/>
+    </svg>
+  `);
+
+  await sharp({
+    create: {
+      width: totalW,
+      height: totalH,
+      channels: 4,
+      background: { r: 226, g: 232, b: 240, alpha: 1 },
+    },
+  })
+    .composite([
+      { input: leftResized.data, left: padX, top: padY },
+      { input: rightResized.data, left: padX + targetPageW, top: padY },
+      { input: spineOverlaySvg, left: 0, top: 0 },
+    ])
+    .png({ compressionLevel: 9 })
+    .toFile(outPath);
+}
+
+async function run() {
+  const unitId = process.argv[2] || 'ks2_stone_to_iron_age';
+
+  if (unitId === 'ks2_ww2') {
+    throw new Error('BLOCKED: ks2_ww2 is frozen for January teaching and must NEVER be modified.');
+  }
+
+  const dataPath = path.join(ROOT_DIR, 'data', `${unitId}.json`);
+  if (!fs.existsSync(dataPath)) {
+    throw new Error(`Unit JSON not found: ${dataPath}`);
+  }
+
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+  fs.mkdirSync(SPREADS_DIR, { recursive: true });
+
+  const unitData = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+  const htmlPath = path.join(OUT_DIR, `${unitId}_textbook_16p_prototype.html`);
+  const pdfPath = path.join(OUT_DIR, `${unitId}_textbook_16p_prototype.pdf`);
+
+  const rawHtml = await buildKs2IllustratedTextbookHtml(unitData);
+  fs.writeFileSync(htmlPath, rawHtml, 'utf8');
+
+  const execPath = resolveChromeExecutablePath();
+  const browser = await puppeteer.launch({
+    headless: 'new',
+    ...(execPath ? { executablePath: execPath } : {}),
+    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-gpu'],
+  });
+
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+    const fileUrl = 'file:///' + htmlPath.replace(/\\/g, '/');
+    await page.goto(fileUrl, { waitUntil: 'load', timeout: 60000 });
+    await page.emulateMediaType('print');
+    await page.evaluateHandle('document.fonts.ready');
+
+    // Bounded pre-PDF micro-calibrator: checks BOTH pg.scrollHeight > pg.clientHeight AND
+    // inner container spillover / footer clearance (< 6px). Never lowers story prose < 12.5pt or pp. 14-16 < 10pt.
+    await page.evaluate(() => {
+      function hasCollisionOrOverflow(pg) {
+        if (pg.scrollHeight > pg.clientHeight) return true;
+        const foot = pg.querySelector('.tb-foot');
+        const recto = pg.querySelector('.recto-body');
+        if (recto && recto.scrollHeight > recto.clientHeight + 1) return true;
+        if (foot && recto) {
+          const footTop = foot.getBoundingClientRect().top;
+          let maxChildBottom = 0;
+          for (const ch of recto.children) {
+            const r = ch.getBoundingClientRect();
+            if (r.bottom > maxChildBottom) maxChildBottom = r.bottom;
+          }
+          if (maxChildBottom > footTop - 6) return true;
+        }
+        return false;
+      }
+
+      const pages = Array.from(document.querySelectorAll('.tb-page'));
+      for (const pg of pages) {
+        let safety = 0;
+        while (hasCollisionOrOverflow(pg) && safety < 28) {
+          safety += 1;
+          const leadWrap = pg.querySelector('.lead-img-wrap');
+          if (leadWrap) {
+            const curH = parseFloat(getComputedStyle(leadWrap).height);
+            if (curH > 220) {
+              leadWrap.style.height = `${Math.max(220, curH - 8)}px`;
+              continue;
+            }
+          }
+          const mapWrap = pg.querySelector('.d3-map-svg-wrap');
+          if (mapWrap) {
+            const curH = parseFloat(getComputedStyle(mapWrap).height);
+            if (curH > 225) {
+              mapWrap.style.height = `${Math.max(225, curH - 6)}px`;
+              continue;
+            }
+          }
+          const showcaseWrap = pg.querySelector('.showcase-img-wrap');
+          if (showcaseWrap) {
+            const curH = parseFloat(getComputedStyle(showcaseWrap).height);
+            if (curH > 165) {
+              showcaseWrap.style.height = `${Math.max(165, curH - 6)}px`;
+              continue;
+            }
+          }
+          const graphicWrap = pg.querySelector('.graphic-img-wrap');
+          if (graphicWrap) {
+            const curH = parseFloat(getComputedStyle(graphicWrap).height);
+            if (curH > 365) {
+              graphicWrap.style.height = `${Math.max(365, curH - 5)}px`;
+              continue;
+            }
+          }
+          const sideWraps = Array.from(pg.querySelectorAll('.landscape-media .side-img-wrap'));
+          let adjustedSide = false;
+          for (const sw of sideWraps) {
+            const curH = parseFloat(getComputedStyle(sw).height);
+            if (curH > 140) {
+              sw.style.height = `${Math.max(140, curH - 5)}px`;
+              adjustedSide = true;
+            }
+          }
+          if (adjustedSide) continue;
+
+          const portraitWraps = Array.from(pg.querySelectorAll('.portrait-media .side-img-wrap'));
+          let adjustedPortrait = false;
+          for (const pw of portraitWraps) {
+            const curH = parseFloat(getComputedStyle(pw).height);
+            if (curH > 210) {
+              pw.style.height = `${Math.max(210, curH - 6)}px`;
+              adjustedPortrait = true;
+            }
+          }
+          if (adjustedPortrait) continue;
+
+          const cs = getComputedStyle(pg);
+          const pt = parseFloat(cs.paddingTop);
+          const pb = parseFloat(cs.paddingBottom);
+          if (pt > 26 && pb > 26) {
+            pg.style.paddingTop = `${Math.max(25, pt - 2)}px`;
+            pg.style.paddingBottom = `${Math.max(25, pb - 2)}px`;
+            continue;
+          }
+          break;
+        }
+      }
+    });
+
+    const calibratedHtml = await page.content();
+    fs.writeFileSync(htmlPath, calibratedHtml, 'utf8');
+
+    const expectedCaptions = [];
+    for (const lesson of unitData.lessons) {
+      for (const b of lesson.narrative_blocks || []) {
+        expectedCaptions.push(stripTags(b.caption || b.image_caption || ''));
+      }
+    }
+
+    const audit = await page.evaluate((captionsList) => {
+      const pages = Array.from(document.querySelectorAll('.tb-page'));
+
+      // Gate A: Font, All-Caps & Italic Check
+      const lexendLoaded = Array.from(document.fonts).some(
+        (f) => f.family.replace(/['"]/g, '') === 'Lexend' && f.status === 'loaded'
+      );
+      const cinzelHits = [];
+      const italicHits = [];
+      const uppercaseHits = [];
+      const allEls = document.querySelectorAll('.tb-page *');
+      for (const el of allEls) {
+        const cs = getComputedStyle(el);
+        if (/cinzel/i.test(cs.fontFamily)) {
+          cinzelHits.push(el.tagName + '.' + el.className);
+        }
+        if (cs.fontStyle === 'italic' && el.textContent && el.textContent.trim()) {
+          italicHits.push(el.tagName + '.' + el.className);
+        }
+      }
+      const headings = document.querySelectorAll('h1, h2, h3, .part-title, .lesson-title, .ref-title');
+      for (const h of headings) {
+        if (getComputedStyle(h).textTransform === 'uppercase') {
+          uppercaseHits.push(h.tagName + ': ' + h.textContent.trim().slice(0, 40));
+        }
+      }
+
+      // Gate B: Computed Font-Size Audit
+      const prosePxList = [];
+      const refViolations = [];
+      const nativeGraphicViolations = [];
+
+      pages.forEach((pg, idx) => {
+        const pgNum = idx + 1;
+        if (pgNum >= 2 && pgNum <= 13) {
+          pg.querySelectorAll('.story-p').forEach((p) => {
+            const px = parseFloat(getComputedStyle(p).fontSize);
+            prosePxList.push({ page: pgNum, px, pt: +(px * 0.75).toFixed(2) });
+          });
+        }
+        if (pgNum >= 14 && pgNum <= 16) {
+          const walker = document.createTreeWalker(pg, NodeFilter.SHOW_TEXT, null);
+          let node;
+          const seenEls = new Set();
+          while ((node = walker.nextNode())) {
+            if (!node.nodeValue || !node.nodeValue.trim()) continue;
+            const el = node.parentElement;
+            if (!el || seenEls.has(el)) continue;
+            seenEls.add(el);
+            const px = parseFloat(getComputedStyle(el).fontSize);
+            if (px < 13.25) {
+              refViolations.push({
+                page: pgNum,
+                tag: el.tagName + '.' + el.className,
+                px,
+                pt: +(px * 0.75).toFixed(2),
+                sample: node.nodeValue.trim().slice(0, 40),
+              });
+            }
+          }
+        }
+      });
+
+      const nativeCards = Array.from(document.querySelectorAll('.native-graphic-card'));
+      nativeCards.forEach((card) => {
+        const walker = document.createTreeWalker(card, NodeFilter.SHOW_TEXT, null);
+        let node;
+        const seenEls = new Set();
+        while ((node = walker.nextNode())) {
+          if (!node.nodeValue || !node.nodeValue.trim()) continue;
+          const el = node.parentElement;
+          if (!el || seenEls.has(el)) continue;
+          seenEls.add(el);
+          const px = parseFloat(getComputedStyle(el).fontSize);
+          if (px < 12.6) {
+            nativeGraphicViolations.push({
+              tag: el.tagName + '.' + el.className,
+              px,
+              pt: +(px * 0.75).toFixed(2),
+              sample: node.nodeValue.trim().slice(0, 40),
+            });
+          }
+        }
+      });
+
+      // Gate C: Overflow, Inner Container Spill & Footer Clearance Audit
+      const pageMetrics = pages.map((pg, idx) => {
+        const pgNum = idx + 1;
+        const clientH = pg.clientHeight;
+        const scrollH = pg.scrollHeight;
+        let overflow = scrollH - clientH;
+
+        const foot = pg.querySelector('.tb-foot');
+        const recto = pg.querySelector('.recto-body');
+        const fourAges = pg.querySelector('.four-ages-wrap');
+        const pwbGrid = pg.querySelector('.pwb-grid');
+        let footerClearancePx = null;
+        if (recto) {
+          const rectoSpill = recto.scrollHeight - recto.clientHeight;
+          if (rectoSpill > 1) overflow = Math.max(overflow, rectoSpill);
+        }
+        if (fourAges) {
+          const faSpill = fourAges.scrollHeight - fourAges.clientHeight;
+          if (faSpill > 1) overflow = Math.max(overflow, faSpill);
+        }
+        if (pwbGrid) {
+          const pwbSpill = pwbGrid.scrollHeight - pwbGrid.clientHeight;
+          if (pwbSpill > 1) overflow = Math.max(overflow, pwbSpill);
+        }
+        if (foot) {
+          const footTop = foot.getBoundingClientRect().top;
+          let prevBottom = 0;
+          for (const ch of pg.children) {
+            if (ch === foot) break;
+            if (ch === recto) {
+              for (const rch of recto.children) {
+                const rr = rch.getBoundingClientRect();
+                if (rr.height > 0 && rr.bottom > prevBottom) prevBottom = rr.bottom;
+              }
+            } else {
+              const r = ch.getBoundingClientRect();
+              if (r.height > 0 && r.bottom > prevBottom) prevBottom = r.bottom;
+            }
+          }
+          footerClearancePx = Math.round(footTop - prevBottom);
+          if (footerClearancePx < 6) {
+            overflow = Math.max(overflow, 6 - footerClearancePx);
+          }
+        }
+
+        const pgRect = pg.getBoundingClientRect();
+        const padBottom = parseFloat(getComputedStyle(pg).paddingBottom) || 0;
+        const usableH = clientH - padBottom;
+        let maxBottom = pgRect.top;
+        for (const ch of pg.children) {
+          const r = ch.getBoundingClientRect();
+          if (r.height > 0 && r.bottom > maxBottom) maxBottom = r.bottom;
+        }
+        const usedH = maxBottom - pgRect.top;
+        const fillPct = Math.round((usedH / usableH) * 1000) / 10;
+
+        return { page: pgNum, clientH, scrollH, overflow, footerClearancePx, fillPct };
+      });
+
+      // Gate D: Image, Native Graphic & Caption Audit
+      const imgs = Array.from(document.querySelectorAll('.tb-page img'));
+      const brokenImgs = imgs
+        .filter((img) => !img.complete || img.naturalWidth === 0)
+        .map((img) => img.alt || 'unnamed');
+
+      const graphicCheck = Array.from(document.querySelectorAll('.graphic-img-wrap img')).map((img) => {
+        const rect = img.getBoundingClientRect();
+        const natAr = img.naturalHeight ? img.naturalWidth / img.naturalHeight : 1.5;
+        const visibleWpx = Math.min(rect.width, rect.height * natAr);
+        const visibleWmm = +(visibleWpx / 3.7795).toFixed(1);
+        return {
+          alt: img.alt.slice(0, 42),
+          objectFit: getComputedStyle(img).objectFit,
+          boxWidthMm: +(rect.width / 3.7795).toFixed(1),
+          visibleWidthMm: visibleWmm,
+          visibleHeightMm: +(rect.height / 3.7795).toFixed(1),
+        };
+      });
+
+      const portraitCheck = Array.from(document.querySelectorAll('.portrait-media img')).map((img) => {
+        const rect = img.getBoundingClientRect();
+        return {
+          alt: img.alt.slice(0, 42),
+          objectFit: getComputedStyle(img).objectFit,
+          widthMm: +(rect.width / 3.7795).toFixed(1),
+          heightMm: +(rect.height / 3.7795).toFixed(1),
+        };
+      });
+
+      const bodyText = document.body.innerText.replace(/\s+/g, ' ');
+      const missingCaptions = captionsList.filter((c) => c && !bodyText.includes(c));
+
+      const multiRowWordsToSpot = [];
+      document.querySelectorAll('.words-spot-list').forEach((list, idx) => {
+        const pills = Array.from(list.querySelectorAll('.spot-pill'));
+        if (pills.length > 1) {
+          const top0 = pills[0].offsetTop;
+          const wrapped = pills.some((p) => Math.abs(p.offsetTop - top0) > 4);
+          if (wrapped) multiRowWordsToSpot.push(`Lesson ${idx + 1}`);
+        }
+      });
+
+      // SVG Doggerland Map Quality Gate (0 text overlaps, 0 edge clips, >= 9.5pt labels)
+      const mapSvgViolations = [];
+      const mapSvg = document.querySelector('.d3-doggerland-map svg');
+      if (!mapSvg) {
+        mapSvgViolations.push('Missing .d3-doggerland-map svg');
+      } else {
+        const svgRect = mapSvg.getBoundingClientRect();
+        const scaleFactor = svgRect.width / 700;
+        const textEls = Array.from(mapSvg.querySelectorAll('text'));
+        const boxes = textEls.map((t) => {
+          const r = t.getBoundingClientRect();
+          const rawPx = parseFloat(getComputedStyle(t).fontSize);
+          const actualPx = rawPx * scaleFactor;
+          return { text: t.textContent.trim(), r, actualPx };
+        });
+        for (const b of boxes) {
+          if (b.actualPx < 12.6) {
+            mapSvgViolations.push(`Tiny map label "${b.text}": ${(b.actualPx * 0.75).toFixed(2)}pt`);
+          }
+          if (
+            b.r.left < svgRect.left + 2 ||
+            b.r.right > svgRect.right - 2 ||
+            b.r.top < svgRect.top + 2 ||
+            b.r.bottom > svgRect.bottom - 2
+          ) {
+            mapSvgViolations.push(`Clipped map label "${b.text}"`);
+          }
+        }
+        for (let i = 0; i < boxes.length; i++) {
+          for (let j = i + 1; j < boxes.length; j++) {
+            const a = boxes[i].r;
+            const b = boxes[j].r;
+            const pad = 1;
+            const overlaps = !(
+              a.right + pad < b.left ||
+              a.left - pad > b.right ||
+              a.bottom + pad < b.top ||
+              a.top - pad > b.bottom
+            );
+            if (overlaps) {
+              mapSvgViolations.push(`Overlap: "${boxes[i].text}" vs "${boxes[j].text}"`);
+            }
+          }
+        }
+      }
+
+      return {
+        pageCount: pages.length,
+        lexendLoaded,
+        cinzelHits,
+        italicHits,
+        uppercaseHits,
+        prosePxList,
+        refViolations,
+        nativeCardCount: nativeCards.length,
+        nativeGraphicViolations,
+        mapSvgViolations,
+        pageMetrics,
+        totalImgs: imgs.length,
+        brokenImgs,
+        graphicCheck,
+        portraitCheck,
+        missingCaptions,
+        multiRowWordsToSpot,
+      };
+    }, expectedCaptions);
+
+    console.log('\n=== KS2 ILLUSTRATED 16-PAGE TEXTBOOK v4 PROTOTYPE AUDIT ===');
+    console.log(`Unit: ${unitId}`);
+    console.log(`Pages rendered: ${audit.pageCount}`);
+    console.log(
+      `Gate A — Lexend loaded: ${audit.lexendLoaded} | Cinzel: ${audit.cinzelHits.length} | Italics: ${audit.italicHits.length} | Uppercase headings: ${audit.uppercaseHits.length}`
+    );
+
+    const minProsePt = Math.min(...audit.prosePxList.map((p) => p.pt));
+    const maxProsePt = Math.max(...audit.prosePxList.map((p) => p.pt));
+    console.log(`Gate B — Story prose (pp. 2-13): ${minProsePt}pt–${maxProsePt}pt (${audit.prosePxList.length} paragraphs)`);
+    console.log(`Gate B — Quiz/Glossary/Back Cover (pp. 14-16) < 10pt violations: ${audit.refViolations.length}`);
+    console.log(`Gate B — Native graphic card(s): ${audit.nativeCardCount} | < 9.5pt violations: ${audit.nativeGraphicViolations.length}`);
+    if (audit.refViolations.length) console.log('  Ref Violations:', audit.refViolations);
+    if (audit.nativeGraphicViolations.length) console.log('  Native Violations:', audit.nativeGraphicViolations);
+
+    const maxOverflow = Math.max(...audit.pageMetrics.map((m) => m.overflow));
+    console.log(`Gate C — Max page overflow: ${maxOverflow}px`);
+    audit.pageMetrics.forEach((m) => {
+      const clr = m.footerClearancePx !== null ? ` footerClearance=${m.footerClearancePx}px` : '';
+      console.log(`  Page ${String(m.page).padStart(2, ' ')}: client=${m.clientH}px scroll=${m.scrollH}px overflow=${m.overflow}px${clr} fill=${m.fillPct}%`);
+    });
+
+    console.log(`Gate D — Embedded images loaded: ${audit.totalImgs - audit.brokenImgs.length}/${audit.totalImgs} | Native cards: ${audit.nativeCardCount} | Map SVG violations: ${audit.mapSvgViolations.length} | Missing captions: ${audit.missingCaptions.length} | Multi-row Words to Spot: ${audit.multiRowWordsToSpot.length}`);
+    if (audit.mapSvgViolations.length) console.log('  Map SVG violations:', audit.mapSvgViolations);
+    console.log('  Portrait photo checks:', audit.portraitCheck);
+
+    // Export Physical PDF & Assert Gate E
+    const pdfBuf = await page.pdf({
+      format: 'A4',
+      landscape: false,
+      printBackground: true,
+      margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
+    });
+    fs.writeFileSync(pdfPath, pdfBuf);
+    const parsedPdf = await pdfParse(pdfBuf);
+    console.log(`Gate E — Physical PDF pages (pdf-parse): ${parsedPdf.numpages} === 16`);
+
+    // Assert all 5 gates hard
+    if (audit.pageCount !== 16) throw new Error(`Expected 16 DOM pages, got ${audit.pageCount}`);
+    if (!audit.lexendLoaded) throw new Error('Lexend font did not load');
+    if (audit.cinzelHits.length > 0) throw new Error(`Cinzel font found: ${audit.cinzelHits.join(', ')}`);
+    if (audit.italicHits.length > 0) throw new Error(`Italic text found: ${audit.italicHits.join(', ')}`);
+    if (audit.uppercaseHits.length > 0) throw new Error(`Uppercase heading found: ${audit.uppercaseHits.join(', ')}`);
+    if (minProsePt < 12.5 || maxProsePt > 13.2) {
+      throw new Error(`Story prose pt out of 12.5-13.0pt range: ${minProsePt}..${maxProsePt}`);
+    }
+    if (audit.refViolations.length > 0) {
+      throw new Error(`Pages 14-16 font size below 10pt: ${JSON.stringify(audit.refViolations)}`);
+    }
+    if (audit.nativeCardCount !== 2 || audit.nativeGraphicViolations.length > 0) {
+      throw new Error(`Native print graphic gate failed: cards=${audit.nativeCardCount}, violations=${JSON.stringify(audit.nativeGraphicViolations)}`);
+    }
+    if (audit.mapSvgViolations.length > 0) {
+      throw new Error(`SVG Doggerland map gate failed: ${JSON.stringify(audit.mapSvgViolations)}`);
+    }
+    if (maxOverflow > 0) {
+      throw new Error(`Page overflow or insufficient footer clearance (<6px) detected (${maxOverflow}px)`);
+    }
+    if (audit.brokenImgs.length > 0) {
+      throw new Error(`Broken images: ${audit.brokenImgs.join(', ')}`);
+    }
+    if (audit.missingCaptions.length > 0) {
+      throw new Error(`Missing captions: ${audit.missingCaptions.join(' | ')}`);
+    }
+    if (audit.multiRowWordsToSpot.length > 0) {
+      throw new Error(`Words to Spot wrapped onto 2 rows on: ${audit.multiRowWordsToSpot.join(', ')}`);
+    }
+    for (const g of audit.graphicCheck) {
+      if (g.objectFit !== 'contain' || g.visibleWidthMm < 145) {
+        throw new Error(`Map graphic scale gate failed (<145mm visible width): ${JSON.stringify(g)}`);
+      }
+    }
+    for (const p of audit.portraitCheck) {
+      if (p.objectFit !== 'contain') {
+        throw new Error(`Portrait photo rule failed: ${JSON.stringify(p)}`);
+      }
+    }
+    if (parsedPdf.numpages !== 16) {
+      throw new Error(`pdf-parse physical page count failed: expected 16, got ${parsedPdf.numpages}`);
+    }
+
+    // Capture 2x PNG screenshots of all 16 pages in print mode and stitch 8 facing spreads
+    console.log('\n📸 Capturing 2x page screenshots and stitching 8 facing spreads...');
+    const pageHandles = await page.$$('.tb-page');
+    const pageBuffers = [];
+    for (let i = 0; i < pageHandles.length; i++) {
+      await pageHandles[i].scrollIntoView();
+      const buf = await pageHandles[i].screenshot({ type: 'png' });
+      pageBuffers.push(buf);
+    }
+
+    const spreadSpecs = [
+      { file: 'spread_01_cover_and_back.png', leftIdx: 15, rightIdx: 0 },
+      { file: 'spread_02_lesson1_pp2_3.png', leftIdx: 1, rightIdx: 2 },
+      { file: 'spread_03_lesson2_pp4_5.png', leftIdx: 3, rightIdx: 4 },
+      { file: 'spread_04_lesson3_pp6_7.png', leftIdx: 5, rightIdx: 6 },
+      { file: 'spread_05_lesson4_pp8_9.png', leftIdx: 7, rightIdx: 8 },
+      { file: 'spread_06_lesson5_pp10_11.png', leftIdx: 9, rightIdx: 10 },
+      { file: 'spread_07_lesson6_pp12_13.png', leftIdx: 11, rightIdx: 12 },
+      { file: 'spread_08_quiz_and_glossary_pp14_15.png', leftIdx: 13, rightIdx: 14 },
+    ];
+
+    for (const sp of spreadSpecs) {
+      const outPath = path.join(SPREADS_DIR, sp.file);
+      await stitchSpreadPng(pageBuffers[sp.leftIdx], pageBuffers[sp.rightIdx], outPath);
+      console.log(`  ✅ ${sp.file}`);
+    }
+
+    console.log(`\n🎉 ALL 5 v2 QUALITY GATES PASSED! Prototype saved to:\n  HTML: ${htmlPath}\n  PDF:  ${pdfPath}\n  PNGs: ${SPREADS_DIR}`);
+  } finally {
+    await browser.close();
+  }
+}
+
+run().catch((err) => {
+  console.error('❌ Prototype failed:', err);
+  process.exit(1);
+});
