@@ -2103,7 +2103,13 @@ function renderCoreCoverPage(configs, unitData, unitConfig, museumCol = null) {
 function buildCoreKs3Html(unitConfig) {
   const { unitId, totalPages, centrefold } = unitConfig;
   const unitData = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data', `${unitId}.json`), 'utf8'));
-  const rawLessons = loadCanonicalUnitLessons(unitId);
+  const allLessons = loadCanonicalUnitLessons(unitId);
+  const rawLessons =
+    typeof unitConfig.lessonFilter === 'function'
+      ? allLessons.filter(unitConfig.lessonFilter)
+      : Number.isInteger(unitConfig.lessonCount)
+        ? allLessons.slice(0, unitConfig.lessonCount)
+        : allLessons;
 
   const configs = rawLessons.map((lesson, idx) => {
     const num = idx + 1;

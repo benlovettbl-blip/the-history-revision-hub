@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Iron Age Britons were not dirtier than Romans—their tiny, scattered villages simply kept human waste far away from drinking streams.",
-        "prose_hash": "ddd367f484",
-        "prose_fp": "edcd74bf",
+        "prose_hash": "9e4b252af8",
+        "prose_fp": "e6f760f7",
         "question_hash": "7c9f2d7c11"
       },
       {
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Roman aqueducts did not pump water uphill with engines—they relied entirely on gravity along a carefully measured downward slope.",
-        "prose_hash": "dc0ecff1e4",
-        "prose_fp": "502b983b",
+        "prose_hash": "a2c2b6faff",
+        "prose_fp": "bd7d2c58",
         "question_hash": "bde876d83b"
       },
       {
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "Romans did not wash with bars of soap in the bathhouse—they oiled their skin and scraped dirt off with a bronze strigil.",
-        "prose_hash": "ace030a719",
-        "prose_fp": "3732a3d9",
+        "prose_hash": "f25fa7b1b6",
+        "prose_fp": "f90b8989",
         "question_hash": "72e39af2b6"
       },
       {
@@ -178,8 +178,8 @@
           }
         ],
         "watch_out": "Gleaming stone toilets and warm baths did not make Roman towns germ-free—archaeologists still find whipworm and dysentery in Roman drains.",
-        "prose_hash": "e30060e1f2",
-        "prose_fp": "da9a4454",
+        "prose_hash": "cc6b4b9a60",
+        "prose_fp": "f3ff408d",
         "question_hash": "405d7b5073"
       },
       {
@@ -223,8 +223,8 @@
           }
         ],
         "watch_out": "Roman aqueducts did not fail because later Britons disliked washing—the Roman taxes and army engineers needed to repair them left in AD 410.",
-        "prose_hash": "984b3e93cd",
-        "prose_fp": "eb3ea643",
+        "prose_hash": "85aa51edc9",
+        "prose_fp": "e80a93f6",
         "question_hash": "1babead9cc"
       }
     ],
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Medieval craft workers did not dump waste near rivers out of laziness—tanning, dyeing, and butchery all needed flowing water to work.",
-        "prose_hash": "6c2cf18684",
-        "prose_fp": "8b37facf",
+        "prose_hash": "48c9276d72",
+        "prose_fp": "193ccd98",
         "question_hash": "28f6aa7691"
       },
       {
@@ -315,13 +315,13 @@
           }
         ],
         "watch_out": "Gong farmers worked strictly at night by town law so citizens did not have to smell or dodge open sewage carts in daylight.",
-        "prose_hash": "ed746d262c",
-        "prose_fp": "4aa87e8a",
+        "prose_hash": "599f7903ed",
+        "prose_fp": "2c63ef05",
         "question_hash": "72aca6296c"
       },
       {
         "stage": 3,
-        "prose_hash": "1d52981725",
+        "prose_hash": "480835b1c5",
         "question_hash": "9d926d2258",
         "passage": [
           {
@@ -362,11 +362,11 @@
           }
         ],
         "watch_out": "Medieval builders did know how to engineer clean water—monasteries had better hygiene than towns mainly because the Church could afford it.",
-        "prose_fp": "acd4b20e"
+        "prose_fp": "6d162d86"
       },
       {
         "stage": 4,
-        "prose_hash": "bc3f847be3",
+        "prose_hash": "1871e902fe",
         "question_hash": "7cedd9e309",
         "passage": [
           {
@@ -407,7 +407,7 @@
           }
         ],
         "watch_out": "Medieval councils did not sit back and do nothing—they lit bonfires and set forty-day quarantines, but blaming bad air missed the rat fleas.",
-        "prose_fp": "7b4557cf"
+        "prose_fp": "25428feb"
       },
       {
         "stage": 5,
@@ -450,15 +450,15 @@
           }
         ],
         "watch_out": "Do not assume medieval leaders ignored dirt—the 1388 Statute of Cambridge proves they fought pollution despite having weak tools.",
-        "prose_hash": "915de52530",
-        "prose_fp": "d0a4c4e5",
+        "prose_hash": "06aa428e05",
+        "prose_fp": "27a6a76e",
         "question_hash": "57426c0dc8"
       }
     ],
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "33374ba9f0",
+        "prose_hash": "ee0fa21a21",
         "question_hash": "0ddd230085",
         "passage": [
           {
@@ -499,7 +499,7 @@
           }
         ],
         "watch_out": "Tudor London's filth worsened not because people stopped caring, but because a huge population boom overwhelmed small medieval cesspits.",
-        "prose_fp": "4b15b94c"
+        "prose_fp": "b984fdf6"
       },
       {
         "stage": 2,
@@ -542,13 +542,13 @@
           }
         ],
         "watch_out": "Inventing a gadget is not enough to change society—without mains water and sewers, Harington's 1596 toilet served only a royal palace.",
-        "prose_hash": "9df0ca0113",
-        "prose_fp": "6250648d",
+        "prose_hash": "35b93f189d",
+        "prose_fp": "22c86c79",
         "question_hash": "3a413f1a79"
       },
       {
         "stage": 3,
-        "prose_hash": "3c45ca554d",
+        "prose_hash": "231bdb7d6b",
         "question_hash": "842e5678ad",
         "passage": [
           {
@@ -589,7 +589,7 @@
           }
         ],
         "watch_out": "The New River brought clean water into London in 1613, but because it charged yearly fees, poor families stayed stuck with dirty water.",
-        "prose_fp": "c25d04f9"
+        "prose_fp": "5971f1df"
       },
       {
         "stage": 4,
@@ -632,13 +632,13 @@
           }
         ],
         "watch_out": "Even wealthy officials like Samuel Pepys could not escape London's sewage—a neighbour's cracked cesspit leaked straight through his cellar wall.",
-        "prose_hash": "0455283059",
-        "prose_fp": "e0cb6a37",
+        "prose_hash": "924ec185c1",
+        "prose_fp": "8299f014",
         "question_hash": "55bbe39322"
       },
       {
         "stage": 5,
-        "prose_hash": "821185908e",
+        "prose_hash": "15516adcc9",
         "question_hash": "29d6ff2039",
         "passage": [
           {
@@ -679,13 +679,13 @@
           }
         ],
         "watch_out": "Despite breakthroughs by Harvey and Hooke, 1665 doctors still blamed bad air—killing cats and dogs actually made rat-flea plague worse.",
-        "prose_fp": "23570ec1"
+        "prose_fp": "2ac4ba71"
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "6e8ff4668c",
+        "prose_hash": "5457ddc978",
         "question_hash": "e05db6e541",
         "passage": [
           {
@@ -726,7 +726,7 @@
           }
         ],
         "watch_out": "Industrial workers did not die young only from factory accidents—sewage leaking from shared privies into street pumps killed thousands.",
-        "prose_fp": "92cd867f"
+        "prose_fp": "aa300849"
       },
       {
         "stage": 2,
@@ -769,8 +769,8 @@
           }
         ],
         "watch_out": "Unlike plague carried by rat fleas, Asiatic cholera spread through tiny bacteria swallowed in sewage-polluted drinking water.",
-        "prose_hash": "ff6fbde871",
-        "prose_fp": "48e43a12",
+        "prose_hash": "5863fb5e00",
+        "prose_fp": "e95a2eab",
         "question_hash": "03b005c1f4"
       },
       {
@@ -814,13 +814,13 @@
           }
         ],
         "watch_out": "Edwin Chadwick did not know about germs—he still blamed bad smells, yet he still pushed for the right fix of clean drains.",
-        "prose_hash": "f7e0a0bf18",
-        "prose_fp": "4d70bc77",
+        "prose_hash": "14a2f02a26",
+        "prose_fp": "1714176f",
         "question_hash": "6cfbdf83c0"
       },
       {
         "stage": 4,
-        "prose_hash": "d661fd7631",
+        "prose_hash": "25a4e0e60b",
         "question_hash": "b210dfb2e1",
         "passage": [
           {
@@ -861,7 +861,7 @@
           }
         ],
         "watch_out": "The 1858 Great Stink did not make MPs suddenly accept Germ Theory—they funded new sewers because the smell hit Parliament itself.",
-        "prose_fp": "dd0f3366"
+        "prose_fp": "57d141fd"
       },
       {
         "stage": 5,
@@ -904,26 +904,28 @@
           }
         ],
         "watch_out": "Bazalgette's sewers did not chemically clean sewage in the 1860s—they carried waste past central London and pumped it onto the outgoing tide.",
-        "prose_hash": "f13530a6cf",
-        "prose_fp": "0b53cb19",
+        "prose_hash": "cfede55846",
+        "prose_fp": "cde54eac",
         "question_hash": "9aa7fb7367"
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
+        "prose_hash": "368a14f868",
+        "question_hash": "3769890608",
         "passage": [
           {
-            "hint": "Ten-day Soho deaths",
-            "bullet": "In August 1854, cholera killed over 500 people in ten days near Broad Street"
+            "hint": "Broad Street epicentre",
+            "bullet": "Soho outbreak → sudden cholera struck within 250 yards of Broad Street in August 1854"
           },
           {
-            "hint": "Blaming bad air",
-            "bullet": "Health officials blamed poisonous miasma vapours rising from decaying waste in Soho cesspools"
+            "hint": "500 deaths fast",
+            "bullet": "Ten deadly days → over 500 neighbours died while terrified families loaded handcarts and fled"
           },
           {
-            "hint": "Water pumps ignored",
-            "bullet": "Clinging to bad-air theory blinded senior doctors to polluted water from the street pump"
+            "hint": "Miasma blind spot",
+            "bullet": "Medical blind spot → senior doctors ignored wells and blamed foul miasma gases from cesspools"
           }
         ],
         "context": [
@@ -938,22 +940,20 @@
         ],
         "stems": [
           {
-            "badge": "SOHO OUTBREAK",
-            "stem": "Within ten days in August 1854, cholera killed over ____________ people around ____________ in Soho."
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of panic in soho and the miasma blind spot was ____________, which led to..."
           },
           {
-            "badge": "OFFICIAL BLAME",
-            "stem": "Senior doctors insisted that poisonous ____________ vapours rising from ____________ were killing victims."
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
           },
           {
-            "badge": "MISSED CLUE",
-            "stem": "Blaming foul air stopped health officials from checking the contaminated water in ____________."
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
           }
         ],
-        "watch_out": "Check your timeline: John Snow investigated Soho in 1854, four years before the 1858 Great Stink and seven years before Pasteur's 1861 Germ Theory.",
-        "prose_hash": "e4185ce8e8",
-        "prose_fp": "d4d0d4f8",
-        "question_hash": "3769890608"
+        "watch_out": "Link facts directly to the question: Exposed the lethal danger of relying on airborne miasma theories while citizens drank contaminated well water from communal pumps.",
+        "prose_fp": "8d66969a"
       },
       {
         "stage": 2,
@@ -996,8 +996,8 @@
           }
         ],
         "watch_out": "John Snow did not see the cholera germ under a microscope—he proved water carried cholera through detective fieldwork and his Soho spot map.",
-        "prose_hash": "1ce647c47c",
-        "prose_fp": "0ab77bab",
+        "prose_hash": "4e9b4e60b3",
+        "prose_fp": "99b2446d",
         "question_hash": "c0d1cc2cfe"
       },
       {
@@ -1041,8 +1041,8 @@
           }
         ],
         "watch_out": "Snow did not smash the pump himself—he convinced parish leaders with his map, and Reverend Henry Whitehead later found the leaking cesspool.",
-        "prose_hash": "eb17b4d060",
-        "prose_fp": "e0123291",
+        "prose_hash": "9ef9542f2e",
+        "prose_fp": "e5254c47",
         "question_hash": "32631e4ca4"
       },
       {
@@ -1086,13 +1086,13 @@
           }
         ],
         "watch_out": "Do not mix up Pasteur and Koch: Pasteur proved Germ Theory in 1861, while Koch spotted the cholera germ in 1884.",
-        "prose_hash": "af43a740bc",
-        "prose_fp": "45cf3b23",
+        "prose_hash": "a141ef2ead",
+        "prose_fp": "7a704e30",
         "question_hash": "9dc3b7ae5a"
       },
       {
         "stage": 5,
-        "prose_hash": "8cd52c2c2a",
+        "prose_hash": "5a792659ec",
         "question_hash": "431deb9e83",
         "passage": [
           {
@@ -1133,7 +1133,7 @@
           }
         ],
         "watch_out": "The 1875 Act succeeded where 1848 failed because it was compulsory—councils could no longer refuse to build sewers to save tax money.",
-        "prose_fp": "2d4dab45"
+        "prose_fp": "975247d7"
       }
     ],
     "lesson_6": [
@@ -1178,8 +1178,8 @@
           }
         ],
         "watch_out": "Public health did not improve because of one hero alone—disease mapping, engineering, germ science, and compulsory law all worked together.",
-        "prose_hash": "d81aa23546",
-        "prose_fp": "e5c05ec8",
+        "prose_hash": "d1aae2df9b",
+        "prose_fp": "0b14e8f2",
         "question_hash": "701622672a"
       },
       {
@@ -1223,8 +1223,8 @@
           }
         ],
         "watch_out": "Remember Snow's limit too: because he could not show the germ under a microscope, many officials ignored him until Pasteur and Koch.",
-        "prose_hash": "cbe25671d5",
-        "prose_fp": "12c45ae3",
+        "prose_hash": "45f04551e5",
+        "prose_fp": "c0e4cdf0",
         "question_hash": "4badddb3bc"
       },
       {
@@ -1268,8 +1268,8 @@
           }
         ],
         "watch_out": "Explain Bazalgette's limit clearly: his sewers saved London, whereas northern towns like Manchester and Leeds still needed the 1875 Act.",
-        "prose_hash": "89b9ed2d59",
-        "prose_fp": "7d8714f6",
+        "prose_hash": "dccb7c88ee",
+        "prose_fp": "6a8ce1aa",
         "question_hash": "1041266b5d"
       },
       {
@@ -1313,8 +1313,8 @@
           }
         ],
         "watch_out": "Watch your dates carefully: Koch spotted the cholera bacterium in 1884, nine years after the 1875 Public Health Act had already passed.",
-        "prose_hash": "3200486d77",
-        "prose_fp": "19c4e6b6",
+        "prose_hash": "f687ad07aa",
+        "prose_fp": "1dea9e49",
         "question_hash": "1fb2d55619"
       },
       {
@@ -1358,8 +1358,8 @@
           }
         ],
         "watch_out": "Show how factors worked together: science and engineering proved how to beat cholera, while the 1875 Act forced every town to act.",
-        "prose_hash": "e8063df395",
-        "prose_fp": "afd06d22",
+        "prose_hash": "107c9bcd10",
+        "prose_fp": "d0771c50",
         "question_hash": "c0e2049e6e"
       }
     ]

@@ -1182,81 +1182,316 @@ export const UNIT_RELIC_COLLECTIONS = {
 
   water_and_sanitation: {
     unitId: 'water_and_sanitation',
-    title: 'Water & Sanitation Through Time',
-    era: 'c. 43–Present',
+    title: 'The Unexpected Museum: Six Objects of Clean Water & Survival',
+    subtitle:
+      'Investigate six everyday Roman, medieval, early-modern, and Victorian hygiene objects before checking official laws—then judge what really cleaned up Britain.',
+    era: 'AD 43–1900',
     keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: What Really Cleaned Up Britain’s Towns?',
+      prompt:
+        'Using the six physical objects across this unit rather than Parliament’s statutes alone, pair one object that supports each claim below—then write your own Curator’s Plaque.',
+      writtenRecordsTerm: 'official records',
+      claimA: {
+        label: 'Claim A · Great Engineers & Government Laws',
+        text: 'Clean towns depended mainly on big public engineering and strict rulers—Roman aqueducts, monastic pipes, Bazalgette’s sewers, and the 1875 Public Health Act.',
+      },
+      claimB: {
+        label: 'Claim B · Daily Habits, Beliefs & Street Proof',
+        text: 'Everyday habits, medical beliefs, and scientific proof drove change—from scraping skin with bronze strigils and sniffing spice balls to spotting microbes under brass lenses.',
+      },
+      synthesis:
+        'Giant brick sewers and Acts of Parliament built the pipes, yet everyday objects reveal how ordinary people actually fought dirt and sickness: scraping oil from skin with Roman strigils, washing hands from bronze lion jugs, carrying sweet pomanders against bad air, emptying pewter chamber pots, and inspecting water with cholera-ward microscopes and porcelain filters.',
+    },
     exhibits: [
       {
         id: 'was_01',
         tier: 1,
-        name: 'Roman Lead Water Pipe (Fistula) at Aquae Sulis',
+        lessonIndex: 0,
+        name: 'Curved Roman Bronze Bathhouse Strigil',
         date: '1st–2nd century AD',
-        image: 'images/roman_lead_water_pipe_bath.jpg',
-        archive: 'Roman Baths Museum, Bath / Historic England',
+        lessonLink: 'Enquiry 1 · Roman Aqueducts & Baths',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/water_and_sanitation/museum_01_roman_bronze_strigil_met.jpg',
+        archive: 'Metropolitan Museum of Art, New York (Accession 74.51.5597, CC0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Cast green-patinated bronze with slotted handle' },
+          { label: 'Shape', value: 'Long curved scoop grooved along its inner edge' },
+          { label: 'Missing Item', value: 'No bristles, sponge, or soap residue' },
+        ],
+        mysteryPrompt:
+          'This curved bronze tool has no sharp cutting edge and no bristles. Why did Romans carry one straight into steaming public bathhouses instead of soap?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A bathhouse scraper used after rubbing olive oil over the body to lift sweat and grit off skin',
+            isMatch: true,
+            note: 'Spot on — Romans did not bathe with soap; bathers oiled their skin, worked up a sweat in hot hypocaust rooms, and scraped grime away with a curved strigil.',
+          },
+          {
+            id: 'b',
+            text: 'A military sickle used to clear weeds from broken aqueducts',
+            isMatch: false,
+            note: 'Notice the smooth blunt tip and shallow sweat-channel scoop—made gently for bare skin, not cutting tough brush.',
+          },
+          {
+            id: 'c',
+            text: 'A surgeon’s hook used during the 1665 Great Plague',
+            isMatch: false,
+            note: 'This bronze piece comes from Roman antiquity—sixteen centuries before Stuart London.',
+          },
+        ],
         placard:
-          'Laid inside carved stone floor channels at the Roman thermal baths of Aquae Sulis (Bath), this folded and soldered sheet-lead pipe (fistula) carried hot mineral spring water smoothly across the bath complex. Roman hydraulic engineers built gravity-fed conduits and drains across Britain to supply towns and forts.',
+          'Cast in solid bronze with a lightweight slotted grip, this curved scraper (strigil) belonged to an everyday Roman bath kit. Rather than lathering soap, Roman bathers rubbed olive oil over their bodies after exercise and used the smooth hollow blade to scrape sweat, oil, and street dust away before plunging into cold pools.',
+        revealHeading: 'What Aqueduct Ruins Miss',
+        revealsWhatChroniclesMiss:
+          'Stone arches show how Romans moved millions of gallons of water, while a simple pocket scraper shows how cleaning became a daily social ritual for ordinary townsfolk.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving bronze strigil proves how bathers cleaned visible skin grime, but cannot show whether unchlorinated warm bathwater spread stomach bugs underneath.',
         whyItMatters:
-          'Shows the scale and durability of Roman public health engineering centuries before comparable urban water mains returned to Britain.',
+          'Brings Roman personal hygiene to life as an oily, physical daily habit rather than modern soap-and-shower bathing.',
       },
       {
         id: 'was_02',
         tier: 2,
-        name: 'Roman Bronze Strigils and Oil Vessel',
-        date: '1st–3rd century AD',
-        image: 'images/roman_strigils.jpg',
-        archive: 'British Museum, London',
+        lessonIndex: 1,
+        name: 'Medieval Bronze Lion Hand-Washing Ewer (Aquamanile)',
+        date: 'c. 1250–1300',
+        lessonLink: 'Enquiry 2 · Medieval Towns & Monasteries',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/water_and_sanitation/museum_02_medieval_lion_aquamanile_met.jpg',
+        archive: 'Metropolitan Museum of Art, New York (Accession 1975.1.1416, CC0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Hollow cast bronze with hinged opening on top of skull' },
+          { label: 'Rear Handle', value: 'Curved dragon handle behind the mane' },
+          { label: 'Front Spout', value: 'Small opening inside the lion’s jaws' },
+        ],
+        mysteryPrompt:
+          'Why did medieval abbeys and halls cast hollow bronze lions with a hole in the skull and a spout in the mouth, long before indoor kitchen taps?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A table water jug (aquamanile) used to pour clean water over people’s hands before eating',
+            isMatch: true,
+            note: 'Spot on — before forks existed, people ate with their fingers, so servants poured warm scented water from animal-shaped aquamanilia over guests’ hands.',
+          },
+          {
+            id: 'b',
+            text: 'A coal brazier burned in 1348 streets to banish bad air',
+            isMatch: false,
+            note: 'Look at the narrow water-pouring spout at the mouth and sealed lid on the head—built to hold liquid, not glowing embers.',
+          },
+          {
+            id: 'c',
+            text: 'A decorative weight screwed onto the Broad Street water pump',
+            isMatch: false,
+            note: 'This bronze lion dates to the thirteenth century, nearly six hundred years before Victorian Soho.',
+          },
+        ],
         placard:
-          'Threaded onto a twisted bronze carrying ring beside a lidded cylindrical oil vessel, these curved bronze scrapers (strigils) were everyday tools at Roman bathhouses. Instead of soap, bathers rubbed olive oil over their skin after exercise and scraped away sweat and dust before plunging into heated pools.',
+          'Filled through a small hinged lid atop the lion’s head and tilted by its curved dragon handle, this thirteenth-century bronze aquamanile poured thin streams of water from the lion’s mouth. In wealthy medieval monasteries, castles, and guildhalls—long before table forks became common—washing hands at the table was treated as essential good manners.',
+        revealHeading: 'What Plague Rolls Miss',
+        revealsWhatChroniclesMiss:
+          'Medieval life was not simply indifferent to dirt: wealthy households and abbeys valued table cleanliness, even while poor streets lacked piped water.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A luxury cast-bronze lion shows elite and monastic hand-washing habits, not whether ordinary alley dwellers could afford clean water.',
         whyItMatters:
-          'Illustrates how personal cleanliness was woven into daily civic and social life across Roman Britain.',
+          'Challenges the Victorian myth that medieval people never cared about washing or clean water.',
       },
       {
         id: 'was_03',
         tier: 3,
-        name: 'Canterbury Cathedral Priory Waterworks Plan',
-        date: 'c. 1165',
-        image: 'images/canterbury_waterworks_plan_1165.jpg',
-        archive: 'Trinity College Library, Cambridge (Eadwine Psalter)',
+        lessonIndex: 2,
+        name: 'Early Modern Silver & Gold Plague Pomanders',
+        date: '16th–17th century',
+        lessonLink: 'Enquiry 3 · Early Modern London & Plague',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/water_and_sanitation/museum_03_early_modern_pomanders_wellcome.jpg',
+        archive: 'Wellcome Collection, London (L0058230, CC BY 4.0)',
+        mysteryClues: [
+          { label: 'Design', value: 'Hollow metal spheres with top hanging loops' },
+          { label: 'Inside Mechanism', value: 'Opens like citrus wedges engraved with spice names (“Macis”)' },
+          { label: 'Use', value: 'Worn on belts or neck chains in crowded city streets' },
+        ],
+        mysteryPrompt:
+          'Notice the engraved spice compartment (“Macis” for mace) inside the open silver ball on the right. Why did Tudor and Stuart citizens pay fortunes for wearable spice spheres?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Wearable scent cases filled with herbs and spices held to the nose to block foul “miasma” air during plague outbreaks',
+            isMatch: true,
+            note: 'Spot on — believing deadly plague rode on rotting smells, citizens stuffed cloves, mace, ambergris, and vinegar into pomanders to mask foul air.',
+          },
+          {
+            id: 'b',
+            text: 'Microscopic sample jars carried by Louis Pasteur in 1861',
+            isMatch: false,
+            note: 'Goldsmiths engraved these hinged spice wedges centuries before anyone discovered microbes.',
+          },
+          {
+            id: 'c',
+            text: 'Pocket compasses built for Hugh Myddelton’s canal diggers',
+            isMatch: false,
+            note: 'Each wedge holds aromatic spices like mace—made for smelling, not navigating.',
+          },
+        ],
         placard:
-          'Drawn across a double parchment spread in the Eadwine Psalter, this colour-coded diagram maps Prior Wibert’s piped water system at Christ Church Priory, Canterbury. Red and green conduits carry spring water through settling tanks to the wash-house, infirmary, fishpond, and monastic latrine block (necessarium).',
+          'Unscrew the top collar of the silver sphere on the right and its curved petals fold open to reveal tiny compartments labelled with spices such as “Macis” (mace). Because Tudor and Stuart doctors blamed the 1665 Great Plague on poisoned miasma vapours rather than rat fleas, nervous Londoners wore scented pomanders near their faces whenever passing sick alleys.',
+        revealHeading: 'What Bills of Mortality Miss',
+        revealsWhatChroniclesMiss:
+          'Weekly death lists count burials in numbers, while a hinged silver spice ball lets us sense the everyday fear and false medical logic on London’s streets.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Gold and silver pomanders show how wealthier citizens tried to ward off bad smells; poorer alley families relied on cheap vinegar rags or tobacco.',
         whyItMatters:
-          'Proves why medieval monasteries enjoyed far higher hygiene standards than overcrowded medieval towns.',
+          'Proves how firmly belief in miasma (“bad air”) shaped daily survival habits long after 1500.',
       },
       {
         id: 'was_04',
         tier: 4,
-        name: 'Excavated Hollowed-Out Elm Water Main Pipe',
-        date: '17th–18th century',
-        image: 'images/ks3_was/was_l3_b2_wooden_water_pipe_trunk.jpg',
-        archive: 'Historic Archaeology Collection (Accession eth 36405)',
+        lessonIndex: 3,
+        name: 'Heavy Pewter Bedside Chamber Pot (“SUR 22”)',
+        date: '18th–early 19th century',
+        lessonLink: 'Enquiry 4 · Slums, Cholera & The Great Stink',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/water_and_sanitation/museum_04_pewter_chamber_pot_wellcome.jpg',
+        archive: 'Wellcome Collection, London (L0008771, CC BY 4.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Thick, heavy cast pewter (tin-lead alloy)' },
+          { label: 'Top Rim', value: 'Extra-wide flat flanged lip all the way round' },
+          { label: 'Handle', value: 'Single side loop with raised thumb-rest' },
+        ],
+        mysteryPrompt:
+          'At first glance this looks like a sturdy stew pot—yet look at its extra-wide flat rim and single thumb-handle. Why was a vessel like this essential in millions of British homes before 1860?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'An indoor night-time chamber pot kept under beds because most streets lacked indoor flush toilets or covered sewers',
+            isMatch: true,
+            note: 'Spot on — before piped mains and sewers reached ordinary houses, families used bedside chamber pots at night and emptied them into overflowing backyard cesspits or shared court privies.',
+          },
+          {
+            id: 'b',
+            text: 'A boiling pan from a Roman hypocaust bath furnace',
+            isMatch: false,
+            note: 'Its flat wide sitting flange and thumb-lever handle belong to an 18th–19th-century indoor pewter chamber pot.',
+          },
+          {
+            id: 'c',
+            text: 'A copper boiler from Abbey Mills steam pumping station',
+            isMatch: false,
+            note: 'Abbey Mills used giant iron steam cylinders; this hand-held vessel sat indoors beside ordinary beds.',
+          },
+        ],
         placard:
-          'Before cast-iron mains became affordable in the nineteenth century, early modern water companies bored straight through whole elm tree trunks and tapered one end to slot tightly into the next. Buried under cobbled streets, wooden mains leaked heavily and often sat metres away from overflowing cesspits.',
+          'Cast from sturdy pewter so it would not shatter like cheap clay pottery, this wide-rimmed chamber pot served households long before piped toilets reached working-class terraces. Every morning, its contents had to be carried outside and tipped into shared courtyard privies or overflowing cesspools—feeding the very puddles that poisoned shallow pumps.',
+        revealHeading: 'What Parliamentary Reports Miss',
+        revealsWhatChroniclesMiss:
+          'Even after Harington’s 1596 toilet and the 1848 Act, an unglamorous pewter pot proves that indoor plumbing remained rare in everyday British homes.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A pewter chamber pot reveals domestic toilet habits, yet cannot show whether it belonged to a crowded Manchester court or a comfortable townhouse.',
         whyItMatters:
-          'Explains both the ingenuity and the severe limits of early modern urban water supply during rapid city growth.',
+          'Explains at human scale why backyard cesspools overflowed before Joseph Bazalgette’s sewers and the 1875 Act.',
       },
       {
         id: 'was_05',
         tier: 5,
-        name: 'Dr John Snow’s Broad Street Cholera Spot Map',
-        date: '1854',
-        image: 'images/ks3_was/was_l5_s0_snow_cholera_spot_map_1854.jpg',
-        archive: 'Wellcome Collection, London',
+        lessonIndex: 4,
+        name: 'Dr Henry Sutton’s Cholera-Ward Brass Binocular Microscope',
+        date: '1863–1866',
+        lessonLink: 'Enquiry 5 · John Snow, Germ Theory & 1875 Act',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/water_and_sanitation/museum_05_sutton_cholera_microscope_wellcome.jpg',
+        archive: 'Wellcome Collection / Science Museum Group (L0057298, CC BY 4.0)',
+        mysteryClues: [
+          { label: 'Makers', value: 'Smith, Beck & Beck, London (1863–1866)' },
+          { label: 'Design', value: 'Twin angled brass eyepiece tubes and adjustable mirror below' },
+          { label: 'Dedication', value: 'Presented to Dr Henry Sutton for work in London Hospital cholera wards' },
+        ],
+        mysteryPrompt:
+          'Built in London a decade after John Snow removed the Broad Street pump handle, how did twin-tube brass instruments like this transform Victorian doctors’ battle against cholera?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Let physicians inspect tiny microbes in water and tissue samples directly, turning Snow’s map clues into visible laboratory science',
+            isMatch: true,
+            note: 'Spot on — presented to Dr Henry Sutton for his work in London’s 1866 cholera wards, precision compound microscopes let scientists finally see invisible germs.',
+          },
+          {
+            id: 'b',
+            text: 'Surveyed the gentle downward angle of Roman aqueducts in AD 75',
+            isMatch: false,
+            note: 'This twin-eyepiece brass optical instrument was built in London in the 1860s with glass lenses and specimen stage.',
+          },
+          {
+            id: 'c',
+            text: 'Measured wind speed over the River Thames during the 1858 Great Stink',
+            isMatch: false,
+            note: 'Look at the glass slide stage and bottom reflecting mirror—designed strictly to shine light upward through tiny water or tissue slides.',
+          },
+        ],
         placard:
-          'Compiled street by street in Soho during the deadly 1854 outbreak, John Snow’s map stacked black bars at each doorway where a resident died of cholera. The dense cluster centred squarely on the Broad Street water pump—while nearby brewery workers drinking beer escaped—shattering the miasma theory of bad air.',
+          'Crafted in brass by London instrument makers Smith, Beck & Beck between 1863 and 1866, this twin-eyepiece compound microscope was presented to physician Dr Henry Sutton for treating patients in the London Hospital cholera wards. Precision lenses finally bridged the gap between John Snow’s 1854 street map and Robert Koch’s 1884 sighting of the cholera microbe.',
+        revealHeading: 'What Street Maps Miss',
+        revealsWhatChroniclesMiss:
+          'Shows why officials doubted Snow in 1854 and why optical engineering in the 1860s–80s gave doctors the eyes to prove Germ Theory.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Owning a fine microscope helped doctors inspect samples, yet stopping outbreaks still required voters and the compulsory 1875 Public Health Act.',
         whyItMatters:
-          'Marks the birth of modern epidemiology, proving through mapped evidence that cholera spread through contaminated water.',
+          'Connects Victorian precision engineering directly to the defeat of miasma theory.',
       },
       {
         id: 'was_06',
         tier: 6,
-        name: 'Louis Pasteur’s Original Glass Swan-Neck Flask',
-        date: '1861',
-        image: 'images/pasteur_actual_flask.jpg',
-        archive: 'Institut Pasteur Museum / Wellcome Collection',
+        lessonIndex: 4,
+        isSynthesisExhibit: true,
+        name: 'Pasteur–Chamberland Glazed Stoneware Water Filter (J. Defries & Sons, London)',
+        date: 'c. 1884–1895',
+        lessonLink: 'Enquiry 5 · Germ Theory & Safe Drinking Water',
+        accreditationCue: 'Get 100 correct answers across 5 rounds to unlock the Finale',
+        image: 'images/water_and_sanitation/museum_06_chamberland_water_filter_wellcome.jpg',
+        archive: 'Wellcome Collection, London (L0003764, CC BY 4.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Tall glazed stoneware cylinder with royal coat of arms & two side handles' },
+          { label: 'Interior Secret', value: 'Holds an unglazed porcelain tube inside to strain cloudy water' },
+          { label: 'Base Socket', value: 'Single round brass-tap opening near the bottom rim' },
+        ],
+        mysteryPrompt:
+          'Standing upright like a lidded stoneware jar with two side handles and a single round outlet near the base, this late-Victorian cylinder held an unglazed porcelain tube inside. Why did city families buy it in the 1880s?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A domestic water filter designed in Pasteur’s laboratory using fine porcelain to trap microscopic bacteria before families drank',
+            isMatch: true,
+            note: 'Spot on — invented by Pasteur’s colleague Charles Chamberland in 1884 and sold in London, unglazed porcelain pores were tiny enough to block cholera and typhoid germs.',
+          },
+          {
+            id: 'b',
+            text: 'An early medieval settling tank dug at Canterbury Priory in 1165',
+            isMatch: false,
+            note: 'Canterbury’s five settling tanks were huge stone basins underground; this portable glazed jar carries a Victorian London maker’s plate.',
+          },
+          {
+            id: 'c',
+            text: 'A jar used in 1831 Sunderland to burn tar and pitch against miasma',
+            isMatch: false,
+            note: 'Look at the bottom tap hole and fine interior porcelain tube—water poured in the top emerged cleaner at the bottom.',
+          },
+        ],
         placard:
-          'Blown with a long, S-curved glass neck, Pasteur’s famous laboratory flask allowed fresh air to reach sterilised nutrient broth while trapping airborne dust and microbes in the lower bend. Because the broth stayed completely clear until tilted into the bend, Pasteur disproved spontaneous generation and established Germ Theory.',
+          'Developed in Louis Pasteur’s Paris laboratory by Charles Chamberland in 1884 and sold across London by J. Defries & Sons of Houndsditch, this stoneware cylinder encased an unglazed porcelain candle filter. Unlike older sand jars that only caught visible mud, Chamberland’s microscopic porcelain pores trapped deadly waterborne bacteria—turning laboratory Germ Theory into a kitchen appliance.',
+        revealHeading: 'What Parliamentary Acts Miss',
+        revealsWhatChroniclesMiss:
+          'Proves how swiftly scientific discoveries reshaped ordinary Victorian kitchens once people trusted that invisible microbes, not bad air, lurked in murky water.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A branded household stoneware filter shows how middle-class families protected their own taps, whereas millions in poorer streets relied on councils obeying the 1875 Act.',
         whyItMatters:
-          'Provided the scientific explanation for why clean water, sewers, and the 1875 Public Health Act conquered epidemic disease.',
+          'Synthesises engineering, Germ Theory, and everyday public health into one physical object at the end of the century.',
       },
     ],
   },
