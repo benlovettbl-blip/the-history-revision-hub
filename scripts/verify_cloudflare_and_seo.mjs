@@ -67,11 +67,43 @@ if (!fs.existsSync(path.join(distDir, 'privacy.html'))) {
 if (!fs.existsSync(path.join(distDir, 'terms.html'))) {
   seoErrors.push('Missing legal page: dist/terms.html');
 }
-const schoolsRedirectPath = path.join(distDir, SCHOOLS_SEO_PAGE.slug, 'index.html');
-if (fs.existsSync(schoolsRedirectPath)) {
-  const sHtml = fs.readFileSync(schoolsRedirectPath, 'utf8');
-  if (!sHtml.includes('noindex')) {
-    seoErrors.push('Expected dist/schools/index.html to be marked noindex while commercial licensing is paused');
+const schoolsPath = path.join(distDir, SCHOOLS_SEO_PAGE.slug, 'index.html');
+const schoolsCanonical = `${SITE_ORIGIN}/${SCHOOLS_SEO_PAGE.slug}/`;
+if (!fs.existsSync(schoolsPath)) {
+  seoErrors.push(`Missing static SEO page: dist/${SCHOOLS_SEO_PAGE.slug}/index.html`);
+} else {
+  const sHtml = fs.readFileSync(schoolsPath, 'utf8');
+  if (sHtml.includes('noindex')) {
+    seoErrors.push('Expected dist/schools/index.html to be indexable (noindex tag found)');
+  }
+  if (!sHtml.includes(`rel="canonical" href="${schoolsCanonical}"`)) {
+    seoErrors.push(`Canonical mismatch on dist/schools/index.html (expected ${schoolsCanonical})`);
+  }
+  const bannedSchoolsClaims = [
+    /£0(?![.\d])/i,
+    /£49\b/i,
+    /£99\b/i,
+    /£199\b/i,
+    /History Hub Plus/i,
+    /Request (?:Department |Primary )?Invoice/i,
+    /\bfree forever\b/i,
+    /\bZero GDPR\b/i,
+  ];
+  for (const pat of bannedSchoolsClaims) {
+    if (pat.test(sHtml)) {
+      seoErrors.push(`Prohibited commercial/pricing or GDPR claim (${pat}) found in dist/schools/index.html`);
+    }
+  }
+}
+if (!sitemap.includes(`<loc>${schoolsCanonical}</loc>`)) {
+  seoErrors.push(`Missing from dist/sitemap.xml: ${schoolsCanonical}`);
+}
+if (!headersTxt.includes(`/${SCHOOLS_SEO_PAGE.slug}*`)) {
+  seoErrors.push(`Missing edge cache rule in _headers for /${SCHOOLS_SEO_PAGE.slug}*`);
+} else {
+  const schoolsHeaderMatch = headersTxt.match(/\/schools\*[\s\S]*?(?=\n\/|$)/);
+  if (schoolsHeaderMatch && /noindex/i.test(schoolsHeaderMatch[0])) {
+    seoErrors.push('Remove X-Robots-Tag: noindex from /schools* block in dist/_headers');
   }
 }
 

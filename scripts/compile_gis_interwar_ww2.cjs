@@ -45,76 +45,13 @@ function buildMonoPrintMap() {
   const bordersD = cleanPath(pathGen(bordersMesh));
   const gratD = cleanPath(pathGen(d3Geo.geoGraticule10()));
 
-  const pins = [
-    {
-      lon: -1.5,
-      lat: 51.0,
-      bx: 48,
-      by: 24,
-      bw: 192,
-      bh: 34,
-      title: 'BRITAIN & NORMANDY (1944)',
-      sub: '10k Caribbean RAF; 1M+ Canadians (Juno)',
-    },
-    {
-      lon: 27.5,
-      lat: 31.2,
-      bx: 112,
-      by: 175,
-      bw: 192,
-      bh: 34,
-      title: 'TOBRUK & EL ALAMEIN (1941–42)',
-      sub: 'Australian, Indian, NZ & S. African troops',
-    },
-    {
-      lon: 39.0,
-      lat: 9.0,
-      bx: 235,
-      by: 232,
-      bw: 198,
-      bh: 34,
-      title: 'ETHIOPIA LIBERATION (1941)',
-      sub: 'African & Indian forces restore Haile Selassie',
-    },
-    {
-      lon: 94.0,
-      lat: 24.8,
-      bx: 472,
-      by: 24,
-      bw: 210,
-      bh: 34,
-      title: 'KOHIMA, IMPHAL & BURMA (1944)',
-      sub: '14th Army: 2.5M Indian & African divisions',
-    },
-  ];
-
-  const pinMarkup = pins
-    .map((p) => {
-      const [px, py] = proj([p.lon, p.lat]);
-      const cx = p.bx + p.bw / 2;
-      const cy = p.by + p.bh / 2;
-      // Pick nearest edge midpoint of label box for clean straight leader
-      const lx = Math.abs(px - p.bx) < Math.abs(px - (p.bx + p.bw)) && px < p.bx ? p.bx : px > p.bx + p.bw ? p.bx + p.bw : cx;
-      const ly = py < p.by ? p.by : py > p.by + p.bh ? p.by + p.bh : cy;
-      return `
-      <line x1="${px.toFixed(1)}" y1="${py.toFixed(1)}" x2="${lx.toFixed(1)}" y2="${ly.toFixed(1)}" stroke="#000000" stroke-width="1.3" stroke-dasharray="3 2"/>
-      <circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4.5" fill="#000000" stroke="#ffffff" stroke-width="1.4"/>
-      <g data-check-box="1">
-        <rect x="${p.bx}" y="${p.by}" width="${p.bw}" height="${p.bh}" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
-        <text x="${p.bx + 6}" y="${p.by + 13}" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="900" fill="#000000">${esc(p.title)}</text>
-        <text x="${p.bx + 6}" y="${p.by + 26}" font-family="Inter, Arial, sans-serif" font-size="7.8" font-weight="600" fill="#000000">${esc(p.sub)}</text>
-      </g>`;
-    })
-    .join('\n');
-
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
   <style>svg g { opacity: 1 !important; }</style>
-  <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff" stroke="none"/>
   <path d="${gratD}" fill="none" stroke="#cbd5e1" stroke-width="0.6"/>
   <path d="${landD}" fill="#f1f5f9" stroke="#000000" stroke-width="0.9"/>
   <path d="${bordersD}" fill="none" stroke="#64748b" stroke-width="0.45"/>
-  ${pinMarkup}
 </svg>`;
 
   const outPath = path.join(OUT_DIR, 'iww2_enq5_commonwealth_theatres_mono.svg');

@@ -23,7 +23,6 @@
 
 /schools*
   Cache-Control: no-cache, must-revalidate, max-age=0
-  X-Robots-Tag: noindex, nofollow
 
 /research-labs*
   Cache-Control: no-cache, must-revalidate, max-age=0

@@ -167,5 +167,38 @@ export const SECOND_BRITISH_EMPIRE_CORNERS = {
         starter: "&ldquo;Our corner argues that colonial infrastructure and education created modern transport networks—and equipped nationalists like Naoroji to challenge empire...&rdquo;"
       }
     ]
+  },
+  lesson_6: {
+    enquiry: "What was the PRIMARY driver behind the rapid end of the British Empire across Asia and Africa (1947–1965)?",
+    corners: [
+      {
+        corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
+        label: "INDIAN MASS RESISTANCE",
+        title: "Gandhi's Salt March & Post-War Congress Pressure",
+        detail: "From the 1930 Salt March and cloth boycotts to 2.5 million Indian troops serving in WWII, mass non-violent resistance made governing India without consent impossible.",
+        starter: "&ldquo;Our corner was decisive because Gandhi's mass campaigns and Congress protests destroyed colonial consent across India...&rdquo;"
+      },
+      {
+        corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
+        label: "WAR DEBT & ATTLEE",
+        title: "Britain's 1945 Bankruptcy & Rushed 1947 Exit",
+        detail: "WWII left Clement Attlee's 1945 government nearly bankrupt and unable to afford policing India, pushing Mountbatten to bring independence forward to August 1947.",
+        starter: "&ldquo;Our corner was decisive because WWII bankruptcy meant Attlee's government could no longer pay to police an unwilling empire...&rdquo;"
+      },
+      {
+        corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
+        label: "THE 1956 SUEZ SHOCK",
+        title: "Nasser, Port Said & Eisenhower's Threat to the Pound",
+        detail: "When Eden secretly invaded Egypt after Nasser nationalised the Suez Canal, US President Eisenhower threatened to crash the British pound, exposing Britain's lost superpower status.",
+        starter: "&ldquo;Our corner was decisive because the 1956 Suez Crisis proved Britain could no longer wage imperial wars without American approval...&rdquo;"
+      },
+      {
+        corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
+        label: "AFRICAN NATIONALISM",
+        title: "Ghana (1957), Kenya & The 1960 Wind of Change",
+        detail: "Kwame Nkrumah won Ghanaian freedom in 1957, bitter resistance during the Kenya Emergency forced negotiations with Jomo Kenyatta, and Macmillan acknowledged Africa's wind of change in 1960.",
+        starter: "&ldquo;Our corner was decisive because African nationalist movements in Ghana and Kenya forced Britain to dismantle colonial rule by 1965...&rdquo;"
+      }
+    ]
   }
 };

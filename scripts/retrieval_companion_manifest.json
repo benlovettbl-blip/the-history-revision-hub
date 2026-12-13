@@ -1201,7 +1201,7 @@
       "unit": "second_british_empire",
       "variant": "main",
       "stage": "ks3",
-      "title": "The Second British Empire",
+      "title": "The Second British Empire & Decolonisation",
       "pdf": "pdfs/second_british_empire_retrieval_companion.pdf",
       "answerKeyPdf": "pdfs/second_british_empire_retrieval_answer_key.pdf",
       "html": [
@@ -1211,10 +1211,10 @@
       "answerKeyWebHtml": "public/units/second_british_empire/retrieval_answers.html",
       "pages": 8,
       "answerKeyPages": 3,
-      "lessons": 5,
-      "questions": 58,
-      "throwbacks": 8,
-      "schemaQuestions": 15,
+      "lessons": 6,
+      "questions": 70,
+      "throwbacks": 10,
+      "schemaQuestions": 18,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.8,
       "minAnswerPt": 9.8
@@ -1373,5 +1373,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-12T21:40:33.687Z"
+  "generatedAt": "2026-12-13T13:37:14.655Z"
 }

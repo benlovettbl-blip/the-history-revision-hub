@@ -1173,7 +1173,7 @@ export function updateBreadcrumbs(customTrail = null) {
       currentSectionLabel = 'Exam & Spec Hub';
     else if (viewName === 'profile') currentSectionLabel = 'Student Profile';
     else if (viewName === 'curriculum') currentSectionLabel = 'Curriculum Map';
-    else if (viewName === 'schools') currentSectionLabel = 'For Schools & Departments';
+    else if (viewName === 'schools') currentSectionLabel = 'For Schools & HoDs';
     else if (viewName === 'escape-rooms') currentSectionLabel = 'Research Labs';
     else if (viewName === 'department-portal') currentSectionLabel = 'Department Portal';
     else if (viewName === 'homework-studio') currentSectionLabel = 'Homework Studio & Diary';
@@ -1645,10 +1645,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName = 'dashboard';
     param = null;
   } else if (viewName === 'chess' && !isChessClubEnabledForSchool()) {
-    viewName = 'dashboard';
-    param = null;
-  } else if (viewName === 'schools') {
-    // Commercial /schools/ licensing page is hidden from public access while the Hub operates as a free open-access study portal
     viewName = 'dashboard';
     param = null;
   }
@@ -2157,7 +2153,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
 
     const hideRestrictedGlobalForKs2 =
       !isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits());
-    ['nav-global-research-labs', 'nav-chess'].forEach((navId) => {
+    ['nav-global-research-labs', 'nav-chess', 'nav-schools'].forEach((navId) => {
       const navEl = document.getElementById(navId);
       if (!navEl) return;
       if (hideRestrictedGlobalForKs2) {
@@ -2176,17 +2172,19 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       .forEach((el) => el.classList.remove('active'));
 
     const activeGlobalId =
-      viewName === 'escape-rooms' || viewName === 'research-labs'
-        ? 'nav-global-research-labs'
-        : viewName === 'department-portal' || viewName === 'curriculum'
-          ? 'nav-department-portal'
-          : viewName === 'masterpiece'
-            ? 'nav-masterpiece'
-            : viewName === 'competitions'
-              ? 'nav-competitions'
-              : viewName === 'chess'
-                ? 'nav-global-games-hub'
-                : 'nav-dashboard';
+      viewName === 'schools'
+        ? 'nav-schools'
+        : viewName === 'escape-rooms' || viewName === 'research-labs'
+          ? 'nav-global-research-labs'
+          : viewName === 'department-portal' || viewName === 'curriculum'
+            ? 'nav-department-portal'
+            : viewName === 'masterpiece'
+              ? 'nav-masterpiece'
+              : viewName === 'competitions'
+                ? 'nav-competitions'
+                : viewName === 'chess'
+                  ? 'nav-global-games-hub'
+                  : 'nav-dashboard';
 
     const activeGlobalEl = document.getElementById(activeGlobalId);
     if (activeGlobalEl) activeGlobalEl.classList.add('active');

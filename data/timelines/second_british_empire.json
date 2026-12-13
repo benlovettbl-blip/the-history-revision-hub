@@ -1,7 +1,7 @@
 {
   "unitId": "second_british_empire",
   "schemaVersion": "v1-curated-living-timeline",
-  "courseTitle": "The Second British Empire: Commerce, Conquest & Critique (1765–1914)",
+  "courseTitle": "The Second British Empire & Decolonisation (1783–1965)",
   "eyebrow": "Key Stage 3 History • Global Empire Enquiry",
   "beatLabels": {
     "catalyst": "Context",
@@ -43,6 +43,17 @@
       "accent": "#0d9488",
       "softBg": "#f0fdfa",
       "softBorder": "#99f6e4"
+    },
+    {
+      "id": "part_4",
+      "code": "Part 4",
+      "badge": "PART 4 • 1930–1965",
+      "pillLabel": "Part 4: Decolonisation",
+      "title": "Part 4: Gandhi, 1947 Partition, Suez & Africa’s Wind of Change (1930–1965)",
+      "color": "#7c2d12",
+      "accent": "#ea580c",
+      "softBg": "#fff7ed",
+      "softBorder": "#fed7aa"
     }
   ],
   "milestones": [
@@ -551,7 +562,7 @@
       "catalyst": "Elected in **1892** as Britain’s **first Indian MP**, **Dadabhai Naoroji** proved (**1901**) Britain drained millions in Indian taxes annually.",
       "turningPoint": "After Bengal’s **1905 partition**, **Swadeshi** crowds burned Lancashire cloth to wear homespun **khadi**, even as **King George V** held the **1911 Delhi Durbar**.",
       "impact": "By **1914**, **Bal Gangadhar Tilak** and Congress demanded **Swaraj** (self-rule), turning critique into nationalist action.",
-      "bridgeToNext": "Completes the Second British Empire arc from the 1765 Bengal Diwani to nationalist resistance by 1914.",
+      "bridgeToNext": "After 1918, Indian mass protest and wartime debt turned demands for Swaraj into full decolonisation.",
       "keyAgents": [
         "Dadabhai Naoroji",
         "Bal Gangadhar Tilak"
@@ -568,6 +579,123 @@
         {
           "term": "Swaraj",
           "definition": "Indian nationalist demand for political self-rule championed by Bal Gangadhar Tilak and Congress campaigners by 1914."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "second_british_empire_ms_16",
+      "era": "part_4",
+      "date": "April 1930 – 1946",
+      "shortDate": "1930–1946",
+      "shortTitle": "Salt March & War Debt",
+      "title": "Gandhi’s Dandi Salt March & Britain’s Post-War Debt",
+      "specTag": "Non-Violent Protest & Bankruptcy",
+      "enquiryQuestion": "How did Gandhi’s protests and war debt weaken British rule in India?",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+      "imageCaption": "Mahatma Gandhi scooping sea salt at Dandi beach (6 April 1930).",
+      "catalyst": "On **6 April 1930**, **Mahatma Gandhi** scooped sea salt at Dandi to defy the British salt tax.",
+      "turningPoint": "Millions boycotted British cloth while **2.5 million Indian troops** fought for the Crown in WWII.",
+      "impact": "By **1945**, **Clement Attlee’s** nearly bankrupt government could no longer afford to police an unwilling India.",
+      "bridgeToNext": "Led Viceroy Mountbatten to bring Britain’s exit forward to August 1947.",
+      "keyAgents": [
+        "Mahatma Gandhi",
+        "Clement Attlee"
+      ],
+      "keyTerms": [
+        {
+          "term": "Non-Violent Protest",
+          "definition": "Mass peaceful marches and boycotts used by Gandhi to break colonial consent."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "second_british_empire_ms_17",
+      "era": "part_4",
+      "date": "August 1947",
+      "shortDate": "Aug 1947",
+      "shortTitle": "India 1947 & Partition",
+      "title": "Indian Independence & The Tragedy of Partition (1947)",
+      "specTag": "End of the Raj & 14m Refugees",
+      "enquiryQuestion": "Why did the rushed 1947 Partition of India cause massive refugee suffering?",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_migration_empires/l13_s5_indian_partition_1947.jpg",
+      "imageCaption": "Refugees aboard a Punjab train during the August 1947 Partition.",
+      "catalyst": "Viceroy **Lord Mountbatten** moved independence ten months earlier to **August 1947**.",
+      "turningPoint": "Lawyer **Cyril Radcliffe** drew the **Partition** border dividing **India** and **Pakistan** in five weeks.",
+      "impact": "Roughly **14 million refugees** fled across Punjab and Bengal and around **one million** died in communal violence.",
+      "bridgeToNext": "Nine years later, Britain tried one final imperial gamble in Egypt.",
+      "keyAgents": [
+        "Jawaharlal Nehru",
+        "Muhammad Ali Jinnah"
+      ],
+      "keyTerms": [
+        {
+          "term": "Partition",
+          "definition": "The rushed August 1947 division of British India into India and Pakistan."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "second_british_empire_ms_18",
+      "era": "part_4",
+      "date": "July–November 1956",
+      "shortDate": "1956",
+      "shortTitle": "The Suez Crisis",
+      "title": "Nasser Nationalises Suez & US Pressure Forces British Retreat",
+      "specTag": "End of Superpower Illusion",
+      "enquiryQuestion": "Why did President Eisenhower force Britain to retreat during the 1956 Suez Crisis?",
+      "lessonIndex": 5,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+      "imageCaption": "Egyptian President Gamal Abdel Nasser cheered in Cairo (1956).",
+      "catalyst": "In **July 1956**, **Gamal Abdel Nasser** nationalised the **Suez Canal**; Britain plotted with France and Israel.",
+      "turningPoint": "British troops landed at **Port Said**, but **President Eisenhower** threatened to crash the British **pound**.",
+      "impact": "Anthony Eden ordered a humiliating retreat, proving Britain could no longer act as a lone imperial superpower.",
+      "bridgeToNext": "Accelerated independence movements across West and East Africa.",
+      "keyAgents": [
+        "Gamal Abdel Nasser",
+        "Dwight Eisenhower"
+      ],
+      "keyTerms": [
+        {
+          "term": "Suez Crisis",
+          "definition": "The 1956 confrontation that proved Britain could no longer enforce empire without US backing."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "second_british_empire_ms_19",
+      "era": "part_4",
+      "date": "1957–1965",
+      "shortDate": "1957–1965",
+      "shortTitle": "Ghana, Kenya & Wind of Change",
+      "title": "Ghana (1957), Wind of Change (1960), Kenya (1963) & Commonwealth",
+      "specTag": "African Independence & Windrush",
+      "enquiryQuestion": "How did decolonisation reshape the Commonwealth and Britain itself after 1948?",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
+      "imageCaption": "Kwame Nkrumah, first Prime Minister of independent Ghana (1957).",
+      "catalyst": "In **March 1957**, **Kwame Nkrumah** led the Gold Coast to become independent **Ghana**.",
+      "turningPoint": "After the brutal **1952–60 Kenya Emergency**, **Harold Macmillan** warned of a **wind of change** in **1960**; **Jomo Kenyatta** led Kenya in **1963**.",
+      "impact": "Former colonies joined the **Commonwealth** while **1948 Windrush** citizens helped rebuild modern Britain.",
+      "bridgeToNext": "Leads directly into Year 9 Post-War Britain and Windrush civil rights.",
+      "keyAgents": [
+        "Kwame Nkrumah",
+        "Harold Macmillan",
+        "Jomo Kenyatta"
+      ],
+      "keyTerms": [
+        {
+          "term": "Wind of Change",
+          "definition": "Macmillan’s 1960 acknowledgement that African nationalism made colonial rule unsustainable."
         }
       ]
     }

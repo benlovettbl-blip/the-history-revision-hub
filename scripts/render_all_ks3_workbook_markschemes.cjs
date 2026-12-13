@@ -41,7 +41,7 @@ const ALL_KS3_UNITS = [
   { id: 'first_british_empire', year: 'Year 8', accent: '#991b1b', light: '#fef2f2', border: '#fecaca', label: 'The First British Empire (1600–1838)' },
   { id: 'industrialisation_and_empire', year: 'Year 8', accent: '#b45309', light: '#fffbeb', border: '#fde68a', label: 'The Industrial Revolution (1750–1872)' },
   { id: 'age_of_revolutions', year: 'Year 8/9', accent: '#1e3a8a', light: '#eff6ff', border: '#bfdbfe', label: 'Age of Revolutions & Votes for Women (1789–1928)' },
-  { id: 'second_british_empire', year: 'Year 8', accent: '#9a3412', light: '#fff7ed', border: '#fed7aa', label: 'The Second British Empire (1783–1914)' },
+  { id: 'second_british_empire', year: 'Year 8', accent: '#9a3412', light: '#fff7ed', border: '#fed7aa', label: 'The Second British Empire & Decolonisation (1783–1965)' },
   { id: 'australia', year: 'Year 8', accent: '#047857', light: '#ecfdf5', border: '#a7f3d0', label: 'The History of Australia (1770–1901)' },
   { id: 'great_war', year: 'Year 9', accent: '#475569', light: '#f8fafc', border: '#cbd5e1', label: 'Causes of the Great War (1871–1914)' },
   { id: 'great_war_part2', year: 'Year 9', accent: '#334155', light: '#f8fafc', border: '#cbd5e1', label: 'The Great War: Western Front & Aftermath' },

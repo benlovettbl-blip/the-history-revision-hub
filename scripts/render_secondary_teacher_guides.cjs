@@ -152,17 +152,17 @@ const UNIT_META = {
   },
   second_british_empire: {
     stage: 'KS3',
-    cohortBadge: 'Year 8 • KS3 Imperial & Global History (1783–1914)',
+    cohortBadge: 'Year 8 • KS3 Imperial & Global History (1783–1965)',
     accent: '#b45309',
     accentDark: '#451a03',
     accentSoft: '#fffbeb',
     accentBorder: '#fde68a',
     curriculumFocus:
-      'KS3 National Curriculum: Ideas, political power, industry, and empire — abolition, the British Raj, the Scramble for Africa, and contested imperial legacies.',
+      'KS3 National Curriculum: Ideas, political power, industry, and empire — naval mastery, Indian de-industrialisation, the British Raj, the Scramble for Africa, Drain Theory, and 1947–1965 Decolonisation.',
     disciplinaryThreads:
       'Historical Interpretations, Multi-Causal Explanation, Metropolitan vs Colonial Perspectives, and Source Scrutiny.',
     summaryFallback:
-      'Analyses how Britain pivoted after 1783 toward abolition (1807/1833), Crown rule in India after the 1857 Uprising, the late-Victorian Partition of Africa, and enduring historical debates over imperial impact and resistance.',
+      'Analyses how Britain built a global maritime empire after 1783, ruled India under the Crown Raj after 1857, partitioned Africa, and rapidly dismantled its empire across India (1947), Suez (1956), Ghana (1957), and Kenya (1963) into the modern Commonwealth.',
     safeguardingDefault:
       'Teaching Note: Present imperial expansion alongside indigenous agency, anti-colonial resistance, and primary voices from colonised societies so pupils evaluate Victorian propaganda critically rather than at face value.',
   },

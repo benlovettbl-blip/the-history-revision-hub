@@ -142,7 +142,7 @@ export function renderDashboard() {
     medieval_england: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Medieval', stageLabel: 'KS3 • Medieval' },
     medieval_world_connected: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • World Study', stageLabel: 'KS3 • World Study' },
     monarchy_religion_power: { year: 7, eraGroup: 'ks3-early', stage: 'ks3', eraBadge: 'KS3 • Early Modern', stageLabel: 'KS3 • Early Modern' },
-    first_british_empire: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Global & Empire', stageLabel: 'KS3 • Global & Empire' },
+    first_british_empire: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Slavery & Abolition', stageLabel: 'KS3 • Empire, Slavery & Abolition' },
     age_of_revolutions: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Revolutions & Rights', stageLabel: 'KS3 • Revolutions & Rights' },
     industrialisation_and_empire: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Industry & Reform', stageLabel: 'KS3 • Industry & Reform' },
     second_british_empire: { year: 8, eraGroup: 'ks3-empire', stage: 'ks3', eraBadge: 'KS3 • Global & Empire', stageLabel: 'KS3 • Global & Empire' },
@@ -615,6 +615,37 @@ export function renderDashboard() {
       const meta = ks3Meta[u.id] || { year: 7, stage: 'ks3', stageLabel: 'KS3' };
       html += renderUnitCard(u, idx, meta);
     });
+    if (units.some((u) => u.id === 'ks2_local_history_detective')) {
+      const lhThumb = getAssetUrl('/images/thumbs/ks2_local_history_detective.webp', 'ks2_local_history_detective');
+      const lhHero = getAssetUrl('/units/ks2_local_history_detective/assets/banner_unit_hero.jpg', 'ks2_local_history_detective');
+      html += `
+        <div class="module-card" data-year="7" data-era="ks3-early" data-bridge-local="true" data-stage="ks3" style="animation-delay: ${ks3Units.length * 0.04}s; cursor: pointer; position: relative; border-top: 3.5px solid #0f766e;" data-action="launch-subapp" data-unit="ks2_local_history_detective">
+          <span class="module-card-corner-badge" style="position: absolute; top: 7px; left: 7px; z-index: 10; background: rgba(17, 94, 89, 0.95); color: #ffffff; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.25); backdrop-filter: blur(4px);">
+            KS3 &bull; Statutory Local Study
+          </span>
+          <div class="module-card-img" style="position: relative; height: 130px; overflow: hidden; background: #0a101f; margin: -12px -12px 10px -12px; border-bottom: 1px solid var(--border-glass, #e2e8f0); flex-shrink: 0;">
+            <img src="${lhThumb}" width="320" height="180" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${lhHero}';" style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: center 42%; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
+            <img src="${lhThumb}" width="320" height="180" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${lhHero}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='center 42%';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
+          </div>
+          <div class="module-card-body" style="position: relative; z-index: 2; padding: 0; flex-grow: 1; display: flex; flex-direction: column; min-width: 0;">
+            <div style="flex-grow: 1; min-width: 0;">
+              <span class="hh-card-inline-stage-tag" data-badge="KS3 • Statutory Local Study" aria-hidden="true" style="background: rgba(17, 94, 89, 0.95);"></span>
+              <h4 style="margin: 0 0 5px 0; font-size: 0.94rem; font-weight: 700; line-height: 1.25; color: var(--text-main, #0f172a); font-family: 'Playfair Display', serif; min-height: 2.5em;" title="Local History Detective Toolkit &amp; Regional Packs">Local History Detective Toolkit &amp; Regional Packs</h4>
+              <p style="margin: 0; font-size: 0.77rem; line-height: 1.38; color: var(--text-muted, #64748b); font-style: italic; min-height: 4.15em;" title="DfE statutory KS3 Local History bridge (place-names, 1880s OS maps, High Street clues, 1881 Census, War Memorials &amp; oral history) plus opt-in Regional Local History Packs.">&ldquo;DfE statutory KS3 Local History bridge (place-names, 1880s OS maps, High Street clues, 1881 Census, War Memorials &amp; oral history) plus opt-in Regional Local History Packs.&rdquo;</p>
+            </div>
+            <div class="module-card-footer" style="margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border-glass, #e2e8f0); display: flex; align-items: center; justify-content: space-between; font-size: 0.74rem; position: relative; z-index: 2;">
+              <span style="color: var(--text-muted, #64748b); font-size: 0.72rem; font-weight: 600;">
+                6 Lessons &bull; KS3 Bridge
+              </span>
+              <span class="module-launch-link" style="font-weight: 700; color: #0f766e; display: inline-flex; align-items: center; gap: 4px; font-size: 0.75rem;">
+                <span>Explore</span>
+                <i class="fa-solid fa-arrow-right" style="font-size: 0.66rem;"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
     html += `</div></div>`;
   }
 

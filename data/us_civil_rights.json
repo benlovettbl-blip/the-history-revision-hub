@@ -2960,9 +2960,8 @@
           "caption": "Federal Court Exhibit \"A\", Montgomery Bus 2857 seating diagram (22 Feb 1956, NARA, Public Domain).",
           "tourId": "uscr_r2_parks_bus_diagram_1955",
           "qrLabel": "Audio Tour",
-          "imageWidthMm": 38,
-          "imageMaxHeightMm": 46,
-          "fullWidthLines": true,
+          "imageWidthMm": 42,
+          "imageMaxHeightMm": 38,
           "prompt": "Find the arrow labelled \"Rosa Parks\" between the front rows and rear door. Why does this 1956 court diagram disprove the myth that she sat in a \"whites-only\" front seat?",
           "lines": 4
         }
@@ -4178,8 +4177,7 @@
           "tourId": "uscr_r3_durham_sitin_1960",
           "qrLabel": "Audio Tour",
           "imageWidthMm": 46,
-          "imageMaxHeightMm": 38,
-          "fullWidthLines": true,
+          "imageMaxHeightMm": 36,
           "extract": "\"Do not strike back nor curse if abused. Do not block entrances. Remember love and non-violence.\" — SNCC & Nashville Sit-In Rules (1960)",
           "prompt": "Looking at the Durham photo beside SNCC’s 1960 rule sheet, why did calm appearance and strict self-control make sit-ins so hard for segregationists to defeat?",
           "lines": 3
@@ -6600,9 +6598,8 @@
           "caption": "Edmund Pettus Bridge, Selma (7 March 1965, US Justice Dept, PD). Fannie Lou Hamer (1964): \"Is this America, the land of the free?\"",
           "tourId": "uscr_r5_edmund_pettus_1965",
           "qrLabel": "Audio Tour",
-          "imageWidthMm": 48,
-          "imageMaxHeightMm": 36,
-          "fullWidthLines": true,
+          "imageWidthMm": 46,
+          "imageMaxHeightMm": 34,
           "prompt": "Compare the figures in the foreground against the unarmed marchers coming over the bridge crest. Why did this televised clash force Congress to act faster than Hamer’s words alone?",
           "lines": 3
         }
@@ -7822,15 +7819,15 @@
           }
         ],
         "step2Heading": "Step 2 • Weigh What Changed Protest Most: Urban Poverty vs Black Power Ideas",
-        "debateLines": 4,
+        "debateLines": 5,
         "debateSides": [
           {
             "heading": "Case A • Urban Poverty & Policing",
-            "prompt": "Evidence from Watts, Detroit & Kerner Commission:"
+            "prompt": "Select two concrete facts on Northern urban conditions and official findings ([6.1–6.2]):"
           },
           {
             "heading": "Case B • Malcolm X & Black Power",
-            "prompt": "Evidence from Malcolm X, Carmichael & Panthers:"
+            "prompt": "Select two concrete facts on new leaders, slogans, or grassroots programmes ([6.3–6.5]):"
           }
         ],
         "bottomSource": {
@@ -7840,9 +7837,8 @@
           "caption": "Martin Luther King Jr. and Malcolm X meet briefly at the US Capitol (26 March 1964, LOC, PD).",
           "tourId": "uscr_r6_mlk_malcolm_1964",
           "qrLabel": "Audio Tour",
-          "imageWidthMm": 48,
-          "imageMaxHeightMm": 36,
-          "fullWidthLines": true,
+          "imageWidthMm": 46,
+          "imageMaxHeightMm": 32,
           "extract": "Malcolm X (1964): \"I am nonviolent with those who are nonviolent with me.\" | Panthers (1966): \"We want full employment, decent housing, and true history.\"",
           "prompt": "Why did Malcolm X and the Panthers gain huge support in cities like Oakland and Detroit even among people who respected King’s Southern triumphs?",
           "lines": 2
@@ -9083,9 +9079,8 @@
           "caption": "University of Bristol student march in central Bristol (May 1963, Public Domain).",
           "tourId": "uscr_r7_bristol_march_1963",
           "qrLabel": "Audio Tour",
-          "imageWidthMm": 48,
-          "imageMaxHeightMm": 36,
-          "fullWidthLines": true,
+          "imageWidthMm": 46,
+          "imageMaxHeightMm": 32,
           "prompt": "Decode the handmade placards carried by these Bristol students. How do their slogans support View B while still linking back to Montgomery?",
           "lines": 2
         }

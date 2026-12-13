@@ -42,7 +42,7 @@ function getInlineSvg(relPath) {
 }
 
 function renderIww2CustomTaskBody(cfg, r, helpers) {
-  const { renderRuledLines, renderBottomSourceQrBlock } = helpers;
+  const { renderRuledLines, renderBottomSourceQrBlock, renderOpenCanvasPromptBank } = helpers;
   const arch = r.archetype;
 
   // Enq 1 (p. 3): Clean 3-row 3-Regime Matrix + Bottom Primary Source/QR Block (Punch Feb 1933)
@@ -51,7 +51,7 @@ function renderIww2CustomTaskBody(cfg, r, helpers) {
     const rows = r.rows || [];
     return `
       <div style="margin-bottom: 5px;">
-        <div class="core-step-head">Step 1 &bull; Complete the 3-Regime Matrix From Your Lesson Notes ([1.1], [1.3], [1.4–1.5])</div>
+        <div class="core-step-head">Step 1 &bull; Complete the 3-Regime Matrix From Your Lesson Notes</div>
         <table class="core-table">
           <thead>
             <tr>
@@ -85,37 +85,35 @@ function renderIww2CustomTaskBody(cfg, r, helpers) {
       ${renderBottomSourceQrBlock(r.bottomSource)}`;
   }
 
-  // Enq 5 (p. 11): d3-geo Global Commonwealth Map + Open 2-Col Victory/Price Split + Bottom Audio-Tour QR
+  // Enq 5 (p. 11): 3-Zone Open-Canvas — d3-geo Global Commonwealth Map + Step 2 Q1/Q2/Q3 + 1944 Audio-Tour QR
   if (arch === 'd3_geo_significance_matrix') {
     const mapSvg = getInlineSvg('/images/interwar_ww2/maps/iww2_enq5_commonwealth_theatres_mono.svg');
     const cols = r.splitColumns || [];
+    const bs = r.bottomSource || {};
     return `
-      <div style="margin-bottom: 5px;">
-        <div class="core-step-head">Step 1 &bull; Global Commonwealth War Map (Trace Troop &amp; Supply Routes From [5.1]–[5.3])</div>
-        ${r.mapPrompt ? `<div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 3px;">${esc(r.mapPrompt)}</div>` : ''}
+      <div style="margin-bottom: 4px; flex-shrink: 0;">
+        <div class="core-step-head">Step 1 &bull; Global Commonwealth War Map (Trace Troop &amp; Supply Routes)</div>
+        ${r.mapPrompt ? `<div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 2px;">${esc(r.mapPrompt)}</div>` : ''}
         <div style="width: 100%; overflow: hidden;">
-          <div style="width: 100%; max-height: 60mm; display: flex; justify-content: center;">
-            ${mapSvg.replace('<svg ', '<svg style="width: 100%; height: 59mm; display: block;" ')}
+          <div style="width: 100%; max-height: 56mm; display: flex; justify-content: center;">
+            ${mapSvg.replace('<svg ', '<svg style="width: 100%; height: 55mm; display: block;" ')}
           </div>
         </div>
       </div>
-
-      <div style="margin-bottom: 4px;">
-        <div class="core-step-head">Step 2 &bull; Weigh Wartime Service Against Colonial Strain &amp; Independence ([5.1–5.5])</div>
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
-          ${cols
-            .map(
-              (col, idx) => `
-            <div style="${idx === 0 ? 'border-right: 1.1px solid #000000; padding-right: 12px;' : ''}">
-              <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 900;">${esc(col.heading)}</div>
-              <div data-pupil-text="true" class="core-pupil-copy" style="margin-bottom: 1px;">${esc(col.prompt)}</div>
-              ${renderRuledLines(3, false)}
-            </div>`,
-            )
-            .join('')}
-        </div>
-      </div>
-      ${renderBottomSourceQrBlock(r.bottomSource)}`;
+      ${renderOpenCanvasPromptBank({
+        heading: 'Step 2 • Written Questions',
+        accessNote: 'Inspect 1944 photo on Whiteboard or scan QR',
+        prompts: [
+          { tag: 'Q1', title: (cols[0] && cols[0].heading) || 'Vital to Allied Victory', text: (cols[0] && cols[0].prompt) || '' },
+          { tag: 'Q2', title: (cols[1] && cols[1].heading) || 'Price of War & Independence', text: (cols[1] && cols[1].prompt) || '' },
+          { tag: 'Q3', title: 'Indian & 81st West African Troops (India, 1944)', text: bs.prompt || '' },
+        ],
+        qr: { tourId: bs.tourId, qrLabel: bs.qrLabel || 'Audio Tour' },
+        canvasLegendLeft: 'Q',
+        canvasLegendRight: 'Your Written Answers • Label Q1, Q2, Q3 in the Margin',
+        canvasLegendHint: 'Use your Lesson Notes on Page 10',
+        initialRows: 6,
+      })}`;
   }
 
   // Enq 6 (p. 13): Solemn 3-Ring Concentric Shockwave Audit + Bottom Potsdam Source/QR Block
@@ -123,7 +121,7 @@ function renderIww2CustomTaskBody(cfg, r, helpers) {
     const rings = r.rings || [];
     return `
       <div style="margin-bottom: 5px;">
-        <div class="core-step-head">Step 1 &bull; Concentric Shockwave Ripples (Log Immediate, Post-War &amp; Long-Term Ripples From [6.3]–[6.5])</div>
+        <div class="core-step-head">Step 1 &bull; Concentric Shockwave Ripples (Log Immediate, Post-War &amp; Long-Term Ripples)</div>
         <div style="display: grid; grid-template-columns: 54mm 1fr; gap: 10px; align-items: center;">
           <div>
             <svg viewBox="0 0 210 210" style="width: 52mm; height: auto; display: block; margin: 0 auto;">
@@ -144,7 +142,7 @@ function renderIww2CustomTaskBody(cfg, r, helpers) {
               <div>
                 <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 900;">${esc(rg.ring)}</div>
                 <div data-pupil-text="true" class="core-pupil-copy" style="margin-bottom: 1px;">${esc(rg.prompt)}</div>
-                ${renderRuledLines(2, false)}
+                ${renderRuledLines(3, false)}
               </div>`,
               )
               .join('')}

@@ -1372,12 +1372,13 @@
   },
   "second_british_empire": {
     "tone": "ks3",
-    "eraSceneSetter": "Inside Portsmouth Dockyard, forty-four steam machines carve pulley blocks for Nelson’s fleet—powering an industrial empire stretching from Bengal to the Congo. Follow Clive’s Bengal scroll, the 1857 Indian Uprising, Kipling’s clash with an angry London MP, and a young clerk decoding Antwerp shipping manifests.",
+    "eraSceneSetter": "Inside Portsmouth Dockyard, forty-four steam machines carve pulley blocks for Nelson’s fleet—before mass resistance from Delhi to Accra dismantled the world’s largest empire. Follow Clive’s Bengal scroll, 1857, Kipling’s clash with Labouchère, Antwerp shipping manifests, and midnight independence in New Delhi and Accra.",
     "coverHighlights": [
       "Steam block mills in Portsmouth power a new kind of global sea empire",
       "Indian handloom cities collapse as one-way tariffs flood markets with cloth",
       "An angry London MP answers Rudyard Kipling’s imperial poem stanza by stanza",
-      "A 24-year-old shipping clerk notices ships returning to Africa empty of pay"
+      "A 24-year-old shipping clerk notices ships returning to Africa empty of pay",
+      "Midnight speeches in New Delhi (1947) and Accra (1957) lower the Union flag"
     ],
     "stories": [
       {
@@ -1419,6 +1420,14 @@
         "sparkSummary": "Official manifests and Indian tax figures proved imperial wealth depended on forced rubber labour and draining local taxes.",
         "coverQuote": "“I had stumbled upon a **secret society**—ships returned with rubber, paying zero wages.”",
         "coverSpeaker": "E. D. Morel · Antwerp Docks"
+      },
+      {
+        "teaser": "Ten years apart at midnight, crowds in New Delhi and Accra cheer the end of British rule—while Punjab burns.",
+        "printCredit": "Jawaharlal Nehru (1947) & Kwame Nkrumah (1957)",
+        "sceneLead": "Hear two historic midnight speeches that ended colonial rule in India and Ghana alongside the tragedy of rushed Partition.",
+        "sparkSummary": "Anti-colonial resistance, WWII exhaustion, and the 1956 Suez Crisis drove rapid decolonisation into the modern Commonwealth.",
+        "coverQuote": "“At the stroke of the **midnight hour**, India will awake to life and freedom.”",
+        "coverSpeaker": "Nehru & Nkrumah · 1947–1957"
       }
     ],
     "coverStyle": "poster_crimson",

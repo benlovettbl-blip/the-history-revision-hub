@@ -49,6 +49,75 @@ function esc(s) {
     .replace(/'/g, '&#39;');
 }
 
+function stripStageRefsForPrint(raw) {
+  let s = String(raw || '');
+  if (!/\[\d+\.\d+/.test(s)) return s;
+  const R = '\\[\\d+\\.\\d+[^\\]]*\\](?:\\s*(?:[\u2013\u2014\\-&,]|and)\\s*\\[\\d+\\.\\d+[^\\]]*\\])*';
+
+  // 1. Parenthetical refs like "([6.1–6.2])" or "(p. 12, Stages [5.1–5.5])"
+  s = s.replace(new RegExp(',\\s*Stages?\\s+' + R, 'gi'), '');
+  s = s.replace(new RegExp('\\s*\\(\\s*(?:(?:Compare|Plot|Trace|From|Using|Use|Stages?)\\s+)*' + R + '\\s*\\)', 'gi'), '');
+
+  // 2. Preposition + [X.Y] before a Proper Noun (e.g. "from [1.1] Baghdad, [1.2] Cairo")
+  s = s.replace(new RegExp('(?:Stages?\\s+)?' + R + '(?=\\s+[A-Z])', 'g'), '');
+
+  // 3. Noun-phrase replacements where [X.Y] stood for "your notes"
+  s = s.replace(new RegExp('\\b(from|in)\\s+(?:Stages?\\s+)?' + R + '(?:\\s*\\(p\\.\\s*\\d+\\))?(?=\\s+(?:in|on|across)\\s+your\\b)', 'gi'), '');
+  s = s.replace(new RegExp('\\bwith\\s+Stages?\\s+' + R + '\\s+in\\s+your\\s+notes\\b', 'gi'), 'with your notes');
+  s = s.replace(new RegExp('\\bfrom\\s+Stages?\\s+' + R + '\\s+across\\s+your\\s+left-hand\\s+notes\\b', 'gi'), 'from your left-hand notes');
+  s = s.replace(new RegExp('\\bfrom\\s+Stages?\\s+' + R + '\\s+below\\b', 'gi'), 'from your notes below');
+  s = s.replace(new RegExp('\\bMatch\\s+Stages?\\s+' + R, 'gi'), 'Match your notes');
+  s = s.replace(new RegExp('\\bUsing\\s+concrete\\s+evidence\\s+from\\s+' + R, 'gi'), 'Using concrete evidence from your notes');
+  s = s.replace(new RegExp('\\bUsing\\s+both\\s+eyewitness\\s+voices\\s+and\\s+' + R, 'gi'), 'Using both eyewitness voices and your notes');
+  s = s.replace(new RegExp('\\band\\s+(?:Stages?\\s+)?' + R, 'gi'), 'and your notes');
+  s = s.replace(new RegExp('\\bUsing\\s+(?:Stages?\\s+)?' + R + '(?=\\s*,)', 'gi'), 'Using your notes');
+  s = s.replace(new RegExp('\\bUse\\s+(?:Stages?\\s+)?' + R + '\\s*\\(p\\.\\s*(\\d+)\\)', 'gi'), 'Use your notes (p. $1)');
+  s = s.replace(new RegExp('\\bUse\\s+evidence\\s+from\\s+' + R, 'gi'), 'Use evidence from your notes');
+  s = s.replace(new RegExp('\\bwhen\\s+' + R + '\\s+shows\\b', 'gi'), 'when your notes show');
+  s = s.replace(new RegExp('\\bWhat\\s+does\\s+' + R + '\\s+show\\b', 'gi'), 'What do your notes show');
+  s = s.replace(new RegExp('\\bagainst\\s+(?:Stages?\\s+)?' + R, 'gi'), 'against your notes');
+  s = s.replace(new RegExp('\\bacross\\s+' + R + '(?=\\s+using\\s+your\\b)', 'gi'), '');
+  s = s.replace(new RegExp('\\bacross\\s+' + R, 'gi'), 'across the period');
+  s = s.replace(new RegExp('\\b(from|From)\\s+(?:Stages?\\s+)?' + R + '(?:\\s*\\(p\\.\\s*(\\d+)\\))?', 'g'), (_, fw, p) => {
+    return p ? `${fw} your notes (p. ${p})` : `${fw} your notes`;
+  });
+  s = s.replace(new RegExp('\\b(in|In)\\s+(?:Stages?\\s+)?' + R, 'g'), (_, iw) => `${iw} your notes`);
+  s = s.replace(new RegExp('\\b(using|Using)\\s+(?:Stages?\\s+)?' + R, 'g'), (_, uw) => `${uw} your notes`);
+
+  // 4. Strip any remaining bare stage references (e.g. "[4.1] 1763", "Queen Melisende's Court [4.1]")
+  s = s.replace(new RegExp('(?:Stages?\\s+)?' + R, 'gi'), '');
+
+  // 5. Tidy punctuation and collapse duplicate "from/in your notes" in the same string
+  s = s.replace(/\s+\)/g, ')').replace(/\(\s+/g, '(').replace(/\(\s*\)/g, '');
+  s = s.replace(/\b(from|in)\s+your\s+notes\s+(from|in)\s+your\s+(Lesson\s+)?notes\b/gi, '$1 your $3notes');
+  s = s.replace(/\b(your\s+(?:Lesson\s+)?notes)\s+(?:from|in)\s+your\s+notes\b/gi, '$1');
+  let seenNotes = false;
+  s = s.replace(/\b(?:from|in)\s+your\s+notes\b/gi, (match) => {
+    if (!seenNotes) {
+      seenNotes = true;
+      return match;
+    }
+    return '';
+  });
+  s = s.replace(/\s+([,.;:?!\u2014\u2013])/g, '$1').replace(/\s{2,}/g, ' ').trim();
+  return s;
+}
+
+const SKIP_RECTO_STRIP_KEYS = new Set(['image', 'imagePath', 'svg_url', 'url', 'tourId', 'sourceLetter', 'qrLabel', 'archetype']);
+function stripStageRefsDeep(val, key = '') {
+  if (SKIP_RECTO_STRIP_KEYS.has(key)) return val;
+  if (typeof val === 'string') return stripStageRefsForPrint(val);
+  if (Array.isArray(val)) return val.map((item) => stripStageRefsDeep(item));
+  if (val && typeof val === 'object') {
+    const out = {};
+    for (const [k, v] of Object.entries(val)) {
+      out[k] = stripStageRefsDeep(v, k);
+    }
+    return out;
+  }
+  return val;
+}
+
 function getBase64Image(relPath, unitId = '') {
   if (!relPath) return '';
   const clean = String(relPath).replace(/^\/+/, '');
@@ -217,6 +286,65 @@ function getCoreKs3Css(localFontsCss) {
       flex: none;
       border-bottom: 0.75px solid #000000;
     }
+    .open-canvas-legend {
+      display: flex;
+      border-top: 1.3px solid #000000;
+      border-bottom: 1.1px solid #000000;
+      background: #f1f5f9;
+      font-size: 7.7pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      color: #000000;
+      flex-shrink: 0;
+    }
+    .open-canvas-legend-step {
+      width: 15mm;
+      flex-shrink: 0;
+      border-right: 1.4px solid #000000;
+      padding: 2px 3px;
+      text-align: center;
+    }
+    .open-canvas-legend-body {
+      flex: 1;
+      padding: 2px 7px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .open-canvas-stack {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+    }
+    .open-canvas-row {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      display: flex;
+      border-bottom: 0.75px solid #000000;
+    }
+    .open-canvas-step-cell {
+      width: 15mm;
+      flex-shrink: 0;
+      border-right: 1.4px solid #000000;
+    }
+    .open-canvas-line-cell {
+      flex: 1;
+    }
+    .open-prompt-tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', 'Inter', monospace;
+      font-size: 8.0pt;
+      font-weight: 900;
+      border: 1.1px solid #000000;
+      padding: 0px 4px;
+      margin-right: 5px;
+      line-height: 1.25;
+      color: #000000;
+      vertical-align: baseline;
+    }
     .page-footer-strip {
       display: flex;
       justify-content: space-between;
@@ -338,11 +466,12 @@ function getCoreKs3Css(localFontsCss) {
 function getAutoFillRectoLinesScript() {
   return `
     function autoFillCoreKs3Lines() {
-      const stacks = document.querySelectorAll('.page[data-core-ks3-engine="v2"] [data-auto-fill-lines="true"]');
+      const stacks = document.querySelectorAll('.page[data-core-ks3-engine="v2"] [data-auto-fill-lines="true"], .page[data-core-ks3-engine="v2"] [data-auto-fill-margin-rows="true"]');
       stacks.forEach((stack) => {
         const pageEl = stack.closest('.page');
         if (!pageEl) return;
-        const firstLine = stack.querySelector('.wb-ruled-line');
+        const isMarginCanvas = stack.hasAttribute('data-auto-fill-margin-rows');
+        const firstLine = stack.querySelector(isMarginCanvas ? '.open-canvas-row' : '.wb-ruled-line');
         if (!firstLine) return;
         const lineH = firstLine.getBoundingClientRect().height;
         if (!lineH || lineH < 20) return;
@@ -367,11 +496,23 @@ function getAutoFillRectoLinesScript() {
         for (let guard = 0; guard < 24; guard++) {
           const stackRect = stack.getBoundingClientRect();
           const barrierRect = barrier.getBoundingClientRect();
-          const avail = barrierRect.top - stackRect.bottom - 1;
+          const avail = barrierRect.top - stackRect.bottom - 10;
           if (avail >= lineH) {
-            const extra = document.createElement('div');
-            extra.className = 'wb-ruled-line ruled-line';
-            stack.appendChild(extra);
+            let extra;
+            if (isMarginCanvas) {
+              extra = document.createElement('div');
+              extra.className = 'open-canvas-row';
+              extra.innerHTML = '<div class="open-canvas-step-cell"></div><div class="open-canvas-line-cell"></div>';
+              stack.appendChild(extra);
+            } else {
+              extra = document.createElement('div');
+              extra.className = 'wb-ruled-line ruled-line';
+              stack.appendChild(extra);
+            }
+            if (stack.getBoundingClientRect().bottom > barrier.getBoundingClientRect().top - 8) {
+              stack.removeChild(extra);
+              break;
+            }
           } else {
             break;
           }
@@ -686,89 +827,127 @@ function renderBottomSourceQrBlock(srcCfg, cfg, unitConfig) {
   const qrUrl = buildCoreHomeworkQrUrl(cfg, unitConfig, s);
   const qrLabel = s.qrLabel || (s.tourId ? 'Audio Tour' : 'Source QR');
   const autoFill = s.autoFill !== false;
-  const lineCount = Number(s.lines) || 3;
-  const imgData = s.image ? getBase64Image(s.image, unitConfig && unitConfig.unitId) : '';
+  const lineCount = Number(s.lines) || 4;
   const heading = s.heading || (s.tourId ? 'Audio-Tour Source Focus' : 'Primary Source Focus');
-  const accessNote = s.accessNote || 'View on Class Whiteboard or scan at home';
+  const accessNote = s.accessNote || 'Inspect on Whiteboard or scan QR at home';
   const extractText = s.extract || (Array.isArray(s.linesText) ? s.linesText.join(' ') : '');
 
   const topHeaderHtml = `
-    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 4px;">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 3px;">
       <span style="font-size: 9.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25px; color: #000000;">${esc(heading)}</span>
       <span data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; font-style: italic; color: #000000;">${esc(accessNote)}</span>
     </div>`;
 
-  if (imgData) {
-    const imgW = Number(s.imageWidthMm) || 52;
-    const imgMaxH = Number(s.imageMaxHeightMm) || 44;
-    if (s.fullWidthLines === true) {
-      return `
-        <div data-bottom-source-block="true" class="core-bottom-source" style="${autoFill ? 'flex: 1; min-height: 0;' : 'flex-shrink: 0;'}">
-          ${topHeaderHtml}
-          <div style="display: grid; grid-template-columns: ${imgW}mm 1fr; gap: 9px; align-items: start; margin-bottom: 3px;">
-            <div>
-              <img src="${imgData}" alt="${esc(s.imageAlt || s.caption || 'Primary source')}" style="width: auto; max-width: 100%; max-height: ${imgMaxH}mm; object-fit: contain; margin: 0 auto; display: block;">
-              ${s.caption ? `<div data-caption="true" style="font-size: 8.3pt; font-weight: 700; line-height: 1.24; margin-top: 2px; color: #000000;">${esc(s.caption)}</div>` : ''}
-            </div>
-            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 9px;">
-              <div style="flex: 1; min-width: 0;">
-                ${
-                  extractText
-                    ? `<div style="border-left: 3px solid #000000; padding: 1px 0 1px 8px; margin-bottom: 4px;">
-                         <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.5pt; line-height: 1.38;">${esc(extractText)}</div>
-                         ${s.attribution ? `<div data-caption="true" style="font-size: 8.3pt; font-weight: 700; font-style: italic; margin-top: 2px; color: #000000;">${esc(s.attribution)}</div>` : ''}
-                       </div>`
-                    : ''
-                }
-                ${s.prompt ? `<div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800;">${esc(s.prompt)}</div>` : ''}
-              </div>
-              ${renderCoreHomeworkQrBadge({ url: qrUrl, label: qrLabel, sizeMm: 15 })}
-            </div>
-          </div>
-          ${renderRuledLines(lineCount, false, autoFill)}
-        </div>`;
-    }
-
-    return `
-      <div data-bottom-source-block="true" class="core-bottom-source" style="${autoFill ? 'flex: 1; min-height: 0;' : 'flex-shrink: 0;'}">
-        ${topHeaderHtml}
-        <div style="display: grid; grid-template-columns: ${imgW}mm 1fr; gap: 10px; align-items: start;">
-          <div style="display: flex; flex-direction: column;">
-            <img src="${imgData}" alt="${esc(s.imageAlt || s.caption || 'Primary source')}" style="width: auto; max-width: 100%; max-height: ${imgMaxH}mm; object-fit: contain; margin: 0 auto; display: block;">
-            ${s.caption ? `<div data-caption="true" style="font-size: 8.3pt; font-weight: 700; line-height: 1.24; margin-top: 2px; color: #000000;">${esc(s.caption)}</div>` : ''}
-            <div style="margin-top: 4px; display: flex; align-items: center; gap: 6px;">
-              ${renderCoreHomeworkQrBadge({ url: qrUrl, label: qrLabel, sizeMm: 15 })}
-              <div data-caption="true" style="font-size: 8.0pt; font-weight: 700; line-height: 1.22; color: #000000;">Scan at home to view &amp; listen</div>
-            </div>
-          </div>
-          <div style="display: flex; flex-direction: column;">
-            ${
-              extractText
-                ? `<div style="border-left: 3px solid #000000; padding: 1px 0 1px 8px; margin-bottom: 4px;">
-                     <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.5pt; line-height: 1.38;">${esc(extractText)}</div>
-                     ${s.attribution ? `<div data-caption="true" style="font-size: 8.3pt; font-weight: 700; font-style: italic; margin-top: 2px; color: #000000;">${esc(s.attribution)}</div>` : ''}
-                   </div>`
-                : ''
-            }
-            ${s.prompt ? `<div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 1px;">${esc(s.prompt)}</div>` : ''}
-            ${renderRuledLines(lineCount, false, autoFill)}
-          </div>
-        </div>
-      </div>`;
-  }
-
   return `
     <div data-bottom-source-block="true" class="core-bottom-source" style="${autoFill ? 'flex: 1; min-height: 0;' : 'flex-shrink: 0;'}">
       ${topHeaderHtml}
-      <div style="display: grid; grid-template-columns: 1fr 17.5mm; gap: 10px; align-items: start; margin-bottom: 4px;">
-        <div style="border-left: 3px solid #000000; padding: 1px 0 1px 9px;">
-          <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.6pt; line-height: 1.4;">${esc(extractText)}</div>
-          ${s.attribution ? `<div data-caption="true" style="font-size: 8.4pt; font-weight: 700; font-style: italic; margin-top: 2px; color: #000000;">${esc(s.attribution)}</div>` : ''}
+      <div style="display: grid; grid-template-columns: 1fr 18mm; gap: 9px; align-items: start; margin-bottom: 3px;">
+        <div>
+          ${
+            extractText
+              ? `<div style="border-left: 3px solid #000000; padding: 1px 0 1px 9px; margin-bottom: 3px;">
+                   <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.4pt; line-height: 1.38;">${esc(extractText)}</div>
+                   ${s.attribution ? `<div data-caption="true" style="font-size: 8.4pt; font-weight: 700; font-style: italic; margin-top: 2px; color: #000000;">${esc(s.attribution)}</div>` : ''}
+                 </div>`
+              : s.caption
+                ? `<div data-caption="true" style="font-size: 8.6pt; font-weight: 700; font-style: italic; margin-bottom: 2px; color: #000000;">${esc(s.caption)}</div>`
+                : ''
+          }
+          ${
+            s.prompt
+              ? `<div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 1px;">${s.qTag ? `<span class="open-prompt-tag">${esc(s.qTag)}</span>` : ''}${esc(s.prompt)}</div>`
+              : ''
+          }
         </div>
-        ${renderCoreHomeworkQrBadge({ url: qrUrl, label: qrLabel, sizeMm: 16 })}
+        ${renderCoreHomeworkQrBadge({ url: qrUrl, label: qrLabel, sizeMm: 15.5 })}
       </div>
-      ${s.prompt ? `<div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 1px;">${esc(s.prompt)}</div>` : ''}
       ${renderRuledLines(lineCount, false, autoFill)}
+    </div>`;
+}
+
+// Reusable Block 3: Open-Canvas Step 2 Prompt Bank (Q1, Q2, Q3) + Full-Width 8.5mm Q-Margin Canvas
+function renderOpenCanvasPromptBank(bankCfg, cfg, unitConfig) {
+  const b = bankCfg || {};
+  const heading = b.heading || 'Step 2 • Written Questions';
+  const accessNote = b.accessNote || '';
+  const pairedVoices = Array.isArray(b.pairedVoices) ? b.pairedVoices : [];
+  const extractObj = b.extract && b.extract.text ? b.extract : null;
+  const sourceNote = !extractObj && b.sourceNote ? String(b.sourceNote) : '';
+  const prompts = Array.isArray(b.prompts) ? b.prompts : [];
+  const initialRows = Number(b.initialRows) || 5;
+  const canvasLegendLeft = b.canvasLegendLeft || 'Q';
+
+  const qrCfg = b.qr || null;
+  const qrUrl = qrCfg ? (qrCfg.url || buildCoreHomeworkQrUrl(cfg, unitConfig, qrCfg)) : '';
+  const qrLabel = qrCfg ? (qrCfg.qrLabel || (qrCfg.tourId ? 'Audio Tour' : 'Source QR')) : '';
+
+  const pairedVoicesHtml = pairedVoices.length
+    ? `<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 4px;">
+         ${pairedVoices
+           .slice(0, 2)
+           .map(
+             (v) => `
+           <div style="border-left: 2.5px solid #000000; padding-left: 7px;">
+             <div data-pupil-text="true" style="font-size: 9.0pt; font-weight: 900; text-transform: uppercase; color: #000000;">${esc(v.label || '')}</div>
+             <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.0pt; line-height: 1.3; color: #000000;">${esc(v.quote || '')}</div>
+           </div>`,
+           )
+           .join('')}
+       </div>`
+    : '';
+
+  const extractHtml = extractObj
+    ? `<div style="border-left: 3px solid #000000; padding: 1px 0 1px 8px; margin-bottom: 4px;">
+         <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.3pt; line-height: 1.35;">${esc(extractObj.text)}</div>
+         ${extractObj.attribution ? `<div data-caption="true" style="font-size: 8.3pt; font-weight: 700; font-style: italic; margin-top: 1px; color: #000000;">${esc(extractObj.attribution)}</div>` : ''}
+       </div>`
+    : sourceNote
+      ? `<div data-caption="true" style="font-size: 8.6pt; font-weight: 700; font-style: italic; margin-bottom: 3px; color: #000000;">${esc(sourceNote)}</div>`
+      : '';
+
+  const promptsListHtml = prompts
+    .map(
+      (p) => `
+      <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
+        <span class="open-prompt-tag">${esc(p.tag || '')}</span>${p.title ? `<strong>${esc(p.title)}:</strong> ` : ''}${esc(p.text || '')}
+      </div>`,
+    )
+    .join('');
+
+  const promptsAreaHtml = qrCfg
+    ? `<div style="display: grid; grid-template-columns: 1fr 18mm; gap: 9px; align-items: start;">
+         <div>${extractHtml}${promptsListHtml}</div>
+         ${renderCoreHomeworkQrBadge({ url: qrUrl, label: qrLabel, sizeMm: 15.5 })}
+       </div>`
+    : `<div>${extractHtml}${promptsListHtml}</div>`;
+
+  const rowsHtml = Array.from({ length: initialRows })
+    .map(
+      () => `
+      <div class="open-canvas-row">
+        <div class="open-canvas-step-cell"></div>
+        <div class="open-canvas-line-cell"></div>
+      </div>`,
+    )
+    .join('');
+
+  return `
+    <div style="border-top: 2px solid #000000; padding-top: 4px; margin-top: 4px; margin-bottom: 4px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 3px;">
+        <span style="font-size: 9.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25px; color: #000000;">${esc(heading)}</span>
+        ${accessNote ? `<span data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; font-style: italic; color: #000000;">${esc(accessNote)}</span>` : ''}
+      </div>
+      ${pairedVoicesHtml}
+      ${promptsAreaHtml}
+    </div>
+    <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+      <div class="open-canvas-legend">
+        <div class="open-canvas-legend-step">${esc(canvasLegendLeft)}</div>
+        <div class="open-canvas-legend-body"></div>
+      </div>
+      <div class="open-canvas-stack" data-auto-fill-margin-rows="true">
+        ${rowsHtml}
+      </div>
     </div>`;
 }
 
@@ -786,6 +965,7 @@ function renderCoreTaskBody(cfg, unitConfig) {
       renderTransferFooter: (lines, allowAutoFill = true) => renderCoreTransferFooter(r, cfg, unitConfig, lines, allowAutoFill),
       renderCentrepieceSourceHalo: (hCfg) => renderCentrepieceSourceHalo(hCfg || r, cfg, unitConfig),
       renderBottomSourceQrBlock: (sCfg) => renderBottomSourceQrBlock(sCfg || r.bottomSource, cfg, unitConfig),
+      renderOpenCanvasPromptBank: (bankCfg) => renderOpenCanvasPromptBank(bankCfg, cfg, unitConfig),
       renderCoreHomeworkQrBadge,
       buildCoreHomeworkQrUrl: (sCfg) => buildCoreHomeworkQrUrl(cfg, unitConfig, sCfg),
     });
@@ -796,6 +976,59 @@ function renderCoreTaskBody(cfg, unitConfig) {
   if (arch === 'centrepiece_source_halo') {
     return renderCentrepieceSourceHalo(r, cfg, unitConfig);
   }
+
+  // Reusable Family 8: Declarative Labelled Sketch Canvas (Physical Mechanisms Only) + Step 2 Written Questions
+  if (arch === 'labelled_sketch_canvas') {
+    const labels = Array.isArray(r.sketchLabels) ? r.sketchLabels : [];
+    const qs = Array.isArray(r.questions) ? r.questions : [];
+    const bs = r.bottomSource || null;
+    const prompts = qs.map((q, idx) => ({
+      tag: q.tag || `Q${idx + 1}`,
+      title: q.title || '',
+      text: q.prompt || q.text || '',
+    }));
+    if (bs && bs.prompt) {
+      prompts.push({
+        tag: bs.qTag || `Q${prompts.length + 1}`,
+        title: bs.title || bs.heading || 'Primary Source Focus',
+        text: bs.prompt,
+      });
+    }
+    const sketchH = Number(r.sketchHeightMm) || 68;
+    return `
+      <div style="margin-bottom: 4px; flex-shrink: 0;">
+        <div class="core-step-head">${esc(r.step1Heading || 'Step 1 • Labelled Mechanism Sketch')}</div>
+        ${r.sketchPrompt ? `<div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 3px;">${esc(r.sketchPrompt)}</div>` : ''}
+        ${
+          labels.length
+            ? `<div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 4px; display: flex; flex-wrap: wrap; gap: 3px 12px;">
+                 <span>Include &amp; Label:</span>
+                 ${labels.map((lb) => `<span>&#9744; ${esc(lb)}</span>`).join('')}
+               </div>`
+            : ''
+        }
+        <div style="border: 1.3px solid #000000; height: ${sketchH}mm; width: 100%; background: #ffffff;"></div>
+      </div>
+      ${renderOpenCanvasPromptBank({
+        heading: r.step2Heading || 'Step 2 • Written Questions',
+        accessNote: bs ? bs.accessNote || 'Inspect source on Whiteboard or scan QR' : r.accessNote || '',
+        extract: bs && bs.extract ? { text: bs.extract, attribution: bs.attribution } : null,
+        sourceNote: bs && !bs.extract && bs.caption ? bs.caption : '',
+        prompts,
+        qr: bs ? { url: bs.url, tourId: bs.tourId, sourceLetter: bs.sourceLetter, qrLabel: bs.qrLabel } : null,
+        canvasLegendLeft: 'Q',
+        initialRows: 5,
+      })}`;
+  }
+
+  const parseTitledPrompt = (rawText, fallbackTitle) => {
+    const clean = String(rawText || '').trim();
+    const idx = clean.indexOf(':');
+    if (idx > 0 && idx <= 48) {
+      return { title: clean.slice(0, idx).trim(), text: clean.slice(idx + 1).trim() };
+    }
+    return { title: fallbackTitle, text: clean };
+  };
 
   // Family 1: Open White-Canvas Causation Web ("Less is More" — 3 or 4 anchors, wide annotation space)
   if (arch === 'chronological_causal_web') {
@@ -816,8 +1049,8 @@ function renderCoreTaskBody(cfg, unitConfig) {
           { left: '54%', top: hasBottom ? '44mm' : '68mm' },
         ];
     const webHeight = hasBottom ? '62mm' : '94mm';
-    return `
-      <div style="margin-bottom: 4px;">
+    const webBlockHtml = `
+      <div style="margin-bottom: 4px; flex-shrink: 0;">
         <div class="core-step-head">${esc(r.step1Heading || 'Step 1 • Open Causation Web (Annotate Around & Link With Your Own Arrows)')}</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 4px;">${esc(prompt)}</div>
         <div style="position: relative; height: ${webHeight}; width: 100%; margin: 2px 0;">
@@ -833,13 +1066,49 @@ function renderCoreTaskBody(cfg, unitConfig) {
             })
             .join('')}
         </div>
-      </div>
+      </div>`;
+
+    if (hasBottom) {
+      const bs = r.bottomSource;
+      const prompts = [];
+      const cfRaw = r.counterfactual || r.counterfactualPrompt || '';
+      if (cfRaw) {
+        const cfParsed = parseTitledPrompt(cfRaw, 'Counterfactual Check');
+        prompts.push({ tag: `Q${prompts.length + 1}`, title: cfParsed.title, text: cfParsed.text });
+      }
+      if (r.verdictPrompt) {
+        const vParsed = parseTitledPrompt(r.verdictPrompt, 'My Core Argument');
+        prompts.push({ tag: `Q${prompts.length + 1}`, title: vParsed.title, text: vParsed.text });
+      }
+      if (bs.prompt) {
+        prompts.push({
+          tag: `Q${prompts.length + 1}`,
+          title: String(bs.heading || 'Primary Source Focus').replace(/^Step\s+\d+\s*[•·\-–—]\s*/i, ''),
+          text: bs.prompt,
+        });
+      }
+      const extractText = bs.extract || (Array.isArray(bs.linesText) ? bs.linesText.join(' ') : '');
+      return `
+        ${webBlockHtml}
+        ${renderOpenCanvasPromptBank({
+          heading: 'Step 2 • Written Questions',
+          accessNote: bs.accessNote || 'Inspect source on Whiteboard or scan QR',
+          extract: extractText ? { text: extractText, attribution: bs.attribution } : null,
+          sourceNote: !extractText && bs.caption ? bs.caption : '',
+          prompts,
+          qr: { url: bs.url, tourId: bs.tourId, sourceLetter: bs.sourceLetter, qrLabel: bs.qrLabel },
+          canvasLegendLeft: 'Q',
+          initialRows: 5,
+        })}`;
+    }
+
+    return `
+      ${webBlockHtml}
       <div style="margin-bottom: 4px;">
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 1px;">${esc(r.counterfactual || r.counterfactualPrompt || '')}</div>
         ${renderRuledLines(Number(r.counterfactualLines) || 2, false)}
       </div>
-      ${renderCoreTransferFooter(r, cfg, unitConfig, 2, !r.bottomSource)}
-      ${r.bottomSource ? renderBottomSourceQrBlock(r.bottomSource, cfg, unitConfig) : ''}`;
+      ${renderCoreTransferFooter(r, cfg, unitConfig, 2, true)}`;
   }
 
   // Family 2: Borderless Map + Unboxed Leg Lines + Full-Width Primary Record
@@ -911,7 +1180,7 @@ function renderCoreTaskBody(cfg, unitConfig) {
           .join('')}
       </div>
       <div style="margin-bottom: 5px;">
-        <div class="core-step-head">${esc(r.step1Heading || 'Step 1 • Audit Both Historians Against Your Notes ([3.2–3.5])')}</div>
+        <div class="core-step-head">${esc(r.step1Heading || 'Step 1 • Audit Both Historians Against Your Notes')}</div>
         <table class="core-table">
           <thead>
             <tr>
@@ -939,19 +1208,53 @@ function renderCoreTaskBody(cfg, unitConfig) {
       </div>
       ${
         hasFactorBar
-          ? `<div style="margin-bottom: 3px;">
+          ? `<div style="margin-bottom: 3px; flex-shrink: 0;">
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800;">
-          Step 2 &bull; ${esc(fb.prompt || '')}
+          ${r.bottomSource ? '' : 'Step 2 &bull; '}${esc(fb.prompt || '')}
         </div>
-        <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-top: 3px; display: flex; flex-wrap: wrap; gap: 12px;">
+        <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-top: 2px; display: flex; flex-wrap: wrap; gap: 12px;">
           ${(fb.options || []).map((opt) => `<span>&#9744; ${esc(opt)}</span>`).join('')}
         </div>
-        ${fb.lines ? renderRuledLines(Number(fb.lines), false) : ''}
+        ${!r.bottomSource && fb.lines ? renderRuledLines(Number(fb.lines), false) : ''}
       </div>`
           : ''
       }
-      ${renderCoreTransferFooter(r, cfg, unitConfig, 2, !r.bottomSource)}
-      ${r.bottomSource ? renderBottomSourceQrBlock(r.bottomSource, cfg, unitConfig) : ''}`;
+      ${
+        r.bottomSource
+          ? (() => {
+              const bs = r.bottomSource;
+              const prompts = [];
+              if (r.verdictPrompt) {
+                const vParsed = parseTitledPrompt(r.verdictPrompt, 'My Core Argument');
+                prompts.push({ tag: `Q${prompts.length + 1}`, title: vParsed.title, text: vParsed.text });
+              } else if (hasFactorBar && fb.lines) {
+                prompts.push({
+                  tag: `Q${prompts.length + 1}`,
+                  title: 'Explain Your Choice Above',
+                  text: 'Use two concrete facts from your Lesson Notes to justify the view you ticked:',
+                });
+              }
+              if (bs.prompt) {
+                prompts.push({
+                  tag: `Q${prompts.length + 1}`,
+                  title: String(bs.heading || 'Primary Source Focus').replace(/^Step\s+\d+\s*[•·\-–—]\s*/i, ''),
+                  text: bs.prompt,
+                });
+              }
+              const extractText = bs.extract || (Array.isArray(bs.linesText) ? bs.linesText.join(' ') : '');
+              return renderOpenCanvasPromptBank({
+                heading: 'Step 2 • Written Questions',
+                accessNote: bs.accessNote || 'Inspect source on Whiteboard or scan QR',
+                extract: extractText ? { text: extractText, attribution: bs.attribution } : null,
+                sourceNote: !extractText && bs.caption ? bs.caption : '',
+                prompts,
+                qr: { url: bs.url, tourId: bs.tourId, sourceLetter: bs.sourceLetter, qrLabel: bs.qrLabel },
+                canvasLegendLeft: 'Q',
+                initialRows: 5,
+              });
+            })()
+          : renderCoreTransferFooter(r, cfg, unitConfig, 2, true)
+      }`;
   }
 
   // Family 4: Dual-Track Living Graph (Full Width, ZERO Outer Box)
@@ -961,11 +1264,11 @@ function renderCoreTaskBody(cfg, unitConfig) {
     const xCols = [76, 172, 268, 364, 460];
     const yRows = [20, 44, 68, 92, 116, 140];
     const yLabels = ['10', '8', '6', '4', '2', '0'];
-    const svgH = r.bottomSource ? '54mm' : '74mm';
-    return `
-      <div style="margin-bottom: 4px;">
+    const svgH = r.bottomSource ? '56mm' : '74mm';
+    const graphHtml = `
+      <div style="margin-bottom: 4px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.2px solid #000000; padding-bottom: 2px; margin-bottom: 5px; gap: 6px; flex-wrap: wrap;">
-          <span style="font-size: 9.2pt; font-weight: 900; text-transform: uppercase;">${esc(r.step1Heading || 'Step 1 • Dual-Track Graph (Plot Both Lines 0–10 Across [4.1–4.5])')}</span>
+          <span style="font-size: 9.2pt; font-weight: 900; text-transform: uppercase;">${esc(r.step1Heading || 'Step 1 • Dual-Track Graph (Plot Both Lines 0–10)')}</span>
           <span style="font-size: 9.0pt; font-weight: 800;">&mdash;&mdash; ${esc(r.legendLeft || 'Crown Control')} &nbsp;|&nbsp; - - - - ${esc(r.legendRight || 'Colonial Defiance')}</span>
         </div>
         <svg viewBox="0 0 500 184" style="width: 100%; height: ${svgH}; display: block;">
@@ -991,7 +1294,39 @@ function renderCoreTaskBody(cfg, unitConfig) {
             })
             .join('')}
         </svg>
-      </div>
+      </div>`;
+
+    if (r.bottomSource) {
+      const bs = r.bottomSource;
+      const prompts = contrast.map((cp, idx) => ({
+        tag: `Q${idx + 1}`,
+        title: String(cp.label || '').replace(/:\s*$/, ''),
+        text: cp.prompt || '',
+      }));
+      if (bs.prompt) {
+        prompts.push({
+          tag: `Q${prompts.length + 1}`,
+          title: String(bs.heading || 'Primary Source Focus').replace(/^Step\s+\d+\s*[•·\-–—]\s*/i, ''),
+          text: bs.prompt,
+        });
+      }
+      const extractText = bs.extract || (Array.isArray(bs.linesText) ? bs.linesText.join(' ') : '');
+      return `
+        ${graphHtml}
+        ${renderOpenCanvasPromptBank({
+          heading: 'Step 2 • Written Questions',
+          accessNote: bs.accessNote || 'Inspect source on Whiteboard or scan QR',
+          extract: extractText ? { text: extractText, attribution: bs.attribution } : null,
+          sourceNote: !extractText && bs.caption ? bs.caption : '',
+          prompts,
+          qr: { url: bs.url, tourId: bs.tourId, sourceLetter: bs.sourceLetter, qrLabel: bs.qrLabel },
+          canvasLegendLeft: 'Q',
+          initialRows: 6,
+        })}`;
+    }
+
+    return `
+      ${graphHtml}
       ${
         contrast.length
           ? `<div style="margin-bottom: 4px;">
@@ -1008,8 +1343,7 @@ function renderCoreTaskBody(cfg, unitConfig) {
       </div>`
           : ''
       }
-      ${renderCoreTransferFooter(r, cfg, unitConfig, 2, !r.bottomSource)}
-      ${r.bottomSource ? renderBottomSourceQrBlock(r.bottomSource, cfg, unitConfig) : ''}`;
+      ${renderCoreTransferFooter(r, cfg, unitConfig, 2, true)}`;
   }
 
   // Family 5: Tidy Paradox Matrix + Unboxed Zero-Spoiler 2-Column Weighing OR Map Panel
@@ -1022,7 +1356,7 @@ function renderCoreTaskBody(cfg, unitConfig) {
     const mapSvgHtml = mapCfg && typeof unitConfig.mapRenderer === 'function' ? unitConfig.mapRenderer(cfg, mapCfg) : '';
     return `
       <div style="margin-bottom: 5px;">
-        <div class="core-step-head">${esc(r.step1Heading || 'Step 1 • The 1776 Liberty Paradox Matrix (Compare Claims vs Reality From [5.1–5.5])')}</div>
+        <div class="core-step-head">${esc(r.step1Heading || 'Step 1 • The 1776 Liberty Paradox Matrix (Compare Claims vs Reality From Your Notes)')}</div>
         <table class="core-table">
           <thead>
             <tr>
@@ -1061,9 +1395,38 @@ function renderCoreTaskBody(cfg, unitConfig) {
                    ${renderRuledLines(Number(mapCfg.lines) || 4, false)}
                  </div>
                </div>
-             </div>`
-          : sides.length
-            ? `<div style="margin-bottom: 4px;">
+             </div>
+             ${renderCoreTransferFooter(r, cfg, unitConfig, 2, !r.bottomSource)}
+             ${r.bottomSource ? renderBottomSourceQrBlock(r.bottomSource, cfg, unitConfig) : ''}`
+          : sides.length && r.bottomSource
+            ? (() => {
+                const bs = r.bottomSource;
+                const prompts = sides.map((sd, idx) => ({
+                  tag: `Q${idx + 1}`,
+                  title: sd.heading || `Side ${idx + 1}`,
+                  text: sd.prompt || '',
+                }));
+                if (bs.prompt) {
+                  prompts.push({
+                    tag: `Q${prompts.length + 1}`,
+                    title: String(bs.heading || 'Primary Source Focus').replace(/^Step\s+\d+\s*[•·\-–—]\s*/i, ''),
+                    text: bs.prompt,
+                  });
+                }
+                const extractText = bs.extract || (Array.isArray(bs.linesText) ? bs.linesText.join(' ') : '');
+                return renderOpenCanvasPromptBank({
+                  heading: 'Step 2 • Written Questions',
+                  accessNote: bs.accessNote || 'Inspect source on Whiteboard or scan QR',
+                  extract: extractText ? { text: extractText, attribution: bs.attribution } : null,
+                  sourceNote: !extractText && bs.caption ? bs.caption : '',
+                  prompts,
+                  qr: { url: bs.url, tourId: bs.tourId, sourceLetter: bs.sourceLetter, qrLabel: bs.qrLabel },
+                  canvasLegendLeft: 'Q',
+                  initialRows: 5,
+                });
+              })()
+            : sides.length
+              ? `<div style="margin-bottom: 4px;">
         <div class="core-step-head">${esc(r.step2Heading || 'Step 2 • Weigh Why Britain Lost: French Naval Power vs Patriot Endurance')}</div>
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
           ${sides
@@ -1077,11 +1440,12 @@ function renderCoreTaskBody(cfg, unitConfig) {
             )
             .join('')}
         </div>
-      </div>`
-            : ''
-      }
+      </div>
       ${renderCoreTransferFooter(r, cfg, unitConfig, 2, !r.bottomSource)}
-      ${r.bottomSource ? renderBottomSourceQrBlock(r.bottomSource, cfg, unitConfig) : ''}`;
+      ${r.bottomSource ? renderBottomSourceQrBlock(r.bottomSource, cfg, unitConfig) : ''}`
+              : `${renderCoreTransferFooter(r, cfg, unitConfig, 2, !r.bottomSource)}
+      ${r.bottomSource ? renderBottomSourceQrBlock(r.bottomSource, cfg, unitConfig) : ''}`
+      }`;
   }
 
   // Family 6: Borderless 3-Arena Interaction Map (Zero Spoilers, Open Unboxed Notes Below)
@@ -1093,9 +1457,9 @@ function renderCoreTaskBody(cfg, unitConfig) {
     const a3 = (arenas[2] && arenas[2].title) || 'Westminster Parliament';
     const centreTitle = r.centreTitle || '25 MARCH 1807 ACT';
     const centreSub = r.centreSub || 'Slave Trade Abolished';
-    const svgH = r.bottomSource ? '48mm' : '66mm';
-    return `
-      <div style="margin-bottom: 4px;">
+    const svgH = r.bottomSource ? '50mm' : '66mm';
+    const spiderHtml = `
+      <div style="margin-bottom: 4px; flex-shrink: 0;">
         <div class="core-step-head">${esc(r.step1Heading || 'Step 1 • Three Arenas Spidergram (Make Notes & Link Each Branch to the 1807 Act)')}</div>
         <svg viewBox="0 0 500 182" style="width: 100%; height: ${svgH}; display: block;">
           <rect x="160" y="70" width="180" height="38" rx="4" fill="#000000"/>
@@ -1116,9 +1480,41 @@ function renderCoreTaskBody(cfg, unitConfig) {
           <line x1="250" y1="148" x2="250" y2="108" stroke="#000000" stroke-width="1.5"/>
           <line x1="172" y1="22" x2="316" y2="22" stroke="#000000" stroke-width="1.0" stroke-dasharray="3.5 3"/>
         </svg>
-      </div>
+      </div>`;
+
+    if (r.bottomSource) {
+      const bs = r.bottomSource;
+      const prompts = arenaRows.map((rw, idx) => ({
+        tag: `Q${idx + 1}`,
+        title: rw.label || rw.arena || rw.title || `Arena ${idx + 1}`,
+        text: rw.prompt || '',
+      }));
+      if (bs.prompt) {
+        prompts.push({
+          tag: `Q${prompts.length + 1}`,
+          title: String(bs.heading || 'Primary Source Focus').replace(/^Step\s+\d+\s*[•·\-–—]\s*/i, ''),
+          text: bs.prompt,
+        });
+      }
+      const extractText = bs.extract || (Array.isArray(bs.linesText) ? bs.linesText.join(' ') : '');
+      return `
+        ${spiderHtml}
+        ${renderOpenCanvasPromptBank({
+          heading: 'Step 2 • Written Questions',
+          accessNote: bs.accessNote || 'Inspect source on Whiteboard or scan QR',
+          extract: extractText ? { text: extractText, attribution: bs.attribution } : null,
+          sourceNote: !extractText && bs.caption ? bs.caption : '',
+          prompts,
+          qr: { url: bs.url, tourId: bs.tourId, sourceLetter: bs.sourceLetter, qrLabel: bs.qrLabel },
+          canvasLegendLeft: 'Q',
+          initialRows: 6,
+        })}`;
+    }
+
+    return `
+      ${spiderHtml}
       <div style="margin-bottom: 4px;">
-        <div class="core-step-head">${esc(r.step2Heading || 'Step 2 • Prove How Each Arena Triggered Change From Your Lesson Notes ([6.1–6.5])')}</div>
+        <div class="core-step-head">${esc(r.step2Heading || 'Step 2 • Prove How Each Arena Triggered Change From Your Lesson Notes')}</div>
         ${arenaRows
           .map(
             (rw) => `
@@ -1129,8 +1525,7 @@ function renderCoreTaskBody(cfg, unitConfig) {
           )
           .join('')}
       </div>
-      ${renderCoreTransferFooter(r, cfg, unitConfig, 2, !r.bottomSource)}
-      ${r.bottomSource ? renderBottomSourceQrBlock(r.bottomSource, cfg, unitConfig) : ''}`;
+      ${renderCoreTransferFooter(r, cfg, unitConfig, 2, true)}`;
   }
 
   // Family 7: Unboxed Myth Refutation + Zero-Spoiler Agency Sort
@@ -1138,9 +1533,36 @@ function renderCoreTaskBody(cfg, unitConfig) {
   const sort = r.agencySort || {};
   const verbs = r.precisionVerbs || ['forced', 'accelerated', 'delayed', 'protected'];
   const showAgencySort = !r.hideAgencySort;
+  if (!showAgencySort && r.bottomSource) {
+    const bs = r.bottomSource;
+    const prompts = myths.map((m, idx) => ({
+      tag: `Q${idx + 1}`,
+      title: `Refute Myth ${idx + 1}`,
+      text: `${String(m.myth || '').replace(/^Myth\s*\d+\s*:\s*/i, '')} — give exact dates & names from your Lesson Notes:`,
+    }));
+    if (bs.prompt) {
+      prompts.push({
+        tag: `Q${prompts.length + 1}`,
+        title: String(bs.heading || 'Primary Source Focus').replace(/^Step\s+\d+\s*[•·\-–—]\s*/i, ''),
+        text: bs.prompt,
+      });
+    }
+    const extractText = bs.extract || (Array.isArray(bs.linesText) ? bs.linesText.join(' ') : '');
+    return `
+      ${renderOpenCanvasPromptBank({
+        heading: 'Steps 1 & 2 • Myth Refutation & Source Prompt Bank',
+        accessNote: bs.accessNote || 'Inspect diagram on Whiteboard or scan QR',
+        extract: extractText ? { text: extractText, attribution: bs.attribution } : null,
+        sourceNote: !extractText && bs.caption ? bs.caption : '',
+        prompts,
+        qr: { url: bs.url, tourId: bs.tourId, sourceLetter: bs.sourceLetter, qrLabel: bs.qrLabel },
+        canvasLegendLeft: 'Q',
+        initialRows: 10,
+      })}`;
+  }
   return `
     <div style="margin-bottom: 5px;">
-      <div class="core-step-head">${esc(r.step1Heading || 'Step 1 • Refute Three Public Myths With Evidence From Your Notes ([7.1–7.5])')}</div>
+      <div class="core-step-head">${esc(r.step1Heading || 'Step 1 • Refute Three Public Myths With Evidence From Your Notes')}</div>
       ${myths
         .map(
           (m) => `
@@ -1506,11 +1928,17 @@ function renderCoreSharedWriteUpSpread(startPage, totalPages, enquiryCount) {
 
 function renderCoreCoverPage(configs, unitData, unitConfig, museumCol = null) {
   const cf = unitConfig.centrefold;
-  const writeUpPage = unitConfig.totalPages - 2;
   const hasMuseumFinale = Boolean(museumCol && museumCol.curatorDebate);
-  const backRowLabel = hasMuseumFinale
-    ? `Unexpected Museum Finale (p. ${writeUpPage}) &amp; Open Response Page (p. ${writeUpPage + 1})`
-    : `Open Notes &amp; Extended Response Pages`;
+  const hasSharedWithMuseum = Boolean(unitConfig.showSharedWriteUpWithMuseum && hasMuseumFinale);
+  const writeUpPage = hasSharedWithMuseum ? unitConfig.totalPages - 4 : unitConfig.totalPages - 2;
+  const backRowLabel = hasSharedWithMuseum
+    ? `Shared Write-Up Spread (pp. ${writeUpPage}–${writeUpPage + 1}), Museum Finale (p. ${writeUpPage + 2}) &amp; Open Response (p. ${writeUpPage + 3})`
+    : hasMuseumFinale
+      ? `Unexpected Museum Finale (p. ${writeUpPage}) &amp; Open Response Page (p. ${writeUpPage + 1})`
+      : `Open Notes &amp; Extended Response Pages`;
+  const backRowPages = hasSharedWithMuseum
+    ? `pp. ${writeUpPage}–${writeUpPage + 3}`
+    : `pp. ${writeUpPage}–${writeUpPage + 1}`;
   const dirRows = [];
 
   configs.forEach((cfg, idx) => {
@@ -1554,7 +1982,7 @@ function renderCoreCoverPage(configs, unitData, unitConfig, museumCol = null) {
             ${backRowLabel}
           </div>
         </td>
-        <td class="spec-chk-item" style="text-align: center; font-size: 8.0pt; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1; background: #f8fafc; white-space: nowrap; padding: 2px 6px;">pp. ${writeUpPage}–${writeUpPage + 1}</td>
+        <td class="spec-chk-item" style="text-align: center; font-size: 8.0pt; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1; background: #f8fafc; white-space: nowrap; padding: 2px 6px;">${backRowPages}</td>
         <td style="text-align: center; border-right: 1px solid #cbd5e1; background: #f8fafc; font-size: 7.8pt; font-weight: 800; color: #64748b;">&mdash;</td>
         <td style="text-align: center; background: #f8fafc; font-size: 7.8pt; font-weight: 800; color: #64748b;">&mdash;</td>
       </tr>`);
@@ -1699,7 +2127,7 @@ function buildCoreKs3Html(unitConfig) {
       enquiry: lesson.enquiry || lesson.enquiryQuestion || lesson.enquiry_question || '',
       stages,
       vocab: (lesson.vocab || []).slice(0, 6),
-      recto: lesson.workbook_recto || {},
+      recto: stripStageRefsDeep(lesson.workbook_recto || {}),
       rightPage: {
         tariff: task0.tariff || task0.title || 'Enquiry Writing • KS3',
         question: task0.question || lesson.enquiry || '',
@@ -1735,7 +2163,11 @@ function buildCoreKs3Html(unitConfig) {
     html += renderCoreTaskRectoPage(cfg, unitConfig);
   });
 
-  if (unitConfig.showSharedWriteUpSpread) {
+  if (unitConfig.showSharedWriteUpWithMuseum && museumCol && museumCol.curatorDebate) {
+    html += renderCoreSharedWriteUpSpread(totalPages - 4, totalPages, configs.length);
+    html += renderCoreMuseumFinalePage(museumCol, totalPages - 2, totalPages, unitId);
+    html += renderCoreOpenNotesPage(totalPages - 1, totalPages, false);
+  } else if (unitConfig.showSharedWriteUpSpread) {
     html += renderCoreSharedWriteUpSpread(totalPages - 2, totalPages, configs.length);
   } else if (museumCol && museumCol.curatorDebate) {
     html += renderCoreMuseumFinalePage(museumCol, totalPages - 2, totalPages, unitId);
@@ -1822,7 +2254,7 @@ async function compileCoreKs3Workbook(unitConfig) {
 
   const metrics = await page.evaluate(() => {
     return Array.from(document.querySelectorAll('.page')).map((el, i) => {
-      const lines = Array.from(el.querySelectorAll('.cornell-row, .wb-ruled-line'));
+      const lines = Array.from(el.querySelectorAll('.cornell-row, .wb-ruled-line, .open-canvas-row'));
       const heights = lines.map((l) => Math.round(l.getBoundingClientRect().height * 10) / 10);
       const footer = el.querySelector('.page-footer-strip');
       const prevEl = footer ? footer.previousElementSibling : null;
@@ -1918,9 +2350,12 @@ module.exports = {
   renderCoreTransferFooter,
   renderCentrepieceSourceHalo,
   renderBottomSourceQrBlock,
+  renderOpenCanvasPromptBank,
   renderCoreHomeworkQrBadge,
   buildCoreHomeworkQrUrl,
   renderRuledLines,
   esc,
+  stripStageRefsForPrint,
+  stripStageRefsDeep,
   getBase64Image,
 };

@@ -1207,6 +1207,27 @@ const bootHistoryHubApp = async () => {
       .catch(() => {});
   }
 
+  // Direct Primary Source Drawer QR Deep-Link (?unit=...&lesson=...&source=D)
+  const sourceParam = (urlParams.get('source') || '').trim().toUpperCase();
+  if (sourceParam) {
+    let sourceTries = 0;
+    const openSourceDrawerWhenReady = () => {
+      const targetId = sourceParam.replace(/^SOURCE_/i, '');
+      const drawer =
+        document.getElementById(`source-card-${targetId}`) ||
+        document.querySelector(`[data-source-letter="${targetId}"]`);
+      if (drawer) {
+        if (drawer.tagName === 'DETAILS') drawer.open = true;
+        drawer.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+      if (++sourceTries < 30) {
+        setTimeout(openSourceDrawerWhenReady, 150);
+      }
+    };
+    setTimeout(openSourceDrawerWhenReady, 220);
+  }
+
   // Direct Infographic / Revision Mat Modal Experience
   const matParam = urlParams.get('mat') || urlParams.get('infographic');
   if (matParam) {

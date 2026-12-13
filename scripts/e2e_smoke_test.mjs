@@ -9,7 +9,7 @@
  *      zero B2B `lesson-schools-bridge` banner, R2 PDF URL resolution active.
  *   3. KS2 Safeguarding View: loads cleanly with zero GCSE atrocity links visible.
  *   4. Mobile Portrait (390px): renders cleanly with zero horizontal overflow.
- *   5. /schools/ Direct Route: loads cleanly with live 52-course count.
+ *   5. /schools/ Direct Route + Desktop/Mobile Nav Separation + Legal Pages (/privacy.html & /terms.html)
  *
  * Usage:
  *   npm run test:e2e
@@ -258,18 +258,88 @@ async function runSuite() {
       await page.close();
     }
 
-    // 5. Direct /schools/ Redirect + Legal Pages (/privacy.html & /terms.html)
+    // 5. /schools/ Showcase Route (Desktop & Mobile) + Legal Pages (/privacy.html & /terms.html)
     {
       const { page, pageErrors, failedLocal } = await createMonitoredPage({ width: 1280, height: 800 });
+      await page.goto(`${origin}/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      const desktopNavCheck = await page.evaluate(() => {
+        const navSchools = document.getElementById('nav-schools');
+        const headerSchools = document.getElementById('btn-header-schools');
+        const footerSchools = document.getElementById('footer-schools-link-wrap');
+        return {
+          navVisible: Boolean(navSchools && window.getComputedStyle(navSchools).display !== 'none'),
+          headerVisible: Boolean(headerSchools && window.getComputedStyle(headerSchools).display !== 'none'),
+          footerVisible: Boolean(footerSchools && window.getComputedStyle(footerSchools).display !== 'none'),
+        };
+      });
+
+      await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
+      const schoolsCheck = await page.evaluate(() => {
+        const text = document.querySelector('.schools-showcase-wrap')?.innerText || '';
+        const banned = [
+          /£0(?![.\d])/i,
+          /£49\b/i,
+          /£99\b/i,
+          /£199\b/i,
+          /History Hub Plus/i,
+          /free forever/i,
+          /Zero GDPR/i,
+          /Request .*Invoice/i,
+        ];
+        const foundBanned = banned.filter((r) => r.test(text)).map((r) => r.toString());
+        return {
+          hasCoursesCount: text.includes('58 complete courses') || text.includes('58 Courses'),
+          hasPedagogy:
+            /Why HistoryStep Stands Apart/i.test(text) && /Core KS3 Edition v2/i.test(text),
+          coursePillCount: document.querySelectorAll('.schools-course-pill').length,
+          foundBanned,
+        };
+      });
+
+      await page.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true });
+      await page.goto(`${origin}/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      const mobileNavHidden = await page.evaluate(() => {
+        const isHidden = (el) => !el || window.getComputedStyle(el).display === 'none';
+        return (
+          isHidden(document.getElementById('nav-schools')) &&
+          isHidden(document.getElementById('btn-header-schools')) &&
+          isHidden(document.getElementById('footer-schools-link-wrap'))
+        );
+      });
+
+      await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
+      const mobileSchoolsOverflow = await page.evaluate(() => ({
+        scrollWidth: document.documentElement.scrollWidth,
+        innerWidth: window.innerWidth,
+      }));
+
       await page.goto(`${origin}/privacy.html`, { waitUntil: 'networkidle2', timeout: 30000 });
       const privacyOk = await page.evaluate(() => (document.body.innerText || '').includes('UK GDPR'));
       await page.goto(`${origin}/terms.html`, { waitUntil: 'networkidle2', timeout: 30000 });
       const termsOk = await page.evaluate(() => (document.body.innerText || '').includes('Terms of Use'));
 
-      if (pageErrors.length) fail('Legal Pages (/privacy.html & /terms.html)', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
-      else if (failedLocal.length) fail('Legal Pages (/privacy.html & /terms.html)', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
-      else if (!privacyOk || !termsOk) fail('Legal Pages (/privacy.html & /terms.html)', 'Expected UK GDPR & Terms of Use content');
-      else pass('Legal Pages (/privacy.html & /terms.html)', 'Privacy & Terms rendered cleanly, 0 errors');
+      if (pageErrors.length) fail('/schools/ & Legal Pages', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
+      else if (failedLocal.length) fail('/schools/ & Legal Pages', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
+      else if (!desktopNavCheck.navVisible || !desktopNavCheck.footerVisible) {
+        fail('/schools/ & Legal Pages', `Expected /schools/ links visible on desktop (nav=${desktopNavCheck.navVisible}, footer=${desktopNavCheck.footerVisible})`);
+      } else if (!mobileNavHidden) {
+        fail('/schools/ & Legal Pages', 'Expected /schools/ nav/footer entry points hidden on < 933px mobile pupil mode');
+      } else if (!schoolsCheck.hasCoursesCount || !schoolsCheck.hasPedagogy || schoolsCheck.coursePillCount !== 58) {
+        fail('/schools/ & Legal Pages', `Schools showcase metrics mismatch: ${JSON.stringify(schoolsCheck)}`);
+      } else if (schoolsCheck.foundBanned.length > 0) {
+        fail('/schools/ & Legal Pages', `Prohibited pricing/free-forever text found: ${schoolsCheck.foundBanned.join(', ')}`);
+      } else if (mobileSchoolsOverflow.scrollWidth > mobileSchoolsOverflow.innerWidth + 4) {
+        fail('/schools/ & Legal Pages', `Mobile /schools/ overflow: ${mobileSchoolsOverflow.scrollWidth} > ${mobileSchoolsOverflow.innerWidth}`);
+      } else if (!privacyOk || !termsOk) {
+        fail('/schools/ & Legal Pages', 'Expected UK GDPR & Terms of Use content');
+      } else {
+        pass(
+          '/schools/ & Legal Pages',
+          `Desktop/mobile nav separation OK, ${schoolsCheck.coursePillCount} courses, 0 pricing leaks, 0px mobile overflow, Privacy & Terms OK`,
+        );
+      }
       await page.close();
     }
   } finally {

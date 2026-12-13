@@ -483,6 +483,36 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
   return header + lines.join('\n') + '\n';
 }
 
+function fmtSrtTime(sec) {
+  const msTotal = Math.max(0, Math.round(sec * 1000));
+  const h = Math.floor(msTotal / 3600000);
+  const m = Math.floor((msTotal % 3600000) / 60000);
+  const s = Math.floor((msTotal % 60000) / 1000);
+  const ms = msTotal % 1000;
+  return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')},${String(ms).padStart(3, '0')}`;
+}
+
+function buildSrtFromTimeline(beatTimeline) {
+  const cues = [];
+  let cueIdx = 1;
+  for (const bt of beatTimeline) {
+    const chunks = chunkBeatWords(bt.words, bt.beat?.spoken || '');
+    for (let ci = 0; ci < chunks.length; ci++) {
+      const ch = chunks[ci];
+      if (!ch.length) continue;
+      const startSec = bt.start + ch[0].start;
+      const lastW = ch[ch.length - 1];
+      const nextChunkStart = ci + 1 < chunks.length ? bt.start + chunks[ci + 1][0].start : bt.start + bt.dur;
+      const endSec = Math.min(nextChunkStart, Math.max(bt.start + lastW.end + 0.08, startSec + 0.14));
+      if (endSec <= startSec + 0.02) continue;
+      const text = ch.map((item) => String(item.text || '').trim()).filter(Boolean).join(' ');
+      if (!text) continue;
+      cues.push(`${cueIdx++}\n${fmtSrtTime(startSec)} --> ${fmtSrtTime(endSec)}\n${text}`);
+    }
+  }
+  return cues.join('\n\n') + (cues.length ? '\n' : '');
+}
+
 // ---------------------------------------------------------------------------
 // VISUAL LAYER RENDERERS (1080x1920 FULL-BLEED + STRICT SAFE-ZONE GEOMETRY)
 // ---------------------------------------------------------------------------
@@ -497,6 +527,31 @@ function zoneAPillSvg(text, bgColor = '#991B1B') {
     <g>
       <rect x="${pillX}" y="316" width="${pillW}" height="64" rx="32" fill="${bgColor}" fill-opacity="0.94" stroke="#FCC934" stroke-width="3"/>
       <text x="${SAFE_CX}" y="357" text-anchor="middle" font-family="Arial Black, Montserrat, sans-serif" font-size="${fSize}" font-weight="900" letter-spacing="1.8" fill="#FFFFFF">${escXml(clean)}</text>
+    </g>`;
+}
+
+function zoneBHookHeadlineSvg(headline) {
+  if (!headline) return '';
+  const clean = String(headline).trim().toUpperCase();
+  const lines = wrapLines(clean, 22, 3);
+  if (!lines.length) return '';
+  const longest = lines.reduce((a, b) => (a.length >= b.length ? a : b), '');
+  const fSize = fitFontSize(longest, SAFE_W - 108, 48, 30, 0.58);
+  const lineGap = Math.round(fSize * 1.24);
+  const padY = 24;
+  const cardW = SAFE_W - 44;
+  const cardX = Math.round(SAFE_CX - cardW / 2);
+  const cardY = 408;
+  const cardH = padY * 2 + lines.length * lineGap - Math.round(lineGap * 0.18);
+  const firstBaselineY = cardY + padY + fSize;
+  const tspans = lines
+    .map((ln, idx) => `<text x="${SAFE_CX}" y="${firstBaselineY + idx * lineGap}" text-anchor="middle" font-family="Montserrat, Arial Black, sans-serif" font-size="${fSize}" font-weight="900" letter-spacing="1.2" fill="#FFFFFF">${escXml(ln)}</text>`)
+    .join('\n      ');
+  return `
+    <g>
+      <rect x="${cardX}" y="${cardY}" width="${cardW}" height="${cardH}" rx="18" fill="#0B1220" fill-opacity="0.86" stroke="#FCC934" stroke-width="3"/>
+      <rect x="${cardX}" y="${cardY + 14}" width="10" height="${cardH - 28}" rx="4" fill="#FCC934"/>
+      ${tspans}
     </g>`;
 }
 
@@ -559,12 +614,15 @@ async function buildPortraitMaster(imgAbs, scaleMult, outPng, beat = {}) {
 /**
  * Beat 1: Full-Bleed Portrait / Documentary Push-In (1.00 -> 1.10) with luma film grain
  */
-async function renderBeatPortraitPush(beat, dur, imgAbs, outMp4, tmpPrefix) {
+async function renderBeatPortraitPush(beat, dur, imgAbs, outMp4, tmpPrefix, shortTitle = '') {
   const masterPng = `${tmpPrefix}_portrait3x.png`;
   const overlayPng = `${tmpPrefix}_ov.png`;
   await buildPortraitMaster(imgAbs, 3, masterPng, beat);
 
-  const ovSvg = vignettesOverlaySvg(zoneAPillSvg(beat.zoneAPill, beat.zoneAColor));
+  const hookHeadline = beat.hookHeadline || (beat.isLoopEndPart ? shortTitle : '');
+  const ovSvg = vignettesOverlaySvg(
+    zoneAPillSvg(beat.zoneAPill, beat.zoneAColor) + zoneBHookHeadlineSvg(hookHeadline)
+  );
   await sharp(Buffer.from(ovSvg)).png({ compressionLevel: 6 }).toFile(overlayPng);
 
   const frames = Math.max(30, Math.round(dur * 30));
@@ -1375,10 +1433,14 @@ async function compileShort(short, ttsEngine, suffix = '', voiceFileOverride = '
   const avgWpm = (totalWords / totalDur) * 60;
   console.log(`\n⏱️  Total V4 Short Runtime: ${totalDur.toFixed(2)}s | ${short.beats.length} beats (${(totalDur / short.beats.length).toFixed(2)}s mean) | ${avgWpm.toFixed(1)} WPM`);
 
-  // 2. Write Kinetic ASS Karaoke Script
+  // 2. Write Kinetic ASS Karaoke Script & Clean .SRT Soft Captions
   const assPath = path.join(OUT_DIR, `${short.outFolder}${suffixTag}.ass`);
   fs.writeFileSync(assPath, buildAssKaraokeScript(short.title, beatTimeline), 'utf8');
   console.log(`✍️  Wrote kinetic ASS karaoke script -> ${path.relative(ROOT, assPath)}`);
+
+  const srtPath = path.join(OUT_DIR, `${short.outFolder}${suffixTag}.srt`);
+  fs.writeFileSync(srtPath, buildSrtFromTimeline(beatTimeline), 'utf8');
+  console.log(`💬 Wrote clean SRT captions -> ${path.relative(ROOT, srtPath)}`);
 
   // 3. Render All Visual Beats
   console.log(`\n🎬 Rendering ${beatTimeline.length} full-bleed / dual-coding beats...`);
@@ -1390,7 +1452,7 @@ async function compileShort(short, ttsEngine, suffix = '', voiceFileOverride = '
     const outMp4 = path.join(TMP_DIR, `beat_${String(i + 1).padStart(2, '0')}_${b.id}.mp4`);
     const prefix = path.join(TMP_DIR, b.id);
 
-    if (b.mode === 'portrait_push') await renderBeatPortraitPush(b, bt.dur, imgAbs, outMp4, prefix);
+    if (b.mode === 'portrait_push') await renderBeatPortraitPush(b, bt.dur, imgAbs, outMp4, prefix, short.title);
     else if (b.mode === 'editorial_split') await renderBeatEditorialSplit(b, bt.dur, imgAbs, outMp4, prefix);
     else if (b.mode === 'hero_stat') await renderBeatHeroStat(b, bt.dur, imgAbs, outMp4, prefix);
     else if (b.mode === 'caviglioli_arrow') await renderBeatCaviglioliArrow(b, bt.dur, imgAbs, outMp4, prefix);

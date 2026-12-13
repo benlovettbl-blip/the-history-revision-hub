@@ -770,7 +770,7 @@ function renderKs3EditorialBackCover({
           <div class="kbc-left">
             <div class="kbc-top">
               <span class="kbc-enq-pill">ENQ ${num}</span>
-              <span class="kbc-enq-title">${esc(resolvedTitle)}</span>
+              <span class="kbc-enq-title"${resolvedTitle.length > 58 ? ' style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;"' : ''}>${esc(resolvedTitle)}</span>
               <span class="kbc-page-chip">${esc(entry.spreadLabel || '')}</span>
             </div>
             <div class="kbc-enq-q">${esc(resolvedEnquiry)}</div>

@@ -1233,9 +1233,24 @@ function renderD3GeoSignificanceMatrixPreview(r, unitId) {
 
 function renderConsequenceShockwaveAuditPreview(r) {
   const rings = Array.isArray(r.rings) ? r.rings : [];
+  const splitCols = Array.isArray(r.splitColumns) ? r.splitColumns : [];
   const intents = Array.isArray(r.intendedVsUnintended) ? r.intendedVsUnintended : [];
   return `
     <div>
+      ${
+        splitCols.length > 0
+          ? `<div class="ks3-tlab-2col" style="margin-bottom: 10px;">
+               ${splitCols
+                 .map(
+                   (sc) => `<div class="ks3-tlab-factor-card">
+                     <div style="font-size: 0.83rem; font-weight: 800; color: #0f284e;">${esc(sc.heading || '')}</div>
+                     ${sc.prompt ? `<div style="font-size: 0.78rem; color: #334155; margin-top: 2px;">${esc(sc.prompt)}</div>` : ''}
+                   </div>`,
+                 )
+                 .join('')}
+             </div>`
+          : ''
+      }
       <div style="display: grid; gap: 7px; margin-bottom: 10px;">
         ${rings
           .map(

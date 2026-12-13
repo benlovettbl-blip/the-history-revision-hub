@@ -97,8 +97,8 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'ks3',
   },
   first_british_empire: {
-    title: 'The First British Empire (1600–1838)',
-    shortTitle: 'The First British Empire',
+    title: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)',
+    shortTitle: 'First British Empire & Abolition',
     stage: 'ks3',
   },
   industrialisation_and_empire: {
@@ -107,8 +107,8 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'ks3',
   },
   second_british_empire: {
-    title: 'The Second British Empire (1783–1914)',
-    shortTitle: 'The Second British Empire',
+    title: 'The Second British Empire & Decolonisation (1783–1965)',
+    shortTitle: 'Second British Empire',
     stage: 'ks3',
   },
   australia: {

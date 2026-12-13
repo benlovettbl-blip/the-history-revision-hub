@@ -1412,10 +1412,9 @@ export function renderLesson(lesson) {
         unitId === 'great_war' ||
         window.currentUnitId === 'great_war_part2' ||
         unitId === 'great_war_part2';
-      const cardIdAttr =
-        sLetter && isInteractiveSourceUnit
-          ? `id="source-card-${sLetter}" data-source-letter="${sLetter}"`
-          : '';
+      const cardIdAttr = sLetter
+        ? `id="source-card-${sLetter}" data-source-letter="${sLetter}"`
+        : '';
       const qClassAttr =
         sLetter && isInteractiveSourceUnit ? 'source-inquiry-box source-inquiry-interactive' : '';
       const qDataAttr =

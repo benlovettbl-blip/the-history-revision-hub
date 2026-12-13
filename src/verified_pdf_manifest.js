@@ -1760,6 +1760,7 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/second_british_empire/second_british_empire_lesson_03_workbook.pdf",
   "/pdfs/second_british_empire/second_british_empire_lesson_04_workbook.pdf",
   "/pdfs/second_british_empire/second_british_empire_lesson_05_workbook.pdf",
+  "/pdfs/second_british_empire/second_british_empire_lesson_06_workbook.pdf",
   "/pdfs/second_british_empire/second_british_empire_pupil_workbook.pdf",
   "/pdfs/second_british_empire/second_british_empire_source_bibliography.pdf",
   "/pdfs/second_british_empire_literary_companion.pdf",

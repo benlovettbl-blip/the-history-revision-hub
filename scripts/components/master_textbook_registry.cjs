@@ -509,12 +509,12 @@ const TEXTBOOK_UNIT_REGISTRY = {
 
   second_british_empire: {
     unitId: 'second_british_empire',
-    template: '16p_5spreads',
+    template: '16p_spreads',
     seriesKicker: 'KEY STAGE 3 · YEAR 8 CLASSROOM TEXTBOOK',
-    unitKicker: 'YEAR 8 HISTORY · THE SECOND BRITISH EMPIRE (1783–1914)',
-    coverTitle: 'The Second British Empire',
-    coverSubtitle: 'Naval Mastery, Indian De-industrialisation, 1857 Rebellion & Scramble for Africa',
-    period: '1783–1914',
+    unitKicker: 'YEAR 8 HISTORY · THE SECOND BRITISH EMPIRE & DECOLONISATION (1783–1965)',
+    coverTitle: 'Second British Empire',
+    coverSubtitle: 'Naval Mastery, India 1857, Scramble for Africa & Decolonisation',
+    period: '1783–1965',
     accent: '#881337',
     accentDark: '#4c0519',
     accentSoft: '#ffe4e6',
@@ -524,12 +524,12 @@ const TEXTBOOK_UNIT_REGISTRY = {
     heroFit: 'contain',
     heroBg: '#f5efe2',
     heroCaption: 'Walter Crane, Imperial Federation Map of the British Empire in 1886 (The Graphic) — depicting British territories shaded pink alongside allegorical colonial figures.',
-    synopsis: 'After losing the Thirteen American Colonies in 1783, Britain pivoted eastward and southward to construct the largest empire in world history—ruling nearly a quarter of the globe by 1914. Investigate how Royal Navy dominance and unequal tariffs de-industrialised Indian weavers, why the 1857 Rebellion ended Company rule, and how Maxim guns and telegraph cables drove the Scramble for Africa.',
+    synopsis: 'After losing the Thirteen American Colonies in 1783, Britain pivoted eastward and southward to rule nearly a quarter of the globe—before mass anti-colonial resistance and post-1945 war debt dismantled that empire within twenty years. Trace naval dominance, Indian de-industrialisation, 1857, the Scramble for Africa, Indian independence in 1947, Suez 1956, and Africa’s Wind of Change.',
     driveTargets: [
       'G:\\My Drive\\AAMX\\Dep File\\01_Curriculum_and_Key_Stages\\KS3 (Years 7-9)\\Year 8 - The Second British Empire\\The Second British Empire Master Textbook.pdf',
     ],
-    milestonesHeading: 'Twelve Turning Points of the Second British Empire (1783–1914)',
-    milestonesSub: 'Trace naval dominance, colonial resistance, economic extraction, and African partition across the long nineteenth century.',
+    milestonesHeading: 'Fourteen Turning Points of the Second British Empire (1783–1965)',
+    milestonesSub: 'Trace naval dominance, colonial resistance, economic extraction, and post-1945 decolonisation across Asia and Africa.',
     milestones: [
       { date: '1805', stage: 'Enquiry 1', title: 'Battle of Trafalgar Secures Naval Mastery', desc: 'Admiral Nelson’s victory off Cape Trafalgar establishes a century of Royal Navy global supremacy, sustained by industrial dockyards like Portsmouth.' },
       { date: '1807 & 1833', stage: 'Enquiry 1 & 5', title: 'Abolition of Slave Trade & Slavery Abolition Act', desc: 'Following Caribbean uprisings and abolitionist campaigning, Parliament bans the slave trade (1807) and enslavement (1833), paying £20m compensation to slave-owners.' },
@@ -543,6 +543,8 @@ const TEXTBOOK_UNIT_REGISTRY = {
       { date: 'Feb 1897', stage: 'Enquiry 4', title: '1897 British Invasion & Looting of Benin City', desc: 'British forces burn Edo royal palaces in the Kingdom of Benin and seize thousands of sacred Benin Bronzes for European museums.' },
       { date: '2 Sept 1898', stage: 'Enquiry 4', title: 'Battle of Omdurman & Maxim Gun Firepower', desc: 'Kitchener’s Anglo-Egyptian army uses Maxim machine guns and artillery in Sudan, killing over 11,000 Mahdist warriors for 48 Allied dead.' },
       { date: '1899–1902', stage: 'Enquiry 5', title: 'Second Boer War & Imperial Questioning', desc: 'Costly guerrilla war and civilian concentration camps in South Africa spark fierce domestic debate over the morality of British imperialism.' },
+      { date: 'Aug 1947', stage: 'Enquiry 6', title: 'Indian Independence & Partition Tragedy', desc: 'Following Gandhi’s mass protests and WWII debt, Britain withdraws in five rushed weeks as India and Pakistan split amid 14 million refugees.' },
+      { date: '1956–1963', stage: 'Enquiry 6', title: 'Suez Retreat, Ghana (1957) & Wind of Change', desc: 'US financial pressure halts Britain at Suez (1956); Ghana wins independence (1957) before Macmillan’s 1960 warning and Kenyan freedom (1963).' },
     ],
     referencePage: {
       kicker: 'REFERENCE DOSSIER · LEADERS, RESISTERS, CRITICS & TERMINOLOGY',

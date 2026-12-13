@@ -1,9 +1,9 @@
 {
   "unit_id": "second_british_empire",
   "unit_overview": {
-    "curriculum_focus": "KS3 National Curriculum: Ideas, political power, industry and empire: Britain, 1745–1901 (Naval supremacy, Indian de-industrialisation, the 1857 Indian Rebellion and British Raj, the Scramble for Africa, and contested legacies of empire).",
+    "curriculum_focus": "KS3 National Curriculum: Ideas, political power, industry and empire: Britain, 1745–1901 & Decolonisation (1783–1965): Naval supremacy, Indian de-industrialisation, the 1857 Indian Rebellion and British Raj, the Scramble for Africa, Dadabhai Naoroji, India 1947 Partition, the 1956 Suez Crisis, and Africa’s Wind of Change.",
     "disciplinary_threads": "Multi-Causal Explanation, Economic & Military Interdependence, Evidential & Ideological Critique, and Historical Debate.",
-    "non_specialist_summary": "This Year 8 unit explores how industrial Britain forged the largest empire in world history between 1783 and 1914—and how colonised peoples experienced, resisted, and critiqued it. Starting locally at Portsmouth Royal Dockyard and HMS Warrior, pupils examine how British tariffs and Lancashire steam mills ruined Bengal's handloom weavers, why the 1857 Rebellion ended East India Company rule to create the Crown's Raj, how Maxim guns and the 1884 Berlin Conference partitioned Africa, and why historians from Dadabhai Naoroji to Niall Ferguson and Shashi Tharoor debate the Empire's legacy today."
+    "non_specialist_summary": "This Year 8 unit explores how industrial Britain forged the largest empire in world history—and how anti-colonial resistance and post-war bankruptcy dismantled it between 1947 and 1965. Across six enquiries, pupils weigh naval mastery and colonial extraction against Indian independence, Suez, Ghana 1957, Kenya, and the modern Commonwealth."
   },
   "lessons": {
     "lesson_1": {
@@ -113,6 +113,15 @@
       "send_adaptation": "Pre-teach Drain of Wealth (Dadabhai Naoroji's proof that Britain siphoned millions in Indian tax money to London without fair return) and historical debate (why historians reach different verdicts on the past). Use a two-column 'Balance Sheet' organiser pairing Lord Curzon/Ferguson against Dadabhai Naoroji/Tharoor before drafting the balanced 3-paragraph essay.",
       "stretch_challenge": "Challenge higher-attaining pupils to evaluate Dadabhai Naoroji's career (elected in 1892 by working-class London voters in Finsbury Central as Britain's first Indian MP, Source D): how did Naoroji turn Britain's own parliamentary institutions and colonial statistics into the sharpest weapon against imperial rule?",
       "safeguarding_impartiality": "In line with DfE statutory political impartiality guidance, present contested interpretations of the British Empire (Lord Curzon and Niall Ferguson alongside Dadabhai Naoroji and Shashi Tharoor) as an evidence-grounded disciplinary debate—equipping pupils of all backgrounds to weigh infrastructure, law, economic extraction, and famine mortality rigorously without partisan assertion or present-day collective blame."
+    },
+    "lesson_6": {
+      "curriculum_link": "KS3 Decolonisation Enquiry (1930–1965): Connecting Mahatma Gandhi’s Salt March and WWII bankruptcy to the August 1947 Independence and Partition of India, the 1956 Suez Crisis, Kwame Nkrumah’s Ghana (1957), Kenya’s 1952–1960 Emergency, Harold Macmillan’s 1960 Wind of Change speech, and Windrush migration into modern Britain.",
+      "hinge_question": "Was the rapid end of Britain’s empire after 1945 driven more by anti-colonial protest in India and Africa, or by Britain’s wartime debt and the 1956 Suez humiliation?",
+      "hinge_guidance": "Guide pupils to combine both forces: Gandhi’s mass boycotts, Nkrumah’s Gold Coast campaigns, and resistance in Kenya destroyed colonial consent and raised policing costs just as WWII bankruptcy under Clement Attlee and Eisenhower’s threat to sterling at Suez removed Britain’s power to rule by force.",
+      "misconceptions": "Challenge the myth of an entirely peaceful, orderly handover by teaching both the five-week Radcliffe border and ~14 million Partition refugees alongside mass detention camps during the 1952–1960 Kenya Emergency.",
+      "send_adaptation": "Colour-code the three causal strands (Anti-Colonial Protest, War Debt, Suez/US Pressure) in Lesson Notes on Workbook p. 14 before completing the Decolonisation Matrix on p. 15.",
+      "stretch_challenge": "Compare Nehru’s 1947 speech (Source A) with Nkrumah’s 1957 speech (Source C) and Macmillan’s 1960 warning (Source E) to test how quickly imperial language shifted.",
+      "safeguarding_impartiality": "Handle Partition displacement and Kenyan counter-insurgency with calm factual dignity, centring both human cost and multi-perspective primary voices."
     }
   }
 }

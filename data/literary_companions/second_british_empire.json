@@ -514,5 +514,108 @@
     "audio_file": "/audio/reading/second_british_empire/r4.mp3",
     "studio_audio": "/audio/reading/second_british_empire/r4.mp3",
     "studio_voice_label": "Studio Male Historian · Storied History"
+  },
+  {
+    "lesson_index": 5,
+    "lesson_id": "lesson_6",
+    "lesson_label": "Enquiry 6",
+    "short_tab_title": "6. Midnight at Delhi & Accra",
+    "literary_mode": "intimate_eyewitness",
+    "provenance_tier": "intimate_eyewitness",
+    "source_type": "eyewitness_speech_and_testimony",
+    "source_type_label": "Eyewitness Voices (1947–1957)",
+    "is_primary": true,
+    "is_adapted": false,
+    "book_title": "Midnight at New Delhi and Accra: Two Speeches That Lowered the Union Flag",
+    "author": "Jawaharlal Nehru (1947) & Kwame Nkrumah (1957) · Contextualised Eyewitness Account",
+    "provenance_note": "Verbatim midnight independence addresses by Prime Minister Jawaharlal Nehru in New Delhi (14–15 August 1947) and Prime Minister Kwame Nkrumah in Accra (6 March 1957).",
+    "author_context": "Ten years apart, two leaders stood before vast midnight crowds to mark the end of British colonial rule. Both speeches captured hope for self-rule alongside the heavy burdens left behind by hurried colonial withdrawal.",
+    "cover_image": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
+    "cover_caption": "Kwame Nkrumah, who led Ghana to independence in March 1957 as the first Black African colony south of the Sahara to break free from British rule.",
+    "vocabVault": [
+      {
+        "term": "Tryst with Destiny",
+        "pronunciation": "TRIST with DES-tih-nee",
+        "def": "Jawaharlal Nehru’s famous phrase for India’s long-awaited midnight moment of freedom in August 1947."
+      },
+      {
+        "term": "Partition",
+        "pronunciation": "par-TISH-un",
+        "def": "The rushed 1947 division of British India into India and Pakistan that displaced fourteen million people."
+      },
+      {
+        "term": "Gold Coast",
+        "pronunciation": "GOHLD KOHST",
+        "def": "The British West African colony that became the independent nation of Ghana in March 1957."
+      },
+      {
+        "term": "Commonwealth",
+        "pronunciation": "KOM-un-welth",
+        "def": "The voluntary family of equal independent nations formed as the British Empire dismantled."
+      }
+    ],
+    "extract": "On the humid midnight of 14 August 1947, half a million people crowded outside New Delhi’s Parliament House. Inside, Jawaharlal Nehru stepped to the microphone as the Union flag came down across British India. \"At the stroke of the midnight hour, when the world sleeps,\" he declared, \"India will awake to life and freedom.\" Cheers shook the city, yet trains rolling across Punjab carried a darker truth. Viceroy Mountbatten had moved Britain’s exit ten months forward, leaving lawyer Cyril Radcliffe just five weeks to draw the Partition border. Fourteen million Hindus, Sikhs, and Muslims fled ancestral homes as riots claimed roughly one million lives.\n\nTen years later, British prestige had suffered another shock at Suez in 1956. On 6 March 1957, a hundred thousand people packed Accra’s Old Polo Ground as the Gold Coast became independent Ghana. Wearing northern kente cloth, Kwame Nkrumah raised his hand and cried, \"At long last, the battle has ended! Ghana, your beloved country is free forever!\" He urged citizens to cast off colonial attitudes and build Africa’s own future. In February 1960, Prime Minister Harold Macmillan stood in Cape Town and admitted a \"wind of change\" was sweeping the continent, before Kenya won freedom in 1963.",
+    "parent_discussion": [
+      {
+        "question": "Why did Jawaharlal Nehru’s triumphant midnight speech in Delhi stand in such painful contrast to events along the Punjab railways?",
+        "answer": "While leaders celebrated political freedom in New Delhi, Mountbatten’s rushed timetable and a five-week Partition border tore apart Punjab and Bengal, displacing fourteen million refugees."
+      },
+      {
+        "question": "Why did Kwame Nkrumah tell crowds in Accra that winning freedom meant changing minds as well as lowering flags?",
+        "answer": "Nkrumah wanted Ghanaians to reject decades of being treated as colonial subjects and take confident responsibility for governing their own independent nation."
+      },
+      {
+        "question": "How did the 1956 Suez Crisis connect India’s 1947 independence to Africa’s “wind of change” by 1960?",
+        "answer": "After leaving India in 1947 and being forced out of Suez by US financial pressure in 1956, Britain could no longer claim superpower strength, speeding African independence from Ghana in 1957 to Kenya in 1963."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "How long did lawyer Cyril Radcliffe have to draw the 1947 Partition border across India?",
+        "options": [
+          "Five weeks",
+          "Five years",
+          "Ten months",
+          "Two years"
+        ],
+        "correctIndex": 0,
+        "feedback": "Radcliffe drew the border dividing India and Pakistan in just five weeks without ever visiting the region."
+      },
+      {
+        "question": "Which West African colony became independent Ghana under Kwame Nkrumah in March 1957?",
+        "options": [
+          "Kenya",
+          "The Gold Coast",
+          "Nigeria",
+          "Egypt"
+        ],
+        "correctIndex": 1,
+        "feedback": "In March 1957, Kwame Nkrumah led the Gold Coast to become independent Ghana."
+      },
+      {
+        "question": "What did British Prime Minister Harold Macmillan call the unstoppable rise of African independence in 1960?",
+        "options": [
+          "The Tryst with Destiny",
+          "The Suez Retreat",
+          "The Wind of Change",
+          "The Drain of Wealth"
+        ],
+        "correctIndex": 2,
+        "feedback": "Speaking in Cape Town in February 1960, Macmillan warned of a “wind of change” blowing across Africa."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Why did Britain’s exit from empire look peaceful on stage in New Delhi and Accra yet turn tragic in Punjab and Kenya?",
+      "answer": "Rushed borders in 1947 sparked mass Partition violence across Punjab, while in settler-ruled Kenya British forces detained tens of thousands during the 1952–1960 Emergency before independence in 1963."
+    },
+    "hinge_question": "<strong>Think:</strong> Why did Nehru and Nkrumah both frame independence as an awakening won by their own people?<br><br><strong>Pair:</strong> Compare Britain’s 1947 exit from India with its 1956 Suez retreat—which damaged British imperial authority more?<br><br><strong>Share:</strong> How did the end of empire shape modern Britain through the Commonwealth and 1948 Windrush arrivals?",
+    "questions": [
+      "What famous phrase did Jawaharlal Nehru speak at midnight on 14–15 August 1947?",
+      "Why did the rushed 1947 Partition border cause roughly fourteen million people to flee their homes?",
+      "What happened in Accra on 6 March 1957 when Kwame Nkrumah addressed the Old Polo Ground?"
+    ],
+    "audio_file": "/audio/reading/second_british_empire/r5.mp3",
+    "studio_audio": "/audio/reading/second_british_empire/r5.mp3",
+    "studio_voice_label": "Studio Male Historian · Archival Reading"
   }
 ]

@@ -860,6 +860,21 @@ async function handleUploadV4Shorts(flags) {
         publishAt: job.publishAt,
       });
 
+      const srtPath = job.mp4Path.replace(/\.mp4$/i, '.srt');
+      if (fs.existsSync(srtPath)) {
+        try {
+          await uploadCaptionTrack(token, {
+            videoId: uploaded.id,
+            srtPath,
+            language: 'en-GB',
+            name: 'English (UK)',
+            isDraft: false,
+          });
+        } catch (capErr) {
+          console.warn(`⚠️  Caption upload skipped for ${uploaded.id}: ${capErr.message}`);
+        }
+      }
+
       let playlistId = null;
       if (job.playlist) {
         playlistId = await ensurePlaylist(token, job.playlist, playlistCache);

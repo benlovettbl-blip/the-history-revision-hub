@@ -461,6 +461,320 @@ export const UNIT_RELIC_COLLECTIONS = {
     ],
   },
 
+  medieval_world_connected: {
+    unitId: 'medieval_world_connected',
+    title: 'The Medieval World Connected',
+    era: 'c. 900–1500',
+    keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Who Really Connected the Medieval World?',
+      prompt:
+        'Using the six physical objects across this unit rather than royal chronicles alone, pair one object that supports each claim below—then write your own Curator’s Plaque.',
+      writtenRecordsTerm: 'royal chronicles',
+      claimA: {
+        label: 'Claim A · Caliphs, Conquerors & Royal Courts',
+        text: 'Medieval global networks were built mainly from the top down—by rival caliphates, Mongol khans, Crusader kings, and West African empires.',
+      },
+      claimB: {
+        label: 'Claim B · Merchants, Craftspeople & Everyday Workers',
+        text: 'Ordinary people actually stitched Afro-Eurasia together—through market weights, caravan silver, blended port pottery, hand-woven cloth, and shell small change.',
+      },
+      synthesis:
+        'Rival caliphs, khans, and royal embassies set taxes, mints, and roads from above. Yet surviving material objects prove global links rested just as heavily on bazaar inspectors weighing coins, ordinary potters blending Christian and Islamic styles at port, Bandiagara weavers, Sapi ivory guilds, and coastal women harvesting shells across oceans.',
+    },
+    exhibits: [
+      {
+        id: 'mwc_01',
+        tier: 1,
+        lessonIndex: 0,
+        name: 'Fatimid Stamped Green Glass Coin Weight',
+        date: '10th–11th century',
+        lessonLink: 'Enquiry 1 · Baghdad, Cairo & Córdoba',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/medieval_world_connected/museum_01_fatimid_glass_coin_weight_met.jpg',
+        archive: 'The Metropolitan Museum of Art, New York (08.256.11)',
+        mysteryClues: [
+          { label: 'Material', value: 'Stamped olive-green bottle glass (1.7 cm wide)' },
+          { label: 'Mass', value: 'Exactly 1.13 grams (stamped with Arabic Kufic letters)' },
+          { label: 'Find-spot', value: 'Fustat / Old Cairo markets, Egypt' },
+        ],
+        mysteryPrompt:
+          'This tiny dark-green glass disc could never buy bread on its own—yet market inspectors stamped a ruler’s name into melted glass across Cairo. What daily trade problem did a 1.13-gram glass disc solve?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'An official reference weight used by bazaar traders to spot clipped or fake silver and gold coins',
+            isMatch: true,
+            note: 'Correct — Fatimid glass weights (sanjahs) could not be shaved down without shattering, giving Cairo Genizah partners and shopkeepers an exact standard to weigh silver and gold on pocket balances.',
+          },
+          {
+            id: 'b',
+            text: 'A stained-glass window fragment from Córdoba’s Great Mosque',
+            isMatch: false,
+            note: 'Notice its round coin-like rim and exact 1.13-gram mass—it sat on a merchant’s balance scale rather than in a mosque window.',
+          },
+          {
+            id: 'c',
+            text: 'An astrolabe sighting ring used on Red Sea dhows',
+            isMatch: false,
+            note: 'Astrolabes were brass star-measuring instruments; this stamped glass disc stayed inside bazaars to test coins.',
+          },
+        ],
+        placard:
+          'Measuring barely 1.7 cm across and weighing 1.13 grams, this stamped green glass disc comes from Fatimid Egypt (10th–11th century). Because dishonest dealers clipped slivers off gold and silver coins, market inspectors (muhtasibs) issued glass weights—since glass chips or shatters if tampered with. Alongside Cairo Genizah letters, it shows how state standards created daily trust among Jewish, Muslim, and Christian merchants.',
+        revealHeading: 'What Royal Chronicles Miss',
+        revealsWhatChroniclesMiss:
+          'Court chronicles focus on caliphs and armies, yet Cairo’s everyday prosperity relied on tiny regulated glass discs guaranteeing honest prices at market stalls.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving glass weight proves rulers issued fair standards—it cannot show how often corrupt sellers dodged the market inspector.',
+        whyItMatters:
+          'Explains the practical bazaar trust that kept cross-border trade humming while Baghdad, Cairo, and Córdoba split politically.',
+      },
+      {
+        id: 'mwc_02',
+        tier: 2,
+        lessonIndex: 1,
+        name: 'Samanid Silver Dirham Struck at Bukhara',
+        date: '374 AH / 983–984 CE',
+        lessonLink: 'Enquiry 2 · Silk Roads & Silver',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/medieval_world_connected/museum_02_samanid_dirham_bukhara_met.jpg',
+        archive: 'The Metropolitan Museum of Art, New York (39.40.127.61)',
+        mysteryClues: [
+          { label: 'Metal & Size', value: 'Wafer-thin struck silver coin (3.2 cm wide, 1 mm thick)' },
+          { label: 'Mint & Date', value: 'Stamped at Bukhara, Uzbekistan, 374 AH (983–84 CE)' },
+          { label: 'Archaeology', value: 'Identical coins are dug up across Russia, Sweden, and northern England' },
+        ],
+        mysteryPrompt:
+          'Why do archaeologists keep digging up Central Asian silver coins like this one inside Viking-age hoards in Sweden and England—thousands of miles from any silk factory?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Silk Road oasis towns exported huge amounts of mined Central Asian silver to pay for northern furs, amber, and captives',
+            isMatch: true,
+            note: 'Spot on — Bukhara and Samarkand silver mines poured hundreds of thousands of dirhams westward along steppes and rivers, proving Eurasian trade carried silver and everyday commodities, not just luxury silk.',
+          },
+          {
+            id: 'b',
+            text: 'Marco Polo dropped a pouch of Bukhara pocket money on his return to Venice in 1295',
+            isMatch: false,
+            note: 'Look at the Arabic date: 374 AH is 983–84 CE—nearly 300 years before Marco Polo was born.',
+          },
+          {
+            id: 'c',
+            text: 'A Mongol imperial bronze paiza passport carried exclusively by diplomats',
+            isMatch: false,
+            note: 'Mongol paizas were iron or bronze tablets inlaid with Phakpa script in the 1200s; this is 10th-century pure silver pocket currency.',
+          },
+        ],
+        placard:
+          'Struck in Bukhara (modern Uzbekistan) in 374 AH (983–84 CE), this wafer-thin silver dirham carries dense Kufic Arabic inscriptions naming the mint, year, and Samanid ruler. Over 400,000 similar Central Asian silver dirhams have been excavated along river routes from Kiev and Novgorod to Gotland and York—concrete evidence against the myth that medieval Eurasian trade was merely emperors buying Chinese silk.',
+        revealHeading: 'What Caravan Tales Miss',
+        revealsWhatChroniclesMiss:
+          'While travel writers dazzled readers with palaces and spices, silver coins buried in rural hoards expose the everyday metal payments driving northern and Eurasian relays.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A single minted coin shows silver moved thousands of miles, but does not reveal which goods were swapped at each stop or whether carriers traded freely or as captives.',
+        whyItMatters:
+          'Anchors Valerie Hansen’s insight that Eurasia’s networks carried silver, furs, and local relays long before 13th-century travelers.',
+      },
+      {
+        id: 'mwc_03',
+        tier: 3,
+        lessonIndex: 3,
+        name: 'Port Saint Symeon Glazed Pottery Bowl with Rider',
+        date: '1200–1268 CE',
+        lessonLink: 'Enquiries 3–4 · Crusades & Outremer',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/medieval_world_connected/museum_03_port_saint_symeon_bowl_met.jpg',
+        archive: 'The Metropolitan Museum of Art, New York (1984.181)',
+        mysteryClues: [
+          { label: 'Material', value: 'Red terracotta bowl scratched in slip and glazed green and ochre' },
+          { label: 'Design', value: 'Armed mounted rider holding a lance inside Greek-style leaf borders' },
+          { label: 'Origin', value: 'Kilns at Port Saint Symeon (al-Mina), Crusader Antioch, 1200–1268' },
+        ],
+        mysteryPrompt:
+          'This ordinary dinner bowl was dug from kilns inside the Crusader state of Antioch—yet it mixes Greek, Islamic, and Western European craft in a single dish. Why did wartime workshops blend traditions so freely?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Multi-faith port workshops sold practical blended tableware to Frankish settlers, Eastern Christians, and Muslim buyers alike',
+            isMatch: true,
+            note: 'Exactly right — Al-Mina potters combined Byzantine incised sgraffito lines, Near Eastern lead-glaze colours, and chivalric rider scenes for everyday households across Outremer.',
+          },
+          {
+            id: 'b',
+            text: 'A cathedral communion chalice shipped directly from 12th-century England',
+            isMatch: false,
+            note: 'Excavations prove this bright lead-glazed terracotta was potted locally on the Syrian coast at Al-Mina, not imported from England.',
+          },
+          {
+            id: 'c',
+            text: 'Proof that Richard I and Saladin sat down to dinner together at Jaffa in 1192',
+            isMatch: false,
+            note: 'Richard and Saladin never met face to face, and this bowl dates slightly later (1200–1268).',
+          },
+        ],
+        placard:
+          'Thrown in coastal workshops at Port Saint Symeon (al-Mina, port of Crusader Antioch) between 1200 and 1268, this fragmentary terracotta dining bowl (originally 29.5 cm wide) fuses three cultures. Potters scratched the horse and rider in Byzantine sgraffito style, splashed it with Islamic green and amber glazes, and sold it across Mediterranean ports until Mamluk forces captured Antioch in 1268.',
+        revealHeading: 'What Battle Chronicles Miss',
+        revealsWhatChroniclesMiss:
+          'Crusading chronicles describe endless holy war, yet cheap household pottery proves workshops and markets mixed Eastern and Western tastes every day.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Shared tableware shows cultural contact and commerce at port cities—it does not prove peace reigned everywhere, as Acre’s 1291 fall soon showed.',
+        whyItMatters:
+          'Provides kitchen-table archaeological proof supporting Paul M. Cobb’s argument for coexistence alongside fierce conflict in Outremer.',
+      },
+      {
+        id: 'mwc_04',
+        tier: 4,
+        lessonIndex: 4,
+        name: 'Tellem Woven Fiber Garment Fragment',
+        date: '12th century',
+        lessonLink: 'Enquiry 5 · Mali & Timbuktu',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/medieval_world_connected/museum_04_tellem_woven_garment_mali_met.jpg',
+        archive: 'The Metropolitan Museum of Art, New York (1998.478.4)',
+        mysteryClues: [
+          { label: 'Material', value: 'Tightly plaited and spun natural plant-fiber cloth with long fringes' },
+          { label: 'Date & Site', value: '12th century, high cliff caves of Mali’s Bandiagara Escarpment' },
+          { label: 'Detail', value: 'Survives dry desert air from before Mali’s 13th-century imperial peak' },
+        ],
+        mysteryPrompt:
+          'European maps painted Mali as a land obsessed only with gold nuggets—yet dry Bandiagara cliff caves preserve finely woven 12th-century cloth like this. What does everyday fabric change about Mali’s story?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'West Africans ran sophisticated spinning, weaving, and cloth-exchange networks generations before European visitors arrived',
+            isMatch: true,
+            note: 'Yes — preserved Tellem cave textiles date back to the 11th–12th centuries, proving local craft mastery and cloth trade long before Mansa Musa’s 1324 Hajj or European Atlantic ships.',
+          },
+          {
+            id: 'b',
+            text: 'A silk sack brought to Timbuktu by Spanish architect al-Saheli in 1325',
+            isMatch: false,
+            note: 'Radiocarbon and site dating place this Tellem cave garment in the 12th century—around 200 years before al-Saheli ever reached Mali.',
+          },
+          {
+            id: 'c',
+            text: 'Rope rigging stripped from a Portuguese caravel in the 1480s',
+            isMatch: false,
+            note: 'Bandiagara lies hundreds of miles inland in central Mali, and this garment is centuries older than Portuguese coastal voyages.',
+          },
+        ],
+        placard:
+          'Preserved inside the dry sandstone caves of Mali’s Bandiagara Escarpment, this 12th-century woven frontal garment with dense braiding and twisted fringes was crafted by Tellem textile makers. Because cloth perished in damp savanna soils elsewhere, Bandiagara caves offer rare surviving proof of medieval West Africa’s everyday spinners, weavers, and regional cloth markets.',
+        revealHeading: 'What Travel Accounts Miss',
+        revealsWhatChroniclesMiss:
+          'Foreign writers obsessed over royal gold processions, overlooking the everyday spinners and weavers whose cloth clothed communities and functioned as local money.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A fragile cave fragment cannot name the individual weaver or reveal whether the owner lived under regional clans or wider Sahelian trade networks.',
+        whyItMatters:
+          'Centres West African technological and artistic skill—pairing directly with Timbuktu libraries to bust outsider myths about medieval Mali.',
+      },
+      {
+        id: 'mwc_05',
+        tier: 5,
+        lessonIndex: 5,
+        name: 'Sapi–Portuguese Carved Ivory Lidded Saltcellar',
+        date: 'ca. 1490–1530',
+        lessonLink: 'Enquiry 6 · Afro-Eurasia Before 1500',
+        accreditationCue: 'Complete Enquiry 6 Quick Check (60%+) or Gap Fill',
+        image: 'images/medieval_world_connected/museum_05_sapi_portuguese_saltcellar_met.jpg',
+        archive: 'The Metropolitan Museum of Art, New York (1991.435a, b)',
+        mysteryClues: [
+          { label: 'Material', value: 'Lidded ivory vessel standing 29.8 cm tall' },
+          { label: 'Carving', value: 'West African geometric braiding beside European heraldic motifs' },
+          { label: 'Date', value: 'Commissioned on Sierra Leone’s coast, ca. 1490–1530' },
+        ],
+        mysteryPrompt:
+          'Right around 1500, wealthy European noblemen eagerly ordered saltcellars like this from West African ivory workshops. Why does an exported dinner-table vessel surprise anyone who assumes Europe already ruled West Africa?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Early coastal contact operated on West African terms as a “trade of equals” driven by African craft superiority',
+            isMatch: true,
+            note: 'Correct — Temne and Bullom master carvers adapted European cup shapes using superior West African ivory carving skills, proving sovereign kingdoms negotiated trade as equals around 1490–1500.',
+          },
+          {
+            id: 'b',
+            text: 'An object looted after a Portuguese conquest of inland Benin City in 1485',
+            isMatch: false,
+            note: 'Portuguese visitors never conquered inland kingdoms before 1500; these saltcellars were peaceful commercial commissions crafted in Sierra Leone.',
+          },
+          {
+            id: 'c',
+            text: 'A medieval European church reliquary shipped south to Mali',
+            isMatch: false,
+            note: 'The ivory was carved in coastal Sierra Leone for export north to elite Portuguese dining tables, not made in Europe.',
+          },
+        ],
+        placard:
+          'Carved from elephant ivory around 1490–1530 by master Temne or Bullom artists in coastal Sierra Leone, this lidded saltcellar held precious table salt for noble Portuguese buyers. Mixing African latticework, coiled serpents, and standing warriors with European cup designs, Sapi–Portuguese ivories show European patrons eagerly purchasing African luxury skill before transatlantic empires reshaped the world.',
+        revealHeading: 'What Maps Leave Out',
+        revealsWhatChroniclesMiss:
+          'Arrows on world maps make 1490s contact look like one-way European expansion—while finely carved ivory proves African artisans set standards of prestige and trade.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'An elite dining saltcellar reveals noble patronage on the eve of 1500, but does not predict how the transatlantic slave trade later shattered that balance.',
+        whyItMatters:
+          'Makes historian Toby Green’s phrase “a trade of equals” tangible in carved ivory right alongside Oba Ozolua’s Lisbon embassy.',
+      },
+      {
+        id: 'mwc_06',
+        tier: 6,
+        lessonIndex: null,
+        isSynthesisExhibit: true,
+        name: 'Money Cowrie Shells (Monetaria moneta)',
+        date: 'Pre-modern Indian Ocean & Trans-Saharan Currency Network',
+        lessonLink: 'Hidden History · What Chronicles Left Out',
+        accreditationCue: 'Settle the Curator’s Debate below or finish a unit retrieval round',
+        image: 'images/medieval_world_connected/museum_06_money_cowrie_shells_cc0.jpg',
+        archive: 'Shanghai Museum Coin Gallery / Wikimedia Commons (CC0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Glossy ivory-white marine shells (2–3 cm) with curved backs filed flat' },
+          { label: 'Origin', value: 'Shallow coral lagoons in the Maldives, 4,000+ miles from West Africa' },
+          { label: 'Scale', value: 'Packed into palm baskets as monsoon ship ballast before crossing the Sahara' },
+        ],
+        mysteryPrompt:
+          'Royal chronicles boast of kings scattering gold nuggets—yet everyday shoppers from Cairo and Kilwa to Timbuktu relied on tiny filed sea shells harvested mainly by coastal women across an entire ocean. What did this humble shell make possible that gold could not?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Durable small-change currency connecting Maldivian women gatherers, Indian Ocean dhows, and everyday West African food markets',
+            isMatch: true,
+            note: 'Yes — money cowrie shells (Monetaria moneta) were durable, impossible to forge, and light enough to ballast monsoon dhows to Kilwa and Cairo before Sahara caravans carried them to Mali and Songhai as daily market change.',
+          },
+          {
+            id: 'b',
+            text: 'Pilgrim badges worn exclusively by First Crusaders sailing to Jerusalem',
+            isMatch: false,
+            note: 'Pilgrims wore scallop shells from Santiago de Compostela or lead flasks—these Indian Ocean Monetaria moneta shells have their backs filed flat for counting and stringing as money.',
+          },
+          {
+            id: 'c',
+            text: 'Raw ivory blanks carved by Benin guild masters in the 1480s',
+            isMatch: false,
+            note: 'Look closely at the 2–3 cm ridges and filed openings—these are tiny sea snail shells used whole as coins, never carved elephant ivory.',
+          },
+        ],
+        placard:
+          'Small enough to fit twenty in a palm, Indian Ocean money cowrie shells (Monetaria moneta) had their rounded tops filed flat so traders could string or count them by hundreds and thousands. Collected largely by Maldivian coastal women—an industry Ibn Battuta personally witnessed in the 1340s before visiting Mali—shells rode monsoon dhows to Kilwa, Bengal, and Cairo, then crossed the Sahara to serve as Mali, Songhai, and Benin’s everyday small change for millet, salt, onions, and cloth.',
+        revealHeading: 'What Chronicles of Kings Miss',
+        revealsWhatChroniclesMiss:
+          'Gold nuggets and royal processions make dramatic headlines, yet ordinary families could not buy daily grain with a gold dinar. Cowries put anonymous Maldivian women gatherers and West African market buyers at the very heart of Afro-Eurasian connection.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Shell piles show enormous circulation and everyday trust, yet archaeological shells alone do not record the voices of the women who gathered them or set local market prices.',
+        whyItMatters:
+          'Unites Baghdad, the Indian Ocean monsoon, Cairo, Kilwa, Mali, and Songhai in a single handful of everyday small change.',
+      },
+    ],
+  },
+
   monarchy_religion_power: {
     unitId: 'monarchy_religion_power',
     title: 'Crown, King & Parliament',
@@ -1343,81 +1657,317 @@ export const UNIT_RELIC_COLLECTIONS = {
 
   second_british_empire: {
     unitId: 'second_british_empire',
-    title: 'The Second British Empire',
+    title: 'The Unexpected Museum: Six Objects of the Second Empire',
+    subtitle: 'Solve each everyday artefact before looking up the official histories—then judge who built and who paid for the empire.',
     era: '1783–1914',
     keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Who Built—and Who Paid For—the Second Empire?',
+      prompt:
+        'Using the six physical objects across this unit rather than official speeches alone, pair one object that supports each claim below—then write your own Curator’s Plaque.',
+      claimA: {
+        label: 'Claim A · British Steam, Laws & Trade',
+        text: 'Britain’s second empire grew mainly through factory precision, steamships, legal decrees, and European technology that linked the globe.',
+      },
+      claimB: {
+        label: 'Claim B · Colonial Wealth, Resistance & Human Cost',
+        text: 'Ordinary Indian weavers, sepoys, African kingdoms, and London factory workers built—or confronted—this empire behind the triumphant flags.',
+      },
+      writtenRecordsTerm: 'official speeches',
+      synthesis:
+        'Precision naval blocks, coin dies, and factory bottles built Britain’s global reach, yet everyday objects expose the human bargain underneath. East India Company copper cash and 1857 Enfield paper cartridges trace how finance and soldiers’ beliefs shaped rule in Asia, while East London safety matchboxes and red commemorative cotton squares prove that Victorian industrial power rested on overseas timber, cotton, and underpaid labour at both ends of empire.',
+    },
+    intro:
+      'Official Victorian maps painted entire continents pink to look tidy and inevitable. Open six museum drawers instead—from a Portsmouth dockyard pulley block and an 1803 Company coin to a London matchbox and a red cotton souvenir—to weigh what ships, factories, and laws achieved against what colonised people and workers experienced.',
     exhibits: [
       {
         id: 'sbe_01',
         tier: 1,
-        name: 'Hand-Woven Dhaka Muslin Jamdani Sari',
-        date: '19th century',
-        image: 'images/ks3_sbe/sbe_l2_s1_dhaka_muslin_jamdani_sari_met.jpg',
-        archive: 'Metropolitan Museum of Art, New York',
+        lessonIndex: 0,
+        name: 'Machined Elm & Lignum-Vitae Pulley Blocks (Three Stages of Production)',
+        date: '1803–1808',
+        lessonLink: 'Enquiry 1 · Ruling the Waves',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/second_british_empire/museum_01_portsmouth_pulley_blocks.jpg',
+        archive: 'Science Museum, London / Portsmouth Royal Dockyard (CC BY 2.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Dense tropical hardwood and English elm cut with identical precision' },
+          { label: 'Form', value: 'Five wooden blocks shown at successive stages from square blank to grooved pulley' },
+          { label: 'Scale', value: 'A single 74-gun warship required around 1,400 pulleys in its rigging' },
+        ],
+        mysteryPrompt:
+          'Before iron hulls or steam turbines took over, why were forty-five steam-driven machines at Portsmouth Dockyard turning out 130,000 wooden pulley blocks like these every year at the height of the Napoleonic Wars?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Deck weights thrown into Portsmouth Harbour to test warship hull speed',
+            isMatch: false,
+            note: 'Look closely at the deep rope grooves and axle holes—these were precision rigging pulleys built to haul heavy canvas sails and cannons.',
+          },
+          {
+            id: 'b',
+            text: 'The world’s first mass-produced naval components keeping Royal Navy fleets rigged faster than rivals',
+            isMatch: true,
+            note: 'Spot on — Marc Brunel and Henry Maudslay’s 45 steam-driven machines at Portsmouth cut pulley-making labour by 90%, keeping over 100 warships rigged to guard choke points after Trafalgar.',
+          },
+          {
+            id: 'c',
+            text: 'Wooden printing stamps used by Walter Crane for his 1886 pink empire map',
+            isMatch: false,
+            note: 'Crane’s map used colour lithography eighty years later; these dense tropical lignum-vitae sheaves carried miles of naval rope.',
+          },
+        ],
         placard:
-          'Woven by master Bengali artisans from sheer hand-spun cotton inlaid with intricate indigo floral and paisley patterns, Dhaka muslin was prized across Europe and Asia for centuries. Under British rule, discriminatory tariffs and cheap Lancashire mill cloth devastated Bengal’s once-dominant handloom industry.',
+          'Carved by Marc Isambard Brunel and Henry Maudslay’s machine tools at Portsmouth Dockyard between 1803 and 1808, these elm shells and dark tropical lignum-vitae pulley wheels mark the birth of modern mass production. With ten semi-skilled workers replacing a hundred craftsmen, the dockyard supplied more than 130,000 blocks a year so British squadrons could stay at sea longer than French and Spanish fleets.',
+        revealHeading: 'What Battle Paintings Miss',
+        revealsWhatChroniclesMiss:
+          'Naval supremacy after 1805 depended on dockyard factories, timber imports, and interchangeable spare parts long before a single cannon fired.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Smooth oak and tropical pulley wheels reveal engineering efficiency, not the terror of press-gangs or the harsh floggings endured by sailors like William Robinson.',
         whyItMatters:
-          'Highlights the world-leading craftsmanship of pre-colonial India and the economic reversal known as colonial deindustrialisation.',
+          'Connects Britain’s early Industrial Revolution directly to Royal Navy command of global sea lanes.',
       },
       {
         id: 'sbe_02',
         tier: 2,
-        name: 'The Crystal Palace at the Great Exhibition',
-        date: '1851',
-        image: 'images/great_exhibition_1851.jpg',
-        archive: 'British Museum, London',
+        lessonIndex: 1,
+        name: 'East India Company Copper 20 Cash Coin (Soho Mint, Madras Presidency)',
+        date: '1803',
+        lessonLink: 'Enquiry 2 · De-industrialisation of India',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/second_british_empire/museum_02_eic_20_cash_coin_1803.jpg',
+        archive: 'British India / Birmingham Soho Mint Numismatic Collection (CC0)',
+        mysteryClues: [
+          { label: 'Metal & Size', value: 'Thick, machine-struck copper token bearing Persian script on one face' },
+          { label: 'Crest & Motto', value: 'Two lions hold crossed flags above the date “1803” and “EAST INDIA COMPANY”' },
+          { label: 'Origin', value: 'Minted in Birmingham, England, yet denominated “XX CASH” for southern India' },
+        ],
+        mysteryPrompt:
+          'Notice two rival worlds on one copper coin: “XX CASH” with Persian script on the front, yet struck by Matthew Boulton’s steam presses in Birmingham for a London trading firm. What does shipping everyday coins from Britain to India reveal about Company rule?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A souvenir medal gifted only to British Parliament MPs after the 1813 Charter Act',
+            isMatch: false,
+            note: 'Copper “cash” was small change for Indian bazaars—ten years before 1813, the Company already minted money like a sovereign state.',
+          },
+          {
+            id: 'b',
+            text: 'An East India Company trading company acting like an industrialised Asian government—re-wiring Indian money and markets around British factories',
+            isMatch: true,
+            note: 'Spot on — using steam presses in Birmingham, the East India Company issued coin in both Persian and English while taxing Bengali looms and opening India to British manufactures.',
+          },
+          {
+            id: 'c',
+            text: 'An Indian Mughal coin forged illegally by Dhaka muslin weavers to dodge taxes',
+            isMatch: false,
+            note: 'Matthew Boulton’s famous Soho Mint struck these flawless machine-edged coins under official Company contracts.',
+          },
+        ],
         placard:
-          'This hand-coloured lithograph shows Joseph Paxton’s soaring iron-and-glass Crystal Palace in Hyde Park, where six million visitors inspected industrial machinery alongside raw materials and treasures shipped from India, Canada, Australia, and West Africa.',
+          'Struck in 1803 by Matthew Boulton’s steam-powered Soho Mint in Birmingham and shipped round the Cape to Madras, this copper 20-cash piece carries Persian script alongside “EAST INDIA COMPANY”. Acting simultaneously as landlord, tax collector, and sovereign ruler, the Company integrated Indian markets into British industrial trade—helping turn the world’s chief cotton exporter into an importer within a generation.',
+        revealHeading: 'What Official Trade Charts Miss',
+        revealsWhatChroniclesMiss:
+          'British industrial steam technology reached Indian pockets directly as money, backed by the legal authority of a private London corporation.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A clean mint-condition copper coin cannot show the ruined wages of Dacca and Santipore weavers who petitioned against Company buying monopolies.',
         whyItMatters:
-          'Captures mid-Victorian confidence in Britain as the “workshop of the world” sitting at the centre of a global trading empire.',
+          'Illustrates how political control and British industrial manufacturing worked hand in hand across India.',
       },
       {
         id: 'sbe_03',
         tier: 3,
-        name: 'Archival Broadside Photograph of HMS Warrior',
-        date: '1860',
-        image: 'images/ks3_sbe/sbe_l1_b3_hms_warrior_ironclad_1860.jpg',
-        archive: 'National Museum of the Royal Navy, Portsmouth',
+        lessonIndex: 2,
+        name: 'Pattern 1853 Enfield Paper Cartridge & Hollow-Base Conical Bullet (Sectional View)',
+        date: '1857 (drawn 1859)',
+        lessonLink: 'Enquiry 3 · 1857 Rebellion & Crown Raj',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/second_british_empire/museum_03_enfield_cartridge_1857.jpg',
+        archive: 'Royal Arsenal Woolwich / Arthur Briscoe Hawes Rifle Ammunition Plate (Public Domain)',
+        mysteryClues: [
+          { label: 'Structure', value: 'Rolled paper cylinder holding dark gunpowder above a conical lead bullet' },
+          { label: 'Lower Coating', value: 'Shaded band around the base dipped in tallow grease for waterproofing and loading' },
+          { label: 'Drill Step', value: 'Soldiers were ordered to tear or bite the twisted top open with their teeth' },
+        ],
+        mysteryPrompt:
+          'At first glance this looks like a routine paper-wrapped bullet. Yet rumours about that dark lower coating helped ignite mass rebellion from Barrackpore and Meerut to Jhansi in 1857—why?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Sepoys feared the tallow grease used pig and cow fat—defiled under both Islam and Hinduism—turning deep grievances into immediate revolt',
+            isMatch: true,
+            note: 'Spot on — the new Enfield rifle drill forced Hindu and Muslim sepoys to bite greased paper coated in suspected tallow, proving the spark across long-building anger over annexations, pay, and religion.',
+          },
+          {
+            id: 'b',
+            text: 'A firework rocket packed exclusively for Queen Victoria’s 1877 Delhi celebration',
+            isMatch: false,
+            note: 'Notice the pointed hollow-base Minié bullet and powder tube—this was standard infantry ammunition issued twenty years earlier.',
+          },
+          {
+            id: 'c',
+            text: 'The new cartridge jammed completely in Indian heat and could never fire a single round',
+            isMatch: false,
+            note: 'In fact, the Pattern 1853 Enfield was deadly accurate out to hundreds of yards—making Company refusal to trust sepoys’ objections even costlier.',
+          },
+        ],
         placard:
-          'Combining twin steam funnels with full three-masted sails and an iron-armoured hull, HMS Warrior was the most powerful warship afloat when launched in 1860. Ironclads and global coaling stations let the Royal Navy police sea lanes from Portsmouth to Suez and Singapore.',
+          'Shown from outside (left) and in cross-section (right), the Pattern 1853 Enfield cartridge combined a greased paper wrap, 68 grains of black powder, and an expanding conical Minié bullet. In early 1857, contractors in Calcutta used beef and pork tallow in the grease. When sepoys were still pressured to bite and load the tubes—following decades of land annexations and missionary insult—regiments at Barrackpore and Meerut rose against Company rule.',
+        revealHeading: 'What Imperial Official Reports Miss',
+        revealsWhatChroniclesMiss:
+          'Tiny military details collided with deep religious, economic, and political grievances—proving sepoys and Indian princes acted with clear political intent, not blind panic.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A technical diagram of bullets and paper cannot explain why farmers, artisans, and leaders like Rani Lakshmibai joined the uprising, or record Britain’s brutal reprisals.',
         whyItMatters:
-          'Demonstrates how industrial naval technology underpinned Britain’s global trade dominance during the nineteenth century.',
+          'Shows how the 1857 spark ignited wider anti-Company grievances and led directly to Crown Raj in 1858.',
       },
       {
         id: 'sbe_04',
         tier: 4,
-        name: 'Laying the Transatlantic Telegraph Cable on SS Great Eastern',
-        date: '1866',
-        image: 'images/great_eastern_telegraph_cable.jpg',
-        archive: 'Metropolitan Museum of Art, New York',
+        lessonIndex: 3,
+        name: 'Glass Apothecary Bottle of Sulphate of Quinine (Howards & Sons, Stratford, London)',
+        date: '1860–1910',
+        lessonLink: 'Enquiry 4 · Scramble for Africa',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/second_british_empire/museum_04_quinine_bottle_wellcome.jpg',
+        archive: 'Science Museum / Wellcome Collection, London (L0058980, CC BY 4.0)',
+        mysteryClues: [
+          { label: 'Contents', value: 'Bitter crystalline powder extracted originally from South American cinchona bark' },
+          { label: 'Manufacturer', value: 'Prepared in Stratford, East London by chemist firm Howards & Sons' },
+          { label: 'Imperial Role', value: 'Taken daily by European officers travelling inland along tropical river valleys' },
+        ],
+        mysteryPrompt:
+          'No guns or borders appear inside this chemist’s bottle from East London. Why did historians argue bitter white crystals like these altered West and Central Africa’s fate in the late 1800s as profoundly as the Maxim gun?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'An explosive chemical poured into telegraph cable trenches across the Sahara',
+            isMatch: false,
+            note: '“Sulphate of Quinine” was a bitter medicine, not blasting powder—taken by mouth in water or wine.',
+          },
+          {
+            id: 'b',
+            text: 'Prevented deadly malaria fevers so European soldiers and officials could survive inland African expeditions year-round',
+            isMatch: true,
+            note: 'Spot on — before regular quinine doses and cinchona plantations in India, malaria had earned coastal West Africa the dread label “the white man’s grave”.',
+          },
+          {
+            id: 'c',
+            text: 'A silver polish issued to Queen Victoria’s palace servants after 1885',
+            isMatch: false,
+            note: 'Look at the tall apothecary bottle—chemists in London refined cinchona bark into anti-malarial medicine used across Asia and Africa.',
+          },
+        ],
         placard:
-          'Painted on board by Robert Charles Dudley, this watercolour looks inside the vast circular hold of Brunel’s giant iron steamship SS Great Eastern as crewmen uncoil thousands of miles of guttapercha-insulated submarine telegraph cable into the Atlantic.',
+          'Refined at Howards & Sons’ Stratford works in East London from Andes cinchona bark—and later vast plantations transplanted to British India—sulphate of quinine dramatically cut European death rates from malaria. Alongside steamboats, railways, telegraph wires, and the Maxim machine gun, reliable anti-malarial medicine removed the climate barrier that had kept European empires restricted to Africa’s coasts before 1880.',
+        revealHeading: 'What Berlin Conference Maps Miss',
+        revealsWhatChroniclesMiss:
+          'Border lines drawn with rulers in Berlin only stuck on the ground because medicine, weapons, and steam logistics tipped power away from local polities.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A medicine bottle made no empire inevitable—African leaders such as King Lobengula of Matabeleland resisted or negotiated shrewdly against treaties backed by firepower and deceit.',
         whyItMatters:
-          'Shows how undersea telegraph networks—the “All-Red Line”—cut imperial communication from months by sail to minutes.',
+          'Balances weapons and treaties with medical technology as a forgotten driver of late-19th-century African partition.',
       },
       {
         id: 'sbe_05',
         tier: 5,
-        name: 'Portrait of King Cetshwayo kaMpande in London',
-        date: '1882',
-        image: 'images/cetshwayo_king_of_zulus.jpg',
-        archive: 'National Portrait Gallery, London',
+        lessonIndex: 4,
+        name: 'Bryant & May Safety Matchboxes (“Special Safety Match — Is Not Poisonous”)',
+        date: '1890–1910',
+        lessonLink: 'Enquiry 5 · Balance Sheet & Legacy',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/second_british_empire/museum_05_bryant_may_matchbox_wellcome.jpg',
+        archive: 'Science Museum / Wellcome Collection, London (L0058858, CC BY 4.0)',
+        mysteryClues: [
+          { label: 'Label Claim', value: 'Buff box boasts “PRIZE MEDALS • SPECIAL SAFETY MATCH • IS NOT POISONOUS”' },
+          { label: 'Place Name', value: 'Made in Bow, East London, where 1,400 women and girls struck for safety in 1888' },
+          { label: 'Supply Chain', value: 'Timber splints shipped from Canadian forests across British Atlantic lanes' },
+        ],
+        mysteryPrompt:
+          'Why did a cheap household matchbox from East London start stamping the urgent boast “IS NOT POISONOUS” on its front after 1888—and how does it bridge Britain’s imperial heartland and its colonial supply chains?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Cheap white-phosphorus matches made profits using Canadian timber while crippling poorly paid Bow matchgirls—until their 1888 strike exposed both',
+            isMatch: true,
+            note: 'Spot on — Annie Besant and 1,400 East London women workers won better conditions in 1888 after exposing toxic “phossy jaw”, linking empire timber profits directly to harsh labour at home as well as overseas.',
+          },
+          {
+            id: 'b',
+            text: 'A military flare issued exclusively to soldiers at the Battle of Trafalgar in 1805',
+            isMatch: false,
+            note: 'Red-tipped friction safety matches arrived later in the Victorian era—these boxes sold for pennies in ordinary British kitchens.',
+          },
+          {
+            id: 'c',
+            text: 'Proof that Victorian empire trade brought high wages and risk-free health to every East London street',
+            isMatch: false,
+            note: 'Printing “IS NOT POISONOUS” only became necessary because cheaper yellow-phosphorus matches had poisoned workers’ jaws for decades.',
+          },
+        ],
         placard:
-          'Photographed by Alexander Bassano during King Cetshwayo’s diplomatic mission to London after the 1879 Anglo-Zulu War, the Zulu monarch wears both a dark diplomatic coat and his traditional royal headring (isicoco). His personal appeal to Queen Victoria forced the British government to reconsider his exile.',
+          'At Bryant & May’s Bow factory in East London, timber cut across Canadian forests became penny matchboxes lighting British hearths—yet mostly teenage matchgirls dipped white phosphorus for starvation wages while contracting deadly bone necrosis (“phossy jaw”). Their victorious July 1888 strike forced reforms and helped trigger London’s “New Unionism”, reminding us to ask who truly profited from an empire of low-wage labour.',
+        revealHeading: 'What Imperial GDP Totals Miss',
+        revealsWhatChroniclesMiss:
+          'Even inside London, imperial trade enriched shareholders and Prize-Medal brands far more than the poorly paid women and children packing those goods.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'An East London box cannot show India’s home-charge tax drain argued by Dadabhai Naoroji—yet placing both side by side challenges simple claims that “Britain won, colonies lost” uniformly.',
         whyItMatters:
-          'Foregrounds African royal diplomacy and agency in challenging imperial conquest during the Scramble for Africa.',
+          'Weighs imperial wealth at home against lived working-class and colonial costs for Enquiry 5.',
       },
       {
         id: 'sbe_06',
         tier: 6,
-        name: 'Walter Crane’s “Imperial Federation” World Map',
-        date: '24 July 1886',
-        image: 'images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg',
-        archive: 'Norman B. Leventhal Map Center / British Library',
+        lessonIndex: null,
+        isSynthesisExhibit: true,
+        name: '“The Great Industrial Palace” Printed Turkey-Red Souvenir Handkerchief',
+        date: '1851',
+        lessonLink: 'Hidden History · Workshop of the World',
+        accreditationCue: 'End-of-Unit Mystery Object (p. 14)',
+        image: 'images/second_british_empire/museum_06_great_exhibition_handkerchief_1851.jpg',
+        archive: 'Cooper Hewitt, Smithsonian Design Museum, New York (18669969, Public Domain)',
+        mysteryClues: [
+          { label: 'Material', value: 'Square Turkey-red roller-printed cotton cloth (approx. 80 × 70 cm)' },
+          { label: 'Corner Labels', value: 'Frames “EUROPE”, “ASIA”, “AFRICA”, and “AMERICA” around two royal portraits' },
+          { label: 'Centre Scene', value: 'Crowds promenade before a vast arched glass-and-iron pavilion flying rows of flags' },
+        ],
+        mysteryPrompt:
+          'Printed on vivid red cotton for ordinary buyers, why did this Victorian pocket souvenir crowd symbols of ships, machinery, wheat sheaves, and four continents around one London glass building?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A souvenir celebrating the London glass-and-iron showcase that cast Britain’s empire as peaceful world progress',
+            isMatch: true,
+            note: 'Spot on — six million visitors flocked to Paxton’s Crystal Palace in Hyde Park for the Great Exhibition of 1851, where cheap cotton kerchiefs turned British steam machinery and imperial raw materials into an everyday celebratory image.',
+          },
+          {
+            id: 'b',
+            text: 'A treaty scarf presented to African rulers at the Berlin Conference in 1884',
+            isMatch: false,
+            note: 'Notice the Hyde Park crowds and carriages in front of a long glass greenhouse—and English banners praising an industrial showcase decades earlier.',
+          },
+          {
+            id: 'c',
+            text: 'An Indian hand-woven Dhaka muslin banner opposing British tariffs in Bengal',
+            isMatch: false,
+            note: 'Roller-printed in British mills on bright Turkey-red cotton, it proudly pairs royal portraits with steam engines and anchors rather than protesting tariffs.',
+          },
+        ],
         placard:
-          'Published as a colour supplement to The Graphic in 1886, this famous map shades British territories across every continent in imperial pink, tracing steamship routes while framing the globe with Britannia and banners proclaiming “Freedom, Fraternity, Federation”.',
+          'Printed on cotton—the very crop grown in the Americas and spun in Lancashire mills while Bengal handlooms collapsed—this bright red souvenir commemorates the 1851 Great Exhibition at Hyde Park’s Crystal Palace. Beneath Queen Victoria and Prince Albert, the four corner roundels claim “Europe, Asia, Africa, America” gather harmoniously beneath British industry, hiding naval coercion, colonial taxes, and resistance outside its pretty border.',
+        revealHeading: 'What Sovereign Exhibitions Miss',
+        revealsWhatChroniclesMiss:
+          'Even an everyday pocket cloth sold to working-class day-trippers carried imperial confidence—depicting global inequality as tidy decorative corners around British industry.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Celebratory cotton shows what British buyers wanted to believe in mid-century, not the voices of Indian weavers, 1857 rebels, or African monarchs confronting that system.',
         whyItMatters:
-          'Provides a classic primary artefact for interrogating Victorian imperial propaganda against the lived realities of colonised peoples.',
+          'Unites the unit on cotton, technology, global trade, and royal propaganda inside one everyday textile object.',
       },
     ],
   },

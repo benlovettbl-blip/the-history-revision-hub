@@ -120,6 +120,17 @@
       body.staff-mode-active .staff-only-footer-link {
         display: inline;
       }
+      .desktop-schools-entry {
+        display: inline-flex;
+      }
+      @media (max-width: 932.98px) {
+        .desktop-schools-entry,
+        #nav-schools,
+        #btn-header-schools,
+        #footer-schools-link-wrap {
+          display: none !important;
+        }
+      }
       body:not(.hh-staff-verified) .hh-hw-trigger-btn,
       body:not(.hh-staff-verified) #btn-header-homework-studio,
       body:not(.hh-staff-verified) #nav-homework-studio {
@@ -377,6 +388,16 @@
               <i class="fa-solid fa-flask-vial" style="color: #c084fc"></i>
               <span>Research Labs</span>
             </div>
+            <a
+              class="nav-item desktop-schools-entry"
+              id="nav-schools"
+              href="/schools/"
+              onclick="if(window.switchView){event.preventDefault();window.switchView('schools');}"
+              style="text-decoration: none;"
+            >
+              <i class="fa-solid fa-graduation-cap" style="color: #fbbf24" aria-hidden="true"></i>
+              <span>For Schools &amp; HoDs</span>
+            </a>
           </div>
 
           <!-- Unit Workspace Mode (Visible when inside a Unit / Scheme of Work) -->
@@ -795,6 +816,19 @@
             </button>
 
             <!-- 1-Click Share Link Button (Desktop Staff preserves class pass; mobile/public shares clean link) -->
+            <a
+              href="/schools/"
+              id="btn-header-schools"
+              class="header-tool-btn desktop-schools-entry"
+              onclick="if(window.switchView){event.preventDefault();window.switchView('schools');}"
+              title="For UK Schools, Heads of Department &amp; MAT Curriculum Leads"
+              aria-label="For UK Schools and Heads of Department"
+              style="text-decoration: none; white-space: nowrap; border-color: rgba(2, 132, 199, 0.35); color: #0369a1;"
+            >
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              <span class="btn-text">For Schools</span>
+            </a>
+
             <button
               type="button"
               id="btn-copy-class-link"
@@ -870,7 +904,11 @@
         <footer class="app-global-footer no-print" id="app-global-footer" style="padding: 32px 20px 64px; text-align: center; font-size: 0.75rem; color: var(--text-muted, #64748b); line-height: 1.6; border-top: 1px solid var(--border-glass, rgba(226, 232, 240, 0.2)); margin-top: 48px;">
           <div style="max-width: 850px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px;">
             <div style="font-weight: 600; color: var(--text-main, #334155); letter-spacing: 0.3px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 10px;">
-              <span>HistoryStep &bull; Free Independent Study Portal</span>
+              <span>HistoryStep &bull; Independent History Study Portal</span>
+              <span class="desktop-schools-entry" id="footer-schools-link-wrap" style="align-items: center; gap: 10px;">
+                <span aria-hidden="true">&bull;</span>
+                <a href="/schools/" onclick="if(window.switchView){event.preventDefault();window.switchView('schools');}" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">For Schools &amp; HoDs</a>
+              </span>
               <span aria-hidden="true">&bull;</span>
               <a href="/about" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">About &amp; Standards</a>
               <span aria-hidden="true">&bull;</span>

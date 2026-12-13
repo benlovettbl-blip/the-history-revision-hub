@@ -402,10 +402,10 @@ const UNIT_HEALTH_DATA = [
     year: 'Key Stage 3',
     ks: 'KS3 Core',
     uid: 'first_british_empire',
-    name: 'The First British Empire (1600–1838)',
+    name: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)',
     enquiries: '7 Enquiries',
     hours: '14 Hours',
-    workbookText: '36-Page Pupil Workbook',
+    workbookText: '20-Page Core KS3 Workbook',
     textbookText: '20-Page Master Textbook',
     mapText: 'Atlantic World, Bengal, Haiti & Jamaica',
     workbookPdf: '/pdfs/first_british_empire_pupil_workbook.pdf',
@@ -428,12 +428,12 @@ const UNIT_HEALTH_DATA = [
     year: 'Key Stage 3',
     ks: 'KS3 Core',
     uid: 'second_british_empire',
-    name: 'The Second British Empire (1783–1947)',
-    enquiries: '8 Enquiries',
-    hours: '16 Hours',
-    workbookText: '28-Page Pupil Workbook',
+    name: 'The Second British Empire & Decolonisation (1783–1965)',
+    enquiries: '6 Enquiries',
+    hours: '12 Hours',
+    workbookText: '20-Page Core KS3 Workbook',
     textbookText: '16-Page Master Textbook',
-    mapText: 'Imperial Federation & Coaling Stations',
+    mapText: 'Imperial Federation, Partition & Wind of Change',
     workbookPdf: '/pdfs/second_british_empire_pupil_workbook.pdf',
     textbookPdf: '/pdfs/second_british_empire_textbook.pdf',
   },
@@ -1110,6 +1110,21 @@ function renderTrackerTab(container) {
           <p style="margin: 4px 0 0 0; font-size: 0.86rem; color: #64748b;">
             Default Print-Room Instruction for all Textbooks, Workbooks &amp; Retrieval Companions: <strong>A3 Landscape &bull; 2-Up Booklet &bull; Flip on Short Edge &bull; Saddle-Stitch</strong> (Revision Guides &amp; Mark Schemes: <strong>A4 Portrait &bull; Flip Long Edge</strong>).
           </p>
+        </div>
+      </div>
+
+      <div style="padding: 12px 24px; background: #f0fdfa; border-bottom: 1.5px solid #99f6e4; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+        <div style="font-size: 0.83rem; color: #134e4a; line-height: 1.45;">
+          <strong style="color: #0f766e;"><i class="fa-solid fa-compass"></i> DfE Statutory KS3 Local History Provision:</strong>
+          Cross-listed <strong>KS2–KS3 Bridge Local History Detective Toolkit</strong> (6 enquiries: place-names, 1880s OS maps, High Street clues, 1881 Census, CWGC War Memorials &amp; oral history) + opt-in <strong>Regional Local History Packs</strong> (e.g. <em>Solent &amp; Hampshire</em> — toggleable per school in School Controls).
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
+          ${pillLink('/pdfs/ks2_local_history_detective_pupil_workbook_spine.pdf', '<i class="fa-solid fa-file-pen"></i> KS3-Bridge Workbook (16p)', '#ffffff', '#0f766e', '#5eead4', 'B&W Structured Spine Workbook (KS3-Bridge)')}
+          ${pillLink('/pdfs/ks2_local_history_detective_textbook.pdf', '<i class="fa-solid fa-book-open"></i> Bridge Textbook (12p)', '#ffffff', '#0f766e', '#5eead4')}
+          ${pillLink('/pdfs/fareham_red_brick_chimneys_local_study.pdf', '<i class="fa-solid fa-landmark"></i> Solent Regional Study (4p)', '#ffffff', '#1e3a8a', '#bfdbfe', 'Regional Local History Pack: Fareham Red Brick, Clay Pits & Tallboy Chimneys (1780–1914)')}
+          <button type="button" onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()" style="padding: 4px 10px; background: #0f766e; color: #ffffff; border: none; border-radius: 5px; font-size: 0.74rem; font-weight: 700; cursor: pointer;">
+            <i class="fa-solid fa-sliders"></i> Regional Packs
+          </button>
         </div>
       </div>
 

@@ -45,8 +45,8 @@ function buildMonoPrintMap() {
     .geoMercator()
     .fitExtent(
       [
-        [156, 12],
-        [548, H - 12],
+        [115, 16],
+        [W - 42, H - 14],
       ],
       makeBoxFeature(-11, 35, 40, 58),
     );
@@ -81,77 +81,58 @@ function buildMonoPrintMap() {
     {
       lon: -6.0,
       lat: 36.2,
-      bx: 12,
-      by: 162,
-      bw: 196,
-      bh: 34,
-      title: 'TRAFALGAR (1805) & SPAIN',
-      sub: 'Royal Navy blockades & guerrilla war',
+      dx: -8,
+      dy: 4,
+      anchor: 'end',
+      title: 'TRAFALGAR (1805)',
     },
     {
       lon: 2.35,
       lat: 48.85,
-      bx: 12,
-      by: 62,
-      bw: 190,
-      bh: 34,
-      title: 'PARIS & CODE CIVIL (1804)',
-      sub: 'Metric laws yet strict press censorship',
+      dx: -8,
+      dy: 5,
+      anchor: 'end',
+      title: 'PARIS (1804)',
     },
     {
       lon: 4.4,
       lat: 50.7,
-      bx: 224,
-      by: 12,
-      bw: 196,
-      bh: 34,
-      title: 'WATERLOO (18 JUNE 1815)',
-      sub: 'Allied victory ends Napoleonic rule',
+      dx: 0,
+      dy: -9,
+      anchor: 'middle',
+      title: 'WATERLOO (1815)',
     },
     {
       lon: 37.6,
       lat: 55.75,
-      bx: 474,
-      by: 14,
-      bw: 214,
-      bh: 34,
-      title: '1812 MOSCOW RETREAT',
-      sub: '600,000 enter Russia; ~100,000 survive',
+      dx: -8,
+      dy: -7,
+      anchor: 'end',
+      title: 'MOSCOW (1812)',
     },
     {
       lon: 16.37,
       lat: 48.2,
-      bx: 456,
-      by: 190,
-      bw: 232,
-      bh: 34,
+      dx: 8,
+      dy: 12,
+      anchor: 'start',
       title: 'CONTINENTAL EUROPE (1805–13)',
-      sub: 'Feudalism cut, yet conquered taxed & drafted',
     },
   ];
 
   const pinMarkup = pins
     .map((p) => {
       const [px, py] = proj([p.lon, p.lat]);
-      const cx = p.bx + p.bw / 2;
-      const cy = p.by + p.bh / 2;
-      const lx = px < p.bx ? p.bx : px > p.bx + p.bw ? p.bx + p.bw : cx;
-      const ly = py < p.by ? p.by : py > p.by + p.bh ? p.by + p.bh : cy;
       return `
-      <line x1="${px.toFixed(1)}" y1="${py.toFixed(1)}" x2="${lx.toFixed(1)}" y2="${ly.toFixed(1)}" stroke="#000000" stroke-width="1.25" stroke-dasharray="3 2"/>
-      <circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4.2" fill="#000000" stroke="#ffffff" stroke-width="1.3"/>
-      <g data-check-box="1">
-        <rect x="${p.bx}" y="${p.by}" width="${p.bw}" height="${p.bh}" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.35"/>
-        <text x="${p.bx + 6}" y="${p.by + 13}" font-family="Inter, Arial, sans-serif" font-size="8.4" font-weight="900" fill="#000000">${esc(p.title)}</text>
-        <text x="${p.bx + 6}" y="${p.by + 26}" font-family="Inter, Arial, sans-serif" font-size="7.6" font-weight="600" fill="#000000">${esc(p.sub)}</text>
-      </g>`;
+      <circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4.0" fill="#000000" stroke="#ffffff" stroke-width="1.4"/>
+      <text data-check-box="1" x="${(px + p.dx).toFixed(1)}" y="${(py + p.dy).toFixed(1)}" text-anchor="${p.anchor}" font-family="Inter, Arial, sans-serif" font-size="11.2" font-weight="900" fill="#000000" paint-order="stroke" stroke="#ffffff" stroke-width="3.8" stroke-linejoin="round">${esc(p.title)}</text>`;
     })
     .join('\n');
 
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
   <style>svg g { opacity: 1 !important; }</style>
-  <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+  <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff" stroke="none"/>
   <path d="${gratD}" fill="none" stroke="#e2e8f0" stroke-width="0.6"/>
   <path d="${landD}" fill="#f1f5f9" stroke="#000000" stroke-width="0.9"/>
   ${franceD ? `<path d="${franceD}" fill="#cbd5e1" stroke="#000000" stroke-width="1.0"/>` : ''}

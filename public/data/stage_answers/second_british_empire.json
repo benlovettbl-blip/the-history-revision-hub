@@ -1135,6 +1135,233 @@
         "watch_out": "The 1911 Delhi Durbar looked like total British triumph, yet Swadeshi boycotts and calls for Swaraj showed opposition was rapidly growing.",
         "prose_fp": "a52d506f"
       }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Dandi Salt March 1930",
+            "bullet": "Mahatma Gandhi scooped sea salt at Dandi in April 1930 → broke the salt tax and sparked mass non-violent protest"
+          },
+          {
+            "hint": "Cloth boycotts and 2.5m troops",
+            "bullet": "Millions boycotted British cloth alongside Congress while over 2.5 million Indian troops fought in WWII → raised demands for home rule"
+          },
+          {
+            "hint": "Britain nearly bankrupt in 1945",
+            "bullet": "Clement Attlee formed a Labour government in 1945 with no money left → could no longer afford to police an unwilling empire"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Built on earlier Swadeshi boycotts",
+            "bullet": "Earlier 1905 Swadeshi boycotts and Naoroji’s Drain Theory → laid the foundation for Gandhi’s nationwide movement"
+          },
+          {
+            "hint": "Wartime exhaustion at home",
+            "bullet": "Six years of global war left Britain deeply in debt → forced Attlee to prioritise domestic welfare over colonial armies"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DANDI SALT PROTEST",
+            "stem": "On Dandi beach in April 1930, ____________ broke the British salt tax and sparked mass ____________ across India."
+          },
+          {
+            "badge": "WARTIME CONTRIBUTION",
+            "stem": "During the Second World War, over ____________ Indian troops served the Crown, sharpening calls for ____________."
+          },
+          {
+            "badge": "POST-WAR BANKRUPTCY",
+            "stem": "Winning power in 1945 nearly bankrupt, Prime Minister ____________ had no money left to ____________."
+          }
+        ],
+        "watch_out": "British withdrawal from India was not pure generosity—non-violent boycotts destroyed consent just as WWII bankruptcy removed British military power.",
+        "prose_hash": "35fa917155",
+        "prose_fp": "74616644",
+        "question_hash": "d30d80179f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Mountbatten speeds up exit",
+            "bullet": "Viceroy Lord Mountbatten moved Britain’s exit ten months forward to August 1947 → left almost no time for safe planning"
+          },
+          {
+            "hint": "Radcliffe draws five-week border",
+            "bullet": "Lawyer Cyril Radcliffe drew the Partition line splitting India and Pakistan in five weeks without visiting → tore apart Punjab and Bengal"
+          },
+          {
+            "hint": "Nehru, Jinnah and mass flight",
+            "bullet": "Jawaharlal Nehru led India and Muhammad Ali Jinnah founded Pakistan → 14 million refugees fled and roughly one million died"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Divide and rule tensions",
+            "bullet": "Decades of separate political rivalries between Congress and the Muslim League → hardened into calls for two separate states"
+          },
+          {
+            "hint": "Punjab and Bengal split overnight",
+            "bullet": "Villages where Hindus, Sikhs, and Muslims had lived side by side → found themselves on the wrong side of an overnight border"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RUSHED EXIT TIMETABLE",
+            "stem": "Viceroy ____________ brought Britain’s exit ten months forward to ____________, leaving Cyril Radcliffe just ____________ to draw borders."
+          },
+          {
+            "badge": "TWO NEW NATIONS",
+            "stem": "At midnight, ____________ led an independent India while ____________ founded the new state of ____________."
+          },
+          {
+            "badge": "HUMAN TRAGEDY",
+            "stem": "As rushed borders tore apart Punjab and Bengal, around ____________ fled as refugees and roughly ____________ died in riots."
+          }
+        ],
+        "watch_out": "Indian independence was accompanied by devastating Partition violence because Britain moved the exit forward by ten months and drew borders in five weeks.",
+        "prose_hash": "60ca8df2b5",
+        "prose_fp": "7a00fc67",
+        "question_hash": "39e144082f"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Nasser nationalises Suez 1956",
+            "bullet": "Egyptian President Gamal Abdel Nasser took over the British-run Suez Canal in July 1956 → used canal tolls to fund the Aswan Dam"
+          },
+          {
+            "hint": "Eden’s secret Port Said invasion",
+            "bullet": "Prime Minister Anthony Eden secretly plotted with France and Israel → British troops landed at Port Said in November 1956"
+          },
+          {
+            "hint": "Eisenhower threatens the pound",
+            "bullet": "US President Dwight Eisenhower threatened to block loans and crash the pound → forced Eden into a swift, humiliating retreat"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Suez as imperial lifeline",
+            "bullet": "Ever since Disraeli bought canal shares in 1875 → London treated Suez as the vital artery of British global prestige"
+          },
+          {
+            "hint": "Cold War superpower reality",
+            "bullet": "American financial dominance after WWII → meant Britain could no longer defy Washington in the Middle East"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CANAL TAKEOVER",
+            "stem": "In July 1956, Egyptian President ____________ seized the ____________ to pay for his Aswan Dam."
+          },
+          {
+            "badge": "SECRET INVASION DEAL",
+            "stem": "Prime Minister Anthony Eden secretly conspired with ____________ and ____________ to land troops at ____________."
+          },
+          {
+            "badge": "AMERICAN FINANCIAL VETO",
+            "stem": "Because US President ____________ threatened to block loans and crash the ____________, Britain ordered a swift retreat."
+          }
+        ],
+        "watch_out": "British troops captured Port Said militarily, yet Suez was a catastrophic political defeat because US financial pressure forced Britain to back down.",
+        "prose_hash": "16c6c61905",
+        "prose_fp": "0fe28f78",
+        "question_hash": "7a356ff6df"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Ghana independence March 1957",
+            "bullet": "Kwame Nkrumah led the Gold Coast to become independent Ghana in March 1957 → first Black African colony to win self-rule"
+          },
+          {
+            "hint": "Kenya Emergency and Mau Mau",
+            "bullet": "During the 1952 to 1960 Kenya Emergency against Mau Mau fighters → British troops jailed tens of thousands before Jomo Kenyatta led Kenya in 1963"
+          },
+          {
+            "hint": "Macmillan’s 1960 warning",
+            "bullet": "Prime Minister Harold Macmillan warned Cape Town in February 1960 of a wind of change → accepted Britain could not hold colonies by force"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Domino effect after Suez",
+            "bullet": "Britain’s 1956 humiliation at Suez → convinced African leaders that colonial rule could be broken swiftly"
+          },
+          {
+            "hint": "Settler vs non-settler colonies",
+            "bullet": "Where white settlers held farmland in Kenya → decolonisation proved far bloodier than the Gold Coast handover"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FIRST SUB-SAHARAN FREEDOM",
+            "stem": "In March 1957, ____________ led the Gold Coast to become independent ____________, the first Black African colony to win self-rule."
+          },
+          {
+            "badge": "CONFLICT IN KENYA",
+            "stem": "During the 1952 to 1960 ____________, British forces jailed tens of thousands before former prisoner ____________ led Kenya in 1963."
+          },
+          {
+            "badge": "CAPE TOWN SPEECH",
+            "stem": "Speaking in ____________ in February 1960, Prime Minister ____________ warned that a ____________ was sweeping Africa."
+          }
+        ],
+        "watch_out": "African decolonisation mixed mass political mobilisation in Ghana with harsh counter-insurgency and mass detention camps in Kenya.",
+        "prose_hash": "d2a09c26a0",
+        "prose_fp": "c980dc1e",
+        "question_hash": "6cfcd14c0b"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Commonwealth of equal partners",
+            "bullet": "Nigeria in 1960, Jamaica in 1962, and dozens of colonies lowered the Union flag → joined the voluntary Commonwealth of Nations"
+          },
+          {
+            "hint": "Shift to Europe and US trade",
+            "bullet": "Britain stepped back from ruling a quarter of the globe → focused instead on trade with Europe and the United States"
+          },
+          {
+            "hint": "1948 Nationality Act and Windrush",
+            "bullet": "The 1948 British Nationality Act welcomed imperial citizens like Empire Windrush arrivals at Tilbury → reshaped modern Britain"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Rebuilding post-war Britain",
+            "bullet": "Post-war labour shortages in the NHS and transport → drew Commonwealth workers to British towns from 1948 onwards"
+          },
+          {
+            "hint": "Bridge to modern Britain",
+            "bullet": "Windrush migration from 1948 → connects the end of empire directly to civil rights struggles in modern Britain"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMMONWEALTH PARTNERSHIP",
+            "stem": "As Nigeria in 1960 and ____________ in 1962 won freedom, most new states joined the voluntary ____________ as equal partners."
+          },
+          {
+            "badge": "GLOBAL REALIGNMENT",
+            "stem": "Britain stepped back from ruling a quarter of the globe to focus on trade with ____________ and the ____________."
+          },
+          {
+            "badge": "EMPIRE COMES HOME",
+            "stem": "Under the ____________, passengers stepping off the ____________ at Tilbury Docks helped rebuild British towns, hospitals, and buses."
+          }
+        ],
+        "watch_out": "The end of empire did not cut links overnight—the 1948 Nationality Act and Windrush arrivals directly transformed everyday life inside Britain.",
+        "prose_hash": "2aae84f919",
+        "prose_fp": "2dced595",
+        "question_hash": "2d9ab76916"
+      }
     ]
   }
 }

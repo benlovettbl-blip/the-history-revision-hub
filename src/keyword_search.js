@@ -112,6 +112,11 @@ const HISTORICAL_ALIASES = {
   boudica: ['boudicca', 'iceni'],
   boudicca: ['boudica', 'iceni'],
   blitz: ['air raid', 'evacuation', 'anderson shelter', 'battle of britain'],
+  slavery: ['slave trade', 'middle passage', 'zong', 'plantation', 'maroons', 'abolition', 'emancipation'],
+  'slave trade': ['slavery', 'middle passage', 'zong', 'triangle trade', 'abolition'],
+  abolition: ['1807', '1833', 'emancipation', 'wilberforce', 'equiano', 'haitian revolution', 'sam sharpe'],
+  transatlantic: ['middle passage', 'slave trade', 'first british empire', 'plantation'],
+  'local history': ['doorstep', 'place-names', 'ordnance survey', 'census', 'war memorials', 'fareham'],
 };
 
 function getActiveUnitId() {

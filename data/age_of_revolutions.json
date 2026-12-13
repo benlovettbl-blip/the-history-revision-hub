@@ -4024,18 +4024,10 @@
       "banner_caption": "Jacques-Louis David, Napoleon Crossing the Alps (1801, oil on canvas, Château de Malmaison / Kunsthistorisches Museum, Public Domain).",
       "workbook_recto": {
         "archetype": "paradox_comparison_matrix",
-        "kicker": "Enquiry 3 • Map, Paradox Matrix & Goya",
+        "kicker": "Enquiry 3 • Paradox Matrix & Goya Audio Tour",
         "title": "Heir to 1789 or European Tyrant? Measuring the Napoleon Paradox",
-        "cornellBridge": "Match Stages [3.1]–[3.5] against Napoleon’s empire map and Goya’s 1808 eyewitness art.",
+        "cornellBridge": "Weigh Napoleon’s reforms against imperial rule from your Lesson Notes, then examine Goya’s 1808 eyewitness art.",
         "step1Heading": "Step 1 • The Napoleon Paradox Matrix (Compare Claims vs Reality From [3.1–3.5])",
-        "mapPanel": {
-          "heading": "Geopolitical Context · Europe in 1812",
-          "mapId": "enq3_napoleon",
-          "svgUrl": "/images/age_of_revolutions/maps/aor_enq3_napoleonic_europe_1812_mono.svg",
-          "prompt": "Use the 1812 map to explain two strategic reasons Napoleon’s empire overstretched:",
-          "lines": 4,
-          "caption": "Napoleon’s Empire and client states at their peak in 1812 (Natural Earth coastline)."
-        },
         "columns": [
           "Theme",
           "Heir to 1789? (Kept)",
@@ -4059,11 +4051,19 @@
           }
         ],
         "matrixLineRows": 3,
+        "debateSides": [
+          {
+            "heading": "Strategic Overstretch (1812–15)",
+            "prompt": "Using your Lesson Notes and the 1812 Europe Era Atlas on the whiteboard, explain two strategic reasons Napoleon’s empire overstretched:"
+          }
+        ],
         "bottomSource": {
-          "heading": "Primary Source Focus • Francisco Goya (1814)",
+          "heading": "Francisco Goya, The Third of May 1808 (1814)",
           "image": "/images/age_of_revolutions/l03_b3_goya_third_of_may_1808.jpg",
           "imageAlt": "Goya The Third of May 1808",
           "caption": "Francisco Goya, The Third of May 1808 (1814, Museo del Prado).",
+          "accessNote": "Inspect Goya painting on Whiteboard or scan QR",
+          "qrLabel": "Goya Tour",
           "tourId": "aor_enq3_goya",
           "prompt": "Notice the glowing white shirt of the unarmed Spanish citizen opposite faceless French rifles: how does Goya answer our enquiry question?"
         },
@@ -9490,15 +9490,15 @@
         "arenaRows": [
           {
             "label": "Pre-War Seeds + War Proof (1866–1917)",
-            "prompt": "Link pre-1914 NUWSS/WSPU persistence with wartime munitions evidence."
+            "prompt": "Link pre-1914 campaign persistence with wartime home-front evidence from your notes ([7.1–7.2]):"
           },
           {
             "label": "Modern View (Soldier Law & Age 30)",
-            "prompt": "Show why returning troops forced reform—yet excluded 20-something Canary Girls until 1928."
+            "prompt": "Explain why wartime service forced reform in 1918—yet who remained excluded until 1928 ([7.2–7.3]):"
           },
           {
             "label": "Ten-Year Wait & Finale (1919–1928)",
-            "prompt": "Note what Nancy Astor and NUSEC achieved before 5.2m more women voted in 1928."
+            "prompt": "Use evidence from [7.4–7.5] to show what campaigners won between 1919 and equal suffrage in 1928:"
           }
         ],
         "bottomSource": {

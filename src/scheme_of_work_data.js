@@ -325,7 +325,7 @@ export const SCHEMES_OF_WORK_DATA = {
     "unitId": "first_british_empire",
     "yearGroup": "Key Stage 3",
     "keyStage": "KS3",
-    "title": "The First British Empire (1600–1838)",
+    "title": "The First British Empire: Slavery, Resistance & Abolition (1600–1838)",
     "subtitle": "Chartered Monopolies, Mughal Bengal, The Transatlantic Slave Trade, Maroon Resistance & The American Revolution",
     "overarchingEnquiry": "How did trade, slavery, and rebellion shape the First British Empire?",
     "textbookPdf": "/pdfs/first_british_empire_textbook.pdf",
@@ -627,8 +627,8 @@ export const SCHEMES_OF_WORK_DATA = {
     "unitId": "second_british_empire",
     "yearGroup": "Key Stage 3",
     "keyStage": "KS3",
-    "title": "The Second British Empire (1783–1914)",
-    "subtitle": "Naval Supremacy, Portsmouth Royal Dockyard, De-industrialisation of India, The 1857 Rebellion, The Scramble for Africa & The Drain of Wealth",
+    "title": "The Second British Empire & Decolonisation (1783–1965)",
+    "subtitle": "Naval Supremacy, Portsmouth Royal Dockyard, De-industrialisation of India, The 1857 Rebellion, The Scramble for Africa, Drain of Wealth & Post-1945 Decolonisation",
     "overarchingEnquiry": "How did naval supremacy, corporate extraction, colonial conquest, and anti-colonial resistance shape the Second British Empire?",
     "textbookPdf": "/pdfs/second_british_empire_textbook.pdf",
     "workbookPdf": "/pdfs/second_british_empire_pupil_workbook.pdf",
@@ -716,6 +716,23 @@ export const SCHEMES_OF_WORK_DATA = {
           "Drain Theory",
           "Swadeshi",
           "Delhi Durbar"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "Decolonisation: India 1947 & Africa’s ‘Wind of Change’ (1930–1965)",
+        "enquiryQuestion": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
+        "disciplinaryFocus": "Causation, Agency & Turning Points",
+        "sources": "Jawaharlal Nehru (Tryst with Destiny, 1947); RAF Port Said Photo (Nov 1956); Kwame Nkrumah (Accra Speech, 1957); Jomo Kenyatta (Kenya Emergency); Harold Macmillan (Wind of Change, 1960)",
+        "keyFigure": "Mahatma Gandhi, Kwame Nkrumah & Jomo Kenyatta",
+        "figureRole": "Leaders of Indian, Ghanaian & Kenyan Independence Movements",
+        "vocabulary": [
+          "Decolonisation",
+          "Partition",
+          "Non-Violent Protest",
+          "Suez Crisis",
+          "Wind of Change",
+          "Commonwealth"
         ]
       }
     ]

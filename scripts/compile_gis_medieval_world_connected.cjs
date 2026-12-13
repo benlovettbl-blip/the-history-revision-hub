@@ -59,99 +59,12 @@ function buildMonoPrintMap() {
   const landD = cleanPath(pathGen(landFeat));
   const gratD = cleanPath(pathGen(d3Geo.geoGraticule10()));
 
-  // Geodesic pre-1500 trade corridors
-  const routes = [
-    [[-3.0, 16.8], [3.5, 28.0], [31.2, 30.0]], // Trans-Saharan Mali -> Cairo
-    [[31.2, 30.0], [44.4, 33.3], [67.0, 39.6], [108.9, 34.3]], // Cairo -> Baghdad -> Samarkand -> Chang'an
-    [[31.2, 30.0], [39.9, -8.9], [75.8, 11.2], [118.6, 24.9]], // Red Sea -> Kilwa -> Calicut -> Quanzhou
-    [[39.9, -8.9], [30.9, -20.3]], // Kilwa -> Great Zimbabwe
-  ];
-  const routePaths = routes
-    .map((pts) => {
-      const d = cleanPath(pathGen({ type: 'LineString', coordinates: pts }));
-      return `<path d="${d}" fill="none" stroke="#000000" stroke-width="1.35" stroke-dasharray="4 2.5"/>`;
-    })
-    .join('\n');
-
-  const pins = [
-    {
-      lon: -6.0,
-      lat: 43.0,
-      bx: 20,
-      by: 20,
-      bw: 198,
-      bh: 34,
-      title: '1. WESTERN EUROPE (c. 1485)',
-      sub: 'On the edge of Afro-Eurasian routes',
-    },
-    {
-      lon: -3.0,
-      lat: 16.8,
-      bx: 18,
-      by: 96,
-      bw: 202,
-      bh: 34,
-      title: '2. SONGHAI & TIMBUKTU',
-      sub: 'Niger fleet, gold-salt & manuscripts',
-    },
-    {
-      lon: 5.6,
-      lat: 6.3,
-      bx: 18,
-      by: 178,
-      bw: 202,
-      bh: 34,
-      title: '3. KINGDOM OF BENIN',
-      sub: 'Brass guild art & 1485 Lisbon envoy',
-    },
-    {
-      lon: 30.9,
-      lat: -20.3,
-      bx: 446,
-      by: 228,
-      bw: 234,
-      bh: 34,
-      title: '4. GREAT ZIMBABWE & KILWA',
-      sub: 'Stone walls, gold coins & Chinese porcelain',
-    },
-    {
-      lon: 76.0,
-      lat: 13.0,
-      bx: 446,
-      by: 112,
-      bw: 234,
-      bh: 34,
-      title: 'INDIAN OCEAN & SILK ROADS',
-      sub: 'Monsoon dhows linking Arabia, India & China',
-    },
-  ];
-
-  const pinMarkup = pins
-    .map((p) => {
-      const [px, py] = proj([p.lon, p.lat]);
-      const cx = p.bx + p.bw / 2;
-      const cy = p.by + p.bh / 2;
-      const lx = px < p.bx ? p.bx : px > p.bx + p.bw ? p.bx + p.bw : cx;
-      const ly = py < p.by ? p.by : py > p.by + p.bh ? p.by + p.bh : cy;
-      return `
-      <line x1="${px.toFixed(1)}" y1="${py.toFixed(1)}" x2="${lx.toFixed(1)}" y2="${ly.toFixed(1)}" stroke="#000000" stroke-width="1.2"/>
-      <circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4.5" fill="#000000" stroke="#ffffff" stroke-width="1.4"/>
-      <g data-check-box="1">
-        <rect x="${p.bx}" y="${p.by}" width="${p.bw}" height="${p.bh}" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
-        <text x="${p.bx + 6}" y="${p.by + 13}" font-family="Inter, Arial, sans-serif" font-size="8.4" font-weight="900" fill="#000000">${esc(p.title)}</text>
-        <text x="${p.bx + 6}" y="${p.by + 26}" font-family="Inter, Arial, sans-serif" font-size="7.6" font-weight="600" fill="#000000">${esc(p.sub)}</text>
-      </g>`;
-    })
-    .join('\n');
-
   const svg = `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
   <style>svg g { opacity: 1 !important; }</style>
-  <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff" stroke="none"/>
   <path d="${gratD}" fill="none" stroke="#cbd5e1" stroke-width="0.6"/>
   <path d="${landD}" fill="#f1f5f9" stroke="#000000" stroke-width="0.95"/>
-  ${routePaths}
-  ${pinMarkup}
 </svg>`;
 
   const outPath = path.join(OUT_DIR, 'mwc_enq6_connected_worlds_mono.svg');

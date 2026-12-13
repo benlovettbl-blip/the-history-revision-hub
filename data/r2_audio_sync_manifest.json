@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T10:32:23.368Z",
+  "updatedAt": "2026-12-13T13:36:02.812Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -14949,11 +14949,11 @@
       "uploadedAt": "2026-12-12T22:30:43.484Z"
     },
     "audio/lessons/second_british_empire/timings.json": {
-      "sha256": "9716f9e4841f649f4d5b7ab830cb18cb22aaa3aa329dd12b054a7c43cb6400d1",
-      "md5": "3ed125bb1db7917381e889f13172baff",
-      "bytes": 9277,
-      "mtimeMs": 1797114308813,
-      "uploadedAt": "2026-12-12T22:30:43.480Z"
+      "sha256": "1b5a775306246816b72893ac7effff80d4afa26443246b6868d386350096e47f",
+      "md5": "65bb673437cdbdf56775529dff29b0ce",
+      "bytes": 11123,
+      "mtimeMs": 1797168858963,
+      "uploadedAt": "2026-12-13T13:36:02.461Z"
     },
     "audio/lessons/second_british_empire/lesson_5_b4.mp3": {
       "sha256": "91652f10943ef0c7f61cf3787e0b86ee8a2144a833fe0189977a90773375dfbd",
@@ -17966,11 +17966,11 @@
       "uploadedAt": "2026-11-30T09:23:50.078Z"
     },
     "audio/reading/second_british_empire/timings.json": {
-      "sha256": "48759a648cff2f17b0f3af77c6be993871a11377675f0760d0e82bee464a387c",
-      "md5": "87929c4b8470a6c84fbb41fab2d97c3e",
-      "bytes": 3209,
-      "mtimeMs": 1795459601687,
-      "uploadedAt": "2026-11-30T09:23:50.090Z"
+      "sha256": "ab5c565ece9e5ba151cf795325b1a74a7e3e7e40a26966be0ee073714501c5ee",
+      "md5": "a1d2ff723685e15aa57c3046c6698328",
+      "bytes": 3814,
+      "mtimeMs": 1797168958066,
+      "uploadedAt": "2026-12-13T13:36:02.562Z"
     },
     "audio/reading/the_shoah/r0.mp3": {
       "sha256": "d5ed2868baf9c75a1631630b888511ffc27039c2719c22119528471d03dc3096",
@@ -32386,11 +32386,11 @@
       "uploadedAt": "2026-11-30T09:24:14.259Z"
     },
     "audio/sources/second_british_empire/timings.json": {
-      "sha256": "8f7c6571c614945cb4fbf49426635237f7ed58282afef16d5ab51a73a7afc740",
-      "md5": "bfebd08e45ed3f897b1344b4496009ac",
-      "bytes": 4255,
-      "mtimeMs": 1797114312038,
-      "uploadedAt": "2026-12-06T07:27:55.988Z"
+      "sha256": "51407afa45c6fc097b9fb378a85ba9091daab803b85e35d6040a2f65793e326c",
+      "md5": "7143017a4f1b73356fabb4a3e3761ea0",
+      "bytes": 4998,
+      "mtimeMs": 1797168862215,
+      "uploadedAt": "2026-12-13T13:36:02.590Z"
     },
     "audio/sources/second_british_empire/lesson_5_sD.mp3": {
       "sha256": "e8370f1049fee70099e68ca92a0ad017e30d49756f087a9a2e6980a904e9c030",
@@ -48920,11 +48920,11 @@
       "uploadedAt": "2026-11-30T09:24:30.864Z"
     },
     "audio/visual_sheets/second_british_empire/l05_s5.mp3": {
-      "sha256": "7ef77210a2bb94633e129857ada5fd87189fd4c9b81c3093015bf12fb5db7bb5",
-      "md5": "affb0f3f5f800228d3ded3805c816c56",
-      "bytes": 73772,
-      "mtimeMs": 1795123832090,
-      "uploadedAt": "2026-11-30T09:24:30.872Z"
+      "sha256": "df3d92768ddf3a55caaea761c8ab9b127d8ed57533d90904ac112287c3670df4",
+      "md5": "b6443fa902b8c9f192ca900b10592201",
+      "bytes": 79820,
+      "mtimeMs": 1797168730856,
+      "uploadedAt": "2026-12-13T13:36:02.655Z"
     },
     "audio/visual_sheets/second_british_empire/l04_s4.mp3": {
       "sha256": "b55412d01d2ea07a485f9105535e532eec9743bef3f41f118501f3e175731660",
@@ -193888,6 +193888,125 @@
       "bytes": 243452,
       "mtimeMs": 1797117232441,
       "uploadedAt": "2026-12-12T23:17:05.190Z"
+    },
+    "audio/sources/second_british_empire/lesson_6_sC.mp3": {
+      "sha256": "4e587783848ddad955112df33a0ef1db4f15b145486a96ae2984ecc0e3e1121b",
+      "md5": "4b104ddfa3539d2dc2ee0505892d6e7e",
+      "bytes": 140300,
+      "mtimeMs": 1797168857861,
+      "uploadedAt": "2026-12-13T13:36:02.564Z"
+    },
+    "audio/visual_sheets/second_british_empire/l06_s2.mp3": {
+      "sha256": "c2bb4bf47aa9bbec189f4e23843cc04231f940f9751a662ded5ca65824e91417",
+      "md5": "2246f7d80654d68b0e8f4a863a08a811",
+      "bytes": 50636,
+      "mtimeMs": 1797168731598,
+      "uploadedAt": "2026-12-13T13:36:02.567Z"
+    },
+    "audio/lessons/second_british_empire/lesson_6_b3.mp3": {
+      "sha256": "9e3a62e5d9fbccabb06075d91a43ecbfc0982a732c7f9393eebecbacc9d9efee",
+      "md5": "3d76860b29a69732d923175d0a8d1a0b",
+      "bytes": 150476,
+      "mtimeMs": 1797168734759,
+      "uploadedAt": "2026-12-13T13:36:02.579Z"
+    },
+    "audio/visual_sheets/second_british_empire/l06_s1.mp3": {
+      "sha256": "5a34ff00a2b3ab27ede637b036459c5f38c551d28e4aacca510c2d1ce34304a8",
+      "md5": "1baa759cad76f0dba5e49fe23f1cd690",
+      "bytes": 76268,
+      "mtimeMs": 1797168731260,
+      "uploadedAt": "2026-12-13T13:36:02.591Z"
+    },
+    "audio/lessons/second_british_empire/lesson_6_b5.mp3": {
+      "sha256": "a1fa8eb3a880aa197152054057a8e5f891633d74d3d02dbb94b3bd3a511e8637",
+      "md5": "0c0c6c039bc2696a9f8678c78fd630f8",
+      "bytes": 179276,
+      "mtimeMs": 1797168735887,
+      "uploadedAt": "2026-12-13T13:36:02.593Z"
+    },
+    "audio/lessons/second_british_empire/lesson_6_b2.mp3": {
+      "sha256": "25e84120e191bef084772bf79e857959018bf8f057ed6a4c91154f1d48d5af5c",
+      "md5": "c17e9ef7919ec2b54cf27ba3d6e59458",
+      "bytes": 160844,
+      "mtimeMs": 1797168734241,
+      "uploadedAt": "2026-12-13T13:36:02.597Z"
+    },
+    "audio/sources/second_british_empire/lesson_6_sA.mp3": {
+      "sha256": "a25eda82d76c033963e4fbdb44edc6140d266a94c0d647cc36e2487030148761",
+      "md5": "9346fa7f40015e74ca60499e9835f3aa",
+      "bytes": 143660,
+      "mtimeMs": 1797168857374,
+      "uploadedAt": "2026-12-13T13:36:02.600Z"
+    },
+    "audio/lessons/second_british_empire/lesson_6_b1.mp3": {
+      "sha256": "2a9f11bac3efb8ee99f5cd32fed1569aaa0675e7f536e848fc692965edc5c8fb",
+      "md5": "bb54c7e5276a5b3f9ec25251a028ee4f",
+      "bytes": 154412,
+      "mtimeMs": 1797168733657,
+      "uploadedAt": "2026-12-13T13:36:02.617Z"
+    },
+    "audio/lessons/second_british_empire/lesson_6_prologue.mp3": {
+      "sha256": "1df71243954cad584d4a9134dc906e9cb1a37f548cdb98eec4e089ae551b4382",
+      "md5": "74a10e0f84f4c9e574d3d3f601c57adc",
+      "bytes": 89708,
+      "mtimeMs": 1797168856867,
+      "uploadedAt": "2026-12-13T13:36:02.625Z"
+    },
+    "audio/reading/second_british_empire/r5.mp3": {
+      "sha256": "cfcfca649fc14d2d009553c19f88a0baef5ca0fbb2da9561ffaa108acdbd9c91",
+      "md5": "571b78c49ab9fc8ec0176b9bd274b4ed",
+      "bytes": 363788,
+      "mtimeMs": 1797168956525,
+      "uploadedAt": "2026-12-13T13:36:02.626Z"
+    },
+    "audio/lessons/second_british_empire/lesson_6_b4.mp3": {
+      "sha256": "36f2b6c8ca2f8975d4e5e58335f4ad2a2598bd3a4f0328c63dc529c66cc46b5d",
+      "md5": "09488d05f63c22d94bdea41bd99c6770",
+      "bytes": 190988,
+      "mtimeMs": 1797168735321,
+      "uploadedAt": "2026-12-13T13:36:02.628Z"
+    },
+    "audio/visual_sheets/second_british_empire/l06_s3.mp3": {
+      "sha256": "fc4327ccdc36cdd89b280ed2519f58e8e0e4c7d097815e9e0603bdb5a8f52df1",
+      "md5": "1a46da6637d95f39a761ba834ec9323d",
+      "bytes": 37100,
+      "mtimeMs": 1797168731894,
+      "uploadedAt": "2026-12-13T13:36:02.664Z"
+    },
+    "audio/sources/second_british_empire/lesson_6_sE.mp3": {
+      "sha256": "48b45bb9169569e160c377120b68936a3b4d6d49d36e596a5529a04fce5a3282",
+      "md5": "59f86811b4e5394fb3828355e8cce2b0",
+      "bytes": 68684,
+      "mtimeMs": 1797168858212,
+      "uploadedAt": "2026-12-13T13:36:02.686Z"
+    },
+    "audio/visual_sheets/second_british_empire/l06_s4.mp3": {
+      "sha256": "ac1b40d570a75ebfe7919c6c0dcd5b784526accbac810c5ca12a349c2702d467",
+      "md5": "230dd2604ef1c4d7a121e2b656b2c643",
+      "bytes": 50060,
+      "mtimeMs": 1797168732207,
+      "uploadedAt": "2026-12-13T13:36:02.706Z"
+    },
+    "audio/visual_sheets/second_british_empire/l06_s6.mp3": {
+      "sha256": "b3af214cb19054810b2deab588b3c3309576c70f91762d7e676d98bc34174029",
+      "md5": "1c69101b0f526b45a7b752f9e1d2251b",
+      "bytes": 41612,
+      "mtimeMs": 1797168732824,
+      "uploadedAt": "2026-12-13T13:36:02.719Z"
+    },
+    "audio/visual_sheets/second_british_empire/l06_s5.mp3": {
+      "sha256": "7a553e75c2f9c9f1ee8d6737f7a8fcedad78c12a43e670f798641011aaabcd07",
+      "md5": "c74895515d5c37559f419a97ca2a0a83",
+      "bytes": 40172,
+      "mtimeMs": 1797168732511,
+      "uploadedAt": "2026-12-13T13:36:02.769Z"
+    },
+    "audio/visual_sheets/second_british_empire/l06_takeaway.mp3": {
+      "sha256": "d16a84981bb95b0191aa6222b05f876094e3136e377ab86d0ad4b182b575dc22",
+      "md5": "e6561502e2312a9d7bd7f9a642ee7208",
+      "bytes": 53132,
+      "mtimeMs": 1797168733150,
+      "uploadedAt": "2026-12-13T13:36:02.812Z"
     }
   }
 }

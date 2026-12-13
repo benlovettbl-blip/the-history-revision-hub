@@ -261,6 +261,65 @@
       flex: none;
       border-bottom: 0.75px solid #000000;
     }
+    .open-canvas-legend {
+      display: flex;
+      border-top: 1.3px solid #000000;
+      border-bottom: 1.1px solid #000000;
+      background: #f1f5f9;
+      font-size: 7.7pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      color: #000000;
+      flex-shrink: 0;
+    }
+    .open-canvas-legend-step {
+      width: 15mm;
+      flex-shrink: 0;
+      border-right: 1.4px solid #000000;
+      padding: 2px 3px;
+      text-align: center;
+    }
+    .open-canvas-legend-body {
+      flex: 1;
+      padding: 2px 7px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .open-canvas-stack {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+    }
+    .open-canvas-row {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      display: flex;
+      border-bottom: 0.75px solid #000000;
+    }
+    .open-canvas-step-cell {
+      width: 15mm;
+      flex-shrink: 0;
+      border-right: 1.4px solid #000000;
+    }
+    .open-canvas-line-cell {
+      flex: 1;
+    }
+    .open-prompt-tag {
+      display: inline-block;
+      font-family: 'JetBrains Mono', 'Inter', monospace;
+      font-size: 8.0pt;
+      font-weight: 900;
+      border: 1.1px solid #000000;
+      padding: 0px 4px;
+      margin-right: 5px;
+      line-height: 1.25;
+      color: #000000;
+      vertical-align: baseline;
+    }
     .page-footer-strip {
       display: flex;
       justify-content: space-between;
@@ -1773,13 +1832,14 @@
         <div style="flex: 1;">
           <div class="wb-kicker">Enquiry 1 &bull; Causation Map</div>
           <h2 class="wb-h1" style="font-size: 12.6pt;">How Did a London Trading Company Seize Control of Bengal?</h2>
-          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 2):</strong> Pull key names, dates, and events from [1.1–1.5] (p. 2) to build your causation web below.</div>
+          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 2):</strong> Pull key names, dates, and events from your notes (p. 2) to build your causation web below.</div>
         </div>
         <div class="wb-pill-box">Notes p. 2 &rarr; Task p. 3</div>
       </div>
       <div data-recto-body="true" style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         
-      <div style="margin-bottom: 4px;">
+      
+      <div style="margin-bottom: 4px; flex-shrink: 0;">
         <div class="core-step-head">Step 1 • Open Causation Web (Annotate Around &amp; Link With Your Own Arrows)</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 4px;">Make notes around these three turning points and draw arrows showing how one led to—and linked with—another:</div>
         <div style="position: relative; height: 94mm; width: 100%; margin: 2px 0;">
@@ -1815,7 +1875,6 @@
       </div>
     </div>
     
-      
       </div>
       <div class="page-footer-strip"><span class="footer-quip">Enquiry 1: Keep Page 2 open beside this task.</span><span class="footer-page-num">HistoryStep &bull; Page 3 of 20</span></div>
     </div>
@@ -2026,14 +2085,14 @@
         <div style="flex: 1;">
           <div class="wb-kicker">Enquiry 2 &bull; Spatial Map &amp; Forensic Court Record</div>
           <h2 class="wb-h1" style="font-size: 12.6pt;">Mapping the Triangular Engine &amp; Interrogating the 1783 Zong Ruling</h2>
-          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 4):</strong> Use your Lesson Notes [2.1–2.5] on p. 4 to label each Atlantic leg and interrogate John Lee’s 1783 courtroom speech.</div>
+          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 4):</strong> Use your Lesson Notes on p. 4 to label each Atlantic leg and interrogate John Lee’s 1783 courtroom speech.</div>
         </div>
         <div class="wb-pill-box">Notes p. 4 &rarr; Task p. 5</div>
       </div>
       <div data-recto-body="true" style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         
       <div style="margin-bottom: 6px;">
-        <div class="core-step-head">Step 1 • Trace Each Ocean Leg &amp; Record Who or What Crossed It From [2.1–2.3]</div>
+        <div class="core-step-head">Step 1 • Trace Each Ocean Leg &amp; Record Who or What Crossed It From your notes</div>
         <div style="display: grid; grid-template-columns: 108mm 1fr; gap: 10px; align-items: start;">
           <div>
     <svg viewBox="0 0 480 300" style="width: 100%; height: 65mm; background: #ffffff; display: block;">
@@ -2132,7 +2191,7 @@
       
     <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px;">
       <div data-pupil-text="true" class="core-pupil-copy" style="padding: 2px 0 0 0;">
-               <strong>Choose Your Best Evidence:</strong> Highlight the two exact words in Lee’s speech you will quote, and link them to one Zong fact from [2.5].
+               <strong>Choose Your Best Evidence:</strong> Highlight the two exact words in Lee’s speech you will quote, and link them to one Zong fact from your notes.
              </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="border-left: 3px solid #000000; padding: 2px 8px; font-weight: 700;">
                Partner Check: Read your two underlined phrases to your partner; test whether each one proves chattel slavery treated people as insured cargo.
@@ -2356,7 +2415,7 @@
         <div style="flex: 1;">
           <div class="wb-kicker">Enquiry 3 &bull; Historians’ Debate</div>
           <h2 class="wb-h1" style="font-size: 12.6pt;">How Successful Was Enslaved Resistance in Eighteenth-Century Jamaica?</h2>
-          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 6):</strong> Compare both historians against your Lesson Notes [3.1–3.5] on daily sabotage, Queen Nanny, and the 1739 Treaty (p. 6).</div>
+          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 6):</strong> Compare both historians against your Lesson Notes on daily sabotage, Queen Nanny, and the 1739 Treaty (p. 6).</div>
         </div>
         <div class="wb-pill-box">Notes p. 6 &rarr; Task p. 7</div>
       </div>
@@ -2376,7 +2435,7 @@
           </div>
       </div>
       <div style="margin-bottom: 5px;">
-        <div class="core-step-head">Step 1 • Audit Both Historians Against Your Notes ([3.2–3.5])</div>
+        <div class="core-step-head">Step 1 • Audit Both Historians Against Your Notes</div>
         <table class="core-table">
           <thead>
             <tr>
@@ -2406,7 +2465,7 @@
               <tr>
                 <td>
                   <div style="font-weight: 900; font-size: 9.1pt;">Facts Omitted</div>
-                  <div style="font-size: 8.6pt; font-weight: 600; line-height: 1.22;">What does [3.2–3.5] show?</div>
+                  <div style="font-size: 8.6pt; font-weight: 600; line-height: 1.22;">What do your notes show?</div>
                 </td>
                 <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
                 <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
@@ -2414,11 +2473,11 @@
           </tbody>
         </table>
       </div>
-      <div style="margin-bottom: 3px;">
+      <div style="margin-bottom: 3px; flex-shrink: 0;">
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800;">
           Step 2 &bull; Dual-Lens Verdict Bar: Tick which measure proves resistance achieved lasting success despite brutal plantation control:
         </div>
-        <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-top: 3px; display: flex; flex-wrap: wrap; gap: 12px;">
+        <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-top: 2px; display: flex; flex-wrap: wrap; gap: 12px;">
           <span>&#9744; Guerrilla &amp; Daily Tactics (tool-breaking, Obeah, ambushes)</span><span>&#9744; Sovereign Outcome (1,500 acres &amp; freedom in 1739)</span><span>&#9744; Bitter Treaty Cost (clause returning future runaways)</span>
         </div>
         
@@ -2426,7 +2485,7 @@
       
     <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px;">
       <div data-pupil-text="true" class="core-pupil-copy" style="padding: 2px 0 0 0;">
-               <strong>Choose Your Best Evidence:</strong> Underline one quote from each historian and circle 2 Jamaican facts from [3.2–3.5] that test their claims.
+               <strong>Choose Your Best Evidence:</strong> Underline one quote from each historian and circle 2 Jamaican facts from your notes that test their claims.
              </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="border-left: 3px solid #000000; padding: 2px 8px; font-weight: 700;">
                Partner Check: Name one fact from Queen Nanny’s Blue Mountain war that Ragatz leaves out; your partner names the 1739 treaty clause Beckles passes over.
@@ -2439,7 +2498,6 @@
       </div>
     </div>
     
-      
       </div>
       <div class="page-footer-strip"><span class="footer-quip">Enquiry 3: Keep Page 6 open beside this task.</span><span class="footer-page-num">HistoryStep &bull; Page 7 of 20</span></div>
     </div>
@@ -2650,15 +2708,16 @@
         <div style="flex: 1;">
           <div class="wb-kicker">Enquiry 4 &bull; Dual-Track Living Graph</div>
           <h2 class="wb-h1" style="font-size: 12.6pt;">Tracking Westminster Control vs Colonial Defiance (1763–1774)</h2>
-          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 8):</strong> Plot TWO lines from your Lesson Notes (p. 8) across [4.1–4.5]: solid line = British Control / Force; dashed line = Colonial Defiance.</div>
+          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 8):</strong> Plot TWO lines from your Lesson Notes (p. 8) across the period: solid line = British Control / Force; dashed line = Colonial Defiance.</div>
         </div>
         <div class="wb-pill-box">Notes p. 8 &rarr; Task p. 9</div>
       </div>
       <div data-recto-body="true" style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         
-      <div style="margin-bottom: 4px;">
+      
+      <div style="margin-bottom: 4px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.2px solid #000000; padding-bottom: 2px; margin-bottom: 5px; gap: 6px; flex-wrap: wrap;">
-          <span style="font-size: 9.2pt; font-weight: 900; text-transform: uppercase;">Step 1 • Dual-Track Graph (Plot Both Lines 0–10 Across [4.1–4.5])</span>
+          <span style="font-size: 9.2pt; font-weight: 900; text-transform: uppercase;">Step 1 • Dual-Track Graph (Plot Both Lines 0–10)</span>
           <span style="font-size: 9.0pt; font-weight: 800;">&mdash;&mdash; Crown Control &nbsp;|&nbsp; - - - - Colonial Defiance</span>
         </div>
         <svg viewBox="0 0 500 184" style="width: 100%; height: 74mm; display: block;">
@@ -2680,27 +2739,27 @@
           
               <line x1="76" y1="16" x2="76" y2="140" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2.5"/>
               <circle cx="76" cy="140" r="2.6" fill="#000000"/>
-              <text x="76" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.6" font-weight="900" fill="#000000">[4.1] 1763</text>
+              <text x="76" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.6" font-weight="900" fill="#000000">1763</text>
               <text x="76" y="165" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.0" font-weight="700" fill="#000000">Proclamation &amp;</text>
               <text x="76" y="176" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.0" font-weight="700" fill="#000000">£133m Debt</text>
               <line x1="172" y1="16" x2="172" y2="140" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2.5"/>
               <circle cx="172" cy="140" r="2.6" fill="#000000"/>
-              <text x="172" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.6" font-weight="900" fill="#000000">[4.2] 1765–66</text>
+              <text x="172" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.6" font-weight="900" fill="#000000">1765–66</text>
               <text x="172" y="165" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.0" font-weight="700" fill="#000000">Stamp Act &amp;</text>
               <text x="172" y="176" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.0" font-weight="700" fill="#000000">Repeal</text>
               <line x1="268" y1="16" x2="268" y2="140" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2.5"/>
               <circle cx="268" cy="140" r="2.6" fill="#000000"/>
-              <text x="268" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.6" font-weight="900" fill="#000000">[4.3] Mar 1770</text>
+              <text x="268" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.6" font-weight="900" fill="#000000">Mar 1770</text>
               <text x="268" y="165" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.0" font-weight="700" fill="#000000">Boston</text>
               <text x="268" y="176" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.0" font-weight="700" fill="#000000">Massacre</text>
               <line x1="364" y1="16" x2="364" y2="140" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2.5"/>
               <circle cx="364" cy="140" r="2.6" fill="#000000"/>
-              <text x="364" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.6" font-weight="900" fill="#000000">[4.4] Dec 1773</text>
+              <text x="364" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.6" font-weight="900" fill="#000000">Dec 1773</text>
               <text x="364" y="165" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.0" font-weight="700" fill="#000000">Boston Tea</text>
               <text x="364" y="176" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.0" font-weight="700" fill="#000000">Party</text>
               <line x1="460" y1="16" x2="460" y2="140" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 2.5"/>
               <circle cx="460" cy="140" r="2.6" fill="#000000"/>
-              <text x="460" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.6" font-weight="900" fill="#000000">[4.5] 1774</text>
+              <text x="460" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.6" font-weight="900" fill="#000000">1774</text>
               <text x="460" y="165" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.0" font-weight="700" fill="#000000">Coercive</text>
               <text x="460" y="176" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.0" font-weight="700" fill="#000000">Acts</text>
         </svg>
@@ -2723,7 +2782,7 @@
                <strong>Choose Your Best Evidence:</strong> Circle your Point of No Return on the graph and star 2 specific acts or protests in your notes to prove the turning point.
              </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="border-left: 3px solid #000000; padding: 2px 8px; font-weight: 700;">
-               Partner Check: Compare where your dashed Defiance line crosses your solid Control line; defend your steepest jump using [4.2–4.5].
+               Partner Check: Compare where your dashed Defiance line crosses your solid Control line; defend your steepest jump using your notes.
              </div>
       <div style="padding: 2px 0 0 0;">
         <div data-pupil-text="true" style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; font-weight: 900; line-height: 1.25; color: #000000; margin-bottom: 1px;">
@@ -2733,7 +2792,6 @@
       </div>
     </div>
     
-      
       </div>
       <div class="page-footer-strip"><span class="footer-quip">Enquiry 4: Keep Page 8 open beside this task.</span><span class="footer-page-num">HistoryStep &bull; Page 9 of 20</span></div>
     </div>
@@ -3062,18 +3120,18 @@
         <div style="flex: 1;">
           <div class="wb-kicker">Enquiry 5 &bull; Paradox &amp; Causation Matrix</div>
           <h2 class="wb-h1" style="font-size: 12.6pt;">Why Did Britain Lose the Thirteen Colonies — And Who Won Liberty?</h2>
-          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 12):</strong> Synthesise your Lesson Notes (p. 12, Stages [5.1–5.5]) to fill the Liberty Paradox matrix and weigh military causes.</div>
+          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 12):</strong> Synthesise your Lesson Notes (p. 12) to fill the Liberty Paradox matrix and weigh military causes.</div>
         </div>
         <div class="wb-pill-box">Notes p. 12 &rarr; Task p. 13</div>
       </div>
       <div data-recto-body="true" style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         
       <div style="margin-bottom: 5px;">
-        <div class="core-step-head">Step 1 • The 1776 Liberty Paradox Matrix (Compare Claims vs Reality From [5.1–5.5])</div>
+        <div class="core-step-head">Step 1 • The 1776 Liberty Paradox Matrix (Compare Claims vs Reality From Your Notes)</div>
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 44mm;">Group &amp; Period</th><th style="">Claimed Principle or Promise</th><th style="">Lived Reality &amp; Evidence [5.1–5.5]</th>
+              <th style="width: 44mm;">Group &amp; Period</th><th style="">Claimed Principle or Promise</th><th style="">Lived Reality &amp; Evidence</th>
             </tr>
           </thead>
           <tbody>
@@ -3105,12 +3163,12 @@
           
             <div style="border-right: 1.1px solid #000000; padding-right: 12px;">
               <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 900;">Case A: French Intervention (1778–1781)</div>
-              <div data-pupil-text="true" class="core-pupil-copy" style="margin-bottom: 1px;">Use your Lesson Notes [5.3–5.4]:</div>
+              <div data-pupil-text="true" class="core-pupil-copy" style="margin-bottom: 1px;">Use your Lesson Notes:</div>
               <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
             </div>
             <div style="">
               <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 900;">Case B: Patriot Endurance (1775–1777)</div>
-              <div data-pupil-text="true" class="core-pupil-copy" style="margin-bottom: 1px;">Use your Lesson Notes [5.1–5.3]:</div>
+              <div data-pupil-text="true" class="core-pupil-copy" style="margin-bottom: 1px;">Use your Lesson Notes:</div>
               <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
             </div>
         </div>
@@ -3340,13 +3398,14 @@
         <div style="flex: 1;">
           <div class="wb-kicker">Enquiry 6 &bull; 3-Arena Interaction Map</div>
           <h2 class="wb-h1" style="font-size: 12.6pt;">Who Really Forced Parliament to Abolish the Slave Trade in 1807?</h2>
-          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 14):</strong> Pull causes from [6.1–6.5] in your Lesson Notes (p. 14) to connect the three arenas forcing the 25 March 1807 Act.</div>
+          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 14):</strong> Pull causes in your Lesson Notes (p. 14) to connect the three arenas forcing the 25 March 1807 Act.</div>
         </div>
         <div class="wb-pill-box">Notes p. 14 &rarr; Task p. 15</div>
       </div>
       <div data-recto-body="true" style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         
-      <div style="margin-bottom: 4px;">
+      
+      <div style="margin-bottom: 4px; flex-shrink: 0;">
         <div class="core-step-head">Step 1 • Three Arenas Spidergram (Make Notes &amp; Link Each Branch to the 1807 Act)</div>
         <svg viewBox="0 0 500 182" style="width: 100%; height: 66mm; display: block;">
           <rect x="160" y="70" width="180" height="38" rx="4" fill="#000000"/>
@@ -3369,7 +3428,7 @@
         </svg>
       </div>
       <div style="margin-bottom: 4px;">
-        <div class="core-step-head">Step 2 • Prove How Each Arena Triggered Change From Your Lesson Notes ([6.1–6.5])</div>
+        <div class="core-step-head">Step 2 • Prove How Each Arena Triggered Change From Your Lesson Notes</div>
         
           <div style="margin-bottom: 3px;">
             <div data-pupil-text="true" class="core-pupil-copy"><strong>Arena 1 • Caribbean Revolt:</strong> How did events in Saint-Domingue frighten British politicians?</div>
@@ -3398,7 +3457,6 @@
       </div>
     </div>
     
-      
       </div>
       <div class="page-footer-strip"><span class="footer-quip">Enquiry 6: Keep Page 14 open beside this task.</span><span class="footer-page-num">HistoryStep &bull; Page 15 of 20</span></div>
     </div>
@@ -3609,14 +3667,14 @@
         <div style="flex: 1;">
           <div class="wb-kicker">Enquiry 7 &bull; Capstone Myth &amp; Agency Audit</div>
           <h2 class="wb-h1" style="font-size: 12.6pt;">Testing Public Myths of Abolition &amp; Judging Emancipation (1807–1838)</h2>
-          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 16):</strong> Draw evidence from your Lesson Notes (p. 16, Stages [7.1–7.5]) to refute each myth cleanly, then sort pressures from below vs above.</div>
+          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 16):</strong> Draw evidence from your Lesson Notes (p. 16) to refute each myth cleanly, then sort pressures from below vs above.</div>
         </div>
         <div class="wb-pill-box">Notes p. 16 &rarr; Task p. 17</div>
       </div>
       <div data-recto-body="true" style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         
     <div style="margin-bottom: 5px;">
-      <div class="core-step-head">Step 1 • Refute Three Public Myths With Evidence From Your Notes ([7.1–7.5])</div>
+      <div class="core-step-head">Step 1 • Refute Three Public Myths With Evidence From Your Notes</div>
       
         <div style="margin-bottom: 4px;">
           <div data-pupil-text="true" style="font-size: 9.3pt; font-weight: 900; line-height: 1.26;">Myth 1: “Britain freed all enslaved people in 1807 out of pure generosity.”</div>
@@ -3926,7 +3984,7 @@
           <div class="kbc-left">
             <div class="kbc-top">
               <span class="kbc-enq-pill">ENQ 2</span>
-              <span class="kbc-enq-title">The Transatlantic Slave Trade, Middle Passage &amp; The Zong Trial (1619–1783)</span>
+              <span class="kbc-enq-title" style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;">The Transatlantic Slave Trade, Middle Passage &amp; The Zong Trial (1619–1783)</span>
               <span class="kbc-page-chip">pp. 4–5</span>
             </div>
             <div class="kbc-enq-q">How did the transatlantic slave trade operate, and what did the 1783 Zong trial expose?</div>
@@ -3975,7 +4033,7 @@
           <div class="kbc-left">
             <div class="kbc-top">
               <span class="kbc-enq-pill">ENQ 3</span>
-              <span class="kbc-enq-title">Plantation Reality, Queen Nanny &amp; Maroon Resistance (1655–1740)</span>
+              <span class="kbc-enq-title" style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;">Plantation Reality, Queen Nanny &amp; Maroon Resistance (1655–1740)</span>
               <span class="kbc-page-chip">pp. 6–7</span>
             </div>
             <div class="kbc-enq-q">How did enslaved Africans and Queen Nanny resist plantation slavery in Jamaica?</div>
@@ -4024,7 +4082,7 @@
           <div class="kbc-left">
             <div class="kbc-top">
               <span class="kbc-enq-pill">ENQ 4</span>
-              <span class="kbc-enq-title">The Thirteen Colonies, The Proclamation of 1763 &amp; The Boston Tea Party (1763–1773)</span>
+              <span class="kbc-enq-title" style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;">The Thirteen Colonies, The Proclamation of 1763 &amp; The Boston Tea Party (1763–1773)</span>
               <span class="kbc-page-chip">pp. 8–9</span>
             </div>
             <div class="kbc-enq-q">Why did British taxes push the Thirteen Colonies toward open rebellion by 1773?</div>
@@ -4073,7 +4131,7 @@
           <div class="kbc-left">
             <div class="kbc-top">
               <span class="kbc-enq-pill">ENQ 5</span>
-              <span class="kbc-enq-title">The American Revolution, 1776 Declaration &amp; The Black Loyalists (1775–1783)</span>
+              <span class="kbc-enq-title" style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;">The American Revolution, 1776 Declaration &amp; The Black Loyalists (1775–1783)</span>
               <span class="kbc-page-chip">pp. 12–13</span>
             </div>
             <div class="kbc-enq-q">How did the American Revolution win independence while leaving slavery intact?</div>
@@ -4122,7 +4180,7 @@
           <div class="kbc-left">
             <div class="kbc-top">
               <span class="kbc-enq-pill">ENQ 6</span>
-              <span class="kbc-enq-title">The Haitian Revolution &amp; The 1807 Abolition Act (1787–1807)</span>
+              <span class="kbc-enq-title" style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;">The Haitian Revolution &amp; The 1807 Abolition Act (1787–1807)</span>
               <span class="kbc-page-chip">pp. 14–15</span>
             </div>
             <div class="kbc-enq-q">Was the 1807 Abolition Act won in Westminster, British homes, or revolutionary Haiti?</div>
@@ -4171,7 +4229,7 @@
           <div class="kbc-left">
             <div class="kbc-top">
               <span class="kbc-enq-pill">ENQ 7</span>
-              <span class="kbc-enq-title">From 1807 to Emancipation: Resistance, 1833 &amp; The £20m Price Tag (1807–1838)</span>
+              <span class="kbc-enq-title" style="white-space: normal; overflow: visible; text-overflow: clip; font-size: 7.75pt; line-height: 1.12;">From 1807 to Emancipation: Resistance, 1833 &amp; The £20m Price Tag (1807–1838)</span>
               <span class="kbc-page-chip">pp. 16–17</span>
             </div>
             <div class="kbc-enq-q">Was emancipation in 1833–1838 granted by Parliament, or forced from below at a £20m price?</div>
@@ -4594,11 +4652,12 @@
   
     
     function autoFillCoreKs3Lines() {
-      const stacks = document.querySelectorAll('.page[data-core-ks3-engine="v2"] [data-auto-fill-lines="true"]');
+      const stacks = document.querySelectorAll('.page[data-core-ks3-engine="v2"] [data-auto-fill-lines="true"], .page[data-core-ks3-engine="v2"] [data-auto-fill-margin-rows="true"]');
       stacks.forEach((stack) => {
         const pageEl = stack.closest('.page');
         if (!pageEl) return;
-        const firstLine = stack.querySelector('.wb-ruled-line');
+        const isMarginCanvas = stack.hasAttribute('data-auto-fill-margin-rows');
+        const firstLine = stack.querySelector(isMarginCanvas ? '.open-canvas-row' : '.wb-ruled-line');
         if (!firstLine) return;
         const lineH = firstLine.getBoundingClientRect().height;
         if (!lineH || lineH < 20) return;
@@ -4623,11 +4682,23 @@
         for (let guard = 0; guard < 24; guard++) {
           const stackRect = stack.getBoundingClientRect();
           const barrierRect = barrier.getBoundingClientRect();
-          const avail = barrierRect.top - stackRect.bottom - 1;
+          const avail = barrierRect.top - stackRect.bottom - 10;
           if (avail >= lineH) {
-            const extra = document.createElement('div');
-            extra.className = 'wb-ruled-line ruled-line';
-            stack.appendChild(extra);
+            let extra;
+            if (isMarginCanvas) {
+              extra = document.createElement('div');
+              extra.className = 'open-canvas-row';
+              extra.innerHTML = '<div class="open-canvas-step-cell"></div><div class="open-canvas-line-cell"></div>';
+              stack.appendChild(extra);
+            } else {
+              extra = document.createElement('div');
+              extra.className = 'wb-ruled-line ruled-line';
+              stack.appendChild(extra);
+            }
+            if (stack.getBoundingClientRect().bottom > barrier.getBoundingClientRect().top - 8) {
+              stack.removeChild(extra);
+              break;
+            }
           } else {
             break;
           }

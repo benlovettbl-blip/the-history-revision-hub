@@ -20,15 +20,6 @@ const { compileCoreKs3Workbook } = require('./components/render_core_ks3_workboo
 
 const ROOT = path.resolve(__dirname, '..');
 
-function inlineNapoleonMapSvg() {
-  const svgPath = path.join(ROOT, 'public', 'images', 'age_of_revolutions', 'maps', 'aor_enq3_napoleonic_europe_1812_mono.svg');
-  if (!fs.existsSync(svgPath)) return '';
-  return fs
-    .readFileSync(svgPath, 'utf8')
-    .replace(/<\?xml[^>]*\?>\s*/g, '')
-    .replace(/<svg\b([^>]*)>/, '<svg$1 style="width:100%;height:auto;max-height:48mm;display:block;">');
-}
-
 const config = {
   unitId: 'age_of_revolutions',
   totalPages: 20,
@@ -67,12 +58,6 @@ const config = {
     { cue: '1788–May 89', note: 'US war debt + hail famine → bread 80% wages → Estates voted 2–1' },
     { cue: 'Oct 1789', note: '7,000 women marched to Versailles → king moved inside Paris' },
   ],
-  mapRenderer: (_cfg, mapCfg) => {
-    if (mapCfg && mapCfg.mapId === 'enq3_napoleon') {
-      return inlineNapoleonMapSvg();
-    }
-    return '';
-  },
   centrefold: {
     afterLessonIndex: 4,
     coverDirectoryTitle: 'CENTREFOLD CONTRAST · 1789 vs 1911',

@@ -1,28 +1,30 @@
 {
-  "synopsis": "A vast maritime empire painted red across world maps, propelled by ironclad warships, industrial machinery, and the relentless extraction of colonial wealth. From the bustling slipways of Portsmouth Royal Dockyard to the brutal suppression of the 1857 Indian Rebellion, Britain governed a quarter of humanity under the banner of an imperial 'civilising mission'. Confront the stark realities of conquest and economic extraction: the de-industrialisation of India's world-leading handloom weavers, the violent partition of the African continent during the Scramble for Africa, and the pioneering economic critique of Dadabhai Naoroji exposing how Britain drained vast revenues from the Indian subcontinent.",
+  "synopsis": "A vast maritime empire painted red across world maps, propelled by ironclad warships, industrial machinery, and colonial extraction—and dismantled within two decades of 1945 by mass resistance and wartime bankruptcy. From Portsmouth Royal Dockyard and the 1857 Indian Rebellion to the Scramble for Africa and Dadabhai Naoroji's Drain of Wealth critique, trace how Britain governed a quarter of humanity before Indian independence in 1947, the 1956 Suez Crisis, Ghana 1957, and Africa's 'Wind of Change' turned empire into the modern Commonwealth.",
   "synopsis_tags": [
-    "Portsmouth Royal Dockyard & Naval Supremacy",
+    "Portsmouth Dockyard & Naval Supremacy",
     "The 1857 Indian Rebellion",
-    "The Scramble for Africa & Berlin Conference",
-    "Dadabhai Naoroji & The Drain of Wealth",
-    "Imperial Propaganda & 'Civilising Mission'"
+    "Scramble for Africa & Berlin Conference",
+    "Dadabhai Naoroji & Drain of Wealth",
+    "India 1947, Suez 1956 & Wind of Change",
+    "Empire to Commonwealth (1948–1965)"
   ],
   "id": "second_british_empire",
-  "title": "KS3: The Second British Empire (1783–1914)",
+  "title": "KS3: The Second British Empire & Decolonisation (1783–1965)",
   "short_title": "The Second British Empire",
   "homepage_background": "/images/imperial_federation_map.jpg",
   "enquiry": "How did trade, conquest, settler colonialism, and anti-colonial resistance shape the Second British Empire?",
-  "description": "From East India Company monopoly rule and Portsmouth Royal Dockyard to Australian settler colonialism, the 1857 Indian Rebellion, the Scramble for Africa, and Dadabhai Naoroji’s Drain Theory, explore how global commerce, naval power, dispossession, and armed resistance shaped the Second British Empire.",
+  "description": "From Portsmouth Royal Dockyard and the de-industrialisation of Bengal to the 1857 Indian Rebellion, the Scramble for Africa, Dadabhai Naoroji’s Drain of Wealth critique, and the post-1945 wave of Decolonisation across India and Africa.",
   "cover_image": "/images/imperial_federation_map.jpg",
   "cover_caption": "The Imperial Federation Map of the World (1886), illustrating the worldwide territories of the British Empire at its Victorian peak.",
-  "period": "1783–1914",
+  "period": "1783–1965",
   "is_ks3": true,
   "year_group": "Key Stage 3",
   "workbooks": [
     {
       "id": "full",
       "name": "full",
-      "title": "Complete Unit"
+      "title": "Complete Unit (16-Page Core KS3 Pupil Workbook)",
+      "file": "pupil_workbook.html"
     }
   ],
   "timeline": [
@@ -208,6 +210,58 @@
         "Co-founded the Congo Reform Association (1904) alongside diplomat Roger Casement to publish photographic and eyewitness proof of rubber-quota atrocities.",
         "Pressured European governments into stripping King Leopold II of personal ownership over the Congo in 1908."
       ]
+    },
+    {
+      "entity_type": "person",
+      "name": "Mahatma Gandhi",
+      "aliases": [
+        "Mohandas Gandhi",
+        "Gandhi"
+      ],
+      "lifespan": "1869 – 1948",
+      "role": "Leader of the Indian Independence Movement & Pioneer of Non-Violent Protest",
+      "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+      "image_position": "centre 22%",
+      "origins": "Trained as a lawyer in London and shaped by civil rights campaigning in South Africa before returning to India in 1915 to transform the Indian National Congress into a mass movement.",
+      "significance": "Used peaceful non-cooperation and the 1930 Salt March to expose the moral and economic injustice of British rule, uniting millions across caste and religious lines.",
+      "achievements": [
+        "Led the 240-mile Salt March to Dandi in 1930, encouraging millions to break the British salt monopoly and boycott foreign cloth.",
+        "Anchored the Quit India movement during the Second World War, making long-term British rule impossible without consent."
+      ]
+    },
+    {
+      "entity_type": "person",
+      "name": "Kwame Nkrumah",
+      "aliases": [
+        "Nkrumah"
+      ],
+      "lifespan": "1909 – 1972",
+      "role": "First Prime Minister & President of Independent Ghana (1957)",
+      "image": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
+      "image_position": "centre 20%",
+      "origins": "Educated in the United States and London, where he helped organise the 1945 Pan-African Congress in Manchester before returning to lead mass strikes and positive-action campaigns in the Gold Coast.",
+      "significance": "Led Ghana to independence in March 1957 as the first Black African colony south of the Sahara to win freedom from European rule, inspiring liberation movements across the continent.",
+      "achievements": [
+        "Won parliamentary elections while imprisoned by British authorities in 1951, forcing London to negotiate a rapid transition to self-government.",
+        "Declared on 6 March 1957 that Ghana’s independence was meaningless unless linked to the total liberation of Africa."
+      ]
+    },
+    {
+      "entity_type": "person",
+      "name": "Jomo Kenyatta",
+      "aliases": [
+        "Kenyatta"
+      ],
+      "lifespan": "c. 1897 – 1978",
+      "role": "Kenyan Nationalist Leader & First Prime Minister of Kenya (1963)",
+      "image": "/images/aqa_migration_empires/l13_s3_jomo_kenyatta_kenya.jpg",
+      "image_position": "centre 20%",
+      "origins": "Spokesman for Kikuyu land rights in London during the 1930s and co-organiser of the 1945 Manchester Pan-African Congress before returning to lead the Kenya African Union.",
+      "significance": "Imprisoned for nearly nine years during the brutal 1952–1960 Kenya Emergency before emerging to lead Kenya to independence in December 1963.",
+      "achievements": [
+        "Campaigned against the confiscation of fertile Kenyan Highlands by white settlers from the 1920s onwards.",
+        "Became Kenya’s first Prime Minister in December 1963 and President in 1964."
+      ]
     }
   ],
   "lessons": [
@@ -253,8 +307,8 @@
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Stages 4–5, Causation Map (p. 3) & Shared Extended Write-Up (pp. 8–9) (50 mins)",
-            "focus": "Stages 4–5 (HMS Warrior & The Ironclad Revolution & The Two-Power Standard & Victorian Naval Deterrence), Causation Map (p. 3) & Shared Extended Write-Up (pp. 8–9)",
+            "title": "Lesson 2: Stages 4–5, Causation Map (p. 3) & Core Argument Check (50 mins)",
+            "focus": "Stages 4–5 (HMS Warrior & The Ironclad Revolution & The Two-Power Standard & Victorian Naval Deterrence), Causation Map (p. 3) & Core Argument Check",
             "phases": [
               {
                 "phase": "Phase 1: Notes Recall Check & Vocabulary Anchor (8 mins)",
@@ -278,11 +332,11 @@
                 "activity": "Complete Causation Map (p. 3) facing p. 2, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "phase": "Phase 4: Shared Extended Write-Up (pp. 14–15) & Consolidation (18 mins)",
+                "phase": "Phase 4: Open Response Page (p. 15) & Consolidation (18 mins)",
                 "time": "18m",
-                "label": "Shared Extended Write-Up (pp. 14–15)",
-                "instruction": "Write KS3 causal explanation on naval supremacy and Portsmouth Dockyard on Shared Extended Write-Up (pp. 14–15) using notes from p. 2 and p. 3, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR.",
-                "activity": "Write KS3 causal explanation on naval supremacy and Portsmouth Dockyard on Shared Extended Write-Up (pp. 14–15) using notes from p. 2 and p. 3, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR."
+                "label": "Open Response Page (p. 15)",
+                "instruction": "Write KS3 causal explanation on naval supremacy and Portsmouth Dockyard on Open Response Page (p. 15) using notes from p. 2 and p. 3, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR.",
+                "activity": "Write KS3 causal explanation on naval supremacy and Portsmouth Dockyard on Open Response Page (p. 15) using notes from p. 2 and p. 3, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR."
               }
             ]
           }
@@ -1141,40 +1195,39 @@
               "text": "One reason maritime naval supremacy sustained the British Empire was that it guarded global trade routes. After Admiral Lord Nelson defeated the Franco-Spanish fleet at Trafalgar in 1805, the Royal Navy ruled the oceans for a century. Warships enforced the Navigation Acts so Caribbean sugar and colonial cotton sailed safely to British ports, while the 1889 Two-Power Standard kept Britain’s fleet equal to two rivals combined. As a result, naval supremacy was vital for protecting the trade that sustained the empire.\n\nAnother reason was that industrial dockyards gave Britain modern ships no rival could match. Over ten thousand workers at Portsmouth Royal Dockyard used Marc Brunel’s 1803 steam block mills to mass-produce rigging pulleys quickly. Later, the 1860 ironclad HMS Warrior combined steam engines with thick iron armour, making wooden warships outdated overnight. Consequently, industrial dockyards were vital for keeping the Royal Navy strong enough to sustain the empire.",
               "verdict": "Develops two clear explanation paragraphs packed with exact lesson evidence (Trafalgar 1805, Navigation Acts, Two-Power Standard, Portsmouth, Brunel, HMS Warrior) and closes both with explicit causal links."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "workbook_recto": {
         "archetype": "chronological_causal_web",
-        "kicker": "CAUSATION MAP • 1783–1889",
-        "title": "How Did Trade Laws, Victory & Portsmouth Dockyards Sustain Empire?",
-        "cornellBridge": "Use your Lesson Notes on p. 2 ([1.1]–[1.5]) to link trade laws, naval victories, and industrial dockyards.",
-        "timeBands": [
-          {
-            "period": "Band 1 • Trade & Sea Control (1783–1805)",
-            "boxes": [
-              "[1.1] Navigation Acts & Mercantilism (Caribbean sugar & colonial cotton carried in British ships)",
-              "[1.2] Battle of Trafalgar (21 Oct 1805: Nelson defeats Franco-Spanish fleet; Pax Britannica)"
-            ]
-          },
-          {
-            "period": "Band 2 • Industrial Naval Engine (1803–1860)",
-            "boxes": [
-              "[1.3] Portsmouth Dockyard (10,000+ workers; Brunel’s 1803 steam block mills: 100 → 10 men)",
-              "[1.4] HMS Warrior (1860 ironclad: twin steam engines + 4-inch iron over 18-inch teak)"
-            ]
-          },
-          {
-            "period": "Band 3 • Victorian Naval Deterrence (1889)",
-            "boxes": [
-              "[1.5] 1889 Naval Defence Act — Two-Power Standard (£21.5m budget matching next two rival navies)"
-            ]
-          }
+        "kicker": "Open Causation Web & Sailor Memoir • 1783–1889",
+        "title": "How Did Trade Laws, Victory & Dockyards Build Naval Power?",
+        "cornellBridge": "Use your Lesson Notes on p. 2 ([1.1]–[1.5]) to link sea laws, battles, dockyard machines, and naval policy.",
+        "step1Heading": "Step 1 • Open Causation Web (Annotate Around & Link With Your Own Arrows)",
+        "canvasPrompt": "Annotate around these four turning points from [1.1–1.5], then draw labelled arrows explaining how trade, battle, and steam factories depended on each other:",
+        "milestones": [
+          "1. 1783 • Loss of 13 Colonies & Mercantilism",
+          "2. 1805 • Trafalgar Secures Sea Lanes",
+          "3. 1803–1860 • Portsmouth Block Mills & Warrior",
+          "4. 1889 • Naval Defence Act (Two-Power Standard)"
         ],
-        "counterfactualPrompt": "What If Check: If Portsmouth had never built Brunel’s steam block mills or HMS Warrior (1860), how would Trafalgar’s legacy have changed by 1889?",
-        "evidentialFilter": "Choose Your Best Evidence: Circle the ONE specific figure or date on p. 2 that best proves naval supremacy depended on industry as well as battles.",
-        "partnerCheck": "Partner Check: Point to one causal arrow you drew and explain the verb linking those two bands in 20 seconds.",
-        "verdictPrompt": "In one sentence, explain why Britain’s empire depended on both Royal Navy sea power and Portsmouth’s industrial dockyards."
+        "counterfactualPrompt": "What If Check: If Portsmouth Dockyard had never mechanised pulley blocks or built ironclads like HMS Warrior, how would Trafalgar’s 1805 victory have fared by 1889?",
+        "counterfactualLines": 1,
+        "evidentialFilter": "Choose Your Best Evidence: Circle ONE exact date or figure on p. 2 proving sea power needed factories as well as fleets.",
+        "partnerCheck": "Partner Check: Trace one causal arrow aloud and name the historical mechanism connecting both turning points.",
+        "verdictPrompt": "My Core Argument: Weigh British sea-power strategy against dockyard industry—which mattered more to keeping global sea lanes open?",
+        "question": "Weigh British sea-power strategy against dockyard industry—and test Walter Crane’s 1886 map against William Robinson’s 1836 memoir.",
+        "bottomSource": {
+          "heading": "Step 2 • Lower-Deck Memoir & Crane Map (Audio Tour)",
+          "accessNote": "Inspect on Class Whiteboard or scan at home",
+          "tourId": "sbe_l1_src",
+          "qrLabel": "Crane 1886 Map",
+          "extract": "“...whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the hold of his mind...”",
+          "attribution": "William Robinson (“Jack Nastyface”), Nautical Economy (1836) • Source E",
+          "prompt": "How does Robinson’s lower-deck memoir challenge triumphant empire maps like Walter Crane’s 1886 pink world chart (Audio Tour)?",
+          "lines": 3
+        }
       },
       "enquiry_question": "How did naval power and Portsmouth Dockyard sustain the British Empire?",
       "workbook_stages": [
@@ -1615,8 +1668,8 @@
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Stages 4–5, Economic Reversal Matrix (p. 5) & Shared Extended Write-Up (pp. 8–9) (50 mins)",
-            "focus": "Stages 4–5 (Lancashire Steam Mills & Unequal Tariffs & The Devastation of Handloom Weavers & Bentinck’s Lament), Economic Reversal Matrix (p. 5) & Shared Extended Write-Up (pp. 8–9)",
+            "title": "Lesson 2: Stages 4–5, Economic Reversal Matrix (p. 5) & Core Argument Check (50 mins)",
+            "focus": "Stages 4–5 (Lancashire Steam Mills & Unequal Tariffs & The Devastation of Handloom Weavers & Bentinck’s Lament), Economic Reversal Matrix (p. 5) & Core Argument Check",
             "phases": [
               {
                 "phase": "Phase 1: Notes Recall Check & Vocabulary Anchor (8 mins)",
@@ -1640,11 +1693,11 @@
                 "activity": "Complete Economic Reversal Matrix (p. 5) facing p. 4, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "phase": "Phase 4: Shared Extended Write-Up (pp. 14–15) & Consolidation (18 mins)",
+                "phase": "Phase 4: Open Response Page (p. 15) & Consolidation (18 mins)",
                 "time": "18m",
-                "label": "Shared Extended Write-Up (pp. 14–15)",
-                "instruction": "Write KS3 causal explanation on Indian de-industrialisation (1757–1850) on Shared Extended Write-Up (pp. 14–15) using notes from p. 4 and p. 5, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR.",
-                "activity": "Write KS3 causal explanation on Indian de-industrialisation (1757–1850) on Shared Extended Write-Up (pp. 14–15) using notes from p. 4 and p. 5, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR."
+                "label": "Open Response Page (p. 15)",
+                "instruction": "Write KS3 causal explanation on Indian de-industrialisation (1757–1850) on Open Response Page (p. 15) using notes from p. 4 and p. 5, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR.",
+                "activity": "Write KS3 causal explanation on Indian de-industrialisation (1757–1850) on Open Response Page (p. 15) using notes from p. 4 and p. 5, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR."
               }
             ]
           }
@@ -2528,47 +2581,57 @@
               "text": "One reason the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850 was unfair British tariffs and Company control. After the 1765 Diwani of Bengal, the East India Company bought cloth using local taxes and forced weavers into low-paid contracts. Britain then put a 70% import tariff on Indian cottons, while British cloth entered India almost tax-free. Therefore, unfair tariffs blocked Indian sales and caused rapid de-industrialisation.\n\nAnother reason was cheap factory cloth from Lancashire’s steam-powered mills. Between 1800 and 1835, Lancashire mills flooded Indian bazaars with low-priced machine cotton that village handlooms could not match. Bustling weaving cities like Dhaka shrank from 150,000 people to under 30,000, prompting Governor-General William Bentinck to warn in 1834 of starving weavers. Consequently, Lancashire’s steam mills ruined local cloth makers and sped up de-industrialisation by 1850.",
               "verdict": "Pairs two clear explanation paragraphs with exact evidence (1765 Diwani, 70% tariff, Lancashire mills, Dhaka population drop, Bentinck 1834) and explicit wrap-up links to de-industrialisation."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "workbook_recto": {
         "archetype": "regime_comparison_matrix",
-        "kicker": "ECONOMIC REVERSAL MATRIX • 1700–1850",
+        "kicker": "3-Phase Economic Reversal & Weavers’ Petition • 1650–1850",
         "title": "How Did Company Rule & Tariffs Reverse India’s Textile Supremacy?",
-        "cornellBridge": "Use your Lesson Notes on p. 4 ([2.1]–[2.5]) to compare India’s textile economy across three phases.",
+        "cornellBridge": "Use your Lesson Notes on p. 4 ([2.1]–[2.5]) to compare Bengal’s cloth trade across three phases.",
+        "step1Heading": "Step 1 • Complete the 3-Phase Textile Reversal Matrix From Your Notes ([2.1–2.5])",
         "columns": [
-          "Measure",
+          "Economic Shift",
           "1650–1700 Mughal Workshop",
           "1721–1765 Calico Acts & Diwani",
           "1800–1850 Mills & Tariff Wall"
         ],
         "rows": [
           {
-            "label": "Who Made Cloth & Where?",
+            "label": "Control of Cloth & Taxes",
             "c1": "Mughal Bengal & Gujarat (>25% world cloth; Dhaka muslin)",
             "c2": "",
             "c3": ""
           },
           {
-            "label": "Where Did Silver & Tax Flow?",
+            "label": "Prices, Silver & Tariffs",
             "c1": "",
             "c2": "",
             "c3": ""
           },
           {
-            "label": "Trade Rules & Tariffs",
+            "label": "Impact on Weavers",
             "c1": "",
             "c2": "",
             "c3": ""
           }
         ],
-        "extractLabel": "Primary Corroboration • Petition from the Weavers of Dacca & Santipore (1775)",
+        "extractLabel": "1775 Petition From the Weavers of Dacca & Santipore",
         "extract": "...Mr. Day and Bikkrum Takoor forcibly took from us and for every Rupee worth wanted to give us 8, 9, or 10 annas. ... peons were placed over us and we were forced to take advances and give receipts for them and obligations were demanded from us that we would furnish no other merchants with goods.",
-        "extractAttribution": "Bengali weavers of Dacca & Santipore to the East India Company, 1775 (Parliamentary Select Committee papers)",
-        "question": "Machines vs Laws Check: Did Lancashire steam looms alone ruin Dhaka (150,000 → <30,000), or did Company tax power (1765 Diwani) and 70% vs ~0% tariffs tip the balance? Explain using Bentinck (1834) or the 1775 petition.",
-        "evidentialFilter": "Choose Your Best Evidence: Star the strongest policy or figure from your matrix (Calico Acts, 1765 Diwani, 70% tariff, or Dhaka’s drop) that disproves “fair competition”.",
-        "partnerCheck": "Partner Check: Read your “Machines vs Laws” reason aloud; your partner adds one exact date or figure from p. 4.",
-        "verdictPrompt": "In one sentence, explain why East India Company rule and British tariffs caused rapid de-industrialisation in India between 1757 and 1850."
+        "extractAttribution": "Bengali weavers of Dacca & Santipore to the East India Company, 1775",
+        "question": "Machines vs Laws Check: Explain how unequal tariffs, Company coercion, and British steam looms reshaped Bengal’s textile industry.",
+        "verdictPrompt": "My Core Argument: Why did Bengal shift from the world’s leading cloth exporter to a raw-cotton supplier by 1850?",
+        "bottomSource": {
+          "heading": "Step 2 • 1775 Weavers & 1765 Diwani (Audio Tour)",
+          "accessNote": "Inspect on Class Whiteboard or scan at home",
+          "tourId": "sbe_l2_src",
+          "qrLabel": "1765 Diwani Oil",
+          "extract": "“...Mr. Day and Bikkrum Takoor forcibly took from us and for every Rupee worth wanted to give us 8, 9, or 10 annas. ... peons were placed over us and we were forced to take advances... and obligations were demanded from us that we would furnish no other merchants with goods.”",
+          "attribution": "Bengali weavers of Dacca & Santipore, 1775 • Pair with Benjamin West’s 1765 Diwani painting (Audio Tour)",
+          "prompt": "Machines vs Laws Check: Using this 1775 petition alongside tariff and city-population evidence from [2.1–2.4], explain why steam looms alone did not destroy Bengal’s weavers:",
+          "lines": 3
+        }
       },
       "enquiry_question": "How did East India Company rule ruin India’s world-leading textile industry?",
       "workbook_stages": [
@@ -3008,8 +3071,8 @@
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Stages 4–5, Primary Source Comparison (p. 7) & Shared Extended Write-Up (pp. 8–9) (50 mins)",
-            "focus": "Stages 4–5 (Rani Lakshmibai & The Heroic Stand at Jhansi & The Government of India Act 1858: The British Raj), Primary Source Comparison (p. 7) & Shared Extended Write-Up (pp. 8–9)",
+            "title": "Lesson 2: Stages 4–5, Primary Source Comparison (p. 7) & Core Argument Check (50 mins)",
+            "focus": "Stages 4–5 (Rani Lakshmibai & The Heroic Stand at Jhansi & The Government of India Act 1858: The British Raj), Primary Source Comparison (p. 7) & Core Argument Check",
             "phases": [
               {
                 "phase": "Phase 1: Notes Recall Check & Vocabulary Anchor (8 mins)",
@@ -3033,11 +3096,11 @@
                 "activity": "Complete Primary Source Comparison (p. 7) facing p. 6, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "phase": "Phase 4: Shared Extended Write-Up (pp. 14–15) & Consolidation (18 mins)",
+                "phase": "Phase 4: Open Response Page (p. 15) & Consolidation (18 mins)",
                 "time": "18m",
-                "label": "Shared Extended Write-Up (pp. 14–15)",
-                "instruction": "Write Balanced Judgement Essay on the 1857 Rebellion on Shared Extended Write-Up (pp. 14–15) using notes from p. 6 and p. 7, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR.",
-                "activity": "Write Balanced Judgement Essay on the 1857 Rebellion on Shared Extended Write-Up (pp. 14–15) using notes from p. 6 and p. 7, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR."
+                "label": "Open Response Page (p. 15)",
+                "instruction": "Write Balanced Judgement Essay on the 1857 Rebellion on Open Response Page (p. 15) using notes from p. 6 and p. 7, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR.",
+                "activity": "Write Balanced Judgement Essay on the 1857 Rebellion on Open Response Page (p. 15) using notes from p. 6 and p. 7, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR."
               }
             ]
           }
@@ -4060,14 +4123,18 @@
               "text": "On the one hand, 1857 did begin inside army camps as a military mutiny over rifle cartridges. When officers issued the Pattern 1853 Enfield rifle, sepoys had to bite paper tubes rumoured to be greased with cow and pig fat, offending both Hindu and Muslim beliefs. After eighty-five soldiers at Meerut were jailed in May 1857 for refusing them, fellow sepoys freed their comrades and shot their British officers.\n\nOn the other hand, deep political anger turned this mutiny into a far wider uprising. Since 1848, Governor-General Lord Dalhousie had used the Doctrine of Lapse to take Jhansi, Satara, and Nagpur, and annexed wealthy Awadh in 1856, angering 75,000 Awadh-born sepoys. Rebels marched to Delhi to hail Mughal Emperor Bahadur Shah Zafar as India’s ruler, while Rani Lakshmibai led brave cavalry resistance at Jhansi until June 1858, and the Azamgarh Proclamation rallied landlords and artisans alike.\n\nOverall, I mostly disagree with the statement. Although fighting stayed mainly in northern and central India, cartridges were only the spark on years of resentment, forcing Britain to pass the 1858 Government of India Act and end Company rule.",
               "verdict": "Delivers a balanced, evidence-rich essay weighing the Enfield cartridge spark against wider political annexations and resistance, ending with a nuanced judgement."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "workbook_recto": {
         "archetype": "primary_extract_margin_audit",
-        "kicker": "PRIMARY SOURCE COMPARISON • 1857",
+        "kicker": "Primary Source Margin Audit & 1857 Map Tour • 1857–1858",
         "title": "Mutiny or Uprising? Testing Two Primary Voices on 1857",
         "cornellBridge": "Use your Lesson Notes on p. 6 ([3.1]–[3.5]) to test how far 1857 went beyond a single army grievance.",
+        "tourId": "sbe_l3_src",
+        "qrLabel": "1857–59 Map",
+        "accessNote": "Inspect on Class Whiteboard or scan at home",
         "extracts": [
           {
             "label": "Source 1 • Barrackpore Sepoy Deposition (March 1857)",
@@ -4083,14 +4150,15 @@
             "lines": [
               "“It is well known to all that in this age the people of Hindostan, both Hindoos and Mohammedans, are being ruined under the tyranny and the oppression of the infidel and treacherous English... The British Government has dispossessed the ancient landlords, ruined our artisans by importing cheap foreign cloth, and excluded native gentlemen from all honourable posts in the civil and military service.”"
             ],
-            "marginPrompt": "Circle two groups beyond soldiers named here. How does this challenge the “cartridges only” claim?"
+            "marginPrompt": "Circle two civilian groups named here. How does this challenge the “cartridges only” claim?"
           }
         ],
-        "corroborationHeading": "Step 3 • Scale & Limits Check (Test Both Sides Using [3.1] & [3.3]–[3.5])",
-        "corroborationPrompt": "Weigh wider causes (Dalhousie’s Doctrine of Lapse, 1856 annexation of Awadh, Rani Lakshmibai at Jhansi) against limits of the rising (concentrated in northern India; ended by Aug 1858 Crown Raj):",
-        "evidentialFilter": "Choose Your Best Evidence: Pick ONE fact from [3.1]–[3.4] that proves 1857 was wider than cartridges, and ONE detail showing its limits.",
-        "partnerCheck": "Partner Check: Tell your partner which word fits 1857 better—“mutiny” or “rebellion”—and back it with one quote above.",
-        "verdictPrompt": "In one sentence, explain why calling 1857 only a limited army mutiny over rifle cartridges is incomplete."
+        "corroborationHeading": "Step 3 • Scale & Limits Check (Test Both Sides Using [3.1–3.5] & Rebellion Map QR)",
+        "corroborationPrompt": "Weigh wider long-term triggers and regional resistance in [3.1–3.4] against the rising’s geographic limits and Crown aftermath in [3.5]:",
+        "evidentialFilter": "Choose Your Best Evidence: Pick ONE fact from p. 6 proving 1857 was wider than cartridges, and ONE detail showing its geographic or military limits.",
+        "partnerCheck": "Partner Check: Decide whether “sepoy mutiny” or “war of resistance” better fits both sources and defend your choice in 20 seconds.",
+        "verdictPrompt": "My Core Argument: Why did 1857 escalate beyond a barracks mutiny, and how did direct Crown rule reshape British governance?",
+        "question": "Test Barrackpore (March 1857) against Azamgarh (August 1857) and the 1857–59 map to weigh why the uprising spread and how Britain crushed it."
       },
       "enquiry_question": "Why did corporate military rule spark the 1857 Rebellion and establish the British Raj?",
       "workbook_stages": [
@@ -4513,8 +4581,8 @@
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Stages 4–5, Partition Map & Paired Voices (p. 11) & Shared Extended Write-Up (pp. 8–9) (50 mins)",
-            "focus": "Stages 4–5 (Rudyard Kipling & The Myth of \"The White Man's Burden\" & Resource Extraction and Terror in the Congo), Partition Map & Paired Voices (p. 11) & Shared Extended Write-Up (pp. 8–9)",
+            "title": "Lesson 2: Stages 4–5, Partition Map & Paired Voices (p. 11) & Core Argument Check (50 mins)",
+            "focus": "Stages 4–5 (Rudyard Kipling & The Myth of \"The White Man's Burden\" & Resource Extraction and Terror in the Congo), Partition Map & Paired Voices (p. 11) & Core Argument Check",
             "phases": [
               {
                 "phase": "Phase 1: Notes Recall Check & Vocabulary Anchor (8 mins)",
@@ -4538,11 +4606,11 @@
                 "activity": "Complete Partition Map & Paired Voices (p. 11) facing p. 10, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "phase": "Phase 4: Shared Extended Write-Up (pp. 14–15) & Consolidation (18 mins)",
+                "phase": "Phase 4: Open Response Page (p. 15) & Consolidation (18 mins)",
                 "time": "18m",
-                "label": "Shared Extended Write-Up (pp. 14–15)",
-                "instruction": "Write KS3 causal explanation on the Scramble for Africa (1884–1914) on Shared Extended Write-Up (pp. 14–15) using notes from p. 10 and p. 11, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR.",
-                "activity": "Write KS3 causal explanation on the Scramble for Africa (1884–1914) on Shared Extended Write-Up (pp. 14–15) using notes from p. 10 and p. 11, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR."
+                "label": "Open Response Page (p. 15)",
+                "instruction": "Write KS3 causal explanation on the Scramble for Africa (1884–1914) on Open Response Page (p. 15) using notes from p. 10 and p. 11, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR.",
+                "activity": "Write KS3 causal explanation on the Scramble for Africa (1884–1914) on Open Response Page (p. 15) using notes from p. 10 and p. 11, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR."
               }
             ]
           }
@@ -5553,16 +5621,21 @@
               "text": "One reason European powers could partition and conquer 90% of Africa between 1884 and 1914 was superior medicine and weapons. Daily doses of quinine protected European troops from deadly malaria inland. Columns also carried Hiram Maxim’s machine gun, firing six hundred rounds per minute; at Omdurman in 1898, British Maxim guns killed over ten thousand Sudanese warriors for just forty-eight British deaths. Therefore, quinine and machine guns let small European armies conquer African lands rapidly.\n\nAnother reason was the 1884–85 Berlin Conference hosted by German Chancellor Otto von Bismarck. Fourteen Western nations drew borders with zero Africans invited and set the Principle of Effective Occupation, requiring real troops, flags, and tax posts inland to claim territory. As a result, Berlin’s rules sparked an armed race that partitioned 90% of Africa by 1914.",
               "verdict": "Develops two tight explanation paragraphs using exact evidence (quinine, Maxim gun, Omdurman 1898, Bismarck, Effective Occupation) and closes both with explicit causal links."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "workbook_recto": {
         "archetype": "d3_geo_significance_matrix",
-        "kicker": "PARTITION MAP & PAIRED VOICES • 1879–1914",
+        "kicker": "d3-geo Partition Map, Paired Voices & Berlin Tour • 1879–1914",
         "title": "Partition on Paper vs Sovereignty & Resistance (1879–1914)",
-        "cornellBridge": "Use your Lesson Notes on p. 10 ([4.1]–[4.5]) to link European military/medical advantages with African resistance.",
+        "cornellBridge": "Use your Lesson Notes on p. 8 ([4.1]–[4.5]) to link European military/medical advantages with African resistance.",
         "svg_url": "/images/second_british_empire/maps/sbe_enq4_africa_partition_mono.svg",
         "mapTitle": "Step 1 • Scramble for Africa & Resistance Map (1879–1914)",
+        "mapPrompt": "Mark three major centres of African resistance from [4.4] alongside European coastal-to-inland claims.",
+        "tourId": "sbe_l4_src",
+        "qrLabel": "Berlin 1884",
+        "accessNote": "Inspect on Class Whiteboard or scan at home",
         "pairedVoices": [
           {
             "label": "Voice A • Rudyard Kipling (Feb 1899)",
@@ -5572,26 +5645,27 @@
           {
             "label": "Voice B • King Lobengula (Nov 1888)",
             "attribution": "Letter of Protest to Queen Victoria",
-            "quote": "“I asked what it contained, and was told that in it were my words... I now write to you that you may know that I have been deceived... Did you ever see a chameleon catch a fly? ... England is the chameleon and my country is that fly.”"
+            "quote": "“I asked what it contained, and was told that in it were my words... I now write to you that you may know that you have been deceived... Did you ever see a chameleon catch a fly? ... England is the chameleon and my country is that fly.”"
           }
         ],
         "significanceRows": [
           {
             "criterion": "Technology & Medicine ([4.3])",
-            "prompt": "How did quinine and the 600 rpm Maxim gun (Omdurman 1898) tilt battles?"
+            "prompt": "How did medical and military advantages from [4.3] tilt colonial battles?"
           },
           {
             "criterion": "Paper Rules & Terror ([4.1–4.2, 4.5])",
-            "prompt": "How did Berlin’s Effective Occupation and Congo rubber extraction drive rapid takeover?"
+            "prompt": "How did conference rules and brutal resource extraction from [4.1–4.2, 4.5] speed up partition?"
           },
           {
             "criterion": "Ideology vs Sovereignty ([4.4])",
             "prompt": "How does Lobengula’s chameleon metaphor expose Kipling’s “burden” claim?"
           }
         ],
-        "evidentialFilter": "Choose Your Best Evidence: Underline the single strongest weapon, rule, or quote from pp. 10–11 explaining how 90% of Africa was partitioned by 1914.",
-        "partnerCheck": "Partner Check: Compare Voice A and Voice B with your partner—how did racist ideology disguise economic plunder?",
-        "verdictPrompt": "In one sentence, explain why European powers were able to partition and conquer 90% of Africa between 1884 and 1914."
+        "evidentialFilter": "Choose Your Best Evidence: Underline the single strongest weapon, rule, or quote from pp. 8–9 explaining how 90% of Africa was partitioned by 1914.",
+        "partnerCheck": "Partner Check: Compare Voice A and Voice B aloud—how did racist ideology disguise economic plunder?",
+        "verdictPrompt": "My Core Argument: Which driver mattered most in carving up 90% of Africa by 1914—Berlin’s diplomatic rules, industrial weapons/medicine, or raw-material profits?",
+        "question": "Compare Kipling (1899), Lobengula (1888), and the Berlin Conference (1884) to weigh how 90% of Africa was partitioned by 1914."
       },
       "enquiry_question": "How did European industrial powers partition Africa, and how was conquest justified?",
       "workbook_stages": [
@@ -6021,8 +6095,8 @@
             ]
           },
           "lesson_2": {
-            "title": "Lesson 2: Stages 4–5, Contrasting Claims Audit (p. 13) & Shared Extended Write-Up (pp. 8–9) (50 mins)",
-            "focus": "Stages 4–5 (Dadabhai Naoroji & The \"Drain of Wealth\" Theory & The 1911 Delhi Durbar and Swadeshi Resistance), Contrasting Claims Audit (p. 13) & Shared Extended Write-Up (pp. 8–9)",
+            "title": "Lesson 2: Stages 4–5, Contrasting Claims Audit (p. 13) & Core Argument Check (50 mins)",
+            "focus": "Stages 4–5 (Dadabhai Naoroji & The \"Drain of Wealth\" Theory & The 1911 Delhi Durbar and Swadeshi Resistance), Contrasting Claims Audit (p. 13) & Core Argument Check",
             "phases": [
               {
                 "phase": "Phase 1: Notes Recall Check & Vocabulary Anchor (8 mins)",
@@ -6046,11 +6120,11 @@
                 "activity": "Complete Contrasting Claims Audit (p. 13) facing p. 12, weighing causal drivers and primary evidence directly on the worksheet before drafting."
               },
               {
-                "phase": "Phase 4: Shared Extended Write-Up (pp. 14–15) & Consolidation (18 mins)",
+                "phase": "Phase 4: Unexpected Museum Finale (p. 14), Open Response (p. 15) & Consolidation (18 mins)",
                 "time": "18m",
-                "label": "Shared Extended Write-Up (pp. 14–15)",
-                "instruction": "Write Balanced Judgement Essay on the Victorian Empire (1851–1914) on Shared Extended Write-Up (pp. 14–15) using notes from p. 12 and p. 13, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR.",
-                "activity": "Write Balanced Judgement Essay on the Victorian Empire (1851–1914) on Shared Extended Write-Up (pp. 14–15) using notes from p. 12 and p. 13, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR."
+                "label": "Museum Finale (p. 14) & Open Response (p. 15)",
+                "instruction": "Complete the Unexpected Museum Finale (p. 14) pairing competing objects, draft the balanced judgement response on Open Response Page (p. 15) using notes from p. 12 and p. 13, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR.",
+                "activity": "Complete the Unexpected Museum Finale (p. 14) pairing competing objects, draft the balanced judgement response on Open Response Page (p. 15) using notes from p. 12 and p. 13, review one model answer under the visualiser, and set the p. 16 Home Read-Aloud QR."
               }
             ]
           }
@@ -6931,12 +7005,13 @@
               "text": "On the one hand, defenders of the Empire claimed British rule brought real modern progress between 1851 and 1914. At the 1851 Great Exhibition inside London’s Crystal Palace, six million visitors saw steam machinery celebrating Britain as the workshop of the world. In India, engineers and Indian workers built over 25,000 miles of railway lines, large irrigation canals, and telegraph wires that supporters like Lord Curzon claimed brought order and faster trade.\n\nOn the other hand, strong evidence shows this infrastructure served colonial extraction over local welfare. Railway tracks ran from farms to ports to ship out cotton and wheat and rush troops inland. During the 1876–1878 Great Famines, Viceroy Lytton refused to halt grain exports or cap food prices while around ten million people starved. Later, Indian MP Dadabhai Naoroji proved through his Drain of Wealth theory that Britain siphoned millions in Indian taxes to London, sparking the 1905 Swadeshi boycotts of British cloth.\n\nOverall, I agree to only a very small extent. Even the 1851 Great Exhibition displayed the seized Koh-i-Noor diamond beside British steam looms, proving that railways and trade mainly carried profits to Britain while millions paid the human price.",
               "verdict": "Weighs engineering achievements against famine policy, Naoroji’s Drain of Wealth, and Swadeshi boycotts in clear Year 8 prose, finishing with a sharp, sustained verdict."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "workbook_recto": {
         "archetype": "historian_extract_audit",
-        "kicker": "CONTRASTING CLAIMS AUDIT • 1851–1914",
+        "kicker": "Contrasting Claims Audit & Punch Cartoon Tour • 1843–1914",
         "title": "Progress or Extraction? Auditing Claim, Tone & Silences",
         "cornellBridge": "Use your Lesson Notes on p. 12 ([5.1]–[5.5]) and the 1778 vs 1877 Centrefold (pp. 8–9) to test both accounts.",
         "extracts": [
@@ -6951,15 +7026,54 @@
             "quote": "“The British rule in India is an exhausting, bleeding process. The European civil and military services extract vast fortunes from Indian taxation and remit them directly to England... Between thirty and forty million pounds sterling are drained from India every year without any economic return. This continuous drain of wealth is the true, fundamental cause of the recurring famines that kill millions.”"
           }
         ],
+        "colHeaders": [
+          "Audit Lens",
+          "View A: Lord Curzon (1901)",
+          "View B: Dadabhai Naoroji (1901)"
+        ],
         "auditColumns": [
           "Audit Lens",
           "View A: Lord Curzon (1901)",
           "View B: Dadabhai Naoroji (1901)"
         ],
-        "dualLensPrompt": "Step 2 • Dual-Lens Evidence Check: Test both claims against [5.1] Great Exhibition & Koh-i-Noor, [5.2] 25,000 miles of export/troop railways, [5.3] 1876–78 Lytton famine exports (~10m dead), and [5.5] 1905 Swadeshi boycotts:",
-        "evidentialFilter": "Choose Your Best Evidence: Select ONE piece of evidence Curzon leaves out and ONE engineering fact he relies on to build a balanced verdict.",
-        "partnerCheck": "Partner Check: Read one row of your audit table aloud; agree why a Viceroy and an Indian economist saw the same 25,000 miles of railway differently.",
-        "verdictPrompt": "In one sentence, explain why historians still disagree over whether the Victorian Empire brought progress or extraction between 1851 and 1914."
+        "step1Heading": "Step 1 • Audit Both Accounts Against Your Notes ([5.1–5.5])",
+        "auditRows": [
+          {
+            "dim": "Main Claim & Aim",
+            "prompt": "What does this account argue empire achieved?",
+            "lines": 2
+          },
+          {
+            "dim": "Loaded Tone Words",
+            "prompt": "Quote 1–2 revealing phrases from above.",
+            "lines": 2
+          },
+          {
+            "dim": "Evidence Left Out",
+            "prompt": "Which facts from [5.1–5.5] does it omit?",
+            "lines": 2
+          }
+        ],
+        "auditLineRows": 3,
+        "evidentialFilter": "",
+        "partnerCheck": "",
+        "verdictPrompt": "My Core Argument: Did the Second British Empire mainly modernise its colonies or drain them? Weigh both accounts with evidence.",
+        "question": "Audit Curzon (1901) against Naoroji (1901) and Punch (1843) to evaluate the costs and benefits of the Victorian Empire.",
+        "bottomSource": {
+          "heading": "Step 2 • Dual-Lens Check & Punch 1843 Cartoon (Audio Tour)",
+          "accessNote": "Inspect on Class Whiteboard or scan at home",
+          "tourId": "sbe_l5_src",
+          "qrLabel": "Punch 1843",
+          "image": "/images/ks3_sbe/sbe_l5_s2_punch_capital_and_labour_1843.jpg",
+          "imageAlt": "Punch Cartoon No. V Capital and Labour (1843)",
+          "caption": "Punch, Capital & Labour (1843)",
+          "imageWidthMm": 42,
+          "imageMaxHeightMm": 27,
+          "extract": "Compare Punch’s 1843 two-tier Britain (QR) with infrastructure claims in [5.2], famine evidence in [5.3], and protest movements in [5.5].",
+          "attribution": "John Leech, Punch Vol. V (1843) • Source C",
+          "prompt": "What does placing Punch (1843) beside Curzon and Naoroji reveal about who gained—and who paid—both overseas and in Britain?",
+          "lines": 2
+        }
       },
       "enquiry_question": "How and why do historians disagree fiercely over the legacy of the British Empire?",
       "workbook_stages": [
@@ -7338,6 +7452,1356 @@
       "banner_caption": "Inauguration of the Suez Canal at Port Said (17 November 1869, Édouard Riou): Slashing sea voyages between Britain and India by over 4,000 miles, global imperial infrastructure bound colonial raw materials tightly to British industry.",
       "prologue_audio": "/audio/lessons/second_british_empire/lesson_5_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
+    },
+    {
+      "id": "lesson_6",
+      "title": "Decolonisation: India 1947 & Africa’s ‘Wind of Change’ (1930–1965)",
+      "enquiry": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
+      "enquiry_question": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
+      "enquiryQuestion": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
+      "prologue": "In August 1947, Union flags lowered across New Delhi just seven years before British troops withdrew from Suez and Ghana celebrated independence. Across Asia and Africa, mass resistance and post-war debt dismantled the world’s largest empire within two decades.",
+      "banner": {
+        "image": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+        "alt": "Archival 1956 photograph of Egyptian President Gamal Abdel Nasser waving from an open vehicle to cheering crowds in Cairo after nationalising the Suez Canal",
+        "caption": "Egyptian President Gamal Abdel Nasser cheered in Cairo (1956): Egypt’s nationalisation of the Suez Canal sparked a crisis that proved Britain could no longer enforce empire alone.",
+        "position": "center 25%"
+      },
+      "banner_image": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+      "hero_image": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+      "banner_position": "center 25%",
+      "card_image": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+      "banner_caption": "Egyptian President Gamal Abdel Nasser cheered in Cairo (1956): Egypt’s nationalisation of the Suez Canal sparked a crisis that proved Britain could no longer enforce empire alone.",
+      "timeline_anchor": "1930–1965 • Decolonisation & Commonwealth",
+      "learning_objectives": [
+        "Explain how Indian mass protest and WWII debt forced Britain to leave India in August 1947.",
+        "Evaluate the human tragedy of Partition and the 1956 Suez turning point.",
+        "Analyse how African nationalism in Ghana and Kenya drove Macmillan’s 1960 “Wind of Change” and created the modern Commonwealth."
+      ],
+      "do_now": {
+        "type": "questions",
+        "derived_from_prev": true,
+        "items": [
+          {
+            "stage": 1,
+            "question": "What proud industrial title did mid-Victorian Britain claim during the 1851 Great Exhibition?",
+            "answer": "Workshop of the World",
+            "explanation": "The 1851 Great Exhibition celebrated Great Britain’s self-proclaimed status as the triumphant \"Workshop of the World\"."
+          },
+          {
+            "stage": 2,
+            "question": "How many miles of railway track did British colonial engineers construct across India by 1900?",
+            "answer": "Over twenty-five thousand rail miles",
+            "explanation": "Between 1853 and 1900, British engineers oversaw the construction of over twenty-five thousand miles of railway across India."
+          },
+          {
+            "stage": 2,
+            "question": "Alongside railways and irrigation canals, what rapid communication technology did British authorities string across India?",
+            "answer": "Electric telegraph wires",
+            "explanation": "Colonial authorities strung thousands of miles of electric telegraph wires alongside railways and river irrigation canals."
+          },
+          {
+            "stage": 3,
+            "question": "Which British Viceroy refused to halt grain exports or cap wheat prices during the Indian Great Famines of 1876–1878?",
+            "answer": "Viceroy Lytton",
+            "explanation": "During the 1876–1878 monsoon failures, Viceroy Lytton rigidly refused to stop food exports or cap soaring grain prices."
+          },
+          {
+            "stage": 4,
+            "question": "What name did Dadabhai Naoroji give to his economic theory exposing the unilateral transfer of Indian revenues to London?",
+            "answer": "Drain of Wealth theory",
+            "explanation": "Naoroji’s \"Drain of Wealth\" theory exposed how Indian tax revenues were siphoned to Britain with no economic return."
+          },
+          {
+            "stage": 5,
+            "question": "Which British monarch was enthroned before Indian princes at the 1911 Delhi Durbar?",
+            "answer": "King George V",
+            "explanation": "In December 1911, King George V sat enthroned beneath white marble pavilions at the Delhi Durbar to proclaim British permanence."
+          },
+          {
+            "stage": 5,
+            "question": "Which British decision in 1905 triggered widespread Swadeshi boycotts across Calcutta and India?",
+            "answer": "The 1905 partition of Bengal",
+            "explanation": "Following the 1905 partition of Bengal, the Swadeshi movement urged millions to boycott imported Lancashire cotton."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "What sharp contrast appeared inside the 1851 exhibition and across India’s colonial infrastructure?",
+            "answer": "British factory invention stood beside looted treasure and railways serving imperial needs",
+            "explanation": "The 1851 display paired British machines with a confiscated Indian diamond, just as Indian railways prioritised moving cotton and troops over local needs."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did millions starve during India’s 1876–1878 famines even when railways crossed the subcontinent?",
+            "answer": "Trains carried wheat to cargo ships while officials refused to halt grain exports",
+            "explanation": "Guided by rigid free-market dogma, Viceroy Lytton kept railways exporting Indian wheat toward Britain while starving families broke stones for tiny rations."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did critics expose and challenge British economic rule across India between 1867 and 1914?",
+            "answer": "Scholars calculated yearly revenue losses while protesters boycotted and burned British cloth",
+            "explanation": "While Dadabhai Naoroji used official reports to prove wealth was draining to London, the Swadeshi movement rejected imported cotton to demand self-rule."
+          }
+        ]
+      },
+      "narrative_blocks": [
+        {
+          "theme_heading": "Mass Protest and Wartime Exhaustion (1930–1946)",
+          "title": "Mass Protest and Wartime Exhaustion (1930–1946)",
+          "heading": "Mass Protest and Wartime Exhaustion (1930–1946)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> On Dandi beach in April 1930, <strong>Mahatma Gandhi</strong> bent to scoop sea salt from the mud. That bold act broke the British salt tax and sparked mass <strong>non-violent protest</strong> across India. Millions boycotted British cloth and marched with the Indian National Congress.</p>\n<p class=\"prose-p\">Fifteen years later, Britain won the Second World War yet stood nearly bankrupt. Over 2.5 million Indian troops had served the Crown, sharpening calls for home rule. In 1945, Prime Minister <strong>Clement Attlee</strong> took power with no money left to police an unwilling empire.</p>",
+          "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+          "caption": "Mahatma Gandhi picking up natural sea salt at Dandi on 6 April 1930: His 240-mile Salt March turned the British salt monopoly into a mass movement for Indian independence.",
+          "image_alt": "Archival 1930 photograph showing Mahatma Gandhi bending down at Dandi beach to pick up salt surrounded by white-clad followers including Sarojini Naidu",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> On Dandi beach in April 1930, <strong>Mahatma Gandhi</strong> bent to scoop sea salt from the mud. That bold act broke the British salt tax and sparked mass <strong>non-violent protest</strong> across India. Millions boycotted British cloth and marched with the Indian National Congress.</p>\n<p class=\"prose-p\">Fifteen years later, Britain won the Second World War yet stood nearly bankrupt. Over 2.5 million Indian troops had served the Crown, sharpening calls for home rule. In 1945, Prime Minister <strong>Clement Attlee</strong> took power with no money left to police an unwilling empire.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> On Dandi beach in April 1930, <strong>Mahatma Gandhi</strong> bent to scoop sea salt from the mud. That bold act broke the British salt tax and sparked mass <strong>non-violent protest</strong> across India. Millions boycotted British cloth and marched with the Indian National Congress.</p>\n<p class=\"prose-p\">Fifteen years later, Britain won the Second World War yet stood nearly bankrupt. Over 2.5 million Indian troops had served the Crown, sharpening calls for home rule. In 1945, Prime Minister <strong>Clement Attlee</strong> took power with no money left to police an unwilling empire.</p>"
+        },
+        {
+          "theme_heading": "Indian Independence and the Tragedy of Partition (1947)",
+          "title": "Indian Independence and the Tragedy of Partition (1947)",
+          "heading": "Indian Independence and the Tragedy of Partition (1947)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Viceroy <strong>Lord Mountbatten</strong> moved Britain’s exit ten months forward to August 1947. Lawyer Cyril Radcliffe drew the line for the <strong>Partition of India</strong> in just five weeks without visiting the land. At midnight, <strong>Jawaharlal Nehru</strong> led free India while <strong>Muhammad Ali Jinnah</strong> founded Pakistan.</p>\n<p class=\"prose-p\">Rushed borders split shared towns and farms across Punjab and Bengal overnight. Around fourteen million Hindus, Sikhs, and Muslims fled along packed roads and train roofs. Brutal riots killed roughly one million people while British soldiers stood by.</p>",
+          "image": "/images/aqa_migration_empires/l13_s5_indian_partition_1947.jpg",
+          "caption": "Refugees crowding onto the roof and carriages of a North Western Railway train in Punjab during the August 1947 Partition, which displaced around fourteen million people.",
+          "image_alt": "Archival 1947 black-and-white photograph of hundreds of Partition refugees packing every doorway and sitting across the entire roof of a Punjab railway carriage",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Viceroy <strong>Lord Mountbatten</strong> moved Britain’s exit ten months forward to August 1947. Lawyer Cyril Radcliffe drew the line for the <strong>Partition of India</strong> in just five weeks without visiting the land. At midnight, <strong>Jawaharlal Nehru</strong> led free India while <strong>Muhammad Ali Jinnah</strong> founded Pakistan.</p>\n<p class=\"prose-p\">Rushed borders split shared towns and farms across Punjab and Bengal overnight. Around fourteen million Hindus, Sikhs, and Muslims fled along packed roads and train roofs. Brutal riots killed roughly one million people while British soldiers stood by.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Viceroy <strong>Lord Mountbatten</strong> moved Britain’s exit ten months forward to August 1947. Lawyer Cyril Radcliffe drew the line for the <strong>Partition of India</strong> in just five weeks without visiting the land. At midnight, <strong>Jawaharlal Nehru</strong> led free India while <strong>Muhammad Ali Jinnah</strong> founded Pakistan.</p>\n<p class=\"prose-p\">Rushed borders split shared towns and farms across Punjab and Bengal overnight. Around fourteen million Hindus, Sikhs, and Muslims fled along packed roads and train roofs. Brutal riots killed roughly one million people while British soldiers stood by.</p>"
+        },
+        {
+          "theme_heading": "The Suez Crisis and End of Imperial Illusion (1956)",
+          "title": "The Suez Crisis and End of Imperial Illusion (1956)",
+          "heading": "The Suez Crisis and End of Imperial Illusion (1956)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Nine years after leaving Delhi, Britain tried to act like a world giant one last time. In July 1956, Egyptian President <strong>Gamal Abdel Nasser</strong> seized the British-run <strong>Suez Canal</strong> to pay for his Aswan Dam. Prime Minister Anthony Eden made a secret deal with France and Israel to invade Egypt.</p>\n<p class=\"prose-p\">British troops landed at Port Said in November 1956, yet Washington opposed the raid. US President <strong>Dwight Eisenhower</strong> threatened to block loans and crash the British pound. Eden ordered a swift retreat that proved Britain could no longer rule by force alone.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Nine years after leaving Delhi, Britain tried to act like a world giant one last time. In July 1956, Egyptian President <strong>Gamal Abdel Nasser</strong> seized the British-run <strong>Suez Canal</strong> to pay for his Aswan Dam. Prime Minister Anthony Eden made a secret deal with France and Israel to invade Egypt.</p>\n<p class=\"prose-p\">British troops landed at Port Said in November 1956, yet Washington opposed the raid. US President <strong>Dwight Eisenhower</strong> threatened to block loans and crash the British pound. Eden ordered a swift retreat that proved Britain could no longer rule by force alone.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Nine years after leaving Delhi, Britain tried to act like a world giant one last time. In July 1956, Egyptian President <strong>Gamal Abdel Nasser</strong> seized the British-run <strong>Suez Canal</strong> to pay for his Aswan Dam. Prime Minister Anthony Eden made a secret deal with France and Israel to invade Egypt.</p>\n<p class=\"prose-p\">British troops landed at Port Said in November 1956, yet Washington opposed the raid. US President <strong>Dwight Eisenhower</strong> threatened to block loans and crash the British pound. Eden ordered a swift retreat that proved Britain could no longer rule by force alone.</p>"
+        },
+        {
+          "theme_heading": "Ghana, Kenya and the ‘Wind of Change’ (1957–1963)",
+          "title": "Ghana, Kenya and the ‘Wind of Change’ (1957–1963)",
+          "heading": "Ghana, Kenya and the ‘Wind of Change’ (1957–1963)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Across Africa, freedom movements turned Suez’s shock into swift victories. In March 1957, <strong>Kwame Nkrumah</strong> led the Gold Coast to become free <strong>Ghana</strong>, the first Black African colony to win self-rule. Elsewhere, retreat turned harsh: during the 1952 to 1960 Kenya Emergency, British troops jailed tens of thousands fighting the Mau Mau rising.</p>\n<p class=\"prose-p\">Prime Minister <strong>Harold Macmillan</strong> spoke in Cape Town in February 1960 and warned that a <strong>wind of change</strong> was sweeping Africa. Britain could no longer hold colonies once local peoples demanded freedom. In December 1963, former prisoner <strong>Jomo Kenyatta</strong> led an independent Kenya.</p>",
+          "image": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
+          "caption": "President Kwame Nkrumah of Ghana: His 1957 victory made Ghana the first sub-Saharan African colony to break free from British colonial rule.",
+          "image_alt": "Archival black-and-white portrait photograph of Ghanaian leader Kwame Nkrumah wearing a dark suit, patterned tie, and white pocket square",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Across Africa, freedom movements turned Suez’s shock into swift victories. In March 1957, <strong>Kwame Nkrumah</strong> led the Gold Coast to become free <strong>Ghana</strong>, the first Black African colony to win self-rule. Elsewhere, retreat turned harsh: during the 1952 to 1960 Kenya Emergency, British troops jailed tens of thousands fighting the Mau Mau rising.</p>\n<p class=\"prose-p\">Prime Minister <strong>Harold Macmillan</strong> spoke in Cape Town in February 1960 and warned that a <strong>wind of change</strong> was sweeping Africa. Britain could no longer hold colonies once local peoples demanded freedom. In December 1963, former prisoner <strong>Jomo Kenyatta</strong> led an independent Kenya.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Across Africa, freedom movements turned Suez’s shock into swift victories. In March 1957, <strong>Kwame Nkrumah</strong> led the Gold Coast to become free <strong>Ghana</strong>, the first Black African colony to win self-rule. Elsewhere, retreat turned harsh: during the 1952 to 1960 Kenya Emergency, British troops jailed tens of thousands fighting the Mau Mau rising.</p>\n<p class=\"prose-p\">Prime Minister <strong>Harold Macmillan</strong> spoke in Cape Town in February 1960 and warned that a <strong>wind of change</strong> was sweeping Africa. Britain could no longer hold colonies once local peoples demanded freedom. In December 1963, former prisoner <strong>Jomo Kenyatta</strong> led an independent Kenya.</p>"
+        },
+        {
+          "theme_heading": "From Empire to Commonwealth and Modern Britain (1948–1965)",
+          "title": "From Empire to Commonwealth and Modern Britain (1948–1965)",
+          "heading": "From Empire to Commonwealth and Modern Britain (1948–1965)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Soon Nigeria in 1960, Jamaica in 1962, and dozens more colonies lowered the Union flag. Most new states joined the <strong>Commonwealth of Nations</strong> as free and equal partners. Britain turned away from ruling a quarter of the globe to focus on trade with Europe and the United States.</p>\n<p class=\"prose-p\">At home, the <strong>1948 British Nationality Act</strong> gave imperial citizens the right to live and work in Britain. When passengers left the <strong>Empire Windrush</strong> at Tilbury Docks in June 1948, they helped rebuild British towns, hospitals, and buses. The empire did not just fade away; its peoples came home to shape modern Britain.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Soon Nigeria in 1960, Jamaica in 1962, and dozens more colonies lowered the Union flag. Most new states joined the <strong>Commonwealth of Nations</strong> as free and equal partners. Britain turned away from ruling a quarter of the globe to focus on trade with Europe and the United States.</p>\n<p class=\"prose-p\">At home, the <strong>1948 British Nationality Act</strong> gave imperial citizens the right to live and work in Britain. When passengers left the <strong>Empire Windrush</strong> at Tilbury Docks in June 1948, they helped rebuild British towns, hospitals, and buses. The empire did not just fade away; its peoples came home to shape modern Britain.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Soon Nigeria in 1960, Jamaica in 1962, and dozens more colonies lowered the Union flag. Most new states joined the <strong>Commonwealth of Nations</strong> as free and equal partners. Britain turned away from ruling a quarter of the globe to focus on trade with Europe and the United States.</p>\n<p class=\"prose-p\">At home, the <strong>1948 British Nationality Act</strong> gave imperial citizens the right to live and work in Britain. When passengers left the <strong>Empire Windrush</strong> at Tilbury Docks in June 1948, they helped rebuild British towns, hospitals, and buses. The empire did not just fade away; its peoples came home to shape modern Britain.</p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Decolonisation Wave • 1947–1965",
+            "title": "How Anti-Colonial Protest and Suez Ended Empire",
+            "rings": [
+              {
+                "badge": "1930–1947",
+                "title": "Mass Protest & Debt",
+                "detail": "Gandhi’s campaigns and WWII bankruptcy pushed Attlee to grant Indian and Pakistani independence in 1947."
+              },
+              {
+                "badge": "1956–1960",
+                "title": "Suez & Wind of Change",
+                "detail": "US financial pressure halted Britain at Suez in 1956; Ghana freed in 1957 and Macmillan acknowledged African nationalism."
+              },
+              {
+                "badge": "1948–1965",
+                "title": "Commonwealth & Home",
+                "detail": "Nigeria, Jamaica, and Kenya won independence while Windrush citizens rebuilt Britain’s post-war services."
+              }
+            ],
+            "discussion_prompt": "Did Britain jump out of empire voluntarily, or was it pushed out by colonial resistance and post-war bankruptcy?",
+            "prose_hash": "f6de6de18179"
+          }
+        }
+      ],
+      "workbook_stages": [
+        {
+          "step": 1,
+          "paraRef": "[6.1]",
+          "date": "1930–1946",
+          "title": "Gandhi’s Salt March & Post-War Exhaustion",
+          "question": "How did Gandhi’s protests and war debt weaken British rule in India?",
+          "questionHeading": "How did Gandhi’s protests and war debt weaken British rule in India?",
+          "bullets": [
+            "1930 Salt March at Dandi",
+            "2.5m Indian Troops in WWII",
+            "1945 Attlee War Debt"
+          ],
+          "focusClue": "How did Gandhi’s protests and war debt weaken British rule in India?",
+          "prose_hash": "b0c451405c",
+          "words": [
+            {
+              "term": "1930 Salt March at Dandi",
+              "clue": "Mahatma Gandhi defied the British salt tax at Dandi in 1930 while millions boycotted British cloth, and WWII left Clement Attlee’s 1945 government nearly bankrupt."
+            },
+            {
+              "term": "2.5m Indian Troops in WWII",
+              "clue": "Mahatma Gandhi defied the British salt tax at Dandi in 1930 while millions boycotted British cloth, and WWII left Clement Attlee’s 1945 government nearly bankrupt."
+            },
+            {
+              "term": "1945 Attlee War Debt",
+              "clue": "Mahatma Gandhi defied the British salt tax at Dandi in 1930 while millions boycotted British cloth, and WWII left Clement Attlee’s 1945 government nearly bankrupt."
+            }
+          ],
+          "heading": "How did Gandhi’s protests and war debt weaken British rule in India?"
+        },
+        {
+          "step": 2,
+          "paraRef": "[6.2]",
+          "date": "Aug 1947",
+          "title": "Indian Independence & Partition Tragedy",
+          "question": "Why did the rushed 1947 Partition of India cause massive refugee suffering?",
+          "questionHeading": "Why did the rushed 1947 Partition of India cause massive refugee suffering?",
+          "bullets": [
+            "Five-Week Radcliffe Border",
+            "14m Partition Refugees",
+            "Nehru & Jinnah 1947"
+          ],
+          "focusClue": "Why did the rushed 1947 Partition of India cause massive refugee suffering?",
+          "prose_hash": "14fbee2579",
+          "words": [
+            {
+              "term": "Five-Week Radcliffe Border",
+              "clue": "Lord Mountbatten rushed Britain’s exit to August 1947 and Cyril Radcliffe drew the border between India and Pakistan in five weeks without visiting the region."
+            },
+            {
+              "term": "14m Partition Refugees",
+              "clue": "Lord Mountbatten rushed Britain’s exit to August 1947 and Cyril Radcliffe drew the border between India and Pakistan in five weeks without visiting the region."
+            },
+            {
+              "term": "Nehru & Jinnah 1947",
+              "clue": "Lord Mountbatten rushed Britain’s exit to August 1947 and Cyril Radcliffe drew the border between India and Pakistan in five weeks without visiting the region."
+            }
+          ],
+          "heading": "Why did the rushed 1947 Partition of India cause massive refugee suffering?"
+        },
+        {
+          "step": 3,
+          "paraRef": "[6.3]",
+          "date": "1956",
+          "title": "The Suez Crisis & US Financial Veto",
+          "question": "Why did President Eisenhower force Britain to retreat during the 1956 Suez Crisis?",
+          "questionHeading": "Why did President Eisenhower force Britain to retreat during the 1956 Suez Crisis?",
+          "bullets": [
+            "Nasser Nationalises Canal",
+            "Secret Port Said Raid",
+            "US Threatens Pound"
+          ],
+          "focusClue": "Why did President Eisenhower force Britain to retreat during the 1956 Suez Crisis?",
+          "prose_hash": "dc5a8471cc",
+          "words": [
+            {
+              "term": "Nasser Nationalises Canal",
+              "clue": "After Egypt’s President Nasser nationalised the Suez Canal, Eden secretly plotted with France and Israel to invade Port Said without US backing."
+            },
+            {
+              "term": "Secret Port Said Raid",
+              "clue": "After Egypt’s President Nasser nationalised the Suez Canal, Eden secretly plotted with France and Israel to invade Port Said without US backing."
+            },
+            {
+              "term": "US Threatens Pound",
+              "clue": "After Egypt’s President Nasser nationalised the Suez Canal, Eden secretly plotted with France and Israel to invade Port Said without US backing."
+            }
+          ],
+          "heading": "Why did President Eisenhower force Britain to retreat during the 1956 Suez Crisis?"
+        },
+        {
+          "step": 4,
+          "paraRef": "[6.4]",
+          "date": "1957–1963",
+          "title": "Ghana, Kenya & The ‘Wind of Change’",
+          "question": "How did Ghana and Kenya win independence during Africa’s wind of change?",
+          "questionHeading": "How did Ghana and Kenya win independence during Africa’s wind of change?",
+          "bullets": [
+            "Ghana Freedom March 1957",
+            "1952–60 Kenya Emergency",
+            "1960 Wind of Change Speech"
+          ],
+          "focusClue": "How did Ghana and Kenya win independence during Africa’s wind of change?",
+          "prose_hash": "aebafc745a",
+          "words": [
+            {
+              "term": "Ghana Freedom March 1957",
+              "clue": "Kwame Nkrumah won Ghanaian freedom in 1957, Mau Mau resistance raged in Kenya’s 1952–60 Emergency, and Harold Macmillan acknowledged Africa’s wind of change in 1960."
+            },
+            {
+              "term": "1952–60 Kenya Emergency",
+              "clue": "Kwame Nkrumah won Ghanaian freedom in 1957, Mau Mau resistance raged in Kenya’s 1952–60 Emergency, and Harold Macmillan acknowledged Africa’s wind of change in 1960."
+            },
+            {
+              "term": "1960 Wind of Change Speech",
+              "clue": "Kwame Nkrumah won Ghanaian freedom in 1957, Mau Mau resistance raged in Kenya’s 1952–60 Emergency, and Harold Macmillan acknowledged Africa’s wind of change in 1960."
+            }
+          ],
+          "heading": "How did Ghana and Kenya win independence during Africa’s wind of change?"
+        },
+        {
+          "step": 5,
+          "paraRef": "[6.5]",
+          "date": "1948–1965",
+          "title": "From Empire to Commonwealth & Britain",
+          "question": "How did decolonisation reshape the Commonwealth and Britain itself after 1948?",
+          "questionHeading": "How did decolonisation reshape the Commonwealth and Britain itself after 1948?",
+          "bullets": [
+            "Voluntary Commonwealth Equal States",
+            "1948 British Nationality Act",
+            "Empire Windrush at Tilbury"
+          ],
+          "focusClue": "How did decolonisation reshape the Commonwealth and Britain itself after 1948?",
+          "prose_hash": "2ec862e0d4",
+          "words": [
+            {
+              "term": "Voluntary Commonwealth Equal States",
+              "clue": "Nigeria, Jamaica, and colonies across the globe joined the voluntary Commonwealth while the 1948 British Nationality Act welcomed Windrush arrivals to Britain."
+            },
+            {
+              "term": "1948 British Nationality Act",
+              "clue": "Nigeria, Jamaica, and colonies across the globe joined the voluntary Commonwealth while the 1948 British Nationality Act welcomed Windrush arrivals to Britain."
+            },
+            {
+              "term": "Empire Windrush at Tilbury",
+              "clue": "Nigeria, Jamaica, and colonies across the globe joined the voluntary Commonwealth while the 1948 British Nationality Act welcomed Windrush arrivals to Britain."
+            }
+          ],
+          "heading": "How did decolonisation reshape the Commonwealth and Britain itself after 1948?"
+        }
+      ],
+      "causal_domino_spine": {
+        "title": "Decolonisation: India 1947 & Africa’s ‘Wind of Change’ (1930–1965)",
+        "subtitle": "Key Turning Points & Causal Dominoes (5-Stage Framework)",
+        "stages": [
+          {
+            "step": 1,
+            "date": "1930–1946",
+            "title": "Gandhi’s Salt March & Post-War Exhaustion",
+            "actor": "Mahatma Gandhi & Clement Attlee",
+            "tag": "🧂 MASS PROTEST",
+            "trigger": "Mahatma Gandhi defied the British salt tax at Dandi in 1930 while millions boycotted British cloth, and WWII left Clement Attlee’s 1945 government nearly bankrupt.",
+            "connective": "Convinced London that Britain could no longer afford or force its rule over an unwilling Indian subcontinent.",
+            "question": "How did Gandhi’s protests and war debt weaken British rule in India?",
+            "para_ref": "[6.1]",
+            "prose_hash": "b0c451405c"
+          },
+          {
+            "step": 2,
+            "date": "Aug 1947",
+            "title": "Indian Independence & Partition Tragedy",
+            "actor": "Mountbatten, Nehru & Jinnah",
+            "tag": "🚂 1947 PARTITION",
+            "trigger": "Lord Mountbatten rushed Britain’s exit to August 1947 and Cyril Radcliffe drew the border between India and Pakistan in five weeks without visiting the region.",
+            "connective": "Tore apart Punjab and Bengal overnight, uprooting fourteen million refugees and killing roughly one million people.",
+            "question": "Why did the rushed 1947 Partition of India cause massive refugee suffering?",
+            "para_ref": "[6.2]",
+            "prose_hash": "14fbee2579"
+          },
+          {
+            "step": 3,
+            "date": "1956",
+            "title": "The Suez Crisis & US Financial Veto",
+            "actor": "Nasser, Eden & Eisenhower",
+            "tag": "🚢 SUEZ CRISIS",
+            "trigger": "After Egypt’s President Nasser nationalised the Suez Canal, Eden secretly plotted with France and Israel to invade Port Said without US backing.",
+            "connective": "Eisenhower threatened to crash the British pound, forcing a humiliating retreat that exposed Britain’s lost superpower status.",
+            "question": "Why did President Eisenhower force Britain to retreat during the 1956 Suez Crisis?",
+            "para_ref": "[6.3]",
+            "prose_hash": "dc5a8471cc"
+          },
+          {
+            "step": 4,
+            "date": "1957–1963",
+            "title": "Ghana, Kenya & The ‘Wind of Change’",
+            "actor": "Nkrumah, Kenyatta & Macmillan",
+            "tag": "🌍 WIND OF CHANGE",
+            "trigger": "Kwame Nkrumah won Ghanaian freedom in 1957, Mau Mau resistance raged in Kenya’s 1952–60 Emergency, and Harold Macmillan acknowledged Africa’s wind of change in 1960.",
+            "connective": "Ended colonial coercion as Jomo Kenyatta led independent Kenya in 1963.",
+            "question": "How did Ghana and Kenya win independence during Africa’s wind of change?",
+            "para_ref": "[6.4]",
+            "prose_hash": "aebafc745a"
+          },
+          {
+            "step": 5,
+            "date": "1948–1965",
+            "title": "From Empire to Commonwealth & Britain",
+            "actor": "Commonwealth Nations & Windrush",
+            "tag": "🤝 COMMONWEALTH",
+            "trigger": "Nigeria, Jamaica, and colonies across the globe joined the voluntary Commonwealth while the 1948 British Nationality Act welcomed Windrush arrivals to Britain.",
+            "connective": "Transformed former imperial subjects into equal citizens whose work and culture built modern Britain.",
+            "question": "How did decolonisation reshape the Commonwealth and Britain itself after 1948?",
+            "para_ref": "[6.5]",
+            "prose_hash": "2ec862e0d4"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "stage": 1,
+          "stages": [
+            1
+          ],
+          "tier": "recall",
+          "question": "Where did Mahatma Gandhi bend down to scoop natural sea salt in April 1930?",
+          "options": [
+            "Dandi beach",
+            "Port Said",
+            "Cape Town",
+            "Tilbury Docks"
+          ],
+          "answer": "Dandi beach",
+          "explanation": "In April 1930, Mahatma Gandhi scooped sea salt along the coast of Dandi to defy the British salt monopoly.",
+          "q": "Where did Mahatma Gandhi bend down to scoop natural sea salt in April 1930?",
+          "a": "Dandi beach"
+        },
+        {
+          "stage": 1,
+          "stages": [
+            1
+          ],
+          "tier": "recall",
+          "question": "Roughly how many Indian troops fought for the British Crown during the Second World War?",
+          "options": [
+            "Over 2.5 million",
+            "Around 100,000",
+            "Fewer than 50,000",
+            "Exactly 500,000"
+          ],
+          "answer": "Over 2.5 million",
+          "explanation": "Over two and a half million Indian troops served the Crown in WWII, strengthening demands for self-rule in 1945.",
+          "q": "Roughly how many Indian troops fought for the British Crown during the Second World War?",
+          "a": "Over 2.5 million"
+        },
+        {
+          "stage": 1,
+          "stages": [
+            1
+          ],
+          "tier": "recall",
+          "question": "Which British Prime Minister formed a Labour government in 1945 facing severe war debt?",
+          "options": [
+            "Clement Attlee",
+            "Anthony Eden",
+            "Harold Macmillan",
+            "Lord Mountbatten"
+          ],
+          "answer": "Clement Attlee",
+          "explanation": "Prime Minister Clement Attlee took office in 1945 when Britain was nearly bankrupt and could no longer police an unwilling empire.",
+          "q": "Which British Prime Minister formed a Labour government in 1945 facing severe war debt?",
+          "a": "Clement Attlee"
+        },
+        {
+          "stage": 1,
+          "stages": [
+            1
+          ],
+          "tier": "schema",
+          "question": "How did Gandhi’s protests combine with WWII to accelerate Indian independence?",
+          "options": [
+            "Millions boycotted British cloth while Britain stood nearly bankrupt with no money left",
+            "Indian troops marched on London while British factories closed forever",
+            "Gandhi purchased the salt tax rights from Parliament in 1945",
+            "Britain handed India to the United States to pay off war loans"
+          ],
+          "answer": "Millions boycotted British cloth while Britain stood nearly bankrupt with no money left",
+          "explanation": "Gandhi’s non-violent boycotts mobilised millions alongside Congress, while post-war exhaustion left Britain unable to rule by force.",
+          "q": "How did Gandhi’s protests combine with WWII to accelerate Indian independence?",
+          "a": "Millions boycotted British cloth while Britain stood nearly bankrupt with no money left"
+        },
+        {
+          "stage": 2,
+          "stages": [
+            2
+          ],
+          "tier": "recall",
+          "question": "How quickly did British lawyer Cyril Radcliffe draw the 1947 Partition border?",
+          "options": [
+            "In five weeks",
+            "Over five years",
+            "In eighteen months",
+            "Over ten months"
+          ],
+          "answer": "In five weeks",
+          "explanation": "Cyril Radcliffe drew the border dividing India and Pakistan in just five weeks without ever having visited the region.",
+          "q": "How quickly did British lawyer Cyril Radcliffe draw the 1947 Partition border?",
+          "a": "In five weeks"
+        },
+        {
+          "stage": 2,
+          "stages": [
+            2
+          ],
+          "tier": "recall",
+          "question": "Who became leader of independent India in August 1947 while Muhammad Ali Jinnah founded Pakistan?",
+          "options": [
+            "Jawaharlal Nehru",
+            "Mahatma Gandhi",
+            "Kwame Nkrumah",
+            "Clement Attlee"
+          ],
+          "answer": "Jawaharlal Nehru",
+          "explanation": "At midnight in August 1947, Jawaharlal Nehru led independent India while Jinnah founded Pakistan.",
+          "q": "Who became leader of independent India in August 1947 while Muhammad Ali Jinnah founded Pakistan?",
+          "a": "Jawaharlal Nehru"
+        },
+        {
+          "stage": 2,
+          "stages": [
+            2
+          ],
+          "tier": "recall",
+          "question": "Approximately how many refugees were displaced by the 1947 Partition across Punjab and Bengal?",
+          "options": [
+            "Fourteen million",
+            "Two million",
+            "Half a million",
+            "Fifty thousand"
+          ],
+          "answer": "Fourteen million",
+          "explanation": "Around fourteen million Hindus, Sikhs, and Muslims fled across the new borders in 1947, and roughly one million died.",
+          "q": "Approximately how many refugees were displaced by the 1947 Partition across Punjab and Bengal?",
+          "a": "Fourteen million"
+        },
+        {
+          "stage": 2,
+          "stages": [
+            2
+          ],
+          "tier": "schema",
+          "question": "Why did Britain’s hurried exit in August 1947 end in mass bloodshed across Punjab and Bengal?",
+          "options": [
+            "Mountbatten moved independence ten months earlier and rushed borders tore shared villages apart",
+            "Indian railways stopped running before any border map had been drawn",
+            "British paratroopers invaded Delhi to reverse the Partition treaty",
+            "Nehru and Jinnah banned families from crossing provincial rivers"
+          ],
+          "answer": "Mountbatten moved independence ten months earlier and rushed borders tore shared villages apart",
+          "explanation": "Moving the exit ten months forward left only five weeks to draw borders, sparking catastrophic communal violence.",
+          "q": "Why did Britain’s hurried exit in August 1947 end in mass bloodshed across Punjab and Bengal?",
+          "a": "Mountbatten moved independence ten months earlier and rushed borders tore shared villages apart"
+        },
+        {
+          "stage": 3,
+          "stages": [
+            3
+          ],
+          "tier": "recall",
+          "question": "Which waterway did Egyptian President Gamal Abdel Nasser nationalise in July 1956?",
+          "options": [
+            "The Suez Canal",
+            "The River Nile",
+            "The Straits of Malacca",
+            "The Panama Canal"
+          ],
+          "answer": "The Suez Canal",
+          "explanation": "Nasser nationalised the British-controlled Suez Canal in July 1956 to help fund Egypt’s Aswan Dam.",
+          "q": "Which waterway did Egyptian President Gamal Abdel Nasser nationalise in July 1956?",
+          "a": "The Suez Canal"
+        },
+        {
+          "stage": 3,
+          "stages": [
+            3
+          ],
+          "tier": "recall",
+          "question": "Which two countries secretly plotted with British Prime Minister Anthony Eden to invade Egypt in 1956?",
+          "options": [
+            "France and Israel",
+            "The USA and Canada",
+            "India and Ghana",
+            "Belgium and Germany"
+          ],
+          "answer": "France and Israel",
+          "explanation": "Anthony Eden secretly conspired with France and Israel to seize the Suez Canal at Port Said in November 1956.",
+          "q": "Which two countries secretly plotted with British Prime Minister Anthony Eden to invade Egypt in 1956?",
+          "a": "France and Israel"
+        },
+        {
+          "stage": 3,
+          "stages": [
+            3
+          ],
+          "tier": "recall",
+          "question": "How did US President Dwight Eisenhower force Britain to abandon the Suez invasion?",
+          "options": [
+            "By threatening to block financial loans and crash the British pound",
+            "By sending American warships to bombard Port Said",
+            "By closing the Suez Canal to all European tankers",
+            "By expelling Britain from the Commonwealth of Nations"
+          ],
+          "answer": "By threatening to block financial loans and crash the British pound",
+          "explanation": "Washington refused to back the raid and Eisenhower threatened the pound, forcing Eden into a humiliating withdrawal.",
+          "q": "How did US President Dwight Eisenhower force Britain to abandon the Suez invasion?",
+          "a": "By threatening to block financial loans and crash the British pound"
+        },
+        {
+          "stage": 3,
+          "stages": [
+            3
+          ],
+          "tier": "schema",
+          "question": "Why was the 1956 Suez Crisis a decisive turning point for British imperial power?",
+          "options": [
+            "Eden ordered a swift retreat proving Britain could no longer rule by force alone",
+            "It allowed Anthony Eden to annex Egypt for another forty years",
+            "It restored full British control over the Indian subcontinent",
+            "It persuaded France to hand over its West African colonies to London"
+          ],
+          "answer": "Eden ordered a swift retreat proving Britain could no longer rule by force alone",
+          "explanation": "Britain’s forced retreat at Port Said demonstrated worldwide that its era of independent superpower intervention had ended.",
+          "q": "Why was the 1956 Suez Crisis a decisive turning point for British imperial power?",
+          "a": "Eden ordered a swift retreat proving Britain could no longer rule by force alone"
+        },
+        {
+          "stage": 4,
+          "stages": [
+            4
+          ],
+          "tier": "recall",
+          "question": "Which colony became independent Ghana under Kwame Nkrumah in March 1957?",
+          "options": [
+            "The Gold Coast",
+            "Kenya",
+            "Nigeria",
+            "Jamaica"
+          ],
+          "answer": "The Gold Coast",
+          "explanation": "In March 1957, Kwame Nkrumah led the Gold Coast to become independent Ghana, the first Black African colony to win self-rule.",
+          "q": "Which colony became independent Ghana under Kwame Nkrumah in March 1957?",
+          "a": "The Gold Coast"
+        },
+        {
+          "stage": 4,
+          "stages": [
+            4
+          ],
+          "tier": "recall",
+          "question": "Where did Prime Minister Harold Macmillan deliver his February 1960 “wind of change” speech?",
+          "options": [
+            "Cape Town",
+            "Accra",
+            "Nairobi",
+            "New Delhi"
+          ],
+          "answer": "Cape Town",
+          "explanation": "Harold Macmillan warned South African leaders in Cape Town in February 1960 that a wind of change was sweeping Africa.",
+          "q": "Where did Prime Minister Harold Macmillan deliver his February 1960 “wind of change” speech?",
+          "a": "Cape Town"
+        },
+        {
+          "stage": 4,
+          "stages": [
+            4
+          ],
+          "tier": "recall",
+          "question": "Who became Prime Minister of an independent Kenya in December 1963 after years of imprisonment?",
+          "options": [
+            "Jomo Kenyatta",
+            "Kwame Nkrumah",
+            "Clement Attlee",
+            "Gamal Abdel Nasser"
+          ],
+          "answer": "Jomo Kenyatta",
+          "explanation": "Former prisoner Jomo Kenyatta became Prime Minister of independent Kenya in December 1963 after the 1952–1960 Emergency.",
+          "q": "Who became Prime Minister of an independent Kenya in December 1963 after years of imprisonment?",
+          "a": "Jomo Kenyatta"
+        },
+        {
+          "stage": 4,
+          "stages": [
+            4
+          ],
+          "tier": "schema",
+          "question": "What did the 1952–1960 Kenya Emergency reveal about Britain’s retreat from Africa?",
+          "options": [
+            "British retreat turned harsh as troops jailed tens of thousands in Kenya",
+            "Britain handed power immediately to every colony without any violence or arrests",
+            "Mau Mau fighters only protested through peaceful boycotts of salt",
+            "Kenya remained a British crown colony until the late 1990s"
+          ],
+          "answer": "British retreat turned harsh as troops jailed tens of thousands in Kenya",
+          "explanation": "Alongside peaceful handovers like Ghana, colonial retreat in Kenya saw harsh counter-insurgency and tens of thousands detained.",
+          "q": "What did the 1952–1960 Kenya Emergency reveal about Britain’s retreat from Africa?",
+          "a": "British retreat turned harsh as troops jailed tens of thousands in Kenya"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "tier": "recall",
+          "question": "Which organisation did most former British colonies join as equal independent states?",
+          "options": [
+            "The Commonwealth of Nations",
+            "The Berlin Conference",
+            "The East India Company",
+            "The Navigation Acts"
+          ],
+          "answer": "The Commonwealth of Nations",
+          "explanation": "Newly independent nations such as Nigeria (1960) and Jamaica (1962) joined the voluntary Commonwealth of Nations as equal states.",
+          "q": "Which organisation did most former British colonies join as equal independent states?",
+          "a": "The Commonwealth of Nations"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "tier": "recall",
+          "question": "What right did the 1948 British Nationality Act grant to citizens across the empire?",
+          "options": [
+            "The right to live and work in Britain",
+            "Automatic seats in the House of Lords",
+            "Tax-free cotton exports to Lancashire",
+            "Free land grants in Australia"
+          ],
+          "answer": "The right to live and work in Britain",
+          "explanation": "The 1948 British Nationality Act recognised imperial citizens’ right to settle and work in Britain, starting with the Empire Windrush.",
+          "q": "What right did the 1948 British Nationality Act grant to citizens across the empire?",
+          "a": "The right to live and work in Britain"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "tier": "recall",
+          "question": "At which English port did passengers step off the Empire Windrush in June 1948?",
+          "options": [
+            "Tilbury Docks",
+            "Portsmouth Dockyard",
+            "Bristol Harbour",
+            "Liverpool Pier"
+          ],
+          "answer": "Tilbury Docks",
+          "explanation": "Passengers aboard the Empire Windrush arrived at Tilbury Docks in June 1948, helping rebuild post-war Britain.",
+          "q": "At which English port did passengers step off the Empire Windrush in June 1948?",
+          "a": "Tilbury Docks"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "tier": "schema",
+          "question": "How did decolonisation permanently transform Britain itself between 1948 and 1965?",
+          "options": [
+            "Imperial citizens came to live and work in Britain while London turned to Europe",
+            "Britain closed all ports to Commonwealth passengers after 1948",
+            "British towns returned exclusively to medieval wool farming",
+            "London banned all trade with former colonies in Asia and Africa"
+          ],
+          "answer": "Imperial citizens came to live and work in Britain while London turned to Europe",
+          "explanation": "As colonies won independence, Windrush migrants reshaped British society while Britain sought new European and American partnerships.",
+          "q": "How did decolonisation permanently transform Britain itself between 1948 and 1965?",
+          "a": "Imperial citizens came to live and work in Britain while London turned to Europe"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "Decolonisation",
+          "definition": "The post-1945 dismantling of European empires as colonies across Asia and Africa won political independence.",
+          "syllables": "De-col-o-ni-sa-tion",
+          "phonetic": "decolonisation",
+          "tier": "3"
+        },
+        {
+          "term": "Partition",
+          "definition": "The August 1947 division of British India into independent India and Pakistan, triggering mass displacement.",
+          "syllables": "Par-ti-tion",
+          "phonetic": "partition",
+          "tier": "3"
+        },
+        {
+          "term": "Non-Violent Protest",
+          "definition": "Mass peaceful resistance—such as boycotts, marches, and strikes—used by Gandhi to undermine British authority.",
+          "syllables": "Non-Vi-o-lent Pro-test",
+          "phonetic": "non-violent protest",
+          "tier": "2"
+        },
+        {
+          "term": "Suez Crisis",
+          "definition": "The 1956 conflict following Egypt’s takeover of the Suez Canal that forced Britain to withdraw under US pressure.",
+          "syllables": "Su-ez Cri-sis",
+          "phonetic": "suez crisis",
+          "tier": "3"
+        },
+        {
+          "term": "Wind of Change",
+          "definition": "Harold Macmillan’s 1960 warning that rising African nationalism made continued European colonial rule impossible.",
+          "syllables": "Wind of Change",
+          "phonetic": "wind of change",
+          "tier": "2"
+        },
+        {
+          "term": "Commonwealth",
+          "definition": "A voluntary association of equal independent states, mostly former British colonies, formed as empire ended.",
+          "syllables": "Com-mon-wealth",
+          "phonetic": "commonwealth",
+          "tier": "3"
+        }
+      ],
+      "vocab_cloze_text": "After 1945, Britain entered a rapid wave of [Decolonisation] across Asia and Africa. In India, years of [Non-Violent Protest] led by Mahatma Gandhi and post-war debt ended in independence and the bloody 1947 [Partition] of Punjab and Bengal. Nine years later, the 1956 [Suez Crisis] proved Britain could not act without American support, prompting Harold Macmillan to recognise Africa’s [Wind of Change] as former colonies joined the voluntary [Commonwealth].",
+      "pair_share": {
+        "prompt": "Discuss with your partner: What pushed Britain out of its empire faster after 1945 — resistance inside the colonies or economic weakness at home?",
+        "think": "Spend 1 minute comparing Gandhi’s Salt March and Nkrumah’s campaigns ([6.1, 6.4]) against WWII debt and US pressure at Suez ([6.1, 6.3]).",
+        "pair": "Test which cause triggered decolonisation first and which made holding colonies impossible.",
+        "share": "Share your pair’s sharpest argument with the class."
+      },
+      "sources": [
+        {
+          "id": "sbe_l6_src_a",
+          "letter": "A",
+          "type": "written",
+          "title": "Source A (Independence Speech): Jawaharlal Nehru, “Tryst with Destiny” (14–15 August 1947)",
+          "context": "Broadcast to India’s Constituent Assembly in New Delhi at midnight on 14–15 August 1947 as British Crown rule formally ended.",
+          "text": "“Long years ago we made a tryst with destiny, and now the time comes when we shall redeem our pledge, not wholly or in full measure, but very substantially. At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom. A moment comes, which comes but rarely in history, when we step out from the old to the new, when an age ends, and when the soul of a nation, long suppressed, finds utterance.”",
+          "caption": "Source A: Prime Minister Jawaharlal Nehru addressing India’s Constituent Assembly at midnight, 14–15 August 1947.",
+          "question": "What does Nehru’s phrase “when the soul of a nation, long suppressed, finds utterance” suggest about how Indian leaders viewed British rule?",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "model_answer": "Nehru presents British rule as a long period of silencing India’s true voice, framing independence not as a British gift but as a hard-won historic awakening.",
+          "citation": "Jawaharlal Nehru, Constituent Assembly of India, New Delhi, 14–15 August 1947.",
+          "provenance": "Speech delivered by Prime Minister Jawaharlal Nehru at midnight in New Delhi, 14–15 August 1947.",
+          "source_context": "Broadcast to India’s Constituent Assembly in New Delhi at midnight on 14–15 August 1947 as British Crown rule formally ended.",
+          "teacher_notes": {
+            "source_context": "Broadcast to India’s Constituent Assembly in New Delhi at midnight on 14–15 August 1947 as British Crown rule formally ended. **Class Discussion:** Why was Nehru’s triumphant tone in Delhi bittersweet across Punjab and Bengal at the exact same moment?",
+            "hinge_question": "Why was Nehru’s triumphant tone in Delhi bittersweet across Punjab and Bengal at the exact same moment?"
+          },
+          "src": "",
+          "image": "",
+          "studio_audio": "/audio/sources/second_british_empire/lesson_6_sA.mp3",
+          "studio_voice_label": "Jawaharlal Nehru"
+        },
+        {
+          "id": "sbe_l6_src_b",
+          "letter": "B",
+          "type": "visual",
+          "title": "Source B (Aerial Photograph): Burning Oil Tanks at Port Said During the Suez Invasion (November 1956)",
+          "context": "Taken by a Royal Navy Fleet Air Arm aircraft on 5 November 1956 as British and French forces attacked Port Said after President Nasser nationalised the Suez Canal.",
+          "image": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+          "src": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+          "image_alt": "Royal Navy aerial photograph showing thick black smoke billowing across Port Said harbour and warships offshore during the November 1956 Suez invasion",
+          "caption": "Source B: Royal Navy Fleet Air Arm aerial photograph of burning oil depots at Port Said, Egypt, 5 November 1956 (IWM MH 23509, Crown Copyright Expired).",
+          "question": "Why did this military operation at Port Said end in a political defeat for Britain rather than restoring imperial control?",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "model_answer": "Although British and French forces bombarded Port Said, US President Eisenhower threatened to block loans and crash the pound, forcing Britain to retreat in humiliation.",
+          "citation": "Imperial War Museums, IWM MH 23509 (5 November 1956, Public Domain).",
+          "provenance": "Official Royal Navy Fleet Air Arm aerial photograph taken over Port Said, 5 November 1956.",
+          "source_context": "Taken by a Royal Navy Fleet Air Arm aircraft on 5 November 1956 as British and French forces attacked Port Said after President Nasser nationalised the Suez Canal.",
+          "teacher_notes": {
+            "source_context": "Taken by a Royal Navy Fleet Air Arm aircraft on 5 November 1956 as British and French forces attacked Port Said after President Nasser nationalised the Suez Canal. **Class Discussion:** How does this photo show the difference between tactical military firepower and real superpower strength in 1956?",
+            "hinge_question": "How does this photo show the difference between tactical military firepower and real superpower strength in 1956?"
+          }
+        },
+        {
+          "id": "sbe_l6_src_c",
+          "letter": "C",
+          "type": "written",
+          "title": "Source C (Independence Speech): Kwame Nkrumah at the Old Polo Ground, Accra (6 March 1957)",
+          "context": "Delivered in Accra moments after midnight on 6 March 1957 as the British Gold Coast became the independent Republic of Ghana.",
+          "text": "“At long last, the battle has ended! And thus, Ghana, your beloved country is free forever! ... We are going to demonstrate to the world, to the other nations, that we are prepared to lay our own foundation. Our own African personality. From now on, today, we must change our attitudes, our minds. We must realise that from now on we are no more a colonial, but a free and independent people.”",
+          "caption": "Source C: Prime Minister Kwame Nkrumah addressing crowds in Accra on Ghana’s Independence Day, 6 March 1957.",
+          "question": "Why did Nkrumah insist that winning independence meant changing “our attitudes, our minds” as well as flags?",
+          "question_badge": "Author's Purpose",
+          "question_type": "Author's Purpose",
+          "model_answer": "Nkrumah wanted Ghanaians to reject decades of colonial rule that treated Africans as subjects, inspiring confidence to build self-governing African nations across the continent.",
+          "citation": "Kwame Nkrumah, Old Polo Ground, Accra, 6 March 1957.",
+          "provenance": "Speech by Prime Minister Kwame Nkrumah in Accra on 6 March 1957.",
+          "source_context": "Delivered in Accra moments after midnight on 6 March 1957 as the British Gold Coast became the independent Republic of Ghana.",
+          "teacher_notes": {
+            "source_context": "Delivered in Accra moments after midnight on 6 March 1957 as the British Gold Coast became the independent Republic of Ghana. **Class Discussion:** Why did Ghana’s peaceful independence in 1957 alarm colonial governments elsewhere in Africa?",
+            "hinge_question": "Why did Ghana’s peaceful independence in 1957 alarm colonial governments elsewhere in Africa?"
+          },
+          "src": "",
+          "image": "",
+          "studio_audio": "/audio/sources/second_british_empire/lesson_6_sC.mp3",
+          "studio_voice_label": "Kwame Nkrumah at the Old Polo Gr…"
+        },
+        {
+          "id": "sbe_l6_src_d",
+          "letter": "D",
+          "type": "visual",
+          "title": "Source D (Archival Photograph): Jomo Kenyatta of Kenya (c. 1966)",
+          "context": "Jomo Kenyatta campaigned for Kenyan land rights from the 1920s, was jailed for nearly nine years during the 1952–1960 Mau Mau Emergency, and led Kenya to independence in December 1963.",
+          "image": "/images/aqa_migration_empires/l13_s3_jomo_kenyatta_kenya.jpg",
+          "src": "/images/aqa_migration_empires/l13_s3_jomo_kenyatta_kenya.jpg",
+          "image_alt": "Archival black-and-white photograph of Kenyan leader Jomo Kenyatta wearing a dark suit and striped tie",
+          "caption": "Source D: Jomo Kenyatta, imprisoned by British authorities during the 1952–1960 Kenya Emergency before becoming independent Kenya’s first Prime Minister in 1963.",
+          "question": "How does Kenyatta’s journey from colonial prisoner to Prime Minister challenge claims that Britain calmly planned African independence?",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "model_answer": "British authorities locked Kenyatta away for years and detained tens of thousands during the Mau Mau Emergency, proving London only agreed to Kenyan self-rule after bitter resistance made empire unworkable.",
+          "citation": "Nationaal Archief / Anefo Historical Photograph Collection (Public Domain).",
+          "provenance": "Archival press photograph of President Jomo Kenyatta of Kenya.",
+          "source_context": "Jomo Kenyatta campaigned for Kenyan land rights from the 1920s, was jailed for nearly nine years during the 1952–1960 Mau Mau Emergency, and led Kenya to independence in December 1963.",
+          "teacher_notes": {
+            "source_context": "Jomo Kenyatta campaigned for Kenyan land rights from the 1920s, was jailed for nearly nine years during the 1952–1960 Mau Mau Emergency, and led Kenya to independence in December 1963. **Class Discussion:** Why did decolonisation look much more violent in settler colonies like Kenya than in Ghana?",
+            "hinge_question": "Why did decolonisation look much more violent in settler colonies like Kenya than in Ghana?"
+          }
+        },
+        {
+          "id": "sbe_l6_src_e",
+          "letter": "E",
+          "type": "written",
+          "title": "Source E (Parliamentary Speech): Harold Macmillan, “The Wind of Change” (3 February 1960)",
+          "context": "Delivered by Conservative Prime Minister Harold Macmillan to the white-only South African Parliament in Cape Town in February 1960.",
+          "text": "“The wind of change is blowing through this continent, and whether we like it or not, this growth of national consciousness is a political fact. We must all accept it as a fact, and our national policies must take account of it.”",
+          "caption": "Source E: Prime Minister Harold Macmillan addressing the South African Parliament in Cape Town, 3 February 1960.",
+          "question": "Compare Source E with Source C: how does Macmillan’s tone differ from Nkrumah’s triumph three years earlier?",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "model_answer": "Whereas Nkrumah celebrates freedom won from below, Macmillan speaks cautiously to white rulers, treating African independence as an unavoidable “political fact” Britain must accept rather than an enthusiastic ideal.",
+          "citation": "Harold Macmillan, Address to the Parliament of South Africa, Cape Town, 3 February 1960.",
+          "provenance": "Speech by UK Prime Minister Harold Macmillan in Cape Town, 3 February 1960.",
+          "source_context": "Delivered by Conservative Prime Minister Harold Macmillan to the white-only South African Parliament in Cape Town in February 1960.",
+          "teacher_notes": {
+            "source_context": "Delivered by Conservative Prime Minister Harold Macmillan to the white-only South African Parliament in Cape Town in February 1960. **Class Discussion:** Why did Macmillan deliver this warning in Cape Town rather than London?",
+            "hinge_question": "Why did Macmillan deliver this warning in Cape Town rather than London?"
+          },
+          "src": "",
+          "image": "",
+          "studio_audio": "/audio/sources/second_british_empire/lesson_6_sE.mp3",
+          "studio_voice_label": "Harold Macmillan"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "sbe_l6_explain_why_decolonisation",
+          "type": "extended_writing",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
+          "question": "Explain why Britain’s empire in Asia and Africa ended so rapidly between 1947 and 1965.",
+          "stimulus": [
+            "Mass anti-colonial protest from Gandhi’s Salt March to Nkrumah in Ghana and resistance in Kenya",
+            "Britain’s 1945 war debt, Clement Attlee’s Labour government, and US pressure during the 1956 Suez Crisis"
+          ],
+          "hints": [
+            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
+            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
+            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+          ],
+          "scaffolding": {
+            "structure_strip": [
+              {
+                "col": "Paragraph 1: Anti-Colonial Protest & Resistance",
+                "prompt": "Explain how Mahatma Gandhi’s 1930 Salt March, Kwame Nkrumah in Ghana (1957), and resistance in Kenya made colonial rule impossible to hold [6.1, 6.4]."
+              },
+              {
+                "col": "Paragraph 2: Post-War Debt & The 1956 Suez Crisis",
+                "prompt": "Explain how WWII bankruptcy under Clement Attlee (1945–47) and President Eisenhower’s threat at Suez (1956) forced Britain’s rapid retreat [6.1, 6.3, 6.4]."
+              }
+            ],
+            "sentence_starters": [
+              "One major reason Britain’s empire ended so rapidly was mass anti-colonial resistance because...",
+              "For example, ...",
+              "A second crucial factor was Britain’s post-war economic weakness and the 1956 Suez Crisis because...",
+              "This meant that Britain had to dismantle its empire rapidly by 1965."
+            ],
+            "connective_bank": [
+              "Consequently...",
+              "Furthermore...",
+              "Ultimately..."
+            ],
+            "word_bank": [
+              "Mahatma Gandhi",
+              "1947 Partition",
+              "Clement Attlee",
+              "Suez Crisis",
+              "Eisenhower",
+              "Kwame Nkrumah",
+              "Ghana 1957",
+              "Wind of Change",
+              "Kenya Emergency",
+              "Commonwealth"
+            ]
+          },
+          "model_answer": "One reason Britain’s empire ended so rapidly between 1947 and 1965 was mass anti-colonial resistance that destroyed colonial consent. In India, Mahatma Gandhi’s 1930 Salt March and cloth boycotts united millions alongside Congress, while over 2.5 million Indian troops served in WWII. Across Africa, Kwame Nkrumah led Ghana to freedom in March 1957, and fierce Kenyan resistance forced negotiations with Jomo Kenyatta by 1963. This meant Britain could no longer hold colonies cheaply or peacefully.\n\nA second factor was Britain’s post-war bankruptcy and the 1956 Suez Crisis. Nearly bankrupt in 1945, Clement Attlee rushed Britain’s 1947 exit from India amid Partition violence. Later, when Nasser seized the Suez Canal in 1956, US President Eisenhower threatened to crash the British pound, forcing Eden to retreat. Consequently, Harold Macmillan acknowledged Africa’s “wind of change” in 1960 as colonies joined the voluntary Commonwealth.",
+          "model_tiers": {
+            "tier_building": {
+              "title": "Building",
+              "level": "Partial Understanding",
+              "text": "Britain’s empire ended quickly after 1945 because people in India and Africa protested for independence. Mahatma Gandhi led the Salt March in 1930, and India won freedom in 1947 alongside Pakistan.\n\nBritain was also nearly bankrupt after the Second World War. In 1956, the United States forced Britain to retreat from the Suez Canal crisis, showing it could no longer rule colonies by force.",
+              "verdict": "Identifies anti-colonial protest and post-war economic weakness simply with accurate dates, though detail on Ghana, Kenya, and causal links is brief."
+            },
+            "tier_developing": {
+              "title": "Developing",
+              "level": "Clear Understanding",
+              "text": "One reason the empire ended rapidly was determined resistance from colonised peoples. Gandhi’s 1930 Salt March and cloth boycotts united millions across India, while Kwame Nkrumah led Ghana to independence in 1957 and resistance during the 1952–1960 Kenya Emergency pressured Britain to negotiate with Jomo Kenyatta.\n\nAnother reason was Britain’s war debt and the 1956 Suez Crisis. Nearly bankrupt in 1945, Clement Attlee left India in August 1947. When Anthony Eden invaded Egypt in 1956, President Eisenhower threatened the pound, forcing a retreat that led to Macmillan’s 1960 “Wind of Change” speech.",
+              "verdict": "Explains both anti-colonial pressure and British economic/diplomatic limits with accurate Year 8 evidence across India, Suez, Ghana, and Kenya."
+            },
+            "tier_top": {
+              "title": "Top Model ★",
+              "level": "Full Understanding",
+              "text": "One reason Britain’s empire ended so rapidly between 1947 and 1965 was mass anti-colonial resistance that destroyed colonial consent. In India, Mahatma Gandhi’s 1930 Salt March and cloth boycotts united millions alongside Congress, while over 2.5 million Indian troops served in WWII. Across Africa, Kwame Nkrumah led Ghana to freedom in March 1957, and fierce Kenyan resistance forced negotiations with Jomo Kenyatta by 1963. This meant Britain could no longer hold colonies cheaply or peacefully.\n\nA second factor was Britain’s post-war bankruptcy and the 1956 Suez Crisis. Nearly bankrupt in 1945, Clement Attlee rushed Britain’s 1947 exit from India amid Partition violence. Later, when Nasser seized the Suez Canal in 1956, US President Eisenhower threatened to crash the British pound, forcing Eden to retreat. Consequently, Harold Macmillan acknowledged Africa’s “wind of change” in 1960 as colonies joined the voluntary Commonwealth.",
+              "verdict": "Develops two tight PEEL paragraphs connecting Gandhi, Nkrumah, and Kenyatta with Attlee’s 1945 debt and US financial pressure at Suez."
+            }
+          },
+          "topic": "Decolonisation (1947–1965)",
+          "inWorkbook": false
+        }
+      ],
+      "workbook_recto": {
+        "archetype": "custom_decolonisation_matrix",
+        "kicker": "Deep Thinking Task &bull; Decolonisation (1930–1965)",
+        "title": "Why Did Britain’s Empire Collapse Within Twenty Years of 1945?",
+        "question": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
+        "cornellBridge": "Keep Page 14 open beside this task.",
+        "step1Heading": "Step 1 • Compare Three Forces Driving Decolonisation ([6.1–6.4])",
+        "rows": [
+          {
+            "label": "Anti-Colonial Protest",
+            "prompt": "Compare campaigns across India & Africa in [6.1] & [6.4]",
+            "starter": ""
+          },
+          {
+            "label": "WWII Debt & Attlee",
+            "prompt": "Trace wartime cost & withdrawal decisions in [6.1–6.2]",
+            "starter": ""
+          },
+          {
+            "label": "Suez Crisis (1956)",
+            "prompt": "Explain the crisis turning point & US intervention in [6.3]",
+            "starter": ""
+          }
+        ],
+        "step2Heading": "Step 2 • Paired Voices Audit: Nkrumah (1957) vs Macmillan (1960)",
+        "extracts": [
+          {
+            "label": "Voice A • Kwame Nkrumah, Accra (6 March 1957)",
+            "quote": "“At long last, the battle has ended! ... From now on we are no more a colonial, but a free and independent people.”",
+            "prompt": "What does Nkrumah treat as the true force that ended colonial rule?"
+          },
+          {
+            "label": "Voice B • Harold Macmillan, Cape Town (3 February 1960)",
+            "quote": "“The wind of change is blowing through this continent, and whether we like it or not, this growth of national consciousness is a political fact.”",
+            "prompt": "How does Macmillan’s phrase “whether we like it or not” reveal London’s real motive?"
+          }
+        ],
+        "bottomSource": {
+          "heading": "Step 3 • Visual Source Focus: Port Said, November 1956",
+          "accessNote": "Inspect on Class Whiteboard or scan at home",
+          "sourceLetter": "B",
+          "qrLabel": "Source B QR",
+          "image": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+          "imageAlt": "Royal Navy aerial view of smoke rising over Port Said oil depots, November 1956",
+          "caption": "Port Said Oil Depots (5 Nov 1956, IWM MH 23509)",
+          "imageWidthMm": 44,
+          "imageMaxHeightMm": 28,
+          "extract": "Compare this 5 Nov 1956 Royal Navy photograph with Britain’s crisis response in [6.3] and imperial shifts across [6.4–6.5].",
+          "attribution": "Royal Navy Photograph, Port Said (Nov 1956, IWM MH 23509) • Source B",
+          "prompt": "How did the 1956 Suez Crisis transform Britain’s position in Africa and the Commonwealth ([6.3–6.5])?",
+          "lines": 2
+        }
+      },
+      "teacher_notes": {
+        "primer": "Enquiry 6 extends the Second British Empire arc beyond 1914 through the post-1945 collapse of British imperial power across South Asia and Africa. Pupils weigh anti-colonial leadership (Gandhi, Nehru, Jinnah, Nkrumah, Kenyatta) alongside Britain’s post-war exhaustion, the human tragedy of the 1947 Partition, the 1956 Suez turning point, and the arrival of Commonwealth citizens aboard the Empire Windrush in 1948.",
+        "curriculum_link": "Bridges Year 8 Empire studies directly into Year 9 Modern Britain (post_war_britain Windrush) and GCSE Migration, Empires and the People.",
+        "hinge_question": "Was decolonisation after 1945 mainly forced by resistance inside the colonies or by Britain’s economic weakness and the 1956 Suez humiliation?",
+        "hinge_guidance": "Strong answers connect both: Gandhi’s mass movements and African nationalism destroyed consent and raised policing costs just as WWII bankruptcy and US pressure at Suez removed Britain’s ability to coerce.",
+        "misconceptions": "Pupils often assume decolonisation was an entirely peaceful, pre-planned British handover. Emphasise both the rushed 1947 Partition (~14 million displaced, ~1 million killed) and the violent 1952–1960 Kenya Emergency.",
+        "send_adaptation": "Pre-highlight the three causal pillars (Protest, Debt, Suez) on Workbook p. 14 before completing the Matrix on p. 15.",
+        "stretch_challenge": "Compare Nehru’s 1947 speech with Nkrumah’s 1957 Accra address to evaluate how Asian decolonisation accelerated African liberation.",
+        "safeguarding_impartiality": "Teach Partition violence and the Kenya Emergency with factual dignity; avoid graphic descriptions while acknowledging the human cost across all communities.",
+        "objectives": [
+          {
+            "objective": "Explain why Britain withdrew from India in August 1947 and why Partition proved catastrophic.",
+            "primer": "Connect Gandhi’s 1930 Salt March and WWII exhaustion to Mountbatten’s accelerated timetable and Radcliffe’s five-week border.",
+            "question": "Why did drawing the border between India and Pakistan in five weeks trigger such widespread tragedy?"
+          },
+          {
+            "objective": "Analyse why the 1956 Suez Crisis shattered Britain’s illusion of independent superpower status.",
+            "primer": "Contrast Eden’s tactical seizure of Port Said with Eisenhower’s financial threat against sterling.",
+            "question": "Why could Britain no longer maintain an empire once the USA refused to back the 1956 Suez raid?"
+          },
+          {
+            "objective": "Evaluate how Ghana (1957), Kenya (1963), and the 1948 Nationality Act transformed empire into the modern Commonwealth and Britain.",
+            "primer": "Pair Kwame Nkrumah’s 1957 triumph and Kenyan resistance with Harold Macmillan’s 1960 Cape Town warning and the Windrush arrival.",
+            "question": "How did the end of empire reshape Britain’s own cities and society after 1948?"
+          }
+        ],
+        "delivery_plan": {
+          "format": "2-Lesson Sequence (50 mins each)",
+          "lesson_1": {
+            "title": "Lesson 1: India 1947, Partition & The Suez Shock (Stages 1–3 • p. 14) (50 mins)",
+            "focus": "Gandhi’s Salt March, 1947 Partition & 1956 Suez Crisis • Lesson Notes (p. 14)",
+            "phases": [
+              {
+                "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
+                "time": "8m",
+                "label": "Spaced Retrieval Starter",
+                "instruction": "Complete the Do Now retrieving Enquiry 5 (1851 Great Exhibition, 25,000 rail miles, 1876–78 Famines, Naoroji’s Drain of Wealth, and Swadeshi boycotts).",
+                "activity": "Complete the Do Now retrieving Enquiry 5 (1851 Great Exhibition, 25,000 rail miles, 1876–78 Famines, Naoroji’s Drain of Wealth, and Swadeshi boycotts)."
+              },
+              {
+                "phase": "Phase 2: Shared Reading & Lesson Notes (p. 14) (20 mins)",
+                "time": "20m",
+                "label": "Shared Reading & Notes (p. 14)",
+                "instruction": "Read Stages 1–3 ([6.1–6.3]) aloud or with Studio audio and record concise bullet notes plus 35mm recall cues on Workbook p. 14.",
+                "activity": "Read Stages 1–3 ([6.1–6.3]) aloud or with Studio audio and record concise bullet notes plus 35mm recall cues on Workbook p. 14."
+              },
+              {
+                "phase": "Phase 3: Primary Source Investigation (Sources A–B) (14 mins)",
+                "time": "14m",
+                "label": "Sources A–B Investigation",
+                "instruction": "Examine Source A (Nehru’s 1947 speech) alongside Source B (RAF Port Said 1956 aerial photo), testing freedom from below against superpower limits.",
+                "activity": "Examine Source A (Nehru’s 1947 speech) alongside Source B (RAF Port Said 1956 aerial photo), testing freedom from below against superpower limits."
+              },
+              {
+                "phase": "Phase 4: Class Discussion Check (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion Check",
+                "instruction": "Run a whole-class check: \"Why did Britain leave India in ten months less than planned, yet gamble on invading Egypt nine years later?\"",
+                "activity": "Run a whole-class check: \"Why did Britain leave India in ten months less than planned, yet gamble on invading Egypt nine years later?\""
+              }
+            ]
+          },
+          "lesson_2": {
+            "title": "Lesson 2: Ghana, Kenya, Commonwealth & Decolonisation Matrix (p. 15) (50 mins)",
+            "focus": "Stages 4–5 ([6.4–6.5]), Decolonisation Matrix & Paired Voices Audit (p. 15)",
+            "phases": [
+              {
+                "phase": "Phase 1: Cue-Margin Recall & Vocab Check (8 mins)",
+                "time": "8m",
+                "label": "Recall & Vocab Check",
+                "instruction": "Cover the notes column on Workbook p. 14 and test Stages 1–3 from cue words plus Decolonisation, Partition, and Suez Crisis.",
+                "activity": "Cover the notes column on Workbook p. 14 and test Stages 1–3 from cue words plus Decolonisation, Partition, and Suez Crisis."
+              },
+              {
+                "phase": "Phase 2: Shared Reading Stages 4–5 (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Notes",
+                "instruction": "Read Stages 4–5 ([6.4–6.5]) covering Ghana 1957, the Kenya Emergency, Macmillan’s 1960 speech, the Commonwealth, and Windrush.",
+                "activity": "Read Stages 4–5 ([6.4–6.5]) covering Ghana 1957, the Kenya Emergency, Macmillan’s 1960 speech, the Commonwealth, and Windrush."
+              },
+              {
+                "phase": "Phase 3: Decolonisation Matrix & Voices Audit (p. 15) (20 mins)",
+                "time": "20m",
+                "label": "Workbook p. 15 Task",
+                "instruction": "Complete the 3-Force Matrix and Nkrumah vs Macmillan Voices Audit on Workbook p. 15 alongside Sources C–E.",
+                "activity": "Complete the 3-Force Matrix and Nkrumah vs Macmillan Voices Audit on Workbook p. 15 alongside Sources C–E."
+              },
+              {
+                "phase": "Phase 4: Class Discussion & Write-Up Launch (8 mins)",
+                "time": "8m",
+                "label": "Class Discussion & Synthesis",
+                "instruction": "Close with Class Discussion on the Ripple Visual Organiser and introduce the Shared Extended Write-Up Spread (pp. 16–17).",
+                "activity": "Close with Class Discussion on the Ripple Visual Organiser and introduce the Shared Extended Write-Up Spread (pp. 16–17)."
+              }
+            ]
+          }
+        }
+      },
+      "visual_story_sheet": {
+        "num": "06",
+        "slug": "second_empire_l06_visual_story_sheet",
+        "ktBadge": "Year 8 • Enquiry 6",
+        "datesBadge": "1930–1965",
+        "topicLabel": "India 1947, Suez 1956 & Africa’s Wind of Change",
+        "title": "Why Did the British Empire Collapse So Rapidly Across Asia and Africa After 1945?",
+        "spokenTitle": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
+        "thumbUrl": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+        "provenanceNote": "Verified archival photographs from the Imperial War Museums, Anefo National Archives, and Wikimedia Public Domain collections.",
+        "bridges": [
+          "Salt March & debt →",
+          "1947 rushed Partition →",
+          "Suez pound threat →",
+          "Ghana & Wind of Change →",
+          "Empire becomes Commonwealth"
+        ],
+        "cards": [
+          {
+            "badge": "Stage 1",
+            "heading": "Salt March & War Debt",
+            "date": "1930–1946",
+            "img": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+            "mode": "caviglioli_svg",
+            "stat": "2.5m Indian Troops & 1945 Bankruptcy",
+            "html": "Gandhi’s <strong>1930 Salt March</strong> broke colonial consent, while <strong>WWII debt</strong> left Clement Attlee’s 1945 government unable to police India.",
+            "spoken": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945? Gandhi’s 1930 Salt March broke colonial consent, while WWII debt left Clement Attlee’s 1945 government unable to police India.",
+            "paired_prose_hash": "b0c451405c",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1930–1946 • MASS PROTEST & DEBT",
+              "steps": [
+                {
+                  "label": "1930 Dandi",
+                  "sub1": "Gandhi breaks",
+                  "sub2": "salt tax rule",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "2.5m Troops",
+                  "sub1": "India fights",
+                  "sub2": "in World War II",
+                  "fill": "#eff6ff",
+                  "stroke": "#2563eb"
+                },
+                {
+                  "label": "1945 Debt",
+                  "sub1": "Attlee has no",
+                  "sub2": "funds to rule",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                }
+              ]
+            }
+          },
+          {
+            "badge": "Stage 2",
+            "heading": "1947 Partition Tragedy",
+            "date": "Aug 1947",
+            "img": "/images/aqa_migration_empires/l13_s5_indian_partition_1947.jpg",
+            "mode": "caviglioli_svg",
+            "stat": "14m Refugees & Five-Week Border",
+            "html": "Mountbatten rushed independence to <strong>August 1947</strong>; Radcliffe’s five-week border between India and Pakistan uprooted <strong>14 million refugees</strong>.",
+            "spoken": "Mountbatten rushed independence to August 1947; Radcliffe’s five-week border between India and Pakistan uprooted 14 million refugees.",
+            "paired_prose_hash": "14fbee2579",
+            "svgConfig": {
+              "type": "balance",
+              "leftHeader": "FREEDOM AT MIDNIGHT",
+              "leftItems": [
+                {
+                  "title": "Nehru & Jinnah",
+                  "sub": "India & Pakistan born"
+                },
+                {
+                  "title": "10 Months Early",
+                  "sub": "Mountbatten exit"
+                }
+              ],
+              "rightHeader": "PARTITION TOLL",
+              "rightItems": [
+                {
+                  "title": "5-Week Border",
+                  "sub": "Drawn by Radcliffe"
+                },
+                {
+                  "title": "14m Refugees",
+                  "sub": "Roughly 1m killed"
+                }
+              ]
+            }
+          },
+          {
+            "badge": "Stage 3",
+            "heading": "Suez Crisis Humiliation",
+            "date": "Nov 1956",
+            "img": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+            "mode": "caviglioli_svg",
+            "stat": "US Financial Veto Stops Port Said Raid",
+            "html": "Nasser nationalised the <strong>Suez Canal</strong>; President Eisenhower threatened to crash the <strong>pound</strong>, forcing Britain’s retreat from Port Said.",
+            "spoken": "Nasser nationalised the Suez Canal; President Eisenhower threatened to crash the pound, forcing Britain’s retreat from Port Said.",
+            "paired_prose_hash": "dc5a8471cc",
+            "svgConfig": {
+              "type": "flow",
+              "kicker": "1956 • SUEZ CRISIS TURNING POINT",
+              "steps": [
+                {
+                  "label": "July 1956",
+                  "sub1": "Nasser seizes",
+                  "sub2": "Suez Canal",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Port Said",
+                  "sub1": "Eden plots raid",
+                  "sub2": "with France/Israel",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "US Veto",
+                  "sub1": "Pound threatened",
+                  "sub2": "Britain retreats",
+                  "fill": "#eff6ff",
+                  "stroke": "#1e40af"
+                }
+              ]
+            }
+          },
+          {
+            "badge": "Stage 4",
+            "heading": "Ghana, Kenya & Wind of Change",
+            "date": "1957–1963",
+            "img": "/images/aqa_migration_empires/l15_b5_commonwealth_marlborough_house.jpg",
+            "mode": "caviglioli_svg",
+            "stat": "Ghana 1957 & Kenya 1963 Freedom",
+            "html": "<strong>Kwame Nkrumah</strong> freed Ghana in 1957, Macmillan warned of a <strong>wind of change</strong> in 1960, and Jomo Kenyatta led Kenya by 1963.",
+            "spoken": "Kwame Nkrumah freed Ghana in 1957, Macmillan warned of a wind of change in 1960, and Jomo Kenyatta led Kenya by 1963.",
+            "paired_prose_hash": "aebafc745a",
+            "svgConfig": {
+              "type": "pact",
+              "leftTitle": "Ghana (1957)",
+              "leftRole": "Kwame Nkrumah",
+              "leftNeed": "Gold Coast self-rule",
+              "leftGive": "1st Black African freedom",
+              "rightTitle": "Kenya (1963)",
+              "rightRole": "Jomo Kenyatta",
+              "rightNeed": "1952–60 Emergency",
+              "rightGive": "Independence won",
+              "centerLabel": "1960",
+              "bottomNote": "Macmillan’s Cape Town speech admits wind of change"
+            }
+          },
+          {
+            "badge": "Stage 5",
+            "heading": "Commonwealth & Windrush Britain",
+            "date": "1948–1965",
+            "img": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
+            "mode": "caviglioli_svg",
+            "stat": "Equal States & 1948 Nationality Act",
+            "html": "Former colonies joined the voluntary <strong>Commonwealth</strong> while the <strong>1948 Nationality Act</strong> brought Windrush citizens to rebuild Britain.",
+            "spoken": "Former colonies joined the voluntary Commonwealth while the 1948 Nationality Act brought Windrush citizens to rebuild Britain.",
+            "paired_prose_hash": "2ec862e0d4"
+          },
+          {
+            "badge": "⚡ Outcome",
+            "heading": "Empire Replaced in Two Decades",
+            "date": "1947–1965",
+            "img": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+            "mode": "caviglioli_svg",
+            "stat": "From Imperial Rule to Modern Britain",
+            "html": "Mass resistance across Asia and Africa collided with wartime debt and Suez to replace empire with the voluntary <strong>Commonwealth</strong>.",
+            "spoken": "Mass resistance across Asia and Africa collided with wartime debt and Suez to replace empire with the voluntary Commonwealth."
+          }
+        ],
+        "takeaway": "Mass resistance across India and Africa collided with wartime bankruptcy and American pressure at Suez to end three centuries of empire within twenty years.",
+        "spokenTakeaway": "Mass resistance across India and Africa collided with wartime bankruptcy and American pressure at Suez to end three centuries of empire within twenty years.",
+        "vocab": [
+          "Decolonisation",
+          "Partition",
+          "Suez Crisis",
+          "Wind of Change",
+          "Commonwealth"
+        ]
+      },
+      "video": [
+        {
+          "type": "era",
+          "url": "https://era.org.uk/streaming-service-resource/20th-century-world-02-the-british-empire-history-file/",
+          "title": "BBC Two / ERA: History File – The End of the British Empire",
+          "duration": "19 mins 14 secs",
+          "pathway": "Archival Documentary",
+          "teacher_guidance": "Recommended Watch Window: 10:00–19:00 | Lesson Phase: Decolonisation Synthesis | Tone Alert: Archival newsreel of Indian independence, Suez 1956, and Ghanaian celebrations.",
+          "viewing_task": "[12:30] Quick Check: Why did Clement Attlee’s government accept Indian independence so soon after 1945?\n[16:15] Class Discussion: Why did the 1956 Suez Crisis prove Britain could no longer act without US support?",
+          "model_answer": "Quick Check: Mass Congress resistance combined with Britain’s severe post-war debt made policing India impossible.\nClass Discussion: Eisenhower threatened sterling loans, forcing an immediate British withdrawal from Port Said.",
+          "channel": "BBC / ERA",
+          "block_index": 3,
+          "moment": "After Block 3"
+        }
+      ],
+      "prologue_audio": "/audio/lessons/second_british_empire/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "glossary": [
@@ -7412,6 +8876,30 @@
     {
       "term": "Synthesis",
       "definition": "The historical skill of combining diverse pieces of evidence, concepts, and perspectives to construct a cohesive, balanced, and nuanced historical argument."
+    },
+    {
+      "term": "Decolonisation",
+      "definition": "The rapid political and military process after 1945 by which European empires withdrew and former colonies became independent nations."
+    },
+    {
+      "term": "Partition of India",
+      "definition": "The rushed August 1947 division of British India into two independent states, India and Pakistan, displacing around fourteen million people."
+    },
+    {
+      "term": "Suez Crisis",
+      "definition": "The 1956 confrontation after Egypt nationalised the Suez Canal, ending in a humiliating British-French-Israeli withdrawal under US financial pressure."
+    },
+    {
+      "term": "Wind of Change",
+      "definition": "Prime Minister Harold Macmillan’s 1960 phrase recognising that African nationalism made continued white minority and colonial rule impossible."
+    },
+    {
+      "term": "Mau Mau Uprising",
+      "definition": "The 1952–1960 armed anti-colonial rebellion in Kenya against British rule and land seizure, met with mass detention camps."
+    },
+    {
+      "term": "Commonwealth of Nations",
+      "definition": "A voluntary association of independent states, mostly former territories of the British Empire, cooperating as equals."
     }
   ],
   "guided_reading": [
@@ -7930,6 +9418,109 @@
       "audio_file": "/audio/reading/second_british_empire/r4.mp3",
       "studio_audio": "/audio/reading/second_british_empire/r4.mp3",
       "studio_voice_label": "Studio Male Historian · Storied History"
+    },
+    {
+      "lesson_index": 5,
+      "lesson_id": "lesson_6",
+      "lesson_label": "Enquiry 6",
+      "short_tab_title": "6. Midnight at Delhi & Accra",
+      "literary_mode": "intimate_eyewitness",
+      "provenance_tier": "intimate_eyewitness",
+      "source_type": "eyewitness_speech_and_testimony",
+      "source_type_label": "Eyewitness Voices (1947–1957)",
+      "is_primary": true,
+      "is_adapted": false,
+      "book_title": "Midnight at New Delhi and Accra: Two Speeches That Lowered the Union Flag",
+      "author": "Jawaharlal Nehru (1947) & Kwame Nkrumah (1957) · Contextualised Eyewitness Account",
+      "provenance_note": "Verbatim midnight independence addresses by Prime Minister Jawaharlal Nehru in New Delhi (14–15 August 1947) and Prime Minister Kwame Nkrumah in Accra (6 March 1957).",
+      "author_context": "Ten years apart, two leaders stood before vast midnight crowds to mark the end of British colonial rule. Both speeches captured hope for self-rule alongside the heavy burdens left behind by hurried colonial withdrawal.",
+      "cover_image": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
+      "cover_caption": "Kwame Nkrumah, who led Ghana to independence in March 1957 as the first Black African colony south of the Sahara to break free from British rule.",
+      "vocabVault": [
+        {
+          "term": "Tryst with Destiny",
+          "pronunciation": "TRIST with DES-tih-nee",
+          "def": "Jawaharlal Nehru’s famous phrase for India’s long-awaited midnight moment of freedom in August 1947."
+        },
+        {
+          "term": "Partition",
+          "pronunciation": "par-TISH-un",
+          "def": "The rushed 1947 division of British India into India and Pakistan that displaced fourteen million people."
+        },
+        {
+          "term": "Gold Coast",
+          "pronunciation": "GOHLD KOHST",
+          "def": "The British West African colony that became the independent nation of Ghana in March 1957."
+        },
+        {
+          "term": "Commonwealth",
+          "pronunciation": "KOM-un-welth",
+          "def": "The voluntary family of equal independent nations formed as the British Empire dismantled."
+        }
+      ],
+      "extract": "On the humid midnight of 14 August 1947, half a million people crowded outside New Delhi’s Parliament House. Inside, Jawaharlal Nehru stepped to the microphone as the Union flag came down across British India. \"At the stroke of the midnight hour, when the world sleeps,\" he declared, \"India will awake to life and freedom.\" Cheers shook the city, yet trains rolling across Punjab carried a darker truth. Viceroy Mountbatten had moved Britain’s exit ten months forward, leaving lawyer Cyril Radcliffe just five weeks to draw the Partition border. Fourteen million Hindus, Sikhs, and Muslims fled ancestral homes as riots claimed roughly one million lives.\n\nTen years later, British prestige had suffered another shock at Suez in 1956. On 6 March 1957, a hundred thousand people packed Accra’s Old Polo Ground as the Gold Coast became independent Ghana. Wearing northern kente cloth, Kwame Nkrumah raised his hand and cried, \"At long last, the battle has ended! Ghana, your beloved country is free forever!\" He urged citizens to cast off colonial attitudes and build Africa’s own future. In February 1960, Prime Minister Harold Macmillan stood in Cape Town and admitted a \"wind of change\" was sweeping the continent, before Kenya won freedom in 1963.",
+      "parent_discussion": [
+        {
+          "question": "Why did Jawaharlal Nehru’s triumphant midnight speech in Delhi stand in such painful contrast to events along the Punjab railways?",
+          "answer": "While leaders celebrated political freedom in New Delhi, Mountbatten’s rushed timetable and a five-week Partition border tore apart Punjab and Bengal, displacing fourteen million refugees."
+        },
+        {
+          "question": "Why did Kwame Nkrumah tell crowds in Accra that winning freedom meant changing minds as well as lowering flags?",
+          "answer": "Nkrumah wanted Ghanaians to reject decades of being treated as colonial subjects and take confident responsibility for governing their own independent nation."
+        },
+        {
+          "question": "How did the 1956 Suez Crisis connect India’s 1947 independence to Africa’s “wind of change” by 1960?",
+          "answer": "After leaving India in 1947 and being forced out of Suez by US financial pressure in 1956, Britain could no longer claim superpower strength, speeding African independence from Ghana in 1957 to Kenya in 1963."
+        }
+      ],
+      "story_check": [
+        {
+          "question": "How long did lawyer Cyril Radcliffe have to draw the 1947 Partition border across India?",
+          "options": [
+            "Five weeks",
+            "Five years",
+            "Ten months",
+            "Two years"
+          ],
+          "correctIndex": 0,
+          "feedback": "Radcliffe drew the border dividing India and Pakistan in just five weeks without ever visiting the region."
+        },
+        {
+          "question": "Which West African colony became independent Ghana under Kwame Nkrumah in March 1957?",
+          "options": [
+            "Kenya",
+            "The Gold Coast",
+            "Nigeria",
+            "Egypt"
+          ],
+          "correctIndex": 1,
+          "feedback": "In March 1957, Kwame Nkrumah led the Gold Coast to become independent Ghana."
+        },
+        {
+          "question": "What did British Prime Minister Harold Macmillan call the unstoppable rise of African independence in 1960?",
+          "options": [
+            "The Tryst with Destiny",
+            "The Suez Retreat",
+            "The Wind of Change",
+            "The Drain of Wealth"
+          ],
+          "correctIndex": 2,
+          "feedback": "Speaking in Cape Town in February 1960, Macmillan warned of a “wind of change” blowing across Africa."
+        }
+      ],
+      "monday_cold_call": {
+        "question": "Why did Britain’s exit from empire look peaceful on stage in New Delhi and Accra yet turn tragic in Punjab and Kenya?",
+        "answer": "Rushed borders in 1947 sparked mass Partition violence across Punjab, while in settler-ruled Kenya British forces detained tens of thousands during the 1952–1960 Emergency before independence in 1963."
+      },
+      "hinge_question": "<strong>Think:</strong> Why did Nehru and Nkrumah both frame independence as an awakening won by their own people?<br><br><strong>Pair:</strong> Compare Britain’s 1947 exit from India with its 1956 Suez retreat—which damaged British imperial authority more?<br><br><strong>Share:</strong> How did the end of empire shape modern Britain through the Commonwealth and 1948 Windrush arrivals?",
+      "questions": [
+        "What famous phrase did Jawaharlal Nehru speak at midnight on 14–15 August 1947?",
+        "Why did the rushed 1947 Partition border cause roughly fourteen million people to flee their homes?",
+        "What happened in Accra on 6 March 1957 when Kwame Nkrumah addressed the Old Polo Ground?"
+      ],
+      "audio_file": "/audio/reading/second_british_empire/r5.mp3",
+      "studio_audio": "/audio/reading/second_british_empire/r5.mp3",
+      "studio_voice_label": "Studio Male Historian · Archival Reading"
     }
   ],
   "edition": "2026.1",

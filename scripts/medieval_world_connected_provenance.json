@@ -525,5 +525,67 @@
       "bytes": 819185
     }
   ],
-  "failures": []
+  "failures": [],
+  "museum_cc0_downloads": [
+    {
+      "asset_path": "/images/medieval_world_connected/museum_01_fatimid_glass_coin_weight_met.jpg",
+      "title": "Fatimid Stamped Green Glass Coin Weight (Egypt)",
+      "date": "10th–11th century",
+      "repository": "The Metropolitan Museum of Art, New York",
+      "accession_id": "08.256.11",
+      "license": "CC0 1.0 Public Domain",
+      "source_url": "https://www.metmuseum.org/art/collection/search/453510",
+      "bytes": 86266
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/museum_02_samanid_dirham_bukhara_met.jpg",
+      "title": "Silver Dirham Struck at Bukhara (Uzbekistan)",
+      "date": "374 AH / 983–984 CE",
+      "repository": "The Metropolitan Museum of Art, New York",
+      "accession_id": "39.40.127.61",
+      "license": "CC0 1.0 Public Domain",
+      "source_url": "https://www.metmuseum.org/art/collection/search/457133",
+      "bytes": 151262
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/museum_03_port_saint_symeon_bowl_met.jpg",
+      "title": "Port Saint Symeon Terracotta Sgraffito Bowl Fragment with Rider (Al-Mina, Antioch)",
+      "date": "1200–1268 CE",
+      "repository": "The Metropolitan Museum of Art, New York",
+      "accession_id": "1984.181",
+      "license": "CC0 1.0 Public Domain",
+      "source_url": "https://www.metmuseum.org/art/collection/search/466112",
+      "bytes": 59230
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/museum_04_tellem_woven_garment_mali_met.jpg",
+      "title": "Tellem Hand-Woven Fiber Garment Fragment from Bandiagara Escarpment",
+      "date": "12th century",
+      "repository": "The Metropolitan Museum of Art, New York",
+      "accession_id": "1998.478.4",
+      "license": "CC0 1.0 Public Domain",
+      "source_url": "https://www.metmuseum.org/art/collection/search/317901",
+      "bytes": 71345
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/museum_05_sapi_portuguese_saltcellar_met.jpg",
+      "title": "Sapi–Portuguese Lidded Carved Ivory Saltcellar (Sierra Leone)",
+      "date": "ca. 1490–1530",
+      "repository": "The Metropolitan Museum of Art, New York",
+      "accession_id": "1991.435a, b",
+      "license": "CC0 1.0 Public Domain",
+      "source_url": "https://www.metmuseum.org/art/collection/search/316442",
+      "bytes": 58405
+    },
+    {
+      "asset_path": "/images/medieval_world_connected/museum_06_money_cowrie_shells_cc0.jpg",
+      "title": "Natural Money Cowrie Shells (Monetaria moneta) with Filed Backs Used as Currency",
+      "date": "Pre-modern Indian Ocean & Trans-Saharan Currency Specimen",
+      "repository": "Shanghai Museum Coin Gallery / Wikimedia Commons",
+      "accession_id": "File:Cowrie_Shells_Used_as_Currency.jpg",
+      "license": "CC0 1.0 Public Domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cowrie_Shells_Used_as_Currency.jpg",
+      "bytes": 1920940
+    }
+  ]
 }

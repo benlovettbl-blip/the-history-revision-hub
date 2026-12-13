@@ -151,6 +151,36 @@
       "bytes": 204812,
       "words": 98,
       "updatedAt": "2026-11-29T23:55:57.849Z"
+    },
+    "lesson_6_b1": {
+      "hash": "4705d13ca316b5aa",
+      "bytes": 154412,
+      "words": 86,
+      "updatedAt": "2026-12-13T13:32:13.670Z"
+    },
+    "lesson_6_b2": {
+      "hash": "ad02c2bf02f94564",
+      "bytes": 160844,
+      "words": 82,
+      "updatedAt": "2026-12-13T13:32:14.257Z"
+    },
+    "lesson_6_b3": {
+      "hash": "d13bc590185328bd",
+      "bytes": 150476,
+      "words": 92,
+      "updatedAt": "2026-12-13T13:32:14.770Z"
+    },
+    "lesson_6_b4": {
+      "hash": "aad297073ec47108",
+      "bytes": 190988,
+      "words": 97,
+      "updatedAt": "2026-12-13T13:32:15.334Z"
+    },
+    "lesson_6_b5": {
+      "hash": "adf4b457a69741da",
+      "bytes": 179276,
+      "words": 101,
+      "updatedAt": "2026-12-13T13:32:15.900Z"
     }
   }
 }

@@ -881,6 +881,12 @@ export const ICONIC_LESSON_VISUALS = {
       heroCameo: "/images/ks3_sbe/sbe_l5_cameo_lord_curzon_viceroy.jpg",
       cameoAlt: "George Nathaniel Curzon, 1st Marquess Curzon of Kedleston (1859–1925), Viceroy of India from 1899 to 1905 in ceremonial Star of India robes, chief defender of Britain’s imperial 'civilising' mission (Library of Congress)",
     },
+    lesson_6: {
+      cardImage: "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+      cardPosition: "center 25%",
+      heroCameo: "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
+      cameoAlt: "Kwame Nkrumah (1909–1972), leader of Ghana’s independence movement who became Prime Minister of the first sub-Saharan African colony to win freedom from British rule in March 1957",
+    },
   },
 
   the_shoah: {

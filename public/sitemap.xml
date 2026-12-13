@@ -7,6 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://historystep.co.uk/schools/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://historystep.co.uk/about</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -3223,6 +3229,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://historystep.co.uk/second-british-empire/decolonisation-india-1947-and-africas-wind-of-change-1930-1965/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://historystep.co.uk/history-of-australia/claiming-australia-captain-cook-tupaia-and-the-myth-of-terra-nullius-1768/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -4250,6 +4262,12 @@
   </url>
   <url>
     <loc>https://historystep.co.uk/reading/rifles-on-the-return-tide/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://historystep.co.uk/reading/midnight-at-new-delhi-and-accra/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>

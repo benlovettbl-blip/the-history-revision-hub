@@ -151,15 +151,16 @@ export const unitSynopses = {
     ],
   },
   second_british_empire: {
-    period: '1783 – 1914',
+    period: '1783 – 1965',
     synopsis:
-      "A vast maritime empire painted red across world maps, propelled by ironclad warships, industrial machinery, and the relentless extraction of colonial wealth. From the bustling slipways of Portsmouth Royal Dockyard to the brutal suppression of the 1857 Indian Rebellion, Britain governed a quarter of humanity under the banner of an imperial 'civilising mission'. Confront the stark realities of conquest and economic extraction: the de-industrialisation of India's world-leading handloom weavers, the violent partition of the African continent during the Scramble for Africa, and the pioneering economic critique of Dadabhai Naoroji exposing how Britain drained vast revenues from the Indian subcontinent.",
+      "A vast maritime empire painted red across world maps, propelled by ironclad warships, industrial machinery, and the extraction of colonial wealth—and dismantled within two decades of 1945 by mass anti-colonial resistance and wartime exhaustion. From Portsmouth Royal Dockyard and the 1857 Indian Rebellion to the Scramble for Africa and Dadabhai Naoroji’s Drain of Wealth critique, trace how Britain governed a quarter of humanity before Gandhi’s Salt March, the 1947 Independence and Partition of India, the 1956 Suez Crisis, and Africa’s ‘Wind of Change’ turned empire into the modern Commonwealth.",
     tags: [
-      'Portsmouth Royal Dockyard & Naval Supremacy',
+      'Portsmouth Dockyard & Naval Supremacy',
       'The 1857 Indian Rebellion',
-      'The Scramble for Africa & Berlin Conference',
-      'Dadabhai Naoroji & The Drain of Wealth',
-      "Imperial Propaganda & 'Civilising Mission'",
+      'Scramble for Africa & Berlin Conference',
+      'Dadabhai Naoroji & Drain of Wealth',
+      'India 1947, Suez 1956 & Wind of Change',
+      'Empire to Commonwealth (1948–1965)',
     ],
   },
   australia: {
@@ -850,7 +851,7 @@ export const UNIT_HOME_HOOKS = {
   industrialisation_and_empire:
     'Discover how steam engines, iron furnaces, and cotton mills turned Britain into the “Workshop of the World” at a steep cost in child labour and urban slums. Follow ordinary workers—from Peterloo to the Chartists and the 1872 Secret Ballot—fighting for rights and the vote.',
   second_british_empire:
-    'Examine how ironclad naval power and industrial wealth enabled Britain to govern a quarter of humanity across India and Africa. Weigh imperial claims of a “civilising mission” against rebellion, partition, and Dadabhai Naoroji’s drain-of-wealth critique.',
+    'Examine how ironclad naval power and industrial wealth enabled Britain to rule a quarter of humanity across India and Africa—and how post-war debt, Gandhi’s mass campaigns, Suez 1956, and Africa’s Wind of Change dismantled that empire into the Commonwealth by 1965.',
   australia:
     'Look beyond the colonial myth of terra nullius to explore 65,000 years of First Nations custodianship before the 1788 First Fleet. Trace convict transportation, Frontier Wars resistance, the Eureka Stockade, and 1901 Federation.',
   great_war:

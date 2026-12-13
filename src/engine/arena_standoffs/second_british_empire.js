@@ -93,5 +93,23 @@ export const SECOND_BRITISH_EMPIRE_STANDOFFS = {
       starter: "&ldquo;Dadabhai Naoroji's Drain Theory and Pessimist historians prove that colonial rule extracted India's tax wealth to London while laissez-faire dogma worsened deadly famines because...&rdquo;",
       keyTerms: ["Dadabhai Naoroji", "Drain of Wealth Theory", "1876–1878 Great Famine", "Pessimist School & Indian Historians"]
     }
+  },
+  lesson_6: {
+    title: "Anti-Colonial Nationalist Leaders vs. Post-War British Ministers",
+    subtitle: "India 1947, Suez 1956, Ghana 1957 & Africa's 'Wind of Change' (1930–1965)",
+    roleA: {
+      name: "Kwame Nkrumah, Jomo Kenyatta & Indian Congress Leaders",
+      title: "Freedom Won Through Mass Protest & Resistance",
+      objective: "Argue that independence across Asia and Africa was won by colonised peoples—through Gandhi's 1930 Salt March, Nkrumah's campaigns in Ghana (1957), and resistance in Kenya—rather than granted out of British generosity.",
+      starter: "&ldquo;Independence across India, Ghana, and Kenya was never a voluntary British gift; our own mass protests, strikes, and sacrifices forced London out because...&rdquo;",
+      keyTerms: ["1930 Salt March", "Kwame Nkrumah (Ghana 1957)", "Kenya Emergency & Kenyatta", "Self-Determination"]
+    },
+    roleB: {
+      name: "Clement Attlee & Harold Macmillan (Downing Street)",
+      title: "Managing Retreat Amid War Debt, Suez & Shifting Trade",
+      objective: "Argue that post-war economic exhaustion, US financial pressure during the 1956 Suez Crisis, and shifting British trade toward Europe and the Commonwealth drove Britain's swift withdrawal.",
+      starter: "&ldquo;After 1945 war debt, the rushed 1947 Indian exit, and President Eisenhower's threat to the pound at Suez in 1956, Britain recognised the wind of change and chose Commonwealth partnership because...&rdquo;",
+      keyTerms: ["1945 War Debt", "1947 Partition", "1956 Suez Crisis", "1960 Wind of Change"]
+    }
   }
 };

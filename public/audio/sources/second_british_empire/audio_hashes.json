@@ -140,6 +140,27 @@
       "voiceKey": "female_historian",
       "badge": "Begum Hazrat Mahal’s Reply to Qu…",
       "updatedAt": "2026-12-06T07:20:29.046Z"
+    },
+    "lesson_6_sA": {
+      "hash": "ebf8feabaece353e",
+      "bytes": 143660,
+      "voiceKey": "male_historian",
+      "badge": "Jawaharlal Nehru",
+      "updatedAt": "2026-12-13T13:34:17.390Z"
+    },
+    "lesson_6_sC": {
+      "hash": "7c153634065eed93",
+      "bytes": 140300,
+      "voiceKey": "male_historian",
+      "badge": "Kwame Nkrumah at the Old Polo Gr…",
+      "updatedAt": "2026-12-13T13:34:17.876Z"
+    },
+    "lesson_6_sE": {
+      "hash": "d8e514455008d3e8",
+      "bytes": 68684,
+      "voiceKey": "male_historian",
+      "badge": "Harold Macmillan",
+      "updatedAt": "2026-12-13T13:34:18.223Z"
     }
   }
 }

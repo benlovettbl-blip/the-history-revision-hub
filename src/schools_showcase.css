@@ -1,0 +1,514 @@
+/* For UK Schools, Heads of Department & MAT Curriculum Leads Showcase (/schools/) */
+
+.schools-showcase-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 16px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  box-sizing: border-box;
+}
+
+.schools-hero {
+  border-radius: 18px;
+  padding: 32px 28px;
+  background: linear-gradient(135deg, #0c2340 0%, #172554 55%, #1e293b 100%);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  color: #f8fafc;
+  box-shadow: 0 12px 32px rgba(2, 6, 23, 0.22);
+}
+
+.schools-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: #7dd3fc;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 14px;
+}
+
+.schools-hero-title {
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 12px;
+  color: #ffffff;
+}
+
+.schools-hero-lead {
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+  max-width: 860px;
+  margin: 0 0 18px;
+}
+
+.schools-proof-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin: 0 0 22px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #e2e8f0;
+}
+
+.schools-proof-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.schools-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.schools-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.schools-btn:hover {
+  transform: translateY(-1px);
+}
+
+.schools-btn:focus-visible,
+.schools-sample-card:focus-visible,
+.schools-course-pill:focus-visible,
+.schools-inline-link:focus-visible,
+.schools-inline-btn:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+.schools-btn-primary {
+  background: #0284c7;
+  color: #ffffff;
+}
+
+.schools-btn-primary:hover {
+  background: #0369a1;
+}
+
+.schools-btn-glass {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.25);
+  color: #f8fafc;
+}
+
+.schools-btn-glass:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.schools-btn-subtle {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #e2e8f0;
+}
+
+.schools-btn-subtle:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.schools-btn-light {
+  background: var(--bg-app, #ffffff);
+  color: var(--text-main, #0f172a);
+  border-color: var(--border-glass, rgba(15, 23, 42, 0.16));
+}
+
+.schools-btn-light:hover {
+  border-color: #0284c7;
+}
+
+.schools-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(265px, 100%), 1fr));
+  gap: 16px;
+}
+
+.schools-card {
+  padding: 22px;
+  border-radius: 14px;
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-glass, rgba(12, 35, 64, 0.12));
+  box-shadow: var(--shadow-sm, 0 4px 6px -1px rgba(0, 0, 0, 0.05));
+}
+
+.schools-section-card {
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-glass, rgba(12, 35, 64, 0.12));
+  box-shadow: var(--shadow-sm, 0 4px 6px -1px rgba(0, 0, 0, 0.05));
+}
+
+.schools-section-eyebrow {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.schools-section-heading {
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin: 0 0 8px;
+  color: var(--text-main, #0c2340);
+}
+
+.schools-section-lead {
+  font-size: 0.93rem;
+  line-height: 1.62;
+  margin: 0 0 18px;
+  color: var(--text-muted, #475569);
+}
+
+.schools-card-title {
+  font-size: 1.08rem;
+  font-weight: 800;
+  margin: 0 0 8px;
+  color: var(--text-main, #0c2340);
+}
+
+.schools-card-body {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+  color: var(--text-muted, #475569);
+}
+
+/* Why HistoryStep Stands Apart — Pedagogy Showcase */
+.schools-pedagogy-section {
+  padding: 26px 24px;
+  border-radius: 16px;
+  background: var(--bg-card, #ffffff);
+  border: 1.5px solid var(--border-glass, rgba(12, 35, 64, 0.14));
+  box-shadow: var(--shadow-sm, 0 4px 10px rgba(15, 23, 42, 0.05));
+}
+
+.schools-pedagogy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(275px, 100%), 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.schools-pedagogy-card {
+  padding: 18px;
+  border-radius: 13px;
+  background: var(--bg-app, #f8fafc);
+  border: 1px solid var(--border-glass, rgba(12, 35, 64, 0.12));
+  border-top-width: 3.5px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.schools-pedagogy-card.is-ks3 {
+  border-top-color: #0284c7;
+}
+
+.schools-pedagogy-card.is-gcse {
+  border-top-color: #d97706;
+}
+
+.schools-pedagogy-card.is-ks2 {
+  border-top-color: #4f46e5;
+}
+
+.schools-pedagogy-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 0.87rem;
+  line-height: 1.55;
+  color: var(--text-muted, #334155);
+}
+
+.schools-pedagogy-docs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-glass, rgba(12, 35, 64, 0.1));
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted, #475569);
+}
+
+/* Sample Sheets Section */
+.schools-sample-band {
+  padding: 24px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+  border: 1.5px solid #bae6fd;
+  box-shadow: var(--shadow-sm, 0 4px 10px rgba(2, 132, 199, 0.08));
+}
+
+[data-theme='space'] .schools-sample-band {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.92) 0%, rgba(30, 41, 59, 0.95) 100%);
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.schools-sample-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.schools-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: #0284c7;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.schools-sample-spec {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #0369a1;
+}
+
+[data-theme='space'] .schools-sample-spec {
+  color: #7dd3fc;
+}
+
+.schools-sample-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(235px, 100%), 1fr));
+  gap: 12px;
+}
+
+.schools-sample-card {
+  padding: 15px 16px;
+  border-radius: 12px;
+  background: var(--bg-card, #ffffff);
+  border: 1.5px solid var(--border-glass, #cbd5e1);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.schools-sample-card:hover {
+  border-color: #0284c7;
+  transform: translateY(-1px);
+}
+
+.schools-sample-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text-main, #0c2340);
+}
+
+.schools-sample-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted, #475569);
+  line-height: 1.48;
+  flex: 1;
+}
+
+.schools-sample-cta {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #0284c7;
+  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* 4-Tier Publications */
+.schools-tier-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(235px, 100%), 1fr));
+  gap: 14px;
+}
+
+.schools-tier-card {
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--bg-app, #f8fafc);
+  border: 1px solid var(--border-glass, rgba(12, 35, 64, 0.12));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.schools-tier-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.schools-inline-link {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.schools-inline-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 800;
+  color: #b45309;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+[data-theme='space'] .schools-inline-btn {
+  color: #fbbf24;
+}
+
+/* Course Directory */
+.schools-directory-section {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.schools-directory-heading {
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  font-size: 1.22rem;
+  font-weight: 800;
+  margin: 0 0 10px;
+  color: var(--text-main, #0c2340);
+}
+
+.schools-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
+  gap: 10px;
+}
+
+.schools-course-pill {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-glass, rgba(12, 35, 64, 0.12));
+  box-shadow: var(--shadow-sm, 0 2px 6px rgba(0, 0, 0, 0.04));
+  color: var(--text-main, #0c2340);
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.schools-course-pill:hover {
+  border-color: #0284c7;
+  transform: translateY(-1px);
+}
+
+.schools-course-board {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #0284c7;
+}
+
+[data-theme='space'] .schools-course-board,
+[data-theme='space'] .schools-sample-cta {
+  color: #38bdf8;
+}
+
+.schools-course-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-main, #0c2340);
+}
+
+.schools-footer-card {
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-glass, rgba(12, 35, 64, 0.12));
+  box-shadow: var(--shadow-sm, 0 4px 6px -1px rgba(0, 0, 0, 0.05));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.schools-footer-copy {
+  max-width: 660px;
+}
+
+.schools-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .schools-showcase-wrap {
+    padding: 14px 12px 96px;
+    gap: 20px;
+  }
+
+  .schools-hero {
+    padding: 22px 18px;
+  }
+
+  .schools-section-card,
+  .schools-pedagogy-section,
+  .schools-sample-band,
+  .schools-footer-card {
+    padding: 18px 16px;
+  }
+
+  .schools-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

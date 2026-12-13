@@ -621,7 +621,8 @@
               "text": "Although single-empire rule broke apart after 900, rival rulers across Baghdad, Cairo, and Córdoba competed to fund learning and luxury crafts rather than destroying them. In Baghdad, Buyid commanders took real power in 945, yet over a hundred paper bookshops kept scholars busy. Meanwhile, Fatimid rulers founded Cairo in 969 with Al-Azhar college and famous lustreware workshops, while Umayyad Córdoba in Al-Andalus built great libraries employing gifted palace secretaries such as Lubna. Political rivalry meant three rich courts paid poets, builders, and potters instead of just one.\n\nJust as importantly, shared tools and merchant trust connected ordinary traders and thinkers across all three borders. Cheap rag paper and a single written Arabic language allowed Central Asian scientist Al-Biruni to test Indian astronomy and Greek geometry around 1030 without needing one single empire. At sea, Cairo Genizah letters from the 1060s prove Jewish, Muslim, and Christian merchants shared ships, customs clerks, and silver from Jerusalem to Sicily. Shared paper, language, and commercial trust kept the medieval Islamic world tightly linked despite political division.",
               "verdict": "Two crisp analytical paragraphs connecting court competition with shared paper, language, and cross-faith commercial trust."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -1330,7 +1331,7 @@
         "kicker": "Comparison Matrix",
         "title": "Three Rival Capitals, One Connected World?",
         "cornellBridge": "Pull facts from [1.1] Baghdad, [1.2] Cairo, and [1.3–1.5] Córdoba to compare how three rival cities stayed linked.",
-        "question": "Complete the 3-city matrix, pick your three sharpest connections, and test whether political division stopped learning and trade.",
+        "question": "Complete the 3-city matrix, then explain on the lines below how rival capitals stayed connected in learning and trade despite political division.",
         "columns": [
           "Dimension",
           "Abbasid Baghdad",
@@ -1339,33 +1340,26 @@
         ],
         "rows": [
           {
-            "label": "Political Power",
-            "c1": "Caliphs lost real army control to Buyids in 945",
+            "label": "Political Split",
+            "c1": "Caliphs lost army power to Buyids in 945",
             "c2": "",
             "c3": ""
           },
           {
-            "label": "Trade & Wealth",
+            "label": "Books & Learning",
             "c1": "",
-            "c2": "Red Sea–Mediterranean ships; signed lustreware bowls",
+            "c2": "Founded Al-Azhar mosque & college after 969",
             "c3": ""
           },
           {
-            "label": "Books & Science",
+            "label": "Trade & Shared Networks",
             "c1": "",
             "c2": "",
-            "c3": "Royal libraries bought Baghdad books; Lubna worked on maths"
-          },
-          {
-            "label": "Faiths & People",
-            "c1": "",
-            "c2": "",
-            "c3": ""
+            "c3": "Bought Baghdad books; Spanish paper workshops spread west"
           }
         ],
-        "evidentialFilter": "Choose Your Best Evidence: Circle the 3 sharpest connections across cities in your table, and cross out 2 smaller facts you do not need.",
-        "partnerCheck": "Partner Check: Name one big difference between Cairo and Córdoba; your partner names one shared network linking all three cities.",
-        "verdictPrompt": "In one sentence, explain why political rivalry between three caliphates failed to stop learning and trade."
+        "synthesisHeading": "Step 2 • Mechanism Analysis: Why Rivalry Did Not Stop Connection ([1.4–1.5])",
+        "synthesisPrompt": "Using concrete evidence from [1.4] and [1.5], explain what linked scholars and merchants across all three rival capitals despite political division:"
       },
       "key_individuals": [
         {
@@ -2017,7 +2011,8 @@
               "text": "There is some reason to keep the familiar name because silk and overland camel trails truly helped connect Eurasia. Oasis documents show plain bolts of white silk acted like money across Central Asia when coins ran short, traded from one caravanserai inn to the next. When the Pax Mongolica united steppe and city routes after the 1258 siege of Baghdad, silver-inlaid paiza passes protected merchants and envoys along those famous inland corridors.\n\nHowever, historians like Valerie Hansen point out that the phrase “Silk Road” was only invented in 1877 and hides how the network actually worked. Overland trade operated through short relay hops carrying horses, jade, spices, and paper rather than one straight road for luxury silk alone. Just as importantly, sea routes carried far heavier cargo on monsoon winds, charted by Al-Idrisi in 1154 and Song customs official Zhao Rugua in 1225. Those corridors also carried Asian Christian diplomat Rabban Bar Sauma to Edward I in 1288, Greek-Arabic medicine, gunpowder, and the Black Death by 1348.\n\nOverall, calling the whole network “The Silk Road” is too narrow and misleading for Year 7 historians. A sharper title such as “The Afro-Eurasian Land and Sea Networks” reflects both the ocean ships and the wide mix of goods, ideas, and microbes that reshaped the medieval world.",
               "verdict": "Balanced, source-rich KS3 judgement dismantling the 1877 \"Silk Road\" label with maritime, Mongol, and unintended-cargo proof."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -2728,22 +2723,32 @@
       "banner_caption": "Thirteenth-century painted manuscript showing Arab sailors and merchants sailing across the Indian Ocean in a stitched-plank dhow (al-Hariri’s Maqamat, BnF MS Arabe 5847, Public Domain).",
       "workbook_recto": {
         "archetype": "consequence_shockwave_audit",
-        "kicker": "Shockwave Ripple Map",
-        "title": "Ripples of Eurasia’s Trade & Mongol Networks (c. 900–1350)",
-        "cornellBridge": "Trace immediate trade links [2.1–2.3], cultural/diplomatic ripples [2.2, 2.4], and unintended shocks [2.5].",
-        "question": "Plot how land relays, monsoon ships, and Mongol roads sent intended and unintended ripples across Afro-Eurasia.",
-        "rings": [
+        "kicker": "Network & Cartography Audit",
+        "title": "Beyond “One Silk Road”: Relays, Silver & Al-Idrisi (c. 900–1350)",
+        "cornellBridge": "Contrast relay trade and Asian sea highways [2.1–2.2] with the Mongol paradox [2.3–2.5], then interrogate Al-Idrisi’s 1154 map.",
+        "question": "Explain why “The Silk Road” misleads historians, weigh the Mongol paradox, and test how Al-Idrisi’s 1154 world map reframes Afro-Eurasian networks.",
+        "splitColumns": [
           {
-            "ring": "Ring 1: Immediate Trade & Security (c. 900–1270)",
-            "prompt": "Example: Mongol paiza passes protected envoys. Add 1 sea good & 1 caravan hub from [2.1–2.3]."
+            "heading": "Why “One Silk Road” Misleads ([2.1–2.2, 2.5])",
+            "prompt": "Give two reasons from [2.1–2.2, 2.5] why the name “Silk Road” misleads (covering land, sea, and unintended cargo):"
           },
           {
-            "ring": "Ring 2: Ideas, Science & Diplomacy (1154–1294)",
-            "prompt": "Example: Bar Sauma met Edward I (1288). Add Al-Idrisi (1154) or medical texts [2.2, 2.4–2.5]."
+            "heading": "The Mongol Paradox ([2.3–2.4])",
+            "prompt": "Weigh Mongol destruction against how their empire helped travellers and trade cross Eurasia ([2.3–2.4]):"
+          }
+        ],
+        "rings": [
+          {
+            "ring": "Ring 1: Immediate Trade Relays & Pax Mongolica (c. 900–1320)",
+            "prompt": "Relay caravans, monsoon dhows, white silk bolts & silver Mongol paiza passes [2.1–2.3]."
+          },
+          {
+            "ring": "Ring 2: Diplomacy, Science & World Maps (1154–1294)",
+            "prompt": "Al-Idrisi (1154), Arabic Dioscorides (1224), and Rabban Bar Sauma meeting Edward I (1288) [2.2, 2.4–2.5]."
           },
           {
             "ring": "Ring 3: Unintended Shocks (1258 & 1340s)",
-            "prompt": "Record the 1258 Baghdad sack AND how the 1340s Black Death used trade ships to reach 1348 England."
+            "prompt": "1258 Baghdad sack and 1340s Black Death spreading along merchant routes to 1348 England [2.3, 2.5]."
           }
         ],
         "intendedVsUnintended": [
@@ -2756,9 +2761,19 @@
             "note": "There was no single Silk Road: local oasis relays and sea ships swapped everyday goods like paper and white silk money."
           }
         ],
-        "evidentialFilter": "Choose Your Best Evidence: Tick the 3 strongest sources in your notes (e.g. Al-Idrisi, Zhao Rugua, Paiza, Bar Sauma) for your gallery argument.",
-        "partnerCheck": "Partner Check: Tell your partner why “The Silk Road” is a misleading name; your partner must name one piece of cargo besides silk.",
-        "verdictPrompt": "In one sentence, argue whether a museum should keep or rename “The Silk Road” gallery."
+        "bottomSource": {
+          "heading": "Audio-Tour Focus • Muhammad al-Idrisi (1154)",
+          "accessNote": "Inspect in class or scan QR at home",
+          "image": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
+          "imageAlt": "Muhammad al-Idrisi Tabula Rogeriana world map of 1154 drawn with South at the top",
+          "imageWidthMm": 46,
+          "imageMaxHeightMm": 36,
+          "tourId": "mwc_cf_al_idrisi_1154",
+          "qrLabel": "Al-Idrisi Tour",
+          "caption": "Tabula Rogeriana (1154): Drawn by Andalusi Muslim geographer al-Idrisi for Christian King Roger II of Sicily, oriented South-at-top.",
+          "prompt": "Using Al-Idrisi’s 1154 South-up map alongside Frankopan and Hansen above, explain why Eurocentric labels mislead—and whether a museum should keep or rename “The Silk Road”:",
+          "lines": 3
+        }
       },
       "key_individuals": [
         {
@@ -3407,7 +3422,8 @@
               "text": "For thousands of Western knights and pilgrims, the First Crusade promised spiritual salvation alongside honour and land. In November 1095, Pope Urban II preached at Clermont after Byzantine Emperor Alexios I asked for limited military help against Seljuk Turks. Urban promised complete forgiveness of sins to anyone marching east, easing deep fears of Hell in medieval Christendom. After starving through the 1098 siege of Antioch and finally breaching Jerusalem on 15 July 1099, victorious Franks praised God for what they saw as a sacred triumph.\n\nYet that identical march brought catastrophe, betrayal, and grief to almost everyone else in its path. In May 1096, rogue mobs under Count Emicho attacked Rhineland Jewish towns, forcing Mainz leader Kalonymos ben Meshullam and his neighbours into desperate armed defence. At Constantinople in 1097, Anna Komnene watched Frankish hosts with dread before crusader princes broke oaths by keeping Antioch in 1098. Finally, the July 1099 sack of Jerusalem killed thousands and scattered ransomed Muslim and Jewish captives to Ascalon, proving one expedition held starkly different meanings across faiths.",
               "verdict": "Balanced, compassionate Year 7/8 analysis balancing knightly piety with Jewish, Byzantine, and Muslim experiences."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -4104,37 +4120,38 @@
       "banner_caption": "Fifteenth-century French illumination of Pope Urban II preaching the First Crusade at the Council of Clermont in November 1095 (BnF Fr 5594, fol. 19r, Public Domain).",
       "workbook_recto": {
         "archetype": "chronological_causal_web",
-        "kicker": "Causal Timeline Web",
-        "title": "How Did Multiple Causes & Choices Shape 1095–1099?",
-        "cornellBridge": "Connect long-term splits [3.1], Clermont motives [3.2], and 1096–1099 turning points [3.3–3.5].",
-        "question": "Draw labelled arrows between the dated boxes below (solid = Religious Faith, dashed = Politics/Power, dotted = Fear & Violence), then test the What If question.",
-        "timeBands": [
+        "kicker": "Diverging Perspectives & Causation",
+        "title": "Salvation or Catastrophe? Tracking 1095–1099",
+        "cornellBridge": "Trace shifting experiences across Clermont & Mainz [3.2–3.3], Constantinople & Antioch [3.4], and July 1099 Jerusalem [3.5].",
+        "question": "Compare how different groups experienced each stage of 1095–1099, test the Muslim disunity counterfactual, and audit Clermont against Mainz.",
+        "step1Heading": "Step 1 • Three Turning Points, Clashing Experiences (1095–1099)",
+        "canvasPrompt": "Using [3.2–3.5], explain what each stage meant for Western knights vs Byzantine Christians, Rhineland Jews, and Levantine Muslims:",
+        "bands": [
           {
-            "period": "1 · Before 1095 (Long-Term Splits)",
-            "boxes": [
-              "Seljuk & Fatimid Division",
-              "Emperor Alexios I’s 1095 Appeal"
-            ]
+            "band": "1 · Nov 1095 Clermont & May 1096 Mainz ([3.2–3.3])",
+            "prompt": "What drew Western knights to march—and what sudden catastrophe struck communities along the Rhine?"
           },
           {
-            "period": "2 · 1095–1096 (Motives & Crisis)",
-            "boxes": [
-              "Urban II: Clermont (Nov 1095)",
-              "1096 Rhineland Pogroms (Mainz)"
-            ]
+            "band": "2 · 1097–1098 Constantinople & Antioch ([3.4])",
+            "prompt": "How did Byzantine rulers react to the arriving Franks, and why did trust break down between them?"
           },
           {
-            "period": "3 · 1097–1099 (Campaign & Aftermath)",
-            "boxes": [
-              "1098 Antioch: Oaths Broken",
-              "15 July 1099 Jerusalem & Ransoms"
-            ]
+            "band": "3 · 15 July 1099 Jerusalem & Ascalon ([3.5])",
+            "prompt": "Why did different eyewitnesses remember July 1099 in sharply opposing ways?"
           }
         ],
-        "counterfactualPrompt": "What If Check: If Muslim rulers in Syria and Egypt had been united in 1098—or if Alexios I had never appealed to Rome—would the First Crusade have reached Jerusalem?",
-        "evidentialFilter": "Choose Your Best Evidence: Underline the 3 boxes that explain BOTH why knights marched AND why other groups suffered.",
-        "partnerCheck": "Partner Check: Explain your top causal arrow aloud; your partner challenges you with one perspective you left out (Byzantine, Jewish, or Muslim).",
-        "verdictPrompt": "In one sentence, explain why one crusade meant salvation to some and catastrophe to others."
+        "counterfactualPrompt": "Seljuk–Fatimid Disunity Check ([3.1, 3.5]): If Muslim lords in Damascus, Aleppo, and Fatimid Cairo had united before 1098—or if Alexios I had never appealed to Rome—would the First Crusade have taken Jerusalem?",
+        "counterfactualLines": 2,
+        "bottomSource": {
+          "heading": "Primary Voices • Clermont (1095) vs Mainz (1096)",
+          "accessNote": "Read in class or scan Source C QR",
+          "extract": "Fulcher of Chartres (Clermont, 1095): “Aid your brothers living in the east... Christ commands it!”  |  Solomon bar Simson (Mainz, May 1096): “Emico, enemy of the Jews, came against the city gate... Look at what we suffer!”",
+          "attribution": "Latin Crusade Chronicle (Source A) paired with Mainz Hebrew Chronicle (Source C)",
+          "sourceLetter": "C",
+          "qrLabel": "Source C QR",
+          "prompt": "Using both eyewitness voices and [3.2–3.3], explain why one campaign produced both ecstatic religious zeal and sudden civilian slaughter:",
+          "lines": 3
+        }
       },
       "key_individuals": [
         {
@@ -4788,7 +4805,8 @@
               "text": "There is clear evidence that brutal military conflict repeatedly shook the Crusader States across nearly two centuries. Older historian Steven Runciman framed the Crusades as a fierce clash of faiths, pointing to major campaigns like Saladin’s victory at Hattin in July 1187, Richard I’s execution of roughly 2,700 prisoners at Acre in August 1191, and Shajar al-Durr’s defeat of Louis IX in 1250 before Mamluk armies captured Acre in 1291. Massive stone castles like Krak des Chevaliers show settlers constantly braced for siege.\n\nHowever, modern historians such as Paul M. Cobb and Thomas Asbridge prove that daily life in Outremer was shaped just as strongly by pragmatic coexistence, cross-faith trade, and shifting alliances. Under Queen Melisende (1131–1153), Jerusalem’s royal court blended Latin, Byzantine, and Islamic art. Meanwhile, Arab noble Usama ibn Munqidh hunted beside Frankish friends, and even hostile traveller Ibn Jubayr admitted in 1184 that Muslim caravans moved safely through Acre where Christian clerks kept customs records in Arabic. Saladin himself fought rival Muslim rulers for fifteen years and signed the peaceful 1192 Jaffa hudna with Richard I.\n\nOverall, calling 1099–1291 an “eternal holy war” exaggerates one half of the story and ignores almost two hundred years of daily compromise. As Paul Cobb’s modern interpretation shows, sharp bursts of religious warfare sat alongside routine trade, shared diplomacy, and neighbourly exchange.",
               "verdict": "Top KS3 Interpretations essay weighing Runciman vs Cobb with precise evidence from Melisende to Shajar al-Durr."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -5499,10 +5517,16 @@
       "banner_caption": "Krak des Chevaliers in Syria, rebuilt by Crusader Knights Hospitaller to guard mountain border passes before falling to the Mamluk Sultanate in 1271 (CC BY 2.0).",
       "workbook_recto": {
         "archetype": "historian_extract_audit",
-        "kicker": "Historians’ Debate Audit",
-        "title": "Testing the Historians: Was Outremer an Eternal Holy War?",
-        "cornellBridge": "Compare two rival historians’ claims, word choices, and omitted evidence using [4.1–4.5].",
-        "question": "Audit both historians below, map four Enquiry 4 sources to each view, and judge which fits the evidence best.",
+        "kicker": "Historians’ Debate & Primary Source Audit",
+        "title": "Eternal Holy War or Pragmatic Coexistence in Outremer?",
+        "cornellBridge": "Test Steven Runciman (1951–54) and Paul M. Cobb (2014) against [4.1–4.5], then bust the Luttrell duel myth.",
+        "question": "Audit both historians below against 1099–1291 evidence, then test the Luttrell Psalter duel myth and Shajar al-Durr’s 1250 coin.",
+        "colHeaders": [
+          "Audit Lens",
+          "Steven Runciman (1951–54)",
+          "Paul M. Cobb (2014)"
+        ],
+        "step1Heading": "Step 1 • Audit Both Historians Against Your Outremer Notes ([4.1–4.5])",
         "extracts": [
           {
             "label": "The Traditional View (1950s)",
@@ -5515,9 +5539,42 @@
             "quote": "“Muslims and Franks fought fierce wars yet also forged shared customs ports, medical exchanges, local alliances, and routine hudna truces—with Saladin fighting Muslim rivals far longer than Crusaders.”"
           }
         ],
-        "evidentialFilter": "Choose Your Best Evidence: Map Melisende, Usama, Ibn Jubayr, and 1191–92 Acre/Jaffa to each historian—circle the 3 strongest pieces of proof.",
-        "partnerCheck": "Partner Check: State two emotive words Runciman used; your partner names two pieces of evidence from [4.1–4.2] Runciman left out.",
-        "verdictPrompt": "In one sentence, explain why modern historians reject calling 1099–1291 an “eternal holy war.”"
+        "auditRows": [
+          {
+            "dim": "Evidence Each Uses",
+            "prompt": "Name 1 war/clash OR 1 peaceful tie each fits [4.1–4.4]",
+            "lines": 2
+          },
+          {
+            "dim": "1099–1291 Omitted",
+            "prompt": "What key Outremer evidence does this historian leave out?",
+            "lines": 2
+          }
+        ],
+        "factorBar": {
+          "prompt": "Tick the two sharpest proofs that best settle this debate, then explain below:",
+          "options": [
+            "Queen Melisende’s Court [4.1]",
+            "Usama & Ibn Jubayr [4.2]",
+            "Hattin 1187 & Acre 1191 [4.3–4.4]",
+            "1192 Truce & Mamluks [4.4–4.5]"
+          ],
+          "lines": 0
+        },
+        "bottomSource": {
+          "heading": "Primary Myth-Buster • Luttrell Psalter (c. 1325–40)",
+          "accessNote": "Inspect in class or scan Source D QR",
+          "image": "/images/medieval_world_connected/l04_src_d_luttrell_richard_saladin.jpg",
+          "imageAlt": "Fourteenth-century Luttrell Psalter illustration showing an imagined mounted duel between Richard I and Saladin",
+          "imageWidthMm": 46,
+          "imageMaxHeightMm": 34,
+          "sourceLetter": "D",
+          "qrLabel": "Source D QR",
+          "caption": "Luttrell Psalter (c. 1325–40): Invented English storybook joust between King Richard I and Sultan Saladin.",
+          "prompt": "Why did later artists invent this face-to-face duel when [4.4] shows Richard and Saladin never met—and what does Shajar al-Durr’s 1250 dinar [4.5] add to Outremer’s end?",
+          "lines": 3
+        },
+        "auditLineRows": 3
       },
       "key_individuals": [
         {
@@ -6164,7 +6221,8 @@
               "text": "Looking past internet clickbait about “$400 billion”, Mansa Musa’s Mali reveals a tightly organised West African empire rooted in law, tribute, and multi-commodity trade. Long before 1324, Sundiata Keita united Manden clans around 1235 into a federation remembered by griot oral historians. Mali’s rulers taxed caravans moving Saharan salt from Taghaza, copper from Takedda, and gold dust across Bilad al-Sudan. When Maghribi judge Ibn Battuta visited in 1352–1353, he praised Mali’s hatred of injustice and total road security—while Middle Niger terracotta sculptures reveal vibrant local traditions thriving alongside court Islam.\n\nMali’s story also uncovers deep African scholarship, indigenous building skill, and equal diplomatic standing across the Mediterranean. On his 1324–1325 Hajj, al-Umari reported Mansa Musa refusing to bow to Cairo’s Sultan and shifting Egypt’s gold-silver rates, even though Musa later borrowed silver to return home. Back in Timbuktu, indigenous West African banco earthen builders raised Djinguereber Mosque (c. 1325–27), while family libraries preserved Arabic manuscripts dating back to the eleventh century. By c. 1375, European mapmaker Abraham Cresques depicted Mansa Musa crowned in gold on the Catalan Atlas as a rich and noble equal—proving medieval West Africa sat at the heart of global connection.",
               "verdict": "Rich, myth-busting synthesis combining oral, Arabic, artistic, and cartographic evidence."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -6867,31 +6925,56 @@
       "enquiryQuestion": "What does Mansa Musa’s Mali reveal about power, faith and connection in West Africa?",
       "banner_caption": "Detail from Sheet 6 of the Catalan Atlas (c. 1375), drawn by Abraham Cresques in Majorca, portraying Mali’s Emperor Mansa Musa enthroned with a gold orb and crown beside Saharan caravan towns (BnF, Public Domain).",
       "workbook_recto": {
-        "archetype": "primary_extract_margin_audit",
-        "kicker": "Primary Source Margin Audit",
-        "title": "Beyond the Gold Myth: Reading Al-Umari & Ibn Battuta Carefully",
-        "cornellBridge": "Test both medieval eyewitnesses against your notes [5.1–5.5] to separate proven facts from modern myths.",
-        "question": "Annotate both eyewitnesses below: what can historians safely prove, and what bias or modern myth must we check?",
-        "extracts": [
+        "archetype": "centrepiece_source_halo",
+        "kicker": "Centrepiece Source Halo & Eyewitness Audit",
+        "title": "Beyond the Gold Myth: Mansa Musa, Mali & Timbuktu",
+        "cornellBridge": "Annotate Abraham Cresques’s Catalan Atlas (c. 1375) against Al-Umari, Ibn Battuta, and Mali archaeology [5.1–5.5].",
+        "question": "Annotate the Catalan Atlas in the open margins, separate Al-Umari and Ibn Battuta facts from myth/bias, and judge what Mali reveals beyond gold.",
+        "stepHeading": "Step 1 • Annotate Abraham Cresques’s Catalan Atlas (c. 1375) in the Open Margins",
+        "annotatePrompt": "Circle 3 details inside the painting and draw arrows into the blank left and right margins to test European imagery against Mali’s real history:",
+        "annotateCues": [
           {
-            "label": "Extract 1: Al-Umari on Mansa Musa in Cairo (1337–1338)",
-            "lines": [
-              "1 “Mansa Musa flooded Cairo with gifts and profits.” [PROVES: Vast trade gold + Mamluk awe]",
-              "2 “He refused to bow: I came for the Pilgrimage.” [PROVES: Sovereign pride & Islamic faith]",
-              "3 “Gold’s rate dropped for 12 years; he borrowed money on his return.”"
-            ],
-            "marginPrompt": "What does Line 3 prove—and why does it bust the modern “$400B man who crashed Egypt” clickbait?"
+            "label": "1. Gold Crown & Orb",
+            "hint": "Painted in 1375 Mallorca—how does it feed European clichés?"
           },
           {
-            "label": "Extract 2: Ibn Battuta Visiting Mali (1352–1353)",
-            "image": "/images/medieval_world_connected/l05_src_e_catalan_musa_detail.jpg",
-            "caption": "Catalan Atlas (c. 1375): Mansa Musa enthroned with gold orb and crown (BnF, Public Domain).",
-            "marginPrompt": "In 1352–53, Ibn Battuta praised “complete security” yet disliked Malian women speaking freely. Separate 1 proven fact about Mali’s state from 1 outsider bias, plus 1 link to Timbuktu/Djenné:"
+            "label": "2. Silk Robes & Sahara Rider",
+            "hint": "What Nile & Maghribi trade links [5.2–5.3] appear?"
+          },
+          {
+            "label": "3. Left Outside the Frame",
+            "hint": "What vital parts of Mali’s economy, builders, and oral traditions [5.1–5.4] did the painter leave out?"
           }
         ],
-        "evidentialFilter": "Choose Your Best Evidence: Tick the 3 sharpest proofs (from Sundiata, Al-Umari, Ibn Battuta, Timbuktu, or Catalan Atlas) you will use to answer the enquiry.",
-        "partnerCheck": "Partner Check: Ask your partner why al-Saheli did NOT invent mudbrick mosques in Mali; your partner asks you how griots help historians.",
-        "verdictPrompt": "In one sentence, explain what Mansa Musa’s story reveals beyond gold alone."
+        "accessNote": "Inspect detail on Class Whiteboard or scan QR at home to view Mali sources.",
+        "image": "/images/medieval_world_connected/l05_src_e_catalan_musa_detail.jpg",
+        "imageAlt": "Detail from the Catalan Atlas of c. 1375 showing Mansa Musa enthroned holding a golden orb",
+        "caption": "Catalan Atlas Detail (c. 1375): Mansa Musa drawn in Mallorca over 35 years after his death (BnF, Public Domain).",
+        "centerWidthMm": 96,
+        "haloHeightMm": 66,
+        "imageMaxHeightMm": 60,
+        "sourceLetter": "B",
+        "qrLabel": "Mali Sources",
+        "pairedHeading": "Step 2 • Test Outside Eyewitnesses Without Myths (Al-Umari 1337–38 & Ibn Battuta 1352–53)",
+        "pairedVoices": [
+          {
+            "label": "Al-Umari on Cairo (1337–38)",
+            "quote": "“Mansa Musa refused to kiss the ground: I came for the Pilgrimage... Gold’s value fell against silver for twelve years, yet he had to borrow silver on his return.”",
+            "attribution": "Mamluk Encyclopaedia (Source A)",
+            "prompt": "How does borrowing silver on the trip home bust the modern “$400B man” myth [5.3]?",
+            "lines": 2
+          },
+          {
+            "label": "Ibn Battuta in Mali (1352–53)",
+            "quote": "“They have a greater abhorrence of injustice than any other people... complete security.” (Yet he disliked Malian women walking unveiled and talking openly.)",
+            "attribution": "Maghribi Travelogue (Source B)",
+            "prompt": "Separate 1 proven fact about Mali’s state from 1 outsider bias [5.2, 5.5]:",
+            "lines": 2
+          }
+        ],
+        "closingStepHeading": "Step 3 • Final Judgement Beyond Gold Alone",
+        "closingQuestion": "Using three distinct pieces of evidence from [5.1–5.4], what does Mali reveal about power, faith, and craft beyond royal gold?",
+        "closingLines": 3
       },
       "key_individuals": [
         {
@@ -7457,7 +7540,7 @@
             "question": "Why did Western Europeans still feel they were on the edge of richer African and Asian markets in 1485?"
           }
         ],
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 6A covers Do Now recall from Enquiry 5, shared reading of Blocks [6.1]–[6.5] onto Page 12 Notes, and Sources A–C. Lesson 6B examines Sources D–E, completes the d3-geo Map + Significance Grid on Page 13, and culminates in the optional Synoptic Capstone Write-Up on pp. 14–15."
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 6A covers Do Now recall from Enquiry 5, shared reading of Blocks [6.1]–[6.5] onto Page 12 Notes, and Sources A–C. Lesson 6B examines Sources D–E, completes the d3-geo Map + Significance Grid on Page 13, and culminates in the optional Synoptic Capstone Write-Up on Page 14 Unexpected Museum & Page 15 Open Response."
       },
       "pair_share": [
         "How do Kilwa coins and Longquan celadon defeat colonial claims that Great Zimbabwe was “isolated”?",
@@ -7545,7 +7628,8 @@
               "text": "Strong evidence across six centuries proves the richest centres of trade, cities, and learning lay across the Islamic world, Asia, and Africa rather than Western Europe. After 900, Baghdad, Cairo, and Córdoba led science on cheap Arabic paper, while monsoon ships carried Chinese Longquan celadon to Kilwa’s coin-minting sultans and inland Great Zimbabwe’s 10,000–18,000 residents. Across West Africa, Mansa Musa’s Mali, Sonni Ali’s Songhai fleet (1468), and Askia Muhammad’s 1493 empire linked Timbuktu manuscripts and gold caravans straight into Cairo and the Mediterranean.\n\nAt the same time, historians must avoid exaggerating European weakness: Western Europe remained linked into these global currents even from the outer fringe. Sicilian King Roger II funded Al-Idrisi’s 1154 map, Edward I welcomed Mongol diplomat Rabban Bar Sauma in 1288, and Abraham Cresques honoured Mansa Musa on the 1375 Catalan Atlas. Yet when Portuguese ships reached West Africa around 1485, they traded strictly on African rulers’ terms—with Oba Ozolua of Benin sending his own ambassador to Lisbon to gather intelligence, while Fra Mauro’s 1450s map still chased Asian spices.\n\nOverall, I strongly agree that the medieval world had multiple thriving centres with Western Europe on its outer edge before 1500. Only after 1492 American voyages and 1498 Indian Ocean routes did European empires slowly begin tipping that global balance—a shift we will examine next in Year 8.",
               "verdict": "Exemplary KS3 synoptic capstone dismantling Eurocentrism and bridging smoothly to Year 8 Empire and Slavery."
             }
-          }
+          },
+          "inWorkbook": false
         }
       ],
       "quiz": [
@@ -8251,29 +8335,50 @@
       "banner_caption": "Aerial view of Great Zimbabwe’s dry-stone granite Great Enclosure in Masvingo (c. 13th–15th centuries), built without mortar to house 10,000–18,000 people and link plateau herds and reef gold to Kilwa and China (CC BY-SA 4.0).",
       "workbook_recto": {
         "archetype": "d3_geo_significance_matrix",
-        "kicker": "Global Map & Significance Grid",
+        "kicker": "Global Map & Cartographic Contrast",
         "title": "On the Edge of the World? Connected Centres c. 1350–1500",
-        "cornellBridge": "Pair the pre-1500 Afro-Eurasian map with [6.1–6.5] to weigh where power and trade centred before 1500.",
-        "question": "Trace the trade lines on the map, score Songhai, Benin, and Europe beside Great Zimbabwe/Kilwa, and weigh who led the world in 1485.",
-        "mapTitle": "Pre-1500 Connected Afro-Eurasia (Natural Earth GIS)",
+        "cornellBridge": "Trace pre-1500 global hubs on the Afro-Eurasia map [6.1–6.5], then contrast London Psalter (c. 1265) with Fra Mauro (c. 1450).",
+        "question": "Trace the trade networks across Afro-Eurasia, weigh Africa’s urban centres against Europe before 1500, and answer using Fra Mauro and Oba Ozolua.",
+        "mapTitle": "Step 1 • Trace Pre-1500 Connected Afro-Eurasia (Natural Earth GIS)",
+        "mapPrompt": "Annotate overland relays, Saharan trails, and monsoon shipping alongside Zimbabwe, Songhai, Benin, Kilwa, and Lisbon [6.1–6.4]:",
         "svg_url": "/images/medieval_world_connected/maps/mwc_enq6_connected_worlds_mono.svg",
-        "significanceRows": [
+        "splitColumns": [
           {
-            "criterion": "1. Great Zimbabwe & Kilwa (Example)",
-            "prompt": "Trade 3/3 • Rule 3/3 • Craft 3/3 — 11m stone walls, Kilwa gold coins & Chinese celadon."
+            "heading": "Great Zimbabwe, Kilwa & Songhai ([6.1–6.2])",
+            "prompt": "Select two concrete examples from your notes proving wealth, engineering, or strong rule across southern, eastern, or western Africa:"
           },
           {
-            "criterion": "2. Songhai & Timbuktu (1464–1500)",
-            "prompt": "Score Trade / Rule / Craft (1–3) + 1 proof fact from [6.2]:"
-          },
-          {
-            "criterion": "3. Benin & W. Europe (c. 1485)",
-            "prompt": "Compare Oba Ozolua (1485) vs Europe (Fra Mauro c. 1450) using [6.3–6.4]:"
+            "heading": "Benin & Europe’s Outer Edge ([6.3–6.4])",
+            "prompt": "Use evidence from your notes to explain why early contact before 1500 was a “trade of equals” rather than European control:"
           }
         ],
-        "evidentialFilter": "Choose Your Best Evidence: Circle the 3 sharpest pre-1500 facts that disprove Eurocentrism (the myth that Europe always led world trade).",
-        "partnerCheck": "Partner Check: Use Holmes & Standen (“multiple centres”) and Toby Green (“trade of equals”) to explain 1485 Benin–Lisbon ties.",
-        "verdictPrompt": "In one sentence, explain why Western Europe was still on the outer edge of world wealth before 1492–1498."
+        "significanceRows": [
+          {
+            "criterion": "Great Zimbabwe & Kilwa [6.1]",
+            "prompt": "Identify concrete evidence of southern and eastern African architecture, wealth, or oceanic trade."
+          },
+          {
+            "criterion": "Songhai & Timbuktu [6.2]",
+            "prompt": "Identify key rulers and how they built military and scholarly power along the Niger."
+          },
+          {
+            "criterion": "Kingdom of Benin & Europe [6.3–6.4]",
+            "prompt": "Identify how Benin traded and conducted diplomacy with Europe on equal terms."
+          }
+        ],
+        "bottomSource": {
+          "heading": "Audio-Tour Contrast • Psalter (1265) vs Fra Mauro (1450)",
+          "accessNote": "Compare maps in class or scan QR",
+          "image": "/images/medieval_world_connected/tour_london_psalter_map_1265.jpg",
+          "imageAlt": "London Psalter world map c. 1265 placing Jerusalem at the centre",
+          "imageWidthMm": 42,
+          "imageMaxHeightMm": 38,
+          "tourId": "mwc_cf_psalter_map_1265",
+          "qrLabel": "Map Tour",
+          "caption": "London Psalter Map (c. 1265, Jerusalem centred) vs Fra Mauro’s 1450 Venetian map [6.4] putting South on top.",
+          "prompt": "Why does moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) and 1485 Benin diplomacy prove the world had “multiple centres” [6.5] before 1500?",
+          "lines": 3
+        }
       },
       "key_individuals": [
         {

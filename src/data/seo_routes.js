@@ -9,11 +9,11 @@ export const SITE_ORIGIN = 'https://historystep.co.uk';
 export const SCHOOLS_SEO_PAGE = {
   slug: 'schools',
   aliases: ['for-schools', 'departments', 'for-departments'],
-  heading: 'For UK Schools & History Departments',
+  heading: 'For UK Schools, Heads of Department & MAT Curriculum Leads',
   seoTitle:
-    'For Schools & History Departments | 52 KS2, KS3 & GCSE Curriculum Packs | HistoryStep',
+    'For UK Schools & History Departments | 58 KS2, KS3 & GCSE Courses | HistoryStep',
   metaDescription:
-    'Zero-login UK History curriculum and printable classroom packs for Schools and History Departments across 52 courses (KS2, KS3, Edexcel, AQA & OCR GCSE): 2-Page Lesson Sheets, Master Textbooks, Pupil Workbooks, Retrieval Companions, and Studio Audio.',
+    'Curriculum and pedagogy showcase for UK History Heads of Department and MAT leads across 58 courses (KS2, KS3, Edexcel 1HI0, AQA 8145 & OCR J198): Core KS3 Edition v2, 2,866 Studio-voiced blocks, 1,770 Guided Source Tours, Pure Narrative Textbooks, Pupil Workbooks, and Retrieval Companions with zero student logins.',
   priority: '0.9',
 };
 
@@ -465,14 +465,19 @@ export const SEO_UNIT_ROUTES = [
   {
     unitId: 'first_british_empire',
     slug: 'first-british-empire',
-    aliases: ['british-empire-1600-1783'],
+    aliases: [
+      'british-empire-1600-1783',
+      'british-empire-1600-1838',
+      'ks3-transatlantic-slave-trade-abolition',
+      'slavery-and-abolition-ks3',
+    ],
     keyStage: 'Key Stage 3',
     examBoard: 'UK National Curriculum Key Stage 3 History',
-    heading: 'The First British Empire: Trade, Colonisation & Revolution (1600–1783)',
+    heading: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)',
     seoTitle:
-      'The First British Empire (1600–1783) | KS3 History Lessons & Revision | HistoryStep',
+      'First British Empire: Slavery, Resistance & Abolition (1600–1838) | KS3 History | HistoryStep',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, archival sources, audio read-alouds, and retrieval quizzes on the First British Empire (1600–1783): early America, the East India Company, transatlantic slavery, resistance, and the American Revolution.',
+      'Interactive UK Key Stage 3 History lessons, archival sources, audio read-alouds, and retrieval quizzes on the First British Empire (1600–1838): Mughal Bengal, the Transatlantic Slave Trade & Zong Trial, Queen Nanny’s Maroons, the American Revolution, the Haitian Revolution, 1807 Abolition, and 1833–1838 Emancipation.',
     priority: '0.85',
   },
   {
@@ -491,14 +496,14 @@ export const SEO_UNIT_ROUTES = [
   {
     unitId: 'second_british_empire',
     slug: 'second-british-empire',
-    aliases: ['british-empire-1783-1914'],
+    aliases: ['british-empire-1783-1914', 'british-empire-1783-1965', 'decolonisation-india-africa-ks3'],
     keyStage: 'Key Stage 3',
     examBoard: 'UK National Curriculum Key Stage 3 History',
-    heading: 'The Second British Empire: Expansion, Resistance & Abolition (1783–1914)',
+    heading: 'The Second British Empire & Decolonisation (1783–1965)',
     seoTitle:
-      'The Second British Empire (1783–1914) | KS3 History Lessons & Revision | HistoryStep',
+      'The Second British Empire & Decolonisation (1783–1965) | KS3 History | HistoryStep',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, primary sources, and retrieval quizzes on the Second British Empire (1783–1914): abolitionism, the Indian Rebellion of 1857, the Scramble for Africa, and anti-colonial resistance.',
+      'Interactive UK Key Stage 3 History lessons, primary sources, and retrieval quizzes on the Second British Empire and Decolonisation (1783–1965): Portsmouth naval supremacy, Indian de-industrialisation, the 1857 Rebellion, the Scramble for Africa, Naoroji’s Drain of Wealth, India 1947 Partition, the 1956 Suez Crisis, and Africa’s Wind of Change.',
     priority: '0.85',
   },
   {
@@ -779,14 +784,14 @@ export const SEO_UNIT_ROUTES = [
   {
     unitId: 'ks2_local_history_detective',
     slug: 'ks2-local-history-detective',
-    aliases: ['local-history-study-ks2', 'history-on-our-doorstep-ks2'],
+    aliases: ['local-history-study-ks2', 'history-on-our-doorstep-ks2', 'ks3-local-history-study'],
     keyStage: 'Key Stage 2',
-    examBoard: 'UK National Curriculum Key Stage 2 Primary History',
+    examBoard: 'UK National Curriculum Key Stage 2 Primary & KS2–KS3 Bridge Local History',
     heading: 'History on Our Doorstep — Local History Detective Toolkit (Roman Towns to Living Memory)',
     seoTitle:
-      'KS2 Local History Study | Place-Names, OS Maps, High Streets, Census & War Memorials | HistoryStep',
+      'KS2 & KS3-Bridge Local History Study | Place-Names, OS Maps, High Streets, Census & War Memorials | HistoryStep',
     metaDescription:
-      'Complete UK Key Stage 2 Primary Local History Toolkit, classroom textbook, pupil workbook, and retrieval quizzes: Roman, Saxon & Viking place-names, 1880s Ordnance Survey maps, Tudor to Victorian High Streets, 1881 Census & School Logbooks, canals & stations, CWGC War Memorials, and oral history.',
+      'Complete UK Key Stage 2 & KS3-Bridge Local History Toolkit, classroom textbook, pupil workbook (incl. B&W Structured Spine KS3-Bridge edition), and retrieval quizzes: Roman, Saxon & Viking place-names, 1880s Ordnance Survey maps, Tudor to Victorian High Streets, 1881 Census & School Logbooks, canals & stations, CWGC War Memorials, and oral history.',
     priority: '0.85',
   },
 ];

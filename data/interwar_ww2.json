@@ -7111,15 +7111,15 @@
         "cornellBridge": "Use [5.1–5.5] (p. 10) to trace global Commonwealth routes onto the map, weigh victory against wartime strain, and inspect the 1944 Burma photograph.",
         "question": "Trace three regional contributions onto the map, contrast military impact with anti-colonial fallout, and analyse the 1944 Burma coalition photograph.",
         "mapTitle": "Global Commonwealth War Contribution (1939–1945)",
-        "mapPrompt": "On the map below, trace 3 routes (India/Burma, West & East Africa, Caribbean/Dominions) from [5.1–5.3] and note 1 cost of war (1943 Bengal Famine) in the margin:",
+        "mapPrompt": "On the map below, trace 3 routes (India/Burma, West & East Africa, Caribbean/Dominions) from [5.1–5.3] and note 1 wartime cost to colonies from [5.4] in the margin:",
         "splitColumns": [
           {
             "heading": "Vital to Allied Victory ([5.1–5.3])",
-            "prompt": "Key numbers, theatres & roles:"
+            "prompt": "Select two concrete facts on troop numbers, theatres, or roles ([5.1–5.3]):"
           },
           {
             "heading": "Price of War & Independence ([5.4–5.5])",
-            "prompt": "Bengal Famine, Quit India, 1947–48:"
+            "prompt": "Select two pressures, crises, or independence turning points from your notes ([5.4–5.5]):"
           }
         ],
         "evidentialFilter": "",
@@ -7135,7 +7135,6 @@
           "qrLabel": "Audio Tour",
           "imageWidthMm": 46,
           "imageMaxHeightMm": 34,
-          "fullWidthLines": true,
           "prompt": "Using this 1944 photograph and your map above, explain why the claim that “Britain stood alone” is misleading—and why veterans returned home demanding freedom:",
           "lines": 4,
           "autoFill": true
@@ -8542,9 +8541,8 @@
           "extract": "“We have a new weapon of unusual destructive force.” — President Harry Truman’s brief remark to Stalin at Potsdam, 24 July 1945.",
           "sourceLetter": "E",
           "qrLabel": "Source E",
-          "imageWidthMm": 48,
+          "imageWidthMm": 46,
           "imageMaxHeightMm": 34,
-          "fullWidthLines": true,
           "prompt": "Weighing the human toll of Hiroshima and Nagasaki against Truman and Stalin’s encounter at Potsdam, how far did the atomic bomb end one war while opening the Cold War?",
           "lines": 4,
           "autoFill": true

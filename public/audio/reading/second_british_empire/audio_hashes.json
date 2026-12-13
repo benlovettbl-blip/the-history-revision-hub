@@ -40,6 +40,14 @@
       "badge": "Studio Male Historian · Classic Literature",
       "words": 209,
       "updatedAt": "2026-11-23T18:37:59.752Z"
+    },
+    "r5": {
+      "hash": "f2848c0c6a9d166500c16cb6",
+      "bytes": 363788,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 206,
+      "updatedAt": "2026-12-13T13:35:56.536Z"
     }
   }
 }

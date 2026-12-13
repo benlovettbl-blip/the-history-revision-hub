@@ -408,7 +408,11 @@
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .ks3-tlab-pdf-btn,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-laptop-toggle-btn,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-laptop-mode,
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-laptop-mode-toggle {
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-laptop-mode-toggle,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .desktop-schools-entry,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #nav-schools,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-schools,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #footer-schools-link-wrap {
     display: none !important;
   }
 
@@ -1287,6 +1291,20 @@
 /* Mobile pupil mode already renders its own 1-tap Choose Subjects card above the fold */
 body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
   display: none !important;
+}
+
+/* Keep /schools/ showcase nav & footer entry points desktop-only and excluded in KS2 pupil mode */
+body.ks2-mode-active .desktop-schools-entry,
+body.ks2-mode-active #nav-schools,
+body.ks2-mode-active #btn-header-schools,
+body.ks2-mode-active #footer-schools-link-wrap {
+  display: none !important;
+}
+
+@media (max-width: 1080px) {
+  #btn-header-schools {
+    display: none !important;
+  }
 }
 
 /* ==========================================================================

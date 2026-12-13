@@ -4,8 +4,8 @@
   "optionCode": "KS3",
   "paperType": "KS3",
   "paperLabel": "Key Stage 3 History",
-  "courseTitle": "The Second British Empire, 1783–1914",
-  "examDateBoundary": "1783–1914",
+  "courseTitle": "The Second British Empire & Decolonisation (1783–1965)",
+  "examDateBoundary": "1783–1965",
   "disclaimer": "The History Revision Hub — Key Stage 3 Curriculum Knowledge & Revision Mind Map.",
   "root": {
     "id": "root",
@@ -1653,6 +1653,95 @@
                         "gloss": "Organised self-rule push by 1914"
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "left",
+        "color": "#c2410c",
+        "label": "Part 4: Decolonisation",
+        "dateChip": "1930–1965",
+        "lessonIndex": 5,
+        "stageIndex": 0,
+        "searchTerm": "Decolonisation",
+        "gloss": "Gandhi’s Salt March, 1947 Partition of India, the 1956 Suez Crisis, Ghana 1957, Wind of Change, and Commonwealth.",
+        "children": [
+          {
+            "id": "kt4_6",
+            "code": "6",
+            "tier": 2,
+            "label": "6. Decolonisation",
+            "dateChip": "1930–1965",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Partition",
+            "q2Chain": "1930 Salt March & 1945 Debt → 1947 Partition & 1956 Suez → Ghana 1957, Wind of Change & Commonwealth",
+            "gloss": "Causal Chain: Salt March & WWII Debt → 1947 Partition & Suez 1956 → Ghana, Kenya & Commonwealth.",
+            "children": [
+              {
+                "id": "kt4_6_s1",
+                "tier": 3,
+                "label": "India 1947 & Partition",
+                "dateChip": "1930–1947",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Gandhi",
+                "gloss": "Gandhi’s 1930 Salt March, Attlee’s post-war debt, Mountbatten’s rushed exit, and 14m Partition refugees.",
+                "children": [
+                  {
+                    "id": "kt4_6_s1_c1",
+                    "tier": 4,
+                    "label": "Salt March & WWII debt",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Salt March",
+                    "gloss": "1930 Dandi Salt March and 2.5m Indian WWII troops left Attlee unable to afford rule."
+                  },
+                  {
+                    "id": "kt4_6_s1_c2",
+                    "tier": 4,
+                    "label": "Five-week Partition border",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Radcliffe",
+                    "gloss": "August 1947 exit displaced 14 million refugees across Punjab and Bengal."
+                  }
+                ]
+              },
+              {
+                "id": "kt4_6_s2",
+                "tier": 3,
+                "label": "Suez 1956 & Wind of Change",
+                "dateChip": "1956–1965",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Suez",
+                "gloss": "Eisenhower forced Britain out of Suez in 1956; Nkrumah freed Ghana in 1957 and Kenyatta led Kenya in 1963.",
+                "children": [
+                  {
+                    "id": "kt4_6_s2_c1",
+                    "tier": 4,
+                    "label": "Suez Crisis pound threat",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Eisenhower",
+                    "gloss": "US financial pressure forced Eden’s retreat from Port Said."
+                  },
+                  {
+                    "id": "kt4_6_s2_c2",
+                    "tier": 4,
+                    "label": "Ghana 1957 & Windrush",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Commonwealth",
+                    "gloss": "Macmillan’s 1960 Cape Town warning and the 1948 Nationality Act reshaped Commonwealth and Britain."
                   }
                 ]
               }
