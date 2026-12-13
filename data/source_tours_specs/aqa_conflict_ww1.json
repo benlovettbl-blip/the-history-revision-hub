@@ -1,5 +1,6 @@
 {
   "unitId": "aqa_conflict_ww1",
+  "preserveExisting": true,
   "tours": [
     {
       "id": "aqaww1_l01_banner",
@@ -1487,6 +1488,138 @@
           "originX": 50,
           "originY": 50,
           "text": "Unlike Germany’s deadly Turnip Winter famine, Britain conquered queues with mandatory 1918 ration cards and escorted Atlantic food convoys—proving home-front stamina held decisive."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l08_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_8_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_flora_sandes.jpg"
+      ],
+      "title": "Sergeant Major Flora Sandes (Serbian Army Volunteer)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • BEYOND THE WESTERN FRONT",
+      "image": "/images/aqa_conflict_ww1/ki_flora_sandes.jpg",
+      "credit": "Flora Sandes (top left in uniform, raising right hand) with Serbian soldiers and villagers during the First World War (Public Domain).",
+      "styleSuffix": "speaking with lively admiration for an overlooked front-line figure",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hand Raised in Serbian Khaki",
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 22,
+          "text": "Spot Yorkshire-born nurse Flora Sandes standing top-left in a peaked Serbian officer’s cap and military tunic, raising her right arm above the cheering crowd."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fighting Across the Balkans",
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 44,
+          "text": "Surrounded here by Serbian soldiers and villagers, she enlisted as a front-line riflewoman in 1915, survived shrapnel wounds, and earned Serbia’s highest gallantry cross."
+        },
+        {
+          "id": "b3",
+          "label": "3. Not Only Flanders Mud",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Her story reminds us the First World War raged across Balkan mountains, Gallipoli beaches, and distant seas—far wider than Western Front trenches alone."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l10_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_10_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_douglas_haig.jpg"
+      ],
+      "title": "Field Marshal Sir Douglas Haig (BEF Commander, 1915–1918)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • BACKS TO THE WALL, APRIL 1918",
+      "image": "/images/aqa_conflict_ww1/ki_douglas_haig.jpg",
+      "credit": "Field Marshal Sir Douglas Haig in dress uniform, c. 1917–1919 (Library of Congress / Public Domain).",
+      "styleSuffix": "speaking with balanced historical clarity on command under crisis",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Oak-Leaf Collar & Cool Gaze",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 44,
+          "text": "Look closely at Field Marshal Douglas Haig’s stiff oak-leaf embroidered collar and rigid profile—British commander through both the Somme and crisis-stricken 1918."
+        },
+        {
+          "id": "b2",
+          "label": "2. Five Clasp Medals of Empire",
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 72,
+          "text": "Beneath his breast ribbon bar shine imperial medals from Sudan and South Africa, plus gleaming grand-cross stars of Victorian military duty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Holding the Channel Ports",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "When Ludendorff’s stormtroopers broke British lines in March 1918, Haig issued his famous Backs to the Wall order—halting Germany before launching combined-arms victory."
+        }
+      ]
+    },
+    {
+      "id": "aqaww1_l11_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_ww1_lesson_11_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_david_lloyd_george.jpg"
+      ],
+      "title": "Prime Minister David Lloyd George (1916–1922)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • TOTAL WAR & UNIFIED COMMAND",
+      "image": "/images/aqa_conflict_ww1/ki_david_lloyd_george.jpg",
+      "credit": "Philip de László, Unfinished oil portrait of David Lloyd George, c. 1924 (National Portrait Gallery / Public Domain).",
+      "styleSuffix": "speaking with sharp insight into political leadership and industrial war",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Quick Brushes, Quicker Mind",
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 32,
+          "text": "Notice how loose, rapid oil brushstrokes sketch only Lloyd George’s silver hair, thick moustache, and watchful eyes out of a warm brown ground."
+        },
+        {
+          "id": "b2",
+          "label": "2. Munitions, Convoys & Food",
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 48,
+          "text": "From shells factories in 1915 to forcing reluctant Admirals to adopt Atlantic convoys, Britain’s Welsh ‘Wizard’ reorganised total home-front production behind the army."
+        },
+        {
+          "id": "b3",
+          "label": "3. Forcing Allied Unity in 1918",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "In March 1918, Lloyd George backed appointing Marshal Foch as supreme Allied commander—letting coordinated British, French, Imperial, and American blows shatter Germany."
         }
       ]
     }

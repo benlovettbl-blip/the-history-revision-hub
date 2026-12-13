@@ -716,6 +716,133 @@
           "text": "Scan right beneath the thatched huts. Hungry mothers, infants, and slumped villagers wait in the dust—engraved in 1877 while Indian wheat sailed for Britain."
         }
       ]
+    },
+    {
+      "id": "sbe_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "second_british_empire_lesson_6_banner"
+      ],
+      "title": "Cheers in Cairo: Defying an Empire (1956)",
+      "eyebrow": "LESSON SCENE SETTER • CAIRO, 1956",
+      "image": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+      "credit": "Press photograph of Egyptian President Gamal Abdel Nasser greeted by crowds in Cairo after the nationalisation of the Suez Canal, 1956 (Public Domain).",
+      "styleSuffix": "speaking with crisp BBC documentary energy and warm curiosity",
+      "watchQuestion": "Look closely at the crowd’s uniforms, the balconies above, and the grinning man waving from the open car: why did this street celebration shake London so deeply?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Man in the Open Car",
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 42,
+          "text": "Why is this smiling man waving a white cloth above a cheering Cairo crowd while British ministers panic in London?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Balconies & Bilingual Streets",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 16,
+          "text": "Glance up past his raised arm. Spectators hang off concrete balconies right beside English and Arabic signs from an older colonial Cairo."
+        },
+        {
+          "id": "b3",
+          "label": "3. Soldiers & Civilians Pressing In",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 74,
+          "text": "Down around the car, army berets and ordinary street crowds surge together. President Nasser has just seized the Suez Canal — how will Britain answer?"
+        }
+      ]
+    },
+    {
+      "id": "sbe_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "second_british_empire_lesson_6_cameo"
+      ],
+      "title": "Kwame Nkrumah: From Prison Cell to Prime Minister",
+      "eyebrow": "KEY INDIVIDUAL CLUE • GOLD COAST TO GHANA",
+      "image": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
+      "credit": "Archival press portrait of Kwame Nkrumah (1909–1972), first Prime Minister of independent Ghana (Public Domain).",
+      "styleSuffix": "speaking with warm, thoughtful authority and an inviting edge of intrigue",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Quiet Gaze",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 36,
+          "text": "Six years before winning his country’s freedom, the man in this crisp dark suit was locked inside a British colonial prison."
+        },
+        {
+          "id": "b2",
+          "label": "2. A World Stage",
+          "scale": 2.1,
+          "originX": 72,
+          "originY": 16,
+          "text": "Notice the faint edge of an official seal right behind his head. Kwame Nkrumah learned early how to address global powers as an equal."
+        },
+        {
+          "id": "b3",
+          "label": "3. First Domino in Africa",
+          "scale": 1.45,
+          "originX": 48,
+          "originY": 62,
+          "text": "In March 1957, Ghana became the first sub-Saharan colony to break free from British rule. Could London stop the wave that followed?"
+        }
+      ]
+    },
+    {
+      "id": "sbe_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "sbe_l6_src_b"
+      ],
+      "matchImageSubstrings": [
+        "cw_l4_b4_suez_port_said_nov_1956"
+      ],
+      "title": "Burning Oil at Port Said (5 November 1956)",
+      "eyebrow": "AERIAL RECONNAISSANCE • IWM MH 23509",
+      "image": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+      "credit": "Royal Navy Fleet Air Arm aerial photograph of burning oil depots at Port Said, Egypt, 5 November 1956 (IWM MH 23509, Crown Copyright Expired).",
+      "styleSuffix": "speaking with sharp analytical clarity and measured documentary tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Reconnaissance Crosshairs",
+          "scale": 1.95,
+          "originX": 20,
+          "originY": 82,
+          "text": "Notice the crisp black camera crosshairs along the frame’s edges — this was shot from a Royal Navy aircraft watching Port Said’s oil tanks explode."
+        },
+        {
+          "id": "b2",
+          "label": "2. Offshore Gunboats",
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 24,
+          "text": "Look beyond the harbour into the pale Mediterranean. Dark silhouettes of British and French warships sit offshore, proving London still had real firepower."
+        },
+        {
+          "id": "b3",
+          "label": "3. Smoke Over a Broken Gamble",
+          "scale": 1.7,
+          "originX": 60,
+          "originY": 44,
+          "text": "Yet that towering black plume hides a political disaster. Furious American financial pressure forced Britain to retreat within days — ending its days as a solo superpower."
+        }
+      ]
     }
   ]
 }

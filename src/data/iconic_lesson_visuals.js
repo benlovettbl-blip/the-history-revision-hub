@@ -1033,7 +1033,7 @@ export const ICONIC_LESSON_VISUALS = {
     },
     l7_global_protest_bristol_mexico: {
       cardImage: "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
-      heroCameo: "/images/post_war_britain/claudia_jones_portrait.jpg",
+      heroCameo: "/images/upgraded/ks3-modern/pwb_l3_block4_claudia_jones_1948.jpg",
       cameoAlt: "Claudia Jones (1915–1964), founder of London’s West Indian Gazette and the 1959 Caribbean Carnival",
     },
   },
@@ -2213,8 +2213,8 @@ export const ICONIC_LESSON_VISUALS = {
     },
     lesson_8: {
       cardImage: "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
-      heroCameo: "/images/aqa_conflict_ww1/ki_mustafa_kemal.jpg",
-      cameoAlt: "Mustafa Kemal — Ottoman Divisional Commander at Gallipoli (Later Atatürk)",
+      heroCameo: "/images/aqa_conflict_ww1/ki_flora_sandes.jpg",
+      cameoAlt: "Sergeant Major Flora Sandes — British Volunteer Soldier in the Serbian Army",
     },
     lesson_9: {
       cardImage: "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
@@ -2225,13 +2225,13 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
       cardFit: "contain",
       cardPosition: "center 20%",
-      heroCameo: "/images/aqa_conflict_ww1/ki_erich_ludendorff.jpg",
-      cameoAlt: "General Erich Ludendorff — First Quartermaster-General of Germany (1916–1918)",
+      heroCameo: "/images/aqa_conflict_ww1/ki_douglas_haig.jpg",
+      cameoAlt: "Field Marshal Sir Douglas Haig — Commander-in-Chief, British Expeditionary Force (1915–1918)",
     },
     lesson_11: {
       cardImage: "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
-      heroCameo: "/images/aqa_conflict_ww1/ki_ferdinand_foch.jpg",
-      cameoAlt: "Marshal Ferdinand Foch — Supreme Allied Commander (March–November 1918)",
+      heroCameo: "/images/aqa_conflict_ww1/ki_david_lloyd_george.jpg",
+      cameoAlt: "David Lloyd George — British Prime Minister (1916–1922)",
     },
     lesson_12: {
       cardImage: "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",

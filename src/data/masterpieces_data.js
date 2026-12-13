@@ -3389,4 +3389,230 @@ export const MASTERPIECES_DATA = [
         'Thin birchwood leaves folded cleanly down the middle like a greeting card, tied with string through the edge notches so nobody could peek inside.',
     },
   },
+  {
+    id: 'catalan_atlas_mansa_musa_1375',
+    kind: 'painting',
+    weekTitle: 'Illuminated World Map · Medieval West Africa & Mediterranean',
+    title: 'Mansa Musa on the Catalan Atlas',
+    artist: 'Abraham Cresques & Workshop',
+    artistDates: '1325–1387',
+    date: 'c. 1375',
+    medium: 'Ink, pigments and gold leaf on vellum',
+    location: 'Bibliothèque nationale de France, Paris (MS Espagnol 30)',
+    dimensions: 'Sheet 6 · 65 cm × 50 cm',
+    image: '/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg',
+    curatorBadge: 'Illuminated Atlas · Mali & Mediterranean Trade',
+    curatorHook:
+      'A European gold crown, a French-style sceptre, real Saharan towns in red ink — and hammered gold leaf at the centre of the medieval world.',
+    thematicLinks: [
+      'Mansa Musa, Mali & Trans-Saharan Gold Trade',
+      'Timbuktu, Taghaza & Islamic West Africa',
+      'How European Cartographers Imagined Africa Before 1492',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Spot what Mansa Musa is wearing on his head and holding in his left hand: why would a Jewish mapmaker on a Spanish island paint an African Muslim emperor with European royal symbols?',
+        teacherHint:
+          'Abraham Cresques had never crossed the Sahara, so he blended real North African merchant reports (Taghaza, Timbuktu, bare feet on a divan) with familiar European symbols of kingship to show his respect.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Why did Abraham Cresques use real hammered gold leaf right between Mansa Musa’s fingertips — and what real Saharan towns did he write in red ink beside him?',
+      reveal:
+        'Gold leaf physically draws the viewer’s eye to Mali’s wealth, while red ink marks real trade hubs — Taghaza (salt), Tenbuch (Timbuktu), and Ciutat de Melly (Mali) — learned from Mediterranean caravan traders.',
+    },
+  },
+  {
+    id: 'waaf_operations_room_duxford_1940',
+    kind: 'artefact',
+    weekTitle: 'Archival Photograph · Battle of Britain',
+    title: 'WAAF Operations Room at RAF Duxford',
+    artist: 'RAF Official Photographer',
+    artistDates: 'Second World War',
+    date: 'September 1940',
+    medium: 'Archival monochrome photograph',
+    location: 'Imperial War Museums, London (CH 1419)',
+    dimensions: 'Sector “G” Operations Room',
+    image: '/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg',
+    curatorBadge: 'Archival Photograph · Dowding System Nerve Centre',
+    curatorHook:
+      'Wicker garden chairs, a ‘Careless Talk’ poster, and four calm WAAF operators holding the Battle of Britain sky.',
+    thematicLinks: [
+      'The Battle of Britain & Dowding Radar System',
+      'Women’s Auxiliary Air Force (WAAF) Ground Operations',
+      'Why Integrated Intelligence Beat Raw Numbers in 1940',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look past the four women wearing radar headsets: what three clues in the furniture, wall posters, and wooden racks reveal how this quiet room steered RAF Spitfires?',
+        teacherHint:
+          'Lightweight wicker garden chairs didn’t scrape loudly over floorboards during crackly radio calls; the ‘Friendly Aircraft’ racks tracked squadrons; and the coastal map table turned radar echoes into scramble orders in minutes.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Spot the small printed warning pinned silently in the top-left corner behind the RAF corporal’s shoulder: why was secrecy so fiercely guarded inside Sector “G”?',
+      reveal:
+        '‘CARELESS TALK COSTS LIVES’ — if German intelligence realised how fast Britain’s radar-linked Sector Rooms intercepted raids, the entire Dowding air-defence network would be targeted.',
+    },
+  },
+  {
+    id: 'wolcott_belzoni_jim_crow_cinema_1939',
+    kind: 'artefact',
+    weekTitle: 'Archival Documentary Photograph · Jim Crow South',
+    title: 'Segregated Cinema Staircase, Belzoni',
+    artist: 'Marion Post Wolcott',
+    artistDates: '1910–1990',
+    date: 'October 1939',
+    medium: 'Archival black-and-white gelatin silver print',
+    location: 'Library of Congress (FSA/OWI Collection)',
+    dimensions: 'Belzoni, Mississippi',
+    image: '/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg',
+    curatorBadge: 'Archival Photograph · Everyday Jim Crow Segregation',
+    curatorHook:
+      'A smiling Dr. Pepper billboard above a harsh outside staircase — exposing Jim Crow without a single caption.',
+    thematicLinks: [
+      'Everyday Segregation Under Jim Crow Laws',
+      'FSA Documentary Photography & Visual Contrast',
+      'Why Brown v. Board Alone Could Not Dismantle Daily Separation',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Compare the giant soda billboard at the top with the painted arrows and doorways beneath the staircase: how does Marion Post Wolcott show segregation enforced by architecture itself?',
+        teacherHint:
+          'There are no police officers in sight — instead, the building channels Black patrons up an exposed outside staircase (‘COLORED · ADM. 10¢’) while placing a ‘WHITE MEN ONLY’ doorway underneath.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Look directly underneath the bottom of the white concrete steps on the far left: what second sign did Marion Post Wolcott catch in the exact same frame?',
+      reveal:
+        'A small doorway stencilled ‘WHITE MEN ONLY’ tucked straight under the outside stairs — turning a Saturday-afternoon cinema into a physical map of racial hierarchy.',
+    },
+  },
+  {
+    id: 'david_napoleon_alps_1801',
+    title: 'Napoleon Crossing the Alps',
+    artist: 'Jacques-Louis David',
+    year: '1801',
+    category: 'European Revolutions & Propaganda',
+    categoryBadge: 'Oil on Canvas · Year IX (1801)',
+    eraTag: 'Consular France • 1801',
+    image: '/images/age_of_revolutions/l03_banner_napoleon_alps_david.jpg',
+    credit:
+      'Jacques-Louis David, Napoleon Crossing the Saint-Bernard Pass (1801). Château de Malmaison (Public Domain).',
+    audioDuration: '1:48',
+    tourId: 'masterpiece_david_napoleon_alps_1801',
+    summary:
+      'Commissioned to celebrate Bonaparte’s 1800 Italian campaign, David transformed a cautious Alpine crossing on a sure-footed mule into Europe’s most famous political spin.',
+    curatorialHook:
+      'Bonaparte refused to sit for the canvas—preferring a rearing white stallion and chiselled granite names beside Hannibal and Charlemagne over a grey coat on a mule.',
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Scan the dark leather chest strap crossing the horse’s shoulder: what quiet Revolutionary calendar detail did Jacques-Louis David tuck right onto the harness?',
+      reveal:
+        'Painted along the harness sits “L. DAVID L’AN IX” — signing the triumph in Year Nine of the French Revolutionary calendar rather than 1801.',
+    },
+  },
+  {
+    id: 'kilburn_kennington_chartists_1848',
+    title: 'The Great Chartist Meeting on Kennington Common',
+    artist: 'William Edward Kilburn',
+    year: '1848',
+    category: 'Protest, Reform & Early Photography',
+    categoryBadge: 'Daguerreotype Plate · 10 April 1848',
+    eraTag: 'Victorian Britain • 1848',
+    image: '/images/age_of_revolutions/l04_src_d_kennington_1848.jpg',
+    credit:
+      'William Edward Kilburn, Daguerreotype of the Chartist Meeting on Kennington Common (1848). Royal Collection Trust (Public Domain).',
+    audioDuration: '1:48',
+    tourId: 'masterpiece_kilburn_kennington_chartists_1848',
+    summary:
+      'Captured from a pub window on a silvered copper plate during Europe’s Year of Revolutions, Britain’s earliest crowd photograph shows calm petitioning instead of armed street barricades.',
+    curatorialHook:
+      'Look at the speaker carriage on the left: its backwards painted “2” proves this is an uncropped camera plate bought by Prince Albert to judge Chartism firsthand.',
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Check the painted number on the pale horse-drawn wagon and the dark smeared streaks near the grass path: what two technical clues prove this came straight from an 1848 camera?',
+      reveal:
+        'A mirror-reversed “2” from the silver plate optics, plus ghostly motion blurs showing how long bystanders had to stand still during exposure.',
+    },
+  },
+  {
+    id: 'haydon_antislavery_1840',
+    title: 'The Anti-Slavery Society Convention, 1840',
+    artist: 'Benjamin Robert Haydon',
+    year: '1841',
+    category: 'Protest, Abolition & Democratic Rights',
+    categoryBadge: 'Oil on Canvas · June 1840 Gathering',
+    eraTag: 'Victorian Britain • 1840–1841',
+    image: '/images/aqa_power_people/l11_banner_antislavery_1840.jpg',
+    credit:
+      'Benjamin Robert Haydon, The Anti-Slavery Society Convention, 1840 (1841). National Portrait Gallery (Public Domain).',
+    audioDuration: '1:57',
+    tourId: 'masterpiece_haydon_antislavery_1840',
+    summary:
+      'Capturing 130 international abolitionists inside London’s Exeter Hall, Haydon placed formerly enslaved Jamaican deacon Henry Beckford front-centre while sidelining barred women delegates along the edges.',
+    curatorialHook:
+      'An abolitionist landmark that inadvertently launched the transatlantic women’s rights movement when male organisers pushed female delegates behind the rails.',
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Scan front-centre directly below Thomas Clarkson’s raised hand, then look along the left margin: what deliberate placement and quiet exclusion sit in the same room?',
+      reveal:
+        'Formerly enslaved Jamaican deacon Henry Beckford anchors the front row while barred women abolitionists sit sidelined in bonnets along the edges.',
+    },
+  },
+  {
+    id: 'pentagon_flower_power_1967',
+    title: 'A Flower for the Military Police (March on the Pentagon)',
+    artist: 'Sgt. Albert R. Simpson, U.S. Army',
+    year: '1967',
+    category: 'Anti-War Protest & Media Power',
+    categoryBadge: 'U.S. Army Photograph · 21 October 1967',
+    eraTag: 'Vietnam Anti-War Era • 1967',
+    image: '/images/aqa_conflict_asia/l10_banner_pentagon_protest_1967.jpg',
+    credit:
+      'Sgt. Albert R. Simpson, U.S. Army, March on the Pentagon, 21 October 1967. U.S. National Archives (NARA 594360, Public Domain).',
+    audioDuration: '1:53',
+    tourId: 'masterpiece_pentagon_flower_power_1967',
+    summary:
+      'Taken by an official U.S. Army photographer on the Pentagon lawn, this charged standoff frames a lone red carnation offered across a slack rope to teenage Military Police.',
+    curatorialHook:
+      'Behind the flower stretches a quiet handwritten sign appealing to anti-war GIs — proving civilian dissent and soldiers inside the ranks overlapped by 1967.',
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Look right beneath the demonstrator’s outstretched striped sleeve toward the lawn edge: what overlooked white sign changes the meaning of this gentle flower gesture?',
+      reveal:
+        'A placard reading “FREE YAWF LEADERS JAILED FOR AIDING ANTI-WAR G.I.s” — reaching straight across the fence to serving American soldiers.',
+    },
+  },
 ];

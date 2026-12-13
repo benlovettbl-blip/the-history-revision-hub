@@ -10185,6 +10185,1175 @@
           "text": "Step back to the whole fragile letter. <short pause> Those four scratched words are the oldest Latin handwriting by a woman — turning cold fort ruins back into living homes."
         }
       ]
+    },
+    {
+      "id": "masterpiece_catalan_atlas_mansa_musa_1375",
+      "mode": "source_tour",
+      "kind": "painting",
+      "title": "Mansa Musa on the Catalan Atlas",
+      "eyebrow": "Abraham Cresques · Majorca, c. 1375",
+      "image": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
+      "credit": "Abraham Cresques (and workshop), Sheet 6 of the Catalan Atlas, c. 1375, ink, pigments and gold leaf on vellum. Bibliothèque nationale de France (Public Domain).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the European royal object that a Muslim emperor in Mali would never have held — or press Listen.",
+        "targetX": 64,
+        "targetY": 26,
+        "radius": 14,
+        "hitText": "Spot-on — that French-style fleur-de-lis sceptre! Listen to why a Majorcan mapmaker put it in Mansa Musa’s hand.",
+        "missText": "Close! Watch what Mansa Musa is gripping in his left hand — and what’s perched on his head..."
+      },
+      "archivalPrompt": "How can a medieval European map be both deeply respectful of an African empire and full of European guesswork?",
+      "classChallenge": "Spot two details Abraham Cresques got right from Saharan merchant reports, and two details he borrowed from European kingship.",
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 56,
+          "y": 22,
+          "cue": "European gold crown",
+          "prompt": "Why did Cresques paint a West African Muslim ruler wearing a European trefoil crown?"
+        },
+        {
+          "num": 2,
+          "x": 38,
+          "y": 31,
+          "cue": "Gleaming gold orb",
+          "prompt": "Why is this glowing disc of gold leaf literally the brightest spot on the sheet?"
+        },
+        {
+          "num": 3,
+          "x": 28,
+          "y": 67,
+          "cue": "Tenbuch (Timbuktu)",
+          "prompt": "Red ink names Timbuktu and Taghaza: how did a mapmaker on a Spanish island know real Saharan towns?"
+        },
+        {
+          "num": 4,
+          "x": 84,
+          "y": 20,
+          "cue": "Catalan inscription",
+          "prompt": "What does Cresques’s praise ('the richest and noblest lord') tell us about European attitudes before the Atlantic slave trade?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. A Puzzle in Gold Leaf",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "warm, curious British conversational art historian leaning in as if spotting something odd",
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.04,
+          "scale": 1.9,
+          "originX": 55,
+          "originY": 32,
+          "text": "Wait a minute — look closely at what this West African emperor is holding in his left hand. Is that a French fleur-de-lis sceptre?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Never Crossed the Sahara",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "warm, amused British historian replying immediately with natural conversational energy",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.22,
+          "scale": 2.1,
+          "originX": 62,
+          "originY": 25,
+          "text": "It really is! And look up at the trefoil crown perched on his head. The man who painted this — Abraham Cresques, a Jewish master mapmaker working on the island of Majorca around 1375 — had never set foot in Mali."
+        },
+        {
+          "id": "b2",
+          "label": "3. Real Towns in Red Ink",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "intrigued, brisk British voice pivoting to a sharp visual counter-clue",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.15,
+          "originX": 27,
+          "originY": 46,
+          "text": "Hold on, though — he wasn’t just making it all up! Look at the red ink running down the left side: Taghaza, Tenbuch, and Ciutat de Melly."
+        },
+        {
+          "id": "b3",
+          "label": "4. Salt, Timbuktu & Mali",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "enthusiastic, clear British historian jumping straight in",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.25,
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 68,
+          "text": "Exact real places — the Saharan salt mines at Taghaza, Timbuktu, and the capital of Mali! Majorcan merchants traded right across the Mediterranean with North African caravan ports, so Cresques pumped them for every route and rumour."
+        },
+        {
+          "id": "b4",
+          "label": "5. The Brightest Spot on Vellum",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "vivid, appreciative British art historian slowing slightly to savour the craft",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.35,
+          "originX": 38,
+          "originY": 31,
+          "text": "And then he takes real hammered gold leaf and places it right between Mansa Musa’s fingertips — so your eye can’t help snapping straight to that glowing orb."
+        },
+        {
+          "id": "b5",
+          "label": "6. Wait — Why Bare Feet?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "curious, thoughtful British voice asking an honest viewer question",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.22,
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 74,
+          "text": "Which makes the lower half even more interesting. Bare feet crossed on a low red-cushioned divan — a subtle echo of how North African travellers described him, mixed straight in with European royal robes."
+        },
+        {
+          "id": "b6",
+          "label": "7. The Richest & Noblest Lord",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, earnest British voice reading out the manuscript’s praise",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.28,
+          "scale": 2.15,
+          "originX": 84,
+          "originY": 20,
+          "text": "And read the neat Catalan script beside his shoulder: ‘This Black lord is called Musse Melly... the richest and most noble king in all these lands, for the abundance of gold gathered in his territory.’"
+        },
+        {
+          "id": "b7",
+          "label": "8. Before the Atlantic World",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "reflective, unhurried British historian delivering a quiet perspective shift",
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "That single sentence turns modern assumptions upside down. More than a century before European ships crossed the Atlantic, a royal French gift map placed a West African Muslim emperor right at the summit of global wealth and respect."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_waaf_operations_room_duxford_1940",
+      "mode": "source_tour",
+      "kind": "artefact",
+      "title": "WAAF Operations Room at RAF Duxford (1940)",
+      "eyebrow": "Imperial War Museums · RAF Duxford, September 1940",
+      "image": "/images/interwar_ww2/l03_src_g_waaf_plotting_room_1940.jpg",
+      "credit": "RAF Official Photographer, WAAF Operators in Sector ‘G’ Operations Room at RAF Duxford, September 1940 (Imperial War Museums CH 1419, Crown Copyright Expired / Public Domain).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the secret wartime warning poster pinned silently on the wall — or press Listen.",
+        "targetX": 4,
+        "targetY": 13,
+        "radius": 14,
+        "hitText": "Eagle eyes! ‘CARELESS TALK COSTS LIVES’ — pinned right beside the nerve centre of the Battle of Britain.",
+        "missText": "Close! Check the very top-left corner of the plaster wall — and look at what those four women are sitting on..."
+      },
+      "archivalPrompt": "How does this single photograph overturn the myth that the Battle of Britain was won solely by lone pilots in Spitfires?",
+      "classChallenge": "Spot three clues inside this room — from the wooden racks to the chalkboard — that reveal how the Dowding radar system actually worked.",
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 48,
+          "y": 68,
+          "cue": "Wicker garden chairs",
+          "prompt": "Why were WAAF plotters inside a top-secret RAF nerve centre sitting in lightweight wicker armchairs?"
+        },
+        {
+          "num": 2,
+          "x": 4,
+          "y": 13,
+          "cue": "Careless Talk poster",
+          "prompt": "Why was secrecy so vital inside Sector ‘G’ Operations Room at RAF Duxford?"
+        },
+        {
+          "num": 3,
+          "x": 10,
+          "y": 74,
+          "cue": "‘Friendly Aircraft’ racks",
+          "prompt": "What were these labelled wooden marker racks used for during incoming Luftwaffe raids?"
+        },
+        {
+          "num": 4,
+          "x": 93,
+          "y": 64,
+          "cue": "Coastal map table",
+          "prompt": "How did headset links to this plotting table save precious minutes of Spitfire fuel?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Wait — Wicker Garden Chairs?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "warm, amused British conversational historian leaning in as if noticing something surprising",
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.04,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 66,
+          "text": "Hang on a second — look at what the women running the Battle of Britain are sitting in. Are those... cream wicker garden chairs?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Quiet, Light & Fast",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "warm, knowing British curator replying straight away with lively delight",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.22,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 46,
+          "text": "They really are! Fighter Command’s sector rooms were thrown together in a hurry during the summer of 1940 — and lightweight wicker chairs didn’t scrape loudly across floorboards while these WAAF operators listened to crackly radar headsets."
+        },
+        {
+          "id": "b2",
+          "label": "3. Top-Left Warning",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "curious, brisk British voice pointing to a tiny detail",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.3,
+          "originX": 6,
+          "originY": 14,
+          "text": "And look right up in the top-left corner behind the RAF corporal’s shoulder."
+        },
+        {
+          "id": "b3",
+          "label": "4. ‘Careless Talk Costs Lives’",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "sharp, clear British voice jumping immediately onto the clue",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 2.15,
+          "originX": 11,
+          "originY": 74,
+          "text": "‘Careless Talk Costs Lives.’ Because if you drop your eyes straight down to those wooden trays in the bottom left, you can read the label: ‘Friendly Aircraft’. Every numbered block tracked a real British fighter squadron in the sky."
+        },
+        {
+          "id": "b4",
+          "label": "5. The Real Nerve Centre",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "focused, energetic British historian gliding over to the map table",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.22,
+          "scale": 2.2,
+          "originX": 92,
+          "originY": 64,
+          "text": "Follow their headset wires across the floor to the right-hand edge — that’s the coastal plotting table at RAF Duxford. Within four minutes of coastal radar spotting German bombers over the Channel, these women moved wooden counters right across that map."
+        },
+        {
+          "id": "b5",
+          "label": "6. Weather on the Chalkboard",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "observant, brisk British voice catching one more tiny clue",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.25,
+          "originX": 66,
+          "originY": 6,
+          "text": "Even that tiny blackboard at the top gives away the stakes: cloud height at twenty-five thousand feet, visibility one to three miles, showers later."
+        },
+        {
+          "id": "b6",
+          "label": "7. Saving Spitfire Fuel",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "warm, engaged British voice connecting the dots",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.26,
+          "scale": 1.85,
+          "originX": 44,
+          "originY": 54,
+          "text": "Exactly — Hurricanes and Spitfires couldn’t afford to waste fuel patrolling empty clouds. This quiet room turned scattered pilots into the world’s first integrated air-defence network."
+        },
+        {
+          "id": "b7",
+          "label": "8. More Than Lone Aces",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "isPullBack": true,
+          "style": "warm, thoughtful British curator landing cleanly on a fresh lens",
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Films love the solitary fighter ace roaring through blue skies. This photograph reminds us that Britain survived September 1940 just as much because of four calm women in wicker chairs holding the whole sky in their hands."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_wolcott_belzoni_jim_crow_cinema_1939",
+      "mode": "source_tour",
+      "kind": "artefact",
+      "tone": "solemn",
+      "title": "Segregated Cinema Staircase, Belzoni (1939)",
+      "eyebrow": "Marion Post Wolcott · Mississippi, October 1939",
+      "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
+      "credit": "Marion Post Wolcott, Negro Going in Colored Entrance of Movie House on Saturday Afternoon, Belzoni, Mississippi, October 1939 (FSA / Library of Congress, Public Domain).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the tiny second segregation sign hidden directly underneath the concrete stairs — or press Listen.",
+        "targetX": 17,
+        "targetY": 82,
+        "radius": 14,
+        "hitText": "Sharp eyes — ‘WHITE MEN ONLY’, tucked right beneath the outside staircase Black moviegoers had to climb.",
+        "missText": "Look closely down at the bottom-left corner, tucked straight underneath the white staircase..."
+      },
+      "archivalPrompt": "How did photographer Marion Post Wolcott use sunlight, shadow, and billboards to expose Jim Crow without writing a single caption?",
+      "classChallenge": "Find three visual contrasts Wolcott framed inside this single shot — from the soda advert above to the doorway underneath the stairs.",
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 60,
+          "y": 18,
+          "cue": "‘Good For Life!’ advert",
+          "prompt": "Why did Wolcott tilt her lens high enough to include the huge cheerful Dr. Pepper billboard?"
+        },
+        {
+          "num": 2,
+          "x": 58,
+          "y": 66,
+          "cue": "Lone figure in dark suit",
+          "prompt": "Notice his sharp silhouette climbing the exposed outdoor concrete steps: what mood does that create?"
+        },
+        {
+          "num": 3,
+          "x": 30,
+          "y": 64,
+          "cue": "‘COLORED · ADM. 10¢’",
+          "prompt": "How did painted arrows like this make segregation feel permanent and unavoidable?"
+        },
+        {
+          "num": 4,
+          "x": 17,
+          "y": 82,
+          "cue": "‘WHITE MEN ONLY’ door",
+          "prompt": "What does placing a separate white doorway literally beneath the stairs show about daily Jim Crow rules?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Read the Top Half First",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "calm, piercing British photo-historian inviting close visual scrutiny",
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.04,
+          "scale": 1.95,
+          "originX": 60,
+          "originY": 18,
+          "text": "Look at the top half of this frame first — that giant, cheerful brick advert: ‘When You Drink a Dr. Pepper — Good For Life!’"
+        },
+        {
+          "id": "b1",
+          "label": "2. Now Drop Into the Shadow",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "quiet, incisive British historian responding immediately with controlled gravity",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 66,
+          "text": "And now drop your eye straight down that razor-sharp diagonal shadow. A lone Black man in a neat suit and trilby hat is climbing an exposed outdoor concrete staircase in blazing Mississippi sunshine."
+        },
+        {
+          "id": "b2",
+          "label": "3. Stencilled Onto Brick",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "measured, observant British voice pointing cleanly to the wall",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.25,
+          "originX": 30,
+          "originY": 64,
+          "text": "Look at the black arrow painted right along the railing: ‘Colored Admission, Ten Cents’."
+        },
+        {
+          "id": "b3",
+          "label": "4. Not an Accident of Composition",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "thoughtful, authoritative British historian unpacking the photographer’s craft",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 50,
+          "text": "That contrast wasn’t luck. The photographer was Marion Post Wolcott, hired by the US federal government in October 1939 to document everyday Southern life. She stepped back across the street and waited until a single dark figure hit that glaring white wall."
+        },
+        {
+          "id": "b4",
+          "label": "5. Look Directly Underneath",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "quietly stunned British voice zooming onto the hidden detail",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.3,
+          "originX": 17,
+          "originY": 82,
+          "text": "Wait — did you catch the tiny doorway tucked straight under the bottom of those stairs?"
+        },
+        {
+          "id": "b5",
+          "label": "6. ‘White Men Only’",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "sober, exact British historian letting the detail land",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 2.15,
+          "originX": 85,
+          "originY": 79,
+          "text": "‘White Men Only’ — right underneath the steps leading up to the hot roof balcony. And over on the right, a grinning cowboy hero sells Saturday-afternoon freedom in the movie case."
+        },
+        {
+          "id": "b6",
+          "label": "7. Architecture as Enforcement",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "reflective, crisp British curator connecting visual space to history",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.26,
+          "scale": 1.75,
+          "originX": 40,
+          "originY": 72,
+          "text": "There isn’t a single policeman or shouting mob anywhere in view — yet the building itself polices every footstep, separating who enters through the front lobby and who climbs the outside wall."
+        },
+        {
+          "id": "b7",
+          "label": "8. Why Laws Alone Weren’t Enough",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "quiet, dignified British historian delivering a lasting historical insight",
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Fifteen years later, the Supreme Court declared segregation illegal on paper — yet Wolcott’s frame explains why breaking Jim Crow took a whole generation willing to confront every doorway, counter, and staircase in America."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_david_napoleon_alps_1801",
+      "mode": "source_tour",
+      "title": "Napoleon Crossing the Alps",
+      "eyebrow": "Jacques-Louis David · 1801",
+      "tone": "standard",
+      "image": "/images/age_of_revolutions/l03_banner_napoleon_alps_david.jpg",
+      "credit": "Jacques-Louis David, Napoleon Crossing the Saint-Bernard Pass (oil on canvas, 1801). Château de Malmaison / Réunion des Musées Nationaux (Public Domain).",
+      "archivalPrompt": "A dazzling propaganda canvas commissioned in 1801 for France’s new First Consul. Take a moment to look closely before pressing Listen.",
+      "visualDare": {
+        "prompt": "The Hidden Signature: Tap the painted lettering where David quietly tucked his own name onto the horse’s harness — or press Listen.",
+        "targetX": 32,
+        "targetY": 44,
+        "radius": 14,
+        "hitText": "Sharp eye — painted right along the leather breast-strap is ‘L. DAVID L’AN IX’, signing the masterpiece in Revolutionary calendar Year Nine!",
+        "missText": "Look just under the horse’s raised neck across its dark leather chest strap..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Napoleon ordered this canvas without posing for a single sitting — preferring a roaring stallion over the real mule he actually rode. Why did visual exaggeration matter more to a new ruler than truth?",
+          "tip": "Look at his pointing hand, the swirling orange cloak, and the names carved into the foreground stone."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "In May 1800, Napoleon led 40,000 French troops over the icy Great Saint-Bernard Pass wearing a plain grey greatcoat and riding a local mule.",
+            "King Charles IV of Spain commissioned Jacques-Louis David’s grand equestrian canvas; Napoleon then ordered four extra workshop copies for Paris, Milan, and Versailles.",
+            "David chiselled BONAPARTE above HANNIBAL and KAROLUS MAGNUS (Charlemagne) onto the foreground granite."
+          ],
+          "task": "Write a 3-sentence gallery plaque explaining how David engineered political myth on canvas. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the carved historical comparison at bottom left, and Pin 2 on the realistic toil squeezed beneath the horse’s hooves."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 56,
+          "y": 26,
+          "cue": "Cloak & pointing hand",
+          "prompt": "Compare Napoleon’s calm stare with his wild horse and wind-whipped cape: what message does that contrast send?"
+        },
+        {
+          "num": 2,
+          "x": 32,
+          "y": 44,
+          "cue": "Breast-strap lettering",
+          "prompt": "Look along the horse’s chest harness: why use Revolutionary Year Nine instead of 1801?"
+        },
+        {
+          "num": 3,
+          "x": 14,
+          "y": 90,
+          "cue": "Carved granite names",
+          "prompt": "Whose names sit directly underneath Bonaparte’s on this Alpine rock?"
+        },
+        {
+          "num": 4,
+          "x": 30,
+          "y": 73,
+          "cue": "Artillery haulers behind",
+          "prompt": "Look beneath the horse’s belly: what does that tiny blue column of soldiers add to the drama?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Storm of Wind & Silk",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "lively, incisive British art historian admiring theatrical composition",
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.04,
+          "scale": 1.85,
+          "originX": 54,
+          "originY": 28,
+          "text": "Forget quiet royal portraits — this canvas explodes diagonally across the mountain in one violent sweep of gold-bordered orange silk."
+        },
+        {
+          "id": "b1",
+          "label": "2. Calm at the Epicentre",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "crisp, amused British historian unpacking propaganda right away",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 24,
+          "text": "And right inside the hurricane sits Napoleon Bonaparte without a hair out of place — one gloved finger jabbing straight upward toward destiny while his stallion rears over an icy cliff."
+        },
+        {
+          "id": "b2",
+          "label": "3. Not a Single Sitting",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "dry, observant British curator revealing studio reality",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.1,
+          "originX": 32,
+          "originY": 44,
+          "text": "Of course, he refused to pose in person — telling David that nobody cares whether a great commander’s portrait looks exact."
+        },
+        {
+          "id": "b3",
+          "label": "4. Signed on the Leather Strap",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "measured, curious British historian pointing out the signature",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 2.25,
+          "originX": 32,
+          "originY": 44,
+          "text": "So David dressed his own teenage son on a studio ladder, painted Napoleon’s sword and uniform in meticulous oil, and tucked his own name onto the leather chest strap: ‘L. David, Year Nine’."
+        },
+        {
+          "id": "b4",
+          "label": "5. Wait — What About the Mule?",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "light, sceptical British voice puncturing the hero myth",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 73,
+          "text": "Meanwhile, look tiny beneath the horse’s hooves — actual soldiers in blue coats are freezing as they haul heavy cannon carriages up the real snow."
+        },
+        {
+          "id": "b5",
+          "label": "6. Grey Coat, No Stallion",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "wry, authoritative British historian setting the historical record straight",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 60,
+          "text": "In May 1800, Bonaparte actually made the climb wrapped in a drab grey overcoat aboard a steady mountain mule led by a local Swiss peasant guide — far safer than a rearing Arabian horse on ice!"
+        },
+        {
+          "id": "b6",
+          "label": "7. Names Chiselled in Granite",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "focused, penetrating British curator looking down to the rock",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.26,
+          "scale": 2.3,
+          "originX": 14,
+          "originY": 90,
+          "text": "Drop straight down to the bottom-left boulder and read what David literally carved into the stone: Bonaparte right above Hannibal and Charlemagne — putting a twenty-minute mule ride into classical legend."
+        },
+        {
+          "id": "b7",
+          "label": "8. Five Copies Across Europe",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "crisp, reflective British historian delivering a memorable finish",
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Napoleon liked the fiction so much he had David’s workshop paint five nearly identical versions to hang across France and Italy — proving modern political spin was born in oil long before cameras existed."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_kilburn_kennington_chartists_1848",
+      "mode": "source_tour",
+      "title": "The Great Chartist Meeting on Kennington Common",
+      "eyebrow": "William Edward Kilburn · 10 April 1848",
+      "tone": "standard",
+      "image": "/images/age_of_revolutions/l04_src_d_kennington_1848.jpg",
+      "credit": "William Edward Kilburn, Daguerreotype of the Chartist Meeting on Kennington Common, 10 April 1848. Royal Collection Trust (Public Domain).",
+      "archivalPrompt": "One of Britain’s earliest crowd photographs, captured on a polished silver plate in 1848. Look carefully at the details before pressing Listen.",
+      "visualDare": {
+        "prompt": "The Photographic Glitch: Tap the backwards painted number that proves this tiny silver plate wasn’t corrected by an engraver — or press Listen.",
+        "targetX": 23,
+        "targetY": 48,
+        "radius": 14,
+        "hitText": "Spot on — that mirror-reversed ‘2’ on the horse-drawn speaker carriage reveals an authentic 1848 daguerreotype plate flipped left to right!",
+        "missText": "Scan across the pale wooden carriage parked on the middle-left above the crowd..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Conservative newspapers warned of armed revolution on 10 April 1848 — yet look at this camera plate bought by Prince Albert himself. What mood does Kilburn’s photograph capture instead?",
+          "tip": "Check the mix of hats in the crowd, the lack of weapons, and the open space at the edges."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 10 April 1848, Chartists gathered on Kennington Common behind five carts carrying their third national petition for working-class male votes.",
+            "Photographer William Edward Kilburn captured this silver-copper daguerreotype from an upper pub window; Queen Victoria and Prince Albert purchased it soon after.",
+            "Unlike Paris street barricades two months later, Chartist leader Feargus O’Connor cancelled the march on Parliament to keep order."
+          ],
+          "task": "Write a 3-sentence museum label contrasting this photograph with European revolutions in 1848. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the visual clue proving long camera exposure, and Pin 2 on an industrial landmark watching from the skyline."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 23,
+          "y": 48,
+          "cue": "Backwards ‘2’ on carriage",
+          "prompt": "Why does every painted sign inside an early daguerreotype plate appear back to front?"
+        },
+        {
+          "num": 2,
+          "x": 52,
+          "y": 46,
+          "cue": "Hats across the crowd",
+          "prompt": "Notice top hats beside workers’ caps: what kind of gathering does their posture suggest?"
+        },
+        {
+          "num": 3,
+          "x": 38,
+          "y": 82,
+          "cue": "Ghostly dark streaks",
+          "prompt": "Look near the muddy foreground fence: why do walking onlookers look like misty smudges?"
+        },
+        {
+          "num": 4,
+          "x": 34,
+          "y": 22,
+          "cue": "Smokestack on skyline",
+          "prompt": "What does that distant factory chimney remind you about Victorian South London?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. A Tiny Silver Mirror",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "intimate, inquisitive British curator leaning closely toward an early photograph",
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.04,
+          "scale": 1.85,
+          "originX": 23,
+          "originY": 48,
+          "text": "Zoom straight into the pale wooden carriage parked on the left side of this muddy field — see that painted number two?"
+        },
+        {
+          "id": "b1",
+          "label": "2. Backwards in 1848",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "crisp, excited British historian picking up the photographic clue immediately",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 2.25,
+          "originX": 23,
+          "originY": 48,
+          "text": "It’s completely mirror-reversed! That tiny glitch tells us immediately this isn’t a touched-up newspaper sketch: William Edward Kilburn captured it directly onto polished silver-copper from a pub window across the street."
+        },
+        {
+          "id": "b2",
+          "label": "3. Ghosts Along the Path",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "warm, observant British voice pointing to the motion blurs",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.15,
+          "originX": 38,
+          "originY": 82,
+          "text": "And look down at the bottom path — anyone walking past left smeared dark trails across the grass like ghosts."
+        },
+        {
+          "id": "b3",
+          "label": "4. Fifteen Seconds Still",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, engaging British historian explaining the 1848 tension",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 46,
+          "text": "Exactly — an 1848 daguerreotype needed several long seconds of stillness to register light. Which proves how remarkably calm the middle crowd really was while listeners stood rooted around the speaker wagons."
+        },
+        {
+          "id": "b4",
+          "label": "5. Top Hats Beside Flat Caps",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "measured, attentive British curator scanning the faces and skyline",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 22,
+          "text": "Look past the rows of shiny silk top hats and workers’ caps up to that smoking Hornsby factory chimney on the South London horizon."
+        },
+        {
+          "id": "b5",
+          "label": "6. Petition Instead of Pikes",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "thoughtful, authoritative British historian connecting the photograph to Europe",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 1.8,
+          "originX": 54,
+          "originY": 48,
+          "text": "Revolutions were toppling kings in Paris, Vienna, and Berlin that spring. Whitehall packed London’s bridges with soldiers and special constables, braced for armed insurrection — yet Chartists stacked five horse wagons with signatures, not barricades."
+        },
+        {
+          "id": "b6",
+          "label": "7. Why Royalty Bought the Plate",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "quietly fascinated British curator revealing the royal buyer",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.26,
+          "scale": 1.75,
+          "originX": 26,
+          "originY": 52,
+          "text": "Notice you can’t spot a single pike, musket, or broken window anywhere in frame — so vivid and reassuring that Prince Albert and Queen Victoria bought this little silver plate straight for their royal collection."
+        },
+        {
+          "id": "b7",
+          "label": "8. Patience Without Revolution",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "quiet, dignified British historian delivering a resonant closing reflection",
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "When Feargus O’Connor agreed to carry the petition inside three cabs instead of storming Westminster, Parliament laughed the demand out — yet almost every point on that Chartist banner eventually became British law."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_haydon_antislavery_1840",
+      "mode": "source_tour",
+      "title": "The Anti-Slavery Society Convention, 1840",
+      "eyebrow": "Benjamin Robert Haydon · 1841",
+      "tone": "standard",
+      "image": "/images/aqa_power_people/l11_banner_antislavery_1840.jpg",
+      "credit": "Benjamin Robert Haydon, The Anti-Slavery Society Convention, 1840 (oil on canvas, 1841). National Portrait Gallery, London (NPG 599, Public Domain).",
+      "archivalPrompt": "Over a hundred and thirty campaigners packed into London’s Exeter Hall in June 1840 to plan worldwide abolition. Look across the crowd before pressing Listen.",
+      "visualDare": {
+        "prompt": "Front-Row Priority: Tap the formerly enslaved Jamaican deacon whom Haydon placed dead-centre in the front row — or press Listen.",
+        "targetX": 52,
+        "targetY": 55,
+        "radius": 14,
+        "hitText": "Exact hit — Jamaican deacon Henry Beckford sits right at the painting’s visual centre, facing the elderly British abolitionist Thomas Clarkson!",
+        "missText": "Follow Thomas Clarkson’s raised gaze straight down to the curved wooden chairs at front centre..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Abolitionists united across continents to fight slavery — yet look closely at the left edge of this room. Why did the convention’s treatment of women delegates ignite an entirely new protest movement?",
+          "tip": "Contrast Henry Beckford at front centre with the bonnets pushed behind the pillars on the far left and far right."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Benjamin Robert Haydon painted over 130 individual life studies after the June 1840 World Anti-Slavery Convention in Exeter Hall, London.",
+            "Eighty-year-old campaigner Thomas Clarkson raises his hand to open the gathering while formerly enslaved Jamaican delegate Henry Beckford sits front-centre.",
+            "Male organisers voted to bar elected American women delegates like Lucretia Mott from speaking on the floor — sparking the 1848 Seneca Falls women’s rights convention."
+          ],
+          "task": "Write a 3-sentence exhibition label explaining both the unity and the hidden fault line inside this painting. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the deliberate centrepiece proving international abolitionist solidarity, and Pin 2 on the sidelined group whose exclusion changed feminist history."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 32,
+          "y": 36,
+          "cue": "Thomas Clarkson raising hand",
+          "prompt": "Eighty years old and nearly blind: why put a veteran of the 1787 abolition committee beneath the pillars?"
+        },
+        {
+          "num": 2,
+          "x": 52,
+          "y": 55,
+          "cue": "Henry Beckford front-centre",
+          "prompt": "Notice his back turned subtly toward us in the front row: why did Haydon place him right at the compositional core?"
+        },
+        {
+          "num": 3,
+          "x": 15,
+          "y": 40,
+          "cue": "Bonnets pushed to left edge",
+          "prompt": "Check where almost every woman sits in this packed hall — what debate had just split the delegates?"
+        },
+        {
+          "num": 4,
+          "x": 86,
+          "y": 70,
+          "cue": "Cross-legged spectator & top hat",
+          "prompt": "Look down bottom right: how do Haydon’s loose natural poses keep 130 portraits from looking stiff?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. A Room Bustling Beneath Crimson Drapes",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "lively, observant British art historian sweeping across a crowded group portrait",
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.04,
+          "scale": 1.85,
+          "originX": 32,
+          "originY": 36,
+          "text": "Sweep straight past that huge crimson velvet curtain into the packed hall — one hundred and thirty distinct faces leaning forward to hear an eighty-year-old man speak."
+        },
+        {
+          "id": "b1",
+          "label": "2. Fifty Years of Campaigning",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "warm, authoritative British historian identifying Thomas Clarkson",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 36,
+          "text": "That’s Thomas Clarkson raising his arm beneath the fluted pillar. For more than half a century he had ridden across Britain collecting slave-ship handcuffs, petitions, and sugar boycott pledges — living to see colonial emancipation take effect."
+        },
+        {
+          "id": "b2",
+          "label": "3. Who Sits Dead-Centre?",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "engaged, penetrating British curator drawing attention to the centre front",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.2,
+          "originX": 52,
+          "originY": 55,
+          "text": "Wait — look directly down at the curved wooden chair at the painting’s exact front centre."
+        },
+        {
+          "id": "b3",
+          "label": "4. Defying Victorian Expectation",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "crisp, appreciative British historian explaining Henry Beckford’s role",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 55,
+          "text": "Yes — that is Henry Beckford, a formerly enslaved Baptist deacon sent from Jamaica! Most nineteenth-century British painters pushed Black sitters quietly into background shadows; Benjamin Haydon insisted on anchoring his composition around Beckford."
+        },
+        {
+          "id": "b4",
+          "label": "5. Now Check the Left Margin",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp, curious British voice scanning toward the edges of the canvas",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.05,
+          "originX": 15,
+          "originY": 40,
+          "text": "Yet sweep your eye out toward the far-left margin and behind those columns on the right — notice every single bonnet is pinned neatly to the sidelines?"
+        },
+        {
+          "id": "b5",
+          "label": "6. The Bitter Vote Before Opening",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "incisive, revealing British historian uncovering the convention’s fracture",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 1.9,
+          "originX": 82,
+          "originY": 52,
+          "text": "Because just hours before this scene, conservative British organisers refused to seat elected American women delegates like Lucretia Mott as equals. Furious at being silenced behind a gallery rail, Mott walked home determined to launch a women’s rights convention of her own."
+        },
+        {
+          "id": "b6",
+          "label": "7. Real Studies & Crushing Debt",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sympathetic, detailed British curator noticing the painter’s craft",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.26,
+          "scale": 1.8,
+          "originX": 86,
+          "originY": 70,
+          "text": "Look down bottom right at that relaxed delegate dangling his top hat between crossed shins — Haydon sketched dozens of abolitionists one by one in his studio, trying desperately to paint grand moral history without aristocratic patronage."
+        },
+        {
+          "id": "b7",
+          "label": "8. Where One Campaign Sparked Another",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "measured, resonant British historian bringing full perspective cleanly together",
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "So while critics dismissed this vast canvas as cluttered group portraiture, it preserves a priceless truth: how the battle to abolish slavery across the Atlantic directly trained the very women who next demanded votes of their own."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_pentagon_flower_power_1967",
+      "mode": "source_tour",
+      "title": "A Flower for the Military Police (March on the Pentagon)",
+      "eyebrow": "Sgt. Albert R. Simpson, U.S. Army · 21 October 1967",
+      "tone": "standard",
+      "image": "/images/aqa_conflict_asia/l10_banner_pentagon_protest_1967.jpg",
+      "credit": "Sgt. Albert R. Simpson, U.S. Army, Demonstrator Offering a Flower to Military Police at the Pentagon, 21 October 1967. U.S. National Archives (NARA 594360, Public Domain).",
+      "archivalPrompt": "Captured on an autumn afternoon outside the headquarters of America’s armed forces in 1967. Look across every figure before pressing Listen.",
+      "visualDare": {
+        "prompt": "The Quiet Placard: Tap the hand-lettered white sign tucked behind the striped sweater — or press Listen.",
+        "targetX": 40,
+        "targetY": 68,
+        "radius": 14,
+        "hitText": "Sharp eye — the sign reads ‘FREE YAWF LEADERS JAILED FOR AIDING ANTI-WAR G.I.s’, linking student protest directly to resistance inside US ranks!",
+        "missText": "Drop just below the demonstrator’s outstretched arm toward the grass edge..."
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Most viewers assume an anti-war journalist snapped this famous 1967 photograph — yet the cameraman actually wore a U.S. Army uniform. How does knowing Sgt. Albert Simpson worked for the military change how you read the frame?",
+          "tip": "Compare the body posture, eye contact, and ages of both the demonstrators on the left and the guards on the right."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 21 October 1967, tens of thousands marched to the Pentagon in Arlington, Virginia demanding an immediate end to the Vietnam War.",
+            "U.S. Army photographer Sgt. Albert R. Simpson shot this official Defence Department frame as a demonstrator held out a single red carnation.",
+            "Behind her arm, an anti-war protester carried a placard demanding freedom for activists supporting anti-war soldiers inside the military."
+          ],
+          "task": "Write a 3-sentence exhibition label explaining how this photograph captures both tension and humanity across the divide. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the thin line separating protesters from troops on the grass, and Pin 2 showing a hidden clue about cameras watching the standoff."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 47,
+          "y": 43,
+          "cue": "Single red carnation",
+          "prompt": "Why does one bright red flower against steel helmets create such an instant contrast?"
+        },
+        {
+          "num": 2,
+          "x": 40,
+          "y": 68,
+          "cue": "Hand-lettered white placard",
+          "prompt": "Read the sideways words carefully: who was this protest trying to reach besides politicians?"
+        },
+        {
+          "num": 3,
+          "x": 76,
+          "y": 46,
+          "cue": "Helmets & white dress gloves",
+          "prompt": "Look closely at the soldiers’ faces — how old do most of these Military Police look?"
+        },
+        {
+          "num": 4,
+          "x": 11,
+          "y": 26,
+          "cue": "Demonstrator holding camera",
+          "prompt": "Why did protestors bring cameras of their own to confront federal guards?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. One Tiny Red Flower",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "crisp, vivid British photo-historian zooming straight onto the central gesture",
+          "pauseBeforeSec": 0.25,
+          "pauseAfterSec": 0.04,
+          "scale": 2.05,
+          "originX": 47,
+          "originY": 43,
+          "text": "That blazing autumn sky splits the frame cleanly in two — and crossing the emptiness between them is one arm in navy-and-cream stripes holding out a single red carnation."
+        },
+        {
+          "id": "b1",
+          "label": "2. Facing the Pentagon Guards",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, grounded British historian setting the stakes of October 1967",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 48,
+          "text": "Across that thin rope line stand US Military Police protecting the Pentagon itself in October 1967. Fifty thousand anti-war marchers had just crossed Arlington Memorial Bridge, turning opposition to Vietnam from campus teach-ins into a confrontation on the Defence Department’s lawn."
+        },
+        {
+          "id": "b2",
+          "label": "3. Look Closely at the Faces",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "observant, quiet British voice noticing the soldiers’ youth",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.2,
+          "originX": 74,
+          "originY": 44,
+          "text": "Look straight under those shiny MP helmets — these guards are barely older than the students holding signs opposite them."
+        },
+        {
+          "id": "b3",
+          "label": "4. White Dress Gloves & Nightsticks",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "measured, incisive British historian noticing the military tension",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 62,
+          "text": "Yes — bright white parade gloves gripping dark wooden batons, while the soldier nearest the flower stares rigidly ahead, daring neither to smile nor strike in front of every watching lens."
+        },
+        {
+          "id": "b4",
+          "label": "5. Wait — Read That Hidden Sign",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "curious, forensic British voice dropping to the grass edge",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.04,
+          "scale": 2.25,
+          "originX": 40,
+          "originY": 68,
+          "text": "And drop your eye down behind her sleeve to that sideways white placard resting beside the slack boundary rope."
+        },
+        {
+          "id": "b5",
+          "label": "6. Appealing to Soldiers Inside",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "sharp, revelatory British historian reading the anti-war message",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.24,
+          "scale": 2.15,
+          "originX": 24,
+          "originY": 38,
+          "text": "It demands freedom for activists jailed for ‘aiding anti-war G.I.s’! Look left too — a young demonstrator in leather jacket raises his own twin-lens camera over the crowd, knowing photography had become a shield and weapon on both sides."
+        },
+        {
+          "id": "b6",
+          "label": "7. Who Actually Held This Camera?",
+          "voiceKey": "female_historian",
+          "speaker": "Curator’s Eye",
+          "style": "astonished, crisp British curator revealing the archival provenance",
+          "pauseBeforeSec": 0,
+          "pauseAfterSec": 0.26,
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 50,
+          "text": "Which makes the photographer’s identity extraordinary: this wasn’t shot by an anti-war magazine at all — Sergeant Albert Simpson took it for the United States Army itself."
+        },
+        {
+          "id": "b7",
+          "label": "8. When Every Frame Became Frontline",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "quiet, dignified British historian ending on the 1967–68 media shift",
+          "pauseBeforeSec": 0.1,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Before a single Tet Offensive broadcast hit living-room televisions in 1968, this unguarded confrontation showed America’s young citizens facing each other across grass — convinced loyalty meant marching, or refusing to march."
+        }
+      ]
     }
   ]
 }

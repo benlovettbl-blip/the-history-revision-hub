@@ -90,6 +90,13 @@ const MASTERPIECE_TOUR_IDS = {
   berryman_greek_aid_1947: 'cartoon_berryman_greek_aid_1947',
   rosetta_stone_196bce: 'artefact_rosetta_stone_196bce',
   vindolanda_tablet_291: 'artefact_vindolanda_tablet_291',
+  catalan_atlas_mansa_musa_1375: 'masterpiece_catalan_atlas_mansa_musa_1375',
+  waaf_operations_room_duxford_1940: 'masterpiece_waaf_operations_room_duxford_1940',
+  wolcott_belzoni_jim_crow_cinema_1939: 'masterpiece_wolcott_belzoni_jim_crow_cinema_1939',
+  david_napoleon_alps_1801: 'masterpiece_david_napoleon_alps_1801',
+  kilburn_kennington_chartists_1848: 'masterpiece_kilburn_kennington_chartists_1848',
+  haydon_antislavery_1840: 'masterpiece_haydon_antislavery_1840',
+  pentagon_flower_power_1967: 'masterpiece_pentagon_flower_power_1967',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -331,6 +338,41 @@ const GALLERY_CURATION_META = {
     stage: 'KS2',
     kind: 'artefact',
     hook: 'Paper-thin birchwood from muddy fort ditches carrying a birthday invite and Claudia’s own signature.',
+  },
+  catalan_atlas_mansa_musa_1375: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'A European crown, a French sceptre, real Saharan towns — and hammered gold leaf at the centre of the medieval world.',
+  },
+  waaf_operations_room_duxford_1940: {
+    stage: 'KS2',
+    kind: 'artefact',
+    hook: 'Wicker garden chairs, a ‘Careless Talk’ poster, and four WAAF operators holding the Battle of Britain sky.',
+  },
+  wolcott_belzoni_jim_crow_cinema_1939: {
+    stage: 'KS3',
+    kind: 'artefact',
+    hook: 'A smiling Dr. Pepper billboard above a harsh outside staircase — exposing Jim Crow without a single caption.',
+  },
+  david_napoleon_alps_1801: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'Five versions of a rearing white stallion hiding a real Alpine mule ride in a grey greatcoat.',
+  },
+  kilburn_kennington_chartists_1848: {
+    stage: 'KS3',
+    kind: 'artefact',
+    hook: 'A mirror-reversed carriage number on silver copper — proving calm Chartist petitioning without Paris barricades.',
+  },
+  haydon_antislavery_1840: {
+    stage: 'GCSE',
+    kind: 'painting',
+    hook: 'A Jamaican deacon placed front-centre while women delegates sit sidelined — capturing abolition’s triumph and fracture.',
+  },
+  pentagon_flower_power_1967: {
+    stage: 'GCSE',
+    kind: 'artefact',
+    hook: 'A single red carnation held before Military Police — shot by an official U.S. Army sergeant.',
   },
 };
 
@@ -3946,6 +3988,13 @@ const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
   'berryman_greek_aid_1947',
   'rosetta_stone_196bce',
   'vindolanda_tablet_291',
+  'catalan_atlas_mansa_musa_1375',
+  'waaf_operations_room_duxford_1940',
+  'wolcott_belzoni_jim_crow_cinema_1939',
+  'david_napoleon_alps_1801',
+  'kilburn_kennington_chartists_1848',
+  'haydon_antislavery_1840',
+  'pentagon_flower_power_1967',
 ];
 const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'holbein_ambassadors',
@@ -3968,6 +4017,12 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'velazquez_meninas',
   'brueghel_village_lawyer',
   'peake_elizabeth_procession_1601',
+  'catalan_atlas_mansa_musa_1375',
+  'waaf_operations_room_duxford_1940',
+  'david_napoleon_alps_1801',
+  'kilburn_kennington_chartists_1848',
+  'haydon_antislavery_1840',
+  'pentagon_flower_power_1967',
 ];
 
 function getSpotlightPool(ks2Only = false) {

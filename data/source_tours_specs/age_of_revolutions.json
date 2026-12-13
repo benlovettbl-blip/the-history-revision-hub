@@ -1,1013 +1,893 @@
 {
   "unitId": "age_of_revolutions",
-  "version": 1,
-  "tours": {
-    "aor_enq1_awakening": {
-      "mode": "source_tour",
-      "voice": "British Male Historian",
-      "ctaLabel": "Audio Guide (1789 Awakening Print)",
+  "preserveExisting": true,
+  "tours": [
+    {
+      "id": "aor_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
       "matchSourceIds": [
-        "l1_fall_of_old_regime_recto"
+        "age_of_revolutions_l1_fall_of_old_regime_banner"
       ],
       "matchImageSubstrings": [
-        "l01_b1_awakening_third_estate_1789"
+        "l01_banner_bastille_1789"
       ],
-      "title": "The Awakening of the Third Estate (1789)",
-      "eyebrow": "Revolutionary Etching · Paris, 1789",
-      "image": "/images/age_of_revolutions/l01_b1_awakening_third_estate_1789.jpg",
-      "audio": "/audio/source_tours/aor_enq1_awakening.mp3",
-      "credit": "Anonymous 1789 French etching, Le Réveil du Tiers État (Musée Carnavalet, CC0).",
-      "durationSec": 48,
+      "title": "The Storming of the Bastille (14 July 1789)",
+      "eyebrow": "LESSON SCENE SETTER • PARIS, JULY 1789",
+      "image": "/images/age_of_revolutions/l01_banner_bastille_1789.jpg",
+      "credit": "Jean-Pierre Houël, Prise de la Bastille, 14 July 1789 (Bibliothèque nationale de France / Public Domain).",
+      "styleSuffix": "speaking with urgent narrative energy and vivid eye for revolutionary chaos",
+      "watchQuestion": "Look at the billowing smoke, the ordinary Parisians dragging cannon, and the raised drawbridge: why did seizing this fortress shatter royal authority across France?",
       "beats": [
         {
-          "id": "b0",
-          "label": "Shock on the Left & Right",
-          "startSec": 0,
-          "scale": 1.85,
-          "originX": 25,
-          "originY": 36,
-          "subtitle": "Look at the two privileged men shrinking back in sheer alarm—a crimson-robed Church official and a sword-wearing nobleman clutching his chest. Before May 1789, those two Estates expected the commoner at their feet to stay silent and pay every royal tax."
-        },
-        {
           "id": "b1",
-          "label": "Snapping Chains & Dropped Spade",
-          "startSec": 16,
-          "scale": 2.1,
-          "originX": 48,
-          "originY": 66,
-          "subtitle": "Now drop your eyes to the farmer in the centre. Heavy iron handcuffs dangle snapped from his wrists, while his wooden spade lies abandoned beside a drum, muskets, and a sharp bayonet."
-        },
-        {
-          "id": "b2",
-          "label": "Distant Bastille Warning",
-          "startSec": 32,
-          "scale": 2.25,
-          "originX": 78,
-          "originY": 30,
-          "subtitle": "Check the distant skyline behind his shoulder: crowds storm the tall stone towers of the Bastille fortress. This cheap street print warned nobles nationwide that 1789 commoners would not return quietly to their ploughs."
-        }
-      ],
-      "watchQuestion": "Look closely at the snapped wrist irons, abandoned farm tool, and distant fortress: how does this 1789 print explain why the First and Second Estates lost control?"
-    },
-    "aor_enq2_marat": {
-      "mode": "source_tour",
-      "voice": "Two-Voice Studio Dialogue",
-      "tone": "solemn",
-      "ctaLabel": "Listen (2:13)",
-      "matchSourceIds": [
-        "l2_liberty_equality_or_terror_recto"
-      ],
-      "matchImageSubstrings": [
-        "l02_b4_death_of_marat_1793"
-      ],
-      "title": "The Death of Marat",
-      "eyebrow": "Jacques-Louis David · 1793",
-      "image": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
-      "audio": "/audio/source_tours/masterpiece_death_of_marat_v7.mp3",
-      "credit": "Jacques-Louis David, The Death of Marat / La Mort de Marat (oil on canvas, 1793). Royal Museums of Fine Arts of Belgium, Brussels (Public Domain).",
-      "durationSec": 133.5,
-      "archivalPrompt": "Paris, July 1793 — the height of the French Revolution. Take a moment with the full canvas before pressing Listen.",
-      "visualDare": {
-        "prompt": "The Murder Weapon: Tap the blood-stained clue Charlotte Corday dropped right beside Marat’s quill pen — or press Listen.",
-        "targetX": 19,
-        "targetY": 96,
-        "radius": 13,
-        "hitText": "Dead on — the pale-handled kitchen knife stained crimson at the tip lies abandoned on the floorboards!",
-        "missText": "Look right along the very bottom-left floorboard beneath his hanging arm..."
-      },
-      "painterTrack": {
-        "id": "painter_david",
-        "buttonLabel": "Meet David (0:47)",
-        "name": "Jacques-Louis David (Painter of the Terror)",
-        "dates": "1748–1825",
-        "image": "/images/masterpieces/david_portrait.jpg",
-        "caption": "Jacques-Louis David, Self-Portrait (1794), painted from prison after the fall of Robespierre.",
-        "matPrompt": "Why did France’s supreme classical painter paint his murdered friend like a saint — and end up jailed for it?",
-        "audio": "/audio/source_tours/painter_david_v2.mp3",
-        "durationSec": 46.8,
-        "beats": [
-          {
-            "id": "p1",
-            "label": "1. Artist on the Committee",
-            "speaker": "Painter’s Eye",
-            "voiceKey": "female_historian",
-            "startSec": 0,
-            "durSec": 15.87,
-            "isPullBack": false,
-            "scale": 1.75,
-            "originX": 50,
-            "originY": 40,
-            "subtitle": "Jacques-Louis David wasn’t hiding in a quiet studio during the French Revolution. He was a radical MP who voted to guillotine King Louis XVI — and later sat on committees sending political enemies to death during the Reign of Terror."
-          },
-          {
-            "id": "p2",
-            "label": "2. Visiting the Dead Man",
-            "speaker": "Painter’s Eye",
-            "voiceKey": "female_historian",
-            "startSec": 15.87,
-            "durSec": 17.07,
-            "isPullBack": false,
-            "scale": 2,
-            "originX": 46,
-            "originY": 32,
-            "subtitle": "David had visited Jean-Paul Marat just days before the murder and saw him soaking in his wooden crate-desk bath. Within hours of Marat’s stabbing, the revolutionary government begged David to paint an icon the whole nation could worship."
-          },
-          {
-            "id": "p3",
-            "label": "3. Saved by His Brush",
-            "speaker": "Painter’s Eye",
-            "voiceKey": "female_historian",
-            "startSec": 32.94,
-            "durSec": 13.89,
-            "isPullBack": true,
-            "scale": 1,
-            "originX": 50,
-            "originY": 50,
-            "subtitle": "When Robespierre fell in 1794, David barely escaped the guillotine himself — before reinventing himself once again as official court painter to Emperor Napoleon."
-          }
-        ]
-      },
-      "classChallenge": {
-        "verbal": {
-          "title": "60-Second Turn & Talk",
-          "prompt": "Marat’s newspaper regularly demanded hundreds of executions — yet David’s painting hides every trace of violence except one small stab wound. Why is peaceful silence far stronger propaganda here than gore?",
-          "tip": "Think of how Christians painted martyrs — and what viewers see on that wooden crate."
-        },
-        "written": {
-          "title": "3-Sentence Curator Plaque",
-          "contextFacts": [
-            "On 13 July 1793, Girondin sympathiser Charlotte Corday gained entry to Jacobin journalist Jean-Paul Marat’s Paris apartment with a petition and fatally stabbed him in his medicinal bath.",
-            "Marat suffered from a painful chronic skin disease, yet Jacques-Louis David smoothed his skin cleanly and posed his arm like Michelangelo’s *Pietà* to turn him into a revolutionary martyr.",
-            "Corday stayed calmly in the flat and went to the guillotine four days later believing killing one radical would stop civil war — instead it accelerated the Reign of Terror."
-          ],
-          "task": "Write a 3-sentence exhibition label showing how David turned a brutal political assassination into Jacobin propaganda. Use TWO facts above AND TWO visual clues."
-        },
-        "spotter": {
-          "title": "Cold-Call Prove It",
-          "prompt": "Drop 2 Spotter Pins: Pin 1 on the bait note Corday used to get past the door, and Pin 2 showing how David proves Marat died ‘pure and poor’."
-        }
-      },
-      "annotationHotspots": [
-        {
-          "num": 1,
-          "x": 50,
-          "y": 24,
-          "cue": "Dark empty upper half",
-          "prompt": "Why does David leave the entire top half of this painting totally blank?"
-        },
-        {
-          "num": 2,
-          "x": 22,
-          "y": 55,
-          "cue": "Face & slumped arm",
-          "prompt": "Marat actually suffered from severe skin disease — what has David changed on his body?"
-        },
-        {
-          "num": 3,
-          "x": 28,
-          "y": 93,
-          "cue": "Floor below right hand",
-          "prompt": "Notice the two tools side by side here: what moral contrast is David building?"
-        },
-        {
-          "num": 4,
-          "x": 76,
-          "y": 57,
-          "cue": "Paper gripped in left hand",
-          "prompt": "Who signed this French petition dated 13 July 1793 — and what plea opened the door?"
-        },
-        {
-          "num": 5,
-          "x": 72,
-          "y": 82,
-          "cue": "Rough wooden crate",
-          "prompt": "Check both the note on top and the words carved near the bottom — why paint bare pine wood?"
-        }
-      ],
-      "beats": [
-        {
-          "id": "b0",
-          "label": "0. Paris, July 1793",
-          "speaker": "Historian",
-          "voiceKey": "female_historian",
-          "startSec": 0,
-          "durSec": 11.81,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Revolutionary Paris, July 1793 — hours after radical journalist Jean-Paul Marat was assassinated in his bath."
-        },
-        {
-          "id": "b1",
-          "label": "1. Cathedral Silence",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "male_historian",
-          "startSec": 11.81,
-          "durSec": 14.24,
-          "isPullBack": false,
-          "scale": 1.65,
-          "originX": 50,
-          "originY": 24,
-          "subtitle": "Nothing shouts. Look at the entire top half of this canvas: pure dark emptiness, swallowing the noisy Paris street outside like a quiet stone chapel."
-        },
-        {
-          "id": "b2",
-          "label": "2. Airbrushing the Martyr",
-          "speaker": "Historian",
-          "voiceKey": "female_historian",
-          "startSec": 26.05,
-          "durSec": 19.67,
-          "isPullBack": false,
-          "scale": 2.2,
-          "originX": 22,
-          "originY": 55,
-          "subtitle": "Drop to the white tub. Jean-Paul Marat bathed for hours every day to soothe agonising skin sores — yet David wipes his skin spotless as marble, draping his arm straight down like Christ in Michelangelo’s Pietà, leaving just one clean stab wound."
-        },
-        {
-          "id": "b3",
-          "label": "3. Feather vs. Blade",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "male_historian",
-          "startSec": 45.72,
-          "durSec": 15.93,
-          "isPullBack": false,
-          "scale": 2.4,
+          "label": "1. Cannon in Street Smoke",
+          "scale": 1.9,
           "originX": 30,
-          "originY": 92,
-          "subtitle": "Look where his right hand rests: Marat’s pale fingers still grip his feather writing-quill, inches away from Charlotte Corday’s wooden kitchen knife glistening crimson on the floor."
-        },
-        {
-          "id": "b4",
-          "label": "4. The Bait Letter",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "male_historian",
-          "startSec": 61.65,
-          "durSec": 21.02,
-          "isPullBack": false,
-          "scale": 2.7,
-          "originX": 76,
-          "originY": 57,
-          "subtitle": "Follow his left hand onto this crisp sheet dated 13 juillet 1793: ‘Il suffit que je sois bien malheureuse pour avoir droit à votre bienveillance’ — It is enough that I am deeply unhappy to earn your kindness. Corday’s deadly bait note."
-        },
-        {
-          "id": "b5",
-          "label": "5. Poor Man’s Desk",
-          "speaker": "Historian",
-          "voiceKey": "female_historian",
-          "startSec": 82.67,
-          "durSec": 18.22,
-          "isPullBack": false,
-          "scale": 2.4,
-          "originX": 72,
           "originY": 72,
-          "subtitle": "And look closely at what Marat wrote on: not mahogany, just an unpainted packing crate full of nail holes, holding an inkpot and cash meant for a war widow — David wants you to see a selfless man who died poor."
-        },
-        {
-          "id": "b6",
-          "label": "6. Carved in Stone",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "male_historian",
-          "startSec": 100.89,
-          "durSec": 12.77,
-          "isPullBack": false,
-          "scale": 2.6,
-          "originX": 72,
-          "originY": 92,
-          "subtitle": "Down at the base, that wooden box suddenly turns into a monument: ‘À MARAT, DAVID. L’AN DEUX’ — Year Two of the new revolutionary calendar."
-        },
-        {
-          "id": "b7",
-          "label": "7. Saint of the Terror",
-          "speaker": "Historian",
-          "voiceKey": "female_historian",
-          "startSec": 113.66,
-          "durSec": 19.83,
-          "isPullBack": true,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Marat’s own newspaper had demanded thousands of heads — yet Corday’s knife gave David the perfect silent saint to justify the Reign of Terror. Never trust a quiet crime scene without checking who held the brush."
-        }
-      ]
-    },
-    "aor_enq3_goya": {
-      "mode": "source_tour",
-      "voice": "Two-Voice Studio Dialogue",
-      "tone": "solemn",
-      "ctaLabel": "Listen (2:13)",
-      "matchSourceIds": [
-        "l3_napoleon_bonaparte_recto"
-      ],
-      "matchImageSubstrings": [
-        "l03_b3_goya_third_of_may_1808"
-      ],
-      "title": "The Third of May 1808 (The Executions)",
-      "eyebrow": "Francisco Goya · 1814",
-      "image": "/images/age_of_revolutions/l03_b3_goya_third_of_may_1808.jpg",
-      "audio": "/audio/source_tours/masterpiece_goya_third_of_may_v7.mp3",
-      "credit": "Francisco de Goya, The Third of May 1808 in Madrid / El tres de mayo de 1808 (oil on canvas, 1814). Museo del Prado, Madrid (Public Domain).",
-      "durationSec": 132.8,
-      "archivalPrompt": "Madrid, May 1808. Painted six years after Napoleon’s army crushed the Spanish uprising. Take a moment with the full canvas before pressing Listen.",
-      "visualDare": {
-        "prompt": "The Spotlight: Tap the single glowing object on the ground that lights the victims while hiding the soldiers’ faces — or press Listen.",
-        "targetX": 60,
-        "targetY": 73,
-        "radius": 13,
-        "hitText": "Spot on — that giant square military lantern floods the doomed Madrid civilians in blinding light while throwing the French firing squad into shadow!",
-        "missText": "Look just down between the soldiers’ boots and the kneeling crowd..."
-      },
-      "painterTrack": {
-        "id": "painter_goya",
-        "buttonLabel": "Meet Goya (0:48)",
-        "name": "Francisco Goya (Witness to War)",
-        "dates": "1746–1828",
-        "image": "/images/masterpieces/goya_portrait.jpg",
-        "caption": "Vicente López Portaña, Portrait of Francisco de Goya aged eighty (1826), Museo del Prado.",
-        "matPrompt": "How did Spain’s deaf royal court painter go from rosy tapestries to tearing up heroic war art in 1814?",
-        "audio": "/audio/source_tours/painter_goya_v2.mp3",
-        "durationSec": 47.9,
-        "beats": [
-          {
-            "id": "p1",
-            "label": "1. Deaf Witness at 62",
-            "speaker": "Historian",
-            "voiceKey": "male_historian",
-            "startSec": 0,
-            "durSec": 19.54,
-            "isPullBack": false,
-            "scale": 1.85,
-            "originX": 50,
-            "originY": 44,
-            "subtitle": "Look at Francisco Goya’s furious, exhausted stare painted in his eighties. For thirty years he had been Spain’s well-paid royal court portraitist — until an illness in 1793 left him stone-deaf in a silent world, watching French troops occupy Madrid."
-          },
-          {
-            "id": "p2",
-            "label": "2. Asking to Paint Terror",
-            "speaker": "Historian",
-            "voiceKey": "male_historian",
-            "startSec": 19.54,
-            "durSec": 15.63,
-            "isPullBack": false,
-            "scale": 2.1,
-            "originX": 52,
-            "originY": 38,
-            "subtitle": "When Napoleon’s army finally retreated in 1814, Goya didn’t wait for a triumph order — he wrote directly to Spain’s new leaders begging for paint money so he could record the real terror Madrid civilians endured six years earlier."
-          },
-          {
-            "id": "p3",
-            "label": "3. Ending Heroic Myths",
-            "speaker": "Historian",
-            "voiceKey": "male_historian",
-            "startSec": 35.17,
-            "durSec": 12.73,
-            "isPullBack": true,
-            "scale": 1,
-            "originX": 50,
-            "originY": 50,
-            "subtitle": "With raw smears and night darkness, Goya ended centuries of polite marble-statue war paintings — inventing modern anti-war art overnight."
-          }
-        ]
-      },
-      "classChallenge": {
-        "verbal": {
-          "title": "60-Second Turn & Talk",
-          "prompt": "Look at BOTH sides of this canvas: bright faces on the left versus dark turned-away backs on the right. How does Goya force you to identify with the Spanish civilians before a word is spoken?",
-          "tip": "Contrast body language, light direction, and whether you can see a single soldier’s face."
-        },
-        "written": {
-          "title": "3-Sentence Curator Plaque",
-          "contextFacts": [
-            "After Madrid citizens rebelled against French occupation on 2 May 1808, Marshal Murat ordered hundreds of suspected rebels rounded up and executed on Príncipe Pío hill before dawn on 3 May.",
-            "Painted in 1814 after Napoleon’s defeat, Goya posed the white-shirted labourer with outstretched arms and a palm mark echoing Christ’s crucifixion.",
-            "Unlike neat Renaissance battle art, *The Third of May 1808* later directly inspired Édouard Manet and Pablo Picasso’s *Guernica*."
-          ],
-          "task": "Write a 3-sentence exhibition label explaining how Goya’s lighting and composition overturned traditional war painting. Use TWO facts above AND TWO visual clues."
-        },
-        "spotter": {
-          "title": "Cold-Call Prove It",
-          "prompt": "Drop 2 Spotter Pins: Pin 1 on the lighting trick creating instant moral drama, and Pin 2 showing the three stages of time moving left to right."
-        }
-      },
-      "annotationHotspots": [
-        {
-          "num": 1,
-          "x": 32,
-          "y": 52,
-          "cue": "Figure in white shirt",
-          "prompt": "What famous religious pose does his outstretched body mimic — and check his open right hand?"
-        },
-        {
-          "num": 2,
-          "x": 60,
-          "y": 73,
-          "cue": "Box on the muddy ground",
-          "prompt": "Look closely at the soldiers’ silhouettes vs. the victims’ faces: what does this lantern control?"
-        },
-        {
-          "num": 3,
-          "x": 78,
-          "y": 59,
-          "cue": "Line of grey uniforms",
-          "prompt": "Try to spot a single human eye or face in the firing squad — why hide all of them?"
-        },
-        {
-          "num": 4,
-          "x": 23,
-          "y": 82,
-          "cue": "Bottom-left foreground",
-          "prompt": "Notice the paint texture on the earth and bodies: how does Goya treat war casualties differently from earlier painters?"
-        },
-        {
-          "num": 5,
-          "x": 62,
-          "y": 31,
-          "cue": "Dark distant skyline",
-          "prompt": "What city landmark stands completely silent against the night sky behind the gunfire?"
-        }
-      ],
-      "beats": [
-        {
-          "id": "b0",
-          "label": "0. Madrid, May 1808",
-          "speaker": "Historian",
-          "voiceKey": "female_historian",
-          "startSec": 0,
-          "durSec": 9.72,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Madrid, May 1808 — French troops execute Spanish citizens in reprisal for a street uprising."
-        },
-        {
-          "id": "b1",
-          "label": "1. The White Target",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "male_historian",
-          "startSec": 9.72,
-          "durSec": 21.42,
-          "isPullBack": false,
-          "scale": 2.3,
-          "originX": 32,
-          "originY": 52,
-          "subtitle": "This canvas explodes out of darkness onto one blinding white shirt. Arms flung wide like Christ on the cross — even look closely at the tiny mark carved into his open right palm — a nameless Spanish worker confronting death wide-eyed."
+          "text": "Thick smoke rolls right across the foreground as ordinary Paris shopkeepers, artisans, and mutinous soldiers drag heavy brass cannon onto the cobbles."
         },
         {
           "id": "b2",
-          "label": "2. The Box of Light",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "male_historian",
-          "startSec": 31.14,
-          "durSec": 18.34,
-          "isPullBack": false,
-          "scale": 2.6,
-          "originX": 60,
-          "originY": 73,
-          "subtitle": "How is a midnight execution lit this starkly? Drop your eyes onto this glowing military box lantern sitting in the dirt: it throws full light straight onto the prisoners’ terror while plunging their killers into anonymous shadow."
+          "label": "2. The Towering Royal Prison",
+          "scale": 2.0,
+          "originX": 58,
+          "originY": 32,
+          "text": "Look up at those sheer stone battlements. For generations, the Bastille stood as a feared symbol of royal power, holding gunpowder inside its walls."
         },
         {
           "id": "b3",
-          "label": "3. Zero Faces, Pure Machine",
-          "speaker": "Historian",
-          "voiceKey": "female_historian",
-          "startSec": 49.48,
-          "durSec": 16.46,
-          "isPullBack": false,
-          "scale": 2.2,
-          "originX": 78,
-          "originY": 59,
-          "subtitle": "Swing right onto Napoleon’s soldiers: identical bearskin shakos, uniform grey backs, bayonets locked in one mechanical wall barely yards away — not a single face visible, turning men into an execution machine."
-        },
-        {
-          "id": "b4",
-          "label": "4. Before, During, After",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "male_historian",
-          "startSec": 65.94,
-          "durSec": 17.6,
-          "isPullBack": false,
-          "scale": 2.2,
-          "originX": 26,
-          "originY": 54,
-          "subtitle": "Look left along the hillside and Goya compresses time into three beats: fresh captives hiking uphill burying their faces, the kneeling man awaiting the trigger, and blood-soaked corpses already heaped below."
-        },
-        {
-          "id": "b5",
-          "label": "5. Mud and Paint",
-          "speaker": "Historian",
-          "voiceKey": "female_historian",
-          "startSec": 83.54,
-          "durSec": 17.62,
-          "isPullBack": false,
-          "scale": 2.3,
-          "originX": 23,
-          "originY": 82,
-          "subtitle": "Old war painters showed nobles dying tidily without dirt or blood. Here Goya lays thick red crimson straight into the earth beneath a shattered skull and a monk clinging to prayer."
-        },
-        {
-          "id": "b6",
-          "label": "6. Silent City Behind",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "male_historian",
-          "startSec": 101.16,
-          "durSec": 13.13,
-          "isPullBack": false,
-          "scale": 2.2,
-          "originX": 62,
-          "originY": 31,
-          "subtitle": "High above the hill, Madrid’s silent buildings and church bell tower watch under a pitch-black 4 a.m. sky that refuses to intervene."
-        },
-        {
-          "id": "b7",
-          "label": "7. Birth of Modern Protest Art",
-          "speaker": "Historian",
-          "voiceKey": "female_historian",
-          "startSec": 114.29,
-          "durSec": 18.53,
-          "isPullBack": true,
-          "scale": 1,
+          "label": "3. When Subjects Took Arms",
+          "scale": 1.6,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Before 1814, war art praised conquering generals. Goya took one glowing lantern on a muddy Spanish hill and forced every painter after him — straight to Picasso — to look at who actually pays the price."
+          "text": "By seizing cannon and dragging down the drawbridge on the fourteenth of July, armed citizens proved King Louis could no longer command his capital."
         }
       ]
     },
-    "aor_enq4_liberty": {
-      "mode": "source_tour",
-      "voice": "Two-Voice Studio Dialogue",
-      "ctaLabel": "Listen (2:19)",
+    {
+      "id": "aor_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "l4_revolution_abroad_reform_home_recto"
-      ],
-      "matchImageSubstrings": [
-        "l04_b1_delacroix_liberty_1830"
-      ],
-      "title": "Liberty Leading the People (28 July 1830)",
-      "eyebrow": "Eugène Delacroix · 1830",
-      "image": "/images/age_of_revolutions/l04_b1_delacroix_liberty_1830.jpg",
-      "audio": "/audio/source_tours/masterpiece_liberty_leading_people_v7.mp3",
-      "credit": "Eugène Delacroix, Liberty Leading the People / La Liberté guidant le peuple (oil on canvas, 1830). Musée du Louvre, Paris (Public Domain).",
-      "durationSec": 139.2,
-      "archivalPrompt": null,
-      "visualDare": {
-        "prompt": "Second Flag: Tap the tiny hidden Tricolour flying far away through the smoke on Paris’s famous cathedral — or press Listen.",
-        "targetX": 88,
-        "targetY": 42,
-        "radius": 13,
-        "hitText": "Dead on — right between the distant gunsmoke rises Notre-Dame de Paris with a second Tricolour planted on top!",
-        "missText": "Look far right past the street boy’s raised pistol into the grey city skyline..."
-      },
-      "painterTrack": {
-        "id": "painter_delacroix",
-        "buttonLabel": "Meet Delacroix (0:50)",
-        "name": "Eugène Delacroix (Watchful Romantic)",
-        "dates": "1798–1863",
-        "image": "/images/masterpieces/delacroix_portrait.jpg",
-        "caption": "Eugène Delacroix, salt-paper photograph by Félix Nadar (c. 1858).",
-        "matPrompt": "Did Delacroix actually fight on the Paris barricades in July 1830 — and why did France’s new king hide this canvas away?",
-        "audio": "/audio/source_tours/painter_delacroix_v2.mp3",
-        "durationSec": 50.4,
-        "beats": [
-          {
-            "id": "p1",
-            "label": "1. Paint Instead of Powder",
-            "speaker": "Painter’s Eye",
-            "voiceKey": "female_historian",
-            "startSec": 0,
-            "durSec": 17.47,
-            "isPullBack": false,
-            "scale": 1.85,
-            "originX": 48,
-            "originY": 38,
-            "subtitle": "Eugène Delacroix — dandy, Romantic genius, hero of rebellious colour — watched Paris erupt from street corners in July 1830 and wrote straight to his brother: ‘Even if I haven’t fought for my country, at least I will paint for her.’"
-          },
-          {
-            "id": "p2",
-            "label": "2. Locked in Storage",
-            "speaker": "Painter’s Eye",
-            "voiceKey": "female_historian",
-            "startSec": 17.47,
-            "durSec": 18.93,
-            "isPullBack": false,
-            "scale": 2,
-            "originX": 50,
-            "originY": 45,
-            "subtitle": "Wait for the irony: the brand-new King Louis-Philippe bought this canvas in 1831 to show he supported the revolution… then quietly stashed it in a back store-room and rolled it up for sixteen years because his ministers feared looking at it would start another riot!"
-          },
-          {
-            "id": "p3",
-            "label": "3. Sparks Stay Live",
-            "speaker": "Painter’s Eye",
-            "voiceKey": "female_historian",
-            "startSec": 36.4,
-            "durSec": 13.96,
-            "isPullBack": true,
-            "scale": 1,
-            "originX": 50,
-            "originY": 50,
-            "subtitle": "Turns out you can roll up a canvas, not the idea — in 1848 revolutionaries tore down Paris again and dragged Delacroix’s painting straight back into the light."
-          }
-        ]
-      },
-      "classChallenge": {
-        "verbal": {
-          "title": "60-Second Turn & Talk",
-          "prompt": "Look at the fighters charging beside Liberty: a top-hatted gentleman, a workshop labourer, and a street boy. Why did Delacroix pack completely different social classes shoulder-to-shoulder on one barricade?",
-          "tip": "Ask how King Charles X alienated rich newspaper editors AND poor workers in the same week."
-        },
-        "written": {
-          "title": "3-Sentence Curator Plaque",
-          "contextFacts": [
-            "This canvas shows the ‘Three Glorious Days’ of 27–29 July 1830 — NOT the 1789 Storming of the Bastille — when Parisians toppled Bourbon King Charles X after he crushed press freedom and voting rights.",
-            "Delacroix’s central figure wearing a red Phrygian freedom cap is an allegory of Liberty (Marianne), not a real historical soldier, uniting bourgeois, workers, and students.",
-            "Victor Hugo knew this painting well when he created street urchin Gavroche in his novel *Les Misérables*."
-          ],
-          "task": "Write a 3-sentence exhibition label correcting the ‘1789’ mistake and decoding the class alliance on the barricade. Include TWO facts above AND TWO visual clues."
-        },
-        "spotter": {
-          "title": "Cold-Call Prove It",
-          "prompt": "Drop 2 Spotter Pins: Pin 1 contrasting two fighters from completely different social classes, and Pin 2 spotting a distant clue grounding this battle in real 1830 Paris."
-        }
-      },
-      "annotationHotspots": [
-        {
-          "num": 1,
-          "x": 48,
-          "y": 14,
-          "cue": "Flag blazing against blue",
-          "prompt": "Which three colours — banned since Napoleon’s defeat — burst back above the smoke here?"
-        },
-        {
-          "num": 2,
-          "x": 57,
-          "y": 34,
-          "cue": "Central striding figure",
-          "prompt": "Is she a real Parisian fighter or an allegory — and what is that red cap on her head?"
-        },
-        {
-          "num": 3,
-          "x": 22,
-          "y": 46,
-          "cue": "Two men on left slope",
-          "prompt": "Compare their hats, coats, and weapons: which two social classes have teamed up?"
-        },
-        {
-          "num": 4,
-          "x": 74,
-          "y": 46,
-          "cue": "Boy waving twin pistols",
-          "prompt": "Look at his black velvet beret and satchel: who does this teenager inspire in literature?"
-        },
-        {
-          "num": 5,
-          "x": 88,
-          "y": 42,
-          "cue": "Distant right horizon",
-          "prompt": "Peering through gunsmoke on the right edge, what Paris monument anchors the date?"
-        }
-      ],
-      "beats": [
-        {
-          "id": "b0",
-          "label": "0. Paris, July 1830",
-          "speaker": "Historian",
-          "voiceKey": "male_historian",
-          "startSec": 0,
-          "durSec": 9.6,
-          "isPullBack": false,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Paris, July 1830 — three days of street barricades that toppled France’s restored Bourbon king."
-        },
-        {
-          "id": "b1",
-          "label": "1. Wrong Year, Right Flag",
-          "speaker": "Historian",
-          "voiceKey": "male_historian",
-          "startSec": 9.6,
-          "durSec": 16.95,
-          "isPullBack": false,
-          "scale": 2.4,
-          "originX": 48,
-          "originY": 13,
-          "subtitle": "Stop right there — everybody guesses 1789, the Storming of the Bastille! Completely wrong year! This is 28 July 1830, when Paris exploded again to overthrow King Charles X and raise that banned Tricolour flag."
-        },
-        {
-          "id": "b2",
-          "label": "2. Flesh vs. Symbol",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "female_historian",
-          "startSec": 26.55,
-          "durSec": 20.73,
-          "isPullBack": false,
-          "scale": 2.1,
-          "originX": 57,
-          "originY": 34,
-          "subtitle": "Notice how real grit meets pure symbol: striding barefoot over shattered cobbles stands Liberty herself — wearing the red Phrygian cap freed Roman slaves once wore, gripping a bayoneted musket in one hand and history in the other."
-        },
-        {
-          "id": "b3",
-          "label": "3. Top Hat Meets Sabre",
-          "speaker": "Historian",
-          "voiceKey": "male_historian",
-          "startSec": 47.28,
-          "durSec": 16.31,
-          "isPullBack": false,
-          "scale": 2.3,
-          "originX": 22,
-          "originY": 44,
-          "subtitle": "Now look left — this is why Delacroix’s painting terrified kings! A prosperous middle-class man in a black top hat and cravat holds a double-barrelled shotgun shoulder-to-shoulder with a poor factory worker swinging a curved sabre."
-        },
-        {
-          "id": "b4",
-          "label": "4. Boy with Two Pistols",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "female_historian",
-          "startSec": 63.59,
-          "durSec": 16.47,
-          "isPullBack": false,
-          "scale": 2.4,
-          "originX": 74,
-          "originY": 46,
-          "subtitle": "Right on her left flank charges a street kid in a student’s cap and oversized cartridge bag waving twin pistols — Victor Hugo saw this exact kid and later wrote him into Les Misérables as young Gavroche."
-        },
-        {
-          "id": "b5",
-          "label": "5. Smoke Over Notre-Dame",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "female_historian",
-          "startSec": 80.06,
-          "durSec": 19.97,
-          "isPullBack": false,
-          "scale": 2.7,
-          "originX": 89,
-          "originY": 43,
-          "subtitle": "Squint past his raised pistol through swirling gunpowder: on the sunlit horizon rise the twin stone towers of Notre-Dame — and fluttering tiny from the roof is a second Tricolour proving rebels had seized the heart of Paris."
-        },
-        {
-          "id": "b6",
-          "label": "6. Cost Underfoot",
-          "speaker": "Painter’s Eye",
-          "voiceKey": "female_historian",
-          "startSec": 100.03,
-          "durSec": 17.63,
-          "isPullBack": false,
-          "scale": 2,
-          "originX": 50,
-          "originY": 84,
-          "subtitle": "Delacroix never pretends revolution is clean. Look along the floorboards and paving stones: dead Swiss Guards in crisp epaulettes lie tangled right beside fallen workers in blue socks."
-        },
-        {
-          "id": "b7",
-          "label": "7. Too Dangerous to Hang",
-          "speaker": "Historian",
-          "voiceKey": "male_historian",
-          "startSec": 117.66,
-          "durSec": 21.51,
-          "isPullBack": true,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Eighteen-thirty, not eighty-nine — yet its punch was so electric that France’s brand-new monarch bought the painting just to lock it in a cupboard for sixteen years. One flag, three social classes, and an image kings still feared to show."
-        }
-      ]
-    },
-    "aor_cf_versailles_1789": {
-      "mode": "source_tour",
-      "voice": "British Female Historian",
-      "ctaLabel": "Audio Guide (5 Oct 1789 Versailles)",
-      "matchSourceIds": [
-        "aor_cf_versailles_1789"
+        "age_of_revolutions_l1_fall_of_old_regime_cameo"
       ],
       "matchImageSubstrings": [
         "l01_b5_womens_march_versailles_1789"
       ],
-      "title": "The Women’s March on Versailles (5 October 1789)",
-      "eyebrow": "Revolutionary Street Agency · Paris, 1789",
+      "title": "The Women’s March on Versailles (October 1789)",
+      "eyebrow": "KEY EVENT CLUE • BREAD & POWER, 1789",
       "image": "/images/age_of_revolutions/l01_b5_womens_march_versailles_1789.jpg",
-      "audio": "/audio/source_tours/aor_cf_versailles_1789.mp3",
-      "credit": "Contemporary 1789 hand-coloured French etching of Paris market women hauling cannon to Versailles (BnF / Wikimedia, Public Domain).",
-      "durationSec": 48,
+      "credit": "Contemporary French print of the Women’s March to Versailles, 5 October 1789 (Bibliothèque nationale de France / Public Domain).",
+      "styleSuffix": "speaking with brisk clarity about popular protest and hunger",
       "beats": [
         {
-          "id": "b0",
-          "label": "Leading Armed Column",
-          "startSec": 0,
-          "scale": 1.9,
-          "originX": 30,
-          "originY": 48,
-          "subtitle": "Watch the determined front line striding through October mud carrying long iron pikes, tall spears, and a beating drum. These were ordinary Paris market sellers, fishwives, and needlewomen demanding bread when royal promises failed."
-        },
-        {
           "id": "b1",
-          "label": "Hauling Brass Artillery",
-          "startSec": 16,
-          "scale": 2.15,
-          "originX": 62,
-          "originY": 70,
-          "subtitle": "Look beneath their billowing aprons on the right: women grip thick tow-ropes pulling heavy brass cannons twelve miles along the rain-soaked road toward Louis XVI’s palace."
+          "label": "1. Pikes, Sticks & Cannon",
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 55,
+          "text": "Look closely at what these market women are carrying along the muddy road to Versailles: iron pikes, wooden clubs, and even a captured field gun."
         },
         {
           "id": "b2",
-          "label": "Forcing the King to Paris",
-          "startSec": 32,
-          "scale": 1.8,
-          "originX": 78,
-          "originY": 40,
-          "subtitle": "Compare the tall plumed royal horseman riding behind them—showing how street mothers forced Louis XVI back into Paris, setting an example watched across Europe for over a century."
+          "label": "2. Bread Before Grandeur",
+          "scale": 2.0,
+          "originX": 72,
+          "originY": 44,
+          "text": "In October 1789, Paris bakeries had run dry while rumours claimed royal officers had trampled the revolutionary tricolour at a palace banquet."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bringing the King to Paris",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 52,
+          "text": "Seven thousand women forced Louis the Sixteenth back to Paris the next morning. From that day on, the monarchy was the crowd’s prisoner."
         }
-      ],
-      "watchQuestion": "Why did marching with pikes and artillery turn hungry market women into decisive lawmakers of October 1789?"
+      ]
     },
-    "aor_cf_coronation_1911": {
+    {
+      "id": "aor_l1_src",
       "mode": "source_tour",
-      "voice": "British Male Historian",
-      "ctaLabel": "Audio Guide (1911 Coronation March)",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "aor_cf_coronation_1911"
+        "l1_fall_of_old_regime_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_c_declaration_rights_1789"
+      ],
+      "title": "Declaration of the Rights of Man and of the Citizen (1789)",
+      "eyebrow": "DOCUMENT IN STONE & INK • AUGUST 1789",
+      "image": "/images/age_of_revolutions/l01_src_c_declaration_rights_1789.jpg",
+      "credit": "Jean-Jacques-François Le Barbier, Declaration of the Rights of Man and of the Citizen, c. 1789 (Public Domain).",
+      "styleSuffix": "speaking with analytical precision about Enlightenment symbolism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Seventeen Articles on Stone",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 58,
+          "text": "Two stone tablets carry seventeen crisp articles declaring that all men are born free and equal in rights, sweeping away centuries of noble birth privilege."
+        },
+        {
+          "id": "b2",
+          "label": "2. Broken Chains Above",
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 24,
+          "text": "Hover up to the top left figure. A winged allegory of France holds shattered iron chains—claiming tyranny has ended for good."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Was Left Out?",
+          "scale": 1.7,
+          "originX": 78,
+          "originY": 24,
+          "text": "Yet look at the title carved at the top: it names Rights of Man and Citizen. Women and enslaved colonial workers soon demanded their share."
+        }
+      ]
+    },
+    {
+      "id": "aor_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "age_of_revolutions_l2_liberty_equality_or_terror_banner"
+      ],
+      "matchImageSubstrings": [
+        "l02_banner_execution_louis_xvi_1793"
+      ],
+      "title": "Execution of Louis XVI (21 January 1793)",
+      "eyebrow": "LESSON SCENE SETTER • REGICIDE IN PARIS",
+      "image": "/images/age_of_revolutions/l02_banner_execution_louis_xvi_1793.jpg",
+      "credit": "Georg Heinrich Sieveking after contemporary engraving, Execution of Louis XVI, 21 January 1793 (Public Domain).",
+      "styleSuffix": "speaking with grave, measured historical sobriety",
+      "watchQuestion": "Look at the packed ring of armed National Guards around the wooden scaffold: why did executing the former King leave French revolutionaries with no way back?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raising the Severed Head",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 38,
+          "text": "High on the timber scaffold, the executioner lifts the former King’s head toward the winter sky—ending more than a thousand years of French monarchy."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Forest of Bayonets",
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 72,
+          "text": "Down below, thousands of uniformed National Guardsmen ring the square with fixed bayonets. Drumrolls drowned out any royalist shout or final royal plea."
+        },
+        {
+          "id": "b3",
+          "label": "3. War With Every Throne",
+          "scale": 1.6,
+          "originX": 30,
+          "originY": 62,
+          "text": "Once France put its monarch beneath the guillotine blade, Britain, Spain, and Austria united against the Republic—pushing revolutionaries straight into the Terror."
+        }
+      ]
+    },
+    {
+      "id": "aor_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "age_of_revolutions_l2_liberty_equality_or_terror_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_olympe_de_gouges"
+      ],
+      "title": "Olympe de Gouges: Playwright Who Challenged the Revolution",
+      "eyebrow": "KEY INDIVIDUAL CLUE • WOMEN’S RIGHTS, 1791",
+      "image": "/images/age_of_revolutions/ki_olympe_de_gouges.jpg",
+      "credit": "Pastel portrait of Olympe de Gouges attributed to Alexander Kucharsky, c. 1790 (Musée Carnavalet / Public Domain).",
+      "styleSuffix": "speaking with warm admiration and sharp political clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Eyes on a Radical Pamphleteer",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 36,
+          "text": "Meet Olympe de Gouges, the butcher’s daughter who moved to Paris, wrote anti-slavery plays, and refused to stay quiet when men monopolised liberty."
+        },
+        {
+          "id": "b2",
+          "label": "2. Answering the 1789 Declaration",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 54,
+          "text": "In 1791, she rewrote France’s founding charter article by article as the Declaration of the Rights of Woman and of the Female Citizen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silenced by the Terror",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Her reward for demanding free speech and equal legal rights for women? Robespierre’s revolutionary tribunal sent her to the guillotine in November 1793."
+        }
+      ]
+    },
+    {
+      "id": "aor_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "l2_liberty_equality_or_terror_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_d_toussaint_louverture"
+      ],
+      "title": "Toussaint Louverture & the Haitian Revolution",
+      "eyebrow": "PRIMARY PORTRAIT • SAINT-DOMINGUE",
+      "image": "/images/age_of_revolutions/l02_src_d_toussaint_louverture.jpg",
+      "credit": "Nicolas Eustache Maurin, lithograph portrait of François-Dominique Toussaint Louverture, 1832 (Public Domain).",
+      "styleSuffix": "speaking with dignified respect and clear historical authority",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The General’s Cocked Hat",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 30,
+          "text": "Notice the tall plumed bicorne hat and gold-braided French general’s coat worn by a man born into slavery on the sugar plantations of Saint-Domingue."
+        },
+        {
+          "id": "b2",
+          "label": "2. Testing Paris’s Words",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 56,
+          "text": "When Paris declared all men free, enslaved workers rose in 1791 and Toussaint Louverture welded them into an army that outmanoeuvred Spain, Britain, and France."
+        },
+        {
+          "id": "b3",
+          "label": "3. The World’s First Black Republic",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Although Napoleon later tricked and imprisoned him in France, Toussaint’s revolution forged independent Haiti in 1804—finishing what Paris started, yet feared."
+        }
+      ]
+    },
+    {
+      "id": "aor_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "age_of_revolutions_l3_napoleon_bonaparte_banner"
+      ],
+      "matchImageSubstrings": [
+        "l03_banner_napoleon_alps_david"
+      ],
+      "title": "Napoleon Crossing the Alps (1801)",
+      "eyebrow": "LESSON SCENE SETTER • CONSULAR PROPAGANDA",
+      "image": "/images/age_of_revolutions/l03_banner_napoleon_alps_david.jpg",
+      "credit": "Jacques-Louis David, Napoleon Crossing the Saint-Bernard Pass, 1801 (Château de Malmaison / Public Domain).",
+      "styleSuffix": "speaking with wry curiosity about political spin and hero-making",
+      "watchQuestion": "Look at the names carved into the Alpine boulders beneath Napoleon’s rearing stallion: why did he commission an artist to paint a dramatic charge he actually made on a mule?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cloak & Pointing Hand",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 28,
+          "text": "A golden-trimmed scarlet cloak snaps across the snow while First Consul Bonaparte locks eyes with us, calm as stone atop a plunging white stallion."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carvings in the Granite",
+          "scale": 2.2,
+          "originX": 18,
+          "originY": 88,
+          "text": "Drop down to the bottom-left boulder: beside Bonaparte’s own name, the artist chiselled Hannibal and Charlemagne—placing him directly beside Europe’s greatest conquerors."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mule Ride Into Myth",
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 52,
+          "text": "In truth, Napoleon crossed the Saint-Bernard Pass bundled in a grey coat on a sure-footed mule. Five painted copies turned caution into legend."
+        }
+      ]
+    },
+    {
+      "id": "aor_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "age_of_revolutions_l3_napoleon_bonaparte_cameo"
+      ],
+      "matchImageSubstrings": [
+        "l03_b3_goya_third_of_may_1808"
+      ],
+      "title": "The Third of May 1808 (Madrid)",
+      "eyebrow": "KEY ARTWORK CLUE • OCCUPATION & RESISTANCE",
+      "image": "/images/age_of_revolutions/l03_b3_goya_third_of_may_1808.jpg",
+      "credit": "Francisco Goya, The Third of May 1808, painted 1814 (Museo del Prado, Madrid / Public Domain).",
+      "styleSuffix": "speaking with quiet gravity and moral focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hands Raised in Lantern Light",
+          "scale": 2.0,
+          "originX": 29,
+          "originY": 48,
+          "text": "Look at the central Spaniard in a blazing white shirt, arms flung wide in the lantern’s harsh glow as he faces death before dawn."
+        },
+        {
+          "id": "b2",
+          "label": "2. Faceless Firing Squad",
+          "scale": 1.9,
+          "originX": 78,
+          "originY": 58,
+          "text": "Contrast him with the French firing squad on the right. Goya paints only dark greatcoats, tall shakos, and levelled bayonets—an anonymous machine of empire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Napoleon’s Spanish Trap",
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 55,
+          "text": "France claimed to spread liberty across Europe, yet brutal reprisals in Spain ignited guerrilla warfare that bled Napoleon’s finest armies dry."
+        }
+      ]
+    },
+    {
+      "id": "aor_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "l3_napoleon_bonaparte_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l03_src_e_trafalgar_turner_1822"
+      ],
+      "title": "Turner’s The Battle of Trafalgar (21 October 1805)",
+      "eyebrow": "COMMISSIONED CANVAS • BRITAIN & SEA POWER",
+      "image": "/images/age_of_revolutions/l03_src_e_trafalgar_turner_1822.jpg",
+      "credit": "J.M.W. Turner, The Battle of Trafalgar, 21 October 1805, painted 1822–1824 (National Maritime Museum, Greenwich / Public Domain).",
+      "styleSuffix": "speaking with vivid maritime drama and balanced perspective",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. HMS Victory Under Smoke",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 44,
+          "text": "Rising sheer above the cannon smoke stands HMS Victory, her torn sails and signal flags still flying as three-decker warships lock broadsides at point-blank range."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shattered Spars in the Swell",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 82,
+          "text": "Drop down to the foreground swell: sailors cling to broken masts while longboats haul survivors out of churning Atlantic water."
+        },
+        {
+          "id": "b3",
+          "label": "3. Britain’s Oceanic Shield",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 55,
+          "text": "Horatio Nelson died below decks, yet destroying the combined French and Spanish fleet ended Napoleon’s invasion threat and locked Britain’s mastery of the seas."
+        }
+      ]
+    },
+    {
+      "id": "aor_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "age_of_revolutions_l4_revolution_abroad_reform_home_banner"
+      ],
+      "matchImageSubstrings": [
+        "l04_b4_paris_barricade_1848"
+      ],
+      "title": "Quick Pencil Sketch of a Paris Barricade (1848)",
+      "eyebrow": "LESSON SCENE SETTER • YEAR OF REVOLUTIONS, 1848",
+      "image": "/images/age_of_revolutions/l04_b4_paris_barricade_1848.jpg",
+      "credit": "Ernest Meissonier, Pencil Study for The Barricade, Paris, June 1848 (Musée d’Orsay, Paris / Public Domain).",
+      "styleSuffix": "speaking with urgent journalistic observation",
+      "watchQuestion": "Look at how rapidly these graphite strokes capture overturned paving stones, shattered timber, and fallen figures: why did street barricades terrify European rulers in 1848?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Paving Stones Torn Up",
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 54,
+          "text": "Urgent graphite lines capture heavy street cobbles levered loose and stacked chest-high across a narrow Paris alley—blocking cavalry charges in a single afternoon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shadows Beneath Shattered Timber",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 72,
+          "text": "Notice the broken wooden wheels and slumped silhouettes along the stones. In June 1848, starving Parisian workers defended these streets for three desperate days."
+        },
+        {
+          "id": "b3",
+          "label": "3. Europe on Fire",
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 48,
+          "text": "From Paris to Vienna and Berlin, uprisings rattled thrones throughout 1848—yet Britain responded not with barricades, but mass petitions and cautious reform."
+        }
+      ]
+    },
+    {
+      "id": "aor_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "age_of_revolutions_l4_revolution_abroad_reform_home_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_mary_wollstonecraft"
+      ],
+      "title": "Mary Wollstonecraft: Vindicating Women’s Rights",
+      "eyebrow": "KEY INDIVIDUAL CLUE • LONDON & PARIS, 1792",
+      "image": "/images/age_of_revolutions/ki_mary_wollstonecraft.jpg",
+      "credit": "John Opie, Portrait of Mary Wollstonecraft, c. 1797 (National Portrait Gallery, London / Public Domain).",
+      "styleSuffix": "speaking with poised intellectual warmth and clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Quiet Defiance in Portrait",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 38,
+          "text": "Gaze at this calm portrait painted in London around 1797. Beneath that quiet ribbon sits the sharpest political thinker of her generation: Mary Wollstonecraft."
+        },
+        {
+          "id": "b2",
+          "label": "2. Why Not Daughters Too?",
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 55,
+          "text": "In 1792, while British politicians debated the French Revolution, she published A Vindication of the Rights of Woman—demanding equal schooling and rational citizenship."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ideas That Outlived Backlash",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Conservative writers mocked her as a radical during the 1790s, yet Chartist daughters and twentieth-century suffragists built directly upon her words."
+        }
+      ]
+    },
+    {
+      "id": "aor_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "l4_revolution_abroad_reform_home_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l04_src_d_kennington_1848"
+      ],
+      "title": "The Chartist Rally on Kennington Common (10 April 1848)",
+      "eyebrow": "EARLY DAGUERREOTYPE • SOUTH LONDON, 1848",
+      "image": "/images/age_of_revolutions/l04_src_d_kennington_1848.jpg",
+      "credit": "William Edward Kilburn, Daguerreotype of the Great Chartist Meeting on Kennington Common, 10 April 1848 (Royal Collection Trust / Public Domain).",
+      "styleSuffix": "speaking with detective curiosity about one of Britain’s earliest crowd photos",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Mirror-Reversed Platform",
+          "scale": 2.2,
+          "originX": 23,
+          "originY": 48,
+          "text": "Zoom straight into the horse-drawn carriage on the left: the painted number two sits mirror-reversed because early metal camera plates flipped everything left to right."
+        },
+        {
+          "id": "b2",
+          "label": "2. Peaceful Sea of Top Hats",
+          "scale": 1.85,
+          "originX": 54,
+          "originY": 46,
+          "text": "Now sweep across the open green. Tens of thousands stand peacefully in top hats and flat caps, waiting to carry millions of signatures toward Parliament."
+        },
+        {
+          "id": "b3",
+          "label": "3. Petition Instead of Barricade",
+          "scale": 1.75,
+          "originX": 38,
+          "originY": 82,
+          "text": "While troops guarded London’s bridges, Chartist leader Feargus O’Connor cancelled the march to avoid bloodshed—proving British democracy moved by inches, not revolution."
+        }
+      ]
+    },
+    {
+      "id": "aor_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "age_of_revolutions_l5_petitions_to_deeds_not_words_banner"
+      ],
+      "matchImageSubstrings": [
+        "l05_banner_womens_sunday_1908"
+      ],
+      "title": "Women’s Sunday Procession (21 June 1908)",
+      "eyebrow": "LESSON SCENE SETTER • HYDE PARK, 1908",
+      "image": "/images/age_of_revolutions/l05_banner_womens_sunday_1908.jpg",
+      "credit": "WSPU Women’s Sunday March led by Emmeline Pankhurst and Elizabeth Wolstenholme Elmy, 21 June 1908 (Public Domain).",
+      "styleSuffix": "speaking with poised enthusiasm for spectacle and street politics",
+      "watchQuestion": "Look at the embroidered banner behind these two leaders and the dense crowd lining the London pavement: why did peaceful mass spectacle still struggle to shift Parliament?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Generations at the Front",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 44,
+          "text": "On the front line marches WSPU founder Emmeline Pankhurst beside seventy-nine-year-old campaigner Elizabeth Wolstenholme Elmy—bridging fifty years of struggle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Embroidered ‘Daring Rectitude’",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 20,
+          "text": "Look up to the silk banner swaying above their hats: stitched in bold lettering are two deliberate words—Daring Rectitude—claiming moral courage on public streets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Three Hundred Thousand Watchers",
+          "scale": 1.65,
+          "originX": 82,
+          "originY": 52,
+          "text": "Huge London crowds cheered seven processions into Hyde Park that Sunday—yet Prime Minister Asquith ignored the rally, convincing many suffragettes that peace had failed."
+        }
+      ]
+    },
+    {
+      "id": "aor_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "age_of_revolutions_l5_petitions_to_deeds_not_words_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_sophia_duleep_singh"
+      ],
+      "title": "Princess Sophia Duleep Singh: Aristocrat & Tax Resister",
+      "eyebrow": "KEY INDIVIDUAL CLUE • HAMPTON COURT, 1911",
+      "image": "/images/age_of_revolutions/ki_sophia_duleep_singh.jpg",
+      "credit": "Princess Sophia Duleep Singh selling The Suffragette outside Hampton Court Palace (Public Domain).",
+      "styleSuffix": "speaking with sharp appreciation for royal status turned into protest",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Selling Newspapers at Palace Gates",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 42,
+          "text": "Look closely at the placard hanging over her silk jacket: Princess Sophia Duleep Singh, daughter of the deposed Sikh Maharaja and goddaughter to Queen Victoria."
+        },
+        {
+          "id": "b2",
+          "label": "2. Refusing to Pay Taxes",
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 62,
+          "text": "Standing boldly outside Hampton Court Palace where she lived, she sold The Suffragette weekly and refused to pay royal taxes while denied the vote."
+        },
+        {
+          "id": "b3",
+          "label": "3. Too Famous to Silence",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "When bailiffs seized her diamond ring and pearl necklace at auction, fellow campaigners bought them straight back—turning British high society into front-page protest."
+        }
+      ]
+    },
+    {
+      "id": "aor_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "age_of_revolutions_l6_militancy_martyrdom_backlash_banner"
       ],
       "matchImageSubstrings": [
         "l06_banner_coronation_procession_1911"
       ],
       "title": "The Women’s Coronation Procession (17 June 1911)",
-      "eyebrow": "Mass Suffrage Discipline · London, 1911",
+      "eyebrow": "LESSON SCENE SETTER • FORTY THOUSAND STRONG",
       "image": "/images/age_of_revolutions/l06_banner_coronation_procession_1911.jpg",
-      "audio": "/audio/source_tours/aor_cf_coronation_1911.mp3",
-      "credit": "Women’s Coronation Procession passing Trafalgar Square, 17 June 1911 (LSE Women’s Library / Wikimedia, Public Domain).",
-      "durationSec": 48,
+      "credit": "Women’s Coronation Procession passing through central London, 17 June 1911 (Public Domain).",
+      "styleSuffix": "speaking with clear organizational momentum and historical contrast",
+      "watchQuestion": "Look at the disciplined white dresses and dense forest of banners stretching past classical columns: why did this peaceful truce end just months later?",
       "beats": [
         {
-          "id": "b0",
-          "label": "40,000+ Disciplined Ranks",
-          "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 62,
-          "subtitle": "Sweep across the wide avenue below Nelson’s Column in June 1911. Over forty thousand women marched seven miles through central London just five days before King George V’s coronation—dressed cleanly in white and organised in crisp columns."
-        },
-        {
           "id": "b1",
-          "label": "Unified Truce Banners",
-          "startSec": 16,
-          "scale": 2.2,
-          "originX": 28,
-          "originY": 44,
-          "subtitle": "Zoom into the embroidered silk banners along the left curb. Unlike Paris 1789’s pikes and cannon, this parade deliberately united peaceful Suffragists, militant Suffragettes, doctors, teachers, and Indian suffragettes in calm dignity."
+          "label": "1. Five Miles of White Dresses",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 68,
+          "text": "Forty thousand women march through central London just days before King George the Fifth’s coronation—uniting constitutional suffragists and militant suffragettes in temporary truce."
         },
         {
           "id": "b2",
-          "label": "Trafalgar & Westminster Watch",
-          "startSec": 32,
-          "scale": 2,
-          "originX": 74,
-          "originY": 34,
-          "subtitle": "Look up toward the packed crowds and stone lions around Trafalgar Square. Every spectator saw disciplined political citizenship—making Parliament’s refusal to pass the Conciliation Bill feel all the more bitter."
+          "label": "2. Every Trade & Empire Delegation",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 38,
+          "text": "Follow the embroidered standards rising above the ranks: doctors, factory weavers, teachers, and Indian suffragettes carrying banners from every corner of Britain."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Shattered Truce",
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "text": "When Asquith torpedoed their compromise Conciliation Bill that November, window-smashing and arson returned within hours—triggering Britain’s fiercest militant wave."
         }
-      ],
-      "watchQuestion": "Compare 1911’s orderly white-clad banners in Trafalgar Square with 1789’s armed Paris march: how did both movements challenge male rulers differently?"
+      ]
     },
-    "aor_enq5_womens_sunday": {
-      "mode": "source_tour",
-      "voice": "British Female Historian",
-      "ctaLabel": "Audio Guide (1908 Women’s Sunday)",
+    {
+      "id": "aor_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
       "matchSourceIds": [
-        "l5_petitions_to_deeds_not_words_recto"
+        "age_of_revolutions_l6_militancy_martyrdom_backlash_cameo"
       ],
       "matchImageSubstrings": [
-        "l05_src_b_womens_sunday_programme_1908"
+        "l06_b4_davison_funeral_1913"
       ],
-      "title": "Official Programme: Women’s Sunday (21 June 1908)",
-      "eyebrow": "WSPU Pageantry · London, 1908",
-      "image": "/images/age_of_revolutions/l05_src_b_womens_sunday_programme_1908.jpg",
-      "audio": "/audio/source_tours/aor_enq5_womens_sunday.mp3",
-      "credit": "Official WSPU Programme for Women’s Sunday, 21 June 1908 (LSE Women’s Library, Public Domain).",
-      "durationSec": 46,
+      "title": "The Funeral Procession of Emily Wilding Davison (14 June 1913)",
+      "eyebrow": "KEY EVENT CLUE • LONDON, JUNE 1913",
+      "image": "/images/age_of_revolutions/l06_b4_davison_funeral_1913.jpg",
+      "credit": "Funeral procession for Emily Wilding Davison, London, 14 June 1913 (Library of Congress / Public Domain).",
+      "styleSuffix": "speaking with deep, respectful restraint and historical clarity",
       "beats": [
         {
-          "id": "b0",
-          "label": "Colour-Coded Seven Routes",
-          "startSec": 0,
-          "scale": 1.9,
-          "originX": 30,
-          "originY": 36,
-          "subtitle": "Read the neat columns printed right on this one-penny 1908 programme. Before turning to arson after 1910, the WSPU coordinated seven converging processions arriving from every corner of London."
-        },
-        {
           "id": "b1",
-          "label": "Twenty Hyde Park Platforms",
-          "startSec": 15.5,
-          "scale": 2.15,
-          "originX": 66,
-          "originY": 64,
-          "subtitle": "Trace the numbered platforms arranged inside Hyde Park. Twenty separate stages ran simultaneously with brass bands and timed bugle calls so half a million visitors could hear clear arguments."
+          "label": "1. Purple, White & Green Grief",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 60,
+          "text": "Thousands of women walk in solemn silent columns dressed in white, purple, and black, carrying fresh white Madonna lilies through packed central London."
         },
         {
           "id": "b2",
-          "label": "Dress Code & Respectability",
-          "startSec": 31,
+          "label": "2. Guard of Honour Around the Hearse",
+          "scale": 2.0,
+          "originX": 44,
+          "originY": 44,
+          "text": "At the centre of the roadway moves the open horse-drawn hearse bearing Emily Wilding Davison’s coffin, six days after her fatal collision at Epsom."
+        },
+        {
+          "id": "b3",
+          "label": "3. Debate Over Martyrdom",
+          "scale": 1.65,
+          "originX": 78,
+          "originY": 50,
+          "text": "Newspaper photographers flooded Britain with images of silent crowds lining every balcony—turning one woman’s death into an unforgettable moral crisis for Parliament."
+        }
+      ]
+    },
+    {
+      "id": "aor_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "l6_militancy_martyrdom_backlash_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_b_emily_davison_derby_1913"
+      ],
+      "title": "Emily Wilding Davison at the Epsom Derby (4 June 1913)",
+      "eyebrow": "NEWSREEL FRAME • TATTENHAM CORNER, 1913",
+      "image": "/images/age_of_revolutions/l06_src_b_emily_davison_derby_1913.jpg",
+      "credit": "Still photograph of Emily Wilding Davison stepping onto the racecourse at Tattenham Corner, 4 June 1913 (Public Domain).",
+      "styleSuffix": "speaking with careful forensic restraint",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Split-Second at Tattenham Corner",
+          "scale": 2.1,
+          "originX": 40,
+          "originY": 62,
+          "text": "Freeze on that split-second blur on the turf. King George the Fifth’s racehorse Anmer crashes straight into Emily Wilding Davison beside the wooden rails."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Torn Return Railway Ticket",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 72,
+          "text": "Historians still check the facts found in her coat: a folded suffrage scarf and an unused return rail ticket home to London."
+        },
+        {
+          "id": "b3",
+          "label": "3. Protest or Suicide?",
+          "scale": 1.65,
+          "originX": 62,
+          "originY": 48,
+          "text": "Did she step out to pin Votes for Women colours onto the royal horse, or intend to give her life? The photograph leaves the motive open."
+        }
+      ]
+    },
+    {
+      "id": "aor_l7_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "age_of_revolutions_l7_war_1918_and_equal_vote_banner"
+      ],
+      "matchImageSubstrings": [
+        "l07_banner_equal_franchise_1928"
+      ],
+      "title": "Celebrating Equal Franchise Outside Parliament (2 July 1928)",
+      "eyebrow": "LESSON SCENE SETTER • WESTMINSTER, JULY 1928",
+      "image": "/images/age_of_revolutions/l07_banner_equal_franchise_1928.jpg",
+      "credit": "Millicent Fawcett and campaigners celebrating Royal Assent to the Equal Franchise Act, 2 July 1928 (LSE Library / Public Domain).",
+      "styleSuffix": "speaking with quiet triumph and warm closure across generations",
+      "watchQuestion": "Look at eighty-one-year-old Millicent Fawcett standing beside younger campaigners outside Parliament: why did winning the vote on equal terms take ten years longer than 1918?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Lifetime Reaching Westminster",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 40,
+          "text": "Right at the centre stands eighty-one-year-old Millicent Fawcett, who began campaigning alongside John Stuart Mill back in 1866—living long enough to see full equality."
+        },
+        {
+          "id": "b2",
+          "label": "2. Young Voters Beside Veterans",
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 48,
+          "text": "Look at the younger women smiling beside her. Back in 1918, Parliament had restricted the vote to women over thirty with property, shutting millions of young workers out."
+        },
+        {
+          "id": "b3",
+          "label": "3. Equal at Twenty-One",
+          "scale": 1.65,
+          "originX": 30,
+          "originY": 55,
+          "text": "On the second of July 1928, Royal Assent lowered the female voting age to twenty-one—matching men on identical terms at last."
+        }
+      ]
+    },
+    {
+      "id": "aor_l7_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "age_of_revolutions_l7_war_1918_and_equal_vote_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_sylvia_pankhurst"
+      ],
+      "title": "Sylvia Pankhurst: Votes for Working-Class Women",
+      "eyebrow": "KEY INDIVIDUAL CLUE • EAST LONDON CAMPAIGNER",
+      "image": "/images/age_of_revolutions/ki_sylvia_pankhurst.jpg",
+      "credit": "Portrait of Sylvia Pankhurst, c. 1913 (Public Domain).",
+      "styleSuffix": "speaking with focused appreciation for grassroots activism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Breaking From Her Family",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 38,
+          "text": "Meet Sylvia Pankhurst, trained artist turned East London organiser, who broke away from her own mother and sister during the First World War."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mothers, Cradles & Wages",
           "scale": 1.85,
+          "originX": 50,
+          "originY": 56,
+          "text": "While Emmeline backed patriotic war work, Sylvia opened free clinics, cheap restaurants, and the East London Federation of Suffragettes alongside dockers’ wives."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why 1918 Was Not Enough",
+          "scale": 1.65,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Notice the advice urging women to wear white frocks and purple, white, and green sashes—proving early suffragettes mastered peaceful spectacle before Asquith’s 1910 blockade broke their patience."
+          "text": "Her East End marches warned Parliament early: leaving poor and younger working women off the 1918 roll would never settle democracy fairly."
         }
-      ],
-      "watchQuestion": "Why does reading the 1908 Women’s Sunday programme challenge a simple view that Suffragettes only relied on violence?"
+      ]
     },
-    "aor_enq6_cat_mouse": {
+    {
+      "id": "aor_l7_src",
       "mode": "source_tour",
-      "voice": "British Male Historian",
-      "ctaLabel": "Audio Guide (Cat & Mouse Poster)",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "l6_militancy_martyrdom_backlash_recto"
+        "l7_war_1918_and_equal_vote_src_c"
       ],
       "matchImageSubstrings": [
-        "l06_b3_cat_and_mouse_poster_1914"
+        "l07_src_c_sylvia_pankhurst_1909"
       ],
-      "title": "The Cat and Mouse Act Poster (1914)",
-      "eyebrow": "WSPU Lithograph · London, 1914",
-      "image": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
-      "audio": "/audio/source_tours/aor_enq6_cat_mouse.mp3",
-      "credit": "WSPU poster, The Cat and Mouse Act Passed by the Liberal Government (1914, Museum of London / Wikimedia Commons, Public Domain).",
-      "durationSec": 46,
+      "title": "Sylvia Pankhurst & Son Richard in Later Years",
+      "eyebrow": "FAMILY PHOTOGRAPH • LATE 1920s",
+      "image": "/images/age_of_revolutions/l07_src_c_sylvia_pankhurst_1909.jpg",
+      "credit": "Sylvia Pankhurst with her son Richard Pankhurst, late 1920s (Public Domain).",
+      "styleSuffix": "speaking with gentle archival precision and corrective care",
       "beats": [
         {
-          "id": "b0",
-          "label": "Monster in the Jaws",
-          "startSec": 0,
+          "id": "b1",
+          "label": "1. Checking the Date Carefully",
           "scale": 1.95,
-          "originX": 52,
-          "originY": 42,
-          "subtitle": "Look straight into the yellow eyes and bared fangs of that gigantic black tomcat. The WSPU turned the Liberal government’s 1913 Temporary Discharge Act into a terrifying predator."
-        },
-        {
-          "id": "b1",
-          "label": "Bloodied Victim Below",
-          "startSec": 15.5,
-          "scale": 2.25,
-          "originX": 46,
-          "originY": 74,
-          "subtitle": "Follow the cat’s teeth down to the limp, helpless suffragette in torn clothes. Painting hunger-striking women as defenceless victims flipped press outrage back onto cabinet ministers."
+          "originX": 35,
+          "originY": 38,
+          "text": "Look closely at Sylvia Pankhurst here in the late 1920s. Notice how older catalogues sometimes misdate photographs—always test clues directly inside the frame."
         },
         {
           "id": "b2",
-          "label": "Purple-Framed Elector Call",
-          "startSec": 31,
-          "scale": 1.8,
-          "originX": 50,
-          "originY": 16,
-          "subtitle": "Read the bold banner demanding \"The Electors of Great Britain\" break up the Liberal government—turning jail cruelty into a weapon at every local election."
-        }
-      ],
-      "watchQuestion": "How did visual choices like size, colour, and fangs turn a government safety law into devastating WSPU propaganda?"
-    },
-    "aor_enq7_1918_act": {
-      "mode": "source_tour",
-      "voice": "British Female Historian",
-      "ctaLabel": "Audio Guide (1918 Act)",
-      "matchSourceIds": [
-        "l7_war_1918_and_equal_vote_recto"
-      ],
-      "matchImageSubstrings": [
-        "l07_b3_act_1918_document"
-      ],
-      "title": "Representation of the People Act (6 February 1918)",
-      "eyebrow": "UK Statute Book · Westminster, 1918",
-      "image": "/images/age_of_revolutions/l07_b3_act_1918_document.jpg",
-      "audio": "/audio/source_tours/aor_enq7_1918_act.mp3",
-      "credit": "First page of the Representation of the People Act, 6 February 1918 (Parliamentary Archives, Open Government Licence).",
-      "durationSec": 46,
-      "beats": [
-        {
-          "id": "b0",
-          "label": "Royal Assent Opening",
-          "startSec": 0,
-          "scale": 1.85,
-          "originX": 50,
-          "originY": 24,
-          "subtitle": "Inspect the clean printed crest of Chapter 64 dated 6 February 1918. Within months of the Great War’s final year, Parliament officially abolished the 1832 “male person” ban."
+          "label": "2. Holding Young Richard",
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 52,
+          "text": "Standing beside her is her young son Richard, born in 1927 right on the eve of Britain’s final victory for equal votes."
         },
         {
-          "id": "b1",
-          "label": "Universal Male Clauses First",
-          "startSec": 15.5,
-          "scale": 2.1,
-          "originX": 44,
-          "originY": 56,
-          "subtitle": "Look closely at Section 1 at the top of the clauses: Parliament opened by fixing six-month residency rules so millions of returning male soldiers aged 21—or 19 on active service—could vote."
-        },
-        {
-          "id": "b2",
-          "label": "Why 1928 Took Ten More Years",
-          "startSec": 31,
-          "scale": 1.9,
-          "originX": 52,
-          "originY": 78,
-          "subtitle": "Only after male reform came the women’s clause setting age thirty and property tests—leaving young twenty-something Canary Girls shut out until the Equal Franchise Act of July 1928."
+          "id": "b3",
+          "label": "3. Life After the Ballot",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 55,
+          "text": "Her quiet family portrait reminds us that suffrage campaigners lived full lives beyond prison hunger strikes—continuing to campaign against fascism abroad."
         }
-      ],
-      "watchQuestion": "Why does reading the printed 1918 statute itself prove both that 1918 was historic AND why Revisionists say equality took ten more years?"
+      ]
     }
-  }
+  ]
 }

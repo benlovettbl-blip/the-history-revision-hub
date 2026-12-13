@@ -22,7 +22,7 @@
         {
           "id": "b0",
           "label": "Shock on the Left & Right",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 25,
           "originY": 36,
@@ -794,7 +794,7 @@
         {
           "id": "b0",
           "label": "Leading Armed Column",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.9,
           "originX": 30,
           "originY": 48,
@@ -841,7 +841,7 @@
         {
           "id": "b0",
           "label": "40,000+ Disciplined Ranks",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 62,
@@ -888,7 +888,7 @@
         {
           "id": "b0",
           "label": "Colour-Coded Seven Routes",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.9,
           "originX": 30,
           "originY": 36,
@@ -906,7 +906,7 @@
         {
           "id": "b2",
           "label": "Dress Code & Respectability",
-          "startSec": 27.0,
+          "startSec": 27,
           "scale": 1.85,
           "originX": 50,
           "originY": 50,
@@ -935,7 +935,7 @@
         {
           "id": "b0",
           "label": "Monster in the Jaws",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.95,
           "originX": 52,
           "originY": 42,
@@ -982,7 +982,7 @@
         {
           "id": "b0",
           "label": "Royal Assent Opening",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 50,
           "originY": 24,
@@ -1008,6 +1008,937 @@
         }
       ],
       "watchQuestion": "Why does reading the printed 1918 statute itself prove both that 1918 was historic AND why Revisionists say equality took ten more years?"
+    },
+    "aor_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:32)",
+      "watchQuestion": "Look at the billowing smoke, the ordinary Parisians dragging cannon, and the raised drawbridge: why did seizing this fortress shatter royal authority across France?",
+      "matchSourceIds": [
+        "age_of_revolutions_l1_fall_of_old_regime_banner"
+      ],
+      "matchImageSubstrings": [
+        "l01_banner_bastille_1789"
+      ],
+      "title": "The Storming of the Bastille (14 July 1789)",
+      "eyebrow": "LESSON SCENE SETTER • PARIS, JULY 1789",
+      "image": "/images/age_of_revolutions/l01_banner_bastille_1789.jpg",
+      "audio": "/audio/source_tours/aor_l1_banner.mp3",
+      "credit": "Jean-Pierre Houël, Prise de la Bastille, 14 July 1789 (Bibliothèque nationale de France / Public Domain).",
+      "durationSec": 32.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cannon in Street Smoke",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 72,
+          "subtitle": "Thick smoke rolls right across the foreground as ordinary Paris shopkeepers, artisans, and mutinous soldiers drag heavy brass cannon onto the cobbles."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Towering Royal Prison",
+          "startSec": 9.9,
+          "scale": 2,
+          "originX": 58,
+          "originY": 32,
+          "subtitle": "Look up at those sheer stone battlements. For generations, the Bastille stood as a feared symbol of royal power, holding gunpowder inside its walls."
+        },
+        {
+          "id": "b3",
+          "label": "3. When Subjects Took Arms",
+          "startSec": 20.8,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "By seizing cannon and dragging down the drawbridge on the fourteenth of July, armed citizens proved King Louis could no longer command his capital."
+        }
+      ]
+    },
+    "aor_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:32)",
+      "matchSourceIds": [
+        "age_of_revolutions_l1_fall_of_old_regime_cameo"
+      ],
+      "matchImageSubstrings": [
+        "l01_b5_womens_march_versailles_1789"
+      ],
+      "title": "The Women’s March on Versailles (October 1789)",
+      "eyebrow": "KEY EVENT CLUE • BREAD & POWER, 1789",
+      "image": "/images/age_of_revolutions/l01_b5_womens_march_versailles_1789.jpg",
+      "audio": "/audio/source_tours/aor_l1_cameo.mp3",
+      "credit": "Contemporary French print of the Women’s March to Versailles, 5 October 1789 (Bibliothèque nationale de France / Public Domain).",
+      "durationSec": 31.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pikes, Sticks & Cannon",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 55,
+          "subtitle": "Look closely at what these market women are carrying along the muddy road to Versailles: iron pikes, wooden clubs, and even a captured field gun."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bread Before Grandeur",
+          "startSec": 11.1,
+          "scale": 2,
+          "originX": 72,
+          "originY": 44,
+          "subtitle": "In October 1789, Paris bakeries had run dry while rumours claimed royal officers had trampled the revolutionary tricolour at a palace banquet."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bringing the King to Paris",
+          "startSec": 20.9,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Seven thousand women forced Louis the Sixteenth back to Paris the next morning. From that day on, the monarchy was the crowd’s prisoner."
+        }
+      ]
+    },
+    "aor_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:36)",
+      "matchSourceIds": [
+        "l1_fall_of_old_regime_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_c_declaration_rights_1789"
+      ],
+      "title": "Declaration of the Rights of Man and of the Citizen (1789)",
+      "eyebrow": "DOCUMENT IN STONE & INK • AUGUST 1789",
+      "image": "/images/age_of_revolutions/l01_src_c_declaration_rights_1789.jpg",
+      "audio": "/audio/source_tours/aor_l1_src.mp3",
+      "credit": "Jean-Jacques-François Le Barbier, Declaration of the Rights of Man and of the Citizen, c. 1789 (Public Domain).",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Seventeen Articles on Stone",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 58,
+          "subtitle": "Two stone tablets carry seventeen crisp articles declaring that all men are born free and equal in rights, sweeping away centuries of noble birth privilege."
+        },
+        {
+          "id": "b2",
+          "label": "2. Broken Chains Above",
+          "startSec": 12.4,
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 24,
+          "subtitle": "Hover up to the top left figure. A winged allegory of France holds shattered iron chains—claiming tyranny has ended for good."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Was Left Out?",
+          "startSec": 22.9,
+          "scale": 1.7,
+          "originX": 78,
+          "originY": 24,
+          "subtitle": "Yet look at the title carved at the top: it names Rights of Man and Citizen. Women and enslaved colonial workers soon demanded their share."
+        }
+      ]
+    },
+    "aor_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:38)",
+      "watchQuestion": "Look at the packed ring of armed National Guards around the wooden scaffold: why did executing the former King leave French revolutionaries with no way back?",
+      "matchSourceIds": [
+        "age_of_revolutions_l2_liberty_equality_or_terror_banner"
+      ],
+      "matchImageSubstrings": [
+        "l02_banner_execution_louis_xvi_1793"
+      ],
+      "title": "Execution of Louis XVI (21 January 1793)",
+      "eyebrow": "LESSON SCENE SETTER • REGICIDE IN PARIS",
+      "image": "/images/age_of_revolutions/l02_banner_execution_louis_xvi_1793.jpg",
+      "audio": "/audio/source_tours/aor_l2_banner.mp3",
+      "credit": "Georg Heinrich Sieveking after contemporary engraving, Execution of Louis XVI, 21 January 1793 (Public Domain).",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Raising the Severed Head",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "High on the timber scaffold, the executioner lifts the former King’s head toward the winter sky—ending more than a thousand years of French monarchy."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Forest of Bayonets",
+          "startSec": 12.9,
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 72,
+          "subtitle": "Down below, thousands of uniformed National Guardsmen ring the square with fixed bayonets. Drumrolls drowned out any royalist shout or final royal plea."
+        },
+        {
+          "id": "b3",
+          "label": "3. War With Every Throne",
+          "startSec": 25.2,
+          "scale": 1.6,
+          "originX": 30,
+          "originY": 62,
+          "subtitle": "Once France put its monarch beneath the guillotine blade, Britain, Spain, and Austria united against the Republic—pushing revolutionaries straight into the Terror."
+        }
+      ]
+    },
+    "aor_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:34)",
+      "matchSourceIds": [
+        "age_of_revolutions_l2_liberty_equality_or_terror_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_olympe_de_gouges"
+      ],
+      "title": "Olympe de Gouges: Playwright Who Challenged the Revolution",
+      "eyebrow": "KEY INDIVIDUAL CLUE • WOMEN’S RIGHTS, 1791",
+      "image": "/images/age_of_revolutions/ki_olympe_de_gouges.jpg",
+      "audio": "/audio/source_tours/aor_l2_cameo.mp3",
+      "credit": "Pastel portrait of Olympe de Gouges attributed to Alexander Kucharsky, c. 1790 (Musée Carnavalet / Public Domain).",
+      "durationSec": 34,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Eyes on a Radical Pamphleteer",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 52,
+          "originY": 36,
+          "subtitle": "Meet Olympe de Gouges, the butcher’s daughter who moved to Paris, wrote anti-slavery plays, and refused to stay quiet when men monopolised liberty."
+        },
+        {
+          "id": "b2",
+          "label": "2. Answering the 1789 Declaration",
+          "startSec": 11.1,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "In 1791, she rewrote France’s founding charter article by article as the Declaration of the Rights of Woman and of the Female Citizen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silenced by the Terror",
+          "startSec": 22.2,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Her reward for demanding free speech and equal legal rights for women? Robespierre’s revolutionary tribunal sent her to the guillotine in November 1793."
+        }
+      ]
+    },
+    "aor_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:39)",
+      "matchSourceIds": [
+        "l2_liberty_equality_or_terror_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_d_toussaint_louverture"
+      ],
+      "title": "Toussaint Louverture & the Haitian Revolution",
+      "eyebrow": "PRIMARY PORTRAIT • SAINT-DOMINGUE",
+      "image": "/images/age_of_revolutions/l02_src_d_toussaint_louverture.jpg",
+      "audio": "/audio/source_tours/aor_l2_src.mp3",
+      "credit": "Nicolas Eustache Maurin, lithograph portrait of François-Dominique Toussaint Louverture, 1832 (Public Domain).",
+      "durationSec": 39.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The General’s Cocked Hat",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 30,
+          "subtitle": "Notice the tall plumed bicorne hat and gold-braided French general’s coat worn by a man born into slavery on the sugar plantations of Saint-Domingue."
+        },
+        {
+          "id": "b2",
+          "label": "2. Testing Paris’s Words",
+          "startSec": 13.3,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "When Paris declared all men free, enslaved workers rose in 1791 and Toussaint Louverture welded them into an army that outmanoeuvred Spain, Britain, and France."
+        },
+        {
+          "id": "b3",
+          "label": "3. The World’s First Black Republic",
+          "startSec": 27.1,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Although Napoleon later tricked and imprisoned him in France, Toussaint’s revolution forged independent Haiti in 1804—finishing what Paris started, yet feared."
+        }
+      ]
+    },
+    "aor_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Look at the names carved into the Alpine boulders beneath Napoleon’s rearing stallion: why did he commission an artist to paint a dramatic charge he actually made on a mule?",
+      "matchSourceIds": [
+        "age_of_revolutions_l3_napoleon_bonaparte_banner"
+      ],
+      "matchImageSubstrings": [
+        "l03_banner_napoleon_alps_david"
+      ],
+      "title": "Napoleon Crossing the Alps (1801)",
+      "eyebrow": "LESSON SCENE SETTER • CONSULAR PROPAGANDA",
+      "image": "/images/age_of_revolutions/l03_banner_napoleon_alps_david.jpg",
+      "audio": "/audio/source_tours/aor_l3_banner.mp3",
+      "credit": "Jacques-Louis David, Napoleon Crossing the Saint-Bernard Pass, 1801 (Château de Malmaison / Public Domain).",
+      "durationSec": 36.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cloak & Pointing Hand",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 28,
+          "subtitle": "A golden-trimmed scarlet cloak snaps across the snow while First Consul Bonaparte locks eyes with us, calm as stone atop a plunging white stallion."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carvings in the Granite",
+          "startSec": 12.4,
+          "scale": 2.2,
+          "originX": 18,
+          "originY": 88,
+          "subtitle": "Drop down to the bottom-left boulder: beside Bonaparte’s own name, the artist chiselled Hannibal and Charlemagne—placing him directly beside Europe’s greatest conquerors."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mule Ride Into Myth",
+          "startSec": 23.8,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "In truth, Napoleon crossed the Saint-Bernard Pass bundled in a grey coat on a sure-footed mule. Five painted copies turned caution into legend."
+        }
+      ]
+    },
+    "aor_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:35)",
+      "matchSourceIds": [
+        "age_of_revolutions_l3_napoleon_bonaparte_cameo"
+      ],
+      "matchImageSubstrings": [
+        "l03_b3_goya_third_of_may_1808"
+      ],
+      "title": "The Third of May 1808 (Madrid)",
+      "eyebrow": "KEY ARTWORK CLUE • OCCUPATION & RESISTANCE",
+      "image": "/images/age_of_revolutions/l03_b3_goya_third_of_may_1808.jpg",
+      "audio": "/audio/source_tours/aor_l3_cameo.mp3",
+      "credit": "Francisco Goya, The Third of May 1808, painted 1814 (Museo del Prado, Madrid / Public Domain).",
+      "durationSec": 35.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hands Raised in Lantern Light",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 29,
+          "originY": 48,
+          "subtitle": "Look at the central Spaniard in a blazing white shirt, arms flung wide in the lantern’s harsh glow as he faces death before dawn."
+        },
+        {
+          "id": "b2",
+          "label": "2. Faceless Firing Squad",
+          "startSec": 12,
+          "scale": 1.9,
+          "originX": 78,
+          "originY": 58,
+          "subtitle": "Contrast him with the French firing squad on the right. Goya paints only dark greatcoats, tall shakos, and levelled bayonets—an anonymous machine of empire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Napoleon’s Spanish Trap",
+          "startSec": 24,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 55,
+          "subtitle": "France claimed to spread liberty across Europe, yet brutal reprisals in Spain ignited guerrilla warfare that bled Napoleon’s finest armies dry."
+        }
+      ]
+    },
+    "aor_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:34)",
+      "matchSourceIds": [
+        "l3_napoleon_bonaparte_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l03_src_e_trafalgar_turner_1822"
+      ],
+      "title": "Turner’s The Battle of Trafalgar (21 October 1805)",
+      "eyebrow": "COMMISSIONED CANVAS • BRITAIN & SEA POWER",
+      "image": "/images/age_of_revolutions/l03_src_e_trafalgar_turner_1822.jpg",
+      "audio": "/audio/source_tours/aor_l3_src.mp3",
+      "credit": "J.M.W. Turner, The Battle of Trafalgar, 21 October 1805, painted 1822–1824 (National Maritime Museum, Greenwich / Public Domain).",
+      "durationSec": 33.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. HMS Victory Under Smoke",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 44,
+          "subtitle": "Rising sheer above the cannon smoke stands HMS Victory, her torn sails and signal flags still flying as three-decker warships lock broadsides at point-blank range."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shattered Spars in the Swell",
+          "startSec": 11.9,
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 82,
+          "subtitle": "Drop down to the foreground swell: sailors cling to broken masts while longboats haul survivors out of churning Atlantic water."
+        },
+        {
+          "id": "b3",
+          "label": "3. Britain’s Oceanic Shield",
+          "startSec": 21.5,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 55,
+          "subtitle": "Horatio Nelson died below decks, yet destroying the combined French and Spanish fleet ended Napoleon’s invasion threat and locked Britain’s mastery of the seas."
+        }
+      ]
+    },
+    "aor_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Look at how rapidly these graphite strokes capture overturned paving stones, shattered timber, and fallen figures: why did street barricades terrify European rulers in 1848?",
+      "matchSourceIds": [
+        "age_of_revolutions_l4_revolution_abroad_reform_home_banner"
+      ],
+      "matchImageSubstrings": [
+        "l04_b4_paris_barricade_1848"
+      ],
+      "title": "Quick Pencil Sketch of a Paris Barricade (1848)",
+      "eyebrow": "LESSON SCENE SETTER • YEAR OF REVOLUTIONS, 1848",
+      "image": "/images/age_of_revolutions/l04_b4_paris_barricade_1848.jpg",
+      "audio": "/audio/source_tours/aor_l4_banner.mp3",
+      "credit": "Ernest Meissonier, Pencil Study for The Barricade, Paris, June 1848 (Musée d’Orsay, Paris / Public Domain).",
+      "durationSec": 36.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Paving Stones Torn Up",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 54,
+          "subtitle": "Urgent graphite lines capture heavy street cobbles levered loose and stacked chest-high across a narrow Paris alley—blocking cavalry charges in a single afternoon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shadows Beneath Shattered Timber",
+          "startSec": 11.9,
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 72,
+          "subtitle": "Notice the broken wooden wheels and slumped silhouettes along the stones. In June 1848, starving Parisian workers defended these streets for three desperate days."
+        },
+        {
+          "id": "b3",
+          "label": "3. Europe on Fire",
+          "startSec": 24.4,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "From Paris to Vienna and Berlin, uprisings rattled thrones throughout 1848—yet Britain responded not with barricades, but mass petitions and cautious reform."
+        }
+      ]
+    },
+    "aor_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:40)",
+      "matchSourceIds": [
+        "age_of_revolutions_l4_revolution_abroad_reform_home_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_mary_wollstonecraft"
+      ],
+      "title": "Mary Wollstonecraft: Vindicating Women’s Rights",
+      "eyebrow": "KEY INDIVIDUAL CLUE • LONDON & PARIS, 1792",
+      "image": "/images/age_of_revolutions/ki_mary_wollstonecraft.jpg",
+      "audio": "/audio/source_tours/aor_l4_cameo.mp3",
+      "credit": "John Opie, Portrait of Mary Wollstonecraft, c. 1797 (National Portrait Gallery, London / Public Domain).",
+      "durationSec": 39.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Quiet Defiance in Portrait",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Gaze at this calm portrait painted in London around 1797. Beneath that quiet ribbon sits the sharpest political thinker of her generation: Mary Wollstonecraft."
+        },
+        {
+          "id": "b2",
+          "label": "2. Why Not Daughters Too?",
+          "startSec": 13.8,
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 55,
+          "subtitle": "In 1792, while British politicians debated the French Revolution, she published A Vindication of the Rights of Woman—demanding equal schooling and rational citizenship."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ideas That Outlived Backlash",
+          "startSec": 27,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Conservative writers mocked her as a radical during the 1790s, yet Chartist daughters and twentieth-century suffragists built directly upon her words."
+        }
+      ]
+    },
+    "aor_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:34)",
+      "matchSourceIds": [
+        "l4_revolution_abroad_reform_home_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l04_src_d_kennington_1848"
+      ],
+      "title": "The Chartist Rally on Kennington Common (10 April 1848)",
+      "eyebrow": "EARLY DAGUERREOTYPE • SOUTH LONDON, 1848",
+      "image": "/images/age_of_revolutions/l04_src_d_kennington_1848.jpg",
+      "audio": "/audio/source_tours/aor_l4_src.mp3",
+      "credit": "William Edward Kilburn, Daguerreotype of the Great Chartist Meeting on Kennington Common, 10 April 1848 (Royal Collection Trust / Public Domain).",
+      "durationSec": 34.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Mirror-Reversed Platform",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 23,
+          "originY": 48,
+          "subtitle": "Zoom straight into the horse-drawn carriage on the left: the painted number two sits mirror-reversed because early metal camera plates flipped everything left to right."
+        },
+        {
+          "id": "b2",
+          "label": "2. Peaceful Sea of Top Hats",
+          "startSec": 11.6,
+          "scale": 1.85,
+          "originX": 54,
+          "originY": 46,
+          "subtitle": "Now sweep across the open green. Tens of thousands stand peacefully in top hats and flat caps, waiting to carry millions of signatures toward Parliament."
+        },
+        {
+          "id": "b3",
+          "label": "3. Petition Instead of Barricade",
+          "startSec": 23.3,
+          "scale": 1.75,
+          "originX": 38,
+          "originY": 82,
+          "subtitle": "While troops guarded London’s bridges, Chartist leader Feargus O’Connor cancelled the march to avoid bloodshed—proving British democracy moved by inches, not revolution."
+        }
+      ]
+    },
+    "aor_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Look at the embroidered banner behind these two leaders and the dense crowd lining the London pavement: why did peaceful mass spectacle still struggle to shift Parliament?",
+      "matchSourceIds": [
+        "age_of_revolutions_l5_petitions_to_deeds_not_words_banner"
+      ],
+      "matchImageSubstrings": [
+        "l05_banner_womens_sunday_1908"
+      ],
+      "title": "Women’s Sunday Procession (21 June 1908)",
+      "eyebrow": "LESSON SCENE SETTER • HYDE PARK, 1908",
+      "image": "/images/age_of_revolutions/l05_banner_womens_sunday_1908.jpg",
+      "audio": "/audio/source_tours/aor_l5_banner.mp3",
+      "credit": "WSPU Women’s Sunday March led by Emmeline Pankhurst and Elizabeth Wolstenholme Elmy, 21 June 1908 (Public Domain).",
+      "durationSec": 36.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Generations at the Front",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 44,
+          "subtitle": "On the front line marches WSPU founder Emmeline Pankhurst beside seventy-nine-year-old campaigner Elizabeth Wolstenholme Elmy—bridging fifty years of struggle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Embroidered ‘Daring Rectitude’",
+          "startSec": 10.1,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 20,
+          "subtitle": "Look up to the silk banner swaying above their hats: stitched in bold lettering are two deliberate words—Daring Rectitude—claiming moral courage on public streets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Three Hundred Thousand Watchers",
+          "startSec": 22.8,
+          "scale": 1.65,
+          "originX": 82,
+          "originY": 52,
+          "subtitle": "Huge London crowds cheered seven processions into Hyde Park that Sunday—yet Prime Minister Asquith ignored the rally, convincing many suffragettes that peace had failed."
+        }
+      ]
+    },
+    "aor_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:36)",
+      "matchSourceIds": [
+        "age_of_revolutions_l5_petitions_to_deeds_not_words_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_sophia_duleep_singh"
+      ],
+      "title": "Princess Sophia Duleep Singh: Aristocrat & Tax Resister",
+      "eyebrow": "KEY INDIVIDUAL CLUE • HAMPTON COURT, 1911",
+      "image": "/images/age_of_revolutions/ki_sophia_duleep_singh.jpg",
+      "audio": "/audio/source_tours/aor_l5_cameo.mp3",
+      "credit": "Princess Sophia Duleep Singh selling The Suffragette outside Hampton Court Palace (Public Domain).",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Selling Newspapers at Palace Gates",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Look closely at the placard hanging over her silk jacket: Princess Sophia Duleep Singh, daughter of the deposed Sikh Maharaja and goddaughter to Queen Victoria."
+        },
+        {
+          "id": "b2",
+          "label": "2. Refusing to Pay Taxes",
+          "startSec": 12.3,
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 62,
+          "subtitle": "Standing boldly outside Hampton Court Palace where she lived, she sold The Suffragette weekly and refused to pay royal taxes while denied the vote."
+        },
+        {
+          "id": "b3",
+          "label": "3. Too Famous to Silence",
+          "startSec": 24,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When bailiffs seized her diamond ring and pearl necklace at auction, fellow campaigners bought them straight back—turning British high society into front-page protest."
+        }
+      ]
+    },
+    "aor_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Look at the disciplined white dresses and dense forest of banners stretching past classical columns: why did this peaceful truce end just months later?",
+      "matchSourceIds": [
+        "age_of_revolutions_l6_militancy_martyrdom_backlash_banner"
+      ],
+      "matchImageSubstrings": [
+        "l06_banner_coronation_procession_1911"
+      ],
+      "title": "The Women’s Coronation Procession (17 June 1911)",
+      "eyebrow": "LESSON SCENE SETTER • FORTY THOUSAND STRONG",
+      "image": "/images/age_of_revolutions/l06_banner_coronation_procession_1911.jpg",
+      "audio": "/audio/source_tours/aor_l6_banner.mp3",
+      "credit": "Women’s Coronation Procession passing through central London, 17 June 1911 (Public Domain).",
+      "durationSec": 35.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Five Miles of White Dresses",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 68,
+          "subtitle": "Forty thousand women march through central London just days before King George the Fifth’s coronation—uniting constitutional suffragists and militant suffragettes in temporary truce."
+        },
+        {
+          "id": "b2",
+          "label": "2. Every Trade & Empire Delegation",
+          "startSec": 12.5,
+          "scale": 2,
+          "originX": 42,
+          "originY": 38,
+          "subtitle": "Follow the embroidered standards rising above the ranks: doctors, factory weavers, teachers, and Indian suffragettes carrying banners from every corner of Britain."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Shattered Truce",
+          "startSec": 24.5,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "When Asquith torpedoed their compromise Conciliation Bill that November, window-smashing and arson returned within hours—triggering Britain’s fiercest militant wave."
+        }
+      ]
+    },
+    "aor_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchSourceIds": [
+        "age_of_revolutions_l6_militancy_martyrdom_backlash_cameo"
+      ],
+      "matchImageSubstrings": [
+        "l06_b4_davison_funeral_1913"
+      ],
+      "title": "The Funeral Procession of Emily Wilding Davison (14 June 1913)",
+      "eyebrow": "KEY EVENT CLUE • LONDON, JUNE 1913",
+      "image": "/images/age_of_revolutions/l06_b4_davison_funeral_1913.jpg",
+      "audio": "/audio/source_tours/aor_l6_cameo.mp3",
+      "credit": "Funeral procession for Emily Wilding Davison, London, 14 June 1913 (Library of Congress / Public Domain).",
+      "durationSec": 36.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Purple, White & Green Grief",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 60,
+          "subtitle": "Thousands of women walk in solemn silent columns dressed in white, purple, and black, carrying fresh white Madonna lilies through packed central London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guard of Honour Around the Hearse",
+          "startSec": 12,
+          "scale": 2,
+          "originX": 44,
+          "originY": 44,
+          "subtitle": "At the centre of the roadway moves the open horse-drawn hearse bearing Emily Wilding Davison’s coffin, six days after her fatal collision at Epsom."
+        },
+        {
+          "id": "b3",
+          "label": "3. Debate Over Martyrdom",
+          "startSec": 24.5,
+          "scale": 1.65,
+          "originX": 78,
+          "originY": 50,
+          "subtitle": "Newspaper photographers flooded Britain with images of silent crowds lining every balcony—turning one woman’s death into an unforgettable moral crisis for Parliament."
+        }
+      ]
+    },
+    "aor_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:32)",
+      "matchSourceIds": [
+        "l6_militancy_martyrdom_backlash_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_b_emily_davison_derby_1913"
+      ],
+      "title": "Emily Wilding Davison at the Epsom Derby (4 June 1913)",
+      "eyebrow": "NEWSREEL FRAME • TATTENHAM CORNER, 1913",
+      "image": "/images/age_of_revolutions/l06_src_b_emily_davison_derby_1913.jpg",
+      "audio": "/audio/source_tours/aor_l6_src.mp3",
+      "credit": "Still photograph of Emily Wilding Davison stepping onto the racecourse at Tattenham Corner, 4 June 1913 (Public Domain).",
+      "durationSec": 32.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Split-Second at Tattenham Corner",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 40,
+          "originY": 62,
+          "subtitle": "Freeze on that split-second blur on the turf. King George the Fifth’s racehorse Anmer crashes straight into Emily Wilding Davison beside the wooden rails."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Torn Return Railway Ticket",
+          "startSec": 10.6,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 72,
+          "subtitle": "Historians still check the facts found in her coat: a folded suffrage scarf and an unused return rail ticket home to London."
+        },
+        {
+          "id": "b3",
+          "label": "3. Protest or Suicide?",
+          "startSec": 20.3,
+          "scale": 1.65,
+          "originX": 62,
+          "originY": 48,
+          "subtitle": "Did she step out to pin Votes for Women colours onto the royal horse, or intend to give her life? The photograph leaves the motive open."
+        }
+      ]
+    },
+    "aor_l7_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Look at eighty-one-year-old Millicent Fawcett standing beside younger campaigners outside Parliament: why did winning the vote on equal terms take ten years longer than 1918?",
+      "matchSourceIds": [
+        "age_of_revolutions_l7_war_1918_and_equal_vote_banner"
+      ],
+      "matchImageSubstrings": [
+        "l07_banner_equal_franchise_1928"
+      ],
+      "title": "Celebrating Equal Franchise Outside Parliament (2 July 1928)",
+      "eyebrow": "LESSON SCENE SETTER • WESTMINSTER, JULY 1928",
+      "image": "/images/age_of_revolutions/l07_banner_equal_franchise_1928.jpg",
+      "audio": "/audio/source_tours/aor_l7_banner.mp3",
+      "credit": "Millicent Fawcett and campaigners celebrating Royal Assent to the Equal Franchise Act, 2 July 1928 (LSE Library / Public Domain).",
+      "durationSec": 35.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Lifetime Reaching Westminster",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Right at the centre stands eighty-one-year-old Millicent Fawcett, who began campaigning alongside John Stuart Mill back in 1866—living long enough to see full equality."
+        },
+        {
+          "id": "b2",
+          "label": "2. Young Voters Beside Veterans",
+          "startSec": 11.3,
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "Look at the younger women smiling beside her. Back in 1918, Parliament had restricted the vote to women over thirty with property, shutting millions of young workers out."
+        },
+        {
+          "id": "b3",
+          "label": "3. Equal at Twenty-One",
+          "startSec": 24.5,
+          "scale": 1.65,
+          "originX": 30,
+          "originY": 55,
+          "subtitle": "On the second of July 1928, Royal Assent lowered the female voting age to twenty-one—matching men on identical terms at last."
+        }
+      ]
+    },
+    "aor_l7_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:33)",
+      "matchSourceIds": [
+        "age_of_revolutions_l7_war_1918_and_equal_vote_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_sylvia_pankhurst"
+      ],
+      "title": "Sylvia Pankhurst: Votes for Working-Class Women",
+      "eyebrow": "KEY INDIVIDUAL CLUE • EAST LONDON CAMPAIGNER",
+      "image": "/images/age_of_revolutions/ki_sylvia_pankhurst.jpg",
+      "audio": "/audio/source_tours/aor_l7_cameo.mp3",
+      "credit": "Portrait of Sylvia Pankhurst, c. 1913 (Public Domain).",
+      "durationSec": 32.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Breaking From Her Family",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Meet Sylvia Pankhurst, trained artist turned East London organiser, who broke away from her own mother and sister during the First World War."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mothers, Cradles & Wages",
+          "startSec": 10.9,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "While Emmeline backed patriotic war work, Sylvia opened free clinics, cheap restaurants, and the East London Federation of Suffragettes alongside dockers’ wives."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why 1918 Was Not Enough",
+          "startSec": 21.4,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Her East End marches warned Parliament early: leaving poor and younger working women off the 1918 roll would never settle democracy fairly."
+        }
+      ]
+    },
+    "aor_l7_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:33)",
+      "matchSourceIds": [
+        "l7_war_1918_and_equal_vote_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l07_src_c_sylvia_pankhurst_1909"
+      ],
+      "title": "Sylvia Pankhurst & Son Richard in Later Years",
+      "eyebrow": "FAMILY PHOTOGRAPH • LATE 1920s",
+      "image": "/images/age_of_revolutions/l07_src_c_sylvia_pankhurst_1909.jpg",
+      "audio": "/audio/source_tours/aor_l7_src.mp3",
+      "credit": "Sylvia Pankhurst with her son Richard Pankhurst, late 1920s (Public Domain).",
+      "durationSec": 32.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Checking the Date Carefully",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 38,
+          "subtitle": "Look closely at Sylvia Pankhurst here in the late 1920s. Notice how older catalogues sometimes misdate photographs—always test clues directly inside the frame."
+        },
+        {
+          "id": "b2",
+          "label": "2. Holding Young Richard",
+          "startSec": 11.1,
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 52,
+          "subtitle": "Standing beside her is her young son Richard, born in 1927 right on the eve of Britain’s final victory for equal votes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Life After the Ballot",
+          "startSec": 21.7,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 55,
+          "subtitle": "Her quiet family portrait reminds us that suffrage campaigners lived full lives beyond prison hunger strikes—continuing to campaign against fascism abroad."
+        }
+      ]
     }
   }
 }

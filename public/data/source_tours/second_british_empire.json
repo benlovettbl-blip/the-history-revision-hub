@@ -191,8 +191,8 @@
     "sbe_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "A three-decked warship bristles with cannon right beside Portsmouth’s stone storehouses and roperies. How might a dockyard like this keep an entire global trade empire running?",
       "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "A three-decked warship bristles with cannon right beside Portsmouth’s stone storehouses and roperies. How might a dockyard like this keep an entire global trade empire running?",
       "matchSourceIds": [
         "second_british_empire_lesson_1_banner"
       ],
@@ -273,12 +273,15 @@
           "originY": 68,
           "subtitle": "Eight years later, wearing the silver star on his coat, Nelson won Cape Trafalgar and gave Britain a century of unchallenged sea power."
         }
-      ],
-      "targetStage": 2
+      ]
     },
     "sbe_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look beneath Britannia’s bright globe toward the strained figure carrying the world on his shoulders.",
+        "question": "Published in a mainstream illustrated newspaper, how did socialist artist Walter Crane slip a sharp critique of empire into a map celebrating British power?"
+      },
       "matchSourceIds": [
         "sbe_l1_src_a"
       ],
@@ -319,17 +322,13 @@
           "originY": 76,
           "subtitle": "On the lower left, bent Indian porters haul heavy bales past an armed British soldier — quietly asking whose sweat truly sustained this empire."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look beneath Britannia’s bright globe toward the strained figure carrying the world on his shoulders.",
-        "question": "Published in a mainstream illustrated newspaper, how did socialist artist Walter Crane slip a sharp critique of empire into a map celebrating British power?"
-      }
+      ]
     },
     "sbe_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "White columned mansions rise behind armed merchant ships while barefoot bearers carry officials in the shade. What suggests Britain’s presence in Bengal was already tilting wealth one way?",
       "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "White columned mansions rise behind armed merchant ships while barefoot bearers carry officials in the shade. What suggests Britain’s presence in Bengal was already tilting wealth one way?",
       "matchSourceIds": [
         "second_british_empire_lesson_2_banner"
       ],
@@ -410,12 +409,15 @@
           "originY": 64,
           "subtitle": "Clive shipped vast personal treasure back to Britain, sparking fierce parliamentary inquiries into how a private trading company plundered a whole province."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "sbe_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the grand stone palace pillars with the peaceful expressions around the rolled treaty.",
+        "question": "Why is reading Indian historian Ghulam Husain Khan’s account beside Benjamin West’s painting essential before judging how East India Company rule began?"
+      },
       "matchSourceIds": [
         "sbe_l2_src_a"
       ],
@@ -456,17 +458,13 @@
           "originY": 54,
           "subtitle": "Indian historian Ghulam Husain Khan recorded the truth: defeated in war, the Emperor was forced to sign inside Clive’s canvas army tent."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the grand stone palace pillars with the peaceful expressions around the rolled treaty.",
-        "question": "Why is reading Indian historian Ghulam Husain Khan’s account beside Benjamin West’s painting essential before judging how East India Company rule began?"
-      }
+      ]
     },
     "sbe_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "British generals shake hands amid Lucknow’s shattered domes while brutal reprisals stay off-canvas. Why might 1857 force London to end private Company rule in India?",
       "ctaLabel": "Enter the Scene (0:39)",
+      "watchQuestion": "British generals shake hands amid Lucknow’s shattered domes while brutal reprisals stay off-canvas. Why might 1857 force London to end private Company rule in India?",
       "matchSourceIds": [
         "second_british_empire_lesson_3_banner"
       ],
@@ -547,12 +545,15 @@
           "originY": 58,
           "subtitle": "Astride her rearing white charger, she defied Company annexation to the death — becoming an enduring Indian symbol of resistance to British rule."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "sbe_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the top corner title and the underlined towns along one main road.",
+        "question": "Why does calling 1857 ‘The Mutiny’ on a British military map guide readers to view the uprising differently than Indian descriptions of a wider war?"
+      },
       "matchSourceIds": [
         "sbe_l3_src_d"
       ],
@@ -593,17 +594,13 @@
           "originY": 63,
           "subtitle": "Near Calcutta, short hatched lines show how little railway existed in 1857, prompting the Raj to expand rail tracks to rush troops inland."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the top corner title and the underlined towns along one main road.",
-        "question": "Why does calling 1857 ‘The Mutiny’ on a British military map guide readers to view the uprising differently than Indian descriptions of a wider war?"
-      }
+      ]
     },
     "sbe_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Outnumbered troops stack biscuit crates beside a burning roof hours after defeat at Isandlwana. If African armies could win battles, how did European powers still partition the continent?",
       "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Outnumbered troops stack biscuit crates beside a burning roof hours after defeat at Isandlwana. If African armies could win battles, how did European powers still partition the continent?",
       "matchSourceIds": [
         "second_british_empire_lesson_4_banner"
       ],
@@ -684,12 +681,15 @@
           "originY": 90,
           "subtitle": "Beneath the portrait sits his bold signature: Rhodes even stamped his own surname across southern African lands, naming his company colony Rhodesia."
         }
-      ],
-      "targetStage": 4
+      ]
     },
     "sbe_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the giant wall map behind the table and every face seated beneath it.",
+        "question": "Why did European powers gather in Berlin to agree formal rules for claiming territory, rather than negotiating with the African states shown on that map?"
+      },
       "matchSourceIds": [
         "sbe_l4_src_a"
       ],
@@ -730,17 +730,13 @@
           "originY": 54,
           "subtitle": "Scan every seat around that table: not a single African ruler or envoy was invited while strangers drew borders across their continent."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look at the giant wall map behind the table and every face seated beneath it.",
-        "question": "Why did European powers gather in Berlin to agree formal rules for claiming territory, rather than negotiating with the African states shown on that map?"
-      }
+      ]
     },
     "sbe_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "Egyptian labourers dug this desert canal, yet Britain soon bought control of it to speed voyages to India. Why does one shared shortcut spark such fierce disagreement over empire’s legacy?",
       "ctaLabel": "Enter the Scene (0:34)",
+      "watchQuestion": "Egyptian labourers dug this desert canal, yet Britain soon bought control of it to speed voyages to India. Why does one shared shortcut spark such fierce disagreement over empire’s legacy?",
       "matchSourceIds": [
         "second_british_empire_lesson_5_banner"
       ],
@@ -821,12 +817,15 @@
           "originY": 62,
           "subtitle": "Curzon praised British railways and administration as a civilising mission, even as severe famines and Indian nationalists challenged who empire truly served."
         }
-      ],
-      "targetStage": 3
+      ]
     },
     "sbe_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the sunlit upper parlour with the dark cramped tunnels directly beneath its floorboards.",
+        "question": "How does splitting one Victorian scene into upper comfort and hidden underground toil challenge proud claims about Britain’s industrial wealth in 1843?"
+      },
       "matchSourceIds": [
         "sbe_l5_src_c"
       ],
@@ -867,16 +866,16 @@
           "originY": 70,
           "subtitle": "On the lower left, a stout guard sits on sacks marked Gold behind a padlocked door, locking winged Hope away from Britain’s own workers."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Compare the sunlit upper parlour with the dark cramped tunnels directly beneath its floorboards.",
-        "question": "How does splitting one Victorian scene into upper comfort and hidden underground toil challenge proud claims about Britain’s industrial wealth in 1843?"
-      }
+      ]
     },
     "sbe_cf_east_riches_1778": {
       "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Guide (0:38)",
+      "watchQuestion": {
+        "watchCue": "Notice Britannia’s height on the stone rock compared with the kneeling figures below her.",
+        "question": "East India Company directors saw this ceiling painting every day in their London headquarters. Why was a myth of willing gifts so comforting to them?"
+      },
       "matchSourceIds": [
         "second_british_empire_lesson_2_plate_3",
         "sbe_cf_east_riches_1778"
@@ -918,17 +917,17 @@
           "originY": 50,
           "subtitle": "On the right, Mercury directs porters carrying corded bales past an East Indiaman ship. Painted for Company directors, it hides tax force behind a myth of willing gifts."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Notice Britannia’s height on the stone rock compared with the kneeling figures below her.",
-        "question": "East India Company directors saw this ceiling painting every day in their London headquarters. Why was a myth of willing gifts so comforting to them?"
-      }
+      ]
     },
     "sbe_cf_bellary_famine_1877": {
       "mode": "source_tour",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Audio Guide (0:43)",
+      "watchQuestion": {
+        "watchCue": "Observe the distance between the officials on the raised step and the waiting families below.",
+        "question": "Published in London during the 1877 famine, why might British officials point to the open grain sacks here while critics pointed to the queues?"
+      },
       "matchSourceIds": [
         "second_british_empire_lesson_5_plate_3",
         "sbe_cf_bellary_famine_1877"
@@ -970,11 +969,140 @@
           "originY": 62,
           "subtitle": "Scan right beneath the thatched huts. Hungry mothers, infants, and slumped villagers wait in the dust—engraved in 1877 while Indian wheat sailed for Britain."
         }
+      ]
+    },
+    "sbe_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "watchQuestion": "Look closely at the crowd’s uniforms, the balconies above, and the grinning man waving from the open car: why did this street celebration shake London so deeply?",
+      "matchSourceIds": [
+        "second_british_empire_lesson_6_banner"
       ],
-      "watchQuestion": {
-        "watchCue": "Observe the distance between the officials on the raised step and the waiting families below.",
-        "question": "Published in London during the 1877 famine, why might British officials point to the open grain sacks here while critics pointed to the queues?"
-      }
+      "title": "Cheers in Cairo: Defying an Empire (1956)",
+      "eyebrow": "LESSON SCENE SETTER • CAIRO, 1956",
+      "image": "/images/aqa_migration_empires/l13_b3_suez_crisis_cairo_nasser_1956.jpg",
+      "audio": "/audio/source_tours/sbe_l6_banner.mp3",
+      "credit": "Press photograph of Egyptian President Gamal Abdel Nasser greeted by crowds in Cairo after the nationalisation of the Suez Canal, 1956 (Public Domain).",
+      "durationSec": 29.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Man in the Open Car",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 42,
+          "subtitle": "Why is this smiling man waving a white cloth above a cheering Cairo crowd while British ministers panic in London?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Balconies & Bilingual Streets",
+          "startSec": 8.7,
+          "scale": 2,
+          "originX": 52,
+          "originY": 16,
+          "subtitle": "Glance up past his raised arm. Spectators hang off concrete balconies right beside English and Arabic signs from an older colonial Cairo."
+        },
+        {
+          "id": "b3",
+          "label": "3. Soldiers & Civilians Pressing In",
+          "startSec": 18.2,
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 74,
+          "subtitle": "Down around the car, army berets and ordinary street crowds surge together. President Nasser has just seized the Suez Canal — how will Britain answer?"
+        }
+      ]
+    },
+    "sbe_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:31)",
+      "matchSourceIds": [
+        "second_british_empire_lesson_6_cameo"
+      ],
+      "title": "Kwame Nkrumah: From Prison Cell to Prime Minister",
+      "eyebrow": "KEY INDIVIDUAL CLUE • GOLD COAST TO GHANA",
+      "image": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
+      "audio": "/audio/source_tours/sbe_l6_cameo.mp3",
+      "credit": "Archival press portrait of Kwame Nkrumah (1909–1972), first Prime Minister of independent Ghana (Public Domain).",
+      "durationSec": 31.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Quiet Gaze",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 36,
+          "subtitle": "Six years before winning his country’s freedom, the man in this crisp dark suit was locked inside a British colonial prison."
+        },
+        {
+          "id": "b2",
+          "label": "2. A World Stage",
+          "startSec": 9.6,
+          "scale": 2.1,
+          "originX": 72,
+          "originY": 16,
+          "subtitle": "Notice the faint edge of an official seal right behind his head. Kwame Nkrumah learned early how to address global powers as an equal."
+        },
+        {
+          "id": "b3",
+          "label": "3. First Domino in Africa",
+          "startSec": 20.5,
+          "scale": 1.45,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "In March 1957, Ghana became the first sub-Saharan colony to break free from British rule. Could London stop the wave that followed?"
+        }
+      ]
+    },
+    "sbe_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:36)",
+      "matchSourceIds": [
+        "sbe_l6_src_b"
+      ],
+      "matchImageSubstrings": [
+        "cw_l4_b4_suez_port_said_nov_1956"
+      ],
+      "title": "Burning Oil at Port Said (5 November 1956)",
+      "eyebrow": "AERIAL RECONNAISSANCE • IWM MH 23509",
+      "image": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+      "audio": "/audio/source_tours/sbe_l6_src.mp3",
+      "credit": "Royal Navy Fleet Air Arm aerial photograph of burning oil depots at Port Said, Egypt, 5 November 1956 (IWM MH 23509, Crown Copyright Expired).",
+      "durationSec": 35.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Reconnaissance Crosshairs",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 20,
+          "originY": 82,
+          "subtitle": "Notice the crisp black camera crosshairs along the frame’s edges — this was shot from a Royal Navy aircraft watching Port Said’s oil tanks explode."
+        },
+        {
+          "id": "b2",
+          "label": "2. Offshore Gunboats",
+          "startSec": 11.7,
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 24,
+          "subtitle": "Look beyond the harbour into the pale Mediterranean. Dark silhouettes of British and French warships sit offshore, proving London still had real firepower."
+        },
+        {
+          "id": "b3",
+          "label": "3. Smoke Over a Broken Gamble",
+          "startSec": 22.4,
+          "scale": 1.7,
+          "originX": 60,
+          "originY": 44,
+          "subtitle": "Yet that towering black plume hides a political disaster. Furious American financial pressure forced Britain to retreat within days — ending its days as a solo superpower."
+        }
+      ]
     }
   }
 }

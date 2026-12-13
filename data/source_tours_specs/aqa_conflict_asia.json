@@ -1,5 +1,6 @@
 {
   "unitId": "aqa_conflict_asia",
+  "preserveExisting": true,
   "audioPending": true,
   "tours": [
     {
@@ -983,6 +984,534 @@
           "originX": 50,
           "originY": 50,
           "text": "Source A shows supersonic US jets dropping rows of bombs over forested hills, displaying huge technical power. Yet against dispersed rural guerrillas, Soviet air defence missiles and hidden jungle trails, colossal bomb loads failed to break Hanoi’s resolve and drained billions."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l01_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_1_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_harry_truman.jpg"
+      ],
+      "title": "President Harry S. Truman (1945–1953)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • CONTAINMENT IN KOREA",
+      "image": "/images/aqa_conflict_asia/ki_harry_truman.jpg",
+      "credit": "Greta Kempton (photograph copy / official portrait), President Harry S. Truman, c. 1945 (Harry S. Truman Library / Public Domain).",
+      "styleSuffix": "speaking with steady analytical authority about Cold War decision-making",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steel-Rimmed Containment",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 35,
+          "text": "Look past those rimless spectacles and pressed dark suit at a man who never expected to hold the presidency, yet locked America into Cold War containment."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Lapel Pin & June 1950",
+          "scale": 2.15,
+          "originX": 70,
+          "originY": 83,
+          "text": "When North Korean tanks crossed the thirty-eighth parallel in June 1950, Truman feared another Munich—convinced Stalin was testing Western resolve."
+        },
+        {
+          "id": "b3",
+          "label": "3. Committing Forces Under the UN",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "By rushing US troops through a Security Council resolution while Moscow boycotted the chamber, Truman turned a Korean civil war into a global showdown."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l02_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_2_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_douglas_macarthur.jpg"
+      ],
+      "title": "General Douglas MacArthur (UN Commander, 1950–1951)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • INCHON TO THE YALU",
+      "image": "/images/aqa_conflict_asia/ki_douglas_macarthur.jpg",
+      "credit": "General Douglas MacArthur in braided visor cap and sunglasses, 1944 (U.S. Army Signal Corps / Public Domain).",
+      "styleSuffix": "speaking with brisk precision about battlefield bravado and overreach",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gold Braid & Aviator Shades",
+          "scale": 2.0,
+          "originX": 36,
+          "originY": 24,
+          "text": "Notice the gold-braided peak cap, mirrored aviator sunglasses, and clamped corncob pipe—every prop staged to project fearless command."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Four-Star Collar",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 77,
+          "text": "Look down to the silver stars pinned across his shirt collar. After landing behind enemy lines at Inchon in September 1950, MacArthur seemed untouchable."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gambling Near China’s Border",
+          "scale": 1.65,
+          "originX": 72,
+          "originY": 36,
+          "text": "Determined to roll communism back entirely, he pushed UN divisions straight toward the Yalu River—dismissing Chinese warnings until Beijing intervened."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l03_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_3_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_peng_dehuai.jpg"
+      ],
+      "title": "Marshal Peng Dehuai (Chinese People’s Volunteers)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • WINTER INTERVENTION, 1950",
+      "image": "/images/aqa_conflict_asia/ki_peng_dehuai.jpg",
+      "credit": "Marshal Peng Dehuai in People’s Liberation Army uniform, c. 1955 (Public Domain).",
+      "styleSuffix": "speaking with focused clarity about Chinese strategic surprise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red Star on the Cap",
+          "scale": 2.05,
+          "originX": 49,
+          "originY": 17,
+          "text": "Look up at the red star cap badge of a lifelong guerrilla commander chosen by Mao Zedong to confront US firepower in Korea."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Combat Orders",
+          "scale": 2.1,
+          "originX": 23,
+          "originY": 86,
+          "text": "While Soviet advisers hesitated, Peng led over two hundred and sixty thousand Chinese People’s Volunteers quietly across the frozen Yalu by night."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winter Ambush in the Mountains",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "With light infantry, bugles, and snow marches, his troops shattered MacArthur’s winter offensive—proving raw manpower could counter American air supremacy."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l04_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_4_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_mao_zedong.jpg"
+      ],
+      "title": "Chairman Mao Zedong (1949–1976)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • BEIJING & THE KOREAN WAR",
+      "image": "/images/aqa_conflict_asia/ki_mao_zedong.jpg",
+      "credit": "Mao Zedong proclaiming the People’s Republic of China at Tiananmen, 1 October 1949 (Public Domain).",
+      "styleSuffix": "speaking with sharp geopolitical analysis",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brown Tunic & Red Ribbon",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 52,
+          "text": "Captured proclaiming the People’s Republic in October 1949, Mao stood atop Tiananmen Gate in a plain tunic pinned with a bright red cloth badge."
+        },
+        {
+          "id": "b2",
+          "label": "2. Reading Before Microphones",
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 50,
+          "text": "Look at the speech sheet and broadcast microphones on the right. Barely one year later, Mao risked his fragile new state against America’s nuclear superpower."
+        },
+        {
+          "id": "b3",
+          "label": "3. Prestige Won at Steep Cost",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Holding UN armies to a bloody stalemate boosted Beijing’s global standing, yet cost hundreds of thousands of Chinese lives—including Mao’s own eldest son."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l05_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_5_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_ho_chi_minh.jpg"
+      ],
+      "title": "President Ho Chi Minh (North Vietnam)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • NATIONALISM & INDEPENDENCE",
+      "image": "/images/aqa_conflict_asia/ki_ho_chi_minh.jpg",
+      "credit": "Portrait of President Ho Chi Minh, c. 1946–1954 (Public Domain).",
+      "styleSuffix": "speaking with poised clarity about anti-colonial nationalism",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Quiet Eyes Behind the Myth",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 40,
+          "text": "Look directly into those calm, weathered eyes. Born Nguyen Sinh Cung, he worked on steamers in London and studied in Paris before leading Vietnam’s struggle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Simple Khaki Over Braid",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 78,
+          "text": "Drop down to his unbuttoned collar and frayed pale tunic—deliberately projected as ‘Uncle Ho’, worlds apart from French generals or Saigon suits."
+        },
+        {
+          "id": "b3",
+          "label": "3. Nationalism First, Cold War Second",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Although a committed communist backed by Beijing and Moscow, Ho rallied ordinary villagers by fusing Marxist discipline with centuries of anti-foreign patriotism."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l06_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_6_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_ngo_dinh_diem.jpg"
+      ],
+      "title": "President Ngo Dinh Diem (South Vietnam, 1955–1963)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • WASHINGTON’S TROUBLED ALLY",
+      "image": "/images/aqa_conflict_asia/ki_ngo_dinh_diem.jpg",
+      "credit": "South Vietnamese President Ngo Dinh Diem arriving on his official US visit, May 1957 (Public Domain).",
+      "styleSuffix": "speaking with incisive political irony",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crisp Western Tailoring",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 54,
+          "text": "Notice Ngo Dinh Diem’s sharp double-breasted Western suit and neat side-parting as American officials beam warmly beside him on a 1957 visit."
+        },
+        {
+          "id": "b2",
+          "label": "2. Handshakes Across the Cold War",
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 28,
+          "text": "Look right toward his grinning American hosts. Washington backed Diem with billions of dollars as a staunch anti-communist bulwark after 1955."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fatal Isolation Back Home",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Yet rigged elections, Catholic favouritism, and Strategic Hamlets alienated Buddhist peasants—until desperate US planners quietly backed his overthrow in 1963."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l07_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_7_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_vo_nguyen_giap.jpg"
+      ],
+      "title": "General Vo Nguyen Giap (North Vietnamese Strategy)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • JUNGLE COMMAND ROOM",
+      "image": "/images/aqa_conflict_asia/ki_vo_nguyen_giap.jpg",
+      "credit": "General Vo Nguyen Giap (seated centre) briefing commanders beneath bamboo rafters, 1954 (Public Domain).",
+      "styleSuffix": "speaking with sharp strategic observation",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dead-Centre Under Thatched Beams",
+          "scale": 2.1,
+          "originX": 40,
+          "originY": 70,
+          "text": "Find General Vo Nguyen Giap seated calmly at the centre of the table beneath rough bamboo rafters—once a history teacher, never trained at a military academy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Maps of Surrounded Fortresses",
+          "scale": 2.0,
+          "originX": 22,
+          "originY": 30,
+          "text": "Look up behind him at the giant tactical wall map while a staff officer on the right traces supply routes across the briefing sheet."
+        },
+        {
+          "id": "b3",
+          "label": "3. Outlasting American Firepower",
+          "scale": 1.65,
+          "originX": 66,
+          "originY": 55,
+          "text": "Giap accepted staggering casualties so Vietcong guerrillas could ambush US patrols at close range—fighting a slow war of wills America could not stomach."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l08_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_8_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_hugh_thompson.jpg"
+      ],
+      "title": "Warrant Officer Hugh Thompson Jr (My Lai, 1968)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • MORAL COURAGE AT MY LAI",
+      "image": "/images/aqa_conflict_asia/ki_hugh_thompson.jpg",
+      "credit": "Official U.S. Army portrait of Chief Warrant Officer Hugh Thompson Jr (U.S. Army / Public Domain).",
+      "styleSuffix": "speaking with quiet gravity and moral respect",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Olive Fatigues & Aviator Wings",
+          "scale": 2.0,
+          "originX": 68,
+          "originY": 75,
+          "text": "Look closely at the embroidered silver pilot wings stitched above U.S. Army on his olive jungle shirt—and the quiet resolve in those eyes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Landing Between Gunfire & Civilians",
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 74,
+          "text": "Flying low over My Lai hamlet on 16 March 1968, Thompson spotted dead villagers in irrigation ditches and set his scout helicopter straight down in protest."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ordering Door Gunners Ready",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 44,
+          "text": "He told his crew to protect surviving women and children even from fellow American soldiers—proving atrocities at My Lai were a choice, not inevitable."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l09_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_9_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_richard_nixon.jpg"
+      ],
+      "title": "President Richard Nixon (1969–1974)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • VIETNAMISATION & SECRET ESCALATION",
+      "image": "/images/aqa_conflict_asia/ki_richard_nixon.jpg",
+      "credit": "Official White House presidential portrait of Richard M. Nixon, 1969 (NARA / Public Domain).",
+      "styleSuffix": "speaking with cool investigative tension",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Guarded Eyes Behind the Smile",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 37,
+          "text": "Look into Richard Nixon’s tight, guarded expression in this 1969 White House portrait—promising Americans ‘Peace with Honour’ while concealing brutal wider war."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stars-and-Stripes Lapel Pin",
+          "scale": 2.15,
+          "originX": 67,
+          "originY": 85,
+          "text": "Check the tiny US flag pinned to his navy lapel. While withdrawing ground troops under Vietnamisation, Nixon secretly unleashed massive bombing inside Cambodia."
+        },
+        {
+          "id": "b3",
+          "label": "3. Buying Leverage With Détente",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "Playing Beijing and Moscow off against one another helped bring Hanoi back to talks—yet widening the air war ignited outrage across American campuses."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l10_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_10_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_muhammad_ali.jpg"
+      ],
+      "title": "Muhammad Ali (Anti-War Conscientious Objector)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • CONSCIENCE & THE DRAFT, 1967",
+      "image": "/images/aqa_conflict_asia/ki_muhammad_ali.jpg",
+      "credit": "Close-up photograph of world heavyweight champion Muhammad Ali, c. 1967 (Library of Congress / Public Domain).",
+      "styleSuffix": "speaking with crisp respect for principled defiance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Chin Up, Unflinching Gaze",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 44,
+          "text": "Meet the world heavyweight champion gazing upward without flinching—soon stripped of both his boxing licence and crown at his athletic peak."
+        },
+        {
+          "id": "b2",
+          "label": "2. White Ring Robe Collar",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 88,
+          "text": "Down across his shoulders sits a white towelling boxing robe. In April 1967, Muhammad Ali stepped forward at draft induction and refused the oath."
+        },
+        {
+          "id": "b3",
+          "label": "3. Turning Civil Rights Against War",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "By linking unequal Black civil rights at home to fighting Vietnamese peasants abroad, Ali gave anti-war protest a voice mainstream politicians could not dismiss."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l11_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_11_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_le_duc_tho.jpg"
+      ],
+      "title": "Lê Đức Thọ at the Paris Peace Table (1973)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • DIPLOMACY & OUTLASTING AMERICA",
+      "image": "/images/aqa_conflict_asia/ki_le_duc_tho.jpg",
+      "credit": "Lê Đức Thọ (right) and Henry Kissinger (left) at the Paris Peace Talks, 1973 (White House Photo / Public Domain).",
+      "styleSuffix": "speaking with sharp attention to diplomatic patience",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Envoys Across Green Baize",
+          "scale": 2.1,
+          "originX": 86,
+          "originY": 43,
+          "text": "Find silver-haired North Vietnamese negotiator Lê Đức Thọ leaning forward on the right—locked across green baize from bespectacled Henry Kissinger on the left."
+        },
+        {
+          "id": "b2",
+          "label": "2. Microphones, Water Jugs & Time",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 58,
+          "text": "Look down the table lined with microphones and teacups. Through four bitter years of secret talks and Linebacker bombings, Hanoi refused to yield sovereignty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Thọ Refused His Nobel Prize",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "text": "When the 1973 Paris Accords pulled out US troops while letting Northern armies stay in the South, Thọ refused the Nobel Peace Prize until victory arrived."
+        }
+      ]
+    },
+    {
+      "id": "aqaca_l12_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "aqa_conflict_asia_lesson_12_cameo"
+      ],
+      "matchImageSubstrings": [
+        "ki_william_westmoreland.jpg"
+      ],
+      "title": "General William Westmoreland (US Commander, 1964–1968)",
+      "eyebrow": "KEY INDIVIDUAL CLUE • ATTRITION ON A JEEP BONNET",
+      "image": "/images/aqa_conflict_asia/ki_william_westmoreland.jpg",
+      "credit": "General William Westmoreland addressing US soldiers from a jeep hood in South Vietnam, c. 1967 (U.S. Army / Public Domain).",
+      "styleSuffix": "speaking with incisive analysis about conventional vs guerrilla war",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Standing High Above the Ranks",
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 22,
+          "text": "Notice four stars gleaming on Westmoreland’s collar as he stands on a jeep bonnet with hands on hips—commanding half a million American troops."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Microphone Cord & Young Faces",
+          "scale": 2.0,
+          "originX": 44,
+          "originY": 56,
+          "text": "Drop down to the young conscripts pressed around the olive bumper stamped 2G34. Westmoreland measured success by daily enemy body counts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Firepower Could Not Win",
+          "scale": 1.65,
+          "originX": 60,
+          "originY": 76,
+          "text": "Search-and-destroy sweeps burned villages without holding rural loyalty—leaving Westmoreland exposed when the 1968 Tet Offensive shattered his promises of impending victory."
         }
       ]
     }

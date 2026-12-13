@@ -26,10 +26,12 @@ Never force scripts into a rigid formula or fixed lens checklist. Let the litera
      - **Rich Visual Sources & Standout Layer 2 Plates:** Use pan-and-zoom `Audio Tour` (skip plain headshots, modern diagrams, or generic landscapes where panning adds nothing; keep Layer 2 triggers sleek and subtle so reading stays calm and SEND-friendly).
      - **Strategic Historical Maps & `d3-geo` Era Atlases:** Treat maps where **geography IS the historical explanation** (borders, chokepoints, migration routes, street-level crime/ambushes, siege lines) as first-class candidates for 25–35s BBC-style **Guided Map Briefings** panning cleanly from Point A → Point B → Point C (skip basic locator maps).
      - **Written Letters, Diaries & Speeches:** Do **not** force pan-and-zoom onto plain text. Pair with **Living Voice (`studio_audio`)** reading aloud + an optional **15–20s Historian's Margin Note** explaining provenance, motive, and which single line unlocks the enquiry.
-3. **Teacher as Conductor (Strict Click-on-Demand & "Pause & Predict"):**
+3. **Anti-Repetition Craft Law (All Tours — Single-Voice & Two-Voice):**
+   - **Ban Stock Openers & Closers:** Never default to repetitive `[Place], [Date] — <short pause>` cold-open templates or monotonous `"Step back..."` pull-back closers. Weave place and date naturally into the narrative where it earns its keep, and vary how tours open (drop straight into a physical clue, a human contradiction, a gesture, a sharp quote, or an unanswered puzzle) and how they land on the final zoom-out.
+4. **Teacher as Conductor (Strict Click-on-Demand & `Pause & Predict`):**
    - Guided Audio Tours MUST remain strictly **click-to-open** — never auto-chained into the top-right lesson narrative reader. Our Global Audio Collision Guard automatically pauses any other page audio whenever a tour plays.
-   - **Planned Engine Enhancement (`Pause & Predict` Toggle):** Include a lightweight `Pause between beats` toggle in the tour modal so teachers projecting on a whiteboard can auto-pause after Beat 1 and Beat 2 for 20-second class questioning before tapping `Space` for the next zoom reveal.
-   - **Planned Two-Voice Contrast (`perspective_pair` Sources):** On paired competing-perspective sources (e.g. `cme_new`), support a single two-voice tour where the British Male Historian unpacks Perspective A and the British Female Historian seamlessly glides across to Perspective B.
+   - **`Pause & Predict` Mode (LIVE):** The tour modal includes a `Pause between beats` toggle in `src/engine/source_tour_engine.js` so teachers projecting on a whiteboard can auto-pause between beats for quick class questioning before tapping `Space` for the next zoom reveal. Author beats with clean mini-cliffhangers so pausing after Beat 1 or Beat 2 feels natural.
+   - **Two-Voice Contrast (`perspective_pair` / Diptychs):** On paired competing-perspective sources (e.g. `cme_new`), use two contrasting voices (`Lens 1` / `Lens 2` or British Male / Female Historians) so perspective shifts are audible as well as visual.
 
 ---
 
@@ -37,9 +39,10 @@ Never force scripts into a rigid formula or fixed lens checklist. Let the litera
 
 Every unit stores its tour metadata in a lazy-loaded JSON sidecar (`public/data/source_tours/<unit_id>.json`), registered in `UNITS_WITH_SOURCE_TOURS` inside `src/engine/source_tour_engine.js` (keeping audio routed via `getAssetUrl()` for seamless Cloudflare R2 hosting):
 
-- **Main Hero Banner (`mode: "banner_intro"`):** Pill `Enter the Scene` (or `Archival Context` on solemn tours), matched via `matchSourceIds: ["<unitId>_<lessonId>_banner"]`. Optional `watchQuestion` field (a natural UK-teacher *Initial Stimulus Material / Layers of Inference* prompt of 14–32 words, `<= 195` chars, zero `"As you listen:"` prefix or imperative mash-up, bridging into the Enquiry Question without duplicating it) renders a slim top `Watch & Listen` strip during playback and an end-of-tour `60-Second Turn & Talk` lower-third hold card (`Q` key toggle; automatic solemn `Listen & Reflect` framing when `tone: "solemn"`).
-- **Top-Right Cameo (`mode: "cameo_intro"`):** Desktop `Audio Tour` badge + mobile `< 768px` `Portrait Clue` pill, matched via `matchSourceIds: ["<unitId>_<lessonId>_cameo"]`.
+- **Main Hero Banner (`mode: "banner_intro"`):** Pill `Enter the Scene` (or `Archival Context` on solemn tours), matched via `matchSourceIds: ["<unitId>_<lessonId>_banner"]`. **Mandatory `watchQuestion` on every new banner:** a natural UK-teacher *Initial Stimulus Material / Layers of Inference* prompt of 14–32 words (`<= 195` chars, zero `"As you listen:"` prefix or imperative mash-up, bridging into the Enquiry Question without duplicating it) that renders a slim top `Watch & Listen` strip during playback and an end-of-tour `60-Second Turn & Talk` lower-third hold card (`Q` key toggle; automatic solemn `Listen & Reflect` framing when `tone: "solemn"`).
+- **Top-Right Cameo (`mode: "cameo_intro"`, Optional / Legacy Slot Only):** Desktop `Audio Tour` badge + mobile `< 768px` `Portrait Clue` pill, matched via `matchSourceIds: ["<unitId>_<lessonId>_cameo"]`. Author cameos **only** for units whose lessons actually carry a `cameo_image` slot — newer KS3 and GCSE units omit cameos by design; never invent cameos where the lesson layout has no cameo slot.
 - **In-Lesson Visual Sources & Layer 2 Plates (`mode: "source_tour"`):** Matched via exact `matchSourceIds` (Layer 3 `source.id`, or `<unitId>_<lessonId>_plate_<stage>` for Layer 2 plates) + unique `matchImageSubstrings`.
+- **Unit Overtures (`mode: "unit_overture"`):** Unit-level opening documentary overtures (`<unitPrefix>_unit_cover`) registered in `UNITS_WITH_OVERTURES` inside `src/engine/source_tour_engine.js`.
 - **OCR Ancient History (`J198`):** Flagship archaeological/visual tours surface both in `.ocr-hero-card` and inline on the Witness Station / Context Image (upgrading `.ocr-hero-card` to photographic banners + cameos in Queue `#09`).
 
 ---
@@ -65,9 +68,27 @@ Every unit stores its tour metadata in a lazy-loaded JSON sidecar (`public/data/
 
 ---
 
-## 4. Verification Checklist Per Batch
+## 4. Two-Voice Masterpiece Gallery Standard (`masterpiece_gallery.json`)
+
+Two-Voice Broadcast Stories power **The Gallery** and surface inside matched curriculum lessons as gold **Hero Pills** (`Two-Voice Story (MM:SS)`) and auto-upgraded **Layer 3 source drawers**.
+
+1. **Template-Free Conversational Craft (Smarthistory-Inspired, Zero Script Formulas):**
+   - **Co-Discover, Don't Lecture:** Aim for the effortless *"two sharp friends standing side-by-side in front of an object"* feel — one voice spots a physical clue, brushstroke, inscription, or visual oddity, and the other flips its meaning or raises the stakes. Never write two narrators taking turns reading alternating textbook paragraphs.
+   - **Voice the Viewer's Honest Question:** Let one narrator ask the natural question a pupil is thinking (*"Hang on — why aren't they fighting?"* / *"How do we even know they're Persians?"*) so historical context arrives as a warm, live answer rather than an unprompted lecture.
+   - **Asymmetric Rhythm & Micro-Turns:** Mix `1–2` crisp **3–10 word micro-turns** (*"Wait — look just below her elbow."*, *"Exactly, and that's the trap."*) between fuller `20–30 word` reveals. Use per-beat `style` cues (e.g. *intrigued, leaning in*; *dry British wit, jumping in*; *quietly lowering voice*) and variable `pauseAfterSec` (`0`–`0.05s` before a snappy jump-in; `0.35s` to let a big reveal breathe; default `0.20s`) to break the radio-announcer metronome.
+   - **Ban Stock Openers & Closers:** Strictly avoid copy-pasting `[Place], [Date] — <short pause>` openers or `"Step back..."` pull-back closers. Open inside the image, mystery, irony, or human stake, and close on a **perspective shift or fresh lens** that reframes what the viewer first assumed.
+   - **Object-Led Voices & Tone Variety:** Let the artefact dictate the voice pairing (*Historian + Painter’s Eye*, *Curator’s Eye*, *Cartoonist’s Eye*, or *Lens 1 / Lens 2* diptychs) and beat count (`6–9` beats). Keep genuine tonal variety — solemn atrocity works and contested-conflict diptychs stay quieter and more measured than lively satirical cartoons or paintings. Optional `painterTrack` micro-biographies (`~35–45s`) are encouraged for major makers where biography sharpens the source.
+2. **Non-Negotiable Technical & Editorial Guardrails:**
+   - **Eyes-First & Exact Hotspots:** Inspect every candidate image with `read_file` before authoring beats or `visualDare` (`targetX`, `targetY`, `radius`) coordinates so camera pans and tap dares land dead-on real details.
+   - **Commercial Clearance, Evergreen & Safeguarding:** 100% commercial-cleared imagery registered in `scripts/master_rights_database.json` + `generate_rights_register_pdf.cjs`; 100% Evergreen Audio Law; solemn dignity on atrocities; strict symmetry on contested conflicts; add to `HOMEPAGE_SPOTLIGHT_POOL_KS2` **only** if genuinely KS2-safe.
+   - **Compilation & 3-File Wiring:** Author specs in `data/source_tours_specs/masterpiece_gallery.json`, compile directly in Gemini Studio Voices via `node scripts/compile_gallery_dialogue_tours.mjs --batch --only=<id>` (`0.20s` conversational breaths, `1.85s` final linger, `0` Edge fallbacks), delta-sync via `npm run sync:audio:r2`, and wire all 3 registries: `src/data/masterpieces_data.js`, `src/data/lesson_masterpiece_map.js`, and `src/masterpiece_studio.js`.
+
+---
+
+## 5. Verification Checklist Per Batch
 
 1. Run `node scripts/inspect_unit_tour_candidates.mjs <unit_id>` and Eyes-First inspect every target image with `read_file`.
-2. Compile MP3s via `node scripts/compile_unit_source_tours.mjs <unit_id>` (SHA-256 hash cache skips unchanged clips at `$0.00`; 50%-off Gemini Batch API fallback).
-3. Ensure `<unit_id>` is in `UNITS_WITH_SOURCE_TOURS` in `src/engine/source_tour_engine.js`.
-4. Run `node scripts/audit_all_source_tours.mjs` (`0` errors), `node scripts/verify_sanitization.cjs` (`0` issues), and `npm run build` (`< 20,000` files in `dist/` until R2 migration, `0` files `> 25 MiB`, `0` chunks `> 500 kB`).
+2. Compile MP3s via `node scripts/compile_unit_source_tours.mjs <unit_id>` (or `compile_gallery_dialogue_tours.mjs` for Two-Voice Gallery stories; SHA-256 hash cache skips unchanged clips at `$0.00`).
+3. Sync new MP3s to Cloudflare R2 via `npm run sync:audio:r2`.
+4. Ensure `<unit_id>` is in `UNITS_WITH_SOURCE_TOURS` in `src/engine/source_tour_engine.js` (and `UNITS_WITH_OVERTURES` if adding an overture).
+5. Run `node scripts/audit_all_source_tours.mjs` (`0` errors), `node scripts/verify_sanitization.cjs` (`0` issues), and `npm run build` (`< 20,000` files in `dist/` until R2 migration, `0` files `> 25 MiB`, `0` chunks `> 500 kB`).

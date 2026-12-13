@@ -101,6 +101,806 @@
           "subtitle": "Step back to take in slung rifles, worn uniforms, and shared smiles. After fighting side by side to defeat Imperial Japan at Kohima and Imphal in 1944, returning soldiers carried home fresh resolve to demand freedom from colonial rule itself."
         }
       ]
+    },
+    "iww2_l1_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Look closely at this ragged column on a muddy suburban lane: why did Italy’s King surrender power to a force his army could have stopped in an afternoon?",
+      "matchSourceIds": [
+        "interwar_ww2_l1_collapse_of_democracy_banner"
+      ],
+      "title": "Muddy Boots on the Road to Rome (1922)",
+      "eyebrow": "LESSON SCENE SETTER • MARCH ON ROME",
+      "image": "/images/interwar_ww2/l01_banner_march_on_rome_1922.jpg",
+      "audio": "/audio/source_tours/iww2_l1_banner.mp3",
+      "credit": "Column of Italian Fascist Blackshirts advancing toward Rome, October 1922 (Public Domain).",
+      "durationSec": 32.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Not an Invincible Army",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 40,
+          "originY": 66,
+          "subtitle": "Look closely at the famous March on Rome. Instead of roaring tanks, a muddy, uneven column of Fascist Blackshirts trudges past a single boxy car."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flags on a Dirt Track",
+          "startSec": 10.8,
+          "scale": 2.15,
+          "originX": 59,
+          "originY": 82,
+          "subtitle": "Up at the front, men carry an Italian tricolour down a sunken dirt track — while unfinished scaffolding sits quietly on the suburban ridge behind them."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Did Democracy Blink?",
+          "startSec": 22,
+          "scale": 1.55,
+          "originX": 46,
+          "originY": 50,
+          "subtitle": "Italy’s regular army outnumbered these marchers easily. Yet King Victor Emmanuel still handed Mussolini power — why did European democracies collapse so fast?"
+        }
+      ]
+    },
+    "iww2_l1_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:36)",
+      "matchSourceIds": [
+        "interwar_ww2_l1_collapse_of_democracy_cameo"
+      ],
+      "title": "Performing the Strongman: Benito Mussolini",
+      "eyebrow": "KEY INDIVIDUAL CLUE • FASCIST ITALY",
+      "image": "/images/interwar_ww2/ki_mussolini.jpg",
+      "audio": "/audio/source_tours/iww2_l1_cameo.mp3",
+      "credit": "Official studio portrait of Benito Mussolini in Fascist Militia uniform (Public Domain).",
+      "durationSec": 35.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Practised Glare",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 45,
+          "originY": 22,
+          "subtitle": "Every muscle in Benito Mussolini’s jaw is staged for the camera — chin tilted slightly, dark eyes locked straight onto the viewer to project absolute will."
+        },
+        {
+          "id": "b2",
+          "label": "2. Uniform & Militia Badge",
+          "startSec": 12.4,
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 54,
+          "subtitle": "Notice the thick leather cross-belt and Fascist Militia shield pinned over his heart. Before seizing Rome, Mussolini was a newspaper editor who understood visual theatre."
+        },
+        {
+          "id": "b3",
+          "label": "3. Folded Arms of Control",
+          "startSec": 24.3,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 68,
+          "subtitle": "With arms locked across his chest, he promised order after wartime chaos. How did this pose become the blueprint for interwar dictatorships?"
+        }
+      ]
+    },
+    "iww2_l1_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:38)",
+      "matchSourceIds": [
+        "l1_collapse_of_democracy_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_d_potsdam_hitler_hindenburg_1933"
+      ],
+      "title": "The Bow at Potsdam (21 March 1933)",
+      "eyebrow": "STAGED LEGITIMACY • POTSDAM GARRISON CHURCH",
+      "image": "/images/interwar_ww2/l01_src_d_potsdam_hitler_hindenburg_1933.jpg",
+      "audio": "/audio/source_tours/iww2_l1_src.mp3",
+      "credit": "Adolf Hitler bowing to Reich President Paul von Hindenburg at Potsdam Garrison Church, 21 March 1933 (Bundesarchiv / Public Domain).",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hitler Out of Uniform",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 33,
+          "originY": 42,
+          "subtitle": "Look at what Adolf Hitler is wearing on the left: no Nazi brownshirt, no swastika armband — just a polite civilian morning coat and a deep, humble bow."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Old Prussian General",
+          "startSec": 13.3,
+          "scale": 2.1,
+          "originX": 83,
+          "originY": 36,
+          "subtitle": "Opposite him towers eighty-five-year-old President Hindenburg in an imperial spiked helmet and gleaming medals, reassuring conservative Germans that the old elite was still in charge."
+        },
+        {
+          "id": "b3",
+          "label": "3. Forty-Eight Hours Later",
+          "startSec": 25.1,
+          "scale": 1.75,
+          "originX": 57,
+          "originY": 74,
+          "subtitle": "Notice that solemn handshake while a steel-helmeted soldier watches between them. Just two days after this staged ceremony, the Enabling Act handed Hitler absolute dictatorship."
+        }
+      ]
+    },
+    "iww2_l2_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Look at the posters beside the doorway, the uniformed guards at the front, and the quiet faces in the queue: how free was Austria’s ‘Yes’ vote in 1938?",
+      "matchSourceIds": [
+        "interwar_ww2_l2_appeasement_road_to_war_banner"
+      ],
+      "title": "Queuing to Vote Under Uniformed Eyes (Vienna, 1938)",
+      "eyebrow": "LESSON SCENE SETTER • ANSCHLUSS REFERENDUM",
+      "image": "/images/interwar_ww2/l02_banner_anschluss_vienna_1938.jpg",
+      "audio": "/audio/source_tours/iww2_l2_banner.mp3",
+      "credit": "Austrian voters queuing outside a Vienna polling station watched by uniformed Nazi guards during the April 1938 Anschluss referendum (Public Domain).",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Waiting Beside the Doorway",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 14,
+          "originY": 24,
+          "subtitle": "Start at the polling-station entrance on the left: a huge portrait of Adolf Hitler and tiny swastika flags frame the steps before a single voter even walks inside."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guards on the Pavement",
+          "startSec": 12.5,
+          "scale": 2.15,
+          "originX": 41,
+          "originY": 64,
+          "subtitle": "Now lock onto those two dark-coated men standing stiffly right at the head of the queue — black boots, peaked caps, bright white swastika armbands."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Staged ‘Yes’ Vote",
+          "startSec": 23.6,
+          "scale": 1.75,
+          "originX": 68,
+          "originY": 62,
+          "subtitle": "German troops had already marched into Austria weeks before this referendum. As Britain and France watched from afar, was giving Hitler what he wanted buying time — or inviting war?"
+        }
+      ]
+    },
+    "iww2_l2_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:34)",
+      "matchSourceIds": [
+        "interwar_ww2_l2_appeasement_road_to_war_cameo"
+      ],
+      "title": "Top Hat, Briefcase & Umbrella Outside Number 10",
+      "eyebrow": "KEY INDIVIDUAL CLUE • NEVILLE CHAMBERLAIN",
+      "image": "/images/interwar_ww2/ki_chamberlain.jpg",
+      "audio": "/audio/source_tours/iww2_l2_cameo.mp3",
+      "credit": "Sir John Lavery, Neville Chamberlain Outside 10 Downing Street (oil on canvas, Public Domain).",
+      "durationSec": 33.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gentleman of Another Age",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 18,
+          "subtitle": "In his pale grey top hat and neat wing collar, Neville Chamberlain looks every inch the Victorian businessman stepping out to settle a deal."
+        },
+        {
+          "id": "b2",
+          "label": "2. Briefcase & Rolled Umbrella",
+          "startSec": 10.4,
+          "scale": 2.05,
+          "originX": 45,
+          "originY": 66,
+          "subtitle": "Look at what he carries: a worn leather briefcase and his trademark rolled umbrella — soon mocked across Europe as a symbol of weak appeasement."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shadow Across Number 10",
+          "startSec": 21.3,
+          "scale": 1.75,
+          "originX": 82,
+          "originY": 32,
+          "subtitle": "Yet behind that sunlit doorway at Number Ten, Chamberlain was secretly racing to build radar stations and Spitfires. Was he naive — or gambling desperately for time?"
+        }
+      ]
+    },
+    "iww2_l2_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:40)",
+      "matchSourceIds": [
+        "l2_appeasement_road_to_war_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_e_berryman_honeymoon_1939"
+      ],
+      "title": "“Wonder How Long the Honeymoon Will Last?” (1939)",
+      "eyebrow": "POLITICAL CARTOON • CLIFFORD BERRYMAN",
+      "image": "/images/interwar_ww2/l02_src_e_berryman_honeymoon_1939.jpg",
+      "audio": "/audio/source_tours/iww2_l2_src.mp3",
+      "credit": "Clifford Berryman, ‘Wonder How Long the Honeymoon Will Last?’, Washington Evening Star, October 1939 (Public Domain).",
+      "durationSec": 40.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Swastikas & Hammer-and-Sickle",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 41,
+          "originY": 32,
+          "subtitle": "Look at Adolf Hitler’s wedding suit on the left: a giant swastika buttonhole right next to a Soviet hammer-and-sickle tiepin — mortal enemies suddenly dressed for a wedding."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stalin in a Bridal Veil",
+          "startSec": 13.6,
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 24,
+          "subtitle": "Beside him grins Joseph Stalin beneath white bridal flowers and a delicate swastika necklace, clutching a bouquet just weeks after both dictators carved up Poland together."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Cake & The Caption",
+          "startSec": 26.3,
+          "scale": 1.9,
+          "originX": 25,
+          "originY": 75,
+          "subtitle": "Drop your eyes to the wedding cake decorated with alternating Nazi and Soviet emblems. Cartoonist Clifford Berryman spotted immediately that this cynical 1939 marriage could never survive."
+        }
+      ]
+    },
+    "iww2_l3_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "Look at the West End theatre posters, hanging winter coats, and narrow aisle between sleepers: how much of this calm scene was real resilience, and how much was official photography?",
+      "matchSourceIds": [
+        "interwar_ww2_l3_1940_survival_and_blitz_banner"
+      ],
+      "title": "Sleeping Under Theatre Posters: London’s Deep Shelters",
+      "eyebrow": "LESSON SCENE SETTER • ALDWYCH STATION, 1940",
+      "image": "/images/interwar_ww2/l03_banner_tube_shelter_1940.jpg",
+      "audio": "/audio/source_tours/iww2_l3_banner.mp3",
+      "credit": "Ministry of Information official photograph of Londoners sheltering on the platform of Aldwych Underground station, October 1940 (IWM D 1568, Public Domain).",
+      "durationSec": 35.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Theatre Adverts Underground",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 84,
+          "originY": 54,
+          "subtitle": "Read the bright posters lining the curved tile wall below the Aldwych roundel: ads for the London Palladium and West End shows, now hanging above rows of sleeping families."
+        },
+        {
+          "id": "b2",
+          "label": "2. Coats on the Opposite Wall",
+          "startSec": 12.1,
+          "scale": 2,
+          "originX": 12,
+          "originY": 56,
+          "subtitle": "Swing left across the tunnel to see dozens of coats and hats hooked straight onto the tiles like a giant shared wardrobe sixty feet underground."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Got Safe Shelter?",
+          "startSec": 22.6,
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 80,
+          "subtitle": "Ministry cameras wanted calm courage on the front page. Yet East Enders first had to force station gates open themselves — did the ‘Blitz Spirit’ really unite everyone equally?"
+        }
+      ]
+    },
+    "iww2_l3_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:35)",
+      "matchSourceIds": [
+        "interwar_ww2_l3_1940_survival_and_blitz_cameo"
+      ],
+      "title": "The Rebel Backbencher Nobody Trusted Until 1940",
+      "eyebrow": "KEY INDIVIDUAL CLUE • WINSTON CHURCHILL",
+      "image": "/images/interwar_ww2/ki_churchill.jpg",
+      "audio": "/audio/source_tours/iww2_l3_cameo.mp3",
+      "credit": "Early archival portrait of Winston Churchill (1874–1965) (Public Domain).",
+      "durationSec": 34.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Before the Legend",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Before he became Britain’s bulldog wartime icon, Winston Churchill spent years in the political wilderness — dismissed by his own party as reckless and outdated."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wing Collar & Bow Tie",
+          "startSec": 10.9,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 64,
+          "subtitle": "Even in this crisp early portrait with his signature polka-dot bow tie, you can read stubborn defiance in his jaw."
+        },
+        {
+          "id": "b3",
+          "label": "3. May 1940",
+          "startSec": 19.6,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "When France fell and Britain stood facing invasion, Parliament turned to the one man who refused to negotiate with Hitler. Was it his speeches — or radar and pilots — that saved 1940?"
+        }
+      ]
+    },
+    "iww2_l3_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:40)",
+      "matchSourceIds": [
+        "l3_1940_survival_and_blitz_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l03_src_f_polish_303_squadron_1940"
+      ],
+      "title": "Polish Eagles on an RAF Wing (No. 303 Squadron, 1940)",
+      "eyebrow": "ALLIED PILOTS • BATTLE OF BRITAIN",
+      "image": "/images/interwar_ww2/l03_src_f_polish_303_squadron_1940.jpg",
+      "audio": "/audio/source_tours/iww2_l3_src.mp3",
+      "credit": "Pilots of No. 303 Polish Fighter Squadron with their squadron mascot puppy on the tailplane of a Hawker Hurricane, 1940 (IWM, Crown Copyright Expired).",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Silver Eagle Cap Badge",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 27,
+          "originY": 28,
+          "subtitle": "Zoom straight onto the peaked cap of the pilot on the left. That silver badge isn’t the RAF wings — it’s the crowned white eagle of Poland."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Brief Breath Between Sorties",
+          "startSec": 13,
+          "scale": 2,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Still strapped into bulky yellow Mae West lifejackets, both airmen lean over a Hawker Hurricane’s tailplane to stroke their little squadron puppy between deadly dogfights."
+        },
+        {
+          "id": "b3",
+          "label": "3. Highest-Scoring Hurricane Unit",
+          "startSec": 25,
+          "scale": 1.65,
+          "originX": 68,
+          "originY": 36,
+          "subtitle": "After escaping defeated Poland and France, these exiled airmen knew exactly what Nazi occupation meant. Number 303 Squadron scored 126 victories — proving Britain never fought 1940 truly alone."
+        }
+      ]
+    },
+    "iww2_l4_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:31)",
+      "watchQuestion": "Look at how three soldiers have to haul each other vertically through shattered brick walls: why did fighting like this destroy the German army’s Blitzkrieg advantage?",
+      "matchSourceIds": [
+        "interwar_ww2_l4_global_turning_points_banner"
+      ],
+      "title": "Floor by Floor: Street Fighting Inside Stalingrad",
+      "eyebrow": "LESSON SCENE SETTER • STALINGRAD, 1942",
+      "image": "/images/interwar_ww2/l04_banner_stalingrad_ruins_1942.jpg",
+      "audio": "/audio/source_tours/iww2_l4_banner.mp3",
+      "credit": "Soviet Red Army soldiers climbing through brick factory ruins during the Battle of Stalingrad, 1942–1943 (Public Domain).",
+      "durationSec": 31.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pushing Up Into Rubble",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 54,
+          "originY": 78,
+          "subtitle": "Start at the bottom: one Soviet soldier braces his shoulder to hoist a comrade’s boot straight up a collapsed concrete slab."
+        },
+        {
+          "id": "b2",
+          "label": "2. Close-Quarters Weapons",
+          "startSec": 8.8,
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 56,
+          "subtitle": "Halfway up the brick pile, the middle fighter grips a short submachine gun with a round drum magazine — built for room-to-room ambushes, not sweeping tank charges."
+        },
+        {
+          "id": "b3",
+          "label": "3. Empty Windows Above",
+          "startSec": 20.1,
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 28,
+          "subtitle": "High in the blasted frame, a third scout peers through open sky. Between Stalingrad, El Alamein, and Normandy, where was Hitler’s war machine truly broken?"
+        }
+      ]
+    },
+    "iww2_l4_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:36)",
+      "matchSourceIds": [
+        "interwar_ww2_l4_global_turning_points_cameo"
+      ],
+      "title": "The Quiet Mathematician Who Cracked Enigma",
+      "eyebrow": "KEY INDIVIDUAL CLUE • BLETCHLEY PARK",
+      "image": "/images/interwar_ww2/ki_alan_turing.jpg",
+      "audio": "/audio/source_tours/iww2_l4_cameo.mp3",
+      "credit": "Portrait of Alan Turing (1912–1954) as a young student (Public Domain).",
+      "durationSec": 35.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Schoolboy’s Gaze",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 49,
+          "originY": 32,
+          "subtitle": "Nothing in this quiet portrait hints at a war hero. Yet this sharp-minded young mathematician helped decide the Battle of the Atlantic from a country house in Buckinghamshire."
+        },
+        {
+          "id": "b2",
+          "label": "2. Winning Without Firing a Shot",
+          "startSec": 13.3,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 58,
+          "subtitle": "Building on earlier Polish breakthroughs, Alan Turing designed electromechanical Bombe machines at Bletchley Park to decode German U-boat radio orders."
+        },
+        {
+          "id": "b3",
+          "label": "3. Secret Intelligence",
+          "startSec": 22.7,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By steering supply ships away from hidden wolf packs, codebreakers kept Britain and the D-Day build-up alive. How much did secret science matter beside battlefield courage?"
+        }
+      ]
+    },
+    "iww2_l4_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:38)",
+      "matchSourceIds": [
+        "l4_global_turning_points_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l04_b5_reichstag_ruins_1945"
+      ],
+      "title": "Missing Letters on a Shattered Parliament (Berlin, 1945)",
+      "eyebrow": "END OF THE THIRD REICH • JUNE 1945",
+      "image": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
+      "audio": "/audio/source_tours/iww2_l4_src.mp3",
+      "credit": "British official photograph of the ruined Reichstag building in Berlin, June 1945 (IWM, Crown Copyright Expired).",
+      "durationSec": 38.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Blown-Off Letters",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 44,
+          "originY": 43,
+          "subtitle": "Read the carved stone motto across the Reichstag’s brow: the letters D and V have been blasted clean away from ‘Dem Deutschen Volke’ — To the German People."
+        },
+        {
+          "id": "b2",
+          "label": "2. Skeletal Dome Above",
+          "startSec": 12.9,
+          "scale": 2,
+          "originX": 64,
+          "originY": 28,
+          "subtitle": "Raise your eyes to the blackened iron ribs of the collapsed dome above bullet-scarred columns — silent proof of how ruthlessly Red Army shells battered central Berlin."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rubble at the Foot",
+          "startSec": 25.3,
+          "scale": 1.85,
+          "originX": 28,
+          "originY": 70,
+          "subtitle": "Down in the foreground sits a shrapnel-pocked bronze statue amidst brick dust. Twelve years after the Reichstag Fire handed Hitler power, his Thousand-Year Reich lay in ruins."
+        }
+      ]
+    },
+    "iww2_l5_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Look at the netted British helmets, Bren gun, and wide grins of these Indian soldiers in Burma: why is the Fourteenth Army still called the ‘Forgotten Army’?",
+      "matchSourceIds": [
+        "interwar_ww2_l5_empire_commonwealth_victory_banner"
+      ],
+      "title": "Two and a Half Million Volunteers: The Fourteenth Army",
+      "eyebrow": "LESSON SCENE SETTER • BURMA CAMPAIGN, 1944",
+      "image": "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
+      "audio": "/audio/source_tours/iww2_l5_banner.mp3",
+      "credit": "Indian Army soldiers of the Fourteenth Army resting with Bren gun and Lee-Enfield rifles in Burma, 1944 (IWM, Crown Copyright Expired).",
+      "durationSec": 35.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Netted Helmets in the Jungle",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 42,
+          "originY": 26,
+          "subtitle": "Meet two soldiers of the Indian Army resting in Burmese straw, wearing standard British netted steel helmets and grinning straight down the lens."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bren Gun & Fixed Bayonet",
+          "startSec": 10.2,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 84,
+          "subtitle": "Drop your eyes to the Bren light machine gun on its bipod and the long bayonet slicing across the foreground — tools of brutal close-range jungle combat."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Largest Volunteer Army",
+          "startSec": 22.2,
+          "scale": 1.65,
+          "originX": 68,
+          "originY": 42,
+          "subtitle": "Two and a half million Indian volunteers fought across Africa, Italy, and Asia without conscription. Why could Britain never have defeated the Axis without its global Empire and Commonwealth?"
+        }
+      ]
+    },
+    "iww2_l5_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:42)",
+      "matchSourceIds": [
+        "interwar_ww2_l5_empire_commonwealth_victory_cameo"
+      ],
+      "title": "The Emperor Who Warned the World First",
+      "eyebrow": "KEY INDIVIDUAL CLUE • ETHIOPIA, 1930–1941",
+      "image": "/images/interwar_ww2/ki_haile_selassie.jpg",
+      "audio": "/audio/source_tours/iww2_l5_cameo.mp3",
+      "credit": "TIME magazine cover featuring Emperor Haile Selassie I of Ethiopia, 3 November 1930 (Public Domain).",
+      "durationSec": 41.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red-Bordered Fame",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 52,
+          "originY": 16,
+          "subtitle": "Spot the red border and bold date along the top: November 1930, when TIME magazine crowned Emperor Haile Selassie of Ethiopia on its front cover."
+        },
+        {
+          "id": "b2",
+          "label": "2. Imperial Star & Dignity",
+          "startSec": 12.1,
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 56,
+          "subtitle": "Six years later, after Mussolini’s forces invaded Ethiopia with poison gas, this proud monarch stood before the League of Nations and warned Europe: ‘It is us today. It will be you tomorrow.’"
+        },
+        {
+          "id": "b3",
+          "label": "3. Liberated by a Global Force",
+          "startSec": 27.5,
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 86,
+          "subtitle": "In 1941, Ethiopian patriots alongside East African, West African, South African, and Indian troops drove Italy out — scoring the Allies’ very first major liberation of the war."
+        }
+      ]
+    },
+    "iww2_l5_src": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:41)",
+      "matchSourceIds": [
+        "l5_empire_commonwealth_victory_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l05_src_b_east_african_chindwin_1944"
+      ],
+      "title": "Three Continents in One River Boat (Chindwin, 1944)",
+      "eyebrow": "GLOBAL COALITION • BURMA, DECEMBER 1944",
+      "image": "/images/interwar_ww2/l05_src_b_east_african_chindwin_1944.jpg",
+      "audio": "/audio/source_tours/iww2_l5_src.mp3",
+      "credit": "Soldiers of the 11th East African Division crossing the Chindwin River alongside Indian and British troops, Burma, December 1944 (IWM, Crown Copyright Expired).",
+      "durationSec": 41.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bush Hats Packed Shoulder to Shoulder",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 66,
+          "subtitle": "Look across the crowded deck of this river ferry: men of the 11th East African Division from Kenya, Uganda, Tanganyika, and Nyasaland cradling rifles and spades to cross Burma’s Chindwin River."
+        },
+        {
+          "id": "b2",
+          "label": "2. Look Up to the Stern",
+          "startSec": 13.7,
+          "scale": 2.25,
+          "originX": 66,
+          "originY": 18,
+          "subtitle": "Now shift your eye right to the upper rail behind them. Two turbaned Indian soldiers and a smiling British soldier in a black beret share the exact same craft."
+        },
+        {
+          "id": "b3",
+          "label": "3. Victory & Unfinished Questions",
+          "startSec": 26.6,
+          "scale": 1.7,
+          "originX": 16,
+          "originY": 78,
+          "subtitle": "Catch the steady stare of the African corporal in the bottom-left corner. Over forty thousand East African soldiers fought to crush Japanese fascism — and carried home tough questions about colonial equality."
+        }
+      ]
+    },
+    "iww2_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:36)",
+      "watchQuestion": "Look at the collapsing steel mast and thick black oil smoke swallowing USS Arizona: how did one Sunday morning in Hawaii reshape both the Pacific War and 1945?",
+      "matchSourceIds": [
+        "interwar_ww2_l6_pacific_atomic_aftermath_banner"
+      ],
+      "title": "The Morning the War Turned Truly Global (7 Dec 1941)",
+      "eyebrow": "ARCHIVAL SCENE • PEARL HARBOR, HAWAII",
+      "image": "/images/interwar_ww2/l06_banner_pearl_harbor_1941.jpg",
+      "audio": "/audio/source_tours/iww2_l6_banner.mp3",
+      "credit": "USS Arizona burning and sinking during the Japanese attack on Pearl Harbor, 7 December 1941 (US Navy / NARA, Public Domain).",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Collapsing Mast",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 44,
+          "subtitle": "Look at the giant steel tripod mast of USS Arizona pitching violently forward after a Japanese armour-piercing bomb detonated her forward magazine."
+        },
+        {
+          "id": "b2",
+          "label": "2. Oil Smoke Over the Harbour",
+          "startSec": 10.6,
+          "scale": 1.9,
+          "originX": 25,
+          "originY": 56,
+          "subtitle": "Dense black fuel smoke swallows the Hawaiian sky while over eleven hundred sailors remain trapped inside the burning hull below."
+        },
+        {
+          "id": "b3",
+          "label": "3. Four Years Toward Hiroshima",
+          "startSec": 20.2,
+          "scale": 1.65,
+          "originX": 24,
+          "originY": 84,
+          "subtitle": "Just submerged gun barrels break the calm water on the left. Pearl Harbor pulled America’s full industrial might into global war — setting in motion the road to Hiroshima and 1945."
+        }
+      ]
+    },
+    "iww2_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:46)",
+      "matchSourceIds": [
+        "interwar_ww2_l6_pacific_atomic_aftermath_cameo"
+      ],
+      "title": "Undercover in Paris: Noor Inayat Khan GC",
+      "eyebrow": "ARCHIVAL WITNESS • SPECIAL OPERATIONS EXECUTIVE",
+      "image": "/images/interwar_ww2/ki_noor_inayat_khan.jpg",
+      "audio": "/audio/source_tours/iww2_l6_cameo.mp3",
+      "credit": "Archival civilian photograph of Noor Inayat Khan GC (1914–1944), SOE secret agent (Public Domain).",
+      "durationSec": 46,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Civilian Cover",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 44,
+          "subtitle": "Notice she wears no military badges — just a simple checked cotton blouse. Noor Inayat Khan flew secretly into Nazi-occupied France in June 1943 as Britain’s first female wireless operator."
+        },
+        {
+          "id": "b2",
+          "label": "2. Staying Behind Alone",
+          "startSec": 17.6,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 72,
+          "subtitle": "A pacifist musician and descendant of Tipu Sultan, she refused evacuation even after the Gestapo arrested almost her entire Paris resistance network."
+        },
+        {
+          "id": "b3",
+          "label": "3. ‘Liberté’",
+          "startSec": 30.6,
+          "scale": 1.55,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Betrayed and executed at Dachau in September 1944, she gave away nothing — reminding us that hidden courage across empires shaped victory alongside great battles."
+        }
+      ]
+    },
+    "iww2_l6_src": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour (0:38)",
+      "matchSourceIds": [
+        "l6_pacific_atomic_aftermath_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_e_potsdam_truman_stalin_1945"
+      ],
+      "title": "Polite Smiles Above a Nuclear Secret (Potsdam, July 1945)",
+      "eyebrow": "WAR’S END OR COLD WAR’S START? • POTSDAM",
+      "image": "/images/interwar_ww2/l06_src_e_potsdam_truman_stalin_1945.jpg",
+      "audio": "/audio/source_tours/iww2_l6_src.mp3",
+      "credit": "US Army Signal Corps photograph of President Harry S. Truman, Joseph Stalin, James Byrnes, and Vyacheslav Molotov at Potsdam, July 1945 (NARA, Public Domain).",
+      "durationSec": 38.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Men on the Balcony",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 52,
+          "originY": 56,
+          "subtitle": "Zoom onto the white iron balcony at Potsdam. President Harry Truman in a light civilian suit leans smiling toward Joseph Stalin in his pale Marshal’s tunic."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watchful Diplomats",
+          "startSec": 12.3,
+          "scale": 1.95,
+          "originX": 70,
+          "originY": 54,
+          "subtitle": "Notice Soviet Foreign Minister Molotov watching intently from the right, while American Secretary of State James Byrnes grips the rail on the left."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Secret Both Men Knew",
+          "startSec": 23.2,
+          "scale": 1.65,
+          "originX": 48,
+          "originY": 58,
+          "subtitle": "Days earlier, Truman received coded word that America’s atomic test had succeeded. When he casually mentioned a ‘new weapon’, Stalin barely blinked — Soviet spies had already told him everything."
+        }
+      ]
     }
   }
 }

@@ -99,6 +99,680 @@
           "text": "Sweep east across the blue-painted Red Sea, Arabian coast, and island-filled Indian Ocean toward India and China. Long before European oceanic empires, al-Idrisi pictured Afro-Eurasian seas as practical trading highways linking East Africa, the Middle East, and East Asia."
         }
       ]
+    },
+    {
+      "id": "mwc_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "medieval_world_connected_l1_baghdad_cairo_cordoba_banner"
+      ],
+      "title": "Gold Glass & Horseshoe Arches in Córdoba",
+      "eyebrow": "LESSON SCENE SETTER • GREAT MOSQUE OF CÓRDOBA",
+      "image": "/images/medieval_world_connected/l01_banner_mezquita_cordoba.jpg",
+      "credit": "Mihrab prayer niche of the Great Mosque of Córdoba, expanded under Umayyad Caliph al-Hakam II in the tenth century (CC BY-SA 4.0).",
+      "styleSuffix": "speaking with warm BBC documentary curiosity and vivid descriptive clarity",
+      "watchQuestion": "Look at the glowing gold mosaic tiles and sweeping Arabic script framing this arch: how could a Muslim ruler in Spain obtain luxury glasswork from Christian Constantinople?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gold Script on Deep Blue",
+          "scale": 2.05,
+          "originX": 55,
+          "originY": 14,
+          "text": "Lean in toward the bold golden Arabic calligraphy blazing across deep midnight-blue tiles high above this arch."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Diplomatic Gift in Glass",
+          "scale": 2.15,
+          "originX": 54,
+          "originY": 46,
+          "text": "Trace the swirling golden vines curving round the horseshoe arch itself. Those shimmering glass cubes came from Byzantine craftsmen sent by a Christian emperor in Constantinople."
+        },
+        {
+          "id": "b3",
+          "label": "3. Power in Stone & Scholarship",
+          "scale": 1.85,
+          "originX": 54,
+          "originY": 62,
+          "text": "Behind the marble arches inside lies Córdoba’s great prayer niche. While Muslim dynasties split into rival caliphates, why did their trade and ideas keep expanding?"
+        }
+      ]
+    },
+    {
+      "id": "mwc_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "medieval_world_connected_l1_baghdad_cairo_cordoba_cameo"
+      ],
+      "title": "A Pocket Universe in Engraved Brass",
+      "eyebrow": "ARTEFACT CLUE • MEDIEVAL ISLAMIC SCIENCE",
+      "image": "/images/medieval_world_connected/l01_b4_astrolabe_met.jpg",
+      "credit": "Brass Islamic planispheric astrolabe engraved in Arabic script (Metropolitan Museum of Art, CC0).",
+      "styleSuffix": "speaking with quiet wonder and crisp forensic curiosity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Held Up to the Stars",
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 16,
+          "text": "Slip a thumb through that brass ring at the top and hold this disc up toward the night sky — you are holding a medieval pocket computer."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Hundred Sixty Degrees",
+          "scale": 2.15,
+          "originX": 30,
+          "originY": 42,
+          "text": "Follow the razor-sharp Arabic letters stamped around the bevelled outer rim. Each mark measures an exact angle of the sun or stars."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pointers of Fire",
+          "scale": 2.2,
+          "originX": 48,
+          "originY": 56,
+          "text": "Those delicate curved brass spikes in the centre each point to a bright star — helping scholars across Baghdad, Cairo, and Córdoba track time, latitude, and prayer."
+        }
+      ]
+    },
+    {
+      "id": "mwc_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "l1_baghdad_cairo_cordoba_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_e_fatimid_eagle_bowl_met"
+      ],
+      "title": "The Signed Eagle Bowl of Fatimid Cairo",
+      "eyebrow": "SIGNED LUSTREWARE • CAIRO, C. 1000",
+      "image": "/images/medieval_world_connected/l01_src_e_fatimid_eagle_bowl_met.jpg",
+      "credit": "Fatimid lustreware ceramic bowl with heraldic eagle signed by the potter Muslim, Egypt, c. 1000 (Metropolitan Museum of Art, CC0).",
+      "styleSuffix": "speaking with appreciative craft insight and clear historical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Metal Shimmer Without Gold",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 34,
+          "text": "Look at this proud eagle’s hooked beak gripping a tiny leaf. Its pale golden sheen isn’t real gold leaf — it’s a guarded chemical trick called lustreware."
+        },
+        {
+          "id": "b2",
+          "label": "2. Feathers to the Rim",
+          "scale": 2.0,
+          "originX": 68,
+          "originY": 48,
+          "text": "Potters fired this clay twice in smoky kilns so metallic oxides bonded right into the white glaze, creating luxury dishes prized from Cairo to Italian cathedrals."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Hidden Signature",
+          "scale": 2.35,
+          "originX": 32,
+          "originY": 69,
+          "text": "Zoom right below the eagle’s left talon. A master potter named Muslim proudly signed his own name — proving urban workshops thrived on skilled rivalry."
+        }
+      ]
+    },
+    {
+      "id": "mwc_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "medieval_world_connected_l2_silk_roads_indian_ocean_banner"
+      ],
+      "title": "No Iron Nails: Sailing the Monsoon Seas",
+      "eyebrow": "LESSON SCENE SETTER • MAQAMAT MANUSCRIPT, 1237",
+      "image": "/images/medieval_world_connected/l02_banner_maqamat_dhow_ship.jpg",
+      "credit": "Arab merchant dhow painted by Yahya ibn Mahmud al-Wasiti in Baghdad, 1237 (al-Hariri’s Maqamat, BnF MS Arabe 5847, Public Domain).",
+      "styleSuffix": "speaking with lively storytelling warmth and maritime curiosity",
+      "watchQuestion": "Look closely at the captain on the left, the faces peering from the hull, and the stitched wooden planks: why might ‘The Silk Road’ give us the wrong picture of medieval trade?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Captain at the Stern",
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 36,
+          "text": "High on the stern sits an Indian Ocean captain in gold-banded blue robes, hauling rigging lines while his crew clambers up the mast."
+        },
+        {
+          "id": "b2",
+          "label": "2. Six Pairs of Eyes Below Deck",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 58,
+          "text": "Spot the six turbaned passengers peering nervously out through tiny hull portholes while two sailors bail sea water right below their chins."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stitched Planks & Anchor",
+          "scale": 2.05,
+          "originX": 80,
+          "originY": 55,
+          "text": "Not a single iron nail holds this hull together — builders sewed the planks with coconut-fibre cord. Did ships carry more world trade than camel caravans?"
+        }
+      ]
+    },
+    {
+      "id": "mwc_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "medieval_world_connected_l2_silk_roads_indian_ocean_cameo"
+      ],
+      "title": "A Passport Backed by the Death Penalty",
+      "eyebrow": "ARTEFACT CLUE • MONGOL PAIZA",
+      "image": "/images/medieval_world_connected/l02_src_c_mongol_paiza_met.jpg",
+      "credit": "Yuan dynasty iron safe-conduct pass (paiza) inlaid with silver Phags-pa script, late 13th century (Metropolitan Museum of Art 1993.256, CC0).",
+      "styleSuffix": "speaking with crisp forensic drama and clear curiosity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Snarling Guardian",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 31,
+          "text": "A fierce, flaming beast glares from the top of this heavy iron tablet — worn hanging from a traveller’s belt across thousands of miles of Asia."
+        },
+        {
+          "id": "b2",
+          "label": "2. Silver Words of Warning",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 64,
+          "text": "Those five crisp columns of inlaid silver aren’t decoration. They announce an imperial Mongol order: anyone who disrespects the bearer faces execution."
+        },
+        {
+          "id": "b3",
+          "label": "3. Peace Bought by Conquest",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 48,
+          "text": "With this pass in hand, merchants claimed fresh horses and safe lodging at relay stations. How did violent Mongol conquests accidentally supercharge Eurasian trade?"
+        }
+      ]
+    },
+    {
+      "id": "mwc_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "medieval_world_connected_l3_first_crusade_1095_1099_banner"
+      ],
+      "title": "One Sermon That Set a Continent Marching",
+      "eyebrow": "LESSON SCENE SETTER • COUNCIL OF CLERMONT",
+      "image": "/images/medieval_world_connected/l03_banner_clermont_1095.jpg",
+      "credit": "Fifteenth-century illumination of Pope Urban II preaching at the Council of Clermont, 1095 (Sébastien Mamerot, Passages d’outremer, BnF Fr 5594, Public Domain).",
+      "styleSuffix": "speaking with measured historical drama and observant visual precision",
+      "watchQuestion": "Look at the enthroned Pope above, the packed sea of listeners in the middle, and the armed soldiers at the foot of the page: who is missing from this glorious French scene?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Pulpit in Gold & Blue",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 25,
+          "text": "High in a velvet pulpit draped with French lilies sits Pope Urban the Second — though notice this luxury book was painted nearly four hundred years after Clermont."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Packed Assembly",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 48,
+          "text": "Hundreds of crimson, blue, and ochre hats crowd shoulder to shoulder below him, hanging on a call to arm up and march east toward Jerusalem."
+        },
+        {
+          "id": "b3",
+          "label": "3. Swords on the Margin",
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 90,
+          "text": "Drop your eyes to the dark strip at the very bottom. Armed knights are already filing off to war — why would that march mean salvation to some and catastrophe to others?"
+        }
+      ]
+    },
+    {
+      "id": "mwc_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "medieval_world_connected_l3_first_crusade_1095_1099_cameo"
+      ],
+      "title": "The Emperor Who Got Far More Than He Asked For",
+      "eyebrow": "KEY INDIVIDUAL CLUE • BYZANTINE EMPIRE",
+      "image": "/images/medieval_world_connected/l03_src_b_alexios_komnenos.jpg",
+      "credit": "Twelfth-century Byzantine miniature of Emperor Alexios I Komnenos (Vatican Library, MS Vat. gr. 666, Public Domain).",
+      "styleSuffix": "speaking with sharp narrative poise and political intrigue",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Halo & Jewelled Crown",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 16,
+          "text": "Ringed by a fine red imperial halo against solid gold leaf, Byzantine Emperor Alexios the First gazes upward with watchful, calculating eyes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Veiled Hands in Gold Silk",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 50,
+          "text": "Wrapped in a dark royal mantle patterned with golden symbols, Alexios needed a few thousand disciplined western mercenaries to push back Seljuk Turks."
+        },
+        {
+          "id": "b3",
+          "label": "3. An Unforeseen Flood",
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 36,
+          "text": "Instead of hired soldiers, tens of thousands of armed pilgrims and rival European lords arrived outside Constantinople’s walls. How did his diplomatic gamble spiral out of control?"
+        }
+      ]
+    },
+    {
+      "id": "mwc_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "l3_first_crusade_1095_1099_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l03_src_d_jerusalem_walls"
+      ],
+      "title": "Inside the Stone Walls: Reading Beyond Chroniclers’ Numbers",
+      "eyebrow": "EYEWITNESS EVIDENCE • ASCALON LETTER, 1100",
+      "image": "/images/medieval_world_connected/l03_src_d_jerusalem_walls.jpg",
+      "credit": "Limestone fortifications of Jerusalem’s Old City walls (CC BY-SA 4.0); paired with the summer 1100 Cairo Genizah letter of the Karaite Elders of Ascalon.",
+      "styleSuffix": "speaking with quiet, sobering dignity and careful historical respect",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fortress Limestone",
+          "scale": 2.15,
+          "originX": 44,
+          "originY": 24,
+          "text": "Look up at the massive dressed limestone blocks and crenellated battlements that made Jerusalem one of the hardest cities in the Mediterranean to storm."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Narrow Arrow Slit",
+          "scale": 2.25,
+          "originX": 35,
+          "originY": 42,
+          "text": "Focus on that narrow vertical slit cut through thick stone. When Crusaders breached the city in July 1099, later writers claimed blood ran knee-deep and seventy thousand died."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why the Ascalon Letter Matters",
+          "scale": 1.85,
+          "originX": 54,
+          "originY": 46,
+          "text": "Yet Source D — an urgent ransom letter written just months later by Jewish elders sheltering survivors — proves the slaughter was real and brutal, while many captives also survived to be ransomed."
+        }
+      ]
+    },
+    {
+      "id": "mwc_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "medieval_world_connected_l4_crusader_states_coexistence_banner"
+      ],
+      "title": "Stone Giant Above a Mountain Trade Road",
+      "eyebrow": "LESSON SCENE SETTER • KRAK DES CHEVALIERS",
+      "image": "/images/medieval_world_connected/l04_banner_krak_des_chevaliers.jpg",
+      "credit": "Krak des Chevaliers fortress overlooking the Homs Gap in Syria, rebuilt by the Knights Hospitaller before its capture by the Mamluk Sultanate in 1271 (CC BY 2.0).",
+      "styleSuffix": "speaking with vivid geographical clarity and engaging curiosity",
+      "watchQuestion": "Look at the double stone walls, the water aqueduct on the right, and the fertile valley spreading below: was this fortress built only for eternal holy war, or also to tax a busy crossroads?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Double-Ringed Stone",
+          "scale": 2.15,
+          "originX": 64,
+          "originY": 48,
+          "text": "Crowning a steep volcanic ridge in Syria, Krak des Chevaliers looks like the ultimate symbol of endless Crusader war — double stone walls, rounded towers, and earthquake-proof slopes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Built to Stay",
+          "scale": 2.2,
+          "originX": 79,
+          "originY": 61,
+          "text": "Spot the low stone arches on the far right: an aqueduct feeding fresh mountain water straight inside so two thousand men could hold out for months."
+        },
+        {
+          "id": "b3",
+          "label": "3. Overlooking the Valley",
+          "scale": 1.85,
+          "originX": 28,
+          "originY": 66,
+          "text": "Now look left across the fertile Homs Gap trade road. For nearly two centuries, did Christians and Muslims here live in constant battle — or uneasy, everyday compromise?"
+        }
+      ]
+    },
+    {
+      "id": "mwc_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "medieval_world_connected_l4_crusader_states_coexistence_cameo"
+      ],
+      "title": "No Face, Just Sovereign Power in Gold",
+      "eyebrow": "ARTEFACT CLUE • CAIRO MINT, 1250",
+      "image": "/images/medieval_world_connected/l04_src_e_shajar_al_durr_dinar.jpg",
+      "credit": "Obverse and reverse of the gold dinar minted in Cairo in 1250 for Sultan Shajar al-Durr (‘Queen of the Muslims’) (Public Domain).",
+      "styleSuffix": "speaking with crisp numismatic fascination and clear historical drive",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Authority Without a Portrait",
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 54,
+          "text": "You won’t find a crowned face anywhere on this 1250 Cairo gold coin. In Islamic kingdoms, crisp Arabic script — not a portrait — announced who ruled."
+        },
+        {
+          "id": "b2",
+          "label": "2. Queen of the Muslims",
+          "scale": 2.1,
+          "originX": 71,
+          "originY": 48,
+          "text": "Read the central lines on the right-hand face: this dinar names a woman — Shajar al-Durr, once enslaved, now proclaimed Queen of the Muslims."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Turning Tide",
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 50,
+          "text": "Her Mamluk troops captured French King Louis the Ninth in Egypt — launching the dynasty that would finally bring Crusader Outremer to an end."
+        }
+      ]
+    },
+    {
+      "id": "mwc_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "l4_crusader_states_coexistence_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l04_src_d_luttrell_richard_saladin"
+      ],
+      "title": "The Duel That Never Happened (Luttrell Psalter)",
+      "eyebrow": "MYTH-MAKING IN MARGIN ART • ENGLAND, C. 1330",
+      "image": "/images/medieval_world_connected/l04_src_d_luttrell_richard_saladin.jpg",
+      "credit": "Marginal illumination from the Luttrell Psalter (England, c. 1325–1340) showing a fictional joust between Richard I and Saladin (British Library Add MS 42130, Public Domain).",
+      "styleSuffix": "speaking with wry analytical sharpness, separating medieval legend from diplomacy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Hero in Gold",
+          "scale": 2.15,
+          "originX": 27,
+          "originY": 44,
+          "text": "On the left charges English King Richard the Lionheart — sealed inside a golden helmet with a bright red lance braced straight across the parchment."
+        },
+        {
+          "id": "b2",
+          "label": "2. Turning a Rival Into a Monster",
+          "scale": 2.25,
+          "originX": 80,
+          "originY": 36,
+          "text": "Now look right at his opponent, meant to be Saladin. The English painter gave him grotesque blue skin, snarling teeth, and a caricature face on his shield as his helmet flies off."
+        },
+        {
+          "id": "b3",
+          "label": "3. Propaganda Over Fact",
+          "scale": 1.55,
+          "originX": 54,
+          "originY": 48,
+          "text": "Here is the catch: Richard and Saladin never once fought face-to-face — they exchanged diplomatic gifts and fruit. A century later, English storytellers preferred clash to compromise."
+        }
+      ]
+    },
+    {
+      "id": "mwc_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "medieval_world_connected_l5_mansa_musa_mali_timbuktu_banner"
+      ],
+      "title": "Mapping Mali’s Gold Across the Sahara",
+      "eyebrow": "LESSON SCENE SETTER • CATALAN ATLAS, C. 1375",
+      "image": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
+      "credit": "Sheet 6 of the Catalan Atlas, drawn by Abraham Cresques in Majorca, c. 1375 (Bibliothèque nationale de France, Public Domain).",
+      "styleSuffix": "speaking with lively cartographic intrigue and unhurried clarity",
+      "watchQuestion": "Scan the red town names, compass lines, and glowing coin around this enthroned African king: why was a Jewish mapmaker on a Spanish island obsessed with Mali?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Compass Lines Over the Desert",
+          "scale": 1.9,
+          "originX": 26,
+          "originY": 36,
+          "text": "Look at the crisp red and green compass lines criss-crossing West Africa. Red ink marks real Saharan trade stops: Taghaza for salt, and Tenbuch — Timbuktu — down below."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Richest Lord in This Region",
+          "scale": 2.15,
+          "originX": 82,
+          "originY": 22,
+          "text": "Up in the top-right corner, Catalan handwriting praises the king below as the richest and noblest ruler in all these lands because of his gold."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gold Held High",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 42,
+          "text": "Seated at the centre is Mansa Musa of Mali, lifting a gleaming golden orb. Yet was his empire really famous only for gold — or for faith and learning too?"
+        }
+      ]
+    },
+    {
+      "id": "mwc_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "medieval_world_connected_l5_mansa_musa_mali_timbuktu_cameo"
+      ],
+      "title": "An African Emperor Painted Through European Eyes",
+      "eyebrow": "PORTRAIT CLUE • MANSA MUSA (C. 1375)",
+      "image": "/images/medieval_world_connected/l05_src_e_catalan_musa_detail.jpg",
+      "credit": "Close detail of Mansa Musa from Abraham Cresques’s Catalan Atlas, c. 1375 (BnF, Public Domain).",
+      "styleSuffix": "speaking with sharp visual curiosity, inviting pupils to question artistic choices",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A European Crown in Mali?",
+          "scale": 2.15,
+          "originX": 54,
+          "originY": 16,
+          "text": "Wait a second — look closely at what Mansa Musa is wearing on his head and holding in his left hand: a European gold crown and a French-style fleur-de-lis sceptre."
+        },
+        {
+          "id": "b2",
+          "label": "2. Drawing What He Never Saw",
+          "scale": 2.1,
+          "originX": 26,
+          "originY": 26,
+          "text": "The Majorcan mapmaker who painted him had never crossed the Sahara. To show European viewers that this Black African king was a mighty equal, he borrowed familiar royal symbols."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Story Behind the Myth",
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 56,
+          "text": "Now look at his bare crossed feet on the cushioned throne. What did eyewitnesses in Cairo and Timbuktu actually see when Mali’s ruler came to town?"
+        }
+      ]
+    },
+    {
+      "id": "mwc_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "l5_mansa_musa_mali_timbuktu_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l05_src_f_great_mosque_djenne"
+      ],
+      "title": "Built of Earth, Reborn Every Year: Djenné",
+      "eyebrow": "SUDANO-SAHELIAN ARCHITECTURE • MALI",
+      "image": "/images/medieval_world_connected/l05_src_f_great_mosque_djenne.jpg",
+      "credit": "The Great Mosque of Djenné in Mali, showcasing centuries-old Sudano-Sahelian earthen banco architecture (CC BY-SA 3.0).",
+      "styleSuffix": "speaking with warm architectural admiration and clear storytelling",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Towers of Sun-Baked Earth",
+          "scale": 2.05,
+          "originX": 19,
+          "originY": 32,
+          "text": "Three soaring towers of sun-baked river mud rise against the blue Sahel sky — showing how West African builders fused Islamic worship with local earthen genius."
+        },
+        {
+          "id": "b2",
+          "label": "2. Permanent Wooden Scaffolding",
+          "scale": 2.25,
+          "originX": 34,
+          "originY": 39,
+          "text": "Look at those hundreds of palm-wood poles bristling straight out of the walls. They aren’t spikes — they are built-in ladders for masons to climb every spring."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Living Community Landmark",
+          "scale": 1.75,
+          "originX": 62,
+          "originY": 66,
+          "text": "During the annual replastering festival, whole neighbourhoods resurface these walls by hand before the rains arrive — proving Mali’s architecture relied on shared civic pride, not imported stone."
+        }
+      ]
+    },
+    {
+      "id": "mwc_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "medieval_world_connected_l6_connected_worlds_before_1500_banner"
+      ],
+      "title": "Walls Without Mortar in Southern Africa",
+      "eyebrow": "LESSON SCENE SETTER • GREAT ZIMBABWE",
+      "image": "/images/medieval_world_connected/l06_banner_great_zimbabwe_enclosure.jpg",
+      "credit": "Aerial view of the Great Enclosure and valley ruins at Great Zimbabwe, Masvingo, c. 13th–15th centuries (CC BY-SA 4.0).",
+      "styleSuffix": "speaking with sweeping aerial perspective and intellectual curiosity",
+      "watchQuestion": "Look down at the sweeping curved granite walls on the left and the spreading stone compounds across the valley: how did an inland African city connect itself to Indian Ocean trade?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Sweeping Granite Ring",
+          "scale": 2.15,
+          "originX": 26,
+          "originY": 59,
+          "text": "Fly down over this sweeping oval of pale grey granite. Over two hundred and fifty metres around and eleven metres tall — yet builders used zero cement or mortar."
+        },
+        {
+          "id": "b2",
+          "label": "2. Far Bigger Than One Fort",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 58,
+          "text": "Now scan east across the dry savanna slope. Stone enclosures, terraces, and worn paths stretch across the whole valley, once home to up to eighteen thousand people."
+        },
+        {
+          "id": "b3",
+          "label": "3. Connected Before 1500",
+          "scale": 1.5,
+          "originX": 48,
+          "originY": 52,
+          "text": "Archaeologists have dug up Persian glass and Chinese porcelain right inside these walls. Before 1500, was Western Europe really at the centre of the world?"
+        }
+      ]
+    },
+    {
+      "id": "mwc_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "medieval_world_connected_l6_connected_worlds_before_1500_cameo"
+      ],
+      "title": "Two Tiny Coins From the Swahili Coast",
+      "eyebrow": "ARTEFACT CLUE • KILWA SULTANATE",
+      "image": "/images/medieval_world_connected/l06_src_b_kilwa_coins.jpg",
+      "credit": "Twelfth-century copper coins of Sultan Ali ibn al-Hassan of Kilwa, Tanzania (CC BY-SA 4.0).",
+      "styleSuffix": "speaking with warm archaeological intrigue and clear precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Small Metal, Huge Reach",
+          "scale": 2.35,
+          "originX": 48,
+          "originY": 39,
+          "text": "They look no bigger than dark pebbles, yet these twelfth-century copper coins powered one of the richest trading ports on the Indian Ocean."
+        },
+        {
+          "id": "b2",
+          "label": "2. Minted by an African Sultan",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 71,
+          "text": "Struck under Sultan Ali ibn al-Hassan of Kilwa, coastal coinage let East African merchants price gold from Great Zimbabwe alongside Arabian spices and Indian cloth."
+        },
+        {
+          "id": "b3",
+          "label": "3. A World Waiting to Be Redrawn",
+          "scale": 1.6,
+          "originX": 49,
+          "originY": 52,
+          "text": "When traveller Ibn Battuta sailed into Kilwa in 1331, he called it one of the finest towns on earth. What happens when we redraw the medieval map around places like this?"
+        }
+      ]
     }
   ]
 }

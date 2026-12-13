@@ -406,6 +406,763 @@
           "text": "Compare this joyful column with the tense bayonets at Little Rock in 1957. Eight years of grassroots boycotts, sit-ins, and bravery turned lonely federal protection of nine pupils into 250,000 newly registered Black voters."
         }
       ]
+    },
+    {
+      "id": "uscr_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "us_civil_rights_l1_jim_crow_brown_till_banner"
+      ],
+      "title": "Climbing the Outside Stairs in Mississippi",
+      "eyebrow": "LESSON SCENE SETTER • BELZONI, MISSISSIPPI",
+      "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
+      "credit": "Marion Post Wolcott, segregated cinema outside staircase in Belzoni, Mississippi, October 1939 (FSA / Library of Congress, Public Domain).",
+      "styleSuffix": "speaking with quiet, piercing documentary precision",
+      "watchQuestion": "Compare the cheerful Dr. Pepper billboard above with the arrows and doorways painted below: how did everyday buildings teach segregation before anyone spoke a word?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. ‘Good For Life!’",
+          "scale": 1.95,
+          "originX": 60,
+          "originY": 20,
+          "text": "Start high on the painted brick wall: a huge, cheerful soda billboard promising that Dr. Pepper is ‘Good For Life’."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Exposed Staircase",
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 66,
+          "text": "Now follow the harsh shadow down onto the white concrete stairs. A lone Black man climbs an outside stairwell in full sun toward the segregated balcony, past a black arrow marked ‘Colored Admission, Ten Cents’."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tucked Right Underneath",
+          "scale": 2.2,
+          "originX": 19,
+          "originY": 82,
+          "text": "Peek at the tiny door directly beneath those stairs — ‘White Men Only’. When segregation was nailed into every street corner like this, why did 1954 and 1955 ignite mass anger?"
+        }
+      ]
+    },
+    {
+      "id": "uscr_l1_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "us_civil_rights_l1_jim_crow_brown_till_cameo"
+      ],
+      "title": "The Lawyer Who Dismantled ‘Separate But Equal’",
+      "eyebrow": "KEY INDIVIDUAL CLUE • NAACP LEGAL STRATEGY",
+      "image": "/units/usa/assets/sources/portraits/thurgood_marshall.jpg",
+      "credit": "Portrait of Thurgood Marshall (1908–1993), NAACP Chief Legal Counsel and later first Black US Supreme Court Justice (Library of Congress, Public Domain).",
+      "styleSuffix": "speaking with warm authority and sharp courtroom energy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mid-Argument",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 42,
+          "text": "Caught mid-sentence with a sharp glint in his eye, Thurgood Marshall wasn’t a street marcher — his battlefield was the United States Supreme Court."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twenty-Nine Victories",
+          "scale": 1.9,
+          "originX": 55,
+          "originY": 74,
+          "text": "Rejected from his own state law school simply because he was Black, Marshall went on to win twenty-nine out of thirty-two Supreme Court cases."
+        },
+        {
+          "id": "b3",
+          "label": "3. Paper Law vs Real Life",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 50,
+          "text": "In May 1954, his Brown v. Board victory declared segregated schools unlawful. Yet why did winning in court prove only the opening round?"
+        }
+      ]
+    },
+    {
+      "id": "uscr_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "us_civil_rights_l2_montgomery_little_rock_banner"
+      ],
+      "title": "A High School Turned Into a Constitutional Flashpoint",
+      "eyebrow": "LESSON SCENE SETTER • LITTLE ROCK, ARKANSAS",
+      "image": "/images/usa/kt1/usa_l02_banner_central_high_little_rock_loc.jpg",
+      "credit": "Facade of Little Rock Central High School, Arkansas (Library of Congress, Public Domain).",
+      "styleSuffix": "speaking with poised architectural clarity and quiet suspense",
+      "watchQuestion": "Look at the grand symmetrical entrance and broad front steps of this Arkansas high school: why did nine teenagers walking through these doors require the US Army?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Monumental Ambition",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 32,
+          "text": "It looks more like a palace or university than a state school — Little Rock Central High, once praised as the most magnificent high school in America."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Stone Statues",
+          "scale": 2.2,
+          "originX": 51,
+          "originY": 56,
+          "text": "Zoom onto the white limestone portico above the dark arched doors, where carved figures represent Ambition, Personality, Opportunity, and Preparation — yet Black Arkansas teenagers were barred from entering."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Front Steps",
+          "scale": 2.0,
+          "originX": 51,
+          "originY": 82,
+          "text": "In September 1957, armed state guards blocked nine Black students right at these front steps. How did a bus boycott and nine brave pupils force Washington to act?"
+        }
+      ]
+    },
+    {
+      "id": "uscr_l2_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "us_civil_rights_l2_montgomery_little_rock_cameo"
+      ],
+      "title": "Far More Than a Tired Seamstress: Rosa Parks",
+      "eyebrow": "KEY INDIVIDUAL CLUE • MONTGOMERY, 1955",
+      "image": "/units/usa/assets/sources/portraits/rosa_parks.jpg",
+      "credit": "Archival portrait of Rosa Parks (1913–2005), Montgomery NAACP branch secretary (Library of Congress, Public Domain).",
+      "styleSuffix": "speaking with warm respect, overturning a popular myth",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Calm Resolve",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 42,
+          "text": "Forget the cosy myth that Rosa Parks simply had tired feet one December evening — look closely at the steady, fearless calm in this portrait."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twelve Years an Organiser",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 64,
+          "text": "For twelve years before her arrest on Bus 2857, she served as Montgomery’s NAACP secretary, investigating attacks on Black citizens and training in non-violent protest."
+        },
+        {
+          "id": "b3",
+          "label": "3. Launching 381 Days",
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 48,
+          "text": "When she refused to give up her middle-row seat, an entire community was ready overnight. How did ordinary walkers bring a segregated bus company to its knees?"
+        }
+      ]
+    },
+    {
+      "id": "uscr_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "us_civil_rights_l3_sit_ins_freedom_rides_banner"
+      ],
+      "title": "Four Freshmen Behind a Red-and-Gold Sign",
+      "eyebrow": "LESSON SCENE SETTER • GREENSBORO, NORTH CAROLINA",
+      "image": "/images/upgraded/gcse-p3/usa_l05_banner_woolworth_greensboro_facade.jpg",
+      "credit": "Historic F. W. Woolworth building facade in Greensboro, North Carolina, displaying archival window portraits of the 1960 Greensboro Four (Public Domain).",
+      "styleSuffix": "speaking with energetic narrative pace and sharp focus",
+      "watchQuestion": "Look at the bold Woolworth sign and the archival photo panel of four young men in the left window: why did ordering a cup of coffee change an entire movement?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An Everyday High-Street Store",
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 46,
+          "text": "Gold letters on deep crimson spell out F. W. Woolworth — a five-and-dime chain store where Black shoppers could spend money at every counter except the whites-only lunch stools."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four College Freshmen",
+          "scale": 2.25,
+          "originX": 14,
+          "originY": 66,
+          "text": "Look inside the left-hand storefront window at the archival portrait of four nineteen-year-old freshmen — Ezell Blair Junior, David Richmond, Franklin McCain, and Joseph McNeil."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sparks Across Fifty Cities",
+          "scale": 1.85,
+          "originX": 34,
+          "originY": 56,
+          "text": "On 1 February 1960, they sat politely at the lunch counter and refused to leave. Within weeks, thousands of students copied them — why did young people suddenly set the pace?"
+        }
+      ]
+    },
+    {
+      "id": "uscr_l3_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "us_civil_rights_l3_sit_ins_freedom_rides_cameo"
+      ],
+      "title": "“Strong People Don’t Need Strong Leaders”: Ella Baker",
+      "eyebrow": "KEY INDIVIDUAL CLUE • FOUNDING OF SNCC",
+      "image": "/images/usa/kt2/usa_l2_1_b1_ella_baker_sncc.jpg",
+      "credit": "Archival portrait of veteran civil rights organiser Ella Baker (1903–1986) (Public Domain).",
+      "styleSuffix": "speaking with crisp admiration and clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Quiet Architect",
+          "scale": 2.0,
+          "originX": 49,
+          "originY": 42,
+          "text": "History books often spotlight famous male preachers at microphones, yet Ella Baker quietly shaped the grassroots backbone of the entire civil rights movement."
+        },
+        {
+          "id": "b2",
+          "label": "2. Protecting Youth Independence",
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 66,
+          "text": "When student sit-ins exploded in spring 1960, older leaders tried to fold the teenagers under adult control. Baker urged them to build their own independent committee — SNCC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Leading From Below",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 48,
+          "text": "‘Strong people don’t need strong leaders,’ she insisted. How did Baker’s grassroots belief transform sit-ins and Freedom Rides into a fearless national campaign?"
+        }
+      ]
+    },
+    {
+      "id": "uscr_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "us_civil_rights_l4_birmingham_march_washington_banner"
+      ],
+      "title": "Locked Arms & Bold Demands: August 1963",
+      "eyebrow": "LESSON SCENE SETTER • MARCH ON WASHINGTON",
+      "image": "/images/usa_march_on_washington_leaders.jpg",
+      "credit": "Civil rights and labour leaders linking arms at the March on Washington for Jobs and Freedom, 28 August 1963 (NARA, Public Domain).",
+      "styleSuffix": "speaking with vibrant, observant documentary clarity",
+      "watchQuestion": "Read the three printed placards rising above the linked arms: why did this famous 1963 march demand ‘Jobs For All’ alongside voting rights and integrated schools?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Beyond One Famous Speech",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 48,
+          "text": "Look across this smiling front line locking hands in dark suits: elder statesman A. Philip Randolph at the centre beside white union chief Walter Reuther and NAACP head Roy Wilkins."
+        },
+        {
+          "id": "b2",
+          "label": "2. Schools, Votes & Jobs",
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 16,
+          "text": "Now read the matching printed placards towering above them — ‘End Segregated Rules in Public Schools’, ‘We Demand Voting Rights Now!’, and ‘Jobs For All Now!’."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pressure on the White House",
+          "scale": 1.7,
+          "originX": 66,
+          "originY": 36,
+          "text": "Even the march’s full title demanded both jobs and freedom. How did Birmingham’s children and a quarter-million marchers here finally force a federal Civil Rights Bill?"
+        }
+      ]
+    },
+    {
+      "id": "uscr_l4_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "us_civil_rights_l4_birmingham_march_washington_cameo"
+      ],
+      "title": "Hands on the Lectern: Dr Martin Luther King Jr.",
+      "eyebrow": "KEY INDIVIDUAL CLUE • BIRMINGHAM & WASHINGTON",
+      "image": "/units/usa/assets/sources/portraits/mlk.jpg",
+      "credit": "Portrait of Dr Martin Luther King Jr. (1929–1968) resting his hands on a lectern (Public Domain).",
+      "styleSuffix": "speaking with warm gravitas and thoughtful focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Looking Past the Room",
+          "scale": 2.0,
+          "originX": 62,
+          "originY": 30,
+          "text": "Look at the intense, upward concentration in Dr Martin Luther King’s eyes — caught in a quiet moment of listening before stepping up to speak."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steady Hands, High Stakes",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 78,
+          "text": "Drop down to his hands resting firmly across the wooden rail. In spring 1963, King risked everything in Birmingham — America’s most violently segregated city."
+        },
+        {
+          "id": "b3",
+          "label": "3. Strategy Behind the Dream",
+          "scale": 1.55,
+          "originX": 54,
+          "originY": 50,
+          "text": "Remembered most for his ‘I Have a Dream’ speech, King was also a shrewd tactician who knew television cameras could expose brutality to the entire world."
+        }
+      ]
+    },
+    {
+      "id": "uscr_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "l4_birmingham_march_washington_source_d"
+      ],
+      "matchImageSubstrings": [
+        "march-on-washington-crowd"
+      ],
+      "title": "Looking Down the Reflecting Pool: 250,000 Strong",
+      "eyebrow": "EYEWITNESS PERSPECTIVE • NARA 542069",
+      "image": "/units/usa/assets/sources/march-on-washington-crowd.jpg",
+      "credit": "View from the Lincoln Memorial overlooking 250,000 demonstrators lining the Reflecting Pool, 28 August 1963 (NARA 542069, Public Domain).",
+      "styleSuffix": "speaking with sweeping visual scale and analytical sharpness",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Over the Speakers’ Shoulders",
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 74,
+          "text": "Notice where the photographer stood — right behind a spectator’s hat and shoulders on the Lincoln Memorial steps, giving us the exact view Dr King saw as he spoke."
+        },
+        {
+          "id": "b2",
+          "label": "2. Both Banks Packed Solid",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 44,
+          "text": "Follow the pale water of the Reflecting Pool straight back toward the Washington Monument. Every inch of grass beneath the trees is carpeted in a quarter of a million peaceful citizens."
+        },
+        {
+          "id": "b3",
+          "label": "3. Refuting White House Fears",
+          "scale": 1.75,
+          "originX": 38,
+          "originY": 56,
+          "text": "President Kennedy had feared riots and begged organisers to cancel. Instead, this disciplined, joyful sea of American flags on live television made blocking civil rights far harder for Congress."
+        }
+      ]
+    },
+    {
+      "id": "uscr_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "us_civil_rights_l5_selma_voting_rights_banner"
+      ],
+      "title": "Children in the Front Row: Marching Out of Selma",
+      "eyebrow": "LESSON SCENE SETTER • SELMA TO MONTGOMERY, 1965",
+      "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
+      "credit": "Children, clergy, Dr Martin Luther King Jr., and Coretta Scott King singing on the Selma to Montgomery March, March 1965 (Library of Congress, Public Domain).",
+      "styleSuffix": "speaking with warm human energy and quiet determination",
+      "watchQuestion": "Look first at the three young children holding hands in striped jumpers right in front of Dr King: why were whole families still marching for the vote after the 1964 Act?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Children Leading the Way",
+          "scale": 2.15,
+          "originX": 53,
+          "originY": 74,
+          "text": "Start right at the bottom: three young children in striped jumpers gripping each other’s hands and singing out loud at the very front of the march."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clergy & Kings Behind Them",
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 26,
+          "text": "Lift your gaze to the adults marching directly behind them — a white minister singing beside Dr King in a cloth cap and Coretta Scott King in pearls and headscarf."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Was the Vote Still Missing?",
+          "scale": 1.65,
+          "originX": 72,
+          "originY": 30,
+          "text": "The 1964 Civil Rights Act had already outlawed segregated cafes and hotels. So why did Black voters in Selma still face clubs, gas, and rigged tests just to register?"
+        }
+      ]
+    },
+    {
+      "id": "uscr_l5_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "us_civil_rights_l5_selma_voting_rights_cameo"
+      ],
+      "title": "Twenty-Five Years Old at the Head of the Bridge",
+      "eyebrow": "KEY INDIVIDUAL CLUE • JOHN LEWIS",
+      "image": "/images/usa/kt2/usa_l2_1_cameo_john_lewis_1964.jpg",
+      "credit": "Portrait of SNCC chairman John Lewis (1940–2020) speaking at press microphones, 1964 (Public Domain).",
+      "styleSuffix": "speaking with clear, steady admiration and historical urgency",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Speaking Into the Microphones",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 36,
+          "text": "Only in his early twenties here, John Lewis was already chairman of SNCC — beaten on Freedom Rides and arrested dozens of times for peaceful protest."
+        },
+        {
+          "id": "b2",
+          "label": "2. ‘Good Trouble’",
+          "scale": 1.95,
+          "originX": 60,
+          "originY": 70,
+          "text": "Leaning calmly toward press microphones in a dark suit and narrow tie, the son of Alabama sharecroppers believed in getting into what he called ‘good trouble’."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bloody Sunday",
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 48,
+          "text": "In March 1965, Lewis walked at the very front across Selma’s Edmund Pettus Bridge — where state troopers fractured his skull on national television."
+        }
+      ]
+    },
+    {
+      "id": "uscr_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "l5_selma_voting_rights_source_e"
+      ],
+      "matchImageSubstrings": [
+        "uscr_l5_s5_alice_irby_poll_tax_receipt_1966"
+      ],
+      "title": "Alice Irby’s Three-Dollar Receipt to Vote (Jan 1966)",
+      "eyebrow": "MATERIAL EVIDENCE • SELMA, ALABAMA",
+      "image": "/images/us_civil_rights/uscr_l5_s5_alice_irby_poll_tax_receipt_1966.jpg",
+      "credit": "United States Civil Service Commission Poll Tax Payment Certificate for Alice Irby, Selma, Alabama, 29 January 1966 (Smithsonian NMAAHC, CC0).",
+      "styleSuffix": "speaking with crisp forensic detail, unlocking an unexpected twist",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look at the Printed Header",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 24,
+          "text": "Read the crisp official heading at the top: ‘Voting Rights Act of 1965 — Poll Tax Payment Certificate, State of Alabama’. Wait — why is anyone still paying a poll tax after 1965?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Dollars in Cash",
+          "scale": 2.25,
+          "originX": 74,
+          "originY": 58,
+          "text": "Slide right to the handwritten blue ink: three dollars paid in cash, ticked cleanly on the line. The 1965 Act scrapped literacy tests, yet Alabama clung to state poll taxes until the Supreme Court banned them two months later."
+        },
+        {
+          "id": "b3",
+          "label": "3. Alice Irby’s Determination",
+          "scale": 2.1,
+          "originX": 38,
+          "originY": 74,
+          "text": "Now read the neat cursive below: Alice Irby of 1119 Morgan Alley, Selma — paying hard-earned cash on 29 January 1966 so nobody could keep her off the ballot."
+        }
+      ]
+    },
+    {
+      "id": "uscr_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "us_civil_rights_l6_malcolm_x_black_power_banner"
+      ],
+      "title": "Sixty Seconds in a Capitol Corridor (March 1964)",
+      "eyebrow": "LESSON SCENE SETTER • US CAPITOL, WASHINGTON",
+      "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
+      "credit": "Marion S. Trikosko, Dr Martin Luther King Jr. and Malcolm X meeting briefly at the US Capitol, 26 March 1964 (Library of Congress, Public Domain).",
+      "styleSuffix": "speaking with sharp narrative intrigue and conversational warmth",
+      "watchQuestion": "Look at the expressions of Martin Luther King and Malcolm X — and the uniformed Capitol policeman on the far left: why did their visions pull Black Americans in different directions?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Icons Face to Face",
+          "scale": 2.0,
+          "originX": 54,
+          "originY": 40,
+          "text": "For barely one minute in March 1964, Martin Luther King Junior and Malcolm X crossed paths in a US Capitol corridor — the only time they ever met."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watchful Eyes Around Them",
+          "scale": 2.1,
+          "originX": 16,
+          "originY": 36,
+          "text": "Glance left at the stony-faced Capitol policeman standing inches away, while reporters squeeze behind both men hoping for a clash."
+        },
+        {
+          "id": "b3",
+          "label": "3. Beyond Non-Violence?",
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 42,
+          "text": "Malcolm X smiles warmly down at King — yet sharply questioned turning the other cheek while northern cities boiled with poverty. Why did many Black Americans challenge non-violence after 1965?"
+        }
+      ]
+    },
+    {
+      "id": "uscr_l6_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "us_civil_rights_l6_malcolm_x_black_power_cameo"
+      ],
+      "title": "Sharp Focus: Malcolm X",
+      "eyebrow": "KEY INDIVIDUAL CLUE • BLACK PRIDE & SELF-DEFENCE",
+      "image": "/units/usa/assets/sources/portraits/malcolm_x.jpg",
+      "credit": "Studio portrait of Malcolm X (1925–1965) (Library of Congress / Public Domain).",
+      "styleSuffix": "speaking with poised intellectual respect and focus",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Chin Resting on His Hand",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 64,
+          "text": "Chin propped thoughtfully on his fingers, Malcolm X looks out through horn-rimmed glasses with razor-sharp poise — a self-taught reader who devoured prison library books."
+        },
+        {
+          "id": "b2",
+          "label": "2. Challenging the North",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 42,
+          "text": "Speaking mainly to northern cities like Harlem and Detroit, he argued that new laws in the South did nothing to stop northern police brutality, poor housing, or low-paid work."
+        },
+        {
+          "id": "b3",
+          "label": "3. ‘By Any Means Necessary’",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 50,
+          "text": "Assassinated in February 1965, his insistence on Black pride and self-defence lit the fuse for Black Power — and changed how a whole generation saw freedom."
+        }
+      ]
+    },
+    {
+      "id": "uscr_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "l6_malcolm_x_black_power_source_d"
+      ],
+      "matchImageSubstrings": [
+        "usa_l2_4_b2_detroit_free_press_paratroopers_1967"
+      ],
+      "title": "Paratroopers on American Streets (Detroit, July 1967)",
+      "eyebrow": "FRONT-PAGE CRISIS • DETROIT FREE PRESS",
+      "image": "/images/usa/kt2/usa_l2_4_b2_detroit_free_press_paratroopers_1967.jpg",
+      "credit": "Front page of the Detroit Free Press, Tuesday 25 July 1967 (Public Domain).",
+      "styleSuffix": "speaking with urgent historical clarity, reading print bias and crisis",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Banner Headline",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 14,
+          "text": "Read the screaming front-page headline from 25 July 1967: ‘Paratroopers Roll into Riot Areas — 14 Killed; Damage $150 Million’. President Johnson had ordered 4,700 army troops into a northern city."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smoke Behind the Shops",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 56,
+          "text": "Look at the lower photograph of Detroit firemen battling blazing storefronts while armed police watch nearby — two full years after the Voting Rights Act had already become law."
+        },
+        {
+          "id": "b3",
+          "label": "3. Notice the Newspaper’s Own Bias",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 75,
+          "text": "Now spot the bold pull-quote underneath: the white-run newspaper claimed the uprising had ‘less to do with race than with color TV sets’ — ignoring decades of housing segregation and police raids."
+        }
+      ]
+    },
+    {
+      "id": "uscr_l7_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "us_civil_rights_l7_global_protest_bristol_mexico_banner"
+      ],
+      "title": "‘No Colour Bar’: Marching Through Bristol in 1963",
+      "eyebrow": "LESSON SCENE SETTER • BRISTOL BUS BOYCOTT",
+      "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+      "credit": "University of Bristol students marching in support of the Bristol Bus Boycott, May 1963 (Public Domain).",
+      "styleSuffix": "speaking with lively transatlantic energy and crisp clarity",
+      "watchQuestion": "Look at the hand-painted signs and the British double-decker bus edging into frame on the left: how did Rosa Parks’s stand in Alabama echo on British streets?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A British Street, an American Echo",
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 36,
+          "text": "Read that tall hand-painted placard held above British coats and scarves: ‘NO COLOUR BAR — BOYCOTT THE BUSES’."
+        },
+        {
+          "id": "b2",
+          "label": "2. Right to Work",
+          "scale": 2.15,
+          "originX": 72,
+          "originY": 44,
+          "text": "Shift right to the signs behind — ‘Every Man Has a Right to Work’ and ‘Liberty, Equality, Fraternity’. In 1963, Bristol’s bus company refused to hire Black or Asian drivers and conductors."
+        },
+        {
+          "id": "b3",
+          "label": "3. Global Waves of Protest",
+          "scale": 1.75,
+          "originX": 20,
+          "originY": 66,
+          "text": "Look at the double-decker bus glimpsed on the far left. Organised by local Caribbean campaigners inspired by Montgomery, how far did US Civil Rights connect with protest across Britain and the wider world?"
+        }
+      ]
+    },
+    {
+      "id": "uscr_l7_cameo",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "us_civil_rights_l7_global_protest_bristol_mexico_cameo"
+      ],
+      "title": "From Harlem to Brixton: Claudia Jones",
+      "eyebrow": "KEY INDIVIDUAL CLUE • TRANSATLANTIC ACTIVIST",
+      "image": "/images/upgraded/ks3-modern/pwb_l3_block4_claudia_jones_1948.jpg",
+      "credit": "Portrait of Trinidadian-born journalist and civil rights activist Claudia Jones (1915–1964) in 1948 (Library of Congress, Public Domain).",
+      "styleSuffix": "speaking with warm, celebratory energy and crisp transatlantic reach",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Radiant Smile, Fierce Resolve",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 42,
+          "text": "Smiling warmly in a crisp striped blouse, Trinidadian-born Claudia Jones carried civil rights organising straight across the Atlantic Ocean."
+        },
+        {
+          "id": "b2",
+          "label": "2. Deported From America, Pioneering in London",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 72,
+          "text": "After facing Cold War arrest and deportation from the United States in 1955, she arrived in London and founded Britain’s first major Black newspaper, the West Indian Gazette."
+        },
+        {
+          "id": "b3",
+          "label": "3. Culture as Resistance",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 48,
+          "text": "Following the 1958 Notting Hill racist riots, Jones launched London’s first Caribbean Carnival to heal and unite communities — proving civil rights was always a transatlantic story."
+        }
+      ]
+    },
+    {
+      "id": "uscr_l7_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Audio Tour",
+      "matchSourceIds": [
+        "l7_global_protest_bristol_mexico_source_c"
+      ],
+      "matchImageSubstrings": [
+        "pwb_l4_s3_tony_benn_portrait"
+      ],
+      "title": "An MP Backs the Boycott: Tony Benn (1963)",
+      "eyebrow": "POLITICAL ALLIES • BRISTOL SOUTH EAST",
+      "image": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
+      "credit": "Portrait of British Labour politician Tony Benn (1925–2014), MP for Bristol South East (CC BY-SA 3.0).",
+      "styleSuffix": "speaking with clear political insight about how local pressure reached Westminster",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Taking the Boycott to Westminster",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 40,
+          "text": "When Bristol’s bus boycott began in April 1963, local campaigners Paul Stephenson and Roy Hackett knew street pressure also needed loud allies inside Parliament."
+        },
+        {
+          "id": "b2",
+          "label": "2. Calling Out the Colour Bar",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 64,
+          "text": "Bristol South East MP Tony Benn publicly pledged to boycott the buses himself — joining cricket legend Learie Constantine and Labour leader Harold Wilson in shaming the bus company."
+        },
+        {
+          "id": "b3",
+          "label": "3. Changing British Law",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 48,
+          "text": "Bristol Omnibus surrendered on 28 August 1963 — the very day Martin Luther King spoke in Washington — helping pave the road to Britain’s first Race Relations Act in 1965."
+        }
+      ]
     }
   ]
 }

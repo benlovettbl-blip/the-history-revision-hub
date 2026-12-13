@@ -277,12 +277,17 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
       const beat = beats[idx] || {};
       const normWav = path.join(tmpDir, `norm_${idx}.wav`);
       const leadSec = Number(beat.pauseBeforeSec) > 0 ? Number(beat.pauseBeforeSec) : 0;
+      const hasExplicitAfter =
+        beat.pauseAfterSec !== undefined &&
+        beat.pauseAfterSec !== null &&
+        Number.isFinite(Number(beat.pauseAfterSec)) &&
+        Number(beat.pauseAfterSec) >= 0;
       const trailSec =
         idx === beats.length - 1
-          ? Number(beat.pauseAfterSec) > 0
+          ? hasExplicitAfter
             ? Number(beat.pauseAfterSec)
             : finalPad
-          : Number(beat.pauseAfterSec) > 0
+          : hasExplicitAfter
             ? Number(beat.pauseAfterSec)
             : BREATH_PAUSE_SEC;
       const filters = ['silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB'];
@@ -290,7 +295,9 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
         const leadMs = Math.round(leadSec * 1000);
         filters.push(`adelay=${leadMs}:all=1`);
       }
-      filters.push(`apad=pad_dur=${trailSec}`);
+      if (trailSec > 0) {
+        filters.push(`apad=pad_dur=${trailSec}`);
+      }
       execFileSync(
         'ffmpeg',
         [

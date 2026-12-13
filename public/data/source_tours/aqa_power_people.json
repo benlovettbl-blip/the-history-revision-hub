@@ -719,6 +719,851 @@
           "subtitle": "Legal entry could not stop No Blacks signs or police bias—sparking Claudia Jones, the 1963 Bristol Bus Boycott, and post-1965 Race Acts."
         }
       ]
+    },
+    "aqapp_l02_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Look at this decagonal medieval stone chamber where Bishop Hugh’s canons kept one of just four surviving 1215 copies: why did parchment promises matter more after John’s death than on day one?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_2_banner"
+      ],
+      "matchImageSubstrings": [
+        "l02_banner_lincoln_magna_carta.jpg"
+      ],
+      "title": "Lincoln Cathedral Chapter House (Home of the 1215 Charter)",
+      "eyebrow": "LESSON SCENE SETTER • PRESERVING MAGNA CARTA",
+      "image": "/images/aqa_power_people/l02_banner_lincoln_magna_carta.jpg",
+      "audio": "/audio/source_tours/aqapp_l02_banner.mp3",
+      "credit": "Chapter House interior at Lincoln Cathedral, home of Lincoln’s 1215 Magna Carta exemplar (Public Domain).",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Central Stone Column",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Ribs of pale limestone fan outward from one central clustered pillar overhead, creating a ten-sided meeting chamber built for serious church debate."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stained-Glass Lancets & Benches",
+          "startSec": 12.5,
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 48,
+          "subtitle": "Sunlit stained-glass windows ring stone bench arcades where Lincoln’s clergy guarded one of only four surviving 1215 copies of Magna Carta."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Failed Truce to Living Law",
+          "startSec": 24.5,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 74,
+          "subtitle": "King John rejected Runnymede within weeks, yet reissuing this charter under young Henry the Third turned rebel clauses into lasting English law."
+        }
+      ]
+    },
+    "aqapp_l03_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:32)",
+      "watchQuestion": "Look across this huge stone hall where knights and town merchants joined barons in 1265: did Simon de Montfort act out of principle or survival?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_3_banner"
+      ],
+      "matchImageSubstrings": [
+        "l03_banner_westminster_hall.jpg"
+      ],
+      "title": "Westminster Hall: Birthplace of Parliament",
+      "eyebrow": "LESSON SCENE SETTER • SIMON DE MONTFORT, 1265",
+      "image": "/images/aqa_power_people/l03_banner_westminster_hall.jpg",
+      "audio": "/audio/source_tours/aqapp_l03_banner.mp3",
+      "credit": "Interior of Westminster Hall showing medieval walls and hammer-beam timber roof (Wikimedia Commons / CC BY-SA 4.0).",
+      "durationSec": 31.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Vast Hammer-Beam Roof",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 24,
+          "subtitle": "Raise your gaze up into the vast oak arches spanning Westminster Hall—the greatest secular stone hall in medieval England."
+        },
+        {
+          "id": "b2",
+          "label": "2. Window & Stone Steps",
+          "startSec": 9.2,
+          "scale": 1.95,
+          "originX": 60,
+          "originY": 62,
+          "subtitle": "Below that tall stained-glass window at the far end, Simon de Montfort summoned knights from every county alongside elected town burgesses in January 1265."
+        },
+        {
+          "id": "b3",
+          "label": "3. Broadening Who Consented",
+          "startSec": 20.8,
+          "scale": 1.65,
+          "originX": 48,
+          "originY": 82,
+          "subtitle": "Though royalists soon crushed him at Evesham, bringing shire knights and townspeople onto these flagstones shaped the future House of Commons."
+        }
+      ]
+    },
+    "aqapp_l03_src_c": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchSourceIds": [
+        "aqa_pp_l3_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l03_s2_battle_of_evesham_ms.jpg"
+      ],
+      "title": "Chronicle Drawing of Montfort’s Death at Evesham (1265)",
+      "eyebrow": "GUIDED SOURCE TOUR • BL COTTON MS NERO D II",
+      "image": "/images/aqa_power_people/l03_s2_battle_of_evesham_ms.jpg",
+      "audio": "/audio/source_tours/aqapp_l03_src_c.mp3",
+      "credit": "Chronicle of England miniature showing the dismemberment of Simon de Montfort at Evesham, August 1265 (British Library / Public Domain).",
+      "durationSec": 37,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Royalist Knights Closing In",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 38,
+          "subtitle": "Scan the crowded left rank of Prince Edward’s armoured knights gripping broadswords in flat-topped barrel helmets as storm clouds broke over Evesham."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Red Lion Surcoat",
+          "startSec": 11.7,
+          "scale": 2.15,
+          "originX": 49,
+          "originY": 68,
+          "subtitle": "At the bottom centre lies the bright red double-tailed lion heraldry of Simon de Montfort, stripped away while soldiers hack his fallen body apart."
+        },
+        {
+          "id": "b3",
+          "label": "3. Warning Against Armed Challenge",
+          "startSec": 24.5,
+          "scale": 1.65,
+          "originX": 62,
+          "originY": 52,
+          "subtitle": "Red ink splashes show medieval chroniclers’ shock at royalist revenge—yet King Henry’s victory could not erase the precedent of calling town representatives."
+        }
+      ]
+    },
+    "aqapp_l04_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:35)",
+      "watchQuestion": "Look at the dropped mitre of the Archbishop, the armed commons inside a royal palace, and the Tower doorway behind: why did breaking into London frighten nobles across England?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_4_banner"
+      ],
+      "matchImageSubstrings": [
+        "l04_banner_peasants_revolt_1381.jpg"
+      ],
+      "title": "Rebels Seizing the Tower Ministers (June 1381)",
+      "eyebrow": "LESSON SCENE SETTER • PEASANTS’ REVOLT, 1381",
+      "image": "/images/aqa_power_people/l04_banner_peasants_revolt_1381.jpg",
+      "audio": "/audio/source_tours/aqapp_l04_banner.mp3",
+      "credit": "Fifteenth-century illuminated manuscript of Froissart’s Chronicles depicting the execution of Archbishop Sudbury, 1381 (BL Royal MS 18 E I / Public Domain).",
+      "durationSec": 34.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dropped Mitre & Raised Sword",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 30,
+          "originY": 62,
+          "subtitle": "On the chequered flagstones kneels crimson-cloaked Archbishop Simon Sudbury beside his fallen mitre while an armoured rebel raises a long steel blade."
+        },
+        {
+          "id": "b2",
+          "label": "2. Blue-Hooded Royal Treasurer",
+          "startSec": 11.8,
+          "scale": 2.05,
+          "originX": 70,
+          "originY": 58,
+          "subtitle": "Look right to the blue-hooded man pulled from sanctuary: Robert Hales, the hated royal treasurer who enforced 1381’s crushing third Poll Tax."
+        },
+        {
+          "id": "b3",
+          "label": "3. Breach of Royal Fortress",
+          "startSec": 23.5,
+          "scale": 1.65,
+          "originX": 20,
+          "originY": 30,
+          "subtitle": "Through the arched doorway sits the Tower itself—proving tax-weary villagers had marched straight into London to confront fourteen-year-old King Richard."
+        }
+      ]
+    },
+    "aqapp_l05_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Look along these pale limestone battlements guarding York: why did Robert Aske march thirty thousand northern rebels through these gates without shedding a drop of blood?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_5_banner"
+      ],
+      "matchImageSubstrings": [
+        "l05_banner_york_micklegate.jpg"
+      ],
+      "title": "York’s Medieval Walls & Micklegate Approach (1536)",
+      "eyebrow": "LESSON SCENE SETTER • PILGRIMAGE OF GRACE",
+      "image": "/images/aqa_power_people/l05_banner_york_micklegate.jpg",
+      "audio": "/audio/source_tours/aqapp_l05_banner.mp3",
+      "credit": "Medieval stone ramparts along the southwestern walls approaching Micklegate Bar, York (Wikimedia Commons / Public Domain).",
+      "durationSec": 33.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ramparts Above the Grass",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 34,
+          "originY": 22,
+          "subtitle": "High medieval limestone battlements crown this grassy bank in York, once guarding northern England’s greatest city and monastic heartland."
+        },
+        {
+          "id": "b2",
+          "label": "2. Toward Micklegate Bar",
+          "startSec": 9.6,
+          "scale": 2.1,
+          "originX": 70,
+          "originY": 36,
+          "subtitle": "Follow the wall line back to the distant stone gatehouse of Micklegate Bar, flung open peacefully to Robert Aske’s Pilgrims in October 1536."
+        },
+        {
+          "id": "b3",
+          "label": "3. Faith, Abbeys & Tudor Revenge",
+          "startSec": 21.1,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Northerners wore Five Wounds badges to save their monasteries and tax relief—until Henry the Eighth broke his pardon and hanged rebel leaders here."
+        }
+      ]
+    },
+    "aqapp_l06_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Look out over these rolling green ridges around Naseby’s stone obelisk: how did disputes over religion, money, and prerogative end in Parliament’s New Model Army shattering a King?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_6_banner"
+      ],
+      "matchImageSubstrings": [
+        "l06_banner_naseby_army.jpg"
+      ],
+      "title": "Naseby Battlefield Monument (June 1645)",
+      "eyebrow": "LESSON SCENE SETTER • ENGLISH CIVIL WAR",
+      "image": "/images/aqa_power_people/l06_banner_naseby_army.jpg",
+      "audio": "/audio/source_tours/aqapp_l06_banner.mp3",
+      "credit": "Stone obelisk monument marking the 1645 Battle of Naseby overlooking Northamptonshire ridges (Public Domain).",
+      "durationSec": 37.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Weathered Stone Obelisk",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 44,
+          "originY": 44,
+          "subtitle": "A weathered grey stone obelisk stands inside simple timber rails atop quiet pastureland—marking the ridge where English history pivoted in June 1645."
+        },
+        {
+          "id": "b2",
+          "label": "2. Open Ridges Behind the Fence",
+          "startSec": 11.5,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 52,
+          "subtitle": "Cast your eyes out to those smooth Northamptonshire fields. Across that horizon charged Oliver Cromwell’s disciplined cavalry against King Charles’s outnumbered royalist foot."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why the Crown Lost Naseby",
+          "startSec": 23.5,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Years of Ship Money rows and Laudian church anger had pushed MPs to forge a paid professional army that left Charles without a fighting force."
+        }
+      ]
+    },
+    "aqapp_l07_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Look at Westminster Hall on the left, the coaches crossing the cobbles, and the medieval clock tower opposite: what changed inside these doors just two years after Hollar etched this scene?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_7_banner"
+      ],
+      "matchImageSubstrings": [
+        "l07_banner_westminster_1647.jpg"
+      ],
+      "title": "Westminster Hall & New Palace Yard (Wenceslaus Hollar, 1647)",
+      "eyebrow": "LESSON SCENE SETTER • TRIAL & COMMONWEALTH",
+      "image": "/images/aqa_power_people/l07_banner_westminster_1647.jpg",
+      "audio": "/audio/source_tours/aqapp_l07_banner.mp3",
+      "credit": "Wenceslaus Hollar, Sala Regalis cum Curia West-monasterii (Westminster Hall), etching, 1647 (Public Domain).",
+      "durationSec": 37.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Gothic Gable on the Left",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 20,
+          "originY": 56,
+          "subtitle": "Study the tall arched doorway on the left. Inside that ancient hall in January 1649, elected judges tried an anointed English King for treason."
+        },
+        {
+          "id": "b2",
+          "label": "2. Coaches, Stalls & Bystanders",
+          "startSec": 13.3,
+          "scale": 2,
+          "originX": 32,
+          "originY": 84,
+          "subtitle": "Along the wide yard wait wooden market stalls and noble carriages—recorded in 1647 while Levellers demanded equal male votes at Putney."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Monarchy to Republic",
+          "startSec": 24.9,
+          "scale": 1.65,
+          "originX": 76,
+          "originY": 44,
+          "subtitle": "Notice the fountain conduit and square clock tower standing opposite. Within months of Charles’s execution, Oliver Cromwell ruled Britain without a monarch."
+        }
+      ]
+    },
+    "aqapp_l08_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Count the Royal Navy frigates circling Boston and trace those scarlet files marching up Long Wharf: how did taxing tea and paper turn loyal colonists into revolutionaries?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_8_banner"
+      ],
+      "matchImageSubstrings": [
+        "l08_banner_boston_landing_1768.jpg"
+      ],
+      "title": "British Troops Landing at Boston Wharf (Paul Revere, 1768)",
+      "eyebrow": "LESSON SCENE SETTER • NO TAXATION WITHOUT REPRESENTATION",
+      "image": "/images/aqa_power_people/l08_banner_boston_landing_1768.jpg",
+      "audio": "/audio/source_tours/aqapp_l08_banner.mp3",
+      "credit": "Paul Revere, A View of Part of the Town of Boston and Brittish Ships of War Landing Their Troops 1768, engraved 1770 (Library of Congress / Public Domain).",
+      "durationSec": 36.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Redcoats Marching Up Long Wharf",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 54,
+          "subtitle": "Rowboats pack Boston’s harbour as red-coated British soldiers march in tight columns up Long Wharf with fixed bayonets, drums beating, and sixteen rounds each."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eight Men-of-War in the Bay",
+          "startSec": 12,
+          "scale": 1.9,
+          "originX": 62,
+          "originY": 78,
+          "subtitle": "Check the water around the wooden pier: eight numbered British warships anchor with loaded cannon trained toward ordinary New England homes and church steeples."
+        },
+        {
+          "id": "b3",
+          "label": "3. Printmaker Turned Patriot",
+          "startSec": 24,
+          "scale": 1.65,
+          "originX": 84,
+          "originY": 76,
+          "subtitle": "Silversmith Paul Revere sold this dramatic engraving to prove George the Third ruled by military force rather than consent—fuelling America’s break from Westminster."
+        }
+      ]
+    },
+    "aqapp_l09_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Look out across Westminster’s golden towers overlooking the Thames: why did Britain’s ruling landowners finally pass the 1832 Reform Act instead of risking French-style revolution?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_9_banner"
+      ],
+      "matchImageSubstrings": [
+        "l09_banner_house_of_commons_1833.jpg"
+      ],
+      "title": "Palace of Westminster & the Road to 1832",
+      "eyebrow": "LESSON SCENE SETTER • THE GREAT REFORM ACT",
+      "image": "/images/aqa_power_people/l09_banner_house_of_commons_1833.jpg",
+      "audio": "/audio/source_tours/aqapp_l09_banner.mp3",
+      "credit": "Aerial view of the Palace of Westminster and Elizabeth Tower above central London (Wikimedia Commons / CC BY-SA 4.0).",
+      "durationSec": 36.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Seat of Unreformed Power",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 55,
+          "originY": 44,
+          "subtitle": "Before this nineteenth-century Gothic palace rose along the Thames, Britain’s House of Commons sat inside old chambers skewed toward tiny rural estates."
+        },
+        {
+          "id": "b2",
+          "label": "2. Industrial Cities Locked Out",
+          "startSec": 12.8,
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 48,
+          "subtitle": "Booming factory cities like Birmingham and Manchester sent zero MPs to Westminster, while depopulated ‘rotten boroughs’ still bought two seats each."
+        },
+        {
+          "id": "b3",
+          "label": "3. Concession to Prevent Revolution",
+          "startSec": 25,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Fearing Bristol-style riots after Peterloo, Whigs passed the 1832 Reform Act—widening middle-class property votes while shutting working people out."
+        }
+      ]
+    },
+    "aqapp_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Look closely at the backwards ‘2’ flag on the left and the sea of top hats and workers’ caps: why did Chartism fail in 1848 yet win almost every demand later?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_10_banner"
+      ],
+      "matchImageSubstrings": [
+        "l10_banner_kennington_common_1848.jpg"
+      ],
+      "title": "Chartist Meeting on Kennington Common (10 April 1848)",
+      "eyebrow": "LESSON SCENE SETTER • THE PEOPLE’S CHARTER",
+      "image": "/images/aqa_power_people/l10_banner_kennington_common_1848.jpg",
+      "audio": "/audio/source_tours/aqapp_l10_banner.mp3",
+      "credit": "William Edward Kilburn, Daguerreotype of the Chartist Meeting on Kennington Common, 10 April 1848 (Royal Collection Trust / Public Domain).",
+      "durationSec": 32.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Backwards White Flag",
+          "startSec": 0,
+          "scale": 2.2,
+          "originX": 23,
+          "originY": 48,
+          "subtitle": "Spot that small white carriage flag on the left stamped with a backwards ‘2’—reversed naturally inside one of Britain’s very first outdoor camera plates."
+        },
+        {
+          "id": "b2",
+          "label": "2. Calm Ranks Under Chimney Smoke",
+          "startSec": 11.4,
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Look past the South London factory smokestack across thousands in top hats and flat caps listening calmly around the central wooden speaker platform."
+        },
+        {
+          "id": "b3",
+          "label": "3. Blueprint for Modern Democracy",
+          "startSec": 22.3,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Parliament mocked their third massive petition in 1848—yet five of the People’s Charter’s six democratic demands eventually entered British statute law."
+        }
+      ]
+    },
+    "aqapp_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Look at eighty-year-old Thomas Clarkson standing to speak, Henry Beckford seated front-centre, and women relegated to the edges: what made nineteenth-century campaigning movements so effective yet incomplete?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_11_banner"
+      ],
+      "matchImageSubstrings": [
+        "l11_banner_antislavery_1840.jpg"
+      ],
+      "title": "World Anti-Slavery Convention (Haydon, 1841)",
+      "eyebrow": "LESSON SCENE SETTER • ABOLITION & MORAL CAMPAIGNING",
+      "image": "/images/aqa_power_people/l11_banner_antislavery_1840.jpg",
+      "audio": "/audio/source_tours/aqapp_l11_banner.mp3",
+      "credit": "Benjamin Robert Haydon, The Anti-Slavery Society Convention, 1840, painted 1841 (National Portrait Gallery NPG 599 / Public Domain).",
+      "durationSec": 38.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Old Thomas Clarkson’s Gesture",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 32,
+          "originY": 36,
+          "subtitle": "Standing under tall classical pillars raises eighty-year-old Thomas Clarkson, addressing abolitionists after fifty years of collecting slave-ship shackles, petitions, and boycotts."
+        },
+        {
+          "id": "b2",
+          "label": "2. Formerly Enslaved Jamaican Delegate",
+          "startSec": 12,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 55,
+          "subtitle": "Drop directly below to front-centre: painter Benjamin Haydon placed formerly enslaved Jamaican deacon Henry Beckford right at the meeting’s visual heart."
+        },
+        {
+          "id": "b3",
+          "label": "3. Women Pushed to the Margins",
+          "startSec": 23.9,
+          "scale": 1.65,
+          "originX": 15,
+          "originY": 40,
+          "subtitle": "Yet look over on the left margin where women delegates sit without votes—sparking outrage that soon launched Britain and America’s organised women’s rights campaigns."
+        }
+      ]
+    },
+    "aqapp_l12_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Look at this solid wall of bowler hats and flat caps packing the dockyard street beneath company signs: how did unskilled Matchgirls and Dockers win union recognition where earlier craftsmen dominated?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_12_banner"
+      ],
+      "matchImageSubstrings": [
+        "l12_banner_london_dock_strike_1889.jpg"
+      ],
+      "title": "London Dock Strike Rally (August 1889)",
+      "eyebrow": "LESSON SCENE SETTER • NEW UNIONISM, 1889",
+      "image": "/images/aqa_power_people/l12_banner_london_dock_strike_1889.jpg",
+      "audio": "/audio/source_tours/aqapp_l12_banner.mp3",
+      "credit": "London dockers gathered outside Paton & Son and Customs offices during the 1889 Great Dock Strike (Public Domain).",
+      "durationSec": 33.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Packing the Dockyard Gates",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 72,
+          "subtitle": "Shoulder to shoulder across every inch of pavement pack thousands of East London casual dockers, transforming low-paid daily labourers into an unbreakable crowd."
+        },
+        {
+          "id": "b2",
+          "label": "2. Beneath the Contractors’ Signs",
+          "startSec": 11.1,
+          "scale": 2.05,
+          "originX": 43,
+          "originY": 22,
+          "subtitle": "Look up at the painted sign reading Jas. Paton & Son, Contractors & Stevedores above the dark Customs doorway—normally employers held total power."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning the ‘Docker’s Tanner’",
+          "startSec": 22.2,
+          "scale": 1.65,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Backed by public sympathy and Australian strike funds, leaders Ben Tillett and John Burns won sixpence an hour—proving mass New Unionism worked."
+        }
+      ]
+    },
+    "aqapp_l13_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "Look at the woman painting letters on the floor, seamstresses on right and left, and the ‘Deeds Not Words’ pennant overhead: why did Votes for Women require both spectacle and militancy?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_13_banner"
+      ],
+      "matchImageSubstrings": [
+        "l13_banner_wspu_banners_1910.jpg"
+      ],
+      "title": "Inside the Suffragette Banner Studio (c. 1910)",
+      "eyebrow": "LESSON SCENE SETTER • VOTES FOR WOMEN, 1897–1928",
+      "image": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
+      "audio": "/audio/source_tours/aqapp_l13_banner.mp3",
+      "credit": "Artists and needlewomen preparing WSPU suffrage banners, c. 1910 (Museum of London / Public Domain).",
+      "durationSec": 40.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. ‘Deeds Not Words’ Pennant",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 63,
+          "originY": 40,
+          "subtitle": "Read the crisp pointed pennant hanging right near centre: Deeds Not Words—the unmistakable motto of Emmeline Pankhurst’s militant Women’s Social and Political Union."
+        },
+        {
+          "id": "b2",
+          "label": "2. Floor Painters & Seamstresses",
+          "startSec": 13.8,
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 80,
+          "subtitle": "Down on the bare floorboards kneels an artist painting giant banner slogans beside rows of volunteers stitching purple, white, and green standards."
+        },
+        {
+          "id": "b3",
+          "label": "3. Suffragists Plus Suffragettes",
+          "startSec": 27.1,
+          "scale": 1.65,
+          "originX": 38,
+          "originY": 48,
+          "subtitle": "Trained artists gave the movement unforgettable headlines—combining WSPU militancy, peaceful NUWSS lobbying, and wartime service to clinch equal votes by 1928."
+        }
+      ]
+    },
+    "aqapp_l14_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "watchQuestion": "Look at how vast these brown assembly-hall roofs stretch across East London: how could just 187 female sewing machinists bring Britain’s biggest car giant to a standstill in 1968?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_14_banner"
+      ],
+      "matchImageSubstrings": [
+        "l14_banner_ford_dagenham_works.jpg"
+      ],
+      "title": "Ford Dagenham Assembly Plant Beside the Thames",
+      "eyebrow": "LESSON SCENE SETTER • EQUAL PAY FOR WOMEN, 1968",
+      "image": "/images/aqa_power_people/l14_banner_ford_dagenham_works.jpg",
+      "audio": "/audio/source_tours/aqapp_l14_banner.mp3",
+      "credit": "Aerial view of the Ford Dagenham industrial estate and Thames river jetty (Wikimedia Commons / CC BY-SA 3.0).",
+      "durationSec": 33.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sprawling Assembly Roofs",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 42,
+          "originY": 40,
+          "subtitle": "Row after row of huge brown factory roofs spread along the Thames bank—the powerhouse of Britain’s post-war motor industry at Dagenham."
+        },
+        {
+          "id": "b2",
+          "label": "2. Car Carrier at the Jetty",
+          "startSec": 10.2,
+          "scale": 1.95,
+          "originX": 31,
+          "originY": 74,
+          "subtitle": "Look down at the river wharf where export ships loaded new Cortinas and Escorts—every seat sewn inside a single female-staffed trim workshop."
+        },
+        {
+          "id": "b3",
+          "label": "3. Forcing the 1970 Equal Pay Act",
+          "startSec": 20.9,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When 187 women walked out over skilled-grade pay discrimination in June 1968, halted production won Barbara Castle’s support and Britain’s 1970 Equal Pay Act."
+        }
+      ]
+    },
+    "aqapp_l14_src_d": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:35)",
+      "matchSourceIds": [
+        "aqa_pp_l14_source_d"
+      ],
+      "matchImageSubstrings": [
+        "l14_s3_greenham_common_1982.jpg"
+      ],
+      "title": "‘Embrace the Base’ Peace Chain at RAF Greenham Common (Dec 1982)",
+      "eyebrow": "GUIDED SOURCE TOUR • COLD WAR PROTEST, 1982",
+      "image": "/images/aqa_power_people/l14_s3_greenham_common_1982.jpg",
+      "audio": "/audio/source_tours/aqapp_l14_src_d.mp3",
+      "credit": "Women protestors along the RAF Greenham Common perimeter fence, 12 December 1982 (Wikimedia Commons / CC BY-SA 2.0).",
+      "durationSec": 35.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wire Fence & Winter Mud",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 84,
+          "originY": 32,
+          "subtitle": "Scan up that tall angled barbed-wire perimeter fence cutting across rainy Berkshire woodland where American nuclear cruise missiles were due to arrive."
+        },
+        {
+          "id": "b2",
+          "label": "2. Thirty Thousand Holding Hands",
+          "startSec": 12.3,
+          "scale": 1.95,
+          "originX": 70,
+          "originY": 56,
+          "subtitle": "In woolly hats and winter anoraks, thirty thousand women linked arms all nine miles around the airfield on 12 December 1982."
+        },
+        {
+          "id": "b3",
+          "label": "3. Campfire Persistence Over Nineteen Years",
+          "startSec": 24.1,
+          "scale": 1.65,
+          "originX": 35,
+          "originY": 44,
+          "subtitle": "Woodsmoke drifts above muddy tracks—symbolising non-violent women-led camps that kept anti-nuclear protest alive until missiles left Greenham years later."
+        }
+      ]
+    },
+    "aqapp_l15_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Look at three military armoured cars rolling past government stone facades while a lone constable watches: why did Baldwin’s government treat the 1926 General Strike like a war?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_15_banner"
+      ],
+      "matchImageSubstrings": [
+        "l15_banner_general_strike_1926.jpg"
+      ],
+      "title": "Peerless Armoured Cars in Whitehall (May 1926 General Strike)",
+      "eyebrow": "LESSON SCENE SETTER • WORKERS VERSUS THE STATE, 1926",
+      "image": "/images/aqa_power_people/l15_banner_general_strike_1926.jpg",
+      "audio": "/audio/source_tours/aqapp_l15_banner.mp3",
+      "credit": "British Army Peerless armoured cars patrolling Whitehall during the May 1926 General Strike (Public Domain).",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steel Turrets Down Whitehall",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 38,
+          "originY": 56,
+          "subtitle": "A dark British Army Peerless armoured car rolls past classical Whitehall buildings with twin steel turrets open and solid tyres pounding empty streets."
+        },
+        {
+          "id": "b2",
+          "label": "2. Troops Escorting Convoys",
+          "startSec": 12.5,
+          "scale": 2,
+          "originX": 88,
+          "originY": 56,
+          "subtitle": "Behind it follow two more armoured vehicles on standby in May 1926, guarding food lorries manned by university students and middle-class volunteers."
+        },
+        {
+          "id": "b3",
+          "label": "3. State Power & Nine Days",
+          "startSec": 24.4,
+          "scale": 1.65,
+          "originX": 42,
+          "originY": 24,
+          "subtitle": "BBC broadcasts and emergency powers painted TUC solidarity for miners as an attack on democracy—forcing union leaders to surrender after nine days."
+        }
+      ]
+    },
+    "aqapp_l15_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Tour (0:37)",
+      "matchSourceIds": [
+        "aqa_pp_l15_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l15_s4_lms_1926_medallion.jpg"
+      ],
+      "title": "LMS Railway Strike-Breaker’s Bronze Medallion (May 1926)",
+      "eyebrow": "GUIDED SOURCE TOUR • ARTEFACT PROPAGANDA, 1926",
+      "image": "/images/aqa_power_people/l15_s4_lms_1926_medallion.jpg",
+      "audio": "/audio/source_tours/aqapp_l15_src_a.mp3",
+      "credit": "Bronze medallion awarded by the London, Midland and Scottish Railway to volunteers during May 1926 (Wikimedia Commons / Public Domain).",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. ‘For Service in National Emergency’",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 48,
+          "subtitle": "Read the raised bronze lettering stamped down the left edge: For Service in National Emergency, May 1926—zero mention of wages, coal, or strikes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Helmeted Britannia & Emblems",
+          "startSec": 13,
+          "scale": 2,
+          "originX": 64,
+          "originY": 44,
+          "subtitle": "Resting beside a round shield sits helmeted Britannia offering an olive branch beneath English rose, Scottish thistle, and maritime crest symbols."
+        },
+        {
+          "id": "b3",
+          "label": "3. Framing Strikers as the Enemy",
+          "startSec": 24.9,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Rewarding middle-class strike-breakers with war-style medals turned an industrial pay dispute into patriotic national duty, deepening bitter class divides for decades."
+        }
+      ]
+    },
+    "aqapp_l16_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "watchQuestion": "Look across this open South London square named after the 1948 Windrush generation: how did community resistance and 1981’s Brixton uprising push Britain toward stronger race equality laws?",
+      "matchSourceIds": [
+        "aqa_power_people_lesson_16_banner"
+      ],
+      "matchImageSubstrings": [
+        "l16_banner_windrush_brixton.jpg"
+      ],
+      "title": "Windrush Square, Brixton: Civic Space & Postwar Britain",
+      "eyebrow": "LESSON SCENE SETTER • MULTI-RACIAL BRITAIN, 1948–PRESENT",
+      "image": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
+      "audio": "/audio/source_tours/aqapp_l16_banner.mp3",
+      "credit": "Windrush Square and Tate Central Free Public Library in Brixton, South London (Wikimedia Commons / CC BY-SA 4.0).",
+      "durationSec": 36.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tate Central Free Library",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 36,
+          "subtitle": "Red brick and pale stone frame Brixton’s Victorian library overlooking Windrush Square—heart of London’s post-war Caribbean community since the late 1940s."
+        },
+        {
+          "id": "b2",
+          "label": "2. From Tilbury to Everyday Life",
+          "startSec": 11,
+          "scale": 1.95,
+          "originX": 26,
+          "originY": 62,
+          "subtitle": "Look left past the Ritzy cinema where generations socialised, even while Black Britons faced racist housing bars, workplace colour bars, and heavy street policing."
+        },
+        {
+          "id": "b3",
+          "label": "3. 1981 Uprising & Scarman Reform",
+          "startSec": 23.6,
+          "scale": 1.65,
+          "originX": 58,
+          "originY": 78,
+          "subtitle": "Today’s public memorial square recalls both the 1948 Windrush pioneers and how the 1981 Brixton crisis forced Lord Scarman to overhaul policing rules."
+        }
+      ]
     }
   }
 }

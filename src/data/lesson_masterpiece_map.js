@@ -44,6 +44,12 @@ export const UNIT_SHORT_LABELS = {
   age_of_revolutions: 'KS3 Revolutions & Suffrage',
   ks2_ancient_egypt: 'KS2 Ancient Egypt',
   ks2_romans: 'KS2 Romans in Britain',
+  medieval_world_connected: 'KS3 Medieval World',
+  interwar_ww2: 'KS3 Interwar & WWII',
+  us_civil_rights: 'KS3 US Civil Rights',
+  usa: 'Edexcel USA Civil Rights',
+  aqa_conflict_asia: 'AQA Conflict in Asia',
+  ks2_ww2: 'KS2 World War II',
 };
 
 export const LESSON_MASTERPIECE_MAP = {
@@ -341,12 +347,26 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   aqa_power_people: {
-    lesson_11: {
-      id: 'gillray_anti_saccharrites_1792',
-      kind: 'cartoon',
-      shortTitle: 'Anti-Saccharrites (1792)',
-      duration: '1:35',
+    lesson_10: {
+      id: 'kilburn_kennington_chartists_1848',
+      kind: 'artefact',
+      shortTitle: 'Kennington Common (1848)',
+      duration: '1:48',
     },
+    lesson_11: [
+      {
+        id: 'gillray_anti_saccharrites_1792',
+        kind: 'cartoon',
+        shortTitle: 'Anti-Saccharrites (1792)',
+        duration: '1:35',
+      },
+      {
+        id: 'haydon_antislavery_1840',
+        kind: 'painting',
+        shortTitle: 'Anti-Slavery Convention (1840)',
+        duration: '1:57',
+      },
+    ],
     lesson_13: {
       id: 'wallis_mills_suffragette_jiujitsu_1910',
       kind: 'cartoon',
@@ -545,16 +565,30 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'The Death of Marat',
       duration: '2:13',
     },
-    l3_napoleon_bonaparte: {
-      id: 'goya_third_of_may',
-      shortTitle: 'The Third of May 1808',
-      duration: '2:13',
-    },
-    l4_revolution_abroad_reform_home: {
-      id: 'delacroix_liberty_leading_people',
-      shortTitle: 'Liberty Leading the People',
-      duration: '2:19',
-    },
+    l3_napoleon_bonaparte: [
+      {
+        id: 'goya_third_of_may',
+        shortTitle: 'The Third of May 1808',
+        duration: '2:13',
+      },
+      {
+        id: 'david_napoleon_alps_1801',
+        shortTitle: 'Napoleon Crossing the Alps',
+        duration: '1:48',
+      },
+    ],
+    l4_revolution_abroad_reform_home: [
+      {
+        id: 'delacroix_liberty_leading_people',
+        shortTitle: 'Liberty Leading the People',
+        duration: '2:19',
+      },
+      {
+        id: 'kilburn_kennington_chartists_1848',
+        shortTitle: 'Kennington Common (1848)',
+        duration: '1:48',
+      },
+    ],
     l6_militancy_martyrdom_backlash: {
       id: 'wallis_mills_suffragette_jiujitsu_1910',
       kind: 'cartoon',
@@ -576,6 +610,53 @@ export const LESSON_MASTERPIECE_MAP = {
       kind: 'artefact',
       shortTitle: 'Vindolanda Tablet 291',
       duration: '1:28',
+    },
+  },
+  medieval_world_connected: {
+    l5_mansa_musa_mali_timbuktu: {
+      id: 'catalan_atlas_mansa_musa_1375',
+      shortTitle: 'Mansa Musa (Catalan Atlas)',
+      duration: '1:50',
+    },
+  },
+  interwar_ww2: {
+    l3_1940_survival_and_blitz: {
+      id: 'waaf_operations_room_duxford_1940',
+      kind: 'artefact',
+      shortTitle: 'WAAF Duxford Ops Room',
+      duration: '1:40',
+    },
+  },
+  ks2_ww2: {
+    lesson_6: {
+      id: 'waaf_operations_room_duxford_1940',
+      kind: 'artefact',
+      shortTitle: 'WAAF Duxford Ops Room',
+      duration: '1:40',
+    },
+  },
+  us_civil_rights: {
+    l1_jim_crow_brown_till: {
+      id: 'wolcott_belzoni_jim_crow_cinema_1939',
+      kind: 'artefact',
+      shortTitle: 'Belzoni Jim Crow Cinema',
+      duration: '1:44',
+    },
+  },
+  usa: {
+    lesson_1_1: {
+      id: 'wolcott_belzoni_jim_crow_cinema_1939',
+      kind: 'artefact',
+      shortTitle: 'Belzoni Jim Crow Cinema',
+      duration: '1:44',
+    },
+  },
+  aqa_conflict_asia: {
+    lesson_10: {
+      id: 'pentagon_flower_power_1967',
+      kind: 'artefact',
+      shortTitle: 'Pentagon Flower Protest (1967)',
+      duration: '1:53',
     },
   },
 };
@@ -910,6 +991,20 @@ export const MASTERPIECE_IMAGE_INDEX = {
     id: 'vindolanda_tablet_291',
     shortTitle: 'Vindolanda Tablet 291',
     duration: '1:28',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  l03_src_g_waaf_plotting_room_1940: {
+    id: 'waaf_operations_room_duxford_1940',
+    shortTitle: 'WAAF Duxford Ops Room',
+    duration: '1:40',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  l04_src_d_kennington_1848: {
+    id: 'kilburn_kennington_chartists_1848',
+    shortTitle: 'Kennington Common (1848)',
+    duration: '1:48',
     kind: 'artefact',
     ks2Safe: true,
   },
