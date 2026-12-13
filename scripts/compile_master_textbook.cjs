@@ -575,7 +575,7 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
         cleanPrologue
           ? `
       <div class="lesson-prologue">
-        <span class="prologue-kicker">SETTING THE SCENE</span>
+        <span class="prologue-kicker">THE BIG PICTURE</span>
         <p class="prologue-txt">${esc(cleanPrologue)}</p>
       </div>`
           : ''
@@ -693,7 +693,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
         cleanPrologue
           ? `
       <div class="lesson-prologue">
-        <span class="prologue-kicker">SETTING THE SCENE</span>
+        <span class="prologue-kicker">THE BIG PICTURE</span>
         <p class="prologue-txt">${esc(cleanPrologue)}</p>
       </div>`
           : ''
@@ -1835,57 +1835,57 @@ async function buildUnitHtml(cfg) {
     }
 
     .eq-bar {
-      margin-top: 5px;
+      margin-top: 6px;
       background: var(--acc-tint);
       border: 1px solid var(--acc-soft);
-      border-left: 3.5px solid var(--acc);
+      border-left: 4px solid var(--acc);
       border-radius: 4px;
-      padding: 3.5px 8px;
+      padding: 5.5px 10px;
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 9px;
     }
     .eq-pill {
       background: var(--acc);
       color: #ffffff;
-      font-size: 6.3pt;
+      font-size: 7.0pt;
       font-weight: 900;
       letter-spacing: 0.07em;
-      padding: 1.5px 6px;
+      padding: 2.5px 7px;
       border-radius: 3px;
       white-space: nowrap;
     }
     .eq-txt {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
-      font-weight: 700;
-      font-size: 9.0pt;
+      font-weight: 800;
+      font-size: 11.4pt;
       color: var(--navy);
-      line-height: 1.25;
+      line-height: 1.24;
     }
     .lesson-prologue {
       margin-top: 5px;
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-left: 3px solid var(--navy);
-      border-radius: 4px;
-      padding: 4.5px 9px;
+      padding: 4px 2px 5px 9px;
+      border-left: 2.5px solid #000000;
+      border-bottom: 1px solid #cbd5e1;
+      background: transparent;
     }
     .prologue-kicker {
-      display: block;
-      font-size: 6.0pt;
+      display: inline;
+      font-size: 6.4pt;
       font-weight: 900;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--acc);
-      margin-bottom: 1.5px;
+      color: #000000;
+      margin-right: 6px;
     }
     .prologue-txt {
+      display: inline;
       font-family: 'Lora', Georgia, serif;
       font-style: italic;
-      font-size: 9.4pt;
+      font-size: 9.3pt;
       line-height: 1.34;
-      color: #1e293b;
+      color: #000000;
       margin: 0;
     }
 

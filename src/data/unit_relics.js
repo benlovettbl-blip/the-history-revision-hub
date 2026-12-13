@@ -477,7 +477,7 @@ export const UNIT_RELIC_COLLECTIONS = {
       },
       claimB: {
         label: 'Claim B · Merchants, Craftspeople & Everyday Workers',
-        text: 'Ordinary people actually stitched Afro-Eurasia together—through market weights, caravan silver, blended port pottery, hand-woven cloth, and shell small change.',
+        text: 'Ordinary people actually stitched Afro-Eurasia together—through daily market exchanges, long-distance workshops, port craftsmanship, and local trade across oceans and deserts.',
       },
       synthesis:
         'Rival caliphs, khans, and royal embassies set taxes, mints, and roads from above. Yet surviving material objects prove global links rested just as heavily on bazaar inspectors weighing coins, ordinary potters blending Christian and Islamic styles at port, Bandiagara weavers, Sapi ivory guilds, and coastal women harvesting shells across oceans.',
@@ -740,7 +740,7 @@ export const UNIT_RELIC_COLLECTIONS = {
           { label: 'Scale', value: 'Packed into palm baskets as monsoon ship ballast before crossing the Sahara' },
         ],
         mysteryPrompt:
-          'Royal chronicles boast of kings scattering gold nuggets—yet everyday shoppers from Cairo and Kilwa to Timbuktu relied on tiny filed sea shells harvested mainly by coastal women across an entire ocean. What did this humble shell make possible that gold could not?',
+          'Royal chronicles boast of kings scattering gold nuggets—yet everyday shoppers from Cairo and Kilwa to Timbuktu relied on tiny natural tokens gathered mainly by coastal women across an entire ocean. What did this humble object make possible that gold could not?',
         hypotheses: [
           {
             id: 'a',
@@ -1539,7 +1539,7 @@ export const UNIT_RELIC_COLLECTIONS = {
           { label: 'Origin', value: 'Probably Bristol glassworks, 1820s' },
         ],
         mysteryPrompt:
-          'Crafted in a famous British slave-trading port yet designed for an ordinary family dining table—how did a blue glass sugar bowl turn everyday tea-drinking into a political protest against Caribbean slavery?',
+          'Crafted in a famous British slave-trading port yet designed for an ordinary family dining table—how did this cobalt-blue table vessel turn everyday tea-drinking into a political protest against Caribbean slavery?',
         hypotheses: [
           {
             id: 'a',
@@ -1576,81 +1576,316 @@ export const UNIT_RELIC_COLLECTIONS = {
 
   industrialisation_and_empire: {
     unitId: 'industrialisation_and_empire',
-    title: 'The Industrial Revolution',
+    title: 'The Unexpected Museum: Six Objects of Industrial Britain',
+    subtitle:
+      'Solve each everyday Georgian and Victorian artefact before checking the official records—then judge who truly built the “Workshop of the World”.',
     era: '1750–1872',
     keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Who Really Built Industrial Britain?',
+      prompt:
+        'Using the six physical objects across this unit rather than Parliament’s records alone, pair one object that supports each claim below—then write your own Curator’s Plaque.',
+      writtenRecordsTerm: 'parliamentary records',
+      claimA: {
+        label: 'Claim A · Ironmasters, Inventors & Westminster MPs',
+        text: 'Industrial Britain was shaped mainly from above—by wealthy employers, pioneering engineers, parish authorities, and parliamentary reformers who set the rules of the new age.',
+      },
+      claimB: {
+        label: 'Claim B · Mill Hands, Miners & Everyday Protesters',
+        text: 'Ordinary working people built and reshaped industrial Britain—through gruelling daily labour above and below ground, quiet endurance, and organised political protest.',
+      },
+      synthesis:
+        'Great inventors and MPs owned the furnaces and passed the statutes, yet physical objects show ordinary people drove industrial Britain every day: workers spent Wilkinson’s copper tokens, threw hardwood shuttles across deafening mills, hung Peterloo plaques to remember fallen neighbours, and descended dark pits with brass safety lamps to fuel every steam engine.',
+    },
     exhibits: [
       {
         id: 'ind_01',
         tier: 1,
-        name: 'James Watt’s Rotative Steam Engine Diagram',
-        date: '1782',
-        image: 'images/ks3_ind/ind_l1_b1_watt_rotative_diagram_1782.jpg',
-        archive: 'Birmingham Engineering Archive / Museums Victoria',
+        lessonIndex: 0,
+        name: 'John Wilkinson “Iron Master” Copper Halfpenny Token',
+        date: '1793',
+        lessonLink: 'Enquiry 1 · Steam, Coal & Iron',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/industrialisation_and_empire/museum_01_wilkinson_ironmaster_token_1793.jpg',
+        archive: 'Portable Antiquities Scheme (PAS FindID 659420, CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Struck copper coin (~29 mm wide) with profile portrait' },
+          { label: 'Front Text', value: '“IOHN WILKINSON IRON MASTER” around the rim' },
+          { label: 'Back Scene', value: 'Seated smith raising a hammer over an anvil (“HALFPENNY”)' },
+        ],
+        mysteryPrompt:
+          'Why on earth did a private ironworks boss stamp his own face onto copper halfpennies instead of waiting for King George III’s Royal Mint?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A royal coronation medal gifted to Portsmouth Dockyard admirals',
+            isMatch: false,
+            note: 'Notice “HALFPENNY” and the blacksmith striking an anvil—this was working small change, not a royal medal.',
+          },
+          {
+            id: 'b',
+            text: 'Private factory small change struck so ironmasters could pay hundreds of weekly wages when the Royal Mint ran short of copper coins',
+            isMatch: true,
+            note: 'Spot on — booming ironworks and mills needed vast piles of low-value coins for weekly wages, so industrialists like “Iron-Mad” John Wilkinson minted millions of their own copper tokens.',
+          },
+          {
+            id: 'c',
+            text: 'A counterfeit coin struck secretly by Luddite weavers in 1812',
+            isMatch: false,
+            note: 'This token bears Wilkinson’s full name and ironworks proudly in 1793—nearly twenty years before the Luddites.',
+          },
+        ],
         placard:
-          'This cross-section engineering drawing shows James Watt’s double-acting condensing steam engine fitted with a flywheel, centrifugal governor, and sun-and-planet gearing. By turning up-and-down piston strokes into smooth rotary motion, steam engines could power cotton mills, ironworks, and workshops anywhere coal could reach.',
+          'Struck in 1793 by Shropshire and Midlands ironmaster John “Iron-Mad” Wilkinson, this copper halfpenny shows his own profile on the front and a blacksmith hammering hot iron on the back. Because the Royal Mint stopped striking enough small copper coins during the late 1700s, factory owners minted private trade tokens so workers could buy bread and rent every Friday.',
+        revealHeading: 'What Patent Drawings Miss',
+        revealsWhatChroniclesMiss:
+          'Industrialisation changed everyday pocket money as well as furnaces—private ironmasters grew so powerful they briefly ran Britain’s small-change currency.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A single copper token shows Wilkinson paid wages in private coin, but cannot tell us whether shopkeepers accepted it at full value or how harsh his foundry hours were.',
         whyItMatters:
-          'Explains how rotary steam power freed British industry from remote fast-flowing rivers and triggered rapid urban factory growth.',
+          'Proves Britain’s iron revolution reshaped everyday cash and wage labour far beyond the blast furnace.',
       },
       {
         id: 'ind_02',
         tier: 2,
-        name: 'Philip James de Loutherbourg’s “Coalbrookdale by Night”',
-        date: '1801',
-        image: 'images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg',
-        archive: 'Science Museum, London',
+        lessonIndex: 1,
+        name: 'Pair of Metal-Tipped Wooden Weaving Shuttles',
+        date: '19th century',
+        lessonLink: 'Enquiry 2 · Factory Mills & Child Labour',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/industrialisation_and_empire/museum_02_bradford_flying_shuttles.jpg',
+        archive: 'Bradford Industrial Museum, West Yorkshire (CC BY 3.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Polished boat-shaped hardwood with pointed steel tips' },
+          { label: 'Inside Hollow', value: 'Spun dark yarn wound tightly onto a removable wooden pirn' },
+          { label: 'Origin', value: 'West Yorkshire textile mill collection' },
+        ],
+        mysteryPrompt:
+          'Why were wooden weaving shuttles fitted with heavy pointed metal noses—and what happened if one flew loose inside a crowded steam mill?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Boat-shaped wooden bobbins fired back and forth across steam powerlooms at high speed to weave cloth',
+            isMatch: true,
+            note: 'Spot on — powerlooms hammered heavy metal-tipped shuttles back and forth hundreds of times a minute; flying shuttles could blind or seriously injure nearby mill hands.',
+          },
+          {
+            id: 'b',
+            text: 'Miniature wooden model ships carved by Royal Navy apprentices at Portsmouth',
+            isMatch: false,
+            note: 'Look inside the hollow slot: each boat holds a tight bobbin of dark yarn feeding weft thread through a loom.',
+          },
+          {
+            id: 'c',
+            text: 'Wooden batons carried by factory inspectors under the 1833 Factory Act',
+            isMatch: false,
+            note: 'The four 1833 inspectors carried notebooks and legal warrants—these worn hardwood shuttles ran inside the weaving sheds themselves.',
+          },
+        ],
         placard:
-          'Painted in Shropshire’s Severn Gorge where Abraham Darby pioneered coke-fired iron smelting, de Loutherbourg’s dramatic canvas captures towering orange furnace flames lighting the night sky above horse-drawn carts and cast-iron cylinders strewn across the roadside.',
+          'Preserved at Bradford Industrial Museum, these boat-shaped hardwood shuttles hold dark spun yarn on central bobbins and end in pointed iron tips. Inside roaring Lancashire and Yorkshire weaving sheds, steam powerlooms slammed shuttles back and forth across warp threads at blinding speed—making cloth cheap while threatening weavers with flying-shuttle injuries and deafening noise.',
+        revealHeading: 'What Parliamentary Acts Miss',
+        revealsWhatChroniclesMiss:
+          'Statute books list age limits and hours, yet holding a heavy steel-tipped shuttle makes the real speed, noise, and physical danger of the weaving shed tangible.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving museum shuttle cannot tell us the age of the weaver who threaded it or whether their mill obeyed the 1833 Factory Act.',
         whyItMatters:
-          'Captures contemporaries’ awe and alarm as coal and iron transformed Britain’s rural landscape into the world’s first industrial economy.',
+          'Connects the speed of Britain’s textile boom directly to the daily risks faced by mill hands and child piecers.',
       },
       {
         id: 'ind_03',
         tier: 3,
-        name: '“Hunt and Liberty” Peterloo Commemorative Beaker',
-        date: '1819',
-        image: 'images/ks3_ind/ind_l4_cameo_henry_hunt_cup_1819.jpg',
-        archive: 'British Museum, London',
+        lessonIndex: 2,
+        name: 'Clerkenwell Parish “Indian Cholera” Warning Broadsheet',
+        date: '1 November 1831',
+        lessonLink: 'Enquiry 3 · Boomtowns, Cholera & Sewers',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/industrialisation_and_empire/museum_03_cholera_warning_handbill_1831.jpg',
+        archive: 'Wellcome Collection, London (L0000611, CC BY 4.0)',
+        mysteryClues: [
+          { label: 'Date & Place', value: 'Printed 1 November 1831 for Clerkenwell Parish, London' },
+          { label: 'Symptoms Listed', value: '“Change of colour to a leaden blue, purple, black or brown”' },
+          { label: 'Remedies Printed', value: 'Hot blankets, mustard poultices, brandy, and drops of laudanum' },
+        ],
+        mysteryPrompt:
+          'Look closely at the remedies recommended by London’s Board of Health in November 1831—hot blankets, mustard, and brandy. What vital cause of cholera is completely missing from this poster?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Clean boiled drinking water and covered sewers—because in 1831 doctors still blamed cold air and bad smells rather than waterborne germs',
+            isMatch: true,
+            note: 'Spot on — printed days after cholera reached Sunderland in October 1831, this notice warns of “leaden blue” skin and suggests brandy and hot flannels, saying nothing about sewage-tainted water pumps.',
+          },
+          {
+            id: 'b',
+            text: 'Antibiotic injections invented by Joseph Bazalgette in 1858',
+            isMatch: false,
+            note: 'Bazalgette was London’s civil sewer engineer, not a drug maker—and antibiotics were not discovered until the 20th century.',
+          },
+          {
+            id: 'c',
+            text: 'A warning to close all northern cotton mills during winter',
+            isMatch: false,
+            note: 'This handbill was posted by Clerkenwell churchwardens in London specifically to warn residents about “the alarming approach of the Indian Cholera”.',
+          },
+        ],
         placard:
-          'Rimmed in pink lustreware and printed with a portrait of radical speaker Henry “Orator” Hunt above the slogan “HUNT AND LIBERTY”, Staffordshire beakers like this were bought by working-class families in solidarity after cavalry charged peaceful parliamentary-reform crowds at St Peter’s Field, Manchester, in August 1819.',
+          'Issued by churchwardens Thomas Key and George Tindall in Clerkenwell, London, on 1 November 1831—just days after cholera docked at Sunderland—this printed handbill begged households to keep the sheet on their walls. It accurately described victims turning “leaden blue”, yet could offer only hot blankets, mustard plasters, brandy, and laudanum while ignoring the poisoned street pumps outside.',
+        revealHeading: 'What Sewer Maps Miss',
+        revealsWhatChroniclesMiss:
+          'Captures the sheer terror and medical helplessness of ordinary London parishes twenty-seven years before Parliament finally funded Bazalgette’s sewers.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A clean printed broadsheet shows what parish officials advised, not whether poor cellar tenants could read it or afford brandy and hot flannels.',
         whyItMatters:
-          'Reveals how ordinary men and women expressed political defiance and kept the memory of Peterloo alive in everyday homewares.',
+          'Proves why the 1831 “Blue Terror” terrified rich and poor parishes alike long before anyone understood waterborne germs.',
       },
       {
         id: 'ind_04',
         tier: 4,
-        name: 'Thomas Allom’s “Powerloom Weaving in a Cotton Mill”',
-        date: '1835',
-        image: 'images/ks3_ind/ind_l2_s0_allom_powerloom_weaving_1835.jpg',
-        archive: 'British Museum / Science Museum, London',
+        lessonIndex: 3,
+        name: '“Manchester Massacre” Commemorative Earthenware Wall Plaque',
+        date: '1819',
+        lessonLink: 'Enquiry 4 · Luddites, Peterloo, Swing & Tolpuddle',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/industrialisation_and_empire/museum_04_peterloo_earthenware_plaque_1819.jpg',
+        archive: 'British Museum / Regional Museum Collection (CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Round glazed cream pottery plaque with black rim & two hanging holes' },
+          { label: 'Top Title', value: 'Purple transfer print reading “MANCHESTER MASSACRE”' },
+          { label: 'Scene', value: 'Mounted trooper riding over fallen women and a fallen “JUSTICE” banner' },
+        ],
+        mysteryPrompt:
+          'Why did British potters print a scene of cavalry riding down fallen women onto a cheap hanging wall plaque meant for ordinary cottages?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'An official award presented to Manchester Yeomanry officers by Parliament',
+            isMatch: false,
+            note: 'Look at the top title “MANCHESTER MASSACRE” and the trampled “JUSTICE” banner—this plaque fiercely condemns the cavalry charge.',
+          },
+          {
+            id: 'b',
+            text: 'Everyday protest pottery bought by working families to remember Peterloo and defy the Tory Six Acts inside their own homes',
+            isMatch: true,
+            note: 'Spot on — even after ministers taxed radical newspapers under the 1819 Six Acts, potters sold affordable commemorative plaques so families could hang defiance right on their kitchen wall.',
+          },
+          {
+            id: 'c',
+            text: 'A dinner plate made to celebrate Wellington’s 1815 victory at Waterloo',
+            isMatch: false,
+            note: 'The wording “MANCHESTER MASSACRE” and the fallen women prove this commemorates St Peter’s Field on 16 August 1819, not Waterloo.',
+          },
+        ],
         placard:
-          'Published in Edward Baines’s 1835 History of the Cotton Manufacture, this detailed engraving looks down a vast Lancashire weaving shed filled with iron powerlooms driven by overhead leather belts and line-shafts, tended almost entirely by women and young operatives under a male overlooker.',
+          'Punched with two suspension holes for hanging in a cottage parlour, this 1819 glazed earthenware plaque shows a mounted Manchester Yeomanry trooper trampling women and a fallen “JUSTICE” banner beneath the bold title “MANCHESTER MASSACRE”. After ministers passed the Six Acts to curb radical meetings and papers, household ceramics kept the memory of Peterloo alive.',
+        revealHeading: 'What Courtroom Records Miss',
+        revealsWhatChroniclesMiss:
+          'Magistrates tried to silence radical speech after 1819, yet cheap kitchen pottery proves outrage at Peterloo lived on inside ordinary British homes.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'We do not know which family hung this plaque or how many neighbours risked buying one in Lancashire towns watched by magistrates.',
         whyItMatters:
-          'Demonstrates how mechanised factory discipline replaced home handloom weaving and reshaped working-class family labour.',
+          'Shows how working-class memory and protest survived state repression through everyday household objects.',
       },
       {
         id: 'ind_05',
         tier: 5,
-        name: 'Daguerreotype of the Great Chartist Meeting, Kennington Common',
-        date: '10 April 1848',
-        image: 'images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg',
-        archive: 'Royal Collection Trust, Windsor Castle',
+        lessonIndex: 4,
+        name: 'Bronze Commemorative Medal for the 1832 Reform Act',
+        date: '1832',
+        lessonLink: 'Enquiry 5 · Rotten Boroughs, Chartism & Ballot',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/industrialisation_and_empire/museum_05_reform_bill_medal_1832_met.jpg',
+        archive: 'The Metropolitan Museum of Art, New York (CC0)',
+        mysteryClues: [
+          { label: 'Material & Artist', value: 'Cast bronze medal signed “B. WYON” (“2ND & 3RD WILLIAM IV”)' },
+          { label: 'Names Listed', value: 'Plaque listing Whig ministers “GREY · BROUGHAM · ALTHORP · RUSSELL”' },
+          { label: 'Scrolls at Feet', value: 'Britannia receives a “REFORM” scroll above “MAGNA CHARTA” & “BILL OF RIGHTS”' },
+        ],
+        mysteryPrompt:
+          'Look at the four names carved onto this gleaming 1832 medal—Grey, Brougham, Althorp, Russell—and the famous charters at Britannia’s feet. Whose voices and struggles are completely left off the bronze?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Working-class protesters, Bristol rioters, and the millions of labourers shut out by the £10 voting rule',
+            isMatch: true,
+            note: 'Spot on — this celebratory Whig medal credits noble ministers and King William IV alone, erasing street protest and the “Great Betrayal” that soon sparked Chartism.',
+          },
+          {
+            id: 'b',
+            text: 'Earl Grey and King William IV, who both opposed the Reform Bill',
+            isMatch: false,
+            note: 'Earl Grey’s name sits first on the plaque and King William IV’s portrait crowns the top of the medal.',
+          },
+          {
+            id: 'c',
+            text: 'William Lovett and the 1838 Chartists who designed this medal',
+            isMatch: false,
+            note: 'Struck in 1832 by Whig supporters, this medal celebrated the £10 Reform Act six years before Lovett wrote the People’s Charter.',
+          },
+        ],
         placard:
-          'Captured on a silvered copper plate by William Edward Kilburn on 10 April 1848, this pioneering photograph—notice the mirror-reversed number “2” on the crowd banner—records tens of thousands of working-class Chartists gathering beneath factory chimneys to back the Six Points of the People’s Charter.',
+          'Struck in bronze in 1832 by medallist Benjamin Wyon, this celebratory token links Earl Grey’s Great Reform Act directly to Magna Carta (1215) and the 1689 Bill of Rights. Yet by praising four aristocratic Whig ministers while ignoring Bristol’s riots, Francis Place’s bank run, and the £10 lockout of working men, it reveals exactly how Britain’s ruling elite wanted 1832 remembered.',
+        revealHeading: 'What Triumphal Medals Miss',
+        revealsWhatChroniclesMiss:
+          'Exposes the elite “top-down” version of 1832—explaining why angry working radicals called the Act the “Great Betrayal” and launched Chartism six years later.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A celebratory Whig bronze shows middle-class pride in 1832, not how excluded factory workers or women reacted to the new voting map.',
         whyItMatters:
-          'Preserves one of the earliest photographic records of mass British protest demanding universal male suffrage and democratic reform.',
+          'Gives physical proof for the Enquiry 5 debate: was 1832 a noble gift from above or a cautious compromise forced from below?',
       },
       {
         id: 'ind_06',
         tier: 6,
-        name: 'Pontefract Secret Ballot Box and Wax Seal Stamp',
-        date: '15 August 1872',
-        image: 'images/ks3_ind/ind_l5_s4_pontefract_secret_ballot_box_1872.jpg',
-        archive: 'Pontefract Museum (Wakefield Museums & Castles)',
+        lessonIndex: null,
+        isSynthesisExhibit: true,
+        name: 'Brass & Steel Coal Miner’s Safety Lamp',
+        date: '19th century',
+        lessonLink: 'Hidden History · The Unseen Workforce',
+        accreditationCue: 'Settle the Curator’s Debate below or finish a unit retrieval round',
+        image: 'images/industrialisation_and_empire/museum_06_brass_miners_safety_lamp.jpg',
+        archive: 'Auckland War Memorial Museum (AM 68587-5, CC BY 4.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Heavy riveted metal bonnet, thick glass cylinder & screw-on brass base' },
+          { label: 'Size & Form', value: '22 cm tall enclosed flame chamber with curved iron hanging hook' },
+          { label: 'Clue', value: 'Carried deep underground into dark tunnels filled with explosive gas' },
+        ],
+        mysteryPrompt:
+          'Why did workers descending hundreds of feet underground carry a heavy enclosed flame cage like this—and whose hidden labour kept every steam engine and iron furnace alive?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A railway guard’s signal lantern waved from express trains in 1872',
+            isMatch: false,
+            note: 'Railway lanterns had coloured glass lenses and side handles; this riveted bonnet and protective glass cylinder were built to stop naked flames igniting explosive coal gas.',
+          },
+          {
+            id: 'b',
+            text: 'An enclosed coal-pit safety lamp allowing miners, hauliers, and child trappers to dig deeper seams that powered every steam mill and iron forge',
+            isMatch: true,
+            note: 'Spot on — inspired by Humphry Davy’s 1815 safety lamp, enclosed pit lamps let colliery owners sink deeper, more dangerous coal shafts worked by unnamed men, women, and children.',
+          },
+          {
+            id: 'c',
+            text: 'An oil stove used by Parliament clerks during the 1858 Great Stink',
+            isMatch: false,
+            note: 'Its curved iron hanging hook was built to clip onto underground pit props in narrow coal seams.',
+          },
+        ],
         placard:
-          'Used during the Pontefract parliamentary by-election—Britain’s very first vote under the 1872 Ballot Act—this locked wooden box still bears traces of the red wax seals stamped with a local liquorice-cake die to prove nobody had tampered with the votes inside.',
+          'Standing 22 cm tall with a riveted metal bonnet, protective glass cylinder, and brass oil base, this 19th-century miner’s safety lamp grew out of Humphry Davy’s 1815 breakthrough to stop open candle flames exploding deadly methane gas (“firedamp”). Ironically, safety lamps let owners dig even deeper, hotter pits—relying on unnamed colliers, female hauliers, and child trappers whose coal fuelled Britain’s entire Industrial Revolution.',
+        revealHeading: 'What Inventor Biographies Miss',
+        revealsWhatChroniclesMiss:
+          'Textbooks celebrate Watt’s steam engines and Cort’s furnaces, yet every boiler and mill depended on hundreds of thousands of unnamed coal miners working in pitch-black shafts.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving brass pit lamp reveals engineering ingenuity against gas explosions, but cannot capture the coal dust, roof falls, or low pay endured by mining families.',
         whyItMatters:
-          'Marks the decisive moment when secret voting freed working-class electors from landlord and employer intimidation at open hustings.',
+          'Restores Britain’s coal-pit workforce to the heart of the Industrial Revolution alongside inventors, mill hands, and reformers.',
       },
     ],
   },
@@ -2227,11 +2462,11 @@ export const UNIT_RELIC_COLLECTIONS = {
       writtenRecordsTerm: 'official speeches',
       claimA: {
         label: 'Claim A · States, Scientists & High Command',
-        text: 'Between 1919 and 1945, history was shaped mainly from the top down—by state propaganda, cabinet choices, breakthrough science like radar, and atomic power.',
+        text: 'Between 1919 and 1945, history was shaped mainly from the top down—by state propaganda, cabinet decisions, scientific breakthroughs, and new weapons of war.',
       },
       claimB: {
         label: 'Claim B · Everyday Citizens, Soldiers & Witnesses',
-        text: 'Ordinary workers, street wardens, paratroopers, Commonwealth families writing Airgraphs, and civilian survivors bore the real weight—and truth—of total war.',
+        text: 'Ordinary workers, home-front volunteers, soldiers, separated Commonwealth families, and civilian survivors bore the real weight—and truth—of total war.',
       },
       synthesis:
         'Top-down state propaganda and scientific breakthroughs reshaped the 1930s and 1940s, from Leningrad porcelain plates to Birmingham’s copper cavity magnetron. Yet every major shift rested on everyday people: air-raid wardens drilling with wooden rattles, paratroopers signalling in Normandy darkness with penny brass clickers, families shrinking letters onto Commonwealth Airgraphs, and civilian survivors whose frozen watches bear quiet witness to August 1945.',
@@ -2622,11 +2857,11 @@ export const UNIT_RELIC_COLLECTIONS = {
       writtenRecordsTerm: 'parliamentary speeches',
       claimA: {
         label: 'Claim A · Ideas, Money & Parliamentary Laws',
-        text: 'Big shifts from 1789 to 1928 depended on new state institutions—written paper currency, decimal timekeeping, or winning parliamentary statutes.',
+        text: 'Big shifts from 1789 to 1928 depended on new state institutions—centralised finance, sweeping national reforms, and hard-won parliamentary statutes.',
       },
       claimB: {
         label: 'Claim B · Everyday Citizens, Kitchens & Street Defiance',
-        text: 'Ordinary buyers, street sellers, board-game families, and hunger strikers forced old regimes to move through daily symbols of protest.',
+        text: 'Ordinary buyers, families, campaigners, and defiant protesters forced old regimes to move by turning everyday life into visible political pressure.',
       },
       synthesis:
         'Formal laws like France’s 1792 Republic and Britain’s 1918–1928 Acts changed constitutions on paper. Yet revolutions lived inside ordinary kitchens and pockets too—whether French families eating off tricolour pottery, spending paper assignats, checking decimal watches, playing suffrage parlour games, pinning Holloway prison badges, or passing defaced copper pennies from hand to hand.',
@@ -2936,7 +3171,7 @@ export const UNIT_RELIC_COLLECTIONS = {
       writtenRecordsTerm: 'speeches and statutes',
       claimA: {
         label: 'Claim A · Ordinary People & Daily Survival',
-        text: 'Everyday travellers, bus commuters, student diners, and British passengers endured daily humiliation and forced change through quiet organisation from below.',
+        text: 'Everyday travellers, students, and local commuters across both sides of the Atlantic endured daily humiliation and forced change through quiet organisation from below.',
       },
       claimB: {
         label: 'Claim B · National Laws & Historic Ceremonies',

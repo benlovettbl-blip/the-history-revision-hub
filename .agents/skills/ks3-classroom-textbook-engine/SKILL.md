@@ -49,7 +49,7 @@ With sidebars and source boxes removed, page real estate is dedicated entirely t
 
 ### Model C: 16-Page & 20-Page Double-Page Spread Textbooks (Gold Standard)
 Every two-page KS3 classroom spread (`scripts/compile_master_textbook.cjs` -> `renderTwoPageSpreadLessonHtml`) MUST follow this ratified Gold Standard:
-- **Cold-Open Prologue on Every Spread (`SETTING THE SCENE`):** Render each lesson's 2-sentence Cold-Open Prologue (`lesson.prologue`, `9.4pt` italic Lora) inside `.lesson-prologue` directly beneath `KEY ENQUIRY` on the verso spread so print-only readers get the same doorway as app users.
+- **Prominent `KEY ENQUIRY` Banner + Wide-Angle `THE BIG PICTURE` Standfirst:** Render the lesson's `KEY ENQUIRY` question prominently (`11.4pt` bold italic Playfair Display inside `.eq-bar`) followed by a clean, borderless **`THE BIG PICTURE`** editorial standfirst (`lesson.prologue`, `9.3pt` italic Lora with subtle hairline) directly beneath it. Author `lesson.prologue` as a **wide-angle historian's orientation** (scale, era, and stakes of the whole 5-stage spread) so it NEVER echoes Stage 1's concrete opening image.
 - **Full-Size Narrative Stage Questions (`.spread-stage-q`):** Scale Stage Questions to match body prose `pt` by default (`qFs = pt`, gracefully stepping down slightly if a denser spread drops into downward fallback so narrative legibility and `0px` overflow remain protected).
 - **Flush Outer Margins (`padX: 0`):** Keep left-hand (verso) and right-hand (recto) columns 100% flush with the spread header edges (zero inward `padX` side-margin squeeze on 2-block left pages).
 

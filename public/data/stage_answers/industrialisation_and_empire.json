@@ -4,7 +4,7 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "977fda7fd2",
+        "prose_hash": "7485c213d9",
         "question_hash": "d334c487dc",
         "passage": [
           {
@@ -45,11 +45,11 @@
           }
         ],
         "watch_out": "Britain did not lack iron ore or coal—the real bottleneck was that coal smoke made iron too brittle for anchors and cannons.",
-        "prose_fp": "05e550bb"
+        "prose_fp": "78abaa6a"
       },
       {
         "stage": 2,
-        "prose_hash": "018656dcf2",
+        "prose_hash": "407329aa82",
         "question_hash": "1179b8a826",
         "passage": [
           {
@@ -90,11 +90,11 @@
           }
         ],
         "watch_out": "James Watt did not invent the very first steam engine—he made Newcomen’s wasteful mine pump efficient and able to spin factory wheels.",
-        "prose_fp": "ae1da048"
+        "prose_fp": "95ae9f03"
       },
       {
         "stage": 3,
-        "prose_hash": "70029c03ef",
+        "prose_hash": "6cd4964a11",
         "question_hash": "fe44704894",
         "passage": [
           {
@@ -135,11 +135,11 @@
           }
         ],
         "watch_out": "Puddling burned carbon out of brittle pig iron to make bendable wrought iron—it did not add carbon to make steel.",
-        "prose_fp": "8e8399a4"
+        "prose_fp": "c295305b"
       },
       {
         "stage": 4,
-        "prose_hash": "8a0e72da51",
+        "prose_hash": "4773160e8a",
         "question_hash": "d1a299fcbc",
         "passage": [
           {
@@ -180,11 +180,11 @@
           }
         ],
         "watch_out": "Cort’s rollers did not replace puddling—they worked together, with puddling cleaning the iron first and rollers shaping it at speed.",
-        "prose_fp": "2561a3d7"
+        "prose_fp": "0d0d2444"
       },
       {
         "stage": 5,
-        "prose_hash": "5b5141a6be",
+        "prose_hash": "6a15572e67",
         "question_hash": "c5b752920d",
         "passage": [
           {
@@ -225,13 +225,13 @@
           }
         ],
         "watch_out": "Although Cort’s iron made Britain an industrial giant, lawsuits over a partner’s debts left Cort himself ruined in poverty.",
-        "prose_fp": "154f713f"
+        "prose_fp": "d2dab0a3"
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "9940bcb2db",
+        "prose_hash": "407d53d307",
         "question_hash": "80f5082f6e",
         "passage": [
           {
@@ -272,11 +272,11 @@
           }
         ],
         "watch_out": "Handloom weavers did not rush into factories for better lives—cheap machine-made cloth drove them out of business.",
-        "prose_fp": "09fc490e"
+        "prose_fp": "2cd09fee"
       },
       {
         "stage": 2,
-        "prose_hash": "87883b0465",
+        "prose_hash": "d21761886b",
         "question_hash": "cf33a679cc",
         "passage": [
           {
@@ -317,11 +317,11 @@
           }
         ],
         "watch_out": "Factory windows were kept shut and rooms overheated on purpose to stop damp cotton threads snapping, not by accident.",
-        "prose_fp": "fdd948f0"
+        "prose_fp": "c2a7e72e"
       },
       {
         "stage": 3,
-        "prose_hash": "aceef00798",
+        "prose_hash": "7ba23cfa87",
         "question_hash": "ead3f72102",
         "passage": [
           {
@@ -362,11 +362,11 @@
           }
         ],
         "watch_out": "Pauper apprentices were not paid normal wages—they were bound by legal contracts and had no parents nearby to speak up for them.",
-        "prose_fp": "d8f8e1ce"
+        "prose_fp": "c4668c0d"
       },
       {
         "stage": 4,
-        "prose_hash": "21dc52862f",
+        "prose_hash": "551ac80060",
         "question_hash": "101fa90d98",
         "passage": [
           {
@@ -407,11 +407,11 @@
           }
         ],
         "watch_out": "Matthew Crabtree spoke to Parliament in 1832 as a twenty-two-year-old adult recalling his childhood, not as an eight-year-old child.",
-        "prose_fp": "f566f020"
+        "prose_fp": "72c6ca74"
       },
       {
         "stage": 5,
-        "prose_hash": "0eea91597b",
+        "prose_hash": "a74914db68",
         "question_hash": "3bf0ec86f0",
         "passage": [
           {
@@ -452,13 +452,13 @@
           }
         ],
         "watch_out": "Four inspectors could not catch every law-breaking mill owner, but the 1833 Act broke the old rule that Parliament never meddled in factories.",
-        "prose_fp": "e8365217"
+        "prose_fp": "f88badc2"
       }
     ],
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "bd63b511ae",
+        "prose_hash": "046928061e",
         "question_hash": "756f760f3a",
         "passage": [
           {
@@ -499,11 +499,11 @@
           }
         ],
         "watch_out": "Back-to-back slums were brand-new brick rows thrown up quickly by greedy landlords, not crumbling medieval cottages.",
-        "prose_fp": "f326ba61"
+        "prose_fp": "d6a80f45"
       },
       {
         "stage": 2,
-        "prose_hash": "b5e680b051",
+        "prose_hash": "ddf27ae2ee",
         "question_hash": "71c0a58780",
         "passage": [
           {
@@ -544,11 +544,11 @@
           }
         ],
         "watch_out": "Cool, clear-looking pump water could still carry deadly cholera bacteria—residents could not spot invisible germs by sight or smell.",
-        "prose_fp": "419fb090"
+        "prose_fp": "5202199d"
       },
       {
         "stage": 3,
-        "prose_hash": "341b75e6b2",
+        "prose_hash": "9986602526",
         "question_hash": "91553ab60b",
         "passage": [
           {
@@ -589,11 +589,11 @@
           }
         ],
         "watch_out": "Rich citizens did not demand clean-ups only out of pity for the poor—they acted because cholera crossed class lines into wealthy suburbs.",
-        "prose_fp": "3a766fbc"
+        "prose_fp": "58ffca4c"
       },
       {
         "stage": 4,
-        "prose_hash": "6c7a90fdb2",
+        "prose_hash": "5095996c6c",
         "question_hash": "fc34e29a3b",
         "passage": [
           {
@@ -634,11 +634,11 @@
           }
         ],
         "watch_out": "Chadwick did not know about waterborne germs—he still believed in bad air, yet his push for sewers and clean water still saved lives.",
-        "prose_fp": "6b8cf144"
+        "prose_fp": "a88895c8"
       },
       {
         "stage": 5,
-        "prose_hash": "3f4c30fe78",
+        "prose_hash": "8e1e835fdd",
         "question_hash": "5020d2c4b3",
         "passage": [
           {
@@ -679,13 +679,13 @@
           }
         ],
         "watch_out": "MPs had ignored Chadwick’s reports for over a decade—it took the Great Stink reaching Parliament itself to unlock £3 million in eighteen days.",
-        "prose_fp": "ac23d3f2"
+        "prose_fp": "ac6a3f6a"
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "5c2401772d",
+        "prose_hash": "0786622df1",
         "question_hash": "b00a3393a9",
         "passage": [
           {
@@ -726,11 +726,11 @@
           }
         ],
         "watch_out": "Luddites did not hate all technology blindly—they targeted only machines owned by employers who slashed skilled weavers’ wages.",
-        "prose_fp": "847d78df"
+        "prose_fp": "750864cb"
       },
       {
         "stage": 2,
-        "prose_hash": "c3348eb050",
+        "prose_hash": "dd25ab7569",
         "question_hash": "6adda13a89",
         "passage": [
           {
@@ -771,11 +771,11 @@
           }
         ],
         "watch_out": "Newspapers coined the mocking name Peterloo to shame cavalrymen who cut down unarmed British citizens four years after Waterloo.",
-        "prose_fp": "aac62432"
+        "prose_fp": "fb2b780d"
       },
       {
         "stage": 3,
-        "prose_hash": "243da86b4a",
+        "prose_hash": "82ab43804b",
         "question_hash": "b3613d9051",
         "passage": [
           {
@@ -816,11 +816,11 @@
           }
         ],
         "watch_out": "Captain Swing was not a real man—just like General Ned Ludd, it was a made-up name used on threatening letters to hide workers’ identities.",
-        "prose_fp": "a4174e7f"
+        "prose_fp": "90bea8ea"
       },
       {
         "stage": 4,
-        "prose_hash": "3ce6e06798",
+        "prose_hash": "0d73b2b017",
         "question_hash": "5675173e14",
         "passage": [
           {
@@ -861,11 +861,11 @@
           }
         ],
         "watch_out": "Although zero landowners or magistrates died in the 1830 Swing Riots, British courts still hanged nineteen farmworkers and exiled hundreds.",
-        "prose_fp": "6cc814f0"
+        "prose_fp": "e299ec21"
       },
       {
         "stage": 5,
-        "prose_hash": "0ddc562a8b",
+        "prose_hash": "92f68034d1",
         "question_hash": "c30248342f",
         "passage": [
           {
@@ -906,13 +906,13 @@
           }
         ],
         "watch_out": "The Tolpuddle Martyrs were not arrested for violence or striking—they were exiled under an old navy law just for swearing a secret union oath.",
-        "prose_fp": "fa236b1d"
+        "prose_fp": "f0498290"
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "f8a0aa0d7d",
+        "prose_hash": "3fbe0132c4",
         "question_hash": "75f0698629",
         "passage": [
           {
@@ -953,11 +953,11 @@
           }
         ],
         "watch_out": "Rotten boroughs were tiny empty seats controlled by rich patrons—do not call Manchester a rotten borough, because it had zero MPs.",
-        "prose_fp": "8bc1a454"
+        "prose_fp": "25322653"
       },
       {
         "stage": 2,
-        "prose_hash": "f89be3a7e1",
+        "prose_hash": "e670ec2479",
         "question_hash": "554ad045f1",
         "passage": [
           {
@@ -998,11 +998,11 @@
           }
         ],
         "watch_out": "The Tory Lords did not pass reform out of kindness—fear of riots, a bank run, and new Whig peers forced them to yield.",
-        "prose_fp": "12e4a092"
+        "prose_fp": "f62c439e"
       },
       {
         "stage": 3,
-        "prose_hash": "269442f98e",
+        "prose_hash": "39ab1d296a",
         "question_hash": "11efecdac5",
         "passage": [
           {
@@ -1043,11 +1043,11 @@
           }
         ],
         "watch_out": "The 1832 Great Reform Act did not bring democracy—about five out of six adult men and every woman still could not vote.",
-        "prose_fp": "7f11ce55"
+        "prose_fp": "36eb8caf"
       },
       {
         "stage": 4,
-        "prose_hash": "7fb9a75e98",
+        "prose_hash": "b7304cd09c",
         "question_hash": "57643a9bd3",
         "passage": [
           {
@@ -1088,11 +1088,11 @@
           }
         ],
         "watch_out": "Chartism looked like a failure in 1848 when MPs laughed out its petitions, yet five of its six demands eventually became British law.",
-        "prose_fp": "22cbf1f7"
+        "prose_fp": "5e1e3dcb"
       },
       {
         "stage": 5,
-        "prose_hash": "d7c2259b55",
+        "prose_hash": "31d1931029",
         "question_hash": "efc29fa851",
         "passage": [
           {
@@ -1133,7 +1133,7 @@
           }
         ],
         "watch_out": "The 1872 Secret Ballot Act did not give the vote to new groups like women—it protected people who already had the vote from intimidation.",
-        "prose_fp": "f1b8f0d1"
+        "prose_fp": "46cc2f3d"
       }
     ]
   }

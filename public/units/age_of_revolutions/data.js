@@ -1386,7 +1386,7 @@ export default {
       "title": "Enquiry 2: Liberty, Equality and the Terror (1791–1794)",
       "card_image": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
       "card_position": "center 25%",
-      "prologue": "When a royal coach slipped out of Paris by night in June 1791, trust in Louis XVI died at the border. Surrounded by invading armies and civil war, France’s Republic turned to the guillotine—yet also voted to abolish colonial slavery.",
+      "prologue": "Between 1791 and 1794, foreign invasion, civil war, and royal betrayal pushed France’s revolution from hopeful reform into radical crisis. Fighting for survival, the new Republic unleashed the Reign of Terror at home yet voted to abolish colonial slavery.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,

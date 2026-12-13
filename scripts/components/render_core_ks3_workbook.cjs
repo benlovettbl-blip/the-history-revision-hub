@@ -1750,10 +1750,9 @@ function renderCoreMuseumFinalePage(col, pageNum, totalPages, unitId) {
               <div style="font-size: 5.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">Find #${Number(synthEx.tier) || 6}</div>
             </div>
             <div style="flex: 1; min-width: 0;">
-              <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.2pt; line-height: 1.32; margin-bottom: 2px;">
+              <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.4pt; line-height: 1.35; margin-bottom: 2px;">
                 <strong>Mystery Clue:</strong> ${esc(synthEx.mysteryPrompt || synthEx.whyItMatters)}
               </div>
-              ${ex6Clues ? `<div data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; line-height: 1.25; color: #000000;">${ex6Clues}</div>` : ''}
             </div>
           </div>
           ${renderRuledLines(2, false)}

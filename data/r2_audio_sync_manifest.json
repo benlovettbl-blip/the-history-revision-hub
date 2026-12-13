@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T18:28:40.291Z",
+  "updatedAt": "2026-12-13T19:32:50.034Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -9216,11 +9216,11 @@
       "uploadedAt": "2026-11-30T09:23:38.782Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_1_b1.mp3": {
-      "sha256": "26230ff8dcff4621c653b0edfc56adb1aa5ea78521057094919c1e04eeed6c80",
-      "md5": "9985f3a2c6d0ed614fa20b2368b601be",
-      "bytes": 207404,
-      "mtimeMs": 1795996454523,
-      "uploadedAt": "2026-11-30T09:23:38.789Z"
+      "sha256": "89da8c8d4a79af27ef0c3488fc560bb950340dfee8d6308273547baefe2750d7",
+      "md5": "53cc064908f7b8958826883ef6b93a7e",
+      "bytes": 166796,
+      "mtimeMs": 1797186322233,
+      "uploadedAt": "2026-12-13T18:27:47.465Z"
     },
     "audio/lessons/henry_viii_ministers/lesson_7_b4.mp3": {
       "sha256": "e0b919e3c0263865a41cff9dd8ca4d478559eddb97ae667821ebe865c01aad7a",
@@ -9237,25 +9237,25 @@
       "uploadedAt": "2026-12-12T22:30:39.997Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_1_b3.mp3": {
-      "sha256": "a02fd59e7037c56e291b43f578bf4b17c2f62394102498ea9d10acd92e7999fc",
-      "md5": "2f4884074fbbd52b5fc1a78996b68215",
-      "bytes": 205676,
-      "mtimeMs": 1795996455456,
-      "uploadedAt": "2026-11-30T09:23:38.812Z"
+      "sha256": "b94c4dc3b645e7487199e2f02e3fec0c52fd75e96f40ff98ff2a1f26b03bfb83",
+      "md5": "c19cd7f60dffd34ec6ccfcfcf3df53ac",
+      "bytes": 178796,
+      "mtimeMs": 1797186323341,
+      "uploadedAt": "2026-12-13T18:27:47.334Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_1_prologue.mp3": {
-      "sha256": "b8d13eaf7f06a857c344631432fc3f7cff2a30c0e48991d41fa6a18d705f8abf",
-      "md5": "4ec74114a31bcc0171cc9ed87bbe38d9",
-      "bytes": 90476,
-      "mtimeMs": 1797113722455,
-      "uploadedAt": "2026-12-12T22:30:40.020Z"
+      "sha256": "71d4ec398646646d6c9df33cbf727c083fee71845b55408dc7ce0a96b06b50b9",
+      "md5": "6a3efdb0f154c35abbf65e7a4719df43",
+      "bytes": 86540,
+      "mtimeMs": 1797189884204,
+      "uploadedAt": "2026-12-13T19:24:49.994Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_1_b2.mp3": {
-      "sha256": "68f71c8f7b6851a3dcfdee358f3c0a2e97827f062c14ade441da9d4311e01577",
-      "md5": "9bd23e0034b2ea09c6305cb4918a8fb3",
-      "bytes": 206828,
-      "mtimeMs": 1795996455011,
-      "uploadedAt": "2026-11-30T09:23:38.824Z"
+      "sha256": "cf3b3b0463d916a12fa49b7af2c0e35fee2bf9dc00a936f25f6f07181eb2b498",
+      "md5": "c05f7f21fdcefd67a6c552aface366ef",
+      "bytes": 178028,
+      "mtimeMs": 1797186322836,
+      "uploadedAt": "2026-12-13T18:27:47.305Z"
     },
     "audio/lessons/henry_viii_ministers/lesson_9_b4.mp3": {
       "sha256": "7889c5ad23404cf9786e1d99361017044073c0c773082175bf6fe00d4d425f9b",
@@ -9265,165 +9265,165 @@
       "uploadedAt": "2026-11-30T09:23:38.836Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_1_b5.mp3": {
-      "sha256": "65f8c310b757db632ca23bfaf82b0cfd69cb1a8a1569a0ac480757f372d1f968",
-      "md5": "eb59090ed11e2753d13940fb95829ab4",
-      "bytes": 213548,
-      "mtimeMs": 1795996456348,
-      "uploadedAt": "2026-11-30T09:23:38.843Z"
+      "sha256": "77d508818018d699fe7e4165551a4da993522123f2e0d79db22df4840ac0fe72",
+      "md5": "73c9dd7aeed26755f59399b679118cfd",
+      "bytes": 193676,
+      "mtimeMs": 1797186324369,
+      "uploadedAt": "2026-12-13T18:27:47.354Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_2_b1.mp3": {
-      "sha256": "67f550f309b566f9b56b6871b51dc5bed422c2c96c31077c6f7db0f23a884235",
-      "md5": "6c22acca73e4669a3f1f295a0377035d",
-      "bytes": 217196,
-      "mtimeMs": 1795996456804,
-      "uploadedAt": "2026-11-30T09:23:38.848Z"
+      "sha256": "e80c428c4cea448242155b7da61544b4c0c14bdfbcf8816c195a110b10643a5c",
+      "md5": "fac5b266205235913d6de2eeced6859a",
+      "bytes": 163148,
+      "mtimeMs": 1797186324888,
+      "uploadedAt": "2026-12-13T18:27:47.411Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_2_b5.mp3": {
-      "sha256": "83dc485ac7adcf9def51cda8402ddd26998d2360b1a4dabde24b20ad17b9f103",
-      "md5": "a08606b5936a1bb7ebec7720ad4e82b6",
-      "bytes": 208556,
-      "mtimeMs": 1795996458581,
-      "uploadedAt": "2026-11-30T09:23:38.852Z"
+      "sha256": "348c86689e8cfe891979d5657522974b74abb9f541022b4647561eed061bd59b",
+      "md5": "6b8e873ba290ff0d625419260a9cf101",
+      "bytes": 203180,
+      "mtimeMs": 1797186326983,
+      "uploadedAt": "2026-12-13T18:27:47.396Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_2_prologue.mp3": {
-      "sha256": "8a018d2db4968c761bdbbf79a0b567c4c0dc9f9e8c2b289e43bc707d6af89603",
-      "md5": "0e07a1bb5bd3edd3616027a70cfef49a",
-      "bytes": 87404,
-      "mtimeMs": 1797113814207,
-      "uploadedAt": "2026-12-12T22:30:40.050Z"
+      "sha256": "8bd2b54261817443a21d3b64bc2dfb270821bbfe74b10c86d0e9bef21d494329",
+      "md5": "08b233a26742ca7ed2caa7979cdec610",
+      "bytes": 76268,
+      "mtimeMs": 1797186459653,
+      "uploadedAt": "2026-12-13T18:27:47.401Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_2_b3.mp3": {
-      "sha256": "2279b1a94f97532b3cba427dbbba19dc6e67c9dfbbb88e35b04d152758cb0c19",
-      "md5": "a832051813f029c27ffc29e42086725f",
-      "bytes": 183596,
-      "mtimeMs": 1795996457657,
-      "uploadedAt": "2026-11-30T09:23:38.865Z"
+      "sha256": "fd9e58b290b32d0f5a85bff7f822e06d845f75578a6127624f4dc9d154171e5d",
+      "md5": "60caa6a62b4e62380c826d91011df9d0",
+      "bytes": 168044,
+      "mtimeMs": 1797186325930,
+      "uploadedAt": "2026-12-13T18:27:47.406Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_3_b1.mp3": {
-      "sha256": "da5bf6e26c347ffd2389babd321dde23f606b2b7b5b23dfe4e8714f5fbe4354d",
-      "md5": "bbacbcf521f2acb4f80d3757bcfd7bef",
-      "bytes": 202508,
-      "mtimeMs": 1795996459048,
-      "uploadedAt": "2026-11-30T09:23:38.870Z"
+      "sha256": "e53d4447a15471db0cc086f9e1ab8cd2698d24931bab6a01b47c84399004acb3",
+      "md5": "e8eb429c2c72b71058c9ef083e5e2a80",
+      "bytes": 180428,
+      "mtimeMs": 1797186327464,
+      "uploadedAt": "2026-12-13T18:27:47.344Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_2_b2.mp3": {
-      "sha256": "d1f3aa626ae030638dbbe4fc972a2c237cf0d264c9821268bb953b7d5297b74d",
-      "md5": "918e7c8205fb151835d97cc23c931c96",
-      "bytes": 197900,
-      "mtimeMs": 1795996457266,
-      "uploadedAt": "2026-11-30T09:23:38.874Z"
+      "sha256": "4cad2524f8aaaf2276f23cd034eb6bc043a90eb2e4c8882b60e66bde1a6ecbad",
+      "md5": "5d43a9153c1f9c5b67c265f6c2aeddca",
+      "bytes": 172652,
+      "mtimeMs": 1797186325460,
+      "uploadedAt": "2026-12-13T18:27:47.313Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_1_b4.mp3": {
-      "sha256": "44d4be4f5405e37b73d73ab2b4ddb435704222d65bddeb981e070f51b57aebac",
-      "md5": "7ba96e36d5a4b82af14dfde898c702c3",
-      "bytes": 208556,
-      "mtimeMs": 1796505832170,
-      "uploadedAt": "2026-12-05T21:24:12.035Z"
+      "sha256": "07d2d628736aa44aa8fea827301bb55a1f9f416b103e99b5e800cababe934ffd",
+      "md5": "841c37a6ac7f7ad57b48d2d7e94e5937",
+      "bytes": 178796,
+      "mtimeMs": 1797186323806,
+      "uploadedAt": "2026-12-13T18:27:47.339Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_3_b3.mp3": {
-      "sha256": "09c452011b2c2b0356142cf574ac2362081b93e0e87f94a47c538e41f9ffe790",
-      "md5": "2c14f4cc589b8db0bbbd079bf121aecd",
-      "bytes": 245420,
-      "mtimeMs": 1795996460042,
-      "uploadedAt": "2026-11-30T09:23:38.888Z"
+      "sha256": "3f3efed77c52e9fe47039d53d0bf3099e82b43f7a092f0bc9edea220942133c9",
+      "md5": "84af2798ecb65856ba4d5f5aa096244e",
+      "bytes": 187628,
+      "mtimeMs": 1797186328444,
+      "uploadedAt": "2026-12-13T18:27:47.415Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_3_b2.mp3": {
-      "sha256": "501119414ac55ad74ddd5ec82593154a9373633096bf1ad48690526bae0600e4",
-      "md5": "4069099fdf1a205bc47885340fdb6e07",
-      "bytes": 196844,
-      "mtimeMs": 1795996459488,
-      "uploadedAt": "2026-11-30T09:23:38.894Z"
+      "sha256": "d8cec9c17c49a1717ae70a34f1be72a6eb7609d3298ac495ffd320ed03bac74e",
+      "md5": "2f5d3b845caf00214898e91791a471df",
+      "bytes": 163148,
+      "mtimeMs": 1797186327946,
+      "uploadedAt": "2026-12-13T18:27:47.463Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_2_b4.mp3": {
-      "sha256": "4468c244bfe473b575ceb6ab947c391d4c172faf0048cbd838e97f31f147dc3d",
-      "md5": "ff26f6b75cc74ed0e80eb4f85da5e0c2",
-      "bytes": 209228,
-      "mtimeMs": 1795996458131,
-      "uploadedAt": "2026-11-30T09:23:38.901Z"
+      "sha256": "2b3603de1d8d4bbf2704db03dfe14d81136c198027370a02f2a839af11d23043",
+      "md5": "3310d5b07623bf3765e806aa7383a190",
+      "bytes": 179948,
+      "mtimeMs": 1797186326425,
+      "uploadedAt": "2026-12-13T18:27:47.347Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_4_b1.mp3": {
-      "sha256": "befcf46fa6cfda64dff1a848d71bf597a48d873c5e7cf9cfde8d110982577f5e",
-      "md5": "0fba200402442f690e40cc08945c0e33",
-      "bytes": 213068,
-      "mtimeMs": 1795996415788,
-      "uploadedAt": "2026-11-30T09:23:38.907Z"
+      "sha256": "88e47806ef6199d941f64a1d064f343ea0d3c8a95ec6ce616c8c85ba4fb78377",
+      "md5": "f42086304c2cd1cf48d07811e63708a8",
+      "bytes": 182828,
+      "mtimeMs": 1797186311239,
+      "uploadedAt": "2026-12-13T18:27:47.549Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_3_b4.mp3": {
-      "sha256": "15e60389c5223e6004fc184083f5df932ffeacf86866849545281477bee72a29",
-      "md5": "0f7e1aa8feba983af6de7f3637b59ed5",
-      "bytes": 209708,
-      "mtimeMs": 1795996460516,
-      "uploadedAt": "2026-11-30T09:23:38.911Z"
+      "sha256": "f8686bf342dd41741ab59f760f6bdb60088a64c0c894ef390dcc1dc93f099f50",
+      "md5": "5a121edb3afd604795362794514c2418",
+      "bytes": 184076,
+      "mtimeMs": 1797186328915,
+      "uploadedAt": "2026-12-13T18:27:47.385Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_3_b5.mp3": {
-      "sha256": "ff9659aa38ccec5378b3435606b422a0cc5b5c58e6d2d25f8c61c14f37f68557",
-      "md5": "c38e35609538aab1888beabeee6d9929",
-      "bytes": 241676,
-      "mtimeMs": 1795996460995,
-      "uploadedAt": "2026-11-30T09:23:38.919Z"
+      "sha256": "5ab611fb021974b4049e4aaf77c19f3f2195fddcf75086827e0e8b2fec5446d7",
+      "md5": "cd562999f642423e77803736f87b9833",
+      "bytes": 212012,
+      "mtimeMs": 1797186329616,
+      "uploadedAt": "2026-12-13T18:27:47.557Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_3_prologue.mp3": {
-      "sha256": "e96696e2837d9fe72b19a69e2f14c4b6ce094edc197418ec1b4c333994b2a5a4",
-      "md5": "fb6752c3ea31e5693f3c87d1fbddbb90",
-      "bytes": 93932,
-      "mtimeMs": 1797113815095,
-      "uploadedAt": "2026-12-12T22:30:40.095Z"
+      "sha256": "ae88dad859455b18a199fe9eb1e0fcdb603fb963615978dc38e040035aac052e",
+      "md5": "5b4d640860ba238531581972e1ddc13d",
+      "bytes": 91052,
+      "mtimeMs": 1797189884607,
+      "uploadedAt": "2026-12-13T19:24:49.989Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_4_b2.mp3": {
-      "sha256": "32f297cbfad36267a6268d3cf18b228a27f1b28a2b1f1b7f03df9e8fb157e994",
-      "md5": "ff9cfeeb7be1ee822341a6bf3ab39d56",
-      "bytes": 221420,
-      "mtimeMs": 1795996416259,
-      "uploadedAt": "2026-11-30T09:23:38.929Z"
+      "sha256": "c8e6c06e7a43631923599517b0d8784564acc96397e3ebb6d69acb1ff738bc91",
+      "md5": "55970cf737dedfe4d9d8d56ba66aa5f1",
+      "bytes": 203468,
+      "mtimeMs": 1797186311820,
+      "uploadedAt": "2026-12-13T18:27:47.524Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_4_b4.mp3": {
-      "sha256": "e49796de927b1df05f6b64796a5b7413ea3f55e34fb182e0517f62732d4bf7ed",
-      "md5": "c9af9a0768b51ae2782ab40366060ebe",
-      "bytes": 229388,
-      "mtimeMs": 1795996417286,
-      "uploadedAt": "2026-11-30T09:23:38.934Z"
+      "sha256": "8ed78ba571c38425865697bca478d9293179cf8522b0d19fecdb74a6985ce716",
+      "md5": "22e216dd1012f147480d2cd8cd2e25e8",
+      "bytes": 196748,
+      "mtimeMs": 1797186312861,
+      "uploadedAt": "2026-12-13T18:27:47.614Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_4_b3.mp3": {
-      "sha256": "ad2106d23507ca4b3f51a6f2b9662ff6cfbbef8cfa7ba9ec061e865c11964222",
-      "md5": "0edd0f200e206315218daaff094fa34b",
-      "bytes": 209708,
-      "mtimeMs": 1795996416729,
-      "uploadedAt": "2026-11-30T09:23:38.938Z"
+      "sha256": "060ffc4ba5d53b255bd61dacb03d0c4777b87eb8342867a9f206dfdeafdccaab",
+      "md5": "00d63b3396e4479fe1146f135a78ebad",
+      "bytes": 168236,
+      "mtimeMs": 1797186312298,
+      "uploadedAt": "2026-12-13T18:27:47.682Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_5_b2.mp3": {
-      "sha256": "696eb0ce2c638a6a54d70096e5317f7baad71adb8c9bc72b0b8bce4c800ad13b",
-      "md5": "9f36b501b5a5f7fd75c9a613aca8b633",
-      "bytes": 219596,
-      "mtimeMs": 1795996418801,
-      "uploadedAt": "2026-11-30T09:23:38.959Z"
+      "sha256": "81183ebfc26823d1f11e8f49ef9a5b5c0d19b0b07a17ce29c4b7b68b301f548b",
+      "md5": "67c1bcd8b67bf9274d320be9c24ac0cb",
+      "bytes": 173996,
+      "mtimeMs": 1797186314419,
+      "uploadedAt": "2026-12-13T18:27:47.592Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_5_b3.mp3": {
-      "sha256": "7ef7db5123ce3edf69a9d00c29c048ba263c3b47104490945a33416c8d9860de",
-      "md5": "d382912c5a2427e789e0557120d6a6ea",
-      "bytes": 215948,
-      "mtimeMs": 1795996419672,
-      "uploadedAt": "2026-11-30T09:23:38.962Z"
+      "sha256": "1b8bac4db01cda01951b444f7dfee2d926bc59a0cef5ce1a4dbeb244500041d9",
+      "md5": "cf64c3b22931b96ec9f8086b156c70d8",
+      "bytes": 179948,
+      "mtimeMs": 1797186314893,
+      "uploadedAt": "2026-12-13T18:27:47.665Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_5_b5.mp3": {
-      "sha256": "4c43f912ea1bf5236626e54542a2e2d69824a20cb61a96b4c7e9946fe5889914",
-      "md5": "1d6cce932e35190099b0506efd6f2351",
-      "bytes": 210476,
-      "mtimeMs": 1795996420639,
-      "uploadedAt": "2026-11-30T09:23:38.980Z"
+      "sha256": "be4aba45e371b45d6a654f66293657f2817fd69e357aded81af381285b9b3a41",
+      "md5": "91efdbfd783b6bb8a13c3c898f934a71",
+      "bytes": 198092,
+      "mtimeMs": 1797186315989,
+      "uploadedAt": "2026-12-13T18:27:47.631Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_4_b5.mp3": {
-      "sha256": "35e0709410b3b67e55a46960b5df64bd8f7aa7389cfe034f124d1d21bb3aa01e",
-      "md5": "30f84ddb7e11cff58562c8e580f0dd55",
-      "bytes": 221228,
-      "mtimeMs": 1795996417782,
-      "uploadedAt": "2026-11-30T09:23:38.987Z"
+      "sha256": "4f5e331486bca6f55d7ec28a556ec4cf6b718cced54a47c903fe51e66b82f8d2",
+      "md5": "c22f9ef0c287be4aa85cd58a6da9637f",
+      "bytes": 205388,
+      "mtimeMs": 1797186313385,
+      "uploadedAt": "2026-12-13T18:27:47.586Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_5_b1.mp3": {
-      "sha256": "3aab45c49eb41a1c3275c6bfd64d0aca2c2bce043f255ae56bb7bbe92e0b733b",
-      "md5": "21de512af9a4192d7cfde140bcd8f868",
-      "bytes": 216044,
-      "mtimeMs": 1795996418255,
-      "uploadedAt": "2026-11-30T09:23:38.999Z"
+      "sha256": "4b4be0494a1b667295f5467b96e84499d5cc895fd8682c29073ea68dd4b4fa00",
+      "md5": "4ffec87ad3cdb955f5695f3374a23926",
+      "bytes": 173612,
+      "mtimeMs": 1797186313928,
+      "uploadedAt": "2026-12-13T18:27:47.592Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_1_prologue.mp3": {
       "sha256": "a8dd144bf7df321390a26453a2a3a2a91ea30bbfab8bc952ef0f3ef48957a5ca",
@@ -9433,11 +9433,11 @@
       "uploadedAt": "2026-11-30T09:23:39.003Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_5_prologue.mp3": {
-      "sha256": "5376db26534666ef4d8f6ac082d30d3226ff63bccf5e357d1fcc20e143762ecb",
-      "md5": "25d3895226e489eb445ab00f23f2a462",
-      "bytes": 93836,
-      "mtimeMs": 1797113816446,
-      "uploadedAt": "2026-12-12T22:30:40.054Z"
+      "sha256": "0f5a20e47bdff7f428663c61bfd006df41ee0f958130dcc40c6b8794643ef0ef",
+      "md5": "9946610f143f7eda26245dc80c2252ca",
+      "bytes": 87692,
+      "mtimeMs": 1797189885025,
+      "uploadedAt": "2026-12-13T19:24:50.023Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_1_b1.mp3": {
       "sha256": "02eab8aa09ae66296b45389908329845eddb505873dd88586b739dbdb2f2b4d5",
@@ -9447,18 +9447,18 @@
       "uploadedAt": "2026-11-30T09:23:39.018Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_4_prologue.mp3": {
-      "sha256": "bad17944addb0df0db34f44d0cde57dc59c9060b2bc0d941becb7cd34ae1ec89",
-      "md5": "18c38f95708840ceb87725dbbe60b755",
-      "bytes": 107468,
-      "mtimeMs": 1797113815791,
-      "uploadedAt": "2026-12-12T22:30:40.074Z"
+      "sha256": "105d023742944cfd0a206bb07481dae2a909522b8e8c7f22083aff9846426ea7",
+      "md5": "d108f8f0a80f4ae06a71e214afe41b96",
+      "bytes": 85100,
+      "mtimeMs": 1797186460547,
+      "uploadedAt": "2026-12-13T18:27:47.584Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_5_b4.mp3": {
-      "sha256": "b61eee9e9e07c45c19bed082022a7033831ebd36966f523c8ac86f50c7f55f42",
-      "md5": "1b142a1b85263915a2c3c60c92c1c7bd",
-      "bytes": 246668,
-      "mtimeMs": 1795996420185,
-      "uploadedAt": "2026-11-30T09:23:39.029Z"
+      "sha256": "ec3c23124bfc60472cba753df3055daf0050a20cd92c542fc3b30018ddc1175a",
+      "md5": "66a62eed4ae1369a8b8148464897a7e7",
+      "bytes": 213068,
+      "mtimeMs": 1797186315457,
+      "uploadedAt": "2026-12-13T18:27:47.693Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_2_b2.mp3": {
       "sha256": "85499f78cbfeb46cd6b816566d37802d075fa87dd8d99dc6b65b90130aae3c1e",
@@ -9566,11 +9566,11 @@
       "uploadedAt": "2026-11-30T09:23:39.115Z"
     },
     "audio/lessons/industrialisation_and_empire/timings.json": {
-      "sha256": "fd56a7e14cb9c521901e6058b951f2c1e04a6b51b584c850309a3a1e896fc6fd",
-      "md5": "0bb9931442daab3a78650427011aa4ed",
-      "bytes": 9277,
-      "mtimeMs": 1797114176179,
-      "uploadedAt": "2026-12-12T22:30:40.047Z"
+      "sha256": "55854c5a2e4d575ffe1df68df968f26db28d1b79b0a068cddff2f397ed89e118",
+      "md5": "994cff79d88c018b56d284640faab0a6",
+      "bytes": 8809,
+      "mtimeMs": 1797189885751,
+      "uploadedAt": "2026-12-13T19:24:50.007Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_5_b1.mp3": {
       "sha256": "11fa6226b1c0d562b2bcdf8d36b9f0e6b1c252bfb4e62e51313acaf2a3f9a9a3",
@@ -28518,7 +28518,7 @@
       "sha256": "310e0f7a8262bf2152215f581f52f79b45df6e7bee40d9b6bad8389a01325ba4",
       "md5": "b3f6355e6a160f5f0cbecfa146591eea",
       "bytes": 3726,
-      "mtimeMs": 1797114178492,
+      "mtimeMs": 1797189887644,
       "uploadedAt": "2026-12-06T07:27:55.968Z"
     },
     "audio/sources/ks2_ancient_egypt/lesson_1_sB.mp3": {
@@ -179547,11 +179547,11 @@
       "uploadedAt": "2026-12-13T10:32:23.004Z"
     },
     "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_prologue.mp3": {
-      "sha256": "01182aad4f833e2b1ae08be359a6e34d60de532d00bd7794ac5b2fcf59601290",
-      "md5": "7fd1ae11fc3ebe1ffe69a9ccd202cfd7",
-      "bytes": 86060,
-      "mtimeMs": 1797157676232,
-      "uploadedAt": "2026-12-13T10:32:23.034Z"
+      "sha256": "f4edf6c96c2f0df47dba944282f7c2ab38789f41624835234387bc1764917e0d",
+      "md5": "c93392eb47a051c6b75ff230150de0f7",
+      "bytes": 104396,
+      "mtimeMs": 1797190114127,
+      "uploadedAt": "2026-12-13T19:28:40.251Z"
     },
     "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b4.mp3": {
       "sha256": "5832fa266517b2ccb648589bb59ff725b6aa7a9b0efd9b9004d33f216f217e6d",
@@ -179708,11 +179708,11 @@
       "uploadedAt": "2026-12-13T10:32:23.304Z"
     },
     "audio/lessons/medieval_world_connected/timings.json": {
-      "sha256": "ab6c3d51ae7742244e3b36cf6f7cfa2d20f77a51bd83f553a3821237aefcd194",
-      "md5": "f9873de7c7ccad4543931bc9e2c9d649",
-      "bytes": 11109,
-      "mtimeMs": 1797157842485,
-      "uploadedAt": "2026-12-13T10:32:23.305Z"
+      "sha256": "ee7403711b5a25a01c86061f6e8656fd52b00e0d500a3615376ab7c9d89c1de5",
+      "md5": "e06c266324555e8c716c7a05bcaddc45",
+      "bytes": 11111,
+      "mtimeMs": 1797190115326,
+      "uploadedAt": "2026-12-13T19:28:40.296Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b3.mp3": {
       "sha256": "35f9ec258ab508b3dc25b4dabe96df91d0614050087291f9d42be6b26f3ef800",
@@ -179771,11 +179771,11 @@
       "uploadedAt": "2026-12-12T22:30:48.818Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_prologue.mp3": {
-      "sha256": "0333fb3bbf372999e2337bbe781aa41617aa10c514bd62cb81eefdbdfead7c9d",
-      "md5": "c9bfbb1c41117c3d5a6273e2b19ddc4a",
-      "bytes": 87020,
-      "mtimeMs": 1797157677850,
-      "uploadedAt": "2026-12-13T10:32:23.368Z"
+      "sha256": "cb6c3e0c8c0763d05fc7039e86ec5b9aac9e44118a12dbc72f8f2bcfb52bf1e2",
+      "md5": "9311253e42965b2f4dfeb47e7b05829c",
+      "bytes": 95468,
+      "mtimeMs": 1797190114517,
+      "uploadedAt": "2026-12-13T19:28:40.250Z"
     },
     "audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sA.mp3": {
       "sha256": "627901a3e6835e7d9f641a4cb59e55cf72a77b4fd1f7aa1c48d88d174cf77031",
@@ -180058,11 +180058,11 @@
       "uploadedAt": "2026-12-13T17:36:34.484Z"
     },
     "audio/lessons/age_of_revolutions/l2_liberty_equality_or_terror_prologue.mp3": {
-      "sha256": "c0788799ef7fa12fe5c7a4a4c1de29e7fb3b6c54f70e04a7141781ca75a1e763",
-      "md5": "be2debfcd37e339e1e7db3b93a1dae02",
-      "bytes": 83948,
-      "mtimeMs": 1797183384968,
-      "uploadedAt": "2026-12-13T17:36:34.571Z"
+      "sha256": "0a200120e77d8c149ef814a484106e1d2f9f85fd0aea69046d1a5c0c86effa87",
+      "md5": "da05313864a54f295da17ed0e2913b6f",
+      "bytes": 88364,
+      "mtimeMs": 1797190362228,
+      "uploadedAt": "2026-12-13T19:32:50.005Z"
     },
     "audio/lessons/age_of_revolutions/l3_napoleon_bonaparte_b3.mp3": {
       "sha256": "c54cf7c99f54f3445c5b6c67dbfa5f35b864658cd681c1ad13d297ad7c8fc5db",
@@ -180247,11 +180247,11 @@
       "uploadedAt": "2026-12-12T23:36:59.970Z"
     },
     "audio/lessons/age_of_revolutions/timings.json": {
-      "sha256": "a89b543fb72adc63884fb20e9b6432eb6869914ee2908981ded05a736ca40ea8",
-      "md5": "e7c5a940abf79b985d07ef1baf5727d9",
+      "sha256": "d48fadcdad76dbb15c48d9e0e6665eb27c6f8f7cb470e6be6e7f48a72dfe6e7a",
+      "md5": "d29b34dde049942645840d0568d40f60",
       "bytes": 12789,
-      "mtimeMs": 1797183387582,
-      "uploadedAt": "2026-12-13T17:36:34.736Z"
+      "mtimeMs": 1797190363272,
+      "uploadedAt": "2026-12-13T19:32:50.033Z"
     },
     "audio/lessons/age_of_revolutions/l7_war_1918_and_equal_vote_b1.mp3": {
       "sha256": "621b272894c1a918f59a149df41f2156146e235a8b0e83980471fdb3bb51484f",
@@ -190876,7 +190876,7 @@
       "sha256": "d825d3a6dcd0421cacfabd8751c6296e63a69f40ac82ae25548ab79b5fc5f6b9",
       "md5": "de0f38dcf84599dd66faabc9d6a23c41",
       "bytes": 6063,
-      "mtimeMs": 1797183391647,
+      "mtimeMs": 1797190368586,
       "uploadedAt": "2026-12-12T22:30:46.891Z"
     },
     "audio/sources/aqa_migration_empires/lesson_1_sA.mp3": {
@@ -191919,7 +191919,7 @@
       "sha256": "7cefeda7537ee5ddfa3d9e3635d235102f8917c95d96af519a67f01bcd10d6b6",
       "md5": "c757165717bcdb87a70c35ddd478666f",
       "bytes": 5204,
-      "mtimeMs": 1797157683141,
+      "mtimeMs": 1797190118996,
       "uploadedAt": "2026-12-12T22:30:49.113Z"
     },
     "audio/sources/migrants_britain/lesson_18_ep3_sA.mp3": {
