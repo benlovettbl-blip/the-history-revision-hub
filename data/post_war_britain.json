@@ -11921,6 +11921,109 @@
       "audio_file": "/audio/reading/post_war_britain/r4.mp3",
       "studio_audio": "/audio/reading/post_war_britain/r4.mp3",
       "studio_voice_label": "Studio Male Historian · Historic Speech"
+    },
+    {
+      "lesson_index": 5,
+      "lesson_id": "lesson_6",
+      "lesson_label": "Enquiry 6",
+      "short_tab_title": "6. Grunwick & Rights",
+      "literary_mode": "storied_micro_history",
+      "provenance_tier": "storied_micro_history",
+      "source_type": "micro_history",
+      "source_type_label": "True Historical Micro-Story (August 1976)",
+      "is_primary": false,
+      "is_adapted": false,
+      "book_title": "\"We Are Lions, Mr Manager\": Jayaben Desai & The Strikers in Saris (1976)",
+      "author": "HistoryStep Archive Story (Grunwick Strike Testimony & British Equality Records, 1967–1995)",
+      "provenance_note": "Original true micro-story incorporating Jayaben Desai’s recorded August 1976 Grunwick factory speech alongside verified 1968–1995 British rights milestones.",
+      "author_context": "Between 1967 and 1995, ordinary Britons refused to wait quietly for Westminster to grant equality. After 187 female machinists at Ford Dagenham won the Equal Pay Act 1970, East African Asian women led by Jayaben Desai launched the 1976–78 Grunwick strike in Willesden, inspiring trade unions nationwide just as LGBTQ+ and disability activists forced new legal protections by 1995.",
+      "cover_image": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
+      "cover_caption": "Willesden street mural celebrating Jayaben Desai with a megaphone and the “Strikers in Saris” during the 1976–78 Grunwick dispute (Geograph / A J Paxton, CC BY-SA 2.0).",
+      "vocabVault": [
+        {
+          "term": "Jayaben Desai",
+          "pronunciation": "JY-uh-ben deh-SY",
+          "def": "East African Asian factory worker who led the 1976–78 Grunwick walkout in north-west London for fair pay and trade union recognition."
+        },
+        {
+          "term": "Grunwick Dispute (1976–78)",
+          "pronunciation": "GRUN-wik",
+          "def": "Nearly two-year picket by the 'Strikers in Saris' outside a Willesden photo-processing plant, backed by postal workers and 20,000 unionists."
+        },
+        {
+          "term": "Equal Pay Act (1970)",
+          "pronunciation": "EE-kwul pay akt",
+          "def": "Landmark British law prompted by the 1968 Ford Dagenham women’s strike, banning unequal pay for women doing the same work as men."
+        },
+        {
+          "term": "Disability Discrimination Act (1995)",
+          "pronunciation": "dis-uh-BIL-ih-tee",
+          "def": "November 1995 law won after DAN wheelchair blockades on London buses, making disability access a legal right in jobs and transport."
+        }
+      ],
+      "extract": "Sweat prickled inside the Grunwick photo-processing plant in Willesden during the blistering August heatwave of 1976. Rows of East African Asian women sorted family holiday snapshots for low wages while supervisors snapped orders for forced evening overtime.\n\nWhen another young worker was sacked on the spot, small-framed <strong>Jayaben Desai</strong> marched straight up to her manager’s desk and resigned in bright defiance. Her voice rang clear across the silent factory floor: \"What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips, others are lions who can bite your head off. We are those lions, Mr Manager!\"\n\nOutside the iron gates, reporters soon called them the \"Strikers in Saris\". Through autumn rain and winter frost for nearly two years, the women held their picket line. Soon twenty thousand postal workers, coal miners, and bus crews rallied beside them—learning from the 1968 Ford Dagenham women whose sewing-room strike had won the <strong>Equal Pay Act 1970</strong>.\n\nEven when managers refused union recognition, that same grassroots grit echoed across modern Britain. It linked early Pride marchers defending gay rights after 1967 with disabled activists in 1993 chaining wheelchairs to London buses until the <strong>Disability Discrimination Act 1995</strong> turned access into law.",
+      "parent_discussion": [
+        {
+          "question": "Why did Jayaben Desai walk out of the Grunwick factory in August 1976, and what did she mean by telling her manager, \"We are those lions\"?",
+          "answer": "Workers faced low wages, forced evening overtime, and sudden sackings; Desai compared defiant strikers to lions to show that South Asian women workers refused to dance meekly to bullying bosses."
+        },
+        {
+          "question": "Who stood beside the \"Strikers in Saris\" on the picket line, and which earlier women’s strike from 1968 helped inspire them?",
+          "answer": "Twenty thousand postal workers, coal miners, and bus crews joined their picket line, echoing the 1968 Ford Dagenham women whose strike won the Equal Pay Act 1970."
+        },
+        {
+          "question": "Grunwick managers never signed a union deal, yet Desai is remembered alongside 1968 car workers and 1993 wheelchair protesters. Can a protest still transform a country even without winning every immediate demand?",
+          "answer": "Yes—standing firm for nearly two years rallied twenty thousand unionists nationwide and reshaped how unions and parliament treated women, minority, and disabled workers."
+        }
+      ],
+      "story_check": [
+        {
+          "question": "Why did reporters call Jayaben Desai and her colleagues the \"Strikers in Saris\" during the Grunwick walkout?",
+          "options": [
+            "They designed factory uniforms in Dagenham",
+            "East African Asian women picketed outside the Willesden photo plant for nearly two years",
+            "They only protested during Parliament debates in 1970",
+            "They delivered holiday postcards across Scotland"
+          ],
+          "correctIndex": 1,
+          "feedback": "East African Asian women workers led by Jayaben Desai held the Grunwick picket line in Willesden through wind, rain, and winter frost for nearly two years."
+        },
+        {
+          "question": "In her famous August 1976 confrontation, what two animals did Jayaben Desai contrast inside the factory \"zoo\"?",
+          "options": [
+            "Obedient monkeys dancing on fingertips and fierce lions who bite back",
+            "London buses and quiet lions",
+            "Fast horses and patient sheep",
+            "Eagles flying over mines and factories"
+          ],
+          "correctIndex": 0,
+          "feedback": "Desai warned her manager that while bosses expected compliant 'monkeys', the striking women were 'lions who can bite your head off'."
+        },
+        {
+          "question": "Which group chained wheelchairs to London buses in 1993 before the Disability Discrimination Act 1995 became law?",
+          "options": [
+            "Railway ticket clerks",
+            "Disabled activists demanding access as a legal right",
+            "Coal miners protesting at Orgreave",
+            "Newsreel camera crews in Soho"
+          ],
+          "correctIndex": 1,
+          "feedback": "Disabled activists chained wheelchairs to inaccessible London buses in 1993 until Parliament passed the Disability Discrimination Act 1995."
+        }
+      ],
+      "monday_cold_call": {
+        "question": "Who were the \"Strikers in Saris\" at Grunwick in 1976, and why did Jayaben Desai warn managers, \"We are those lions\"?",
+        "answer": "East African Asian women led by Jayaben Desai struck against low pay and forced overtime in Willesden—telling managers they refused to be bullied and rallying 20,000 postal workers, miners, and union supporters."
+      },
+      "hinge_question": "<strong>Think:</strong> Why did Jayaben Desai contrast obedient 'monkeys' with fierce 'lions' outside Grunwick in 1976?<br><br><strong>Pair:</strong> Compare the 1968 Ford Dagenham women’s strike with the 1976–78 Grunwick picket—why did solidarity across different unions matter so much?<br><br><strong>Share:</strong> Between 1967 and 1995, did legal equality in Britain come mainly from Parliament's generosity or from grassroots pressure outside Westminster?",
+      "questions": [
+        "What conditions inside the Willesden photo plant sparked the August 1976 walkout?",
+        "Why did Jayaben Desai warn her manager that the striking women were 'lions'?",
+        "How did the Grunwick strike connect to the 1968 Ford Dagenham women and 1993 disability activists?"
+      ],
+      "audio_file": "/audio/reading/post_war_britain/r5.mp3",
+      "studio_audio": "/audio/reading/post_war_britain/r5.mp3",
+      "studio_voice_label": "Studio Female Historian · Storied History"
     }
   ],
   "is_ks3": true,

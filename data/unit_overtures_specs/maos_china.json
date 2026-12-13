@@ -1,0 +1,158 @@
+{
+  "unitId": "maos_china",
+  "id": "maos_china_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "maos_china_unit_cover"
+  ],
+  "title": "Mao’s China — The Big Story (1945–76)",
+  "eyebrow": "EDEXCEL GCSE PAPER 3 • 1945–1976",
+  "image": "/images/maos_china/cover_unit_maos_china.jpg",
+  "credit": "Archival plates: Tiananmen Proclamation (1 Oct 1949), Huaihai Campaign (1948), Moscow Alliance (Dec 1949), People’s Commune Canteen (1958), Shanghai Struggle Session (1967), Mao Thought Poster (c.1967) & Nixon–Mao Summit (Feb 1972) • Public Domain & Wikimedia Commons",
+  "coldOpenSec": 3.2,
+  "actSwellSec": 1.1,
+  "turnPauseSec": 0.35,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "EDEXCEL GCSE PAPER 3 • 1945–1976",
+    "title": "Mao’s China, 1945–76",
+    "subtitle": "From Civil War and peasant communes to the Cultural Revolution"
+  },
+  "closingTitle": {
+    "eyebrow": "MAO’S CHINA • 1945–1976",
+    "title": "How did Mao’s revolution transform—and scar—a billion lives?",
+    "tagline": "Four Key Topics • You Decide"
+  },
+  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for mid-twentieth-century Chinese history (1945–1976). Strictly NO vocals, NO singing, NO humming, NO choir, NO jarring brass fanfares. Anchored by expressive solo bowed cello with subtle bamboo flute textures over warm low strings, solemn piano chords, and restrained muted frame drum at 68 BPM in D minor. Opens with quiet historical resolve, builds taut rhythmic momentum through revolution and mass campaigns, and resolves into grave, reflective warmth. Mixed gently for voiceover clarity.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: What drove Communist China between 1945 and 1976 more powerfully—genuine hopes for land, literacy, and equality, or relentless fear of purges, dossiers, and Mao’s personality cult?",
+    "tip": "Pick either the 1949 liberation and rising literacy and health or the 1958–62 famine and 1967 struggle rallies you saw in the trailer, and tell your partner in 60 seconds which shaped everyday life more.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT1",
+        "title": "Establishing Communist Rule (1945–59)"
+      },
+      {
+        "index": 4,
+        "num": "KT2",
+        "title": "Economic Policy & Famine (1949–65)"
+      },
+      {
+        "index": 8,
+        "num": "KT3",
+        "title": "Cultural Revolution & Aftermath (1966–76)"
+      },
+      {
+        "index": 12,
+        "num": "KT4",
+        "title": "Life in Mao’s China (1949–76)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Proclamation at Tiananmen, 1949",
+      "eraBadge": "FOUNDING • 1 OCT 1949",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/maos_china/cover_unit_maos_china.jpg",
+      "objectPosition": "50% 22%",
+      "startScale": 1.02,
+      "scale": 1.15,
+      "originX": 46,
+      "originY": 30,
+      "text": "Beijing, 1 October 1949. Gripping his speech pages at Tiananmen Gate, Mao Zedong proclaimed a new People’s Republic after decades of war and foreign humiliation."
+    },
+    {
+      "id": "b2",
+      "label": "2. Civil War & Consolidation",
+      "eraBadge": "KT1 • 1945–1957",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/maos_china/l01_b3_pla_huaihai_1948.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.03,
+      "scale": 1.2,
+      "originX": 48,
+      "originY": 45,
+      "text": "Peasant armies had won that victory across frozen Huaihai battlefields, before Three Antis trials, land seizures, and the 1957 Anti-Rightist purge silenced every rival voice."
+    },
+    {
+      "id": "b3",
+      "label": "3. Five-Year Plan & Soviet Aid",
+      "eraBadge": "KT2 • 1949–1957",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/maos_china/l06_b1_sino_soviet_mao_stalin.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.03,
+      "scale": 1.2,
+      "originX": 42,
+      "originY": 42,
+      "text": "Backing Beijing with engineers and heavy-industry blueprints, Joseph Stalin helped China’s First Five-Year Plan build steel mills, oil refineries, and giant Yangtze bridges."
+    },
+    {
+      "id": "b4",
+      "label": "4. Great Leap & Famine",
+      "eraBadge": "CRISIS • 1958–1962",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/maos_china/l07_banner_commune_canteen_1958.jpg",
+      "objectPosition": "50% 38%",
+      "startScale": 1.03,
+      "scale": 1.18,
+      "originX": 55,
+      "originY": 36,
+      "text": "Promising free meals in village canteens while demanding impossible backyard steel quotas, Mao’s Great Leap Forward triggered catastrophic harvest collapse and tens of millions of famine deaths."
+    },
+    {
+      "id": "b5",
+      "label": "5. Cultural Revolution Turmoil",
+      "eraBadge": "KT3 • 1966–1971",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/maos_china/l11_banner_struggle_session_1967.jpg",
+      "objectPosition": "50% 42%",
+      "startScale": 1.03,
+      "scale": 1.2,
+      "originX": 35,
+      "originY": 45,
+      "text": "Furious that Liu Shaoqi and Deng Xiaoping’s pragmatic reforms undermined his vision, Mao unleashed Red Guards in 1966—toppling party leaders, shattering schools, and dividing entire cities."
+    },
+    {
+      "id": "b6",
+      "label": "6. Daily Life, Control & Reform",
+      "eraBadge": "KT4 • 1949–1976",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/maos_china/l13_b1_sunshine_mao_poster.jpg",
+      "objectPosition": "50% 36%",
+      "startScale": 1.03,
+      "scale": 1.18,
+      "originX": 52,
+      "originY": 50,
+      "text": "Across twenty-seven years, Little Red Books, Laogai camps, and banned faiths sat beside genuine leaps in literacy, Pinyin, barefoot doctors, and women’s legal rights."
+    },
+    {
+      "id": "b7",
+      "label": "7. The Big Question",
+      "eraBadge": "1945–1976",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/maos_china/l12_b3_nixon_mao_1972.jpg",
+      "objectPosition": "50% 30%",
+      "startScale": 1.16,
+      "scale": 1,
+      "originX": 50,
+      "originY": 42,
+      "isPullBack": true,
+      "text": "From Moscow’s handshake to Nixon’s 1972 visit and Mao’s death in 1976, how did one leader’s blueprint reshape China? Across four Key Topics, weigh the evidence yourself."
+    }
+  ]
+}

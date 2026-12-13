@@ -801,12 +801,12 @@ export function renderLesson(lesson) {
     (l) => l.title === lesson.title || (lesson.id && l.id === lesson.id),
   );
   // Guided Reading / Literary Companion is strictly a KS2–KS3 literacy feature (never shown on GCSE units)
+  const activeGrList = Array.isArray(activeUnit?.guided_reading) ? activeUnit.guided_reading : [];
+  const winGrList = Array.isArray(window.currentUnitData?.guided_reading) ? window.currentUnitData.guided_reading : [];
   const grEntry = isGCSE
     ? null
-    : (activeUnit.guided_reading || []).find((gr) => gr.lesson_index === currentIndex || (lesson && gr.lesson_id === lesson.id)) ||
-      ((window.currentUnitData && window.currentUnitData.guided_reading) || []).find(
-        (gr) => gr.lesson_index === currentIndex || (lesson && gr.lesson_id === lesson.id),
-      );
+    : activeGrList.find((gr) => gr.lesson_index === currentIndex || (lesson && gr.lesson_id === lesson.id)) ||
+      winGrList.find((gr) => gr.lesson_index === currentIndex || (lesson && gr.lesson_id === lesson.id));
 
   const isTeacherActive = isStaffModeActive();
   const isWbActive =
@@ -7494,6 +7494,15 @@ export function renderLesson(lesson) {
             ? ` &bull; Cornell Notes: ${taskAnchor.notesPages}`
             : '';
 
+        const isCoreV2Fluid = Boolean(
+          lesson.workbook_recto &&
+            Array.isArray(lesson.tasks) &&
+            lesson.tasks.length > 0 &&
+            lesson.tasks.every((t) => t.inWorkbook === false),
+        );
+        const v2HeaderTitle = 'Pupil Workbook &bull; Right-Hand Page Activity';
+        const v2HeaderSub = `Printed on Workbook p. ${taskAnchor ? taskAnchor.taskPage : ''}${taskAnchor?.notesPages ? ` &bull; Lesson Notes: ${taskAnchor.notesPages}` : ''} &bull; Optional extended write-up &amp; models below`;
+
         htmlTasks += `
           ${emitWbStylesOnce()}
           <div class="wb-unified-station phase-card">
@@ -7503,8 +7512,8 @@ export function renderLesson(lesson) {
                   <i class="fa-solid fa-book-open"></i>
                 </div>
                 <div style="min-width: 0;">
-                  <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.2;">${lesson.workbook_recto ? 'Pupil Workbook &bull; Deep Thinking &amp; Extended Judgement' : stationTitle}</div>
-                  <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">${isKs2 ? 'Select any Historian Challenge below to view word banks, starters, timers &amp; model answers' : lesson.workbook_recto ? `Part 1 Thinking Lab &amp; Part 2 Extended Judgement${stationNotesHint}` : 'Select any workbook task strip below to view scaffolding, timers &amp; model answers'}</div>
+                  <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.2;">${isCoreV2Fluid ? v2HeaderTitle : lesson.workbook_recto ? 'Pupil Workbook &bull; Deep Thinking &amp; Extended Judgement' : stationTitle}</div>
+                  <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">${isKs2 ? 'Select any Historian Challenge below to view word banks, starters, timers &amp; model answers' : isCoreV2Fluid ? v2HeaderSub : lesson.workbook_recto ? `Part 1 Thinking Lab &amp; Part 2 Extended Judgement${stationNotesHint}` : 'Select any workbook task strip below to view scaffolding, timers &amp; model answers'}</div>
                 </div>
               </div>
               <div class="wb-station-actions" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 1; min-width: 0; max-width: 100%;">
@@ -8498,23 +8507,28 @@ export function renderLesson(lesson) {
                           : /explain\s+why|causation/.test(rawQLower)
                             ? 'Causal Explanation'
                             : 'Enquiry Writing';
+          const isOptionalV2WriteUp = task.inWorkbook === false;
           const tariffTag = isKs2
             ? `Task ${tIdx + 1}`
-            : lesson.workbook_recto
-              ? `Part 2 • Extended Judgement`
-              : isKs3 || !isGCSE
-                ? `Task ${tIdx + 1} • ${ks3SkillLabel}`
-                : marksMatch
-                  ? `Task ${tIdx + 1} • ${marksMatch[1]}m`
-                  : `Task ${tIdx + 1}`;
+            : isOptionalV2WriteUp
+              ? `Optional Write-Up • ${ks3SkillLabel}`
+              : lesson.workbook_recto
+                ? `Part 2 • Extended Judgement`
+                : isKs3 || !isGCSE
+                  ? `Task ${tIdx + 1} • ${ks3SkillLabel}`
+                  : marksMatch
+                    ? `Task ${tIdx + 1} • ${marksMatch[1]}m`
+                    : `Task ${tIdx + 1}`;
           const minsPillHtml = resolvedMins
             ? `<span class="wb-mins-pill"><i class="fa-regular fa-clock"></i> ${resolvedMins}m</span>`
             : '';
           const originShort = isKs2
             ? `Enquiry ${currentIndex + 1}${wbPageNum ? ` • p. ${wbPageNum}` : ''}`
-            : wbPageNum
-              ? `Workbook • p. ${wbPageNum}`
-              : 'Workbook';
+            : isOptionalV2WriteUp
+              ? `Optional Write-Up${wbPageNum ? ` • Open Notes p. ${wbPageNum}` : ''}`
+              : wbPageNum
+                ? `Workbook • p. ${wbPageNum}`
+                : 'Workbook';
           const stemPreview = cleanStemForStripSummary(
             task.question ||
               task.stem ||
@@ -8525,7 +8539,7 @@ export function renderLesson(lesson) {
               task.topic ||
               `Workbook Activity ${tIdx + 1}`,
           );
-          const openAttr = lesson.workbook_recto && lesson.tasks.length === 1 ? ' open' : '';
+          const openAttr = lesson.workbook_recto && lesson.tasks.length === 1 && !isOptionalV2WriteUp ? ' open' : '';
 
           htmlTasks += `
             <details class="wb-question-strip wb-thin-strip wb-strip-green"${openAttr}>

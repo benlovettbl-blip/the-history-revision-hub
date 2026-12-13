@@ -569,7 +569,9 @@ export default {
               "source_context": "Lesson 1 previously had zero written voices; Anne Askew provides an unforgettable first-person female Protestant testimony alongside Henry VIII’s state break with Rome.",
               "content": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead. Then the Lieutenant caused me to be loosed from the rack. Incontinently I swooned, and then they recovered me again.”",
               "text": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead. Then the Lieutenant caused me to be loosed from the rack. Incontinently I swooned, and then they recovered me again.”",
-              "citation": "John Bale (ed.), The lattre examinacion of Anne Askewe (1547); EEBO / Internet Archive (Public Domain, author died 1546)."
+              "citation": "John Bale (ed.), The lattre examinacion of Anne Askewe (1547); EEBO / Internet Archive (Public Domain, author died 1546).",
+              "studio_audio": "/audio/sources/monarchy_religion_power/lesson_1_sB.mp3",
+              "studio_voice_label": "The Latter Examination of Anne A…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1527, Henry VIII faced an urgent royal <strong>succession</strong> crisis. His Spanish wife, Queen Catherine of Aragon, was past forty and had only one surviving child, Princess Mary. Henry feared England would slide back into civil war without a male heir to inherit the Tudor throne.</p><p class=\"prose-p\">Meanwhile, the king had fallen deeply in love with an English court lady named Anne Boleyn. Reading the Bible book of Leviticus, Henry claimed his marriage to his dead brother’s widow, Catherine, was cursed by God. He asked the Pope for an official <strong>annulment</strong> to marry again.</p>",
@@ -652,7 +654,9 @@ export default {
               "source_context": "Pairing Anne Askew (Protestant martyr) with the Pilgrimage of Grace Oath (Catholic popular uprising) shows pupils that ordinary English people resisted Henry VIII’s religious settlement from both sides.",
               "content": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to the purifying of the nobility, and to expulse all villein blood and evil councillors against the commonwealth from his Grace and his Privy Council of the same.”",
               "text": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to the purifying of the nobility, and to expulse all villein blood and evil councillors against the commonwealth from his Grace and his Privy Council of the same.”",
-              "citation": "Letters and Papers, Foreign and Domestic, Henry VIII, Vol. 11 (July–December 1536); British History Online (Public Domain)."
+              "citation": "Letters and Papers, Foreign and Domestic, Henry VIII, Vol. 11 (July–December 1536); British History Online (Public Domain).",
+              "studio_audio": "/audio/sources/monarchy_religion_power/lesson_1_sC.mp3",
+              "studio_voice_label": "The Pilgrimage of Grace Oath"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Popes had ended royal marriages before, yet Pope Clement VII in Rome was trapped. In May 1527, Holy Roman Emperor Charles V—Catherine’s powerful nephew—sent troops who attacked and looted Rome. Imperial soldiers held Pope Clement VII prisoner inside the Roman fortress of Castel Sant’Angelo.</p><p class=\"prose-p\">Emperor Charles warned the <strong>papacy</strong> never to shame his aunt by ending her marriage. Henry’s chief minister, Cardinal Thomas Wolsey, opened a church trial in London, yet Clement cancelled the case. Furious at Wolsey’s failure, Henry stripped the cardinal of his titles and ordered his arrest.</p>"
@@ -830,7 +834,9 @@ export default {
           "source_context": "Lesson 1 previously had zero written voices; Anne Askew provides an unforgettable first-person female Protestant testimony alongside Henry VIII’s state break with Rome.",
           "content": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead. Then the Lieutenant caused me to be loosed from the rack. Incontinently I swooned, and then they recovered me again.”",
           "text": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands, till I was nigh dead. Then the Lieutenant caused me to be loosed from the rack. Incontinently I swooned, and then they recovered me again.”",
-          "citation": "John Bale (ed.), The lattre examinacion of Anne Askewe (1547); EEBO / Internet Archive (Public Domain, author died 1546)."
+          "citation": "John Bale (ed.), The lattre examinacion of Anne Askewe (1547); EEBO / Internet Archive (Public Domain, author died 1546).",
+          "studio_audio": "/audio/sources/monarchy_religion_power/lesson_1_sB.mp3",
+          "studio_voice_label": "The Latter Examination of Anne A…"
         },
         {
           "id": "monarchy_religion_power_l1_src_c",
@@ -851,7 +857,9 @@ export default {
           "source_context": "Pairing Anne Askew (Protestant martyr) with the Pilgrimage of Grace Oath (Catholic popular uprising) shows pupils that ordinary English people resisted Henry VIII’s religious settlement from both sides.",
           "content": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to the purifying of the nobility, and to expulse all villein blood and evil councillors against the commonwealth from his Grace and his Privy Council of the same.”",
           "text": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to the purifying of the nobility, and to expulse all villein blood and evil councillors against the commonwealth from his Grace and his Privy Council of the same.”",
-          "citation": "Letters and Papers, Foreign and Domestic, Henry VIII, Vol. 11 (July–December 1536); British History Online (Public Domain)."
+          "citation": "Letters and Papers, Foreign and Domestic, Henry VIII, Vol. 11 (July–December 1536); British History Online (Public Domain).",
+          "studio_audio": "/audio/sources/monarchy_religion_power/lesson_1_sC.mp3",
+          "studio_voice_label": "The Pilgrimage of Grace Oath"
         },
         {
           "id": "monarchy_religion_power_l1_src_d",
@@ -2092,7 +2100,7 @@ export default {
       "enquiryQuestion": "Why did Henry VIII break with Rome and destroy the monasteries?",
       "banner_caption": "The Embarkation of Henry VIII at Dover (c. 1540), showing the Tudor warship Henry Grace à Dieu and royal fleet sailing from Dover harbour beneath St George banners.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_cranach_luther_1529",
@@ -2345,7 +2353,9 @@ export default {
               "source_context": "Note provenance for pupils: John Mush was Clitherow’s Catholic confessor writing to honour her as a martyr, yet the legal fact of her pressing to death in York is confirmed by court records.",
               "content": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was put under her back; upon her was laid a quantity of seven or eight hundredweight at the least, which breaking her ribs, caused them to burst forth of the skin.”",
               "text": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was put under her back; upon her was laid a quantity of seven or eight hundredweight at the least, which breaking her ribs, caused them to burst forth of the skin.”",
-              "citation": "John Mush, A True Report of the Life and Martyrdom of Mrs. Margaret Clitherow (1586), in John Morris (ed.), The Troubles of our Catholic Forefathers, Vol. 3 (London, 1877), p. 432; Internet Archive (Public Domain)."
+              "citation": "John Mush, A True Report of the Life and Martyrdom of Mrs. Margaret Clitherow (1586), in John Morris (ed.), The Troubles of our Catholic Forefathers, Vol. 3 (London, 1877), p. 432; Internet Archive (Public Domain).",
+              "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sA.mp3",
+              "studio_voice_label": "The Execution of Margaret Clithe…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In November 1558, twenty-five-year-old Elizabeth Tudor inherited a bitterly divided kingdom. Her Catholic half-sister, Queen Mary I, had restored papal rule and burned almost three hundred Protestants at the stake as heretics. Each Protestant <strong>martyr</strong> died bravely, leaving deep religious anger across England.</p><p class=\"prose-p\">Strict Calvinist Protestants called <strong>Puritans</strong> now returned from European exile. They demanded that Elizabeth purge all Catholic ritual, Latin prayers, and bishops from English churches. Meanwhile, devout Catholics looked toward Elizabeth’s Catholic cousin, Mary, Queen of Scots, who fled Scotland in 1568.</p>"
@@ -2620,7 +2630,9 @@ export default {
           "source_context": "Note provenance for pupils: John Mush was Clitherow’s Catholic confessor writing to honour her as a martyr, yet the legal fact of her pressing to death in York is confirmed by court records.",
           "content": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was put under her back; upon her was laid a quantity of seven or eight hundredweight at the least, which breaking her ribs, caused them to burst forth of the skin.”",
           "text": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was put under her back; upon her was laid a quantity of seven or eight hundredweight at the least, which breaking her ribs, caused them to burst forth of the skin.”",
-          "citation": "John Mush, A True Report of the Life and Martyrdom of Mrs. Margaret Clitherow (1586), in John Morris (ed.), The Troubles of our Catholic Forefathers, Vol. 3 (London, 1877), p. 432; Internet Archive (Public Domain)."
+          "citation": "John Mush, A True Report of the Life and Martyrdom of Mrs. Margaret Clitherow (1586), in John Morris (ed.), The Troubles of our Catholic Forefathers, Vol. 3 (London, 1877), p. 432; Internet Archive (Public Domain).",
+          "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sA.mp3",
+          "studio_voice_label": "The Execution of Margaret Clithe…"
         },
         {
           "id": "monarchy_religion_power_l2_src_b",
@@ -3992,7 +4004,7 @@ export default {
       "enquiryQuestion": "How did Elizabeth I try to settle England’s religious divisions after 1558?",
       "banner_caption": "Contemporary College of Arms manuscript drawing of Queen Elizabeth I’s coronation procession through London (14 January 1559), carried in an open royal litter beneath a canopy of state.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -4551,7 +4563,9 @@ export default {
               "source_context": "Howard’s private dispatch to Burghley is a goldmine for reliability: as the Crown’s own admiral, he had no reason to exaggerate the suffering of his own victorious fleet.",
               "content": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them bestowed in some lodging; and the best I can get is barns and such outhouses; and the relief is small that I can provide for them here. It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
               "text": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them bestowed in some lodging; and the best I can get is barns and such outhouses; and the relief is small that I can provide for them here. It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
-              "citation": "State Papers Domestic, Elizabeth, Vol. CCXIV, No. 66 (10 August 1588); J. K. Laughton (ed.), State Papers Relating to the Defeat of the Spanish Armada (Navy Records Society, 1894); Internet Archive (Public Domain)."
+              "citation": "State Papers Domestic, Elizabeth, Vol. CCXIV, No. 66 (10 August 1588); J. K. Laughton (ed.), State Papers Relating to the Defeat of the Spanish Armada (Navy Records Society, 1894); Internet Archive (Public Domain).",
+              "studio_audio": "/audio/sources/monarchy_religion_power/lesson_3_sE.mp3",
+              "studio_voice_label": "Lord Howard of Effingham on Star…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> On 8 August 1588, English warships attacked the scattered Spaniards at the Battle of Gravelines, blasting wooden <strong>galleon</strong> hulls at close range. Strong winds blew the seasick Duke of Medina Sidonia northward into the North Sea. With the Channel blocked, Spanish captains had to circumnavigate Scotland and Ireland to reach home.</p><p class=\"prose-p\">Fierce Atlantic storms smashed dozens of leaking ships against rocky Irish and Scottish cliffs. Only sixty-seven damaged vessels limped back to Spain. Joyful Elizabeth struck a medal reading \"God blew and they were scattered\", celebrating Protestant England’s survival.</p>",
@@ -4664,7 +4678,9 @@ export default {
           "source_context": "Howard’s private dispatch to Burghley is a goldmine for reliability: as the Crown’s own admiral, he had no reason to exaggerate the suffering of his own victorious fleet.",
           "content": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them bestowed in some lodging; and the best I can get is barns and such outhouses; and the relief is small that I can provide for them here. It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
           "text": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them bestowed in some lodging; and the best I can get is barns and such outhouses; and the relief is small that I can provide for them here. It would grieve any man’s heart to see them that have served so valiantly to die so miserably.”",
-          "citation": "State Papers Domestic, Elizabeth, Vol. CCXIV, No. 66 (10 August 1588); J. K. Laughton (ed.), State Papers Relating to the Defeat of the Spanish Armada (Navy Records Society, 1894); Internet Archive (Public Domain)."
+          "citation": "State Papers Domestic, Elizabeth, Vol. CCXIV, No. 66 (10 August 1588); J. K. Laughton (ed.), State Papers Relating to the Defeat of the Spanish Armada (Navy Records Society, 1894); Internet Archive (Public Domain).",
+          "studio_audio": "/audio/sources/monarchy_religion_power/lesson_3_sE.mp3",
+          "studio_voice_label": "Lord Howard of Effingham on Star…"
         }
       ],
       "teacher_notes": {
@@ -5914,7 +5930,7 @@ export default {
       "enquiryQuestion": "Why did Philip II’s Spanish Armada fail to invade England in 1588?",
       "banner_caption": "Cornelis Claesz van Wieringen’s The Spanish Armada off the English Coast (c. 1620–1625), showing English race-built galleons engaging Philip II’s towering warships in the Channel in 1588.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_loutherbourg_gravelines_1588",
@@ -6167,7 +6183,9 @@ export default {
               "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
               "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
               "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
-              "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain)."
+              "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain).",
+              "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sA.mp3",
+              "studio_voice_label": "Colonel Thomas Rainsborough on E…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crowned in 1625, Stuart monarch King Charles I believed firmly in the <strong>Divine Right of Kings</strong>. He insisted that kings were appointed directly by God and could not be questioned by Parliament. In 1629, after MPs challenged his taxes, Charles dismissed Parliament and began eleven years of <strong>Personal Rule</strong>.</p><p class=\"prose-p\">To raise money without MPs, Charles forced inland towns to pay <strong>Ship Money</strong>, an ancient coastal naval tax. In 1637, wealthy MP John Hampden refused to pay this inland demand. His narrow court defeat stirred angry tax protests across England.</p>",
@@ -6277,7 +6295,9 @@ export default {
               "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
               "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
               "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
-              "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain)."
+              "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain).",
+              "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sC.mp3",
+              "studio_voice_label": "The Leveller Women’s Petition to…"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Early Civil War battles brought deadlock because local militias hated marching far from home. In 1645, Oliver Cromwell and MPs formed a professional national army called the <strong>New Model Army</strong>, led by Sir Thomas Fairfax and Cromwell. Its full-time soldiers and officers were promoted purely on merit rather than noble birth.</p><p class=\"prose-p\">That strict discipline proved decisive at the Battle of Naseby in June 1645. Cromwell’s cavalry wheeled round and smashed the king’s main Royalist army. Capturing Charles’s cannons and secret letters destroyed his remaining hopes of battlefield victory.</p>",
@@ -6408,7 +6428,9 @@ export default {
           "source_context": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas.",
           "content": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
           "text": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government; and I do think that the poorest man in England is not at all bound in a strict sense to that government that he hath not had a voice to put himself under.”",
-          "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain)."
+          "citation": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain).",
+          "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sA.mp3",
+          "studio_voice_label": "Colonel Thomas Rainsborough on E…"
         },
         {
           "id": "monarchy_religion_power_l4_src_b",
@@ -6452,7 +6474,9 @@ export default {
           "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
           "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
           "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
-          "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain)."
+          "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain).",
+          "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sC.mp3",
+          "studio_voice_label": "The Leveller Women’s Petition to…"
         },
         {
           "id": "monarchy_religion_power_l4_src_d",
@@ -7706,7 +7730,7 @@ export default {
       "enquiryQuestion": "Why did conflict with Parliament cost King Charles I his head—and reshape monarchy?",
       "banner_caption": "William Miller after J. M. W. Turner, The Prince of Orange Landing at Torbay, November 1688 (published 1852 after 1832 Tate painting): William of Orange's Protestant fleet arriving off Devon during the Glorious Revolution.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_charles_i_execution",
@@ -8000,7 +8024,9 @@ export default {
               "source_context": "Replacing the duplicate Armada Portrait in Lesson 5 with Mary Astell provides a brilliant synoptic capstone asking pupils: \"Whose power actually shifted between 1517 and 1689?\"",
               "content": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?”",
               "text": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?”",
-              "citation": "Mary Astell, Some Reflections upon Marriage (1700; 1706 Preface; 4th ed. London, 1730), p. 11; Project Gutenberg EBook #61143 (Public Domain)."
+              "citation": "Mary Astell, Some Reflections upon Marriage (1700; 1706 Preface; 4th ed. London, 1730), p. 11; Project Gutenberg EBook #61143 (Public Domain).",
+              "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sB.mp3",
+              "studio_voice_label": "Mary Astell"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under Elizabeth I, shared lawmaking through the <strong>King-in-Parliament</strong>—monarch, Lords, and Commons acting together—grew stronger still. Her 1559 Elizabethan Religious Settlement created a moderate Protestant national church without harsh religious inquisitions. Elizabeth asked her subjects for outward <strong>conformity</strong> rather than fanatical zeal.</p><p class=\"prose-p\">Modest Sunday fines penalised stubborn Catholic recusants while keeping domestic peace across the parishes. Defeating the 1588 Armada convinced generations of English citizens that God protected their island. Together, Protestantism and parliamentary partnership formed the proud core of English identity.</p>",
@@ -8244,7 +8270,9 @@ export default {
           "source_context": "Replacing the duplicate Armada Portrait in Lesson 5 with Mary Astell provides a brilliant synoptic capstone asking pupils: \"Whose power actually shifted between 1517 and 1689?\"",
           "content": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?”",
           "text": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our Masters say it does, in having a standing Rule to live by? And why is Slavery so much condemn’d and strove against in one Case, and so highly applauded, and held so necessary and so sacred in another?”",
-          "citation": "Mary Astell, Some Reflections upon Marriage (1700; 1706 Preface; 4th ed. London, 1730), p. 11; Project Gutenberg EBook #61143 (Public Domain)."
+          "citation": "Mary Astell, Some Reflections upon Marriage (1700; 1706 Preface; 4th ed. London, 1730), p. 11; Project Gutenberg EBook #61143 (Public Domain).",
+          "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sB.mp3",
+          "studio_voice_label": "Mary Astell"
         },
         {
           "id": "monarchy_religion_power_l5_src_c",
@@ -9571,7 +9599,7 @@ export default {
       "enquiryQuestion": "Which turning point shifted power most decisively from monarchs to Parliament?",
       "banner_caption": "Wenceslaus Hollar, Sala Regalis cum Curia West-monasterij, vulgo Westminster Haall (1647, British Museum / Metropolitan Museum of Art): New Palace Yard and Westminster Hall, seat of England's royal law courts, parliamentary state trials, and constitutional struggle.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "extra_videos": [
         {
           "id": "hub_gallery_declaration_of_rights_1689",

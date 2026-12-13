@@ -4,7 +4,7 @@
     "l1_baghdad_cairo_cordoba": [
       {
         "stage": 1,
-        "prose_hash": "09fb5cc3be",
+        "prose_hash": "114bade568",
         "question_hash": "206a08fcdc",
         "passage": [
           {
@@ -28,16 +28,16 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Meanwhile, rival Islamic dynasties in Cairo and Córdoba raced to outshine Baghdad.",
-        "prose_fp": "3c0c077f"
+        "prose_fp": "b7d9aa48"
       },
       {
         "stage": 2,
-        "prose_hash": "6d68dee855",
+        "prose_hash": "a78b2cb4d7",
         "question_hash": "8b0acb11f7",
         "passage": [
           {
             "hint": "Key point 1",
-            "bullet": "Calling themselves rival caliphs to Baghdad, they raised the grand Al-Azhar mosque and college"
+            "bullet": "Fatimid conquerors from North Africa swept across Egypt and built walled Cairo, raising the grand Al-Azhar mosque and college"
           }
         ],
         "context": [],
@@ -56,11 +56,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Across the western Mediterranean, a third rival caliphate arose in Muslim Spain.",
-        "prose_fp": "474a2fa9"
+        "prose_fp": "6a781843"
       },
       {
         "stage": 3,
-        "prose_hash": "51e1d904a0",
+        "prose_hash": "8488264b5b",
         "question_hash": "cb2a87ed16",
         "passage": [
           {
@@ -84,11 +84,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Though Córdoba’s caliphate collapsed in 1031, its books and scientists travelled across Dar al-Islam.",
-        "prose_fp": "29525b9b"
+        "prose_fp": "5f234805"
       },
       {
         "stage": 4,
-        "prose_hash": "9abac5f6da",
+        "prose_hash": "a9b47ca86b",
         "question_hash": "c05229b175",
         "passage": [
           {
@@ -112,11 +112,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Along the same routes moved merchants carrying letters written on identical paper sheets.",
-        "prose_fp": "5088591c"
+        "prose_fp": "18b48325"
       },
       {
         "stage": 5,
-        "prose_hash": "e1e8859f44",
+        "prose_hash": "800481b4db",
         "question_hash": "782b2353f3",
         "passage": [
           {
@@ -140,13 +140,13 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Beyond the Mediterranean, overland caravans and monsoon ships tied this network straight to China.",
-        "prose_fp": "7d3a86e2"
+        "prose_fp": "377a62a3"
       }
     ],
     "l2_silk_roads_indian_ocean": [
       {
         "stage": 1,
-        "prose_hash": "9b1bd55fcc",
+        "prose_hash": "e7db50ab6d",
         "question_hash": "4f24703e0a",
         "passage": [
           {
@@ -175,11 +175,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: At the same time, huge cargo ships moved far heavier goods across the Indian Ocean.",
-        "prose_fp": "46f7adfb"
+        "prose_fp": "8fa5cb8f"
       },
       {
         "stage": 2,
-        "prose_hash": "78781a41b7",
+        "prose_hash": "5fb59d41f4",
         "question_hash": "4568af8a54",
         "passage": [
           {
@@ -208,11 +208,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Then, in the 1200s, a dramatic new empire swept across both steppe and cities.",
-        "prose_fp": "cff4d614"
+        "prose_fp": "cce9d808"
       },
       {
         "stage": 3,
-        "prose_hash": "e3ce645603",
+        "prose_hash": "4fc3637ea6",
         "question_hash": "8d1fdbc53d",
         "passage": [
           {
@@ -241,11 +241,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Safe Mongol roads even carried travellers from China straight to English kings.",
-        "prose_fp": "15ef35d7"
+        "prose_fp": "920afc7c"
       },
       {
         "stage": 4,
-        "prose_hash": "a078b2de2e",
+        "prose_hash": "bbc5581559",
         "question_hash": "3bef46d73e",
         "passage": [
           {
@@ -274,11 +274,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Trade roads carried far more than diplomats and bowls: ideas and deadly germs travelled too.",
-        "prose_fp": "e086fb6a"
+        "prose_fp": "a343909c"
       },
       {
         "stage": 5,
-        "prose_hash": "4142c18f69",
+        "prose_hash": "cd9ef7797f",
         "question_hash": "fa127f390c",
         "passage": [
           {
@@ -307,13 +307,13 @@
           }
         ],
         "watch_out": "Link facts directly to the question: As Mongol unity cracked after 1340, religious and military clashes around the Mediterranean had already reshaped East–West ties.",
-        "prose_fp": "3f00cb3c"
+        "prose_fp": "d01847ed"
       }
     ],
     "l3_first_crusade_1095_1099": [
       {
         "stage": 1,
-        "prose_hash": "578fe69d45",
+        "prose_hash": "460dbc45a0",
         "question_hash": "3cb8f824ad",
         "passage": [
           {
@@ -342,11 +342,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Pope Urban II turned this Byzantine plea for help into a much larger holy war.",
-        "prose_fp": "da3de68f"
+        "prose_fp": "f0a69006"
       },
       {
         "stage": 2,
-        "prose_hash": "1da9576ae9",
+        "prose_hash": "d453e69514",
         "question_hash": "609b65a6a0",
         "passage": [
           {
@@ -375,16 +375,16 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Yet months before knights reached Constantinople, unofficial mobs turned violence inward along the Rhine.",
-        "prose_fp": "dcaec8f9"
+        "prose_fp": "c81c47c8"
       },
       {
         "stage": 3,
-        "prose_hash": "f06746876c",
+        "prose_hash": "d539c42ca7",
         "question_hash": "7bae832a8c",
         "passage": [
           {
             "hint": "Key point 1",
-            "bullet": "Mobs used crusade zeal to excuse theft and murder against Jewish neighbours"
+            "bullet": "In May 1096, rowdy mobs led by German lord Count Emicho twisted holy war into an excuse to murder peaceful Jewish neighbours"
           }
         ],
         "context": [
@@ -408,11 +408,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Meanwhile, when main knightly armies reached Constantinople, suspicion flared between allies.",
-        "prose_fp": "1371471c"
+        "prose_fp": "aa5c2f4a"
       },
       {
         "stage": 4,
-        "prose_hash": "c0bd24c313",
+        "prose_hash": "ac77000089",
         "question_hash": "a2d996f1cd",
         "passage": [
           {
@@ -441,16 +441,16 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Only split Muslim leadership allowed the ragged Frankish army to reach Jerusalem in 1099.",
-        "prose_fp": "63e7169c"
+        "prose_fp": "6db719f2"
       },
       {
         "stage": 5,
-        "prose_hash": "af78aba624",
+        "prose_hash": "62d131ce92",
         "question_hash": "246155f1ba",
         "passage": [
           {
             "hint": "Key point 1",
-            "bullet": "Chroniclers wrote clashing claims"
+            "bullet": "Later writers clashed wildly"
           }
         ],
         "context": [
@@ -474,13 +474,13 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Four new Frankish states now had to govern—or compromise with—their Muslim, Christian, and Jewish neighbours.",
-        "prose_fp": "96bbe678"
+        "prose_fp": "5e67b96f"
       }
     ],
     "l4_crusader_states_coexistence": [
       {
         "stage": 1,
-        "prose_hash": "c78e2bd470",
+        "prose_hash": "4f4db25255",
         "question_hash": "091f415d0a",
         "passage": [
           {
@@ -509,11 +509,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Outside royal palaces, Arab nobles and travellers recorded daily borderland life up close.",
-        "prose_fp": "1fc2d6df"
+        "prose_fp": "b203fdfe"
       },
       {
         "stage": 2,
-        "prose_hash": "327ba4f5fc",
+        "prose_hash": "b4d87cf2b6",
         "question_hash": "5b48b62775",
         "passage": [
           {
@@ -542,11 +542,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Yet outside those trading ports, a fierce new leader was uniting Syria and Egypt.",
-        "prose_fp": "0daeaf03"
+        "prose_fp": "d6fd7474"
       },
       {
         "stage": 3,
-        "prose_hash": "a150d1d7e5",
+        "prose_hash": "277bb8f92d",
         "question_hash": "1adc26e0d4",
         "passage": [
           {
@@ -575,11 +575,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: News of Jerusalem’s fall sparked Europe’s Third Crusade, led by King Richard I of England.",
-        "prose_fp": "2786cce0"
+        "prose_fp": "cd7672a9"
       },
       {
         "stage": 4,
-        "prose_hash": "1b414698c5",
+        "prose_hash": "d44a5a11ae",
         "question_hash": "0e8a2217c4",
         "passage": [
           {
@@ -608,11 +608,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Outremer survived another century until formerly enslaved Mamluk rulers swept the coast.",
-        "prose_fp": "6bfc5617"
+        "prose_fp": "99bc1249"
       },
       {
         "stage": 5,
-        "prose_hash": "4678aedeff",
+        "prose_hash": "0dd37eb85a",
         "question_hash": "11c7f5e193",
         "passage": [
           {
@@ -641,13 +641,13 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Across the Sahara far from Egypt, a golden African empire was rising to global fame.",
-        "prose_fp": "af788ff2"
+        "prose_fp": "ba10066b"
       }
     ],
     "l5_mansa_musa_mali_timbuktu": [
       {
         "stage": 1,
-        "prose_hash": "2fd9541875",
+        "prose_hash": "b8b1e870ce",
         "question_hash": "d9cfae8029",
         "passage": [
           {
@@ -676,11 +676,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Over the next century, Mali turned desert trade routes into steady royal income.",
-        "prose_fp": "e91a4475"
+        "prose_fp": "f88b2339"
       },
       {
         "stage": 2,
-        "prose_hash": "69d50828b7",
+        "prose_hash": "5a1ba6f321",
         "question_hash": "9dcaa72fd1",
         "passage": [
           {
@@ -709,11 +709,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Backed by that rich tax system, Mansa Musa set off across the Sahara in 1324.",
-        "prose_fp": "5870c61e"
+        "prose_fp": "85595e2a"
       },
       {
         "stage": 3,
-        "prose_hash": "f0d13dbb4f",
+        "prose_hash": "7200918b9c",
         "question_hash": "9562893113",
         "passage": [
           {
@@ -742,11 +742,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Returning home, Musa poured trade ties and wealth into the Saharan crossroads of Timbuktu.",
-        "prose_fp": "db0fbf9a"
+        "prose_fp": "7307fdc9"
       },
       {
         "stage": 4,
-        "prose_hash": "ba8b19afe8",
+        "prose_hash": "7253050531",
         "question_hash": "be2ac4313b",
         "passage": [
           {
@@ -775,11 +775,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Together, Mali’s sculptures, mosques, and European maps capture Mali from both inside and outside.",
-        "prose_fp": "6c985402"
+        "prose_fp": "9bced8f0"
       },
       {
         "stage": 5,
-        "prose_hash": "b86e463a92",
+        "prose_hash": "4b119a8758",
         "question_hash": "756d383ba1",
         "passage": [
           {
@@ -808,13 +808,13 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Yet by 1400–1500, Mali’s power was passing to Songhai, Benin, and Great Zimbabwe.",
-        "prose_fp": "25b5ffb5"
+        "prose_fp": "426caaf5"
       }
     ],
     "l6_connected_worlds_before_1500": [
       {
         "stage": 1,
-        "prose_hash": "b3edc15bd5",
+        "prose_hash": "60fcc0a1c5",
         "question_hash": "f567d9dc65",
         "passage": [
           {
@@ -843,11 +843,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Across West Africa, two new African powers expanded Mali’s legacy right up to 1500.",
-        "prose_fp": "ebcff5b1"
+        "prose_fp": "ab2c7894"
       },
       {
         "stage": 2,
-        "prose_hash": "70f7c6984f",
+        "prose_hash": "64ea68cfd0",
         "question_hash": "844c41dc83",
         "passage": [
           {
@@ -876,11 +876,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: South in the rainforest belt, the Kingdom of Benin dealt directly with Europe on its own terms.",
-        "prose_fp": "f3ff6c9f"
+        "prose_fp": "bb55857a"
       },
       {
         "stage": 3,
-        "prose_hash": "7dcf803a00",
+        "prose_hash": "d52e62844f",
         "question_hash": "20a83e1f46",
         "passage": [
           {
@@ -909,11 +909,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Across Africa and Asia before 1500, European newcomers had to accept local royal rules.",
-        "prose_fp": "2066f6e8"
+        "prose_fp": "a4ad2a91"
       },
       {
         "stage": 4,
-        "prose_hash": "a60f07809e",
+        "prose_hash": "f8324dd217",
         "question_hash": "e0248a1029",
         "passage": [
           {
@@ -942,11 +942,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Understanding this balanced medieval world explains why oceanic shifts after 1492–1498 changed everything.",
-        "prose_fp": "7ae434f4"
+        "prose_fp": "4dea5416"
       },
       {
         "stage": 5,
-        "prose_hash": "dba4a63768",
+        "prose_hash": "4367e52d4c",
         "question_hash": "ba52eb56a9",
         "passage": [
           {
@@ -975,7 +975,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: In Year 8, you will trace how those post-1500 sea empires later tipped global power toward Europe.",
-        "prose_fp": "4dfde481"
+        "prose_fp": "b01638e2"
       }
     ]
   }

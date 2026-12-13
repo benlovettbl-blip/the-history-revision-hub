@@ -71,6 +71,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'aqa_power_people',
   'aqa_migration_empires',
   'russia_soviet_union',
+  'maos_china',
   'age_of_revolutions',
   'masterpiece_gallery',
 ]);
@@ -98,6 +99,7 @@ export const UNITS_WITH_OVERTURES = new Set([
   'aqa_norman_england',
   'aqa_conflict_asia',
   'russia_soviet_union',
+  'maos_china',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);

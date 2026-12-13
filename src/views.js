@@ -4417,7 +4417,7 @@ export async function renderReadingView(options = {}) {
     return;
   }
 
-  const guidedReadingData = unitData.guided_reading || [];
+  const guidedReadingData = Array.isArray(unitData.guided_reading) ? unitData.guided_reading : [];
 
   const urlParams = new URLSearchParams(window.location.search);
   const rawLesson = options && options.rawLesson ? options.rawLesson : urlParams.get('lesson');

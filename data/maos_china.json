@@ -17433,20 +17433,20 @@
         {
           "id": "mc_l14_source_a",
           "letter": "A",
-          "title": "Women Preparing Food Inside a People’s Commune Canteen Kitchen (1958)",
+          "title": "Canteen Cooks Plating Uniform Meals Inside a People’s Commune Kitchen (1958)",
           "type": "image",
-          "provenance": "Contemporary 1958 official publicity photograph showing women cooking in large cauldrons inside an early Great Leap People’s Commune kitchen.",
+          "provenance": "Contemporary 1958 official publicity photograph showing masked canteen cooks in white caps arranging rows of identical food bowls inside an early Great Leap People’s Commune kitchen.",
           "citation": "People’s Commune kitchen, 1958 (Wikimedia Commons / Public Domain).",
           "question_badge": "Source Inference",
           "question_type": "Visual Inference",
           "question": "What can a historian infer from Source A about how People’s Communes aimed to change women’s domestic work in 1958?",
-          "model_answer": "Source A shows several women ladling food together from huge brick cauldrons rather than cooking alone at small family stoves, suggesting communes aimed to replace private housework with collective dining. Moving meals into central halls was intended to free remaining peasant women for field labour.",
+          "model_answer": "Source A shows masked cooks in white caps plating dozens of identical ceramic bowls along a communal counter rather than families cooking at home, suggesting communes aimed to replace private housework with organised collective dining. Shifting daily meal preparation into central canteens was meant to free peasant women for collective farm labour.",
           "context": "In practice, badly supplied commune canteens often broke down or ran out of grain during the 1959–61 Great Famine.",
           "source_context": "In practice, badly supplied commune canteens often broke down or ran out of grain during the 1959–61 Great Famine.",
           "image": "/images/maos_china/l14_s1_commune_kitchen_women.jpg",
           "src": "/images/maos_china/l14_s1_commune_kitchen_women.jpg",
-          "image_alt": "Women preparing communal meals around brick stoves inside a 1958 People’s Commune kitchen",
-          "caption": "Communal canteen kitchen replacing individual family cooking in 1958 (Public Domain)."
+          "image_alt": "Two masked cooks in white caps arranging rows of identical white food bowls across a long table inside a 1958 People’s Commune kitchen",
+          "caption": "Masked canteen cooks plating rows of uniform bowls inside a 1958 People’s Commune kitchen (Public Domain)."
         },
         {
           "id": "mc_l14_source_b",
@@ -17470,20 +17470,20 @@
         {
           "id": "mc_l14_source_c",
           "letter": "C",
-          "title": "Chairman Mao Zedong with Dazhai Model Brigade Leader Chen Yonggui (1966)",
+          "title": "Female Exhibition Guide Briefing Senior CCP Leaders on the Dazhai Model (1966)",
           "type": "image",
-          "provenance": "Published February 1966 China Pictorial feature promoting the Dazhai model agricultural brigade, where women’s Iron Girls teams laboured alongside villagers to build terraced fields.",
+          "provenance": "Published February 1966 China Pictorial feature on the national \"Learn from Dazhai in Agriculture\" exhibition, showing a female guide pointing across a 3D terraced-farming relief model for Zhou Enlai, Chen Yi, Zhu De, and Deng Xiaoping.",
           "citation": "China Pictorial \"Learn from Dazhai in Agriculture\" (Feb 1966 / Wikimedia Commons / Public Domain).",
           "question_badge": "Author’s Purpose",
           "question_type": "State Campaign Imagery",
-          "question": "Why did state magazines promote Dazhai model leaders alongside campaigns like \"Iron Girls\" in 1966?",
-          "model_answer": "Source C shows Mao greeting peasant brigade leader Chen Yonggui in front of praising headlines for \"In Agriculture, Learn from Dazhai,\" a village famous for women’s heavy terracing teams. Propagandists promoted Dazhai so rural men and women would work harder without demanding private wages or extra grain.",
+          "question": "Why did state magazines promote the Dazhai agricultural model alongside campaigns like \"Iron Girls\" in 1966?",
+          "model_answer": "Source C shows a young female guide in a Mao jacket briefing senior male leaders including Zhou Enlai and Deng Xiaoping beside slogans demanding war on barren mountains and agricultural modernisation. State magazines showcased educated women and the Dazhai model to inspire rural men and women to work harder without private wages, even though top Party power remained overwhelmingly male.",
           "context": "Dazhai women won national fame for hauling earth in freezing winter, yet brigade accounts still paid top female workers fewer work-points than men.",
           "source_context": "Dazhai women won national fame for hauling earth in freezing winter, yet brigade accounts still paid top female workers fewer work-points than men.",
           "image": "/images/maos_china/l14_s3_dazhai_women_labour.jpg",
           "src": "/images/maos_china/l14_s3_dazhai_women_labour.jpg",
-          "image_alt": "1966 China Pictorial photograph showing Chairman Mao shaking hands with Dazhai agricultural brigade leader Chen Yonggui",
-          "caption": "Chairman Mao greeting Dazhai brigade leader Chen Yonggui in 1966 China Pictorial celebrating collective labour (Public Domain)."
+          "image_alt": "1966 China Pictorial photograph showing a female guide using a pointer wand over a 3D agricultural relief table before Zhou Enlai, Chen Yi, Zhu De, and Deng Xiaoping",
+          "caption": "Female guide briefing senior CCP leaders (Zhou Enlai, Chen Yi, Zhu De, and Deng Xiaoping) at a 1966 \"Learn from Dazhai in Agriculture\" exhibition in China Pictorial (Public Domain)."
         },
         {
           "id": "mc_l14_source_d",
@@ -17826,39 +17826,39 @@
               {
                 "label": "Source A",
                 "image": "/images/maos_china/l14_s1_commune_kitchen_women.jpg",
-                "caption": "Communal canteen kitchen replacing individual family cooking in 1958 (Public Domain)."
+                "caption": "Masked canteen cooks plating rows of uniform bowls inside a 1958 People’s Commune kitchen (Public Domain)."
               }
             ],
             "prompt": "Make two inferences clearly supported by visual evidence in Source A.",
             "examiner_tip": "Do not bring in famine dates unless you are sticking strictly to what Source A depicts.",
             "scaffolding": [
-              "Inference 1: Cooking shifted from separate homes to mass communal catering + giant brick cauldrons detail.",
-              "Inference 2: Women still overwhelmingly did the kitchen labour + female cooks ladling food detail."
+              "Inference 1: Cooking shifted from separate family homes to mass communal catering + rows of identical white bowls on the counter detail.",
+              "Inference 2: State publicity portrayed collective canteens as modern, orderly, and hygienic + cooks wearing white caps and face masks detail."
             ],
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Surface Description",
                 "score": "1 / 4 Marks",
                 "level": "Level 1 (Description)",
-                "text": "<p>Source A shows women in aprons standing around big pots cooking food inside a kitchen building.</p>",
+                "text": "<p>Source A shows two cooks wearing white caps and face masks placing many white bowls of food onto a table.</p>",
                 "verdict": "Level 1 (1/4) — Describes the 1958 photo without making supported inferences."
               },
               "tier_2m": {
                 "title": "2/4 One Supported Inference",
                 "score": "2 / 4 Marks",
                 "level": "Level 2 (Partial)",
-                "text": "<p>I can infer from Source A that communes tried to end individual home cooking in favour of feeding entire villages together. This is shown by the huge industrial-scale cauldrons built into long brick stoves rather than small family hearths.</p>",
+                "text": "<p>I can infer from Source A that communes tried to end individual home cooking in favour of feeding entire villages together. This is shown by dozens of identical ceramic bowls lined up across a long canteen counter.</p>",
                 "verdict": "Level 2 (2/4) — One clean supported inference; needs a second distinct inference for 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Two Supported Inferences",
                 "score": "4 / 4 Marks",
                 "level": "Level 2 (Full Marks)",
-                "text": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering. This is shown by the enormous cauldrons embedded in a brick stove large enough to cook for dozens or hundreds of villagers at once.</p><p>Second, I can infer that preparing meals in communes still remained largely women’s work rather than being shared equally with men. This is shown by all visible workers ladling and stirring around the huge pots being women in aprons.</p>",
+                "text": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering to free women for field work. This is shown by dozens of identical ceramic bowls lined up in rows across the canteen table.</p><p>Second, I can infer that Party publicity promoted communal canteens as modern, orderly, and hygienic institutions. This is shown by both canteen cooks wearing white cloth caps and protective face masks while portioning uniform meals.</p>",
                 "verdict": "Level 2 (4/4) — Two perceptive, directly supported inferences from Source A."
               }
             },
-            "model": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering. This is shown by the enormous cauldrons embedded in a brick stove large enough to cook for dozens or hundreds of villagers at once.</p><p>Second, I can infer that preparing meals in communes still remained largely women’s work rather than being shared equally with men. This is shown by all visible workers ladling and stirring around the huge pots being women in aprons.</p>"
+            "model": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering to free women for field work. This is shown by dozens of identical ceramic bowls lined up in rows across the canteen table.</p><p>Second, I can infer that Party publicity promoted communal canteens as modern, orderly, and hygienic institutions. This is shown by both canteen cooks wearing white cloth caps and protective face masks while portioning uniform meals.</p>"
           },
           {
             "id": "mc_l14_exam_q2",
@@ -17946,7 +17946,7 @@
         "misconceptions": "Students sometimes assume Mao achieved complete gender equality overnight in 1950; stress both real leaps (ending foot binding, rising jobs/literacy) and real limits (lower rural work-points, <13% female CCP members, unpaid home chores).",
         "send_adaptation": "Use the 3-phase Continuity Organiser (Pre-1949 → 1949–57 → 1958–76) to separate change from continuity clearly.",
         "stretch_challenge": "Link directly to KT4 Section B Debate (did CCP reforms transform women’s liberation or leave patriarchy intact?).",
-        "source_context": "Commune canteen kitchen (Source A), 1950 Marriage Law (Source B), Mao & Dazhai leader Chen Yonggui (Source C), Shanxi peasant woman (Source D), and Shanghai textile mother (Source E). Class Discussion: Why could the CCP pass laws banning foot binding and arranged marriages fairly quickly, yet struggle to make men share housework or pay women equal work-points?"
+        "source_context": "Commune canteen kitchen (Source A), 1950 Marriage Law (Source B), Female guide briefing senior CCP leaders on Dazhai (Source C), Shanxi peasant woman (Source D), and Shanghai textile mother (Source E). Class Discussion: Why could the CCP pass laws banning foot binding and arranged marriages fairly quickly, yet struggle to make men share housework or pay women equal work-points?"
       },
       "visual_story_sheet": {
         "id": "mc_vss_l14",
@@ -19871,20 +19871,20 @@
         {
           "id": "mc_l16_source_a",
           "letter": "A",
-          "title": "White Horse Temple in Luoyang — One of China’s Oldest Buddhist Sites Ransacked in 1966",
+          "title": "White Horse Temple in Luoyang — Painted Buddhist Guardian Statues Inside One of China’s Oldest Temples",
           "type": "image",
-          "provenance": "Photograph of the historic White Horse Temple (founded AD 68) in Luoyang, whose monks were evicted and shrines ransacked during the 1966 Four Olds assault.",
+          "provenance": "Interior photograph of the historic White Horse Temple (founded AD 68) in Luoyang, showing monumental painted Buddhist guardian statues behind crimson pillars; monks were evicted and shrines ransacked during the 1966 Four Olds assault.",
           "citation": "White Horse Temple, Luoyang (Wikimedia Commons / CC0).",
           "question_badge": "Source Inference",
           "question_type": "Visual Inference",
           "question": "What can a historian infer from Source A about why Buddhist heritage became a target of Mao’s Cultural Revolution?",
-          "model_answer": "Source A shows sweeping upturned eaves, carved courtyards, and towering ancient monastery gates built centuries before Communist rule. To Red Guards hunting the Four Olds, grand traditional temples looked like towering monuments to feudal superstition that competed visually with Chairman Mao.",
+          "model_answer": "Source A shows towering, richly gilded Buddhist guardian statues with fierce expressions framed by tall crimson pillars and ornate painted timber beams from centuries before Communist rule. To Red Guards hunting the Four Olds, such dramatic religious icons looked like powerful symbols of feudal superstition that competed with loyalty to Chairman Mao.",
           "context": "Across China and Tibet, thousands of Buddhist monasteries were locked, converted into barracks or warehouses, or demolished after 1959 and 1966.",
           "source_context": "Across China and Tibet, thousands of Buddhist monasteries were locked, converted into barracks or warehouses, or demolished after 1959 and 1966.",
           "image": "/images/maos_china/l16_s1_white_horse_temple.jpg",
           "src": "/images/maos_china/l16_s1_white_horse_temple.jpg",
-          "image_alt": "Ancient Chinese wooden temple halls and sweeping tiled roofs at Luoyang White Horse Buddhist Temple",
-          "caption": "White Horse Temple, Luoyang—historic Buddhist sanctuary sacked during 1966 attacks on religion (CC0)."
+          "image_alt": "Monumental painted and gilded Buddhist Heavenly King guardian statues behind crimson wooden pillars beneath ornate painted timber beams inside White Horse Temple, Luoyang",
+          "caption": "Painted Buddhist guardian statues inside White Horse Temple, Luoyang—historic sanctuary ransacked during 1966 attacks on religion (CC0)."
         },
         {
           "id": "mc_l16_source_b",
@@ -20266,39 +20266,39 @@
               {
                 "label": "Source A",
                 "image": "/images/maos_china/l16_s1_white_horse_temple.jpg",
-                "caption": "White Horse Temple, Luoyang—historic Buddhist sanctuary sacked during 1966 attacks on religion (CC0)."
+                "caption": "Painted Buddhist guardian statues inside White Horse Temple, Luoyang—historic sanctuary ransacked during 1966 attacks on religion (CC0)."
               }
             ],
             "prompt": "Make two inferences clearly backed by visible features in Source A.",
             "examiner_tip": "Support each inference from visual details in the temple photograph.",
             "scaffolding": [
-              "Inference 1: Visible symbols of ancient pre-Communist imperial tradition + ornate upturned roofs & stone archways detail.",
-              "Inference 2: Imposing scale rivalled CCP public buildings + huge enclosed courtyard temple complex detail."
+              "Inference 1: Visible symbols of ancient pre-Communist religious belief + crowned gilded guardian statues & ornate painted timber beams detail.",
+              "Inference 2: Dramatic sacred imagery inspired awe that rivalled CCP loyalty + towering fierce-eyed statues framed behind crimson temple pillars detail."
             ],
             "model_tiers": {
               "tier_1m": {
                 "title": "1/4 Surface Description",
                 "score": "1 / 4 Marks",
                 "level": "Level 1 (Description)",
-                "text": "<p>Source A shows an old Chinese temple with curved grey roofs, red pillars, and stone slabs across a wide courtyard.</p>",
+                "text": "<p>Source A shows two large painted Buddhist statues wearing gold crowns seated behind red wooden pillars inside a temple.</p>",
                 "verdict": "Level 1 (1/4) — Describes the temple architecture without drawing inferences."
               },
               "tier_2m": {
                 "title": "2/4 One Supported Inference",
                 "score": "2 / 4 Marks",
                 "level": "Level 2 (Partial)",
-                "text": "<p>I can infer from Source A that Buddhist temples stood out unmistakably as symbols of China’s ancient non-communist past. This is shown by the ornate sweeping eaves, carved brackets, and centuries-old tiled halls dominating the skyline.</p>",
+                "text": "<p>I can infer from Source A that Buddhist temples stood out unmistakably as symbols of China’s ancient non-communist past. This is shown by the ornate painted timber beams and richly gilded crowned guardian statues inside the hall.</p>",
                 "verdict": "Level 2 (2/4) — One clean supported inference; needs a second distinct inference for 4/4."
               },
               "tier_4m": {
                 "title": "4/4 Two Supported Inferences",
                 "score": "4 / 4 Marks",
                 "level": "Level 2 (Full Marks)",
-                "text": "<p>First, I can infer from Source A that ancient temples represented China’s pre-revolutionary imperial past that Red Guards wanted erased. This is shown by the traditional upturned tiled roofs, carved pillars, and historic stone halls.</p><p>Second, I can infer that major Buddhist sites formed large, respected centres capable of competing with Party loyalty. This is shown by the spacious multi-hall walled complex built to draw large crowds of worshippers.</p>",
+                "text": "<p>First, I can infer from Source A that ancient temples preserved China’s pre-revolutionary religious heritage that Red Guards wanted erased. This is shown by the crowned, richly gilded Buddhist guardian statues and ornate painted ceiling beams inside the hall.</p><p>Second, I can infer that sacred temple art commanded deep spiritual awe capable of competing with Party loyalty. This is shown by the towering, fierce-eyed guardian figures framed dramatically behind tall crimson temple pillars.</p>",
                 "verdict": "Level 2 (4/4) — Two distinct inferences clearly tied to features in Source A."
               }
             },
-            "model": "<p>First, I can infer from Source A that ancient temples represented China’s pre-revolutionary imperial past that Red Guards wanted erased. This is shown by the traditional upturned tiled roofs, carved pillars, and historic stone halls.</p><p>Second, I can infer that major Buddhist sites formed large, respected centres capable of competing with Party loyalty. This is shown by the spacious multi-hall walled complex built to draw large crowds of worshippers.</p>"
+            "model": "<p>First, I can infer from Source A that ancient temples preserved China’s pre-revolutionary religious heritage that Red Guards wanted erased. This is shown by the crowned, richly gilded Buddhist guardian statues and ornate painted ceiling beams inside the hall.</p><p>Second, I can infer that sacred temple art commanded deep spiritual awe capable of competing with Party loyalty. This is shown by the towering, fierce-eyed guardian figures framed dramatically behind tall crimson temple pillars.</p>"
           },
           {
             "id": "mc_l16_exam_q2",

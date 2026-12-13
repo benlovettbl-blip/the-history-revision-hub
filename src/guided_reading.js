@@ -21,6 +21,18 @@ import {
 } from './engine/speech.js';
 
 const COMFORT_STORAGE_KEY = 'hh_literary_comfort_v1';
+let cachedEditorialPromise = null;
+
+function loadLiteraryEditorialJson() {
+  if (typeof fetch !== 'function') return Promise.resolve({});
+  if (!cachedEditorialPromise) {
+    cachedEditorialPromise = fetch(getAssetUrl('/data/literary_companion_editorial.json'))
+      .then((res) => (res.ok ? res.json() : {}))
+      .catch(() => ({}));
+  }
+  return cachedEditorialPromise;
+}
+
 const UPPER_KS3_UNITS = new Set([
   'medieval_world_connected',
   'monarchy_religion_power',
@@ -45,7 +57,7 @@ function loadComfortPrefs() {
       if (raw) {
         const parsed = JSON.parse(raw);
         return {
-          tint: ['white', 'cream', 'sage'].includes(parsed.tint) ? parsed.tint : 'white',
+          tint: ['white', 'cream', 'sage'].includes(parsed.tint) ? parsed.tint : 'cream',
           font: parsed.font === 'sans' ? 'sans' : 'serif',
           size: parsed.size === 'large' ? 'large' : 'normal',
           readMode: ['aloud', 'listen', 'shared'].includes(parsed.readMode) ? parsed.readMode : 'aloud',
@@ -54,7 +66,7 @@ function loadComfortPrefs() {
       }
     }
   } catch (_) {}
-  return { tint: 'white', font: 'serif', size: 'normal', readMode: 'aloud', turnsSwapped: false };
+  return { tint: 'cream', font: 'serif', size: 'normal', readMode: 'aloud', turnsSwapped: false };
 }
 
 function saveComfortPrefs(prefs) {
@@ -125,53 +137,98 @@ export function ensureGuidedReadingStyles() {
     .reading-mobile-select-wrap {
       display: none;
     }
-    .reading-howto-drawer {
-      background: #f8fafc;
-      border-bottom: 1px solid #e2e8f0;
-      padding: 9px 22px;
+    .guided-reading-card {
+      container: reading-card / inline-size;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      border: 1.5px solid #cbd5e1;
+      overflow: hidden;
     }
-    .reading-howto-drawer > summary {
+    .reading-v3-header {
+      padding: 16px 24px 13px 24px;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+      border-bottom: 1.5px solid #e2e8f0;
+    }
+    .reading-v3-kicker-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 7px;
+    }
+    .reading-v3-lead {
+      font-size: 0.92rem;
+      line-height: 1.46;
+      color: #475569;
+      margin: 6px 0 0 0;
+      max-width: 74ch;
+    }
+    .reading-era-opener {
+      margin-top: 9px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 4px solid #d97706;
+      border-radius: 7px;
+      padding: 6px 11px;
+    }
+    .reading-era-opener > summary {
       list-style: none;
       cursor: pointer;
       user-select: none;
-      outline: none;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #92400e;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
     }
-    .reading-howto-drawer > summary::-webkit-details-marker {
+    .reading-era-opener > summary::-webkit-details-marker {
       display: none;
     }
-    .reading-howto-drawer[open] .howto-chevron {
+    .reading-era-opener[open] .era-opener-chevron {
       transform: rotate(180deg);
     }
-    .reading-how-to-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 10px;
-      margin-top: 10px;
-      padding-bottom: 4px;
+    .reading-v3-controls-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 7px 11px;
+      margin-bottom: 12px;
     }
-    .reading-hero-grid {
+    .reading-v3-spread {
       display: grid;
-      grid-template-columns: 248px minmax(0, 1fr);
-      gap: 22px;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
       align-items: start;
-      padding: 20px 24px;
-      background: #ffffff;
-      border-bottom: 1.5px solid #e2e8f0;
     }
-    .reading-hero-cover-col {
+    @container reading-card (inline-size >= 820px) {
+      .reading-v3-spread:not(.is-plain-open) {
+        grid-template-columns: minmax(0, 1fr) 288px;
+        gap: 24px;
+      }
+    }
+    .reading-margin-rail {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      width: 100%;
+      gap: 14px;
+      min-width: 0;
     }
     .reading-hero-cover-frame {
       position: relative;
-      background: #f1f5f9;
+      background: #f8fafc;
       border: 1.5px solid #cbd5e1;
       border-radius: 8px;
       overflow: hidden;
-      min-height: 152px;
-      max-height: 224px;
+      aspect-ratio: 4 / 3;
+      width: 100%;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -185,7 +242,7 @@ export function ensureGuidedReadingStyles() {
     }
     .reading-hero-cover-frame img {
       max-width: 100%;
-      max-height: 210px;
+      max-height: 100%;
       width: auto;
       height: auto;
       display: block;
@@ -207,18 +264,69 @@ export function ensureGuidedReadingStyles() {
       gap: 5px;
       pointer-events: none;
     }
-    .reading-hero-meta-col {
+    .reading-whispers-panel {
+      background: #ffffff;
+      border-top: 2.5px solid #0284c7;
+      padding-top: 9px;
+    }
+    .reading-whispers-kicker {
+      font-size: 0.72rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #0369a1;
+      margin-bottom: 8px;
       display: flex;
-      flex-direction: column;
-      gap: 10px;
-      min-width: 0;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .reading-whisper-item {
+      padding: 7px 0;
+      border-bottom: 1px dashed #cbd5e1;
+    }
+    .reading-whisper-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .reading-provenance-drawer {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      color: #334155;
+    }
+    .reading-provenance-drawer > summary {
+      list-style: none;
+      cursor: pointer;
+      user-select: none;
+      font-weight: 800;
+      font-size: 0.76rem;
+      color: #1e3a8a;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .reading-provenance-drawer > summary::-webkit-details-marker {
+      display: none;
+    }
+    .reading-provenance-drawer[open] .prov-chevron {
+      transform: rotate(180deg);
     }
     .reading-book-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.36rem, 1.08rem + 1.25vw, 1.84rem);
+      font-weight: 900;
+      color: #0f172a;
+      line-height: 1.18;
+      margin: 0 0 4px 0;
       word-break: break-word;
       overflow-wrap: break-word;
     }
     .reading-extract-section {
-      padding: 22px 26px 28px 26px;
+      padding: 16px 24px 26px 24px;
       background: #ffffff;
       width: 100%;
       box-sizing: border-box;
@@ -263,9 +371,9 @@ export function ensureGuidedReadingStyles() {
     }
     .reading-extract-sheet {
       max-width: 68ch;
-      margin: 0 auto;
-      padding: 26px 32px;
-      border-radius: 12px;
+      margin: 0;
+      padding: 24px 28px;
+      border-radius: 11px;
       border: 1.5px solid #e2e8f0;
       background: #ffffff;
       transition: background-color 0.2s ease, max-width 0.15s ease;
@@ -277,8 +385,8 @@ export function ensureGuidedReadingStyles() {
       max-width: 100%;
     }
     .reading-extract-sheet.tint-cream {
-      background: #fdf8eb;
-      border-color: #e9dcc0;
+      background: #fdfaf3;
+      border-color: #e6dec8;
     }
     .reading-extract-sheet.tint-sage {
       background: #f1f7f2;
@@ -519,8 +627,18 @@ export function ensureGuidedReadingStyles() {
       font-size: 1.22rem;
     }
     .reading-extract-body p.reading-prose-para {
-      margin: 0 0 1.28rem 0;
+      margin: 0 0 1.24rem 0;
       text-indent: 0;
+    }
+    .reading-extract-sheet:not(.mode-shared) .reading-extract-body p.reading-prose-para.has-dropcap::first-letter {
+      float: left;
+      font-family: 'Outfit', 'Inter', sans-serif;
+      font-weight: 800;
+      font-size: 2.95rem;
+      line-height: 0.84;
+      padding-top: 0.08rem;
+      padding-right: 0.48rem;
+      color: #1e3a8a;
     }
     .reading-extract-body p.reading-prose-para:last-child {
       margin-bottom: 0;
@@ -536,17 +654,6 @@ export function ensureGuidedReadingStyles() {
     }
     .reading-extract-body .reading-stanza:last-child {
       margin-bottom: 0;
-    }
-    .reading-lexicon-vault {
-      margin-bottom: 22px;
-      padding: 16px 18px;
-      background: #f8fafc;
-      border-radius: 10px;
-      border: 1.5px solid #e2e8f0;
-    }
-    .reading-lexicon-card:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 4px 10px rgba(0,0,0,0.06) !important;
     }
     .story-mcq-grid {
       display: grid;
@@ -591,8 +698,10 @@ export function ensureGuidedReadingStyles() {
       .reading-masthead,
       .reading-tab-bar,
       .reading-mobile-select-wrap,
-      .reading-howto-drawer,
-      .reading-hero-cover-col,
+      .reading-era-opener,
+      .reading-v3-controls-bar,
+      .reading-hero-cover-frame,
+      .reading-provenance-drawer,
       .reading-mode-bar,
       .reading-mode-helper,
       .reading-col-pill,
@@ -606,6 +715,14 @@ export function ensureGuidedReadingStyles() {
       .parent-guide-details,
       .no-print-reading {
         display: none !important;
+      }
+      .reading-v3-spread {
+        display: block !important;
+      }
+      .reading-whispers-panel {
+        margin-top: 10px !important;
+        padding-top: 6px !important;
+        border-top: 1.5px solid #000000 !important;
       }
       .reading-extract-sheet.mode-shared [data-turn] {
         background: transparent !important;
@@ -633,8 +750,7 @@ export function ensureGuidedReadingStyles() {
         border: none !important;
         box-shadow: none !important;
       }
-      .reading-hero-grid {
-        display: block !important;
+      .reading-v3-header {
         padding: 0 0 8px 0 !important;
         background: #ffffff !important;
         border-bottom: 1px solid #000000 !important;
@@ -645,17 +761,6 @@ export function ensureGuidedReadingStyles() {
       }
       .reading-extract-section {
         padding: 8px 0 0 0 !important;
-      }
-      .reading-lexicon-vault {
-        padding: 8px 10px !important;
-        margin-bottom: 10px !important;
-        background: #ffffff !important;
-        border: 1px solid #000000 !important;
-      }
-      .reading-lexicon-card {
-        padding: 5px 8px !important;
-        border: 1px solid #000000 !important;
-        box-shadow: none !important;
       }
       .reading-extract-sheet {
         max-width: 100% !important;
@@ -733,49 +838,18 @@ export function ensureGuidedReadingStyles() {
         padding: 7px 11px;
         box-shadow: 0 1px 4px rgba(15,23,42,0.05);
       }
-      .literary-companion-studio .reading-howto-drawer {
-        padding: 8px 12px !important;
-      }
-      .literary-companion-studio .reading-hero-grid {
-        grid-template-columns: 1fr !important;
-        gap: 12px !important;
-        padding: 14px 13px !important;
-      }
-      .literary-companion-studio .reading-hero-meta-col {
-        order: 1 !important;
-        width: 100% !important;
-        gap: 8px !important;
-      }
-      .literary-companion-studio .reading-hero-cover-col {
-        order: 2 !important;
-        width: 100% !important;
-        gap: 6px !important;
-      }
-      .reading-hero-cover-frame {
-        min-height: 120px !important;
-        max-height: 185px !important;
-      }
-      .reading-hero-cover-frame img {
-        max-height: 170px !important;
-      }
-      .reading-book-title {
-        font-size: 1.32rem !important;
-        line-height: 1.24 !important;
+      .literary-companion-studio .reading-v3-header {
+        padding: 13px 13px 11px 13px !important;
       }
       .reading-extract-section {
-        padding: 14px 11px 18px 11px !important;
+        padding: 12px 12px 18px 12px !important;
       }
-      .reading-lexicon-vault {
-        padding: 12px 12px !important;
-        margin-bottom: 16px !important;
-      }
-      .reading-lexicon-grid {
-        grid-template-columns: 1fr !important;
-        gap: 9px !important;
+      #reading-mobile-enquiry-select {
+        font-size: 16px !important;
       }
       .audio-docked-bar {
         position: static !important;
-        padding: 10px 11px !important;
+        padding: 9px 11px !important;
         gap: 8px !important;
       }
       .hide-print-on-phone {
@@ -783,7 +857,7 @@ export function ensureGuidedReadingStyles() {
       }
       .reading-extract-sheet {
         max-width: 100% !important;
-        padding: 14px 13px !important;
+        padding: 15px 14px !important;
         border-radius: 9px !important;
       }
       .reading-mode-bar {
@@ -1113,46 +1187,34 @@ function cleanDeduplicatedSubtype(rawSubtype, pillLabel) {
   return s;
 }
 
-function renderKeyWordsStepHTML(items) {
+function renderWordWhispersRailHTML(items) {
   if (!items || items.length === 0) return '';
 
   return `
-    <div class="reading-lexicon-vault">
-      <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 11px; flex-wrap: wrap; gap: 8px;">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <div style="width: 28px; height: 28px; border-radius: 50%; background: #0284c7; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 0.82rem; font-weight: 900; flex-shrink: 0;">
-            1
-          </div>
-          <div>
-            <h3 style="margin: 0; font-size: 0.99rem; font-weight: 800; color: #0f172a;">
-              Step 1 · Key Words Before Reading
-            </h3>
-          </div>
-        </div>
-        <span class="no-print-reading" style="font-size: 0.74rem; font-weight: 600; color: #475569;">
-          Tap any blue pronunciation pill to hear the word spoken aloud
+    <div class="reading-whispers-panel" aria-label="Word Whispers vocabulary help">
+      <div class="reading-whispers-kicker">
+        <span>Word Whispers</span>
+        <span class="no-print-reading" style="font-size: 0.68rem; font-weight: 600; text-transform: none; letter-spacing: 0; color: #64748b;">
+          Tap pill to hear
         </span>
       </div>
-
-      <div class="reading-lexicon-grid" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;">
+      <div>
         ${items
           .map(
             (item) => `
-          <div class="reading-lexicon-card" style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 4px solid #0284c7; border-radius: 8px; padding: 10px 13px; box-shadow: 0 1px 3px rgba(0,0,0,0.02); display: flex; flex-direction: column; gap: 4px; transition: transform 0.15s ease, box-shadow 0.15s ease;">
-            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-              <span style="font-size: 0.93rem; font-weight: 800; color: #0f172a;">
-                ${item.term}
-              </span>
+          <div class="reading-whisper-item">
+            <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 3px;">
+              <strong style="font-size: 0.85rem; color: #0f172a;">${item.term}</strong>
               ${
                 item.pronunciation
                   ? `<button type="button" class="vocab-pronounce-btn no-print-reading" data-speak-term="${String(item.term || '').replace(/"/g, '&quot;')}" title="Tap to hear '${String(item.term || '').replace(/"/g, '&quot;')}' pronounced aloud">
-                      <i class="fa-solid fa-volume-high" style="font-size: 0.66rem;"></i>
+                      <i class="fa-solid fa-volume-high" style="font-size: 0.62rem;"></i>
                       <span>${item.pronunciation}</span>
                     </button>`
                   : ''
               }
             </div>
-            <div style="font-size: 0.85rem; color: #334155; line-height: 1.44;">
+            <div style="font-size: 0.8rem; color: #475569; line-height: 1.4;">
               ${item.def}
             </div>
           </div>
@@ -1161,36 +1223,6 @@ function renderKeyWordsStepHTML(items) {
           .join('')}
       </div>
     </div>
-  `;
-}
-
-function renderCollapsibleHowToHTML(isUpperKs3, noun) {
-  return `
-    <details class="reading-howto-drawer">
-      <summary style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
-        <span style="font-size: 0.79rem; font-weight: 700; color: #1e3a8a; display: inline-flex; align-items: center; gap: 7px;">
-          <i class="fa-solid fa-circle-info" style="color: #2563eb;"></i>
-          <span>${isUpperKs3 ? 'How This 5-Minute Reading Companion Works (3 Quick Steps)' : 'For Parents, Carers & Pupils: How This Works in 5–8 Minutes'}</span>
-        </span>
-        <span style="display: inline-flex; align-items: center; gap: 8px;">
-          <span style="font-size: 0.71rem; font-weight: 700; color: #166534; background: #dcfce7; border: 1px solid #86efac; padding: 1px 8px; border-radius: 999px;">
-            ${isUpperKs3 ? 'Audio & Answer Guides Built In' : 'No History Knowledge Needed'}
-          </span>
-          <i class="fa-solid fa-chevron-down howto-chevron" style="font-size: 0.72rem; color: #64748b; transition: transform 0.15s ease;"></i>
-        </span>
-      </summary>
-      <div class="reading-how-to-grid">
-        <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 7px; padding: 8px 11px; font-size: 0.81rem; color: #1e293b; line-height: 1.4;">
-          <strong style="color: #1d4ed8;">1. Key Words (1 min):</strong> Check the helpful terms (tap any blue pill to hear it spoken).
-        </div>
-        <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 7px; padding: 8px 11px; font-size: 0.81rem; color: #1e293b; line-height: 1.4;">
-          <strong style="color: #1d4ed8;">2. Read Together (2–3 mins):</strong> Pick a mode—<strong>${isUpperKs3 ? 'Read Aloud' : 'Parent Reads Aloud'}</strong>, <strong>Listen Together</strong>, or <strong>${isUpperKs3 ? 'Shared Read' : 'Take Turns'}</strong>.
-        </div>
-        <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 7px; padding: 8px 11px; font-size: 0.81rem; color: #1e293b; line-height: 1.4;">
-          <strong style="color: #1d4ed8;">3. Discuss & Check (2 mins):</strong> Talk through the 3 prompts and tap the 3-question check.
-        </div>
-      </div>
-    </details>
   `;
 }
 
@@ -1450,7 +1482,9 @@ function formatExtractBlocksHTML(bodyExtractOnly) {
       if (/^<div\s+class=["']reading-stanza["']/i.test(chunk)) {
         return chunk.replace(/^<div\b/i, `<div data-turn="${turn}"`);
       }
-      return `<p class="reading-prose-para" data-turn="${turn}">${chunk}</p>`;
+      const plainStart = chunk.replace(/<[^>]+>/g, '').trim();
+      const dropCapClass = idx === 0 && /^[A-Za-z]/.test(plainStart) ? ' has-dropcap' : '';
+      return `<p class="reading-prose-para${dropCapClass}" data-turn="${turn}">${chunk}</p>`;
     })
     .join('');
 }
@@ -1764,6 +1798,8 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
   renderReadingContent(contentDiv, activeReading);
 
   async function renderReadingContent(target, readingData) {
+    const editorialAll = await loadLiteraryEditorialJson();
+    const unitEditorial = editorialAll && editorialAll[unitId] ? editorialAll[unitId] : null;
     const rawExtract = readingData.extract || '';
     const bodyExtractOnly = rawExtract
       .replace(/<div class="reading-glossary"[\s\S]*?<\/div>/gi, '')
@@ -1777,7 +1813,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
 
     const noun = resolvePassageNoun(readingData);
     const glossaryItems = extractGlossaryItems(rawExtract, readingData.vocabVault);
-    const keyWordsStepHtml = renderKeyWordsStepHTML(glossaryItems);
+    const wordWhispersHtml = renderWordWhispersRailHTML(glossaryItems);
 
     const resolvedStudioReadingUrl =
       readingData.studio_audio ||
@@ -1791,7 +1827,12 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
     const provNote = readingData.provenance_note || prov.defaultNote;
     const recordSubtype = cleanDeduplicatedSubtype(readingData.source_type_label, prov.pillLabel);
     const lessonIdx = typeof readingData.lesson_index === 'number' ? readingData.lesson_index : activeIndex;
-    const enquiryLabel = readingData.lesson_label || `Enquiry ${lessonIdx + 1}`;
+    const storyNum = lessonIdx + 1;
+    const totalStories = guidedReadingData.length;
+    const storyEd = Array.isArray(unitEditorial?.stories) ? unitEditorial.stories[lessonIdx] || {} : {};
+    const sceneLead = storyEd.sceneLead || '';
+    const displayCredit = storyEd.printCredit || readingData.author;
+    const enquiryLabel = readingData.lesson_label || `Enquiry ${storyNum}`;
     const resolvedCoverUrl = getAssetUrl(readingData.cover_image);
     const parentQuestions = Array.isArray(readingData.parent_discussion)
       ? readingData.parent_discussion
@@ -1814,7 +1855,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
     };
     const buildModeHelperHTML = (mode, swapped) => {
       if (mode === 'listen') {
-        return `<span><i class="fa-solid fa-headphones" style="margin-right: 6px;"></i><strong>Listen Together:</strong> Press <strong>Listen Aloud</strong> below (or tap any sentence) to follow along with the UK narrator.</span>`;
+        return `<span><i class="fa-solid fa-headphones" style="margin-right: 6px;"></i><strong>Listen Together:</strong> Press <strong>Listen Aloud</strong> (or tap any sentence) to follow along with the UK narrator.</span>`;
       }
       if (mode === 'shared') {
         const whoStarts = isUpperKs3
@@ -1831,7 +1872,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
           </button>
         `;
       }
-      return `<span><i class="fa-solid fa-book-open-reader" style="margin-right: 6px;"></i><strong>${readModeLabels.aloud}:</strong> Read smoothly at your own pace—check Step 1 blue pronunciation pills first if any historical names look unfamiliar.</span>`;
+      return `<span><i class="fa-solid fa-book-open-reader" style="margin-right: 6px;"></i><strong>${readModeLabels.aloud}:</strong> Dive right into the ${noun.lower}—check <strong>Word Whispers</strong> in the margin if any term looks unfamiliar.</span>`;
     };
     const homeworkUrl = buildCleanHomeworkUrl(unitId, lessonIdx, readingData);
     let inlinePrintQr = '';
@@ -1847,8 +1888,8 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
     const showAllGuidesLabel = isUpperKs3 ? 'Show All Answer Guides' : 'Show All Parent Guides';
 
     target.innerHTML = `
-      <div class="guided-reading-card" style="background: #ffffff; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); border: 1.5px solid #cbd5e1; overflow: hidden;">
-        
+      <div class="guided-reading-card">
+
         <!-- 1-Sheet Offline Print Header (Hidden on Screen, Shown Only on @media print) -->
         <div class="print-only-homework-header">
           <div>
@@ -1871,157 +1912,68 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
           }
         </div>
 
-        <!-- Compact Collapsible 1-Line How-To Bar (Closed by Default so Content Sits Above the Fold) -->
-        ${renderCollapsibleHowToHTML(isUpperKs3, noun)}
-
-        <!-- Compact Editorial Hero Section -->
-        <div class="reading-hero-grid">
-          
-          <div class="reading-hero-cover-col">
-            <div class="reading-hero-cover-frame" data-action="open-modal" data-src="${resolvedCoverUrl}" title="Click to enlarge historical visual">
-              <img src="${resolvedCoverUrl}" alt="${String(readingData.book_title || '').replace(/"/g, '&quot;')}" data-action="open-modal" data-src="${resolvedCoverUrl}">
-              <span class="reading-zoom-chip no-print-reading">
-                <i class="fa-solid fa-magnifying-glass-plus"></i> <span>Enlarge</span>
+        <!-- Clean v3 Magazine Story Header (Reading First) -->
+        <div class="reading-v3-header">
+          <div class="reading-v3-kicker-row">
+            <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
+              <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; background: #1e3a8a; color: #ffffff; padding: 2px 8px; border-radius: 4px;">
+                Story ${storyNum} of ${totalStories}
               </span>
+              <span style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; background: ${prov.bg}; color: ${prov.color}; padding: 2px 9px; border-radius: 5px; border: 1px solid ${prov.border}; display: inline-flex; align-items: center; gap: 5px;">
+                <i class="${prov.icon}"></i> <span>${prov.pillLabel}</span>
+              </span>
+              ${
+                recordSubtype
+                  ? `<span class="no-print-reading" style="font-size: 0.72rem; font-weight: 700; color: #475569; background: #f1f5f9; border: 1px solid #cbd5e1; padding: 2px 8px; border-radius: 5px;">
+                      ${recordSubtype}
+                    </span>`
+                  : ''
+              }
             </div>
-            ${
-              readingData.cover_caption
-                ? `
-              <div class="reading-cover-caption-box" style="padding: 7px 10px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; font-size: 0.74rem; color: #475569; line-height: 1.38;">
-                ${readingData.cover_caption}
-              </div>
-            `
-                : ''
-            }
+            <span class="no-print-reading" style="font-size: 0.73rem; font-weight: 800; color: #1d4ed8; background: #eff6ff; border: 1px solid #bfdbfe; padding: 2px 9px; border-radius: 999px; white-space: nowrap;">
+              ~${estReadMins} min read aloud
+            </span>
           </div>
 
-          <div class="reading-hero-meta-col">
-            <div>
-              <div class="no-print-reading" style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin-bottom: 6px;">
-                <span style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.7px; background: #fef3c7; color: #92400e; padding: 2px 8px; border-radius: 5px; border: 1px solid #fde68a;">
-                  ${enquiryLabel}
-                </span>
-                <span style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: ${prov.bg}; color: ${prov.color}; padding: 2px 9px; border-radius: 5px; border: 1px solid ${prov.border}; display: inline-flex; align-items: center; gap: 6px;">
-                  <i class="${prov.icon}"></i> <span>${prov.pillLabel}</span>
-                </span>
-                ${
-                  recordSubtype
-                    ? `<span style="font-size: 0.72rem; font-weight: 700; color: #475569; background: #f1f5f9; border: 1px solid #cbd5e1; padding: 2px 8px; border-radius: 5px;">
-                        ${recordSubtype}
-                      </span>`
-                    : ''
-                }
-              </div>
+          <h2 class="reading-book-title">${readingData.book_title}</h2>
 
-              <h2 class="reading-book-title" style="margin: 0 0 5px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.62rem; font-weight: 900; color: #0f172a; line-height: 1.2;">
-                ${readingData.book_title}
-              </h2>
-
-              <div style="color: #334155; font-size: 0.9rem; line-height: 1.38;">
-                <i class="fa-solid fa-pen-nib no-print-reading" style="color: #64748b; font-size: 0.8rem;"></i> <strong>${readingData.author}</strong>
-              </div>
-
-              <div class="no-print-reading" style="margin-top: 6px; font-size: 0.79rem; color: #475569; line-height: 1.4;">
-                <strong style="color: ${prov.color};"><i class="fa-solid fa-certificate" style="font-size: 0.73rem;"></i> Provenance:</strong> ${provNote}
-              </div>
-            </div>
-
-            ${
-              readingData.author_context
-                ? `
-              <div id="author-drawer-${lessonIdx}" style="padding: 10px 13px; background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0; font-size: 0.86rem; color: #1e293b; line-height: 1.48;">
-                <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 4px;">
-                  <strong style="color: #1e40af; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.4px; display: inline-flex; align-items: center; gap: 5px;">
-                    <i class="fa-solid fa-compass no-print-reading"></i> <span>Before You Start (10 secs)</span>
-                  </strong>
-                  <span class="no-print-reading" style="font-size: 0.71rem; font-weight: 800; color: #1d4ed8; background: #ffffff; border: 1px solid #bfdbfe; padding: 1px 8px; border-radius: 999px;">
-                    ~${estReadMins} min read aloud
-                  </span>
-                </div>
-                <div>${readingData.author_context}</div>
-              </div>
-            `
-                : ''
-            }
+          <div style="font-size: 0.85rem; font-weight: 700; color: #1e3a8a;">
+            ${displayCredit}
           </div>
+
+          ${
+            sceneLead
+              ? `<p class="reading-v3-lead">${sceneLead}</p>`
+              : ''
+          }
+
+          ${
+            unitEditorial?.eraSceneSetter
+              ? `<details class="reading-era-opener no-print-reading">
+                  <summary>
+                    <span style="display:inline-flex;align-items:center;gap:6px;">
+                      <i class="fa-solid fa-sparkles"></i>
+                      <span>Step Into This Issue &middot; Featured Quote &amp; Era Context</span>
+                    </span>
+                    <i class="fa-solid fa-chevron-down era-opener-chevron" style="font-size:0.72rem;transition:transform 0.15s ease;"></i>
+                  </summary>
+                  <div style="margin-top:8px;padding-top:8px;border-top:1px dashed #fcd34d;font-size:0.84rem;line-height:1.48;color:#1e293b;">
+                    ${
+                      unitEditorial.coverPullQuote
+                        ? `<blockquote style="margin:0 0 6px 0;padding:5px 10px;background:#ffffff;border-left:3.5px solid #d97706;border-radius:0 6px 6px 0;font-family:'Lora',Georgia,serif;font-style:italic;color:#0f172a;">${unitEditorial.coverPullQuote} <span style="font-family:'Inter',sans-serif;font-style:normal;font-size:0.74rem;font-weight:700;color:#92400e;">&mdash; ${unitEditorial.coverPullAttribution || ''}</span></blockquote>`
+                        : ''
+                    }
+                    <div>${unitEditorial.eraSceneSetter}</div>
+                  </div>
+                </details>`
+              : ''
+          }
         </div>
 
-        <!-- Main Step 1 -> Step 2 -> Step 3 Body -->
+        <!-- Main Reading Body (Prose + Margin Rail Directly Above the Fold) -->
         <div class="reading-extract-section">
-          
-          <!-- STEP 1: Key Words -->
-          ${keyWordsStepHtml}
 
-          <!-- STEP 2 Header + Labeled SEND Comfort Toolbar -->
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 11px; flex-wrap: wrap; gap: 10px;">
-            <div style="display: flex; align-items: center; gap: 9px; flex-wrap: wrap;">
-              <div style="width: 28px; height: 28px; border-radius: 50%; background: #1e3a8a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-size: 0.82rem; font-weight: 900; flex-shrink: 0;">
-                2
-              </div>
-              <div style="font-size: 1rem; font-weight: 800; color: #0f172a;">
-                Step 2 · Read the ${noun.title} Aloud
-              </div>
-              <span class="no-print-reading" style="font-size: 0.73rem; font-weight: 700; color: #0369a1; background: #e0f2fe; padding: 2px 9px; border-radius: 6px; border: 1px solid #bae6fd; display: inline-flex; align-items: center; gap: 5px;">
-                <i class="fa-solid fa-hand-pointer"></i> <span>Tap any sentence to listen from there</span>
-              </span>
-            </div>
-
-            <div class="reading-comfort-toolbar" style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center;">
-              <!-- Labeled Paper Tint Group -->
-              <div style="display: inline-flex; align-items: center; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 2px; gap: 2px;">
-                <button type="button" class="comfort-tint-btn" data-tint="white" style="padding: 3px 8px; font-size: 0.73rem; font-weight: 700; border-radius: 4px; cursor: pointer; background: #ffffff; color: #0f172a; border: ${comfort.tint === 'white' ? '1.5px solid #2563eb' : '1px solid transparent'};">White</button>
-                <button type="button" class="comfort-tint-btn" data-tint="cream" style="padding: 3px 8px; font-size: 0.73rem; font-weight: 700; border-radius: 4px; cursor: pointer; background: #fdf8eb; color: #78350f; border: ${comfort.tint === 'cream' ? '1.5px solid #2563eb' : '1px solid transparent'};">Cream</button>
-                <button type="button" class="comfort-tint-btn" data-tint="sage" style="padding: 3px 8px; font-size: 0.73rem; font-weight: 700; border-radius: 4px; cursor: pointer; background: #e6f2e8; color: #14532d; border: ${comfort.tint === 'sage' ? '1.5px solid #2563eb' : '1px solid transparent'};">Sage</button>
-              </div>
-              <!-- Unambiguous Segmented Font & Size Buttons -->
-              <div style="display: inline-flex; align-items: center; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 2px; gap: 2px;">
-                <button type="button" class="comfort-font-opt" data-font="serif" style="padding: 3px 8px; font-size: 0.73rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: ${comfort.font === 'serif' ? '#1e3a8a' : 'transparent'}; color: ${comfort.font === 'serif' ? '#ffffff' : '#475569'};">Serif</button>
-                <button type="button" class="comfort-font-opt" data-font="sans" style="padding: 3px 8px; font-size: 0.73rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: ${comfort.font === 'sans' ? '#1e3a8a' : 'transparent'}; color: ${comfort.font === 'sans' ? '#ffffff' : '#475569'};">Sans</button>
-              </div>
-              <button type="button" id="btn-comfort-size" style="padding: 4px 9px; font-size: 0.74rem; font-weight: 800; background: ${comfort.size === 'large' ? '#1e3a8a' : '#f8fafc'}; color: ${comfort.size === 'large' ? '#ffffff' : '#1e293b'}; border: 1px solid ${comfort.size === 'large' ? '#1e3a8a' : '#cbd5e1'}; border-radius: 6px; cursor: pointer;" title="Toggle Larger Reading Text">
-                A+
-              </button>
-              <button type="button" id="btn-print-single-sheet" class="btn hide-print-on-phone" style="padding: 4px 9px; font-size: 0.74rem; font-weight: 700; background: #f8fafc; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;" title="Print onto 1 A4 sheet for offline homework">
-                <i class="fa-solid fa-print"></i> <span>Print A4</span>
-              </button>
-              <button type="button" id="btn-copy-reading-text" class="btn" style="padding: 4px 9px; font-size: 0.74rem; font-weight: 700; background: #f8fafc; color: #475569; border: 1px solid #cbd5e1; border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
-                <i class="fa-solid fa-copy"></i> <span>Copy</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- "How Are You Reading Tonight?" Mode Switcher + Archaic Plain-English Toggle -->
-          <div class="reading-mode-bar no-print-reading">
-            <div style="display: flex; align-items: center; gap: 9px; flex-wrap: wrap;">
-              <span style="font-size: 0.77rem; font-weight: 800; color: #1e293b;">
-                ${isUpperKs3 ? 'Reading Mode:' : 'How are you reading tonight?'}
-              </span>
-              <div class="reading-mode-segmented" role="group" aria-label="Reading mode">
-                <button type="button" class="reading-mode-btn${comfort.readMode === 'aloud' ? ' is-active' : ''}" data-read-mode="aloud">
-                  <i class="fa-solid fa-book-open-reader"></i> <span>${readModeLabels.aloud}</span>
-                </button>
-                <button type="button" class="reading-mode-btn${comfort.readMode === 'listen' ? ' is-active' : ''}" data-read-mode="listen">
-                  <i class="fa-solid fa-headphones"></i> <span>${readModeLabels.listen}</span>
-                </button>
-                <button type="button" class="reading-mode-btn${comfort.readMode === 'shared' ? ' is-active' : ''}" data-read-mode="shared">
-                  <i class="fa-solid fa-people-arrows"></i> <span>${readModeLabels.shared}</span>
-                </button>
-              </div>
-            </div>
-            ${
-              hasPlainEnglish
-                ? `<button type="button" id="btn-toggle-plain-english" class="reading-plain-toggle-btn" aria-pressed="false">
-                    <i class="fa-solid fa-language"></i> <span id="plain-english-btn-label">Plain English Alongside</span>
-                  </button>`
-                : ''
-            }
-          </div>
-
-          <div id="reading-mode-helper" class="reading-mode-helper no-print-reading${comfort.readMode === 'shared' ? ' is-shared-helper' : ''}">
-            ${buildModeHelperHTML(comfort.readMode, comfort.turnsSwapped)}
-          </div>
-
-          <!-- Sticky Docked Audio Player (Directly Attached to Step 2!) -->
+          <!-- Sticky Docked Audio Player -->
           <div class="audio-docked-bar${comfort.readMode === 'listen' ? ' audio-bar-emphasized' : ''}">
             <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
               <button type="button" id="btn-read-aloud-play" class="btn btn-primary" style="padding: 7px 14px; font-size: 0.86rem; font-weight: 800; background: #2563eb; color: #ffffff; border: 1.5px solid #3b82f6; border-radius: 6px; display: inline-flex; align-items: center; gap: 7px; cursor: pointer; white-space: nowrap; box-shadow: 0 2px 6px rgba(37,99,235,0.35);">
@@ -2036,6 +1988,9 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
                 <button type="button" class="speed-pill active-speed" data-rate="1.0" style="padding: 4px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: #3b82f6; color: #ffffff;">1.0x</button>
                 <button type="button" class="speed-pill" data-rate="1.15" style="padding: 4px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: transparent; color: #94a3b8;">1.15x</button>
               </div>
+              <span class="no-print-reading" style="font-size: 0.72rem; color: #94a3b8; font-weight: 600;">
+                Tap any sentence to play from there
+              </span>
             </div>
 
             <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
@@ -2061,49 +2016,135 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
             </div>
           </div>
 
-          <!-- Optimal 68ch Reading Sheet (Full-Width on Mobile, Zero Pilcrow Gutter) -->
-          <div id="extract-comfort-sheet" class="reading-extract-sheet ${isUpperKs3 ? 'is-upper-ks3 ' : ''}${comfort.readMode === 'shared' ? 'mode-shared ' : ''}${comfort.turnsSwapped ? 'turns-swapped ' : ''}${comfort.size === 'large' ? 'sheet-wide ' : ''}${comfort.tint === 'cream' ? 'tint-cream' : comfort.tint === 'sage' ? 'tint-sage' : ''}">
-            <div class="reading-extract-columns">
-              <div>
-                <div class="reading-col-pill no-print-reading">
-                  <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #1e3a8a; background: #dbeafe; padding: 2px 9px; border-radius: 999px;">
-                    Original Text
-                  </span>
-                </div>
-                <div id="extract-body-container" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
-                  ${formatExtractBlocksHTML(bodyExtractOnly)}
-                </div>
+          <!-- Slim Unified Mode & Comfort Strip -->
+          <div class="reading-v3-controls-bar no-print-reading">
+            <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
+              <div class="reading-mode-segmented" role="group" aria-label="Reading mode">
+                <button type="button" class="reading-mode-btn${comfort.readMode === 'aloud' ? ' is-active' : ''}" data-read-mode="aloud">
+                  <i class="fa-solid fa-book-open-reader"></i> <span>${readModeLabels.aloud}</span>
+                </button>
+                <button type="button" class="reading-mode-btn${comfort.readMode === 'listen' ? ' is-active' : ''}" data-read-mode="listen">
+                  <i class="fa-solid fa-headphones"></i> <span>${readModeLabels.listen}</span>
+                </button>
+                <button type="button" class="reading-mode-btn${comfort.readMode === 'shared' ? ' is-active' : ''}" data-read-mode="shared">
+                  <i class="fa-solid fa-people-arrows"></i> <span>${readModeLabels.shared}</span>
+                </button>
               </div>
               ${
                 hasPlainEnglish
-                  ? `<div id="extract-plain-english-panel" class="no-print-reading">
-                      <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1.5px solid #cbd5e1;">
-                        <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #3730a3; background: #e0e7ff; padding: 2px 9px; border-radius: 999px;">
-                          Plain English Meaning
-                        </span>
-                        <button type="button" id="btn-listen-plain-english" class="plain-english-listen-btn">
-                          <i class="fa-solid fa-volume-high"></i> <span id="plain-listen-label">Listen (Plain English)</span>
-                        </button>
-                      </div>
-                      <div id="extract-plain-english-body" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
-                        ${formatExtractBlocksHTML(plainEnglishText)}
-                      </div>
-                    </div>`
+                  ? `<button type="button" id="btn-toggle-plain-english" class="reading-plain-toggle-btn" aria-pressed="false">
+                      <i class="fa-solid fa-language"></i> <span id="plain-english-btn-label">Plain English Alongside</span>
+                    </button>`
                   : ''
               }
             </div>
+
+            <div class="reading-comfort-toolbar" style="display: flex; gap: 5px; flex-wrap: wrap; align-items: center;">
+              <div style="display: inline-flex; align-items: center; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 2px; gap: 2px;">
+                <button type="button" class="comfort-tint-btn" data-tint="white" style="padding: 3px 7px; font-size: 0.72rem; font-weight: 700; border-radius: 4px; cursor: pointer; background: #ffffff; color: #0f172a; border: ${comfort.tint === 'white' ? '1.5px solid #2563eb' : '1px solid transparent'};">White</button>
+                <button type="button" class="comfort-tint-btn" data-tint="cream" style="padding: 3px 7px; font-size: 0.72rem; font-weight: 700; border-radius: 4px; cursor: pointer; background: #fdfaf3; color: #78350f; border: ${comfort.tint === 'cream' ? '1.5px solid #2563eb' : '1px solid transparent'};">Cream</button>
+                <button type="button" class="comfort-tint-btn" data-tint="sage" style="padding: 3px 7px; font-size: 0.72rem; font-weight: 700; border-radius: 4px; cursor: pointer; background: #e6f2e8; color: #14532d; border: ${comfort.tint === 'sage' ? '1.5px solid #2563eb' : '1px solid transparent'};">Sage</button>
+              </div>
+              <div style="display: inline-flex; align-items: center; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 2px; gap: 2px;">
+                <button type="button" class="comfort-font-opt" data-font="serif" style="padding: 3px 7px; font-size: 0.72rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: ${comfort.font === 'serif' ? '#1e3a8a' : 'transparent'}; color: ${comfort.font === 'serif' ? '#ffffff' : '#475569'};">Serif</button>
+                <button type="button" class="comfort-font-opt" data-font="sans" style="padding: 3px 7px; font-size: 0.72rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: ${comfort.font === 'sans' ? '#1e3a8a' : 'transparent'}; color: ${comfort.font === 'sans' ? '#ffffff' : '#475569'};">Sans</button>
+              </div>
+              <button type="button" id="btn-comfort-size" style="padding: 4px 8px; font-size: 0.73rem; font-weight: 800; background: ${comfort.size === 'large' ? '#1e3a8a' : '#ffffff'}; color: ${comfort.size === 'large' ? '#ffffff' : '#1e293b'}; border: 1px solid ${comfort.size === 'large' ? '#1e3a8a' : '#cbd5e1'}; border-radius: 6px; cursor: pointer;" title="Toggle Larger Reading Text">
+                A+
+              </button>
+              <button type="button" id="btn-print-single-sheet" class="btn hide-print-on-phone" style="padding: 4px 8px; font-size: 0.73rem; font-weight: 700; background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;" title="Print onto 1 A4 sheet for offline homework">
+                <i class="fa-solid fa-print"></i> <span>Print A4</span>
+              </button>
+              <button type="button" id="btn-copy-reading-text" class="btn" style="padding: 4px 8px; font-size: 0.73rem; font-weight: 700; background: #ffffff; color: #475569; border: 1px solid #cbd5e1; border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
+                <i class="fa-solid fa-copy"></i> <span>Copy</span>
+              </button>
+            </div>
           </div>
 
-          <!-- STEP 3: Age-Calibrated Aloud Discussion -->
+          <div id="reading-mode-helper" class="reading-mode-helper no-print-reading${comfort.readMode === 'shared' ? ' is-shared-helper' : ''}" style="${comfort.readMode === 'aloud' ? 'display:none;' : ''}">
+            ${buildModeHelperHTML(comfort.readMode, comfort.turnsSwapped)}
+          </div>
+
+          <!-- Two-Zone v3 Magazine Reading Spread (Left: Warm Lora Reading Sheet · Right: Visual + Word Whispers) -->
+          <div id="reading-v3-spread" class="reading-v3-spread">
+
+            <div id="extract-comfort-sheet" class="reading-extract-sheet ${isUpperKs3 ? 'is-upper-ks3 ' : ''}${comfort.readMode === 'shared' ? 'mode-shared ' : ''}${comfort.turnsSwapped ? 'turns-swapped ' : ''}${comfort.size === 'large' ? 'sheet-wide ' : ''}${comfort.tint === 'cream' ? 'tint-cream' : comfort.tint === 'sage' ? 'tint-sage' : ''}">
+              <div class="reading-extract-columns">
+                <div>
+                  <div class="reading-col-pill no-print-reading">
+                    <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #1e3a8a; background: #dbeafe; padding: 2px 9px; border-radius: 999px;">
+                      Original Text
+                    </span>
+                  </div>
+                  <div id="extract-body-container" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
+                    ${formatExtractBlocksHTML(bodyExtractOnly)}
+                  </div>
+                </div>
+                ${
+                  hasPlainEnglish
+                    ? `<div id="extract-plain-english-panel" class="no-print-reading">
+                        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1.5px solid #cbd5e1;">
+                          <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #3730a3; background: #e0e7ff; padding: 2px 9px; border-radius: 999px;">
+                            Plain English Meaning
+                          </span>
+                          <button type="button" id="btn-listen-plain-english" class="plain-english-listen-btn">
+                            <i class="fa-solid fa-volume-high"></i> <span id="plain-listen-label">Listen (Plain English)</span>
+                          </button>
+                        </div>
+                        <div id="extract-plain-english-body" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
+                          ${formatExtractBlocksHTML(plainEnglishText)}
+                        </div>
+                      </div>`
+                    : ''
+                }
+              </div>
+            </div>
+
+            <aside class="reading-margin-rail">
+              <div>
+                <div class="reading-hero-cover-frame" data-action="open-modal" data-src="${resolvedCoverUrl}" title="Click to enlarge historical visual">
+                  <img src="${resolvedCoverUrl}" alt="${String(readingData.book_title || '').replace(/"/g, '&quot;')}" data-action="open-modal" data-src="${resolvedCoverUrl}">
+                  <span class="reading-zoom-chip no-print-reading">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i> <span>Enlarge</span>
+                  </span>
+                </div>
+                ${
+                  readingData.cover_caption
+                    ? `<div style="margin-top: 6px; font-size: 0.74rem; color: #475569; line-height: 1.38;">${readingData.cover_caption}</div>`
+                    : ''
+                }
+              </div>
+
+              ${wordWhispersHtml}
+
+              ${
+                readingData.author_context || provNote
+                  ? `<details class="reading-provenance-drawer no-print-reading">
+                      <summary>
+                        <span><i class="fa-solid fa-scroll" style="margin-right: 5px; color: #2563eb;"></i>Historical Context &amp; Provenance</span>
+                        <i class="fa-solid fa-chevron-down prov-chevron" style="font-size: 0.7rem; color: #64748b; transition: transform 0.15s ease;"></i>
+                      </summary>
+                      <div style="margin-top: 7px; padding-top: 7px; border-top: 1px dashed #cbd5e1; line-height: 1.46;">
+                        ${readingData.author_context ? `<p style="margin: 0 0 6px 0;">${readingData.author_context}</p>` : ''}
+                        <div style="font-size: 0.75rem; color: #475569;"><strong style="color:${prov.color};">Source Note:</strong> ${provNote}</div>
+                      </div>
+                    </details>`
+                  : ''
+              }
+            </aside>
+
+          </div>
+
+          <!-- Discussion Prompts: After You Read · Spark a Chat -->
           <div class="reading-discussion-card" style="margin-top: 24px; background: #ffffff; border: 2px solid #bfdbfe; border-left: 5px solid #1e40af; border-radius: 10px; padding: 18px 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; flex-wrap: wrap; gap: 10px;">
               <div style="display: flex; align-items: center; gap: 10px;">
                 <div style="width: 28px; height: 28px; border-radius: 50%; background: #1e40af; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 0.82rem; font-weight: 900; flex-shrink: 0;">
-                  3
+                  <i class="fa-solid fa-comments"></i>
                 </div>
                 <div>
                   <h3 style="margin: 0; font-size: 1.04rem; font-weight: 800; color: #0f172a;">
-                    ${isUpperKs3 ? 'Step 3 · 3-Minute Aloud Discussion & Reflection' : 'Step 3 · 3-Minute Parent & Child Chat'}
+                    ${isUpperKs3 ? 'After You Read · Spark a Chat &amp; Reflection' : 'After You Read · 3-Minute Spark a Chat'}
                   </h3>
                   <div class="no-print-reading" style="font-size: 0.8rem; color: #475569;">
                     ${
@@ -2215,6 +2256,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
     const modeBtns = target.querySelectorAll('.reading-mode-btn');
     const modeHelperEl = target.querySelector('#reading-mode-helper');
     const audioBarEl = target.querySelector('.audio-docked-bar');
+    const spreadEl = target.querySelector('#reading-v3-spread');
 
     const wireSwapTurnsBtn = () => {
       const swapBtn = target.querySelector('#btn-swap-turns');
@@ -2249,6 +2291,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
           audioBarEl.classList.toggle('audio-bar-emphasized', cur.readMode === 'listen');
         }
         if (modeHelperEl) {
+          modeHelperEl.style.display = cur.readMode === 'aloud' ? 'none' : 'flex';
           modeHelperEl.classList.toggle('is-shared-helper', cur.readMode === 'shared');
           modeHelperEl.innerHTML = buildModeHelperHTML(cur.readMode, cur.turnsSwapped);
           wireSwapTurnsBtn();
@@ -2275,6 +2318,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
     if (plainToggleBtn && sheetEl) {
       plainToggleBtn.onclick = () => {
         const isOpen = sheetEl.classList.toggle('plain-english-open');
+        if (spreadEl) spreadEl.classList.toggle('is-plain-open', isOpen);
         plainToggleBtn.classList.toggle('is-active', isOpen);
         plainToggleBtn.setAttribute('aria-pressed', isOpen ? 'true' : 'false');
         const lbl = plainToggleBtn.querySelector('#plain-english-btn-label');

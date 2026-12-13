@@ -47,6 +47,12 @@ With sidebars and source boxes removed, page real estate is dedicated entirely t
 - **Pages 3–11:** Canonical Double-Page / Multi-Enquiry Spreads.
 - **Page 12:** Master 35- or 60-Question Knowledge Retrieval Quiz Back Cover. Zero answers printed.
 
+### Model C: 16-Page & 20-Page Double-Page Spread Textbooks (Gold Standard)
+Every two-page KS3 classroom spread (`scripts/compile_master_textbook.cjs` -> `renderTwoPageSpreadLessonHtml`) MUST follow this ratified Gold Standard:
+- **Cold-Open Prologue on Every Spread (`SETTING THE SCENE`):** Render each lesson's 2-sentence Cold-Open Prologue (`lesson.prologue`, `9.4pt` italic Lora) inside `.lesson-prologue` directly beneath `KEY ENQUIRY` on the verso spread so print-only readers get the same doorway as app users.
+- **Full-Size Narrative Stage Questions (`.spread-stage-q`):** Scale Stage Questions to match body prose `pt` by default (`qFs = pt`, gracefully stepping down slightly if a denser spread drops into downward fallback so narrative legibility and `0px` overflow remain protected).
+- **Flush Outer Margins (`padX: 0`):** Keep left-hand (verso) and right-hand (recto) columns 100% flush with the spread header edges (zero inward `padX` side-margin squeeze on 2-block left pages).
+
 ---
 
 ## 4. Automated Reprographics & Page Budget Audit Gates

@@ -578,7 +578,7 @@
       ],
       "audio_file": "/audio/reading/us_civil_rights/r0.mp3",
       "studio_audio": "/audio/reading/us_civil_rights/r0.mp3",
-      "studio_voice_label": "British Female Historian · Eyewitness Story"
+      "studio_voice_label": "Studio Male Historian · Archival Reading"
     },
     {
       "lesson_index": 1,
@@ -681,7 +681,7 @@
       ],
       "audio_file": "/audio/reading/us_civil_rights/r1.mp3",
       "studio_audio": "/audio/reading/us_civil_rights/r1.mp3",
-      "studio_voice_label": "British Female Historian · Storied History"
+      "studio_voice_label": "Studio Male Historian · Storied History"
     },
     {
       "lesson_index": 2,
@@ -784,7 +784,7 @@
       ],
       "audio_file": "/audio/reading/us_civil_rights/r2.mp3",
       "studio_audio": "/audio/reading/us_civil_rights/r2.mp3",
-      "studio_voice_label": "British Male Historian · Storied History"
+      "studio_voice_label": "Studio Male Historian · Storied History"
     },
     {
       "lesson_index": 3,
@@ -887,7 +887,7 @@
       ],
       "audio_file": "/audio/reading/us_civil_rights/r3.mp3",
       "studio_audio": "/audio/reading/us_civil_rights/r3.mp3",
-      "studio_voice_label": "British Female Historian · Heritage Anthem"
+      "studio_voice_label": "Studio Male Historian · Classic Literature"
     },
     {
       "lesson_index": 4,
@@ -990,7 +990,7 @@
       ],
       "audio_file": "/audio/reading/us_civil_rights/r4.mp3",
       "studio_audio": "/audio/reading/us_civil_rights/r4.mp3",
-      "studio_voice_label": "British Female Historian · Eyewitness Testimony"
+      "studio_voice_label": "Studio Male Historian · Archival Reading"
     },
     {
       "lesson_index": 5,
@@ -1093,7 +1093,7 @@
       ],
       "audio_file": "/audio/reading/us_civil_rights/r5.mp3",
       "studio_audio": "/audio/reading/us_civil_rights/r5.mp3",
-      "studio_voice_label": "British Male Historian · Public Domain Verse"
+      "studio_voice_label": "Studio Male Historian · Classic Literature"
     },
     {
       "lesson_index": 6,
@@ -1196,7 +1196,7 @@
       ],
       "audio_file": "/audio/reading/us_civil_rights/r6.mp3",
       "studio_audio": "/audio/reading/us_civil_rights/r6.mp3",
-      "studio_voice_label": "British Male Historian · Transatlantic Story"
+      "studio_voice_label": "Studio Male Historian · Storied History"
     }
   ],
   "workbooks": {

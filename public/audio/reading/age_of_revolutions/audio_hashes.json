@@ -2,60 +2,60 @@
   "unitId": "age_of_revolutions",
   "clips": {
     "r1": {
-      "hash": "3afc0c49e411ca55",
-      "bytes": 514656,
+      "hash": "2d2d53e53af5b196731a6b1d",
+      "bytes": 338252,
       "voiceKey": "male_historian",
-      "badge": "British Male Historian \u00b7 Classic Literature",
-      "words": 210,
-      "updatedAt": "2026-12-12T22:27:33.215756+00:00"
+      "badge": "Studio Male Historian · Classic Literature",
+      "words": 198,
+      "updatedAt": "2026-12-12T23:35:25.095Z"
     },
     "r2": {
-      "hash": "a85e4f9a6057bafc",
-      "bytes": 536256,
-      "voiceKey": "male_historian",
-      "badge": "British Male Historian \u00b7 Soldier\u2019s Memoir",
-      "words": 211,
-      "updatedAt": "2026-12-12T22:27:33.215756+00:00"
+      "hash": "5ce26fa1750d6879f71613bf",
+      "bytes": 369356,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Archival Reading",
+      "words": 201,
+      "updatedAt": "2026-12-12T23:35:30.314Z"
     },
     "r5": {
-      "hash": "893ea03e46d1aee9",
-      "bytes": 543024,
-      "voiceKey": "male_historian",
-      "badge": "British Male Historian \u00b7 Prison Memoir",
-      "words": 220,
-      "updatedAt": "2026-12-12T22:27:33.215756+00:00"
+      "hash": "99ae04275ca51c79cc472cf7",
+      "bytes": 377516,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Archival Reading",
+      "words": 210,
+      "updatedAt": "2026-12-12T23:35:33.220Z"
     },
     "r3": {
-      "hash": "b0ac9441d6e6c60b",
-      "bytes": 478512,
+      "hash": "7ecba1b693df6039f04ca565",
+      "bytes": 353036,
       "voiceKey": "female_historian",
-      "badge": "British Female Historian \u00b7 Protest Poetry",
-      "words": 205,
-      "updatedAt": "2026-12-12T22:27:33.215756+00:00"
+      "badge": "Studio Female Historian · Classic Literature",
+      "words": 196,
+      "updatedAt": "2026-12-12T23:35:27.093Z"
     },
     "r0": {
-      "hash": "21573a75445f71fe",
-      "bytes": 567936,
+      "hash": "0001914de9d074ae22e602ce",
+      "bytes": 371276,
       "voiceKey": "female_historian",
-      "badge": "British Female Historian \u00b7 Storied History",
-      "words": 218,
-      "updatedAt": "2026-12-12T22:27:33.215756+00:00"
+      "badge": "Studio Female Historian · Storied History",
+      "words": 210,
+      "updatedAt": "2026-12-12T23:35:29.378Z"
     },
     "r4": {
-      "hash": "b7da9bedefcd361a",
-      "bytes": 543168,
+      "hash": "dd883dbe36a25211ac9bf201",
+      "bytes": 360428,
       "voiceKey": "female_historian",
-      "badge": "British Female Historian \u00b7 Storied History",
-      "words": 225,
-      "updatedAt": "2026-12-12T22:27:33.215756+00:00"
+      "badge": "Studio Female Historian · Storied History",
+      "words": 212,
+      "updatedAt": "2026-12-12T23:35:27.987Z"
     },
     "r6": {
-      "hash": "976ee628be904a85",
-      "bytes": 621216,
+      "hash": "58d84321176aab5beb59c9ef",
+      "bytes": 421676,
       "voiceKey": "female_historian",
-      "badge": "British Female Historian \u00b7 Storied History",
-      "words": 233,
-      "updatedAt": "2026-12-12T22:27:33.215756+00:00"
+      "badge": "Studio Female Historian · Storied History",
+      "words": 225,
+      "updatedAt": "2026-12-12T23:35:34.267Z"
     }
   }
 }

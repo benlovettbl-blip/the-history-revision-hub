@@ -248,19 +248,30 @@ function renderCausalPiePreview(r) {
   `;
 }
 
-function renderMapAndSourcePreview(r) {
+function renderMapAndSourcePreview(r, unitId) {
   const mapTask = r.mapTask || {};
   const boxes = Array.isArray(mapTask.boxes) ? mapTask.boxes : [];
   const srcTask = r.sourceTask || {};
-  const mapUrl = mapTask.map_svg_url || '/images/first_british_empire/maps/atlantic_triangular_workbook_map.svg';
+  const mapUrl =
+    mapTask.map_svg_url ||
+    r.svg_url ||
+    (unitId === 'us_civil_rights'
+      ? '/images/us_civil_rights/maps/uscr_enq3_sitins_freedom_rides_mono.svg'
+      : unitId === 'first_british_empire'
+        ? '/images/first_british_empire/maps/atlantic_triangular_workbook_map.svg'
+        : '');
 
   return `
     <div>
       ${mapTask.prompt ? `<div style="font-size: 0.86rem; font-weight: 700; color: #0f172a; margin-bottom: 10px; line-height: 1.4;">${esc(mapTask.prompt)}</div>` : ''}
-      <div class="ks3-tlab-map-grid">
-        <div>
+      <div class="${mapUrl ? 'ks3-tlab-map-grid' : ''}">
+        ${
+          mapUrl
+            ? `<div>
           <img src="${esc(mapUrl)}" alt="${esc(mapTask.map_alt || 'Source & Evidence Study')}" style="width: 100%; height: auto; border: 1.4px solid #cbd5e1; border-radius: 8px; background: #ffffff; display: block;">
-        </div>
+        </div>`
+            : ''
+        }
         <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
           ${boxes
             .map(
@@ -751,6 +762,11 @@ function renderHistorianExtractAuditPreview(r) {
   const extracts = Array.isArray(r.extracts) ? r.extracts : [];
   const auditRows = Array.isArray(r.auditRows) ? r.auditRows : [];
   const factorBar = r.factorBar || null;
+  const rawCols = Array.isArray(r.colHeaders) && r.colHeaders.length >= 3
+    ? r.colHeaders
+    : Array.isArray(r.auditColumns) && r.auditColumns.length >= 3
+      ? r.auditColumns
+      : null;
   return `
     <div>
       <div class="ks3-tlab-2col" style="margin-bottom: 10px;">
@@ -765,16 +781,33 @@ function renderHistorianExtractAuditPreview(r) {
           )
           .join('')}
       </div>
+      ${r.step1Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step1Heading)}</div>` : ''}
       ${
         auditRows.length > 0
-          ? `<div style="display: grid; gap: 6px; margin-bottom: 10px;">
-               ${auditRows
-                 .map(
-                   (ar) => `<div style="border: 1px solid #cbd5e1; border-radius: 6px; padding: 7px 10px; background: #f8fafc; font-size: 0.81rem;">
-                     <strong style="color: #0f284e;">${esc(ar.dim)}:</strong> <span style="color: #334155;">${esc(ar.prompt)}</span>
-                   </div>`,
-                 )
-                 .join('')}
+          ? `<div style="overflow-x: auto; border: 1.2px solid #cbd5e1; border-radius: 8px; margin-bottom: 10px;">
+               <table style="width: 100%; border-collapse: collapse; font-size: 0.81rem; line-height: 1.4;">
+                 ${
+                   rawCols
+                     ? `<thead>
+                          <tr style="background: #0f284e; color: #ffffff;">
+                            <th style="padding: 7px 10px; text-align: left; font-weight: 800; width: 32%;">${esc(rawCols[0])}</th>
+                            <th style="padding: 7px 10px; text-align: left; font-weight: 800;">${esc(rawCols[1])}</th>
+                            <th style="padding: 7px 10px; text-align: left; font-weight: 800;">${esc(rawCols[2])}</th>
+                          </tr>
+                        </thead>`
+                     : ''
+                 }
+                 <tbody>
+                   ${auditRows
+                     .map(
+                       (ar, idx) => `<tr style="${idx > 0 || rawCols ? 'border-top: 1px solid #cbd5e1;' : ''}">
+                         <td style="padding: 7px 10px; font-weight: 800; color: #0f284e; background: #f8fafc; border-right: 1px solid #cbd5e1;">${esc(ar.dim)}</td>
+                         <td colspan="2" style="padding: 7px 10px; color: #334155;">${esc(ar.prompt)}</td>
+                       </tr>`,
+                     )
+                     .join('')}
+                 </tbody>
+               </table>
              </div>`
           : ''
       }
@@ -821,6 +854,8 @@ function renderChronologicalCausalWebPreview(r) {
   const cfText = r.counterfactualPrompt || r.counterfactual || '';
   return `
     <div>
+      ${r.step1Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step1Heading)}</div>` : ''}
+      ${r.canvasPrompt ? `<div style="font-size: 0.84rem; font-weight: 700; color: #0f172a; margin-bottom: 8px; line-height: 1.4;">${esc(r.canvasPrompt)}</div>` : ''}
       ${timeBands
         .map(
           (b) => `
@@ -835,7 +870,10 @@ function renderChronologicalCausalWebPreview(r) {
       ${
         milestones.length > 0
           ? `<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px;">
-               ${milestones.map((m) => `<div style="flex: 1; min-width: 170px; background: #ffffff; border: 1.4px solid #0f284e; border-radius: 6px; padding: 8px 10px; font-size: 0.82rem; font-weight: 800; color: #0f284e; text-align: center;">${esc(m)}</div>`).join('')}
+               ${milestones.map((m) => {
+                 const mLabel = typeof m === 'string' ? m : m.title || m.period || m.band || '';
+                 return `<div style="flex: 1; min-width: 170px; background: #ffffff; border: 1.4px solid #0f284e; border-radius: 6px; padding: 8px 10px; font-size: 0.82rem; font-weight: 800; color: #0f284e; text-align: center;">${esc(mLabel)}</div>`;
+               }).join('')}
              </div>`
           : ''
       }
@@ -848,6 +886,7 @@ function renderChronologicalCausalWebPreview(r) {
         </div>`,
         )
         .join('')}
+      ${r.step2Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-top: 6px; margin-bottom: 4px;">${esc(r.step2Heading)}</div>` : ''}
       ${cfText ? `<div class="ks3-tlab-source-box" style="margin-bottom: 8px; font-size: 0.82rem; font-weight: 700; color: #0f284e;">${esc(cfText)}</div>` : ''}
       ${r.question ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
     </div>
@@ -858,12 +897,16 @@ function renderDualTrackLivingGraphPreview(r) {
   const tracks = Array.isArray(r.tracks) ? r.tracks : [];
   const events = Array.isArray(r.events) ? r.events : [];
   const contrast = Array.isArray(r.contrastPoints) ? r.contrastPoints : [];
+  const legendItems = tracks.length
+    ? tracks.map((t) => t.name)
+    : [r.legendLeft ? `— ${r.legendLeft}` : '', r.legendRight ? `- - - ${r.legendRight}` : ''].filter(Boolean);
   return `
     <div>
+      ${r.step1Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step1Heading)}</div>` : ''}
       ${
-        tracks.length
+        legendItems.length
           ? `<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; font-size: 0.79rem; font-weight: 700; color: #0f284e;">
-               ${tracks.map((t) => `<span style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 5px; padding: 4px 8px;">${esc(t.name)}</span>`).join('')}
+               ${legendItems.map((name) => `<span style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 5px; padding: 4px 8px;">${esc(name)}</span>`).join('')}
              </div>`
           : ''
       }
@@ -878,6 +921,7 @@ function renderDualTrackLivingGraphPreview(r) {
           )
           .join('')}
       </div>
+      ${contrast.length && r.step2Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step2Heading)}</div>` : ''}
       ${contrast
         .map(
           (cp) => `<div class="ks3-tlab-source-box" style="margin-bottom: 7px; font-size: 0.81rem;">
@@ -900,12 +944,14 @@ function renderParadoxComparisonMatrixPreview(r) {
     : '';
   return `
     <div>
+      ${r.step1Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step1Heading)}</div>` : ''}
       ${
         mapImgUrl
           ? `<div class="ks3-tlab-source-box" style="margin-bottom: 10px;">
                ${mapPanel.heading ? `<div style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #9a3412; margin-bottom: 4px;">${esc(mapPanel.heading)}</div>` : ''}
                <img src="${esc(mapImgUrl)}" alt="${esc(mapPanel.caption || mapPanel.heading || 'Historical Map')}" style="width: 100%; max-height: 240px; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff; display: block;">
                ${mapPanel.caption ? `<div style="font-size: 0.75rem; color: #475569; font-style: italic; margin-top: 5px;">${esc(mapPanel.caption)}</div>` : ''}
+               ${mapPanel.prompt ? `<div style="font-size: 0.81rem; font-weight: 700; color: #0f284e; margin-top: 6px;">${esc(mapPanel.prompt)}</div>` : ''}
              </div>`
           : ''
       }
@@ -930,6 +976,7 @@ function renderParadoxComparisonMatrixPreview(r) {
           </tbody>
         </table>
       </div>
+      ${sides.length && r.step2Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step2Heading)}</div>` : ''}
       ${
         sides.length
           ? `<div class="ks3-tlab-2col" style="margin-bottom: 10px;">
@@ -954,6 +1001,12 @@ function renderThreeArenaInteractionMapPreview(r) {
   const arenaRows = Array.isArray(r.arenaRows) ? r.arenaRows : [];
   return `
     <div>
+      ${r.step1Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step1Heading)}</div>` : ''}
+      ${
+        r.centreTitle
+          ? `<div style="margin-bottom: 8px;"><span style="display: inline-block; background: #0f284e; color: #ffffff; font-size: 0.76rem; font-weight: 800; padding: 4px 10px; border-radius: 6px;">${esc(r.centreTitle)}${r.centreSub ? ` — ${esc(r.centreSub)}` : ''}</span></div>`
+          : ''
+      }
       <div class="ks3-tlab-3col" style="margin-bottom: 10px;">
         ${arenas
           .map(
@@ -965,6 +1018,7 @@ function renderThreeArenaInteractionMapPreview(r) {
           )
           .join('')}
       </div>
+      ${arenaRows.length && r.step2Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step2Heading)}</div>` : ''}
       <div style="display: grid; gap: 6px; margin-bottom: 10px;">
         ${arenaRows
           .map(
@@ -981,20 +1035,22 @@ function renderThreeArenaInteractionMapPreview(r) {
 
 function renderMythRealitySortPreview(r) {
   const myths = Array.isArray(r.myths) ? r.myths : [];
-  const sort = r.agencySort || null;
-  const verbs = Array.isArray(r.precisionVerbs) ? r.precisionVerbs : [];
+  const sort = !r.hideAgencySort ? (r.agencySort || null) : null;
+  const verbs = !r.hideAgencySort && Array.isArray(r.precisionVerbs) ? r.precisionVerbs : [];
   return `
     <div>
+      ${r.step1Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step1Heading)}</div>` : ''}
       <div style="display: grid; gap: 7px; margin-bottom: 10px;">
         ${myths
           .map(
-            (m) => `<div class="ks3-tlab-source-box" style="background: #f8fafc;">
-              <div style="font-size: 0.83rem; font-weight: 800; color: #0f284e; margin-bottom: 3px;">${esc(m.myth)}</div>
-              <div style="font-size: 0.79rem; color: #334155;">${esc(m.cue)}</div>
+            (m) => `<div class="ks3-tlab-source-box" style="background: #f8fafc; margin-top: 0;">
+              <div style="font-size: 0.83rem; font-weight: 800; color: #0f284e;${m.cue ? ' margin-bottom: 3px;' : ''}">${esc(m.myth)}</div>
+              ${m.cue ? `<div style="font-size: 0.79rem; color: #334155;">${esc(m.cue)}</div>` : ''}
             </div>`,
           )
           .join('')}
       </div>
+      ${sort && r.step2Heading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 6px;">${esc(r.step2Heading)}</div>` : ''}
       ${
         sort
           ? `<div class="ks3-tlab-2col" style="margin-bottom: 8px;">
@@ -1027,11 +1083,21 @@ function renderCentrepieceSourceHaloPreview(r) {
   const extractText = r.extract || (Array.isArray(r.lines) ? r.lines.join(' ') : '');
   return `
     <div>
+      ${r.stepHeading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 5px;">${esc(r.stepHeading)}</div>` : ''}
       ${r.annotatePrompt ? `<div style="font-size: 0.85rem; font-weight: 700; color: #0f172a; margin-bottom: 8px; line-height: 1.4;">${esc(r.annotatePrompt)}</div>` : ''}
       ${
         cues.length
           ? `<div style="display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 0.78rem; color: #334155; margin-bottom: 10px;">
-               ${cues.map((c) => `<span>&#9711; <strong>${esc(c.label || '')}:</strong> ${esc(c.hint || c.detail || '')}</span>`).join('')}
+               ${cues
+                 .map((c) => {
+                   if (typeof c === 'string') {
+                     return `<span>&#9711; <strong>${esc(c)}</strong></span>`;
+                   }
+                   const lbl = c?.label || '';
+                   const detail = c?.hint || c?.detail || '';
+                   return `<span>&#9711; <strong>${esc(lbl)}${detail ? ':' : ''}</strong> ${esc(detail)}</span>`;
+                 })
+                 .join('')}
              </div>`
           : ''
       }
@@ -1100,6 +1166,7 @@ function renderCentrepieceSourceHaloPreview(r) {
              </div>`
           : ''
       }
+      ${r.closingStepHeading ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-top: 6px; margin-bottom: 4px;">${esc(r.closingStepHeading)}</div>` : ''}
       ${r.closingQuestion || r.question ? `<div style="font-size: 0.86rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.closingQuestion || r.question)}</div>` : ''}
     </div>
   `;
@@ -1135,6 +1202,8 @@ function renderD3GeoSignificanceMatrixPreview(r, unitId) {
     : '';
   return `
     <div>
+      ${r.mapTitle ? `<div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: #9a3412; margin-bottom: 5px;">${esc(r.mapTitle)}</div>` : ''}
+      ${r.mapPrompt ? `<div style="font-size: 0.83rem; font-weight: 700; color: #0f172a; margin-bottom: 8px; line-height: 1.4;">${esc(r.mapPrompt)}</div>` : ''}
       ${mapSrc ? `<div style="margin-bottom: 10px;"><img src="${esc(mapSrc)}" alt="${esc(r.mapTitle || 'Global Theatre Map')}" style="width: 100%; max-height: 300px; object-fit: contain; border: 1.2px solid #cbd5e1; border-radius: 8px; background: #ffffff;"></div>` : ''}
       ${voicesHtml}
       ${splitHtml}
@@ -1250,7 +1319,7 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
       bodyHtml = renderSummitShiftMatrixPreview(r);
       break;
     case 'map_and_source':
-      bodyHtml = renderMapAndSourcePreview(r);
+      bodyHtml = renderMapAndSourcePreview(r, unitId);
       break;
     case 'historiography_spectrum':
       bodyHtml = renderHistoriographySpectrumPreview(r);
@@ -1300,25 +1369,9 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
     case 'three_arena_interaction_map':
       bodyHtml = renderThreeArenaInteractionMapPreview(r);
       break;
+    case 'myth_refutation':
     case 'myth_reality_sort':
       bodyHtml = renderMythRealitySortPreview(r);
-      break;
-    case 'centrepiece_source_halo':
-      bodyHtml = `
-        <div class="ks3-tlab-source-box" style="margin-top: 0; border-left-color: #9a3412;">
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px;">
-            <span style="font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: #9a3412;">${esc(r.stepHeading || 'Visual Source Annotation')}</span>
-            ${
-              r.tourId
-                ? `<button type="button" class="ks3-tlab-pdf-btn" onclick="window.openSourceTour && window.openSourceTour('${esc(r.tourId)}')"><i class="fa-solid fa-headphones"></i><span>Audio Tour</span></button>`
-                : ''
-            }
-          </div>
-          ${r.image ? `<div style="margin-bottom: 8px;"><img src="${esc(r.image)}" alt="${esc(r.imageAlt || r.caption || 'Visual source')}" style="max-width: 100%; max-height: 260px; object-fit: contain; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff;">${r.caption ? `<div style="font-size: 0.74rem; color: #475569; font-style: italic; margin-top: 4px;">${esc(r.caption)}</div>` : ''}</div>` : ''}
-          ${Array.isArray(r.annotateCues) && r.annotateCues.length ? `<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px;">${r.annotateCues.map((c) => `<span style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 999px; padding: 2px 9px; font-size: 0.75rem; font-weight: 700; color: #0f284e;">&#9711; ${esc(typeof c === 'string' ? c : c.label || '')}</span>`).join('')}</div>` : ''}
-          ${r.closingQuestion ? `<div style="font-size: 0.84rem; font-weight: 800; color: #0f284e; margin-top: 4px;">${esc(r.closingQuestion)}</div>` : ''}
-        </div>
-      `;
       break;
     default:
       bodyHtml = renderGenericThinkingLabFallback(r);

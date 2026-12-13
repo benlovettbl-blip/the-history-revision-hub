@@ -571,6 +571,15 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
       </div>`
           : ''
       }
+      ${
+        cleanPrologue
+          ? `
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">SETTING THE SCENE</span>
+        <p class="prologue-txt">${esc(cleanPrologue)}</p>
+      </div>`
+          : ''
+      }
     </div>
 
     <div class="prose-wrap">
@@ -596,6 +605,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
   const isThematic = lesson.spine_mode === 'thematic';
   const lessonDate = deriveLessonPeriod(rawTitle, wbStages, cfg.period);
   const eq = getShortEnquiryQuestion(lesson, dispTitle);
+  const cleanPrologue = stripTags(lesson.prologue || lesson.hook_text || lesson.blurb || '');
 
   const versoBlocks = blocks.slice(0, 2);
   const rectoBlocks = blocks.slice(2);
@@ -640,7 +650,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
             <div class="block-prose">
               ${parasHtml}
             </div>
-            ${stageQ && stageQ !== bTitle && stageQ.includes('?') && cfg.stageQuestionAtBottom !== false ? `<div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>${bIdx + 1}.</strong> ${esc(stageQ)}</div>` : ''}
+            ${stageQ && stageQ !== bTitle && stageQ.includes('?') && cfg.stageQuestionAtBottom !== false ? `<div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>${bIdx + 1}.</strong> ${esc(stageQ)}</div>` : ''}
           </div>`;
       })
       .join('\n');
@@ -676,6 +686,15 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
       <div class="eq-bar">
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“${esc(eq)}”</span>
+      </div>`
+          : ''
+      }
+      ${
+        cleanPrologue
+          ? `
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">SETTING THE SCENE</span>
+        <p class="prologue-txt">${esc(cleanPrologue)}</p>
       </div>`
           : ''
       }
@@ -1844,6 +1863,31 @@ async function buildUnitHtml(cfg) {
       color: var(--navy);
       line-height: 1.25;
     }
+    .lesson-prologue {
+      margin-top: 5px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid var(--navy);
+      border-radius: 4px;
+      padding: 4.5px 9px;
+    }
+    .prologue-kicker {
+      display: block;
+      font-size: 6.0pt;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--acc);
+      margin-bottom: 1.5px;
+    }
+    .prologue-txt {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.4pt;
+      line-height: 1.34;
+      color: #1e293b;
+      margin: 0;
+    }
 
     .prose-wrap {
       flex: 1;
@@ -1917,7 +1961,7 @@ async function buildUnitHtml(cfg) {
       font-size: 9.2pt;
       color: var(--acc-dark);
       margin-bottom: 4.5px;
-      line-height: 1.28;
+      line-height: 1.32;
     }
     .spread-stage-q-bottom {
       break-before: avoid;
@@ -2364,7 +2408,7 @@ async function calibrateAndAuditInBrowser(page) {
         const secMb = (isKs2 ? 7.5 : 3.5) + t * (isSpread ? 14.0 : 8.0);
         const pMb = 2.5 + t * (isSpreadPart1 ? 13.5 : 7.5);
         const hdrFs = 8.8 + t * 1.8;
-        const qFs = 7.8 + t * 1.4;
+        const qFs = isSpread ? pt : 7.8 + t * 1.4;
         const st = { pt, lh, secMb, pMb, hdrFs, qFs, padX: 0, padTop: 0, colGap: isSpread ? 8.0 : 0 };
 
         applyState(st);
@@ -2385,7 +2429,7 @@ async function calibrateAndAuditInBrowser(page) {
             secMb: 1.5 + t * 2.0,
             pMb: 1.0 + t * 1.5,
             hdrFs: 8.2 + t * 0.6,
-            qFs: 7.4 + t * 0.4,
+            qFs: isSpread ? Math.max(10.0, pt * 0.92) : 7.4 + t * 0.4,
             padX: 0,
             padTop: 0,
             colGap: isSpread ? 8.0 : 0,
@@ -2433,8 +2477,8 @@ async function calibrateAndAuditInBrowser(page) {
             if (m.clearance <= 48 || m.pageOverflow > 0.5 || m.horizOverflow > 2) break;
             const next = {
               ...cur,
-              padX: Math.min(13.5, cur.padX + 0.45),
-              colGap: Math.min(15.0, (cur.colGap || 8.0) + 0.25),
+              padX: 0,
+              colGap: Math.min(10.0, (cur.colGap || 8.0) + 0.15),
               padTop: Math.min(18.0, cur.padTop + 0.6),
               lh: Math.min(1.96, cur.lh + 0.01),
               pMb: Math.min(26.0, cur.pMb + 0.4),

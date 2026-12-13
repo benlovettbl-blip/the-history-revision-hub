@@ -619,7 +619,7 @@ export function renderSidebar() {
     ['crime_punishment', 'edexcel_medicine', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'migrants_britain', 'warfare_british_society', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa'].includes(activeSelId) ||
     activeSelId.startsWith('ocr_') ||
     activeSelId.startsWith('aqa_');
-  if (!isGcseActiveUnit && appStore.state.activeUnitData.guided_reading) {
+  if (!isGcseActiveUnit && Array.isArray(appStore.state.activeUnitData.guided_reading) && appStore.state.activeUnitData.guided_reading.length > 0) {
     const grLink = document.createElement('a');
     grLink.className = 'lesson-link';
     grLink.innerHTML =

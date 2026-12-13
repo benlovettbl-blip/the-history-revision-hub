@@ -1289,28 +1289,28 @@ export const MOCK_BANK_MAOS_CHINA = {
               "targetMins": 5,
               "questionText": "Give two things you can infer from Source A about how communes changed women’s daily lives in 1958.",
               "stimulus": [],
-              "sourceExtract": "<div><strong>Women Preparing Food Inside a People’s Commune Canteen Kitchen (1958)</strong><br><img src=\"/images/maos_china/l14_s1_commune_kitchen_women.jpg\" alt=\"Women preparing communal meals around brick stoves inside a 1958 People’s Commune kitchen\" style=\"max-width:100%;height:auto;margin:6px 0;\"><br><div>Communal canteen kitchen replacing individual family cooking in 1958 (Public Domain).</div></div>",
-              "modelAnswer": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering. This is shown by the enormous cauldrons embedded in a brick stove large enough to cook for dozens or hundreds of villagers at once.</p><p>Second, I can infer that preparing meals in communes still remained largely women’s work rather than being shared equally with men. This is shown by all visible workers ladling and stirring around the huge pots being women in aprons.</p>",
+              "sourceExtract": "<div><strong>Canteen Cooks Plating Uniform Meals Inside a People’s Commune Kitchen (1958)</strong><br><img src=\"/images/maos_china/l14_s1_commune_kitchen_women.jpg\" alt=\"Two masked cooks in white caps arranging rows of identical white food bowls across a long table inside a 1958 People’s Commune kitchen\" style=\"max-width:100%;height:auto;margin:6px 0;\"><br><div>Masked canteen cooks plating rows of uniform bowls inside a 1958 People’s Commune kitchen (Public Domain).</div></div>",
+              "modelAnswer": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering to free women for field work. This is shown by dozens of identical ceramic bowls lined up in rows across the canteen table.</p><p>Second, I can infer that Party publicity promoted communal canteens as modern, orderly, and hygienic institutions. This is shown by both canteen cooks wearing white cloth caps and protective face masks while portioning uniform meals.</p>",
               "model_tiers": {
                   "tier_1m": {
                       "title": "1/4 Surface Description",
                       "score": "1 / 4 Marks",
                       "level": "Level 1 (Description)",
-                      "text": "<p>Source A shows women in aprons standing around big pots cooking food inside a kitchen building.</p>",
+                      "text": "<p>Source A shows two cooks wearing white caps and face masks placing many white bowls of food onto a table.</p>",
                       "verdict": "Level 1 (1/4) — Describes the 1958 photo without making supported inferences."
                   },
                   "tier_2m": {
                       "title": "2/4 One Supported Inference",
                       "score": "2 / 4 Marks",
                       "level": "Level 2 (Partial)",
-                      "text": "<p>I can infer from Source A that communes tried to end individual home cooking in favour of feeding entire villages together. This is shown by the huge industrial-scale cauldrons built into long brick stoves rather than small family hearths.</p>",
+                      "text": "<p>I can infer from Source A that communes tried to end individual home cooking in favour of feeding entire villages together. This is shown by dozens of identical ceramic bowls lined up across a long canteen counter.</p>",
                       "verdict": "Level 2 (2/4) — One clean supported inference; needs a second distinct inference for 4/4."
                   },
                   "tier_4m": {
                       "title": "4/4 Two Supported Inferences",
                       "score": "4 / 4 Marks",
                       "level": "Level 2 (Full Marks)",
-                      "text": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering. This is shown by the enormous cauldrons embedded in a brick stove large enough to cook for dozens or hundreds of villagers at once.</p><p>Second, I can infer that preparing meals in communes still remained largely women’s work rather than being shared equally with men. This is shown by all visible workers ladling and stirring around the huge pots being women in aprons.</p>",
+                      "text": "<p>First, I can infer from Source A that communes replaced small family kitchens with mass collective catering to free women for field work. This is shown by dozens of identical ceramic bowls lined up in rows across the canteen table.</p><p>Second, I can infer that Party publicity promoted communal canteens as modern, orderly, and hygienic institutions. This is shown by both canteen cooks wearing white cloth caps and protective face masks while portioning uniform meals.</p>",
                       "verdict": "Level 2 (4/4) — Two perceptive, directly supported inferences from Source A."
                   }
               },
@@ -1455,28 +1455,28 @@ export const MOCK_BANK_MAOS_CHINA = {
               "targetMins": 5,
               "questionText": "Give two things you can infer from Source A about why Buddhism and ancient temples were targeted during the Cultural Revolution.",
               "stimulus": [],
-              "sourceExtract": "<div><strong>White Horse Temple in Luoyang — One of China’s Oldest Buddhist Sites Ransacked in 1966</strong><br><img src=\"/images/maos_china/l16_s1_white_horse_temple.jpg\" alt=\"Ancient Chinese wooden temple halls and sweeping tiled roofs at Luoyang White Horse Buddhist Temple\" style=\"max-width:100%;height:auto;margin:6px 0;\"><br><div>White Horse Temple, Luoyang—historic Buddhist sanctuary sacked during 1966 attacks on religion (CC0).</div></div>",
-              "modelAnswer": "<p>First, I can infer from Source A that ancient temples represented China’s pre-revolutionary imperial past that Red Guards wanted erased. This is shown by the traditional upturned tiled roofs, carved pillars, and historic stone halls.</p><p>Second, I can infer that major Buddhist sites formed large, respected centres capable of competing with Party loyalty. This is shown by the spacious multi-hall walled complex built to draw large crowds of worshippers.</p>",
+              "sourceExtract": "<div><strong>White Horse Temple in Luoyang — Painted Buddhist Guardian Statues Inside One of China’s Oldest Temples</strong><br><img src=\"/images/maos_china/l16_s1_white_horse_temple.jpg\" alt=\"Monumental painted and gilded Buddhist Heavenly King guardian statues behind crimson wooden pillars beneath ornate painted timber beams inside White Horse Temple, Luoyang\" style=\"max-width:100%;height:auto;margin:6px 0;\"><br><div>Painted Buddhist guardian statues inside White Horse Temple, Luoyang—historic sanctuary ransacked during 1966 attacks on religion (CC0).</div></div>",
+              "modelAnswer": "<p>First, I can infer from Source A that ancient temples preserved China’s pre-revolutionary religious heritage that Red Guards wanted erased. This is shown by the crowned, richly gilded Buddhist guardian statues and ornate painted ceiling beams inside the hall.</p><p>Second, I can infer that sacred temple art commanded deep spiritual awe capable of competing with Party loyalty. This is shown by the towering, fierce-eyed guardian figures framed dramatically behind tall crimson temple pillars.</p>",
               "model_tiers": {
                   "tier_1m": {
                       "title": "1/4 Surface Description",
                       "score": "1 / 4 Marks",
                       "level": "Level 1 (Description)",
-                      "text": "<p>Source A shows an old Chinese temple with curved grey roofs, red pillars, and stone slabs across a wide courtyard.</p>",
+                      "text": "<p>Source A shows two large painted Buddhist statues wearing gold crowns seated behind red wooden pillars inside a temple.</p>",
                       "verdict": "Level 1 (1/4) — Describes the temple architecture without drawing inferences."
                   },
                   "tier_2m": {
                       "title": "2/4 One Supported Inference",
                       "score": "2 / 4 Marks",
                       "level": "Level 2 (Partial)",
-                      "text": "<p>I can infer from Source A that Buddhist temples stood out unmistakably as symbols of China’s ancient non-communist past. This is shown by the ornate sweeping eaves, carved brackets, and centuries-old tiled halls dominating the skyline.</p>",
+                      "text": "<p>I can infer from Source A that Buddhist temples stood out unmistakably as symbols of China’s ancient non-communist past. This is shown by the ornate painted timber beams and richly gilded crowned guardian statues inside the hall.</p>",
                       "verdict": "Level 2 (2/4) — One clean supported inference; needs a second distinct inference for 4/4."
                   },
                   "tier_4m": {
                       "title": "4/4 Two Supported Inferences",
                       "score": "4 / 4 Marks",
                       "level": "Level 2 (Full Marks)",
-                      "text": "<p>First, I can infer from Source A that ancient temples represented China’s pre-revolutionary imperial past that Red Guards wanted erased. This is shown by the traditional upturned tiled roofs, carved pillars, and historic stone halls.</p><p>Second, I can infer that major Buddhist sites formed large, respected centres capable of competing with Party loyalty. This is shown by the spacious multi-hall walled complex built to draw large crowds of worshippers.</p>",
+                      "text": "<p>First, I can infer from Source A that ancient temples preserved China’s pre-revolutionary religious heritage that Red Guards wanted erased. This is shown by the crowned, richly gilded Buddhist guardian statues and ornate painted ceiling beams inside the hall.</p><p>Second, I can infer that sacred temple art commanded deep spiritual awe capable of competing with Party loyalty. This is shown by the towering, fierce-eyed guardian figures framed dramatically behind tall crimson temple pillars.</p>",
                       "verdict": "Level 2 (4/4) — Two distinct inferences clearly tied to features in Source A."
                   }
               },

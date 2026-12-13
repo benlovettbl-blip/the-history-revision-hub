@@ -49,6 +49,55 @@
       "voiceKey": "female_historian",
       "badge": "Pope Pius V",
       "updatedAt": "2026-11-23T23:12:30.154Z"
+    },
+    "lesson_5_sB": {
+      "hash": "05717048e2ffe3f1",
+      "bytes": 145100,
+      "voiceKey": "male_historian",
+      "badge": "Mary Astell",
+      "updatedAt": "2026-12-12T22:46:39.931Z"
+    },
+    "lesson_2_sA": {
+      "hash": "011288af11b4748c",
+      "bytes": 141356,
+      "voiceKey": "female_historian",
+      "badge": "The Execution of Margaret Clithe…",
+      "updatedAt": "2026-12-12T22:46:41.650Z"
+    },
+    "lesson_4_sC": {
+      "hash": "668a6d5f8d48c4c6",
+      "bytes": 140300,
+      "voiceKey": "female_historian",
+      "badge": "The Leveller Women’s Petition to…",
+      "updatedAt": "2026-12-12T22:46:42.506Z"
+    },
+    "lesson_1_sB": {
+      "hash": "fe7356479a77d909",
+      "bytes": 114956,
+      "voiceKey": "male_historian",
+      "badge": "The Latter Examination of Anne A…",
+      "updatedAt": "2026-12-12T22:46:45.974Z"
+    },
+    "lesson_1_sC": {
+      "hash": "3723974640c373bf",
+      "bytes": 123980,
+      "voiceKey": "male_historian",
+      "badge": "The Pilgrimage of Grace Oath",
+      "updatedAt": "2026-12-12T22:46:47.479Z"
+    },
+    "lesson_3_sE": {
+      "hash": "05dfa2ef4cfc20e9",
+      "bytes": 149420,
+      "voiceKey": "male_historian",
+      "badge": "Lord Howard of Effingham on Star…",
+      "updatedAt": "2026-12-12T22:46:49.236Z"
+    },
+    "lesson_4_sA": {
+      "hash": "5115172df718dae8",
+      "bytes": 112268,
+      "voiceKey": "male_historian",
+      "badge": "Colonel Thomas Rainsborough on E…",
+      "updatedAt": "2026-12-12T22:46:50.659Z"
     }
   }
 }

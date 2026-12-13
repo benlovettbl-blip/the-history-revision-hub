@@ -1017,6 +1017,18 @@ async function main() {
     return;
   }
 
+  if (flags['add-to-playlist']) {
+    const videoId = flags['add-to-playlist'];
+    const playlistId = positional[0];
+    if (!videoId || typeof videoId !== 'string' || !playlistId) {
+      throw new Error('Usage: node scripts/upload_youtube_api.mjs --add-to-playlist <videoId> <playlistId>');
+    }
+    const token = await getAccessToken();
+    await addVideoToPlaylist(token, playlistId, videoId);
+    console.log(`✅ Added https://youtu.be/${videoId} to playlist ${playlistId}`);
+    return;
+  }
+
   if (flags['list-captions']) {
     const videoId = flags['list-captions'];
     if (!videoId || typeof videoId !== 'string') {

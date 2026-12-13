@@ -166,6 +166,12 @@
 /post-war-britain*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/age-of-revolutions-votes-for-women-1789-1928*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/us-civil-rights*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /ks2-world-war-2*
   Cache-Control: no-cache, must-revalidate, max-age=0
 

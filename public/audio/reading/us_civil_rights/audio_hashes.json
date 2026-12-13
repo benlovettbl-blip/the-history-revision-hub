@@ -1,55 +1,61 @@
 {
   "unitId": "us_civil_rights",
-  "voiceKey": "edge_neural_mixed",
-  "tracks": {
-    "r2": {
-      "hash": "3f6584153b12ca7a",
-      "bytes": 644976,
-      "dur": 107.5,
-      "voice": "en-GB-RyanNeural",
-      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+  "clips": {
+    "r4": {
+      "hash": "b3002a6fa79d4863936f0839",
+      "bytes": 398348,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 231,
+      "updatedAt": "2026-12-12T22:51:08.886Z"
     },
     "r5": {
-      "hash": "2ed8b1111110e0ce",
-      "bytes": 669312,
-      "dur": 111.55,
-      "voice": "en-GB-RyanNeural",
-      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
-    },
-    "r0": {
-      "hash": "92112c6eaa5bb132",
-      "bytes": 581328,
-      "dur": 96.89,
-      "voice": "en-GB-SoniaNeural",
-      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
-    },
-    "r3": {
-      "hash": "24333e6210c15167",
-      "bytes": 583776,
-      "dur": 97.3,
-      "voice": "en-GB-SoniaNeural",
-      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
-    },
-    "r1": {
-      "hash": "f000e0bed7755d09",
-      "bytes": 651744,
-      "dur": 108.62,
-      "voice": "en-GB-SoniaNeural",
-      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+      "hash": "1301cb0c6c4daaa09fa7b59d",
+      "bytes": 388844,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Classic Literature",
+      "words": 256,
+      "updatedAt": "2026-12-12T22:51:11.163Z"
     },
     "r6": {
-      "hash": "0ee5cf8c97263e57",
-      "bytes": 697680,
-      "dur": 116.28,
-      "voice": "en-GB-RyanNeural",
-      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+      "hash": "fb11d6e816373702ad73ee8d",
+      "bytes": 405548,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 250,
+      "updatedAt": "2026-12-12T22:51:14.016Z"
     },
-    "r4": {
-      "hash": "a23f8e4725ea9057",
-      "bytes": 601920,
-      "dur": 100.32,
-      "voice": "en-GB-SoniaNeural",
-      "updatedAt": "2026-12-12T22:33:24.462711+00:00"
+    "r2": {
+      "hash": "c676dd7e1f8e568c727e5ef7",
+      "bytes": 371084,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 231,
+      "updatedAt": "2026-12-12T22:51:17.135Z"
+    },
+    "r3": {
+      "hash": "df7780d140c90977289b2948",
+      "bytes": 383468,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Classic Literature",
+      "words": 228,
+      "updatedAt": "2026-12-12T22:51:18.533Z"
+    },
+    "r0": {
+      "hash": "a08e3b8666f106da471b9a8e",
+      "bytes": 367052,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 238,
+      "updatedAt": "2026-12-12T22:51:26.972Z"
+    },
+    "r1": {
+      "hash": "909abfa1f1495096b37cdfbe",
+      "bytes": 404588,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 241,
+      "updatedAt": "2026-12-12T22:51:28.138Z"
     }
   }
 }

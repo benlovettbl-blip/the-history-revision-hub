@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-12T23:37:00.496Z",
+  "updatedAt": "2026-12-13T10:32:23.368Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -17910,11 +17910,11 @@
       "uploadedAt": "2026-11-30T09:23:49.951Z"
     },
     "audio/reading/post_war_britain/timings.json": {
-      "sha256": "cfa78cae6dbab7872af1c2396b1bdc3039b106feab0a60dd6a171d434849f319",
-      "md5": "0bf24b207e4c3f3d0b0f090bbbd156fe",
-      "bytes": 3718,
-      "mtimeMs": 1795459605625,
-      "uploadedAt": "2026-11-30T09:23:49.965Z"
+      "sha256": "baebf074439094df25bba9cb09716a615514b79579ebd5cefe9d3e6a8126fb5c",
+      "md5": "18bc81ed533b1948d232bde1475e57c7",
+      "bytes": 4324,
+      "mtimeMs": 1797154160848,
+      "uploadedAt": "2026-12-13T09:29:49.137Z"
     },
     "audio/reading/post_war_britain/r3.mp3": {
       "sha256": "df50ed48be06b598656c4c8aaad8db2a8af9c831ab672f5e0d5117c5d087afb3",
@@ -176390,11 +176390,11 @@
       "uploadedAt": "2026-12-12T22:30:46.415Z"
     },
     "audio/reading/post_war_britain/r5.mp3": {
-      "sha256": "a34fa128d1b251ab66013484a559b463d5b3f48e18d5c6df259ee537b9823194",
-      "md5": "f419c8d75cd2b8cc0095c0da1c7fe13f",
-      "bytes": 697248,
-      "mtimeMs": 1796999256700,
-      "uploadedAt": "2026-12-11T14:48:22.453Z"
+      "sha256": "bfae728e714a375660bfdd321e2a9e8b26665feaaa50bdabf669b7efd4cb88cb",
+      "md5": "ae185d8b60c0980473870e2f94211c6a",
+      "bytes": 365420,
+      "mtimeMs": 1797154158675,
+      "uploadedAt": "2026-12-13T09:29:49.191Z"
     },
     "audio/home_hooks/ks2_maya_civilisation.mp3": {
       "sha256": "d73d6381ffcf728efab71fb8b8b74e3d127b229a35e15a42c0d0728f4a5fd015",
@@ -179470,256 +179470,256 @@
       "uploadedAt": "2026-12-12T22:30:53.261Z"
     },
     "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b5.mp3": {
-      "sha256": "dc6c0d2001bd1b30486f4f62fbd8fc320ca2e37656781107357311dfbc8de370",
-      "md5": "c9c773c90298ece1cd761e5681d2459e",
-      "bytes": 160268,
-      "mtimeMs": 1797118373958,
-      "uploadedAt": "2026-12-12T23:37:00.145Z"
+      "sha256": "b91f4f94e98d0b866721f345141d06372b5043e6aea4afaf7d074247fe3cad6b",
+      "md5": "67f7cb65adc6d8cfd300a5747fb22137",
+      "bytes": 168716,
+      "mtimeMs": 1797157821392,
+      "uploadedAt": "2026-12-13T10:32:22.963Z"
     },
     "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b3.mp3": {
-      "sha256": "7b87c93a263bb5ae8fc30c480a99660f5d48ce03afd73934200ca10643f0084b",
-      "md5": "1c8e7f9d59b55c0457e5a6e05f0112ca",
-      "bytes": 153068,
-      "mtimeMs": 1797118377244,
-      "uploadedAt": "2026-12-12T23:37:00.232Z"
+      "sha256": "46e578047f2390a3060887ad1feff2e7a9d0fb9b4d34e3107e1f148160036d8a",
+      "md5": "1f207e44920dba48746ac514c56d0f15",
+      "bytes": 161516,
+      "mtimeMs": 1797157825003,
+      "uploadedAt": "2026-12-13T10:32:22.953Z"
     },
     "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b3.mp3": {
-      "sha256": "1da56b3cc3db3721cb8c84b026314f2ec1a59a8ecbc8ed8a4f6a4eb0e4c75f04",
-      "md5": "86033b8babbc0b7976b25466cdfc1445",
-      "bytes": 160076,
-      "mtimeMs": 1797118375194,
-      "uploadedAt": "2026-12-12T23:37:00.213Z"
+      "sha256": "c079babed60f3ab653576f072e631ead376bca49898168e55a395d919b357d90",
+      "md5": "c8e513a8fb861080683f33cfdb647f81",
+      "bytes": 154700,
+      "mtimeMs": 1797157822844,
+      "uploadedAt": "2026-12-13T10:32:22.984Z"
     },
     "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b2.mp3": {
-      "sha256": "04eb82023b5e1adc987ff65e2c41e209876597d311930628a1049a159cf30ef3",
-      "md5": "af6bf1ef024662c05ba768fc3d7ede1c",
-      "bytes": 140108,
-      "mtimeMs": 1797118376844,
-      "uploadedAt": "2026-12-12T23:37:00.234Z"
+      "sha256": "7415f07c8c95a2b13ec584b1fedf1875360cd0a36cf3d16ca52d052712308cdc",
+      "md5": "5e4b544c6f6ddb4d7628c1d5a7a45129",
+      "bytes": 141068,
+      "mtimeMs": 1797157824638,
+      "uploadedAt": "2026-12-13T10:32:22.994Z"
     },
     "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_prologue.mp3": {
-      "sha256": "5323859f32c96701cc9f7f9e1388c56aea920ff4127e92024cf78d3d3a7a18e5",
-      "md5": "8f5ae42cb77604df35f58ecf0e491a9d",
-      "bytes": 91916,
-      "mtimeMs": 1797112888417,
-      "uploadedAt": "2026-12-12T22:30:41.624Z"
+      "sha256": "8d45c56dd3f61ea579d15c1cab9101273f0816184c9984c5a7d13860bf78043c",
+      "md5": "11372be74dbb2fe1db48243ff87e7b63",
+      "bytes": 86156,
+      "mtimeMs": 1797157675829,
+      "uploadedAt": "2026-12-13T10:32:23.029Z"
     },
     "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b1.mp3": {
-      "sha256": "b72bf1aa3289a0fad85c086cf61b5822c4aaad0c06e0cfe929aa49f1bf9994de",
-      "md5": "edd9215823d44d53ccfc1763c0164639",
-      "bytes": 152012,
-      "mtimeMs": 1797118374370,
-      "uploadedAt": "2026-12-12T23:37:00.098Z"
+      "sha256": "2fdee7ab6bf87969b475d17dc7275f56905a9e11a0ece7f9fc71960a1ba2cac3",
+      "md5": "c10fb54ead5f2f3938a78d92e3b2faa4",
+      "bytes": 182348,
+      "mtimeMs": 1797157821961,
+      "uploadedAt": "2026-12-13T10:32:23.061Z"
     },
     "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b1.mp3": {
-      "sha256": "e677f2113dbe7e63439fe4287b83af10709a4837ac70a1f18c174e75dc922151",
-      "md5": "69cb924bb04f71518ba69174bdf35d48",
-      "bytes": 154220,
-      "mtimeMs": 1797118372342,
-      "uploadedAt": "2026-12-12T23:37:00.072Z"
+      "sha256": "4a36cccd8aeafce5e6e0b2d601cd113921c8f01ab019fb612bdc1d5b5ae59f58",
+      "md5": "d807024c474de94647eb36558cc61df3",
+      "bytes": 151340,
+      "mtimeMs": 1797157819297,
+      "uploadedAt": "2026-12-13T10:32:22.997Z"
     },
     "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b2.mp3": {
-      "sha256": "3128b8b692778742d1d9f98ebe99879929b377da3aeb2002e4f6b4b9ef9ea5f2",
-      "md5": "6f6e8127565892e6bf38414b1e497ff6",
-      "bytes": 158540,
-      "mtimeMs": 1797118372749,
-      "uploadedAt": "2026-12-12T23:37:00.089Z"
+      "sha256": "54d160c713f6565e56a8fd464725f1736b0cfa9770f9ecaef4ec0a12adfc3c1f",
+      "md5": "0f0c6cf8776af92e4ba05ec4f29d6633",
+      "bytes": 158924,
+      "mtimeMs": 1797157819693,
+      "uploadedAt": "2026-12-13T10:32:23.016Z"
     },
     "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b2.mp3": {
-      "sha256": "3b373c92bd07e9520e1f57c939645fe94219716913674f2a6e7e40fcdd07923e",
-      "md5": "4a34fcdd40b9e87f50938278d97cdc86",
-      "bytes": 155564,
-      "mtimeMs": 1797118374787,
-      "uploadedAt": "2026-12-12T23:37:00.188Z"
+      "sha256": "66765628975010e0544da12b421f24bff1da9dfd3eb999157cc7a47daed7474a",
+      "md5": "4a375bfdf2a3b74b6a98b02ad4e0e8ce",
+      "bytes": 157964,
+      "mtimeMs": 1797157822393,
+      "uploadedAt": "2026-12-13T10:32:22.948Z"
     },
     "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b4.mp3": {
-      "sha256": "50c2bd67d6ad133ce0bc0b5b47c59dcb5be68326c656f3c4aed63c795e0e2ace",
-      "md5": "c87ac2921b1b768f3894dd7968088a8c",
-      "bytes": 142028,
-      "mtimeMs": 1797118373528,
-      "uploadedAt": "2026-12-12T23:37:00.116Z"
+      "sha256": "6deda6fd70e72ba4a10eb0007bb9390b6576fd722936d7571a253651c2341842",
+      "md5": "30da93debaacbd0b04a5e00f8765d940",
+      "bytes": 144140,
+      "mtimeMs": 1797157820934,
+      "uploadedAt": "2026-12-13T10:32:22.959Z"
     },
     "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b4.mp3": {
-      "sha256": "3eb9837a59b0568daaad9d220f3279bbea3cc8fda7fd66edf9192436716bbc15",
-      "md5": "460e971cb017f264b2cac5b561f22bb1",
-      "bytes": 145004,
-      "mtimeMs": 1797118375597,
-      "uploadedAt": "2026-12-12T23:37:00.226Z"
+      "sha256": "4e38c88fcac296b6624ac27b9f049cec655970a4a6ec059537c18ad758eccca3",
+      "md5": "8fda15e57e343866eda59c673181e688",
+      "bytes": 159308,
+      "mtimeMs": 1797157823334,
+      "uploadedAt": "2026-12-13T10:32:23.004Z"
     },
     "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_prologue.mp3": {
-      "sha256": "88bbf243270f6b0609f2db40a8cda4b6eeefb97be5e9f0ec84c0e19b0f5d17d2",
-      "md5": "34ef36956036fbd043d821285c3b2146",
-      "bytes": 85004,
-      "mtimeMs": 1797112890433,
-      "uploadedAt": "2026-12-12T22:30:41.722Z"
+      "sha256": "01182aad4f833e2b1ae08be359a6e34d60de532d00bd7794ac5b2fcf59601290",
+      "md5": "7fd1ae11fc3ebe1ffe69a9ccd202cfd7",
+      "bytes": 86060,
+      "mtimeMs": 1797157676232,
+      "uploadedAt": "2026-12-13T10:32:23.034Z"
     },
     "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b4.mp3": {
-      "sha256": "cd7300a2930e40aadf725890d8ed2b17bfb48f53fb3c73baa061942db1ef07c7",
-      "md5": "339db795a1b27c35f7f746acb596f66c",
-      "bytes": 167564,
-      "mtimeMs": 1797118377623,
-      "uploadedAt": "2026-12-12T23:37:00.229Z"
+      "sha256": "5832fa266517b2ccb648589bb59ff725b6aa7a9b0efd9b9004d33f216f217e6d",
+      "md5": "f696e2e2a2e0d60c55797795107de37d",
+      "bytes": 152108,
+      "mtimeMs": 1797157825431,
+      "uploadedAt": "2026-12-13T10:32:23.046Z"
     },
     "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b5.mp3": {
-      "sha256": "baff173c64d17d3527db44abdc63f1e36217aafde14b3aa00d5da51550949711",
-      "md5": "03334aa0c978c72dac72541b43dda8ca",
-      "bytes": 168140,
-      "mtimeMs": 1797118376029,
-      "uploadedAt": "2026-12-12T23:37:00.166Z"
+      "sha256": "d68a44dafa250f41bc6fc35b3134c54ae669f8a47700002e1aada28b38c10f56",
+      "md5": "9505a4db4616a49fb537aff188fa2dc1",
+      "bytes": 163148,
+      "mtimeMs": 1797157823929,
+      "uploadedAt": "2026-12-13T10:32:22.981Z"
     },
     "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b3.mp3": {
-      "sha256": "0f7a5254ec4a9afccbe5af4af1628acab7537f7cbc0bcde421556a8236e85928",
-      "md5": "d26d8c38912fa56cda41f1102eaf9318",
-      "bytes": 165644,
-      "mtimeMs": 1797118373165,
-      "uploadedAt": "2026-12-12T23:37:00.159Z"
+      "sha256": "7fd3747b0bd55df98e74774a71326ffc4dedc88f46dae43b4377ee75d63dea77",
+      "md5": "0dee3d84d2ceb7881be45cc94c347609",
+      "bytes": 156236,
+      "mtimeMs": 1797157820253,
+      "uploadedAt": "2026-12-13T10:32:23.039Z"
     },
     "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b1.mp3": {
-      "sha256": "bc9094fad79d0e457db523e6572f9bef842fbbf7cccf5b485d23751ea202ece3",
-      "md5": "79c0a1c59af537bca65c21116e460b82",
-      "bytes": 153260,
-      "mtimeMs": 1797118376446,
-      "uploadedAt": "2026-12-12T23:37:00.176Z"
+      "sha256": "ac04ca3ea0d6bbdfbefc2f08a6d3a7f3480c4d40a589db1a63bb89cec2ce5540",
+      "md5": "caa21e98559834936e89c3fc2ab2bb40",
+      "bytes": 147692,
+      "mtimeMs": 1797157824294,
+      "uploadedAt": "2026-12-13T10:32:22.975Z"
     },
     "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_prologue.mp3": {
-      "sha256": "d2ccafe1d0fba3edd58a67df98032c22b3a696a6e3213744761701811396719a",
-      "md5": "1c0c887549f4d7f6307a84f02c5d26e7",
-      "bytes": 88460,
-      "mtimeMs": 1797112894787,
-      "uploadedAt": "2026-12-12T22:30:41.669Z"
+      "sha256": "177d1151152f70fa3b6c6c1f0594d1302f147d89dc1426a91b746618204cf999",
+      "md5": "8d07d0966cc9f260d74c93df15db9e21",
+      "bytes": 75884,
+      "mtimeMs": 1797157676644,
+      "uploadedAt": "2026-12-13T10:32:23.109Z"
     },
     "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_prologue.mp3": {
-      "sha256": "e6d66a2f35dfad9845b136dd396124bd102ef5d5a64fdf8903672f393549a2f4",
-      "md5": "71877b91aef527a3a3075f83ad0a87e6",
-      "bytes": 102476,
-      "mtimeMs": 1797112895997,
-      "uploadedAt": "2026-12-12T22:30:41.747Z"
+      "sha256": "6080b91d3d14241727bfb2aa2a66099f3dd5426f326cca215e2bece96af77be4",
+      "md5": "83cde115529fa4a67636c0b23fc2d3f3",
+      "bytes": 86060,
+      "mtimeMs": 1797157677034,
+      "uploadedAt": "2026-12-13T10:32:23.259Z"
     },
     "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_b4.mp3": {
-      "sha256": "8315e469f6fa081cbd8cd921a42be5cf361542e07392f7771c7c85f559b6f31d",
-      "md5": "b11d869807f783c3428d0d30d939ad0b",
-      "bytes": 168236,
-      "mtimeMs": 1797118380890,
-      "uploadedAt": "2026-12-12T23:37:00.294Z"
+      "sha256": "c61c0cf053d23b672221a531cbffdcebb73963a3021ec92c2fe09e10ccc9efb9",
+      "md5": "350e15ca3d9569da6e88b6e116f9a445",
+      "bytes": 162188,
+      "mtimeMs": 1797157831145,
+      "uploadedAt": "2026-12-13T10:32:23.138Z"
     },
     "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_b5.mp3": {
-      "sha256": "5b076dc75d32cfdd928905edfdb408407a9593b1347bf96f78fa2c9b5f8a7395",
-      "md5": "9bafe8e483c122f1a10084d8b3886ed9",
-      "bytes": 149804,
-      "mtimeMs": 1797118381336,
-      "uploadedAt": "2026-12-12T23:37:00.273Z"
+      "sha256": "fab452a41897d7c597819de9213cc0dfe11e74b2071f65ff719c59146f515e7e",
+      "md5": "0306c4fe671943b57ba23355143f9a47",
+      "bytes": 168428,
+      "mtimeMs": 1797157831720,
+      "uploadedAt": "2026-12-13T10:32:23.158Z"
     },
     "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b3.mp3": {
-      "sha256": "44970499a7d2f7d3291c653345e3ede7fdf0f4fe239997dbe56571afe65e5dd1",
-      "md5": "c1649ad8669fe43b307e2d57e43f536e",
-      "bytes": 171404,
-      "mtimeMs": 1797118382583,
-      "uploadedAt": "2026-12-12T23:37:00.346Z"
+      "sha256": "32c74bb16f7d556c41a798eedf017e6680cb0748ad7af21545f3425876034f5d",
+      "md5": "b6fe305648e2e95621a1357c1a3344ec",
+      "bytes": 159404,
+      "mtimeMs": 1797157832946,
+      "uploadedAt": "2026-12-13T10:32:23.200Z"
     },
     "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_b3.mp3": {
-      "sha256": "17be73bb1ca419dfa1a59a870207d84cb24974c455b2c6eee85f9afe0f9cf307",
-      "md5": "7317990c13ed662ecdebaf34e1759d09",
-      "bytes": 158828,
-      "mtimeMs": 1797118380333,
-      "uploadedAt": "2026-12-12T23:37:00.266Z"
+      "sha256": "763a699db20ddb5069de1c0c0046937aeda3191db652fedb3dd5f11f8b77c1fa",
+      "md5": "6beedebc2f62b0d08c07a3e409cedccb",
+      "bytes": 155948,
+      "mtimeMs": 1797157830550,
+      "uploadedAt": "2026-12-13T10:32:23.131Z"
     },
     "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_b1.mp3": {
-      "sha256": "ccbeb9c2f086fc9dfe32ca7c055bb5562df57306957018629401c78e37205394",
-      "md5": "a0804cf9f2946d8b0a9780836cd033bb",
-      "bytes": 175052,
-      "mtimeMs": 1797118379498,
-      "uploadedAt": "2026-12-12T23:37:00.240Z"
+      "sha256": "58b22ff3585f7c3551820853dcdf75bd3b8d462f0bb93b8f4189a3916ac27976",
+      "md5": "1566e1687c90112b24b255caa7721309",
+      "bytes": 155468,
+      "mtimeMs": 1797157829783,
+      "uploadedAt": "2026-12-13T10:32:23.127Z"
     },
     "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_prologue.mp3": {
-      "sha256": "a032d484eccd0273a44d2c441a8c5ab63f940b32aeef6c956648e9c93f7c84ff",
-      "md5": "e5deaecb5a2509f1415ce9a3027a0bc5",
-      "bytes": 95180,
-      "mtimeMs": 1797112897743,
-      "uploadedAt": "2026-12-12T22:30:41.818Z"
+      "sha256": "81cf7227d61d6193da52d433beb49033518cb2ea8b000572e8cad5c05602ccf9",
+      "md5": "35b2aa4978e68c87d861c5ec1d48237d",
+      "bytes": 89228,
+      "mtimeMs": 1797157677450,
+      "uploadedAt": "2026-12-13T10:32:23.205Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b2.mp3": {
-      "sha256": "10e80c92088e1cd041aa89eb52047f8e474589bad82c8871db9729c970f64f01",
-      "md5": "abd9a7acec0d78b87cdf10526cecd17d",
-      "bytes": 160652,
-      "mtimeMs": 1797118384373,
-      "uploadedAt": "2026-12-12T23:37:00.377Z"
+      "sha256": "b037de257389b487b0b9a88377885491a7b368b12a1dcc3ed6048e6e8e6fc465",
+      "md5": "ea63f115c0a8cc6d09d3c59760245011",
+      "bytes": 162284,
+      "mtimeMs": 1797157834777,
+      "uploadedAt": "2026-12-13T10:32:23.217Z"
     },
     "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b1.mp3": {
-      "sha256": "e64dbe1024c1662dd03a776af82e3b2c8fe058ff5318481944c602bb1e6e8929",
-      "md5": "9518f6e60c4c0744c9efbd2ed01fcdca",
-      "bytes": 155756,
-      "mtimeMs": 1797118381736,
-      "uploadedAt": "2026-12-12T23:37:00.335Z"
+      "sha256": "4003163c9d167b8a0fa6ebdad9ebcda8624287bbe10a4eb87f6832285d4a8f99",
+      "md5": "bf9066a4019da4f207926c49067ce327",
+      "bytes": 159980,
+      "mtimeMs": 1797157832231,
+      "uploadedAt": "2026-12-13T10:32:23.149Z"
     },
     "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b4.mp3": {
-      "sha256": "210cb0d3092faef8b4dd9d6a7af1c64e692b14086940d2fd4219cb1a8159112b",
-      "md5": "8dea2938e8b1bd390920df17e1b85315",
-      "bytes": 161516,
-      "mtimeMs": 1797118382984,
-      "uploadedAt": "2026-12-12T23:37:00.315Z"
+      "sha256": "6e633baeb7a453361769e2b0bd604560d6e461e68f54eb80d752334184edb95d",
+      "md5": "a3558bce402175e37d4f4b915d2b4efb",
+      "bytes": 151148,
+      "mtimeMs": 1797157833300,
+      "uploadedAt": "2026-12-13T10:32:23.180Z"
     },
     "audio/lessons/medieval_world_connected/l4_crusader_states_coexistence_b2.mp3": {
-      "sha256": "6bdd05cccd7ee672e4b54c9120a43756331360bedb503e2c2c10eaf6f9faabe7",
-      "md5": "1437446e668ea678acf888eed68fdb0b",
-      "bytes": 151340,
-      "mtimeMs": 1797118379923,
-      "uploadedAt": "2026-12-12T23:37:00.223Z"
+      "sha256": "6853e0916133fb1aa9d0a0c9e270817599cbaf8b8d648649dc579df5084096b9",
+      "md5": "1b146ec051fac9e953c9a00925ddad06",
+      "bytes": 157388,
+      "mtimeMs": 1797157830123,
+      "uploadedAt": "2026-12-13T10:32:23.177Z"
     },
     "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b5.mp3": {
-      "sha256": "955521ff0a6c4f806f89ca211436f16ab444fdd3cef67a845047a5d1ff785b45",
-      "md5": "3b0f94e2040a96611bd6fa70387f752f",
-      "bytes": 162956,
-      "mtimeMs": 1797118378063,
-      "uploadedAt": "2026-12-12T23:37:00.218Z"
+      "sha256": "3d1a35618c59922007c5e4cf31fa4b08249a49b222220d9c14154dcce51a433b",
+      "md5": "bee08d2d122fe4ebd06496caca2abd76",
+      "bytes": 178316,
+      "mtimeMs": 1797157826042,
+      "uploadedAt": "2026-12-13T10:32:23.158Z"
     },
     "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b2.mp3": {
-      "sha256": "40377d184fb5dcd220291b009d8bdd83faf58fe87f42ef4044f897cfc37dcb4e",
-      "md5": "beb69f384e28a4aa92105a9b41da1f3f",
-      "bytes": 153356,
-      "mtimeMs": 1797118382137,
-      "uploadedAt": "2026-12-12T23:37:00.327Z"
+      "sha256": "fff8ad173c97ff1c70837d395b4f94c2e729d7caeff3c0004b2454a7c78e0a76",
+      "md5": "7700dd4d584e81b6712bdf2542875e7a",
+      "bytes": 152396,
+      "mtimeMs": 1797157832579,
+      "uploadedAt": "2026-12-13T10:32:23.159Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b1.mp3": {
-      "sha256": "97991e9fe55b4d3a62e15e6267e55b6094ce7bbb728fa1824a6fae6ac137f3d1",
-      "md5": "47ed2ffafb1f1c4492b138060b259065",
-      "bytes": 186476,
-      "mtimeMs": 1797118383913,
-      "uploadedAt": "2026-12-12T23:37:00.465Z"
+      "sha256": "bbca1346e8e269fe2ba5b44088ac6b3861b60a52d436aeddf70264f3f202d445",
+      "md5": "beaa14f43f82b15222fe38f291cb7498",
+      "bytes": 163340,
+      "mtimeMs": 1797157834140,
+      "uploadedAt": "2026-12-13T10:32:23.242Z"
     },
     "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b5.mp3": {
-      "sha256": "01efcb827ef1808a7116c72b67faa1ab8b7e80fbfd0334ffb47b83a6b070c084",
-      "md5": "0ee00fca79bcd2094f34ca10b14ae425",
-      "bytes": 145868,
-      "mtimeMs": 1797118383410,
-      "uploadedAt": "2026-12-12T23:37:00.338Z"
+      "sha256": "5be4d1bc777446624e3d31c939046d7455c4331dd874b96c8456294b917c3bca",
+      "md5": "b5714f187e9670d19df0f936d7f73447",
+      "bytes": 159884,
+      "mtimeMs": 1797157833680,
+      "uploadedAt": "2026-12-13T10:32:23.191Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b5.mp3": {
-      "sha256": "d174e5f0c99e2cf098dcda970a03db7b018a9e88e4de45e8fc7ab0fcad9d06c4",
-      "md5": "8beb8081fa9ccff7d0a015f70cf5dccb",
-      "bytes": 179276,
-      "mtimeMs": 1797118385696,
-      "uploadedAt": "2026-12-12T23:37:00.465Z"
+      "sha256": "bbf6148699644808c6df5e654952dac5b0efe70945d3ceee19240b43bd52314f",
+      "md5": "84aaeb65d36d80e79181bed7135d225f",
+      "bytes": 179852,
+      "mtimeMs": 1797157836385,
+      "uploadedAt": "2026-12-13T10:32:23.367Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b4.mp3": {
-      "sha256": "6fa0ef900b8eb792912e3815bed7c154c4b3c1f6f2c704d9ab56263aa543bb4c",
-      "md5": "0ac7e97ec51dfe94cadfec89d98918d1",
-      "bytes": 146156,
-      "mtimeMs": 1797118385215,
-      "uploadedAt": "2026-12-12T23:37:00.381Z"
+      "sha256": "192b1f1a831fce891fad171730f3f74e66399842a15667fc1bc3d9513ff0102c",
+      "md5": "05e4f4a91064cc5f17a766f450a152dd",
+      "bytes": 155180,
+      "mtimeMs": 1797157835788,
+      "uploadedAt": "2026-12-13T10:32:23.304Z"
     },
     "audio/lessons/medieval_world_connected/timings.json": {
-      "sha256": "44296d50d819861c6c715f40f4860be17770a4adcbf5f15b22c616d11e3a776d",
-      "md5": "d2c3c8d05bf4843e453b02bcfa50c3a6",
-      "bytes": 10511,
-      "mtimeMs": 1797118390935,
-      "uploadedAt": "2026-12-12T23:37:00.346Z"
+      "sha256": "ab6c3d51ae7742244e3b36cf6f7cfa2d20f77a51bd83f553a3821237aefcd194",
+      "md5": "f9873de7c7ccad4543931bc9e2c9d649",
+      "bytes": 11109,
+      "mtimeMs": 1797157842485,
+      "uploadedAt": "2026-12-13T10:32:23.305Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b3.mp3": {
-      "sha256": "a22dd25883b76233e9c6cb55fecbc37b661dc9f90d916a04ff8a723b2605fd85",
-      "md5": "a049cbe1b43d808199c1f21008cc4203",
-      "bytes": 164972,
-      "mtimeMs": 1797118384802,
-      "uploadedAt": "2026-12-12T23:37:00.390Z"
+      "sha256": "35f9ec258ab508b3dc25b4dabe96df91d0614050087291f9d42be6b26f3ef800",
+      "md5": "169eef3d638cd0a97940678be898b1e3",
+      "bytes": 160556,
+      "mtimeMs": 1797157835252,
+      "uploadedAt": "2026-12-13T10:32:23.278Z"
     },
     "audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3": {
       "sha256": "a065824266cc207725a73e7c1bf144a5ed9f504d45cfb55d92ae1b6a72c1d931",
@@ -179771,11 +179771,11 @@
       "uploadedAt": "2026-12-12T22:30:48.818Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_prologue.mp3": {
-      "sha256": "60ae8709adc16f0f107f96dfed80b636673104d5143ac35541e51b23620a7550",
-      "md5": "d839b49deba87c77dee4e3cfab7fc245",
-      "bytes": 85196,
-      "mtimeMs": 1797112884270,
-      "uploadedAt": "2026-12-12T22:30:41.876Z"
+      "sha256": "0333fb3bbf372999e2337bbe781aa41617aa10c514bd62cb81eefdbdfead7c9d",
+      "md5": "c9bfbb1c41117c3d5a6273e2b19ddc4a",
+      "bytes": 87020,
+      "mtimeMs": 1797157677850,
+      "uploadedAt": "2026-12-13T10:32:23.368Z"
     },
     "audio/sources/medieval_world_connected/l2_silk_roads_indian_ocean_sA.mp3": {
       "sha256": "627901a3e6835e7d9f641a4cb59e55cf72a77b4fd1f7aa1c48d88d174cf77031",
@@ -191919,7 +191919,7 @@
       "sha256": "7cefeda7537ee5ddfa3d9e3635d235102f8917c95d96af519a67f01bcd10d6b6",
       "md5": "c757165717bcdb87a70c35ddd478666f",
       "bytes": 5204,
-      "mtimeMs": 1797112902346,
+      "mtimeMs": 1797157683141,
       "uploadedAt": "2026-12-12T22:30:49.113Z"
     },
     "audio/sources/migrants_britain/lesson_18_ep3_sA.mp3": {

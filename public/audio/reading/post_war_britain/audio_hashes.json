@@ -40,6 +40,14 @@
       "badge": "Studio Female Historian · Historic Speech",
       "words": 236,
       "updatedAt": "2026-11-23T18:46:18.413Z"
+    },
+    "r5": {
+      "hash": "4af840bc8125336ab74ac105",
+      "bytes": 365420,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 218,
+      "updatedAt": "2026-12-13T09:29:18.690Z"
     }
   }
 }

@@ -54,6 +54,8 @@ export const KS2_KS3_GUIDED_READING_UNITS = [
   'the_shoah',
   'cold_war',
   'post_war_britain',
+  'age_of_revolutions',
+  'us_civil_rights',
 ];
 
 function sha256(str) {

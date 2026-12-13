@@ -1,0 +1,1653 @@
+{
+  "age_of_revolutions": {
+    "tone": "ks3",
+    "eraSceneSetter": "Step out onto the rain-slicked cobbles of Paris in October 1789, where empty bakeries spark an unstoppable march—and follow the shockwaves across more than a century of turmoil. From the rumble of death-carts past shuttered shops and a starving army freezing on the Moscow road, to secret poems hidden from censors, a royal god-daughter selling protest papers at palace gates, and young shell-makers stained yellow by TNT, these seven voices capture ordinary people refusing to stay silent.",
+    "coverHighlights": [
+      "Seven thousand Parisian market women drag cannon twelve miles in the rain",
+      "Charles Dickens counts six wooden tumbrils rolling toward the guillotine",
+      "A royal god-daughter defies bailiffs outside Hampton Court’s gates",
+      "An aristocrat cuts her hair to uncover a hidden prison double standard"
+    ],
+    "stories": [
+      {
+        "teaser": "At dawn in pouring rain, seven thousand Parisian market women haul brass cannon twelve miles to the king’s gates.",
+        "printCredit": "Reine Audu & Paris Market Women · Oct 1789",
+        "sceneLead": "The Bastille had already fallen, yet Paris bread ovens stayed cold—until market women decided to bring the king face to face with hungry citizens.",
+        "sparkSummary": "Empty bakeries drove 7,000 women to march twelve miles to Versailles and bring the royal family under Paris’s close watch.",
+        "coverQuote": "“We bring you **the baker**, the baker’s wife, and the baker’s little boy!”",
+        "coverSpeaker": "Paris Market Women · Oct 1789"
+      },
+      {
+        "teaser": "Six open wooden carts rattle down Paris cobbles as Charles Dickens asks what ancient cruelty lit the fuse.",
+        "printCredit": "Charles Dickens · A Tale of Two Cities (1859)",
+        "sceneLead": "Writing sixty-five years after the Reign of Terror, Dickens captured a city torn between bright ideals of liberty and daily dread of the scaffold.",
+        "sparkSummary": "Dickens paired light and darkness to show how the Terror’s six death-carts grew out of centuries of royal greed and peasant hunger.",
+        "coverQuote": "“Along the Paris streets, the death-carts rumble, hollow and harsh.”",
+        "coverSpeaker": "Charles Dickens · 1859"
+      },
+      {
+        "teaser": "Frozen tears turn to solid ice on soldiers’ cheeks as 600,000 invaders trudge out of a burned, empty Moscow.",
+        "printCredit": "Sergeant Adrien Bourgogne · Nov 1812",
+        "sceneLead": "Napoleon expected a swift triumph in Russia—instead, scorched villages and fierce winter cold shattered the Grande Armée.",
+        "sparkSummary": "Burned towns, lethal cold, and Cossack raids left barely one in ten French soldiers armed by the time they reached the border.",
+        "coverQuote": "“Each morning grew colder than the last as we trudged west through knee-deep snow.”",
+        "coverSpeaker": "Sgt Adrien Bourgogne · Moscow 1812"
+      },
+      {
+        "teaser": "Furious at cavalry sabres in Manchester, a poet writes ninety-one fiery stanzas British printers dare not publish.",
+        "printCredit": "Percy Bysshe Shelley · Sept 1819",
+        "sceneLead": "When armed horsemen charged peaceful crowds at St Peter’s Field, Shelley urged ordinary families to answer terror with silent solidarity.",
+        "sparkSummary": "Shelley urged unarmed marchers to stand firm with folded arms—reminding Chartists later that ‘Ye are many—they are few’.",
+        "coverQuote": "“Rise like **Lions** after slumber—ye are many, they are few!”",
+        "coverSpeaker": "Percy Bysshe Shelley · Sept 1819"
+      },
+      {
+        "teaser": "Queen Victoria’s own god-daughter stands outside palace gates selling suffrage papers and tearing up tax bills.",
+        "printCredit": "Princess Sophia Duleep Singh · 1911–1913",
+        "sceneLead": "Living rent-free beside Hampton Court Palace, Indian princess Sophia Duleep Singh stunned royal aides by backing Votes for Women on the pavement.",
+        "sparkSummary": "Sophia used public tax resistance outside royal gates to argue that women owed zero taxes while barred from voting.",
+        "coverQuote": "“Until women help make the laws, I shall **pay nothing**.”",
+        "coverSpeaker": "Princess Sophia Duleep Singh · 1913"
+      },
+      {
+        "teaser": "To expose a class double standard behind prison walls, an aristocrat cuts her hair and gets arrested in disguise.",
+        "printCredit": "Lady Constance Lytton · Jan 1910",
+        "sceneLead": "Spared forced feeding because of her noble title, Constance disguised herself as shabby seamstress ‘Jane Warton’ inside Liverpool’s Walton Gaol.",
+        "sparkSummary": "As working-class ‘Jane Warton’, she was force-fed eight times without a heart check—exposing Britain’s brutal prison class bias.",
+        "coverQuote": "“Six wardresses held me down while a wide steel gag forced my teeth apart.”",
+        "coverSpeaker": "Lady Constance Lytton · 1910"
+      },
+      {
+        "teaser": "Hands stained bright marigold by toxic TNT, young shell-makers discover victory in 1918 still locks them out.",
+        "printCredit": "Caroline Rennles & Woolwich Workers · 1917–1928",
+        "sceneLead": "Over 900,000 women risked explosions filling First World War shells—yet women under thirty had to fight another ten years for equal votes.",
+        "sparkSummary": "Despite risking TNT explosions as wartime ‘Canary Girls’, young women waited until the 1928 Equal Franchise Act to vote at twenty-one.",
+        "coverQuote": "“When they mixed cordite, you tasted **bitter yellow dust** on your tongue all week.”",
+        "coverSpeaker": "Caroline Rennles · Canary Girls"
+      }
+    ],
+    "coverStyle": "poster_crimson",
+    "coverFocalPos": "50% 42%",
+    "coverHighlightPages": [
+      3,
+      4,
+      7,
+      8
+    ],
+    "coverPullQuote": "“We bring you the baker, the baker’s wife, and the baker’s little boy!”",
+    "coverPullAttribution": "Paris Market Women on the Versailles Road · October 1789",
+    "coverHook": "From rain-slicked Paris cobbles in 1789 to Woolwich shell huts, ordinary people refuse to stay silent."
+  },
+  "australia": {
+    "tone": "ks3",
+    "eraSceneSetter": "From spear-raised defiance on the rocks of Kamay in 1770 to iron-shackled convicts in Portsmouth, guerrilla fire in the bush, outback ballads, and a rebel oath beneath the Southern Cross—five vivid voices reveal the making and cost of colonial Australia.",
+    "coverHighlights": [
+      "Two Gweagal men raise spears against forty strangers on Kamay shore",
+      "A twelve-year guerrilla war fought with fire and wit around Sydney Cove",
+      "Banjo Paterson’s sunlit bush ballads set beside silent frontier loss",
+      "Gold diggers swear a rebel oath against sword-point licence raids"
+    ],
+    "stories": [
+      {
+        "teaser": "Two Gweagal men face forty strangers on Kamay shore—and one botanist’s diary later contradicts his own testimony.",
+        "printCredit": "Joseph Banks · Endeavour Journal (April 1770)",
+        "sceneLead": "Sailing with Cook and Polynesian navigator Tupaia, Joseph Banks recorded brave Gweagal defence at Kamay—yet later told London the land was empty.",
+        "sparkSummary": "Banks’s 1770 diary proved Aboriginal ownership and courage at Kamay, contradicting the later false claim of terra nullius.",
+        "coverQuote": "“Under the south head we saw four small bark canoes, and two **Gweagal men** on the rocks.”",
+        "coverSpeaker": "Joseph Banks · Kamay, 1770"
+      },
+      {
+        "teaser": "Clanking leg-irons below Portsmouth Harbour launch an eight-month gamble 15,000 miles across unknown seas.",
+        "printCredit": "First Fleet Chronicles · May 1787 – Jan 1788",
+        "sceneLead": "After losing its American colonies in 1783, Britain emptied damp floating hulks onto eleven ships bound for Gadigal Country.",
+        "sparkSummary": "Britain shipped 730 convicts to Warrane (Sydney Cove), where bent axes and poor soil soon left settlers facing starvation.",
+        "coverQuote": "Heavy leg-irons clanked in Portsmouth Harbour before eleven vessels sailed **15,000 miles** south.",
+        "coverSpeaker": "First Fleet Chronicles · 1787"
+      },
+      {
+        "teaser": "Outlasting smallpox and seven buckshot pellets, Bidjigal warrior Pemulwuy wages a twelve-year war for Eora land.",
+        "printCredit": "Eora & Colonial Sydney Accounts · 1789–1802",
+        "sceneLead": "As disease shattered Sydney Harbour clans, diplomat Bennelong sought talks while warrior Pemulwuy struck back against creeping farms.",
+        "sparkSummary": "While Bennelong tried diplomacy, Pemulwuy’s bush tactics targeted colonial crops and flocks—becoming a symbol of Eora survival.",
+        "coverQuote": "Smallpox shattered Sydney Cove in 1789—and Bidjigal warrior **Pemulwuy** struck back.",
+        "coverSpeaker": "Eora & Colonial Accounts · 1789"
+      },
+      {
+        "teaser": "Catchy outback ballads celebrate sunlit plains—but leave out whose Country those sheep stations stood upon.",
+        "printCredit": "A. B. ‘Banjo’ Paterson · 1889–1895",
+        "sceneLead": "Banjo Paterson’s iconic poems painted drovers and swagmen as free-spirited heroes while masking the violence of sheep-run expansion.",
+        "sparkSummary": "Paterson’s romantic bush verse hid the dispossession, Black War in Tasmania, and frontier massacres of First Nations peoples.",
+        "coverQuote": "“Where the western drovers go, Clancy rides behind them singing beneath the everlasting stars.”",
+        "coverSpeaker": "Banjo Paterson · 1889"
+      },
+      {
+        "teaser": "Furious at twice-weekly trooper raids, gold diggers at Ballarat swear an oath beneath a blue Southern Cross flag.",
+        "printCredit": "Raffaello Carboni · Ballarat (1854–1855)",
+        "sceneLead": "Italian miner Raffaello Carboni stood beside Irishman Peter Lalor when unfair thirty-shilling Gold Licences sparked armed rebellion.",
+        "sparkSummary": "Though troops stormed Eureka Stockade, Melbourne juries freed every rebel—helping win the secret ballot and white male votes.",
+        "coverQuote": "“We swear by the **Southern Cross** to stand truly by each other and defend our liberties!”",
+        "coverSpeaker": "Eureka Stockade · 1854"
+      }
+    ],
+    "coverStyle": "atlas_teal",
+    "coverFocalPos": "50% 45%",
+    "coverPullQuote": "“Twice a week, mounted troopers rode in with drawn swords shouting, ‘Traps! Show your licences!’”",
+    "coverPullAttribution": "Raffaello Carboni · Ballarat Goldfields, 1854–55",
+    "coverHook": "From Kamay shore in 1770 to bush ballads and Ballarat gold, five voices trace colonial Australia."
+  },
+  "cold_war": {
+    "tone": "ks3",
+    "eraSceneSetter": "Step inside a snowbound Moscow embassy where a feverish diplomat types an 8,000-word warning—just days before Winston Churchill names an Iron Curtain across Europe. Across these seven pages you will read a president’s private diary on the dawn of the atomic age, join candy drops over blockaded Berlin, feel the stifling 50-degree heat inside a Soviet submarine moments from nuclear launch, compare a White House map with a doctor’s forest diary in Vietnam, and watch a fumbled press note crack the Berlin Wall open.",
+    "coverHighlights": [
+      "Truman’s private Potsdam diary meets a coded desert-fireball cable",
+      "A US pilot drops chocolate on handkerchief parachutes over Berlin",
+      "Inside submarine B-59, one officer’s quiet ‘No’ stops nuclear war",
+      "A fumbled press conference sends East Berliners straight to the Wall"
+    ],
+    "stories": [
+      {
+        "teaser": "Sick in a snowbound Moscow embassy, one diplomat dictates an 8,000-word cable that reshapes superpower strategy.",
+        "printCredit": "George Kennan & Winston Churchill · Feb–Mar 1946",
+        "sceneLead": "As wartime trust froze in early 1946, Kennan’s Long Telegram and Churchill’s Fulton speech locked East and West into deep suspicion.",
+        "sparkSummary": "Kennan urged firm containment of Moscow while Churchill’s ‘Iron Curtain’ speech and Novikov’s cable showed mutual fear of attack.",
+        "coverQuote": "“Soviet power is **impervious** to the logic of reason, yet highly sensitive to the logic of force.”",
+        "coverSpeaker": "George Kennan · Moscow, 1946"
+      },
+      {
+        "teaser": "At Potsdam Palace, a brand-new American president scribbles private notes just hours after a secret desert fireball.",
+        "printCredit": "President Harry S. Truman · July 1945",
+        "sceneLead": "Between Yalta and Potsdam, Roosevelt died, Germany fell, and scientists tested the world’s first atomic bomb in New Mexico.",
+        "sparkSummary": "Truman hinted at America’s new atomic weapon, yet Soviet spies had already told Stalin—triggering a fierce nuclear arms race.",
+        "coverQuote": "“Just spent two hours with Stalin—he looked me **straight in the eye** and spoke directly.”",
+        "coverSpeaker": "Harry S. Truman · Potsdam, 1945"
+      },
+      {
+        "teaser": "With roads and power cut to 2.2 million Berliners, a young pilot promises to rock his wings and drop sweets.",
+        "printCredit": "Gail Halvorsen & West Berlin Accounts · 1948",
+        "sceneLead": "Rather than abandon West Berlin or roll tanks through Stalin’s blockade, RAF and US aircrews flew coal and food around the clock.",
+        "sparkSummary": "The 1948–49 Airlift kept two million Berliners fed while Halvorsen’s candy drops proved the West would not abandon the city.",
+        "coverQuote": "“Peoples of the world, look upon this city—you **cannot abandon** Berlin!”",
+        "coverSpeaker": "Mayor Ernst Reuter · 1948"
+      },
+      {
+        "teaser": "Fifty-degree heat, fading batteries, and depth charges pounding the hull—only one officer’s refusal stops a torpedo.",
+        "printCredit": "Vasili Arkhipov & B-59 Submarine Records · Oct 1962",
+        "sceneLead": "On ‘Black Saturday’ during the Cuban Missile Crisis, cut-off Soviet submarine B-59 came within seconds of firing a nuclear torpedo.",
+        "sparkSummary": "Second Captain Vasili Arkhipov stayed calm beneath depth-charge blasts and refused launch consent—averting nuclear catastrophe.",
+        "coverQuote": "“We will die, but we will sink them all—we will not **shame our Navy**!”",
+        "coverSpeaker": "Submarine B-59 · Oct 1962"
+      },
+      {
+        "teaser": "Compare a president’s neat row of dominoes in Washington with a field doctor’s oil-lamp diary in burning Vietnam.",
+        "printCredit": "Dwight D. Eisenhower (1954) & Dr Đặng Thùy Trâm (1969)",
+        "sceneLead": "Superpowers framed Asian nations as pieces on a board—until you read the pocket diary of a twenty-seven-year-old Vietnamese surgeon.",
+        "sparkSummary": "Eisenhower’s Cold War ‘Domino Theory’ clashes sharply with Dr Trâm’s diary showing villagers fighting for peace and independence.",
+        "coverQuote": "“You have a row of **dominoes** set up—knock the first one over very quickly.”",
+        "coverSpeaker": "President Eisenhower · 1954"
+      },
+      {
+        "teaser": "Sweating under TV lights, a spokesman misreads one folded note—and thousands walk out into the Berlin night.",
+        "printCredit": "Günter Schabowski & Harald Jäger · 9 Nov 1989",
+        "sceneLead": "After twenty-eight years of concrete division, Moscow’s pledge not to send tanks set the stage for history’s most fateful press blunder.",
+        "sparkSummary": "Schabowski’s live-TV slip sent crowds to Bornholmer Straße, where guard Harald Jäger chose peace and opened the gate.",
+        "coverQuote": "“When does that take effect?” “According to my information… **immediately, without delay!**”",
+        "coverSpeaker": "Berlin Wall Press Room · 1989"
+      },
+      {
+        "teaser": "Two leading historians look at the exact same forty-five years and reach opposite verdicts: peace or global war?",
+        "printCredit": "John Lewis Gaddis vs Odd Arne Westad · 1986–2005",
+        "sceneLead": "Depending on whether you stand in Berlin or in Korea, Vietnam, and Angola, the Cold War looks strikingly calm—or devastatingly hot.",
+        "sparkSummary": "Gaddis stresses a nuclear ‘Long Peace’ in Europe, while Westad counts 14–20 million dead in proxy wars across the Global South.",
+        "coverQuote": "Between 1945 and 1991, superpower bombs avoided war in Europe while proxy wars shook the **Global South**.",
+        "coverSpeaker": "Gaddis vs Westad · Historians"
+      }
+    ],
+    "coverStyle": "atlas_teal",
+    "coverFocalPos": "50% 34%",
+    "coverHighlightPages": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "coverPullQuote": "“We will die, but we will sink them all—we will not shame our Navy!”",
+    "coverPullAttribution": "Submarine B-59 near Cuba · October 1962",
+    "coverHook": "Inside snowbound embassies, candy drops over Berlin, and a Soviet submarine moments from launch."
+  },
+  "first_british_empire": {
+    "tone": "ks3",
+    "eraSceneSetter": "Step inside a pearl-lit Mughal palace where an English ambassador bows low for permission to trade—and watch how, over two turbulent centuries, a modest island kingdom transformed into an Atlantic and Asian empire. Across these seven true stories, memoirs, and protest ballads, you will stand beside chained captives on the Middle Passage, hear Maroon warning horns echo across Jamaican peaks, read an enslaved Boston poet challenge hypocrisy, and follow a teenager whose testimony shattered Apprenticeship.",
+    "coverHighlights": [
+      "An English ambassador bows inside Emperor Jahangir’s marble court",
+      "Maroon fighters in leaf camouflage force the British Empire into treaty",
+      "A nineteen-year-old enslaved poet exposes Boston’s ‘Tyranny’ cry",
+      "A sixteen-year-old Jamaican’s story helps end slavery’s aftermath early"
+    ],
+    "stories": [
+      {
+        "teaser": "In 1616 an English envoy bows for a trading licence—150 years later his company taxes twenty million people.",
+        "printCredit": "Sir Thomas Roe (1616) & Bengal Accounts (1765)",
+        "sceneLead": "Mughal India once produced a quarter of the world’s goods; watch how the East India Company shifted from humble petitioner to tax ruler.",
+        "sparkSummary": "English merchants moved from bowing for Emperor Jahangir’s firman in 1616 to seizing Bengal’s Diwani tax powers in 1765.",
+        "coverQuote": "“If you will **profit**, seek it at sea, and in quiet trade.”",
+        "coverSpeaker": "Sir Thomas Roe · 1617"
+      },
+      {
+        "teaser": "Carried up a ship’s gangplank in terror, a boy survives the Middle Passage and writes the book that shakes Britain.",
+        "printCredit": "Olaudah Equiano · London (1789)",
+        "sceneLead": "Kidnapped from West Africa and enslaved across the Atlantic, Equiano bought his own freedom and exposed the slave trade’s true horror.",
+        "sparkSummary": "Equiano’s 1789 bestseller revealed the Middle Passage’s suffocating cruelty and proved pro-slavery excuses were lies.",
+        "coverQuote": "“The first object that met my eyes was the sea, and a **slave ship** riding at anchor.”",
+        "coverSpeaker": "Olaudah Equiano · 1789"
+      },
+      {
+        "teaser": "A haunting horn sounds through Jamaican mist—and redcoats in heavy wool find themselves outmatched on limestone ridges.",
+        "printCredit": "Queen Nanny & Windward Maroon Records · 1728–1739",
+        "sceneLead": "Escaping sugar plantations into the Blue Mountains, Maroon leaders waged eleven years of guerrilla war that forced Britain to sign peace.",
+        "sparkSummary": "Queen Nanny and Captain Cudjoe used camouflage and mountain terrain to win free land and treaty recognition in 1739.",
+        "coverQuote": "High in Jamaica’s misty Blue Mountains, a **Maroon scout** sounded the curved abeng horn.",
+        "coverSpeaker": "Windward Maroons · 1730s"
+      },
+      {
+        "teaser": "While Boston merchants cry ‘slavery’ over tea taxes, an enslaved nineteen-year-old poet answers with cutting truth.",
+        "printCredit": "Phillis Wheatley & George Hewes · Boston (1772–1773)",
+        "sceneLead": "From a Boston parlour where she lived in bondage, poet Phillis Wheatley challenged colonists demanding liberty while holding slaves.",
+        "sparkSummary": "Wheatley exposed the hypocrisy of slaveholding patriots even as colonists dumped 342 East India tea chests into Boston Harbour.",
+        "coverQuote": "“How, cruel fate, can I then but pray others may never feel **tyrannic sway**?”",
+        "coverSpeaker": "Phillis Wheatley · Boston, 1773"
+      },
+      {
+        "teaser": "Riding out at midnight to British lines, a Carolina carpenter fights to protect his freedom in the Book of Negroes.",
+        "printCredit": "Boston King · Charleston to Nova Scotia (1780–1798)",
+        "sceneLead": "Over 20,000 Black Loyalists risked everything to join British camps during the American War—then had to defend their liberty at peace talks.",
+        "sparkSummary": "Boston King’s escape and registration in the 1783 Book of Negroes protected Black Loyalists from re-enslavement in New York.",
+        "coverQuote": "“Choosing to **risk death** rather than stay in chains, I rode past patrols at midnight.”",
+        "coverSpeaker": "Boston King · Charleston, 1780"
+      },
+      {
+        "teaser": "Printed to be sung to popular street tunes, a quiet poem challenges families stirring sugar into evening tea.",
+        "printCredit": "William Cowper · Abolition Broadside (1788)",
+        "sceneLead": "Abolitionists asked poet William Cowper to put an enslaved speaker’s voice straight onto kitchen tables across Georgian Britain.",
+        "sparkSummary": "Cowper’s ballad reminded British tea-drinkers that sugar was sweetened by human suffering—and turned ‘humanity’ back on slaveholders.",
+        "coverQuote": "“Paid my price in paltry gold—but **minds are never** to be sold.”",
+        "coverSpeaker": "William Cowper · 1788"
+      },
+      {
+        "teaser": "Supposedly ‘freed’ in 1834, a sixteen-year-old Jamaican faces the brutal treadmill—then sails to London to tell MPs.",
+        "printCredit": "James Williams · Penshurst Estate (1834–1837)",
+        "sceneLead": "Emancipation in 1834 bound formerly enslaved people as unpaid ‘apprentices’ until teenager James Williams’s sworn testimony shocked Britain.",
+        "sparkSummary": "James Williams’s 1837 account exposed cruel Apprenticeship punishments and helped force full emancipation early in August 1838.",
+        "coverQuote": "“We thought the King had made us free, yet our master grew **ten times more cruel**.”",
+        "coverSpeaker": "James Williams · Jamaica, 1837"
+      }
+    ],
+    "coverStyle": "museum_gold",
+    "coverFocalPos": "50% 20%",
+    "coverHighlightPages": [
+      3,
+      5,
+      6,
+      9
+    ],
+    "coverPullQuote": "“If you will profit, seek it at sea, and in quiet trade.”",
+    "coverPullAttribution": "Sir Thomas Roe to the East India Company · 1617",
+    "coverHook": "From Mughal marble courts and Atlantic terror to Maroon treaties and a sixteen-year-old’s protest."
+  },
+  "great_war": {
+    "tone": "ks3",
+    "eraSceneSetter": "Nine royal cousins in gold braid pose calmly at Windsor Castle—just four summers before their armies tear Europe apart. Through modern history, a dark Congo river voyage, a North Sea spy thriller, one wrong turn in Sarajevo, trench poems, and troop trains pulling out of Berlin, watch how fear and timetables marched a continent to war.",
+    "coverHighlights": [
+      "Nine crowned cousins pose at Windsor four years before war breaks out",
+      "A chilling 1903 yachting thriller imagines a sudden North Sea invasion",
+      "One forgotten instruction puts Archduke Franz Ferdinand outside a café",
+      "An English wife watches German troop trains roll west in August 1914"
+    ],
+    "stories": [
+      {
+        "teaser": "Watch nine royal cousins smile at Windsor in 1910—blind to the barbed wire waiting four summers ahead.",
+        "printCredit": "After Sir Christopher Clark · The Sleepwalkers (2012)",
+        "sceneLead": "Rather than one villain plotting war, Europe’s suspicious monarchs and generals stumbled step by step down a loaded trigger.",
+        "sparkSummary": "Humiliating France at Versailles in 1871 and rival alliances split Europe into armed camps walking blindly toward 1914.",
+        "coverQuote": "“The protagonists of 1914 were **sleepwalkers**, blind to the horror about to engulf the world.”",
+        "coverSpeaker": "Christopher Clark · 2012"
+      },
+      {
+        "teaser": "Off an empty African coast, a European warship fires heavy shells pointlessly into silent jungle bush.",
+        "printCredit": "Joseph Conrad · Heart of Darkness (1899)",
+        "sceneLead": "Former Congo steamboat captain Joseph Conrad stripped away grand speeches to reveal the absurd greed of the Scramble for Africa.",
+        "sparkSummary": "Conrad showed imperialism disguised greed as civilisation, leaving warships blindly ‘firing into a continent’ for empty conquest.",
+        "coverQuote": "“The conquest of the earth mostly means taking it away—what redeems it is **the idea only**.”",
+        "coverSpeaker": "Joseph Conrad · 1899"
+      },
+      {
+        "teaser": "Two young British yachtsmen grope through North Sea fog—and uncover a secret German rehearsal for invasion.",
+        "printCredit": "Erskine Childers · The Riddle of the Sands (1903)",
+        "sceneLead": "Sailing muddy Frisian shoals himself, Childers wrote the bestselling spy thriller that fuelled British dread of Germany’s new navy.",
+        "sparkSummary": "Childers’s novel pictured fleets of troop barges slipping out of hidden North Sea channels, intensifying Anglo-German naval fear.",
+        "coverQuote": "In thick North Sea fog behind Memmert, young yachtsmen spied on secret **invasion channels**.",
+        "coverSpeaker": "Erskine Childers · 1903"
+      },
+      {
+        "teaser": "A bomb plot fails in Sarajevo—until one confused chauffeur brakes outside Schiller’s delicatessen.",
+        "printCredit": "Sarajevo Street Chronicles · 28 June 1914",
+        "sceneLead": "On a sunny Sunday morning, a missed message about a changed route placed history’s deadliest spark feet from a nineteen-year-old.",
+        "sparkSummary": "Chauffeur Leopold Lojka’s wrong turn stopped Archduke Franz Ferdinand beside Gavrilo Princip—triggering Europe’s alliance chain.",
+        "coverQuote": "“What is this? **This is the wrong way!** Drive straight down the Appel Quay!”",
+        "coverSpeaker": "Sarajevo · 28 June 1914"
+      },
+      {
+        "teaser": "Two soldier-poets answer the same war: one sees noble glory in 1914; the other sees winter trenches in 1918.",
+        "printCredit": "Rupert Brooke (1914) & Siegfried Sassoon (1918)",
+        "sceneLead": "Compare young volunteer Rupert Brooke’s joyful sacrifice with battle-scarred officer Siegfried Sassoon’s furious warning to home crowds.",
+        "sparkSummary": "Brooke idealised war before trench combat, while Sassoon exposed shellfire, mud, and despair hidden from cheering crowds.",
+        "coverQuote": "“If I should die, think only this of me: there’s some corner of a **foreign field**.”",
+        "coverSpeaker": "Rupert Brooke · 1914"
+      },
+      {
+        "teaser": "‘The lamps are going out all over Europe’—hours later, an English wife watches flower-decked troop trains roll out.",
+        "printCredit": "Sir Edward Grey & Evelyn Blücher · Aug 1914",
+        "sceneLead": "Forced out of London as war broke on 4 August, Englishwoman Evelyn Blücher rode into Germany as rigid railway timetables took command.",
+        "sparkSummary": "Once mobilisation timetables started across Russia, Germany, and France, railway schedules overtook diplomacy in days.",
+        "coverQuote": "“The **lamps are going out** all over Europe—we shall not see them lit again in our life-time.”",
+        "coverSpeaker": "Sir Edward Grey · Aug 1914"
+      }
+    ],
+    "coverStyle": "atlas_teal",
+    "coverFocalPos": "50% 35%",
+    "coverPullQuote": "“The lamps are going out all over Europe; we shall not see them lit again in our life-time.”",
+    "coverPullAttribution": "Sir Edward Grey at the Foreign Office · August 1914",
+    "coverHook": "Nine royal cousins in gold braid, North Sea fog, and one wrong turn on Sarajevo’s Appel Quay."
+  },
+  "industrialisation_and_empire": {
+    "tone": "ks3",
+    "eraSceneSetter": "Coal furnaces roar over green valleys while steam pistons thump day and night—turning Britain into the Workshop of the World at a staggering human cost. Meet William Blake in smoky London, a seven-year-old mill orphan, Dickens’s Coketown, weavers marching to Peterloo, and a cabinetmaker drafting six points by candlelight.",
+    "coverHighlights": [
+      "William Blake hears ‘mind-forg’d manacles’ in London’s smoky lanes",
+      "A seven-year-old workhouse boy crawls beneath roaring spinning mules",
+      "Charles Dickens paints ‘Coketown’—a city of black smoke and red brick",
+      "Six thousand unarmed Lancashire neighbours march in clean Sunday suits"
+    ],
+    "stories": [
+      {
+        "teaser": "Coal fires roar across Shropshire while William Blake walks London streets hunting ‘dark Satanic Mills’.",
+        "printCredit": "William Blake · Songs of Experience (1794–1804)",
+        "sceneLead": "As ironmasters forged cannon and bridges with coke-fired steam, engraver William Blake saw industrial cities forging invisible chains.",
+        "sparkSummary": "Steam power and coal furnaces transformed British industry while trapping urban workers in smoke, poverty, and strict factory rules.",
+        "coverQuote": "“I wander thro’ each charter’d street, and mark in every face **marks of woe**.”",
+        "coverSpeaker": "William Blake · 1794"
+      },
+      {
+        "teaser": "Woken by a five-o’clock bell, a seven-year-old orphan crawls under thundering cotton machines to sweep lint.",
+        "printCredit": "Robert Blincoe (1832) & E. Barrett Browning (1843)",
+        "sceneLead": "Parish orphan Robert Blincoe survived fourteen-hour mill shifts in eighty-degree heat—then told Parliament’s 1832 inquiry the truth.",
+        "sparkSummary": "Child survivors’ testimonies and reform poetry shamed MPs into passing the 1833 Factory Act and 1842 Mines Act.",
+        "coverQuote": "“At **five o’clock** each morning, the clanging bell tore us from our straw beds.”",
+        "coverSpeaker": "Robert Blincoe · Textile Mill"
+      },
+      {
+        "teaser": "Serpents of chimney smoke coil endlessly over red brick—Dickens visits Lancashire and builds Coketown.",
+        "printCredit": "Charles Dickens · Hard Times (1854)",
+        "sceneLead": "After Edwin Chadwick proved a Manchester labourer lived barely seventeen years, Dickens captured how factory monotony crushed cities.",
+        "sparkSummary": "Dickens’s ‘Coketown’ used factory-clock repetition to show smoke, fouled rivers, and back-to-back slums grinding down human lives.",
+        "coverQuote": "Manchester labourers lived seventeen years on average—less than **half a farmworker’s** life.",
+        "coverSpeaker": "Dickens & Chadwick · 1842–54"
+      },
+      {
+        "teaser": "Wearing clean Sunday clothes and green laurel sprigs, 6,000 neighbours march peacefully—straight toward drawn sabres.",
+        "printCredit": "Samuel Bamford · Middleton to Manchester (1819)",
+        "sceneLead": "Weaver Samuel Bamford wanted rulers to see peaceful, respectable families asking for MPs—not a mob—on St Peter’s Field.",
+        "sparkSummary": "Unarmed families at St Peter’s Field were cut down by cavalry sabres in ten minutes—creating the bitter name ‘Peterloo’.",
+        "coverQuote": "“Six thousand men, women, and children marched in Sunday clothes with **green laurel** sprigs.”",
+        "coverSpeaker": "Samuel Bamford · Peterloo, 1819"
+      },
+      {
+        "teaser": "Shut out by the 1832 Reform Act, a London cabinetmaker writes six demands by candlelight—and reshapes Britain.",
+        "printCredit": "William Lovett & Chartist Records · 1838–1848",
+        "sceneLead": "Five out of six men still lacked the vote after 1832, prompting William Lovett’s People’s Charter and three cabs rolling to Westminster.",
+        "sparkSummary": "Parliament mocked the 1848 Charter, yet five of Lovett’s Six Points—including the 1872 secret ballot—eventually became law.",
+        "coverQuote": "By candlelight in London, cabinetmaker William Lovett penned **six plain rules** for the vote.",
+        "coverSpeaker": "William Lovett · 1838"
+      }
+    ],
+    "coverStyle": "museum_gold",
+    "coverFocalPos": "50% 42%",
+    "coverPullQuote": "“At five o’clock each morning, the clanging bell tore us from our straw beds.”",
+    "coverPullAttribution": "Robert Blincoe · Textile Mill Memoir",
+    "coverHook": "From iron furnaces lighting Shropshire skies to child mill hands, Coketown smoke, and Chartist candles."
+  },
+  "ks2_ancient_egypt": {
+    "tone": "ks2",
+    "eraSceneSetter": "Step back four thousand years beside the gleaming River Nile! Meet joyful villagers singing to the floodwaters, paid pyramid builders feasting on garlic and fresh bread, a dad teasing his son at scribe school, a tomb scroll weighing a heart against a feather, and a young water-boy’s stick striking stone in 1922.",
+    "coverHighlights": [
+      "Why Ancient Egyptians sang a joyful hymn when the Nile flooded their fields",
+      "The wet-sand trick that helped pyramid builders slide giant stones at Giza",
+      "A 4,000-year-old dad’s funny warning to make his son finish his homework",
+      "A water-boy’s digging stick uncovers sixteen hidden steps in 1922"
+    ],
+    "stories": [
+      {
+        "teaser": "In a desert without rain, why did every villager cheer when muddy brown river water overflowed its banks?",
+        "printCredit": "Middle Kingdom Scribe Song · c. 2100 BC",
+        "sceneLead": "Every summer across Egypt, families watched the southern sky waiting for the Nile inundation to bring fresh black soil and golden wheat.",
+        "sparkSummary": "The annual Nile flood left fertile black silt on desert fields so farmers could grow wheat and feed the whole kingdom.",
+        "coverQuote": "“Hail to you, **O Nile**, coming in peace to keep all Egypt alive!”",
+        "coverSpeaker": "Middle Kingdom Hymn · c. 2100 BC"
+      },
+      {
+        "teaser": "Forget whipped slaves—step inside Giza’s real bakers’ village to uncover the wet-sand trick that moved giant stones!",
+        "printCredit": "Giza Builders’ Town & Merer’s Diary · c. 2560 BC",
+        "sceneLead": "Archaeologists uncovered Giza’s own bread ovens, fish bones, and Boat Inspector Merer’s papyrus diary—rewriting who built the Great Pyramid.",
+        "sparkSummary": "Skilled paid teams lived in a walled town, ate bread, fish, and garlic, and poured water on sand so heavy sledges slid smoothly.",
+        "coverQuote": "Inside Giza’s village, bakers tipped hot loaves out of moulds for proud crews like **Friends of Khufu**.",
+        "coverSpeaker": "Merer’s Diary · c. 2560 BC"
+      },
+      {
+        "teaser": "Sailing his son up the Nile to scribe school, a father recites a hilarious list of jobs to dodge!",
+        "printCredit": "Dua-Kheti · Middle Kingdom Egypt (c. 1900 BC)",
+        "sceneLead": "Learning 700 hieroglyphs was tough work—so dad Dua-Kheti poked fun at potters, washermen, and smiths to keep young Pepi reading.",
+        "sparkSummary": "Dua-Kheti’s funny exaggeration urged his son to master hieroglyphs so he could become a respected scribe.",
+        "coverQuote": "“Set your whole heart on books, my son—nothing beats **learning how to write**!”",
+        "coverSpeaker": "Dua-Kheti · c. 1900 BC"
+      },
+      {
+        "teaser": "In the Hall of Two Truths, royal scribe Ani watches his heart balanced on golden scales against a single feather.",
+        "printCredit": "Book of the Dead of Scribe Ani · c. 1250 BC",
+        "sceneLead": "Paintings on a twenty-four-metre tomb scroll reveal the biggest afterlife test an Ancient Egyptian could ever face.",
+        "sparkSummary": "Only a kind, honest heart light enough to balance Ma’at’s feather could pass Anubis and reach the sunny Field of Reeds.",
+        "coverQuote": "“O my heart, do not stand as a **witness against me** in the Hall of Two Truths!”",
+        "coverSpeaker": "Book of the Dead · Ani"
+      },
+      {
+        "teaser": "Wearing the royal false beard, female Pharaoh Hatshepsut carves a proud secret onto soaring gold-tipped granite.",
+        "printCredit": "Pharaoh Hatshepsut · Karnak & Deir el-Bahari (c. 1460 BC)",
+        "sceneLead": "Crowned full Pharaoh around 1479 BC, Hatshepsut left a message in stone meant for curious people thousands of years in the future.",
+        "sparkSummary": "Hatshepsut wanted future generations to remember her peaceful Punt spice voyage, granite obelisks, and cliff temple.",
+        "coverQuote": "“Listen closely, all you people yet unborn who shall see this **monument** in future years!”",
+        "coverSpeaker": "Pharaoh Hatshepsut · Karnak"
+      },
+      {
+        "teaser": "Experts swore nothing remained in the Valley of the Kings—until a young water-boy’s stick tapped a cut stone step.",
+        "printCredit": "Valley of the Kings Excavation · Nov 1922",
+        "sceneLead": "On 4 November 1922, young Hussein Abdel Rassoul scooped sand for water jars and stumbled onto sixteen hidden steps.",
+        "sparkSummary": "Hussein’s find led Howard Carter to Tutankhamun’s sealed tomb, filled with chariots, couches, and golden treasures.",
+        "coverQuote": "“Can you see anything?” “**Yes, wonderful things!**”",
+        "coverSpeaker": "Howard Carter · KV62, 1922"
+      }
+    ],
+    "coverStyle": "museum_gold",
+    "coverFocalPos": "50% 28%",
+    "coverPullQuote": "“O my heart, do not stand as a witness against me!”",
+    "coverPullAttribution": "Book of the Dead · Hall of Two Truths",
+    "coverHook": "Step inside Giza bakeries, scribe classrooms, sacred papyrus scrolls, and Tutankhamun’s dark tomb."
+  },
+  "ks2_ancient_greece": {
+    "tone": "ks2",
+    "eraSceneSetter": "Grab an oar across the wine-dark Aegean Sea! Climb onto open-air stone hills to hear Pericles compare Athens and Sparta, settle a clash between Athena and Poseidon, spot Spartans combing their hair before battle, hear barefoot Socrates tease Athens as a buzzing horsefly, and tame a wild black horse with sunlight.",
+    "coverHighlights": [
+      "Sail with Odysseus as torchlit Greek bards chant across the sea",
+      "Why did Spartan warriors calmly comb their hair while Persian scouts watched?",
+      "Athena vs Poseidon: which god’s gift really wins the city of Athens?",
+      "How a young prince tamed an ‘untameable’ horse by turning him to the sun"
+    ],
+    "stories": [
+      {
+        "teaser": "In torchlit halls across mountain valleys and islands, every Greek family knew the beat of Odysseus’s pine oars.",
+        "printCredit": "Homer · The Odyssey (c. 750 BC)",
+        "sceneLead": "Even when steep mountains divided Greece into rival cities, wandering bards united Hellenes with shared sea adventures.",
+        "sparkSummary": "Homer’s epic poetry shared one language, sea heritage, and adventure culture across scattered Greek city-states.",
+        "coverQuote": "“As rosy-fingered Dawn lit up the sky, Odysseus struck the grey salt water with **their oars**!”",
+        "coverSpeaker": "Homer · The Odyssey"
+      },
+      {
+        "teaser": "Standing on a wooden stage in 431 BC, general Pericles explains why messy, noisy Athens beats strict Sparta.",
+        "printCredit": "Pericles & Thucydides · Athens (431 BC)",
+        "sceneLead": "Historian Thucydides stood in the winter crowd jotting down Pericles’s proud defence of democracy—while clues show who was left out.",
+        "sparkSummary": "Pericles praised voting power for ‘the many’ and open thinking, though only adult male citizens could vote in Athens.",
+        "coverQuote": "“Our city is called a **democracy** because power rests in the hands of the many.”",
+        "coverSpeaker": "Pericles · Athens, 431 BC"
+      },
+      {
+        "teaser": "Poseidon strikes the rock with his trident, yet Athena’s crooked gift wins Athens—and Olympic glory.",
+        "printCredit": "Acropolis & Parthenon Myth Tradition",
+        "sceneLead": "Carved high onto the Parthenon marble, this famous contest explains why Greeks prized humble olive wreaths above gold.",
+        "sparkSummary": "Poseidon’s salty spring was useless, whereas Athena’s olive tree gave food, oil, and wood—winning Athens’s name and Olympic honour.",
+        "coverQuote": "Poseidon swung his trident until saltwater leaped high—yet Athena gifted **the olive tree**.",
+        "coverSpeaker": "Acropolis Legend · Athens"
+      },
+      {
+        "teaser": "Sent to spy on a tiny Greek camp at Thermopylae, a Persian rider cannot believe what the Spartans are doing!",
+        "printCredit": "Herodotus · The Histories (c. 440 BC)",
+        "sceneLead": "Before King Xerxes’s vast army clashed with 300 Spartans in 480 BC, a lone scout peered over the narrow cliff pass.",
+        "sparkSummary": "Combing long hair and exercising meant the Spartans were calmly prepared to defend the narrow pass to the death.",
+        "coverQuote": "Only three hundred Spartans stood guarding the narrow pass against **Xerxes’ huge host**.",
+        "coverSpeaker": "Herodotus · Thermopylae"
+      },
+      {
+        "teaser": "Barefoot in an old cloak, seventy-year-old Socrates compares himself to a buzzing fly waking up a sleepy horse!",
+        "printCredit": "Plato · Apology of Socrates (399 BC)",
+        "sceneLead": "Athenians loved bold debate in the Agora—until asking awkward questions landed Socrates on trial in front of 500 citizens.",
+        "sparkSummary": "Socrates argued that questioning unfairness and seeking wisdom mattered far more than chasing gold or staying quiet.",
+        "coverQuote": "Walking barefoot in an old wool cloak, Socrates taught **questions** before five hundred jurors.",
+        "coverSpeaker": "Plato · Apology, 399 BC"
+      },
+      {
+        "teaser": "Grown grooms cannot mount the rearing black stallion—until young Prince Alexander spots one simple clue on the ground.",
+        "printCredit": "Macedonian Court Tradition · c. 344 BC",
+        "sceneLead": "Before marching to Egypt and India, young Alexander made a bold wager over an ‘untameable’ horse named Ox-Head.",
+        "sparkSummary": "Noticing Bucephalus feared his own moving shadow, Alexander turned him toward the sun and calmly tamed him.",
+        "coverQuote": "“What a **fine horse** they are losing, just because nobody has the heart to handle him!”",
+        "coverSpeaker": "Young Alexander · Macedon"
+      }
+    ],
+    "coverStyle": "dispatch_cobalt",
+    "coverFocalPos": "50% 30%",
+    "coverPullQuote": "“What a fine horse they are losing, just because nobody has the skill or heart to handle him!”",
+    "coverPullAttribution": "Young Alexander Facing Bucephalus · Ancient Macedonia",
+    "coverHook": "Sail Homer’s wine-dark sea, vote on Athens’ windy hill, and stand with Spartans at Thermopylae."
+  },
+  "ks2_anglo_saxons_vikings": {
+    "tone": "ks2",
+    "eraSceneSetter": "Pull up a bench inside a smoky timber mead hall! Watch a tiny winter sparrow dart through firelight, dig up a ship-burial packed with Indian garnets, survive the terrifying 793 raid on Lindisfarne, hide in Somerset mist with King Alfred, meet Viking fur traders from Baghdad’s silver trail, and stand firm on the shore at Maldon.",
+    "coverHighlights": [
+      "A winter sparrow teaches a Northumbrian king how precious life is",
+      "How a real 1939 Suffolk dig proved Beowulf’s ship-burials were true",
+      "Young King Alfred plans Wessex’s comeback from freezing Somerset reeds",
+      "An Arab traveller meets towering Viking traders carrying Baghdad silver"
+    ],
+    "stories": [
+      {
+        "teaser": "Why did an old warrior compare human life to a tiny sparrow darting through a warm, firelit hall?",
+        "printCredit": "Venerable Bede · Jarrow (AD 731)",
+        "sceneLead": "Writing in a northern monastery, Bede preserved one of the oldest and most haunting pictures in early English storytelling.",
+        "sparkSummary": "The sparrow’s brief flight through hearth firelight from storm to storm reminded King Edwin that life is short and wisdom matters.",
+        "coverQuote": "A tiny sparrow darts straight across the warm firelight, then vanishes into **winter dark**.",
+        "coverSpeaker": "Venerable Bede · AD 731"
+      },
+      {
+        "teaser": "People thought Beowulf’s golden ship-burial was pure legend—until a gardener dug Mound 1 at Sutton Hoo in 1939.",
+        "printCredit": "Beowulf · Anglo-Saxon Epic Tradition",
+        "sceneLead": "Chanted to wooden lyres in firelit halls, Old English verse painted royal ship-burials gleaming with swords and distant gems.",
+        "sparkSummary": "Excavating Sutton Hoo’s 27-metre ship, Indian garnets, and boar-crested helmet proved Beowulf mirrored real Saxon kings.",
+        "coverQuote": "“There at the harbour stood the **ring-prowed ship**, loaded with gleaming swords and treasure!”",
+        "coverSpeaker": "Beowulf · Anglo-Saxon Epic"
+      },
+      {
+        "teaser": "Lightning flashes over Northumbria—and sleek shallow longships glide straight onto Holy Island’s sandy beach.",
+        "printCredit": "Alcuin of York & Anglo-Saxon Chronicle (AD 793)",
+        "sceneLead": "Nobody dreamed raiders could cross the open North Sea until June AD 793 shocked monasteries across Europe.",
+        "sparkSummary": "The 793 Lindisfarne raid proved no coastal church was safe once shallow Viking longships mastered open-sea crossings.",
+        "coverQuote": "On 8 June AD 793, sleek Viking longships glided onto **Holy Island** at Lindisfarne.",
+        "coverSpeaker": "Alcuin of York · AD 793"
+      },
+      {
+        "teaser": "With every other Saxon kingdom fallen, young King Alfred hides in marsh reeds—and rings Wessex with thirty-three forts.",
+        "printCredit": "Bishop Asser & Chronicle Accounts · AD 878",
+        "sceneLead": "Driven out at midwinter by Viking chief Guthrum, Alfred built a secret marsh fort at Athelney before striking back.",
+        "sparkSummary": "From marsh hideout to walled burhs, fast warships, and English books, Alfred saved Wessex and rebuilt learning.",
+        "coverQuote": "Young King Alfred planned from tiny **Athelney marshes** before rallying Wessex to Edington.",
+        "coverSpeaker": "Bishop Asser · AD 878"
+      },
+      {
+        "teaser": "How did silver coins stamped in sunny Baghdad end up buried beneath rainy streets in Viking York?",
+        "printCredit": "Ahmad ibn Fadlan · Risala (AD 922)",
+        "sceneLead": "Riding far north to the Volga river, an Arab diplomat stared in wonder at towering Rus traders swapping furs for silver.",
+        "sparkSummary": "Ibn Fadlan’s diary shows Vikings were long-distance river merchants trading furs for Arabic silver dirhams and glass beads.",
+        "coverQuote": "“Never have I met taller traders—they stand like **date-palm trees**!”",
+        "coverSpeaker": "Ahmad ibn Fadlan · AD 922"
+      },
+      {
+        "teaser": "When ninety-three Viking ships demand silver at Maldon, Saxon leader Byrhtnoth offers spear-points instead.",
+        "printCredit": "The Battle of Maldon · Old English Poem (AD 991)",
+        "sceneLead": "Decades after England united under Aethelflaed and Athelstan, fresh fleets met one of Old England’s bravest shield walls.",
+        "sparkSummary": "Byrhtwold’s closing shield-wall speech became a model of courage—echoed later at Stamford Bridge and Hastings.",
+        "coverQuote": "“Hear you, sea-rover, what this folk replies? **Spear-points alone** will we pay for tribute!”",
+        "coverSpeaker": "Battle of Maldon · AD 991"
+      }
+    ],
+    "coverStyle": "poster_crimson",
+    "coverFocalPos": "50% 36%",
+    "coverPullQuote": "“Hear you, sea-rover, what this folk replies? Spear-points alone will we pay you for tribute!”",
+    "coverPullAttribution": "The Battle of Maldon · AD 991",
+    "coverHook": "Sparrows flying through smoky mead-halls, treasures under turf, and shield-walls against Viking oars."
+  },
+  "ks2_crime_and_punishment": {
+    "tone": "ks2",
+    "eraSceneSetter": "Step onto the trail of lawbreakers and detectives across two thousand years! Scratch a secret Roman lead curse at Bath, sprint after sheep thieves when the Anglo-Saxon cow-horn blows, hide beneath Sherwood’s oaks, tiptoe into Guy Fawkes’s pitch-black cellar, walk into Newgate Prison with Elizabeth Fry, and follow Sherlock Holmes with a magnifying glass.",
+    "coverHighlights": [
+      "A furious Roman bather writes a secret lead curse after losing his cloak",
+      "Every village neighbour drops their plough when the cow-horn sounds",
+      "A dark lantern with a sliding shutter ticks beside thirty-six barrels",
+      "Sherlock Holmes whips out a tape measure to prove forensics beats guesswork"
+    ],
+    "stories": [
+      {
+        "teaser": "With zero police officers at Bath, what could an angry citizen do when a sneak thief stole his woollen cloak?",
+        "printCredit": "Docimedis of Aquae Sulis · Roman Baths (c. AD 200)",
+        "sceneLead": "Victims in Roman Britain had to catch thieves themselves—or scratch a secret folded appeal straight onto lead for a goddess.",
+        "sparkSummary": "Lead curse tablets folded in Bath’s springs show Roman citizens relied on neighbours and gods with no police force.",
+        "coverQuote": "With no Roman police to hunt a thief, a shivering bather scratched his plea on **soft grey lead**.",
+        "coverSpeaker": "Bath Curse Tablet · c. AD 200"
+      },
+      {
+        "teaser": "Two sheep vanish before frost melts—and every neighbour over twelve has to sprint when the cow-horn blasts!",
+        "printCredit": "Wessex Village Law Records · c. AD 895",
+        "sceneLead": "In thatched Anglo-Saxon villages with zero radios or patrol cars, whole groups of ten neighbours guarded the peace together.",
+        "sparkSummary": "Raising the Hue and Cry and joining a ten-house tithing made every neighbour legally responsible for catching thieves.",
+        "coverQuote": "Oslac raised his curved cow-horn and yelled across the fields: “**Out! Thief in the woods!**”",
+        "coverSpeaker": "Wessex Hue & Cry · AD 895"
+      },
+      {
+        "teaser": "Why did ordinary medieval villagers cheer a greenwood outlaw who broke the Norman king’s harsh Forest Laws?",
+        "printCredit": "A Gest of Robyn Hode · Medieval Ballad (c. 1495)",
+        "sceneLead": "After 1066, Norman kings locked up huge woodlands for royal deer hunting—turning hungry wood-gatherers into outlaws.",
+        "sparkSummary": "England’s oldest Robin Hood ballad shows how bitterly ordinary villagers resented harsh Forest Laws and corrupt sheriffs.",
+        "coverQuote": "By winter fires, folk sang of a bold outlaw beneath green oaks **tricking the Sheriff**.",
+        "coverSpeaker": "A Gest of Robyn Hode · c. 1495"
+      },
+      {
+        "teaser": "An unsigned warning letter reaches Lord Monteagle—and guards creep down into the pitch-black cellar beneath the Lords.",
+        "printCredit": "Gunpowder Plot Records · Nov 1605",
+        "sceneLead": "Ten days before King James I opened Parliament, one mysterious note triggered a midnight cellar search.",
+        "sparkSummary": "Guy Fawkes’s dark lantern and thirty-six barrels of gunpowder led to brutal public punishment meant to deter future treason.",
+        "coverQuote": "“Stay away! Parliament shall receive a **terrible blow**, yet they shall not see who hurts them!”",
+        "coverSpeaker": "Monteagle Letter · 1605"
+      },
+      {
+        "teaser": "Handing over her watch at the heavy iron gate, a Quaker visitor walks into freezing Newgate Prison alone.",
+        "printCredit": "Elizabeth Fry & Anna Buxton · Newgate (1813)",
+        "sceneLead": "Seeing 300 women and little children packed onto damp straw, Elizabeth Fry decided prisons could teach hope instead of terror.",
+        "sparkSummary": "Fry introduced fair rules, sewing skills, and reading lessons—proving rehabilitation worked better than brutal neglect.",
+        "coverQuote": "“Even behind these dark bars, will you help us start a **school for your children**?”",
+        "coverSpeaker": "Elizabeth Fry · Newgate, 1813"
+      },
+      {
+        "teaser": "Measuring footprints and checking dust with a lens, a fictional London detective teaches real police a brand-new trick.",
+        "printCredit": "Sir Arthur Conan Doyle · A Study in Scarlet (1887)",
+        "sceneLead": "Before Scotland Yard even opened its Fingerprint Bureau, Sherlock Holmes showed Dr Watson how tiny physical clues beat superstition.",
+        "sparkSummary": "Conan Doyle’s forensic stories inspired detectives to guard crime scenes, leading to fingerprints (1901) and DNA (1984).",
+        "coverQuote": "Holmes whipped a **tape measure and glass lens** from his pocket to hunt real forensic clues.",
+        "coverSpeaker": "Conan Doyle · 1887"
+      }
+    ],
+    "coverStyle": "dispatch_cobalt",
+    "coverFocalPos": "50% 24%",
+    "coverPullQuote": "“Parliament shall receive a terrible blow, yet they shall not see who hurts them!”",
+    "coverPullAttribution": "The Unsigned Monteagle Letter · 1605",
+    "coverHook": "Scratch Roman curse tablets, raise the Saxon Hue and Cry, and trace Sherlock Holmes’s dusty clues."
+  },
+  "ks2_early_islamic_baghdad": {
+    "tone": "ks2",
+    "eraSceneSetter": "Step inside the Round City of Baghdad at the crossroads of the world! Watch a caliph trace glowing city walls in cottonseed fire, browse a hundred paper bookshops, invent clever ‘zero’ and a robot elephant clock, set sail with Sinbad, play shatranj beneath cool windcatchers, and save 400,000 precious books on mule-back in 1258.",
+    "coverHighlights": [
+      "A caliph sets cottonseed trails alight to preview a two-kilometre circle city",
+      "How a small circle called ‘sifr’ transformed maths while Europe struggled",
+      "A hidden courtyard riddle-poem about early chess beneath windcatchers",
+      "Brave scholars load 400,000 rare scrolls onto mules as walls fall in 1258"
+    ],
+    "stories": [
+      {
+        "teaser": "How do you check the shape of a circular city two kilometres wide before laying a single brick? Set it glowing!",
+        "printCredit": "Tigris River Foundation Accounts · AD 762",
+        "sceneLead": "Choosing a lush river crossroads between the Tigris and Euphrates, Caliph al-Mansur lit up the night plain to test his design.",
+        "sparkSummary": "Burning cottonseed outlines let al-Mansur preview his circular City of Peace where Silk Road trails met river boats.",
+        "coverQuote": "“Here is the **finest crossroads** on Earth—four wide gates leading across the world!”",
+        "coverSpeaker": "Caliph al-Mansur · AD 762"
+      },
+      {
+        "teaser": "Walk past splashing paper watermills into a capital buzzing with over a hundred bookshops side by side.",
+        "printCredit": "Ahmad al-Ya’qubi · Kitab al-Buldan (c. AD 891)",
+        "sceneLead": "Baghdad geographer al-Ya’qubi recorded a thriving city where scholars of many faiths translated books onto cheap rag paper.",
+        "sparkSummary": "Watermill-made rag paper fuelled over 100 bookshops and let House of Wisdom scholars translate global knowledge.",
+        "coverQuote": "“Walk down the Street of the Booksellers—you will count over **one hundred bookshops**!”",
+        "coverSpeaker": "Ahmad al-Ya’qubi · c. AD 891"
+      },
+      {
+        "teaser": "Try multiplying MMDCCXLVIII in Roman numerals—or watch Baghdad scholars introduce ‘sifr’ and a ticking elephant!",
+        "printCredit": "House of Wisdom Chronicles · c. AD 820–1206",
+        "sceneLead": "From digits 0–9 and free bimaristan hospitals to al-Jazari’s water-powered elephant clock, Golden Age science reshaped everyday life.",
+        "sparkSummary": "Scholars built algebra, algorithms, and zero (sifr) while opening free hospitals and combining ideas from many cultures.",
+        "coverQuote": "Writing a small circle called **sifr**, al-Khwarizmi gave the world zero, algebra, and algorithms.",
+        "coverSpeaker": "House of Wisdom · c. AD 820"
+      },
+      {
+        "teaser": "A tired street porter drops his heavy load outside a cool doorway—and gets invited to feast with Sinbad the Sailor!",
+        "printCredit": "One Thousand and One Nights · Abbasid Tradition",
+        "sceneLead": "Set under Caliph Harun al-Rashid, Sinbad’s tall tales turned real Iraqi dhow voyages across the Indian Ocean into bedtime magic.",
+        "sparkSummary": "Sinbad’s adventures mirror Baghdad’s real river-to-ocean trade links carrying silks, spices, and silver as far as York.",
+        "coverQuote": "“Friend, I never won these silks resting on **soft cushions**!”",
+        "coverSpeaker": "Sinbad’s Bazaar Tale"
+      },
+      {
+        "teaser": "Beneath cool windcatcher towers, clay horses and war-elephants clash silently across sixty-four leather squares.",
+        "printCredit": "Abbasid Baghdad Court Poetry · c. AD 900",
+        "sceneLead": "As evening breezes cooled orange-scented courtyards, friends unrolled boards for shatranj—the clever game that gave us chess.",
+        "sparkSummary": "The riddle-poem captures peaceful Baghdad courtyard life and shatranj—a silent battle of patience and planning.",
+        "coverQuote": "“Two silent armies face each other on a square plain, where no **drop of blood** is spilled!”",
+        "coverSpeaker": "Baghdad Shatranj Riddle"
+      },
+      {
+        "teaser": "As Mongol trebuchets smash Baghdad’s walls in 1258, one quick-thinking astronomer saves 400,000 rare scrolls on mules.",
+        "printCredit": "Siege of Baghdad & Toledo Accounts · 1258",
+        "sceneLead": "Fire ruined the House of Wisdom in February 1258—yet spare copies in Cairo, Damascus, and Spain kept its science alive.",
+        "sparkSummary": "Rescued scrolls and translations in Spanish Toledo carried Baghdad’s maths, optics, and astronomy into the wider world.",
+        "coverQuote": "Before dark smoke swept the House of Wisdom, al-Tusi saved **400,000 books** on strong mules.",
+        "coverSpeaker": "Siege of Baghdad · 1258"
+      }
+    ],
+    "coverStyle": "atlas_teal",
+    "coverFocalPos": "50% 38%",
+    "coverPullQuote": "“Here is the finest crossroads on Earth!”",
+    "coverPullAttribution": "Caliph al-Mansur on the River Tigris · AD 762",
+    "coverHook": "Step inside Caliph al-Mansur’s Round City, 100 bookshops, Sinbad’s bazaars, and starry towers."
+  },
+  "ks2_kingdom_of_benin": {
+    "tone": "ks2",
+    "eraSceneSetter": "Step beneath towering rainforest silk-cotton trees into the Kingdom of Benin! Pass red-clay baskets along the world’s largest ancient earthworks, hear royal Edo praise-drummers celebrate Oba Ewuare, watch Igun Street artisans pour liquid fire over beeswax, kneel in a coral-beaded palace hall in 1553, and follow the story of Benin’s sacred bronzes to today.",
+    "coverHighlights": [
+      "How Edo villagers dug 16,000 km of earthworks with iron hoes and baskets",
+      "Watch master Igun Street casters crack red clay off gleaming brass plaques",
+      "English sailors kneel in 1553—and gasp when the Oba speaks Portuguese!",
+      "A 1668 Dutch writer compares Benin’s wide swept avenues to Amsterdam"
+    ],
+    "stories": [
+      {
+        "teaser": "With no steel diggers or bulldozers, Edo villagers pass reed baskets of red clay to build 16,000 km of banks.",
+        "printCredit": "Edo Earthwork Heritage · c. AD 950",
+        "sceneLead": "Long before medieval stone castles dotted England, rainforest communities linked hundreds of villages with deep ditches and banks.",
+        "sparkSummary": "Working in dry-season teams with iron hoes, Edo communities dug 16,000 km of iya earthworks protecting farms and towns.",
+        "coverQuote": "Villagers passed woven baskets of red clay up trenches to build **thousands of miles** of earthworks.",
+        "coverSpeaker": "Edo Earthworks · c. AD 950"
+      },
+      {
+        "teaser": "Behind nine guarded wooden gates and palm-oil streetlamps, royal drummers chant the Leopard’s praise.",
+        "printCredit": "Edo Court Praise-Chants · c. 1440",
+        "sceneLead": "Around 1440, Oba Ewuare the Great rebuilt Benin City with broad avenues, coral regalia, and powerful guild partnerships.",
+        "sparkSummary": "Edo proverbs show that even a mighty Oba relied on loyal chiefs, craft guilds, and citizens building together.",
+        "coverQuote": "“Red coral crowns his brow like morning light—**nine strong gates** stand firm around Benin!”",
+        "coverSpeaker": "Edo Court Chants · c. 1440"
+      },
+      {
+        "teaser": "Why do museums say ‘Benin Bronzes’ when artisans on Igun Street shaped soft yellow beeswax for liquid brass?",
+        "printCredit": "Igun Street Royal Guild Tradition · c. 1550",
+        "sceneLead": "Every single brass plaque on the Oba’s palace pillars was a one-of-a-kind sculpture freed by cracking open a clay mould.",
+        "sparkSummary": "Igun Street’s lost-wax method melted beeswax from clay moulds so molten brass created unique royal plaques.",
+        "coverQuote": "“**Pump the goat-skin bellows** steady—today the royal Oba needs gleaming brass!”",
+        "coverSpeaker": "Igun Street Guild · c. 1550"
+      },
+      {
+        "teaser": "Sailing up the Benin River for pepper in 1553, English sailors are stunned to hear the sacred Oba speak Portuguese.",
+        "printCredit": "Richard Eden · Captain Windham’s Voyage (1553)",
+        "sceneLead": "In the very year Edward VI died in London, English crews stepped inside a vast pillared court ruled by a multilingual monarch.",
+        "sparkSummary": "Oba Orhogbua spoke fluent Portuguese and led a well-ordered court shaped earlier by Queen Mother Iyoba Idia’s counsel.",
+        "coverQuote": "Inside the pillared palace court sat the sacred Oba, and no chief looked up **until he spoke**.",
+        "coverSpeaker": "Richard Eden · 1553"
+      },
+      {
+        "teaser": "Two years after London’s Great Fire, a Dutch book amazes readers with Benin’s thirty wide, swept red-clay streets.",
+        "printCredit": "Olfert Dapper · Amsterdam (1668)",
+        "sceneLead": "While seventeenth-century London crowded along narrow timber lanes, West African visitors reported broad, clean avenues in Benin.",
+        "sparkSummary": "Dapper compared Benin’s vast palace and 120-foot-wide swept streets proudly alongside major European cities.",
+        "coverQuote": "“The city of Benin has **thirty very straight**, broad streets glowing at dusk!”",
+        "coverSpeaker": "Olfert Dapper · 1668"
+      },
+      {
+        "teaser": "In February 1897 palace storehouses brim with brass plaques—and today Edo casters still keep the craft alive.",
+        "printCredit": "1897 Diaries & Restitution Records",
+        "sceneLead": "When 1,200 British troops seized Benin City and auctioned thousands of sacred artworks, a modern debate over restitution began.",
+        "sparkSummary": "Soldiers looted Benin’s royal art in 1897 to pay invasion costs; today communities debate returning treasures to Nigeria.",
+        "coverQuote": "After the 1897 raid swept sacred plaques away, modern makers keep **Edo brasswork alive**.",
+        "coverSpeaker": "1897 & Restitution Records"
+      }
+    ],
+    "coverStyle": "museum_gold",
+    "coverFocalPos": "50% 28%",
+    "coverPullQuote": "“Pump the goat-skin bellows steady—today the royal Oba needs gleaming brass to tell our story.”",
+    "coverPullAttribution": "Igun Brass Casters · Benin City",
+    "coverHook": "Walk the great earthwork moats of Edo, glowing brass workshops, and thirty straight avenues of Benin."
+  },
+  "ks2_local_history_detective": {
+    "tone": "ks2",
+    "eraSceneSetter": "History isn’t locked inside museums—it’s hiding on your high street! Watch General William Roy measure five miles with steel chains, find why green postboxes turned red, open an 1876 school logbook, pause at Adlestrop station, and hear Octavia Hill’s fight for green parks.",
+    "coverHighlights": [
+      "Why damp morning mist forced surveyors to swap pine rods for steel chains",
+      "The foggy London problem that turned Victorian postboxes bright red",
+      "Open a 1876 village logbook to see why half the class missed autumn school",
+      "Why every village war memorial gave poor privates the same white stone"
+    ],
+    "stories": [
+      {
+        "teaser": "Damp morning mist ruined wooden rods—so an army general unrolled 100-foot steel chains across Hounslow Heath.",
+        "printCredit": "General William Roy · Hounslow Heath (1784)",
+        "sceneLead": "Before aeroplanes or satellites, surveyors measured one dead-straight five-mile baseline to within three inches to map all of Britain.",
+        "sparkSummary": "Roy’s accurate steel baseline and church-spire triangles launched the Ordnance Survey maps we still use on walks.",
+        "coverQuote": "“**Measure true**, gentlemen, down to the last barleycorn across five dead-straight miles!”",
+        "coverSpeaker": "Gen. William Roy · 1784"
+      },
+      {
+        "teaser": "Early Victorian pillar boxes were painted dark green to hide politely—until foggy pedestrians bumped straight in!",
+        "printCredit": "Post Office & Foundry Records · 1852–1874",
+        "sceneLead": "Next time you pass a red cast-iron postbox, look closely at the royal letters on its door—they are a street time capsule!",
+        "sparkSummary": "Green boxes vanished in London coal fog, so bright red arrived in 1874—and each royal cypher dates its street.",
+        "coverQuote": "“**Another bruised shin** in the fog!” Green postboxes turned bright red in 1874.",
+        "coverSpeaker": "Post Office Foundry · 1874"
+      },
+      {
+        "teaser": "Open an old leather school logbook from 1876 to learn why three children shared a single pair of boots.",
+        "printCredit": "Parish School Logbooks · 1870s",
+        "sceneLead": "Every Friday afternoon, Victorian headteachers wrote down true attendance, snowdrifts, harvest jobs, and muddy lanes.",
+        "sparkSummary": "Friday logbooks reveal real rural life—harvest potato-picking, measles, and families sharing one pair of leather boots.",
+        "coverQuote": "“September 18th, 1876: Attendance very low all week—thirty-one children **picking potatoes**.”",
+        "coverSpeaker": "Parish School Logbook · 1876"
+      },
+      {
+        "teaser": "An express train hisses to a halt on a quiet June afternoon in 1914—and a poet remembers just one bird singing.",
+        "printCredit": "Edward Thomas · Adlestrop (1914–1917)",
+        "sceneLead": "Six weeks before the First World War began, Edward Thomas jotted down an unforgettable moment at a tiny Cotswold station.",
+        "sparkSummary": "Written just before WWI, Adlestrop captures peaceful country branch lines—many remembered now by old signs and cycle paths.",
+        "coverQuote": "“Yes. I remember **Adlestrop**—one afternoon of heat the express-train drew up there.”",
+        "coverSpeaker": "Edward Thomas · 1914"
+      },
+      {
+        "teaser": "Horrified by rain washing away pencil names on wooden crosses, one driver designed equal stone memorials for all.",
+        "printCredit": "Sir Fabian Ware · Red Cross & CWGC (1917)",
+        "sceneLead": "Almost every British village square holds a stone memorial—and its design carries a promise made on muddy roads in 1914.",
+        "sparkSummary": "Fabian Ware ensured generals and poor privates shared identical Portland headstones, echoed by hometown memorials.",
+        "coverQuote": "Horrified by rain erasing pencil names on crosses, Ware pledged: “Rich and poor stand **as equals**!”",
+        "coverSpeaker": "Sir Fabian Ware · 1917"
+      },
+      {
+        "teaser": "Appalled by smoky courts without a single green leaf, Octavia Hill fights to save ‘open-air sitting rooms’ for everyone.",
+        "printCredit": "Octavia Hill · National Trust Appeal (1895)",
+        "sceneLead": "As factories swallowed green fields and demolished old cottages, Octavia Hill sparked a campaign to guard heritage forever.",
+        "sparkSummary": "Hill co-founded the National Trust in 1895 so ordinary families could always enjoy parks, hills, and historic places.",
+        "coverQuote": "“Every town family needs **two homes**—one clean room, and open green spaces nearby.”",
+        "coverSpeaker": "Octavia Hill · 1895"
+      }
+    ],
+    "coverStyle": "atlas_teal",
+    "coverFocalPos": "50% 42%",
+    "coverPullQuote": "“Measure true, gentlemen, down to the last barleycorn!”",
+    "coverPullAttribution": "General William Roy · Hounslow Heath, 1784",
+    "coverHook": "History hides on your own street—from steel chains on Hounslow Heath to foggy red postboxes."
+  },
+  "ks2_maya_civilisation": {
+    "tone": "ks2",
+    "eraSceneSetter": "Step beneath towering limestone temples in the Yucatán rainforest! See how Maya farmers fed millions with zero surface rivers, follow a digger into King Pakal’s hidden tomb, watch a scholar and his cat crack ancient glyphs, and meet seven million Maya thriving today.",
+    "coverHighlights": [
+      "Three clever companion crops grow without iron ploughs or surface rivers",
+      "An archaeologist lifts a plugged floor slab—and finds forty-five hidden stairs",
+      "A linguist’s wild-turkey clue unlocks stone words silenced for centuries",
+      "Why seven million Maya weavers and scholars bust the ‘vanished’ myth"
+    ],
+    "stories": [
+      {
+        "teaser": "Rain soaks straight through white limestone leaving zero rivers—so how did Maya farmers feed teeming cities?",
+        "printCredit": "Classic Maya Farming & Cenotes · c. AD 700",
+        "sceneLead": "Under dense green canopy with no iron ploughs or oxen, Classic Maya builders grew tall cities beside sunken water holes.",
+        "sparkSummary": "Deep cenote pools, water chultuns, and Three Sisters planting (maize, beans, squash) fed thriving rainforest cities.",
+        "coverQuote": "Beneath treed limestone without rivers, deep turquoise **cenotes** fed Maya cities and cornfields.",
+        "coverSpeaker": "Classic Yucatán · c. AD 700"
+      },
+      {
+        "teaser": "Every textbook swore Maya pyramids were solid mounds—until Alberto Ruz noticed neat stone plugs in a temple floor.",
+        "printCredit": "Palenque Excavation Accounts · 1949–1952",
+        "sceneLead": "Prying up a heavy slab atop Palenque’s Temple of the Inscriptions led down forty-five rubble-packed stairs into pure green jade.",
+        "sparkSummary": "Clearing rubble stairs revealed King Pakal’s hidden vault and jade mask—proving Maya pyramids could hold royal tombs.",
+        "coverQuote": "Lifting a plugged temple floor slab with ropes, diggers found a hidden stair to **jade treasure**.",
+        "coverSpeaker": "Palenque Excavation · 1949"
+      },
+      {
+        "teaser": "Thousands of miles from any jungle temple, a scholar with a cat on his desk spots a turkey—and unlocks Maya writing!",
+        "printCredit": "Yuri Knorozov · Dresden Codex Breakthrough (1952)",
+        "sceneLead": "After Spanish friars burned Maya bark books, nobody could read carved stone kings’ names until 1952.",
+        "sparkSummary": "Matching pictures of a turkey and dog to spoken Mayan syllables cracked the glyph script so stones spoke once more.",
+        "coverQuote": "“Whatever one **human mind** has written, another human mind can read!”",
+        "coverSpeaker": "Yuri Knorozov · 1952"
+      },
+      {
+        "teaser": "Thud—pok-ta-pok! Twin brothers strap thick waist pads to face the Lords of Death on a shadowy ballcourt.",
+        "printCredit": "The Popol Vuh · K’iche’ Maya Sacred Book",
+        "sceneLead": "Every Maya city echoed with heavy four-kilogram rubber balls carrying a sacred myth of courage, light, and harvest.",
+        "sparkSummary": "The Hero Twins outwitted Xibalba’s blade-trapped ball, showing how Pok-ta-Pok celebrated life and sunlight returning.",
+        "coverQuote": "“Bring those loud twin brothers down to our cave court—and **let us crush them**!”",
+        "coverSpeaker": "The Popol Vuh · Pok-ta-Pok"
+      },
+      {
+        "teaser": "Mud melts in rain and wood forgets to sing—so the Maya Creator Gods try kneading humans from yellow and white maize.",
+        "printCredit": "The Popol Vuh · Creation of Maize People",
+        "sceneLead": "Before dawn on volcanic stone metates, maize nourished every family—and shaped the sacred story of human life itself.",
+        "sparkSummary": "Maize gave families daily strength, tying harvests closely to the 365-day calendar and Kukulkan’s equinox shadow.",
+        "coverQuote": "After mud and wood failed, the Creator Gods shaped living people out of **yellow and white maize**.",
+        "coverSpeaker": "The Popol Vuh · Creation"
+      },
+      {
+        "teaser": "Forget the ‘mysterious disappearance’ myth—meet the seven million Maya weaving rainbow huipils and reading glyphs today!",
+        "printCredit": "Classic Collapse & Living Maya Heritage",
+        "sceneLead": "Droughts and wars emptied southern cities around AD 900, yet northern ports, thirty languages, and living traditions thrived on.",
+        "sparkSummary": "Southern cities shifted north during droughts and wars, while seven million Maya keep languages, weaving, and glyphs alive.",
+        "coverQuote": "Southern stone kings fell silent—yet **seven million living Maya** still speak their languages today.",
+        "coverSpeaker": "Living Maya Heritage"
+      }
+    ],
+    "coverStyle": "atlas_teal",
+    "coverFocalPos": "50% 34%",
+    "coverPullQuote": "“Whatever one human mind has written, another human mind can read!”",
+    "coverPullAttribution": "Maya Glyph Decipherment · Chichén Itzá & Palenque",
+    "coverHook": "Peer down limestone cenotes, uncover King Pakal’s jade mask, and crack ancient Maya hieroglyphs."
+  },
+  "ks2_romans": {
+    "tone": "ks2",
+    "eraSceneSetter": "March down straight paved roads into Roman Britain! Stand atop Maiden Castle’s chalk banks, hear senators snicker before Claudius brings war elephants, watch Queen Boudicca rally the Iceni, read the oldest woman’s handwriting on a wooden postcard, groan at a noisy bathhouse, and unearth buried silver with a lost hammer in 1992.",
+    "coverHighlights": [
+      "Triple chalk walls higher than houses guard Iron Age Maiden Castle",
+      "A stammering emperor sails war elephants across the Channel in AD 43",
+      "Britain’s oldest surviving woman’s letter—a Roman birthday invite in mud!",
+      "A farmer’s lost hammer uncovers 15,000 buried Roman coins in 1992"
+    ],
+    "stories": [
+      {
+        "teaser": "Before Rome arrived, how did Celtic slingers defend triple chalk walls higher than houses at Maiden Castle?",
+        "printCredit": "Maiden Castle & Iron Age Britain",
+        "sceneLead": "Twisted gold torcs, roundhouses without chimneys, and giant hillfort ramparts prove Iron Age Britain was skilled and rich.",
+        "sparkSummary": "Winding sling-stone gates and smoky thatch roundhouses show Iron Age Britons’ engineering before Rome coveted their tin and wheat.",
+        "coverQuote": "Celtic builders piled **triple chalk ramparts** higher than houses with sling pebbles stacked ready.",
+        "coverSpeaker": "Maiden Castle · Dorset"
+      },
+      {
+        "teaser": "Mocked in Roman marble halls for limping and stammering, Claudius bets everything on elephants across the sea!",
+        "printCredit": "Cassius Dio & Suetonius · AD 43 Invasion",
+        "sceneLead": "Facing 40,000 legionaries and towering grey war elephants at the Thames, British chariots met an emperor chasing glory.",
+        "sparkSummary": "Claudius brought war elephants to claim Britain’s triumph after General Plautius’s shield walls pushed past Caratacus.",
+        "coverQuote": "To silence mocking senators in Rome, Claudius marched forty thousand troops and **war elephants**.",
+        "coverSpeaker": "Cassius Dio · AD 43"
+      },
+      {
+        "teaser": "Wearing a heavy gold torc and tawny hair to her hips, a furious Iceni queen climbs into her war chariot.",
+        "printCredit": "Cassius Dio & Tacitus · AD 60–61",
+        "sceneLead": "Because the Iceni left no books, Roman writers preserve the chilling moment Queen Boudicca led a fierce rebellion.",
+        "sparkSummary": "Cruel Roman land grabs, whippings, and broken promises drove Boudicca and her daughters to burn Colchester, London, and St Albans.",
+        "coverQuote": "Gold torc gleaming, Queen Boudicca raised her spear beside **her two daughters** to call Britain up.",
+        "coverSpeaker": "Tacitus & Dio · AD 60"
+      },
+      {
+        "teaser": "Preserved in soggy Northumberland mud, a wafer-thin wooden postcard invites a best friend to a birthday party!",
+        "printCredit": "Claudia Severa · Vindolanda Tablets (c. AD 100)",
+        "sceneLead": "Near Hadrian’s Wall, oxygen-free mud saved everyday Latin ink notes—from warm birthday wishes to socks and sandals.",
+        "sparkSummary": "Vindolanda tablets prove Roman frontier forts hosted families, birthday parties, and warm woollen parcels from home.",
+        "coverQuote": "“**I shall expect you, sister!** Farewell, my dearest soul—do come to my birthday party!”",
+        "coverSpeaker": "Claudia Severa · Vindolanda"
+      },
+      {
+        "teaser": "Pity poor philosopher Seneca—he rented quiet study rooms right upstairs from a booming Roman bathhouse!",
+        "printCredit": "Seneca the Younger · Letter 56 (c. AD 64)",
+        "sceneLead": "Underfloor hypocausts warmed steam rooms where Romans worked out, got oiled and scraped, and shouted for hot sausages.",
+        "sparkSummary": "Bathhouses doubled as bustling leisure centres with hypocaust heat, oil strigils, gym weights, and shouting snack-sellers.",
+        "coverQuote": "“Pity me! My rented rooms sit right above a **noisy Roman bathhouse**!”",
+        "coverSpeaker": "Seneca the Younger · AD 64"
+      },
+      {
+        "teaser": "With legions sailing home in AD 410, nervous families bury a silver chest—until a lost hammer strikes gold in 1992.",
+        "printCredit": "Hoxne Hoard & Late Roman Records · AD 410",
+        "sceneLead": "Inside an oak chest lined with cloth sat 15,000 coins and seventy-eight silver spoons waiting fifteen centuries underground.",
+        "sparkSummary": "Buried in fear after Rome’s legions left in AD 410, the Hoxne Hoard showcases Roman wealth beside roads and calendars still used.",
+        "coverQuote": "Before Roman troops sailed home in AD 410, one Suffolk family buried **15,000 silver coins**.",
+        "coverSpeaker": "Hoxne Hoard · Suffolk"
+      }
+    ],
+    "coverStyle": "poster_crimson",
+    "coverFocalPos": "50% 30%",
+    "coverPullQuote": "“I shall expect you, sister! Farewell, my dearest soul, as I hope to prosper.”",
+    "coverPullAttribution": "Claudia Severa’s Birch-Bark Letter · Vindolanda",
+    "coverHook": "Climb Maiden Castle’s chalk ramparts, hear Boudicca’s chariot roar, and read a Vindolanda invite."
+  },
+  "ks2_stone_to_iron_age": {
+    "tone": "ks2",
+    "eraSceneSetter": "Step far back before written books—into misty Yorkshire marshes, storm-swept Orkney sand dunes, Midwinter bonfires at Stonehenge, a snowy-Alps archer’s grave, a riverside village frozen in mud, and Julius Caesar’s stunned notebooks as blue-painted chariots race the Kent shore.",
+    "coverHighlights": [
+      "Antler masks and sunken hunting plains beneath the North Sea",
+      "One fierce 1850 winter storm blows open a 5,000-year-old Scottish village",
+      "How tooth enamel proved Stonehenge’s rich archer grew up in the snowy Alps",
+      "A sudden fire drops porridge bowls and wooden spoons safely into river mud"
+    ],
+    "stories": [
+      {
+        "teaser": "Before sea water drowned Doggerland, why did Yorkshire hunters bore neat holes into red-deer antler skulls?",
+        "printCredit": "Star Carr & Doggerland Archaeology · c. 9000 BC",
+        "sceneLead": "Pressed into wet Yorkshire peat and dredged from North Sea trawler nets, tiny clues reveal Middle Stone Age life before Britain became an island.",
+        "sparkSummary": "Hunters wore carved red-deer antler headdresses at Star Carr before melting ice drowned Doggerland under the North Sea.",
+        "coverQuote": "Hunters bored two neat holes in red-deer skulls to tie branching antlers onto their heads.",
+        "coverSpeaker": "Star Carr · Yorkshire, 9000 BC"
+      },
+      {
+        "teaser": "For thousands of years grass hid eight stone houses—until one wild 1850 storm peeled the Orkney dunes back overnight!",
+        "printCredit": "Skara Brae & Orkney Records · c. 3000 BC / 1850",
+        "sceneLead": "When roaring gales stripped sand off the Bay of Skaill, landowner William Watt stared at Stone Age beds and dressers intact.",
+        "sparkSummary": "With few trees on windy Orkney, Neolithic villagers built cosy indoor beds, drains, and dressers from flat flagstones.",
+        "coverQuote": "Giant gale waves tore the dunes off—revealing eight roofless stone homes **older than the pyramids**!",
+        "coverSpeaker": "Skara Brae · Orkney, 1850"
+      },
+      {
+        "teaser": "Drag a boulder heavier than four elephants without a wheel—then roast pork around blazing Midwinter fires!",
+        "printCredit": "Stonehenge & Durrington Walls · c. 2500 BC",
+        "sceneLead": "Around 2500 BC, travellers drove pigs and cattle from as far as Scotland to haul sarsen stones and watch the solstice sun.",
+        "sparkSummary": "Teams hauled 25-tonne sarsens on oak sledges and gathered from across Britain for Midwinter feasts near Stonehenge.",
+        "coverQuote": "Picture dragging a grey sarsen stone heavier than **four big elephants** without one wheel or crane!",
+        "coverSpeaker": "Stonehenge · c. 2500 BC"
+      },
+      {
+        "teaser": "Builders digging a new primary school uncover Britain’s richest Bronze Age grave—and his teeth hold a mountain secret.",
+        "printCredit": "Amesbury Archer Finds · c. 2300 BC / 2002",
+        "sceneLead": "Curled beside Britain’s earliest gold hair rings and copper knives lay a tough traveller whose childhood enamel pointed to the Alps.",
+        "sparkSummary": "Enamel tests proved the Amesbury Archer grew up near the snowy Alps and brought early copper-working across the sea.",
+        "coverQuote": "Around his bones lay Britain’s earliest gold hair rings and sixteen sharp flint arrowheads!",
+        "coverSpeaker": "Amesbury Archer · c. 2300 BC"
+      },
+      {
+        "teaser": "A sudden stilt-house fire sends families scrambling into boats—leaving spoons in porridge preserved for 3,000 years!",
+        "printCredit": "Must Farm Excavations · c. 900 BC",
+        "sceneLead": "Fire dropped five wooden roundhouses straight into airless Cambridgeshire mud, freezing cloth, beads, and Britain’s oldest wheel.",
+        "sparkSummary": "Wet, airless river mud put out the fire at Must Farm and stopped spoons, cloth, wheel, and food from rotting.",
+        "coverQuote": "Burning timbers plunged into river mud, freezing wooden bowls of supper for **3,000 years**!",
+        "coverSpeaker": "Must Farm · c. 900 BC"
+      },
+      {
+        "teaser": "As Iron Age warriors leap off charging war-chariots in 55 BC, even Roman general Julius Caesar watches in amazement.",
+        "printCredit": "Julius Caesar · Gallic War (55–54 BC)",
+        "sceneLead": "With Iron Age Druids leaving zero written books, our earliest eyewitness portrait comes straight from Britain’s Roman invader.",
+        "sparkSummary": "Enemy general Caesar admired how organised and fearless woad-painted British chariot fighters were on the shore.",
+        "coverQuote": "“Even the **thunder of hooves** and rattle of wheels terrified horsemen across the field!”",
+        "coverSpeaker": "Julius Caesar · Britain, 55 BC"
+      }
+    ],
+    "coverStyle": "museum_gold",
+    "coverFocalPos": "58% 46%",
+    "coverPullQuote": "“Picture dragging a grey sarsen stone heavier than four big elephants without one wheel or crane!”",
+    "coverPullAttribution": "Stonehenge Builders · c. 2500 BC",
+    "coverHook": "Step before written books—from Star Carr marshes and Stonehenge to Caesar’s stunned notebooks."
+  },
+  "ks2_victorian_britain": {
+    "tone": "ks2",
+    "eraSceneSetter": "All aboard for steam, soot, courage, and invention! Ride a roaring locomotive beside twenty-three-year-old Queen Victoria, climb down a dark Yorkshire pit with eight-year-old Sarah Gooder, follow Oliver Twist’s spoon, freeze at school inspection day, marvel under the Crystal Palace’s glass roof, and bounce to the beat of a seaside train.",
+    "coverHighlights": [
+      "Doctors beg Queen Victoria not to ride a 40 mph steam train—she goes anyway!",
+      "Eight-year-old Sarah Gooder’s own brave words from a pitch-black coal pit",
+      "Inside a glass palace built right over giant Hyde Park elm trees in 1851",
+      "Hear the clatter of iron railway wheels in a classic 1885 children’s poem"
+    ],
+    "stories": [
+      {
+        "teaser": "Terrified doctors warn steam trains move too fast for human lungs—so young Queen Victoria climbs right onto the train!",
+        "printCredit": "Great Western Railway Records · 13 June 1842",
+        "sceneLead": "At noon on Slough platform, twenty-three-year-old Queen Victoria trusted Brunel’s roaring locomotive and changed British travel forever.",
+        "sparkSummary": "Queen Victoria’s safe 25-minute steam ride with Isambard Kingdom Brunel melted public fear and sparked a railway boom.",
+        "coverQuote": "“I am quite **charmed with it**, and free from dust and crowd and heat!”",
+        "coverSpeaker": "Queen Victoria · Train, 1842"
+      },
+      {
+        "teaser": "Twelve hours in pitch darkness at age eight: read a Yorkshire girl’s own words to a stunned government inspector.",
+        "printCredit": "Sarah Gooder · Mines Commission (1842)",
+        "sceneLead": "Going underground before dawn and emerging at dusk, tiny trapper Sarah Gooder opened air doors alone in cold silence.",
+        "sparkSummary": "Sarah’s honest testimony helped shame Parliament into passing the 1842 Mines Act banning women and under-tens underground.",
+        "coverQuote": "“I am a trapper in Gauber Pit, and I am **eight years old**—I trap without a light.”",
+        "coverSpeaker": "Sarah Gooder · 1842 Report"
+      },
+      {
+        "teaser": "Polished spoons and hollow cheeks—Charles Dickens turns his own harsh childhood into a novel that shakes Britain.",
+        "printCredit": "Charles Dickens · Oliver Twist (1838)",
+        "sceneLead": "Having pasted factory labels at age twelve, Dickens wrote Oliver Twist to expose how cruel 1834 workhouses starved orphan boys.",
+        "sparkSummary": "Contrasting the fat master with starving Oliver exposed workhouse hypocrisy and stirred Victorian anger at poverty laws.",
+        "coverQuote": "“The boys polished their gruel bowls with spoons until they shone—**Oliver wanted more!**”",
+        "coverSpeaker": "Charles Dickens · 1838"
+      },
+      {
+        "teaser": "Sixty pairs of boots freeze on Inspection Day—and School Inspector Matthew Arnold hates what he sees!",
+        "printCredit": "Board School & HMI Reports · 1880",
+        "sceneLead": "Under ‘Payment by Results’, terrified teachers drilled silent rows on Welsh slates—while Arnold begged for stories and poetry.",
+        "sparkSummary": "High windows and slates kept drill strict under ‘Payment by Results’, yet Inspector Arnold pushed for richer reading.",
+        "coverQuote": "“**Make the children understand** what they read!” barked Matthew Arnold across silent rows.",
+        "coverSpeaker": "Inspector Arnold · 1880"
+      },
+      {
+        "teaser": "Five football pitches long and built straight over live elm trees—read Queen Victoria’s diary on Crystal Palace opening day.",
+        "printCredit": "Queen Victoria · Royal Journal (1 May 1851)",
+        "sceneLead": "On 1 May 1851, 100,000 inventions glittered beneath Joseph Paxton’s iron-and-glass roof in Hyde Park.",
+        "sparkSummary": "Victoria cheered Prince Albert and Paxton’s Great Exhibition, whose profits built South Kensington’s free public museums.",
+        "coverQuote": "“This day is one of the greatest and **most glorious** days of our lives!”",
+        "coverSpeaker": "Queen Victoria · 1 May 1851"
+      },
+      {
+        "teaser": "Grab a tin bucket and press your nose to the carriage glass—can you hear steam wheels racing in this 1885 poem?",
+        "printCredit": "Robert Louis Stevenson · 1885 Verse",
+        "sceneLead": "Once Bank Holidays and cheap excursion tickets arrived, millions of Victorian families raced out to sunny seaside piers.",
+        "sparkSummary": "Stevenson’s bouncing rhythm captures steam-train speed as new Bank Holidays gave working families seaside day-trips.",
+        "coverQuote": "“**Faster than fairies**, faster than witches, charging along like troops in a battle!”",
+        "coverSpeaker": "R. L. Stevenson · 1885"
+      }
+    ],
+    "coverStyle": "museum_gold",
+    "coverFocalPos": "50% 36%",
+    "coverPullQuote": "“I am quite charmed with it, and free from dust and crowd and heat!”",
+    "coverPullAttribution": "Queen Victoria’s Journal · First Railway Trip, 1842",
+    "coverHook": "Step aboard Queen Victoria’s first steam train, peer down dark coal pits, and enter Crystal Palace."
+  },
+  "ks2_ww2": {
+    "tone": "ks2",
+    "eraSceneSetter": "Gather quietly by a wooden 1939 wireless as Britain’s Prime Minister breaks the news everyone dreaded—then step through six extraordinary years of courage on the Home Front. Walk onto smoky platforms with tie-on evacuee labels, feel the heartbreak of Kindertransport farewells, hear live voices from Blitz rooftops, laugh at Potato Pete, peek inside midnight Hut 8 at Bletchley Park, cheer on Whitehall’s VE Day balcony, and watch 300 young survivors reach Windermere’s peaceful shores.",
+    "coverHighlights": [
+      "A million children board evacuation trains wearing cardboard luggage tags",
+      "A 29-year-old Londoner cancels his ski trip to rescue 669 children",
+      "Midnight in Hut 8: Alan Turing and the Wrens race Enigma’s ticking clock",
+      "Three hundred young survivors step off converted bombers into Lake Windermere"
+    ],
+    "stories": [
+      {
+        "teaser": "At 11:15 on a Sunday morning, families lean toward wooden wireless sets to hear war declared live.",
+        "printCredit": "Neville Chamberlain · BBC Wireless (3 Sept 1939)",
+        "sceneLead": "After Adolf Hitler ignored Britain’s 11:00 a.m. deadline to leave Poland, Neville Chamberlain spoke from 10 Downing Street.",
+        "sparkSummary": "Britain declared war when Hitler ignored the 11 a.m. Poland withdrawal deadline.",
+        "coverQuote": "“No such promise has come, and this country is **now at war** with Germany.”",
+        "coverSpeaker": "Neville Chamberlain · 3 Sept 1939",
+        "coverPick": true
+      },
+      {
+        "teaser": "Before war is even declared, 1.5 million children queue on platforms wearing tie-on cardboard labels.",
+        "printCredit": "Operation Pied Piper Records · Sept 1939",
+        "sceneLead": "Clutching gas-mask boxes and suitcases, city schoolchildren boarded steam trains toward unknown country villages.",
+        "sparkSummary": "Operation Pied Piper evacuated 1.5 million people to country towns before bombing.",
+        "coverQuote": "“Pack nothing that melts easily—every child wears a **cardboard tag** to the station.”",
+        "coverSpeaker": "Operation Pied Piper · Sept 1939",
+        "coverPick": true
+      },
+      {
+        "teaser": "‘Invisible walls’ lock neighbours out of parks and schools—a German mother writes down how life changed.",
+        "printCredit": "Marta Appel · Eyewitness Memoir (1940)",
+        "sceneLead": "Escaping Nazi Germany just in time, Marta Appel recorded how step-by-step laws shut Jewish families out of town life.",
+        "sparkSummary": "Unfair Nazi boycotts and laws slowly cut Jewish families off from friends and schools.",
+        "coverQuote": "“Before 1933, Dortmund was our happy home—then neighbours dared not greet us.”",
+        "coverSpeaker": "Marta Appel · Memoir"
+      },
+      {
+        "teaser": "Eleven days after the Night of Broken Glass, parents stay behind so 10,000 children can board Kindertransport trains.",
+        "printCredit": "Sir Samuel Hoare & Vera Gissing · Nov 1938",
+        "sceneLead": "Ten-year-old Vera Löwyová packed photos and a diary in Prague as Parliament opened British doors to lone child refugees.",
+        "sparkSummary": "Kindertransport trains saved nearly 10,000 unaccompanied children via £50 sponsors.",
+        "coverQuote": "“We shall find many homes ready to welcome these children—I shall put nothing in their way.”",
+        "coverSpeaker": "Parliament Debate · Nov 1938"
+      },
+      {
+        "teaser": "Cancelling a Swiss ski trip, a 29-year-old Londoner pulls eight rescue trains out of Prague—and hides a scrapbook for fifty years.",
+        "printCredit": "Nicholas Winton & Prague Volunteers · 1939",
+        "sceneLead": "Working from a Prague hotel table with Doreen Warriner and Trevor Chadwick, Winton found foster homes for 669 children.",
+        "sparkSummary": "Winton and volunteers saved 669 children on eight trains before war shut borders.",
+        "coverQuote": "“Hundreds of mothers and fathers queue in the snow to list their children’s names.”",
+        "coverSpeaker": "Nicholas Winton · Prague, 1938",
+        "coverPick": true
+      },
+      {
+        "teaser": "Standing on a London rooftop in a tin helmet, a radio reporter holds his microphone up to anti-aircraft guns.",
+        "printCredit": "Edward R. Murrow · CBS London (Sept 1940)",
+        "sceneLead": "While blackout curtains hid city streets and families slept on Tube platforms, Murrow broadcast Blitz courage live.",
+        "sparkSummary": "Blackouts, Anderson shelters, and chalked shop humour kept Londoners defiant in the Blitz.",
+        "coverQuote": "“This is London. Searchlights sweep the dark sky, and big guns bark sharply in the parks.”",
+        "coverSpeaker": "Edward R. Murrow · The Blitz",
+        "coverPick": true
+      },
+      {
+        "teaser": "When U-boats hunt food ships, Britain’s Food Ministry invents a cheeky potato rhyme to keep families fed!",
+        "printCredit": "Ministry of Food Rhyme · 1941",
+        "sceneLead": "Coupon Ration Books gave dukes and dockers equal weekly shares—while cheerful posters urged families to dig up gardens.",
+        "sparkSummary": "Ration coupons shared scarce food fairly while Potato Pete pushed home-grown veg.",
+        "coverQuote": "“Enjoy potatoes every way—remembering spuds don’t come in ships!”",
+        "coverSpeaker": "Potato Pete Rhyme · 1941"
+      },
+      {
+        "teaser": "Muddy boots before dawn and solo Spitfire flights—seven million British women keep farms and factories running.",
+        "printCredit": "Women’s Land Army & ATA Records · 1941–1945",
+        "sceneLead": "From December 1941 conscription to ferrying fighter planes, British women mastered vital jobs once closed to them.",
+        "sparkSummary": "Over seven million women powered farms, munitions, and Spitfire ferries in war.",
+        "coverQuote": "“Women pilots climbed alone into new Spitfires using only paper maps.”",
+        "coverSpeaker": "Land Girls & ATA · 1942"
+      },
+      {
+        "teaser": "At midnight sharp, German Enigma wheels click—and codebreakers inside wooden Hut 8 race the clock.",
+        "printCredit": "Bletchley Park Hut 8 Records · 1941–1945",
+        "sceneLead": "Behind Official Secrets oaths, Alan Turing, Wrens, and Bombe machines broke ciphers in silence for thirty years.",
+        "sparkSummary": "Turing and Bletchley’s women codebreakers cracked daily Enigma ciphers in secrecy.",
+        "coverQuote": "“All night our work was held up for lack of staff.” / “**ACTION THIS DAY!**”",
+        "coverSpeaker": "Turing & Churchill · Hut 8",
+        "coverPick": true
+      },
+      {
+        "teaser": "Red, white, and blue bunting fills Whitehall as Winston Churchill steps out onto a balcony to cheer VE Day.",
+        "printCredit": "Winston Churchill · VE Day Broadcast (8 May 1945)",
+        "sceneLead": "At three o’clock on 8 May 1945, crowds roared across London—even while reminding families war continued in the Far East.",
+        "sparkSummary": "Churchill thanked citizens on VE Day while noting fighting remained in the Far East.",
+        "coverQuote": "“God bless you all! This is your victory—in all our long history, no greater day!”",
+        "coverSpeaker": "Winston Churchill · VE Day 1945",
+        "coverPick": true
+      },
+      {
+        "teaser": "Ten RAF bombers fly a mission of mercy—bringing 300 orphaned child survivors to unlocked doors beside Lake Windermere.",
+        "printCredit": "Windermere Children Testimonies · Aug 1945",
+        "sceneLead": "Stepping out onto Carlisle airfield into baskets of fresh white bread, young survivors found sanctuary and lifelong friendship.",
+        "sparkSummary": "Warm care, white bread, and unlocked doors helped 300 orphans heal by Windermere.",
+        "coverQuote": "“After years of hunger, boys hid spare **white bread** under pillows until they saw it never ran out.”",
+        "coverSpeaker": "Windermere Children · 1945",
+        "coverPick": true
+      }
+    ],
+    "coverStyle": "dispatch_cobalt",
+    "coverFocalPos": "50% 25%",
+    "coverHighlightPages": [
+      4,
+      7,
+      11,
+      13
+    ],
+    "coverPullQuote": "“We shall find many homes ready to welcome these children. I shall put nothing in their way.”",
+    "coverPullAttribution": "Parliament Debate on Child Refugees · November 1938",
+    "coverHook": "Gather by a 1939 wireless and follow six extraordinary years of courage on the Home Front."
+  },
+  "medieval_england": {
+    "tone": "ks3",
+    "eraSceneSetter": "Step onto the steep mud of Senlac Hill as Duke William pushes back his helmet—then follow England’s sharpest turning points through four centuries. Count every ox in Domesday, block a knight’s sword in Canterbury Cathedral, watch a trapped king seal Magna Carta, and hear rebel verse echo across Blackheath.",
+    "coverHighlights": [
+      "Rumour spreads ‘The Duke is dead!’—and William lifts his iron helmet",
+      "Royal clerks count every manor, watermill, and pig across conquered England",
+      "A visiting Cambridge clerk throws up his own arm in Canterbury Cathedral",
+      "A two-line rebel rhyme ignites the June 1381 Peasants’ Revolt"
+    ],
+    "stories": [
+      {
+        "teaser": "Shouts of ‘The Duke is dead!’ trigger panic—until William lifts his iron helmet and turns retreat into a trap.",
+        "printCredit": "Bayeux Tapestry & William of Poitiers · Oct 1066",
+        "sceneLead": "Bounced off Harold’s locked Saxon shield-wall all morning, Norman horsemen used a desperate panic to spark a deadly feigned retreat.",
+        "sparkSummary": "Showing his bare face steadied Norman knights, who then faked retreats twice to shatter Harold’s shield-wall.",
+        "coverQuote": "“The Duke is dead!” Tearing off his iron helmet, William roared: “**Look at me well!**”",
+        "coverSpeaker": "Hastings · 14 Oct 1066"
+      },
+      {
+        "teaser": "Not one ox, cow, or pig is missed as William’s clerks ride into every shire to weigh his conquered kingdom.",
+        "printCredit": "Anglo-Saxon Chronicle & Domesday Book · 1085–1086",
+        "sceneLead": "Sixteen years after the brutal Harrying of the North, King William sent commissioners under oath to measure every English manor.",
+        "sparkSummary": "Domesday recorded all wealth for tax and defence—while exposing empty wastelands left by the 1069–70 Harrying.",
+        "coverQuote": "“Not one ox, nor one cow, **nor one pig** was left uncounted across the realm!”",
+        "coverSpeaker": "Domesday Survey · 1086"
+      },
+      {
+        "teaser": "As four armed knights burst into twilight prayers, a visiting Cambridge clerk throws up his arm to shield Becket.",
+        "printCredit": "Edward Grim · Canterbury Eyewitness (c. 1172)",
+        "sceneLead": "Refusing to bar the heavy cathedral doors, Archbishop Thomas Becket faced King Henry II’s furious household knights unarmed.",
+        "sparkSummary": "Grim risked his arm inside sacred sanctuary, turning Becket’s murder into a shockwave that forced Henry II to do penance.",
+        "coverQuote": "Archbishop Becket refused to bolt Canterbury Cathedral’s oak doors in **falling twilight**.",
+        "coverSpeaker": "Edward Grim · 1170"
+      },
+      {
+        "teaser": "Deserted by knights and shut out of London, King John hides his rage behind a tight smile in wet Runnymede meadow.",
+        "printCredit": "Runnymede & Magna Carta Chronicles · June 1215",
+        "sceneLead": "Pushed into a corner after losing Normandy and levying eleven heavy taxes, John pressed the Great Seal into beeswax beside the Thames.",
+        "sparkSummary": "Though Clause 39 excluded serfs and John tried to cancel it, Magna Carta established that even the king stood under the law.",
+        "coverQuote": "Silk tents fluttered across wet Runnymede meadow as rebel lords handed John **Magna Carta**.",
+        "coverSpeaker": "Runnymede · June 1215"
+      },
+      {
+        "teaser": "Chaucer praises the honest ploughman—before radical priest John Ball turns a two-line garden rhyme into dynamite.",
+        "printCredit": "John Ball (1381) & Geoffrey Chaucer (c. 1387)",
+        "sceneLead": "When lords froze post-plague wages and demanded three Poll Taxes, ‘When Adam delved and Eve span’ rang out at Blackheath.",
+        "sparkSummary": "Ball’s rhyme attacked unfair serfdom as rebels burned manor rolls holding the written proof of their unfree status.",
+        "coverQuote": "“**When Adam delved** and Eve span, Who was then the gentleman?”",
+        "coverSpeaker": "John Ball · Revolt, 1381"
+      }
+    ],
+    "coverStyle": "poster_crimson",
+    "coverFocalPos": "50% 28%",
+    "coverPullQuote": "“Not one ox, nor one cow, nor one pig was left uncounted!”",
+    "coverPullAttribution": "The Anglo-Saxon Chronicle on Domesday · 1086",
+    "coverHook": "Senlac Hill shield-walls, Domesday scribes counting every pig, Runnymede silk, and the 1381 revolt."
+  },
+  "post_war_britain": {
+    "tone": "ks3",
+    "eraSceneSetter": "Smuggle tiny pencils inside hollow boot heels in Holloway Prison, walk into a ward the midnight doctor’s bills vanish forever, hear calypso float off the Windrush gangplank, watch a phone call expose a Bristol bus ban, march through Easter sleet toward Aldermaston, and hear Jayaben Desai roar outside Grunwick’s iron gates.",
+    "coverHighlights": [
+      "Suffragettes hide pencil stubs inside hollowed boots at Holloway Prison",
+      "At midnight on 5 July 1948, the hospital bill book vanishes forever",
+      "Trinidadian poet Lord Kitchener sings off the HMT Empire Windrush deck",
+      "A 1963 phone call traps a bus company enforcing a secret colour bar"
+    ],
+    "stories": [
+      {
+        "teaser": "Weakened by hunger strikes and smuggling pencils in boot heels, Emmeline Pankhurst explains why polite patience failed.",
+        "printCredit": "Emmeline Pankhurst · Hartford Speech (1913)",
+        "sceneLead": "On temporary release under the 1913 Cat and Mouse Act, the WSPU founder defended militant deeds to shocked audiences.",
+        "sparkSummary": "Pankhurst argued voteless women couldn’t vote out MPs, using protest tactics despite risking public backlash.",
+        "coverQuote": "“We know which hungry baby is attended to first—that is the **whole history** of politics!”",
+        "coverSpeaker": "Emmeline Pankhurst · 1913"
+      },
+      {
+        "teaser": "At midnight on 5 July 1948, hospital bill books disappear—and thirteen-year-old Sylvia Diggory shakes Nye Bevan’s hand.",
+        "printCredit": "Park Hospital Davyhulme & NHS Records · 1948",
+        "sceneLead": "Inspired by Beveridge’s 1942 report, former coalminer Aneurin Bevan lifted money fear from every British sickbed.",
+        "sparkSummary": "Becoming the NHS’s first patient, Sylvia marked free universal healthcare replacing cash fees and guesswork glasses.",
+        "coverQuote": "At midnight on 5 July 1948, hospital **bill books vanished** as Sylvia shook Bevan’s hand.",
+        "coverSpeaker": "Davyhulme Hospital · 1948"
+      },
+      {
+        "teaser": "Smiling beneath a felt hat on the Windrush gangplank, a calypso poet sings straight into newsreel history.",
+        "printCredit": "Lord Kitchener & Sam King MBE · June 1948",
+        "sceneLead": "Answering Britain’s post-war call as full British citizens, Windrush passengers met shock ‘No Blacks’ signs—and built thriving communities.",
+        "sparkSummary": "Despite housing prejudice, Windrush citizens like Sam King built pardner clubs, staffed the NHS, and launched Carnival.",
+        "coverQuote": "“**London is the place for me!**” sang Lord Kitchener straight off the Windrush gangplank.",
+        "coverSpeaker": "Lord Kitchener · June 1948"
+      },
+      {
+        "teaser": "Booked by phone in a crisp English voice, an eighteen-year-old’s sixty-second interview exposes a city’s hidden bus ban.",
+        "printCredit": "Paul Stephenson, Guy Bailey & Roy Hackett · 1963",
+        "sceneLead": "When Bristol’s bus company barred Black drivers, a clever phone test and sixty-day boycott reshaped British equality law.",
+        "sparkSummary": "Exposing the colour bar through peaceful boycott helped drive Britain’s 1965 and 1968 Race Relations Acts.",
+        "coverQuote": "“**Your two o’clock appointment** is here—and he’s coloured!” A phone call exposed the ban.",
+        "coverSpeaker": "Bristol Bus Boycott · 1963"
+      },
+      {
+        "teaser": "Hidden cabinet files warn ten bombs would kill twelve million—so an eighty-five-year-old philosopher marches in Easter sleet.",
+        "printCredit": "Bertrand Russell & Aldermaston Accounts · 1958",
+        "sceneLead": "While officials stayed silent on the 1955 Strath Report, CND launched the rainy Aldermaston march beneath Gerald Holtom’s peace sign.",
+        "sparkSummary": "Marching against secret nuclear risk, Russell and CND created a lasting symbol carried onward to Greenham Common.",
+        "coverQuote": "“We meet for the **continued survival** of the human race,” warned Bertrand Russell in sleet.",
+        "coverSpeaker": "Central Hall & Aldermaston · 1958"
+      },
+      {
+        "teaser": "During an August 1976 heatwave in Willesden, Jayaben Desai stares down factory bosses: ‘We are those lions, Mr Manager!’",
+        "printCredit": "Jayaben Desai & Equality Records · 1967–1995",
+        "sceneLead": "From Dagenham sewing rooms and Grunwick’s ‘Strikers in Saris’ to 1993 wheelchair bus blockades, ordinary Britons reshaped the law.",
+        "sparkSummary": "Women strikers, postal workers, and disabled activists proved sustained solidarity forced Parliament to pass real equality laws.",
+        "coverQuote": "“Some are monkeys dancing on fingertips, others are **lions**—we are those lions, Mr Manager!”",
+        "coverSpeaker": "Jayaben Desai · Grunwick, 1976"
+      }
+    ],
+    "coverStyle": "dispatch_cobalt",
+    "coverFocalPos": "50% 22%",
+    "coverPullQuote": "“Some are monkeys who dance on your fingertips, others are lions—we are those lions, Mr Manager!”",
+    "coverPullAttribution": "Jayaben Desai · Grunwick Gate, August 1976",
+    "coverHook": "Hollowed Holloway boot heels, the NHS midnight, Windrush calypso, Bristol buses, and Grunwick gates."
+  },
+  "second_british_empire": {
+    "tone": "ks3",
+    "eraSceneSetter": "Inside Portsmouth Dockyard, forty-four steam machines carve pulley blocks for Nelson’s fleet—powering an industrial empire stretching from Bengal to the Congo. Follow Clive’s Bengal scroll, the 1857 Indian Uprising, Kipling’s clash with an angry London MP, and a young clerk decoding Antwerp shipping manifests.",
+    "coverHighlights": [
+      "Steam block mills in Portsmouth power a new kind of global sea empire",
+      "Indian handloom cities collapse as one-way tariffs flood markets with cloth",
+      "An angry London MP answers Rudyard Kipling’s imperial poem stanza by stanza",
+      "A 24-year-old shipping clerk notices ships returning to Africa empty of pay"
+    ],
+    "stories": [
+      {
+        "teaser": "From steam machines in Portsmouth Dockyard to the Suez shortcut, watch iron and maps redraw Victorian power.",
+        "printCredit": "Portsmouth, Suez & Berlin Accounts · 1776–1884",
+        "sceneLead": "Factory steel, rifled ironclads like HMS Warrior, and the Suez Canal turned Britain from coastal forts into a global empire.",
+        "sparkSummary": "Steam warships and the Suez Canal secured global trade routes, culminating in Europe’s 1884 carving of African borders.",
+        "coverQuote": "Forty-four steam machines in Portsmouth carved **130,000 pulley blocks** a year for Nelson’s ships.",
+        "coverSpeaker": "Marc Brunel · Portsmouth, 1805"
+      },
+      {
+        "teaser": "One rolled parchment in 1765 gives a London company Bengal’s taxes—seventy years later, India’s weavers lie ruined.",
+        "printCredit": "Robert Clive (1765) & Lord William Bentinck (1834)",
+        "sceneLead": "Two stark British records separated by seventy years trace how Company taxation and one-way tariffs broke Dacca’s fine weavers.",
+        "sparkSummary": "Bengal’s taxes funded British troops and exports while cheap Lancashire steam cloth and one-way tariffs ruined Indian weavers.",
+        "coverQuote": "“The **misery hardly finds** a parallel—the bones of cotton-weavers bleach the plains.”",
+        "coverSpeaker": "Bengal Diwani & Report · 1834"
+      },
+      {
+        "teaser": "Greased rifle cartridges spark rebellion across northern India—forcing Queen Victoria to scrap Company rule altogether.",
+        "printCredit": "Azamgarh Proclamation (1857) & Royal Decree (1858)",
+        "sceneLead": "Read rebel leaders’ 1857 call for Hindu-Muslim unity beside Queen Victoria’s 1858 pledge after Britain crushed the uprising.",
+        "sparkSummary": "Deep tax and religious grievances united 1857 rebels, prompting Crown Raj rule and promises of religious non-interference.",
+        "coverQuote": "“Both Hindus and Muslims are being ruined—**rise up together!**” warned 1857 rebels.",
+        "coverSpeaker": "Azamgarh Proclamation · 1857"
+      },
+      {
+        "teaser": "Days after Kipling calls empire a noble duty, a radical MP publishes a savage parody exposing machine guns for profit.",
+        "printCredit": "Rudyard Kipling & Henry Labouchère · Feb 1899",
+        "sceneLead": "In February 1899, London magazines became a battlefield over whether Victorian empire brought mercy or violent exploitation.",
+        "sparkSummary": "Labouchère flipped Kipling’s poem to show Maxim gunfire and colonial profits came straight from colonised peoples’ loss.",
+        "coverQuote": "“**Take up the White Man’s burden**” met Labouchère’s sting: “Pile on the brown man’s!”",
+        "coverSpeaker": "Kipling vs Labouchère · 1899"
+      },
+      {
+        "teaser": "Checking dull dock lists in Antwerp, a young clerk sees rubber pouring in—and only rifles, chains, and bullets going out.",
+        "printCredit": "E. D. Morel & Dadabhai Naoroji · 1851–1904",
+        "sceneLead": "While London cheered exhibitions, shipping clerk E. D. Morel and Indian MP Dadabhai Naoroji used tax ledgers to expose forced wealth extraction.",
+        "sparkSummary": "Official manifests and Indian tax figures proved imperial wealth depended on forced rubber labour and draining local taxes.",
+        "coverQuote": "“I had stumbled upon a **secret society**—ships returned with rubber, paying zero wages.”",
+        "coverSpeaker": "E. D. Morel · Antwerp Docks"
+      }
+    ],
+    "coverStyle": "poster_crimson",
+    "coverFocalPos": "50% 38%",
+    "coverPullQuote": "“I had stumbled upon a secret society of looters—ships left Antwerp full of bullets and returned with rubber.”",
+    "coverPullAttribution": "Edmund Dene Morel · Antwerp Docks, 1890s",
+    "coverHook": "Portsmouth steam block-mills, Bengal scrolls, 1857 proclamations, and dockside Antwerp ledgers."
+  },
+  "the_shoah": {
+    "tone": "solemn",
+    "eraSceneSetter": "Before confronting Nazi persecution, these seven pages begin with life: 9.5 million Jewish people across Europe, captured in teenagers’ honest essays from Vilna in the 1930s. From a Dresden professor’s secret diary and milk cans buried beneath Warsaw’s ruins, to sworn trial evidence, ghetto resistance, quiet courage in Munich and Denmark, and the liberation of Bergen-Belsen, each testimony preserves real human names and voices that refuse to be forgotten.",
+    "coverHighlights": [
+      "Pre-war Jewish teenagers write honestly about school, sport, and hopes in Vilna",
+      "A Dresden professor’s secret diary smuggled to safety as rights vanish",
+      "Tin boxes and milk cans buried underground to preserve Warsaw Ghetto truth",
+      "One community across occupied Denmark ferries 7,200 neighbours to safety"
+    ],
+    "stories": [
+      {
+        "teaser": "Through teenagers’ essays gathered in 1930s Vilna, meet Europe’s 9.5 million Jews as diverse, everyday neighbours.",
+        "printCredit": "Lucy Dawidowicz & YIVO Teen Archives · 1932–1939",
+        "sceneLead": "From integrated Berliners and Yiddish-speaking Warsaw bookshops to Salonica dockworkers, European Jewish life was rich and varied.",
+        "sparkSummary": "YIVO essays preserve pre-war Jewish diversity across Europe before racial antisemitism falsely trapped identity in blood.",
+        "coverQuote": "A sixteen-year-old girl in Vilna rushed from Hebrew lessons to her cycling club, dreaming of university.",
+        "coverSpeaker": "YIVO Youth Notebooks · 1934"
+      },
+      {
+        "teaser": "Stripped of his university post overnight, a veteran professor risks arrest keeping a secret Dresden diary.",
+        "printCredit": "Victor Klemperer · Dresden Diaries (1935–1938)",
+        "sceneLead": "Supported by his wife Eva hiding the notebooks, Victor Klemperer recorded month-by-month decrees leading to the November Pogrom.",
+        "sparkSummary": "Klemperer’s diary traces how incremental Nazi laws isolated German Jews long before the open violence of November 1938.",
+        "coverQuote": "“One walks like a **ghost** inside one’s own city, while Eva risks everything to hide these loose pages.”",
+        "coverSpeaker": "Victor Klemperer’s Diary · Dresden"
+      },
+      {
+        "teaser": "Behind a ten-foot ghetto wall, sixty writers seal 35,000 pages of truth inside metal milk cans beneath a cellar.",
+        "printCredit": "Dr Emanuel Ringelblum & David Graber · 1940–1942",
+        "sceneLead": "Organised by historian Emanuel Ringelblum, the secret Oyneg Shabes archive preserved ghetto life so future generations would know.",
+        "sparkSummary": "Soup kitchens, hidden schools, and buried milk cans show spiritual resistance and determination to leave truthful witness.",
+        "coverQuote": "“What we were unable to cry and shriek out to the world, we **buried in the ground**.”",
+        "coverSpeaker": "David Graber, Oyneg Shabes · 1942"
+      },
+      {
+        "teaser": "A German railway engineer swears devastating eyewitness evidence at Nuremberg alongside a study of ordinary policemen.",
+        "printCredit": "Hermann Graebe (1945) & Christopher Browning (1992)",
+        "sceneLead": "Graebe’s 1942 affidavit preserves individual love and dignity at Dubno, while Browning asks why fewer than fifteen policemen stepped aside.",
+        "sparkSummary": "Graebe preserved victims’ humanity while Browning showed peer pressure and obedience drove ordinary men to commit mass murder.",
+        "coverQuote": "“During the fifteen minutes that I stood near the pit I heard no complaint or plea for mercy.”",
+        "coverSpeaker": "Hermann Graebe · Affidavit 2992-PS"
+      },
+      {
+        "teaser": "From inside a burning ghetto, twenty-three-year-old commander Mordechai Anielewicz smuggles out a final letter.",
+        "printCredit": "Mordechai Anielewicz · Warsaw Ghetto (23 April 1943)",
+        "sceneLead": "Armed with pistols and home-made bottles, 750 young fighters held off SS forces for nearly four weeks in April 1943.",
+        "sparkSummary": "Anielewicz’s last letter honours young fighters choosing dignity and armed self-defence rather than silent deportation.",
+        "coverQuote": "“The dream of my life has risen to become fact: self-defence in the ghetto will have been a reality.”",
+        "coverSpeaker": "Mordechai Anielewicz · April 1943"
+      },
+      {
+        "teaser": "In Munich students print secret leaflets by night, while across Denmark neighbours quietly ferry 7,200 people to Sweden.",
+        "printCredit": "White Rose Leaflets & Danish Rescue · 1943",
+        "sceneLead": "Amid widespread collaboration in occupied Europe, Sophie and Hans Scholl’s courage and Denmark’s rescue stand out starkly.",
+        "sparkSummary": "White Rose students broke silence inside Germany while Danish citizens united to save over nine in ten Jewish neighbours.",
+        "coverQuote": "“Leave this synagogue at once—warn every neighbour, and do not sleep in your own beds tonight.”",
+        "coverSpeaker": "Rabbi Marcus Melchior · Copenhagen"
+      },
+      {
+        "teaser": "A BBC reporter fights back tears recording the liberation of Bergen-Belsen—followed by Primo Levi’s warning on memory.",
+        "printCredit": "Richard Dimbleby (1945) & Primo Levi (1947)",
+        "sceneLead": "Facing silence and disbelief in London, Dimbleby insisted on plain truth—echoed by Auschwitz survivor Primo Levi after liberation.",
+        "sparkSummary": "Honest plain testimony from Dimbleby and Primo Levi guards against denial and reminds every generation not to look away.",
+        "coverQuote": "“It happened, therefore it can **happen again**: this is the core of what we have to say.”",
+        "coverSpeaker": "Primo Levi · Survivor Testimony"
+      }
+    ],
+    "coverStyle": "dispatch_cobalt",
+    "coverFocalPos": "50% 20%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      8
+    ],
+    "coverPullQuote": "“It happened, therefore it can happen again: this is the core of what we have to say.”",
+    "coverPullAttribution": "Primo Levi · Survivor Testimony",
+    "coverHook": "Before confronting Nazi persecution, these seven testimonies begin with life in 1930s Europe."
+  },
+  "us_civil_rights": {
+    "tone": "ks3",
+    "eraSceneSetter": "Step inside a Chicago railway station in September 1955 where one mother’s refusal to break a silence changes America forever. Across seven unforgettable testimonies, ballads, and true stories, stay up all night printing 35,000 boycott flyers, pull up four stools at a segregated Woolworth’s counter, hear a 1900 anthem thunder beside the Lincoln Memorial, watch a sharecropper silence television cameras, and follow the boycott spark all the way across the Atlantic to Bristol and the 1968 Olympic podium.",
+    "coverHighlights": [
+      "A grieving mother orders a padlocked pine coffin opened for the world to see",
+      "An English professor prints 35,000 flyers in a dark college basement",
+      "Four freshmen keep their Woolworth’s receipts before taking four stools",
+      "How Rosa Parks’s stand inspired a sixty-day bus boycott in Bristol"
+    ],
+    "stories": [
+      {
+        "teaser": "When Mississippi police padlock fourteen-year-old Emmett Till’s coffin, his mother insists: ‘Let the people see.’",
+        "printCredit": "Mamie Till-Mobley · Chicago Records (Sept 1955)",
+        "sceneLead": "Fifty thousand mourners filed past in silence and millions saw Jet magazine—making it impossible to look away from Jim Crow.",
+        "sparkSummary": "Mamie Till-Mobley’s open-casket stand forced America to confront lynching and inspired Rosa Parks three months later.",
+        "coverQuote": "“I want the world to see **what they did** to my baby—people have to see it with their own eyes.”",
+        "coverSpeaker": "Mamie Till-Mobley · 1955"
+      },
+      {
+        "teaser": "While Montgomery sleeps, a professor prints 35,000 boycott flyers—and two years later one teen faces bayonets alone.",
+        "printCredit": "Jo Ann Robinson & Elizabeth Eckford · 1955–1957",
+        "sceneLead": "Long before television cameras captured Little Rock Nine, Black women teachers built the underground network behind Montgomery.",
+        "sparkSummary": "Robinson’s overnight leaflets launched the bus boycott while Eckford’s lone walk prompted federal protection at Little Rock.",
+        "coverQuote": "While Montgomery slept, professor Jo Ann Robinson inked **35,000 boycott flyers** in a basement.",
+        "coverSpeaker": "Jo Ann Robinson · Dec 1955"
+      },
+      {
+        "teaser": "First four polite freshmen buy toothpaste and keep their receipts—then sit quietly at the ‘Whites Only’ counter.",
+        "printCredit": "Greensboro Four & Diane Nash · 1960–1961",
+        "sceneLead": "Impatient with slow court cases, college students sparked sit-ins across fifty-five cities and sent trained Freedom Riders into danger.",
+        "sparkSummary": "The Greensboro sit-in launched SNCC while Diane Nash refused to let mob violence halt the 1961 Freedom Rides.",
+        "coverQuote": "“**We don’t serve Negroes here.**” Four freshmen kept their Woolworth’s receipts and stayed seated.",
+        "coverSpeaker": "Greensboro Four · 1960"
+      },
+      {
+        "teaser": "Written in 1900 for Florida schoolchildren, one soaring anthem gives courage to jailed children in Birmingham.",
+        "printCredit": "James Weldon Johnson · 1900 / 1963",
+        "sceneLead": "Sixty-three years after Johnson penned ‘Lift Every Voice and Sing’, 250,000 marchers sang its promise beside the Lincoln Memorial.",
+        "sparkSummary": "Remembering past suffering without losing hope gave Birmingham’s children and Washington marchers lasting unity.",
+        "coverQuote": "“**Lift every voice** and sing, till earth and heaven ring with the harmonies of Liberty!”",
+        "coverSpeaker": "Lincoln Memorial · 1963"
+      },
+      {
+        "teaser": "Evicted and beaten simply for trying to register to vote, a sharecropper speaks live on TV—and asks America why.",
+        "printCredit": "Fannie Lou Hamer · Atlantic City (Aug 1964)",
+        "sceneLead": "With biased literacy tests locking Black citizens out of ballots, Fannie Lou Hamer’s voice shook viewers ahead of Selma.",
+        "sparkSummary": "Hamer’s raw testimony and the 1965 Selma marches exposed voter suppression and drove the landmark Voting Rights Act.",
+        "coverQuote": "“Is this America, the **land of the free**, where citizens face threats just to register?”",
+        "coverSpeaker": "Fannie Lou Hamer · 1964"
+      },
+      {
+        "teaser": "An 1899 poet asks why a caged bird still sings—seven decades later, campaigners fight unseen Northern barriers.",
+        "printCredit": "Paul Laurence Dunbar · Sympathy (1899 / 1968)",
+        "sceneLead": "Even after ‘Whites Only’ signs fell in the South, hidden cages of barred mortgages and bias sparked Northern protests.",
+        "sparkSummary": "Dunbar’s ‘caged bird’ echoed 1960s fights against de facto Northern housing bias, leading to the 1968 Fair Housing Act.",
+        "coverQuote": "In crowded Northern tenements, protesters echoed why the **caged bird** beats his wings.",
+        "coverSpeaker": "Paul Laurence Dunbar · 1899"
+      },
+      {
+        "teaser": "A sharp 1963 interview trap breaks Bristol’s hidden bus colour bar—on the exact day of Dr King’s Washington speech.",
+        "printCredit": "Guy Bailey, Roy Hackett & 1968 Podium · 1963–1968",
+        "sceneLead": "From Bristol’s sixty-day bus boycott to raised black-gloved fists in Mexico City, the freedom struggle echoed across the globe.",
+        "sparkSummary": "The 1963 Bristol Bus Boycott helped win UK Race Relations Acts while Smith, Carlos, and Norman united on the 1968 podium.",
+        "coverQuote": "From Bristol’s sixty-day bus boycott to Mexico City, two **black-gloved fists** stood silent.",
+        "coverSpeaker": "Bristol & Mexico · 1963–68"
+      }
+    ],
+    "coverStyle": "dispatch_cobalt",
+    "coverFocalPos": "50% 25%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      9
+    ],
+    "coverPullQuote": "“I want the world to see what they did to my baby. People have to see it with their own eyes.”",
+    "coverPullAttribution": "Mamie Till-Mobley · Chicago, September 1955",
+    "coverHook": "An opened Chicago coffin, 35,000 midnight flyers, Woolworth’s receipts, and a silent Olympic fist."
+  },
+  "water_and_sanitation": {
+    "tone": "ks3",
+    "eraSceneSetter": "Walk Rome’s pure mountain aqueducts alongside Commissioner Frontinus, dodge midnight muck on medieval lanes, spot red plague crosses on Drury Lane, drop white cards into the 1855 Thames, lock Soho’s Broad Street pump, and inspect 318 million bricks beneath Victorian London.",
+    "coverHighlights": [
+      "A proud Roman commissioner mocks Egypt’s ‘idle’ pyramids beside aqueducts",
+      "Why medieval gong-fermors only emptied London cesspits after midnight",
+      "Michael Faraday drops torn white cards into the sewage-choked Thames",
+      "How a brewery next door helped Dr John Snow solve Soho’s 1854 cholera"
+    ],
+    "stories": [
+      {
+        "teaser": "Walking miles of stone channels himself, Rome’s water boss boasts why working aqueducts beat Egypt’s pyramids.",
+        "printCredit": "Sextus Julius Frontinus · Rome (c. AD 97)",
+        "sceneLead": "Former governor of Britain Julius Frontinus took pride in gravity-fed spring water that kept fountains full and sewers flushed.",
+        "sparkSummary": "Rome’s nine gravity aqueducts supplied fresh drinking water and flushed the Cloaca Maxima sewer continuously.",
+        "coverQuote": "“Pure mountain water flows through **nine great aqueducts** day and night—compare idle pyramids!”",
+        "coverSpeaker": "Frontinus · Rome, c. AD 97"
+      },
+      {
+        "teaser": "Behind abbey walls monks turn clean water taps—while outside, London’s well-paid ‘gong-fermors’ haul waste by lantern.",
+        "printCredit": "London Letter-Books & Abbey Records · 14th Century",
+        "sceneLead": "Crowded medieval streets lacked Roman sewers, leaving rakers and night-soil collectors fighting ankle-deep filth under royal fines.",
+        "sparkSummary": "Medieval councils fought filth with fines and night-workers, yet crowding and miasma theories left plague threats unchecked.",
+        "coverQuote": "At midnight, London’s hooded **gong-fermors** hoisted sloshing buckets down candlelit alleys.",
+        "coverSpeaker": "London Records · 14th Century"
+      },
+      {
+        "teaser": "A foot-high red cross painted on Drury Lane—Samuel Pepys walks London’s silent, grass-grown plague streets.",
+        "printCredit": "Samuel Pepys · London Diary (Summer 1665)",
+        "sceneLead": "While two in three shops boarded shut, navy clerk Pepys chewed tobacco hoping to ward off the invisible ‘bad air’ of 1665.",
+        "sparkSummary": "Red-cross quarantine trapped healthy kin inside while smoke and tobacco tried to fight ‘bad air’ instead of hidden fleas.",
+        "coverQuote": "“On two or three doors I saw a bright **red cross**: ‘Lord have mercy upon us.’”",
+        "coverSpeaker": "Samuel Pepys · June 1665"
+      },
+      {
+        "teaser": "Michael Faraday drops white cards off a Thames pier—and watches them vanish in murky sewage under one inch.",
+        "printCredit": "Punch & Michael Faraday · The Times (1855–1858)",
+        "sceneLead": "Flushing toilets poured straight into the river where water firms still pumped drinks—until the 1858 Great Stink hit MPs’ noses.",
+        "sparkSummary": "Faraday’s test and Punch satire failed to move laissez-faire MPs until the scorching 1858 Great Stink forced Parliament to act.",
+        "coverQuote": "“**Filthy river**, filthy river, what art thou but one vast gutter from London to the Nore!”",
+        "coverSpeaker": "Punch & Faraday · 1855"
+      },
+      {
+        "teaser": "Why did zero workers die at a Soho brewery standing right beside a cholera-hit pump? Dr John Snow knocks on doors.",
+        "printCredit": "Dr John Snow · Soho Inquiry (1854–1855)",
+        "sceneLead": "While top doctors blamed foul air for killing 500 neighbours in ten days, one local doctor mapped every pump and baby nappy.",
+        "sparkSummary": "Brewery workers drinking beer and clean-well workhouse residents proved Broad Street’s pump spread water-borne cholera.",
+        "coverQuote": "Sixty-one deaths circled Soho’s pump—until John Snow convinced vestrymen to **remove its handle**.",
+        "coverSpeaker": "Dr John Snow · Soho, 1854"
+      },
+      {
+        "teaser": "Given eighteen days and three million pounds, Engineer Joseph Bazalgette buries 82 miles of brick tunnels under London.",
+        "printCredit": "Joseph Bazalgette & Board of Works · 1858–1875",
+        "sceneLead": "Testing every batch of Portland cement himself, Bazalgette caught sewage before it hit the Thames—and ended British cholera.",
+        "sparkSummary": "Bazalgette’s brick intercepting sewers, Germ Theory, and the 1867 vote made clean water compulsory across British towns.",
+        "coverQuote": "After the 1858 Great Stink choked Parliament, Bazalgette laid **82 miles** of brick interceptors.",
+        "coverSpeaker": "Joseph Bazalgette · 1858–75"
+      }
+    ],
+    "coverStyle": "atlas_teal",
+    "coverFocalPos": "50% 34%",
+    "coverPullQuote": "“Filthy river, filthy river, Foul from London to the Nore—What art thou but one vast gutter!”",
+    "coverPullAttribution": "River Thames Satire & Michael Faraday · 1855",
+    "coverHook": "Nine Roman stone aqueducts, medieval midnight gong-fermors, cholera pumps, and London’s sewers."
+  }
+}
