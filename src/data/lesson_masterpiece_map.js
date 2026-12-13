@@ -36,7 +36,14 @@ export const UNIT_SHORT_LABELS = {
   ocr_persian_empire: 'OCR Persian Empire',
   cme_new: 'Edexcel Conflict in Middle East',
   gcse_cold_war: 'Edexcel Cold War',
+  aqa_cold_war: 'AQA Cold War',
+  cold_war: 'KS3 Cold War',
+  aqa_conflict_ww1: 'AQA WWI',
+  aqa_power_people: 'AQA Power & People',
+  post_war_britain: 'KS3 Post-War Britain',
   age_of_revolutions: 'KS3 Revolutions & Suffrage',
+  ks2_ancient_egypt: 'KS2 Ancient Egypt',
+  ks2_romans: 'KS2 Romans in Britain',
 };
 
 export const LESSON_MASTERPIECE_MAP = {
@@ -141,12 +148,20 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'Gillray: The Cow-Pock',
       duration: '1:27',
     },
-    lesson_3_5: {
-      id: 'heath_monster_soup_1828',
-      kind: 'cartoon',
-      shortTitle: 'Monster Soup (1828)',
-      duration: '1:18',
-    },
+    lesson_3_5: [
+      {
+        id: 'heath_monster_soup_1828',
+        kind: 'cartoon',
+        shortTitle: 'Monster Soup (1828)',
+        duration: '1:18',
+      },
+      {
+        id: 'leech_father_thames_1858',
+        kind: 'cartoon',
+        shortTitle: 'Father Thames (1858)',
+        duration: '1:51',
+      },
+    ],
     lesson_5_3: {
       id: 'sargent_gassed',
       shortTitle: 'Gassed',
@@ -171,8 +186,20 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'Monster Soup (1828)',
       duration: '1:18',
     },
+    lesson_12: {
+      id: 'leech_father_thames_1858',
+      kind: 'cartoon',
+      shortTitle: 'Father Thames (1858)',
+      duration: '1:51',
+    },
   },
   water_and_sanitation: {
+    lesson_4: {
+      id: 'leech_father_thames_1858',
+      kind: 'cartoon',
+      shortTitle: 'Father Thames (1858)',
+      duration: '1:51',
+    },
     lesson_5: {
       id: 'heath_monster_soup_1828',
       kind: 'cartoon',
@@ -186,11 +213,19 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'The Air Pump',
       duration: '1:35',
     },
-    lesson_3: {
-      id: 'hogarth_gin_lane',
-      shortTitle: 'Gin Lane',
-      duration: '1:36',
-    },
+    lesson_3: [
+      {
+        id: 'hogarth_gin_lane',
+        shortTitle: 'Gin Lane',
+        duration: '1:36',
+      },
+      {
+        id: 'leech_father_thames_1858',
+        kind: 'cartoon',
+        shortTitle: 'Father Thames (1858)',
+        duration: '1:51',
+      },
+    ],
   },
   crime_punishment: {
     lesson_2_1: {
@@ -278,6 +313,54 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'Proclamation of 1871',
       duration: '1:51',
     },
+    lesson_4: {
+      id: 'raven_hill_boiling_point_1912',
+      kind: 'cartoon',
+      shortTitle: 'The Boiling Point',
+      duration: '1:33',
+    },
+    lesson_6: {
+      id: 'harding_threatening_situation_1914',
+      kind: 'cartoon',
+      shortTitle: 'A Threatening Situation',
+      duration: '1:31',
+    },
+  },
+  aqa_conflict_ww1: {
+    lesson_3: {
+      id: 'raven_hill_boiling_point_1912',
+      kind: 'cartoon',
+      shortTitle: 'The Boiling Point',
+      duration: '1:33',
+    },
+    lesson_4: {
+      id: 'harding_threatening_situation_1914',
+      kind: 'cartoon',
+      shortTitle: 'A Threatening Situation',
+      duration: '1:31',
+    },
+  },
+  aqa_power_people: {
+    lesson_11: {
+      id: 'gillray_anti_saccharrites_1792',
+      kind: 'cartoon',
+      shortTitle: 'Anti-Saccharrites (1792)',
+      duration: '1:35',
+    },
+    lesson_13: {
+      id: 'wallis_mills_suffragette_jiujitsu_1910',
+      kind: 'cartoon',
+      shortTitle: 'Suffragette Jiu-Jitsu',
+      duration: '1:32',
+    },
+  },
+  post_war_britain: {
+    lesson_1: {
+      id: 'wallis_mills_suffragette_jiujitsu_1910',
+      kind: 'cartoon',
+      shortTitle: 'Suffragette Jiu-Jitsu',
+      duration: '1:32',
+    },
   },
   aqa_germany: {
     lesson_1: {
@@ -363,6 +446,12 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'Declaration of 1776',
       duration: '1:52',
     },
+    lesson_6: {
+      id: 'gillray_anti_saccharrites_1792',
+      kind: 'cartoon',
+      shortTitle: 'Anti-Saccharrites (1792)',
+      duration: '1:35',
+    },
   },
   cme_new: {
     lesson_2: {
@@ -397,6 +486,12 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   gcse_cold_war: {
+    lesson_2: {
+      id: 'berryman_greek_aid_1947',
+      kind: 'cartoon',
+      shortTitle: 'Berryman: Greek Aid',
+      duration: '1:40',
+    },
     lesson_3: {
       id: 'parallel_cw_1948_berlin_blockade',
       kind: 'parallel_witness',
@@ -428,6 +523,22 @@ export const LESSON_MASTERPIECE_MAP = {
       duration: '2:25',
     },
   },
+  aqa_cold_war: {
+    lesson_3: {
+      id: 'berryman_greek_aid_1947',
+      kind: 'cartoon',
+      shortTitle: 'Berryman: Greek Aid',
+      duration: '1:40',
+    },
+  },
+  cold_war: {
+    lesson_3: {
+      id: 'berryman_greek_aid_1947',
+      kind: 'cartoon',
+      shortTitle: 'Berryman: Greek Aid',
+      duration: '1:40',
+    },
+  },
   age_of_revolutions: {
     l2_liberty_equality_or_terror: {
       id: 'david_death_of_marat',
@@ -443,6 +554,28 @@ export const LESSON_MASTERPIECE_MAP = {
       id: 'delacroix_liberty_leading_people',
       shortTitle: 'Liberty Leading the People',
       duration: '2:19',
+    },
+    l6_militancy_martyrdom_backlash: {
+      id: 'wallis_mills_suffragette_jiujitsu_1910',
+      kind: 'cartoon',
+      shortTitle: 'Suffragette Jiu-Jitsu',
+      duration: '1:32',
+    },
+  },
+  ks2_ancient_egypt: {
+    lesson_3: {
+      id: 'rosetta_stone_196bce',
+      kind: 'artefact',
+      shortTitle: 'The Rosetta Stone',
+      duration: '1:32',
+    },
+  },
+  ks2_romans: {
+    lesson_4: {
+      id: 'vindolanda_tablet_291',
+      kind: 'artefact',
+      shortTitle: 'Vindolanda Tablet 291',
+      duration: '1:28',
     },
   },
 };
@@ -645,6 +778,139 @@ export const MASTERPIECE_IMAGE_INDEX = {
     shortTitle: 'Kitchener Wants You',
     duration: '1:44',
     kind: 'painting',
+    ks2Safe: true,
+  },
+  gw1_l6_b4_chain_of_friendship_1914: {
+    id: 'harding_threatening_situation_1914',
+    shortTitle: 'A Threatening Situation',
+    duration: '1:31',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  unit_cover_chain_of_friendship_1914: {
+    id: 'harding_threatening_situation_1914',
+    shortTitle: 'A Threatening Situation',
+    duration: '1:31',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  gw1_l4_s3_punch_boiling_point_1912: {
+    id: 'raven_hill_boiling_point_1912',
+    shortTitle: 'The Boiling Point',
+    duration: '1:33',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  l03_src_b_punch_boiling_point_1912: {
+    id: 'raven_hill_boiling_point_1912',
+    shortTitle: 'The Boiling Point',
+    duration: '1:33',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  fbe_l6_b2_gillray_sugar_boycott_1792: {
+    id: 'gillray_anti_saccharrites_1792',
+    shortTitle: 'Anti-Saccharrites (1792)',
+    duration: '1:35',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  l11_s1_sugar_boycott_1792: {
+    id: 'gillray_anti_saccharrites_1792',
+    shortTitle: 'Anti-Saccharrites (1792)',
+    duration: '1:35',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  med_kt3_l5_s3_father_thames_punch_1858: {
+    id: 'leech_father_thames_1858',
+    shortTitle: 'Father Thames (1858)',
+    duration: '1:51',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  l12_b1_father_thames_1858: {
+    id: 'leech_father_thames_1858',
+    shortTitle: 'Father Thames (1858)',
+    duration: '1:51',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  ind_l3_s3_father_thames_punch_1858: {
+    id: 'leech_father_thames_1858',
+    shortTitle: 'Father Thames (1858)',
+    duration: '1:51',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  was_l4_s3_father_thames_punch_1858: {
+    id: 'leech_father_thames_1858',
+    shortTitle: 'Father Thames (1858)',
+    duration: '1:51',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  father_thames_punch_1858: {
+    id: 'leech_father_thames_1858',
+    shortTitle: 'Father Thames (1858)',
+    duration: '1:51',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  father_thames_1858: {
+    id: 'leech_father_thames_1858',
+    shortTitle: 'Father Thames (1858)',
+    duration: '1:51',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  suffragette_jiujitsu_punch_1910: {
+    id: 'wallis_mills_suffragette_jiujitsu_1910',
+    shortTitle: 'Suffragette Jiu-Jitsu',
+    duration: '1:32',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  l06_src_c_jiujitsu_punch_1910: {
+    id: 'wallis_mills_suffragette_jiujitsu_1910',
+    shortTitle: 'Suffragette Jiu-Jitsu',
+    duration: '1:32',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  l13_s1_suffragette_punch_1910: {
+    id: 'wallis_mills_suffragette_jiujitsu_1910',
+    shortTitle: 'Suffragette Jiu-Jitsu',
+    duration: '1:32',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  cw_l2_b2_truman_greek_turkish_aid_1947: {
+    id: 'berryman_greek_aid_1947',
+    shortTitle: 'Berryman: Greek Aid',
+    duration: '1:40',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  l03_s1_berryman_greek_aid_cartoon_1947: {
+    id: 'berryman_greek_aid_1947',
+    shortTitle: 'Berryman: Greek Aid',
+    duration: '1:40',
+    kind: 'cartoon',
+    ks2Safe: false,
+  },
+  rosetta_stone_three_scripts: {
+    id: 'rosetta_stone_196bce',
+    shortTitle: 'The Rosetta Stone',
+    duration: '1:32',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  vindolanda_birthday_tablet_291: {
+    id: 'vindolanda_tablet_291',
+    shortTitle: 'Vindolanda Tablet 291',
+    duration: '1:28',
+    kind: 'artefact',
     ks2Safe: true,
   },
 };

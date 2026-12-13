@@ -9430,6 +9430,1296 @@
           "subtitle": "Step back and imagine its final secret. Someone carefully unpinned those cheek-guards, tucked them inside, and lowered Oshere’s helmet down a wet well — perhaps hoping to return for it once Viking raiders sailed away."
         }
       ]
+    },
+    "cartoon_harding_threatening_situation_1914": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:31)",
+      "matchSourceIds": [
+        "cartoon_harding_threatening_situation_1914"
+      ],
+      "matchImageSubstrings": [],
+      "title": "A Threatening Situation (\"The Chain of Friendship\")",
+      "eyebrow": "Nelson Harding · Brooklyn Daily Eagle, July 1914",
+      "image": "/images/great_war/gw1_l6_b4_chain_of_friendship_1914.jpg",
+      "audio": "/audio/source_tours/cartoon_harding_threatening_situation_1914_v7.mp3",
+      "credit": "Nelson Harding, A Threatening Situation (\"The Chain of Friendship\"), Brooklyn Daily Eagle (July 1914). Brooklyn Public Library / Wikimedia Commons (Public Domain).",
+      "durationSec": 90.7,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Alliance Chain: Tap the tiny figure at the bottom-left who sets off the whole domino pile — or press Listen.",
+        "targetX": 17,
+        "targetY": 76,
+        "radius": 15,
+        "hitText": "Bullseye — tiny Serbia (spelt Servia here), collared by Austria-Hungary!",
+        "missText": "Follow the diagonal line all the way down to the smallest figure in the bottom-left corner..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why does every speech bubble across the entire cartoon stop mid-sentence with a dash (\"I’LL—\")? What does that visual trick reveal about how the Alliance System trapped Europe’s Great Powers in July 1914?",
+          "tip": "Notice how each giant threatens someone smaller ahead of him, completely blind to the rival gripping his own coat from behind."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "After Franz Ferdinand’s assassination in Sarajevo (28 June 1914), Germany issued Austria-Hungary a 'Blank Cheque' before Vienna declared war on Serbia on 28 July 1914.",
+            "Russia mobilised to back Serbia, prompting Germany to declare war on Russia and France and launch the Schlieffen Plan through neutral Belgium.",
+            "Britain was not bound to fight Russia’s war over Serbia — it entered on 4 August 1914 to defend Belgian neutrality under the 1839 Treaty of London."
+          ],
+          "task": "Write 3 sharp sentences explaining what Harding gets right about alliance escalation AND one real historical complication his chain leaves out."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the opening confrontation between Austria-Hungary and Serbia, and Pin 2 on Britain and France rushing in at the top right."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 17,
+          "y": 76,
+          "cue": "Tiny Serbia (\"SERVIA\")",
+          "prompt": "Why draw Serbia so small squared up against a towering Austro-Hungarian officer?"
+        },
+        {
+          "num": 2,
+          "x": 31,
+          "y": 52,
+          "cue": "Austria-Hungary grabs collar",
+          "prompt": "Why did Vienna blame Serbia after Archduke Franz Ferdinand’s assassination in Sarajevo?"
+        },
+        {
+          "num": 3,
+          "x": 47,
+          "y": 44,
+          "cue": "Russia in fur cap",
+          "prompt": "Why did Russia step forward to protect fellow Slavs in Serbia?"
+        },
+        {
+          "num": 4,
+          "x": 68,
+          "y": 34,
+          "cue": "Germany’s spiked helmet",
+          "prompt": "How did Germany’s Blank Cheque and the Dual Alliance pull Berlin straight into the clash?"
+        },
+        {
+          "num": 5,
+          "x": 89,
+          "y": 34,
+          "cue": "France & England’s bouncing hat",
+          "prompt": "Look at England’s flying top hat: did treaties really force Britain into war automatically over Serbia?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. The July Crisis, 1914",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 11.66,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "July 1914 — a single newspaper cartoon in Brooklyn turns five weeks of tangled diplomacy into one deadly playground scuffle."
+        },
+        {
+          "id": "b1",
+          "label": "1. Tiny Serbia & Austria",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 11.66,
+          "durSec": 17.99,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 22,
+          "originY": 64,
+          "subtitle": "Start down on the bottom left. Tiny Serbia — spelt Servia in 1914 — raises clenched fists while a towering Austro-Hungarian officer grabs his collar. If you touch me, I’ll — If you make a move, I’ll —"
+        },
+        {
+          "id": "b2",
+          "label": "2. Russia & Germany",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 29.65,
+          "durSec": 17.11,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Nobody ever finishes a sentence. Instantly, fur-capped Russia collars Austria to defend its smaller Slav ally. Behind him, a spiked-helmet Germany grabs Russia’s coat — threatening to strike if Austria is touched."
+        },
+        {
+          "id": "b3",
+          "label": "3. France & Bouncing England",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 46.76,
+          "durSec": 14.7,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 86,
+          "originY": 32,
+          "subtitle": "Now follow the chain up to the far-right hillside. France sprints in with fists flying, and stout John Bull — marked England — leaps so hard his top hat bounces clean off his head."
+        },
+        {
+          "id": "b4",
+          "label": "4. Blind to the Grip Behind",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 61.46,
+          "durSec": 11.81,
+          "isPullBack": false,
+          "scale": 2,
+          "originX": 52,
+          "originY": 36,
+          "subtitle": "Yet notice the sly twist in Nelson Harding’s drawing. Every leader threatens the rival ahead of him, completely blind to the bigger rival gripping his own back."
+        },
+        {
+          "id": "b5",
+          "label": "5. The Real Trigger",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 73.27,
+          "durSec": 17.42,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back across the full diagonal chain. Harding captures how alliances turned a Balkan spark into continental war — even if real treaties didn’t drag Britain in automatically until Germany invaded neutral Belgium."
+        }
+      ]
+    },
+    "cartoon_raven_hill_boiling_point_1912": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:33)",
+      "matchSourceIds": [
+        "cartoon_raven_hill_boiling_point_1912"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Boiling Point",
+      "eyebrow": "Leonard Raven-Hill · Punch, 2 October 1912",
+      "image": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
+      "audio": "/audio/source_tours/cartoon_raven_hill_boiling_point_1912_v7.mp3",
+      "credit": "Leonard Raven-Hill, The Boiling Point, Punch, or the London Charivari, Vol. 143, p. 275 (2 October 1912). Punch Magazine Archive (Public Domain).",
+      "durationSec": 92.5,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Pressure Gauge: Tap the white letters scratched across the bubbling cauldron — or press Listen.",
+        "targetX": 49,
+        "targetY": 66,
+        "radius": 16,
+        "hitText": "Direct hit — BALKAN TROUBLES! Drawn six days before the First Balkan War broke out.",
+        "missText": "Look across the belly of the giant black iron cooking pot right in the lower half..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Both Triple Alliance and Triple Entente rivals sit TOGETHER on this lid trying to hold it shut in 1912. Why could Europe’s Great Powers still contain the Balkan crises of 1912–13, yet fail completely in July 1914?",
+          "tip": "Compare Great Power cooperation at the 1912–13 London Conference with Austria-Hungary and Germany’s gamble in July 1914."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Published on 2 October 1912 — six days before Montenegro, Serbia, Bulgaria, and Greece attacked the weakening Ottoman Empire in the First Balkan War.",
+            "Serbia emerged from the 1912–13 Balkan Wars nearly doubled in size, alarming Austro-Hungarian leaders.",
+            "British and German diplomacy helped contain fighting locally in 1912–13, leaving Vienna determined not to back down a second time."
+          ],
+          "task": "Write 3 sharp sentences explaining what The Boiling Point reveals about Balkan nationalism AND why 1912–13 set up the 1914 explosion."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the escaping steam warning that the lid won’t hold, and Pin 2 on rival Great Powers cooperating on top."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 50,
+          "y": 7,
+          "cue": "2 October 1912 masthead",
+          "prompt": "Drawn six days before the First Balkan War erupted: what made October 1912 so urgent?"
+        },
+        {
+          "num": 2,
+          "x": 49,
+          "y": 66,
+          "cue": "BALKAN TROUBLES cauldron",
+          "prompt": "Why did diplomats call South-East Europe the 'Balkan Powder Keg' before 1914?"
+        },
+        {
+          "num": 3,
+          "x": 27,
+          "y": 52,
+          "cue": "Hissing white steam",
+          "prompt": "What nationalisms were boiling up inside crumbling Ottoman and Habsburg borders?"
+        },
+        {
+          "num": 4,
+          "x": 51,
+          "y": 31,
+          "cue": "Five Powers on one lid",
+          "prompt": "Spot Russia, Britain, Germany, France, and Austria-Hungary: why sit together in 1912?"
+        },
+        {
+          "num": 5,
+          "x": 63,
+          "y": 42,
+          "cue": "Austria-Hungary on rim",
+          "prompt": "Why did Vienna fear a stronger Serbia more than any other Great Power?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. London, 2 October 1912",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 12.59,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "London, 2 October 1912 — six days before war erupts across South-East Europe, Punch magazine pictures the whole continent sitting on a ticking pressure cooker."
+        },
+        {
+          "id": "b1",
+          "label": "1. The Bulging Cauldron",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 12.59,
+          "durSec": 15.7,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 49,
+          "originY": 66,
+          "subtitle": "Look straight at the white capital letters scratched across that bulging black iron pot: Balkan Troubles. Underneath, roaring flames lick upward as the Ottoman Empire loses its grip on South-East Europe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Five Powers on One Lid",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 28.29,
+          "durSec": 18.75,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "Now pan up to the lid. Five Great Powers cling nervously together to hold it down. Bearded Russia leans left, Britain sits behind, spiked-helmet Germany grips the middle, France balances behind him, and Austria-Hungary braces right."
+        },
+        {
+          "id": "b3",
+          "label": "3. Escaping Steam",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 47.04,
+          "durSec": 15.47,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 28,
+          "originY": 52,
+          "subtitle": "Look closely at the white steam already blasting out from beneath the tilted rim. Britain and Germany didn’t want a continental war in 1912 — they worked together at London peace talks to stop the lid blowing."
+        },
+        {
+          "id": "b4",
+          "label": "4. Serbia Doubles in Size",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 62.51,
+          "durSec": 13.68,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 62,
+          "originY": 44,
+          "subtitle": "Yet within months, Serbia doubled in size across the Balkans — terrifying Austria-Hungary’s rulers, who feared Slav nationalism would tear their own multi-ethnic empire apart."
+        },
+        {
+          "id": "b5",
+          "label": "5. Before the Explosion",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 76.19,
+          "durSec": 16.33,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back to the full page. Raven-Hill captured the paradox of 1912: Great Powers still cooperating to cap the boiling pot — less than two years before their alliances tore Europe wide open."
+        }
+      ]
+    },
+    "cartoon_gillray_anti_saccharrites_1792": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:35)",
+      "matchSourceIds": [
+        "cartoon_gillray_anti_saccharrites_1792"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Anti-Saccharrites, —or— John Bull and His Family Leaving Off the Use of Sugar",
+      "eyebrow": "James Gillray · Published by Hannah Humphrey, 27 March 1792",
+      "image": "/images/ks3_fbe/fbe_l6_b2_gillray_sugar_boycott_1792.jpg",
+      "audio": "/audio/source_tours/cartoon_gillray_anti_saccharrites_1792_v7.mp3",
+      "credit": "James Gillray, Anti-Saccharrites, —or— John Bull and His Family Leaving Off the Use of Sugar (27 March 1792), hand-coloured etching. British Museum, London, BM 1851,0901.592 (Public Domain).",
+      "durationSec": 95,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Royal Tea Test: Tap the hidden detail on the King’s coat proving who 'John Bull' really is — or press Listen.",
+        "targetX": 16,
+        "targetY": 52,
+        "radius": 15,
+        "hitText": "Sharp eyes — the royal Order of the Garter star! That’s King George III in disguise.",
+        "missText": "Look closely at the blue coat and red cuffs of the stout man drinking on the far left..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Gillray mocks sugar abstention as fake royal penny-pinching — yet why does a London satirist joking about unsweetened tea in March 1792 accidentally prove the abolitionist boycott was working?",
+          "tip": "A joke only sells prints on Old Bond Street if hundreds of thousands of shoppers are genuinely refusing slave-grown sugar."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "In 1791–92, abolitionists led by William Fox and women organisers persuaded roughly 300,000–400,000 British households to boycott West Indian slave-grown sugar.",
+            "George III and Queen Charlotte were notorious in the London press for royal stinginess ('Economy').",
+            "In April 1792, the House of Commons voted in favour of gradual abolition of the slave trade, though full abolition took until 1807."
+          ],
+          "task": "Write 3 sharp sentences explaining what Gillray satirises AND why historians still prize this print as evidence of mass anti-slavery consumer protest."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the royal couple pretending to love bitter unsweetened tea, and Pin 2 on the princesses’ faces exposing how hard people found giving up sugar."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 16,
+          "y": 52,
+          "cue": "Royal coat & Garter star",
+          "prompt": "Why nickname King George III 'John Bull' in the cartoon’s top title?"
+        },
+        {
+          "num": 2,
+          "x": 47,
+          "y": 43,
+          "cue": "Queen Charlotte’s speech",
+          "prompt": "Read her bubble: is she truly praising abolition or saving 'poor Papa' money?"
+        },
+        {
+          "num": 3,
+          "x": 78,
+          "y": 40,
+          "cue": "Five grimacing princesses",
+          "prompt": "Why do the daughters look miserable sipping bitter unsweetened tea?"
+        },
+        {
+          "num": 4,
+          "x": 50,
+          "y": 72,
+          "cue": "Sugarless tea table",
+          "prompt": "In 1792, why did boycotting sweet tea hit Caribbean plantation profits directly?"
+        },
+        {
+          "num": 5,
+          "x": 57,
+          "y": 97,
+          "cue": "March 1792 Bond Street imprint",
+          "prompt": "Published days before Parliament debated abolition: who bought satirical prints like this?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Bond Street, March 1792",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 17.23,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "London, 27 March 1792 — across Britain, three hundred thousand families are boycotting slave-grown sugar. Inside the palace, James Gillray turns high moral protest into savage royal comedy."
+        },
+        {
+          "id": "b1",
+          "label": "1. George III in Disguise",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 17.23,
+          "durSec": 14.76,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 22,
+          "originY": 42,
+          "subtitle": "Start on the left. The title calls him John Bull, yet that golden star on his blue coat gives the game away. It’s King George the Third himself, slurping sugarless tea and purring, Oh delicious, delicious!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Queen Charlotte’s Punchline",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 31.99,
+          "durSec": 16.52,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 49,
+          "originY": 28,
+          "subtitle": "Beside him grins Queen Charlotte, urging their daughters to taste tea without sugar. She claims it will spare enslaved workers — before blurting out her punchline: remember how much expense it will save your poor Papa!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Five Unconvinced Princesses",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 48.51,
+          "durSec": 14.32,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 79,
+          "originY": 40,
+          "subtitle": "Now pan right across the five royal princesses. Not one of them is fooled: cheeks puff out, eyes narrow in disgust, and mouths twist sourly over their lukewarm cups."
+        },
+        {
+          "id": "b4",
+          "label": "4. Bond Street Context",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 62.83,
+          "durSec": 14.54,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 54,
+          "originY": 94,
+          "subtitle": "Published in Hannah Humphrey’s Bond Street print shop just days before Parliament debated abolition, Gillray’s jab at royal stinginess assumes every London buyer already knew what an Anti-Saccharrite was."
+        },
+        {
+          "id": "b5",
+          "label": "5. Proof of Mass Boycott",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 77.37,
+          "durSec": 17.65,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back to the whole table. Even while mocking the sugar boycott as cheap fashion, Gillray accidentally preserves proof of Britain’s first mass consumer protest — led largely by women in ordinary kitchens."
+        }
+      ]
+    },
+    "cartoon_leech_father_thames_1858": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:51)",
+      "matchSourceIds": [
+        "cartoon_leech_father_thames_1858"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Father Thames Introducing His Offspring to the Fair City of London",
+      "eyebrow": "John Leech · Punch, 3 July 1858",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l5_s3_father_thames_punch_1858.jpg",
+      "audio": "/audio/source_tours/cartoon_leech_father_thames_1858_v7.mp3",
+      "credit": "John Leech, Father Thames Introducing His Offspring to the Fair City of London, Punch, Vol. XXXV, p. 5 (3 July 1858). British Library / Wikimedia Commons (Public Domain).",
+      "durationSec": 110.9,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Hidden Target: Tap the tiny italic subtitle at the very bottom mocking MPs inside Parliament — or press Listen.",
+        "targetX": 50,
+        "targetY": 96,
+        "radius": 14,
+        "hitText": "Dead on — A Design for a Fresco in the New Houses of Parliament! MPs sat inches from this stench.",
+        "missText": "Read the tiny italic line right underneath the bold black title at the very bottom..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did the summer 'Great Stink' of 1858 achieve in eighteen days what twenty years of cholera outbreaks and Edwin Chadwick reports had failed to do?",
+          "tip": "Look at the italic subtitle mocking Parliament — MPs only acted fast once the smell literally invaded their own riverside debating rooms."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "During the hot summer of 1858, raw sewage baking on the tidal Thames — the Great Stink — forced MPs to soak Westminster curtains in chloride of lime.",
+            "Cholera had already killed tens of thousands across London in 1832, 1848, and 1854 before John Snow’s Broad Street proof.",
+            "On 2 August 1858 Parliament passed the Metropolis Management Amendment Act unlocking £3 million for Joseph Bazalgette’s intercepting sewers."
+          ],
+          "task": "Write 3 clear sentences explaining how Leech links Thames pollution to lethal disease AND why 1858 finally broke laissez-faire resistance."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the three named disease 'offspring' creeping out of the river, and Pin 2 on the detail linking Westminster’s MPs directly to the crisis."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 70,
+          "y": 36,
+          "cue": "Father Thames monster",
+          "prompt": "Look at his matted hair and mud-caked beard: why show the river as a rotting giant?"
+        },
+        {
+          "num": 2,
+          "x": 58,
+          "y": 62,
+          "cue": "Diphtheria, Scrofula & Cholera",
+          "prompt": "Read the three labels under their feet: why name them Father Thames’s 'offspring'?"
+        },
+        {
+          "num": 3,
+          "x": 22,
+          "y": 46,
+          "cue": "Lady London & City shield",
+          "prompt": "Why does the crowned figure recoil in horror even before she knows about bacteria?"
+        },
+        {
+          "num": 4,
+          "x": 33,
+          "y": 84,
+          "cue": "Floating dead animals",
+          "prompt": "What everyday filth choked the tidal river in 1858 alongside factory smoke behind?"
+        },
+        {
+          "num": 5,
+          "x": 50,
+          "y": 96,
+          "cue": "Parliament fresco subtitle",
+          "prompt": "Why suggest hanging this horror inside the brand-new Houses of Parliament?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. The Great Stink, July 1858",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 18.04,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "London, 3 July 1858 — a blistering summer heatwave turns the River Thames into a steaming soup of human waste. Inside Punch, John Leech draws a polite royal introduction straight from a nightmare."
+        },
+        {
+          "id": "b1",
+          "label": "1. Lady London Recoils",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 18.04,
+          "durSec": 15.23,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 22,
+          "originY": 44,
+          "subtitle": "Begin on the left beneath the dome of St Paul’s. The Fair City of London wears a stone castle crown and grips the City’s red-cross shield. She throws a hand to her chest in shock at what climbs onto her banks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Three Deadly Children",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 33.27,
+          "durSec": 19.13,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 64,
+          "originY": 50,
+          "subtitle": "Out of the swirling scum rises Father Thames, draped in river weeds and sewage. Tenderly, he leads forward three skeletal, wide-eyed children labelled right along the mud beneath their feet: Diphtheria, Scrofula, and crouching Cholera."
+        },
+        {
+          "id": "b3",
+          "label": "3. Filth & Miasma Fear",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 52.4,
+          "durSec": 18.08,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 52,
+          "originY": 78,
+          "subtitle": "Floating belly-up beside them are dead bloated dogs and pigs, while factory chimneys belch smoke across the far bank. Remember — in 1858, most doctors still blamed deadly smell, or miasma, rather than invisible germs."
+        },
+        {
+          "id": "b4",
+          "label": "4. Eighteen Days to Act",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 70.48,
+          "durSec": 21.52,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 50,
+          "originY": 96,
+          "subtitle": "Drop down to the sting in the bottom line: A Design for a Fresco in the New Houses of Parliament. Because the Great Stink choked MPs inside riverside Westminster, they soaked their curtains in lime — and passed a massive three-million-pound sewer loan in just eighteen days."
+        },
+        {
+          "id": "b5",
+          "label": "5. Bazalgette’s Sewers",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 92,
+          "durSec": 18.86,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back across the whole river. For decades, laissez-faire politicians ignored poor neighbourhoods dying of bad water. Only when the stink invaded Parliament itself did London finally build Joseph Bazalgette’s giant brick sewers."
+        }
+      ]
+    },
+    "cartoon_wallis_mills_suffragette_jiujitsu_1910": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:32)",
+      "matchSourceIds": [
+        "cartoon_wallis_mills_suffragette_jiujitsu_1910"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Suffragette That Knew Jiu-Jitsu (The Arrest)",
+      "eyebrow": "Arthur Wallis Mills · Punch, 6 July 1910",
+      "image": "/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg",
+      "audio": "/audio/source_tours/cartoon_wallis_mills_suffragette_jiujitsu_1910_v7.mp3",
+      "credit": "Arthur Wallis Mills, The Suffragette That Knew Jiu-Jitsu — The Arrest, Punch (6 July 1910). British Library / Punch Magazine Archive (Public Domain).",
+      "durationSec": 92.2,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Fence Surprise: Tap the policeman dangling upside-down on the spiked iron railings — or press Listen.",
+        "targetX": 93,
+        "targetY": 20,
+        "radius": 16,
+        "hitText": "Got him! Two constables thrown clean over the iron spikes — and look at that third officer up a lamp-post on the left!",
+        "missText": "Scan along the spiked iron railings behind the woman on the right side..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did Edith Garrud really teach jiu-jitsu to the WSPU’s 'Bodyguard' — and why does Punch turn self-defence against police violence into a joke about terrified policemen?",
+          "tip": "Contrast the comic helplessness of huge policemen here with what happened to unarmed women outside Parliament four months later on Black Friday."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "From 1909–1913, jiu-jitsu instructor Edith Garrud trained an all-female WSPU 'Bodyguard' in Soho to protect suffragette speakers from arrest and assault.",
+            "Punch published Arthur Wallis Mills’s cartoon on 6 July 1910 during the Conciliation Bill summer truce.",
+            "On 18 November 1910 — 'Black Friday' — police and crowds battered peaceful suffragette demonstrators outside Parliament for six hours."
+          ],
+          "task": "Write 3 crisp sentences explaining BOTH the real tactical innovation behind 'jiu-jitsu suffragettes' and the limits of Punch’s anti-militant satire."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the calm lone suffragette beside the dropped truncheon, and Pin 2 on the giant frightened wall of policemen on the left."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 25,
+          "y": 45,
+          "cue": "Terrified police wall",
+          "prompt": "Twenty huge helmeted constables cower together: what gender stereotype is Punch flipping for laughs?"
+        },
+        {
+          "num": 2,
+          "x": 75,
+          "y": 47,
+          "cue": "Lone Suffragette & placard",
+          "prompt": "Empty-handed in a low stance beside VOTES FOR WOMEN: how did Edith Garrud’s real classes inspire this?"
+        },
+        {
+          "num": 3,
+          "x": 92,
+          "y": 20,
+          "cue": "Officers on iron spikes",
+          "prompt": "Two policemen draped over iron railings (plus one crawling, one up a lamp-post): why exaggerate the threat so wildly?"
+        },
+        {
+          "num": 4,
+          "x": 78,
+          "y": 64,
+          "cue": "Dropped helmet & truncheon",
+          "prompt": "Spot the fallen police baton and hats beside her boots: who is meant to look 'unfeminine' here?"
+        },
+        {
+          "num": 5,
+          "x": 50,
+          "y": 95,
+          "cue": "July 1910 caption",
+          "prompt": "Published four months before Black Friday (Nov 1910): what real police brutality does this comic joke hide?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. London, 6 July 1910",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 14.78,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "London, 6 July 1910 — a tiny woman in a dark ankle-length skirt stands empty-handed on the pavement, and brings twenty burly London policemen to a trembling halt."
+        },
+        {
+          "id": "b1",
+          "label": "1. A Wall of Nerves",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 14.78,
+          "durSec": 16,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 25,
+          "originY": 46,
+          "subtitle": "Start on the left. Row after row of giant helmeted constables clutch each other’s sleeves in sheer panic. One officer scrambles up a lamp-post at the corner; another crawls away across the road on hands and knees."
+        },
+        {
+          "id": "b2",
+          "label": "2. Empty-Handed Beside the Fence",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 30.78,
+          "durSec": 14.97,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 78,
+          "originY": 44,
+          "subtitle": "Now pan right to the woman facing them beside a Votes for Women placard. A police helmet and wooden truncheon lie dropped at her feet, while two more officers dangle helplessly across the spiked iron railings behind her."
+        },
+        {
+          "id": "b3",
+          "label": "3. Edith Garrud’s Bodyguard",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 45.75,
+          "durSec": 15.79,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 72,
+          "originY": 22,
+          "subtitle": "Arthur Wallis Mills drew this for Punch after real buzz about Edith Garrud. She was a small London martial-arts teacher who trained Suffragettes in Japanese jiu-jitsu to shield speakers from baton charges."
+        },
+        {
+          "id": "b4",
+          "label": "4. Double-Edged Mockery",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 61.54,
+          "durSec": 15.55,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Yet look at the double-edged punchline. By casting one woman as an unstoppable street brawler who terrifies helpless bobbies, the cartoon ridicules police weakness while painting militant women as unnatural."
+        },
+        {
+          "id": "b5",
+          "label": "5. Before Black Friday",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 77.09,
+          "durSec": 15.08,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back across the street. Four months after Punch joked about helpless policemen, Black Friday saw real constables assault unarmed women outside Parliament for six brutal hours."
+        }
+      ]
+    },
+    "cartoon_berryman_greek_aid_1947": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:40)",
+      "matchSourceIds": [
+        "cartoon_berryman_greek_aid_1947"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Truman Doctrine Aid: \"$400 Million for Greece and Turkey\"",
+      "eyebrow": "Clifford K. Berryman · Washington Evening Star, 24 April 1947",
+      "image": "/images/gcse_cold_war/kt1/cw_l2_b2_truman_greek_turkish_aid_1947.jpg",
+      "audio": "/audio/source_tours/cartoon_berryman_greek_aid_1947_v7.mp3",
+      "credit": "Clifford K. Berryman, Political Cartoon on Greek–Turkish Aid and the Truman Doctrine (Washington Evening Star, 24 April 1947). U.S. National Archives, 306-PSC-50-4673 (Public Domain).",
+      "durationSec": 100.2,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Bipartisan Clue: Tap the stamped words on the cash sack proving Congress backed Truman’s policy — or press Listen.",
+        "targetX": 39,
+        "targetY": 56,
+        "radius": 15,
+        "hitText": "Spot on — O.K. U.S. SENATE! Republican Vandenberg and Democrat Truman grip the same bag.",
+        "missText": "Read the large round money sack right in the middle of the desk..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why is it historically striking to see Republican Senator Vandenberg and Democratic President Truman clutching the same money sack in April 1947 — and what does Berryman’s mockery of Henry Wallace show about US Cold War politics?",
+          "tip": "Contrast pre-war US isolationism with the new 1947 bipartisan consensus behind European containment."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 12 March 1947, President Truman asked Congress for $400 million in aid to prevent communist takeovers in Greece and Turkey — launching the Truman Doctrine.",
+            "Republican Senate leader Arthur Vandenberg backed the bill on 22 April 1947 despite fierce partisan clashes over domestic policy.",
+            "Former Vice-President Henry Wallace publicly opposed containment, warning it risked war and urging cooperative economic aid including the USSR."
+          ],
+          "task": "Write 3 sharp sentences analysing Berryman’s political bias AND what this cartoon proves about American support for containment in 1947."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the visual proof of Republican–Democratic unity, and Pin 2 on the exaggerated figure used to ridicule critics of containment."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 21,
+          "y": 56,
+          "cue": "Vandenberg & labelled hat",
+          "prompt": "Republican Senator Arthur Vandenberg grips the sack: why did Truman need his party’s votes?"
+        },
+        {
+          "num": 2,
+          "x": 39,
+          "y": 55,
+          "cue": "$400 MILLION Senate sack",
+          "prompt": "Why target Greece and Turkey specifically in March–April 1947?"
+        },
+        {
+          "num": 3,
+          "x": 54,
+          "y": 48,
+          "cue": "President Truman turning",
+          "prompt": "Note TRUMAN on the chair: how did the Truman Doctrine overturn pre-war US isolationism?"
+        },
+        {
+          "num": 4,
+          "x": 76,
+          "y": 44,
+          "cue": "Henry Wallace in doorway",
+          "prompt": "Hat labelled WALLACE: why had Truman’s former Vice-President broken publicly with him?"
+        },
+        {
+          "num": 5,
+          "x": 64,
+          "y": 12,
+          "cue": "$17,000,000,000 speech bubble",
+          "prompt": "Why put 'my Russian friends' in Wallace’s mouth in April 1947?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Washington, 24 April 1947",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 16.79,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Washington, 24 April 1947 — six weeks after Harry Truman launches his Doctrine to contain communism, one inked cartoon captures the exact moment American politics locks into Cold War mode."
+        },
+        {
+          "id": "b1",
+          "label": "1. Bipartisan Grip",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 16.79,
+          "durSec": 16.56,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 34,
+          "originY": 50,
+          "subtitle": "Start on the left. Puffing a cigar, Republican Senator Arthur Vandenberg joins Democratic President Harry Truman. Together they grip one fat sack stamped Four Hundred Million for Greece and Turkey, OK, US Senate."
+        },
+        {
+          "id": "b2",
+          "label": "2. End of Isolationism",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 33.35,
+          "durSec": 18.24,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "That shared grip mattered hugely. Until 1947, many Republicans wanted America out of European quarrels; now Britain was too broke to keep backing Greece against communist guerrillas, and both parties united behind US intervention."
+        },
+        {
+          "id": "b3",
+          "label": "3. Henry Wallace Bursts In",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 51.59,
+          "durSec": 15.81,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 74,
+          "originY": 42,
+          "subtitle": "Then in bursts the ruffled outsider on the right — former Vice-President Henry Wallace, clutching his labelled hat while begging at the desk. Wallace warned that Truman’s aggressive containment would wreck peace with Moscow."
+        },
+        {
+          "id": "b4",
+          "label": "4. Mocking the Critic",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 67.4,
+          "durSec": 15.92,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 64,
+          "originY": 14,
+          "subtitle": "Read how Clifford Berryman crushes Wallace in one speech bubble: Can’t you fellows spare a little something — maybe seventeen billion dollars — for my Russian friends? Seventeen billion makes critics of containment look absurdly gullible."
+        },
+        {
+          "id": "b5",
+          "label": "5. Free Press & Consensus",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 83.32,
+          "durSec": 16.92,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back across the desk. Unlike state propaganda in Moscow, American papers could openly mock sitting leaders — yet Berryman’s ridicule shows how swiftly Cold War consensus hardened across Washington in 1947."
+        }
+      ]
+    },
+    "artefact_rosetta_stone_196bce": {
+      "mode": "source_tour",
+      "kind": "artefact",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:32)",
+      "matchSourceIds": [
+        "artefact_rosetta_stone_196bce"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Rosetta Stone — Royal Decree in Three Scripts",
+      "eyebrow": "Carved Granodiorite Stele · Memphis, Egypt · 196 BC",
+      "image": "/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg",
+      "audio": "/audio/source_tours/artefact_rosetta_stone_196bce_v7.mp3",
+      "credit": "The Rosetta Stone (Granodiorite Decree of King Ptolemy V, 196 BC). British Museum, London, EA 24 / Photograph by Hans Hillewaert (CC BY-SA 4.0).",
+      "durationSec": 92,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Code-Breaker Clue: Tap the middle band of fast everyday Egyptian writing — or press Listen.",
+        "targetX": 48,
+        "targetY": 46,
+        "radius": 16,
+        "hitText": "Spot on! That speedy middle band is Demotic — sandwiched between sacred hieroglyphs and Ancient Greek.",
+        "missText": "Look across the middle third of the dark stone slab, right under the picture signs..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "For over 1,400 years nobody could read Egyptian hieroglyphs — until French soldiers dug this broken slab out of an old fort wall in 1799. Why did carving the same message in three scripts finally crack the code?",
+          "tip": "Compare the top picture signs with the readable Greek capital letters at the bottom."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Carved by Egyptian priests in 196 BC to thank teenage Pharaoh Ptolemy V for lowering taxes and giving gifts to temples.",
+            "Written in three scripts: Hieroglyphs for gods and priests, Demotic for everyday scribes, and Ancient Greek for Egypt’s rulers.",
+            "In 1822, French scholar Jean-François Champollion matched royal names inside oval cartouches to unlock the ancient script."
+          ],
+          "task": "Write 3 clear History Detective sentences explaining what the Rosetta Stone was AND how its three bands solved an ancient mystery."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on an oval royal name box (cartouche) in the top hieroglyphs, and Pin 2 on the readable Greek letters at the bottom."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 44,
+          "y": 17,
+          "cue": "Sacred Hieroglyphs",
+          "prompt": "Spot the tiny birds, signs, and oval royal name loops at the top: who could read these?"
+        },
+        {
+          "num": 2,
+          "x": 48,
+          "y": 46,
+          "cue": "Everyday Demotic",
+          "prompt": "Thirty-two swift joined lines in the middle: why did scribes need a faster everyday script?"
+        },
+        {
+          "num": 3,
+          "x": 52,
+          "y": 76,
+          "cue": "Ancient Greek letters",
+          "prompt": "Fifty-four crisp capital lines at the bottom: how did Greek help Champollion in 1822?"
+        },
+        {
+          "num": 4,
+          "x": 25,
+          "y": 22,
+          "cue": "Broken missing edges",
+          "prompt": "Much of the top was smashed off before 1799: why must archaeologists piece puzzles together?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Mystery Slab, 196 BC",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 17.47,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Egypt, 196 BC — for over fourteen hundred years, nobody alive could read Egyptian hieroglyphs. Then French soldiers digging a mud fort spotted this broken dark stone."
+        },
+        {
+          "id": "b1",
+          "label": "1. Sacred Picture Signs",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 17.47,
+          "durSec": 15.67,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 44,
+          "originY": 18,
+          "subtitle": "Zoom straight to the top edge. Fourteen broken lines of tiny carved pictures march across the dark rock. Look for owls, reed leaves, and royal names inside oval cartouche loops."
+        },
+        {
+          "id": "b2",
+          "label": "2. Speedy Everyday Demotic",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 33.14,
+          "durSec": 14.88,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Drop down to the middle band. Here run thirty-two crowded lines of Demotic. Busy Egyptian scribes used this fast everyday script for letters, tax bills, and market deals."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Readable Greek Key",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 48.02,
+          "durSec": 14.9,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 76,
+          "subtitle": "Now look along the bottom third. Those neat capital letters are Ancient Greek, because Egypt’s kings spoke Greek! Best of all, scholars in 1799 could still read Greek."
+        },
+        {
+          "id": "b4",
+          "label": "4. Cracking the Code, 1822",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 62.92,
+          "durSec": 15.48,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 46,
+          "originY": 14,
+          "subtitle": "That gave code-breakers a priceless key. In 1822, French scholar Champollion matched the Greek name Ptolemy straight to those oval loops. Picture signs actually spelled real sounds!"
+        },
+        {
+          "id": "b5",
+          "label": "5. Three Thousand Years Unlocked",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 78.4,
+          "durSec": 13.64,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back to the whole chipped slab. Carved originally as a tax thank-you for a teenage king, its three scripts unlocked three thousand years of Egyptian voices."
+        }
+      ]
+    },
+    "artefact_vindolanda_tablet_291": {
+      "mode": "source_tour",
+      "kind": "artefact",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:28)",
+      "matchSourceIds": [
+        "artefact_vindolanda_tablet_291"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Vindolanda Ink Tablet 291 — Claudia Severa’s Birthday Invitation",
+      "eyebrow": "Birchwood Letter · Vindolanda Fort, Northumberland · c. AD 100",
+      "image": "/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg",
+      "audio": "/audio/source_tours/artefact_vindolanda_tablet_291_v7.mp3",
+      "credit": "Vindolanda Wooden Ink Tablet 291: Claudia Severa’s Birthday Invitation to Sulpicia Lepidina (c. AD 97–103). British Museum, 1986,1001.64 / Tab. Vindol. II 291 / Photo: Fæ (CC BY-SA 3.0).",
+      "durationSec": 87.8,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Handwriting Clue: Tap the bottom-right corner where the handwriting suddenly changes — or press Listen.",
+        "targetX": 74,
+        "targetY": 76,
+        "radius": 16,
+        "hitText": "Brilliant detective work! A different hand wrote those last personal lines — Claudia Severa herself!",
+        "missText": "Compare the neat lines on the left with the last words tucked down in the bottom-right wooden square..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Most Roman stone inscriptions boast about emperors and battles. Why does a birthday party invite saved by wet Northumberland mud change how we picture life near Hadrian’s Wall?",
+          "tip": "Think about families, friendships, and ordinary letters flying across Roman Britain’s northern frontier."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Around AD 100, soldiers and officers’ families lived at Vindolanda wooden fort in northern Britain — twenty years before Hadrian’s Wall.",
+            "Thin postcard-sized shavings of birch and alder wood were written on with carbon black ink and folded shut like greeting cards.",
+            "Claudia Severa added her own closing greeting in the corner — the oldest surviving Latin handwriting by a woman anywhere in the Roman world."
+          ],
+          "task": "Write 3 History Detective sentences explaining how Tablet 291 survived AND what surprising human story it tells about Roman Britain."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the tiny tie-holes along the wooden edge used to fold it shut, and Pin 2 on Claudia’s personal closing lines."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 27,
+          "y": 24,
+          "cue": "Paper-thin birchwood leaf",
+          "prompt": "Thinner than cardboard! How did wet muddy rubbish ditches stop this wood from rotting?"
+        },
+        {
+          "num": 2,
+          "x": 12,
+          "y": 69,
+          "cue": "Edge notches & tie-holes",
+          "prompt": "Spot the little holes punched along the rim: how was a wooden postcard sealed shut?"
+        },
+        {
+          "num": 3,
+          "x": 28,
+          "y": 72,
+          "cue": "Neat scribe’s ink",
+          "prompt": "An army clerk wrote the main birthday invite for 11 September: what does it show about frontier life?"
+        },
+        {
+          "num": 4,
+          "x": 74,
+          "y": 76,
+          "cue": "Claudia’s own handwriting",
+          "prompt": "The ink strokes change right here: why is this the most famous signature from Roman Britain?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Vindolanda Fort, c. AD 100",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 11.32,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Northern Britain, around AD 100 — two friends near windy frontier forts swapped a birthday invite on thin wood."
+        },
+        {
+          "id": "b1",
+          "label": "1. Saved in Wet Mud",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 11.32,
+          "durSec": 16.15,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 27,
+          "originY": 26,
+          "subtitle": "Look closely at the pale grain of these four wooden squares. No heavy marble here — just a thin shaving of birchwood. Damp, airless mud buried the fort ditches and stopped the wood from rotting."
+        },
+        {
+          "id": "b2",
+          "label": "2. Folded Like a Card",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 27.47,
+          "durSec": 14.67,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 12,
+          "originY": 66,
+          "subtitle": "Spot the neat notches and tiny tie-holes punched along the outer edge. Once black ink dried, the sender folded the wood like a greeting card and tied a cord through to keep spies out."
+        },
+        {
+          "id": "b3",
+          "label": "3. A September Birthday Invite",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 42.14,
+          "durSec": 14.52,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 72,
+          "subtitle": "A trained army clerk penned these tidy lines on the left. Claudia Severa — an officer’s wife — invites her friend Sulpicia Lepidina across the frontier for a September birthday party."
+        },
+        {
+          "id": "b4",
+          "label": "4. Claudia’s Own Pen",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 56.66,
+          "durSec": 15.6,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 74,
+          "originY": 76,
+          "subtitle": "Now look across to the bottom-right corner — watch the handwriting suddenly change. Claudia picked up the pen herself to scribble a warm goodbye: I’ll expect you, sister. Farewell, my dearest soul."
+        },
+        {
+          "id": "b5",
+          "label": "5. Voices on the Frontier",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 72.26,
+          "durSec": 15.54,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back to the whole fragile letter. Those four scratched words are the oldest Latin handwriting by a woman — turning cold fort ruins back into living homes."
+        }
+      ]
     }
   }
 }

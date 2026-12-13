@@ -82,6 +82,14 @@ const MASTERPIECE_TOUR_IDS = {
   raven_hill_gap_in_the_bridge_1919: 'cartoon_raven_hill_gap_in_the_bridge_1919',
   cyrus_cylinder_539bce: 'artefact_cyrus_cylinder_539bce',
   coppergate_helmet_c775: 'artefact_coppergate_helmet_c775',
+  harding_threatening_situation_1914: 'cartoon_harding_threatening_situation_1914',
+  raven_hill_boiling_point_1912: 'cartoon_raven_hill_boiling_point_1912',
+  gillray_anti_saccharrites_1792: 'cartoon_gillray_anti_saccharrites_1792',
+  leech_father_thames_1858: 'cartoon_leech_father_thames_1858',
+  wallis_mills_suffragette_jiujitsu_1910: 'cartoon_wallis_mills_suffragette_jiujitsu_1910',
+  berryman_greek_aid_1947: 'cartoon_berryman_greek_aid_1947',
+  rosetta_stone_196bce: 'artefact_rosetta_stone_196bce',
+  vindolanda_tablet_291: 'artefact_vindolanda_tablet_291',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -283,6 +291,46 @@ const GALLERY_CURATION_META = {
     stage: 'KS2',
     kind: 'artefact',
     hook: 'Golden animal eyebrows and a secret Latin prayer hidden down a York water well.',
+  },
+  harding_threatening_situation_1914: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'Tiny Serbia squares up while five Great Powers line up behind in an alliance chain.',
+  },
+  raven_hill_boiling_point_1912: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'Five rival empires strain atop a steaming Balkan cauldron days before war erupts.',
+  },
+  gillray_anti_saccharrites_1792: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'King George III slurps sugarless tea while mocking Britain’s 1792 slave-sugar boycott.',
+  },
+  leech_father_thames_1858: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'A rotting river giant introduces Diphtheria, Scrofula, and Cholera during the Great Stink.',
+  },
+  wallis_mills_suffragette_jiujitsu_1910: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'Twenty burly London constables cower while one Suffragette guards a Votes for Women sign.',
+  },
+  berryman_greek_aid_1947: {
+    stage: 'GCSE',
+    kind: 'cartoon',
+    hook: 'Vandenberg and Truman grip a $400 million Senate sack while Wallace begs $17 billion for Moscow.',
+  },
+  rosetta_stone_196bce: {
+    stage: 'KS2',
+    kind: 'artefact',
+    hook: 'One royal decree carved in three scripts — the key that unlocked Egyptian hieroglyphs.',
+  },
+  vindolanda_tablet_291: {
+    stage: 'KS2',
+    kind: 'artefact',
+    hook: 'Paper-thin birchwood from muddy fort ditches carrying a birthday invite and Claudia’s own signature.',
   },
 };
 
@@ -3890,6 +3938,14 @@ const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
   'raven_hill_gap_in_the_bridge_1919',
   'cyrus_cylinder_539bce',
   'coppergate_helmet_c775',
+  'harding_threatening_situation_1914',
+  'raven_hill_boiling_point_1912',
+  'gillray_anti_saccharrites_1792',
+  'leech_father_thames_1858',
+  'wallis_mills_suffragette_jiujitsu_1910',
+  'berryman_greek_aid_1947',
+  'rosetta_stone_196bce',
+  'vindolanda_tablet_291',
 ];
 const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'holbein_ambassadors',
@@ -3897,6 +3953,8 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'gower_armada_portrait_1588',
   'bayeux_tapestry_1066',
   'coppergate_helmet_c775',
+  'rosetta_stone_196bce',
+  'vindolanda_tablet_291',
   'orpen_signing_treaty_versailles_1919',
   'werner_proclamation_german_empire_1871',
   'west_grant_of_diwani',

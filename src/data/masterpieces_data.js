@@ -3053,4 +3053,340 @@ export const MASTERPIECES_DATA = [
         'A Latin Christian prayer naming the helmet’s owner, Oshere — blending Christian faith with warrior armour.',
     },
   },
+  {
+    id: 'harding_threatening_situation_1914',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Outbreak of the First World War',
+    title: 'A Threatening Situation ("The Chain of Friendship")',
+    artist: 'Nelson Harding',
+    artistDates: '1879–1944',
+    date: 'July 1914',
+    medium: 'Newspaper editorial cartoon (Brooklyn Daily Eagle)',
+    location: 'Brooklyn Public Library / Wikimedia Commons',
+    dimensions: 'Newspaper editorial plate',
+    image: '/images/great_war/gw1_l6_b4_chain_of_friendship_1914.jpg',
+    curatorBadge: 'Political Cartoon · The 1914 Alliance Chain',
+    curatorHook:
+      'Tiny Serbia squares up to Austria-Hungary while Russia, Germany, France, and England line up behind them in a diagonal domino chain.',
+    thematicLinks: [
+      'Triple Alliance & Triple Entente Escalation (1914)',
+      'The July Crisis & Blank Cheque',
+      'Belgian Neutrality vs Automatic Alliance Myths',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Trace the chain from bottom-left to top-right: why does every speech bubble stop mid-sentence with a dash ("I’LL—")?',
+        teacherHint:
+          'Each Great Power reacts instantly to threaten the rival ahead of it, turning a local Balkan clash into a European chain reaction.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Look at England on the far right: why is John Bull’s top hat flying off his head — and what real 1914 fact did Harding simplify?',
+      reveal:
+        'Britain was not legally bound to fight for Russia over Serbia; Britain entered on 4 August 1914 only after Germany invaded neutral Belgium under the 1839 Treaty of London.',
+    },
+  },
+  {
+    id: 'raven_hill_boiling_point_1912',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Origins of the First World War',
+    title: 'The Boiling Point',
+    artist: 'Leonard Raven-Hill',
+    artistDates: '1867–1942',
+    date: '2 October 1912',
+    medium: 'Ink illustration (Punch)',
+    location: 'Punch Archive, London',
+    dimensions: 'Full-page Punch plate',
+    image: '/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg',
+    curatorBadge: 'Political Cartoon · The Balkan Powder Keg',
+    curatorHook:
+      'Five rival Great Powers strain together atop a rattling cauldron marked "Balkan Troubles" six days before war erupts.',
+    thematicLinks: [
+      'The Balkan Crises & Ottoman Decline (1908–1913)',
+      'Great Power Cooperation vs 1914 Breakdown',
+      'Austro-Hungarian Fear of Serbian Nationalism',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Spot all five nations perched on the lid: why are enemies like Germany, Russia, Britain, France, and Austria-Hungary working together here?',
+        teacherHint:
+          'In October 1912, Britain and Germany cooperated at London talks to contain the First Balkan War rather than let it spark a European conflict.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Check the exact date printed along the top margin — what happened across South-East Europe just six days later?',
+      reveal:
+        'Published on 2 October 1912, six days before Montenegro declared war on the Ottoman Empire, triggering the First Balkan War that doubled Serbia’s territory.',
+    },
+  },
+  {
+    id: 'gillray_anti_saccharrites_1792',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Abolition & Consumer Protest',
+    title: 'Anti-Saccharrites — John Bull Leaving Off Sugar',
+    artist: 'James Gillray',
+    artistDates: '1756–1815',
+    date: '27 March 1792',
+    medium: 'Hand-coloured etching',
+    location: 'British Museum, London (BM 1851,0901.592)',
+    dimensions: '31.5 cm × 40.3 cm',
+    image: '/images/ks3_fbe/fbe_l6_b2_gillray_sugar_boycott_1792.jpg',
+    curatorBadge: 'Political Cartoon · The 1792 Slave-Sugar Boycott',
+    curatorHook:
+      'King George III slurps unsweetened tea in disguise while five grimacing princesses suffer through the 1792 abolitionist sugar boycott.',
+    thematicLinks: [
+      'Abolition of the Transatlantic Slave Trade (1787–1807)',
+      '1791–92 Consumer Sugar Boycott & Women Campaigners',
+      'Satirical Prints as Evidence of Public Opinion',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Read Queen Charlotte’s speech bubble carefully: what is the hilarious contradiction between her moral argument and her final punchline?',
+        teacherHint:
+          'She claims avoiding sugar spares enslaved workers, before revealing the real royal motive: "how much expence it will save your poor Papa!"',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Even if Gillray cynically mocks royal penny-pinching, why does this March 1792 cartoon still prove the abolitionists’ sugar boycott mattered?',
+      reveal:
+        'Commercial satirists on Old Bond Street only mocked trends every buyer recognised — around 300,000–400,000 British households boycotted slave-grown sugar in 1791–92.',
+    },
+  },
+  {
+    id: 'leech_father_thames_1858',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Public Health & The Great Stink',
+    title: 'Father Thames Introducing His Offspring to London',
+    artist: 'John Leech',
+    artistDates: '1817–1864',
+    date: '3 July 1858',
+    medium: 'Wood engraving (Punch)',
+    location: 'British Library / Punch Archive',
+    dimensions: 'Full-page Punch plate',
+    image: '/images/edexcel_medicine/kt3/med_kt3_l5_s3_father_thames_punch_1858.jpg',
+    curatorBadge: 'Political Cartoon · The 1858 Great Stink',
+    curatorHook:
+      'A sewage-drenched river giant presents Diphtheria, Scrofula, and Cholera to a horrified London beneath St Paul’s dome.',
+    thematicLinks: [
+      'The Great Stink of 1858 & Miasma Fear',
+      'End of Laissez-Faire & Joseph Bazalgette’s Sewers',
+      'Industrial Urbanisation, Cholera & Public Health',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Read the three tiny labels under the skeletal children’s feet and the italic joke at the very bottom: who is Leech trying to shame into action?',
+        teacherHint:
+          'Diphtheria, Scrofula, and Cholera climb toward Lady London while the subtitle pitches this as a "Fresco in the New Houses of Parliament."',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Why did Parliament pass £3 million for Joseph Bazalgette’s sewers in 18 days during summer 1858 after ignoring cholera for decades?',
+      reveal:
+        'Because the tidal Thames baked raw sewage directly beneath the riverside Palace of Westminster, choking MPs inside their own debating chambers.',
+    },
+  },
+  {
+    id: 'wallis_mills_suffragette_jiujitsu_1910',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Suffragettes & Direct Action',
+    title: 'The Suffragette That Knew Jiu-Jitsu (The Arrest)',
+    artist: 'Arthur Wallis Mills',
+    artistDates: '1878–1940',
+    date: '6 July 1910',
+    medium: 'Ink illustration (Punch)',
+    location: 'British Library / Punch Archive',
+    dimensions: 'Full-page Punch plate',
+    image: '/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg',
+    curatorBadge: 'Political Cartoon · Votes for Women',
+    curatorHook:
+      'Twenty burly London policemen huddle in terror while one empty-handed Suffragette drops a truncheon and throws constables onto spiked railings.',
+    thematicLinks: [
+      'WSPU Militancy, Edith Garrud & The Bodyguard',
+      'Anti-Suffrage Media Stereotypes in 1910',
+      'Black Friday (November 1910) vs Satirical Comedy',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look past the terrified policemen on the left to the spiked iron fence on the right: what has happened to the constables trying to arrest her?',
+        teacherHint:
+          'Two policemen dangle upside-down on the spikes, one crawls away, and another climbs a lamp-post — exaggerating Edith Garrud’s real jiu-jitsu classes.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Why is the July 1910 date on this funny cartoon deeply ironic when compared to November 1910?',
+      reveal:
+        'Four months after Punch mocked police as helpless victims, constables assaulted unarmed women demonstrators outside Parliament for six hours on Black Friday (18 November 1910).',
+    },
+  },
+  {
+    id: 'berryman_greek_aid_1947',
+    kind: 'cartoon',
+    weekTitle: 'Political Satire · Origins of the Cold War',
+    title: 'Truman Doctrine Aid — Greece & Turkey',
+    artist: 'Clifford K. Berryman',
+    artistDates: '1869–1949',
+    date: '24 April 1947',
+    medium: 'Newspaper editorial cartoon (Washington Evening Star)',
+    location: 'U.S. National Archives (306-PSC-50-4673)',
+    dimensions: 'Editorial ink drawing',
+    image: '/images/gcse_cold_war/kt1/cw_l2_b2_truman_greek_turkish_aid_1947.jpg',
+    curatorBadge: 'Political Cartoon · The 1947 Truman Doctrine',
+    curatorHook:
+      'Republican Senator Vandenberg and President Truman grip a $400 million Senate aid sack while Henry Wallace begs $17 billion for Moscow.',
+    thematicLinks: [
+      'The Truman Doctrine & Containment (March–April 1947)',
+      'End of US Isolationism & Bipartisan Cold War Consensus',
+      'Press Freedom vs Criticism of Early Cold War Policy',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Spot the names on the hats and chair: why is it surprising to see Republican Senator Vandenberg and Democratic President Truman clutching the same money sack?',
+        teacherHint:
+          'Truman needed Republican votes in Congress to fund the $400 million containment package for Greece and Turkey after Britain could no longer afford it.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Why did Berryman put the astronomical figure "$17,000,000,000 for my Russian friends" inside Henry Wallace’s speech bubble?',
+      reveal:
+        'By exaggerating Wallace’s plea for post-war economic cooperation with the USSR, Berryman made critics of US containment look naive and pro-Soviet to 1947 voters.',
+    },
+  },
+  {
+    id: 'rosetta_stone_196bce',
+    kind: 'artefact',
+    weekTitle: 'Material Artefact · Ancient Egypt',
+    title: 'The Rosetta Stone — Royal Decree in Three Scripts',
+    artist: 'Egyptian Temple Priests (for Pharaoh Ptolemy V)',
+    artistDates: '196 BC',
+    date: '196 BC (unearthed AD 1799)',
+    medium: 'Carved granodiorite stele',
+    location: 'British Museum, London (EA 24)',
+    dimensions: '112.3 cm × 75.7 cm',
+    image: '/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg',
+    curatorBadge: 'Material Artefact · Cracking Hieroglyphs',
+    curatorHook:
+      'One royal tax decree carved in Hieroglyphs, everyday Demotic, and Ancient Greek — the key that unlocked three thousand years of writing.',
+    thematicLinks: [
+      'Egyptian Scribes, Hieroglyphs & Demotic Script',
+      'Ptolemaic Rule & Multilingual Egypt (196 BC)',
+      'Jean-François Champollion’s Breakthrough (1822)',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look closely from top to bottom: how many different kinds of carved writing can you count on this broken dark stone, and which band was easiest for scholars to read?',
+        teacherHint:
+          'Three scripts carry the same message: sacred Hieroglyphs at the top, speedy Demotic in the middle, and readable Ancient Greek capital letters at the bottom.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'What were the oval loops carved inside the top hieroglyphs that finally helped Champollion crack the ancient code in 1822?',
+      reveal:
+        'Royal cartouches framing names like Ptolemy and Cleopatra — proving Egyptian hieroglyphs spelled real spoken sounds, not just picture ideas.',
+    },
+  },
+  {
+    id: 'vindolanda_tablet_291',
+    kind: 'artefact',
+    weekTitle: 'Material Artefact · Roman Britain',
+    title: 'Vindolanda Ink Tablet 291 — Claudia Severa’s Birthday Invitation',
+    artist: 'Army Scribe & Claudia Severa',
+    artistDates: 'c. AD 97–103',
+    date: 'c. AD 100',
+    medium: 'Carbon ink on paper-thin birchwood leaf',
+    location: 'British Museum, London (Tab. Vindol. II 291)',
+    dimensions: '22.3 cm × 9.6 cm',
+    image: '/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg',
+    curatorBadge: 'Material Artefact · Hadrian’s Wall Frontier',
+    curatorHook:
+      'Paper-thin birchwood preserved in muddy ditches — carrying a birthday party invite and the oldest Latin handwriting by a woman.',
+    thematicLinks: [
+      'Daily Life at Vindolanda & Hadrian’s Wall',
+      'Women, Families & Friendship on the Frontier',
+      'Archaeological Preservation in Wet Mud',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Compare the neat writing on the left with the bottom-right corner: why does the handwriting style suddenly change right at the end of the letter?',
+        teacherHint:
+          'A trained military clerk wrote the main party invitation, before Claudia Severa picked up the pen herself to sign off personally to her friend Sulpicia Lepidina.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Look at the tiny holes and notches cut along the outer wooden rims: how did Roman senders seal wooden letters shut without envelopes?',
+      reveal:
+        'Thin birchwood leaves folded cleanly down the middle like a greeting card, tied with string through the edge notches so nobody could peek inside.',
+    },
+  },
 ];
