@@ -887,7 +887,18 @@ export function initEventDelegation() {
           if (drawer) drawer.style.display = 'block';
           allTabs.forEach((t) => t.classList.toggle('active', t.dataset.tab === tabKey));
           allPanels.forEach((p) => {
-            p.style.display = p.dataset.panel === tabKey ? 'block' : 'none';
+            const isTarget = p.dataset.panel === tabKey;
+            p.style.display = isTarget ? 'block' : 'none';
+            if (isTarget && tabKey === 'infographic') {
+              p.querySelectorAll('.launchpad-mat-item').forEach((item) => {
+                if (item.style.display !== 'none') {
+                  const iframe = item.querySelector('iframe[data-src]');
+                  if (iframe && (!iframe.getAttribute('src') || iframe.getAttribute('src') === 'about:blank')) {
+                    iframe.src = iframe.getAttribute('data-src');
+                  }
+                }
+              });
+            }
           });
           actionBtns.forEach((btn) => btn.style.display = 'inline-flex');
           if (tabKey === 'donow' || tabKey === 'vocab' || tabKey === 'video') {

@@ -202,9 +202,7 @@ export function initializeApp(unitData) {
     const style = document.createElement('style');
     style.textContent = `
     .phase-card {
-      background: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      background: #ffffff;
       border: 1px solid rgba(255, 255, 255, 0.5);
       border-radius: 12px;
       padding: 24px;
@@ -321,8 +319,7 @@ export function initializeApp(unitData) {
       display: block;
     }
     .do-now-card {
-      background: rgba(248, 250, 252, 0.9);
-      backdrop-filter: blur(8px);
+      background: rgba(248, 250, 252, 0.96);
       border: 1px solid rgba(226, 232, 240, 0.8);
       border-radius: 12px;
       padding: 20px;

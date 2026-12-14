@@ -2008,19 +2008,19 @@ export function openKeywordSearch(initialQuery = '') {
     input.value = initialQuery;
   }
 
-  // On mobile pupil mode, hydrate Pinned Courses + Active Unit first (~90% less 4G data than full DB)
+  // On mobile viewports (< 933px), NEVER auto-download all 58 units (~200 MB JS heap — triggers iOS JetSam crash).
+  // Hydrate only the active unit + up to 4 pinned courses; course titles/lessons from database_index.json are already searchable.
   if (typeof window !== 'undefined' && !window.__isFullDbHydrated) {
-    const isMobPupil =
-      window.innerWidth < 933 &&
-      document.body?.classList?.contains('hh-mobile-pupil-mode') &&
-      !isStaffModeActive();
-    if (isMobPupil) {
+    const isMobileViewport = window.innerWidth < 933;
+    if (isMobileViewport) {
       let pinnedIds = [];
       try {
         pinnedIds = JSON.parse(localStorage.getItem('hh_pinned_units') || '[]');
       } catch (e) {}
       const actUnit = getActiveUnitId();
-      const targetUnits = [...new Set([...(Array.isArray(pinnedIds) ? pinnedIds : []), actUnit].filter(Boolean))];
+      const targetUnits = [
+        ...new Set([actUnit, ...(Array.isArray(pinnedIds) ? pinnedIds : [])].filter(Boolean)),
+      ].slice(0, 4);
       if (targetUnits.length > 0) {
         setHydrationStatus(true);
         import('./storage.js')
@@ -2035,19 +2035,9 @@ export function openKeywordSearch(initialQuery = '') {
               renderSearchResults(input.value);
             }
           });
-      } else if (typeof window.ensureFullDatabaseLoaded === 'function') {
-        setHydrationStatus(true);
-        window
-          .ensureFullDatabaseLoaded()
-          .then((fullDb) => {
-            searchIndex = buildKeywordSearchIndex(fullDb);
-          })
-          .finally(() => {
-            setHydrationStatus(false);
-            if (modal.open) {
-              renderSearchResults(input.value);
-            }
-          });
+      } else {
+        const currentDb = (window.state && window.state.db) || window.db || {};
+        searchIndex = buildKeywordSearchIndex(currentDb);
       }
     } else if (typeof window.ensureFullDatabaseLoaded === 'function') {
       setHydrationStatus(true);

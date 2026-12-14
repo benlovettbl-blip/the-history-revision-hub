@@ -3219,7 +3219,18 @@ if (typeof window !== 'undefined') {
       if (drawer) drawer.style.display = 'block';
       allTabs.forEach((t) => t.classList.toggle('active', t.dataset.tab === 'infographic'));
       allPanels.forEach((p) => {
-        p.style.display = p.dataset.panel === 'infographic' ? 'block' : 'none';
+        const isInfo = p.dataset.panel === 'infographic';
+        p.style.display = isInfo ? 'block' : 'none';
+        if (isInfo) {
+          p.querySelectorAll('.launchpad-mat-item').forEach((item) => {
+            if (item.style.display !== 'none') {
+              const iframe = item.querySelector('iframe[data-src]');
+              if (iframe && (!iframe.getAttribute('src') || iframe.getAttribute('src') === 'about:blank')) {
+                iframe.src = iframe.getAttribute('data-src');
+              }
+            }
+          });
+        }
       });
       if (closeBtn) closeBtn.style.display = 'inline-flex';
     }
@@ -4025,9 +4036,9 @@ export function renderLaunchpadInfographicPanelHTML(lesson, unitId, infographics
                 </button>
               </div>
             </div>
-            <!-- Live Interactive Embed Frame -->
+            <!-- Live Interactive Embed Frame (lazy-hydrated only when Quick Story tab opens) -->
             <div style="position: relative; ${frameHeightStyle} background: #070d18;">
-              <iframe src="${mat.interactiveUrl}"
+              <iframe data-src="${mat.interactiveUrl}"
                 style="width: 100%; height: 100%; border: none; display: block;"
                 title="${mat.title}"
                 loading="lazy"></iframe>

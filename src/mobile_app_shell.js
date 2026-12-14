@@ -18,7 +18,7 @@ const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
 const STORAGE_OFFLINE_UNITS = 'hh_offline_units';
 const STORAGE_INSTALL_DISMISSED = 'hh_install_banner_dismissed';
-const DYNAMIC_CACHE_FALLBACK = 'history-hub-dynamic-v20-gdpr';
+const DYNAMIC_CACHE_FALLBACK = 'history-hub-dynamic-v25-mobile-stability';
 const LIVE_HUB_ORIGIN = 'https://historystep.co.uk';
 
 export const CANONICAL_COURSES = [
@@ -1005,11 +1005,16 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         };
         const rawThumbPos = liveUnit.cover_image_position || pinnedPositionFallbacks[uId] || 'center 22%';
         const thumbPos = String(rawThumbPos).replace(/\bcentre\b/gi, 'center');
+        const isMobilePinViewport = typeof window !== 'undefined' && window.innerWidth < 933;
         const thumbHtml = fullThumbUrl
-          ? `<div class="hh-pinned-thumb" aria-hidden="true">
-               <img class="hh-pinned-thumb-bg" src="${escapeHtml(thumbUrl)}" width="320" height="180" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHtml(fullThumbUrl)}';" style="object-position: ${escapeHtml(thumbPos)};" />
-               <img class="hh-pinned-thumb-fg" src="${escapeHtml(thumbUrl)}" width="320" height="180" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHtml(fullThumbUrl)}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${escapeHtml(thumbPos)}';}" />
-             </div>`
+          ? isMobilePinViewport
+            ? `<div class="hh-pinned-thumb" aria-hidden="true">
+                 <img class="hh-pinned-thumb-fg" src="${escapeHtml(thumbUrl)}" width="320" height="180" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHtml(fullThumbUrl)}';" style="object-fit: cover; object-position: ${escapeHtml(thumbPos)};" />
+               </div>`
+            : `<div class="hh-pinned-thumb" aria-hidden="true">
+                 <img class="hh-pinned-thumb-bg" src="${escapeHtml(thumbUrl)}" width="320" height="180" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHtml(fullThumbUrl)}';" style="object-position: ${escapeHtml(thumbPos)};" />
+                 <img class="hh-pinned-thumb-fg" src="${escapeHtml(thumbUrl)}" width="320" height="180" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHtml(fullThumbUrl)}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${escapeHtml(thumbPos)}';}" />
+               </div>`
           : '';
         return `
           <div class="hh-pinned-card ${fullThumbUrl ? 'has-thumb' : ''}" data-group="${escapeHtml(meta.group)}" onclick="window.launchSubApp ? window.launchSubApp('${escapeHtml(uId)}') : window.switchView('lessons', '${escapeHtml(uId)}')">

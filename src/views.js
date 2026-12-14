@@ -461,11 +461,18 @@ export function renderDashboard() {
         ? `<span class="module-card-trailer-badge is-solemn" title="Includes Solemn Archival Context Introduction"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>Archival Context</span></span>`
         : `<span class="module-card-trailer-badge" title="Includes Scored Unit Trailer"><i class="fa-solid fa-play" aria-hidden="true"></i><span>Trailer</span></span>`
       : '';
+    const isMobileCardViewport = typeof window !== 'undefined' && window.innerWidth < 933;
     const cardImgHtml = imageUrl
-      ? `
+      ? isMobileCardViewport
+        ? `
         <div class="module-card-img">
-          <img src="${thumbUrl}" width="320" height="180" alt="" aria-hidden="true"${bgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: ${bgPos}; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
-          <img src="${thumbUrl}" width="320" height="180" alt="" aria-hidden="true"${imgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${bgPos}';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
+          <img class="module-card-img-fg" src="${thumbUrl}" width="320" height="180" alt="" aria-hidden="true"${imgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; object-position: ${bgPos}; display: block;" />
+        </div>
+      `
+        : `
+        <div class="module-card-img">
+          <img class="module-card-img-bg" src="${thumbUrl}" width="320" height="180" alt="" aria-hidden="true"${bgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: ${bgPos}; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
+          <img class="module-card-img-fg" src="${thumbUrl}" width="320" height="180" alt="" aria-hidden="true"${imgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${bgPos}';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
         </div>
       `
       : `<div class="module-card-img" style="background: var(--primary);"></div>`;
@@ -639,8 +646,12 @@ export function renderDashboard() {
             </span>
           </div>
           <div class="module-card-img">
-            <img src="${lhThumb}" width="320" height="180" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${lhHero}';" style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: center 42%; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
-            <img src="${lhThumb}" width="320" height="180" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${lhHero}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='center 42%';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
+            ${
+              typeof window !== 'undefined' && window.innerWidth < 933
+                ? `<img class="module-card-img-fg" src="${lhThumb}" width="320" height="180" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${lhHero}';" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; display: block;" />`
+                : `<img class="module-card-img-bg" src="${lhThumb}" width="320" height="180" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${lhHero}';" style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: center 42%; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
+            <img class="module-card-img-fg" src="${lhThumb}" width="320" height="180" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${lhHero}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='center 42%';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />`
+            }
           </div>
           <div class="module-card-body" style="position: relative; z-index: 2; padding: 0; flex-grow: 1; display: flex; flex-direction: column; min-width: 0;">
             <div style="flex-grow: 1; min-width: 0;">

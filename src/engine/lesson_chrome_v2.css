@@ -110,7 +110,7 @@ body.sen-mode .sticky-lesson-header.hh-lesson-bar-v2 {
   transition: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
+@media (prefers-reduced-motion: no-preference) and (min-width: 933px) {
   @supports (animation-timeline: scroll()) {
     @keyframes hhLessonReadProgress {
       from {

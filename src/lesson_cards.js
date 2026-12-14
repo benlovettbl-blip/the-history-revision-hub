@@ -213,16 +213,18 @@ function renderLessonCardMediaHTML(lesson, unitId, overlayBadge, fallbackBorder 
     (isIconicCard && iconic.cardPosition) || lesson.card_position || lesson.card_image_position,
   );
   const isContain = isIconicCard && iconic.cardFit === 'contain';
-  const backdropHtml = isContain
-    ? `<div aria-hidden="true" style="position: absolute; inset: -12px; z-index: 1; background-image: url('${imgUrl}'); background-size: cover; background-position: center; filter: blur(10px) brightness(0.45); transform: scale(1.1);"></div>`
-    : '';
+  const isMobileLessonCard = typeof window !== 'undefined' && window.innerWidth < 933;
+  const backdropHtml =
+    isContain && !isMobileLessonCard
+      ? `<div aria-hidden="true" style="position: absolute; inset: -12px; z-index: 1; background-image: url('${imgUrl}'); background-size: cover; background-position: center; filter: blur(10px) brightness(0.45); transform: scale(1.1);"></div>`
+      : '';
   const fitRule = isContain ? 'object-fit: contain; object-position: center;' : `object-fit: cover; object-position: ${cardPos}${hasExplicitCardPos ? ' !important' : ''};`;
 
   return `
     <div style="position: relative; width: 100%; height: 128px; overflow: hidden; background: ${isContain ? '#0f172a' : '#e2e8f0'}; flex-shrink: 0;">
       ${backdropHtml}
-      <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" style="position: relative; z-index: 2; width: 100%; height: 100%; ${fitRule} display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
-      <span style="position: absolute; top: 8px; left: 8px; z-index: 3; background: rgba(15, 23, 42, 0.84); color: #ffffff; font-size: 0.63rem; font-weight: 800; letter-spacing: 0.05em; padding: 2.5px 7px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(4px);">
+      <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" loading="lazy" decoding="async" style="position: relative; z-index: 2; width: 100%; height: 100%; ${fitRule} display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
+      <span style="position: absolute; top: 8px; left: 8px; z-index: 3; background: rgba(15, 23, 42, 0.88); color: #ffffff; font-size: 0.63rem; font-weight: 800; letter-spacing: 0.05em; padding: 2.5px 7px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.2);">
         ${overlayBadge}
       </span>
     </div>
@@ -259,7 +261,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         }
         .premium-banner-glow {
           position: absolute; bottom: -50px; right: -50px; width: 240px; height: 240px; 
-          filter: blur(40px); z-index: 3; opacity: 0.5; border-radius: 50%;
+          z-index: 3; opacity: 0.22; border-radius: 50%; pointer-events: none;
         }
         .premium-banner-content {
           position: relative; z-index: 4; padding-left: 14px;

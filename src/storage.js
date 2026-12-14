@@ -247,8 +247,43 @@ export function clearWeakSpots(unitId = null) {
 // Progressive Curriculum Loader (~5 KB Instant Index + On-Demand Unit JSON)
 // ============================================================================
 const unitLoadPromises = new Map();
+const unitIndexStubs = new Map();
+const mobileHydratedUnitLru = [];
+const MOBILE_MAX_HYDRATED_UNITS = 3;
 let fullDbPromise = null;
 let isFullDbHydrated = false;
+
+function recordMobileUnitHydration(unitId) {
+  if (!unitId) return;
+  const idx = mobileHydratedUnitLru.indexOf(unitId);
+  if (idx !== -1) mobileHydratedUnitLru.splice(idx, 1);
+  mobileHydratedUnitLru.push(unitId);
+
+  if (
+    typeof window === 'undefined' ||
+    window.innerWidth >= 933 ||
+    isFullDbHydrated ||
+    mobileHydratedUnitLru.length <= MOBILE_MAX_HYDRATED_UNITS
+  ) {
+    return;
+  }
+
+  const protectedIds = new Set(
+    [unitId, state.selectedUnitId, window.currentUnitId].filter(Boolean),
+  );
+  for (let i = 0; i < mobileHydratedUnitLru.length && mobileHydratedUnitLru.length > MOBILE_MAX_HYDRATED_UNITS; ) {
+    const candidate = mobileHydratedUnitLru[i];
+    if (protectedIds.has(candidate)) {
+      i++;
+      continue;
+    }
+    mobileHydratedUnitLru.splice(i, 1);
+    const stub = unitIndexStubs.get(candidate);
+    if (stub && state.db && state.db[candidate]) {
+      state.db[candidate] = stub;
+    }
+  }
+}
 
 export function isFullDatabaseHydrated() {
   return isFullDbHydrated;
@@ -267,8 +302,13 @@ export async function loadDatabaseIndex() {
       ));
 
     if (indexJson && typeof indexJson === 'object' && Object.keys(indexJson).length > 0) {
+      for (const [k, val] of Object.entries(indexJson)) {
+        if (val && typeof val === 'object') {
+          unitIndexStubs.set(k, val);
+        }
+      }
       if (!state.db || Object.keys(state.db).length === 0) {
-        state.db = indexJson;
+        state.db = { ...indexJson };
       } else {
         for (const [k, val] of Object.entries(indexJson)) {
           if (!state.db[k]) state.db[k] = val;
@@ -288,6 +328,7 @@ export async function ensureUnitLoaded(unitId, options = {}) {
 
   const existing = state.db && state.db[unitId];
   if (existing && !existing._isIndexStub) {
+    recordMobileUnitHydration(unitId);
     return existing.data || (existing.lessons ? existing : null);
   }
 
@@ -316,6 +357,7 @@ export async function ensureUnitLoaded(unitId, options = {}) {
         const unitData = raw.data || raw;
         if (!state.db) state.db = {};
         state.db[unitId] = { data: unitData };
+        recordMobileUnitHydration(unitId);
         if (typeof window !== 'undefined') window.db = state.db;
         return unitData;
       }

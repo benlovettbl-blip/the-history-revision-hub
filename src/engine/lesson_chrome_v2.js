@@ -267,6 +267,7 @@ export function initLessonChromeV2({ container, isOcr = false } = {}) {
     window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches,
   );
   const supportsScrollTimeline =
+    window.innerWidth >= 933 &&
     !prefersReducedMotion &&
     typeof CSS !== 'undefined' &&
     typeof CSS.supports === 'function' &&

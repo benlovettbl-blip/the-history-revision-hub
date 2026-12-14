@@ -2442,7 +2442,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       setTimeout(() => openMuseumExhibitLightbox(exhibitParam, false, false), 60);
     }
   } else if (viewName === 'masterpiece' || viewName === 'gallery') {
-    await ensureFullDatabaseLoaded();
     await renderMasterpieceView();
   } else if (viewName === 'reader' || viewName === 'textbook-reader') {
     const unitTarget =

@@ -206,17 +206,49 @@
     border-top-color: #d6cbb5 !important;
   }
 
-  /* Mobile GPU safety: avoid allocating large scrolling backdrop-filter render surfaces */
-  .app-header,
-  .phase-card,
-  .module-card,
-  #hh-mobile-bottom-nav,
-  .sticky-lesson-header,
-  .met-sticky-deck,
-  .hh-mqa-feedback-sheet,
-  .hh-ext-topbar {
+  /* Mobile GPU & WebKit Stability Blanket:
+     1. Zero backdrop-filter surfaces across mobile viewports (prevents iOS WebKit GPU OOM crashes).
+     2. Zero heavy blur/drop-shadow filter surfaces on scrolling course & lesson cards.
+     3. Disable experimental content-visibility: auto & ::details-content block-size transitions on mobile
+        so Safari momentum scroll never hits layout-jump / compositor crashes. */
+  *,
+  *::before,
+  *::after {
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
+  }
+
+  .module-card-img-bg,
+  .hh-pinned-thumb-bg {
+    display: none !important;
+  }
+
+  .module-card-img-fg,
+  .hh-pinned-thumb-fg,
+  .premium-banner-bg,
+  .premium-banner-glow {
+    filter: none !important;
+    -webkit-filter: none !important;
+  }
+
+  #block-aqa-gcse,
+  #block-ocr-ancient,
+  #block-ks3,
+  #block-ks2,
+  .module-card,
+  .standard-narrative-container,
+  details.cme-source-drawer {
+    content-visibility: visible !important;
+    contain-intrinsic-size: none !important;
+  }
+
+  details.cme-source-drawer::details-content,
+  details.archival-drawer::details-content,
+  details.key-individual-drawer::details-content,
+  details.spotlight-drawer::details-content,
+  details.proto-stage-check-drawer::details-content,
+  details.ult-ks2-extra-clues::details-content {
+    transition: none !important;
   }
 
   body.hh-has-bottom-nav:not(.hh-arcade-playing) .app-body,
@@ -2093,13 +2125,16 @@ body.ks2-mode-active #footer-schools-link-wrap {
   min-height: 100dvh;
 }
 
-/* Defer offscreen layout & paint for below-the-fold curriculum blocks (never #block-gcse) */
-#block-aqa-gcse,
-#block-ocr-ancient,
-#block-ks3,
-#block-ks2 {
-  content-visibility: auto;
-  contain-intrinsic-size: auto none auto 1100px;
+/* Defer offscreen layout & paint for below-the-fold curriculum blocks on desktop only
+   (disabled on mobile <= 932.98px to prevent iOS WebKit scroll-height recalculation crashes) */
+@media (min-width: 933px) {
+  #block-aqa-gcse,
+  #block-ocr-ancient,
+  #block-ks3,
+  #block-ks2 {
+    content-visibility: auto;
+    contain-intrinsic-size: auto none auto 1100px;
+  }
 }
 
 .hh-filter-tab[aria-selected='true'] .hh-tab-cnt {

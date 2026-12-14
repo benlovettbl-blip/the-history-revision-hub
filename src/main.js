@@ -1494,10 +1494,11 @@ const bootHistoryHubApp = async () => {
       curtain.classList.add('hidden');
     }
 
-    // Pre-warm full search corpus only if the user hovers/focuses the header search bar
+    // Pre-warm full search corpus only on desktop hover/focus (never download 60 MB / 200 MB RAM on mobile phones)
     const headerSearchEl = document.getElementById('header-search-bar');
     if (headerSearchEl) {
       const warmSearchOnce = () => {
+        if (window.innerWidth < 933) return;
         ensureFullDatabaseLoaded();
         headerSearchEl.removeEventListener('mouseenter', warmSearchOnce);
         headerSearchEl.removeEventListener('focus', warmSearchOnce);

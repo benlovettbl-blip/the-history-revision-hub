@@ -1316,7 +1316,7 @@ export function renderLesson(lesson) {
         ${heroListenLessonPillHtml}
         ${
           cameoTour
-            ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${cameoTour.id}" style="background: rgba(15, 23, 42, 0.85); color: #f8fafc; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.76rem; font-weight: 700; cursor: pointer; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
+            ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${cameoTour.id}" style="background: rgba(15, 23, 42, 0.88); color: #f8fafc; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.76rem; font-weight: 700; cursor: pointer; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(0,0,0,0.35);">
                 <i class="fas fa-user-circle" style="color: ${cameoTourSolemn ? '#cbd5e1' : '#e2e8f0'};"></i>
                 <span>Portrait Clue${cameoDurLabel ? ` (${cameoDurLabel})` : ''}</span>
               </button>`
@@ -1325,7 +1325,7 @@ export function renderLesson(lesson) {
         ${lessonMasterpieces
           .map((mp) => {
             const { isParallel, isHeroOverlap, mpIcon, mpLabel, mpTitle } = formatMasterpiecePillMeta(mp);
-            return `<button type="button" class="hrh-lesson-masterpiece-pill${isHeroOverlap ? ' is-go-deeper' : ''}" data-action="open-masterpiece" data-source-id="${mp.id}"${isHeroOverlap ? ' data-overlap-role="go-deeper"' : ''} title="${mpTitle}" style="background: rgba(15, 23, 42, 0.9); color: ${isParallel ? '#e2e8f0' : '#fef3c7'}; border: 1px solid ${isParallel ? 'rgba(148,163,184,0.55)' : 'rgba(251,191,36,0.55)'}; border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
+            return `<button type="button" class="hrh-lesson-masterpiece-pill${isHeroOverlap ? ' is-go-deeper' : ''}" data-action="open-masterpiece" data-source-id="${mp.id}"${isHeroOverlap ? ' data-overlap-role="go-deeper"' : ''} title="${mpTitle}" style="background: rgba(15, 23, 42, 0.9); color: ${isParallel ? '#e2e8f0' : '#fef3c7'}; border: 1px solid ${isParallel ? 'rgba(148,163,184,0.55)' : 'rgba(251,191,36,0.55)'}; border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.35);">
               <i class="${mpIcon}" style="color: ${isParallel ? '#cbd5e1' : '#fbbf24'};"></i>
               <span>${mpLabel}</span>
             </button>`;
@@ -4082,7 +4082,7 @@ export function renderLesson(lesson) {
         <figure class="interactive-hotspot-map-container stage-hook-map-card stage-hook-map-compact" id="${mapId}-wrapper">
           <div class="hotspot-map-viewport stage-hook-compact-viewport" id="${mapId}-viewport" title="Click map or any pin to open Interactive Map">
             <div class="hotspot-map-stage" style="position: relative; display: inline-block; max-width: 100%; max-height: ${stageImgMaxH}; line-height: 0; cursor: zoom-in;">
-              <img src="${mapImgSrc}" alt="${escMapAttr(mapBlock.title || 'Historical Map')}" class="archival-image hotspot-stage-img" style="max-height: ${stageImgMaxH}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; user-select: none; -webkit-user-drag: none;" />
+              <img src="${mapImgSrc}" alt="${escMapAttr(mapBlock.title || 'Historical Map')}" loading="lazy" decoding="async" class="archival-image hotspot-stage-img" style="max-height: ${stageImgMaxH}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; user-select: none; -webkit-user-drag: none;" />
               ${hotspots
                 .map((spot, sIdx) => {
                   const isFirst = sIdx === 0;
@@ -4143,7 +4143,7 @@ export function renderLesson(lesson) {
           <!-- Map Viewport with Numbered Hotspots -->
           <div class="hotspot-map-viewport" id="${mapId}-viewport" title="Tap a numbered pin or click map to open Classroom Whiteboard Mode" style="position: relative; width: 100%; min-height: ${viewportMinH}; max-height: ${viewportMaxH}; background: #1e293b; border-radius: 8px; overflow: hidden; border: 1px solid #334155; margin-bottom: 16px; display: flex; justify-content: center; align-items: center; padding: 14px 10px; cursor: zoom-in; box-sizing: border-box;">
             <div class="hotspot-map-stage" style="position: relative; display: inline-block; max-width: 100%; max-height: ${stageImgMaxH}; line-height: 0; cursor: zoom-in;">
-              <img src="${mapImgSrc}" alt="${escMapAttr(mapBlock.title || 'Historical Map')}" class="archival-image hotspot-stage-img" style="max-height: ${stageImgMaxH}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; box-shadow: 0 4px 20px rgba(0,0,0,0.5); user-select: none; -webkit-user-drag: none;" />
+              <img src="${mapImgSrc}" alt="${escMapAttr(mapBlock.title || 'Historical Map')}" loading="lazy" decoding="async" class="archival-image hotspot-stage-img" style="max-height: ${stageImgMaxH}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; box-shadow: 0 4px 20px rgba(0,0,0,0.5); user-select: none; -webkit-user-drag: none;" />
               ${hotspots
                 .map((spot, sIdx) => {
                   const isFirst = sIdx === 0;
@@ -6669,7 +6669,7 @@ export function renderLesson(lesson) {
                 ${imgSrc
                 ? `
                   <div style="text-align: center; margin-bottom: 20px; background: #0f172a; border-radius: 8px; padding: 10px; position: relative;">
-                    <img src="${imgSrc}" alt="Historical Diagram" style="max-height: 380px; max-width: 100%; object-fit: contain; border-radius: 4px; cursor: zoom-in;" data-action="open-modal" data-src="${imgSrc}" title="Click to zoom">
+                    <img src="${imgSrc}" alt="Historical Diagram" loading="lazy" decoding="async" style="max-height: 380px; max-width: 100%; object-fit: contain; border-radius: 4px; cursor: zoom-in;" data-action="open-modal" data-src="${imgSrc}" title="Click to zoom">
                     ${task.caption ? `<div style="color: #94a3b8; font-size: 0.85rem; font-style: italic; margin-top: 8px;">${task.caption}</div>` : ''}
                   </div>
                 `

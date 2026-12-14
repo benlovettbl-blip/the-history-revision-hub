@@ -1,5 +1,5 @@
-const CACHE_NAME = 'history-hub-cache-v24-historystep';
-const DYNAMIC_CACHE = 'history-hub-dynamic-v24-historystep';
+const CACHE_NAME = 'history-hub-cache-v25-mobile-stability';
+const DYNAMIC_CACHE = 'history-hub-dynamic-v25-mobile-stability';
 
 const CORE_ASSETS = [
   '/',
@@ -7,7 +7,6 @@ const CORE_ASSETS = [
   '/manifest.json',
   '/icon-192.svg',
   '/icon-512.svg',
-  '/style.css',
   '/data/database_index.json',
 ];
 
@@ -213,6 +212,31 @@ self.addEventListener('fetch', (event) => {
             (url.pathname.includes('database.json') ? await caches.match('/database.json') : null);
           if (cached) return cached;
           throw new Error(`Offline and no cached curriculum JSON found for ${url.pathname}`);
+        }),
+    );
+    return;
+  }
+
+  // 2b. Network-First for root stylesheets (/style.css, /fonts/*.css) so mobile devices always receive
+  // fresh CSS crash/layout fixes immediately instead of stale ignoreSearch matches from CORE_ASSETS.
+  if (url.pathname === '/style.css' || (url.origin === self.location.origin && url.pathname.endsWith('.css') && !url.pathname.startsWith('/assets/'))) {
+    event.respondWith(
+      fetch(event.request)
+        .then((networkResponse) => {
+          if (networkResponse && networkResponse.status === 200) {
+            const responseToCache = networkResponse.clone();
+            caches.open(DYNAMIC_CACHE).then((cache) => {
+              cache.put(event.request, responseToCache);
+            });
+          }
+          return networkResponse;
+        })
+        .catch(async () => {
+          const cached =
+            (await caches.match(event.request)) ||
+            (await caches.match(event.request, { ignoreSearch: true }));
+          if (cached) return cached;
+          throw new Error(`Offline and no cached stylesheet found for ${url.pathname}`);
         }),
     );
     return;
