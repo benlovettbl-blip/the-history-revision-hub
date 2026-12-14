@@ -29,8 +29,10 @@ const {
   auditAndPrintKs2Pdf,
   resolveChromeExecutablePath,
 } = require('./components/ks2_worksheet_engine.cjs');
+const { compileKs2IllustratedTextbook } = require('./render_ks2_illustrated_textbook.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
+const WORLD_ILLUSTRATED_V4_UNITS = new Set(['ks2_ancient_egypt']);
 const RIGHTS_DB_PATH = path.join(ROOT_DIR, 'scripts', 'master_rights_database.json');
 const PUB_PDF_DIR = path.join(ROOT_DIR, 'public', 'pdfs');
 
@@ -2068,6 +2070,7 @@ function buildRetrievalCompanionHtml(spec, unitData) {
 function buildSchemeOfWorkHtml(spec, unitData) {
   require('./components/resolve_unit_enquiries.cjs').normalizeUnitLessonEnquiries(unitData);
   const lessons = unitData.lessons;
+  const isV4Illustrated = WORLD_ILLUSTRATED_V4_UNITS.has(spec.unitId);
   function renderLessonPairPage(idxA, idxB, pgNum) {
     return `
     <div class="sow-page">
@@ -2081,12 +2084,13 @@ function buildSchemeOfWorkHtml(spec, unitData) {
             const l = lessons[i];
             const tn = l.teacher_notes || {};
             const objs = (tn.objectives || []).slice(0, 3);
+            const tbRef = isV4Illustrated ? `TB pp.${2 + i * 2}–${3 + i * 2}` : `TB p.${i + 4}`;
             return `
             <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid ${spec.themePrimary}; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
               <div>
                 <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
                   <strong style="font-size:8.6pt; color:#0f172a;">Enquiry ${i + 1}: ${escapeHtml(shortLessonTitle(l.title))}</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:${spec.themePrimary}; white-space:nowrap;">TB p.${i + 4} • WB pp.${3 + i * 2}–${4 + i * 2}</span>
+                  <span style="font-size:7.1pt; font-weight:800; color:${spec.themePrimary}; white-space:nowrap;">${tbRef} • WB pp.${3 + i * 2}–${4 + i * 2}</span>
                 </div>
                 <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:${spec.themePrimary}; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
                   Key Enquiry: ${escapeHtml(l.enquiryQuestion)}
@@ -2176,7 +2180,9 @@ function buildSchemeOfWorkHtml(spec, unitData) {
     <div class="panel" style="border-left-color:#b45309; background:#fffbeb;">
       <h3>3. Complete Print &amp; Digital Classroom Suite</h3>
       <ul>
-        <li><strong>12-Page Classroom Textbook:</strong> Reusable single-column reading book (3 folded A3 sheets).</li>
+        ${isV4Illustrated
+          ? '<li><strong>16-Page Illustrated Classroom Textbook:</strong> Reusable illustrated reading book (4 folded A3 sheets).</li>'
+          : '<li><strong>12-Page Classroom Textbook:</strong> Reusable single-column reading book (3 folded A3 sheets).</li>'}
         <li><strong>16-Page Master Pupil Workbook OR 6 Standalone 2-Page A4 Worksheets:</strong> Generous primary ruled lines.</li>
         <li><strong>4-Page Retrieval Companion (24 Questions) + Interactive Chronology Slider &amp; Oracy Arena.</strong></li>
       </ul>
@@ -2213,7 +2219,7 @@ function buildSchemeOfWorkHtml(spec, unitData) {
             <td style="padding:2.5mm;">${escapeHtml(spec.lessonPeriods[i])}</td>
             <td style="padding:2.5mm;"><strong>${escapeHtml(shortLessonTitle(l.title))}</strong></td>
             <td style="padding:2.5mm;">${escapeHtml(l.enquiryQuestion)}</td>
-            <td style="padding:2.5mm;">TB p.${i + 4} • WB pp.${3 + i * 2}–${4 + i * 2}</td>
+            <td style="padding:2.5mm;">${isV4Illustrated ? `TB pp.${2 + i * 2}–${3 + i * 2}` : `TB p.${i + 4}`} • WB pp.${3 + i * 2}–${4 + i * 2}</td>
           </tr>`
           )
           .join('')}
@@ -2402,19 +2408,40 @@ async function main() {
       const buildAll = process.argv.includes('--all');
       const textbookOnly = process.argv.includes('--textbook-only');
       const worksheetsOnly = process.argv.includes('--worksheets-only');
+      const sowOnly = process.argv.includes('--sow-only');
       [pubUnitDir, srcUnitDir, pubWsDir, srcWsDir, PUB_PDF_DIR, pubUnitPdfDir].forEach((d) =>
         fs.mkdirSync(d, { recursive: true })
       );
 
-      if (buildAll || textbookOnly) {
-        console.log(`🖨️  [1/6] 12-Page Classroom Textbook (${spec.unitId})...`);
+      if (sowOnly) {
+        console.log(`🖨️  6-Page Walk-In Primary Teacher Guide & SOW (${spec.unitId})...`);
         await auditAndPrintPdf(
           browser,
-          buildTextbookHtml(spec, unitData),
-          [path.join(pubUnitDir, 'textbook.html'), path.join(srcUnitDir, 'textbook.html')],
-          [path.join(PUB_PDF_DIR, `${spec.unitId}_textbook.pdf`), path.join(pubUnitPdfDir, `${spec.unitId}_textbook.pdf`)],
-          '.tb-page'
+          buildSchemeOfWorkHtml(spec, unitData),
+          [
+            path.join(pubUnitDir, `${spec.unitId}_scheme_of_work.html`),
+            path.join(srcUnitDir, `${spec.unitId}_scheme_of_work.html`),
+          ],
+          [path.join(PUB_PDF_DIR, `${spec.unitId}_scheme_of_work.pdf`), path.join(pubUnitPdfDir, `${spec.unitId}_scheme_of_work.pdf`)],
+          '.sow-page'
         );
+        continue;
+      }
+
+      if (buildAll || textbookOnly) {
+        if (WORLD_ILLUSTRATED_V4_UNITS.has(spec.unitId)) {
+          console.log(`🖨️  [1/6] 16-Page Illustrated Classroom Textbook (${spec.unitId}, v4)...`);
+          await compileKs2IllustratedTextbook(spec.unitId);
+        } else {
+          console.log(`🖨️  [1/6] 12-Page Classroom Textbook (${spec.unitId})...`);
+          await auditAndPrintPdf(
+            browser,
+            buildTextbookHtml(spec, unitData),
+            [path.join(pubUnitDir, 'textbook.html'), path.join(srcUnitDir, 'textbook.html')],
+            [path.join(PUB_PDF_DIR, `${spec.unitId}_textbook.pdf`), path.join(pubUnitPdfDir, `${spec.unitId}_textbook.pdf`)],
+            '.tb-page'
+          );
+        }
         if (textbookOnly) continue;
       }
 
@@ -2458,7 +2485,10 @@ async function main() {
       await auditAndPrintPdf(
         browser,
         buildSchemeOfWorkHtml(spec, unitData),
-        [path.join(pubUnitDir, `${spec.unitId}_scheme_of_work.html`)],
+        [
+          path.join(pubUnitDir, `${spec.unitId}_scheme_of_work.html`),
+          path.join(srcUnitDir, `${spec.unitId}_scheme_of_work.html`),
+        ],
         [path.join(PUB_PDF_DIR, `${spec.unitId}_scheme_of_work.pdf`), path.join(pubUnitPdfDir, `${spec.unitId}_scheme_of_work.pdf`)],
         '.sow-page'
       );

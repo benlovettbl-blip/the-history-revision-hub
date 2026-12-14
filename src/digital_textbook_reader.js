@@ -38,7 +38,7 @@ function makeKs2TwelvePageBook(unitId, shortTitle, title, period, enquiryTitles)
   };
 }
 
-function makeKs2SixteenPageIllustratedBook(unitId, shortTitle, title, period, enquiryTitles) {
+function makeKs2SixteenPageIllustratedBook(unitId, shortTitle, title, period, enquiryTitles, summarySubtitle = 'How Britain Changed & Picture Word Bank') {
   return {
     unitTitle: title,
     shortTitle,
@@ -61,7 +61,7 @@ function makeKs2SixteenPageIllustratedBook(unitId, shortTitle, title, period, en
           { index: 4, pages: [8, 9], label: 'Lesson 4', subtitle: enquiryTitles[3] },
           { index: 5, pages: [10, 11], label: 'Lesson 5', subtitle: enquiryTitles[4] },
           { index: 6, pages: [12, 13], label: 'Lesson 6', subtitle: enquiryTitles[5] },
-          { index: 7, pages: [14, 15], label: 'Summary & Words', subtitle: 'How Britain Changed & Picture Word Bank' },
+          { index: 7, pages: [14, 15], label: 'Summary & Words', subtitle: summarySubtitle },
           { index: 8, pages: [16], label: 'Back Cover', subtitle: 'Timeline & Big Ideas', isBackCover: true },
         ],
       },
@@ -199,7 +199,7 @@ export const TEXTBOOK_CATALOG = {
       'Iron Age Celts & Hillforts',
     ],
   ),
-  ks2_ancient_egypt: makeKs2TwelvePageBook(
+  ks2_ancient_egypt: makeKs2SixteenPageIllustratedBook(
     'ks2_ancient_egypt',
     'Ancient Egypt',
     'Ancient Egypt: River Nile, Pyramids & Pharaohs (c. 3100–30 BC)',
@@ -212,6 +212,7 @@ export const TEXTBOOK_CATALOG = {
       'Hatshepsut, Nefertiti & Ramesses II',
       'Tutankhamun & Cleopatra VII',
     ],
+    'How Egypt Changed & Picture Word Bank',
   ),
   ks2_ancient_greece: makeKs2TwelvePageBook(
     'ks2_ancient_greece',

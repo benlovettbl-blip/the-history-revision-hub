@@ -143,8 +143,8 @@ export const UNIT_RESOURCES_CATALOG = {
     textbook: {
       title: 'Ancient Egypt Classroom Textbook',
       label: 'Classroom Textbook',
-      pages: '12 Pages',
-      desc: 'Wide-margin primary reading anthology across all 6 enquiries (c. 3100–30 BC), Chronological Spine, and Phonetic Vocabulary Bank.',
+      pages: '16 Pages',
+      desc: 'Illustrated primary reading textbook across all 6 enquiries (c. 3100–30 BC) with River Nile Map, Egyptian Social Pyramid, Picture Word Bank, and Timeline.',
       htmlUrl: '/units/ks2_ancient_egypt/textbook.html',
       pdfUrl: '/pdfs/ks2_ancient_egypt_textbook.pdf',
       downloadName: 'KS2_Ancient_Egypt_Classroom_Textbook.pdf',
@@ -1748,8 +1748,8 @@ export const UNIT_RESOURCES_CATALOG = {
     textbook: {
       title: 'Causes of the Great War Classroom Textbook',
       label: 'Classroom Textbook',
-      pages: '8 Pages',
-      desc: 'Pure narrative classroom textbook covering Bismarckian alliances, Weltpolitik, naval race, and July 1914.',
+      pages: '16 Pages',
+      desc: 'Pure narrative classroom spread textbook covering Bismarckian alliances, Weltpolitik, naval race, and July 1914.',
       htmlUrl: '/units/great_war/textbook.html',
       pdfUrl: '/pdfs/great_war_textbook.pdf',
       downloadName: 'KS3_Causes_of_Great_War_Classroom_Textbook.pdf',
@@ -1758,8 +1758,8 @@ export const UNIT_RESOURCES_CATALOG = {
     workbook: {
       title: 'Causes of the Great War Pupil Workbook',
       label: 'Pupil Workbook',
-      pages: '28 Pages',
-      desc: 'Double-page enquiry spreads with 5-stage chronological spines and causation essay scaffolds.',
+      pages: '16 Pages',
+      desc: 'Core KS3 Edition double-page enquiry spreads, physical art centrefold, blank 1914 atlas, Unexpected Museum finale, and page-matched teacher copy.',
       htmlUrl: '/units/great_war/pupil_workbook.html',
       pdfUrl: '/pdfs/great_war_pupil_workbook.pdf',
       downloadName: 'KS3_Causes_of_Great_War_Pupil_Workbook.pdf',

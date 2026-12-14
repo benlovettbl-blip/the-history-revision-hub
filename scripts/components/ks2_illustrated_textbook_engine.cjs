@@ -780,6 +780,228 @@ function buildVikingLongshipVectorSvg() {
     </svg>`;
 }
 
+const ANCIENT_EGYPT_THEME = {
+  primary: '#0f4c5c',
+  dark: '#0f172a',
+  ink: '#0f172a',
+  accent: '#d97706',
+  tint: '#f0fdfa',
+  tintBorder: '#99f6e4',
+  surface: '#fafaf9',
+  border: '#cbd5e1',
+  muted: '#475569',
+};
+
+function buildAncientEgyptNileVectorMapSvg() {
+  const worldPath = path.join(ROOT_DIR, 'node_modules', 'world-atlas', 'countries-50m.json');
+  const worldTopo = JSON.parse(fs.readFileSync(worldPath, 'utf8'));
+  const byName = new Map();
+  for (const g of worldTopo.objects.countries.geometries) {
+    if (g.properties && g.properties.name) byName.set(g.properties.name, g);
+  }
+
+  const proj = d3Geo.geoMercator().center([30.8, 26.8]).scale(1160).translate([350, 154]);
+  const geoPath = d3Geo.geoPath(proj);
+
+  const neighborNames = ['Libya', 'Sudan', 'Chad', 'Israel', 'Palestine', 'Jordan', 'Saudi Arabia', 'Syria', 'Lebanon', 'Cyprus'];
+  const neighborPaths = neighborNames
+    .map((n) => byName.get(n))
+    .filter(Boolean)
+    .map((g) => geoPath(topojson.feature(worldTopo, g)))
+    .filter(Boolean)
+    .join(' ');
+
+  const egyptGeom = byName.get('Egypt');
+  const egyptPath = egyptGeom ? geoPath(topojson.feature(worldTopo, egyptGeom)) : '';
+
+  const toLine = (coordsArr) =>
+    coordsArr
+      .map((c, idx) => {
+        const [x, y] = proj(c);
+        return `${idx === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`;
+      })
+      .join(' ');
+
+  const nileMainCoords = [
+    [30.55, 20.0],
+    [30.92, 21.35],
+    [31.42, 22.15],
+    [31.63, 22.34],
+    [32.18, 22.85],
+    [32.89, 24.09],
+    [32.92, 24.55],
+    [32.55, 25.30],
+    [32.64, 25.69],
+    [32.78, 26.16],
+    [32.02, 26.20],
+    [31.69, 26.56],
+    [31.18, 27.18],
+    [30.90, 27.65],
+    [30.76, 28.25],
+    [31.11, 29.07],
+    [31.22, 29.87],
+    [31.23, 30.08],
+  ];
+  const nileRosettaCoords = [
+    [31.23, 30.08],
+    [30.92, 30.58],
+    [30.74, 30.95],
+    [30.40, 31.44],
+  ];
+  const nileDamiettaCoords = [
+    [31.23, 30.08],
+    [31.28, 30.58],
+    [31.48, 31.05],
+    [31.84, 31.51],
+  ];
+
+  const nileMainPath = toLine(nileMainCoords);
+  const nileRosettaPath = toLine(nileRosettaCoords);
+  const nileDamiettaPath = toLine(nileDamiettaCoords);
+
+  const kemetDeltaRing = rewindPolygonRingForD3([
+    [31.23, 30.02],
+    [30.15, 31.22],
+    [31.05, 31.56],
+    [32.22, 31.28],
+    [31.23, 30.02],
+  ]);
+  const kemetDeltaPath = geoPath({ type: 'Polygon', coordinates: [kemetDeltaRing] });
+
+  const leftSites = [
+    { name: 'Alexandria', coords: [29.92, 31.20], lx: 218, ly: 52, boxW: 94 },
+    { name: 'Giza & Great Sphinx', coords: [31.08, 30.04], lx: 242, ly: 90, boxW: 158 },
+    { name: 'Amarna', coords: [30.90, 27.65], lx: 246, ly: 174, boxW: 72 },
+    { name: 'Valley of the Kings', coords: [32.54, 25.77], lx: 256, ly: 212, boxW: 148 },
+  ];
+
+  const rightSites = [
+    { name: 'Lower Egypt (Nile Delta)', coords: [31.12, 30.88], rx: 472, ry: 48, boxW: 186 },
+    { name: 'Memphis & Saqqara', coords: [31.26, 29.80], rx: 472, ry: 88, boxW: 162 },
+    { name: 'Thebes (Luxor & Karnak)', coords: [32.74, 25.65], rx: 488, ry: 170, boxW: 184 },
+    { name: 'Aswan (1st Cataract)', coords: [32.89, 24.09], rx: 488, ry: 210, boxW: 162 },
+    { name: 'Abu Simbel', coords: [31.63, 22.34], rx: 488, ry: 250, boxW: 100 },
+  ];
+
+  const leftSvg = leftSites
+    .map((s) => {
+      const [dx, dy] = proj(s.coords);
+      const pillX = s.lx - s.boxW;
+      const pillY = s.ly - 11;
+      return `
+        <line x1="${s.lx}" y1="${s.ly}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="#0f4c5c" stroke-width="1.4" />
+        <rect x="${pillX}" y="${pillY}" width="${s.boxW}" height="22" rx="4" fill="#ffffff" fill-opacity="0.95" stroke="#0f4c5c" stroke-width="1.1" />
+        <text x="${s.lx - 7}" y="${s.ly + 4}" text-anchor="end" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#0f172a">${esc(s.name)}</text>
+        <circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="4.2" fill="#b45309" stroke="#ffffff" stroke-width="1.5" />`;
+    })
+    .join('\n');
+
+  const rightSvg = rightSites
+    .map((s) => {
+      const [dx, dy] = proj(s.coords);
+      const pillY = s.ry - 11;
+      return `
+        <line x1="${s.rx}" y1="${s.ry}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="#0f4c5c" stroke-width="1.4" />
+        <rect x="${s.rx}" y="${pillY}" width="${s.boxW}" height="22" rx="4" fill="#ffffff" fill-opacity="0.95" stroke="#0f4c5c" stroke-width="1.1" />
+        <text x="${s.rx + 7}" y="${s.ry + 4}" text-anchor="start" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#0f172a">${esc(s.name)}</text>
+        <circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="4.2" fill="#b45309" stroke="#ffffff" stroke-width="1.5" />`;
+    })
+    .join('\n');
+
+  return `
+    <svg viewBox="0 0 700 306" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of Ancient Egypt showing the River Nile flowing north from Upper Egypt to Lower Egypt's Nile Delta, fertile Kemet valley, and dry Deshret desert">
+      <defs>
+        <clipPath id="egyptLandClip">
+          <path d="${egyptPath}" />
+        </clipPath>
+        <marker id="nileFlowArrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,1 L7,4 L0,7 Z" fill="#1d4ed8" />
+        </marker>
+      </defs>
+      <rect x="0" y="0" width="700" height="306" fill="#dbeafe" />
+      <g>
+        <path d="${neighborPaths}" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.1" />
+        <path d="${egyptPath}" fill="#fef3c7" stroke="#92400e" stroke-width="1.5" />
+        <g clip-path="url(#egyptLandClip)">
+          <path d="${kemetDeltaPath}" fill="#bbf7d0" stroke="#15803d" stroke-width="1.2" />
+          <path d="${nileMainPath}" fill="none" stroke="#bbf7d0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <path d="${nileMainPath}" fill="none" stroke="#0284c7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="${nileRosettaPath}" fill="none" stroke="#0284c7" stroke-width="2.4" stroke-linecap="round" />
+        <path d="${nileDamiettaPath}" fill="none" stroke="#0284c7" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M 332 238 L 332 186" fill="none" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#nileFlowArrow)" />
+      </g>
+      <g>
+        <text x="355" y="24" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#1e40af">Mediterranean Sea</text>
+        <text x="424" y="148" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#1e40af" style="paint-order: stroke; stroke: rgba(255,255,255,0.88); stroke-width: 3.5px;">Red Sea</text>
+        <text x="112" y="135" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#92400e">Sahara Desert</text>
+        <text x="114" y="256" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#0f4c5c">Upper Egypt (South)</text>
+        <text x="275" y="286" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#1d4ed8">Nile flows north</text>
+        ${leftSvg}
+        ${rightSvg}
+      </g>
+    </svg>`;
+}
+
+function buildEgyptianSocialPyramidNativeHtml(captionText) {
+  const tiers = [
+    {
+      num: '1',
+      cls: 'eg-tier-1',
+      title: 'The Pharaoh',
+      desc: 'Living god-king or queen who kept order and led armies.',
+    },
+    {
+      num: '2',
+      cls: 'eg-tier-2',
+      title: 'Viziers, Priests & Nobles',
+      desc: 'Chief ministers ran taxes and judges; priests cared for temples.',
+    },
+    {
+      num: '3',
+      cls: 'eg-tier-3',
+      title: 'Scribes, Doctors & Officers',
+      desc: 'Read and wrote 700+ hieroglyphs on scrolls and stone.',
+    },
+    {
+      num: '4',
+      cls: 'eg-tier-4',
+      title: 'Skilled Craftworkers & Masons',
+      desc: 'Potters, weavers, blue-glaze artists, and paid pyramid builders.',
+    },
+    {
+      num: '5',
+      cls: 'eg-tier-5',
+      title: 'Peasant Farmers (Over 80%)',
+      desc: 'Grew wheat and flax; paid grain taxes; built tombs in flood season.',
+    },
+  ];
+  const tiersHtml = tiers
+    .map(
+      (t) => `
+        <div class="eg-pyramid-tier ${t.cls}">
+          <span class="eg-tier-num">${t.num}</span>
+          <div class="eg-tier-body">
+            <div class="eg-tier-title">${esc(t.title)}</div>
+            <div class="eg-tier-desc">${esc(t.desc)}</div>
+          </div>
+        </div>`
+    )
+    .join('\n');
+
+  return `
+    <figure class="native-graphic-card ng-pyramid-card">
+      <div class="ng-banner ng-banner-egypt">
+        <span class="ng-banner-title">Who Was Who in Ancient Egypt?</span>
+        <span class="ng-banner-sub">The Social Pyramid • Fewer Rulers at Top, Millions Below</span>
+      </div>
+      <div class="eg-pyramid-stage">
+        ${tiersHtml}
+      </div>
+      <figcaption class="plate-caption">${esc(captionText)}</figcaption>
+    </figure>`;
+}
+
 const NATIVE_PRINT_GRAPHICS = {
   'prehistoric_britain_doggerland_map_ks2.png': (captionText) => `
     <figure class="native-graphic-card d3-native-map d3-doggerland-map">
@@ -902,6 +1124,18 @@ const NATIVE_PRINT_GRAPHICS = {
       </div>
       <figcaption class="plate-caption">${esc(captionText)}</figcaption>
     </figure>`,
+  'ancient_egypt_nile_map_ks2.png': (captionText) => `
+    <figure class="native-graphic-card d3-native-map d3-egypt-map">
+      <div class="d3-map-svg-wrap">
+        ${buildAncientEgyptNileVectorMapSvg()}
+      </div>
+      <div class="d3-map-key">
+        <span class="d3-key-item"><span class="d3-swatch d3-swatch-kemet"></span>Kemet ("Black Land" fertile Nile &amp; Delta)</span>
+        <span class="d3-key-item"><span class="d3-swatch d3-swatch-deshret"></span>Deshret ("Red Land" Sahara Desert)</span>
+      </div>
+      <figcaption class="plate-caption">${esc(captionText)}</figcaption>
+    </figure>`,
+  'egyptian_social_pyramid_ks2.png': (captionText) => buildEgyptianSocialPyramidNativeHtml(captionText),
 };
 
 async function classifyBlockVisual(relUrl, embedAssets = 'inline', unitConfig = {}) {
@@ -1569,6 +1803,209 @@ const ANGLO_SAXONS_BIG_IDEAS = [
   },
 ];
 
+const ANCIENT_EGYPT_FOUR_ERAS = [
+  {
+    num: 1,
+    title: '1. River Villages & Early Kings',
+    dates: 'c. 3500–2686 BC',
+    color: '#0f766e',
+    image: '/units/ks2_ancient_egypt/assets/egyptian_wooden_river_boat.jpg',
+    imagePos: 'center 52%',
+    bullets: [
+      { label: 'Farming', text: 'Summer Nile floods left rich Kemet mud for wheat, flax, and shadufs.' },
+      { label: 'Travel', text: 'Wooden boats drifted north on the current and sailed south with wind.' },
+      { label: 'Big Change', text: 'King Narmer united Upper and Lower Egypt around 3100 BC.' },
+    ],
+  },
+  {
+    num: 2,
+    title: '2. Old Kingdom Pyramid Age',
+    dates: 'c. 2686–2181 BC',
+    color: '#b45309',
+    image: '/units/ks2_ancient_egypt/assets/great_sphinx_giza_khafre.jpg',
+    imagePos: 'center center',
+    bullets: [
+      { label: 'Builders', text: 'Paid skilled workers hauled limestone blocks using wet-sand sledges.' },
+      { label: 'Monuments', text: 'Imhotep built the Step Pyramid before Khufu raised Giza’s Great Pyramid.' },
+      { label: 'Society', text: 'Pharaohs, viziers, priests, and trained scribes ran taxes and grain stores.' },
+    ],
+  },
+  {
+    num: 3,
+    title: '3. New Kingdom Golden Age',
+    dates: 'c. 1550–1070 BC',
+    color: '#0f4c5c',
+    image: '/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg',
+    imagePos: 'center 35%',
+    bullets: [
+      { label: 'Rulers', text: 'Hatshepsut traded with Punt; Akhenaten and Nefertiti honoured sun-disc Aten.' },
+      { label: 'Power', text: 'Ramesses II raced chariots at Kadesh and signed a lasting peace treaty.' },
+      { label: 'Tombs', text: 'Kings cut hidden Valley of the Kings tombs beside Book of the Dead scrolls.' },
+    ],
+  },
+  {
+    num: 4,
+    title: '4. Ptolemaic Egypt & Rediscovery',
+    dates: '332–30 BC & AD 1922',
+    color: '#7c2d12',
+    image: '/units/ks2_ancient_egypt/assets/cleopatra_silver_coin_alexandria.jpg',
+    imgStyle: 'object-fit: contain; background: #292524;',
+    bullets: [
+      { label: 'Alexandria', text: 'Greek-speaking Ptolemaic pharaohs built Alexandria’s library and lighthouse.' },
+      { label: 'Last Pharaoh', text: 'Cleopatra VII spoke nine languages until Rome defeated her fleet in 30 BC.' },
+      { label: 'Discovery', text: 'Champollion cracked hieroglyphs (1822); Carter opened KV62 in 1922.' },
+    ],
+  },
+];
+
+const ANCIENT_EGYPT_PARTNER_CHECKS = [
+  { q: 'Why did Egypt depend on the summer Nile inundation?', page: 'p. 3' },
+  { q: 'How do diggers know paid crews built Giza?', page: 'p. 5' },
+  { q: 'How did Champollion crack hieroglyphs in 1822?', page: 'p. 7' },
+  { q: 'Why did priests leave the heart inside a mummy?', page: 'p. 9' },
+  { q: 'What did Hatshepsut’s ships carry home from Punt?', page: 'p. 11' },
+  { q: 'How did rubble protect Tutankhamun’s tomb KV62?', page: 'p. 13' },
+];
+
+const ANCIENT_EGYPT_PICTURE_WORD_BANK = [
+  {
+    term: 'Inundation',
+    helper: 'In-un-da-tion',
+    def: 'Summer Nile flooding that soaked valley soil and left rich black mud.',
+    image: '/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg',
+    imgStyle: 'object-fit: cover; object-position: 62% 55%;',
+  },
+  {
+    term: 'Shaduf',
+    helper: 'Sha-duf',
+    def: 'Wooden lever with a bucket and heavy weight to lift canal water.',
+    image: '/units/ks2_ancient_egypt/assets/ipuy_shaduf_garden_painting.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 40%;',
+  },
+  {
+    term: 'Pharaoh',
+    helper: 'Pha-raoh',
+    def: 'Supreme ruler of Egypt, honoured in the Old Kingdom as a living god.',
+    image: '/units/ks2_ancient_egypt/assets/seated_statue_pharaoh_khafre.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 15%;',
+  },
+  {
+    term: 'Limestone',
+    helper: 'Lime-stone',
+    def: 'Creamy rock cut in millions of blocks to build Giza’s pyramids.',
+    image: '/units/ks2_ancient_egypt/assets/great_pyramid_limestone_blocks.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Scribe',
+    helper: 'Lesson 3',
+    isLessonTag: true,
+    def: 'Trained writer who recorded taxes and laws on papyrus scrolls.',
+    image: '/units/ks2_ancient_egypt/assets/seated_scribe_statue_louvre.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 22%;',
+  },
+  {
+    term: 'Senet',
+    helper: 'Sen-et',
+    def: 'Popular thirty-square Egyptian board game played with throwing sticks.',
+    image: '/images/upgraded/ks2-world/egypt_l3_srcc_senet_board_amenhotep_iii.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Canopic Jars',
+    helper: 'Ca-nop-ic Jars',
+    def: 'Four carved jars storing lungs, stomach, liver, and intestines.',
+    image: '/units/ks2_ancient_egypt/assets/four_limestone_canopic_jars.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 25%;',
+  },
+  {
+    term: 'Shabti',
+    helper: 'Shab-ti',
+    def: 'Small glazed servant statue placed in tombs to farm in the afterlife.',
+    image: '/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg',
+    imgStyle: 'object-fit: contain; background: #afa69b;',
+  },
+  {
+    term: 'Expedition',
+    helper: 'Ex-pe-di-tion',
+    def: 'Planned royal voyage, like Hatshepsut’s ships sailing to Punt.',
+    image: '/units/ks2_ancient_egypt/assets/queen_hatshepsut_granite_sphinx.jpg',
+    imgStyle: 'object-fit: contain; background: #c2c4c6;',
+  },
+  {
+    term: 'Peace Treaty',
+    helper: 'Peace Trea-ty',
+    def: 'Written royal promise to end fighting, signed by Ramesses II.',
+    image: '/units/ks2_ancient_egypt/assets/kadesh_clay_peace_treaty_tablet.jpg',
+    cropRegion: { left: 40, top: 40, width: 1036, height: 840 },
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Excavation',
+    helper: 'Ex-ca-va-tion',
+    def: 'Carefully digging, brushing, and recording buried clues like tomb KV62.',
+    image: '/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 28%;',
+  },
+  {
+    term: 'Sarcophagus',
+    helper: 'Sar-coph-a-gus',
+    def: 'Heavy stone outer coffin holding nested gold coffins and royal mask.',
+    image: '/units/ks2_ancient_egypt/assets/tutankhamun_golden_death_mask.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 10%;',
+  },
+];
+
+const ANCIENT_EGYPT_MILESTONES = [
+  {
+    date: 'c. 3500–3100 BC',
+    title: 'Four River Cradles & King Narmer',
+    pages: 'pp. 2–3',
+    desc: 'Summer Nile floods left rich Kemet mud where farmers used shadufs, cut papyrus, sailed boats, and united under King Narmer’s Double Crown.',
+  },
+  {
+    date: 'c. 2670–2500 BC',
+    title: 'Imhotep, Giza Pyramids & Great Sphinx',
+    pages: 'pp. 4–5',
+    desc: 'Paid skilled crews used copper chisels, Nile barges, and wet-sand sledges to build Djoser’s Step Pyramid, Khufu’s Great Pyramid, and the Sphinx.',
+  },
+  {
+    date: 'c. 2500–1200 BC',
+    title: 'Social Pyramid, Scribes & Rosetta Stone',
+    pages: 'pp. 6–7',
+    desc: 'From Pharaoh to farmers, Egyptians lived in cool mud-brick homes, played Senet, and carved 700+ hieroglyphs later cracked by Champollion.',
+  },
+  {
+    date: 'c. 2000–1000 BC',
+    title: 'Gods, Mummies & Weighing the Heart',
+    pages: 'pp. 8–9',
+    desc: 'Priests dried bodies with natron over seventy days and packed Canopic jars and shabtis so souls could pass Anubis’s Weighing of the Heart.',
+  },
+  {
+    date: 'c. 1500–1213 BC',
+    title: 'Hatshepsut, Nefertiti & Ramesses II',
+    pages: 'pp. 10–11',
+    desc: 'Hatshepsut traded with Punt, Akhenaten and Nefertiti worshipped sun-disc Aten at Amarna, and Ramesses II signed the Kadesh peace treaty.',
+  },
+  {
+    date: '1332–30 BC & AD 1922',
+    title: 'Tutankhamun’s Tomb & Cleopatra VII',
+    pages: 'pp. 12–13',
+    desc: 'Rubble hid Tutankhamun’s cliff tomb until 1922; Ptolemaic rule under Cleopatra VII ended in 30 BC when Roman armies conquered Egypt.',
+  },
+];
+
+const ANCIENT_EGYPT_BIG_IDEAS = [
+  {
+    label: '1. Why Did Ancient Egypt Last 3,000 Years?:',
+    text: 'Look back at the summer Nile floods, shaduf farms, hieroglyph records, and protective desert borders. Which geographical gift or Egyptian invention did most to keep this civilisation strong?',
+  },
+  {
+    label: '2. How Do Archaeologists Prove the Truth?:',
+    text: 'Paid workers’ bakeries at Giza, the Rosetta Stone, and Tutankhamun’s untouched tomb KV62 overturned old myths. Which primary source best proves how ordinary and royal Egyptians lived?',
+  },
+];
+
 const UNIT_CONFIGS = {
   ks2_stone_to_iron_age: {
     theme: DEFAULT_THEME,
@@ -1696,6 +2133,59 @@ const UNIT_CONFIGS = {
       subtitle: 'Six Big Turning Points from Post-Roman Settlement to 1066',
       milestones: ANGLO_SAXONS_MILESTONES,
       bigIdeas: ANGLO_SAXONS_BIG_IDEAS,
+    },
+  },
+  ks2_ancient_egypt: {
+    theme: ANCIENT_EGYPT_THEME,
+    unitTitle: 'Ancient Egypt',
+    unitHeaderTitle: 'Ancient Egypt',
+    unitSubtitle: 'The River Nile, Pyramids, Pharaohs & Afterlife • c. 3100 – 30 BC',
+    periodLabel: 'c. 3100 – 30 BC',
+    coverImagePosition: 'center 55%',
+    lessonDateFallbacks: {},
+    containImages: ['william_blue_faience_hippo.jpg'],
+    containBgColors: {
+      'william_blue_faience_hippo.jpg': '#d4d4d8',
+      'osiris_isis_horus_gold_triad.jpg': '#262320',
+      'karnak_giant_hypostyle_columns.jpg': '#f8fafc',
+    },
+    imagePositions: {
+      'nile_black_red_land_luxor.jpg': 'center 48%',
+      'sennedjem_tomb_mural_deir.jpg': 'center 42%',
+      'step_pyramid_djoser_saqqara.jpg': 'center 55%',
+      'khufu_great_pyramid_temple.jpg': 'center 52%',
+      'deir_el_medina_workers_village.jpg': 'center 54%',
+      'karnak_carved_hieroglyphs.jpg': 'center 35%',
+      'gilded_wooden_mummy_coffin.jpg': 'center 40%',
+      'dendera_hathor_temple_corridor.jpg': 'center 48%',
+      'hatshepsut_temple_deir_el_bahari.jpg': 'center 38%',
+      'luxor_avenue_of_sphinxes.jpg': 'center 56%',
+      'valley_of_the_kings_cliffs.jpg': 'center 45%',
+      'egypt_l6_blk3_philae_temple_of_isis.jpg': 'center 32%',
+      'tutankhamun_painted_chariot_chest.jpg': 'center 46%',
+    },
+    refStripPage14Label: 'Page 14: How Egypt Changed',
+    page14: {
+      headLeft: 'The Big Picture • River to Empire',
+      headRight: 'How Egypt Changed',
+      title: 'How Egypt Changed',
+      subtitle: 'Compare Nile farming, Giza pyramids, New Kingdom rulers, and Cleopatra’s Alexandria.',
+      eras: ANCIENT_EGYPT_FOUR_ERAS,
+      partnerChecks: ANCIENT_EGYPT_PARTNER_CHECKS,
+    },
+    page15: {
+      headLeft: 'Illustrated Glossary',
+      headRight: 'Picture Word Bank',
+      title: 'Picture Word Bank',
+      subtitle: 'Match each key Ancient Egypt word with its real artefact or place, and clap the syllables aloud.',
+      cards: ANCIENT_EGYPT_PICTURE_WORD_BANK,
+    },
+    page16: {
+      headLeft: 'Ancient Egypt Timeline',
+      title: 'Ancient Egypt Timeline',
+      subtitle: 'Six Big Turning Points from River Cradles to Cleopatra VII & KV62',
+      milestones: ANCIENT_EGYPT_MILESTONES,
+      bigIdeas: ANCIENT_EGYPT_BIG_IDEAS,
     },
   },
 };
@@ -1873,6 +2363,13 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         <div class="part-divider"></div>
         ${renderFullWidthGraphicBlock(3, b3, h3, v3, q3)}
         ${bigQuestionBridgeHtml}`;
+    } else if (unitId === 'ks2_ancient_egypt' && v3.useContain && !v2.useContain) {
+      // Paired 4:3 artefacts/cutouts (Lesson 3 Page 7): Part 2 image-right, Part 3 image-left with uncropped object-fit: contain
+      rightContentHtml = `
+        ${renderSideBySideBlock(2, b2, h2, v2, q2, false)}
+        <div class="part-divider"></div>
+        ${renderSideBySideBlock(3, b3, h3, v3, q3, true)}
+        ${bigQuestionBridgeHtml}`;
     } else if (v3.isPortrait) {
       // Portrait Part 3 (Lesson 3 Heel Stone): Part 2 wide panoramic showcase above, enlarged 60mm portrait side-by-side below
       rightContentHtml = `
@@ -1890,9 +2387,18 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     }
 
     const p1ImgStyle = v1.isGraphic || v1.isPortrait || v1.useContain
-      ? 'object-fit: contain; background: #ffffff;'
+      ? `object-fit: contain; background: ${esc(v1.containBg || '#ffffff')};`
       : `object-fit: cover; object-position: ${esc(v1.imgPos || 'center 45%')};`;
     const leadWrapClass = v1.useContain ? 'lead-img-wrap lead-img-contain' : 'lead-img-wrap';
+    const leadVisualHtml = v1.isNativeGraphic
+      ? `<div class="lead-native-wrap">${v1.nativeRenderer(b1.caption || b1.image_caption)}</div>`
+      : `
+      <figure class="lead-feature">
+        <div class="${leadWrapClass}">
+          <img src="${v1.dataUri}" alt="${esc(b1.image_alt || b1.caption)}" style="${p1ImgStyle}" />
+        </div>
+        <figcaption class="plate-caption">${esc(b1.caption || b1.image_caption)}</figcaption>
+      </figure>`;
 
     spreadHtmlParts.push(`
   <!-- LESSON ${lessonNum} SPREAD: PAGES ${leftPageNum}–${rightPageNum} -->
@@ -1917,12 +2423,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         ${formatStoryParagraphs(b1.text || b1.content)}
       </div>
       ${renderPauseCheck(q1)}
-      <figure class="lead-feature">
-        <div class="${leadWrapClass}">
-          <img src="${v1.dataUri}" alt="${esc(b1.image_alt || b1.caption)}" style="${p1ImgStyle}" />
-        </div>
-        <figcaption class="plate-caption">${esc(b1.caption || b1.image_caption)}</figcaption>
-      </figure>
+      ${leadVisualHtml}
     </section>
 
     <div class="words-spot-strip">
@@ -1981,7 +2482,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     fourAgesHtmlParts.push(`
       <div class="era-row" style="border-left: 5px solid ${esc(era.color)};">
         <div class="era-thumb">
-          <img src="${uri}" alt="${esc(era.title)}" style="object-position: ${esc(era.imagePos || 'center center')};" />
+          <img src="${uri}" alt="${esc(era.title)}" style="${era.imgStyle ? esc(era.imgStyle) : `object-position: ${esc(era.imagePos || 'center center')};`}" />
         </div>
         <div class="era-content">
           <div class="era-hdr">
@@ -2829,6 +3330,14 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       background: #bbf7d0;
       border: 1.2px solid #15803d;
     }
+    .d3-swatch-kemet {
+      background: #bbf7d0;
+      border: 1.2px solid #15803d;
+    }
+    .d3-swatch-deshret {
+      background: #fef3c7;
+      border: 1.2px solid #92400e;
+    }
     .d3-line-swatch {
       width: 5.5mm;
       height: 2.5px;
@@ -3100,6 +3609,118 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     }
     .unit-ks2_romans .has-two-photos .showcase-tall .showcase-img-wrap {
       height: 56mm;
+    }
+
+    /* Ancient Egypt Left-Page Native Social Pyramid, Right-Page Balancing & Single-Row Words to Spot */
+    .lead-native-wrap {
+      margin: auto 0;
+      flex-shrink: 0;
+    }
+    .ng-banner-egypt {
+      background: linear-gradient(90deg, #0f172a 0%, #0f4c5c 62%, #b45309 100%);
+    }
+    .eg-pyramid-stage {
+      padding: 2.2mm 3mm;
+      background: linear-gradient(180deg, #f0fdfa 0%, #fffbeb 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.7mm;
+    }
+    .eg-pyramid-tier {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+      background: #ffffff;
+      border: 1.3px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 1.4mm 2.4mm;
+    }
+    .eg-tier-1 { width: 58%; border-left: 4.5px solid #b45309; background: #fffbeb; }
+    .eg-tier-2 { width: 69%; border-left: 4.5px solid #0f4c5c; }
+    .eg-tier-3 { width: 80%; border-left: 4.5px solid #0284c7; }
+    .eg-tier-4 { width: 90%; border-left: 4.5px solid #0f766e; }
+    .eg-tier-5 { width: 100%; border-left: 4.5px solid #78350f; background: #fafaf9; }
+    .eg-tier-num {
+      width: 5mm;
+      height: 5mm;
+      border-radius: 999px;
+      background: #0f4c5c;
+      color: #ffffff;
+      font-size: 9.6pt;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .eg-tier-1 .eg-tier-num { background: #b45309; }
+    .eg-tier-5 .eg-tier-num { background: #78350f; }
+    .eg-tier-body {
+      min-width: 0;
+      flex: 1;
+    }
+    .eg-tier-title {
+      font-size: 9.8pt;
+      font-weight: 700;
+      line-height: 1.18;
+      color: #0f172a;
+    }
+    .eg-tier-desc {
+      font-size: 9.6pt;
+      font-weight: 400;
+      line-height: 1.22;
+      color: #334155;
+    }
+
+    .unit-ks2_ancient_egypt .words-spot-strip {
+      gap: 1.6mm;
+      padding: 1.4mm 2mm;
+    }
+    .unit-ks2_ancient_egypt .words-spot-hdr {
+      font-size: 8.4pt;
+    }
+    .unit-ks2_ancient_egypt .words-spot-ref {
+      font-size: 7.7pt;
+    }
+    .unit-ks2_ancient_egypt .words-spot-list {
+      gap: 1.05mm;
+      font-size: 8.1pt;
+    }
+    .unit-ks2_ancient_egypt .spot-pill {
+      padding: 0.75mm 1.5mm;
+    }
+    .unit-ks2_ancient_egypt #page-12 .lead-img-wrap {
+      height: 94mm;
+    }
+    .unit-ks2_ancient_egypt #page-9 .landscape-media .side-img-wrap img {
+      transform: scale(1.12);
+    }
+    .unit-ks2_ancient_egypt .has-map-bottom .landscape-media .side-img-wrap {
+      height: 44mm;
+    }
+    .unit-ks2_ancient_egypt .has-two-photos .recto-body {
+      gap: 2.8mm;
+    }
+    .unit-ks2_ancient_egypt .has-two-photos .part-block {
+      gap: 1.7mm;
+    }
+    .unit-ks2_ancient_egypt .has-two-photos .split-row-img-right {
+      grid-template-columns: 112mm 69mm;
+      gap: 4mm;
+    }
+    .unit-ks2_ancient_egypt .has-two-photos .split-row-img-left {
+      grid-template-columns: 76mm 105mm;
+      gap: 4mm;
+    }
+    .unit-ks2_ancient_egypt .has-two-photos .portrait-media .side-img-wrap {
+      height: 76mm;
+    }
+    .unit-ks2_ancient_egypt .has-two-photos .landscape-media .side-img-wrap {
+      height: 58mm;
+    }
+    .unit-ks2_ancient_egypt .has-two-photos .showcase-tall .showcase-img-wrap {
+      height: 67mm;
     }
 
     .big-q-bridge {
