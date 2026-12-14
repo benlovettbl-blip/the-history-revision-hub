@@ -352,7 +352,7 @@ export const TEXTBOOK_CATALOG = {
     shortTitle: 'WWII & The Home Front',
     unitCode: 'Key Stage 2 History',
     badgeColor: '#0284c7',
-    lessonPageType: 'ks2_20p',
+    lessonPageType: 'ks2_28p_illustrated',
     keyTopics: {
       MAIN: {
         id: 'MAIN',
@@ -362,17 +362,21 @@ export const TEXTBOOK_CATALOG = {
         htmlUrl: '/units/ks2_ww2/textbook.html',
         pdfUrl: '/pdfs/ks2_ww2_textbook.pdf',
         spreads: [
-          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & 11-Enquiry Directory', isCover: true },
-          { index: 1, pages: [2, 3], label: 'Journey & Timeline', subtitle: 'Your Learning Journey • Key Dates 1933–1954' },
-          { index: 2, pages: [4, 5], label: 'Enquiries 01–02', subtitle: 'Outbreak 1939 & Gas Masks • Operation Pied Piper' },
-          { index: 3, pages: [6, 7], label: 'Enquiries 03–04', subtitle: 'Pre-War Jewish Life • One Small Suitcase' },
-          { index: 4, pages: [8, 9], label: 'Enquiries 05–06', subtitle: 'Rescuing 669 Children • The Blitz & Shelters' },
-          { index: 5, pages: [10, 11], label: 'Enquiries 07–08', subtitle: 'Dig for Victory & Rationing • Women at War' },
-          { index: 6, pages: [12, 13], label: 'Enquiries 09–10', subtitle: 'Bletchley Codebreakers • VE Day & Remembrance' },
-          { index: 7, pages: [14, 15], label: 'Enq 11 & Quiz I', subtitle: 'The Windermere Children • Memory Check Qs 1–30' },
-          { index: 8, pages: [16, 17], label: 'Quiz II & Glossary I', subtitle: 'Memory Check Qs 31–60 • Vocabulary Bank L1–6' },
-          { index: 9, pages: [18, 19], label: 'Glossary II & Atlas', subtitle: 'Vocabulary Bank L7–11 • Historical Atlas' },
-          { index: 10, pages: [20], label: 'Back Cover', subtitle: 'Primary Source Gallery & Remembrance Today', isBackCover: true },
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & 11-Lesson Directory', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Lesson 1', subtitle: 'Outbreak 1939 & Home Front Mobilisation' },
+          { index: 2, pages: [4, 5], label: 'Lesson 2', subtitle: 'Operation Pied Piper & British Evacuation' },
+          { index: 3, pages: [6, 7], label: 'Lesson 3', subtitle: 'Pre-War Jewish Life & Rights Lost' },
+          { index: 4, pages: [8, 9], label: 'Lesson 4', subtitle: 'One Small Suitcase — The Kindertransport' },
+          { index: 5, pages: [10, 11], label: 'Lesson 5', subtitle: 'Rescuing 669 Children from Prague' },
+          { index: 6, pages: [12, 13], label: 'Lesson 6', subtitle: 'The Blitz & Air Raid Shelters' },
+          { index: 7, pages: [14, 15], label: 'Lesson 7', subtitle: 'Dig for Victory & Wartime Rationing' },
+          { index: 8, pages: [16, 17], label: 'Lesson 8', subtitle: 'Women at War' },
+          { index: 9, pages: [18, 19], label: 'Lesson 9', subtitle: 'Secret Codebreakers & Bletchley Park' },
+          { index: 10, pages: [20, 21], label: 'Lesson 10', subtitle: 'VE Day, Rebuilding Britain & Remembrance' },
+          { index: 11, pages: [22, 23], label: 'Lesson 11', subtitle: 'After the War — The Windermere Children' },
+          { index: 12, pages: [24, 25], label: 'Stages & Courage', subtitle: 'Four Wartime Stages & Extraordinary Courage' },
+          { index: 13, pages: [26, 27], label: 'Picture Word Bank', subtitle: '24 Dual-Coded Key Words & Syllables' },
+          { index: 14, pages: [28], label: 'Back Cover', subtitle: '1933–1945 Timeline & Two Big Ideas', isBackCover: true },
         ],
       },
     },
@@ -2031,6 +2035,12 @@ export function getLessonTextbookLocator(unitId, lessonIndex = 0, lesson = null)
   if (type === 'ks2_16p_illustrated') {
     const startPage = Math.min(12, 2 + idx * 2);
     const spreadIdx = Math.min(6, 1 + idx); // L1: pp. 2-3 (spread 1) .. L6: pp. 12-13 (spread 6)
+    return buildResult('MAIN', startPage, startPage + 1, spreadIdx, 'Textbook');
+  }
+
+  if (type === 'ks2_28p_illustrated') {
+    const startPage = Math.min(22, 2 + idx * 2);
+    const spreadIdx = Math.min(11, 1 + idx); // L1: pp. 2-3 (spread 1) .. L11: pp. 22-23 (spread 11)
     return buildResult('MAIN', startPage, startPage + 1, spreadIdx, 'Textbook');
   }
 

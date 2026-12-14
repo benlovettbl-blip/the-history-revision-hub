@@ -264,7 +264,13 @@ function loadWorldAtlas() {
     for (const g of worldTopo.objects.countries.geometries) {
       if (g.properties && g.properties.name) byName.set(g.properties.name, g);
     }
-    _cachedWorldAtlas = { worldTopo, byName };
+    const world110Path = path.join(ROOT_DIR, 'node_modules', 'world-atlas', 'countries-110m.json');
+    const worldTopo110 = JSON.parse(fs.readFileSync(world110Path, 'utf8'));
+    const byName110 = new Map();
+    for (const g of worldTopo110.objects.countries.geometries) {
+      if (g.properties && g.properties.name) byName110.set(g.properties.name, g);
+    }
+    _cachedWorldAtlas = { worldTopo, byName, worldTopo110, byName110 };
   }
   return _cachedWorldAtlas;
 }
@@ -1026,6 +1032,7 @@ const WAVE_1_UNIT_BUNDLES = [
   require('./ks2_units/ks2_victorian_britain.cjs'),
   require('./ks2_units/ks2_crime_and_punishment.cjs'),
   require('./ks2_units/ks2_local_history_detective.cjs'),
+  require('./ks2_units/ks2_ww2.cjs'),
 ].map((createUnitBundle) =>
   createUnitBundle({
     esc,
@@ -2234,8 +2241,8 @@ const SPEECH_BUBBLE_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill=
 const ARROW_DOWN_SVG = `<svg width="14" height="12" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v14"/><path d="M6 11l6 6 6-6"/></svg>`;
 
 async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
-  if (!unitData || !Array.isArray(unitData.lessons) || unitData.lessons.length !== 6) {
-    throw new Error('KS2 Illustrated 16-Page Textbook requires a 6-lesson unit.');
+  if (!unitData || !Array.isArray(unitData.lessons) || (unitData.lessons.length !== 6 && unitData.lessons.length !== 11)) {
+    throw new Error('KS2 Illustrated Textbook requires a 6-lesson (16p) or 11-lesson (28p) unit.');
   }
 
   normalizeUnitLessonEnquiries(unitData);
@@ -2256,6 +2263,18 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
   const coverCaption = unitConfig.coverCaptionOverride || unitData.cover_caption || '';
 
   const lessons = unitData.lessons;
+  const totalLessons = lessons.length;
+  const is28Page = totalLessons === 11;
+  const totalPages = is28Page ? 28 : 16;
+  const totalSheets = totalPages / 4;
+  const summaryPageNum = 2 + totalLessons * 2;
+  const extraSummaryPageNum = is28Page ? summaryPageNum + 1 : null;
+  const wordBankPage1Num = extraSummaryPageNum ? extraSummaryPageNum + 1 : summaryPageNum + 1;
+  const wordBankPage2Num = is28Page ? wordBankPage1Num + 1 : null;
+  const backCoverPageNum = totalPages;
+  const wordBankRefLabel = wordBankPage2Num
+    ? `pp. ${wordBankPage1Num}–${wordBankPage2Num}`
+    : `Page ${wordBankPage1Num}`;
 
   // Build 6 Facing 2-Page Lesson Spreads (Pages 2..13)
   const spreadHtmlParts = [];
@@ -2395,6 +2414,11 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         <span class="bridge-label">Answer Our Big Question:</span> ${esc(lesson.enquiryQuestion)} <span class="bridge-hint">(Use Parts 1–3!)</span>
       </div>`;
 
+    const rightVoice = unitConfig.rightVoices && unitConfig.rightVoices[lessonNum];
+    const rightVoiceHtml = rightVoice
+      ? `<div class="right-voice-box"><span class="right-voice-badge">Real Words • ${esc(rightVoice.speaker)}:</span> “${esc(rightVoice.quote)}”</div>`
+      : '';
+
     let rightContentHtml = '';
     if (v2.isGraphic && !v3.isGraphic) {
       rightContentHtml = `
@@ -2408,8 +2432,16 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         <div class="part-divider"></div>
         ${renderFullWidthGraphicBlock(3, b3, h3, v3, q3)}
         ${bigQuestionBridgeHtml}`;
-    } else if (unitId === 'ks2_ancient_egypt' && v3.useContain && !v2.useContain) {
-      // Paired 4:3 artefacts/cutouts (Lesson 3 Page 7): Part 2 image-right, Part 3 image-left with uncropped object-fit: contain
+    } else if (unitConfig.alternateSideBySideRightPages) {
+      // Alternating natural 4:3/portrait side-by-side rhythm (Part 2 photo-right, Part 3 photo-left) — zero narrow letterbox crops
+      rightContentHtml = `
+        ${renderSideBySideBlock(2, b2, h2, v2, q2, false)}
+        <div class="part-divider"></div>
+        ${renderSideBySideBlock(3, b3, h3, v3, q3, true)}
+        ${rightVoiceHtml}
+        ${bigQuestionBridgeHtml}`;
+    } else if ((unitId === 'ks2_ancient_egypt' && v3.useContain && !v2.useContain) || (v2.isPortrait && v3.useContain)) {
+      // Paired 4:3 artefacts/cutouts (e.g. Egypt L3 p.7, WW2 L7 p.15): Part 2 image-right, Part 3 image-left with uncropped object-fit: contain
       rightContentHtml = `
         ${renderSideBySideBlock(2, b2, h2, v2, q2, false)}
         <div class="part-divider"></div>
@@ -2452,12 +2484,17 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         <figcaption class="plate-caption">${esc(b1.caption || b1.image_caption)}</figcaption>
       </figure>`;
 
+    const leftCallout = unitConfig.leftCallouts && unitConfig.leftCallouts[lessonNum];
+    const leftCalloutHtml = leftCallout
+      ? `<div class="left-callout-box"><span class="left-callout-badge">${esc(leftCallout.badge)}</span> <span class="left-callout-text">${esc(leftCallout.text)}</span></div>`
+      : '';
+
     spreadHtmlParts.push(`
   <!-- LESSON ${lessonNum} SPREAD: PAGES ${leftPageNum}–${rightPageNum} -->
   <div class="tb-page page-verso lesson-verso" data-page="${leftPageNum}" id="page-${leftPageNum}">
     <div class="tb-head">
       <span>${esc(unitHeaderTitle)} • ${esc(periodLabel)}</span>
-      <span>Lesson ${lessonNum} of 6</span>
+      <span>Lesson ${lessonNum} of ${totalLessons}</span>
     </div>
 
     <header class="chapter-opener">
@@ -2476,19 +2513,20 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       </div>
       ${renderPauseCheck(q1)}
       ${leadVisualHtml}
+      ${leftCalloutHtml}
     </section>
 
     <div class="words-spot-strip">
       <div class="words-spot-hdr">
         <span>Words to Spot</span>
-        <span class="words-spot-ref">Picture Word Bank • Page 15</span>
+        <span class="words-spot-ref">Picture Word Bank • ${wordBankRefLabel}</span>
       </div>
       <div class="words-spot-list">${wordsList}</div>
     </div>
 
     <div class="tb-foot">
       <span>HistoryStep • Key Stage 2 Illustrated Textbook</span>
-      <span class="tb-pg-pill">Page ${leftPageNum} of 16</span>
+      <span class="tb-pg-pill">Page ${leftPageNum} of ${totalPages}</span>
     </div>
   </div>
 
@@ -2504,34 +2542,30 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
 
     <div class="tb-foot">
       <span>HistoryStep • Key Stage 2 Illustrated Textbook</span>
-      <span class="tb-pg-pill">Page ${rightPageNum} of 16</span>
+      <span class="tb-pg-pill">Page ${rightPageNum} of ${totalPages}</span>
     </div>
   </div>`);
   }
   const spreadsHtml = spreadHtmlParts.join('\n');
 
-  // Page 14: Visual Consolidation Spread
-  const page14Cfg = unitConfig.page14 || UNIT_CONFIGS.ks2_stone_to_iron_age.page14;
-  const fourAges = options.fourAges || page14Cfg.eras;
-  const partnerChecks = options.partnerChecks || page14Cfg.partnerChecks;
-
-  const fourAgesHtmlParts = [];
-  for (let idx = 0; idx < fourAges.length; idx++) {
-    const era = fourAges[idx];
-    const uri = await resolveImageSrc(era.image, embedAssets, 400);
-    const arrowHtml =
-      idx < fourAges.length - 1
-        ? `<div class="era-arrow-row" aria-hidden="true">${ARROW_DOWN_SVG}</div>`
-        : '';
-    const bulletsHtml = Array.isArray(era.bullets)
-      ? era.bullets
-          .map((b) => `<div class="era-bullet"><strong>${esc(b.label)}:</strong> ${esc(b.text)}</div>`)
-          .join('\n            ')
-      : `<div class="era-bullet"><strong>Homes:</strong> ${esc(era.homes)}</div>
+  async function renderSummaryPageHtml({ pageNum, pageSideClass, cfg, eras, partnerChecks }) {
+    const fourAgesHtmlParts = [];
+    for (let idx = 0; idx < eras.length; idx++) {
+      const era = eras[idx];
+      const uri = await resolveImageSrc(era.image, embedAssets, 400);
+      const arrowHtml =
+        idx < eras.length - 1
+          ? `<div class="era-arrow-row" aria-hidden="true">${ARROW_DOWN_SVG}</div>`
+          : '';
+      const bulletsHtml = Array.isArray(era.bullets)
+        ? era.bullets
+            .map((b) => `<div class="era-bullet"><strong>${esc(b.label)}:</strong> ${esc(b.text)}</div>`)
+            .join('\n            ')
+        : `<div class="era-bullet"><strong>Homes:</strong> ${esc(era.homes)}</div>
             <div class="era-bullet"><strong>Food &amp; Tools:</strong> ${esc(era.tools)}</div>
             <div class="era-bullet"><strong>Big Change:</strong> ${esc(era.change)}</div>`;
 
-    fourAgesHtmlParts.push(`
+      fourAgesHtmlParts.push(`
       <div class="era-row" style="border-left: 5px solid ${esc(era.color)};">
         <div class="era-thumb">
           <img src="${uri}" alt="${esc(era.title)}" style="${era.imgStyle ? esc(era.imgStyle) : `object-position: ${esc(era.imagePos || 'center center')};`}" />
@@ -2547,33 +2581,61 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         </div>
       </div>
       ${arrowHtml}`);
-  }
-  const fourAgesHtml = fourAgesHtmlParts.join('\n');
-
-  const partnerChecksHtml = partnerChecks
-    .map(
-      (pc, idx) => `
+    }
+    const partnerChecksHtml = partnerChecks
+      .map(
+        (pc, idx) => `
       <div class="pc-item">
         <span class="pc-num">${idx + 1}.</span>
         <span class="pc-text">${esc(pc.q)} <span class="pc-page">(${esc(pc.page)})</span></span>
       </div>`
-    )
-    .join('\n');
+      )
+      .join('\n');
+    const checksHeading =
+      cfg.partnerChecksTitle || `${partnerChecks.length} Quick Partner Checks (Talk Together — Do Not Write in This Book)`;
 
-  // Page 15: Illustrated Glossary — "Picture Word Bank" (12 Dual-Coded Cards >= 10pt)
-  const page15Cfg = unitConfig.page15 || UNIT_CONFIGS.ks2_stone_to_iron_age.page15;
-  const wordBankEntries = options.pictureWordBank || page15Cfg.cards;
-  const wordBankHtmlParts = [];
-  for (const item of wordBankEntries) {
-    let uri = '';
-    if (item.cropRegion) {
-      const prepped = await prepareGraphicDataUri(item.image, item.cropRegion, embedAssets);
-      uri = prepped.dataUri;
-    } else {
-      uri = await resolveImageSrc(item.image, embedAssets, 400);
-    }
-    const rightClass = item.isLessonTag ? 'pwb-lesson-tag' : 'pwb-syl';
-    wordBankHtmlParts.push(`
+    return `
+  <div class="tb-page ${pageSideClass} ref-page" data-page="${pageNum}" id="page-${pageNum}">
+    <div class="tb-head">
+      <span>${esc(cfg.headLeft)}</span>
+      <span>${esc(cfg.headRight)}</span>
+    </div>
+
+    <div class="ref-hdr-block">
+      <h2 class="ref-title">${esc(cfg.title)}</h2>
+      <p class="ref-subtitle">${esc(cfg.subtitle)}</p>
+    </div>
+
+    <div class="four-ages-wrap">
+      ${fourAgesHtmlParts.join('\n')}
+    </div>
+
+    <div class="partner-checks-card">
+      <div class="pc-hdr">${esc(checksHeading)}</div>
+      <div class="pc-grid">
+        ${partnerChecksHtml}
+      </div>
+    </div>
+
+    <div class="tb-foot">
+      <span>HistoryStep • Key Stage 2 Illustrated Textbook</span>
+      <span class="tb-pg-pill">Page ${pageNum} of ${totalPages}</span>
+    </div>
+  </div>`;
+  }
+
+  async function renderWordBankPageHtml({ pageNum, pageSideClass, cfg, cards }) {
+    const wordBankHtmlParts = [];
+    for (const item of cards) {
+      let uri = '';
+      if (item.cropRegion) {
+        const prepped = await prepareGraphicDataUri(item.image, item.cropRegion, embedAssets);
+        uri = prepped.dataUri;
+      } else {
+        uri = await resolveImageSrc(item.image, embedAssets, 400);
+      }
+      const rightClass = item.isLessonTag ? 'pwb-lesson-tag' : 'pwb-syl';
+      wordBankHtmlParts.push(`
       <div class="pwb-card">
         <div class="pwb-thumb">
           <img src="${uri}" alt="${esc(item.term)}" style="${esc(item.imgStyle || 'object-fit: cover;')}" />
@@ -2586,10 +2648,77 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
           <div class="pwb-def">${esc(item.def)}</div>
         </div>
       </div>`);
-  }
-  const wordBankHtml = wordBankHtmlParts.join('\n');
+    }
 
-  // Page 16: Back Cover Timeline Spine & Big Ideas (>= 10pt Lexend everywhere)
+    return `
+  <div class="tb-page ${pageSideClass} ref-page" data-page="${pageNum}" id="page-${pageNum}">
+    <div class="tb-head">
+      <span>${esc(cfg.headLeft)}</span>
+      <span>${esc(cfg.headRight)}</span>
+    </div>
+
+    <div class="ref-hdr-block">
+      <h2 class="ref-title">${esc(cfg.title)}</h2>
+      <p class="ref-subtitle">${esc(cfg.subtitle)}</p>
+    </div>
+
+    <div class="pwb-grid">
+      ${wordBankHtmlParts.join('\n')}
+    </div>
+
+    <div class="tb-foot">
+      <span>HistoryStep • Key Stage 2 Illustrated Textbook</span>
+      <span class="tb-pg-pill">Page ${pageNum} of ${totalPages}</span>
+    </div>
+  </div>`;
+  }
+
+  // Reference Spreads (pp. 14–15 for 16p, or pp. 24–27 for 28p)
+  const page14Cfg = unitConfig.page14 || UNIT_CONFIGS.ks2_stone_to_iron_age.page14;
+  const page15Cfg = unitConfig.page15 || UNIT_CONFIGS.ks2_stone_to_iron_age.page15;
+
+  const refPagesParts = [];
+  refPagesParts.push(
+    await renderSummaryPageHtml({
+      pageNum: summaryPageNum,
+      pageSideClass: 'page-verso',
+      cfg: page14Cfg,
+      eras: options.fourAges || page14Cfg.eras,
+      partnerChecks: options.partnerChecks || page14Cfg.partnerChecks,
+    })
+  );
+  if (extraSummaryPageNum && unitConfig.page25) {
+    refPagesParts.push(
+      await renderSummaryPageHtml({
+        pageNum: extraSummaryPageNum,
+        pageSideClass: 'page-recto',
+        cfg: unitConfig.page25,
+        eras: unitConfig.page25.eras,
+        partnerChecks: unitConfig.page25.partnerChecks,
+      })
+    );
+  }
+  refPagesParts.push(
+    await renderWordBankPageHtml({
+      pageNum: wordBankPage1Num,
+      pageSideClass: is28Page ? 'page-verso' : 'page-recto',
+      cfg: page15Cfg,
+      cards: options.pictureWordBank || page15Cfg.cards,
+    })
+  );
+  if (wordBankPage2Num && unitConfig.page27) {
+    refPagesParts.push(
+      await renderWordBankPageHtml({
+        pageNum: wordBankPage2Num,
+        pageSideClass: 'page-recto',
+        cfg: unitConfig.page27,
+        cards: unitConfig.page27.cards,
+      })
+    );
+  }
+  const refPagesHtml = refPagesParts.join('\n');
+
+  // Outside Back Cover Timeline Spine & Big Ideas (p. 16 or p. 28, >= 10pt Lexend everywhere)
   const page16Cfg = unitConfig.page16 || UNIT_CONFIGS.ks2_stone_to_iron_age.page16;
   const milestones = options.milestones || page16Cfg.milestones;
   const bigIdeas = options.bigIdeas || page16Cfg.bigIdeas;
@@ -2611,18 +2740,18 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     )
     .join('\n');
 
-  const tocHtml = lessons
-    .map((lesson, idx) => {
-      const lessonNum = idx + 1;
-      const parsed = cleanLessonDisplayTitle(lesson.title);
-      const cleanTitle = parsed.cleanTitle;
-      const dateLabel =
-        parsed.dateLabel ||
-        (unitConfig.lessonDateFallbacks && unitConfig.lessonDateFallbacks[lessonNum]) ||
-        '';
-      const pStart = 2 + idx * 2;
-      const pEnd = pStart + 1;
-      return `
+  const tocItems = lessons.map((lesson, idx) => {
+    const lessonNum = idx + 1;
+    const parsed = cleanLessonDisplayTitle(lesson.title);
+    const cleanTitle =
+      (unitConfig.coverChapterTitles && unitConfig.coverChapterTitles[lessonNum]) || parsed.cleanTitle;
+    const dateLabel =
+      parsed.dateLabel ||
+      (unitConfig.lessonDateFallbacks && unitConfig.lessonDateFallbacks[lessonNum]) ||
+      '';
+    const pStart = 2 + idx * 2;
+    const pEnd = pStart + 1;
+    return `
       <div class="toc-card">
         <div class="toc-top">
           <span class="toc-num">Lesson ${lessonNum}</span>
@@ -2631,14 +2760,25 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         <div class="toc-title">${esc(cleanTitle)}</div>
         ${dateLabel ? `<div class="toc-date">${esc(dateLabel)}</div>` : ''}
       </div>`;
-    })
-    .join('\n');
+  });
+  if (is28Page) {
+    tocItems.push(`
+      <div class="toc-card toc-card-ref">
+        <div class="toc-top">
+          <span class="toc-num">Reference</span>
+          <span class="toc-pages">Pages 24–28</span>
+        </div>
+        <div class="toc-title">4 Stages, 24 Key Words &amp; Timeline</div>
+        <div class="toc-date">Partner Checks &amp; Big Ideas</div>
+      </div>`);
+  }
+  const tocHtml = tocItems.join('\n');
 
   return `<!DOCTYPE html>
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <title>${esc(unitCoverTitle)} • 16-Page Illustrated KS2 Classroom Textbook</title>
+  <title>${esc(unitCoverTitle)} • ${totalPages}-Page Illustrated KS2 Classroom Textbook</title>
   <style>
     ${fontCss}
 
@@ -2680,6 +2820,9 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       flex-direction: column;
       align-items: center;
       letter-spacing: 0.005em;
+    }
+    .tb-page em, .tb-page i {
+      font-style: normal;
     }
 
     .screen-toolbar {
@@ -3128,6 +3271,39 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     .pause-q {
       font-weight: 500;
       color: #1e293b;
+    }
+    .left-callout-box {
+      font-size: 9.8pt;
+      line-height: 1.32;
+      color: #1e293b;
+      background: var(--tb-tint);
+      border: 1.2px solid var(--tb-tint-border);
+      border-left: 4px solid var(--tb-accent);
+      border-radius: 6px;
+      padding: 1.7mm 2.8mm;
+      flex-shrink: 0;
+    }
+    .left-callout-badge {
+      font-weight: 700;
+      color: var(--tb-primary);
+      margin-right: 0.8mm;
+    }
+    .right-voice-box {
+      font-size: 9.8pt;
+      line-height: 1.32;
+      font-style: normal;
+      color: #1e293b;
+      background: #fffbeb;
+      border: 1.2px solid #fcd34d;
+      border-left: 4px solid var(--tb-accent);
+      border-radius: 6px;
+      padding: 1.8mm 2.8mm;
+      flex-shrink: 0;
+    }
+    .right-voice-badge {
+      font-weight: 700;
+      color: #92400e;
+      margin-right: 0.8mm;
     }
 
     .lead-feature {
@@ -4143,11 +4319,11 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
 </head>
 <body class="unit-${esc(unitId)}">
   <div class="screen-toolbar">
-    <div>${esc(unitCoverTitle)} • 16-Page Illustrated KS2 Classroom Textbook</div>
+    <div>${esc(unitCoverTitle)} • ${totalPages}-Page Illustrated KS2 Classroom Textbook</div>
     <div class="toolbar-actions">
       <a href="/?view=lessons&amp;unit=${esc(unitId)}">← Back to Unit Hub</a>
       <a href="/pdfs/${esc(unitId)}_textbook.pdf" download>⬇ Download PDF</a>
-      <button onclick="window.print()">🖨 Print A3 Booklet (4 Sheets)</button>
+      <button onclick="window.print()">🖨 Print A3 Booklet (${totalSheets} Sheets)</button>
     </div>
   </div>
 
@@ -4184,73 +4360,24 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       <div class="cover-ref-strip">
         <span class="cover-ref-item">${esc(unitConfig.refStripPage14Label || 'Page 14: How Britain Changed')}</span>
         <span class="cover-ref-sep">•</span>
-        <span class="cover-ref-item">Page 15: Picture Word Bank</span>
+        <span class="cover-ref-item">${is28Page ? `pp. ${wordBankPage1Num}–${wordBankPage2Num}` : `Page ${wordBankPage1Num}`}: Picture Word Bank</span>
         <span class="cover-ref-sep">•</span>
-        <span class="cover-ref-item">Page 16: Timeline &amp; Big Ideas</span>
+        <span class="cover-ref-item">Page ${backCoverPageNum}: Timeline &amp; Big Ideas</span>
       </div>
 
       <div class="cover-imprint">
         <span>HistoryStep • Reusable Classroom Reading Edition</span>
-        <span class="cover-sheets-pill">16 Pages • 4 A3 Sheets</span>
+        <span class="cover-sheets-pill">${totalPages} Pages • ${totalSheets} A3 Sheets</span>
       </div>
     </div>
   </div>
 
   ${spreadsHtml}
 
-  <!-- PAGE 14: HOW BRITAIN CHANGED + 6 QUICK PARTNER CHECKS -->
-  <div class="tb-page page-verso ref-page" data-page="14" id="page-14">
-    <div class="tb-head">
-      <span>${esc(page14Cfg.headLeft)}</span>
-      <span>${esc(page14Cfg.headRight)}</span>
-    </div>
+  ${refPagesHtml}
 
-    <div class="ref-hdr-block">
-      <h2 class="ref-title">${esc(page14Cfg.title)}</h2>
-      <p class="ref-subtitle">${esc(page14Cfg.subtitle)}</p>
-    </div>
-
-    <div class="four-ages-wrap">
-      ${fourAgesHtml}
-    </div>
-
-    <div class="partner-checks-card">
-      <div class="pc-hdr">6 Quick Partner Checks (Talk Together — Do Not Write in This Book)</div>
-      <div class="pc-grid">
-        ${partnerChecksHtml}
-      </div>
-    </div>
-
-    <div class="tb-foot">
-      <span>HistoryStep • Key Stage 2 Illustrated Textbook</span>
-      <span class="tb-pg-pill">Page 14 of 16</span>
-    </div>
-  </div>
-
-  <!-- PAGE 15: PICTURE WORD BANK (12 DUAL-CODED CARDS) -->
-  <div class="tb-page page-recto ref-page" data-page="15" id="page-15">
-    <div class="tb-head">
-      <span>${esc(page15Cfg.headLeft)}</span>
-      <span>${esc(page15Cfg.headRight)}</span>
-    </div>
-
-    <div class="ref-hdr-block">
-      <h2 class="ref-title">${esc(page15Cfg.title)}</h2>
-      <p class="ref-subtitle">${esc(page15Cfg.subtitle)}</p>
-    </div>
-
-    <div class="pwb-grid">
-      ${wordBankHtml}
-    </div>
-
-    <div class="tb-foot">
-      <span>HistoryStep • Key Stage 2 Illustrated Textbook</span>
-      <span class="tb-pg-pill">Page 15 of 16</span>
-    </div>
-  </div>
-
-  <!-- PAGE 16: OUTSIDE BACK COVER — TIMELINE & BIG IDEAS -->
-  <div class="tb-page page-back-cover page-verso ref-page" data-page="16" id="page-16">
+  <!-- PAGE ${backCoverPageNum}: OUTSIDE BACK COVER — TIMELINE & BIG IDEAS -->
+  <div class="tb-page page-back-cover page-verso ref-page" data-page="${backCoverPageNum}" id="page-${backCoverPageNum}">
     <div class="tb-head">
       <span>${esc(page16Cfg.headLeft)}</span>
       <span>${esc(periodLabel)}</span>
@@ -4283,7 +4410,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         <span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span> • Reusable Classroom Copy (Please Do Not Write Inside)
       </div>
       <div style="text-align:right; white-space:nowrap;">
-        16 Pages • 4 A3 Sheets<br>
+        ${totalPages} Pages • ${totalSheets} A3 Sheets<br>
         100% Commercially Cleared
       </div>
     </div>

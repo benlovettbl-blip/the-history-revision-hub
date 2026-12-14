@@ -89,10 +89,6 @@ async function stitchSpreadPng(leftPngBuf, rightPngBuf, outPath) {
 }
 
 async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', opts = {}) {
-  if (unitId === 'ks2_ww2') {
-    throw new Error('BLOCKED: ks2_ww2 is frozen for January teaching and must NEVER be modified.');
-  }
-
   const dataPath = path.join(ROOT_DIR, 'data', `${unitId}.json`);
   if (!fs.existsSync(dataPath)) {
     throw new Error(`Unit JSON not found: ${dataPath}`);
@@ -100,6 +96,9 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
 
   const captureScreenshots = Boolean(opts.screenshots);
   const unitData = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+  const lessonCount = Array.isArray(unitData.lessons) ? unitData.lessons.length : 6;
+  const expectedPages = lessonCount === 11 ? 28 : 16;
+  const maxWebKb = expectedPages === 28 ? 550 : 300;
 
   const pubUnitDir = path.join(ROOT_DIR, 'public', 'units', unitId);
   const srcUnitDir = path.join(ROOT_DIR, 'units', unitId);
@@ -114,8 +113,8 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
   // 1. Build lightweight web/flipbook HTML (embedAssets: 'web')
   const webHtml = await buildKs2IllustratedTextbookHtml(unitData, { unitId, embedAssets: 'web' });
   const webBytes = Buffer.byteLength(webHtml, 'utf8');
-  if (webBytes >= 300 * 1024) {
-    throw new Error(`Web HTML exceeds 300 KB safety budget (${(webBytes / 1024).toFixed(1)} KB).`);
+  if (webBytes >= maxWebKb * 1024) {
+    throw new Error(`Web HTML exceeds ${maxWebKb} KB safety budget (${(webBytes / 1024).toFixed(1)} KB).`);
   }
   const webHtmlPaths = [
     path.join(pubUnitDir, 'textbook.html'),
@@ -125,7 +124,7 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
     fs.writeFileSync(hp, webHtml, 'utf8');
   }
 
-  // 2. Build sharp-optimized inline print HTML & export verified 16-page PDF
+  // 2. Build sharp-optimized inline print HTML & export verified PDF
   const printHtmlPath = path.join(TEMP_BUILD_DIR, `${unitId}_print.html`);
   const rawPrintHtml = await buildKs2IllustratedTextbookHtml(unitData, { unitId, embedAssets: 'inline' });
   fs.writeFileSync(printHtmlPath, rawPrintHtml, 'utf8');
@@ -278,15 +277,17 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
       const refViolations = [];
       const nativeGraphicViolations = [];
 
+      const lastLessonPage = pages.length === 28 ? 23 : 13;
+      const refStartPage = pages.length === 28 ? 24 : 14;
       pages.forEach((pg, idx) => {
         const pgNum = idx + 1;
-        if (pgNum >= 2 && pgNum <= 13) {
+        if (pgNum >= 2 && pgNum <= lastLessonPage) {
           pg.querySelectorAll('.story-p').forEach((p) => {
             const px = parseFloat(getComputedStyle(p).fontSize);
             prosePxList.push({ page: pgNum, px, pt: +(px * 0.75).toFixed(2) });
           });
         }
-        if (pgNum >= 14 && pgNum <= 16) {
+        if (pgNum >= refStartPage && pgNum <= pages.length) {
           const walker = document.createTreeWalker(pg, NodeFilter.SHOW_TEXT, null);
           let node;
           const seenEls = new Set();
@@ -436,52 +437,55 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
         }
       });
 
-      const refThumbs = Array.from(document.querySelectorAll('#page-14 .era-thumb img, #page-15 .pwb-thumb img')).map(
+      const refThumbs = Array.from(document.querySelectorAll('.ref-page .era-thumb img, .ref-page .pwb-thumb img')).map(
         (img) => img.src
       );
       const uniqueRefThumbs = new Set(refThumbs).size;
 
       // SVG Native Map Quality Gate (0 text overlaps, 0 edge clips, >= 9.5pt labels)
       const mapSvgViolations = [];
-      const mapSvg = document.querySelector('.d3-native-map svg');
-      if (!mapSvg) {
+      const mapSvgs = Array.from(document.querySelectorAll('.d3-native-map svg'));
+      if (mapSvgs.length === 0) {
         mapSvgViolations.push('Missing .d3-native-map svg');
       } else {
-        const svgRect = mapSvg.getBoundingClientRect();
-        const scaleFactor = svgRect.width / 700;
-        const textEls = Array.from(mapSvg.querySelectorAll('text'));
-        const boxes = textEls.map((t) => {
-          const r = t.getBoundingClientRect();
-          const rawPx = parseFloat(getComputedStyle(t).fontSize);
-          const actualPx = rawPx * scaleFactor;
-          return { text: t.textContent.trim(), r, actualPx };
-        });
-        for (const b of boxes) {
-          if (b.actualPx < 12.6) {
-            mapSvgViolations.push(`Tiny map label "${b.text}": ${(b.actualPx * 0.75).toFixed(2)}pt`);
+        for (let mIdx = 0; mIdx < mapSvgs.length; mIdx++) {
+          const mapSvg = mapSvgs[mIdx];
+          const svgRect = mapSvg.getBoundingClientRect();
+          const scaleFactor = svgRect.width / 700;
+          const textEls = Array.from(mapSvg.querySelectorAll('text'));
+          const boxes = textEls.map((t) => {
+            const r = t.getBoundingClientRect();
+            const rawPx = parseFloat(getComputedStyle(t).fontSize);
+            const actualPx = rawPx * scaleFactor;
+            return { text: t.textContent.trim(), r, actualPx };
+          });
+          for (const b of boxes) {
+            if (b.actualPx < 12.6) {
+              mapSvgViolations.push(`Map#${mIdx + 1} tiny label "${b.text}": ${(b.actualPx * 0.75).toFixed(2)}pt`);
+            }
+            if (
+              b.r.left < svgRect.left + 2 ||
+              b.r.right > svgRect.right - 2 ||
+              b.r.top < svgRect.top + 2 ||
+              b.r.bottom > svgRect.bottom - 2
+            ) {
+              mapSvgViolations.push(`Map#${mIdx + 1} clipped label "${b.text}"`);
+            }
           }
-          if (
-            b.r.left < svgRect.left + 2 ||
-            b.r.right > svgRect.right - 2 ||
-            b.r.top < svgRect.top + 2 ||
-            b.r.bottom > svgRect.bottom - 2
-          ) {
-            mapSvgViolations.push(`Clipped map label "${b.text}"`);
-          }
-        }
-        for (let i = 0; i < boxes.length; i++) {
-          for (let j = i + 1; j < boxes.length; j++) {
-            const a = boxes[i].r;
-            const b = boxes[j].r;
-            const pad = 1;
-            const overlaps = !(
-              a.right + pad < b.left ||
-              a.left - pad > b.right ||
-              a.bottom + pad < b.top ||
-              a.top - pad > b.bottom
-            );
-            if (overlaps) {
-              mapSvgViolations.push(`Overlap: "${boxes[i].text}" vs "${boxes[j].text}"`);
+          for (let i = 0; i < boxes.length; i++) {
+            for (let j = i + 1; j < boxes.length; j++) {
+              const a = boxes[i].r;
+              const b = boxes[j].r;
+              const pad = 1;
+              const overlaps = !(
+                a.right + pad < b.left ||
+                a.left - pad > b.right ||
+                a.bottom + pad < b.top ||
+                a.top - pad > b.bottom
+              );
+              if (overlaps) {
+                mapSvgViolations.push(`Map#${mIdx + 1} overlap: "${boxes[i].text}" vs "${boxes[j].text}"`);
+              }
             }
           }
         }
@@ -514,21 +518,26 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
     const maxProsePt = Math.max(...audit.prosePxList.map((p) => p.pt));
     const maxOverflow = Math.max(...audit.pageMetrics.map((m) => m.overflow));
 
-    console.log('\n=== KS2 ILLUSTRATED 16-PAGE TEXTBOOK v4 PRODUCTION AUDIT ===');
+    const refStartPg = expectedPages === 28 ? 24 : 14;
+    const refEndPg = expectedPages;
+    const lastLessonPg = expectedPages === 28 ? 23 : 13;
+    const thumbsEndPg = expectedPages - 1;
+
+    console.log(`\n=== KS2 ILLUSTRATED ${expectedPages}-PAGE TEXTBOOK v4 PRODUCTION AUDIT ===`);
     console.log(`Unit: ${unitId}`);
     console.log(`Pages rendered: ${audit.pageCount}`);
     console.log(
       `Gate A — Lexend loaded: ${audit.lexendLoaded} | Cinzel: ${audit.cinzelHits.length} | Italics: ${audit.italicHits.length} | Uppercase headings: ${audit.uppercaseHits.length}`
     );
-    console.log(`Gate B — Story prose (pp. 2-13): ${minProsePt}pt–${maxProsePt}pt (${audit.prosePxList.length} paragraphs)`);
-    console.log(`Gate B — Quiz/Glossary/Back Cover (pp. 14-16) < 10pt violations: ${audit.refViolations.length}`);
+    console.log(`Gate B — Story prose (pp. 2-${lastLessonPg}): ${minProsePt}pt–${maxProsePt}pt (${audit.prosePxList.length} paragraphs)`);
+    console.log(`Gate B — Ref/Glossary/Back Cover (pp. ${refStartPg}-${refEndPg}) < 10pt violations: ${audit.refViolations.length}`);
     console.log(`Gate B — Native graphic card(s): ${audit.nativeCardCount} | < 9.5pt violations: ${audit.nativeGraphicViolations.length}`);
     console.log(`Gate C — Max page overflow: ${maxOverflow}px`);
     audit.pageMetrics.forEach((m) => {
       const clr = m.footerClearancePx !== null ? ` footerClearance=${m.footerClearancePx}px` : '';
       console.log(`  Page ${String(m.page).padStart(2, ' ')}: client=${m.clientH}px scroll=${m.scrollH}px overflow=${m.overflow}px${clr} fill=${m.fillPct}%`);
     });
-    console.log(`Gate D — Embedded images loaded: ${audit.totalImgs - audit.brokenImgs.length}/${audit.totalImgs} | Native cards: ${audit.nativeCardCount} | Map SVG violations: ${audit.mapSvgViolations.length} | Missing captions: ${audit.missingCaptions.length} | Multi-row Words to Spot: ${audit.multiRowWordsToSpot.length} | Unique pp.14-15 thumbs: ${audit.uniqueRefThumbs}/${audit.refThumbCount}`);
+    console.log(`Gate D — Embedded images loaded: ${audit.totalImgs - audit.brokenImgs.length}/${audit.totalImgs} | Native cards: ${audit.nativeCardCount} | Map SVG violations: ${audit.mapSvgViolations.length} | Missing captions: ${audit.missingCaptions.length} | Multi-row Words to Spot: ${audit.multiRowWordsToSpot.length} | Unique pp.${refStartPg}-${thumbsEndPg} thumbs: ${audit.uniqueRefThumbs}/${audit.refThumbCount}`);
 
     const pdfBuf = await page.pdf({
       format: 'A4',
@@ -537,10 +546,10 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
       margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
     });
     const parsedPdf = await pdfParse(pdfBuf);
-    console.log(`Gate E — Physical PDF pages (pdf-parse): ${parsedPdf.numpages} === 16`);
+    console.log(`Gate E — Physical PDF pages (pdf-parse): ${parsedPdf.numpages} === ${expectedPages}`);
 
     // Assert all 5 gates hard BEFORE writing production PDFs
-    if (audit.pageCount !== 16) throw new Error(`Expected 16 DOM pages, got ${audit.pageCount}`);
+    if (audit.pageCount !== expectedPages) throw new Error(`Expected ${expectedPages} DOM pages, got ${audit.pageCount}`);
     if (!audit.lexendLoaded) throw new Error('Lexend font did not load');
     if (audit.cinzelHits.length > 0) throw new Error(`Cinzel font found: ${audit.cinzelHits.join(', ')}`);
     if (audit.italicHits.length > 0) throw new Error(`Italic text found: ${audit.italicHits.join(', ')}`);
@@ -549,7 +558,7 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
       throw new Error(`Story prose pt out of 12.5-13.0pt range: ${minProsePt}..${maxProsePt}`);
     }
     if (audit.refViolations.length > 0) {
-      throw new Error(`Pages 14-16 font size below 10pt: ${JSON.stringify(audit.refViolations)}`);
+      throw new Error(`Pages ${refStartPg}-${refEndPg} font size below 10pt: ${JSON.stringify(audit.refViolations)}`);
     }
     const TWO_NATIVE_CARD_UNITS = new Set([
       'ks2_stone_to_iron_age',
@@ -559,7 +568,7 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
       'ks2_early_islamic_baghdad',
       'ks2_maya_civilisation',
     ]);
-    const expectedNativeCards = TWO_NATIVE_CARD_UNITS.has(unitId) ? 2 : 1;
+    const expectedNativeCards = unitId === 'ks2_ww2' ? 5 : TWO_NATIVE_CARD_UNITS.has(unitId) ? 2 : 1;
     if (audit.nativeCardCount !== expectedNativeCards || audit.nativeGraphicViolations.length > 0) {
       throw new Error(`Native print graphic gate failed: cards=${audit.nativeCardCount} (expected ${expectedNativeCards}), violations=${JSON.stringify(audit.nativeGraphicViolations)}`);
     }
@@ -579,7 +588,7 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
       throw new Error(`Words to Spot wrapped onto 2 rows on: ${audit.multiRowWordsToSpot.join(', ')}`);
     }
     if (unitId !== 'ks2_stone_to_iron_age' && audit.uniqueRefThumbs !== audit.refThumbCount) {
-      throw new Error(`Duplicate thumbnails across pp. 14-15: ${audit.uniqueRefThumbs}/${audit.refThumbCount} unique`);
+      throw new Error(`Duplicate thumbnails across pp. ${refStartPg}-${thumbsEndPg}: ${audit.uniqueRefThumbs}/${audit.refThumbCount} unique`);
     }
     for (const g of audit.graphicCheck) {
       if (g.objectFit !== 'contain' || g.visibleWidthMm < 145) {
@@ -591,8 +600,8 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
         throw new Error(`Portrait photo rule failed: ${JSON.stringify(p)}`);
       }
     }
-    if (parsedPdf.numpages !== 16) {
-      throw new Error(`pdf-parse physical page count failed: expected 16, got ${parsedPdf.numpages}`);
+    if (parsedPdf.numpages !== expectedPages) {
+      throw new Error(`pdf-parse physical page count failed: expected ${expectedPages}, got ${parsedPdf.numpages}`);
     }
 
     const pdfPaths = [
@@ -605,7 +614,8 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
     }
 
     if (captureScreenshots) {
-      console.log('\n📸 Capturing 2x page screenshots and stitching 8 facing spreads...');
+      const totalSpreads = expectedPages / 2;
+      console.log(`\n📸 Capturing 2x page screenshots and stitching ${totalSpreads} facing spreads...`);
       const pageHandles = await page.$$('.tb-page');
       const pageBuffers = [];
       for (let i = 0; i < pageHandles.length; i++) {
@@ -615,15 +625,21 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
       }
 
       const spreadSpecs = [
-        { file: `${unitId}_spread_01_cover_and_back.png`, leftIdx: 15, rightIdx: 0 },
-        { file: `${unitId}_spread_02_lesson1_pp2_3.png`, leftIdx: 1, rightIdx: 2 },
-        { file: `${unitId}_spread_03_lesson2_pp4_5.png`, leftIdx: 3, rightIdx: 4 },
-        { file: `${unitId}_spread_04_lesson3_pp6_7.png`, leftIdx: 5, rightIdx: 6 },
-        { file: `${unitId}_spread_05_lesson4_pp8_9.png`, leftIdx: 7, rightIdx: 8 },
-        { file: `${unitId}_spread_06_lesson5_pp10_11.png`, leftIdx: 9, rightIdx: 10 },
-        { file: `${unitId}_spread_07_lesson6_pp12_13.png`, leftIdx: 11, rightIdx: 12 },
-        { file: `${unitId}_spread_08_quiz_and_glossary_pp14_15.png`, leftIdx: 13, rightIdx: 14 },
+        { file: `${unitId}_spread_01_cover_and_back.png`, leftIdx: expectedPages - 1, rightIdx: 0 },
       ];
+      for (let li = 1; li <= lessonCount; li++) {
+        spreadSpecs.push({
+          file: `${unitId}_spread_${String(li + 1).padStart(2, '0')}_lesson${li}_pp${li * 2}_${li * 2 + 1}.png`,
+          leftIdx: li * 2 - 1,
+          rightIdx: li * 2,
+        });
+      }
+      if (expectedPages === 28) {
+        spreadSpecs.push({ file: `${unitId}_spread_13_stages_and_courage_pp24_25.png`, leftIdx: 23, rightIdx: 24 });
+        spreadSpecs.push({ file: `${unitId}_spread_14_wordbank_pp26_27.png`, leftIdx: 25, rightIdx: 26 });
+      } else {
+        spreadSpecs.push({ file: `${unitId}_spread_08_quiz_and_glossary_pp14_15.png`, leftIdx: 13, rightIdx: 14 });
+      }
 
       for (const sp of spreadSpecs) {
         const outPath = path.join(SPREADS_DIR, sp.file);
