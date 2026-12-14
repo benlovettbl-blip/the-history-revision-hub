@@ -10,6 +10,7 @@
 import './museum_archive.css';
 import { getAssetUrl } from './assets.js';
 import { isKs2ActiveContext, isKs2UnitId } from '../utils/ks2_mode.js';
+import { resolveMuseumInstitution } from '../data/museum_institutions.js';
 import {
   ALL_PILOT_UNIT_IDS,
   UNIT_RELIC_COLLECTIONS,
@@ -1416,6 +1417,26 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
     const limitHeading = ex.limitHeading || 'What This Object Can’t Prove';
     const safeUnit = escapeHtml(ex.unitId || '').replace(/'/g, "\\'");
     const hasLinkedLesson = typeof ex.lessonIndex === 'number' && ex.lessonIndex >= 0;
+    const museumInstitution = !isKs2MuseumScopeActive(ex.unitId)
+      ? resolveMuseumInstitution(ex.archive, ex.museumId)
+      : null;
+    const museumLinkHtml = museumInstitution
+      ? `
+        <div class="hh-museum-archive-link-row no-print">
+          <a
+            class="hh-museum-external-link"
+            href="${escapeHtml(museumInstitution.url)}"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Opens ${escapeHtml(museumInstitution.name)} in a new tab (external museum website)"
+          >
+            <span class="hh-museum-external-link-name">🏛️ Explore ${escapeHtml(museumInstitution.name)}</span>
+            ${museumInstitution.location ? `<span class="hh-museum-external-link-meta">${escapeHtml(museumInstitution.location)}</span>` : ''}
+            <span class="hh-museum-external-link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      `
+      : '';
 
     const accreditationFooterHtml = isCurated
       ? `
@@ -1469,6 +1490,7 @@ export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true, label
             <div>
               <h1 id="hh-museum-lightbox-title" class="hh-museum-lightbox-title">${escapeHtml(ex.name)}</h1>
               <div class="hh-museum-lightbox-archive">Holding Archive: ${escapeHtml(ex.archive)}</div>
+              ${museumLinkHtml}
             </div>
 
             ${hunchComparisonHtml}

@@ -23,6 +23,7 @@
  *  1. Zero Atrocity Gamification: EXCLUDED_MUSEUM_UNITS (e.g. `the_shoah`) never display or unlock artefacts.
  *  2. Zero Perpetrator / Hate / Torture Imagery: every exhibit represents civic life, culture, governance, science, or resilience.
  *  3. 100% Commercial-Cleared Authentic Museum Photography (verified via Eyes-First inspection & master_rights_database.json).
+ *  4. Zero Multiple-Choice Tells (Hypotheses Anti-Bias): Every 6-exhibit unit MUST balance correct answers (isMatch: true) strictly 2×A, 2×B, 2×C in non-predictable order, keep all 3 option lengths closely matched (correct answer <= 12 chars longer than longest distractor; strictly longest in <= 2/6 exhibits per unit), and pass `npm run audit:museum-hypotheses`.
  */
 
 export const EXCLUDED_MUSEUM_UNITS = new Set(['the_shoah']);
@@ -189,19 +190,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Clipped by a thief shaving off spare silver',
+            text: 'A thief’s clipped coin shaved around its rim for spare silver',
             isMatch: false,
             note: 'Coin clippers pared tiny strips around the outer rim rather than cutting cleanly down the centre cross.',
           },
           {
             id: 'b',
-            text: 'Snipped on purpose to make smaller change',
+            text: 'A coin snipped on purpose to make smaller change',
             isMatch: true,
             note: 'Spot on — before low-value copper coins existed, shoppers and traders snipped silver pennies along the reverse cross to make halfpennies and farthings.',
           },
           {
             id: 'c',
-            text: 'Broken in half as a good-luck battle token',
+            text: 'A silver penny broken in half as a good-luck battle token',
             isMatch: false,
             note: 'Medieval people sometimes bent coins as solemn vows, but a straight shear cut along the cross lines was everyday market currency.',
           },
@@ -237,7 +238,7 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A carpenter’s wooden measuring ruler',
+            text: 'A master carpenter’s notched wooden measuring gauge',
             isMatch: false,
             note: 'Good eye on the regular notches, yet splitting the timber lengthways into matching halves was done for security, not measuring.',
           },
@@ -249,7 +250,7 @@ export const UNIT_RELIC_COLLECTIONS = {
           },
           {
             id: 'c',
-            text: 'A calendar stick counting church feast days',
+            text: 'A parish calendar stick marking saints’ feast days',
             isMatch: false,
             note: 'Medieval villagers did carve wooden calendars, but matched split halves inked in Latin were official financial receipts.',
           },
@@ -285,13 +286,13 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A soldier’s miniature gunpowder flask',
+            text: 'A soldier’s pocket gunpowder flask dropped on patrol',
             isMatch: false,
             note: 'Smart deduction from the flask shape, but thin soft lead moulded with a heart and flower came from pilgrimage shrines, not battlefields.',
           },
           {
             id: 'b',
-            text: 'A noblewoman’s pocket bottle of perfume',
+            text: 'A noblewoman’s pocket bottle of rosewater perfume',
             isMatch: false,
             note: 'Wealthy nobles used glass, ivory, or silver vials — cheap cast lead flasks were mass-produced souvenirs for ordinary travellers.',
           },
@@ -430,19 +431,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A heavy metal button from a knight’s cloak',
+            text: 'A heavy metal cloak button lost from a knight’s tunic',
             isMatch: false,
             note: 'Good visual comparison, yet its wide 8.3 mm tapered centre hole was shaped to grip a wooden shaft rather than stitched thread.',
           },
           {
             id: 'b',
-            text: 'A fishing sinker tied to a river net',
+            text: 'A lead fishing sinker tied to a river eel net',
             isMatch: false,
             note: 'River net weights were usually folded lead strips — balanced discs like this turn up on dry farmland across almost every medieval village.',
           },
           {
             id: 'c',
-            text: 'A spinning flywheel twisting raw fleece into woollen yarn',
+            text: 'A spinning flywheel twisting raw fleece into yarn',
             isMatch: true,
             note: 'Spot on — slipped onto a wooden spindle, this 10-gram flywheel kept raw wool twisting smoothly in the hands of medieval working women.',
           },
@@ -503,21 +504,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'An official reference weight used by bazaar traders to spot clipped or fake silver and gold coins',
-            isMatch: true,
-            note: 'Correct — Fatimid glass weights (sanjahs) could not be shaved down without shattering, giving Cairo Genizah partners and shopkeepers an exact standard to weigh silver and gold on pocket balances.',
-          },
-          {
-            id: 'b',
             text: 'A stained-glass window fragment from Córdoba’s Great Mosque',
             isMatch: false,
             note: 'Notice its round coin-like rim and exact 1.13-gram mass—it sat on a merchant’s balance scale rather than in a mosque window.',
           },
           {
-            id: 'c',
-            text: 'An astrolabe sighting ring used on Red Sea dhows',
+            id: 'b',
+            text: 'A brass-rimmed astrolabe sighting disc from Red Sea dhows',
             isMatch: false,
             note: 'Astrolabes were brass star-measuring instruments; this stamped glass disc stayed inside bazaars to test coins.',
+          },
+          {
+            id: 'c',
+            text: 'A bazaar reference weight to spot clipped or fake coins',
+            isMatch: true,
+            note: 'Correct — Fatimid glass weights (sanjahs) could not be shaved down without shattering, giving Cairo Genizah partners and shopkeepers an exact standard to weigh silver and gold on pocket balances.',
           },
         ],
         placard:
@@ -551,19 +552,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Silk Road oasis towns exported huge amounts of mined Central Asian silver to pay for northern furs, amber, and captives',
+            text: 'Silk Road oasis towns exported mined silver to buy northern furs',
             isMatch: true,
             note: 'Spot on — Bukhara and Samarkand silver mines poured hundreds of thousands of dirhams westward along steppes and rivers, proving Eurasian trade carried silver and everyday commodities, not just luxury silk.',
           },
           {
             id: 'b',
-            text: 'Marco Polo dropped a pouch of Bukhara pocket money on his return to Venice in 1295',
+            text: 'Marco Polo dropped Bukhara coins returning to Venice in 1295',
             isMatch: false,
             note: 'Look at the Arabic date: 374 AH is 983–84 CE—nearly 300 years before Marco Polo was born.',
           },
           {
             id: 'c',
-            text: 'A Mongol imperial bronze paiza passport carried exclusively by diplomats',
+            text: 'A Mongol imperial bronze passport carried by court diplomats',
             isMatch: false,
             note: 'Mongol paizas were iron or bronze tablets inlaid with Phakpa script in the 1200s; this is 10th-century pure silver pocket currency.',
           },
@@ -599,19 +600,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Multi-faith port workshops sold practical blended tableware to Frankish settlers, Eastern Christians, and Muslim buyers alike',
-            isMatch: true,
-            note: 'Exactly right — Al-Mina potters combined Byzantine incised sgraffito lines, Near Eastern lead-glaze colours, and chivalric rider scenes for everyday households across Outremer.',
-          },
-          {
-            id: 'b',
-            text: 'A cathedral communion chalice shipped directly from 12th-century England',
+            text: 'A cathedral communion plate shipped east from 12th-century England',
             isMatch: false,
             note: 'Excavations prove this bright lead-glazed terracotta was potted locally on the Syrian coast at Al-Mina, not imported from England.',
           },
           {
+            id: 'b',
+            text: 'Multi-faith port kilns sold blended bowls to all local buyers',
+            isMatch: true,
+            note: 'Exactly right — Al-Mina potters combined Byzantine incised sgraffito lines, Near Eastern lead-glaze colours, and chivalric rider scenes for everyday households across Outremer.',
+          },
+          {
             id: 'c',
-            text: 'Proof that Richard I and Saladin sat down to dinner together at Jaffa in 1192',
+            text: 'Proof that Richard I and Saladin shared dinner at Jaffa in 1192',
             isMatch: false,
             note: 'Richard and Saladin never met face to face, and this bowl dates slightly later (1200–1268).',
           },
@@ -647,21 +648,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'West Africans ran sophisticated spinning, weaving, and cloth-exchange networks generations before European visitors arrived',
-            isMatch: true,
-            note: 'Yes — preserved Tellem cave textiles date back to the 11th–12th centuries, proving local craft mastery and cloth trade long before Mansa Musa’s 1324 Hajj or European Atlantic ships.',
-          },
-          {
-            id: 'b',
-            text: 'A silk sack brought to Timbuktu by Spanish architect al-Saheli in 1325',
+            text: 'A silk sack brought to Timbuktu by architect al-Saheli in 1325',
             isMatch: false,
             note: 'Radiocarbon and site dating place this Tellem cave garment in the 12th century—around 200 years before al-Saheli ever reached Mali.',
           },
           {
-            id: 'c',
-            text: 'Rope rigging stripped from a Portuguese caravel in the 1480s',
+            id: 'b',
+            text: 'Heavy hemp rigging stripped from a Portuguese caravel in the 1480s',
             isMatch: false,
             note: 'Bandiagara lies hundreds of miles inland in central Mali, and this garment is centuries older than Portuguese coastal voyages.',
+          },
+          {
+            id: 'c',
+            text: 'West Africans ran skilled weaving networks before outsiders arrived',
+            isMatch: true,
+            note: 'Yes — preserved Tellem cave textiles date back to the 11th–12th centuries, proving local craft mastery and cloth trade long before Mansa Musa’s 1324 Hajj or European Atlantic ships.',
           },
         ],
         placard:
@@ -695,19 +696,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Early coastal contact operated on West African terms as a “trade of equals” driven by African craft superiority',
-            isMatch: true,
-            note: 'Correct — Temne and Bullom master carvers adapted European cup shapes using superior West African ivory carving skills, proving sovereign kingdoms negotiated trade as equals around 1490–1500.',
-          },
-          {
-            id: 'b',
-            text: 'An object looted after a Portuguese conquest of inland Benin City in 1485',
+            text: 'Loot seized after a Portuguese conquest of Benin City in 1485',
             isMatch: false,
             note: 'Portuguese visitors never conquered inland kingdoms before 1500; these saltcellars were peaceful commercial commissions crafted in Sierra Leone.',
           },
           {
+            id: 'b',
+            text: 'Early coastal contact worked as a trade of equals',
+            isMatch: true,
+            note: 'Correct — Temne and Bullom master carvers adapted European cup shapes using superior West African ivory carving skills, proving sovereign kingdoms negotiated trade as equals around 1490–1500.',
+          },
+          {
             id: 'c',
-            text: 'A medieval European church reliquary shipped south to Mali',
+            text: 'A European church reliquary shipped south to medieval Mali',
             isMatch: false,
             note: 'The ivory was carved in coastal Sierra Leone for export north to elite Portuguese dining tables, not made in Europe.',
           },
@@ -744,19 +745,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Durable small-change currency connecting Maldivian women gatherers, Indian Ocean dhows, and everyday West African food markets',
+            text: 'Small-change currency linking Maldivian gatherers to Mali markets',
             isMatch: true,
             note: 'Yes — money cowrie shells (Monetaria moneta) were durable, impossible to forge, and light enough to ballast monsoon dhows to Kilwa and Cairo before Sahara caravans carried them to Mali and Songhai as daily market change.',
           },
           {
             id: 'b',
-            text: 'Pilgrim badges worn exclusively by First Crusaders sailing to Jerusalem',
+            text: 'Pilgrim scallop badges worn by First Crusaders sailing east',
             isMatch: false,
             note: 'Pilgrims wore scallop shells from Santiago de Compostela or lead flasks—these Indian Ocean Monetaria moneta shells have their backs filed flat for counting and stringing as money.',
           },
           {
             id: 'c',
-            text: 'Raw ivory blanks carved by Benin guild masters in the 1480s',
+            text: 'Raw ivory blanks prepared by Benin guild carvers in the 1480s',
             isMatch: false,
             note: 'Look closely at the 2–3 cm ridges and filed openings—these are tiny sea snail shells used whole as coins, never carved elephant ivory.',
           },
@@ -1224,19 +1225,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A bathhouse scraper used after rubbing olive oil over the body to lift sweat and grit off skin',
-            isMatch: true,
-            note: 'Spot on — Romans did not bathe with soap; bathers oiled their skin, worked up a sweat in hot hypocaust rooms, and scraped grime away with a curved strigil.',
-          },
-          {
-            id: 'b',
-            text: 'A military sickle used to clear weeds from broken aqueducts',
+            text: 'A Roman army sickle used to clear weeds along aqueduct banks',
             isMatch: false,
             note: 'Notice the smooth blunt tip and shallow sweat-channel scoop—made gently for bare skin, not cutting tough brush.',
           },
           {
+            id: 'b',
+            text: 'A bathhouse scraper lifting olive oil and sweat off skin',
+            isMatch: true,
+            note: 'Spot on — Romans did not bathe with soap; bathers oiled their skin, worked up a sweat in hot hypocaust rooms, and scraped grime away with a curved strigil.',
+          },
+          {
             id: 'c',
-            text: 'A surgeon’s hook used during the 1665 Great Plague',
+            text: 'A Stuart barber-surgeon’s hook used during the 1665 plague',
             isMatch: false,
             note: 'This bronze piece comes from Roman antiquity—sixteen centuries before Stuart London.',
           },
@@ -1272,21 +1273,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A table water jug (aquamanile) used to pour clean water over people’s hands before eating',
-            isMatch: true,
-            note: 'Spot on — before forks existed, people ate with their fingers, so servants poured warm scented water from animal-shaped aquamanilia over guests’ hands.',
-          },
-          {
-            id: 'b',
-            text: 'A coal brazier burned in 1348 streets to banish bad air',
+            text: 'A street coal brazier burned in 1348 to banish foul air',
             isMatch: false,
             note: 'Look at the narrow water-pouring spout at the mouth and sealed lid on the head—built to hold liquid, not glowing embers.',
           },
           {
-            id: 'c',
-            text: 'A decorative weight screwed onto the Broad Street water pump',
+            id: 'b',
+            text: 'A decorative brass weight bolted to the Broad Street pump',
             isMatch: false,
             note: 'This bronze lion dates to the thirteenth century, nearly six hundred years before Victorian Soho.',
+          },
+          {
+            id: 'c',
+            text: 'A table water jug pouring clean water over hands before meals',
+            isMatch: true,
+            note: 'Spot on — before forks existed, people ate with their fingers, so servants poured warm scented water from animal-shaped aquamanilia over guests’ hands.',
           },
         ],
         placard:
@@ -1320,19 +1321,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Wearable scent cases filled with herbs and spices held to the nose to block foul “miasma” air during plague outbreaks',
+            text: 'A wearable spice case held to the nose against plague air',
             isMatch: true,
             note: 'Spot on — believing deadly plague rode on rotting smells, citizens stuffed cloves, mace, ambergris, and vinegar into pomanders to mask foul air.',
           },
           {
             id: 'b',
-            text: 'Microscopic sample jars carried by Louis Pasteur in 1861',
+            text: 'A sealed laboratory specimen flask used by Louis Pasteur in 1861',
             isMatch: false,
             note: 'Goldsmiths engraved these hinged spice wedges centuries before anyone discovered microbes.',
           },
           {
             id: 'c',
-            text: 'Pocket compasses built for Hugh Myddelton’s canal diggers',
+            text: 'A pocket surveyor’s compass carried by canal-building engineers',
             isMatch: false,
             note: 'Each wedge holds aromatic spices like mace—made for smelling, not navigating.',
           },
@@ -1368,21 +1369,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'An indoor night-time chamber pot kept under beds because most streets lacked indoor flush toilets or covered sewers',
-            isMatch: true,
-            note: 'Spot on — before piped mains and sewers reached ordinary houses, families used bedside chamber pots at night and emptied them into overflowing backyard cesspits or shared court privies.',
-          },
-          {
-            id: 'b',
-            text: 'A boiling pan from a Roman hypocaust bath furnace',
+            text: 'A heavy bronze cauldron from a Roman bathhouse furnace',
             isMatch: false,
             note: 'Its flat wide sitting flange and thumb-lever handle belong to an 18th–19th-century indoor pewter chamber pot.',
           },
           {
-            id: 'c',
-            text: 'A copper boiler from Abbey Mills steam pumping station',
+            id: 'b',
+            text: 'A copper boiler tank from Abbey Mills steam pumping station',
             isMatch: false,
             note: 'Abbey Mills used giant iron steam cylinders; this hand-held vessel sat indoors beside ordinary beds.',
+          },
+          {
+            id: 'c',
+            text: 'An indoor night-time chamber pot kept under beds',
+            isMatch: true,
+            note: 'Spot on — before piped mains and sewers reached ordinary houses, families used bedside chamber pots at night and emptied them into overflowing backyard cesspits or shared court privies.',
           },
         ],
         placard:
@@ -1416,19 +1417,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Let physicians inspect tiny microbes in water and tissue samples directly, turning Snow’s map clues into visible laboratory science',
+            text: 'A twin-lens microscope letting doctors inspect water microbes',
             isMatch: true,
             note: 'Spot on — presented to Dr Henry Sutton for his work in London’s 1866 cholera wards, precision compound microscopes let scientists finally see invisible germs.',
           },
           {
             id: 'b',
-            text: 'Surveyed the gentle downward angle of Roman aqueducts in AD 75',
+            text: 'A brass surveying transit built to level Roman aqueduct slopes',
             isMatch: false,
             note: 'This twin-eyepiece brass optical instrument was built in London in the 1860s with glass lenses and specimen stage.',
           },
           {
             id: 'c',
-            text: 'Measured wind speed over the River Thames during the 1858 Great Stink',
+            text: 'An instrument measuring Thames wind speed during the Great Stink',
             isMatch: false,
             note: 'Look at the glass slide stage and bottom reflecting mirror—designed strictly to shine light upward through tiny water or tissue slides.',
           },
@@ -1465,19 +1466,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A domestic water filter designed in Pasteur’s laboratory using fine porcelain to trap microscopic bacteria before families drank',
-            isMatch: true,
-            note: 'Spot on — invented by Pasteur’s colleague Charles Chamberland in 1884 and sold in London, unglazed porcelain pores were tiny enough to block cholera and typhoid germs.',
-          },
-          {
-            id: 'b',
-            text: 'An early medieval settling tank dug at Canterbury Priory in 1165',
+            text: 'An early medieval stone settling jar dug at Canterbury Priory',
             isMatch: false,
             note: 'Canterbury’s five settling tanks were huge stone basins underground; this portable glazed jar carries a Victorian London maker’s plate.',
           },
           {
+            id: 'b',
+            text: 'A porcelain water filter trapping bacteria in households',
+            isMatch: true,
+            note: 'Spot on — invented by Pasteur’s colleague Charles Chamberland in 1884 and sold in London, unglazed porcelain pores were tiny enough to block cholera and typhoid germs.',
+          },
+          {
             id: 'c',
-            text: 'A jar used in 1831 Sunderland to burn tar and pitch against miasma',
+            text: 'A 1831 Sunderland furnace jar burning tar against foul miasma',
             isMatch: false,
             note: 'Look at the bottom tap hole and fine interior porcelain tube—water poured in the top emerged cleaner at the bottom.',
           },
@@ -1537,21 +1538,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Woven as cheap woollen blankets to keep sailors warm at sea',
+            text: 'Coarse woven blankets keeping British sailors warm at sea',
             isMatch: false,
             note: 'Look closely at the crisp crimson blossoms and indigo leaves—this is fine, feather-light Indian cotton, not rough sea wool.',
           },
           {
             id: 'b',
-            text: 'Colourfast hand-painted cotton that outshone heavy British wool and drove East India trade',
-            isMatch: true,
-            note: 'Spot on — Indian weavers mastered vivid natural dyes that stayed bright after washing, sparking huge British demand and East India Company fortunes.',
+            text: 'An official royal treaty banner signed by Mughal emperors',
+            isMatch: false,
+            note: 'It uses luxury Coromandel Coast textile art rather than official state script—hanging in prosperous homes across Europe and India.',
           },
           {
             id: 'c',
-            text: 'A royal treaty flag signed by Mughal emperors in Delhi',
-            isMatch: false,
-            note: 'It uses luxury Coromandel Coast textile art rather than official state script—hanging in prosperous homes across Europe and India.',
+            text: 'Bright hand-painted cotton outshining heavy British wool',
+            isMatch: true,
+            note: 'Spot on — Indian weavers mastered vivid natural dyes that stayed bright after washing, sparking huge British demand and East India Company fortunes.',
           },
         ],
         placard:
@@ -1585,19 +1586,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A souvenir coin struck only for zoo visitors in London',
+            text: 'A commemorative souvenir token sold to London zoo visitors',
             isMatch: false,
             note: 'This was full legal tender worth 21 shillings, circulating in shops, banks, and pockets across Britain.',
           },
           {
             id: 'b',
-            text: 'Minted from West African gold shipped by the Royal African Company, which held a royal slave-trade monopoly',
+            text: 'West African gold stamped with a slave-trade company badge',
             isMatch: true,
             note: 'Spot on — James II chaired the Royal African Company himself, so coins struck from its gold carried the company’s elephant-and-castle badge (and even gave us the word “guinea”).',
           },
           {
             id: 'c',
-            text: 'French pirate treasure captured off the coast of Jamaica',
+            text: 'French pirate treasure seized by warships off coastal Jamaica',
             isMatch: false,
             note: 'The Latin inscription names King James II, and the Tower of London Royal Mint struck it legally for Crown merchants.',
           },
@@ -1633,19 +1634,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Surgical forceps packed inside British army medicine chests',
-            isMatch: false,
-            note: 'Notice the decorative shell bowls at the tip—these were polished table tools, not battlefield instruments.',
-          },
-          {
-            id: 'b',
-            text: 'Dining-table tongs built to grip sugar lumps cut from Caribbean estates powered by enslaved labour',
+            text: 'Table tongs for gripping sugar loaves from slave estates',
             isMatch: true,
             note: 'Spot on — Britain’s boom in sweet tea filled drawing rooms with silver sugar tongs while planters in Jamaica forced enslaved gangs—and battled Maroon fighters—to feed that appetite.',
           },
           {
+            id: 'b',
+            text: 'Surgical forceps packed inside British army field medicine chests',
+            isMatch: false,
+            note: 'Notice the decorative shell bowls at the tip—these were polished table tools, not battlefield instruments.',
+          },
+          {
             id: 'c',
-            text: 'Spinning scissors used in Yorkshire woollen cottages',
+            text: 'Fine wool-shearing scissors used in Yorkshire weaving cottages',
             isMatch: false,
             note: 'The fluted shell tips clamp and lift lumps rather than slicing thread—made specifically for Georgian tea tables.',
           },
@@ -1681,19 +1682,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'English potters wanted to sell more goods by pleasing angry colonial boycotters once Parliament backed down',
-            isMatch: true,
-            note: 'Spot on — American non-importation boycotts hit British factory owners’ wallets so hard that merchants lobbied Parliament to repeal the Stamp Act—and immediately rushed “Repeal’d” teapots to port.',
-          },
-          {
-            id: 'b',
-            text: 'Sent as an official royal gift from King George III to Boston harbour',
+            text: 'An official royal gift sent by King George III to Boston port',
             isMatch: false,
             note: 'King George III resented bowing to colonial rioters; this was commercial consumer ware chasing North American customers.',
           },
           {
+            id: 'b',
+            text: 'Export ware crafted to win back angry colonial tea drinkers',
+            isMatch: true,
+            note: 'Spot on — American non-importation boycotts hit British factory owners’ wallets so hard that merchants lobbied Parliament to repeal the Stamp Act—and immediately rushed “Repeal’d” teapots to port.',
+          },
+          {
             id: 'c',
-            text: 'Used by tax collectors to brew tea inside British customs houses',
+            text: 'Teaware used by customs officers inside British port offices',
             isMatch: false,
             note: 'No British tax official would serve tea from a pot cheering the defeat of Parliament’s own tax!',
           },
@@ -1729,21 +1730,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A ration ticket issued by British generals inside besieged New York',
+            text: 'A ration voucher issued by British troops holding New York',
             isMatch: false,
             note: 'Look at the thirteen colony names inked into each chain link—British army notes never celebrated “AMERICAN CONGRESS”.',
           },
           {
             id: 'b',
-            text: 'Emergency rebel money with no gold backing—built to hold 13 shaky states together in war',
-            isMatch: true,
-            note: 'Spot on — Congress lacked King George III’s gold reserves, so Hall & Sellers printed unity slogans onto paper dollars to keep rebel armies fed until French aid arrived (though runaway inflation still made “not worth a Continental” a catchphrase).',
-          },
-          {
-            id: 'c',
             text: 'A French naval pass handed to Admiral de Grasse in 1781',
             isMatch: false,
             note: 'Dated 1776 in English by Philadelphia printers, two full years before France officially entered the war.',
+          },
+          {
+            id: 'c',
+            text: 'Emergency paper money rallying 13 colonies with no gold backing',
+            isMatch: true,
+            note: 'Spot on — Congress lacked King George III’s gold reserves, so Hall & Sellers printed unity slogans onto paper dollars to keep rebel armies fed until French aid arrived (though runaway inflation still made “not worth a Continental” a catchphrase).',
           },
         ],
         placard:
@@ -1778,19 +1779,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A navy rum glass distributed by Royal Navy anti-slavery cruisers',
-            isMatch: false,
-            note: 'Its wide rounded profile with no stem was shaped to hold sugar lumps beside family teacups, not shipboard rum.',
-          },
-          {
-            id: 'b',
-            text: 'A consumer boycott bowl signalling the household bought Indian sugar instead of slave-grown Caribbean cane',
+            text: 'A boycott bowl advertising slave-free Indian sugar at tea',
             isMatch: true,
             note: 'Spot on — painted in gold “EAST INDIA SUGAR / not made by / SLAVES”, bowls like this let British women and families—barred from voting or sitting in Parliament—wage a public moral boycott at every meal.',
           },
           {
+            id: 'b',
+            text: 'A Royal Navy rum goblet issued to West Africa patrol crews',
+            isMatch: false,
+            note: 'Its wide rounded profile with no stem was shaped to hold sugar lumps beside family teacups, not shipboard rum.',
+          },
+          {
             id: 'c',
-            text: 'An advertisement made by Jamaican sugar planters to boost sales',
+            text: 'A promotional bowl paid for by Jamaican cane estate owners',
             isMatch: false,
             note: 'West Indian plantation owners fought fiercely against rival Indian sugar tariffs; this slogan directly targeted their estates.',
           },
@@ -1859,7 +1860,7 @@ export const UNIT_RELIC_COLLECTIONS = {
           },
           {
             id: 'b',
-            text: 'Private factory small change struck so ironmasters could pay hundreds of weekly wages when the Royal Mint ran short of copper coins',
+            text: 'Private copper small change minted to pay weekly foundry wages',
             isMatch: true,
             note: 'Spot on — booming ironworks and mills needed vast piles of low-value coins for weekly wages, so industrialists like “Iron-Mad” John Wilkinson minted millions of their own copper tokens.',
           },
@@ -1901,19 +1902,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Boat-shaped wooden bobbins fired back and forth across steam powerlooms at high speed to weave cloth',
+            text: 'Hardwood yarn shuttles fired back and forth across steam looms',
             isMatch: true,
             note: 'Spot on — powerlooms hammered heavy metal-tipped shuttles back and forth hundreds of times a minute; flying shuttles could blind or seriously injure nearby mill hands.',
           },
           {
             id: 'b',
-            text: 'Miniature wooden model ships carved by Royal Navy apprentices at Portsmouth',
+            text: 'Wooden model ships carved by Royal Navy apprentices in dockyards',
             isMatch: false,
             note: 'Look inside the hollow slot: each boat holds a tight bobbin of dark yarn feeding weft thread through a loom.',
           },
           {
             id: 'c',
-            text: 'Wooden batons carried by factory inspectors under the 1833 Factory Act',
+            text: 'Hardwood truncheons carried by 1833 Factory Act inspectors',
             isMatch: false,
             note: 'The four 1833 inspectors carried notebooks and legal warrants—these worn hardwood shuttles ran inside the weaving sheds themselves.',
           },
@@ -1949,21 +1950,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Clean boiled drinking water and covered sewers—because in 1831 doctors still blamed cold air and bad smells rather than waterborne germs',
-            isMatch: true,
-            note: 'Spot on — printed days after cholera reached Sunderland in October 1831, this notice warns of “leaden blue” skin and suggests brandy and hot flannels, saying nothing about sewage-tainted water pumps.',
-          },
-          {
-            id: 'b',
             text: 'Antibiotic injections invented by Joseph Bazalgette in 1858',
             isMatch: false,
             note: 'Bazalgette was London’s civil sewer engineer, not a drug maker—and antibiotics were not discovered until the 20th century.',
           },
           {
-            id: 'c',
-            text: 'A warning to close all northern cotton mills during winter',
+            id: 'b',
+            text: 'A parish warning to close all northern cotton mills in winter',
             isMatch: false,
             note: 'This handbill was posted by Clerkenwell churchwardens in London specifically to warn residents about “the alarming approach of the Indian Cholera”.',
+          },
+          {
+            id: 'c',
+            text: 'Clean boiled water and sewers—doctors still blamed foul air',
+            isMatch: true,
+            note: 'Spot on — printed days after cholera reached Sunderland in October 1831, this notice warns of “leaden blue” skin and suggests brandy and hot flannels, saying nothing about sewage-tainted water pumps.',
           },
         ],
         placard:
@@ -1997,19 +1998,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'An official award presented to Manchester Yeomanry officers by Parliament',
+            text: 'An official award gifted to Manchester Yeomanry cavalry officers',
             isMatch: false,
             note: 'Look at the top title “MANCHESTER MASSACRE” and the trampled “JUSTICE” banner—this plaque fiercely condemns the cavalry charge.',
           },
           {
             id: 'b',
-            text: 'Everyday protest pottery bought by working families to remember Peterloo and defy the Tory Six Acts inside their own homes',
+            text: 'Affordable protest pottery hanging memory of Peterloo in cottages',
             isMatch: true,
             note: 'Spot on — even after ministers taxed radical newspapers under the 1819 Six Acts, potters sold affordable commemorative plaques so families could hang defiance right on their kitchen wall.',
           },
           {
             id: 'c',
-            text: 'A dinner plate made to celebrate Wellington’s 1815 victory at Waterloo',
+            text: 'A dinner plate made to celebrate Wellington’s 1815 Waterloo victory',
             isMatch: false,
             note: 'The wording “MANCHESTER MASSACRE” and the fallen women prove this commemorates St Peter’s Field on 16 August 1819, not Waterloo.',
           },
@@ -2045,21 +2046,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Working-class protesters, Bristol rioters, and the millions of labourers shut out by the £10 voting rule',
-            isMatch: true,
-            note: 'Spot on — this celebratory Whig medal credits noble ministers and King William IV alone, erasing street protest and the “Great Betrayal” that soon sparked Chartism.',
-          },
-          {
-            id: 'b',
             text: 'Earl Grey and King William IV, who both opposed the Reform Bill',
             isMatch: false,
             note: 'Earl Grey’s name sits first on the plaque and King William IV’s portrait crowns the top of the medal.',
           },
           {
-            id: 'c',
-            text: 'William Lovett and the 1838 Chartists who designed this medal',
+            id: 'b',
+            text: 'William Lovett and the 1838 Chartists who designed this bronze',
             isMatch: false,
             note: 'Struck in 1832 by Whig supporters, this medal celebrated the £10 Reform Act six years before Lovett wrote the People’s Charter.',
+          },
+          {
+            id: 'c',
+            text: 'Working rioters and millions shut out by the £10 voting rule',
+            isMatch: true,
+            note: 'Spot on — this celebratory Whig medal credits noble ministers and King William IV alone, erasing street protest and the “Great Betrayal” that soon sparked Chartism.',
           },
         ],
         placard:
@@ -2094,19 +2095,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A railway guard’s signal lantern waved from express trains in 1872',
-            isMatch: false,
-            note: 'Railway lanterns had coloured glass lenses and side handles; this riveted bonnet and protective glass cylinder were built to stop naked flames igniting explosive coal gas.',
-          },
-          {
-            id: 'b',
-            text: 'An enclosed coal-pit safety lamp allowing miners, hauliers, and child trappers to dig deeper seams that powered every steam mill and iron forge',
+            text: 'A miner’s safety lamp letting workers dig deeper coal seams',
             isMatch: true,
             note: 'Spot on — inspired by Humphry Davy’s 1815 safety lamp, enclosed pit lamps let colliery owners sink deeper, more dangerous coal shafts worked by unnamed men, women, and children.',
           },
           {
+            id: 'b',
+            text: 'A railway guard’s signal lantern waved from trains in 1872',
+            isMatch: false,
+            note: 'Railway lanterns had coloured glass lenses and side handles; this riveted bonnet and protective glass cylinder were built to stop naked flames igniting explosive coal gas.',
+          },
+          {
             id: 'c',
-            text: 'An oil stove used by Parliament clerks during the 1858 Great Stink',
+            text: 'A portable oil stove carried by clerks during the 1858 Great Stink',
             isMatch: false,
             note: 'Its curved iron hanging hook was built to clip onto underground pit props in narrow coal seams.',
           },
@@ -2170,21 +2171,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Deck weights thrown into Portsmouth Harbour to test warship hull speed',
+            text: 'Deck weights dropped into Portsmouth Harbour to test ship speed',
             isMatch: false,
             note: 'Look closely at the deep rope grooves and axle holes—these were precision rigging pulleys built to haul heavy canvas sails and cannons.',
           },
           {
             id: 'b',
-            text: 'The world’s first mass-produced naval components keeping Royal Navy fleets rigged faster than rivals',
-            isMatch: true,
-            note: 'Spot on — Marc Brunel and Henry Maudslay’s 45 steam-driven machines at Portsmouth cut pulley-making labour by 90%, keeping over 100 warships rigged to guard choke points after Trafalgar.',
+            text: 'Wooden printing stamps for Walter Crane’s 1886 pink empire map',
+            isMatch: false,
+            note: 'Crane’s map used colour lithography eighty years later; these dense tropical lignum-vitae sheaves carried miles of naval rope.',
           },
           {
             id: 'c',
-            text: 'Wooden printing stamps used by Walter Crane for his 1886 pink empire map',
-            isMatch: false,
-            note: 'Crane’s map used colour lithography eighty years later; these dense tropical lignum-vitae sheaves carried miles of naval rope.',
+            text: 'Mass-produced naval rigging pulleys keeping fleets at sea',
+            isMatch: true,
+            note: 'Spot on — Marc Brunel and Henry Maudslay’s 45 steam-driven machines at Portsmouth cut pulley-making labour by 90%, keeping over 100 warships rigged to guard choke points after Trafalgar.',
           },
         ],
         placard:
@@ -2218,19 +2219,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A souvenir medal gifted only to British Parliament MPs after the 1813 Charter Act',
-            isMatch: false,
-            note: 'Copper “cash” was small change for Indian bazaars—ten years before 1813, the Company already minted money like a sovereign state.',
-          },
-          {
-            id: 'b',
-            text: 'An East India Company trading company acting like an industrialised Asian government—re-wiring Indian money and markets around British factories',
+            text: 'Company trading coin wiring Indian markets to British industry',
             isMatch: true,
             note: 'Spot on — using steam presses in Birmingham, the East India Company issued coin in both Persian and English while taxing Bengali looms and opening India to British manufactures.',
           },
           {
+            id: 'b',
+            text: 'A souvenir medal gifted to MPs after the 1813 Charter Act',
+            isMatch: false,
+            note: 'Copper “cash” was small change for Indian bazaars—ten years before 1813, the Company already minted money like a sovereign state.',
+          },
+          {
             id: 'c',
-            text: 'An Indian Mughal coin forged illegally by Dhaka muslin weavers to dodge taxes',
+            text: 'A Mughal coin forged secretly by Dhaka muslin weavers for tax relief',
             isMatch: false,
             note: 'Matthew Boulton’s famous Soho Mint struck these flawless machine-edged coins under official Company contracts.',
           },
@@ -2266,19 +2267,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Sepoys feared the tallow grease used pig and cow fat—defiled under both Islam and Hinduism—turning deep grievances into immediate revolt',
-            isMatch: true,
-            note: 'Spot on — the new Enfield rifle drill forced Hindu and Muslim sepoys to bite greased paper coated in suspected tallow, proving the spark across long-building anger over annexations, pay, and religion.',
-          },
-          {
-            id: 'b',
-            text: 'A firework rocket packed exclusively for Queen Victoria’s 1877 Delhi celebration',
+            text: 'A ceremonial firework rocket packed for Victoria’s Delhi Durbar',
             isMatch: false,
             note: 'Notice the pointed hollow-base Minié bullet and powder tube—this was standard infantry ammunition issued twenty years earlier.',
           },
           {
+            id: 'b',
+            text: 'Greased paper suspected of pig and cow fat, sparking 1857 revolt',
+            isMatch: true,
+            note: 'Spot on — the new Enfield rifle drill forced Hindu and Muslim sepoys to bite greased paper coated in suspected tallow, proving the spark across long-building anger over annexations, pay, and religion.',
+          },
+          {
             id: 'c',
-            text: 'The new cartridge jammed completely in Indian heat and could never fire a single round',
+            text: 'A faulty bullet design that jammed hopelessly in Indian heat',
             isMatch: false,
             note: 'In fact, the Pattern 1853 Enfield was deadly accurate out to hundreds of yards—making Company refusal to trust sepoys’ objections even costlier.',
           },
@@ -2314,19 +2315,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'An explosive chemical poured into telegraph cable trenches across the Sahara',
-            isMatch: false,
-            note: '“Sulphate of Quinine” was a bitter medicine, not blasting powder—taken by mouth in water or wine.',
-          },
-          {
-            id: 'b',
-            text: 'Prevented deadly malaria fevers so European soldiers and officials could survive inland African expeditions year-round',
+            text: 'Malaria medicine letting Europeans survive inland Africa',
             isMatch: true,
             note: 'Spot on — before regular quinine doses and cinchona plantations in India, malaria had earned coastal West Africa the dread label “the white man’s grave”.',
           },
           {
+            id: 'b',
+            text: 'An explosive chemical poured into Sahara telegraph trenches',
+            isMatch: false,
+            note: '“Sulphate of Quinine” was a bitter medicine, not blasting powder—taken by mouth in water or wine.',
+          },
+          {
             id: 'c',
-            text: 'A silver polish issued to Queen Victoria’s palace servants after 1885',
+            text: 'A silver polish issued to Queen Victoria’s palace staff in 1885',
             isMatch: false,
             note: 'Look at the tall apothecary bottle—chemists in London refined cinchona bark into anti-malarial medicine used across Asia and Africa.',
           },
@@ -2362,21 +2363,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Cheap white-phosphorus matches made profits using Canadian timber while crippling poorly paid Bow matchgirls—until their 1888 strike exposed both',
-            isMatch: true,
-            note: 'Spot on — Annie Besant and 1,400 East London women workers won better conditions in 1888 after exposing toxic “phossy jaw”, linking empire timber profits directly to harsh labour at home as well as overseas.',
-          },
-          {
-            id: 'b',
-            text: 'A military flare issued exclusively to soldiers at the Battle of Trafalgar in 1805',
+            text: 'A military flare issued to Royal Navy crews at Trafalgar in 1805',
             isMatch: false,
             note: 'Red-tipped friction safety matches arrived later in the Victorian era—these boxes sold for pennies in ordinary British kitchens.',
           },
           {
-            id: 'c',
-            text: 'Proof that Victorian empire trade brought high wages and risk-free health to every East London street',
+            id: 'b',
+            text: 'Proof that Victorian empire trade brought healthy wages across London',
             isMatch: false,
             note: 'Printing “IS NOT POISONOUS” only became necessary because cheaper yellow-phosphorus matches had poisoned workers’ jaws for decades.',
+          },
+          {
+            id: 'c',
+            text: 'Safe matches printed after Bow’s 1888 matchgirls strike exposed poison',
+            isMatch: true,
+            note: 'Spot on — Annie Besant and 1,400 East London women workers won better conditions in 1888 after exposing toxic “phossy jaw”, linking empire timber profits directly to harsh labour at home as well as overseas.',
           },
         ],
         placard:
@@ -2411,19 +2412,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A souvenir celebrating the London glass-and-iron showcase that cast Britain’s empire as peaceful world progress',
-            isMatch: true,
-            note: 'Spot on — six million visitors flocked to Paxton’s Crystal Palace in Hyde Park for the Great Exhibition of 1851, where cheap cotton kerchiefs turned British steam machinery and imperial raw materials into an everyday celebratory image.',
-          },
-          {
-            id: 'b',
-            text: 'A treaty scarf presented to African rulers at the Berlin Conference in 1884',
+            text: 'A diplomatic treaty scarf gifted at the 1884 Berlin Conference',
             isMatch: false,
             note: 'Notice the Hyde Park crowds and carriages in front of a long glass greenhouse—and English banners praising an industrial showcase decades earlier.',
           },
           {
+            id: 'b',
+            text: 'A Crystal Palace souvenir framing empire as peaceful progress',
+            isMatch: true,
+            note: 'Spot on — six million visitors flocked to Paxton’s Crystal Palace in Hyde Park for the Great Exhibition of 1851, where cheap cotton kerchiefs turned British steam machinery and imperial raw materials into an everyday celebratory image.',
+          },
+          {
             id: 'c',
-            text: 'An Indian hand-woven Dhaka muslin banner opposing British tariffs in Bengal',
+            text: 'An Indian hand-woven muslin banner protesting Bengal tariffs',
             isMatch: false,
             note: 'Roller-printed in British mills on bright Turkey-red cotton, it proudly pairs royal portraits with steam engines and anchors rather than protesting tariffs.',
           },
@@ -2486,19 +2487,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A diplomatic passport and visual memory aid carved with symbols so carriers could pass safely and announce meetings across clan borders',
-            isMatch: true,
-            note: 'Spot on — message sticks carried formal safe-conduct authority and memory prompts for corroborees, trade, funerals, and law meetings across distinct First Nations countries.',
-          },
-          {
-            id: 'b',
-            text: 'A surveyor’s wooden tent peg left behind by Cook’s landing party at Kamay in 1770',
+            text: 'A surveyor’s wooden tent peg dropped by Cook’s crew in 1770',
             isMatch: false,
             note: 'Look at the deliberate symbolic notches and cross-bars along the polished timber—this was an Aboriginal diplomatic pass, not British camp gear.',
           },
           {
+            id: 'b',
+            text: 'A carved pass granting safe travel across clan borders',
+            isMatch: true,
+            note: 'Spot on — message sticks carried formal safe-conduct authority and memory prompts for corroborees, trade, funerals, and law meetings across distinct First Nations countries.',
+          },
+          {
             id: 'c',
-            text: 'A tally stick used by First Fleet storekeepers to count Sydney Cove wheat sacks',
+            text: 'A First Fleet tally stick counting Sydney Cove wheat sacks',
             isMatch: false,
             note: 'This traditional wooden message stick represents First Nations diplomatic law, completely separate from Sydney’s commissariat stores.',
           },
@@ -2534,21 +2535,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Official boarding passes issued by Portsmouth jailers before prisoners walked onto First Fleet hulks',
+            text: 'An official boarding pass handed out on First Fleet hulks',
             isMatch: false,
             note: 'Prisoners made these illegally by defacing royal coinage themselves—not for officials, but for loved ones they feared never seeing again.',
           },
           {
             id: 'b',
-            text: 'Heartfelt parting keepsakes (“leaden hearts”) pressed into wives’, mothers’, or sweethearts’ hands before a prisoner sailed away across the world',
-            isMatch: true,
-            note: 'Correct — convicts on hulks and transport ships scraped copper pennies smooth and stipple-punched affectionate verses to leave one lasting physical memory behind in Britain.',
+            text: 'An early gold-rush weighing token minted in 1850s Ballarat',
+            isMatch: false,
+            note: 'Read the farewell rhyme—“WHEN I AM FAR”—which belongs to the painful moment of convict transportation.',
           },
           {
             id: 'c',
-            text: 'Early gold-rush weighing tokens minted in Ballarat during the 1850s',
-            isMatch: false,
-            note: 'Read the farewell rhyme—“WHEN I AM FAR”—which belongs to the painful moment of convict transportation.',
+            text: 'A heartfelt parting keepsake left with loved ones before exile',
+            isMatch: true,
+            note: 'Correct — convicts on hulks and transport ships scraped copper pennies smooth and stipple-punched affectionate verses to leave one lasting physical memory behind in Britain.',
           },
         ],
         placard:
@@ -2582,19 +2583,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'To stop merchants shipping silver coins straight out of cash-starved Sydney by stamping local Australian value into both ring and centre',
+            text: 'Local stamped currency to keep silver inside cash-starved Sydney',
             isMatch: true,
             note: 'Exactly right — Sydney ran desperately short of coins because foreign traders drained all British cash. Defacing Spanish dollars into an outer Holey Dollar (5s) and inner “Dump” (15d) kept money circulating inside Australia.',
           },
           {
             id: 'b',
-            text: 'Convicts drilled holes to thread Spanish silver coins onto shipboard chains as fines',
+            text: 'A convict coin drilled to thread onto heavy shipboard leg-irons',
             isMatch: false,
             note: 'Notice the precision inner milling and official “NEW SOUTH WALES 1813” mint stamp—forged convict work could never produce crisp Royal mint lettering.',
           },
           {
             id: 'c',
-            text: 'An early First Nations ceremonial shell ornament gifted to Governor Phillip in 1788',
+            text: 'A ceremonial shell ornament gifted to Governor Phillip in 1788',
             isMatch: false,
             note: 'Look at the date “1813” and Spanish silver rim dated “1796”—this was Australia’s very first official home-minted colonial coinage.',
           },
@@ -2630,19 +2631,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'It shows a Palawa woman thriving decades later—wearing sacred maireener shell strands and recording traditional songs after Wybalenna',
-            isMatch: true,
-            note: 'Spot on — born at Wybalenna in 1834, Fanny Cochrane Smith kept Palawa shell-stringing alive, raised eleven children, and even recorded Tasmanian songs onto wax cylinders in 1899.',
-          },
-          {
-            id: 'b',
-            text: 'A fashion portrait of an English squatter’s wife photographed in London in 1838',
+            text: 'A fashion portrait of an English squatter’s wife in London',
             isMatch: false,
             note: 'The four distinctive strands of iridescent Palawa shell necklaces identify a Tasmanian Aboriginal elder asserting proud cultural heritage.',
           },
           {
+            id: 'b',
+            text: 'A Palawa woman thriving and keeping sacred craft alive',
+            isMatch: true,
+            note: 'Spot on — born at Wybalenna in 1834, Fanny Cochrane Smith kept Palawa shell-stringing alive, raised eleven children, and even recorded Tasmanian songs onto wax cylinders in 1899.',
+          },
+          {
             id: 'c',
-            text: 'Governor George Arthur’s proclamation portrait painted before the 1830 Black Line',
+            text: 'Governor Arthur’s proclamation portrait before the 1830 Black Line',
             isMatch: false,
             note: 'Studio photography did not even exist in 1830—this late-Victorian portrait directly answers colonial “extinction” myths.',
           },
@@ -2678,19 +2679,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Payable alluvial gold lured 500,000 free migrants to Victoria, ended eastern convict transport, and sparked Eureka—yet bred jealous riots against Chinese teams',
+            text: 'Alluvial gold drew free migrants and sparked anti-Chinese riots',
             isMatch: true,
             note: 'Spot on — gold transformed Australia into a wealthy migrant society fighting for democratic votes at Eureka, yet fierce claim jealousy fuelled anti-Chinese riots at Lambing Flat.',
           },
           {
             id: 'b',
-            text: 'Royal brass weights used by Sir Joseph Banks to measure botanical samples on HMS Endeavour',
+            text: 'Brass scale weights carried by Sir Joseph Banks on HMS Endeavour',
             isMatch: false,
             note: 'Examine those rough, unmelted natural contours—this is raw alluvial river gold, never refined or cast in a workshop.',
           },
           {
             id: 'c',
-            text: 'Ship ballast melted down by Governor Phillip during the 1789 Sydney starvation crisis',
+            text: 'Ship ballast melted down during Sydney’s 1789 food crisis',
             isMatch: false,
             note: 'Payable Victorian gold remained hidden for over sixty years after 1788 until 1851 strikes transformed the colonies.',
           },
@@ -2727,21 +2728,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'First Nations campaigners launched their own printing press after 1938’s Day of Mourning to challenge 150 years of dispossession and 1901 Federation exclusion',
-            isMatch: true,
-            note: 'Genius deduction — printed in Sydney just months after the 26 January 1938 Day of Mourning, Patten’s newspaper turned Indigenous protest into organised national print, paving the road toward 1992’s Mabo victory.',
-          },
-          {
-            id: 'b',
-            text: 'A 1901 Federal leaflet explaining the European dictation test for incoming Asian migrants',
+            text: 'A 1901 Federal leaflet explaining Asian migrant dictation tests',
             isMatch: false,
             note: 'Look at the masthead—“THE VOICE OF THE ABORIGINES” (1938)—written BY Aboriginal leaders demanding citizen equality and education.',
           },
           {
-            id: 'c',
-            text: 'Governor Lachlan Macquarie’s 1813 newspaper announcing silver Holey Dollar coins in Sydney',
+            id: 'b',
+            text: 'Governor Macquarie’s 1813 paper announcing Sydney’s Holey Dollars',
             isMatch: false,
             note: 'The 1938 date and explicit Ten Points civil rights programme place this firmly at the dawn of modern Aboriginal political organising.',
+          },
+          {
+            id: 'c',
+            text: 'First Nations activists seized print to demand equal rights',
+            isMatch: true,
+            note: 'Genius deduction — printed in Sydney just months after the 26 January 1938 Day of Mourning, Patten’s newspaper turned Indigenous protest into organised national print, paving the road toward 1992’s Mabo victory.',
           },
         ],
         placard:
@@ -2802,21 +2803,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A German patriotic medal celebrating victory over France and the birth of the new German Empire in 1871',
-            isMatch: true,
-            note: 'Spot on — struck by Gottfried Drentwett in 1871, this medal glorified defeating France (“der Franken Aar”) and turning Prussia into an empire, while bitter French souvenirs mourned lost Alsace-Lorraine.',
-          },
-          {
-            id: 'b',
-            text: 'A 1914 British Red Cross badge handed out to Belgian refugees',
+            text: 'A 1914 British Red Cross badge gifted to Belgian refugees',
             isMatch: false,
             note: 'Look at the German verse around the rim praising victory over “der Franken” and the armoured figure of Germania trampling a fallen eagle flag—this belongs to 1871.',
           },
           {
-            id: 'c',
-            text: 'A trade token from Prussia’s peaceful 1834 Zollverein customs fair',
+            id: 'b',
+            text: 'A silver trade token from Prussia’s 1834 customs union fair',
             isMatch: false,
             note: 'Notice the drawn sword, coat of chainmail, and captured rifle beneath her boot—this celebrates battlefield conquest in 1871, not customs tariffs.',
+          },
+          {
+            id: 'c',
+            text: 'A German medal celebrating 1871 victory over France and unity',
+            isMatch: true,
+            note: 'Spot on — struck by Gottfried Drentwett in 1871, this medal glorified defeating France (“der Franken Aar”) and turning Prussia into an empire, while bitter French souvenirs mourned lost Alsace-Lorraine.',
           },
         ],
         placard:
@@ -2850,19 +2851,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Colonial silver coinage proving Kaiser Wilhelm II’s new empire-building drive in Africa under “Weltpolitik”',
-            isMatch: true,
-            note: 'Spot on — struck in 1890, the first year of Wilhelm II’s personal “Weltpolitik”, German East Africa’s silver rupies projected imperial German prestige directly into African trade.',
-          },
-          {
-            id: 'b',
-            text: 'An Austro-Hungarian medal celebrating the 1908 annexation of Bosnia',
+            text: 'An Austro-Hungarian medal marking the 1908 Bosnian takeover',
             isMatch: false,
             note: 'Check the Latin inscription: “GUILELMUS II IMPERATOR” names Germany’s Kaiser Wilhelm II, not Austria’s Emperor Franz Joseph.',
           },
           {
+            id: 'b',
+            text: 'A colonial silver rupie advertising Wilhelm II’s Weltpolitik',
+            isMatch: true,
+            note: 'Spot on — struck in 1890, the first year of Wilhelm II’s personal “Weltpolitik”, German East Africa’s silver rupies projected imperial German prestige directly into African trade.',
+          },
+          {
             id: 'c',
-            text: 'A copper farm token issued inside London’s 1851 Great Exhibition',
+            text: 'A copper souvenir token from London’s 1851 Great Exhibition',
             isMatch: false,
             note: 'That bearded young emperor in a spiked eagle helmet is Wilhelm II, who took over German policy in 1888–1890 and chased an overseas “place in the sun”.',
           },
@@ -2898,19 +2899,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Playroom evidence showing how HMS Dreadnought’s fame turned heavy battleship building into thrilling everyday family entertainment',
+            text: 'Proof warship rivalry swept into ordinary Edwardian playrooms',
             isMatch: true,
             note: 'Spot on — launched in 1906, all-big-gun “Dreadnought” warships sparked such public craze across Britain and America that toymakers sold wooden turret-building sets for children.',
           },
           {
             id: 'b',
-            text: 'An official wooden hull model Admiral Fisher used to hide Portsmouth plans',
+            text: 'An Admiralty scale hull Admiral Fisher used for dockyard tests',
             isMatch: false,
             note: 'Read the painted cardboard lid behind the hull: “DREADNAUGHT BATTLESHIP BUILDER” shows a kneeling schoolboy playing with blocks on a living-room rug.',
           },
           {
             id: 'c',
-            text: 'A German school model Tirpitz built in 1898 to pass his First Navy Law',
+            text: 'A German Reichstag model Tirpitz used for his 1898 Navy Law',
             isMatch: false,
             note: 'Tirpitz used pre-dreadnought cruiser models in 1898—all-big-gun “Dreadnought” toys only swept shops after Britain launched HMS Dreadnought in 1906.',
           },
@@ -2946,19 +2947,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'An Austro-Hungarian imperial stamp proving Vienna already governed and taxed Bosnia’s post before the 1908 annexation crisis',
+            text: 'An Austrian stamp proving Vienna taxed Bosnia before 1908',
             isMatch: true,
             note: 'Spot on — Austria-Hungary had occupied Bosnia since 1878, stamping German titles and imperial currency onto daily letters, then shocked Serbia and Russia by annexing it outright in October 1908.',
           },
           {
             id: 'b',
-            text: 'An Ottoman Turkish tax stamp minted after Serbia’s 1913 Balkan victory',
+            text: 'An Ottoman tax stamp minted after Serbia’s 1913 Balkan victory',
             isMatch: false,
             note: 'Notice the German spelling “BOSNIEN-HERZEGOWINA” and 30-heller Austrian currency—Vienna, not Ottoman Constantinople or Belgrade, issued this stamp.',
           },
           {
             id: 'c',
-            text: 'A Russian railway parcel label supporting Pan-Slav volunteers in Belgrade',
+            text: 'A Russian railway parcel label aiding Pan-Slav volunteers',
             isMatch: false,
             note: 'Russian stamps used Cyrillic lettering and roubles; Austro-Hungarian postal administrators stuck this green heller stamp on Bosnian mail.',
           },
@@ -2994,21 +2995,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'The exposed open-top motorcar in which Archduke Franz Ferdinand and Sophie were shot dead in Sarajevo on 28 June 1914',
-            isMatch: true,
-            note: 'Spot on — when their driver accidentally turned onto Franz Josef Street and stopped outside Schiller’s café, nineteen-year-old Gavrilo Princip stepped beside this open Gräf & Stift car and fired two fatal shots.',
-          },
-          {
-            id: 'b',
-            text: 'Kaiser Wilhelm II’s official diplomatic car used outside Versailles in 1871',
+            text: 'Kaiser Wilhelm II’s parade car used outside Versailles in 1871',
             isMatch: false,
             note: 'Motorcars like this four-cylinder 1910 Gräf & Stift Double Phaeton did not exist in 1871; it belongs to Sarajevo on 28 June 1914.',
           },
           {
-            id: 'c',
+            id: 'b',
             text: 'A British Red Cross ambulance shipped to Belgium in August 1914',
             isMatch: false,
             note: 'Notice the luxury leather seats, brass lamps, and Austrian Vienna museum display—this aristocratic passenger car sparked the July Crisis itself.',
+          },
+          {
+            id: 'c',
+            text: 'The open touring car in which Franz Ferdinand was shot dead',
+            isMatch: true,
+            note: 'Spot on — when their driver accidentally turned onto Franz Josef Street and stopped outside Schiller’s café, nineteen-year-old Gavrilo Princip stepped beside this open Gräf & Stift car and fired two fatal shots.',
           },
         ],
         placard:
@@ -3043,19 +3044,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A pre-printed general call-up notice proving European powers had pre-planned mass conscription, colonial troops, and railway mobilisation years before August 1914',
-            isMatch: true,
-            note: 'Genius deduction — notice two haunting details: the poster was pre-printed waiting for a handwritten date (“Dimanche deux Août 1914”), and it summons both metropolitan reserves (built since 1871 revanche) and “TROUPES COLONIALES” across Europe’s alliance web.',
-          },
-          {
-            id: 'b',
-            text: 'An 1871 surrender notice ordering Paris savers to pay Bismarck’s five billion francs',
+            text: 'An 1871 surrender notice collecting Bismarck’s war indemnity',
             isMatch: false,
             note: 'Read the handwritten date carefully: “Dimanche deux Août 1914” — Sunday 2 August 1914, calling up land, sea, and colonial forces across France.',
           },
           {
+            id: 'b',
+            text: 'A pre-printed call-up sheet proving mass war plans stood ready',
+            isMatch: true,
+            note: 'Genius deduction — notice two haunting details: the poster was pre-printed waiting for a handwritten date (“Dimanche deux Août 1914”), and it summons both metropolitan reserves (built since 1871 revanche) and “TROUPES COLONIALES” across Europe’s alliance web.',
+          },
+          {
             id: 'c',
-            text: 'A 1909 British Navy League handbill chanting for eight new dreadnought battleships',
+            text: 'A 1909 British Navy League flyer demanding eight dreadnoughts',
             isMatch: false,
             note: 'Crossed French tricolours, the “Président de la République”, and “FASCICULE DE MOBILISATION” show France’s national mobilisation decree on 2 August 1914.',
           },
@@ -3197,19 +3198,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Leftover luxury plates painted with Communist Youth slogans to carry state propaganda onto everyday tables',
-            isMatch: true,
-            note: 'Spot on — Soviet artists took stacked blank plates from the former Imperial Porcelain Factory and painted bright revolutionary slogans over them so ideology reached kitchens, canteens, and museums.',
-          },
-          {
-            id: 'b',
-            text: 'A wartime ration token handed out in 1941 Moscow soup kitchens',
+            text: 'A wartime ration token used inside 1941 Moscow soup kitchens',
             isMatch: false,
             note: 'Notice the gold rim and hand-painted flowers—this 1925 Leningrad plate was agitational porcelain (“agitfarfor”), not a metal or paper ration token.',
           },
           {
+            id: 'b',
+            text: 'Luxury porcelain repainted with Soviet slogans for tables',
+            isMatch: true,
+            note: 'Spot on — Soviet artists took stacked blank plates from the former Imperial Porcelain Factory and painted bright revolutionary slogans over them so ideology reached kitchens, canteens, and museums.',
+          },
+          {
             id: 'c',
-            text: 'A secret anti-Stalin protest plate smuggled out of Siberia',
+            text: 'An underground anti-Stalin protest plate smuggled from Siberia',
             isMatch: false,
             note: 'Its rim openly urges youth to join the Communist Party (“Through Leninist study into the ranks of the RCP(b)”)—it was state propaganda, not underground resistance.',
           },
@@ -3245,21 +3246,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'An urgent street-level poison-gas alarm carried by Air Raid Precautions (ARP) wardens',
-            isMatch: true,
-            note: 'Spot on — after Mussolini used mustard gas in Abyssinia (1935) and German bombers flattened Guernica (1937), British planners feared poison-gas raids and armed wardens with loud wooden rattles.',
-          },
-          {
-            id: 'b',
-            text: 'A percussion instrument issued to RAF military marching bands',
+            text: 'A percussion clacker issued to RAF military marching bands',
             isMatch: false,
             note: 'Look at the heavy protective rubber glove holding it in this official Ministry of Information photo—it was Civil Defence equipment, not band kit.',
           },
           {
-            id: 'c',
-            text: 'A mechanical Morse-code tapper used inside Bletchley Park',
+            id: 'b',
+            text: 'A mechanical Morse-code tapper built inside Bletchley Park',
             isMatch: false,
             note: 'Codebreakers used silent electrical relays and Bombes—a swinging wooden ratchet was designed to wake an entire street in seconds.',
+          },
+          {
+            id: 'c',
+            text: 'A street poison-gas alarm carried by local ARP wardens',
+            isMatch: true,
+            note: 'Spot on — after Mussolini used mustard gas in Abyssinia (1935) and German bombers flattened Guernica (1937), British planners feared poison-gas raids and armed wardens with loud wooden rattles.',
           },
         ],
         placard:
@@ -3293,15 +3294,15 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A heavy brass pressure valve from a London Underground air-raid shelter',
-            isMatch: false,
-            note: 'Look at the handwritten sheets beneath it—“9.1 cm” and “wavelength due to slots”—these are physics calculations, not shelter plumbing.',
+            text: 'A compact microwave emitter shrinking radar onto planes and ships',
+            isMatch: true,
+            note: 'Spot on — invented by John Randall and Harry Boot in Birmingham in February 1940, the cavity magnetron boosted radar power a thousandfold, hunting night bombers and later U-boats.',
           },
           {
             id: 'b',
-            text: 'A compact high-power microwave generator that shrank radar to fit inside aircraft and escort ships',
-            isMatch: true,
-            note: 'Spot on — invented by John Randall and Harry Boot in Birmingham in February 1940, the cavity magnetron boosted radar power a thousandfold, hunting night bombers and later U-boats.',
+            text: 'A heavy brass pressure valve from a Tube air-raid shelter',
+            isMatch: false,
+            note: 'Look at the handwritten sheets beneath it—“9.1 cm” and “wavelength due to slots”—these are physics calculations, not shelter plumbing.',
           },
           {
             id: 'c',
@@ -3341,19 +3342,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A silent-night recognition signal so scattered D-Day paratroopers could find friendly soldiers without shouting',
+            text: 'A dark-night signal helping D-Day paratroopers find allies',
             isMatch: true,
             note: 'Spot on — dropped over flooded Normandy fields in pitch darkness, US 101st Airborne paratroopers clicked once and waited for two clicks back before approaching.',
           },
           {
             id: 'b',
-            text: 'A telegraph key strapped to landing craft on Omaha Beach',
+            text: 'A miniature telegraph key bolted onto Omaha landing craft',
             isMatch: false,
             note: 'This has no electrical wires or battery—it is a mechanical thumb-snapper small enough to hold silently in one palm.',
           },
           {
             id: 'c',
-            text: 'A clip used to hold ration coupons together on British troopships',
+            text: 'A brass clip fastening ration coupons aboard Allied troopships',
             isMatch: false,
             note: 'Notice the curved spring-steel tongue tucked inside the brass shell—pressing it snaps a sharp metallic “click-clack” heard across dark hedgerows.',
           },
@@ -3389,19 +3390,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'To save vital ship and aircraft cargo space for tanks, food, and medicine across continents',
-            isMatch: true,
-            note: 'Spot on — launched across Britain, India, East Africa, Australia, and Egypt in 1941–1943, the Airgraph service shrunk 1,600 letters onto one 5-ounce microfilm reel before printing them back out near the front.',
-          },
-          {
-            id: 'b',
-            text: 'A top-secret military invasion order sent only to generals',
+            text: 'A secret military invasion order sent only to generals',
             isMatch: false,
             note: 'Read Edith Wilson’s loving handwriting: “Thank you so much for the parcel... take care of yourself. With all my love.” It is ordinary family news.',
           },
           {
+            id: 'b',
+            text: 'Microfilmed mail saving vital ship and aircraft cargo space',
+            isMatch: true,
+            note: 'Spot on — launched across Britain, India, East Africa, Australia, and Egypt in 1941–1943, the Airgraph service shrunk 1,600 letters onto one 5-ounce microfilm reel before printing them back out near the front.',
+          },
+          {
             id: 'c',
-            text: 'A newspaper clipping printed in London after VE Day',
+            text: 'A London newspaper clipping printed shortly after VE Day',
             isMatch: false,
             note: 'The date reads “Nov 3rd 1943” and carries a Western Australia postmark sending news from Shenton Park straight to the Middle East.',
           },
@@ -3438,21 +3439,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A wristwatch halted by the heat and shockwave of the 6 August 1945 Hiroshima atomic bombing at 8:15 am',
-            isMatch: true,
-            note: 'Yes — preserved at the Hiroshima Peace Memorial Museum, this timepiece froze at the exact minute the first atomic bomb detonated overhead, bearing silent witness to tens of thousands of ordinary civilian lives caught in a single morning.',
-          },
-          {
-            id: 'b',
-            text: 'A ceremonial clock presented aboard USS Missouri on 2 September 1945',
+            text: 'A ceremonial clock presented aboard USS Missouri in 1945',
             isMatch: false,
             note: 'The scorched leather strap and blistered dial mark sudden blast heat on a street morning, not a formal naval surrender table.',
           },
           {
-            id: 'c',
-            text: 'A British navigator’s stopwatch timed for D-Day landings in June 1944',
+            id: 'b',
+            text: 'A British navigator’s stopwatch timed for D-Day landings',
             isMatch: false,
             note: 'The August 1945 date and exact 8:15 halt belong to the morning of 6 August 1945 in Japan.',
+          },
+          {
+            id: 'c',
+            text: 'A watch halted by the blast at Hiroshima at 8:15 am',
+            isMatch: true,
+            note: 'Yes — preserved at the Hiroshima Peace Memorial Museum, this timepiece froze at the exact minute the first atomic bomb detonated overhead, bearing silent witness to tens of thousands of ordinary civilian lives caught in a single morning.',
           },
         ],
         placard:
@@ -3511,13 +3512,13 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A wartime identity card tracking every citizen for rationing, evacuation, call-up, and security',
+            text: 'A wartime identity card for rationing, evacuation, and security',
             isMatch: true,
             note: 'Spot on — on 29 September 1939 Britain counted every citizen so families could receive ration books, relocate evacuated children safely, and spot spies.',
           },
           {
             id: 'b',
-            text: 'A train ticket printed only for children travelling to Lake Windermere in 1945',
+            text: 'A special train ticket printed for children going to Lake Windermere',
             isMatch: false,
             note: 'Look at the printed title: it was a National Registration Identity Card issued to everyone in Britain at the start of the war in 1939.',
           },
@@ -3559,21 +3560,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A special wartime cradle built inside an Anderson garden shelter',
+            text: 'A special wartime cradle built inside an Anderson shelter',
             isMatch: false,
             note: 'Look at the clear plastic window and metal hood frame—it wrapped directly around the baby’s head and shoulders.',
           },
           {
             id: 'b',
-            text: 'A protective anti-gas helmet where a parent squeezed a rubber bellows to pump filtered air inside',
-            isMatch: true,
-            note: 'Exactly right — babies could not suck air through a heavy mask filter, so an adult squeezed the hand-pump to push clean air gently into the hood.',
+            text: 'A leather flying helmet worn by Women’s ATA ferry pilots',
+            isMatch: false,
+            note: 'Notice the white hospital cots and nurses teaching mothers—this helmet was designed strictly to protect babies under two.',
           },
           {
             id: 'c',
-            text: 'A leather flying helmet worn by Women’s Air Transport Auxiliary pilots',
-            isMatch: false,
-            note: 'Notice the white hospital cots and nurses teaching mothers—this helmet was designed strictly to protect babies under two.',
+            text: 'A baby’s anti-gas hood where parents pumped clean air inside',
+            isMatch: true,
+            note: 'Exactly right — babies could not suck air through a heavy mask filter, so an adult squeezed the hand-pump to push clean air gently into the hood.',
           },
         ],
         placard:
@@ -3607,21 +3608,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A bicycle tyre pump used exclusively by Land Girls on tractors',
+            text: 'A bicycle tyre pump issued to Land Girls driving farm tractors',
             isMatch: false,
             note: 'Look at the heavy 30-foot coiled fire hose and metal stirrup foot-brace—this pump stood inside a bucket of water.',
           },
           {
             id: 'b',
-            text: 'A machine used to pump floodwater out of London Underground Tube stations',
-            isMatch: false,
-            note: 'Stirrup pumps pushed water out through a narrow jet or fine spray to put out small roof fires before fire engines arrived.',
+            text: 'A bucket fire pump worked by three neighbours against bombs',
+            isMatch: true,
+            note: 'Spot on — fire engines could not reach every blazing roof, so street Fire Watchers teamed up in threes to pump water straight onto sparks and wooden beams.',
           },
           {
             id: 'c',
-            text: 'A portable firefighting pump operated by three neighbours using buckets of water against incendiary bombs',
-            isMatch: true,
-            note: 'Spot on — fire engines could not reach every blazing roof, so street Fire Watchers teamed up in threes to pump water straight onto sparks and wooden beams.',
+            text: 'A machine pumping rainwater out of London Underground stations',
+            isMatch: false,
+            note: 'Stirrup pumps pushed water out through a narrow jet or fine spray to put out small roof fires before fire engines arrived.',
           },
         ],
         placard:
@@ -3655,19 +3656,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Parents and volunteers recycled worn-out cloth scraps to make joyful Christmas gifts for children',
-            isMatch: true,
-            note: 'Yes — under the “Make-Do and Mend” campaign, families turned old curtains, jumper wool, and dress offcuts into beloved handmade toys.',
-          },
-          {
-            id: 'b',
             text: 'An expensive luxury doll imported from Paris before 1939',
             isMatch: false,
             note: 'Look closely at the simple hand-sewn elephant ears and recycled floral apron—this was photographed in London in 1943 as wartime recycling.',
           },
           {
+            id: 'b',
+            text: 'Parents recycled old cloth scraps into Christmas toys',
+            isMatch: true,
+            note: 'Yes — under the “Make-Do and Mend” campaign, families turned old curtains, jumper wool, and dress offcuts into beloved handmade toys.',
+          },
+          {
             id: 'c',
-            text: 'A mascot carried by RAF pilots inside Spitfire cockpits',
+            text: 'A lucky mascot carried by RAF pilots inside Spitfire cockpits',
             isMatch: false,
             note: 'This toy was crafted by civilians for children’s Christmas stockings when shop shelves were bare.',
           },
@@ -3703,21 +3704,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A bicycle gear wheel built in Birmingham to save petrol',
+            text: 'A bicycle gear wheel made in Birmingham to save wartime petrol',
             isMatch: false,
             note: 'Look at the 26 numbered positions and delicate green electrical wires—each wire scrambled a typed letter into another letter.',
           },
           {
             id: 'b',
-            text: 'A scrambling rotor inside an Enigma machine that changed the secret letter code with every single keypress',
-            isMatch: true,
-            note: 'Spot on — every time an operator pressed a key, the rotor clicked forward one notch, scrambling the electrical path into billions of changing combinations.',
+            text: 'A film reel from a London cinema newsreel projector in 1941',
+            isMatch: false,
+            note: 'Those 26 brass pins and internal wires belonged inside a German Enigma cipher machine.',
           },
           {
             id: 'c',
-            text: 'A film reel from a London cinema newsreel projector',
-            isMatch: false,
-            note: 'Those 26 brass pins and internal wires belonged inside a German Enigma cipher machine.',
+            text: 'An Enigma wheel that changed the secret letter code on each press',
+            isMatch: true,
+            note: 'Spot on — every time an operator pressed a key, the rotor clicked forward one notch, scrambling the electrical path into billions of changing combinations.',
           },
         ],
         placard:
@@ -3752,19 +3753,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'The highest wartime bravery medal for animals—awarded to pigeons, rescue dogs, horses, and a ship’s cat',
+            text: 'A wartime bravery medal won by heroic animals, not soldiers',
             isMatch: true,
             note: 'Brilliant — Maria Dickin created this medal for animals who saved human lives in wartime: 32 messenger pigeons (such as GI Joe and Paddy), 18 dogs (including Rip who sniffed out Blitz survivors), 3 police horses, and Simon the ship’s cat.',
           },
           {
             id: 'b',
-            text: 'A prize given to British school gardens that grew the largest cabbages',
+            text: 'A prize given to British school gardens growing large cabbages',
             isMatch: false,
             note: 'Notice the words “For Gallantry” and the green, brown, and blue ribbon standing for sea, land, and air service.',
           },
           {
             id: 'c',
-            text: 'A medal awarded exclusively to top-secret Bletchley Park codebreakers in 1945',
+            text: 'A medal awarded exclusively to top-secret Bletchley codebreakers',
             isMatch: false,
             note: 'Codebreakers were sworn to secrecy for decades; this medal honoured brave animals on the Home Front and battlefields.',
           },
@@ -3825,19 +3826,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Patriotic domestic faience turning family mealtimes into daily support for the 1789 Revolution',
-            isMatch: true,
-            note: 'Spot on — Nevers potters made affordable “faïence patriotique” stamped with tricolour cockades so citizens showed loyalty at the supper table.',
-          },
-          {
-            id: 'b',
-            text: 'Silver banquet china commissioned for Louis XVI’s private Versailles hunting lodge',
+            text: 'Silver banquet china made for Louis XVI’s private Versailles lodge',
             isMatch: false,
             note: 'Notice it is cheap glazed earthenware with revolutionary cockade colours—not royal silver.',
           },
           {
+            id: 'b',
+            text: 'Patriotic faience turning supper tables into 1789 support',
+            isMatch: true,
+            note: 'Spot on — Nevers potters made affordable “faïence patriotique” stamped with tricolour cockades so citizens showed loyalty at the supper table.',
+          },
+          {
             id: 'c',
-            text: 'An early twentieth-century commemorative dish made for Britain’s 1918 election',
+            text: 'A commemorative British plate from the 1918 election victory',
             isMatch: false,
             note: 'Look at its scalloped French Nevers style—made right at the birth of the French Revolution in 1789–1792.',
           },
@@ -3873,19 +3874,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Paper money backed by seized Church land whose value sank as wartime printing drove inflation',
+            text: 'Paper money backed by Church land whose value sank in war',
             isMatch: true,
             note: 'Exactly right — printing too many assignats made their buying power plummet, forcing Robespierre’s government to pass strict Law of the Maximum price caps in 1793.',
           },
           {
             id: 'b',
-            text: 'A free railway ticket printed for Chartist marchers visiting London in 1848',
+            text: 'A free train ticket printed for 1848 Chartist marchers in London',
             isMatch: false,
             note: 'Look at the French phrase “L’An 1er de la République” and “dix livres” from October 1792.',
           },
           {
             id: 'c',
-            text: 'An English Suffragette fine receipt from Holloway Prison',
+            text: 'An English Suffragette fine receipt issued at Holloway Prison',
             isMatch: false,
             note: 'This is French paper currency from Month 2 of the brand-new French Republic.',
           },
@@ -3921,21 +3922,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A dual-dial Republican watch pairing old 12-hour time with revolutionary 10-hour decimal time',
-            isMatch: true,
-            note: 'Spot on — revolutionaries tried wiping out Sunday and old clocks using 10-hour days and 10-day weeks, though citizens disliked losing weekly rest until Napoleon officially restored traditional calendars.',
-          },
-          {
-            id: 'b',
-            text: 'A Royal Navy sea compass built for Lord Nelson before Trafalgar',
+            text: 'A Royal Navy sea compass built for Lord Nelson at Trafalgar',
             isMatch: false,
             note: 'Look at the Arabic numerals 1–10 and Roman I–XII—this measures hours and Republican calendar days, not compass bearings.',
           },
           {
-            id: 'c',
-            text: 'A stopwatch used to time horse races at the 1913 Epsom Derby',
+            id: 'b',
+            text: 'A steward’s stopwatch timing horses at the 1913 Epsom Derby',
             isMatch: false,
             note: 'The 1–30 calendar subdial tracks French Republican 30-day months.',
+          },
+          {
+            id: 'c',
+            text: 'A dual-dial watch pairing old 12-hour and new decimal time',
+            isMatch: true,
+            note: 'Spot on — revolutionaries tried wiping out Sunday and old clocks using 10-hour days and 10-day weeks, though citizens disliked losing weekly rest until Napoleon officially restored traditional calendars.',
           },
         ],
         placard:
@@ -3969,21 +3970,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A fundraising parlour game teaching young players and families about suffrage obstacles while raising campaign cash',
-            isMatch: true,
-            note: 'Spot on — the WSPU ran profitable high-street merchandise shops selling games, scarves, tea sets, and badges to fund organisers and keep Votes for Women normal inside living rooms.',
-          },
-          {
-            id: 'b',
-            text: 'A training board invented by Prime Minister Asquith to teach policemen how to arrest marchers',
+            text: 'A police training board built by Asquith to plan marcher arrests',
             isMatch: false,
             note: 'Sold by WSPU branches, Pank-A-Squith clearly celebrates brave suffragettes outsmarting Westminster politicians.',
           },
           {
-            id: 'c',
-            text: 'A Napoleon War board game tracking troops across Moscow in 1812',
+            id: 'b',
+            text: 'A Napoleonic campaign game tracking troops to Moscow in 1812',
             isMatch: false,
             note: 'Look at the game cards beneath modern wooden figures: they show 1909 London streets, Edwardian suffragettes, and Parliament.',
+          },
+          {
+            id: 'c',
+            text: 'A suffrage fundraising game teaching families about the cause',
+            isMatch: true,
+            note: 'Spot on — the WSPU ran profitable high-street merchandise shops selling games, scarves, tea sets, and badges to fund organisers and keep Votes for Women normal inside living rooms.',
           },
         ],
         placard:
@@ -4017,19 +4018,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A WSPU "Victoria Cross" badge turning shameful prison terms into an honour worn in public',
+            text: 'A WSPU “Victoria Cross” turning jail terms into public honour',
             isMatch: true,
             note: 'Exactly right — Christabel Pankhurst called the Holloway Brooch the women’s “Victoria Cross,” flipping prison disgrace into badge-of-courage prestige.',
           },
           {
             id: 'b',
-            text: 'A silver House of Commons pass worn exclusively by male cabinet ministers',
+            text: 'A silver House of Commons pass worn by male cabinet ministers',
             isMatch: false,
             note: 'Over the Parliament gate sits a purple, white, and green prison broad arrow—it celebrated imprisoned WSPU activists like Margaret Haly.',
           },
           {
             id: 'c',
-            text: 'A Chartist badge distributed at Kennington Common in 1848',
+            text: 'A Chartist committee badge distributed at Kennington in 1848',
             isMatch: false,
             note: 'The purple, white, and green enamel belongs strictly to the WSPU and 1909–1914 Holloway prisoners.',
           },
@@ -4066,19 +4067,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'An unstoppable pocket-sized protest circulating daily inside ordinary shoppers’ change',
-            isMatch: true,
-            note: 'Spot on — smashing glass drew arrest, whereas stamping cheap pennies carried “Votes for Women” safely through thousands of bakers, trams, and pockets.',
-          },
-          {
-            id: 'b',
-            text: 'Official commemorative coins minted by Stanley Baldwin’s government in 1928',
+            text: 'An official coin minted by Stanley Baldwin’s cabinet in 1928',
             isMatch: false,
             note: 'Look closely at the uneven hand-hammered letters struck directly over the dead king’s profile on a 1903 penny.',
           },
           {
+            id: 'b',
+            text: 'A pocket-sized protest circulating daily in shoppers’ change',
+            isMatch: true,
+            note: 'Spot on — smashing glass drew arrest, whereas stamping cheap pennies carried “Votes for Women” safely through thousands of bakers, trams, and pockets.',
+          },
+          {
             id: 'c',
-            text: 'An assignat token used during the 1793 Reign of Terror in Paris',
+            text: 'An emergency metal token used during the 1793 Terror in Paris',
             isMatch: false,
             note: 'The stamped English words VOTES FOR WOMEN cross a British 1903 Edward VII copper coin.',
           },
@@ -4139,21 +4140,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A survival directory listing hotels, cafes, and petrol stations safe for Black travellers under Jim Crow',
-            isMatch: true,
-            note: 'Spot on — because whites-only towns ("sundown towns") and segregated motels put Black drivers in real danger, Victor Hugo Green listed safe Black-owned rooms and friendly businesses city by city.',
-          },
-          {
-            id: 'b',
-            text: 'A federal railway timetable printed free for Supreme Court lawyers in Washington',
+            text: 'A federal railway timetable printed for Supreme Court lawyers',
             isMatch: false,
             note: 'Look at its 1954 cover and Victor Hugo Green’s Harlem address—Black motorists needed it because state road guides left them stranded at night.',
           },
           {
-            id: 'c',
-            text: 'A school textbook issued after the 1954 Brown v. Board ruling',
+            id: 'b',
+            text: 'A school civics textbook issued after the 1954 Brown ruling',
             isMatch: false,
             note: 'Notice it lists "Hotels, Tourist Homes, Barber Shops, Restaurants"—practical roadside shelters for travellers, not classroom lessons.',
+          },
+          {
+            id: 'c',
+            text: 'A survival guide listing safe hotels and cafes under Jim Crow',
+            isMatch: true,
+            note: 'Spot on — because whites-only towns ("sundown towns") and segregated motels put Black drivers in real danger, Victor Hugo Green listed safe Black-owned rooms and friendly businesses city by city.',
           },
         ],
         placard:
@@ -4187,19 +4188,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'It is the actual Montgomery Bus 2857 on which Rosa Parks refused to give up her seat in December 1955',
-            isMatch: true,
-            note: 'Spot on — serial plates and Alabama state records confirmed this exact GM coach ran the Cleveland Avenue line where driver James Blake ordered Rosa Parks to stand on 1 December 1955.',
-          },
-          {
-            id: 'b',
-            text: 'A US Army troop carrier used by the 101st Airborne in Little Rock in 1957',
+            text: 'A US Army troop carrier used in Little Rock during autumn 1957',
             isMatch: false,
             note: 'Look at the bright yellow-and-green city transit paint and fare box by the door—this was a civilian municipal bus in Alabama, not an Arkansas Army truck.',
           },
           {
+            id: 'b',
+            text: 'Montgomery Bus 2857 on which Rosa Parks refused to stand',
+            isMatch: true,
+            note: 'Spot on — serial plates and Alabama state records confirmed this exact GM coach ran the Cleveland Avenue line where driver James Blake ordered Rosa Parks to stand on 1 December 1955.',
+          },
+          {
             id: 'c',
-            text: 'The Greyhound coach firebombed by Klansmen in Anniston in May 1961',
+            text: 'The Greyhound coach firebombed by Klansmen in Anniston in 1961',
             isMatch: false,
             note: 'The Anniston Greyhound bus burned down to a twisted metal shell in 1961; Bus 2857 was a local city transit bus preserved intact.',
           },
@@ -4235,19 +4236,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'Four Black college freshmen launched the 1960 Greensboro sit-in wave by sitting politely at these stools',
+            text: 'Four Black students launched the 1960 sit-ins at these stools',
             isMatch: true,
             note: 'Spot on — Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond sat quietly at this exact counter on 1 February 1960, sparking sit-ins across 55 cities.',
           },
           {
             id: 'b',
-            text: 'A Northern diner opened exclusively for Black Panther Free Breakfasts in 1966',
+            text: 'A Northern cafe opened for Black Panther Free Breakfasts in 1966',
             isMatch: false,
             note: 'The Panthers served hot breakfasts inside church halls and community centres in Oakland and Chicago, not commercial F. W. Woolworth department stores.',
           },
           {
             id: 'c',
-            text: 'An integrated Birmingham cafeteria closed by Bull Connor in 1963',
+            text: 'An integrated Birmingham diner shut down by Bull Connor in 1963',
             isMatch: false,
             note: 'This exact four-seat section comes from Greensboro, North Carolina, saved when the Woolworth store closed decades later.',
           },
@@ -4283,19 +4284,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'The march demanded real wages, decent housing, and voting rights as fiercely as ending public bans',
-            isMatch: true,
-            note: 'Spot on — printed inside the title "For Jobs and Freedom", the flyer lists a higher minimum wage, fair hiring, and ending segregation in every school and ballot box.',
-          },
-          {
-            id: 'b',
-            text: 'A ticket brochure for Bristol Omnibus passengers in western England',
+            text: 'A ticket brochure for Bristol Omnibus riders in western England',
             isMatch: false,
             note: 'Its cover clearly names the "Lincoln Memorial, Washington, D.C., August 28, 1963"—though Bristol protesters won their own bus battle on that very same date!',
           },
           {
+            id: 'b',
+            text: 'Marchers demanded jobs, pay, and housing alongside civil rights',
+            isMatch: true,
+            note: 'Spot on — printed inside the title "For Jobs and Freedom", the flyer lists a higher minimum wage, fair hiring, and ending segregation in every school and ballot box.',
+          },
+          {
             id: 'c',
-            text: 'An official White House banquet menu prepared by President Lyndon Johnson',
+            text: 'A White House banquet programme printed by Lyndon Johnson',
             isMatch: false,
             note: 'Civil rights organiser Bayard Rustin and union leader A. Philip Randolph printed this programme for 250,000 citizens pressing Congress from the street.',
           },
@@ -4331,19 +4332,19 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'To gift a historic pen to campaigners, reporters, and allies like Rosa Parks and Ethel Payne who fought for the Act',
+            text: 'To gift a historic pen to campaigners like Parks and Payne',
             isMatch: true,
             note: 'Spot on — Johnson signed the Voting Rights Act slowly using multiple pens so key activists, lawmakers, and Black press reporter Ethel Payne could keep the instruments that ended Southern literacy tests.',
           },
           {
             id: 'b',
-            text: 'Because fountain pen ink dried instantly in Montgomery’s bus offices',
+            text: 'Because cheap fountain ink dried fast in Montgomery bus offices',
             isMatch: false,
             note: 'Stamped "THE PRESIDENT — THE WHITE HOUSE", this ceremonial gift pen was kept by journalist Ethel Payne as a keepsake of federal voting law.',
           },
           {
             id: 'c',
-            text: 'It belonged to Chief Justice Earl Warren when he signed Brown v. Board in 1954',
+            text: 'It belonged to Chief Justice Earl Warren when he signed Brown',
             isMatch: false,
             note: 'Notice "THE PRESIDENT — THE WHITE HOUSE" stamped on its blue barrel—President Johnson awarded these pens on 6 August 1965.',
           },
@@ -4380,21 +4381,21 @@ export const UNIT_RELIC_COLLECTIONS = {
         hypotheses: [
           {
             id: 'a',
-            text: 'A four-month commuter boycott hit ticket takings so hard that western UK transit bosses dropped their ban on Black and Asian crews',
-            isMatch: true,
-            note: 'Spot on — in April 1963, Paul Stephenson, Guy Bailey, Roy Hackett, and Owen Henry launched a Bristol Omnibus boycott inspired by Rosa Parks, forcing the company to end its whites-only crew rule on 28 August 1963.',
-          },
-          {
-            id: 'b',
-            text: 'An Alabama poll tax receipt proving voters paid to register in Dallas County',
+            text: 'An Alabama poll tax receipt proving voters paid in Dallas County',
             isMatch: false,
             note: 'Check the pre-decimal British coin price ("1s 3d")—this ticket came from British daily transit, not US county tax offices.',
           },
           {
-            id: 'c',
-            text: 'A pass issued to students entering Little Rock Central High in 1957',
+            id: 'b',
+            text: 'A security pass for students entering Little Rock High in 1957',
             isMatch: false,
             note: 'A mechanical Setright machine printed fare tickets for paying UK passengers, not Arkansas school security passes.',
+          },
+          {
+            id: 'c',
+            text: 'A boycott hit sales so Bristol buses dropped their colour bar',
+            isMatch: true,
+            note: 'Spot on — in April 1963, Paul Stephenson, Guy Bailey, Roy Hackett, and Owen Henry launched a Bristol Omnibus boycott inspired by Rosa Parks, forcing the company to end its whites-only crew rule on 28 August 1963.',
           },
         ],
         placard:
