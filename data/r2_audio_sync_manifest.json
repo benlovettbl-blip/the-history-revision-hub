@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T13:27:08.166Z",
+  "updatedAt": "2026-12-14T14:12:44.225Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -14970,46 +14970,46 @@
       "uploadedAt": "2026-12-14T13:27:08.019Z"
     },
     "audio/lessons/the_shoah/lesson_1_prologue.mp3": {
-      "sha256": "bffc5ee9b1a98bf438a773bf78b3033c2ca3d51be57597a566d91430f80e51fe",
-      "md5": "858ca5aed7797bd8f29182d633ebc94a",
-      "bytes": 89708,
-      "mtimeMs": 1797113045854,
-      "uploadedAt": "2026-12-12T22:30:43.493Z"
+      "sha256": "7e2df783e8060b61f5be48daf52804275ae25001e3c215debaa1f9d4e30f015a",
+      "md5": "238e983ab6b73326df4e5a790cbb87e0",
+      "bytes": 84236,
+      "mtimeMs": 1797257543677,
+      "uploadedAt": "2026-12-14T14:12:43.668Z"
     },
     "audio/lessons/the_shoah/lesson_1_b2.mp3": {
-      "sha256": "bf149df18dd6db81eef31c22bb4065d8496782e53546bc661ea610b3c535fef0",
-      "md5": "f00d9e711746cde514421a1bdc90632e",
-      "bytes": 197228,
-      "mtimeMs": 1795997180492,
-      "uploadedAt": "2026-11-30T09:23:45.233Z"
+      "sha256": "dbe6f04ce58a5a1b24a8f1791acd8b77d2e91ca1b85cc43e92e40116ca56add2",
+      "md5": "1fc2405aaf78f1f27d5b2d1c5b87efae",
+      "bytes": 175436,
+      "mtimeMs": 1797257326096,
+      "uploadedAt": "2026-12-14T14:12:43.770Z"
     },
     "audio/lessons/the_shoah/lesson_1_b4.mp3": {
-      "sha256": "e400cbf846015f5051540afe6e58e164aaf708f9431e2b18ed7e92e9349ea6af",
-      "md5": "ec07aabfd30d0d1594b30a5e439154a1",
-      "bytes": 219980,
-      "mtimeMs": 1795997181799,
-      "uploadedAt": "2026-11-30T09:23:45.236Z"
+      "sha256": "fba5947e6dcf9e67aa000f0bcbf2ea835e8b07baff23f4d56ddfbd94b4cd5421",
+      "md5": "4d5c6fe5ddb0d9e0f9cb4c7b04ae0faa",
+      "bytes": 176108,
+      "mtimeMs": 1797257327230,
+      "uploadedAt": "2026-12-14T14:12:43.691Z"
     },
     "audio/lessons/the_shoah/lesson_1_b3.mp3": {
-      "sha256": "a005410dd0e3a8cb0982603ce4d3b8d403ce1873e58c4badc0f18a1cf108c439",
-      "md5": "51ceacd8133062aa2b0042ced0082e54",
-      "bytes": 202316,
-      "mtimeMs": 1795997181197,
-      "uploadedAt": "2026-11-30T09:23:45.245Z"
+      "sha256": "3a4f204a7ae910f12104f307e8e6352b027c1be71f6d64eb9d88fbceed42addf",
+      "md5": "d7d22a5b73030df8464a7e62bbe3fde5",
+      "bytes": 169868,
+      "mtimeMs": 1797257326677,
+      "uploadedAt": "2026-12-14T14:12:43.740Z"
     },
     "audio/lessons/the_shoah/lesson_2_b3.mp3": {
-      "sha256": "def9e427888375915ea7723cdc7de93c72c176d7a20d24710f9a7762a4e5d711",
-      "md5": "2f7d7b86127ddcefba4e6e01f8f8dcf9",
-      "bytes": 217004,
-      "mtimeMs": 1795997184003,
-      "uploadedAt": "2026-11-30T09:23:45.248Z"
+      "sha256": "4a32d08458dfc514b387acfe09fa8a19806a1636849f7f659a9226729e30a760",
+      "md5": "7e2b50ba1d0d2055950fa30728eaf83b",
+      "bytes": 192524,
+      "mtimeMs": 1797257329699,
+      "uploadedAt": "2026-12-14T14:12:43.794Z"
     },
     "audio/lessons/the_shoah/lesson_2_b4.mp3": {
-      "sha256": "e971a2ea23a6912604a5e2c4799da90fa69df21382fc4c51f52e6bca0ff60a81",
-      "md5": "b185f890b14c1b2efb4c991205a236d7",
-      "bytes": 233036,
-      "mtimeMs": 1795997184634,
-      "uploadedAt": "2026-11-30T09:23:45.251Z"
+      "sha256": "931996a582ea4ac869b9e8659468de84c2f175ed0504fc423f38e13c4270fb87",
+      "md5": "0f4e2bb4199dc1228ede9f65de92bdfd",
+      "bytes": 196940,
+      "mtimeMs": 1797257330290,
+      "uploadedAt": "2026-12-14T14:12:43.763Z"
     },
     "audio/lessons/second_british_empire/lesson_4_b5.mp3": {
       "sha256": "aead2c705fc7f16061be7c41a5fd650805b83b55fbb277fc8962e03162797497",
@@ -15019,221 +15019,221 @@
       "uploadedAt": "2026-12-14T13:27:08.005Z"
     },
     "audio/lessons/the_shoah/lesson_1_b5.mp3": {
-      "sha256": "808ae025ca467bee4ef2b39143a15d2ffc8a1e34c1844d8fc7f37a913b0530b1",
-      "md5": "175022fb46ef14e998d2c60d4653f334",
-      "bytes": 213836,
-      "mtimeMs": 1795997182313,
-      "uploadedAt": "2026-11-30T09:23:45.261Z"
+      "sha256": "3c65130f53ddd8eb5faeb642b03dba0360ffb431e6783a0d37d8eca27bf2afdf",
+      "md5": "db45e503186401a9f92c767c3c1faabd",
+      "bytes": 177164,
+      "mtimeMs": 1797257327816,
+      "uploadedAt": "2026-12-14T14:12:43.752Z"
     },
     "audio/lessons/the_shoah/lesson_2_b2.mp3": {
-      "sha256": "4126fffa40fc8556267645d6015ca83da17a1b708850026274779c9f635c1025",
-      "md5": "738787d587eb966dae1ca2ee23e7432b",
-      "bytes": 197708,
-      "mtimeMs": 1795997183394,
-      "uploadedAt": "2026-11-30T09:23:45.265Z"
+      "sha256": "6dcb8374788dcc7a2a346dce977a186ebcb14043aa29a52ae62cd3ed31f2ab4f",
+      "md5": "00bad4be822feb3fde8adbd9eea9e3c3",
+      "bytes": 171884,
+      "mtimeMs": 1797257329094,
+      "uploadedAt": "2026-12-14T14:12:43.715Z"
     },
     "audio/lessons/the_shoah/lesson_2_b1.mp3": {
-      "sha256": "4d5f98a4dbcbc9cc5f9816c9c851b9a08553f2a0da05253bb89711b6b5c015b3",
-      "md5": "ebb7ed96302d4196c3c7f8aaffae7c05",
-      "bytes": 234668,
-      "mtimeMs": 1795997182882,
-      "uploadedAt": "2026-11-30T09:23:45.279Z"
+      "sha256": "406990dc32ad90d4df99317bec47d0bc7d5324e5d7c65c61ceb93fd4fc40c220",
+      "md5": "23a577ef28454c360b0b23f8582bfff0",
+      "bytes": 196364,
+      "mtimeMs": 1797257328410,
+      "uploadedAt": "2026-12-14T14:12:43.758Z"
     },
     "audio/lessons/the_shoah/lesson_2_prologue.mp3": {
-      "sha256": "df7a8d3b82b93681515554a819bde1bbab15966fea64da16058e2e356a474439",
-      "md5": "7e6fceb21cee62ddbbb9ee4193a632ea",
-      "bytes": 88076,
-      "mtimeMs": 1797113077445,
-      "uploadedAt": "2026-12-12T22:30:43.476Z"
+      "sha256": "ab12822cac35d2056ddaa13b816cbd28503dbdc6dfba973b354ef666abc4b4b3",
+      "md5": "6d980ecdd795310533db6aed7b5a3003",
+      "bytes": 89132,
+      "mtimeMs": 1797257554143,
+      "uploadedAt": "2026-12-14T14:12:43.774Z"
     },
     "audio/lessons/the_shoah/lesson_2_b5.mp3": {
-      "sha256": "0617ed506d396dd11ef86ec0f9f6946fc8290400d82e55b0daad796a36d1b243",
-      "md5": "152d7710beec497d26e5b905bb77604d",
-      "bytes": 221036,
-      "mtimeMs": 1795997185192,
-      "uploadedAt": "2026-11-30T09:23:45.310Z"
+      "sha256": "6226c5ecaeec764cafaced3a5ae4143974b17d7d126d5874398ceefdb5fb8239",
+      "md5": "bcb8d9bde0188571fe24a86056cb0356",
+      "bytes": 205676,
+      "mtimeMs": 1797257330924,
+      "uploadedAt": "2026-12-14T14:12:43.727Z"
     },
     "audio/lessons/the_shoah/lesson_3_b1.mp3": {
-      "sha256": "d832cfb3ff9b40c9f7cac437d11bd2dcb2fe326a813ff7718e99b93374a1c803",
-      "md5": "21b2553969b733c1cd8dc3359482d44b",
-      "bytes": 213932,
-      "mtimeMs": 1795997185694,
-      "uploadedAt": "2026-11-30T09:23:45.329Z"
+      "sha256": "9964c98892172081350c76c466f30baee138a9d66412a5d209efb7a779a9cd9a",
+      "md5": "3692f02fadf2574ece6bb10bde93fc6b",
+      "bytes": 192620,
+      "mtimeMs": 1797257331493,
+      "uploadedAt": "2026-12-14T14:12:43.686Z"
     },
     "audio/lessons/the_shoah/lesson_1_b1.mp3": {
-      "sha256": "2911848ee3180cf5d8d6a5ee5893bdb9ef52a4908e7c6a902a51d2a14c06cdf7",
-      "md5": "53cf2e5108ec71a842145f2a7a43c4f6",
-      "bytes": 210668,
-      "mtimeMs": 1795997179897,
-      "uploadedAt": "2026-11-30T09:23:45.334Z"
+      "sha256": "0a89e437acefb7482a24e19595760c5bdb79f5a03d1e6c87fdc0c78fd7dd36fc",
+      "md5": "f1bc5be2ead81cb4ffa92afc19c8c022",
+      "bytes": 172460,
+      "mtimeMs": 1797257325496,
+      "uploadedAt": "2026-12-14T14:12:43.654Z"
     },
     "audio/lessons/the_shoah/lesson_3_b2.mp3": {
-      "sha256": "5dc038806bbe4487d144107902710f372e77ba4567bfbc4f52eaaf204aa3a8d7",
-      "md5": "34293aeaa57917ac2d9d2712869bdb6e",
-      "bytes": 199436,
-      "mtimeMs": 1795997186143,
-      "uploadedAt": "2026-11-30T09:23:45.348Z"
+      "sha256": "d1bb0a3c29d4f6560541b38b8491aa59f6357a3803b6ffa6b8ad99fdad91b5f1",
+      "md5": "5bcc180ee0c7b9f3c88512f12c6dcbf3",
+      "bytes": 172268,
+      "mtimeMs": 1797257332049,
+      "uploadedAt": "2026-12-14T14:12:43.776Z"
     },
     "audio/lessons/the_shoah/lesson_3_b3.mp3": {
-      "sha256": "bc3b85ae3ce2620f8cbff1914b8c383a36e531511368ce1dd08141bc3b0b1e31",
-      "md5": "40ae0744d0526e79e6ca2990eb35906d",
-      "bytes": 222956,
-      "mtimeMs": 1795997186668,
-      "uploadedAt": "2026-11-30T09:23:45.360Z"
+      "sha256": "588ae214d50eb0eb974a1f6104c1b325a7b663af6ce48ab89536683591accd3e",
+      "md5": "32c72ff19bc18f6edd13107346991e59",
+      "bytes": 196652,
+      "mtimeMs": 1797257332637,
+      "uploadedAt": "2026-12-14T14:12:43.632Z"
     },
     "audio/lessons/the_shoah/lesson_3_prologue.mp3": {
-      "sha256": "84430cfc24a27e46dbabb1b44f1361a6c07d8a7f3c31457ffcaa840af38f7bdb",
-      "md5": "651c015ffef98b48a753de866738f76d",
-      "bytes": 97964,
-      "mtimeMs": 1797113046382,
-      "uploadedAt": "2026-12-12T22:30:43.516Z"
+      "sha256": "38727c02b6691bbee7143853be77cac0c4740e8288a490ad78424856a75bba57",
+      "md5": "321c5ecab2003a572e690590145f9894",
+      "bytes": 97388,
+      "mtimeMs": 1797257544067,
+      "uploadedAt": "2026-12-14T14:12:43.815Z"
     },
     "audio/lessons/the_shoah/lesson_3_b4.mp3": {
-      "sha256": "4d44c8e8b34ad3ae2026b9e149be53bb01dcba73cf24b3fb979a391fb32f535a",
-      "md5": "4df41a08939d4d65127efcd6e2c29758",
-      "bytes": 215276,
-      "mtimeMs": 1795997187294,
-      "uploadedAt": "2026-11-30T09:23:45.373Z"
+      "sha256": "9c1e7ccb0313b545945200507f267b018f648350e22dc14c91384b5428ad1889",
+      "md5": "e050e55c3c4771b59a8e4717c45b6a80",
+      "bytes": 197612,
+      "mtimeMs": 1797257333257,
+      "uploadedAt": "2026-12-14T14:12:43.623Z"
     },
     "audio/lessons/the_shoah/lesson_4_b3.mp3": {
-      "sha256": "e962ce805314b398d0c47299899b25ace3e10823242accc10a126a86626123ac",
-      "md5": "f3ad3e8f9a563fa381857e36b672e923",
-      "bytes": 227756,
-      "mtimeMs": 1795997161990,
-      "uploadedAt": "2026-11-30T09:23:45.378Z"
+      "sha256": "c3bca5663b2e387020b13e07da2dde1345919e32199d55a178e1d455abfacdac",
+      "md5": "547391f30c2e2be33924220b67355107",
+      "bytes": 198956,
+      "mtimeMs": 1797257344619,
+      "uploadedAt": "2026-12-14T14:12:43.906Z"
     },
     "audio/lessons/the_shoah/lesson_4_b1.mp3": {
-      "sha256": "47173658c9fb82268f56b6c55352dc8906a854d591d41d590ff94b30a1079a44",
-      "md5": "3cc41dbf308caa715b187d5e521a00cb",
-      "bytes": 214796,
-      "mtimeMs": 1795997160856,
-      "uploadedAt": "2026-11-30T09:23:45.383Z"
+      "sha256": "74ef69e8d41e2b981f524d244625b6cd9575617634ba53f8db497efba083f5d6",
+      "md5": "554091815d1c5d8421312ef632f2b741",
+      "bytes": 196748,
+      "mtimeMs": 1797257343420,
+      "uploadedAt": "2026-12-14T14:12:43.893Z"
     },
     "audio/lessons/the_shoah/lesson_3_b5.mp3": {
-      "sha256": "b5e590f191256021eaee585561e5d49fc7d1587e081913ff8b5029c198dd9526",
-      "md5": "014ddf09bc94eaa71b178cb90a2675f0",
-      "bytes": 219020,
-      "mtimeMs": 1795997187817,
-      "uploadedAt": "2026-11-30T09:23:45.385Z"
+      "sha256": "ceae1cc96311e776da23dc173f6ac7cd8433bb47e8d86b6c56c5d5f08254421e",
+      "md5": "aed48e4bb7ba9c363f5f3fd9db72cb82",
+      "bytes": 193388,
+      "mtimeMs": 1797257333832,
+      "uploadedAt": "2026-12-14T14:12:43.953Z"
     },
     "audio/lessons/the_shoah/lesson_4_prologue.mp3": {
-      "sha256": "26be6b1ec48233d946b81f3e9c4ed3fc9e753ff216796d1a30a771f0267a79f4",
-      "md5": "0e479c1c23cf7e34942a8ac97ae7782f",
-      "bytes": 92300,
-      "mtimeMs": 1797113078110,
-      "uploadedAt": "2026-12-12T22:30:43.550Z"
+      "sha256": "b3019317b3cebd9aef9a4d0a6e6086b75f5d5e2b59a9df4e5dabc9fecd62dbb0",
+      "md5": "af7dabc0ed718e446189720c403d249f",
+      "bytes": 111212,
+      "mtimeMs": 1797257554593,
+      "uploadedAt": "2026-12-14T14:12:43.934Z"
     },
     "audio/lessons/the_shoah/lesson_4_b5.mp3": {
-      "sha256": "5c980e132d91ad851f0a9bb168ee16d91abe0ce7a57cdeb7710349867ad43b0a",
-      "md5": "d2386172a73574347d567b57b333cab9",
-      "bytes": 199628,
-      "mtimeMs": 1795997162943,
-      "uploadedAt": "2026-11-30T09:23:45.424Z"
+      "sha256": "d586d3eb754f5d0be3d6faad8aba8187dc215ae924ac1b5e38f8665e8f321cc9",
+      "md5": "77df248c71fee6c911e81b2725ceba00",
+      "bytes": 198476,
+      "mtimeMs": 1797257345908,
+      "uploadedAt": "2026-12-14T14:12:43.930Z"
     },
     "audio/lessons/the_shoah/lesson_4_b2.mp3": {
-      "sha256": "c10489d6a673d8ada630a42513892baba19f6a5392d0fd820cd1231f7e061120",
-      "md5": "6dd643e26236ff6706e95ed3a56d6520",
-      "bytes": 210284,
-      "mtimeMs": 1795997161324,
-      "uploadedAt": "2026-11-30T09:23:45.430Z"
+      "sha256": "df8e969a0b2739f9f193819fbe5aa06c8bd9d76b1deb0801b1a19f8d2e3268b2",
+      "md5": "88535df12f0a9a298becaccdf925679d",
+      "bytes": 189836,
+      "mtimeMs": 1797257343992,
+      "uploadedAt": "2026-12-14T14:12:43.901Z"
     },
     "audio/lessons/the_shoah/lesson_6_b3.mp3": {
-      "sha256": "cb56d0668285b882a2f154435af34c2df2eb7008b4e0e24761c59f7e17992c9d",
-      "md5": "af214f46788c54ca31440ba5c94de26b",
-      "bytes": 213548,
-      "mtimeMs": 1795997166633,
-      "uploadedAt": "2026-11-30T09:23:45.446Z"
+      "sha256": "b6a9db68f1ed7acd835f24106bb1b58234b7f5538ed6bbb3d7ad775dd84fe341",
+      "md5": "cd4e9a2af308c42ab9d2b9a4674379db",
+      "bytes": 189548,
+      "mtimeMs": 1797257351017,
+      "uploadedAt": "2026-12-14T14:12:44.093Z"
     },
     "audio/lessons/the_shoah/lesson_6_b5.mp3": {
-      "sha256": "e71bdae7df63c4e8e702ec312c71fa54a54891449f847bb323fbdb72c7a2fe12",
-      "md5": "a81fecfc182f741b7d3efc5f37885d17",
-      "bytes": 224588,
-      "mtimeMs": 1795997167608,
-      "uploadedAt": "2026-11-30T09:23:45.457Z"
+      "sha256": "4791cbefd4a60a17ad63f9fecdbd1f39230b3d2e28a8075d75340237273dd020",
+      "md5": "01ffe9718b72b27d653dc01a06aecadb",
+      "bytes": 206732,
+      "mtimeMs": 1797257352323,
+      "uploadedAt": "2026-12-14T14:12:44.076Z"
     },
     "audio/lessons/the_shoah/lesson_6_prologue.mp3": {
-      "sha256": "05e55d0d84cc872c4d5a6659c494b0f578a766539643c2daafd701fd02dd3935",
-      "md5": "8f6e9e58478d68e4b721197f52fbb492",
-      "bytes": 125516,
-      "mtimeMs": 1797113046960,
-      "uploadedAt": "2026-12-12T22:30:43.544Z"
+      "sha256": "2a434629095322c5836f8b51dbe09a2c67180ee885c1072505ea9ed93b5a6723",
+      "md5": "9f22c68e902d2a422b48205f0f27ca05",
+      "bytes": 87212,
+      "mtimeMs": 1797257544458,
+      "uploadedAt": "2026-12-14T14:12:44.134Z"
     },
     "audio/lessons/the_shoah/lesson_6_b2.mp3": {
-      "sha256": "c5a5b4a583a388daa843178c119c2c08f0d2707fc8cc7308d7a76565ef266c70",
-      "md5": "78ae99cc2abc1d0e8fbb9d8fcda8a48c",
-      "bytes": 226220,
-      "mtimeMs": 1795997166191,
-      "uploadedAt": "2026-11-30T09:23:45.467Z"
+      "sha256": "f6424ba6d1857ffa9eab282f48914b6ed3bcc69ec0f228fb8415322775ce558c",
+      "md5": "bdf30d51f70a6634829f4f83a877e5de",
+      "bytes": 196556,
+      "mtimeMs": 1797257350330,
+      "uploadedAt": "2026-12-14T14:12:44.015Z"
     },
     "audio/lessons/the_shoah/lesson_7_b1.mp3": {
-      "sha256": "71b64fcfe59fdcbb0095074636c40d34467b6ef618c9fceba2848c2c1c3ef91c",
-      "md5": "7d7f9711f79c7a4b60d213492912111e",
-      "bytes": 207788,
-      "mtimeMs": 1795997145701,
-      "uploadedAt": "2026-11-30T09:23:45.516Z"
+      "sha256": "7910bd7f960ef3f0dbd1a42c040683b8fe533eae4175b8a0450cc69aa6d674a5",
+      "md5": "bf1b97d0fe28666ee91ceecafefa5604",
+      "bytes": 184076,
+      "mtimeMs": 1797257310733,
+      "uploadedAt": "2026-12-14T14:12:44.162Z"
     },
     "audio/lessons/the_shoah/timings.json": {
-      "sha256": "a341a7d3e068db98b55a1fc8ff8fbebc9a087075999cc241d41fb7f6defc2fa6",
-      "md5": "8529a454f3fa06c4c7e9db5e871cb2fd",
-      "bytes": 13006,
-      "mtimeMs": 1797113080380,
-      "uploadedAt": "2026-12-12T22:30:43.572Z"
+      "sha256": "68c08ce7b1fccc9ad169842fb596ec6c29f3aa591f15953fdac4c4dceecce8e7",
+      "md5": "7db009ff5207ce4b4cd35988828c31f6",
+      "bytes": 13173,
+      "mtimeMs": 1797257555836,
+      "uploadedAt": "2026-12-14T14:12:44.225Z"
     },
     "audio/lessons/the_shoah/lesson_6_b4.mp3": {
-      "sha256": "bf2bc99bc7a437f5b4adbd2420d8619cff1c3863de4651106dd9926352e2d49f",
-      "md5": "fc2f08c6f7bff185f0a4ec7a288bc671",
-      "bytes": 231020,
-      "mtimeMs": 1795997167133,
-      "uploadedAt": "2026-11-30T09:23:45.525Z"
+      "sha256": "f10e4fa2c9b2ccd0e9a97ae431837fd3e878ad3b7f7f1d15c77838243b6ab77f",
+      "md5": "31491bd74f64b371815cdf839e25a073",
+      "bytes": 213548,
+      "mtimeMs": 1797257351689,
+      "uploadedAt": "2026-12-14T14:12:44.164Z"
     },
     "audio/lessons/the_shoah/lesson_7_b3.mp3": {
-      "sha256": "7e6cafb7b387bfc64f67680b1d8df8c52d967b2f8c85956d0e9036a875806438",
-      "md5": "095412c2639e0c4bfd4e036bf27707f3",
-      "bytes": 232652,
-      "mtimeMs": 1795997146697,
-      "uploadedAt": "2026-11-30T09:23:45.534Z"
+      "sha256": "0605e10c335ac874bc27e828e229e65d98330064355479d25200fb56e7347c07",
+      "md5": "dce954b8995b0ff0a8fb77a8dc00944d",
+      "bytes": 194060,
+      "mtimeMs": 1797257312227,
+      "uploadedAt": "2026-12-14T14:12:44.094Z"
     },
     "audio/lessons/the_shoah/lesson_7_b2.mp3": {
-      "sha256": "47a8992b73d4a5c65e2cfa7a69cb4c73e84fb93297c998e0614229f9ff91ecc1",
-      "md5": "e6480cc34359fc9704b40c8a7ce6f77b",
-      "bytes": 247916,
-      "mtimeMs": 1795997146196,
-      "uploadedAt": "2026-11-30T09:23:45.539Z"
+      "sha256": "75efbb67c10339e361a64aa9b219696333abad2866bf8e2ab37c14fae793e2d7",
+      "md5": "1ab361a7be331fd5680f91fc4f6718df",
+      "bytes": 214124,
+      "mtimeMs": 1797257311402,
+      "uploadedAt": "2026-12-14T14:12:44.092Z"
     },
     "audio/lessons/the_shoah/lesson_7_b4.mp3": {
-      "sha256": "3ed046fe0d947f950be30063b8695c641f30bf200030274241025377700bea76",
-      "md5": "ffa8485e6f8b53caf0986956b23d59ae",
-      "bytes": 216236,
-      "mtimeMs": 1795997147140,
-      "uploadedAt": "2026-11-30T09:23:45.545Z"
+      "sha256": "1dffc1561e698619965df3116f76118b0437bfedd4da88bd5efe025085979a08",
+      "md5": "8c8abf8a451232092bdfc09e22adc300",
+      "bytes": 182828,
+      "mtimeMs": 1797257313405,
+      "uploadedAt": "2026-12-14T14:12:44.174Z"
     },
     "audio/lessons/the_shoah/lesson_7_b5.mp3": {
-      "sha256": "bc6765aa209f3655825e1e6fcbebd57c3ddd66edea6184d092ffc6fb687d8d9e",
-      "md5": "152593857d4c7a93e7f735148781dbae",
-      "bytes": 213356,
-      "mtimeMs": 1795997147564,
-      "uploadedAt": "2026-11-30T09:23:45.553Z"
+      "sha256": "156bbfe117f0cec8d3a4231b57b05e6a5d9ccec247127aae2ffe76c212832b49",
+      "md5": "1f751475f305765d22ff2642cde8b6a7",
+      "bytes": 206444,
+      "mtimeMs": 1797257314019,
+      "uploadedAt": "2026-12-14T14:12:44.188Z"
     },
     "audio/lessons/the_shoah/lesson_7_prologue.mp3": {
-      "sha256": "5995c05df0acec033ef65bf2222ce6ba65738a2e924178336f5e1ba81c9e4243",
-      "md5": "62e61fe08504f75a74ce41a55d13c09e",
-      "bytes": 100844,
-      "mtimeMs": 1797113047483,
-      "uploadedAt": "2026-12-12T22:30:43.581Z"
+      "sha256": "b118965333e09584cfb62b598c0eab0df5797f1922d4b9d6dd4277cce9a34cce",
+      "md5": "c87640766d37834c1e5e8978a59d6aef",
+      "bytes": 88844,
+      "mtimeMs": 1797257544842,
+      "uploadedAt": "2026-12-14T14:12:44.135Z"
     },
     "audio/lessons/the_shoah/lesson_5_b1.mp3": {
-      "sha256": "d58c48fcf44861bfb8f3aed49d65535bc5c439a196010d6402a7722ca95743d3",
-      "md5": "d8e653c8e7da5e2124dc44f1130a5d60",
-      "bytes": 206060,
-      "mtimeMs": 1795997163411,
-      "uploadedAt": "2026-11-30T09:23:45.563Z"
+      "sha256": "117753ade67e8397305ca257c566a43a76748655da51665c1a0bd874f1b6f702",
+      "md5": "9e873683693c1c26ee88a5585e28be2c",
+      "bytes": 184268,
+      "mtimeMs": 1797257346519,
+      "uploadedAt": "2026-12-14T14:12:43.981Z"
     },
     "audio/lessons/the_shoah/lesson_5_b5.mp3": {
-      "sha256": "a1201aff7ca49eb66ca959db8c4e82e396fced32a0289b92e03eb820fda14398",
-      "md5": "17fbe3cd401166720feb86a27aec8c3c",
-      "bytes": 212492,
-      "mtimeMs": 1795997165254,
-      "uploadedAt": "2026-11-30T09:23:45.575Z"
+      "sha256": "836ed5cbb0c6d21b2c718f5c305f6c3710b7fc732a0e6865158e83369373f86c",
+      "md5": "6ed5cfd2a799d8905afbcb658a3dd129",
+      "bytes": 192428,
+      "mtimeMs": 1797257348928,
+      "uploadedAt": "2026-12-14T14:12:44.027Z"
     },
     "audio/lessons/usa/lesson_1_1_b2.mp3": {
       "sha256": "569611b402419a9ffeba63946366542b5c6ae86d9fcec1f5ffb77063e0aae910",
@@ -15243,11 +15243,11 @@
       "uploadedAt": "2026-11-30T09:23:45.580Z"
     },
     "audio/lessons/the_shoah/lesson_5_prologue.mp3": {
-      "sha256": "bf1cb655a451bb7e4dc552101c416e3e868d3e4911caa02d8774ccde42709824",
-      "md5": "3921557b1b26515df5eebd2db761a7bc",
-      "bytes": 98252,
-      "mtimeMs": 1797113078752,
-      "uploadedAt": "2026-12-12T22:30:43.531Z"
+      "sha256": "f7ac06a70d00975eb87c81963da834273874e4899f013f747892df9dc5aeae18",
+      "md5": "6f9cd1774d4832727091d55e7ef2f7a2",
+      "bytes": 82604,
+      "mtimeMs": 1797257554976,
+      "uploadedAt": "2026-12-14T14:12:44.021Z"
     },
     "audio/lessons/usa/lesson_1_1_b1.mp3": {
       "sha256": "d63c62659f90ce18e1269a345675b3c2ad09abbf1799ccccaa9d3c8772fbfc5b",
@@ -15257,11 +15257,11 @@
       "uploadedAt": "2026-11-30T09:23:45.593Z"
     },
     "audio/lessons/the_shoah/lesson_4_b4.mp3": {
-      "sha256": "5f922f5a4d6b457686b6e7f5a679f802395dc113f6c6597e1c68f855513efd0d",
-      "md5": "e6cc6d47112d73a21e3c57509b81c8ba",
-      "bytes": 224780,
-      "mtimeMs": 1795997162500,
-      "uploadedAt": "2026-11-30T09:23:45.601Z"
+      "sha256": "950ea8c2d6214714e9fee0888e78a2bbaed3db3262fc866539825d47700fe6a5",
+      "md5": "2aa9c065e7d0d2c72e3ec6e0c2031059",
+      "bytes": 187820,
+      "mtimeMs": 1797257345241,
+      "uploadedAt": "2026-12-14T14:12:43.924Z"
     },
     "audio/lessons/usa/lesson_1_1_b3.mp3": {
       "sha256": "f2035cd8ada5e6fb129e1b7ebebd5e9bb5fa4fbfb79f75eeb7ae4a5a19f381ff",
@@ -15271,11 +15271,11 @@
       "uploadedAt": "2026-11-30T09:23:45.606Z"
     },
     "audio/lessons/the_shoah/lesson_5_b3.mp3": {
-      "sha256": "af9374872a8eb3e7791b33441574d79b6a008fed430520a161b285bf265f4192",
-      "md5": "712403ae15df1c941cb7904df98f28dc",
-      "bytes": 203564,
-      "mtimeMs": 1795997164317,
-      "uploadedAt": "2026-11-30T09:23:45.613Z"
+      "sha256": "202b366a9b7214e95a390689dbaf832a41dcfe18531d0f11c51f36ca73e85463",
+      "md5": "bd3a4a8f1843dd5211793b656f7b8b98",
+      "bytes": 183020,
+      "mtimeMs": 1797257347727,
+      "uploadedAt": "2026-12-14T14:12:43.976Z"
     },
     "audio/lessons/usa/lesson_1_1_b5.mp3": {
       "sha256": "8c13487b59e09720ae3586106c3fec3af8be3761c76190e916913a3997fe5834",
@@ -15299,25 +15299,25 @@
       "uploadedAt": "2026-12-12T22:30:43.779Z"
     },
     "audio/lessons/the_shoah/lesson_6_b1.mp3": {
-      "sha256": "b9e0b72dde0fc386095e87430047e02ad46db929df76b7846aedafce9022a282",
-      "md5": "68f3f7fa7fd405f827f6dfba3989fe81",
-      "bytes": 204620,
-      "mtimeMs": 1795997165712,
-      "uploadedAt": "2026-11-30T09:23:45.639Z"
+      "sha256": "85072327a5a76dcf18237882c9760f5b08ef35125ba088da75549e8ffd098640",
+      "md5": "11120524cb64089dfc3d9fb853caacab",
+      "bytes": 190220,
+      "mtimeMs": 1797257349522,
+      "uploadedAt": "2026-12-14T14:12:44.015Z"
     },
     "audio/lessons/the_shoah/lesson_5_b4.mp3": {
-      "sha256": "8bd4b97dc05ddb5d039318ce5205cdb544a305c4ff3fcf81da601970a89de4ec",
-      "md5": "4afd09d3694280b7a04ef752fb140448",
-      "bytes": 212972,
-      "mtimeMs": 1795997164760,
-      "uploadedAt": "2026-11-30T09:23:45.648Z"
+      "sha256": "dde849169b753e993cd80e020d1e3b52cfcf60030e9e618143c0ac6597608f06",
+      "md5": "4c8e6cbaeb443df9c4c9c9ac34053285",
+      "bytes": 192428,
+      "mtimeMs": 1797257348306,
+      "uploadedAt": "2026-12-14T14:12:43.983Z"
     },
     "audio/lessons/the_shoah/lesson_5_b2.mp3": {
-      "sha256": "2ddbc218d0e682df69386ed8317088105f4cf1ff9afc46e52d5a22b6a280df9c",
-      "md5": "7988fb6f20e6a05b023777aae27ae3e7",
-      "bytes": 216236,
-      "mtimeMs": 1795997163883,
-      "uploadedAt": "2026-11-30T09:23:45.653Z"
+      "sha256": "a60bc72df4e7eb15b3aca59f826c167dc09c54bcc0cc7b23180167e0aa1851f5",
+      "md5": "3d58037676614761b49b937a2353d4dd",
+      "bytes": 204236,
+      "mtimeMs": 1797257347173,
+      "uploadedAt": "2026-12-14T14:12:43.949Z"
     },
     "audio/lessons/usa/lesson_1_2_b1.mp3": {
       "sha256": "fa93d87f2d819270530d34966834a5579b0249686445d02fc5d78c865f4bc7e6",
@@ -32599,7 +32599,7 @@
       "sha256": "a2cae6b2d73ea2e44bdc748a0c52c090cc11d448977d8219143c167be1170981",
       "md5": "2f00a185b9f22dae65e8ab2d29816c17",
       "bytes": 7573,
-      "mtimeMs": 1797113086208,
+      "mtimeMs": 1797257560059,
       "uploadedAt": "2026-12-06T11:28:46.523Z"
     },
     "audio/sources/the_shoah/lesson_7_sC.mp3": {
@@ -64124,11 +64124,11 @@
       "uploadedAt": "2026-12-14T11:11:28.511Z"
     },
     "audio/source_tours/mrp_unit_cover_voice.mp3": {
-      "sha256": "441ad4474bf231ca1fc79f12b09a24dbfb6b284b9fd4abd64103d8e2e0306fa9",
-      "md5": "4f4e4d49160fb0107cb49345f4c8255f",
-      "bytes": 725612,
-      "mtimeMs": 1797115463244,
-      "uploadedAt": "2026-12-12T22:51:54.165Z"
+      "sha256": "46d5c313ebb68354424d4cd7f6f2cfa423b7cb00998d6944fa52899995a02a9e",
+      "md5": "987f2602edf14584ac43d666932078fd",
+      "bytes": 1149164,
+      "mtimeMs": 1797255864480,
+      "uploadedAt": "2026-12-14T13:48:31.787Z"
     },
     "audio/source_tours/med_unit_cover_voice.mp3": {
       "sha256": "b872aeec674df362148db3ba3fae604950a44878ba0135fa305926e6f06e4eed",
@@ -64187,18 +64187,18 @@
       "uploadedAt": "2026-12-05T11:20:57.611Z"
     },
     "audio/source_tours/gw2_unit_cover_score.mp3": {
-      "sha256": "69426cc91b4ec39dd47a23b635c31ff4146502c147200388c4f59c26e7d82736",
-      "md5": "c33925f0a9523b6548d08d0c39ace865",
-      "bytes": 1148282,
-      "mtimeMs": 1796469551731,
-      "uploadedAt": "2026-12-05T11:20:57.679Z"
+      "sha256": "b2538ab165974ebcb5763b7f12a42890e1d299def30ca946f9b8e2276b6b0f23",
+      "md5": "30f2b105052e46b396c1e274ec09ec8c",
+      "bytes": 1753905,
+      "mtimeMs": 1797256095588,
+      "uploadedAt": "2026-12-14T13:48:31.958Z"
     },
     "audio/source_tours/gw2_unit_cover_voice.mp3": {
-      "sha256": "df7bf351ca66884f68332fa6fe617f4bead51fd0ea2fe576c0a7b8617b2981a5",
-      "md5": "79f76e6faedc1cba030194c3c7147464",
-      "bytes": 765740,
-      "mtimeMs": 1796469504361,
-      "uploadedAt": "2026-12-05T11:20:57.843Z"
+      "sha256": "ebde281fda2e32e2d03f6c020fb7b4e797377be8237eca1429db1f9a3701bacc",
+      "md5": "c6c04c5804d24a73b45cb69df72263a9",
+      "bytes": 1169516,
+      "mtimeMs": 1797256056104,
+      "uploadedAt": "2026-12-14T13:48:31.886Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l04_cinema.mp3": {
       "sha256": "1cc58610ba7b36d0d2fee9f76e7996d491896aabfe42aaafcf2e2cb2444eea8c",
@@ -193393,11 +193393,11 @@
       "uploadedAt": "2026-12-12T22:51:54.198Z"
     },
     "audio/source_tours/mrp_unit_cover_score.mp3": {
-      "sha256": "546a38883a7cd4562b57c40332d78f7d6538acf042f9745806df648fbd5f1404",
-      "md5": "b79f48aac155b054dce400040b958f25",
-      "bytes": 1088096,
-      "mtimeMs": 1797115496626,
-      "uploadedAt": "2026-12-12T22:51:54.496Z"
+      "sha256": "cfe63c292c333016d3783f04ec45de7fcf933765fd13a2757649ae5879dd3f0a",
+      "md5": "e4161e64c81dc6f60e34bc3044ce83ff",
+      "bytes": 1723498,
+      "mtimeMs": 1797255898421,
+      "uploadedAt": "2026-12-14T13:48:31.792Z"
     },
     "audio/source_tours/artefact_rosetta_stone_196bce_v7.mp3": {
       "sha256": "cbafe4aa7a3bf8195084d28927e32e46902519c4fe6053cdddd08b18446b0156",

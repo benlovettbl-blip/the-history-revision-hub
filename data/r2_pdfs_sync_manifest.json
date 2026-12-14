@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T13:43:43.172Z",
+  "updatedAt": "2026-12-14T14:16:23.021Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -10679,11 +10679,11 @@
       "uploadedAt": "2026-12-12T13:56:29.234Z"
     },
     "pdfs/the_shoah_textbook.pdf": {
-      "sha256": "80788f75c7c4c3c9b150280013ad180213a3a82cb700f97b3381a672b57dc9a2",
-      "md5": "be0e72a3aa6894e08e32e064fab47c1e",
-      "bytes": 2139021,
-      "mtimeMs": 1797083562676,
-      "uploadedAt": "2026-12-12T13:56:28.936Z"
+      "sha256": "08f11f95cdaaf14b398b0d53839a29d768adffef786029e7a533be8d0c3de7d2",
+      "md5": "db71fd587b9214eda5e1a17970ed12b8",
+      "bytes": 3379932,
+      "mtimeMs": 1797257761611,
+      "uploadedAt": "2026-12-14T14:16:23.021Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_01_workbook.pdf": {
       "sha256": "365aac8499355cbd10a3d32419f3995ba4068f14bf5eabe67349e65249b96503",
@@ -11946,11 +11946,11 @@
       "uploadedAt": "2026-12-09T23:56:01.411Z"
     },
     "pdfs/year_9_sow.pdf": {
-      "sha256": "59afbac1f005b20c9f2b48d1efdc63a249f5472bf84be8d9215e1ae92b669ed2",
-      "md5": "475f74dc18786ff6db9dc04012f02377",
+      "sha256": "93dea23160443e2729047cd2270162d0da36aec4d0a32697e01fb56194828754",
+      "md5": "1ba87d93a0715a5410f3ad93d429a914",
       "bytes": 1512409,
-      "mtimeMs": 1797251802664,
-      "uploadedAt": "2026-12-14T12:36:49.506Z"
+      "mtimeMs": 1797257744490,
+      "uploadedAt": "2026-12-14T14:16:22.923Z"
     },
     "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",

@@ -442,18 +442,18 @@ function renderQuizPageHtml({
     <div class="quiz-main">
       <div class="subpage-hdr">
         <div class="subpage-num">
-          <small>QUIZ BANK</small>
+          <small>${esc(cfg.quizBadgeLabel || 'QUIZ BANK')}</small>
           <span>${esc(totalQuestionsLabel)}</span>
         </div>
         <div class="subpage-tt">
-          <div class="subpage-kicker">${esc(cfg.unitKicker)} · ACTIVE RECALL</div>
+          <div class="subpage-kicker">${esc(cfg.unitKicker)} · ${esc(cfg.quizSubKicker || 'ACTIVE RECALL')}</div>
           <h2>${esc(subTitleLabel)}</h2>
         </div>
-        <div class="subpage-pill">Partner / Solo</div>
+        <div class="subpage-pill">${esc(cfg.quizPillLabel || 'Partner / Solo')}</div>
       </div>
 
       <div class="quiz-inst">
-        <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
+        ${cfg.quizInstructionHtml || '<b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.'}
       </div>
 
       <div class="quiz-grid ${twoColCards ? 'quiz-grid-2col' : ''}">
@@ -462,7 +462,7 @@ function renderQuizPageHtml({
     </div>
 
     <footer class="ftr">
-      <span>HistoryStep · ${esc(cfg.coverTitle)} · Knowledge Retrieval Quiz</span>
+      <span>HistoryStep · ${esc(cfg.coverTitle)} · ${esc(cfg.quizFooterLabel || 'Knowledge Retrieval Quiz')}</span>
       <span class="pg">Page ${pageNum} / ${totalPages}</span>
     </footer>
   </section>`;
@@ -575,7 +575,7 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
         cleanPrologue
           ? `
       <div class="lesson-prologue">
-        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <span class="prologue-kicker">${esc(cfg.prologueKicker || 'THE BIG PICTURE')}</span>
         <p class="prologue-txt">${esc(cleanPrologue)}</p>
       </div>`
           : ''
@@ -693,7 +693,7 @@ function renderTwoPageSpreadLessonHtml(cfg, lesson, lIdx, versoPageNum, totalPag
         cleanPrologue
           ? `
       <div class="lesson-prologue">
-        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <span class="prologue-kicker">${esc(cfg.prologueKicker || 'THE BIG PICTURE')}</span>
         <p class="prologue-txt">${esc(cleanPrologue)}</p>
       </div>`
           : ''
@@ -899,7 +899,7 @@ async function buildUnitHtml(cfg) {
         </div>
         <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex-shrink: 0;">
           <span class="meta-chip" style="background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.3); font-size: 7.0pt;">${esc(enquiryCountWord)}</span>
-          <span class="meta-chip" style="background: rgba(251,191,36,0.18); border-color: rgba(251,191,36,0.5); color: #fde68a; font-size: 7.0pt;">${totalRecallCount} Retrieval Questions</span>
+          <span class="meta-chip" style="background: rgba(251,191,36,0.18); border-color: rgba(251,191,36,0.5); color: #fde68a; font-size: 7.0pt;">${totalRecallCount} ${esc(cfg.recallChipLabel || 'Retrieval Questions')}</span>
         </div>
       </div>
 
@@ -939,7 +939,7 @@ async function buildUnitHtml(cfg) {
         </div>
         <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
           <span class="meta-chip">${esc(enquiryCountWord)}</span>
-          <span class="meta-chip">${totalRecallCount} Recall Questions</span>
+          <span class="meta-chip">${totalRecallCount} ${esc(cfg.recallChipLabel || 'Recall Questions')}</span>
         </div>
       </div>
       <div class="cover-wide-art">
@@ -960,7 +960,7 @@ async function buildUnitHtml(cfg) {
           <div class="cover-meta-pills">
             <span class="meta-chip">${esc(enquiryCountWord)}</span>
             <span class="meta-chip">Stage 1–5 Aligned</span>
-            <span class="meta-chip">${totalRecallCount} Recall Qs</span>
+            <span class="meta-chip">${totalRecallCount} ${esc(cfg.recallChipLabel || 'Recall Qs')}</span>
           </div>
         </div>
 
@@ -975,7 +975,7 @@ async function buildUnitHtml(cfg) {
 
       <div class="cover-synopsis-card" style="${triptychPanels ? 'padding: 7.5px 12px; margin-bottom: 6px;' : ''}">
         <div class="syn-head">
-          <span class="syn-kicker">THE BIG STORY · ${esc(cfg.period)}</span>
+          <span class="syn-kicker">${esc(cfg.synopsisKicker || 'THE BIG STORY')} · ${esc(cfg.period)}</span>
           <span class="syn-tag">${esc(cfg.overviewTag || '100% Verbatim Curriculum Narrative')}</span>
         </div>
         <p class="syn-body" style="${triptychPanels ? 'font-size: 9.8pt; line-height: 1.42;' : ''}">${esc(cfg.synopsis)}</p>
@@ -1213,7 +1213,7 @@ async function buildUnitHtml(cfg) {
       pageNum: 19,
       totalPages,
       totalQuestionsLabel: '35',
-      subTitleLabel: 'Master Knowledge Retrieval Quiz · Part I (Questions 1–20)',
+      subTitleLabel: `${cfg.quizTitlePrefix || 'Master Knowledge Retrieval Quiz'} · Part I (Questions 1–20)`,
       pageLocatorFn: spreadLoc,
       twoColCards: true,
     });
@@ -1225,7 +1225,7 @@ async function buildUnitHtml(cfg) {
       pageNum: 20,
       totalPages,
       totalQuestionsLabel: '35',
-      subTitleLabel: 'Master Knowledge Retrieval Quiz · Part II (Questions 21–35)',
+      subTitleLabel: `${cfg.quizTitlePrefix || 'Master Knowledge Retrieval Quiz'} · Part II (Questions 21–35)`,
       pageLocatorFn: spreadLoc,
       twoColCards: true,
     });
@@ -2211,7 +2211,7 @@ async function buildUnitHtml(cfg) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
   <style>${css}${
-    ['water_and_sanitation', 'australia', 'eee', 'first_british_empire', 'second_british_empire'].includes(cfg.unitId)
+    ['water_and_sanitation', 'australia', 'eee', 'first_british_empire', 'second_british_empire', 'the_shoah'].includes(cfg.unitId)
       ? `
     .page-cover .cover-top-bar,
     .page-cover .cover-top-bar *,
