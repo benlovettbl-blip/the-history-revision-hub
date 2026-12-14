@@ -201,7 +201,9 @@ function cleanBlockDisplayTitle(rawTitle, stageDate = '') {
     .trim();
   let dateChip = '';
 
-  const leadMatch = title.match(/^((?:c\.?\s*)?\d[\d,\s–\-]*(?:BC|AD)(?:\s*[–\-]\s*(?:c\.?\s*)?\d[\d,\s]*(?:BC|AD))?)\s*:\s*(.+)$/i);
+  const leadMatch = title.match(
+    /^((?:c\.?\s*)?(?:AD\s*)?\d[\d,\s–\-]*s?(?:\s*(?:BC|AD))?(?:\s*(?:[–\-]|&)\s*(?:(?:c\.?\s*)?(?:AD\s*)?\d[\d,\s]*s?(?:\s*(?:BC|AD))?|Today))?)\s*:\s*(.+)$/i
+  );
   if (leadMatch) {
     dateChip = leadMatch[1].trim();
     title = leadMatch[2].trim();
@@ -251,6 +253,20 @@ const SVG_IRON_PLOUGH = `<svg width="22" height="22" viewBox="0 0 24 24" fill="n
 function rewindPolygonRingForD3(ring) {
   const a = d3Geo.geoArea({ type: 'Polygon', coordinates: [ring] });
   return a > 2 * Math.PI ? ring.slice().reverse() : ring;
+}
+
+let _cachedWorldAtlas = null;
+function loadWorldAtlas() {
+  if (!_cachedWorldAtlas) {
+    const worldPath = path.join(ROOT_DIR, 'node_modules', 'world-atlas', 'countries-50m.json');
+    const worldTopo = JSON.parse(fs.readFileSync(worldPath, 'utf8'));
+    const byName = new Map();
+    for (const g of worldTopo.objects.countries.geometries) {
+      if (g.properties && g.properties.name) byName.set(g.properties.name, g);
+    }
+    _cachedWorldAtlas = { worldTopo, byName };
+  }
+  return _cachedWorldAtlas;
 }
 
 function buildDoggerlandVectorMapSvg() {
@@ -1002,7 +1018,24 @@ function buildEgyptianSocialPyramidNativeHtml(captionText) {
     </figure>`;
 }
 
+const WAVE_1_UNIT_BUNDLES = [
+  require('./ks2_units/ks2_ancient_greece.cjs'),
+  require('./ks2_units/ks2_early_islamic_baghdad.cjs'),
+  require('./ks2_units/ks2_maya_civilisation.cjs'),
+].map((createUnitBundle) =>
+  createUnitBundle({
+    esc,
+    loadWorldAtlas,
+    rewindPolygonRingForD3,
+    d3Geo,
+    topojson,
+  })
+);
+
+const EXTRA_UNIT_CSS = WAVE_1_UNIT_BUNDLES.map((b) => b.extraCss || '').join('\n');
+
 const NATIVE_PRINT_GRAPHICS = {
+  ...Object.assign({}, ...WAVE_1_UNIT_BUNDLES.map((b) => b.nativePrintGraphics || {})),
   'prehistoric_britain_doggerland_map_ks2.png': (captionText) => `
     <figure class="native-graphic-card d3-native-map d3-doggerland-map">
       <div class="d3-map-svg-wrap">
@@ -1160,8 +1193,10 @@ async function classifyBlockVisual(relUrl, embedAssets = 'inline', unitConfig = 
   }
 
   const dims = getImageDimensions(abs);
+  const forcePhotoSet = new Set((unitConfig.forcePhotoImages || []).map((n) => n.toLowerCase()));
   const isGraphic =
-    dims.ext === '.png' || /(?:map|comparison|chart|timeline|diagram)/i.test(filename);
+    !forcePhotoSet.has(filename) &&
+    (dims.ext === '.png' || /(?:map|comparison|chart|timeline|diagram)/i.test(filename));
   const isPortrait = !isGraphic && dims.aspectRatio > 0 && dims.aspectRatio < 0.85;
   const containSet = new Set((unitConfig.containImages || []).map((n) => n.toLowerCase()));
   const useContain = !isGraphic && !isPortrait && containSet.has(filename);
@@ -2188,6 +2223,7 @@ const UNIT_CONFIGS = {
       bigIdeas: ANCIENT_EGYPT_BIG_IDEAS,
     },
   },
+  ...Object.fromEntries(WAVE_1_UNIT_BUNDLES.map((b) => [b.unitId, b.unitConfig])),
 };
 
 const SPEECH_BUBBLE_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-2px;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>`;
@@ -2213,7 +2249,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
 
   const coverUri = await resolveImageSrc(unitData.cover_image, embedAssets);
   const coverPos = unitData.cover_image_position || unitConfig.coverImagePosition || 'center 45%';
-  const coverCaption = unitData.cover_caption || '';
+  const coverCaption = unitConfig.coverCaptionOverride || unitData.cover_caption || '';
 
   const lessons = unitData.lessons;
 
@@ -2289,7 +2325,9 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         </div>`;
 
       const rowClass = visual.isPortrait
-        ? 'split-row split-row-portrait'
+        ? imageFirst
+          ? 'split-row split-row-portrait split-row-portrait-left'
+          : 'split-row split-row-portrait'
         : imageFirst
         ? 'split-row split-row-img-left'
         : 'split-row split-row-img-right';
@@ -2329,6 +2367,9 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
 
     const renderFullWidthPhotoShowcaseBlock = (partNum, block, hdrObj, visual, qText, sizeClass = 'showcase-tall') => {
       const cap = block.caption || block.image_caption;
+      const imgStyle = visual.useContain
+        ? `object-fit: contain; background: ${esc(visual.containBg || '#ffffff')};`
+        : `object-fit: cover; object-position: ${esc(visual.imgPos || 'center 45%')};`;
       return `
         <section class="part-block part-block-photo-showcase ${sizeClass}">
           ${renderPartHeader(partNum, hdrObj)}
@@ -2338,7 +2379,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
           ${renderPauseCheck(qText)}
           <figure class="showcase-feature">
             <div class="showcase-img-wrap">
-              <img src="${visual.dataUri}" alt="${esc(block.image_alt || cap)}" style="object-fit: cover; object-position: ${esc(visual.imgPos || 'center 45%')};" />
+              <img src="${visual.dataUri}" alt="${esc(block.image_alt || cap)}" style="${imgStyle}" />
             </div>
             <figcaption class="plate-caption">${esc(cap)}</figcaption>
           </figure>
@@ -2365,6 +2406,13 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         ${bigQuestionBridgeHtml}`;
     } else if (unitId === 'ks2_ancient_egypt' && v3.useContain && !v2.useContain) {
       // Paired 4:3 artefacts/cutouts (Lesson 3 Page 7): Part 2 image-right, Part 3 image-left with uncropped object-fit: contain
+      rightContentHtml = `
+        ${renderSideBySideBlock(2, b2, h2, v2, q2, false)}
+        <div class="part-divider"></div>
+        ${renderSideBySideBlock(3, b3, h3, v3, q3, true)}
+        ${bigQuestionBridgeHtml}`;
+    } else if (v2.isPortrait && v3.isPortrait) {
+      // Paired Portrait Plates (e.g. Baghdad L3 p.7, Maya L2 p.5): Part 2 portrait-right, Part 3 portrait-left
       rightContentHtml = `
         ${renderSideBySideBlock(2, b2, h2, v2, q2, false)}
         <div class="part-divider"></div>
@@ -3201,6 +3249,9 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     }
     .split-row-portrait {
       grid-template-columns: 120.5mm 60mm;
+    }
+    .split-row-portrait-left {
+      grid-template-columns: 60mm 120.5mm;
     }
     .has-map-bottom .split-row-img-right {
       grid-template-columns: 129mm 52mm;
@@ -4083,6 +4134,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       gap: 4mm;
       flex-shrink: 0;
     }
+    ${EXTRA_UNIT_CSS}
   </style>
 </head>
 <body class="unit-${esc(unitId)}">

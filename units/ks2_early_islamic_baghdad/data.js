@@ -21,7 +21,7 @@ window.UNIT_DATA = {
   "enquiry_question": "Why was the Round City of Baghdad a world crossroads of trade, books, mathematics, and medicine around AD 900?",
   "workbooks": [
     {
-      "title": "12-Page Classroom Textbook",
+      "title": "16-Page Illustrated Classroom Textbook",
       "url": "/units/ks2_early_islamic_baghdad/textbook.html",
       "pdf": "/pdfs/ks2_early_islamic_baghdad_textbook.pdf",
       "type": "textbook"
@@ -157,6 +157,31 @@ window.UNIT_DATA = {
             "question": "What do historians mean when they call a group of many lands governed by one supreme ruler an \"empire\"?",
             "answer": "A large collection of countries, peoples, and cities united under a single ruler or government",
             "explanation": "In the early Islamic world, this vast empire was called a Caliphate and was led by a ruler known as a Caliph."
+          },
+          {
+            "question": "What does the word \"trade\" mean when historians study medieval cities and kingdoms?",
+            "answer": "Swapping or buying and selling goods such as food, cloth, spices, and metals",
+            "explanation": "Busy crossroads cities grew wealthy because merchants travelled from distant lands to buy and sell goods."
+          },
+          {
+            "question": "Why were maps and compass directions so important to ancient and medieval travellers?",
+            "answer": "They helped travellers find safe routes across deserts, mountains, and open seas",
+            "explanation": "Merchants and sailors used stars, landmarks, and maps to reach distant markets without getting lost."
+          },
+          {
+            "question": "What does an archaeologist do to discover what a vanished medieval city looked like?",
+            "answer": "Carefully digs up and studies buried foundations, pottery, coins, and everyday objects",
+            "explanation": "Even when mud-brick walls crumble over centuries, buried objects and written accounts help historians rebuild the past."
+          },
+          {
+            "question": "What is the difference between a primary source and a modern textbook?",
+            "answer": "A primary source comes from the time being studied, while a textbook is written later",
+            "explanation": "Medieval travellers’ diaries, silver coins, and handwritten books give direct evidence from that century."
+          },
+          {
+            "question": "Before modern printed books, why were handwritten books rare and valuable in early medieval Europe?",
+            "answer": "Scribes had to copy every page slowly by hand onto expensive animal-skin parchment",
+            "explanation": "Making a single book took months of careful work, so only rich kings, churches, or scholars owned libraries."
           }
         ]
       },

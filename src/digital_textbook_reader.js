@@ -214,7 +214,7 @@ export const TEXTBOOK_CATALOG = {
     ],
     'How Egypt Changed & Picture Word Bank',
   ),
-  ks2_ancient_greece: makeKs2TwelvePageBook(
+  ks2_ancient_greece: makeKs2SixteenPageIllustratedBook(
     'ks2_ancient_greece',
     'Ancient Greece',
     'Ancient Greece: City-States, Democracy & Legacy (c. 800–146 BC)',
@@ -227,8 +227,9 @@ export const TEXTBOOK_CATALOG = {
       'Theatre, Philosophy & Medicine',
       'Alexander & Greek Legacy',
     ],
+    'How Greece Changed & Picture Word Bank',
   ),
-  ks2_early_islamic_baghdad: makeKs2TwelvePageBook(
+  ks2_early_islamic_baghdad: makeKs2SixteenPageIllustratedBook(
     'ks2_early_islamic_baghdad',
     'Early Islamic Baghdad',
     'Early Islamic Civilisation: Round City of Baghdad (c. AD 750–1258)',
@@ -241,8 +242,9 @@ export const TEXTBOOK_CATALOG = {
       'Courtyards, Tilework & Chess',
       '1258 Siege & Surviving Ideas',
     ],
+    'Baghdad’s Golden Age & Picture Word Bank',
   ),
-  ks2_maya_civilisation: makeKs2TwelvePageBook(
+  ks2_maya_civilisation: makeKs2SixteenPageIllustratedBook(
     'ks2_maya_civilisation',
     'The Ancient Maya',
     'The Ancient Maya: Rainforest Cities, Glyphs & Cacao (c. 2000 BC–AD 1500)',
@@ -255,6 +257,7 @@ export const TEXTBOOK_CATALOG = {
       'Maize Gods & Chichén Itzá',
       'AD 900 Mystery & Living Maya',
     ],
+    'How the Maya World Changed & Picture Word Bank',
   ),
   ks2_crime_and_punishment: makeKs2TwelvePageBook(
     'ks2_crime_and_punishment',

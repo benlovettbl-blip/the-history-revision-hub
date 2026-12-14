@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
-  <title>KS2 • Enquiry 5: How Did Greek Thinkers, Doctors, and Writers Change Human Knowledge? | The History Revision Hub</title>
+  <title>KS2 • Enquiry 5: How Did Greek Thinkers, Doctors, and Writers Change Human Knowledge? | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Lora:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
@@ -573,7 +573,7 @@
     </section>
 
     <footer class="sheet-footer">
-      <span>The History Revision Hub • KS2: Ancient Greece — City-States, Democracy, Myths &amp; Lasting Legacy (c. 800–146 BC) (KS2 • Enquiry 5)</span>
+      <span>HistoryStep • KS2: Ancient Greece — City-States, Democracy, Myths &amp; Lasting Legacy (c. 800–146 BC) (KS2 • Enquiry 5)</span>
       <span>Authentic Archival Sources: British Museum, Metropolitan Museum of Art, Louvre, Archaeological Museums of Greece &amp; Wikimedia Commons (Zero AI Imagery)</span>
     </footer>
   </main>
@@ -709,9 +709,13 @@
         }
       };
       player.onerror = () => speakFallbackStep(idx);
-      const _rawSrc = String(step.src || '');
-      const _isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
-      player.src = !_isLocalHost && _rawSrc.startsWith('/audio/') ? 'https://media.historyrevisionhub.co.uk' + _rawSrc : _rawSrc;
+      const isLocalHost =
+        typeof location !== 'undefined' &&
+        (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+      player.src =
+        !isLocalHost && String(step.src || '').startsWith('/audio/')
+          ? 'https://media.historystep.co.uk' + step.src
+          : step.src;
       player.play().catch(() => speakFallbackStep(idx));
     }
 

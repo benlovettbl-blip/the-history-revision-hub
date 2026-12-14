@@ -21,7 +21,7 @@
   "enquiry_question": "How was life organised across Greek city-states, and how did Ancient Greek ideas shape the modern Western world?",
   "workbooks": [
     {
-      "title": "12-Page Classroom Textbook",
+      "title": "16-Page Illustrated Classroom Textbook",
       "url": "/units/ks2_ancient_greece/textbook.html",
       "pdf": "/pdfs/ks2_ancient_greece_textbook.pdf",
       "type": "textbook"
@@ -158,6 +158,31 @@
             "question": "How can ancient coins and painted clay pots help archaeologists learn about life 2,500 years ago?",
             "answer": "Metal coins and fired clay survive underground, showing city symbols, writing, gods, and sea trade routes",
             "explanation": "Even when wooden ships and cloth sails rot away, silver coins and pottery shards preserve vivid historical clues."
+          },
+          {
+            "question": "On which continent is Greece located, and which sea lies to its south?",
+            "answer": "Europe (southern Europe), with the Mediterranean Sea to its south",
+            "explanation": "Southern Europe borders the warm Mediterranean Sea, making sailing ships ideal for travel and trade."
+          },
+          {
+            "question": "What is the difference between a primary source and a modern history book?",
+            "answer": "A primary source comes from the past itself, while a history book is written later",
+            "explanation": "Statues, carved stones, coins, and pots from the ancient world give historians direct clues from that time."
+          },
+          {
+            "question": "What do historians mean when they describe a society as an \"ancient civilisation\"?",
+            "answer": "A settled society with towns, farming, rulers, crafts, and shared writing or beliefs",
+            "explanation": "Ancient civilisations grew when farming provided enough food for builders, artists, and traders."
+          },
+          {
+            "question": "Why did early coastal communities around the Mediterranean rely so heavily on sailing ships?",
+            "answer": "Boats carried heavy goods like grain, olive oil, and timber faster than carts over hills",
+            "explanation": "Sea routes connected islands and coastal harbours so communities could swap goods they could not grow locally."
+          },
+          {
+            "question": "Which ancient river civilisation in north-east Africa was already famous for building stone pyramids by 2500 BC?",
+            "answer": "Ancient Egypt",
+            "explanation": "Ancient Egypt thrived along the River Nile long before Greek cities began building marble temples."
           }
         ]
       },
