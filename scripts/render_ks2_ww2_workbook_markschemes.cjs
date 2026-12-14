@@ -1029,7 +1029,7 @@ function buildSpineTeacherHtml() {
         KS2 World War II &amp; The Home Front — Structured Spine Workbook Teacher Copy
       </h1>
       <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches the 28-Page B&amp;W Structured Spine Workbook Page-for-Page (Enquiries 1–6 pp. 2–13 &bull; Centrefold pp. 14–15 &bull; Enquiries 7–11 pp. 16–25 &bull; Assessment p. 28)
+        Matches the 28-Page B&amp;W Structured Spine Workbook Page-for-Page (Enquiries 1–6 pp. 2–13 &bull; Centrefold pp. 14–15 &bull; Enquiries 7–11 pp. 16–25 &bull; Assessment p. 28) &bull; Also Answers All 33 Pause &amp; Check &amp; Big Questions in the 28-Page Illustrated Textbook (pp. 2–23)
       </div>
     </div>
 
@@ -1039,7 +1039,7 @@ function buildSpineTeacherHtml() {
         <span class="spec-pill">KS3-Bridge Spine Edition &bull; 3-Stage Spine + Tasks 1–2</span>
       </div>
       <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Left-page tables match the <strong>3-Stage Spotlight Spine</strong> verbatim from the classroom spotlight. Right-page WAGOLLs split Task 1 and Task 2 into <strong>two clearly spaced paragraphs</strong> using the exact printed connectives and key terms.
+        <strong>How to Use This Teacher Copy:</strong> Left-page tables match the <strong>3-Stage Spotlight Spine</strong> AND every <strong>Pause &amp; Check</strong> question in the <strong>28-Page Illustrated Classroom Textbook (pp. 2–23)</strong> verbatim. Right-page WAGOLLs split Task 1 and Task 2 into <strong>two clearly spaced paragraphs</strong> using the exact printed connectives and key terms.
       </div>
     </div>`;
 
@@ -1050,6 +1050,8 @@ function buildSpineTeacherHtml() {
     const key = SPINE_KEYS[wCfg.lessonNum];
     const versoPage = idx < 6 ? 2 + idx * 2 : 16 + (idx - 6) * 2;
     const rectoPage = versoPage + 1;
+    const tbLeft = 2 + idx * 2;
+    const tbRight = tbLeft + 1;
     const eq = lesson.enquiry_question || lesson.inquiry_question || '';
     const subTitle = (lesson.title || '').replace(/^Enquiry\s+\d+:\s*/i, '').trim();
 
@@ -1074,7 +1076,7 @@ function buildSpineTeacherHtml() {
     return `
     <div class="q-card">
       <div class="page-pill-row">
-        <span class="page-pill">Printed Workbook pp. ${versoPage}–${rectoPage}</span>
+        <span class="page-pill">Workbook pp. ${versoPage}–${rectoPage} &bull; Illustrated Textbook pp. ${tbLeft}–${tbRight}</span>
         <span class="spec-pill">Enquiry ${wCfg.lessonNum} of 11 &bull; Structured Spine Edition</span>
       </div>
       <div class="q-title">Enquiry ${wCfg.lessonNum}: ${esc(subTitle)}</div>
@@ -1084,7 +1086,7 @@ function buildSpineTeacherHtml() {
 
       <div class="sub-q-block" style="margin-top: 0;">
         <div class="sub-q-header">
-          <span>Page ${versoPage} &bull; 3-Stage Spotlight Spine — Teacher Factual Crib Sheet</span>
+          <span>Workbook p. ${versoPage} &bull; Textbook pp. ${tbLeft}–${tbRight} Pause &amp; Check &amp; 3-Stage Crib Sheet</span>
           <span class="tariff-chip">1-to-1 Stage Notes Key</span>
         </div>
         <table class="level-table">

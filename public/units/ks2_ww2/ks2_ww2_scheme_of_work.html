@@ -72,6 +72,32 @@
     .info-panel p, .info-panel li { font-size: 8pt; line-height: 1.36; color: #1e293b; }
     .info-panel ul { padding-left: 4.5mm; }
 
+    /* Page 1 Executive Overview Layout — eliminate vertical flex chasms */
+    #sow-page-1 { justify-content: flex-start; gap: 3.2mm; }
+    #sow-page-1 .sow-cover-banner { padding: 4.8mm 6mm; }
+    #sow-page-1 .sow-cover-banner h1 { font-size: 16pt; margin-top: 1mm; }
+    #sow-page-1 .sow-cover-banner p { font-size: 9pt; margin-top: 1.2mm; }
+    #sow-page-1 .info-panel { padding: 3.2mm 4.5mm; border-radius: 6px; }
+    #sow-page-1 .info-panel h3 { font-size: 9.5pt; margin-bottom: 1.3mm; }
+    #sow-page-1 .info-panel p,
+    #sow-page-1 .info-panel li { font-size: 8.6pt; line-height: 1.38; }
+    #sow-page-1 .info-panel li + li { margin-top: 0.9mm; }
+    #sow-page-1 .quick-start-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.6mm; margin-top: 1.5mm;
+    }
+    #sow-page-1 .qs-card {
+      background: #ffffff; border: 1px solid #cbd5e1; border-top: 3px solid var(--navy);
+      border-radius: 5px; padding: 2.5mm 3mm;
+    }
+    #sow-page-1 .qs-card.amber { border-top-color: #d97706; }
+    #sow-page-1 .qs-card.green { border-top-color: #059669; }
+    #sow-page-1 .qs-title {
+      font-size: 8.2pt; font-weight: 800; color: var(--navy-deep); margin-bottom: 1mm;
+      text-transform: uppercase; letter-spacing: 0.03em;
+    }
+    #sow-page-1 .qs-card p { font-size: 8.1pt; line-height: 1.35; color: #334155; }
+    #sow-page-1 .sow-foot { margin-top: auto; }
+
     .overview-table { width: 100%; border-collapse: collapse; font-size: 7.6pt; flex: 1; }
     .overview-table th {
       background: var(--navy-deep); color: #ffffff; padding: 2mm 2.2mm; text-align: left; font-size: 7.5pt;
@@ -157,11 +183,29 @@
     <div class="info-panel green">
       <h3>3. Complete Classroom Reprographics &amp; Digital Sync Checklist (All 100% Aligned)</h3>
       <ul>
-        <li><strong>20-Page Master Classroom Textbook (A4 / A3 Saddle-Stitch Booklet):</strong> Pages 4–14 provide one pure reading spread per lesson, flanked by timelines (p.3), 60-Q Memory Check (pp.15–16), Glossary (pp.17–18), and Atlas (p.19).</li>
+        <li><strong>28-Page Illustrated Classroom Textbook (A4 / A3 Saddle-Stitch Booklet):</strong> Pages 2–23 provide one illustrated two-page spread per lesson with Pause &amp; Check questions, flanked by Four Wartime Stages &amp; Extraordinary Courage (pp.24–25), 24-term Picture Word Bank (pp.26–27), and 1933–1945 Timeline &amp; Two Big Ideas Back Cover (p.28).</li>
         <li><strong>Choose Either 28-Page Workbook Edition:</strong> Print the <strong>Illustrated Pupil Workbook</strong> (pp.3–24, Tasks 1–5 + source clues) <em>OR</em> the photocopier-friendly <strong>B&amp;W Spine Workbook</strong> (pp.2–25, 3-Stage Spine &amp; Tasks 1–2), <em>OR</em> individual L01–L11 A4 sheets.</li>
         <li><strong>8-Page Retrieval Companion (55 Qs) &amp; Literary Companion (16p):</strong> Spaced retrieval booklet with QR Web Answer Keys + printable Answer Key PDF, plus optional home-reading Literary Companion Anthology.</li>
         <li><strong>Interactive Web App (/?view=lessons&amp;unit=ks2_ww2):</strong> 2-Tab <strong>Illustrated / Spine Model Answers</strong> (Tasks 1–5 + Projector Reveal), Studio Read-Aloud, Guided Source Tours, 13-Milestone Story Timeline &amp; Class Discussions.</li>
       </ul>
+    </div>
+
+    <div class="info-panel" style="border-left-color: #334155; background: #f1f5f9;">
+      <h3>4. Quick-Start Classroom Setup (1-Minute Teacher Checklist)</h3>
+      <div class="quick-start-grid">
+        <div class="qs-card">
+          <div class="qs-title">1. Print for Pupils</div>
+          <p>Print the <strong>28p Illustrated Classroom Textbook</strong> (A3 folded) for shared reading, plus either the <strong>28p Illustrated</strong> or <strong>B&amp;W Spine Workbook</strong> (or single L01–L11 sheets).</p>
+        </div>
+        <div class="qs-card amber">
+          <div class="qs-title">2. Your Answer Books</div>
+          <p>Keep the <strong>Spine Teacher Copy</strong> on your desk — it answers all <strong>33 Pause &amp; Check</strong> &amp; <strong>Big Questions</strong> in the 28p Textbook verbatim, alongside the <strong>Illustrated Teacher Copy</strong> &amp; <strong>55-Q Key</strong>.</p>
+        </div>
+        <div class="qs-card green">
+          <div class="qs-title">3. On the Whiteboard</div>
+          <p>Open <strong>HistoryStep → KS2 WWII</strong> for Studio Read-Aloud audio, <strong>26 Guided Source Tours</strong>, the <strong>13-Milestone Timeline</strong> (linked to pp. 2–23), and the <strong>Unexpected Museum</strong>.</p>
+        </div>
+      </div>
     </div>
 
     <div class="sow-foot">
@@ -194,77 +238,77 @@
           <td>Sept 1939</td>
           <td><strong>Outbreak 1939 & Home Front Mobilisation</strong></td>
           <td>Why did British families carry gas masks and black out windows in 1939?</td>
-          <td>Textbook p.4 • Workbook pp.3–4</td>
+          <td>Textbook pp.2–3 • Workbook pp.3–4</td>
         </tr>
         <tr>
           <td><strong>L02</strong></td>
           <td>Sept 1939</td>
           <td><strong>Operation Pied Piper &amp; British Evacuation</strong></td>
           <td>What was it like for evacuated children to be sent away in 1939?</td>
-          <td>Textbook p.5 • Workbook pp.5–6</td>
+          <td>Textbook pp.4–5 • Workbook pp.5–6</td>
         </tr>
         <tr>
           <td><strong>L03</strong></td>
           <td>1933–1938</td>
           <td><strong>Pre-War Jewish Life &amp; Rights Lost (1933–1938)</strong></td>
           <td>How were Jewish children’s everyday rights taken away in Nazi Germany?</td>
-          <td>Textbook p.6 • Workbook pp.7–8</td>
+          <td>Textbook pp.6–7 • Workbook pp.7–8</td>
         </tr>
         <tr>
           <td><strong>L04</strong></td>
           <td>1938–1939</td>
           <td><strong>One Small Suitcase — The Kindertransport (1938–1939)</strong></td>
           <td>How did 10,000 Kindertransport children travel alone to safety in Britain?</td>
-          <td>Textbook p.7 • Workbook pp.9–10</td>
+          <td>Textbook pp.8–9 • Workbook pp.9–10</td>
         </tr>
         <tr>
           <td><strong>L05</strong></td>
           <td>1938–1939</td>
           <td><strong>Rescuing 669 Children from Prague (1938–1939)</strong></td>
           <td>How did ordinary volunteers rescue 669 children from Prague before war began?</td>
-          <td>Textbook p.8 • Workbook pp.11–12</td>
+          <td>Textbook pp.10–11 • Workbook pp.11–12</td>
         </tr>
         <tr>
           <td><strong>L06</strong></td>
           <td>1940–1941</td>
           <td><strong>The Blitz &amp; Air Raid Shelters (1940–1941)</strong></td>
           <td>How did British families keep safe when bombs fell during the Blitz?</td>
-          <td>Textbook p.9 • Workbook pp.13–14</td>
+          <td>Textbook pp.12–13 • Workbook pp.13–14</td>
         </tr>
         <tr>
           <td><strong>L07</strong></td>
           <td>1940–1945</td>
           <td><strong>Dig for Victory &amp; Wartime Rationing (1940–1945)</strong></td>
           <td>Why did Britain ration food and ask families to ‘Dig for Victory’?</td>
-          <td>Textbook p.10 • Workbook pp.15–16</td>
+          <td>Textbook pp.14–15 • Workbook pp.15–16</td>
         </tr>
         <tr>
           <td><strong>L08</strong></td>
           <td>1941–1945</td>
           <td><strong>Women at War (1941–1945)</strong></td>
           <td>How did women’s work on farms and in factories keep Britain fighting?</td>
-          <td>Textbook p.11 • Workbook pp.17–18</td>
+          <td>Textbook pp.16–17 • Workbook pp.17–18</td>
         </tr>
         <tr>
           <td><strong>L09</strong></td>
           <td>1941–1945</td>
           <td><strong>Secret Codebreakers &amp; Bletchley Park (1941–1945)</strong></td>
           <td>How did secret codebreakers at Bletchley Park help win the war?</td>
-          <td>Textbook p.12 • Workbook pp.19–20</td>
+          <td>Textbook pp.18–19 • Workbook pp.19–20</td>
         </tr>
         <tr>
           <td><strong>L10</strong></td>
           <td>May–Aug 1945</td>
           <td><strong>VE Day, Rebuilding Britain &amp; Remembrance (1945)</strong></td>
           <td>Why did VE Day bring both street parties and sadness across Britain?</td>
-          <td>Textbook p.13 • Workbook pp.21–22</td>
+          <td>Textbook pp.20–21 • Workbook pp.21–22</td>
         </tr>
         <tr>
           <td><strong>L11</strong></td>
           <td>August 1945</td>
           <td><strong>After the War — The Windermere Children (1945)</strong></td>
           <td>How did 300 child survivors rebuild their lives by Lake Windermere?</td>
-          <td>Textbook p.14 • Workbook pp.23–24</td>
+          <td>Textbook pp.22–23 • Workbook pp.23–24</td>
         </tr>
       </tbody>
     </table>
@@ -290,7 +334,7 @@
           <span class="sow-num">LESSON 01 (Sept 1939)</span>
           <span class="sow-title">Outbreak 1939 & Home Front Mobilisation</span>
         </div>
-        <span class="sow-ref">Textbook p.4 • Workbook pp.3–4 • Worksheet L01</span>
+        <span class="sow-ref">Textbook pp.2–3 • Workbook pp.3–4 • Worksheet L01</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> Why did British families carry gas masks and black out windows in 1939?</div>
       <div class="sow-meta-grid">
@@ -313,7 +357,7 @@
           <span class="sow-num">LESSON 02 (Sept 1939)</span>
           <span class="sow-title">Operation Pied Piper & British Evacuation</span>
         </div>
-        <span class="sow-ref">Textbook p.5 • Workbook pp.5–6 • Worksheet L02 (+ Optional Suitcase Craft)</span>
+        <span class="sow-ref">Textbook pp.4–5 • Workbook pp.5–6 • Worksheet L02 (+ Optional Suitcase Craft)</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> What was it like for evacuated children to be sent away in 1939?</div>
       <div class="sow-meta-grid">
@@ -348,7 +392,7 @@
           <span class="sow-num">LESSON 03 (1933–1938)</span>
           <span class="sow-title">Pre-War Jewish Life &amp; Rights Lost (1933–1938)</span>
         </div>
-        <span class="sow-ref">Textbook p.6 • Workbook pp.7–8 • Worksheet L03</span>
+        <span class="sow-ref">Textbook pp.6–7 • Workbook pp.7–8 • Worksheet L03</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> How were Jewish children’s everyday rights taken away in Nazi Germany?</div>
       <div class="sow-meta-grid">
@@ -371,7 +415,7 @@
           <span class="sow-num">LESSON 04 (1938–1939)</span>
           <span class="sow-title">One Small Suitcase — The Kindertransport (1938–1939)</span>
         </div>
-        <span class="sow-ref">Textbook p.7 • Workbook pp.9–10 • Worksheet L04 (+ Optional Suitcase Craft)</span>
+        <span class="sow-ref">Textbook pp.8–9 • Workbook pp.9–10 • Worksheet L04 (+ Optional Suitcase Craft)</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> How did 10,000 Kindertransport children travel alone to safety in Britain?</div>
       <div class="sow-meta-grid">
@@ -406,7 +450,7 @@
           <span class="sow-num">LESSON 05 (1938–1939)</span>
           <span class="sow-title">Rescuing 669 Children from Prague (1938–1939)</span>
         </div>
-        <span class="sow-ref">Textbook p.8 • Workbook pp.11–12 • Worksheet L05</span>
+        <span class="sow-ref">Textbook pp.10–11 • Workbook pp.11–12 • Worksheet L05</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> How did ordinary volunteers rescue 669 children from Prague before war began?</div>
       <div class="sow-meta-grid">
@@ -429,7 +473,7 @@
           <span class="sow-num">LESSON 06 (1940–1941)</span>
           <span class="sow-title">The Blitz &amp; Air Raid Shelters (1940–1941)</span>
         </div>
-        <span class="sow-ref">Textbook p.9 • Workbook pp.13–14 • Worksheet L06</span>
+        <span class="sow-ref">Textbook pp.12–13 • Workbook pp.13–14 • Worksheet L06</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> How did British families keep safe when bombs fell during the Blitz?</div>
       <div class="sow-meta-grid">
@@ -464,7 +508,7 @@
           <span class="sow-num">LESSON 07 (1940–1945)</span>
           <span class="sow-title">Dig for Victory & Wartime Rationing (1940–1945)</span>
         </div>
-        <span class="sow-ref">Textbook p.10 • Workbook pp.15–16 • Worksheet L07</span>
+        <span class="sow-ref">Textbook pp.14–15 • Workbook pp.15–16 • Worksheet L07</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> Why did Britain ration food and ask families to ‘Dig for Victory’?</div>
       <div class="sow-meta-grid">
@@ -487,7 +531,7 @@
           <span class="sow-num">LESSON 08 (1941–1945)</span>
           <span class="sow-title">Women at War (1941–1945)</span>
         </div>
-        <span class="sow-ref">Textbook p.11 • Workbook pp.17–18 • Worksheet L08</span>
+        <span class="sow-ref">Textbook pp.16–17 • Workbook pp.17–18 • Worksheet L08</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> How did women’s work on farms and in factories keep Britain fighting?</div>
       <div class="sow-meta-grid">
@@ -522,7 +566,7 @@
           <span class="sow-num">LESSON 09 (1941–1945)</span>
           <span class="sow-title">Secret Codebreakers & Bletchley Park (1941–1945)</span>
         </div>
-        <span class="sow-ref">Textbook p.12 • Workbook pp.19–20 • Worksheet L09</span>
+        <span class="sow-ref">Textbook pp.18–19 • Workbook pp.19–20 • Worksheet L09</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> How did secret codebreakers at Bletchley Park help win the war?</div>
       <div class="sow-meta-grid">
@@ -545,7 +589,7 @@
           <span class="sow-num">LESSON 10 (May–Aug 1945)</span>
           <span class="sow-title">VE Day, Rebuilding Britain & Remembrance (1945)</span>
         </div>
-        <span class="sow-ref">Textbook p.13 • Workbook pp.21–22 • Worksheet L10</span>
+        <span class="sow-ref">Textbook pp.20–21 • Workbook pp.21–22 • Worksheet L10</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> Why did VE Day bring both street parties and sadness across Britain?</div>
       <div class="sow-meta-grid">
@@ -583,7 +627,7 @@
           <span class="sow-num">LESSON 11 (August 1945)</span>
           <span class="sow-title">After the War — The Windermere Children (1945)</span>
         </div>
-        <span class="sow-ref">Textbook p.14 • Workbook pp.23–24 • Worksheet L11</span>
+        <span class="sow-ref">Textbook pp.22–23 • Workbook pp.23–24 • Worksheet L11</span>
       </div>
       <div class="sow-eq"><strong>Enquiry Question:</strong> How did 300 child survivors rebuild their lives by Lake Windermere?</div>
       <div class="sow-meta-grid">
