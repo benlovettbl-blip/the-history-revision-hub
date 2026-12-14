@@ -1,0 +1,371 @@
+{
+  "unitId": "interwar_ww2",
+  "version": 1,
+  "lessons": {
+    "l1_collapse_of_democracy": {
+      "archetype": "regime_comparison_matrix",
+      "cells": {
+        "r0_c2": {
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: How did Stalin rise inside the Communist Party after Lenin’s death (no king or free vote)?",
+          "check": "Seized Communist Party control after Lenin’s 1924 death; zero free multi-party elections."
+        },
+        "r0_c3": {
+          "stageRef": "[1.4–1.5]",
+          "hint": "Check [1.4–1.5]: Contrast Nazi votes after 1929 with Hindenburg’s Jan 1933 invitation and the Enabling Act.",
+          "check": "Won mass votes after 1929 slump; named Chancellor by Hindenburg (30 Jan 1933), then seized dictatorship via Mar 1933 Enabling Act."
+        },
+        "r1_c1": {
+          "stageRef": "[1.1]",
+          "hint": "Check [1.1]: Did Mussolini abolish private business, or keep capitalists under state orders?",
+          "check": "Kept private factory owners and banks while banning independent strikes and directing corporate state targets."
+        },
+        "r1_c2": {
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: Recall Stalin’s Five-Year Plans (1928+) and forced collectivisation.",
+          "check": "State-owned Five-Year Plans (1928+) and forced collectivisation—ending private farming and driving Ukrainian famine."
+        },
+        "r1_c3": {
+          "stageRef": "[1.4–1.5]",
+          "hint": "Check [1.4–1.5]: How did Hitler cut unemployment via rearmament and autobahns while keeping private firms?",
+          "check": "Kept private firms like Krupp while pouring state cash into autobahns, rearmament, and war jobs."
+        },
+        "r2_c1": {
+          "stageRef": "[1.1]",
+          "hint": "Check [1.1]: Who smashed rivals in 1922–25, and how did Italy ban opposition?",
+          "check": "Blackshirts beat rivals; 1925 laws banned opposition parties and free press."
+        },
+        "r2_c2": {
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: Recall the NKVD secret police, Great Terror purges, and Siberian Gulags.",
+          "check": "NKVD secret police, Great Terror show trials, and Siberian Gulag labour camps targeted 'class enemies' and Party rivals."
+        },
+        "r2_c3": {
+          "stageRef": "[1.4–1.5]",
+          "hint": "Check [1.4–1.5]: Recall Gestapo, Dachau (1933), and Nazi racial persecution of Jewish citizens.",
+          "check": "SA/SS/Gestapo terror, Dachau camp (1933), and racial persecution of Jewish citizens and political foes."
+        }
+      },
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.3–1.5]",
+          "hint": "Look at Papen and Hugenberg holding Hitler’s triangular box in Feb 1933—and compare with Stalin’s 1924 Party coup.",
+          "check": "Partridge’s 'Temporary Triangle' exposes conservative elites’ illusion that they could control Hitler after Jan 1933—whereas Stalin rose inside a single-party state rather than a parliamentary deal."
+        }
+      ]
+    },
+    "l2_appeasement_road_to_war": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[2.3]",
+          "hint": "Look at 'timid ministers', 'throwing away', and 'fed Hitler’s appetite'.",
+          "check": "Claims Chamberlain’s cowardice fed Nazi aggression; uses loaded terms like 'timid ministers' and 'humiliated loyal allies'."
+        },
+        "r0_c2": {
+          "stageRef": "[2.3]",
+          "hint": "Look at 'Dominions refused to fight', 'bought eleven priceless months', and 'moral flaw'.",
+          "check": "Argues appeasement was a rational gamble buying rearmament time when Britain’s empire and air defences were unready."
+        },
+        "r1_c1": {
+          "stageRef": "[2.3]",
+          "hint": "Check [2.3]: What Czech military strength and mountain defences did Munich give away?",
+          "check": "Munich sacrificed Czechoslovakia’s 35 armed divisions, Škoda arms works, and Sudeten mountain forts without inviting Prague."
+        },
+        "r1_c2": {
+          "stageRef": "[2.2–2.3]",
+          "hint": "Check [2.2–2.3]: Recall Dominions’ reluctance, radar/Spitfire delays, and Guernica bombing fears.",
+          "check": "Secret 1938 Cabinet papers show Dominions opposed war, Fighter Command needed radar & Spitfires, and Guernica terrorised voters."
+        },
+        "r2_c1": {
+          "stageRef": "[2.3–2.4]",
+          "hint": "Check [2.3–2.4]: Which 1938 weakness does 'Guilty Men' skip—and what happened to Soviet trust?",
+          "check": "Skips Britain’s genuine 1938 radar/Dominion gaps, though accurately notes Munich alienated Stalin into the 1939 Nazi–Soviet Pact."
+        },
+        "r2_c2": {
+          "stageRef": "[2.4–2.5]",
+          "hint": "Check [2.4–2.5]: What happened in Prague (March 1939) and Moscow (Aug 1939) that weakens the 'wise delay' defence?",
+          "check": "Downplays that Germany used those 11 months to seize Czech factories (March 1939) and seal the Aug 1939 Nazi–Soviet Pact."
+        }
+      },
+      "prompts": [
+        {
+          "id": "verdict",
+          "stageRef": "[2.2–2.5]",
+          "hint": "Explain why 1940 writers saw Dunkirk and blamed 'Guilty Men', whereas 1960s declassified Cabinet papers showed radar/Dominion limits.",
+          "check": "Secret 1938 Cabinet files prove Chamberlain was not simply naive—Britain genuinely lacked radar-guided Spitfires and Dominion backing—yet Munich still handed Hitler Czech arms and drove Stalin toward 1939."
+        }
+      ]
+    },
+    "l3_1940_survival_and_blitz": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 91,
+          "yPct": 35,
+          "label": "Aldwych roundel & posters",
+          "stageRef": "[3.3]",
+          "hint": "Look on the tiled tunnel wall right: what station is this and why did theatre posters stay up?",
+          "check": "The 'ALDWYCH' Tube sign and West End posters show an unused Underground branch converted into an air-raid shelter."
+        },
+        {
+          "num": 2,
+          "xPct": 14,
+          "yPct": 52,
+          "label": "Hanging coats & makeshift curtains",
+          "stageRef": "[3.3]",
+          "hint": "Look along the curved concrete wall on the left and the far tunnel curtain.",
+          "check": "Hanging coats and blankets hung across tunnels show Londoners improvising privacy and warmth overnight without proper bunks."
+        },
+        {
+          "num": 3,
+          "xPct": 62,
+          "yPct": 75,
+          "label": "Crowded sleepers & suitcases",
+          "stageRef": "[3.3]",
+          "hint": "Look down the narrow platform floor: how close are families and what sits beside them?",
+          "check": "Families lie shoulder-to-shoulder on concrete beside packed suitcases—revealing deep hardship behind calm official MoI photos."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "closing",
+          "stageRef": "[3.1–3.5]",
+          "hint": "Pair civilian endurance ([3.3–3.4]) with Dowding’s radar/WAAF plotters ([3.2]), Dunkirk rescue ([3.1]), and Alan Turing & Joan Clarke at Bletchley Park ([3.5]).",
+          "check": "Churchill’s broadcasts and ordinary solidarity boosted endurance, yet Britain survived 1940 because Dunkirk saved the army, radar and WAAF plotters guided RAF fighters, rationing kept families fed, and Bletchley Park cracked Enigma."
+        }
+      ]
+    },
+    "l4_global_turning_points": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[4.1]",
+          "hint": "Check [4.1]: Why did Operation Barbarossa (June 1941) and Pearl Harbor/US entry transform the war?",
+          "check": "Barbarossa opened the huge Eastern Front against the USSR while Pearl Harbor brought US industrial might into the Grand Alliance."
+        },
+        {
+          "index": 1,
+          "stageRef": "[4.2, 4.4]",
+          "hint": "Check [4.2, 4.4]: Why did stopping Rommel at El Alamein and trapping the Sixth Army at Stalingrad turn the tide?",
+          "check": "El Alamein saved Suez/Middle East oil (Oct–Nov 1942); Stalingrad’s street-by-street grind destroyed 91k+ German troops by Feb 1943."
+        },
+        {
+          "index": 2,
+          "stageRef": "[4.3]",
+          "hint": "Check [4.3]: How did Allies beat U-boat wolfpacks by May 1943?",
+          "check": "Long-range Liberators, escort carriers, Huff-Duff, and Bletchley Park Enigma breaks beat U-boats by May 1943, securing Atlantic convoys."
+        },
+        {
+          "index": 3,
+          "stageRef": "[4.5]",
+          "hint": "Check [4.5]: How did 6 June 1944 D-Day and the Red Army advance crush Germany in a two-front vice?",
+          "check": "7,000 ships landed 156,000 Allied troops on Normandy beaches (6 June 1944) while Soviet armies drove west to Berlin by May 1945."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Barbarossa drained German armies on the Volga while US Lend-Lease supplies helped Britain hold Egypt."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Securing Suez and bleeding the Wehrmacht at Stalingrad bought time to win the Atlantic shipping war by May 1943."
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "Winning the Atlantic in May 1943 safely carried US troops, tanks, and fuel to Britain for D-Day in June 1944."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[4.3, 4.5]",
+          "hint": "Ask: how did 156,000 troops, tanks, and fuel reach Britain before 6 June 1944?",
+          "check": "No—without winning the Atlantic by May 1943, U-boats would have sunk the troops, tanks, wheat, and fuel needed in Britain to mount D-Day."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[4.3–4.5]",
+          "hint": "Compare the scale of German losses at Stalingrad ([4.4]) with its dependence on Atlantic shipping & western second fronts ([4.3, 4.5]).",
+          "check": "Stalingrad (1942–43) broke the Wehrmacht’s main army, yet victory relied on Atlantic convoys (May 1943) carrying US Lend-Lease trucks and enabling D-Day (1944)."
+        }
+      ]
+    },
+    "l5_empire_commonwealth_victory": {
+      "archetype": "d3_geo_significance_matrix",
+      "map": {
+        "viewBox": "0 0 700 290",
+        "pins": [
+          {
+            "id": "britain",
+            "num": 1,
+            "x": 338,
+            "y": 63,
+            "label": "Britain (London Hub)",
+            "group": "primary",
+            "stageRef": "[5.3, 5.5]",
+            "hint": "Check [5.3, 5.5]: Island hub where Caribbean RAF flyers, WAAF technicians, and post-war Windrush arrivals landed.",
+            "check": "Britain: Relied on global convoys, RAF flyers like Ulric Cross, WAAF Lilian Bader, and faced £3bn+ debt in 1945.",
+            "mapLabel": "Britain",
+            "labelPos": "top"
+          },
+          {
+            "id": "canada",
+            "num": 2,
+            "x": 225,
+            "y": 72,
+            "label": "Canada & North Atlantic",
+            "group": "secondary",
+            "stageRef": "[5.3]",
+            "hint": "Check [5.3]: Dominion escorting Atlantic convoys, training aircrew, and landing on Juno Beach.",
+            "check": "Canada & Dominions: Escorted North Atlantic convoys, trained 131,000+ Allied aircrew, and landed at Juno Beach (1944).",
+            "mapLabel": "Canada",
+            "labelPos": "top"
+          },
+          {
+            "id": "caribbean",
+            "num": 3,
+            "x": 233,
+            "y": 122,
+            "label": "Caribbean Volunteers",
+            "group": "secondary",
+            "stageRef": "[5.3]",
+            "hint": "Check [5.3]: Region sending navigators like Ulric Cross (80 raids) and thousands of RAF/ground staff.",
+            "check": "Caribbean: Sent 10,000+ volunteers including Trinidadian RAF navigator Ulric Cross; veterans later boarded Empire Windrush.",
+            "mapLabel": "Caribbean",
+            "labelPos": "bottom"
+          },
+          {
+            "id": "africa",
+            "num": 4,
+            "x": 352,
+            "y": 130,
+            "label": "West & East Africa",
+            "group": "flashpoint",
+            "stageRef": "[5.2]",
+            "hint": "Check [5.2]: Troops who freed Ethiopia (1941) and fought across Burma’s 81st & 82nd Divisions.",
+            "check": "West & East Africa: 500,000+ soldiers fought in Ethiopia (1941) and Burma; West African miners dug vital tin and coal.",
+            "mapLabel": "West & East Africa",
+            "labelPos": "bottom"
+          },
+          {
+            "id": "india_burma",
+            "num": 5,
+            "x": 468,
+            "y": 114,
+            "label": "India & Burma (2.5m Army)",
+            "group": "flashpoint",
+            "stageRef": "[5.1, 5.4]",
+            "hint": "Check [5.1, 5.4]: Largest volunteer army in history—plus Kohima–Imphal (1944) and the 1943 Bengal Famine.",
+            "check": "India & Burma: 2.5m Indian Army volunteers fought in Africa, Italy & Kohima–Imphal (1944), while 1942 Quit India and 1943 Bengal Famine (3m dead) shattered Raj authority.",
+            "mapLabel": "India & Burma",
+            "labelPos": "top"
+          },
+          {
+            "id": "anzac",
+            "num": 6,
+            "x": 532,
+            "y": 186,
+            "label": "Australia & New Zealand",
+            "group": "secondary",
+            "stageRef": "[5.1, 5.3]",
+            "hint": "Check [5.1, 5.3]: Dominion forces fighting in North Africa, Greece, and defending the Pacific.",
+            "check": "Australia & New Zealand: Fought at Tobruk and El Alamein before defending New Guinea and the Southwest Pacific.",
+            "mapLabel": "Australia & NZ",
+            "labelPos": "bottom"
+          }
+        ],
+        "routes": [
+          {
+            "id": "atlantic_convoy",
+            "d": "M 225 72 Q 282 52 338 63",
+            "label": "North Atlantic & Dominion Lifeline",
+            "style": "solid",
+            "color": "#1e3a8a",
+            "stageRef": "[5.3]",
+            "hint": "Check [5.3]: Canadian escorts & supplies reaching Britain.",
+            "check": "Canadian Navy escorts and supplies kept Britain fed and armed across the North Atlantic."
+          },
+          {
+            "id": "caribbean_uk",
+            "d": "M 233 122 Q 275 86 338 63",
+            "label": "Caribbean → Britain Volunteers",
+            "style": "dashed",
+            "color": "#065f46",
+            "stageRef": "[5.3]",
+            "hint": "Check [5.3]: Caribbean RAF pilots, navigators & ground crew sailing to Britain.",
+            "check": "Thousands of Caribbean volunteers like Ulric Cross crossed the Atlantic to serve in Britain’s RAF and factories."
+          },
+          {
+            "id": "africa_burma",
+            "d": "M 352 130 Q 412 142 468 114",
+            "label": "Africa → India / Burma Front",
+            "style": "solid",
+            "color": "#9a3412",
+            "stageRef": "[5.2, 5.1]",
+            "hint": "Check [5.2]: West & East African divisions deploying alongside the Indian 14th Army.",
+            "check": "81st & 82nd West African and East African soldiers fought alongside Indian troops to break Japanese forces in Burma (1944)."
+          }
+        ]
+      },
+      "cells": {
+        "split_0": {
+          "stageRef": "[5.1–5.3]",
+          "hint": "Check [5.1–5.3]: Recall 2.5m Indian volunteers, 500,000+ African troops, Ulric Cross & Dominion navies.",
+          "check": "2.5m Indian Army volunteers (Ethiopia, Italy, Kohima–Imphal); 500k+ African troops & Ulric Cross’s 80 RAF raids; Canadian escorts."
+        },
+        "split_1": {
+          "stageRef": "[5.4–5.5]",
+          "hint": "Check [5.4–5.5]: Recall Gandhi’s 1942 Quit India Movement, 1943 Bengal Famine, and 1947 Partition.",
+          "check": "1942 Quit India protests; 1943 Bengal Famine (~3 million dead); exhausted Britain conceded Indian independence in August 1947."
+        }
+      },
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[5.1–5.5]",
+          "hint": "Look at Indian and 81st West African soldiers training together in 1944—and recall [5.4–5.5].",
+          "check": "The 1944 photo proves Britain fought as a global multi-ethnic coalition rather than 'alone', while sacrifices and the 1943 Bengal Famine led veterans to demand freedom after 1945."
+        }
+      ]
+    },
+    "l6_pacific_atomic_aftermath": {
+      "archetype": "consequence_shockwave_audit",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[6.3]",
+          "hint": "Check [6.3]: Record the dates, cities, and human death toll between 6 and 15 August 1945.",
+          "check": "Hiroshima (6 Aug) and Nagasaki (9 Aug) killed 110,000+ immediately and ~200,000+ by late 1945; Soviet troops entered Manchuria (8 Aug) and Japan surrendered (15 Aug)."
+        },
+        {
+          "index": 1,
+          "stageRef": "[6.5]",
+          "hint": "Check [6.5]: How did Truman’s July 1945 atomic secrecy and Stalin’s Eastern Europe actions deepen Cold War division?",
+          "check": "US nuclear monopoly sparked a Soviet atomic rush, while Yalta/Potsdam clashes over Poland and Germany locked Europe into rival blocs by 1949."
+        },
+        {
+          "index": 2,
+          "stageRef": "[6.3–6.5]",
+          "hint": "Check [6.3–6.5]: Recall Hibakusha radiation suffering and global nuclear deterrence (MAD).",
+          "check": "Hibakusha survivors endured lifelong radiation illness and testimony, while nuclear stockpiles launched a 45-year Cold War nuclear shadow."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[6.3–6.5]",
+          "hint": "Connect Truman’s 24 July Potsdam remark to Stalin with the August bombings and Soviet reaction.",
+          "check": "Dropping atomic bombs hastened Japan’s 15 Aug surrender, yet Truman’s Potsdam secrecy convinced Stalin (who knew via spies) that America planned atomic pressure—accelerating the Cold War."
+        }
+      ]
+    }
+  }
+}

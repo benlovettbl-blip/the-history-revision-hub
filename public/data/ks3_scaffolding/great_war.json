@@ -1,0 +1,350 @@
+{
+  "unitId": "great_war",
+  "version": 1,
+  "lessons": {
+    "lesson_1": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1]",
+          "hint": "Check [1.1]: How did Bismarck’s 1862 'Blood and Iron' policy, Krupp steel, and rail unify northern Germany?",
+          "check": "Bismarck put Krupp steel guns and rail mobility ahead of talk, beating Denmark (1864) and Austria (1866) to dominate northern Germany."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.2]",
+          "hint": "Check [1.2]: Where was Napoleon III trapped in Sept 1870, and where did German princes crown Kaiser Wilhelm I?",
+          "check": "Prussia trapped 80,000 French troops at Sedan (Sept 1870) and crowned Wilhelm I inside France’s Palace of Versailles (Jan 1871)."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.3–1.4]",
+          "hint": "Check [1.3–1.4]: What land and money did the Treaty of Frankfurt take, and how did French schools react?",
+          "check": "Treaty of Frankfurt took coal-rich Alsace-Lorraine and 5bn gold francs; French schools draped black crepe on maps and built conscript armies for revanche."
+        },
+        {
+          "index": 3,
+          "stageRef": "[1.5]",
+          "hint": "Check [1.5]: How did the 1887 Reinsurance Treaty prevent a two-front war against France and Russia?",
+          "check": "Bismarck’s secret 1887 Reinsurance Treaty kept Tsarist Russia neutral so vengeful France stayed isolated without a powerful eastern ally."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Victory over Austria (1866) positioned Prussia to provoke France in 1870 and unite southern German states at Versailles."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Crowning the Kaiser at Versailles and annexing Alsace-Lorraine locked France into 40 years of hatred and revanche."
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "Fearing French revenge, Bismarck built pacts with Austria and Russia (1887) so France could never find a two-front partner."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.3–1.4]",
+          "hint": "Recall why Alsace-Lorraine mattered so deeply in French classrooms ([1.4]) and coal/iron industry ([1.3]).",
+          "check": "Returning Alsace-Lorraine might have removed France’s daily wound on school wall maps, making future reconciliation possible instead of 40 years of revanche."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[1.5]",
+          "hint": "Notice who was dismissed in 1890 ([2.2]) and what happened to the 1887 Reinsurance Treaty.",
+          "check": "Bismarck’s web depended on personal skill balancing rival Austria and Russia; once Wilhelm II sacked him in 1890 and dropped the Russian treaty, France allied with Russia."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.3]",
+          "hint": "Read the Alsatian deputies’ protest on 1 March 1871 about being disposed of 'without our consent'.",
+          "check": "Forcibly transferring citizens without a vote turned France’s defeat into an ongoing moral injustice that French voters and generals refused to accept."
+        }
+      ]
+    },
+    "lesson_2": {
+      "archetype": "living_graph",
+      "points": [
+        {
+          "stageIndex": 0,
+          "stageRef": "[2.1]",
+          "score": 2,
+          "label": "1884 Berlin Pact",
+          "hint": "Check [2.1]: Bismarck hosted Berlin to set 'effective occupation' rules so European powers wouldn’t fight over Africa.",
+          "check": "Score ~2: Agreed rules calmed European clashes briefly while unleashing brutal land grabs in Africa."
+        },
+        {
+          "stageIndex": 1,
+          "stageRef": "[2.2]",
+          "score": 4,
+          "label": "1890 Weltpolitik",
+          "hint": "Check [2.2]: Wilhelm II sacked Bismarck and launched Weltpolitik, demanding colonies and a battlefleet.",
+          "check": "Score ~4: Dropping Bismarck’s caution alarmed Britain and France about German global ambitions."
+        },
+        {
+          "stageIndex": 2,
+          "stageRef": "[2.3]",
+          "score": 7,
+          "label": "1905 Tangier Ride",
+          "hint": "Check [2.3]: Wilhelm II rode into Tangier to test and split the 1904 Entente Cordiale.",
+          "check": "Score ~7: First Moroccan Crisis pushed tensions up—though Britain still backed France."
+        },
+        {
+          "stageIndex": 3,
+          "stageRef": "[2.4]",
+          "score": 8,
+          "label": "1906 Algeciras Vote",
+          "hint": "Check [2.4]: Germany was outvoted 12–2 at Algeciras and Britain began secret military talks with France.",
+          "check": "Score ~8 (Turning Point): Humiliated Germany and locked Britain and France into secret joint army talks.",
+          "isTurningPoint": true
+        },
+        {
+          "stageIndex": 4,
+          "stageRef": "[2.5]",
+          "score": 9,
+          "label": "1911 Agadir Panther",
+          "hint": "Check [2.5]: Gunboat SMS Panther arrived at Agadir and Lloyd George warned Britain was ready to fight.",
+          "check": "Score ~9: Real war scare led Britain and France to draft joint wartime naval plans."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[2.1]",
+          "hint": "Read Chief Samuel Maharero’s 1904 letter from German South West Africa.",
+          "check": "While Berlin claimed 'rules' brought order for Europeans, Maharero’s letter proves 'effective occupation' meant daily shootings and violent conquest of Africans."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[2.3–2.5]",
+          "hint": "Trace 1904 Entente → 1906 secret London talks → 1911 naval planning.",
+          "check": "Instead of splitting the Entente, Germany’s 12–2 defeat at Algeciras (1906) and gunboat threat at Agadir (1911) convinced Britain and France to share military and naval plans."
+        }
+      ]
+    },
+    "lesson_3": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[3.1–3.2]",
+          "hint": "Check [3.1–3.2]: Why did Britain need the 1889 Two-Power Standard, and what did Tirpitz’s 1898/1900 Naval Laws build?",
+          "check": "Britain imported 60%+ of its food by sea; Tirpitz’s 1898/1900 Risk Theory fleet aimed straight at Britain’s North Sea lifeline."
+        },
+        "r0_c2": {
+          "stageRef": "[3.1–3.2]",
+          "hint": "Check [3.1–3.2]: How might Germany view Britain’s 1889 Two-Power rule dominating the world’s oceans?",
+          "check": "Britain already insisted on outgunning the next two navies combined, pushing Berlin to feel encircled without a fleet."
+        },
+        "r1_c1": {
+          "stageRef": "[3.4]",
+          "hint": "Check [3.4]: Why did spy warnings about German yards trigger Britain’s 1909 'We want eight!' panic?",
+          "check": "Reports of German yards stacking steel plates fast forced Parliament to order eight dreadnoughts to guard food lanes."
+        },
+        "r1_c2": {
+          "stageRef": "[3.3–3.4]",
+          "hint": "Check [3.3–3.4]: How did Britain’s own 1906 HMS Dreadnought wipe out older leads and restart the race at zero?",
+          "check": "Launching HMS Dreadnought in Feb 1906 made older fleets obsolete overnight, giving German shipyards a fresh chance to catch up."
+        },
+        "r2_c1": {
+          "stageRef": "[3.5]",
+          "hint": "Check [3.5]: What impossible demand did Wilhelm and Tirpitz make during Lord Haldane’s 1912 visit?",
+          "check": "Berlin demanded unconditional British neutrality in any European war, wrecking Haldane’s 1912 talks."
+        },
+        "r2_c2": {
+          "stageRef": "[3.5]",
+          "hint": "Check [3.5]: How did Britain’s North Sea redeployment lock in naval confrontation by 1914?",
+          "check": "Both sides stepped up building and Britain recalled Mediterranean ships to the North Sea, locking both fleets on war footing."
+        }
+      },
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[3.1–3.5]",
+          "hint": "Weigh Tirpitz’s 1898–1900 Risk Theory challenge against Britain’s 1906 Dreadnought reset and 1909 surge.",
+          "check": "Both fuelled the spiral (as Puck’s poker cartoon shows), though Tirpitz’s North Sea Risk Theory forced island Britain (importing 60% of food) into a survival race."
+        }
+      ]
+    },
+    "lesson_4": {
+      "archetype": "d3_geo_significance_matrix",
+      "map": {
+        "viewBox": "180 92 760 568",
+        "pins": [
+          {
+            "id": "germany",
+            "num": 1,
+            "x": 563,
+            "y": 269,
+            "label": "German Empire (Berlin)",
+            "group": "primary",
+            "stageRef": "[4.1]",
+            "hint": "Check [4.1]: Anchor of the 1879 Dual Alliance and 1882 Triple Alliance.",
+            "check": "German Empire (Triple Alliance): Signed 1879 Dual Alliance with Austria-Hungary and 1882 Triple Alliance with Italy.",
+            "mapLabel": "German Empire",
+            "labelPos": "top"
+          },
+          {
+            "id": "austria_hungary",
+            "num": 2,
+            "x": 609,
+            "y": 375,
+            "label": "Austria-Hungary (Vienna)",
+            "group": "primary",
+            "stageRef": "[4.1, 4.3–4.4]",
+            "hint": "Check [4.1, 4.4]: Multi-ethnic empire fearing Slavic nationalism; annexed Bosnia in 1908.",
+            "check": "Austria-Hungary (Triple Alliance): Annexed Bosnia in Oct 1908; saw rising Serbia as an existential threat.",
+            "mapLabel": "Austria-Hungary",
+            "labelPos": "right"
+          },
+          {
+            "id": "france_uk",
+            "num": 3,
+            "x": 384,
+            "y": 343,
+            "label": "France & Britain (Triple Entente)",
+            "group": "secondary",
+            "stageRef": "[4.2]",
+            "hint": "Check [4.2]: Sealed the 1904 Entente Cordiale; paired with Russia by 1907.",
+            "check": "Britain (London) & France (Paris): Ended colonial rivalry in 1904 and linked with Russia in the 1907 Triple Entente.",
+            "mapLabel": "France & Britain",
+            "labelPos": "bottom-left"
+          },
+          {
+            "id": "russia",
+            "num": 4,
+            "x": 745,
+            "y": 280,
+            "label": "Russian Empire (Triple Entente)",
+            "group": "secondary",
+            "stageRef": "[4.2–4.4]",
+            "hint": "Check [4.2–4.3]: France’s 1894 ally and Slavic protector humiliated in 1908 Bosnia crisis.",
+            "check": "Russian Empire (Triple Entente): Allied with France (1894) and Britain (1907); vowed never to back down over Serbia again after 1908.",
+            "mapLabel": "Russian Empire",
+            "labelPos": "top"
+          },
+          {
+            "id": "bosnia",
+            "num": 5,
+            "x": 614,
+            "y": 459,
+            "label": "Bosnia (Annexed 1908)",
+            "group": "flashpoint",
+            "stageRef": "[4.4]",
+            "hint": "Check [4.4]: Look at the dashed Balkan border Austria-Hungary seized in Oct 1908.",
+            "check": "Bosnia-Herzegovina (1908): Austrian annexation enraged Belgrade and humiliated Russia when Berlin backed Vienna.",
+            "mapLabel": "Bosnia",
+            "labelPos": "bottom-left"
+          },
+          {
+            "id": "serbia",
+            "num": 6,
+            "x": 682,
+            "y": 455,
+            "label": "Serbia (1912–13 Gains)",
+            "group": "flashpoint",
+            "stageRef": "[4.3, 4.5]",
+            "hint": "Check [4.5]: Balkan kingdom whose 1912–13 victories doubled its land and terrified Vienna.",
+            "check": "Serbia (Belgrade): Doubled size and pride in the 1912–13 Balkan Wars, alarming Austro-Hungarian generals.",
+            "mapLabel": "Serbia",
+            "labelPos": "right"
+          },
+          {
+            "id": "belgium",
+            "num": 7,
+            "x": 425,
+            "y": 302,
+            "label": "Belgium (1839 Neutrality)",
+            "group": "flashpoint",
+            "stageRef": "[5.5]",
+            "hint": "Small neutral nation between Germany and France guaranteed by Britain’s 1839 Treaty of London.",
+            "check": "Belgium: Neutral state crossed by Germany’s Schlieffen Plan in August 1914, bringing Britain into the war.",
+            "mapLabel": "Belgium",
+            "labelPos": "top-left"
+          }
+        ],
+        "routes": [
+          {
+            "id": "dual_alliance_axis",
+            "d": "M 563 269 L 609 375",
+            "label": "Central Axis (Berlin ↔ Vienna)",
+            "style": "solid",
+            "color": "#9a3412",
+            "stageRef": "[4.1]",
+            "hint": "Check [4.1]: The 1879 Dual Alliance core.",
+            "check": "1879 Dual Alliance bound Germany and Austria-Hungary to full mutual support against Russia."
+          },
+          {
+            "id": "entente_arc",
+            "d": "M 357 272 L 384 343 M 384 343 Q 565 180 745 280",
+            "label": "Triple Entente Encirclement (1894–1907)",
+            "style": "dashed",
+            "color": "#1e3a8a",
+            "stageRef": "[4.2]",
+            "hint": "Check [4.2]: 1894 Franco-Russian pact + 1904 Entente Cordiale + 1907 Anglo-Russian pact.",
+            "check": "Triple Entente linked London, Paris, and St Petersburg, feeding Berlin’s fear of encirclement."
+          }
+        ]
+      },
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[4.1]",
+          "hint": "Find the phrase in Article I after 'come to the assistance one of the other'.",
+          "check": "'...bound to come to the assistance one of the other with the whole war strength of their Empires'—meaning local Russian war instantly dragged Germany in."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[4.4–4.5]",
+          "hint": "Link Serbia’s doubled territory ([4.5]) with Russia’s 1908 humiliation ([4.4]) and Austria’s fear of imperial break-up.",
+          "check": "Serbia doubled in 1912–13 and threatened to break up multi-ethnic Austria-Hungary; Vienna wanted to crush Serbia while Russia swore after 1908 never to abandon Slavs again."
+        }
+      ]
+    },
+    "lesson_5": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 48,
+          "yPct": 55,
+          "label": "Appel Quay & Miljacka River",
+          "stageRef": "[5.1]",
+          "hint": "Trace the wide riverfront quay heading right toward Latinski most (Latin Bridge).",
+          "check": "Franz Ferdinand’s open-top car drove along the Appel Quay beside the River Miljacka, making a planned turn right at Latin Bridge."
+        },
+        {
+          "num": 2,
+          "xPct": 15,
+          "yPct": 76,
+          "label": "Morning bomb marker (Points 1–2)",
+          "stageRef": "[5.1]",
+          "hint": "Look bottom-left near 'Električni stub'—what happened earlier that morning?",
+          "check": "Čabrinović’s grenade bounced off the Archduke’s car here, injuring officers—yet Franz Ferdinand stayed in Sarajevo to visit the hospital."
+        },
+        {
+          "num": 3,
+          "xPct": 78,
+          "yPct": 37,
+          "label": "Latin Bridge & Schiller corner (6–8)",
+          "stageRef": "[5.1]",
+          "hint": "Look closely at the tight corner beside Moritz Schiller’s shop where the driver stopped to reverse.",
+          "check": "Taking a wrong turn off the quay, the driver braked and stalled outside Moritz Schiller’s shop—just yards from Gavrilo Princip."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "closing",
+          "stageRef": "[5.1–5.5]",
+          "hint": "Weigh background alliances/arms ([4.1–4.5]) against 5 specific July 1914 choices: Princip’s shot, Berlin’s blank cheque, Vienna’s ultimatum, Russian mobilisation, and invading Belgium.",
+          "check": "Alliances and Balkans hatred built the powder keg (1871–1913), yet July 1914 choices lit the fuse: Berlin’s 5 July blank cheque, Austria’s ultimatum, rigid rail schedules, and invading Belgium on 4 August turned a regional murder into world war."
+        }
+      ]
+    }
+  }
+}

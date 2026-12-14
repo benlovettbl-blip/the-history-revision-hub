@@ -1,0 +1,450 @@
+{
+  "unitId": "first_british_empire",
+  "version": 1,
+  "lessons": {
+    "lesson_1": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1–1.2]",
+          "hint": "Check [1.1–1.2]: How did Elizabeth I’s 1600 Charter and Jahangir’s permit let the Company build armed factories?",
+          "check": "1600 monopoly Charter pooled £68,000; Sir Thomas Roe won Surat trade (1615), growing fortified coastal depots guarded by trained sepoys."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: Why did Mughal collapse after 1707 and unauthorized cannons at Fort William spark a 1756 clash?",
+          "check": "Mughal provinces fractured after 1707; Nawab Siraj ud-Daulah marched 50,000 troops to seize Fort William after Britons built illegal cannons."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.4–1.5]",
+          "hint": "Check [1.4–1.5]: How did Mir Jafar’s Plassey betrayal lead to the 1765 Diwani tax empire?",
+          "check": "Clive’s dry powder and secret bribe to Mir Jafar won Plassey (23 June 1757); Buxar led to the 1765 Diwani granting Bengal tax collection."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Armed coastal forts and sepoy guards defied Bengal’s Nawab once Mughal imperial authority fractured after 1707."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "The 1756 Calcutta clash gave Clive a pretext to launch military conquest and extract Bengal’s tax Diwani in 1765."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.2, 1.4]",
+          "hint": "Recall 1615 when the Mughal Empire was strong—merchants had to beg Emperor Jahangir for a single depot.",
+          "check": "Without Mughal fragmentation after 1707, a united imperial army could have crushed Clive’s small force just as Aurangzeb earlier curbed Company defiance."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[1.1–1.5]",
+          "hint": "Weigh armed coastal forts ([1.2]), Mughal division ([1.3]), or Plassey bribes & 1765 Diwani ([1.4–1.5]).",
+          "check": "Plassey’s secret bribe to Mir Jafar (1757) mattered most directly, yet it only worked because Mughal division after 1707 exposed Bengal and armed forts already stood ready."
+        }
+      ]
+    },
+    "lesson_2": {
+      "archetype": "map_and_source",
+      "map": {
+        "viewBox": "0 0 480 300",
+        "pins": [
+          {
+            "id": "britain_ports",
+            "num": 1,
+            "x": 378,
+            "y": 29,
+            "label": "Liverpool, Bristol & London",
+            "group": "primary",
+            "stageRef": "[2.1–2.2]",
+            "hint": "Check [2.1–2.2]: Which British ports launched ships loaded with guns, textiles, and brass pans?",
+            "check": "Liverpool, Bristol & London: Ships loaded British guns, iron bars, brass pans, and textiles—and returned rich with sugar, rum, and tobacco.",
+            "mapLabel": "Britain",
+            "labelPos": "left"
+          },
+          {
+            "id": "gold_coast",
+            "num": 2,
+            "x": 380,
+            "y": 249,
+            "label": "West Africa (Cape Coast)",
+            "group": "flashpoint",
+            "stageRef": "[2.1–2.2]",
+            "hint": "Check [2.2]: Coastal stone forts where Royal African Company guards branded captives 'RAC'.",
+            "check": "Gold Coast / Cape Coast: Trade goods swapped for kidnapped African men, women, and children locked in barracoons.",
+            "mapLabel": "West Africa",
+            "labelPos": "top"
+          },
+          {
+            "id": "caribbean",
+            "num": 3,
+            "x": 115,
+            "y": 197,
+            "label": "Jamaica & Barbados",
+            "group": "flashpoint",
+            "stageRef": "[2.3, 2.5]",
+            "hint": "Check [2.3, 2.5]: Sugar islands where Middle Passage survivors were sold—and near where Zong occurred in 1781.",
+            "check": "Jamaica & Barbados: ~1 in 6 captives died crossing the Middle Passage; Zong threw 133 overboard near Jamaica in 1781.",
+            "mapLabel": "Jamaica & Barbados",
+            "labelPos": "bottom"
+          },
+          {
+            "id": "north_america",
+            "num": 4,
+            "x": 108,
+            "y": 102,
+            "label": "Virginia, Charleston & Boston",
+            "group": "secondary",
+            "stageRef": "[2.1]",
+            "hint": "Check [2.1]: Colonial ports exporting tobacco, rice, and cotton back to Britain.",
+            "check": "Virginia & Boston: Plantation tobacco, cotton, and sugar sailed east on Leg 3 back to British ports.",
+            "mapLabel": "North America",
+            "labelPos": "top"
+          }
+        ],
+        "routes": [
+          {
+            "id": "leg_1",
+            "d": "M 363 41 C 330 105, 326 190, 361 238",
+            "label": "Leg 1: Outward (Britain → West Africa)",
+            "style": "solid",
+            "color": "#1e3a8a",
+            "stageRef": "[2.1]",
+            "hint": "Check [2.1]: What manufactured goods left Liverpool and Bristol?",
+            "check": "Leg 1 carried British guns, iron bars, brass pans, and cloth to West African forts."
+          },
+          {
+            "id": "leg_2",
+            "d": "M 351 244 C 285 256, 205 236, 148 208",
+            "label": "Leg 2: Middle Passage (Africa → Caribbean)",
+            "style": "dashed",
+            "color": "#dc2626",
+            "stageRef": "[2.3]",
+            "hint": "Check [2.3]: What horrific journey cost roughly 1 in 6 lives?",
+            "check": "Leg 2 (Middle Passage): Chained on 16-inch shelves for weeks; ~1 in 6 died of fever, dysentery, or murder."
+          },
+          {
+            "id": "leg_3",
+            "d": "M 122 103 C 185 52, 285 28, 355 31",
+            "label": "Leg 3: Homeward (Americas → Britain)",
+            "style": "solid",
+            "color": "#065f46",
+            "stageRef": "[2.1]",
+            "hint": "Check [2.1]: What slave-grown cargoes filled British merchant ships heading home?",
+            "check": "Leg 3 returned sugar, rum, tobacco, and cotton to enrich British merchants and ports."
+          }
+        ]
+      },
+      "cells": {
+        "box_0": {
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: Manufactured goods leaving Liverpool and Bristol for West Africa.",
+          "check": "Britain → West Africa: Ships carried British guns, iron bars, brass pans, and textiles."
+        },
+        "box_1": {
+          "stageRef": "[2.2–2.3]",
+          "hint": "Check [2.2–2.3]: The Middle Passage—who was forced aboard and what were the conditions?",
+          "check": "West Africa → Americas: Kidnapped Africans chained on 16-inch shelves; ~1 in 6 died at sea."
+        },
+        "box_2": {
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: Slave-grown plantation crops carried back to British ports.",
+          "check": "Americas → Britain: Returned with sugar, rum, tobacco, and cotton, funding British docks and banks."
+        }
+      },
+      "prompts": [
+        {
+          "id": "sourceTask",
+          "stageRef": "[2.5]",
+          "hint": "Check [2.5]: Look for words comparing drowned Africans to inanimate objects or animals.",
+          "check": "John Lee calls drowned people 'chattels or goods' and compares throwing them overboard to 'wood or horses', denying murder charges in an insurance court."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[2.1–2.5]",
+          "hint": "Connect Atlantic insurance (£30 per person) with the King’s Bench trial.",
+          "check": "Triangular trade profited at every leg while British courts treated enslaved humans as insured property ('chattels'), letting Gregson claim £30 per drowned person with zero murder trial."
+        }
+      ]
+    },
+    "lesson_3": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[3.5]",
+          "hint": "Check [3.5]: What does Ragatz claim colonial militias and the 1739 treaty achieved?",
+          "check": "Claims militias and harsh laws kept labourers 'tightly subordinated' and that the 1739 treaty stabilized slavery."
+        },
+        "r0_c2": {
+          "stageRef": "[3.3–3.5]",
+          "hint": "Check [3.3–3.5]: What does Beckles argue daily sabotage and Queen Nanny achieved?",
+          "check": "Argues enslaved Africans waged 'unrelenting war', humbling British regiments and forcing sovereign land treaties."
+        },
+        "r1_c1": {
+          "stageRef": "[3.5]",
+          "hint": "Look at words like 'overwhelming force', 'subordinated', and 'auxiliaries'.",
+          "check": "'Overwhelming force' and 'tightly subordinated' portray planters in control and Maroons as mere colonial helpers."
+        },
+        "r1_c2": {
+          "stageRef": "[3.4]",
+          "hint": "Look at words like 'unrelenting war', 'humbled', and 'sovereign'.",
+          "check": "'Unrelenting war', 'brilliant guerrilla warfare', and 'humbled seasoned British regiments' centre African agency."
+        },
+        "r2_c1": {
+          "stageRef": "[3.3–3.4]",
+          "hint": "Check [3.3–3.4]: What daily sabotage, cultural survival, and Blue Mountain victories does Ragatz omit?",
+          "check": "Omits tool-breaking, slow-downs, Anansi stories, and Queen Nanny’s abeng-horn ambushes that forced Governor Trelawny to sue for peace."
+        },
+        "r2_c2": {
+          "stageRef": "[3.2, 3.5]",
+          "hint": "Check [3.2, 3.5]: What painful 1739 treaty clause and ongoing estate mortality does Beckles gloss over?",
+          "check": "Passes lightly over the 1739 treaty clause forcing Maroons to return future runaways and the 18-hour cane deaths continuing on estates."
+        }
+      },
+      "prompts": [
+        {
+          "id": "factor",
+          "stageRef": "[3.3–3.5]",
+          "hint": "Balance sovereign recognition (1,500 acres, 1739) against the painful runaway-return clause.",
+          "check": "Winning sovereign freedom and 1,500 acres in 1739 proves genuine success, though tempered by the tragic clause requiring return of future escapees."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[3.1–3.5]",
+          "hint": "Combine Queen Nanny’s real military victories ([3.4]) with the compromises of 1739 ([3.5]).",
+          "check": "Beckles (2004) is far more convincing on daily resistance and Queen Nanny’s victories, while Ragatz rightly spots the 1739 runaway clause—meaning a balanced view needs both."
+        }
+      ]
+    },
+    "lesson_4": {
+      "archetype": "dual_track_living_graph",
+      "points": [
+        {
+          "stageIndex": 0,
+          "stageRef": "[4.1]",
+          "score": 5,
+          "score2": 3,
+          "label": "1763 Proclamation",
+          "hint": "Check [4.1]: Britain banned western settlement and quartered 10,000 redcoats; colonists grumbled.",
+          "check": "Control ~5 (Proclamation Line & 10,000 troops); Defiance ~3 (land-hungry anger, no mass revolt yet)."
+        },
+        {
+          "stageIndex": 1,
+          "stageRef": "[4.2]",
+          "score": 4,
+          "score2": 6,
+          "label": "1765–66 Stamp Act",
+          "hint": "Check [4.2]: Colonists burned stamps and staged boycotts; MPs backed down and repealed the tax in 1766.",
+          "check": "Control drops to ~4 (repeal in 1766); Defiance rises to ~6 (Sons of Liberty & unified boycotts)."
+        },
+        {
+          "stageIndex": 2,
+          "stageRef": "[4.3]",
+          "score": 7,
+          "score2": 7,
+          "label": "Mar 1770 Massacre",
+          "hint": "Check [4.3]: Redcoats killed 5 in Boston and Revere’s print turned them into martyrs.",
+          "check": "Control ~7 (armed troops on streets); Defiance ~7 (Revere’s engraving inflamed anti-British fury)."
+        },
+        {
+          "stageIndex": 3,
+          "stageRef": "[4.4–4.5]",
+          "score": 6,
+          "score2": 9,
+          "label": "Dec 1773 Tea Party",
+          "hint": "Check [4.4–4.5]: Colonists refused cheaper tea and dumped 342 chests worth £10,000 into Boston Harbour.",
+          "check": "Control ~6 (Tea Act tax trap); Defiance surges to ~9 (342 chests destroyed, no compromise left).",
+          "isTurningPoint": true
+        },
+        {
+          "stageIndex": 4,
+          "stageRef": "[4.5]",
+          "score": 10,
+          "score2": 10,
+          "label": "1774 Coercive Acts",
+          "hint": "Check [4.5]: Britain closed Boston’s port and shut down elected government; the other 12 colonies united behind Boston.",
+          "check": "Control 10 (port closed, self-rule crushed); Defiance 10 (united colonial resistance on the brink of war)."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "contrast_0",
+          "stageRef": "[4.2–4.5]",
+          "hint": "Contrast 1766 (MPs repealed Stamp Act) with Dec 1773 (destroying £10,000 of Company property).",
+          "check": "The December 1773 Boston Tea Party (and 1774 Coercive Acts) was the Point of No Return: unlike 1766, King George III refused compromise and shut down Massachusetts."
+        },
+        {
+          "id": "contrast_1",
+          "stageRef": "[4.2, 4.5]",
+          "hint": "Compare 1766 Stamp Act repeal with the 1774 port closure.",
+          "check": "In 1766 Parliament compromised to save British factory trade; in 1774 Parliament punished an entire city and abolished elected assembly."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[4.5]",
+          "hint": "Why did Virginia and other colonies fear Boston’s punishment?",
+          "check": "Shutting down Massachusetts’s elected assembly proved any colony’s rights could be next—uniting all thirteen colonies behind Boston."
+        }
+      ]
+    },
+    "lesson_5": {
+      "archetype": "paradox_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[5.2]",
+          "hint": "Check [5.2]: What famous phrase did Thomas Jefferson write in July 1776?",
+          "check": "Declared 'all men are created equal' with inalienable rights to life, liberty, and self-rule."
+        },
+        "r0_c2": {
+          "stageRef": "[5.2]",
+          "hint": "Check [5.2]: How many of the 56 signers owned enslaved people, and how many remained enslaved?",
+          "check": "41 of 56 signers (including Jefferson) owned enslaved people; 500,000 Black Americans stayed trapped in chattel slavery."
+        },
+        "r1_c1": {
+          "stageRef": "[5.1, 5.5]",
+          "hint": "Check [5.1, 5.5]: What did Lord Dunmore (1775) and British New York commanders promise?",
+          "check": "Promised freedom and land grants to enslaved people who fled Patriot masters to serve Britain."
+        },
+        "r1_c2": {
+          "stageRef": "[5.5]",
+          "hint": "Check [5.5]: What did the 1783 Book of Negroes record, and what happened in cold Nova Scotia?",
+          "check": "3,000 free Black Loyalists sailed out (Book of Negroes); broken land promises in Nova Scotia led 1,196 with Thomas Peters to found Freetown."
+        }
+      },
+      "prompts": [
+        {
+          "id": "debate_0",
+          "stageRef": "[5.3–5.4]",
+          "hint": "Check [5.3–5.4]: How did Admiral de Grasse’s 24 warships trap Cornwallis in Oct 1781?",
+          "check": "France entered after Saratoga (1777), forcing Britain to divert ships to the Caribbean before de Grasse’s 24 warships trapped Cornwallis at Yorktown."
+        },
+        {
+          "id": "debate_1",
+          "stageRef": "[5.1–5.3]",
+          "hint": "Check [5.1–5.3]: What happened at Saratoga in Oct 1777 before France joined?",
+          "check": "Patriot armies survived 1775–77 setbacks and trapped a British army at Saratoga (Oct 1777)—proving rebels could win so France risked joining."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[5.2, 5.5]",
+          "hint": "Pair white independence in 1776 with 3,000 enslaved people fleeing to the British monarch for freedom in 1783.",
+          "check": "Revolutionaries claimed universal 'liberty' while keeping 500,000 enslaved—forcing 3,000 Black Loyalists like Boston King to seek freedom under the British Crown."
+        }
+      ]
+    },
+    "lesson_6": {
+      "archetype": "three_arena_interaction_map",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[6.3–6.4]",
+          "hint": "Check [6.3–6.4]: How many British troops died trying to retake Saint-Domingue, and what did Dessalines declare in 1804?",
+          "check": "Toussaint Louverture’s army and yellow fever defeated Pitt’s 1793 invasion (40,000 British lost); Dessalines defeated Napoleon and declared Haiti independent (1804)."
+        },
+        {
+          "index": 1,
+          "stageRef": "[6.1–6.2]",
+          "hint": "Check [6.1–6.2]: Recall Thomas Clarkson’s chest, Olaudah Equiano (1789), 300,000 households, and 519 petitions.",
+          "check": "Clarkson’s evidence, Equiano’s 1789 narrative, women’s 300,000-home sugar boycott, and 519 petitions transformed British public opinion."
+        },
+        {
+          "index": 2,
+          "stageRef": "[6.5]",
+          "hint": "Check [6.5]: How did James Stephen’s 1806 wartime law bypass the West India Lobby’s 11 earlier blocks?",
+          "check": "After 11 Wilberforce defeats, James Stephen’s 1806 wartime Foreign Slave Trade Act weakened planter opposition—passing full abolition on 25 March 1807."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 2,
+          "label": "Haiti’s independence (1804) shattered planter claims that slavery was permanent and sparked wartime bans."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Clarkson, Equiano, and 519 petitions kept abolition alive in Westminster until the 1806–07 political opening."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "row_0",
+          "stageRef": "[6.3–6.4]",
+          "hint": "Check [6.3–6.4]: Recall 40,000 British losses and Haiti’s birth on 1 January 1804.",
+          "check": "Louverture and Dessalines bled British (40,000 lost) and French armies, proving enslaved armies could win freedom—terrifying planters."
+        },
+        {
+          "id": "row_1",
+          "stageRef": "[6.1–6.2]",
+          "hint": "Check [6.1–6.2]: List Equiano, women’s sugar boycott, and Clarkson’s evidence chest.",
+          "check": "Equiano’s firsthand testimony, Clarkson’s dockside shackles and Brookes posters, and 300,000 boycotting homes turned slavery into a moral outrage."
+        },
+        {
+          "id": "row_2",
+          "stageRef": "[6.5]",
+          "hint": "Check [6.5]: How did war against Napoleon turn slave-supplying into aiding the enemy?",
+          "check": "After 11 rejections in the 1790s, James Stephen framed supplying foreign/enemy colonies as treason in 1806, clearing the way for 25 March 1807."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[6.4–6.5]",
+          "hint": "Contrast 1790s anti-Jacobin panic against 1806–07 wartime strategy and Haiti’s victory.",
+          "check": "In the 1790s MPs feared French-style revolution; by 1807 Haitian victory, persistent public outrage, and wartime strategy broke the West India Lobby."
+        }
+      ]
+    },
+    "lesson_7": {
+      "archetype": "myth_reality_sort",
+      "myths": [
+        {
+          "index": 0,
+          "verdict": "Myth",
+          "stageRef": "[7.1]",
+          "hint": "Check [7.1]: How many people stayed enslaved on British Caribbean plantations after 1807?",
+          "check": "700,000 people remained enslaved across Jamaica, Barbados, and Guiana after 1807—and 10,000 Demerara protestors were shot down in 1823."
+        },
+        {
+          "index": 1,
+          "verdict": "Myth",
+          "stageRef": "[7.4–7.5]",
+          "hint": "Check [7.4–7.5]: What forced system kept adults working 40+ unpaid hours weekly from 1834 to 1838?",
+          "check": "Under 'Apprenticeship' (1834–38), adults worked 40+ unpaid hours weekly and faced prison treadmills until 1 August 1838."
+        },
+        {
+          "index": 2,
+          "verdict": "Myth",
+          "stageRef": "[7.4]",
+          "hint": "Check [7.4]: Who got the £20 million compensation—and how much did formerly enslaved families receive?",
+          "check": "Britain borrowed £20m (40% of its yearly budget) to pay 46,000 slaveholders (e.g. John Gladstone £106,769); freed families received £0."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "below",
+          "stageRef": "[7.1–7.3, 7.5]",
+          "hint": "List Demerara (1823), Sam Sharpe’s 1831 Baptist War, James Williams, and 1.8m British petitions.",
+          "check": "Demerara strike (1823), Sam Sharpe’s 60,000-strong Christmas strike (1831), Elizabeth Heyrick & 1.3m signatures (1833), plus James Williams’s exposé ending Apprenticeship (1838)."
+        },
+        {
+          "id": "above",
+          "stageRef": "[7.3–7.4]",
+          "hint": "List the 1832 Reform Act, Buxton’s August 1833 Act, and the £20m compensation loan.",
+          "check": "1832 Reform Act cut 56 sugar-baron seats; Thomas Fowell Buxton passed the Aug 1833 Act with a £20m planter bailout and 4-year Apprenticeship delay."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[7.2–7.5]",
+          "hint": "Match your chosen verb ('forced' or 'accelerated' for resistance; 'delayed' for Apprenticeship) with 1831 and 1834–38 proof.",
+          "check": "Sam Sharpe’s 1831 Baptist War (60,000 strikers) forced/accelerated Westminster action in 1833, while Parliament’s Apprenticeship and £20m payout protected planters until 1838."
+        }
+      ]
+    }
+  }
+}

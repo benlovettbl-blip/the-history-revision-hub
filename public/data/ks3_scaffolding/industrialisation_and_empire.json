@@ -1,0 +1,333 @@
+{
+  "unitId": "industrialisation_and_empire",
+  "version": 1,
+  "lessons": {
+    "lesson_1": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1]",
+          "hint": "Check [1.1]: Why did England face oak shortages and why did coal-smelted pig iron snap?",
+          "check": "Charcoal ironworks stripped oak needed for Royal Navy ships; coal sulphur made pig iron brittle, forcing 50,000 tons of Swedish imports yearly."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.2]",
+          "hint": "Check [1.2]: How did Watt’s 1769 separate condenser and 1781 rotary shaft free factories from rivers?",
+          "check": "Watt’s separate condenser cut fuel waste and his 1781 rotary motion let steam engines power mills and ironworks anywhere coal could go."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.3–1.4]",
+          "hint": "Check [1.3–1.4]: How did Cort’s Funtley puddling furnace and grooved rollers fix coal-iron brittleness?",
+          "check": "Cort’s arched brick furnace bounced coal heat without smoke poisoning the iron, while 1783 grooved rollers squeezed out slag 15× faster than hammers."
+        },
+        {
+          "index": 3,
+          "stageRef": "[1.5]",
+          "hint": "Check [1.5]: What happened when Portsmouth master smiths tested Funtley bars in 1787?",
+          "check": "Portsmouth Dockyard smiths twisted and hammered Cort’s bars in 1787, proving British wrought iron tougher than Swedish imports for Navy anchors."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Oak depletion and coal dependency drove demand for Watt’s fuel-saving rotary steam engines."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Rotary steam power drove air bellows and grooved rollers, letting Cort’s Funtley ironworks scale up rapidly."
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "Uniform rolled wrought-iron bars rolled straight into Portsmouth Dockyard to pass the 1787 Admiralty trials."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.1, 1.3]",
+          "hint": "Remember what happened when coal smoke touched molten pig iron ([1.1]).",
+          "check": "Without Cort solving brittle pig iron, steam-powered factories and Navy shipyards would still have lacked strong British wrought iron and depended on Swedish imports."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[1.2–1.5]",
+          "hint": "Compare Watt’s energy breakthrough ([1.2]) with Cort’s metallurgy breakthrough ([1.3–1.4]).",
+          "check": "Cort’s puddling and rollers directly ended brittle iron and armed the Navy, yet Watt’s rotary steam powered the bellows and rolling mills—both interlocked."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: Notice the low brick bridge wall separating the coal grate from the molten iron puddle.",
+          "check": "The arched brick roof reflected pure heat downward while the bridge wall stopped sulphurous coal ash and smoke from contaminating the molten metal."
+        }
+      ]
+    },
+    "lesson_2": {
+      "archetype": "regime_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: Who controlled hours and breaks in cottage handloom weaving?",
+          "check": "Families worked in cottages and controlled their own hours, pace, and breaks."
+        },
+        "r0_c2": {
+          "stageRef": "[2.2–2.4]",
+          "hint": "Check [2.2, 2.4]: When did mill bells ring, and how long did children like Matthew Crabtree work?",
+          "check": "5 am mill bells, 14–16 hour locked shifts in 80°F heat, zero control over pace."
+        },
+        "r0_c3": {
+          "stageRef": "[2.5]",
+          "hint": "Check [2.5]: What age ban and hour limit did the 1833 Factory Act set?",
+          "check": "Banned under-9s; capped 9–13s at 8 hours plus 2 hrs schooling, yet 14–18s worked 12 hrs and only 4 inspectors covered 4,000 mills."
+        },
+        "r1_c1": {
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: Did cottage weavers face factory fines or dangerous steam gearing?",
+          "check": "No steam gearing or fines, though cheap mill cloth ruined cottage pay and forced migration."
+        },
+        "r1_c2": {
+          "stageRef": "[2.2–2.4]",
+          "hint": "Check [2.2–2.4]: Recall cotton dust, scavenging under moving mules, fines, and leather straps.",
+          "check": "Byssinosis dust disease, fines for talking/lateness, children crushed/scalped under moving mules, beaten with straps."
+        },
+        "r1_c3": {
+          "stageRef": "[2.5]",
+          "hint": "Check [2.5]: Could four national inspectors stop dangerous machinery or adult lung disease?",
+          "check": "Improved child hours where enforced, yet unguarded machines, dust, and faked age certificates kept risks high."
+        },
+        "r2_c1": {
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: Who set the rhythm of cottage work?",
+          "check": "Independent parents set household pace until steam competition crushed handloom prices."
+        },
+        "r2_c2": {
+          "stageRef": "[2.2–2.3]",
+          "hint": "Check [2.2–2.3]: Who ruled inside northern mills and owned unpaid orphan contracts?",
+          "check": "Mill owners and overlookers held total power over workers and unprotected parish apprentices."
+        },
+        "r2_c3": {
+          "stageRef": "[2.5]",
+          "hint": "Check [2.5]: Who gained legal inspection power for the first time in 1833?",
+          "check": "Parliament and 4 full-time inspectors gained legal power to enter mills, though owners still resisted enforcement."
+        }
+      },
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[2.2, 2.5]",
+          "hint": "Quote Elizabeth Bentley’s morning fear ('apprehension', 'run, and cry') and compare 4 inspectors with 4,000 mills.",
+          "check": "'Apprehension of that was so great' and 'used to run, and cry all the way' show clock terror; four inspectors across 4,000 mills could rarely check remote mills or stop false age claims."
+        }
+      ]
+    },
+    "lesson_3": {
+      "archetype": "living_graph",
+      "points": [
+        {
+          "stageIndex": 0,
+          "stageRef": "[3.1]",
+          "score": 5,
+          "label": "1800s Back-to-Back",
+          "hint": "Check [3.1]: Windowless brick rows and damp cellars crowded workers near factory gates.",
+          "check": "Score ~5: Cramped windowless back-to-backs and damp cellars bred constant illness."
+        },
+        {
+          "stageIndex": 1,
+          "stageRef": "[3.2]",
+          "score": 7,
+          "label": "1820s Shared Privies",
+          "hint": "Check [3.2]: Dozens shared one unlined privy while rain washed nightsoil into groundwater pumps.",
+          "check": "Score ~7: Overflowing dunghills seeped directly into street drinking wells."
+        },
+        {
+          "stageIndex": 2,
+          "stageRef": "[3.3]",
+          "score": 9,
+          "label": "1831 Cholera Arrives",
+          "hint": "Check [3.3]: Cholera reached Sunderland in 1831, killing healthy adults within twelve hours.",
+          "check": "Score ~9: Fast fatal outbreaks crossed into rich districts, terrifying ratepayers."
+        },
+        {
+          "stageIndex": 3,
+          "stageRef": "[3.4]",
+          "score": 8,
+          "label": "1842 Chadwick Report",
+          "hint": "Check [3.4]: Chadwick proved Manchester working-class life expectancy averaged just 19 years.",
+          "check": "Score ~8: Hard evidence proved filth caused poverty and disease, though action stalled."
+        },
+        {
+          "stageIndex": 4,
+          "stageRef": "[3.5]",
+          "score": 10,
+          "label": "1858–65 Great Stink",
+          "hint": "Check [3.5]: July 1858 heatwave drove MPs from Westminster and forced £3m for Bazalgette’s 82-mile sewers.",
+          "check": "Score 10 (Turning Point): Great Stink finally broke laissez-faire; MPs voted £3m in 18 days for Bazalgette’s sewers.",
+          "isTurningPoint": true
+        }
+      ],
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[3.2]",
+          "hint": "Trace the path from unlined privy pits → uncollected nightsoil → rain → shallow pump wells.",
+          "check": "Dozens shared one unlined privy and landlords skipped waste carting, so rain washed raw human sewage through loose soil straight into drinking wells."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[3.4–3.5]",
+          "hint": "Contrast working-class St Giles in 1849 with Westminster Palace in July 1858.",
+          "check": "Rich leaders ignored poor St Giles residents in 1849, whereas the July 1858 Great Stink choked MPs inside Westminster itself, triggering £3m in 18 days."
+        }
+      ]
+    },
+    "lesson_4": {
+      "archetype": "d3_geo_significance_matrix",
+      "map": {
+        "viewBox": "0 0 560 420",
+        "pins": [
+          {
+            "id": "manchester",
+            "num": 1,
+            "x": 264,
+            "y": 240,
+            "label": "Manchester — Peterloo (1819)",
+            "group": "flashpoint",
+            "stageRef": "[4.2]",
+            "hint": "Check [4.2]: Northwest textile city where 60,000 peaceful marchers were charged in Aug 1819.",
+            "check": "Manchester (St Peter’s Field, Aug 1819): Yeomanry cavalry charged 60,000 peaceful protesters, killing 18 and injuring 600+.",
+            "mapLabel": "Manchester",
+            "labelPos": "left"
+          },
+          {
+            "id": "nottingham",
+            "num": 2,
+            "x": 296,
+            "y": 250,
+            "label": "Nottingham & Yorkshire — Luddites (1811–16)",
+            "group": "primary",
+            "stageRef": "[4.1]",
+            "hint": "Check [4.1]: Midlands and northern weaving towns where Ned Ludd raids smashed wage-cutting looms.",
+            "check": "Nottingham & Yorkshire (1811–16): Masked Luddites smashed looms of pay-cutting bosses until 12,000 troops and the 1812 Frame-Breaking Act crushed them.",
+            "mapLabel": "Nottingham & Yorkshire",
+            "labelPos": "right"
+          },
+          {
+            "id": "winchester",
+            "num": 3,
+            "x": 295,
+            "y": 355,
+            "label": "Hampshire & Winchester (1830 Swing)",
+            "group": "flashpoint",
+            "stageRef": "[4.3–4.4]",
+            "hint": "Check [4.3–4.4]: Southern county hit by Captain Swing machine-breaking and 300 Special Assize trials.",
+            "check": "Winchester, Hampshire (Dec 1830): Special Assize tried 300 farmworkers; 19-year-old Henry Cook was hanged and 400+ transported.",
+            "mapLabel": "Hampshire",
+            "labelPos": "top"
+          },
+          {
+            "id": "tolpuddle",
+            "num": 4,
+            "x": 258,
+            "y": 373,
+            "label": "Tolpuddle, Dorset (1834)",
+            "group": "secondary",
+            "stageRef": "[4.5]",
+            "hint": "Check [4.5]: Dorset village where George Loveless and 5 farmworkers formed a peaceful friendly society.",
+            "check": "Tolpuddle (Feb 1834): Six farmworkers convicted under a 1797 secret oaths law and sentenced to 7 years’ transportation.",
+            "mapLabel": "Tolpuddle",
+            "labelPos": "left"
+          },
+          {
+            "id": "portsmouth",
+            "num": 5,
+            "x": 305,
+            "y": 370,
+            "label": "Portsmouth Quays (Convict Hulks)",
+            "group": "secondary",
+            "stageRef": "[4.4–4.5]",
+            "hint": "Check [4.4–4.5]: Southern naval port where Swing & Tolpuddle convicts were held on hulks before Australia.",
+            "check": "Portsmouth Harbour: Convict hulks held Hampshire Swing prisoners and Loveless’s companions before sailing to Australia.",
+            "mapLabel": "Portsmouth",
+            "labelPos": "bottom-right"
+          },
+          {
+            "id": "london",
+            "num": 6,
+            "x": 342,
+            "y": 336,
+            "label": "London (1834 Union March)",
+            "group": "primary",
+            "stageRef": "[4.5]",
+            "hint": "Check [4.5]: Capital where 100,000 unionists marched and delivered 800,000 signatures.",
+            "check": "London (1834–36): 100,000-strong march and 800,000-signature petition won full royal pardons for the Tolpuddle Martyrs in 1836.",
+            "mapLabel": "London",
+            "labelPos": "right"
+          }
+        ]
+      },
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[4.3, 4.5]",
+          "hint": "Pick two phrases from Loveless’s speech denying harm to property and explaining union purpose.",
+          "check": "'We have injured no man’s... property' and 'violated no just law'—unlike Captain Swing arsonists smashing threshing machines and burning hayricks, Tolpuddle used peaceful unionism."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[4.4–4.5]",
+          "hint": "Contrast Winchester’s 1830 terror (Cook hanged, 400+ transported) with London’s 100,000-strong 1834–36 campaign.",
+          "check": "At Winchester (1830), courts hanged Henry Cook and transported hundreds to crush rural revolt; by 1836, 100,000 London marchers and 800,000 signatures forced royal pardons for Tolpuddle."
+        }
+      ]
+    },
+    "lesson_5": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[5.2]",
+          "hint": "Check [5.2]: Recall Bristol’s burning of Queen Square and Francis Place’s 'Stop the Duke, go for gold' bank run.",
+          "check": "Bristol riots burned Queen Square and Francis Place’s May 1832 gold run panicked banks—forcing Tory Lords to retreat."
+        },
+        "r0_c2": {
+          "stageRef": "[5.2–5.3]",
+          "hint": "Check [5.2–5.3]: Why did Whig ministers and King William IV back reform rather than risk full revolution?",
+          "check": "King William IV threatened to create Whig peers so elites could pass controlled reform and prevent a French-style revolution."
+        },
+        "r1_c1": {
+          "stageRef": "[5.3]",
+          "hint": "Check [5.3]: Which booming industrial towns finally gained MPs—and how did excluded workers react?",
+          "check": "Closed 56 rotten boroughs (Old Sarum) and gave MPs to Manchester, Birmingham & Leeds, yet workers shouted 'Great Betrayal'."
+        },
+        "r1_c2": {
+          "stageRef": "[5.3]",
+          "hint": "Check [5.3]: What £10 property wall kept manual workers from voting in 1832?",
+          "check": "Whigs kept a strict £10 householder rule, letting middle-class factory owners vote while locking out manual labourers."
+        },
+        "r2_c1": {
+          "stageRef": "[5.4–5.5]",
+          "hint": "Check [5.4–5.5]: How did Chartists’ 3 giant petitions (1839, 1842, 1848) inspire later secret ballots?",
+          "check": "Chartism’s Six Points (1838) and three mass petitions normalised working-class political organisation until 5 of 6 points became law."
+        },
+        "r2_c2": {
+          "stageRef": "[5.5]",
+          "hint": "Check [5.5]: Who actually passed the 1872 Ballot Act—and why did Gladstone wait 40 years after 1832?",
+          "check": "MPs rejected Chartist petitions three times; elites only granted the Secret Ballot under Gladstone’s 1872 Act once urban men won votes in 1867."
+        }
+      },
+      "prompts": [
+        {
+          "id": "bottomSource",
+          "stageRef": "[5.5]",
+          "hint": "Think about who stood watching open hustings before 1872 ([5.5]).",
+          "check": "Before 1872, landlords with rent books and bosses watched men shout votes aloud; Pontefract’s wax-sealed booth ended eviction, sacking, and bribery."
+        }
+      ]
+    }
+  }
+}

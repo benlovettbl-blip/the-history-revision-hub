@@ -1,0 +1,299 @@
+{
+  "unitId": "water_and_sanitation",
+  "version": 1,
+  "lessons": {
+    "lesson_1": {
+      "archetype": "chronological_causal_web",
+      "stageTitle": "Step 1 • Roman Water Causation Scaffolder (AD 43–410)",
+      "milestones": [
+        {
+          "index": 0,
+          "label": "1. AD 43: Packed Walled Cities",
+          "stageRef": "[1.1]",
+          "hint": "Check [1.1]: why did walled towns like Londinium and Eboracum create worse health risks than Celtic villages?",
+          "check": "Claudius's conquest packed thousands into crowded walled towns without drains, turning open village cesspits into lethal epidemic risks.",
+          "linksNext": "Dirty local town rivers forced Roman army engineers to search distant hillsides for fresh springs."
+        },
+        {
+          "index": 1,
+          "label": "2. Gravity Aqueducts & Castella",
+          "stageRef": "[1.2]",
+          "hint": "Check [1.2]: how did stone slopes, castella tanks, and clay/lead pipes supply fountains and villas?",
+          "check": "Stone aqueducts carried pure spring water gently downhill into high castella settling tanks, feeding street fountains, baths, and villas via clay and lead pipes.",
+          "linksNext": "Reliable pressurised flow made large public bathhouses possible across major towns."
+        },
+        {
+          "index": 2,
+          "label": "3. Heated Thermae & Romanitas",
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3, 1.5]: copper entry coin, olive oil + bronze strigil, hypocaust furnaces, and Romanitas pride.",
+          "check": "For a tiny coin, rich and poor scraped sweat with bronze strigils inside hypocaust-heated rooms before plunging into the icy frigidarium—built to showcase proud Romanitas.",
+          "linksNext": "Yet without germ science, bathing habits and metal pipes hid invisible dangers."
+        },
+        {
+          "index": 3,
+          "label": "4. Lead Pipes & AD 410 Loss",
+          "stageRef": "[1.4–1.5]",
+          "hint": "Check [1.4–1.5]: tersorium sponge sticks, rarely drained warm pools, plumbism, and why systems crumbled after AD 410.",
+          "check": "Shared tersorium sponges and stagnant pools spread whipworm and dysentery while lead pipes caused plumbism; when legions left in AD 410, taxes and engineers vanished and aqueducts decayed."
+        }
+      ],
+      "counterfactual": {
+        "hint": "Link shared tersorium toilet sponges and unchlorinated stagnant pools in [1.4] to [1.5] Romanitas pride.",
+        "check": "Shared latrine sponges and stagnant warm bathpools actually spread stomach germs, proving grand marble baths prioritised social display and Romanitas prestige over fighting invisible microbes."
+      },
+      "verdict": {
+        "hint": "Balance genuine clean spring access ([1.2–1.3]) against hidden germ/lead hazards and collapse in AD 410 ([1.4–1.5]).",
+        "check": "Roman aqueducts delivered clean spring drinking fountains, yet bathhouses spread waterborne worms and collapsed once imperial taxes ended—showing Romanitas power mattered as much as citizen health."
+      },
+      "bottomSource": {
+        "hint": "Look at the hypocaust floor, copper boilers, and warm stagnant plunge pools shown in Source C alongside [1.3–1.4].",
+        "check": "The underground furnace heated water for luxurious social bathing, yet rarely drained warm pools and shared toilet areas silently bred whipworm and dysentery."
+      }
+    },
+    "lesson_2": {
+      "archetype": "historian_extract_audit",
+      "stageTitle": "Step 1 • Medieval Towns Scaffolder",
+      "columns": [
+        {
+          "key": "s1",
+          "label": "Traditional View"
+        },
+        {
+          "key": "s2",
+          "label": "Modern View"
+        }
+      ],
+      "rows": [
+        {
+          "rowIndex": 0,
+          "label": "Town Streets",
+          "cells": {
+            "s1": {
+              "hint": "Check [2.1]: narrow lanes without sewers, butchers' offal, tanners' urine vats, and river dyers.",
+              "check": "No underground sewers; butchers dumped offal in gutters, tanners used urine vats, and dyers fouled downstream drinking water [2.1]."
+            },
+            "s2": {
+              "hint": "Check [2.2]: gong farmers, street rakers, and Court Leet magistrates fining polluters.",
+              "check": "Families hired night-time gong farmers, bailiffs paid street rakers in London, York, and Coventry, and Court Leet courts fined filthy householders [2.2]."
+            }
+          }
+        },
+        {
+          "rowIndex": 1,
+          "label": "Abbey Wealth",
+          "cells": {
+            "s1": {
+              "hint": "Did ordinary market boroughs have monastery-grade stone drains and five settling tanks?",
+              "check": "Townspeople lacked abbeys' wealth and engineering; filthy lanes contrasted sharply with wealthy religious houses [2.1, 2.3]."
+            },
+            "s2": {
+              "hint": "Check [2.3]: Christ Church Priory (Canterbury) spring pipes, five settling tanks, and river-flushed toilets.",
+              "check": "Christ Church Priory piped hillside spring water through five grit-settling tanks and flushed stone toilets with diverted streams—showing skilled medieval engineering existed [2.3]."
+            }
+          }
+        },
+        {
+          "rowIndex": 2,
+          "label": "1348 & 1388",
+          "cells": {
+            "s1": {
+              "hint": "Check [2.4]: blaming angry stars, God's anger, and miasma while street bonfires failed to stop rat fleas.",
+              "check": "Doctors knew nothing of Yersinia pestis rat fleas, blaming miasma, stars, and God while bonfires failed to halt 1348 deaths [2.4]."
+            },
+            "s2": {
+              "hint": "Check [2.4–2.5]: 40-day ship quarantines, 1388 Statute of Cambridge £20 river fines, and Coventry dumps.",
+              "check": "Councils enforced 40-day quarantines and Parliament's 1388 Statute of Cambridge imposed £20 river-dumping fines; boroughs lacked steady taxes and pumps, not laws [2.4–2.5]."
+            }
+          }
+        }
+      ],
+      "factorBar": {
+        "hint": "Check [2.5] sentence 3 for why boroughs struggled despite genuine laws.",
+        "check": "'No steady taxes, pumps, or inspectors' matches [2.5]: small boroughs enforced laws where they could, yet lacked steady tax funding and mechanical pumps."
+      },
+      "bottomSource": {
+        "hint": "Look at Canterbury's five settling tanks and diverted stream in [2.3] vs borough tax limits in [2.5].",
+        "check": "Source C proves medieval engineers understood clean settling tanks and flushing water; poor market boroughs simply lacked a rich abbey's enclosed hillside and steady revenue."
+      }
+    },
+    "lesson_3": {
+      "archetype": "centrepiece_source_halo",
+      "stageTitle": "Step 1 • Harington 1596 Ajax Woodcut Scaffolder",
+      "hotspots": [
+        {
+          "index": 0,
+          "xPct": 64,
+          "yPct": 26,
+          "label": "Label A (Top Cistern)",
+          "stageRef": "[3.2–3.3]",
+          "hint": "Check [3.2]: why did Queen Elizabeth's Richmond Palace work here while Tudor alleys could not connect?",
+          "check": "Cistern A held stored gravity water to flush the bowl, yet 1596 towns lacked pressurised street water mains—later elm pipes (1613) only reached paying homes."
+        },
+        {
+          "index": 1,
+          "xPct": 69,
+          "yPct": 56,
+          "label": "Labels D & K (Seat & Brass Valve)",
+          "stageRef": "[3.2]",
+          "hint": "Look at how lever D and brass valve K released cistern water into the pan and sealed smells.",
+          "check": "Pulling valve K released water downward to wash waste from the seat pan before shutting to trap foul air—a royal novelty ordinary households skipped for 200 years."
+        },
+        {
+          "index": 2,
+          "xPct": 69,
+          "yPct": 80,
+          "label": "Labels m & N (Stone Pot & Cesspit)",
+          "stageRef": "[3.1, 3.4]",
+          "hint": "Trace where waste still ended up beneath the Ajax—and compare with Pepys's 1660 cellar.",
+          "check": "Without street sewers, waste still dropped into an underground vault/cesspit (N) that cracked, leaked into wells, and required midnight nightsoil men—just like Pepys's flooded cellar."
+        }
+      ],
+      "closingQuestion": {
+        "hint": "Combine population doubling past 500,000 ([3.1]), lack of street sewers ([3.2]), leaking cesspits ([3.4]), and 1665 animal culls ([3.5]).",
+        "check": "Harington's toilet lacked street sewers, Myddelton's New River skipped poor alleys, and leaking cesspits polluted wells—meanwhile 1665 officials blamed miasma and killed cats and dogs, letting plague rat fleas multiply."
+      }
+    },
+    "lesson_4": {
+      "archetype": "living_graph",
+      "stageTitle": "Step 1 • Crisis-to-Action Graph Scaffolder (1800–1865)",
+      "modelPoints": [
+        {
+          "index": 0,
+          "stage": "1800–40",
+          "stageRef": "[4.1]",
+          "suggestedScore": 3,
+          "hint": "Check [4.1]: 60 sharing one privy, Manchester life span 19, yet almost zero Parliament action.",
+          "check": "Suggested urgency 3/10: horrific back-to-back cellar slums cut Manchester life spans to 19, yet Westminster did almost nothing."
+        },
+        {
+          "index": 1,
+          "stage": "1831–32",
+          "stageRef": "[4.2]",
+          "suggestedScore": 5,
+          "hint": "Check [4.2]: 52,000 cholera deaths from Sunderland onward, yet tar barrels blamed miasma.",
+          "check": "Suggested urgency 5/10: panic over 52,000 'Blue Death' victims only led councils to burn useless pitch and tar barrels against foul smells."
+        },
+        {
+          "index": 2,
+          "stage": "1842–48",
+          "stageRef": "[4.3]",
+          "suggestedScore": 6,
+          "hint": "Check [4.3]: Chadwick's 1842 data won the 1848 Public Health Act, yet it was permissive/optional.",
+          "check": "Suggested urgency 6/10: Chadwick forced the 1848 Act onto paper, yet laissez-faire councils ignored optional rules to save ratepayers' money."
+        },
+        {
+          "index": 3,
+          "stage": "June 1858",
+          "stageRef": "[4.4]",
+          "suggestedScore": 10,
+          "hint": "Check [4.4]: 35°C heat baked raw Thames sewage outside Parliament—£3m voted in 18 days!",
+          "check": "Suggested urgency 10/10 (Turning Point): 200,000 water closets turned the 35°C Thames into The Great Stink; choking MPs voted £3m in 18 days."
+        },
+        {
+          "index": 4,
+          "stage": "1859–65",
+          "stageRef": "[4.5]",
+          "suggestedScore": 9,
+          "hint": "Check [4.5]: Joseph Bazalgette's 82 miles of Portland cement sewers + Abbey Mills & Crossness.",
+          "check": "Suggested urgency 9/10: sustained engineering action built 82 miles of sloped brick intercepting sewers lifting sewage cleanly out with the tide."
+        }
+      ],
+      "questions": [
+        {
+          "title": "Q1 • 1848 Ignored vs 1858 Action",
+          "hint": "Compare laissez-faire tax resistance in [4.3] against MPs' personal discomfort in [4.4].",
+          "check": "MPs left the 1848 Act optional because ratepayers feared taxes and cholera hit slums hardest; in June 1858, raw sewage stench invaded Parliament itself, forcing MPs to vote £3m in 18 days."
+        },
+        {
+          "title": "Q2 • Mayhew (1849) & King Cholera (1852)",
+          "hint": "Connect Mayhew's Bermondsey ditch bucket to [4.2, 4.4] water closets flushing into rivers.",
+          "check": "Mayhew proves starving families drank straight from open sewer ditches; burning tar ignored water, while 200,000 flushing closets pushed even more cholera-laden sewage into Thames drinking water."
+        }
+      ]
+    },
+    "lesson_5": {
+      "archetype": "d3_geo_significance_matrix",
+      "stageTitle": "Step 1 • Interactive 1854 Soho Street Grid",
+      "map": {
+        "viewBox": "620 155 385 330",
+        "pins": [
+          {
+            "id": "broad_st_pump",
+            "x": 815.6,
+            "y": 333.5,
+            "number": 1,
+            "label": "Broad Street Pump (500+ deaths)",
+            "stageRef": "[5.1–5.3]",
+            "hint": "Check [5.1–5.3]: what happened within 250 yards of this pump, and what occurred on 8 Sept 1854?",
+            "answer": "Over 500 Soho residents died in 10 days around this well; John Snow mapped the death cluster and had its handle removed on 8 Sept 1854.",
+            "mapLabel": "Broad Street Pump",
+            "labelPos": "top-left"
+          },
+          {
+            "id": "cesspool_40",
+            "x": 804.6,
+            "y": 345.6,
+            "number": 2,
+            "label": "40 Broad Street Cesspool (Baby Frances)",
+            "stageRef": "[5.3]",
+            "hint": "Check [5.3]: who traced Soho's Patient Zero here, and how far was the cracked cesspool from the pump?",
+            "answer": "Reverend Henry Whitehead traced the first case to baby Frances Lewis at No. 40; soiled nappy water seeped three feet through a cracked cesspool into the well.",
+            "mapLabel": "40 Broad Street",
+            "labelPos": "bottom"
+          },
+          {
+            "id": "lion_brewery",
+            "x": 849.9,
+            "y": 316,
+            "number": 3,
+            "label": "Lion Brewery (70 workers, 0 deaths)",
+            "stageRef": "[5.2]",
+            "hint": "Check [5.2]: why did all 70 Lion Brewery men escape Soho's cholera outbreak?",
+            "answer": "Every worker drank boiled/fermented free beer instead of Broad Street pump water—and all 70 survived untouched.",
+            "mapLabel": "Lion Brewery",
+            "labelPos": "right"
+          },
+          {
+            "id": "workhouse",
+            "x": 778,
+            "y": 258,
+            "number": 4,
+            "label": "Poland St Workhouse (Own Well)",
+            "stageRef": "[5.2]",
+            "hint": "Compare the Workhouse right next to Broad Street: why did so few inmates die?",
+            "answer": "The Workhouse drew from its own separate piped well rather than Broad Street's contaminated pump, proving air miasma was not the killer.",
+            "mapLabel": "Poland St Workhouse",
+            "labelPos": "top"
+          }
+        ],
+        "routes": [
+          {
+            "id": "seepage_link",
+            "label": "3ft underground seepage: No. 40 Cesspool → Broad St Pump",
+            "d": "M 804.6 345.6 L 815.6 333.5",
+            "dashed": false,
+            "color": "#dc2626"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "title": "Q1 • Snow & Whitehead Detective Chain (1854)",
+          "hint": "Combine Snow's stomach-vs-lung clue, the 70 safe brewery men ([5.2]), and Whitehead's No. 40 cesspool discovery ([5.3]).",
+          "check": "Brewery workers breathing identical Soho air stayed healthy by drinking beer instead of pump water, while Whitehead proved soiled water from No. 40 leaked 3ft straight into the Broad Street well."
+        },
+        {
+          "title": "Q2 • Lab Proof & 1867 Votes (1861–1875)",
+          "hint": "Link Pasteur (1861), working-class male voters (1867), Disraeli's compulsory 1875 Act, and Koch (1884) [5.4–5.5].",
+          "check": "Officials doubted Snow without seeing a microbe until Pasteur's 1861 swan-neck flasks; meanwhile, 1867 working-class votes pressed Disraeli to pass the compulsory 1875 Act (later sealed by Koch isolating cholera in 1884)."
+        },
+        {
+          "title": "Q3 • Spot Map Evidence (1854)",
+          "hint": "Look at how Snow's death bars cluster tightly around Broad Street in [5.2–5.3].",
+          "check": "Black death bars packed around Broad Street—yet skipped the nearby Brewery and Workhouse—pinpointing the exact water source whose handle removal on 8 Sept ended the outbreak."
+        }
+      ]
+    }
+  }
+}

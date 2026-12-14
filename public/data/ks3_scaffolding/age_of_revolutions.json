@@ -1,0 +1,418 @@
+{
+  "unitId": "age_of_revolutions",
+  "version": 1,
+  "lessons": {
+    "l1_fall_of_old_regime": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1–1.2]",
+          "hint": "Check [1.1–1.2]: How did the 2–1 Estates-General voting block Third Estate tax reform?",
+          "check": "Clergy (First) and nobles (Second) outvoted the Third Estate 2–1 to protect tax exemptions despite royal debt and four-fifths of wages going on bread."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.4]",
+          "hint": "Check [1.4]: What happened on 14 July 1789 in Paris and across the countryside?",
+          "check": "Paris crowds stormed the Bastille for gunpowder (14 July), while peasant revolts drove the 4 August Decrees abolishing feudal dues."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.5]",
+          "hint": "Check [1.5]: Who marched twelve miles on 5 October 1789, and where did they force Louis XVI?",
+          "check": "Nearly 7,000 Paris market women dragged cannons to Versailles and forced Louis XVI back to the Tuileries Palace in Paris."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "The 2–1 voting deadlock pushed deputies into the Tennis Court Oath (20 June) and triggered fears of royal troops, sparking the Bastille attack."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Even after July, high bread prices and royal resistance at Versailles led Paris women to bring the king directly under crowd watch."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.1–1.5]",
+          "hint": "Compare political anger over taxes ([1.1–1.2]) with daily bread shortages ([1.2, 1.5]).",
+          "check": "Yes point: Tax fairness might have calmed middle-class deputies in May. No point: Four-fifths of wages went on bread, so hunger would still have driven crowd pressure."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.1–1.4]",
+          "hint": "Look at the broken chain and weapons beside the plough in the 1789 cartoon.",
+          "check": "The cartoon warns clergy and nobles that the Third Estate has thrown off feudal chains and armed itself, ending passive obedience."
+        }
+      ]
+    },
+    "l2_liberty_equality_or_terror": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 74,
+          "yPct": 57,
+          "label": "Corday’s petition note",
+          "stageRef": "[2.4]",
+          "hint": "Read the date and name in Marat’s left hand—who used a false plea to reach his bath?",
+          "check": "Charlotte Corday wrote this petition claiming distress so she could enter on 13 July 1793 and stab Marat inside his medicinal bath."
+        },
+        {
+          "num": 2,
+          "xPct": 16,
+          "yPct": 49,
+          "label": "Peaceful face & hanging arm",
+          "stageRef": "[2.4]",
+          "hint": "Notice Marat’s clean skin, turban, and calm pose—how is David shaping memory?",
+          "check": "David hides Marat’s skin sores and paints him like a peaceful revolutionary saint and martyr rather than a fierce journalist."
+        },
+        {
+          "num": 3,
+          "xPct": 68,
+          "yPct": 78,
+          "label": "Wooden crate & assignat note",
+          "stageRef": "[2.4]",
+          "hint": "Look at the plain crate inscribed 'À MARAT, DAVID' and the small money note on top.",
+          "check": "The rough crate desk and small charity bill portray Marat as selfless, poor, and devoted to ordinary citizens."
+        },
+        {
+          "num": 4,
+          "xPct": 22,
+          "yPct": 95,
+          "label": "Bloodstained knife & quill",
+          "stageRef": "[2.4]",
+          "hint": "Compare the dropped kitchen knife on the floor with the quill still in Marat’s right hand.",
+          "check": "David contrasts Corday’s murder weapon on the floor with Marat’s pen, turning his writing into martyrdom."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "voice_0",
+          "stageRef": "[2.4]",
+          "hint": "Compare the two mounts in Olympe de Gouges’s 1791 sentence.",
+          "check": "She compares 'mount the scaffold' (execution) with 'mount the speaker’s platform'—arguing women faced the guillotine yet were barred from political speech."
+        },
+        {
+          "id": "voice_1",
+          "stageRef": "[2.3, 2.5]",
+          "hint": "Look at the contrast between 4 February 1794 and 5 February 1794.",
+          "check": "On 4 Feb 1794, the Convention outlawed colonial slavery forever; on 5 Feb, Robespierre insisted 'terror' was needed to guard revolutionary virtue."
+        },
+        {
+          "id": "closing",
+          "stageRef": "[2.3–2.5]",
+          "hint": "Balance the 4 Feb 1794 abolition vote ([2.5]) against the Law of Suspects and executions ([2.3–2.4]).",
+          "check": "Jacobin rule achieved historic abolition of colonial slavery (Feb 1794), yet the Law of Suspects and guillotine silenced dissenters including Olympe de Gouges."
+        }
+      ]
+    },
+    "l3_napoleon_bonaparte": {
+      "archetype": "paradox_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[3.1–3.2]",
+          "hint": "Check [3.1–3.2]: How did Napoleon open army and state posts after 1799?",
+          "check": "Promoted careers by talent rather than noble birth and ended royalist chaos after 1799."
+        },
+        "r0_c2": {
+          "stageRef": "[3.1]",
+          "hint": "Check [3.1]: What did Napoleon do in November 1799 and 1804?",
+          "check": "Seized power in the Nov 1799 coup, crowned himself Emperor in 1804, and ruled as an autocrat."
+        },
+        "r1_c1": {
+          "stageRef": "[3.2]",
+          "hint": "Check [3.2]: What rights did the 1804 Code Civil give French men?",
+          "check": "1804 Code Civil guaranteed equal courts for men and legal protection for religious faiths."
+        },
+        "r1_c2": {
+          "stageRef": "[3.2]",
+          "hint": "Check [3.2]: What did Napoleon restore in 1802, and how did the Code Civil treat women?",
+          "check": "Restored slavery in French colonies in 1802 and stripped legal independence from married women."
+        },
+        "r2_c1": {
+          "stageRef": "[3.5]",
+          "hint": "Check [3.5]: What revolutionary law ideas spread across Europe under French armies?",
+          "check": "Spread the Code Civil, ended old feudal dues, and weakened absolute kings across Europe."
+        },
+        "r2_c2": {
+          "stageRef": "[3.3–3.4]",
+          "hint": "Check [3.3–3.4]: How did the Continental System and invasions affect European peoples?",
+          "check": "Imposed the 1806 Continental System, invaded Spain (1808) and Russia (1812), and triggered mass war deaths."
+        }
+      },
+      "prompts": [
+        {
+          "id": "debate_0",
+          "stageRef": "[3.3–3.4]",
+          "hint": "Check [3.3–3.4]: Recall Spain’s guerrilla resistance and the 1812 Russian winter retreat.",
+          "check": "1) Guerrilla war in Spain ('Spanish ulcer') tied down French troops; 2) The 1812 invasion of Russia lost his core army to scorched-earth tactics and winter."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[3.3]",
+          "hint": "Contrast the illuminated unarmed Spaniard in white with the shadow-masked firing squad.",
+          "check": "Goya portrays Napoleon’s troops as faceless tyrants executing ordinary civilians, siding with the 'European Tyrant' verdict."
+        }
+      ]
+    },
+    "l4_revolution_abroad_reform_home": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 52,
+          "yPct": 16,
+          "label": "Tricolore & Phrygian cap",
+          "stageRef": "[4.1]",
+          "hint": "Look at what Liberty lifts above the smoke and wears on her head.",
+          "check": "She raises the 1789 French tricolore banned since 1815 and wears the red Phrygian cap of freed citizens."
+        },
+        {
+          "num": 2,
+          "xPct": 24,
+          "yPct": 44,
+          "label": "Top-hatted man & worker",
+          "stageRef": "[4.1]",
+          "hint": "Compare the coats and hats of the two armed men on the left.",
+          "check": "Delacroix places a middle-class man in a black top hat beside an open-shirted worker, showing cross-class alliance in July 1830."
+        },
+        {
+          "num": 3,
+          "xPct": 74,
+          "yPct": 40,
+          "label": "Armed Paris boy",
+          "stageRef": "[4.1]",
+          "hint": "Notice the boy holding two pistols and an ammunition pouch on the right.",
+          "check": "The young street urchin shows ordinary Paris youths fighting beside adults against Charles X’s troops."
+        },
+        {
+          "num": 4,
+          "xPct": 89,
+          "yPct": 48,
+          "label": "Notre-Dame & fallen bodies",
+          "stageRef": "[4.1]",
+          "hint": "Look through the smoke on the far right and across the cobbles at the bottom.",
+          "check": "Notre-Dame’s twin towers locate the battle in central Paris while fallen royal guards and rebels show the steep human cost."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "voice_0",
+          "stageRef": "[4.2]",
+          "hint": "Look closely at the final three words of Mary Wollstonecraft’s 1792 line.",
+          "check": "She wanted women to have power 'over themselves'—demanding equal reason and personal independence, not male dominance."
+        },
+        {
+          "id": "voice_1",
+          "stageRef": "[4.3]",
+          "hint": "Notice what working families faced in their kitchens in 1839.",
+          "check": "'Leaves our cupboards bare' shows Chartist women linked voting rights directly to hunger, wages, and family survival."
+        },
+        {
+          "id": "closing",
+          "stageRef": "[4.1–4.3]",
+          "hint": "Compare allegorical Liberty on French canvases with Britain’s 1832 male property franchise ([4.2]).",
+          "check": "French artists used a female goddess as an abstract symbol of freedom, whereas British MPs in 1832 deliberately defined a 'person' as male to keep property-based voting exclusively male."
+        }
+      ]
+    },
+    "l5_petitions_to_deeds_not_words": {
+      "archetype": "dual_track_living_graph",
+      "points": [
+        {
+          "stageIndex": 0,
+          "stageRef": "[5.1]",
+          "score": 1,
+          "score2": 3,
+          "label": "1866–70",
+          "hint": "Check [5.1]: WSPU did not exist yet (militancy 0–1); how far did Mill’s 1866 petition and local school board votes take NUWSS precursors?",
+          "check": "Militancy ~1 (none yet); Lawful lobbying ~3 (1,499-signature 1866 petition defeated, though women won local council/school board votes)."
+        },
+        {
+          "stageIndex": 1,
+          "stageRef": "[5.2]",
+          "score": 1,
+          "score2": 5,
+          "label": "1897",
+          "hint": "Check [5.2]: Millicent Fawcett united societies into the NUWSS in 1897—what score reflects peaceful national organisation?",
+          "check": "Militancy ~1; NUWSS Lawful Momentum ~5 (Fawcett united local societies into one national lawful movement)."
+        },
+        {
+          "stageIndex": 2,
+          "stageRef": "[5.3]",
+          "score": 5,
+          "score2": 6,
+          "label": "1903–05",
+          "hint": "Check [5.3]: Pankhurst founded WSPU (1903) and Annie Kenney’s 1905 Manchester protest led to arrest.",
+          "check": "WSPU Militancy jumps to ~5 (1903 founding + 1905 Free Trade Hall arrest); NUWSS stays steady ~6."
+        },
+        {
+          "stageIndex": 3,
+          "stageRef": "[5.4]",
+          "score": 7,
+          "score2": 8,
+          "label": "1908",
+          "hint": "Check [5.4]: Up to 500,000 gathered on Women’s Sunday in Hyde Park beneath purple, white, and green banners.",
+          "check": "WSPU ~7 and NUWSS ~8—mass peaceful spectacle drew huge crowds, though MPs still stalled."
+        },
+        {
+          "stageIndex": 4,
+          "stageRef": "[5.5]",
+          "score": 9,
+          "score2": 6,
+          "label": "Nov 1910",
+          "hint": "Check [5.5]: Asquith dropped the Conciliation Bill and police battered marchers on Black Friday (18 Nov 1910).",
+          "check": "WSPU Militancy surges to ~9 after Black Friday betrayal; NUWSS dips/holds ~6 as parliamentary truce collapses.",
+          "isTurningPoint": true
+        }
+      ],
+      "prompts": [
+        {
+          "id": "contrast_0",
+          "stageRef": "[5.1, 5.3]",
+          "hint": "Check [5.1, 5.3]: Nearly forty years of polite bills after 1866 failed while men gained votes in 1867 and 1884.",
+          "check": "Decades of polite petitions were talked out or blocked by MPs, convincing Emmeline Pankhurst that 'Deeds, not words' were needed."
+        },
+        {
+          "id": "contrast_1",
+          "stageRef": "[5.5]",
+          "hint": "Check [5.5]: What happened to the 1910 Conciliation Bill and marchers outside Parliament?",
+          "check": "Asquith dropped the Conciliation Bill and 300 marchers were beaten on Black Friday, turning WSPU toward window-smashing and arson while Fawcett stayed strictly lawful."
+        }
+      ]
+    },
+    "l6_militancy_martyrdom_backlash": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 50,
+          "yPct": 11,
+          "label": "Top Liberal Government headline",
+          "stageRef": "[6.3]",
+          "hint": "Read who the poster blames right at the top beneath 'THE CAT AND MOUSE ACT'.",
+          "check": "It names 'THE LIBERAL GOVERNMENT' directly, blaming Asquith’s Cabinet for cruelty."
+        },
+        {
+          "num": 2,
+          "xPct": 45,
+          "yPct": 52,
+          "label": "Snarling cat & WSPU victim",
+          "stageRef": "[6.2–6.3]",
+          "hint": "Notice the WSPU sash on the limp woman gripped in the giant cat’s teeth.",
+          "check": "The giant cat symbolises the state letting starving prisoners leave jail only to re-arrest them once recovered."
+        },
+        {
+          "num": 3,
+          "xPct": 17,
+          "yPct": 52,
+          "label": "Prison battlements behind cat",
+          "stageRef": "[6.2–6.3]",
+          "hint": "Look at the grim stone castle walls on the left vs Parliament on the right.",
+          "check": "Holloway/prison walls sit beside Parliament, linking Westminster MPs directly to hunger-strike torture."
+        },
+        {
+          "num": 4,
+          "xPct": 50,
+          "yPct": 83,
+          "label": "Voter call to action",
+          "stageRef": "[6.3, 6.5]",
+          "hint": "Read the bold white capital letters beneath the circle.",
+          "check": "'ELECTORS VOTE AGAINST HIM! KEEP THE LIBERAL OUT!' urges male voters to punish Liberal MPs at by-elections."
+        }
+      ],
+      "cells": {
+        "r0": {
+          "stageRef": "[6.4]",
+          "hint": "Check [6.4]: Why would Emily Wilding Davison carry a return train ticket from Epsom?",
+          "check": "Her Victoria return ticket (plus plans to visit her sister) suggests she intended to protest and survive, not die."
+        },
+        "r1": {
+          "stageRef": "[6.4]",
+          "hint": "Check [6.4]: Look at what Pathé newsreel film captured as King George V’s horse galloped past.",
+          "check": "Newsreel film shows her ducking under the rail to pin a WSPU flag onto Anmer’s bridle—bold protest, though accidental death."
+        },
+        "r2": {
+          "stageRef": "[6.5]",
+          "hint": "Check [6.5]: Contrast public pity for prisoners with MPs’ reaction to arson and bombings.",
+          "check": "Force-feeding and Cat & Mouse aroused public sympathy, yet 1912–14 arson gave anti-suffrage MPs an excuse to block bills."
+        }
+      },
+      "prompts": [
+        {
+          "id": "closing",
+          "stageRef": "[6.2–6.5]",
+          "hint": "Weigh newspaper outrage at prison cruelty against MPs refusing to reward violence before August 1914.",
+          "check": "Militancy kept votes for women front-page news and won sympathy against prison cruelty, yet gave MPs an excuse to defeat suffrage bills before 1914."
+        }
+      ]
+    },
+    "l7_war_1918_and_equal_vote": {
+      "archetype": "three_arena_interaction_map",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[7.1]",
+          "hint": "Check [7.1]: What did 900,000 munitions workers ('Canary Girls') and nurses prove during WWI?",
+          "check": "900,000+ women filled dangerous shell factories, nursing, and transport roles while pausing militant campaigns in 1914."
+        },
+        {
+          "index": 1,
+          "stageRef": "[7.2–7.3]",
+          "hint": "Check [7.2–7.3]: Why did Parliament have to rewrite voting laws in 1917 for returning soldiers—and fear Russian-style unrest?",
+          "check": "Soldiers fighting abroad risked losing residency-based votes, so MPs rewrote the franchise in 1918 while adding an age-30 bar to stop women outnumbering men."
+        },
+        {
+          "index": 2,
+          "stageRef": "[7.4–7.5]",
+          "hint": "Check [7.4–7.5]: How did Nancy Astor, NUSEC, and Stanley Baldwin win equal votes in July 1928?",
+          "check": "Post-war NUSEC petitions and women MPs kept pressure on until Stanley Baldwin passed the Equal Franchise Act on 2 July 1928."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Women’s wartime work and 1914 truce removed old anti-suffrage excuses right as MPs opened the voting system for soldiers."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Because the 1918 Act excluded young munition workers under 30, campaigners fought ten more years for equality in 1928."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "row_0",
+          "stageRef": "[7.1–7.2]",
+          "hint": "Link decades of NUWSS/WSPU campaigning before 1914 with 900,000 women’s war work.",
+          "check": "Pre-1914 campaigns built MPs’ promises; 1914–18 munitions, nursing, and transport work made rejecting women’s citizenship look indefensible."
+        },
+        {
+          "id": "row_1",
+          "stageRef": "[7.2–7.3]",
+          "hint": "Explain the soldier residency problem and why MPs set women’s minimum voting age at 30.",
+          "check": "MPs had to fix residency rules for returning soldiers and feared 1917 Russian-style unrest, yet barred women under 30 so men stayed the electoral majority."
+        },
+        {
+          "id": "row_2",
+          "stageRef": "[7.4–7.5]",
+          "hint": "Check [7.4–7.5]: Name the first woman MP to take her seat (1919) and the 1928 Act.",
+          "check": "Nancy Astor entered Parliament in 1919 and NUSEC pushed bills until Baldwin’s July 1928 Equal Franchise Act gave all women equal votes at 21."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[7.2–7.3]",
+          "hint": "Ask: who worked hardest in dangerous munitions factories—women under 30 or women over 30?",
+          "check": "Excluding under-30 'Canary Girls'—who did the heaviest war work—proves 1918 was shaped by male political caution, not pure 'gratitude'."
+        }
+      ]
+    }
+  }
+}

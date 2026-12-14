@@ -1,0 +1,345 @@
+{
+  "unitId": "australia",
+  "version": 1,
+  "lessons": {
+    "lesson_1": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1]",
+          "hint": "Check [1.1]: Compare Endeavour’s public science task in Tahiti with Cook’s sealed red-wax Admiralty orders.",
+          "check": "Publicly observed Venus from Tahiti; sealed Admiralty orders told Cook to seek Terra Australis and claim land ahead of France."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.2]",
+          "hint": "Check [1.2]: How did Tahitian priest Tupaia guide Endeavour and chart 130+ islands?",
+          "check": "Tupaia navigated by stars, ocean swells, and birds without instruments, charted 130+ Pacific islands, and translated in Aotearoa (New Zealand)."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: What happened at Kamay (Botany Bay) in April 1770 when two Gweagal warriors confronted Cook’s boats?",
+          "check": "Two Gweagal warriors followed Dharawal law by warning outsiders off with spears; Cook fired muskets, wounding one, and forced a landing."
+        },
+        {
+          "index": 3,
+          "stageRef": "[1.4–1.5]",
+          "hint": "Check [1.4–1.5]: What consent rule did Cook ignore at Bedanug (Possession Island), and how was terra nullius used?",
+          "check": "Despite seeing campfires and coastal peoples, Cook claimed eastern Australia without consent on 22 Aug 1770; British law later declared it terra nullius ('nobody’s land')."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Tahiti’s Royal Society mission brought Tupaia aboard, whose Pacific navigation guided Cook safely westward."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Sailing west brought Endeavour onto Kamay’s inhabited coast, leading to armed confrontation with Gweagal defenders."
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "Ignoring clear proof of Aboriginal occupation at Kamay and northward, Cook claimed Bedanug without treaty, enabling terra nullius."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.4]",
+          "hint": "Re-read the two options in Cook’s 30 July 1768 Admiralty orders.",
+          "check": "The orders allowed claiming inhabited land ONLY 'with the Consent of the Natives'—Cook obtained zero consent even after encountering Gweagal warriors and coastal campfires."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[1.1, 1.5]",
+          "hint": "Contrast why Britain sailed in 1768 ([1.1]) with how lawyers justified keeping the land after 1770 ([1.5]).",
+          "check": "French imperial rivalry launched the 1768 claim, while European property law (equating ownership only with fences and ploughs) supplied the 1788 terra nullius excuse."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.2]",
+          "hint": "Check [1.2]: How many islands did Tupaia plot from memory and oral knowledge?",
+          "check": "Tupaia’s chart plotted over 130 islands linked by regular Polynesian star-voyaging, proving the Pacific was a connected highway."
+        }
+      ]
+    },
+    "lesson_2": {
+      "archetype": "d3_geo_significance_matrix",
+      "map": {
+        "viewBox": "0 0 700 265",
+        "pins": [
+          {
+            "id": "portsmouth",
+            "num": 1,
+            "x": 216,
+            "y": 68,
+            "label": "Portsmouth (May 1787)",
+            "group": "primary",
+            "stageRef": "[2.1–2.2]",
+            "hint": "Check [2.1–2.2]: Which English port did the 11-ship First Fleet leave in May 1787?",
+            "check": "Portsmouth: 11 ships carrying ~750 convicts sailed 13 May 1787 after US independence closed American transportation.",
+            "mapLabel": "Portsmouth",
+            "labelPos": "top"
+          },
+          {
+            "id": "rio",
+            "num": 2,
+            "x": 175,
+            "y": 165,
+            "label": "Rio de Janeiro",
+            "group": "secondary",
+            "stageRef": "[2.2]",
+            "hint": "Check [2.2]: First South American resupply port for fresh water and citrus.",
+            "check": "Rio de Janeiro: Fleet took on fresh water, fruit, and supplies to curb scurvy and typhus.",
+            "mapLabel": "Rio de Janeiro",
+            "labelPos": "left"
+          },
+          {
+            "id": "capetown",
+            "num": 3,
+            "x": 248,
+            "y": 180,
+            "label": "Cape Town",
+            "group": "secondary",
+            "stageRef": "[2.2]",
+            "hint": "Check [2.2]: Southern African port where livestock and seeds were loaded.",
+            "check": "Cape Town: Final supply stop across the Atlantic before crossing the Southern Indian Ocean.",
+            "mapLabel": "Cape Town",
+            "labelPos": "bottom"
+          },
+          {
+            "id": "kamay",
+            "num": 4,
+            "x": 554,
+            "y": 185,
+            "label": "Kamay (Botany Bay)",
+            "group": "flashpoint",
+            "stageRef": "[2.3]",
+            "hint": "Check [2.3]: Look at the southern bay on the Sydney coastline inset—why did Phillip reject it?",
+            "check": "Kamay (Botany Bay): Reached Jan 1788, but shallow anchorage, swamp, and poor fresh water forced Phillip north.",
+            "mapLabel": "Kamay / Botany Bay",
+            "labelPos": "bottom"
+          },
+          {
+            "id": "warrane",
+            "num": 5,
+            "x": 570,
+            "y": 96,
+            "label": "Warrane (Sydney Cove)",
+            "group": "primary",
+            "stageRef": "[2.3]",
+            "hint": "Check [2.3]: Look at the deep sheltered harbour north of Botany Bay on the inset.",
+            "check": "Warrane (Sydney Cove, Port Jackson): Deep sheltered harbour with a freshwater stream; settled 26 Jan 1788.",
+            "mapLabel": "Warrane / Sydney Cove",
+            "labelPos": "top"
+          }
+        ],
+        "routes": [
+          {
+            "id": "voyage_leg1",
+            "d": "M 216 68 Q 160 115 175 165",
+            "label": "Portsmouth → Rio de Janeiro",
+            "style": "solid",
+            "color": "#1e3a8a",
+            "stageRef": "[2.2]",
+            "hint": "Atlantic crossing to South America.",
+            "check": "May–Aug 1787: Crossed the Atlantic via Tenerife to Rio de Janeiro."
+          },
+          {
+            "id": "voyage_leg2",
+            "d": "M 175 165 Q 212 190 248 180",
+            "label": "Rio → Cape Town",
+            "style": "solid",
+            "color": "#1e3a8a",
+            "stageRef": "[2.2]",
+            "hint": "South Atlantic crossing to Africa’s Cape.",
+            "check": "Sept–Oct 1787: Resupplied at Cape Town with livestock and seeds."
+          },
+          {
+            "id": "voyage_leg3",
+            "d": "M 248 180 Q 320 205 376 178",
+            "label": "Cape Town → Australia",
+            "style": "dashed",
+            "color": "#9a3412",
+            "stageRef": "[2.2–2.3]",
+            "hint": "Roaring Forties crossing into the Pacific.",
+            "check": "Nov 1787–Jan 1788: Crossed the Indian Ocean to reach Kamay & Warrane with <50 deaths."
+          },
+          {
+            "id": "local_move",
+            "d": "M 554 185 Q 584 140 570 96",
+            "label": "Kamay → Warrane (Jan 1788)",
+            "style": "solid",
+            "color": "#9a3412",
+            "stageRef": "[2.3]",
+            "hint": "Short coastal shift north in late January 1788.",
+            "check": "26 Jan 1788: Moved north from exposed Botany Bay to deep sheltered Sydney Cove."
+          }
+        ]
+      },
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[2.3]",
+          "hint": "Check [2.3]: List three physical drawbacks at Botany Bay compared with Port Jackson.",
+          "check": "Botany Bay had shallow water, exposed anchorage, swampy soil, and no reliable freshwater stream; Port Jackson offered deep water and a freshwater stream."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[2.4–2.5]",
+          "hint": "Check [2.4]: Recall crop failures, snapped English tools, and the loss of HMS Guardian.",
+          "check": "Instead of an easy farm, the woman’s letter describes 'four rows of the most miserable huts' without bedding or food as crops failed and supplies sank."
+        }
+      ]
+    },
+    "lesson_3": {
+      "archetype": "centrepiece_source_halo",
+      "hotspots": [
+        {
+          "num": 1,
+          "xPct": 47,
+          "yPct": 48,
+          "label": "European tailcoat & cravat",
+          "stageRef": "[3.3]",
+          "hint": "Look closely at Bennelong’s coat, ruffled cravat, and profile framing.",
+          "check": "James Neagle dresses Bennelong like a Georgian gentleman, reflecting his 1792–95 London visit and role between two worlds."
+        },
+        {
+          "num": 2,
+          "xPct": 16,
+          "yPct": 42,
+          "label": "Eora shields, spears & clubs",
+          "stageRef": "[3.1, 3.3]",
+          "hint": "Notice what weapons and shields surround Bennelong’s oval portrait on both sides.",
+          "check": "Barbed spears, dotted bark shields, and waddies frame the oval, marking his Eora identity even in English clothing."
+        },
+        {
+          "num": 3,
+          "xPct": 46,
+          "yPct": 7,
+          "label": "1798 printed caption",
+          "stageRef": "[3.3]",
+          "hint": "Read the line above the oval: who wrote it and why emphasise 'in his European dress'?",
+          "check": "British publishers presented him as a 'civilised' curiosity for London readers—yet later colonial officials rejected him."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "closing",
+          "stageRef": "[3.2–3.5]",
+          "hint": "Combine Bennelong’s isolation ([3.3]), Patyegarang’s fear of guns, and Pemulwuy’s 1802 death ([3.4–3.5]).",
+          "check": "Phillip’s 'amity and kindness' failed: smallpox killed 50–70% of Eora clans, Bennelong was stranded between worlds, Patyegarang feared British guns, and King ordered Pemulwuy shot on sight in 1802."
+        }
+      ]
+    },
+    "lesson_4": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[4.1–4.2]",
+          "hint": "Check [4.1–4.2]: How do the 1804 Risdon Cove cannon, 1828 martial law, and 1830 Black Line back Reynolds?",
+          "check": "Governor Arthur declared martial law (1828) and mobilised 2,200 armed men in the 1830 Black Line—state military war, not 'petty crime'."
+        },
+        "r0_c2": {
+          "stageRef": "[4.2]",
+          "hint": "Check [4.2]: Why did Windschuttle question large warfare claims—and what does the Black Line’s cost (£30,000, 2 captives) show?",
+          "check": "Small colonial raids took place, yet spending £30,000 on 2,200 troops who caught only two people proves skilled guerrilla war."
+        },
+        "r1_c1": {
+          "stageRef": "[4.4–4.5]",
+          "hint": "Check [4.4–4.5]: What drove squatters over the Blue Mountains, and what happened at Myall Creek in 1838?",
+          "check": "Yorkshire wool profits drove squatters across Wirrayaraay lands; stockmen massacred 28 peaceful elders, women, and children at Myall Creek."
+        },
+        "r1_c2": {
+          "stageRef": "[4.5]",
+          "hint": "Check [4.5]: How might Windschuttle cite the hanging of 7 white killers—and how did squatters react?",
+          "check": "Courts hanged seven killers in 1838, yet furious squatter backlash pushed later killings into secret poisonings hidden from official files."
+        },
+        "r2_c1": {
+          "stageRef": "[4.3, 4.5]",
+          "hint": "Check [4.3, 4.5]: Why did Wybalenna deaths and poisoned flour escape simple British court tallies?",
+          "check": "Over 150 of 200 Palawa exiles died at Wybalenna, and frontier settlers hid killings with poison and silence."
+        },
+        "r2_c2": {
+          "stageRef": "[4.5]",
+          "hint": "Check [4.5]: Why does relying only on surviving white court papers limit Windschuttle’s argument?",
+          "check": "Windschuttle demands paper convictions when settlers deliberately burned bodies and hid murders from official records."
+        }
+      },
+      "prompts": [
+        {
+          "id": "verdict",
+          "stageRef": "[4.1–4.5]",
+          "hint": "Weigh official martial law (1828), the Black Line (1830), Wybalenna, and Myall Creek (1838).",
+          "check": "Reynolds is far stronger: martial law, 2,200 troops, and hidden massacres show sustained frontier warfare, not minor theft."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[4.1–4.2]",
+          "hint": "Contrast the painted promise of equal British justice with Governor Arthur’s 1828 martial law order.",
+          "check": "The board promised equal hanging for Black and white killers, yet 1828 martial law legalised shooting Aboriginal people on sight."
+        }
+      ]
+    },
+    "lesson_5": {
+      "archetype": "paradox_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[5.2–5.3]",
+          "hint": "Check [5.2–5.3]: What 30-shilling tax and police raids angered Ballarat diggers?",
+          "check": "Owed 30s monthly licence fee even on empty claims, faced armed trooper hunts, and had zero voting rights."
+        },
+        "r0_c2": {
+          "stageRef": "[5.3]",
+          "hint": "Check [5.3]: What happened at Eureka Stockade (Dec 1854) and in Melbourne courts?",
+          "check": "Fought at Eureka (3 Dec 1854, 22 miners killed); Melbourne juries freed leaders, winning scrap of licences and white male votes."
+        },
+        "r1_c1": {
+          "stageRef": "[5.4]",
+          "hint": "Check [5.4]: How were Chinese miners treated at Lambing Flat (1861) and in 1901?",
+          "check": "Faced white scapegoating, violent 1861 Lambing Flat riots, special entry taxes, and the 1901 dictation test."
+        },
+        "r1_c2": {
+          "stageRef": "[5.4]",
+          "hint": "Check [5.4]: What 1901 law blocked non-European migrants until the late 20th century?",
+          "check": "Kept working abandoned claims cooperatively, yet the 1901 Immigration Restriction Act enforced the White Australia Policy."
+        },
+        "r2_c1": {
+          "stageRef": "[5.5]",
+          "hint": "Check [5.5]: What did 1901 Federation deny First Nations peoples, and what were the Stolen Generations?",
+          "check": "Denied citizenship in 1901, excluded from land ownership under terra nullius, and suffered Stolen Generations child removals."
+        },
+        "r2_c2": {
+          "stageRef": "[5.5]",
+          "hint": "Check [5.5]: Name the 1938 protest and Eddie Mabo’s 1992 court victory.",
+          "check": "Staged the 1938 Day of Mourning; Eddie Mabo’s 1992 High Court victory recognised Native Title and overturned terra nullius."
+        }
+      },
+      "prompts": [
+        {
+          "id": "debate_0",
+          "stageRef": "[5.3]",
+          "hint": "Check [5.3]: Recall what happened to the licence fee and Parliament votes in Victoria after 1854.",
+          "check": "1) Replaced monthly 30s licences with cheaper miner’s rights; 2) Gave white male miners the vote and secret ballot in Victoria."
+        },
+        {
+          "id": "debate_1",
+          "stageRef": "[5.4–5.5]",
+          "hint": "Check [5.4–5.5]: Who was left out of the 1901 federal vote and migration law?",
+          "check": "Australian democracy expanded for white men yet explicitly built racial exclusion through the 1901 White Australia Policy and Indigenous disenfranchisement."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[5.5]",
+          "hint": "Check [5.5]: Link 1770/1788 terra nullius and 1901 exclusion to the 1992 Meriam Islands case.",
+          "check": "Mabo proved Meriam people owned and farmed their islands continuously before 1788, shattering the 1770 terra nullius lie and 1901 denial of Indigenous rights."
+        }
+      ]
+    }
+  }
+}

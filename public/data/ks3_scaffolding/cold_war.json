@@ -1,0 +1,571 @@
+{
+  "unitId": "cold_war",
+  "version": 1,
+  "lessons": {
+    "lesson_1": {
+      "archetype": "chronological_causal_web",
+      "nodes": [
+        {
+          "index": 0,
+          "stageRef": "[1.1–1.2]",
+          "hint": "Check [1.1–1.2]: Contrast US free-market democracy with Soviet command socialism and 1918 Western intervention.",
+          "check": "Western powers backed anti-Bolshevik Whites (1918), while US capitalism and multi-party democracy clashed fundamentally with Soviet one-party state planning."
+        },
+        {
+          "index": 1,
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: Why did Munich (1938) and the Nazi–Soviet Pact (Aug 1939) leave deep mistrust?",
+          "check": "Exclusion from Munich (1938) convinced Stalin the West steered Hitler east; Stalin’s 1939 pact splitting Poland stunned the West."
+        },
+        {
+          "index": 2,
+          "stageRef": "[1.4]",
+          "hint": "Check [1.4]: How did Hiroshima/Nagasaki (Aug 1945) change Stalin’s view of America?",
+          "check": "US nuclear monopoly gave Truman atomic leverage; Stalin viewed it as blackmail and rushed a Soviet bomb."
+        },
+        {
+          "index": 3,
+          "stageRef": "[1.5]",
+          "hint": "Check [1.5]: Why did Europe’s bombed 1945 power vacuum create a tense bipolar world?",
+          "check": "Exhausted European empires left two superpowers facing each other across Europe, kept 'cold' only by mutual nuclear fear."
+        }
+      ],
+      "links": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "Pre-war ideological hostility made Western leaders and Stalin suspect each other’s motives during 1938–39."
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "Deep 1938–39 suspicion meant Truman’s 1945 nuclear monopoly immediately triggered Soviet fear of blackmail."
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "Atomic rivalry across a ruined Europe locked Washington and Moscow into a bipolar superpower standoff."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "counterfactual",
+          "stageRef": "[1.3]",
+          "hint": "Check [1.3]: Why did Stalin sign the August 1939 pact with Hitler?",
+          "check": "Inviting Stalin to Munich might have shown collective security against Hitler, reducing Stalin’s belief that the West wanted Germany to attack the USSR."
+        },
+        {
+          "id": "verdict",
+          "stageRef": "[1.1, 1.4]",
+          "hint": "Weigh permanent ideological opposition ([1.1–1.2]) against the urgent spark of 1945 atomic secrecy ([1.4]).",
+          "check": "Opposite systems created chronic mistrust since 1917, but America’s 1945 atomic monopoly turned suspicion into an immediate survival race."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[1.1–1.5]",
+          "hint": "Read Kennan’s phrase 'fierce hostility toward capitalist states'—why did Hitler’s defeat remove the only bridge?",
+          "check": "Only shared Nazi survival united the Allies; once Germany fell in 1945, Kennan argued Soviet ideology treated capitalist nations as permanent enemies."
+        }
+      ]
+    },
+    "lesson_2": {
+      "archetype": "summit_shift_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[2.1]",
+          "hint": "Check [2.1]: Who were the Big Three leaders meeting at Yalta in February 1945?",
+          "check": "Roosevelt (USA), Churchill (UK), and Stalin (USSR) maintained cordial wartime cooperation."
+        },
+        "r0_c2": {
+          "stageRef": "[2.3]",
+          "hint": "Check [2.3]: Who replaced Roosevelt and Churchill by July 1945?",
+          "check": "Truman replaced Roosevelt (died April 1945) and Attlee replaced Churchill midway—two leaders Stalin did not trust."
+        },
+        "r1_c1": {
+          "stageRef": "[2.1–2.2]",
+          "hint": "Check [2.1–2.2]: What did Stalin promise at Yalta regarding free elections in liberated Europe?",
+          "check": "Agreed to a Polish buffer zone alongside free elections under the Declaration on Liberated Europe."
+        },
+        "r1_c2": {
+          "stageRef": "[2.2]",
+          "hint": "Check [2.2]: How had Stalin treated the London Poles by Potsdam?",
+          "check": "Stalin arrested 16 non-communist Polish leaders and imposed the communist Lublin government, breaking Yalta pledges."
+        },
+        "r2_c1": {
+          "stageRef": "[2.1, 2.4]",
+          "hint": "Check [2.1, 2.4]: Was the atomic bomb ready at Yalta in Feb 1945?",
+          "check": "No operational US bomb yet—Truman needed Soviet armies to join the war against Japan."
+        },
+        "r2_c2": {
+          "stageRef": "[2.4]",
+          "hint": "Check [2.4]: What happened on 16 July 1945 (Trinity), and how did Truman warn Stalin on 24 July?",
+          "check": "Trinity test succeeded 16 July; Truman boasted of an 'unusual weapon' on 24 July, convincing Stalin (who knew via spies) of US bullying."
+        },
+        "r3_c1": {
+          "stageRef": "[2.1, 2.5]",
+          "hint": "Check [2.1, 2.5]: What had the Allies agreed on Germany’s division at Yalta?",
+          "check": "Agreed to split Germany and Berlin into four occupation zones with broad promises of future reparations."
+        },
+        "r3_c2": {
+          "stageRef": "[2.5]",
+          "hint": "Check [2.5]: Why did Truman & Attlee block Stalin’s $20bn reparations demand?",
+          "check": "Stalin demanded $20bn ($10bn for USSR); Truman and Attlee feared a Weimar-style crash, so each took reparations from its own zone."
+        }
+      },
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[2.4]",
+          "hint": "Compare Truman calling the bomb a 'forceful argument' with Dr Hachiya’s account of shadows burned into stone.",
+          "check": "Watching Hiroshima prove America’s monopoly frightened Stalin—he saw atomic power as political coercion rather than a peace tool."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[2.2, 2.5]",
+          "hint": "Weigh whether arresting Polish democrats ([2.2]) or splitting Germany’s economy ([2.5]) broke trust faster.",
+          "check": "Arresting 16 Polish leaders proved Stalin ignored Yalta’s election promises, while separate zonal reparations made Germany’s permanent split inevitable."
+        }
+      ]
+    },
+    "lesson_3": {
+      "archetype": "d3_geo_significance_matrix",
+      "map": {
+        "viewBox": "145 165 555 410",
+        "pins": [
+          {
+            "id": "berlin",
+            "num": 1,
+            "x": 426,
+            "y": 307,
+            "label": "West Berlin (1948–49 Airlift)",
+            "group": "flashpoint",
+            "stageRef": "[3.4]",
+            "hint": "Check [3.4]: Pin the divided capital deep inside the Soviet zone (East Germany).",
+            "check": "Berlin: Stalin cut land/rail links on 24 June 1948; Operation Vittles flew 2.3 million tons over 324 days until May 1949.",
+            "mapLabel": "West Berlin",
+            "labelPos": "top"
+          },
+          {
+            "id": "frg",
+            "num": 2,
+            "x": 388,
+            "y": 345,
+            "label": "FRG / West Germany (1949)",
+            "group": "primary",
+            "stageRef": "[3.4–3.5]",
+            "hint": "Check [3.4–3.5]: Democratic western German state created after Trizonia & the Deutsche Mark.",
+            "check": "FRG (West Germany, 1949): Built from US/UK/French zones; joined NATO in 1955.",
+            "mapLabel": "West Germany",
+            "labelPos": "left"
+          },
+          {
+            "id": "gdr",
+            "num": 3,
+            "x": 422,
+            "y": 325,
+            "label": "GDR / East Germany (1949)",
+            "group": "secondary",
+            "stageRef": "[3.5]",
+            "hint": "Check [3.5]: Communist German state formed in the Soviet zone in 1949.",
+            "check": "GDR (East Germany, 1949): Soviet satellite state; joined Warsaw Pact in 1955.",
+            "mapLabel": "East Germany",
+            "labelPos": "right"
+          },
+          {
+            "id": "prague",
+            "num": 4,
+            "x": 458,
+            "y": 348,
+            "label": "Prague (Feb 1948 Coup)",
+            "group": "flashpoint",
+            "stageRef": "[3.3]",
+            "hint": "Check [3.3]: Central European capital where armed communists took over in Feb 1948.",
+            "check": "Prague (Czechoslovakia, Feb 1948): Armed communist coup and Jan Masaryk’s death ended Eastern Europe’s last democracy.",
+            "mapLabel": "Prague",
+            "labelPos": "bottom-right"
+          },
+          {
+            "id": "greece",
+            "num": 5,
+            "x": 549,
+            "y": 506,
+            "label": "Greece (1947 Truman Doctrine)",
+            "group": "primary",
+            "stageRef": "[3.2]",
+            "hint": "Check [3.2]: Mediterranean civil war nation aided by Truman on 12 March 1947.",
+            "check": "Greece (1947): US containment sent funds and arms to prevent communist victory when Britain ran out of cash.",
+            "mapLabel": "Greece",
+            "labelPos": "bottom"
+          },
+          {
+            "id": "turkey",
+            "num": 6,
+            "x": 651,
+            "y": 491,
+            "label": "Turkey (1947 Truman Doctrine)",
+            "group": "primary",
+            "stageRef": "[3.2]",
+            "hint": "Check [3.2]: Black Sea neighbour paired with Greece in Truman’s March 1947 speech.",
+            "check": "Turkey (1947): Guarded Mediterranean sea lanes with $400m US aid alongside Greece.",
+            "mapLabel": "Turkey",
+            "labelPos": "top"
+          }
+        ],
+        "routes": [
+          {
+            "id": "iron_curtain",
+            "d": "M 445 283 Q 414 332 440 411",
+            "label": "Iron Curtain (Stettin to Trieste, 1946)",
+            "style": "dashed",
+            "color": "#dc2626",
+            "stageRef": "[3.1]",
+            "hint": "Check [3.1]: Churchill’s March 1946 dividing line from the Baltic to the Adriatic.",
+            "check": "Stettin (Baltic) to Trieste (Adriatic): Divided Soviet satellite states (East) from Western Europe."
+          },
+          {
+            "id": "air_corridors",
+            "d": "M 396 293 L 426 307 M 394 314 L 426 307 M 384 348 L 426 307",
+            "label": "3 Berlin Air Corridors (1948–49)",
+            "style": "solid",
+            "color": "#1e3a8a",
+            "stageRef": "[3.4]",
+            "hint": "Check [3.4]: Three air lanes from Hamburg, Hanover, and Frankfurt into blockaded West Berlin.",
+            "check": "Hamburg, Hanover & Frankfurt Air Corridors: Operation Vittles landed a plane every ~90 seconds without firing a shot."
+          }
+        ]
+      },
+      "cells": {
+        "split_0": {
+          "stageRef": "[3.1, 3.3, 3.5]",
+          "hint": "Check [3.5]: Contrast NATO’s 12 Western nations (1949/FRG 1955) with Moscow’s 1955 Warsaw Pact.",
+          "check": "NATO (Apr 1949): US, UK, France, Italy + FRG (1955). Warsaw Pact (1955): USSR, Poland, GDR, Czechoslovakia, Hungary, Romania, Bulgaria."
+        },
+        "split_1": {
+          "stageRef": "[3.2–3.4]",
+          "hint": "Check [3.2–3.4]: Locate 1947 aid targets (Greece & Turkey), Prague (Feb 1948), and Berlin (1948–49).",
+          "check": "Greece & Turkey (Truman Doctrine 1947); Prague (Feb 1948 communist coup); West Berlin (324-day airlift 1948–49)."
+        }
+      },
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[3.2, 3.4]",
+          "hint": "Check [3.2, 3.4]: If America abandoned 2 million West Berliners, what would happen to Marshall Aid faith across Western Europe?",
+          "check": "Abandoning West Berlin would shatter Western European faith in US containment, making neighbouring democracies fear Moscow could take them next."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[3.4–3.5]",
+          "hint": "Trace May 1949 (airlift ends) → FRG/GDR (1949) → FRG joins NATO & Warsaw Pact forms (1955).",
+          "check": "Beating the blockade sped up creating FRG and GDR in 1949 and NATO in April 1949; when West Germany joined NATO in 1955, Moscow formed the Warsaw Pact."
+        }
+      ]
+    },
+    "lesson_4": {
+      "archetype": "living_graph",
+      "points": [
+        {
+          "stageIndex": 0,
+          "stageRef": "[4.1]",
+          "score": 3,
+          "label": "1959 Castro Rule",
+          "hint": "Check [4.1]: Castro seized US assets in 1959 and Washington cut trade.",
+          "check": "Score ~3: Diplomatic split and US trade embargo pushed Castro toward Soviet oil and arms."
+        },
+        {
+          "stageIndex": 1,
+          "stageRef": "[4.1]",
+          "score": 5,
+          "label": "Apr 61 Bay of Pigs",
+          "hint": "Check [4.1]: Kennedy backed an exile invasion in April 1961 that failed in 3 days.",
+          "check": "Score ~5: Humiliated Kennedy and convinced Castro he needed Soviet nuclear protection."
+        },
+        {
+          "stageIndex": 2,
+          "stageRef": "[4.2]",
+          "score": 7,
+          "label": "14 Oct U-2 Photos",
+          "hint": "Check [4.2]: Major Heyser photographed San Cristóbal launch pads able to hit US cities in minutes.",
+          "check": "Score ~7: Secret ExComm meetings began as chiefs demanded air strikes."
+        },
+        {
+          "stageIndex": 3,
+          "stageRef": "[4.3]",
+          "score": 9,
+          "label": "22 Oct Navy Blockade",
+          "hint": "Check [4.3]: Kennedy announced a 'quarantine' on TV and raised US forces to DEFCON 2.",
+          "check": "Score ~9: Soviet ships sailed toward US warships while both sides armed nuclear bombers."
+        },
+        {
+          "stageIndex": 4,
+          "stageRef": "[4.4]",
+          "score": 10,
+          "label": "27 Oct Black Saturday",
+          "hint": "Check [4.4]: A U-2 spy plane was shot down and submarine B-59 nearly fired a nuclear torpedo.",
+          "check": "Score 10 (Peak Brink): Vasili Arkhipov refused torpedo launch aboard B-59 as secret talks struck a deal.",
+          "isTurningPoint": true
+        },
+        {
+          "stageIndex": 5,
+          "stageRef": "[4.5]",
+          "score": 3,
+          "label": "1963 Hotline & Test Ban",
+          "hint": "Check [4.5]: What two 1963 agreements cooled crisis danger?",
+          "check": "Score ~3: June 1963 Moscow–Washington Hotline and Aug 1963 Partial Test Ban Treaty."
+        }
+      ],
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[4.4]",
+          "hint": "Contrast Castro’s 26 Oct letter with Vasili Arkhipov’s action inside submarine B-59.",
+          "check": "Castro urged Khrushchev to strike if invaded, whereas second officer Vasili Arkhipov blocked B-59’s nuclear torpedo launch on 27 October—preventing nuclear war."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[4.3–4.5]",
+          "hint": "Check [4.3–4.5]: Why did quarantine buy thinking time and why was the Turkish missile promise kept secret?",
+          "check": "Quarantine avoided immediate shooting, buying time for Robert Kennedy’s secret pledge to remove US Jupiter missiles from Turkey—leading to the 1963 Hotline."
+        }
+      ]
+    },
+    "lesson_5": {
+      "archetype": "d3_geo_significance_matrix",
+      "map": {
+        "viewBox": "155 120 530 520",
+        "pins": [
+          {
+            "id": "beijing",
+            "num": 1,
+            "x": 454,
+            "y": 182,
+            "label": "Beijing / PRC (Oct 1949)",
+            "group": "primary",
+            "stageRef": "[5.1]",
+            "hint": "Check [5.1]: Capital of Mao Zedong’s communist People’s Republic of China (1949).",
+            "check": "PRC (Oct 1949): Mao’s victory triggered US NSC-68 defence spending and Domino Theory fears.",
+            "mapLabel": "Beijing",
+            "labelPos": "top"
+          },
+          {
+            "id": "parallel38",
+            "num": 2,
+            "x": 577,
+            "y": 213,
+            "label": "38th Parallel & Seoul",
+            "group": "flashpoint",
+            "stageRef": "[5.2]",
+            "hint": "Check [5.2]: Line dividing North and South Korea where the 1950–53 war froze in a DMZ.",
+            "check": "38th Parallel / Seoul: North invaded June 1950; 3 million died before armistice froze the border in 1953.",
+            "mapLabel": "38th Parallel & Seoul",
+            "labelPos": "top"
+          },
+          {
+            "id": "inchon",
+            "num": 3,
+            "x": 566,
+            "y": 220,
+            "label": "Inchon Landing (Sept 1950)",
+            "group": "secondary",
+            "stageRef": "[5.2]",
+            "hint": "Check [5.2]: West-coast port near Seoul where MacArthur’s amphibious UN landing turned the tide.",
+            "check": "Inchon (Sept 1950): MacArthur’s surprise sea landing cut off North Korean forces—before China counter-attacked.",
+            "mapLabel": "Inchon",
+            "labelPos": "bottom-left"
+          },
+          {
+            "id": "dbp",
+            "num": 4,
+            "x": 276,
+            "y": 444,
+            "label": "Dien Bien Phu (May 1954)",
+            "group": "flashpoint",
+            "stageRef": "[5.3]",
+            "hint": "Check [5.3]: Northwest valley where Ho Chi Minh’s Viet Minh defeated France in May 1954.",
+            "check": "Dien Bien Phu (May 1954): Viet Minh victory forced French exit and the Geneva division at the 17th Parallel.",
+            "mapLabel": "Dien Bien Phu",
+            "labelPos": "top"
+          },
+          {
+            "id": "parallel17",
+            "num": 5,
+            "x": 318,
+            "y": 498,
+            "label": "17th Parallel (1954 Split)",
+            "group": "secondary",
+            "stageRef": "[5.3]",
+            "hint": "Check [5.3]: Temporary border dividing Ho Chi Minh’s North from US-backed South Vietnam.",
+            "check": "17th Parallel (1954): Geneva Accords split Vietnam pending elections that America feared Ho would win.",
+            "mapLabel": "17th Parallel",
+            "labelPos": "right"
+          },
+          {
+            "id": "saigon",
+            "num": 6,
+            "x": 310,
+            "y": 600,
+            "label": "Saigon & Cu Chi Tunnels",
+            "group": "primary",
+            "stageRef": "[5.4–5.5]",
+            "hint": "Check [5.4–5.5]: Southern capital near 250 km Cu Chi tunnels; fell to Northern tanks in April 1975.",
+            "check": "Saigon & Cu Chi: Guerrillas survived bombing in 250km tunnels; Tet (1968) shattered US support and Saigon fell in 1975.",
+            "mapLabel": "Saigon & Cu Chi",
+            "labelPos": "right"
+          }
+        ],
+        "routes": [
+          {
+            "id": "inchon_strike",
+            "d": "M 538 250 Q 550 232 566 220",
+            "label": "UN Inchon Sea Strike (Sept 1950)",
+            "style": "solid",
+            "color": "#1e3a8a",
+            "stageRef": "[5.2]",
+            "hint": "Check [5.2]: MacArthur’s sea landing outflanking Pusan.",
+            "check": "MacArthur landed UN troops behind enemy lines at Inchon, pushing North Korean troops back toward China."
+          },
+          {
+            "id": "ho_chi_minh_trail",
+            "d": "M 296 462 Q 282 522 302 586",
+            "label": "Ho Chi Minh Trail",
+            "style": "dashed",
+            "color": "#9a3412",
+            "stageRef": "[5.4]",
+            "hint": "Check [5.4]: Inland jungle supply network carrying troops & arms south through Laos and Cambodia.",
+            "check": "Ho Chi Minh Trail: Hidden jungle supply routes kept Vietcong guerrillas armed despite heavy US bombing."
+          }
+        ]
+      },
+      "cells": {
+        "split_0": {
+          "stageRef": "[5.1–5.3]",
+          "hint": "Check [5.1–5.3]: List communist northern states vs US-backed southern allies.",
+          "check": "Communist: USSR, PRC (1949), N. Korea, N. Vietnam. US-backed: S. Korea, S. Vietnam, Japan, Taiwan, Thailand, Philippines."
+        },
+        "split_1": {
+          "stageRef": "[5.2, 5.4]",
+          "hint": "Contrast conventional sea power at Inchon with guerrilla supply lines inland.",
+          "check": "Inchon was a sudden conventional sea strike; the Ho Chi Minh Trail hid supplies under jungle canopy through Laos and Cambodia."
+        }
+      },
+      "prompts": [
+        {
+          "id": "Q1",
+          "stageRef": "[5.4]",
+          "hint": "Read Dr Đặng Thùy Trâm’s words about young villagers refusing surrender despite bombs.",
+          "check": "Her diary shows heavy bombing and Agent Orange angered rural families and strengthened local nationalism rather than breaking willpower."
+        },
+        {
+          "id": "Q2",
+          "stageRef": "[5.2, 5.5]",
+          "hint": "Compare open terrain/clear frontlines in Korea ([5.2]) with guerrilla tunnels, Tet 1968 TV shock, and 1973 withdrawal ([5.4–5.5]).",
+          "check": "Korea had open battlefronts where UN troops held the 38th Parallel, whereas Vietnam’s jungle tunnels, Tet 1968 TV shock, and anti-war protests forced a total US exit by 1975."
+        }
+      ]
+    },
+    "lesson_6": {
+      "archetype": "paradox_comparison_matrix",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[6.2]",
+          "hint": "Check [6.2]: How did slow factories, Afghanistan, and military spending strain the USSR?",
+          "check": "Brezhnev’s economy lagged behind Western tech; Afghanistan bled troops for 10 years, and 'Star Wars' crushed Soviet budgets."
+        },
+        "r0_c2": {
+          "stageRef": "[6.2]",
+          "hint": "Check [6.2]: Give exact dates/figures for Afghanistan and military wealth.",
+          "check": "Dec 1979 Afghanistan invasion (10-year war vs US-armed mujahideen); weapons swallowed ~25% of Soviet wealth; Reagan’s 1980s 'Star Wars'."
+        },
+        "r1_c1": {
+          "stageRef": "[6.3]",
+          "hint": "Check [6.3]: How did Glasnost, Perestroika, and ending the Brezhnev Doctrine weaken central rule?",
+          "check": "Glasnost freed critics; Perestroika disrupted supplies; scrapping the Brezhnev Doctrine ended fear of Soviet tank intervention."
+        },
+        "r1_c2": {
+          "stageRef": "[6.3]",
+          "hint": "Check [6.3]: Name the 1985 policies and the Doctrine Gorbachev dropped.",
+          "check": "1985 Glasnost (openness) & Perestroika (restructuring); Sinatra Doctrine replaced the 1968 Brezhnev Doctrine."
+        },
+        "r2_c1": {
+          "stageRef": "[6.4]",
+          "hint": "Check [6.4]: How did peaceful unions, border openings, and street crowds topple Eastern regimes?",
+          "check": "Showed peaceful strikes and mass protests could overturn communist governments once Soviet tanks stayed away."
+        },
+        "r2_c2": {
+          "stageRef": "[6.4]",
+          "hint": "Check [6.4]: Name Poland’s union (June 1989), Hungary’s border (Sept 1989), and 9 Nov 1989.",
+          "check": "Solidarity (Lech Wałęsa, June 1989); Hungary opened Austria border (Sept 1989); Schabowski’s 9 Nov 1989 TV blunder opened the Berlin Wall."
+        }
+      },
+      "prompts": [
+        {
+          "id": "debate_0",
+          "stageRef": "[6.3–6.4]",
+          "hint": "Check [6.3]: Recall Gorbachev’s pledge to replace the Brezhnev Doctrine with the Sinatra Doctrine.",
+          "check": "Gorbachev refused to repeat 1956/1968 tank crackdowns; peaceful 'No violence!' discipline left troops no excuse to shoot."
+        },
+        {
+          "id": "debate_1",
+          "stageRef": "[6.5]",
+          "hint": "Check [6.5]: What happened to Gorbachev and Boris Yeltsin in August–December 1991?",
+          "check": "1989 freed satellite states, yet the USSR still existed until hardliners’ failed August 1991 coup and Yeltsin’s defence broke all 15 republics apart on 25 Dec 1991."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[6.1–6.5]",
+          "hint": "Balance internal economic/reform decay ([6.2–6.3]) against external US pressure and citizen marches ([6.4]).",
+          "check": "Internal stagnation and Afghanistan hollowed out Soviet strength first; Reagan’s arms race sped up the cash crisis, and Gorbachev’s 'no tanks' policy let citizen protests finish it."
+        }
+      ]
+    },
+    "lesson_7": {
+      "archetype": "historian_extract_audit",
+      "cells": {
+        "r0_c1": {
+          "stageRef": "[7.1, 7.5]",
+          "hint": "Check [7.1, 7.5]: How did MAD and bloc borders prevent war inside Europe?",
+          "check": "NATO and Warsaw Pact armies faced each other for 46 years without a direct US–Soviet shooting war in Berlin or Central Europe."
+        },
+        "r0_c2": {
+          "stageRef": "[7.3]",
+          "hint": "Check [7.3]: What did the Stasi and Iron Curtain walls do to Europeans behind the peace?",
+          "check": "MAD spared Western capitals from war, yet East Europeans lived under Stasi surveillance, secret police, and border walls."
+        },
+        "r1_c1": {
+          "stageRef": "[7.5]",
+          "hint": "Check [7.5]: How could Gaddis explain regional wars as 'contained' rather than WWIII?",
+          "check": "Superpowers avoided direct nuclear clashes with each other even during regional crises."
+        },
+        "r1_c2": {
+          "stageRef": "[7.2–7.3]",
+          "hint": "Check [7.2–7.3]: Cite the Global South death toll, Korea, Vietnam, and CIA/KGB coups.",
+          "check": "20+ million died in proxy wars (3m Korea, 2m+ Vietnam, Congo, Angola) plus CIA coups in Iran (1953) & Guatemala (1954)."
+        },
+        "r2_c1": {
+          "stageRef": "[7.4]",
+          "hint": "Check [7.4]: How did space competition (Sputnik 1957, Apollo 11 1969) channel rivalry away from war?",
+          "check": "Sputnik 1 (1957), Gagarin (1961), and Apollo 11 (1969) turned superpower rivalry into technological prestige."
+        },
+        "r2_c2": {
+          "stageRef": "[7.4–7.5]",
+          "hint": "Check [7.4]: How did space rockets double as military weapons, and what fear did nuclear testing spread?",
+          "check": "Rockets carried nuclear warheads while home bunker manuals and atmospheric tests spread radiation and atomic fear worldwide."
+        }
+      },
+      "prompts": [
+        {
+          "id": "factor",
+          "stageRef": "[7.1–7.5]",
+          "hint": "Look closely at the third option: 'Safe North, Deadly Global South'.",
+          "check": "'Safe North, Deadly Global South' (or 'Misleading Eurocentric Myth') best fits: nuclear deterrence kept Europe cold while killing 20+ million across Asia, Africa, and Latin America."
+        },
+        {
+          "id": "bottomSource",
+          "stageRef": "[7.1–7.4]",
+          "hint": "Read the date (April 1954) and islands poisoned by Castle Bravo radioactive ash.",
+          "check": "Even in 'peacetime', US H-bomb tests poisoned Marshallese islanders with radioactive fallout—proving deterrence harmed Pacific peoples directly."
+        }
+      ]
+    }
+  }
+}
