@@ -19,6 +19,7 @@
  * Usage:
  *   node scripts/sync_pdfs_to_r2.mjs --dry-run
  *   node scripts/sync_pdfs_to_r2.mjs
+ *   node scripts/sync_pdfs_to_r2.mjs --clean-after-sync
  *   node scripts/sync_pdfs_to_r2.mjs --verify-remote
  *   node scripts/sync_pdfs_to_r2.mjs --prefix=american_west
  *   node scripts/sync_pdfs_to_r2.mjs --bucket=hrh-media --concurrency=8
@@ -68,6 +69,7 @@ function parseArgs(argv) {
     dryRun: false,
     force: false,
     verifyRemote: false,
+    cleanAfterSync: false,
     prefix: '',
     bucket: process.env.R2_BUCKET || 'hrh-media',
     concurrency: Math.max(1, Math.min(32, Number(process.env.R2_PDF_SYNC_CONCURRENCY || 8) || 8)),
@@ -80,6 +82,7 @@ function parseArgs(argv) {
     if (arg === '--dry-run') opts.dryRun = true;
     else if (arg === '--force') opts.force = true;
     else if (arg === '--verify-remote') opts.verifyRemote = true;
+    else if (arg === '--clean-after-sync') opts.cleanAfterSync = true;
     else if (arg.startsWith('--prefix=')) opts.prefix = arg.slice('--prefix='.length).replace(/^\/+/, '');
     else if (arg.startsWith('--bucket=')) opts.bucket = arg.slice('--bucket='.length).trim();
     else if (arg.startsWith('--concurrency=')) {
@@ -387,7 +390,50 @@ async function main() {
     console.log(`[r2-pdf-sync] Found ${remoteMap.size.toLocaleString()} existing PDF object(s) in R2.`);
   }
 
+function cleanSyncedLocalPdfs(items) {
+  let removed = 0;
+  let freedBytes = 0;
+  const touchedDirs = new Set();
+
+  for (const item of items) {
+    try {
+      if (fs.existsSync(item.fullPath)) {
+        fs.unlinkSync(item.fullPath);
+        removed++;
+        freedBytes += item.bytes || 0;
+        touchedDirs.add(path.dirname(item.fullPath));
+      }
+    } catch (err) {
+      console.warn(`[r2-pdf-sync] Could not remove local PDF ${item.relPath}: ${err.message}`);
+    }
+  }
+
+  // Prune empty subdirectories inside public/pdfs/ (never remove public/pdfs/ itself)
+  const resolvedRoot = path.resolve(PDFS_DIR);
+  const sortedDirs = [...touchedDirs].sort((a, b) => b.length - a.length);
+  for (const dir of sortedDirs) {
+    let curr = path.resolve(dir);
+    while (curr !== resolvedRoot && curr.startsWith(resolvedRoot + path.sep)) {
+      try {
+        if (fs.existsSync(curr) && fs.readdirSync(curr).length === 0) {
+          fs.rmdirSync(curr);
+          curr = path.dirname(curr);
+        } else {
+          break;
+        }
+      } catch {
+        break;
+      }
+    }
+  }
+
+  console.log(
+    `[r2-pdf-sync] Cleaned ${removed.toLocaleString()} local PDF(s) from public/pdfs/ (${(freedBytes / (1024 * 1024)).toFixed(1)} MB freed).`,
+  );
+}
+
   const toUpload = [];
+  const syncedLocalFiles = [];
   let skippedUnchanged = 0;
 
   for (const item of files) {
@@ -400,6 +446,7 @@ async function main() {
       prev.mtimeMs === item.mtimeMs
     ) {
       skippedUnchanged++;
+      syncedLocalFiles.push(item);
       continue;
     }
     const { sha256, md5 } = hashFile(item.fullPath);
@@ -418,11 +465,13 @@ async function main() {
             uploadedAt: prev?.uploadedAt || new Date().toISOString(),
           };
           skippedUnchanged++;
+          syncedLocalFiles.push(item);
           continue;
         }
       } else if (prev && prev.sha256 === sha256 && prev.bytes === item.bytes) {
         manifestFiles[item.r2Key] = { ...prev, mtimeMs: item.mtimeMs };
         skippedUnchanged++;
+        syncedLocalFiles.push(item);
         continue;
       }
     }
@@ -441,6 +490,11 @@ async function main() {
         console.log(`  PUT ${item.r2Key} (${(item.bytes / (1024 * 1024)).toFixed(2)} MB, ${PDF_META.contentType})`);
       }
     }
+    if (opts.cleanAfterSync) {
+      console.log(
+        `[r2-pdf-sync] Dry-run: --clean-after-sync would remove ${files.length.toLocaleString()} local PDF(s) from public/pdfs/ after sync.`,
+      );
+    }
     console.log('[r2-pdf-sync] Dry-run complete (no network requests sent).');
     return;
   }
@@ -450,6 +504,9 @@ async function main() {
       saveManifest({ version: 1, bucket: opts.bucket, updatedAt: new Date().toISOString(), files: manifestFiles });
     }
     console.log('[r2-pdf-sync] All PDF assets are already up to date in R2.');
+    if (opts.cleanAfterSync && syncedLocalFiles.length > 0) {
+      cleanSyncedLocalPdfs(syncedLocalFiles);
+    }
     return;
   }
 
@@ -478,6 +535,7 @@ async function main() {
           mtimeMs: item.mtimeMs,
           uploadedAt: new Date().toISOString(),
         };
+        syncedLocalFiles.push(item);
         completed++;
         if (completed % 25 === 0 || completed === toUpload.length) {
           const elapsedSec = Math.max(0.1, (Date.now() - startTime) / 1000);
@@ -516,6 +574,10 @@ async function main() {
   console.log(
     `[r2-pdf-sync] Finished in ${elapsedSec}s: ${completed.toLocaleString()} uploaded, ${skippedUnchanged.toLocaleString()} skipped, ${failed} failed.`,
   );
+
+  if (opts.cleanAfterSync && syncedLocalFiles.length > 0) {
+    cleanSyncedLocalPdfs(syncedLocalFiles);
+  }
 
   if (failed > 0) {
     console.error('[r2-pdf-sync] Sample errors:', errors.slice(0, 5));

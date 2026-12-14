@@ -13,6 +13,8 @@ scratch/
 *backup*
 *temp*
 public/pdfs/.build_cache.json
+public/pdfs/**/*.pdf
+public/pdfs/*.pdf
 public/master_visual_audit_gallery.html
 admin_internal/
 *department_development_plan*
