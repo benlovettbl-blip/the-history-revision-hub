@@ -700,8 +700,8 @@ export const ICONIC_LESSON_VISUALS = {
     l5_mansa_musa_mali_timbuktu: {
       cardImage: "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
       cardPosition: "center 40%",
-      heroCameo: "/images/medieval_world_connected/l05_src_e_catalan_musa_detail.jpg",
-      cameoAlt: "Detail of Mansa Musa crowned and enthroned with gold nugget on Abraham Cresques’s Catalan Atlas, c. 1375 (BnF, PD)",
+      heroCameo: "/images/medieval_world_connected/l05_cameo_timbuktu_astronomy_math.jpg",
+      cameoAlt: "Double-folio Timbuktu astronomy and mathematics manuscript written in Maghrebi Arabic script with red-and-black zodiac wheels and lunar calculation charts (Public Domain)",
     },
     l6_connected_worlds_before_1500: {
       cardImage: "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",

@@ -963,43 +963,43 @@
     "mwc_l5_cameo": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Audio Tour (0:40)",
+      "ctaLabel": "Audio Tour (0:44)",
       "matchSourceIds": [
         "medieval_world_connected_l5_mansa_musa_mali_timbuktu_cameo"
       ],
-      "title": "An African Emperor Painted Through European Eyes",
-      "eyebrow": "PORTRAIT CLUE • MANSA MUSA (C. 1375)",
-      "image": "/images/medieval_world_connected/l05_src_e_catalan_musa_detail.jpg",
+      "title": "Mapping Stars & Numbers in Timbuktu",
+      "eyebrow": "ARTEFACT CLUE • TIMBUKTU SCHOLARSHIP",
+      "image": "/images/medieval_world_connected/l05_cameo_timbuktu_astronomy_math.jpg",
       "audio": "/audio/source_tours/mwc_l5_cameo.mp3",
-      "credit": "Close detail of Mansa Musa from Abraham Cresques’s Catalan Atlas, c. 1375 (BnF, Public Domain).",
-      "durationSec": 39.6,
+      "credit": "Double-folio Timbuktu astronomy and mathematics manuscript with zodiac wheels and lunar tables in Maghrebi Arabic script (Public Domain).",
+      "durationSec": 43.5,
       "beats": [
         {
           "id": "b1",
-          "label": "1. A European Crown in Mali?",
+          "label": "1. Circles Mapping the Sky",
           "startSec": 0,
-          "scale": 2.15,
-          "originX": 54,
-          "originY": 16,
-          "subtitle": "Wait a second — look closely at what Mansa Musa is wearing on his head and holding in his left hand: a European gold crown and a French-style fleur-de-lis sceptre."
+          "scale": 2.1,
+          "originX": 25,
+          "originY": 46,
+          "subtitle": "Trace the bold black and terracotta-red wheels stacked on the left page. In neat Maghrebi Arabic script, Timbuktu astronomers divided the zodiac into twelve constellations and four classical elements."
         },
         {
           "id": "b2",
-          "label": "2. Drawing What He Never Saw",
-          "startSec": 13.7,
-          "scale": 2.1,
-          "originX": 26,
-          "originY": 26,
-          "subtitle": "The Majorcan mapmaker who painted him had never crossed the Sahara. To show European viewers that this Black African king was a mighty equal, he borrowed familiar royal symbols."
+          "label": "2. Calculating Lunar Mansions",
+          "startSec": 13.8,
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 36,
+          "subtitle": "Now look across to the big multi-ringed wheel on the right page. Radial red spokes plot the lunar mansions through every month, blending Islamic star science with West African seasonal timing."
         },
         {
           "id": "b3",
-          "label": "3. The Story Behind the Myth",
-          "startSec": 27,
-          "scale": 1.6,
-          "originX": 50,
-          "originY": 56,
-          "subtitle": "Now look at his bare crossed feet on the cushioned throne. What did eyewitnesses in Cairo and Timbuktu actually see when Mali’s ruler came to town?"
+          "label": "3. Scholarship Beyond Gold",
+          "startSec": 28.6,
+          "scale": 1.9,
+          "originX": 76,
+          "originY": 74,
+          "subtitle": "Drop your eyes to the mathematical worked notes below it. Generations of scholars copied science across Timbuktu’s family libraries — proving Mali’s fame rested on deep learning, not just gold."
         }
       ]
     },

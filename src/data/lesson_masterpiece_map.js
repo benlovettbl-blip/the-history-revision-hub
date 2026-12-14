@@ -1008,6 +1008,69 @@ export const MASTERPIECE_IMAGE_INDEX = {
     kind: 'artefact',
     ks2Safe: true,
   },
+  med_kt5_l53_banner_sargent_gassed_1919: {
+    id: 'sargent_gassed',
+    shortTitle: 'Gassed',
+    duration: '1:51',
+    kind: 'painting',
+    ks2Safe: false,
+  },
+  l11_banner_antislavery_1840: {
+    id: 'haydon_antislavery_1840',
+    shortTitle: 'Anti-Slavery Convention (1840)',
+    duration: '1:57',
+    kind: 'painting',
+    ks2Safe: false,
+  },
+  cme_l10_banner_ein_el_hilweh_children_1982: {
+    id: 'parallel_cme_1982_border_children',
+    shortTitle: '1981–82: Rubble & Shelter',
+    duration: '2:15',
+    kind: 'parallel_witness',
+    ks2Safe: false,
+  },
+  l03_banner_napoleon_alps_david: {
+    id: 'david_napoleon_alps_1801',
+    shortTitle: 'Napoleon Crossing the Alps',
+    duration: '1:48',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  l03_b3_goya_third_of_may_1808: {
+    id: 'goya_third_of_may',
+    shortTitle: 'The Third of May 1808',
+    duration: '2:13',
+    kind: 'painting',
+    ks2Safe: false,
+  },
+  coppergate_helmet_york: {
+    id: 'coppergate_helmet_c775',
+    shortTitle: 'Coppergate Helmet',
+    duration: '1:22',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  l05_banner_catalan_atlas_mansa_musa: {
+    id: 'catalan_atlas_mansa_musa_1375',
+    shortTitle: 'Mansa Musa (Catalan Atlas)',
+    duration: '1:50',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  usa_l01_banner_jim_crow_cinema_belzoni_ms: {
+    id: 'wolcott_belzoni_jim_crow_cinema_1939',
+    shortTitle: 'Belzoni Jim Crow Cinema',
+    duration: '1:44',
+    kind: 'artefact',
+    ks2Safe: false,
+  },
+  l10_banner_pentagon_protest_1967: {
+    id: 'pentagon_flower_power_1967',
+    shortTitle: 'Pentagon Flower Protest (1967)',
+    duration: '1:53',
+    kind: 'artefact',
+    ks2Safe: false,
+  },
 };
 
 export function getMasterpiecesForLesson(unitId, lessonId) {
@@ -1072,4 +1135,20 @@ export function findMasterpieceByImagePath(imgPath = '') {
     }
   }
   return null;
+}
+
+export function findMasterpieceByExactImagePath(imgPath = '') {
+  const raw = String(imgPath || '').trim();
+  if (!raw) return null;
+  const stem = raw
+    .split('?')[0]
+    .split('#')[0]
+    .split('/')
+    .pop()
+    .toLowerCase()
+    .replace(/\.[a-z0-9]+$/, '');
+  if (!stem) return null;
+  const hit = MASTERPIECE_IMAGE_INDEX[stem];
+  if (!hit) return null;
+  return PENDING_STUDIO_AUDIO_IDS.has(hit.id) ? null : hit;
 }

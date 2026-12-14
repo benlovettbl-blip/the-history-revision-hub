@@ -3,6 +3,7 @@ import { CATCH_THE_AI_LESSON_MAP } from '../data/catch_the_ai_lesson_map.js';
 import {
   getMasterpiecesForLesson,
   findMasterpieceByImagePath,
+  findMasterpieceByExactImagePath,
 } from '../data/lesson_masterpiece_map.js';
 import { generateKeyIndividualEmbedHTML } from '../key_individuals.js';
 import { appStore } from './store.js';
@@ -1161,10 +1162,39 @@ export function renderLesson(lesson) {
   const bannerTourSolemn = bannerTour ? isSolemnTour(bannerTour, unitId) : false;
   const cameoTourSolemn = cameoTour ? isSolemnTour(cameoTour, unitId) : false;
 
+  const formatTourDurationShort = (tour) => {
+    const secs = Number(tour && tour.durationSec);
+    if (!Number.isFinite(secs) || secs <= 0) return '';
+    const total = Math.round(secs);
+    const m = Math.floor(total / 60);
+    const s = total % 60;
+    return `${m}:${s < 10 ? '0' : ''}${s}`;
+  };
+
+  const bannerMatchedMp = bannerTour
+    ? findMasterpieceByExactImagePath(bannerTour.image) || findMasterpieceByExactImagePath(resolvedHeroImage)
+    : null;
+  const cameoMatchedMp = cameoTour
+    ? findMasterpieceByExactImagePath(cameoTour.image) || findMasterpieceByExactImagePath(cameoImageUrl)
+    : null;
+  const bannerHasOverlap = Boolean(
+    bannerMatchedMp && lessonMasterpieces.some((mp) => mp.id === bannerMatchedMp.id),
+  );
+  const bannerDurLabel = formatTourDurationShort(bannerTour);
+  const cameoDurLabel = formatTourDurationShort(cameoTour);
+  const bannerListenLabel = bannerTourSolemn
+    ? `Archival Context${bannerDurLabel ? ` (${bannerDurLabel})` : ''}`
+    : `Enter the Scene${bannerDurLabel ? ` (${bannerDurLabel})` : ''}`;
+  const bannerListenTitle = bannerHasOverlap
+    ? `Quick scene-setter${bannerDurLabel ? ` (${bannerDurLabel})` : ''} — or choose Go Deeper for the full Two-Voice Story`
+    : bannerTourSolemn
+      ? `Quick archival context for this photograph${bannerDurLabel ? ` (${bannerDurLabel})` : ''}`
+      : `Enter the Scene — quick audio opener for this image${bannerDurLabel ? ` (${bannerDurLabel})` : ''}`;
+
   const bannerListenBtnHtml = bannerTour
-    ? `<button type="button" class="btn-banner-listen" data-action="open-source-tour" data-tour-id="${bannerTour.id}" title="${bannerTourSolemn ? 'Listen to archival context for this photograph' : 'Listen to short audio guide for this image'}">
+    ? `<button type="button" class="btn-banner-listen" data-action="open-source-tour" data-tour-id="${bannerTour.id}" title="${bannerListenTitle}">
         <i class="fas fa-headphones" aria-hidden="true"></i>
-        <span>${bannerTourSolemn ? 'Archival Context' : 'Image Tour'}</span>
+        <span>${bannerListenLabel}</span>
       </button>`
     : '';
 
@@ -1204,6 +1234,9 @@ export function renderLesson(lesson) {
     const isParallel = mp.kind === 'parallel_witness';
     const isCartoon = mp.kind === 'cartoon';
     const isArtefact = mp.kind === 'artefact';
+    const isBannerOverlap = Boolean(bannerMatchedMp && bannerMatchedMp.id === mp.id);
+    const isCameoOverlap = Boolean(cameoMatchedMp && cameoMatchedMp.id === mp.id);
+    const isHeroOverlap = isBannerOverlap || isCameoOverlap;
     const prefix = isParallel
       ? 'Parallel Witness'
       : isCartoon
@@ -1218,10 +1251,24 @@ export function renderLesson(lesson) {
         : isArtefact
           ? 'fas fa-landmark'
           : 'fas fa-palette';
+    let mpLabel = `${prefix}: ${mp.shortTitle} (${mp.duration})`;
+    let mpTitle = `Open ${mpLabel}`;
+    if (isHeroOverlap) {
+      if (isParallel) {
+        mpLabel = `Go Deeper: Parallel Witness (${mp.duration})`;
+      } else if (isBannerOverlap && lessonMasterpieces.length === 1) {
+        mpLabel = `Go Deeper: Two-Voice Story (${mp.duration})`;
+      } else {
+        mpLabel = `Go Deeper: Two-Voice · ${mp.shortTitle} (${mp.duration})`;
+      }
+      mpTitle = `Go Deeper: full Two-Voice Story on ${mp.shortTitle} (${mp.duration})`;
+    }
     return {
       isParallel,
+      isHeroOverlap,
       mpIcon,
-      mpLabel: `${prefix}: ${mp.shortTitle} (${mp.duration})`,
+      mpLabel,
+      mpTitle,
     };
   };
 
@@ -1230,9 +1277,9 @@ export function renderLesson(lesson) {
       ? (() => {
           const mpBtnsHtml = lessonMasterpieces
             .map((mp) => {
-              const { isParallel, mpIcon, mpLabel } = formatMasterpiecePillMeta(mp);
+              const { isParallel, isHeroOverlap, mpIcon, mpLabel, mpTitle } = formatMasterpiecePillMeta(mp);
               return `
-                <button type="button" class="lesson-hero-inline-pill${isParallel ? ' is-parallel-witness' : ''}" data-action="open-masterpiece" data-source-id="${mp.id}" title="Open ${mpLabel}">
+                <button type="button" class="lesson-hero-inline-pill${isParallel ? ' is-parallel-witness' : ''}${isHeroOverlap ? ' is-go-deeper' : ''}" data-action="open-masterpiece" data-source-id="${mp.id}"${isHeroOverlap ? ' data-overlap-role="go-deeper"' : ''} title="${mpTitle}">
                   <i class="${mpIcon}" aria-hidden="true"></i>
                   <span>${mpLabel}</span>
                 </button>
@@ -1257,14 +1304,14 @@ export function renderLesson(lesson) {
           cameoTour
             ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${cameoTour.id}" style="background: rgba(15, 23, 42, 0.85); color: #f8fafc; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.76rem; font-weight: 700; cursor: pointer; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
                 <i class="fas fa-user-circle" style="color: ${cameoTourSolemn ? '#cbd5e1' : '#e2e8f0'};"></i>
-                <span>Portrait Clue</span>
+                <span>Portrait Clue${cameoDurLabel ? ` (${cameoDurLabel})` : ''}</span>
               </button>`
             : ''
         }
         ${lessonMasterpieces
           .map((mp) => {
-            const { isParallel, mpIcon, mpLabel } = formatMasterpiecePillMeta(mp);
-            return `<button type="button" class="hrh-lesson-masterpiece-pill" data-action="open-masterpiece" data-source-id="${mp.id}" style="background: rgba(15, 23, 42, 0.9); color: ${isParallel ? '#e2e8f0' : '#fef3c7'}; border: 1px solid ${isParallel ? 'rgba(148,163,184,0.55)' : 'rgba(251,191,36,0.55)'}; border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
+            const { isParallel, isHeroOverlap, mpIcon, mpLabel, mpTitle } = formatMasterpiecePillMeta(mp);
+            return `<button type="button" class="hrh-lesson-masterpiece-pill${isHeroOverlap ? ' is-go-deeper' : ''}" data-action="open-masterpiece" data-source-id="${mp.id}"${isHeroOverlap ? ' data-overlap-role="go-deeper"' : ''} title="${mpTitle}" style="background: rgba(15, 23, 42, 0.9); color: ${isParallel ? '#e2e8f0' : '#fef3c7'}; border: 1px solid ${isParallel ? 'rgba(148,163,184,0.55)' : 'rgba(251,191,36,0.55)'}; border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
               <i class="${mpIcon}" style="color: ${isParallel ? '#cbd5e1' : '#fbbf24'};"></i>
               <span>${mpLabel}</span>
             </button>`;
@@ -3948,7 +3995,12 @@ export function renderLesson(lesson) {
         mapBlock.id || `hotspot-map-${mIndex}${isStageHook ? '-hook' : ''}`,
       ).replace(/[^a-zA-Z0-9_-]/g, '-');
       const mapImgSrc = getAssetUrl(mapBlock.image || mapBlock.src || mapBlock.image_url || '');
-      const hotspots = (Array.isArray(mapBlock.hotspots) ? mapBlock.hotspots : []).map(
+      const rawHotspots = Array.isArray(mapBlock.hotspots)
+        ? mapBlock.hotspots
+        : Array.isArray(mapBlock.pins)
+          ? mapBlock.pins
+          : [];
+      const hotspots = rawHotspots.map(
         (s, sIdx) => {
           const x = Number.isFinite(Number(s.x)) ? Number(s.x) : 50;
           const y = Number.isFinite(Number(s.y)) ? Number(s.y) : 50;
