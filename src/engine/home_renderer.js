@@ -3,7 +3,6 @@ import { renderKeyTopicLessonsHTML } from '../lesson_cards.js';
 import { renderCoverSourcesHTML } from '../cover_sources.js';
 import { renderUnitSynopsis } from '../unit_synopses.js';
 import { getAssetUrl } from './assets.js';
-import { getUnitHeroDiptych } from '../data/unit_hero_diptychs.js';
 import {
   renderHeroCurricularLaunchpad,
   renderStickyUnitResourceBar,
@@ -229,9 +228,8 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
       </div>
     `;
   } else {
-    const diptych = getUnitHeroDiptych(activeUnitId);
     const heroImageUrl = resolveHeroImageUrl(data);
-    if (heroImageUrl || diptych) {
+    if (heroImageUrl) {
       const heroBgPos =
         data.cover_image_position ||
         HERO_POSITION_FALLBACKS[activeUnitId] ||
@@ -244,71 +242,29 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
       const safeUnitCoverCap = sanitizeCoverCaption(
         data.cover_caption || data.banner_caption || data.title,
       );
-      const hasCoverCaption = !diptych && Boolean(data.cover_caption || data.banner_caption);
+      const hasCoverCaption = Boolean(data.cover_caption || data.banner_caption);
       const unitCoverTour = getSourceTourForAsset(heroImageUrl, `${activeUnitId}_unit_cover`);
       const isSolemnCover = unitCoverTour ? isSolemnTour(unitCoverTour, activeUnitId) : false;
       const eyebrowText = resolveUnitHeroEyebrow(activeUnitId, data);
       const heroActionAttrs = unitCoverTour
         ? `data-action="open-source-tour" data-tour-id="${unitCoverTour.id}" data-src="${heroImageUrl}" data-caption="${safeUnitCoverCap}" style="cursor: pointer;"`
-        : diptych
-          ? `data-src="${heroImageUrl}"`
-          : `data-action="open-modal" data-src="${heroImageUrl}" data-caption="${safeUnitCoverCap}" style="cursor: zoom-in;"`;
+        : `data-action="open-modal" data-src="${heroImageUrl}" data-caption="${safeUnitCoverCap}" style="cursor: zoom-in;"`;
       const toolsInnerHTML = buildUnitCoverToolsHTML({
         unitCoverTour,
         isSolemnCover,
         heroImageUrl,
-        safeUnitCoverCap: diptych ? '' : safeUnitCoverCap,
+        safeUnitCoverCap,
         hasCoverCaption,
       });
 
-      let heroMediaInnerHTML = '';
-      let diptychCaptionBarHTML = '';
-      if (diptych) {
-        const leftUrl = getAssetUrl(diptych.left.image);
-        const rightUrl = getAssetUrl(diptych.right.image);
-        const leftFullCap = sanitizeCoverCaption(`${diptych.left.label}: ${diptych.left.caption}`);
-        const rightFullCap = sanitizeCoverCaption(`${diptych.right.label}: ${diptych.right.caption}`);
-        const leftScale = Number(diptych.left.scale) || 1;
-        const leftHoverScale = Number((leftScale * 1.03).toFixed(3));
-        const leftOrigin = diptych.left.origin || 'center';
-        const rightScale = Number(diptych.right.scale) || 1;
-        const rightHoverScale = Number((rightScale * 1.03).toFixed(3));
-        const rightOrigin = diptych.right.origin || 'center';
-        heroMediaInnerHTML = `
-          <div class="unit-home-hero-diptych-grid">
-            <button type="button" class="unit-home-hero-diptych-panel" data-action="open-modal" data-src="${leftUrl}" data-caption="${leftFullCap}" aria-label="${leftFullCap}">
-              <img src="${leftUrl}" alt="${leftFullCap}" fetchpriority="high" decoding="async" style="object-position: ${diptych.left.position || 'center'}; --diptych-scale: ${leftScale}; --diptych-hover-scale: ${leftHoverScale}; transform-origin: ${leftOrigin};" />
-            </button>
-            <div class="unit-home-hero-diptych-divider" aria-hidden="true"></div>
-            <button type="button" class="unit-home-hero-diptych-panel" data-action="open-modal" data-src="${rightUrl}" data-caption="${rightFullCap}" aria-label="${rightFullCap}">
-              <img src="${rightUrl}" alt="${rightFullCap}" fetchpriority="high" decoding="async" style="object-position: ${diptych.right.position || 'center'}; --diptych-scale: ${rightScale}; --diptych-hover-scale: ${rightHoverScale}; transform-origin: ${rightOrigin};" />
-            </button>
-          </div>
-          <div class="unit-home-hero-tools no-print">${toolsInnerHTML}</div>
-        `;
-        diptychCaptionBarHTML = `
-          <div class="unit-home-diptych-caption-bar" aria-label="Unit Cover Perspectives">
-            <button type="button" class="unit-home-diptych-cap-item" data-action="open-modal" data-src="${leftUrl}" data-caption="${leftFullCap}">
-              <span class="unit-home-diptych-cap-label">${diptych.left.label}</span>
-              <span class="unit-home-diptych-cap-text">${diptych.left.caption}</span>
-            </button>
-            <div class="unit-home-diptych-cap-sep" aria-hidden="true"></div>
-            <button type="button" class="unit-home-diptych-cap-item" data-action="open-modal" data-src="${rightUrl}" data-caption="${rightFullCap}">
-              <span class="unit-home-diptych-cap-label">${diptych.right.label}</span>
-              <span class="unit-home-diptych-cap-text">${diptych.right.caption}</span>
-            </button>
-          </div>
-        `;
-      } else {
-        heroMediaInnerHTML = `
-          <img class="unit-home-hero-bg-img" src="${heroImageUrl}" alt="" aria-hidden="true" fetchpriority="high" decoding="async" style="object-position: ${heroBgPos};" />
-          ${toolsInnerHTML ? `<div class="unit-home-hero-tools no-print">${toolsInnerHTML}</div>` : ''}
-        `;
-      }
+      const heroMediaInnerHTML = `
+        <img class="unit-home-hero-bg-img" src="${heroImageUrl}" alt="" aria-hidden="true" fetchpriority="high" decoding="async" style="object-position: ${heroBgPos};" />
+        ${toolsInnerHTML ? `<div class="unit-home-hero-tools no-print">${toolsInnerHTML}</div>` : ''}
+      `;
 
       const heroEnquiryText = String(data.enquiry_question || data.enquiry || 'Unit Enquiry').trim();
       headerHtml = `
-        <div class="unit-home-hero unit-home-hero-split${isKs2Hero ? ' is-ks2-unit-hero' : ''}${diptych ? ' is-diptych-hero' : ''}" data-unit-id="${activeUnitId}" ${heroActionAttrs}>
+        <div class="unit-home-hero unit-home-hero-split${isKs2Hero ? ' is-ks2-unit-hero' : ''}" data-unit-id="${activeUnitId}" ${heroActionAttrs}>
           <div class="unit-home-hero-content">
             <div class="unit-home-hero-eyebrow">${eyebrowText}</div>
             <h1 class="enquiry-title unit-home-hero-title${heroEnquiryText.length > 105 ? ' is-long-title' : ''}">
@@ -323,7 +279,6 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
             ${heroMediaInnerHTML}
           </div>
         </div>
-        ${diptychCaptionBarHTML}
         ${renderCoverSourcesHTML(data, true) ? `<div style="padding: 16px 26px 0 26px; background: white;">${renderCoverSourcesHTML(data, true)}</div>` : ''}
       `;
     } else {
