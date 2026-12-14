@@ -3237,80 +3237,313 @@ export const UNIT_RELIC_COLLECTIONS = {
   ks2_ww2: {
     unitId: 'ks2_ww2',
     title: 'World War II & The Home Front',
-    era: '1939–1945',
+    era: '1933–1945',
     keyStage: 'KS2',
+    curatorDebate: {
+      title: 'Settle the History Detectives’ Debate: What Helped People Survive World War II Most?',
+      prompt:
+        'Using these six unseen museum objects instead of official speeches alone, pick one object that supports each claim below—then write your own Museum Label.',
+      writtenRecordsTerm: 'official speeches',
+      claimA: {
+        label: 'Claim A · Clever Wartime Plans & Inventions',
+        text: 'Britain stayed safe mainly through smart government planning, new safety gear, firefighting tools, and secret codebreaking machines.',
+      },
+      claimB: {
+        label: 'Claim B · Everyday Kindness, Creativity & Teamwork',
+        text: 'Ordinary families, neighbours, toy-makers, and even brave animals kept hope alive through care, recycling, and helping one another.',
+      },
+      synthesis:
+        'Identity cards, baby anti-gas helmets, stirrup pumps, and Enigma rotors protected millions of lives across Britain. Yet these surviving objects prove survival depended just as much on everyday creativity and teamwork—parents stitching Christmas elephant toys from old cloth scraps, street neighbours working side by side with buckets of water, and wartime pigeons and dogs serving alongside families.',
+    },
     exhibits: [
       {
         id: 'ks2ww2_01',
         tier: 1,
-        name: 'British Civilian Gas Mask and Filter Tin',
-        date: '1939',
-        image: 'units/ks2_ww2/assets/gas_mask_box_1939.jpg',
-        archive: 'UK Wartime Civil Defence Collection',
+        lessonIndex: 0,
+        name: '1939 National Registration Identity Card',
+        date: 'September 1939',
+        lessonLink: 'Enquiries 1–2 · Outbreak & Evacuation',
+        accreditationCue: 'Complete Enquiry 1 or 2 Quick Recall (60%+) or Quiz',
+        image: 'images/ks2_ww2/museum_01_national_registration_card_1939.jpg',
+        archive: 'Imperial War Museums, London (D 1887)',
+        mysteryClues: [
+          { label: 'Cover', value: 'Folded stiff card stamped with the British Royal Coat of Arms' },
+          { label: 'Printing', value: 'Bold capital letters: “NATIONAL REGISTRATION IDENTITY CARD”' },
+          { label: 'Date', value: 'Issued to every British citizen on 29 September 1939' },
+        ],
+        mysteryPrompt:
+          'Before 1939, British people did not carry identity cards to go shopping or catch a train. Why did the government suddenly hand one of these folded brown cards to every man, woman, and child?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A wartime identity card tracking every citizen for rationing, evacuation, call-up, and security',
+            isMatch: true,
+            note: 'Spot on — on 29 September 1939 Britain counted every citizen so families could receive ration books, relocate evacuated children safely, and spot spies.',
+          },
+          {
+            id: 'b',
+            text: 'A train ticket printed only for children travelling to Lake Windermere in 1945',
+            isMatch: false,
+            note: 'Look at the printed title: it was a National Registration Identity Card issued to everyone in Britain at the start of the war in 1939.',
+          },
+          {
+            id: 'c',
+            text: 'A secret code sheet used inside Bletchley Park Hut 8',
+            isMatch: false,
+            note: 'Bletchley Park cipher keys were strictly secret; every family kept a National Registration Identity Card in a pocket or handbag.',
+          },
+        ],
         placard:
-          'In 1939, the British government gave every child and adult a rubber gas mask with a clear plastic window and a green metal filter tin. Children carried theirs everywhere in a small cardboard box on a string and practised putting them on in school playground drills.',
+          'On 29 September 1939—just weeks after Britain declared war—enumerators knocked on every front door in the country to register the population. Every person received a folded card like this one bearing a unique registration code and their home address. Citizens had to show it to collect their ration book, register evacuated children, or prove who they were to police and wardens.',
+        revealHeading: 'What War Maps Miss',
+        revealsWhatChroniclesMiss:
+          'History books often focus on tanks and planes, yet wartime life on the Home Front began with a tiny cardboard card in every pocket.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'An unused cover photo shows what the card looked like, not how a specific evacuated child felt carrying it.',
         whyItMatters:
-          'Shows how families and schools prepared to keep everyone safe on the British Home Front at the start of the war.',
+          'Shows how quickly everyday British life was organised for war in September 1939.',
       },
       {
         id: 'ks2ww2_02',
         tier: 2,
-        name: 'Helga Beck’s UK Kindertransport Identity Card',
-        date: '1939',
-        image: 'images/upgraded/ks2-ww2/l05_src1_kindertransport_uk_id_permit_1939.jpg',
-        archive: 'Kindertransport Archival Collection (Document No. 5218)',
+        lessonIndex: 5,
+        name: 'Baby’s Protective Anti-Gas Helmet',
+        date: '1939–1940',
+        lessonLink: 'Enquiries 1 & 6 · Civil Defence & The Blitz',
+        accreditationCue: 'Complete Enquiry 6 Quick Recall (60%+) or Quiz',
+        image: 'images/ks2_ww2/museum_02_baby_antigas_helmet_1940.jpg',
+        archive: 'Imperial War Museums, London (D 656)',
+        mysteryClues: [
+          { label: 'Shape', value: 'Padded canvas hood stretched over a light metal frame' },
+          { label: 'Front', value: 'Large clear plastic window so a parent could see inside' },
+          { label: 'Hose', value: 'Accordion rubber hand-bellows attached to pump fresh filtered air' },
+        ],
+        mysteryPrompt:
+          'Ordinary rubber gas masks did not fit babies or toddlers safely. Look closely at this padded canvas hood lying beside the hospital cot—how did nurses and parents keep a baby breathing clean air inside it?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A special wartime cradle built inside an Anderson garden shelter',
+            isMatch: false,
+            note: 'Look at the clear plastic window and metal hood frame—it wrapped directly around the baby’s head and shoulders.',
+          },
+          {
+            id: 'b',
+            text: 'A protective anti-gas helmet where a parent squeezed a rubber bellows to pump filtered air inside',
+            isMatch: true,
+            note: 'Exactly right — babies could not suck air through a heavy mask filter, so an adult squeezed the hand-pump to push clean air gently into the hood.',
+          },
+          {
+            id: 'c',
+            text: 'A leather flying helmet worn by Women’s Air Transport Auxiliary pilots',
+            isMatch: false,
+            note: 'Notice the white hospital cots and nurses teaching mothers—this helmet was designed strictly to protect babies under two.',
+          },
+        ],
         placard:
-          'Stamped by the British Foreign Office and marked “THIS DOCUMENT REQUIRES NO VISA”, this travel card allowed nine-year-old Helga Beck from Vienna to travel safely to Britain on a Kindertransport rescue train. Nearly 10,000 refugee children escaped danger thanks to volunteers and British foster families.',
+          'Standard civilian rubber gas masks could suffocate a tiny baby who lacked the lung strength to draw air through a filter. British engineers invented this hooded Protective Helmet instead. A parent placed the baby’s head and chest inside, sealed the canvas flap around the waist, watched through the clear window, and steadily squeezed a rubber bellows pump to push clean, filtered air inside.',
+        revealHeading: 'What Speeches Miss',
+        revealsWhatChroniclesMiss:
+          'Wartime posters looked brave and confident, while this hospital photograph reveals how carefully nurses and mothers had to prepare for the worst.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Because poison gas bombs were never dropped on British cities, this drill photo shows practice rather than an actual attack.',
         whyItMatters:
-          'Tells the real human story of courage, kindness, and rescue during the Kindertransport of 1938–39.',
+          'Brings home the real daily fear of air raids and how engineers adapted safety gear for the youngest children.',
       },
       {
         id: 'ks2ww2_03',
         tier: 3,
-        name: 'Indoor Steel Morrison Table Shelter Drawing',
+        lessonIndex: 7,
+        name: 'Hand-Operated Wartime Stirrup Pump',
         date: '1941',
-        image: 'units/ks2_ww2/assets/morrison_shelter_indoor_1941.jpg',
-        archive: 'Imperial War Museums, London',
+        lessonLink: 'Enquiries 6 & 8 · Blitz Fire-Watchers & Women at War',
+        accreditationCue: 'Complete Enquiry 8 Quick Recall (60%+) or Quiz',
+        image: 'images/ks2_ww2/museum_03_stirrup_pump_1941.jpg',
+        archive: 'Imperial War Museums, London (D 3581)',
+        mysteryClues: [
+          { label: 'Handle', value: 'Tall metal T-handle above a narrow vertical cylinder' },
+          { label: 'Hose', value: 'Long coiled rubber hose assembled by gloved factory workers' },
+          { label: 'Teamwork', value: 'Required one person to pump, one to fetch buckets, and one to aim' },
+        ],
+        mysteryPrompt:
+          'These women factory workers are building hundreds of simple hand-pumps with coiled rubber hoses. How did a basic metal pump inside a household water bucket help save whole streets during Blitz fire-bomb raids?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A bicycle tyre pump used exclusively by Land Girls on tractors',
+            isMatch: false,
+            note: 'Look at the heavy 30-foot coiled fire hose and metal stirrup foot-brace—this pump stood inside a bucket of water.',
+          },
+          {
+            id: 'b',
+            text: 'A machine used to pump floodwater out of London Underground Tube stations',
+            isMatch: false,
+            note: 'Stirrup pumps pushed water out through a narrow jet or fine spray to put out small roof fires before fire engines arrived.',
+          },
+          {
+            id: 'c',
+            text: 'A portable firefighting pump operated by three neighbours using buckets of water against incendiary bombs',
+            isMatch: true,
+            note: 'Spot on — fire engines could not reach every blazing roof, so street Fire Watchers teamed up in threes to pump water straight onto sparks and wooden beams.',
+          },
+        ],
         placard:
-          'Designed for families who did not have a garden for an Anderson shelter, the steel-topped Morrison shelter doubled as a kitchen table by day and a sturdy wire-meshed sleeping cage by night. In this Ministry of Information drawing, a father lifts the side mesh so his son can climb safely onto the mattress inside.',
+          'During the Blitz, enemy bombers dropped thousands of small incendiary fire-bombs designed to burn roofs and attics before fire brigades could arrive. Every British street formed Fire-Watcher teams armed with a cheap stirrup pump. One person held the pump steady in a bucket of water, a second pumped the handle up and down, and a third crawled forward to spray the flames.',
+        revealHeading: 'What Official Chronicles Miss',
+        revealsWhatChroniclesMiss:
+          'Newsreels often praised big fire engines, while this factory workbench shows both women war workers and ordinary neighbours keeping fires at bay.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A factory assembly photograph shows how pumps were built, not the smoke and danger faced by street Fire Watchers at night.',
         whyItMatters:
-          'Shows clever wartime engineering that protected families indoors during the night air raids of the Blitz.',
+          'Shows how everyday neighbourhood teamwork and women’s factory work saved British homes during the Blitz.',
       },
       {
         id: 'ks2ww2_04',
         tier: 4,
-        name: 'Wartime “Dig for Victory” Gardening Poster',
-        date: 'c. 1942',
-        image: 'units/ks2_ww2/assets/dig_for_victory_poster.jpg',
-        archive: 'The National Archives, Kew / Imperial War Museums',
+        lessonIndex: 6,
+        name: '“Make-Do and Mend” Recycled Christmas Elephant Toy',
+        date: 'December 1943',
+        lessonLink: 'Enquiry 7 · Rationing & Make-Do and Mend',
+        accreditationCue: 'Complete Enquiry 7 Quick Recall (60%+) or Quiz',
+        image: 'images/ks2_ww2/museum_04_makedo_christmas_dolls_1943.jpg',
+        archive: 'Imperial War Museums, London (D 17282)',
+        mysteryClues: [
+          { label: 'Design', value: 'Stuffed cloth mother elephant holding a tiny baby elephant' },
+          { label: 'Clothing', value: 'Patterned cotton apron skirt stitched from leftover dress scraps' },
+          { label: 'Occasion', value: 'Made in December 1943 when toy shops had almost empty shelves' },
+        ],
+        mysteryPrompt:
+          'By Christmas 1943, factories were busy making war supplies and new plastic or wooden toys were nearly impossible to buy. What does this handmade cloth elephant toy reveal about families during rationing?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Parents and volunteers recycled worn-out cloth scraps to make joyful Christmas gifts for children',
+            isMatch: true,
+            note: 'Yes — under the “Make-Do and Mend” campaign, families turned old curtains, jumper wool, and dress offcuts into beloved handmade toys.',
+          },
+          {
+            id: 'b',
+            text: 'An expensive luxury doll imported from Paris before 1939',
+            isMatch: false,
+            note: 'Look closely at the simple hand-sewn elephant ears and recycled floral apron—this was photographed in London in 1943 as wartime recycling.',
+          },
+          {
+            id: 'c',
+            text: 'A mascot carried by RAF pilots inside Spitfire cockpits',
+            isMatch: false,
+            note: 'This toy was crafted by civilians for children’s Christmas stockings when shop shelves were bare.',
+          },
+        ],
         placard:
-          'Adapted from Mary Tunbridge’s prize-winning artwork, this bright poster shows a young gardener marching out with a hoe and spade. Because enemy submarines threatened food ships crossing the Atlantic, families turned back gardens, school fields, and town parks into vegetable allotments.',
+          'Clothes were strictly rationed with coupons from 1941, and toy factories switched over to making wartime equipment. To give children a happy Christmas in 1943, British parents, grandparents, and women’s clubs joined the “Make-Do and Mend” campaign. Using leftover cotton curtain scraps, worn blankets, and old buttons, they stitched clever toys like this mother-and-baby elephant.',
+        revealHeading: 'What Ration Books Miss',
+        revealsWhatChroniclesMiss:
+          'Ration coupons tell us what families could not buy, while a handmade stuffed elephant shows the love and imagination that filled the gap.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A single studio photograph preserves one toy’s design, though we do not know the name of the child who unwrapped it on Christmas morning.',
         whyItMatters:
-          'Explains how growing potatoes, carrots, and cabbages at home helped feed Britain alongside food rationing.',
+          'Connects food and clothes rationing directly to children’s real memories of wartime childhood.',
       },
       {
         id: 'ks2ww2_05',
         tier: 5,
-        name: 'Women’s Land Army Tractor Driver Photograph',
-        date: 'c. 1943',
-        image: 'units/ks2_ww2/assets/land_girl_tractor_ww2.jpg',
-        archive: 'Imperial War Museums, London',
+        lessonIndex: 8,
+        name: 'Exploded Enigma Cipher Rotor Wheel',
+        date: '1940–1945',
+        lessonLink: 'Enquiry 9 · Bletchley Park Codebreakers',
+        accreditationCue: 'Complete Enquiry 9 Quick Recall (60%+) or Quiz',
+        image: 'images/ks2_ww2/museum_05_enigma_wired_rotor_cc0.jpg',
+        archive: 'National Cryptologic Museum (Public Domain / CC0)',
+        mysteryClues: [
+          { label: 'Ring', value: 'Silver alphabet or number wheel marked clearly 01 to 26' },
+          { label: 'Inside', value: 'Tangled bundle of green copper wires linking two sides in secret paths' },
+          { label: 'Pins', value: 'Twenty-six tiny brass spring pins around the notched black wheel' },
+        ],
+        mysteryPrompt:
+          'This palm-sized metal wheel looks like part of an old clock, yet cracking the secret inside its tangled green wires changed the course of World War II. Why did every single click of this wheel create such a huge puzzle for Bletchley Park?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A bicycle gear wheel built in Birmingham to save petrol',
+            isMatch: false,
+            note: 'Look at the 26 numbered positions and delicate green electrical wires—each wire scrambled a typed letter into another letter.',
+          },
+          {
+            id: 'b',
+            text: 'A scrambling rotor inside an Enigma machine that changed the secret letter code with every single keypress',
+            isMatch: true,
+            note: 'Spot on — every time an operator pressed a key, the rotor clicked forward one notch, scrambling the electrical path into billions of changing combinations.',
+          },
+          {
+            id: 'c',
+            text: 'A film reel from a London cinema newsreel projector',
+            isMatch: false,
+            note: 'Those 26 brass pins and internal wires belonged inside a German Enigma cipher machine.',
+          },
+        ],
         placard:
-          'Taken in original wartime colour, this photograph shows a “Land Girl” of the Women’s Land Army in her green wool jumper and beret perched on a farm tractor. With millions of men serving overseas, over 80,000 women worked on British farms ploughing fields, driving tractors, and bringing in the harvest.',
+          'Inside a German Enigma machine, three or four rotors like this sat side by side. Each rotor carried 26 brass pins connected through a maze of hidden wires. Every time a key was pressed, the first wheel turned one step—meaning typing “AAA” produced three completely different secret letters. Codebreakers at Bletchley Park used maths, captured rotors, and spinning Bombe machines to crack those daily settings.',
+        revealHeading: 'What Maps Miss',
+        revealsWhatChroniclesMiss:
+          'Battlefield maps show where ships sailed, while this single exposed rotor reveals the invisible battle of brains and electrical maths behind the scenes.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Inspecting one rotor shows how the Enigma scrambled letters, not the huge teamwork of thousands of WRNS women and mathematicians who broke it.',
         whyItMatters:
-          'Celebrates how women stepped into vital farming, factory, and flying jobs that kept Britain running throughout the war.',
+          'Makes Alan Turing and Bletchley Park’s codebreaking puzzle concrete and visual for young detectives.',
       },
       {
         id: 'ks2ww2_06',
         tier: 6,
-        name: 'Turing–Welchman Bombe Codebreaking Machine',
-        date: '1940–1945',
-        image: 'images/upgraded/ks2-ww2/l09_src1_bombe_bletchley_park_hires.jpg',
-        archive: 'Bletchley Park Museum, Buckinghamshire',
+        lessonIndex: null,
+        isSynthesisExhibit: true,
+        name: 'The PDSA Dickin Medal (“We Also Serve”)',
+        date: 'Instituted December 1943',
+        lessonLink: 'Hidden History · Courage Beyond Soldiers',
+        accreditationCue: 'Settle the History Detectives’ Debate below or finish a unit quiz',
+        image: 'images/ks2_ww2/museum_06_pdsa_dickin_medal_ogl.jpg',
+        archive: 'Museum of London / Portable Antiquities Scheme (OGL v1.0)',
+        mysteryClues: [
+          { label: 'Ribbon', value: 'Green, dark brown, and pale-blue striped ribbon representing water, earth, and sky' },
+          { label: 'Words', value: 'Embossed laurel wreath reading “For Gallantry” and “WE ALSO SERVE”' },
+          { label: 'Rule', value: 'Awarded 54 times in World War II—yet NO human soldier was ever allowed to win it' },
+        ],
+        mysteryPrompt:
+          'This bronze bravery medal was created in Britain in 1943 and carries the words “For Gallantry” and “WE ALSO SERVE”. Yet no human general, pilot, or sailor could ever earn it. Who won it—and what does it change about how we remember World War II?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'The highest wartime bravery medal for animals—awarded to pigeons, rescue dogs, horses, and a ship’s cat',
+            isMatch: true,
+            note: 'Brilliant — Maria Dickin created this medal for animals who saved human lives in wartime: 32 messenger pigeons (such as GI Joe and Paddy), 18 dogs (including Rip who sniffed out Blitz survivors), 3 police horses, and Simon the ship’s cat.',
+          },
+          {
+            id: 'b',
+            text: 'A prize given to British school gardens that grew the largest cabbages',
+            isMatch: false,
+            note: 'Notice the words “For Gallantry” and the green, brown, and blue ribbon standing for sea, land, and air service.',
+          },
+          {
+            id: 'c',
+            text: 'A medal awarded exclusively to top-secret Bletchley Park codebreakers in 1945',
+            isMatch: false,
+            note: 'Codebreakers were sworn to secrecy for decades; this medal honoured brave animals on the Home Front and battlefields.',
+          },
+        ],
         placard:
-          'Built to the designs of mathematicians Alan Turing and Gordon Welchman and operated day and night by Women’s Royal Naval Service (WRNS) teams at Bletchley Park, this giant wall of spinning colour-coded drums tested thousands of secret Enigma cipher settings every hour.',
+          'Founded in 1943 by animal charity pioneer Maria Dickin, the PDSA Dickin Medal is often called the animals’ Victoria Cross. During World War II, messenger pigeons flew coded SOS messages across storms, rescue dogs like Rip pulled trapped families out of bombed Blitz rubble, and horses kept calm beside firefighters. Awarded 54 times between 1943 and 1949, it reminds us that courage and teamwork reached every corner of wartime life.',
+        revealHeading: 'What Official Medals Miss',
+        revealsWhatChroniclesMiss:
+          'Military medals list commanders and regiments, while “We Also Serve” celebrates the rescue dogs, carrier pigeons, and everyday helpers who saved lives at home.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A medal honours extraordinary moments of bravery, though millions of ordinary pets and working animals also comforted families quietly without ever winning a medal.',
         whyItMatters:
-          'Reveals how teamwork, maths, and secret codebreaking at Bletchley Park saved countless lives and helped shorten the war.',
+          'Completes the unit with an unforgettable story of wartime loyalty, empathy, and teamwork.',
       },
     ],
   },

@@ -194826,6 +194826,20 @@
       "bytes": 1627577,
       "mtimeMs": 1797207244971,
       "uploadedAt": "2026-12-14T00:14:07.657Z"
+    },
+    "audio/source_tours/ks2_ww2_unit_cover_voice.mp3": {
+      "sha256": "34ce980ce4d9ddb3b3d22215ba25b09a0e8366114da0b8c061150ac79f8289d0",
+      "md5": "9e1cd53875ce28ca8ca962f607138932",
+      "bytes": 1141484,
+      "mtimeMs": 1797237839047,
+      "uploadedAt": "2026-12-14T08:44:44.928Z"
+    },
+    "audio/source_tours/ks2_ww2_unit_cover_score.mp3": {
+      "sha256": "dc9b1b2d1f10c237d963e24c27d1a556e41df497c17fb9964463e6200f076582",
+      "md5": "41d9deb8a185df53f8bf17aaa4a1371e",
+      "bytes": 1711900,
+      "mtimeMs": 1797237879407,
+      "uploadedAt": "2026-12-14T08:44:44.929Z"
     }
   }
 }

@@ -1,0 +1,276 @@
+{
+  "unitId": "ks2_ww2",
+  "id": "ks2_ww2_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "ks2_ww2_unit_cover"
+  ],
+  "title": "World War II & The Home Front — The Big Story (1933–1945)",
+  "eyebrow": "KS2 HISTORY DETECTIVES • 1933–1945",
+  "image": "/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg",
+  "credit": "Archival photographs & artefacts: Imperial War Museums (IWM Public Domain), National Cryptologic Museum (CC0), Museum of London (OGL v1.0) & The National Archives",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "KS2 HISTORY • 1933–1945",
+    "title": "World War II & The Home Front",
+    "subtitle": "How did ordinary families and children help Britain survive?"
+  },
+  "closingTitle": {
+    "eyebrow": "WORLD WAR II & THE HOME FRONT • 1933–1945",
+    "title": "How did ordinary people show courage, kindness, and teamwork from 1933 to 1945?",
+    "tagline": "Eleven Enquiries • Six Unseen Museum Clues • You Decide"
+  },
+  "scorePrompt": "Create a 125-second strictly instrumental warm BBC historical documentary orchestral chamber score for 1940s British Home Front history aimed at young learners. Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh brass blasts or scary horror sounds. Three-act emotional arc in G minor and B-flat major: Act 1 (0:00–0:32) opens gentle and nostalgic at 74 BPM with expressive solo piano and warm cello; Act 2 (0:32–0:85) brings in a crisp, hopeful vintage brushed snare pulse and lifting British pastoral strings building steady wartime teamwork momentum at 90 BPM; Act 3 (0:85–125) softens tenderly to solo piano and warm sustained strings with quiet compassion before resolving on a hopeful, glowing major chord. Mixed gently for crystal-clear voiceover.",
+  "endDilemma": {
+    "eyebrow": "UNIT LAUNCH • 60-SECOND PARTNER TALK",
+    "question": "Before we open Enquiry 1: What kept people going more during World War Two—clever wartime inventions and secret machines, or the everyday kindness and courage of ordinary families?",
+    "tip": "Pick one scene or museum clue you just spotted in the trailer and tell your partner your first detective guess—then investigate all eleven enquiries and solve all six unseen objects in the Unit Museum.",
+    "bookendNote": "Start of unit: share your first detective guess. End of unit: replay this trailer and see how many clues you can now explain!",
+    "museumCta": {
+      "unitId": "ks2_ww2",
+      "label": "Preview the 6 Museum Clues"
+    },
+    "enquiries": [
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Outbreak 1939 & Evacuation"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Jewish Life & Kindertransport (1933–39)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "The Blitz & Air Raid Shelters"
+      },
+      {
+        "index": 6,
+        "num": "7",
+        "title": "Dig for Victory & Women at War"
+      },
+      {
+        "index": 8,
+        "num": "9",
+        "title": "Secret Codebreakers at Bletchley"
+      },
+      {
+        "index": 9,
+        "num": "10",
+        "title": "VE Day & The Windermere Children"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Boxes in the Sun",
+      "eraBadge": "BRITAIN • 1939",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "warm, curious British storyteller leaning in for young history detectives, clear steady broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks2-ww2/l02_banner_evacuees_gas_masks_d824.jpg",
+      "objectPosition": "52% 42%",
+      "startScale": 1.78,
+      "scale": 1.48,
+      "originX": 52,
+      "originY": 42,
+      "pauseAfterSec": 0.1,
+      "text": "Look closely at these children walking hand in hand. Why are they carrying cardboard boxes over their shoulders on a sunny morning?"
+    },
+    {
+      "id": "b2",
+      "label": "2. Museum Clue #1",
+      "eraBadge": "MUSEUM CLUE #1 • 1939",
+      "speaker": "Museum Detective",
+      "voiceKey": "female_historian",
+      "style": "bright, engaged British female curator sharing an intriguing museum clue, warm clear volume, zero whispering",
+      "image": "/images/ks2_ww2/museum_01_national_registration_card_1939.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "And inside your classroom museum sits this folded brown card. Why did every person in Britain suddenly have to carry one in September 1939?"
+    },
+    {
+      "id": "b3",
+      "label": "3. Searchlights & Trains",
+      "eraBadge": "HOME FRONT • 1939–1940",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "vivid, steady British documentary narrator setting the scene of 1939 Britain, clear normal volume, zero whispering",
+      "image": "/images/upgraded/ks2-ww2/l01_banner_chelsea_searchlight_h1291.jpg",
+      "objectPosition": "45% 41%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 45,
+      "originY": 41,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "When war began in 1939, ordinary streets changed overnight. Giant searchlights swept the sky, and millions of children boarded trains to the countryside."
+    },
+    {
+      "id": "b4",
+      "label": "4. Journeys & Protection",
+      "eraBadge": "RESCUE & SAFETY • 1938–40",
+      "speaker": "Museum Detective",
+      "voiceKey": "female_historian",
+      "style": "gentle, compassionate British female curator sharing a real child's story and puzzle, warm steady volume, zero whispering",
+      "image": "/images/ks2_ww2/museum_02_baby_antigas_helmet_1940.jpg",
+      "compareImages": [
+        {
+          "image": "/images/upgraded/ks2-ww2/l04_banner_channel_crossing_to_life_hoek.jpg",
+          "label": "One Small Suitcase",
+          "objectPosition": "48% 46%"
+        },
+        {
+          "image": "/images/ks2_ww2/museum_02_baby_antigas_helmet_1940.jpg",
+          "label": "Museum Clue #2",
+          "objectPosition": "52% 62%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Some children crossed the sea alone on Kindertransport rescue trains—while nurses tested this strange windowed hood with a hand-pump. Who was it built to protect?"
+    },
+    {
+      "id": "b5",
+      "label": "5. The Blitz",
+      "eraBadge": "THE BLITZ • 1940–1941",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "focused, dramatic British documentary narrator raising the stakes cleanly for young learners, clear steady volume, zero whispering",
+      "image": "/images/upgraded/ks2-ww2/l06_banner_london_blitz_thames_7sep1940.jpg",
+      "objectPosition": "56% 54%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 56,
+      "originY": 54,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "By autumn 1940, air-raid sirens wailed across London and British cities. Families needed courage and clever teamwork night after night."
+    },
+    {
+      "id": "b6",
+      "label": "6. Museum Clues #3 & #4",
+      "eraBadge": "FIRE & RECYCLING • 1941–43",
+      "speaker": "Museum Detective",
+      "voiceKey": "female_historian",
+      "style": "curious, lively British female curator pairing two surprising everyday clues, brisk clear volume, zero whispering",
+      "image": "/images/ks2_ww2/museum_03_stirrup_pump_1941.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ks2_ww2/museum_03_stirrup_pump_1941.jpg",
+          "label": "Museum Clue #3",
+          "objectPosition": "62% 48%"
+        },
+        {
+          "image": "/images/ks2_ww2/museum_04_makedo_christmas_dolls_1943.jpg",
+          "label": "Museum Clue #4",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "How did coiled water pumps save burning streets, and why did parents stitch cloth elephant toys for Christmas from worn-out dress scraps?"
+    },
+    {
+      "id": "b7",
+      "label": "7. Everybody Helped",
+      "eraBadge": "TEAMWORK • 1941–1944",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "energetic, uplifting British narrator celebrating wartime teamwork, brisk clear pace, zero whispering",
+      "image": "/units/ks2_ww2/assets/land_girl_tractor_ww2.jpg",
+      "compareImages": [
+        {
+          "image": "/units/ks2_ww2/assets/dig_for_victory_poster.jpg",
+          "label": "Dig for Victory",
+          "fit": "contain"
+        },
+        {
+          "image": "/units/ks2_ww2/assets/land_girl_tractor_ww2.jpg",
+          "label": "Women at War",
+          "objectPosition": "52% 34%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Winning the war took teamwork far from any battlefield. Children dug vegetable gardens, while eighty thousand Land Girls drove tractors to feed the country."
+    },
+    {
+      "id": "b8",
+      "label": "8. Museum Clue #5",
+      "eraBadge": "TOP SECRET • BLETCHLEY PARK",
+      "speaker": "Museum Detective",
+      "voiceKey": "female_historian",
+      "style": "intrigued, excited British female curator revealing a secret code wheel, crisp engaging pace, zero whispering",
+      "image": "/images/ks2_ww2/museum_05_enigma_wired_rotor_cc0.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "And tucked inside your museum sits a secret wheel of numbered rings and green copper wires. How did cracking its code help shorten the war?"
+    },
+    {
+      "id": "b9",
+      "label": "9. VE Day, 1945",
+      "eraBadge": "VE DAY • MAY 1945",
+      "speaker": "Story Lens",
+      "voiceKey": "male_historian",
+      "style": "warm, celebratory British documentary narrator bringing relief and hope, clear steady volume, zero whispering",
+      "image": "/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg",
+      "objectPosition": "48% 52%",
+      "startScale": 1.06,
+      "scale": 1.22,
+      "originX": 48,
+      "originY": 52,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "At last, in May 1945, crowds cheered in London’s streets as peace returned to Europe. Yet for some children, a brand-new journey was only beginning."
+    },
+    {
+      "id": "b10",
+      "label": "10. Clue #6 • We Also Serve",
+      "eraBadge": "SIX UNSEEN CLUES • 1933–1945",
+      "speaker": "Museum Detective",
+      "voiceKey": "female_historian",
+      "style": "quiet, thoughtful, warm British female curator slowing down into a surprising final mystery, clear steady volume, zero whispering",
+      "image": "/images/ks2_ww2/museum_06_pdsa_dickin_medal_ogl.jpg",
+      "fit": "contain",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Six unseen objects wait inside your classroom museum—even a bravery medal that no human soldier was ever allowed to win. Every single clue has a story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "WINDERMERE • 1945",
+      "speaker": "The Big Question",
+      "voiceKey": "male_historian",
+      "style": "warm, gentle, resonant British documentary narrator landing the final big question with quiet hope, clear steady volume, zero whispering",
+      "image": "/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg",
+      "objectPosition": "50% 52%",
+      "startScale": 1.48,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 52,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "From wartime streets to the quiet hills of Lake Windermere, how did ordinary families and children show courage, kindness, and teamwork? Step inside and discover the clues."
+    }
+  ]
+}

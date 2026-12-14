@@ -6423,11 +6423,11 @@
       "uploadedAt": "2026-12-12T13:56:25.990Z"
     },
     "pdfs/ks2_ww2/ks2_ww2_source_bibliography.pdf": {
-      "sha256": "cd313349ab488d4ffb65274dfc166b0863d6ca0533e74aaf0380adadd4807978",
-      "md5": "6218a425019c9c2ed17447928089bd9e",
+      "sha256": "8dbb268353155232b73924b278943e7a22fe9a92afa465e504fc6cf1836071be",
+      "md5": "9402648d34c731ac94ddf84e2ffcd97e",
       "bytes": 999179,
-      "mtimeMs": 1797237769179,
-      "uploadedAt": "2026-12-14T08:44:22.367Z"
+      "mtimeMs": 1797237883091,
+      "uploadedAt": "2026-12-14T08:50:38.938Z"
     },
     "pdfs/ks2_ww2/ks2_ww2_textbook.pdf": {
       "sha256": "da58ee2a5864d03cb7357b3bc8a16b6620aeaee6065b3ad90e21942d67c8837b",

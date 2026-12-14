@@ -18,7 +18,7 @@
       "key_stage": "Key Stage 2",
       "exam_board": "Key Stage 2 National Curriculum (History)",
       "total_lessons": 11,
-      "total_sources": 104,
+      "total_sources": 110,
       "sources": [
         {
           "lesson_num": 0,
@@ -1496,6 +1496,90 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/Category:Enigma_M4",
           "asset_path": "/units/ks2_ww2/assets/card_l09.jpg"
+        },
+        {
+          "lesson_num": 1,
+          "lesson_title": "Enquiry 1: Outbreak 1939 & Home Front Mobilisation",
+          "source_id": "Unexpected Museum Find #1: 1939 National Registration Identity Card",
+          "artifact_title": "British National Registration Identity Card issued at the outbreak of war (1939)",
+          "date": "September 1939",
+          "creator": "Ministry of Information / Official War Office Photographer",
+          "repository": "Imperial War Museums (IWM)",
+          "accession_id": "IWM D 1887",
+          "rights_status": "Public Domain / Crown Copyright Expired (Section 163 CDPA 1988)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Civil_Defence_in_Britain-_National_Registration_Identity_Card_D1887.jpg",
+          "asset_path": "/images/ks2_ww2/museum_01_national_registration_card_1939.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Enquiry 6: The Blitz & Air Raid Shelters (1940–1941)",
+          "source_id": "Unexpected Museum Find #2: Baby Protective Anti-Gas Helmet",
+          "artifact_title": "London hospital nurses demonstrating a baby’s protective anti-gas helmet during a 1940 drill",
+          "date": "1940",
+          "creator": "Ministry of Information / Official Press Photographer",
+          "repository": "Imperial War Museums (IWM)",
+          "accession_id": "IWM D 656",
+          "rights_status": "Public Domain / Crown Copyright Expired (Section 163 CDPA 1988)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Gas_Drill_at_a_London_Hospital-_Gas_Masks_For_Babies_Are_Tested,_England,_1940_D656.jpg",
+          "asset_path": "/images/ks2_ww2/museum_02_baby_antigas_helmet_1940.jpg"
+        },
+        {
+          "lesson_num": 8,
+          "lesson_title": "Enquiry 8: Women at War (1941–1945)",
+          "source_id": "Unexpected Museum Find #3: Wartime Stirrup Pump Manufacture",
+          "artifact_title": "British women war workers assembling hand-operated stirrup firefighting pumps (1941)",
+          "date": "1941",
+          "creator": "Ministry of Information / Official Press Photographer",
+          "repository": "Imperial War Museums (IWM)",
+          "accession_id": "IWM D 3581",
+          "rights_status": "Public Domain / Crown Copyright Expired (Section 163 CDPA 1988)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Stirrup_Pump_Manufacture,_England,_UK,_1941_D3581.jpg",
+          "asset_path": "/images/ks2_ww2/museum_03_stirrup_pump_1941.jpg"
+        },
+        {
+          "lesson_num": 7,
+          "lesson_title": "Enquiry 7: Dig for Victory & Wartime Rationing (1940–1945)",
+          "source_id": "Unexpected Museum Find #4: Make-Do and Mend Recycled Christmas Elephant Toy",
+          "artifact_title": "Handmade cloth mother-and-baby elephant toy sewn from recycled wartime fabric scraps (December 1943)",
+          "date": "December 1943",
+          "creator": "Ministry of Information / Official Press Photographer",
+          "repository": "Imperial War Museums (IWM)",
+          "accession_id": "IWM D 17282",
+          "rights_status": "Public Domain / Crown Copyright Expired (Section 163 CDPA 1988)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Make-do_Dolls_For_Christmas-_Wartime_Recycling,_1943_D17282.jpg",
+          "asset_path": "/images/ks2_ww2/museum_04_makedo_christmas_dolls_1943.jpg"
+        },
+        {
+          "lesson_num": 9,
+          "lesson_title": "Enquiry 9: Secret Codebreakers & Bletchley Park (1941–1945)",
+          "source_id": "Unexpected Museum Find #5: Exploded Enigma Cipher Rotor Wheel",
+          "artifact_title": "Exploded view of a wartime Enigma cipher machine rotor showing internal wiring and 26 brass pins",
+          "date": "1940–1945",
+          "creator": "National Cryptologic Museum (US Federal Work / CC0 Dedication)",
+          "repository": "National Cryptologic Museum, Fort Meade",
+          "accession_id": "NCM-DSC07768",
+          "rights_status": "CC0 1.0 Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:ENIGMA_Wired_Rotor_-_National_Cryptologic_Museum_-_DSC07768.JPG",
+          "asset_path": "/images/ks2_ww2/museum_05_enigma_wired_rotor_cc0.jpg"
+        },
+        {
+          "lesson_num": 10,
+          "lesson_title": "Enquiry 10: VE Day, Rebuilding Britain & Remembrance (1945)",
+          "source_id": "Unexpected Museum Find #6: PDSA Dickin Medal (“We Also Serve”)",
+          "artifact_title": "The PDSA Dickin Medal for wartime animal gallantry (“We Also Serve”)",
+          "date": "Instituted December 1943",
+          "creator": "Museum of London / Portable Antiquities Scheme",
+          "repository": "Museum of London / Portable Antiquities Scheme",
+          "accession_id": "LOND-2012-214-014",
+          "rights_status": "Open Government Licence v1.0 (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:PDSA_Dickin_Medal_LOND-2012-214-014.jpg",
+          "asset_path": "/images/ks2_ww2/museum_06_pdsa_dickin_medal_ogl.jpg"
         }
       ]
     },
@@ -100956,7 +101040,7 @@
     }
   },
   "total_units": 61,
-  "total_sources": 6942,
+  "total_sources": 6948,
   "total_lessons": 523,
   "total_registered_sources": 6942,
   "last_audit": "2026-12-13T13:09:29.279Z",

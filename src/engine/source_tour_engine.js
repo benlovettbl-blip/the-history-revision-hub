@@ -101,6 +101,7 @@ export const UNITS_WITH_OVERTURES = new Set([
   'russia_soviet_union',
   'maos_china',
   'medieval_world_connected',
+  'ks2_ww2',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);
