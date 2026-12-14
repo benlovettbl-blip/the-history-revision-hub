@@ -101,9 +101,7 @@
     height: auto !important;
     padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px)) 4px !important;
     box-sizing: border-box !important;
-    background: rgba(255, 255, 255, 0.97);
-    -webkit-backdrop-filter: blur(18px);
-    backdrop-filter: blur(18px);
+    background: #ffffff;
     border-top: 1px solid rgba(203, 213, 225, 0.92);
     box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.09);
     z-index: 10020 !important;
@@ -189,23 +187,36 @@
   }
 
   [data-theme='space'] #hh-mobile-bottom-nav {
-    background: rgba(15, 23, 42, 0.98) !important;
+    background: #0f172a !important;
     border-top-color: rgba(99, 102, 241, 0.32) !important;
   }
 
   [data-theme='desert'] #hh-mobile-bottom-nav {
-    background: rgba(254, 250, 224, 0.97) !important;
+    background: #fefae0 !important;
     border-top-color: rgba(212, 163, 115, 0.35) !important;
   }
 
   [data-theme='coral'] #hh-mobile-bottom-nav {
-    background: rgba(255, 241, 242, 0.97) !important;
+    background: #fff1f2 !important;
     border-top-color: rgba(244, 63, 94, 0.28) !important;
   }
 
   body.sen-mode #hh-mobile-bottom-nav {
-    background: rgba(253, 246, 227, 0.98) !important;
+    background: #fdf6e3 !important;
     border-top-color: #d6cbb5 !important;
+  }
+
+  /* Mobile GPU safety: avoid allocating large scrolling backdrop-filter render surfaces */
+  .app-header,
+  .phase-card,
+  .module-card,
+  #hh-mobile-bottom-nav,
+  .sticky-lesson-header,
+  .met-sticky-deck,
+  .hh-mqa-feedback-sheet,
+  .hh-ext-topbar {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
   }
 
   body.hh-has-bottom-nav:not(.hh-arcade-playing) .app-body,

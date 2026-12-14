@@ -15,13 +15,16 @@ function isOcrDockStuckAtTop() {
   return hero.getBoundingClientRect().bottom <= 10;
 }
 
-function syncScrollHiddenClass(hide, isOcr) {
-  const bar = document.querySelector(
-    isOcr ? '.ocr-sticky-dock' : '.sticky-lesson-header.hh-lesson-bar-v2',
-  );
+function syncScrollHiddenClass(hide, isOcr, barEl) {
+  const bar =
+    barEl ||
+    document.querySelector(
+      isOcr ? '.ocr-sticky-dock' : '.sticky-lesson-header.hh-lesson-bar-v2',
+    );
   const shouldHideTopBar = Boolean(hide) && (!isOcr || isOcrDockStuckAtTop());
-  if (bar) bar.classList.toggle('is-scroll-hidden', shouldHideTopBar);
-  document.body.classList.toggle('hh-mobile-chrome-hidden', Boolean(hide));
+  if (bar && bar.classList.contains('is-scroll-hidden') !== shouldHideTopBar) {
+    bar.classList.toggle('is-scroll-hidden', shouldHideTopBar);
+  }
 }
 
 function buildStageAnchors(container) {
@@ -81,7 +84,9 @@ function buildStageAnchors(container) {
 }
 
 function wireStageRailLinks(navEls, items) {
-  if (!navEls.length || !items.length) return () => {};
+  if (!navEls.length || !items.length) {
+    return { cleanup: () => {}, syncSpy: () => {} };
+  }
   const markup = items
     .map(
       (it, i) =>
@@ -93,9 +98,18 @@ function wireStageRailLinks(navEls, items) {
     nav.innerHTML = markup;
   });
 
+  const linkGroups = navEls.map((nav) => Array.from(nav.querySelectorAll('.hh-stage-link')));
+  const stageTargets = items
+    .slice(1)
+    .map((it) => ({ id: it.id, el: document.getElementById(it.id) }))
+    .filter((entry) => entry.el);
+
+  let lastActiveId = items[0].id;
   const setActiveTarget = (targetId) => {
-    navEls.forEach((nav) => {
-      nav.querySelectorAll('.hh-stage-link').forEach((link) => {
+    if (!targetId || targetId === lastActiveId) return;
+    lastActiveId = targetId;
+    linkGroups.forEach((links) => {
+      links.forEach((link) => {
         const active = link.getAttribute('data-target-id') === targetId;
         link.classList.toggle('target-current', active);
         link.setAttribute('aria-current', active ? 'true' : 'false');
@@ -124,33 +138,32 @@ function wireStageRailLinks(navEls, items) {
 
   navEls.forEach((nav) => nav.addEventListener('click', onClick));
 
-  const stageItems = items.slice(1);
   const syncSpy = () => {
-    const firstStageEl = stageItems[0] ? document.getElementById(stageItems[0].id) : null;
+    const firstStageEl = stageTargets[0]?.el || null;
+    const scrollY = window.scrollY || 0;
     const firstStageTopDoc = firstStageEl
-      ? firstStageEl.getBoundingClientRect().top + (window.scrollY || 0)
+      ? firstStageEl.getBoundingClientRect().top + scrollY
       : Infinity;
-    if ((window.scrollY || 0) < firstStageTopDoc - 140) {
+    if (scrollY < firstStageTopDoc - 140) {
       setActiveTarget(items[0].id);
       return;
     }
     let activeId = items[0].id;
-    for (const it of stageItems) {
-      const el = document.getElementById(it.id);
-      if (!el) continue;
-      if (el.getBoundingClientRect().top <= 115) {
-        activeId = it.id;
+    for (const entry of stageTargets) {
+      if (entry.el.getBoundingClientRect().top <= 115) {
+        activeId = entry.id;
       }
     }
     setActiveTarget(activeId);
   };
 
-  window.addEventListener('scroll', syncSpy, { passive: true });
   syncSpy();
 
-  return () => {
-    navEls.forEach((nav) => nav.removeEventListener('click', onClick));
-    window.removeEventListener('scroll', syncSpy);
+  return {
+    cleanup: () => {
+      navEls.forEach((nav) => nav.removeEventListener('click', onClick));
+    },
+    syncSpy,
   };
 }
 
@@ -211,7 +224,7 @@ export function cleanupLessonChromeV2({ keepWave2 = false } = {}) {
     activeCleanup = null;
   }
   if (typeof document !== 'undefined') {
-    document.body?.classList.remove('hh-lesson-route-active', 'hh-mobile-chrome-hidden');
+    document.body?.classList.remove('hh-lesson-route-active');
     if (!keepWave2) {
       document.body?.classList.remove('hh-writing-dock-open', 'hh-wave2-workspace-ready');
     }
@@ -242,45 +255,92 @@ export function initLessonChromeV2({ container, isOcr = false } = {}) {
     root.querySelectorAll('.hh-stage-rail, .hh-mobile-stage-strip'),
   );
   const items = buildStageAnchors(root);
-  const teardownRail = wireStageRailLinks(railNavs, items);
+  const { cleanup: teardownRail, syncSpy } = wireStageRailLinks(railNavs, items);
   const teardownPopovers = wireLessonMenuPopovers(root);
 
-  let lastY = Math.max(0, window.scrollY || 0);
-  const onScroll = () => {
-    const maxScroll = Math.max(
-      0,
-      (document.documentElement?.scrollHeight || 0) - (window.innerHeight || 0),
-    );
-    const y = Math.max(0, Math.min(window.scrollY || 0, maxScroll));
+  const topBar = document.querySelector(
+    isOcr ? '.ocr-sticky-dock' : '.sticky-lesson-header.hh-lesson-bar-v2',
+  );
+  const progBar = document.getElementById('progress-bar');
+  const hasLegacyInputs = root.querySelectorAll('.student-answer-input').length > 0;
+  const prefersReducedMotion = Boolean(
+    window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches,
+  );
+  const supportsScrollTimeline =
+    !prefersReducedMotion &&
+    typeof CSS !== 'undefined' &&
+    typeof CSS.supports === 'function' &&
+    CSS.supports('animation-timeline', 'scroll()');
 
-    // Update hairline reading progress when no inline legacy .student-answer-input fields exist
-    const progBar = document.getElementById('progress-bar');
-    if (progBar && document.querySelectorAll('.student-answer-input').length === 0) {
-      const pct = maxScroll > 0 ? Math.min(100, Math.max(0, Math.round((y / maxScroll) * 100))) : 100;
-      progBar.style.width = `${pct}%`;
+  if (progBar && !hasLegacyInputs) {
+    progBar.setAttribute('data-scroll-progress', 'true');
+  }
+
+  let lastY = Math.max(0, window.scrollY || 0);
+  let lastSpyTs = 0;
+  let rafId = 0;
+  let scrollEndFallbackTimer = 0;
+  const supportsScrollEnd = 'onscrollend' in window;
+
+  const flushScrollFrame = (forceSpy = false) => {
+    rafId = 0;
+    const rawY = Math.max(0, window.scrollY || 0);
+
+    // Fallback hairline reading progress when CSS Scroll-Driven Animations are unsupported
+    if (progBar && !hasLegacyInputs && !supportsScrollTimeline) {
+      const maxScroll = Math.max(
+        0,
+        (document.documentElement?.scrollHeight || 0) - (window.innerHeight || 0),
+      );
+      const yClamped = Math.min(rawY, maxScroll);
+      const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, yClamped / maxScroll)) : 1;
+      progBar.style.setProperty('--hh-read-progress', ratio.toFixed(4));
     }
 
-    // Mobile hide-on-scroll-down / reveal-on-scroll-up (top + bottom bar in lockstep)
+    // Mobile hide-on-scroll-down / reveal-on-scroll-up
     if (window.innerWidth <= 932.98 && window.innerHeight > 500) {
-      if (isOcr && !isOcrDockStuckAtTop()) {
-        const ocrBar = document.querySelector('.ocr-sticky-dock');
-        if (ocrBar) ocrBar.classList.remove('is-scroll-hidden');
+      if (isOcr && !isOcrDockStuckAtTop() && topBar?.classList.contains('is-scroll-hidden')) {
+        topBar.classList.remove('is-scroll-hidden');
       }
-      const delta = y - lastY;
-      if (y <= 56) {
-        syncScrollHiddenClass(false, isOcr);
-        lastY = y;
-      } else if (delta > 12 && y > 64) {
-        syncScrollHiddenClass(true, isOcr);
-        lastY = y;
+      const delta = rawY - lastY;
+      if (rawY <= 56) {
+        syncScrollHiddenClass(false, isOcr, topBar);
+        lastY = rawY;
+      } else if (delta > 12 && rawY > 64) {
+        syncScrollHiddenClass(true, isOcr, topBar);
+        lastY = rawY;
       } else if (delta < -12) {
-        syncScrollHiddenClass(false, isOcr);
-        lastY = y;
+        syncScrollHiddenClass(false, isOcr, topBar);
+        lastY = rawY;
       }
     } else {
-      syncScrollHiddenClass(false, isOcr);
-      lastY = y;
+      syncScrollHiddenClass(false, isOcr, topBar);
+      lastY = rawY;
     }
+
+    const now = typeof performance !== 'undefined' ? performance.now() : Date.now();
+    if (forceSpy || now - lastSpyTs >= 120) {
+      lastSpyTs = now;
+      syncSpy();
+    }
+  };
+
+  const onScroll = () => {
+    if (!rafId) {
+      rafId = window.requestAnimationFrame(() => flushScrollFrame(false));
+    }
+    if (!supportsScrollEnd) {
+      window.clearTimeout(scrollEndFallbackTimer);
+      scrollEndFallbackTimer = window.setTimeout(() => flushScrollFrame(true), 120);
+    }
+  };
+
+  const onScrollEnd = () => {
+    if (rafId) {
+      window.cancelAnimationFrame(rafId);
+      rafId = 0;
+    }
+    flushScrollFrame(true);
   };
 
   const onFocusIn = (e) => {
@@ -289,19 +349,30 @@ export function initLessonChromeV2({ container, isOcr = false } = {}) {
         '.sticky-lesson-header.hh-lesson-bar-v2, .ocr-sticky-dock, #hh-mobile-bottom-nav',
       )
     ) {
-      syncScrollHiddenClass(false, isOcr);
+      syncScrollHiddenClass(false, isOcr, topBar);
     }
   };
 
   window.addEventListener('scroll', onScroll, { passive: true });
+  if (supportsScrollEnd) {
+    window.addEventListener('scrollend', onScrollEnd, { passive: true });
+  }
   document.addEventListener('focusin', onFocusIn);
-  onScroll();
+  flushScrollFrame(true);
 
   activeCleanup = () => {
     window.removeEventListener('scroll', onScroll);
+    if (supportsScrollEnd) {
+      window.removeEventListener('scrollend', onScrollEnd);
+    }
+    if (rafId) {
+      window.cancelAnimationFrame(rafId);
+      rafId = 0;
+    }
+    window.clearTimeout(scrollEndFallbackTimer);
     document.removeEventListener('focusin', onFocusIn);
     teardownRail();
     teardownPopovers();
-    syncScrollHiddenClass(false, isOcr);
+    syncScrollHiddenClass(false, isOcr, topBar);
   };
 }

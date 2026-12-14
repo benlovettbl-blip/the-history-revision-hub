@@ -103,6 +103,31 @@ body.sen-mode .sticky-lesson-header.hh-lesson-bar-v2 {
   transition: width 0.15s linear;
 }
 
+.sticky-lesson-header.hh-lesson-bar-v2 #progress-bar[data-scroll-progress='true'] {
+  width: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(var(--hh-read-progress, 0));
+  transition: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    @keyframes hhLessonReadProgress {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    .sticky-lesson-header.hh-lesson-bar-v2 #progress-bar[data-scroll-progress='true'] {
+      animation: hhLessonReadProgress auto linear;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
 .hh-bar-left {
   display: flex;
   align-items: center;
@@ -1067,6 +1092,7 @@ body.dark-mode .ocr-beat-station [data-action='open-stage-spotlight'] {
   body.hh-lesson-route-active #hh-mobile-bottom-nav,
   .sticky-lesson-header.hh-lesson-bar-v2 #progress-bar {
     transition: none !important;
+    animation: none !important;
   }
 }
 

@@ -453,8 +453,6 @@ body.sen-mode .hh-mqa-root {
   bottom: calc(58px + env(safe-area-inset-bottom, 0px));
   z-index: 10025;
   background: var(--mqa-sheet-bg);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
   border-top: 2px solid var(--mqa-border);
   box-shadow: 0 -8px 28px rgba(15, 23, 42, 0.18);
   padding: 12px 14px;
