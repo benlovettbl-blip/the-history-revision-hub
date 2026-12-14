@@ -1,0 +1,288 @@
+{
+  "unitId": "interwar_ww2",
+  "id": "interwar_ww2_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "interwar_ww2_unit_cover"
+  ],
+  "title": "Interwar Dictatorships & The Second World War — The Big Story (1919–1945)",
+  "eyebrow": "KS3 DEPTH STUDY • 1919–1945",
+  "image": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
+  "credit": "Archival plates & museum artefacts: Imperial War Museums (IWM), US National Archives (NARA), BnF Gallica, British Museum, Thinktank Birmingham Science Museum, Commonwealth Postal Archive, Hiroshima Peace Memorial Museum & Public Domain archives",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • 1919–1945",
+    "title": "Interwar Dictatorships & The Second World War",
+    "subtitle": "How did democracy fall—and who really decided total war?"
+  },
+  "closingTitle": {
+    "eyebrow": "INTERWAR DICTATORSHIPS & WWII • 1919–1945",
+    "title": "Why did democracy give way to global war—and how did the Allies win and reshape the world by 1945?",
+    "tagline": "Six Enquiries • Six Museum Mysteries • You Decide"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score in 1930s–40s British chamber and orchestral style for Interwar Europe and the Second World War (1919–1945). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in C minor: Act 1 (0:00–0:26) opens tense and questioning at 70 BPM with expressive solo cello, muted upright piano chords, and sparse clarinet shadows; Act 2 (0:26–1:12) enters with a crisp muted military snare pulse, restrained vintage horn and trombone harmonies, and driving chamber strings building urgent momentum to 92 BPM; Act 3 (1:12–1:45) drops percussion cleanly to a hushed, deeply humane solo cello and warm sustained string elegy before resolving on a solemn, resonant open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Who truly decided 1919–1945—states, scientists, and high command from the top down, or the everyday citizens, soldiers, and civilian witnesses behind those six museum objects?",
+    "tip": "Pick one archival scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all six enquiries and unlock the Unexpected Museum.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "museumCta": {
+      "unitId": "interwar_ww2",
+      "label": "Preview the 6 Museum Objects"
+    },
+    "enquiries": [
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Democracy vs Dictatorship in Interwar Europe (1919–1933)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Appeasement & The Road to War (1933–1939)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "1940 Survival, Battle of Britain & The Blitz (1940–1941)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Global Turning Points — Stalingrad, El Alamein & D-Day (1941–1944)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Global Empire & Commonwealth Forces in WWII (1939–1945)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "The Pacific War, Hiroshima & 1945 Aftermath (1941–1945)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The Myth",
+      "eraBadge": "1919–1933",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
+      "objectPosition": "44% 36%",
+      "startScale": 2.05,
+      "scale": 1.72,
+      "originX": 44,
+      "originY": 36,
+      "pauseAfterSec": 0.08,
+      "text": "Picture how dictators seized Europe after 1919. Armed stormtroopers smashing parliament doors down by force—right?"
+    },
+    {
+      "id": "b2",
+      "label": "2. Cabinet Room, 1933",
+      "eraBadge": "BERLIN • 30 JAN 1933",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
+      "objectPosition": "50% 44%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 44,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Look closer at January 1933. Hitler isn’t storming Berlin—respected politicians in dark suits are handing him power, convinced they can control him."
+    },
+    {
+      "id": "b3",
+      "label": "3. Crash & Appeasement",
+      "eraBadge": "1929–1939",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas with growing tension, steady broadcast volume, zero whispering",
+      "image": "/images/interwar_ww2/l02_src_c_chamberlain_heston_1938.jpg",
+      "objectPosition": "51% 45%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 51,
+      "originY": 45,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Across Europe, economic crash helped dictatorships harden from Rome to Moscow—until Britain’s Prime Minister flew home from Munich hoping paper promises could halt war."
+    },
+    {
+      "id": "b4",
+      "label": "4. Museum Mystery • 1925",
+      "eraBadge": "MUSEUM MYSTERY • 1925",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, intrigued British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/interwar_ww2/museum_01_soviet_agitprop_plate_1925.jpg",
+      "compareImages": [
+        {
+          "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
+          "label": "State Rallies",
+          "objectPosition": "50% 58%"
+        },
+        {
+          "image": "/images/interwar_ww2/museum_01_soviet_agitprop_plate_1925.jpg",
+          "label": "Museum Mystery • 1925",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Wait—don’t just watch the street parades. Inside your unit museum sits floral china stamped with a Soviet red star. Why paint slogans onto a dinner plate?"
+    },
+    {
+      "id": "b5",
+      "label": "5. 1940 Survival & Blitz",
+      "eraBadge": "1940–1941",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, urgent British documentary narrator raising the stakes with rising momentum, steady normal volume, zero whispering",
+      "image": "/images/interwar_ww2/l03_b3_spitfire_raf.jpg",
+      "objectPosition": "50% 24%",
+      "startScale": 1.06,
+      "scale": 1.25,
+      "originX": 50,
+      "originY": 32,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "When war tore across Europe in 1940 and bombers lit British skies, survival took far more than Spitfires and brave speeches alone."
+    },
+    {
+      "id": "b6",
+      "label": "6. Secret Copper Disc",
+      "eraBadge": "MUSEUM MYSTERY • 1940",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal volume, zero whispering",
+      "image": "/images/interwar_ww2/museum_03_cavity_magnetron_1940.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Inside your museum rests a fist-sized block of drilled copper over handwritten notes. How did this odd little disc help turn the tide of war?"
+    },
+    {
+      "id": "b7",
+      "label": "7. Global Turning Points",
+      "eraBadge": "TURNING POINTS • 1941–1943",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, dramatic British documentary narrator raising the global stakes with crisp pace and steady volume, zero whispering",
+      "image": "/images/interwar_ww2/l04_b2_el_alamein_1942.jpg",
+      "objectPosition": "48% 54%",
+      "startScale": 1.12,
+      "scale": 1.32,
+      "originX": 48,
+      "originY": 54,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Across Atlantic convoys, El Alamein’s desert sand, and the frozen rubble of Stalingrad, fierce Allied resistance slowly broke Germany’s war machine."
+    },
+    {
+      "id": "b8",
+      "label": "8. Normandy, June 1944",
+      "eraBadge": "D-DAY • 6 JUNE 1944",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, insistent British female curator contrasting grand invasion maps with pocket-sized mystery, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/interwar_ww2/museum_04_dday_cricket_clicker_1944.jpg",
+      "compareImages": [
+        {
+          "image": "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
+          "label": "Normandy, June 1944",
+          "objectPosition": "42% 52%"
+        },
+        {
+          "image": "/images/interwar_ww2/museum_04_dday_cricket_clicker_1944.jpg",
+          "label": "Museum Mystery • 1944",
+          "objectPosition": "50% 52%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Campaign maps draw bold arrows across Normandy on D-Day. Yet why were thousands of penny brass toys like this rushed to troops before 6 June 1944?"
+    },
+    {
+      "id": "b9",
+      "label": "9. Empire & Commonwealth",
+      "eraBadge": "GLOBAL COMMONWEALTH • 1939–45",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator widening the canvas across global forces, steady energetic volume, zero whispering",
+      "image": "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
+      "compareImages": [
+        {
+          "image": "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
+          "label": "Commonwealth Forces",
+          "objectPosition": "52% 38%"
+        },
+        {
+          "image": "/images/interwar_ww2/museum_05_airgraph_letter_1943.png",
+          "label": "Museum Mystery • 1943",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Britain never fought alone: millions of Indian, African, Caribbean, and Dominion troops served worldwide—yet why were striped sheets like this shrunk onto cinema film?"
+    },
+    {
+      "id": "b10",
+      "label": "10. The Six Objects",
+      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, deeply respectful British female curator speaking with quiet dignity over near-silence, steady clear broadcast volume, zero whispering",
+      "image": "/images/interwar_ww2/museum_06_hiroshima_stopped_watch_1945.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 48%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Six real objects wait inside your unit museum—ending with a scorched wristwatch frozen at 8:15 one August morning. Each challenges the official story.",
+      "ttsText": "Six real objects wait inside your unit museum—ending with a scorched wristwatch frozen at eight-fifteen one August morning. Each challenges the official story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1919–1945 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm volume, zero whispering",
+      "image": "/images/interwar_ww2/l06_b5_yalta_big_three_1945.jpg",
+      "objectPosition": "50% 42%",
+      "startScale": 1.65,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 42,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "So why did democracy give way to global war—and how did the Allies win and reshape the world by 1945? Six enquiries, six objects—you decide.",
+      "ttsText": "So why did democracy give way to global war—and how did the Allies win and reshape the world by nineteen forty-five? Six enquiries, six objects—you decide."
+    }
+  ]
+}

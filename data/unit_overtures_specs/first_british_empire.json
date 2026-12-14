@@ -8,137 +8,286 @@
     "first_british_empire_unit_cover"
   ],
   "title": "The First British Empire — The Big Story (1600–1838)",
-  "eyebrow": "UNIT OVERTURE • 1600–1838",
+  "eyebrow": "KS3 DEPTH STUDY • 1600–1838",
   "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
-  "credit": "Archival plates: Jan van Ryne (1754), François-Auguste Biard (c. 1833), William Clark (1823), W. D. Cooper (1789), Adolphe Duperly (1833) • Public Domain",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "credit": "Archival plates & museum artefacts: Jan van Ryne (Fort William, 1754), Bichitr (Mughal Emperor Jahangir & King James I, c. 1615–1618), François-Auguste Biard (c. 1833), William Clark (Antigua, 1823), W. D. Cooper (Boston Tea Party, 1789), William Booth (Shelburne, 1788), François Bonneville (Toussaint Louverture, c. 1800), Benjamin Robert Haydon (1841), Adolphe Duperly (1833) & Met Museum CC0 / Royal Mint Archive / Missouri History Museum / British Museum artefacts",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
     "eyebrow": "KS3 HISTORY • 1600–1838",
     "title": "The First British Empire",
-    "subtitle": "How did trade, slavery, and rebellion shape the First British Empire?"
+    "subtitle": "Who really built—and broke—the First British Empire?"
   },
   "closingTitle": {
     "eyebrow": "THE FIRST BRITISH EMPIRE • 1600–1838",
     "title": "How did trade, slavery, and rebellion shape the First British Empire?",
-    "tagline": "Seven Enquiries • You Decide"
+    "tagline": "Seven Enquiries • Six Museum Mysteries • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for the Atlantic world and First British Empire. Strictly NO vocals, NO singing, NO humming, NO choir, NO heavy drums or triumphalist brass. Warm solo cello, delicate acoustic nylon-string guitar ostinato, and subtle poignant solo violin at 64 BPM in E minor. Unhurried, reflective, deeply humane documentary gravity that shifts gently between quiet grief and resolute resistance, closing on a thoughtful unresolved minor-sixth chord. Intimate BBC historical documentary chamber score mixed gently for voiceover clarity.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for the Atlantic world and First British Empire (1600–1838). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in E Dorian minor in seventeenth- and eighteenth-century maritime and Atlantic chamber style: Act 1 (0:00–0:28) opens tense and mysterious at 72 BPM with sparse harpsichord figures, wooden transverse flute shadows, and warm sustained chamber strings; Act 2 (0:28–1:12) enters with driving rhythmic low strings ostinato, taut muted frame drum pulse, and Atlantic harpsichord tension accelerating gently to 92 BPM; Act 3 (1:12–1:45) drops percussion cleanly to a hushed, deeply humane solo cello elegy before resolving on a deep, resonant open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
-    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-    "question": "Before we open Enquiry 1: Was the First British Empire driven most by merchant greed, enslaved labour, or the rebellions and resistance that shook it?",
-    "tip": "Based just on the scenes you saw in this trailer, tell your partner your 60-second gut instinct—what looked like the biggest force shaping this empire? Hold that prediction as we investigate all seven enquiries.",
-    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Who really built—and broke—the First British Empire: royal charters, trading monopolies, and Westminster statutes from above, or everyday consumers, colonised peoples, and enslaved people resisting from below?",
+    "tip": "Pick one archival scene or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all seven enquiries and unlock the Unexpected Museum.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "museumCta": {
+      "unitId": "first_british_empire",
+      "label": "Preview the 6 Museum Objects"
+    },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "East India Company & Bengal (1600–1757)" },
-      { "index": 1, "num": "2", "title": "Transatlantic Slave Trade & Zong (1619–83)" },
-      { "index": 2, "num": "3", "title": "Plantations, Queen Nanny & Maroons" },
-      { "index": 3, "num": "4", "title": "Thirteen Colonies & Tea Party (1763–73)" },
-      { "index": 4, "num": "5", "title": "American Revolution & Black Loyalists" },
-      { "index": 5, "num": "6", "title": "Haitian Revolution & 1807 Abolition" },
-      { "index": 6, "num": "7", "title": "Emancipation & The £20m Price Tag (1807–38)" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "The East India Company & Mughal Bengal (1600–1757)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "The Transatlantic Slave Trade, Middle Passage & The Zong Trial (1619–1783)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Plantation Reality, Queen Nanny & Maroon Resistance (1655–1740)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "The Thirteen Colonies, The Proclamation of 1763 & The Boston Tea Party (1763–1773)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "The American Revolution, 1776 Declaration & The Black Loyalists (1775–1783)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "The Haitian Revolution & The 1807 Abolition Act (1787–1807)"
+      },
+      {
+        "index": 6,
+        "num": "7",
+        "title": "From 1807 to Emancipation: Resistance, 1833 & The £20m Price Tag (1807–1838)"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. Bengal, 1754",
-      "eraBadge": "BENGAL • 1754",
+      "label": "1. The Myth",
+      "eraBadge": "1600–1838",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
       "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
-      "objectPosition": "50% 56%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 48,
-      "originY": 60,
-      "text": "Calcutta, 1754. What began with British spice merchants bowing to Mughal emperors soon turned into walled fortresses, private armies, and Company rule over Bengal."
+      "objectPosition": "50% 52%",
+      "startScale": 2.05,
+      "scale": 1.74,
+      "originX": 34,
+      "originY": 58,
+      "pauseAfterSec": 0.08,
+      "text": "Picture the early British Empire. Royal warships, stone forts, and London rulers calling every shot from the start—right?"
     },
     {
       "id": "b2",
-      "label": "2. Human Cargo",
-      "eraBadge": "MIDDLE PASSAGE",
+      "label": "2. Calcutta, 1754",
+      "eraBadge": "BENGAL • 1600–1754",
+      "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/upgraded/ks3-early/fbe_l2_banner_biard_slave_trade_1833.jpg",
-      "objectPosition": "50% 58%",
-      "startScale": 1.03,
-      "scale": 1.18,
-      "originX": 52,
-      "originY": 64,
-      "text": "Across the Atlantic, British ports grew rich on human cargo. On the West African coast, millions of captives faced chains, branding irons, and the Middle Passage."
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady normal broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
+      "objectPosition": "50% 52%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 52,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Pull back the frame. Calcutta’s fort didn’t belong to the Crown at all—it belonged to a private company that spent a century bowing to Mughal emperors."
     },
     {
       "id": "b3",
-      "label": "3. Sugar Mills",
-      "eraBadge": "SUGAR PLANTATIONS",
+      "label": "3. Three Continents",
+      "eraBadge": "ATLANTIC & BENGAL",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_fbe/fbe_l3_b1_antigua_sugar_mill_yard_clark_1823.jpg",
-      "objectPosition": "50% 58%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 38,
-      "originY": 64,
-      "text": "In the Caribbean, enslaved men and women fed sugarcane into crushing iron mills under fierce heat. Every spoonful of cheap British sugar carried their toll."
+      "style": "grave, measured British documentary narrator widening the canvas with solemn dignity, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-early/fbe_l2_banner_biard_slave_trade_1833.jpg",
+      "objectPosition": "50% 54%",
+      "startScale": 1.06,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 54,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "From Bengal’s river forts to West Africa’s shores, chartered companies stitched three continents together—built on stolen land, Indian wealth, and millions of enslaved African lives."
     },
     {
       "id": "b4",
-      "label": "4. Boston, 1773",
-      "eraBadge": "BOSTON • 1773",
+      "label": "4. Museum Mystery #1",
+      "eraBadge": "MUSEUM MYSTERY #1",
+      "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_fbe/fbe_l4_b4_boston_tea_party_cooper_1789.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 66,
-      "originY": 54,
-      "text": "Yet empire never went unchallenged. In 1773, American colonists hurled Company tea into Boston Harbour—sparking a revolution that tore thirteen colonies away."
+      "style": "crisp, inquisitive British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/first_british_empire/museum_01_indian_palampore_chintz_met.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ks3_fbe/fbe_l1_cameo_emperor_jahangir_bichitr.jpg",
+          "label": "Mughal Court • c. 1615–1618",
+          "objectPosition": "44% 46%"
+        },
+        {
+          "image": "/images/first_british_empire/museum_01_indian_palampore_chintz_met.jpg",
+          "label": "Museum Mystery #1",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Hold on—before armies seized Bengal, why did Parliament pass laws banning British shoppers from wearing patterned Indian cloth like this?"
     },
     {
       "id": "b5",
-      "label": "5. Resistance Below",
-      "eraBadge": "RESISTANCE FROM BELOW",
+      "label": "5. Sugar & Maroons",
+      "eraBadge": "CARIBBEAN • 1655–1740",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 54,
-      "originY": 46,
-      "text": "Resistance burned deeper still across the sugar islands. From Queen Nanny’s Blue Mountain fighters to Haiti’s victorious revolution, enslaved people shattered chains from within."
+      "style": "engaged, vivid British documentary narrator building momentum with solemn respect, steady warm broadcast volume, zero whispering",
+      "image": "/images/ks3_fbe/fbe_l3_b1_antigua_sugar_mill_yard_clark_1823.jpg",
+      "objectPosition": "42% 58%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 42,
+      "originY": 58,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Across the Caribbean, enslaved men and women fed sugarcane into crushing mills for British wealth—while Queen Nanny’s Maroons fought redcoats in Jamaica’s mountains."
     },
     {
       "id": "b6",
-      "label": "6. The £20m Price Tag",
-      "eraBadge": "EMANCIPATION • 1831–38",
+      "label": "6. Museum Mystery #2",
+      "eraBadge": "MUSEUM MYSTERY #2",
+      "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
-      "objectPosition": "50% 55%",
-      "scale": 1.26,
-      "originX": 38,
-      "originY": 82,
-      "text": "When Sam Sharpe’s strike set Jamaican estates ablaze in 1831, Westminster ended slavery. Yet Britain still paid twenty million pounds to owners, not the enslaved."
+      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
+      "image": "/images/ks3_fbe/fbe_l2_s2_rac_elephant_castle_guinea_1686.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Wait—look right beneath the King’s portrait on this 1686 gold coin. Why did London’s Royal Mint stamp a tiny elephant and castle onto British money?",
+      "ttsText": "Wait—look right beneath the King’s portrait on this sixteen eighty-six gold coin. Why did London’s Royal Mint stamp a tiny elephant and castle onto British money?"
     },
     {
       "id": "b7",
-      "label": "7. The Big Question",
-      "eraBadge": "1600–1838",
+      "label": "7. Boston, 1773",
+      "eraBadge": "NORTH AMERICA • 1763–1773",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
-      "objectPosition": "50% 54%",
-      "startScale": 1.16,
+      "style": "urgent, dramatic British documentary narrator raising the stakes with crisp pace and steady normal broadcast volume, zero whispering",
+      "image": "/images/ks3_fbe/fbe_l4_b4_boston_tea_party_cooper_1789.jpg",
+      "objectPosition": "58% 36%",
+      "startScale": 1.18,
+      "scale": 1.34,
+      "originX": 60,
+      "originY": 42,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "In North America, settlers defied Britain’s border protecting Indigenous lands—then hurled Company tea into Boston Harbour, igniting a war that tore thirteen colonies away."
+    },
+    {
+      "id": "b8",
+      "label": "8. Museum Mystery #5",
+      "eraBadge": "REVOLUTION & LOYALISTS • 1776–1783",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, insistent British female curator contrasting official slogans with lived resistance, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/first_british_empire/museum_05_continental_currency_1776.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ks3_fbe/fbe_l5_b4_black_loyalist_shelburne_nova_scotia_1788.jpg",
+          "label": "Black Loyalists • 1788",
+          "objectPosition": "38% 54%"
+        },
+        {
+          "image": "/images/first_british_empire/museum_05_continental_currency_1776.jpg",
+          "label": "Museum Mystery #5",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "This 1776 Philadelphia slip claims ‘We Are One’—yet thousands of Black Loyalists backed Britain for freedom. Why gamble a revolution on fragile paper?",
+      "ttsText": "This seventeen seventy-six Philadelphia slip claims We Are One—yet thousands of Black Loyalists backed Britain for freedom. Why gamble a revolution on fragile paper?"
+    },
+    {
+      "id": "b9",
+      "label": "9. Haiti & Abolition",
+      "eraBadge": "SAINT-DOMINGUE & JAMAICA",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator widening the clash across oceans, steady warm broadcast volume, zero whispering",
+      "image": "/images/first_british_empire/museum_06_east_india_sugar_bowl_bm.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ks3_fbe/fbe_l6_b3_toussaint_louverture_equestrian.jpg",
+          "label": "Saint-Domingue • c. 1800",
+          "objectPosition": "50% 4%"
+        },
+        {
+          "image": "/images/first_british_empire/museum_06_east_india_sugar_bowl_bm.jpg",
+          "label": "Museum Mystery #6",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Then Haiti’s revolution defeated European armies, and Sam Sharpe’s strike shook Jamaica. Why does this cobalt-blue glass vessel belong beside them?"
+    },
+    {
+      "id": "b10",
+      "label": "10. The Six Objects",
+      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, measured, intensely focused British female curator slowing down into a mystery, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/ks3_fbe/fbe_l7_banner_antislavery_convention_haydon.jpg",
+      "objectPosition": "46% 45%",
+      "startScale": 1.06,
+      "scale": 1.18,
+      "originX": 46,
+      "originY": 45,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Six real objects wait inside your unit museum—from vivid Indian chintz and silver scissor-pincers to a crimson-lettered teapot. None agree with the simple story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1600–1838 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
+      "objectPosition": "50% 52%",
+      "startScale": 1.65,
       "scale": 1.0,
-      "originX": 50,
-      "originY": 50,
+      "originX": 58,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "Was the First British Empire powered by bold trade, brutal exploitation, or resistance from below? Across seven enquiries, weigh every competing world."
+      "text": "By 1838, emancipation arrived—yet Britain still paid twenty million pounds to enslavers. So how did trade, slavery, and rebellion build and break this empire? You decide.",
+      "ttsText": "By eighteen thirty-eight, emancipation arrived—yet Britain still paid twenty million pounds to enslavers. So how did trade, slavery, and rebellion build and break this empire? You decide."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T15:56:25.629Z",
+  "updatedAt": "2026-12-14T17:00:07.550Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -64579,25 +64579,25 @@
       "uploadedAt": "2026-12-05T12:10:08.700Z"
     },
     "audio/source_tours/edexcel_medicine_unit_cover_score.mp3": {
-      "sha256": "c53b781e33cd0507b93e2d5493b1829a5763344106bf6fde468682ddc0c62d92",
-      "md5": "4919c7f727fb5704c003585a09d6367a",
-      "bytes": 1149536,
-      "mtimeMs": 1796472089316,
-      "uploadedAt": "2026-12-05T12:10:08.804Z"
+      "sha256": "c34bf403205ff23b6174c036c2a4d7012487eb10e4dad54f6bb1a77e5457cd62",
+      "md5": "91d668ec8f689e0a7bd84f0d194260bb",
+      "bytes": 1755786,
+      "mtimeMs": 1797267047554,
+      "uploadedAt": "2026-12-14T17:00:07.329Z"
     },
     "audio/source_tours/eee_unit_cover_voice.mp3": {
-      "sha256": "e69e31f6bf081e86af0857427dc26fcbe440ea43dfef09843a03de07900f0318",
-      "md5": "86224247d931d09c083062a83fa285d9",
-      "bytes": 773420,
-      "mtimeMs": 1796472508935,
-      "uploadedAt": "2026-12-05T12:10:08.804Z"
+      "sha256": "28cebfe96f8a7c2b98c0694e6cf9f60245804ea006673858e6ac159689ae5e7c",
+      "md5": "136cbf08bf2a66bd91382b334feb8ef9",
+      "bytes": 1112876,
+      "mtimeMs": 1797267183044,
+      "uploadedAt": "2026-12-14T17:00:07.476Z"
     },
     "audio/source_tours/eee_unit_cover_score.mp3": {
-      "sha256": "7902df25e83195c973be06c66c24763eda3f2f52c7f1cb2d5f8c6b4425757861",
-      "md5": "ada160e8b75fac160cd25d5b018164ad",
-      "bytes": 1159880,
-      "mtimeMs": 1796472560213,
-      "uploadedAt": "2026-12-05T12:10:08.973Z"
+      "sha256": "7c1744e0e7b8b6a9f0a818fc3f49fa1853ad206f71a199614b69ec79906a863b",
+      "md5": "eed2e2dec071276a4a755891f6737648",
+      "bytes": 1669268,
+      "mtimeMs": 1797267216857,
+      "uploadedAt": "2026-12-14T17:00:07.396Z"
     },
     "audio/source_tours/migrants_britain_unit_cover_score.mp3": {
       "sha256": "07139b6751e1d3f86642ba7cca9109a01c121c12eea55be3d46ee45afb82a813",
@@ -64614,11 +64614,11 @@
       "uploadedAt": "2026-12-05T12:10:09.303Z"
     },
     "audio/source_tours/edexcel_medicine_unit_cover_voice.mp3": {
-      "sha256": "ec1d269da5ff86655d474d07850821a3e0c8bbe7d57b13728fbbb25c6437a42c",
-      "md5": "1643b6229c08e1baa654f63d5667fdfb",
-      "bytes": 766508,
-      "mtimeMs": 1796472043734,
-      "uploadedAt": "2026-12-05T12:10:09.369Z"
+      "sha256": "3b7e72caba1768f509f263f45d0b9257b190a32bd99d94e02534a97f1f5fd09c",
+      "md5": "b56a42d07e00ce3db7f490d2fe2db6f8",
+      "bytes": 1170668,
+      "mtimeMs": 1797267013234,
+      "uploadedAt": "2026-12-14T17:00:07.549Z"
     },
     "audio/source_tours/aqacw_l01_cameo.mp3": {
       "sha256": "309c66bed2e1b2e8388435788663d236cf78d403ad8aff677ef5ba3cea88d13d",
@@ -194973,6 +194973,34 @@
       "bytes": 1545134,
       "mtimeMs": 1797252406472,
       "uploadedAt": "2026-12-14T12:53:58.864Z"
+    },
+    "audio/source_tours/cme_new_unit_cover_score.mp3": {
+      "sha256": "aa2e471b5482481ec71b14b3f05b61e5490038ab31d27bbcb55ca030f7bc5dcb",
+      "md5": "6aa77ce1cbfdd75b2364d88834feac72",
+      "bytes": 1742933,
+      "mtimeMs": 1797267591873,
+      "uploadedAt": "2026-12-14T17:00:07.253Z"
+    },
+    "audio/source_tours/cme_new_unit_cover_voice.mp3": {
+      "sha256": "6bb642080d723189b4203182de03a95d17667e86107b9eba0883495ca7018dcc",
+      "md5": "574b01d7330b45f95d8309becbfb518b",
+      "bytes": 1162028,
+      "mtimeMs": 1797267548368,
+      "uploadedAt": "2026-12-14T17:00:07.255Z"
+    },
+    "audio/source_tours/weimar_nazi_germany_unit_cover_score.mp3": {
+      "sha256": "d2abf97bfadc7aae08ac3d22084482bc9a90efb92b81e03ef01ba46b8a6d4046",
+      "md5": "2a4925bc0d70e69b69e3f23a8eb4de31",
+      "bytes": 1605320,
+      "mtimeMs": 1797267419325,
+      "uploadedAt": "2026-12-14T17:00:07.392Z"
+    },
+    "audio/source_tours/weimar_nazi_germany_unit_cover_voice.mp3": {
+      "sha256": "a0510f1d6ea2e02a0e21b741af2df1ebf9e5b14d75fdc41c05a1c1844c5896a7",
+      "md5": "3d1b77fe11f428158dadc88d419027ce",
+      "bytes": 1070444,
+      "mtimeMs": 1797267355041,
+      "uploadedAt": "2026-12-14T17:00:07.502Z"
     }
   }
 }

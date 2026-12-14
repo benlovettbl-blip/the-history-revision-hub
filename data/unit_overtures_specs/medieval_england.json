@@ -8,135 +8,277 @@
     "medieval_england_unit_cover"
   ],
   "title": "Medieval England — The Big Story (1066–1485)",
-  "eyebrow": "UNIT OVERTURE • 1066–1485",
+  "eyebrow": "KS3 DEPTH STUDY • 1066–1485",
   "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
-  "credit": "Archival plates: Bayeux Tapestry Scene 52 (c. 1070s), White Tower (CC BY-SA), The Becket Leaves (c. 1220–40), British Library Cotton MS Augustus II.106 (1215), Froissart’s Chroniques (Royal MS 18 E I) • Public Domain / CC BY-SA",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "credit": "Archival plates & museum artefacts: Bayeux Tapestry Scene 52 (c. 1070s), White Tower (CC BY-SA), Great Domesday Book (The National Archives), Harley MS 5102 & Cotton MS Augustus II.106 (British Library), King John’s Great Seal, Tournai Plague Chronicle (KBR MS 13076–77), Froissart’s Chroniques (Royal MS 18 E I) & Winchester / Salisbury / St Albans / North Lincolnshire / Frankfurt & PAS Museum artefacts",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
     "eyebrow": "KS3 HISTORY • 1066–1485",
     "title": "Medieval England",
-    "subtitle": "How was power won, maintained, and contested in Medieval England?"
+    "subtitle": "Did iron-fisted kings really hold all the power?"
   },
   "closingTitle": {
     "eyebrow": "MEDIEVAL ENGLAND • 1066–1485",
     "title": "How was power won, maintained, and contested in Medieval England?",
-    "tagline": "Five Enquiries • You Decide"
+    "tagline": "Five Enquiries • Six Museum Mysteries • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for medieval England. Strictly NO vocals, NO singing, NO humming, NO choir, NO brass fanfare or loud drums. Warm solo bowed cello, resonant viola da gamba, and sparse medieval harp playing weathered atmospheric lines over a very soft muted frame-drum heartbeat at 66 BPM in D Dorian minor. Begins ancient and sparse, swells gently with steady resolve in the middle, grows tense and poignant, and resolves on a warm sustained cello open fifth chord. Intimate BBC historical documentary chamber score mixed gently for voiceover clarity.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for Medieval England (1066–1485). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in D Dorian minor: Act 1 (0:00–0:26) opens mysterious and poised at 70 BPM with delicate medieval chamber harp, warm bowed cello, and sparse lute and viola da gamba; Act 2 (0:26–1:12) enters with a crisp restrained frame drum pulse and rhythmic string momentum accelerating gently to 90 BPM; Act 3 (1:12–1:45) drops percussion cleanly to solemn resonant solo cello and warm sustained strings before resolving on a deep, open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
-    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-    "question": "Before we open Enquiry 1: Who truly held the whip hand in Medieval England—the armoured king on the throne, or the Church, barons, and ordinary people below?",
-    "tip": "Based just on the scenes and documents you saw in this trailer, tell your partner your 60-second gut instinct—who looked most in control? Hold that prediction as we investigate all five enquiries.",
-    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Who truly shaped Medieval England—kings, tax collectors, and laws imposed from above, or the everyday townsfolk, workers, and villagers behind those six museum objects?",
+    "tip": "Pick one dramatic scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all five enquiries and unlock the Unexpected Museum.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "museumCta": {
+      "unitId": "medieval_england",
+      "label": "Preview the 6 Museum Objects"
+    },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "1066 & The Battle of Hastings" },
-      { "index": 1, "num": "2", "title": "Castles, Terror & Domesday (1066–86)" },
-      { "index": 2, "num": "3", "title": "Crown vs Church: Henry II & Becket" },
-      { "index": 3, "num": "4", "title": "King John & Magna Carta (1199–1225)" },
-      { "index": 4, "num": "5", "title": "Black Death & Peasants’ Revolt (1348–81)" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "1066 & The Battle of Hastings"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Castles, Terror & The Domesday Book (1066–1086)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Crown vs Church: Henry II & Thomas Becket (1154–1174)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "King John & Magna Carta (1199–1225)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "The Black Death & The Peasants’ Revolt (1348–1381)"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. The Shield Wall",
-      "eraBadge": "HASTINGS • 1066",
+      "label": "1. The Myth",
+      "eraBadge": "1066–1485",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
       "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.03,
-      "scale": 1.24,
-      "originX": 18,
-      "originY": 54,
-      "text": "Sussex, October 1066. For eight brutal hours, Anglo-Saxon warriors locked their heavy shields into an unbroken wall along the ridge."
+      "objectPosition": "42% 40%",
+      "startScale": 2.05,
+      "scale": 1.72,
+      "originX": 42,
+      "originY": 40,
+      "pauseAfterSec": 0.08,
+      "text": "Picture Medieval England. Armoured knights, stone castles, and all-powerful kings commanding every village from above—right?"
     },
     {
       "id": "b2",
-      "label": "2. The Conquest",
-      "eraBadge": "THE CONQUEST",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "label": "2. Hastings, 1066",
+      "eraBadge": "HASTINGS • 1066",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady warm broadcast volume, zero whispering",
       "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
-      "objectPosition": "50% 50%",
-      "scale": 1.28,
-      "originX": 64,
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
+      "originX": 50,
       "originY": 48,
-      "text": "Then Duke William’s cavalry shattered the line. Within twenty years, fewer than ten thousand Normans controlled two million English people."
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Not quite. Even after Duke William broke the Saxon shield wall in 1066, English kings faced fierce opposition from barons, bishops, and villagers."
     },
     {
       "id": "b3",
       "label": "3. Castles & Domesday",
-      "eraBadge": "CASTLES & DOMESDAY",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "eraBadge": "CASTLES & DOMESDAY • 1066–1086",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator building weight and scale at a natural broadcast pace and steady warm broadcast volume, zero whispering",
       "image": "/images/upgraded/ks3-early/med_l2_banner_white_tower_thames.jpg",
-      "objectPosition": "50% 44%",
-      "startScale": 1.03,
-      "scale": 1.18,
-      "originX": 52,
-      "originY": 42,
-      "text": "Look past the fairytale battlements. Castles like the White Tower rose through forced labour—backing up the ruthless Domesday Book tax survey."
+      "objectPosition": "50% 38%",
+      "startScale": 1.08,
+      "scale": 1.24,
+      "originX": 50,
+      "originY": 36,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Fewer than ten thousand Normans raised fortresses like the White Tower and ordered the Domesday Book—counting every ox, plough, and village across England."
     },
     {
       "id": "b4",
-      "label": "4. Crown vs Church",
-      "eraBadge": "CROWN VS CHURCH",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_med7/med7_l3_b0_henry_ii_and_becket_leaves.jpg",
-      "objectPosition": "50% 50%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 62,
-      "originY": 46,
-      "text": "Yet even crowned kings hit fierce limits. When Henry the Second clashed with Archbishop Thomas Becket over Church courts, four knights murdered Becket inside Canterbury Cathedral."
+      "label": "4. Museum Mystery #2",
+      "eraBadge": "MUSEUM MYSTERY #2",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/medieval_england/museum_02_exchequer_tally_sticks.jpg",
+      "fit": "contain",
+      "compareImages": [
+        {
+          "image": "/images/medieval_england/source_b_great_domesday_book.jpg",
+          "label": "Great Domesday Book, 1086",
+          "objectPosition": "50% 45%"
+        },
+        {
+          "image": "/images/medieval_england/museum_02_exchequer_tally_sticks.jpg",
+          "label": "Museum Mystery #2",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Wait—don’t just trust royal parchment. Inside your unit museum sits a split, notched piece of timber. Why carve notches when clerks could already write?"
     },
     {
       "id": "b5",
-      "label": "5. Magna Carta",
-      "eraBadge": "MAGNA CARTA • 1215",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
-      "objectPosition": "50% 52%",
+      "label": "5. Crown vs Church",
+      "eraBadge": "CROWN VS CHURCH • 1170",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, dramatic British documentary narrator raising the stakes with crisp pace and steady normal broadcast volume, zero whispering",
+      "image": "/images/ks3_med7/med7_l3_s4_becket_murder_harley_5102.jpg",
+      "objectPosition": "42% 58%",
       "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 74,
-      "text": "History books often picture King John signing Magna Carta for everyone’s freedom. Yet this 1215 sheepskin carries zero signatures—it was a truce with rebel barons."
+      "scale": 1.15,
+      "originX": 46,
+      "originY": 55,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Even crowned kings hit fierce limits. When Henry II clashed with Archbishop Thomas Becket over Church courts, four knights murdered Becket inside Canterbury Cathedral.",
+      "ttsText": "Even crowned kings hit fierce limits. When Henry the Second clashed with Archbishop Thomas Becket over Church courts, four knights murdered Becket inside Canterbury Cathedral."
     },
     {
       "id": "b6",
-      "label": "6. Plague & Revolt",
-      "eraBadge": "PLAGUE & REVOLT • 1348–81",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_med7/med7_l5_s4_death_wat_tyler_smithfield_froissart.jpg",
-      "objectPosition": "50% 42%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 46,
-      "originY": 52,
-      "text": "Then in 1348 the Black Death wiped out over a third of England. Surviving peasants demanded higher pay—and marched armed into London in 1381."
+      "label": "6. Museum Mystery #3",
+      "eraBadge": "MUSEUM MYSTERY #3",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
+      "image": "/images/medieval_england/museum_03_pilgrim_ampulla.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Bishops and kings clashed over faith and law—yet what sat inside this crushed lead pocket flask, sliced open out on empty farmland?"
     },
     {
       "id": "b7",
-      "label": "7. The Big Question",
-      "eraBadge": "1066–1485",
+      "label": "7. Magna Carta, 1215",
+      "eraBadge": "RUNNYMEDE • 15 JUNE 1215",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator sharpening the historical truth at a crisp pace and steady normal broadcast volume, zero whispering",
+      "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
+      "objectPosition": "50% 58%",
+      "startScale": 1.12,
+      "scale": 1.32,
+      "originX": 50,
+      "originY": 74,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Forget paintings of King John signing Magna Carta with a quill. This 1215 sheepskin carries zero signatures—it was a forced truce with rebel barons."
+    },
+    {
+      "id": "b8",
+      "label": "8. Museum Mystery #4",
+      "eraBadge": "LAW & IDENTITY • 1215–1500",
+      "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
+      "style": "focused, insistent British female curator contrasting royal power with everyday legal proof, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/medieval_england/museum_04_personal_seal_matrix.jpg",
+      "fit": "contain",
+      "compareImages": [
+        {
+          "image": "/images/medieval_england/source_d_king_john_great_seal.jpg",
+          "label": "King John’s Great Seal, 1215",
+          "objectPosition": "50% 40%"
+        },
+        {
+          "image": "/images/medieval_england/museum_04_personal_seal_matrix.jpg",
+          "label": "Museum Mystery #4",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Royal charters carried the king’s heavy seal. Yet why does a thimble-sized brass object with a scratched star sit beside this bright red disc?"
+    },
+    {
+      "id": "b9",
+      "label": "9. Plague & Defiance",
+      "eraBadge": "BLACK DEATH & REVOLT • 1348–81",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, grave British documentary narrator widening the social shock with crisp momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg",
+          "label": "Black Death, 1348–1349",
+          "objectPosition": "12% 50%"
+        },
+        {
+          "image": "/images/medieval_england/museum_05_poulaine_shoe.jpg",
+          "label": "Museum Mystery #5",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "When the Black Death killed over a third of England, survivors defied old feudal rules. Why stitch calfskin into a pointed spike awkward on stairs?"
+    },
+    {
+      "id": "b10",
+      "label": "10. The Six Objects",
+      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, measured, intensely focused British female curator slowing down into a mystery, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/medieval_england/museum_06_spindle_whorl.jpg",
+      "fit": "contain",
       "objectPosition": "50% 50%",
-      "startScale": 1.16,
-      "scale": 1.0,
+      "startScale": 0.94,
+      "scale": 1.03,
       "originX": 50,
       "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Six real objects sit waiting inside your unit museum—even tiny pierced lead discs unearthed far more often than swords. None tell the tidy royal story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1066–1485 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/ks3_med7/med7_l5_s4_death_wat_tyler_smithfield_froissart.jpg",
+      "objectPosition": "48% 28%",
+      "startScale": 1.65,
+      "scale": 1.0,
+      "originX": 48,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "From Norman steel to rebel pitchforks, medieval kings never ruled without bitter opposition. Across five enquiries, test every famous myth against the surviving evidence."
+      "text": "So how was power won, maintained, and contested in Medieval England? Across five enquiries and six objects, you decide."
     }
   ]
 }

@@ -105,6 +105,9 @@ export const UNITS_WITH_OVERTURES = new Set([
   'interwar_ww2',
   'age_of_revolutions',
   'us_civil_rights',
+  'cold_war',
+  'weimar_nazi_germany',
+  'cme_new',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);
@@ -2547,7 +2550,7 @@ export function openSourceTour(tourId) {
         const mUnitId = ovMuseumBtn.getAttribute('data-overture-open-museum');
         closeSourceTour();
         if (mUnitId && typeof window.hhOpenMuseumCabinet === 'function') {
-          window.hhOpenMuseumCabinet(mUnitId);
+          window.hhOpenMuseumCabinet({ unitId: mUnitId });
         }
       });
     }

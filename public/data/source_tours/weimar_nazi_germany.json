@@ -2,6 +2,330 @@
   "unitId": "weimar_nazi_germany",
   "version": 1,
   "tours": {
+    "weimar_nazi_germany_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:14)",
+      "matchSourceIds": [
+        "weimar_nazi_germany_unit_cover"
+      ],
+      "title": "Weimar and Nazi Germany — The Big Story (1918–1939)",
+      "eyebrow": "EDEXCEL GCSE PAPER 3 • 1918–1939",
+      "image": "/images/weimar_nazi_germany/kt3/wng_l9_iconic_potsdam_hitler_hindenburg_1933.jpg",
+      "audio": "/audio/source_tours/weimar_nazi_germany_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/weimar_nazi_germany_unit_cover_score.mp3",
+      "credit": "Archival plates & museum artefacts: Bundesarchiv (Potsdam 1933 CC BY-SA 3.0 DE; Berlin-Spandau 1932), US National Archives NARA (Berlin 1918–19; Nuremberg 1937), BnF Gallica (Berlin 1923), Narodowe Archiwum Cyfrowe (Nuremberg 1935), Blohm+Voss Hamburg (1936), State Porcelain Manufactory Meissen, HL-senteret Oslo (CC BY-SA 4.0), The Olympic Museum Lausanne (CC BY-SA 4.0), Auckland War Memorial Museum (CC BY 4.0), USHMM (Public Domain) & Wikimedia Commons (Reichstag Fire 1933, Public Domain)",
+      "durationSec": 133.7,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 3 • 1918–1939",
+        "title": "Weimar and Nazi Germany",
+        "subtitle": "Did Hitler seize power by storm—or through crisis and consent?"
+      },
+      "closingTitle": {
+        "eyebrow": "WEIMAR AND NAZI GERMANY • 1918–1939",
+        "title": "How did Hitler destroy the Weimar Republic—and did Nazi rule rest on coercion or compliance?",
+        "tagline": "Four Key Topics • Six Museum Mysteries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: Did Weimar’s collapse and Nazi rule rest mainly on economic shock and state coercion—or on fragile loyalty, spectacle, and everyday participation?",
+        "tip": "Pick one archival plate or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all four Key Topics and unlock the Unexpected Museum.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+        "museumCta": {
+          "unitId": "weimar_nazi_germany",
+          "label": "Preview the 6 Museum Objects"
+        },
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "The Weimar Republic (1918–1929)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "Hitler’s Rise to Power (1919–1933)"
+          },
+          {
+            "index": 8,
+            "num": "KT3",
+            "title": "Nazi Control and Dictatorship (1933–1939)"
+          },
+          {
+            "index": 12,
+            "num": "KT4",
+            "title": "Life in Nazi Germany (1933–1939)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Myth",
+          "eraBadge": "1918–1939",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/weimar_nazi_germany/kt3/wng_l9_iconic_potsdam_hitler_hindenburg_1933.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "56% 14%",
+          "startScale": 2.05,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 10.74,
+          "durSec": 10.74,
+          "isPullBack": false,
+          "scale": 1.72,
+          "originX": 83,
+          "originY": 26,
+          "subtitle": "Picture Germany’s Weimar democracy falling. Brownshirt gangs blasting an army field marshal out of office—right?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Potsdam, March 1933",
+          "eraBadge": "POTSDAM • 21 MARCH 1933",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/weimar_nazi_germany/kt3/wng_l9_iconic_potsdam_hitler_hindenburg_1933.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "56% 14%",
+          "startSec": 10.82,
+          "speechStartSec": 10.82,
+          "speechEndSec": 19.23,
+          "durSec": 8.41,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Look again at March 1933. Hitler isn’t storming Berlin—he’s bowing in a morning suit before Weimar’s elected President."
+        },
+        {
+          "id": "b3",
+          "label": "3. Birth of a Republic",
+          "eraBadge": "BERLIN • 1918–1919",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "36% 38%",
+          "startScale": 1.06,
+          "startSec": 19.23,
+          "speechStartSec": 19.37,
+          "speechEndSec": 29.14,
+          "durSec": 9.91,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 34,
+          "originY": 38,
+          "subtitle": "Fifteen years earlier, Germany had built one of Europe’s freest democracies out of defeat, street gunfire, and bold compromise."
+        },
+        {
+          "id": "b4",
+          "label": "4. Museum Mystery #1",
+          "eraBadge": "MUSEUM MYSTERY #1",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/weimar_nazi_germany/museum/museum_01_meissen_notgeld_1921.jpg",
+          "compareImages": [
+            {
+              "image": "/images/upgraded/gcse-p3/weimar_l02_b4_hyperinflation_berlin_bread_1923.jpg",
+              "label": "Berlin Bread Line • 1923",
+              "objectPosition": "54% 38%"
+            },
+            {
+              "image": "/images/weimar_nazi_germany/museum/museum_01_meissen_notgeld_1921.jpg",
+              "label": "Museum Mystery #1",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 29.8,
+          "speechStartSec": 29.86,
+          "speechEndSec": 41.06,
+          "durSec": 11.26,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Yet by 1923, Berliners traded fistfuls of cash for one loaf. Stranger still—why did Hamburg issue 1921 clay tram coins?"
+        },
+        {
+          "id": "b5",
+          "label": "5. Crash & Street Muscle",
+          "eraBadge": "DEPRESSION • 1929–1932",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/weimar_sa_parade_berlin_1932.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "48% 58%",
+          "startScale": 1.08,
+          "startSec": 41.1,
+          "speechStartSec": 41.16,
+          "speechEndSec": 50.89,
+          "durSec": 9.79,
+          "isPullBack": false,
+          "scale": 1.26,
+          "originX": 48,
+          "originY": 60,
+          "subtitle": "Recovery vanished after 1929’s Wall Street Crash. With six million Germans jobless, SA Brownshirts marched past shoppers to claim the streets."
+        },
+        {
+          "id": "b6",
+          "label": "6. Museum Mystery #3",
+          "eraBadge": "MUSEUM MYSTERY #3 • NOV 1932",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/weimar_nazi_germany/museum/museum_03_reichstag_ballot_nov1932.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 50.91,
+          "speechStartSec": 50.97,
+          "speechEndSec": 63.13,
+          "durSec": 12.22,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Now check this real November 1932 ballot paper. Twenty-two rival parties cram one sheet—with a cross beside line two. What broke democracy?"
+        },
+        {
+          "id": "b7",
+          "label": "7. Fire & Terror",
+          "eraBadge": "DICTATORSHIP • 1933–1934",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/weimar_nazi_germany/kt3/wng_l9_b0_reichstag_fire_27feb1933.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "50% 26%",
+          "startScale": 1.04,
+          "startSec": 63.19,
+          "speechStartSec": 63.25,
+          "speechEndSec": 74.83,
+          "durSec": 11.64,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Once appointed Chancellor, Hitler moved ruthlessly. Fire gutted parliament in February 1933, emergency decrees ended freedoms, and Gestapo terror crushed opposition."
+        },
+        {
+          "id": "b8",
+          "label": "8. Museum Mystery #4",
+          "eraBadge": "PROPAGANDA & OLYMPICS • 1936–37",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/weimar_nazi_germany/museum/museum_04_olympic_torch_1936.jpg",
+          "compareImages": [
+            {
+              "image": "/images/weimar_nazi_germany/kt3/wng_l11_b2_speer_cathedral_of_light_1937.jpg",
+              "label": "Nuremberg Spectacle • 1937",
+              "objectPosition": "50% 68%"
+            },
+            {
+              "image": "/images/weimar_nazi_germany/museum/museum_04_olympic_torch_1936.jpg",
+              "label": "Museum Mystery #4",
+              "objectPosition": "50% 42%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 74.87,
+          "speechStartSec": 74.93,
+          "speechEndSec": 85,
+          "durSec": 10.13,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Searchlights and loudspeakers dazzled crowds at home. Yet why did armaments giant Krupp forge the first Olympic relay torch in 1936?"
+        },
+        {
+          "id": "b9",
+          "label": "9. Everyday Life & Museum #5",
+          "eraBadge": "EVERYDAY LIFE • 1933–1939",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/gcse-p3/weimar_l14_banner_hitler_youth_nuremberg_1935.jpg",
+          "compareImages": [
+            {
+              "image": "/images/upgraded/gcse-p3/weimar_l14_banner_hitler_youth_nuremberg_1935.jpg",
+              "label": "Hitler Youth Ranks • 1935",
+              "objectPosition": "24% 32%"
+            },
+            {
+              "image": "/images/weimar_nazi_germany/museum/museum_05_whw_fundraising_badge_1935.jpg",
+              "label": "Museum Mystery #5",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 85.08,
+          "speechStartSec": 85.14,
+          "speechEndSec": 97.21,
+          "durSec": 12.13,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Youth movements, new highways, and state holidays remade daily life. Yet why did collectors watch winter coats for this 1935 charity pin?"
+        },
+        {
+          "id": "b10",
+          "label": "10. The Six Objects",
+          "eraBadge": "SIX UNLOCKABLE OBJECTS",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/weimar_nazi_germany/museum/museum_06_passport_j_stamp_1939.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 97.69,
+          "speechStartSec": 98.01,
+          "speechEndSec": 112.98,
+          "durSec": 15.29,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Six real objects sit waiting inside your unit museum—even a 1939 passport stamped with a solitary J. None fit the simple story."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1918–1939 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/gcse-p3/weimar_l12_banner_august_landmesser_1936.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 44%",
+          "startScale": 1.72,
+          "startSec": 113.28,
+          "speechStartSec": 113.83,
+          "speechEndSec": 129.91,
+          "durSec": 16.63,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 69,
+          "originY": 40,
+          "subtitle": "So how did Hitler destroy Weimar’s democracy—and did Nazi rule rest mainly on coercion or everyday compliance? Four Key Topics, six objects—you decide."
+        }
+      ]
+    },
     "wng_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

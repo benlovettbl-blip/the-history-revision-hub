@@ -1,0 +1,291 @@
+{
+  "unitId": "us_civil_rights",
+  "id": "us_civil_rights_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "us_civil_rights_unit_cover"
+  ],
+  "title": "US Civil Rights & Global Protest — The Big Story (1954–1968)",
+  "eyebrow": "KS3 DEPTH STUDY • 1954–1968",
+  "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
+  "credit": "Archival plates & museum artefacts: FSA / Library of Congress (Belzoni, MS & Oklahoma City, 1939), Library of Congress (US Capitol, 1964), US National Archives & US Army (Little Rock, 1957; March on Washington, 1963), US Justice Department (Selma, 1965), NYPL Schomburg Center (CC0), Smithsonian NMAH (CC BY 2.0 / CC0) & Bristol Transport Collection (CC BY-SA 4.0)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • 1954–1968",
+    "title": "US Civil Rights & Global Protest",
+    "subtitle": "Who really broke Jim Crow—and how far did their struggle reach?"
+  },
+  "closingTitle": {
+    "eyebrow": "US CIVIL RIGHTS & GLOBAL PROTEST • 1954–1968",
+    "title": "How did ordinary campaigners break segregation—and reshape protest across the Atlantic?",
+    "tagline": "Seven Enquiries • Six Museum Mysteries • You Decide"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score in a warm 1950s–1960s acoustic chamber style for US Civil Rights and global protest (1954–1968). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Instrumentation: upright double bass, warm felt piano, expressive acoustic strings (cello and viola), brushed jazz-chamber snare pulse in Act 2, and subtle dignified muted brass; hopeful yet grounded, zero clichés. Three-act dynamic arc in C Dorian minor lifting gently to Eb major: Act 1 (0:00–0:24) opens tense and reflective at 72 BPM with sparse resonant piano chords and bowed upright bass; Act 2 (0:24–1:14) enters with a crisp brushed snare pulse, driving pizzicato bassline, rising strings, and warm dignified muted brass accelerating steadily to 92 BPM; Act 3 (1:14–1:45) drops percussion cleanly to a hushed, intimate solo cello and quiet felt piano bed before swelling gracefully onto a warm, hopeful open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: What really forced change between 1954 and 1968—everyday travellers, students, and commuters organising quietly from below, or national laws, rallies, and White House signings from above?",
+    "tip": "Pick one street photograph or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all seven enquiries and unlock the Unexpected Museum.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "museumCta": {
+      "unitId": "us_civil_rights",
+      "label": "Preview the 6 Museum Objects"
+    },
+    "enquiries": [
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Jim Crow, Brown v. Board & Emmett Till (1954–1955)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Montgomery & the Little Rock Nine (1955–1957)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Sit-Ins & Freedom Rides (1960–1961)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Birmingham & the March on Washington (1963)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Freedom Summer, Selma & the Vote (1964–1965)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Malcolm X, Black Power & the North (1964–1968)"
+      },
+      {
+        "index": 6,
+        "num": "7",
+        "title": "Global Protest: Bristol, Britain & Mexico City (1963–1968)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The Myth",
+      "eraBadge": "1954–1968",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
+      "objectPosition": "62% 20%",
+      "startScale": 2.08,
+      "scale": 1.82,
+      "originX": 62,
+      "originY": 20,
+      "pauseAfterSec": 0.08,
+      "text": "Picture the civil rights story. One cheerful soda sign—and one famous Washington speech that ended racism overnight, right?"
+    },
+    {
+      "id": "b2",
+      "label": "2. Jim Crow Laws",
+      "eraBadge": "JIM CROW • c. 1954",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/upgraded/gcse-p3/usa_l01_banner_jim_crow_cinema_belzoni_ms.jpg",
+      "objectPosition": "50% 52%",
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 52,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Pull back the frame. Directly beneath that bright advert ran Jim Crow—written state laws barring Black citizens from front doors, schools, and ballot boxes."
+    },
+    {
+      "id": "b3",
+      "label": "3. Courts & Paratroopers",
+      "eraBadge": "BROWN & LITTLE ROCK • 1954–1957",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator building tension at a natural broadcast pace and steady warm volume, zero whispering",
+      "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+      "objectPosition": "48% 38%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 48,
+      "originY": 38,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Supreme Court judges ruled segregated schools unlawful in 1954—yet three years later, nine Black teenagers still needed army paratroopers just to enter class."
+    },
+    {
+      "id": "b4",
+      "label": "4. Museum Mystery #1",
+      "eraBadge": "MUSEUM MYSTERY #1",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/us_civil_rights/museum_01_green_book_1954.jpg",
+      "compareImages": [
+        {
+          "image": "/images/usa/kt1/usa_l01_b1_colored_water_cooler_oklahoma_1939.jpg",
+          "label": "Everyday Jim Crow",
+          "objectPosition": "52% 42%"
+        },
+        {
+          "image": "/images/us_civil_rights/museum_01_green_book_1954.jpg",
+          "label": "Museum Mystery #1",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Court verdicts didn’t protect a family road trip. Inside your unit museum sits this 1954 pocket guide—why wouldn’t Black parents travel without it?"
+    },
+    {
+      "id": "b5",
+      "label": "5. Montgomery Boycott",
+      "eraBadge": "MONTGOMERY • 1955–1956",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator with rising rhythmic momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/usa/kt1/usa_l03_b0_rosa_parks_ed_nixon_trial_1955.jpg",
+      "objectPosition": "42% 12%",
+      "startScale": 1.04,
+      "scale": 1.16,
+      "originX": 42,
+      "originY": 38,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Ordinary citizens refused to wait. In Montgomery, maids and labourers walked for 381 days—emptying city buses until federal courts broke the ban for good.",
+      "ttsText": "Ordinary citizens refused to wait. In Montgomery, maids and labourers walked for three hundred and eighty-one days—emptying city buses until federal courts broke the ban for good."
+    },
+    {
+      "id": "b6",
+      "label": "6. Museum Mystery #3",
+      "eraBadge": "MUSEUM MYSTERY #3",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
+      "image": "/images/us_civil_rights/museum_03_woolworth_lunch_counter_nmah.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Then young campaigners changed the rules. No weapons, no speeches—just four chrome diner stools. How did four quiet seats shake a nation?"
+    },
+    {
+      "id": "b7",
+      "label": "7. March on Washington",
+      "eraBadge": "WASHINGTON • 1963",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, dramatic British documentary narrator lifting the scale with crisp pace and steady normal broadcast volume, zero whispering",
+      "image": "/images/usa_march_on_washington_leaders.jpg",
+      "objectPosition": "48% 32%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 48,
+      "originY": 32,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "By August 1963, a quarter of a million marched on Washington—turning local street courage into pressure Congress could no longer ignore."
+    },
+    {
+      "id": "b8",
+      "label": "8. Museum Mystery #5",
+      "eraBadge": "SELMA & THE VOTE • 1965",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, insistent British female curator contrasting street violence with state power, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/us_civil_rights/museum_05_lbj_voting_rights_pen_1965.jpg",
+      "compareImages": [
+        {
+          "image": "/images/usa/kt2/usa_l2_2_s3_bloody_sunday_troopers_doj_1965.jpg",
+          "label": "Selma Bridge • 1965",
+          "objectPosition": "28% 48%"
+        },
+        {
+          "image": "/images/us_civil_rights/museum_05_lbj_voting_rights_pen_1965.jpg",
+          "label": "Museum Mystery #5",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "On Selma’s bridge, peaceful marchers met state troopers and tear gas. Months later, a president used dozens of identical pens on one Act. Why so many?"
+    },
+    {
+      "id": "b9",
+      "label": "9. Black Power & Britain",
+      "eraBadge": "BLACK POWER & BRITAIN • 1963–1968",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator widening the canvas across cities and oceans, steady warm broadcast volume, zero whispering",
+      "image": "/images/us_civil_rights/museum_06_bristol_omnibus_setright_ticket_1960.jpg",
+      "compareImages": [
+        {
+          "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
+          "label": "King & Malcolm X • 1964",
+          "objectPosition": "54% 34%"
+        },
+        {
+          "image": "/images/us_civil_rights/museum_06_bristol_omnibus_setright_ticket_1960.jpg",
+          "label": "Museum Mystery #6",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Laws couldn’t end northern poverty, as Malcolm X and Black Power warned. Meanwhile, across the Atlantic, why does a British bus ticket belong in this story?"
+    },
+    {
+      "id": "b10",
+      "label": "10. The Six Objects",
+      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female curator slowing down into a mystery, clear steady broadcast volume, zero whispering",
+      "image": "/images/usa/kt2/usa_l2_4_b4_mlk_memphis_sanitation_march_1968.jpg",
+      "objectPosition": "52% 10%",
+      "startScale": 1.04,
+      "scale": 1.18,
+      "originX": 52,
+      "originY": 28,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "By 1968, protest shook Memphis streets and an Olympic podium. Six real objects wait inside your unit museum—and none agree with the simple story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1954–1968 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
+      "objectPosition": "50% 42%",
+      "startScale": 1.62,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 62,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "So how did ordinary campaigners break segregation—and how far did their struggle reshape protest across the Atlantic? Across seven enquiries and six objects, you decide."
+    }
+  ]
+}

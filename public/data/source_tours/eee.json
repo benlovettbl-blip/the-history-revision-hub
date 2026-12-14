@@ -2,6 +2,325 @@
   "unitId": "eee",
   "version": 1,
   "tours": {
+    "eee_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:19)",
+      "matchSourceIds": [
+        "eee_unit_cover"
+      ],
+      "title": "Early Elizabethan England — The Big Story (1558–88)",
+      "eyebrow": "EDEXCEL GCSE PAPER 2 • 1558–88",
+      "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+      "audio": "/audio/source_tours/eee_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/eee_unit_cover_score.mp3",
+      "credit": "Archival plates & museum artefacts: Armada Portrait (c. 1588, Woburn Abbey / Royal Museums Greenwich), Frans Hogenberg (1566, Rijksmuseum CC0), Bishops’ Bible (1569, British Library), Wenceslaus Hollar (c. 1647, Yale Center for British Art CC0), Armada Fireships off Calais (Royal Museums Greenwich), Pieter Bruegel the Elder (1565, Met Museum CC0), Croatoan Engraving (1876, Library of Congress), Christopher Saxton (1579, British Library) & Met Museum CC0 / Teylers Museum CC0 / Rijksmuseum CC0 / Museum of London & Portable Antiquities Scheme (CC BY-SA 2.0) artefacts",
+      "durationSec": 139,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 2 • 1558–88",
+        "title": "Early Elizabethan England",
+        "subtitle": "Gloriana on the globe—or thirty years on a knife-edge?"
+      },
+      "closingTitle": {
+        "eyebrow": "EARLY ELIZABETHAN ENGLAND • 1558–88",
+        "title": "From religious division to the Armada: How did Elizabeth secure her throne?",
+        "tagline": "Three Key Topics • Six Museum Mysteries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: Did Elizabeth I really secure her throne from above—through royal laws, spy networks, and naval victory—or did ordinary parishioners, wealthy town-dwellers, and Atlantic traders reshape England from below?",
+        "tip": "Pick one grand scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all three Key Topics and unlock the Unexpected Museum.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+        "museumCta": {
+          "unitId": "eee",
+          "label": "Preview the 6 Museum Objects"
+        },
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Queen, Government & Religion (1558–69)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "Challenges at Home & Abroad (1569–88)"
+          },
+          {
+            "index": 8,
+            "num": "KT3",
+            "title": "Society & Exploration (1558–88)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Myth",
+          "eraBadge": "1558–1588",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "50% 11%",
+          "startScale": 2.08,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 11.04,
+          "durSec": 11.04,
+          "isPullBack": false,
+          "scale": 1.78,
+          "originX": 53,
+          "originY": 22,
+          "subtitle": "Picture Queen Elizabeth I. Gloriana in pearls, calm and untouchable on England’s throne—right?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Storms Behind the Crown",
+          "eraBadge": "ACCESSION • NOV 1558",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 11%",
+          "startSec": 11.12,
+          "speechStartSec": 11.12,
+          "speechEndSec": 21.09,
+          "durSec": 9.97,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Look behind her shoulders. In 1558 she took a bankrupt, divided kingdom—with Catholic rivals, foreign armies, and storms closing in."
+        },
+        {
+          "id": "b3",
+          "label": "3. Faith & Fury, 1559",
+          "eraBadge": "SETTLEMENT • 1559–69",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/eee/kt1/banner_l3_hogenberg_reformation_1566.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "50% 42%",
+          "startScale": 1.06,
+          "startSec": 21.09,
+          "speechStartSec": 21.23,
+          "speechEndSec": 33.96,
+          "durSec": 12.87,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 52,
+          "originY": 44,
+          "subtitle": "Across Europe, religious fury tore churches apart. In 1559 Elizabeth gambled on a Protestant Middle Way—trying to unite England without civil war."
+        },
+        {
+          "id": "b4",
+          "label": "4. Museum Mystery #1",
+          "eraBadge": "MUSEUM MYSTERY #1",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/eee/museum/museum_01_elizabethan_communion_cup_1584.jpg",
+          "compareImages": [
+            {
+              "image": "/images/eee/kt1/b0_l2_bishops_bible_elizabeth_frontispiece.jpg",
+              "label": "Royal Law • 1559–69",
+              "objectPosition": "50% 21%"
+            },
+            {
+              "image": "/images/eee/museum/museum_01_elizabethan_communion_cup_1584.jpg",
+              "label": "Museum Mystery #1",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 34.62,
+          "speechStartSec": 34.68,
+          "speechEndSec": 47.49,
+          "durSec": 12.87,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Royal laws make faith look top-down. Yet inside your museum sits a deep 1584 silver cup engraved ‘SOVTH’. Why did parishes make bowls this tall?"
+        },
+        {
+          "id": "b5",
+          "label": "5. Mary Stuart & Plots",
+          "eraBadge": "PLOTS & SPIES • 1568–87",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_elizabethan_england/cinema/c01_tower_of_london_hollar.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "46% 48%",
+          "startScale": 1.06,
+          "startSec": 47.53,
+          "speechStartSec": 47.59,
+          "speechEndSec": 57.3,
+          "durSec": 9.77,
+          "isPullBack": false,
+          "scale": 1.26,
+          "originX": 44,
+          "originY": 48,
+          "subtitle": "At home, Mary, Queen of Scots fuelled Catholic plots and revolts—until Walsingham’s codebreakers sent conspirators to the Tower and sealed her fate."
+        },
+        {
+          "id": "b6",
+          "label": "6. Museum Mystery #3",
+          "eraBadge": "MUSEUM MYSTERY #3",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/eee/museum/museum_03_philip_ii_philipsdaalder_1558.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 57.32,
+          "speechStartSec": 57.38,
+          "speechEndSec": 70.71,
+          "durSec": 13.39,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Foreign crowns pressed closer too. Spain became Elizabeth’s deadliest enemy—yet why did this 1558 silver coin pair Spain and England beneath King Philip’s face?"
+        },
+        {
+          "id": "b7",
+          "label": "7. Armada Fireships, 1588",
+          "eraBadge": "SPANISH ARMADA • 1588",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/monarchy_religion_power/armada_fireships_calais_1588.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "50% 56%",
+          "startScale": 1.08,
+          "startSec": 70.77,
+          "speechStartSec": 70.83,
+          "speechEndSec": 81.29,
+          "durSec": 10.52,
+          "isPullBack": false,
+          "scale": 1.28,
+          "originX": 48,
+          "originY": 58,
+          "subtitle": "Thirty years on, Philip launched the Spanish Armada up the Channel—until midnight fireships and faster English galleons broke its crescent off Calais in 1588."
+        },
+        {
+          "id": "b8",
+          "label": "8. Museum Mystery #5",
+          "eraBadge": "SOCIETY & POVERTY • 1558–88",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/eee/museum/museum_05_elizabethan_silver_pomander_1580.jpg",
+          "compareImages": [
+            {
+              "image": "/images/eee/kt3/eee_l10_banner_bruegel_harvesters_1565.jpg",
+              "label": "Harvests & Towns • 1558–88",
+              "objectPosition": "62% 72%"
+            },
+            {
+              "image": "/images/eee/museum/museum_05_elizabethan_silver_pomander_1580.jpg",
+              "label": "Museum Mystery #5",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 81.33,
+          "speechStartSec": 81.39,
+          "speechEndSec": 91.99,
+          "durSec": 10.66,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Yet survival wasn’t just wars and plots. As bad harvests pushed hungry families into towns, why did wealthy Londoners hang this hinged silver sphere?"
+        },
+        {
+          "id": "b9",
+          "label": "9. Roanoke & Mystery #6",
+          "eraBadge": "VIRGINIA & LONDON • 1584–88",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/eee/museum/museum_06_london_clay_tobacco_pipe_1580.jpg",
+          "compareImages": [
+            {
+              "image": "/images/eee/kt3/l12_s4_john_white_croatoan_1590.jpg",
+              "label": "Roanoke • The Lost Colony",
+              "objectPosition": "35% 42%"
+            },
+            {
+              "image": "/images/eee/museum/museum_06_london_clay_tobacco_pipe_1580.jpg",
+              "label": "Museum Mystery #6",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 92.07,
+          "speechStartSec": 92.13,
+          "speechEndSec": 105.99,
+          "durSec": 13.92,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Across the Atlantic, Walter Raleigh’s Virginia colony vanished behind one carved word: Croatoan. Yet why do London archaeologists unearth clay bowls barely a fingertip wide?"
+        },
+        {
+          "id": "b10",
+          "label": "10. The Six Objects",
+          "eraBadge": "SIX UNLOCKABLE OBJECTS",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/eee/museum/museum_04_armada_flavit_silver_medal_1588.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 106.47,
+          "speechStartSec": 106.79,
+          "speechEndSec": 122.02,
+          "durSec": 15.55,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Six real objects sit waiting inside your unit museum—even a 1588 silver medal struck with storm-tossed galleons. None agree with the tidy royal story."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1558–1588 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/eee/kt3/l10_banner_saxton_england_1579.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "52% 46%",
+          "startScale": 1.66,
+          "startSec": 122.32,
+          "speechStartSec": 122.87,
+          "speechEndSec": 135.23,
+          "durSec": 12.91,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 82,
+          "originY": 28,
+          "subtitle": "So from religious division to the Armada, how did Elizabeth really secure her throne? Across three Key Topics and six objects, you decide."
+        }
+      ]
+    },
     "eee_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

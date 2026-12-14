@@ -1,0 +1,296 @@
+{
+  "unitId": "cold_war",
+  "id": "cold_war_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "cold_war_unit_cover"
+  ],
+  "title": "The Cold War & Global Flashpoints — The Big Story (1945–1991)",
+  "eyebrow": "KS3 DEPTH STUDY • 1945–1991",
+  "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
+  "credit": "Archival plates & museum artefacts: US National Archives / Signal Corps (Torgau 1945, C-54 Berlin Airlift 1948, Korea 1951, Vietnam Hueys 1967, Bikini Atoll 1946), Wikimedia Commons (Potsdam 1945 CC BY-SA 4.0; Berlin Wall 1989 CC0), US Navy (1962), Smithsonian NMAH (CARE Parcel), US Civil Defense (CC0), Vietnam Military History Museum (CC0), NATO / US DoD & NASA History Archive (Public Domain)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • 1945–1991",
+    "title": "The Cold War & Global Flashpoints",
+    "subtitle": "Was 1945–1991 really a quiet ‘Long Peace’?"
+  },
+  "closingTitle": {
+    "eyebrow": "THE COLD WAR & GLOBAL FLASHPOINTS • 1945–1991",
+    "title": "How did ideological rivalry divide the globe—and was the ‘Cold War’ ever truly cold?",
+    "tagline": "Seven Enquiries • Six Museum Mysteries • You Decide"
+  },
+  "scorePrompt": "Create a 115-second strictly instrumental BBC espionage and geopolitical chamber documentary trailer score for the Cold War (1945–1991). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in D minor: Act 1 (0:00–0:26) opens eerie, sparse, and questioning at 70 BPM with plucked upright double bass, brooding solo cello, and restrained muted upright piano chords; Act 2 (0:26–1:22) enters with subtle sonar-like pulsing strings, crisp dry percussion, and taut rhythmic momentum accelerating steadily to 92 BPM; Act 3 (1:22–1:55) drops percussion cleanly to near-silence before a haunting open solo cello and restrained piano resolution settles onto a deep, open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Was 1945–1991 really a quiet ‘Long Peace’ where deterrence kept direct war at bay—or a global conflict of daily fear, proxy bloodshed, and rival survival?",
+    "tip": "Pick one archival scene or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all seven enquiries and unlock the Unexpected Museum.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "museumCta": {
+      "unitId": "cold_war",
+      "label": "Preview the 6 Museum Objects"
+    },
+    "enquiries": [
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Ideological Clash: Capitalism vs Communism (1945)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "From Yalta to Potsdam: End of the Grand Alliance (1945)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "The Iron Curtain & The Berlin Blockade (1946–1949)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Nuclear Brinkmanship: The Cuban Missile Crisis (1962)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Cold War Proxy Wars in Asia: Korea & Vietnam (1950–1975)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Fall of the Berlin Wall & Collapse of the USSR (1989–1991)"
+      },
+      {
+        "index": 6,
+        "num": "7",
+        "title": "Synoptic Assessment: Reassessing the ‘Cold’ War (1945–1991)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The Myth",
+      "eraBadge": "1945–1991",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
+      "objectPosition": "50% 10%",
+      "startScale": 1.96,
+      "scale": 1.66,
+      "originX": 50,
+      "originY": 22,
+      "pauseAfterSec": 0.08,
+      "text": "Picture the Cold War. Allies shake hands, build a wall, then wait out forty-six quiet years without fighting—right?"
+    },
+    {
+      "id": "b2",
+      "label": "2. Elbe Day, April 1945",
+      "eraBadge": "ELBE DAY • APRIL 1945",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
+      "objectPosition": "50% 10%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 36,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Look again at April 1945. Behind these grins stood rival superpowers—capitalism against one-party communism—racing into Europe’s ruins.",
+      "ttsText": "Look again at April nineteen forty-five. Behind these grins stood rival superpowers—capitalism against one-party communism—racing into Europe’s ruins."
+    },
+    {
+      "id": "b3",
+      "label": "3. Potsdam & Atomic Dawn",
+      "eraBadge": "POTSDAM • JULY 1945",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening tension at a natural broadcast pace, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-modern/cw_l2_banner_potsdam_round_table_1945.jpg",
+      "objectPosition": "51% 42%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 51,
+      "originY": 42,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "At July’s Potsdam summit, America held an atomic secret while Stalin held Eastern Europe. Soon an Iron Curtain divided the continent."
+    },
+    {
+      "id": "b4",
+      "label": "4. Museum Mystery #1",
+      "eraBadge": "MUSEUM MYSTERY #1",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ks3_cold_war/cw_l3_b3_c54_skymaster_berlin_airlift_1948.jpg",
+          "label": "Berlin Airlift • 1948–49",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
+          "label": "Museum Mystery #1",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "When Stalin blockaded Berlin, Allied planes kept two million alive. Inside your unit museum sits a box stamped CARE. Why ship groceries?",
+      "ttsText": "When Stalin blockaded Berlin, Allied planes kept two million alive. Inside your unit museum sits a box stamped Care. Why ship groceries?"
+    },
+    {
+      "id": "b5",
+      "label": "5. Cuban Missile Brink",
+      "eraBadge": "CUBA • OCTOBER 1962",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, urgent British documentary narrator raising the stakes with rising momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/cold_war/us_navy_p2_neptune_cuban_missile_1962.jpg",
+      "objectPosition": "48% 58%",
+      "startScale": 1.12,
+      "scale": 1.28,
+      "originX": 46,
+      "originY": 58,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "By October 1962, Soviet missiles in Cuba and an American blockade brought the world one submarine order from nuclear war.",
+      "ttsText": "By October nineteen sixty-two, Soviet missiles in Cuba and an American blockade brought the world one submarine order from nuclear war."
+    },
+    {
+      "id": "b6",
+      "label": "6. Museum Mystery #2",
+      "eraBadge": "MUSEUM MYSTERY #2",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
+      "image": "/images/cold_war/museum/museum_02_fallout_shelter_sign.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Superpower talks stayed behind closed doors. Yet why did towns bolt over a million three-triangle metal signs onto ordinary banks and schools?"
+    },
+    {
+      "id": "b7",
+      "label": "7. Proxy Wars & Shadow Fronts",
+      "eraBadge": "GLOBAL FLASHPOINTS • 1950–1989",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, solemn British documentary narrator conveying global human cost with crisp clarity, steady warm broadcast volume, zero whispering",
+      "image": "/images/ks3_cold_war/cw_l7_b1_korean_war_refugees_dod.jpg",
+      "objectPosition": "46% 78%",
+      "startScale": 1.15,
+      "scale": 1.32,
+      "originX": 46,
+      "originY": 64,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "While Europe avoided direct war, proxy conflicts across Korea, Vietnam, Africa, and Afghanistan claimed over twenty million lives."
+    },
+    {
+      "id": "b8",
+      "label": "8. Museum Mystery #3",
+      "eraBadge": "VIETNAM • c. 1966",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, insistent British female curator contrasting modern firepower with improvised survival, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ks3_cold_war/cw_l5_b3_huey_combat_landing_vietnam.jpg",
+          "label": "Superpower Firepower",
+          "objectPosition": "78% 50%"
+        },
+        {
+          "image": "/images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg",
+          "label": "Museum Mystery #3",
+          "objectPosition": "50% 42%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "America poured helicopters and bombers into Vietnam. Yet how did fighters wearing scrap tyre sandals withstand that firepower?"
+    },
+    {
+      "id": "b9",
+      "label": "9. 1989 & Museum Mystery #5",
+      "eraBadge": "BERLIN • NOVEMBER 1989",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator widening the drama of 1989 with energetic clarity, steady warm broadcast volume, zero whispering",
+      "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
+      "compareImages": [
+        {
+          "image": "/images/upgraded/gcse-cw-cme/cw_l12_berlin_wall_mauerfall_nov_1989.jpg",
+          "label": "Berlin • November 1989",
+          "objectPosition": "48% 24%"
+        },
+        {
+          "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
+          "label": "Museum Mystery #5",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "In 1989, crowds broke Berlin’s Wall without Soviet tanks firing. Why is one slab painted bright while its twin stays bare?",
+      "ttsText": "In nineteen eighty-nine, crowds broke Berlin’s Wall without Soviet tanks firing. Why is one slab painted bright while its twin stays bare?"
+    },
+    {
+      "id": "b10",
+      "label": "10. The Six Objects",
+      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female curator slowing down into a mystery, clear steady normal broadcast volume, zero whispering",
+      "image": "/images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Six real objects wait inside your unit museum—even a Moon plaque claiming peace for all mankind. None fit the tidy story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1945–1991 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-modern/cw_l7_banner_crossroads_baker_1946.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.62,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "So how did rivalry divide the globe—and was 1945 to 1991 ever a ‘Long Peace’? Seven enquiries, six objects—you decide.",
+      "ttsText": "So how did rivalry divide the globe—and was nineteen forty-five to nineteen ninety-one ever a Long Peace? Seven enquiries, six objects—you decide."
+    }
+  ]
+}

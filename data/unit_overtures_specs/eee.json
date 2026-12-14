@@ -8,133 +8,271 @@
     "eee_unit_cover"
   ],
   "title": "Early Elizabethan England — The Big Story (1558–88)",
-  "eyebrow": "UNIT OVERTURE • 1558–88",
-  "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
-  "credit": "Archival plates: Hampton Court Palace (CC BY-SA 4.0), Frans Hogenberg (1566), Pieter Bruegel the Elder (1565, Met CC0), John White 'La Virginea Pars' (1585, BM), Cornelis van Wieringen (c. 1620–25, Rijksmuseum CC0)",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "eyebrow": "EDEXCEL GCSE PAPER 2 • 1558–88",
+  "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+  "credit": "Archival plates & museum artefacts: Armada Portrait (c. 1588, Woburn Abbey / Royal Museums Greenwich), Frans Hogenberg (1566, Rijksmuseum CC0), Bishops’ Bible (1569, British Library), Wenceslaus Hollar (c. 1647, Yale Center for British Art CC0), Armada Fireships off Calais (Royal Museums Greenwich), Pieter Bruegel the Elder (1565, Met Museum CC0), Croatoan Engraving (1876, Library of Congress), Christopher Saxton (1579, British Library) & Met Museum CC0 / Teylers Museum CC0 / Rijksmuseum CC0 / Museum of London & Portable Antiquities Scheme (CC BY-SA 2.0) artefacts",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
     "eyebrow": "EDEXCEL GCSE PAPER 2 • 1558–88",
     "title": "Early Elizabethan England",
-    "subtitle": "From religious division to the Armada: How did Elizabeth secure her throne?"
+    "subtitle": "Gloriana on the globe—or thirty years on a knife-edge?"
   },
   "closingTitle": {
     "eyebrow": "EARLY ELIZABETHAN ENGLAND • 1558–88",
     "title": "From religious division to the Armada: How did Elizabeth secure her throne?",
-    "tagline": "Three Key Topics • You Decide"
+    "tagline": "Three Key Topics • Six Museum Mysteries • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for Elizabethan England (1558–88). Strictly NO vocals, NO singing, NO humming, NO choir, NO loud brass fanfares or crashing cymbals. Tudor court and maritime chamber score with plucked lute, delicate harpsichord ostinato, solo viola da gamba, rich low cello strings, and a quiet rolling low timpani swell at 72 BPM in A minor. Begins with uneasy palace intrigue, tightens across religious plots and espionage, swells with Atlantic maritime energy, and resolves on a poised minor-to-open-fifth chord. Mixed gently for voiceover clarity.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige Tudor court and maritime chamber documentary trailer score for Early Elizabethan England (1558–1588). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams, NO loud brass fanfares. Three-act dynamic arc in A minor: Act 1 (0:00–0:24) opens intimate and questioning at 72 BPM with solo plucked lute, bowed viola da gamba, and restrained harpsichord; Act 2 (0:24–1:18) tightens across espionage and Atlantic Armada peril with taut muted frame drum, driving low cello and contrabass ostinato accelerating steadily to 92 BPM; Act 3 (1:18–1:45) drops percussion cleanly to near-silence before poised, stately solo cello and warm chamber strings resolve onto a deep, open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
-    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-    "question": "Before we open Key Topic 1: Based on the crises shown in this trailer, what looked like the greatest threat to Elizabeth’s crown—religious plots at home, poverty in the countryside, or Spanish invasion from abroad?",
-    "tip": "Choose one scene you just saw—the ruined church statues, the hungry countryside harvest, or the Spanish Armada galleons—and give your partner a 60-second prediction of which crisis would be hardest to survive.",
-    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: Did Elizabeth I really secure her throne from above—through royal laws, spy networks, and naval victory—or did ordinary parishioners, wealthy town-dwellers, and Atlantic traders reshape England from below?",
+    "tip": "Pick one grand scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all three Key Topics and unlock the Unexpected Museum.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "museumCta": {
+      "unitId": "eee",
+      "label": "Preview the 6 Museum Objects"
+    },
     "keyTopics": [
-      { "index": 0, "num": "KT1", "title": "Queen, Government & Religion (1558–69)" },
-      { "index": 4, "num": "KT2", "title": "Challenges at Home & Abroad (1569–88)" },
-      { "index": 8, "num": "KT3", "title": "Society & Exploration (1558–88)" }
+      {
+        "index": 0,
+        "num": "KT1",
+        "title": "Queen, Government & Religion (1558–69)"
+      },
+      {
+        "index": 4,
+        "num": "KT2",
+        "title": "Challenges at Home & Abroad (1569–88)"
+      },
+      {
+        "index": 8,
+        "num": "KT3",
+        "title": "Society & Exploration (1558–88)"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. Hampton Court, 1558",
-      "eraBadge": "ACCESSION • NOV 1558",
+      "label": "1. The Myth",
+      "eraBadge": "1558–1588",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
-      "objectPosition": "50% 46%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 72,
-      "originY": 44,
-      "text": "Hampton Court, November 1558. At twenty-five, Elizabeth inherited a bankrupt treasury, bitter religious hatred, and rival Catholic kings expecting a young queen to fail."
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+      "objectPosition": "50% 11%",
+      "startScale": 2.08,
+      "scale": 1.78,
+      "originX": 53,
+      "originY": 22,
+      "pauseAfterSec": 0.08,
+      "text": "Picture Queen Elizabeth I. Gloriana in pearls, calm and untouchable on England’s throne—right?",
+      "ttsText": "Picture Queen Elizabeth the First. Gloriana in pearls, calm and untouchable on England’s throne—right?"
     },
     {
       "id": "b2",
-      "label": "2. Fragile Settlement",
-      "eraBadge": "SETTLEMENT • 1559–69",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
-      "objectPosition": "50% 46%",
-      "scale": 1.24,
-      "originX": 28,
-      "originY": 44,
-      "text": "First she forged a fragile Religious Settlement—yet secret Catholic plots and her cousin Mary, Queen of Scots, soon shadowed her Protestant throne from within."
+      "label": "2. Storms Behind the Crown",
+      "eraBadge": "ACCESSION • NOV 1558",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+      "objectPosition": "50% 11%",
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 40,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Look behind her shoulders. In 1558 she took a bankrupt, divided kingdom—with Catholic rivals, foreign armies, and storms closing in.",
+      "ttsText": "Look behind her shoulders. In fifteen fifty-eight she took a bankrupt, divided kingdom—with Catholic rivals, foreign armies, and storms closing in."
     },
     {
       "id": "b3",
-      "label": "3. Plots & Espionage",
-      "eraBadge": "PLOTS • 1569–87",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "label": "3. Faith & Fury, 1559",
+      "eraBadge": "SETTLEMENT • 1559–69",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator building tension at a natural broadcast pace, steady warm broadcast volume, zero whispering",
       "image": "/images/eee/kt1/banner_l3_hogenberg_reformation_1566.jpg",
-      "objectPosition": "50% 46%",
-      "startScale": 1.05,
+      "objectPosition": "50% 42%",
+      "startScale": 1.06,
       "scale": 1.24,
       "originX": 52,
-      "originY": 42,
-      "text": "Across Europe, religious fury tore churches apart. Papal excommunication turned quiet English loyalty into open rebellion, coded plots, and ruthless state espionage."
+      "originY": 44,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Across Europe, religious fury tore churches apart. In 1559 Elizabeth gambled on a Protestant Middle Way—trying to unite England without civil war.",
+      "ttsText": "Across Europe, religious fury tore churches apart. In fifteen fifty-nine Elizabeth gambled on a Protestant Middle Way—trying to unite England without civil war."
     },
     {
       "id": "b4",
-      "label": "4. Harvests & the Poor",
-      "eraBadge": "SOCIETY • 1558–88",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/eee/kt3/eee_l10_banner_bruegel_harvesters_1565.jpg",
-      "objectPosition": "50% 56%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 66,
-      "originY": 74,
-      "text": "Meanwhile across English fields, bad harvests and rising rents drove hungry vagabonds onto the roads—forcing Parliament to invent England’s first national Poor Laws."
+      "label": "4. Museum Mystery #1",
+      "eraBadge": "MUSEUM MYSTERY #1",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/eee/museum/museum_01_elizabethan_communion_cup_1584.jpg",
+      "compareImages": [
+        {
+          "image": "/images/eee/kt1/b0_l2_bishops_bible_elizabeth_frontispiece.jpg",
+          "label": "Royal Law • 1559–69",
+          "objectPosition": "50% 21%"
+        },
+        {
+          "image": "/images/eee/museum/museum_01_elizabethan_communion_cup_1584.jpg",
+          "label": "Museum Mystery #1",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Royal laws make faith look top-down. Yet inside your museum sits a deep 1584 silver cup engraved ‘SOVTH’. Why did parishes make bowls this tall?",
+      "ttsText": "Royal laws make faith look top-down. Yet inside your museum sits a deep fifteen eighty-four silver cup engraved South. Why did parishes make bowls this tall?"
     },
     {
       "id": "b5",
-      "label": "5. Drake & Roanoke",
-      "eraBadge": "EXPLORATION • 1577–87",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/john_white_roanoke_map_1585_authentic.jpg",
-      "objectPosition": "50% 42%",
-      "startScale": 1.1,
+      "label": "5. Mary Stuart & Plots",
+      "eraBadge": "PLOTS & SPIES • 1568–87",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, urgent British documentary narrator raising the domestic stakes with rising momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_elizabethan_england/cinema/c01_tower_of_london_hollar.jpg",
+      "objectPosition": "46% 48%",
+      "startScale": 1.06,
       "scale": 1.26,
-      "originX": 58,
-      "originY": 36,
-      "text": "Audacious sailors like Francis Drake raided Spanish treasure ships, while Walter Raleigh mapped Roanoke across the Atlantic in a daring colonial gamble."
+      "originX": 44,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "At home, Mary, Queen of Scots fuelled Catholic plots and revolts—until Walsingham’s codebreakers sent conspirators to the Tower and sealed her fate."
     },
     {
       "id": "b6",
-      "label": "6. The Spanish Armada",
-      "eraBadge": "ARMADA • 1588",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
-      "objectPosition": "50% 54%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 54,
-      "originY": 56,
-      "text": "In 1588, King Philip launched the Spanish Armada up the Channel—testing English galleons, fireships, and Protestant survival against Europe’s greatest superpower."
+      "label": "6. Museum Mystery #3",
+      "eraBadge": "MUSEUM MYSTERY #3",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female curator dropping a surprising diplomatic clue, steady normal broadcast volume, zero whispering",
+      "image": "/images/eee/museum/museum_03_philip_ii_philipsdaalder_1558.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Foreign crowns pressed closer too. Spain became Elizabeth’s deadliest enemy—yet why did this 1558 silver coin pair Spain and England beneath King Philip’s face?",
+      "ttsText": "Foreign crowns pressed closer too. Spain became Elizabeth’s deadliest enemy—yet why did this fifteen fifty-eight silver coin pair Spain and England beneath King Philip’s face?"
     },
     {
       "id": "b7",
-      "label": "7. The Big Question",
-      "eraBadge": "1558–88",
+      "label": "7. Armada Fireships, 1588",
+      "eraBadge": "SPANISH ARMADA • 1588",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, dramatic British documentary narrator conveying naval clash with crisp pace and steady warm broadcast volume, zero whispering",
+      "image": "/images/monarchy_religion_power/armada_fireships_calais_1588.jpg",
+      "objectPosition": "50% 56%",
+      "startScale": 1.08,
+      "scale": 1.28,
+      "originX": 48,
+      "originY": 58,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Thirty years on, Philip launched the Spanish Armada up the Channel—until midnight fireships and faster English galleons broke its crescent off Calais in 1588.",
+      "ttsText": "Thirty years on, Philip launched the Spanish Armada up the Channel—until midnight fireships and faster English galleons broke its crescent off Calais in fifteen eighty-eight."
+    },
+    {
+      "id": "b8",
+      "label": "8. Museum Mystery #5",
+      "eraBadge": "SOCIETY & POVERTY • 1558–88",
+      "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
-      "objectPosition": "50% 46%",
-      "startScale": 1.16,
-      "scale": 1.0,
+      "style": "focused, insistent British female curator contrasting harsh poverty with elite anxiety, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/eee/museum/museum_05_elizabethan_silver_pomander_1580.jpg",
+      "compareImages": [
+        {
+          "image": "/images/eee/kt3/eee_l10_banner_bruegel_harvesters_1565.jpg",
+          "label": "Harvests & Towns • 1558–88",
+          "objectPosition": "62% 72%"
+        },
+        {
+          "image": "/images/eee/museum/museum_05_elizabethan_silver_pomander_1580.jpg",
+          "label": "Museum Mystery #5",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Yet survival wasn’t just wars and plots. As bad harvests pushed hungry families into towns, why did wealthy Londoners hang this hinged silver sphere?"
+    },
+    {
+      "id": "b9",
+      "label": "9. Roanoke & Mystery #6",
+      "eraBadge": "VIRGINIA & LONDON • 1584–88",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator widening the Atlantic horizon with energetic clarity, steady warm broadcast volume, zero whispering",
+      "image": "/images/eee/museum/museum_06_london_clay_tobacco_pipe_1580.jpg",
+      "compareImages": [
+        {
+          "image": "/images/eee/kt3/l12_s4_john_white_croatoan_1590.jpg",
+          "label": "Roanoke • The Lost Colony",
+          "objectPosition": "35% 42%"
+        },
+        {
+          "image": "/images/eee/museum/museum_06_london_clay_tobacco_pipe_1580.jpg",
+          "label": "Museum Mystery #6",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Across the Atlantic, Walter Raleigh’s Virginia colony vanished behind one carved word: Croatoan. Yet why do London archaeologists unearth clay bowls barely a fingertip wide?"
+    },
+    {
+      "id": "b10",
+      "label": "10. The Six Objects",
+      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female curator slowing down into a mystery, clear steady normal broadcast volume, zero whispering",
+      "image": "/images/eee/museum/museum_04_armada_flavit_silver_medal_1588.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
       "originX": 50,
-      "originY": 46,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Six real objects sit waiting inside your unit museum—even a 1588 silver medal struck with storm-tossed galleons. None agree with the tidy royal story.",
+      "ttsText": "Six real objects sit waiting inside your unit museum—even a fifteen eighty-eight silver medal struck with storm-tossed galleons. None agree with the tidy royal story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1558–1588 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/eee/kt3/l10_banner_saxton_england_1579.jpg",
+      "objectPosition": "52% 46%",
+      "startScale": 1.66,
+      "scale": 1.0,
+      "originX": 82,
+      "originY": 28,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "Did Elizabeth survive through brilliant statecraft, Walsingham’s spies, or sheer good fortune? Across three Key Topics, test the legend of Gloriana against evidence."
+      "text": "So from religious division to the Armada, how did Elizabeth really secure her throne? Across three Key Topics and six objects, you decide."
     }
   ]
 }

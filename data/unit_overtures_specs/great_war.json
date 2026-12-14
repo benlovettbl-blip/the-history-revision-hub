@@ -8,136 +8,282 @@
     "great_war_unit_cover"
   ],
   "title": "Causes of the Great War — The Big Story (1871–1914)",
-  "eyebrow": "UNIT OVERTURE • 1871–1914",
-  "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-  "credit": "Archival plates: Anton von Werner (1885, Bismarck Museum), Bundesarchiv (SMS Panther, 1911), Alma Claude Burlton Cull (1910), Nelson Harding (Brooklyn Daily Eagle, 1914), W. Tausch (Sarajevo, 1914) • Public Domain",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "eyebrow": "KS3 DEPTH STUDY • 1871–1914",
+  "image": "/images/great_war/gw1_l5_b0_franz_ferdinand_sarajevo_car_1914.jpg",
+  "credit": "Archival plates & museum artefacts: Walter Tausch (Sarajevo, 1914), Wilhelm Camphausen (1878, Deutsches Historisches Museum), Jean-Jacques Henner (1871), Adalbert von Roessler (1884), Alma Claude Burlton Cull (1910), Le Petit Journal (1908), Nelson Harding (Brooklyn Daily Eagle, 1914), Imperial War Museums (Q 81832), Musée Carnavalet / Paris Musées (CC0), Museum of Childhood Edinburgh (Kim Traynor, CC BY-SA 3.0), BnF Gallica & Public Domain archives",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
     "eyebrow": "KS3 HISTORY • 1871–1914",
     "title": "Causes of the Great War",
-    "subtitle": "How did decades of imperial rivalry and fear culminate in thirty days of madness?"
+    "subtitle": "Did forty years of rivalry doom Europe—or did five weeks in 1914?"
   },
   "closingTitle": {
     "eyebrow": "CAUSES OF THE GREAT WAR • 1871–1914",
     "title": "How did decades of imperial rivalry and fear culminate in thirty days of madness?",
-    "tagline": "Six Enquiries • You Decide"
+    "tagline": "Six Enquiries • Six Museum Mysteries • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for late-19th and early-20th century Europe leading up to 1914. Strictly NO vocals, NO singing, NO humming, NO choir, NO loud cymbals or brass fanfares. Taut brooding solo cello ostinato, quiet ticking pizzicato low strings at 72 BPM in C minor, and restrained dark French horn swells held gently beneath. Builds steady suspense from uneasy peace through diplomatic crisis and resolves on one stark sustained low string chord. Intimate BBC historical documentary chamber score mixed gently for voiceover clarity.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score in Edwardian-to-1914 European chamber orchestra style (1871–1914). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in D minor: Act 1 (0:00–0:26) opens sparse and poised at 72 BPM with warm noble chamber strings, expressive solo violin harmonics, and a subtle distant brass undertone; Act 2 (0:26–1:12) shifts into taut ticking pizzicato cellos and a crisp marching low-string ostinato accelerating steadily to 92 BPM with restrained dark French horn harmonies; Act 3 (1:12–1:45) drops all pulse cleanly to a solemn elegiac solo cello and sustained chamber strings before resolving on a stark, resonant open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
-    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-    "question": "Before we open Enquiry 1: Looking at the battleships, imperial rivalries, alliance cartoon, and Sarajevo motorcar you just saw, did the 1914 catastrophe build slowly over forty years—or explode in five chaotic weeks?",
-    "tip": "Partner A picks one long-term rivalry scene from the trailer that looks most dangerous; Partner B points to the final Sarajevo spark. Lock in your gut-instinct prediction before Enquiry 1.",
-    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: What really drove Europe to war in 1914—forty years of deep imperial rivalry, naval races, and Balkan resentment (1871–1913), or fatal summer gambles and unstoppable mobilisation timetables in July–August 1914?",
+    "tip": "Pick one archival scene or museum object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all six enquiries and unlock the Unexpected Museum.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "museumCta": {
+      "unitId": "great_war",
+      "label": "Preview the 6 Museum Objects"
+    },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "German Unification & Bismarck (1871–90)" },
-      { "index": 1, "num": "2", "title": "Scramble for Africa & Morocco (1884–1911)" },
-      { "index": 2, "num": "3", "title": "Naval Race & HMS Dreadnought (1898–1914)" },
-      { "index": 3, "num": "4", "title": "Alliances & Balkan Powder Keg (1879–1913)" },
-      { "index": 4, "num": "5", "title": "The July Crisis & Sarajevo (1914)" },
-      { "index": 5, "num": "6", "title": "Masterclass: Outbreak of War in 1914" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Enquiry 1: German Unification, Franco-Prussian War & Bismarck (1871–1890)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Enquiry 2: Imperial Rivalry, the Scramble for Africa & the Moroccan Crises (1884–1911)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Enquiry 3: The Anglo-German Naval Arms Race & HMS Dreadnought (1898–1914)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Enquiry 4: The Alliance Systems & the Balkan Powder Keg (1879–1913)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Enquiry 5: The July Crisis: Sarajevo to the Outbreak of War (June–August 1914)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Summative Assessment Masterclass: Outbreak of War in 1914"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. Versailles, 1871",
-      "eraBadge": "VERSAILLES • 1871",
+      "label": "1. The Myth",
+      "eraBadge": "SARAJEVO • 28 JUNE 1914",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 56,
-      "originY": 52,
-      "text": "Versailles, January 1871. Beneath glittering mirrors and drawn Prussian swords, Otto von Bismarck proclaimed a powerful new German Empire—after humbling France in war."
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/great_war/gw1_l5_b0_franz_ferdinand_sarajevo_car_1914.jpg",
+      "objectPosition": "50% 38%",
+      "startScale": 2.08,
+      "scale": 1.74,
+      "originX": 54,
+      "originY": 36,
+      "pauseAfterSec": 0.08,
+      "text": "Ask anyone how the First World War began. Two shots at an open car in Sarajevo—simple, right?"
     },
     {
       "id": "b2",
-      "label": "2. Bitter Fracture",
-      "eraBadge": "ALSACE-LORRAINE",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-      "objectPosition": "50% 48%",
-      "scale": 1.24,
-      "originX": 30,
-      "originY": 42,
-      "text": "France lost Alsace-Lorraine and vowed revenge, planting forty-three years of fear and suspicion right across the continent."
+      "label": "2. Five Fatal Weeks?",
+      "eraBadge": "JULY CRISIS • 1914",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/great_war/gw1_l5_b0_franz_ferdinand_sarajevo_car_1914.jpg",
+      "objectPosition": "50% 38%",
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 38,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Wait—why would one street murder drag millions across France, Germany, Britain, and Russia into war within five weeks?"
     },
     {
       "id": "b3",
-      "label": "3. Agadir, 1911",
-      "eraBadge": "IMPERIAL RIVALRY • 1911",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/units/great_war/assets/sms_panther_agadir_1911.jpg",
-      "objectPosition": "50% 54%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 48,
-      "originY": 54,
-      "text": "Soon Europe’s powers scrambled across Africa for empire and prestige. In 1911, the German gunboat SMS Panther anchored off Morocco—pushing rivals closer to war."
+      "label": "3. Sedan & Versailles, 1871",
+      "eraBadge": "1870–1871 • THE FRACTURE",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas with growing tension, steady warm broadcast volume, zero whispering",
+      "image": "/images/great_war/gw1_l1_b1_bismarck_napoleon_iii_sedan_1870.jpg",
+      "objectPosition": "56% 46%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 60,
+      "originY": 46,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "To trace the fuse, rewind to 1871—when Bismarck’s triumph over France forged a German Empire and sowed decades of border bitterness.",
+      "ttsText": "To trace the fuse, rewind to eighteen seventy-one—when Bismarck’s triumph over France forged a German Empire and sowed decades of border bitterness."
     },
     {
       "id": "b4",
-      "label": "4. Dreadnought Race",
-      "eraBadge": "NAVAL ARMS RACE",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/upgraded/ks3-empire-gw/gw1_l3_banner_first_battle_squadron_dreadnoughts.jpg",
-      "objectPosition": "50% 56%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 42,
-      "originY": 58,
-      "text": "Out on the North Sea, Britain and Germany built giant steel Dreadnought battleships. Every new keel launched made the other capital fear sudden attack."
+      "label": "4. Museum Mystery #1",
+      "eraBadge": "MUSEUM MYSTERY #1",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, intrigued British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/great_war/museum/gw1_museum_1871_unity_medal.jpg",
+      "compareImages": [
+        {
+          "image": "/images/great_war/gw1_l6_b1_alsace_elle_attend_henner_1871.jpg",
+          "label": "Mourning Alsace, 1871",
+          "objectPosition": "50% 12%"
+        },
+        {
+          "image": "/images/great_war/museum/gw1_museum_1871_unity_medal.jpg",
+          "label": "Museum Mystery #1",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Treaties live in archives—yet inside your unit museum sits a heavy medal showing an armoured warrior trampling an eagle banner. Whose pride was struck?"
     },
     {
       "id": "b5",
-      "label": "5. Armed Alliances",
-      "eraBadge": "ALLIANCES • 1914",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/great_war/gw1_l6_b4_chain_of_friendship_1914.jpg",
-      "objectPosition": "50% 46%",
-      "startScale": 1.03,
-      "scale": 1.18,
+      "label": "5. Empire & Morocco",
+      "eraBadge": "IMPERIAL RIVALRY • 1884–1911",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator with rising rhythmic momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/great_war/gw1_l6_b2_berlin_conference_1884.jpg",
+      "objectPosition": "50% 34%",
+      "startScale": 1.06,
+      "scale": 1.24,
       "originX": 48,
-      "originY": 46,
-      "text": "By 1914, Europe stood wired into two armed alliance blocs. One spark in the Balkans, warned this cartoon, could drag every empire down."
+      "originY": 38,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Soon Europe’s empires carved up Africa for raw wealth and prestige—until a German gunboat off Morocco pushed great rivals right to the brink."
     },
     {
       "id": "b6",
-      "label": "6. Sarajevo, 1914",
-      "eraBadge": "JULY CRISIS • 1914",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/great_war/gw1_l5_b0_franz_ferdinand_sarajevo_car_1914.jpg",
-      "objectPosition": "50% 46%",
-      "startScale": 1.03,
-      "scale": 1.22,
+      "label": "6. Museum Mystery #2",
+      "eraBadge": "MUSEUM MYSTERY #2",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
+      "image": "/images/great_war/museum/gw1_museum_german_east_africa_coin.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
       "originX": 50,
-      "originY": 48,
-      "text": "Sarajevo, 28 June 1914. Minutes after this photograph, Archduke Franz Ferdinand was shot dead—lighting a five-week fuse of ultimatums, railway timetables, and total mobilisation."
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Far from Berlin’s conference tables, inside your museum lies a silver coin crowned by an eagle-crested helmet. Why stamp war gear on everyday currency?"
     },
     {
       "id": "b7",
-      "label": "7. The Big Question",
-      "eraBadge": "1871–1914",
+      "label": "7. The Naval Arms Race",
+      "eraBadge": "NAVAL RACE • 1898–1914",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, dramatic British documentary narrator raising the stakes with crisp pace and steady normal broadcast volume, zero whispering",
+      "image": "/images/great_war/museum/gw1_museum_dreadnought_toy.jpg",
+      "compareImages": [
+        {
+          "image": "/images/upgraded/ks3-empire-gw/gw1_l3_banner_first_battle_squadron_dreadnoughts.jpg",
+          "label": "North Sea Squadrons",
+          "objectPosition": "34% 48%"
+        },
+        {
+          "image": "/images/great_war/museum/gw1_museum_dreadnought_toy.jpg",
+          "label": "Museum Mystery #3",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Out on the North Sea, Britain and Germany raced to launch giant Dreadnoughts—so why does a painted wooden battleship sit beside them in your museum?"
+    },
+    {
+      "id": "b8",
+      "label": "8. Balkans & Bosnia",
+      "eraBadge": "BALKAN POWDER KEG • 1906–1913",
+      "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.16,
-      "scale": 1.0,
+      "style": "focused, insistent British female curator contrasting grand diplomacy with everyday life, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/great_war/museum/gw1_museum_bosnia_1906_stamp.jpg",
+      "compareImages": [
+        {
+          "image": "/images/great_war/gw1_l4_b3_bosnian_crisis_1908_petit_journal.jpg",
+          "label": "1908 Annexation Crisis",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/great_war/museum/gw1_museum_bosnia_1906_stamp.jpg",
+          "label": "Museum Mystery #4",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "As alliance blocs split Europe and Balkan borders tore open, why did this green thirty-heller stamp ignite such anger on ordinary letters?"
+    },
+    {
+      "id": "b9",
+      "label": "9. Alliances & Timetables",
+      "eraBadge": "THE CHAIN • JULY 1914",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, urgent British documentary narrator building crisis momentum across the continent, steady energetic broadcast volume, zero whispering",
+      "image": "/images/great_war/gw1_l6_b4_chain_of_friendship_1914.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.96,
+      "scale": 1.04,
       "originX": 50,
       "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Two armed alliance chains stood primed across Europe. Once Sarajevo’s spark fell, reckless promises and rigid railway timetables threatened to pull every empire down."
+    },
+    {
+      "id": "b10",
+      "label": "10. The Six Objects",
+      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female curator slowing down into a mystery, clear steady broadcast volume, zero whispering",
+      "image": "/images/great_war/museum/gw1_museum_mobilisation_order_1914.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Six real objects sit waiting inside your unit museum—ending with an official street poster with a single line filled in by hand. Not one tells a simple story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1871–1914 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-empire-gw/gw1_l6_banner_outbreak_first_world_war_1914_q81832.jpg",
+      "objectPosition": "50% 60%",
+      "startScale": 1.65,
+      "scale": 1.0,
+      "originX": 52,
+      "originY": 46,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "Did Europe sleepwalk into catastrophe through rival alliances—or did ambitious leaders deliberately gamble on war? Test the 1914 evidence across six enquiries."
+      "text": "So did forty years of imperial rivalry make war unavoidable—or did five fatal weeks in 1914 ignite catastrophe? Six enquiries, six objects—you decide.",
+      "ttsText": "So did forty years of imperial rivalry make war unavoidable—or did five fatal weeks in nineteen fourteen ignite catastrophe? Six enquiries, six objects—you decide."
     }
   ]
 }

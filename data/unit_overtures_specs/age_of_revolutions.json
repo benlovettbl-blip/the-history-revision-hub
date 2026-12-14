@@ -1,0 +1,291 @@
+{
+  "unitId": "age_of_revolutions",
+  "id": "age_of_revolutions_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "age_of_revolutions_unit_cover"
+  ],
+  "title": "Age of Revolutions & Votes for Women — The Big Story (1789–1928)",
+  "eyebrow": "KS3 DEPTH STUDY • 1789–1928",
+  "image": "/images/age_of_revolutions/l01_banner_bastille_1789.jpg",
+  "credit": "Archival plates & museum artefacts: Jean-Pierre Houël (Bastille, 1789), BnF (Versailles, 1789), Toussaint Louverture portrait, Jacques-Louis David (1804), Kennington Common Daguerreotype (1848), LSE Women’s Library (1908, 1928), Imperial War Museums (1917) & Musée Carnavalet / Arts et Métiers / People’s History Museum / National Library of Wales / British Museum artefacts",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • 1789–1928",
+    "title": "Age of Revolutions & Votes for Women",
+    "subtitle": "Were rights won inside parliaments—or on streets and kitchen tables?"
+  },
+  "closingTitle": {
+    "eyebrow": "AGE OF REVOLUTIONS & VOTES FOR WOMEN • 1789–1928",
+    "title": "How did people win rights across barricades, abolition decrees, petitions, and ballots from 1789 to 1928?",
+    "tagline": "Seven Enquiries • Six Museum Mysteries • You Decide"
+  },
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score spanning 1789 to 1928. Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in C minor to E-flat major in late-eighteenth to early-twentieth century chamber style: Act 1 (0:00–0:28) opens intimate and poised at 74 BPM with delicate classical fortepiano figures and expressive chamber strings; Act 2 (0:28–1:12) enters with a crisp taut military snare pulse, urgent rhythmic pizzicato cellos, and rising march momentum accelerating gently to 94 BPM; Act 3 (1:12–1:45) drops percussion cleanly to a hushed solo cello sustain before swelling into warm, resolute Edwardian civic strings and resolving on an open, dignified final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: What forced rulers to yield power from 1789 to 1928—sweeping state reforms and hard-won parliamentary laws, or ordinary citizens turning streets, kitchens, and everyday pockets into pressure?",
+    "tip": "Pick one dramatic scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all seven enquiries and unlock the Unexpected Museum.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "museumCta": {
+      "unitId": "age_of_revolutions",
+      "label": "Preview the 6 Museum Objects"
+    },
+    "enquiries": [
+      {
+        "index": 0,
+        "num": "1",
+        "title": "The Fall of the Old Regime (1789)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Liberty, Equality and the Terror (1791–1794)"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Napoleon Bonaparte (1799–1815)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Revolution Abroad and Reform at Home (1792–1848)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "From Petitions to “Deeds, Not Words” (1866–1910)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Militancy, Martyrdom & Backlash (1909–1914)"
+      },
+      {
+        "index": 6,
+        "num": "7",
+        "title": "War, 1918 & the Ten-Year Wait (1914–1928)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The Myth",
+      "eraBadge": "1789–1928",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/age_of_revolutions/l01_banner_bastille_1789.jpg",
+      "objectPosition": "56% 70%",
+      "startScale": 2.05,
+      "scale": 1.72,
+      "originX": 56,
+      "originY": 70,
+      "pauseAfterSec": 0.08,
+      "text": "Picture a revolution. Angry crowds storming a stone fortress with muskets—that’s how people won rights, right?"
+    },
+    {
+      "id": "b2",
+      "label": "2. Storming the Bastille, 1789",
+      "eraBadge": "PARIS • 1789",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/age_of_revolutions/l01_banner_bastille_1789.jpg",
+      "objectPosition": "50% 44%",
+      "scale": 1.06,
+      "originX": 50,
+      "originY": 44,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Wait. Pulling back from Paris in 1789 shows only the spark. For over a century, rights were fought over in laws, streets, and ordinary pockets."
+    },
+    {
+      "id": "b3",
+      "label": "3. Women’s March, 1789",
+      "eraBadge": "VERSAILLES • OCTOBER 1789",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator building momentum at a natural broadcast pace and steady volume, zero whispering",
+      "image": "/images/age_of_revolutions/l01_b5_womens_march_versailles_1789.jpg",
+      "objectPosition": "50% 44%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 50,
+      "originY": 44,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Months later, seven thousand Paris market women marched on Versailles dragging cannons—demanding bread and answers from a king who thought his crown untouchable."
+    },
+    {
+      "id": "b4",
+      "label": "4. Museum Mystery #1",
+      "eraBadge": "REPUBLIC & EMANCIPATION • 1789–1794",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal volume, zero whispering",
+      "image": "/images/age_of_revolutions/museum_01_tricolour_plate_carnavalet.jpg",
+      "compareImages": [
+        {
+          "image": "/images/age_of_revolutions/l02_src_d_toussaint_louverture.jpg",
+          "label": "Saint-Domingue, 1794",
+          "objectPosition": "50% 14%"
+        },
+        {
+          "image": "/images/age_of_revolutions/museum_01_tricolour_plate_carnavalet.jpg",
+          "label": "Museum Mystery #1",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "While enslaved fighters in Saint-Domingue forced France to abolish slavery in 1794, why did French families buy cheap dinner plates painted with this rosette?"
+    },
+    {
+      "id": "b5",
+      "label": "5. Napoleon’s Empire",
+      "eraBadge": "EMPIRE & CONQUEST • 1804–1815",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator with rising dramatic momentum, steady normal volume, zero whispering",
+      "image": "/images/age_of_revolutions/l03_b1_coronation_napoleon_david.jpg",
+      "objectPosition": "52% 62%",
+      "startScale": 1.08,
+      "scale": 1.26,
+      "originX": 52,
+      "originY": 62,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Then General Napoleon crowned himself Emperor—spreading new law codes while ruling by conquest and marching armies from Madrid to Moscow."
+    },
+    {
+      "id": "b6",
+      "label": "6. Museum Mystery #3",
+      "eraBadge": "MUSEUM MYSTERY #3",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal volume, zero whispering",
+      "image": "/images/age_of_revolutions/museum_03_decimal_watch_cnam.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Revolutions even tried rebuilding time itself. Why does this silver pocket watch count twelve hours on the outside, yet ten inside?"
+    },
+    {
+      "id": "b7",
+      "label": "7. Barricades & Petitions",
+      "eraBadge": "EUROPE & BRITAIN • 1830–1848",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, dramatic British documentary narrator raising the stakes with crisp pace and steady volume, zero whispering",
+      "image": "/images/age_of_revolutions/l04_src_d_kennington_1848.jpg",
+      "objectPosition": "50% 54%",
+      "startScale": 1.08,
+      "scale": 1.28,
+      "originX": 50,
+      "originY": 54,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "In 1830 and 1848, Paris cobblestones rose into smoking barricades. In London, thousands of Chartists packed Kennington Common—only for Parliament to reject their petitions."
+    },
+    {
+      "id": "b8",
+      "label": "8. Deeds, Not Words",
+      "eraBadge": "VOTES FOR WOMEN • 1908–1909",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, insistent British female curator contrasting giant rallies with sitting-room politics, brisk clarity, steady normal volume, zero whispering",
+      "image": "/images/age_of_revolutions/museum_04_pank_a_squith_game_phm.jpg",
+      "compareImages": [
+        {
+          "image": "/images/age_of_revolutions/l05_banner_womens_sunday_1908.jpg",
+          "label": "Women’s Sunday, 1908",
+          "objectPosition": "54% 36%"
+        },
+        {
+          "image": "/images/age_of_revolutions/museum_04_pank_a_squith_game_phm.jpg",
+          "label": "Museum Mystery #4",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "When polite petitions failed, suffragettes packed Hyde Park—and even sold a parlour board game. Why bring bitter political battle onto family tea tables?"
+    },
+    {
+      "id": "b9",
+      "label": "9. Militancy & War",
+      "eraBadge": "CELLS TO SHELL FLOORS • 1910–1918",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator widening the stakes toward the Great War, steady energetic volume, zero whispering",
+      "image": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
+      "compareImages": [
+        {
+          "image": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
+          "label": "Munitions Floors, 1917",
+          "objectPosition": "18% 32%"
+        },
+        {
+          "image": "/images/age_of_revolutions/museum_05_holloway_brooch_1912.jpg",
+          "label": "Museum Mystery #5",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Soon came smashed windows, prison cells, and women filling wartime munitions floors. Yet why did campaigners pin this silver chained gate onto their coats?"
+    },
+    {
+      "id": "b10",
+      "label": "10. The Six Objects",
+      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female curator slowing down into a mystery, clear steady broadcast volume, zero whispering",
+      "image": "/images/age_of_revolutions/museum_06_votes_for_women_penny_bm.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Six real objects sit waiting inside your unit museum—even an ordinary penny hammered with three defiant words. None of them fit the tidy textbook story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1789–1928 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm volume, zero whispering",
+      "image": "/images/age_of_revolutions/l07_banner_equal_franchise_1928.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.56,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "So how did people win rights across barricades, abolition decrees, petitions, and ballots from 1789 to 1928? Across seven enquiries and six objects, you decide."
+    }
+  ]
+}

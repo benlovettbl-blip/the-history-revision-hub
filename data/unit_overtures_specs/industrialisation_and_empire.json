@@ -8,13 +8,13 @@
     "industrialisation_and_empire_unit_cover"
   ],
   "title": "The Industrial Revolution — The Big Story (1750–1872)",
-  "eyebrow": "UNIT OVERTURE • 1750–1872",
+  "eyebrow": "KS3 DEPTH STUDY • 1750–1872",
   "image": "/images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg",
-  "credit": "Archival plates: Loutherbourg (1801), Allom (1835), Doré (1872), Carlile (1819), Kilburn Daguerreotype (1848) • Public Domain",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "credit": "Archival plates & museum artefacts: Loutherbourg (1801), Thomas Burney (c. 1780–1785), Thomas Allom (1835), Gustave Doré (1872), Richard Carlile (1819), George Hayter (1833), Kilburn Daguerreotype (1848), Metropolitan Board of Works (1862), William Wyld (1852) & Bradford Industrial Museum / Wellcome Collection / Regional Museum Collection / Met Museum CC0 artefacts",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
     "eyebrow": "KS3 HISTORY • 1750–1872",
     "title": "The Industrial Revolution",
@@ -23,120 +23,262 @@
   "closingTitle": {
     "eyebrow": "THE INDUSTRIAL REVOLUTION • 1750–1872",
     "title": "How did steam, factories, and the fight for democracy transform Britain?",
-    "tagline": "Five Enquiries • You Decide"
+    "tagline": "Five Enquiries • Six Museum Mysteries • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for 19th-century industrial Britain. Strictly NO vocals, NO singing, NO humming, NO choir, NO drums or bright cymbals. Warm low-register solo cello and resonant double bass sustaining long atmospheric notes, joined gently by a restrained muted low timpani and subtle rhythmic iron-hearth pulse at 68 BPM. Starts sparse and misty in D minor, swells subtly with noble momentum in the middle, grows poignant and tender, and resolves on a warm sustained cello chord. Intimate BBC historical documentary chamber score mixed gently for voiceover clarity.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for industrial Britain (1750–1872). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in D minor to F major in 18th- and 19th-century British chamber ensemble style: Act 1 (0:00–0:26) opens sparse and atmospheric at 72 BPM with solo bowed cello, muted viola, and delicate acoustic harp harmonics; Act 2 (0:26–1:12) introduces a crisp rhythmic mechanical and anvil-like acoustic percussion pulse (muted iron-strike ticks, dry frame drum, and taut staccato cello ostinato) rising gradually to 94 BPM; Act 3 (1:12–1:45) drops all percussion cleanly to a quiet solo cello sustain before swelling into humane, warm British chamber strings and resolving on a deep, resonant open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
-    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-    "question": "Before we open Enquiry 1: Was the Industrial Revolution Britain’s greatest triumph—or a catastrophe for ordinary working families?",
-    "tip": "Based just on the paintings and photographs you saw in this trailer, tell your partner your 60-second gut instinct—which side feels stronger right now? Hold that prediction as we investigate all five enquiries.",
-    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Who truly built and reshaped Industrial Britain—wealthy ironmasters, inventors, and Westminster MPs from above, or the mill hands, miners, and protesters behind those six museum objects?",
+    "tip": "Pick one grand scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all five enquiries and unlock the Unexpected Museum.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "museumCta": {
+      "unitId": "industrialisation_and_empire",
+      "label": "Preview the 6 Museum Objects"
+    },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "Steam, Coal & Cort’s Iron (1750–1800)" },
-      { "index": 1, "num": "2", "title": "Factory Mills & Child Labour (1833)" },
-      { "index": 2, "num": "3", "title": "Boomtowns, Cholera & Reform (1800–65)" },
-      { "index": 3, "num": "4", "title": "Luddites, Peterloo & Tolpuddle (1811–34)" },
-      { "index": 4, "num": "5", "title": "Chartism & Winning the Vote (1800–72)" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Steam, Coal & Henry Cort’s Iron Revolution (1750–1800)"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "Factory Mills, Child Labour & The 1833 Factory Act"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "Industrial Boomtowns, Cholera & Sanitary Reform (1800–1865)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "Luddites, Peterloo, Swing Riots & Tolpuddle (1811–1834)"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Rotten Boroughs, Chartism & Winning the Vote (1800–1872)"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. 1750: The Old World",
-      "eraBadge": "THE OLD WORLD • 1750",
+      "label": "1. The Myth",
+      "eraBadge": "BRITAIN • 1750",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
       "image": "/images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg",
       "objectPosition": "50% 56%",
-      "startScale": 1.03,
-      "scale": 1.22,
-      "originX": 30,
-      "originY": 64,
-      "text": "Britain, 1750. Nothing moved faster than a galloping horse—just like Roman Britain seventeen hundred years before. Most families worked in quiet villages, and almost nobody could vote."
+      "startScale": 2.08,
+      "scale": 1.76,
+      "originX": 46,
+      "originY": 84,
+      "pauseAfterSec": 0.08,
+      "text": "Picture Britain in 1750. Quiet rural lanes, wooden carts, and nothing moving faster than a galloping horse—right?",
+      "ttsText": "Picture Britain in seventeen fifty. Quiet rural lanes, wooden carts, and nothing moving faster than a galloping horse—right?"
     },
     {
       "id": "b2",
-      "label": "2. Steam & Iron",
-      "eraBadge": "THE BREAKTHROUGH",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "label": "2. Coalbrookdale, 1801",
+      "eraBadge": "COALBROOKDALE • 1801",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady normal broadcast volume, zero whispering",
       "image": "/images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg",
       "objectPosition": "50% 56%",
-      "scale": 1.32,
-      "originX": 58,
-      "originY": 36,
-      "text": "Then coal, iron, and steam tore open the night sky. Within two lifetimes, this small island became the Workshop of the World."
+      "scale": 1.04,
+      "originX": 52,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Look up from that dark lane. Coal, rotary steam, and blazing iron furnaces tore open the night sky—turning this small island upside down."
     },
     {
       "id": "b3",
-      "label": "3. Inside the Mills",
-      "eraBadge": "THE FACTORIES",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_ind/ind_l2_s0_allom_powerloom_weaving_1835.jpg",
-      "objectPosition": "50% 54%",
-      "startScale": 1.03,
-      "scale": 1.18,
-      "originX": 52,
-      "originY": 64,
-      "text": "Yet step inside the cotton mills that built that fortune. Beneath whirling belts and iron looms, nine-year-old children worked fourteen-hour shifts under the overseer’s eye."
+      "label": "3. Workshop of the World",
+      "eraBadge": "IRON & STEAM • 1779–1800",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator building wonder at a natural broadcast pace and steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l1_banner_iron_bridge_coalbrookdale.jpg",
+      "objectPosition": "50% 52%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 48,
+      "originY": 54,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Great cast-iron bridges spanned rivers while Hampshire wrought iron armed the Royal Navy—yet famous inventors alone never explain who built industrial Britain."
     },
     {
       "id": "b4",
-      "label": "4. Choking Cities",
-      "eraBadge": "THE BOOMTOWNS",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_ind/ind_l3_s0_dore_over_london_by_rail_1872.jpg",
-      "objectPosition": "50% 34%",
-      "startScale": 1.04,
-      "scale": 1.2,
-      "originX": 52,
-      "originY": 56,
-      "text": "Steam trains roared across brick viaducts at fifty miles an hour. Directly below, millions crowded into soot-blackened terraces where filthy water spread cholera."
+      "label": "4. Wood & Iron Tips",
+      "eraBadge": "MUSEUM MYSTERY • FACTORY MILLS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/industrialisation_and_empire/museum_02_bradford_flying_shuttles.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ks3_ind/ind_l2_s0_allom_powerloom_weaving_1835.jpg",
+          "label": "Powerloom Sheds, 1835",
+          "objectPosition": "48% 46%"
+        },
+        {
+          "image": "/images/industrialisation_and_empire/museum_02_bradford_flying_shuttles.jpg",
+          "label": "Museum Mystery",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Step inside the deafening textile halls. Why were pointed metal tips fitted onto boat-shaped wooden blocks wound with dark thread?"
     },
     {
       "id": "b5",
-      "label": "5. Sabres at Peterloo",
-      "eraBadge": "THE PROTEST",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/upgraded/ks3-empire-gw/ind_l4_banner_peterloo_st_peters_field_1819.jpg",
-      "objectPosition": "50% 42%",
-      "startScale": 1.04,
-      "scale": 1.2,
-      "originX": 50,
-      "originY": 52,
-      "text": "When sixty thousand unarmed people gathered peacefully in Manchester in 1819 to demand fair representation, Britain’s rulers answered with cavalry and drawn sabres."
+      "label": "5. Boomtowns & Railways",
+      "eraBadge": "BOOMTOWNS • 1800–1865",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator with rising rhythmic momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/ks3_ind/ind_l3_s0_dore_over_london_by_rail_1872.jpg",
+      "objectPosition": "50% 36%",
+      "startScale": 1.06,
+      "scale": 1.25,
+      "originX": 52,
+      "originY": 44,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Steam locomotives thundered over brick viaducts above soot-blackened slums where millions packed together—chasing factory wages in smoky, overcrowded courts."
     },
     {
       "id": "b6",
-      "label": "6. Winning the Vote",
-      "eraBadge": "THE VOTE • 1848–1872",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
-      "objectPosition": "50% 52%",
-      "startScale": 1.03,
-      "scale": 1.16,
-      "originX": 48,
-      "originY": 48,
-      "text": "Look at this real photograph from 1848. Beneath the factory chimney stands an ocean of Chartists—launching the struggle that carried Britain to the 1872 Secret Ballot."
+      "label": "6. The 1831 Notice",
+      "eraBadge": "MUSEUM MYSTERY • 1831",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
+      "image": "/images/industrialisation_and_empire/museum_03_cholera_warning_handbill_1831.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Read this 1831 parish notice. Hot blankets, mustard, and brandy for “Indian Cholera”—so what life-saving truth is missing from the page?",
+      "ttsText": "Read this eighteen thirty-one parish notice. Hot blankets, mustard, and brandy for Indian Cholera—so what life-saving truth is missing from the page?"
     },
     {
       "id": "b7",
-      "label": "7. The Big Question",
-      "eraBadge": "1750–1872",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg",
+      "label": "7. Sabres at Peterloo",
+      "eraBadge": "PROTEST • 1811–1834",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, dramatic British documentary narrator raising the stakes with crisp pace and steady normal broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l4_banner_peterloo_st_peters_field_1819.jpg",
       "objectPosition": "50% 48%",
-      "startScale": 1.16,
-      "scale": 1.0,
+      "startScale": 1.1,
+      "scale": 1.28,
+      "originX": 48,
+      "originY": 58,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "From midnight machine-breakers to sixty thousand unarmed people gathering at Manchester’s St Peter’s Field in 1819, rulers answered protest with cavalry sabres.",
+      "ttsText": "From midnight machine-breakers to sixty thousand unarmed people gathering at Manchester’s Saint Peter’s Field in eighteen nineteen, rulers answered protest with cavalry sabres."
+    },
+    {
+      "id": "b8",
+      "label": "8. Two Hanging Holes",
+      "eraBadge": "MUSEUM MYSTERY • 1819",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, insistent British female curator contrasting parliamentary authority with an intriguing object clue, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/industrialisation_and_empire/museum_04_peterloo_earthenware_plaque_1819.jpg",
+      "compareImages": [
+        {
+          "image": "/images/upgraded/ks3-empire-gw/ind_l5_banner_reformed_house_of_commons_1833.jpg",
+          "label": "Westminster Parliament",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/industrialisation_and_empire/museum_04_peterloo_earthenware_plaque_1819.jpg",
+          "label": "Museum Mystery • 1819",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Then Parliament passed strict laws to silence public anger. Yet why punch two hanging holes into glazed earthenware that same year?"
+    },
+    {
+      "id": "b9",
+      "label": "9. Bronze & Chartism",
+      "eraBadge": "REFORM & CHARTISM • 1832–1848",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator widening the political clash, energetic, steady normal broadcast volume, zero whispering",
+      "image": "/images/industrialisation_and_empire/museum_05_reform_bill_medal_1832_met.jpg",
+      "compareImages": [
+        {
+          "image": "/images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg",
+          "label": "Kennington Common, 1848",
+          "objectPosition": "44% 46%"
+        },
+        {
+          "image": "/images/industrialisation_and_empire/museum_05_reform_bill_medal_1832_met.jpg",
+          "label": "Museum Mystery • 1832",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "In 1832, gleaming bronze honoured four noble ministers alongside Magna Carta—so why did huge crowds pack Kennington Common sixteen years later?",
+      "ttsText": "In eighteen thirty-two, gleaming bronze honoured four noble ministers alongside Magna Carta—so why did huge crowds pack Kennington Common sixteen years later?"
+    },
+    {
+      "id": "b10",
+      "label": "10. The Six Objects",
+      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, measured, intensely focused British female curator slowing down into a mystery, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/bazalgette_sewer.jpg",
+      "objectPosition": "50% 42%",
+      "startScale": 1.06,
+      "scale": 1.22,
       "originX": 50,
+      "originY": 46,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Great Victorian tunnels celebrate famous engineers—yet six objects wait in your unit museum, from copper tokens to a brass flame cage. None agree with the simple story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1750–1872 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-empire-gw/ind_l3_banner_manchester_cottonopolis_1852.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.62,
+      "scale": 1.0,
+      "originX": 58,
       "originY": 50,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "Miracle of invention, or nightmare for working families? Across five enquiries, you decide how steam, factories, and protest forged modern Britain."
+      "text": "So how did steam, factories, and the fight for democracy transform Britain—and who truly built it? Across five enquiries and six objects, you decide."
     }
   ]
 }

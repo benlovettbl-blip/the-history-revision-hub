@@ -778,408 +778,3363 @@ export const UNIT_RELIC_COLLECTIONS = {
   },
 
   monarchy_religion_power: {
-    unitId: 'monarchy_religion_power',
-    title: 'Crown, King & Parliament',
-    era: '1509–1689',
-    keyStage: 'KS3',
-    exhibits: [
-      {
-        id: 'mrp_01',
-        tier: 1,
-        name: 'Ruins of Fountains Abbey',
-        date: '1539 Dissolution',
-        image: 'images/monarchy_religion_power/fountains_abbey_ruins.jpg',
-        archive: 'Historic England / National Trust',
-        placard:
-          'Founded by Cistercian monks in 1132, Fountains Abbey in Yorkshire was one of the richest monasteries in England until Henry VIII’s commissioners suppressed it in November 1539. Stripped of its lead roofs and stone, the skeleton of its vast church and cloister still dominates the valley.',
-        whyItMatters:
-          'Provides physical proof of how Henry VIII’s Reformation shattered centuries of monastic wealth, charity, and Catholic worship.',
+
+    "unitId": "monarchy_religion_power",
+
+    "title": "The Unexpected Museum: Six Objects That Witnessed Crown, Church & Parliament",
+
+    "subtitle": "Examine six surviving physical objects—never shown in your lesson spreads—to test whether 1517–1689 shifted power in Britain from kings alone to Parliament and people.",
+
+    "era": "1517–1689",
+
+    "keyStage": "KS3",
+
+    "curatorDebate": {
+
+      "title": "Settle the Historian’s Debate: Who Won Power Across 1517–1689—Crown, Church, or Parliament?",
+
+      "prompt": "Using surviving physical objects across this unit rather than royal charters alone, pair one object for each claim below—then write your Curator’s Plaque.",
+
+      "writtenRecordsTerm": "royal charters and statute books",
+
+      "claimA": {
+
+        "label": "Claim A · Crown Power Endured Through Every Crisis (1517–1689)",
+
+        "text": "Monarchs snapped papal ties, stabilised Tudor silver, outlasted Armada fleets, and still reclaimed a crowned joint throne by 1689."
+
       },
-      {
-        id: 'mrp_02',
-        tier: 2,
-        name: 'Elizabeth I’s Armada Victory Medal',
-        date: '1588',
-        image: 'images/monarchy_religion_power/armada_victory_medal_1588.jpg',
-        archive: 'Metropolitan Museum of Art, New York',
-        placard:
-          'Struck in bronze to commemorate the defeat of the Spanish Armada in 1588, this medal shows a ship riding stormy seas beneath rays bursting from clouds, surrounded by a Latin motto praising God for scattering the fleet. Medals like this acted as portable royal propaganda for Elizabeth’s Protestant settlement.',
-        whyItMatters:
-          'Highlights how Elizabeth I turned naval survival into a defining triumph of English Protestant identity and monarchy.',
+
+      "claimB": {
+
+        "label": "Claim B · Parliament & Law Bound the Monarchy (1517–1689)",
+
+        "text": "Discarded papal seals, bloody Civil War cavalry clashes, plain-English republican silver, and conditional joint monarchs prove law outranked kings."
+
       },
+
+      "synthesis": "Statute books can make 1517–1689 look like one tidy ladder of parliamentary progress, yet six physical objects catch a fierce, two-sided tug-of-war in metal and clay: a discarded Clement VII lead papal seal from Hertfordshire soil captures Rome’s sudden fall; Elizabeth I’s crisp 1562 milled silver sixpence broadcast royal stability; a heavy bronze siege cannon raised from Armada wreck La Trinidad Valencera exposes Philip II’s land-invasion gamble; a Greenwich harquebusier’s steel helmet recalls bloody cavalry clashes over Divine Right; a 1653 silver shilling dropped Latin and kingly heads for plain English; and a c. 1690 Delftware plate shows royal authority surviving—yet crowning joint monarchs bound beneath Parliament’s Bill of Rights."
+
+    },
+
+    "exhibits": [
+
       {
-        id: 'mrp_03',
-        tier: 3,
-        name: 'Engraving of the Battle of Naseby',
-        date: '1645',
-        image: 'images/monarchy_religion_power/battle_of_naseby_1645.jpg',
-        archive: 'Yale Center for British Art',
-        placard:
-          'This historical engraving depicts the decisive clash of 14 June 1645 in Northamptonshire where Parliament’s disciplined New Model Army broke King Charles I’s main field army. Clouds of black-powder smoke roll over charging cavalry and fallen artillery pieces.',
-        whyItMatters:
-          'Marks the military turning point of the English Civil War that ended Charles I’s hopes of winning by force of arms.',
+
+        "id": "mrp_01",
+
+        "tier": 1,
+
+        "lessonIndex": 0,
+
+        "name": "Lead Papal Bulla of Pope Clement VII",
+
+        "date": "1523–1534",
+
+        "lessonLink": "Enquiry 1 · The Break with Rome (1517–1547)",
+
+        "accreditationCue": "Complete Enquiry 1 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/monarchy_religion_power/museum/museum_01_clement_vii_papal_bulla.jpg",
+
+        "archive": "Portable Antiquities Scheme / Suffolk County Council (FindID 869584, CC BY 2.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material",
+
+            "value": "Cast lead-alloy disc (52.5 g) notched at top and bottom for fastening cords"
+
+          },
+
+          {
+
+            "label": "Lettering",
+
+            "value": "Reads “+ / CLE / MENS / P...” (Pope Clement VII) on one face; two bearded saints opposite"
+
+          },
+
+          {
+
+            "label": "Find-spot",
+
+            "value": "Recovered from rural ploughsoil at Little Munden, Hertfordshire (SF-08A2B4)"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look closely at the bold Latin letters “CLE / MENS” on this weathered lead seal dug up in a Hertfordshire field. Why did papal seals from Pope Clement VII vanish from England right after 1534?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Monks hid golden chalices inside stone altars during Viking raids",
+
+            "isMatch": false,
+
+            "note": "Viking raids ended centuries earlier; this thick lead seal carries the Latin name of Pope Clement VII (1523–1534)."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Parliament’s Break with Rome ended Pope Clement VII’s rule in England",
+
+            "isMatch": true,
+
+            "note": "Spot on — Clement VII was the very pope who refused to annul Henry VIII’s marriage, so the 1534 Act of Supremacy made his seals redundant."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Roman merchants stamped spare lead weights for wool markets in London",
+
+            "isMatch": false,
+
+            "note": "Look at the two bearded saints opposite the Latin name: papal bullae sealed Church decrees with silk or hemp cords, never wool bales."
+
+          }
+
+        ],
+
+        "placard": "Hung by hemp or silk cords beneath official decrees from Rome, cast lead bullae carried the Pope’s name on one side and Saints Peter and Paul flanking a cross and a small shield on the other. Pope Clement VII—who reigned from 1523 to 1534—refused to annul Henry VIII’s marriage to Catherine of Aragon while pressured by Emperor Charles V. Once Parliament passed the 1534 Act of Supremacy, Clement VII became the last pope whose legal seals held force in England.",
+
+        "revealHeading": "What Royal Palace Histories Miss",
+
+        "revealsWhatChroniclesMiss": "Westminster statutes record Henry VIII claiming supremacy on parchment, while a weathered lead seal lost in Hertfordshire soil reveals how everyday church links to Rome snapped across local parishes.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A discarded lead seal found in ploughsoil cannot tell us whether the parish priest or local landowner tore it off in anger, fear, or quiet obedience.",
+
+        "whyItMatters": "Preserves physical proof from English soil of the exact pope whose deadlock with Henry VIII triggered the Break with Rome."
+
       },
+
       {
-        id: 'mrp_04',
-        tier: 4,
-        name: 'Death Warrant of King Charles I',
-        date: '29 January 1649',
-        image: 'images/monarchy_religion_power/death_warrant_charles_i_1649.jpg',
-        archive: 'UK Parliamentary Archives, London',
-        placard:
-          'Handwritten on parchment and sealed with fifty-nine dark red wax impressions and signatures—including Oliver Cromwell’s in the third column—this warrant ordered the execution of Charles I outside Whitehall Palace on 30 January 1649. It charged the king as a traitor against the people of England.',
-        whyItMatters:
-          'Documents the unprecedented regicide that temporarily abolished the English monarchy and established a Commonwealth republic.',
+
+        "id": "mrp_02",
+
+        "tier": 2,
+
+        "lessonIndex": 1,
+
+        "name": "Elizabeth I Milled Silver Sixpence",
+
+        "date": "1562",
+
+        "lessonLink": "Enquiry 2 · Elizabeth I & The Middle Way (1558–1588)",
+
+        "accreditationCue": "Complete Enquiry 2 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/monarchy_religion_power/museum/museum_02_elizabeth_milled_sixpence_1562.jpg",
+
+        "archive": "The Metropolitan Museum of Art, New York (Accession 2000.601.9, CC0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material",
+
+            "value": "Machine-milled sterling silver (25.4 mm) with crisp toothed anti-clipping rim"
+
+          },
+
+          {
+
+            "label": "Portrait",
+
+            "value": "Crowned Queen Elizabeth I in a ruffled collar beside a five-petalled Tudor rose"
+
+          },
+
+          {
+
+            "label": "Legend",
+
+            "value": "Latin rim reads “ELIZABETH · D · G · ANG · FRA · ET · HIB · REGINA”"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Why did Elizabeth I’s Mint strike crisp machine-pressed silver sixpences stamped with a Tudor rose just three years into her reign?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Spanish shipbuilders paid English dockyards using stamped silver",
+
+            "isMatch": false,
+
+            "note": "Read the Latin legend around the rim: “ELIZABETH · D · G · ANG · FRA · ET · HIB · REGINA” — struck at the Tower of London Mint."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Puritan elders minted private tokens to replace official gold coins",
+
+            "isMatch": false,
+
+            "note": "Notice the royal crown and Tudor rose behind her ear: this was official sterling silver currency, not a private Puritan token."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Pure milled silver rebuilt royal trust across divided parishes",
+
+            "isMatch": true,
+
+            "note": "Spot on — recalling debased Tudor coins into crisp sterling silver stabilised trade, while two sixpences equalled the 12d Sunday recusant fine."
+
+          }
+
+        ],
+
+        "placard": "Struck at the Tower of London in 1562 using French moneyer Eloye Mestrelle’s horse-driven screw press, this machine-milled silver sixpence is dramatically rounder and sharper than older hammered coins. Its serrated rim deterred thieves from clipping silver edges, while the Tudor rose behind Elizabeth’s ruffled collar broadcast royal continuity right after her 1559 Religious Settlement and 1560–61 recoinage. In daily life, two sixpences equalled the 12d fine charged to Catholic recusants who skipped Sunday service.",
+
+        "revealHeading": "What Religious Acts Miss",
+
+        "revealsWhatChroniclesMiss": "Parliamentary statutes show Elizabeth’s Middle Way on paper, whereas pocket silver reveals how she cemented public loyalty through trustworthy money and uniform royal imagery.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A finely preserved sixpence reveals royal mint reform and propaganda—not whether ordinary villagers conformed out of genuine faith or fear of 12d fines.",
+
+        "whyItMatters": "Demonstrates how economic stability and everyday royal coinage reinforced Elizabeth I’s fragile throne."
+
       },
+
       {
-        id: 'mrp_05',
-        tier: 5,
-        name: 'Frontispiece of Thomas Hobbes’s Leviathan',
-        date: '1651',
-        image: 'images/monarchy_religion_power/hobbes_leviathan_frontispiece_1651.jpg',
-        archive: 'British Library, Rare Books Collections',
-        placard:
-          'Engraved in 1651 after years of civil war, this famous title page shows a giant crowned sovereign rising over a peaceful countryside and walled city, wielding a sword in one hand and a bishop’s crozier in the other. Looking closely, the sovereign’s torso and arms are built entirely out of hundreds of individual citizens.',
-        whyItMatters:
-          'Captures the birth of modern political theory—asking where state authority comes from when divine right collapses.',
+
+        "id": "mrp_03",
+
+        "tier": 3,
+
+        "lessonIndex": 2,
+
+        "name": "Bronze Siege Gun from Armada Wreck La Trinidad Valencera",
+
+        "date": "Cast 1556 · Wrecked 1588",
+
+        "lessonLink": "Enquiry 3 · The Spanish Armada (1588)",
+
+        "accreditationCue": "Complete Enquiry 3 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/monarchy_religion_power/museum/museum_03_armada_trinidad_siege_gun.jpg",
+
+        "archive": "Ulster Museum, Belfast / National Museums NI (CC BY-SA 3.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material",
+
+            "value": "Heavy cast-bronze barrel with twin curved lifting handles on top"
+
+          },
+
+          {
+
+            "label": "Display",
+
+            "value": "Mounted on a tall reconstructed two-wheeled spoked field carriage"
+
+          },
+
+          {
+
+            "label": "Origin",
+
+            "value": "Cast in Brussels in 1556; raised off County Donegal in 1971"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look at this heavy bronze cannon raised from a wrecked 1588 Armada ship (shown on a modern two-wheeled field carriage). Why did a Spanish warship carry heavy land siege guns into the English Channel?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Philip II packed siege artillery to batter English towns after landing",
+
+            "isMatch": true,
+
+            "note": "Spot on — La Trinidad Valencera carried heavy siege-train guns to support Parma’s invasion army once ashore, yet storms wrecked her off Ireland."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "English sailors strapped shore cannons onto Armada hulks after Gravelines",
+
+            "isMatch": false,
+
+            "note": "Divers raised this gun in 1971 from Kinnagoe Bay, Ireland, where the Venetian-built Spanish transport La Trinidad Valencera sank in September 1588."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Spanish captains carried empty bronze cannons solely as extra ship ballast",
+
+            "isMatch": false,
+
+            "note": "Cast in Brussels by royal founder Remigy de Halut, this precision bronze siege piece was vital invasion ordnance—never scrap ballast."
+
+          }
+
+        ],
+
+        "placard": "Cast in Brussels in 1556 by master founder Remigy de Halut, this massive bronze siege cannon went down on 14 September 1588 aboard La Trinidad Valencera, a 1,100-tonne converted Venetian merchant ship in Philip II’s Armada. Excavated by divers in Kinnagoe Bay, County Donegal, in 1971—and displayed here on a reconstructed field carriage—heavy guns like this expose Spain’s strategy: the fleet sailed packed with land siege artillery meant to smash English forts after linking up with Parma’s army, only to scatter under English broadsides and fierce Atlantic gales.",
+
+        "revealHeading": "What Victory Paintings Miss",
+
+        "revealsWhatChroniclesMiss": "Triumphant court paintings focus on fireships and burning hulls, while heavy salvaged siege artillery reveals both Spain’s ambitious land-invasion plan and the gun-handling limits that crippled Spanish decks.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A single salvaged bronze barrel explains Spanish logistical weight and shipwreck off Ulster—not the tactical choices made by Howard and Drake at Gravelines.",
+
+        "whyItMatters": "Captures the fatal mismatch between Spain’s land-invasion siege cargo and fast English broadside warfare in 1588."
+
       },
+
       {
-        id: 'mrp_06',
-        tier: 6,
-        name: 'Trial of the Seven Bishops',
-        date: '1688',
-        image: 'images/monarchy_religion_power/trial_of_seven_bishops_1688.jpg',
-        archive: 'UK Parliamentary Art Collection / British Museum',
-        placard:
-          'In June 1688, seven Anglican bishops led by Archbishop Sancroft were tried in Westminster Hall for refusing to read King James II’s Declaration of Indulgence in church. When the jury found them not guilty, crowds cheered across London—a collapse in royal support that led directly to the Glorious Revolution.',
-        whyItMatters:
-          'Explains how resistance to royal suspending power paved the way for the 1689 Bill of Rights and parliamentary sovereignty.',
+
+        "id": "mrp_04",
+
+        "tier": 4,
+
+        "lessonIndex": 3,
+
+        "name": "British Harquebusier’s “Lobster-Tail” Pot Helmet",
+
+        "date": "c. 1630–1640",
+
+        "lessonLink": "Enquiry 4 · Civil War & New Model Army (1642–1648)",
+
+        "accreditationCue": "Complete Enquiry 4 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/monarchy_religion_power/museum/museum_04_civil_war_lobster_pot_helmet.jpg",
+
+        "archive": "The Metropolitan Museum of Art, New York (Accession 2012.15, CC0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material",
+
+            "value": "Forged steel bowl (2.01 kg) trimmed with silvered and gilded borders"
+
+          },
+
+          {
+
+            "label": "Design",
+
+            "value": "Four overlapping rear neck plates and a projecting peak with curved face bars"
+
+          },
+
+          {
+
+            "label": "Side Guard",
+
+            "value": "Hinged side cheek strap beside a raised central ridge across the crown"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Inspect the curved face bars, side cheek strap, and overlapping tail plates of this English steel helmet. Why did 1640s Civil War cavalry troopers choose this lighter open-faced design over closed knight visors?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Navy gunners wore open steel pots to dodge falling wooden ship masts",
+
+            "isMatch": false,
+
+            "note": "This Greenwich-made helmet belonged to mounted harquebusier cavalry fighting on battlefields like Marston Moor and Naseby, never warship decks."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Horsemen gained wide vision, sword-slash neck cover, and pistol defence",
+
+            "isMatch": true,
+
+            "note": "Spot on — articulated tail plates shielded the neck from cavalry sabres while the open peak let troopers hear orders and aim flintlock pistols."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "London guilds gifted ceremonial helmets solely for royal coronation rides",
+
+            "isMatch": false,
+
+            "note": "Though richly decorated with silvered floral bands for a wealthy officer, its stout forged steel bowl and face bars were genuine combat armour."
+
+          }
+
+        ],
+
+        "placard": "Crafted in London or the Royal Armouries at Greenwich shortly before the English Civil War, this harquebusier’s helmet pairs a stout steel skull with a hinged side strap, curved face-guard bars, and four overlapping neck plates (lames) that earned the style its nickname “lobster-tail pot”. Fast-moving cavalry charges by Prince Rupert’s Cavaliers and Oliver Cromwell’s disciplined Ironsides cavalry demanded wide vision, clear hearing, and tough steel protection against pistol shot and sabre slashes at clashes like Naseby in 1645.",
+
+        "revealHeading": "What Constitutional Speeches Miss",
+
+        "revealsWhatChroniclesMiss": "Parliamentary speeches explain the arguments over Ship Money and Divine Right, yet battle-ready steel armour shows how swiftly constitutional deadlock tore England into brutal cavalry warfare.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "Officer-grade Greenwich armour shows cavalry tactics and craftsmanship—not whether ordinary troopers fought out of Puritan conviction, royal loyalty, or army wages.",
+
+        "whyItMatters": "Makes tangible the mobile cavalry warfare that broke Charles I’s field armies and carried the New Model Army to victory."
+
       },
-    ],
+
+      {
+
+        "id": "mrp_05",
+
+        "tier": 5,
+
+        "lessonIndex": 4,
+
+        "name": "Commonwealth of England Silver Shilling",
+
+        "date": "1653",
+
+        "lessonLink": "Enquiry 5 · Shifting Power: Crown & Parliament (1649–1660)",
+
+        "accreditationCue": "Complete Enquiry 5 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/monarchy_religion_power/museum/museum_05_commonwealth_silver_shilling_1653.jpg",
+
+        "archive": "Portable Antiquities Scheme / Kent County Council (FindID 1012109, CC BY 2.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material",
+
+            "value": "Hammered sterling silver shilling (5.69 g, 30.5 mm) struck at the Tower Mint"
+
+          },
+
+          {
+
+            "label": "Language",
+
+            "value": "Plain English legend on left face: “THE COMMONWEALTH OF ENGLAND”"
+
+          },
+
+          {
+
+            "label": "Motif",
+
+            "value": "St George’s Cross in a wreath opposite twin cross-and-harp shields and “XII”"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Compare this 1653 silver shilling with earlier Tudor coins. Why did England’s new government erase both the monarch’s face and every Latin word from everyday market silver?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Parliament’s kingless republic replaced royal symbols with plain English",
+
+            "isMatch": true,
+
+            "note": "Spot on — after executing Charles I in 1649, the Rump Parliament turned everyday silver into plain-English proof that England was now a kingless republic."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "English mint workers ran short of dies and copied Dutch trading medals",
+
+            "isMatch": false,
+
+            "note": "These official Tower Mint dies deliberately replaced the royal crest with a palm-and-laurel wreath and twin cross-and-harp shields stamped “1653” and “GOD WITH VS”."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Oliver Cromwell stamped his own family arms to crown himself absolute king",
+
+            "isMatch": false,
+
+            "note": "Look closely at both faces: there is no human portrait or crown at all—only “THE COMMONWEALTH OF ENGLAND” and the value “XII” (12 pence)."
+
+          }
+
+        ],
+
+        "placard": "Struck at the Tower of London Mint in 1653, four years after Charles I’s execution, this silver shilling shocked everyday shoppers across England. Gone were the crowned royal profile and centuries-old Latin titles; in their place stood plain English capitals—“THE COMMONWEALTH OF ENGLAND” and “GOD WITH VS”—framing St George’s Cross and the Irish harp. Royalist critics mocked the twin shields side by side as “a pair of breeches”, yet every coin carried the Rump Parliament’s republic into ordinary pockets.",
+
+        "revealHeading": "What Trial Warrants Miss",
+
+        "revealsWhatChroniclesMiss": "Westminster decrees abolished kingship inside Parliament, whereas pocket shillings prove how urgently the republic reshaped ordinary speech, religion, and national symbols in every marketplace.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A republican shilling proves official state messaging—not how warmly ordinary villagers welcomed losing their king, festivals, and parish traditions before the 1660 Restoration.",
+
+        "whyItMatters": "Provides pocket-sized evidence of Britain’s sole kingless republic and its break from Latin and royal rule."
+
+      },
+
+      {
+
+        "id": "mrp_06",
+
+        "tier": 6,
+
+        "lessonIndex": null,
+
+        "isSynthesisExhibit": true,
+
+        "name": "Delftware Double-Portrait Charger of William III & Mary II",
+
+        "date": "c. 1690",
+
+        "lessonLink": "Enquiry 5 · Shifting Power & 1689 Bill of Rights",
+
+        "accreditationCue": "Unit Finale Synthesis Mystery (Complete the Curator’s Debate)",
+
+        "image": "images/monarchy_religion_power/museum/museum_06_william_mary_delftware_charger.jpg",
+
+        "archive": "The Metropolitan Museum of Art, New York (Accession 2014.712.3, CC0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material",
+
+            "value": "Tin-glazed blue-and-white earthenware dish (34.6 cm across)"
+
+          },
+
+          {
+
+            "label": "Composition",
+
+            "value": "Twin crowned figures placed side-by-side at equal height beneath one canopy"
+
+          },
+
+          {
+
+            "label": "Inscription",
+
+            "value": "Painted ribbon reads “K · W · D · 3” and “M · S · K · G” inside a floral border"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look at the two crowned heads sharing equal space beneath one royal curtain. Why does this c. 1690 household plate celebrate TWO joint monarchs together instead of one ruler ruling alone?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Twin Stuart brothers agreed to split England and Scotland down the Thames",
+
+            "isMatch": false,
+
+            "note": "Parliament never split England between twin brothers; William of Orange and Mary II ruled jointly after James II fled to France in 1688."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Dutch potters accidentally painted Queen Mary’s sister beside King James II",
+
+            "isMatch": false,
+
+            "note": "Check the shorthand ribbon “K · W · D · 3” and “M · S · K · G” beneath them: Dutch initials naming King William III and Queen Mary Stuart."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Parliament asked William and Mary to co-rule under the 1689 Bill of Rights",
+
+            "isMatch": true,
+
+            "note": "Spot on — William and Mary accepted Parliament’s Declaration and 1689 Bill of Rights together, locking royal rule beneath parliamentary law."
+
+          }
+
+        ],
+
+        "placard": "Painted in cobalt blue across tin-glazed earthenware around 1690, this large 34.6 cm Delftware charger displays King William III and Queen Mary II crowned side-by-side at equal height beneath a parted canopy. Above Dutch shorthand lettering (“K · W · D · 3” and “M · S · K · G”) naming King William III and Queen Mary Stuart, the twin portraits celebrate an unprecedented constitutional settlement: following James II’s flight in 1688, Parliament invited William and Mary to share the crown only after agreeing to the 1689 Bill of Rights.",
+
+        "revealHeading": "What Legal Statutes Miss",
+
+        "revealsWhatChroniclesMiss": "Printed copies of the 1689 Bill of Rights capture Westminster’s legal victory, whereas a bright blue-and-white Delft dish shows ordinary families displaying constitutional monarchy on their own walls.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A celebratory Protestant parlour dish reflects supporters’ pride in 1688–1689—not Jacobite opposition in Scotland and Ireland or how little poor labourers’ voting rights changed.",
+
+        "whyItMatters": "Crowns the 1517–1689 journey by turning parliamentary conditional monarchy into a visible domestic heirloom."
+
+      }
+
+    ]
+
   },
 
   edexcel_medicine: {
-    unitId: 'edexcel_medicine',
-    title: 'Medicine in Britain',
-    era: 'c.1250–present',
-    keyStage: 'GCSE',
-    exhibits: [
-      {
-        id: 'edmed_01',
-        tier: 1,
-        name: 'Medieval Physician Inspecting a Urine Flask',
-        date: '15th century',
-        image: 'images/edexcel_medicine/kt12/med_l1_2_physician_urine_flask_wellcome.jpg',
-        archive: 'Bibliothèque nationale de France / Wellcome Collection',
-        placard:
-          'Dressed in long scholarly robes, a medieval physician holds a clear glass urine flask (matula) up to the light while injured and unwell patients wait before him. Using uroscopy charts, doctors judged the colour, smell, and sediment of urine to diagnose imbalances in the Four Humours.',
-        whyItMatters:
-          'Illustrates how medieval diagnosis rested on Galenic theory of the Four Humours rather than physical dissection or germ science.',
+
+    "unitId": "edexcel_medicine",
+
+    "title": "The Unexpected Museum: Six Everyday Objects Across 700 Years of Medicine",
+
+    "subtitle": "Investigate six physical objects—never shown in your lesson spreads—to test whether medical breakthroughs came from lone scientific discoveries or faith, trade, war, and state care.",
+
+    "era": "c. 1250–Present",
+
+    "keyStage": "GCSE",
+
+    "curatorDebate": {
+
+      "title": "Settle the Historian’s Debate: What Drove British Medical Progress Most—Science or Organised Care?",
+
+      "prompt": "Using these six everyday objects rather than medical treatises and statutes alone, pair one object that supports each historical claim below—then write your Curator’s Plaque.",
+
+      "writtenRecordsTerm": "medical treatises and Acts of Parliament",
+
+      "claimA": {
+
+        "label": "Claim A · Scientific Method, Measurement & New Tools",
+
+        "text": "Lasting breakthroughs required sharper observation, clinical instruments, and exact scientific standards—from wooden stethoscopes listening inside chests to sealed penicillin potency ampoules."
+
       },
-      {
-        id: 'edmed_02',
-        tier: 2,
-        name: 'Robert Hooke’s Micrographia Flea Engraving',
-        date: '1665',
-        image: 'images/edexcel_medicine/kt12/med_l2_1_s4_hooke_micrographia_flea_1665_wellcome.jpg',
-        archive: 'Wellcome Collection, London',
-        placard:
-          'Published by the Royal Society in 1665, Robert Hooke’s fold-out copperplate engraving revealed the armoured plates, bristles, and claws of a common flea magnified through a compound microscope. For the first time, readers could see intricate structures completely invisible to the naked eye.',
-        whyItMatters:
-          'Demonstrates how Renaissance technology and the Royal Society transformed direct scientific observation.',
+
+      "claimB": {
+
+        "label": "Claim B · Faith, Trade Networks, War & Public Systems",
+
+        "text": "What actually reached ordinary patients depended on institutions and logistics—medieval monastic craft, apothecary shops, frontline Army triage cards, and the universal National Health Service."
+
       },
+
+      "synthesis": "Great medical discoveries never cured patients in isolation. Across seven centuries, medieval brass mortars blended Christian devotion with herbal grinding, Restoration delftware jars stored traditional poppy conserves behind Latin guild labels, turned wooden stethoscopes sharpened bedside diagnosis inside Victorian hospitals, red-bordered Army Book 166 tags turned frontline mud into organised evacuation, sealed 1946 penicillin ampoules enforced global dosage standards after wartime factory scaling, and plain pink NHS spectacles put free eye care into millions of ordinary British homes."
+
+    },
+
+    "exhibits": [
+
       {
-        id: 'edmed_03',
-        tier: 3,
-        name: 'Deptford Smallpox Vaccination Certificate',
-        date: '2 December 1817',
-        image: 'images/edexcel_medicine/kt3/med_kt3_l2_smallpox_inoculation_cert_1817.jpg',
-        archive: 'Wellcome Collection, London',
-        placard:
-          'Printed in Deptford and filled in by hand for "Sarah Grovenor, aged 5 years" on 2 December 1817, this numbered medical certificate confirms that she was vaccinated and passed safely through the mild cowpox reaction. Documents like this helped reassure hesitant parents after Edward Jenner’s 1798 discovery.',
-        whyItMatters:
-          'Shows how Jenner’s vaccination spread into everyday public health practice decades before germs were understood.',
+
+        "id": "edmed_01",
+
+        "tier": 1,
+
+        "lessonIndex": 3,
+
+        "name": "Late Medieval Gothic Brass Apothecary Mortar",
+
+        "date": "c. 1451",
+
+        "lessonLink": "KT1.4 · Medieval Care Providers & Monastic Hospitals",
+
+        "accreditationCue": "Complete KT1.4 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/edexcel_medicine/museum/museum_01_gothic_brass_mortar_1451.jpg",
+
+        "archive": "The Metropolitan Museum of Art, New York (64.101.1540, CC0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material",
+
+            "value": "Heavy cast brass vessel (25 cm tall) with thick rope-twisted square handles"
+
+          },
+
+          {
+
+            "label": "Decoration",
+
+            "value": "Twin pointed Gothic arches framing the Virgin and Child beside a haloed saint"
+
+          },
+
+          {
+
+            "label": "Base",
+
+            "value": "Flared thick circular foot studded with raised cast knobs around the lower rim"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look closely at the thick square handles, heavy studded base, and pointed church arches framing religious figures. Why would a fifteenth-century craftsman combine such massive weight with sacred Christian carving?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "A medieval abbey incense burner swung through crowded wards",
+
+            "isMatch": false,
+
+            "note": "No chain rings or pierced lid appear here—the thick flat-bottomed walls and square handles were built to withstand vigorous pestle pounding on an apothecary or abbey bench."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "A church-cast apothecary mortar linking faith to herbal cures",
+
+            "isMatch": true,
+
+            "note": "Spot on — medieval bell-founders often cast abbey bells and heavy apothecary mortars together, uniting Christian devotion to saints with daily grinding of herbal remedies and theriaca."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "A monastic brass holy-water basin placed beside church doorways",
+
+            "isMatch": false,
+
+            "note": "Church stoups held holy water near entrances, whereas this sturdy 25 cm brass vessel with heavy side-handles was forged to crush dry ingredients under a heavy pestle."
+
+          }
+
+        ],
+
+        "placard": "Cast around 1451 in Austria in heavy brass with rope-twisted square handles, vessels of this 25-centimetre pattern sat on late medieval apothecary or monastic infirmary benches. Skilled metalworkers—often the same bell-founders who cast church bells—poured molten alloy into moulds carved with pointed Gothic arches, the Virgin and Child, and a haloed saint holding a crozier, reminding healers that crushing herbs, resins, and spices went hand in hand with prayer.",
+
+        "revealHeading": "What Monastic Chronicles Miss",
+
+        "revealsWhatChroniclesMiss": "Medieval medicine did not split strictly into ‘religious prayer’ versus ‘rational herbalism’: even practical tools for grinding remedies wrapped Christian devotion straight around everyday apothecary craft.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A surviving luxury brass mortar from a wealthy European town or abbey cannot show the cheap wooden bowls used by rural English wise women or how well its herbal mixes cured fever.",
+
+        "whyItMatters": "Captures the fusion of Christian faith, bell-foundry metalwork, and everyday apothecary remedies in medieval Europe."
+
       },
+
       {
-        id: 'edmed_04',
-        tier: 4,
-        name: 'Florence Nightingale’s Rose Diagram of Mortality',
-        date: '1858',
-        image: 'images/edexcel_medicine/kt3/med_kt3_l3_s2_nightingale_coxcomb_1858.jpg',
-        archive: 'Wellcome Collection, London',
-        placard:
-          'Designed by Florence Nightingale in 1858, this colour-coded polar area chart compared British soldiers’ deaths at Scutari hospital across 1854–56. The vast outer blue wedges represent preventable epidemic diseases, dwarfing the small red wedges for battle wounds—and plummeting after sanitation reforms.',
-        whyItMatters:
-          'Proves how Nightingale used rigorous hospital statistics, not just nursing care, to force government sanitation reform.',
+
+        "id": "edmed_02",
+
+        "tier": 2,
+
+        "lessonIndex": 6,
+
+        "name": "English Delftware Drug Jar for Poppy Conserve (“C:PAP:ERR”)",
+
+        "date": "c. 1670–1740",
+
+        "lessonLink": "KT2.2 · Thomas Sydenham & Restoration Apothecaries",
+
+        "accreditationCue": "Complete KT2.2 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/edexcel_medicine/museum/museum_02_english_delftware_poppy_jar.jpg",
+
+        "archive": "Wellcome Collection / Science Museum Group, London (L0058378, CC BY 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Label",
+
+            "value": "Blue-painted ribbon reading “C:PAP:ERR” beneath a fruit basket and perched bird"
+
+          },
+
+          {
+
+            "label": "Motif",
+
+            "value": "Winged cherub face painted below the blue ribbon on crazed white tin-glazed pottery"
+
+          },
+
+          {
+
+            "label": "Rim",
+
+            "value": "Smooth flared open neck with no screw threads or matching ceramic lid"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Inspect the abbreviated letters “C:PAP:ERR” painted inside the blue scroll—and notice the smooth, unthreaded open rim. What did jars like this store, and why had they no screw-top ceramic lid?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "A Georgian porcelain tea jar storing costly imported tea leaf",
+
+            "isMatch": false,
+
+            "note": "Tea caddies used fitted porcelain or pewter lids to keep aroma fresh; this tin-glazed delftware jar (c. 1670–1740) bears coded apothecary lettering from an English druggist’s shelf."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "A Victorian hospital specimen jar sealed for germ samples",
+
+            "isMatch": false,
+
+            "note": "Pasteur proved Germ Theory in 1861, whereas this crazed English delftware jar dates from 1670–1740 and held a soothing corn-poppy petal conserve."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "An apothecary poppy-conserve jar sealed with tied parchment",
+
+            "isMatch": true,
+
+            "note": "Spot on — apothecaries tied oiled bladder or parchment tightly under the flared lip to keep wild red poppy conserve dry, while abbreviated Latin guarded trade formulas."
+
+          }
+
+        ],
+
+        "placard": "Made in England between 1670 and 1740 in fashionable blue-and-white tin-glazed delftware, this jar bears the abbreviated Latin label C:PAP:ERR—standing for wild red corn-poppy petal conserve, a sweet mixture beaten with sugar to soothe pain, sleeplessness, and chest pleurisy. Even as Thomas Sydenham championed bedside observation and imported New World barks in Restoration London, street apothecaries stocked ornate Latin-labelled jars sealed with tied parchment.",
+
+        "revealHeading": "What Medical Books Miss",
+
+        "revealsWhatChroniclesMiss": "Printed Renaissance books by Vesalius and Harvey suggest rapid transformation, yet a shop jar of poppy conserve proves traditional herbal cures and Latin guild mystique stayed central to ordinary customers.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A decorative shelf jar reveals what fashionable Restoration apothecaries advertised to paying townsfolk, not how poorer English families brewed home poppy teas or survived the 1665 plague.",
+
+        "whyItMatters": "Illustrates everyday continuity and guild professionalism in English apothecary shops during the Medical Renaissance."
+
       },
+
       {
-        id: 'edmed_05',
-        tier: 5,
-        name: 'John Snow’s Portable Chloroform Inhaler',
-        date: 'c. 1847–1853',
-        image: 'images/edexcel_medicine/kt3/med_kt3_l4_snow_chloroform_inhaler_wellcome.jpg',
-        archive: 'Wellcome Collection, London',
-        placard:
-          'Before John Snow engineered regulated inhalers like this metal-and-leather device, surgeons often poured raw chloroform onto a folded handkerchief—risking fatal overdoses. Snow’s water-bath chamber kept the vapour at a steady temperature so patients received a controlled, safer dose during operations and childbirth.',
-        whyItMatters:
-          'Shows how precision anaesthetic engineering solved the pain barrier in nineteenth-century surgery.',
+
+        "id": "edmed_03",
+
+        "tier": 3,
+
+        "lessonIndex": 12,
+
+        "name": "Laennec-Type Turned Wooden Monaural Stethoscope",
+
+        "date": "1851–1900",
+
+        "lessonLink": "KT3.3 · Victorian Hospitals & Clinical Care",
+
+        "accreditationCue": "Complete KT3.3 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/edexcel_medicine/museum/museum_03_laennec_wooden_stethoscope.jpg",
+
+        "archive": "Wellcome Collection / Science Museum Group (L0057235, CC BY 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Construction",
+
+            "value": "Polished turned hardwood cylinder built in three tightly fitting jointed sections"
+
+          },
+
+          {
+
+            "label": "End-Disc",
+
+            "value": "Flat circular wooden end-disc pierced by one narrow metal-lined central bore"
+
+          },
+
+          {
+
+            "label": "Design",
+
+            "value": "Completely rigid turned timber with zero glass lenses, hinges, or flexible tubing"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Examine this rigid three-piece wooden cylinder with its narrow metal-lined opening—no glass lenses, no rubber tubes, and no cutting blade. How could carrying a hollow piece of turned wood change nineteenth-century hospital care?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "A single-ear acoustic tube letting doctors hear chest sounds",
+
+            "isMatch": true,
+
+            "note": "Spot on — invented by René Laennec in 1816 and carried by physicians like Dr Paul Gachet, a hollow wooden tube amplified heartbeat and lung sounds while preserving bedside modesty."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "A Victorian wooden syringe built to flush carbolic into cuts",
+
+            "isMatch": false,
+
+            "note": "Lister sprayed carbolic acid over surgical wounds from 1865 using metal-and-glass atomisers; this dry wooden cylinder held no liquid plunger and touched intact skin."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "A barber-surgeon’s hollow wooden splint for broken arms",
+
+            "isMatch": false,
+
+            "note": "Notice the flat wide ear disc and narrow metal-lined acoustic bore—this French instrument was held gently against a patient’s ribs to carry internal chest sounds to one ear."
+
+          }
+
+        ],
+
+        "placard": "Crafted in France during the second half of the nineteenth century and once owned by physician Dr Paul Gachet, this three-piece turned wooden monaural stethoscope follows René Laennec’s revolutionary 1816 design. Pressing the chest end against a patient’s ribs and one ear to the flat metal-lined disc let hospital doctors distinguish bronchitis, fluid on the lungs, and heart murmurs without laying a bare ear directly against the body.",
+
+        "revealHeading": "What Sanitary Charts Miss",
+
+        "revealsWhatChroniclesMiss": "Nineteenth-century hospital reform was not only about scrubbing floors and opening windows: portable clinical tools began turning quiet bedside examination into measurable diagnosis inside the chest.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "Hearing crackles inside a tuberculous lung through wood helped a doctor name the sickness, yet before antibiotics or safe chest surgery it could not cure the patient.",
+
+        "whyItMatters": "Bridges early modern bedside guesswork and twentieth-century high-tech internal diagnosis."
+
       },
+
       {
-        id: 'edmed_06',
-        tier: 6,
-        name: 'Oxford Penicillin Glass Fermentation Vessel',
-        date: '1940–1945',
-        image: 'images/edexcel_medicine/kt4/med_kt4_4_b1_oxford_fermentation_vessel_wellcome.jpg',
-        archive: 'Science Museum Group / Wellcome Collection, London',
-        placard:
-          'Designed by Howard Florey and Ernst Chain’s Oxford team during the Second World War, these flat ceramic and glass culture vessels grew wrinkled green-brown mats of Penicillium notatum mould on nutrient broth. Hundreds of vessels were needed just to extract tiny quantities of pure penicillin for early clinical trials.',
-        whyItMatters:
-          'Captures the vital wartime leap from Alexander Fleming’s 1928 observation to mass-produced life-saving antibiotics.',
+
+        "id": "edmed_04",
+
+        "tier": 4,
+
+        "lessonIndex": 23,
+
+        "name": "British Army Book 166 Red-Bordered Field Wound Tags",
+
+        "date": "1900–1918 (First World War)",
+
+        "lessonLink": "KT5.4 · The Chain of Evacuation (1914–1918)",
+
+        "accreditationCue": "Complete KT5.4 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/edexcel_medicine/museum/museum_04_ww1_army_book_wound_tags.jpg",
+
+        "archive": "Wellcome Collection / Science Museum Group (L0058806, CC BY 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Binding",
+
+            "value": "Pocket-sized maroon bound book with marbled endpapers and black cloth tie strap"
+
+          },
+
+          {
+
+            "label": "Printed Fields",
+
+            "value": "Punched cream cards reading “No. or Name”, “Rank or Regt.”, “Wound”, “Treatment”, “Signature”"
+
+          },
+
+          {
+
+            "label": "Colour Cue",
+
+            "value": "Thick bright-red border printed around priority card stacks beside plain cream cards"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look at the punched circular hole on each stiff card, the printed headings ‘Wound’ and ‘Treatment’, and why only some cards carry a thick red border. Why were pocket books like this issued during the First World War?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Hospital discharge passes handed to troops returning to Britain",
+
+            "isMatch": false,
+
+            "note": "Notice the punched string hole and urgent red border—these pocket cards travelled forward from aid posts near the trenches, not home at discharge."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Triage tags tied to uniforms to log urgent frontline doses",
+
+            "isMatch": true,
+
+            "note": "Spot on — tied to a soldier’s tunic button at the Regimental Aid Post or Dressing Station, red-bordered tags flagged severe wounds and recorded morphine or anti-tetanus serum."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Post-war pension forms completed in London after November 1918",
+
+            "isMatch": false,
+
+            "note": "Pocket-sized Army Book 166 travelled in muddy forward aid posts so stretcher-bearers and Casualty Clearing Station surgeons saw urgent treatment details in seconds."
+
+          }
+
+        ],
+
+        "placard": "Issued to British Royal Army Medical Corps officers in pocket-sized Army Book 166, these punched cards travelled straight down the Western Front Chain of Evacuation tied to wounded men’s tunic buttons. As casualties moved from muddy Regimental Aid Posts to Advanced Dressing Stations and Casualty Clearing Stations, medics pencilled in morphine injections and anti-tetanus serum—while a vivid red border instantly flagged severe cases needing priority surgery.",
+
+        "revealHeading": "What Battle Maps Miss",
+
+        "revealsWhatChroniclesMiss": "Saving lives in Flanders mud depended just as heavily on swift triage paperwork—making sure a semiconscious soldier never received a fatal double morphine dose or missed life-saving surgery—as on surgical skill.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "An unused book of clean red-bordered wound tags shows how RAMC triage was meant to work on paper, not how pouring rain, shellfire, and Somme-scale surges could overwhelm record-keeping.",
+
+        "whyItMatters": "Reveals the practical paper system that turned the four-stage Western Front evacuation chain into coordinated medical triage."
+
       },
-    ],
+
+      {
+
+        "id": "edmed_05",
+
+        "tier": 5,
+
+        "lessonIndex": 18,
+
+        "name": "Medical Research Council British Standard Penicillin Ampoule",
+
+        "date": "27 April 1946",
+
+        "lessonLink": "KT4.4 · The Penicillin Breakthrough",
+
+        "accreditationCue": "Complete KT4.4 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/edexcel_medicine/museum/museum_05_british_standard_penicillin_phial.jpg",
+
+        "archive": "Wellcome Collection / Science Museum Group (L0059573, CC BY 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Container",
+
+            "value": "Flame-sealed glass ampoule holding white powder beside a brown cardboard tube"
+
+          },
+
+          {
+
+            "label": "Measurement",
+
+            "value": "Printed label reads “Contents = approx. 30 mgm.” and “1 MGM. = 1600 INTERNATIONAL UNITS”"
+
+          },
+
+          {
+
+            "label": "Warning",
+
+            "value": "Printed “Issued” filled in by hand “27.4.46” beside “Keep Dry. Store at 0°C. or below.”"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Alexander Fleming noticed Penicillium mould in 1928, and Oxford purified early batches in 1940. Why did Britain’s Medical Research Council later seal tiny 30-milligram glass samples inside cold-stored tubes marked “1600 INTERNATIONAL UNITS”?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "A potency benchmark keeping mass-made penicillin doses reliable",
+
+            "isMatch": true,
+
+            "note": "Spot on — once US and British factories scaled production for D-Day and post-war hospitals, chemists needed fixed International Standards (1944) so every hospital dose worked reliably."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "A single frontline injection mailed to wounded D-Day troops",
+
+            "isMatch": false,
+
+            "note": "Look at the handwritten issue date “27.4.46”—almost two years after D-Day—and the strict 0°C storage rule for a tiny 30 mgm laboratory reference sample."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Fleming’s first pure powder sent to Oxford in September 1928",
+
+            "isMatch": false,
+
+            "note": "Fleming could never purify or dry white penicillin powder; Florey and Chain’s Oxford team achieved purification in 1940, and this reference ampoule was issued in 1946."
+
+          }
+
+        ],
+
+        "placard": "Issued on 27 April 1946 by the National Institute for Medical Research in Hampstead, London (N.W.3), this flame-sealed glass ampoule preserved dry British Standard penicillin powder inside a sturdy mailing cylinder. Once wartime collaboration between Oxford scientists and US pharmaceutical firms turned penicillin into a mass-produced antibiotic for D-Day, international committees fixed a global potency benchmark—1,600 units per milligram—so every hospital could trust every dose.",
+
+        "revealHeading": "What Discovery Stories Miss",
+
+        "revealsWhatChroniclesMiss": "Textbooks celebrate Fleming’s lucky mould and Florey’s mice, yet turning a fragile broth into everyday safe medicine required rigorous chemical standardisation, freeze-drying, and state quality control.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A pristine laboratory reference ampoule stored at freezing temperatures cannot show how over-prescribing penicillin in clinics soon selected resistant hospital superbugs like MRSA.",
+
+        "whyItMatters": "Demonstrates how industrial mass production and scientific standardisation turned penicillin into reliable modern therapy."
+
+      },
+
+      {
+
+        "id": "edmed_06",
+
+        "tier": 6,
+
+        "lessonIndex": 17,
+
+        "isSynthesisExhibit": true,
+
+        "name": "National Health Service (NHS) Issue Coil-Spring Spectacles",
+
+        "date": "1950s (following July 1948 NHS launch)",
+
+        "lessonLink": "KT4.3 · Birth of the NHS & Universal Care",
+
+        "accreditationCue": "Complete KT4.3 Quick Check (60%+) to Unlock Finale",
+
+        "image": "images/edexcel_medicine/museum/museum_06_nhs_coil_spring_spectacles.jpg",
+
+        "archive": "Wellcome Collection / Science Museum Group (L0059061, CC BY 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Frame",
+
+            "value": "Translucent pale-pink plastic bridge with plain oval-round clear lenses"
+
+          },
+
+          {
+
+            "label": "Arms",
+
+            "value": "Slender pink side-arms joining curved metal wire hooks behind the ears"
+
+          },
+
+          {
+
+            "label": "Finish",
+
+            "value": "Simple mass-made metal hinges with zero decorative engraving or trim"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look at the plain pale-pink frames, sturdy curved wire earhooks, and complete lack of luxury decoration. Why did millions of ordinary people suddenly claim spectacles just like these from July 1948—and why did that surge soon spark a political crisis?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Protective safety glasses issued to wartime munition workers",
+
+            "isMatch": false,
+
+            "note": "Factory goggles used heavy side guards and thick toughened glass; these light pale-pink prescription frames were everyday British NHS eyewear issued from the 1950s."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Private spectacles sold cheaply under the 1911 Insurance Act",
+
+            "isMatch": false,
+
+            "note": "The 1911 National Insurance Act excluded wives, children, and pensioners from hospital or optical benefits; mass-produced plain NHS frames brought free eye care to everyone."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Free NHS glasses meeting huge need yet forcing 1951 charges",
+
+            "isMatch": true,
+
+            "note": "Spot on — millions claimed free spectacles after July 1948, proving huge unmet poverty need while driving costs so high that 50% spectacle charges began in 1951."
+
+          }
+
+        ],
+
+        "placard": "Mass-produced in Britain during the 1950s with practical pink plastic frames and curved wire earhooks, utility spectacles like these transformed everyday sight across working-class communities. When Aneurin Bevan launched the National Health Service in July 1948—free at the point of delivery—millions of pairs of spectacles were claimed without charge, exposing centuries of neglected health needs while forcing Parliament to introduce partial charges in 1951.",
+
+        "revealHeading": "What Legislation Texts Miss",
+
+        "revealsWhatChroniclesMiss": "An ordinary pair of pink utility glasses brings the abstract 1948 NHS Act down to street level—showing both immediate relief from poor eyesight and the lifelong tension between unlimited public demand and Treasury budgets.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "Sturdy optical frames reveal universal post-war access to everyday clinics, yet cannot convey the fierce resistance of BMA doctors before 1948 or modern lifestyle challenges like smoking and heart disease.",
+
+        "whyItMatters": "Crowns the 700-year journey from charitable care and fee-paying healers to tax-funded universal healthcare in modern Britain."
+
+      }
+
+    ]
+
   },
 
   weimar_nazi_germany: {
-    unitId: 'weimar_nazi_germany',
-    title: 'Weimar & Nazi Germany',
-    era: '1918–1939',
-    keyStage: 'GCSE',
-    exhibits: [
-      {
-        id: 'wng_01',
-        tier: 1,
-        name: 'Official Booklet of the Weimar Constitution',
-        date: '11 August 1919',
-        image: 'images/weimar_constitution_1919_document.jpg',
-        archive: 'German Federal Archives (Bundesarchiv), Berlin',
-        placard:
-          'Printed with the democratic black-and-gold republican eagle on its cream cover, this official booklet sets out the Weimar Constitution signed into law in August 1919. It granted universal suffrage to men and women over twenty and proportional representation in the Reichstag—while also inserting Article 48 emergency presidential powers.',
-        whyItMatters:
-          'Shows both the ambitious democratic ideals of the new German republic and the constitutional loopholes that weakened parliamentary rule.',
+
+    "unitId": "weimar_nazi_germany",
+
+    "title": "The Unexpected Museum: Six Objects That Track Germany From Republic to Dictatorship",
+
+    "subtitle": "Examine six everyday physical objects—never shown in your lesson spreads—to test whether Weimar’s collapse and Nazi rule rested mainly on coercion or everyday compliance.",
+
+    "era": "1918–1939",
+
+    "keyStage": "GCSE",
+
+    "curatorDebate": {
+
+      "title": "Settle the Historian’s Debate: Did Weimar Collapse and Nazi Rule Rest Mainly on Coercion or Compliance?",
+
+      "prompt": "Using everyday physical objects across this unit rather than government decrees alone, pair one object for each claim below—then write your Curator’s Plaque.",
+
+      "writtenRecordsTerm": "official government decrees",
+
+      "claimA": {
+
+        "label": "Claim A · Economic Shock & State Coercion (1918–1939)",
+
+        "text": "Currency collapse, proportional-voting paralysis, pressured street collections, and police-stamped identity passes trapped Germans through hardship and force."
+
       },
-      {
-        id: 'wng_02',
-        tier: 2,
-        name: 'Overprinted One-Billion-Mark Hyperinflation Banknote',
-        date: '1923',
-        image: 'images/weimar_hyperinflation_note.jpg',
-        archive: 'German Federal Archives (Bundesarchiv) Numismatic Collection',
-        placard:
-          'Originally engraved in December 1922 as a 1,000-Mark note (“Eintausend Mark”), this Reichsbanknote was urgently overprinted in bright red Gothic script with “Eine Milliarde Mark” (one billion Marks) as prices spiralled out of control during the 1923 Ruhr crisis. Printing presses could no longer keep pace with collapsing confidence in the currency.',
-        whyItMatters:
-          'Captures how hyperinflation wiped out middle-class savings and left lasting political bitterness against the Weimar Republic.',
+
+      "claimB": {
+
+        "label": "Claim B · Fragile Loyalty, Spectacle & Everyday Participation (1918–1939)",
+
+        "text": "Constitutional coins needing to plead for loyalty, multi-party voter splits, Olympic pageantry, and badge-wearing conformity show how public attitudes shaped outcomes."
+
       },
+
+      "synthesis": "Official laws alone make 1918–1939 look like a simple story of brute force, yet six surviving objects expose how material crisis and public compliance reinforced one another. Fired stoneware tram tokens (1921) reveal early monetary fragility before 1923 hyperinflation, while a 1929 Constitution coin still had to beg citizens for loyalty on the eve of the Wall Street Crash. In November 1932, twenty-two competing party lists on one ballot gridlocked democracy without giving Hitler a majority—before 1936 Olympic steel torches masked terror for foreign guests, Winterhilfswerk pins policed conformity on winter coats, and 1939 ‘J’-stamped passports turned prejudice into inescapable state paperwork."
+
+    },
+
+    "exhibits": [
+
       {
-        id: 'wng_03',
-        tier: 3,
-        name: 'One-Rentenmark Stabilisation Banknote',
-        date: '1 November 1923',
-        image: 'images/weimar_rentenmark_1923.jpg',
-        archive: 'German Federal Archives (Bundesarchiv) Numismatic Collection',
-        placard:
-          'Issued by the newly created Deutsche Rentenbank under the 15 October 1923 decree, this strictly limited note replaced the worthless Papiermark at a rate of one trillion old Marks to one Rentenmark. Backed by mortgages on German agricultural and industrial land, it swiftly halted runaway inflation.',
-        whyItMatters:
-          'Demonstrates how Gustav Stresemann’s currency reform pulled the republic back from economic collapse in late 1923.',
+
+        "id": "wng_01",
+
+        "tier": 1,
+
+        "lessonIndex": 1,
+
+        "name": "Meissen Stoneware “Notgeld” 40-Pfennig Coin",
+
+        "date": "1921",
+
+        "lessonLink": "KT1.2 · Early Challenges to the Republic (1919–1923)",
+
+        "accreditationCue": "Complete KT1.2 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/weimar_nazi_germany/museum/museum_01_meissen_notgeld_1921.jpg",
+
+        "archive": "State Porcelain Manufactory Meissen / Numismatic Archive (Public Domain)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material",
+
+            "value": "Terracotta-brown fired ceramic (stoneware), not bronze, nickel, or silver"
+
+          },
+
+          {
+
+            "label": "Inscription",
+
+            "value": "Front reads “HOCHBAHN” above “40” and “HAMBURG” inside a scalloped border"
+
+          },
+
+          {
+
+            "label": "Mintmark",
+
+            "value": "Tiny crossed swords beneath a winged figure on the reverse—the Meissen emblem"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Why was Germany’s luxury Meissen porcelain factory firing reddish-brown clay 40-pfennig tram tokens for Hamburg commuters in 1921?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Hamburg sold luxury china plates to repay reparations to France",
+
+            "isMatch": false,
+
+            "note": "Notice the figure ‘40’ and ‘HOCHBAHN’ (Hamburg’s elevated railway)—these small 27 mm discs circulated as everyday tram change, not luxury dinner plates."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Coin metals vanished in inflation so cities minted ceramic money",
+
+            "isMatch": true,
+
+            "note": "Spot on — post-war metal shortages and rising inflation made copper and nickel worth more than coins’ face value, so transit networks and towns ordered ceramic ‘Notgeld’ (emergency money) from Meissen kilns."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Kaiser Wilhelm’s royal mint replaced banknotes across all states",
+
+            "isMatch": false,
+
+            "note": "Kaiser Wilhelm had abdicated in November 1918, and these emergency tokens were issued locally in 1921—before 1923 hyperinflation made even ceramic pfennigs worthless."
+
+          }
+
+        ],
+
+        "placard": "Struck in brown Böttger stoneware by the State Porcelain Manufactory at Meissen in 1921, this 40-pfennig token served commuters on Hamburg’s elevated railway during Weimar’s post-war economic crisis. Because metal shortages and rising inflation drove copper and nickel coins out of pockets into melting pots, German municipalities and transport firms issued emergency currency (‘Notgeld’) in clay—before 1923 hyperinflation turned even 40-pfennig tokens into worthless relics.",
+
+        "revealHeading": "What 1923 Wheelbarrow Photos Miss",
+
+        "revealsWhatChroniclesMiss": "Famous 1923 photos of trillion-mark stacks make hyperinflation look sudden, yet a 1921 ceramic tram coin proves small-change confidence was already crumbling two years before the Ruhr occupation.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A 1921 emergency coin reflects early currency stress and metal hoarding—not the deliberate passive-resistance strikes in the 1923 Ruhr that triggered runaway hyperinflation.",
+
+        "whyItMatters": "Exposes early Weimar economic fragility long before the 1923 hyperinflation crash wiped out middle-class savings."
+
       },
+
       {
-        id: 'wng_04',
-        tier: 4,
-        name: 'Dawes Plan $1,000 German External Loan Gold Bond',
-        date: '15 October 1924',
-        image: 'images/weimar_dawes_bond_1924.jpg',
-        archive: 'Federal Reserve Bank of New York Historical Archives',
-        placard:
-          'Printed in parallel English and German columns and sealed with the red Weimar eagle of the Reichsschuldenverwaltung, this 7% Gold Bond formed part of the $110 million US loan raised under the 1924 Dawes Plan. American capital restarted German factories and eased annual reparations instalments.',
-        whyItMatters:
-          'Illustrates both the engine of Weimar’s mid-1920s recovery and its dangerous dependence on US loans exposed by the 1929 Wall Street Crash.',
+
+        "id": "wng_02",
+
+        "tier": 2,
+
+        "lessonIndex": 2,
+
+        "name": "Weimar Constitution 10th-Anniversary 3-Reichsmark Coin",
+
+        "date": "11 August 1929",
+
+        "lessonLink": "KT1.3 · Recovery of the Republic (1924–1929)",
+
+        "accreditationCue": "Complete KT1.3 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/weimar_nazi_germany/museum/museum_02_weimar_constitution_coin_1929.jpg",
+
+        "archive": "German Numismatic Collection / Karlsruhe Mint Mark “G” (CC0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Symbol",
+
+            "value": "A bare right hand raised in a two-fingered oath (‘Schwurhand’) inside an arch"
+
+          },
+
+          {
+
+            "label": "Motto",
+
+            "value": "Rim lettering reads ‘TREUE DER VERFASSUNG’ (Loyalty to the Constitution)"
+
+          },
+
+          {
+
+            "label": "Date",
+
+            "value": "Lower band stamped ‘1919·1929 / 11.AUGUST / G’ below the raised oath hand"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look at the raised oath hand and motto ‘Loyalty to the Constitution’ dated 11 August 1929. Why did the republic still have to press that plea into silver at the peak of its ‘Golden Twenties’?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Nazi MPs forced the Berlin mint to stamp loyalty oaths in 1929",
+
+            "isMatch": false,
+
+            "note": "In 1929 the Nazis held only 12 Reichstag seats (2.6% of the vote); Hindenburg himself appeared on the coin’s obverse as President."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Stresemann replaced paper notes with silver under Locarno",
+
+            "isMatch": false,
+
+            "note": "The Reichsmark replaced the Rentenmark in 1924 under the Dawes Plan—this commemorative 3-Reichsmark piece celebrated ten years since the 1919 Constitution."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Democrats hailed recovery while defending shaky loyalty",
+
+            "isMatch": true,
+
+            "note": "Spot on — despite economic loans and Locarno treaties, monarchists, nationalists, and communists still rejected the 1919 Constitution, forcing democrats to rally civic loyalty weeks before Stresemann died and Wall Street crashed."
+
+          }
+
+        ],
+
+        "placard": "Minted in silver on 11 August 1929—ten years to the day after President Ebert signed the Weimar Constitution—this 3-Reichsmark coin paired President Hindenburg’s portrait with a sworn hand pledging ‘Loyalty to the Constitution’. Yet just weeks after its issue, Gustav Stresemann died on 3 October and the Wall Street Crash recalled American loans, exposing how brittle Weimar’s political consensus really remained.",
+
+        "revealHeading": "What Golden-Twenties Recovery Stats Miss",
+
+        "revealsWhatChroniclesMiss": "Rising factory output and Dawes loans suggest a settled democracy by 1928–29, yet minting a silver coin begging for constitutional loyalty betrays deep continuing hostility from old elites and extremists.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A celebratory state coin expresses official republican hopes in August 1929—not how millions of unemployed voters would abandon democratic parties once US loans vanished that autumn.",
+
+        "whyItMatters": "Captures Weimar’s ‘dancing on a volcano’ zenith right before October 1929 shattered economic recovery."
+
       },
+
       {
-        id: 'wng_05',
-        tier: 5,
-        name: 'The Bauhaus Design School Complex in Dessau',
-        date: '1925–1926',
-        image: 'images/bauhaus_dessau.jpg',
-        archive: 'Bauhaus-Archiv Museum für Gestaltung, Berlin',
-        placard:
-          'Designed by Walter Gropius with sleek curtain walls of steel and glass and bold vertical sans-serif lettering, the Dessau Bauhaus united art, architecture, and everyday industrial design. Its stripped-back geometric style became an international emblem of Weimar modernism before the regime forced its closure in 1933.',
-        whyItMatters:
-          'Highlights the cultural experimentation of the Weimar Golden Years—and why conservative and Nazi critics attacked modernist art as un-German.',
+
+        "id": "wng_03",
+
+        "tier": 3,
+
+        "lessonIndex": 6,
+
+        "name": "November 1932 Württemberg Reichstag Election Ballot",
+
+        "date": "6 November 1932",
+
+        "lessonLink": "KT2.3 · The Growth of Nazi Support (1929–1932)",
+
+        "accreditationCue": "Complete KT2.3 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/weimar_nazi_germany/museum/museum_03_reichstag_ballot_nov1932.jpg",
+
+        "archive": "Norwegian Center for Holocaust and Minority Studies (HL-senteret), Oslo (CC BY-SA 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Top Lists",
+
+            "value": "Headed by 1. Nazi Party (Hitlerbewegung), 2. Sozialdemokratische Partei (marked ‘X’), and 3. Kommunistische Partei (Frau Zetkin)"
+
+          },
+
+          {
+
+            "label": "Fragmentation",
+
+            "value": "Twenty-two competing party lists crammed down one sheet, numbered up to list 29"
+
+          },
+
+          {
+
+            "label": "Depression Splinters",
+
+            "value": "Single-issue lists include 9a (Erwerbslosenfront — Unemployed Front) and 27 (Inflation Victims)"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Inspect the top three party lines and the tiny single-issue groups squeezed down to number 29. What does this actual November 1932 ballot expose about both Nazi strength and Weimar’s democratic deadlock?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Proportional voting split seats while Nazis lacked a majority",
+
+            "isMatch": true,
+
+            "note": "Spot on — proportional representation let 22 Depression splinter lists compete on one ballot, leaving coalitions paralysed while the NSDAP topped the list yet still dropped to 33.1%—and this voter marked ‘X’ for the SPD."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Hindenburg outlawed rival parties before November voting opened",
+
+            "isMatch": false,
+
+            "note": "Look down the ballot from 1 to 29: Nazi Party (1), Social Democrats (2), Communists (3), Centre (4), and 18 other lists all stood openly in November 1932."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Hitler captured an outright Reichstag majority in a two-way contest",
+
+            "isMatch": false,
+
+            "note": "The NSDAP never won an outright majority in a free Weimar election—in November 1932 their Reichstag seats actually fell from 230 to 196."
+
+          }
+
+        ],
+
+        "placard": "Used in the constituency of Württemberg on 6 November 1932, this tall printed ballot lists twenty-two rival parties—from the NSDAP at line 1 and the SPD (crossed by this voter at line 2) to Communist leader Clara Zetkin at line 3 and Depression grievance lists for unemployed workers and inflation pensioners. Weimar’s proportional voting let small factions splinter parliament, yet the Nazis still fell from 230 seats to 196—forcing Hitler to rely on Hindenburg’s January 1933 backstairs deal.",
+
+        "revealHeading": "What Seat-Count Bar Charts Miss",
+
+        "revealsWhatChroniclesMiss": "Summary election graphs hide the bewildering clutter voters faced in the booth: twenty-two competing lists driven by Depression grievances—plus proof that many Germans still voted SPD or KPD against Hitler.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A single marked ballot shows democratic choice in November 1932—not the secret Villa Schröder talks in January 1933 where Papen and Hindenburg handed Hitler the Chancellorship.",
+
+        "whyItMatters": "Demonstrates simultaneously how Weimar’s voting system fractured coalitions and why Nazi electoral power alone could not win a majority."
+
       },
+
       {
-        id: 'wng_06',
-        tier: 6,
-        name: 'Camouflaged Reclam “Tarnschrift” Resistance Booklet',
-        date: '1935',
-        image: 'images/reclam_tarnschrift_1935.jpg',
-        archive: 'Reclam-Museum Leipzig',
-        placard:
-          'Side by side with an ordinary orange Reclams Universal-Bibliothek pamphlet, this near-identical underground “Tarnschrift” (camouflage booklet) disguised banned anti-Nazi essays behind an innocent-looking front cover. Secret printers distributed thousands of disguised booklets across Germany at huge personal risk to evade Gestapo censorship.',
-        whyItMatters:
-          'Provides tangible evidence of quiet, organised political opposition surviving under the 1930s police state.',
+
+        "id": "wng_04",
+
+        "tier": 4,
+
+        "lessonIndex": 10,
+
+        "name": "1936 Berlin Olympic Krupp Stainless Steel Torch",
+
+        "date": "July–August 1936",
+
+        "lessonLink": "KT3.3 · Controlling and Influencing Attitudes (1933–1939)",
+
+        "accreditationCue": "Complete KT3.3 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/weimar_nazi_germany/museum/museum_04_olympic_torch_1936.jpg",
+
+        "archive": "The Olympic Museum, Lausanne, Switzerland (CC BY-SA 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material & Form",
+
+            "value": "Precision-machined silver-grey steel cylinder topped by a wide circular burner plate"
+
+          },
+
+          {
+
+            "label": "Engraving",
+
+            "value": "Top rim reads ‘ALS DANK DEM TRÄGER · ORGANISATIONS-KOMITEE FÜR DIE XI. OLYMPIADE BERLIN 1936’"
+
+          },
+
+          {
+
+            "label": "Dedication",
+
+            "value": "Inscription translates as ‘As thanks to the bearer’—naming only the Berlin 1936 Olympic Committee"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "No Olympic Games before 1936 had ever staged a torch relay. Why did the Nazi regime ask Krupp armaments engineers to forge 3,840 steel torches for a relay from ancient Olympia to Berlin?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Weimar democrats started the relay in 1931 to celebrate Versailles",
+
+            "isMatch": false,
+
+            "note": "Read the engraved dedication on the steel ring: ‘BERLIN 1936’—the torch relay was invented specifically for the 1936 Nazi-hosted Games."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Classical prestige and modern steel masked police-state terror abroad",
+
+            "isMatch": true,
+
+            "note": "Spot on — orchestrated with Goebbels’s propaganda team, the 1936 torch relay linked Nazi Germany to ancient Greece and Krupp engineering while temporarily hiding antisemitic signs from foreign visitors."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Jesse Owens carried this torch to protest the 1935 Nuremberg Laws",
+
+            "isMatch": false,
+
+            "note": "Jesse Owens won four gold medals on the track despite Nazi racial myths, while German athletes carried the Krupp torches along the relay route."
+
+          }
+
+        ],
+
+        "placard": "Designed by sculptor Walter Lemcke and manufactured in Nirosta stainless steel by industrial giant Krupp, torches like this carried flame from Olympia in Greece to Berlin in summer 1936—the first torch relay in modern Olympic history. Dedicated on its rim ‘As thanks to the bearer’, the relay paired classical prestige with German engineering to project peace and ‘normalcy’ abroad while anti-Jewish signs were briefly hidden from tourists.",
+
+        "revealHeading": "What Medal Tables Miss",
+
+        "revealsWhatChroniclesMiss": "Sporting results focus on Jesse Owens’s four golds, whereas a Krupp steel torch exposes how carefully the regime choreographed ritual, architecture, and technology for global prestige.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A gleaming museum torch reveals the regime’s polished international shopfront—not the Gestapo ‘protective custody’ camps and censorship operating undisturbed inside Germany.",
+
+        "whyItMatters": "Exposes the deliberate contrast between Nazi Germany’s cultured international ‘facade of normalcy’ and domestic dictatorship."
+
       },
-    ],
+
+      {
+
+        "id": "wng_05",
+
+        "tier": 5,
+
+        "lessonIndex": 14,
+
+        "name": "‘Winterhilfswerk’ (Winter Relief) Embroidered Pin Badge",
+
+        "date": "1935–1936",
+
+        "lessonLink": "KT4.3 · Employment and Living Standards (1933–1939)",
+
+        "accreditationCue": "Complete KT4.3 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/weimar_nazi_germany/museum/museum_05_whw_fundraising_badge_1935.jpg",
+
+        "archive": "Auckland War Memorial Museum Tāmaki Paenga Hira (1996.71.385, CC BY 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Design",
+
+            "value": "Silver-framed cream cloth embroidered with an orange-and-brown lute-playing jester"
+
+          },
+
+          {
+
+            "label": "Motto",
+
+            "value": "Red-brown lettering reads ‘Willst Du rechte Freud’ so mildere Anderer Leid!’"
+
+          },
+
+          {
+
+            "label": "Date Stamp",
+
+            "value": "Lower left stitched in dark blue Gothic thread: ‘W.H.W. 1935/36’"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Why did a dictatorship boasting of ‘zero unemployment’ sell millions of cheerful folk-art badges like this on German streets—and watch closely to see who pinned one onto their winter coat?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Rearmament squeezed welfare so street collections enforced conformity",
+
+            "isMatch": true,
+
+            "note": "Spot on — under ‘Guns before Butter’, state budgets favoured weapons over poor relief, so Winterhilfswerk collections docked pay and pressured Germans into buying lapel badges to prove ‘Volksgemeinschaft’ loyalty."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Trade unions sold these pins to fund strike pay under the DAF",
+
+            "isMatch": false,
+
+            "note": "Independent trade unions and strikes were banned in May 1933 when Robert Ley’s German Labour Front (DAF) took over workers’ lives."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Only unemployed factory workers could wear Winterhilfswerk badges",
+
+            "isMatch": false,
+
+            "note": "Badges were sold to employed shoppers, commuters, and families—anyone walking coat-bare past Hitler Youth tin-collectors risked public suspicion."
+
+          }
+
+        ],
+
+        "placard": "Stitched in bright folk colours with a cheerful lute player and the motto ‘If you wish true joy, soothe another’s suffering’, this 1935–36 Winterhilfswerk pin hid a harsh economic bargain. As accelerating rearmament (‘Guns before Butter’—expanded under the 1936 Four-Year Plan) squeezed state welfare budgets and kept wages tight, Nazi authorities pushed winter poverty relief onto workers through wage deductions and insistent street collections—turning a tiny charity pin into a wearable test of political loyalty.",
+
+        "revealHeading": "What Nazi Employment Figures Miss",
+
+        "revealsWhatChroniclesMiss": "Propaganda posters promised shared prosperity inside the Volksgemeinschaft, yet a mass-produced winter charity pin proves hardship persisted while ‘voluntary’ giving functioned as a conformity tax.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A decorative pin reveals street-level social pressure and coerced charity—not how the Reich Labour Service (RAD), rearmament, and conscription concealed ‘invisible unemployment’.",
+
+        "whyItMatters": "Reveals the everyday reality behind ‘Guns before Butter’ and how social conformity operated in 1930s German streets."
+
+      },
+
+      {
+
+        "id": "wng_06",
+
+        "tier": 6,
+
+        "lessonIndex": 15,
+
+        "isSynthesisExhibit": true,
+
+        "name": "German ‘J’-Stamped Passport of Siegfried Jacobsberg",
+
+        "date": "3 April 1939",
+
+        "lessonLink": "KT4.4 · The Persecution of Minorities (1933–1939)",
+
+        "accreditationCue": "Complete KT4.4 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/weimar_nazi_germany/museum/museum_06_passport_j_stamp_1939.jpg",
+
+        "archive": "United States Holocaust Memorial Museum (USHMM), Public Domain",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Margin Stamp",
+
+            "value": "Large ‘J’ stamped beside ‘REISEPASS’ with the handwritten date ‘3.4.39’ inside"
+
+          },
+
+          {
+
+            "label": "Added Name",
+
+            "value": "Faint handwritten ‘Israel’ inserted in the left margin beside ‘Siegfried Jacobsberg’"
+
+          },
+
+          {
+
+            "label": "Authority",
+
+            "value": "Printed ‘DEUTSCHES REICH · REISEPASS’ beneath a round ‘Polizeipräsident in Stettin’ seal"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look at the giant stamped ‘J’, the date ‘3.4.39’, and the added name ‘Israel’ beside ‘Siegfried Jacobsberg’. Why did Nazi bureaucracy mark citizens’ passports this way in 1938–1939?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Only foreign diplomats received lettered Reich travel permits",
+
+            "isMatch": false,
+
+            "note": "Notice ‘STAATSANGEHÖRIGKEIT: DEUTSCHES REICH’—Jacobsberg was a German citizen stripped of equal rights, not a foreign diplomat."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Weimar border guards stamped ‘J’ to track 1923 currency smugglers",
+
+            "isMatch": false,
+
+            "note": "Check the date inked inside the ‘J’: ‘3.4.39’ (3 April 1939), issued after the October 1938 Nazi decree targeting German Jews."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Police marked Jewish passports to enforce exclusion and flight",
+
+            "isMatch": true,
+
+            "note": "Spot on — after Swiss border officials sought a way to spot German Jewish refugees, the October 1938 decree invalidated Jewish passports unless stamped ‘J’, pushing targets like Jacobsberg into desperate pre-war exile."
+
+          }
+
+        ],
+
+        "placard": "Stamped on 3 April 1939 by the Stettin Police President, this German passport (numbered J. 34/37) bears the forced extra name ‘Israel’ (effective from January 1939) and the large ‘J’ (stamped in red ink on original booklets, shown here in a monochrome archive copy) ordered by the October 1938 passport decree after Swiss authorities requested a border marker. Siegfried Jacobsberg used this document to reach Shanghai—one of the last visa-free havens open after the 1938 Evian Conference—in June 1939, weeks before war engulfed Europe.",
+
+        "revealHeading": "What Foreign Border Policies Miss",
+
+        "revealsWhatChroniclesMiss": "Standard timelines skip straight from the 1935 Nuremberg Laws to November 1938 Kristallnacht, whereas one passport reveals how Nazi decrees and international border barriers combined to trap German Jews.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A pre-war passport proves bureaucratic persecution and forced flight before September 1939—not the separate fate of disabled people, Roma and Sinti, or the wartime escalation after 1939.",
+
+        "whyItMatters": "Crowns the 1918–1939 unit by showing how state prejudice became stamped onto everyday identity papers before war began."
+
+      }
+
+    ]
+
   },
 
   eee: {
-    unitId: 'eee',
-    title: 'Early Elizabethan England',
-    era: '1558–1588',
-    keyStage: 'GCSE',
-    exhibits: [
-      {
-        id: 'eee_01',
-        tier: 1,
-        name: 'Elizabethan Book of Common Prayer Title Page',
-        date: '1562 (1559 Settlement Edition)',
-        image: 'images/book_of_common_prayer_1559_authentic.png',
-        archive: 'British Library, London',
-        placard:
-          'Printed in London by royal printers Richard Jugge and John Cawood under the 1559 Act of Uniformity, this woodcut-framed title page opened the single English service book required in every parish church. Its carefully blended communion wording aimed to keep moderate Protestants and conservative parishioners worshipping under one roof.',
-        whyItMatters:
-          'Embodies Elizabeth I’s “Middle Way” (via media) religious settlement and how print enforced parish uniformity across England.',
+
+    "unitId": "eee",
+
+    "title": "The Unexpected Museum: Six Objects That Shaped Elizabethan England",
+
+    "subtitle": "Examine six physical artefacts—never shown in your lesson spreads—to test whether Elizabeth I secured her throne through royal command and warships alone, or through everyday faith, trade, and social survival.",
+
+    "era": "1558–1588",
+
+    "keyStage": "GCSE",
+
+    "curatorDebate": {
+
+      "title": "Settle the Historian’s Debate: How Did Elizabeth I Really Secure Her Throne (1558–1588)?",
+
+      "prompt": "Using the six unseen physical objects across this unit rather than parliamentary statutes and official chronicles alone, pair one object that supports each claim below—then write your own Curator’s Plaque.",
+
+      "writtenRecordsTerm": "parliamentary statutes and official chronicles",
+
+      "claimA": {
+
+        "label": "Claim A · Crown Policy, Royal Diplomacy & Armed Defence",
+
+        "text": "Elizabeth kept control mainly from above—through the 1559 Religious Settlement’s parish laws, tight inquiries into Mary Stuart’s letters, Habsburg rivalry in Europe, and naval victory in 1588."
+
       },
-      {
-        id: 'eee_02',
-        tier: 2,
-        name: 'Intercepted Babington Plot Cipher & Key Sheet',
-        date: 'September 1586',
-        image: 'images/babington_cipher_postscript.jpg',
-        archive: 'The National Archives, Kew',
-        placard:
-          'This spycraft sheet pairs lines of coded symbols with the substitution alphabet, dummy “null” signs, and code words smuggled in beer barrels to Chartley Hall. Signed at the foot by Anthony Babington on 1 September 1586, the decoded letters gave Sir Francis Walsingham the proof he needed to convict Mary, Queen of Scots.',
-        whyItMatters:
-          'Shows how Walsingham’s codebreaker Thomas Phelippes turned intelligence and cryptography into the decisive weapon against Catholic plots.',
+
+      "claimB": {
+
+        "label": "Claim B · Parish Adaptation, Everyday Wealth & Changing Habits",
+
+        "text": "Ordinary worshippers, rich merchants, struggling townsfolk, and tavern smokers shaped Elizabethan England from below—adapting church worship, guarding against plague, and buying New World goods."
+
       },
+
+      "synthesis": "Statutes and battle maps make 1558–1588 look purely top-down, yet six physical objects reveal how state power and daily life collided: an engraved parish communion cup carried the 1559 Settlement onto local altars; a French silver casket captures the contested evidence behind Mary Stuart’s 1568 downfall; a 1558 silver Philipsdaalder reminds us Philip II once claimed England’s crown before war broke out; a 1588 Dutch medal framed Armada triumph as God’s wind; a London silver pomander reveals elite anxiety over urban crowding and plague; and a fingertip-sized clay tobacco pipe proves Raleigh’s Virginia ventures transformed everyday English habits even while Roanoke vanished."
+
+    },
+
+    "exhibits": [
+
       {
-        id: 'eee_03',
-        tier: 3,
-        name: 'The Woburn Abbey “Armada Portrait” of Elizabeth I',
-        date: 'c. 1588',
-        image: 'images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg',
-        archive: 'Woburn Abbey Collection / Royal Museums Greenwich',
-        placard:
-          'Painted to celebrate the defeat of Philip II’s 1588 invasion fleet, this royal portrait frames Elizabeth between sunlit English fireships on the left and Spanish galleons wrecked on stormy rocks on the right. Her right hand rests firmly over the Americas on a terrestrial globe beside an imperial crown.',
-        whyItMatters:
-          'Reveals how royal portraiture broadcast naval victory, Protestant legitimacy, and England’s growing oceanic ambitions.',
+
+        "id": "eee_01",
+
+        "tier": 1,
+
+        "lessonIndex": 1,
+
+        "name": "Elizabethan Silver Communion Cup (“SOUTH MORTON”)",
+
+        "date": "1584–85",
+
+        "lessonLink": "KT 1.2 · The ‘Settlement’ of Religion, 1559",
+
+        "accreditationCue": "Complete KT 1.2 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/eee/museum/museum_01_elizabethan_communion_cup_1584.jpg",
+
+        "archive": "The Metropolitan Museum of Art, New York (Accession 68.141.296, CC0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material & Marks",
+
+            "value": "Tall silver cup (18.4 cm) stamped below the rim with four hallmarks including date letter ‘G’"
+
+          },
+
+          {
+
+            "label": "Engraving",
+
+            "value": "Scrolled foliate rim and mid-bowl band visibly engraved with the capital letters ‘SOVTH’"
+
+          },
+
+          {
+
+            "label": "Proportion",
+
+            "value": "Deep, wide straight-sided beaker bowl set on a narrow knopped stem and stepped circular foot"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Inspect the four hallmarks stamped below the rim, the deep straight-sided bowl, and the broad capital letters ‘SOVTH…’ curving around the belly. Who commissioned large silver cups of this shape in Tudor England, and why were they made?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "A medieval massing cup reserved solely for parish priests",
+
+            "isMatch": false,
+
+            "note": "Medieval Catholic massing chalices had small shallow bowls because only the priest drank the wine; this deep 1584–85 London cup was hammered much larger so whole congregations could share."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "A Protestant communion cup made so parishioners shared wine",
+
+            "isMatch": true,
+
+            "note": "Spot on — following Elizabeth’s 1559 Settlement and Royal Injunctions, bishops ordered parishes to melt down Catholic massing chalices into taller communion cups so ordinary villagers drank both bread and wine."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "A royal banquet goblet presented to Francis Drake after Cadiz",
+
+            "isMatch": false,
+
+            "note": "Look at the plain parish inscription ‘SOVTH MORTON’ (South Moreton, wrapping past ‘SOVTH’ on the front) and the 1584–85 London date letter ‘G’—this was everyday parish church plate made before Drake’s 1587 Cadiz raid."
+
+          }
+
+        ],
+
+        "placard": "Crafted in London in 1584–85 and stamped beside the rim with the crowned leopard’s head, lion passant, and date letter ‘G’, this 18.4 cm parcel-gilt silver cup belonged to the parish of South Moreton (inscribed around the belly as ‘SOVTH MORTON’). Under the 1559 Act of Uniformity and Royal Injunctions—enforced through episcopal visitations—parishes across England melted down old Catholic ‘massing chalices’ (which only priests drank from) and hammered them into deep, straight-sided communion cups so the whole congregation could drink the communion wine.",
+
+        "revealHeading": "What Parliamentary Statutes Miss",
+
+        "revealsWhatChroniclesMiss": "The 1559 Act of Uniformity records legal clauses at Westminster, whereas an engraved parish communion cup proves how Elizabeth’s ‘Middle Way’ physically remade Sunday worship on village altars across England.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "Conforming to a new parish silver cup cannot tell us whether South Moreton villagers genuinely embraced Protestant doctrine inside their hearts, or simply obeyed visitations to avoid one-shilling (12d) recusancy fines.",
+
+        "whyItMatters": "Makes the everyday impact of Elizabeth’s 1559 Religious Settlement tangible through surviving parish silver."
+
       },
+
       {
-        id: 'eee_04',
-        tier: 4,
-        name: 'Tudor Wooden Hornbook Primer',
-        date: 'Late 16th century',
-        image: 'images/tudor_wooden_hornbook_alphabet.jpg',
-        archive: 'The National Archives, Kew / Historic Collection',
-        placard:
-          'Carved like a small wooden paddle, this school primer protected a printed sheet of the alphabet, simple vowel-consonant syllables (“ab eb ib ob ub”), and the Lord’s Prayer beneath a thin translucent pane of cow horn tacked down with brass strips. Petty-school pupils carried hornbooks on their belts to learn basic reading.',
-        whyItMatters:
-          'Illustrates the expansion of Elizabethan literacy and how early schooling combined basic reading with Protestant religious instruction.',
+
+        "id": "eee_02",
+
+        "tier": 2,
+
+        "lessonIndex": 3,
+
+        "name": "Silver-Gilt French Strongbox Linked to the “Casket Letters”",
+
+        "date": "c. 1500 (1568 Inquiry)",
+
+        "lessonLink": "KT 1.4 · The Problem of Mary, Queen of Scots, 1568–69",
+
+        "accreditationCue": "Complete KT 1.4 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/eee/museum/museum_02_mary_stuart_silver_casket.jpg",
+
+        "archive": "National Museums Scotland, Edinburgh (CC BY-SA 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Craftsmanship",
+
+            "value": "Domed silver-gilt miniature strongbox covered in pierced scrollwork panels and rosette rivets"
+
+          },
+
+          {
+
+            "label": "Security",
+
+            "value": "Front clasp frame and lid loop paired with a detached metal lock and ornate trefoil-handled key"
+
+          },
+
+          {
+
+            "label": "Central Frame",
+
+            "value": "Blank silver plaque with twisted border framed beneath the front lid clasp"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Examine the pierced silver-gilt lid, blank front frame, and detached lock and key laid out before this miniature strongbox. What made a small locked chest like this so prized—and later infamous—in Elizabethan Britain?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "A London treasury chest storing customs duties on wool exports",
+
+            "isMatch": false,
+
+            "note": "Made in Paris around 1493–1510, this dainty pierced silver-gilt chest was built to guard royal jewels or private papers—not bulky customs ledgers or wool tax silver."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "An Elizabethan reliquary built to conceal illegal rosaries",
+
+            "isMatch": false,
+
+            "note": "English Catholic recusants hid small rosaries inside secret priest holes; this aristocratic French royal box was produced openly in court by Mary’s Scottish rivals."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "The silver box tied to Mary Stuart’s 1568 letters case",
+
+            "isMatch": true,
+
+            "note": "Spot on — at the 1568–69 York and Westminster conferences, the Earl of Moray produced a locked silver casket carrying the ‘Casket Letters’ accusing Mary, Queen of Scots of Lord Darnley’s murder."
+
+          }
+
+        ],
+
+        "placard": "Crafted in Paris between 1493 and 1510 and preserved for centuries at Lennoxlove House before entering National Museums Scotland, this silver-gilt coffret with a detached lock and key is traditionally identified as the casket opened at Westminster in December 1568. When Mary, Queen of Scots fled to England after Darnley’s murder and Lochleven, her half-brother Moray presented love poems and letters allegedly locked inside this chest—handing Elizabeth an insoluble dilemma between freeing a dangerous Catholic rival and executing an anointed queen.",
+
+        "revealHeading": "What Inquiry Transcripts Miss",
+
+        "revealsWhatChroniclesMiss": "Official summaries record legal charges at York and Westminster, while seeing a tiny lockable royal box captures the theatrical court drama that tarnished Mary’s reputation without letting Elizabeth risk a guilty verdict.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "Historians cannot prove beyond doubt that this exact Lennoxlove casket was the one opened in 1568—nor settle whether the original ‘Casket Letters’ inside were genuine letters or clever forgeries by Mary’s Scottish enemies.",
+
+        "whyItMatters": "Anchors the 1568–69 Casket Letters inquiry and teaches rigorous caution about provenance and forgery."
+
       },
+
       {
-        id: 'eee_05',
-        tier: 5,
-        name: 'John White’s Watercolour Map of Virginia (“La Virginea Pars”)',
-        date: '1585',
-        image: 'images/john_white_roanoke_map_1585_authentic.jpg',
-        archive: 'British Museum, London',
-        placard:
-          'Painted on site by artist-colonist John White during Sir Walter Raleigh’s 1585 expedition, this detailed watercolour chart maps the Outer Banks and Roanoke Island alongside Sir Walter Raleigh’s coat of arms, a compass rose, and English ships flying the St George’s Cross.',
-        whyItMatters:
-          'Documents England’s first organised attempt to plant an Atlantic colony in Virginia and the logistical challenges facing Roanoke.',
+
+        "id": "eee_03",
+
+        "tier": 3,
+
+        "lessonIndex": 5,
+
+        "name": "King Philip II Silver “Philipsdaalder” Coin",
+
+        "date": "1558",
+
+        "lessonLink": "KT 2.2 · Relations with Spain, 1569–1585",
+
+        "accreditationCue": "Complete KT 2.2 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/eee/museum/museum_03_philip_ii_philipsdaalder_1558.jpg",
+
+        "archive": "Teylers Museum, Haarlem, Netherlands (CC0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Portrait",
+
+            "value": "Bearded left-facing bust in plate armour and ruffled collar struck on a wide silver coin"
+
+          },
+
+          {
+
+            "label": "Latin Rim",
+
+            "value": "Reads ‘PHS · D · G · HISP · ANG · Z · REX · DVX · GEL ·’ inside a beaded border"
+
+          },
+
+          {
+
+            "label": "Year Stamped",
+
+            "value": "Dated ‘1558’ along the lower rim beneath the armoured bust"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Read the year ‘1558’ at the base and the Latin rim title ‘PHS · D · G · HISP · ANG · Z · REX’—pairing Spain (‘HISP’) and England (‘ANG’). What historical moment explains this silver coin?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Philip’s 1558 English claim before war erupted in the 1580s",
+
+            "isMatch": true,
+
+            "note": "Spot on — married to Queen Mary I until November 1558, Philip II styled himself King of England (‘ANG REX’) and even proposed to Elizabeth before Protestant reform, Drake’s raids, and the Dutch Revolt tore Spain and England apart."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "A silver token minted by Drake after capturing Peru gold",
+
+            "isMatch": false,
+
+            "note": "Francis Drake captured Spanish silver off Peru twenty-one years later in 1579; this official Nijmegen coin bears Philip II’s own portrait and royal titles in 1558."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Elizabeth’s coinage celebrating her victory at Gravelines",
+
+            "isMatch": false,
+
+            "note": "Look at the bearded profile in Habsburg plate armour and the ‘1558’ date—this coin shows Philip II of Spain thirty years before Gravelines."
+
+          }
+
+        ],
+
+        "placard": "Struck at Nijmegen in the Duchy of Guelders (‘DVX GEL’) in 1558, this heavy silver Philipsdaalder depicts King Philip II in plate armour and ruffled collar. Its bold rim legend—‘PHS · D · G · HISP · ANG · Z · REX’—proclaims him King of Spain and England (‘Angliae’) alongside his rule over the Low Countries. Because Philip had wed Mary I, he spent 1558–59 trying to preserve an alliance against France, yet England’s Protestant settlement, Drake’s privateering raids, and Elizabeth’s backing for Dutch rebels in provinces like Guelders (‘DVX GEL’) steadily turned uneasy partners into deadly enemies by 1585.",
+
+        "revealHeading": "What War Timelines Miss",
+
+        "revealsWhatChroniclesMiss": "Studying 1585–88 alone makes Anglo-Spanish war look inevitable from birth, whereas a 1558 coin stamped ‘King of England’ proves Philip and Elizabeth began as cautious dynastic allies before trade, faith, and the Netherlands split them.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A 1558 Netherlands silver coin reveals Philip II’s dynastic claim at the start of Elizabeth’s reign—it cannot explain how Drake’s 1577–80 Pacific plunder or William of Orange’s 1584 assassination later drove both kingdoms to war.",
+
+        "whyItMatters": "Illuminates both Spain’s wealth in the Low Countries and how sharply Anglo-Spanish relations deteriorated after 1558."
+
       },
+
       {
-        id: 'eee_06',
-        tier: 6,
-        name: 'Cast Brass Mariner’s Astrolabe',
-        date: '1603 (Elizabethan Design)',
-        image: 'images/mariners_astrolabe_1603.jpg',
-        archive: 'The National Archives / Maritime Museum Collection',
-        placard:
-          'Cast in heavy open-wheel brass so Atlantic winds passed cleanly through its frame, this navigational instrument carries a rotating alidade with sighting vanes and an engraved degree scale stamped 1603 at the base. Tudor captains suspended it vertically to measure the midday sun or Pole Star and calculate their latitude at sea.',
-        whyItMatters:
-          'Explains the practical navigational technology that enabled Francis Drake’s circumnavigation and Elizabethan oceanic voyages.',
+
+        "id": "eee_04",
+
+        "tier": 4,
+
+        "lessonIndex": 7,
+
+        "name": "Dutch Silver Armada Medal (“Flavit Jehovah et Dissipati Sunt”)",
+
+        "date": "1588",
+
+        "lessonLink": "KT 2.4 · The Spanish Armada: Strategy, Conflict & Defeat, 1588",
+
+        "accreditationCue": "Complete KT 2.4 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/eee/museum/museum_04_armada_flavit_silver_medal_1588.jpg",
+
+        "archive": "Rijksmuseum, Amsterdam (Accession NG-VG-1-471, CC0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Obverse Scene",
+
+            "value": "Crowded sailing warships pitching in high waves beneath storm clouds, light rays, and Hebrew script"
+
+          },
+
+          {
+
+            "label": "Latin Motto",
+
+            "value": "Rim reads ‘FLAVIT [יהוה] ET · DISSIPATI · SVNT · 1588’ (right face: ‘ALLIDOR · NON · LÆDOR’)"
+
+          },
+
+          {
+
+            "label": "Reverse Scene",
+
+            "value": "Church standing fast on a craggy sea rock above a crowned coat of arms in stormy waves"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Inspect both sides of this 1588 silver piece: sailing ships tossed beneath storm clouds on the left, and a rock-perched church above a crowned coat of arms on the right. Who struck it, and what message did it broadcast?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "A Spanish victory coin struck in Madrid to honour Parma’s troops",
+
+            "isMatch": false,
+
+            "note": "Read the Latin border ‘FLAVIT ... ET DISSIPATI SVNT 1588’ on the left and see the crowned shield of Dutch leader Maurice of Nassau on the reverse—this medal celebrates the scattering of Spain’s Armada, not Spanish victory."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "A 1588 Dutch medal crediting God’s storm for Armada ruin",
+
+            "isMatch": true,
+
+            "note": "Spot on — Dutch medallist Gerard van Bylaer captured Protestant Europe’s joyful belief that divine gales destroyed Philip II’s fleet, though English fireships and Gravelines broadsides first broke its crescent formation."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "A sea pass issued by Drake during his Pacific voyage",
+
+            "isMatch": false,
+
+            "note": "Dated clearly ‘1588’ with battered Armada galleons and Dutch shields, this 5.2 cm commemorative silver piece marked the defeat of Philip II’s invasion fleet."
+
+          }
+
+        ],
+
+        "placard": "Struck in silver at Dordrecht in 1588 by medallist Gerard van Bylaer, this medal became one of the most famous pieces of propaganda celebrating the Spanish Armada’s defeat. One side portrays Spanish galleons scattered beneath heavenly wind rays and the Hebrew name of God (‘FLAVIT יהוה ET DISSIPATI SVNT 1588’); the reverse shows the Protestant Church perched securely on a rock amidst raging waves (‘ALLIDOR NON LAEDOR’ — ‘I am struck, not harmed’). For Dutch rebels and English Protestants alike, it turned fierce North Sea and Atlantic gales into proof that God Himself had saved their faith.",
+
+        "revealHeading": "What Naval Diagrams Miss",
+
+        "revealsWhatChroniclesMiss": "Battle charts track ship speeds and cannon range, whereas a celebratory 1588 silver medal reveals the intense religious propaganda—the ‘Protestant Wind’—that shaped how contemporaries interpreted victory across Europe.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "Crediting ‘Jehovah’s breath’ alone erases the human reasons the Armada failed: Lord Howard’s midnight fireships breaking anchor off Calais, faster English race-built galleons outgunning Spain at Gravelines, and Parma’s missing deep-water port.",
+
+        "whyItMatters": "Tests the central GCSE Armada debate directly in metal: weather and providence versus English tactics and Spanish mistakes."
+
       },
-    ],
+
+      {
+
+        "id": "eee_05",
+
+        "tier": 5,
+
+        "lessonIndex": 9,
+
+        "name": "Elizabethan Hinged Silver Spice Pomander",
+
+        "date": "c. 1580",
+
+        "lessonLink": "KT 3.2 · The Problem of the Poor and Vagabondage, 1558–1588",
+
+        "accreditationCue": "Complete KT 3.2 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/eee/museum/museum_05_elizabethan_silver_pomander_1580.jpg",
+
+        "archive": "The Metropolitan Museum of Art, New York (Accession 68.141.321, CC0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Construction",
+
+            "value": "Small silver sphere (6.4 cm tall) divided into foliate-engraved vertical segments on bottom hinges"
+
+          },
+
+          {
+
+            "label": "Suspension",
+
+            "value": "Large circular hanging ring mounted above a scalloped finial and domed floral cap"
+
+          },
+
+          {
+
+            "label": "Base & Opening",
+
+            "value": "Clustered bottom hinge knuckles sitting above a smooth, solid flared circular foot"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look at the top hanging ring, clustered bottom hinge knuckles, and engraved vertical segments on this 6.4 cm silver sphere. What was this pocket-sized sphere used for in Elizabethan England?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "A spice locket worn by the rich against street plague",
+
+            "isMatch": true,
+
+            "note": "Spot on — fearing deadly plague ‘miasma’ rising from crowded London streets and destitute districts, rich Elizabethans opened sweet spice compartments to sniff cloves and ambergris while poor townsfolk faced disease without shelter."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "A parish alms box collecting poor rates under the 1572 law",
+
+            "isMatch": false,
+
+            "note": "Notice there is no coin slot—these tiny hinged wedges fold outward from a central post to hold crushed aromatic spices, not silver pennies for the parish overseer."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "A silver pocket compass carried by English sailors to Roanoke",
+
+            "isMatch": false,
+
+            "note": "Mariners used brass magnetic needles and astrolabes; this delicately engraved silver orb (maker ‘S. B.’, London) held perfumes inside its segmented compartments."
+
+          }
+
+        ],
+
+        "placard": "Crafted in London around 1580 by a silversmith signing ‘S. B.’, this compact 6.4 cm pomander (from the French ‘pomme d’ambre’, or apple of ambergris) unscrews at the finial so its engraved silver wedges hinge open like orange slices. Wealthy gentlemen and court ladies packed each compartment with costly imported cloves, cinnamon, musk, and ambergris, holding the scented ball to their noses to ward off foul urban smells and plague—striking proof of social inequality as England’s booming population crowded towns with poor migrants and ‘vagabonds’.",
+
+        "revealHeading": "What Poor Law Acts Miss",
+
+        "revealsWhatChroniclesMiss": "The 1572 Vagabonds Act and 1576 Poor Relief Act list harsh penalties and parish work schemes, whereas a jewel-like silver spice ball exposes how wealthy Elizabethans viewed crowded urban poverty through fear of contagion and smell.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A gentleman’s silver pomander reflects elite urban anxieties and global luxury spice access—it leaves zero physical trace of how destitute rural families survived bad harvests, enclosure, or parish houses of correction.",
+
+        "whyItMatters": "Brings Elizabethan urban overcrowding, social divide, and Tudor miasma fears to life inside a single personal accessory."
+
+      },
+
+      {
+
+        "id": "eee_06",
+
+        "tier": 6,
+
+        "lessonIndex": 11,
+
+        "isSynthesisExhibit": true,
+
+        "name": "Early Elizabethan London Clay Tobacco Pipe",
+
+        "date": "c. 1580–1610",
+
+        "lessonLink": "KT 3.4 · Raleigh and the Colonisation of Virginia, 1584–1588",
+
+        "accreditationCue": "Complete KT 3.4 Quick Check (60%+) to Unlock Finale",
+
+        "image": "images/eee/museum/museum_06_london_clay_tobacco_pipe_1580.jpg",
+
+        "archive": "Museum of London / Portable Antiquities Scheme (FindID 587393, CC BY-SA 2.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Tiny Scale",
+
+            "value": "Burnished white clay bowl—barely 1.5 cm wide outside on the scale bar (9.29 mm internal bore)"
+
+          },
+
+          {
+
+            "label": "Maker’s Mark",
+
+            "value": "Flat circular underside heel stamped with a shell or fleur-de-lys mark; notched border circling the bowl rim"
+
+          },
+
+          {
+
+            "label": "Broken Form",
+
+            "value": "Tilted, chipped bowl attached to a thick snapped cylindrical stem (47 mm long)"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Check the centimetre scale bars beside this broken white clay object: its tilted bowl is barely 1.5 cm wide outside. What explains this miniature clay artefact?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "A medical tube blowing herbal steam into London hospitals",
+
+            "isMatch": false,
+
+            "note": "Examine the tilted rouletted bowl and flat stamped smoking heel (Atkinson & Oswald Type 2)—archaeologists identify this as one of London’s earliest clay tobacco pipes."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "A medieval church incense pipe buried beneath Durham Cathedral",
+
+            "isMatch": false,
+
+            "note": "Tobacco did not exist in Europe before Atlantic voyages; white ball-clay pipes only reached London workshops in the late Elizabethan era after Virginia expeditions."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "A tiny pipe built when Raleigh’s tobacco was scarce and dear",
+
+            "isMatch": true,
+
+            "note": "Spot on — after Raleigh’s 1584–88 Roanoke expeditions and Thomas Harriot’s ‘Briefe and True Report’ popularised Virginia tobacco, dried leaves cost silver weight for weight, so London pipemakers moulded tiny 9 mm bowls."
+
+          }
+
+        ],
+
+        "placard": "Excavated in London and photographed here beside its stamped maker’s heel (PAS FindID 587393), this broken white clay pipe (surviving length 47 mm) has a burnished bowl measuring barely 9.29 mm across inside. When Sir Walter Raleigh’s 1585–86 Roanoke colonists and Thomas Harriot brought Virginia tobacco back to England—inspired by Algonquian smoking customs—scarce New World leaves fetched steep prices, forcing London workshops to mould miniature bowls during the 1580s.",
+
+        "revealHeading": "What Colony Charters Miss",
+
+        "revealsWhatChroniclesMiss": "Judged purely by abandoned Roanoke Island, Raleigh’s 1584–88 Virginia ventures look like total failures—yet tiny clay pipes littered across London show oceanic voyages had already reshaped English pockets and habits.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "Because early Type 2 clay pipes span c. 1580–1610 in archaeology, a single broken stem in London cannot prove whether it was smoked during Raleigh’s 1580s voyages or shortly after 1588—nor record the Secotan people’s bitter clashes with English settlers.",
+
+        "whyItMatters": "Crowns the 1558–1588 unit by linking Atlantic exploration directly to everyday archaeological evidence under London streets."
+
+      }
+
+    ]
+
   },
 
   cme_new: {
-    unitId: 'cme_new',
-    title: 'Conflict in the Middle East',
-    era: '1945–1995',
-    keyStage: 'GCSE',
-    exhibits: [
-      {
-        id: 'cme_01',
-        tier: 1,
-        name: 'The Sykes–Picot Partition Map',
-        date: '8 May 1916',
-        image: 'images/cme_sykes_picot_1916_map.jpg',
-        archive: 'The National Archives, Kew',
-        placard:
-          'Drawn onto a Royal Geographical Society map of Ottoman Syria and Mesopotamia and signed in the bottom right corner by François Georges-Picot and Sir Mark Sykes, this secret wartime agreement divided the region into French (Zone A, blue), British (Zone B, red/pink), and an international Palestine zone (yellow).',
-        whyItMatters:
-          'Shows how conflicting First World War imperial pledges shaped the long-term territorial disputes inherited by the British Mandate.',
+
+    "unitId": "cme_new",
+
+    "title": "The Unexpected Museum: Six Objects Across Conflict & Peacemaking",
+
+    "subtitle": "Examine six everyday physical objects—never shown in your lesson spreads—to test whether 1945–1995 was shaped mainly by great-power diplomacy or by local survival, identity, and pressure.",
+
+    "era": "1945–1995",
+
+    "keyStage": "GCSE",
+
+    "curatorDebate": {
+
+      "title": "Settle the Historian’s Debate: Did Great-Power Diplomacy or Local Pressure Drive Conflict and Peace (1945–1995)?",
+
+      "prompt": "Using everyday physical objects across this unit rather than treaty clauses alone, pair one object for each claim below—then write your Curator’s Plaque.",
+
+      "writtenRecordsTerm": "peace treaties and government memos",
+
+      "claimA": {
+
+        "label": "Claim A · Great-Power & State Diplomacy Shaped the Region",
+
+        "text": "British Mandate administration, UN peacekeeping forces, Cold War superpower intervention, and formal treaties at Camp David and Oslo drew the borders and set the terms."
+
       },
-      {
-        id: 'cme_02',
-        tier: 2,
-        name: 'The Balfour Declaration Original Letter',
-        date: '2 November 1917',
-        image: 'images/cme_balfour_declaration_1917.jpg',
-        archive: 'British Library, London',
-        placard:
-          'Typed on Foreign Office notepaper and signed by Arthur James Balfour to Lord Walter Rothschild, this short 1917 letter stated that the British government viewed with favour “the establishment in Palestine of a national home for the Jewish people”, while adding that nothing should prejudice the civil and religious rights of existing non-Jewish communities.',
-        whyItMatters:
-          'Captures the foundational diplomatic text—and built-in dual promise—that framed Zionist hopes and Palestinian Arab opposition throughout the Mandate.',
+
+      "claimB": {
+
+        "label": "Claim B · Local Survival, Economic Leverage & Grassroots Identity Forced Change",
+
+        "text": "Israeli wartime state-building, Arab oil-embargo pressure, Egyptian border recovery, and Palestinian cultural defiance during the First Intifada compelled world leaders to react."
+
       },
+
+      "synthesis": "Formal declarations and summit handshakes tell only half the story of 1945–1995, whereas six everyday objects expose both forces pulling together: trilingual Mandate silver stamped Britain’s clashing pledges onto pocket change, emergency Tel Aviv banknotes kept a fragile new state functioning in 1948, a brass UNEF badge reveals how removing an international buffer in May 1967 cleared the path to war, 1974 US petrol coupons prove how the 1973 Arab oil weapon rocked Western capitals, a 1982 MFO peacekeeping medal shows how Camp David required an independent Sinai buffer amid Soviet vetoes and Arab isolation, and an embroidered Intifada thobe reveals how Palestinian women carried national identity into daily life until diplomacy shifted toward Madrid and Oslo."
+
+    },
+
+    "exhibits": [
+
       {
-        id: 'cme_03',
-        tier: 3,
-        name: 'UNRWA Archival Record of Displaced Families at Khan Yunis',
-        date: '1948–1949',
-        image: 'images/nakba_unrwa_khan_younis_1948.jpg',
-        archive: 'United Nations Relief and Works Agency (UNRWA) Archives',
-        placard:
-          'Photographed in the open sand dunes of Khan Yunis in southern Gaza, this UNRWA archival record shows a Palestinian mother and young child standing beside a canvas emergency tent following the 1948–49 war. Over 700,000 Palestinians were displaced during al-Nakba, creating refugee camps that remained at the heart of every later peace negotiation.',
-        whyItMatters:
-          'Grounds the human dimension of the 1948 refugee crisis alongside statehood and diplomacy, central to every later peace initiative.',
+
+        "id": "cme_01",
+
+        "tier": 1,
+
+        "lessonIndex": 0,
+
+        "name": "British Mandate Palestine 100 Mils Silver Coin",
+
+        "date": "1935",
+
+        "lessonLink": "KT1 · Imperial Promises & The British Mandate (1915–39)",
+
+        "accreditationCue": "Complete KT1 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/cme_new/museum/cme_museum_01_mandate_100_mils_1935.png",
+
+        "archive": "Palestine Currency Board Issue / Wikimedia Commons (CC0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material",
+
+            "value": "Struck silver coin showing raised beaded rims and natural tarnish on both faces"
+
+          },
+
+          {
+
+            "label": "Inscriptions",
+
+            "value": "Front reads “PALESTINE” in English, Arabic (فلسطين), and Hebrew (פלשתינה (א״י))"
+
+          },
+
+          {
+
+            "label": "Motif & Date",
+
+            "value": "Seven-leaved olive sprig set above twin dates “1935” and “١٩٣٥”"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Examine the inscriptions around the olive sprig on this 1935 silver coin: English “PALESTINE”, Arabic “فلسطين”, and Hebrew “פלשתינה (א״י)”. Why did the ruling power stamp three scripts—including Hebrew initials meaning “Land of Israel”—onto one coin?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "League of Nations judges minted neutral coins for foreign tourists",
+
+            "isMatch": false,
+
+            "note": "The League of Nations held no mint; Britain governed the Mandate from Jerusalem and issued the Palestine pound as everyday legal currency."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "British rule balanced clashing promises to Arabs and Zionists",
+
+            "isMatch": true,
+
+            "note": "Spot on — Britain’s Mandate incorporated the 1917 Balfour Declaration alongside administration of an Arab majority, so officials paired Arabic “Filastin” with Hebrew initials “(א״י)” for Eretz Yisrael."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Municipal councils in Jerusalem stamped local coins for trade fairs",
+
+            "isMatch": false,
+
+            "note": "Look at the official English, Arabic, and Hebrew lettering—this was national Mandate legal tender circulating from Haifa to Gaza, not a local fair token."
+
+          }
+
+        ],
+
+        "placard": "Struck in 1935 for the Palestine Currency Board, this silver 100-mil coin carried three official languages across every market stall under the British Mandate. While the English and Arabic inscriptions named the territory Palestine, the bracketed Hebrew initials “(א״י)” stood for Eretz Yisrael (“Land of Israel”)—stamping Britain’s competing wartime pledges to Arab leaders and the Zionist movement onto ordinary pocket change on the eve of the 1936–39 Arab Revolt.",
+
+        "revealHeading": "What Imperial Treaties Miss",
+
+        "revealsWhatChroniclesMiss": "McMahon’s letters and Balfour’s 1917 declaration stayed locked in diplomatic files, whereas a trilingual silver coin put London’s unresolved dual mandate into every shopper’s palm.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A silver coin confirms Britain’s official trilingual compromise—not why rising Jewish immigration, land sales, and the 1936–39 Arab Revolt drove London toward the 1939 White Paper.",
+
+        "whyItMatters": "Makes the central dilemma of British Mandate Palestine physically visible before the post-1945 crisis erupted."
+
       },
+
       {
-        id: 'cme_04',
-        tier: 4,
-        name: 'UN Security Council Resolution 242 (Bilingual Record)',
-        date: '22 November 1967',
-        image: 'images/un_resolution_242_document_1967.jpg',
-        archive: 'United Nations Dag Hammarskjöld Library, New York',
-        placard:
-          'Printed in side-by-side English and French columns after the Six-Day War, Resolution 242 established the “land for peace” principle—linking Israeli withdrawal with secure, recognised boundaries and a just refugee settlement. Its deliberate wording gap between English (“from territories occupied”) and French (“des territoires occupés”) sparked decades of diplomatic dispute.',
-        whyItMatters:
-          'Remains the key international legal blueprint cited across Camp David, Oslo, and post-1967 Middle East diplomacy.',
+
+        "id": "cme_02",
+
+        "tier": 2,
+
+        "lessonIndex": 2,
+
+        "name": "Anglo-Palestine Bank 500 Mils Provisional Banknote",
+
+        "date": "August 1948",
+
+        "lessonLink": "KT1 · Creation of Israel & The 1948–49 War",
+
+        "accreditationCue": "Complete KT1 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/cme_new/museum/cme_museum_02_anglo_palestine_500_mils_1948.jpg",
+
+        "archive": "Anglo-Palestine Bank Issue / Wikimedia Commons (Public Domain)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Condition",
+
+            "value": "Creased, heavily circulated paper banknote stamped with red serial “B047762”"
+
+          },
+
+          {
+
+            "label": "Scripts",
+
+            "value": "Visible face bears Hebrew and English text only—no Arabic on this side"
+
+          },
+
+          {
+
+            "label": "Issuer Line",
+
+            "value": "English lines read “THE ANGLO-PALESTINE BANK LIMITED”, “FIVE HUNDRED MILS”, and “TEL-AVIV”"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Printed in dark slate-blue ink with red serial numbers, this worn August 1948 Tel Aviv banknote bears “THE ANGLO-PALESTINE BANK LIMITED” and “FIVE HUNDRED MILS”—nowhere does it say “State of Israel”. Why?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "British Mandate offices printed emergency notes inside Tel Aviv",
+
+            "isMatch": false,
+
+            "note": "British Mandate offices shut down on 14 May 1948, and Mandate currency always carried the British Palestine Currency Board name—never “The Anglo-Palestine Bank Limited, Tel-Aviv”."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Jordanian banks supplied Tel Aviv with reserve currency in 1948",
+
+            "isMatch": false,
+
+            "note": "Jordan’s Arab Legion was fighting Israeli forces around Jerusalem in 1948; this note came from the Zionist-linked Anglo-Palestine Bank in Tel Aviv."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Israel rushed out interim banknotes before naming its new currency",
+
+            "isMatch": true,
+
+            "note": "Spot on — printed secretly before independence while leaders had not yet chosen the name “Israel” or the Israeli pound, these notes entered circulation on 18 August 1948 during the war."
+
+          }
+
+        ],
+
+        "placard": "Folded through countless pockets in wartime Tel Aviv, this 500-mil note was issued on 18 August 1948 by the Anglo-Palestine Bank—a financial arm of the World Zionist Organisation. Ordered in New York before Ben-Gurion proclaimed independence on 14 May 1948, the provisional note kept Mandate “mil” units and the old bank name (with Arabic on the reverse) rather than “State of Israel”, holding the newborn state’s economy together amid the 1948–49 Arab–Israeli War.",
+
+        "revealHeading": "What Battle Maps Miss",
+
+        "revealsWhatChroniclesMiss": "War maps track shifting front lines and armistices, whereas a hastily named provisional banknote reveals the day-to-day scramble to build state institutions under siege.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A Tel Aviv banknote documents Israeli emergency finance—not the displacement of over 700,000 Palestinians during al-Nakba or the separate Jordanian and Egyptian currencies used in the West Bank and Gaza.",
+
+        "whyItMatters": "Demonstrates how sovereign statehood in 1948–49 depended on rapid economic improvisation as well as armed survival."
+
       },
+
       {
-        id: 'cme_05',
-        tier: 5,
-        name: 'Egypt–Israel Peace Treaty Sinai Withdrawal Map',
-        date: 'March 1979',
-        image: 'images/cme_sinai_withdrawal_zones_cia_1979.jpg',
-        archive: 'U.S. National Archives (NARA) / Perry-Castañeda Library',
-        placard:
-          'Issued in March 1979 as Map 1 of the Egypt–Israel Peace Treaty following the Camp David Accords, this official boundary chart divides the Sinai Peninsula into phased security and limited-force Zones A, B, C, and D with designated UN peacekeeping strips along the Gulf of Aqaba and international border.',
-        whyItMatters:
-          'Documents the first historic peace treaty between Israel and an Arab state, trading full return of Sinai for diplomatic recognition.',
+
+        "id": "cme_03",
+
+        "tier": 3,
+
+        "lessonIndex": 5,
+
+        "name": "United Nations Emergency Force (UNEF) Peacekeeping Badge",
+
+        "date": "1956–1967",
+
+        "lessonLink": "KT2 · The Six-Day War (May–June 1967)",
+
+        "accreditationCue": "Complete KT2 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/cme_new/museum/cme_museum_03_unef_peacekeeping_badge_1956.jpg",
+
+        "archive": "Musée de la Défense aérienne, Bagotville (CC BY-SA 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Material",
+
+            "value": "Circular brass-and-enamel pin mounted upright on frosted museum acrylic"
+
+          },
+
+          {
+
+            "label": "Lettering",
+
+            "value": "Textured outer brass ring incised with the words “UN EMERGENCY FORCE”"
+
+          },
+
+          {
+
+            "label": "Centre Seal",
+
+            "value": "Light-blue enamel disc showing a white globe framed by gold olive branches and “UNITED NATIONS”"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Worn by soldiers patrolling Gaza and the Sinai desert from late 1956, this brass-and-enamel badge reads “UN EMERGENCY FORCE”. How did this peacekeeping force trigger a crisis in May 1967?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Nasser ordered UN peacekeepers out, removing the Sinai war buffer",
+
+            "isMatch": true,
+
+            "note": "Spot on — formed after the 1956 Suez Crisis, UNEF kept Egyptian and Israeli forces apart until Nasser demanded its withdrawal in May 1967 and closed the Straits of Tiran."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "UN troops joined Israeli tank columns attacking Egypt across Sinai",
+
+            "isMatch": false,
+
+            "note": "UNEF was an impartial international peacekeeping force from neutral states such as Canada, India, and Norway—never an invading army."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Soviet peacekeepers replaced blue helmets along the Suez Canal",
+
+            "isMatch": false,
+
+            "note": "Moscow did not deploy troops to replace UNEF; instead, false Soviet warnings on 13 May 1967 pushed Nasser to mobilise Sinai himself."
+
+          }
+
+        ],
+
+        "placard": "Created during the November 1956 Suez Crisis, the United Nations Emergency Force (UNEF) served as the world’s first armed UN peacekeeping buffer along the Gaza Strip, the Sinai border, and Sharm el-Sheikh. For over a decade this brass-and-enamel badge symbolised fragile calm—until false Soviet intelligence in May 1967 prompted President Nasser to expel UNEF, close the Straits of Tiran, and set the stage for the Six-Day War.",
+
+        "revealHeading": "What Air-Strike Accounts Miss",
+
+        "revealsWhatChroniclesMiss": "Accounts of Operation Focus begin with jets taking off on 5 June 1967, whereas this peacekeeping badge highlights the ten-year international buffer whose collapse removed the brakes on war.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A UNEF insignia shows the international presence on Egyptian soil—not why Nasser feared losing Arab leadership or how Israel’s National Unity Cabinet weighed pre-emptive attack.",
+
+        "whyItMatters": "Connects the end of the 1956 Suez Crisis directly to the fatal escalation of May–June 1967."
+
       },
+
       {
-        id: 'cme_06',
-        tier: 6,
-        name: 'Oslo Accords White House Lawn Signing Ceremony',
-        date: '13 September 1993',
-        image: 'images/cme_oslo_handshake_1993.jpg',
-        archive: 'William J. Clinton Presidential Library, Little Rock',
-        placard:
-          'Captured on the South Lawn of the White House after months of secret Norwegian-brokered talks, this official photograph shows Israeli Prime Minister Yitzhak Rabin and PLO Chairman Yasser Arafat shaking hands alongside US President Bill Clinton upon signing the Declaration of Principles (Oslo I).',
-        whyItMatters:
-          'Marks the first mutual recognition between Israel and the PLO and the creation of the Palestinian Authority, while leaving final-status issues unresolved.',
+
+        "id": "cme_04",
+
+        "tier": 4,
+
+        "lessonIndex": 8,
+
+        "name": "U.S. Bureau of Engraving Emergency Gasoline Rationing Stamps",
+
+        "date": "31 January 1974",
+
+        "lessonLink": "KT2 · War of Attrition & Yom Kippur War (1969–73)",
+
+        "accreditationCue": "Complete KT2 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/cme_new/museum/cme_museum_04_us_gas_rationing_stamps_1974.jpg",
+
+        "archive": "U.S. Library of Congress (LC-DIG-ppmsca-03428, Public Domain)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Printing",
+
+            "value": "Uncut sheets of small engraved coupons inspected under a magnifying glass"
+
+          },
+
+          {
+
+            "label": "Wording",
+
+            "value": "Every stamp bears George Washington beside “UNITED STATES ONE UNIT GASOLINE”"
+
+          },
+
+          {
+
+            "label": "Blanks",
+
+            "value": "Blank lines marked “SIGNED” and “TAG NO.” appear below “GASOLINE” on every stamp"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Inspect this 1974 magnifying-glass photograph from the U.S. Bureau of Engraving and Printing. Why were American workers printing millions of emergency “ONE UNIT GASOLINE” coupons straight after an October 1973 Middle East war?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "US refineries halted petrol sales to fund Israeli fighter-jet airlifts",
+
+            "isMatch": false,
+
+            "note": "Washington supplied military airlifts from Pentagon reserves; fuel shortages on US highways came from Arab oil producers cutting exports to Western backers."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "OAPEC oil embargoes in the 1973 war squeezed Western fuel supplies",
+
+            "isMatch": true,
+
+            "note": "Spot on — on 17 October 1973 Arab oil ministers inside OAPEC cut oil output and embargoed countries backing Israel, quadrupling prices and sparking severe petrol queues."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Soviet naval blockades cut off Atlantic oil shipments in early 1974",
+
+            "isMatch": false,
+
+            "note": "No Soviet naval blockade took place; Arab OAPEC states used commercial oil exports directly as diplomatic leverage during the Yom Kippur War."
+
+          }
+
+        ],
+
+        "placard": "Photographed on 31 January 1974 at the U.S. Bureau of Engraving and Printing, these uncut sheets of “ONE UNIT GASOLINE” coupons were prepared for emergency motor rationing across the United States. After Egypt and Syria launched their surprise Yom Kippur offensive on 6 October 1973 and Washington airlifted emergency weapons to Israel, Arab OAPEC oil ministers cut production and imposed an oil embargo—quadrupling crude prices and turning Middle Eastern geopolitics into a daily crisis at Western petrol pumps.",
+
+        "revealHeading": "What Battlefield Charts Miss",
+
+        "revealsWhatChroniclesMiss": "Suez Canal crossing maps focus on tanks and SAM-6 missiles, whereas emergency petrol coupons prove how Arab oil diplomacy forced the United States into active post-war mediation.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "American petrol coupons illustrate the global economic shock on Israel’s chief ally—not the heavy frontline losses along the Bar-Lev Line and Golan Heights or Sadat’s wider political aims.",
+
+        "whyItMatters": "Demonstrates why the 1973 Yom Kippur War broke years of diplomatic deadlock and launched Kissinger’s shuttle diplomacy."
+
       },
-    ],
+
+      {
+
+        "id": "cme_05",
+
+        "tier": 5,
+
+        "lessonIndex": 9,
+
+        "name": "Multinational Force & Observers (MFO) Sinai Medal",
+
+        "date": "March 1982",
+
+        "lessonLink": "KT3 · Shuttle Diplomacy to Camp David (1974–81)",
+
+        "accreditationCue": "Complete KT3 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/cme_new/museum/cme_museum_05_mfo_sinai_medal_1982.jpg",
+
+        "archive": "Multinational Force & Observers Issue / Wikimedia Commons (Public Domain)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Ribbon",
+
+            "value": "Striped orange, white, black, and olive-green ribbon hanging from a pin-back bar"
+
+          },
+
+          {
+
+            "label": "Front",
+
+            "value": "Bronze medallion showing a dove and olive branches inside “MULTINATIONAL FORCE & OBSERVERS”"
+
+          },
+
+          {
+
+            "label": "Back",
+
+            "value": "Reverse face stamped in five raised lines reading “UNITED IN SERVICE FOR PEACE”"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Both faces of this 1982 bronze medal show a dove, olive branches, and “MULTINATIONAL FORCE & OBSERVERS”—with no United Nations emblem anywhere. Why was an independent non-UN force formed after Camp David to monitor peace between Egypt and Israel?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "A Soviet UN veto threat forced an independent Sinai monitor",
+
+            "isMatch": true,
+
+            "note": "Spot on — after the Arab League condemned Camp David and the USSR threatened to veto a UN Sinai mission, Egypt, Israel, and the USA signed a 1981 protocol creating the independent MFO."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Arab League ministers set up a joint Sinai patrol after 1979",
+
+            "isMatch": false,
+
+            "note": "No — the Arab League suspended and boycotted Egypt in 1979 over Sadat’s separate peace; Egypt, Israel, and the United States created the independent MFO instead."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "The UN renamed its existing Sinai peacekeeping force in 1982",
+
+            "isMatch": false,
+
+            "note": "Look closely—this medal bears no UN emblem because the UNEF II mandate lapsed in 1979 and Soviet veto threats blocked a new UN Sinai force."
+
+          }
+
+        ],
+
+        "placard": "Instituted on 24 March 1982 as Israel prepared to complete its final Sinai withdrawal under the 1979 Egypt–Israel Peace Treaty, this bronze medal was awarded to soldiers and civilians serving in the Multinational Force & Observers (MFO). When Arab League condemnation of Sadat’s separate peace and Soviet veto threats blocked a UN peacekeeping mission, Egypt, Israel, and the United States created an independent observer force—policing Sinai’s demilitarised Zones A–D while leaving Palestinian autonomy unresolved.",
+
+        "revealHeading": "What White House Lawn Photos Miss",
+
+        "revealsWhatChroniclesMiss": "US treaty photos freeze the March 1979 Washington handshake, whereas an independent MFO medal proves it took a brand-new non-UN peacekeeping system to hold Sinai’s peace after the UN was sidelined.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A Sinai observer medal documents the security machinery keeping Egypt–Israel peace intact—not the Arab League boycott, Sadat’s 1981 assassination, or stalled Palestinian self-rule in the West Bank and Gaza.",
+
+        "whyItMatters": "Captures both the durable security architecture born at Camp David and the fierce diplomatic isolation that surrounded it."
+
+      },
+
+      {
+
+        "id": "cme_06",
+
+        "tier": 6,
+
+        "lessonIndex": 11,
+
+        "isSynthesisExhibit": true,
+
+        "name": "Palestinian Embroidered “Intifada Thobe” Dress",
+
+        "date": "Late 1980s",
+
+        "lessonLink": "KT3 · Occupied Territories, First Intifada & 1988 UN Speech (1987–93)",
+
+        "accreditationCue": "Complete KT3 Quick Check (60%+) or Exam Practice",
+
+        "image": "images/cme_new/museum/cme_museum_06_palestinian_intifada_thobe_1980s.jpg",
+
+        "archive": "Palestinian Cultural Heritage Collection / Wikimedia Commons (CC BY-SA 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Garment",
+
+            "value": "Full-length grey dress decorated with cross-stitch panels on chest, cuffs, and skirt"
+
+          },
+
+          {
+
+            "label": "Colours",
+
+            "value": "Chest V-panel and skirt bands repeat black, white, green, and red flag triangles"
+
+          },
+
+          {
+
+            "label": "Motifs",
+
+            "value": "Central gold-domed shrine flanked by green outline maps and red “PALESTINE” stitching"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look closely at the bold black, white, green, and red triangles, gold dome, and green outline maps stitched onto this late-1980s dress. Why did women embroider political emblems directly onto traditional clothing during this crisis?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Oslo delegates wore matching ceremonial robes at the 1993 talks",
+
+            "isMatch": false,
+
+            "note": "Diplomatic teams at Oslo and Washington wore formal Western suits and keffiyehs; dresses like this emerged inside the Occupied Territories during the late-1980s uprising."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "UNRWA relief workshops sold embroidered export robes to foreign buyers",
+
+            "isMatch": false,
+
+            "note": "Notice the bold black, white, green, and red triangles and Dome of the Rock—women stitched these symbols for local cultural visibility rather than tourist craft sales."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Women stitched banned flag motifs onto dresses during the Intifada",
+
+            "isMatch": true,
+
+            "note": "Spot on — when Israeli military authorities banned public displays of the Palestinian flag during the First Intifada, women adapted traditional tatreez needlework to wear those emblems publicly."
+
+          }
+
+        ],
+
+        "placard": "Worn during the First Palestinian Intifada (1987–1993), this grey dress adapts centuries-old tatreez cross-stitch into a striking statement of civilian identity. After Israeli military orders banned flying the Palestinian flag or displaying nationalist symbols in the West Bank and Gaza, women embroidered black, white, green, and red triangles, maps, and the Dome of the Rock straight onto everyday garments—helping sustain grassroots solidarity that shifted international attention and pushed Israeli and PLO leaders toward dialogue.",
+
+        "revealHeading": "What Street Clash Footage Misses",
+
+        "revealsWhatChroniclesMiss": "News reports focus almost solely on stone-throwing protests and curfews, whereas a hand-stitched dress reveals the peaceful role of Palestinian women and cultural heritage inside the First Intifada.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "An embroidered thobe highlights civilian identity and non-violent defiance—not the violent street clashes, Israeli “Iron Fist” curfews and arrests, casualties on both sides, or the rivalry between the PLO and Hamas.",
+
+        "whyItMatters": "Shows how grassroots Palestinian mobilisation in 1987–93 transformed international diplomacy from Arafat’s 1988 UN speech to Oslo."
+
+      }
+
+    ]
+
   },
 
   water_and_sanitation: {
@@ -1449,7 +4404,7 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'was_06',
         tier: 6,
-        lessonIndex: 4,
+        lessonIndex: 5,
         isSynthesisExhibit: true,
         name: 'Pasteur–Chamberland Glazed Stoneware Water Filter (J. Defries & Sons, London)',
         date: 'c. 1884–1895',
@@ -2567,11 +5522,11 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'aus_03',
         tier: 3,
-        lessonIndex: 1,
+        lessonIndex: 2,
         name: '1813 New South Wales Silver “Holey Dollar”',
         date: '1813 (overstruck on 1796 Spanish dollar)',
         lessonLink: 'Enquiry 2–3 · The Growing Colony',
-        accreditationCue: 'Complete Enquiry 2 Quiz (60%+)',
+        accreditationCue: 'Complete Enquiry 3 Quiz (60%+)',
         image: 'images/australia/museum/aus_museum_holey_dollar_1813.jpg',
         archive: 'National Museum of Australia, Canberra (CC BY-SA 4.0)',
         mysteryClues: [
@@ -2712,7 +5667,7 @@ export const UNIT_RELIC_COLLECTIONS = {
         id: 'aus_06',
         tier: 6,
         isSynthesisExhibit: true,
-        lessonIndex: 4,
+        lessonIndex: null,
         name: '“The Australian Abo Call” Newspaper (Issue No. 1)',
         date: 'April 1938',
         lessonLink: 'Enquiry 5 · Day of Mourning & Civil Rights',
@@ -3028,7 +5983,7 @@ export const UNIT_RELIC_COLLECTIONS = {
         id: 'gw1_06',
         tier: 6,
         isSynthesisExhibit: true,
-        lessonIndex: 4,
+        lessonIndex: 5,
         name: '“Ordre de Mobilisation Générale” Public Street Placard',
         date: 'Sunday, 2 August 1914',
         lessonLink: 'Enquiry 5 · Railway Timetables & War',
@@ -3077,84 +6032,675 @@ export const UNIT_RELIC_COLLECTIONS = {
   },
 
   great_war_part2: {
-    unitId: 'great_war_part2',
-    title: 'The Great War: Western Front & Aftermath',
-    era: '1914–1919',
-    keyStage: 'KS3',
-    exhibits: [
-      {
-        id: 'gw2_01',
-        tier: 1,
-        name: 'Alfred Leete’s Lord Kitchener Recruitment Poster',
-        date: '1914',
-        image: 'images/great_war_part2/gw2_l1_b0_kitchener_wants_you_leete_1914.jpg',
-        archive: 'Imperial War Museums, London',
-        placard:
-          'Originally drawn for the cover of London Opinion magazine, Alfred Leete’s bold illustration of Secretary of State for War Field Marshal Lord Kitchener pointing directly at the viewer urged volunteers to “Join Your Country’s Army!”. Over two million British men enlisted voluntarily before conscription began in 1916.',
-        whyItMatters:
-          'Demonstrates the power of wartime visual propaganda and civic duty during the mass recruitment wave of 1914–15.',
+
+    "unitId": "great_war_part2",
+
+    "title": "The Unexpected Museum: Six Pocket Objects From Total War",
+
+    "subtitle": "Examine six everyday physical objects—never shown in your lesson spreads—to test whether 1914–1919 was shaped mainly by generals and diplomats or by ordinary people’s endurance.",
+
+    "era": "1914–1919",
+
+    "keyStage": "KS3",
+
+    "curatorDebate": {
+
+      "title": "Settle the Historian’s Debate: Who Shaped 1914–1919—High Command or Ordinary People?",
+
+      "prompt": "Using everyday physical objects across this unit rather than battle maps and treaties alone, pair one object for each claim below—then write your Curator’s Plaque.",
+
+      "writtenRecordsTerm": "official war dispatches and treaties",
+
+      "claimA": {
+
+        "label": "Claim A · State Power, Generals & Industrial War (1914–1919)",
+
+        "text": "Governments, army headquarters, and wartime ministries directed millions—turning whistles into infantry waves, factories into shell mills, and Versailles into an imposed peace."
+
       },
-      {
-        id: 'gw2_02',
-        tier: 2,
-        name: 'British War Office Standard Fire-Trench Diagram',
-        date: '1914',
-        image: 'images/great_war_part2/gw2_l2_s0_war_office_fire_trench_diagram_1914.jpg',
-        archive: 'British War Office Field Manual (Field Entrenchments, Fig. 29)',
-        placard:
-          'Printed in the War Office engineering handbook, this cross-section illustrates the textbook 6½-foot-deep fire trench with its sandbagged parapet, 4½-foot fire step, and slight rear drainage slope. In reality, Flanders clay, heavy rain, and relentless artillery fire swiftly reduced neat diagrams to waist-deep mud.',
-        whyItMatters:
-          'Contrasts military theory with the grim physical realities of stalemate and trench warfare on the Western Front.',
+
+      "claimB": {
+
+        "label": "Claim B · Soldiers, Workers & Communities (1914–1919)",
+
+        "text": "Volunteers, Dominion and colonial families, home-front workers, wounded veterans, and cash-starved towns endured—and questioned—every sacrifice in trenches, factories, and post-war streets."
+
       },
+
+      "synthesis": "Whitehall telegrams and Versailles’ 440 articles highlight statesmen drawing borders, yet six everyday artefacts reveal how deeply industrial war gripped private life: Princess Mary’s 1914 brass gift tin reached mud trenches when “over by Christmas” collapsed, a verdigris-stained officer’s whistle recalls 7:30 a.m. Somme waves facing machine guns, a Melbourne slouch-hat medallion honoured distant ANZAC losses, an “On War Service 1915” badge shielded vital workers from street shaming, a 1919 Rhineland note exposed Germany’s cash-starved peace, and a Silver War Badge defended discharged survivors in civilian coats."
+
+    },
+
+    "exhibits": [
+
       {
-        id: 'gw2_03',
-        tier: 3,
-        name: 'Riflemen of the 39th Garhwal Rifles in France',
-        date: '1915',
-        image: 'images/great_war_part2/gw2_gr2_garhwal_riflemen_france_1915.jpg',
-        archive: 'British Library, London (India Office Records)',
-        placard:
-          'Photographed kneeling beside a brick wall near the Estaires–La Bassée road in 1915, four soldiers of the 39th Garhwal Rifles wear broad-brimmed slouch hats and carry Lee-Enfield rifles. Over 1.3 million Indian soldiers and labourers served across Europe, East Africa, and the Middle East during the First World War.',
-        whyItMatters:
-          'Highlights the vital, global contribution of Indian, Caribbean, African, and Dominion troops often overlooked in older accounts.',
+
+        "id": "gw2_01",
+
+        "tier": 1,
+
+        "lessonIndex": 0,
+
+        "name": "Princess Mary’s 1914 Christmas Brass Gift Tin",
+
+        "date": "December 1914",
+
+        "lessonLink": "Enquiry 1 · 1914 & The Rush to the Colours",
+
+        "accreditationCue": "Complete Enquiry 1 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/great_war_part2/museum/gw2_museum_01_princess_mary_tin_1914.jpg",
+
+        "archive": "Auckland War Memorial Museum (CC BY 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Portrait",
+
+            "value": "Embossed brass box lid framing Princess Mary inside a laurel wreath and twin “M” monograms"
+
+          },
+
+          {
+
+            "label": "Allies",
+
+            "value": "Corner and side roundels stamped “BELGIUM”, “FRANCE”, “RUSSIA”, “JAPAN”, “SERVIA”, and “MONTE NEGRO”"
+
+          },
+
+          {
+
+            "label": "Inscriptions",
+
+            "value": "Top scroll reads “IMPERIUM BRITANNICUM”; lower banner reads “CHRISTMAS 1914” between warship bows"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Why did Britain’s royal family ship over 426,000 embossed brass gift boxes—stamped “BELGIUM” and “CHRISTMAS 1914”—to troops just four months after war began?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Soldiers bought fancy brass cases to store private wedding rings",
+
+            "isMatch": false,
+
+            "note": "Check the embossed date “CHRISTMAS 1914” and “IMPERIUM BRITANNICUM”—the Princess Mary Fund mailed these tins free to troops on active service."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Troops were still fighting at Christmas so gifts rallied morale",
+
+            "isMatch": true,
+
+            "note": "Spot on — 1914 volunteers thought war would end by Christmas; instead, over 426,000 British and Empire troops spent winter in the field, where gifts reminded them of Belgium and home."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Belgian silversmiths mailed empty tins as neutral peace trophies",
+
+            "isMatch": false,
+
+            "note": "These British-made brass boxes arrived filled with tobacco, sweets, or spices—celebrating the Allied coalition fighting after Belgium’s invasion."
+
+          }
+
+        ],
+
+        "placard": "Funded by a public appeal launched by seventeen-year-old Princess Mary in October 1914, this hinged brass box belonged to New Zealand engineer Corporal Sydney Webb. Over 426,000 tins reached British, Indian, and Dominion volunteers serving at Christmas 1914, stuffed with cigarettes, chocolates, or spices and stamped with the Allied nations—starting with Belgium in the top-left corner.",
+
+        "revealHeading": "What Recruitment Posters Miss",
+
+        "revealsWhatChroniclesMiss": "August 1914 posters promised a swift adventure “over by Christmas”, whereas a worn winter brass box reveals Britain’s volunteers already dug into mud by December.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A royal keepsake tin celebrates imperial solidarity—not the grim poverty, factory drudgery, or White Feather pressure that first drove many youths to enlist.",
+
+        "whyItMatters": "Marks the exact moment 1914’s cheerful rush to the colours hardened into a long, winter-bound world war."
+
       },
+
       {
-        id: 'gw2_04',
-        tier: 4,
-        name: 'Ministry of Food Child’s Ration Book (Weymouth)',
-        date: '28 October 1918',
-        image: 'images/gw_ration_book.jpg',
-        archive: 'Dorset History Centre / Historic Home Front Archive',
-        placard:
-          'Stamped in purple ink by the Weymouth Rural Food Office on 28 October 1918 and filled out in cursive ink for “Gwendoline M. E. Bourne, 4 Baytree Cottages, Wyke Regis”, this cardboard booklet restricted weekly purchases of meat, butter, margarine, sugar, and tea during Germany’s U-boat blockade.',
-        whyItMatters:
-          'Shows how Total War reached every British kitchen table through state controls under DORA and compulsory rationing.',
+
+        "id": "gw2_02",
+
+        "tier": 2,
+
+        "lessonIndex": 1,
+
+        "name": "Acme “Rose” Nickel-Plated Brass Trench Whistle",
+
+        "date": "1914–1918",
+
+        "lessonLink": "Enquiry 2 · Trench Warfare & The Somme",
+
+        "accreditationCue": "Complete Enquiry 2 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/great_war_part2/museum/gw2_museum_02_acme_trench_whistle.jpg",
+
+        "archive": "Auckland War Memorial Museum (CC BY 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Metalwork",
+
+            "value": "52 mm cylindrical whistle showing green verdigris corrosion and golden brass beneath worn plating"
+
+          },
+
+          {
+
+            "label": "Markings",
+
+            "value": "Embossed rose on the circular drum beside stamped design number “576579” and worn letters on the mouthpiece"
+
+          },
+
+          {
+
+            "label": "Fittings",
+
+            "value": "Heavy split ring on a cast rear loop, plus an open sound slot along the top of the drum"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Look at the verdigris and brass showing through this trench whistle. Why did frontline officers blow piercing pea-whistles instead of shouting orders on 1 July 1916?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Gas masks muffled bugles, so platoon sergeants played brass flutes",
+
+            "isMatch": false,
+
+            "note": "This tiny 52 mm “Acme” pea-whistle produced a single shrill blast to signal troops over the parapet—not musical bugle tunes."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Generals banned spoken commands to fool nearby enemy radio posts",
+
+            "isMatch": false,
+
+            "note": "Wireless radios barely worked in 1916 frontline trenches; shrill whistles carried above deafening shellfire when voices failed."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Artillery thunder drowned voices, so whistles signalled attacks",
+
+            "isMatch": true,
+
+            "note": "Spot on — after 1.5 million British shells pounded the Somme, deafening gunfire drowned out shouts, so whistles ordered waves over the top at 7:30 a.m."
+
+          }
+
+        ],
+
+        "placard": "Made in Birmingham by J. Hudson & Co. and stamped “THE ACME • REGD • ROSE” with design number “576579”, this nickel-plated brass pea-whistle belonged to Second Lieutenant Daniel Patrick Reardon of the New Zealand Field Artillery. Its green copper verdigris and worn plating recall damp frontline conditions where officers’ shrill whistles launched infantry out of chalk trenches—only to be drowned out once enemy Maxim guns opened fire.",
+
+        "revealHeading": "What Battle Maps Miss",
+
+        "revealsWhatChroniclesMiss": "Neat Somme arrows look coordinated on paper, yet a mud-pitted whistle shows how fragile frontline command became without portable radios or tank-infantry links.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A single trench whistle captures how attacks began in 1916—not how later creeping barrages, smoke screens, and platoon tactics finally broke stalemate in 1918.",
+
+        "whyItMatters": "Brings the terrifying 7:30 a.m. signal of 1 July 1916 straight into the palm of a student’s hand."
+
       },
+
       {
-        id: 'gw2_05',
-        tier: 5,
-        name: 'Next-of-Kin Bronze Memorial Plaque (“Dead Man’s Penny”)',
-        date: 'c. 1919',
-        image: 'images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg',
-        archive: 'First World War Remembrance Collection',
-        placard:
-          'Cast in solid bronze and inscribed around the rim “HE DIED FOR FREEDOM AND HONOVR”, over 1.3 million individual plaques like this—named here for Robert Blakeley—were posted to bereaved families across Britain and the Empire showing Britannia holding a laurel wreath above the British lion.',
-        whyItMatters:
-          'Reflects the staggering human cost of the Great War and how mass bereavement transformed public remembrance.',
+
+        "id": "gw2_03",
+
+        "tier": 3,
+
+        "lessonIndex": 2,
+
+        "name": "1918 “Honor to the A.I.F.” Anzac Day Medallion",
+
+        "date": "April 1918",
+
+        "lessonLink": "Enquiry 3 · Global Empire & Forgotten Fronts",
+
+        "accreditationCue": "Complete Enquiry 3 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/great_war_part2/museum/gw2_museum_03_anzac_aif_medal_1918.jpg",
+
+        "archive": "Auckland War Memorial Museum (CC BY 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Portrait",
+
+            "value": "Silvered 26 mm medal showing a soldier in a wide-brimmed slouch hat pinned with the Rising Sun badge"
+
+          },
+
+          {
+
+            "label": "Legend",
+
+            "value": "Bold rim lettering reads “HONOR TO THE A.I.F.” above tiny maker’s mark “S & S” at lower left"
+
+          },
+
+          {
+
+            "label": "Mounting",
+
+            "value": "26 mm tarnished silvered disc with a fixed top suspension ring for hanging on a ribbon or pin"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Read “HONOR TO THE A.I.F.” around the slouch-hat soldier. Why were medallions like this sold in Victoria in 1918—thousands of miles from Europe?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Gallipoli forged ANZAC pride and raised funds for wounded troops",
+
+            "isMatch": true,
+
+            "note": "Spot on — though Gallipoli ended in evacuation, 25 April (“Anzac Day”) bound Australian identity to sacrifice across Gallipoli, France, and Palestine."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "British tax collectors fined colonial citizens who skipped drills",
+
+            "isMatch": false,
+
+            "note": "Look at the inscription “HONOR TO THE A.I.F.”—Australians bought this charity medallion voluntarily to support wounded Red Cross soldiers."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Melbourne factories minted uniform buttons for French infantry",
+
+            "isMatch": false,
+
+            "note": "Note the suspension loop at the top and upturned Australian slouch hat—this was a commemorative pendant for Australian civilians, not French uniform kit."
+
+          }
+
+        ],
+
+        "placard": "Struck by Stokes & Sons of Melbourne in 1918 and sold through Victorian schools for the Australian Red Cross, this silvered pendant pairs the Australian Imperial Force’s upturned slouch hat and Rising Sun badge with the opposite side’s slogan “ANZAC DAY. 1918. GALLIPOLI – FRANCE – PALESTINE”. It shows how a bloody 1915 defeat turned into a fierce new Dominion national identity.",
+
+        "revealHeading": "What Whitehall Totals Miss",
+
+        "revealsWhatChroniclesMiss": "Whitehall counted four million imperial personnel in columns, yet a school fundraising pendant shows ordinary families ten thousand miles away grieving and paying for distant battles.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "An A.I.F. tribute medal spotlights white Dominion troops—leaving out over 1.3 million Indian volunteers, 15,600 Black Caribbean soldiers, one million African porters, and Ottoman defenders.",
+
+        "whyItMatters": "Reveals both the pride Gallipoli forged across Oceania and whose imperial sacrifices went unminted after 1918."
+
       },
+
       {
-        id: 'gw2_06',
-        tier: 6,
-        name: 'Official HMSO Printed Cover of the Treaty of Versailles',
-        date: '28 June 1919',
-        image: 'images/great_war_part2/gw2_l5_b2_treaty_of_versailles_english_cover_1919.jpg',
-        archive: 'The National Archives, Kew / HMSO',
-        placard:
-          'Published by His Majesty’s Stationery Office for 21 shillings, this bound volume set out the full 440 articles signed at Versailles on 28 June 1919—including German territorial losses, military limits, reparations, the League of Nations Covenant, and Article 231 war guilt.',
-        whyItMatters:
-          'Bridges the end of the First World War directly to the political and economic tensions of interwar Europe.',
+
+        "id": "gw2_04",
+
+        "tier": 4,
+
+        "lessonIndex": 3,
+
+        "name": "Ministry of Munitions “On War Service 1915” Brass Badge",
+
+        "date": "1915",
+
+        "lessonLink": "Enquiry 4 · Home Front & Women’s Total War",
+
+        "accreditationCue": "Complete Enquiry 4 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/great_war_part2/museum/gw2_museum_04_on_war_service_badge_1915.jpg",
+
+        "archive": "Europeana 1914–1918 Sheffield Archive (CC BY-SA 3.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Inscriptions",
+
+            "value": "Oval brass lapel badge topped by the Royal Crown reading “ON WAR SERVICE” above “1915”"
+
+          },
+
+          {
+
+            "label": "Emblem",
+
+            "value": "Central shield displays three stacked field cannons beneath three cannonballs (Board of Ordnance arms)"
+
+          },
+
+          {
+
+            "label": "Fastening",
+
+            "value": "Open-cut brass oval revealing a curved rear buttonhole clasp behind the central shield"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Notice the three cannons and “ON WAR SERVICE 1915” stamped on this brass lapel badge. Why did civilian steelworkers and munitions staff need official badges to walk British streets?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Union bosses fined night-shift machinists who forgot metal passes",
+
+            "isMatch": false,
+
+            "note": "Look at the Royal Crown at the top—this was a state Ministry of Munitions badge for public street wear, not a private factory timecard."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Essential factory workers needed proof against White Feather shame",
+
+            "isMatch": true,
+
+            "note": "Spot on — after the May 1915 Shell Crisis, skilled steelworkers and munitionettes stayed in Britain’s war plants, wearing brass badges to fend off accusations of shirking."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Parliament ordered every shopkeeper to wear army artillery crests",
+
+            "isMatch": false,
+
+            "note": "Shopkeepers did not wear Ordnance cannon shields; only certified workers in munitions, steelworks, and vital war industries qualified."
+
+          }
+
+        ],
+
+        "placard": "Issued during the 1915 Shell Crisis—first by the War Office and then under David Lloyd George’s new Ministry of Munitions—numbered brass “ON WAR SERVICE 1915” badges carried the Board of Ordnance’s three cannons. Saved by the family of Sheffield steelworker Alfred (who held reserved status before later enlisting with his mates), such badges shielded vital home-front specialists from White Feather insults while nearly a million women munitionettes joined the filling sheds.",
+
+        "revealHeading": "What DORA Laws Miss",
+
+        "revealsWhatChroniclesMiss": "Parliamentary Acts sound purely top-down, whereas a street lapel badge reveals intense neighbourly suspicion—forcing total-war factory workers to prove their loyalty in public.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A reserved steelworker’s 1915 badge cannot show the toxic TNT yellow skin suffered by women “Canary Girls” or the prison cells of 1916 Conscientious Objectors.",
+
+        "whyItMatters": "Links the 1915 Shell Crisis on the Western Front directly to daily social tension on British high streets."
+
       },
-    ],
+
+      {
+
+        "id": "gw2_05",
+
+        "tier": 5,
+
+        "lessonIndex": 4,
+
+        "name": "Kreis Wittlich 50-Pfennig “Notgeld” Emergency Note",
+
+        "date": "15 September 1919",
+
+        "lessonLink": "Enquiry 5 · Versailles & The Flawed Peace",
+
+        "accreditationCue": "Complete Enquiry 5 Quick Check (60%+) or Gap Fill",
+
+        "image": "images/great_war_part2/museum/gw2_museum_05_wittlich_notgeld_1919.jpg",
+
+        "archive": "Kreis Wittlich Municipal Notgeld Archive (Public Domain)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Issue Date",
+
+            "value": "Front dated “Wittlich, den 15. Sept. 1919.” in blackletter with red serial “C 003967” at top"
+
+          },
+
+          {
+
+            "label": "Authority",
+
+            "value": "Issued locally by “Der Kreisausschuß” (district council) of “KREIS WITTLICH” beside a crowned twin-key crest"
+
+          },
+
+          {
+
+            "label": "Back Scene",
+
+            "value": "Manderscheid castle ruins and grape borders above verse citing “die geldarme Zeit” (“this money-poor time”)"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Dated “15. Sept. 1919”, this Rhineland paper note points to a “money-poor time”. Why did German towns print their own local emergency cash three months after Versailles?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Blockade, war debt, and treaty strain starved towns of state cash",
+
+            "isMatch": true,
+
+            "note": "Spot on — years of British blockade, war debt, and Versailles’ loss of coal, territory, and reparations strained German coins, forcing towns to issue local “Notgeld” vouchers."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Allied tourists traded silver coins for Rhineland wine vouchers",
+
+            "isMatch": false,
+
+            "note": "Check the legal notice: Kreis Wittlich’s treasury promised to honour this 50-Pfennig voucher locally because official Reichsbank small change had vanished."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Weimar ministers banned Reichsbank coins across Rhineland railways",
+
+            "isMatch": false,
+
+            "note": "Weimar never banned its own money—Germans hoarded silver and copper coins amid economic collapse, leaving local councils no choice but to print paper substitutes."
+
+          }
+
+        ],
+
+        "placard": "Printed on 15 September 1919—barely eleven weeks after German delegates signed the Treaty of Versailles—this 50-Pfennig “Notgeld” (emergency money) circulated in Kreis Wittlich inside the Allied-occupied Rhineland. Even its engraved back verse pointed wryly to “this money-poor time”, echoing John Maynard Keynes’s warning that crippling Central Europe’s economy would destabilise the fragile Weimar Republic.",
+
+        "revealHeading": "What Versailles Clauses Miss",
+
+        "revealsWhatChroniclesMiss": "Printed treaty articles list billions in gold marks, whereas a 50-Pfennig town voucher exposes the everyday cash shortage and fragile trust hitting ordinary German shops in 1919.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "Local Rhineland emergency notes show post-war economic stress—not why nationalist politicians falsely blamed democrats with the “stab-in-the-back” myth or why America rejected the League.",
+
+        "whyItMatters": "Makes Keynes’s 1919 warning of a “Carthaginian peace” tangible inside an ordinary German pocket."
+
+      },
+
+      {
+
+        "id": "gw2_06",
+
+        "tier": 6,
+
+        "lessonIndex": null,
+
+        "isSynthesisExhibit": true,
+
+        "name": "1914–1918 Silver War Badge (“Services Rendered”)",
+
+        "date": "1916–1920",
+
+        "lessonLink": "Unit Synthesis · Human Cost & Aftermath",
+
+        "accreditationCue": "Settle the Curator’s Debate below or finish a unit retrieval round",
+
+        "image": "images/great_war_part2/museum/gw2_museum_06_silver_war_badge.jpg",
+
+        "archive": "Auckland War Memorial Museum (CC BY 4.0)",
+
+        "mysteryClues": [
+
+          {
+
+            "label": "Inscription",
+
+            "value": "Circular silver brooch reading “FOR KING AND EMPIRE” above “SERVICES RENDERED” around the rim"
+
+          },
+
+          {
+
+            "label": "Centre Motif",
+
+            "value": "Pierced royal cypher “GRI” (Georgius Rex Imperator) topped by the Imperial Crown"
+
+          },
+
+          {
+
+            "label": "Fastening",
+
+            "value": "30 mm pierced open-work frame showing a horizontal brooch pin bar across the rear"
+
+          }
+
+        ],
+
+        "mysteryPrompt": "Engraved “FOR KING AND EMPIRE” and “SERVICES RENDERED”, this silver pin was worn only on civilian jackets—never military tunics. Why does it tie together trenches, Empire, and Home Front?",
+
+        "hypotheses": [
+
+          {
+
+            "id": "a",
+
+            "text": "Munitions managers gave silver pins to obedient shift foremen",
+
+            "isMatch": false,
+
+            "note": "Munitions workers received brass “On War Service” badges—this War Office sterling silver badge (numbered “NZ7138” on its back) went strictly to discharged soldiers and nurses."
+
+          },
+
+          {
+
+            "id": "b",
+
+            "text": "Admiralty clerks sold souvenir brooches to fund new dreadnoughts",
+
+            "isMatch": false,
+
+            "note": "No civilian could buy a Silver War Badge; each numbered disc came with a signed Card of Authority proving honourable medical discharge."
+
+          },
+
+          {
+
+            "id": "c",
+
+            "text": "Wounded imperial troops proved honourable service out of uniform",
+
+            "isMatch": true,
+
+            "note": "Spot on — over 1.15 million Silver War Badges let maimed or shell-shocked British and Empire survivors walk home-front streets without being handed White Feathers."
+
+          }
+
+        ],
+
+        "placard": "Issued from September 1916 onwards—and stamped on the back “NZ7138” for a discharged New Zealand soldier—the sterling Silver War Badge was strictly banned from military tunics. Wounded, gassed, or shell-shocked survivors pinned it onto civilian lapels across Britain and the Empire to prove they had already bled in France, Gallipoli, or Flanders, warding off hostile stares and White Feathers after returning home.",
+
+        "revealHeading": "What Casualty Figures Miss",
+
+        "revealsWhatChroniclesMiss": "Textbook tables separate dead from wounded, whereas a civilian silver brooch proves how trench trauma, imperial reach, White Feather stigma, and broken post-war lives collided on city streets.",
+
+        "limitHeading": "What This Object Can’t Prove",
+
+        "evidenceLimit": "A silver imperial discharge pin honours recognised troops—not African carriers or Chinese labourers whose post-war war graves and pensions were widely denied after 1919.",
+
+        "whyItMatters": "Crowns the unit by showing how total war scarred survivors’ daily dignity long after 11 November 1918."
+
+      }
+
+    ]
+
   },
 
   interwar_ww2: {
@@ -4105,7 +7651,7 @@ export const UNIT_RELIC_COLLECTIONS = {
     keyStage: 'KS3 · Year 9',
     themeColor: '#1d4ed8',
     curatorDebate: {
-      heading: 'The Curator’s Challenge · What Forced Change From 1954 to 1968?',
+      title: 'The Curator’s Challenge · What Forced Change From 1954 to 1968?',
       prompt:
         'Using these six physical objects instead of laws and speeches alone, pair one object that supports each historical claim below—then write your own Curator’s Plaque.',
       writtenRecordsTerm: 'speeches and statutes',
@@ -4632,11 +8178,11 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'cw_05',
         tier: 5,
-        lessonIndex: 5,
+        lessonIndex: 6,
         name: 'Graffiti-Painted Berlin Wall Concrete Slabs',
         date: 'Pre-Nov 1989',
-        lessonLink: 'Enquiry 6 · Collapse of the Iron Curtain (1989)',
-        accreditationCue: 'Complete Enquiry 6 Quick Check (60%+) or Gap Fill',
+        lessonLink: 'Enquiry 7 · Collapse of the Iron Curtain & Cold War End (1989–91)',
+        accreditationCue: 'Complete Enquiry 7 Quick Check (60%+) or Gap Fill',
         image: 'images/cold_war/museum/museum_05_berlin_wall_segment.jpg',
         archive: 'NATO Archives & Headquarters Collection / U.S. DoD (Public Domain)',
         mysteryClues: [
@@ -4680,11 +8226,12 @@ export const UNIT_RELIC_COLLECTIONS = {
       {
         id: 'cw_06',
         tier: 6,
-        lessonIndex: 6,
+        lessonIndex: null,
+        isSynthesisExhibit: true,
         name: 'Apollo 11 Stainless Steel Lunar Plaque',
         date: 'July 1969',
         lessonLink: 'Enquiry 7 · Reassessing the “Cold” War (1945–91)',
-        accreditationCue: 'Complete Enquiry 7 Quick Check (60%+) or Gap Fill',
+        accreditationCue: 'Unit Finale Synthesis Mystery (Complete the Curator’s Debate)',
         image: 'images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg',
         archive: 'NASA History & Image Archive (Public Domain)',
         mysteryClues: [

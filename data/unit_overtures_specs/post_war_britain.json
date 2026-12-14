@@ -7,136 +7,291 @@
   "matchSourceIds": [
     "post_war_britain_unit_cover"
   ],
-  "title": "Rights, Protest & Post-War Britain — The Big Story (1900–Present)",
-  "eyebrow": "UNIT OVERTURE • 1900–PRESENT",
+  "title": "Rights, Protest & Post-War Britain — The Big Story (1897–1995)",
+  "eyebrow": "KS3 DEPTH STUDY • 1897–1995",
   "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
-  "credit": "Archival plates: LSE Women’s Library (1911), NHS Historic Archive (1948), The National Archives BT 26/1237/10 (1948 OGL v3.0), Bristol Vintage Bus Group (CC BY-SA 4.0), Modern Records Centre Warwick (CC BY 4.0)",
-  "coldOpenSec": 3.2,
-  "actSwellSec": 1.1,
-  "turnPauseSec": 0.35,
-  "finalLingerSec": 3.6,
+  "credit": "Archival plates & museum artefacts: The Women’s Library at LSE (1911; c. 1913), NHS Historic Archive (1948), Imperial War Museums D 24584 & D 11310 (Public Domain), HMT Empire Windrush (1948, Public Domain), UK Foreign Office (1945), Bristol Archives (1963), US National Archives DF-ST-85-13445, Royal Observer Corps Heritage Archive (CC BY 3.0), Geograph / A J Paxton (CC BY-SA 2.0), Kalexander2010 / Wikimedia Commons (CC BY-SA 2.0) & Social History Pin Collection (CC BY-SA 4.0)",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
   "openingTitle": {
-    "eyebrow": "KS3 HISTORY • 1900–PRESENT",
+    "eyebrow": "KS3 HISTORY • 1897–1995",
     "title": "Rights, Protest & Post-War Britain",
-    "subtitle": "How has British identity transformed since 1945?"
+    "subtitle": "Were modern British rights gifted by Parliament—or won from below?"
   },
   "closingTitle": {
-    "eyebrow": "RIGHTS, PROTEST & POST-WAR BRITAIN",
-    "title": "How has British identity transformed since 1945?",
-    "tagline": "Five Enquiries • You Decide"
+    "eyebrow": "RIGHTS, PROTEST & POST-WAR BRITAIN • 1897–1995",
+    "title": "How has British identity transformed since 1945—and who really drove Britain’s struggle for rights?",
+    "tagline": "Six Enquiries • Six Museum Mysteries • You Decide"
   },
-  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for 20th-century British social change and protest. Strictly NO vocals, NO singing, NO humming, NO choir, NO loud rock drums or brass. Warm felt piano arpeggios, expressive solo cello, and crisp muted acoustic guitar pulse at 74 BPM in G major shifting thoughtfully to E minor. Opens earnest and determined, warms with quiet post-war hope in the middle, adds insistent rhythmic momentum for civil rights campaigns, and settles on a warm unresolved chord. Intimate BBC historical documentary chamber score mixed gently for voiceover clarity.",
+  "scorePrompt": "Create a 105-second strictly instrumental warm resolute 20th-century British civic documentary three-act score for Rights, Protest, and Post-War Britain (1897–1995). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Instrumentation: expressive felt piano, warm pastoral-modern British chamber strings (violin, viola, solo cello), crisp rhythmic brushed-snare pulse in Act 2, and gentle restrained woodwind colour; earnest, humane, zero clichés. Three-act dynamic arc in G major moving thoughtfully through E minor: Act 1 (0:00–0:26) opens reflective and questioning at 72 BPM with expressive felt piano chords and lyrical pastoral-modern strings; Act 2 (0:26–1:12) enters with a crisp rhythmic brushed-snare pulse, driving low-string ostinato, and determined civic momentum accelerating gently to 92 BPM; Act 3 (1:12–1:45) drops percussion cleanly to hushed, hopeful humane strings and intimate solo cello before resolving on a warm, resonant open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
-    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-    "question": "Before we open Enquiry 1: Judging by these photographs and headlines, what drove Britain’s biggest changes since 1900—laws passed in Westminster, or ordinary citizens marching and protesting in the streets?",
-    "tip": "Partner A chooses one trailer scene showing government action or new national services; Partner B chooses one scene of street protest or boycott. Share your 60-second gut-instinct prediction.",
-    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Who truly built modern British rights between 1897 and 1995—Westminster governments passing landmark laws from above, or ordinary citizens marching, boycotting, and organising from below?",
+    "tip": "Pick one archival photograph or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all six enquiries and unlock the Unexpected Museum.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "museumCta": {
+      "unitId": "post_war_britain",
+      "label": "Preview the 6 Museum Objects"
+    },
     "enquiries": [
-      { "index": 0, "num": "1", "title": "Votes for Women & 1918" },
-      { "index": 1, "num": "2", "title": "1945: Welfare State & Free NHS" },
-      { "index": 2, "num": "3", "title": "Empire Windrush & Pioneers (1948–59)" },
-      { "index": 3, "num": "4", "title": "1963 Bristol Bus Boycott & Laws" },
-      { "index": 4, "num": "5", "title": "Nuclear Fear & CND Protest (1952–83)" }
+      {
+        "index": 0,
+        "num": "1",
+        "title": "Votes for Women: Suffragists, Suffragettes & 1918"
+      },
+      {
+        "index": 1,
+        "num": "2",
+        "title": "1945: Building the Welfare State & The NHS"
+      },
+      {
+        "index": 2,
+        "num": "3",
+        "title": "The Empire Windrush & Caribbean Pioneers (1948–1959)"
+      },
+      {
+        "index": 3,
+        "num": "4",
+        "title": "The 1963 Bristol Bus Boycott & Race Relations Laws"
+      },
+      {
+        "index": 4,
+        "num": "5",
+        "title": "Nuclear Fear, CND & Cold War Culture in Britain (1952–1983)"
+      },
+      {
+        "index": 5,
+        "num": "6",
+        "title": "Equal Pay, LGBTQ+, Unions & Disability (1967–1995)"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. London, 1911",
-      "eraBadge": "VOTES FOR WOMEN • 1911",
+      "label": "1. The Myth",
+      "eraBadge": "1897–1995",
+      "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
       "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 34,
-      "originY": 56,
-      "text": "London, June 1911. Beneath mounted police and towering white banners, tens of thousands of women marched through the streets demanding the vote."
+      "objectPosition": "85% 68%",
+      "startScale": 2.16,
+      "scale": 1.94,
+      "originX": 85,
+      "originY": 70,
+      "pauseAfterSec": 0.08,
+      "text": "Picture how modern British rights arrived. Polite petitions, neat rows, and MPs voting kindly in Westminster—right?",
+      "ttsText": "Picture how modern British rights arrived. Polite petitions, neat rows, and M.P.s voting kindly in Westminster—right?"
     },
     {
       "id": "b2",
-      "label": "2. Breaking the Door",
-      "eraBadge": "1918 REFORM",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "label": "2. London, June 1911",
+      "eraBadge": "VOTES FOR WOMEN • 1911–1918",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady broadcast volume, zero whispering",
       "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
-      "objectPosition": "50% 34%",
-      "scale": 1.28,
-      "originX": 60,
-      "originY": 28,
-      "text": "Six hundred and ninety imprisonments, hunger strikes, and wartime munitions factories followed—until Britain finally began opening Parliament’s doors in 1918."
+      "objectPosition": "52% 42%",
+      "scale": 1.03,
+      "originX": 52,
+      "originY": 42,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Look up at June 1911. Above those white dresses flies a silk tally of 690 prison sentences—before Parliament finally opened the vote in 1918.",
+      "ttsText": "Look up at June nineteen eleven. Above those white dresses flies a silk tally of six hundred and ninety prison sentences—before Parliament finally opened the vote in nineteen eighteen."
     },
     {
       "id": "b3",
-      "label": "3. The NHS, 1948",
-      "eraBadge": "WELFARE STATE • 1948",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "label": "3. The NHS, July 1948",
+      "eraBadge": "WELFARE STATE • 1945–1948",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator building quiet wonder at a natural pace and steady warm broadcast volume, zero whispering",
       "image": "/images/bevan_first_day_nhs_1948.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 34,
-      "originY": 54,
-      "text": "Thirty years later, two world wars changed what citizens expected from government. In July 1948, Health Minister Aneurin Bevan launched a free NHS."
+      "objectPosition": "45% 44%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 42,
+      "originY": 44,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "After two world wars, expectations changed for good. In July 1948, Health Minister Aneurin Bevan walked onto this ward to launch a free NHS.",
+      "ttsText": "After two world wars, expectations changed for good. In July nineteen forty-eight, Health Minister Aneurin Bevan walked onto this ward to launch a free N H S."
     },
     {
       "id": "b4",
-      "label": "4. Windrush, 1948",
-      "eraBadge": "EMPIRE WINDRUSH • 1948",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/post_war_britain/windrush_passenger_manifest_1948.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.03,
-      "scale": 1.24,
-      "originX": 56,
-      "originY": 28,
-      "text": "Look at this stamped passenger list from June 1948. Caribbean nurses, builders, and engineers arrived on Empire Windrush—rebuilding Britain while facing bitter hostility."
+      "label": "4. Museum Mystery #2",
+      "eraBadge": "MUSEUM MYSTERY #2",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/post_war_britain/museum/pwb_museum_02_ration_clothing_books_1942.jpg",
+      "compareImages": [
+        {
+          "image": "/images/upgraded/ks3-modern/pwb_l2_banner_ve_day_whitehall_1945.jpg",
+          "label": "VE Day • May 1945",
+          "objectPosition": "48% 44%"
+        },
+        {
+          "image": "/images/post_war_britain/museum/pwb_museum_02_ration_clothing_books_1942.jpg",
+          "label": "Museum Mystery #2",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Wait—don’t only watch VE Day crowds. Inside your unit museum sits a 1942 ration book from Ealing. How did coupon queues prepare Britain for 1945?",
+      "ttsText": "Wait—don’t only watch V E Day crowds. Inside your unit museum sits a nineteen forty-two ration book from Ealing. How did coupon queues prepare Britain for nineteen forty-five?"
     },
     {
       "id": "b5",
-      "label": "5. Bristol, 1963",
-      "eraBadge": "BUS BOYCOTT • 1963",
-      "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/upgraded/ks3-modern/pwb_l4_banner_bristol_omnibus_1960s.jpg",
-      "objectPosition": "50% 52%",
-      "startScale": 1.03,
-      "scale": 1.18,
-      "originX": 46,
-      "originY": 52,
-      "text": "In 1963, Bristol’s bus company barred Black and Asian crews. A four-month city boycott broke that colour bar and helped win Britain’s first Race Relations Act."
+      "label": "5. Empire Windrush, 1948",
+      "eraBadge": "EMPIRE WINDRUSH • 1948",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator with rising rhythmic momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/migrants_britain/l13_b4_empire_windrush_arrival_june_1948.jpg",
+      "objectPosition": "52% 54%",
+      "startScale": 1.06,
+      "scale": 1.24,
+      "originX": 56,
+      "originY": 56,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.08,
+      "text": "Bombed cities urgently needed rail workers, builders, and nurses. In June 1948, Empire Windrush docked at Tilbury carrying Caribbean citizens to rebuild Britain.",
+      "ttsText": "Bombed cities urgently needed rail workers, builders, and nurses. In June nineteen forty-eight, Empire Windrush docked at Tilbury carrying Caribbean citizens to rebuild Britain."
     },
     {
       "id": "b6",
-      "label": "6. CND & Cold War",
-      "eraBadge": "NUCLEAR PROTEST • 1952–83",
-      "voiceKey": "male_historian",
-      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/post_war_britain/aldermaston_cnd_demo.jpg",
-      "objectPosition": "50% 56%",
-      "startScale": 1.03,
-      "scale": 1.2,
-      "originX": 58,
-      "originY": 54,
-      "text": "Meanwhile, nuclear bombers shadowed Cold War Britain. From Aldermaston’s country lanes to Greenham Common, ordinary families marched under peace doves against nuclear weapons."
+      "label": "6. Museum Mystery #3",
+      "eraBadge": "MUSEUM MYSTERY #3",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
+      "image": "/images/post_war_britain/museum/pwb_museum_03_british_passport_1945.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
+      "originX": 50,
+      "originY": 50,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Carry this 1945 gold-stamped British passport off the ship—why did everyday doors on British streets still slam shut?",
+      "ttsText": "Carry this nineteen forty-five gold-stamped British passport off the ship—why did everyday doors on British streets still slam shut?"
     },
     {
       "id": "b7",
-      "label": "7. The Big Question",
-      "eraBadge": "1900–PRESENT",
+      "label": "7. Bristol, 1963",
+      "eraBadge": "BUS BOYCOTT • 1963",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, dramatic British documentary narrator raising the stakes with crisp pace and steady normal broadcast volume, zero whispering",
+      "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+      "objectPosition": "44% 44%",
+      "startScale": 1.0,
+      "scale": 1.08,
+      "originX": 38,
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "In 1963, turning away Black or Asian bus crews broke no law—until Bristol’s four-month boycott forced Britain’s first Race Relations Acts.",
+      "ttsText": "In nineteen sixty-three, turning away Black or Asian bus crews broke no law—until Bristol’s four-month boycott forced Britain’s first Race Relations Acts."
+    },
+    {
+      "id": "b8",
+      "label": "8. Museum Mystery #5",
+      "eraBadge": "NUCLEAR BRITAIN • 1952–1983",
+      "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
-      "image": "/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg",
-      "objectPosition": "50% 48%",
-      "startScale": 1.16,
-      "scale": 1.0,
+      "style": "focused, insistent British female curator contrasting Cold War bombers with secret bunker clues, brisk clarity, steady normal broadcast volume, zero whispering",
+      "image": "/images/post_war_britain/museum/pwb_museum_05_roc_ground_zero_indicator.jpg",
+      "compareImages": [
+        {
+          "image": "/images/upgraded/ks3-modern/pwb_l5_banner_raf_vulcan_nuclear_bomber.jpg",
+          "label": "RAF Nuclear Bomber",
+          "objectPosition": "50% 56%"
+        },
+        {
+          "image": "/images/post_war_britain/museum/pwb_museum_05_roc_ground_zero_indicator.jpg",
+          "label": "Museum Mystery #5",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "While nuclear bombers scrambled and CND marched from Aldermaston to Greenham, why did secret underground bunkers depend on curved gridded paper cards?",
+      "ttsText": "While nuclear bombers scrambled and C N D marched from Aldermaston to Greenham, why did secret underground bunkers depend on curved gridded paper cards?"
+    },
+    {
+      "id": "b9",
+      "label": "9. Museum Mystery #6",
+      "eraBadge": "EQUALITY & PROTEST • 1967–1995",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator widening the canvas across British equality campaigns, steady warm broadcast volume, zero whispering",
+      "image": "/images/post_war_britain/museum/pwb_museum_06_coal_not_dole_badge_1984.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
+          "label": "Strikers & Allies • 1976",
+          "objectPosition": "32% 42%"
+        },
+        {
+          "image": "/images/post_war_britain/museum/pwb_museum_06_coal_not_dole_badge_1984.jpg",
+          "label": "Museum Mystery #6",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "From Dagenham car plants and Grunwick’s picket line to Pride and 1995 disability protests—why does a 1984 miners’ badge sit beside equality laws?",
+      "ttsText": "From Dagenham car plants and Grunwick’s picket line to Pride and nineteen ninety-five disability protests—why does a nineteen eighty-four miners’ badge sit beside equality laws?"
+    },
+    {
+      "id": "b10",
+      "label": "10. The Six Objects",
+      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "speaker": "Curator Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, measured, intensely focused British female curator slowing down into a mystery over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/post_war_britain/museum/pwb_museum_01_wspu_rosette_1913.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 50%",
+      "startScale": 0.94,
+      "scale": 1.03,
       "originX": 50,
       "originY": 50,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Six real objects sit waiting inside your unit museum—from a pleated suffrage rosette to a 1960 bus ticket. None agree with the simple story.",
+      "ttsText": "Six real objects sit waiting inside your unit museum—from a pleated suffrage rosette to a nineteen sixty bus ticket. None agree with the simple story."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1897–1995 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/post_war_britain/pwb_l3_b4_notting_hill_carnival_parade.jpg",
+      "objectPosition": "62% 40%",
+      "startScale": 1.48,
+      "scale": 1.0,
+      "originX": 70,
+      "originY": 43,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "Did modern Britain change through bold laws from Westminster—or ordinary people refusing to stay silent? Across five enquiries, follow the fight for rights."
+      "text": "So how has British identity transformed since 1945—were rights gifted by Parliament or forced from below? Six enquiries, six objects—you decide.",
+      "ttsText": "So how has British identity transformed since nineteen forty-five—were rights gifted by Parliament or forced from below? Six enquiries, six objects—you decide."
     }
   ]
 }

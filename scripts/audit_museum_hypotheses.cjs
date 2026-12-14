@@ -12,6 +12,7 @@
  *     - Overall: strictly longest in `<= 38%`, strictly shortest in `>= 20%`, mean delta `<= 6` chars
  */
 
+const fs = require('fs');
 const path = require('path');
 const { pathToFileURL } = require('url');
 
@@ -117,6 +118,59 @@ async function main() {
         errors.push(
           `[${unitId}] Correct option is strictly longest in ${unitLongest}/6 exhibits (max allowed: 3/6)`
         );
+      }
+
+      // Structural Museum v2 wiring gates
+      const deb = col.curatorDebate;
+      if (
+        !deb ||
+        !String(deb.title || '').trim() ||
+        !String(deb.prompt || '').trim() ||
+        !String(deb.claimA?.text || '').trim() ||
+        !String(deb.claimB?.text || '').trim() ||
+        !String(deb.synthesis || '').trim()
+      ) {
+        errors.push(`[${unitId}] Missing or incomplete curatorDebate (requires title, prompt, claimA.text, claimB.text, synthesis)`);
+      }
+
+      const synthCount = (col.exhibits || []).filter((ex) => ex.isSynthesisExhibit === true).length;
+      if (synthCount !== 1) {
+        errors.push(`[${unitId}] Expected exactly 1 exhibit with isSynthesisExhibit: true, found ${synthCount}`);
+      }
+
+      const unitDataPath = path.join(ROOT, 'data', `${unitId}.json`);
+      let lessonCount = null;
+      let unitDataRaw = null;
+      if (fs.existsSync(unitDataPath)) {
+        unitDataRaw = fs.readFileSync(unitDataPath, 'utf8');
+        try {
+          const parsed = JSON.parse(unitDataRaw);
+          if (Array.isArray(parsed.lessons)) lessonCount = parsed.lessons.length;
+        } catch (err) {
+          errors.push(`[${unitId}] Failed to parse data/${unitId}.json: ${err.message}`);
+        }
+      }
+
+      const seenLessonIndices = new Map();
+      for (const ex of col.exhibits || []) {
+        if (typeof ex.lessonIndex === 'number') {
+          if (seenLessonIndices.has(ex.lessonIndex)) {
+            errors.push(
+              `[${unitId}] Duplicate lessonIndex=${ex.lessonIndex} across ${seenLessonIndices.get(ex.lessonIndex)} and ${ex.id}`
+            );
+          } else {
+            seenLessonIndices.set(ex.lessonIndex, ex.id);
+          }
+          if (lessonCount !== null && (ex.lessonIndex < 0 || ex.lessonIndex >= lessonCount)) {
+            errors.push(`[${unitId}/${ex.id}] lessonIndex=${ex.lessonIndex} out of bounds (lessons: ${lessonCount})`);
+          }
+        }
+        if (unitDataRaw && ex.image) {
+          const normImg = String(ex.image).replace(/^\/+/, '');
+          if (unitDataRaw.includes(normImg)) {
+            errors.push(`[${unitId}/${ex.id}] Reuses lesson image in Museum (${normImg})`);
+          }
+        }
       }
     }
 

@@ -2,6 +2,346 @@
   "unitId": "edexcel_medicine",
   "version": 1,
   "tours": {
+    "edexcel_medicine_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:26)",
+      "matchSourceIds": [
+        "edexcel_medicine_unit_cover"
+      ],
+      "title": "Medicine in Britain & the Western Front — The Big Story (c1250–present)",
+      "eyebrow": "EDEXCEL GCSE PAPER 1 • c1250–PRESENT",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
+      "audio": "/audio/source_tours/edexcel_medicine_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/edexcel_medicine_unit_cover_score.mp3",
+      "credit": "Archival plates & museum artefacts: Wellcome Collection / Science Museum Group (Liston 1846, Vesalius, Hôtel-Dieu, Scutari Ward & museum artefacts, CC BY 4.0 / PD), Royal Library of Belgium (1349 Flagellants, PD), Alexander Turnbull Library (Bertrancourt 1918, PD), Imperial War Museums (IWM D 17816, Oxford Penicillin Lab 1944, PD), NCI / NIH (DNA Sequencing, PD) & The Metropolitan Museum of Art (CC0 artefact)",
+      "durationSec": 146.2,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 1 • c1250–PRESENT",
+        "title": "Medicine in Britain & the Western Front",
+        "subtitle": "From humours to DNA: What really drove medical progress?"
+      },
+      "closingTitle": {
+        "eyebrow": "MEDICINE IN BRITAIN • c1250–PRESENT",
+        "title": "What drove British medical progress most—science and new tools, or faith, war, and organised care?",
+        "tagline": "Five Key Topics • Six Museum Mysteries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: What drove British medical progress most—scientific method, sharper observation, and new clinical tools, or faith, trade networks, war, and organised systems of care?",
+        "tip": "Pick one archival scene or mystery object you just glimpsed—the Gothic brass vessel, the painted jar, the hollow wooden cylinder, or the red-bordered cards—and share your 60-second instinct. Hold your verdict across all five Key Topics until you unlock the Unexpected Museum.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+        "museumCta": {
+          "unitId": "edexcel_medicine",
+          "label": "Preview the 6 Museum Objects"
+        },
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Medieval England (c1250–c1500)"
+          },
+          {
+            "index": 5,
+            "num": "KT2",
+            "title": "Medical Renaissance (c1500–c1700)"
+          },
+          {
+            "index": 10,
+            "num": "KT3",
+            "title": "18th & 19th Century (c1700–c1900)"
+          },
+          {
+            "index": 15,
+            "num": "KT4",
+            "title": "Modern Britain (c1900–present)"
+          },
+          {
+            "index": 20,
+            "num": "HE",
+            "title": "Western Front (1914–18)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Myth",
+          "eraBadge": "c1250–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "58% 35%",
+          "startScale": 2.08,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 11.66,
+          "durSec": 11.66,
+          "isPullBack": false,
+          "scale": 1.76,
+          "originX": 58,
+          "originY": 35,
+          "subtitle": "Picture early surgery. Screaming patients pinned to timber tables while surgeons raced against shock—right?"
+        },
+        {
+          "id": "b2",
+          "label": "2. London, 1846",
+          "eraBadge": "LONDON • 1846",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "52% 38%",
+          "startSec": 11.74,
+          "speechStartSec": 11.74,
+          "speechEndSec": 23.01,
+          "durSec": 11.27,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 52,
+          "originY": 38,
+          "subtitle": "Look again at London, 1846. That patient sleeps painlessly on ether—yet invisible hospital germs still turned clean cuts lethal."
+        },
+        {
+          "id": "b3",
+          "label": "3. Seven Centuries",
+          "eraBadge": "MEDIEVAL TO MODERN • c1250–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/med_banner_kt1_1_supernatural_belief.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "50% 42%",
+          "startScale": 1.06,
+          "startSec": 23.01,
+          "speechStartSec": 23.15,
+          "speechEndSec": 35.25,
+          "durSec": 12.24,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Across seven centuries—from barefoot plague penance in 1348 to wartime trenches and modern genetics—one discovery rarely conquered sickness alone."
+        },
+        {
+          "id": "b4",
+          "label": "4. Museum Mystery #1",
+          "eraBadge": "MEDIEVAL • c1250–1500",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/edexcel_medicine/museum/museum_01_gothic_brass_mortar_1451.jpg",
+          "compareImages": [
+            {
+              "image": "/images/upgraded/gcse-med-eee/med_l1_4_hotel_dieu_paris_nuns.jpg",
+              "label": "Monastic Wards",
+              "objectPosition": "50% 38%"
+            },
+            {
+              "image": "/images/edexcel_medicine/museum/museum_01_gothic_brass_mortar_1451.jpg",
+              "label": "Museum Mystery #1",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 35.91,
+          "speechStartSec": 35.97,
+          "speechEndSec": 48.69,
+          "durSec": 12.78,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Monasteries promised care, not cure—yet inside your unit museum sits heavy cast brass carved with Gothic figures. Sacred church vessel, or everyday workshop tool?"
+        },
+        {
+          "id": "b5",
+          "label": "5. Breaking Galen",
+          "eraBadge": "RENAISSANCE • c1500–1700",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/gcse-med-eee/med_banner_kt2_3_vesalius_dissection.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "35% 44%",
+          "startScale": 1.06,
+          "startSec": 48.73,
+          "speechStartSec": 48.79,
+          "speechEndSec": 61.33,
+          "durSec": 12.6,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 35,
+          "originY": 44,
+          "subtitle": "Then Renaissance thinkers tested ancient books against real evidence. By 1543, Andreas Vesalius had cut open real bodies in Padua—proving Galen’s anatomy wrong."
+        },
+        {
+          "id": "b6",
+          "label": "6. Museum Mystery #2",
+          "eraBadge": "MUSEUM MYSTERY #2",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/edexcel_medicine/museum/museum_02_english_delftware_poppy_jar.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 61.35,
+          "speechStartSec": 61.41,
+          "speechEndSec": 75.05,
+          "durSec": 13.7,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "New anatomy scarcely changed everyday cures. Yet inside your museum sits a smooth-rimmed jar painted C:PAP:ERR—with no fitted lid. What did it protect?"
+        },
+        {
+          "id": "b7",
+          "label": "7. Victorian Care & Wood",
+          "eraBadge": "18th & 19th CENTURY • c1700–1900",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/edexcel_medicine/museum/museum_03_laennec_wooden_stethoscope.jpg",
+          "compareImages": [
+            {
+              "image": "/images/edexcel_medicine/kt3/med_kt3_l3_b1_scutari_ward_simpson.jpg",
+              "label": "Scutari Ward • 1856",
+              "objectPosition": "44% 44%"
+            },
+            {
+              "image": "/images/edexcel_medicine/museum/museum_03_laennec_wooden_stethoscope.jpg",
+              "label": "Museum Mystery #3",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "startSec": 75.11,
+          "speechStartSec": 75.17,
+          "speechEndSec": 84.85,
+          "durSec": 9.74,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Victorian reformers cleaned filthy wards as science proved germs caused disease—yet why did doctors carry a hollow cylinder of turned wood?"
+        },
+        {
+          "id": "b8",
+          "label": "8. The Western Front",
+          "eraBadge": "WESTERN FRONT • 1914–18",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/edexcel_medicine/museum/museum_04_ww1_army_book_wound_tags.jpg",
+          "compareImages": [
+            {
+              "image": "/images/edexcel_medicine/kt5/med_kt5_l54_banner_ccs_ambulance_bertrancourt_1918.jpg",
+              "label": "Western Front • 1918",
+              "objectPosition": "44% 52%"
+            },
+            {
+              "image": "/images/edexcel_medicine/museum/museum_04_ww1_army_book_wound_tags.jpg",
+              "label": "Museum Mystery #4",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 84.89,
+          "speechStartSec": 84.95,
+          "speechEndSec": 95.2,
+          "durSec": 10.31,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "On the muddy Western Front, motor ambulances and mobile X-rays raced death. Why did thick red borders on pocket cards decide survival?"
+        },
+        {
+          "id": "b9",
+          "label": "9. Penicillin & 1946",
+          "eraBadge": "MODERN BRITAIN • c1900–PRESENT",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/edexcel_medicine/museum/museum_05_british_standard_penicillin_phial.jpg",
+          "compareImages": [
+            {
+              "image": "/images/med_banner_kt4_4_penicillin_mass_prod.jpg",
+              "label": "Oxford Lab • 1944",
+              "objectPosition": "28% 45%"
+            },
+            {
+              "image": "/images/edexcel_medicine/museum/museum_05_british_standard_penicillin_phial.jpg",
+              "label": "Museum Mystery #5",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 95.28,
+          "speechStartSec": 95.34,
+          "speechEndSec": 107.45,
+          "durSec": 12.17,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Then twentieth-century labs scaled penicillin into a miracle drug. Yet why freeze thirty milligrams of white powder inside sealed glass in 1946?"
+        },
+        {
+          "id": "b10",
+          "label": "10. The Six Objects",
+          "eraBadge": "SIX UNLOCKABLE OBJECTS",
+          "speaker": "Curator Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/edexcel_medicine/museum/museum_06_nhs_coil_spring_spectacles.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 107.93,
+          "speechStartSec": 108.25,
+          "speechEndSec": 123.33,
+          "durSec": 15.4,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Six real objects sit waiting inside your unit museum—even plain pink spectacles with curved wire earhooks. None agree with a simple story."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "c1250–PRESENT • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/edexcel_medicine/kt4/med_kt4_1_banner_dna_sequencing_nci.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 34%",
+          "startScale": 1.65,
+          "startSec": 123.63,
+          "speechStartSec": 124.18,
+          "speechEndSec": 142.44,
+          "durSec": 18.81,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 74,
+          "originY": 52,
+          "subtitle": "From medieval humours to penicillin, wartime surgery, and DNA—what drove British medicine forward most: science, or faith, war, and public care? You decide."
+        }
+      ]
+    },
     "med_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

@@ -826,7 +826,7 @@ function renderCuratorDebateSectionHTML(col, museumState) {
       <div class="hh-museum-debate-head">
         <div>
           <span class="hh-museum-debate-eyebrow">Curator’s Finale &bull; Historical Interpretation</span>
-          <h4 id="hh-debate-heading-${escapeHtml(unitId)}" class="hh-museum-debate-title">${escapeHtml(deb.title)}</h4>
+          <h4 id="hh-debate-heading-${escapeHtml(unitId)}" class="hh-museum-debate-title">${escapeHtml(deb.title || deb.heading || '')}</h4>
           <p class="hh-museum-debate-prompt">${escapeHtml(deb.prompt)}</p>
         </div>
         <button type="button" class="hh-museum-action-pill secondary no-print" onclick="window.print();">

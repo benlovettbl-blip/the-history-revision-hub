@@ -115,6 +115,7 @@
     "audit:links": "node scripts/audit_app_links.cjs",
     "audit:museum-links": "node scripts/audit_museum_links.cjs",
     "audit:museum-hypotheses": "node scripts/audit_museum_hypotheses.cjs --strict",
+    "audit:trailers": "node scripts/audit_trailer_quality.cjs",
     "audit:seo": "node scripts/verify_cloudflare_and_seo.mjs",
     "generate:boosters": "node scripts/generate_overdue_revision_sheets.cjs",
     "prepare": "husky",
