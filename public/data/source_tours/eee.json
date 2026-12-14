@@ -508,41 +508,41 @@
         "eee_l4_source_b"
       ],
       "matchImageSubstrings": [
-        "sir_francis_walsingham_npg.jpg"
+        "l01_banner_hampton_court.jpg"
       ],
-      "title": "Sir Francis Walsingham — Watching the Queen in Custody",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1585",
-      "image": "/images/eee/kt2/sir_francis_walsingham_npg.jpg",
+      "title": "Hampton Court Palace — The Casket Letters Inquiry (1568)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 1568",
+      "image": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
       "audio": "/audio/source_tours/eee_l4_src.mp3",
-      "credit": "National Portrait Gallery, London (NPG 1807) • Attributed to John de Critz the Elder, Portrait of Sir Francis Walsingham, c. 1585 (Public Domain)",
-      "durationSec": 34,
+      "credit": "Historic Royal Palaces • Hampton Court Palace, Venue of Elizabeth’s December 1568 Privy Council Inquiry (Wikimedia Commons, CC BY-SA)",
+      "durationSec": 38.7,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Dressed in Puritan Black",
+          "label": "1. The Tudor Gatehouse",
           "startSec": 0,
-          "scale": 2.05,
-          "originX": 49,
-          "originY": 27,
-          "subtitle": "Clad in plain Puritan black beneath a tight skullcap, Principal Secretary Sir Francis Walsingham watches with the sleepless focus of Elizabeth’s spymaster."
+          "scale": 2,
+          "originX": 25,
+          "originY": 48,
+          "subtitle": "Through these red-brick Tudor gateways at Hampton Court, Scottish commissioners and English Privy Councillors gathered in December 1568 to judge Mary, Queen of Scots."
         },
         {
           "id": "b2",
-          "label": "2. The Folded Intelligence Dispatch",
-          "startSec": 11.6,
-          "scale": 2.2,
-          "originX": 25,
-          "originY": 84,
-          "subtitle": "Drop to the bottom-left corner, where his right hand clasps a folded state paper representing dispatches gathered from agents across Europe."
+          "label": "2. Inside the Council Chambers",
+          "startSec": 12,
+          "scale": 2.1,
+          "originX": 72,
+          "originY": 45,
+          "subtitle": "Inside the palace chambers, Regent Moray laid the disputed Casket Letters before Elizabeth’s ministers, claiming they proved Mary plotted Lord Darnley’s murder."
         },
         {
           "id": "b3",
-          "label": "3. Waiting for Written Treason",
-          "startSec": 22.7,
-          "scale": 1.95,
-          "originX": 58,
-          "originY": 78,
-          "subtitle": "Because Elizabeth refused to execute an anointed monarch without undeniable proof, men like Walsingham kept Mary under strict manor-house surveillance."
+          "label": "3. An Unresolved Verdict",
+          "startSec": 23,
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 60,
+          "subtitle": "Rather than put a fellow queen on trial or let her walk free, Elizabeth closed the Hampton Court hearing in January 1569 with no verdict, keeping Mary prisoner in England."
         }
       ]
     },
@@ -916,41 +916,41 @@
         "eee_l7_source_a"
       ],
       "matchImageSubstrings": [
-        "sir_francis_drake_hondius_1583.jpg"
+        "drake_cadiz_1587.jpg"
       ],
-      "title": "Sir Francis Drake — Singeing the King of Spain’s Beard at Cadiz (1587)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1583",
-      "image": "/images/eee/kt2/sir_francis_drake_hondius_1583.jpg",
+      "title": "William Borough’s Chart — Drake’s Raid on Cadiz Harbour (1587)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • APRIL 1587",
+      "image": "/images/drake_cadiz_1587.jpg",
       "audio": "/audio/source_tours/eee_l7_src.mp3",
-      "credit": "National Portrait Gallery / Metropolitan Museum of Art • Jodocus Hondius, Copperplate Portrait of Sir Francis Drake Aged 43, c. 1583 (Public Domain)",
-      "durationSec": 30,
+      "credit": "The National Archives, Kew (SP 12/200) • William Borough, Manuscript Chart of Cadiz Bay, April 1587 (Public Domain)",
+      "durationSec": 34.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Globe and Harbour Window",
+          "label": "1. The Walled City of Cadiz",
           "startSec": 0,
-          "scale": 2.05,
-          "originX": 22,
-          "originY": 20,
-          "subtitle": "In the arched window beside Drake hangs a globe marked America and Asia above a fortified port like Spanish Cadiz."
+          "scale": 2.1,
+          "originX": 34,
+          "originY": 32,
+          "subtitle": "Look along the narrow peninsula marked Cadiz, where Spanish shore forts guarded an inner bay packed with warships and supply vessels bound for the Armada."
         },
         {
           "id": "b2",
-          "label": "2. The Dragon’s Crest",
-          "startSec": 8.6,
+          "label": "2. The English Fleet Column",
+          "startSec": 11.8,
           "scale": 2.15,
-          "originX": 82,
-          "originY": 22,
-          "subtitle": "On the right hangs his knight’s coat of arms topped by a ship upon the globe, feared across Spain as El Draque."
+          "originX": 76,
+          "originY": 44,
+          "subtitle": "Follow Vice-Admiral William Borough’s neat ship key on the right, tracking the Bonaventure and Lion as Drake’s squadron anchored right inside Spanish waters."
         },
         {
           "id": "b3",
-          "label": "3. Burning the Barrel Staves",
-          "startSec": 18.1,
+          "label": "3. Delaying the Invasion",
+          "startSec": 22.6,
           "scale": 2,
-          "originX": 18,
-          "originY": 76,
-          "subtitle": "Hand resting on his plumed steel helmet, in April 1587 Drake raided Cadiz, burning warships and seasoned barrel staves and delaying the Armada for a year."
+          "originX": 48,
+          "originY": 70,
+          "subtitle": "Sailing deep into the inner roadstead, Drake burned thirty warships and seasoned barrel staves, delaying Philip II’s Spanish Armada by one decisive year."
         }
       ]
     },

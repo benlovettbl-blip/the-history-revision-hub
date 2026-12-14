@@ -345,9 +345,9 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       'Part II: The Privy Council, Gender Dilemmas & The French Encirclement (1558–1560)',
     decisiveMechanism:
-      "Executive Institutionalisation &bull; Factional Patronage and Cecil's Bureaucratic Partnership",
+      'Privy Council Control &bull; Balancing Factions, Patronage, and Cecil’s Partnership',
     rectoAnchor:
-      'Elizabeth overcame the structural weakness of inherited bankruptcy and patriarchal prejudice by balancing rival court factions and binding the aristocracy through royal patronage.',
+      'Elizabeth overcame inherited debt and doubts over female rule by balancing rival court factions and binding nobles to her through royal patronage.',
     lessonIdx: 0, // lesson_1_1
   },
   {
@@ -362,9 +362,9 @@ const ENQUIRY_EDITORIAL = [
     versoSubtitle: 'Part I: Mary I’s Legacy, Act of Supremacy & The Title of Supreme Governor',
     rectoSubtitle: 'Part II: The Act of Uniformity, Injunctions & Church Visitation Courts (1559)',
     decisiveMechanism:
-      'The Via Media Compromise &bull; Deliberate Doctrinal Ambiguity and Monarchical Supremacy',
+      'The Middle Way Compromise &bull; Shared Prayer Book Wording and Royal Supremacy',
     rectoAnchor:
-      'By adopting the title Supreme Governor and blending Protestant liturgy with traditional ceremonial vestments, Elizabeth established state control while averting violent religious civil strife.',
+      'By adopting the title Supreme Governor and blending Protestant liturgy with traditional clerical dress, Elizabeth secured state control while avoiding religious war.',
     lessonIdx: 1, // lesson_1_2
   },
   {
@@ -381,7 +381,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       "Part II: Catholic Recusancy, Northern Magnates, Alba's Army & The Genoese Silver (1566–1569)",
     decisiveMechanism:
-      'Confessional Polarisation &bull; The Radicalisation of Conscience and Foreign Geopolitical Pressure',
+      'Pressure From Both Sides &bull; Puritan Vestments Clashes and Foreign Catholic Power',
     rectoAnchor:
       'The Elizabethan settlement was squeezed between uncompromising Calvinists demanding total reformation and traditionalists sustained by continental Catholic armies and Douai seminaries.',
     lessonIdx: 2, // lesson_1_3
@@ -400,7 +400,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       'Part II: Flight into Cumbria, The Casket Letters & Imprisonment at Bolton Castle (1568–1569)',
     decisiveMechanism:
-      'Dynastic Entrapment &bull; The Legitimate Catholic Alternative and Sovereign Impasse',
+      'Succession Trap &bull; Mary’s Catholic Bloodline and Indefinite English Captivity',
     rectoAnchor:
       'As Henry VII’s great-granddaughter and an anointed Catholic sovereign, Mary’s presence on English soil created an inescapable focal point for Catholic rebellion and foreign invasion.',
     lessonIdx: 3, // lesson_1_4
@@ -421,7 +421,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       "Part II: Walsingham's Spy Network, The Babington Cipher Trap & The Block at Fotheringhay (1583–1587)",
     decisiveMechanism:
-      'Pre-emptive Surveillance &bull; Cryptanalysis, Agent Provocateurs, and State Security Law',
+      'Spycraft and State Law &bull; Cipher Traps, Agent Provocateurs, and Treason Statutes',
     rectoAnchor:
       'Faced with papal excommunication and systematic assassination plots, Walsingham’s intelligence apparatus weaponised intercepted ciphers to force the execution of Mary Stuart.',
     lessonIdx: 4, // lesson_2_1
@@ -440,7 +440,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       "Part II: Drake's Global Circumnavigation, The Deptford Knighthood & The Joinville Alliance (1577–1585)",
     decisiveMechanism:
-      'Asymmetric Maritime Aggression &bull; State-Sanctioned Piracy and Dutch Strategic Buffer Defence',
+      'Sea Raiding and Proxy Conflict &bull; Royal Privateering and Defending Channel Ports',
     rectoAnchor:
       'By backing privateers who raided Spanish treasure routes and knighting Francis Drake in public defiance of Philip II, Elizabeth provoked open war to defend England’s geopolitical frontiers.',
     lessonIdx: 5, // lesson_2_2
@@ -459,7 +459,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       "Part II: Singeing the King's Beard at Cadiz, Barrel Scorching & The Armada Staging at Lisbon (1587–1588)",
     decisiveMechanism:
-      "Logistical Disruption &bull; Drake's Pre-emptive Strike and the Fragility of Oceanic Staging",
+      "Disrupting Invasion Supplies &bull; Drake's Pre-emptive Strike at Cadiz",
     rectoAnchor:
       'Although Leicester’s expedition in the Netherlands floundered, Drake’s daring 1587 raid on Cadiz destroyed critical shipping and barrel staves, buying England sixteen vital months to prepare.',
     lessonIdx: 6, // lesson_2_3
@@ -479,7 +479,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       'Part II: The Battle of Gravelines, The North Sea Gales, Irish Shipwrecks & Tilbury Triumph (1588)',
     decisiveMechanism:
-      'Naval Gunfire Revolution &bull; Race-Built Manoeuvrability, Fireship Disruption, and Atlantic Tempests',
+      'Fast Ships and Fireships &bull; Race-Built Galleons, Broadsides, and Atlantic Storms',
     rectoAnchor:
       "Hawkins' race-built galleons and fast-reloading culverins outmatched the cumbersome Spanish fleet, while hell-burners at Calais and lethal northern gales completed the Armada’s destruction.",
     lessonIdx: 7, // lesson_2_4
@@ -500,7 +500,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       'Part II: Blood Sports, Noble Tournaments, Groundlings & The Southwark Playhouses',
     decisiveMechanism:
-      'Cultural Democratisation &bull; The Growth of Vernacular Literacy and Commercial Mass Entertainment',
+      'Expanding Literacy and Stagecraft &bull; New Grammar Schools and Commercial Playhouses',
     rectoAnchor:
       'The rapid rise of grammar schools and open-air commercial playhouses like The Theatre and The Rose created a common cultural language uniting nobility and groundlings across social divides.',
     lessonIdx: 8, // lesson_3_1
@@ -519,9 +519,9 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       'Part II: The Deserving Poor, Counterfeit Cranks, The 1572 Vagabonds Act & The 1576 Workhouse System',
     decisiveMechanism:
-      'Institutional Paternalism &bull; Compulsory Parish Taxation and Statutory Differentiation of Poverty',
+      'Parish Poor Relief &bull; Compulsory Poor Rates and Separating the Deserving from the Idle',
     rectoAnchor:
-      'Driven by terrified perceptions of roaming vagabond armies, the Elizabethan state pioneered compulsory local taxation and distinguished between the impotent and idle poor.',
+      'Driven by fears of rising vagabondage, Elizabeth’s government created compulsory local poor taxes and divided the helpless poor from able-bodied beggars.',
     lessonIdx: 9, // lesson_3_2
   },
   {
@@ -538,9 +538,9 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       "Part II: Drake's Oceanic Voyage, Nova Albion, Pacific Plunder & Global Trade Rivalry (1577–1588)",
     decisiveMechanism:
-      'Cartographic Mastery &bull; Joint-Stock Investment, Long-Range Navigation, and Global Trade Penetration',
+      'Oceanic Voyages &bull; Joint-Stock Companies, New Charts, and Global Trade',
     rectoAnchor:
-      'Advances in magnetic instrumentation, race-built ship design, and chartered joint-stock ventures enabled English mariners to break Iberian trade monopolies across three oceans.',
+      'New navigation tools, race-built ship design, and chartered merchant companies enabled English captains to challenge Spanish and Portuguese trade monopolies.',
     lessonIdx: 10, // lesson_3_3
   },
   {
@@ -558,7 +558,7 @@ const ENQUIRY_EDITORIAL = [
     rectoSubtitle:
       'Part II: The 1585 Lane Colony, Food Crisis, The 1587 White Settlers & The Croatoan Mystery (1585–1590)',
     decisiveMechanism:
-      'Colonial Fragility &bull; Mismatched Colonist Skills, Severe Logistical Interruption, and Indigenous Alienation',
+      'Why Roanoke Failed &bull; Wrong Settler Skills, Lost Supplies, and Hostile Relations',
     rectoAnchor:
       'Unprepared aristocratic settlers, loss of seed stores during the Tiger shipwreck, hostile relations with the Secotan, and the 1588 Armada embargo doomed the first English settlement in America.',
     lessonIdx: 11, // lesson_3_4
@@ -1759,7 +1759,7 @@ function buildTextbookHtml(unitData) {
       border-left: 3.5px solid #0f172a;
       border-radius: 4px;
       padding: 8px 12px;
-      margin-top: 6px;
+      margin-top: auto;
     }
 
     .nexus-header {
@@ -2323,20 +2323,20 @@ function buildTextbookHtml(unitData) {
           apply(pSize, pLine, mb, blockMb);
         }
 
-        // Step 2: Scale UP if underflowing
+        // Step 2: Scale UP if underflowing (coarse font+leading, then fine leading/spacing)
         const targetBottom = nexus ? nexus.getBoundingClientRect().top - 6 : footerTop - 6;
         let upAttempts = 0;
-        const maxAllowedFs = isRecto ? 16.5 : 13.2;
+        const maxAllowedFs = isRecto ? 17.8 : 14.5;
 
-        while (!checkOverflow() && upAttempts < 120 && pSize < maxAllowedFs) {
+        while (!checkOverflow() && upAttempts < 220 && pSize < maxAllowedFs) {
           const currentBottom = getTextBottom();
           if (targetBottom - currentBottom <= 8) break;
 
           upAttempts++;
-          const testSize = pSize + 0.05;
-          const testLine = Math.min(1.72, pLine + 0.005);
-          const testMb = Math.min(13.0, mb + 0.12);
-          const testBlockMb = Math.min(13.0, blockMb + 0.10);
+          const testSize = pSize + 0.025;
+          const testLine = Math.min(1.78, pLine + 0.003);
+          const testMb = Math.min(15.0, mb + 0.08);
+          const testBlockMb = Math.min(15.0, blockMb + 0.06);
 
           apply(testSize, testLine, testMb, testBlockMb);
           if (checkOverflow()) {
@@ -2344,6 +2344,27 @@ function buildTextbookHtml(unitData) {
             break;
           } else {
             pSize = testSize;
+            pLine = testLine;
+            mb = testMb;
+            blockMb = testBlockMb;
+          }
+        }
+
+        // Step 3: Fine vertical-fill polish using line-height & paragraph gap only
+        let fineAttempts = 0;
+        while (!checkOverflow() && fineAttempts < 80) {
+          const currentBottom = getTextBottom();
+          if (targetBottom - currentBottom <= 10) break;
+          fineAttempts++;
+          const testLine = Math.min(1.88, pLine + 0.006);
+          const testMb = Math.min(18.0, mb + 0.2);
+          const testBlockMb = Math.min(18.0, blockMb + 0.2);
+          if (testLine === pLine && testMb === mb && testBlockMb === blockMb) break;
+          apply(pSize, testLine, testMb, testBlockMb);
+          if (checkOverflow()) {
+            apply(pSize, pLine, mb, blockMb);
+            break;
+          } else {
             pLine = testLine;
             mb = testMb;
             blockMb = testBlockMb;

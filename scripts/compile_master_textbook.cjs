@@ -77,12 +77,12 @@ function deriveLessonPeriod(rawTitle, wbStages, fallback = '') {
     const dates = wbStages
       .map((s) => String(s?.date || s?.dates || '').trim())
       .filter(Boolean);
-    if (dates.length === 1) return dates[0];
+    if (dates.length === 1) return /\d{4}/.test(dates[0]) ? dates[0] : fallback;
     if (dates.length > 1) {
       const firstYr = (dates[0].match(/\d{4}/) || [])[0];
       const lastYr = (dates[dates.length - 1].match(/\d{4}/g) || []).pop();
       if (firstYr && lastYr && firstYr !== lastYr) return `${firstYr}–${lastYr}`;
-      return dates[0];
+      return /\d{4}/.test(dates[0]) ? dates[0] : fallback;
     }
   }
   return fallback;
@@ -2211,7 +2211,7 @@ async function buildUnitHtml(cfg) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
   <style>${css}${
-    ['water_and_sanitation', 'australia'].includes(cfg.unitId)
+    ['water_and_sanitation', 'australia', 'eee'].includes(cfg.unitId)
       ? `
     .page-cover .cover-top-bar,
     .page-cover .cover-top-bar *,

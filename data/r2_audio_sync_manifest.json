@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T08:44:44.929Z",
+  "updatedAt": "2026-12-14T10:25:50.035Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -7081,11 +7081,11 @@
       "uploadedAt": "2026-12-12T22:30:39.497Z"
     },
     "audio/lessons/eee/lesson_1_1_b1.mp3": {
-      "sha256": "fd840253395c9bdc0374e5185d721806283ba7f6d85d73976b6e344ed8357709",
-      "md5": "9e74f507388216db33f40c0e6bff8261",
-      "bytes": 250508,
-      "mtimeMs": 1796233619271,
-      "uploadedAt": "2026-12-02T17:47:35.655Z"
+      "sha256": "cbb30189022c1c874fc83e0a0493f5b9d07ccc1632556a3b257f711eda0620b3",
+      "md5": "95ec9023bf275ffb7457c9b6b3360c8e",
+      "bytes": 244364,
+      "mtimeMs": 1797243548939,
+      "uploadedAt": "2026-12-14T10:25:48.897Z"
     },
     "audio/lessons/edexcel_medicine/lesson_5_6_b4.mp3": {
       "sha256": "d8ca723be8805a4c8651f9cc144d949d39e9dda8dd64e231dfca827b1df88629",
@@ -7102,11 +7102,11 @@
       "uploadedAt": "2026-12-12T21:28:04.485Z"
     },
     "audio/lessons/eee/lesson_1_1_b2.mp3": {
-      "sha256": "60e4f1c5a83117eb3eb28895a246cc568353f4caad03da8560a5c4a1130b3edc",
-      "md5": "60f1ed2da2129a9bbcfac39ed457201a",
-      "bytes": 244940,
-      "mtimeMs": 1795993543260,
-      "uploadedAt": "2026-11-30T09:23:36.472Z"
+      "sha256": "c58bc15422b74db52fad61563f52ec6bfab38ad0baaad3c7cdaaec1934ff6ddf",
+      "md5": "8993cbfc35fb561c477c5daa126a678a",
+      "bytes": 220652,
+      "mtimeMs": 1797243658391,
+      "uploadedAt": "2026-12-14T10:25:48.823Z"
     },
     "audio/lessons/eee/lesson_1_1_prologue.mp3": {
       "sha256": "e2967eb56491dc46210bbc5deaae6f66c0358f1163eaaa4f956d648ef46cde6f",
@@ -7116,32 +7116,32 @@
       "uploadedAt": "2026-12-12T22:30:39.442Z"
     },
     "audio/lessons/eee/lesson_1_1_b3.mp3": {
-      "sha256": "0bccf82934c834553bd2751f70d770b9c6673ab964170c631910bbff52cd563e",
-      "md5": "0f526e2dfc83325eb46c643bc5c7d882",
-      "bytes": 244076,
-      "mtimeMs": 1795993544014,
-      "uploadedAt": "2026-11-30T09:23:36.487Z"
+      "sha256": "11002ec58eeccc2732c2c26f8b5342712d0a84bfb5583ecfd009987883ca40dd",
+      "md5": "bf7e245d0004621686715d6b0d434de4",
+      "bytes": 207212,
+      "mtimeMs": 1797243660041,
+      "uploadedAt": "2026-12-14T10:25:48.864Z"
     },
     "audio/lessons/eee/lesson_1_2_b3.mp3": {
-      "sha256": "bebf0769608171a10605ac763780330bb8a55b0908e322398a27fd70c9fa10fd",
-      "md5": "cb6231d3e65816a69c1705a327070219",
-      "bytes": 221228,
-      "mtimeMs": 1796233620610,
-      "uploadedAt": "2026-12-02T17:47:35.689Z"
+      "sha256": "77e7315e1ec56b0463d76e45e10b5d4f639612f1fbbb7d71fa3eda61725b73e2",
+      "md5": "aca266c9ac1d4612eda150835d05f472",
+      "bytes": 197324,
+      "mtimeMs": 1797243671721,
+      "uploadedAt": "2026-12-14T10:25:48.833Z"
     },
     "audio/lessons/eee/lesson_1_2_b1.mp3": {
-      "sha256": "f79991ec577c611477af1decc0c66eea4c1bd60c5c32354d6651d57607cc5f36",
-      "md5": "96a41a4439e03def770ac90d06475e4b",
-      "bytes": 242060,
-      "mtimeMs": 1795993545566,
-      "uploadedAt": "2026-11-30T09:23:36.507Z"
+      "sha256": "2cfc796a961b0ce309ca3172cc5e33b9f7dc812c03ade3f0b059c67ce5f11b46",
+      "md5": "bdfc37ba0477873bafe3ffab6e2d7fa9",
+      "bytes": 219308,
+      "mtimeMs": 1797243667536,
+      "uploadedAt": "2026-12-14T10:25:48.913Z"
     },
     "audio/lessons/eee/lesson_1_2_b2.mp3": {
-      "sha256": "0b4d67d3aeb68094543b05c35a74c169f3f327638a8b3b309b880b32ae83e207",
-      "md5": "bedc4ae62f833b1219a6b426f635bc2a",
-      "bytes": 243692,
-      "mtimeMs": 1796233619871,
-      "uploadedAt": "2026-12-02T17:47:35.723Z"
+      "sha256": "83f345ad99dbf7b2cb38de77179d7410829b8b973c6bfd7aeb54864148bc90e2",
+      "md5": "8de6371904542ef61088cf63c7d2c376",
+      "bytes": 196556,
+      "mtimeMs": 1797243669233,
+      "uploadedAt": "2026-12-14T10:25:48.877Z"
     },
     "audio/lessons/eee/lesson_1_2_prologue.mp3": {
       "sha256": "7247a0a9e7038fe2fedf4981450e7351b723eb50e934c9a343a2e8352b411d94",
@@ -7151,46 +7151,46 @@
       "uploadedAt": "2026-12-12T22:30:39.486Z"
     },
     "audio/lessons/eee/lesson_1_1_b4.mp3": {
-      "sha256": "bf622405fb1f894547c1064b26cdcf9fbf014e9a6dd52dd5059b8cc4d5cc0568",
-      "md5": "d5c84077137df9824a0122471fe7e4a5",
-      "bytes": 218828,
-      "mtimeMs": 1796541434966,
-      "uploadedAt": "2026-12-06T07:27:55.707Z"
+      "sha256": "1475597a40a2e44370b87a9acb66e7204c1af6b6883dd296ce92d2f2b3f3387f",
+      "md5": "e0287f98006a58c184b16f7d24f1c027",
+      "bytes": 193772,
+      "mtimeMs": 1797243662318,
+      "uploadedAt": "2026-12-14T10:25:48.891Z"
     },
     "audio/lessons/eee/lesson_1_3_b1.mp3": {
-      "sha256": "cf009e05b983eca905272969ec047fe6eaa32ee695a4cbd472b8149c1f2ed3b2",
-      "md5": "ac9628f57c2542bd6e723802b05735e0",
-      "bytes": 219788,
-      "mtimeMs": 1796233621274,
-      "uploadedAt": "2026-12-02T17:47:35.826Z"
+      "sha256": "2e6637eeb718536e3b8a5c256158d84d3c0be690b7ebb022dd7c3e7c2cdcd4d2",
+      "md5": "f4de9263345458d0f07b6914dc08d280",
+      "bytes": 208844,
+      "mtimeMs": 1797243677751,
+      "uploadedAt": "2026-12-14T10:25:48.805Z"
     },
     "audio/lessons/eee/lesson_1_1_b5.mp3": {
-      "sha256": "a0a80d8ce7b72dedf5983b745b023c2a49d4cdbbebbf6ce03fc8493885e94972",
-      "md5": "69743c7847c8f6aea07c92ca2d997d9b",
-      "bytes": 225740,
-      "mtimeMs": 1795993545063,
-      "uploadedAt": "2026-11-30T09:23:36.552Z"
+      "sha256": "f68f1547ad58e21838ab5f832787ce072ba26c363f54f4027e5bd059e4804183",
+      "md5": "5bf4ba77e98912b5615314e2fb9b7951",
+      "bytes": 214604,
+      "mtimeMs": 1797243663967,
+      "uploadedAt": "2026-12-14T10:25:48.759Z"
     },
     "audio/lessons/eee/lesson_1_2_b5.mp3": {
-      "sha256": "cba27658d7516f46f93745de0831b7186720e2d0af6b9e2c2b50b69d3ddea16b",
-      "md5": "76502e6a849de798ed2addde97fcc49b",
-      "bytes": 205004,
-      "mtimeMs": 1795993547898,
-      "uploadedAt": "2026-11-30T09:23:36.558Z"
+      "sha256": "c2f3cf19032a07339c2cf560a581dcc2bd3e219adfea0aa623a5898175f20e26",
+      "md5": "048cfba5753b71a551bfe5e184c29bd9",
+      "bytes": 222860,
+      "mtimeMs": 1797243676375,
+      "uploadedAt": "2026-12-14T10:25:48.849Z"
     },
     "audio/lessons/eee/lesson_1_3_b4.mp3": {
-      "sha256": "a2dddfbe3ea47dfe5cefcc5e7749fc2c1cb9f0d1d7456e769a1f74be783d9e37",
-      "md5": "c92cf35fb3ceae68bdffc313b5012430",
-      "bytes": 212684,
-      "mtimeMs": 1796233621826,
-      "uploadedAt": "2026-12-02T17:47:35.693Z"
+      "sha256": "75811af88ae0c3f9c1d3e3c50786c53f525bd6a1ba139d58e527e6d09bdd395f",
+      "md5": "5c8db98dfb795365811baa5835e75553",
+      "bytes": 196844,
+      "mtimeMs": 1797243682309,
+      "uploadedAt": "2026-12-14T10:25:48.794Z"
     },
     "audio/lessons/eee/lesson_1_3_b3.mp3": {
-      "sha256": "ba8e04a15ab873e4ffc1ade667e38afa6ae63ddb76d05f59a2e154fcd557bc35",
-      "md5": "3d38a05d55cf40481fb32a449b63f3fb",
-      "bytes": 232364,
-      "mtimeMs": 1795993549515,
-      "uploadedAt": "2026-11-30T09:23:36.572Z"
+      "sha256": "0772820eb66e05e5429c0d4a1ce2d493608b480984710df9b34bc1860d4ae14d",
+      "md5": "b2bfaae46164a3cd3d208b64cf66e9ed",
+      "bytes": 214412,
+      "mtimeMs": 1797243680778,
+      "uploadedAt": "2026-12-14T10:25:48.788Z"
     },
     "audio/lessons/eee/lesson_1_3_prologue.mp3": {
       "sha256": "ea6f10eb40687ec15bc0daa7213fac2e7b9d7e40046f53cd2d0c24f9de880d4a",
@@ -7200,95 +7200,95 @@
       "uploadedAt": "2026-12-12T22:30:39.511Z"
     },
     "audio/lessons/eee/lesson_1_4_b3.mp3": {
-      "sha256": "576f1fea1015f4a7ce29214028791c9c9479542e132054241d99797d656be914",
-      "md5": "0fb9ce4dcb68f5d37bdfb8368aa9bb35",
-      "bytes": 214316,
-      "mtimeMs": 1796233635422,
-      "uploadedAt": "2026-12-02T17:47:35.699Z"
+      "sha256": "5d9d828e6b06501d592122701a1213b4e31c637802d86ef8bb9f1962ae04f57f",
+      "md5": "6d83f525526a287c3534ac19cd15b7cb",
+      "bytes": 194540,
+      "mtimeMs": 1797243688857,
+      "uploadedAt": "2026-12-14T10:25:48.974Z"
     },
     "audio/lessons/eee/lesson_1_2_b4.mp3": {
-      "sha256": "74eea009b2b8904e7545bcad973ace6d752fabc91d92a81296bf7ff572e68860",
-      "md5": "5864a9fd19eaf73495e5ccd86f560fd2",
-      "bytes": 216236,
-      "mtimeMs": 1795993547410,
-      "uploadedAt": "2026-11-30T09:23:36.607Z"
+      "sha256": "3117b31363d1223ce4bec18dbe4451e2a953f6eb5e3e15e6d9756d1bfbf85cdf",
+      "md5": "e501e6e3de4f5327d30e549134c4d1e6",
+      "bytes": 209324,
+      "mtimeMs": 1797243674935,
+      "uploadedAt": "2026-12-14T10:25:48.844Z"
     },
     "audio/lessons/eee/lesson_1_4_b1.mp3": {
-      "sha256": "bc00b323e7d167d27b55e7b30674961dd9c2f3036613ad6271e5d4fb1ffec27d",
-      "md5": "577e17f14c87ce89cd58ede8c3540b8f",
-      "bytes": 226892,
-      "mtimeMs": 1795993556129,
-      "uploadedAt": "2026-11-30T09:23:36.612Z"
+      "sha256": "34e24b1b0a8c82b69a8c46a8ccd16b66c846e8caa94eea9e18eff5c9a1cbceb5",
+      "md5": "08c1b61fb9d65981a1acdb57d3e1fd02",
+      "bytes": 206060,
+      "mtimeMs": 1797243685523,
+      "uploadedAt": "2026-12-14T10:25:48.860Z"
     },
     "audio/lessons/eee/lesson_1_3_b2.mp3": {
-      "sha256": "5846edf2039f69512368b134a94fb55e04ada871078b3908a3a2aa3625e7c01c",
-      "md5": "71438cb908ac4e20c135aa79de36835f",
-      "bytes": 235436,
-      "mtimeMs": 1795993548935,
-      "uploadedAt": "2026-11-30T09:23:36.619Z"
+      "sha256": "0bfc52c67e1c3f7fad141b8c90b635612c2c535accc1a16f74468a7b2e6fee99",
+      "md5": "44e8ce1ad58e06ec3b7b881a05082f28",
+      "bytes": 217196,
+      "mtimeMs": 1797243679259,
+      "uploadedAt": "2026-12-14T10:25:49.020Z"
     },
     "audio/lessons/eee/lesson_1_4_b4.mp3": {
-      "sha256": "fbec3095b882c07a2c114bc8c8fbe1ab06057512179e5748f5f0ee06d45ff571",
-      "md5": "248da7549f0eacd6fdacc4ba0df64250",
-      "bytes": 213356,
-      "mtimeMs": 1796233635997,
-      "uploadedAt": "2026-12-02T17:47:35.681Z"
+      "sha256": "8fee1ab4a025604b96db03ef7285908a1288713646ee20d2e4555092ec563ebb",
+      "md5": "3db227565ededdaeea5e6781e1d06317",
+      "bytes": 192044,
+      "mtimeMs": 1797243690503,
+      "uploadedAt": "2026-12-14T10:25:48.996Z"
     },
     "audio/lessons/eee/lesson_2_1_b3.mp3": {
-      "sha256": "1f11da739e3b3b93e4cc45dc79f57eead71d06627081e517d04e17b6198fc16c",
-      "md5": "e2ca25762cf5c166fd31aa031474bc15",
-      "bytes": 260396,
-      "mtimeMs": 1795993562225,
-      "uploadedAt": "2026-11-30T09:23:36.631Z"
+      "sha256": "70f79890b6e21ea204be3f7bcda176e82b858b151d42a1c4dcdeeffbb6770022",
+      "md5": "7e1780f47e79bed55c2c0f7f0ad815fb",
+      "bytes": 229004,
+      "mtimeMs": 1797243696940,
+      "uploadedAt": "2026-12-14T10:25:49.062Z"
     },
     "audio/lessons/eee/lesson_1_3_b5.mp3": {
-      "sha256": "1a693112c2ac07615b359203f90da88ba8192cf53f8f784fdf6c468e20d7c8f8",
-      "md5": "d357d2dfd6b3a8ed28222ea4e15f4929",
-      "bytes": 233900,
-      "mtimeMs": 1795993550801,
-      "uploadedAt": "2026-11-30T09:23:36.637Z"
+      "sha256": "e5665a3eb810db9922b783435d60f694858412868100397d964a8876f130cd64",
+      "md5": "23008662a1df6ab1f22469c7b69d9b79",
+      "bytes": 224012,
+      "mtimeMs": 1797243683581,
+      "uploadedAt": "2026-12-14T10:25:48.883Z"
     },
     "audio/lessons/eee/lesson_1_4_b5.mp3": {
-      "sha256": "33d5973fa29f80cd101e85c784b6240ad2e91a028909a41274ff4c94936ec144",
-      "md5": "012a0d85024b8b684e1c7e47631b6f2f",
-      "bytes": 199436,
-      "mtimeMs": 1796233636602,
-      "uploadedAt": "2026-12-02T17:47:35.770Z"
+      "sha256": "1f13b39a9a3f37f03f9581f9845c4c63a691d90663528afc40e4ac559f625c34",
+      "md5": "6ff27e7722d79fd512b6fc8bc5b984ad",
+      "bytes": 193388,
+      "mtimeMs": 1797243691899,
+      "uploadedAt": "2026-12-14T10:25:49.004Z"
     },
     "audio/lessons/eee/lesson_1_4_b2.mp3": {
-      "sha256": "1f8309f5c0ca44e33029d7eecd8a641a0fc73721c3b3391a10abcd1b934c58d8",
-      "md5": "32117cde5530ce18decb04a5513387a8",
-      "bytes": 212972,
-      "mtimeMs": 1796233622402,
-      "uploadedAt": "2026-12-02T17:47:35.793Z"
+      "sha256": "68f7f5bf0d60e0f0595c29a9bb49fb9c546ebb37b18cfe2fb336d45547f2ecc3",
+      "md5": "7f30b730031742eeda7a15d658d15a60",
+      "bytes": 194348,
+      "mtimeMs": 1797243687253,
+      "uploadedAt": "2026-12-14T10:25:49.340Z"
     },
     "audio/lessons/eee/lesson_2_1_b2.mp3": {
-      "sha256": "9a6513d631c0c9fefcf7fa207a1d7f694769d2c1300f75bca7254ba0871fae41",
-      "md5": "11e4a3df2003c1f0daf1dedab2b4277e",
-      "bytes": 252044,
-      "mtimeMs": 1795993561564,
-      "uploadedAt": "2026-11-30T09:23:36.651Z"
+      "sha256": "219195c673e7549b7c425f445549b6116a412284079cc567e2bb863ebfd5a488",
+      "md5": "2bb35511a39985c71c02049c4038f6f4",
+      "bytes": 224204,
+      "mtimeMs": 1797243694970,
+      "uploadedAt": "2026-12-14T10:25:49.024Z"
     },
     "audio/lessons/eee/lesson_2_1_b4.mp3": {
-      "sha256": "945129eddc9614d448c1ee9eefa7bb8f85f266b52a970e18e71e2dc6fb7b033d",
-      "md5": "918fe4301e274e7514ec596f6937e6bb",
-      "bytes": 241676,
-      "mtimeMs": 1795993563207,
-      "uploadedAt": "2026-11-30T09:23:36.661Z"
+      "sha256": "50c54fd6f5fbb2b8c91cda332010e8f603de8248d95acbfdd80241472cd6051c",
+      "md5": "a0cb8a74bf065adee32f3d2bc25aaacd",
+      "bytes": 230828,
+      "mtimeMs": 1797243698014,
+      "uploadedAt": "2026-12-14T10:25:49.074Z"
     },
     "audio/lessons/eee/lesson_2_1_b1.mp3": {
-      "sha256": "12563162a427db8260bbd5addfda33768a05127f16194360a7ea021604bcd833",
-      "md5": "a270ca032ba937b21c1cf086fb668a3c",
-      "bytes": 245516,
-      "mtimeMs": 1795993560379,
-      "uploadedAt": "2026-11-30T09:23:36.669Z"
+      "sha256": "74f2a68d44a5ce5763501b5554f710d79ba048299055717560ec5543295877f5",
+      "md5": "a592f74e071aaeb92f778894bdd99248",
+      "bytes": 198572,
+      "mtimeMs": 1797243693623,
+      "uploadedAt": "2026-12-14T10:25:49.077Z"
     },
     "audio/lessons/eee/lesson_2_2_b1.mp3": {
-      "sha256": "7e884c8425336718ef3169498a8efc09e58a90f8a8cc21c6170921bd87904a4a",
-      "md5": "0cf0add428529a591de1944d559d2cb2",
-      "bytes": 230444,
-      "mtimeMs": 1797111795561,
-      "uploadedAt": "2026-12-12T21:46:41.384Z"
+      "sha256": "b0844a3a82fa235ccd58d943b7af0d20e658df1c099f8f500e6876666155d195",
+      "md5": "8e4e44c0e2ab0f8f0aedd3934dc21557",
+      "bytes": 214892,
+      "mtimeMs": 1797243702057,
+      "uploadedAt": "2026-12-14T10:25:49.071Z"
     },
     "audio/lessons/eee/lesson_1_4_prologue.mp3": {
       "sha256": "8ec806507f8bdc469a6ab631fd6daed06a1dd7a6844ed14c5335b30e295e05d7",
@@ -7298,11 +7298,11 @@
       "uploadedAt": "2026-12-12T22:30:39.508Z"
     },
     "audio/lessons/eee/lesson_2_1_b5.mp3": {
-      "sha256": "a9673f06d5d7a9306d4583eed4c297ca2a5f66defa89d9cfd7fe39729f546fdd",
-      "md5": "d3e18d76c9648562a98c0079fb434d6f",
-      "bytes": 223628,
-      "mtimeMs": 1795993563953,
-      "uploadedAt": "2026-11-30T09:23:36.703Z"
+      "sha256": "32277d7fa6a12f3fd5f303390305325ba5034d3247021073eab72a9973db952c",
+      "md5": "cdcd963d2dac9a6ca4743c5af0417a08",
+      "bytes": 219404,
+      "mtimeMs": 1797243700155,
+      "uploadedAt": "2026-12-14T10:25:49.090Z"
     },
     "audio/lessons/eee/lesson_2_1_prologue.mp3": {
       "sha256": "a82ef7511b015a12848c01ddded4bbd180dde4f5e93d763c9c26a5b7c16a6bd3",
@@ -7312,11 +7312,11 @@
       "uploadedAt": "2026-12-12T22:30:39.619Z"
     },
     "audio/lessons/eee/lesson_2_2_b2.mp3": {
-      "sha256": "d20f028bf6e7af93df0fbfbd6158b6343225655ccedb802e6dc119d623d05f75",
-      "md5": "dcc9458eab25512b47169f3b1d68df24",
-      "bytes": 218732,
-      "mtimeMs": 1797111796563,
-      "uploadedAt": "2026-12-12T21:46:41.469Z"
+      "sha256": "0487be20af177ab46a7759dbfeca1ed7836c2b3b870a5d6e3b1a84b0279235ca",
+      "md5": "61bdb99607760afa9af465cd6c8c7e8b",
+      "bytes": 204908,
+      "mtimeMs": 1797243703218,
+      "uploadedAt": "2026-12-14T10:25:49.067Z"
     },
     "audio/lessons/eee/lesson_2_2_prologue.mp3": {
       "sha256": "1ad01ab154aa82cb3c218f912bebefb48b9f3acb6d57d5cd01b1a26e7832ad6f",
@@ -7326,95 +7326,95 @@
       "uploadedAt": "2026-12-12T22:30:39.514Z"
     },
     "audio/lessons/eee/lesson_2_2_b3.mp3": {
-      "sha256": "89b916a7ad47c5c05e2272b7414f90e1d823c9107f292ccf97a5bf334eae5762",
-      "md5": "8e4a1e12b2e74b2f8ac3d44060194712",
-      "bytes": 241868,
-      "mtimeMs": 1797111797550,
-      "uploadedAt": "2026-12-12T21:46:41.488Z"
+      "sha256": "ecc7cbf4d0e3e0409015ef73396fed3e47285adfc70b84a7a3ed63bfa3b80d7b",
+      "md5": "e8583907ae31ef7efc7e6e377ca9c5e3",
+      "bytes": 211148,
+      "mtimeMs": 1797243705378,
+      "uploadedAt": "2026-12-14T10:25:49.153Z"
     },
     "audio/lessons/eee/lesson_2_2_b5.mp3": {
-      "sha256": "42c4d2841ba0a08a4c1bbb081a7b533cc1a45b5cd5da6cc39d53736592849a0f",
-      "md5": "f3940423e19cc8ed79f181a41bcf7649",
-      "bytes": 253676,
-      "mtimeMs": 1797111800445,
-      "uploadedAt": "2026-12-12T21:46:41.492Z"
+      "sha256": "c9b1bc2909d16538142e75d1358f62207b5c362334dc507c34613439c20c29d3",
+      "md5": "c28861a23653918409d6ee6b2f876c71",
+      "bytes": 232172,
+      "mtimeMs": 1797243708558,
+      "uploadedAt": "2026-12-14T10:25:49.094Z"
     },
     "audio/lessons/eee/lesson_2_3_b2.mp3": {
-      "sha256": "3fea320a4c90eb4a29d6b66e84bd5bc55d641f7206e8a3f702dcfdd8faca6a39",
-      "md5": "42e3a77f714e67f323a9643d5c323ec9",
-      "bytes": 212108,
-      "mtimeMs": 1797111802344,
-      "uploadedAt": "2026-12-12T21:46:41.599Z"
+      "sha256": "822194969a8aeea7a8bd7aa3da9f426e9af4908d7dabd12bb5d1be9f7bb2bcfa",
+      "md5": "4a5b0e3166ef6d4a8ae81b512b430b47",
+      "bytes": 210092,
+      "mtimeMs": 1797243626142,
+      "uploadedAt": "2026-12-14T10:25:49.212Z"
     },
     "audio/lessons/eee/lesson_2_2_b4.mp3": {
-      "sha256": "d341cfdd4906cbd0c33200db71d09c396a1cd608609f389cde20109af79b71a3",
-      "md5": "4f82f9d51507785b3b8c5f3d5b89ce6b",
-      "bytes": 219692,
-      "mtimeMs": 1797111799262,
-      "uploadedAt": "2026-12-12T21:46:41.476Z"
+      "sha256": "d1d6caa30e4e5377b6db914d00e5fab2a081c266bde149c9cddd403965ba6a8a",
+      "md5": "9a0b676ca11041473f4f23000265096f",
+      "bytes": 226988,
+      "mtimeMs": 1797243707274,
+      "uploadedAt": "2026-12-14T10:25:49.143Z"
     },
     "audio/lessons/eee/lesson_2_3_b3.mp3": {
-      "sha256": "6581a42e4471b4593dc9dc8d15d4c3e53384aa94fc32d69055ab3eb84c8d7425",
-      "md5": "47f75d250b9a7fb1113eb03ecd636028",
-      "bytes": 227372,
-      "mtimeMs": 1797111803463,
-      "uploadedAt": "2026-12-12T21:46:41.496Z"
+      "sha256": "6e3f347897f8ae1986fc44db2ee3ac98ed2e64dd0836ee5fb72f160410b9b55c",
+      "md5": "cfc888c0ccca51efeb5aa1c297d479b6",
+      "bytes": 206924,
+      "mtimeMs": 1797243627861,
+      "uploadedAt": "2026-12-14T10:25:49.218Z"
     },
     "audio/lessons/eee/lesson_2_4_b3.mp3": {
-      "sha256": "1a052cb80a76adcd3f12147cee2e98f94853e75fd0194e2ff9c7106de597b8ce",
-      "md5": "d1fc6e534b2f7bb786c2466240ba652a",
-      "bytes": 231500,
-      "mtimeMs": 1795993586970,
-      "uploadedAt": "2026-11-30T09:23:36.766Z"
+      "sha256": "399a57b3e0a8e11b3d82dc1321e3af4dfa55f55e6fe4f63efcd80fb44857e87d",
+      "md5": "91acf4e4b78c5a568f2d4eb0d1d2e7c3",
+      "bytes": 215276,
+      "mtimeMs": 1797243637609,
+      "uploadedAt": "2026-12-14T10:25:49.320Z"
     },
     "audio/lessons/eee/lesson_2_4_b1.mp3": {
-      "sha256": "4c0ccff5e5b011a6dd2a96b07161c1fe76c3dc9702d4ddcd13bce5038f25724a",
-      "md5": "d218d3796f3a56f0f5f5ecfbd499df94",
-      "bytes": 192620,
-      "mtimeMs": 1796233641126,
-      "uploadedAt": "2026-12-02T17:47:35.962Z"
+      "sha256": "1a7da89071b05ba288d7bab79952c492dff3992eccc78670a97342b5953debfe",
+      "md5": "49a9caaf02283b1a7d5c4af04ea8e99a",
+      "bytes": 211820,
+      "mtimeMs": 1797243634020,
+      "uploadedAt": "2026-12-14T10:25:49.303Z"
     },
     "audio/lessons/eee/lesson_2_4_b2.mp3": {
-      "sha256": "33280c858b2278c0d35da35a594398c93ec909913a9ff97efd32e5ff38e015cb",
-      "md5": "ab5da44e3413c607630426d3e9e40eb3",
-      "bytes": 218060,
-      "mtimeMs": 1795993586276,
-      "uploadedAt": "2026-11-30T09:23:36.778Z"
+      "sha256": "63e66c1cc2255e40e0d05896055aa49b491ca88f990a6ac368f636de1c2d40cd",
+      "md5": "72cc07532cb08995e9527749b11bf64e",
+      "bytes": 193868,
+      "mtimeMs": 1797243636128,
+      "uploadedAt": "2026-12-14T10:25:49.311Z"
     },
     "audio/lessons/eee/lesson_2_3_b5.mp3": {
-      "sha256": "58d991fbb3f697f570e7f1ec5c3c5ea8f78f963f5fa65b6199d7f56e0410646b",
-      "md5": "cdcbd4539ae6d9edc5e8385a2a1a6947",
-      "bytes": 219404,
-      "mtimeMs": 1797111805159,
-      "uploadedAt": "2026-12-12T21:46:41.604Z"
+      "sha256": "ab7241bf7efe891bc2bfcf47d7202e0bf4b2ed125f4d078f9d0280daab71a420",
+      "md5": "36a8af7df2365fdc9d57784c9e6dfbcc",
+      "bytes": 189836,
+      "mtimeMs": 1797243632060,
+      "uploadedAt": "2026-12-14T10:25:49.291Z"
     },
     "audio/lessons/eee/lesson_2_3_b4.mp3": {
-      "sha256": "cfcf7f98ab7bd380b98292179d51a4a715e77c76a95d7de3575eb36cf94a0aa6",
-      "md5": "a7d3c1b59388dce0112bf8f86dac343a",
-      "bytes": 215660,
-      "mtimeMs": 1797111804308,
-      "uploadedAt": "2026-12-12T21:46:41.500Z"
+      "sha256": "eff8cbcb07e6b18d057c798f1bea04d52e2d1a6616fd790f64e435443b861d64",
+      "md5": "b0524ed619232015f55873b8ccb591df",
+      "bytes": 209996,
+      "mtimeMs": 1797243630512,
+      "uploadedAt": "2026-12-14T10:25:49.172Z"
     },
     "audio/lessons/eee/lesson_2_4_b4.mp3": {
-      "sha256": "c7f5ded2c5c76a29a3514c3b89980dc6fec139bee2549d044b5cb9911d0c52fc",
-      "md5": "f1ff789221d10e42ef5ce3b3de474877",
-      "bytes": 198860,
-      "mtimeMs": 1795993587745,
-      "uploadedAt": "2026-11-30T09:23:36.801Z"
+      "sha256": "101e8faf980966ad4912f0bf12a214b670105ee0051330d1c381ef565836a777",
+      "md5": "b6866abc9fc6a86c3632256f80eae5fb",
+      "bytes": 191564,
+      "mtimeMs": 1797243639176,
+      "uploadedAt": "2026-12-14T10:25:49.382Z"
     },
     "audio/lessons/eee/lesson_2_4_b5.mp3": {
-      "sha256": "29f8791c5429189df7307254ae38c08cde05c6d060b9991ae92ea7208b7e9e22",
-      "md5": "51051e1d74a591da50980da86d47952e",
-      "bytes": 216428,
-      "mtimeMs": 1795993588617,
-      "uploadedAt": "2026-11-30T09:23:36.807Z"
+      "sha256": "8801bfe697146daf6486958c495fc6710a9cd427d0037807a6fb16fbc75a713a",
+      "md5": "50c121ffa5ebcfda2d016bd2d3926233",
+      "bytes": 199820,
+      "mtimeMs": 1797243641288,
+      "uploadedAt": "2026-12-14T10:25:49.422Z"
     },
     "audio/lessons/eee/lesson_2_3_b1.mp3": {
-      "sha256": "555f7b60871f28e690b31049fdebbc447c5d5d82997c1fe4b03bb84a74960a81",
-      "md5": "4025697348361e6d832c69bdfa064ef6",
-      "bytes": 221228,
-      "mtimeMs": 1797111801281,
-      "uploadedAt": "2026-12-12T21:46:41.618Z"
+      "sha256": "1c2c711e2bf84425a2c3433c933445977e6163978ec6ee25b57a966ff9f96730",
+      "md5": "9a88f54e1efaacbf46dffbddde2b0377",
+      "bytes": 205004,
+      "mtimeMs": 1797243709887,
+      "uploadedAt": "2026-12-14T10:25:49.113Z"
     },
     "audio/lessons/eee/lesson_3_1_prologue.mp3": {
       "sha256": "e8ee23a2344edfff2590a1842fb14287032b7f82d063e4d2224fb5f558f5c76d",
@@ -7438,74 +7438,74 @@
       "uploadedAt": "2026-12-12T22:30:39.554Z"
     },
     "audio/lessons/eee/lesson_3_1_b1.mp3": {
-      "sha256": "2325d85b2ae0dae6012c9d72400c1f3c29aca3f943d24e67202ae02668b22da9",
-      "md5": "08118afc65e7e265f0017d1a540c46ae",
-      "bytes": 221324,
-      "mtimeMs": 1795993589886,
-      "uploadedAt": "2026-11-30T09:23:36.845Z"
+      "sha256": "752c350610b1a8a4b177bffa91c8cf84ab75f092283245b53a67efe62d2fe83f",
+      "md5": "7215ff961bb713c4581d05b376018fd4",
+      "bytes": 184364,
+      "mtimeMs": 1797243642844,
+      "uploadedAt": "2026-12-14T10:25:49.278Z"
     },
     "audio/lessons/eee/lesson_3_1_b4.mp3": {
-      "sha256": "0e342e2333cd805d6c4e327fb801100bfd0a17baa87ddd6fe20bd8aea704ad93",
-      "md5": "3022fc1e256e896bcf1d7a3546d7bfff",
-      "bytes": 215756,
-      "mtimeMs": 1795993593412,
-      "uploadedAt": "2026-11-30T09:23:36.855Z"
+      "sha256": "878d6778fc993a42bfbfb1817ac84b0ffcd392d72cb69e736c68d86f6da81290",
+      "md5": "e3227d4e561149b9541dd123058df7a4",
+      "bytes": 207212,
+      "mtimeMs": 1797243648155,
+      "uploadedAt": "2026-12-14T10:25:49.326Z"
     },
     "audio/lessons/eee/lesson_3_1_b5.mp3": {
-      "sha256": "834f7a5358179003ca6bca992cccffcf0bb8b2dfd8da654a3b25ed4af8bf6a7b",
-      "md5": "b55e8596e75b42659f833408b4ab57c6",
-      "bytes": 259436,
-      "mtimeMs": 1795993594178,
-      "uploadedAt": "2026-11-30T09:23:36.874Z"
+      "sha256": "3e5c0e74ec8ba5c8506209f6fcc64943e40bdaad68da19ed7a33e2bc0cc3146f",
+      "md5": "f73c063b3b5f935950216a94788ddab0",
+      "bytes": 215660,
+      "mtimeMs": 1797243649484,
+      "uploadedAt": "2026-12-14T10:25:49.344Z"
     },
     "audio/lessons/eee/lesson_3_2_b1.mp3": {
-      "sha256": "7253ab03f1cdfb945b108e0a128bc1843aa38a5a581ff8e1bbf629e2eb65062c",
-      "md5": "1500e5e6e54bc91ae7ce98e7ca00b108",
-      "bytes": 220556,
-      "mtimeMs": 1795993522059,
-      "uploadedAt": "2026-11-30T09:23:36.898Z"
+      "sha256": "5ec3d8f5b983b3a3f8f74d220b0044f1cbf66bd572909c8eeae94530efda3942",
+      "md5": "2eb93ec51d3bbf252c4abc5ade93d039",
+      "bytes": 208556,
+      "mtimeMs": 1797243652223,
+      "uploadedAt": "2026-12-14T10:25:49.389Z"
     },
     "audio/lessons/eee/lesson_3_1_b3.mp3": {
-      "sha256": "b710edc4020dac404e7acc608527d889cd345821f3528add097bdf677806ea42",
-      "md5": "1b2428cb19118d5934ef0b3c35fa5bc7",
-      "bytes": 227756,
-      "mtimeMs": 1795993592459,
-      "uploadedAt": "2026-11-30T09:23:36.904Z"
+      "sha256": "7bf78a2a77197f899d3ca1c2d8712afcd7d79462d686465834cd17325e208630",
+      "md5": "a49b38c7f8fdc5d8c5dbffc0ec5f03cf",
+      "bytes": 206156,
+      "mtimeMs": 1797243646057,
+      "uploadedAt": "2026-12-14T10:25:49.285Z"
     },
     "audio/lessons/eee/lesson_3_2_b2.mp3": {
-      "sha256": "2e0260a5823808948694a14de5169dc1a07a7eb14618e8625a469236e9cf57c4",
-      "md5": "05e03b37d8feb4c84e65850832759e1d",
-      "bytes": 216716,
-      "mtimeMs": 1795993522590,
-      "uploadedAt": "2026-11-30T09:23:36.910Z"
+      "sha256": "1ea43530b9d6389f989f5630a60eed00d1de1d422e8bd40571211d942f9fa5c4",
+      "md5": "3dbca291d411467b02e68de963415f62",
+      "bytes": 198956,
+      "mtimeMs": 1797243735199,
+      "uploadedAt": "2026-12-14T10:25:49.410Z"
     },
     "audio/lessons/eee/lesson_3_3_b3.mp3": {
-      "sha256": "58c07f69d0935b4383e77c6e2f275a8b8299d1835961801f3b2bb18d4f65f6ee",
-      "md5": "ab762a38b3630be8bb41e196af9bbe4d",
-      "bytes": 215180,
-      "mtimeMs": 1796233642756,
-      "uploadedAt": "2026-12-02T17:47:36.028Z"
+      "sha256": "15273b55631ae049f123c3429f86969779fd8009ce459f8028ecb80d1cc13f24",
+      "md5": "6233f7ce976bd098462af626f6e29a64",
+      "bytes": 204908,
+      "mtimeMs": 1797243745027,
+      "uploadedAt": "2026-12-14T10:25:49.521Z"
     },
     "audio/lessons/eee/lesson_3_2_b5.mp3": {
-      "sha256": "c81a06d5ac0331bb1bdd634d9e8301e3d7bcf41f270471bc5d65da6e05e556e2",
-      "md5": "74a5aaf73605771544979e1607e91a11",
-      "bytes": 218828,
-      "mtimeMs": 1795993523986,
-      "uploadedAt": "2026-11-30T09:23:36.934Z"
+      "sha256": "2848a20461532e7650042d671bcad2ceb49fa59faaa7a7bc5a17db53ca701c2a",
+      "md5": "0c707aadbbcf9132edb550a45ea3dbf0",
+      "bytes": 203276,
+      "mtimeMs": 1797243739883,
+      "uploadedAt": "2026-12-14T10:25:49.480Z"
     },
     "audio/lessons/eee/lesson_3_2_b3.mp3": {
-      "sha256": "af19f793fc11551540ed40205299b226c0ddb194587539e3df10bd4ad4b048e4",
-      "md5": "9b333f354e3ca775f7a29fda4bcb640a",
-      "bytes": 209804,
-      "mtimeMs": 1796233641689,
-      "uploadedAt": "2026-12-02T17:47:36.006Z"
+      "sha256": "2e5b32ad98576f08ef1e8d10cde039cca9f649603ec1a960d6263ba4787a18c1",
+      "md5": "21c49ef4ca0b8d4f8c6683b1c9572459",
+      "bytes": 204332,
+      "mtimeMs": 1797243736970,
+      "uploadedAt": "2026-12-14T10:25:49.591Z"
     },
     "audio/lessons/eee/lesson_3_1_b2.mp3": {
-      "sha256": "388c701ce9be89ccabf3916123afc8592c1b31dddc777f425c2bd88cf2095fb5",
-      "md5": "a29bd8a0c40a0942b3bbbe0fbc4f05f0",
-      "bytes": 216908,
-      "mtimeMs": 1795993591260,
-      "uploadedAt": "2026-11-30T09:23:36.950Z"
+      "sha256": "59d158bce9b6aac6d8a8388d0b4fbd739db717dcf4f83b7726f2fd3c3dd314a5",
+      "md5": "750457318b2afe6843909a558f874e27",
+      "bytes": 189644,
+      "mtimeMs": 1797243644179,
+      "uploadedAt": "2026-12-14T10:25:49.307Z"
     },
     "audio/lessons/eee/lesson_3_3_prologue.mp3": {
       "sha256": "554768dd55111d251374231a2d8e2f90cf442fc5c31184cb363043d1928a0e70",
@@ -7515,46 +7515,46 @@
       "uploadedAt": "2026-12-12T22:30:39.556Z"
     },
     "audio/lessons/eee/lesson_3_3_b1.mp3": {
-      "sha256": "5bb29f02f987807a8933819a81f7c579fac40673fce84c351409421583706779",
-      "md5": "6ba57fa165b13920cd04b474bf23ffa2",
-      "bytes": 200108,
-      "mtimeMs": 1795993524443,
-      "uploadedAt": "2026-11-30T09:23:36.959Z"
+      "sha256": "f56c876b969ecc4ef5600b0c9d155567924213bce1a84ff798e185a1cafff6d0",
+      "md5": "2aaaff1a1e38e79423e8f33bd453f763",
+      "bytes": 210188,
+      "mtimeMs": 1797243741726,
+      "uploadedAt": "2026-12-14T10:25:49.489Z"
     },
     "audio/lessons/eee/lesson_3_3_b2.mp3": {
-      "sha256": "67cb9a511d462525efdc8a5c90581afc3d31ac7941290f6d3e09bce5c1ce277c",
-      "md5": "683d169168671af9903121b5397da794",
-      "bytes": 208460,
-      "mtimeMs": 1795993524951,
-      "uploadedAt": "2026-11-30T09:23:36.962Z"
+      "sha256": "ce58fe22e5de2717b779fc17b62e2202e348fb3d9aa96f2d395132c377e0e52b",
+      "md5": "bc5c8cfa5201dba0fd7248757a08182c",
+      "bytes": 208844,
+      "mtimeMs": 1797243743270,
+      "uploadedAt": "2026-12-14T10:25:49.474Z"
     },
     "audio/lessons/eee/timings.json": {
-      "sha256": "30ba76c2dd2fa44d706878fc27daf3c083e1e18e7f8308fb446f7848375cefd4",
-      "md5": "fa985883deae658f486fe1b00b927c98",
-      "bytes": 21940,
-      "mtimeMs": 1797114148024,
-      "uploadedAt": "2026-12-12T22:30:39.573Z"
+      "sha256": "0e3c19fa44dc9b51bb75f56431343f54bb105ab851a099593c578e6cd45b11aa",
+      "md5": "090f7f061334dd1c56bd4916740840cf",
+      "bytes": 21955,
+      "mtimeMs": 1797243939468,
+      "uploadedAt": "2026-12-14T10:25:49.588Z"
     },
     "audio/lessons/eee/lesson_3_4_b5.mp3": {
-      "sha256": "bc90c174f385ff1f21ae2f11fd1c65a7f1103f095b5e3f36e3284233048757f8",
-      "md5": "b94de26d705101ff82ca642cd89bd6cb",
-      "bytes": 216428,
-      "mtimeMs": 1796541440171,
-      "uploadedAt": "2026-12-06T07:27:55.629Z"
+      "sha256": "ef6769f31927cb0d6c4b39a8ecc42b3308dab0ad3bf5ff1c99af7eb207853b33",
+      "md5": "6203c226152442b31b1cd36a8ef597f5",
+      "bytes": 218348,
+      "mtimeMs": 1797243755347,
+      "uploadedAt": "2026-12-14T10:25:49.758Z"
     },
     "audio/lessons/eee/lesson_3_3_b5.mp3": {
-      "sha256": "2f617dada39fe3ea1f7208fbdd6eec1f7ee776e0cd780f75d01952e63cca4800",
-      "md5": "c97aa8db9952a13a499e8e363711f5de",
-      "bytes": 202508,
-      "mtimeMs": 1796233643348,
-      "uploadedAt": "2026-12-02T17:47:35.990Z"
+      "sha256": "6b438cb6a5aa2607f21414f033e4adaed3b897903650edb297318d3fa8bbb99f",
+      "md5": "005723e54606b0e88e9d3796aeba89ec",
+      "bytes": 199916,
+      "mtimeMs": 1797243748175,
+      "uploadedAt": "2026-12-14T10:25:49.478Z"
     },
     "audio/lessons/eee/lesson_3_4_b1.mp3": {
-      "sha256": "53cac18ae03d24824c89b4d71d92ab8e5c7bf80b4656fcbb572ae6aba6cfcac0",
-      "md5": "0228c4d4958c55f2f5cbdc4d200f2277",
-      "bytes": 213356,
-      "mtimeMs": 1796541436360,
-      "uploadedAt": "2026-12-06T07:27:55.741Z"
+      "sha256": "2e4fc3bdc5cb6bf025d6e86fea1d046845547680f2f7406941c8b18e2364d70b",
+      "md5": "ff61b7383612d46419567762e20f713d",
+      "bytes": 186188,
+      "mtimeMs": 1797243749516,
+      "uploadedAt": "2026-12-14T10:25:49.558Z"
     },
     "audio/lessons/eee/lesson_3_2_prologue.mp3": {
       "sha256": "3e9c406811635faae8987903cf60a61d9957cf97e19577960a9aae21f439f797",
@@ -7564,11 +7564,11 @@
       "uploadedAt": "2026-12-12T22:30:39.643Z"
     },
     "audio/lessons/eee/lesson_3_3_b4.mp3": {
-      "sha256": "a12d81f1583a9f602410fb9e4c311eaf6c77198009627fe44f8657f3730fb97b",
-      "md5": "ef6dc37f1cc6a1c9ef5be0a2aefd3beb",
-      "bytes": 220364,
-      "mtimeMs": 1795993525930,
-      "uploadedAt": "2026-11-30T09:23:36.993Z"
+      "sha256": "0a00b0a33c089df26862f7bfbc7bbe4578c3c55322c0ac6ff07487433df85216",
+      "md5": "09c38163a4018dcb8ced3b879959d333",
+      "bytes": 215948,
+      "mtimeMs": 1797243746919,
+      "uploadedAt": "2026-12-14T10:25:49.550Z"
     },
     "audio/lessons/eee/lesson_3_4_prologue.mp3": {
       "sha256": "394862ab93ab2a7bd0a90ae0d402431c074f49b7f7e7be6d6087403c19a18169",
@@ -7578,11 +7578,11 @@
       "uploadedAt": "2026-12-12T22:30:39.544Z"
     },
     "audio/lessons/eee/lesson_3_2_b4.mp3": {
-      "sha256": "ba4f3350e34462acbc91d311934198922bb3ec992d8e904fbadc10f74b3e653a",
-      "md5": "4f24babc8fe80d4e0ad0e75516b5f563",
-      "bytes": 195500,
-      "mtimeMs": 1796233642210,
-      "uploadedAt": "2026-12-02T17:47:35.926Z"
+      "sha256": "9d03e0f7b7d0c8cbcbcfc3ed81c3aa849fd5df71001f8f6c8d8a4191683f4c34",
+      "md5": "27c9b7edf452fb046d66d42983267236",
+      "bytes": 173804,
+      "mtimeMs": 1797243738815,
+      "uploadedAt": "2026-12-14T10:25:49.468Z"
     },
     "audio/lessons/first_british_empire/lesson_1_b2.mp3": {
       "sha256": "7c42671b10efd242cc851d4770bbe94387b40205586e5eb06c2711b923cfe5a8",
@@ -7599,25 +7599,25 @@
       "uploadedAt": "2026-11-30T09:23:37.021Z"
     },
     "audio/lessons/eee/lesson_3_4_b4.mp3": {
-      "sha256": "76ad240c403660e34b101a3277aeb1db20939e33261c5552e9c4ffd49db21ba9",
-      "md5": "897ff1f80a10392c1c617249ba3c2954",
-      "bytes": 233036,
-      "mtimeMs": 1795993528355,
-      "uploadedAt": "2026-11-30T09:23:37.025Z"
+      "sha256": "7c413486bc80a3c5b932e903253950d1aeb8fad3f04d59c4b1d4b9ad851f507b",
+      "md5": "f3165dbb1e245a4941af809d2facd629",
+      "bytes": 217676,
+      "mtimeMs": 1797243753416,
+      "uploadedAt": "2026-12-14T10:25:49.724Z"
     },
     "audio/lessons/eee/lesson_3_4_b2.mp3": {
-      "sha256": "b9a0df84fbbbe3aac84c9c4ba066195ae434cfaa1f7c44e9edf111895ba9af13",
-      "md5": "70f51d89210549607070d2857da13fa0",
-      "bytes": 204620,
-      "mtimeMs": 1796541437551,
-      "uploadedAt": "2026-12-06T07:27:55.647Z"
+      "sha256": "571df330e96f92d0a648ee48a521c9749458309915ae969758732bf1183081c1",
+      "md5": "bdd11b7321246525ee76e7e877ee7e76",
+      "bytes": 195980,
+      "mtimeMs": 1797243750675,
+      "uploadedAt": "2026-12-14T10:25:49.542Z"
     },
     "audio/lessons/eee/lesson_3_4_b3.mp3": {
-      "sha256": "4dc3041aead9459a25a6e6354d6d5a2bb9914db69a71a9aa971b1f737227ed99",
-      "md5": "f674efb49040b85acfc70997e9a3ff44",
-      "bytes": 191948,
-      "mtimeMs": 1796541438823,
-      "uploadedAt": "2026-12-06T07:27:55.677Z"
+      "sha256": "0ecade7df29f52f75f9151afa5679461258e374c495d82f0ac6b7b1dbc0c6a69",
+      "md5": "e3b55ece1d5bc253ddab79bee5dafe7b",
+      "bytes": 192908,
+      "mtimeMs": 1797243751937,
+      "uploadedAt": "2026-12-14T10:25:49.547Z"
     },
     "audio/lessons/first_british_empire/lesson_1_prologue.mp3": {
       "sha256": "d2ce0d7c3e18edc17cb33fff95c0a9b840855642f5db5c655e01db227cc356d7",
@@ -20171,11 +20171,11 @@
       "uploadedAt": "2026-11-30T09:23:56.102Z"
     },
     "audio/source_tours/eee_l4_src.mp3": {
-      "sha256": "3c11f05f708402e34abd97b9f7b9bcdf6ff8d748a8311bbab8d4e272bd47f5a1",
-      "md5": "23bb763107837b2eeeb1abd117c80a7c",
-      "bytes": 204716,
-      "mtimeMs": 1795970859663,
-      "uploadedAt": "2026-11-30T09:23:56.113Z"
+      "sha256": "9a1d4c65184971af684e644154c060d072828dbee7e5a6881e68d83df6ec4653",
+      "md5": "d3f32c93535d66d97b1f7c3231d12036",
+      "bytes": 232796,
+      "mtimeMs": 1797243239841,
+      "uploadedAt": "2026-12-14T10:25:49.769Z"
     },
     "audio/source_tours/eee_l5_banner.mp3": {
       "sha256": "39adc37183c3f8a1df45a78e88d6d8ebad6f0323e9b012701a84aebe72c4aa25",
@@ -20290,11 +20290,11 @@
       "uploadedAt": "2026-11-30T09:23:56.311Z"
     },
     "audio/source_tours/eee_l7_src.mp3": {
-      "sha256": "abbd70e8e2b38ccbd96e5d5eb2b17771404cb46ccc2e8de366b828cd9c44b9ed",
-      "md5": "38aad087d7138a3055d9f04f5fa658de",
-      "bytes": 180812,
-      "mtimeMs": 1795970794952,
-      "uploadedAt": "2026-11-30T09:23:56.319Z"
+      "sha256": "470f2afe4857a7082c113135697914d8c245b335fa0a47abde7edcfbe1771ae1",
+      "md5": "ec783236c70e2828cc4c11111cdfcda4",
+      "bytes": 205148,
+      "mtimeMs": 1797243239275,
+      "uploadedAt": "2026-12-14T10:25:49.719Z"
     },
     "audio/source_tours/cyrus_hs1_barrel.mp3": {
       "sha256": "d76c808dbd5808155d24d26fac6dc3ea9b0a59fddfbabb7fe8ec61b07d40723b",
@@ -27549,11 +27549,11 @@
       "uploadedAt": "2026-11-30T09:24:08.852Z"
     },
     "audio/sources/eee/timings.json": {
-      "sha256": "80cbcfa62fb367111c3720fff739394213a717da0cad81bd3cb40e5525c2f007",
-      "md5": "b61c4f094106ab67b0e4020507d5788b",
-      "bytes": 4220,
-      "mtimeMs": 1797114152526,
-      "uploadedAt": "2026-11-30T09:24:08.863Z"
+      "sha256": "8721bc048588075dedb20fbe2e0bd104397a23c6bddc42cf57fc625ccba7ef09",
+      "md5": "50b88c7142d6df7579891032f579da53",
+      "bytes": 5728,
+      "mtimeMs": 1797243944345,
+      "uploadedAt": "2026-12-14T10:25:49.960Z"
     },
     "audio/sources/eee/lesson_3_3_sE.mp3": {
       "sha256": "78006267b70dcebc1c243c6411e43ea8531b7d4ef18f53a412431952b2824e3d",
@@ -39953,11 +39953,11 @@
       "uploadedAt": "2026-11-30T09:24:21.980Z"
     },
     "audio/visual_sheets/eee/l06_s2.mp3": {
-      "sha256": "6fbb9b8f3d0fb7115452c3e02f75b48c49357c0cefb01c48d93d6431f620253e",
-      "md5": "76a008c4a490c5a0a938dd4608071a67",
-      "bytes": 97868,
-      "mtimeMs": 1795550067097,
-      "uploadedAt": "2026-11-30T09:24:21.997Z"
+      "sha256": "aef0647e31324d6c28fa084bd89349c3652afb3b5a9cdd6812ae50fa67f922bd",
+      "md5": "53c5e8a3f556bd61e56d6e3d9ade24bd",
+      "bytes": 81932,
+      "mtimeMs": 1797243514067,
+      "uploadedAt": "2026-12-14T10:25:49.850Z"
     },
     "audio/visual_sheets/eee/l05_s2.mp3": {
       "sha256": "241feec756041c2de9db2f02eeeb00a6ed9b1cd58f877d9db226253f75de9ba1",
@@ -39988,18 +39988,18 @@
       "uploadedAt": "2026-11-30T09:24:22.017Z"
     },
     "audio/visual_sheets/eee/l06_s4.mp3": {
-      "sha256": "bbf7a49a791caa8ea269d85ad1b03338056c06c7257c21921213580c1e6a6faf",
-      "md5": "a1ed9b93f8a868f981c63ba6676840b2",
-      "bytes": 87020,
-      "mtimeMs": 1796233630998,
-      "uploadedAt": "2026-12-02T17:47:36.181Z"
+      "sha256": "070be0bd03615fa661192ed78e57f3d3ec71836fc6ff9724f3ae2f24806aab6d",
+      "md5": "3950f90789243b614015c803a0c44dc5",
+      "bytes": 82412,
+      "mtimeMs": 1797243519010,
+      "uploadedAt": "2026-12-14T10:25:49.863Z"
     },
     "audio/visual_sheets/eee/l06_s1.mp3": {
-      "sha256": "de652a8934296dfc464c69d92267c3728088a5b06abf6fd0582ea4ca16b8376d",
-      "md5": "9c7c8ef2baa1a201fec0551cfd8e61ac",
-      "bytes": 78572,
-      "mtimeMs": 1795550066689,
-      "uploadedAt": "2026-11-30T09:24:22.030Z"
+      "sha256": "a05b29a92e66910f9b75ae01547f9218414e2ee8fef862cf56b4b1cf4850ef76",
+      "md5": "3cf5e7e8c96ef93bb22c5e86cded1ff5",
+      "bytes": 82604,
+      "mtimeMs": 1797243512229,
+      "uploadedAt": "2026-12-14T10:25:49.882Z"
     },
     "audio/visual_sheets/eee/l05_s6.mp3": {
       "sha256": "34be3f4b5d13df695c09177d05542923ed195176b40c63bab993265c0d5ab8e4",
@@ -40009,67 +40009,67 @@
       "uploadedAt": "2026-11-30T09:24:22.037Z"
     },
     "audio/visual_sheets/eee/l06_s6.mp3": {
-      "sha256": "dc41b9d0f0a4619dbfa8973c174b04cc0daf84c428319bedce0e9cc91507a83b",
-      "md5": "897e981d76c5c7b03f96af385c38377a",
-      "bytes": 86348,
-      "mtimeMs": 1795123883549,
-      "uploadedAt": "2026-11-30T09:24:22.046Z"
+      "sha256": "4b469844c23b1f3094710ae3ae7d114e7d582b37b41a02b934913addd4c1d9d1",
+      "md5": "5f222826afca3c55e936b59701962682",
+      "bytes": 86540,
+      "mtimeMs": 1797243522301,
+      "uploadedAt": "2026-12-14T10:25:49.961Z"
     },
     "audio/visual_sheets/eee/l06_s3.mp3": {
-      "sha256": "a7907262f5eb53b5aa48b47a6c0904206cd988e0ec6e38b66ed9db63764232cd",
-      "md5": "99e4cb5b3af7d7d336d11df9de20ae51",
-      "bytes": 93548,
-      "mtimeMs": 1796233630634,
-      "uploadedAt": "2026-12-02T17:47:36.104Z"
+      "sha256": "5911d7b15895cae55c98952ff0dbb5f091c55b0cf96899830e7744ea4bf35515",
+      "md5": "56891dfac57a93e43962684e590b29e1",
+      "bytes": 84716,
+      "mtimeMs": 1797243515550,
+      "uploadedAt": "2026-12-14T10:25:49.923Z"
     },
     "audio/visual_sheets/eee/l07_s1.mp3": {
-      "sha256": "64cad3ac72f73bd9faf126bb2698d7e02d91fec2f2d962861c6b196c7637ea3b",
-      "md5": "52c29b0b95bca85b99ad36309572de9a",
-      "bytes": 89900,
-      "mtimeMs": 1796233631414,
-      "uploadedAt": "2026-12-02T17:47:36.224Z"
+      "sha256": "56560dbd593a57ba613dfe291d7b95e9d1fab2677030b7b076b245918409af44",
+      "md5": "3590295bf11571b7285276331e55cfc0",
+      "bytes": 85580,
+      "mtimeMs": 1797243526297,
+      "uploadedAt": "2026-12-14T10:25:49.954Z"
     },
     "audio/visual_sheets/eee/l07_s3.mp3": {
-      "sha256": "733558e491b8c1c60748ea1ee202695f006e702e97b073d4d332861053e0eb83",
-      "md5": "9e71131f423908c9dac2d557033b3367",
-      "bytes": 80300,
-      "mtimeMs": 1796233632127,
-      "uploadedAt": "2026-12-02T17:47:36.244Z"
+      "sha256": "6cac72b3f91a00baf561b7e4256b99c8c643a6968035616d87f9387bbf2fb1c4",
+      "md5": "68be88855a69cdb85f2b3f183a4aa3f7",
+      "bytes": 93260,
+      "mtimeMs": 1797243529976,
+      "uploadedAt": "2026-12-14T10:25:50.006Z"
     },
     "audio/visual_sheets/eee/l06_takeaway.mp3": {
-      "sha256": "69b51cce6689bbd60e796ead74c63c104cd5dc7f416a514da9195fb3d8140a59",
-      "md5": "9bfd7546ea4b920b307ed2d6fdafed48",
-      "bytes": 82220,
-      "mtimeMs": 1795131718172,
-      "uploadedAt": "2026-11-30T09:24:22.079Z"
+      "sha256": "e27600764290212becd48c4122eb8206c48e7d9529e6112ff06b83e8a55d2938",
+      "md5": "6aa543ab8aef6c60591a997874920cc1",
+      "bytes": 75116,
+      "mtimeMs": 1797243524250,
+      "uploadedAt": "2026-12-14T10:25:50.005Z"
     },
     "audio/visual_sheets/eee/l07_s2.mp3": {
-      "sha256": "509210fbe44d74aaf09177d9ba3971115c087f346afe2091184d1f2fb0acda14",
-      "md5": "d315bda8707db0d3c6e0c84d7ec732da",
-      "bytes": 94508,
-      "mtimeMs": 1796233631789,
-      "uploadedAt": "2026-12-02T17:47:36.233Z"
+      "sha256": "5957cdf15f50534f67d8e150e8addeedc0737b362ab9761bdd55dfd20aee9844",
+      "md5": "64ccbe3db5a3b9d9ad35a961df63ee37",
+      "bytes": 80876,
+      "mtimeMs": 1797243527997,
+      "uploadedAt": "2026-12-14T10:25:50.006Z"
     },
     "audio/visual_sheets/eee/l07_s5.mp3": {
-      "sha256": "e94eb31311a98a7d666ccb9bbe1da295158e1ca70acd8f3861ad006107b7eaf5",
-      "md5": "8f3d4e91802f397bab9c8c84b64953e7",
-      "bytes": 87404,
-      "mtimeMs": 1796233632882,
-      "uploadedAt": "2026-12-02T17:47:36.354Z"
+      "sha256": "b486742eebf806d0dcf6705f45ea26102c4987fb259071a5b41e6a41183c1896",
+      "md5": "bc7d9ede7ff722aecb1551a91bf4362c",
+      "bytes": 80396,
+      "mtimeMs": 1797243535104,
+      "uploadedAt": "2026-12-14T10:25:50.035Z"
     },
     "audio/visual_sheets/eee/l07_s4.mp3": {
-      "sha256": "5b320e234a35fcfe49142ac0d54cf4cf4de4094ed66c50fa34a5d1c53a956bf6",
-      "md5": "20222ab6329c21e504fbffa300130c27",
-      "bytes": 92588,
-      "mtimeMs": 1796233632490,
-      "uploadedAt": "2026-12-02T17:47:36.241Z"
+      "sha256": "0c26d1a3b8ff619d3fa231c3798a7bbc7a325b039546fccc8a5e8cae0384a858",
+      "md5": "dec1705e80dc3bf24b27f2b1f34b98bf",
+      "bytes": 90956,
+      "mtimeMs": 1797243531680,
+      "uploadedAt": "2026-12-14T10:25:49.954Z"
     },
     "audio/visual_sheets/eee/l07_takeaway.mp3": {
-      "sha256": "967f2efeba18637cc1c52b8f91824753c1f748e9a9a3a14c8337c02ae4404dd4",
-      "md5": "64e00e73b2e09001dab16e33034fab64",
-      "bytes": 70508,
-      "mtimeMs": 1796233615737,
-      "uploadedAt": "2026-12-02T17:47:36.392Z"
+      "sha256": "76eefe50850913ab824c3845d328599c7fc69c94dc357e5d324e6a9985deae5c",
+      "md5": "c2547144d6544851f89a1a2fa15a8c42",
+      "bytes": 73100,
+      "mtimeMs": 1797243542495,
+      "uploadedAt": "2026-12-14T10:25:50.005Z"
     },
     "audio/visual_sheets/eee/l08_s2.mp3": {
       "sha256": "b3ed4ef10f822ba844c4f48acae6576833c2167d8d9b02636cf494b4656af7f6",
@@ -40079,11 +40079,11 @@
       "uploadedAt": "2026-11-30T09:24:22.110Z"
     },
     "audio/visual_sheets/eee/l07_s6.mp3": {
-      "sha256": "50f7d7ffa357455c8458e3b7c6f1232714b485fd41d160b33205a912543945e1",
-      "md5": "2b0911431afb86ba92515549353dbe18",
-      "bytes": 78476,
-      "mtimeMs": 1796233633274,
-      "uploadedAt": "2026-12-02T17:47:36.260Z"
+      "sha256": "c271b65f5a711bb8b1047355d23f619d6afd78a3d87cfb07b5494737d4294f16",
+      "md5": "2846c7afbd36056a2cc4d72ac1c32259",
+      "bytes": 82988,
+      "mtimeMs": 1797243539629,
+      "uploadedAt": "2026-12-14T10:25:50.005Z"
     },
     "audio/visual_sheets/eee/l08_s4.mp3": {
       "sha256": "589334d497a1d13e8879a52a9d57b7da949c518ee696cf4ea626ea824733a77d",
@@ -40149,11 +40149,11 @@
       "uploadedAt": "2026-11-30T09:24:22.177Z"
     },
     "audio/visual_sheets/eee/l06_s5.mp3": {
-      "sha256": "53ae4438ac7f1d916aec2aae85838bf781f2fcc2384f3a78bf907d2f0b1691ee",
-      "md5": "dc1ced7cc05a37ccd8e89c5eeb7cdf1c",
-      "bytes": 100172,
-      "mtimeMs": 1795123883211,
-      "uploadedAt": "2026-11-30T09:24:22.182Z"
+      "sha256": "ad26f444759b6f977bc866536d449f55b7e4e071096e28ab6d7549785c8206c0",
+      "md5": "69682e349ff8d39f9d27097386e7bfda",
+      "bytes": 89804,
+      "mtimeMs": 1797243520643,
+      "uploadedAt": "2026-12-14T10:25:49.913Z"
     },
     "audio/visual_sheets/eee/l09_s4.mp3": {
       "sha256": "f745f4e666c0513a972a5ab78f7ab736e75b7d049ae3ecec095c9ae1085a4851",
@@ -194840,6 +194840,125 @@
       "bytes": 1711900,
       "mtimeMs": 1797237879407,
       "uploadedAt": "2026-12-14T08:44:44.929Z"
+    },
+    "audio/source_tours/us_civil_rights_unit_cover_score.mp3": {
+      "sha256": "16aa149cddbe6ccc8b6271de093bfb5422e9a3542b0274b7655431947eca9d0a",
+      "md5": "51a0ee9f619847aa1463524433505bab",
+      "bytes": 1694973,
+      "mtimeMs": 1797241428573,
+      "uploadedAt": "2026-12-14T09:44:02.630Z"
+    },
+    "audio/source_tours/interwar_ww2_unit_cover_voice.mp3": {
+      "sha256": "f2ce0195dfb89209f07a8adabbed5f8eb3b1742b6819311854160f896003f8ce",
+      "md5": "abc7cb615575c697c9334e02ff9710f8",
+      "bytes": 1126700,
+      "mtimeMs": 1797241061040,
+      "uploadedAt": "2026-12-14T09:44:02.631Z"
+    },
+    "audio/source_tours/age_of_revolutions_unit_cover_score.mp3": {
+      "sha256": "1c984626f360ecd1286619aa1f4f0e8b602aa4c3ba39ee1fada44ebcc1e1e120",
+      "md5": "24cb1e4ca3f95b4eefda61896a89f03e",
+      "bytes": 1662685,
+      "mtimeMs": 1797241231323,
+      "uploadedAt": "2026-12-14T09:44:02.631Z"
+    },
+    "audio/source_tours/interwar_ww2_unit_cover_score.mp3": {
+      "sha256": "87b09189de34f769396b599ddf3463eee0466265d316dbdc0d66b3941433c1eb",
+      "md5": "55068797685688a2285a00cd93055532",
+      "bytes": 1689957,
+      "mtimeMs": 1797241093149,
+      "uploadedAt": "2026-12-14T09:44:02.679Z"
+    },
+    "audio/source_tours/age_of_revolutions_unit_cover_voice.mp3": {
+      "sha256": "e9d78ce3d1402f1774e0560729cbf3e4eeaa238ae39f1cdc565bcba5862cfb0e",
+      "md5": "da5367fa0253ea4e207fda95b5e26abf",
+      "bytes": 1108652,
+      "mtimeMs": 1797241196582,
+      "uploadedAt": "2026-12-14T09:44:02.703Z"
+    },
+    "audio/source_tours/us_civil_rights_unit_cover_voice.mp3": {
+      "sha256": "fbca75e65508ea910207a691dcffc0d21aed93ad8acafc82c2b47569f2ba03f7",
+      "md5": "3062e3509c64d0948f4ec845e9928e2e",
+      "bytes": 1130156,
+      "mtimeMs": 1797241389471,
+      "uploadedAt": "2026-12-14T09:44:02.872Z"
+    },
+    "audio/sources/eee/lesson_2_1_sA.mp3": {
+      "sha256": "41ddd924ff422c4689d5c287d76a174abc96cf4cbfb3b4d3d2220bf6d9d9b914",
+      "md5": "975af1ba5baa057930869dacad357f96",
+      "bytes": 77804,
+      "mtimeMs": 1797243937142,
+      "uploadedAt": "2026-12-14T10:25:49.660Z"
+    },
+    "audio/sources/eee/lesson_1_4_sA.mp3": {
+      "sha256": "7f51c65254ff55ffea89a7dfec1cc6cf554622cab17377fe69ba2cf9a2cda325",
+      "md5": "85df60aa04074e51792a66732beb9b14",
+      "bytes": 79340,
+      "mtimeMs": 1797243936775,
+      "uploadedAt": "2026-12-14T10:25:49.663Z"
+    },
+    "audio/sources/eee/lesson_2_1_sD.mp3": {
+      "sha256": "da3a5a70cb7ddc77da574fb2fb99d27fe203341c4968284c9a01f0c898bbe02b",
+      "md5": "28397e1c823c7c42d479495ef25c4ee0",
+      "bytes": 73292,
+      "mtimeMs": 1797243937523,
+      "uploadedAt": "2026-12-14T10:25:49.695Z"
+    },
+    "audio/sources/eee/lesson_2_1_sB.mp3": {
+      "sha256": "57b365bf787bdfc89a15eaa61f8c1cba32ab69777a2dbe48292263f51bf536e2",
+      "md5": "96fadb444e76c605f1b15b69a83613c9",
+      "bytes": 73868,
+      "mtimeMs": 1797243931571,
+      "uploadedAt": "2026-12-14T10:25:49.698Z"
+    },
+    "audio/sources/eee/lesson_1_1_sB.mp3": {
+      "sha256": "c330888598767daad76b77cd31a3c051cf89984a1e91a162ccdf9db515d874d8",
+      "md5": "e3eca0a9e214185e5271eb168adef157",
+      "bytes": 77420,
+      "mtimeMs": 1797243931217,
+      "uploadedAt": "2026-12-14T10:25:49.722Z"
+    },
+    "audio/sources/eee/lesson_2_2_sB.mp3": {
+      "sha256": "dc53d08142d22b4085a4066633d2279456f0766b930609858a1795e9d007b5b3",
+      "md5": "f904c7d27ad39afb449f5b634fda66c2",
+      "bytes": 89324,
+      "mtimeMs": 1797243932274,
+      "uploadedAt": "2026-12-14T10:25:49.749Z"
+    },
+    "audio/sources/eee/lesson_2_2_sC.mp3": {
+      "sha256": "3e951f25081777b1b685ec0921728797e5b4d0caaad6f6d52fae16d7ca16d63b",
+      "md5": "08a281dc8a95d5201c1f111a321cd05e",
+      "bytes": 68972,
+      "mtimeMs": 1797243932680,
+      "uploadedAt": "2026-12-14T10:25:49.761Z"
+    },
+    "audio/sources/eee/lesson_3_4_sA.mp3": {
+      "sha256": "4ca7e7c9fbb3eb9c92105daf1d02c992a467758ad651743f7ef31c0662c536a8",
+      "md5": "24bfdd35654672b8d1e962202fa4903a",
+      "bytes": 112556,
+      "mtimeMs": 1797243937964,
+      "uploadedAt": "2026-12-14T10:25:49.771Z"
+    },
+    "audio/sources/eee/lesson_2_3_sE.mp3": {
+      "sha256": "774b2ed93e52bb1bc68613e58d0304f0bd592ccc714fac70c25d53bd7dc4ec2b",
+      "md5": "d6ee9c1b6d570ce40502e418235099dd",
+      "bytes": 66956,
+      "mtimeMs": 1797243933030,
+      "uploadedAt": "2026-12-14T10:25:49.786Z"
+    },
+    "audio/sources/eee/lesson_3_3_sD.mp3": {
+      "sha256": "02d3cd5bd81a2685280c0e79bcb4051ef4bcfb582d29fb9621439675793bb080",
+      "md5": "a1fcf3f84c8524a751781248e24f0df4",
+      "bytes": 96524,
+      "mtimeMs": 1797243933432,
+      "uploadedAt": "2026-12-14T10:25:49.789Z"
+    },
+    "audio/sources/eee/lesson_2_2_sA.mp3": {
+      "sha256": "30232fa90ed68de21ce832d4dc668536a934a401b5fa399dca87d1de73e96406",
+      "md5": "393b8056624f74db7c3db881a634db85",
+      "bytes": 72812,
+      "mtimeMs": 1797243931898,
+      "uploadedAt": "2026-12-14T10:25:49.849Z"
     }
   }
 }

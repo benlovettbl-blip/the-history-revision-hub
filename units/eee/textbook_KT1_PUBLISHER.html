@@ -577,33 +577,58 @@
     }
 
     .eq-bar {
-      margin-top: 5px;
+      margin-top: 6px;
       background: var(--acc-tint);
       border: 1px solid var(--acc-soft);
-      border-left: 3.5px solid var(--acc);
+      border-left: 4px solid var(--acc);
       border-radius: 4px;
-      padding: 3.5px 8px;
+      padding: 5.5px 10px;
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 9px;
     }
     .eq-pill {
       background: var(--acc);
       color: #ffffff;
-      font-size: 6.3pt;
+      font-size: 7.0pt;
       font-weight: 900;
       letter-spacing: 0.07em;
-      padding: 1.5px 6px;
+      padding: 2.5px 7px;
       border-radius: 3px;
       white-space: nowrap;
     }
     .eq-txt {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
-      font-weight: 700;
-      font-size: 9.0pt;
+      font-weight: 800;
+      font-size: 11.4pt;
       color: var(--navy);
-      line-height: 1.25;
+      line-height: 1.24;
+    }
+    .lesson-prologue {
+      margin-top: 5px;
+      padding: 4px 2px 5px 9px;
+      border-left: 2.5px solid #000000;
+      border-bottom: 1px solid #cbd5e1;
+      background: transparent;
+    }
+    .prologue-kicker {
+      display: inline;
+      font-size: 6.4pt;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #000000;
+      margin-right: 6px;
+    }
+    .prologue-txt {
+      display: inline;
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.3pt;
+      line-height: 1.34;
+      color: #000000;
+      margin: 0;
     }
 
     .prose-wrap {
@@ -678,7 +703,7 @@
       font-size: 9.2pt;
       color: var(--acc-dark);
       margin-bottom: 4.5px;
-      line-height: 1.28;
+      line-height: 1.32;
     }
     .spread-stage-q-bottom {
       break-before: avoid;
@@ -916,14 +941,30 @@
     }
     .quiz-ol li { margin-bottom: 3px; }
     .quiz-ol li:last-child { margin-bottom: 0; }
-  </style>
+  
+    .page-cover .cover-top-bar,
+    .page-cover .cover-top-bar *,
+    .page-cover .cover-kicker,
+    .page-cover .meta-chip,
+    .page-cover .cover-art-cap,
+    .page-cover .syn-tag,
+    .page-cover .dir-sub-note,
+    .page-cover .dir-table th,
+    .page-cover .ftr,
+    .page:last-of-type .subpage-kicker,
+    .page:last-of-type .subpage-num small,
+    .page:last-of-type .quiz-e-pill,
+    .page:last-of-type .quiz-card-loc,
+    .page:last-of-type .ftr {
+      font-size: 7.55pt !important;
+    }</style>
 </head>
 <body>
 
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
-        <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
+        <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
@@ -997,7 +1038,7 @@
               <div class="dir-title" style="font-size: 11.97pt;">Challenge to the Religious Settlement</div>
               <div class="dir-eq" style="font-size: 10.49pt;">Why did opposition from Puritan zealots and Catholic traditionalists test Elizabeth’s middle way during the 1560s?</div>
             </td>
-            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">Puritan Objections</td>
+            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1558–1569</td>
             <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">pp. 8–9</td>
           </tr>
 
@@ -1016,7 +1057,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)</span>
+      <span>HistoryStep · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)</span>
       <span class="pg">Page 1 / 12</span>
     </footer>
   </section>
@@ -1133,7 +1174,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Queen, Government &amp; Religion · Key Figures &amp; Terminology Dossier</span>
+      <span>HistoryStep · Queen, Government &amp; Religion · Key Figures &amp; Terminology Dossier</span>
       <span class="pg">Page 2 / 12</span>
     </footer>
   </section>
@@ -1319,7 +1360,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Queen, Government &amp; Religion · Master Chronological Spine</span>
+      <span>HistoryStep · Queen, Government &amp; Religion · Master Chronological Spine</span>
       <span class="pg">Page 3 / 12</span>
     </footer>
   </section>
@@ -1371,37 +1412,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why was Elizabeth’s position so insecure at home and abroad in 1558?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">In November 1558, twenty-five-year-old Elizabeth Tudor inherited an English Crown burdened by £300,000 of debt, religious strife, and steep foreign interest rates. Without a standing army or paid police force, the unmarried young queen faced perilous questions over her survival and authority.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.17pt;">Accession of Elizabeth I</span>
+              <span class="block-title" style="font-size: 10.13pt;">Accession of Elizabeth I</span>
               <span class="block-date">17 NOV 1558</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.73; margin-bottom: 13.2px;">In November 1558, twenty-five-year-old <strong>Elizabeth Tudor</strong> ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a <strong>£300,000 Crown debt</strong> from war and coin debasement.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.73; margin-bottom: 0px;">Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on the Antwerp Exchange in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman <strong>Sir William Cecil</strong> as Principal Secretary on accession day, forging a forty-year political partnership.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 12.5px;">On 17 November 1558, riders reached Hatfield House to tell twenty-five-year-old <strong>Elizabeth Tudor</strong> that her Catholic half-sister, Mary I, was dead. Taught by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet <strong>Elizabethan England in 1558</strong> faced a divided society and government, deep religious divisions, and a <strong>£300,000 Crown debt</strong> from foreign war.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 0px;">Royal income stood at barely £286,000 a year, forcing officials to borrow on the Antwerp Exchange in Flanders at steep 14% interest. Determined to fix these financial weaknesses at once, Elizabeth made trusted Protestant <strong>Sir William Cecil</strong> Principal Secretary that same day, starting a forty-year partnership.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>1.</strong> Why did inherited debt and foreign loans create a crisis in 1558?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>1.</strong> Why did inherited debt and foreign loans create a crisis in 1558?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.17pt;">Features of Elizabethan Government</span>
+              <span class="block-title" style="font-size: 10.13pt;">Features of Elizabethan Government</span>
               <span class="block-date">NOV–DEC 1558</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.73; margin-bottom: 13.2px;">Tudor government rested on belief in the divine right of kings, yet Elizabeth had no standing army or paid police force. Instead, she ruled from the <strong>Royal Court</strong> through a compact 19-Man Council of senior nobles and experienced officials called the <strong>Privy Council</strong>. Meeting almost daily at Whitehall, councillors managed national defence, Crown finances, foreign diplomacy, and law enforcement.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.73; margin-bottom: 0px;">To keep ambitious nobles loyal, Elizabeth balanced rival factions so courtiers like <strong>Sir William Cecil</strong> and childhood favourite <strong>Robert Dudley</strong> could never dominate policy alone. She rewarded loyal service through <strong>patronage</strong>, granting coveted offices, Crown land leases, and trade monopolies over goods like sweet wine. Because every reward flowed from the Queen, patronage cemented loyalty while protecting royal authority.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 12.5px;">Tudor government rested on belief in the divine right of kings, yet Elizabeth had no standing army or paid police force. Instead, she ruled from the <strong>Royal Court</strong> through a compact 19-man <strong>Privy Council</strong> of senior nobles and skilled officials. Meeting almost daily at Whitehall, councillors ran defence, Crown finances, foreign diplomacy, and law and order.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.71; margin-bottom: 0px;">Elizabeth kept ambitious nobles loyal by balancing rival factions so courtiers like <strong>Sir William Cecil</strong> and <strong>Robert Dudley</strong> could never rule alone. She rewarded service through <strong>patronage</strong>, granting coveted offices, Crown land leases, and trade monopolies over goods like sweet wine. Because every reward came from the Queen, patronage bound elites directly to her.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>2.</strong> How did Elizabeth use patronage and factions to control her court?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>2.</strong> How did Elizabeth use patronage and factions to control her court?</div>
           </div>
       </div>
     </div>
@@ -1409,7 +1455,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: Challenges of Gender &amp; Legitimacy · Stage 4: Parliament &amp; Local Government · Stage 5: Foreign Threats: France &amp; Scotland</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01: The Situation on Elizabeth’s Accession</span>
+      <span>HistoryStep · Enquiry 01: The Situation on Elizabeth’s Accession</span>
       <span class="pg">Page 4 / 12</span>
     </footer>
   </section>
@@ -1423,7 +1469,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">EARLY ELIZABETHAN ENGLAND · KT1: QUEEN, GOVERNMENT &amp; RELIGION (1558–1569)</div>
-          <h2 class="hdr-h2">The Situation on Elizabeth’s Accession — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">The Situation on Elizabeth’s Accession — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1558–1560</div>
       </div>
@@ -1432,52 +1478,52 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.81pt;">Challenges of Gender &amp; Legitimacy</span>
+              <span class="block-title" style="font-size: 10pt;">Challenges of Gender &amp; Legitimacy</span>
               <span class="block-date">DEC 1558</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.63; margin-bottom: 7.6px;">From her first week as Queen, Elizabeth faced deep doubts over her <strong>gender</strong>, marriage, and legitimacy. Sixteenth-century men widely doubted a woman could command armies, and Scottish Protestant preacher John Knox published a fierce attack on female rulers in 1558. Devout Catholics also viewed Henry VIII’s marriage to <strong>Anne Boleyn</strong> as invalid because the Pope had never annulled his first marriage.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.63; margin-bottom: 0px;">Those doubts echoed Henry VIII’s own <strong>1536 Succession Act</strong>, passed after Anne Boleyn’s execution, even though his 1544 law restored Elizabeth to the succession. Celebrated later as the <strong>Virgin Queen</strong>, the unmarried monarch guarded her independence closely. Meanwhile, anxious MPs begged her to marry and produce a <strong>Protestant heir</strong>, fearing sudden royal illness could plunge England into civil war.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">From her first week as Queen, Elizabeth faced sharp doubts over her <strong>gender</strong>, <strong>marriage</strong>, and <strong>legitimacy</strong>. Most men doubted a woman could command armies, and Scottish preacher John Knox attacked female rulers in print in 1558. Devout Catholics also saw Henry VIII’s marriage to <strong>Anne Boleyn</strong> as invalid because the Pope had never ended his first marriage.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Those doubts echoed Henry VIII’s <strong>1536 Succession Act</strong>, even though his 1544 law restored Elizabeth to the throne. Later hailed as the <strong>Virgin Queen</strong>, Elizabeth guarded her power by refusing to wed. Still, anxious MPs begged her to marry and produce a <strong>Protestant heir</strong>, fearing royal death could spark civil war.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>3.</strong> Why did doubts over gender, marriage, and legitimacy threaten rule?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>3.</strong> Why did doubts over gender, marriage, and legitimacy threaten rule?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.81pt;">Parliament &amp; Local Government</span>
+              <span class="block-title" style="font-size: 10pt;">Parliament &amp; Local Government</span>
               <span class="block-date">JAN–MAY 1559</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.63; margin-bottom: 7.6px;">Elizabethan society followed the <strong>Great Chain of Being</strong>, ranking monarch, nobles, gentry, yeomen, tenant farmers, and landless labourers in strict order. Without a paid civil service, the Crown relied on noble <strong>Lords Lieutenant</strong> for county defence. Unpaid gentry <strong>Justices of the Peace</strong> (JPs) ran local courts and poor relief.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.63; margin-bottom: 0px;"><strong>Parliament</strong> was not a permanent governing body, but an occasional assembly of Lords and MPs summoned only when Elizabeth needed new statutes or war taxes. The Queen firmly barred MPs from debating royal prerogative matters such as marriage, religion, and foreign policy. Even so, ancient custom meant <strong>extraordinary taxation required parliamentary consent</strong>, giving the House of Commons real financial leverage.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">English society followed the <strong>Great Chain of Being</strong>, ranking monarch, nobles, gentry, yeomen, tenant farmers, and landless labourers in strict order. With no paid civil service, the Crown relied on noble <strong>Lords Lieutenant</strong> for county defence. Unpaid local gentry served as <strong>Justices of the Peace</strong> (JPs) to run courts and poor relief.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;"><strong>Parliament</strong> was not a permanent council, but an assembly of Lords and MPs called only when Elizabeth needed new laws or war taxes. She barred MPs from debating royal powers over marriage, religion, and foreign policy. Even so, <strong>extraordinary taxation needed parliamentary consent</strong>, giving the Commons real leverage.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>4.</strong> Why did the Crown rely on Parliament and unpaid local gentry?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>4.</strong> Why did the Crown rely on Parliament and unpaid local gentry?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.81pt;">Foreign Threats: France &amp; Scotland</span>
+              <span class="block-title" style="font-size: 10pt;">Foreign Threats: France &amp; Scotland</span>
               <span class="block-date">1559–1560</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.63; margin-bottom: 7.6px;">Urgent challenges at home were matched by a dangerous <strong>French threat</strong> from abroad in 1558. Fighting alongside Catholic Spain during Mary I’s reign, England had surrendered <strong>Calais</strong> in January 1558. Losing England’s last foothold on the French coast humiliated Tudor pride and left southern harbours exposed across the narrow English Channel.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.63; margin-bottom: 0px;">Worse still, France’s old <strong>Auld Alliance</strong> with Scotland stationed seasoned French garrisons under Catholic Regent <strong>Mary of Guise</strong> along England’s northern border. Her daughter, <strong>Mary, Queen of Scots</strong>, was married to the French Dauphin Francis and displayed the English royal arms to claim Elizabeth’s crown. Sending English aid to Scottish Protestants in 1560 drove French troops out, easing encirclement while religious divisions awaited settlement.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">Urgent problems at home were matched by a sharp <strong>French threat</strong> abroad in 1558. Fighting alongside Catholic Spain under Mary I, England had lost <strong>Calais</strong> in January 1558. Losing England’s last port in France bruised national pride and left southern harbours exposed across the narrow English Channel.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Worse still, France’s old <strong>Auld Alliance</strong> with Scotland placed French troops under Catholic Regent <strong>Mary of Guise</strong> on England’s northern border. Her daughter, <strong>Mary, Queen of Scots</strong>, was wed to the French Dauphin Francis and quartered England’s royal arms to claim Elizabeth’s throne. English aid to Scottish Protestants drove French troops out in 1560, easing encirclement as religious division loomed.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.58pt;"><strong>5.</strong> Why did losing Calais and the Auld Alliance create encirclement?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>5.</strong> Why did losing Calais and the Auld Alliance create encirclement?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01: The Situation on Elizabeth’s Accession</span>
+      <span>HistoryStep · Enquiry 01: The Situation on Elizabeth’s Accession</span>
       <span class="pg">Page 5 / 12</span>
     </footer>
   </section>
@@ -1529,37 +1575,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did Elizabeth’s 1559 Religious Settlement try to unite a divided country?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">In autumn 1558, England remained deeply split after twenty-five years of fierce swings between Rome and Protestant reform. As returning Geneva exiles pressed for plain worship while conservative northern lords defended the Latin Mass, Elizabeth risked civil war whichever side she chose.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 15.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.38pt;">Religious Divisions in 1558</span>
+              <span class="block-title" style="font-size: 10.07pt;">Religious Divisions in 1558</span>
               <span class="block-date">NOV 1558–JAN 1559</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 14.3px;">In autumn 1558, Elizabeth inherited a kingdom divided by twenty-five years of religious swings between Rome and Protestantism. Across northern and western shires, conservative earls and northern gentry clung to the Latin Mass, saintly images, and papal authority. By contrast, merchants and artisans in <strong>London</strong>, <strong>East Anglia</strong>, and south-eastern ports welcomed Protestant reform carried along European trade routes.</p>
-<p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 0px;">After Mary I burned nearly three hundred Protestants, zealous Geneva exiles—Marian exiles returning from Calvinist Switzerland—demanded vernacular scripture and plain parish worship. Yet twenty-six conservative <strong>Marian bishops</strong> still sat in the House of Lords ready to block Protestant bills, convincing Elizabeth to seek a cautious middle-way <strong>religious settlement</strong>.</p>
+              <p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 12px;">In autumn 1558, Elizabeth took over a realm torn by twenty-five years of swings between Rome and Protestant reform. In northern and western shires, conservative earls and gentry clung to the Latin Mass, church statues, and papal rule. By contrast, merchants and artisans in <strong>London</strong>, <strong>East Anglia</strong>, and south-eastern ports backed reform carried along European trade routes.</p>
+<p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 0px;">After Mary I burned nearly three hundred Protestants, returning <strong>Marian exiles</strong> from Calvinist Geneva demanded plain worship and English Bibles. Yet twenty-six conservative <strong>Marian bishops</strong> still sat in the House of Lords ready to block Protestant bills. Facing both sides, Elizabeth sought a cautious middle-way <strong>religious settlement</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.03pt;"><strong>1.</strong> Why did England’s religious divisions require a cautious compromise?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.85pt;"><strong>1.</strong> Why did England’s religious divisions require a cautious compromise?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.38pt;">The Act of Supremacy</span>
+              <span class="block-title" style="font-size: 10.07pt;">The Act of Supremacy</span>
               <span class="block-date">MAY 1559</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 14.3px;">In May 1559, Parliament passed the <strong>Act of Supremacy</strong>, breaking legal ties with the Pope in Rome and restoring royal control over the <strong>Church of England</strong>. Hoping to calm moderate Catholics and quieten male critics who disliked a woman heading the Church, Elizabeth chose a careful title. She named herself <strong>Supreme Governor of the Church of England</strong> rather than ‘Supreme Head’.</p>
-<p class="prose-p" style="font-size: 14.1pt; line-height: 1.76; margin-bottom: 0px;">Every bishop, parish priest, judge, and royal official had to swear the <strong>Oath of Supremacy</strong> recognising the Queen’s spiritual authority or lose office. <strong>All Catholic bishops except one</strong>—twenty-six of the twenty-seven bishops—refused and were dismissed, letting Elizabeth appoint Protestant replacements. Crucially, <strong>roughly 8,000 ordinary parish priests</strong> swore the oath, keeping familiar vicars in almost every village.</p>
+              <p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 12px;">In May 1559, Parliament passed the <strong>Act of Supremacy</strong>, cutting legal ties with the Pope in Rome and restoring royal control over the <strong>Church of England</strong>. Elizabeth wanted to calm moderate Catholics and quieten male critics who disliked a woman heading the Church. She therefore named herself <strong>Supreme Governor</strong> of the Church of England rather than ‘Supreme Head’.</p>
+<p class="prose-p" style="font-size: 13.85pt; line-height: 1.69; margin-bottom: 0px;">Every bishop, priest, judge, and royal official had to swear the <strong>Oath of Supremacy</strong> or lose office. <strong>All Catholic bishops except one</strong> refused, allowing Elizabeth to appoint Protestant leaders in their place. Crucially, <strong>roughly 8,000 parish priests</strong> swore the oath, keeping familiar vicars in almost every village.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.03pt;"><strong>2.</strong> Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.85pt;"><strong>2.</strong> Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?</div>
           </div>
       </div>
     </div>
@@ -1567,7 +1618,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: The Act of Uniformity · Stage 4: The Royal Injunctions · Stage 5: Enforcing the Settlement &amp; Church Role</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02: The 'Settlement' of Religion</span>
+      <span>HistoryStep · Enquiry 02: The 'Settlement' of Religion</span>
       <span class="pg">Page 6 / 12</span>
     </footer>
   </section>
@@ -1581,7 +1632,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">EARLY ELIZABETHAN ENGLAND · KT1: QUEEN, GOVERNMENT &amp; RELIGION (1558–1569)</div>
-          <h2 class="hdr-h2">The 'Settlement' of Religion — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">The 'Settlement' of Religion — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1559–1560</div>
       </div>
@@ -1590,52 +1641,52 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.02pt;">The Act of Uniformity</span>
+              <span class="block-title" style="font-size: 10.13pt;">The Act of Uniformity</span>
               <span class="block-date">MAY 1559</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Alongside royal supremacy, Parliament passed the <strong>Act of Uniformity</strong> in May 1559 to establish one standard service across every parish. Every church had to use a revised English <strong>Book of Common Prayer</strong>, and every subject had to attend Sunday worship. Anyone staying away was fined twelve pence—one shilling—each week as a Catholic <strong>recusant</strong>, with fines given to the parish poor.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">To win over moderates who had <strong>accepted the Oath of Supremacy</strong>, the prayer book blended Protestant and traditional Catholic communion sentences together. Worshippers could understand the bread and wine either as Christ’s real presence or as a simple remembrance meal. Meanwhile, the Ornaments Rubric kept traditional clerical robes and church ornaments, reassuring conservative country parishes.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Alongside royal control, Parliament passed the <strong>Act of Uniformity</strong> in May 1559 to set one standard service in every parish. All churches had to use a revised English <strong>Book of Common Prayer</strong>, and every subject had to attend Sunday worship. Anyone absent paid a <strong>one shilling</strong> (twelve pence) fine each week as a <strong>recusant</strong>, given to the parish poor.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">To win over moderates who accepted the Oath, the prayer book blended Protestant and Catholic communion words. Worshippers could treat bread and wine either as Christ’s real body or as a simple memorial meal. Meanwhile, the Ornaments Rubric kept traditional robes and plate, reassuring country parishes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>3.</strong> How did the Act of Uniformity balance Protestant and Catholic worship?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>3.</strong> How did the Act of Uniformity balance Protestant and Catholic worship?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.02pt;">The Royal Injunctions</span>
+              <span class="block-title" style="font-size: 10.13pt;">The Royal Injunctions</span>
               <span class="block-date">SUMMER 1559</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">In summer 1559, Sir William Cecil issued fifty-seven <strong>Royal Injunctions</strong> giving parish clergy clear rules to enforce Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy at least four times a year and condemn papal authority. Parishes also had to place an <strong>English Bible</strong> in every church alongside plain scripture commentaries.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">To curb traditional Catholic devotion, the Injunctions outlawed <strong>pilgrimages</strong> to shrines, ‘feigned’ miracles, and burning candles before carved statues. Yet Elizabeth kept traditional hymns, kneeling for prayer, and the white linen <strong>surplice</strong> worn by parish priests. Nationwide <strong>Royal Visitations</strong> soon inspected dioceses to enforce clerical conduct.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">In summer 1559, Sir William Cecil issued fifty-seven <strong>Royal Injunctions</strong> giving parish clergy clear rules to run Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy four times a year and reject papal rule. Every parish also had to place an <strong>English Bible</strong> in church alongside plain scripture guides.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">To curb traditional Catholic devotion, the Injunctions banned <strong>pilgrimages</strong>, ‘feigned’ miracles, and burning candles before carved statues. Yet Elizabeth kept church hymns, kneeling for prayer, and the white linen <strong>surplice</strong> worn by priests. Nationwide <strong>Royal Visitations</strong> soon inspected dioceses to check clerical conduct.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>4.</strong> How did the 57 Royal Injunctions regulate local parish worship?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> How did the 57 Royal Injunctions regulate local parish worship?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.02pt;">Enforcing the Settlement &amp; Church Role</span>
+              <span class="block-title" style="font-size: 10.13pt;">Enforcing the Settlement &amp; Church Role</span>
               <span class="block-date">1559–1560s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 7.6px;">Between summer and autumn 1559, 125 royal commissioners conducted <strong>visitations</strong> across England and Wales, giving the settlement immediate local impact. Visitors administered <strong>The Oath of Supremacy</strong> and checked churchwardens were collecting the <strong>one shilling</strong> (12 pence) recusancy fine. Only around 400 clergy resigned or were dismissed nationwide, giving the new Church a peaceful start.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.63; margin-bottom: 0px;">In everyday village life, the <strong>Church of England</strong> played a vital role in society far beyond Sunday worship. Bishops’ <strong>church courts</strong> policed local morality by prosecuting slander, heresy, and sabbath-breaking. Every Sunday, parish clergy also read set sermons from The Book of Homilies preaching obedience to the Queen.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Between summer and autumn 1559, 125 royal commissioners carried out <strong>visitations</strong> across England and Wales to test local loyalty. Visitors gave the <strong>Oath of Supremacy</strong> and checked churchwardens were collecting the <strong>one shilling</strong> recusancy fine. Only around 400 clergy resigned or lost their posts, giving the new Church a calm start.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Beyond Sunday prayers, the <strong>Church of England</strong> played a major role in daily society. Bishops’ <strong>church courts</strong> policed village morals by trying slander, heresy, and Sunday work, while parish priests read sermons from <em>The Book of Homilies</em> urging loyalty. Yet outward calm masked deep anger among zealous Protestants and loyal Catholics alike.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>5.</strong> How did visitations and the Church of England enforce daily order?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>5.</strong> How did visitations and the Church of England enforce daily order?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02: The 'Settlement' of Religion</span>
+      <span>HistoryStep · Enquiry 02: The 'Settlement' of Religion</span>
       <span class="pg">Page 7 / 12</span>
     </footer>
   </section>
@@ -1651,7 +1702,7 @@
           <div class="hdr-kt">EARLY ELIZABETHAN ENGLAND · KT1: QUEEN, GOVERNMENT &amp; RELIGION (1558–1569)</div>
           <h2 class="hdr-h2">Challenge to the Religious Settlement</h2>
         </div>
-        <div class="hdr-dt">Puritan Objections</div>
+        <div class="hdr-dt">1558–1569</div>
       </div>
 
       <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
@@ -1687,37 +1738,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why did opposition from Puritan zealots and Catholic traditionalists test Elizabeth’s middle way during the 1560s?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">By the mid-1560s, Elizabeth's new Church settlement stood under fire from zealous Protestants returning from Geneva who condemned crucifixes and white surplices as ungodly. Balancing Puritan bishops in London against powerful Catholic nobles in the North left the Crown walking a perilous tightrope.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14.2px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.17pt;">The Nature of the Puritan Challenge</span>
+              <span class="block-title" style="font-size: 9.97pt;">The Nature of the Puritan Challenge</span>
               <span class="block-date">Puritan Objections</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 12.8px;">Zealous Protestants known as <strong>Puritans</strong> wanted to purify the English Church of every Catholic trace. Returning <strong>Protestant exiles</strong> shaped by Calvinist Geneva attacked <strong>crucifixes</strong>, statues, and ornate robes as ungodly idols. Above all, newly appointed Puritan bishops hated the silver crucifix kept inside Elizabeth’s own Royal Chapel.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 0px;">When Puritan bishops threatened to resign rather than worship before a carved image, Elizabeth quietly removed her chapel crucifix because she lacked Protestant replacements. Yet she refused to let the <strong>Puritan challenge</strong> strip away traditional church authority or parish ceremonies. Outside London and university towns, the wider English countryside barely supported radical Puritan reform.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 11.3px;">Zealous Protestants known as <strong>Puritans</strong> wanted to cleanse the English Church of every Catholic trace. Returning <strong>Protestant exiles</strong> shaped by Calvinist Geneva attacked <strong>crucifixes</strong>, statues, and fine robes as ungodly idols. Above all, newly appointed Puritan bishops hated the silver crucifix kept in Elizabeth’s own Royal Chapel.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 0px;">When Puritan bishops threatened to quit rather than bow before a carved image, Elizabeth quietly removed her chapel crucifix because she lacked Protestant replacements. Yet she refused to let the <strong>Puritan challenge</strong> strip away traditional church order or parish rites. Outside London and university towns, most rural parishes had little taste for radical reform.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>1.</strong> Why did Puritan demands over crucifixes challenge royal authority?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.6pt;"><strong>1.</strong> Why did Puritan demands over crucifixes challenge royal authority?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.17pt;">The Crucifix &amp; Vestments Controversy</span>
+              <span class="block-title" style="font-size: 9.97pt;">The Crucifix &amp; Vestments Controversy</span>
               <span class="block-date">Vestments Crisis</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 12.8px;">Having yielded reluctantly during the <strong>Crucifix Controversy</strong>, Elizabeth refused to budge over clerical vestments in the mid-1560s. Outspoken Puritan ministers in London and Oxford refused to wear the white linen <strong>surplice</strong> and square cap, condemning special clerical dress as ‘popish rags’. Determined to uphold uniformity, the Queen ordered <strong>Archbishop Matthew Parker</strong> of Canterbury to restore strict discipline.</p>
-<p class="prose-p" style="font-size: 13.65pt; line-height: 1.71; margin-bottom: 0px;">In 1566, Parker issued his <strong><em>Book of Advertisements</em></strong> setting firm dress standards and summoned 110 London ministers to Lambeth Palace before approved outfits. When <strong>37 clergymen</strong> refused to conform, they were deprived of their livings and barred from preaching. Lacking any alternative to a Protestant Queen, most Puritans backed down, curbing the scope and impact of the Puritan challenge.</p>
+              <p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 11.3px;">Having yielded reluctantly in the <strong>Crucifix Controversy</strong>, Elizabeth stood firm over clerical dress in the mid-1560s. Outspoken Puritan priests in London and Oxford refused to wear the white linen <strong>surplice</strong> and square cap, mocking them as ‘popish rags’. Determined to protect uniformity, the Queen ordered <strong>Archbishop Matthew Parker</strong> of Canterbury to enforce discipline.</p>
+<p class="prose-p" style="font-size: 13.6pt; line-height: 1.67; margin-bottom: 0px;">In 1566, Parker issued his <strong><em>Book of Advertisements</em></strong> setting strict dress rules and summoned 110 London clergy to Lambeth Palace before approved outfits. When <strong>37 clergymen</strong> refused to conform, they lost their posts and preaching licences. With no Protestant rival to Elizabeth, most Puritans backed down, limiting the scope and impact of their challenge.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.87pt;"><strong>2.</strong> How did Archbishop Parker defeat Puritan defiance over vestments?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.6pt;"><strong>2.</strong> How did Archbishop Parker defeat Puritan defiance over vestments?</div>
           </div>
       </div>
     </div>
@@ -1725,7 +1781,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: The Catholic Challenge at Home · Stage 4: Foreign Threats: France &amp; The Netherlands · Stage 5: Escalating Tensions: The Genoese Loan</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03: Challenge to the Religious Settlement</span>
+      <span>HistoryStep · Enquiry 03: Challenge to the Religious Settlement</span>
       <span class="pg">Page 8 / 12</span>
     </footer>
   </section>
@@ -1739,61 +1795,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">EARLY ELIZABETHAN ENGLAND · KT1: QUEEN, GOVERNMENT &amp; RELIGION (1558–1569)</div>
-          <h2 class="hdr-h2">Challenge to the Religious Settlement — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Challenge to the Religious Settlement — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Catholic Recusants</div>
+        <div class="hdr-dt" style="background: var(--navy);">1558–1569</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 9.96pt;">The Catholic Challenge at Home</span>
+              <span class="block-title" style="font-size: 9.95pt;">The Catholic Challenge at Home</span>
               <span class="block-date">Catholic Recusants</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 7.4px;">At home, the <strong>Catholic challenge</strong> stayed largely passive during the early 1560s. Most traditionalists became <strong>Church papists</strong>, attending parish church on Sundays to escape the shilling fine while hearing Latin Mass privately in gentry manors. Resolute Catholic families later built hidden <strong>priest holes</strong> inside country houses, while Catholic nobility across the North of England ignored recusancy fines.</p>
-<p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 0px;">Seeking domestic calm after the Council of Trent’s 1562 ruling against attending Protestant worship, Elizabeth declared she would not make ‘windows into men’s souls’ if subjects obeyed the law. At first, the <strong>Papacy</strong> in Rome stayed cautious too, until <strong>Pope Pius V</strong> launched a harder <strong>Counter-Reformation</strong> line in 1566 forbidding English Catholics from attending Elizabethan churches.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 7.3px;">At home, the <strong>Catholic challenge</strong> among English Catholics stayed mostly quiet during the early 1560s. Many traditionalists became <strong>Church papists</strong>, attending parish church on Sundays to dodge the shilling fine while hearing Latin Mass secretly in gentry halls. Devout Catholic families later built hidden <strong>priest holes</strong> inside country houses, while <strong>northern Catholic nobility</strong> often ignored fines.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 0px;">After the Council of Trent banned Catholics from Protestant services in 1562, Elizabeth avoided harsh hunts, saying she would not make ‘windows into men’s souls’ while subjects obeyed the law. Even the <strong>Papacy</strong> stayed cautious until <strong>Pope Pius V</strong> urged a stricter <strong>Counter-Reformation</strong> line in 1566.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.71pt;"><strong>3.</strong> Why did most English Catholics conform outwardly in the early 1560s?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.9pt;"><strong>3.</strong> Why did most English Catholics conform outwardly in the early 1560s?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 12.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 9.96pt;">Foreign Threats: France &amp; The Netherlands</span>
+              <span class="block-title" style="font-size: 9.95pt;">Foreign Threats: France &amp; The Netherlands</span>
               <span class="block-date">France &amp; Netherlands</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 7.4px;">Intervention by <strong>foreign powers</strong> soon made English Catholicism look far more threatening. When religious civil war broke out in France in 1562, Elizabeth sent money and troops to aid French Protestants in hopes of regaining Calais. Defeat in 1564 ended that venture, though internal conflict kept France too divided to threaten England directly.</p>
-<p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 0px;">Far greater danger gathered across the narrow sea in the Spanish Netherlands, ruled by Catholic King Philip II. In 1567, Philip sent the ruthless <strong>Duke of Alba</strong> with 10,000 veteran Spanish soldiers to crush a Dutch Protestant revolt. Having a powerful Catholic Spanish army stationed just across the English Channel alarmed Elizabeth’s Privy Council.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 7.3px;">Meddling by <strong>foreign powers</strong> soon made English Catholics look far more dangerous. When religious civil war broke out in France in 1562, Elizabeth sent troops and cash to French Protestants hoping to win back Calais. Defeat in 1564 ended that campaign, though civil war kept France too weak to attack England.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 0px;">Greater danger gathered across the sea in the <strong>Spanish Netherlands</strong>, ruled by Catholic <strong>King Philip II</strong>. In 1567, Philip sent the ruthless <strong>Duke of Alba</strong> with 10,000 veteran Spanish troops to crush a Dutch Protestant revolt. Having a large Spanish army stationed just across the English Channel alarmed Elizabeth’s Privy Council.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.71pt;"><strong>4.</strong> Why did Alba’s Spanish army in the Netherlands threaten English security?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.9pt;"><strong>4.</strong> Why did Alba’s Spanish army in the Netherlands threaten English security?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 9.96pt;">Escalating Tensions: The Genoese Loan</span>
+              <span class="block-title" style="font-size: 9.95pt;">Escalating Tensions: The Genoese Loan</span>
               <span class="block-date">Spanish Treasure Clash</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 7.4px;">Anglo-Spanish suspicion boiled over in November 1568 when five Spanish treasure ships sheltered from Channel gales and French raiders in Plymouth and Southampton. Packed inside their holds lay <strong>£85,000</strong> in silver and gold coins borrowed from Italian bankers in Genoa. Known as the <strong>Genoese loan ships</strong>, they were sailing to Antwerp to pay Alba’s army in Flanders.</p>
-<p class="prose-p" style="font-size: 12.8pt; line-height: 1.62; margin-bottom: 0px;">Advised by Cecil to weaken Alba’s army, Elizabeth impounded the chests after learning the money legally belonged to Genoese bankers until delivered to Antwerp. She calmly took over the loan herself. Outraged, Alba seized English merchant property and imposed a total trade embargo in Antwerp, halting London cloth exports and turning old allies toward bitter rivalry.</p>
+              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 7.3px;">Anglo-Spanish mistrust boiled over in November 1568 when five Spanish treasure ships sheltered from gales and French raiders in Plymouth and Southampton. Packed in their holds lay <strong>£85,000</strong> in silver and gold coins borrowed from Italian bankers in Genoa. These <strong>Genoese loan ships</strong> were bound for Antwerp to pay Alba’s army in Flanders.</p>
+<p class="prose-p" style="font-size: 12.9pt; line-height: 1.62; margin-bottom: 0px;">Advised by Cecil to weaken Alba’s army, Elizabeth seized the chests once she learned the silver still belonged to Genoese bankers until delivered. She calmly took over the loan herself. Furious, Alba seized English goods and shut Antwerp to trade, halting London cloth exports and turning old allies towards bitter rivalry.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.71pt;"><strong>5.</strong> How did seizing the Genoese Loan trigger an Antwerp trade embargo?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 12.9pt;"><strong>5.</strong> How did seizing the Genoese Loan trigger an Antwerp trade embargo?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03: Challenge to the Religious Settlement</span>
+      <span>HistoryStep · Enquiry 03: Challenge to the Religious Settlement</span>
       <span class="pg">Page 9 / 12</span>
     </footer>
   </section>
@@ -1845,37 +1901,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why was Mary, Queen of Scots such a dangerous problem for Elizabeth from 1568?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">In May 1568, twenty-five-year-old Catholic Mary Stuart stepped onto the Cumbrian coast after fleeing scandal and rebellion in Scotland. Carrying legitimate Tudor blood and a young son, the royal fugitive instantly became a dangerous rival around whom English Catholics could rally.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 17px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title" style="font-size: 10.53pt;">Mary’s Claim to the English Throne</span>
+              <span class="block-title" style="font-size: 10.33pt;">Mary’s Claim to the English Throne</span>
               <span class="block-date">1560–1565</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 15.5px;">In May 1568, a small fishing boat landed in Cumbria carrying an unexpected royal fugitive: twenty-five-year-old Catholic <strong>Mary Stuart</strong>, <strong>Mary, Queen of Scots</strong>. As granddaughter of Margaret Tudor, sister of Henry VIII, Mary carried legitimate Tudor blood and a strong claim to the English throne. To devout Catholics who rejected Anne Boleyn’s marriage, Mary was England’s rightful monarch.</p>
-<p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 0px;">Widowed young in France, Mary had returned to rule Scotland in 1561. She strengthened her dynastic claim further in June 1566 by giving birth to a healthy son, <strong>Prince James VI</strong>. Because unmarried Elizabeth refused to name an heir, having fertile Catholic Mary in northern England immediately gave discontented Catholic earls a rallying figurehead.</p>
+              <p class="prose-p" style="font-size: 14.5pt; line-height: 1.75; margin-bottom: 13.9px;">In May 1568, a small fishing boat landed in Cumbria carrying a royal fugitive: twenty-five-year-old Catholic <strong>Mary, Queen of Scots</strong>. As granddaughter of Henry VIII’s sister Margaret Tudor, <strong>Mary Stuart</strong> carried Tudor blood and a strong claim to the English throne. To Catholics who rejected Anne Boleyn’s marriage, Mary was England’s lawful monarch.</p>
+<p class="prose-p" style="font-size: 14.5pt; line-height: 1.75; margin-bottom: 0px;">Widowed young in France, Mary had returned to rule Scotland in 1561. She boosted her royal claim in June 1566 by bearing a healthy son, <strong>Prince James VI</strong>. Because unmarried Elizabeth named no heir, having fertile Catholic Mary on English soil gave restless northern earls a dangerous figurehead.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.15pt;"><strong>1.</strong> Why did Mary Stuart’s Tudor bloodline threaten Elizabeth’s throne?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.5pt;"><strong>1.</strong> Why did Mary Stuart’s Tudor bloodline threaten Elizabeth’s throne?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title" style="font-size: 10.53pt;">The Murder of Lord Darnley</span>
+              <span class="block-title" style="font-size: 10.33pt;">The Murder of Lord Darnley</span>
               <span class="block-date">FEB 1567</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 15.5px;">Mary’s sudden flight followed scandal and violence in Scotland. In 1565 she married her cousin <strong>Lord Darnley (Henry Stuart)</strong> and soon bore a son, <strong>James</strong>, strengthening her Tudor succession claim. However, the marriage quickly collapsed into bitter hatred, and in 1567 Darnley was murdered in suspicious circumstances.</p>
-<p class="prose-p" style="font-size: 14.45pt; line-height: 1.79; margin-bottom: 0px;">Scottish shock turned to outrage three months later when Mary married the chief murder suspect, the ambitious <strong>Earl of Bothwell</strong>. Convinced Mary had helped kill her husband, Protestant Scottish nobles raised an army against the royal couple. With her forces deserting, Mary surrendered to the rebel lords in June 1567.</p>
+              <p class="prose-p" style="font-size: 14.5pt; line-height: 1.75; margin-bottom: 13.9px;">Mary’s sudden flight followed scandal and bloodshed in Scotland. In 1565 she wed her cousin <strong>Lord Darnley (Henry Stuart)</strong> and soon bore a son, <strong>James</strong>, strengthening her Tudor succession claim. Yet the marriage quickly soured into hatred, and in 1567 Darnley was murdered at Kirk o’ Field in suspicious circumstances.</p>
+<p class="prose-p" style="font-size: 14.5pt; line-height: 1.75; margin-bottom: 0px;">Scottish shock turned to fury three months later when Mary married the chief suspect, the ambitious <strong>Earl of Bothwell</strong>. Convinced Mary had helped kill her husband, Protestant Scottish lords raised an army against the couple. As her troops deserted, Mary surrendered to the rebel lords in June 1567.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.15pt;"><strong>2.</strong> How did Lord Darnley’s murder and Bothwell’s marriage destroy Mary’s rule?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.5pt;"><strong>2.</strong> How did Lord Darnley’s murder and Bothwell’s marriage destroy Mary’s rule?</div>
           </div>
       </div>
     </div>
@@ -1883,7 +1944,7 @@
     <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Abdication, Lochleven &amp; Escape · Stage 4: The Inquiry at York &amp; Casket Letters · Stage 5: Mary’s Imprisonment in England</span></div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04: The Problem of Mary, Queen of Scots</span>
+      <span>HistoryStep · Enquiry 04: The Problem of Mary, Queen of Scots</span>
       <span class="pg">Page 10 / 12</span>
     </footer>
   </section>
@@ -1897,7 +1958,7 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">EARLY ELIZABETHAN ENGLAND · KT1: QUEEN, GOVERNMENT &amp; RELIGION (1558–1569)</div>
-          <h2 class="hdr-h2">The Problem of Mary, Queen of Scots — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">The Problem of Mary, Queen of Scots — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1567–1569</div>
       </div>
@@ -1906,52 +1967,52 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title" style="font-size: 10.02pt;">Abdication, Lochleven &amp; Escape</span>
+              <span class="block-title" style="font-size: 10.13pt;">Abdication, Lochleven &amp; Escape</span>
               <span class="block-date">1567–1568</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.69; margin-bottom: 8.9px;">Imprisoned by Protestant rebels, Mary was forced in July 1567 to abdicate her throne in favour of her infant son <strong>James</strong>. Her Protestant half-brother ruled Scotland as Regent. In May 1568, Mary escaped captivity, raised a small army, lost at <strong>Langside</strong> near Glasgow, and fled south into England seeking Elizabeth’s help.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.69; margin-bottom: 0px;">Mary’s arrival trapped <strong>relations between Elizabeth and Mary</strong> in an impossible dilemma. Sending an English army to restore a deposed Catholic queen would wreck England’s alliance with Protestant Scotland. Yet executing a fellow anointed monarch risked outrage, letting her reach France invited invasion, and keeping her in England invited Catholic plots.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Locked inside Lochleven Castle, Mary was forced in July 1567 to give up her crown to her infant son <strong>James</strong>. Her Protestant half-brother ruled Scotland as Regent. In May 1568, Mary escaped captivity, raised a small army, lost at <strong>Langside</strong> near Glasgow, and fled south to England seeking Elizabeth’s aid.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Her arrival trapped <strong>relations between Elizabeth and Mary</strong> in an impossible choice. Sending English troops to restore a Catholic queen would wreck England’s friendship with Protestant Scotland. Yet executing a fellow anointed queen risked outrage, letting her reach France invited invasion, and keeping her in England invited Catholic plots.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>3.</strong> Why did Mary’s defeat at Langside and flight to England trap Elizabeth?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>3.</strong> Why did Mary’s defeat at Langside and flight to England trap Elizabeth?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title" style="font-size: 10.02pt;">The Inquiry at York &amp; Casket Letters</span>
+              <span class="block-title" style="font-size: 10.13pt;">The Inquiry at York &amp; Casket Letters</span>
               <span class="block-date">OCT 1568–JAN 1569</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.69; margin-bottom: 8.9px;">To damage Mary’s reputation without putting an anointed queen on criminal trial, Elizabeth opened an official inquiry at <strong>York and Westminster</strong> in late 1568. Representing young King James VI, Scottish Regent Moray produced explosive evidence against Mary. He presented the famous <strong>Casket Letters</strong>, allegedly proving Mary plotted Lord Darnley’s murder with Bothwell.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.69; margin-bottom: 0px;">Mary’s advisers condemned the documents as rebel forgeries and demanded that Mary meet Elizabeth in person, which Elizabeth refused. In January 1569, William Cecil ended the hearing with no formal verdict reached. This outcome left Protestant rebels governing Scotland while Elizabeth kept Mary under indefinite <strong>house arrest</strong> in England.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Hoping to stain Mary’s name without putting an anointed queen on trial, Elizabeth opened an inquiry at <strong>York and Westminster</strong> in late 1568. Speaking for young King James VI, Regent Moray laid explosive evidence before English judges. He produced the <strong>Casket Letters</strong>, allegedly proving Mary plotted Darnley’s murder with Bothwell.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Mary’s lawyers branded the letters rebel forgeries and demanded that Mary meet Elizabeth face to face, which Elizabeth refused. In January 1569, William Cecil closed the hearing with no verdict reached. Protestant rebels kept ruling Scotland while Elizabeth held Mary under strict <strong>house arrest</strong> in England.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>4.</strong> Why did the 1568–69 inquiry over the Casket Letters reach no verdict?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> Why did the 1568–69 inquiry over the Casket Letters reach no verdict?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title" style="font-size: 10.02pt;">Mary’s Imprisonment in England</span>
+              <span class="block-title" style="font-size: 10.13pt;">Mary’s Imprisonment in England</span>
               <span class="block-date">1569</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.9pt; line-height: 1.69; margin-bottom: 8.9px;">Held in English castles under close guard, Mary quickly became a magnet for secret <strong>court plots</strong> against Elizabeth. Several Privy Councillors worried that Elizabeth remained unmarried with no named heir. They hoped marrying Mary to an English Protestant nobleman might calm Catholic rebels and secure a peaceful succession.</p>
-<p class="prose-p" style="font-size: 12.9pt; line-height: 1.69; margin-bottom: 0px;">Their chosen candidate was England’s senior duke, <strong>Thomas Howard, Duke of Norfolk</strong>, who exchanged secret messages with Mary. Northern Catholic earls soon widened the plan, hoping a Norfolk marriage would restore Catholicism. When <strong>Robert Dudley</strong> confessed the plot in September 1569, Elizabeth sent Norfolk to the Tower, sparking northern rebellion.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 8px;">Kept in English castles under close guard, Mary quickly became a magnet for secret <strong>court plots</strong> against Elizabeth. Several Privy Councillors feared that Elizabeth stayed unwed with no named heir. They hoped marrying Mary to an English Protestant nobleman might calm Catholic rebels and settle the succession.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.65; margin-bottom: 0px;">Their chosen match was England’s senior duke, <strong>Thomas Howard, Duke of Norfolk</strong>, who exchanged secret notes with Mary. Northern Catholic earls soon widened the plan, hoping a Norfolk marriage would restore Catholicism. When <strong>Robert Dudley</strong> confessed the plot in September 1569, Elizabeth locked Norfolk in the Tower, sparking northern rebellion.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 8.75pt;"><strong>5.</strong> How did Mary’s captivity spark the 1569 Norfolk marriage conspiracy?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>5.</strong> How did Mary’s captivity spark the 1569 Norfolk marriage conspiracy?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04: The Problem of Mary, Queen of Scots</span>
+      <span>HistoryStep · Enquiry 04: The Problem of Mary, Queen of Scots</span>
       <span class="pg">Page 11 / 12</span>
     </footer>
   </section>
@@ -2019,7 +2080,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Queen, Government &amp; Religion · Knowledge Retrieval Quiz</span>
+      <span>HistoryStep · Queen, Government &amp; Religion · Knowledge Retrieval Quiz</span>
       <span class="pg">Page 12 / 12</span>
     </footer>
   </section>

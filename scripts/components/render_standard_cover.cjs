@@ -233,7 +233,7 @@ function renderStandardFrontCover({
             <span style="font-size: 7.5pt; font-weight: 900; background: #ccfbf1; color: #0f766e; padding: 0.5px 4px; border-radius: 2px;">12 Marks</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
-            3 PEEL causation paragraphs explaining <em>why</em>, adding own knowledge beyond the stimulus &mdash; no storytelling (18 mins).
+            3 PEEL causation paragraphs explaining <em>why</em>, adding own knowledge beyond the stimulus &mdash; no storytelling (15 mins).
           </div>
         </div>
         <div style="border: 1.2px solid #0f172a; border-top: 2.5px solid #b91c1c; border-radius: 3px; padding: 3px 6px; background: #ffffff;">
@@ -242,7 +242,7 @@ function renderStandardFrontCover({
             <span style="font-size: 7.5pt; font-weight: 900; background: #fee2e2; color: #b91c1c; padding: 0.5px 4px; border-radius: 2px;">16 Marks</span>
           </div>
           <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.15;">
-            Choose Q4(c)(i) or Q4(c)(ii) (0 SPaG). Write 3 balanced paragraphs (for &amp; against) and a clear verdict (27 mins).
+            Choose Q4(c)(i) or Q4(c)(ii) (0 SPaG). Write 3 balanced paragraphs (for &amp; against) and a clear verdict (25 mins).
           </div>
         </div>
       </div>`

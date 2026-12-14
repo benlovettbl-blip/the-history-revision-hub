@@ -99,8 +99,10 @@
               }
             ]
           }
-        ]
-      }
+        ],
+        "prose_hash": "a7d94baf4d14"
+      },
+      "prose_hash": "c3ad5dd527"
     },
     {
       "lesson_id": "lesson_1_4",
@@ -205,8 +207,10 @@
             ],
             "takeaway": "Keeping Mary under guarded house arrest inside England avoided immediate foreign war, yet turned the captive Catholic claimant into a magnet for domestic plots."
           }
-        ]
-      }
+        ],
+        "prose_hash": "37687bf99fa0"
+      },
+      "prose_hash": "9441e7c573"
     },
     {
       "lesson_id": "lesson_2_1",
@@ -297,8 +301,10 @@
               }
             ]
           }
-        ]
-      }
+        ],
+        "prose_hash": "f2366e83ae08"
+      },
+      "prose_hash": "7bbbd635d3"
     },
     {
       "lesson_id": "lesson_2_4",
@@ -380,8 +386,10 @@
             ],
             "takeaway": "Thousands perished along the Scottish and Irish coasts; barely 67 ships limped back to Spain, with over 15,000 men lost across the campaign."
           }
-        ]
-      }
+        ],
+        "prose_hash": "ff4365dc2cad"
+      },
+      "prose_hash": "ed38c9cc4f"
     },
     {
       "lesson_id": "lesson_3_3",
@@ -486,8 +494,10 @@
             ],
             "takeaway": "Crossing the Pacific to trade for cloves in the Moluccas and rounding Africa, Drake anchored back in Plymouth Sound in September 1580."
           }
-        ]
-      }
+        ],
+        "prose_hash": "b57927307a33"
+      },
+      "prose_hash": "140e23992c"
     },
     {
       "lesson_id": "lesson_3_4",
@@ -587,7 +597,262 @@
               }
             ]
           }
-        ]
+        ],
+        "prose_hash": "212a6c1dacef"
+      },
+      "prose_hash": "84cd618920"
+    },
+    {
+      "lesson_id": "lesson_1_2",
+      "block_index": 2,
+      "expected_heading": "The Act of Uniformity",
+      "prose_hash": "d267fe1937",
+      "concept_widget": {
+        "discussion_prompt": "Did the 1559 Settlement satisfy Catholics or Protestants more, and why might both sides complain?",
+        "layout": "clash",
+        "eyebrow": "Religious Compromise • May 1559",
+        "rows": [
+          {
+            "a": "Backed the Pope; 26 of 27 bishops refused the Oath of Supremacy.",
+            "b": "Rejected Rome, though critics doubted a woman could head the Church.",
+            "criterion": "Church Leadership"
+          },
+          {
+            "a": "Clung to the Latin Mass and belief in Christ’s real presence.",
+            "b": "Demanded English scripture, plain worship, and a simple remembrance meal.",
+            "criterion": "Worship & Prayer"
+          },
+          {
+            "a": "Preserved traditional clerical robes, church ornaments, and saintly images.",
+            "b": "Sought plain worship, while Parliament fined absent recusants twelve pence weekly.",
+            "criterion": "Church Appearance"
+          }
+        ],
+        "sides": {
+          "a": "Conservative Catholics",
+          "b": "Geneva Protestant Reformers"
+        },
+        "outcome": "Elizabeth became Supreme Governor, blended both communion views in an English Prayer Book, and kept robes.",
+        "title": "Balancing Catholic Tradition and Protestant Reform in 1559",
+        "placement": "stage",
+        "prose_hash": "f13683ff855b"
+      }
+    },
+    {
+      "lesson_id": "lesson_1_3",
+      "block_index": 3,
+      "expected_heading": "Foreign Threats: France & The Netherlands",
+      "prose_hash": "0a68d97135",
+      "concept_widget": {
+        "layout": "clash",
+        "eyebrow": "Religious & Foreign Pressures • 1559–68",
+        "title": "Puritan vs Catholic Challenges to the 1559 Settlement",
+        "placement": "stage",
+        "cards": [
+          {
+            "badge": "Puritan Challenge",
+            "title": "Crucifixes & Vestments",
+            "summary": "Returned exiles rejected royal chapel crucifixes and clerical surplices until 37 London ministers lost their livings."
+          },
+          {
+            "badge": "Domestic Catholicism",
+            "title": "Church Papists & Recusants",
+            "summary": "Most conformed outwardly to avoid shilling fines while northern nobles and gentry heard secret Mass."
+          },
+          {
+            "badge": "Papal & Foreign Pressure",
+            "title": "Alba in Flanders (1567)",
+            "summary": "Pope Pius V hardened Catholic resistance in 1566 while Alba brought 10,000 Spanish troops across the Channel."
+          },
+          {
+            "badge": "Economic Flashpoint",
+            "title": "Genoese Loan (Nov 1568)",
+            "summary": "Elizabeth impounded £85,000 meant for Alba’s soldiers, triggering a bitter Spanish trade embargo in Antwerp."
+          }
+        ],
+        "discussion_prompt": "Why did the Catholic challenge become far more dangerous once Philip II stationed Spanish troops in the Netherlands in 1567?",
+        "prose_hash": "d6c4df92caf6"
+      }
+    },
+    {
+      "lesson_id": "lesson_2_1",
+      "block_index": 3,
+      "expected_heading": "The Babington Plot & Walsingham’s Spies",
+      "prose_hash": "f272bf37f8",
+      "concept_widget": {
+        "discussion_prompt": "Which changed more between 1569 and 1586: the scale of Catholic plots or the strength of Elizabeth’s spy network?",
+        "shift_nodes": [
+          {
+            "date": "Nov 1569",
+            "detail": "4,600 rebels marched in arms, yet promised Spanish troops never landed at Hartlepool.",
+            "title": "Northern Earls’ Open Rising"
+          },
+          {
+            "date": "1571",
+            "detail": "Following the 1570 Papal Bull, Ridolfi plotted 10,000 Spanish troops with Norfolk.",
+            "title": "Ridolfi’s Invasion Plan"
+          },
+          {
+            "date": "1583",
+            "detail": "Walsingham exposed Spanish Ambassador Mendoza funding a French Guise invasion of Sussex.",
+            "title": "Throckmorton & Embassy Gold"
+          },
+          {
+            "date": "1586",
+            "detail": "Thomas Phelippes cracked coded letters backing six assassins and 60,000 invaders.",
+            "title": "Babington’s Beer-Barrel Ciphers"
+          }
+        ],
+        "layout": "continuity",
+        "eyebrow": "Escalating Threat • 1569–1586",
+        "title": "How Catholic Plots Evolved From Rising to Spycraft",
+        "placement": "stage",
+        "continuity_anchor": "Mary remained the Catholic figurehead across every plot, while Cecil and Walsingham intercepted intelligence to foil each scheme.",
+        "prose_hash": "22a32b4e32da"
+      }
+    },
+    {
+      "lesson_id": "lesson_2_2",
+      "block_index": 3,
+      "expected_heading": "Knighting Drake on the Golden Hind",
+      "prose_hash": "4b23310be7",
+      "concept_widget": {
+        "layout": "ripple",
+        "eyebrow": "Escalating Rivalry • 1569–85",
+        "title": "Why Anglo-Spanish Rivalry Escalated, 1569–85",
+        "placement": "stage",
+        "cards": [
+          {
+            "badge": "Commercial Clash",
+            "title": "Privateering & Golden Hind",
+            "summary": "Drake plundered £400,000 of Spanish silver, and Elizabeth knighted him publicly on deck in 1581."
+          },
+          {
+            "badge": "Religious & Political Divide",
+            "title": "Catholic Plots & Sea Beggars",
+            "summary": "Spanish envoys backed plots for Mary Stuart while Elizabeth aided Dutch Protestant rebels."
+          },
+          {
+            "badge": "Strategic Turning Point",
+            "title": "Portugal & Antwerp Fall",
+            "summary": "Philip II seized Lisbon’s fleet in 1580, and Parma crushed Antwerp after William of Orange’s murder."
+          },
+          {
+            "badge": "1585 Brink of War",
+            "title": "Channel Ports at Stake",
+            "summary": "Facing a Spanish-held Flanders coast, Elizabeth had to choose between abandoning rebels or direct war."
+          }
+        ],
+        "discussion_prompt": "Which pushed England and Spain closer to open war by 1585: Drake’s silver raids or Parma’s victories in the Netherlands?",
+        "prose_hash": "1aec99bfe0a5"
+      }
+    },
+    {
+      "lesson_id": "lesson_2_3",
+      "block_index": 1,
+      "expected_heading": "Dudley and Clashing War Aims",
+      "prose_hash": "241865a9f2",
+      "concept_widget": {
+        "layout": "domino",
+        "eyebrow": "Path to Open War • 1585–88",
+        "title": "From Nonsuch to Cadiz: How Proxy War Became Invasion",
+        "placement": "stage",
+        "cards": [
+          {
+            "badge": "August 1585",
+            "title": "Treaty of Nonsuch",
+            "summary": "Elizabeth committed 7,400 troops under Robert Dudley, and Philip II seized English ships in Spain."
+          },
+          {
+            "badge": "1586–87 Friction",
+            "title": "Clashing Aims in Flanders",
+            "summary": "Dudley accepted Governor-General, infuriating Elizabeth; underfunded English troops stalled yet denied Parma Ostend."
+          },
+          {
+            "badge": "April 1587",
+            "title": "Drake Strikes Cadiz",
+            "summary": "Drake destroyed 30 Spanish warships and barrel timber, singeing the King of Spain’s beard."
+          },
+          {
+            "badge": "1587–88 Breathing Space",
+            "title": "One-Year Armada Delay",
+            "summary": "Spain’s postponed invasion gave English shipyards twelve months to build race-built warships and coast defences."
+          }
+        ],
+        "discussion_prompt": "Why did Drake’s raid on Cadiz achieve more for England’s defence than Dudley’s entire army in the Netherlands?",
+        "prose_hash": "6d1bbfb2e9fe"
+      }
+    },
+    {
+      "lesson_id": "lesson_3_1",
+      "block_index": 3,
+      "expected_heading": "Sports and Pastimes by Social Class",
+      "prose_hash": "fdddc738c9",
+      "concept_widget": {
+        "discussion_prompt": "Why did Southwark blood sports unite rich and poor when other Elizabethan pastimes divided them?",
+        "layout": "clash",
+        "eyebrow": "Social Class & Leisure",
+        "rows": [
+          {
+            "a": "Hunted deer in walled parks, hawked with falcons, and played real tennis.",
+            "b": "Chased an inflated pig’s bladder in rough village folk football.",
+            "criterion": "Field & Ball"
+          },
+          {
+            "a": "Gentlemen fenced, danced, and played the lute; noblewomen rode to hounds.",
+            "b": "Faced frequent broken bones in rough village contests.",
+            "criterion": "Courtly & Rough"
+          },
+          {
+            "a": "Courtiers bet pennies on bear-baiting and cock-fighting inside Southwark rings.",
+            "b": "Labourers joined the same noisy rings to watch mastiffs bait bears.",
+            "criterion": "Blood Sports"
+          }
+        ],
+        "sides": {
+          "a": "Nobility & Landed Gentry",
+          "b": "Working Farmers & Apprentices"
+        },
+        "outcome": "Wealth separated hunting and courtly pastimes, yet Southwark blood sports mixed rich and poor.",
+        "title": "How Wealth Divided Elizabethan Sports and Pastimes",
+        "placement": "stage",
+        "prose_hash": "4de1d65f72df"
+      }
+    },
+    {
+      "lesson_id": "lesson_3_2",
+      "block_index": 2,
+      "expected_heading": "Changing Attitudes to the Poor",
+      "prose_hash": "16db9d5424",
+      "concept_widget": {
+        "discussion_prompt": "Did the 1576 Poor Relief Act show genuine sympathy for unemployment or mainly fear of disorder?",
+        "right_flow": "Harsher Punishment",
+        "layout": "pyramid",
+        "eyebrow": "Tudor Poor Law Synthesis • 1572–76",
+        "left_flow": "More Sympathy & Aid",
+        "tiers": [
+          {
+            "rank": "Tier 1",
+            "title": "Impotent / Deserving Poor",
+            "role": "Orphans, widows, sick, and elderly registered by JPs and funded via weekly poor rates.",
+            "badge": "Parish Relief"
+          },
+          {
+            "rank": "Tier 2",
+            "title": "Able-Bodied Unemployed",
+            "role": "Willing workers hit by cloth slumps given raw wool, hemp, flax, and iron to spin.",
+            "badge": "1576 Work"
+          },
+          {
+            "rank": "Tier 3",
+            "title": "Stubborn Idle Vagrants",
+            "role": "Unlicensed beggars over 14 risked whipping, burned ears, Bridewell hard labour, or repeat-offence execution.",
+            "badge": "1572 & 1576"
+          }
+        ],
+        "title": "How Elizabethan Law Ranked and Treated the Poor",
+        "placement": "post_stage_5",
+        "prose_hash": "49cbe8716d7b"
       }
     }
   ]

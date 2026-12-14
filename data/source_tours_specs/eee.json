@@ -302,7 +302,7 @@
         {
           "id": "b1",
           "label": "1. Watchful Diplomat",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 33,
           "text": "Beneath his crimson velvet cap, Pope Pius IV gazes out with the calculating patience of a Renaissance diplomat rather than a crusader."
@@ -318,7 +318,7 @@
         {
           "id": "b3",
           "label": "3. A Quiet Catholic Survival",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 58,
           "originY": 78,
           "text": "Although the papacy forbade attending Protestant services in 1566, lack of firm papal action kept English Catholic resistance largely passive during Elizabeth’s first decade."
@@ -352,7 +352,7 @@
         {
           "id": "b2",
           "label": "2. The Protestant South-East",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 66,
           "originY": 72,
           "text": "Now drop to the shaded counties around London: thriving trade links with Antwerp and close royal oversight made the South-East England’s Protestant heartland."
@@ -360,7 +360,7 @@
         {
           "id": "b3",
           "label": "3. Watched Channel Harbours",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 60,
           "originY": 82,
           "text": "Along the southern coast at Dover, Portsmouth, and Plymouth, sea lanes connected England to Catholic France and Spanish-ruled Flanders, keeping royal officials vigilant."
@@ -432,7 +432,7 @@
         {
           "id": "b2",
           "label": "2. Legitimate Catholic Heiress",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 55,
           "text": "Gold braid and pearls cross her crimson bodice: as Henry VII’s legitimate Catholic great-granddaughter, she had already claimed England’s royal coat of arms."
@@ -455,37 +455,37 @@
         "eee_l4_source_b"
       ],
       "matchImageSubstrings": [
-        "sir_francis_walsingham_npg.jpg"
+        "l01_banner_hampton_court.jpg"
       ],
-      "title": "Sir Francis Walsingham — Watching the Queen in Custody",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1585",
-      "image": "/images/eee/kt2/sir_francis_walsingham_npg.jpg",
-      "credit": "National Portrait Gallery, London (NPG 1807) • Attributed to John de Critz the Elder, Portrait of Sir Francis Walsingham, c. 1585 (Public Domain)",
-      "styleSuffix": "speaking with quiet espionage intensity and forensic precision",
+      "title": "Hampton Court Palace — The Casket Letters Inquiry (1568)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 1568",
+      "image": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
+      "credit": "Historic Royal Palaces • Hampton Court Palace, Venue of Elizabeth’s December 1568 Privy Council Inquiry (Wikimedia Commons, CC BY-SA)",
+      "styleSuffix": "speaking with poised diplomatic tension and historical clarity",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Dressed in Puritan Black",
-          "scale": 2.05,
-          "originX": 49,
-          "originY": 27,
-          "text": "Clad in plain Puritan black beneath a tight skullcap, Principal Secretary Sir Francis Walsingham watches with the sleepless focus of Elizabeth’s spymaster."
+          "label": "1. The Tudor Gatehouse",
+          "scale": 2,
+          "originX": 25,
+          "originY": 48,
+          "text": "Through these red-brick Tudor gateways at Hampton Court, Scottish commissioners and English Privy Councillors gathered in December 1568 to judge Mary, Queen of Scots."
         },
         {
           "id": "b2",
-          "label": "2. The Folded Intelligence Dispatch",
-          "scale": 2.2,
-          "originX": 25,
-          "originY": 84,
-          "text": "Drop to the bottom-left corner, where his right hand clasps a folded state paper representing dispatches gathered from agents across Europe."
+          "label": "2. Inside the Council Chambers",
+          "scale": 2.1,
+          "originX": 72,
+          "originY": 45,
+          "text": "Inside the palace chambers, Regent Moray laid the disputed Casket Letters before Elizabeth’s ministers, claiming they proved Mary plotted Lord Darnley’s murder."
         },
         {
           "id": "b3",
-          "label": "3. Waiting for Written Treason",
-          "scale": 1.95,
-          "originX": 58,
-          "originY": 78,
-          "text": "Because Elizabeth refused to execute an anointed monarch without undeniable proof, men like Walsingham kept Mary under strict manor-house surveillance."
+          "label": "3. An Unresolved Verdict",
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 60,
+          "text": "Rather than put a fellow queen on trial or let her walk free, Elizabeth closed the Hampton Court hearing in January 1569 with no verdict, keeping Mary prisoner in England."
         }
       ]
     },
@@ -546,7 +546,7 @@
         {
           "id": "b1",
           "label": "1. Former Grand Inquisitor",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 24,
           "text": "Gaunt and unyielding in crimson velvet, former Dominican inquisitor Pope Pius V swept aside Rome’s earlier diplomatic caution."
@@ -588,7 +588,7 @@
         {
           "id": "b1",
           "label": "1. Phelippes’s Forged Postscript",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 14,
           "text": "Across the top runs codebreaker Thomas Phelippes’s forged cipher postscript, added to Mary’s smuggled beer-barrel letter to trap Babington into naming his six assassins."
@@ -628,7 +628,7 @@
         {
           "id": "b1",
           "label": "1. Counter-Reformation Basilica",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 45,
           "originY": 38,
           "text": "Crowning this vast granite complex outside Madrid rises the domed basilica of El Escorial, built by King Philip II to champion Catholic Europe."
@@ -766,7 +766,7 @@
         {
           "id": "b3",
           "label": "3. Crossing the Line in 1585",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 94,
           "originY": 56,
           "text": "After Antwerp fell and William the Silent was assassinated, Elizabeth signed the 1585 Treaty of Nonsuch, sending Robert Dudley’s army into open war with Spain."
@@ -821,37 +821,37 @@
         "eee_l7_source_a"
       ],
       "matchImageSubstrings": [
-        "sir_francis_drake_hondius_1583.jpg"
+        "drake_cadiz_1587.jpg"
       ],
-      "title": "Sir Francis Drake — Singeing the King of Spain’s Beard at Cadiz (1587)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • c. 1583",
-      "image": "/images/eee/kt2/sir_francis_drake_hondius_1583.jpg",
-      "credit": "National Portrait Gallery / Metropolitan Museum of Art • Jodocus Hondius, Copperplate Portrait of Sir Francis Drake Aged 43, c. 1583 (Public Domain)",
-      "styleSuffix": "speaking with bold maritime energy and strategic sharpness",
+      "title": "William Borough’s Chart — Drake’s Raid on Cadiz Harbour (1587)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • APRIL 1587",
+      "image": "/images/drake_cadiz_1587.jpg",
+      "credit": "The National Archives, Kew (SP 12/200) • William Borough, Manuscript Chart of Cadiz Bay, April 1587 (Public Domain)",
+      "styleSuffix": "speaking with bold maritime energy and tactical precision",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Globe and Harbour Window",
-          "scale": 2.05,
-          "originX": 22,
-          "originY": 20,
-          "text": "In the arched window beside Drake hangs a globe marked America and Asia above a fortified port like Spanish Cadiz."
+          "label": "1. The Walled City of Cadiz",
+          "scale": 2.1,
+          "originX": 34,
+          "originY": 32,
+          "text": "Look along the narrow peninsula marked Cadiz, where Spanish shore forts guarded an inner bay packed with warships and supply vessels bound for the Armada."
         },
         {
           "id": "b2",
-          "label": "2. The Dragon’s Crest",
+          "label": "2. The English Fleet Column",
           "scale": 2.15,
-          "originX": 82,
-          "originY": 22,
-          "text": "On the right hangs his knight’s coat of arms topped by a ship upon the globe, feared across Spain as El Draque."
+          "originX": 76,
+          "originY": 44,
+          "text": "Follow Vice-Admiral William Borough’s neat ship key on the right, tracking the Bonaventure and Lion as Drake’s squadron anchored right inside Spanish waters."
         },
         {
           "id": "b3",
-          "label": "3. Burning the Barrel Staves",
-          "scale": 2.0,
-          "originX": 18,
-          "originY": 76,
-          "text": "Hand resting on his plumed steel helmet, in April 1587 Drake raided Cadiz, burning warships and seasoned barrel staves and delaying the Armada for a year."
+          "label": "3. Delaying the Invasion",
+          "scale": 2,
+          "originX": 48,
+          "originY": 70,
+          "text": "Sailing deep into the inner roadstead, Drake burned thirty warships and seasoned barrel staves, delaying Philip II’s Spanish Armada by one decisive year."
         }
       ]
     },
@@ -1042,7 +1042,7 @@
         {
           "id": "b2",
           "label": "2. Five Ropes of Pearls",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 58,
           "text": "Five long strands of pearls gleam against black velvet, funded by shrewd marriages alongside Derbyshire coal pits, glassworks, and ironworks."
@@ -1076,7 +1076,7 @@
         {
           "id": "b1",
           "label": "1. Thrust Stage and Yard",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 68,
           "text": "Look at the raised wooden proscenium thrusting into the open yard, where three actors perform in daylight above standing penny groundlings."
@@ -1116,7 +1116,7 @@
         {
           "id": "b1",
           "label": "1. Cutting the Parish Grain",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 22,
           "originY": 76,
           "text": "On the left, farm labourers bend low swinging blades through tall summer wheat, earning vital harvest wages to survive winter."
@@ -1214,7 +1214,7 @@
         {
           "id": "b3",
           "label": "3. Whipping and Poor Relief",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 76,
           "originY": 58,
           "text": "As two parish women recoil on the right, Parliament paired harsh 1572 punishments for vagabonds with compulsory poor rates and 1576 raw-material work schemes."
@@ -1336,7 +1336,7 @@
         {
           "id": "b3",
           "label": "3. Cut-Outs Against Ocean Gales",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 44,
           "originY": 72,
           "text": "Four wide cut-out spokes let fierce Atlantic winds blow straight through the weighted brass frame, giving sailors reliable latitude far out of sight of land."
@@ -1416,7 +1416,7 @@
         {
           "id": "b3",
           "label": "3. Blueprint for Empire",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 44,
           "originY": 42,
           "text": "Instead, he raised merchant investment, hired scientist Thomas Harriot and painter John White, and promoted Virginia as an English base against Spanish shipping."
