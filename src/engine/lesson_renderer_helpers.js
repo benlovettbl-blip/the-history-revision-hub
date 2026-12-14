@@ -4719,12 +4719,15 @@ export function renderLessonLaunchpad({
         .replace(/"/g, '&quot;');
       tabs.push({
         key: 'era_atlas',
-        label: effectiveUnitId === 'crime_punishment' ? 'Whitechapel Map' : 'Era Atlas',
-        mobileLabel: effectiveUnitId === 'crime_punishment' ? 'Street Map' : 'Era Atlas',
+        label: 'Map',
+        mobileLabel: 'Map',
         icon: 'fa-solid fa-map-location-dot',
         iconStyle: 'color: #38bdf8;',
         externalAction: `window.openLessonEraAtlas && window.openLessonEraAtlas('${effectiveUnitId}', ${resolvedLessonIndex}, '${safeTitleJs}');`,
-        tooltip: 'Open whole-unit Era Atlas & historical maps (Shortcut: M)',
+        tooltip:
+          effectiveUnitId === 'crime_punishment'
+            ? 'Open Whitechapel Street & Booth 1889 Map (Shortcut: M)'
+            : 'Open interactive historical map (Shortcut: M)',
       });
     }
   }
@@ -4740,8 +4743,6 @@ export function renderLessonLaunchpad({
   const primaryKeys = new Set(['donow', 'vocab', 'video', 'infographic']);
   const primaryTabs = tabs.filter((t) => primaryKeys.has(t.key));
   const overviewTabs = tabs.filter((t) => !primaryKeys.has(t.key));
-  const safeLpKey = String(lesson.id || 'current').replace(/[^a-zA-Z0-9_-]/g, '-');
-  const visualsPopId = `hh-lp-visuals-${safeLpKey}`;
 
   const renderLaunchpadTabItem = (tab, isMenuItem = false) => {
     const labelDualHtml = tab.mobileLabel
@@ -4776,33 +4777,18 @@ export function renderLessonLaunchpad({
     `;
   };
 
-  const hasEraAtlasTab = overviewTabs.some((t) => t.key === 'era_atlas');
-  const studyMapsGroupHtml =
-    overviewTabs.length > 1
-      ? `
-        <button type="button"
-          class="launchpad-tab-btn hh-lp-more-trigger"
-          popovertarget="${visualsPopId}"
-          title="${hasEraAtlasTab ? 'Mind Map, Timeline &amp; Era Atlas' : 'Mind Map &amp; Timeline'}">
-          <i class="fa-solid fa-layer-group" style="color: #38bdf8;"></i>
-          <span class="lp-lbl-desktop">Study Maps</span><span class="lp-lbl-mobile">Maps</span>
-          <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
-        </button>
-        <div id="${visualsPopId}" popover="auto" class="header-native-popover hh-lesson-menu-popover hh-lp-visuals-popover no-print">
-          <div class="hh-menu-group-label">Study Maps</div>
-          ${overviewTabs.map((t) => renderLaunchpadTabItem(t, true)).join('')}
-        </div>
-      `
-      : overviewTabs.length === 1
-        ? `<span class="hh-lp-more-trigger">${renderLaunchpadTabItem(overviewTabs[0], false)}</span>`
-        : '';
+  const groupSepHtml =
+    primaryTabs.length > 0 && overviewTabs.length > 0
+      ? '<span class="lp-group-sep" aria-hidden="true"></span>'
+      : '';
 
   return `
     <div class="lesson-launchpad-container" id="lesson-launchpad-${lesson.id || 'current'}">
       <div class="launchpad-bar">
         <div class="launchpad-tabs-group" role="tablist">
           ${primaryTabs.map((t) => renderLaunchpadTabItem(t, false)).join('')}
-          ${studyMapsGroupHtml}
+          ${groupSepHtml}
+          ${overviewTabs.map((t) => renderLaunchpadTabItem(t, false)).join('')}
         </div>
         <div class="launchpad-actions-group">
           <button type="button"

@@ -26,6 +26,18 @@ for (const [uid, u] of Object.entries(db.units || {})) {
   }
 }
 
+const USCR_MAP_TITLES = {
+  'uscr_enq3_sitins_freedom_rides_mono.svg': 'Original GIS Cartographic Map: Sit-Ins & Freedom Rides Across the US South (1960–1961)',
+  'uscr_era_atlas_civil_rights_1954_1968.svg': 'Original GIS Era Atlas: US Civil Rights & Transatlantic Global Protest (1954–1968)',
+  'uscr_map_l1_jim_crow_brown_till_1954_1955.svg': 'Original GIS Lesson Map: Jim Crow, Brown v. Board & Emmett Till (1954–1955)',
+  'uscr_map_l2_montgomery_little_rock_1955_1957.svg': 'Original GIS Lesson Map: Montgomery Bus Boycott & Little Rock Nine (1955–1957)',
+  'uscr_map_l3_sit_ins_freedom_rides_1960_1961.svg': 'Original GIS Lesson Map: Sit-Ins & The 1961 Freedom Rides (1960–1961)',
+  'uscr_map_l4_birmingham_march_washington_1963.svg': 'Original GIS Lesson Map: Birmingham, Tuscaloosa & March on Washington (1963)',
+  'uscr_map_l5_freedom_summer_selma_1964_1965.svg': 'Original GIS Lesson Map: Freedom Summer, Selma & Voting Rights (1964–1965)',
+  'uscr_map_l6_malcolm_x_black_power_1964_1968.svg': 'Original GIS Lesson Map: Malcolm X, Black Power & Northern Cities (1964–1968)',
+  'uscr_map_l7_global_protest_atlantic_1963_1968.svg': 'Original GIS Lesson Map: Transatlantic Solidarity — USA, Britain & Mexico City (1963–1968)',
+};
+
 const CUSTOM_OVERRIDES = {
   '/images/us_civil_rights/maps/uscr_enq3_sitins_freedom_rides_mono.svg': {
     title: 'Original GIS Cartographic Map: Sit-Ins & Freedom Rides Across the US South (1960–1961)',
@@ -197,6 +209,17 @@ const CUSTOM_OVERRIDES = {
   },
 };
 
+for (const [mapFile, mapTitle] of Object.entries(USCR_MAP_TITLES)) {
+  CUSTOM_OVERRIDES[`/images/us_civil_rights/maps/${mapFile}`] = {
+    title: mapTitle,
+    date: '2026 (Cartographic Vector Map)',
+    creator: 'HistoryStep Cartography (built on Natural Earth 50m Public Domain geometry)',
+    repository: 'HistoryStep Original Digital Cartography',
+    rights_status: 'HistoryStep IP + Natural Earth Public Domain Coastlines',
+    source_url: 'https://www.naturalearthdata.com/',
+  };
+}
+
 for (const item of downloaded) {
   CUSTOM_OVERRIDES[item.asset_path] = {
     title: item.commons_title.replace(/^File:/, '').replace(/\.[^.]+$/, ''),
@@ -250,8 +273,21 @@ for (const l of unit.lessons) {
 }
 
 // Register GIS maps + 6 Museum objects
-registerAsset(3, 'Enquiry 3: Sit-Ins and Freedom Rides (1960–1961)', 'USCR-MAP-ENQ3', '/images/us_civil_rights/maps/uscr_enq3_sitins_freedom_rides_mono.svg', 'GIS Sit-Ins & Freedom Rides Map');
-registerAsset(0, 'Unit Era Atlas', 'USCR-MAP-ATLAS', '/images/us_civil_rights/maps/uscr_era_atlas_civil_rights_1954_1968.svg', 'US Civil Rights & Global Protest Era Atlas');
+const MAP_DIR = path.join(ROOT, 'public', 'images', 'us_civil_rights', 'maps');
+if (fs.existsSync(MAP_DIR)) {
+  for (const f of fs.readdirSync(MAP_DIR).filter((x) => /\.svg$/i.test(x))) {
+    const mLesson = f.match(/_l(\d+)_/);
+    const lessonNum = mLesson ? parseInt(mLesson[1], 10) : f.includes('enq3') ? 3 : 0;
+    const lessonObj = unit.lessons.find((x, idx) => (x.num || idx + 1) === lessonNum);
+    registerAsset(
+      lessonNum,
+      lessonObj ? lessonObj.title : 'Unit Era Atlas',
+      `USCR-MAP-${path.basename(f, '.svg').toUpperCase()}`,
+      `/images/us_civil_rights/maps/${f}`,
+      USCR_MAP_TITLES[f] || f,
+    );
+  }
+}
 for (const item of downloaded) {
   registerAsset(0, 'Unexpected Museum Collection (1954–1965)', item.role.toUpperCase(), item.asset_path, item.description);
 }

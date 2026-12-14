@@ -11,9 +11,11 @@ const https = require('https');
 const h = require('./gis_atlas_helper.cjs');
 
 const { ROOT, d3Geo, topojson, loadWorld50mWith1991Crimea, rewindForD3, cleanPath, verifyAndScreenshotSvg } = h;
+const { compileLessonMapBatch } = require('./ks3_lesson_map_renderer.cjs');
 
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'us_civil_rights', 'maps');
 const SHOT_DIR = path.join(ROOT, 'temp_qa_screenshots', 'us_civil_rights_maps');
+const PINS_OUT_PATH = path.join(ROOT, 'scripts', 'us_civil_rights_map_pins.json');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 fs.mkdirSync(SHOT_DIR, { recursive: true });
 
@@ -279,6 +281,230 @@ function buildColourDigitalAtlas(usStates) {
   return outPath;
 }
 
+const JIM_CROW_STATES = [
+  'Texas', 'Oklahoma', 'Missouri', 'Arkansas', 'Louisiana', 'Mississippi',
+  'Alabama', 'Tennessee', 'Kentucky', 'Georgia', 'Florida', 'South Carolina',
+  'North Carolina', 'Virginia', 'West Virginia', 'Maryland', 'Delaware',
+];
+
+const US_STATE_ABBREVS = [
+  { txt: 'TX', lon: -99.3, lat: 31.5 },
+  { txt: 'OK', lon: -97.5, lat: 35.5 },
+  { txt: 'KS', lon: -98.3, lat: 38.5 },
+  { txt: 'AR', lon: -92.4, lat: 35.4 },
+  { txt: 'LA', lon: -92.0, lat: 31.1 },
+  { txt: 'MS', lon: -89.7, lat: 32.8 },
+  { txt: 'AL', lon: -86.8, lat: 32.7 },
+  { txt: 'TN', lon: -86.3, lat: 35.8 },
+  { txt: 'GA', lon: -83.4, lat: 32.7 },
+  { txt: 'FL', lon: -81.6, lat: 28.4 },
+  { txt: 'SC', lon: -80.9, lat: 33.9 },
+  { txt: 'NC', lon: -79.4, lat: 35.5 },
+  { txt: 'VA', lon: -78.8, lat: 37.5 },
+  { txt: 'IL', lon: -89.2, lat: 40.0 },
+];
+
+function buildUscrLessonConfigs(usStates) {
+  return [
+    {
+      id: 'uscr-l1',
+      lessonKey: 'lesson_1',
+      filename: 'uscr_map_l1_jim_crow_brown_till_1954_1955.svg',
+      usStates,
+      highlightStates: JIM_CROW_STATES,
+      highlightFill: '#fde68a',
+      stateLabels: US_STATE_ABBREVS,
+      bounds: [-106, 25, -72, 44],
+      eyebrow: 'KS3 HISTORY • ENQUIRY 1: JIM CROW, BROWN V. BOARD & EMMETT TILL (1954–1955)',
+      title: 'The 17 Segregated States, Topeka (Brown v. Board) & Emmett Till’s Mississippi',
+      footer: 'KS3 BIG PICTURE: Winning Brown v. Board in Washington did not shield Black citizens from local Jim Crow terror in Mississippi.',
+      legend: [
+        { kind: 'zone', color: '#fde68a', stroke: '#b45309', label: '17 states enforcing school segregation (1954)' },
+      ],
+      legendX: 18,
+      legendY: 612,
+      legendW: 304,
+      pins: [
+        { lon: -95.69, lat: 39.05, bx: 18, by: 72, bw: 266, bh: 46, color: '#1d4ed8', title: 'TOPEKA, KANSAS (MAY 1954)', sub: 'Linda Brown’s case ended legal school segregation' },
+        { lon: -87.63, lat: 41.88, bx: 344, by: 72, bw: 266, bh: 46, color: '#7c3aed', title: 'CHICAGO, ILLINOIS (AUG 1955)', sub: 'Emmett Till’s home; Mamie Till held open funeral' },
+        { lon: -77.04, lat: 38.91, bx: 786, by: 72, bw: 274, bh: 46, color: '#0f766e', title: 'WASHINGTON D.C. (SUPREME COURT)', sub: 'Thurgood Marshall won 9–0 Brown v. Board ruling' },
+        { lon: -90.21, lat: 33.65, bx: 18, by: 444, bw: 266, bh: 46, color: '#dc2626', title: 'MONEY, MISSISSIPPI (AUG 1955)', sub: '14-year-old Emmett Till murdered; killers acquitted' },
+        { lon: -90.18, lat: 32.30, bx: 786, by: 598, bw: 274, bh: 46, color: '#b45309', title: 'JACKSON, MISSISSIPPI (1954–55)', sub: 'White Citizens’ Councils used jobs & loans to resist' },
+      ],
+    },
+    {
+      id: 'uscr-l2',
+      lessonKey: 'lesson_2',
+      filename: 'uscr_map_l2_montgomery_little_rock_1955_1957.svg',
+      usStates,
+      highlightStates: ['Alabama', 'Arkansas'],
+      highlightFill: '#dbeafe',
+      stateLabels: US_STATE_ABBREVS,
+      bounds: [-97, 29, -75, 41],
+      eyebrow: 'KS3 HISTORY • ENQUIRY 2: MONTGOMERY & THE LITTLE ROCK NINE (1955–1957)',
+      title: 'Grassroots Bus Boycott in Alabama & Federal Troops at Little Rock',
+      footer: 'KS3 BIG PICTURE: Organised carpools in Montgomery and federal intervention at Little Rock broke open public buses and schools.',
+      legend: [
+        { kind: 'zone', color: '#dbeafe', stroke: '#1d4ed8', label: 'Flashpoint states: Arkansas & Alabama' },
+      ],
+      legendX: 18,
+      legendY: 612,
+      legendW: 268,
+      pins: [
+        { lon: -92.29, lat: 34.75, bx: 18, by: 72, bw: 274, bh: 46, color: '#dc2626', title: 'LITTLE ROCK, ARKANSAS (1957)', sub: 'Faubus blocked 9 teens; Eisenhower sent 101st Airborne' },
+        { lon: -90.18, lat: 32.30, bx: 18, by: 454, bw: 256, bh: 46, color: '#7c3aed', title: 'DEEP SOUTH RESISTANCE', sub: 'Massive Resistance campaigns defied court orders' },
+        { lon: -86.30, lat: 32.37, bx: 450, by: 598, bw: 278, bh: 46, color: '#1d4ed8', title: 'MONTGOMERY, ALABAMA (1955–56)', sub: 'Rosa Parks, Jo Ann Robinson & 381-day bus boycott' },
+        { lon: -84.39, lat: 33.75, bx: 786, by: 368, bw: 274, bh: 46, color: '#b45309', title: 'ATLANTA & SOUTHERN SCLC', sub: 'Boycott victory launched Martin Luther King Jr. & SCLC' },
+        { lon: -77.04, lat: 38.91, bx: 786, by: 72, bw: 274, bh: 46, color: '#0f766e', title: 'WASHINGTON D.C. (1956–57)', sub: 'Browder v. Gayle ended bus rules; 1957 troop order' },
+      ],
+    },
+    {
+      id: 'uscr-l3',
+      lessonKey: 'lesson_3',
+      filename: 'uscr_map_l3_sit_ins_freedom_rides_1960_1961.svg',
+      usStates,
+      highlightStates: ['North Carolina', 'Tennessee', 'Alabama', 'Mississippi'],
+      highlightFill: '#fef3c7',
+      stateLabels: US_STATE_ABBREVS,
+      bounds: [-93, 29.5, -75, 40.5],
+      eyebrow: 'KS3 HISTORY • ENQUIRY 3: SIT-INS & FREEDOM RIDES (1960–1961)',
+      title: 'Greensboro & Nashville Sit-Ins and the 1961 Interstate Freedom Rides',
+      footer: 'KS3 BIG PICTURE: Student sit-ins sparked SNCC, and relentless Freedom Riders forced federal desegregation of interstate bus depots.',
+      routes: [
+        { color: '#dc2626', dash: '6 3', coords: [[-77.04, 38.91], [-79.79, 36.07], [-84.39, 33.75], [-85.83, 33.66], [-86.81, 33.52], [-86.30, 32.37], [-90.18, 32.30]] },
+      ],
+      legend: [
+        { kind: 'line', color: '#dc2626', dash: '6 3', label: '1961 CORE / SNCC Freedom Ride route' },
+      ],
+      legendX: 18,
+      legendY: 612,
+      legendW: 266,
+      pins: [
+        { lon: -86.78, lat: 36.16, bx: 18, by: 72, bw: 274, bh: 46, color: '#7c3aed', title: 'NASHVILLE, TENNESSEE (1960–61)', sub: 'Diane Nash trained sit-ins & kept Freedom Rides alive' },
+        { lon: -79.79, lat: 36.07, bx: 356, by: 72, bw: 268, bh: 46, color: '#b45309', title: 'GREENSBORO & RALEIGH, NC (1960)', sub: '4 Black freshmen sparked 70,000 sit-ins; Ella Baker' },
+        { lon: -77.04, lat: 38.91, bx: 786, by: 72, bw: 274, bh: 46, color: '#0f766e', title: 'WASHINGTON D.C. (MAY–NOV 1961)', sub: 'Rides started here; Kennedy ICC banned depot signs' },
+        { lon: -85.83, lat: 33.66, bx: 786, by: 598, bw: 274, bh: 46, color: '#dc2626', title: 'ANNISTON & BIRMINGHAM (MAY 1961)', sub: 'KKK firebombed Greyhound bus & beat Riders' },
+        { lon: -90.18, lat: 32.30, bx: 18, by: 454, bw: 266, bh: 46, color: '#1d4ed8', title: 'JACKSON, MISSISSIPPI (1961)', sub: 'Over 300 Freedom Riders jailed in Parchman Farm' },
+      ],
+    },
+    {
+      id: 'uscr-l4',
+      lessonKey: 'lesson_4',
+      filename: 'uscr_map_l4_birmingham_march_washington_1963.svg',
+      usStates,
+      highlightStates: ['Alabama'],
+      highlightFill: '#fee2e2',
+      stateLabels: US_STATE_ABBREVS,
+      bounds: [-91, 29.5, -72, 42.5],
+      eyebrow: 'KS3 HISTORY • ENQUIRY 4: BIRMINGHAM & MARCH ON WASHINGTON (1963)',
+      title: 'From “Bombingham” & the Children’s Crusade to 250,000 in Washington D.C.',
+      footer: 'KS3 BIG PICTURE: Television shock over Birmingham police dogs pushed Kennedy’s Civil Rights Bill—rallied by 250,000 in Washington.',
+      routes: [
+        { color: '#1d4ed8', dash: '7 4', coords: [[-86.81, 33.52], [-84.39, 33.75], [-77.04, 38.91]] },
+      ],
+      legend: [
+        { kind: 'line', color: '#1d4ed8', dash: '7 4', label: '1963 momentum from Birmingham to D.C.' },
+      ],
+      legendX: 18,
+      legendY: 612,
+      legendW: 278,
+      pins: [
+        { lon: -87.57, lat: 33.21, bx: 18, by: 256, bw: 266, bh: 46, color: '#b45309', title: 'TUSCALOOSA, ALABAMA (JUNE 1963)', sub: 'Governor George Wallace stood in schoolhouse door' },
+        { lon: -86.81, lat: 33.52, bx: 18, by: 530, bw: 274, bh: 46, color: '#dc2626', title: 'BIRMINGHAM, ALABAMA (1963)', sub: 'Letter from Jail, Children’s Crusade & 16th St bombing' },
+        { lon: -84.39, lat: 33.75, bx: 450, by: 598, bw: 266, bh: 46, color: '#0f766e', title: 'ATLANTA (SCLC & SNCC)', sub: 'Regional headquarters coordinating 1963 protests' },
+        { lon: -77.04, lat: 38.91, bx: 786, by: 368, bw: 274, bh: 46, color: '#1d4ed8', title: 'WASHINGTON D.C. (28 AUG 1963)', sub: 'Randolph, Rustin & King’s “I Have a Dream” speech' },
+        { lon: -74.01, lat: 40.71, bx: 786, by: 72, bw: 274, bh: 46, color: '#7c3aed', title: 'NEW YORK & NATIONAL SUPPORT', sub: 'Union & northern marches backed the 1963–64 Act' },
+      ],
+    },
+    {
+      id: 'uscr-l5',
+      lessonKey: 'lesson_5',
+      filename: 'uscr_map_l5_freedom_summer_selma_1964_1965.svg',
+      usStates,
+      highlightStates: ['Mississippi', 'Alabama'],
+      highlightFill: '#fde68a',
+      stateLabels: US_STATE_ABBREVS,
+      bounds: [-93, 29.5, -75, 40.5],
+      eyebrow: 'KS3 HISTORY • ENQUIRY 5: FREEDOM SUMMER, SELMA & THE VOTE (1964–1965)',
+      title: 'Mississippi’s Freedom Summer & The 54-Mile Selma-to-Montgomery March',
+      footer: 'KS3 BIG PICTURE: Bloody Sunday at Edmund Pettus Bridge outraged the nation and produced the Voting Rights Act of 6 August 1965.',
+      routes: [
+        { color: '#0f766e', dash: '6 3', coords: [[-87.02, 32.41], [-86.30, 32.37]] },
+      ],
+      legend: [
+        { kind: 'zone', color: '#fde68a', stroke: '#b45309', label: 'Core voting-rights struggle states' },
+      ],
+      legendX: 18,
+      legendY: 612,
+      legendW: 256,
+      pins: [
+        { lon: -89.12, lat: 32.77, bx: 18, by: 72, bw: 274, bh: 46, color: '#dc2626', title: 'NESHOBA / PHILADELPHIA, MS (1964)', sub: 'KKK murdered Chaney, Goodman & Schwerner' },
+        { lon: -90.18, lat: 32.30, bx: 18, by: 348, bw: 266, bh: 46, color: '#7c3aed', title: 'MISSISSIPPI FREEDOM SUMMER', sub: 'Bob Moses, 1,000 volunteers & Freedom Schools' },
+        { lon: -87.02, lat: 32.41, bx: 444, by: 598, bw: 266, bh: 46, color: '#b45309', title: 'SELMA, ALABAMA (MARCH 1965)', sub: 'Amelia Boynton & John Lewis on Bloody Sunday' },
+        { lon: -86.30, lat: 32.37, bx: 786, by: 368, bw: 274, bh: 46, color: '#0f766e', title: 'MONTGOMERY STATE CAPITOL', sub: '25,000 marchers completed the 54-mile march' },
+        { lon: -77.04, lat: 38.91, bx: 786, by: 72, bw: 274, bh: 46, color: '#1d4ed8', title: 'WASHINGTON D.C. (6 AUG 1965)', sub: 'Johnson signed the Voting Rights Act into law' },
+      ],
+    },
+    {
+      id: 'uscr-l6',
+      lessonKey: 'lesson_6',
+      filename: 'uscr_map_l6_malcolm_x_black_power_1964_1968.svg',
+      usStates,
+      highlightStates: ['California', 'Illinois', 'Michigan', 'New York'],
+      highlightFill: '#e0e7ff',
+      bounds: [-125, 25, -67, 49],
+      eyebrow: 'KS3 HISTORY • ENQUIRY 6: MALCOLM X, BLACK POWER & THE NORTH (1964–1968)',
+      title: 'De Facto Segregation, Urban Uprisings & The Rise of Black Power',
+      footer: 'KS3 BIG PICTURE: Outside the South, redlining, poor housing, and policing sparked Malcolm X’s message, urban riots, and the Black Panthers.',
+      legend: [
+        { kind: 'zone', color: '#e0e7ff', stroke: '#4338ca', label: 'Key northern & western Black Power hubs' },
+      ],
+      legendX: 18,
+      legendY: 612,
+      legendW: 268,
+      pins: [
+        { lon: -122.27, lat: 37.80, bx: 18, by: 72, bw: 274, bh: 46, color: '#1d4ed8', title: 'OAKLAND & WATTS, CA (1965–66)', sub: 'Watts riots 1965; Newton & Seale founded Panthers' },
+        { lon: -87.63, lat: 41.88, bx: 350, by: 72, bw: 268, bh: 46, color: '#0f766e', title: 'CHICAGO HOUSING CAMPAIGN (1966)', sub: 'King challenged northern redlining & slumlords' },
+        { lon: -83.05, lat: 42.33, bx: 786, by: 72, bw: 274, bh: 46, color: '#b45309', title: 'DETROIT UPRISING (1967)', sub: 'Kerner Report warned US splitting into two societies' },
+        { lon: -73.95, lat: 40.81, bx: 786, by: 368, bw: 274, bh: 46, color: '#7c3aed', title: 'HARLEM, NEW YORK (1964–65)', sub: 'Malcolm X urged self-defence & Black pride; shot 1965' },
+        { lon: -90.05, lat: 35.15, bx: 786, by: 598, bw: 274, bh: 46, color: '#dc2626', title: 'GREENWOOD & MEMPHIS (1966–68)', sub: 'Carmichael’s Black Power call; King murdered 1968' },
+      ],
+    },
+    {
+      id: 'uscr-l7',
+      lessonKey: 'lesson_7',
+      filename: 'uscr_map_l7_global_protest_atlantic_1963_1968.svg',
+      useGlobalLand50m: true,
+      showBorders: true,
+      bounds: [-104, 15, 4, 57],
+      eyebrow: 'KS3 HISTORY • ENQUIRY 7: GLOBAL PROTEST — BRISTOL, BRITAIN & MEXICO CITY',
+      title: 'Transatlantic Solidarity: The USA, Bristol, Smethwick & Mexico City',
+      footer: 'KS3 BIG PICTURE: Rosa Parks inspired Bristol’s boycott, Malcolm X visited Smethwick, and the 1968 Olympics turned protest global.',
+      seaLabels: [
+        { label: 'ATLANTIC OCEAN', lon: -42, lat: 34, size: 12 },
+      ],
+      routes: [
+        { color: '#1d4ed8', dash: '7 4', coords: [[-86.30, 32.37], [-77.04, 38.91], [-2.59, 51.45]] },
+        { color: '#b45309', dash: '5 3', coords: [[-99.13, 19.43], [-86.30, 32.37]] },
+      ],
+      legend: [
+        { kind: 'line', color: '#1d4ed8', dash: '7 4', label: 'Transatlantic civil rights ideas' },
+        { kind: 'line', color: '#b45309', dash: '5 3', label: 'Mexico City 1968 global solidarity' },
+      ],
+      legendX: 18,
+      legendY: 594,
+      legendW: 256,
+      pins: [
+        { lon: -99.13, lat: 19.43, bx: 18, by: 454, bw: 274, bh: 46, color: '#b45309', title: 'MEXICO CITY OLYMPICS (1968)', sub: 'Smith, Carlos & Australia’s Norman stood in solidarity' },
+        { lon: -77.04, lat: 38.91, bx: 18, by: 72, bw: 274, bh: 46, color: '#1d4ed8', title: 'USA INSPIRATION (1955–68)', sub: 'Parks & King inspired British and global boycotts' },
+        { lon: -3.15, lat: 51.30, bx: 450, by: 598, bw: 274, bh: 46, color: '#0f766e', title: 'BRISTOL BUS BOYCOTT (1963)', sub: 'Paul Stephenson & students ended bus colour bar' },
+        { lon: -2.05, lat: 52.95, bx: 786, by: 72, bw: 274, bh: 46, color: '#dc2626', title: 'SMETHWICK (FEB 1965)', sub: 'Malcolm X condemned local UK housing racism' },
+        { lon: 0.25, lat: 51.45, bx: 786, by: 598, bw: 274, bh: 46, color: '#7c3aed', title: 'LONDON (CLAUDIA JONES & ACTS)', sub: 'West Indian Gazette & 1965/1968 Race Relations Acts' },
+      ],
+    },
+  ];
+}
+
 async function main() {
   const usStates = await getUsStatesGeoJson();
   const monoSvg = buildMonoPrintMap(usStates);
@@ -290,6 +516,14 @@ async function main() {
   const atlasPng = path.join(SHOT_DIR, 'uscr_era_atlas_civil_rights_1954_1968.png');
   await verifyAndScreenshotSvg(atlasSvg, atlasPng, 1080);
   console.log('✅ Verified full-colour d3-geo Era Atlas (0 overlaps / 0 clips)');
+
+  await compileLessonMapBatch(
+    buildUscrLessonConfigs(usStates),
+    OUT_DIR,
+    SHOT_DIR,
+    PINS_OUT_PATH,
+    'us_civil_rights',
+  );
 }
 
 main().catch((err) => {

@@ -1,0 +1,317 @@
+{
+  "lesson_1": {
+    "svgUrl": "/images/age_of_revolutions/maps/aor_map_l1_fall_of_old_regime_1789.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 49.8,
+        "y": 32.4,
+        "color": "#7c3aed",
+        "title": "VERSAILLES (MAY–OCT 1789)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 51.4,
+        "y": 31.6,
+        "color": "#dc2626",
+        "title": "PARIS & THE BASTILLE (14 JULY)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 53.3,
+        "y": 23.2,
+        "color": "#b45309",
+        "title": "NORTHERN WHEAT BELT (1788)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 37.6,
+        "y": 58.2,
+        "color": "#0f766e",
+        "title": "COUNTRYSIDE GREAT FEAR (1789)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 63.1,
+        "y": 58.5,
+        "color": "#1d4ed8",
+        "title": "LYON & PROVINCIAL TOWNS"
+      }
+    ]
+  },
+  "lesson_2": {
+    "svgUrl": "/images/age_of_revolutions/maps/aor_map_l2_terror_and_haiti_1791_1794.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 7.5,
+        "y": 77.6,
+        "color": "#0f766e",
+        "title": "SAINT-DOMINGUE / HAITI (1791–94)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 81,
+        "y": 28.2,
+        "color": "#b45309",
+        "title": "THE VENDÉE REVOLT (1793)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 84.4,
+        "y": 24.7,
+        "color": "#dc2626",
+        "title": "PARIS: TUILERIES & TERROR (1792–94)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 86.8,
+        "y": 24.2,
+        "color": "#7c3aed",
+        "title": "VARENNES (JUNE 1791)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 89.2,
+        "y": 25.1,
+        "color": "#1d4ed8",
+        "title": "EASTERN FRONTIERS (1792–93)"
+      }
+    ]
+  },
+  "lesson_3": {
+    "svgUrl": "/images/age_of_revolutions/maps/aor_map_l3_napoleon_europe_1799_1815.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 9.6,
+        "y": 83.4,
+        "color": "#1d4ed8",
+        "title": "TRAFALGAR (OCT 1805)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 13.9,
+        "y": 69.4,
+        "color": "#b45309",
+        "title": "MADRID & SPAIN (1808–13)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 24.6,
+        "y": 41.9,
+        "color": "#7c3aed",
+        "title": "PARIS (1799–1804)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 28.1,
+        "y": 36.1,
+        "color": "#0f766e",
+        "title": "WATERLOO (JUNE 1815)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 82.6,
+        "y": 20.2,
+        "color": "#dc2626",
+        "title": "MOSCOW CAMPAIGN (1812)"
+      }
+    ]
+  },
+  "lesson_4": {
+    "svgUrl": "/images/age_of_revolutions/maps/aor_map_l4_reform_and_1848_europe.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 15.9,
+        "y": 29.2,
+        "color": "#dc2626",
+        "title": "MANCHESTER: PETERLOO (1819)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 13.3,
+        "y": 41.2,
+        "color": "#b45309",
+        "title": "NEWPORT RISING (1839)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 23,
+        "y": 41.7,
+        "color": "#1d4ed8",
+        "title": "LONDON (1792 & APRIL 1848)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 31.6,
+        "y": 58.7,
+        "color": "#7c3aed",
+        "title": "PARIS BARRICADES (1830 & 1848)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 80.1,
+        "y": 62.8,
+        "color": "#0f766e",
+        "title": "VIENNA & BERLIN (1848)"
+      }
+    ]
+  },
+  "lesson_5": {
+    "svgUrl": "/images/age_of_revolutions/maps/aor_map_l5_suffrage_campaigns_britain_1866_1910.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 51,
+        "y": 32.8,
+        "color": "#0f766e",
+        "title": "EDINBURGH & SCOTTISH CLUBS"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 37,
+        "y": 45.5,
+        "color": "#7c3aed",
+        "title": "BELFAST & IRISH SOCIETIES"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 55.5,
+        "y": 56.1,
+        "color": "#dc2626",
+        "title": "MANCHESTER (BECKER & 1903 WSPU)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 53.6,
+        "y": 75.5,
+        "color": "#b45309",
+        "title": "BRISTOL & REGIONAL RALLIES"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 66.2,
+        "y": 75,
+        "color": "#1d4ed8",
+        "title": "LONDON (1866 & 1908–10)"
+      }
+    ]
+  },
+  "lesson_6": {
+    "svgUrl": "/images/age_of_revolutions/maps/aor_map_l6_militancy_1909_1914.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 45.7,
+        "y": 42.9,
+        "color": "#7c3aed",
+        "title": "MANCHESTER ART GALLERY (1913)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 39.8,
+        "y": 43.9,
+        "color": "#b45309",
+        "title": "LIVERPOOL / WALTON GAOL"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 62.5,
+        "y": 70.1,
+        "color": "#dc2626",
+        "title": "HOLLOWAY & TRAFALGAR SQ."
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 59.5,
+        "y": 73.5,
+        "color": "#0f766e",
+        "title": "HAMPTON COURT (SOPHIA DULEEP SINGH)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 61.3,
+        "y": 76.6,
+        "color": "#1d4ed8",
+        "title": "EPSOM DERBY (4 JUNE 1913)"
+      }
+    ]
+  },
+  "lesson_7": {
+    "svgUrl": "/images/age_of_revolutions/maps/aor_map_l7_war_1918_equal_vote_1928.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 55.2,
+        "y": 43.4,
+        "color": "#b45309",
+        "title": "GRETNA MUNITIONS (1915–18)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 39.3,
+        "y": 58.4,
+        "color": "#0f766e",
+        "title": "DUBLIN (MARKIEVICZ 1918)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 71.3,
+        "y": 75.1,
+        "color": "#7c3aed",
+        "title": "EAST LONDON (SYLVIA PANKHURST)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 49.4,
+        "y": 86,
+        "color": "#1d4ed8",
+        "title": "PLYMOUTH (NANCY ASTOR 1919)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 69.2,
+        "y": 75.6,
+        "color": "#dc2626",
+        "title": "WESTMINSTER (1918 & 1928 ACTS)"
+      }
+    ]
+  }
+}

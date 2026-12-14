@@ -22,11 +22,11 @@ function escAttr(str) {
 }
 
 function formatEraTabLabel(era, idx) {
-  const raw = String((era && era.label) || `Era ${idx + 1}`).trim();
-  const stripped = raw.replace(/^Era\s*Atlas\s*\d+\s*[:\-–—]\s*/i, '').trim();
+  const raw = String((era && (era.label || era.title)) || `Map ${idx + 1}`).trim();
+  const stripped = raw.replace(/^(?:Era\s*Atlas|Map)\s*\d+\s*[:\-–—]\s*/i, '').trim();
   const clean = stripped || raw;
   return {
-    numLabel: `Era ${idx + 1}`,
+    numLabel: (era && era.tabBadge) || `Era ${idx + 1}`,
     shortLabel: clean.length > 42 ? `${clean.slice(0, 40).trim()}…` : clean,
     fullLabel: raw,
   };
@@ -34,6 +34,22 @@ function formatEraTabLabel(era, idx) {
 
 export function resolveInitialEraIndex(unitId, eras, opts = {}) {
   if (!Array.isArray(eras) || eras.length === 0) return 0;
+
+  const lessonIndex = Number(opts.lessonIndex);
+  if (Number.isFinite(lessonIndex) && lessonIndex >= 0) {
+    const exactIdx = eras.findIndex((e) => e && e.lessonIndex === lessonIndex);
+    if (exactIdx >= 0) return exactIdx;
+
+    const rangeIdx = eras.findIndex(
+      (e) =>
+        e &&
+        Array.isArray(e.lessonRange) &&
+        e.lessonRange.length >= 2 &&
+        lessonIndex >= Number(e.lessonRange[0]) &&
+        lessonIndex <= Number(e.lessonRange[1]),
+    );
+    if (rangeIdx >= 0) return rangeIdx;
+  }
 
   const lessonTitle = String(opts.lessonTitle || '').trim();
   const ktMatch = lessonTitle.match(/\b(?:KT|Part|Era|Section)\s*(\d+)/i);
@@ -49,7 +65,6 @@ export function resolveInitialEraIndex(unitId, eras, opts = {}) {
     }
   }
 
-  const lessonIndex = Number(opts.lessonIndex);
   const totalLessons =
     Number(opts.totalLessons) ||
     (typeof window !== 'undefined' && Array.isArray(window.currentUnitLessons)
@@ -234,13 +249,15 @@ export function openUnitEraAtlasModal(unitId, opts = {}) {
     activeIdx = ((nextIdx % eras.length) + eras.length) % eras.length;
     const era = eras[activeIdx];
     const resolvedSrc = getAssetUrl(era.svgUrl || '');
+    const eraLabel = era.label || era.title || '';
+    const eraDesc = era.desc || era.subtitle || '';
     if (imgEl) {
       imgEl.src = resolvedSrc;
-      imgEl.alt = era.label || unitTitle;
+      imgEl.alt = eraLabel || unitTitle;
     }
-    if (subtitleEl) subtitleEl.textContent = era.label || '';
-    if (footerLabelEl) footerLabelEl.textContent = era.label || '';
-    if (footerDescEl) footerDescEl.textContent = era.desc || '';
+    if (subtitleEl) subtitleEl.textContent = eraLabel;
+    if (footerLabelEl) footerLabelEl.textContent = eraLabel;
+    if (footerDescEl) footerDescEl.textContent = eraDesc;
     if (stepCounterEl) stepCounterEl.textContent = `${activeIdx + 1} / ${eras.length}`;
 
     pillBtns.forEach((btn, idx) => {

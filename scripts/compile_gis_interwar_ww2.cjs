@@ -10,9 +10,11 @@ const path = require('path');
 const h = require('./gis_atlas_helper.cjs');
 
 const { ROOT, d3Geo, topojson, loadWorld50mWith1991Crimea, rewindForD3, cleanPath, verifyAndScreenshotSvg } = h;
+const { compileLessonMapBatch, getTopo50m, geoBoxFeature } = require('./ks3_lesson_map_renderer.cjs');
 
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'interwar_ww2', 'maps');
 const SHOT_DIR = path.join(ROOT, 'temp_qa_screenshots', 'interwar_ww2_maps');
+const PINS_OUT_PATH = path.join(ROOT, 'scripts', 'interwar_ww2_map_pins.json');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 fs.mkdirSync(SHOT_DIR, { recursive: true });
 
@@ -127,6 +129,200 @@ function buildColourDigitalAtlas() {
   return outPath;
 }
 
+function buildPacificLandFeature() {
+  const topo = getTopo50m();
+  const skip = new Set(['Antarctica', 'Greenland', 'Iceland', 'Brazil', 'Argentina', 'Chile', 'Peru', 'Colombia', 'Venezuela']);
+  const geoms = topo.objects.countries.geometries.filter((g) => {
+    const name = (g.properties && g.properties.name) || '';
+    return !skip.has(name);
+  });
+  return rewindForD3(topojson.feature(topo, { type: 'GeometryCollection', geometries: geoms }));
+}
+
+const IWW2_LESSON_CONFIGS = [
+  {
+    id: 'iww2-l1',
+    lessonKey: 'lesson_1',
+    filename: 'iww2_map_l1_interwar_dictatorships_1919_1933.svg',
+    detail: '50m',
+    bounds: [-9, 36, 44, 59],
+    showBorders: true,
+    eyebrow: 'KS3 HISTORY • ENQUIRY 1: DEMOCRACY VS DICTATORSHIP IN INTERWAR EUROPE (1919–1933)',
+    title: 'Fragile Democracies & The Rise of Totalitarian Dictatorships Across Europe',
+    footer: 'KS3 BIG PICTURE: Post-war debt, the 1929 Wall Street Crash, and street terror toppled fragile democracies in Italy, the USSR, and Germany.',
+    seaLabels: [
+      { label: 'MEDITERRANEAN SEA', lon: 16, lat: 37.8, size: 11 },
+    ],
+    pins: [
+      { lon: -0.12, lat: 51.50, bx: 18, by: 72, bw: 266, bh: 46, color: '#1d4ed8', title: 'LONDON & PARIS (DEMOCRACIES)', sub: 'Survived the 1929 Depression with elected parliaments' },
+      { lon: 12.50, lat: 41.90, bx: 18, by: 598, bw: 268, bh: 46, color: '#0f766e', title: 'ROME: FASCIST MARCH (1922)', sub: 'Mussolini’s Blackshirts took power & banned rivals' },
+      { lon: 13.40, lat: 52.52, bx: 356, by: 72, bw: 268, bh: 46, color: '#dc2626', title: 'BERLIN: WEIMAR TO HITLER (1933)', sub: '6m jobless by 1932; Hitler named Chancellor Jan 1933' },
+      { lon: 18.00, lat: 51.00, bx: 786, by: 374, bw: 274, bh: 46, color: '#7c3aed', title: 'WARSAW & PRAGUE (NEW STATES)', sub: '1919 borders created fragile democracies across Europe' },
+      { lon: 37.62, lat: 55.75, bx: 786, by: 72, bw: 274, bh: 46, color: '#b45309', title: 'MOSCOW: STALIN’S USSR (1928–33)', sub: 'Five-Year Plans, collectivisation & one-man terror' },
+    ],
+  },
+  {
+    id: 'iww2-l2',
+    lessonKey: 'lesson_2',
+    filename: 'iww2_map_l2_appeasement_road_to_war_1935_1939.svg',
+    detail: '50m',
+    bounds: [-8, 35, 32, 56],
+    showBorders: true,
+    eyebrow: 'KS3 HISTORY • ENQUIRY 2: APPEASEMENT & THE ROAD TO WAR (1933–1939)',
+    title: 'From Guernica and the Rhineland to Munich, Prague & Poland (1935–1939)',
+    footer: 'KS3 BIG PICTURE: Failure to stop Abyssinia (1935), the Rhineland (1936), and Munich (1938) convinced Hitler that Britain and France would not fight.',
+    seaLabels: [
+      { label: 'MEDITERRANEAN SEA', lon: 8.5, lat: 38.4, size: 11 },
+    ],
+    routes: [
+      { color: '#dc2626', dash: '7 4', coords: [[13.4, 52.5], [16.37, 48.21], [14.42, 50.08], [21.01, 52.23]] },
+    ],
+    secondaryCities: [
+      { name: 'Abyssinia 1935 (SE →)', lon: 28.5, lat: 36.2, dx: -10, dy: 4, anchor: 'end', w: 126 },
+    ],
+    legend: [
+      { kind: 'line', color: '#dc2626', dash: '7 4', label: 'Axis expansion (1938–39)' },
+    ],
+    legendX: 18,
+    legendY: 612,
+    legendW: 204,
+    pins: [
+      { lon: -2.68, lat: 43.32, bx: 18, by: 466, bw: 266, bh: 46, color: '#7c3aed', title: 'GUERNICA, SPAIN (APRIL 1937)', sub: 'German & Italian bombers tested terror on civilians' },
+      { lon: 6.96, lat: 50.94, bx: 18, by: 72, bw: 266, bh: 46, color: '#1d4ed8', title: 'RHINELAND GAMBLE (MARCH 1936)', sub: 'Hitler marched troops into demilitarised zone' },
+      { lon: 14.42, lat: 50.08, bx: 350, by: 72, bw: 274, bh: 46, color: '#b45309', title: 'MUNICH & PRAGUE (1938–39)', sub: 'Sudetenland ceded Sept 1938; rest seized Mar 1939' },
+      { lon: 16.37, lat: 48.21, bx: 786, by: 374, bw: 274, bh: 46, color: '#0f766e', title: 'VIENNA: ANSCHLUSS (MAR 1938)', sub: 'Nazi troops annexed Austria without resistance' },
+      { lon: 21.01, lat: 52.23, bx: 786, by: 72, bw: 274, bh: 46, color: '#dc2626', title: 'POLAND INVADED (1 SEPT 1939)', sub: 'Nazi–Soviet Pact cleared invasion; WWII began' },
+    ],
+  },
+  {
+    id: 'iww2-l3',
+    lessonKey: 'lesson_3',
+    filename: 'iww2_map_l3_1940_survival_blitz.svg',
+    detail: '10m',
+    bounds: [-8.5, 48.2, 6.0, 56.5],
+    eyebrow: 'KS3 HISTORY • ENQUIRY 3: 1940 SURVIVAL, BATTLE OF BRITAIN & THE BLITZ',
+    title: 'Dunkirk, Fighter Airfields, The Blitz & Codebreaking at Bletchley Park',
+    footer: 'KS3 BIG PICTURE: Dunkirk saved 338,000 troops, radar & Fighter Command won the skies, and Bletchley Park cracked Enigma signals.',
+    seaLabels: [
+      { label: 'NORTH SEA', lon: 2.8, lat: 54.4, size: 11 },
+      { label: 'ENGLISH CHANNEL', lon: -2.2, lat: 49.7, size: 10 },
+    ],
+    routes: [
+      { color: '#1d4ed8', dash: '6 3', coords: [[2.38, 51.03], [1.31, 51.13]] },
+    ],
+    legend: [
+      { kind: 'line', color: '#1d4ed8', dash: '6 3', label: 'Dunkirk evacuation (May–June 1940)' },
+    ],
+    legendX: 18,
+    legendY: 612,
+    legendW: 258,
+    pins: [
+      { lon: -4.40, lat: 55.90, bx: 786, by: 72, bw: 274, bh: 46, color: '#0f766e', title: 'CLYDEBANK & BELFAST BLITZ', sub: 'Shipyards & cities hit across all four UK nations' },
+      { lon: -1.51, lat: 52.41, bx: 18, by: 204, bw: 256, bh: 46, color: '#7c3aed', title: 'COVENTRY BLITZ (NOV 1940)', sub: 'Severe raid killed civilians & destroyed cathedral' },
+      { lon: -0.74, lat: 51.99, bx: 18, by: 454, bw: 266, bh: 46, color: '#b45309', title: 'BLETCHLEY PARK (ULTRA)', sub: 'Turing & Clarke decoded German Enigma ciphers' },
+      { lon: -0.12, lat: 51.50, bx: 786, by: 598, bw: 274, bh: 46, color: '#dc2626', title: 'LONDON & RADAR DEFENCE', sub: 'Dowding System guided Spitfires & Tube shelters' },
+      { lon: 2.38, lat: 51.03, bx: 786, by: 368, bw: 274, bh: 46, color: '#1d4ed8', title: 'DUNKIRK BEACHES (MAY–JUN 1940)', sub: 'Operation Dynamo rescued 338,000 Allied soldiers' },
+    ],
+  },
+  {
+    id: 'iww2-l4',
+    lessonKey: 'lesson_4',
+    filename: 'iww2_map_l4_global_turning_points_1941_1944.svg',
+    detail: '50m',
+    bounds: [-24, 27, 48, 60],
+    showBorders: true,
+    eyebrow: 'KS3 HISTORY • ENQUIRY 4: GLOBAL TURNING POINTS (1941–1944)',
+    title: 'Atlantic Convoys, Barbarossa, El Alamein, Stalingrad & D-Day',
+    footer: 'KS3 BIG PICTURE: Over 80% of German combat losses occurred on the Eastern Front, while Allied convoys, El Alamein, and D-Day closed the ring.',
+    seaLabels: [
+      { label: 'ATLANTIC OCEAN', lon: -17, lat: 42, size: 11.5 },
+      { label: 'MEDITERRANEAN SEA', lon: 19, lat: 35.0, size: 10.5 },
+    ],
+    routes: [
+      { color: '#1d4ed8', dash: '7 4', coords: [[-22, 50], [-8, 53], [-1.5, 51]] },
+      { color: '#0f766e', dash: '6 3', coords: [[-1.5, 50.7], [-0.4, 49.35]] },
+    ],
+    legend: [
+      { kind: 'line', color: '#1d4ed8', dash: '7 4', label: 'Battle of the Atlantic convoys' },
+      { kind: 'line', color: '#0f766e', dash: '6 3', label: 'D-Day Normandy landings (6 June 1944)' },
+    ],
+    legendX: 18,
+    legendY: 594,
+    legendW: 268,
+    pins: [
+      { lon: -16.00, lat: 51.50, bx: 18, by: 72, bw: 266, bh: 46, color: '#1d4ed8', title: 'ATLANTIC CONVOYS (1940–43)', sub: 'Escorts & Ultra broke German U-boat wolfpacks' },
+      { lon: -0.40, lat: 49.35, bx: 18, by: 454, bw: 294, bh: 46, color: '#0f766e', title: 'NORMANDY D-DAY (6 JUNE 1944)', sub: '7,000 ships landed 156,000 British, US & Canadian troops' },
+      { lon: 28.95, lat: 30.83, bx: 450, by: 598, bw: 274, bh: 46, color: '#b45309', title: 'EL ALAMEIN & SUEZ (OCT–NOV 1942)', sub: 'Eighth Army halted Rommel’s drive toward Egypt' },
+      { lon: 37.62, lat: 55.75, bx: 450, by: 72, bw: 274, bh: 46, color: '#7c3aed', title: 'BARBAROSSA / MOSCOW (1941)', sub: '3 million Axis troops invaded USSR in June 1941' },
+      { lon: 44.51, lat: 48.70, bx: 786, by: 598, bw: 274, bh: 46, color: '#dc2626', title: 'STALINGRAD (1942–FEB 1943)', sub: 'Soviet encirclement broke Germany’s eastern advance' },
+    ],
+  },
+  {
+    id: 'iww2-l5',
+    lessonKey: 'lesson_5',
+    filename: 'iww2_map_l5_empire_commonwealth_1939_1945.svg',
+    useGlobalLand50m: true,
+    showBorders: true,
+    bounds: [-74, -12, 108, 58],
+    eyebrow: 'KS3 HISTORY • ENQUIRY 5: GLOBAL EMPIRE & COMMONWEALTH FORCES (1939–1945)',
+    title: '2.5 Million Indian, 500,000+ African & 10,000 Caribbean Volunteers',
+    footer: 'KS3 BIG PICTURE: Britain never stood alone—Empire and Commonwealth armies fought across North Africa, Italy, Britain, and Burma.',
+    seaLabels: [
+      { label: 'ATLANTIC OCEAN', lon: -38, lat: 31, size: 11.5 },
+      { label: 'INDIAN OCEAN', lon: 70, lat: 6, size: 11.5 },
+    ],
+    routes: [
+      { color: '#0f766e', dash: '7 4', coords: [[-61.5, 10.6], [-28, 34], [-1.5, 51.5]] },
+      { color: '#b45309', dash: '6 3', coords: [[78.0, 21.0], [45.0, 12.8], [30.0, 30.0], [12.5, 41.9]] },
+    ],
+    legend: [
+      { kind: 'line', color: '#0f766e', dash: '7 4', label: 'Caribbean RAF & forestry volunteers' },
+      { kind: 'line', color: '#b45309', dash: '6 3', label: 'Indian & African troops to Suez & Italy' },
+    ],
+    legendX: 18,
+    legendY: 594,
+    legendW: 270,
+    pins: [
+      { lon: -61.51, lat: 10.65, bx: 18, by: 368, bw: 274, bh: 46, color: '#0f766e', title: 'TRINIDAD & CARIBBEAN (10,000)', sub: 'Ulric Cross & Caribbean RAF crews & timber workers' },
+      { lon: -1.50, lat: 52.50, bx: 18, by: 72, bw: 266, bh: 46, color: '#1d4ed8', title: 'BRITAIN: COMMONWEALTH RAF', sub: 'Pilots, mechanics & nurses served across the UK' },
+      { lon: 36.82, lat: -1.29, bx: 344, by: 598, bw: 280, bh: 46, color: '#7c3aed', title: 'WEST & EAST AFRICA (500,000+)', sub: 'Fought in Abyssinia, North Africa & Burma jungles' },
+      { lon: 28.95, lat: 30.83, bx: 450, by: 72, bw: 298, bh: 46, color: '#dc2626', title: 'NORTH AFRICA & ITALY', sub: 'Indian & Commonwealth divisions held Suez & Monte Cassino' },
+      { lon: 94.11, lat: 24.82, bx: 786, by: 598, bw: 274, bh: 46, color: '#b45309', title: 'INDIA & BURMA (2.5M VOLUNTEERS)', sub: 'Kohima & Imphal 1944; 1942 Quit India demand' },
+    ],
+  },
+  {
+    id: 'iww2-l6',
+    lessonKey: 'lesson_6',
+    filename: 'iww2_map_l6_pacific_atomic_1941_1945.svg',
+    rotate: [-155, 0],
+    wrap360: true,
+    bounds: [96, -12, 206, 50],
+    customLandFeature: buildPacificLandFeature(),
+    eyebrow: 'KS3 HISTORY • ENQUIRY 6: THE PACIFIC WAR, HIROSHIMA & 1945 AFTERMATH',
+    title: 'From Pearl Harbor and Singapore to Midway, Okinawa & Hiroshima (1941–1945)',
+    footer: 'KS3 BIG PICTURE: After Pearl Harbor and Midway turned the tide, atomic bombs on Hiroshima and Nagasaki ended WWII and opened the Cold War.',
+    seaLabels: [
+      { label: 'PACIFIC OCEAN', lon: 162, lat: 14, size: 12 },
+    ],
+    routes: [
+      { color: '#1d4ed8', dash: '7 4', coords: [[-157.95, 21.35], [-177.37, 28.21], [145.75, 15.18], [127.68, 26.21], [132.45, 34.38]] },
+    ],
+    legend: [
+      { kind: 'line', color: '#1d4ed8', dash: '7 4', label: 'US island-hopping advance (1942–45)' },
+    ],
+    legendX: 18,
+    legendY: 612,
+    legendW: 256,
+    pins: [
+      { lon: 103.82, lat: 1.35, bx: 318, by: 598, bw: 256, bh: 46, color: '#b45309', title: 'SINGAPORE FALLS (FEB 1942)', sub: '80,000+ Allied troops captured; shock to Empire' },
+      { lon: 132.45, lat: 34.38, bx: 18, by: 72, bw: 274, bh: 46, color: '#dc2626', title: 'HIROSHIMA & TOKYO BAY (1945)', sub: 'Aug 1945 atomic bombs; Japan surrendered 2 Sept' },
+      { lon: 127.68, lat: 26.21, bx: 18, by: 454, bw: 266, bh: 46, color: '#7c3aed', title: 'OKINAWA & ISLAND HOPPING', sub: 'Fierce battles shaped 1945 invasion vs bomb debate' },
+      { lon: -177.37, lat: 28.21, bx: 450, by: 72, bw: 266, bh: 46, color: '#0f766e', title: 'BATTLE OF MIDWAY (JUNE 1942)', sub: 'US carriers sank 4 Japanese carriers & turned tide' },
+      { lon: -157.95, lat: 21.35, bx: 786, by: 598, bw: 274, bh: 46, color: '#1d4ed8', title: 'PEARL HARBOR (7 DEC 1941)', sub: 'Surprise Japanese strike brought the USA into WWII' },
+    ],
+  },
+];
+
 async function main() {
   const monoSvg = buildMonoPrintMap();
   const monoPng = path.join(SHOT_DIR, 'iww2_enq5_commonwealth_theatres_mono.png');
@@ -137,6 +333,8 @@ async function main() {
   const atlasPng = path.join(SHOT_DIR, 'iww2_era_atlas_global_ww2_1939_1945.png');
   await verifyAndScreenshotSvg(atlasSvg, atlasPng, 1080);
   console.log('✅ Verified full-colour d3-geo Era Atlas (0 overlaps / 0 clips)');
+
+  await compileLessonMapBatch(IWW2_LESSON_CONFIGS, OUT_DIR, SHOT_DIR, PINS_OUT_PATH, 'interwar_ww2');
 
   // Register both SVGs in master_rights_database.json
   const dbPath = path.join(ROOT, 'scripts', 'master_rights_database.json');

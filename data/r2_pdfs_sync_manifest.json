@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T16:19:16.882Z",
+  "updatedAt": "2026-12-14T16:33:00.072Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -2769,11 +2769,11 @@
       "uploadedAt": "2026-12-11T12:09:34.331Z"
     },
     "pdfs/cme_new/cme_new_source_bibliography.pdf": {
-      "sha256": "8d2613bccea10f50f8735617e3c9dc6b0f8769e846a28b2d11d289c6fbfedc86",
-      "md5": "deaeec123fd6212af0a5699a4818b3d0",
-      "bytes": 2044578,
-      "mtimeMs": 1797263716531,
-      "uploadedAt": "2026-12-14T15:56:29.515Z"
+      "sha256": "964030b443a07a40bcdc754ed6b7d1297ac4a469d28881e67ab73c67deb5ee28",
+      "md5": "ab747e0f46bbb730dd86893fc5b2ae71",
+      "bytes": 2073768,
+      "mtimeMs": 1797265977076,
+      "uploadedAt": "2026-12-14T16:32:59.854Z"
     },
     "pdfs/cold_war_pupil_workbook.pdf": {
       "sha256": "523dfd62405a0ee968c3bed4af403a73273b25a038f0efee058df3404a305d8e",
@@ -3721,11 +3721,11 @@
       "uploadedAt": "2026-12-09T23:54:53.093Z"
     },
     "pdfs/edexcel_medicine/edexcel_medicine_source_bibliography.pdf": {
-      "sha256": "ccf6e4f63909efcb6e8d4edcc4c05b45110458672a758cf27ad0fc3eadc4c1dd",
-      "md5": "137a9ae36b9789aa343930a446c4fccf",
-      "bytes": 3277023,
-      "mtimeMs": 1797263719250,
-      "uploadedAt": "2026-12-14T15:56:30.034Z"
+      "sha256": "68863bc71587e2e63bc5ad3145b504992af511dcaf839a8a8fb8478d95d284a5",
+      "md5": "279a388ed03d3bcddbeb940e7abd49f7",
+      "bytes": 3326436,
+      "mtimeMs": 1797265903498,
+      "uploadedAt": "2026-12-14T16:32:59.814Z"
     },
     "pdfs/eee_mastery_pack_KT2.pdf": {
       "sha256": "853a1bbd6b4615f482fb9614fd30630fb6c7f406a06f057e3ba4e0941a9cfd26",
@@ -3966,11 +3966,11 @@
       "uploadedAt": "2026-12-14T09:20:16.445Z"
     },
     "pdfs/eee/eee_source_bibliography.pdf": {
-      "sha256": "88ef82b56872b59f3f83e915f45f87904088967dd41bf78c7178b1e543079915",
-      "md5": "6b8cd6f70e555e9957cff2374815fac1",
-      "bytes": 1802553,
-      "mtimeMs": 1797263714240,
-      "uploadedAt": "2026-12-14T15:56:29.799Z"
+      "sha256": "5d8bd562892859fb0c9555164329aff7ed549d15803e179966b718e0a630bb5a",
+      "md5": "434664fcf049cf029600f68f1ca08409",
+      "bytes": 1841595,
+      "mtimeMs": 1797265906278,
+      "uploadedAt": "2026-12-14T16:32:59.518Z"
     },
     "pdfs/first_british_empire_literary_companion.pdf": {
       "sha256": "64bd57903e0bfeb1cefa43728d297a00fa9cb2cef8a318a9276d83ab3fbc8ba2",
@@ -6976,11 +6976,11 @@
       "uploadedAt": "2026-12-09T23:55:26.703Z"
     },
     "pdfs/master_provenance_copyright_register.pdf": {
-      "sha256": "3db55578e999423ba1f2ca3797a591f68bfac0bfb13155551698de7d16755261",
-      "md5": "d59cc1f7deb2b8188a9bf2dc68477c06",
-      "bytes": 25466641,
-      "mtimeMs": 1797263704536,
-      "uploadedAt": "2026-12-14T15:56:32.151Z"
+      "sha256": "367b0faeee276bba7b8fcb245db76b83e1830e2fcd5247bb1a3b3f6dc7018cf0",
+      "md5": "d7ca6f8dc692a5357535840fcc04c1c5",
+      "bytes": 25653980,
+      "mtimeMs": 1797265975330,
+      "uploadedAt": "2026-12-14T16:33:00.071Z"
     },
     "pdfs/medieval_england/medieval_england_lesson_03_workbook.pdf": {
       "sha256": "6bfc609da78241989619eccfafb8fc0628c315a9b16edf09c867f8db55a5acb7",
@@ -11890,11 +11890,11 @@
       "uploadedAt": "2026-12-11T12:10:24.941Z"
     },
     "pdfs/weimar_nazi_germany/weimar_nazi_germany_source_bibliography.pdf": {
-      "sha256": "823c8b777df8bea2b5269471a12829620a3192799597e6862c7568a5a3cd8c2c",
-      "md5": "a1524b2076021bd61c9b3996bd6a90b4",
-      "bytes": 2015578,
-      "mtimeMs": 1797263712129,
-      "uploadedAt": "2026-12-14T15:56:31.927Z"
+      "sha256": "72c1f8bf30dc0043d25bd66fae9238a4d4aafdf05a7636a4ccae86e3204de74b",
+      "md5": "bce9d5ce66b82d35f5853f1723613fc3",
+      "bytes": 2066370,
+      "mtimeMs": 1797265909108,
+      "uploadedAt": "2026-12-14T16:32:59.860Z"
     },
     "pdfs/whole_school_curriculum_overview.pdf": {
       "sha256": "cd19fe9b4763628674fbea22cf4f6d48651e7122fb09844f3abba52919f6be24",

@@ -1,0 +1,272 @@
+{
+  "lesson_1": {
+    "svgUrl": "/images/interwar_ww2/maps/iww2_map_l1_interwar_dictatorships_1919_1933.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 18.2,
+        "y": 36.9,
+        "color": "#1d4ed8",
+        "title": "LONDON & PARIS (DEMOCRACIES)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 40.4,
+        "y": 67.4,
+        "color": "#0f766e",
+        "title": "ROME: FASCIST MARCH (1922)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 40.7,
+        "y": 33.7,
+        "color": "#dc2626",
+        "title": "BERLIN: WEIMAR TO HITLER (1933)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 48.6,
+        "y": 38.4,
+        "color": "#7c3aed",
+        "title": "WARSAW & PRAGUE (NEW STATES)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 79.5,
+        "y": 23.8,
+        "color": "#b45309",
+        "title": "MOSCOW: STALIN’S USSR (1928–33)"
+      }
+    ]
+  },
+  "lesson_2": {
+    "svgUrl": "/images/interwar_ww2/maps/iww2_map_l2_appeasement_road_to_war_1935_1939.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 17.5,
+        "y": 58.2,
+        "color": "#7c3aed",
+        "title": "GUERNICA, SPAIN (APRIL 1937)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 37.6,
+        "y": 28.4,
+        "color": "#1d4ed8",
+        "title": "RHINELAND GAMBLE (MARCH 1936)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 53.2,
+        "y": 31.7,
+        "color": "#b45309",
+        "title": "MUNICH & PRAGUE (1938–39)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 57.6,
+        "y": 39,
+        "color": "#0f766e",
+        "title": "VIENNA: ANSCHLUSS (MAR 1938)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 66.2,
+        "y": 23.4,
+        "color": "#dc2626",
+        "title": "POLAND INVADED (1 SEPT 1939)"
+      }
+    ]
+  },
+  "lesson_3": {
+    "svgUrl": "/images/interwar_ww2/maps/iww2_map_l3_1940_survival_blitz.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 34,
+        "y": 15,
+        "color": "#0f766e",
+        "title": "CLYDEBANK & BELFAST BLITZ"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 48.8,
+        "y": 49.2,
+        "color": "#7c3aed",
+        "title": "COVENTRY BLITZ (NOV 1940)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 52.9,
+        "y": 53.4,
+        "color": "#b45309",
+        "title": "BLETCHLEY PARK (ULTRA)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 56.1,
+        "y": 58.3,
+        "color": "#dc2626",
+        "title": "LONDON & RADAR DEFENCE"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 69.5,
+        "y": 62.9,
+        "color": "#1d4ed8",
+        "title": "DUNKIRK BEACHES (MAY–JUN 1940)"
+      }
+    ]
+  },
+  "lesson_4": {
+    "svgUrl": "/images/interwar_ww2/maps/iww2_map_l4_global_turning_points_1941_1944.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 15,
+        "y": 31.2,
+        "color": "#1d4ed8",
+        "title": "ATLANTIC CONVOYS (1940–43)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 33.6,
+        "y": 36.1,
+        "color": "#0f766e",
+        "title": "NORMANDY D-DAY (6 JUNE 1944)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 72.1,
+        "y": 78.8,
+        "color": "#b45309",
+        "title": "EL ALAMEIN & SUEZ (OCT–NOV 1942)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 77.7,
+        "y": 21.9,
+        "color": "#7c3aed",
+        "title": "BARBAROSSA / MOSCOW (1941)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 88.1,
+        "y": 37.5,
+        "color": "#dc2626",
+        "title": "STALINGRAD (1942–FEB 1943)"
+      }
+    ]
+  },
+  "lesson_5": {
+    "svgUrl": "/images/interwar_ww2/maps/iww2_map_l5_empire_commonwealth_1939_1945.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 8.9,
+        "y": 61,
+        "color": "#0f766e",
+        "title": "TRINIDAD & CARIBBEAN (10,000)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 40.4,
+        "y": 24,
+        "color": "#1d4ed8",
+        "title": "BRITAIN: COMMONWEALTH RAF"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 60.4,
+        "y": 71.6,
+        "color": "#7c3aed",
+        "title": "WEST & EAST AFRICA (500,000+)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 55.6,
+        "y": 43,
+        "color": "#dc2626",
+        "title": "NORTH AFRICA & ITALY"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 89.1,
+        "y": 48.4,
+        "color": "#b45309",
+        "title": "INDIA & BURMA (2.5M VOLUNTEERS)"
+      }
+    ]
+  },
+  "lesson_6": {
+    "svgUrl": "/images/interwar_ww2/maps/iww2_map_l6_pacific_atomic_1941_1945.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 13,
+        "y": 73.7,
+        "color": "#b45309",
+        "title": "SINGAPORE FALLS (FEB 1942)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 36.4,
+        "y": 29.7,
+        "color": "#dc2626",
+        "title": "HIROSHIMA & TOKYO BAY (1945)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 32.4,
+        "y": 40.6,
+        "color": "#7c3aed",
+        "title": "OKINAWA & ISLAND HOPPING"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 74,
+        "y": 37.9,
+        "color": "#0f766e",
+        "title": "BATTLE OF MIDWAY (JUNE 1942)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 89.3,
+        "y": 47.1,
+        "color": "#1d4ed8",
+        "title": "PEARL HARBOR (7 DEC 1941)"
+      }
+    ]
+  }
+}

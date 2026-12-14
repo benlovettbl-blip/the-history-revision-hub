@@ -339,7 +339,95 @@
               "discussion_question": "Why might middle-class Italians terrified of factory strikes find Mussolini’s promise of “order” tempting despite his open threat of violence?"
             }
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In 1919, new elected councils promised free votes and peace. Yet war debts, border anger, and food shortages soon split voters. In Italy, angry veterans felt cheated of land while factory strikes shook northern towns.</p><p class=\"prose-p\"><strong>Benito Mussolini</strong> built armed <strong>Blackshirt</strong> squads who beat unionists and wrecked socialist halls. In October 1922, thirty thousand Blackshirts joined the <strong>March on Rome</strong>. Fearing civil war, King Victor Emmanuel III handed Mussolini power, and rival parties were banned by 1925.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In 1919, new elected councils promised free votes and peace. Yet war debts, border anger, and food shortages soon split voters. In Italy, angry veterans felt cheated of land while factory strikes shook northern towns.</p><p class=\"prose-p\"><strong>Benito Mussolini</strong> built armed <strong>Blackshirt</strong> squads who beat unionists and wrecked socialist halls. In October 1922, thirty thousand Blackshirts joined the <strong>March on Rome</strong>. Fearing civil war, King Victor Emmanuel III handed Mussolini power, and rival parties were banned by 1925.</p>",
+          "stage_hook_map": {
+            "id": "iww2-l1-interwar-dictatorships-map",
+            "image": "/images/interwar_ww2/maps/iww2_map_l1_interwar_dictatorships_1919_1933.svg",
+            "alt": "KS3 historical map of interwar Europe (1919–1933) comparing democracies in London and Paris with Fascist Rome, fragile Warsaw and Prague, Nazi Berlin, and Stalin’s Moscow.",
+            "caption": "Reference Map: Democracies vs Dictatorships in Interwar Europe (1919–1933) — Wall Street Crash shockwaves, Mussolini’s 1922 March on Rome, Stalin’s Five-Year Plans, and Hitler’s 1933 Enabling Act.",
+            "title": "Democracies vs Dictatorships in Interwar Europe (1919–1933)",
+            "subtitle": "Wall Street Crash shockwaves, Mussolini’s 1922 March on Rome, Stalin’s Five-Year Plans, and Hitler’s 1933 Enabling Act · Tap pins 1–5",
+            "hotspots": [
+              {
+                "num": 1,
+                "id": "spot-1",
+                "x": 18.2,
+                "y": 36.9,
+                "color": "#1d4ed8",
+                "label": "1. London & Paris",
+                "badge": "Surviving Democracies",
+                "date": "1919–1933",
+                "title": "London & Paris: Democracies Through Economic Strain",
+                "summary": "While war debt and the 1929 Wall Street Crash shook all of Europe, Britain and France kept elected parliaments intact rather than turning to one-party rule.",
+                "body": "While war debt and the 1929 Wall Street Crash shook all of Europe, Britain and France kept elected parliaments intact rather than turning to one-party rule.",
+                "details": "While war debt and the 1929 Wall Street Crash shook all of Europe, Britain and France kept elected parliaments intact rather than turning to one-party rule.",
+                "hinge": "Why did democracies survive in London and Paris while collapsing in Rome and Berlin?"
+              },
+              {
+                "num": 2,
+                "id": "spot-2",
+                "x": 40.4,
+                "y": 67.4,
+                "color": "#0f766e",
+                "label": "2. Rome",
+                "badge": "Fascist Takeover",
+                "date": "October 1922",
+                "title": "Rome: Mussolini’s Blackshirts Take Power",
+                "summary": "In October 1922, thirty thousand Blackshirts joined the March on Rome; fearing civil war, King Victor Emmanuel III handed Mussolini power, and rival parties were banned by 1925.",
+                "body": "In October 1922, thirty thousand Blackshirts joined the March on Rome; fearing civil war, King Victor Emmanuel III handed Mussolini power, and rival parties were banned by 1925.",
+                "details": "In October 1922, thirty thousand Blackshirts joined the March on Rome; fearing civil war, King Victor Emmanuel III handed Mussolini power, and rival parties were banned by 1925.",
+                "hinge": "How did post-war anger and factory strikes help Mussolini persuade Italy’s king to appoint him?"
+              },
+              {
+                "num": 3,
+                "id": "spot-3",
+                "x": 40.7,
+                "y": 33.7,
+                "color": "#dc2626",
+                "label": "3. Berlin",
+                "badge": "Nazi Dictatorship",
+                "date": "1929–Mar 1933",
+                "title": "Berlin: Slump, Propaganda & The Enabling Act",
+                "summary": "With US loans recalled after 1929 and six million Germans jobless by 1932, Hindenburg named Hitler Chancellor on 30 January 1933; after the Reichstag fire, armed SA guards watched MPs pass the March 1933 Enabling Act.",
+                "body": "With US loans recalled after 1929 and six million Germans jobless by 1932, Hindenburg named Hitler Chancellor on 30 January 1933; after the Reichstag fire, armed SA guards watched MPs pass the March 1933 Enabling Act.",
+                "details": "With US loans recalled after 1929 and six million Germans jobless by 1932, Hindenburg named Hitler Chancellor on 30 January 1933; after the Reichstag fire, armed SA guards watched MPs pass the March 1933 Enabling Act.",
+                "hinge": "If the Nazi Party never won a majority in a free vote, how did Hitler gain total rule by March 1933?"
+              },
+              {
+                "num": 4,
+                "id": "spot-4",
+                "x": 48.6,
+                "y": 38.4,
+                "color": "#7c3aed",
+                "label": "4. Warsaw & Prague",
+                "badge": "New Interwar States",
+                "date": "1919–1933",
+                "title": "Warsaw & Prague: Fragile Post-1919 Republics",
+                "summary": "In 1919, newly drawn borderlands promised free votes and peace, yet war debt, border disputes, and recalled US bank loans after 1929 left weak cabinets divided.",
+                "body": "In 1919, newly drawn borderlands promised free votes and peace, yet war debt, border disputes, and recalled US bank loans after 1929 left weak cabinets divided.",
+                "details": "In 1919, newly drawn borderlands promised free votes and peace, yet war debt, border disputes, and recalled US bank loans after 1929 left weak cabinets divided.",
+                "hinge": "Why did withdrawing US loans after October 1929 destabilise new governments across Central Europe?"
+              },
+              {
+                "num": 5,
+                "id": "spot-5",
+                "x": 79.5,
+                "y": 23.8,
+                "color": "#b45309",
+                "label": "5. Moscow",
+                "badge": "Stalin’s USSR",
+                "date": "1928–1938",
+                "title": "Moscow: Five-Year Plans, Famine & The Great Terror",
+                "summary": "From 1928 Stalin’s Five-Year Plans forced peasant farms into state control—causing deadly Ukrainian famine—while secret police trials and Siberian Gulag camps crushed rivals during the Great Terror.",
+                "body": "From 1928 Stalin’s Five-Year Plans forced peasant farms into state control—causing deadly Ukrainian famine—while secret police trials and Siberian Gulag camps crushed rivals during the Great Terror.",
+                "details": "From 1928 Stalin’s Five-Year Plans forced peasant farms into state control—causing deadly Ukrainian famine—while secret police trials and Siberian Gulag camps crushed rivals during the Great Terror.",
+                "hinge": "How did Stalin combine industrial posters with secret-police terror to lock in one-man rule?"
+              }
+            ]
+          },
+          "image": "/images/interwar_ww2/maps/iww2_map_l1_interwar_dictatorships_1919_1933.svg",
+          "image_alt": "KS3 historical map of interwar Europe (1919–1933) comparing democracies in London and Paris with Fascist Rome, fragile Warsaw and Prague, Nazi Berlin, and Stalin’s Moscow.",
+          "caption": "Reference Map: Democracies vs Dictatorships in Interwar Europe (1919–1933) — Wall Street Crash shockwaves, Mussolini’s 1922 March on Rome, Stalin’s Five-Year Plans, and Hitler’s 1933 Enabling Act."
         },
         {
           "act": 2,
@@ -1745,7 +1833,92 @@
           "image": "/images/interwar_ww2/l02_b1_italian_troops_abyssinia_1935.jpg",
           "image_alt": "Italian soldiers marching through occupied Abyssinia (Ethiopia) in 1935",
           "caption": "Italian forces in Abyssinia (1935): Britain and France refused to cut off oil supplies, exposing the League of Nations as toothless against dictators.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In 1935, Mussolini sent tanks and mustard gas into <strong>Abyssinia</strong>, today’s Ethiopia. Emperor <strong>Haile Selassie</strong> warned the League of Nations that failing to stop aggression would doom Europe. Fearing Mussolini might join Hitler, Britain and France refused to cut off Italian oil.</p><p class=\"prose-p\">Hitler watched closely. In March 1936, he marched twenty thousand troops into the <strong>demilitarised Rhineland</strong>, breaking Versailles. German generals held orders to retreat if France fired, yet France held back and Britain stayed calm.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In 1935, Mussolini sent tanks and mustard gas into <strong>Abyssinia</strong>, today’s Ethiopia. Emperor <strong>Haile Selassie</strong> warned the League of Nations that failing to stop aggression would doom Europe. Fearing Mussolini might join Hitler, Britain and France refused to cut off Italian oil.</p><p class=\"prose-p\">Hitler watched closely. In March 1936, he marched twenty thousand troops into the <strong>demilitarised Rhineland</strong>, breaking Versailles. German generals held orders to retreat if France fired, yet France held back and Britain stayed calm.</p>",
+          "stage_hook_map": {
+            "id": "iww2-l2-appeasement-war-map",
+            "image": "/images/interwar_ww2/maps/iww2_map_l2_appeasement_road_to_war_1935_1939.svg",
+            "alt": "KS3 historical map of Europe (1935–1939) marking Guernica, the Rhineland, Munich and Prague, Vienna’s Anschluss, and Germany’s September 1939 invasion of Poland.",
+            "caption": "Reference Map: Appeasement & The Road to War (1935–1939) — Abyssinia, the 1936 Rhineland gamble, Guernica bombers, Austria’s Anschluss, Munich, and the Nazi–Soviet Pact.",
+            "title": "Appeasement & The Road to War (1935–1939)",
+            "subtitle": "Abyssinia, the 1936 Rhineland gamble, Guernica bombers, Austria’s Anschluss, Munich, and the Nazi–Soviet Pact · Tap pins 1–5",
+            "hotspots": [
+              {
+                "num": 1,
+                "id": "spot-1",
+                "x": 17.5,
+                "y": 58.2,
+                "color": "#7c3aed",
+                "label": "1. Guernica",
+                "badge": "Spanish Civil War",
+                "date": "April 1937",
+                "title": "Guernica, Spain: Terror Bombing Shocks Britain",
+                "summary": "German and Italian bombers supporting General Franco flattened Guernica in April 1937, making British voters fear London would burn if war came before the RAF was ready.",
+                "body": "German and Italian bombers supporting General Franco flattened Guernica in April 1937, making British voters fear London would burn if war came before the RAF was ready.",
+                "details": "German and Italian bombers supporting General Franco flattened Guernica in April 1937, making British voters fear London would burn if war came before the RAF was ready.",
+                "hinge": "How did news photographs of Guernica strengthen arguments for delaying war through appeasement?"
+              },
+              {
+                "num": 2,
+                "id": "spot-2",
+                "x": 37.6,
+                "y": 28.4,
+                "color": "#1d4ed8",
+                "label": "2. Rhineland",
+                "badge": "First Border Gamble",
+                "date": "March 1936",
+                "title": "Rhineland: 20,000 Troops Cross the Versailles Zone",
+                "summary": "Watching Britain and France refuse oil sanctions over Mussolini’s 1935 Abyssinia invasion, Hitler marched troops into the demilitarised Rhineland in March 1936—with orders to retreat if France fired.",
+                "body": "Watching Britain and France refuse oil sanctions over Mussolini’s 1935 Abyssinia invasion, Hitler marched troops into the demilitarised Rhineland in March 1936—with orders to retreat if France fired.",
+                "details": "Watching Britain and France refuse oil sanctions over Mussolini’s 1935 Abyssinia invasion, Hitler marched troops into the demilitarised Rhineland in March 1936—with orders to retreat if France fired.",
+                "hinge": "Why did France holding back in March 1936 convince Hitler he could keep breaking the Versailles treaty?"
+              },
+              {
+                "num": 3,
+                "id": "spot-3",
+                "x": 53.2,
+                "y": 31.7,
+                "color": "#b45309",
+                "label": "3. Munich & Prague",
+                "badge": "Czechoslovakia Carved",
+                "date": "Sept 1938–Mar 1939",
+                "title": "Munich & Prague: From “Peace for Our Time” to Occupation",
+                "summary": "Chamberlain, Daladier, Mussolini, and Hitler gave Germany the Sudetenland at Munich without Czech leaders in September 1938, before German troops occupied Prague less than six months later.",
+                "body": "Chamberlain, Daladier, Mussolini, and Hitler gave Germany the Sudetenland at Munich without Czech leaders in September 1938, before German troops occupied Prague less than six months later.",
+                "details": "Chamberlain, Daladier, Mussolini, and Hitler gave Germany the Sudetenland at Munich without Czech leaders in September 1938, before German troops occupied Prague less than six months later.",
+                "hinge": "Why did March 1939 in Prague destroy the defence that Hitler only wanted German-speaking land?"
+              },
+              {
+                "num": 4,
+                "id": "spot-4",
+                "x": 57.6,
+                "y": 39,
+                "color": "#0f766e",
+                "label": "4. Vienna",
+                "badge": "Anschluss",
+                "date": "March 1938",
+                "title": "Vienna: Nazi Troops Force Union with Austria",
+                "summary": "In March 1938, Nazi troops entered Vienna to force the Anschluss uniting Austria with Germany, boxing Czechoslovakia in on three borders.",
+                "body": "In March 1938, Nazi troops entered Vienna to force the Anschluss uniting Austria with Germany, boxing Czechoslovakia in on three borders.",
+                "details": "In March 1938, Nazi troops entered Vienna to force the Anschluss uniting Austria with Germany, boxing Czechoslovakia in on three borders.",
+                "hinge": "How did absorbing Austria change the military map of Central Europe against Czechoslovakia?"
+              },
+              {
+                "num": 5,
+                "id": "spot-5",
+                "x": 66.2,
+                "y": 23.4,
+                "color": "#dc2626",
+                "label": "5. Poland",
+                "badge": "Outbreak of WWII",
+                "date": "1–3 Sept 1939",
+                "title": "Poland: Nazi–Soviet Pact & September 1939 Invasion",
+                "summary": "On 23 August 1939, Germany and the USSR secretly agreed to carve up Poland; on 1 September German tanks attacked Poland, leading Britain to declare war on 3 September.",
+                "body": "On 23 August 1939, Germany and the USSR secretly agreed to carve up Poland; on 1 September German tanks attacked Poland, leading Britain to declare war on 3 September.",
+                "details": "On 23 August 1939, Germany and the USSR secretly agreed to carve up Poland; on 1 September German tanks attacked Poland, leading Britain to declare war on 3 September.",
+                "hinge": "Why did the Nazi–Soviet Pact remove Stalin as a check on Hitler attacking Poland?"
+              }
+            ]
+          }
         },
         {
           "act": 2,
@@ -3145,7 +3318,92 @@
           "image": "/images/interwar_ww2/l03_b1_dunkirk_beaches_1940.jpg",
           "image_alt": "Long queues of British and Allied soldiers waiting on the beach at Dunkirk for evacuation ships in May 1940",
           "caption": "Dunkirk beach, May 1940: Navy crews and civilian boats rescued 338,000 troops, though heavy weapons and vehicles were abandoned across France.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies on the coast. France surrendered in June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender.”</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, leaving heavy guns and trucks behind. Britain’s core army lived to fight on.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies on the coast. France surrendered in June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender.”</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, leaving heavy guns and trucks behind. Britain’s core army lived to fight on.</p>",
+          "stage_hook_map": {
+            "id": "iww2-l3-1940-survival-blitz-map",
+            "image": "/images/interwar_ww2/maps/iww2_map_l3_1940_survival_blitz.svg",
+            "alt": "KS3 historical map of Britain and the English Channel (1940–1941) marking Dunkirk, London and Chain Home radar, Bletchley Park, Coventry, and Clydebank/Belfast.",
+            "caption": "Reference Map: 1940 Survival, Battle of Britain & The Blitz (1940–1941) — Dunkirk’s Little Ships, the Dowding radar system, Polish and Commonwealth pilots, Bletchley codebreakers, and Blitz cities.",
+            "title": "1940 Survival, Battle of Britain & The Blitz (1940–1941)",
+            "subtitle": "Dunkirk’s Little Ships, the Dowding radar system, Polish and Commonwealth pilots, Bletchley codebreakers, and Blitz cities · Tap pins 1–5",
+            "hotspots": [
+              {
+                "num": 1,
+                "id": "spot-1",
+                "x": 34,
+                "y": 15,
+                "color": "#0f766e",
+                "label": "1. Clydebank & Belfast",
+                "badge": "Northern Blitz",
+                "date": "1940–1941",
+                "title": "Clydebank & Belfast: Industrial Ports Under Bombs",
+                "summary": "From September 1940 to May 1941, Luftwaffe bombers struck London, Coventry, Belfast, and Clydebank, killing over forty thousand civilians across Britain.",
+                "body": "From September 1940 to May 1941, Luftwaffe bombers struck London, Coventry, Belfast, and Clydebank, killing over forty thousand civilians across Britain.",
+                "details": "From September 1940 to May 1941, Luftwaffe bombers struck London, Coventry, Belfast, and Clydebank, killing over forty thousand civilians across Britain.",
+                "hinge": "Why did German bombers target ports and shipyards in Scotland and Northern Ireland as well as London?"
+              },
+              {
+                "num": 2,
+                "id": "spot-2",
+                "x": 48.8,
+                "y": 49.2,
+                "color": "#7c3aed",
+                "label": "2. Coventry",
+                "badge": "Midlands Blitz",
+                "date": "1940–1941",
+                "title": "Coventry & Home Front War Factories",
+                "summary": "As bombers pounded Midlands factories like Coventry, citizens dug allotments, rationed food fairly, and millions of women built munitions and staffed ATS gun crews.",
+                "body": "As bombers pounded Midlands factories like Coventry, citizens dug allotments, rationed food fairly, and millions of women built munitions and staffed ATS gun crews.",
+                "details": "As bombers pounded Midlands factories like Coventry, citizens dug allotments, rationed food fairly, and millions of women built munitions and staffed ATS gun crews.",
+                "hinge": "How did rationing and women’s factory work help Britain keep fighting through the Blitz?"
+              },
+              {
+                "num": 3,
+                "id": "spot-3",
+                "x": 52.9,
+                "y": 53.4,
+                "color": "#b45309",
+                "label": "3. Bletchley Park",
+                "badge": "Secret Codebreaking",
+                "date": "1940–1941",
+                "title": "Bletchley Park: Turing, Clarke & Cracking Enigma",
+                "summary": "Inside wooden huts at Bletchley Park, Alan Turing, Joan Clarke, and skilled Wrens ran Bombe machines around the clock to turn daily German Enigma ciphers into vital \"Ultra\" intelligence.",
+                "body": "Inside wooden huts at Bletchley Park, Alan Turing, Joan Clarke, and skilled Wrens ran Bombe machines around the clock to turn daily German Enigma ciphers into vital \"Ultra\" intelligence.",
+                "details": "Inside wooden huts at Bletchley Park, Alan Turing, Joan Clarke, and skilled Wrens ran Bombe machines around the clock to turn daily German Enigma ciphers into vital \"Ultra\" intelligence.",
+                "hinge": "Why did Churchill and military leaders keep Bletchley Park’s work secret for thirty years after the war?"
+              },
+              {
+                "num": 4,
+                "id": "spot-4",
+                "x": 56.1,
+                "y": 58.3,
+                "color": "#dc2626",
+                "label": "4. London & Radar",
+                "badge": "Dowding System & Blitz",
+                "date": "1940–1941",
+                "title": "London & Coast: Chain Home Radar & Class Divides",
+                "summary": "Chain Home coastal radar and WAAF plotters guided British, Polish No. 303, Canadian, and Caribbean pilots against raids, while East End dockers packed damp shelters as rich guests used dry West End cellars.",
+                "body": "Chain Home coastal radar and WAAF plotters guided British, Polish No. 303, Canadian, and Caribbean pilots against raids, while East End dockers packed damp shelters as rich guests used dry West End cellars.",
+                "details": "Chain Home coastal radar and WAAF plotters guided British, Polish No. 303, Canadian, and Caribbean pilots against raids, while East End dockers packed damp shelters as rich guests used dry West End cellars.",
+                "hinge": "Why do historians look at Mass Observation diaries alongside posters when judging the \"Blitz spirit\"?"
+              },
+              {
+                "num": 5,
+                "id": "spot-5",
+                "x": 69.5,
+                "y": 62.9,
+                "color": "#1d4ed8",
+                "label": "5. Dunkirk",
+                "badge": "Operation Dynamo",
+                "date": "May–June 1940",
+                "title": "Dunkirk Beaches: 338,000 Rescued",
+                "summary": "Trapped after German tanks broke through the Ardennes in May 1940, 338,000 British and French troops were lifted off Dunkirk beaches by Royal Navy ships and civilian Little Ships.",
+                "body": "Trapped after German tanks broke through the Ardennes in May 1940, 338,000 British and French troops were lifted off Dunkirk beaches by Royal Navy ships and civilian Little Ships.",
+                "details": "Trapped after German tanks broke through the Ardennes in May 1940, 338,000 British and French troops were lifted off Dunkirk beaches by Royal Navy ships and civilian Little Ships.",
+                "hinge": "How could a retreat that abandoned heavy trucks and guns still be seen as vital for Britain surviving 1940?"
+              }
+            ]
+          }
         },
         {
           "act": 2,
@@ -4546,7 +4804,95 @@
               "discussion_question": "How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?"
             }
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 22 June 1941, Hitler broke his Soviet pact and launched <strong>Operation Barbarossa</strong>. Three million Axis troops stormed into the Soviet Union, while mobile SS squads began the mass murder of Jewish towns and civilians behind the front.</p><p class=\"prose-p\">German tanks reached Moscow’s edge, yet Soviet workers moved tank plants east behind the Urals as icy mud froze German engines. In December, Japan bombed <strong>Pearl Harbor</strong>. Hitler then declared war on the <strong>United States</strong>, uniting British, Soviet, and US power against him.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 22 June 1941, Hitler broke his Soviet pact and launched <strong>Operation Barbarossa</strong>. Three million Axis troops stormed into the Soviet Union, while mobile SS squads began the mass murder of Jewish towns and civilians behind the front.</p><p class=\"prose-p\">German tanks reached Moscow’s edge, yet Soviet workers moved tank plants east behind the Urals as icy mud froze German engines. In December, Japan bombed <strong>Pearl Harbor</strong>. Hitler then declared war on the <strong>United States</strong>, uniting British, Soviet, and US power against him.</p>",
+          "stage_hook_map": {
+            "id": "iww2-l4-turning-points-map",
+            "image": "/images/interwar_ww2/maps/iww2_map_l4_global_turning_points_1941_1944.svg",
+            "alt": "KS3 historical map of the European, Atlantic, North African, and Soviet theatres (1941–1944) marking Atlantic convoys, D-Day Normandy, El Alamein, Moscow, and Stalingrad.",
+            "caption": "Reference Map: Global Turning Points: Atlantic, Africa, USSR & D-Day (1941–1944) — Closing the mid-Atlantic air gap, Montgomery at El Alamein, Stalingrad’s encirclement, and Normandy’s two-front vice.",
+            "title": "Global Turning Points: Atlantic, Africa, USSR & D-Day (1941–1944)",
+            "subtitle": "Closing the mid-Atlantic air gap, Montgomery at El Alamein, Stalingrad’s encirclement, and Normandy’s two-front vice · Tap pins 1–5",
+            "hotspots": [
+              {
+                "num": 1,
+                "id": "spot-1",
+                "x": 15,
+                "y": 31.2,
+                "color": "#1d4ed8",
+                "label": "1. Atlantic Convoys",
+                "badge": "Ocean Lifeline",
+                "date": "1940–May 1943",
+                "title": "North Atlantic: Defeating U-Boat Wolfpacks",
+                "summary": "Escort carriers, long-range Liberator aircraft, sharp radar, and Bletchley intelligence closed the mid-Atlantic \"air gap\" by May 1943, sinking 41 U-boats and guarding North American supplies.",
+                "body": "Escort carriers, long-range Liberator aircraft, sharp radar, and Bletchley intelligence closed the mid-Atlantic \"air gap\" by May 1943, sinking 41 U-boats and guarding North American supplies.",
+                "details": "Escort carriers, long-range Liberator aircraft, sharp radar, and Bletchley intelligence closed the mid-Atlantic \"air gap\" by May 1943, sinking 41 U-boats and guarding North American supplies.",
+                "hinge": "Why could no Allied invasion of France sail before the Battle of the Atlantic was won?"
+              },
+              {
+                "num": 2,
+                "id": "spot-2",
+                "x": 33.6,
+                "y": 36.1,
+                "color": "#0f766e",
+                "label": "2. Normandy D-Day",
+                "badge": "Second Front",
+                "date": "6 June 1944",
+                "title": "Normandy: 7,000 Ships & 156,000 Troops on D-Day",
+                "summary": "Supported by French Resistance railway sabotage and floating Mulberry ports, 156,000 British, US, and Canadian troops stormed Normandy beaches on 6 June 1944 to open the western vice.",
+                "body": "Supported by French Resistance railway sabotage and floating Mulberry ports, 156,000 British, US, and Canadian troops stormed Normandy beaches on 6 June 1944 to open the western vice.",
+                "details": "Supported by French Resistance railway sabotage and floating Mulberry ports, 156,000 British, US, and Canadian troops stormed Normandy beaches on 6 June 1944 to open the western vice.",
+                "hinge": "How did the Atlantic convoys and Mulberry harbours make D-Day possible?"
+              },
+              {
+                "num": 3,
+                "id": "spot-3",
+                "x": 72.1,
+                "y": 78.8,
+                "color": "#b45309",
+                "label": "3. El Alamein",
+                "badge": "Desert Victory",
+                "date": "Oct–Nov 1942",
+                "title": "El Alamein: Protecting Egypt & The Suez Canal",
+                "summary": "In October 1942 Montgomery’s Eighth Army—uniting British, Australian, New Zealand, Indian, and South African troops with Sherman tanks—halted Rommel’s advance toward the Suez Canal.",
+                "body": "In October 1942 Montgomery’s Eighth Army—uniting British, Australian, New Zealand, Indian, and South African troops with Sherman tanks—halted Rommel’s advance toward the Suez Canal.",
+                "details": "In October 1942 Montgomery’s Eighth Army—uniting British, Australian, New Zealand, Indian, and South African troops with Sherman tanks—halted Rommel’s advance toward the Suez Canal.",
+                "hinge": "Why would losing Egypt and the Suez Canal have severely harmed Britain’s global war effort?"
+              },
+              {
+                "num": 4,
+                "id": "spot-4",
+                "x": 77.7,
+                "y": 21.9,
+                "color": "#7c3aed",
+                "label": "4. Barbarossa / Moscow",
+                "badge": "Eastern Invasion",
+                "date": "June–Dec 1941",
+                "title": "Operation Barbarossa & The Battle Outside Moscow",
+                "summary": "Hitler broke his Soviet pact on 22 June 1941 with three million Axis troops while SS squads murdered Jewish towns behind the front; Soviet workers moved tank factories east behind the Urals as winter stopped German engines.",
+                "body": "Hitler broke his Soviet pact on 22 June 1941 with three million Axis troops while SS squads murdered Jewish towns behind the front; Soviet workers moved tank factories east behind the Urals as winter stopped German engines.",
+                "details": "Hitler broke his Soviet pact on 22 June 1941 with three million Axis troops while SS squads murdered Jewish towns behind the front; Soviet workers moved tank factories east behind the Urals as winter stopped German engines.",
+                "hinge": "How did Soviet factory relocation and winter weather foil Hitler’s plan for a quick victory in 1941?"
+              },
+              {
+                "num": 5,
+                "id": "spot-5",
+                "x": 88.1,
+                "y": 37.5,
+                "color": "#dc2626",
+                "label": "5. Stalingrad",
+                "badge": "Eastern Turning Point",
+                "date": "Nov 1942–Feb 1943",
+                "title": "Stalingrad: 91,000 Axis Troops Surrender",
+                "summary": "Soviet forces encircled the German Sixth Army along the Volga in November 1942, forcing 91,000 survivors to surrender on 2 February 1943—where roughly four-fifths of German army losses fell.",
+                "body": "Soviet forces encircled the German Sixth Army along the Volga in November 1942, forcing 91,000 survivors to surrender on 2 February 1943—where roughly four-fifths of German army losses fell.",
+                "details": "Soviet forces encircled the German Sixth Army along the Volga in November 1942, forcing 91,000 survivors to surrender on 2 February 1943—where roughly four-fifths of German army losses fell.",
+                "hinge": "Why do historians regard the Eastern Front as the main graveyard of the German army?"
+              }
+            ]
+          },
+          "image": "/images/interwar_ww2/maps/iww2_map_l4_global_turning_points_1941_1944.svg",
+          "image_alt": "KS3 historical map of the European, Atlantic, North African, and Soviet theatres (1941–1944) marking Atlantic convoys, D-Day Normandy, El Alamein, Moscow, and Stalingrad.",
+          "caption": "Reference Map: Global Turning Points: Atlantic, Africa, USSR & D-Day (1941–1944) — Closing the mid-Atlantic air gap, Montgomery at El Alamein, Stalingrad’s encirclement, and Normandy’s two-front vice."
         },
         {
           "act": 2,
@@ -5916,7 +6262,95 @@
               "discussion_question": "How does Source A challenge the textbook phrase that “Britain stood alone” in 1940–1941?"
             }
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong> built the largest volunteer army in world history. Hindu, Muslim, Sikh, and Gurkha troops fought beside British units at El Alamein and Monte Cassino in Italy. They also held vital fronts across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong> united Indian, African, and British troops. They halted Japan’s drive into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Subedar Lalbahadur Thapa VC pushed Japanese forces back across Burma.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong> built the largest volunteer army in world history. Hindu, Muslim, Sikh, and Gurkha troops fought beside British units at El Alamein and Monte Cassino in Italy. They also held vital fronts across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong> united Indian, African, and British troops. They halted Japan’s drive into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Subedar Lalbahadur Thapa VC pushed Japanese forces back across Burma.</p>",
+          "stage_hook_map": {
+            "id": "iww2-l5-empire-commonwealth-map",
+            "image": "/images/interwar_ww2/maps/iww2_map_l5_empire_commonwealth_1939_1945.svg",
+            "alt": "KS3 historical world map showing Caribbean volunteers, Commonwealth aircrews in Britain, African divisions, North African and Italian fronts, and the 2.5-million Indian Army in Burma.",
+            "caption": "Reference Map: Empire & Commonwealth Forces in WWII (1939–1945) — 2.5 million Indian volunteers, 500,000+ African troops, Caribbean RAF aircrews, Dominion armies, and Bengal Famine’s toll.",
+            "title": "Empire & Commonwealth Forces in WWII (1939–1945)",
+            "subtitle": "2.5 million Indian volunteers, 500,000+ African troops, Caribbean RAF aircrews, Dominion armies, and Bengal Famine’s toll · Tap pins 1–5",
+            "hotspots": [
+              {
+                "num": 1,
+                "id": "spot-1",
+                "x": 8.9,
+                "y": 61,
+                "color": "#0f766e",
+                "label": "1. Trinidad & Caribbean",
+                "badge": "10,000 Volunteers",
+                "date": "1939–1948",
+                "title": "Caribbean: Ulric Cross, RAF Crews & 1948 Windrush",
+                "summary": "Ten thousand Caribbean volunteers served in the RAF, British war works, and Scottish forests—including Ulric Cross flying 80 raids—before veterans like Sam King returned aboard HMT Empire Windrush in 1948.",
+                "body": "Ten thousand Caribbean volunteers served in the RAF, British war works, and Scottish forests—including Ulric Cross flying 80 raids—before veterans like Sam King returned aboard HMT Empire Windrush in 1948.",
+                "details": "Ten thousand Caribbean volunteers served in the RAF, British war works, and Scottish forests—including Ulric Cross flying 80 raids—before veterans like Sam King returned aboard HMT Empire Windrush in 1948.",
+                "hinge": "How does the service of Ulric Cross and Sam King challenge the myth that Britain fought \"alone\"?"
+              },
+              {
+                "num": 2,
+                "id": "spot-2",
+                "x": 40.4,
+                "y": 24,
+                "color": "#1d4ed8",
+                "label": "2. Britain (RAF)",
+                "badge": "Commonwealth Aircrews",
+                "date": "1939–1945",
+                "title": "Britain: Lilian Bader & Dominion Air Forces",
+                "summary": "Volunteers from across the Empire and Dominions—including Black WAAF instrument fixer Lilian Bader and over one million Canadians—defended skies, guarded convoys, and stormed Juno Beach.",
+                "body": "Volunteers from across the Empire and Dominions—including Black WAAF instrument fixer Lilian Bader and over one million Canadians—defended skies, guarded convoys, and stormed Juno Beach.",
+                "details": "Volunteers from across the Empire and Dominions—including Black WAAF instrument fixer Lilian Bader and over one million Canadians—defended skies, guarded convoys, and stormed Juno Beach.",
+                "hinge": "Why was wartime Britain dependent on sailors, pilots, and factory workers from across the Commonwealth?"
+              },
+              {
+                "num": 3,
+                "id": "spot-3",
+                "x": 60.4,
+                "y": 71.6,
+                "color": "#7c3aed",
+                "label": "3. West & East Africa",
+                "badge": "500,000+ Troops",
+                "date": "1940–1945",
+                "title": "Africa: Ethiopian Liberation to Burma’s Chindwin River",
+                "summary": "Half a million troops from Nigeria, Ghana, Kenya, Uganda, and Sierra Leone helped restore Ethiopia’s emperor in 1941 before West and East African divisions hauled mortars into Burma’s jungles, while African mines supplied copper, tin, and rubber.",
+                "body": "Half a million troops from Nigeria, Ghana, Kenya, Uganda, and Sierra Leone helped restore Ethiopia’s emperor in 1941 before West and East African divisions hauled mortars into Burma’s jungles, while African mines supplied copper, tin, and rubber.",
+                "details": "Half a million troops from Nigeria, Ghana, Kenya, Uganda, and Sierra Leone helped restore Ethiopia’s emperor in 1941 before West and East African divisions hauled mortars into Burma’s jungles, while African mines supplied copper, tin, and rubber.",
+                "hinge": "Why did African veterans return home asking why they had fought for European freedom while denied votes?"
+              },
+              {
+                "num": 4,
+                "id": "spot-4",
+                "x": 55.6,
+                "y": 43,
+                "color": "#dc2626",
+                "label": "4. North Africa & Italy",
+                "badge": "Allied Frontlines",
+                "date": "1941–1945",
+                "title": "Mediterranean: El Alamein, Tobruk & Monte Cassino",
+                "summary": "Hindu, Muslim, Sikh, and Gurkha Indian Army units fought side by side with Australian, New Zealand, South African, and British divisions at El Alamein and Monte Cassino.",
+                "body": "Hindu, Muslim, Sikh, and Gurkha Indian Army units fought side by side with Australian, New Zealand, South African, and British divisions at El Alamein and Monte Cassino.",
+                "details": "Hindu, Muslim, Sikh, and Gurkha Indian Army units fought side by side with Australian, New Zealand, South African, and British divisions at El Alamein and Monte Cassino.",
+                "hinge": "How did Commonwealth divisions turn El Alamein and Italy into truly multi-continental Allied victories?"
+              },
+              {
+                "num": 5,
+                "id": "spot-5",
+                "x": 89.1,
+                "y": 48.4,
+                "color": "#b45309",
+                "label": "5. India & Burma",
+                "badge": "2.5m Volunteers & Strain",
+                "date": "1942–1947",
+                "title": "India & Burma: Kohima, Imphal & The 1943 Bengal Famine",
+                "summary": "Britain’s largest volunteer army halted Japan at Kohima and Imphal in 1944, yet Britain jailed 60,000 Quit India protesters and up to three million died in the 1943 Bengal Famine amid lost Burma rice and boat seizures.",
+                "body": "Britain’s largest volunteer army halted Japan at Kohima and Imphal in 1944, yet Britain jailed 60,000 Quit India protesters and up to three million died in the 1943 Bengal Famine amid lost Burma rice and boat seizures.",
+                "details": "Britain’s largest volunteer army halted Japan at Kohima and Imphal in 1944, yet Britain jailed 60,000 Quit India protesters and up to three million died in the 1943 Bengal Famine amid lost Burma rice and boat seizures.",
+                "hinge": "Why did India’s enormous contribution to victory speed up independence in August 1947 rather than prolong British rule?"
+              }
+            ]
+          },
+          "image": "/images/interwar_ww2/maps/iww2_map_l5_empire_commonwealth_1939_1945.svg",
+          "image_alt": "KS3 historical world map showing Caribbean volunteers, Commonwealth aircrews in Britain, African divisions, North African and Italian fronts, and the 2.5-million Indian Army in Burma.",
+          "caption": "Reference Map: Empire & Commonwealth Forces in WWII (1939–1945) — 2.5 million Indian volunteers, 500,000+ African troops, Caribbean RAF aircrews, Dominion armies, and Bengal Famine’s toll."
         },
         {
           "act": 2,
@@ -7309,7 +7743,95 @@
               "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source A prove planners knew about civilian casualties?"
             }
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Seeking oil and rubber blocked by US trade bans, Japanese planes bombed <strong>Pearl Harbor</strong> on 7 December 1941. Within weeks, Japanese forces swept across Malaya, Hong Kong, the Philippines, and Burma.</p><p class=\"prose-p\">Britain’s naval base at <strong>Singapore</strong> fell on <strong>15 February 1942</strong>, sending eighty thousand British, Australian, and Indian troops into brutal prison camps. Churchill called it Britain’s worst defeat. Across Asia, people saw European empires could fall.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Seeking oil and rubber blocked by US trade bans, Japanese planes bombed <strong>Pearl Harbor</strong> on 7 December 1941. Within weeks, Japanese forces swept across Malaya, Hong Kong, the Philippines, and Burma.</p><p class=\"prose-p\">Britain’s naval base at <strong>Singapore</strong> fell on <strong>15 February 1942</strong>, sending eighty thousand British, Australian, and Indian troops into brutal prison camps. Churchill called it Britain’s worst defeat. Across Asia, people saw European empires could fall.</p>",
+          "stage_hook_map": {
+            "id": "iww2-l6-pacific-atomic-map",
+            "image": "/images/interwar_ww2/maps/iww2_map_l6_pacific_atomic_1941_1945.svg",
+            "alt": "KS3 historical Pacific map (1941–1945) centred on the Pacific Ocean showing Pearl Harbor, Singapore, Midway, Okinawa, Hiroshima, and Tokyo Bay.",
+            "caption": "Reference Map: The Pacific War, Hiroshima & 1945 Aftermath (1941–1945) — From Pearl Harbor and Singapore’s fall to Midway, Okinawa, Soviet Manchuria, Hiroshima, and Potsdam.",
+            "title": "The Pacific War, Hiroshima & 1945 Aftermath (1941–1945)",
+            "subtitle": "From Pearl Harbor and Singapore’s fall to Midway, Okinawa, Soviet Manchuria, Hiroshima, and Potsdam · Tap pins 1–5",
+            "hotspots": [
+              {
+                "num": 1,
+                "id": "spot-1",
+                "x": 13,
+                "y": 73.7,
+                "color": "#b45309",
+                "label": "1. Singapore",
+                "badge": "Imperial Shock",
+                "date": "15 Feb 1942",
+                "title": "Singapore Falls: 80,000 Troops Taken Prisoner",
+                "summary": "Britain’s naval base at Singapore surrendered on 15 February 1942, sending 80,000 British, Australian, and Indian troops into prison camps and showing across Asia that European empires could fall.",
+                "body": "Britain’s naval base at Singapore surrendered on 15 February 1942, sending 80,000 British, Australian, and Indian troops into prison camps and showing across Asia that European empires could fall.",
+                "details": "Britain’s naval base at Singapore surrendered on 15 February 1942, sending 80,000 British, Australian, and Indian troops into prison camps and showing across Asia that European empires could fall.",
+                "hinge": "Why did Churchill call the surrender of Singapore Britain’s worst defeat of the war?"
+              },
+              {
+                "num": 2,
+                "id": "spot-2",
+                "x": 36.4,
+                "y": 29.7,
+                "color": "#dc2626",
+                "label": "2. Hiroshima & Tokyo Bay",
+                "badge": "Atomic Bombs & Surrender",
+                "date": "Aug–Sept 1945",
+                "title": "Hiroshima, Nagasaki & USS Missouri in Tokyo Bay",
+                "summary": "Atomic bombs hit Hiroshima (6 August) and Nagasaki (9 August), killing over 200,000 by year’s end alongside Stalin’s 8 August invasion of Manchuria; Emperor Hirohito broadcast surrender on 15 August, signed in Tokyo Bay on 2 September.",
+                "body": "Atomic bombs hit Hiroshima (6 August) and Nagasaki (9 August), killing over 200,000 by year’s end alongside Stalin’s 8 August invasion of Manchuria; Emperor Hirohito broadcast surrender on 15 August, signed in Tokyo Bay on 2 September.",
+                "details": "Atomic bombs hit Hiroshima (6 August) and Nagasaki (9 August), killing over 200,000 by year’s end alongside Stalin’s 8 August invasion of Manchuria; Emperor Hirohito broadcast surrender on 15 August, signed in Tokyo Bay on 2 September.",
+                "hinge": "Why do historians disagree over whether the atomic bombs alone forced Japan’s August 1945 surrender?"
+              },
+              {
+                "num": 3,
+                "id": "spot-3",
+                "x": 32.4,
+                "y": 40.6,
+                "color": "#7c3aed",
+                "label": "3. Okinawa",
+                "badge": "Island-Hopping Cost",
+                "date": "Spring 1945",
+                "title": "Okinawa: Kamikaze Strikes & Invasion Fears",
+                "summary": "Allied island-hopping seized airstrips closer to Tokyo until spring 1945 at Okinawa, where 12,000 US troops and over 100,000 Japanese soldiers and civilians died—fuelling warnings about a 1946 mainland invasion.",
+                "body": "Allied island-hopping seized airstrips closer to Tokyo until spring 1945 at Okinawa, where 12,000 US troops and over 100,000 Japanese soldiers and civilians died—fuelling warnings about a 1946 mainland invasion.",
+                "details": "Allied island-hopping seized airstrips closer to Tokyo until spring 1945 at Okinawa, where 12,000 US troops and over 100,000 Japanese soldiers and civilians died—fuelling warnings about a 1946 mainland invasion.",
+                "hinge": "How did casualty figures at Okinawa shape President Truman’s thinking in summer 1945?"
+              },
+              {
+                "num": 4,
+                "id": "spot-4",
+                "x": 74,
+                "y": 37.9,
+                "color": "#0f766e",
+                "label": "4. Midway",
+                "badge": "Pacific Turning Point",
+                "date": "June 1942",
+                "title": "Battle of Midway: Four Japanese Carriers Sunk",
+                "summary": "At the Battle of Midway in June 1942, US Navy aircraft carriers sank four Japanese warships and permanently turned the Pacific naval tide.",
+                "body": "At the Battle of Midway in June 1942, US Navy aircraft carriers sank four Japanese warships and permanently turned the Pacific naval tide.",
+                "details": "At the Battle of Midway in June 1942, US Navy aircraft carriers sank four Japanese warships and permanently turned the Pacific naval tide.",
+                "hinge": "Why did Midway allow the Allies to switch from defence to island-hopping toward Japan?"
+              },
+              {
+                "num": 5,
+                "id": "spot-5",
+                "x": 89.3,
+                "y": 47.1,
+                "color": "#1d4ed8",
+                "label": "5. Pearl Harbor",
+                "badge": "US Enters War",
+                "date": "7 December 1941",
+                "title": "Pearl Harbor: Surprise Raid Brings USA into WWII",
+                "summary": "Seeking oil and rubber blocked by US trade bans, Japanese planes bombed Pearl Harbor on 7 December 1941, bringing American industrial and military might into the global conflict.",
+                "body": "Seeking oil and rubber blocked by US trade bans, Japanese planes bombed Pearl Harbor on 7 December 1941, bringing American industrial and military might into the global conflict.",
+                "details": "Seeking oil and rubber blocked by US trade bans, Japanese planes bombed Pearl Harbor on 7 December 1941, bringing American industrial and military might into the global conflict.",
+                "hinge": "How did US trade bans over Japanese expansion connect to the attack on Pearl Harbor?"
+              }
+            ]
+          },
+          "image": "/images/interwar_ww2/maps/iww2_map_l6_pacific_atomic_1941_1945.svg",
+          "image_alt": "KS3 historical Pacific map (1941–1945) centred on the Pacific Ocean showing Pearl Harbor, Singapore, Midway, Okinawa, Hiroshima, and Tokyo Bay.",
+          "caption": "Reference Map: The Pacific War, Hiroshima & 1945 Aftermath (1941–1945) — From Pearl Harbor and Singapore’s fall to Midway, Okinawa, Soviet Manchuria, Hiroshima, and Potsdam."
         },
         {
           "act": 2,

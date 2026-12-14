@@ -92,16 +92,27 @@ for (const f of imgFiles) {
 }
 
 if (fs.existsSync(MAP_DIR)) {
+  const AOR_MAP_TITLES = {
+    'aor_map_l1_fall_of_old_regime_1789.svg': 'Fall of the Old Regime & Paris Uprising GIS Map (1789)',
+    'aor_map_l2_terror_and_haiti_1791_1794.svg': 'The Terror & Saint-Domingue Abolition GIS Map (1791–1794)',
+    'aor_map_l3_napoleon_europe_1799_1815.svg': 'Napoleon’s Europe: Law, Empire & Defeat GIS Map (1799–1815)',
+    'aor_map_l4_reform_and_1848_europe.svg': 'Peterloo, Chartism & Europe’s 1848 Revolutions GIS Map (1815–1848)',
+    'aor_map_l5_suffrage_campaigns_britain_1866_1910.svg': 'From Petitions to "Deeds, Not Words" GIS Map (1866–1910)',
+    'aor_map_l6_militancy_1909_1914.svg': 'Militancy, Martyrdom & Backlash GIS Map (1909–1914)',
+    'aor_map_l7_war_1918_equal_vote_1928.svg': 'War Work, 1918 & Equal Franchise GIS Map (1914–1928)',
+    'aor_enq3_napoleonic_europe_1812_mono.svg': 'Napoleonic Europe 1812 Monochrome Study Map (Natural Earth GIS)',
+    'aor_era_atlas_revolutions_1789_1928.svg': 'Age of Revolutions & Votes for Women Era Atlas (1789–1928, Natural Earth GIS)',
+  };
   const svgFiles = fs.readdirSync(MAP_DIR).filter((f) => /\.svg$/i.test(f));
   for (const f of svgFiles) {
     const assetPath = `/images/age_of_revolutions/maps/${f}`;
+    const mLesson = f.match(/_l(\d+)_/);
+    const lessonNum = mLesson ? parseInt(mLesson[1], 10) : f.includes('enq3') ? 3 : 0;
     sources.push({
-      lesson_num: f.includes('enq3') ? 3 : 0,
-      lesson_title: 'Age of Revolutions & Votes for Women (1789–1928)',
+      lesson_num: lessonNum,
+      lesson_title: lessonNum ? `Enquiry ${lessonNum}: Age of Revolutions Map` : 'Age of Revolutions & Votes for Women (1789–1928)',
       source_id: path.basename(f, '.svg'),
-      artifact_title: f.includes('mono')
-        ? 'Napoleonic Europe 1812 Monochrome Study Map (Natural Earth GIS)'
-        : 'Age of Revolutions & Votes for Women Era Atlas (1789–1928, Natural Earth GIS)',
+      artifact_title: AOR_MAP_TITLES[f] || `Age of Revolutions Historical GIS Map (${path.basename(f, '.svg')})`,
       date: '2026 (Cartographic Vector Map)',
       creator: 'HistoryStep Cartography (built on Natural Earth 50m Public Domain geometry)',
       repository: 'HistoryStep Original Digital Cartography',

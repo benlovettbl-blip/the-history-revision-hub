@@ -10,9 +10,11 @@ const path = require('path');
 const h = require('./gis_atlas_helper.cjs');
 
 const { ROOT, d3Geo, topojson, loadWorld50mWith1991Crimea, rewindForD3, cleanPath, verifyAndScreenshotSvg } = h;
+const { compileLessonMapBatch } = require('./ks3_lesson_map_renderer.cjs');
 
 const OUT_DIR = path.join(ROOT, 'public', 'images', 'age_of_revolutions', 'maps');
 const SHOT_DIR = path.join(ROOT, 'temp_qa_screenshots', 'age_of_revolutions_maps');
+const PINS_OUT_PATH = path.join(ROOT, 'scripts', 'age_of_revolutions_map_pins.json');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 fs.mkdirSync(SHOT_DIR, { recursive: true });
 
@@ -233,6 +235,198 @@ function buildColourDigitalAtlas() {
   return outPath;
 }
 
+const AOR_LESSON_CONFIGS = [
+  {
+    id: 'aor-l1',
+    lessonKey: 'lesson_1',
+    filename: 'aor_map_l1_fall_of_old_regime_1789.svg',
+    detail: '10m',
+    bounds: [-5.5, 42.0, 9.5, 51.5],
+    eyebrow: 'KS3 HISTORY • ENQUIRY 1: THE FALL OF THE OLD REGIME (1789)',
+    title: 'France in 1789: Versailles, the Bastille & Rural Unrest',
+    footer: 'KS3 BIG PICTURE: Bad harvests, tax inequality across the Three Estates, and troops around Paris turned palace politics into nationwide revolution.',
+    seaLabels: [
+      { label: 'ATLANTIC OCEAN', lon: -3.2, lat: 46.2, size: 11 },
+      { label: 'MEDITERRANEAN SEA', lon: 4.1, lat: 42.6, size: 10 },
+    ],
+    rivers: [
+      { name: 'Seine', coords: [[4.5, 47.7], [2.35, 48.85], [0.1, 49.5]], labelAt: [1.1, 49.4] },
+      { name: 'Loire', coords: [[4.0, 45.8], [1.9, 47.9], [-1.5, 47.2]], labelAt: [0.3, 47.4] },
+    ],
+    routes: [
+      { color: '#dc2626', dash: '6 3', coords: [[2.12, 48.80], [2.35, 48.85]] },
+    ],
+    secondaryCities: [
+      { name: 'Orléans', lon: 1.91, lat: 47.90, dx: 8, dy: 12, anchor: 'start', w: 60 },
+      { name: 'Marseille', lon: 5.37, lat: 43.30, dx: -10, dy: 12, anchor: 'end', w: 68 },
+    ],
+    legend: [
+      { kind: 'line', color: '#dc2626', dash: '6 3', label: 'Oct 1789 Women’s March (Paris → Versailles)' },
+    ],
+    legendX: 18,
+    legendY: 612,
+    legendW: 286,
+    pins: [
+      { lon: 2.02, lat: 48.78, bx: 18, by: 72, bw: 256, bh: 46, color: '#7c3aed', title: 'VERSAILLES (MAY–OCT 1789)', sub: 'Estates-General deadlock & Tennis Court Oath' },
+      { lon: 2.38, lat: 48.87, bx: 786, by: 214, bw: 274, bh: 46, color: '#dc2626', title: 'PARIS & THE BASTILLE (14 JULY)', sub: 'Crowds stormed the fortress & marched to Versailles' },
+      { lon: 2.80, lat: 49.85, bx: 786, by: 72, bw: 274, bh: 46, color: '#b45309', title: 'NORTHERN WHEAT BELT (1788)', sub: 'Summer hailstorms ruined crops & spiked bread prices' },
+      { lon: -0.60, lat: 45.80, bx: 18, by: 454, bw: 256, bh: 46, color: '#0f766e', title: 'COUNTRYSIDE GREAT FEAR (1789)', sub: 'Peasants burned feudal tax rolls & noble deeds' },
+      { lon: 4.83, lat: 45.76, bx: 786, by: 410, bw: 274, bh: 46, color: '#1d4ed8', title: 'LYON & PROVINCIAL TOWNS', sub: 'Revolutionary councils spread beyond Paris' },
+    ],
+  },
+  {
+    id: 'aor-l2',
+    lessonKey: 'lesson_2',
+    filename: 'aor_map_l2_terror_and_haiti_1791_1794.svg',
+    detail: '50m',
+    bounds: [-77, 16, 15, 53],
+    eyebrow: 'KS3 HISTORY • ENQUIRY 2: LIBERTY, EQUALITY & THE TERROR (1791–1794)',
+    title: 'France Under Siege & The Haitian Revolution Across the Atlantic',
+    footer: 'KS3 BIG PICTURE: As war, the Vendée revolt, and the Terror gripped France, enslaved people in Saint-Domingue forced the 1794 abolition of slavery.',
+    seaLabels: [
+      { label: 'ATLANTIC OCEAN', lon: -38, lat: 39, size: 12 },
+    ],
+    routes: [
+      { color: '#0f766e', dash: '7 4', coords: [[-72.3, 18.6], [-32, 34], [2.35, 48.85]] },
+      { color: '#dc2626', dash: '5 3', coords: [[2.35, 48.85], [5.0, 49.1], [7.8, 49.5]] },
+    ],
+    legend: [
+      { kind: 'line', color: '#0f766e', dash: '7 4', label: 'Atlantic link: Saint-Domingue → Paris (1794)' },
+      { kind: 'line', color: '#dc2626', dash: '5 3', label: 'Foreign armies & border war (1792–94)' },
+    ],
+    legendX: 18,
+    legendY: 594,
+    legendW: 296,
+    pins: [
+      { lon: -72.30, lat: 19.00, bx: 18, by: 368, bw: 280, bh: 46, color: '#0f766e', title: 'SAINT-DOMINGUE / HAITI (1791–94)', sub: 'Toussaint Louverture’s revolt forced French abolition' },
+      { lon: -1.30, lat: 46.80, bx: 356, by: 598, bw: 256, bh: 46, color: '#b45309', title: 'THE VENDÉE REVOLT (1793)', sub: 'Western villagers resisted conscription & Paris rule' },
+      { lon: 2.35, lat: 48.85, bx: 444, by: 72, bw: 274, bh: 46, color: '#dc2626', title: 'PARIS: TUILERIES & TERROR (1792–94)', sub: 'Sans-culottes, Olympe de Gouges & Robespierre' },
+      { lon: 5.02, lat: 49.12, bx: 786, by: 112, bw: 274, bh: 46, color: '#7c3aed', title: 'VARENNES (JUNE 1791)', sub: 'Louis XVI’s failed escape shattered royal trust' },
+      { lon: 7.50, lat: 48.60, bx: 786, by: 598, bw: 274, bh: 46, color: '#1d4ed8', title: 'EASTERN FRONTIERS (1792–93)', sub: 'Austria, Prussia, Spain & Britain fought France' },
+    ],
+  },
+  {
+    id: 'aor-l3',
+    lessonKey: 'lesson_3',
+    filename: 'aor_map_l3_napoleon_europe_1799_1815.svg',
+    detail: '50m',
+    bounds: [-10, 35, 42, 58],
+    showBorders: false,
+    eyebrow: 'KS3 HISTORY • ENQUIRY 3: NAPOLEON BONAPARTE (1799–1815)',
+    title: 'Napoleon’s Continental Empire: Trafalgar, Madrid, Moscow & Waterloo',
+    footer: 'KS3 BIG PICTURE: Britain’s sea supremacy at Trafalgar, Spanish guerrilla resistance, and the disastrous 1812 Russian winter broke Napoleon’s Empire.',
+    seaLabels: [
+      { label: 'ATLANTIC OCEAN', lon: -7.5, lat: 46, size: 10 },
+      { label: 'MEDITERRANEAN SEA', lon: 14, lat: 37.5, size: 11 },
+    ],
+    routes: [
+      { color: '#b91c1c', dash: '7 4', coords: [[2.35, 48.85], [13.4, 52.5], [21.0, 52.2], [37.6, 55.75]] },
+    ],
+    secondaryCities: [
+      { name: 'Elba (1814)', lon: 10.28, lat: 42.78, dx: -10, dy: 10, anchor: 'end', w: 72 },
+      { name: 'Vienna', lon: 16.37, lat: 48.21, dx: 8, dy: 12, anchor: 'start', w: 54 },
+    ],
+    legend: [
+      { kind: 'line', color: '#b91c1c', dash: '7 4', label: '1812 Invasion of Russia (600,000 troops)' },
+    ],
+    legendX: 18,
+    legendY: 612,
+    legendW: 266,
+    pins: [
+      { lon: -6.03, lat: 36.18, bx: 18, by: 468, bw: 254, bh: 46, color: '#1d4ed8', title: 'TRAFALGAR (OCT 1805)', sub: 'Nelson smashed French fleet; ended invasion threat' },
+      { lon: -3.70, lat: 40.42, bx: 318, by: 598, bw: 256, bh: 46, color: '#b45309', title: 'MADRID & SPAIN (1808–13)', sub: 'Goya recorded brutal Peninsular guerrilla war' },
+      { lon: 2.35, lat: 48.85, bx: 18, by: 72, bw: 256, bh: 46, color: '#7c3aed', title: 'PARIS (1799–1804)', sub: '1799 coup, 1804 coronation & Napoleonic Code' },
+      { lon: 4.41, lat: 50.68, bx: 344, by: 72, bw: 254, bh: 46, color: '#0f766e', title: 'WATERLOO (JUNE 1815)', sub: 'Final defeat by Wellington & Blücher after Elba' },
+      { lon: 37.62, lat: 55.75, bx: 786, by: 72, bw: 274, bh: 46, color: '#dc2626', title: 'MOSCOW CAMPAIGN (1812)', sub: 'Scorched earth & winter ruined the Grande Armée' },
+    ],
+  },
+  {
+    id: 'aor-l4',
+    lessonKey: 'lesson_4',
+    filename: 'aor_map_l4_reform_and_1848_europe.svg',
+    detail: '50m',
+    bounds: [-6, 44, 21, 56.5],
+    showBorders: true,
+    eyebrow: 'KS3 HISTORY • ENQUIRY 4: REVOLUTION ABROAD & REFORM AT HOME (1792–1848)',
+    title: 'British Protest (Peterloo & Chartism) Beside Europe’s 1830 & 1848 Barricades',
+    footer: 'KS3 BIG PICTURE: Fear of continental revolutions pushed cautious British MPs toward the 1832 Reform Act and 1846 Corn Law repeal.',
+    seaLabels: [
+      { label: 'NORTH SEA', lon: 3.5, lat: 54.4, size: 10.5 },
+    ],
+    secondaryCities: [
+      { name: 'Bristol (1831)', lon: -2.59, lat: 51.45, dx: -10, dy: 14, anchor: 'end', w: 86 },
+    ],
+    pins: [
+      { lon: -2.24, lat: 53.48, bx: 18, by: 72, bw: 268, bh: 46, color: '#dc2626', title: 'MANCHESTER: PETERLOO (1819)', sub: 'Cavalry charged 60,000 peaceful reform marchers' },
+      { lon: -2.99, lat: 51.59, bx: 18, by: 378, bw: 264, bh: 46, color: '#b45309', title: 'NEWPORT RISING (1839)', sub: 'Armed Chartist march demanded the People’s Charter' },
+      { lon: -0.12, lat: 51.50, bx: 18, by: 598, bw: 280, bh: 46, color: '#1d4ed8', title: 'LONDON (1792 & APRIL 1848)', sub: 'Wollstonecraft’s Vindication & Kennington rally' },
+      { lon: 2.35, lat: 48.85, bx: 444, by: 598, bw: 274, bh: 46, color: '#7c3aed', title: 'PARIS BARRICADES (1830 & 1848)', sub: 'Toppled kings & inspired Europe’s Springtime' },
+      { lon: 16.37, lat: 48.21, bx: 786, by: 598, bw: 274, bh: 46, color: '#0f766e', title: 'VIENNA & BERLIN (1848)', sub: 'Citizens across Central Europe demanded constitutions' },
+    ],
+  },
+  {
+    id: 'aor-l5',
+    lessonKey: 'lesson_5',
+    filename: 'aor_map_l5_suffrage_campaigns_britain_1866_1910.svg',
+    detail: '10m',
+    bounds: [-9, 49.8, 2.5, 58.5],
+    eyebrow: 'KS3 HISTORY • ENQUIRY 5: FROM PETITIONS TO “DEEDS, NOT WORDS” (1866–1910)',
+    title: 'Britain’s Suffrage Network: Manchester, London & Nationwide Campaigns',
+    footer: 'KS3 BIG PICTURE: Both the peaceful NUWSS (Suffragists) and the militant WSPU (Suffragettes) built nationwide networks before 1910.',
+    seaLabels: [
+      { label: 'NORTH SEA', lon: 0.5, lat: 55.8, size: 11 },
+      { label: 'IRISH SEA', lon: -4.4, lat: 53.8, size: 9.5 },
+    ],
+    pins: [
+      { lon: -3.19, lat: 55.95, bx: 786, by: 72, bw: 274, bh: 46, color: '#0f766e', title: 'EDINBURGH & SCOTTISH CLUBS', sub: 'Part of 17 societies united in the 1897 NUWSS' },
+      { lon: -5.93, lat: 54.60, bx: 18, by: 224, bw: 254, bh: 46, color: '#7c3aed', title: 'BELFAST & IRISH SOCIETIES', sub: 'Local clubs campaigned across Britain and Ireland' },
+      { lon: -2.24, lat: 53.48, bx: 786, by: 266, bw: 274, bh: 46, color: '#dc2626', title: 'MANCHESTER (BECKER & 1903 WSPU)', sub: 'Lydia Becker’s town club & Pankhursts’ 1903 launch' },
+      { lon: -2.59, lat: 51.45, bx: 18, by: 544, bw: 258, bh: 46, color: '#b45309', title: 'BRISTOL & REGIONAL RALLIES', sub: 'WSPU & NUWSS speeches across western towns' },
+      { lon: -0.12, lat: 51.50, bx: 786, by: 598, bw: 274, bh: 46, color: '#1d4ed8', title: 'LONDON (1866 & 1908–10)', sub: '1866 Mill Petition, 1908 Women’s Sunday & Black Friday' },
+    ],
+  },
+  {
+    id: 'aor-l6',
+    lessonKey: 'lesson_6',
+    filename: 'aor_map_l6_militancy_1909_1914.svg',
+    detail: '10m',
+    bounds: [-5.5, 50.2, 2.2, 55.8],
+    eyebrow: 'KS3 HISTORY • ENQUIRY 6: MILITANCY, MARTYRDOM & BACKLASH (1909–1914)',
+    title: 'Escalation Across England: Holloway, Epsom, Hampton Court & Liverpool',
+    footer: 'KS3 BIG PICTURE: Hunger strikes, the Cat and Mouse Act, and Emily Davison’s 1913 death split public opinion across Britain.',
+    seaLabels: [
+      { label: 'NORTH SEA', lon: 1.0, lat: 54.5, size: 11 },
+    ],
+    pins: [
+      { lon: -2.24, lat: 53.48, bx: 786, by: 72, bw: 274, bh: 46, color: '#7c3aed', title: 'MANCHESTER ART GALLERY (1913)', sub: 'Militant protests targeted public civic buildings' },
+      { lon: -2.99, lat: 53.41, bx: 18, by: 164, bw: 256, bh: 46, color: '#b45309', title: 'LIVERPOOL / WALTON GAOL', sub: 'Constance Lytton exposed prison class bias' },
+      { lon: -0.09, lat: 51.63, bx: 786, by: 280, bw: 274, bh: 46, color: '#dc2626', title: 'HOLLOWAY & TRAFALGAR SQ.', sub: '1909 hunger strikes & 1911 Census Boycott' },
+      { lon: -0.46, lat: 51.40, bx: 18, by: 544, bw: 296, bh: 46, color: '#0f766e', title: 'HAMPTON COURT (SOPHIA DULEEP SINGH)', sub: 'Refused taxes & led Women’s Tax Resistance' },
+      { lon: -0.24, lat: 51.19, bx: 786, by: 598, bw: 274, bh: 46, color: '#1d4ed8', title: 'EPSOM DERBY (4 JUNE 1913)', sub: 'Emily Wilding Davison stepped under the King’s horse' },
+    ],
+  },
+  {
+    id: 'aor-l7',
+    lessonKey: 'lesson_7',
+    filename: 'aor_map_l7_war_1918_equal_vote_1928.svg',
+    detail: '10m',
+    bounds: [-10.5, 49.8, 2.5, 58.8],
+    eyebrow: 'KS3 HISTORY • ENQUIRY 7: WAR, 1918 & THE TEN-YEAR WAIT (1914–1928)',
+    title: 'From Wartime Munitions Factories to the 1918 & 1928 Voting Acts',
+    footer: 'KS3 BIG PICTURE: War work, soldiers’ franchise reform, and ten years of peaceful ballots finally won equal votes at 21 in 1928.',
+    seaLabels: [
+      { label: 'NORTH SEA', lon: 0.6, lat: 56.0, size: 11 },
+    ],
+    pins: [
+      { lon: -3.07, lat: 54.99, bx: 786, by: 72, bw: 274, bh: 46, color: '#b45309', title: 'GRETNA MUNITIONS (1915–18)', sub: '“Canary Girls” packed TNT shells across Britain' },
+      { lon: -6.26, lat: 53.35, bx: 18, by: 224, bw: 266, bh: 46, color: '#0f766e', title: 'DUBLIN (MARKIEVICZ 1918)', sub: 'First woman elected MP; refused Westminster seat' },
+      { lon: 0.24, lat: 51.54, bx: 786, by: 280, bw: 274, bh: 46, color: '#7c3aed', title: 'EAST LONDON (SYLVIA PANKHURST)', sub: 'Demanded full adult suffrage & equal pay' },
+      { lon: -4.14, lat: 50.37, bx: 18, by: 598, bw: 266, bh: 46, color: '#1d4ed8', title: 'PLYMOUTH (NANCY ASTOR 1919)', sub: 'First woman MP to take her seat in the Commons' },
+      { lon: -0.18, lat: 51.49, bx: 786, by: 598, bw: 274, bh: 46, color: '#dc2626', title: 'WESTMINSTER (1918 & 1928 ACTS)', sub: '8.4m women in 1918; full equality at 21 in 1928' },
+    ],
+  },
+];
+
 async function main() {
   const monoSvg = buildMonoPrintMap();
   const monoPng = path.join(SHOT_DIR, 'aor_enq3_napoleonic_europe_1812_mono.png');
@@ -243,6 +437,8 @@ async function main() {
   const atlasPng = path.join(SHOT_DIR, 'aor_era_atlas_revolutions_1789_1928.png');
   await verifyAndScreenshotSvg(atlasSvg, atlasPng, 1080);
   console.log('✅ Verified full-colour d3-geo Era Atlas (0 overlaps / 0 clips)');
+
+  await compileLessonMapBatch(AOR_LESSON_CONFIGS, OUT_DIR, SHOT_DIR, PINS_OUT_PATH, 'age_of_revolutions');
 }
 
 main().catch((e) => {

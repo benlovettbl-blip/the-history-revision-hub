@@ -1,0 +1,272 @@
+{
+  "lesson_1": {
+    "svgUrl": "/images/medieval_world_connected/maps/mwc_map_l1_baghdad_cairo_cordoba.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 10.6,
+        "y": 35.8,
+        "color": "#1d4ed8",
+        "title": "CÓRDOBA (929–1031)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 32.6,
+        "y": 41.7,
+        "color": "#0f766e",
+        "title": "KAIROUAN (NORTH AFRICA)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 64.7,
+        "y": 56.8,
+        "color": "#b45309",
+        "title": "CAIRO & FUSTAT (969)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 71.7,
+        "y": 47.5,
+        "color": "#7c3aed",
+        "title": "DAMASCUS (SYRIA)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 83.7,
+        "y": 48,
+        "color": "#be123c",
+        "title": "BAGHDAD (ABBASID HEART)"
+      }
+    ]
+  },
+  "lesson_2": {
+    "svgUrl": "/images/medieval_world_connected/maps/mwc_map_l2_silk_roads_monsoon_seas.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 21.8,
+        "y": 34.6,
+        "color": "#be123c",
+        "title": "BAGHDAD (1258 SIEGE)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 40.4,
+        "y": 24.5,
+        "color": "#b45309",
+        "title": "SAMARKAND & OASIS RELAYS"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 83.2,
+        "y": 24.1,
+        "color": "#7c3aed",
+        "title": "KHANBALIQ / BEIJING (1270s)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 90.5,
+        "y": 48,
+        "color": "#1d4ed8",
+        "title": "QUANZHOU (SONG & YUAN)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 53.1,
+        "y": 69.7,
+        "color": "#0f766e",
+        "title": "CALICUT & INDIAN OCEAN"
+      }
+    ]
+  },
+  "lesson_3": {
+    "svgUrl": "/images/medieval_world_connected/maps/mwc_map_l3_first_crusade_1095_1099.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 17.3,
+        "y": 30,
+        "color": "#1d4ed8",
+        "title": "CLERMONT (NOV 1095)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 26.6,
+        "y": 17.1,
+        "color": "#dc2626",
+        "title": "WORMS & MAINZ (MAY 1096)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 66,
+        "y": 46.3,
+        "color": "#7c3aed",
+        "title": "CONSTANTINOPLE (1097)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 80.8,
+        "y": 62.9,
+        "color": "#b45309",
+        "title": "ANTIOCH (1097–1098)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 80.1,
+        "y": 78.2,
+        "color": "#0f766e",
+        "title": "JERUSALEM (15 JULY 1099)"
+      }
+    ]
+  },
+  "lesson_4": {
+    "svgUrl": "/images/medieval_world_connected/maps/mwc_map_l4_outremer_levant_1099_1291.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 51.8,
+        "y": 67.9,
+        "color": "#0f766e",
+        "title": "JERUSALEM (MELISENDE’S COURT)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 56.6,
+        "y": 34.9,
+        "color": "#7c3aed",
+        "title": "SHAIZAR & KRAK DES CHEVALIERS"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 52.5,
+        "y": 58.3,
+        "color": "#b91c1c",
+        "title": "HATTIN (JULY 1187)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 50.3,
+        "y": 57.1,
+        "color": "#1d4ed8",
+        "title": "ACRE (1191 TRUCE & 1291 FALL)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 31.7,
+        "y": 84.4,
+        "color": "#b45309",
+        "title": "CAIRO & DAMIETTA (1250)"
+      }
+    ]
+  },
+  "lesson_5": {
+    "svgUrl": "/images/medieval_world_connected/maps/mwc_map_l5_mali_timbuktu_sahara.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 13.3,
+        "y": 76.2,
+        "color": "#0f766e",
+        "title": "NIANI (MANDEN HOMELAND)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 11.4,
+        "y": 72.8,
+        "color": "#b45309",
+        "title": "BURE & BAMBUK GOLDFIELDS"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 19.8,
+        "y": 69.1,
+        "color": "#7c3aed",
+        "title": "DJENNÉ (NIGER DELTA)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 22.4,
+        "y": 61,
+        "color": "#1d4ed8",
+        "title": "TIMBUKTU (c. 1325–1450)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 77.6,
+        "y": 23.1,
+        "color": "#be123c",
+        "title": "CAIRO (1324 DIPLOMACY)"
+      }
+    ]
+  },
+  "lesson_6": {
+    "svgUrl": "/images/medieval_world_connected/maps/mwc_map_l6_songhai_benin_great_zimbabwe.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 31.4,
+        "y": 19.2,
+        "color": "#b45309",
+        "title": "GAO (SONGHAI EMPIRE)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 37.2,
+        "y": 36.6,
+        "color": "#be123c",
+        "title": "BENIN CITY (c. 1440–1486)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 30,
+        "y": 38.8,
+        "color": "#1d4ed8",
+        "title": "WEST AFRICAN COAST"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 72.1,
+        "y": 63.3,
+        "color": "#0f766e",
+        "title": "KILWA KISIWANI (SWAHILI)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 62.7,
+        "y": 83.1,
+        "color": "#7c3aed",
+        "title": "GREAT ZIMBABWE (1250–1450)"
+      }
+    ]
+  }
+}

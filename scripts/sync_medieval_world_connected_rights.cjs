@@ -36,6 +36,10 @@ const rightsDb = JSON.parse(fs.readFileSync(RIGHTS_DB_PATH, 'utf8'));
 rightsDb.units = rightsDb.units || {};
 
 const byAsset = new Map();
+const existingSources = (rightsDb.units.medieval_world_connected && rightsDb.units.medieval_world_connected.sources) || [];
+for (const ex of existingSources) {
+  if (ex && ex.asset_path) byAsset.set(ex.asset_path, ex);
+}
 
 for (const loc of prov.local_copies || []) {
   const m = loc.master_meta || {};
@@ -91,18 +95,54 @@ for (const f of imgFiles) {
 }
 
 if (fs.existsSync(MAP_DIR)) {
+  const mapTitleMap = {
+    'mwc_enq6_connected_worlds_mono.svg': {
+      lesson: 6,
+      title: 'Pre-1500 Connected Afro-Eurasia Monochrome Study Map (Natural Earth GIS)',
+    },
+    'mwc_era_atlas_connected_world_900_1500.svg': {
+      lesson: 6,
+      title: 'Afro-Eurasian Connected Networks Era Atlas (c. 900–1500, Natural Earth GIS)',
+    },
+    'mwc_map_l1_baghdad_cairo_cordoba.svg': {
+      lesson: 1,
+      title: 'Baghdad, Cairo and Córdoba: Connected Islamic Capitals Map (c. 900–1100, Natural Earth GIS)',
+    },
+    'mwc_map_l2_silk_roads_monsoon_seas.svg': {
+      lesson: 2,
+      title: 'Overland Silk Roads, Pax Mongolica and Monsoon Sea Highways Map (c. 900–1350, Natural Earth GIS)',
+    },
+    'mwc_map_l3_first_crusade_1095_1099.svg': {
+      lesson: 3,
+      title: 'The First Crusade: Clermont, Rhineland, Constantinople and Jerusalem Map (1095–1099, Natural Earth GIS)',
+    },
+    'mwc_map_l4_outremer_levant_1099_1291.svg': {
+      lesson: 4,
+      title: 'Zoomed Map of Outremer: Crusader States, Syria and Egypt (1099–1291, Natural Earth GIS)',
+    },
+    'mwc_map_l5_mali_timbuktu_sahara.svg': {
+      lesson: 5,
+      title: 'Mali, Timbuktu and Mansa Musa’s 1324–25 Trans-Saharan Hajj Map (c. 1235–1450, Natural Earth GIS)',
+    },
+    'mwc_map_l6_songhai_benin_great_zimbabwe.svg': {
+      lesson: 6,
+      title: 'Songhai, Benin, Kilwa and Great Zimbabwe Connected Worlds Map (c. 1350–1500, Natural Earth GIS)',
+    },
+  };
   const svgFiles = fs.readdirSync(MAP_DIR).filter((f) => /\.svg$/i.test(f));
   for (const f of svgFiles) {
     const assetPath = `/images/medieval_world_connected/maps/${f}`;
+    const meta = mapTitleMap[f] || {
+      lesson: 6,
+      title: `Medieval World Connected Cartographic Map (${f})`,
+    };
     sources.push({
-      lesson_num: 6,
+      lesson_num: meta.lesson,
       lesson_title: 'The Medieval World Connected (c. 900–1500)',
       source_id: path.basename(f, '.svg'),
-      artifact_title: f.includes('mono')
-        ? 'Pre-1500 Connected Afro-Eurasia Monochrome Study Map (Natural Earth GIS)'
-        : 'Afro-Eurasian Connected Networks Era Atlas (c. 900–1500, Natural Earth GIS)',
+      artifact_title: meta.title,
       date: '2026 (Cartographic Vector Map)',
-      creator: 'HistoryStep Cartography (built on Natural Earth 110m Public Domain geometry)',
+      creator: 'HistoryStep Cartography (built on Natural Earth 10m/50m Public Domain geometry)',
       repository: 'HistoryStep Original Digital Cartography',
       accession_id: f,
       rights_status: 'HistoryStep IP + Natural Earth Public Domain Coastlines',

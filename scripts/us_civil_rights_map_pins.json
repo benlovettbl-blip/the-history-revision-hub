@@ -1,0 +1,317 @@
+{
+  "lesson_1": {
+    "svgUrl": "/images/us_civil_rights/maps/uscr_map_l1_jim_crow_brown_till_1954_1955.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 38.3,
+        "y": 30.6,
+        "color": "#1d4ed8",
+        "title": "TOPEKA, KANSAS (MAY 1954)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 59.8,
+        "y": 18.5,
+        "color": "#7c3aed",
+        "title": "CHICAGO, ILLINOIS (AUG 1955)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 82,
+        "y": 31.2,
+        "color": "#0f766e",
+        "title": "WASHINGTON D.C. (SUPREME COURT)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 46.7,
+        "y": 53.8,
+        "color": "#dc2626",
+        "title": "MONEY, MISSISSIPPI (AUG 1955)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 45.8,
+        "y": 59.6,
+        "color": "#b45309",
+        "title": "JACKSON, MISSISSIPPI (1954–55)"
+      }
+    ]
+  },
+  "lesson_2": {
+    "svgUrl": "/images/us_civil_rights/maps/uscr_map_l2_montgomery_little_rock_1955_1957.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 26.6,
+        "y": 51.8,
+        "color": "#dc2626",
+        "title": "LITTLE ROCK, ARKANSAS (1957)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 31.5,
+        "y": 68.2,
+        "color": "#7c3aed",
+        "title": "DEEP SOUTH RESISTANCE"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 46.1,
+        "y": 67.8,
+        "color": "#1d4ed8",
+        "title": "MONTGOMERY, ALABAMA (1955–56)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 54.8,
+        "y": 58.5,
+        "color": "#b45309",
+        "title": "ATLANTA & SOUTHERN SCLC"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 87.8,
+        "y": 24.1,
+        "color": "#0f766e",
+        "title": "WASHINGTON D.C. (1956–57)"
+      }
+    ]
+  },
+  "lesson_3": {
+    "svgUrl": "/images/us_civil_rights/maps/uscr_map_l3_sit_ins_freedom_rides_1960_1961.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 40.2,
+        "y": 41.5,
+        "color": "#7c3aed",
+        "title": "NASHVILLE, TENNESSEE (1960–61)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 68.9,
+        "y": 42.2,
+        "color": "#b45309",
+        "title": "GREENSBORO & RALEIGH, NC (1960)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 83.9,
+        "y": 21,
+        "color": "#0f766e",
+        "title": "WASHINGTON D.C. (MAY–NOV 1961)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 40.8,
+        "y": 60.2,
+        "color": "#dc2626",
+        "title": "ANNISTON & BIRMINGHAM (MAY 1961)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 20.9,
+        "y": 70.4,
+        "color": "#1d4ed8",
+        "title": "JACKSON, MISSISSIPPI (1961)"
+      }
+    ]
+  },
+  "lesson_4": {
+    "svgUrl": "/images/us_civil_rights/maps/uscr_map_l4_birmingham_march_washington_1963.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 25.7,
+        "y": 67.8,
+        "color": "#b45309",
+        "title": "TUSCALOOSA, ALABAMA (JUNE 1963)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 28.7,
+        "y": 65.8,
+        "color": "#dc2626",
+        "title": "BIRMINGHAM, ALABAMA (1963)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 37.5,
+        "y": 64.4,
+        "color": "#0f766e",
+        "title": "ATLANTA (SCLC & SNCC)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 68.9,
+        "y": 31.8,
+        "color": "#1d4ed8",
+        "title": "WASHINGTON D.C. (28 AUG 1963)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 81.3,
+        "y": 20.4,
+        "color": "#7c3aed",
+        "title": "NEW YORK & NATIONAL SUPPORT"
+      }
+    ]
+  },
+  "lesson_5": {
+    "svgUrl": "/images/us_civil_rights/maps/uscr_map_l5_freedom_summer_selma_1964_1965.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 26,
+        "y": 66.9,
+        "color": "#dc2626",
+        "title": "NESHOBA / PHILADELPHIA, MS (1964)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 20.9,
+        "y": 70.4,
+        "color": "#7c3aed",
+        "title": "MISSISSIPPI FREEDOM SUMMER"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 34.3,
+        "y": 69.6,
+        "color": "#b45309",
+        "title": "SELMA, ALABAMA (MARCH 1965)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 37.3,
+        "y": 69.9,
+        "color": "#0f766e",
+        "title": "MONTGOMERY STATE CAPITOL"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 83.9,
+        "y": 21,
+        "color": "#1d4ed8",
+        "title": "WASHINGTON D.C. (6 AUG 1965)"
+      }
+    ]
+  },
+  "lesson_6": {
+    "svgUrl": "/images/us_civil_rights/maps/uscr_map_l6_malcolm_x_black_power_1964_1968.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 13.7,
+        "y": 47.9,
+        "color": "#1d4ed8",
+        "title": "OAKLAND & WATTS, CA (1965–66)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 65.4,
+        "y": 37.4,
+        "color": "#0f766e",
+        "title": "CHICAGO HOUSING CAMPAIGN (1966)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 72.1,
+        "y": 36.2,
+        "color": "#b45309",
+        "title": "DETROIT UPRISING (1967)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 84.1,
+        "y": 40.2,
+        "color": "#7c3aed",
+        "title": "HARLEM, NEW YORK (1964–65)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 58.4,
+        "y": 54.8,
+        "color": "#dc2626",
+        "title": "GREENWOOD & MEMPHIS (1966–68)"
+      }
+    ]
+  },
+  "lesson_7": {
+    "svgUrl": "/images/us_civil_rights/maps/uscr_map_l7_global_protest_atlantic_1963_1968.svg",
+    "pins": [
+      {
+        "num": 1,
+        "id": "spot-1",
+        "x": 7.2,
+        "y": 75,
+        "color": "#b45309",
+        "title": "MEXICO CITY OLYMPICS (1968)"
+      },
+      {
+        "num": 2,
+        "id": "spot-2",
+        "x": 30.4,
+        "y": 45.4,
+        "color": "#1d4ed8",
+        "title": "USA INSPIRATION (1955–68)"
+      },
+      {
+        "num": 3,
+        "id": "spot-3",
+        "x": 91.8,
+        "y": 27,
+        "color": "#0f766e",
+        "title": "BRISTOL BUS BOYCOTT (1963)"
+      },
+      {
+        "num": 4,
+        "id": "spot-4",
+        "x": 92.7,
+        "y": 24.6,
+        "color": "#dc2626",
+        "title": "SMETHWICK (FEB 1965)"
+      },
+      {
+        "num": 5,
+        "id": "spot-5",
+        "x": 94.4,
+        "y": 26.8,
+        "color": "#7c3aed",
+        "title": "LONDON (CLAUDIA JONES & ACTS)"
+      }
+    ]
+  }
+}

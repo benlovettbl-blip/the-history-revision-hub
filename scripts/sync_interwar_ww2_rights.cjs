@@ -93,6 +93,13 @@ if (fs.existsSync(path.join(IMG_DIR, 'l05_b5_windrush_commonwealth_1948.jpg'))) 
   });
 }
 
+// Preserve any previously verified fallback entries in master_rights_database.json
+for (const prev of rightsDb.units?.interwar_ww2?.sources || []) {
+  if (prev.asset_path && !byAsset.has(prev.asset_path)) {
+    byAsset.set(prev.asset_path, prev);
+  }
+}
+
 // Verify every file in public/images/interwar_ww2/ has a record
 const files = fs.readdirSync(IMG_DIR).filter((f) => /\.(jpg|jpeg|png|webp)$/i.test(f));
 const sources = [];
@@ -104,6 +111,40 @@ for (const f of files) {
   }
   sources.push(rec);
 }
+
+const MAP_DIR = path.join(IMG_DIR, 'maps');
+if (fs.existsSync(MAP_DIR)) {
+  const IWW2_MAP_TITLES = {
+    'iww2_map_l1_interwar_dictatorships_1919_1933.svg': 'Democracies vs Dictatorships in Interwar Europe GIS Map (1919–1933)',
+    'iww2_map_l2_appeasement_road_to_war_1935_1939.svg': 'Appeasement & The Road to War GIS Map (1935–1939)',
+    'iww2_map_l3_1940_survival_blitz.svg': '1940 Survival, Dunkirk & The Blitz GIS Map (1940–1941)',
+    'iww2_map_l4_global_turning_points_1941_1944.svg': 'Global Turning Points: Atlantic, El Alamein, Stalingrad & D-Day GIS Map (1941–1944)',
+    'iww2_map_l5_empire_commonwealth_1939_1945.svg': 'Empire & Commonwealth Forces Worldwide GIS Map (1939–1945)',
+    'iww2_map_l6_pacific_atomic_1941_1945.svg': 'The Pacific War, Hiroshima & 1945 Aftermath GIS Map (1941–1945)',
+    'iww2_enq5_commonwealth_theatres_mono.svg': 'Commonwealth Theatres Monochrome Study Map (1939–1945, Natural Earth GIS)',
+    'iww2_era_atlas_global_ww2_1939_1945.svg': 'Global WWII Theatre Era Atlas (1939–1945, Natural Earth GIS)',
+  };
+  for (const f of fs.readdirSync(MAP_DIR).filter((x) => /\.svg$/i.test(x))) {
+    const mLesson = f.match(/_l(\d+)_/);
+    const lessonNum = mLesson ? parseInt(mLesson[1], 10) : f.includes('enq5') ? 5 : 0;
+    sources.push({
+      lesson_num: lessonNum,
+      lesson_title: lessonNum ? `Enquiry ${lessonNum}: Interwar & WWII Map` : 'Interwar Dictatorships & The Second World War (1919–1945)',
+      source_id: path.basename(f, '.svg'),
+      artifact_title: IWW2_MAP_TITLES[f] || `Interwar & WWII Historical GIS Map (${path.basename(f, '.svg')})`,
+      date: '2026 (Cartographic Vector Map)',
+      creator: 'HistoryStep Cartography (built on Natural Earth 50m Public Domain geometry)',
+      repository: 'HistoryStep Original Digital Cartography',
+      accession_id: f,
+      rights_status: 'HistoryStep IP + Natural Earth Public Domain Coastlines',
+      commercial_use_permitted: true,
+      source_url: 'https://www.naturalearthdata.com/',
+      asset_path: `/images/interwar_ww2/maps/${f}`,
+    });
+  }
+}
+
+sources.sort((a, b) => a.asset_path.localeCompare(b.asset_path));
 
 rightsDb.units = rightsDb.units || {};
 rightsDb.units.interwar_ww2 = {
