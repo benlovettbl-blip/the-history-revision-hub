@@ -5,7 +5,7 @@
  *   1. Quick `HW` Slide-Over Drawer inside any lesson or Unit Overview (Lesson HW | Revision HW)
  *   2. Dedicated 2-Panel Homework Studio & Teacher Diary (?view=homework-studio) with cross-unit Spaced Revision
  *   3. Dual-format VLE Clipboard Engine:
- *        - Rich Links (Firefly, Microsoft Teams, Satchel One)
+ *        - Rich Links (School VLE, Microsoft Teams)
  *        - Plain Text + 1-Click Checklist Link (ClassCharts, Google Classroom, Arbor, Bromcom)
  *   4. Stateless Pupil "Tonight's Homework" Checklist Banner (?hw=...) — zero login, zero PII
  */
@@ -2264,7 +2264,7 @@ function recordDiaryAndCopy(hwState, pkg, copyModeOverride = null) {
   copyDualToClipboard(htmlToCopy, plainToCopy, effectiveVle).then(() => {
     const label =
       effectiveVle === 'rich'
-        ? 'Homework copied with clickable links — ready to paste into Firefly, Teams, or Satchel One!'
+        ? 'Homework copied with clickable links — ready to paste into Microsoft Teams or your school VLE!'
         : 'Clean homework copied — paste into ClassCharts or Google Classroom (and use "Copy 1 Checklist Link" for Web Links)!';
     showShareToast(label);
   });
@@ -3330,7 +3330,7 @@ function renderStudioBuilderHtml() {
           <div style="margin-top:10px;font-size:0.73rem;color:#64748b;line-height:1.4;">
             ${
               studioState.vleMode === 'rich'
-                ? '<strong>Firefly / Teams / Satchel One:</strong> Pastes formatted bullets with every stage and resource directly hyperlinked.'
+                ? '<strong>School VLE / Teams:</strong> Pastes formatted bullets with every stage and resource directly hyperlinked.'
                 : '<strong>ClassCharts / Google Classroom / Arbor:</strong> Pastes clean numbered plain text, plus <strong>Copy 1 Checklist Link</strong> drops straight into the VLE link box.'
             }
           </div>

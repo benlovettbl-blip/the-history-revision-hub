@@ -1,7 +1,7 @@
 /**
  * HistoryStep — All-Through Master Substantive Golden Threads (KS2 → KS3 → GCSE)
  *
- * Grounded in Christine Counsell's principles of vertical curriculum coherence and "hinterland" schema building.
+ * Grounded in vertical curriculum coherence and rich narrative schema building.
  * Tracks 4 overarching substantive & disciplinary Golden Threads across all 30 live courses:
  *   • Key Stage 2 Primary (12 Courses • Ages 7–11)
  *   • Key Stage 3 Secondary (12 Courses • Ages 11–14)

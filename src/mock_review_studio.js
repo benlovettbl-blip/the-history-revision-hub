@@ -1966,7 +1966,7 @@ function buildRevisionUpgradeRecommendations(habits = [], habitOther = '', prima
   } else if (strengths.length > 0) {
     headline = `Good active foundation (${strengths.join(', ')}). Add these next-step methods to lock in top marks:`;
   } else if (hasPassive) {
-    headline = 'Re-reading and highlighting create an “illusion of knowing” (Dunlosky et al., 2013) — switch half that time to active recall:';
+    headline = 'Re-reading and highlighting create an “illusion of knowing” — switch half that time to active recall:';
   } else {
     headline = 'Combine these evidence-based revision methods before your next mock or final paper:';
   }
@@ -1978,7 +1978,7 @@ function buildRevisionUpgradeRecommendations(habits = [], habitOther = '', prima
   if (!hasBlurt) {
     tips.push({
       title: 'Closed-Book Blurt + Green-Pen Check (Retrieval Practice)',
-      why: 'Forcing your brain to pull facts from memory — then checking what you missed — builds far stronger recall than re-reading (Roediger & Karpicke, 2006).',
+      why: 'Forcing your brain to pull facts from memory — then checking what you missed — builds far stronger recall than re-reading.',
       how: 'Pick one Key Topic, write everything you know on blank paper for 5 minutes with notes shut, then open your Hub lesson/spec to fill gaps in a different colour.',
     });
   }
@@ -1986,7 +1986,7 @@ function buildRevisionUpgradeRecommendations(habits = [], habitOther = '', prima
   if (!hasQuizzes || !hasFlashcards) {
     tips.push({
       title: 'Spaced 1–3–7 Self-Testing (Spacing Effect)',
-      why: 'Short, spaced retrieval bursts (Day 1, Day 3, Day 7) beat one long block by stopping forgetting before it sets in (Cepeda et al., 2006).',
+      why: 'Short, spaced retrieval bursts (Day 1, Day 3, Day 7) beat one long block by stopping forgetting before it sets in.',
       how: hasFlashcards
         ? 'Shuffle your flashcards so topics mix up, say the answer aloud before flipping, and revisit missed cards 3 days later via Hub quizzes.'
         : 'Turn key dates, turning points, and causes into quick self-test questions (or Hub topic quizzes) and retest the ones you miss 3 days later.',
@@ -1997,7 +1997,7 @@ function buildRevisionUpgradeRecommendations(habits = [], habitOther = '', prima
   if (!hasTimed && tips.length < 2) {
     tips.push({
       title: 'Interleaved 60-Second Exam Plans + WAGOLL Checks',
-      why: 'Practising mixed question types under time pressure trains you to spot what the second half of the question actually asks (Kornell & Bjork, 2008).',
+      why: 'Practising mixed question types under time pressure trains you to spot what the second half of the question actually asks.',
       how: 'Before writing full essays, bullet-plan 3 factors + your mini-judgement in 60 seconds against a Hub question, then compare with the Grade 9 model.',
       ...(examUrl ? { linkLabel: 'Practise Exam Plans & WAGOLLs', linkUrl: examUrl, action: 'mock-questions', unitId: primaryUnitId } : {}),
     });
@@ -2006,7 +2006,7 @@ function buildRevisionUpgradeRecommendations(habits = [], habitOther = '', prima
   if (tips.length < 2) {
     tips.push({
       title: 'Generative Teach-Back & Causal Chains (Elaboration)',
-      why: 'Explaining why one event triggered the next without notes deepens causal understanding for 12-mark and 16-mark essays (Fiorella & Mayer, 2016).',
+      why: 'Explaining why one event triggered the next without notes deepens causal understanding for 12-mark and 16-mark essays.',
       how: 'Explain a 5-step story aloud to someone else (or voice-note it) using "because", "consequently", and "therefore" — never just listing dates.',
     });
   }
@@ -4278,7 +4278,7 @@ function renderFullStudio(root, st) {
           <div class="mrs-habit-other-row">
             <input class="mrs-habit-other-input" id="mrs-habit-other" type="text" maxlength="160"
               value="${esc(st.revisionHabitOther || '')}"
-              placeholder="Other way I revised (optional — type your own, e.g. Seneca, timeline cards, study group)…"
+              placeholder="Other way I revised (optional — type your own, e.g. flashcards, timeline cards, study group)…"
               aria-label="Other way I revised" />
           </div>
         </div>

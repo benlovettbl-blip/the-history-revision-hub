@@ -3252,7 +3252,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_ancient_greece",
       "lessonIndex": 0,
-      "lessonPdf": "/pdfs/ks2_ancient_greece/lesson_01_mountains_city_states_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_ancient_greece/ks2_ancient_greece_lesson_01_workbook.pdf"
     },
     "lesson_2": {
       "page": 5,
@@ -3261,7 +3261,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_ancient_greece",
       "lessonIndex": 1,
-      "lessonPdf": "/pdfs/ks2_ancient_greece/lesson_02_athens_vs_sparta_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_ancient_greece/ks2_ancient_greece_lesson_02_workbook.pdf"
     },
     "lesson_3": {
       "page": 7,
@@ -3270,7 +3270,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_ancient_greece",
       "lessonIndex": 2,
-      "lessonPdf": "/pdfs/ks2_ancient_greece/lesson_03_olympian_gods_olympics_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_ancient_greece/ks2_ancient_greece_lesson_03_workbook.pdf"
     },
     "lesson_4": {
       "page": 9,
@@ -3279,7 +3279,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_ancient_greece",
       "lessonIndex": 3,
-      "lessonPdf": "/pdfs/ks2_ancient_greece/lesson_04_marathon_thermopylae_salamis_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_ancient_greece/ks2_ancient_greece_lesson_04_workbook.pdf"
     },
     "lesson_5": {
       "page": 11,
@@ -3288,7 +3288,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_ancient_greece",
       "lessonIndex": 4,
-      "lessonPdf": "/pdfs/ks2_ancient_greece/lesson_05_theatre_philosophy_medicine_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_ancient_greece/ks2_ancient_greece_lesson_05_workbook.pdf"
     },
     "lesson_6": {
       "page": 13,
@@ -3297,7 +3297,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_ancient_greece",
       "lessonIndex": 5,
-      "lessonPdf": "/pdfs/ks2_ancient_greece/lesson_06_alexander_greek_legacy_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_ancient_greece/ks2_ancient_greece_lesson_06_workbook.pdf"
     }
   },
   "ks2_anglo_saxons_vikings": {
@@ -3420,7 +3420,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_early_islamic_baghdad",
       "lessonIndex": 0,
-      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/lesson_01_round_city_baghdad_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_lesson_01_workbook.pdf"
     },
     "lesson_2": {
       "page": 5,
@@ -3429,7 +3429,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_early_islamic_baghdad",
       "lessonIndex": 1,
-      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/lesson_02_house_of_wisdom_paper_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_lesson_02_workbook.pdf"
     },
     "lesson_3": {
       "page": 7,
@@ -3438,7 +3438,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_early_islamic_baghdad",
       "lessonIndex": 2,
-      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/lesson_03_algebra_astrolabes_hospitals_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_lesson_03_workbook.pdf"
     },
     "lesson_4": {
       "page": 9,
@@ -3447,7 +3447,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_early_islamic_baghdad",
       "lessonIndex": 3,
-      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/lesson_04_silk_road_viking_dirhams_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_lesson_04_workbook.pdf"
     },
     "lesson_5": {
       "page": 11,
@@ -3456,7 +3456,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_early_islamic_baghdad",
       "lessonIndex": 4,
-      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/lesson_05_geometric_art_everyday_baghdad_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_lesson_05_workbook.pdf"
     },
     "lesson_6": {
       "page": 13,
@@ -3465,7 +3465,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_early_islamic_baghdad",
       "lessonIndex": 5,
-      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/lesson_06_siege_1258_islamic_legacy_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_lesson_06_workbook.pdf"
     }
   },
   "ks2_kingdom_of_benin": {
@@ -3588,7 +3588,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_maya_civilisation",
       "lessonIndex": 0,
-      "lessonPdf": "/pdfs/ks2_maya_civilisation/lesson_01_rainforest_cenotes_maize_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_maya_civilisation/ks2_maya_civilisation_lesson_01_workbook.pdf"
     },
     "lesson_2": {
       "page": 5,
@@ -3597,7 +3597,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_maya_civilisation",
       "lessonIndex": 1,
-      "lessonPdf": "/pdfs/ks2_maya_civilisation/lesson_02_step_pyramids_pakal_palenque_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_maya_civilisation/ks2_maya_civilisation_lesson_02_workbook.pdf"
     },
     "lesson_3": {
       "page": 7,
@@ -3606,7 +3606,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_maya_civilisation",
       "lessonIndex": 2,
-      "lessonPdf": "/pdfs/ks2_maya_civilisation/lesson_03_maya_glyphs_codices_zero_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_maya_civilisation/ks2_maya_civilisation_lesson_03_workbook.pdf"
     },
     "lesson_4": {
       "page": 9,
@@ -3615,7 +3615,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_maya_civilisation",
       "lessonIndex": 3,
-      "lessonPdf": "/pdfs/ks2_maya_civilisation/lesson_04_tortillas_cacao_pok_ta_pok_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_maya_civilisation/ks2_maya_civilisation_lesson_04_workbook.pdf"
     },
     "lesson_5": {
       "page": 11,
@@ -3624,7 +3624,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_maya_civilisation",
       "lessonIndex": 4,
-      "lessonPdf": "/pdfs/ks2_maya_civilisation/lesson_05_maize_gods_chichen_itza_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_maya_civilisation/ks2_maya_civilisation_lesson_05_workbook.pdf"
     },
     "lesson_6": {
       "page": 13,
@@ -3633,7 +3633,7 @@ export const WORKBOOK_PAGE_MAP = {
       "booklet": "Pupil Workbook",
       "unitId": "ks2_maya_civilisation",
       "lessonIndex": 5,
-      "lessonPdf": "/pdfs/ks2_maya_civilisation/lesson_06_ad_900_mystery_living_maya_worksheet.pdf"
+      "lessonPdf": "/pdfs/ks2_maya_civilisation/ks2_maya_civilisation_lesson_06_workbook.pdf"
     }
   },
   "ks2_romans": {

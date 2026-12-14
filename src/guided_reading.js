@@ -1006,7 +1006,7 @@ export async function openReadingShareModal(unitId, lessonIndex, bookTitle) {
         <p style="font-size: 0.83rem; color: #64748b; margin: 0 0 12px 0; line-height: 1.46;">
           ${
             isStaff
-              ? 'Scan with any phone camera or paste into Satchel One, Google Classroom, or Teams. Zero pupil login required.'
+              ? 'Scan with any phone camera or paste into your school VLE, Google Classroom, or Teams. Zero pupil login required.'
               : 'Scan with any phone camera to open this Literary Companion and UK audio player on mobile—no login needed.'
           }
         </p>

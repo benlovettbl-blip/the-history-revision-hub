@@ -645,7 +645,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     window.jumpCmeCourtyardEpisode = (idx, grantPass = true) => switchChapter(idx, grantPass);
   }
 
-  // Click-to-Continue Chapter Intertitle + Item-Specific Epistemic Brief (Marsh et al., 2012)
+  // Click-to-Continue Chapter Intertitle + Item-Specific Epistemic Brief
   function triggerChapterIntertitle(idx) {
     const metaObj = NON_SPOILER_OBJECTIVES[idx];
     if (!metaObj) return;

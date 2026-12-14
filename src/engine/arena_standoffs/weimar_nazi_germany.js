@@ -205,11 +205,11 @@ export const WEIMAR_NAZI_GERMANY_STANDOFFS = {
       keyTerms: ["Volksempfänger Radio", "Nuremberg Rallies", "Reich Press Law", "Joseph Goebbels"]
     },
     roleB: {
-      name: "Historian of the 'Hitler Myth' (e.g. Ian Kershaw)",
+      name: "Historian of the 'Hitler Myth'",
       title: "Interpretation 2: The 'Führer Myth' as Unifier Beyond Party Politics",
       objective: "Argue that millions of Germans who disliked the violent Nazi party genuinely revered Hitler as a heroic, selfless visionary who restored national dignity and overturned Versailles.",
       starter: "&ldquo;The regime was held together by the 'Hitler Myth', because ordinary citizens separated Hitler from the corruption of his party and believed...&rdquo;",
-      keyTerms: ["The Hitler Myth", "Incorruptible Leader", "National Saviour", "Ian Kershaw Analysis"]
+      keyTerms: ["The Hitler Myth", "Incorruptible Leader", "National Saviour", "Hitler Myth Analysis"]
     }
   },
   lesson_3_4: {

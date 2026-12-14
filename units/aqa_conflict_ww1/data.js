@@ -1613,8 +1613,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 1.1 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 1.1 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 1.1 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 1.1 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -1677,7 +1677,7 @@ export default {
             "correction": "Anchor every phase across 1894–1914 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did the Alliance System divide Europe into two armed camps between 1894 and 1914?",
         "source_context": {
           "Source A": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies. Class Discussion: Why was a secret military promise to deploy \"all available forces\" more dangerous than an open diplomatic friendship?",
@@ -3151,8 +3151,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 1.2 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 1.2 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 1.2 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 1.2 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -3215,7 +3215,7 @@ export default {
             "correction": "Anchor every phase across 1897–1912 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Kaiser Wilhelm II’s Weltpolitik and the naval race turn Britain into Germany’s rival?",
         "source_context": {
           "Source A": "Delivered a year after the 1900 German Naval Law, speeches like this convinced British politicians that Germany wanted to rival Britain’s global empire. Class Discussion: Why did a speech claiming \"a place in the sun\" sound reasonable to Germans yet threatening to British readers?",
@@ -4635,8 +4635,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 1.3 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 1.3 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 1.3 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 1.3 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -4699,7 +4699,7 @@ export default {
             "correction": "Anchor every phase across 1905–1913 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did crises in Morocco and the Balkans push Europe closer to general war between 1905 and 1913?",
         "source_context": {
           "Source A": "Germany received only Austria-Hungary’s and Morocco’s support in key Algeciras votes, deepening Berlin’s fear of encirclement. Class Discussion: Why did Italy’s vote at Algeciras worry German military planners so much?",
@@ -6149,8 +6149,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 1.4 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 1.4 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 1.4 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 1.4 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -6213,7 +6213,7 @@ export default {
             "correction": "Anchor every phase across June–Aug 1914 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did the assassination in Sarajevo escalate through the July Crisis into a European war in August 1914?",
         "source_context": {
           "Source A": "Headed by Serbian military intelligence chief Dragutin Dimitrijević (\"Apis\"), the Black Hand armed young Bosnian Serbs for the 28 June 1914 Sarajevo plot. Class Discussion: Why did Source A’s goal of uniting \"all Serbs\" make peaceful compromise with Austria-Hungary almost impossible?",
@@ -7642,8 +7642,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 2.1 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 2.1 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 2.1 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 2.1 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -7706,7 +7706,7 @@ export default {
             "correction": "Anchor every phase across Aug–Nov 1914 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Germany’s Schlieffen Plan fail in 1914 and turn a war of movement into trench stalemate?",
         "source_context": {
           "Source A": "Because Belgian engineers destroyed railways and bridges around Liège, German troops marched up to 25 miles a day carrying heavy packs in summer heat. Class Discussion: How does a soldier’s account of bleeding feet and missing food carts challenge the neat arrows drawn on Count Schlieffen’s 1905 staff map?",
@@ -9148,8 +9148,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 2.2 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 2.2 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 2.2 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 2.2 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -9212,7 +9212,7 @@ export default {
             "correction": "Anchor every phase across 1914–1917 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did trench warfare and new weapons turn the Western Front into a brutal war of attrition?",
         "source_context": {
           "Source A": "Infantry rotated through front, support, and reserve positions, spending far more days fighting wet mud, lice, and fatigue than charging across no man’s land. Class Discussion: Why do eyewitness trench diaries like Source A capture hardships that official army maps leave out?",
@@ -10640,8 +10640,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 2.3 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 2.3 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 2.3 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 2.3 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -10704,7 +10704,7 @@ export default {
             "correction": "Anchor every phase across 1916–1917 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Were the battles of Verdun, the Somme, and Passchendaele futile slaughter or vital attrition?",
         "source_context": {
           "Source A": "Falkenhayn’s gamble nearly worked early on, yet French defence under General Pétain inflicted almost equal German losses—ending Falkenhayn’s career in August 1916. Class Discussion: Why did a strategy meant to \"bleed France white\" end up bleeding Germany nearly as badly?",
@@ -12145,8 +12145,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 2.4 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 2.4 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 2.4 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 2.4 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -12209,7 +12209,7 @@ export default {
             "correction": "Anchor every phase across 1914–1917 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Britain fail at Gallipoli in 1915, and why did the War at Sea prove decisive?",
         "source_context": {
           "Source A": "Alerted by failed British naval minesweeping in March 1915, Ottoman commanders led by Mustafa Kemal rushed reinforcements to hold the high ground above ANZAC Cove. Class Discussion: Why did launching naval attacks in March 1915 before landing soldiers in April doom the Gallipoli campaign?",
@@ -13635,8 +13635,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 3.1 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 3.1 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 3.1 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 3.1 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -13699,7 +13699,7 @@ export default {
             "correction": "Anchor every phase across 1917–Mar 1918 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did Russia’s withdrawal and the entry of the USA transform the balance of the war in 1917–1918?",
         "source_context": {
           "Source A": "Exhausted Russian peasants and mutinous soldiers backed the Bolsheviks largely because Lenin promised an instant exit from a devastating war. Class Discussion: Compare Lenin’s demand in Source A (\"without annexations\") with what Germany actually forced Russia to sign at Brest-Litovsk in March 1918.",
@@ -15145,8 +15145,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 3.2 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 3.2 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 3.2 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 3.2 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -15209,7 +15209,7 @@ export default {
             "correction": "Anchor every phase across Mar–Jul 1918 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Ludendorff’s 1918 Spring Offensive win dramatic early gains before collapsing in July?",
         "source_context": {
           "Source A": "Issued during Germany’s second spring blow (Operation Georgette) along the River Lys, Haig’s dramatic order signalled both grave peril and grim British determination to hold until US troops arrived. Class Discussion: Why was it unusual for a British commander like Haig to issue such an emotional \"backs to the wall\" appeal to ordinary soldiers?",
@@ -16625,8 +16625,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 3.3 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 3.3 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 3.3 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 3.3 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -16689,7 +16689,7 @@ export default {
             "correction": "Anchor every phase across Aug–Nov 1918 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: How did Foch, Haig, and combined-arms warfare break the Hindenburg Line in the Hundred Days Offensive?",
         "source_context": {
           "Source A": "After Amiens, Ludendorff quietly informed Kaiser Wilhelm II that Germany could no longer win and must seek an armistice before total military collapse. Class Discussion: Why did hearing soldiers shout \"You’re prolonging the war!\" frighten Ludendorff even more than losing seven miles of territory?",
@@ -18144,8 +18144,8 @@ export default {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Unpack KT 3.4 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
-                "instruction": "Unpack KT 3.4 context using the 6-card Quick Story (Caviglioli SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
+                "activity": "Unpack KT 3.4 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper.",
+                "instruction": "Unpack KT 3.4 context using the 6-card Quick Story (Dual-Coding SVGs + archival photos), d3-geo Era Atlas, and Concept Widget Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -18208,7 +18208,7 @@ export default {
             "correction": "Anchor every phase across Oct–Nov 1918 to explicit cause-and-effect links showing why the conflict escalated or shifted."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural alliances, industrial logistics, and leadership decisions interacted in: Why did Germany surrender in November 1918, and which factor proved decisive?",
         "source_context": {
           "Source A": "From the 1916–17 Turnip Winter onward, blockaded food and fuel shortages killed over 750,000 German civilians and sparked waves of factory strikes in 1918. Class Discussion: Why was it morally controversial—yet strategically devastating—for Britain’s Royal Navy to maintain its food blockade even after the Armistice until Versailles?",

@@ -14,7 +14,7 @@ export default {
   "enquiry": "How has British identity transformed since 1945?",
   "period": "1897 – 1995",
   "cover_image": "/images/post_war_britain_cover.jpg",
-  "homepage_background": "/images/post_war_britain_cover.jpg",
+  "homepage_background": "/images/upgraded/ks3-modern/pwb_l3_banner_windrush_square_brixton.jpg",
   "lesson_reflection": {
     "prompt": "You have reached the end of this unit! Before you finish, please turn to the back page of your printed workbook and complete the End of Unit Reflection & Pupil Voice page.",
     "instructions": [
@@ -6116,12 +6116,12 @@ export default {
         "cornellBridge": "Plot [3.1–3.5] facts onto the 0–10 spectrum between Peter Fryer (1984) and Sheila Patterson (1963).",
         "interp1": {
           "label": "Interpretation 1 • Post-Colonial History",
-          "author": "Peter Fryer (1984), Staying Power",
+          "author": "From a modern social history of post-war Caribbean migration to Britain",
           "extract": "“The informal 1950s colour bar in housing, banking, and policing, followed by the 1958 Notting Hill attacks, proved deep British hostility that forced Caribbean pioneers into collective self-defence.”"
         },
         "interp2": {
           "label": "Interpretation 2 • Early 1960s Sociology",
-          "author": "Sheila Patterson (1963), Dark Strangers",
+          "author": "From an early 1960s sociological study of post-war Commonwealth migration",
           "extract": "“Post-war Britain offered Commonwealth newcomers legal equality and steady public-service jobs where initial strangeness could gradually ease into social assimilation.”"
         },
         "evidenceSort": [
@@ -12154,5 +12154,6 @@ export default {
       "term": "Social Model of Disability",
       "definition": "The argument championed by DAN activists in the 1990s that people are disabled by physical, legal, and social barriers built by society—not by their medical impairments—leading to the Disability Discrimination Act 1995."
     }
-  ]
+  ],
+  "cover_image_position": "center 45%"
 };

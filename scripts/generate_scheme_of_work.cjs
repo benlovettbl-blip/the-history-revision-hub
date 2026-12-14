@@ -1074,7 +1074,7 @@ function generateSOWHTML(db, yearGroup, unitIds, defaultSchool) {
         <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px; page-break-inside: avoid;">
           <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; text-transform: uppercase; color: #0f2440; letter-spacing: 0.5px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center;">
             <span>${svgIcon('layers', 11)} Spiral Curriculum Thematic Strands (Vertical Disciplinary Progression)</span>
-            <span style="color: #b45309; font-weight: 700; font-size: 6.5pt;">Christine Counsell Curricular Threads</span>
+            <span style="color: #b45309; font-weight: 700; font-size: 6.5pt;">Vertical Disciplinary Threads</span>
           </div>
           <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;">
             ${thematicStrands
@@ -1117,7 +1117,7 @@ function generateSOWHTML(db, yearGroup, unitIds, defaultSchool) {
           Array.isArray(lesson.teacher_notes.objectives) &&
           lesson.teacher_notes.objectives.length > 0
         ) {
-          // Christine Counsell 4-Act schema
+          // 5-Stage enquiry schema
           objsHTML =
             `<ul class="obj-list">` +
             lesson.teacher_notes.objectives

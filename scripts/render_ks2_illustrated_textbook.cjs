@@ -551,8 +551,15 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
     if (audit.refViolations.length > 0) {
       throw new Error(`Pages 14-16 font size below 10pt: ${JSON.stringify(audit.refViolations)}`);
     }
-    const expectedNativeCards =
-      unitId === 'ks2_stone_to_iron_age' || unitId === 'ks2_anglo_saxons_vikings' || unitId === 'ks2_ancient_egypt' ? 2 : 1;
+    const TWO_NATIVE_CARD_UNITS = new Set([
+      'ks2_stone_to_iron_age',
+      'ks2_anglo_saxons_vikings',
+      'ks2_ancient_egypt',
+      'ks2_ancient_greece',
+      'ks2_early_islamic_baghdad',
+      'ks2_maya_civilisation',
+    ]);
+    const expectedNativeCards = TWO_NATIVE_CARD_UNITS.has(unitId) ? 2 : 1;
     if (audit.nativeCardCount !== expectedNativeCards || audit.nativeGraphicViolations.length > 0) {
       throw new Error(`Native print graphic gate failed: cards=${audit.nativeCardCount} (expected ${expectedNativeCards}), violations=${JSON.stringify(audit.nativeGraphicViolations)}`);
     }

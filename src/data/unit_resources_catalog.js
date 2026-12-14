@@ -237,8 +237,8 @@ export const UNIT_RESOURCES_CATALOG = {
     textbook: {
       title: 'Ancient Greece Classroom Textbook',
       label: 'Classroom Textbook',
-      pages: '12 Pages',
-      desc: 'Wide-margin primary reading anthology across all 6 enquiries (c. 800–146 BC), Chronological Spine, and Phonetic Vocabulary Bank.',
+      pages: '16 Pages',
+      desc: 'Illustrated primary reading textbook across all 6 enquiries (c. 800–146 BC) with Aegean Map, Athens vs Sparta Comparison, Picture Word Bank, and Timeline.',
       htmlUrl: '/units/ks2_ancient_greece/textbook.html',
       pdfUrl: '/pdfs/ks2_ancient_greece_textbook.pdf',
       downloadName: 'KS2_Ancient_Greece_Classroom_Textbook.pdf',
@@ -331,8 +331,8 @@ export const UNIT_RESOURCES_CATALOG = {
     textbook: {
       title: 'Early Islamic Baghdad Classroom Textbook',
       label: 'Classroom Textbook',
-      pages: '12 Pages',
-      desc: 'Wide-margin primary reading anthology across all 6 enquiries (c. AD 750–1258), Chronological Spine, and Phonetic Vocabulary Bank.',
+      pages: '16 Pages',
+      desc: 'Illustrated primary reading textbook across all 6 enquiries (c. AD 750–1258) with Silk Roads & Round City Map, House of Wisdom Card, Picture Word Bank, and Timeline.',
       htmlUrl: '/units/ks2_early_islamic_baghdad/textbook.html',
       pdfUrl: '/pdfs/ks2_early_islamic_baghdad_textbook.pdf',
       downloadName: 'KS2_Early_Islamic_Baghdad_Classroom_Textbook.pdf',
@@ -425,8 +425,8 @@ export const UNIT_RESOURCES_CATALOG = {
     textbook: {
       title: 'The Ancient Maya Classroom Textbook',
       label: 'Classroom Textbook',
-      pages: '12 Pages',
-      desc: 'Wide-margin primary reading anthology across all 6 enquiries (c. 2000 BC–AD 1500), Chronological Spine, and Phonetic Vocabulary Bank.',
+      pages: '16 Pages',
+      desc: 'Illustrated primary reading textbook across all 6 enquiries (c. 2000 BC–AD 1500) with Mesoamerica Map, Base-20 Maths & Calendars Card, Picture Word Bank, and Timeline.',
       htmlUrl: '/units/ks2_maya_civilisation/textbook.html',
       pdfUrl: '/pdfs/ks2_maya_civilisation_textbook.pdf',
       downloadName: 'KS2_Ancient_Maya_Classroom_Textbook.pdf',

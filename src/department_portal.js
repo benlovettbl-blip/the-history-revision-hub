@@ -5,7 +5,7 @@
  * Houses:
  * 1. Masterplan & Unit Health Tracker Table (Visual Green/Amber/Red status)
  * 2. HistoryStep Field Manuals (Searchable SOPs with direct PDF links)
- * 3. Pedagogical Research & Evidence Hub (Counsell, Quigley, TWR, Sweller/SEND with external links)
+ * 3. Pedagogical Research & Evidence Hub (EEF, Ofsted, Ofqual & BDA 2023 Standards)
  * 4. Curriculum Sequences & Disciplinary Skills Progression Matrix
  * 5. Department Policies & SOWs (Marking, Feedback, Fieldwork)
  */
@@ -82,19 +82,19 @@ const FIELD_MANUALS = [
     id: 'guide_04',
     num: '04',
     title: 'Disciplinary Pedagogy & Research Evidence',
-    subtitle: 'Theoretical Foundations: Counsell, Quigley, The Writing Revolution, Sweller, Rosenshine & Wiliam',
+    subtitle: 'Institutional Foundations: EEF, Ofsted, Ofqual, DfE National Curriculum & BDA 2023',
     category: 'Evidence-Informed Pedagogy',
     badgeClass: 'badge-amber',
     summary:
-      'The peer-reviewed research compendium grounding the platform: Counsell’s 5-stage enquiry narratives, Quigley’s vocabulary tiers, Hochman & Wexler’s zero-giveaway sentence scaffolds, Sweller’s Cognitive Load Theory, Rosenshine retrieval isolation, and Causal Bridge Lab.',
+      'The evidence-informed curriculum compendium grounding the platform: 5-stage enquiry narratives, explicit Tier-2/3 vocabulary instruction, zero-giveaway sentence scaffolds, Cognitive Load ergonomics, spaced retrieval isolation, and Causal Bridge Lab.',
     pdfUrl:
       '/history_revision_hub_guidance/Guide_04_Disciplinary_Pedagogy_and_Research_Evidence.pdf',
     htmlUrl:
       '/history_revision_hub_guidance/Guide_04_Disciplinary_Pedagogy_and_Research_Evidence.html',
     keyPoints: [
-      'Christine Counsell 5-stage narrative spine with Layers of Inference sources (A–E) and Class Discussion prompts.',
-      'Alex Quigley Tier-2/3 popovers, Inline Dossiers, and Tap-Tile Summary Cloze consolidation.',
-      'The Writing Revolution (TWR) zero-giveaway connectives + 7-Layout Visual Organiser drawers.',
+      'Story-first 5-stage narrative spine with Layers of Inference sources (A–E) and Class Discussion prompts.',
+      'Tier-2/3 vocabulary popovers, Inline Dossiers, and Tap-Tile Summary Cloze consolidation.',
+      'Zero-giveaway causal connectives + 7-Layout Visual Organiser drawers.',
       'Cognitive Load Theory & BDA 2023 ergonomics: 2-column Lora measure, Open-Cornell 8.5mm spreads, and 0px overflow gates.',
     ],
   },
@@ -276,7 +276,7 @@ const UNIT_HEALTH_DATA = [
     enquiries: '6 Enquiries',
     hours: '6–9 Hours',
     workbookText: '16-Page Pupil Workbook',
-    textbookText: '12-Page Classroom Textbook',
+    textbookText: '16-Page Illustrated Textbook',
     mapText: 'Aegean Sea, Poleis, Olympia & Persian Wars Map',
     workbookPdf: '/pdfs/ks2_ancient_greece_pupil_workbook.pdf',
     textbookPdf: '/pdfs/ks2_ancient_greece_textbook.pdf',
@@ -289,7 +289,7 @@ const UNIT_HEALTH_DATA = [
     enquiries: '6 Enquiries',
     hours: '6–9 Hours',
     workbookText: '16-Page Pupil Workbook',
-    textbookText: '12-Page Classroom Textbook',
+    textbookText: '16-Page Illustrated Textbook',
     mapText: 'Round City of Baghdad, Silk Roads & Viking Dirham Map',
     workbookPdf: '/pdfs/ks2_early_islamic_baghdad_pupil_workbook.pdf',
     textbookPdf: '/pdfs/ks2_early_islamic_baghdad_textbook.pdf',
@@ -302,7 +302,7 @@ const UNIT_HEALTH_DATA = [
     enquiries: '6 Enquiries',
     hours: '6–9 Hours',
     workbookText: '16-Page Pupil Workbook',
-    textbookText: '12-Page Classroom Textbook',
+    textbookText: '16-Page Illustrated Textbook',
     mapText: 'Mesoamerica Cenotes, Rainforest Cities & Highlands Map',
     workbookPdf: '/pdfs/ks2_maya_civilisation_pupil_workbook.pdf',
     textbookPdf: '/pdfs/ks2_maya_civilisation_textbook.pdf',
@@ -1009,7 +1009,7 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
             237 Enquiries
           </div>
           <div style="font-size: 0.82rem; color: #10b981; margin-top: 4px; font-weight: 700;">
-            <i class="fa-solid fa-check-circle"></i> Christine Counsell Disciplinary Model
+            <i class="fa-solid fa-check-circle"></i> Story-First Disciplinary Model
           </div>
         </div>
 
@@ -1021,7 +1021,7 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
             1,380+ Terms
           </div>
           <div style="font-size: 0.82rem; color: #10b981; margin-top: 4px; font-weight: 700;">
-            <i class="fa-solid fa-spell-check"></i> Alex Quigley Tier 2 &amp; Tier 3 Lexicon
+            <i class="fa-solid fa-spell-check"></i> Tier 2 &amp; Tier 3 Historical Lexicon
           </div>
         </div>
 
@@ -1313,7 +1313,7 @@ function renderGovernanceTab(container) {
               <h4 style="margin: 0; font-size: 0.95rem; font-weight: 800; color: #ffffff;">Curriculum Map</h4>
             </div>
             <p style="margin: 0 0 14px 0; font-size: 0.82rem; color: #cbd5e1; line-height: 1.45;">
-              Interactive KS2 &amp; Years 7–11 progression matrix, Counsell 4-act enquiry sequencing, and printable PDF overviews.
+              Interactive KS2 &amp; Years 7–11 progression matrix, 5-stage enquiry sequencing, and printable PDF overviews.
             </p>
           </div>
           <button type="button" onclick="window.switchPortalTab('sequence')" style="width: 100%; padding: 8px 12px; background: #2563eb; color: #ffffff; border: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">
@@ -1547,10 +1547,10 @@ function renderPedagogyTab(container) {
     { id: 'all', label: 'All Briefings', icon: 'fa-layer-group' },
     { id: 'Disciplinary History', label: 'Disciplinary History', icon: 'fa-landmark' },
     { id: 'Vocabulary & Literacy', label: 'Vocabulary & Literacy', icon: 'fa-spell-check' },
-    { id: 'Syntactic Writing', label: 'Syntactic Writing (TWR)', icon: 'fa-pen-nib' },
+    { id: 'Syntactic Writing', label: 'Syntactic Writing', icon: 'fa-pen-nib' },
     { id: 'Cognitive Science', label: 'Cognitive Science', icon: 'fa-brain' },
     { id: 'SEND & Inclusion', label: 'SEND & Inclusion', icon: 'fa-universal-access' },
-    { id: 'Retrieval & Instruction', label: 'Retrieval & Rosenshine', icon: 'fa-arrows-rotate' },
+    { id: 'Retrieval & Instruction', label: 'Spaced Retrieval & Recall', icon: 'fa-arrows-rotate' },
     { id: 'Formative Assessment', label: 'Formative Assessment', icon: 'fa-clipboard-check' },
   ];
 
@@ -1607,7 +1607,7 @@ function renderPedagogyTab(container) {
           <div style="position: relative; flex: 1; max-width: 520px;">
             <i class="fa-solid fa-magnifying-glass" style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: #94a3b8;"></i>
             <input type="text" id="pedagogy-search-input" value="${pedagogySearchQuery}" 
-                   placeholder="Search pedagogy (e.g. 'SEND', 'vocabulary', 'smartboard', 'conjunctions', 'Rosenshine')..." 
+                   placeholder="Search pedagogy (e.g. 'SEND', 'vocabulary', 'smartboard', 'conjunctions', 'retrieval')..." 
                    oninput="window.updatePedagogySearch(this.value)"
                    style="width: 100%; padding: 10px 14px 10px 40px; border-radius: 8px; border: 1.5px solid #cbd5e1; font-size: 0.9rem; outline: none; transition: border-color 0.2s;"
                    onfocus="this.style.borderColor='#1e3a8a'" onblur="this.style.borderColor='#cbd5e1'">
@@ -1732,13 +1732,13 @@ function renderPedagogyTab(container) {
               <!-- Academic Citations & Verified Web Links -->
               <div style="border-top: 1px dashed #cbd5e1; padding-top: 12px; display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px; font-size: 0.82rem;">
                 <div style="flex: 1; min-width: 280px;">
-                  <span style="font-weight: 700; color: #64748b; display: block; margin-bottom: 2px;">Academic Citations:</span>
+                  <span style="font-weight: 700; color: #64748b; display: block; margin-bottom: 2px;">Institutional &amp; Curriculum Standards:</span>
                   <ul style="margin: 0; padding-left: 16px; color: #475569; line-height: 1.4;">
                     ${b.citations.map((c) => `<li>${c}</li>`).join('')}
                   </ul>
                 </div>
                 <div>
-                  <span style="font-weight: 700; color: #64748b; display: block; margin-bottom: 4px;">External Research Hub Links:</span>
+                  <span style="font-weight: 700; color: #64748b; display: block; margin-bottom: 4px;">Official UK Guidance Links:</span>
                   <div style="display: flex; flex-direction: column; gap: 4px;">
                     ${b.links
                       .map(
@@ -1857,7 +1857,7 @@ function renderCurriculumTab(container) {
             Enquiry Syllabus &amp; Disciplinary Architecture Matrix
           </div>
           <div style="font-size: 0.78rem; color: #94a3b8; font-weight: 600;">
-            100% Christine Counsell 4-Act Framework
+            5-Stage Disciplinary Enquiry Framework
           </div>
         </div>
 

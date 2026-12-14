@@ -1,7 +1,7 @@
 /**
  * Courtyard of Two Keys — Edexcel GCSE Paper 2 (Option P5: Conflict in the Middle East, 1945–1995)
  * High-Transfer Disciplinary Mechanics (Q1 Consequence, Q2 Analytical Narrative, Q3 Importance)
- * & Solemn 90–120s 4-Step Historian's Debrief (Marsh et al., 2012; Crookall, 2010)
+ * & Solemn 90–120s 4-Step Historian's Debrief
  *
  * ZERO fictional characters or composite props inside any assessment item or AO1 vocabulary bank!
  */

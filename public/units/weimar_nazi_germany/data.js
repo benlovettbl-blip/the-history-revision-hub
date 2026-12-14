@@ -2074,8 +2074,8 @@ const unitData = {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E / Interpretations (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 (376 political murders including Erzberger and Rathenau; the Jan 1923 Franco-Belgian Ruhr occupation, passive resistance, and Nov 1923 hyperinflation), inspect Sources C–E, and contrast Interpretation 1 (Richard J. Evans on political violence and army disloyalty) with Interpretation 2 (Mary Fulbrook on 1923 economic catastrophe).",
-                "instruction": "Read Stages 4–5 (376 political murders including Erzberger and Rathenau; the Jan 1923 Franco-Belgian Ruhr occupation, passive resistance, and Nov 1923 hyperinflation), inspect Sources C–E, and contrast Interpretation 1 (Richard J. Evans on political violence and army disloyalty) with Interpretation 2 (Mary Fulbrook on 1923 economic catastrophe)."
+                "activity": "Read Stages 4–5 (376 political murders including Erzberger and Rathenau; the Jan 1923 Franco-Belgian Ruhr occupation, passive resistance, and Nov 1923 hyperinflation), inspect Sources C–E, and contrast Interpretation 1 (the historian in Interpretation 1 on political violence and army disloyalty) with Interpretation 2 (the historian in Interpretation 2 on 1923 economic catastrophe).",
+                "instruction": "Read Stages 4–5 (376 political murders including Erzberger and Rathenau; the Jan 1923 Franco-Belgian Ruhr occupation, passive resistance, and Nov 1923 hyperinflation), inspect Sources C–E, and contrast Interpretation 1 (the historian in Interpretation 1 on political violence and army disloyalty) with Interpretation 2 (the historian in Interpretation 2 on 1923 economic catastrophe)."
               },
               {
                 "phase": "Phase 3: Edexcel Paper 3 Exam Practice (20 mins)",
@@ -2088,8 +2088,8 @@ const unitData = {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
                 "time": "5m",
                 "label": "Consolidate & DIRT",
-                "activity": "Peer-check Q3(d) responses using DIRT highlighters: verify sustained engagement with both Evans and Fulbrook backed by precise 1919–23 evidence and accurate SPaG.",
-                "instruction": "Peer-check Q3(d) responses using DIRT highlighters: verify sustained engagement with both Evans and Fulbrook backed by precise 1919–23 evidence and accurate SPaG."
+                "activity": "Peer-check Q3(d) responses using DIRT highlighters: verify sustained engagement with both Interpretation 1 and Interpretation 2 backed by precise 1919–23 evidence and accurate SPaG.",
+                "instruction": "Peer-check Q3(d) responses using DIRT highlighters: verify sustained engagement with both Interpretation 1 and Interpretation 2 backed by precise 1919–23 evidence and accurate SPaG."
               }
             ]
           }
@@ -3307,22 +3307,22 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Political Violence and Military Disloyalty",
-                "provenance": "From The Coming of the Third Reich by Richard J. Evans, published in 2003.",
+                "provenance": "From a modern political history of the early Weimar Republic and the rise of extremism.",
                 "content": "The gravest challenges confronting the early Weimar Republic were political violence, extremist insurrections, and the open disloyalty of the army. From the outset, the republic was assaulted by armed uprisings from both the extreme left and the extreme right. The Kapp Putsch of March 1920 demonstrated that the regular military could not be relied upon to defend the constitution, while nationalist assassination squads murdered over three hundred political figures, including Foreign Minister Walther Rathenau. It was this violent lawlessness that brought the republic to the verge of collapse.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_2_i1.mp3",
-                "studio_voice_label": "Historian 1 · Richard J. Evans"
+                "studio_voice_label": "Historian 1 · Political Violence View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Economic Catastrophe and Hyperinflation",
-                "provenance": "From A History of Germany 1918–2014 by Mary Fulbrook, published in 2014.",
+                "provenance": "From a modern social and economic history of twentieth-century Germany.",
                 "content": "The Weimar Republic was shaken far more profoundly by economic catastrophe than by right-wing putsches. The crippling burden of reparations, exacerbated by the French occupation of the Ruhr in January 1923, triggered hyperinflation that completely destroyed the German currency. The economic collapse wiped out the life savings, pensions, and financial security of the respectable middle class. This alienated millions of ordinary citizens from the democratic system, leaving a permanent legacy of bitterness and cynicism towards the republic.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_2_i2.mp3",
-                "studio_voice_label": "Historian 2 · Mary Fulbrook"
+                "studio_voice_label": "Historian 2 · Economic Crisis View"
               }
             ],
-            "examiner_tip": "Contrast the core threat identified by each historian: Evans (Interpretation 1) argues armed political violence and army disloyalty were the gravest danger, whereas Fulbrook (Interpretation 2) argues economic collapse and hyperinflation damaged the republic far more deeply. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
+            "examiner_tip": "Contrast the core threat identified by each historian: Interpretation 1 argues armed political violence and army disloyalty were the gravest danger, whereas Interpretation 2 argues economic collapse and hyperinflation damaged the republic far more deeply. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
             "scaffolding": {
               "acronym": "AO4 Interpretation Difference: Contrast + Paired Quotes (5 mins)",
               "button_label": "Sentence Starters & AO4 Checklist",
@@ -3382,19 +3382,19 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Political Violence and Military Disloyalty",
-                "provenance": "From The Coming of the Third Reich by Richard J. Evans, published in 2003.",
+                "provenance": "From a modern political history of the early Weimar Republic and the rise of extremism.",
                 "content": "The gravest challenges confronting the early Weimar Republic were political violence, extremist insurrections, and the open disloyalty of the army. From the outset, the republic was assaulted by armed uprisings from both the extreme left and the extreme right. The Kapp Putsch of March 1920 demonstrated that the regular military could not be relied upon to defend the constitution, while nationalist assassination squads murdered over three hundred political figures, including Foreign Minister Walther Rathenau. It was this violent lawlessness that brought the republic to the verge of collapse.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_2_i1.mp3",
-                "studio_voice_label": "Historian 1 · Richard J. Evans"
+                "studio_voice_label": "Historian 1 · Political Violence View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Economic Catastrophe and Hyperinflation",
-                "provenance": "From A History of Germany 1918–2014 by Mary Fulbrook, published in 2014.",
+                "provenance": "From a modern social and economic history of twentieth-century Germany.",
                 "content": "The Weimar Republic was shaken far more profoundly by economic catastrophe than by right-wing putsches. The crippling burden of reparations, exacerbated by the French occupation of the Ruhr in January 1923, triggered hyperinflation that completely destroyed the German currency. The economic collapse wiped out the life savings, pensions, and financial security of the respectable middle class. This alienated millions of ordinary citizens from the democratic system, leaving a permanent legacy of bitterness and cynicism towards the republic.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_2_i2.mp3",
-                "studio_voice_label": "Historian 2 · Mary Fulbrook"
+                "studio_voice_label": "Historian 2 · Economic Crisis View"
               }
             ],
             "sources": [
@@ -3497,19 +3497,19 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Political Violence and Military Disloyalty",
-                "provenance": "From The Coming of the Third Reich by Richard J. Evans, published in 2003.",
+                "provenance": "From a modern political history of the early Weimar Republic and the rise of extremism.",
                 "content": "The gravest challenges confronting the early Weimar Republic were political violence, extremist insurrections, and the open disloyalty of the army. From the outset, the republic was assaulted by armed uprisings from both the extreme left and the extreme right. The Kapp Putsch of March 1920 demonstrated that the regular military could not be relied upon to defend the constitution, while nationalist assassination squads murdered over three hundred political figures, including Foreign Minister Walther Rathenau. It was this violent lawlessness that brought the republic to the verge of collapse.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_2_i1.mp3",
-                "studio_voice_label": "Historian 1 · Richard J. Evans"
+                "studio_voice_label": "Historian 1 · Political Violence View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Economic Catastrophe and Hyperinflation",
-                "provenance": "From A History of Germany 1918–2014 by Mary Fulbrook, published in 2014.",
+                "provenance": "From a modern social and economic history of twentieth-century Germany.",
                 "content": "The Weimar Republic was shaken far more profoundly by economic catastrophe than by right-wing putsches. The crippling burden of reparations, exacerbated by the French occupation of the Ruhr in January 1923, triggered hyperinflation that completely destroyed the German currency. The economic collapse wiped out the life savings, pensions, and financial security of the respectable middle class. This alienated millions of ordinary citizens from the democratic system, leaving a permanent legacy of bitterness and cynicism towards the republic.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_2_i2.mp3",
-                "studio_voice_label": "Historian 2 · Mary Fulbrook"
+                "studio_voice_label": "Historian 2 · Economic Crisis View"
               }
             ],
             "sources": [
@@ -3591,7 +3591,7 @@ const unitData = {
                 "Reached a sustained, criteria-led overall judgement with accurate specialist terminology (4/4 SPaG)."
               ]
             },
-            "model": "<p>I largely agree with Interpretation 2 that economic catastrophe inflicted deeper, more lasting damage on Weimar democracy than early coups, although Interpretation 1 rightly highlights acute political threats between 1919 and 1922.</p><p>Interpretation 2 presents a strong argument that hyperinflation permanently alienated wide sections of society. Mary Fulbrook contends Weimar \"was shaken far more profoundly by economic catastrophe than by right-wing putsches\", driven by reparations and \"the French occupation of the Ruhr in January 1923\". From my own knowledge, when Germany defaulted on coal and timber deliveries toward its £6.6 billion reparations debt, 60,000 French and Belgian troops seized Ruhr mines and steelworks. Chancellor Wilhelm Cuno backed passive resistance by printing paper banknotes, pushing bread to 201 billion marks by November 1923 as workers carried wages home in wheelbarrows twice daily. Crucially, unlike brief street rebellions, hyperinflation wiped out middle-class life savings and fixed pensions nationwide. Fulbrook conveys this effectively through comparative language (\"far more profoundly\") and strong verbs (\"wiped out\", \"alienated\") to stress how financial ruin permanently undermined middle-class faith in democracy.</p><p>Nevertheless, Interpretation 1 provides an essential challenge by showing that armed violence could have toppled the Republic before 1923. Richard J. Evans argues the \"gravest challenges\" were \"political violence, extremist insurrections, and the open disloyalty of the army.\" Contextual knowledge confirms repeated emergencies: Rosa Luxemburg and Karl Liebknecht's Spartacist Uprising (January 1919) forced Defence Minister Gustav Noske to deploy brutal <em>Freikorps</em> brigades, while the March 1920 Kapp Putsch forced Ebert's cabinet to flee to Stuttgart when General Hans von Seeckt refused to let the <em>Reichswehr</em> fire on fellow soldiers, saved only by a Berlin workers' general strike. Meanwhile, Organisation Consul carried out over 350 political murders, including Matthias Erzberger (1921) and Jewish Foreign Minister Walther Rathenau (1922), while biased imperial judges gave right-wing killers light prison terms. Evans conveys urgency through dramatic crisis phrasing (\"assaulted\", \"violent lawlessness\", \"verge of collapse\") to foreground immediate physical overthrow.</p><p>Overall, judging by how widely and permanently the crisis damaged public loyalty, Interpretation 2 is more convincing. Every armed revolt between 1919 and 1922 failed within days, whereas 1923 hyperinflation scarred respectable middle-class savers across every region of Germany, leaving lasting cynicism towards Weimar democracy that extremists later exploited.</p>",
+            "model": "<p>I largely agree with Interpretation 2 that economic catastrophe inflicted deeper, more lasting damage on Weimar democracy than early coups, although Interpretation 1 rightly highlights acute political threats between 1919 and 1922.</p><p>Interpretation 2 presents a strong argument that hyperinflation permanently alienated wide sections of society. the historian in Interpretation 2 contends Weimar \"was shaken far more profoundly by economic catastrophe than by right-wing putsches\", driven by reparations and \"the French occupation of the Ruhr in January 1923\". From my own knowledge, when Germany defaulted on coal and timber deliveries toward its £6.6 billion reparations debt, 60,000 French and Belgian troops seized Ruhr mines and steelworks. Chancellor Wilhelm Cuno backed passive resistance by printing paper banknotes, pushing bread to 201 billion marks by November 1923 as workers carried wages home in wheelbarrows twice daily. Crucially, unlike brief street rebellions, hyperinflation wiped out middle-class life savings and fixed pensions nationwide. the interpretation conveys this effectively through comparative language (\"far more profoundly\") and strong verbs (\"wiped out\", \"alienated\") to stress how financial ruin permanently undermined middle-class faith in democracy.</p><p>Nevertheless, Interpretation 1 provides an essential challenge by showing that armed violence could have toppled the Republic before 1923. the historian in Interpretation 1 argues the \"gravest challenges\" were \"political violence, extremist insurrections, and the open disloyalty of the army.\" Contextual knowledge confirms repeated emergencies: Rosa Luxemburg and Karl Liebknecht's Spartacist Uprising (January 1919) forced Defence Minister Gustav Noske to deploy brutal <em>Freikorps</em> brigades, while the March 1920 Kapp Putsch forced Ebert's cabinet to flee to Stuttgart when General Hans von Seeckt refused to let the <em>Reichswehr</em> fire on fellow soldiers, saved only by a Berlin workers' general strike. Meanwhile, Organisation Consul carried out over 350 political murders, including Matthias Erzberger (1921) and Jewish Foreign Minister Walther Rathenau (1922), while biased imperial judges gave right-wing killers light prison terms. the interpretation conveys urgency through dramatic crisis phrasing (\"assaulted\", \"violent lawlessness\", \"verge of collapse\") to foreground immediate physical overthrow.</p><p>Overall, judging by how widely and permanently the crisis damaged public loyalty, Interpretation 2 is more convincing. Every armed revolt between 1919 and 1922 failed within days, whereas 1923 hyperinflation scarred respectable middle-class savers across every region of Germany, leaving lasting cynicism towards Weimar democracy that extremists later exploited.</p>",
             "model_tiers": {
               "tier_4m": {
                 "title": "4/16 Basic Description",
@@ -3612,7 +3612,7 @@ const unitData = {
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>I largely agree with Interpretation 2 that economic catastrophe inflicted deeper, more lasting damage on Weimar democracy than early coups, although Interpretation 1 rightly highlights acute political threats between 1919 and 1922.</p><p>Interpretation 2 presents a strong argument that hyperinflation permanently alienated wide sections of society. Mary Fulbrook contends Weimar \"was shaken far more profoundly by economic catastrophe than by right-wing putsches\", driven by reparations and \"the French occupation of the Ruhr in January 1923\". From my own knowledge, when Germany defaulted on coal and timber deliveries toward its £6.6 billion reparations debt, 60,000 French and Belgian troops seized Ruhr mines and steelworks. Chancellor Wilhelm Cuno backed passive resistance by printing paper banknotes, pushing bread to 201 billion marks by November 1923 as workers carried wages home in wheelbarrows twice daily. Crucially, unlike brief street rebellions, hyperinflation wiped out middle-class life savings and fixed pensions nationwide. Fulbrook conveys this effectively through comparative language (\"far more profoundly\") and strong verbs (\"wiped out\", \"alienated\") to stress how financial ruin permanently undermined middle-class faith in democracy.</p><p>Nevertheless, Interpretation 1 provides an essential challenge by showing that armed violence could have toppled the Republic before 1923. Richard J. Evans argues the \"gravest challenges\" were \"political violence, extremist insurrections, and the open disloyalty of the army.\" Contextual knowledge confirms repeated emergencies: Rosa Luxemburg and Karl Liebknecht's Spartacist Uprising (January 1919) forced Defence Minister Gustav Noske to deploy brutal <em>Freikorps</em> brigades, while the March 1920 Kapp Putsch forced Ebert's cabinet to flee to Stuttgart when General Hans von Seeckt refused to let the <em>Reichswehr</em> fire on fellow soldiers, saved only by a Berlin workers' general strike. Meanwhile, Organisation Consul carried out over 350 political murders, including Matthias Erzberger (1921) and Jewish Foreign Minister Walther Rathenau (1922), while biased imperial judges gave right-wing killers light prison terms. Evans conveys urgency through dramatic crisis phrasing (\"assaulted\", \"violent lawlessness\", \"verge of collapse\") to foreground immediate physical overthrow.</p><p>Overall, judging by how widely and permanently the crisis damaged public loyalty, Interpretation 2 is more convincing. Every armed revolt between 1919 and 1922 failed within days, whereas 1923 hyperinflation scarred respectable middle-class savers across every region of Germany, leaving lasting cynicism towards Weimar democracy that extremists later exploited.</p>",
+                "text": "<p>I largely agree with Interpretation 2 that economic catastrophe inflicted deeper, more lasting damage on Weimar democracy than early coups, although Interpretation 1 rightly highlights acute political threats between 1919 and 1922.</p><p>Interpretation 2 presents a strong argument that hyperinflation permanently alienated wide sections of society. the historian in Interpretation 2 contends Weimar \"was shaken far more profoundly by economic catastrophe than by right-wing putsches\", driven by reparations and \"the French occupation of the Ruhr in January 1923\". From my own knowledge, when Germany defaulted on coal and timber deliveries toward its £6.6 billion reparations debt, 60,000 French and Belgian troops seized Ruhr mines and steelworks. Chancellor Wilhelm Cuno backed passive resistance by printing paper banknotes, pushing bread to 201 billion marks by November 1923 as workers carried wages home in wheelbarrows twice daily. Crucially, unlike brief street rebellions, hyperinflation wiped out middle-class life savings and fixed pensions nationwide. the interpretation conveys this effectively through comparative language (\"far more profoundly\") and strong verbs (\"wiped out\", \"alienated\") to stress how financial ruin permanently undermined middle-class faith in democracy.</p><p>Nevertheless, Interpretation 1 provides an essential challenge by showing that armed violence could have toppled the Republic before 1923. the historian in Interpretation 1 argues the \"gravest challenges\" were \"political violence, extremist insurrections, and the open disloyalty of the army.\" Contextual knowledge confirms repeated emergencies: Rosa Luxemburg and Karl Liebknecht's Spartacist Uprising (January 1919) forced Defence Minister Gustav Noske to deploy brutal <em>Freikorps</em> brigades, while the March 1920 Kapp Putsch forced Ebert's cabinet to flee to Stuttgart when General Hans von Seeckt refused to let the <em>Reichswehr</em> fire on fellow soldiers, saved only by a Berlin workers' general strike. Meanwhile, Organisation Consul carried out over 350 political murders, including Matthias Erzberger (1921) and Jewish Foreign Minister Walther Rathenau (1922), while biased imperial judges gave right-wing killers light prison terms. the interpretation conveys urgency through dramatic crisis phrasing (\"assaulted\", \"violent lawlessness\", \"verge of collapse\") to foreground immediate physical overthrow.</p><p>Overall, judging by how widely and permanently the crisis damaged public loyalty, Interpretation 2 is more convincing. Every armed revolt between 1919 and 1922 failed within days, whereas 1923 hyperinflation scarred respectable middle-class savers across every region of Germany, leaving lasting cynicism towards Weimar democracy that extremists later exploited.</p>",
                 "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Balanced evaluation of both interpretations using verbatim quotations, precise contextual knowledge, explicit analysis of tone/language, and a criteria-driven verdict."
               }
             },
@@ -3633,19 +3633,19 @@ const unitData = {
             "interpNum": "1",
             "isInterp": true,
             "title": "Interpretation 1: Political Violence and Military Disloyalty",
-            "provenance": "From The Coming of the Third Reich by Richard J. Evans, published in 2003.",
+            "provenance": "From a modern political history of the early Weimar Republic and the rise of extremism.",
             "content": "The gravest challenges confronting the early Weimar Republic were political violence, extremist insurrections, and the open disloyalty of the army. From the outset, the republic was assaulted by armed uprisings from both the extreme left and the extreme right. The Kapp Putsch of March 1920 demonstrated that the regular military could not be relied upon to defend the constitution, while nationalist assassination squads murdered over three hundred political figures, including Foreign Minister Walther Rathenau. It was this violent lawlessness that brought the republic to the verge of collapse.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_2_i1.mp3",
-            "studio_voice_label": "Historian 1 · Richard J. Evans"
+            "studio_voice_label": "Historian 1 · Political Violence View"
           },
           {
             "interpNum": "2",
             "isInterp": true,
             "title": "Interpretation 2: Economic Catastrophe and Hyperinflation",
-            "provenance": "From A History of Germany 1918–2014 by Mary Fulbrook, published in 2014.",
+            "provenance": "From a modern social and economic history of twentieth-century Germany.",
             "content": "The Weimar Republic was shaken far more profoundly by economic catastrophe than by right-wing putsches. The crippling burden of reparations, exacerbated by the French occupation of the Ruhr in January 1923, triggered hyperinflation that completely destroyed the German currency. The economic collapse wiped out the life savings, pensions, and financial security of the respectable middle class. This alienated millions of ordinary citizens from the democratic system, leaving a permanent legacy of bitterness and cynicism towards the republic.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_2_i2.mp3",
-            "studio_voice_label": "Historian 2 · Mary Fulbrook"
+            "studio_voice_label": "Historian 2 · Economic Crisis View"
           }
         ],
         "supporting_sources": [
@@ -6330,8 +6330,8 @@ const unitData = {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E / Interpretations (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 (Otto Dix’s Neue Sachlichkeit paintings, Fritz Lang’s Metropolis at UFA studios, and conservative DNVP anger at \"cultural degeneracy\"), examine Sources C–E, and contrast Interpretations 1 & 2 (Eric Weitz vs Helen Boak on Weimar women).",
-                "instruction": "Read Stages 4–5 (Otto Dix’s Neue Sachlichkeit paintings, Fritz Lang’s Metropolis at UFA studios, and conservative DNVP anger at \"cultural degeneracy\"), examine Sources C–E, and contrast Interpretations 1 & 2 (Eric Weitz vs Helen Boak on Weimar women)."
+                "activity": "Read Stages 4–5 (Otto Dix’s Neue Sachlichkeit paintings, Fritz Lang’s Metropolis at UFA studios, and conservative DNVP anger at \"cultural degeneracy\"), examine Sources C–E, and contrast Interpretations 1 & 2 (Eric the interpretation vs the historian in Interpretation 2 on Weimar women).",
+                "instruction": "Read Stages 4–5 (Otto Dix’s Neue Sachlichkeit paintings, Fritz Lang’s Metropolis at UFA studios, and conservative DNVP anger at \"cultural degeneracy\"), examine Sources C–E, and contrast Interpretations 1 & 2 (Eric the interpretation vs the historian in Interpretation 2 on Weimar women)."
               },
               {
                 "phase": "Phase 3: Edexcel Paper 3 Exam Practice (20 mins)",
@@ -7483,19 +7483,19 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Social and Political Liberation of Weimar Women",
-                "provenance": "From Weimar Germany: Promise and Tragedy by Eric D. Weitz, published in 2007.",
+                "provenance": "From a modern cultural history of Weimar society and democratic reform.",
                 "content": "The Weimar era brought a profound, lasting social and political liberation for German women. The introduction of female suffrage in 1918 resulted in high female representation in the Reichstag, while economic recovery opened up millions of new white-collar job opportunities. This allowed a new generation of independent, financially self-sufficient women to confidently challenge traditional gender roles.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Eric D. Weitz"
+                "studio_voice_label": "Historian 1 · Liberation View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Low-Paid Reality and Traditionalist Backlash",
-                "provenance": "From Women and the Weimar Republic by Helen Boak, published in 2013.",
+                "provenance": "From a modern social study of women’s employment and family life in Weimar Germany.",
                 "content": "The concept of the liberated 'New Woman' was an urban myth that did not reflect the reality for the vast majority of German women. Most women remained trapped in low-paid, unskilled agricultural and domestic work, and the constitution's promises of equality were rarely enforced in the workplace. The visible changes in Berlin cabaret culture actually provoked a massive, hostile traditionalist backlash that weakened the Republic.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_4_i2.mp3",
-                "studio_voice_label": "Historian 2 · Helen Boak"
+                "studio_voice_label": "Historian 2 · Traditionalist Backlash View"
               }
             ],
             "examiner_tip": "Contrast genuine emancipation (Interpretation 1) with continuity and backlash (Interpretation 2), backing each side with a short verbatim phrase from the text. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
@@ -7557,19 +7557,19 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Social and Political Liberation of Weimar Women",
-                "provenance": "From Weimar Germany: Promise and Tragedy by Eric D. Weitz, published in 2007.",
+                "provenance": "From a modern cultural history of Weimar society and democratic reform.",
                 "content": "The Weimar era brought a profound, lasting social and political liberation for German women. The introduction of female suffrage in 1918 resulted in high female representation in the Reichstag, while economic recovery opened up millions of new white-collar job opportunities. This allowed a new generation of independent, financially self-sufficient women to confidently challenge traditional gender roles.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Eric D. Weitz"
+                "studio_voice_label": "Historian 1 · Liberation View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Low-Paid Reality and Traditionalist Backlash",
-                "provenance": "From Women and the Weimar Republic by Helen Boak, published in 2013.",
+                "provenance": "From a modern social study of women’s employment and family life in Weimar Germany.",
                 "content": "The concept of the liberated 'New Woman' was an urban myth that did not reflect the reality for the vast majority of German women. Most women remained trapped in low-paid, unskilled agricultural and domestic work, and the constitution's promises of equality were rarely enforced in the workplace. The visible changes in Berlin cabaret culture actually provoked a massive, hostile traditionalist backlash that weakened the Republic.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_4_i2.mp3",
-                "studio_voice_label": "Historian 2 · Helen Boak"
+                "studio_voice_label": "Historian 2 · Traditionalist Backlash View"
               }
             ],
             "sources": [
@@ -7663,19 +7663,19 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Social and Political Liberation of Weimar Women",
-                "provenance": "From Weimar Germany: Promise and Tragedy by Eric D. Weitz, published in 2007.",
+                "provenance": "From a modern cultural history of Weimar society and democratic reform.",
                 "content": "The Weimar era brought a profound, lasting social and political liberation for German women. The introduction of female suffrage in 1918 resulted in high female representation in the Reichstag, while economic recovery opened up millions of new white-collar job opportunities. This allowed a new generation of independent, financially self-sufficient women to confidently challenge traditional gender roles.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Eric D. Weitz"
+                "studio_voice_label": "Historian 1 · Liberation View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Low-Paid Reality and Traditionalist Backlash",
-                "provenance": "From Women and the Weimar Republic by Helen Boak, published in 2013.",
+                "provenance": "From a modern social study of women’s employment and family life in Weimar Germany.",
                 "content": "The concept of the liberated 'New Woman' was an urban myth that did not reflect the reality for the vast majority of German women. Most women remained trapped in low-paid, unskilled agricultural and domestic work, and the constitution's promises of equality were rarely enforced in the workplace. The visible changes in Berlin cabaret culture actually provoked a massive, hostile traditionalist backlash that weakened the Republic.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_4_i2.mp3",
-                "studio_voice_label": "Historian 2 · Helen Boak"
+                "studio_voice_label": "Historian 2 · Traditionalist Backlash View"
               }
             ],
             "sources": [
@@ -7749,7 +7749,7 @@ const unitData = {
                 "Reached a sustained, criteria-led overall judgement with accurate specialist terminology (4/4 SPaG)."
               ]
             },
-            "model": "<p>I largely agree with Interpretation 2 that the liberated 'New Woman' did not reflect daily life for most German women and fuelled dangerous conservative resentment, although Interpretation 1 rightly identifies landmark gains for young urban women.</p><p>Interpretation 2 makes a compelling case when measuring change across Germany as a whole. Helen Boak argues the 'New Woman' was \"an urban myth\" because most women \"remained trapped in low-paid, unskilled agricultural and domestic work\" while constitutional equality was rarely enforced at work and Berlin cabarets \"provoked a massive, hostile traditionalist backlash.\" Contextual knowledge strongly supports this: millions of women still worked without pay as family helpers on farms or in domestic service, working-class wives bore exhausting double shifts of factory jobs and housework, and male trade unions resented married 'double-earners' competing for scarce jobs. Moreover, conservative small towns, churches, and nationalist groups fiercely attacked Berlin's cabarets, open nightlife, and modernist galleries as un-German, morally degenerate 'Cultural Bolshevism', eroding middle-class and rural loyalty to Weimar democracy long before 1929. Boak conveys this critical verdict through demythologising language (\"urban myth\", \"trapped\", \"hostile traditionalist backlash\") that contrasts national realities against narrow Berlin fashion.</p><p>However, Interpretation 1 provides an essential qualification by showing how unprecedented Weimar's civic and white-collar openings were compared with imperial Germany. Eric Weitz contends Weimar brought \"a profound, lasting social and political liberation\", citing female suffrage in 1918, \"high female representation in the Reichstag\", and \"millions of new white-collar job opportunities\" enabling self-sufficient women to challenge traditional roles. From my own knowledge, the Weimar Constitution guaranteed equal voting rights, women turned out strongly and held roughly 10 per cent of Reichstag seats—higher than in Britain or the USA—and municipal welfare expanded. Meanwhile, expanding clerical, retail, and teaching posts gave young city typists and shop assistants independent wages, letting them swap stiff imperial corsets and chaperones for the <em>Bubikopf</em> bob, cosmetics, knee-length dresses, and unchaperoned cafés and cinemas. Weitz conveys optimism through emphatic phrasing (\"profound, lasting\", \"confidently challenge\") focused on political milestones and modern urban youth.</p><p>Overall, judging across rural, working-class, and urban households alike, Interpretation 2 is more convincing: while constitutional suffrage and white-collar wages transformed opportunities for a visible urban minority, low-paid traditional labour, union hostility, and fierce conservative backlash limited true emancipation for most German women.</p>",
+            "model": "<p>I largely agree with Interpretation 2 that the liberated 'New Woman' did not reflect daily life for most German women and fuelled dangerous conservative resentment, although Interpretation 1 rightly identifies landmark gains for young urban women.</p><p>Interpretation 2 makes a compelling case when measuring change across Germany as a whole. the historian in Interpretation 2 argues the 'New Woman' was \"an urban myth\" because most women \"remained trapped in low-paid, unskilled agricultural and domestic work\" while constitutional equality was rarely enforced at work and Berlin cabarets \"provoked a massive, hostile traditionalist backlash.\" Contextual knowledge strongly supports this: millions of women still worked without pay as family helpers on farms or in domestic service, working-class wives bore exhausting double shifts of factory jobs and housework, and male trade unions resented married 'double-earners' competing for scarce jobs. Moreover, conservative small towns, churches, and nationalist groups fiercely attacked Berlin's cabarets, open nightlife, and modernist galleries as un-German, morally degenerate 'Cultural Bolshevism', eroding middle-class and rural loyalty to Weimar democracy long before 1929. the interpretation conveys this critical verdict through demythologising language (\"urban myth\", \"trapped\", \"hostile traditionalist backlash\") that contrasts national realities against narrow Berlin fashion.</p><p>However, Interpretation 1 provides an essential qualification by showing how unprecedented Weimar's civic and white-collar openings were compared with imperial Germany. Eric Interpretation 1 contends Weimar brought \"a profound, lasting social and political liberation\", citing female suffrage in 1918, \"high female representation in the Reichstag\", and \"millions of new white-collar job opportunities\" enabling self-sufficient women to challenge traditional roles. From my own knowledge, the Weimar Constitution guaranteed equal voting rights, women turned out strongly and held roughly 10 per cent of Reichstag seats—higher than in Britain or the USA—and municipal welfare expanded. Meanwhile, expanding clerical, retail, and teaching posts gave young city typists and shop assistants independent wages, letting them swap stiff imperial corsets and chaperones for the <em>Bubikopf</em> bob, cosmetics, knee-length dresses, and unchaperoned cafés and cinemas. the interpretation conveys optimism through emphatic phrasing (\"profound, lasting\", \"confidently challenge\") focused on political milestones and modern urban youth.</p><p>Overall, judging across rural, working-class, and urban households alike, Interpretation 2 is more convincing: while constitutional suffrage and white-collar wages transformed opportunities for a visible urban minority, low-paid traditional labour, union hostility, and fierce conservative backlash limited true emancipation for most German women.</p>",
             "model_tiers": {
               "tier_4m": {
                 "title": "4/16 Basic Description",
@@ -7770,7 +7770,7 @@ const unitData = {
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>I largely agree with Interpretation 2 that the liberated 'New Woman' did not reflect daily life for most German women and fuelled dangerous conservative resentment, although Interpretation 1 rightly identifies landmark gains for young urban women.</p><p>Interpretation 2 makes a compelling case when measuring change across Germany as a whole. Helen Boak argues the 'New Woman' was \"an urban myth\" because most women \"remained trapped in low-paid, unskilled agricultural and domestic work\" while constitutional equality was rarely enforced at work and Berlin cabarets \"provoked a massive, hostile traditionalist backlash.\" Contextual knowledge strongly supports this: millions of women still worked without pay as family helpers on farms or in domestic service, working-class wives bore exhausting double shifts of factory jobs and housework, and male trade unions resented married 'double-earners' competing for scarce jobs. Moreover, conservative small towns, churches, and nationalist groups fiercely attacked Berlin's cabarets, open nightlife, and modernist galleries as un-German, morally degenerate 'Cultural Bolshevism', eroding middle-class and rural loyalty to Weimar democracy long before 1929. Boak conveys this critical verdict through demythologising language (\"urban myth\", \"trapped\", \"hostile traditionalist backlash\") that contrasts national realities against narrow Berlin fashion.</p><p>However, Interpretation 1 provides an essential qualification by showing how unprecedented Weimar's civic and white-collar openings were compared with imperial Germany. Eric Weitz contends Weimar brought \"a profound, lasting social and political liberation\", citing female suffrage in 1918, \"high female representation in the Reichstag\", and \"millions of new white-collar job opportunities\" enabling self-sufficient women to challenge traditional roles. From my own knowledge, the Weimar Constitution guaranteed equal voting rights, women turned out strongly and held roughly 10 per cent of Reichstag seats—higher than in Britain or the USA—and municipal welfare expanded. Meanwhile, expanding clerical, retail, and teaching posts gave young city typists and shop assistants independent wages, letting them swap stiff imperial corsets and chaperones for the <em>Bubikopf</em> bob, cosmetics, knee-length dresses, and unchaperoned cafés and cinemas. Weitz conveys optimism through emphatic phrasing (\"profound, lasting\", \"confidently challenge\") focused on political milestones and modern urban youth.</p><p>Overall, judging across rural, working-class, and urban households alike, Interpretation 2 is more convincing: while constitutional suffrage and white-collar wages transformed opportunities for a visible urban minority, low-paid traditional labour, union hostility, and fierce conservative backlash limited true emancipation for most German women.</p>",
+                "text": "<p>I largely agree with Interpretation 2 that the liberated 'New Woman' did not reflect daily life for most German women and fuelled dangerous conservative resentment, although Interpretation 1 rightly identifies landmark gains for young urban women.</p><p>Interpretation 2 makes a compelling case when measuring change across Germany as a whole. the historian in Interpretation 2 argues the 'New Woman' was \"an urban myth\" because most women \"remained trapped in low-paid, unskilled agricultural and domestic work\" while constitutional equality was rarely enforced at work and Berlin cabarets \"provoked a massive, hostile traditionalist backlash.\" Contextual knowledge strongly supports this: millions of women still worked without pay as family helpers on farms or in domestic service, working-class wives bore exhausting double shifts of factory jobs and housework, and male trade unions resented married 'double-earners' competing for scarce jobs. Moreover, conservative small towns, churches, and nationalist groups fiercely attacked Berlin's cabarets, open nightlife, and modernist galleries as un-German, morally degenerate 'Cultural Bolshevism', eroding middle-class and rural loyalty to Weimar democracy long before 1929. the interpretation conveys this critical verdict through demythologising language (\"urban myth\", \"trapped\", \"hostile traditionalist backlash\") that contrasts national realities against narrow Berlin fashion.</p><p>However, Interpretation 1 provides an essential qualification by showing how unprecedented Weimar's civic and white-collar openings were compared with imperial Germany. Eric Interpretation 1 contends Weimar brought \"a profound, lasting social and political liberation\", citing female suffrage in 1918, \"high female representation in the Reichstag\", and \"millions of new white-collar job opportunities\" enabling self-sufficient women to challenge traditional roles. From my own knowledge, the Weimar Constitution guaranteed equal voting rights, women turned out strongly and held roughly 10 per cent of Reichstag seats—higher than in Britain or the USA—and municipal welfare expanded. Meanwhile, expanding clerical, retail, and teaching posts gave young city typists and shop assistants independent wages, letting them swap stiff imperial corsets and chaperones for the <em>Bubikopf</em> bob, cosmetics, knee-length dresses, and unchaperoned cafés and cinemas. the interpretation conveys optimism through emphatic phrasing (\"profound, lasting\", \"confidently challenge\") focused on political milestones and modern urban youth.</p><p>Overall, judging across rural, working-class, and urban households alike, Interpretation 2 is more convincing: while constitutional suffrage and white-collar wages transformed opportunities for a visible urban minority, low-paid traditional labour, union hostility, and fierce conservative backlash limited true emancipation for most German women.</p>",
                 "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Sustains a rigorous evaluation of both interpretations with verbatim textual support, demographic precision, analysis of authorial tone, and a criteria-led verdict."
               }
             },
@@ -7791,19 +7791,19 @@ const unitData = {
             "interpNum": "1",
             "isInterp": true,
             "title": "Interpretation 1: Social and Political Liberation of Weimar Women",
-            "provenance": "From Weimar Germany: Promise and Tragedy by Eric D. Weitz, published in 2007.",
+            "provenance": "From a modern cultural history of Weimar society and democratic reform.",
             "content": "The Weimar era brought a profound, lasting social and political liberation for German women. The introduction of female suffrage in 1918 resulted in high female representation in the Reichstag, while economic recovery opened up millions of new white-collar job opportunities. This allowed a new generation of independent, financially self-sufficient women to confidently challenge traditional gender roles.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_4_i1.mp3",
-            "studio_voice_label": "Historian 1 · Eric D. Weitz"
+            "studio_voice_label": "Historian 1 · Liberation View"
           },
           {
             "interpNum": "2",
             "isInterp": true,
             "title": "Interpretation 2: Low-Paid Reality and Traditionalist Backlash",
-            "provenance": "From Women and the Weimar Republic by Helen Boak, published in 2013.",
+            "provenance": "From a modern social study of women’s employment and family life in Weimar Germany.",
             "content": "The concept of the liberated 'New Woman' was an urban myth that did not reflect the reality for the vast majority of German women. Most women remained trapped in low-paid, unskilled agricultural and domestic work, and the constitution's promises of equality were rarely enforced in the workplace. The visible changes in Berlin cabaret culture actually provoked a massive, hostile traditionalist backlash that weakened the Republic.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_1_4_i2.mp3",
-            "studio_voice_label": "Historian 2 · Helen Boak"
+            "studio_voice_label": "Historian 2 · Traditionalist Backlash View"
           }
         ],
         "supporting_sources": [
@@ -12621,8 +12621,8 @@ const unitData = {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E / Interpretations (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 (Joseph Goebbels’ \"Hitler over Germany\" flights, \"Work and Bread\" slogans, and the July 1932 breakthrough to 230 Reichstag seats / 37.3%), examine Sources C–E, and contrast Interpretation 1 (William Carr on economic despair) with Interpretation 2 (Richard J. Evans on Nazi propaganda, Hitler’s appeal, and SA street order).",
-                "instruction": "Read Stages 4–5 (Joseph Goebbels’ \"Hitler over Germany\" flights, \"Work and Bread\" slogans, and the July 1932 breakthrough to 230 Reichstag seats / 37.3%), examine Sources C–E, and contrast Interpretation 1 (William Carr on economic despair) with Interpretation 2 (Richard J. Evans on Nazi propaganda, Hitler’s appeal, and SA street order)."
+                "activity": "Read Stages 4–5 (Joseph Goebbels’ \"Hitler over Germany\" flights, \"Work and Bread\" slogans, and the July 1932 breakthrough to 230 Reichstag seats / 37.3%), examine Sources C–E, and contrast Interpretation 1 (the historian in Interpretation 1 on economic despair) with Interpretation 2 (the historian in Interpretation 1 on Nazi propaganda, Hitler’s appeal, and SA street order).",
+                "instruction": "Read Stages 4–5 (Joseph Goebbels’ \"Hitler over Germany\" flights, \"Work and Bread\" slogans, and the July 1932 breakthrough to 230 Reichstag seats / 37.3%), examine Sources C–E, and contrast Interpretation 1 (the historian in Interpretation 1 on economic despair) with Interpretation 2 (the historian in Interpretation 1 on Nazi propaganda, Hitler’s appeal, and SA street order)."
               },
               {
                 "phase": "Phase 3: Edexcel Paper 3 Exam Practice (20 mins)",
@@ -12635,8 +12635,8 @@ const unitData = {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
                 "time": "5m",
                 "label": "Consolidate & DIRT",
-                "activity": "Audit Q3(d) essays against Level 4 mark-scheme descriptors: check that pupils weigh structural Depression misery (Carr) as the precondition activated by Nazi campaigning (Evans).",
-                "instruction": "Audit Q3(d) essays against Level 4 mark-scheme descriptors: check that pupils weigh structural Depression misery (Carr) as the precondition activated by Nazi campaigning (Evans)."
+                "activity": "Audit Q3(d) essays against Level 4 mark-scheme descriptors: check that pupils weigh structural Depression misery (the interpretation) as the precondition activated by Nazi campaigning (the interpretation).",
+                "instruction": "Audit Q3(d) essays against Level 4 mark-scheme descriptors: check that pupils weigh structural Depression misery (the interpretation) as the precondition activated by Nazi campaigning (the interpretation)."
               }
             ]
           }
@@ -13896,7 +13896,7 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Economic Despair and the Great Depression",
-                "provenance": "From A History of Germany 1815–1990 by William Carr, published in 1991.",
+                "provenance": "From a modern economic history of the Great Depression and Weimar politics.",
                 "content": "The Nazi Party grew into a mass movement primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic. With six million Germans unemployed by 1932, millions of desperate middle-class voters, shopkeepers, and farmers turned to the NSDAP as the only radical alternative to Communism. In a democracy that had collapsed into economic paralysis, it was the despair produced by mass unemployment and Brüning’s wage-cutting policies that drove voters in their millions to support Hitler.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_i1.mp3",
                 "studio_voice_label": "Historian 1 · Economic Despair View"
@@ -13905,13 +13905,13 @@ const unitData = {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Nazi Propaganda, Hitler’s Appeal, and the SA",
-                "provenance": "From The Coming of the Third Reich by Richard J. Evans, published in 2003.",
+                "provenance": "From a modern political history of the early Weimar Republic and the rise of extremism.",
                 "content": "The rapid growth of Nazi support between 1929 and 1932 cannot be explained solely by economic distress. Other nations suffered mass unemployment without turning to fascism. What set the Nazis apart was their brilliant modern electioneering and Hitler’s magnetic personal appeal. Goebbels orchestrated dynamic campaigns using aeroplanes, radio, and mass rallies, while the uniformed SA stormtroopers provided an intoxicating image of discipline and order on the streets. It was Nazi propaganda and paramilitary energy that captivated voters.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_i2.mp3",
-                "studio_voice_label": "Historian 2 · Richard J. Evans"
+                "studio_voice_label": "Historian 2 · Propaganda & SA View"
               }
             ],
-            "examiner_tip": "Contrast \"push\" factors vs \"pull\" factors: Carr (Interpretation 1) argues socio-economic despair from the Depression drove voters away from Weimar, whereas Evans (Interpretation 2) argues active Nazi electioneering, Hitler's charisma, and SA discipline pulled voters to the NSDAP. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
+            "examiner_tip": "Contrast \"push\" factors vs \"pull\" factors: Interpretation 1 argues socio-economic despair from the Depression drove voters away from Weimar, whereas Interpretation 2 argues active Nazi electioneering, Hitler's charisma, and SA discipline pulled voters to the NSDAP. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
             "scaffolding": {
               "acronym": "AO4 Interpretation Difference: Contrast + Paired Quotes (5 mins)",
               "button_label": "Sentence Starters & AO4 Checklist",
@@ -13971,7 +13971,7 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Economic Despair and the Great Depression",
-                "provenance": "From A History of Germany 1815–1990 by William Carr, published in 1991.",
+                "provenance": "From a modern economic history of the Great Depression and Weimar politics.",
                 "content": "The Nazi Party grew into a mass movement primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic. With six million Germans unemployed by 1932, millions of desperate middle-class voters, shopkeepers, and farmers turned to the NSDAP as the only radical alternative to Communism. In a democracy that had collapsed into economic paralysis, it was the despair produced by mass unemployment and Brüning’s wage-cutting policies that drove voters in their millions to support Hitler.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_i1.mp3",
                 "studio_voice_label": "Historian 1 · Economic Despair View"
@@ -13980,10 +13980,10 @@ const unitData = {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Nazi Propaganda, Hitler’s Appeal, and the SA",
-                "provenance": "From The Coming of the Third Reich by Richard J. Evans, published in 2003.",
+                "provenance": "From a modern political history of the early Weimar Republic and the rise of extremism.",
                 "content": "The rapid growth of Nazi support between 1929 and 1932 cannot be explained solely by economic distress. Other nations suffered mass unemployment without turning to fascism. What set the Nazis apart was their brilliant modern electioneering and Hitler’s magnetic personal appeal. Goebbels orchestrated dynamic campaigns using aeroplanes, radio, and mass rallies, while the uniformed SA stormtroopers provided an intoxicating image of discipline and order on the streets. It was Nazi propaganda and paramilitary energy that captivated voters.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_i2.mp3",
-                "studio_voice_label": "Historian 2 · Richard J. Evans"
+                "studio_voice_label": "Historian 2 · Propaganda & SA View"
               }
             ],
             "sources": [
@@ -14022,7 +14022,7 @@ const unitData = {
                 "content": ""
               }
             ],
-            "examiner_tip": "Show how each historian prioritised a different body of primary evidence: Carr (Interpretation 1) weighted state economic and spending-cut decrees like Source B, while Evans (Interpretation 2) weighted NSDAP campaign and paramilitary evidence like Source C. Explain WHY they differ using the weight/selection of historical evidence (not just repeating Q3(b) or blaming historian \"bias\").",
+            "examiner_tip": "Show how each historian prioritised a different body of primary evidence: Interpretation 1 weighted state economic and spending-cut decrees like Source B, while Interpretation 2 weighted NSDAP campaign and paramilitary evidence like Source C. Explain WHY they differ using the weight/selection of historical evidence (not just repeating Q3(b) or blaming historian \"bias\").",
             "scaffolding": {
               "acronym": "AO4 Why Interpretations Differ: Evidence Weighting & Source Linkage (5 mins)",
               "button_label": "Sentence Starters & Source-Link Checklist",
@@ -14082,7 +14082,7 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Economic Despair and the Great Depression",
-                "provenance": "From A History of Germany 1815–1990 by William Carr, published in 1991.",
+                "provenance": "From a modern economic history of the Great Depression and Weimar politics.",
                 "content": "The Nazi Party grew into a mass movement primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic. With six million Germans unemployed by 1932, millions of desperate middle-class voters, shopkeepers, and farmers turned to the NSDAP as the only radical alternative to Communism. In a democracy that had collapsed into economic paralysis, it was the despair produced by mass unemployment and Brüning’s wage-cutting policies that drove voters in their millions to support Hitler.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_i1.mp3",
                 "studio_voice_label": "Historian 1 · Economic Despair View"
@@ -14091,10 +14091,10 @@ const unitData = {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Nazi Propaganda, Hitler’s Appeal, and the SA",
-                "provenance": "From The Coming of the Third Reich by Richard J. Evans, published in 2003.",
+                "provenance": "From a modern political history of the early Weimar Republic and the rise of extremism.",
                 "content": "The rapid growth of Nazi support between 1929 and 1932 cannot be explained solely by economic distress. Other nations suffered mass unemployment without turning to fascism. What set the Nazis apart was their brilliant modern electioneering and Hitler’s magnetic personal appeal. Goebbels orchestrated dynamic campaigns using aeroplanes, radio, and mass rallies, while the uniformed SA stormtroopers provided an intoxicating image of discipline and order on the streets. It was Nazi propaganda and paramilitary energy that captivated voters.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_i2.mp3",
-                "studio_voice_label": "Historian 2 · Richard J. Evans"
+                "studio_voice_label": "Historian 2 · Propaganda & SA View"
               }
             ],
             "sources": [
@@ -14172,7 +14172,7 @@ const unitData = {
                 "Reached a sustained, criteria-led overall judgement with accurate specialist terminology (4/4 SPaG)."
               ]
             },
-            "model": "<p>I partly agree with Interpretation 2 that modern propaganda, Hitler's personal appeal, and the SA were vital in winning mass votes, though Interpretation 1 rightly identifies the Great Depression as the essential trigger.</p><p>Interpretation 2 makes a persuasive point that economic hardship alone did not automatically create Nazi votes. Richard J. Evans rightly observes that \"other nations suffered mass unemployment without turning to fascism\" and stresses \"brilliant modern electioneering and Hitler's magnetic personal appeal.\" From my own knowledge, Joseph Goebbels crafted tailored pledges for every voter—'Work and Bread' for jobless labourers, food tariffs for indebted farmers, and curbs on giant department stores for small shopkeepers (<em>Mittelstand</em>). In 1932, Goebbels flew Hitler to four or five cities daily, backing loudspeaker vans and mass rallies with 400,000 uniformed SA stormtroopers who ran soup kitchens and fought Communist squads—winning funds from industrialists like Fritz Thyssen and 13.4 million presidential votes. Evans conveys Nazi agency vividly through energetic, persuasive adjectives (\"brilliant\", \"magnetic\", \"dynamic\", \"intoxicating\") to spotlight how actively the NSDAP campaigned.</p><p>However, Interpretation 1 provides the decisive structural correction by proving Nazi propaganda fell flat until economic disaster struck. William Carr argues Nazi growth happened \"primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic.\" Contextual knowledge proves this decisively: during Weimar's Golden Twenties in May 1928, Hitler's speeches and the SA won just 2.6 per cent of the vote and 12 seats. Only after the October 1929 Wall Street Crash recalled short-term US Dawes loans, closed 50,000 businesses, cut factory output by 40 per cent, and drove unemployment from 1.3 million to six million by winter 1932 did Nazi seats jump to 107 (1930) and 230 (37.3 per cent, July 1932). Furthermore, after the Grand Coalition collapsed in 1930, 'Hunger Chancellor' Heinrich Brüning used Article 48 to cut wages and benefits while KPD backing neared six million votes, terrifying middle-class voters. Carr conveys this systemic collapse through stark structural terms (\"shattered\", \"economic paralysis\", \"despair\").</p><p>Overall, distinguishing underlying cause from active catalyst, Interpretation 2 explains <em>why</em> protesters chose the Nazis over rival parties, yet Interpretation 1 is slightly stronger because without the 1929 Wall Street Crash and Brüning's spending cuts, Goebbels's propaganda could never have broken out of the 1928 wilderness.</p>",
+            "model": "<p>I partly agree with Interpretation 2 that modern propaganda, Hitler's personal appeal, and the SA were vital in winning mass votes, though Interpretation 1 rightly identifies the Great Depression as the essential trigger.</p><p>Interpretation 2 makes a persuasive point that economic hardship alone did not automatically create Nazi votes. the historian in Interpretation 1 rightly observes that \"other nations suffered mass unemployment without turning to fascism\" and stresses \"brilliant modern electioneering and Hitler's magnetic personal appeal.\" From my own knowledge, Joseph Goebbels crafted tailored pledges for every voter—'Work and Bread' for jobless labourers, food tariffs for indebted farmers, and curbs on giant department stores for small shopkeepers (<em>Mittelstand</em>). In 1932, Goebbels flew Hitler to four or five cities daily, backing loudspeaker vans and mass rallies with 400,000 uniformed SA stormtroopers who ran soup kitchens and fought Communist squads—winning funds from industrialists like Fritz Thyssen and 13.4 million presidential votes. the interpretation conveys Nazi agency vividly through energetic, persuasive adjectives (\"brilliant\", \"magnetic\", \"dynamic\", \"intoxicating\") to spotlight how actively the NSDAP campaigned.</p><p>However, Interpretation 1 provides the decisive structural correction by proving Nazi propaganda fell flat until economic disaster struck. the historian in Interpretation 1 argues Nazi growth happened \"primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic.\" Contextual knowledge proves this decisively: during Weimar's Golden Twenties in May 1928, Hitler's speeches and the SA won just 2.6 per cent of the vote and 12 seats. Only after the October 1929 Wall Street Crash recalled short-term US Dawes loans, closed 50,000 businesses, cut factory output by 40 per cent, and drove unemployment from 1.3 million to six million by winter 1932 did Nazi seats jump to 107 (1930) and 230 (37.3 per cent, July 1932). Furthermore, after the Grand Coalition collapsed in 1930, 'Hunger Chancellor' Heinrich Brüning used Article 48 to cut wages and benefits while KPD backing neared six million votes, terrifying middle-class voters. the interpretation conveys this systemic collapse through stark structural terms (\"shattered\", \"economic paralysis\", \"despair\").</p><p>Overall, distinguishing underlying cause from active catalyst, Interpretation 2 explains <em>why</em> protesters chose the Nazis over rival parties, yet Interpretation 1 is slightly stronger because without the 1929 Wall Street Crash and Brüning's spending cuts, Goebbels's propaganda could never have broken out of the 1928 wilderness.</p>",
             "model_tiers": {
               "tier_4m": {
                 "title": "4/16 Basic Description",
@@ -14193,7 +14193,7 @@ const unitData = {
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>I partly agree with Interpretation 2 that modern propaganda, Hitler's personal appeal, and the SA were vital in winning mass votes, though Interpretation 1 rightly identifies the Great Depression as the essential trigger.</p><p>Interpretation 2 makes a persuasive point that economic hardship alone did not automatically create Nazi votes. Richard J. Evans rightly observes that \"other nations suffered mass unemployment without turning to fascism\" and stresses \"brilliant modern electioneering and Hitler's magnetic personal appeal.\" From my own knowledge, Joseph Goebbels crafted tailored pledges for every voter—'Work and Bread' for jobless labourers, food tariffs for indebted farmers, and curbs on giant department stores for small shopkeepers (<em>Mittelstand</em>). In 1932, Goebbels flew Hitler to four or five cities daily, backing loudspeaker vans and mass rallies with 400,000 uniformed SA stormtroopers who ran soup kitchens and fought Communist squads—winning funds from industrialists like Fritz Thyssen and 13.4 million presidential votes. Evans conveys Nazi agency vividly through energetic, persuasive adjectives (\"brilliant\", \"magnetic\", \"dynamic\", \"intoxicating\") to spotlight how actively the NSDAP campaigned.</p><p>However, Interpretation 1 provides the decisive structural correction by proving Nazi propaganda fell flat until economic disaster struck. William Carr argues Nazi growth happened \"primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic.\" Contextual knowledge proves this decisively: during Weimar's Golden Twenties in May 1928, Hitler's speeches and the SA won just 2.6 per cent of the vote and 12 seats. Only after the October 1929 Wall Street Crash recalled short-term US Dawes loans, closed 50,000 businesses, cut factory output by 40 per cent, and drove unemployment from 1.3 million to six million by winter 1932 did Nazi seats jump to 107 (1930) and 230 (37.3 per cent, July 1932). Furthermore, after the Grand Coalition collapsed in 1930, 'Hunger Chancellor' Heinrich Brüning used Article 48 to cut wages and benefits while KPD backing neared six million votes, terrifying middle-class voters. Carr conveys this systemic collapse through stark structural terms (\"shattered\", \"economic paralysis\", \"despair\").</p><p>Overall, distinguishing underlying cause from active catalyst, Interpretation 2 explains <em>why</em> protesters chose the Nazis over rival parties, yet Interpretation 1 is slightly stronger because without the 1929 Wall Street Crash and Brüning's spending cuts, Goebbels's propaganda could never have broken out of the 1928 wilderness.</p>",
+                "text": "<p>I partly agree with Interpretation 2 that modern propaganda, Hitler's personal appeal, and the SA were vital in winning mass votes, though Interpretation 1 rightly identifies the Great Depression as the essential trigger.</p><p>Interpretation 2 makes a persuasive point that economic hardship alone did not automatically create Nazi votes. the historian in Interpretation 1 rightly observes that \"other nations suffered mass unemployment without turning to fascism\" and stresses \"brilliant modern electioneering and Hitler's magnetic personal appeal.\" From my own knowledge, Joseph Goebbels crafted tailored pledges for every voter—'Work and Bread' for jobless labourers, food tariffs for indebted farmers, and curbs on giant department stores for small shopkeepers (<em>Mittelstand</em>). In 1932, Goebbels flew Hitler to four or five cities daily, backing loudspeaker vans and mass rallies with 400,000 uniformed SA stormtroopers who ran soup kitchens and fought Communist squads—winning funds from industrialists like Fritz Thyssen and 13.4 million presidential votes. the interpretation conveys Nazi agency vividly through energetic, persuasive adjectives (\"brilliant\", \"magnetic\", \"dynamic\", \"intoxicating\") to spotlight how actively the NSDAP campaigned.</p><p>However, Interpretation 1 provides the decisive structural correction by proving Nazi propaganda fell flat until economic disaster struck. the historian in Interpretation 1 argues Nazi growth happened \"primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic.\" Contextual knowledge proves this decisively: during Weimar's Golden Twenties in May 1928, Hitler's speeches and the SA won just 2.6 per cent of the vote and 12 seats. Only after the October 1929 Wall Street Crash recalled short-term US Dawes loans, closed 50,000 businesses, cut factory output by 40 per cent, and drove unemployment from 1.3 million to six million by winter 1932 did Nazi seats jump to 107 (1930) and 230 (37.3 per cent, July 1932). Furthermore, after the Grand Coalition collapsed in 1930, 'Hunger Chancellor' Heinrich Brüning used Article 48 to cut wages and benefits while KPD backing neared six million votes, terrifying middle-class voters. the interpretation conveys this systemic collapse through stark structural terms (\"shattered\", \"economic paralysis\", \"despair\").</p><p>Overall, distinguishing underlying cause from active catalyst, Interpretation 2 explains <em>why</em> protesters chose the Nazis over rival parties, yet Interpretation 1 is slightly stronger because without the 1929 Wall Street Crash and Brüning's spending cuts, Goebbels's propaganda could never have broken out of the 1928 wilderness.</p>",
                 "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Evaluates both interpretations thoroughly using verbatim quotations, the 1928 Lean Years counterfactual, analysis of authorial language, and explicit precondition-versus-catalyst criteria."
               }
             },
@@ -14214,7 +14214,7 @@ const unitData = {
             "interpNum": "1",
             "isInterp": true,
             "title": "Interpretation 1: Economic Despair and the Great Depression",
-            "provenance": "From A History of Germany 1815–1990 by William Carr, published in 1991.",
+            "provenance": "From a modern economic history of the Great Depression and Weimar politics.",
             "content": "The Nazi Party grew into a mass movement primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic. With six million Germans unemployed by 1932, millions of desperate middle-class voters, shopkeepers, and farmers turned to the NSDAP as the only radical alternative to Communism. In a democracy that had collapsed into economic paralysis, it was the despair produced by mass unemployment and Brüning’s wage-cutting policies that drove voters in their millions to support Hitler.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_i1.mp3",
             "studio_voice_label": "Historian 1 · Economic Despair View"
@@ -14223,10 +14223,10 @@ const unitData = {
             "interpNum": "2",
             "isInterp": true,
             "title": "Interpretation 2: Nazi Propaganda, Hitler’s Appeal, and the SA",
-            "provenance": "From The Coming of the Third Reich by Richard J. Evans, published in 2003.",
+            "provenance": "From a modern political history of the early Weimar Republic and the rise of extremism.",
             "content": "The rapid growth of Nazi support between 1929 and 1932 cannot be explained solely by economic distress. Other nations suffered mass unemployment without turning to fascism. What set the Nazis apart was their brilliant modern electioneering and Hitler’s magnetic personal appeal. Goebbels orchestrated dynamic campaigns using aeroplanes, radio, and mass rallies, while the uniformed SA stormtroopers provided an intoxicating image of discipline and order on the streets. It was Nazi propaganda and paramilitary energy that captivated voters.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_i2.mp3",
-            "studio_voice_label": "Historian 2 · Richard J. Evans"
+            "studio_voice_label": "Historian 2 · Propaganda & SA View"
           }
         ],
         "supporting_sources": [
@@ -15131,8 +15131,8 @@ const unitData = {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E / Interpretations (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 (Camarilla intrigue involving Oskar von Hindenburg, Papen’s boast to \"push Hitler into a corner\" with only two other Nazis in cabinet, and Hitler’s legal swearing-in on 30 Jan 1933), inspect Sources C–E, and contrast Interpretations 1 & 2 (Ian Kershaw on democratic collapse vs Henry Ashby Turner on elite miscalculation).",
-                "instruction": "Read Stages 4–5 (Camarilla intrigue involving Oskar von Hindenburg, Papen’s boast to \"push Hitler into a corner\" with only two other Nazis in cabinet, and Hitler’s legal swearing-in on 30 Jan 1933), inspect Sources C–E, and contrast Interpretations 1 & 2 (Ian Kershaw on democratic collapse vs Henry Ashby Turner on elite miscalculation)."
+                "activity": "Read Stages 4–5 (Camarilla intrigue involving Oskar von Hindenburg, Papen’s boast to \"push Hitler into a corner\" with only two other Nazis in cabinet, and Hitler’s legal swearing-in on 30 Jan 1933), inspect Sources C–E, and contrast Interpretations 1 & 2 (the historian on democratic collapse vs the historian in Interpretation 2 on elite miscalculation).",
+                "instruction": "Read Stages 4–5 (Camarilla intrigue involving Oskar von Hindenburg, Papen’s boast to \"push Hitler into a corner\" with only two other Nazis in cabinet, and Hitler’s legal swearing-in on 30 Jan 1933), inspect Sources C–E, and contrast Interpretations 1 & 2 (the historian on democratic collapse vs the historian in Interpretation 2 on elite miscalculation)."
               },
               {
                 "phase": "Phase 3: Edexcel Paper 3 Exam Practice (20 mins)",
@@ -16359,16 +16359,16 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Democratic Collapse and Parliamentary Paralysis",
-                "provenance": "From Weimar: Why Did German Democracy Fail? by Ian Kershaw (ed.), published in 1990.",
+                "provenance": "From a modern political study of structural weaknesses in the Weimar constitution.",
                 "content": "Hitler’s rise to power was the inevitable result of the collapse of the Weimar democratic system. The Great Depression permanently paralyzed the Reichstag, forcing a reliance on Article 48 presidential emergency decrees that destroyed democratic legitimacy. By 1932, democracy was already dead, and the conservative elites had to hand power to Hitler because his party was the largest in the parliament.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Ian Kershaw"
+                "studio_voice_label": "Historian 1 · Democratic Collapse View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Backstairs Intrigue and Elite Miscalculation",
-                "provenance": "From Hitler’s Thirty Days to Power by Henry Ashby Turner, published in 1996.",
+                "provenance": "From a modern political study of elite manoeuvring in Berlin during January 1933.",
                 "content": "Hitler’s appointment as Chancellor was not inevitable, but was the direct result of secret political scheming and backstairs intrigue. The Nazi vote was actually declining by late 1932, and the party was running out of money. Hitler was only rescued because Franz von Papen, President Hindenburg, and conservative landowners made the fatal, cynical miscalculation that they could use his mass popularity to serve their own authoritarian goals.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_4_i2.mp3",
                 "studio_voice_label": "Historian 2 · Backstairs Intrigue View"
@@ -16433,16 +16433,16 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Democratic Collapse and Parliamentary Paralysis",
-                "provenance": "From Weimar: Why Did German Democracy Fail? by Ian Kershaw (ed.), published in 1990.",
+                "provenance": "From a modern political study of structural weaknesses in the Weimar constitution.",
                 "content": "Hitler’s rise to power was the inevitable result of the collapse of the Weimar democratic system. The Great Depression permanently paralyzed the Reichstag, forcing a reliance on Article 48 presidential emergency decrees that destroyed democratic legitimacy. By 1932, democracy was already dead, and the conservative elites had to hand power to Hitler because his party was the largest in the parliament.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Ian Kershaw"
+                "studio_voice_label": "Historian 1 · Democratic Collapse View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Backstairs Intrigue and Elite Miscalculation",
-                "provenance": "From Hitler’s Thirty Days to Power by Henry Ashby Turner, published in 1996.",
+                "provenance": "From a modern political study of elite manoeuvring in Berlin during January 1933.",
                 "content": "Hitler’s appointment as Chancellor was not inevitable, but was the direct result of secret political scheming and backstairs intrigue. The Nazi vote was actually declining by late 1932, and the party was running out of money. Hitler was only rescued because Franz von Papen, President Hindenburg, and conservative landowners made the fatal, cynical miscalculation that they could use his mass popularity to serve their own authoritarian goals.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_4_i2.mp3",
                 "studio_voice_label": "Historian 2 · Backstairs Intrigue View"
@@ -16539,16 +16539,16 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Democratic Collapse and Parliamentary Paralysis",
-                "provenance": "From Weimar: Why Did German Democracy Fail? by Ian Kershaw (ed.), published in 1990.",
+                "provenance": "From a modern political study of structural weaknesses in the Weimar constitution.",
                 "content": "Hitler’s rise to power was the inevitable result of the collapse of the Weimar democratic system. The Great Depression permanently paralyzed the Reichstag, forcing a reliance on Article 48 presidential emergency decrees that destroyed democratic legitimacy. By 1932, democracy was already dead, and the conservative elites had to hand power to Hitler because his party was the largest in the parliament.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Ian Kershaw"
+                "studio_voice_label": "Historian 1 · Democratic Collapse View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Backstairs Intrigue and Elite Miscalculation",
-                "provenance": "From Hitler’s Thirty Days to Power by Henry Ashby Turner, published in 1996.",
+                "provenance": "From a modern political study of elite manoeuvring in Berlin during January 1933.",
                 "content": "Hitler’s appointment as Chancellor was not inevitable, but was the direct result of secret political scheming and backstairs intrigue. The Nazi vote was actually declining by late 1932, and the party was running out of money. Hitler was only rescued because Franz von Papen, President Hindenburg, and conservative landowners made the fatal, cynical miscalculation that they could use his mass popularity to serve their own authoritarian goals.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_4_i2.mp3",
                 "studio_voice_label": "Historian 2 · Backstairs Intrigue View"
@@ -16625,7 +16625,7 @@ const unitData = {
                 "Reached a sustained, criteria-led overall judgement with accurate specialist terminology (4/4 SPaG)."
               ]
             },
-            "model": "<p>I largely agree with Interpretation 2 that backstairs intrigue and conservative miscalculation directly placed Hitler in the Chancellery in January 1933, although Interpretation 1 shows why Weimar's parliamentary breakdown tempted elites to gamble on him.</p><p>Interpretation 2 offers a convincing account of the decisive political manoeuvring in late 1932 and January 1933. Henry Ashby Turner rightly argues Hitler's appointment \"was not inevitable, but was the direct result of secret political scheming and backstairs intrigue\" at a moment when \"the Nazi vote was actually declining\" and cash was scarce. From my own knowledge, in November 1932 the NSDAP lost two million votes and thirty-four seats, dropping from 230 to 196 MPs, drained of funds after four national campaigns and shaken when Gregor Strasser urged joining a coalition before Hitler had the Chancellorship. Hitler was rescued by personal rivalry: angry at being replaced by General Kurt von Schleicher in December 1932, Franz von Papen met Hitler secretly at banker Kurt von Schröder's villa on 4 January 1933, enlisted Otto Meissner and Oskar von Hindenburg, and convinced the President that outnumbering three Nazis (Hitler, Frick, and Göring) with eight conservatives would 'push Hitler into a corner until he squeaks'. Turner conveys human responsibility sharply through critical, active vocabulary (\"not inevitable\", \"secret political scheming\", \"fatal, cynical miscalculation\").</p><p>However, Interpretation 1 provides important structural context by explaining why conservative plotters turned to Hitler in the first place. Ian Kershaw contends the Great Depression \"permanently paralysed the Reichstag, forcing a reliance on Article 48 presidential emergency decrees that destroyed democratic legitimacy.\" Contextual knowledge confirms that Papen's 'Cabinet of Barons' was opposed by nearly ninety per cent of MPs, while Schleicher's attempt to split the Nazis via Strasser failed and his plan to divide bankrupt Junker estates enraged Hindenburg's landowner friends. Even at 196 seats, the NSDAP remained Germany's largest party as KPD backing rose, leading businessmen like Hjalmar Schacht to petition Hindenburg in November 1932 to appoint Hitler against communism. Kershaw conveys this structural view through deterministic phrasing (\"inevitable result\", \"already dead\") that stresses systemic breakdown over individual decisions.</p><p>Overall, while Weimar's parliamentary paralysis in Interpretation 1 created the crisis, Hitler's chancellorship was never inevitable: without Papen and Hindenburg's reckless January 1933 miscalculation in Interpretation 2, a weakened, cash-strapped Nazi Party could not have taken power legally.</p>",
+            "model": "<p>I largely agree with Interpretation 2 that backstairs intrigue and conservative miscalculation directly placed Hitler in the Chancellery in January 1933, although Interpretation 1 shows why Weimar's parliamentary breakdown tempted elites to gamble on him.</p><p>Interpretation 2 offers a convincing account of the decisive political manoeuvring in late 1932 and January 1933. the historian in Interpretation 2 rightly argues Hitler's appointment \"was not inevitable, but was the direct result of secret political scheming and backstairs intrigue\" at a moment when \"the Nazi vote was actually declining\" and cash was scarce. From my own knowledge, in November 1932 the NSDAP lost two million votes and thirty-four seats, dropping from 230 to 196 MPs, drained of funds after four national campaigns and shaken when Gregor Strasser urged joining a coalition before Hitler had the Chancellorship. Hitler was rescued by personal rivalry: angry at being replaced by General Kurt von Schleicher in December 1932, Franz von Papen met Hitler secretly at banker Kurt von Schröder's villa on 4 January 1933, enlisted Otto Meissner and Oskar von Hindenburg, and convinced the President that outnumbering three Nazis (Hitler, Frick, and Göring) with eight conservatives would 'push Hitler into a corner until he squeaks'. the interpretation conveys human responsibility sharply through critical, active vocabulary (\"not inevitable\", \"secret political scheming\", \"fatal, cynical miscalculation\").</p><p>However, Interpretation 1 provides important structural context by explaining why conservative plotters turned to Hitler in the first place. the historian contends the Great Depression \"permanently paralysed the Reichstag, forcing a reliance on Article 48 presidential emergency decrees that destroyed democratic legitimacy.\" Contextual knowledge confirms that Papen's 'Cabinet of Barons' was opposed by nearly ninety per cent of MPs, while Schleicher's attempt to split the Nazis via Strasser failed and his plan to divide bankrupt Junker estates enraged Hindenburg's landowner friends. Even at 196 seats, the NSDAP remained Germany's largest party as KPD backing rose, leading businessmen like Hjalmar Schacht to petition Hindenburg in November 1932 to appoint Hitler against communism. the interpretation conveys this structural view through deterministic phrasing (\"inevitable result\", \"already dead\") that stresses systemic breakdown over individual decisions.</p><p>Overall, while Weimar's parliamentary paralysis in Interpretation 1 created the crisis, Hitler's chancellorship was never inevitable: without Papen and Hindenburg's reckless January 1933 miscalculation in Interpretation 2, a weakened, cash-strapped Nazi Party could not have taken power legally.</p>",
             "model_tiers": {
               "tier_4m": {
                 "title": "4/16 Basic Description",
@@ -16646,7 +16646,7 @@ const unitData = {
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>I largely agree with Interpretation 2 that backstairs intrigue and conservative miscalculation directly placed Hitler in the Chancellery in January 1933, although Interpretation 1 shows why Weimar's parliamentary breakdown tempted elites to gamble on him.</p><p>Interpretation 2 offers a convincing account of the decisive political manoeuvring in late 1932 and January 1933. Henry Ashby Turner rightly argues Hitler's appointment \"was not inevitable, but was the direct result of secret political scheming and backstairs intrigue\" at a moment when \"the Nazi vote was actually declining\" and cash was scarce. From my own knowledge, in November 1932 the NSDAP lost two million votes and thirty-four seats, dropping from 230 to 196 MPs, drained of funds after four national campaigns and shaken when Gregor Strasser urged joining a coalition before Hitler had the Chancellorship. Hitler was rescued by personal rivalry: angry at being replaced by General Kurt von Schleicher in December 1932, Franz von Papen met Hitler secretly at banker Kurt von Schröder's villa on 4 January 1933, enlisted Otto Meissner and Oskar von Hindenburg, and convinced the President that outnumbering three Nazis (Hitler, Frick, and Göring) with eight conservatives would 'push Hitler into a corner until he squeaks'. Turner conveys human responsibility sharply through critical, active vocabulary (\"not inevitable\", \"secret political scheming\", \"fatal, cynical miscalculation\").</p><p>However, Interpretation 1 provides important structural context by explaining why conservative plotters turned to Hitler in the first place. Ian Kershaw contends the Great Depression \"permanently paralysed the Reichstag, forcing a reliance on Article 48 presidential emergency decrees that destroyed democratic legitimacy.\" Contextual knowledge confirms that Papen's 'Cabinet of Barons' was opposed by nearly ninety per cent of MPs, while Schleicher's attempt to split the Nazis via Strasser failed and his plan to divide bankrupt Junker estates enraged Hindenburg's landowner friends. Even at 196 seats, the NSDAP remained Germany's largest party as KPD backing rose, leading businessmen like Hjalmar Schacht to petition Hindenburg in November 1932 to appoint Hitler against communism. Kershaw conveys this structural view through deterministic phrasing (\"inevitable result\", \"already dead\") that stresses systemic breakdown over individual decisions.</p><p>Overall, while Weimar's parliamentary paralysis in Interpretation 1 created the crisis, Hitler's chancellorship was never inevitable: without Papen and Hindenburg's reckless January 1933 miscalculation in Interpretation 2, a weakened, cash-strapped Nazi Party could not have taken power legally.</p>",
+                "text": "<p>I largely agree with Interpretation 2 that backstairs intrigue and conservative miscalculation directly placed Hitler in the Chancellery in January 1933, although Interpretation 1 shows why Weimar's parliamentary breakdown tempted elites to gamble on him.</p><p>Interpretation 2 offers a convincing account of the decisive political manoeuvring in late 1932 and January 1933. the historian in Interpretation 2 rightly argues Hitler's appointment \"was not inevitable, but was the direct result of secret political scheming and backstairs intrigue\" at a moment when \"the Nazi vote was actually declining\" and cash was scarce. From my own knowledge, in November 1932 the NSDAP lost two million votes and thirty-four seats, dropping from 230 to 196 MPs, drained of funds after four national campaigns and shaken when Gregor Strasser urged joining a coalition before Hitler had the Chancellorship. Hitler was rescued by personal rivalry: angry at being replaced by General Kurt von Schleicher in December 1932, Franz von Papen met Hitler secretly at banker Kurt von Schröder's villa on 4 January 1933, enlisted Otto Meissner and Oskar von Hindenburg, and convinced the President that outnumbering three Nazis (Hitler, Frick, and Göring) with eight conservatives would 'push Hitler into a corner until he squeaks'. the interpretation conveys human responsibility sharply through critical, active vocabulary (\"not inevitable\", \"secret political scheming\", \"fatal, cynical miscalculation\").</p><p>However, Interpretation 1 provides important structural context by explaining why conservative plotters turned to Hitler in the first place. the historian contends the Great Depression \"permanently paralysed the Reichstag, forcing a reliance on Article 48 presidential emergency decrees that destroyed democratic legitimacy.\" Contextual knowledge confirms that Papen's 'Cabinet of Barons' was opposed by nearly ninety per cent of MPs, while Schleicher's attempt to split the Nazis via Strasser failed and his plan to divide bankrupt Junker estates enraged Hindenburg's landowner friends. Even at 196 seats, the NSDAP remained Germany's largest party as KPD backing rose, leading businessmen like Hjalmar Schacht to petition Hindenburg in November 1932 to appoint Hitler against communism. the interpretation conveys this structural view through deterministic phrasing (\"inevitable result\", \"already dead\") that stresses systemic breakdown over individual decisions.</p><p>Overall, while Weimar's parliamentary paralysis in Interpretation 1 created the crisis, Hitler's chancellorship was never inevitable: without Papen and Hindenburg's reckless January 1933 miscalculation in Interpretation 2, a weakened, cash-strapped Nazi Party could not have taken power legally.</p>",
                 "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Rigorous synthesis of verbatim textual evidence, high-precision January 1933 political knowledge, explicit analysis of deterministic versus agency language, and a criteria-led verdict."
               }
             },
@@ -16667,16 +16667,16 @@ const unitData = {
             "interpNum": "1",
             "isInterp": true,
             "title": "Interpretation 1: Democratic Collapse and Parliamentary Paralysis",
-            "provenance": "From Weimar: Why Did German Democracy Fail? by Ian Kershaw (ed.), published in 1990.",
+            "provenance": "From a modern political study of structural weaknesses in the Weimar constitution.",
             "content": "Hitler’s rise to power was the inevitable result of the collapse of the Weimar democratic system. The Great Depression permanently paralyzed the Reichstag, forcing a reliance on Article 48 presidential emergency decrees that destroyed democratic legitimacy. By 1932, democracy was already dead, and the conservative elites had to hand power to Hitler because his party was the largest in the parliament.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_4_i1.mp3",
-            "studio_voice_label": "Historian 1 · Ian Kershaw"
+            "studio_voice_label": "Historian 1 · Democratic Collapse View"
           },
           {
             "interpNum": "2",
             "isInterp": true,
             "title": "Interpretation 2: Backstairs Intrigue and Elite Miscalculation",
-            "provenance": "From Hitler’s Thirty Days to Power by Henry Ashby Turner, published in 1996.",
+            "provenance": "From a modern political study of elite manoeuvring in Berlin during January 1933.",
             "content": "Hitler’s appointment as Chancellor was not inevitable, but was the direct result of secret political scheming and backstairs intrigue. The Nazi vote was actually declining by late 1932, and the party was running out of money. Hitler was only rescued because Franz von Papen, President Hindenburg, and conservative landowners made the fatal, cynical miscalculation that they could use his mass popularity to serve their own authoritarian goals.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_4_i2.mp3",
             "studio_voice_label": "Historian 2 · Backstairs Intrigue View"
@@ -21567,8 +21567,8 @@ const unitData = {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E / Interpretations (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 (hiding antisemitic signs for the Aug 1936 Berlin Olympics and Jesse Owens’s 4 golds; May 1933 student book burnings and the 1937 Entartete Kunst exhibition), inspect Sources C–E, and contrast Interpretation 1 (David Welch on persuasive propaganda and genuine enthusiasm) with Interpretation 2 (Richard J. Evans on coercive Gestapo terror).",
-                "instruction": "Read Stages 4–5 (hiding antisemitic signs for the Aug 1936 Berlin Olympics and Jesse Owens’s 4 golds; May 1933 student book burnings and the 1937 Entartete Kunst exhibition), inspect Sources C–E, and contrast Interpretation 1 (David Welch on persuasive propaganda and genuine enthusiasm) with Interpretation 2 (Richard J. Evans on coercive Gestapo terror)."
+                "activity": "Read Stages 4–5 (hiding antisemitic signs for the Aug 1936 Berlin Olympics and Jesse Owens’s 4 golds; May 1933 student book burnings and the 1937 Entartete Kunst exhibition), inspect Sources C–E, and contrast Interpretation 1 (the historian in Interpretation 1 on persuasive propaganda and genuine enthusiasm) with Interpretation 2 (the historian in Interpretation 1 on coercive Gestapo terror).",
+                "instruction": "Read Stages 4–5 (hiding antisemitic signs for the Aug 1936 Berlin Olympics and Jesse Owens’s 4 golds; May 1933 student book burnings and the 1937 Entartete Kunst exhibition), inspect Sources C–E, and contrast Interpretation 1 (the historian in Interpretation 1 on persuasive propaganda and genuine enthusiasm) with Interpretation 2 (the historian in Interpretation 1 on coercive Gestapo terror)."
               },
               {
                 "phase": "Phase 3: Edexcel Paper 3 Exam Practice (20 mins)",
@@ -21581,8 +21581,8 @@ const unitData = {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
                 "time": "5m",
                 "label": "Consolidate & DIRT",
-                "activity": "Self-audit Q3(d) essays: verify balanced evaluation of consent/persuasion (Welch) vs underlying fear of camps and denunciations (Evans).",
-                "instruction": "Self-audit Q3(d) essays: verify balanced evaluation of consent/persuasion (Welch) vs underlying fear of camps and denunciations (Evans)."
+                "activity": "Self-audit Q3(d) essays: verify balanced evaluation of consent/persuasion (the interpretation) vs underlying fear of camps and denunciations (the interpretation).",
+                "instruction": "Self-audit Q3(d) essays: verify balanced evaluation of consent/persuasion (the interpretation) vs underlying fear of camps and denunciations (the interpretation)."
               }
             ]
           }
@@ -22629,7 +22629,7 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Persuasive Propaganda and Popular Enthusiasm",
-                "provenance": "From The Third Reich: Politics and Propaganda by David Welch, published in 2002.",
+                "provenance": "From a modern media study of Nazi propaganda and public persuasion.",
                 "content": "Nazi propaganda was remarkably successful in winning over the hearts and minds of the German people. Joseph Goebbels understood that propaganda could not rely solely on crude slogans; it had to appeal to existing national traditions and pride. Through the distribution of cheap ‘People’s Radios’, the cinematic spectacles of Leni Riefenstahl, and the euphoric pageantry of the Nuremberg rallies, the regime created a genuine sense of national community (Volksgemeinschaft). For the majority of Germans between 1933 and 1939, conformity was based on genuine enthusiasm and admiration for Hitler rather than state coercion.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_3_i1.mp3",
                 "studio_voice_label": "Historian 1 · Consent & Propaganda View"
@@ -22638,13 +22638,13 @@ const unitData = {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Coercive Surveillance and Gestapo Terror",
-                "provenance": "From The Third Reich in Power by Richard J. Evans, published in 2005.",
+                "provenance": "From a modern history of policing, surveillance, and state terror in Nazi Germany.",
                 "content": "The apparent unity of the German people was fundamentally an illusion created by the omnipresence of the terror state. While Goebbels’ propaganda was loud and relentless, ordinary Germans were far more cynical and detached than official rallies suggested. What truly controlled attitudes was the constant threat of denunciation to the Gestapo, the pervasive network of SS surveillance, and the dread of protective custody in concentration camps like Dachau. Germans did not conform because they believed every word broadcast on the radio; they conformed because speaking out meant arrest, torture, and ruin.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_3_i2.mp3",
-                "studio_voice_label": "Historian 2 · Richard J. Evans"
+                "studio_voice_label": "Historian 2 · Propaganda & SA View"
               }
             ],
-            "examiner_tip": "Contrast voluntary consent via propaganda (Welch, Interpretation 1) against coerced outward conformity via police terror (Evans, Interpretation 2), quoting directly from both extracts. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
+            "examiner_tip": "Contrast voluntary consent via propaganda (the interpretation, Interpretation 1) against coerced outward conformity via police terror (the interpretation, Interpretation 2), quoting directly from both extracts. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
             "scaffolding": {
               "acronym": "AO4 Interpretation Difference: Contrast + Paired Quotes (5 mins)",
               "button_label": "Sentence Starters & AO4 Checklist",
@@ -22704,7 +22704,7 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Persuasive Propaganda and Popular Enthusiasm",
-                "provenance": "From The Third Reich: Politics and Propaganda by David Welch, published in 2002.",
+                "provenance": "From a modern media study of Nazi propaganda and public persuasion.",
                 "content": "Nazi propaganda was remarkably successful in winning over the hearts and minds of the German people. Joseph Goebbels understood that propaganda could not rely solely on crude slogans; it had to appeal to existing national traditions and pride. Through the distribution of cheap ‘People’s Radios’, the cinematic spectacles of Leni Riefenstahl, and the euphoric pageantry of the Nuremberg rallies, the regime created a genuine sense of national community (Volksgemeinschaft). For the majority of Germans between 1933 and 1939, conformity was based on genuine enthusiasm and admiration for Hitler rather than state coercion.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_3_i1.mp3",
                 "studio_voice_label": "Historian 1 · Consent & Propaganda View"
@@ -22713,10 +22713,10 @@ const unitData = {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Coercive Surveillance and Gestapo Terror",
-                "provenance": "From The Third Reich in Power by Richard J. Evans, published in 2005.",
+                "provenance": "From a modern history of policing, surveillance, and state terror in Nazi Germany.",
                 "content": "The apparent unity of the German people was fundamentally an illusion created by the omnipresence of the terror state. While Goebbels’ propaganda was loud and relentless, ordinary Germans were far more cynical and detached than official rallies suggested. What truly controlled attitudes was the constant threat of denunciation to the Gestapo, the pervasive network of SS surveillance, and the dread of protective custody in concentration camps like Dachau. Germans did not conform because they believed every word broadcast on the radio; they conformed because speaking out meant arrest, torture, and ruin.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_3_i2.mp3",
-                "studio_voice_label": "Historian 2 · Richard J. Evans"
+                "studio_voice_label": "Historian 2 · Propaganda & SA View"
               }
             ],
             "sources": [
@@ -22755,7 +22755,7 @@ const unitData = {
                 "content": "Report of the Secret State Police (Gestapo), Station Düsseldorf-South, 14 May 1936:\nSubject: Citizen Friedrich K., grocer, resident at Kölner Straße 42.\nComplaint: An anonymous report was lodged by Frau B., neighbour of the accused. The informant states that during the celebration of the Führer’s birthday on 20 April, the suspect failed to display the national swastika banner. Furthermore, in his shop he reportedly uttered to customers: \"The brown bigwigs live off butter and meat while we must make sacrifices for the Four-Year Plan.\"\nAction Taken: The accused was brought in for interrogation. He admitted making careless remarks regarding food rationing. In view of subversive defeatism, he has been taken into protective custody (Schutzhaft) and transferred to Esterwegen concentration camp for ideological re-education."
               }
             ],
-            "examiner_tip": "Connect Welch (Interpretation 1) to cultural and mass-media evidence like Source B (the 76-RM Volksempfänger reaching 70% of homes) and connect Evans (Interpretation 2) to secret police and camp records like Source C (the Düsseldorf Gestapo denunciation file). Explain WHY they differ using the weight/selection of historical evidence (not just repeating Q3(b) or blaming historian \"bias\").",
+            "examiner_tip": "Connect Interpretation 1 to cultural and mass-media evidence like Source B (the 76-RM Volksempfänger reaching 70% of homes) and connect Interpretation 2 to secret police and camp records like Source C (the Düsseldorf Gestapo denunciation file). Explain WHY they differ using the weight/selection of historical evidence (not just repeating Q3(b) or blaming historian \"bias\").",
             "scaffolding": {
               "acronym": "AO4 Why Interpretations Differ: Evidence Weighting & Source Linkage (5 mins)",
               "button_label": "Sentence Starters & Source-Link Checklist",
@@ -22815,7 +22815,7 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Persuasive Propaganda and Popular Enthusiasm",
-                "provenance": "From The Third Reich: Politics and Propaganda by David Welch, published in 2002.",
+                "provenance": "From a modern media study of Nazi propaganda and public persuasion.",
                 "content": "Nazi propaganda was remarkably successful in winning over the hearts and minds of the German people. Joseph Goebbels understood that propaganda could not rely solely on crude slogans; it had to appeal to existing national traditions and pride. Through the distribution of cheap ‘People’s Radios’, the cinematic spectacles of Leni Riefenstahl, and the euphoric pageantry of the Nuremberg rallies, the regime created a genuine sense of national community (Volksgemeinschaft). For the majority of Germans between 1933 and 1939, conformity was based on genuine enthusiasm and admiration for Hitler rather than state coercion.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_3_i1.mp3",
                 "studio_voice_label": "Historian 1 · Consent & Propaganda View"
@@ -22824,10 +22824,10 @@ const unitData = {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Coercive Surveillance and Gestapo Terror",
-                "provenance": "From The Third Reich in Power by Richard J. Evans, published in 2005.",
+                "provenance": "From a modern history of policing, surveillance, and state terror in Nazi Germany.",
                 "content": "The apparent unity of the German people was fundamentally an illusion created by the omnipresence of the terror state. While Goebbels’ propaganda was loud and relentless, ordinary Germans were far more cynical and detached than official rallies suggested. What truly controlled attitudes was the constant threat of denunciation to the Gestapo, the pervasive network of SS surveillance, and the dread of protective custody in concentration camps like Dachau. Germans did not conform because they believed every word broadcast on the radio; they conformed because speaking out meant arrest, torture, and ruin.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_3_i2.mp3",
-                "studio_voice_label": "Historian 2 · Richard J. Evans"
+                "studio_voice_label": "Historian 2 · Propaganda & SA View"
               }
             ],
             "sources": [
@@ -22905,7 +22905,7 @@ const unitData = {
                 "Reached a sustained, criteria-led overall judgement with accurate specialist terminology (4/4 SPaG)."
               ]
             },
-            "model": "<p>I partly agree with Interpretation 2 that Gestapo terror and surveillance underpinned outward conformity, yet Interpretation 1 provides a vital corrective by showing that Goebbels's propaganda also generated genuine enthusiasm for Hitler.</p><p>Interpretation 2 makes a forceful case that Nazi control could not have held without pervasive intimidation. Richard J. Evans contends apparent unity was \"an illusion created by the omnipresence of the terror state\", enforced through \"denunciation to the Gestapo, the pervasive network of SS surveillance, and the dread of protective custody in concentration camps like Dachau.\" From my own knowledge, Himmler expanded the SS beyond 200,000 men and ran camps like Dachau and Sachsenhausen, while Reinhard Heydrich's SD intelligence service kept files on suspected critics. Although barely 30,000 Gestapo officers policed seventy million citizens, neighbourhood Block Wardens and voluntary denunciations left people terrified to speak out beyond trusted circles, backed by the jury-free People's Court and Goebbels's strict censorship through the seven-branch Reich Chamber of Culture, daily Ministry headline orders, and May 1933 book burnings of Einstein and Freud. Evans conveys this grim reality through sceptical, unmasking language (\"illusion\", \"loud and relentless\", \"arrest, torture, and ruin\") that strips away official spectacle.</p><p>However, Interpretation 1 rightly warns against reducing all Nazi support to fear alone. David Welch argues Goebbels succeeded \"in winning over the hearts and minds of the German people\" by appealing \"to existing national traditions and pride\" through cheap radios, Leni Riefenstahl's films, and \"the euphoric pageantry of the Nuremberg rallies.\" Contextual knowledge supports this: subsidised 76-mark and 35-mark <em>Volksempfänger</em> radios reached over 70 per cent of homes by 1939 while blocking foreign stations like the BBC, alongside 6,000 public loudspeakers; Albert Speer's 152-searchlight 'Cathedral of Light' and Riefenstahl's <em>Triumph of the Will</em> glorified Hitler; and the August 1936 Berlin Olympics saw Germany top the table with 33 gold medals—reinforcing pride in falling unemployment and national strength. Welch conveys this persuasive appeal through warm, celebratory phrasing (\"hearts and minds\", \"euphoric pageantry\", \"genuine enthusiasm\").</p><p>Overall, propaganda and terror operated together as two sides of Nazi control: Interpretation 1 explains why millions cheered economic recovery and spectacles sincerely, while Interpretation 2 proves that Gestapo terror and fear of Dachau crushed sceptics whenever propaganda failed.</p>",
+            "model": "<p>I partly agree with Interpretation 2 that Gestapo terror and surveillance underpinned outward conformity, yet Interpretation 1 provides a vital corrective by showing that Goebbels's propaganda also generated genuine enthusiasm for Hitler.</p><p>Interpretation 2 makes a forceful case that Nazi control could not have held without pervasive intimidation. the historian in Interpretation 1 contends apparent unity was \"an illusion created by the omnipresence of the terror state\", enforced through \"denunciation to the Gestapo, the pervasive network of SS surveillance, and the dread of protective custody in concentration camps like Dachau.\" From my own knowledge, Himmler expanded the SS beyond 200,000 men and ran camps like Dachau and Sachsenhausen, while Reinhard Heydrich's SD intelligence service kept files on suspected critics. Although barely 30,000 Gestapo officers policed seventy million citizens, neighbourhood Block Wardens and voluntary denunciations left people terrified to speak out beyond trusted circles, backed by the jury-free People's Court and Goebbels's strict censorship through the seven-branch Reich Chamber of Culture, daily Ministry headline orders, and May 1933 book burnings of Einstein and Freud. the interpretation conveys this grim reality through sceptical, unmasking language (\"illusion\", \"loud and relentless\", \"arrest, torture, and ruin\") that strips away official spectacle.</p><p>However, Interpretation 1 rightly warns against reducing all Nazi support to fear alone. the historian in Interpretation 1 argues Goebbels succeeded \"in winning over the hearts and minds of the German people\" by appealing \"to existing national traditions and pride\" through cheap radios, Leni Riefenstahl's films, and \"the euphoric pageantry of the Nuremberg rallies.\" Contextual knowledge supports this: subsidised 76-mark and 35-mark <em>Volksempfänger</em> radios reached over 70 per cent of homes by 1939 while blocking foreign stations like the BBC, alongside 6,000 public loudspeakers; Albert Speer's 152-searchlight 'Cathedral of Light' and Riefenstahl's <em>Triumph of the Will</em> glorified Hitler; and the August 1936 Berlin Olympics saw Germany top the table with 33 gold medals—reinforcing pride in falling unemployment and national strength. the interpretation conveys this persuasive appeal through warm, celebratory phrasing (\"hearts and minds\", \"euphoric pageantry\", \"genuine enthusiasm\").</p><p>Overall, propaganda and terror operated together as two sides of Nazi control: Interpretation 1 explains why millions cheered economic recovery and spectacles sincerely, while Interpretation 2 proves that Gestapo terror and fear of Dachau crushed sceptics whenever propaganda failed.</p>",
             "model_tiers": {
               "tier_4m": {
                 "title": "4/16 Basic Description",
@@ -22926,7 +22926,7 @@ const unitData = {
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>I partly agree with Interpretation 2 that Gestapo terror and surveillance underpinned outward conformity, yet Interpretation 1 provides a vital corrective by showing that Goebbels's propaganda also generated genuine enthusiasm for Hitler.</p><p>Interpretation 2 makes a forceful case that Nazi control could not have held without pervasive intimidation. Richard J. Evans contends apparent unity was \"an illusion created by the omnipresence of the terror state\", enforced through \"denunciation to the Gestapo, the pervasive network of SS surveillance, and the dread of protective custody in concentration camps like Dachau.\" From my own knowledge, Himmler expanded the SS beyond 200,000 men and ran camps like Dachau and Sachsenhausen, while Reinhard Heydrich's SD intelligence service kept files on suspected critics. Although barely 30,000 Gestapo officers policed seventy million citizens, neighbourhood Block Wardens and voluntary denunciations left people terrified to speak out beyond trusted circles, backed by the jury-free People's Court and Goebbels's strict censorship through the seven-branch Reich Chamber of Culture, daily Ministry headline orders, and May 1933 book burnings of Einstein and Freud. Evans conveys this grim reality through sceptical, unmasking language (\"illusion\", \"loud and relentless\", \"arrest, torture, and ruin\") that strips away official spectacle.</p><p>However, Interpretation 1 rightly warns against reducing all Nazi support to fear alone. David Welch argues Goebbels succeeded \"in winning over the hearts and minds of the German people\" by appealing \"to existing national traditions and pride\" through cheap radios, Leni Riefenstahl's films, and \"the euphoric pageantry of the Nuremberg rallies.\" Contextual knowledge supports this: subsidised 76-mark and 35-mark <em>Volksempfänger</em> radios reached over 70 per cent of homes by 1939 while blocking foreign stations like the BBC, alongside 6,000 public loudspeakers; Albert Speer's 152-searchlight 'Cathedral of Light' and Riefenstahl's <em>Triumph of the Will</em> glorified Hitler; and the August 1936 Berlin Olympics saw Germany top the table with 33 gold medals—reinforcing pride in falling unemployment and national strength. Welch conveys this persuasive appeal through warm, celebratory phrasing (\"hearts and minds\", \"euphoric pageantry\", \"genuine enthusiasm\").</p><p>Overall, propaganda and terror operated together as two sides of Nazi control: Interpretation 1 explains why millions cheered economic recovery and spectacles sincerely, while Interpretation 2 proves that Gestapo terror and fear of Dachau crushed sceptics whenever propaganda failed.</p>",
+                "text": "<p>I partly agree with Interpretation 2 that Gestapo terror and surveillance underpinned outward conformity, yet Interpretation 1 provides a vital corrective by showing that Goebbels's propaganda also generated genuine enthusiasm for Hitler.</p><p>Interpretation 2 makes a forceful case that Nazi control could not have held without pervasive intimidation. the historian in Interpretation 1 contends apparent unity was \"an illusion created by the omnipresence of the terror state\", enforced through \"denunciation to the Gestapo, the pervasive network of SS surveillance, and the dread of protective custody in concentration camps like Dachau.\" From my own knowledge, Himmler expanded the SS beyond 200,000 men and ran camps like Dachau and Sachsenhausen, while Reinhard Heydrich's SD intelligence service kept files on suspected critics. Although barely 30,000 Gestapo officers policed seventy million citizens, neighbourhood Block Wardens and voluntary denunciations left people terrified to speak out beyond trusted circles, backed by the jury-free People's Court and Goebbels's strict censorship through the seven-branch Reich Chamber of Culture, daily Ministry headline orders, and May 1933 book burnings of Einstein and Freud. the interpretation conveys this grim reality through sceptical, unmasking language (\"illusion\", \"loud and relentless\", \"arrest, torture, and ruin\") that strips away official spectacle.</p><p>However, Interpretation 1 rightly warns against reducing all Nazi support to fear alone. the historian in Interpretation 1 argues Goebbels succeeded \"in winning over the hearts and minds of the German people\" by appealing \"to existing national traditions and pride\" through cheap radios, Leni Riefenstahl's films, and \"the euphoric pageantry of the Nuremberg rallies.\" Contextual knowledge supports this: subsidised 76-mark and 35-mark <em>Volksempfänger</em> radios reached over 70 per cent of homes by 1939 while blocking foreign stations like the BBC, alongside 6,000 public loudspeakers; Albert Speer's 152-searchlight 'Cathedral of Light' and Riefenstahl's <em>Triumph of the Will</em> glorified Hitler; and the August 1936 Berlin Olympics saw Germany top the table with 33 gold medals—reinforcing pride in falling unemployment and national strength. the interpretation conveys this persuasive appeal through warm, celebratory phrasing (\"hearts and minds\", \"euphoric pageantry\", \"genuine enthusiasm\").</p><p>Overall, propaganda and terror operated together as two sides of Nazi control: Interpretation 1 explains why millions cheered economic recovery and spectacles sincerely, while Interpretation 2 proves that Gestapo terror and fear of Dachau crushed sceptics whenever propaganda failed.</p>",
                 "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Nuanced historiographical synthesis integrating verbatim quotes, precise institutional knowledge, analysis of authorial tone, and a differentiated verdict on consent versus coercion."
               }
             },
@@ -22947,7 +22947,7 @@ const unitData = {
             "interpNum": "1",
             "isInterp": true,
             "title": "Interpretation 1: Persuasive Propaganda and Popular Enthusiasm",
-            "provenance": "From The Third Reich: Politics and Propaganda by David Welch, published in 2002.",
+            "provenance": "From a modern media study of Nazi propaganda and public persuasion.",
             "content": "Nazi propaganda was remarkably successful in winning over the hearts and minds of the German people. Joseph Goebbels understood that propaganda could not rely solely on crude slogans; it had to appeal to existing national traditions and pride. Through the distribution of cheap ‘People’s Radios’, the cinematic spectacles of Leni Riefenstahl, and the euphoric pageantry of the Nuremberg rallies, the regime created a genuine sense of national community (Volksgemeinschaft). For the majority of Germans between 1933 and 1939, conformity was based on genuine enthusiasm and admiration for Hitler rather than state coercion.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_3_i1.mp3",
             "studio_voice_label": "Historian 1 · Consent & Propaganda View"
@@ -22956,10 +22956,10 @@ const unitData = {
             "interpNum": "2",
             "isInterp": true,
             "title": "Interpretation 2: Coercive Surveillance and Gestapo Terror",
-            "provenance": "From The Third Reich in Power by Richard J. Evans, published in 2005.",
+            "provenance": "From a modern history of policing, surveillance, and state terror in Nazi Germany.",
             "content": "The apparent unity of the German people was fundamentally an illusion created by the omnipresence of the terror state. While Goebbels’ propaganda was loud and relentless, ordinary Germans were far more cynical and detached than official rallies suggested. What truly controlled attitudes was the constant threat of denunciation to the Gestapo, the pervasive network of SS surveillance, and the dread of protective custody in concentration camps like Dachau. Germans did not conform because they believed every word broadcast on the radio; they conformed because speaking out meant arrest, torture, and ruin.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_3_i2.mp3",
-            "studio_voice_label": "Historian 2 · Richard J. Evans"
+            "studio_voice_label": "Historian 2 · Propaganda & SA View"
           }
         ],
         "supporting_sources": [
@@ -23835,8 +23835,8 @@ const unitData = {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E / Interpretations (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 (affluent Swing Youth playing banned American jazz in Hamburg/Berlin; Pastor Niemöller in Sachsenhausen, Dietrich Bonhoeffer’s underground seminary, and Catholic pulpit protests), inspect Sources C–E, and compare Interpretations 1 & 2 (Helmreich vs Ericksen & Heschel on the churches).",
-                "instruction": "Read Stages 4–5 (affluent Swing Youth playing banned American jazz in Hamburg/Berlin; Pastor Niemöller in Sachsenhausen, Dietrich Bonhoeffer’s underground seminary, and Catholic pulpit protests), inspect Sources C–E, and compare Interpretations 1 & 2 (Helmreich vs Ericksen & Heschel on the churches)."
+                "activity": "Read Stages 4–5 (affluent Swing Youth playing banned American jazz in Hamburg/Berlin; Pastor Niemöller in Sachsenhausen, Dietrich Bonhoeffer’s underground seminary, and Catholic pulpit protests), inspect Sources C–E, and compare Interpretations 1 & 2 (the interpretation vs the interpretation & the interpretation on the churches).",
+                "instruction": "Read Stages 4–5 (affluent Swing Youth playing banned American jazz in Hamburg/Berlin; Pastor Niemöller in Sachsenhausen, Dietrich Bonhoeffer’s underground seminary, and Catholic pulpit protests), inspect Sources C–E, and compare Interpretations 1 & 2 (the interpretation vs the interpretation & the interpretation on the churches)."
               },
               {
                 "phase": "Phase 3: Edexcel Paper 3 Exam Practice (20 mins)",
@@ -24897,19 +24897,19 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Brave Theological Resistance of the Churches",
-                "provenance": "From The German Churches under Hitler by Ernst Christian Helmreich, a historical study.",
+                "provenance": "From a modern historical study of Christian clergy and religious opposition in Nazi Germany.",
                 "content": "The Christian Churches in Germany were largely successful in resisting the Nazi regime's attempts to achieve total control over religious life. Despite intense pressure, both the Catholic and Protestant Churches prevented the total Nazification of their institutions. The creation of the Confessing Church by thousands of brave pastors successfully defended theological independence, proving that religious faith remained a powerful barrier to totalitarian control.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Ernst Helmreich"
+                "studio_voice_label": "Historian 1 · Church Resistance View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Institutional Conformity and Silence over Persecution",
-                "provenance": "From Betrayal: German Churches and the Holocaust by Robert P. Ericksen and Susannah Heschel, published in 1999.",
+                "provenance": "From a modern historical study of institutional conformity among the German Churches.",
                 "content": "Christian opposition to the Nazi regime was extremely limited, narrow, and ultimately failed to challenge the wider atrocities of the state. The vast majority of church leaders conformed because they shared Hitler’s hatred of communism and feared the destruction of their institutions. When pastors spoke out, their protests were strictly limited to defending church administration; they remained entirely silent during the persecution of minorities and the destruction of democracy.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_4_i2.mp3",
-                "studio_voice_label": "Historian 2 · Heschel & Ericksen"
+                "studio_voice_label": "Historian 2 · Conformity & Silence View"
               }
             ],
             "examiner_tip": "Contrast effective defence of religious independence (Interpretation 1) against narrow institutional conformity and silence over regime atrocities (Interpretation 2), quoting verbatim from both extracts. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
@@ -24971,19 +24971,19 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Brave Theological Resistance of the Churches",
-                "provenance": "From The German Churches under Hitler by Ernst Christian Helmreich, a historical study.",
+                "provenance": "From a modern historical study of Christian clergy and religious opposition in Nazi Germany.",
                 "content": "The Christian Churches in Germany were largely successful in resisting the Nazi regime's attempts to achieve total control over religious life. Despite intense pressure, both the Catholic and Protestant Churches prevented the total Nazification of their institutions. The creation of the Confessing Church by thousands of brave pastors successfully defended theological independence, proving that religious faith remained a powerful barrier to totalitarian control.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Ernst Helmreich"
+                "studio_voice_label": "Historian 1 · Church Resistance View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Institutional Conformity and Silence over Persecution",
-                "provenance": "From Betrayal: German Churches and the Holocaust by Robert P. Ericksen and Susannah Heschel, published in 1999.",
+                "provenance": "From a modern historical study of institutional conformity among the German Churches.",
                 "content": "Christian opposition to the Nazi regime was extremely limited, narrow, and ultimately failed to challenge the wider atrocities of the state. The vast majority of church leaders conformed because they shared Hitler’s hatred of communism and feared the destruction of their institutions. When pastors spoke out, their protests were strictly limited to defending church administration; they remained entirely silent during the persecution of minorities and the destruction of democracy.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_4_i2.mp3",
-                "studio_voice_label": "Historian 2 · Heschel & Ericksen"
+                "studio_voice_label": "Historian 2 · Conformity & Silence View"
               }
             ],
             "sources": [
@@ -25083,19 +25083,19 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Brave Theological Resistance of the Churches",
-                "provenance": "From The German Churches under Hitler by Ernst Christian Helmreich, a historical study.",
+                "provenance": "From a modern historical study of Christian clergy and religious opposition in Nazi Germany.",
                 "content": "The Christian Churches in Germany were largely successful in resisting the Nazi regime's attempts to achieve total control over religious life. Despite intense pressure, both the Catholic and Protestant Churches prevented the total Nazification of their institutions. The creation of the Confessing Church by thousands of brave pastors successfully defended theological independence, proving that religious faith remained a powerful barrier to totalitarian control.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Ernst Helmreich"
+                "studio_voice_label": "Historian 1 · Church Resistance View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Institutional Conformity and Silence over Persecution",
-                "provenance": "From Betrayal: German Churches and the Holocaust by Robert P. Ericksen and Susannah Heschel, published in 1999.",
+                "provenance": "From a modern historical study of institutional conformity among the German Churches.",
                 "content": "Christian opposition to the Nazi regime was extremely limited, narrow, and ultimately failed to challenge the wider atrocities of the state. The vast majority of church leaders conformed because they shared Hitler’s hatred of communism and feared the destruction of their institutions. When pastors spoke out, their protests were strictly limited to defending church administration; they remained entirely silent during the persecution of minorities and the destruction of democracy.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_4_i2.mp3",
-                "studio_voice_label": "Historian 2 · Heschel & Ericksen"
+                "studio_voice_label": "Historian 2 · Conformity & Silence View"
               }
             ],
             "sources": [
@@ -25175,7 +25175,7 @@ const unitData = {
                 "Reached a sustained, criteria-led overall judgement with accurate specialist terminology (4/4 SPaG)."
               ]
             },
-            "model": "<p>I largely agree with Interpretation 2 that Christian opposition remained narrow and failed to confront Nazi persecution of minorities or dictatorship, although Interpretation 1 rightly credits the Churches with defending spiritual independence against total Nazification.</p><p>Interpretation 2 delivers a forceful critique when measuring church actions against broader political and humanitarian resistance. Robert Ericksen and Susannah Heschel argue Christian opposition was \"extremely limited, narrow\" because leaders \"shared Hitler's hatred of communism and feared the destruction of their institutions\", confining protests to \"church administration\" while staying \"entirely silent during the persecution of minorities and the destruction of democracy.\" Contextual knowledge supports this: in July 1933 the Catholic Church signed the Concordat with Pope Pius XI, recognising Hitler's government and barring priests from politics in exchange for safe schools, while conservative Protestants welcomed the crushing of communism. Even when Hitler later broke Concordat promises, dismantled Catholic youth leagues, and enacted the 1935 Nuremberg Laws or unleashed 1938 <em>Kristallnacht</em> violence, church leaders defended religious freedom rather than uniting to topple Hitler. The authors convey this moral indictment through sharp, critical phrasing (\"extremely limited, narrow\", \"betrayal\", \"entirely silent\").</p><p>Nevertheless, Interpretation 1 provides important balance by demonstrating that resisting total party control inside a police state was still significant. Ernst Helmreich argues both Churches \"prevented the total Nazification of their institutions\" through \"thousands of brave pastors\" in the Confessing Church. From my own knowledge, when Reich Bishop Ludwig Müller and 'German Christians' tried to purge Jewish-descended clergy and drop the Old Testament from church Bibles, Pastor Martin Niemöller and Dietrich Bonhoeffer formed the Confessing Church in 1934 with 6,000 pastors—leading to Gestapo closure of Bonhoeffer's illegal seminary and Niemöller's 1937 arrest and imprisonment in Sachsenhausen and Dachau. Similarly, Pope Pius XI's smuggled March 1937 encyclical <em>Mit Brennender Sorge</em> was read from Catholic pulpits nationwide to condemn Nazi racial idolatry despite Gestapo show trials of hundreds of priests and monks. Helmreich conveys admiration through supportive, determined wording (\"brave pastors\", \"powerful barrier\") focused on preserving theological independence.</p><p>Overall, while Interpretation 1 rightly shows Christian faith prevented total ideological takeover of the pulpits, Interpretation 2 is more convincing overall: pre-1939 church protests defended institutional autonomy rather than challenging Hitler's dictatorship or wider atrocities.</p>",
+            "model": "<p>I largely agree with Interpretation 2 that Christian opposition remained narrow and failed to confront Nazi persecution of minorities or dictatorship, although Interpretation 1 rightly credits the Churches with defending spiritual independence against total Nazification.</p><p>Interpretation 2 delivers a forceful critique when measuring church actions against broader political and humanitarian resistance. Robert the interpretation and Susannah the interpretation argue Christian opposition was \"extremely limited, narrow\" because leaders \"shared Hitler's hatred of communism and feared the destruction of their institutions\", confining protests to \"church administration\" while staying \"entirely silent during the persecution of minorities and the destruction of democracy.\" Contextual knowledge supports this: in July 1933 the Catholic Church signed the Concordat with Pope Pius XI, recognising Hitler's government and barring priests from politics in exchange for safe schools, while conservative Protestants welcomed the crushing of communism. Even when Hitler later broke Concordat promises, dismantled Catholic youth leagues, and enacted the 1935 Nuremberg Laws or unleashed 1938 <em>Kristallnacht</em> violence, church leaders defended religious freedom rather than uniting to topple Hitler. The authors convey this moral indictment through sharp, critical phrasing (\"extremely limited, narrow\", \"betrayal\", \"entirely silent\").</p><p>Nevertheless, Interpretation 1 provides important balance by demonstrating that resisting total party control inside a police state was still significant. the historian in Interpretation 1 argues both Churches \"prevented the total Nazification of their institutions\" through \"thousands of brave pastors\" in the Confessing Church. From my own knowledge, when Reich Bishop Ludwig Müller and 'German Christians' tried to purge Jewish-descended clergy and drop the Old Testament from church Bibles, Pastor Martin Niemöller and Dietrich Bonhoeffer formed the Confessing Church in 1934 with 6,000 pastors—leading to Gestapo closure of Bonhoeffer's illegal seminary and Niemöller's 1937 arrest and imprisonment in Sachsenhausen and Dachau. Similarly, Pope Pius XI's smuggled March 1937 encyclical <em>Mit Brennender Sorge</em> was read from Catholic pulpits nationwide to condemn Nazi racial idolatry despite Gestapo show trials of hundreds of priests and monks. the interpretation conveys admiration through supportive, determined wording (\"brave pastors\", \"powerful barrier\") focused on preserving theological independence.</p><p>Overall, while Interpretation 1 rightly shows Christian faith prevented total ideological takeover of the pulpits, Interpretation 2 is more convincing overall: pre-1939 church protests defended institutional autonomy rather than challenging Hitler's dictatorship or wider atrocities.</p>",
             "model_tiers": {
               "tier_4m": {
                 "title": "4/16 Basic Description",
@@ -25196,7 +25196,7 @@ const unitData = {
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>I largely agree with Interpretation 2 that Christian opposition remained narrow and failed to confront Nazi persecution of minorities or dictatorship, although Interpretation 1 rightly credits the Churches with defending spiritual independence against total Nazification.</p><p>Interpretation 2 delivers a forceful critique when measuring church actions against broader political and humanitarian resistance. Robert Ericksen and Susannah Heschel argue Christian opposition was \"extremely limited, narrow\" because leaders \"shared Hitler's hatred of communism and feared the destruction of their institutions\", confining protests to \"church administration\" while staying \"entirely silent during the persecution of minorities and the destruction of democracy.\" Contextual knowledge supports this: in July 1933 the Catholic Church signed the Concordat with Pope Pius XI, recognising Hitler's government and barring priests from politics in exchange for safe schools, while conservative Protestants welcomed the crushing of communism. Even when Hitler later broke Concordat promises, dismantled Catholic youth leagues, and enacted the 1935 Nuremberg Laws or unleashed 1938 <em>Kristallnacht</em> violence, church leaders defended religious freedom rather than uniting to topple Hitler. The authors convey this moral indictment through sharp, critical phrasing (\"extremely limited, narrow\", \"betrayal\", \"entirely silent\").</p><p>Nevertheless, Interpretation 1 provides important balance by demonstrating that resisting total party control inside a police state was still significant. Ernst Helmreich argues both Churches \"prevented the total Nazification of their institutions\" through \"thousands of brave pastors\" in the Confessing Church. From my own knowledge, when Reich Bishop Ludwig Müller and 'German Christians' tried to purge Jewish-descended clergy and drop the Old Testament from church Bibles, Pastor Martin Niemöller and Dietrich Bonhoeffer formed the Confessing Church in 1934 with 6,000 pastors—leading to Gestapo closure of Bonhoeffer's illegal seminary and Niemöller's 1937 arrest and imprisonment in Sachsenhausen and Dachau. Similarly, Pope Pius XI's smuggled March 1937 encyclical <em>Mit Brennender Sorge</em> was read from Catholic pulpits nationwide to condemn Nazi racial idolatry despite Gestapo show trials of hundreds of priests and monks. Helmreich conveys admiration through supportive, determined wording (\"brave pastors\", \"powerful barrier\") focused on preserving theological independence.</p><p>Overall, while Interpretation 1 rightly shows Christian faith prevented total ideological takeover of the pulpits, Interpretation 2 is more convincing overall: pre-1939 church protests defended institutional autonomy rather than challenging Hitler's dictatorship or wider atrocities.</p>",
+                "text": "<p>I largely agree with Interpretation 2 that Christian opposition remained narrow and failed to confront Nazi persecution of minorities or dictatorship, although Interpretation 1 rightly credits the Churches with defending spiritual independence against total Nazification.</p><p>Interpretation 2 delivers a forceful critique when measuring church actions against broader political and humanitarian resistance. Robert the interpretation and Susannah the interpretation argue Christian opposition was \"extremely limited, narrow\" because leaders \"shared Hitler's hatred of communism and feared the destruction of their institutions\", confining protests to \"church administration\" while staying \"entirely silent during the persecution of minorities and the destruction of democracy.\" Contextual knowledge supports this: in July 1933 the Catholic Church signed the Concordat with Pope Pius XI, recognising Hitler's government and barring priests from politics in exchange for safe schools, while conservative Protestants welcomed the crushing of communism. Even when Hitler later broke Concordat promises, dismantled Catholic youth leagues, and enacted the 1935 Nuremberg Laws or unleashed 1938 <em>Kristallnacht</em> violence, church leaders defended religious freedom rather than uniting to topple Hitler. The authors convey this moral indictment through sharp, critical phrasing (\"extremely limited, narrow\", \"betrayal\", \"entirely silent\").</p><p>Nevertheless, Interpretation 1 provides important balance by demonstrating that resisting total party control inside a police state was still significant. the historian in Interpretation 1 argues both Churches \"prevented the total Nazification of their institutions\" through \"thousands of brave pastors\" in the Confessing Church. From my own knowledge, when Reich Bishop Ludwig Müller and 'German Christians' tried to purge Jewish-descended clergy and drop the Old Testament from church Bibles, Pastor Martin Niemöller and Dietrich Bonhoeffer formed the Confessing Church in 1934 with 6,000 pastors—leading to Gestapo closure of Bonhoeffer's illegal seminary and Niemöller's 1937 arrest and imprisonment in Sachsenhausen and Dachau. Similarly, Pope Pius XI's smuggled March 1937 encyclical <em>Mit Brennender Sorge</em> was read from Catholic pulpits nationwide to condemn Nazi racial idolatry despite Gestapo show trials of hundreds of priests and monks. the interpretation conveys admiration through supportive, determined wording (\"brave pastors\", \"powerful barrier\") focused on preserving theological independence.</p><p>Overall, while Interpretation 1 rightly shows Christian faith prevented total ideological takeover of the pulpits, Interpretation 2 is more convincing overall: pre-1939 church protests defended institutional autonomy rather than challenging Hitler's dictatorship or wider atrocities.</p>",
                 "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Balanced evaluation deploying verbatim textual quotes, deep ecclesiastical knowledge across both denominations, explicit analysis of evaluative language, and a sharp criteria-led verdict."
               }
             },
@@ -25217,19 +25217,19 @@ const unitData = {
             "interpNum": "1",
             "isInterp": true,
             "title": "Interpretation 1: Brave Theological Resistance of the Churches",
-            "provenance": "From The German Churches under Hitler by Ernst Christian Helmreich, a historical study.",
+            "provenance": "From a modern historical study of Christian clergy and religious opposition in Nazi Germany.",
             "content": "The Christian Churches in Germany were largely successful in resisting the Nazi regime's attempts to achieve total control over religious life. Despite intense pressure, both the Catholic and Protestant Churches prevented the total Nazification of their institutions. The creation of the Confessing Church by thousands of brave pastors successfully defended theological independence, proving that religious faith remained a powerful barrier to totalitarian control.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_4_i1.mp3",
-            "studio_voice_label": "Historian 1 · Ernst Helmreich"
+            "studio_voice_label": "Historian 1 · Church Resistance View"
           },
           {
             "interpNum": "2",
             "isInterp": true,
             "title": "Interpretation 2: Institutional Conformity and Silence over Persecution",
-            "provenance": "From Betrayal: German Churches and the Holocaust by Robert P. Ericksen and Susannah Heschel, published in 1999.",
+            "provenance": "From a modern historical study of institutional conformity among the German Churches.",
             "content": "Christian opposition to the Nazi regime was extremely limited, narrow, and ultimately failed to challenge the wider atrocities of the state. The vast majority of church leaders conformed because they shared Hitler’s hatred of communism and feared the destruction of their institutions. When pastors spoke out, their protests were strictly limited to defending church administration; they remained entirely silent during the persecution of minorities and the destruction of democracy.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_4_i2.mp3",
-            "studio_voice_label": "Historian 2 · Heschel & Ericksen"
+            "studio_voice_label": "Historian 2 · Conformity & Silence View"
           }
         ],
         "supporting_sources": [
@@ -29761,8 +29761,8 @@ const unitData = {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E / Interpretations (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 (KdF subsidised holidays and the unfulfilled Volkswagen scheme, SdA canteen upgrades, and Hermann Göring’s 1936 Four-Year Plan for Autarky, Ersatz goods, and longer 49-hour weeks), review Sources D–E, and contrast Interpretation 1 (Richard Grunberger on job security and KdF leisure) with Interpretation 2 (Tim Mason on lost union rights, compulsory deductions, and longer hours).",
-                "instruction": "Read Stages 4–5 (KdF subsidised holidays and the unfulfilled Volkswagen scheme, SdA canteen upgrades, and Hermann Göring’s 1936 Four-Year Plan for Autarky, Ersatz goods, and longer 49-hour weeks), review Sources D–E, and contrast Interpretation 1 (Richard Grunberger on job security and KdF leisure) with Interpretation 2 (Tim Mason on lost union rights, compulsory deductions, and longer hours)."
+                "activity": "Read Stages 4–5 (KdF subsidised holidays and the unfulfilled Volkswagen scheme, SdA canteen upgrades, and Hermann Göring’s 1936 Four-Year Plan for Autarky, Ersatz goods, and longer 49-hour weeks), review Sources D–E, and contrast Interpretation 1 (the historian in Interpretation 1 on job security and KdF leisure) with Interpretation 2 (the historian in Interpretation 2 on lost union rights, compulsory deductions, and longer hours).",
+                "instruction": "Read Stages 4–5 (KdF subsidised holidays and the unfulfilled Volkswagen scheme, SdA canteen upgrades, and Hermann Göring’s 1936 Four-Year Plan for Autarky, Ersatz goods, and longer 49-hour weeks), review Sources D–E, and contrast Interpretation 1 (the historian in Interpretation 1 on job security and KdF leisure) with Interpretation 2 (the historian in Interpretation 2 on lost union rights, compulsory deductions, and longer hours)."
               },
               {
                 "phase": "Phase 3: Edexcel Paper 3 Exam Practice (20 mins)",
@@ -29775,8 +29775,8 @@ const unitData = {
                 "phase": "Phase 4: Consolidate & Exemplar DIRT (5 mins)",
                 "time": "5m",
                 "label": "Consolidate & DIRT",
-                "activity": "Self-assess Q3(d) essays: verify pupils weigh material relief from 1932 mass unemployment (Grunberger) against coercive wage freezes and lost freedoms (Mason).",
-                "instruction": "Self-assess Q3(d) essays: verify pupils weigh material relief from 1932 mass unemployment (Grunberger) against coercive wage freezes and lost freedoms (Mason)."
+                "activity": "Self-assess Q3(d) essays: verify pupils weigh material relief from 1932 mass unemployment (the interpretation) against coercive wage freezes and lost freedoms (the interpretation).",
+                "instruction": "Self-assess Q3(d) essays: verify pupils weigh material relief from 1932 mass unemployment (the interpretation) against coercive wage freezes and lost freedoms (the interpretation)."
               }
             ]
           }
@@ -30853,7 +30853,7 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Full Employment and Strength Through Joy Benefits",
-                "provenance": "From A Social History of the Third Reich by Richard Grunberger, published in 1971.",
+                "provenance": "From a modern social history of employment and leisure schemes in Nazi Germany.",
                 "content": "For the vast majority of German industrial workers, the Nazi era brought tangible improvements in everyday life. Unemployment was eliminated within four years, replacing the terror of the Great Depression with guaranteed employment and steady earnings. Through the ‘Strength Through Joy’ (KdF) organization, millions of ordinary workers enjoyed subsidised theatre tickets, sports facilities, and cruise holidays to Norway and Italy that had previously been the exclusive preserve of the rich. The ‘Beauty of Labour’ campaign renovated factory canteens, washrooms, and ventilation, creating genuinely improved working conditions.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_i1.mp3",
                 "studio_voice_label": "Historian 1 · KdF & Employment View"
@@ -30862,13 +30862,13 @@ const unitData = {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Destroyed Rights, Compulsory Deductions, and Longer Hours",
-                "provenance": "From Social Policy in the Third Reich by Tim Mason, published in 1993.",
+                "provenance": "From a modern labour history of wages, working hours, and workers’ rights in Nazi Germany.",
                 "content": "The claim that German workers experienced a higher standard of living under National Socialism is thoroughly misleading. In return for full employment, workers surrendered all basic rights and freedoms. Real wages remained below 1928 levels while compulsory deductions for the Labour Front, winter relief, and state insurance consumed up to thirty percent of pay packets. Furthermore, the average working week rose from forty-three hours in 1933 to forty-seven hours in 1939. Stripped of the right to strike and tied to their jobs by the Labour Book, workers suffered declining living standards.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_i2.mp3",
-                "studio_voice_label": "Historian 2 · Tim Mason"
+                "studio_voice_label": "Historian 2 · Workers’ Rights View"
               }
             ],
-            "examiner_tip": "Contrast tangible improvement via full employment and KdF/SdA perks (Grunberger, Interpretation 1) against declining living standards via lost rights, deductions, and longer hours (Mason, Interpretation 2), quoting both directly. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
+            "examiner_tip": "Contrast tangible improvement via full employment and KdF/SdA perks (the interpretation, Interpretation 1) against declining living standards via lost rights, deductions, and longer hours (the interpretation, Interpretation 2), quoting both directly. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
             "scaffolding": {
               "acronym": "AO4 Interpretation Difference: Contrast + Paired Quotes (5 mins)",
               "button_label": "Sentence Starters & AO4 Checklist",
@@ -30928,7 +30928,7 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Full Employment and Strength Through Joy Benefits",
-                "provenance": "From A Social History of the Third Reich by Richard Grunberger, published in 1971.",
+                "provenance": "From a modern social history of employment and leisure schemes in Nazi Germany.",
                 "content": "For the vast majority of German industrial workers, the Nazi era brought tangible improvements in everyday life. Unemployment was eliminated within four years, replacing the terror of the Great Depression with guaranteed employment and steady earnings. Through the ‘Strength Through Joy’ (KdF) organization, millions of ordinary workers enjoyed subsidised theatre tickets, sports facilities, and cruise holidays to Norway and Italy that had previously been the exclusive preserve of the rich. The ‘Beauty of Labour’ campaign renovated factory canteens, washrooms, and ventilation, creating genuinely improved working conditions.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_i1.mp3",
                 "studio_voice_label": "Historian 1 · KdF & Employment View"
@@ -30937,10 +30937,10 @@ const unitData = {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Destroyed Rights, Compulsory Deductions, and Longer Hours",
-                "provenance": "From Social Policy in the Third Reich by Tim Mason, published in 1993.",
+                "provenance": "From a modern labour history of wages, working hours, and workers’ rights in Nazi Germany.",
                 "content": "The claim that German workers experienced a higher standard of living under National Socialism is thoroughly misleading. In return for full employment, workers surrendered all basic rights and freedoms. Real wages remained below 1928 levels while compulsory deductions for the Labour Front, winter relief, and state insurance consumed up to thirty percent of pay packets. Furthermore, the average working week rose from forty-three hours in 1933 to forty-seven hours in 1939. Stripped of the right to strike and tied to their jobs by the Labour Book, workers suffered declining living standards.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_i2.mp3",
-                "studio_voice_label": "Historian 2 · Tim Mason"
+                "studio_voice_label": "Historian 2 · Workers’ Rights View"
               }
             ],
             "sources": [
@@ -30981,7 +30981,7 @@ const unitData = {
                 "content": "Among industrial workers there is deep bitterness over the relentless speedup of production and the hollowness of pay packets. Since independent trade unions and the right to strike were crushed, workers stand defenceless before management. Hourly wage rates remain frozen while compulsory deductions—German Labour Front dues, Winter Relief, air-raid league fees, and insurance—swallow between twenty and thirty percent of gross earnings. Working hours in metal and armaments plants now reach forty-eight to fifty-four hours a week, and under the compulsory Work Book (Arbeitsbuch) no skilled man may leave his post for better pay."
               }
             ],
-            "examiner_tip": "Explain how the historians measured \"standard of living\" using different indicators and primary sources: Grunberger (Interpretation 1) weighted employment security and DAF/KdF leisure records like Source B, while Mason (Interpretation 2) weighted net wages, working hours, and labour-control evidence like Source C. Explain WHY they differ using the weight/selection of historical evidence (not just repeating Q3(b) or blaming historian \"bias\").",
+            "examiner_tip": "Explain how the historians measured \"standard of living\" using different indicators and primary sources: Interpretation 1 weighted employment security and DAF/KdF leisure records like Source B, while Interpretation 2 weighted net wages, working hours, and labour-control evidence like Source C. Explain WHY they differ using the weight/selection of historical evidence (not just repeating Q3(b) or blaming historian \"bias\").",
             "scaffolding": {
               "acronym": "AO4 Why Interpretations Differ: Evidence Weighting & Source Linkage (5 mins)",
               "button_label": "Sentence Starters & Source-Link Checklist",
@@ -31041,7 +31041,7 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Full Employment and Strength Through Joy Benefits",
-                "provenance": "From A Social History of the Third Reich by Richard Grunberger, published in 1971.",
+                "provenance": "From a modern social history of employment and leisure schemes in Nazi Germany.",
                 "content": "For the vast majority of German industrial workers, the Nazi era brought tangible improvements in everyday life. Unemployment was eliminated within four years, replacing the terror of the Great Depression with guaranteed employment and steady earnings. Through the ‘Strength Through Joy’ (KdF) organization, millions of ordinary workers enjoyed subsidised theatre tickets, sports facilities, and cruise holidays to Norway and Italy that had previously been the exclusive preserve of the rich. The ‘Beauty of Labour’ campaign renovated factory canteens, washrooms, and ventilation, creating genuinely improved working conditions.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_i1.mp3",
                 "studio_voice_label": "Historian 1 · KdF & Employment View"
@@ -31050,10 +31050,10 @@ const unitData = {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Destroyed Rights, Compulsory Deductions, and Longer Hours",
-                "provenance": "From Social Policy in the Third Reich by Tim Mason, published in 1993.",
+                "provenance": "From a modern labour history of wages, working hours, and workers’ rights in Nazi Germany.",
                 "content": "The claim that German workers experienced a higher standard of living under National Socialism is thoroughly misleading. In return for full employment, workers surrendered all basic rights and freedoms. Real wages remained below 1928 levels while compulsory deductions for the Labour Front, winter relief, and state insurance consumed up to thirty percent of pay packets. Furthermore, the average working week rose from forty-three hours in 1933 to forty-seven hours in 1939. Stripped of the right to strike and tied to their jobs by the Labour Book, workers suffered declining living standards.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_i2.mp3",
-                "studio_voice_label": "Historian 2 · Tim Mason"
+                "studio_voice_label": "Historian 2 · Workers’ Rights View"
               }
             ],
             "sources": [
@@ -31094,7 +31094,7 @@ const unitData = {
                 "content": "Among industrial workers there is deep bitterness over the relentless speedup of production and the hollowness of pay packets. Since independent trade unions and the right to strike were crushed, workers stand defenceless before management. Hourly wage rates remain frozen while compulsory deductions—German Labour Front dues, Winter Relief, air-raid league fees, and insurance—swallow between twenty and thirty percent of gross earnings. Working hours in metal and armaments plants now reach forty-eight to fifty-four hours a week, and under the compulsory Work Book (Arbeitsbuch) no skilled man may leave his post for better pay."
               }
             ],
-            "examiner_tip": "Differentiate by baseline and sector: compared with 1928 Weimar prosperity or skilled union freedom, Mason (Interpretation 2) is right that workers lost autonomy and worked harder; compared with 1932 breadlines—and in skilled armaments plants—Grunberger (Interpretation 1) captures why regular wages and KdF mattered. 2024+ Mark-Scheme Rule: you MUST cover at least THREE distinct aspects of content (do not just rely on the two interpretations) or your essay is capped at 11/16 (Level 3); one-sided or text-only answers are capped in Level 2 (5–8 marks). Treat both as modern historians’ arguments—NEVER criticise them as primary sources (\"they weren’t there\").",
+            "examiner_tip": "Differentiate by baseline and sector: compared with 1928 Weimar prosperity or skilled union freedom, Interpretation 2 is right that workers lost autonomy and worked harder; compared with 1932 breadlines—and in skilled armaments plants—Interpretation 1 captures why regular wages and KdF mattered. 2024+ Mark-Scheme Rule: you MUST cover at least THREE distinct aspects of content (do not just rely on the two interpretations) or your essay is capped at 11/16 (Level 3); one-sided or text-only answers are capped in Level 2 (5–8 marks). Treat both as modern historians’ arguments—NEVER criticise them as primary sources (\"they weren’t there\").",
             "scaffolding": {
               "acronym": "AO4 Evaluative Verdict: Weigh Both Views + Own Knowledge + Criteria (25 mins)",
               "button_label": "Writing Frame & Word Bank",
@@ -31133,7 +31133,7 @@ const unitData = {
                 "Reached a sustained, criteria-led overall judgement with accurate specialist terminology (4/4 SPaG)."
               ]
             },
-            "model": "<p>I largely agree with Interpretation 2 that workers paid a heavy price in lost rights, longer hours, and restricted consumption, although Interpretation 1 rightly shows why restoring steady jobs and subsidised leisure reconciled many families after the Depression.</p><p>Interpretation 2 offers a convincing critique when measuring workers' freedom and real purchasing power. Tim Mason dismisses Nazi boasts of higher living standards as \"thoroughly misleading\" because workers \"surrendered all basic rights\", saw compulsory deductions take \"up to thirty percent of pay packets\", and worked \"forty-seven hours in 1939\" while tied by the Labour Book. From my own knowledge, SA and SS squads abolished trade unions on 2 May 1933 and enrolled over twenty million workers in Robert Ley's DAF, which outlawed strikes and froze wage rates while 1935 employment workbooks blocked job mobility. Moreover, compulsory 5-mark weekly deductions for the <em>Volkswagen</em> savings scheme saw 336,000 workers receive zero cars when factories switched to military vehicles, while Göring's 1936 Four-Year Plan ('guns before butter') pushed factory weeks towards forty-nine hours and rationed or curbed butter, meat, and fruit. Mason conveys this sharp critique through forceful, demythologising language (\"thoroughly misleading\", \"surrendered\", \"stripped\") that exposes coercion behind Nazi propaganda.</p><p>Nevertheless, Interpretation 1 supplies crucial balance by explaining why workers did not revolt. Richard Grunberger argues eliminating unemployment replaced \"the terror of the Great Depression with guaranteed employment and steady earnings\", while Strength Through Joy (KdF) and Beauty of Labour brought \"tangible improvements\". Contextual knowledge confirms registered unemployment fell from over six million to under 300,000 by 1939 through 3,500 kilometres of autobahns, compulsory RAD service, conscription expanding the army to 1.4 million, and 26 billion marks in arms spending (though 'invisible unemployment' excluded Jews and women). Meanwhile, KdF provided cheap theatre tickets, hikes, and Madeira or Norway cruises, and Beauty of Labour upgraded washrooms and canteens—even if workers often cleaned unpaid after shifts. Grunberger conveys this pragmatic perspective through positive, everyday phrasing (\"tangible improvements\", \"steady earnings\").</p><p>Overall, while steady jobs and KdF perks eased Depression misery (Interpretation 1), Interpretation 2 is stronger: losing trade unions, working nearly forty-nine hours a week under autarky shortages, and paying deductions for undelivered goods meant real working-class living standards declined.</p>",
+            "model": "<p>I largely agree with Interpretation 2 that workers paid a heavy price in lost rights, longer hours, and restricted consumption, although Interpretation 1 rightly shows why restoring steady jobs and subsidised leisure reconciled many families after the Depression.</p><p>Interpretation 2 offers a convincing critique when measuring workers' freedom and real purchasing power. the historian in Interpretation 2 dismisses Nazi boasts of higher living standards as \"thoroughly misleading\" because workers \"surrendered all basic rights\", saw compulsory deductions take \"up to thirty percent of pay packets\", and worked \"forty-seven hours in 1939\" while tied by the Labour Book. From my own knowledge, SA and SS squads abolished trade unions on 2 May 1933 and enrolled over twenty million workers in Robert Ley's DAF, which outlawed strikes and froze wage rates while 1935 employment workbooks blocked job mobility. Moreover, compulsory 5-mark weekly deductions for the <em>Volkswagen</em> savings scheme saw 336,000 workers receive zero cars when factories switched to military vehicles, while Göring's 1936 Four-Year Plan ('guns before butter') pushed factory weeks towards forty-nine hours and rationed or curbed butter, meat, and fruit. the interpretation conveys this sharp critique through forceful, demythologising language (\"thoroughly misleading\", \"surrendered\", \"stripped\") that exposes coercion behind Nazi propaganda.</p><p>Nevertheless, Interpretation 1 supplies crucial balance by explaining why workers did not revolt. the historian in Interpretation 1 argues eliminating unemployment replaced \"the terror of the Great Depression with guaranteed employment and steady earnings\", while Strength Through Joy (KdF) and Beauty of Labour brought \"tangible improvements\". Contextual knowledge confirms registered unemployment fell from over six million to under 300,000 by 1939 through 3,500 kilometres of autobahns, compulsory RAD service, conscription expanding the army to 1.4 million, and 26 billion marks in arms spending (though 'invisible unemployment' excluded Jews and women). Meanwhile, KdF provided cheap theatre tickets, hikes, and Madeira or Norway cruises, and Beauty of Labour upgraded washrooms and canteens—even if workers often cleaned unpaid after shifts. the interpretation conveys this pragmatic perspective through positive, everyday phrasing (\"tangible improvements\", \"steady earnings\").</p><p>Overall, while steady jobs and KdF perks eased Depression misery (Interpretation 1), Interpretation 2 is stronger: losing trade unions, working nearly forty-nine hours a week under autarky shortages, and paying deductions for undelivered goods meant real working-class living standards declined.</p>",
             "model_tiers": {
               "tier_4m": {
                 "title": "4/16 Basic Description",
@@ -31154,7 +31154,7 @@ const unitData = {
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>I largely agree with Interpretation 2 that workers paid a heavy price in lost rights, longer hours, and restricted consumption, although Interpretation 1 rightly shows why restoring steady jobs and subsidised leisure reconciled many families after the Depression.</p><p>Interpretation 2 offers a convincing critique when measuring workers' freedom and real purchasing power. Tim Mason dismisses Nazi boasts of higher living standards as \"thoroughly misleading\" because workers \"surrendered all basic rights\", saw compulsory deductions take \"up to thirty percent of pay packets\", and worked \"forty-seven hours in 1939\" while tied by the Labour Book. From my own knowledge, SA and SS squads abolished trade unions on 2 May 1933 and enrolled over twenty million workers in Robert Ley's DAF, which outlawed strikes and froze wage rates while 1935 employment workbooks blocked job mobility. Moreover, compulsory 5-mark weekly deductions for the <em>Volkswagen</em> savings scheme saw 336,000 workers receive zero cars when factories switched to military vehicles, while Göring's 1936 Four-Year Plan ('guns before butter') pushed factory weeks towards forty-nine hours and rationed or curbed butter, meat, and fruit. Mason conveys this sharp critique through forceful, demythologising language (\"thoroughly misleading\", \"surrendered\", \"stripped\") that exposes coercion behind Nazi propaganda.</p><p>Nevertheless, Interpretation 1 supplies crucial balance by explaining why workers did not revolt. Richard Grunberger argues eliminating unemployment replaced \"the terror of the Great Depression with guaranteed employment and steady earnings\", while Strength Through Joy (KdF) and Beauty of Labour brought \"tangible improvements\". Contextual knowledge confirms registered unemployment fell from over six million to under 300,000 by 1939 through 3,500 kilometres of autobahns, compulsory RAD service, conscription expanding the army to 1.4 million, and 26 billion marks in arms spending (though 'invisible unemployment' excluded Jews and women). Meanwhile, KdF provided cheap theatre tickets, hikes, and Madeira or Norway cruises, and Beauty of Labour upgraded washrooms and canteens—even if workers often cleaned unpaid after shifts. Grunberger conveys this pragmatic perspective through positive, everyday phrasing (\"tangible improvements\", \"steady earnings\").</p><p>Overall, while steady jobs and KdF perks eased Depression misery (Interpretation 1), Interpretation 2 is stronger: losing trade unions, working nearly forty-nine hours a week under autarky shortages, and paying deductions for undelivered goods meant real working-class living standards declined.</p>",
+                "text": "<p>I largely agree with Interpretation 2 that workers paid a heavy price in lost rights, longer hours, and restricted consumption, although Interpretation 1 rightly shows why restoring steady jobs and subsidised leisure reconciled many families after the Depression.</p><p>Interpretation 2 offers a convincing critique when measuring workers' freedom and real purchasing power. the historian in Interpretation 2 dismisses Nazi boasts of higher living standards as \"thoroughly misleading\" because workers \"surrendered all basic rights\", saw compulsory deductions take \"up to thirty percent of pay packets\", and worked \"forty-seven hours in 1939\" while tied by the Labour Book. From my own knowledge, SA and SS squads abolished trade unions on 2 May 1933 and enrolled over twenty million workers in Robert Ley's DAF, which outlawed strikes and froze wage rates while 1935 employment workbooks blocked job mobility. Moreover, compulsory 5-mark weekly deductions for the <em>Volkswagen</em> savings scheme saw 336,000 workers receive zero cars when factories switched to military vehicles, while Göring's 1936 Four-Year Plan ('guns before butter') pushed factory weeks towards forty-nine hours and rationed or curbed butter, meat, and fruit. the interpretation conveys this sharp critique through forceful, demythologising language (\"thoroughly misleading\", \"surrendered\", \"stripped\") that exposes coercion behind Nazi propaganda.</p><p>Nevertheless, Interpretation 1 supplies crucial balance by explaining why workers did not revolt. the historian in Interpretation 1 argues eliminating unemployment replaced \"the terror of the Great Depression with guaranteed employment and steady earnings\", while Strength Through Joy (KdF) and Beauty of Labour brought \"tangible improvements\". Contextual knowledge confirms registered unemployment fell from over six million to under 300,000 by 1939 through 3,500 kilometres of autobahns, compulsory RAD service, conscription expanding the army to 1.4 million, and 26 billion marks in arms spending (though 'invisible unemployment' excluded Jews and women). Meanwhile, KdF provided cheap theatre tickets, hikes, and Madeira or Norway cruises, and Beauty of Labour upgraded washrooms and canteens—even if workers often cleaned unpaid after shifts. the interpretation conveys this pragmatic perspective through positive, everyday phrasing (\"tangible improvements\", \"steady earnings\").</p><p>Overall, while steady jobs and KdF perks eased Depression misery (Interpretation 1), Interpretation 2 is stronger: losing trade unions, working nearly forty-nine hours a week under autarky shortages, and paying deductions for undelivered goods meant real working-class living standards declined.</p>",
                 "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Masterful comparison of 1928-versus-1932 economic baselines, verbatim textual integration, analysis of authorial tone, and sector-differentiated judgement."
               }
             },
@@ -31175,7 +31175,7 @@ const unitData = {
             "interpNum": "1",
             "isInterp": true,
             "title": "Interpretation 1: Full Employment and Strength Through Joy Benefits",
-            "provenance": "From A Social History of the Third Reich by Richard Grunberger, published in 1971.",
+            "provenance": "From a modern social history of employment and leisure schemes in Nazi Germany.",
             "content": "For the vast majority of German industrial workers, the Nazi era brought tangible improvements in everyday life. Unemployment was eliminated within four years, replacing the terror of the Great Depression with guaranteed employment and steady earnings. Through the ‘Strength Through Joy’ (KdF) organization, millions of ordinary workers enjoyed subsidised theatre tickets, sports facilities, and cruise holidays to Norway and Italy that had previously been the exclusive preserve of the rich. The ‘Beauty of Labour’ campaign renovated factory canteens, washrooms, and ventilation, creating genuinely improved working conditions.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_i1.mp3",
             "studio_voice_label": "Historian 1 · KdF & Employment View"
@@ -31184,10 +31184,10 @@ const unitData = {
             "interpNum": "2",
             "isInterp": true,
             "title": "Interpretation 2: Destroyed Rights, Compulsory Deductions, and Longer Hours",
-            "provenance": "From Social Policy in the Third Reich by Tim Mason, published in 1993.",
+            "provenance": "From a modern labour history of wages, working hours, and workers’ rights in Nazi Germany.",
             "content": "The claim that German workers experienced a higher standard of living under National Socialism is thoroughly misleading. In return for full employment, workers surrendered all basic rights and freedoms. Real wages remained below 1928 levels while compulsory deductions for the Labour Front, winter relief, and state insurance consumed up to thirty percent of pay packets. Furthermore, the average working week rose from forty-three hours in 1933 to forty-seven hours in 1939. Stripped of the right to strike and tied to their jobs by the Labour Book, workers suffered declining living standards.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_i2.mp3",
-            "studio_voice_label": "Historian 2 · Tim Mason"
+            "studio_voice_label": "Historian 2 · Workers’ Rights View"
           }
         ],
         "supporting_sources": [
@@ -32083,8 +32083,8 @@ const unitData = {
                 "phase": "Phase 2: Stages 4–5 & Sources C–E / Interpretations (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 (9–10 Nov 1938 Kristallnacht pogrom—267+ synagogues burned, 7,500 shops smashed, 30,000 Jewish men sent to camps—followed by Göring’s 1bn-mark fine, forced Aryanisation, and Heydrich’s emigration office), inspect Sources D–E, and compare Interpretations 1 & 2 (Saul Friedländer vs Ian Kershaw).",
-                "instruction": "Read Stages 4–5 (9–10 Nov 1938 Kristallnacht pogrom—267+ synagogues burned, 7,500 shops smashed, 30,000 Jewish men sent to camps—followed by Göring’s 1bn-mark fine, forced Aryanisation, and Heydrich’s emigration office), inspect Sources D–E, and compare Interpretations 1 & 2 (Saul Friedländer vs Ian Kershaw)."
+                "activity": "Read Stages 4–5 (9–10 Nov 1938 Kristallnacht pogrom—267+ synagogues burned, 7,500 shops smashed, 30,000 Jewish men sent to camps—followed by Göring’s 1bn-mark fine, forced Aryanisation, and Heydrich’s emigration office), inspect Sources D–E, and compare Interpretations 1 & 2 (the historian in Interpretation 1 vs the historian).",
+                "instruction": "Read Stages 4–5 (9–10 Nov 1938 Kristallnacht pogrom—267+ synagogues burned, 7,500 shops smashed, 30,000 Jewish men sent to camps—followed by Göring’s 1bn-mark fine, forced Aryanisation, and Heydrich’s emigration office), inspect Sources D–E, and compare Interpretations 1 & 2 (the historian in Interpretation 1 vs the historian)."
               },
               {
                 "phase": "Phase 3: Edexcel Paper 3 Exam Practice (20 mins)",
@@ -33114,22 +33114,22 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Coordinated State Pogrom from Above",
-                "provenance": "From Nazi Germany and the Jews: The Years of Persecution, 1933–1939 by Saul Friedländer, published in 1997.",
+                "provenance": "From a modern history of state-directed antisemitic persecution in Nazi Germany.",
                 "content": "The anti-Semitic violence of Kristallnacht was a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA, aiming to force Jewish families into absolute economic and physical isolation. Far from being an unplanned riot, state police and fire brigades acted under strict central directives to allow synagogues to burn while protecting neighbouring non-Jewish property, followed immediately by mass Gestapo arrests to compel Jewish emigration.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Saul Friedländer"
+                "studio_voice_label": "Historian 1 · State Pogrom View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Public Shock Silenced by Gestapo Terror",
-                "provenance": "From Popular Opinion and Political Dissent in the Third Reich by Ian Kershaw, published in 1983.",
+                "provenance": "From a modern social study of German public opinion and Gestapo repression.",
                 "content": "While the state-controlled press portrayed the violence of Kristallnacht as a spontaneous outburst of public anger, many ordinary Germans watched the destruction with deep alarm, concern, and disapproval. However, they remained completely silent and conformed to the regime's actions solely out of terror of the Gestapo and fear of immediate arrest.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i2.mp3",
                 "studio_voice_label": "Historian 2 · Public Reaction View"
               }
             ],
-            "examiner_tip": "Identify the contrasting analytical focus: Friedländer (Interpretation 1) focuses on top-down state planning and execution by Goebbels, the SA, and the Gestapo, whereas Kershaw (Interpretation 2) focuses on ordinary Germans' private disapproval and terror-induced silence. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
+            "examiner_tip": "Identify the contrasting analytical focus: Interpretation 1 focuses on top-down state planning and execution by Goebbels, the SA, and the Gestapo, whereas Interpretation 2 focuses on ordinary Germans' private disapproval and terror-induced silence. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
             "scaffolding": {
               "acronym": "AO4 Interpretation Difference: Contrast + Paired Quotes (5 mins)",
               "button_label": "Sentence Starters & AO4 Checklist",
@@ -33188,16 +33188,16 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Coordinated State Pogrom from Above",
-                "provenance": "From Nazi Germany and the Jews: The Years of Persecution, 1933–1939 by Saul Friedländer, published in 1997.",
+                "provenance": "From a modern history of state-directed antisemitic persecution in Nazi Germany.",
                 "content": "The anti-Semitic violence of Kristallnacht was a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA, aiming to force Jewish families into absolute economic and physical isolation. Far from being an unplanned riot, state police and fire brigades acted under strict central directives to allow synagogues to burn while protecting neighbouring non-Jewish property, followed immediately by mass Gestapo arrests to compel Jewish emigration.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Saul Friedländer"
+                "studio_voice_label": "Historian 1 · State Pogrom View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Public Shock Silenced by Gestapo Terror",
-                "provenance": "From Popular Opinion and Political Dissent in the Third Reich by Ian Kershaw, published in 1983.",
+                "provenance": "From a modern social study of German public opinion and Gestapo repression.",
                 "content": "While the state-controlled press portrayed the violence of Kristallnacht as a spontaneous outburst of public anger, many ordinary Germans watched the destruction with deep alarm, concern, and disapproval. However, they remained completely silent and conformed to the regime's actions solely out of terror of the Gestapo and fear of immediate arrest.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i2.mp3",
                 "studio_voice_label": "Historian 2 · Public Reaction View"
@@ -33235,7 +33235,7 @@ const unitData = {
                 "content": "The devastation committed in Frankfurt since yesterday morning is beyond description. Gangs of young men armed with iron bars and clubs, clearly directed by party leaders, smashed every Jewish shopfront in the city centre. Synagogues have been reduced to smoking shells, their holy scrolls dragged into gutters and torched while police looked on passively and prevented anyone from intervening.\nMore horrifying still is the systematic man-hunt. Thousands of respectable citizens, doctors, lawyers, and merchants, have been dragged from their beds at dawn and marched under armed SS guard to the railway station for deportation to Buchenwald. The local German population watched in stunned silence; while few dared to speak out for fear of the Gestapo, I saw no signs of popular enthusiasm or spontaneous approval."
               }
             ],
-            "examiner_tip": "Link Friedländer (Interpretation 1) directly to central regime command documents like Heydrich's teleprinter in Source B, and link Kershaw (Interpretation 2) directly to foreign diplomatic / public-mood observations like Smallbones's Frankfurt dispatch in Source C. Explain WHY they differ using the weight/selection of historical evidence (not just repeating Q3(b) or blaming historian \"bias\").",
+            "examiner_tip": "Link Interpretation 1 directly to central regime command documents like Heydrich's teleprinter in Source B, and link Interpretation 2 directly to foreign diplomatic / public-mood observations like Smallbones's Frankfurt dispatch in Source C. Explain WHY they differ using the weight/selection of historical evidence (not just repeating Q3(b) or blaming historian \"bias\").",
             "scaffolding": {
               "acronym": "AO4 Why Interpretations Differ: Evidence Weighting & Source Linkage (5 mins)",
               "button_label": "Sentence Starters & Source-Link Checklist",
@@ -33294,16 +33294,16 @@ const unitData = {
                 "interpNum": "1",
                 "isInterp": true,
                 "title": "Interpretation 1: Coordinated State Pogrom from Above",
-                "provenance": "From Nazi Germany and the Jews: The Years of Persecution, 1933–1939 by Saul Friedländer, published in 1997.",
+                "provenance": "From a modern history of state-directed antisemitic persecution in Nazi Germany.",
                 "content": "The anti-Semitic violence of Kristallnacht was a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA, aiming to force Jewish families into absolute economic and physical isolation. Far from being an unplanned riot, state police and fire brigades acted under strict central directives to allow synagogues to burn while protecting neighbouring non-Jewish property, followed immediately by mass Gestapo arrests to compel Jewish emigration.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · Saul Friedländer"
+                "studio_voice_label": "Historian 1 · State Pogrom View"
               },
               {
                 "interpNum": "2",
                 "isInterp": true,
                 "title": "Interpretation 2: Public Shock Silenced by Gestapo Terror",
-                "provenance": "From Popular Opinion and Political Dissent in the Third Reich by Ian Kershaw, published in 1983.",
+                "provenance": "From a modern social study of German public opinion and Gestapo repression.",
                 "content": "While the state-controlled press portrayed the violence of Kristallnacht as a spontaneous outburst of public anger, many ordinary Germans watched the destruction with deep alarm, concern, and disapproval. However, they remained completely silent and conformed to the regime's actions solely out of terror of the Gestapo and fear of immediate arrest.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i2.mp3",
                 "studio_voice_label": "Historian 2 · Public Reaction View"
@@ -33341,7 +33341,7 @@ const unitData = {
                 "content": "The devastation committed in Frankfurt since yesterday morning is beyond description. Gangs of young men armed with iron bars and clubs, clearly directed by party leaders, smashed every Jewish shopfront in the city centre. Synagogues have been reduced to smoking shells, their holy scrolls dragged into gutters and torched while police looked on passively and prevented anyone from intervening.\nMore horrifying still is the systematic man-hunt. Thousands of respectable citizens, doctors, lawyers, and merchants, have been dragged from their beds at dawn and marched under armed SS guard to the railway station for deportation to Buchenwald. The local German population watched in stunned silence; while few dared to speak out for fear of the Gestapo, I saw no signs of popular enthusiasm or spontaneous approval."
               }
             ],
-            "examiner_tip": "Test Kershaw's claim carefully: while many middle-class Germans disliked wanton street vandalism, asserting they conformed \"solely out of terror\" overlooks five years of antisemitic indoctrination, looting crowds, and active state orchestration from above (Interpretation 1). 2024+ Mark-Scheme Rule: you MUST cover at least THREE distinct aspects of content (do not just rely on the two interpretations) or your essay is capped at 11/16 (Level 3); one-sided or text-only answers are capped in Level 2 (5–8 marks). Treat both as modern historians’ arguments—NEVER criticise them as primary sources (\"they weren’t there\").",
+            "examiner_tip": "Test the historian's claim carefully: while many middle-class Germans disliked wanton street vandalism, asserting they conformed \"solely out of terror\" overlooks five years of antisemitic indoctrination, looting crowds, and active state orchestration from above (Interpretation 1). 2024+ Mark-Scheme Rule: you MUST cover at least THREE distinct aspects of content (do not just rely on the two interpretations) or your essay is capped at 11/16 (Level 3); one-sided or text-only answers are capped in Level 2 (5–8 marks). Treat both as modern historians’ arguments—NEVER criticise them as primary sources (\"they weren’t there\").",
             "scaffolding": {
               "acronym": "AO4 Evaluative Verdict: Weigh Both Views + Own Knowledge + Criteria (25 mins)",
               "button_label": "Writing Frame & Word Bank",
@@ -33380,7 +33380,7 @@ const unitData = {
                 "Reached a sustained, criteria-led overall judgement with accurate specialist terminology (4/4 SPaG)."
               ]
             },
-            "model": "<p>I agree with Interpretation 2 only to a limited extent: while it rightly demolishes Nazi propaganda claiming spontaneous public fury and notes genuine shock among many bystanders, Interpretation 1 better explains the pogrom's top-down purpose, and fear was not the sole reason Germans complied.</p><p>Interpretation 2 has real merit in showing that many ordinary Germans did not cheer the November violence. Ian Kershaw rightly observes that Nazi newspapers faked \"a spontaneous outburst of public anger\", whereas \"many ordinary Germans watched the destruction with deep alarm, concern, and disapproval.\" Contextual knowledge confirms conservative citizens disliked open street lawlessness, and anyone helping Jewish neighbours risked Gestapo arrest and indefinite <em>Schutzhaft</em> in concentration camps. However, claiming Germans stayed silent \"solely out of terror of the Gestapo\" overstates public innocence: five years of state anti-Semitism—from the April 1933 boycott and 1935 Nuremberg Laws stripping citizenship to school racial indoctrination—had normalised exclusion, while many opportunistic Germans joined looting or bought confiscated Jewish businesses cheaply under compulsory 'Aryanisation'. Kershaw conveys exculpatory sympathy through sweeping, absolute wording (\"completely silent\", \"solely out of terror\") focused on civilian intimidation.</p><p>By contrast, Interpretation 1 gives the decisive explanation of how and why <em>Kristallnacht</em> occurred. Saul Friedländer demonstrates it was \"a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA\" to force economic isolation and emigration. From my own knowledge, exploiting Herschel Grynszpan's shooting of a Paris diplomat, Goebbels unleashed plainclothes SA and SS mobs on 9–10 November 1938 while Heydrich ordered police not to intervene. Stormtroopers smashed 7,500 Jewish shops, burned over 1,000 synagogues, murdered 91 Jews, and interned 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. Immediately afterward, Hermann Göring seized insurance payouts, levied a one-billion-mark fine, expelled Jewish children from state schools, and enforced 'Aryanisation', pushing roughly half of Germany's 500,000 Jews abroad penniless via Heydrich's Reich Office for Jewish Emigration. Friedländer conveys state culpability clearly through precise, clinical terms (\"highly coordinated, systematic operation\", \"strict central directives\").</p><p>Overall, while Interpretation 2 exposes Nazi lies about popular fury and highlights real Gestapo fear, Interpretation 1 is stronger overall: <em>Kristallnacht</em> was fundamentally a top-down state assault aimed at forced emigration, enabled by both fear and growing public indifference.</p>",
+            "model": "<p>I agree with Interpretation 2 only to a limited extent: while it rightly demolishes Nazi propaganda claiming spontaneous public fury and notes genuine shock among many bystanders, Interpretation 1 better explains the pogrom's top-down purpose, and fear was not the sole reason Germans complied.</p><p>Interpretation 2 has real merit in showing that many ordinary Germans did not cheer the November violence. the historian rightly observes that Nazi newspapers faked \"a spontaneous outburst of public anger\", whereas \"many ordinary Germans watched the destruction with deep alarm, concern, and disapproval.\" Contextual knowledge confirms conservative citizens disliked open street lawlessness, and anyone helping Jewish neighbours risked Gestapo arrest and indefinite <em>Schutzhaft</em> in concentration camps. However, claiming Germans stayed silent \"solely out of terror of the Gestapo\" overstates public innocence: five years of state anti-Semitism—from the April 1933 boycott and 1935 Nuremberg Laws stripping citizenship to school racial indoctrination—had normalised exclusion, while many opportunistic Germans joined looting or bought confiscated Jewish businesses cheaply under compulsory 'Aryanisation'. the interpretation conveys exculpatory sympathy through sweeping, absolute wording (\"completely silent\", \"solely out of terror\") focused on civilian intimidation.</p><p>By contrast, Interpretation 1 gives the decisive explanation of how and why <em>Kristallnacht</em> occurred. the historian in Interpretation 1 demonstrates it was \"a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA\" to force economic isolation and emigration. From my own knowledge, exploiting Herschel Grynszpan's shooting of a Paris diplomat, Goebbels unleashed plainclothes SA and SS mobs on 9–10 November 1938 while Heydrich ordered police not to intervene. Stormtroopers smashed 7,500 Jewish shops, burned over 1,000 synagogues, murdered 91 Jews, and interned 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. Immediately afterward, Hermann Göring seized insurance payouts, levied a one-billion-mark fine, expelled Jewish children from state schools, and enforced 'Aryanisation', pushing roughly half of Germany's 500,000 Jews abroad penniless via Heydrich's Reich Office for Jewish Emigration. the interpretation conveys state culpability clearly through precise, clinical terms (\"highly coordinated, systematic operation\", \"strict central directives\").</p><p>Overall, while Interpretation 2 exposes Nazi lies about popular fury and highlights real Gestapo fear, Interpretation 1 is stronger overall: <em>Kristallnacht</em> was fundamentally a top-down state assault aimed at forced emigration, enabled by both fear and growing public indifference.</p>",
             "model_tiers": {
               "tier_4m": {
                 "title": "4/16 Basic Description",
@@ -33401,8 +33401,8 @@ const unitData = {
                 "score": "16 / 16 Marks",
                 "level": "Level 4 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>I agree with Interpretation 2 only to a limited extent: while it rightly demolishes Nazi propaganda claiming spontaneous public fury and notes genuine shock among many bystanders, Interpretation 1 better explains the pogrom's top-down purpose, and fear was not the sole reason Germans complied.</p><p>Interpretation 2 has real merit in showing that many ordinary Germans did not cheer the November violence. Ian Kershaw rightly observes that Nazi newspapers faked \"a spontaneous outburst of public anger\", whereas \"many ordinary Germans watched the destruction with deep alarm, concern, and disapproval.\" Contextual knowledge confirms conservative citizens disliked open street lawlessness, and anyone helping Jewish neighbours risked Gestapo arrest and indefinite <em>Schutzhaft</em> in concentration camps. However, claiming Germans stayed silent \"solely out of terror of the Gestapo\" overstates public innocence: five years of state anti-Semitism—from the April 1933 boycott and 1935 Nuremberg Laws stripping citizenship to school racial indoctrination—had normalised exclusion, while many opportunistic Germans joined looting or bought confiscated Jewish businesses cheaply under compulsory 'Aryanisation'. Kershaw conveys exculpatory sympathy through sweeping, absolute wording (\"completely silent\", \"solely out of terror\") focused on civilian intimidation.</p><p>By contrast, Interpretation 1 gives the decisive explanation of how and why <em>Kristallnacht</em> occurred. Saul Friedländer demonstrates it was \"a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA\" to force economic isolation and emigration. From my own knowledge, exploiting Herschel Grynszpan's shooting of a Paris diplomat, Goebbels unleashed plainclothes SA and SS mobs on 9–10 November 1938 while Heydrich ordered police not to intervene. Stormtroopers smashed 7,500 Jewish shops, burned over 1,000 synagogues, murdered 91 Jews, and interned 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. Immediately afterward, Hermann Göring seized insurance payouts, levied a one-billion-mark fine, expelled Jewish children from state schools, and enforced 'Aryanisation', pushing roughly half of Germany's 500,000 Jews abroad penniless via Heydrich's Reich Office for Jewish Emigration. Friedländer conveys state culpability clearly through precise, clinical terms (\"highly coordinated, systematic operation\", \"strict central directives\").</p><p>Overall, while Interpretation 2 exposes Nazi lies about popular fury and highlights real Gestapo fear, Interpretation 1 is stronger overall: <em>Kristallnacht</em> was fundamentally a top-down state assault aimed at forced emigration, enabled by both fear and growing public indifference.</p>",
-                "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Penetrating critique of Kershaw's qualifier \"solely\", balanced against Friedländer's top-down model with verbatim quotes, November 1938 precision, and analysis of authorial phrasing."
+                "text": "<p>I agree with Interpretation 2 only to a limited extent: while it rightly demolishes Nazi propaganda claiming spontaneous public fury and notes genuine shock among many bystanders, Interpretation 1 better explains the pogrom's top-down purpose, and fear was not the sole reason Germans complied.</p><p>Interpretation 2 has real merit in showing that many ordinary Germans did not cheer the November violence. the historian rightly observes that Nazi newspapers faked \"a spontaneous outburst of public anger\", whereas \"many ordinary Germans watched the destruction with deep alarm, concern, and disapproval.\" Contextual knowledge confirms conservative citizens disliked open street lawlessness, and anyone helping Jewish neighbours risked Gestapo arrest and indefinite <em>Schutzhaft</em> in concentration camps. However, claiming Germans stayed silent \"solely out of terror of the Gestapo\" overstates public innocence: five years of state anti-Semitism—from the April 1933 boycott and 1935 Nuremberg Laws stripping citizenship to school racial indoctrination—had normalised exclusion, while many opportunistic Germans joined looting or bought confiscated Jewish businesses cheaply under compulsory 'Aryanisation'. the interpretation conveys exculpatory sympathy through sweeping, absolute wording (\"completely silent\", \"solely out of terror\") focused on civilian intimidation.</p><p>By contrast, Interpretation 1 gives the decisive explanation of how and why <em>Kristallnacht</em> occurred. the historian in Interpretation 1 demonstrates it was \"a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA\" to force economic isolation and emigration. From my own knowledge, exploiting Herschel Grynszpan's shooting of a Paris diplomat, Goebbels unleashed plainclothes SA and SS mobs on 9–10 November 1938 while Heydrich ordered police not to intervene. Stormtroopers smashed 7,500 Jewish shops, burned over 1,000 synagogues, murdered 91 Jews, and interned 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. Immediately afterward, Hermann Göring seized insurance payouts, levied a one-billion-mark fine, expelled Jewish children from state schools, and enforced 'Aryanisation', pushing roughly half of Germany's 500,000 Jews abroad penniless via Heydrich's Reich Office for Jewish Emigration. the interpretation conveys state culpability clearly through precise, clinical terms (\"highly coordinated, systematic operation\", \"strict central directives\").</p><p>Overall, while Interpretation 2 exposes Nazi lies about popular fury and highlights real Gestapo fear, Interpretation 1 is stronger overall: <em>Kristallnacht</em> was fundamentally a top-down state assault aimed at forced emigration, enabled by both fear and growing public indifference.</p>",
+                "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Penetrating critique of the historian's qualifier \"solely\", balanced against Interpretation 1's top-down model with verbatim quotes, November 1938 precision, and analysis of authorial phrasing."
               }
             },
             "spag": 4,
@@ -33422,16 +33422,16 @@ const unitData = {
             "interpNum": "1",
             "isInterp": true,
             "title": "Interpretation 1: Coordinated State Pogrom from Above",
-            "provenance": "From Nazi Germany and the Jews: The Years of Persecution, 1933–1939 by Saul Friedländer, published in 1997.",
+            "provenance": "From a modern history of state-directed antisemitic persecution in Nazi Germany.",
             "content": "The anti-Semitic violence of Kristallnacht was a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA, aiming to force Jewish families into absolute economic and physical isolation. Far from being an unplanned riot, state police and fire brigades acted under strict central directives to allow synagogues to burn while protecting neighbouring non-Jewish property, followed immediately by mass Gestapo arrests to compel Jewish emigration.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i1.mp3",
-            "studio_voice_label": "Historian 1 · Saul Friedländer"
+            "studio_voice_label": "Historian 1 · State Pogrom View"
           },
           {
             "interpNum": "2",
             "isInterp": true,
             "title": "Interpretation 2: Public Shock Silenced by Gestapo Terror",
-            "provenance": "From Popular Opinion and Political Dissent in the Third Reich by Ian Kershaw, published in 1983.",
+            "provenance": "From a modern social study of German public opinion and Gestapo repression.",
             "content": "While the state-controlled press portrayed the violence of Kristallnacht as a spontaneous outburst of public anger, many ordinary Germans watched the destruction with deep alarm, concern, and disapproval. However, they remained completely silent and conformed to the regime's actions solely out of terror of the Gestapo and fear of immediate arrest.",
             "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i2.mp3",
             "studio_voice_label": "Historian 2 · Public Reaction View"

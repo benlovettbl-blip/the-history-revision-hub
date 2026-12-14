@@ -6,7 +6,7 @@
  *
  * Standards Enforced:
  * 1. 100% Institutional Neutrality & School Anonymity.
- * 2. Authentic Disciplinary History (Christine Counsell 4-Act Framework).
+ * 2. Authentic Disciplinary History (5-Stage Narrative Enquiry Framework).
  * 3. Real Historical Figures with verified primary records (Zero AI imagery).
  * 4. Clean, universal KEY FIGURE badge.
  * 5. Single Canonical PDF Standard (/pdfs/<unit_id>_textbook.pdf & /pdfs/<unit_id>_pupil_workbook.pdf).

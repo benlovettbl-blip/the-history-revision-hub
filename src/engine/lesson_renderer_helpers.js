@@ -5492,7 +5492,7 @@ export function renderBecauseButSoTaskHTML(task, lessonIndex, tIdx, unitId) {
   const title = task.title || 'The "Because, But, So" Strategy • Sentence Expansion';
   const subtitle =
     task.subtitle ||
-    'Hochman Analytical Framework • Rehearsing Causal, Complex & Consequential Syntax';
+    'Analytical Sentence Craft • Rehearsing Causal, Complex & Consequential Syntax';
   const instruction =
     task.instruction ||
     'Complete each sentence using precise historical evidence to demonstrate causal reasoning, historical complexity, and long-term significance before tackling the exam questions.';
@@ -5541,7 +5541,7 @@ export function renderBecauseButSoTaskHTML(task, lessonIndex, tIdx, unitId) {
             <i class="fa-solid fa-chalkboard-user"></i> <span>Teacher Whiteboard Key</span>
           </button>
           <span style="background: #4f46e5; color: #ffffff; font-size: 0.75rem; font-weight: 700; padding: 5px 10px; border-radius: 6px; text-transform: uppercase; letter-spacing: 0.5px; display: inline-flex; align-items: center; gap: 5px;">
-            <i class="fa-solid fa-feather-pointed" style="color: #a5b4fc;"></i> The Writing Revolution
+            <i class="fa-solid fa-feather-pointed" style="color: #a5b4fc;"></i> Sentence Craft
           </span>
         </div>
       </div>

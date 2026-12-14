@@ -4103,12 +4103,12 @@ export default {
           "interpretations": [
             {
               "label": "Interpretation 1 (German Provocation View)",
-              "author": "Paul Kennedy (1980)",
+              "author": "From a modern naval history of Anglo-German rivalry before 1914",
               "extract": "Admiral von Tirpitz’s Naval Laws of 1898 and 1900 deliberately built a North Sea battlefleet aimed straight at Britain’s maritime lifeline. Because island Britain imported over sixty percent of its food by sea, London had no choice but to answer Germany’s direct naval challenge."
             },
             {
               "label": "Interpretation 2 (Shared Security-Dilemma View)",
-              "author": "Christopher Clark (2012)",
+              "author": "From a modern diplomatic history of the pre-1914 European arms race",
               "extract": "The naval race was fuelled from both sides. Britain’s launch of HMS Dreadnought in 1906 wiped out old numerical leads overnight, while the 1909 press panic (‘We want eight!’) pressured politicians into heavy warship building even before the failed 1912 Haldane Mission."
             }
           ],
@@ -4943,20 +4943,20 @@ export default {
         "extracts": [
           {
             "label": "Interpretation A • German Provocation",
-            "author": "Historian Paul Kennedy (1980)",
+            "author": "From a modern naval history of Anglo-German rivalry before 1914",
             "text": "“Admiral von Tirpitz’s Naval Laws of 1898 and 1900 deliberately built a North Sea battlefleet aimed straight at Britain’s food lifeline. Because island Britain imported over sixty percent of its food by sea, London had no choice but to answer.”"
           },
           {
             "label": "Interpretation B • Shared Escalation",
-            "author": "Historian Christopher Clark (2012)",
+            "author": "From a modern diplomatic history of the pre-1914 European arms race",
             "text": "“The naval race was fuelled from both sides. Britain’s launch of HMS Dreadnought in 1906 wiped out old leads overnight, while the 1909 panic (‘We want eight!’) pushed spending even before the failed 1912 Haldane talks.”"
           }
         ],
         "step1Heading": "Step 1 • Audit Both Historians Against Your Notes",
         "colHeaders": [
           "Naval Phase",
-          "Proof Backing Kennedy (German Challenge)",
-          "Proof Backing Clark (Shared Spiral)"
+          "Proof Backing Interpretation A (German Challenge)",
+          "Proof Backing Interpretation B (Shared Spiral)"
         ],
         "auditRows": [
           {
@@ -4978,7 +4978,7 @@ export default {
           "tourId": "gw1_l3_src",
           "qrLabel": "Naval Tour",
           "caption": "L. M. Glackens, “No Limit” (Puck Magazine, 1909): admirals pile gold-draining dreadnought chips across a high-stakes table.",
-          "prompt": "After auditing Kennedy and Clark, judge which side bore greater blame for turning North Sea rivalry into war readiness by 1914.",
+          "prompt": "After auditing Interpretations A and B, judge which side bore greater blame for turning North Sea rivalry into war readiness by 1914.",
           "lines": 4
         }
       }

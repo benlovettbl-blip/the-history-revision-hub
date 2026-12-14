@@ -32,7 +32,12 @@ const {
 const { compileKs2IllustratedTextbook } = require('./render_ks2_illustrated_textbook.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
-const WORLD_ILLUSTRATED_V4_UNITS = new Set(['ks2_ancient_egypt']);
+const WORLD_ILLUSTRATED_V4_UNITS = new Set([
+  'ks2_ancient_egypt',
+  'ks2_ancient_greece',
+  'ks2_early_islamic_baghdad',
+  'ks2_maya_civilisation',
+]);
 const RIGHTS_DB_PATH = path.join(ROOT_DIR, 'scripts', 'master_rights_database.json');
 const PUB_PDF_DIR = path.join(ROOT_DIR, 'public', 'pdfs');
 

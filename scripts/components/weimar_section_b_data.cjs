@@ -61,12 +61,12 @@ const WEIMAR_SECTION_B = {
     // Page 17: Interpretations 1 & 2 and Question 3(b)
     interp1: {
       tag: 'INTERPRETATION 1',
-      author: 'From an account by historian Richard J. Evans, The Coming of the Third Reich (2003)',
+      author: 'From a modern political history of the early Weimar Republic and the rise of extremism.',
       text: '“The gravest challenges confronting the early Weimar Republic were political violence, extremist insurrections, and the open disloyalty of the army. From the outset, the republic was assaulted by armed uprisings from both the extreme left and the extreme right. The Kapp Putsch of March 1920 demonstrated that the regular military could not be relied upon to defend the constitution, while nationalist assassination squads murdered over three hundred political figures, including Foreign Minister Walther Rathenau. It was this violent lawlessness that brought the republic to the verge of collapse.”',
     },
     interp2: {
       tag: 'INTERPRETATION 2',
-      author: 'From an account by historian Mary Fulbrook, A History of Germany 1918–2014 (2014)',
+      author: 'From a modern social and economic history of twentieth-century Germany.',
       text: '“The Weimar Republic was shaken far more profoundly by economic catastrophe than by right-wing putsches. The crippling burden of reparations, exacerbated by the French occupation of the Ruhr in January 1923, triggered hyperinflation that completely destroyed the German currency. The economic collapse wiped out the life savings, pensions, and financial security of the respectable middle class. This alienated millions of ordinary citizens from the democratic system, leaving a permanent legacy of bitterness and cynicism towards the republic.”',
     },
     q3b: {
@@ -150,12 +150,12 @@ const WEIMAR_SECTION_B = {
     // Page 17: Interpretations 1 & 2 and Question 3(b)
     interp1: {
       tag: 'INTERPRETATION 1',
-      author: 'From an account by historian William Carr, A History of Germany 1815–1990 (1991)',
+      author: 'From a modern economic history of the Great Depression and Weimar politics.',
       text: '“The Nazi Party grew into a mass movement primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic. With six million Germans unemployed by 1932, millions of desperate middle-class voters, shopkeepers, and farmers turned to the NSDAP as the only radical alternative to Communism. In a democracy that had collapsed into economic paralysis, it was the despair produced by mass unemployment and Brüning’s wage-cutting policies that drove voters in their millions to support Hitler.”',
     },
     interp2: {
       tag: 'INTERPRETATION 2',
-      author: 'From an account by historian Richard J. Evans, The Coming of the Third Reich (2003)',
+      author: 'From a modern political history of the early Weimar Republic and the rise of extremism.',
       text: '“The rapid growth of Nazi support between 1929 and 1932 cannot be explained solely by economic distress. Other nations suffered mass unemployment without turning to fascism. What set the Nazis apart was their brilliant modern electioneering and Hitler’s magnetic personal appeal. Goebbels orchestrated dynamic campaigns using aeroplanes, radio, and mass rallies, while the uniformed SA stormtroopers provided an intoxicating image of discipline and order on the streets. It was Nazi propaganda and paramilitary energy that captivated voters.”',
     },
     q3b: {
@@ -239,12 +239,12 @@ const WEIMAR_SECTION_B = {
     // Page 17: Interpretations 1 & 2 and Question 3(b)
     interp1: {
       tag: 'INTERPRETATION 1',
-      author: 'From an account by historian David Welch, The Third Reich: Politics and Propaganda (2002)',
+      author: 'From a modern media study of Nazi propaganda and public persuasion.',
       text: '“Nazi propaganda was remarkably successful in winning over the hearts and minds of the German people. Joseph Goebbels understood that propaganda could not rely solely on crude slogans; it had to appeal to existing national traditions and pride. Through the distribution of cheap ‘People’s Radios’, the cinematic spectacles of Leni Riefenstahl, and the euphoric pageantry of the Nuremberg rallies, the regime created a genuine sense of national community (Volksgemeinschaft). For the majority of Germans between 1933 and 1939, conformity was based on genuine enthusiasm and admiration for Hitler rather than state coercion.”',
     },
     interp2: {
       tag: 'INTERPRETATION 2',
-      author: 'From an account by historian Richard J. Evans, The Third Reich in Power (2005)',
+      author: 'From a modern history of policing, surveillance, and state terror in Nazi Germany.',
       text: '“The apparent unity of the German people was fundamentally an illusion created by the omnipresence of the terror state. While Goebbels’ propaganda was loud and relentless, ordinary Germans were far more cynical and detached than official rallies suggested. What truly controlled attitudes was the constant threat of denunciation to the Gestapo, the pervasive network of SS surveillance, and the dread of protective custody in concentration camps like Dachau. Germans did not conform because they believed every word broadcast on the radio; they conformed because speaking out meant arrest, torture, and ruin.”',
     },
     q3b: {
@@ -328,12 +328,12 @@ const WEIMAR_SECTION_B = {
     // Page 17: Interpretations 1 & 2 and Question 3(b)
     interp1: {
       tag: 'INTERPRETATION 1',
-      author: 'From an account by historian Richard Grunberger, A Social History of the Third Reich (1971)',
+      author: 'From a modern social history of employment and leisure schemes in Nazi Germany.',
       text: '“For the vast majority of German industrial workers, the Nazi era brought tangible improvements in everyday life. Unemployment was eliminated within four years, replacing the terror of the Great Depression with guaranteed employment and steady earnings. Through the ‘Strength Through Joy’ (KdF) organization, millions of ordinary workers enjoyed subsidised theatre tickets, sports facilities, and cruise holidays to Norway and Italy that had previously been the exclusive preserve of the rich. The ‘Beauty of Labour’ campaign renovated factory canteens, washrooms, and ventilation, creating genuinely improved working conditions.”',
     },
     interp2: {
       tag: 'INTERPRETATION 2',
-      author: 'From an account by historian Tim Mason, Social Policy in the Third Reich (1993)',
+      author: 'From a modern labour history of wages, working hours, and workers’ rights in Nazi Germany.',
       text: '“The claim that German workers experienced a higher standard of living under National Socialism is thoroughly misleading. In return for full employment, workers surrendered all basic rights and freedoms. Real wages remained below 1928 levels while compulsory deductions for the Labour Front, winter relief, and state insurance consumed up to thirty percent of pay packets. Furthermore, the average working week rose from forty-three hours in 1933 to forty-seven hours in 1939. Stripped of the right to strike and tied to their jobs by the Labour Book, workers suffered declining living standards.”',
     },
     q3b: {

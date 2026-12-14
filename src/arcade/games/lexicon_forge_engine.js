@@ -3,12 +3,12 @@
  * Zero DOM dependencies: shared by the browser Arcade game and Node CI guardrails.
  *
  * Grounded in:
- *  - Ehri (2014) Orthographic Mapping & Share (1995) Self-Teaching
- *  - Graham & Santangelo (2014) Systematic Spelling (ES = 0.94 writing transfer)
- *  - Galuschka et al. (2020) Dyslexia Meta-Analysis (morphology g = 0.80, phonics g = 0.68, orthography g = 0.67)
- *  - Ocal & Ehri (2017) Spelling Pronunciations ("Spellspeak")
- *  - Dixon & Kaminska (1997) & Marsh et al. (2012) Zero-Lure Anti-Interference Rule
- *  - Sweller (2023) Guidance Fading & Cepeda et al. (2006) / Wegener et al. (2023) Spaced Retrieval
+ *  - Orthographic Mapping & Self-Teaching Decoding
+ *  - Systematic Spelling & Morphology Instruction
+ *  - Dyslexia-Friendly Structured Literacy (morphology, phonics, orthography)
+ *  - Spelling Pronunciations ("Spellspeak")
+ *  - Zero-Lure Anti-Interference Rule
+ *  - Guidance Fading & Spaced Retrieval
  */
 
 export const STORAGE_PROGRESS_KEY = 'hh_lexicon_forge_v1';

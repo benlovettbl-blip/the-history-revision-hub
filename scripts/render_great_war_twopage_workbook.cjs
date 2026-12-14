@@ -13,7 +13,7 @@
  *      * Right Recto (pp. 3, 5, 7 — Fluid Content-First, >= 9.0pt, Zero Bottom Write-Up Strips):
  *          - Enq 1 (p. 3): Open 4-Anchor Causation Web + Q-Only Open-Canvas & Source B (Alsace-Lorraine Protest 1871) QR
  *          - Enq 2 (p. 5): Borderless Scramble & Moroccan Tension Living Graph + Samuel Maharero (1904) & Greedy Boy QR
- *          - Enq 3 (p. 7): Historians’ Debate Audit Table (Kennedy 1980 vs Clark 2012) + Puck (1909) No Limit Tour QR
+ *          - Enq 3 (p. 7): Historians’ Debate Audit Table + Puck (1909) No Limit Tour QR
  *  - Pages 8–9 (Sheet 4 Physical Centrefold — Full Colour):
  *      * Anton von Werner (1871 Versailles) vs Albert Bettannier (1887 La Tache Noire) + Zero-Spoiler Clues & Tours A/B
  *  - Pages 10–13 (Enquiries 4–5 × 2 Facing Pages):

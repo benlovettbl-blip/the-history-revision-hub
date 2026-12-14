@@ -282,7 +282,7 @@ export const DEDUCTION_CLOZES = [
   },
 ];
 
-// Epistemic Boundary Registry (Marsh et al., 2012):
+// Epistemic Boundary Registry:
 // Symbolic composite household props vs. Verifiable GCSE archival/historical records
 export const COMPOSITE_PROP_IDS = new Set([
   'courtyard_well_1922',

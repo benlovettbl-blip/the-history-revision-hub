@@ -177,7 +177,7 @@ export function renderSchoolsShowcase() {
         </div>
         <h2 class="schools-section-heading">Why HistoryStep Stands Apart</h2>
         <p class="schools-section-lead">
-          Every resource is authored from historical scholarship and exam-board specifications around Christine Counsell’s story-first discipline—separating uninterrupted reading from deep analytical thinking and low-cost reprographics.
+          Every resource is authored from historical scholarship and exam-board specifications around story-first disciplinary history—separating uninterrupted reading from deep analytical thinking and low-cost reprographics.
         </p>
 
         <div class="schools-pedagogy-grid">

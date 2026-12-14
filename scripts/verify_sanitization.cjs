@@ -54,6 +54,26 @@ const IGNORED_FILES = new Set([
   '.agents/AGENTS.md',
 ]);
 
+function isPedagogySurface(relPath) {
+  return (
+    relPath === 'index.html' ||
+    relPath === 'public/open_evening_display.html' ||
+    relPath === 'public/scheme_of_work.html' ||
+    relPath === 'scripts/generate_guidance_manuals.cjs' ||
+    relPath === 'scripts/generate_scheme_of_work.cjs' ||
+    relPath.startsWith('src/') ||
+    relPath.startsWith('public/history_revision_hub_guidance/') ||
+    relPath.startsWith('public/pedagogy/') ||
+    relPath.startsWith('public/data/')
+  );
+}
+
+const BANNED_EDUCATOR_BRAND_RE =
+  /\b(?:Christine\s+Counsell|Counsell|Alex\s+Quigley|The\s+Writing\s+Revolution|Writing\s+Revolution|Teach\s+Like\s+a\s+Champion|Doug\s+Lemov|Judith\s+Hochman|Natalie\s+Wexler|Dylan\s+Wiliam|Barak\s+Rosenshine|John\s+Sweller|Mary\s+Myatt|Michael\s+Fordham|Daisy\s+Christodoulou|Oliver\s+Caviglioli|Caviglioli\s+SVGs|Caviglioli\s+word\s+diagrams|Caviglioli\s+diagrams|Robert\s+Lacey|Sam\s+Wineburg|Peter\s+Seixas|Ian\s+Dawson|Denis\s+Shemilt|Arthur\s+Chapman|James\s+Woodcock|Rob\s+Coe|Timothy\s+Shanahan|Timothy\s+Rasinski|Dunlosky|Irlen|Satchel\s+One|thedignityofthethingblog|theconfidentteacher\.co\.uk|thewritingrevolution\.org|teachlikeachampion\.org|dylanwiliam\.org|clioetcetera\.com|olicav\.com|shanahanonliteracy\.com)\b/i;
+
+const FALSE_ATTRIBUTION_RE =
+  /(?:From\s+an\s+account\s+by\s+historian\s+|From\s+The\s+Coming\s+of\s+the\s+Third\s+Reich\s+by\s+Richard\s+J\.\s+Evans|Historian\s+(?:Danielle\s+L\.\s+McGuire|David\s+L\.\s+Lewis|Harvard\s+Sitkoff|Clayborne\s+Carson|Christian\s+G\.\s+Appy|Guenter\s+Lewy|Chester\s+Pach|Melvin\s+Small))/i;
+
 const issues = [];
 
 for (const relPath of allFiles) {
@@ -108,6 +128,29 @@ for (const relPath of allFiles) {
       if (/outcomes\s+first\s+group/i.test(line)) {
         issues.push({ file: relPath, line: idx + 1, type: 'ofg', text: line.trim() });
       }
+
+      // Check third-party living educator names, commercial EdTech brands, and personal blogs on app/public surfaces
+      if (isPedagogySurface(relPath)) {
+        const sanitizedLine = line
+          .replace(/["']mode["']\s*:\s*["']caviglioli_svg["']/gi, '')
+          .replace(/\.caviglioli-svg/gi, '');
+        if (BANNED_EDUCATOR_BRAND_RE.test(sanitizedLine)) {
+          issues.push({
+            file: relPath,
+            line: idx + 1,
+            type: 'third_party_educator_brand',
+            text: line.trim(),
+          });
+        }
+        if (FALSE_ATTRIBUTION_RE.test(line)) {
+          issues.push({
+            file: relPath,
+            line: idx + 1,
+            type: 'false_book_attribution',
+            text: line.trim(),
+          });
+        }
+      }
     });
   } catch (err) {
     console.error(`Error reading ${relPath}:`, err.message);
@@ -137,7 +180,7 @@ if (issues.length > 0) {
   process.exit(1);
 } else {
   console.log(
-    '🎉 100% CLEAN: Zero matches for meoncross, teacher lovett, great-great-grandson, cognita, blenheim, or ofg!',
+    '🎉 100% CLEAN: Zero matches for meoncross, teacher lovett, great-great-grandson, cognita, blenheim, ofg, or third-party educator brands!',
   );
   console.log(`===========================================================\n`);
   process.exit(0);

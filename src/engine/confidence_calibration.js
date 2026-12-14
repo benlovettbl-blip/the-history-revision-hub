@@ -5,8 +5,7 @@
  * (Guessing / Fairly Sure / Certain) and end-of-round Calibration Mirror with a
  * local 7-day Caught Trap queue (`hh_calibration_traps_v1`).
  *
- * Grounded in Butterfield & Metcalfe (2001, 2006), Metcalfe & Finn (2011),
- * Butler, Fazio & Marsh (2011), Bjork & Bjork (2011), and EEF Metacognition (2025).
+ * Grounded in EEF Metacognition & Self-Regulated Learning guidance and confidence-calibration principles.
  */
 
 import { isKs2UnitId } from '../utils/ks2_mode.js';

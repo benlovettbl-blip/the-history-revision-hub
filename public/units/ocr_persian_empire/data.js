@@ -1674,7 +1674,7 @@ export default {
         }
       ],
       "teacher_notes": {
-        "primer": "This opening OCR J198/01 Section A enquiry introduces Year 10/11 pupils to Achaemenid Persia by pairing Christine Counsell’s ironic storytelling (Croesus’ self-fulfilling Delphic prophecy) with rigorous comparison between Greek narrative tradition (Herodotus + Myson’s Louvre amphora) and contemporary Mesopotamian cuneiform (the Nabonidus Chronicle). Emphasise early that OCR Period Studies have ZERO AO4 modern historians, reward accurate classical spellings with 5 SPaG marks on Q5, and do NOT require author-provenance evaluation on Q3/Q4 unseen passages.",
+        "primer": "This opening OCR J198/01 Section A enquiry introduces Year 10/11 pupils to Achaemenid Persia by pairing story-first narrative craft (Croesus’ self-fulfilling Delphic prophecy) with rigorous comparison between Greek narrative tradition (Herodotus + Myson’s Louvre amphora) and contemporary Mesopotamian cuneiform (the Nabonidus Chronicle). Emphasise early that OCR Period Studies have ZERO AO4 modern historians, reward accurate classical spellings with 5 SPaG marks on Q5, and do NOT require author-provenance evaluation on Q3/Q4 unseen passages.",
         "objectives": [
           {
             "objective": "Explain Cyrus’ background and accession in Anshan (559 BC) and overthrow of Astyages (550 BC).",

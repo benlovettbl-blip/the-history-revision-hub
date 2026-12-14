@@ -1599,8 +1599,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 1.1 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 1.1 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 1.1 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 1.1 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -1663,7 +1663,7 @@ const unitData = {
             "correction": "Anchor c1000–c1500 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did ancient Greek and Roman theories dominate medieval British medicine for five centuries?",
         "source_context": {
           "Source A": "Because most medieval villagers could not read Latin, parish churches used dramatic wall paintings to teach religious obedience and divine punishment. Class Discussion: Why did seeing paintings like Source A every Sunday make medieval people slow to challenge Church-backed medical ideas?",
@@ -2983,8 +2983,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 1.2 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 1.2 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 1.2 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 1.2 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -3047,7 +3047,7 @@ const unitData = {
             "correction": "Anchor c1000–c1500 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How far did Islamic scholarship and skilled medieval surgeons overcome the dangers of medieval surgery?",
         "source_context": {
           "Source A": "Gerard of Cremona worked at Toledo in Spain translating over seventy Arabic scientific and medical books—including Rhazes and Avicenna—into Latin for European readers. Class Discussion: Why did the European illustrator paint the Persian doctor Rhazes wearing European clerical robes in Source A?",
@@ -4373,8 +4373,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 1.3 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 1.3 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 1.3 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 1.3 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -4437,7 +4437,7 @@ const unitData = {
             "correction": "Anchor c1000–c1500 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why were medieval monasteries so much cleaner than medieval English towns?",
         "source_context": {
           "Source A": "Bacon studied at Oxford and Paris and criticised medieval scholars for blindly repeating ancient Greek texts without testing them in nature. Class Discussion: Why did medieval Church leaders view challenging ancient textbooks like Galen as dangerous to religious stability?",
@@ -5754,8 +5754,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 1.4 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 1.4 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 1.4 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 1.4 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -5818,7 +5818,7 @@ const unitData = {
             "correction": "Anchor 1348–1350 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why were medieval Britons powerless to stop the Black Death, and how did it change society?",
         "source_context": {
           "Source A": "Growing medieval trade connected Asia, the Mediterranean, France, and English ports—making communication and commerce unintended carriers of global pandemics. Class Discussion: Why did coastal towns like Bristol and London suffer catastrophic outbreaks before remote highland villages?",
@@ -7118,8 +7118,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 2.1 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 2.1 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 2.1 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 2.1 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -7182,7 +7182,7 @@ const unitData = {
             "correction": "Anchor c1500–1660 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did Renaissance breakthroughs transform medical knowledge faster than everyday medical cures?",
         "source_context": {
           "Source A": "Vesalius carefully supervised the artists who carved this frontispiece to advertise his bold break from centuries of hands-off university lecturing. Class Discussion: Why did Vesalius include a dog and a monkey near the bottom corners of Source A while dissecting a human body at the centre?",
@@ -8481,8 +8481,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 2.2 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 2.2 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 2.2 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 2.2 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -8545,7 +8545,7 @@ const unitData = {
             "correction": "Anchor c1500–1760 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How much had everyday medical treatments and hospitals really changed between 1348 and the 1750s?",
         "source_context": {
           "Source A": "Printed broadsides sold cheaply on London streets in 1665 to warn readers of rising parish mortality and advertise prayers and herbal remedies. Class Discussion: How does Source A reveal the stark divide between rich and poor Londoners during the 1665 outbreak?",
@@ -9862,8 +9862,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 2.3 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 2.3 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 2.3 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 2.3 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -9926,7 +9926,7 @@ const unitData = {
             "correction": "Anchor c1745–c1800 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did John Hunter turn eighteenth-century surgery from a rough craft into a respected science?",
         "source_context": {
           "Source A": "Jenner had lived and studied with John Hunter in London from 1770 to 1773, and the two exchanged scientific letters for twenty years until Hunter’s death. Class Discussion: How did Hunter’s mentoring style in Source A directly help Edward Jenner later prove cowpox vaccination in 1796?",
@@ -11222,8 +11222,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 2.4 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 2.4 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 2.4 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 2.4 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -11286,7 +11286,7 @@ const unitData = {
             "correction": "Anchor 1717–1871 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did Edward Jenner’s smallpox vaccine face fierce opposition before transforming global health?",
         "source_context": {
           "Source A": "Montagu’s glowing letter slightly overstated safety—later British inoculations still killed around 1 in 50—yet her determination persuaded London doctors to trial variolation in 1721. Class Discussion: Why were male British physicians initially reluctant to trust a procedure learned from \"a set of old women\" in the Ottoman Empire?",
@@ -12577,8 +12577,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 3.1 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 3.1 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 3.1 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 3.1 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -12641,7 +12641,7 @@ const unitData = {
             "correction": "Anchor c1800–c1900 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did painless anaesthetics initially make Victorian surgery more deadly until Joseph Lister fought infection?",
         "source_context": {
           "Source A": "Dr John Snow administered small, carefully measured doses of chloroform on a folded handkerchief to Queen Victoria in 1853 and again in 1857. Class Discussion: Why did a monarch’s personal endorsement sway Victorian doctors faster than medical journals alone?",
@@ -13947,8 +13947,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 3.2 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 3.2 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 3.2 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 3.2 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -14011,7 +14011,7 @@ const unitData = {
             "correction": "Anchor 1861–1909 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why was the discovery of Germ Theory the greatest intellectual turning point in the history of medicine?",
         "source_context": {
           "Source A": "In July 1885 Pasteur famously used this weakened rabies vaccine to save nine-year-old Joseph Meister, who had been mauled fourteen times by a rabid dog. Class Discussion: How does Source A’s setting contrast with a medieval physician’s study full of dusty Latin books?",
@@ -15311,8 +15311,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 3.3 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 3.3 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 3.3 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 3.3 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -15375,7 +15375,7 @@ const unitData = {
             "correction": "Anchor c1800–1854 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: Why did Victorian governments resist cleaning industrial slums even after Chadwick and John Snow proved the danger?",
         "source_context": {
           "Source A": "Britain’s booming steamships and global trading network accelerated the arrival of international pandemics like cholera. Class Discussion: Why did tracking cholera’s arrival on a map in 1831 still not tell Victorian doctors how to stop it inside British cities?",
@@ -16783,8 +16783,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 3.4 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 3.4 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 3.4 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 3.4 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -16847,7 +16847,7 @@ const unitData = {
             "correction": "Anchor 1858–1900 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: What finally forced the British government to abandon laissez-faire and clean Britain’s cities by 1875?",
         "source_context": {
           "Source A": "Faraday’s famous July 1855 letter to The Times warned that the Thames had turned into \"a fermenting sewer,\" yet Parliament still delayed spending £3 million until the 1858 Great Stink choked Westminster directly. Class Discussion: Why did Faraday’s scientific warning in 1855 fail to move Parliament while the hot summer of 1858 succeeded in just eighteen days?",
@@ -18132,8 +18132,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 4.1 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 4.1 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 4.1 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 4.1 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -18196,7 +18196,7 @@ const unitData = {
             "correction": "Anchor 1928–Present firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did chance, teamwork, and the Second World War turn penicillin into a global medical revolution?",
         "source_context": {
           "Source A": "Fleming preserved this exact glass dish in formalin as a keepsake—yet for ten years nobody turned the mould into an injectable medicine. Class Discussion: Would penicillin have changed medicine if Fleming had simply washed out Source A in September 1928—or if Florey and Chain had never read his 1929 paper?",
@@ -19495,8 +19495,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 4.2 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 4.2 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 4.2 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 4.2 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -19559,7 +19559,7 @@ const unitData = {
             "correction": "Anchor 1900–Present firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did two world wars and modern technology transform diagnosis, surgery, and human survival?",
         "source_context": {
           "Source A": "Early X-ray machines delivered dangerous radiation doses and broke fragile glass tubes easily until WWI forced rapid engineering improvements. Class Discussion: How did the First World War turn Röntgen’s 1895 laboratory breakthrough into an everyday battlefield tool?",
@@ -20853,8 +20853,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 4.3 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 4.3 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 4.3 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 4.3 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -20917,7 +20917,7 @@ const unitData = {
             "correction": "Anchor 1889–1945 firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did poverty surveys and two world wars shift Britain from laissez-faire to the Welfare State?",
         "source_context": {
           "Source A": "Politicians had dismissed Charles Booth’s earlier London survey as unique to the giant capital; Rowntree’s York study proved poverty was a nationwide crisis. Class Discussion: Why was a survey of York—a relatively small, historic city—even more shocking to MPs than Booth’s survey of London’s East End?",
@@ -22315,8 +22315,8 @@ const unitData = {
                 "phase": "Phase 2: Teacher Exposition & Quick Story Dual-Coding (15 mins)",
                 "time": "15m",
                 "label": "Exposition",
-                "activity": "Introduce KT 4.4 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
-                "instruction": "Introduce KT 4.4 using the 6-card Quick Story (Caviglioli SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
+                "activity": "Introduce KT 4.4 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper.",
+                "instruction": "Introduce KT 4.4 using the 6-card Quick Story (Dual-Coding SVGs + zero-crop archival plates), Era Atlas, and Concept Stepper."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -22379,7 +22379,7 @@ const unitData = {
             "correction": "Anchor 1948–Present firmly in short-term vs long-term significance and explicit factor interaction across Britain’s medical timeline."
           }
         ],
-        "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
+        "send_adaptation": "Project the 6-card Quick Story Sheet (Dual-Coding SVGs + zero-crop archival plates) alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso canvas using Classroom Spotlight cues before writing.",
         "stretch_challenge": "Evaluate how AQA’s seven factors interacted to drive or limit change in: How did the NHS transform British life after 1948, and which AQA factors shaped health most since c1000?",
         "source_context": {
           "Source A": "Growing up in a Welsh mining valley, Bevan had watched working-class miners pool pennies into the Tredegar Medical Aid Society, which inspired his vision for a national NHS. Class Discussion: Did Bevan betray socialist principles by letting consultants keep private beds, or was compromise essential to save the NHS?",

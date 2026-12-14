@@ -533,7 +533,7 @@ function renderGoldenThreadsView() {
           Substantive Golden Threads: Key Stage 2 &rarr; Key Stage 3 &rarr; GCSE
         </h2>
         <p style="margin:0; font-size:0.88rem; line-height:1.6; color:#cbd5e1; max-width:920px;">
-          Grounded in Christine Counsell’s work on substantive curriculum coherence, every primary enquiry plants concrete conceptual anchors (<em>empire, democracy, trade, sanitation, rights</em>) that pupils re-encounter and deepen across all <strong>26 live courses</strong>. Click any course card below to open its lessons directly.
+          Built around substantive curriculum coherence and vertical progression, every primary enquiry plants concrete conceptual anchors (<em>empire, democracy, trade, sanitation, rights</em>) that pupils re-encounter and deepen across all <strong>26 live courses</strong>. Click any course card below to open its lessons directly.
         </p>
       </div>
 
@@ -1005,15 +1005,15 @@ function renderPedagogyView() {
 
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px;">
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 12px;">
-              <div style="font-weight: 700; color: #1e3a8a; font-size: 0.82rem; text-transform: uppercase;">Alex Quigley (2020)</div>
+              <div style="font-weight: 700; color: #1e3a8a; font-size: 0.82rem; text-transform: uppercase;">Disciplinary Literacy &amp; Prosody</div>
               <div style="color: #475569; font-size: 0.8rem; margin-top: 2px;">Whole-class prosody, explicit Tier 2/3 vocabulary phonetics, and modelled shared reading.</div>
             </div>
             <div style="background: #fdfaf2; border: 1px solid #fef08a; border-radius: 6px; padding: 10px 12px;">
-              <div style="font-weight: 700; color: #854d0e; font-size: 0.82rem; text-transform: uppercase;">Christine Counsell (2000/2018)</div>
+              <div style="font-weight: 700; color: #854d0e; font-size: 0.82rem; text-transform: uppercase;">Story-First Narrative Coherence</div>
               <div style="color: #574e40; font-size: 0.8rem; margin-top: 2px;">Storytelling hinterland as the carrier of substantive concepts and vertical Golden Threads.</div>
             </div>
             <div style="background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 6px; padding: 10px 12px;">
-              <div style="font-weight: 700; color: #0f766e; font-size: 0.82rem; text-transform: uppercase;">Sweller, Myatt &amp; Rosenshine</div>
+              <div style="font-weight: 700; color: #0f766e; font-size: 0.82rem; text-transform: uppercase;">Cognitive Load &amp; High Challenge</div>
               <div style="color: #134e4a; font-size: 0.8rem; margin-top: 2px;">Zero same-lesson Do Now self-testing, 2-page cognitive load control, and high-challenge dignity.</div>
             </div>
           </div>

@@ -451,7 +451,7 @@ export function bindEvents() {
     });
   }
 
-  // Coloured Page Tint Controller (Visual Stress, Irlen Syndrome & Dyslexia)
+  // Coloured Page Tint Controller (Visual Stress & Dyslexia)
   const overlayBtn = document.getElementById('btn-overlay-toggle');
   const overlayPopover = document.getElementById('overlay-popover');
   const overlayLabel = document.getElementById('overlay-toggle-label');

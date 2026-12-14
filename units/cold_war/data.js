@@ -13012,13 +13012,13 @@ export default {
         "title": "Was the Cold War Truly ‘Cold’? Gaddis vs Westad (0–10 Spectrum)",
         "cornellBridge": "Test Europe’s “Long Peace” against global proxy bloodshed across your notes (pp. 28–29).",
         "interp1": {
-          "label": "VIEW [G] • THE ‘LONG PEACE’",
-          "author": "John Lewis Gaddis (The Long Peace, 1986)",
+          "label": "VIEW [A] • THE ‘LONG PEACE’",
+          "author": "From a modern diplomatic history of Cold War nuclear deterrence",
           "extract": "Despite forty-six years of nuclear hostility, the USA and USSR never fought a direct world war against each other. Nuclear deterrence (MAD) and diplomatic crisis rules kept Europe free of great-power slaughter."
         },
         "interp2": {
-          "label": "VIEW [W] • THE GLOBAL COLD WAR",
-          "author": "Odd Arne Westad (The Global Cold War, 2005)",
+          "label": "VIEW [B] • THE GLOBAL COLD WAR",
+          "author": "From a modern global history of Cold War proxy conflicts",
           "extract": "Calling 1945–1991 a “Long Peace” is a Eurocentric myth. Superpowers exported ideological war to Korea, Vietnam, Afghanistan, Africa, and Latin America—leaving twenty million dead and nations shattered by covert coups."
         },
         "evidenceSort": [

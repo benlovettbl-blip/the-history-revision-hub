@@ -3,7 +3,7 @@
  *
  * Consumes `data/timelines/*.json` directly to power:
  *  - Step 1: Anchor & Sequence (4-chunk working-memory cap: 2 locked anchors + 2 movable cards)
- *  - Step 2: Build the Causal Bridge (verified `bridgeToNext` vs sequence-only vs misplaced mechanism + Woodcock causal verbs)
+ *  - Step 2: Build the Causal Bridge (verified `bridgeToNext` vs sequence-only vs misplaced mechanism + precise causal verbs)
  *  - Step 3: Beat the Stimulus Cap (Rung 3 Exam Mode: missing third milestone linking 2 Exam Stimulus Points)
  *  - Deterministic "Claim -> Complicate" diagnostics & Reflective Study Mode (`sensitivityTier`)
  */

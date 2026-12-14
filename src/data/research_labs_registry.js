@@ -94,7 +94,7 @@ export const RESEARCH_LABS_REGISTRY = [
       hypothesis:
         'AI summaries often sound authoritative while slipping in subtle anachronisms or over-claims. Evidence Audit turns fact-checking into a 3-minute disciplinary habit where pupils must cite exact primary sources (Sources A–E) rather than relying on gut feeling.',
       grounding: [
-        'Sam Wineburg & Sarah McGrew (Stanford History Education Group): sourcing and corroboration must precede evaluating a claim.',
+        'Lateral sourcing and multi-source corroboration: pupils verify claims against named contemporary evidence before judging reliability.',
         'Ofsted History Research Review (2021) & Rich Encounters with the Past (2023): disciplinary knowledge requires authentic evidential scrutiny, not generic literacy skills.',
         'Ofqual GCSE History AO3 (15%): critical evaluation of contemporary sources in historical context.',
         'EEF Teacher Feedback Guidance (2021): response-specific explanation moves learning forward where bare right/wrong ticks fail.',
@@ -154,10 +154,10 @@ export const RESEARCH_LABS_REGISTRY = [
       hypothesis:
         "Single-click green ticks flatten history into superficial 'vibe matching'. Cross-Archive Explorer uses a deterministic Two-Tap 'Claim → Complicate' engine across 2,056 sources to surface archival silence, timescale distortion, and medium contrast in real time—without live LLM calls.",
       grounding: [
-        "Sam Wineburg (1991, 2001): productive 'tension between the familiar and the strange' counters presentism (Peter Seixas).",
-        "Michel-Rolph Trouillot: 'reading the silences' exposes when two sources both come from authority while ordinary voices are absent.",
-        'Kluger & DeNisi (1996), EEF (2021) & Dylan Wiliam: generic affirmation lowers transfer; feedback must cause thinking via a second analytical move.',
-        'Denis Shemilt & Ian Dawson: cross-era comparison builds coherent mental timelines and sense of scale across Thematic vs Depth studies.',
+        'Avoiding presentism: comparing distant eras highlights both shared human dilemmas and unfamiliar mentalities.',
+        'Archival silence analysis: examining when two sources both come from official authority while ordinary or colonised voices are absent.',
+        'EEF Teacher Feedback Guidance (2021): generic affirmation lowers transfer; feedback must cause thinking via a second analytical move.',
+        'Cross-era chronological comparison builds coherent mental timelines and sense of scale across Thematic vs Depth studies.',
       ],
       evolution: [
         {
@@ -212,11 +212,11 @@ export const RESEARCH_LABS_REGISTRY = [
       hypothesis:
         'Generic school escape rooms collapse into trivia quizzes in padlock skins and lose effectiveness when played solo online. Our v4 architecture embeds genuine historical reasoning (provenance, ciphers, maps), non-punitive 3-tier scaffolding, BDA accessibility, and a mandatory 2–3 minute automated self-debrief.',
       grounding: [
-        'Sonsoles López-Pernas (2024 meta-analysis, 39 escape rooms): remote digital rooms need built-in scaffolding and debriefing to match live classroom gains.',
-        'Buchner, Rüter & Kerres (2022): deploying digital escape rooms after explicit instruction improves retention (d = 0.56) and cuts cognitive load.',
-        "Mayer's Coherence Principle (Rey, 2012; Sundararajan & Adesope, 2020): every clue must serve historical learning—zero decorative trivia locks.",
+        'Structured remote scaffolding: digital puzzle rooms pair a 3-tier non-punitive hint ladder with a mandatory self-debrief.',
+        'Curriculum-aligned sequence: deploying interactive missions after explicit instruction supports retention and keeps cognitive load focused.',
+        'Coherence in puzzle design: every clue serves genuine historical reasoning—zero decorative trivia locks.',
         'Historical Association T.E.A.C.H. Report (2007), UCL Centre for Holocaust Education & IHRA (2019): hard ethical red line against gamifying atrocities; distanced investigator framing only.',
-        'Veldkamp et al. (2020, 2022), Crookall (2010) & BDA Style Guide (2023): mandatory post-escape self-debrief and dyslexia-friendly HTML + Read-Aloud.',
+        'British Dyslexia Association (BDA) Style Guide (2023): accessible HTML typography, Read-Aloud support, and structured post-mission consolidation.',
       ],
       evolution: [
         {
@@ -268,9 +268,9 @@ export const RESEARCH_LABS_REGISTRY = [
       hypothesis:
         "Pupils routinely fall into the 'everyone is just biased' trap when comparing historical interpretations. The Historian's Cut makes pupils sort the exact same primary archive into two rival viewpoints first, proving that historians disagree because of selection, focus, and weighting—not simple dishonesty.",
       grounding: [
-        "CHATA Project (Peter Lee, Rosalyn Ashby & Alaric Dickinson) & Arthur Chapman: dismantling naive binary views of historical accounts ('true vs biased').",
+        "Moving beyond naive 'true vs biased' judgements: pupils examine how historians select, frame, and weight evidence differently.",
         'Ofqual GCSE History AO4 (15%): analysing how and why historical interpretations differ using evidence.',
-        'Christine Counsell (Teaching History): sharpening the disciplinary boundary between contemporary sources (AO3) and later interpretations (AO4).',
+        'Sharpening the disciplinary boundary between contemporary sources (AO3) and later historical interpretations (AO4).',
       ],
       evolution: [
         {
@@ -321,10 +321,10 @@ export const RESEARCH_LABS_REGISTRY = [
     hypothesis:
       'GCSE candidates stall in Level 2 not because they forget dates, but because they write chronological lists without explaining how one event changed conditions for the next. Causal Bridge Lab enforces a 4-chunk working-memory cap, BDA (2023) readability, fadeable 3-rung scaffolding, and deterministic "Claim → Complicate" diagnostics directly from verified course timelines.',
     grounding: [
-      'Denis Shemilt (2000), Ian Dawson (2004) & Blow, Lee & Shemilt (2012): chronological frameworks unify sequence, duration, concurrence, and sense of period rather than rote date trivia.',
-      'Arthur Chapman (2003), James Woodcock (2005) & Stoel, van Drie & van Boxtel (2017): separating conditions from catalysts and using precise causal verbs unlocks second-order causal writing.',
-      'Nelson Cowan (2001) & John Sweller (2010): capping interactive rounds at 3–4 chunks prevents pairwise comparison overload on 390px mobile screens.',
-      'Steven Pan & Timothy Rickard (2018) & Dylan Wiliam (2011): elaborated, response-congruent retrieval (+0.23 transfer boost) paired with task-focused repair feedback.',
+      'Chronological frameworks unify sequence, duration, concurrence, and sense of period rather than rote date trivia.',
+      'Causal reasoning precision: separating underlying conditions from immediate catalysts and selecting exact causal verbs unlocks analytical narrative writing.',
+      'Working-memory ergonomics: capping interactive rounds at 3–4 chunks prevents pairwise comparison overload on 390px mobile screens.',
+      'EEF Cognitive Science & Feedback Guidance (2021): elaborated, response-congruent retrieval paired with task-focused repair feedback.',
       'IHRA (2019) & BDA (2023): untimed, unranked Reflective Study Mode on sensitive/atrocity units paired with dyslexia-friendly spacing and IWB dialogue mode.',
     ],
     evolution: [

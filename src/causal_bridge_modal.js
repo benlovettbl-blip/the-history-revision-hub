@@ -632,7 +632,7 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
                     activeBridgeSolved
                       ? `
                         <div>
-                          <p class="hh-cb-section-sub" style="margin-bottom:8px;"><strong>Select the precise causal verb</strong> (Woodcock, 2005) to frame this link in an exam paragraph:</p>
+                          <p class="hh-cb-section-sub" style="margin-bottom:8px;"><strong>Select the precise causal verb</strong> to frame this link in an exam paragraph:</p>
                           <div class="hh-cb-verb-row">
                             ${round.verbSet
                               .map(

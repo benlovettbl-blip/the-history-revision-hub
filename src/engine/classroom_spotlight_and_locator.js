@@ -4,7 +4,7 @@
  * Paper-First Classroom Learning Flow (Zero Pupil/Teacher Typing):
  *   1. Read (Default): Max auto-fitted prose + Tap Sentence to Highlight + 30s Turn & Talk Timer
  *   2. Hints: Zero-spoiler 2–3 word retrieval prompts (tap any hint chip to peek 1 bullet, or keep hidden while writing)
- *   3. Stems: Writing Revolution analytical sentence starters (zero factual giveaways)
+ *   3. Stems: Analytical sentence starters (zero factual giveaways)
  *   4. Check Answers: Concise "Evidence → So What" bullets (Passage + Wider Context) + ⚠️ Watch Out Misconception Check
  */
 
