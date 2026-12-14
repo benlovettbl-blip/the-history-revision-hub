@@ -3,34 +3,34 @@
   "unitId": "great_war",
   "clips": {
     "lesson_1_prologue": {
-      "hash": "13f52938ec96fe6329304af5a55ae5557672f463c6d68e1d60b90e76a36ad815",
-      "bytes": 93644,
-      "updatedAt": "2026-12-12T22:29:50.938Z"
+      "hash": "3360ef95a653e546d8b6103297048a3520fef75dfa9b4bc34e00fc2991e92418",
+      "bytes": 70988,
+      "updatedAt": "2026-12-14T08:41:45.403Z"
     },
     "lesson_2_prologue": {
-      "hash": "5b97d8b3d2fdb6b5db81ba320b4393471d8fa36d92447689ef64c71f487dab53",
-      "bytes": 93644,
-      "updatedAt": "2026-12-12T22:29:51.577Z"
+      "hash": "b87169c13afecf15b8d37dfeaa482c2eb2699b587f6d1e1ca6815ab4d252a05b",
+      "bytes": 68108,
+      "updatedAt": "2026-12-14T08:41:47.040Z"
     },
     "lesson_3_prologue": {
-      "hash": "723795c156a40d8f91bbf5a38dac74dd1159c13882f0820bd8691e73ee98c9a6",
-      "bytes": 82412,
-      "updatedAt": "2026-12-12T22:29:52.213Z"
+      "hash": "07b72182e9ef6c20374e79e4b6a51b97de72f53b1287e163b99aa247be9b5c21",
+      "bytes": 68492,
+      "updatedAt": "2026-12-14T08:41:48.399Z"
     },
     "lesson_4_prologue": {
-      "hash": "9af7f9d330add919a752b03e336ca9e10856f9d95eb600ab5bc4cec3bbbdc84f",
-      "bytes": 92492,
-      "updatedAt": "2026-12-12T22:29:52.982Z"
+      "hash": "dba16299d1001436a15484577215d57a63054ee13b78e5a1fd3819ce83dc8ce4",
+      "bytes": 69068,
+      "updatedAt": "2026-12-14T08:41:51.420Z"
     },
     "lesson_5_prologue": {
-      "hash": "6fcf0acd4095cf9e257a7c4f707e63a612759bcd445a37bd937496e2aebfc8d2",
-      "bytes": 87308,
-      "updatedAt": "2026-12-12T22:29:53.583Z"
+      "hash": "16a3c8aaffc14fdcbf1cc92ce256897334a302d26f625ca41e6fa76ab0d2a3f5",
+      "bytes": 89036,
+      "updatedAt": "2026-12-14T08:41:52.760Z"
     },
     "lesson_6_prologue": {
-      "hash": "8f3def82316b19e370cec62dfd44a3c74b3d46a998d1ec29ffe6df72d4a96e91",
-      "bytes": 80780,
-      "updatedAt": "2026-12-12T22:29:54.075Z"
+      "hash": "51d1fab72e9703adb73cfa2e08cd427c6eb344e77eb61ab2296b3b88204a92ef",
+      "bytes": 67436,
+      "updatedAt": "2026-12-14T08:41:57.362Z"
     }
   }
 }

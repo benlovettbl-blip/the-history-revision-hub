@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T00:14:07.657Z",
+  "updatedAt": "2026-12-14T08:44:44.929Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -8544,11 +8544,11 @@
       "uploadedAt": "2026-11-30T09:23:38.070Z"
     },
     "audio/lessons/great_war/lesson_1_b1.mp3": {
-      "sha256": "92c27a59f3ac55d094743f4040f58c3c558fdf1bfcbe2686f7793e992792cf90",
-      "md5": "9b0181b42b826c0b67b417d585f262ed",
-      "bytes": 206828,
-      "mtimeMs": 1795996871124,
-      "uploadedAt": "2026-11-30T09:23:38.074Z"
+      "sha256": "6ea54f73aa565eae4b7f27336e6cdeb29ee1c20d5f014fe905e10251070c81b2",
+      "md5": "a3483df9978e786e8be836ad0f1cd13f",
+      "bytes": 197420,
+      "mtimeMs": 1797237500877,
+      "uploadedAt": "2026-12-14T08:42:16.049Z"
     },
     "audio/lessons/great_war_part2/lesson_5_versailles_prologue.mp3": {
       "sha256": "34bba0bf3d3f64aff36feb80121836d3bcbe574ad91ab144899c365a7ad88677",
@@ -8558,256 +8558,256 @@
       "uploadedAt": "2026-12-12T22:42:59.127Z"
     },
     "audio/lessons/great_war/lesson_1_b2.mp3": {
-      "sha256": "8ffff1542ef083660f0b08d333322d993f5b758649c0a1fc8fa39471b5c5675f",
-      "md5": "7723b33a18105c2303673022b78e76ac",
-      "bytes": 224396,
-      "mtimeMs": 1795996871652,
-      "uploadedAt": "2026-11-30T09:23:38.088Z"
+      "sha256": "2259be539a0b87af2370d1d6755127a3afcb5bdf5777b7575f95ae85eecbac87",
+      "md5": "9eac997b6a77c6c335e9fead6558f764",
+      "bytes": 187628,
+      "mtimeMs": 1797237501829,
+      "uploadedAt": "2026-12-14T08:42:16.120Z"
     },
     "audio/lessons/great_war/lesson_1_b3.mp3": {
-      "sha256": "086746b76d2865ba607bf99498a9585aa869002283ce80b8c690a4b7451f5910",
-      "md5": "d3100a29f4a0b45efd5e0cd631a671d8",
-      "bytes": 185996,
-      "mtimeMs": 1795996872196,
-      "uploadedAt": "2026-11-30T09:23:38.096Z"
+      "sha256": "869b6550b018a9a37463801f7fbed9e3e136638cd7047c0c5caa243d24f8dc13",
+      "md5": "1e50387f660de9ba862086c81c08bcdb",
+      "bytes": 184364,
+      "mtimeMs": 1797237503092,
+      "uploadedAt": "2026-12-14T08:42:16.097Z"
     },
     "audio/lessons/great_war/lesson_2_b3.mp3": {
-      "sha256": "3fbd5cd6b908164f2f59aed082d7055df12789cab7363c9d4cd871a3e52ae6de",
-      "md5": "007de942150acd485ca343e82bdcb21b",
-      "bytes": 185900,
-      "mtimeMs": 1795996874647,
-      "uploadedAt": "2026-11-30T09:23:38.103Z"
+      "sha256": "bd62a74bfa2f6d5135fc187971e4cfabe32c0202abca9c676682d18cc3622036",
+      "md5": "ff51fb191a251f033940556bd07fa18b",
+      "bytes": 157196,
+      "mtimeMs": 1797237507011,
+      "uploadedAt": "2026-12-14T08:42:16.077Z"
     },
     "audio/lessons/great_war/lesson_1_prologue.mp3": {
-      "sha256": "ff8750151fe9d591a4c4b1e40c41cb499c36e8edb6e1d34a67f3c087f1f1a32a",
-      "md5": "cb07760d8a44af9e5b57afc6064e8ee9",
-      "bytes": 93644,
-      "mtimeMs": 1797114590920,
-      "uploadedAt": "2026-12-12T22:30:39.937Z"
+      "sha256": "5b363a2c6961dfcd12cd0ac486b45c378867b596a903113ccc83fbe8be21049d",
+      "md5": "43e1e439d816e8b75912567b9a36fec7",
+      "bytes": 70988,
+      "mtimeMs": 1797237705205,
+      "uploadedAt": "2026-12-14T08:42:16.051Z"
     },
     "audio/lessons/great_war/lesson_2_b4.mp3": {
-      "sha256": "dd3633490b514115e86eee0437346846cd56019481ab17c8aeeadbf2de392ee7",
-      "md5": "9271067d5d96969d75c15e45763d8c33",
-      "bytes": 184556,
-      "mtimeMs": 1795996875075,
-      "uploadedAt": "2026-11-30T09:23:38.121Z"
+      "sha256": "a9208df4d121a2097f24b6ea9f78d9cbcb5a5e1b4845f44157c4389ef003593a",
+      "md5": "a2c77f48ab7c2db1a0ef8dce23ee5926",
+      "bytes": 156044,
+      "mtimeMs": 1797237507755,
+      "uploadedAt": "2026-12-14T08:42:16.081Z"
     },
     "audio/lessons/great_war/lesson_1_b5.mp3": {
-      "sha256": "89efb675762097b19895f576e0c7eeb07dd3fc6bfd99ae3fd6f5e157d6f9b2f8",
-      "md5": "e9e94fc93c203b66b8565975e5bf5512",
-      "bytes": 171500,
-      "mtimeMs": 1795996873205,
-      "uploadedAt": "2026-11-30T09:23:38.131Z"
+      "sha256": "b4fdd6ee1e5c059e50f89bd02d94b529bb1e9a182e671251b8ef79841008213f",
+      "md5": "9d875d860f6b21e2458e3a00cdf33f15",
+      "bytes": 177068,
+      "mtimeMs": 1797237504877,
+      "uploadedAt": "2026-12-14T08:42:16.133Z"
     },
     "audio/lessons/great_war/lesson_1_b4.mp3": {
-      "sha256": "52e982f33fc8937b2017fa92c2833449b9b71a4dcebc710675d92ec97c7733ef",
-      "md5": "ca86f40107833d65c0ccb89e806a7ab5",
-      "bytes": 183308,
-      "mtimeMs": 1795996872768,
-      "uploadedAt": "2026-11-30T09:23:38.141Z"
+      "sha256": "7476fbd1a92fbe44ed0ff31cbcfbecc53e170eec39e032e7ffa306648d9dd147",
+      "md5": "c620f114887061f9ed9249e60ef86089",
+      "bytes": 182348,
+      "mtimeMs": 1797237504073,
+      "uploadedAt": "2026-12-14T08:42:16.321Z"
     },
     "audio/lessons/great_war/lesson_2_b2.mp3": {
-      "sha256": "aa5183c729b14115240f67f0f88841a8d63620a37b4308406c5799c0b9b451f7",
-      "md5": "c36b15d49214f08cf6fdbd33bdfa2b47",
-      "bytes": 194252,
-      "mtimeMs": 1795996874167,
-      "uploadedAt": "2026-11-30T09:23:38.146Z"
+      "sha256": "84f98f7f2546c37cc4a5cb3ce6625df59d7567c0a1f51d0a55a2433aa46de9ed",
+      "md5": "12a9fb8cc6ef13715b4c0590f8b7efdc",
+      "bytes": 172556,
+      "mtimeMs": 1797237506235,
+      "uploadedAt": "2026-12-14T08:42:16.165Z"
     },
     "audio/lessons/great_war/lesson_2_prologue.mp3": {
-      "sha256": "c186c74880442c4cf3410d72cf22163397d92eafe76a22cadec0ee7f1749b0fe",
-      "md5": "851deebd05e8a2dc6b6253cae7c3b98e",
-      "bytes": 93644,
-      "mtimeMs": 1797114591555,
-      "uploadedAt": "2026-12-12T22:30:39.842Z"
+      "sha256": "205ccd8b75567f8bb7c03cb75946f50db47919b21d37c3a74bb65321b869fa0e",
+      "md5": "fdafd75155d289d737615cc720c30dde",
+      "bytes": 68108,
+      "mtimeMs": 1797237707008,
+      "uploadedAt": "2026-12-14T08:42:16.161Z"
     },
     "audio/lessons/great_war/lesson_2_b5.mp3": {
-      "sha256": "b10138680c811b71a517cb9dfd8e0c63bc74a742caa21e3b6ff0562ae86954e1",
-      "md5": "a326bd5983f7a00cb29b02a4be8ae7ab",
-      "bytes": 176492,
-      "mtimeMs": 1795996875543,
-      "uploadedAt": "2026-11-30T09:23:38.158Z"
+      "sha256": "4ee22e96f26a466c3a23e62f198ddfaa99330b20fc305079cba830ff7b80449a",
+      "md5": "65893b2622647e4f2e8c195e93c0396e",
+      "bytes": 170828,
+      "mtimeMs": 1797237508578,
+      "uploadedAt": "2026-12-14T08:42:16.100Z"
     },
     "audio/lessons/great_war/lesson_3_b1.mp3": {
-      "sha256": "a55dabee2b75db553f8ee267ddee66852f69c1330fc6194ad3af8a4bc4901e47",
-      "md5": "acb83fe9f52202427c683103a71e7c0b",
-      "bytes": 186188,
-      "mtimeMs": 1795996876085,
-      "uploadedAt": "2026-11-30T09:23:38.164Z"
+      "sha256": "4a880ecaf2b0d73abf863cf979a9a605911da3c95f4d0153428ce62be9bb5c01",
+      "md5": "6162ec7c8497fb4de6aad5ef41bb046d",
+      "bytes": 158060,
+      "mtimeMs": 1797237509227,
+      "uploadedAt": "2026-12-14T08:42:16.228Z"
     },
     "audio/lessons/great_war/lesson_2_b1.mp3": {
-      "sha256": "34f8a5adc9c61e33fd24da10dc5f34b2fba593de1cf1d2b9502d262f57b66518",
-      "md5": "2f09f3d7d9944ab99b7f2abe98b9f84f",
-      "bytes": 193580,
-      "mtimeMs": 1795996873698,
-      "uploadedAt": "2026-11-30T09:23:38.170Z"
+      "sha256": "d00375808e5a0cc706651a5201a1b83891a0482843b93bde0da1fd128035eb9e",
+      "md5": "374b6108e8a3286b33c96146b3449a01",
+      "bytes": 179180,
+      "mtimeMs": 1797237505528,
+      "uploadedAt": "2026-12-14T08:42:16.115Z"
     },
     "audio/lessons/great_war/lesson_4_b1.mp3": {
-      "sha256": "12ef4819ecac58090d8151a81a28077705541f724b41afc488eb2e471acef09e",
-      "md5": "84aa601baaff55ddfe9003b20614b338",
-      "bytes": 173516,
-      "mtimeMs": 1795996886216,
-      "uploadedAt": "2026-11-30T09:23:38.198Z"
+      "sha256": "d3bbd188549adc8da86a50e7eb0beddbfec8f23cc52f988fb123f3c9f0a96917",
+      "md5": "ca524bceee7d817d5e7d319f092884ce",
+      "bytes": 174956,
+      "mtimeMs": 1797237516060,
+      "uploadedAt": "2026-12-14T08:42:16.311Z"
     },
     "audio/lessons/great_war/lesson_3_b4.mp3": {
-      "sha256": "1ee76b808be2de3ba8d0784eec49767ab20a31cc6aacb1324f86fe0de9103268",
-      "md5": "8e24e4695da9f777fa0cbc8aa2691352",
-      "bytes": 185996,
-      "mtimeMs": 1795996877463,
-      "uploadedAt": "2026-11-30T09:23:38.204Z"
+      "sha256": "17b55750d0c52f458f859eaeedff6071264e9c2048b1c9121d7d48d6ef5d9e9b",
+      "md5": "7e2b6f237b079a07719733623c7350e2",
+      "bytes": 155276,
+      "mtimeMs": 1797237511419,
+      "uploadedAt": "2026-12-14T08:42:16.111Z"
     },
     "audio/lessons/great_war/lesson_3_b2.mp3": {
-      "sha256": "ee8f26a6e8bf24389ff796a9383817a996d5f43f43fb9c00d34eb5f4aa5c1af0",
-      "md5": "e4c38b00c2f05fed62915b445e9378e4",
-      "bytes": 173516,
-      "mtimeMs": 1795996876519,
-      "uploadedAt": "2026-11-30T09:23:38.208Z"
+      "sha256": "61d25b9e2730a18191ef5a69baceb1a1fbaae994f03e23146c725b702abc16e7",
+      "md5": "24debec62e96ef6fa3917b813682c387",
+      "bytes": 176588,
+      "mtimeMs": 1797237510034,
+      "uploadedAt": "2026-12-14T08:42:16.085Z"
     },
     "audio/lessons/great_war/lesson_4_b3.mp3": {
-      "sha256": "de7a7ff6c92173ee5aa59a6dca8fcf9e3df93f88661753efae67ff8d740f6eeb",
-      "md5": "30772e883d8c855efa261b06a085a3f1",
-      "bytes": 176972,
-      "mtimeMs": 1795996887181,
-      "uploadedAt": "2026-11-30T09:23:38.212Z"
+      "sha256": "ef8104bb33584e80575aba7c214bc2d1de9cae93d3ca3011899c183baa4bc93f",
+      "md5": "085267320ec86eab2407addffd98e6fa",
+      "bytes": 175628,
+      "mtimeMs": 1797237517453,
+      "uploadedAt": "2026-12-14T08:42:16.246Z"
     },
     "audio/lessons/great_war/lesson_3_b5.mp3": {
-      "sha256": "95a3399c0cc16de3d643094293566432d3cad1483ad77b94ff983b6485a7d441",
-      "md5": "173e12390092984f7522a963aca6f22c",
-      "bytes": 197228,
-      "mtimeMs": 1795996877971,
-      "uploadedAt": "2026-11-30T09:23:38.225Z"
+      "sha256": "2f9f8e11e58faedb4fa0076ffe8c101d56cfae31ec5ef505eee71a704b83eea6",
+      "md5": "5ae101aae1c40439a431aceb1da213df",
+      "bytes": 189836,
+      "mtimeMs": 1797237512253,
+      "uploadedAt": "2026-12-14T08:42:16.269Z"
     },
     "audio/lessons/great_war/lesson_5_b1.mp3": {
-      "sha256": "eb84e31db25e1f4812ed7e51efb7d0797ff51feba55de0377f5305a37fa1967e",
-      "md5": "e773ffe97ff30dabb6264145adb569ac",
-      "bytes": 193868,
-      "mtimeMs": 1795996888436,
-      "uploadedAt": "2026-11-30T09:23:38.230Z"
+      "sha256": "bfbd87bd0f29a51bcfdda00efa7e00b173b9059410e982f42836f131ebd11d65",
+      "md5": "e07388d6f4a4ae19b99a2e13759a909d",
+      "bytes": 167948,
+      "mtimeMs": 1797237519917,
+      "uploadedAt": "2026-12-14T08:42:16.307Z"
     },
     "audio/lessons/great_war/lesson_4_b2.mp3": {
-      "sha256": "8719effecf9988ee416d133a6ebbf02651b12cc355f816c044a2e10d7cc6e627",
-      "md5": "477dc0739a53193b5490a416243e8ff3",
-      "bytes": 214028,
-      "mtimeMs": 1795996886782,
-      "uploadedAt": "2026-11-30T09:23:38.238Z"
+      "sha256": "bb158104ba83835d385ba9b4bbd69ca9bad338fcaf10a53f03bf505d8319b028",
+      "md5": "cce522dbd72a1e6d436bea0283ce8d80",
+      "bytes": 178220,
+      "mtimeMs": 1797237516808,
+      "uploadedAt": "2026-12-14T08:42:16.301Z"
     },
     "audio/lessons/great_war/lesson_5_b4.mp3": {
-      "sha256": "81759cd46ff1a113c45401198332a12880e571576992b40189e28ae924917aed",
-      "md5": "7a511632316bc553d02bcfa77f34ba75",
-      "bytes": 181196,
-      "mtimeMs": 1795996889696,
-      "uploadedAt": "2026-11-30T09:23:38.243Z"
+      "sha256": "a9c0204f8e4b80c75426f99f05a0c053283ca6294fe5c0079bbd1a93c124e1c8",
+      "md5": "4fd8aa200cde7badb546437c5b303e82",
+      "bytes": 155276,
+      "mtimeMs": 1797237521844,
+      "uploadedAt": "2026-12-14T08:42:16.293Z"
     },
     "audio/lessons/great_war/lesson_4_b4.mp3": {
-      "sha256": "18f7022bacd9d80ff6797e2af9e1e62472f189fb7e4c5b83d04dd5977bb40188",
-      "md5": "fb9cd6773e6d1c82837890b6594f684d",
-      "bytes": 189356,
-      "mtimeMs": 1795996887590,
-      "uploadedAt": "2026-11-30T09:23:38.249Z"
+      "sha256": "10204d628d6800a30e3f7b25a7f8e63ac47492d9ba01ceeb82bd98444ff1205d",
+      "md5": "f08bf185953b484023f581cee2a79830",
+      "bytes": 168620,
+      "mtimeMs": 1797237518482,
+      "uploadedAt": "2026-12-14T08:42:16.278Z"
     },
     "audio/lessons/great_war/lesson_4_prologue.mp3": {
-      "sha256": "9e054b8d5dbd693c98d6a1883122d6a983609af11ba868a2de87161031541a99",
-      "md5": "d66c464249cf4db53a559f66aef020bb",
-      "bytes": 92492,
-      "mtimeMs": 1797114592963,
-      "uploadedAt": "2026-12-12T22:30:39.845Z"
+      "sha256": "bf96a61acb4381bffb2595b9933855c65270ede4991339a28ffeba7d2a41cc5a",
+      "md5": "e827da6911f3512dd806821a3a83fd5b",
+      "bytes": 69068,
+      "mtimeMs": 1797237711223,
+      "uploadedAt": "2026-12-14T08:42:16.326Z"
     },
     "audio/lessons/great_war/lesson_3_prologue.mp3": {
-      "sha256": "30bd254fa768c29571e5b981340e1bec7bd9fb1dc2b05e2be34944c30c9f8ce6",
-      "md5": "f9afa86510f72f0046335bef63f4e157",
-      "bytes": 82412,
-      "mtimeMs": 1797114592201,
-      "uploadedAt": "2026-12-12T22:30:39.847Z"
+      "sha256": "91935b6cbd6d53c299095c43867cf11f130998e5b1b52e9a12164d3ce571fe8c",
+      "md5": "e3ab8b0ab550ff24c59cce43f6909f3e",
+      "bytes": 68492,
+      "mtimeMs": 1797237708331,
+      "uploadedAt": "2026-12-14T08:42:16.232Z"
     },
     "audio/lessons/great_war/lesson_5_b5.mp3": {
-      "sha256": "0e5fc804453ebd9b2e2cc1a300d72b5d733fa685dad2bf11e9b0f7003e920a53",
-      "md5": "a314bfdf1fdf5842318d4af7f9117686",
-      "bytes": 195020,
-      "mtimeMs": 1795996890140,
-      "uploadedAt": "2026-11-30T09:23:38.271Z"
+      "sha256": "dab738b4069302ab631cf3224c75ba2732fb69bcbf1e6cde823899f3a77ccb8b",
+      "md5": "b7c9ff80788ef3d2a1050890aca34742",
+      "bytes": 185324,
+      "mtimeMs": 1797237522641,
+      "uploadedAt": "2026-12-14T08:42:16.348Z"
     },
     "audio/lessons/great_war/lesson_5_b2.mp3": {
-      "sha256": "1e14a1734a953fb44ddc9d2c13c501ba57337b3f13ddb346dac6da02bd40c0e1",
-      "md5": "ad37ce63f370cd7a66825b61a160c940",
-      "bytes": 194732,
-      "mtimeMs": 1795996888875,
-      "uploadedAt": "2026-11-30T09:23:38.276Z"
+      "sha256": "defe7355aef2b57de341e872c0bbdef7f12e48d93ed45cccb11a07b5cc65a208",
+      "md5": "d693bd2a39d5b1d5ad616f068bf05178",
+      "bytes": 165932,
+      "mtimeMs": 1797237520604,
+      "uploadedAt": "2026-12-14T08:42:16.320Z"
     },
     "audio/lessons/great_war/lesson_4_b5.mp3": {
-      "sha256": "79c6af26eccb76d4d15e359c93c25ce2aa037950dc69510c74151eb2216474a0",
-      "md5": "b794c04a3fdd23c969d9fb81a0b4b85e",
-      "bytes": 161516,
-      "mtimeMs": 1795996888001,
-      "uploadedAt": "2026-11-30T09:23:38.282Z"
+      "sha256": "efa8aa13425f52c1b2cb3b6aba3b781f3898cafe94060e47a9f6f75391caa557",
+      "md5": "41334bd1980b4e56377274e5c5d16943",
+      "bytes": 163820,
+      "mtimeMs": 1797237519275,
+      "uploadedAt": "2026-12-14T08:42:16.284Z"
     },
     "audio/lessons/great_war/lesson_3_b3.mp3": {
-      "sha256": "05a699ad80c6cbd1567607de920861331f6db67f65879c8b2ded896a53e737b3",
-      "md5": "ee7c1d3af934960f1515fbcd10febe50",
-      "bytes": 199916,
-      "mtimeMs": 1795996877005,
-      "uploadedAt": "2026-11-30T09:23:38.287Z"
+      "sha256": "05853a211558c29e65542aac1e0232926d46ed0d873f9b0b968286ed493e90c6",
+      "md5": "de9092561870dd79d18ceebf631df65e",
+      "bytes": 179948,
+      "mtimeMs": 1797237510756,
+      "uploadedAt": "2026-12-14T08:42:16.046Z"
     },
     "audio/lessons/great_war/lesson_5_prologue.mp3": {
-      "sha256": "608b2a7658904574de09cd0a578dfd88c830f60608671a2567961c600822ccf1",
-      "md5": "d22a1ddcd01cd49e3bc43d66d5a69e9a",
-      "bytes": 87308,
-      "mtimeMs": 1797114593551,
-      "uploadedAt": "2026-12-12T22:30:39.885Z"
+      "sha256": "f8421728dd2e9a5077b259edfcc725635d393faf195a1942f95f0d24da1e57ab",
+      "md5": "d466af1ccc270647d0138a9da78b9515",
+      "bytes": 89036,
+      "mtimeMs": 1797237712698,
+      "uploadedAt": "2026-12-14T08:42:16.353Z"
     },
     "audio/lessons/great_war/lesson_5_b3.mp3": {
-      "sha256": "04a94e04e683cc05e084fb14a7603a66d93d4c664f8023e99e84641dec10d233",
-      "md5": "09cd0986ba28d4bd69039bdf3da75edb",
-      "bytes": 191564,
-      "mtimeMs": 1795996889303,
-      "uploadedAt": "2026-11-30T09:23:38.300Z"
+      "sha256": "d13c49698f3bbe4a5d8d793f71972e44fbc3f2051ca3dc9c1e1848c81a36e256",
+      "md5": "244c965adeae6b928efd4857a76495b3",
+      "bytes": 171020,
+      "mtimeMs": 1797237521241,
+      "uploadedAt": "2026-12-14T08:42:16.291Z"
     },
     "audio/lessons/great_war/lesson_6_b2.mp3": {
-      "sha256": "6b686f2c9183703b8f62bda0d00513e0630e22c6d49722162686cddde616aa76",
-      "md5": "769f7a21485b5281aefbcea5fbaec40b",
-      "bytes": 193676,
-      "mtimeMs": 1795996890979,
-      "uploadedAt": "2026-11-30T09:23:38.308Z"
+      "sha256": "5dd870b1332f5fb503579b2e281267a454cebafada05b79e60675eeb4f6e9ffa",
+      "md5": "1c0568c1d668d43962bd7ddfe1caf8a0",
+      "bytes": 182924,
+      "mtimeMs": 1797237523811,
+      "uploadedAt": "2026-12-14T08:42:16.444Z"
     },
     "audio/lessons/great_war/lesson_6_b1.mp3": {
-      "sha256": "e4a3259ea6407ac2960fdd4b6bd2a2ae185bcf6bc0d9026a629a962579f46a4d",
-      "md5": "ab007aa4b7f1aee512624d1c3cf101d5",
-      "bytes": 184460,
-      "mtimeMs": 1795996890542,
-      "uploadedAt": "2026-11-30T09:23:38.313Z"
+      "sha256": "bec115db53c485af7a4ebbaf0b8ab463237f7e4380074a5f887c4b70b256133f",
+      "md5": "b493f6084b0962264e28078474fd8c1d",
+      "bytes": 169772,
+      "mtimeMs": 1797237523225,
+      "uploadedAt": "2026-12-14T08:42:16.475Z"
     },
     "audio/lessons/great_war/lesson_6_b3.mp3": {
-      "sha256": "aa6d71c011dc994c64f6e0429beff4b69d0e062c9cc56d27be18d79f3220cbdd",
-      "md5": "bd7fb792caf066ba28bb39e89d2168a1",
-      "bytes": 191276,
-      "mtimeMs": 1795996891474,
-      "uploadedAt": "2026-11-30T09:23:38.321Z"
+      "sha256": "682b471254605e5ea8d070782227f884053ccfdca9bc9f862d12a64205ce5910",
+      "md5": "1e565fd1315f96be894b90eb68752228",
+      "bytes": 201836,
+      "mtimeMs": 1797237524441,
+      "uploadedAt": "2026-12-14T08:42:16.417Z"
     },
     "audio/lessons/great_war/lesson_6_b5.mp3": {
-      "sha256": "03b42da5ade9812ffce51dfbc8b8df5dedaa4dac0411b8527fe03e8ad59eb9b1",
-      "md5": "09546695042570f97cb021b899423b06",
-      "bytes": 219692,
-      "mtimeMs": 1795996892360,
-      "uploadedAt": "2026-11-30T09:23:38.325Z"
+      "sha256": "2ba83d358bac4e036c2e0ccdbac201c527be81ec601d1f8830e4922e2f4ec389",
+      "md5": "36b589ef366fc0565ce867755f93f101",
+      "bytes": 187148,
+      "mtimeMs": 1797237525750,
+      "uploadedAt": "2026-12-14T08:42:16.463Z"
     },
     "audio/lessons/great_war/timings.json": {
-      "sha256": "21ef51f388313108d20531270cd7cdf275c8e3e75a0a6f887a48c09277159247",
-      "md5": "5baf27fe403c0f94e3ae6a1790842391",
-      "bytes": 10812,
-      "mtimeMs": 1797114595645,
-      "uploadedAt": "2026-12-12T22:30:39.908Z"
+      "sha256": "164f78304d05688bc4de900760683c878c83448bbfa618107935b401dbe94d94",
+      "md5": "c47c4b23f04ded0e06daf174973d9bac",
+      "bytes": 10715,
+      "mtimeMs": 1797237719381,
+      "uploadedAt": "2026-12-14T08:42:16.499Z"
     },
     "audio/lessons/great_war/lesson_6_prologue.mp3": {
-      "sha256": "7d7aa9fbe08126889b0659d89f60b52f487797348263c74baa7b78d6959341de",
-      "md5": "2097ebca71146229991d0f4ebff31742",
-      "bytes": 80780,
-      "mtimeMs": 1797114594052,
-      "uploadedAt": "2026-12-12T22:30:39.890Z"
+      "sha256": "27cac0811eac9be4b3667070bbac4ccce743b442aee799bf6ed9fa3c527749bd",
+      "md5": "1851aecd4a57e576cada2c382ef3bd71",
+      "bytes": 67436,
+      "mtimeMs": 1797237717322,
+      "uploadedAt": "2026-12-14T08:42:16.529Z"
     },
     "audio/lessons/great_war/lesson_6_b4.mp3": {
-      "sha256": "530d1f994b25580dcdd350e9cc0a49b5fb63080fcf8c23cf134886c33c19e60d",
-      "md5": "1e8a4ce30ffb1e0af32fe4d066b734a8",
-      "bytes": 177932,
-      "mtimeMs": 1795996891880,
-      "uploadedAt": "2026-11-30T09:23:38.341Z"
+      "sha256": "7f3dc8fa7db123fc4a8ed0749069b5e0451680e0477b41e02cd30359322c8761",
+      "md5": "f4d08fd657381919731e11b26115f53a",
+      "bytes": 165068,
+      "mtimeMs": 1797237525058,
+      "uploadedAt": "2026-12-14T08:42:16.537Z"
     },
     "audio/lessons/henry_viii_ministers/lesson_1_b2.mp3": {
       "sha256": "2375005c9a274077e2acb9dd5e435725b595c025439b38fe0c4d02b593ffd9dc",
@@ -17129,7 +17129,7 @@
       "sha256": "f08a0d0483761396ef07710a6b35a94d0342fa532e5d1efd1134c05ab45fca2b",
       "md5": "1f1dfa9fca1c9a30b88ea9b02a6be39f",
       "bytes": 4051,
-      "mtimeMs": 1797114605339,
+      "mtimeMs": 1797237727395,
       "uploadedAt": "2026-11-30T09:23:47.828Z"
     },
     "audio/reading/great_war/r5.mp3": {
@@ -28081,11 +28081,11 @@
       "uploadedAt": "2026-12-06T11:17:44.649Z"
     },
     "audio/sources/great_war/timings.json": {
-      "sha256": "ff6ec2da189920588b285419d2762177059431d234073e9fc5a8ca2eb31f3806",
-      "md5": "81f788e21711c3d48656e9210ea270ac",
-      "bytes": 4690,
-      "mtimeMs": 1797114601857,
-      "uploadedAt": "2026-12-12T22:30:47.843Z"
+      "sha256": "4910d83cd97bafacd7423197a85376e31736cd68944bc430ee82a645da4e5f6d",
+      "md5": "fd1ed7d047853d9eea6e9a2c4cbc43c1",
+      "bytes": 5110,
+      "mtimeMs": 1797237727962,
+      "uploadedAt": "2026-12-14T08:42:16.489Z"
     },
     "audio/sources/great_war/root_assessments_3_s2.mp3": {
       "sha256": "778d45458ae71d92007c23f2cf0a647af196ebc4d68c9c4ec013b024dbc730cb",
@@ -194817,14 +194817,14 @@
       "sha256": "e236d3e0537af0582bd9ad282f292f63644e0f97fe378c18cc31b36ca8bb71b5",
       "md5": "1ce451adf1026ba934b7b4b084ccddfe",
       "bytes": 1085228,
-      "mtimeMs": 1797207234819,
+      "mtimeMs": 1797208580360,
       "uploadedAt": "2026-12-14T00:14:07.613Z"
     },
     "audio/source_tours/medieval_world_connected_unit_cover_score.mp3": {
       "sha256": "feeb983eadc47f252c2b59d8cdbf48644e8e5a0a4c4094d4e8d9e1000f571721",
       "md5": "647b630071bacaa1b4187641baab9a28",
       "bytes": 1627577,
-      "mtimeMs": 1797207244971,
+      "mtimeMs": 1797208592624,
       "uploadedAt": "2026-12-14T00:14:07.657Z"
     },
     "audio/source_tours/ks2_ww2_unit_cover_voice.mp3": {

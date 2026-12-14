@@ -44,8 +44,8 @@
           }
         ],
         "watch_out": "Prussia was the leading northern German kingdom that unified Germany—do not confuse Prussia with Tsarist Russia.",
-        "prose_hash": "75408bc424",
-        "prose_fp": "aaf1b9b3",
+        "prose_hash": "c1b20cb8a6",
+        "prose_fp": "0250cc21",
         "question_hash": "797f6def17"
       },
       {
@@ -89,8 +89,8 @@
           }
         ],
         "watch_out": "Kaiser Wilhelm I was crowned inside France’s Palace of Versailles in 1871—not in Berlin, making French humiliation deliberate.",
-        "prose_hash": "d374383562",
-        "prose_fp": "3e113858",
+        "prose_hash": "b2f915960d",
+        "prose_fp": "1fd33a22",
         "question_hash": "d4946abf9e"
       },
       {
@@ -134,8 +134,8 @@
           }
         ],
         "watch_out": "Do not confuse the 1871 Treaty of Frankfurt with the 1919 Treaty of Versailles—Frankfurt punished France after 1870.",
-        "prose_hash": "c27f303df0",
-        "prose_fp": "92ba5b37",
+        "prose_hash": "96a49c995e",
+        "prose_fp": "d5942ffe",
         "question_hash": "a2e7b7d4d8"
       },
       {
@@ -179,8 +179,8 @@
           }
         ],
         "watch_out": "Revanche means national vengeance and recovery of lost territory—do not confuse it with internal political revolution.",
-        "prose_hash": "a840b7706a",
-        "prose_fp": "2ae5f4f5",
+        "prose_hash": "2363990425",
+        "prose_fp": "80ca879b",
         "question_hash": "51fc839e3b"
       },
       {
@@ -224,8 +224,8 @@
           }
         ],
         "watch_out": "The 1887 Reinsurance Treaty promised neutrality rather than joint invasion—Bismarck wanted peace to protect Germany’s 1871 gains.",
-        "prose_hash": "7451f05a27",
-        "prose_fp": "5c4813ea",
+        "prose_hash": "584a04ace1",
+        "prose_fp": "029f589e",
         "question_hash": "a29d893c4e"
       }
     ],
@@ -271,13 +271,13 @@
           }
         ],
         "watch_out": "Bismarck hosted the 1884 Berlin Conference to prevent European colonial wars—not to grab the largest empire for Germany.",
-        "prose_hash": "65f113295a",
-        "prose_fp": "d7452a45",
+        "prose_hash": "fbd42e2c7d",
+        "prose_fp": "63d0fbc2",
         "question_hash": "e43afda737"
       },
       {
         "stage": 2,
-        "prose_hash": "0ae51257e9",
+        "prose_hash": "ba3dd64f74",
         "question_hash": "957b9a9fa9",
         "passage": [
           {
@@ -318,11 +318,11 @@
           }
         ],
         "watch_out": "Weltpolitik broke sharply with Bismarck’s cautious European policy—chasing overseas colonies directly alarmed Britain and France.",
-        "prose_fp": "f34b6467"
+        "prose_fp": "4241cdbb"
       },
       {
         "stage": 3,
-        "prose_hash": "c572c4c2d1",
+        "prose_hash": "8110fa186a",
         "question_hash": "8ab534df80",
         "passage": [
           {
@@ -363,11 +363,11 @@
           }
         ],
         "watch_out": "Wilhelm did not truly care about Moroccan independence—he used Morocco to test whether Britain would stand by France.",
-        "prose_fp": "d7aa8250"
+        "prose_fp": "1584684e"
       },
       {
         "stage": 4,
-        "prose_hash": "354b379be2",
+        "prose_hash": "8590e01928",
         "question_hash": "8cc91a9dbc",
         "passage": [
           {
@@ -408,7 +408,7 @@
           }
         ],
         "watch_out": "Algeciras did the exact opposite of what Wilhelm wanted—it humiliated Germany and drove Britain and France into secret defence talks.",
-        "prose_fp": "76b20df5"
+        "prose_fp": "ec02e4c0"
       },
       {
         "stage": 5,
@@ -451,8 +451,8 @@
           }
         ],
         "watch_out": "Do not mix up the two Moroccan crises—Tangier in 1905 involved the Kaiser’s visit, whereas Agadir in 1911 involved SMS Panther.",
-        "prose_hash": "a55cfd20df",
-        "prose_fp": "e1d14421",
+        "prose_hash": "e1e263178d",
+        "prose_fp": "7777ab61",
         "question_hash": "f3c59d3be5"
       }
     ],
@@ -498,8 +498,8 @@
           }
         ],
         "watch_out": "In 1889 the Two-Power Standard targeted France and Russia—Germany had not yet begun building its High Seas Fleet.",
-        "prose_hash": "bc54410d53",
-        "prose_fp": "971e45b9",
+        "prose_hash": "e179a8f722",
+        "prose_fp": "3ba3a2d1",
         "question_hash": "bb98d4926f"
       },
       {
@@ -543,8 +543,8 @@
           }
         ],
         "watch_out": "Tirpitz’s Risk Theory did not need a fleet larger than Britain’s—only one strong enough to cripple Royal Navy global dominance.",
-        "prose_hash": "98af76f7ff",
-        "prose_fp": "79a01fe9",
+        "prose_hash": "c491b461cf",
+        "prose_fp": "3a9b6e38",
         "question_hash": "2076840e23"
       },
       {
@@ -588,8 +588,8 @@
           }
         ],
         "watch_out": "HMS Dreadnought was a triumph of British engineering, yet strategically it helped Germany by making Britain’s older fleet obsolete.",
-        "prose_hash": "bfa3d08090",
-        "prose_fp": "b151e8c2",
+        "prose_hash": "b8e0eb4147",
+        "prose_fp": "8bbf938e",
         "question_hash": "a9bf7f1b8d"
       },
       {
@@ -597,15 +597,15 @@
         "passage": [
           {
             "hint": "Shipyard scare",
-            "bullet": "Intelligence reports warned of accelerating German yards → sparked fears of secret Baltic battleship building"
+            "bullet": "Fresh spy reports warned German yards were stacking steel plates fast → sparked Baltic stealth fears"
           },
           {
-            "hint": "Press hysteria",
-            "bullet": "Sensational newspaper headlines whipped up invasion panic → crowds demanded immediate government naval spending"
+            "hint": "Invasion panic",
+            "bullet": "Invasion tales alarmed British voters → crowds rallied behind Navy League banners for immediate warships"
           },
           {
             "hint": "Cabinet decision",
-            "bullet": "Public pressure forced Parliament to fund eight new dreadnoughts in 1909 → preserved Britain’s lead"
+            "bullet": "Public fury forced Parliament to fund eight dreadnoughts in 1909 instead of four → preserved Britain’s lead"
           }
         ],
         "context": [
@@ -620,21 +620,21 @@
         ],
         "stems": [
           {
-            "badge": "INTELLIGENCE ALARM",
-            "stem": "Reports of accelerating German shipyards left British voters fearing ____________ along the Baltic coast."
+            "badge": "SPY WARNING",
+            "stem": "Reports of fast German shipbuilding left voters fearing hidden yards along ____________."
           },
           {
             "badge": "POPULAR PRESSURE",
-            "stem": "Whipped up by ____________, marching crowds demanded the government lay down ____________ immediately."
+            "stem": "Alarmed by ____________, marching crowds demanded that Parliament lay down ____________."
           },
           {
             "badge": "POLITICAL OUTCOME",
-            "stem": "Bowing to fierce public outcry in 1909, Parliament funded the warships needed to preserve ____________."
+            "stem": "Bowing to fierce public fury in 1909, Parliament voted to fund ____________."
           }
         ],
         "watch_out": "The slogan demanding eight meant laying down eight new dreadnought battleships in one year—originally the Cabinet wanted only four.",
-        "prose_hash": "d7c6126572",
-        "prose_fp": "ca503d94",
+        "prose_hash": "1d776ccd77",
+        "prose_fp": "68dc6724",
         "question_hash": "3a914138df"
       },
       {
@@ -678,8 +678,8 @@
           }
         ],
         "watch_out": "Accepting Germany’s neutrality demand in 1912 would have forced Britain to abandon France and Russia if Germany attacked them.",
-        "prose_hash": "ee23dfa6cb",
-        "prose_fp": "d3b20100",
+        "prose_hash": "059788b774",
+        "prose_fp": "9f0e95ea",
         "question_hash": "8ffc878e5e"
       }
     ],
@@ -725,8 +725,8 @@
           }
         ],
         "watch_out": "Although Italy joined the Triple Alliance in 1882, Italy stayed neutral in August 1914 because Austria attacked Serbia first.",
-        "prose_hash": "ca7ce70e94",
-        "prose_fp": "3fe53d26",
+        "prose_hash": "885d50109b",
+        "prose_fp": "f00cb7bb",
         "question_hash": "9df7b75646"
       },
       {
@@ -770,13 +770,13 @@
           }
         ],
         "watch_out": "Unlike the Franco-Russian treaty, Britain’s 1904 and 1907 Ententes were friendly understandings rather than automatic military alliances.",
-        "prose_hash": "6786c2648c",
-        "prose_fp": "c9f3d324",
+        "prose_hash": "ec0ee52f92",
+        "prose_fp": "2443393c",
         "question_hash": "611ba48634"
       },
       {
         "stage": 3,
-        "prose_hash": "bcea01bc84",
+        "prose_hash": "40fc08cc49",
         "question_hash": "e9902cedec",
         "passage": [
           {
@@ -817,11 +817,11 @@
           }
         ],
         "watch_out": "The Balkans were called the powder keg of Europe because local rivalries there could drag in Austria-Hungary, Russia, and their allies.",
-        "prose_fp": "446e1e69"
+        "prose_fp": "8c4862db"
       },
       {
         "stage": 4,
-        "prose_hash": "fada7d5745",
+        "prose_hash": "98cdb7279a",
         "question_hash": "f158d6cb84",
         "passage": [
           {
@@ -862,7 +862,7 @@
           }
         ],
         "watch_out": "Russia backed down in 1908 only because its army was still weak—that humiliation made Tsar Nicholas determined not to back down in 1914.",
-        "prose_fp": "77c61d76"
+        "prose_fp": "4c90ba8c"
       },
       {
         "stage": 5,
@@ -905,8 +905,8 @@
           }
         ],
         "watch_out": "Austria-Hungary was not part of the 1912–1913 Balkan Wars fighting—yet Serbia’s victories terrified Vienna more than anyone else.",
-        "prose_hash": "1298973521",
-        "prose_fp": "6b9d389a",
+        "prose_hash": "2cbed348f6",
+        "prose_fp": "94fc174b",
         "question_hash": "d5e3379c1c"
       }
     ],
@@ -952,8 +952,8 @@
           }
         ],
         "watch_out": "Gavrilo Princip was a Bosnian Serb nationalist backed by the secret Black Hand—not an official soldier of the Serbian army.",
-        "prose_hash": "de0b7a6cd2",
-        "prose_fp": "56a1c1b3",
+        "prose_hash": "7b22e7e3f7",
+        "prose_fp": "30c21561",
         "question_hash": "9d13c25923"
       },
       {
@@ -997,13 +997,13 @@
           }
         ],
         "watch_out": "The blank cheque was not financial money—it was Kaiser Wilhelm II’s unconditional promise of German military backing.",
-        "prose_hash": "fb6686f78d",
-        "prose_fp": "3b6fbda7",
+        "prose_hash": "2aa7c62ddb",
+        "prose_fp": "2ac06e02",
         "question_hash": "8b3bd3240e"
       },
       {
         "stage": 3,
-        "prose_hash": "ff6b9b7ec8",
+        "prose_hash": "867a7a064a",
         "question_hash": "db4fc1f644",
         "passage": [
           {
@@ -1044,11 +1044,11 @@
           }
         ],
         "watch_out": "Serbia accepted almost the entire ultimatum—Austria-Hungary still declared war because Vienna wanted an excuse to crush Serbia.",
-        "prose_fp": "b95e991d"
+        "prose_fp": "f047870e"
       },
       {
         "stage": 4,
-        "prose_hash": "0fd44afe57",
+        "prose_hash": "48900bfc54",
         "question_hash": "0a5137d358",
         "passage": [
           {
@@ -1089,7 +1089,7 @@
           }
         ],
         "watch_out": "Mobilisation meant calling up armies and sending them by train to the border—in 1914, generals treated mobilisation as the same as war.",
-        "prose_fp": "8c981a96"
+        "prose_fp": "838baade"
       },
       {
         "stage": 5,
@@ -1132,8 +1132,8 @@
           }
         ],
         "watch_out": "Britain declared war legally over the 1839 Treaty of London protecting Belgium—not because of a binding military alliance with Serbia.",
-        "prose_hash": "00a6ea6601",
-        "prose_fp": "14b6a997",
+        "prose_hash": "48e290f429",
+        "prose_fp": "b0ff1178",
         "question_hash": "d4fbd6a656"
       }
     ],
@@ -1179,8 +1179,8 @@
           }
         ],
         "watch_out": "Do not waste your final five minutes writing a summary conclusion—spend all thirty minutes developing three analytical PEEL paragraphs.",
-        "prose_hash": "64db249fff",
-        "prose_fp": "d21476b7",
+        "prose_hash": "8ca10eba1f",
+        "prose_fp": "ef2ffbc8",
         "question_hash": "1526776eec"
       },
       {
@@ -1224,8 +1224,8 @@
           }
         ],
         "watch_out": "German unification in 1871 did not make war inevitable by itself—annexing Alsace-Lorraine made lasting Franco-German peace impossible.",
-        "prose_hash": "4dab394a57",
-        "prose_fp": "60788866",
+        "prose_hash": "36b0e3ffc2",
+        "prose_fp": "98b8e0a2",
         "question_hash": "3d6ae96986"
       },
       {
@@ -1269,8 +1269,8 @@
           }
         ],
         "watch_out": "Imperial rivalry never directly triggered fighting in 1914, yet the Moroccan crises turned Anglo-French friendship into joint war planning.",
-        "prose_hash": "712b226a2f",
-        "prose_fp": "bda07ce2",
+        "prose_hash": "7e56e5f584",
+        "prose_fp": "54dcd1d5",
         "question_hash": "fff47c2590"
       },
       {
@@ -1314,8 +1314,8 @@
           }
         ],
         "watch_out": "While colonial disputes mainly angered diplomats, Tirpitz’s North Sea dreadnoughts directly threatened British survival and turned voters against Germany.",
-        "prose_hash": "e3bea50e81",
-        "prose_fp": "9010eeb8",
+        "prose_hash": "697e6fa84f",
+        "prose_fp": "e9797fba",
         "question_hash": "7d9ae7426a"
       },
       {
@@ -1359,8 +1359,8 @@
           }
         ],
         "watch_out": "Never write that Sarajevo alone caused the Great War—Princip lit the spark, whereas alliances, militarism, and imperialism piled up the gunpowder.",
-        "prose_hash": "d877c9bf79",
-        "prose_fp": "106df17b",
+        "prose_hash": "3432bcf02d",
+        "prose_fp": "6bc29492",
         "question_hash": "7d455ca7d0"
       }
     ]

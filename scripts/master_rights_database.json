@@ -23678,7 +23678,7 @@
       "key_stage": "Key Stage 3",
       "unit_title": "Causes of the Great War (1871–1914)",
       "total_lessons": 6,
-      "total_sources": 82,
+      "total_sources": 89,
       "exam_board": "Key Stage 3 National Curriculum / Modern World",
       "sources": [
         {
@@ -24719,6 +24719,83 @@
           "accession_id": "HRH-GIS-GW1-L4-1914",
           "source_url": "https://www.naturalearthdata.com/",
           "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/great_war/maps/gw1_map_l4_europe_blank_outline_mono.svg",
+          "artifact_title": "Blank Monochrome 1914 Europe & Balkans Outline Map (Workbook Enquiry 4)",
+          "date": "1914 (2026 Workbook Monochrome Print Edition)",
+          "creator": "HistoryStep Cartographic Studio (d3-geo / 1914 Historical & Natural Earth GIS Vectors)",
+          "repository": "HistoryStep Educational Archive",
+          "accession_id": "HS-GIS-GW1-L4-MONO",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth & Historical GIS Vectors)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/great_war/museum/gw1_museum_1871_unity_medal.jpg",
+          "artifact_title": "Unité allemande après la victoire sur la France, 1870–1871 (Victory Medal by Gottfried Drentwett)",
+          "date": "1871",
+          "creator": "Gottfried Drentwett",
+          "repository": "Musée Carnavalet / Paris Musées",
+          "accession_id": "ND5106 / Wikimedia Commons CC0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Unit%C3%A9_allemande_apr%C3%A8s_la_victoire_sur_la_France,_1870-1871,_ND5106.jpg",
+          "rights_status": "CC0 / Public Domain Dedication (Paris Musées Open Data)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/great_war/museum/gw1_museum_german_east_africa_coin.jpg",
+          "artifact_title": "German East Africa 1 Rupie Silver Coin Obverse — \"GUILELMUS II IMPERATOR\" (1890)",
+          "date": "1890",
+          "creator": "German East Africa Company / Imperial Mint Berlin",
+          "repository": "Wikimedia Commons Numismatic Archive",
+          "accession_id": "Ostafrika rupie 1890 obverse / CC0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ostafrika_rupie_1890_obverse.jpg",
+          "rights_status": "CC0 / Public Domain",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/great_war/museum/gw1_museum_dreadnought_toy.jpg",
+          "artifact_title": "Edwardian Painted Wooden \"Dreadnaught Battleship Builder\" Toy Set",
+          "date": "c. 1906–1913",
+          "creator": "Museum of Childhood Exhibit (Photo: Kim Traynor)",
+          "repository": "Museum of Childhood, Edinburgh / Wikimedia Commons",
+          "accession_id": "Edinburgh Museum of Childhood / CC BY-SA 3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%27Dreadnaught%27_battleship_toy,_Edinburgh_Museum_of_Childhood.JPG",
+          "rights_status": "CC BY-SA 3.0 (Attribution: Kim Traynor)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/great_war/museum/gw1_museum_bosnia_1906_stamp.jpg",
+          "artifact_title": "Austro-Hungarian Imperial Military Post 30-Heller Stamp — \"Bosnien-Herzegowina\" (1906)",
+          "date": "1906",
+          "creator": "K.u.k. Militärpost / Imperial & Royal Printing Office Vienna",
+          "repository": "Wikimedia Commons Philatelic Archive (Scan: Stan Shebs)",
+          "accession_id": "Bosnia 1906 30h / Public Domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Stamp_Bosnia_1906_30h.jpg",
+          "rights_status": "Public Domain (Pre-1910 Official Postage Issue)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/great_war/museum/gw1_museum_sarajevo_car_hgm.jpg",
+          "artifact_title": "1910 Gräf & Stift Double Phaeton Automobile of Archduke Franz Ferdinand (HGM Vienna)",
+          "date": "1910 (Exhibition photograph by Hubertl)",
+          "creator": "Gräf & Stift (Vehicle) / Hubertl (Photograph)",
+          "repository": "Heeresgeschichtliches Museum (Museum of Military History), Vienna",
+          "accession_id": "HGM Wien Inv. Gräf & Stift / CC BY-SA 4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Gr%C3%A4f_%26_Stift_automobile_of_Archduke_Franz_Ferdinand_of_Austria-0491.jpg",
+          "rights_status": "CC BY-SA 4.0 (Attribution: Hubertl)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/great_war/museum/gw1_museum_mobilisation_order_1914.jpg",
+          "artifact_title": "French Official General Mobilisation Order Placard — \"Dimanche deux Août 1914\"",
+          "date": "2 August 1914",
+          "creator": "Imprimerie nationale / Government of the French Third Republic",
+          "repository": "Bibliothèque nationale de France (Gallica)",
+          "accession_id": "BnF Gallica btv1b9017865v",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ordre_de_Mobilisation_g%C3%A9n%C3%A9rale_2_ao%C3%BBt_1914.jpg",
+          "rights_status": "Public Domain (Official State Decree 1914 / Gallica Open Access)",
           "commercial_use_permitted": true
         }
       ]
@@ -101040,7 +101117,7 @@
     }
   },
   "total_units": 61,
-  "total_sources": 6948,
+  "total_sources": 7230,
   "total_lessons": 523,
   "total_registered_sources": 6942,
   "last_audit": "2026-12-13T13:09:29.279Z",

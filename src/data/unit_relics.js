@@ -2760,81 +2760,316 @@ export const UNIT_RELIC_COLLECTIONS = {
 
   great_war: {
     unitId: 'great_war',
-    title: 'Causes of the Great War',
-    era: '1870–1914',
+    title: 'The Unexpected Museum: Six Objects of Peace & Peril',
+    subtitle:
+      'Solve six genuine physical objects—never shown in your lesson spreads—before checking diplomatic files, then judge what really pushed Europe to war.',
+    era: '1871–1914',
     keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: What Drove Europe to War in 1914?',
+      prompt:
+        'Using physical objects across this unit rather than diplomatic memos alone, pair one object for each claim below—then write your Curator’s Plaque.',
+      writtenRecordsTerm: 'official diplomatic telegrams',
+      claimA: {
+        label: 'Claim A · Deep Long-Term Rivalries (1871–1913)',
+        text: 'Forty years of border hatred, imperial land-grabs, naval scares, and Balkan nationalism wound tension so tight that war became almost unavoidable.',
+      },
+      claimB: {
+        label: 'Claim B · Fatal Summer Choices & Timetables (1914)',
+        text: 'Peace still held until Sarajevo in June 1914—it took reckless pledges, failed talks, and unstoppable mobilisation orders in July and August to trigger war.',
+      },
+      synthesis:
+        'Foreign ministers traded telegrams in quiet rooms, yet everyday objects expose how widely war readiness reached: Bismarck’s 1871 victory medal celebrated humiliation inside France, 1890 East African coinage and nursery Dreadnought toys normalised global rivalry, Austro-Hungarian Bosnia stamps stamped imperial rule onto Balkan valleys, and one unguarded touring car triggered General Mobilisation placards across every town.',
+    },
     exhibits: [
       {
         id: 'gw1_01',
         tier: 1,
-        name: 'Proclamation of the German Empire at Versailles',
-        date: '18 January 1871',
-        image: 'units/great_war/assets/werner_versailles_1871_highres.jpg',
-        archive: 'Bismarck Museum, Friedrichsruh',
+        lessonIndex: 0,
+        name: 'Gottfried Drentwett Victory & Unity Medal',
+        date: '1871',
+        lessonLink: 'Enquiry 1 · German Unification (1871)',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/great_war/museum/gw1_museum_1871_unity_medal.jpg',
+        archive: 'Musée Carnavalet / Paris Musées (ND5106, CC0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Heavy silvered-bronze commemorative medallion, struck 1871' },
+          { label: 'Symbol', value: 'Armoured female figure in chainmail clutching a sword above a fallen enemy eagle banner' },
+          { label: 'Inscription', value: 'German verse boasting: “The foe was beaten down, the Frankish eagle sank”' },
+        ],
+        mysteryPrompt:
+          'Why did German engravers mint bronze and silver pocket medals trampling defeated enemy banners in 1871—and what mood did that spread across Europe?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A German patriotic medal celebrating victory over France and the birth of the new German Empire in 1871',
+            isMatch: true,
+            note: 'Spot on — struck by Gottfried Drentwett in 1871, this medal glorified defeating France (“der Franken Aar”) and turning Prussia into an empire, while bitter French souvenirs mourned lost Alsace-Lorraine.',
+          },
+          {
+            id: 'b',
+            text: 'A 1914 British Red Cross badge handed out to Belgian refugees',
+            isMatch: false,
+            note: 'Look at the German verse around the rim praising victory over “der Franken” and the armoured figure of Germania trampling a fallen eagle flag—this belongs to 1871.',
+          },
+          {
+            id: 'c',
+            text: 'A trade token from Prussia’s peaceful 1834 Zollverein customs fair',
+            isMatch: false,
+            note: 'Notice the drawn sword, coat of chainmail, and captured rifle beneath her boot—this celebrates battlefield conquest in 1871, not customs tariffs.',
+          },
+        ],
         placard:
-          'Painted by Anton von Werner, this scene captures German princes and generals cheering Wilhelm I in the Hall of Mirrors at the Palace of Versailles while Chancellor Otto von Bismarck stands in white uniform at the centre. Proclaiming a unified German Empire inside defeated France’s royal palace sparked lasting Franco-German bitterness.',
+          'Struck in 1871 by engraver Gottfried Drentwett and preserved today at the Musée Carnavalet in Paris (ND5106), this commemorative medallion depicts Germania armoured in chainmail standing triumphantly over fallen French imperial flags and weapons while verse celebrates Prussia’s victory.',
+        revealHeading: 'What Peace Treaties Miss',
+        revealsWhatChroniclesMiss:
+          'History books quote five billion gold francs and treaty clauses, yet pocket medals prove victory and humiliation were carried straight into everyday homes on both sides of the Rhine.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A celebratory German medal shows wartime pride in 1871, not whether Chancellor Bismarck quietly feared a future two-front war against France and Russia.',
         whyItMatters:
-          'Establishes the 1871 shift in Europe’s balance of power that shaped forty years of rival alliances before 1914.',
+          'Shows how 1871 unification forged deep national pride in Germany alongside bitter French longing for payback.',
       },
       {
         id: 'gw1_02',
         tier: 2,
-        name: 'Albert Bettannier’s “La Tache Noire” (The Black Spot)',
-        date: '1887',
-        image: 'units/great_war/assets/la_tache_noire_1887.jpg',
-        archive: 'Musée de la Cour d’Or, Metz Métropole',
+        lessonIndex: 1,
+        name: 'German East Africa Silver Rupie Coin (Wilhelm II)',
+        date: '1890',
+        lessonLink: 'Enquiry 2 · Weltpolitik & Empire',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/great_war/museum/gw1_museum_german_east_africa_coin.jpg',
+        archive: 'Historical Numismatic Archive (1890 German East Africa Issue, CC0)',
+        mysteryClues: [
+          { label: 'Metal & Size', value: 'Milled silver trade coin struck in 1890 for an African colony' },
+          { label: 'Portrait', value: 'Young ruler wearing a steel helmet crowned by a wide-winged imperial eagle' },
+          { label: 'Latin Text', value: '“GUILELMUS II IMPERATOR” stamped sharply around the rim' },
+        ],
+        mysteryPrompt:
+          'In the exact year Bismarck lost office (1890), Berlin minted this silver coin for African ports. Why put the young Kaiser in a military eagle helmet on colonial pocket money?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Colonial silver coinage proving Kaiser Wilhelm II’s new empire-building drive in Africa under “Weltpolitik”',
+            isMatch: true,
+            note: 'Spot on — struck in 1890, the first year of Wilhelm II’s personal “Weltpolitik”, German East Africa’s silver rupies projected imperial German prestige directly into African trade.',
+          },
+          {
+            id: 'b',
+            text: 'An Austro-Hungarian medal celebrating the 1908 annexation of Bosnia',
+            isMatch: false,
+            note: 'Check the Latin inscription: “GUILELMUS II IMPERATOR” names Germany’s Kaiser Wilhelm II, not Austria’s Emperor Franz Joseph.',
+          },
+          {
+            id: 'c',
+            text: 'A copper farm token issued inside London’s 1851 Great Exhibition',
+            isMatch: false,
+            note: 'That bearded young emperor in a spiked eagle helmet is Wilhelm II, who took over German policy in 1888–1890 and chased an overseas “place in the sun”.',
+          },
+        ],
         placard:
-          'In this famous French classroom painting, a schoolmaster points his cane at Alsace-Lorraine—shaded black on the wall map—while a young pupil dressed in a miniature school-battalion uniform looks on intently. French schools taught a whole generation never to forget the provinces lost to Germany in 1871.',
+          'Struck in silver in 1890 for the German East Africa Company, this coin pairs traditional rupee currency values with a bold military portrait of twenty-nine-year-old Kaiser Wilhelm II wearing his eagle-crested Gardes du Corps helmet—marking the shift from Bismarck’s European caution to global colonial ambition.',
+        revealHeading: 'What Berlin Maps Miss',
+        revealsWhatChroniclesMiss:
+          'Colour lines on classroom maps look bloodless, yet German silver coinage reveals how European rulers stamped armed authority onto daily wages and markets across Africa.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Imperial coins show how Berlin wished to appear overseas, yet they leave out fierce African resistance by leaders like Samuel Maharero and everyday colonised workers.',
         whyItMatters:
-          'Illustrates how French revanchism and nationalist memory kept Franco-German hostility alive for decades.',
+          'Links Wilhelm II’s dismissal of Bismarck in 1890 directly to overseas colonial competition and imperial rivalry.',
       },
       {
         id: 'gw1_03',
         tier: 3,
-        name: 'HMS Dreadnought Engineering Profile & Deck Plan',
-        date: '1906',
-        image: 'units/great_war/assets/was_dreadnought_blueprint.png',
-        archive: 'National Maritime Museum, Greenwich (Brassey’s Naval Annual)',
+        lessonIndex: 2,
+        name: 'Edwardian Painted Wooden “Dreadnaught” Toy Battleship',
+        date: 'c. 1906–1913',
+        lessonLink: 'Enquiry 3 · The Naval Arms Race',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/great_war/museum/gw1_museum_dreadnought_toy.jpg',
+        archive: 'Museum of Childhood, Edinburgh (Photo: Kim Traynor, CC BY-SA 3.0)',
+        mysteryClues: [
+          { label: 'Materials', value: 'Grey-painted wooden blocks fitted with gun turrets, three funnels, and miniature artillery' },
+          { label: 'Original Box', value: 'Labelled “DREADNAUGHT BATTLESHIP BUILDER” beside a drawing of a kneeling child' },
+          { label: 'Setting', value: 'Preserved in a Scottish children’s museum—not a naval dockyard' },
+        ],
+        mysteryPrompt:
+          'No sailor ever fired this wooden ship at sea—it sat on a child’s bedroom carpet! How does a nursery toy help explain the 1906–1909 naval race?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Playroom evidence showing how HMS Dreadnought’s fame turned heavy battleship building into thrilling everyday family entertainment',
+            isMatch: true,
+            note: 'Spot on — launched in 1906, all-big-gun “Dreadnought” warships sparked such public craze across Britain and America that toymakers sold wooden turret-building sets for children.',
+          },
+          {
+            id: 'b',
+            text: 'An official wooden hull model Admiral Fisher used to hide Portsmouth plans',
+            isMatch: false,
+            note: 'Read the painted cardboard lid behind the hull: “DREADNAUGHT BATTLESHIP BUILDER” shows a kneeling schoolboy playing with blocks on a living-room rug.',
+          },
+          {
+            id: 'c',
+            text: 'A German school model Tirpitz built in 1898 to pass his First Navy Law',
+            isMatch: false,
+            note: 'Tirpitz used pre-dreadnought cruiser models in 1898—all-big-gun “Dreadnought” toys only swept shops after Britain launched HMS Dreadnought in 1906.',
+          },
+        ],
         placard:
-          'This technical blueprint details the revolutionary 490-foot, 17,900-ton battleship HMS Dreadnought—armed with ten 12-inch heavy guns and driven at 21.8 knots by steam turbines. By rendering every older battleship obsolete overnight, its 1906 launch triggered a fierce Anglo-German naval arms race.',
+          'Displayed at the Museum of Childhood in Edinburgh, this pre-1914 wooden construction set lets children assemble modular grey hulls, spinning gun turrets, and tall funnels from box illustrations—showing how warship rivalry seeped far beyond admirals into Edwardian nurseries and shops.',
+        revealHeading: 'What Parliamentary Votes Miss',
+        revealsWhatChroniclesMiss:
+          'Admiralty ledgers count tonnes of steel and pounds spent, whereas children’s warship toys show naval panic became popular culture long before crowds shouted “We want eight!”',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving toy reveals enthusiasm on nursery carpets, not the bitter diplomatic deadlock behind closed doors during the 1912 Haldane Mission.',
         whyItMatters:
-          'Shows how militarism and industrial shipbuilding drove Britain and Germany into expensive, escalating rivalry at sea.',
+          'Proves the Anglo-German battleship race reshaped public imagination across ordinary households after 1906.',
       },
       {
         id: 'gw1_04',
         tier: 4,
-        name: 'Punch Cartoon: “The Boiling Point”',
-        date: '2 October 1912',
-        image: 'images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg',
-        archive: 'Punch Magazine Archive / British Cartoon Archive',
+        lessonIndex: 3,
+        name: 'Austro-Hungarian “Bosnien-Herzegowina” 30-Heller Stamp',
+        date: '1906',
+        lessonLink: 'Enquiry 4 · Alliances & Balkan Powder Keg',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/great_war/museum/gw1_museum_bosnia_1906_stamp.jpg',
+        archive: 'Balkan Philatelic Archive (Imperial Military Post Issue 1906, Public Domain)',
+        mysteryClues: [
+          { label: 'Header Text', value: 'Printed in German spelling (“BOSNIEN-HERZEGOWINA”) rather than local Serbian Cyrillic' },
+          { label: 'Scene', value: 'Engraved mountain pass showing a pack-horse and guide wearing a fez' },
+          { label: 'Currency', value: 'Value marked as “30” Austro-Hungarian heller with postmark cancellation' },
+        ],
+        mysteryPrompt:
+          'Before Vienna formally seized Bosnia in October 1908, imperial mail in Balkan towns already used this green 30-heller stamp. Why did stamps printed in German language anger South Slavs?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'An Austro-Hungarian imperial stamp proving Vienna already governed and taxed Bosnia’s post before the 1908 annexation crisis',
+            isMatch: true,
+            note: 'Spot on — Austria-Hungary had occupied Bosnia since 1878, stamping German titles and imperial currency onto daily letters, then shocked Serbia and Russia by annexing it outright in October 1908.',
+          },
+          {
+            id: 'b',
+            text: 'An Ottoman Turkish tax stamp minted after Serbia’s 1913 Balkan victory',
+            isMatch: false,
+            note: 'Notice the German spelling “BOSNIEN-HERZEGOWINA” and 30-heller Austrian currency—Vienna, not Ottoman Constantinople or Belgrade, issued this stamp.',
+          },
+          {
+            id: 'c',
+            text: 'A Russian railway parcel label supporting Pan-Slav volunteers in Belgrade',
+            isMatch: false,
+            note: 'Russian stamps used Cyrillic lettering and roubles; Austro-Hungarian postal administrators stuck this green heller stamp on Bosnian mail.',
+          },
+        ],
         placard:
-          'Drawn by Leonard Raven-Hill on the eve of the First Balkan War, this satirical cartoon shows the five European Great Powers sitting precariously on the lid of a steaming cauldron labelled “BALKAN TROUBLES”. Even two years before 1914, observers feared the Balkans could explode into general European war.',
+          'Issued by Austria-Hungary’s military administration in 1906, this engraved 30-heller stamp carries the German spelling “BOSNIEN-HERZEGOWINA” above a local mountain caravan. Two years later, Vienna ended temporary occupation by formally annexing the province in October 1908.',
+        revealHeading: 'What Grand Alliance Maps Miss',
+        revealsWhatChroniclesMiss:
+          'Coloured alliance diagrams make empires look solid, whereas an everyday postal stamp reveals German-speaking Vienna ruling Slavic towns where Serbian nationalists longed to break free.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A postal stamp cannot show how angrily Russian ministers felt humiliated by Germany’s 1908 threat—or how Serbia’s 1912–13 victories scared Vienna.',
         whyItMatters:
-          'Captures why rival Slavic nationalism and collapsing Ottoman power turned the Balkans into the “powder keg of Europe”.',
+          'Brings the contested Balkan “powder keg” right down to an ordinary envelope sealed before the 1908 Bosnian Crisis.',
       },
       {
         id: 'gw1_05',
         tier: 5,
-        name: 'Archduke Franz Ferdinand Boarding His Motorcar in Sarajevo',
-        date: '28 June 1914',
-        image: 'images/great_war/gw1_l5_b0_franz_ferdinand_sarajevo_car_1914.jpg',
-        archive: 'Historical Museum of Bosnia and Herzegovina (Photo: Walter Tausch)',
+        lessonIndex: 4,
+        name: 'Open-Top Gräf & Stift Double Phaeton Touring Car',
+        date: 'Built 1910 · Preserved 1914',
+        lessonLink: 'Enquiry 5 · Sarajevo & July Crisis',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/great_war/museum/gw1_museum_sarajevo_car_hgm.jpg',
+        archive: 'Heeresgeschichtliches Museum, Vienna (Photo: Hubertl, CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Vehicle', value: 'Dark-green open-top Austrian luxury touring car with fold-down leather hood' },
+          { label: 'Preservation', value: 'Roped off inside Vienna’s main military museum beside an old street photograph' },
+          { label: 'Clue', value: 'Exposed open seating—no roof armour or bullet-proof glass—with a wrong turn built into its fame' },
+        ],
+        mysteryPrompt:
+          'Thousands of rich pre-1914 nobles rode in open touring cars, yet Vienna preserves this single green vehicle behind red museum ropes. What disaster unfolded beside its running board?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'The exposed open-top motorcar in which Archduke Franz Ferdinand and Sophie were shot dead in Sarajevo on 28 June 1914',
+            isMatch: true,
+            note: 'Spot on — when their driver accidentally turned onto Franz Josef Street and stopped outside Schiller’s café, nineteen-year-old Gavrilo Princip stepped beside this open Gräf & Stift car and fired two fatal shots.',
+          },
+          {
+            id: 'b',
+            text: 'Kaiser Wilhelm II’s official diplomatic car used outside Versailles in 1871',
+            isMatch: false,
+            note: 'Motorcars like this four-cylinder 1910 Gräf & Stift Double Phaeton did not exist in 1871; it belongs to Sarajevo on 28 June 1914.',
+          },
+          {
+            id: 'c',
+            text: 'A British Red Cross ambulance shipped to Belgium in August 1914',
+            isMatch: false,
+            note: 'Notice the luxury leather seats, brass lamps, and Austrian Vienna museum display—this aristocratic passenger car sparked the July Crisis itself.',
+          },
+        ],
         placard:
-          'Photographed by Walter Tausch outside Sarajevo Town Hall, Archduke Franz Ferdinand and Duchess Sophie step into their open-top Gräf & Stift motorcar after narrowly surviving an earlier morning bomb. Minutes later, a confused driver took a wrong turn onto Franz Joseph Street—stopping directly in front of Gavrilo Princip.',
+          'Preserved inside the Museum of Military History (Heeresgeschichtliches Museum) in Vienna, this 1910 Gräf & Stift Double Phaeton carried Archduke Franz Ferdinand and Duchess Sophie through Sarajevo on Sunday 28 June 1914. After surviving an earlier bomb, their chauffeur stalled near Schiller’s delicatessen—allowing Gavrilo Princip to strike at point-blank range.',
+        revealHeading: 'What Mobilisation Timetables Miss',
+        revealsWhatChroniclesMiss:
+          'Clean causal flowcharts make war seem pre-programmed, yet seeing this unarmoured open car beside museum cobblestones reminds us how tiny street accidents and wrong turns altered history.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Preserved coachwork marks the 28 June spark, yet it cannot explain why Germany’s 5 July “blank cheque” and Austria’s ultimatum turned a murder into continental war.',
         whyItMatters:
-          'Preserves the exact historical moment that lit the fuse of the July Crisis and ended Europe’s long nineteenth-century peace.',
+          'Connects one street corner mistake in Bosnia directly to the five-week July Crisis that shattered European peace.',
       },
       {
         id: 'gw1_06',
         tier: 6,
-        name: 'Nelson Harding’s “A Threatening Situation” (Chain of Friendship)',
-        date: 'July 1914',
-        image: 'images/great_war/gw1_l6_b4_chain_of_friendship_1914.jpg',
-        archive: 'Brooklyn Public Library (Brooklyn Daily Eagle)',
+        isSynthesisExhibit: true,
+        lessonIndex: 4,
+        name: '“Ordre de Mobilisation Générale” Public Street Placard',
+        date: 'Sunday, 2 August 1914',
+        lessonLink: 'Enquiry 5 · Railway Timetables & War',
+        accreditationCue: 'Unit Finale Synthesis Mystery',
+        image: 'images/great_war/museum/gw1_museum_mobilisation_order_1914.jpg',
+        archive: 'Bibliothèque nationale de France, Paris (Gallica btv1b9017865v, Public Domain)',
+        mysteryClues: [
+          { label: 'Headline', value: '“ARMÉE DE TERRE ET ARMÉE DE MER — ORDRE DE MOBILISATION GÉNÉRALE”' },
+          { label: 'Inked Date', value: 'Blank space completed by hand: “Dimanche deux Août 1914” beneath crossed flags' },
+          { label: 'Scope', value: 'Orders ALL men across mainland towns and overseas colonies to obey railway booklet timetables' },
+        ],
+        mysteryPrompt:
+          'Printed ready in peacetime with blank spaces left just for the date, officials pasted this sheet outside village halls as bells tolled in early August 1914. Which earlier enquiries on pp. 2–13 explain why reserve soldiers and colonial units knew at once how to report?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A pre-printed general call-up notice proving European powers had pre-planned mass conscription, colonial troops, and railway mobilisation years before August 1914',
+            isMatch: true,
+            note: 'Genius deduction — notice two haunting details: the poster was pre-printed waiting for a handwritten date (“Dimanche deux Août 1914”), and it summons both metropolitan reserves (built since 1871 revanche) and “TROUPES COLONIALES” across Europe’s alliance web.',
+          },
+          {
+            id: 'b',
+            text: 'An 1871 surrender notice ordering Paris savers to pay Bismarck’s five billion francs',
+            isMatch: false,
+            note: 'Read the handwritten date carefully: “Dimanche deux Août 1914” — Sunday 2 August 1914, calling up land, sea, and colonial forces across France.',
+          },
+          {
+            id: 'c',
+            text: 'A 1909 British Navy League handbill chanting for eight new dreadnought battleships',
+            isMatch: false,
+            note: 'Crossed French tricolours, the “Président de la République”, and “FASCICULE DE MOBILISATION” show France’s national mobilisation decree on 2 August 1914.',
+          },
+        ],
         placard:
-          'Published during the July Crisis, this iconic cartoon lines up Serbia, Austria-Hungary, Russia, Germany, France, and Britain—each tapping the shoulder ahead with “If you hit him, I’ll—”. Within five weeks of Sarajevo, interlocking treaty promises and rigid mobilisation timetables dragged a whole continent into war.',
+          'Preserved in the Bibliothèque nationale de France (btv1b9017865v), France’s General Mobilisation Order was pre-printed by the state press in peacetime with only a blank line left for the date: filled in as “Sunday, 2 August 1914”. Within forty-eight hours, German forces crossed neutral Belgium under the Schlieffen Plan and Britain entered war on 4 August 1914.',
+        revealHeading: 'What Diplomacy Telegrams Miss',
+        revealsWhatChroniclesMiss:
+          'Peace-talk telegrams make August 1914 look sudden—yet pre-printed mobilisation posters with blank date lines prove generals had wired conscription trains, colonial troops, and alliances long before Sarajevo.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A French call-up poster shows military readiness in Paris, not why Germany’s 4 August breach of Belgium’s neutrality pushed Britain’s Parliament into war.',
         whyItMatters:
-          'Sums up how the Alliance System turned a regional Balkan assassination into a global industrial conflict.',
+          'Binds long-term French conscription, overseas empires, alliance pledges, and July 1914 railway timetables onto one unforgettable sheet of paper.',
       },
     ],
   },
