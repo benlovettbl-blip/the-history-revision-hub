@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T13:10:35.110Z",
+  "updatedAt": "2026-12-14T13:43:43.172Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -4365,11 +4365,11 @@
       "uploadedAt": "2026-12-12T11:59:39.476Z"
     },
     "pdfs/great_war_part2/great_war_part2_source_bibliography.pdf": {
-      "sha256": "bb3b036ea27d07b84603e93774d95b2f2e1a19f49afcffca6e47b5b1d47980a8",
-      "md5": "8566043957381ec48b000911bfa2d98b",
-      "bytes": 776833,
-      "mtimeMs": 1797250737623,
-      "uploadedAt": "2026-12-14T12:27:21.130Z"
+      "sha256": "e72f3960ea6c737deb619a04bf2559912d8d5ced74628092bb766803718687ad",
+      "md5": "431877ee011e6bea171ebc44f5922b09",
+      "bytes": 818528,
+      "mtimeMs": 1797254996290,
+      "uploadedAt": "2026-12-14T13:30:00.792Z"
     },
     "pdfs/great_war_part2/great_war_part2_Guided_Quick_Story_Pack.pdf": {
       "sha256": "89ad454c96485c571f689ae72e27a9d54b764ea62ca7c76c51f74325a0897bc1",
@@ -6374,11 +6374,11 @@
       "uploadedAt": "2026-12-13T10:31:51.088Z"
     },
     "pdfs/ks2_ww2_scheme_of_work.pdf": {
-      "sha256": "019805299b905b21395b7d1a4ecf6ac985b0afff4559cfbf274b9e330a80eddb",
-      "md5": "a581d113b08a5207973085155a7ceefe",
-      "bytes": 706071,
-      "mtimeMs": 1796994826952,
-      "uploadedAt": "2026-12-11T13:18:10.567Z"
+      "sha256": "43af58ed77c173bfa384484ae345e39a3bc5d155fc241f7c2522a05f3bf0b161",
+      "md5": "61033cba53fc14eb17b25e8c39f36650",
+      "bytes": 801916,
+      "mtimeMs": 1797255821522,
+      "uploadedAt": "2026-12-14T13:43:43.172Z"
     },
     "pdfs/ks2_ww2_retrieval_companion.pdf": {
       "sha256": "3554344d02a0991c22ffeea6d34f9320f2fae434f148adff04b8333a20181ea6",
@@ -6976,11 +6976,11 @@
       "uploadedAt": "2026-12-09T23:55:26.703Z"
     },
     "pdfs/master_provenance_copyright_register.pdf": {
-      "sha256": "e44e3c911f832e60f896afa1de5b9f5033b7956207d169b51a1ca916712201ad",
-      "md5": "b02ec72ddabf0962152584141c253494",
-      "bytes": 25412554,
-      "mtimeMs": 1797250712584,
-      "uploadedAt": "2026-12-14T12:27:23.826Z"
+      "sha256": "27ac9bc3b60cebc5ab74e3951602c9f26d5025573a75ec9a398f5cf30b057302",
+      "md5": "4d2bfddac699d393e4be75c3f8e41f5a",
+      "bytes": 25447561,
+      "mtimeMs": 1797254994545,
+      "uploadedAt": "2026-12-14T13:30:01.552Z"
     },
     "pdfs/medieval_england/medieval_england_lesson_03_workbook.pdf": {
       "sha256": "6bfc609da78241989619eccfafb8fc0628c315a9b16edf09c867f8db55a5acb7",
@@ -8957,11 +8957,11 @@
       "uploadedAt": "2026-12-11T12:10:04.231Z"
     },
     "pdfs/monarchy_religion_power/monarchy_religion_power_source_bibliography.pdf": {
-      "sha256": "252d8ffdf522c143b45a0dd3d9065e4a5d246682c027534ac063155861739bb8",
-      "md5": "b434bfe0ad67c6f39d8bf4e0714068f3",
-      "bytes": 977896,
-      "mtimeMs": 1797250732118,
-      "uploadedAt": "2026-12-14T12:27:22.570Z"
+      "sha256": "9e93a99890ad5348ce3a15c8217cb1b55e2f253668ceca583298ba03a0981b53",
+      "md5": "a7513656b45d76292e1ebbc11f32a08d",
+      "bytes": 1016521,
+      "mtimeMs": 1797254921236,
+      "uploadedAt": "2026-12-14T13:30:00.778Z"
     },
     "pdfs/ocr_alexander_pupil_workbook_KT2.pdf": {
       "sha256": "cb12150878a74830dfafdfceaaf796ffab4feb46c91c42bbe1f5963c5757f807",
@@ -10539,11 +10539,11 @@
       "uploadedAt": "2026-12-13T19:15:32.566Z"
     },
     "pdfs/second_british_empire_textbook.pdf": {
-      "sha256": "f9e0890840d33581a26bb1f757ae0c7e356c99774baf5c26f969608dc247a476",
-      "md5": "f1ef7f2210cc462dcdaec1831de2a90c",
-      "bytes": 2923337,
-      "mtimeMs": 1797175338406,
-      "uploadedAt": "2026-12-13T15:24:20.965Z"
+      "sha256": "ab622fb59526763261af3522549bd5faff49a5da7ce707edd0caeaa507d57f14",
+      "md5": "0c5c67b863ad2a4a90c2517186aedb73",
+      "bytes": 3290610,
+      "mtimeMs": 1797254853386,
+      "uploadedAt": "2026-12-14T13:27:50.870Z"
     },
     "pdfs/second_british_empire/second_british_empire_lesson_01_workbook.pdf": {
       "sha256": "4cfdde6781004376152efee5a7c4622c93defa55d73e1b2af0626fbe63974643",
@@ -11925,11 +11925,11 @@
       "uploadedAt": "2026-12-14T10:03:36.162Z"
     },
     "pdfs/year_8_sow.pdf": {
-      "sha256": "1f4a2d27860c8240555c3bd28388d27467465d96397a67e0491f872bddbb047f",
-      "md5": "35a5d38da37c5111f3b21fe60aea621c",
-      "bytes": 1323432,
-      "mtimeMs": 1797242444618,
-      "uploadedAt": "2026-12-14T10:03:36.430Z"
+      "sha256": "3f640662f41c4a86293c9933caeca8807680d3721622ad071a2a9f8d92e0a81c",
+      "md5": "60ff008b24f68ebbe3678959e06de4d3",
+      "bytes": 1319660,
+      "mtimeMs": 1797254520709,
+      "uploadedAt": "2026-12-14T13:27:50.911Z"
     },
     "pdfs/year11_usa_overdue_booster.pdf": {
       "sha256": "ce69e5c59be33e680023d738c2e710d9477908fb33f59f626a6ddeed7b5ba5ee",
@@ -12590,18 +12590,18 @@
       "uploadedAt": "2026-12-14T12:36:49.635Z"
     },
     "pdfs/ks2_ww2_pupil_workbook_spine_markscheme.pdf": {
-      "sha256": "e8b472306b513aca4d7c4731c3dac5170dadb9db4d4a4bc3ccaa201752c0b193",
-      "md5": "31309b394115863416bcb1fe4d49d33b",
-      "bytes": 1308046,
-      "mtimeMs": 1797083548587,
-      "uploadedAt": "2026-12-12T13:56:25.728Z"
+      "sha256": "3b4ff62dd59ca5dc664ecf3a59089280425826895fec1f1ead9b58ebbb7be71b",
+      "md5": "4ffc13e22244912cd00838f07611a01c",
+      "bytes": 1327649,
+      "mtimeMs": 1797253776224,
+      "uploadedAt": "2026-12-14T13:09:56.235Z"
     },
     "pdfs/ks2_ww2_pupil_workbook_markscheme.pdf": {
-      "sha256": "cd15e77a1aa7621b4f841bd1cef422f48ab750044dabc610959be8cc66c304bf",
-      "md5": "07dd943609b8a37b422881a029fd874a",
+      "sha256": "f3ad4920f29dc2e5c0b5386b18e0fbebb44e3b39e495c285f297f8ce5d5a6316",
+      "md5": "a361491488ae8b87c3825bb2bf4e68c3",
       "bytes": 1456747,
-      "mtimeMs": 1797083547148,
-      "uploadedAt": "2026-12-12T13:56:25.700Z"
+      "mtimeMs": 1797253774838,
+      "uploadedAt": "2026-12-14T13:09:56.261Z"
     },
     "pdfs/ks2_ancient_egypt_pupil_workbook_spine_markscheme.pdf": {
       "sha256": "b9d68222c8d98247249fe7f6049c2934da2f8c680bce378102cd5dc69040bb43",

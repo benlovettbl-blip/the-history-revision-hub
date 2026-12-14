@@ -548,7 +548,7 @@ const TEXTBOOK_UNIT_REGISTRY = {
     ],
     referencePage: {
       kicker: 'REFERENCE DOSSIER · LEADERS, RESISTERS, CRITICS & TERMINOLOGY',
-      heading: 'Key Figures & Concepts of the Second British Empire (1783–1914)',
+      heading: 'Key Figures & Concepts of the Second British Empire (1783–1965)',
       figures: [
         { name: 'Admiral Horatio Nelson (1758–1805)', role: 'Naval Commander', detail: 'Won the 1805 Battle of Trafalgar, securing a century of Royal Navy mastery backed by Portsmouth’s industrial dockyards.' },
         { name: 'Rani Lakshmibai of Jhansi (1828–1858)', role: '1857 Rebellion Leader', detail: 'Refused Dalhousie’s annexation of Jhansi, trained troops, and died fighting British forces in June 1858.' },

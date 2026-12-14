@@ -4,7 +4,7 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "d27037cc10",
+        "prose_hash": "ef240748f3",
         "question_hash": "77e736cdd2",
         "passage": [
           {
@@ -45,11 +45,11 @@
           }
         ],
         "watch_out": "Mercantilism used strict trade bans to protect British ports—do not mix it up with the free-trade policies Britain pushed later.",
-        "prose_fp": "b128ba33"
+        "prose_fp": "e853fdbc"
       },
       {
         "stage": 2,
-        "prose_hash": "2acf35c60b",
+        "prose_hash": "cb803712af",
         "question_hash": "7f42424eb0",
         "passage": [
           {
@@ -90,11 +90,11 @@
           }
         ],
         "watch_out": "Nelson’s victory at Trafalgar did not end the war with Napoleon on land—it secured British control of the oceans for the next hundred years.",
-        "prose_fp": "634c555b"
+        "prose_fp": "069bdefd"
       },
       {
         "stage": 3,
-        "prose_hash": "9f0d3615a2",
+        "prose_hash": "5e01f7a517",
         "question_hash": "59bcf7b069",
         "passage": [
           {
@@ -135,11 +135,11 @@
           }
         ],
         "watch_out": "Do not confuse Marc Brunel, who built the 1803 Portsmouth block mills, with his son Isambard Kingdom Brunel, who built railways and steamships.",
-        "prose_fp": "6c2d6cf2"
+        "prose_fp": "d2dd9781"
       },
       {
         "stage": 4,
-        "prose_hash": "3065ab4347",
+        "prose_hash": "1968212dfa",
         "question_hash": "3021f35c76",
         "passage": [
           {
@@ -180,11 +180,11 @@
           }
         ],
         "watch_out": "HMS Warrior never actually fired a shot in battle—her sheer speed and armour were enough to scare rivals and make wooden fleets outdated.",
-        "prose_fp": "7fdc3e27"
+        "prose_fp": "b0c4ed6e"
       },
       {
         "stage": 5,
-        "prose_hash": "68c5a58c82",
+        "prose_hash": "4655d022b6",
         "question_hash": "eb25145cd8",
         "passage": [
           {
@@ -225,13 +225,13 @@
           }
         ],
         "watch_out": "The Two-Power Standard did not mean fighting just one rival—it required Britain’s fleet to equal the next two biggest navies combined.",
-        "prose_fp": "247d0f48"
+        "prose_fp": "7aef0de8"
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "88adb20800",
+        "prose_hash": "aa68f87e65",
         "question_hash": "18490e33a4",
         "passage": [
           {
@@ -272,11 +272,11 @@
           }
         ],
         "watch_out": "Before the late 1700s, Britain was not ahead of India in making cloth—Mughal India was the world’s leading textile producer.",
-        "prose_fp": "c0635344"
+        "prose_fp": "2bff25a5"
       },
       {
         "stage": 2,
-        "prose_hash": "91d34ed58c",
+        "prose_hash": "0ca36c4558",
         "question_hash": "3767034969",
         "passage": [
           {
@@ -317,11 +317,11 @@
           }
         ],
         "watch_out": "Britain’s textile rise began behind strict government bans—the Calico Acts blocked Indian cloth long before British mills praised free trade.",
-        "prose_fp": "84cdd6b5"
+        "prose_fp": "72cf9ecb"
       },
       {
         "stage": 3,
-        "prose_hash": "6352b63d3f",
+        "prose_hash": "9e279ed322",
         "question_hash": "abf758932d",
         "passage": [
           {
@@ -362,11 +362,11 @@
           }
         ],
         "watch_out": "The Diwani was granted to the private East India Company in 1765, not the British Crown—direct royal rule did not start until 1858.",
-        "prose_fp": "ab96a275"
+        "prose_fp": "532e3f68"
       },
       {
         "stage": 4,
-        "prose_hash": "536140f4b1",
+        "prose_hash": "17436d0966",
         "question_hash": "a83ede3255",
         "passage": [
           {
@@ -407,11 +407,11 @@
           }
         ],
         "watch_out": "Indian handlooms did not lose out through fair competition alone—one-sided 70 percent British taxes and near-zero Indian duties rigged the market.",
-        "prose_fp": "444a9ac5"
+        "prose_fp": "ef36f3da"
       },
       {
         "stage": 5,
-        "prose_hash": "5599a051be",
+        "prose_hash": "57bd3f30bd",
         "question_hash": "8eb678674f",
         "passage": [
           {
@@ -452,13 +452,13 @@
           }
         ],
         "watch_out": "De-industrialisation did not mean India had never had industry—it meant colonial trade rules destroyed India’s thriving handloom industry.",
-        "prose_fp": "042fbe38"
+        "prose_fp": "3d5f4082"
       }
     ],
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "e54fcd6738",
+        "prose_hash": "c6618128a9",
         "question_hash": "ea53cc4571",
         "passage": [
           {
@@ -499,11 +499,11 @@
           }
         ],
         "watch_out": "The 1857 uprising did not start out of nowhere over rifle grease—Dalhousie’s land seizures had already angered princes and sepoys for years.",
-        "prose_fp": "20a8d351"
+        "prose_fp": "75a2b878"
       },
       {
         "stage": 2,
-        "prose_hash": "67721d27c1",
+        "prose_hash": "5951c79b9a",
         "question_hash": "4f41818d40",
         "passage": [
           {
@@ -544,11 +544,11 @@
           }
         ],
         "watch_out": "The greased cartridges were the immediate trigger of 1857, not the only cause—deep anger over land seizures and taxes was already boiling.",
-        "prose_fp": "c10810f3"
+        "prose_fp": "3c20a8c8"
       },
       {
         "stage": 3,
-        "prose_hash": "7ceab7eba6",
+        "prose_hash": "7e33499821",
         "question_hash": "69020243bb",
         "passage": [
           {
@@ -589,11 +589,11 @@
           }
         ],
         "watch_out": "The 1857 rebellion was more than a soldiers’ mutiny—by crowning Bahadur Shah Zafar in Delhi, rebels united princes, farmers, Hindus, and Muslims.",
-        "prose_fp": "13158512"
+        "prose_fp": "2c5d6081"
       },
       {
         "stage": 4,
-        "prose_hash": "2f1cef7003",
+        "prose_hash": "a98a3669a5",
         "question_hash": "c3489152b5",
         "passage": [
           {
@@ -634,11 +634,11 @@
           }
         ],
         "watch_out": "Rani Lakshmibai was not just a symbolic figurehead—she commanded artillery, led front-line cavalry charges, and died fighting in battle.",
-        "prose_fp": "862c957d"
+        "prose_fp": "240fa5e4"
       },
       {
         "stage": 5,
-        "prose_hash": "f615067c04",
+        "prose_hash": "743a266667",
         "question_hash": "146a31bafe",
         "passage": [
           {
@@ -679,13 +679,13 @@
           }
         ],
         "watch_out": "The 1858 Act did not give India independence—it replaced private East India Company rule with direct control by the British Crown.",
-        "prose_fp": "0f5fe0cb"
+        "prose_fp": "39476159"
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "e06c4a006d",
+        "prose_hash": "aec98623e4",
         "question_hash": "a5c7cc9064",
         "passage": [
           {
@@ -726,11 +726,11 @@
           }
         ],
         "watch_out": "The Berlin Conference was held to stop European empires fighting each other over colonies—not out of any concern for African people.",
-        "prose_fp": "72c55b43"
+        "prose_fp": "b0e6e460"
       },
       {
         "stage": 2,
-        "prose_hash": "c468cbc3da",
+        "prose_hash": "0d1ba48cee",
         "question_hash": "e012b8480c",
         "passage": [
           {
@@ -771,11 +771,11 @@
           }
         ],
         "watch_out": "Effective Occupation did not slow down conquest—it forced rival European armies to race inland quickly before another empire got there first.",
-        "prose_fp": "c6617a93"
+        "prose_fp": "8069a6d3"
       },
       {
         "stage": 3,
-        "prose_hash": "e71c6475aa",
+        "prose_hash": "1d6d652536",
         "question_hash": "47b0c34453",
         "passage": [
           {
@@ -816,11 +816,11 @@
           }
         ],
         "watch_out": "European conquest was not won by greater bravery—quinine medicine and the Maxim machine gun created a massive technology gap.",
-        "prose_fp": "38561b4b"
+        "prose_fp": "2cd20478"
       },
       {
         "stage": 4,
-        "prose_hash": "66c94b62b2",
+        "prose_hash": "540c1300ae",
         "question_hash": "e877408847",
         "passage": [
           {
@@ -861,11 +861,11 @@
           }
         ],
         "watch_out": "Kipling’s poem was not neutral reporting—it was imperial propaganda designed to make violent conquest sound like noble charity.",
-        "prose_fp": "1b067962"
+        "prose_fp": "abf5ec67"
       },
       {
         "stage": 5,
-        "prose_hash": "410d73cffc",
+        "prose_hash": "a96c9dde23",
         "question_hash": "f670880cdd",
         "passage": [
           {
@@ -906,13 +906,13 @@
           }
         ],
         "watch_out": "The Congo Free State was not run by the Belgian parliament at first—King Leopold II owned and exploited it as his personal private estate.",
-        "prose_fp": "230c0cd1"
+        "prose_fp": "619a9d70"
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "f682e57931",
+        "prose_hash": "36245dfef6",
         "question_hash": "99ae0960a8",
         "passage": [
           {
@@ -953,11 +953,11 @@
           }
         ],
         "watch_out": "The Great Exhibition did not just display peaceful British inventions—its prized Koh-i-Noor diamond was taken by force after conquering Punjab.",
-        "prose_fp": "f27c812e"
+        "prose_fp": "f59c8974"
       },
       {
         "stage": 2,
-        "prose_hash": "a9d480df7e",
+        "prose_hash": "a5ab9f2b1c",
         "question_hash": "d461bcacde",
         "passage": [
           {
@@ -998,11 +998,11 @@
           }
         ],
         "watch_out": "Colonial railways were not built as free gifts—Indian taxpayers funded them mainly to export raw crops and move British troops.",
-        "prose_fp": "f10ecc0a"
+        "prose_fp": "74cf0592"
       },
       {
         "stage": 3,
-        "prose_hash": "c1a00d06e8",
+        "prose_hash": "523f8dee92",
         "question_hash": "e22cd69930",
         "passage": [
           {
@@ -1043,11 +1043,11 @@
           }
         ],
         "watch_out": "India did not run out of food during the 1876–1878 famine—British policy kept exporting Indian wheat to Europe while millions starved.",
-        "prose_fp": "65d76f48"
+        "prose_fp": "e375b177"
       },
       {
         "stage": 4,
-        "prose_hash": "a54449968e",
+        "prose_hash": "9f2245a082",
         "question_hash": "d7521b1bf8",
         "passage": [
           {
@@ -1088,11 +1088,11 @@
           }
         ],
         "watch_out": "Naoroji did not just guess that British rule was unfair—he used Britain’s own official tax and trade reports to prove the yearly drain.",
-        "prose_fp": "11c96954"
+        "prose_fp": "cba286dc"
       },
       {
         "stage": 5,
-        "prose_hash": "752614ffc0",
+        "prose_hash": "7b01e236b8",
         "question_hash": "194cd0a029",
         "passage": [
           {
@@ -1133,7 +1133,7 @@
           }
         ],
         "watch_out": "The 1911 Delhi Durbar looked like total British triumph, yet Swadeshi boycotts and calls for Swaraj showed opposition was rapidly growing.",
-        "prose_fp": "a52d506f"
+        "prose_fp": "6623ad24"
       }
     ],
     "lesson_6": [
