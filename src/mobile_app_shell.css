@@ -1089,22 +1089,35 @@
   min-width: 0;
 }
 
-.hh-pinned-badge {
-  background: #1e3a8a;
-  color: #ffffff;
-  font-size: 0.63rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  padding: 2px 7px;
-  border-radius: 5px;
-}
-
 .hh-pinned-title {
   margin: 0;
-  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.92rem;
   font-weight: 800;
   color: var(--text-main, #0f172a);
+}
+
+.hh-pinned-title-icon {
+  color: #1e3a8a;
+  font-size: 0.78rem;
+}
+
+.hh-pinned-count-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  font-size: 0.71rem;
+  font-weight: 800;
+  line-height: 1;
 }
 
 .hh-pinned-controls {
@@ -1722,7 +1735,7 @@ body.ks2-mode-active #footer-schools-link-wrap {
 .hh-dash-rail {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   position: sticky;
   top: 14px;
   min-width: 0;
@@ -1755,7 +1768,8 @@ body.ks2-mode-active #footer-schools-link-wrap {
 /* Right-Rail Slot Ordering: Cold vs Returning vs KS2 Calm */
 .hh-dash-cold .hh-rail-slot-gallery { order: 1; }
 .hh-dash-cold #hh-rail-quick-warmups { order: 2; }
-.hh-dash-cold #hh-rail-term-challenge { order: 3; }
+.hh-dash-cold #hh-rail-progress { order: 3; }
+.hh-dash-cold #hh-rail-term-challenge { order: 4; }
 
 .hh-dash-returning #hh-rail-progress { order: 1; }
 .hh-dash-returning #hh-rail-quick-warmups { order: 2; }
@@ -1763,8 +1777,9 @@ body.ks2-mode-active #footer-schools-link-wrap {
 .hh-dash-returning .hh-rail-slot-gallery { order: 4; }
 .hh-dash-returning .hh-install-card-s2 { order: 5; }
 
-.hh-dash-ks2-calm .hh-rail-slot-gallery { order: -1 !important; }
+.hh-dash-ks2-calm .hh-rail-slot-gallery { display: none !important; }
 .hh-dash-ks2-calm #hh-rail-term-challenge { display: none !important; }
+.hh-dash-ks2-calm #hh-rail-drill-revise,
 .hh-dash-ks2-calm #hh-rail-drill-exam { display: none !important; }
 .hh-dash-ks2-calm .hh-rail-drill-fc-ks2only { display: flex !important; }
 .hh-dash-ks2-calm .hh-blitz-lbl-std,
@@ -1867,6 +1882,50 @@ body.ks2-mode-active #footer-schools-link-wrap {
 .hh-util-btn.primary:hover {
   background: #dbeafe;
   border-color: #93c5fd;
+}
+
+.hh-cold-welcome-strip {
+  background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+  padding: 9px 13px;
+  margin-bottom: 10px;
+}
+
+.hh-cw-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  color: #1e293b;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.hh-cw-icon {
+  color: #2563eb;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.hh-util-cta-primary {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.24);
+}
+
+.hh-util-cta-primary:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #ffffff;
+}
+
+@media (min-width: 1160px) {
+  .hh-mob-only-util {
+    display: none !important;
+  }
 }
 
 /* Inline Unpinned Passport Strip */
@@ -2112,7 +2171,7 @@ body.ks2-mode-active #footer-schools-link-wrap {
   background: var(--bg-card, #ffffff);
   border: 1px solid var(--border-glass, #e2e8f0);
   border-radius: 12px;
-  padding: 13px 14px;
+  padding: 11px 13px;
   box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
 }
 
@@ -2121,18 +2180,57 @@ body.ks2-mode-active #footer-schools-link-wrap {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin-bottom: 9px;
+  margin-bottom: 7px;
+  min-width: 0;
 }
 
 .hh-rail-eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  flex-shrink: 0;
   font-size: 0.7rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: #475569;
+}
+
+.hh-rail-target-pill {
+  font-size: 0.67rem;
+  font-weight: 700;
+  color: #4338ca;
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  padding: 1px 7px;
+  border-radius: 999px;
+  max-width: 126px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.hh-rail-target-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.67rem;
+  font-weight: 800;
+  color: #1d4ed8;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 2px 8px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.hh-rail-target-btn:hover {
+  background: #dbeafe;
+  border-color: #93c5fd;
 }
 
 .hh-rail-badge {
@@ -2143,11 +2241,12 @@ body.ks2-mode-active #footer-schools-link-wrap {
   border: 1px solid #bfdbfe;
   padding: 1px 7px;
   border-radius: 999px;
+  white-space: nowrap;
 }
 
 .hh-rail-progress-metric strong {
   display: block;
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   font-weight: 800;
   color: var(--text-main, #0f172a);
   margin-bottom: 2px;
@@ -2155,23 +2254,23 @@ body.ks2-mode-active #footer-schools-link-wrap {
 
 .hh-rail-progress-metric span {
   display: block;
-  font-size: 0.74rem;
-  line-height: 1.38;
+  font-size: 0.73rem;
+  line-height: 1.36;
   color: var(--text-muted, #64748b);
 }
 
 .hh-rail-mini-actions {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: stretch;
   gap: 6px;
-  margin-top: 10px;
-  padding-top: 9px;
+  margin-top: 9px;
+  padding-top: 8px;
   border-top: 1px solid var(--border-glass, #e2e8f0);
 }
 
 .hh-rail-link-btn {
-  flex: 1 1 auto;
+  flex: 1 1 0;
   min-width: 0;
   max-width: 100%;
   box-sizing: border-box;
@@ -2180,7 +2279,7 @@ body.ks2-mode-active #footer-schools-link-wrap {
   border: 1px solid #e2e8f0;
   border-radius: 7px;
   padding: 6px 8px;
-  font-size: 0.71rem;
+  font-size: 0.72rem;
   font-weight: 700;
   cursor: pointer;
   display: inline-flex;
@@ -2190,6 +2289,7 @@ body.ks2-mode-active #footer-schools-link-wrap {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  transition: background 0.14s ease, border-color 0.14s ease;
 }
 
 .hh-rail-link-btn:hover {
@@ -2197,14 +2297,33 @@ body.ks2-mode-active #footer-schools-link-wrap {
   border-color: #cbd5e1;
 }
 
-.hh-rail-mini-actions > .hh-rail-link-btn.hh-util-streak-std {
-  flex: 1 1 100%;
+.hh-rail-link-btn.hh-rail-link-primary {
+  background: #fffbeb;
+  color: #92400e;
+  border-color: #fcd34d;
+}
+
+.hh-rail-link-btn.hh-rail-link-primary:hover {
+  background: #fef3c7;
+  border-color: #f59e0b;
+}
+
+.hh-rail-link-btn.hh-util-streak-ks2 {
+  display: none;
+}
+
+.hh-dash-ks2-calm .hh-rail-link-btn.hh-util-streak-ks2 {
+  display: inline-flex !important;
+}
+
+.hh-dash-ks2-calm .hh-rail-link-btn.hh-util-streak-std {
+  display: none !important;
 }
 
 .hh-rail-drill-list {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
 }
 
 .hh-rail-drill-btn {
@@ -2212,12 +2331,12 @@ body.ks2-mode-active #footer-schools-link-wrap {
   display: flex;
   align-items: center;
   gap: 9px;
-  padding: 8px 11px;
+  padding: 7px 10px;
   border-radius: 8px;
   border: 1px solid var(--border-glass, #e2e8f0);
   background: #f8fafc;
   color: var(--text-main, #0f172a);
-  font-size: 0.78rem;
+  font-size: 0.77rem;
   font-weight: 700;
   cursor: pointer;
   text-align: left;
@@ -2372,30 +2491,57 @@ body.ks2-mode-active #footer-schools-link-wrap {
   .hh-dash-rail .hrh-home-gallery-strip {
     flex-direction: column !important;
     align-items: stretch !important;
-    padding: 12px !important;
-    gap: 10px !important;
+    padding: 10px 12px !important;
+    gap: 8px !important;
     margin-bottom: 0 !important;
   }
-  .hh-dash-rail .hrh-home-gallery-strip > div:first-child {
+  .hh-dash-rail .hrh-home-gallery-strip .hrh-spot-main {
     flex-direction: column !important;
     align-items: stretch !important;
-    gap: 9px !important;
+    gap: 8px !important;
     flex: initial !important;
   }
   .hh-dash-rail .hrh-home-gallery-strip button[data-spot-open] {
     width: 100% !important;
-    height: 126px !important;
+    height: 104px !important;
   }
-  .hh-dash-rail .hrh-home-gallery-strip > div:first-child > div > div:nth-child(2),
-  .hh-dash-rail .hrh-home-gallery-strip > div:first-child > div > div:nth-child(3) {
+  .hh-dash-rail .hrh-home-gallery-strip .hrh-spot-meta-row {
+    width: 100%;
+    justify-content: space-between;
+    gap: 4px !important;
+  }
+  .hh-dash-rail .hrh-home-gallery-strip .hrh-spot-nav button {
+    width: 22px !important;
+    height: 22px !important;
+    font-size: 0.82rem !important;
+  }
+  .hh-dash-rail .hrh-home-gallery-strip .hrh-spot-title,
+  .hh-dash-rail .hrh-home-gallery-strip .hrh-spot-hook {
     white-space: normal !important;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
   }
-  .hh-dash-rail .hrh-home-gallery-strip > div:last-child {
-    width: 100%;
-    justify-content: space-between;
+  .hh-dash-rail .hrh-home-gallery-strip .hrh-spot-title {
+    font-size: 0.94rem !important;
+    line-height: 1.22 !important;
+  }
+  .hh-dash-rail .hrh-home-gallery-strip .hrh-spot-hook {
+    font-size: 0.74rem !important;
+    line-height: 1.32 !important;
+  }
+  .hh-dash-rail .hrh-home-gallery-strip .hrh-spot-actions {
+    width: 100% !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
+  }
+  .hh-dash-rail .hrh-home-gallery-strip .hrh-spot-actions button {
+    flex: 1 1 0;
+    justify-content: center;
+    padding: 6px 8px !important;
+    font-size: 0.73rem !important;
+    white-space: nowrap;
   }
 }
 
@@ -2501,6 +2647,16 @@ body.dark-mode .hh-card-pin-btn.is-pinned {
     padding: 0 0 6px 0;
     flex-wrap: wrap;
     row-gap: 6px;
+  }
+  .hh-dash-utility-strip.hh-cold-welcome-strip {
+    padding: 8px 10px;
+    row-gap: 7px;
+    margin-bottom: 8px;
+  }
+  .hh-cold-welcome-strip .hh-cw-copy {
+    flex: 1 1 100%;
+    font-size: 0.75rem;
+    line-height: 1.3;
   }
   .hh-util-left,
   .hh-util-right {
@@ -2731,6 +2887,48 @@ body.dark-mode .hh-card-pin-btn.is-pinned {
   background: #1e293b !important;
   border-color: rgba(148, 163, 184, 0.24) !important;
   color: #f1f5f9 !important;
+}
+
+[data-theme='space'] .hh-rail-link-btn.hh-rail-link-primary {
+  background: rgba(245, 158, 11, 0.16) !important;
+  border-color: rgba(251, 191, 36, 0.45) !important;
+  color: #fde68a !important;
+}
+
+[data-theme='space'] .hh-rail-target-pill,
+[data-theme='space'] .hh-pinned-count-pill {
+  background: #1e293b;
+  border-color: rgba(96, 165, 250, 0.35);
+  color: #93c5fd;
+}
+
+[data-theme='space'] .hh-cold-welcome-strip {
+  background: linear-gradient(135deg, rgba(30, 58, 138, 0.35) 0%, #111827 100%) !important;
+  border-color: rgba(96, 165, 250, 0.35) !important;
+}
+
+[data-theme='space'] .hh-cw-copy {
+  color: #e2e8f0 !important;
+}
+
+[data-theme='space'] .hh-cw-icon {
+  color: #60a5fa !important;
+}
+
+[data-theme='space'] .hh-util-cta-primary {
+  background: #2563eb !important;
+  border-color: #3b82f6 !important;
+  color: #ffffff !important;
+}
+
+[data-theme='space'] .hh-rail-target-btn {
+  background: rgba(37, 99, 235, 0.22);
+  border-color: rgba(96, 165, 250, 0.4);
+  color: #93c5fd;
+}
+
+[data-theme='space'] .hh-pinned-title-icon {
+  color: #60a5fa;
 }
 
 [data-theme='space'] .hh-rail-eyebrow,

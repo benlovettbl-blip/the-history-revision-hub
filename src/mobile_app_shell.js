@@ -326,11 +326,9 @@ export function toggleUnitPinInline(unitId) {
     if (utilCntEl) {
       utilCntEl.innerHTML =
         next.length > 0
-          ? `<span class="lbl-desk">Pin Courses (${next.length})</span><span class="lbl-mob">Pin (${next.length})</span>`
-          : `<span class="lbl-desk">Pin Courses</span><span class="lbl-mob">Pin</span>`;
+          ? `<span class="lbl-desk">Choose My Courses (${next.length})</span><span class="lbl-mob">Choose (${next.length})</span>`
+          : `<span class="lbl-desk">Choose My Courses</span><span class="lbl-mob">Choose Courses</span>`;
     }
-    const railCntEl = document.getElementById('hh-rail-pin-count');
-    if (railCntEl) railCntEl.textContent = `${next.length} pinned`;
   }
 
   syncMobileBottomNavActiveState();
@@ -857,6 +855,8 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     !isStandaloneDisplayMode();
 
   // Band 1: Slim Utility Strip (replaces bulky dark gami strip + Personalise Your Hub box)
+  const museumUtilTarget = isLockedKs2 || isKs2OnlyPinned ? 'ks2_ww2' : 'ALL';
+  const museumUtilLabel = museumUnlocked > 0 ? `Museum (${museumUnlocked})` : 'Museum';
   const utilityStripHtml = isReturning
     ? `
       <div class="hh-dash-utility-strip is-returning no-print">
@@ -865,18 +865,17 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
             <span class="hh-util-streak-std"><i class="fa-solid fa-fire"></i> ${gStats.streak > 0 ? `${gStats.streak}d Streak` : 'Start Streak'}</span>
             <span class="hh-util-streak-ks2"><i class="fa-solid fa-star"></i> ${exploredCount} ${exploredCount === 1 ? 'Topic' : 'Topics'} Explored</span>
           </span>
-          <span class="hh-util-pill meta">
-            <i class="fa-solid ${pinnedIds.length > 0 ? 'fa-thumbtack' : 'fa-compass'}"></i>
-            <span class="lbl-desk">${pinnedIds.length > 0 ? `${pinnedIds.length} Pinned` : `${totalCourses} Courses &middot; KS2&ndash;GCSE`}</span>
-            <span class="lbl-mob">${pinnedIds.length > 0 ? `${pinnedIds.length} Pinned` : `${totalCourses} Courses`}</span>
-          </span>
+          <button type="button" class="hh-util-btn" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${museumUtilTarget}' })" title="Open My Museum artefact cabinet">
+            <i class="fa-solid fa-landmark" style="color:#d97706;"></i>
+            <span>${museumUtilLabel}</span>
+          </button>
         </div>
         <div class="hh-util-right">
           ${
             pinnedIds.length === 0
-              ? `<button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin the courses you're studying for 1-tap access">
-                  <i class="fa-solid fa-thumbtack"></i>
-                  <span id="hh-util-pin-count"><span class="lbl-desk">Pin Courses</span><span class="lbl-mob">Pin</span></span>
+              ? `<button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Choose the courses you're studying for 1-tap access">
+                  <i class="fa-solid fa-sliders"></i>
+                  <span id="hh-util-pin-count"><span class="lbl-desk">Choose My Courses</span><span class="lbl-mob">Choose Courses</span></span>
                 </button>`
               : ''
           }
@@ -888,18 +887,20 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
       </div>
     `
     : `
-      <div class="hh-dash-utility-strip is-cold no-print">
-        <div class="hh-util-left">
-          <span class="hh-util-pill meta">
-            <i class="fa-solid fa-compass"></i>
-            <span class="lbl-desk">${isLockedKs2 ? `KS2 Junior Hub &middot; ${totalCourses} Topics` : `${totalCourses} History Courses &middot; KS2&ndash;GCSE`}</span>
-            <span class="lbl-mob">${isLockedKs2 ? `${totalCourses} KS2 Topics` : `${totalCourses} Courses`}</span>
-          </span>
+      <div class="hh-dash-utility-strip is-cold hh-cold-welcome-strip no-print">
+        <div class="hh-util-left hh-cw-copy">
+          <i class="fa-solid fa-compass hh-cw-icon" aria-hidden="true"></i>
+          <span class="lbl-desk"><strong>New here?</strong> Choose your courses to hide the rest and personalise your study tools.</span>
+          <span class="lbl-mob"><strong>New here?</strong> Choose your courses to hide the rest.</span>
         </div>
         <div class="hh-util-right">
-          <button type="button" class="hh-util-btn" id="hh-util-pin-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin the courses you're studying for 1-tap access">
-            <i class="fa-solid fa-thumbtack"></i>
-            <span id="hh-util-pin-count"><span class="lbl-desk">${pinnedIds.length > 0 ? `Pin Courses (${pinnedIds.length})` : 'Pin Courses'}</span><span class="lbl-mob">${pinnedIds.length > 0 ? `Pin (${pinnedIds.length})` : 'Pin'}</span></span>
+          <button type="button" class="hh-util-btn hh-mob-only-util" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${museumUtilTarget}' })" title="Open My Museum artefact cabinet">
+            <i class="fa-solid fa-landmark" style="color:#d97706;"></i>
+            <span>${museumUtilLabel}</span>
+          </button>
+          <button type="button" class="hh-util-btn hh-util-cta-primary" id="hh-util-pin-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Choose the courses you study for 1-tap access">
+            <i class="fa-solid fa-sliders"></i>
+            <span id="hh-util-pin-count"><span class="lbl-desk">Choose My Courses</span><span class="lbl-mob">Choose Courses</span></span>
           </button>
         </div>
       </div>
@@ -924,7 +925,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
                   <i class="fa-solid fa-bolt" style="color: #2563eb;"></i>
                   <span>10m Revise</span>
                 </button>`
-              : `<button type="button" class="hh-lp-btn hh-lp-btn-subtle" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'blitz' })" title="Quick warm-up questions">
+              : `<button type="button" class="hh-lp-btn hh-lp-btn-subtle" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'blitz' })" title="Quick practice questions">
                   <i class="fa-solid fa-bolt" style="color: #d97706;"></i>
                   <span class="hh-blitz-lbl-std">60s Blitz</span>
                   <span class="hh-blitz-lbl-ks2">Quick Recap</span>
@@ -1055,10 +1056,11 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
       <section class="hh-pinned-shelf no-print" aria-label="My Pinned Courses">
         <div class="hh-pinned-header">
           <div class="hh-pinned-heading-group">
-            <span class="hh-pinned-badge"><i class="fa-solid fa-thumbtack"></i> My Courses</span>
             <h3 class="hh-pinned-title">
-              <span class="hh-pinned-lbl-std">My Courses (${pinnedIds.length})</span>
-              <span class="hh-pinned-lbl-ks2">My History Topics (${pinnedIds.length})</span>
+              <i class="fa-solid fa-thumbtack hh-pinned-title-icon" aria-hidden="true"></i>
+              <span class="hh-pinned-lbl-std">My Courses</span>
+              <span class="hh-pinned-lbl-ks2">My History Topics</span>
+              <span class="hh-pinned-count-pill">${pinnedIds.length}</span>
             </h3>
           </div>
           <div class="hh-pinned-controls">
@@ -1079,7 +1081,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     `;
   }
 
-  // Right Rail Card 1 (Returning or Museum Collectors): My Museum & Calm Study Progress
+  // Right Rail Card 1: My Museum & Calm Study Progress (shown to both returning and first-time visitors)
   const galleryStampCount = getGalleryCuratorStamps().length;
   const museumMetricLine =
     museumUnlocked > 0 && galleryStampCount > 0
@@ -1089,16 +1091,17 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         : galleryStampCount > 0
           ? `${galleryStampCount} Gallery ${galleryStampCount === 1 ? 'stamp' : 'stamps'} earned`
           : 'Start your Museum';
-  const progressRailCardHtml =
-    isReturning || museumUnlocked > 0 || galleryStampCount > 0
-      ? `
+  const progressRailCardHtml = `
       <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress">
         <div class="hh-rail-card-head">
           <span class="hh-rail-eyebrow">
             <span class="hh-util-streak-std"><i class="fa-solid fa-landmark" style="color:#d97706;"></i> My Museum</span>
             <span class="hh-util-streak-ks2"><i class="fa-solid fa-star" style="color:#d97706;"></i> Your Progress</span>
           </span>
-          <span class="hh-rail-badge" id="hh-rail-pin-count">${pinnedIds.length} pinned</span>
+          <span class="hh-rail-badge" id="hh-rail-museum-count">
+            <span class="hh-util-streak-std">${museumUnlocked}/${museumTotal}</span>
+            <span class="hh-util-streak-ks2">${exploredCount} explored</span>
+          </span>
         </div>
         <div class="hh-rail-progress-metric">
           <div class="hh-util-streak-std">
@@ -1111,35 +1114,47 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           </div>
         </div>
         <div class="hh-rail-mini-actions">
-          <button type="button" class="hh-rail-link-btn hh-util-streak-std" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">
+          <button type="button" class="hh-rail-link-btn hh-rail-link-primary hh-util-streak-std" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">
             <i class="fa-solid fa-landmark"></i> Open Museum
           </button>
-          <button type="button" class="hh-rail-link-btn hh-util-streak-ks2" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ks2_ww2' })">
-            <i class="fa-solid fa-landmark"></i> My Museum (${museumUnlocked}/${museumTotal})
+          <button type="button" class="hh-rail-link-btn hh-rail-link-primary hh-util-streak-ks2" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ks2_ww2' })">
+            <i class="fa-solid fa-landmark"></i> My Museum
           </button>
-          <button type="button" class="hh-rail-link-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()">
-            <i class="fa-solid fa-thumbtack"></i> Manage Courses
-          </button>
-          <button type="button" class="hh-rail-link-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()">
-            <i class="fa-solid fa-cloud-arrow-up"></i> Backup Code
-          </button>
+          ${
+            isReturning
+              ? `<button type="button" class="hh-rail-link-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
+                  <i class="fa-solid fa-cloud-arrow-up"></i> Backup
+                </button>`
+              : `<button type="button" class="hh-rail-link-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Choose the courses you're studying">
+                  <i class="fa-solid fa-sliders"></i> Choose Courses
+                </button>`
+          }
         </div>
       </div>
-    `
-      : '';
+    `;
 
-  // Right Rail / Screenful 2 Card: Quick Warm-Ups (zero mobile duplication above fold; swaps 1 Exam Q -> Flashcards cleanly in KS2)
+  // Right Rail / Screenful 2 Card: Quick Practice (zero mobile duplication above fold; swaps 1 Exam Q -> Flashcards cleanly in KS2)
   const hasMistakes = weakSummary.dueCount > 0;
+  const fullWarmupTargetTitle =
+    COURSE_MAP.get(bestQuizUnit)?.title || unitLookup.get(bestQuizUnit)?.title || '';
+  const warmupsTargetTitle = fullWarmupTargetTitle.replace(/\s*\([^)]*\)\s*$/, '').trim();
+  const quickPracticeHeaderBadge =
+    isReturning && warmupsTargetTitle
+      ? `<span class="hh-rail-target-pill" title="${escapeHtml(fullWarmupTargetTitle)}">${escapeHtml(warmupsTargetTitle)}</span>`
+      : !isReturning
+        ? `<button type="button" class="hh-rail-target-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Choose your courses to tailor Quick Practice">Choose course <i class="fa-solid fa-chevron-right" style="font-size:0.56rem;"></i></button>`
+        : '';
   const quickWarmupsRailCardHtml = `
     <div class="hh-rail-card hh-rail-warmups" id="hh-rail-quick-warmups">
       <div class="hh-rail-card-head">
         <span class="hh-rail-eyebrow">
           <i class="fa-solid fa-bolt" style="color:#d97706;"></i>
-          <span class="hh-blitz-lbl-std">Quick Warm-Ups</span>
-          <span class="hh-blitz-lbl-ks2">Fun Quick Practice</span>
+          <span class="hh-blitz-lbl-std">Quick Practice</span>
+          <span class="hh-blitz-lbl-ks2">Fun Practice</span>
         </span>
+        ${quickPracticeHeaderBadge}
       </div>
-      <div class="hh-rail-drill-list" role="group" aria-label="Quick Warm-Up Drills">
+      <div class="hh-rail-drill-list" role="group" aria-label="Quick Practice Tools">
         ${
           showExamQuickChip
             ? `<button type="button" class="hh-rail-drill-btn" id="hh-rail-drill-revise" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${escapeHtml(bestGcseUnit)}')">
@@ -1327,7 +1342,7 @@ export function openPinUnitsModal(options = {}) {
             ${onCompleteAction === 'arcade' ? 'Pick a Course to Launch Arcade' : 'Choose Your History Courses'}
           </h3>
           <p style="margin:3px 0 0 0;font-size:0.78rem;color:#64748b;">
-            Pin the units you&rsquo;re studying (e.g. 3 for KS3 or your 4 GCSE papers), or generate a Teacher QR setup link.
+            Tick the topics you&rsquo;re studying to hide the rest and personalise your hub, or create a Teacher QR setup link.
           </p>
         </div>
         <button type="button" id="hh-pin-modal-close" aria-label="Close modal" style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:50%;width:36px;height:36px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;color:#334155;font-size:0.95rem;flex-shrink:0;">

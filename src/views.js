@@ -478,8 +478,8 @@ export function renderDashboard() {
           data-action="toggle-unit-pin"
           data-pin-unit="${unit.id}"
           aria-pressed="${isPinned ? 'true' : 'false'}"
-          aria-label="${isPinned ? `Unpin ${displayTitle}` : `Pin ${displayTitle} to My Courses`}"
-          title="${isPinned ? 'Pinned to My Courses (click to remove)' : 'Pin to My Courses'}"
+          aria-label="${isPinned ? `Remove ${displayTitle} from My Courses` : `Add ${displayTitle} to My Courses`}"
+          title="${isPinned ? 'In My Courses (click to remove)' : 'Add to My Courses'}"
           onclick="event.stopPropagation(); event.preventDefault(); window.hhToggleUnitPin && window.hhToggleUnitPin('${unit.id}');"
         >
           <i class="fa-solid fa-thumbtack"></i>
@@ -710,7 +710,7 @@ export function renderDashboard() {
         </div>
         <aside class="hh-dash-rail no-print" aria-label="Study Tools &amp; Daily Spotlight">
           ${!isLockedKs2Dash ? parts.progressRailCardHtml : ''}
-          <div id="homepage-gallery-spotlight-root" class="hh-rail-slot-gallery"></div>
+          ${!isLockedKs2Dash ? '<div id="homepage-gallery-spotlight-root" class="hh-rail-slot-gallery"></div>' : ''}
           ${!isLockedKs2Dash ? parts.quickWarmupsRailCardHtml : ''}
           ${!isLockedKs2Dash ? parts.installScreenful2CardHtml : ''}
         </aside>
@@ -772,19 +772,46 @@ export function renderDashboard() {
   let galleryHydrated = false;
   let pendingGalleryKs2Flag = initialKs2Calm;
 
+  const syncGallerySidebarVisibility = (ks2OnlyFlag) => {
+    const navGallery = document.getElementById('nav-masterpiece');
+    if (!navGallery) return;
+    if (ks2OnlyFlag) {
+      navGallery.dataset.hhHiddenByKs2 = '1';
+      navGallery.style.display = 'none';
+    } else {
+      delete navGallery.dataset.hhHiddenByKs2;
+      if (navGallery.dataset.hhHiddenBySchool !== '1') {
+        navGallery.style.display = '';
+      }
+    }
+  };
+
+  syncGallerySidebarVisibility(initialKs2Calm);
+
   const hydrateGallerySpotlight = (ks2OnlyFlag) => {
+    const isKs2Mode = Boolean(ks2OnlyFlag);
+    pendingGalleryKs2Flag = isKs2Mode;
+    syncGallerySidebarVisibility(isKs2Mode);
+
     const gallerySpotRoot = document.getElementById('homepage-gallery-spotlight-root');
     if (!gallerySpotRoot) return;
-    pendingGalleryKs2Flag = Boolean(ks2OnlyFlag);
-    if (lastGalleryKs2State === Boolean(ks2OnlyFlag) && gallerySpotRoot.childElementCount > 0) {
+
+    if (isKs2Mode) {
+      lastGalleryKs2State = true;
+      galleryHydrated = true;
+      gallerySpotRoot.innerHTML = '';
       return;
     }
-    lastGalleryKs2State = Boolean(ks2OnlyFlag);
+
+    if (lastGalleryKs2State === false && gallerySpotRoot.childElementCount > 0) {
+      return;
+    }
+    lastGalleryKs2State = false;
     galleryHydrated = true;
     import('./masterpiece_studio.js').then(
       ({ getHomepageGallerySpotlightHtml, attachHomepageGallerySpotlightEvents }) => {
-        if (!document.body.contains(gallerySpotRoot)) return;
-        gallerySpotRoot.innerHTML = getHomepageGallerySpotlightHtml({ ks2Only: Boolean(ks2OnlyFlag) });
+        if (!document.body.contains(gallerySpotRoot) || pendingGalleryKs2Flag) return;
+        gallerySpotRoot.innerHTML = getHomepageGallerySpotlightHtml({ ks2Only: false });
         attachHomepageGallerySpotlightEvents(gallerySpotRoot);
       },
     );
@@ -813,7 +840,8 @@ export function renderDashboard() {
     isKs2OnlyPinned: parts.isKs2OnlyPinned,
     onKs2ModeChange: (ks2OnlyFlag) => {
       pendingGalleryKs2Flag = Boolean(ks2OnlyFlag);
-      if (galleryHydrated) {
+      syncGallerySidebarVisibility(pendingGalleryKs2Flag);
+      if (galleryHydrated || pendingGalleryKs2Flag) {
         hydrateGallerySpotlight(pendingGalleryKs2Flag);
       }
     },

@@ -4057,30 +4057,32 @@ export function getHomepageGallerySpotlightHtml({ ks2Only = false } = {}) {
 
   return `
     <div class="hrh-home-gallery-strip no-print" data-ks2-only="${ks2Only ? '1' : '0'}" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;background:radial-gradient(ellipse 60% 120% at 12% 0%,rgba(251,191,36,0.08) 0%,rgba(9,13,22,0) 60%),linear-gradient(135deg,#070b14 0%,#111827 100%);border:1px solid rgba(251,191,36,0.28);border-radius:14px;padding:12px 16px;margin-bottom:18px;box-shadow:0 10px 28px rgba(2,6,23,0.22);color:#f8fafc;">
-      <div style="display:flex;align-items:center;gap:14px;flex:1 1 360px;min-width:0;">
-        <button type="button" data-spot-open="${item.id}" title="Open in The Gallery Cinema Stage" style="width:118px;height:76px;flex-shrink:0;padding:5px;border:1px solid rgba(251,191,36,0.26);border-radius:8px;overflow:clip;background:radial-gradient(circle at 50% 20%,#1c263b 0%,#070a12 100%);cursor:pointer;position:relative;display:flex;align-items:center;justify-content:center;">
+      <div class="hrh-spot-main" style="display:flex;align-items:center;gap:14px;flex:1 1 360px;min-width:0;">
+        <button type="button" class="hrh-spot-thumb" data-spot-open="${item.id}" title="Open in The Gallery Cinema Stage" style="width:118px;height:76px;flex-shrink:0;padding:5px;border:1px solid rgba(251,191,36,0.26);border-radius:8px;overflow:clip;background:radial-gradient(circle at 50% 20%,#1c263b 0%,#070a12 100%);cursor:pointer;position:relative;display:flex;align-items:center;justify-content:center;">
           <img src="${getAssetUrl(item.image)}" alt="${escapeHtml(cleanShortTitle(item.title))}" style="max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block;border-radius:2px;box-shadow:0 4px 12px rgba(0,0,0,0.82),0 0 0 1px rgba(255,248,225,0.18);" />
         </button>
-        <div style="min-width:0;flex:1;">
-          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:3px;">
-            <span style="font-size:0.65rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">${spotlightEyebrow}</span>
-            <span style="font-size:0.66rem;font-weight:700;color:#cbd5e1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);padding:1px 7px;border-radius:999px;">${safeIdx + 1} / ${pool.length}</span>
-            ${isStamped ? `<span style="font-size:0.64rem;font-weight:800;color:#fde68a;background:rgba(251,191,36,0.14);border:1px solid rgba(251,191,36,0.35);padding:1px 7px;border-radius:999px;">✓ Stamped</span>` : ''}
+        <div class="hrh-spot-body" style="min-width:0;flex:1;">
+          <div class="hrh-spot-meta-row" style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-bottom:3px;">
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;">
+              <span style="font-size:0.65rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">${spotlightEyebrow}</span>
+              ${isStamped ? `<span style="font-size:0.64rem;font-weight:800;color:#fde68a;background:rgba(251,191,36,0.14);border:1px solid rgba(251,191,36,0.35);padding:1px 7px;border-radius:999px;">✓ Stamped</span>` : ''}
+            </div>
+            <div class="hrh-spot-nav" style="display:inline-flex;align-items:center;gap:4px;flex-shrink:0;">
+              <span style="font-size:0.66rem;font-weight:700;color:#cbd5e1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);padding:1px 7px;border-radius:999px;">${safeIdx + 1} / ${pool.length}</span>
+              <button type="button" data-spot-nav="-1" aria-label="Previous painting" title="Previous painting" style="width:24px;height:24px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.85rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&lsaquo;</button>
+              <button type="button" data-spot-nav="1" aria-label="Next painting" title="Next painting" style="width:24px;height:24px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.85rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&rsaquo;</button>
+            </div>
           </div>
-          <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.02rem;font-weight:700;color:#f8fafc;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+          <div class="hrh-spot-title" style="font-family:'Playfair Display',Georgia,serif;font-size:1.02rem;font-weight:700;color:#f8fafc;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
             ${escapeHtml(cleanShortTitle(item.title))} <span style="font-family:'Inter',sans-serif;font-size:0.76rem;font-weight:500;color:#94a3b8;margin-left:4px;">${escapeHtml(cleanArtistName(item.artist))} &middot; ${escapeHtml(item.date)}</span>
           </div>
-          <div style="font-size:0.79rem;color:#cbd5e1;line-height:1.35;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+          <div class="hrh-spot-hook" style="font-size:0.79rem;color:#cbd5e1;line-height:1.35;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
             ${escapeHtml(meta.hook)}
           </div>
         </div>
       </div>
 
-      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex-shrink:0;">
-        <div style="display:inline-flex;align-items:center;gap:4px;margin-right:2px;">
-          <button type="button" data-spot-nav="-1" aria-label="Previous painting" title="Previous painting" style="width:28px;height:28px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.9rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&lsaquo;</button>
-          <button type="button" data-spot-nav="1" aria-label="Next painting" title="Next painting" style="width:28px;height:28px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.9rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&rsaquo;</button>
-        </div>
+      <div class="hrh-spot-actions" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex-shrink:0;">
         <button type="button" data-spot-listen="${item.id}" style="background:#f8fafc;color:#070a11;border:none;border-radius:999px;padding:7px 14px;font-size:0.78rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;">
           <i class="fa-solid fa-play"></i>
           <span>Listen${durLabel ? ` (${durLabel})` : ''}</span>
