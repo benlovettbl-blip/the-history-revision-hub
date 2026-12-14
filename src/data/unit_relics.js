@@ -4727,6 +4727,322 @@ export const UNIT_RELIC_COLLECTIONS = {
       },
     ],
   },
+
+  post_war_britain: {
+    unitId: 'post_war_britain',
+    title: 'The Unexpected Museum: Six Everyday Objects That Remade Modern Britain',
+    subtitle:
+      'Examine six everyday physical objects—never shown in your lesson spreads—to test whether twentieth-century British rights were gifted by Parliament or won from below.',
+    era: '1897–1995',
+    keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Were Modern British Rights Gifted From Above or Won From Below?',
+      prompt:
+        'Using everyday physical objects across this unit rather than Acts of Parliament alone, pair one object for each claim below—then write your Curator’s Plaque.',
+      writtenRecordsTerm: 'Acts of Parliament',
+      claimA: {
+        label: 'Claim A · State Reform & Law Built Modern Britain (1897–1995)',
+        text: 'Wartime state organisation, new citizenship laws, civil defence planning, and landmark Westminster statutes steadily built a fairer, safer welfare democracy.',
+      },
+      claimB: {
+        label: 'Claim B · Ordinary Citizens Forced Every Breakthrough (1897–1995)',
+        text: 'Grassroots campaigning, local boycotts, mass anti-nuclear marches, and working-class solidarity prove public pressure drove Parliament to act.',
+      },
+      synthesis:
+        'Statute books make twentieth-century progress look smooth and top-down, yet six everyday objects expose the tug-of-war behind every law: purple-white-and-green WSPU rosettes turned street dress into defiance, 1942 ration books forged wartime cross-class fairness, navy 1945 passports promised equal imperial citizenship, a 1960 Bristol Omnibus ticket represents the fares withheld in 1963, a Royal Observer Corps Ground Zero Indicator reveals secret nuclear dread, and a yellow 1984 Coal Not Dole badge captures grassroots solidarity in hard times.',
+    },
+    exhibits: [
+      {
+        id: 'pwb_01',
+        tier: 1,
+        lessonIndex: 0,
+        name: 'WSPU “Votes for Women” Satin Rosette',
+        date: 'c. 1913',
+        lessonLink: 'Enquiry 1 · Votes for Women (1897–1918)',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/post_war_britain/museum/pwb_museum_01_wspu_rosette_1913.jpg',
+        archive: 'The Women’s Library at LSE (No Known Copyright Restrictions / Public Domain)',
+        mysteryClues: [
+          { label: 'Colours', value: 'Pleated purple, white, and green satin ribbon sewn into a circular lapel rosette' },
+          { label: 'Button', value: 'Central celluloid disc printed in bold capitals: “VOTES FOR WOMEN.”' },
+          { label: 'Use', value: 'Pinned onto coats and dresses on trains, high streets, and public suffrage marches' },
+        ],
+        mysteryPrompt:
+          'Why did Suffragettes design a bright three-colour pleated rosette to pin onto everyday coats rather than relying only on written petitions?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Parliament issued official cloth badges to all voters in 1913',
+            isMatch: false,
+            note: 'Parliament never issued suffrage rosettes — women still had zero national votes in 1913.',
+          },
+          {
+            id: 'b',
+            text: 'Bold purple, white, and green dress made suffrage impossible to ignore',
+            isMatch: true,
+            note: 'Spot on — the WSPU chose purple for dignity, white for purity, and green for hope so supporters turned ordinary streets into visible protests.',
+          },
+          {
+            id: 'c',
+            text: 'Munitions factories required yellow and green badges for safety',
+            isMatch: false,
+            note: 'This c. 1913 rosette predated First World War shell factories and carried the WSPU’s purple, white, and green colours.',
+          },
+        ],
+        placard:
+          'Pinned to Edwardian coats and hats, this pleated purple, white, and green satin rosette turned ordinary commuters into walking billboards for the Women’s Social and Political Union. By giving supporters unmistakable colours and slogans, the WSPU made votes for women visible on every high street long before MPs passed the 1918 Act.',
+        revealHeading: 'What Parliamentary Debates Miss',
+        revealsWhatChroniclesMiss:
+          'Hansard transcripts record male MPs arguing in Westminster, whereas a worn lapel rosette shows how thousands of ordinary women branded their campaign in public life.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving WSPU rosette proves militant visibility and pride—not whether peaceful NUWSS lobbying or wartime factory work persuaded MPs more in 1918.',
+        whyItMatters:
+          'Shows how visual branding and public courage kept female suffrage on British streets before women held a single ballot.',
+      },
+      {
+        id: 'pwb_02',
+        tier: 2,
+        lessonIndex: 1,
+        name: 'Ministry of Food Ration Book & 1942–43 Clothing Book',
+        date: 'July 1942',
+        lessonLink: 'Enquiry 2 · Welfare State & NHS (1939–1948)',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/post_war_britain/museum/pwb_museum_02_ration_clothing_books_1942.jpg',
+        archive: 'Imperial War Museums D 11310 (Crown Copyright Expired / Public Domain)',
+        mysteryClues: [
+          { label: 'Stamp', value: 'Ministry of Food book stamped “ISSUED JULY 1942 • Ealing” with official crown seal' },
+          { label: 'Owner', value: 'Handwritten in ink for Janet M. Smart of Gunnersbury Gardens, London W.3' },
+          { label: 'Companion', value: 'Paired with a 1942–43 Clothing Book limiting coats, shoes, and wool for rich and poor alike' },
+        ],
+        mysteryPrompt:
+          'Issued five months before the Beveridge Report, how did everyday paper ration and clothing books help prepare British voters for the 1945 Welfare State?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Shared wartime rationing convinced voters the state could share fairly',
+            isMatch: true,
+            note: 'Spot on — watching the state ration food and clothing equally across classes made a universal Welfare State feel both practical and just in 1945.',
+          },
+          {
+            id: 'b',
+            text: 'Ration books ended private shops forever under Attlee’s 1945 plan',
+            isMatch: false,
+            note: 'Private grocers stayed open throughout rationing; Labour nationalised coal, rail, and power—not corner shops.',
+          },
+          {
+            id: 'c',
+            text: 'Only wealthy London families qualified for Ministry of Food books',
+            isMatch: false,
+            note: 'Every British civilian—rich or poor—received the same Ministry of Food ration book and clothing coupons.',
+          },
+        ],
+        placard:
+          'Issued in Ealing in July 1942 to Janet M. Smart, these paper Ministry of Food and Board of Trade coupon books governed every meal and winter coat on the British home front. Because rich and poor households queued with identical coupons, wartime rationing proved state planning could protect basic living standards—paving the way for Beveridge and Attlee.',
+        revealHeading: 'What Election Manifestos Miss',
+        revealsWhatChroniclesMiss:
+          'Manifestos list big laws, whereas ink-filled coupon books show the daily wartime habit of “fair shares” that made 1945 voters trust a universal Welfare State.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A 1942 ration book reflects wartime solidarity—not the fierce negotiations Aneurin Bevan faced with BMA doctors before opening the NHS in 1948.',
+        whyItMatters:
+          'Explains why voters who cheered Churchill on VE Day still backed Labour’s cradle-to-grave reforms two months later.',
+      },
+      {
+        id: 'pwb_03',
+        tier: 3,
+        lessonIndex: 2,
+        name: 'Hardcover Navy British Passport',
+        date: '4 September 1945',
+        lessonLink: 'Enquiry 3 · Empire Windrush & Pioneers (1948–1959)',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/post_war_britain/museum/pwb_museum_03_british_passport_1945.jpg',
+        archive: 'UK Foreign Office / Wikimedia Commons (Public Domain)',
+        mysteryClues: [
+          { label: 'Cover', value: 'Stiff navy cloth embossed in gold with the Royal Coat of Arms and “BRITISH PASSPORT”' },
+          { label: 'Date', value: 'Top window stamped “-4 SEP 1945” with serial number G O 70240' },
+          { label: 'Status', value: 'Same blue-and-gold British passport design held across Britain and Caribbean colonies in 1948' },
+        ],
+        mysteryPrompt:
+          'Why did arriving at Tilbury carrying a hardcover gold-stamped British passport make 1950s “No Blacks, No Dogs, No Irish” window signs such a bitter shock?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Caribbean newcomers had to apply for foreign visitor visas first',
+            isMatch: false,
+            note: 'Under the British Nationality Act 1948, Caribbean passengers were full British citizens, not foreign visa holders.',
+          },
+          {
+            id: 'b',
+            text: 'Navy passports guaranteed every holder a free council house on arrival',
+            isMatch: false,
+            note: 'Passports guaranteed legal entry, work, and voting rights, not automatic council housing—forcing families into private lodgings.',
+          },
+          {
+            id: 'c',
+            text: 'Passports proved equal citizenship, yet street racism broke that vow',
+            isMatch: true,
+            note: 'Spot on — Windrush pioneers carried British passports as equal citizens, exposing the stark gap between statutory law and everyday prejudice.',
+          },
+        ],
+        placard:
+          'Stamped in September 1945, this gold-embossed navy passport represents the shared British status affirmed for 800 million people under the British Nationality Act 1948. Caribbean nurses, mechanics, and returning RAF veterans sailed to Britain holding British passports as equal citizens—only to discover that legal status offered no shield against private landlords’ colour bars.',
+        revealHeading: 'What Street Signs Miss',
+        revealsWhatChroniclesMiss:
+          'Hostile 1950s rooming cards treated newcomers as outsiders; holding this navy passport restores the legal truth that Windrush pioneers arrived as British citizens.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A passport cover confirms legal citizenship—not how Caribbean families used “pardner” clubs and Claudia Jones’s Carnival to beat daily exclusion.',
+        whyItMatters:
+          'Captures the central paradox of post-war Britain: full citizenship on paper colliding with informal racial barriers on British streets.',
+      },
+      {
+        id: 'pwb_04',
+        tier: 4,
+        lessonIndex: 3,
+        name: 'Bristol Omnibus Co. Ltd. Setright Bus Ticket',
+        date: 'July 1960',
+        lessonLink: 'Enquiry 4 · 1963 Bristol Bus Boycott & Race Laws',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/post_war_britain/museum/pwb_museum_04_bristol_omnibus_ticket_1960.jpg',
+        archive: 'Bristol Transport Archive / Wikimedia Commons (CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Heading', value: 'Cream paper slip printed across the top: “BRISTOL OMNIBUS CO. LTD.”' },
+          { label: 'Fare', value: 'Purple ink stamp reading “1 SHILLINGS 3 PENCE • SINGLE • JUL”' },
+          { label: 'Small Print', value: 'Footer reads “NOT TRANSFERABLE • Subject to Company Regulations”' },
+        ],
+        mysteryPrompt:
+          'How did refusing to buy tiny cream paper fare slips like this 1s 3d Bristol Omnibus ticket help force Britain’s first Race Relations Acts?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Withholding fares cut company revenue and drew national pressure',
+            isMatch: true,
+            note: 'Spot on — four months of empty seats slashed ticket sales and brought students, Tony Benn, and Harold Wilson into a campaign that reshaped UK law.',
+          },
+          {
+            id: 'b',
+            text: 'Bus fares doubled in 1963, sparking a citywide commuter tax strike',
+            isMatch: false,
+            note: 'The 1963 boycott protested the company’s racist colour bar after Guy Bailey’s rejection—not a fare rise.',
+          },
+          {
+            id: 'c',
+            text: 'Conductors refused to print tickets until Parliament raised bus wages',
+            isMatch: false,
+            note: 'Passengers—led by Bristol’s West Indian community and student allies—stopped buying tickets to defeat the hiring ban.',
+          },
+        ],
+        placard:
+          'Punched out of a conductor’s chest-mounted Setright machine for one shilling and three pence, this modest paper slip was the lifeblood of the Bristol Omnibus Company. When 3,000 West Indian residents and white allies walked to work from April to August 1963, millions of unbought tickets forced bosses to drop the colour bar—and pushed Harold Wilson toward the 1965 and 1968 Race Relations Acts.',
+        revealHeading: 'What Statute Books Miss',
+        revealsWhatChroniclesMiss:
+          'Acts of Parliament record Westminster’s final signature, whereas a 1s 3d bus ticket shows the everyday economic lever ordinary Bristolians used to win.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A 1960 bus ticket shows the fare system—not the courage of Guy Bailey’s phone test, student marches, or Sikh conductor Raghbir Singh’s hiring in September 1963.',
+        whyItMatters:
+          'Turns a four-month civil rights victory into something pocket-sized: every unbought ticket weakened an unjust hiring ban.',
+      },
+      {
+        id: 'pwb_05',
+        tier: 5,
+        lessonIndex: 4,
+        name: 'Royal Observer Corps Ground Zero Indicator (GZI)',
+        date: '1960s',
+        lessonLink: 'Enquiry 5 · Nuclear Fear, CND & Cold War Culture',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/post_war_britain/museum/pwb_museum_05_roc_ground_zero_indicator.jpg',
+        archive: 'Royal Observer Corps Heritage Archive / Wikimedia Commons (CC BY 3.0)',
+        mysteryClues: [
+          { label: 'Exterior', value: 'White-painted steel drum mounted on a short pole outside underground ROC posts' },
+          { label: 'Interior', value: 'Four curved gridded photosensitive paper cards facing North, South, East, and West' },
+          { label: 'Mechanism', value: 'Pinhole lenses burned a black dot onto the grid to locate a nuclear fireball’s height and bearing' },
+        ],
+        mysteryPrompt:
+          'Look at the four curved gridded cards inside this metal drum. Why did secret British bunkers rely on pinhole paper cards to measure atomic blasts?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Meteorologists tracked rainfall across Yorkshire farm valleys',
+            isMatch: false,
+            note: 'Rain gauges never used four directional pinhole photographic cards; this ROC instrument recorded nuclear flash bearings.',
+          },
+          {
+            id: 'b',
+            text: 'Simple pinhole cards worked without power after a nuclear flash',
+            isMatch: true,
+            note: 'Spot on — electromagnetic pulses could fry radios and electronics, so ROC crews pulled out scorched paper cards to plot fallout clouds.',
+          },
+          {
+            id: 'c',
+            text: 'CND marchers built portable compasses for the Aldermaston walk',
+            isMatch: false,
+            note: 'The Ground Zero Indicator was secret Home Office equipment bolted above Royal Observer Corps bunkers like York.',
+          },
+        ],
+        placard:
+          'Mounted quietly above underground Royal Observer Corps monitoring posts across Britain, this metal drum held four curved photosensitive cards facing the compass points. If a hydrogen bomb detonated, its blinding flash burned a pinhole dot onto the paper grid even if electricity failed—allowing sealed crews at headquarters like York to plot lethal fallout drifting across British towns.',
+        revealHeading: 'What Protest Banners Miss',
+        revealsWhatChroniclesMiss:
+          'CND marches show public fear outside wire fences, while a scorch-card nuclear gauge reveals how seriously Whitehall prepared for catastrophic fallout behind closed doors.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A monitoring gauge shows how state crews planned to measure blasts—not why millions ridiculed the 1980 Protect and Survive indoor-door shelter leaflet.',
+        whyItMatters:
+          'Exposes the chilling Cold War contrast between secret state fallout tracking and the absence of public bomb shelters for ordinary families.',
+      },
+      {
+        id: 'pwb_06',
+        tier: 6,
+        lessonIndex: 5,
+        isSynthesisExhibit: true,
+        name: 'NUM “Coal Not Dole” Miners’ Strike Badge',
+        date: '1984–1985',
+        lessonLink: 'Enquiry 6 · Equal Pay, Pride, Unions & Disability',
+        accreditationCue: 'Complete Enquiry 6 Quick Check (60%+) or Gap Fill',
+        image: 'images/post_war_britain/museum/pwb_museum_06_coal_not_dole_badge_1984.jpg',
+        archive: 'Social History Pin Collection / Wikimedia Commons (CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Form', value: 'Small round tin-and-celluloid pin badge sold for coins outside halls and high streets' },
+          { label: 'Design', value: 'Bright yellow face with bold black block slogan ringed by red union lettering' },
+          { label: 'Purpose', value: 'Sold by supporters across British cities to buy food parcels for striking families' },
+        ],
+        mysteryPrompt:
+          'A tiny round yellow tin pin sold for spare change in London pubs and rallies during 1984–85. Why do historians place this cheap fundraising badge beside landmark Acts of Parliament from 1967 to 1995?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Employers handed out yellow safety pins to pit managers in 1984',
+            isMatch: false,
+            note: 'Read the red rim: this badge was issued by the National Union of Mineworkers to rally public strike support, not by pit managers.',
+          },
+          {
+            id: 'b',
+            text: 'Parliament sold commemorative pins to fund the 1970 Equal Pay Act',
+            isMatch: false,
+            note: 'Westminster never sold strike badges; ordinary citizens and allies bought them to feed striking communities.',
+          },
+          {
+            id: 'c',
+            text: 'Grassroots solidarity linked unions and allies beyond one dispute',
+            isMatch: true,
+            note: 'Spot on — selling badges and shaking buckets united London LGBTQ+ activists (LGSM) with Welsh pit villages, reshaping British equality politics.',
+          },
+        ],
+        placard:
+          'Pinned to jackets from South Wales to Islington during the bitter 1984–85 Miners’ Strike, this bright yellow “Coal Not Dole” badge raised food money for striking pit families. When London LGBTQ+ campaigners in Mark Ashton’s LGSM shook collection buckets for Welsh villages, Welsh miners marched at the head of London Pride in 1985—proving solidarity outlasted industrial defeat.',
+        revealHeading: 'What Government Files Miss',
+        revealsWhatChroniclesMiss:
+          'Cabinet papers focus on coal stocks and picket clashes, whereas a penny fundraising badge preserves the cross-community alliances that drove equality from Dagenham to DAN.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A miners’ badge captures 1984–85 solidarity—not the separate legal victories won by Ford Dagenham women (1970), Stonewall (1989), or DAN wheelchair activists (1995).',
+        whyItMatters:
+          'Crowns Enquiry 6 by showing how ordinary Britons forged alliances across class, race, gender, and sexuality to press for dignity.',
+      },
+    ],
+  },
 };
 
 export const ALL_PILOT_UNIT_IDS = Object.keys(UNIT_RELIC_COLLECTIONS);

@@ -4,7 +4,7 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "268c495a71",
+        "prose_hash": "3dccee9941",
         "question_hash": "6b188682fa",
         "passage": [
           {
@@ -45,11 +45,11 @@
           }
         ],
         "watch_out": "Do not mix up Suffragists and Suffragettes. Millicent Fawcett led the peaceful NUWSS Suffragists, not the militant WSPU.",
-        "prose_fp": "ae15c667"
+        "prose_fp": "0195e16e"
       },
       {
         "stage": 2,
-        "prose_hash": "f7478ba6aa",
+        "prose_hash": "c096ff3521",
         "question_hash": "35bdb0469e",
         "passage": [
           {
@@ -90,7 +90,7 @@
           }
         ],
         "watch_out": "Suffragettes did not start with extreme violence in 1903. Early WSPU protests focused on heckling, rallies, and headline-grabbing disruption.",
-        "prose_fp": "e3b945b4"
+        "prose_fp": "9343557f"
       },
       {
         "stage": 3,
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "The 1913 Cat and Mouse Act was not mercy. It let ministers avoid prison deaths while re-arresting women again and again.",
-        "prose_hash": "893af2c358",
-        "prose_fp": "a1f087f2",
+        "prose_hash": "4cdabfcef5",
+        "prose_fp": "a280ca84",
         "question_hash": "debaf1582b"
       },
       {
@@ -178,13 +178,13 @@
           }
         ],
         "watch_out": "The Bodyguard used jiu-jitsu and clubs defensively to stop police re-arresting Pankhurst, not to launch random street attacks.",
-        "prose_hash": "99f17c3c35",
-        "prose_fp": "eeb36839",
+        "prose_hash": "4960a8b3f8",
+        "prose_fp": "d9652deb",
         "question_hash": "7d033260ca"
       },
       {
         "stage": 5,
-        "prose_hash": "fec3df7b13",
+        "prose_hash": "5e20d84820",
         "question_hash": "218a6b4ef1",
         "passage": [
           {
@@ -225,13 +225,13 @@
           }
         ],
         "watch_out": "The 1918 Act did not give all women the vote. Only women aged over thirty who met property rules could vote until 1928.",
-        "prose_fp": "db682b7e"
+        "prose_fp": "145685bf"
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "e551d151a1",
+        "prose_hash": "8a3d785d1e",
         "question_hash": "425d816147",
         "passage": [
           {
@@ -272,7 +272,7 @@
           }
         ],
         "watch_out": "Evacuation did not end poverty by itself. Its big impact was exposing hidden city poverty to wealthier Britons and building support for welfare reform.",
-        "prose_fp": "354ee828"
+        "prose_fp": "e1fbd46a"
       },
       {
         "stage": 2,
@@ -315,8 +315,8 @@
           }
         ],
         "watch_out": "Learn both Beveridge’s giant names and their plain meanings. Want meant poverty, Squalor meant slum housing, and Idleness meant unemployment.",
-        "prose_hash": "83b0aab165",
-        "prose_fp": "ebbf3884",
+        "prose_hash": "0e3e5748b2",
+        "prose_fp": "9dcd48fe",
         "question_hash": "2c9c1c69c0"
       },
       {
@@ -360,8 +360,8 @@
           }
         ],
         "watch_out": "Voters did not turn against Churchill personally in 1945. They rejected Conservative 1930s poverty in favour of Labour’s welfare pledges.",
-        "prose_hash": "3db33960b5",
-        "prose_fp": "ede583d5",
+        "prose_hash": "e93a87b441",
+        "prose_fp": "e651d8c0",
         "question_hash": "e936dbf14b"
       },
       {
@@ -405,8 +405,8 @@
           }
         ],
         "watch_out": "Keep the two laws clear. The 1946 Act ran on weekly payments, while the 1948 Act ended workhouses and created a safety net.",
-        "prose_hash": "e2f2df513a",
-        "prose_fp": "d94e1662",
+        "prose_hash": "453173457c",
+        "prose_fp": "ee35e84c",
         "question_hash": "72cb112afe"
       },
       {
@@ -450,15 +450,15 @@
           }
         ],
         "watch_out": "Free at the point of delivery did not mean the NHS cost nothing. It was paid for through taxes instead of upfront doctor bills.",
-        "prose_hash": "6a5b280159",
-        "prose_fp": "d5c89022",
+        "prose_hash": "3dbd8baeb2",
+        "prose_fp": "4782b5b1",
         "question_hash": "b36c74dd74"
       }
     ],
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "622712c1e4",
+        "prose_hash": "3d2346ced2",
         "question_hash": "a7a3ac6a68",
         "passage": [
           {
@@ -499,7 +499,7 @@
           }
         ],
         "watch_out": "Caribbean and South Asian workers did not arrive uninvited. The British government, NHS, and London Transport actively advertised for them.",
-        "prose_fp": "be1bd8c2"
+        "prose_fp": "9308e8eb"
       },
       {
         "stage": 2,
@@ -542,8 +542,8 @@
           }
         ],
         "watch_out": "Windrush passengers were not foreign visitors on temporary permits. Under the 1948 Act, they arrived as full British citizens.",
-        "prose_hash": "3827065720",
-        "prose_fp": "05cf10fe",
+        "prose_hash": "e47862e107",
+        "prose_fp": "cd10cee8",
         "question_hash": "ba08f8d4d5"
       },
       {
@@ -587,8 +587,8 @@
           }
         ],
         "watch_out": "Windrush was not the first time Black people came to Britain. Also, its 492 passengers sailed from Jamaica, Trinidad, and Barbados, not only Jamaica.",
-        "prose_hash": "00eb47f894",
-        "prose_fp": "91ce7f00",
+        "prose_hash": "121a3f201f",
+        "prose_fp": "2e2f07c6",
         "question_hash": "050fabec70"
       },
       {
@@ -632,8 +632,8 @@
           }
         ],
         "watch_out": "A pardner scheme was neither charity nor a bank loan. It was a rotating savings club built on community trust.",
-        "prose_hash": "1692430418",
-        "prose_fp": "ea8a4405",
+        "prose_hash": "3ce1208be6",
+        "prose_fp": "e1228788",
         "question_hash": "41c1af0d12"
       },
       {
@@ -677,8 +677,8 @@
           }
         ],
         "watch_out": "Claudia Jones’s January 1959 carnival took place indoors at St Pancras Town Hall. The outdoor Notting Hill street carnival grew later in the 1960s.",
-        "prose_hash": "c13cc4cb46",
-        "prose_fp": "0eee9a42",
+        "prose_hash": "896c5314cb",
+        "prose_fp": "13836509",
         "question_hash": "54672e5fb7"
       }
     ],
@@ -724,13 +724,13 @@
           }
         ],
         "watch_out": "The 1963 Bristol colour bar was not pushed by managers alone. Local white TGWU union members backed it and threatened to strike.",
-        "prose_hash": "70b973b753",
-        "prose_fp": "68b21545",
+        "prose_hash": "365024c4aa",
+        "prose_fp": "f80abfbd",
         "question_hash": "76f196ee68"
       },
       {
         "stage": 2,
-        "prose_hash": "6a0d1bc606",
+        "prose_hash": "24ad686a6d",
         "question_hash": "0ebf139244",
         "passage": [
           {
@@ -771,11 +771,11 @@
           }
         ],
         "watch_out": "Guy Bailey did not fail a job interview. The company offered him an interview on merit, then cancelled it on hearing he was West Indian.",
-        "prose_fp": "a9a2bba8"
+        "prose_fp": "64c79e88"
       },
       {
         "stage": 3,
-        "prose_hash": "99d351fcc4",
+        "prose_hash": "f7454214c8",
         "question_hash": "3e892ac33e",
         "passage": [
           {
@@ -816,7 +816,7 @@
           }
         ],
         "watch_out": "Do not mix up Montgomery and Bristol. Montgomery fought segregated bus seats in 1955, while Bristol fought a ban on hiring Black bus crews.",
-        "prose_fp": "ef82bbc6"
+        "prose_fp": "984d0683"
       },
       {
         "stage": 4,
@@ -859,8 +859,8 @@
           }
         ],
         "watch_out": "Harold Wilson was Opposition leader in 1963, not Prime Minister yet. He passed the Race Relations Acts after winning power in 1964.",
-        "prose_hash": "33c994ed1c",
-        "prose_fp": "cfde08c3",
+        "prose_hash": "9a7f1163b3",
+        "prose_fp": "0a88ddf1",
         "question_hash": "c92cdc43bd"
       },
       {
@@ -904,8 +904,8 @@
           }
         ],
         "watch_out": "The 1965 Race Relations Act only banned discrimination in public places. Job and housing bans were outlawed three years later in 1968.",
-        "prose_hash": "6b241452a5",
-        "prose_fp": "b70d1701",
+        "prose_hash": "2bbfc146e8",
+        "prose_fp": "a7d73fb8",
         "question_hash": "14b5ed1400"
       }
     ],
@@ -951,13 +951,13 @@
           }
         ],
         "watch_out": "Britain’s nuclear bomb was not only a Conservative project. Labour Prime Minister Clement Attlee started it while building the NHS.",
-        "prose_hash": "ffee285f0d",
-        "prose_fp": "6a0a323b",
+        "prose_hash": "12f544fdf2",
+        "prose_fp": "3ac2d52d",
         "question_hash": "b0705b40f6"
       },
       {
         "stage": 2,
-        "prose_hash": "221d488011",
+        "prose_hash": "53da3a7755",
         "question_hash": "6c29d480f9",
         "passage": [
           {
@@ -998,7 +998,7 @@
           }
         ],
         "watch_out": "Unilateral disarmament meant Britain giving up nuclear weapons on its own first, rather than waiting for the USA and USSR to agree.",
-        "prose_fp": "3be4bb31"
+        "prose_fp": "08ab9ff9"
       },
       {
         "stage": 3,
@@ -1041,8 +1041,8 @@
           }
         ],
         "watch_out": "Aldermaston was not an American airbase. It was Britain’s own research site where British nuclear warheads were designed.",
-        "prose_hash": "d663f58a2c",
-        "prose_fp": "61d39f90",
+        "prose_hash": "4c51fc8764",
+        "prose_fp": "fdfc7ce4",
         "question_hash": "f56ab2fa81"
       },
       {
@@ -1086,13 +1086,13 @@
           }
         ],
         "watch_out": "The York Cold War Bunker was never a shelter for local residents. It was a sealed monitoring post strictly for sixty Royal Observer Corps staff.",
-        "prose_hash": "59241a0b54",
-        "prose_fp": "1547ca4d",
+        "prose_hash": "2281210ff6",
+        "prose_fp": "a71d8d25",
         "question_hash": "304424d59a"
       },
       {
         "stage": 5,
-        "prose_hash": "61a30c3de5",
+        "prose_hash": "ad660c9605",
         "question_hash": "54015e31ec",
         "passage": [
           {
@@ -1133,13 +1133,13 @@
           }
         ],
         "watch_out": "Protect and Survive did not calm public fear. Its flimsy door shelters convinced millions that stopping nuclear war was the only real safety.",
-        "prose_fp": "6c07483b"
+        "prose_fp": "bab73dd3"
       }
     ],
     "lesson_6": [
       {
         "stage": 1,
-        "prose_hash": "6b3c40f00e",
+        "prose_hash": "fe0701467c",
         "question_hash": "5c529b3a4d",
         "passage": [
           {
@@ -1168,11 +1168,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Showed women workers could use industrial strike power to force national equality laws.",
-        "prose_fp": "cf364d8d"
+        "prose_fp": "cb453db7"
       },
       {
         "stage": 2,
-        "prose_hash": "e893587814",
+        "prose_hash": "389d32b19e",
         "question_hash": "9e7f2dc9b7",
         "passage": [
           {
@@ -1201,11 +1201,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Backed backlash against Section 28 into lasting advocacy groups like Stonewall.",
-        "prose_fp": "f1779e65"
+        "prose_fp": "ef1a4fad"
       },
       {
         "stage": 3,
-        "prose_hash": "f8116de9a6",
+        "prose_hash": "34f2af4035",
         "question_hash": "2ee45cc412",
         "passage": [
           {
@@ -1234,11 +1234,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Pushed British trade unions to champion Black and Asian women workers.",
-        "prose_fp": "27875fa7"
+        "prose_fp": "1803cd15"
       },
       {
         "stage": 4,
-        "prose_hash": "35d69e483d",
+        "prose_hash": "a8513b1ed2",
         "question_hash": "62a80d4b89",
         "passage": [
           {
@@ -1267,11 +1267,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Turned union defeat into Welsh mining solidarity at London Pride 1985.",
-        "prose_fp": "6b69e14f"
+        "prose_fp": "59403af1"
       },
       {
         "stage": 5,
-        "prose_hash": "6953045e9c",
+        "prose_hash": "5dfdb60b74",
         "question_hash": "505d3c43e4",
         "passage": [
           {
@@ -1300,7 +1300,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Made physical access a legal civil right rather than charity.",
-        "prose_fp": "bf6b40fd"
+        "prose_fp": "ac0e9bf4"
       }
     ]
   }
