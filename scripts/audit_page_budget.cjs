@@ -389,12 +389,12 @@ async function auditPageBudget(page, options = {}) {
             const proseRect = prose.getBoundingClientRect();
             const nextSection = prose.nextElementSibling;
             const leaves = Array.from(
-              prose.querySelectorAll('.prose-p, .block-header, p, h1, h2, h3, h4, li, *'),
+              prose.querySelectorAll('.prose-p, .block-header, .block-hdr, .spread-stage-q, p, h1, h2, h3, h4, li, *'),
             ).filter(
               (el) =>
                 !['SCRIPT', 'STYLE', 'LINK'].includes(el.tagName) &&
                 el.style.display !== 'none' &&
-                (el.matches('.prose-p, .block-header, p, h1, h2, h3, h4, li') ||
+                (el.matches('.prose-p, .block-header, .block-hdr, .spread-stage-q, p, h1, h2, h3, h4, li') ||
                   el.children.length === 0) &&
                 el.getBoundingClientRect().height > 0,
             );

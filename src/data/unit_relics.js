@@ -2444,81 +2444,316 @@ export const UNIT_RELIC_COLLECTIONS = {
 
   australia: {
     unitId: 'australia',
-    title: 'The History of Australia',
-    era: '1770–1901',
+    title: 'The Unexpected Museum: Six Objects of Country & Empire',
+    subtitle:
+      'Solve six genuine physical objects—never shown in your lesson spreads—before checking colonial files, then judge what really shaped Australia.',
+    era: '1770–1938',
     keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Who Shaped Modern Australia Most?',
+      prompt:
+        'Using physical objects across this unit rather than official colonial files alone, pair one object for each claim below—then write your Curator’s Plaque.',
+      writtenRecordsTerm: 'official colonial records',
+      claimA: {
+        label: 'Claim A · Crown Orders, Courts & Colonial Rule',
+        text: 'Britain’s governors, laws, and currency policies held the real power—turning distant lands into a tightly controlled colonial economy.',
+      },
+      claimB: {
+        label: 'Claim B · Survival, Craft & Resistance From Below',
+        text: 'Ordinary people—First Nations custodians, transported convicts, goldfields diggers, and campaigners—forged real life, memory, and rights from below.',
+      },
+      synthesis:
+        'Governors stamped coins and wrote dispatches, yet physical survivals show power never ran one way: carved message sticks carried Aboriginal law across borders, copper convict tokens kept separated families alive in memory, Fanny Cochrane Smith preserved Palawa shell craft, and Jack Patten’s 1938 newspaper demanded full citizen rights.',
+    },
     exhibits: [
       {
         id: 'aus_01',
         tier: 1,
-        name: 'Tupaia’s Chart of the Pacific Ocean',
-        date: '1769',
-        image: 'images/tupaia_map_1769.jpg',
-        archive: 'British Library, London',
+        lessonIndex: 0,
+        name: 'Carved Hardwood Aboriginal Message Stick',
+        date: '19th–early 20th century (ancient tradition)',
+        lessonLink: 'Enquiry 1 · Claiming Australia',
+        accreditationCue: 'Complete Enquiry 1 Quick Check (60%+) or Gap Fill',
+        image: 'images/australia/museum/aus_museum_message_stick.jpg',
+        archive: 'National Museum of Australia, Canberra (1985.0002.0300, CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Hand-shaped hardwood strip roughly palm-length, smoothed at both ends' },
+          { label: 'Surface', value: 'Crisp incised geometric cuts, parallel notches, triangles, and bars carved along the grain' },
+          { label: 'Function', value: 'Carried between clan nations across hundreds of miles before any paper reached Australia' },
+        ],
+        mysteryPrompt:
+          'Why did Aboriginal messengers carry notched pieces of carved wood across neighbouring borders—and what does it prove about Cook’s claim of “terra nullius”?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A diplomatic passport and visual memory aid carved with symbols so carriers could pass safely and announce meetings across clan borders',
+            isMatch: true,
+            note: 'Spot on — message sticks carried formal safe-conduct authority and memory prompts for corroborees, trade, funerals, and law meetings across distinct First Nations countries.',
+          },
+          {
+            id: 'b',
+            text: 'A surveyor’s wooden tent peg left behind by Cook’s landing party at Kamay in 1770',
+            isMatch: false,
+            note: 'Look at the deliberate symbolic notches and cross-bars along the polished timber—this was an Aboriginal diplomatic pass, not British camp gear.',
+          },
+          {
+            id: 'c',
+            text: 'A tally stick used by First Fleet storekeepers to count Sydney Cove wheat sacks',
+            isMatch: false,
+            note: 'This traditional wooden message stick represents First Nations diplomatic law, completely separate from Sydney’s commissariat stores.',
+          },
+        ],
         placard:
-          'Drawn in collaboration with Raiatean high priest and master navigator Tupaia aboard HMS Endeavour, this remarkable manuscript charts over seventy Pacific islands radiating from Raiatea and Tahiti. It bridges centuries of Indigenous Polynesian wayfinding with European cartography.',
+          'Held in the National Museum of Australia (accession 1985.0002.0300), carved wooden message sticks served as diplomatic passports across Aboriginal Australia. Envoys travelling long distances carried specific notched patterns granting safe passage across neighbouring countries while recalling exact invitations, mourning notices, and legal agreements.',
+        revealHeading: 'What British Ship Logs Miss',
+        revealsWhatChroniclesMiss:
+          'British lawyers claimed Australia had “no law” because it lacked paper deeds—yet carved message sticks prove complex diplomacy, borders, and permission protocols operated across Country.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'An isolated museum message stick without its spoken messenger cannot let outsiders translate its exact lost message—spoken words and wood always worked together.',
         whyItMatters:
-          'Challenges Eurocentric myths of “discovery” by showing how Cook’s voyage relied directly on Indigenous Pacific geographical knowledge.',
+          'Refutes the 1770 myth of an empty, lawless continent through tangible Indigenous diplomacy.',
       },
       {
         id: 'aus_02',
         tier: 2,
-        name: 'The Gweagal Bark Shield of Kamay (Botany Bay)',
-        date: '1770',
-        image: 'images/ks3_aus/aus_l1_b2_gweagal_bark_shield_botany_bay_1770.jpg',
-        archive: 'British Museum, London (Oc1978,Q.839)',
+        lessonIndex: 1,
+        name: 'Engraved Copper Convict Love Token',
+        date: 'c. 1787–1840',
+        lessonLink: 'Enquiry 2 · First Fleet & Penal Colony',
+        accreditationCue: 'Complete Enquiry 2 Quick Check (60%+) or Gap Fill',
+        image: 'images/australia/museum/aus_museum_convict_love_token.jpg',
+        archive: 'National Museum of Australia, Canberra (CC BY 3.0 AU)',
+        mysteryClues: [
+          { label: 'Material', value: 'Sanded copper British coin worn flat on a ship or hulk' },
+          { label: 'Technique', value: 'Hundreds of tiny hand-punched stipple dots forming ruled lines of text' },
+          { label: 'Inscription', value: '“WHEN THIS YOU SEE REMEMBER ME WHEN I AM FAR from the...”' },
+        ],
+        mysteryPrompt:
+          'Why did prisoners facing 15,000 miles of exile patiently rub old copper coins flat and punch farewell messages onto them dot by dot?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Official boarding passes issued by Portsmouth jailers before prisoners walked onto First Fleet hulks',
+            isMatch: false,
+            note: 'Prisoners made these illegally by defacing royal coinage themselves—not for officials, but for loved ones they feared never seeing again.',
+          },
+          {
+            id: 'b',
+            text: 'Heartfelt parting keepsakes (“leaden hearts”) pressed into wives’, mothers’, or sweethearts’ hands before a prisoner sailed away across the world',
+            isMatch: true,
+            note: 'Correct — convicts on hulks and transport ships scraped copper pennies smooth and stipple-punched affectionate verses to leave one lasting physical memory behind in Britain.',
+          },
+          {
+            id: 'c',
+            text: 'Early gold-rush weighing tokens minted in Ballarat during the 1850s',
+            isMatch: false,
+            note: 'Read the farewell rhyme—“WHEN I AM FAR”—which belongs to the painful moment of convict transportation.',
+          },
+        ],
         placard:
-          'Carved from red-mangrove wood and still carrying faint traces of white pipeclay pigment and a small central hole, this shield is associated with the first April 1770 encounter at Kamay (Botany Bay), when two Gweagal warriors stood on the beach to resist the landing of Cook’s crew.',
+          'Crafted by hand-punching hundreds of tiny dots across a smoothed Georgian copper penny, this convict love token reads: “WHEN THIS YOU SEE REMEMBER ME WHEN I AM FAR from the...” Known as “leaden hearts”, hundreds of these tokens survived in British families long after transported relatives vanished across the ocean.',
+        revealHeading: 'What Prison Ledgers Miss',
+        revealsWhatChroniclesMiss:
+          'Old Bailey trial records reduce convicts to crime numbers and sentences—this coin uncovers grief, literacy, craft, and enduring family love among Britain’s poorest outcasts.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'While this token proves deep emotional ties before sailing, the worn bottom line leaves the maker’s name, crime, and fate in Australia unknown.',
         whyItMatters:
-          'Stands as a powerful physical witness to First Nations sovereignty and resistance—and to ongoing debates over museum repatriation.',
+          'Restores human feeling and personal identity to convicts written off in official files as hardened felons.',
       },
       {
         id: 'aus_03',
         tier: 3,
-        name: 'Surgeon Arthur Bowes Smyth’s First Fleet Journal',
-        date: 'March 1787',
-        image: 'images/ks3_aus/aus_l2_s1_arthur_bowes_smyth_journal_1787.jpg',
-        archive: 'Mitchell Library, State Library of New South Wales',
+        lessonIndex: 1,
+        name: '1813 New South Wales Silver “Holey Dollar”',
+        date: '1813 (overstruck on 1796 Spanish dollar)',
+        lessonLink: 'Enquiry 2–3 · The Growing Colony',
+        accreditationCue: 'Complete Enquiry 2 Quiz (60%+)',
+        image: 'images/australia/museum/aus_museum_holey_dollar_1813.jpg',
+        archive: 'National Museum of Australia, Canberra (CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Outer Rim Text', value: '“CAROLUS IIII • DEI • GRATIA • 1796” (King Charles IV of Spain)' },
+          { label: 'Middle Punch', value: 'Neatly stamped hole cutting a coin cleanly out of the middle' },
+          { label: 'Inner Stamp', value: '“NEW SOUTH WALES • 1813” stamped round the milled hole' },
+        ],
+        mysteryPrompt:
+          'Why did Governor Lachlan Macquarie punch the middle out of 40,000 silver Spanish dollars in 1813—turning one coin into two?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'To stop merchants shipping silver coins straight out of cash-starved Sydney by stamping local Australian value into both ring and centre',
+            isMatch: true,
+            note: 'Exactly right — Sydney ran desperately short of coins because foreign traders drained all British cash. Defacing Spanish dollars into an outer Holey Dollar (5s) and inner “Dump” (15d) kept money circulating inside Australia.',
+          },
+          {
+            id: 'b',
+            text: 'Convicts drilled holes to thread Spanish silver coins onto shipboard chains as fines',
+            isMatch: false,
+            note: 'Notice the precision inner milling and official “NEW SOUTH WALES 1813” mint stamp—forged convict work could never produce crisp Royal mint lettering.',
+          },
+          {
+            id: 'c',
+            text: 'An early First Nations ceremonial shell ornament gifted to Governor Phillip in 1788',
+            isMatch: false,
+            note: 'Look at the date “1813” and Spanish silver rim dated “1796”—this was Australia’s very first official home-minted colonial coinage.',
+          },
+        ],
         placard:
-          'Written in neat ink aboard the transport ship Lady Penrhyn anchored at the Mother Bank off Portsmouth, Surgeon Arthur Bowes Smyth lists all eleven vessels of the First Fleet—noting “109 female convicts & 8 children” aboard his ship bound for New South Wales.',
+          'Because merchant ships drained coins out of early New South Wales, settlers bartered with rum and IOUs until Governor Macquarie ordered convicted forger William Henshall in 1813 to punch centres from 40,000 Spanish silver dollars. Stamped “NEW SOUTH WALES 1813”, the outer Holey Dollar was valued at five shillings while the punched centre “Dump” bought goods locally without leaving the colony.',
+        revealHeading: 'What Political Timelines Miss',
+        revealsWhatChroniclesMiss:
+          'Demonstrates how even a convict settlement lacking coins had to improvise its own sovereign currency—ironically hiring a transported forger to mint Australia’s first official money.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'One surviving silver Holey Dollar shows how colonial trade stabilised, yet tells us nothing about whether dispossessed First Nations people gained access to wages or cash.',
         whyItMatters:
-          'Preserves an intimate eyewitness ledger of the convict women, children, and sailors who endured the eight-month voyage to Sydney Cove.',
+          'Marks the moment a struggling penal camp invented Australia’s first distinctive currency.',
       },
       {
         id: 'aus_04',
         tier: 4,
-        name: 'Raffaello Carboni’s £2 Colony of Victoria Gold Licence',
-        date: '17 October 1854',
-        image: 'images/victoria_gold_licence_1854.jpg',
-        archive: 'Public Record Office Victoria, Melbourne',
+        lessonIndex: 3,
+        name: 'Fanny Cochrane Smith Wearing Palawa Shell Necklaces',
+        date: 'c. 1890s',
+        lessonLink: 'Enquiry 4 · Black War & Palawa Survival',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/australia/museum/aus_museum_fanny_cochrane_smith_shells.jpg',
+        archive: 'Tasmanian Archives / Libraries Tasmania (Public Domain)',
+        mysteryClues: [
+          { label: 'Subject', value: 'Studio portrait signed “Fanny C. Smith” at bottom border' },
+          { label: 'Adornment', value: 'Four shimmering coiled strands of tiny iridescent sea-shells around her neck' },
+          { label: 'Origin', value: 'Daughter of Wybalenna exile Sarah, who refused Victorian colonial extinction myths' },
+        ],
+        mysteryPrompt:
+          'Victorian textbooks claimed Truganini’s death in 1876 meant “no Tasmanian Aboriginal people remained”. How does this photograph overturn that lie?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'It shows a Palawa woman thriving decades later—wearing sacred maireener shell strands and recording traditional songs after Wybalenna',
+            isMatch: true,
+            note: 'Spot on — born at Wybalenna in 1834, Fanny Cochrane Smith kept Palawa shell-stringing alive, raised eleven children, and even recorded Tasmanian songs onto wax cylinders in 1899.',
+          },
+          {
+            id: 'b',
+            text: 'A fashion portrait of an English squatter’s wife photographed in London in 1838',
+            isMatch: false,
+            note: 'The four distinctive strands of iridescent Palawa shell necklaces identify a Tasmanian Aboriginal elder asserting proud cultural heritage.',
+          },
+          {
+            id: 'c',
+            text: 'Governor George Arthur’s proclamation portrait painted before the 1830 Black Line',
+            isMatch: false,
+            note: 'Studio photography did not even exist in 1830—this late-Victorian portrait directly answers colonial “extinction” myths.',
+          },
+        ],
         placard:
-          'Numbered 134 and signed by Commissioner G. A. Amos on 17 October 1854, this three-month £2 gold licence belonged to Italian writer and Ballarat digger Raffaello Carboni. Miners had to pay the steep fee whether they struck gold or not and produce the paper on demand during harsh police “licence hunts”.',
+          'Born at bleak Wybalenna camp on Flinders Island in 1834 during the Black War aftermath, Fanny Cochrane Smith proudly wears coiled traditional Tasmanian shell necklaces in this late-19th-century studio portrait. While British officials falsely proclaimed Palawa people extinct, she farmed in Tasmania, raised a large family, preserved sacred craft, and recorded Palawa language songs onto wax cylinders.',
+        revealHeading: 'What Governor Files Miss',
+        revealsWhatChroniclesMiss:
+          'Official Tasmanian dispatches wrote Palawa society off as vanished after Truganini—yet this portrait proves living women carried language, kinship, and shell artistry intact into the 20th century.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A posed formal studio portrait hides the daily racism, land hardship, and fierce fight for community recognition her descendants still faced.',
         whyItMatters:
-          'Pinpoints the exact everyday tax and policing grievance that ignited the Ballarat miners’ protest in late 1854.',
+          'Shatters the colonial extinction myth through visible Palawa strength and cultural continuity.',
       },
       {
         id: 'aus_05',
         tier: 5,
-        name: 'The Original Eureka Flag (Flag of the Southern Cross)',
-        date: 'December 1854',
-        image: 'images/ks3_aus/aus_l5_b2_eureka_flag_southern_cross_1854.jpg',
-        archive: 'Art Gallery of Ballarat / Eureka Centre',
+        lessonIndex: 4,
+        name: 'Victorian Alluvial Gold Nugget Specimen',
+        date: 'Mid-19th century',
+        lessonLink: 'Enquiry 5 · Gold Fever & Ballarat',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+)',
+        image: 'images/australia/museum/aus_museum_gold_nugget_victoria.jpg',
+        archive: 'Field Museum / Australian Goldfields Natural History Collection (CC BY 2.0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Solid heavy native metallic gold twisted by ancient riverbed gravel' },
+          { label: 'Texture', value: 'Coarse natural lumps, quartz pits, and flattened water-worn ridges' },
+          { label: 'Effect', value: 'Drew half a million hopefuls to Victoria—and made the 30s monthly tax look unbearable' },
+        ],
+        mysteryPrompt:
+          'Why did irregular nuggets like this shatter Australia’s old convict hierarchy in a single decade—while failing to protect Asian or Indigenous neighbours?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Payable alluvial gold lured 500,000 free migrants to Victoria, ended eastern convict transport, and sparked Eureka—yet bred jealous riots against Chinese teams',
+            isMatch: true,
+            note: 'Spot on — gold transformed Australia into a wealthy migrant society fighting for democratic votes at Eureka, yet fierce claim jealousy fuelled anti-Chinese riots at Lambing Flat.',
+          },
+          {
+            id: 'b',
+            text: 'Royal brass weights used by Sir Joseph Banks to measure botanical samples on HMS Endeavour',
+            isMatch: false,
+            note: 'Examine those rough, unmelted natural contours—this is raw alluvial river gold, never refined or cast in a workshop.',
+          },
+          {
+            id: 'c',
+            text: 'Ship ballast melted down by Governor Phillip during the 1789 Sydney starvation crisis',
+            isMatch: false,
+            note: 'Payable Victorian gold remained hidden for over sixty years after 1788 until 1851 strikes transformed the colonies.',
+          },
+        ],
         placard:
-          'Stitched from dark blue wool and white cotton stars representing the Southern Cross, this conserved surviving banner flew above the Ballarat diggers’ stockade on 3 December 1854 as miners swore “to stand truly by each other, and fight to defend our rights and liberties”.',
+          'Tumbled smooth inside ancient creeks on Wadawurrung and Dja Dja Wurrung Country, surface alluvial gold allowed ordinary diggers with pans, picks, and cradles to dream of instant freedom. After 1851, Victorian gold ended convict shipping to eastern Australia, paid for Melbourne’s railways, ignited Eureka’s ballot rebellion—and devastated Aboriginal waterways while sparking anti-Chinese goldfield violence.',
+        revealHeading: 'What Parliamentary Acts Miss',
+        revealsWhatChroniclesMiss:
+          'Statute books list licence fees and voting laws, whereas raw river gold captures the physical fever that transformed demographics, democracy, and racial tension together.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A gold specimen showcases the wealth most miners dreamed of—not the empty muddy shafts, debts, and licensed raids most diggers endured.',
         whyItMatters:
-          'Became an enduring emblem of Australian working-class democracy, accelerating abolition of the licence fee and the vote for miners.',
+          'Captures the twin engine of Australia’s 1850s demographic boom and bitter goldfields conflicts.',
       },
       {
         id: 'aus_06',
         tier: 6,
-        name: 'Day of Mourning & Protest Official Resolution Flyer',
-        date: '26 January 1938',
-        image: 'images/aus_day_of_mourning.jpg',
-        archive: 'State Library of New South Wales, Sydney',
+        isSynthesisExhibit: true,
+        lessonIndex: 4,
+        name: '“The Australian Abo Call” Newspaper (Issue No. 1)',
+        date: 'April 1938',
+        lessonLink: 'Enquiry 5 · Day of Mourning & Civil Rights',
+        accreditationCue: 'Unit Finale Synthesis Mystery',
+        image: 'images/australia/museum/aus_museum_abo_call_1938.jpg',
+        archive: 'State Library of New South Wales, Sydney (Public Domain)',
+        mysteryClues: [
+          { label: 'Publication', value: 'First national Indigenous civil-rights newspaper edited by J. T. Patten (April 1938)' },
+          { label: 'Demand', value: '“We ask for Education, Opportunity, and Full Citizen Rights” • “OUR TEN POINTS”' },
+          { label: 'Event Link', value: 'Reports the 26 January 1938 Day of Mourning protest conference in Sydney' },
+        ],
+        mysteryPrompt:
+          'Printed in April 1938 (Price 3d), edited by Jack Patten straight after the January Day of Mourning, demanding “Full Citizen Rights” and opposing the myth of an “inferior” race. How does this front page bind 1770, 1901, and 1992 together?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'First Nations campaigners launched their own printing press after 1938’s Day of Mourning to challenge 150 years of dispossession and 1901 Federation exclusion',
+            isMatch: true,
+            note: 'Genius deduction — printed in Sydney just months after the 26 January 1938 Day of Mourning, Patten’s newspaper turned Indigenous protest into organised national print, paving the road toward 1992’s Mabo victory.',
+          },
+          {
+            id: 'b',
+            text: 'A 1901 Federal leaflet explaining the European dictation test for incoming Asian migrants',
+            isMatch: false,
+            note: 'Look at the masthead—“THE VOICE OF THE ABORIGINES” (1938)—written BY Aboriginal leaders demanding citizen equality and education.',
+          },
+          {
+            id: 'c',
+            text: 'Governor Lachlan Macquarie’s 1813 newspaper announcing silver Holey Dollar coins in Sydney',
+            isMatch: false,
+            note: 'The 1938 date and explicit Ten Points civil rights programme place this firmly at the dawn of modern Aboriginal political organising.',
+          },
+        ],
         placard:
-          'Distributed by Aborigines Progressive Association leaders Jack Patten and William Ferguson on the 150th anniversary of the First Fleet landing, this flyer summoned Indigenous delegates to the Australian Hall in Sydney to protest 150 years of dispossession and demand “full citizen status and equality within the community”.',
+          'Edited in Sydney by Aborigines Progressive Association leader John Thomas (Jack) Patten in April 1938—weeks after the landmark 26 January Day of Mourning—this monthly newspaper gave First Nations campaigners an independent national voice. Calling for “Education, Opportunity, and Full Citizen Rights”, its Ten Points challenged child removals, state protection boards, and 150 years of colonial dispossession.',
+        revealHeading: 'What Settler Papers Miss',
+        revealsWhatChroniclesMiss:
+          'Mainstream white newspapers treated January 1938 as a cheerful 150th birthday—Patten’s front page shows First Nations activists seizing print itself to demand equality across the whole continent.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'This bold April 1938 first edition shows what urban campaigners demanded in Sydney, but cannot alone measure the decades of quiet survival and remote court battles needed before 1992.',
         whyItMatters:
-          'Connects the colonial history of 1770–1901 to the organised First Nations civil rights movement challenging exclusion under Federation.',
+          'Unites Cook’s 1770 claim, 1901 exclusion, the 1938 Day of Mourning, and Eddie Mabo’s 1992 triumph into one continuous First Nations struggle.',
       },
     ],
   },

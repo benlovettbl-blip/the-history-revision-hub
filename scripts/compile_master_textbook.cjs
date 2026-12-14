@@ -2211,7 +2211,7 @@ async function buildUnitHtml(cfg) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
   <style>${css}${
-    cfg.unitId === 'water_and_sanitation'
+    ['water_and_sanitation', 'australia'].includes(cfg.unitId)
       ? `
     .page-cover .cover-top-bar,
     .page-cover .cover-top-bar *,
@@ -2365,7 +2365,7 @@ async function calibrateAndAuditInBrowser(page) {
 
       const isSpreadPart1 = isSpread && secs.length <= 2;
       const minPt = isSpread ? 10.6 : isKs2 ? 10.8 : 9.2;
-      const maxPt = isSpreadPart1 ? 14.6 : isSpread ? 14.0 : isKs2 ? 13.8 : 12.6;
+      const maxPt = isSpreadPart1 ? 15.2 : isSpread ? 14.2 : isKs2 ? 13.8 : 12.6;
 
       const applyState = (st) => {
         paras.forEach((p) => {
@@ -2469,17 +2469,17 @@ async function calibrateAndAuditInBrowser(page) {
           step++;
         }
 
-        // Micro-tuner Stage 2: Sparse-Page Editorial Measure (ONLY for spreads when clearance > 48px)
+        // Micro-tuner Stage 2: Sparse-Page Editorial Measure (ONLY for spreads when clearance > 26px)
         if (isSpread) {
           step = 0;
           while (step < 34) {
             const m = measureState();
-            if (m.clearance <= 48 || m.pageOverflow > 0.5 || m.horizOverflow > 2) break;
+            if (m.clearance <= 26 || m.pageOverflow > 0.5 || m.horizOverflow > 2) break;
             const next = {
               ...cur,
               padX: 0,
               colGap: Math.min(10.0, (cur.colGap || 8.0) + 0.15),
-              padTop: Math.min(18.0, cur.padTop + 0.6),
+              padTop: Math.min(24.0, cur.padTop + 0.6),
               lh: Math.min(1.96, cur.lh + 0.01),
               pMb: Math.min(26.0, cur.pMb + 0.4),
               secMb: Math.min(38.0, cur.secMb + 0.6),

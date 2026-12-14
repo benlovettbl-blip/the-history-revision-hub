@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T23:58:22.315Z",
+  "updatedAt": "2026-12-14T00:01:48.573Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -2412,11 +2412,11 @@
       "uploadedAt": "2026-12-13T10:31:50.538Z"
     },
     "pdfs/australia_pupil_workbook.pdf": {
-      "sha256": "0e0b099bc49b4d51c15ac27d2d11a1e0b363cd08c81986effbf3764a1237b8a0",
-      "md5": "afb382feb15c9fe81d6e22cec1048150",
-      "bytes": 5095263,
-      "mtimeMs": 1797205779684,
-      "uploadedAt": "2026-12-13T23:52:21.774Z"
+      "sha256": "6ba613b3fe8ac78f0cafc403ff8ff40a8902e45da4effaa8eb0b33d04f7ea697",
+      "md5": "fc75120a5cd35bf4eb63e2f6c0d511f5",
+      "bytes": 5095833,
+      "mtimeMs": 1797206332817,
+      "uploadedAt": "2026-12-14T00:01:48.384Z"
     },
     "pdfs/australia_retrieval_answer_key.pdf": {
       "sha256": "c91563dd5c55104ec92e443b337c71005af7b1356a98b1b5c427548e61a733b9",
@@ -2433,11 +2433,11 @@
       "uploadedAt": "2026-12-12T13:56:21.908Z"
     },
     "pdfs/australia_textbook.pdf": {
-      "sha256": "082ef643d88bfbe5d64c5379af0640d7f636440128d2eb4dc82c2e60e41bad70",
-      "md5": "a669292a299d4d943b175036758c325b",
+      "sha256": "0b218cce09a6986e6f82971e21986f2bb604f6c520f59774b88c2ec189dcbfbd",
+      "md5": "a6a4741884f781debb347e06dfa83908",
       "bytes": 2647112,
-      "mtimeMs": 1797205797520,
-      "uploadedAt": "2026-12-13T23:52:21.678Z"
+      "mtimeMs": 1797206350235,
+      "uploadedAt": "2026-12-14T00:01:48.318Z"
     },
     "pdfs/australia_scheme_of_work.pdf": {
       "sha256": "668851289bf52af373805f7f9d7f8da54c0cb6ae31ac77f9eec97f5c1f94f77e",
@@ -2447,25 +2447,25 @@
       "uploadedAt": "2026-12-11T13:18:10.065Z"
     },
     "pdfs/australia/australia_lesson_03_workbook.pdf": {
-      "sha256": "7682f9252db862a4c074bc0770ee1807efce7f6afca60a7ee3c77037ffa8d525",
-      "md5": "9e3811ff13f719c265e5d2c867938f73",
+      "sha256": "9a15364ced0d7b8e34873360d7d3c12af00d6d8714dbf183e508dfd7cb153ea5",
+      "md5": "9ea851d3db7f3089427b3b30d0fe899b",
       "bytes": 1384741,
-      "mtimeMs": 1797205784191,
-      "uploadedAt": "2026-12-13T23:52:21.645Z"
+      "mtimeMs": 1797206336864,
+      "uploadedAt": "2026-12-14T00:01:48.302Z"
     },
     "pdfs/australia/australia_lesson_02_workbook.pdf": {
-      "sha256": "eee76f8c44c18f98a0cbd221310b16cd332a1dd179b34ba2a89d9bddd9733600",
-      "md5": "bf6ba3991dd753ec354988077a848f35",
-      "bytes": 696963,
-      "mtimeMs": 1797205783445,
-      "uploadedAt": "2026-12-13T23:52:21.774Z"
+      "sha256": "5a4555686e925c6d764d5199e9fbced8a42d4654ab435559d5845ecd23bdcc83",
+      "md5": "8fdc4698d1b0c99f1f744ccba835cb6c",
+      "bytes": 697670,
+      "mtimeMs": 1797206336086,
+      "uploadedAt": "2026-12-14T00:01:48.303Z"
     },
     "pdfs/australia/australia_lesson_04_workbook.pdf": {
-      "sha256": "4e545d8b77fdec88b92da57c33287b2bd2468219d1a51d4b55495585717fafd1",
-      "md5": "1fe9981c246a2da9114bef126172c4f0",
-      "bytes": 687479,
-      "mtimeMs": 1797205784904,
-      "uploadedAt": "2026-12-13T23:52:21.818Z"
+      "sha256": "0868ce5a176f8b7006aee8d42f9858bf8306b0a5bf43ff93e7e678301ea83031",
+      "md5": "847740c0fb48b81fed3c4a7137143be6",
+      "bytes": 688273,
+      "mtimeMs": 1797206337732,
+      "uploadedAt": "2026-12-14T00:01:48.205Z"
     },
     "pdfs/australia/australia_Guided_Quick_Story_Pack.pdf": {
       "sha256": "3ecdd5565c9510667a5b890989338c1de49446d0eafd8033d82375f28b622d1b",
@@ -2475,11 +2475,11 @@
       "uploadedAt": "2026-12-09T23:54:41.602Z"
     },
     "pdfs/australia/australia_lesson_05_workbook.pdf": {
-      "sha256": "345a1ef87ffa66f3669f16eafb7f768184eac80fb8b916e26e0da38e67d5fba2",
-      "md5": "e201f768a94ffe8ad03137d663047458",
-      "bytes": 625897,
-      "mtimeMs": 1797205785548,
-      "uploadedAt": "2026-12-13T23:52:21.679Z"
+      "sha256": "4b808d05b8fc0450f1083c1c96177a3919290ca00ee1247dfb4b6acb32289a2a",
+      "md5": "4cf71fee3af041ca61c0bf18b9f7caa8",
+      "bytes": 626781,
+      "mtimeMs": 1797206338398,
+      "uploadedAt": "2026-12-14T00:01:48.285Z"
     },
     "pdfs/callsign_archive/callsign_archive_source_bibliography.pdf": {
       "sha256": "2e35caf99c4cc426b1075657642cfbafbfe80d616416a9f3386a8b503ba58501",
@@ -2489,11 +2489,11 @@
       "uploadedAt": "2026-12-09T23:54:41.662Z"
     },
     "pdfs/australia/australia_lesson_01_workbook.pdf": {
-      "sha256": "d74fb9d0c6ff898d204d8a2e43f0a42cf58e23dd0f5d2b8b59820f2b892c144d",
-      "md5": "6cea332eacbd52c4076a88eca3b8ce8a",
-      "bytes": 675025,
-      "mtimeMs": 1797205782737,
-      "uploadedAt": "2026-12-13T23:52:21.690Z"
+      "sha256": "9928fcd4d01f15df269afa01f0f1d48af445cff955d63ca59084be783531f647",
+      "md5": "83e8365220f76eee03988e8543a22c68",
+      "bytes": 675889,
+      "mtimeMs": 1797206335367,
+      "uploadedAt": "2026-12-14T00:01:48.316Z"
     },
     "pdfs/australia/australia_source_bibliography.pdf": {
       "sha256": "96f539c71f75cfb6ac387457512558188a1e7deb78e7785669c3f3fe96478ba4",
@@ -12765,11 +12765,11 @@
       "uploadedAt": "2026-12-11T22:54:19.497Z"
     },
     "pdfs/australia_pupil_workbook_markscheme.pdf": {
-      "sha256": "d60aa0fa858e9685dae0627091809baf9f31231af762d3be038ca064347dfd77",
-      "md5": "2f072628757c6b1dd34320e331bfde33",
-      "bytes": 1060846,
-      "mtimeMs": 1797205169625,
-      "uploadedAt": "2026-12-13T23:52:21.611Z"
+      "sha256": "776341ed858d9c512e337d203190292db67806791bb433a53aa372ec3ac572cd",
+      "md5": "6a11ae67a492d21c1d15c9f3fefe5c04",
+      "bytes": 1059950,
+      "mtimeMs": 1797206390877,
+      "uploadedAt": "2026-12-14T00:01:48.056Z"
     },
     "pdfs/first_british_empire_pupil_workbook_markscheme.pdf": {
       "sha256": "7f2d8be1d791e3969c2790becc8197650530d192d279302885ac6c9b4106fe95",
@@ -13808,11 +13808,11 @@
       "uploadedAt": "2026-12-13T20:45:00.640Z"
     },
     "pdfs/australia/australia_pupil_workbook.pdf": {
-      "sha256": "0e0b099bc49b4d51c15ac27d2d11a1e0b363cd08c81986effbf3764a1237b8a0",
-      "md5": "afb382feb15c9fe81d6e22cec1048150",
-      "bytes": 5095263,
-      "mtimeMs": 1797205779684,
-      "uploadedAt": "2026-12-13T23:52:22.013Z"
+      "sha256": "6ba613b3fe8ac78f0cafc403ff8ff40a8902e45da4effaa8eb0b33d04f7ea697",
+      "md5": "fc75120a5cd35bf4eb63e2f6c0d511f5",
+      "bytes": 5095833,
+      "mtimeMs": 1797206332817,
+      "uploadedAt": "2026-12-14T00:01:48.573Z"
     }
   }
 }

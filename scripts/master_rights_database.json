@@ -35322,6 +35322,83 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:Imperial_Federation,_Map_of_the_World_Showing_the_Extent_of_the_British_Empire_in_1886_(levelled).jpg",
           "rights_status": "Public Domain (Creator died > 70 years ago; CDPA 1988)",
           "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/australia/museum/aus_museum_message_stick.jpg",
+          "artifact_title": "Carved Hardwood Aboriginal Message Stick",
+          "date": "19th–early 20th century",
+          "creator": "First Nations maker (unrecorded)",
+          "repository": "National Museum of Australia, Canberra",
+          "accession_id": "NMA 1985.0002.0300",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Nma-55792463-031-wm-vs1_o3_1100.jpg",
+          "rights_status": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/australia/museum/aus_museum_convict_love_token.jpg",
+          "artifact_title": "Engraved Copper Convict Love Token (“When This You See Remember Me”)",
+          "date": "c. 1787–1840",
+          "creator": "Dragi Markovic (photographer) / Transported convict maker",
+          "repository": "National Museum of Australia, Canberra",
+          "accession_id": "NMA ci20061736-002",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Nma.img-ci20061736-002-ei-vs1.jpg",
+          "rights_status": "Creative Commons Attribution 3.0 Australia (CC BY 3.0 AU)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/australia/museum/aus_museum_holey_dollar_1813.jpg",
+          "artifact_title": "1813 New South Wales Silver “Holey Dollar” (Overstruck on 1796 Spanish Dollar)",
+          "date": "1813",
+          "creator": "William Henshall / Deon Rohmursanto (photographer)",
+          "repository": "National Museum of Australia, Canberra",
+          "accession_id": "NMA 1813 Holey Dollar",
+          "source_url": "https://commons.wikimedia.org/wiki/File:1813_New_South_Wales_holey_dollar_obverse.jpg",
+          "rights_status": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/australia/museum/aus_museum_fanny_cochrane_smith_shells.jpg",
+          "artifact_title": "Studio Portrait of Fanny Cochrane Smith Wearing Traditional Tasmanian Shell Necklaces",
+          "date": "c. 1890s",
+          "creator": "Unrecorded photographer (Tasmania)",
+          "repository": "Tasmanian Archives / Libraries Tasmania",
+          "accession_id": "Tasmanian Archives AUTAS001124",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Fanny_Cochrane_Smith.jpg",
+          "rights_status": "Public Domain (Created pre-1925 / Copyright Expired — CDPA 1988)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/australia/museum/aus_museum_gold_nugget_victoria.jpg",
+          "artifact_title": "Natural Alluvial Gold Nugget Specimen from Australia",
+          "date": "19th century specimen",
+          "creator": "Wikimedia photographer (James St. John)",
+          "repository": "Field Museum of Natural History (Display)",
+          "accession_id": "FMNH Australia Gold Specimen 4",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg",
+          "rights_status": "Creative Commons Attribution 2.0 Generic (CC BY 2.0)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/australia/museum/aus_museum_abo_call_1938.jpg",
+          "artifact_title": "The Australian Abo Call: The Voice of the Aborigines, Issue No. 1 (April 1938)",
+          "date": "April 1938",
+          "creator": "John Thomas (Jack) Patten (Editor), Aborigines Progressive Association",
+          "repository": "State Library of New South Wales, Sydney",
+          "accession_id": "SLNSW a1903001",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Australian_Abo_Call_April_1938_a1903001.jpg",
+          "rights_status": "Public Domain (Government / Expired Copyright — SLNSW PD)",
+          "commercial_use_permitted": true
+        },
+        {
+          "asset_path": "/images/australia/maps/aus_enq2_first_fleet_sydney_mono.svg",
+          "artifact_title": "Blank Two-Panel Monochrome Outline Map: First Fleet Voyage Ocean Canvas & Sydney Coastline Inset",
+          "date": "2026",
+          "creator": "HistoryStep Cartography (Natural Earth 1:50m & 1:10m Vector Geometry)",
+          "repository": "HistoryStep Original Workbook Cartography",
+          "accession_id": "HS-MAP-AUS-ENQ2-MONO",
+          "source_url": "https://historystep.co.uk/",
+          "rights_status": "HistoryStep Original Educational Artwork (Full Commercial Rights)",
+          "commercial_use_permitted": true
         }
       ]
     },

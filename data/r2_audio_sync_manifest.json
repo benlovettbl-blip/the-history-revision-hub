@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T22:05:01.610Z",
+  "updatedAt": "2026-12-13T23:30:05.103Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -4225,11 +4225,11 @@
       "uploadedAt": "2026-12-06T08:27:43.344Z"
     },
     "audio/lessons/australia/lesson_1_b1.mp3": {
-      "sha256": "b9ab2f00be7e45fbd09c175d070db53d581edbbcca2cc05803e050b0ffda859a",
-      "md5": "f2bd662164639f5a7d82d40b045fb35c",
-      "bytes": 211724,
-      "mtimeMs": 1795996709399,
-      "uploadedAt": "2026-11-30T09:23:33.289Z"
+      "sha256": "92741cb421fcbd7dfc149c00b06cde219ef1ffbe626b8e566880d6bd4360446a",
+      "md5": "971813912f7db7900b588aec3728248b",
+      "bytes": 154988,
+      "mtimeMs": 1797204380320,
+      "uploadedAt": "2026-12-13T23:30:04.814Z"
     },
     "audio/lessons/aqa_germany/timings.json": {
       "sha256": "0f98aaa54d74c64729638e6596540155be2cfd1fca356e4e341cf9e7444c3bb1",
@@ -4239,11 +4239,11 @@
       "uploadedAt": "2026-12-12T22:30:38.222Z"
     },
     "audio/lessons/australia/lesson_1_b2.mp3": {
-      "sha256": "33dd4c8d80f821480ef22a5595bb0710a58633c20dfe71cc86f883f113b38411",
-      "md5": "ad568352176e5de0c290d40d362955a2",
-      "bytes": 219788,
-      "mtimeMs": 1795996709944,
-      "uploadedAt": "2026-11-30T09:23:33.308Z"
+      "sha256": "443cbdbeb1daeda2544e80623d32f6794d3616044124c3f5ae534fbc1ea985d0",
+      "md5": "97f78f8fbdd84d3c742d0d00487c82e8",
+      "bytes": 165836,
+      "mtimeMs": 1797204381023,
+      "uploadedAt": "2026-12-13T23:30:04.882Z"
     },
     "audio/lessons/aqa_germany/lesson_7_b2.mp3": {
       "sha256": "0d1b736c1224a8a300c95260a25875a1471f438e3a415d47069714eb52f4ed72",
@@ -4267,172 +4267,172 @@
       "uploadedAt": "2026-11-30T09:23:33.325Z"
     },
     "audio/lessons/australia/lesson_1_b4.mp3": {
-      "sha256": "aa9258b0471d2296c6fde945e26c49ec55e5f77dd6cc48cf580d9574c599c897",
-      "md5": "ea0208ba96b983928c2c0204288646b3",
-      "bytes": 197516,
-      "mtimeMs": 1795996710908,
-      "uploadedAt": "2026-11-30T09:23:33.337Z"
+      "sha256": "1510d9389d24a41cdfba4ed02f4fd5482ea303a99622929d68ea8304feb8f0ae",
+      "md5": "734f9e0abc3ceddad0229c4d9f9c624c",
+      "bytes": 171692,
+      "mtimeMs": 1797204382303,
+      "uploadedAt": "2026-12-13T23:30:04.807Z"
     },
     "audio/lessons/australia/lesson_1_b3.mp3": {
-      "sha256": "35d5743e5f9b33ddfda7b59831f64a6f1b06145efa9007429be3582716ad59d3",
-      "md5": "166cce353699b778f1c04492e9e69d2a",
-      "bytes": 209420,
-      "mtimeMs": 1795996710438,
-      "uploadedAt": "2026-11-30T09:23:33.351Z"
+      "sha256": "21e5acdf56f41b5bc6761d972bf2afe5f49cbc0451def908996a9ba36ab3956b",
+      "md5": "bcc79dddc2ccb4517c500561d469beb5",
+      "bytes": 166412,
+      "mtimeMs": 1797204381663,
+      "uploadedAt": "2026-12-13T23:30:04.811Z"
     },
     "audio/lessons/australia/lesson_1_b5.mp3": {
-      "sha256": "f97e3b416b16b1e8a17e2cf8b6801b08d95213d1b24a2746739cf3b1ff30f140",
-      "md5": "b7f3a6052cfab7b0a26e3903e4b00a1f",
-      "bytes": 208940,
-      "mtimeMs": 1795996711400,
-      "uploadedAt": "2026-11-30T09:23:33.361Z"
+      "sha256": "5b1a166d2a5dd4aca8ca4d252f6bb63819ec75d706b08959631e32f965dc63aa",
+      "md5": "31c76c47b5bf42807baba43c05f56fc4",
+      "bytes": 185804,
+      "mtimeMs": 1797204382865,
+      "uploadedAt": "2026-12-13T23:30:04.846Z"
     },
     "audio/lessons/australia/lesson_2_b3.mp3": {
-      "sha256": "2629e2cbd04f6b59b192a9a95a962b2ffbd80a339bf0d462d6e7d15c7eea6ad3",
-      "md5": "1e1b7b15fc6f5b6202efe915443de897",
-      "bytes": 219500,
-      "mtimeMs": 1795996713000,
-      "uploadedAt": "2026-11-30T09:23:33.369Z"
+      "sha256": "52c6afa55d6aeb12ad39852a9e342f2caa4fcda078b885f501bb34b07e5e01c8",
+      "md5": "c91bc12038dccc65a3000f459d8b1e94",
+      "bytes": 171596,
+      "mtimeMs": 1797204385081,
+      "uploadedAt": "2026-12-13T23:30:04.774Z"
     },
     "audio/lessons/australia/lesson_2_b2.mp3": {
-      "sha256": "4b477bf5ccd3740f744ea905dd5163c83b59f93def962d61575f0b0b11880d88",
-      "md5": "4e45ed3b7398e3e8a90610b4aad03421",
-      "bytes": 209708,
-      "mtimeMs": 1795996712433,
-      "uploadedAt": "2026-11-30T09:23:33.375Z"
+      "sha256": "1a2a238c7eae85809cee58951062c239968482bf2422dd2577c7b70c1d878835",
+      "md5": "e192d0cf88af6b6528eccce1c1351a48",
+      "bytes": 166604,
+      "mtimeMs": 1797204384561,
+      "uploadedAt": "2026-12-13T23:30:04.877Z"
     },
     "audio/lessons/australia/lesson_2_b1.mp3": {
-      "sha256": "cedd7e79230741e94dc9bde3b3e8e8a661b0b0455d8388263a6758a03098293c",
-      "md5": "ee268840d0527e887561bfffab1f7158",
-      "bytes": 220556,
-      "mtimeMs": 1795996711938,
-      "uploadedAt": "2026-11-30T09:23:33.379Z"
+      "sha256": "bbf939222831cf89a50e960e9f25272d799d154596325f2cf278ccb81f1e348c",
+      "md5": "92f885a4a84ed5f12247182a0c33669c",
+      "bytes": 177356,
+      "mtimeMs": 1797204383476,
+      "uploadedAt": "2026-12-13T23:30:04.777Z"
     },
     "audio/lessons/australia/lesson_1_prologue.mp3": {
-      "sha256": "ae87583beb5be9497b4dea919537cf3ff1708e6ea0f819b4fd586d4893b19256",
-      "md5": "f7065a2737d9de630dc26cc4e0fddea2",
-      "bytes": 88940,
-      "mtimeMs": 1797113696794,
-      "uploadedAt": "2026-12-12T22:30:38.727Z"
+      "sha256": "d78b03b8868a66cb55662949707f5797f9cfe61ce67b859aebd890145ebc3d99",
+      "md5": "92932a1d8e5df98bd23bdb445d8c5925",
+      "bytes": 71852,
+      "mtimeMs": 1797204580354,
+      "uploadedAt": "2026-12-13T23:30:04.801Z"
     },
     "audio/lessons/australia/lesson_2_prologue.mp3": {
-      "sha256": "b8860b8d1819ceb2f963f073158a01084c99585d5a6dba259256f4c8abb2823e",
-      "md5": "48e7372ab65783a3cb85153350952358",
-      "bytes": 103628,
-      "mtimeMs": 1797113697352,
-      "uploadedAt": "2026-12-12T22:30:38.721Z"
+      "sha256": "6b0cf19e9b827ed768643e15ca3172c6efd1bf59e4d3b60bdf78a1ace87336e7",
+      "md5": "93dfbcfd5dda8be13963c7797cd1166d",
+      "bytes": 77516,
+      "mtimeMs": 1797204589017,
+      "uploadedAt": "2026-12-13T23:30:04.823Z"
     },
     "audio/lessons/australia/lesson_3_b3.mp3": {
-      "sha256": "bd7e09d03b254770b5fe48dc519196f360ae6751807fc12b021c3759fe1a5a50",
-      "md5": "0b5b0dba77a18bf79e536661479c206f",
-      "bytes": 217772,
-      "mtimeMs": 1795996715677,
-      "uploadedAt": "2026-11-30T09:23:33.392Z"
+      "sha256": "3f0771c2a6cf88c15f8618f76104b3e46d4c46e87a15e69d8f783dd0ed8374e1",
+      "md5": "0f9a34c24d7f4eb2b1e8144240d5009a",
+      "bytes": 183020,
+      "mtimeMs": 1797204387986,
+      "uploadedAt": "2026-12-13T23:30:04.827Z"
     },
     "audio/lessons/australia/lesson_3_b1.mp3": {
-      "sha256": "daa46c0e7bd632fa13f85a509291e198f140e544667382d837402a045446d01f",
-      "md5": "928e51620e4f10bf572fbc22d1cb8eb5",
-      "bytes": 230156,
-      "mtimeMs": 1795996714616,
-      "uploadedAt": "2026-11-30T09:23:33.404Z"
+      "sha256": "ebf23631b6de8647cd886508f13f2ed2cbd63344ec0f0468785e14aeeb54690b",
+      "md5": "d8cb0c2d49476c472e2094b50e1b1363",
+      "bytes": 189260,
+      "mtimeMs": 1797204386677,
+      "uploadedAt": "2026-12-13T23:30:04.818Z"
     },
     "audio/lessons/australia/lesson_2_b5.mp3": {
-      "sha256": "5150f34a12b889471a291bd45fe66864d4b549b5d9fe182721565bc45b65f16b",
-      "md5": "ea87a0a7f9461428d42a4a093df94c48",
-      "bytes": 213548,
-      "mtimeMs": 1795996714058,
-      "uploadedAt": "2026-11-30T09:23:33.422Z"
+      "sha256": "5ce9fcde968068f1fbe63d0e2958db1bb7d9468b040de80d64e1d895b921e043",
+      "md5": "42c51e57091aaf5a7e6214f7e5dc2726",
+      "bytes": 175436,
+      "mtimeMs": 1797204386145,
+      "uploadedAt": "2026-12-13T23:30:04.788Z"
     },
     "audio/lessons/australia/lesson_3_b2.mp3": {
-      "sha256": "b7d1820115970c882ad549c887420d7e09916fe0357c9b9f00699f6ef614cd29",
-      "md5": "e55ed2a867640df01c8d82163afd5169",
-      "bytes": 216236,
-      "mtimeMs": 1795996715230,
-      "uploadedAt": "2026-11-30T09:23:33.429Z"
+      "sha256": "18c74a097693d533cd90e76484921bafca6b7b0a881a8cf573d9205e32e525a3",
+      "md5": "0746441baf3b42596cd39a41792dfe81",
+      "bytes": 164684,
+      "mtimeMs": 1797204387332,
+      "uploadedAt": "2026-12-13T23:30:04.861Z"
     },
     "audio/lessons/australia/lesson_3_b4.mp3": {
-      "sha256": "35ceeb3cb5331bc7ea6306dec71337e9edc00e5dcb1a4aab78f45ddabb92eec5",
-      "md5": "ed237f6dd3632a73fe70c6c29d90c0f2",
-      "bytes": 215948,
-      "mtimeMs": 1795996716144,
-      "uploadedAt": "2026-11-30T09:23:33.436Z"
+      "sha256": "15529dea2fd5832691d76ac4d7ac7aacdf4129d0317ed3f085fcb9e5f4417405",
+      "md5": "b3cc0449a3511ae5e480f70337c13001",
+      "bytes": 187916,
+      "mtimeMs": 1797204388523,
+      "uploadedAt": "2026-12-13T23:30:04.830Z"
     },
     "audio/lessons/australia/lesson_2_b4.mp3": {
-      "sha256": "5bf062fd1d88414c14d425711af924609cf7999ebd563e2b212b780569868d29",
-      "md5": "2cb6952b5ebf839d7df68d258f5502fa",
-      "bytes": 226892,
-      "mtimeMs": 1795996713590,
-      "uploadedAt": "2026-11-30T09:23:33.440Z"
+      "sha256": "bbeb479ab9b1faa09db3812c948ae60ee98405431da043dd5837b17311eb2939",
+      "md5": "72b241b4355f32b107fe2d50db723977",
+      "bytes": 175628,
+      "mtimeMs": 1797204385624,
+      "uploadedAt": "2026-12-13T23:30:04.834Z"
     },
     "audio/lessons/australia/lesson_4_b1.mp3": {
-      "sha256": "cc29605367db2ea0fb25a118ed50a32da4cefaac8dd53a203fe6ac37d61d4730",
-      "md5": "d2b897199d959f7e2fe6dac74b6e6d6c",
-      "bytes": 230060,
-      "mtimeMs": 1795996653848,
-      "uploadedAt": "2026-11-30T09:23:33.445Z"
+      "sha256": "8e8592a945a9d0f14fa24cd57ae934c3c00e14b29eecf504c439cc51c365d9dc",
+      "md5": "661de84ef5cd0e6379eeac2f6535c9ca",
+      "bytes": 152396,
+      "mtimeMs": 1797204337869,
+      "uploadedAt": "2026-12-13T23:30:04.965Z"
     },
     "audio/lessons/australia/lesson_3_prologue.mp3": {
-      "sha256": "0a81286eba1ef6cc07b6bd42a042d872e480be56cbdfecc2aa0cdcb3060b4f1d",
-      "md5": "4bade03ee184341354f711490688337c",
-      "bytes": 93548,
-      "mtimeMs": 1797113698081,
-      "uploadedAt": "2026-12-12T22:30:38.763Z"
+      "sha256": "fddf815ec523b7404d41b8fec617698ad63faadab9a3e93695eea4a1d1e14eaa",
+      "md5": "d24e4077443effeab31c6c9df566a370",
+      "bytes": 77420,
+      "mtimeMs": 1797204591685,
+      "uploadedAt": "2026-12-13T23:30:04.943Z"
     },
     "audio/lessons/australia/lesson_4_b2.mp3": {
-      "sha256": "7890127aa9b2348028e2a44aa7380002352acabbe31b2a7696bde3eb81b0e72d",
-      "md5": "42a4d7740425d2937040b9a88649b68a",
-      "bytes": 219692,
-      "mtimeMs": 1795996654351,
-      "uploadedAt": "2026-11-30T09:23:33.457Z"
+      "sha256": "d31c86c8012e0ad7c49088cedc98c04bc710bae73e3769e97d6941f14fb45fcc",
+      "md5": "0e15958006beb3d22ca84fb613e3086c",
+      "bytes": 160556,
+      "mtimeMs": 1797204340749,
+      "uploadedAt": "2026-12-13T23:30:04.965Z"
     },
     "audio/lessons/australia/lesson_3_b5.mp3": {
-      "sha256": "bd64d8f4880824e08c03a449244543a6134e065a33f0c2393468587a1114998d",
-      "md5": "af94610bac493e627bf5c1bd5f090000",
-      "bytes": 214028,
-      "mtimeMs": 1795996716591,
-      "uploadedAt": "2026-11-30T09:23:33.462Z"
+      "sha256": "4794971e8f6b29dbf1346a3b948f94f8ce273d6675c599690fe137682eb20ea4",
+      "md5": "2dc26b8067afbc83910f3e443f6d49fa",
+      "bytes": 179948,
+      "mtimeMs": 1797204389042,
+      "uploadedAt": "2026-12-13T23:30:05.103Z"
     },
     "audio/lessons/australia/lesson_4_b4.mp3": {
-      "sha256": "d7fc0fa340f29bfb8132e1826b34b15e197c059920f8769ad6355068758eed6a",
-      "md5": "ed62116689a8c4f967af6992d2516627",
-      "bytes": 238412,
-      "mtimeMs": 1795996655378,
-      "uploadedAt": "2026-11-30T09:23:33.466Z"
+      "sha256": "b1219291f594e32a4ab7aa58c8c74f46f42697c600f0f1e43de1eb3e2b429c93",
+      "md5": "b5bbbc46bb0d946090978d1412936d80",
+      "bytes": 173804,
+      "mtimeMs": 1797204344251,
+      "uploadedAt": "2026-12-13T23:30:05.031Z"
     },
     "audio/lessons/australia/lesson_4_prologue.mp3": {
-      "sha256": "6a24d8f6bcc1cc33aaac2dcb6ba7af6e79e2e9466eeeb56b87ac332ecc5ce72b",
-      "md5": "41e0753eab034d816b924e7082e60ec9",
-      "bytes": 96332,
-      "mtimeMs": 1797113698735,
-      "uploadedAt": "2026-12-12T22:30:38.831Z"
+      "sha256": "9962fef4110ae320476b153a3510df519b7a158aad5d7ec2adeefd96aee0b75f",
+      "md5": "118d2b75004b20ad1e032e826c224541",
+      "bytes": 85292,
+      "mtimeMs": 1797204593684,
+      "uploadedAt": "2026-12-13T23:30:04.979Z"
     },
     "audio/lessons/australia/lesson_4_b5.mp3": {
-      "sha256": "1ce329b322a882457138135baffb42a37c9b3f1b0c631bb56cb64e96444bc66d",
-      "md5": "6231adf4b1450c95c584ae117de15ae3",
-      "bytes": 202988,
-      "mtimeMs": 1795996655811,
-      "uploadedAt": "2026-11-30T09:23:33.486Z"
+      "sha256": "1b913d03bf0ccffd4dd1864f211c4035be6f54290f8bde98d0f2968cae21af1c",
+      "md5": "665ad2365809d3efbfa559c67112dcff",
+      "bytes": 202220,
+      "mtimeMs": 1797204345666,
+      "uploadedAt": "2026-12-13T23:30:04.997Z"
     },
     "audio/lessons/australia/lesson_5_b3.mp3": {
-      "sha256": "81d5fa71d4a734047c15f5a0fb92a147eb366a177231eab33afa225f05d7a844",
-      "md5": "8756f788e6e80741f7f11f3d59afeaaf",
-      "bytes": 232172,
-      "mtimeMs": 1795996657392,
-      "uploadedAt": "2026-11-30T09:23:33.500Z"
+      "sha256": "ddf5e225345e0eb19959e6af7f37fbad7ddcf8bb0f40be9ce45c739babdbdffd",
+      "md5": "026d01639b1fd32bdc8797e5df3792a6",
+      "bytes": 189068,
+      "mtimeMs": 1797204361141,
+      "uploadedAt": "2026-12-13T23:30:04.979Z"
     },
     "audio/lessons/australia/lesson_5_b1.mp3": {
-      "sha256": "10b031459deda1a9d52569d549ce1948a502a9e261eb789f9172b45665d8acc3",
-      "md5": "c9491e4b0be0b560cac4759e543c6750",
-      "bytes": 236108,
-      "mtimeMs": 1795996656317,
-      "uploadedAt": "2026-11-30T09:23:33.505Z"
+      "sha256": "412bcf66b084398b1321a8b27c03d29f7eacdea22fe4a10b572511be81cf2eec",
+      "md5": "c7d6064b00a998c8f45409254d4e0b55",
+      "bytes": 182924,
+      "mtimeMs": 1797204347790,
+      "uploadedAt": "2026-12-13T23:30:05.031Z"
     },
     "audio/lessons/australia/lesson_4_b3.mp3": {
-      "sha256": "1f4b5ab294eaef3a8e0ee2079b5199f0ea9c3922afbe6c235358b1375342be37",
-      "md5": "cc2ca7b4b88e14f52fd406e15c6b27a4",
-      "bytes": 240524,
-      "mtimeMs": 1795996654862,
-      "uploadedAt": "2026-11-30T09:23:33.511Z"
+      "sha256": "7721a6d67ea3612d732789a332981e5afdf38afc3185d5e0e6264fb6fd198da3",
+      "md5": "50e8a0b64999805797206fd038a53a06",
+      "bytes": 205868,
+      "mtimeMs": 1797204342730,
+      "uploadedAt": "2026-12-13T23:30:05.031Z"
     },
     "audio/lessons/aqa_germany/lesson_9_b4.mp3": {
       "sha256": "1a70d234b27b765afa291bb4d0d2911b6b30c45ceca2f5c5f6e0801ec811ca7a",
@@ -4449,39 +4449,39 @@
       "uploadedAt": "2026-11-30T09:23:33.523Z"
     },
     "audio/lessons/australia/lesson_5_b2.mp3": {
-      "sha256": "a5929553d628fbc397caf0fce46b9330ee83bb173f7e987669360998d00265ec",
-      "md5": "957f29099af546f8c54d62f4248fee9a",
-      "bytes": 221708,
-      "mtimeMs": 1795996656868,
-      "uploadedAt": "2026-11-30T09:23:33.536Z"
+      "sha256": "28d051cb79dd14a696594cf3bd6cb29ab73e47a7e2f57e776803ec6dc4a5b385",
+      "md5": "28e8a2906625a6bca14ce8405e04ffe0",
+      "bytes": 147212,
+      "mtimeMs": 1797204353480,
+      "uploadedAt": "2026-12-13T23:30:04.997Z"
     },
     "audio/lessons/australia/lesson_5_b4.mp3": {
-      "sha256": "74ca7259204aeee75dfe439649f14ce75c41430c12ee1d971e7f9ae013c70713",
-      "md5": "a3bb63983bcfafed0a43763f2c6bc8f7",
-      "bytes": 234188,
-      "mtimeMs": 1795996657895,
-      "uploadedAt": "2026-11-30T09:23:33.547Z"
+      "sha256": "368f6c89a5acc18528048401ba9b810903beac3b12db5f7e31bff82273671bb4",
+      "md5": "f9177252c44cfabe51e55217d41f017d",
+      "bytes": 174380,
+      "mtimeMs": 1797204364070,
+      "uploadedAt": "2026-12-13T23:30:05.031Z"
     },
     "audio/lessons/australia/timings.json": {
-      "sha256": "d85fba004bcff8ea99d6522a98a1531fc95314a8c674d31857969157048e748f",
-      "md5": "81e3beb1b71264cc5019e070100ab678",
-      "bytes": 9292,
-      "mtimeMs": 1797114075397,
-      "uploadedAt": "2026-12-12T22:30:38.719Z"
+      "sha256": "e81a7c153936046b9e7f128558a49cdeb110b9378d86f5c802559accbf08c7d5",
+      "md5": "f95cd3cc8d6034a223293fa29cdb3fe8",
+      "bytes": 8441,
+      "mtimeMs": 1797204596121,
+      "uploadedAt": "2026-12-13T23:30:05.060Z"
     },
     "audio/lessons/australia/lesson_5_prologue.mp3": {
-      "sha256": "4f2526a782cd6c2afdbac6722ad51cdacb31e463667d49b5cfa35c8aeeb63a22",
-      "md5": "b68ac26f8e68ea94c2db3b6d13c99de2",
-      "bytes": 90668,
-      "mtimeMs": 1797113699277,
-      "uploadedAt": "2026-12-12T22:30:38.751Z"
+      "sha256": "dad5818dd87a0c14c1fb299a3d618bfe61383595a24a879cdce87d465d2e8ea9",
+      "md5": "57dc434e2a08559a1b9d33db94bf5b07",
+      "bytes": 80876,
+      "mtimeMs": 1797204594723,
+      "uploadedAt": "2026-12-13T23:30:05.031Z"
     },
     "audio/lessons/australia/lesson_5_b5.mp3": {
-      "sha256": "8088a77026a992685f2419dc1aff542d42b32d702c91bb41a3df9672a7b948b0",
-      "md5": "8b4acbad651c5cf49bf636b7ad53b5a9",
-      "bytes": 227756,
-      "mtimeMs": 1795996658373,
-      "uploadedAt": "2026-11-30T09:23:33.562Z"
+      "sha256": "791fe450df69454d3a7cea54ca13d9a14ce174aacb3e36f4e50f2669bb6db0c9",
+      "md5": "db385c45d15bba3d77f65db5932b6006",
+      "bytes": 191276,
+      "mtimeMs": 1797204366198,
+      "uploadedAt": "2026-12-13T23:30:05.045Z"
     },
     "audio/lessons/cme_new/lesson_0_b3.mp3": {
       "sha256": "1c0647bd3067fa607e7128bb4c48c68f4c5ba28cd846854ff54a7c45565077cd",
@@ -25991,7 +25991,7 @@
       "sha256": "b50bd2ae9c66ef24364b38e7f1dd6ac939242538ab33a9865e76d2a539433d9d",
       "md5": "4d13db279cd23b32f1036dd580708a7b",
       "bytes": 2795,
-      "mtimeMs": 1797114079197,
+      "mtimeMs": 1797204600540,
       "uploadedAt": "2026-12-06T07:27:55.846Z"
     },
     "audio/sources/australia/lesson_5_sD.mp3": {
