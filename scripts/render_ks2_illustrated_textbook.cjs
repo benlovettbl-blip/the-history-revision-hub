@@ -431,7 +431,15 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
           const wrapped = pills.some((p) => Math.abs(p.offsetTop - top0) > 4);
           if (wrapped) multiRowWordsToSpot.push(`Lesson ${idx + 1}`);
         }
+        if (list.scrollWidth > list.clientWidth + 2) {
+          multiRowWordsToSpot.push(`Lesson ${idx + 1} (horizontal clip)`);
+        }
       });
+
+      const refThumbs = Array.from(document.querySelectorAll('#page-14 .era-thumb img, #page-15 .pwb-thumb img')).map(
+        (img) => img.src
+      );
+      const uniqueRefThumbs = new Set(refThumbs).size;
 
       // SVG Native Map Quality Gate (0 text overlaps, 0 edge clips, >= 9.5pt labels)
       const mapSvgViolations = [];
@@ -497,6 +505,8 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
         portraitCheck,
         missingCaptions,
         multiRowWordsToSpot,
+        refThumbCount: refThumbs.length,
+        uniqueRefThumbs,
       };
     }, expectedCaptions);
 
@@ -518,7 +528,7 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
       const clr = m.footerClearancePx !== null ? ` footerClearance=${m.footerClearancePx}px` : '';
       console.log(`  Page ${String(m.page).padStart(2, ' ')}: client=${m.clientH}px scroll=${m.scrollH}px overflow=${m.overflow}px${clr} fill=${m.fillPct}%`);
     });
-    console.log(`Gate D — Embedded images loaded: ${audit.totalImgs - audit.brokenImgs.length}/${audit.totalImgs} | Native cards: ${audit.nativeCardCount} | Map SVG violations: ${audit.mapSvgViolations.length} | Missing captions: ${audit.missingCaptions.length} | Multi-row Words to Spot: ${audit.multiRowWordsToSpot.length}`);
+    console.log(`Gate D — Embedded images loaded: ${audit.totalImgs - audit.brokenImgs.length}/${audit.totalImgs} | Native cards: ${audit.nativeCardCount} | Map SVG violations: ${audit.mapSvgViolations.length} | Missing captions: ${audit.missingCaptions.length} | Multi-row Words to Spot: ${audit.multiRowWordsToSpot.length} | Unique pp.14-15 thumbs: ${audit.uniqueRefThumbs}/${audit.refThumbCount}`);
 
     const pdfBuf = await page.pdf({
       format: 'A4',
@@ -541,7 +551,8 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
     if (audit.refViolations.length > 0) {
       throw new Error(`Pages 14-16 font size below 10pt: ${JSON.stringify(audit.refViolations)}`);
     }
-    const expectedNativeCards = unitId === 'ks2_stone_to_iron_age' ? 2 : 1;
+    const expectedNativeCards =
+      unitId === 'ks2_stone_to_iron_age' || unitId === 'ks2_anglo_saxons_vikings' ? 2 : 1;
     if (audit.nativeCardCount !== expectedNativeCards || audit.nativeGraphicViolations.length > 0) {
       throw new Error(`Native print graphic gate failed: cards=${audit.nativeCardCount} (expected ${expectedNativeCards}), violations=${JSON.stringify(audit.nativeGraphicViolations)}`);
     }
@@ -559,6 +570,9 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
     }
     if (audit.multiRowWordsToSpot.length > 0) {
       throw new Error(`Words to Spot wrapped onto 2 rows on: ${audit.multiRowWordsToSpot.join(', ')}`);
+    }
+    if (unitId !== 'ks2_stone_to_iron_age' && audit.uniqueRefThumbs !== audit.refThumbCount) {
+      throw new Error(`Duplicate thumbnails across pp. 14-15: ${audit.uniqueRefThumbs}/${audit.refThumbCount} unique`);
     }
     for (const g of audit.graphicCheck) {
       if (g.objectFit !== 'contain' || g.visibleWidthMm < 145) {

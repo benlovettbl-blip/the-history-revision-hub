@@ -325,7 +325,7 @@ export const TEXTBOOK_CATALOG = {
       'AD 410 & Roman Legacy',
     ],
   ),
-  ks2_anglo_saxons_vikings: makeKs2TwelvePageBook(
+  ks2_anglo_saxons_vikings: makeKs2SixteenPageIllustratedBook(
     'ks2_anglo_saxons_vikings',
     'Anglo-Saxons & Vikings',
     'Anglo-Saxons & Vikings: Struggle for England (AD 410–1066)',

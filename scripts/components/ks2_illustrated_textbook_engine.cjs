@@ -495,6 +495,291 @@ function buildRomanBritainVectorMapSvg() {
     </svg>`;
 }
 
+const ANGLO_SAXONS_THEME = {
+  primary: '#1e3a5f',
+  dark: '#0f172a',
+  ink: '#0f172a',
+  accent: '#d97706',
+  tint: '#f0f7ff',
+  tintBorder: '#bfdbfe',
+  surface: '#f8fafc',
+  border: '#cbd5e1',
+  muted: '#475569',
+};
+
+function buildAngloSaxonBritainVectorMapSvg() {
+  const worldPath = path.join(ROOT_DIR, 'node_modules', 'world-atlas', 'countries-50m.json');
+  const worldTopo = JSON.parse(fs.readFileSync(worldPath, 'utf8'));
+  const byName = new Map();
+  for (const g of worldTopo.objects.countries.geometries) {
+    if (g.properties && g.properties.name) byName.set(g.properties.name, g);
+  }
+
+  const proj = d3Geo.geoMercator().center([2.2, 53.55]).scale(1020).translate([360, 155]);
+  const geoPath = d3Geo.geoPath(proj);
+
+  const europeNames = ['France', 'Belgium', 'Netherlands', 'Germany', 'Denmark', 'Norway'];
+  const europePaths = europeNames
+    .map((n) => byName.get(n))
+    .filter(Boolean)
+    .map((g) => geoPath(topojson.feature(worldTopo, g)))
+    .filter(Boolean)
+    .join(' ');
+
+  const homelandNames = ['Denmark', 'Germany'];
+  const homelandPaths = homelandNames
+    .map((n) => byName.get(n))
+    .filter(Boolean)
+    .map((g) => geoPath(topojson.feature(worldTopo, g)))
+    .filter(Boolean)
+    .join(' ');
+
+  const irelandGeom = byName.get('Ireland');
+  const irelandPath = irelandGeom ? geoPath(topojson.feature(worldTopo, irelandGeom)) : '';
+
+  const ukGeom = byName.get('United Kingdom');
+  const ukFeat = ukGeom ? topojson.feature(worldTopo, ukGeom) : null;
+  const ukPath = ukFeat ? geoPath(ukFeat) : '';
+
+  // Isolate mainland Britain (exclude Northern Ireland & far northern Scottish isles)
+  let gbPath = ukPath;
+  if (ukFeat && ukFeat.geometry && ukFeat.geometry.type === 'MultiPolygon') {
+    const gbPolys = ukFeat.geometry.coordinates.filter((poly) => {
+      const xs = poly[0].map((c) => c[0]);
+      const ys = poly[0].map((c) => c[1]);
+      const maxLon = Math.max(...xs);
+      const minLat = Math.min(...ys);
+      const isNI = maxLon < -5.3 && minLat > 53.8;
+      const isFarNorthIsles = minLat > 58.7;
+      return !isNI && !isFarNorthIsles;
+    });
+    gbPath = geoPath({ type: 'Feature', geometry: { type: 'MultiPolygon', coordinates: gbPolys } });
+  }
+
+  // Seven Anglo-Saxon kingdoms geographic clip (England south of Tweed/Forth and east of Wales/Cornwall)
+  const heptarchyRing = rewindPolygonRingForD3([
+    [-2.05, 55.82],
+    [2.1, 55.2],
+    [2.2, 50.8],
+    [-3.75, 50.3],
+    [-3.2, 51.35],
+    [-2.7, 51.55],
+    [-3.05, 52.3],
+    [-3.1, 53.35],
+    [-3.55, 54.5],
+    [-3.4, 54.95],
+    [-2.05, 55.82],
+  ]);
+  const heptarchyClipPath = geoPath({ type: 'Polygon', coordinates: [heptarchyRing] });
+
+  // North Sea Homelands clip (Jutland, Angeln, and coastal Saxony)
+  const homelandsRing = rewindPolygonRingForD3([
+    [7.4, 57.6],
+    [10.8, 57.6],
+    [10.8, 54.45],
+    [10.1, 52.8],
+    [7.1, 52.8],
+    [7.4, 57.6],
+  ]);
+  const homelandsClipPath = geoPath({ type: 'Polygon', coordinates: [homelandsRing] });
+
+  const toLine = (coordsArr) =>
+    coordsArr
+      .map((c, idx) => {
+        const [x, y] = proj(c);
+        return `${idx === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`;
+      })
+      .join(' ');
+
+  // Internal Heptarchy boundary hints
+  const borderNorthumbriaMercia = toLine([[-2.9, 53.6], [-0.15, 53.55]]);
+  const borderMerciaEastAnglia = toLine([[-0.25, 52.95], [0.25, 52.05]]);
+  const borderMerciaWessex = toLine([[-2.6, 51.75], [-0.3, 51.55]]);
+  const borderEssexKentSussex = toLine([[0.15, 51.55], [1.1, 51.45]]);
+
+  // Curved North Sea crossing routes (Jutes -> Kent, Angles -> East Anglia/Northumbria, Saxons -> Wessex/Essex)
+  const [jx, jy] = proj([8.4, 56.1]);
+  const [ax, ay] = proj([8.8, 54.7]);
+  const [sx, sy] = proj([8.0, 53.6]);
+
+  const [kX, kY] = proj([1.25, 51.3]);
+  const [eaX, eaY] = proj([1.65, 52.45]);
+  const [nX, nY] = proj([-1.25, 54.8]);
+  const [wsX, wsY] = proj([-0.6, 50.85]);
+
+  const routeJutes = `M ${jx.toFixed(1)},${jy.toFixed(1)} Q 418,162 ${(kX + 4).toFixed(1)},${(kY - 2).toFixed(1)}`;
+  const routeAnglesEA = `M ${ax.toFixed(1)},${ay.toFixed(1)} Q 408,144 ${(eaX + 4).toFixed(1)},${eaY.toFixed(1)}`;
+  const routeAnglesN = `M ${ax.toFixed(1)},${ay.toFixed(1)} Q 388,92 ${(nX + 6).toFixed(1)},${nY.toFixed(1)}`;
+  const routeSaxons = `M ${sx.toFixed(1)},${sy.toFixed(1)} Q 408,214 ${(wsX + 6).toFixed(1)},${(wsY + 2).toFixed(1)}`;
+
+  // Uncluttered callout pills with leader lines
+  const leftPills = [
+    { name: 'Northumbria', coords: [-1.45, 54.65], lx: 254, ly: 86, boxW: 102 },
+    { name: 'Mercia', coords: [-1.45, 52.72], lx: 246, ly: 152, boxW: 66 },
+    { name: 'Wessex', coords: [-1.65, 51.05], lx: 246, ly: 244, boxW: 72 },
+    { name: 'Sussex', coords: [-0.35, 50.92], lx: 274, ly: 278, boxW: 64 },
+  ];
+
+  const rightPills = [
+    { name: 'Jutland (Jutes)', coords: [9.2, 56.2], rx: 544, ry: 52, boxW: 124 },
+    { name: 'Angeln (Angles)', coords: [9.6, 54.7], rx: 544, ry: 96, boxW: 132 },
+    { name: 'Saxony (Saxons)', coords: [8.8, 53.4], rx: 544, ry: 144, boxW: 134 },
+    { name: 'East Anglia', coords: [1.1, 52.35], rx: 486, ry: 204, boxW: 96 },
+    { name: 'Essex', coords: [0.65, 51.8], rx: 486, ry: 234, boxW: 60 },
+    { name: 'Kent', coords: [0.95, 51.25], rx: 486, ry: 264, boxW: 52 },
+  ];
+
+  const leftSvg = leftPills
+    .map((s) => {
+      const [dx, dy] = proj(s.coords);
+      const pillX = s.lx - s.boxW;
+      const pillY = s.ly - 11;
+      return `
+        <line x1="${s.lx}" y1="${s.ly}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="#92400e" stroke-width="1.4" />
+        <rect x="${pillX}" y="${pillY}" width="${s.boxW}" height="22" rx="4" fill="#ffffff" fill-opacity="0.95" stroke="#92400e" stroke-width="1.1" />
+        <text x="${s.lx - 7}" y="${s.ly + 4}" text-anchor="end" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#0f172a">${esc(s.name)}</text>
+        <circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="4.1" fill="#92400e" stroke="#ffffff" stroke-width="1.5" />`;
+    })
+    .join('\n');
+
+  const rightSvg = rightPills
+    .map((s) => {
+      const [dx, dy] = proj(s.coords);
+      const pillY = s.ry - 11;
+      const isHomeland = /Jutland|Angeln|Saxony/.test(s.name);
+      const strokeCol = isHomeland ? '#15803d' : '#92400e';
+      return `
+        <line x1="${s.rx}" y1="${s.ry}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="${strokeCol}" stroke-width="1.4" />
+        <rect x="${s.rx}" y="${pillY}" width="${s.boxW}" height="22" rx="4" fill="#ffffff" fill-opacity="0.95" stroke="${strokeCol}" stroke-width="1.1" />
+        <text x="${s.rx + 7}" y="${s.ry + 4}" text-anchor="start" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#0f172a">${esc(s.name)}</text>
+        <circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="4.1" fill="${strokeCol}" stroke="#ffffff" stroke-width="1.5" />`;
+    })
+    .join('\n');
+
+  return `
+    <svg viewBox="0 0 700 306" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of early medieval Britain showing the North Sea crossing routes of the Angles, Saxons, and Jutes and the seven Anglo-Saxon kingdoms">
+      <defs>
+        <clipPath id="asvHeptarchyClip">
+          <path d="${heptarchyClipPath}" />
+        </clipPath>
+        <clipPath id="asvHomelandsClip">
+          <path d="${homelandsClipPath}" />
+        </clipPath>
+        <marker id="asvRouteArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+          <path d="M0,1 L7,4 L0,7 Z" fill="#15803d" />
+        </marker>
+      </defs>
+      <rect x="0" y="0" width="700" height="306" fill="#dbeafe" />
+      <g>
+        <path d="${europePaths}" fill="#f1f5f9" stroke="#64748b" stroke-width="1.1" />
+        <path d="${homelandPaths}" clip-path="url(#asvHomelandsClip)" fill="#bbf7d0" stroke="#15803d" stroke-width="1.3" />
+        <path d="${irelandPath}" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" />
+        <path d="${ukPath}" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" />
+        <path d="${gbPath}" clip-path="url(#asvHeptarchyClip)" fill="#fef3c7" stroke="#92400e" stroke-width="1.4" />
+        <path d="${borderNorthumbriaMercia}" fill="none" stroke="#b45309" stroke-width="1.2" stroke-dasharray="3 3" />
+        <path d="${borderMerciaEastAnglia}" fill="none" stroke="#b45309" stroke-width="1.2" stroke-dasharray="3 3" />
+        <path d="${borderMerciaWessex}" fill="none" stroke="#b45309" stroke-width="1.2" stroke-dasharray="3 3" />
+        <path d="${borderEssexKentSussex}" fill="none" stroke="#b45309" stroke-width="1.2" stroke-dasharray="3 3" />
+        <path d="${routeAnglesN}" fill="none" stroke="#15803d" stroke-width="2.1" stroke-dasharray="5 3" marker-end="url(#asvRouteArrow)" />
+        <path d="${routeAnglesEA}" fill="none" stroke="#15803d" stroke-width="2.1" stroke-dasharray="5 3" marker-end="url(#asvRouteArrow)" />
+        <path d="${routeJutes}" fill="none" stroke="#15803d" stroke-width="2.1" stroke-dasharray="5 3" marker-end="url(#asvRouteArrow)" />
+        <path d="${routeSaxons}" fill="none" stroke="#15803d" stroke-width="2.1" stroke-dasharray="5 3" marker-end="url(#asvRouteArrow)" />
+      </g>
+      <g>
+        <text x="140" y="38" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#334155">Picts &amp; Scots</text>
+        <text x="78" y="158" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#334155">Ireland</text>
+        <text x="82" y="198" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#475569">Wales (west)</text>
+        <text x="406" y="34" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#1e40af">North Sea</text>
+        <text x="110" y="284" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#1e40af">English Channel</text>
+        ${leftSvg}
+        ${rightSvg}
+      </g>
+    </svg>`;
+}
+
+function buildVikingLongshipVectorSvg() {
+  return `
+    <svg viewBox="0 0 700 132" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of a Viking oak longship showing its carved dragon prow, square woollen sail, clinker hull planks, oars, and 1-metre shallow river draught">
+      <rect x="0" y="0" width="700" height="132" fill="#f0f9ff" />
+      <!-- Gentle sky & waterline sea -->
+      <rect x="0" y="96" width="700" height="36" fill="#bae6fd" />
+      <path d="M 0 96 Q 35 91 70 96 T 140 96 T 210 96 T 280 96 T 350 96 T 420 96 T 490 96 T 560 96 T 630 96 T 700 96" fill="none" stroke="#0284c7" stroke-width="2" />
+
+      <!-- Mast & rigging -->
+      <line x1="348" y1="8" x2="348" y2="86" stroke="#78350f" stroke-width="5" stroke-linecap="round" />
+      <line x1="258" y1="20" x2="438" y2="20" stroke="#78350f" stroke-width="4" stroke-linecap="round" />
+      <line x1="348" y1="10" x2="176" y2="76" stroke="#64748b" stroke-width="1.4" />
+      <line x1="348" y1="10" x2="520" y2="76" stroke="#64748b" stroke-width="1.4" />
+
+      <!-- Square woollen red & cream sail -->
+      <rect x="266" y="22" width="164" height="54" rx="2" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.6" />
+      <rect x="299" y="22" width="32" height="54" fill="#fef3c7" />
+      <rect x="365" y="22" width="32" height="54" fill="#fef3c7" />
+      <rect x="266" y="22" width="164" height="54" rx="2" fill="none" stroke="#7f1d1d" stroke-width="1.6" />
+
+      <!-- Symmetrical clinker-built hull with dragon prow & curved stern -->
+      <path d="M 142 64 C 138 42 152 34 166 36 C 174 37 172 47 160 49 L 158 55 C 166 64 176 74 196 78 L 502 78 C 522 74 532 62 536 42 C 538 35 546 37 545 48 C 542 74 522 103 486 105 L 210 105 C 174 103 152 84 142 64 Z" fill="#92400e" stroke="#451a03" stroke-width="2" />
+      <!-- Dragon eye & snout detail -->
+      <circle cx="155" cy="41" r="2.2" fill="#fef08a" />
+      <!-- Overlapping clinker strake lines -->
+      <path d="M 176 85 L 520 85" fill="none" stroke="#f59e0b" stroke-width="1.1" stroke-opacity="0.7" />
+      <path d="M 186 92 L 510 92" fill="none" stroke="#f59e0b" stroke-width="1.1" stroke-opacity="0.7" />
+      <path d="M 200 99 L 496 99" fill="none" stroke="#f59e0b" stroke-width="1.1" stroke-opacity="0.7" />
+
+      <!-- Side steerboard rudder (right / stern) -->
+      <path d="M 498 76 L 520 116 L 528 113 L 505 76 Z" fill="#b45309" stroke="#451a03" stroke-width="1.5" />
+
+      <!-- Row of shields & oars -->
+      <g>
+        <circle cx="222" cy="79" r="7.5" fill="#fbbf24" stroke="#1e3a5f" stroke-width="1.8" />
+        <circle cx="250" cy="79" r="7.5" fill="#1e3a5f" stroke="#fbbf24" stroke-width="1.8" />
+        <circle cx="278" cy="79" r="7.5" fill="#fbbf24" stroke="#1e3a5f" stroke-width="1.8" />
+        <circle cx="306" cy="79" r="7.5" fill="#1e3a5f" stroke="#fbbf24" stroke-width="1.8" />
+        <circle cx="334" cy="79" r="7.5" fill="#fbbf24" stroke="#1e3a5f" stroke-width="1.8" />
+        <circle cx="362" cy="79" r="7.5" fill="#1e3a5f" stroke="#fbbf24" stroke-width="1.8" />
+        <circle cx="390" cy="79" r="7.5" fill="#fbbf24" stroke="#1e3a5f" stroke-width="1.8" />
+        <circle cx="418" cy="79" r="7.5" fill="#1e3a5f" stroke="#fbbf24" stroke-width="1.8" />
+        <circle cx="446" cy="79" r="7.5" fill="#fbbf24" stroke="#1e3a5f" stroke-width="1.8" />
+        <circle cx="474" cy="79" r="7.5" fill="#1e3a5f" stroke="#fbbf24" stroke-width="1.8" />
+      </g>
+      <g stroke="#78350f" stroke-width="2.4" stroke-linecap="round">
+        <line x1="236" y1="88" x2="250" y2="117" />
+        <line x1="264" y1="88" x2="278" y2="117" />
+        <line x1="292" y1="88" x2="306" y2="117" />
+        <line x1="320" y1="88" x2="334" y2="117" />
+        <line x1="348" y1="88" x2="362" y2="117" />
+        <line x1="376" y1="88" x2="390" y2="117" />
+        <line x1="404" y1="88" x2="418" y2="117" />
+        <line x1="432" y1="88" x2="446" y2="117" />
+        <line x1="460" y1="88" x2="474" y2="117" />
+      </g>
+
+      <!-- 1-metre shallow draught gauge on right -->
+      <line x1="560" y1="96" x2="582" y2="96" stroke="#1e3a5f" stroke-width="1.8" />
+      <line x1="560" y1="106" x2="582" y2="106" stroke="#1e3a5f" stroke-width="1.8" />
+      <line x1="571" y1="96" x2="571" y2="106" stroke="#1e3a5f" stroke-width="2" />
+      <rect x="588" y="88" width="98" height="24" rx="5" fill="#ffffff" stroke="#1e3a5f" stroke-width="1.2" />
+      <text x="637" y="104" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#1e3a5f">1m draught</text>
+
+      <!-- Numbered Callouts (1..4) with crisp leader ticks in >= 10pt Lexend -->
+      <line x1="126" y1="36" x2="148" y2="39" stroke="#1e3a5f" stroke-width="2" />
+      <circle cx="116" cy="36" r="12" fill="#1e3a5f" stroke="#ffffff" stroke-width="2" />
+      <text x="116" y="41" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" font-weight="700" fill="#ffffff">1</text>
+
+      <line x1="454" y1="48" x2="430" y2="48" stroke="#1e3a5f" stroke-width="2" />
+      <circle cx="462" cy="48" r="12" fill="#1e3a5f" stroke="#ffffff" stroke-width="2" />
+      <text x="462" y="53" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" font-weight="700" fill="#ffffff">2</text>
+
+      <line x1="176" y1="108" x2="196" y2="93" stroke="#1e3a5f" stroke-width="2" />
+      <circle cx="166" cy="112" r="12" fill="#1e3a5f" stroke="#ffffff" stroke-width="2" />
+      <text x="166" y="117" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" font-weight="700" fill="#ffffff">3</text>
+
+      <line x1="534" y1="114" x2="518" y2="104" stroke="#1e3a5f" stroke-width="2" />
+      <circle cx="536" cy="116" r="12" fill="#1e3a5f" stroke="#ffffff" stroke-width="2" />
+      <text x="536" y="121" text-anchor="middle" font-family="Lexend, sans-serif" font-size="14" font-weight="700" fill="#ffffff">4</text>
+    </svg>`;
+}
+
 const NATIVE_PRINT_GRAPHICS = {
   'prehistoric_britain_doggerland_map_ks2.png': (captionText) => `
     <figure class="native-graphic-card d3-native-map d3-doggerland-map">
@@ -573,6 +858,46 @@ const NATIVE_PRINT_GRAPHICS = {
             <div class="ng-row"><strong>Star tools:</strong> Heavy ploughs, saws &amp; swords</div>
           </div>
           <div class="ng-pill">Harder &amp; easy to find locally</div>
+        </div>
+      </div>
+      <figcaption class="plate-caption">${esc(captionText)}</figcaption>
+    </figure>`,
+  'anglo_saxon_viking_britain_map_ks2.png': (captionText) => `
+    <figure class="native-graphic-card d3-native-map d3-asv-map">
+      <div class="d3-map-svg-wrap">
+        ${buildAngloSaxonBritainVectorMapSvg()}
+      </div>
+      <div class="d3-map-key">
+        <span class="d3-key-item"><span class="d3-swatch d3-swatch-heptarchy"></span>Seven Anglo-Saxon Kingdoms (Heptarchy)</span>
+        <span class="d3-key-item"><span class="d3-swatch d3-swatch-homelands"></span>North Sea Homelands &amp; Crossing Routes</span>
+      </div>
+      <figcaption class="plate-caption">${esc(captionText)}</figcaption>
+    </figure>`,
+  'viking_longship_anatomy_ks2.png': (captionText) => `
+    <figure class="native-graphic-card ng-longship-card">
+      <div class="ng-banner ng-banner-viking">
+        <span class="ng-banner-title">Inside a Clinker-Built Viking Longship</span>
+        <span class="ng-banner-sub">Fast at Sea • 1-Metre Shallow River Draught</span>
+      </div>
+      <div class="ng-ship-diagram">
+        ${buildVikingLongshipVectorSvg()}
+      </div>
+      <div class="ng-ship-grid">
+        <div class="ng-ship-cell">
+          <div class="ng-ship-cell-hdr"><span class="ng-badge-num">1</span> Dragon Prow &amp; Twin Ends</div>
+          <div class="ng-ship-cell-txt">Carved beast head frightened enemies; identical pointed ends let crews reverse fast.</div>
+        </div>
+        <div class="ng-ship-cell">
+          <div class="ng-ship-cell-hdr"><span class="ng-badge-num">2</span> Woven Wool Sail &amp; Oars</div>
+          <div class="ng-ship-cell-txt">Wide wool sail caught ocean winds; crews dropped the mast to row up narrow rivers.</div>
+        </div>
+        <div class="ng-ship-cell">
+          <div class="ng-ship-cell-hdr"><span class="ng-badge-num">3</span> Clinker-Built Oak Hull</div>
+          <div class="ng-ship-cell-txt">Overlapping split oak planks (strakes) pinned with iron rivets flexed safely over waves.</div>
+        </div>
+        <div class="ng-ship-cell">
+          <div class="ng-ship-cell-hdr"><span class="ng-badge-num">4</span> Steerboard &amp; 1m Draught</div>
+          <div class="ng-ship-cell-txt">Right-side rudder ("starboard") and 1-metre keel let ships beach directly on sand.</div>
         </div>
       </div>
       <figcaption class="plate-caption">${esc(captionText)}</figcaption>
@@ -1041,6 +1366,209 @@ const ROMANS_BIG_IDEAS = [
   },
 ];
 
+const ANGLO_SAXONS_FOUR_ERAS = [
+  {
+    num: 1,
+    title: '1. Early Saxon Kingdoms',
+    dates: 'AD 410–650',
+    color: '#1e3a5f',
+    image: '/images/upgraded/ks2-ancient/asv_l1_banner_west_stow_village.jpg',
+    imagePos: 'center center',
+    bullets: [
+      { label: 'Homes & Work', text: 'Thatched timber halls and sunken weaving workshops beside river valleys.' },
+      { label: 'Rulers', text: 'Warrior kings (cyningas) ruled seven rival kingdoms called the Heptarchy.' },
+      { label: 'Big Change', text: 'Settlers brought Old English words and town names ending in -ham and -ton.' },
+    ],
+  },
+  {
+    num: 2,
+    title: '2. Monasteries & Learning',
+    dates: 'AD 597–793',
+    color: '#0f766e',
+    image: '/units/ks2_anglo_saxons_vikings/assets/lindisfarne_priory_holy_island.jpg',
+    imagePos: 'center center',
+    bullets: [
+      { label: 'Faith', text: 'Missionaries from Rome (Augustine) and Iona (Aidan) spread Christianity.' },
+      { label: 'Books & Art', text: 'Monks painted the Lindisfarne Gospels on vellum and Bede wrote history.' },
+      { label: 'Big Change', text: 'Unarmed coastal monasteries held gold treasures—tempting future raiders.' },
+    ],
+  },
+  {
+    num: 3,
+    title: '3. Viking Raids & Danelaw',
+    dates: 'AD 793–899',
+    color: '#b45309',
+    image: '/units/ks2_anglo_saxons_vikings/assets/ribe_viking_longhouse.jpg',
+    imagePos: 'center center',
+    bullets: [
+      { label: 'Invasion', text: 'Shallow-draught longships raided coasts, then the Great Heathen Army stayed.' },
+      { label: 'Fighting Back', text: 'King Alfred won at Edington, fortified 33 burhs, and signed the Danelaw treaty.' },
+      { label: 'Viking Towns', text: 'Jorvik craftworkers traded furs and amber for silver dirhams and silk.' },
+    ],
+  },
+  {
+    num: 4,
+    title: '4. One Kingdom & 1066',
+    dates: 'AD 900–1066',
+    color: '#7c2d12',
+    image: '/units/ks2_anglo_saxons_vikings/assets/hastings_1066_shield_wall.jpg',
+    imagePos: 'center 35%',
+    bullets: [
+      { label: 'Uniting England', text: 'Aethelflaed retook Mercia; Athelstan united one Kingdom of England in AD 927.' },
+      { label: 'North Sea Rule', text: 'Danish King Cnut ruled England, Denmark, and Norway peacefully until AD 1035.' },
+      { label: 'Big Change', text: 'Harold beat Vikings at Stamford Bridge, then fell to Duke William at Hastings.' },
+    ],
+  },
+];
+
+const ANGLO_SAXONS_PARTNER_CHECKS = [
+  { q: 'Why did flooded marshes push settlers across the North Sea?', page: 'p. 3' },
+  { q: "How do Sutton Hoo's treasures prove early kings traded far afield?", page: 'p. 5' },
+  { q: 'Why could Viking longships sail so far up shallow English rivers?', page: 'p. 7' },
+  { q: "How did King Alfred's burhs and treaty save Wessex after AD 878?", page: 'p. 9' },
+  { q: 'What Coppergate finds show Vikings were traders as well as raiders?', page: 'p. 11' },
+  { q: 'How did Athelstan unite England—and why did 1066 end Saxon rule?', page: 'p. 13' },
+];
+
+const ANGLO_SAXONS_PICTURE_WORD_BANK = [
+  {
+    term: 'Mead Hall',
+    helper: 'Mead Hall',
+    def: 'Grand timber hall where a Saxon ruler feasted and shared honey mead.',
+    image: '/images/upgraded/ks2-ancient/asv_l1_src0_west_stow_house.jpg',
+    imgStyle: 'object-fit: cover; object-position: 36% center;',
+  },
+  {
+    term: 'Cyning',
+    helper: 'Cy-ning',
+    def: 'Old English warrior king who toasted loyal fighters with glass claw beakers.',
+    image: '/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_claw_beaker.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 45%;',
+  },
+  {
+    term: 'Grave Goods',
+    helper: 'Grave Goods',
+    def: 'Precious weapons, armour, and treasures buried beside a dead ruler.',
+    image: '/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_helmet_closeup.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 22%;',
+  },
+  {
+    term: 'Vellum',
+    helper: 'Vel-lum',
+    def: 'Smooth calfskin writing sheets painted by monks for the Lindisfarne Gospels.',
+    image: '/images/upgraded/ks2-ancient/asv_l2_src2_lindisfarne_gospels_carpet.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Clinker-Built',
+    helper: 'Clink-er-Built',
+    def: 'Viking longship hull made from overlapping split oak planks and iron rivets.',
+    image: '/units/ks2_anglo_saxons_vikings/assets/gokstad_viking_longship.jpg',
+    cropRegion: { left: 50, top: 235, width: 560, height: 448 },
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Great Heathen Army',
+    helper: 'Lesson 3',
+    isLessonTag: true,
+    def: 'Huge Viking army that landed in AD 865 to conquer and settle Saxon lands.',
+    image: '/images/upgraded/ks2-ancient/asv_l3_src1_lindisfarne_raider_stone.jpg',
+    imgStyle: 'object-fit: cover; object-position: center center;',
+  },
+  {
+    term: 'Shield wall',
+    helper: 'Shield wall',
+    def: 'Tight battle line where warriors locked round wooden shields side-by-side.',
+    image: '/units/ks2_anglo_saxons_vikings/assets/viking_coastal_shield_wall.jpg',
+    imgStyle: 'object-fit: cover; object-position: 56% 35%;',
+  },
+  {
+    term: 'Danelaw',
+    helper: 'Dane-law',
+    def: 'Northern and eastern England where Viking settlers lived under Danish laws.',
+    image: '/units/ks2_anglo_saxons_vikings/assets/gosforth_viking_cross_cumbria.jpg',
+    imgStyle: 'object-fit: cover; object-position: 50% 45%;',
+  },
+  {
+    term: 'Jorvik',
+    helper: 'Jor-vik',
+    def: 'Bustling Viking capital and craft port at York (uncovered at Coppergate).',
+    image: '/units/ks2_anglo_saxons_vikings/assets/coppergate_helmet_york.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 45%;',
+  },
+  {
+    term: 'Dirham',
+    helper: 'Dir-ham',
+    def: 'Pure silver coin from Islamic cities traded far along Viking river routes.',
+    image: '/units/ks2_anglo_saxons_vikings/assets/viking_islamic_dirham_coins.jpg',
+    imgStyle: 'object-fit: contain; background: #d4d4d8;',
+  },
+  {
+    term: 'Danegeld',
+    helper: 'Dane-geld',
+    def: 'Silver pennies taxed from English families to pay Viking fleets to sail away.',
+    image: '/units/ks2_anglo_saxons_vikings/assets/king_cnut_silver_penny.jpg',
+    imgStyle: 'object-fit: contain; background: #ffffff;',
+  },
+  {
+    term: 'Witan',
+    helper: 'Wi-tan',
+    def: 'Royal council of bishops and earls that chose Harold Godwinson as king in 1066.',
+    image: '/units/ks2_anglo_saxons_vikings/assets/bayeux_harold_coronation_1066.jpg',
+    imgStyle: 'object-fit: cover; object-position: 54% center;',
+  },
+];
+
+const ANGLO_SAXONS_MILESTONES = [
+  {
+    date: 'c. AD 410–650',
+    title: 'North Sea Settlement & Seven Kingdoms',
+    pages: 'pp. 2–3',
+    desc: 'After Roman legions left, Angles, Saxons, and Jutes crossed the North Sea, built timber villages like West Stow, and formed seven rival kingdoms speaking Old English.',
+  },
+  {
+    date: 'c. AD 597–735',
+    title: 'Sutton Hoo & Christian Monasteries',
+    pages: 'pp. 4–5',
+    desc: "Royal treasures lay beneath Mound 1 at Sutton Hoo as Augustine and Aidan spread Christianity, inspiring stone monasteries, the Lindisfarne Gospels, and Bede's history.",
+  },
+  {
+    date: 'AD 793–877',
+    title: 'Viking Longships & Great Heathen Army',
+    pages: 'pp. 6–7',
+    desc: 'Shallow-draught longships struck Lindisfarne in AD 793 before the Great Heathen Army conquered Northumbria, East Anglia, and Mercia, leaving Wessex alone.',
+  },
+  {
+    date: 'AD 878–899',
+    title: 'King Alfred Saves Wessex & Danelaw Peace',
+    pages: 'pp. 8–9',
+    desc: 'Alfred defeated Guthrum at Edington, agreed the Watling Street Danelaw border, fortified 33 burhs, built warships, and opened English schools.',
+  },
+  {
+    date: 'c. AD 876–1000',
+    title: 'Traders, Craftworkers & Life in Jorvik',
+    pages: 'pp. 10–11',
+    desc: 'Coppergate workshops, Islamic silver dirhams, and Atlantic knarrs show Vikings were skilled artisans, merchants, and Thing law-makers as well as warriors.',
+  },
+  {
+    date: 'AD 911–1066',
+    title: 'One Kingdom & Battle of Hastings',
+    pages: 'pp. 12–13',
+    desc: "Aethelflaed and Athelstan forged one Kingdom of England before Cnut's North Sea empire, Harold's Stamford Bridge victory, and William's Norman Conquest in 1066.",
+  },
+];
+
+const ANGLO_SAXONS_BIG_IDEAS = [
+  {
+    label: '1. Raiders, Settlers, or Builders of England?:',
+    text: 'Stories often picture Anglo-Saxons and Vikings only as warriors. Look back at Sutton Hoo goldwork, Lindisfarne Gospels, Coppergate combs, and Thing assemblies—what evidence shows they were also skilled builders, traders, and law-makers?',
+  },
+  {
+    label: '2. How Did England Become One Kingdom?:',
+    text: 'In AD 600 Britain held seven rival Anglo-Saxon kingdoms; by AD 1066 there was one crown of England. Which ruler—King Alfred, Aethelflaed, King Athelstan, or King Cnut—did most to unite the country?',
+  },
+];
+
 const UNIT_CONFIGS = {
   ks2_stone_to_iron_age: {
     theme: DEFAULT_THEME,
@@ -1117,6 +1645,57 @@ const UNIT_CONFIGS = {
       subtitle: 'Six Big Turning Points from Celtic Tribes to Roman Legacy',
       milestones: ROMANS_MILESTONES,
       bigIdeas: ROMANS_BIG_IDEAS,
+    },
+  },
+  ks2_anglo_saxons_vikings: {
+    theme: ANGLO_SAXONS_THEME,
+    unitTitle: 'Anglo-Saxons & Vikings',
+    unitHeaderTitle: 'Anglo-Saxons & Vikings',
+    unitSubtitle: 'Struggle for the Kingdom of England • AD 410 – 1066',
+    periodLabel: 'AD 410 – 1066',
+    coverImagePosition: 'center 42%',
+    lessonDateFallbacks: {},
+    containImages: ['viking_islamic_dirham_coins.jpg'],
+    containBgColors: {
+      'viking_islamic_dirham_coins.jpg': '#d4d4d8',
+    },
+    imagePositions: {
+      'nydam_oak_boat_migration.jpg': 'center 52%',
+      'west_stow_saxon_hall.jpg': 'center 55%',
+      'asv_l2_blk0_sutton_hoo_mounds.jpg': 'center 62%',
+      'st_martins_church_canterbury.jpg': 'center 42%',
+      'st_pauls_church_jarrow_bede.jpg': 'center 52%',
+      'asv_l3_blk0_lindisfarne_priory.jpg': 'center 48%',
+      'repton_anglo_saxon_crypt.jpg': 'center 38%',
+      'asv_l4_blk0_athelney_monument.jpg': 'center 45%',
+      'wareham_saxon_burh_walls.jpg': 'center 58%',
+      'ribe_viking_woodshop.jpg': 'center 55%',
+      'asv_l5_blk2_tynwald_hill.jpg': 'center 64%',
+      'aethelflaed_statue_tamworth.jpg': 'center 22%',
+      'asv_l6_blk2_stamford_bridge.jpg': 'center 58%',
+    },
+    refStripPage14Label: 'Page 14: How England Changed',
+    page14: {
+      headLeft: 'The Big Picture • Saxons to 1066',
+      headRight: 'How England Changed',
+      title: 'How England Changed',
+      subtitle: 'Compare early Saxon farms, Christian monasteries, Viking towns, and the road to 1066.',
+      eras: ANGLO_SAXONS_FOUR_ERAS,
+      partnerChecks: ANGLO_SAXONS_PARTNER_CHECKS,
+    },
+    page15: {
+      headLeft: 'Illustrated Glossary',
+      headRight: 'Picture Word Bank',
+      title: 'Picture Word Bank',
+      subtitle: 'Match each key Anglo-Saxon or Viking word with its real artefact or place, and clap the syllables aloud.',
+      cards: ANGLO_SAXONS_PICTURE_WORD_BANK,
+    },
+    page16: {
+      headLeft: 'Anglo-Saxon & Viking Timeline',
+      title: 'Anglo-Saxon & Viking Timeline',
+      subtitle: 'Six Big Turning Points from Post-Roman Settlement to 1066',
+      milestones: ANGLO_SAXONS_MILESTONES,
+      bigIdeas: ANGLO_SAXONS_BIG_IDEAS,
     },
   },
 };
@@ -2242,6 +2821,14 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       background: #f1f5f9;
       border: 1.2px solid #64748b;
     }
+    .d3-swatch-heptarchy {
+      background: #fef3c7;
+      border: 1.2px solid #92400e;
+    }
+    .d3-swatch-homelands {
+      background: #bbf7d0;
+      border: 1.2px solid #15803d;
+    }
     .d3-line-swatch {
       width: 5.5mm;
       height: 2.5px;
@@ -2388,6 +2975,107 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     .ng-col-stone .ng-pill { background: #fef3c7; color: #78350f; }
     .ng-col-bronze .ng-pill { background: #ffedd5; color: #9a3412; }
     .ng-col-iron .ng-pill { background: #dbeafe; color: #1e3a8a; }
+
+    /* Print-Native Viking Longship Vector Card (Page 7 >= 9.6pt) */
+    .ng-banner-viking {
+      background: linear-gradient(90deg, #0f172a 0%, #1e3a5f 65%, #b45309 100%);
+    }
+    .ng-ship-diagram {
+      width: 100%;
+      height: 31mm;
+      background: #f0f9ff;
+      border-bottom: 1px solid var(--tb-border);
+      overflow: hidden;
+    }
+    .ng-ship-diagram svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .ng-ship-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2mm;
+      padding: 2mm 2.4mm;
+      background: #f8fafc;
+    }
+    .ng-ship-cell {
+      background: #ffffff;
+      border: 1.2px solid var(--tb-border);
+      border-left: 3.5px solid var(--tb-primary);
+      border-radius: 5px;
+      padding: 1.4mm 2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+    }
+    .ng-ship-cell-hdr {
+      display: flex;
+      align-items: center;
+      gap: 1.5mm;
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: var(--tb-primary);
+      line-height: 1.2;
+    }
+    .ng-badge-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 4.4mm;
+      height: 4.4mm;
+      border-radius: 999px;
+      background: var(--tb-primary);
+      color: #ffffff;
+      font-size: 9.6pt;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .ng-ship-cell-txt {
+      font-size: 9.6pt;
+      line-height: 1.26;
+      color: var(--tb-ink);
+    }
+
+    .unit-ks2_anglo_saxons_vikings .words-spot-strip {
+      gap: 1.6mm;
+      padding: 1.4mm 2mm;
+    }
+    .unit-ks2_anglo_saxons_vikings .words-spot-hdr {
+      font-size: 8.4pt;
+    }
+    .unit-ks2_anglo_saxons_vikings .words-spot-ref {
+      font-size: 7.7pt;
+    }
+    .unit-ks2_anglo_saxons_vikings .words-spot-list {
+      gap: 1mm;
+      font-size: 7.85pt;
+    }
+    .unit-ks2_anglo_saxons_vikings .spot-pill {
+      padding: 0.75mm 1.35mm;
+    }
+    .unit-ks2_anglo_saxons_vikings .has-map-bottom .landscape-media .side-img-wrap {
+      height: 44mm;
+    }
+    .unit-ks2_anglo_saxons_vikings .has-two-photos .recto-body {
+      gap: 2.8mm;
+    }
+    .unit-ks2_anglo_saxons_vikings .has-two-photos .part-block {
+      gap: 1.8mm;
+    }
+    .unit-ks2_anglo_saxons_vikings .has-two-photos .split-row-img-right {
+      grid-template-columns: 112mm 69mm;
+      gap: 4mm;
+    }
+    .unit-ks2_anglo_saxons_vikings .has-two-photos .portrait-media .side-img-wrap {
+      height: 66mm;
+    }
+    .unit-ks2_anglo_saxons_vikings .has-two-photos .landscape-media .side-img-wrap {
+      height: 58mm;
+    }
+    .unit-ks2_anglo_saxons_vikings .has-two-photos .showcase-tall .showcase-img-wrap {
+      height: 67mm;
+    }
 
     .unit-ks2_romans .has-two-photos .recto-body {
       gap: 2.8mm;

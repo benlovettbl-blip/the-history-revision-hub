@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T00:01:48.573Z",
+  "updatedAt": "2026-12-14T00:29:52.663Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -5128,11 +5128,11 @@
       "uploadedAt": "2026-12-11T13:18:10.411Z"
     },
     "pdfs/ks2_anglo_saxons_vikings_textbook.pdf": {
-      "sha256": "de9cf6c3de9c5630c369dd67fb2a1aa207d33945aa427b0ff06bf230a718d146",
-      "md5": "1cbd97eb5a1183f18c591de31e6ed108",
-      "bytes": 2027778,
-      "mtimeMs": 1796990806476,
-      "uploadedAt": "2026-12-11T12:09:46.119Z"
+      "sha256": "de3fb49a84a4c097e56f2087dc373bf97428c6a157bdc8b0267fcaa69cd6fa7b",
+      "md5": "c9f896fbcf0c65d5947048e21859880e",
+      "bytes": 6544276,
+      "mtimeMs": 1797207981843,
+      "uploadedAt": "2026-12-14T00:29:52.536Z"
     },
     "pdfs/ks2_anglo_saxons_vikings/ks2_anglo_saxons_vikings_pupil_workbook_spine.pdf": {
       "sha256": "7cce833af51e433409e55d357beaa1d7bdf7166e216f8fd823f6b1225eb6d33c",
@@ -5198,11 +5198,11 @@
       "uploadedAt": "2026-12-11T12:09:45.634Z"
     },
     "pdfs/ks2_anglo_saxons_vikings/ks2_anglo_saxons_vikings_textbook.pdf": {
-      "sha256": "de9cf6c3de9c5630c369dd67fb2a1aa207d33945aa427b0ff06bf230a718d146",
-      "md5": "1cbd97eb5a1183f18c591de31e6ed108",
-      "bytes": 2027778,
-      "mtimeMs": 1796990805885,
-      "uploadedAt": "2026-12-11T12:09:46.408Z"
+      "sha256": "de3fb49a84a4c097e56f2087dc373bf97428c6a157bdc8b0267fcaa69cd6fa7b",
+      "md5": "c9f896fbcf0c65d5947048e21859880e",
+      "bytes": 6544276,
+      "mtimeMs": 1797207981857,
+      "uploadedAt": "2026-12-14T00:29:52.663Z"
     },
     "pdfs/ks2_anglo_saxons_vikings/lesson_02_sutton_hoo_monasteries_worksheet.pdf": {
       "sha256": "e8986532b3967b29b0dff69fc3c59151868e012c847974e6b1429f7d10242f45",
