@@ -867,7 +867,8 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           </span>
           <span class="hh-util-pill meta">
             <i class="fa-solid ${pinnedIds.length > 0 ? 'fa-thumbtack' : 'fa-compass'}"></i>
-            <span>${pinnedIds.length > 0 ? `${pinnedIds.length} Pinned` : `${totalCourses} Courses &middot; KS2&ndash;GCSE`}</span>
+            <span class="lbl-desk">${pinnedIds.length > 0 ? `${pinnedIds.length} Pinned` : `${totalCourses} Courses &middot; KS2&ndash;GCSE`}</span>
+            <span class="lbl-mob">${pinnedIds.length > 0 ? `${pinnedIds.length} Pinned` : `${totalCourses} Courses`}</span>
           </span>
         </div>
         <div class="hh-util-right">
@@ -875,7 +876,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
             pinnedIds.length === 0
               ? `<button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin the courses you're studying for 1-tap access">
                   <i class="fa-solid fa-thumbtack"></i>
-                  <span id="hh-util-pin-count">Pin Courses</span>
+                  <span id="hh-util-pin-count"><span class="lbl-desk">Pin Courses</span><span class="lbl-mob">Pin</span></span>
                 </button>`
               : ''
           }

@@ -2478,6 +2478,13 @@ body.ks2-mode-active #footer-schools-link-wrap {
   .hh-dash-utility-strip {
     gap: 5px;
     padding: 0 0 6px 0;
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+  .hh-util-left,
+  .hh-util-right {
+    gap: 5px;
+    flex-shrink: 0;
   }
   .hh-dash-utility-strip .lbl-desk {
     display: none !important;
@@ -2486,19 +2493,25 @@ body.ks2-mode-active #footer-schools-link-wrap {
     display: inline !important;
   }
   .hh-util-pill {
-    padding: 3px 8px;
-    font-size: 0.71rem;
+    min-height: 32px;
+    padding: 4px 9px;
+    font-size: 0.72rem;
+    line-height: 1.1;
+    box-sizing: border-box;
   }
   .hh-util-btn {
     position: relative;
-    min-height: 36px;
-    padding: 6px 10px;
+    min-height: 32px;
+    padding: 4px 10px;
+    border-radius: 999px;
     font-size: 0.72rem;
+    line-height: 1.1;
+    box-sizing: border-box;
   }
   .hh-util-btn::before {
     content: '';
     position: absolute;
-    inset: -4px 0;
+    inset: -6px 0;
   }
   .hh-filter-tier1 {
     display: grid;

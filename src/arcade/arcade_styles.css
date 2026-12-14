@@ -3011,6 +3011,10 @@ html[data-theme='space'] body.sen-mode .gh-card--siege .gh-play-cue {
     padding: 12px 14px 10px 14px;
   }
 
+  .gh-masthead-actions .gh-util-btn.is-back {
+    display: none;
+  }
+
   .gh-controls-row {
     grid-template-columns: 1fr;
     gap: 8px;

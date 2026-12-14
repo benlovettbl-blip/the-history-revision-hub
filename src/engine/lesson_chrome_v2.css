@@ -22,18 +22,18 @@ body.hh-lesson-route-active #ocr-exam-practice-station {
   scroll-margin-top: 72px;
 }
 
+/* Avoid duplicating Display & Access (Aa) and Share from .app-header in the sticky bar below it
+   (both remain available in Focus/Present mode when .app-header is hidden) */
+body.hh-lesson-route-active:not(.lesson-full-width) .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-da-btn,
+body.hh-lesson-route-active:not(.lesson-full-width) .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-share-btn {
+  display: none;
+}
+
 /* Compact non-sticky Global Top Bar on Desktop Lesson Routes */
 @media (min-width: 933px) {
   body.hh-lesson-route-active:not(.lesson-full-width) .app-header {
     height: 52px;
     padding: 0 20px;
-  }
-
-  /* Avoid duplicating Display & Access (Aa) and Share from .app-header in the sticky bar below it
-     (both remain available in Focus/Present mode when .app-header is hidden, and on mobile) */
-  body.hh-lesson-route-active:not(.lesson-full-width) .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-da-btn,
-  body.hh-lesson-route-active:not(.lesson-full-width) .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-share-btn {
-    display: none;
   }
 }
 
@@ -736,8 +736,7 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
     display: inline;
   }
 
-  /* Avoid duplicate Aa button in .app-header on mobile lesson routes (keep wrapper visible for #display-access-popover) */
-  body.hh-lesson-route-active #btn-display-access {
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-files-print-only {
     display: none !important;
   }
 

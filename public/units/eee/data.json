@@ -761,7 +761,7 @@
               "provenance": "Geneva, Switzerland (Printed Tract widely circulated in England and Scotland), 1558.",
               "citation": "Geneva, Switzerland, 1558.",
               "source_context": "Calvinist preacher John Knox published his tract against Mary Tudor and Mary of Guise just months before Elizabeth's accession. His fierce patriarchal argument that women were incapable of rule created immediate diplomatic friction with the young Queen.",
-              "context": "Portrait of Anne Boleyn, second wife of Henry VIII and mother of Elizabeth I.",
+              "context": "",
               "question_badge": "Source Inference",
               "question_type": "Source Inference",
               "model_answer": "Source C shows that contemporary religious theorists viewed female monarchy as unnatural and contrary to divine law, creating intense scepticism that Elizabeth could command military forces or govern without a male sovereign consort.",
@@ -808,7 +808,7 @@
               "provenance": "The National Archives, Kew (SP 12/2), Royal Commission of the Peace, April 1559.",
               "citation": "The National Archives, Kew (SP 12/2), April 1559.",
               "source_context": "Without a standing army or professional civil service, Elizabeth relied on roughly 30 to 50 unpaid Justices of the Peace per county. JPs held quarterly sessions, maintained roads, regulated wages, and enforced royal religious policy.",
-              "context": "Portrait of King Henry VIII.",
+              "context": "",
               "question_badge": "Reliability & Provenance",
               "question_type": "Reliability & Provenance",
               "model_answer": "Source D is an official royal directive proving that royal authority depended on unpaid local gentry (JPs), meaning Crown policy was effectively enforced only when local elites remained willing and loyal to implement royal orders.",
@@ -1321,7 +1321,7 @@
           "provenance": "Geneva, Switzerland (Printed Tract widely circulated in England and Scotland), 1558.",
           "citation": "Geneva, Switzerland, 1558.",
           "source_context": "Calvinist preacher John Knox published his tract against Mary Tudor and Mary of Guise just months before Elizabeth's accession. His fierce patriarchal argument that women were incapable of rule created immediate diplomatic friction with the young Queen.",
-          "context": "Portrait of Anne Boleyn, second wife of Henry VIII and mother of Elizabeth I.",
+          "context": "",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
           "model_answer": "Source C shows that contemporary religious theorists viewed female monarchy as unnatural and contrary to divine law, creating intense scepticism that Elizabeth could command military forces or govern without a male sovereign consort.",
@@ -1344,7 +1344,7 @@
           "provenance": "The National Archives, Kew (SP 12/2), Royal Commission of the Peace, April 1559.",
           "citation": "The National Archives, Kew (SP 12/2), April 1559.",
           "source_context": "Without a standing army or professional civil service, Elizabeth relied on roughly 30 to 50 unpaid Justices of the Peace per county. JPs held quarterly sessions, maintained roads, regulated wages, and enforced royal religious policy.",
-          "context": "Portrait of King Henry VIII.",
+          "context": "",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
           "model_answer": "Source D is an official royal directive proving that royal authority depended on unpaid local gentry (JPs), meaning Crown policy was effectively enforced only when local elites remained willing and loyal to implement royal orders.",
@@ -2034,7 +2034,7 @@
       "banner_image": "/images/eee/kt1/banner_l1_whitehall_palace_hollar.jpg",
       "banner_caption": "Tudor West Front and Great Gatehouse of Hampton Court Palace: Royal Thames-side palace of the Tudor dynasty where Queen Elizabeth I presided over her Royal Court and Privy Council.",
       "prologue_audio": "/audio/lessons/eee/lesson_1_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_2",
@@ -2776,8 +2776,8 @@
               "desc": "Papal dispatch condemning the Elizabethan Church Settlement.",
               "provenance": "Vatican Secret Archives, Rome, Epistolae ad Principes (Dispatch to the Catholic Princes of Europe), 1560.",
               "citation": "Vatican Secret Archives, Rome, 1560.",
-              "source_context": "Portrait of Pope Pius V. While Pope Pius IV initially hesitated to excommunicate Elizabeth hoping for a reconciliation, his successor Pius V adopted an uncompromising Counter-Reformation stance, demanding that English Catholics refuse all communion in heretics' churches.",
-              "context": "Portrait of Pope Pius V.",
+              "source_context": "While Pope Pius IV initially hesitated to excommunicate Elizabeth hoping for a reconciliation, his successor Pius V adopted an uncompromising Counter-Reformation stance, demanding that English Catholics refuse all communion in heretics' churches.",
+              "context": "",
               "question_badge": "Author's Purpose",
               "question_type": "Author's Purpose",
               "model_answer": "The Papacy intended to denounce Elizabeth's Royal Supremacy as illegitimate and mobilise continental Catholic rulers (particularly France and Spain) to isolate England and refuse to recognise the Protestant settlement.",
@@ -3200,8 +3200,8 @@
           "desc": "Papal dispatch condemning the Elizabethan Church Settlement.",
           "provenance": "Vatican Secret Archives, Rome, Epistolae ad Principes (Dispatch to the Catholic Princes of Europe), 1560.",
           "citation": "Vatican Secret Archives, Rome, 1560.",
-          "source_context": "Portrait of Pope Pius V. While Pope Pius IV initially hesitated to excommunicate Elizabeth hoping for a reconciliation, his successor Pius V adopted an uncompromising Counter-Reformation stance, demanding that English Catholics refuse all communion in heretics' churches.",
-          "context": "Portrait of Pope Pius V.",
+          "source_context": "While Pope Pius IV initially hesitated to excommunicate Elizabeth hoping for a reconciliation, his successor Pius V adopted an uncompromising Counter-Reformation stance, demanding that English Catholics refuse all communion in heretics' churches.",
+          "context": "",
           "question_badge": "Author's Purpose",
           "question_type": "Author's Purpose",
           "model_answer": "The Papacy intended to denounce Elizabeth's Royal Supremacy as illegitimate and mobilise continental Catholic rulers (particularly France and Spain) to isolate England and refuse to recognise the Protestant settlement.",
@@ -3865,7 +3865,7 @@
       "banner_image": "/images/eee/kt1/banner_l2_coronation_procession_1559.jpg",
       "banner_caption": "Tudor Interior of King’s College Chapel, Cambridge: Completed under the Tudors with soaring stone fan vaulting, stained glass, and carved oak rood screen, illustrating the sacred architectural heritage contested during Elizabeth I’s 1559 Religious Settlement.",
       "prologue_audio": "/audio/lessons/eee/lesson_1_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1_3",
@@ -4507,16 +4507,16 @@
               "title": "Source D: Father William Allen on Founding the English College at Douai (1568)",
               "caption": "Extract from Father William Allen's treatise explaining the strategic necessity of training English seminary priests at Douai to preserve the Catholic faith in England.",
               "desc": "William Allen on the foundation of the English College at Douai.",
-              "provenance": "Cardinal William Allen, 'Apology for the English Seminaries', Douai, Flanders, 1568.",
-              "citation": "Douai College Archives, 1568.",
-              "source_context": "Portrait of Edmund Campion. In 'Campion's Brag', he wrote to the Privy Council: 'My charge is of free cost to preach the Gospel... to cry alarm spiritual against foul vice and proud ignorance, whereunto many my dear countrymen are abused.'",
-              "context": "Portrait of Edmund Campion.",
+              "provenance": "William Allen, 'An Apology for the Two English Colleges' (1581), reflecting on the founding of Douai College in 1568.",
+              "citation": "William Allen, An Apology for the Two English Colleges (1581), on founding Douai College (1568).",
+              "source_context": "William Allen founded the English College at Douai in Spanish-controlled Flanders in 1568 to train English Catholic seminary priests in exile and sustain Catholicism in England.",
+              "context": "",
               "question_badge": "Author's Purpose",
               "question_type": "Author's Purpose",
               "model_answer": "Allen aimed to preserve English Catholic priesthood by educating young exiles abroad and training missionary priests to re-enter England clandestine to sustain the Catholic faith.",
               "teacher_notes": {
                 "source_context": "As traditional Catholic priests from Mary I's reign grew old and died, the Catholic faith in England faced extinction. William Allen founded Douai College in Spanish-controlled Flanders to educate a new generation of missionary priests, transforming passive English Catholicism into an active Counter-Reformation movement. **Hinge Question:** How did the arrival of seminary priests from Douai transform the Elizabethan government's perception of Catholic subjects from harmless dissenters into active traitors?",
-                "hinge_question": "What does Campion's open declaration ('Campion's Brag') reveal about the religious zeal driving clandestine Jesuit missions to England?"
+                "hinge_question": "How did the arrival of seminary priests trained at Douai change the Elizabethan government's view of Catholic subjects from quiet dissenters to potential traitors?"
               },
               "type": "written",
               "text": "Our purpose in erecting this seminary at Douai in Flanders is to draw together English Catholic scholars in exile, to preserve the ancient faith in our native language, and to train zealous young priests who shall return to England secretly to administer the sacraments, reconcile lapsed believers, and rescue Catholic souls from heresy, even at the peril of death.",
@@ -4549,8 +4549,8 @@
               "desc": "Privy Council warrant ordering the seizure of Genoese gold in 1568.",
               "provenance": "Privy Council Register, Whitehall (PC 2/9), November 1568.",
               "citation": "The National Archives, Kew (PC 2/9), November 1568.",
-              "source_context": "Portrait of Sir Francis Walsingham, Secretary of State from 1573. Walsingham deployed dozens of secret agents across England and European ports to intercept letters, raid recusant manors, and infiltrate Jesuit safehouses.",
-              "context": "Portrait of Sir Francis Walsingham, Secretary of State from 1573.",
+              "source_context": "",
+              "context": "",
               "question_badge": "Reliability & Provenance",
               "question_type": "Reliability & Provenance",
               "model_answer": "Source E documents Elizabeth's deliberate legal seizure of money intended to pay Alba's Spanish troops in the Netherlands, directly causing Alba to retaliate by placing an embargo on all English cloth in Antwerp.",
@@ -4948,16 +4948,16 @@
           "title": "Source D: Father William Allen on Founding the English College at Douai (1568)",
           "caption": "Extract from Father William Allen's treatise explaining the strategic necessity of training English seminary priests at Douai to preserve the Catholic faith in England.",
           "desc": "William Allen on the foundation of the English College at Douai.",
-          "provenance": "Cardinal William Allen, 'Apology for the English Seminaries', Douai, Flanders, 1568.",
-          "citation": "Douai College Archives, 1568.",
-          "source_context": "Portrait of Edmund Campion. In 'Campion's Brag', he wrote to the Privy Council: 'My charge is of free cost to preach the Gospel... to cry alarm spiritual against foul vice and proud ignorance, whereunto many my dear countrymen are abused.'",
-          "context": "Portrait of Edmund Campion.",
+          "provenance": "William Allen, 'An Apology for the Two English Colleges' (1581), reflecting on the founding of Douai College in 1568.",
+          "citation": "William Allen, An Apology for the Two English Colleges (1581), on founding Douai College (1568).",
+          "source_context": "William Allen founded the English College at Douai in Spanish-controlled Flanders in 1568 to train English Catholic seminary priests in exile and sustain Catholicism in England.",
+          "context": "",
           "question_badge": "Author's Purpose",
           "question_type": "Author's Purpose",
           "model_answer": "Allen aimed to preserve English Catholic priesthood by educating young exiles abroad and training missionary priests to re-enter England clandestine to sustain the Catholic faith.",
           "teacher_notes": {
             "source_context": "As traditional Catholic priests from Mary I's reign grew old and died, the Catholic faith in England faced extinction. William Allen founded Douai College in Spanish-controlled Flanders to educate a new generation of missionary priests, transforming passive English Catholicism into an active Counter-Reformation movement. **Hinge Question:** How did the arrival of seminary priests from Douai transform the Elizabethan government's perception of Catholic subjects from harmless dissenters into active traitors?",
-            "hinge_question": "What does Campion's open declaration ('Campion's Brag') reveal about the religious zeal driving clandestine Jesuit missions to England?"
+            "hinge_question": "How did the arrival of seminary priests trained at Douai change the Elizabethan government's view of Catholic subjects from quiet dissenters to potential traitors?"
           },
           "type": "written",
           "text": "Our purpose in erecting this seminary at Douai in Flanders is to draw together English Catholic scholars in exile, to preserve the ancient faith in our native language, and to train zealous young priests who shall return to England secretly to administer the sacraments, reconcile lapsed believers, and rescue Catholic souls from heresy, even at the peril of death.",
@@ -4973,8 +4973,8 @@
           "desc": "Privy Council warrant ordering the seizure of Genoese gold in 1568.",
           "provenance": "Privy Council Register, Whitehall (PC 2/9), November 1568.",
           "citation": "The National Archives, Kew (PC 2/9), November 1568.",
-          "source_context": "Portrait of Sir Francis Walsingham, Secretary of State from 1573. Walsingham deployed dozens of secret agents across England and European ports to intercept letters, raid recusant manors, and infiltrate Jesuit safehouses.",
-          "context": "Portrait of Sir Francis Walsingham, Secretary of State from 1573.",
+          "source_context": "",
+          "context": "",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
           "model_answer": "Source E documents Elizabeth's deliberate legal seizure of money intended to pay Alba's Spanish troops in the Netherlands, directly causing Alba to retaliate by placing an embargo on all English cloth in Antwerp.",
@@ -5648,7 +5648,7 @@
       "banner_image": "/images/eee/kt1/banner_l3_hogenberg_reformation_1566.jpg",
       "banner_caption": "Frans Hogenberg, \"The Iconoclastic Fury (Beeldenstorm) in Antwerp, 20 August 1566\" (contemporary engraving): Escalating Calvinist agitation in the Low Countries that provoked Philip II to dispatch the Duke of Alba’s Spanish army across the Channel.",
       "prologue_audio": "/audio/lessons/eee/lesson_1_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -6770,8 +6770,8 @@
               "desc": "Portrait of Mary of Guise in French renaissance court mourning.",
               "provenance": "National Records of Scotland, Edinburgh (SP13/112), July 1567.",
               "citation": "National Records of Scotland, Edinburgh (SP13/112), July 1567.",
-              "source_context": "Portrait of Mary of Guise. The Guise family was the most militant Catholic faction in France. English Protestants feared that Mary Stuart would act as a puppet for her French Guise uncles, who possessed the military resources to invade England from Scotland.",
-              "context": "Portrait of Mary of Guise. The Guise family was the most militant Catholic faction in France.",
+              "source_context": "The Guise family was the most militant Catholic faction in France. English Protestants feared that Mary Stuart would act as a puppet for her French Guise uncles, who possessed the military resources to invade England from Scotland.",
+              "context": "",
               "question_badge": "Reliability & Provenance",
               "question_type": "Reliability & Provenance",
               "model_answer": "Source C was signed under direct duress while Mary was imprisoned on an island in Lochleven Castle, with Lord Lindsay threatening to cut her throat unless she signed away her crown.",
@@ -6986,8 +6986,8 @@
               "desc": "Portrait of Henri, Duke of Guise in damascened armour.",
               "provenance": "British Library, London (Cotton MS Caligula C.I), January 1569.",
               "citation": "British Library, London (Cotton MS Caligula C.I), January 1569.",
-              "source_context": "Portrait of Henri, Duke of Guise. In the Throckmorton Plot of 1583, French Catholic forces under the Duke of Guise were scheduled to land in Sussex with Spanish financial backing, liberate Mary Stuart from imprisonment, and place her upon the English throne.",
-              "context": "Portrait of Henri, Duke of Guise. In the Throckmorton Plot of 1583.",
+              "source_context": "",
+              "context": "",
               "question_badge": "Source Inference",
               "question_type": "Source Inference",
               "model_answer": "Source E proves that Mary's royal bloodline and Catholic faith acted as an immediate magnet for discontented Catholic gentry in the north, creating an acute fear of rebellion that materialised in late 1569.",
@@ -7364,8 +7364,8 @@
           "desc": "Portrait of Mary of Guise in French renaissance court mourning.",
           "provenance": "National Records of Scotland, Edinburgh (SP13/112), July 1567.",
           "citation": "National Records of Scotland, Edinburgh (SP13/112), July 1567.",
-          "source_context": "Portrait of Mary of Guise. The Guise family was the most militant Catholic faction in France. English Protestants feared that Mary Stuart would act as a puppet for her French Guise uncles, who possessed the military resources to invade England from Scotland.",
-          "context": "Portrait of Mary of Guise. The Guise family was the most militant Catholic faction in France.",
+          "source_context": "The Guise family was the most militant Catholic faction in France. English Protestants feared that Mary Stuart would act as a puppet for her French Guise uncles, who possessed the military resources to invade England from Scotland.",
+          "context": "",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
           "model_answer": "Source C was signed under direct duress while Mary was imprisoned on an island in Lochleven Castle, with Lord Lindsay threatening to cut her throat unless she signed away her crown.",
@@ -7410,8 +7410,8 @@
           "desc": "Portrait of Henri, Duke of Guise in damascened armour.",
           "provenance": "British Library, London (Cotton MS Caligula C.I), January 1569.",
           "citation": "British Library, London (Cotton MS Caligula C.I), January 1569.",
-          "source_context": "Portrait of Henri, Duke of Guise. In the Throckmorton Plot of 1583, French Catholic forces under the Duke of Guise were scheduled to land in Sussex with Spanish financial backing, liberate Mary Stuart from imprisonment, and place her upon the English throne.",
-          "context": "Portrait of Henri, Duke of Guise. In the Throckmorton Plot of 1583.",
+          "source_context": "",
+          "context": "",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
           "model_answer": "Source E proves that Mary's royal bloodline and Catholic faith acted as an immediate magnet for discontented Catholic gentry in the north, creating an acute fear of rebellion that materialised in late 1569.",
@@ -8078,7 +8078,7 @@
       "banner_image": "/images/eee/kt1/banner_l4_lochleven_castle_panorama.jpg",
       "banner_caption": "Lochleven Castle on Castle Island, Kinross-shire: The isolated island fortress where Scottish Protestant lords imprisoned Mary, Queen of Scots and forced her abdication in July 1567.",
       "prologue_audio": "/audio/lessons/eee/lesson_1_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_1",
@@ -10015,7 +10015,7 @@
       "banner_image": "/images/eee/kt2/durham_cathedral_exterior_banner.jpg",
       "banner_caption": "Durham Cathedral: Stronghold of the Prince-Bishops where 4,600 northern rebels tore up the English Bible and celebrated a defiant Latin Mass in November 1569.",
       "prologue_audio": "/audio/lessons/eee/lesson_2_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_2",
@@ -10722,8 +10722,8 @@
               "desc": "Portrait of Alexander Farnese, Duke of Parma in armour with the collar of the Golden Fleece.",
               "provenance": "Archivo General de Simancas, Spain (Estado, legajo 594), January 1588.",
               "citation": "Archivo General de Simancas, Spain (Estado, legajo 594), January 1588.",
-              "source_context": "Portrait of the Duke of Parma, the greatest military strategist of his age. In 1584, William of Orange was assassinated by a Catholic gunman. When Parma captured Antwerp in August 1585, the Dutch Revolt was on the verge of collapse, forcing Elizabeth to abandon neutrality and sign the Treaty of Nonsuch.",
-              "context": "Portrait of the Duke of Parma, the greatest military strategist of his age.",
+              "source_context": "In 1584, William of Orange was assassinated by a Catholic gunman. When Parma captured Antwerp in August 1585, the Dutch Revolt was on the verge of collapse, forcing Elizabeth to abandon neutrality and sign the Treaty of Nonsuch.",
+              "context": "",
               "question_badge": "Author's Purpose",
               "question_type": "Author's Purpose",
               "model_answer": "Parma wanted to alert Philip to the fatal operational flaw in the invasion plan: his barges were unarmed and unseaworthy, making rendezvous impossible without total Spanish naval mastery.",
@@ -11146,8 +11146,8 @@
           "desc": "Portrait of Alexander Farnese, Duke of Parma in armour with the collar of the Golden Fleece.",
           "provenance": "Archivo General de Simancas, Spain (Estado, legajo 594), January 1588.",
           "citation": "Archivo General de Simancas, Spain (Estado, legajo 594), January 1588.",
-          "source_context": "Portrait of the Duke of Parma, the greatest military strategist of his age. In 1584, William of Orange was assassinated by a Catholic gunman. When Parma captured Antwerp in August 1585, the Dutch Revolt was on the verge of collapse, forcing Elizabeth to abandon neutrality and sign the Treaty of Nonsuch.",
-          "context": "Portrait of the Duke of Parma, the greatest military strategist of his age.",
+          "source_context": "In 1584, William of Orange was assassinated by a Catholic gunman. When Parma captured Antwerp in August 1585, the Dutch Revolt was on the verge of collapse, forcing Elizabeth to abandon neutrality and sign the Treaty of Nonsuch.",
+          "context": "",
           "question_badge": "Author's Purpose",
           "question_type": "Author's Purpose",
           "model_answer": "Parma wanted to alert Philip to the fatal operational flaw in the invasion plan: his barges were unarmed and unseaworthy, making rendezvous impossible without total Spanish naval mastery.",
@@ -11790,7 +11790,7 @@
       "banner_image": "/images/eee/kt2/boazio_drake_west_indies_raid.jpg",
       "banner_caption": "San Lorenzo de El Escorial, Spain: Vast granite palace-monastery outside Madrid from which King Philip II directed the Catholic Counter-Reformation and governed Spain’s global empire.",
       "prologue_audio": "/audio/lessons/eee/lesson_2_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_3",
@@ -13535,7 +13535,7 @@
       "banner_image": "/images/eee/kt2/siege_of_antwerp_1585_banner.jpg",
       "banner_caption": "Hendrick Cornelisz Vroom’s Dutch Ships Ramming Spanish Galleys off the Flemish Coast (1617), depicting the Dutch Revolt naval warfare that drew Elizabeth I into open conflict with Spain.",
       "prologue_audio": "/audio/lessons/eee/lesson_2_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2_4",
@@ -16080,7 +16080,7 @@
       "banner_image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
       "banner_caption": "Cornelis Claesz van Wieringen’s The Spanish Armada off the English Coast (c. 1620–1625), capturing English agile galleons engaging Philip II’s crescent fleet across the Channel in July–August 1588.",
       "prologue_audio": "/audio/lessons/eee/lesson_2_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_1",
@@ -17933,7 +17933,7 @@
       "banner_image": "/images/eee/kt3/l9_banner_visscher_southwark.jpg",
       "banner_caption": "Hardwick Hall, Derbyshire (built 1590–1597 for Bess of Hardwick, Countess of Shrewsbury, designed by Robert Smythson). Famous as “Hardwick Hall, more glass than wall”, its soaring mullioned windows and rooftop initials embodied rising Elizabethan noble wealth, classical taste, and renaissance culture.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_1_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -19754,7 +19754,7 @@
       "banner_image": "/images/eee/kt3/l10_banner_saxton_england_1579.jpg",
       "banner_caption": "Pieter Bruegel the Elder, The Harvesters (1565, Metropolitan Museum of Art). Depicting sixteenth-century seasonal grain reapers whose livelihood depended on bountiful summer harvests and labour-intensive arable farming before sheep enclosure.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_2_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian",
+      "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic"
     },
     {
@@ -20516,8 +20516,8 @@
               "desc": "Mendoza dispatch reporting Drake's return from the Pacific.",
               "provenance": "Calendar of State Papers, Spanish (Simancas Archives), Mendoza to Philip II, London, October 1580.",
               "citation": "General Archive of Simancas (Estado, leg. 833), 1580.",
-              "source_context": "Portrait of Sir Richard Grenville. A proud, aggressive Cornish commander, Grenville commanded the fleet of seven ships sent by Raleigh in 1585 to plant the first colony in Virginia. When an indigenous villager allegedly stole a small silver cup, Grenville burned the entire village and standing corn crops, creating lasting enmity with the local tribes.",
-              "context": "Portrait of Sir Richard Grenville. A proud, aggressive Cornish commander.",
+              "source_context": "",
+              "context": "",
               "question_badge": "Author's Purpose",
               "question_type": "Author's Purpose",
               "model_answer": "Mendoza intended to portray Elizabeth as an unprincipled sponsor of piracy who personally profited from stolen Spanish treasure, urging Philip II to treat England's state-sponsored plunder as an act of open war.",
@@ -20937,8 +20937,8 @@
           "desc": "Mendoza dispatch reporting Drake's return from the Pacific.",
           "provenance": "Calendar of State Papers, Spanish (Simancas Archives), Mendoza to Philip II, London, October 1580.",
           "citation": "General Archive of Simancas (Estado, leg. 833), 1580.",
-          "source_context": "Portrait of Sir Richard Grenville. A proud, aggressive Cornish commander, Grenville commanded the fleet of seven ships sent by Raleigh in 1585 to plant the first colony in Virginia. When an indigenous villager allegedly stole a small silver cup, Grenville burned the entire village and standing corn crops, creating lasting enmity with the local tribes.",
-          "context": "Portrait of Sir Richard Grenville. A proud, aggressive Cornish commander.",
+          "source_context": "",
+          "context": "",
           "question_badge": "Author's Purpose",
           "question_type": "Author's Purpose",
           "model_answer": "Mendoza intended to portray Elizabeth as an unprincipled sponsor of piracy who personally profited from stolen Spanish treasure, urging Philip II to treat England's state-sponsored plunder as an act of open war.",
@@ -21676,7 +21676,7 @@
       "banner_image": "/images/eee/kt3/l11_banner_ortelius_world_map_1570.jpg",
       "banner_caption": "Hendrick Cornelisz Vroom, Ocean-Going Galleons Setting Sail (1600, Rijksmuseum, Amsterdam). Illustrating the sleek, multi-masted hulls, combined square and lateen rigging, and low gun decks that enabled late sixteenth-century transoceanic voyages.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_3_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3_4",
@@ -24126,7 +24126,7 @@
       "banner_image": "/images/eee/kt3/l12_banner_debry_virginia_coast_1590.jpg",
       "banner_caption": "Barrier-Island Dunes and Shallow Atlantic Shoals of the Outer Banks (Cape Hatteras National Seashore, North Carolina). These shifting barrier sandbars sheltered Roanoke Island inside Pamlico Sound yet grounded heavy supply ships like the Tiger in June 1585.",
       "prologue_audio": "/audio/lessons/eee/lesson_3_4_prologue.mp3",
-      "prologue_voice_label": "Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "key_individuals": [

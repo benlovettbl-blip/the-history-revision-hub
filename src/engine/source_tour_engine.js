@@ -102,6 +102,9 @@ export const UNITS_WITH_OVERTURES = new Set([
   'maos_china',
   'medieval_world_connected',
   'ks2_ww2',
+  'interwar_ww2',
+  'age_of_revolutions',
+  'us_civil_rights',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);
@@ -1508,9 +1511,36 @@ function ensureTourStyles() {
     .hrh-mobile-cameo-pill {
       display: none !important;
     }
+    @media (hover: none) and (pointer: coarse) {
+      .hrh-tour-credit-keys {
+        display: none;
+      }
+    }
     @media (max-width: 768px) {
       .hrh-mobile-cameo-pill {
         display: inline-flex !important;
+      }
+      .hrh-tour-credit-keys {
+        display: none;
+      }
+      .hrh-tour-dialog.is-watch-hold-open .hrh-tour-watch-strip,
+      .hrh-tour-dialog.is-watch-hold-open .hrh-tour-subtitle-bar {
+        display: none;
+      }
+      .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-stage {
+        justify-content: flex-start;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        padding: 8px 12px 12px;
+        gap: 8px;
+      }
+      .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-canvas {
+        flex: 0 0 auto;
+        min-height: 0;
+        max-height: 25vh;
+      }
+      .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-canvas .hrh-tour-img {
+        max-height: 25vh;
       }
       .hrh-tour-header {
         padding: 10px 12px;
@@ -1549,11 +1579,14 @@ function ensureTourStyles() {
         font-size: 0.85rem;
         line-height: 1.32;
       }
-      .hrh-tour-hold-overlay { padding: 12px; }
+      .hrh-tour-hold-overlay { padding: 12px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
       .hrh-tour-hold-card { padding: 14px; border-radius: 12px; }
+      .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-hold-card { padding: 12px 14px; }
       .hrh-tour-hold-eyebrow { font-size: 0.62rem; padding: 2px 8px; margin-bottom: 6px; }
-      .hrh-tour-hold-q { font-size: 1rem; line-height: 1.28; margin-bottom: 6px; }
-      .hrh-tour-hold-tip { font-size: 0.78rem; line-height: 1.38; margin-bottom: 10px; }
+      .hrh-tour-hold-q { font-size: 0.98rem; line-height: 1.26; margin-bottom: 5px; }
+      .hrh-tour-hold-tip { font-size: 0.76rem; line-height: 1.34; margin-bottom: 8px; }
+      .hrh-tour-hold-actions { gap: 7px; }
+      .hrh-tour-hold-actions .hrh-tour-btn { padding: 6px 11px; font-size: 0.78rem; }
       .hrh-tour-subtitle-bar { font-size: 0.88rem; padding: 8px 12px; min-height: 76px; max-height: 112px; }
       .hrh-tour-music-btn span { display: none; }
       .hrh-overture-dilemma-overlay { padding: 10px 12px; }
@@ -2015,7 +2048,7 @@ export function openSourceTour(tourId) {
           <input type="range" class="hrh-tour-progress" min="0" max="${tour.durationSec}" step="0.1" value="0" aria-label="Tour playback progress" />
           <div class="hrh-tour-time">0:00 / ${fmtTime(tour.durationSec)}</div>
         </div>
-        <div class="hrh-tour-credit">${tour.credit} • Keys: Space (Play/Pause), ←/→ (Chapters), V (Visual Only / Words)${watchPrompt ? ', Q (Question)' : ''}, F (Fullscreen), Esc (Close)</div>
+        <div class="hrh-tour-credit">${tour.credit}<span class="hrh-tour-credit-keys"> • Keys: Space (Play/Pause), ←/→ (Chapters), V (Visual Only / Words)${watchPrompt ? ', Q (Question)' : ''}, F (Fullscreen), Esc (Close)</span></div>
       </div>
     </div>
   `;

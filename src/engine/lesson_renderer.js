@@ -873,6 +873,7 @@ export function renderLesson(lesson) {
       ? `<button type="button" class="hh-bar-btn hh-bar-btn-calm no-print${calmActive ? ' is-active' : ''}" onclick="const on = document.body.classList.toggle('hh-calm-reading-mode'); document.querySelectorAll('.hh-bar-btn-calm, .launchpad-calm-btn').forEach((b) => { b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });" aria-pressed="${calmActive ? 'true' : 'false'}" title="Calm Read: hide inline name chips and dotted underlines for distraction-free reading"><i class="fa-solid fa-feather-pointed"></i> <span class="hh-bar-lbl-desktop">Calm Read</span><span class="hh-bar-lbl-mobile">Calm</span></button>`
       : '';
 
+  let hasPupilStudyTools = false;
   const resourcesMenuHtml = isTrip
     ? `<div id="hh-lesson-resources-popover" popover="auto" class="header-native-popover hh-lesson-menu-popover no-print">
         <div class="hh-menu-group-label">Share</div>
@@ -948,6 +949,7 @@ export function renderLesson(lesson) {
           }
         }
 
+        hasPupilStudyTools = studyItems.length > 0;
         return `<div id="hh-lesson-resources-popover" popover="auto" class="header-native-popover hh-lesson-menu-popover no-print">
           ${printItems.length ? `<div class="hh-menu-print-group"><div class="hh-menu-group-label">Print &amp; PDFs</div>${printItems.join('')}<div class="hh-menu-group-divider"></div></div>` : ''}
           ${studyItems.length ? `<div class="hh-menu-group-label">Study Tools</div>${studyItems.join('')}<div class="hh-menu-group-divider"></div>` : ''}
@@ -997,7 +999,7 @@ export function renderLesson(lesson) {
           <button type="button" class="hh-bar-btn hh-bar-share-btn" data-icon-only="1" onclick="window.shareHubLesson && window.shareHubLesson(this, '${unitId}', ${currentIndex})" title="Share or copy direct link to this lesson" aria-label="Share direct link to this lesson">
             <i class="fa-solid fa-share-nodes" style="color: #059669;"></i>
           </button>
-          <button type="button" class="hh-bar-btn" popovertarget="hh-lesson-resources-popover" title="PDFs, Companions &amp; Share">
+          <button type="button" class="hh-bar-btn${hasPupilStudyTools ? '' : ' hh-bar-files-print-only'}" popovertarget="hh-lesson-resources-popover" title="PDFs, Companions &amp; Share">
             <i class="fa-solid fa-folder-open" style="color: #0284c7;"></i> <span class="hh-bar-lbl-desktop">Resources</span><span class="hh-bar-lbl-mobile">Files</span> <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
           </button>
           ${resourcesMenuHtml}

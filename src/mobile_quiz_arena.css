@@ -236,17 +236,25 @@ body.sen-mode .hh-mqa-root {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 6px;
   margin-bottom: 8px;
   font-size: 0.78rem;
   font-weight: 800;
   color: var(--mqa-text-sub);
 }
 
+.hh-mqa-hud > span {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .hh-mqa-hud-badges {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  flex-wrap: wrap;
+  gap: 5px;
+  min-width: 0;
 }
 
 .hh-mqa-badge {
@@ -257,9 +265,30 @@ body.sen-mode .hh-mqa-root {
   border-radius: 999px;
   font-size: 0.72rem;
   font-weight: 800;
+  white-space: nowrap;
+  flex-shrink: 0;
   background: var(--mqa-bg-subtle);
   border: 1px solid var(--mqa-border-soft);
   color: var(--mqa-text-sub);
+}
+
+@media (max-width: 440px) {
+  .hh-mqa-hud {
+    gap: 5px;
+    font-size: 0.74rem;
+  }
+  .hh-mqa-hud-badges {
+    gap: 4px;
+  }
+  .hh-mqa-badge {
+    padding: 3px 7px;
+    font-size: 0.7rem;
+  }
+  .hh-mqa-hud .hh-cal-toggle.is-compact {
+    padding: 2px 7px;
+    font-size: 0.68rem;
+    gap: 4px;
+  }
 }
 
 .hh-mqa-badge.streak {
