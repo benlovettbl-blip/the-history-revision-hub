@@ -67,8 +67,15 @@ window.openGeographyModal = function(index) {
     document.body.appendChild(modal);
   }
 
-  const mapQuery = location.mapQuery || location.name;
-  const mapSrc = `https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&t=&z=13&ie=UTF8&iwloc=&output=embed`;
+  const mapQuery = location.mapQuery || location.name || 'Historical Site';
+  const externalMapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`;
+  const modalImgSrc = location.image_url
+    ? location.image_url
+    : location.image
+      ? typeof getAssetUrl === 'function'
+        ? getAssetUrl(location.image)
+        : location.image
+      : '';
 
   let rightPanelHtml = `
     <div style="flex: 0 0 350px; background: #f8fafc; padding: 25px; border-left: 1px solid #cbd5e1; overflow-y: auto; display: flex; flex-direction: column; gap: 25px;">
@@ -124,16 +131,17 @@ window.openGeographyModal = function(index) {
       
       <!-- Body -->
       <div style="display: flex; flex: 1; overflow: hidden; flex-direction: row;">
-        <!-- Left: Map -->
-        <div style="flex: 1; background: #e2e8f0; position: relative;">
-          <iframe 
-            width="100%" 
-            height="100%" 
-            frameborder="0" 
-            style="border:0; display:block;"
-            src="${mapSrc}" 
-            allowfullscreen>
-          </iframe>
+        <!-- Left: Archival Location Summary & External Map Link (Zero Auto-Embed Third-Party Tracking) -->
+        <div style="flex: 1; background: #f1f5f9; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 28px; text-align: center; gap: 16px; overflow-y: auto;">
+          ${modalImgSrc ? `<img src="${modalImgSrc}" alt="${location.name}" style="max-width: 100%; max-height: 360px; object-fit: contain; border-radius: 10px; box-shadow: 0 8px 20px rgba(15,23,42,0.14); background: #ffffff;" onerror="this.style.display='none'">` : ''}
+          <div style="max-width: 440px;">
+            <div style="font-size: 0.78rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #475569; margin-bottom: 4px;">${location.region || 'Historical Location'}</div>
+            <h3 style="margin: 0 0 6px; font-size: 1.2rem; color: #0f172a;">${location.name}</h3>
+            ${location.coordinates ? `<p style="margin: 0 0 14px; font-size: 0.88rem; color: #475569;">${location.coordinates}</p>` : ''}
+            <a href="${externalMapUrl}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 8px; background: #1e3a8a; color: #ffffff; font-weight: 700; font-size: 0.9rem; text-decoration: none; box-shadow: 0 4px 12px rgba(30,58,138,0.22);">
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Open in Google Maps (External Site)
+            </a>
+          </div>
         </div>
         
         <!-- Right: Timeline / Info -->

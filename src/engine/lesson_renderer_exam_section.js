@@ -248,17 +248,17 @@ export function renderLessonPostExamTasksSection(ctx) {
             ${lesson.extended.title && lesson.extended.title.toLowerCase().includes('map task')
           ? `
               <div id="extended-map-interactive-${lesson.id}" style="display:none; margin-top: 15px; border: 2px solid #0284c7; border-radius: 8px; padding: 15px; background: #f0f9ff;">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
                   <strong style="color: #0369a1; font-size: 1.05rem;"><i class="fa-solid fa-earth-americas"></i> Interactive Whiteboard Explorer (Middle East):</strong>
-                  <div style="display: flex; gap: 8px;">
-                    <a href="https://www.google.com/maps/@31.2,35.2,6z" target="_blank" rel="noopener noreferrer" style="font-size: 0.85rem; color: #0284c7; font-weight: 600; text-decoration: none; background: #e0f2fe; padding: 4px 10px; border-radius: 4px; border: 1px solid #7dd3fc;">
-                      <i class="fa-brands fa-google"></i> Google Maps Fullscreen
-                    </a>
-                  </div>
                 </div>
-                <p style="font-size: 0.85rem; color: #475569; margin: 0 0 10px 0;">Use mouse wheel or touch to zoom in/out on national borders, the Suez Canal, Straits of Tiran, Jerusalem, and regional waterways during classroom discussion.</p>
-                <div style="width: 100%; height: 420px; border-radius: 6px; overflow: hidden; border: 1.5px solid #0284c7; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
-                  <iframe width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://www.openstreetmap.org/export/embed.html?bbox=25.0%2C20.0%2C55.0%2C38.0&amp;layer=mapnik&amp;marker=31.5%2C35.0" style="border: 0;"></iframe>
+                <p style="font-size: 0.85rem; color: #475569; margin: 0 0 12px 0;">Open an external map in a new tab to inspect national borders, the Suez Canal, Straits of Tiran, Jerusalem, and regional waterways during classroom discussion:</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                  <a href="https://www.openstreetmap.org/#map=6/31.5/35.0" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 7px; font-size: 0.88rem; color: #ffffff; font-weight: 700; text-decoration: none; background: #0369a1; padding: 8px 14px; border-radius: 6px;">
+                    <i class="fa-solid fa-map" aria-hidden="true"></i> OpenStreetMap (External Site)
+                  </a>
+                  <a href="https://www.google.com/maps/@31.2,35.2,6z" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 7px; font-size: 0.88rem; color: #0284c7; font-weight: 700; text-decoration: none; background: #e0f2fe; padding: 8px 14px; border-radius: 6px; border: 1px solid #7dd3fc;">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Google Maps (External Site)
+                  </a>
                 </div>
               </div>
             `
@@ -590,8 +590,8 @@ export function renderLessonPostExamTasksSection(ctx) {
               </div>`;
             })()}
 
-            <!-- Student Response Textarea -->
-            <div style="margin-bottom: 14px;">
+            <!-- Student Response Textarea (Typing Mode Only) -->
+            <div class="laptop-only-response-box" style="margin-bottom: 14px;">
               <label style="display: block; font-size: 0.85rem; font-weight: 700; color: #334155; margin-bottom: 6px;">
                 Your Examination Response:
               </label>

@@ -8638,7 +8638,7 @@ export function renderLesson(lesson) {
           : ''
         }
 
-            <div>
+            <div class="laptop-only-response-box">
               <label style="display: block; font-size: 0.85rem; font-weight: 700; color: #475569; margin-bottom: 6px;">
                 <i class="fa-solid fa-pen-to-square"></i> Student Planning Scratchpad (Prioritise your factor hierarchy &amp; concluding judgement):
               </label>

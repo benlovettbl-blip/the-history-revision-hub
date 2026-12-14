@@ -167,7 +167,7 @@ def generate_cover_plan(week, day, overrides=None, target_date=None, period_filt
         "date_str": date_str,
         "date_tag": date_tag,
         "when_word": resolved_when,
-        "tutor_group": "Warrior 2",
+        "tutor_group": "",
         "tutor_times": "AM (08:45–09:10) & PM Mobile Collection (15:50–15:55)",
         "duties": day_duties,
         "general_note": general_note,
@@ -260,13 +260,14 @@ def generate_cover_plan(week, day, overrides=None, target_date=None, period_filt
     return plan
 
 def render_email_text(plan, recipient=None, sender=None):
-    recip = recipient.strip() if recipient and recipient.strip() else "Paul"
-    send = sender.strip() if sender and sender.strip() else "Ben"
+    recip = recipient.strip() if recipient and recipient.strip() else "Cover Lead"
+    send = sender.strip() if sender and sender.strip() else "History Teacher"
     lines = []
     lines.append(f"Dear {recip},")
     when_word = plan.get("when_word", "today")
     lines.append(f"Please find below the cover for {when_word}, {plan['day']}, {plan['date_str']} ({plan['week']}).")
-    lines.append(f"Tutor AM / PM {plan.get('tutor_group', 'Warrior 2')}")
+    if plan.get("tutor_group"):
+        lines.append(f"Tutor AM / PM {plan['tutor_group']}")
     
     if plan.get("duties"):
         duty_strs = [f"{d['time']} ({d['duty']})" for d in plan["duties"]]
@@ -424,8 +425,8 @@ if __name__ == "__main__":
     parser.add_argument("--when", choices=["today", "tomorrow"], default=None, help="Force 'today' or 'tomorrow' phrasing")
     parser.add_argument("--date", default=None, help="Specific date e.g. '22 September 2026' or '2026-09-22'")
     parser.add_argument("--periods", default=None, help="Comma-separated periods to include e.g. '1,3' or '3'")
-    parser.add_argument("--recipient", default="Paul", help="Recipient name (defaults to 'Paul')")
-    parser.add_argument("--sender", default="Ben", help="Sender name (defaults to 'Ben')")
+    parser.add_argument("--recipient", default="Cover Lead", help="Recipient name (defaults to 'Cover Lead')")
+    parser.add_argument("--sender", default="History Teacher", help="Sender name (defaults to 'History Teacher')")
     parser.add_argument("--general-note", default="All cover set on VLE; please allow pupils to use laptops as textbooks only.", help="General instructions appended to duties line")
     args = parser.parse_args()
     

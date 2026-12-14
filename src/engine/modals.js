@@ -4334,12 +4334,12 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
             <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
               <div style="display: flex; align-items: center; gap: 6px;">
                 <span style="font-size: 0.72rem; font-weight: 700; color: #94a3b8; text-transform: uppercase; width: 44px;">To:</span>
-                <input type="text" id="coverRecipientInput" value="${localStorage.getItem('cover_recipient') || 'Paul'}" style="background: #162032; border: 1px solid #334155; border-radius: 6px; color: #f8fafc; font-size: 0.84rem; font-weight: 600; padding: 4px 10px; width: 130px; outline: none;" placeholder="Paul">
+                <input type="text" id="coverRecipientInput" value="${localStorage.getItem('cover_recipient') || 'Cover Lead'}" style="background: #162032; border: 1px solid #334155; border-radius: 6px; color: #f8fafc; font-size: 0.84rem; font-weight: 600; padding: 4px 10px; width: 130px; outline: none;" placeholder="Cover Lead">
               </div>
 
               <div style="display: flex; align-items: center; gap: 6px;">
                 <span style="font-size: 0.72rem; font-weight: 700; color: #94a3b8; text-transform: uppercase; width: 44px;">From:</span>
-                <input type="text" id="coverSenderInput" value="${localStorage.getItem('cover_sender_name') || 'Ben'}" style="background: #162032; border: 1px solid #334155; border-radius: 6px; color: #f8fafc; font-size: 0.84rem; font-weight: 600; padding: 4px 10px; width: 130px; outline: none;" placeholder="Ben">
+                <input type="text" id="coverSenderInput" value="${localStorage.getItem('cover_sender_name') || 'History Teacher'}" style="background: #162032; border: 1px solid #334155; border-radius: 6px; color: #f8fafc; font-size: 0.84rem; font-weight: 600; padding: 4px 10px; width: 130px; outline: none;" placeholder="History Teacher">
               </div>
             </div>
 
@@ -4352,15 +4352,11 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
           <!-- Email Body Section -->
           <div style="padding-top: 18px; display: flex; flex-direction: column; gap: 12px;">
             <div>
-              Dear <span id="clozeRecipientDisplay" style="font-weight: 700; color: #ffffff;">Paul</span>,
+              Dear <span id="clozeRecipientDisplay" style="font-weight: 700; color: #ffffff;">Cover Lead</span>,
             </div>
 
             <div>
               Please find below the cover <span id="clozeWhenPhrase">for </span><strong id="clozeDateDisplay" style="color: #93c5fd;">...</strong>.
-            </div>
-
-            <div>
-              Tutor AM / PM Warrior 2
             </div>
 
             <!-- Duties & General Note Line -->
@@ -4404,7 +4400,7 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
               Thanks
             </div>
             <div style="color: #ffffff; font-weight: 700; font-size: 0.95rem;">
-              <span id="clozeSenderDisplay">Ben</span>
+              <span id="clozeSenderDisplay">History Teacher</span>
             </div>
 
           </div>
@@ -4469,8 +4465,8 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
   let lastRenderedDayKey = '';
   let latestPeriodsSnapshot = [];
   let latestMetaSnapshot = {
-    recipient: 'Paul',
-    sender: 'Ben',
+    recipient: 'Cover Lead',
+    sender: 'History Teacher',
     whenPhrase: 'for ',
     dateStr: '',
     dutiesStr: 'none',
@@ -4861,10 +4857,10 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
       whenPhrase = 'for ';
     }
 
-    const savedRecipient = localStorage.getItem('cover_recipient') || 'Paul';
+    const savedRecipient = localStorage.getItem('cover_recipient') || 'Cover Lead';
     const recipient = (recipientInput && recipientInput.value.trim()) || savedRecipient;
 
-    const savedSender = localStorage.getItem('cover_sender_name') || 'Ben';
+    const savedSender = localStorage.getItem('cover_sender_name') || 'History Teacher';
     const sender = (senderInput && senderInput.value.trim()) || savedSender;
 
     const defaultGenNote =
@@ -5354,9 +5350,9 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
 
   // 5. Synchronize Clean Plain-Text Output, Mail Links & Memory Payload (Non-destructive to DOM focus)
   function syncCoverEmailAndPayload() {
-    const savedRecipient = localStorage.getItem('cover_recipient') || 'Paul';
+    const savedRecipient = localStorage.getItem('cover_recipient') || 'Cover Lead';
     const recipient = (recipientInput && recipientInput.value.trim()) || savedRecipient;
-    const savedSender = localStorage.getItem('cover_sender_name') || 'Ben';
+    const savedSender = localStorage.getItem('cover_sender_name') || 'History Teacher';
     const sender = (senderInput && senderInput.value.trim()) || savedSender;
     const defaultGenNote =
       'All cover set on VLE; please allow pupils to use laptops as textbooks only.';
@@ -5385,7 +5381,6 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
     emailLines.push(
       `Please find below the cover ${whenPhrase}${currentDay}, ${dateStr} (${currentWeek}).`,
     );
-    emailLines.push('Tutor AM / PM Warrior 2');
 
     if (includeGeneralNote && generalNote) {
       emailLines.push(`Duties: ${dutiesStr} ${generalNote}`);

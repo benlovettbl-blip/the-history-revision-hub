@@ -7,6 +7,7 @@ import './mock_review_studio.css';
 import { buildMockReviewDocxBlob } from './utils/client_docx_builder.js';
 
 const STORAGE_KEY = 'hh_gcse_mock_review_v1';
+const IDENTITY_SESSION_KEY = 'hh_gcse_mock_review_identity_v1';
 const SITE_ORIGIN_FALLBACK = 'https://historystep.co.uk';
 
 export const EDEXCEL_OPTIONS = [
@@ -1508,16 +1509,31 @@ function getDefaultState() {
 
 function loadSavedState() {
   const base = getDefaultState();
+  let sessionIdentity = { pupilName: '', className: '' };
+  try {
+    const rawId = sessionStorage.getItem(IDENTITY_SESSION_KEY);
+    if (rawId) {
+      const parsedId = JSON.parse(rawId);
+      if (parsedId && typeof parsedId === 'object') {
+        sessionIdentity = {
+          pupilName: String(parsedId.pupilName || ''),
+          className: String(parsedId.className || ''),
+        };
+      }
+    }
+  } catch (_) {}
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return base;
+    if (!raw) return { ...base, ...sessionIdentity };
     const parsed = JSON.parse(raw);
-    if (!parsed || typeof parsed !== 'object') return base;
+    if (!parsed || typeof parsed !== 'object') return { ...base, ...sessionIdentity };
     const rawChecks = Array.isArray(parsed.sessionChecks) ? parsed.sessionChecks : [];
     const rawGp = parsed.greenPenFix && typeof parsed.greenPenFix === 'object' ? parsed.greenPenFix : {};
     return {
       ...base,
       ...parsed,
+      pupilName: sessionIdentity.pupilName,
+      className: sessionIdentity.className,
       selectedOptions: { ...base.selectedOptions, ...(parsed.selectedOptions || {}) },
       selectedMockPapers: { ...base.selectedMockPapers, ...(parsed.selectedMockPapers || {}) },
       satPapers: { ...base.satPapers, ...(parsed.satPapers || {}) },
@@ -1534,14 +1550,30 @@ function loadSavedState() {
       previousSnapshot: parsed.previousSnapshot && typeof parsed.previousSnapshot === 'object' ? parsed.previousSnapshot : null,
     };
   } catch (_) {
-    return base;
+    return { ...base, ...sessionIdentity };
   }
 }
 
 function saveState() {
   if (!activeState) return;
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(activeState));
+    sessionStorage.setItem(
+      IDENTITY_SESSION_KEY,
+      JSON.stringify({
+        pupilName: String(activeState.pupilName || ''),
+        className: String(activeState.className || ''),
+      }),
+    );
+  } catch (_) {}
+  try {
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({
+        ...activeState,
+        pupilName: '',
+        className: '',
+      }),
+    );
   } catch (_) {}
 }
 

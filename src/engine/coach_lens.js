@@ -881,14 +881,9 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
       <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
       <span>Give Me a Starter</span>
     </button>
-    <button type="button" class="hh-coach-btn hh-coach-btn-check" aria-label="Check my draft for ${escHtml(labelShort)}">
-      <i class="fa-solid fa-clipboard-check" aria-hidden="true"></i>
-      <span>Self-Check Draft</span>
-    </button>
   `;
 
   const starterBtn = actionsEl.querySelector('.hh-coach-btn-starter');
-  const checkBtn = actionsEl.querySelector('.hh-coach-btn-check');
   const boxKey = `${meta.unitId}::${meta.lessonId}::${meta.questionId}`;
 
   starterBtn.addEventListener('click', async () => {
@@ -905,71 +900,6 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
           one_next_upgrade: 'Drop in the starter below, then finish the sentence using one name, date, or detail from this lesson.',
           starter_suggestion: starter,
           reading_clue: meta.stageNum ? `Check Stage ${meta.stageNum} above for your key details.` : '',
-        },
-      },
-      meta,
-      boxKey,
-    );
-  });
-
-  checkBtn.addEventListener('click', async () => {
-    const draft = String(textarea.value || '').trim();
-    const words = countWords(draft);
-    const prevStarters = usedStartersByBox.get(boxKey) || [];
-    const starter = await getLocalStarter(meta, draft, prevStarters);
-
-    if (words < 4) {
-      renderCoachPanelContent(
-        panelEl,
-        textarea,
-        {
-          badge: { id: 'great_start', label: 'Ready to Start' },
-          coaching: {
-            what_you_nailed: 'Your answer box is open and ready whenever you are.',
-            one_next_upgrade: 'Type at least one short sentence first (4+ words), then tap Self-Check Draft again.',
-            starter_suggestion: starter,
-            reading_clue: meta.stageNum ? `Look at Stage ${meta.stageNum} for one clue to include.` : '',
-          },
-        },
-        meta,
-        boxKey,
-      );
-      return;
-    }
-
-    const payload = await buildCoachRequestPayload(meta, draft);
-    const hasCausal = /\b(?:because|therefore|consequently|led to|meant that|caused|however|although|as a result|so that|whereas|due to)\b/i.test(draft);
-    const hasDate = /\b(?:1\d{3}|20[0-2]\d|\d{1,4}\s*(?:BC|AD|BCE|CE))\b/i.test(draft);
-    const matchedTerms = (payload.keyTerms || []).filter((t) => t && draft.toLowerCase().includes(t.toLowerCase()));
-    const hasSpecifics = hasDate || matchedTerms.length > 0;
-
-    let nailed = `You have written ${words} words tackling ${labelShort} — saved safely on this device.`;
-    if (matchedTerms.length > 0) {
-      nailed = `Strong historical detail (${words} words) using ${matchedTerms.slice(0, 2).join(', ')}.`;
-    } else if (hasCausal) {
-      nailed = `Good explanation (${words} words) with clear causal reasoning.`;
-    }
-
-    let upgrade = 'Compare your answer against the Reveal Answer drawer above to verify every key fact.';
-    if (!hasSpecifics) {
-      upgrade = 'Add one specific name, date, or key historical term from the lesson to make your answer sharper.';
-    } else if (!hasCausal) {
-      upgrade = 'Explain why this mattered using a causal link such as "because", "therefore", or "this led to".';
-    }
-
-    renderCoachPanelContent(
-      panelEl,
-      textarea,
-      {
-        badge: {
-          id: hasSpecifics && hasCausal ? 'strong_evidence' : 'great_start',
-          label: hasSpecifics && hasCausal ? 'Solid Draft' : 'Local Self-Check',
-        },
-        coaching: {
-          what_you_nailed: nailed,
-          one_next_upgrade: upgrade,
-          starter_suggestion: starter,
-          reading_clue: meta.stageNum ? `Check Stage ${meta.stageNum} to double-check one key detail.` : '',
         },
       },
       meta,

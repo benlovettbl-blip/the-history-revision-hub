@@ -3321,8 +3321,8 @@ export function renderLessonNoteScaffold(lesson, unitId) {
             </div>
           </div>
 
-          <!-- Pupil Interactive Textarea (Streamlined - Max Writing Room) -->
-          <div style="margin-bottom: 10px; position: relative;">
+          <!-- Pupil Interactive Textarea (Streamlined - Max Writing Room, Typing Mode Only) -->
+          <div class="laptop-only-response-box" style="margin-bottom: 10px; position: relative;">
             <textarea class="note-scaffold-textarea" id="note-text-${lessonId}-${idx}" rows="4" placeholder="" oninput="window.saveNoteScaffoldInput('${lessonId}', ${idx}, this.value);" style="width: 100%; box-sizing: border-box; border: 1.5px solid #cbd5e1; border-radius: 6px; padding: 9px 11px; font-family: 'Inter', sans-serif; font-size: 0.83rem; line-height: 1.45; color: #0f172a; resize: vertical; min-height: 85px; background: #ffffff; transition: border-color 0.2s ease;" onfocus="this.style.borderColor='#0284c7';" onblur="this.style.borderColor='#cbd5e1';"></textarea>
             <span id="note-card-saved-${lessonId}-${idx}" style="position: absolute; right: 8px; bottom: 8px; font-size: 0.65rem; font-weight: 700; color: #10b981; opacity: 0; transition: opacity 0.2s ease; background: rgba(255,255,255,0.92); padding: 1px 5px; border-radius: 3px; pointer-events: none; border: 1px solid #bbf7d0;">✓ Saved</span>
           </div>

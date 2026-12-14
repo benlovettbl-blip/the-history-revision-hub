@@ -408,26 +408,28 @@ function renderStage5DraftDrawer(q, qUid, boardConfig) {
 
   return {
     btnHtml: `
-      <button type="button" class="hh-s5-pill-btn hh-s5-draft-btn" data-action="toggle-element" data-target-id="ep-draft-${qUid}">
+      <button type="button" class="hh-s5-pill-btn hh-s5-draft-btn hh-laptop-only-flex" data-action="toggle-element" data-target-id="ep-draft-${qUid}">
         <i class="fa-solid fa-pen-to-square" style="color:#475569;" aria-hidden="true"></i>
         <span>Draft on Screen</span>
         <i class="fa-solid fa-chevron-down wb-dd-chevron" aria-hidden="true"></i>
       </button>
     `,
     drawerHtml: `
-      <div id="ep-draft-${qUid}" class="scaffold-box hh-s5-panel hh-s5-draft-panel no-print" style="display:none;">
-        <div class="hh-s5-drawer-head">
-          <label for="${escStimAttr(qUid)}_input" class="hh-s5-drawer-kicker">On-Screen Practice Scratchpad</label>
-          <span id="${escStimAttr(qUid)}_wordcount" class="hh-s5-wordcount-pill">0 words</span>
+      <div class="laptop-only-response-box">
+        <div id="ep-draft-${qUid}" class="scaffold-box hh-s5-panel hh-s5-draft-panel no-print" style="display:none;">
+          <div class="hh-s5-drawer-head">
+            <label for="${escStimAttr(qUid)}_input" class="hh-s5-drawer-kicker">On-Screen Practice Scratchpad</label>
+            <span id="${escStimAttr(qUid)}_wordcount" class="hh-s5-wordcount-pill">0 words</span>
+          </div>
+          <textarea
+            id="${escStimAttr(qUid)}_input"
+            class="hh-s5-draft-textarea"
+            rows="5"
+            placeholder="${escStimAttr(placeholder)}"
+            oninput="window.hhUpdateStage5DraftMeta && window.hhUpdateStage5DraftMeta('${escStimAttr(qUid)}', ${checkOcr ? 'true' : 'false'})"
+          ></textarea>
+          <div id="${escStimAttr(qUid)}_trap_alert" class="hh-s5-trap-alert" style="display:none;"></div>
         </div>
-        <textarea
-          id="${escStimAttr(qUid)}_input"
-          class="hh-s5-draft-textarea"
-          rows="5"
-          placeholder="${escStimAttr(placeholder)}"
-          oninput="window.hhUpdateStage5DraftMeta && window.hhUpdateStage5DraftMeta('${escStimAttr(qUid)}', ${checkOcr ? 'true' : 'false'})"
-        ></textarea>
-        <div id="${escStimAttr(qUid)}_trap_alert" class="hh-s5-trap-alert" style="display:none;"></div>
       </div>
     `,
   };

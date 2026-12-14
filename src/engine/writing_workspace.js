@@ -9,7 +9,7 @@
  *     Tier 1: Strictly read-only, non-copyable retrieval cue chips
  *     Tier 2: Spoken Key Vocabulary bank (speechSynthesis preview + tap to insert)
  *     Tier 3: Locked-Prefix Open Analytical Starter (strips legacy ___ / ... templates)
- * - Runs instant zero-API guardrails & Local Self-Check with optional quiet AI upgrade.
+ * - Runs instant zero-API writing workspace with graduated 3-tier scaffolding.
  */
 
 import {
@@ -829,12 +829,6 @@ export function createWritingWorkspaceController({
           <span id="hh-guardrail-msg">Type your answer in your own words above.</span>
         </div>
 
-        <div class="hh-dock-action-row">
-          <button type="button" class="hh-dock-primary-btn" id="hh-dock-selfcheck-btn">
-            <i class="fa-solid fa-clipboard-check"></i> <span>Local Self-Check</span>
-          </button>
-        </div>
-
         <div class="hh-selfcheck-panel" id="hh-selfcheck-panel" hidden></div>
         <div class="hh-dock-mode-footer">
           <button type="button" class="hh-dock-disable-typing-btn" id="hh-dock-disable-typing-btn">
@@ -1434,11 +1428,6 @@ export function createWritingWorkspaceController({
         persistCurrentDraft();
       });
     }
-
-    dockEl.querySelector('#hh-dock-selfcheck-btn')?.addEventListener('click', () => {
-      persistCurrentDraft();
-      renderLocalSelfCheck();
-    });
 
     // Export tab bindings
     const nIn = dockEl.querySelector('#hh-dock-pupil-name');

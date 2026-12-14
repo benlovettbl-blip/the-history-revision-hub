@@ -1438,6 +1438,10 @@ function selectivePublicCopyPlugin() {
           if (!keepPdfs && childRel === 'pdfs') continue;
           if (childRel === 'database.json') continue;
           if (childRel === 'pdfs/master_provenance_copyright_register.pdf') continue;
+          if (childRel === 'chess_tournament.html') continue;
+          if (childRel === 'master_visual_audit_gallery.html') continue;
+          if (childRel === 'source_visual_verification_gallery.html') continue;
+          if (childRel === 'units/usa/falling_blocks.html') continue;
           const sPath = path.join(src, entry.name);
           const dPath = path.join(dst, entry.name);
           if (entry.isDirectory()) {

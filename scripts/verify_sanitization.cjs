@@ -128,6 +128,9 @@ for (const relPath of allFiles) {
       if (/outcomes\s+first\s+group/i.test(line)) {
         issues.push({ file: relPath, line: idx + 1, type: 'ofg', text: line.trim() });
       }
+      if (/\bwarrior\s+2\b/i.test(line)) {
+        issues.push({ file: relPath, line: idx + 1, type: 'tutor_group_warrior_2', text: line.trim() });
+      }
 
       // Check third-party living educator names, commercial EdTech brands, and personal blogs on app/public surfaces
       if (isPedagogySurface(relPath)) {
