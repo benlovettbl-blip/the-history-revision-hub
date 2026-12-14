@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T10:28:23.578Z",
+  "updatedAt": "2026-12-14T11:05:47.125Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -5268,18 +5268,18 @@
       "uploadedAt": "2026-12-12T13:56:24.731Z"
     },
     "pdfs/ks2_crime_and_punishment_scheme_of_work.pdf": {
-      "sha256": "fa1043305df19939af4e00966bf81231b57df35509001ba8de984544d4e5ab1e",
-      "md5": "1054932a4f2f8eab285829089484ce67",
-      "bytes": 625459,
-      "mtimeMs": 1796994854219,
-      "uploadedAt": "2026-12-11T13:18:10.262Z"
+      "sha256": "07f10d71acad70dc6ee3a4b54076db2a153e53bd62ae3e0a8ef94dcd637681a3",
+      "md5": "48fee302b7472b1874573071089578cb",
+      "bytes": 639137,
+      "mtimeMs": 1797246303681,
+      "uploadedAt": "2026-12-14T11:05:46.473Z"
     },
     "pdfs/ks2_crime_and_punishment_textbook.pdf": {
-      "sha256": "08975e90586854368e0f8275846fb6c3bfad30c4a16df21761e7da62bd56f242",
-      "md5": "9df783e3edb6562a5d1ef6b55ce2e64d",
-      "bytes": 1445465,
-      "mtimeMs": 1796990806650,
-      "uploadedAt": "2026-12-11T12:09:47.176Z"
+      "sha256": "fed1fba27bcf445115dfab6275c8c7b2d5245ee0d5dc72cd4f713d9b082a6b57",
+      "md5": "46719a807490322ae094e13872b38734",
+      "bytes": 6260566,
+      "mtimeMs": 1797246316045,
+      "uploadedAt": "2026-12-14T11:05:46.493Z"
     },
     "pdfs/ks2_crime_and_punishment/ks2_crime_and_punishment_pupil_workbook_spine.pdf": {
       "sha256": "4db5d4a2a178a8ccaafa8e40859433972f85e7ed57f77a7c89deac877f8ab7fc",
@@ -5303,11 +5303,11 @@
       "uploadedAt": "2026-12-12T13:56:24.824Z"
     },
     "pdfs/ks2_crime_and_punishment/ks2_crime_and_punishment_scheme_of_work.pdf": {
-      "sha256": "c642a46204ff6e23fcad5dcf8d168092d835d66e8dcc4e3762ce1cce33eb6d92",
-      "md5": "d56ffe6d817bf8b956a483a06efe5485",
-      "bytes": 639068,
-      "mtimeMs": 1796990806549,
-      "uploadedAt": "2026-12-11T12:09:47.114Z"
+      "sha256": "07f10d71acad70dc6ee3a4b54076db2a153e53bd62ae3e0a8ef94dcd637681a3",
+      "md5": "48fee302b7472b1874573071089578cb",
+      "bytes": 639137,
+      "mtimeMs": 1797246303682,
+      "uploadedAt": "2026-12-14T11:05:46.101Z"
     },
     "pdfs/ks2_crime_and_punishment/ks2_crime_and_punishment_source_bibliography.pdf": {
       "sha256": "88d59c3ea25a92120b1fb3120e6aa2e1996c2483e079f846d3bc6b5a8508506e",
@@ -5324,11 +5324,11 @@
       "uploadedAt": "2026-12-09T23:55:07.570Z"
     },
     "pdfs/ks2_crime_and_punishment/ks2_crime_and_punishment_textbook.pdf": {
-      "sha256": "08975e90586854368e0f8275846fb6c3bfad30c4a16df21761e7da62bd56f242",
-      "md5": "9df783e3edb6562a5d1ef6b55ce2e64d",
-      "bytes": 1445465,
-      "mtimeMs": 1796990806565,
-      "uploadedAt": "2026-12-11T12:09:47.531Z"
+      "sha256": "fed1fba27bcf445115dfab6275c8c7b2d5245ee0d5dc72cd4f713d9b082a6b57",
+      "md5": "46719a807490322ae094e13872b38734",
+      "bytes": 6260566,
+      "mtimeMs": 1797246316049,
+      "uploadedAt": "2026-12-14T11:05:46.666Z"
     },
     "pdfs/ks2_crime_and_punishment/lesson_01_roman_law_curse_tablets_worksheet.pdf": {
       "sha256": "3eb57a0d9b1888c6453be3f1d6500b4bc8e0a90b69a705f4afda5c8b0d508722",
@@ -5534,11 +5534,11 @@
       "uploadedAt": "2026-12-12T13:56:24.936Z"
     },
     "pdfs/ks2_kingdom_of_benin_scheme_of_work.pdf": {
-      "sha256": "a404a7a60933400f0e34f320d30278a296fecb2f741aac1d5422f7b3a9fd7ae6",
-      "md5": "6729da24628d1d73efc89d931ce2bf4b",
-      "bytes": 640567,
-      "mtimeMs": 1796994855159,
-      "uploadedAt": "2026-12-11T13:18:10.616Z"
+      "sha256": "fca9693f836c21d6915ecfa8658d740b334aa23d7a24e98fc069dacf36579ba9",
+      "md5": "c1cd8b6762fe494cdf53ad90584e9df8",
+      "bytes": 654901,
+      "mtimeMs": 1797246273245,
+      "uploadedAt": "2026-12-14T11:05:46.216Z"
     },
     "pdfs/ks2_kingdom_of_benin_pupil_workbook.pdf": {
       "sha256": "40bab103e3b9aefb686df659c47923cbb4e94de5a99bb49d4dc475bd0e974661",
@@ -5555,11 +5555,11 @@
       "uploadedAt": "2026-12-12T13:56:25.022Z"
     },
     "pdfs/ks2_kingdom_of_benin_textbook.pdf": {
-      "sha256": "85ff9a285f3015360b505d5401cfc0b9351339c0a4c293840d842ea0eb93135e",
-      "md5": "a835a4f44197a4a5e616fcd36910c202",
-      "bytes": 1847753,
-      "mtimeMs": 1796990826262,
-      "uploadedAt": "2026-12-11T12:09:48.940Z"
+      "sha256": "6425eaaad7994d2fe82b9e45aaadffddeaa97ee04ffa5b6e0df8298baf48ba30",
+      "md5": "f849fcc00b8cc3b53234b2ba7afeb4dc",
+      "bytes": 5509798,
+      "mtimeMs": 1797246283824,
+      "uploadedAt": "2026-12-14T11:05:46.624Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_Guided_Quick_Story_Pack.pdf": {
       "sha256": "8cdfe5921cbe58fb765fcd75a81af57843599e33d067e2c6654ea182b3027caa",
@@ -5583,11 +5583,11 @@
       "uploadedAt": "2026-12-12T13:56:24.986Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_scheme_of_work.pdf": {
-      "sha256": "0e74c9f6f29a061bc1c2182897d2c10c2a0f5815c30710edf182f71683c342ed",
-      "md5": "5a50011e917b806f631a44262f0ebbc9",
-      "bytes": 635335,
-      "mtimeMs": 1796990826103,
-      "uploadedAt": "2026-12-11T12:09:49.041Z"
+      "sha256": "fca9693f836c21d6915ecfa8658d740b334aa23d7a24e98fc069dacf36579ba9",
+      "md5": "c1cd8b6762fe494cdf53ad90584e9df8",
+      "bytes": 654901,
+      "mtimeMs": 1797246273245,
+      "uploadedAt": "2026-12-14T11:05:46.110Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_source_bibliography.pdf": {
       "sha256": "f7fac6561c3b10f9900f492f74181a3c6a37bc0f77097963779b485f06b0c055",
@@ -5611,11 +5611,11 @@
       "uploadedAt": "2026-12-11T12:09:49.149Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_textbook.pdf": {
-      "sha256": "85ff9a285f3015360b505d5401cfc0b9351339c0a4c293840d842ea0eb93135e",
-      "md5": "a835a4f44197a4a5e616fcd36910c202",
-      "bytes": 1847753,
-      "mtimeMs": 1796990826125,
-      "uploadedAt": "2026-12-11T12:09:49.281Z"
+      "sha256": "6425eaaad7994d2fe82b9e45aaadffddeaa97ee04ffa5b6e0df8298baf48ba30",
+      "md5": "f849fcc00b8cc3b53234b2ba7afeb4dc",
+      "bytes": 5509798,
+      "mtimeMs": 1797246283840,
+      "uploadedAt": "2026-12-14T11:05:46.230Z"
     },
     "pdfs/ks2_kingdom_of_benin/lesson_02_oba_ewuare_golden_city_worksheet.pdf": {
       "sha256": "b9b39f12f7436c16e5ad3ea6e4fb5b3fd4f2ce6844331550d7e5b72e4cd0ff62",
@@ -5688,18 +5688,18 @@
       "uploadedAt": "2026-12-12T13:56:25.083Z"
     },
     "pdfs/ks2_local_history_detective_scheme_of_work.pdf": {
-      "sha256": "3d48ec78f146750b5b1d3d0514bcd9ca3bc86a6b70061522feab69c94aec9cff",
-      "md5": "7171449f8c0a7c09ab76ecf745d582b5",
-      "bytes": 601740,
-      "mtimeMs": 1796994857199,
-      "uploadedAt": "2026-12-11T13:18:10.357Z"
+      "sha256": "c254e4d0bd8bba889b11d5dfef5369e8a4766af6a097ed7b13c0047490366891",
+      "md5": "0ff09f757513d79434e45ca9ebcf6231",
+      "bytes": 615310,
+      "mtimeMs": 1797246318111,
+      "uploadedAt": "2026-12-14T11:05:46.664Z"
     },
     "pdfs/ks2_local_history_detective_textbook.pdf": {
-      "sha256": "f4979c06e28f013175ee56bb12f019e3aaf5f46bcbe1dc7813158386cf59512d",
-      "md5": "3b45358e17a6155bac41e9059df8b937",
-      "bytes": 1797577,
-      "mtimeMs": 1796990806842,
-      "uploadedAt": "2026-12-11T12:09:50.004Z"
+      "sha256": "128616ea38bb43f483e71ad83c760ef9171cc72f91c024b2772a9dd2630109b3",
+      "md5": "f94915fe083b3c683cb963bd7641db05",
+      "bytes": 6613158,
+      "mtimeMs": 1797246332620,
+      "uploadedAt": "2026-12-14T11:05:46.912Z"
     },
     "pdfs/ks2_local_history_detective/ks2_local_history_detective_pupil_workbook_spine.pdf": {
       "sha256": "2e38ce9944d033c5326eff655ab07911f8100cb83b0eacaa860da2df4e837c5d",
@@ -5716,11 +5716,11 @@
       "uploadedAt": "2026-12-09T23:55:11.762Z"
     },
     "pdfs/ks2_local_history_detective/ks2_local_history_detective_scheme_of_work.pdf": {
-      "sha256": "c5a08822dc73d57a7267096332605e9a2b11fcf5bec5a1b251e0fc97cbdf71a0",
-      "md5": "cb9c70ed651270071866f0ce61f8a5a5",
-      "bytes": 615499,
-      "mtimeMs": 1796990806729,
-      "uploadedAt": "2026-12-11T12:09:50.189Z"
+      "sha256": "c254e4d0bd8bba889b11d5dfef5369e8a4766af6a097ed7b13c0047490366891",
+      "md5": "0ff09f757513d79434e45ca9ebcf6231",
+      "bytes": 615310,
+      "mtimeMs": 1797246318111,
+      "uploadedAt": "2026-12-14T11:05:46.634Z"
     },
     "pdfs/ks2_local_history_detective/ks2_local_history_detective_pupil_workbook.pdf": {
       "sha256": "8c287b97f1e9459f8529550ddd30b35ae1bced93e306207698ae74127fd953a2",
@@ -5744,11 +5744,11 @@
       "uploadedAt": "2026-12-14T08:50:38.867Z"
     },
     "pdfs/ks2_local_history_detective/ks2_local_history_detective_textbook.pdf": {
-      "sha256": "f4979c06e28f013175ee56bb12f019e3aaf5f46bcbe1dc7813158386cf59512d",
-      "md5": "3b45358e17a6155bac41e9059df8b937",
-      "bytes": 1797577,
-      "mtimeMs": 1796990806747,
-      "uploadedAt": "2026-12-11T12:09:50.281Z"
+      "sha256": "128616ea38bb43f483e71ad83c760ef9171cc72f91c024b2772a9dd2630109b3",
+      "md5": "f94915fe083b3c683cb963bd7641db05",
+      "bytes": 6613158,
+      "mtimeMs": 1797246332628,
+      "uploadedAt": "2026-12-14T11:05:47.124Z"
     },
     "pdfs/ks2_local_history_detective/lesson_01_place_names_os_maps_worksheet.pdf": {
       "sha256": "975af334bb9804c186837088fce3726a123383209ed7a5e4f1d1d6ce2e3b9b10",
@@ -6241,11 +6241,11 @@
       "uploadedAt": "2026-12-11T12:09:53.747Z"
     },
     "pdfs/ks2_victorian_britain_scheme_of_work.pdf": {
-      "sha256": "6ce7dba00cc853a4afd6fb1eb9163ab25791244a2e947f53037821e605bbf911",
-      "md5": "140b6536080a982edf495fc388e17b8a",
-      "bytes": 621481,
-      "mtimeMs": 1796994856162,
-      "uploadedAt": "2026-12-11T13:18:10.524Z"
+      "sha256": "01319a5cc2be910ac6251bade08fde50c5a673640532f4972f2278303af39f31",
+      "md5": "74e374f7bde5b8948ed3c0187d22741f",
+      "bytes": 635900,
+      "mtimeMs": 1797246287750,
+      "uploadedAt": "2026-12-14T11:05:46.695Z"
     },
     "pdfs/ks2_victorian_britain_retrieval_companion.pdf": {
       "sha256": "b90b258024da66c25ba87206094dcd9795b31c638e59ce6b3522e5730f2c4dfb",
@@ -6255,11 +6255,11 @@
       "uploadedAt": "2026-12-12T13:56:25.447Z"
     },
     "pdfs/ks2_victorian_britain_textbook.pdf": {
-      "sha256": "b3a9331829b511c804dad32d8c878d63f412e17e153abb6b4f423611c1c107e6",
-      "md5": "4b9c5e172efec865132cd263051b6d0c",
-      "bytes": 1597505,
-      "mtimeMs": 1796990807715,
-      "uploadedAt": "2026-12-11T12:09:53.384Z"
+      "sha256": "54097f6e9af31cfab5402c4c303266ed391224611da0dbbeda3bd6703490fb59",
+      "md5": "11457f932d477325a3de7e56d7edff99",
+      "bytes": 6034372,
+      "mtimeMs": 1797246300001,
+      "uploadedAt": "2026-12-14T11:05:46.924Z"
     },
     "pdfs/ks2_victorian_britain/ks2_victorian_britain_pupil_workbook_spine.pdf": {
       "sha256": "8c8507284cfa16d39fcb25299de14b70e10c3e29d122ca997799460719603b36",
@@ -6283,11 +6283,11 @@
       "uploadedAt": "2026-12-11T12:09:54.086Z"
     },
     "pdfs/ks2_victorian_britain/ks2_victorian_britain_scheme_of_work.pdf": {
-      "sha256": "f5fd5e887ab53da2bdc4be24b68b5ce4da294f636779e051cde703b149940c6f",
-      "md5": "76d6b5d62de72319cbe04daf59db896e",
-      "bytes": 635799,
-      "mtimeMs": 1796990806878,
-      "uploadedAt": "2026-12-11T12:09:53.468Z"
+      "sha256": "01319a5cc2be910ac6251bade08fde50c5a673640532f4972f2278303af39f31",
+      "md5": "74e374f7bde5b8948ed3c0187d22741f",
+      "bytes": 635900,
+      "mtimeMs": 1797246287750,
+      "uploadedAt": "2026-12-14T11:05:46.925Z"
     },
     "pdfs/ks2_victorian_britain/ks2_victorian_britain_Guided_Quick_Story_Pack.pdf": {
       "sha256": "74a2d374a6a8569304e7dec6500e86bb9b790c96cd8d5335fa6f440553a35258",
@@ -6353,11 +6353,11 @@
       "uploadedAt": "2026-12-12T13:56:25.656Z"
     },
     "pdfs/ks2_victorian_britain/ks2_victorian_britain_textbook.pdf": {
-      "sha256": "b3a9331829b511c804dad32d8c878d63f412e17e153abb6b4f423611c1c107e6",
-      "md5": "4b9c5e172efec865132cd263051b6d0c",
-      "bytes": 1597505,
-      "mtimeMs": 1796990806902,
-      "uploadedAt": "2026-12-11T12:09:54.255Z"
+      "sha256": "54097f6e9af31cfab5402c4c303266ed391224611da0dbbeda3bd6703490fb59",
+      "md5": "11457f932d477325a3de7e56d7edff99",
+      "bytes": 6034372,
+      "mtimeMs": 1797246300004,
+      "uploadedAt": "2026-12-14T11:05:47.091Z"
     },
     "pdfs/ks2_ww2_pupil_workbook_spine.pdf": {
       "sha256": "1ac374e2cc78e5d6f70b5b9d5ef2c48826a97b7a8ed638ea936a402645de35c2",

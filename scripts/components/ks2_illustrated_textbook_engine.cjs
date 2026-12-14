@@ -202,7 +202,7 @@ function cleanBlockDisplayTitle(rawTitle, stageDate = '') {
   let dateChip = '';
 
   const leadMatch = title.match(
-    /^((?:c\.?\s*)?(?:AD\s*)?\d[\d,\s–\-]*s?(?:\s*(?:BC|AD))?(?:\s*(?:[–\-]|&)\s*(?:(?:c\.?\s*)?(?:AD\s*)?\d[\d,\s]*s?(?:\s*(?:BC|AD))?|Today))?)\s*:\s*(.+)$/i
+    /^((?:c\.?\s*)?(?:AD\s*)?\d[\d,\s–\-]*s?(?:\s*(?:BC|AD))?(?:\s*(?:[–\-]|&)\s*(?:(?:c\.?\s*)?(?:AD\s*)?(?:(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+)?\d[\d,\s]*s?(?:\s*(?:BC|AD))?|Today|Present))?)\s*:\s*(.+)$/i
   );
   if (leadMatch) {
     dateChip = leadMatch[1].trim();
@@ -1022,6 +1022,10 @@ const WAVE_1_UNIT_BUNDLES = [
   require('./ks2_units/ks2_ancient_greece.cjs'),
   require('./ks2_units/ks2_early_islamic_baghdad.cjs'),
   require('./ks2_units/ks2_maya_civilisation.cjs'),
+  require('./ks2_units/ks2_kingdom_of_benin.cjs'),
+  require('./ks2_units/ks2_victorian_britain.cjs'),
+  require('./ks2_units/ks2_crime_and_punishment.cjs'),
+  require('./ks2_units/ks2_local_history_detective.cjs'),
 ].map((createUnitBundle) =>
   createUnitBundle({
     esc,

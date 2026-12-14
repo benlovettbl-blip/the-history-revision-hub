@@ -600,6 +600,7 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
       path.join(pubUnitPdfDir, `${unitId}_textbook.pdf`),
     ];
     for (const pp of pdfPaths) {
+      fs.mkdirSync(path.dirname(pp), { recursive: true });
       fs.writeFileSync(pp, pdfBuf);
     }
 

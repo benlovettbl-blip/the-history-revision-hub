@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
-  <title>KS2 • Enquiry 2: Why was factory and coal-mine work so dangerous for Victorian children? | The History Revision Hub</title>
+  <title>KS2 • Enquiry 2: Why was factory and coal-mine work so dangerous for Victorian children? | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Lora:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
@@ -578,7 +578,7 @@
     </section>
 
     <footer class="sheet-footer">
-      <span>The History Revision Hub • KS2: Victorian Britain — Steam Railways, Factories, Workhouses and Classrooms (1837–1901) (KS2 • Enquiry 2)</span>
+      <span>HistoryStep • KS2: Victorian Britain — Steam Railways, Factories, Workhouses and Classrooms (1837–1901) (KS2 • Enquiry 2)</span>
       <span>Authentic Archival Sources: Science Museum (London), National Gallery, Victoria and Albert Museum, Wellcome Collection, Library of Congress &amp; Wikimedia Commons (Zero AI Imagery)</span>
     </footer>
   </main>
@@ -714,9 +714,13 @@
         }
       };
       player.onerror = () => speakFallbackStep(idx);
-      const _rawSrc = String(step.src || '');
-      const _isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
-      player.src = !_isLocalHost && _rawSrc.startsWith('/audio/') ? 'https://media.historyrevisionhub.co.uk' + _rawSrc : _rawSrc;
+      const isLocalHost =
+        typeof location !== 'undefined' &&
+        (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+      player.src =
+        !isLocalHost && String(step.src || '').startsWith('/audio/')
+          ? 'https://media.historystep.co.uk' + step.src
+          : step.src;
       player.play().catch(() => speakFallbackStep(idx));
     }
 

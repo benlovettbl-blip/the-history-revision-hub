@@ -21,7 +21,7 @@ window.UNIT_DATA = {
   "enquiry_question": "How can maps, buildings, archives, memorials, and living memories unlock the history on our own doorstep?",
   "workbooks": [
     {
-      "title": "12-Page Classroom Textbook",
+      "title": "16-Page Illustrated Classroom Textbook",
       "url": "/units/ks2_local_history_detective/textbook.html",
       "pdf": "/pdfs/ks2_local_history_detective_textbook.pdf",
       "type": "textbook"
@@ -158,6 +158,31 @@ window.UNIT_DATA = {
             "question": "What do we call evidence created during the historical period itself—such as an 1885 map or a carved medieval wall?",
             "answer": "A primary source",
             "explanation": "Local history detectives find primary sources right outside on pavements, walls, and maps!"
+          },
+          {
+            "question": "Which three groups sailed from northern Europe to invade and settle parts of Britain between AD 43 and 1066?",
+            "answer": "The Romans, the Anglo-Saxons, and the Vikings (followed by the Normans in 1066).",
+            "explanation": "Each group brought its own language and left clues behind across British towns and villages."
+          },
+          {
+            "question": "What was the Industrial Revolution, which transformed many British towns in the 1700s and 1800s?",
+            "answer": "A huge shift from hand-made village crafts to steam factories, coal mines, canals, and railways.",
+            "explanation": "Factories and railway lines reshaped almost every high street and parish across Britain."
+          },
+          {
+            "question": "Why do local historians check old brick or stone buildings alongside written records?",
+            "answer": "Buildings show materials, dates, and clues about how rich or busy a town was, even if papers are lost.",
+            "explanation": "A carved date stone, brick arch, or shop front is real physical evidence standing right on the pavement."
+          },
+          {
+            "question": "What does 'continuity' mean when studying a town or village over hundreds of years?",
+            "answer": "Things that stayed the same—like an ancient road line, parish church, or town name.",
+            "explanation": "Every high street mixes continuity from the past with modern shops and roads."
+          },
+          {
+            "question": "Why can talking to an older relative or neighbour help a historian study the 1950s or 1960s?",
+            "answer": "People still alive remember everyday sights, prices, and events that were never written down in official books.",
+            "explanation": "Spoken memories recorded carefully are a valuable historical source alongside buildings and maps."
           }
         ]
       },

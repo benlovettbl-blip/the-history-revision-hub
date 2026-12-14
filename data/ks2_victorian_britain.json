@@ -21,7 +21,7 @@
   "enquiry_question": "How did steam power, factory reform, compulsory schools, and new inventions transform childhood and daily life under Queen Victoria?",
   "workbooks": [
     {
-      "title": "12-Page Classroom Textbook",
+      "title": "16-Page Illustrated Classroom Textbook",
       "url": "/units/ks2_victorian_britain/textbook.html",
       "pdf": "/pdfs/ks2_victorian_britain_textbook.pdf",
       "type": "textbook"
@@ -158,6 +158,31 @@
             "question": "Today we send instant text messages—how did families living in different towns share news in the 1800s?",
             "answer": "By writing paper letters carried by post coaches and later fast mail trains",
             "explanation": "In 1840, Victorians invented the world’s very first sticky postage stamp!"
+          },
+          {
+            "question": "Before steam engines were invented, what two natural forces pushed sailing ships and turned grain windmills?",
+            "answer": "Wind and flowing river water.",
+            "explanation": "For centuries before coal engines, sailors and millers relied on wind sails and wooden waterwheels."
+          },
+          {
+            "question": "What happens to liquid water inside a sealed kettle when a hot fire boils it?",
+            "answer": "It turns into hot steam that pushes upwards and escapes under pressure.",
+            "explanation": "Engineers realised this strong push from boiling water could drive pistons and turn heavy wheels."
+          },
+          {
+            "question": "Until the early 1800s, what kind of settlement did most families in Britain live in?",
+            "answer": "Small farming villages and market towns in the countryside.",
+            "explanation": "Before factories drew huge crowds to cities, roughly four out of five British families lived in rural areas."
+          },
+          {
+            "question": "During the Tudor and Stuart periods, why did children from poor families rarely attend school every weekday?",
+            "answer": "Schools cost money, and children were often needed to help families farm, spin wool, or run errands.",
+            "explanation": "Free schools for every child did not yet exist in Britain when Victoria became queen."
+          },
+          {
+            "question": "What two different kinds of primary source from the 1800s can show us what ordinary life looked like back then?",
+            "answer": "Written diaries or letters alongside paintings, drawings, and early photographs.",
+            "explanation": "Looking at both written records and pictures helps historians check whether a source shows the full story."
           }
         ]
       },

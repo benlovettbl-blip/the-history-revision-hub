@@ -21,7 +21,7 @@
   "enquiry_question": "How and why have crimes, policing, trials, and punishments changed across 2,000 years of British history?",
   "workbooks": [
     {
-      "title": "12-Page Classroom Textbook",
+      "title": "16-Page Illustrated Classroom Textbook",
       "url": "/units/ks2_crime_and_punishment/textbook.html",
       "pdf": "/pdfs/ks2_crime_and_punishment_textbook.pdf",
       "type": "textbook"
@@ -158,6 +158,31 @@
             "question": "Before the Romans invaded Britain in AD 43, how did Iron Age tribes pass on their customs and rules?",
             "answer": "By spoken word and memory rather than written law books",
             "explanation": "Iron Age Britain had skilled craftworkers and hillforts, but Rome brought Britain’s first written law codes."
+          },
+          {
+            "question": "In which year did Emperor Claudius send four Roman legions to conquer Britain?",
+            "answer": "AD 43.",
+            "explanation": "Roman soldiers, governors, and town courts ruled much of Britain for nearly four hundred years."
+          },
+          {
+            "question": "How did the Anglo-Saxons, Normans, and Tudors follow each other in the timeline of British history?",
+            "answer": "Anglo-Saxons first, then Normans (1066), then Tudors (1485).",
+            "explanation": "Keeping British periods in order helps us see whether fairness and punishments changed slowly or quickly."
+          },
+          {
+            "question": "What are 'primary sources' in history, and what is one example?",
+            "answer": "Evidence made at the time being studied—for example a coin, diary, law book, or Roman stone carving.",
+            "explanation": "Primary sources from different centuries let historians see real laws and court cases up close."
+          },
+          {
+            "question": "What did the Romans call the open market square at the heart of every planned Roman town in Britain?",
+            "answer": "The forum.",
+            "explanation": "The forum sat beside the main public hall where town leaders met to trade and settle arguments."
+          },
+          {
+            "question": "Why do historians say some things in history show 'continuity' while other things show 'change'?",
+            "answer": "Continuity means habits that stayed much the same over time, while change means rules or methods that became different.",
+            "explanation": "Across two thousand years of crime and punishment, some ideas lasted for centuries while others changed fast."
           }
         ]
       },

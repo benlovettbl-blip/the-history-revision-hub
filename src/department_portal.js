@@ -315,7 +315,7 @@ const UNIT_HEALTH_DATA = [
     enquiries: '6 Enquiries',
     hours: '6–9 Hours',
     workbookText: '16-Page Pupil Workbook',
-    textbookText: '12-Page Classroom Textbook',
+    textbookText: '16-Page Illustrated Textbook',
     mapText: 'Britain 7-Site Justice Map (Roman Bath to 1984 Leicester DNA)',
     workbookPdf: '/pdfs/ks2_crime_and_punishment_pupil_workbook.pdf',
     textbookPdf: '/pdfs/ks2_crime_and_punishment_textbook.pdf',
@@ -328,7 +328,7 @@ const UNIT_HEALTH_DATA = [
     enquiries: '6 Enquiries',
     hours: '6–9 Hours',
     workbookText: '16-Page Pupil Workbook',
-    textbookText: '12-Page Classroom Textbook',
+    textbookText: '16-Page Illustrated Textbook',
     mapText: 'Benin City (Edo), 16,000 km Iya Earthworks, Ife & Gwato Map',
     workbookPdf: '/pdfs/ks2_kingdom_of_benin_pupil_workbook.pdf',
     textbookPdf: '/pdfs/ks2_kingdom_of_benin_textbook.pdf',
@@ -341,7 +341,7 @@ const UNIT_HEALTH_DATA = [
     enquiries: '6 Enquiries',
     hours: '6–9 Hours',
     workbookText: '16-Page Pupil Workbook',
-    textbookText: '12-Page Classroom Textbook',
+    textbookText: '16-Page Illustrated Textbook',
     mapText: 'Britain Railways, Cotton Mills, Coal Valleys & Seaside Map',
     workbookPdf: '/pdfs/ks2_victorian_britain_pupil_workbook.pdf',
     textbookPdf: '/pdfs/ks2_victorian_britain_textbook.pdf',
@@ -354,7 +354,7 @@ const UNIT_HEALTH_DATA = [
     enquiries: '6 Enquiries',
     hours: '6–9 Hours',
     workbookText: '16-Page Pupil Workbook',
-    textbookText: '12-Page Classroom Textbook',
+    textbookText: '16-Page Illustrated Textbook',
     mapText: 'Britain Place-Name Endings (-chester, -ton, -by) Detective Map',
     workbookPdf: '/pdfs/ks2_local_history_detective_pupil_workbook.pdf',
     textbookPdf: '/pdfs/ks2_local_history_detective_textbook.pdf',
@@ -1120,7 +1120,7 @@ function renderTrackerTab(container) {
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
           ${pillLink('/pdfs/ks2_local_history_detective_pupil_workbook_spine.pdf', '<i class="fa-solid fa-file-pen"></i> KS3-Bridge Workbook (16p)', '#ffffff', '#0f766e', '#5eead4', 'B&W Structured Spine Workbook (KS3-Bridge)')}
-          ${pillLink('/pdfs/ks2_local_history_detective_textbook.pdf', '<i class="fa-solid fa-book-open"></i> Bridge Textbook (12p)', '#ffffff', '#0f766e', '#5eead4')}
+          ${pillLink('/pdfs/ks2_local_history_detective_textbook.pdf', '<i class="fa-solid fa-book-open"></i> Bridge Textbook (16p)', '#ffffff', '#0f766e', '#5eead4')}
           ${pillLink('/pdfs/fareham_red_brick_chimneys_local_study.pdf', '<i class="fa-solid fa-landmark"></i> Solent Regional Study (4p)', '#ffffff', '#1e3a8a', '#bfdbfe', 'Regional Local History Pack: Fareham Red Brick, Clay Pits & Tallboy Chimneys (1780–1914)')}
           <button type="button" onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()" style="padding: 4px 10px; background: #0f766e; color: #ffffff; border: none; border-radius: 5px; font-size: 0.74rem; font-weight: 700; cursor: pointer;">
             <i class="fa-solid fa-sliders"></i> Regional Packs

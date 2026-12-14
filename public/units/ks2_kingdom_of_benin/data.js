@@ -21,7 +21,7 @@ window.UNIT_DATA = {
   "enquiry_question": "How did the rainforest Kingdom of Benin build giant earthworks, a sacred royal court, and world-famous brass sculptures?",
   "workbooks": [
     {
-      "title": "12-Page Classroom Textbook",
+      "title": "16-Page Illustrated Classroom Textbook",
       "url": "/units/ks2_kingdom_of_benin/textbook.html",
       "pdf": "/pdfs/ks2_kingdom_of_benin_textbook.pdf",
       "type": "textbook"
@@ -158,6 +158,31 @@ window.UNIT_DATA = {
             "question": "If a past society did not print paper history books, what clues can still tell us about their lives?",
             "answer": "Archaeological earthworks, sculptures, tools, spoken stories, and visitors’ accounts",
             "explanation": "Physical artefacts and oral traditions are vital historical sources alongside written texts."
+          },
+          {
+            "question": "Before people lived in towns with factories and supermarkets, how did early farming communities produce their food?",
+            "answer": "They cleared small fields, planted seeds, and kept herds of domestic animals.",
+            "explanation": "Earlier history topics such as Skara Brae show how farming let people settle in permanent villages."
+          },
+          {
+            "question": "What does the abbreviation 'AD' mean when historians write a year such as AD 900?",
+            "answer": "Anno Domini—a year counted forwards after the traditional birth year of Jesus.",
+            "explanation": "Historians use BC for years before this point and AD for years moving forwards towards today."
+          },
+          {
+            "question": "Roughly how many kilometres long is Hadrian's Wall across northern Britain, which the Romans built out of stone and earth?",
+            "answer": "About 117 kilometres (73 Roman miles).",
+            "explanation": "Hadrian's Wall helps us compare huge ancient British building projects with giant earthworks elsewhere in the world."
+          },
+          {
+            "question": "Which metal did Bronze Age craftworkers make by mixing soft copper with tin?",
+            "answer": "Bronze.",
+            "explanation": "Heating and pouring melted metal into moulds began thousands of years ago in both Europe and Africa."
+          },
+          {
+            "question": "Why do historians compare two different civilisations from the same century, such as Britain and West Africa around AD 900?",
+            "answer": "To spot surprising similarities, differences, and global achievements across the same period.",
+            "explanation": "Comparing societies around AD 900 prevents us from thinking history only happened in one part of the world."
           }
         ]
       },

@@ -37,6 +37,10 @@ const WORLD_ILLUSTRATED_V4_UNITS = new Set([
   'ks2_ancient_greece',
   'ks2_early_islamic_baghdad',
   'ks2_maya_civilisation',
+  'ks2_crime_and_punishment',
+  'ks2_kingdom_of_benin',
+  'ks2_victorian_britain',
+  'ks2_local_history_detective',
 ]);
 const RIGHTS_DB_PATH = path.join(ROOT_DIR, 'scripts', 'master_rights_database.json');
 const PUB_PDF_DIR = path.join(ROOT_DIR, 'public', 'pdfs');
