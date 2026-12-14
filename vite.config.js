@@ -1711,9 +1711,12 @@ export default defineConfig({
   server: {
     port: 3003,
     host: true,
-    open: true,
+    open: false,
     watch: {
       ignored: ['**/public/assets/infographics/**', '**/public/pdfs/**', '**/dist/**', '**/dist2/**', '**/scratch/**', '**/temp_backups/**'],
     },
+  },
+  preview: {
+    open: false,
   },
 });
