@@ -61,12 +61,21 @@ function validateOvertureSpec(unitId, spec) {
   spec.beats.forEach((b, i) => {
     if (!b.image) throw new Error(`[${unitId}] Beat ${i + 1} missing image`);
     checkImg(b.image, `beat ${b.id || i + 1}`);
+    if (Array.isArray(b.compareImages)) {
+      b.compareImages.forEach((ci, ciIdx) => {
+        if (!ci || !ci.image) {
+          throw new Error(`[${unitId}] Beat ${b.id || i + 1} compareImages[${ciIdx}] missing image`);
+        }
+        checkImg(ci.image, `beat ${b.id || i + 1} compareImages[${ciIdx}]`);
+      });
+    }
     if (!['male_historian', 'female_historian'].includes(b.voiceKey)) {
       throw new Error(`[${unitId}] Beat ${b.id || i + 1}: invalid voiceKey ${b.voiceKey}`);
     }
     const text = String(b.text || '');
+    const spokenCheck = String(b.ttsText || b.text || '');
     for (const pat of BANNED_SPOKEN_PATTERNS) {
-      if (pat.test(text)) {
+      if (pat.test(text) || pat.test(spokenCheck)) {
         throw new Error(`[${unitId}] Beat ${b.id} violates Evergreen/Sanitization rule (${pat}): "${text}"`);
       }
     }
@@ -338,9 +347,10 @@ async function compileUnitOverture(unitId) {
     const speechDurs = [];
     const beatJobs = spec.beats.map((b, i) => {
       const vId = voiceIds[b.voiceKey];
+      const spokenSource = String(b.ttsText || b.text || '');
       const hash = crypto
         .createHash('sha256')
-        .update(JSON.stringify({ vId, style: b.style, text: b.text }))
+        .update(JSON.stringify({ vId, style: b.style, text: spokenSource }))
         .digest('hex')
         .slice(0, 16);
       const cachedWav = path.join(BEAT_CACHE_DIR, `${spec.id}_${b.id}_${hash}.wav`);
@@ -351,7 +361,7 @@ async function compileUnitOverture(unitId) {
         voiceId: vId,
         style: b.style,
         text: b.text,
-        spokenText: expandBritishDatesForSpeech(b.text),
+        spokenText: expandBritishDatesForSpeech(spokenSource),
         outWavPath: cachedWav,
       };
     });
@@ -410,8 +420,17 @@ async function compileUnitOverture(unitId) {
       let gapDur = 0;
       let isCanvasChange = false;
       if (i > 0) {
-        isCanvasChange = b.image !== spec.beats[i - 1].image;
-        gapDur = isCanvasChange ? actSwellSec : turnPauseSec;
+        const prevBeat = spec.beats[i - 1];
+        const prevKey = JSON.stringify(prevBeat.compareImages || prevBeat.image);
+        const currKey = JSON.stringify(b.compareImages || b.image);
+        isCanvasChange = prevKey !== currKey;
+        if (typeof prevBeat.pauseAfterSec === 'number') {
+          gapDur = Math.max(0.04, Number(prevBeat.pauseAfterSec));
+        } else if (typeof b.pauseBeforeSec === 'number') {
+          gapDur = Math.max(0.04, Number(b.pauseBeforeSec));
+        } else {
+          gapDur = isCanvasChange ? actSwellSec : turnPauseSec;
+        }
         const gapWav = path.join(tmpDir, `gap_${i}.wav`);
         makeSilenceWav(gapDur, gapWav);
         concatParts.push(gapWav);
@@ -420,13 +439,17 @@ async function compileUnitOverture(unitId) {
 
       const speechStartSec = Number(cursor.toFixed(2));
       const speechEndSec = Number((cursor + speechDurs[i]).toFixed(2));
-      // Trigger canvas crossfade 0.55s into the act swell so the painting blooms right before speech
-      const visualStartSec =
-        i === 0
-          ? 0
-          : isCanvasChange
-            ? Number(Math.max(0, speechStartSec - 0.55).toFixed(2))
-            : speechStartSec;
+      // Compute visual cut timing: crisp hard cut, dip-black veil, or smooth 0.55s act-swell crossfade
+      let visualStartSec = speechStartSec;
+      if (i === 0) {
+        visualStartSec = 0;
+      } else if (b.cutMode === 'hard') {
+        visualStartSec = Number(Math.max(0, speechStartSec - Math.min(0.06, gapDur)).toFixed(2));
+      } else if (b.cutMode === 'dip-black') {
+        visualStartSec = Number(Math.max(0, speechStartSec - Math.min(0.32, gapDur)).toFixed(2));
+      } else if (isCanvasChange) {
+        visualStartSec = Number(Math.max(0, speechStartSec - Math.min(0.55, gapDur)).toFixed(2));
+      }
 
       concatParts.push(rawTrimmedWavs[i]);
       cursor += speechDurs[i];
@@ -438,7 +461,14 @@ async function compileUnitOverture(unitId) {
         ...(b.speaker ? { speaker: b.speaker } : {}),
         voiceKey: b.voiceKey,
         image: b.image,
+        ...(Array.isArray(b.compareImages) ? { compareImages: b.compareImages } : {}),
+        ...(b.cutMode ? { cutMode: b.cutMode } : {}),
+        ...(b.intertitle ? { intertitle: b.intertitle } : {}),
+        ...(b.scoreDrop ? { scoreDrop: true } : {}),
+        ...(typeof b.scoreGain === 'number' ? { scoreGain: Number(b.scoreGain) } : {}),
+        ...(typeof b.pauseAfterSec === 'number' ? { pauseAfterSec: Number(b.pauseAfterSec) } : {}),
         ...(b.objectPosition ? { objectPosition: b.objectPosition } : {}),
+        ...(b.fit ? { fit: b.fit } : {}),
         ...(typeof b.startScale === 'number' ? { startScale: Number(b.startScale) } : {}),
         startSec: visualStartSec,
         speechStartSec,

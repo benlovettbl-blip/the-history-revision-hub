@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-13T23:30:05.103Z",
+  "updatedAt": "2026-12-14T00:14:07.657Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -194812,6 +194812,20 @@
       "bytes": 243164,
       "mtimeMs": 1797199331363,
       "uploadedAt": "2026-12-13T22:05:01.610Z"
+    },
+    "audio/source_tours/medieval_world_connected_unit_cover_voice.mp3": {
+      "sha256": "e236d3e0537af0582bd9ad282f292f63644e0f97fe378c18cc31b36ca8bb71b5",
+      "md5": "1ce451adf1026ba934b7b4b084ccddfe",
+      "bytes": 1085228,
+      "mtimeMs": 1797207234819,
+      "uploadedAt": "2026-12-14T00:14:07.613Z"
+    },
+    "audio/source_tours/medieval_world_connected_unit_cover_score.mp3": {
+      "sha256": "feeb983eadc47f252c2b59d8cdbf48644e8e5a0a4c4094d4e8d9e1000f571721",
+      "md5": "647b630071bacaa1b4187641baab9a28",
+      "bytes": 1627577,
+      "mtimeMs": 1797207244971,
+      "uploadedAt": "2026-12-14T00:14:07.657Z"
     }
   }
 }

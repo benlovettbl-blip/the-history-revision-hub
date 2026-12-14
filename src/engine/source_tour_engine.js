@@ -100,6 +100,7 @@ export const UNITS_WITH_OVERTURES = new Set([
   'aqa_conflict_asia',
   'russia_soviet_union',
   'maos_china',
+  'medieval_world_connected',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);
@@ -576,12 +577,118 @@ function ensureTourStyles() {
       object-fit: cover;
       transition: opacity 1.15s cubic-bezier(0.4, 0, 0.2, 1);
     }
+    .hrh-tour-dialog.is-overture .hrh-tour-img-layer.is-contain {
+      object-fit: contain;
+      padding: 28px 44px;
+      box-sizing: border-box;
+      background: radial-gradient(circle at center, #262c38 0%, #090c12 84%);
+    }
     .hrh-tour-img-layer.is-active {
       opacity: 1;
       z-index: 2;
     }
     .hrh-tour-img-layer.is-standby {
       z-index: 1;
+    }
+    .hrh-tour-dialog.is-overture.is-cut-hard .hrh-tour-img-layer {
+      transition: opacity 0.16s ease-out;
+    }
+    .hrh-overture-diptych-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px;
+      background: #07090d;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.36s ease;
+    }
+    .hrh-overture-diptych-layer.is-active {
+      opacity: 1;
+      z-index: 3;
+    }
+    .hrh-overture-diptych-layer.is-standby {
+      opacity: 0;
+      z-index: 2;
+    }
+    .hrh-tour-dialog.is-overture.is-cut-hard .hrh-overture-diptych-layer {
+      transition: opacity 0.16s ease-out;
+    }
+    .hrh-overture-diptych-layer.is-instant {
+      transition: none !important;
+    }
+    .hrh-overture-diptych-pane {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #0c1018;
+    }
+    .hrh-overture-diptych-pane.is-contain {
+      background: radial-gradient(circle at center, #262c38 0%, #0b0e15 86%);
+      padding: 26px;
+      box-sizing: border-box;
+    }
+    .hrh-overture-diptych-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      will-change: transform;
+      transform-origin: center center;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+    .hrh-overture-diptych-pane.is-contain .hrh-overture-diptych-img {
+      object-fit: contain;
+      filter: drop-shadow(0 16px 30px rgba(0, 0, 0, 0.65));
+    }
+    .hrh-overture-diptych-tag {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      z-index: 2;
+      background: rgba(2, 6, 23, 0.78);
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      color: #fde68a;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+    }
+    .hrh-overture-dip-veil {
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      background: #020409;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease;
+    }
+    .hrh-overture-dip-veil.is-active {
+      opacity: 1;
+    }
+    @media (max-width: 640px) {
+      .hrh-overture-diptych-layer {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+      }
+      .hrh-overture-diptych-pane.is-contain {
+        padding: 14px;
+      }
+      .hrh-overture-diptych-tag {
+        left: 10px;
+        bottom: 10px;
+        font-size: 0.62rem;
+        padding: 3px 8px;
+      }
     }
     .hrh-tour-vignette {
       position: absolute;
@@ -688,13 +795,13 @@ function ensureTourStyles() {
       animation: fadeInUp 0.3s ease-out;
     }
     .hrh-overture-dilemma-card {
-      max-width: 780px;
+      max-width: 840px;
       width: 100%;
       margin: auto 0;
       background: linear-gradient(155deg, rgba(15, 23, 42, 0.96) 0%, rgba(30, 41, 59, 0.96) 100%);
       border: 1px solid rgba(251, 191, 36, 0.42);
       border-radius: 16px;
-      padding: 24px 26px;
+      padding: 18px 24px;
       box-shadow: 0 24px 48px rgba(0, 0, 0, 0.65);
       text-align: center;
       color: #f8fafc;
@@ -702,7 +809,7 @@ function ensureTourStyles() {
     }
     .hrh-overture-dilemma-eyebrow {
       display: inline-block;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 800;
       letter-spacing: 0.09em;
       text-transform: uppercase;
@@ -711,51 +818,51 @@ function ensureTourStyles() {
       border: 1px solid rgba(251, 191, 36, 0.35);
       border-radius: 999px;
       padding: 3px 11px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
     .hrh-overture-dilemma-q {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: clamp(1.2rem, 2.3vw, 1.55rem);
-      line-height: 1.32;
+      font-size: clamp(1.1rem, 2.0vw, 1.38rem);
+      line-height: 1.28;
       color: #ffffff;
-      margin: 0 0 10px 0;
+      margin: 0 0 8px 0;
     }
     .hrh-overture-dilemma-tip {
-      font-size: 0.88rem;
-      line-height: 1.48;
+      font-size: 0.84rem;
+      line-height: 1.4;
       color: #cbd5e1;
-      margin: 0 auto 14px auto;
-      max-width: 640px;
+      margin: 0 auto 10px auto;
+      max-width: 680px;
     }
     .hrh-overture-dilemma-bookend {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 7px;
-      font-size: 0.78rem;
-      line-height: 1.38;
+      font-size: 0.75rem;
+      line-height: 1.36;
       color: #fde68a;
       background: rgba(251, 191, 36, 0.1);
       border: 1px solid rgba(251, 191, 36, 0.25);
       border-radius: 8px;
-      padding: 6px 12px;
-      margin: 0 auto 14px auto;
-      max-width: 620px;
+      padding: 5px 11px;
+      margin: 0 auto 12px auto;
+      max-width: 660px;
     }
     .hrh-overture-enquiries-grid {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 7px;
-      margin-bottom: 18px;
+      gap: 6px;
+      margin-bottom: 14px;
     }
     .hrh-overture-enquiry-pill {
       background: rgba(255, 255, 255, 0.06);
       color: #e2e8f0;
       border: 1px solid rgba(148, 163, 184, 0.28);
       border-radius: 999px;
-      padding: 5px 11px;
-      font-size: 0.76rem;
+      padding: 4px 10px;
+      font-size: 0.73rem;
       font-weight: 600;
       cursor: pointer;
       display: inline-flex;
@@ -804,6 +911,16 @@ function ensureTourStyles() {
     }
     .hrh-overture-start-btn:hover {
       filter: brightness(1.06);
+    }
+    .hrh-tour-btn.hrh-tour-btn-museum {
+      background: rgba(245, 158, 11, 0.14);
+      color: #fde68a;
+      border: 1px solid rgba(245, 158, 11, 0.52);
+    }
+    .hrh-tour-btn.hrh-tour-btn-museum:hover {
+      background: rgba(245, 158, 11, 0.26);
+      border-color: rgba(251, 191, 36, 0.85);
+      color: #fef3c7;
     }
     .hrh-overture-title-card {
       position: absolute;
@@ -1660,11 +1777,16 @@ export function openSourceTour(tourId) {
 
   if (isOverture) {
     const preloaded = new Set();
+    const queuePreload = (src) => {
+      if (!src || preloaded.has(src)) return;
+      preloaded.add(src);
+      const pImg = new Image();
+      pImg.src = getAssetUrl(src);
+    };
     (tour.beats || []).forEach((b) => {
-      if (b.image && !preloaded.has(b.image)) {
-        preloaded.add(b.image);
-        const pImg = new Image();
-        pImg.src = getAssetUrl(b.image);
+      queuePreload(b.image);
+      if (Array.isArray(b.compareImages)) {
+        b.compareImages.forEach((ci) => queuePreload(ci?.image));
       }
     });
   }
@@ -1737,6 +1859,14 @@ export function openSourceTour(tourId) {
               <span>${dilemmaStartLabel}</span>
               <i class="fa-solid fa-arrow-right"></i>
             </button>
+            ${
+              tour.endDilemma?.museumCta?.unitId
+                ? `<button type="button" class="hrh-tour-btn hrh-tour-btn-museum" data-overture-open-museum="${escTourHtml(tour.endDilemma.museumCta.unitId)}">
+                    <i class="fa-solid fa-landmark" aria-hidden="true"></i>
+                    <span>${escTourHtml(tour.endDilemma.museumCta.label || 'Open the Unit Museum')}</span>
+                  </button>`
+                : ''
+            }
             <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-overture-replay>
               <i class="fa-solid fa-rotate-left"></i>
               <span>${solemn ? 'Replay Archival Context' : 'Replay Trailer'}</span>
@@ -1842,8 +1972,11 @@ export function openSourceTour(tourId) {
         <div class="hrh-tour-canvas">
           ${
             isOverture
-              ? `<img class="hrh-tour-img hrh-tour-img-layer is-active" data-layer="a" src="${imgUrl}" alt="${tour.title}" style="object-position: ${tour.beats[0]?.objectPosition || '50% 50%'};" />
-                 <img class="hrh-tour-img hrh-tour-img-layer is-standby" data-layer="b" src="${imgUrl}" alt="${tour.title}" />`
+              ? `<img class="hrh-tour-img hrh-tour-img-layer is-active ${tour.beats[0]?.fit === 'contain' ? 'is-contain' : ''}" data-layer="a" src="${imgUrl}" alt="${tour.title}" style="object-position: ${tour.beats[0]?.objectPosition || '50% 50%'};" />
+                 <img class="hrh-tour-img hrh-tour-img-layer is-standby" data-layer="b" src="${imgUrl}" alt="${tour.title}" />
+                 <div class="hrh-overture-diptych-layer is-standby" data-overture-diptych="a" aria-hidden="true"></div>
+                 <div class="hrh-overture-diptych-layer is-standby" data-overture-diptych="b" aria-hidden="true"></div>
+                 <div class="hrh-overture-dip-veil" data-overture-dip-veil aria-hidden="true"></div>`
               : `<img class="hrh-tour-img" src="${imgUrl}" alt="${tour.title}" />`
           }
           <div class="hrh-tour-vignette"></div>
@@ -1898,6 +2031,11 @@ export function openSourceTour(tourId) {
   const stageEl = modal.querySelector('.hrh-tour-stage');
   const primaryImgEl = modal.querySelector('[data-layer="a"]') || modal.querySelector('.hrh-tour-img');
   const secondaryImgEl = modal.querySelector('[data-layer="b"]');
+  const diptychLayerA = modal.querySelector('[data-overture-diptych="a"]');
+  const diptychLayerB = modal.querySelector('[data-overture-diptych="b"]');
+  let activeDiptychEl = diptychLayerA;
+  let standbyDiptychEl = diptychLayerB;
+  const dipVeilEl = modal.querySelector('[data-overture-dip-veil]');
   let activeImgEl = primaryImgEl;
   let standbyImgEl = secondaryImgEl;
   let activeImgRelSrc = tour.image || '';
@@ -1997,11 +2135,13 @@ export function openSourceTour(tourId) {
 
   const stepScoreGain = (target) => {
     const t = Math.max(0, Math.min(1, Number(target) || 0));
-    currentScoreGain += (t - currentScoreGain) * 0.045;
+    const rate = t <= 0.03 ? 0.12 : 0.045;
+    currentScoreGain += (t - currentScoreGain) * rate;
     applyScoreGain(currentScoreGain);
   };
 
   let duckRafId = null;
+  const hasDynamicDrop = (tour.beats || []).some((b) => b.scoreDrop === true);
   const computeScoreTargetVol = (t) => {
     if (!musicEnabled || !scoreAudio) return 0;
     const beats = tour.beats || [];
@@ -2011,8 +2151,26 @@ export function openSourceTour(tourId) {
     const lastEnd = typeof lastBeat.speechEndSec === 'number' ? lastBeat.speechEndSec : tour.durationSec - 2.0;
 
     // Bloom gently during cold open and final resolution chord
-    if (t < firstStart - 0.18 || t > lastEnd + 0.15) {
+    if (t < firstStart - 0.18) {
       return 0.26;
+    }
+    if (t > lastEnd + 0.15) {
+      return hasDynamicDrop ? 0.34 : 0.26;
+    }
+
+    // Per-beat explicit dynamic drops (Act III silence drop) or explicit score gain overrides
+    let activeBeat = null;
+    for (let i = beats.length - 1; i >= 0; i--) {
+      if (t >= (typeof beats[i].startSec === 'number' ? beats[i].startSec : 0)) {
+        activeBeat = beats[i];
+        break;
+      }
+    }
+    if (activeBeat?.scoreDrop === true) {
+      return 0.015;
+    }
+    if (typeof activeBeat?.scoreGain === 'number') {
+      return activeBeat.scoreGain;
     }
 
     // Bloom gently ONLY across true canvas-change act swells (>= 0.75s gaps), never short same-canvas pauses
@@ -2348,6 +2506,17 @@ export function openSourceTour(tourId) {
         }
       });
     });
+    const ovMuseumBtn = dilemmaEl.querySelector('[data-overture-open-museum]');
+    if (ovMuseumBtn) {
+      ovMuseumBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const mUnitId = ovMuseumBtn.getAttribute('data-overture-open-museum');
+        closeSourceTour();
+        if (mUnitId && typeof window.hhOpenMuseumCabinet === 'function') {
+          window.hhOpenMuseumCabinet(mUnitId);
+        }
+      });
+    }
     const ovReplayBtn = dilemmaEl.querySelector('[data-overture-replay]');
     if (ovReplayBtn) {
       ovReplayBtn.addEventListener('click', (e) => {
@@ -2658,6 +2827,10 @@ export function openSourceTour(tourId) {
     if (beat.eraBadge) {
       metaParts.push(`<span class="hrh-overture-era-pill">${beat.eraBadge}</span>`);
     }
+    if (beat.speaker) {
+      const spClass = beat.voiceKey === 'female_historian' ? 'is-female' : 'is-male';
+      metaParts.push(`<span class="hrh-overture-speaker-pill ${spClass}">${escTourHtml(beat.speaker)}</span>`);
+    }
     subtitleEl.innerHTML = `${metaParts.length ? `<div class="hrh-overture-meta-row">${metaParts.join('')}</div>` : ''}<div>${beat.subtitle}</div>`;
   };
 
@@ -2672,7 +2845,29 @@ export function openSourceTour(tourId) {
     return Math.max(5000, (rawSpan + 1.4) * 1000);
   };
 
-  const swapCanvasIfNeeded = (nextRelSrc, beat, { instant = false } = {}) => {
+  const computeBeatStartCam = (beat, targetImg) => {
+    const startScale =
+      typeof beat.startScale === 'number'
+        ? beat.startScale
+        : beat.fit === 'contain'
+          ? 0.95
+          : beat.isPullBack
+            ? 1.16
+            : 1.04;
+    if (beat.fit === 'contain') {
+      return { dx: 0, dy: 0, scale: startScale };
+    }
+    return computeCameraState({ ...beat, scale: startScale }, targetImg);
+  };
+
+  const computeBeatEndCam = (beat, targetImg) => {
+    if (beat.fit === 'contain') {
+      return { dx: 0, dy: 0, scale: Number(beat.scale) || 1.03 };
+    }
+    return computeCameraState(beat, targetImg);
+  };
+
+  const swapCanvasIfNeeded = (nextRelSrc, beat, { instant = false, snapOpacity = false } = {}) => {
     if (!isOverture || !nextRelSrc || !standbyImgEl || nextRelSrc === activeImgRelSrc) {
       return false;
     }
@@ -2685,12 +2880,12 @@ export function openSourceTour(tourId) {
     // Keep oldImg's drift running smoothly while it crossfades out!
     const startNewCam = () => {
       newImg.style.objectPosition = beat.objectPosition || '50% 50%';
-      const startScale =
-        typeof beat.startScale === 'number' ? beat.startScale : beat.isPullBack ? 1.16 : 1.04;
-      glideCameraTo({ dx: 0, dy: 0, scale: startScale }, { instant: true, targetImg: newImg });
+      newImg.classList.toggle('is-contain', beat.fit === 'contain');
+      const startCam = computeBeatStartCam(beat, newImg);
+      glideCameraTo(startCam, { instant: true, targetImg: newImg });
       requestAnimationFrame(() => {
         if (isCleanedUp || activeImgEl !== newImg) return;
-        glideCameraTo(computeCameraState(beat, newImg), {
+        glideCameraTo(computeBeatEndCam(beat, newImg), {
           instant,
           pullingBack: Boolean(beat.isPullBack),
           targetImg: newImg,
@@ -2700,10 +2895,20 @@ export function openSourceTour(tourId) {
     };
 
     newImg.style.objectPosition = beat.objectPosition || '50% 50%';
+    newImg.classList.toggle('is-contain', beat.fit === 'contain');
+    if (snapOpacity) {
+      newImg.style.transition = 'none';
+      oldImg.style.transition = 'none';
+    }
     newImg.classList.remove('is-standby');
     newImg.classList.add('is-active');
     oldImg.classList.remove('is-active');
     oldImg.classList.add('is-standby');
+    if (snapOpacity) {
+      void newImg.offsetWidth;
+      newImg.style.transition = '';
+      oldImg.style.transition = '';
+    }
 
     const resolvedNext = getAssetUrl(nextRelSrc);
     if (newImg.getAttribute('src') !== resolvedNext) {
@@ -2717,6 +2922,150 @@ export function openSourceTour(tourId) {
     return true;
   };
 
+  let diptychAnims = [];
+  let dipVeilTimer = null;
+  let dipPhase2Timer = null;
+  let dipSwapToken = 0;
+
+  const isDiptychActive = () =>
+    Boolean(activeDiptychEl && activeDiptychEl.classList.contains('is-active'));
+
+  const clearDiptych = ({ immediate = false } = {}) => {
+    diptychAnims.forEach((a) => {
+      try {
+        a.cancel();
+      } catch (_) {}
+    });
+    diptychAnims = [];
+    [diptychLayerA, diptychLayerB].forEach((layer) => {
+      if (!layer) return;
+      if (immediate) layer.classList.add('is-instant');
+      layer.classList.remove('is-active');
+      layer.classList.add('is-standby');
+      delete layer.dataset.key;
+      if (immediate) {
+        void layer.offsetWidth;
+        layer.classList.remove('is-instant');
+      }
+    });
+  };
+
+  const clearDipVeil = () => {
+    dipSwapToken++;
+    if (dipVeilTimer) {
+      clearTimeout(dipVeilTimer);
+      dipVeilTimer = null;
+    }
+    if (dipPhase2Timer) {
+      clearTimeout(dipPhase2Timer);
+      dipPhase2Timer = null;
+    }
+    if (dipVeilEl) dipVeilEl.classList.remove('is-active');
+  };
+
+  const renderDiptychForBeat = (beat, { instant = false } = {}) => {
+    if (!activeDiptychEl || !standbyDiptychEl) return false;
+    if (!isOverture || !Array.isArray(beat?.compareImages) || beat.compareImages.length !== 2) {
+      return false;
+    }
+    const key = JSON.stringify(beat.compareImages);
+    if (activeDiptychEl.classList.contains('is-active') && activeDiptychEl.dataset.key === key) {
+      return true;
+    }
+    const outLayer = activeDiptychEl;
+    const inLayer = standbyDiptychEl;
+    activeDiptychEl = inLayer;
+    standbyDiptychEl = outLayer;
+
+    diptychAnims.forEach((a) => {
+      try {
+        a.cancel();
+      } catch (_) {}
+    });
+    diptychAnims = [];
+
+    inLayer.dataset.key = key;
+    inLayer.innerHTML = beat.compareImages
+      .map(
+        (ci, idx) => `
+          <div class="hrh-overture-diptych-pane ${ci.fit === 'contain' ? 'is-contain' : ''}" data-diptych-pane="${idx}" data-fit="${ci.fit || 'cover'}">
+            <img class="hrh-overture-diptych-img" src="${getAssetUrl(ci.image)}" alt="${escTourHtml(ci.label || tour.title)}" style="object-position: ${escTourHtml(ci.objectPosition || '50% 50%')};" />
+            ${ci.label ? `<span class="hrh-overture-diptych-tag">${escTourHtml(ci.label)}</span>` : ''}
+          </div>`,
+      )
+      .join('');
+
+    const revealInLayer = () => {
+      if (isCleanedUp || activeDiptychEl !== inLayer) return;
+      if (instant) inLayer.classList.add('is-instant');
+      inLayer.classList.remove('is-standby');
+      inLayer.classList.add('is-active');
+      outLayer.classList.remove('is-active');
+      outLayer.classList.add('is-standby');
+      if (instant) {
+        void inLayer.offsetWidth;
+        inLayer.classList.remove('is-instant');
+      }
+      const prefersReduced =
+        typeof window.matchMedia === 'function' &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!instant && !prefersReduced) {
+        const dur = getBeatMotionDurationMs(beat) || 7000;
+        inLayer.querySelectorAll('.hrh-overture-diptych-pane').forEach((paneEl, i) => {
+          const imgEl = paneEl.querySelector('.hrh-overture-diptych-img');
+          if (!imgEl || typeof imgEl.animate !== 'function') return;
+          const isContain = paneEl.dataset.fit === 'contain';
+          const startScale = isContain ? 0.94 : i === 0 ? 1.03 : 1.05;
+          const endScale = isContain ? 1.02 : i === 0 ? 1.11 : 1.13;
+          const anim = imgEl.animate(
+            [{ transform: `scale(${startScale})` }, { transform: `scale(${endScale})` }],
+            { duration: dur, easing: 'cubic-bezier(0.25, 0.1, 0.25, 1)', fill: 'forwards' },
+          );
+          diptychAnims.push(anim);
+        });
+      }
+    };
+
+    const paneImgs = Array.from(inLayer.querySelectorAll('.hrh-overture-diptych-img'));
+    const allDecoded = paneImgs.every((im) => im.complete && im.naturalWidth > 0);
+    if (allDecoded || instant) {
+      revealInLayer();
+    } else {
+      let settled = false;
+      const done = () => {
+        if (settled) return;
+        settled = true;
+        revealInLayer();
+      };
+      Promise.all(
+        paneImgs.map((im) =>
+          typeof im.decode === 'function'
+            ? im.decode().catch(() => {})
+            : new Promise((r) => im.addEventListener('load', r, { once: true })),
+        ),
+      ).then(done);
+      setTimeout(done, 120);
+    }
+    return true;
+  };
+
+  const applySingleImageBeat = (beat, { instant = false, snapOpacity = false } = {}) => {
+    const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
+    const didSwap = swapCanvasIfNeeded(beat.image, beat, { instant, snapOpacity });
+    if (!didSwap) {
+      if (isOverture && activeImgEl) {
+        if (beat.objectPosition) activeImgEl.style.objectPosition = beat.objectPosition;
+        activeImgEl.classList.toggle('is-contain', beat.fit === 'contain');
+      }
+      glideCameraTo(computeBeatEndCam(beat, activeImgEl), {
+        instant,
+        pullingBack,
+        targetImg: activeImgEl,
+        durationMs: getBeatMotionDurationMs(beat),
+      });
+    }
+  };
+
   const applyBeat = (idx, { instant = false } = {}) => {
     const beat = tour.beats[idx] || tour.beats[0];
     if (!beat) return;
@@ -2727,19 +3076,51 @@ export function openSourceTour(tourId) {
     setDilemmaVisible(false);
     setWatchHoldVisible(false);
     setCameoEndVisible(false);
-    const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
+    if (dialogEl) {
+      dialogEl.classList.toggle('is-cut-hard', beat.cutMode === 'hard');
+    }
+    clearDipVeil();
     currentBeatIdx = idx;
-    const didSwap = swapCanvasIfNeeded(beat.image, beat, { instant });
-    if (!didSwap) {
-      if (isOverture && beat.objectPosition && activeImgEl) {
-        activeImgEl.style.objectPosition = beat.objectPosition;
+
+    // True 2-phase dip-black: fade black veil to 1.0 over outgoing frame, swap behind black, then reveal
+    if (isOverture && beat.cutMode === 'dip-black' && !instant && dipVeilEl) {
+      const token = ++dipSwapToken;
+      dipVeilEl.classList.add('is-active');
+      dipPhase2Timer = setTimeout(() => {
+        dipPhase2Timer = null;
+        if (isCleanedUp || token !== dipSwapToken) return;
+        const isDiptych = renderDiptychForBeat(beat, { instant: true });
+        if (!isDiptych) {
+          clearDiptych({ immediate: true });
+          applySingleImageBeat(beat, { instant: false, snapOpacity: true });
+        }
+        dipVeilTimer = setTimeout(() => {
+          dipVeilTimer = null;
+          if (!isCleanedUp && token === dipSwapToken && dipVeilEl) {
+            dipVeilEl.classList.remove('is-active');
+          }
+        }, 70);
+      }, 190);
+      renderBeatSubtitle(beat);
+      chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === idx));
+      return;
+    }
+
+    const comingFromDiptych = isDiptychActive();
+    const isDiptych = renderDiptychForBeat(beat, { instant });
+    if (!isDiptych) {
+      if (comingFromDiptych && isOverture) {
+        // Swap the new single-image canvas underneath the still-visible diptych, then fade diptych off
+        applySingleImageBeat(beat, { instant: false, snapOpacity: true });
+        requestAnimationFrame(() => {
+          if (!isCleanedUp && currentBeatIdx === idx) {
+            clearDiptych({ immediate: instant });
+          }
+        });
+      } else {
+        clearDiptych({ immediate: instant });
+        applySingleImageBeat(beat, { instant });
       }
-      glideCameraTo(computeCameraState(beat, activeImgEl), {
-        instant,
-        pullingBack,
-        targetImg: activeImgEl,
-        durationMs: getBeatMotionDurationMs(beat),
-      });
     }
     renderBeatSubtitle(beat);
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === idx));
@@ -2752,16 +3133,20 @@ export function openSourceTour(tourId) {
     cancelEndDilemmaTimer();
     cancelWatchHoldTimer();
     cancelCameoEndTimer();
+    clearDiptych({ immediate: true });
+    clearDipVeil();
+    if (dialogEl) dialogEl.classList.remove('is-cut-hard');
     holdDismissedToFullImage = false;
     setDilemmaVisible(false);
     setWatchHoldVisible(false);
     setCameoEndVisible(false);
     currentBeatIdx = 0;
     if (isOverture && beat0.image && beat0.image !== activeImgRelSrc) {
-      swapCanvasIfNeeded(beat0.image, { ...beat0, scale: beat0.startScale || 1.03 }, { instant: true });
+      swapCanvasIfNeeded(beat0.image, beat0, { instant: true, snapOpacity: true });
     }
-    if (isOverture && activeImgEl && beat0.objectPosition) {
-      activeImgEl.style.objectPosition = beat0.objectPosition;
+    if (isOverture && activeImgEl) {
+      if (beat0.objectPosition) activeImgEl.style.objectPosition = beat0.objectPosition;
+      activeImgEl.classList.toggle('is-contain', beat0.fit === 'contain');
     }
     if (hasStartedPlayback) {
       if (isOverture && tour.openingTitle && typeof beat0.speechStartSec === 'number' && beat0.speechStartSec >= 1.5) {
@@ -2780,8 +3165,10 @@ export function openSourceTour(tourId) {
         : 'Press Play or Space to begin the Guided Source Tour…';
     }
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === 0));
-    const initScale = isOverture ? Number(beat0.startScale) || 1.03 : 1;
-    glideCameraTo({ dx: 0, dy: 0, scale: initScale }, { instant: true, targetImg: activeImgEl });
+    const initCam = isOverture
+      ? computeBeatStartCam(beat0, activeImgEl)
+      : { dx: 0, dy: 0, scale: 1 };
+    glideCameraTo(initCam, { instant: true, targetImg: activeImgEl });
     const b0Scale = Number(beat0.scale) || 1;
     if (isOverture && startZoomTimer) {
       const targetImg = activeImgEl;
@@ -2789,7 +3176,7 @@ export function openSourceTour(tourId) {
         requestAnimationFrame(() => {
           if (isCleanedUp || currentBeatIdx !== 0 || activeImgEl !== targetImg) return;
           syncOvertureTitleCards(audio.currentTime || 0);
-          glideCameraTo(computeCameraState(beat0, targetImg), {
+          glideCameraTo(computeBeatEndCam(beat0, targetImg), {
             targetImg,
             durationMs: getBeatMotionDurationMs(beat0),
           });
@@ -3161,6 +3548,8 @@ export function openSourceTour(tourId) {
     cancelEndDilemmaTimer();
     cancelWatchHoldTimer();
     cancelCameoEndTimer();
+    clearDiptych({ immediate: true });
+    clearDipVeil();
     stopDuckLoop();
     clearChromeIdleTimer();
     if (stageResizeObserver) {
