@@ -2499,9 +2499,26 @@ export async function renderLessonsView() {
       ]);
     }
 
+    const preCheckUrl = typeof window !== 'undefined' ? new URL(window.location.href) : null;
+    const hasPendingJump = Boolean(
+      targetStopId ||
+      (typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_pending_narrative_jump')) ||
+      (preCheckUrl && preCheckUrl.searchParams.get('stage')),
+    );
+    if (!hasPendingJump && !window._suppressLessonAutoScrollTop) {
+      if (window.scrollToTop) window.scrollToTop(true);
+      else {
+        try {
+          window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+        } catch (_) {
+          window.scrollTo(0, 0);
+        }
+      }
+    }
+
     // Inject the content-area wrapper if it doesn't exist, since the legacy renderer expects it!
     container.innerHTML = `
-      <div id="content-area" style="animation: fadeInUp 0.3s ease-out; background-color: var(--bg-app); min-height: 100vh;">
+      <div id="content-area" style="background-color: var(--bg-app); min-height: 100vh;">
       </div>
     `;
 
@@ -2574,9 +2591,15 @@ export async function renderLessonsView() {
       setTimeout(() => {
         if (window.jumpToStop) window.jumpToStop(targetStopId);
       }, 180);
-    } else if (!hasNarrativeJump) {
+    } else if (!hasNarrativeJump && !window._suppressLessonAutoScrollTop && (window.scrollY || 0) > 0) {
       if (window.scrollToTop) window.scrollToTop(true);
-      else window.scrollTo(0, 0);
+      else {
+        try {
+          window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+        } catch (_) {
+          window.scrollTo(0, 0);
+        }
+      }
     }
   };
 

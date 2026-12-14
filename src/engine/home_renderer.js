@@ -348,7 +348,14 @@ export function renderHomepage() {
       document.querySelectorAll('.lesson-link').forEach((l) => l.classList.remove('active'));
       const { renderLesson } = await import('./lesson_renderer.js');
       renderLesson(appStore.state.activeUnitData.lessons[idx]);
-      (document.getElementById('content-area') || window).scrollTo({ top: 0, behavior: 'smooth' });
+      if (window.scrollToTop) window.scrollToTop(true);
+      else {
+        try {
+          window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+        } catch (_) {
+          window.scrollTo(0, 0);
+        }
+      }
     });
   });
 }
@@ -367,7 +374,14 @@ export function renderSidebar() {
     document.querySelectorAll('.lesson-link').forEach((l) => l.classList.remove('active'));
     homeLink.classList.add('active');
     renderHomepage();
-    (document.getElementById('content-area') || window).scrollTo({ top: 0, behavior: 'smooth' });
+    if (window.scrollToTop) window.scrollToTop(true);
+    else {
+      try {
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      } catch (_) {
+        window.scrollTo(0, 0);
+      }
+    }
   });
   navContainer.appendChild(homeLink);
 

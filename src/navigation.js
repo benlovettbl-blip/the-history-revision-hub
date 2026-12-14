@@ -1051,32 +1051,45 @@ export function initNavigationUI() {
 
 export function scrollToTop(instant = true) {
   const behavior = instant ? 'instant' : 'smooth';
-  try {
-    window.scrollTo({ top: 0, left: 0, behavior });
-  } catch (e) {
-    window.scrollTo(0, 0);
+  const docEl = document.documentElement;
+  const prevBehavior = instant && docEl ? docEl.style.scrollBehavior : '';
+  if (instant && docEl) {
+    docEl.style.scrollBehavior = 'auto';
   }
-  if (document.documentElement) document.documentElement.scrollTop = 0;
-  if (document.body) document.body.scrollTop = 0;
-
-  const selectors = [
-    '#main-content',
-    '.content-container',
-    '#content-area',
-    '.content-area',
-    '.app-body',
-    'main',
-  ];
-  selectors.forEach((sel) => {
-    const el = document.querySelector(sel);
-    if (el && el.scrollTop !== 0) {
-      try {
-        el.scrollTo({ top: 0, left: 0, behavior });
-      } catch (e) {
-        el.scrollTop = 0;
-      }
+  try {
+    try {
+      window.scrollTo({ top: 0, left: 0, behavior });
+    } catch (e) {
+      window.scrollTo(0, 0);
     }
-  });
+    if (instant && (window.scrollY || 0) !== 0) {
+      if (docEl) docEl.scrollTop = 0;
+      if (document.body) document.body.scrollTop = 0;
+    }
+
+    const selectors = [
+      '#main-content',
+      '.content-container',
+      '#content-area',
+      '.content-area',
+      '.app-body',
+      'main',
+    ];
+    selectors.forEach((sel) => {
+      const el = document.querySelector(sel);
+      if (el && el.scrollTop !== 0) {
+        try {
+          el.scrollTo({ top: 0, left: 0, behavior });
+        } catch (e) {
+          el.scrollTop = 0;
+        }
+      }
+    });
+  } finally {
+    if (instant && docEl) {
+      docEl.style.scrollBehavior = prevBehavior;
+    }
+  }
 }
 window.scrollToTop = scrollToTop;
 

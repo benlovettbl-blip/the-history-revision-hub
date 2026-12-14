@@ -177,17 +177,14 @@ export function initializeApp(unitData) {
     window.addEventListener('renderLessonEvent', (e) => {
       const lesson = e.detail;
       renderLesson(lesson);
-      setTimeout(() => {
-        const ca = document.getElementById('content-area');
-        if (ca) {
-          ca.scrollTo({ top: 0, behavior: 'smooth' });
-        } else {
-          (document.getElementById('content-area') || window).scrollTo({
-            top: 0,
-            behavior: 'smooth',
-          });
+      if (window.scrollToTop) window.scrollToTop(true);
+      else {
+        try {
+          window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+        } catch (_) {
+          window.scrollTo(0, 0);
         }
-      }, 100);
+      }
       // Try to update sidebar active state
       document.querySelectorAll('.lesson-link').forEach((l) => {
         l.classList.remove('active');
@@ -816,7 +813,14 @@ export function initializeApp(unitData) {
       const homeLink = document.querySelector('.lesson-link');
       if (homeLink) homeLink.classList.add('active');
       renderHomepage();
-      (document.getElementById('content-area') || window).scrollTo({ top: 0, behavior: 'smooth' });
+      if (window.scrollToTop) window.scrollToTop(true);
+      else {
+        try {
+          window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+        } catch (_) {
+          window.scrollTo(0, 0);
+        }
+      }
     };
 
     // Render Sidebar
@@ -901,10 +905,14 @@ export function initializeApp(unitData) {
           links[index + 1].classList.add('active');
         }
         renderLesson(unitData.lessons[index]);
-        (document.getElementById('content-area') || window).scrollTo({
-          top: 0,
-          behavior: 'smooth',
-        });
+        if (window.scrollToTop) window.scrollToTop(true);
+        else {
+          try {
+            window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+          } catch (_) {
+            window.scrollTo(0, 0);
+          }
+        }
       }
     };
 

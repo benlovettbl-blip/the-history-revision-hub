@@ -975,10 +975,6 @@ body.in-lesson-active .breadcrumb-item.active {
   flex-grow: 1;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 .section-title,
 #gcse-trip-section {
   scroll-margin-top: 24px;
@@ -5663,7 +5659,6 @@ body.staff-mode-active .teacher-only-guidance-drawer {
     0 2px 4px rgba(0, 0, 0, 0.05),
     inset 0 1px 0 rgba(255, 255, 255, 0.4);
   font-family: var(--font-body, 'Inter', sans-serif);
-  backdrop-filter: blur(4px);
   position: relative;
   overflow: hidden;
 }

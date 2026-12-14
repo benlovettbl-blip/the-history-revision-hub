@@ -351,6 +351,32 @@ window.renderLessonByIndex = function (index, skipHistory = false) {
       }
     }
 
+    const urlParams = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+    const hasStageJump =
+      (urlParams && (urlParams.get('stage') || urlParams.get('q'))) ||
+      (typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_pending_narrative_jump')) ||
+      Boolean(window._hhPendingLaptopDeepLink);
+
+    if (window._hhPendingLaptopDeepLink) {
+      window._hhPendingLaptopDeepLink = false;
+    }
+
+    const snapToTopNow = () => {
+      if (window.scrollToTop) {
+        window.scrollToTop(true);
+      } else {
+        try {
+          window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+        } catch (_) {
+          window.scrollTo(0, 0);
+        }
+      }
+    };
+
+    if (!hasStageJump && !window._suppressLessonAutoScrollTop) {
+      snapToTopNow();
+    }
+
     renderLesson(lesson);
 
     if (typeof window.updateHeaderBackBtn === 'function') {
@@ -365,20 +391,8 @@ window.renderLessonByIndex = function (index, skipHistory = false) {
       );
     }
 
-    const urlParams = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
-    const hasStageJump =
-      (urlParams && (urlParams.get('stage') || urlParams.get('q'))) ||
-      (typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_pending_narrative_jump')) ||
-      Boolean(window._hhPendingLaptopDeepLink);
-
-    if (window._hhPendingLaptopDeepLink) {
-      window._hhPendingLaptopDeepLink = false;
-    }
-
-    if (!hasStageJump && !window._suppressLessonAutoScrollTop) {
-      if (window.scrollToTop) window.scrollToTop(true);
-      else
-        (document.getElementById('content-area') || window).scrollTo({ top: 0, behavior: 'smooth' });
+    if (!hasStageJump && !window._suppressLessonAutoScrollTop && (window.scrollY || 0) > 0) {
+      snapToTopNow();
     }
   }
 };
