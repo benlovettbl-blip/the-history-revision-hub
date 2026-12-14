@@ -485379,7 +485379,7 @@
           "title": "Enquiry 1: Democracy vs Dictatorship in Interwar Europe (1919–1933)",
           "card_image": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
           "card_position": "center 25%",
-          "prologue": "In 1919, newly elected parliaments opened across Europe with fragile promises of free votes and peace. Yet within fifteen years, economic ruin, fear of communism, and political violence handed power to dictators across Italy, Russia, and Germany.",
+          "prologue": "Between the two world wars, economic shock and street violence tested Europe’s young parliaments to breaking point. Across Italy, Russia, and Germany, millions surrendered hard-won democratic rights to ruthless dictators who promised order, work, and national pride.",
           "do_now": {
             "type": "questions",
             "is_baseline": true,
@@ -485702,7 +485702,7 @@
               "act": 5,
               "title": "The Enabling Act & Death of German Democracy (Jan–Mar 1933)",
               "theme_heading": "The Enabling Act & Death of German Democracy (Jan–Mar 1933)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Hitler never won a clear majority in a free vote. Yet right-wing politicians urged ageing President Hindenburg to name Hitler <strong>Chancellor</strong> on 30 January 1933. They boasted they could box him in, but misjudged his ruthlessness.</p><p class=\"prose-p\">Four weeks later, fire gutted the Reichstag hall. Hitler blamed communists and used crisis rules to jail rivals and close free papers. In March 1933, armed SA guards watched frightened members pass the <strong>Enabling Act</strong>, handing Hitler total rule.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Hitler never won a clear majority in a free vote. Yet right-wing leaders urged ageing President Hindenburg to name Hitler <strong>Chancellor</strong> on 30 January 1933. They boasted they could box him in, but misjudged his ruthlessness.</p><p class=\"prose-p\">Four weeks later, fire gutted the Reichstag hall. Hitler blamed communists and used crisis rules to jail rivals and close free papers. In March 1933, armed SA guards watched frightened members pass the <strong>Enabling Act</strong>, handing Hitler total rule.</p><p class=\"prose-p\">From Rome to Moscow and Berlin, dictators triumphed by turning slump, fear, and street force into one-party control.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -485750,7 +485750,7 @@
               "image": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
               "image_alt": "Adolf Hitler standing among conservative German cabinet ministers on 30 January 1933",
               "caption": "Hitler’s first cabinet on 30 January 1933: Conservative elites thought they had boxed Hitler into three Nazi seats, yet within eight weeks the Enabling Act ended democracy.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Hitler never won a clear majority in a free vote. Yet right-wing politicians urged ageing President Hindenburg to name Hitler <strong>Chancellor</strong> on 30 January 1933. They boasted they could box him in, but misjudged his ruthlessness.</p><p class=\"prose-p\">Four weeks later, fire gutted the Reichstag hall. Hitler blamed communists and used crisis rules to jail rivals and close free papers. In March 1933, armed SA guards watched frightened members pass the <strong>Enabling Act</strong>, handing Hitler total rule.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Hitler never won a clear majority in a free vote. Yet right-wing leaders urged ageing President Hindenburg to name Hitler <strong>Chancellor</strong> on 30 January 1933. They boasted they could box him in, but misjudged his ruthlessness.</p><p class=\"prose-p\">Four weeks later, fire gutted the Reichstag hall. Hitler blamed communists and used crisis rules to jail rivals and close free papers. In March 1933, armed SA guards watched frightened members pass the <strong>Enabling Act</strong>, handing Hitler total rule.</p><p class=\"prose-p\">From Rome to Moscow and Berlin, dictators triumphed by turning slump, fear, and street force into one-party control.</p>"
             }
           ],
           "sources": [
@@ -486407,7 +486407,7 @@
               "focusClue": "How did Hitler turn his 1933 appointment into a one-party dictatorship?",
               "para_ref": "[1.5]",
               "paraRef": "[1.5]",
-              "prose_hash": "074e306901",
+              "prose_hash": "5afe819167",
               "heading": "How did Hitler turn his 1933 appointment into a one-party dictatorship?",
               "date": "Jan–Mar 1933"
             }
@@ -486477,7 +486477,7 @@
                 "desc": "Appointed Chancellor in January 1933, Hitler used the Reichstag Fire emergency decree and March Enabling Act to rule without parliament.",
                 "connective": "By summer 1933, democracies had fallen across Italy, the USSR, and Germany, leaving rival dictatorships ready to reshape Europe.",
                 "question": "How did Hitler turn his 1933 appointment into a one-party dictatorship?",
-                "prose_hash": "074e306901"
+                "prose_hash": "5afe819167"
               }
             ]
           },
@@ -486641,7 +486641,7 @@
                 "stat": "Mar 1933: Enabling Act Ends Democracy",
                 "html": "Appointed <strong>Chancellor</strong> in January 1933, Hitler used the <strong>Reichstag Fire</strong> and March <strong>Enabling Act</strong> to crush opposition and silence parliament.",
                 "spoken": "Hitler Chancellor & Enabling Act. Appointed Chancellor in January 1933, Hitler used the Reichstag Fire and March Enabling Act to crush opposition and silence parliament.",
-                "paired_prose_hash": "074e306901",
+                "paired_prose_hash": "5afe819167",
                 "prose_hash": "074e306901",
                 "connective": "By summer 1933, democracies had fallen across Italy, the USSR, and Germany, leaving rival dictatorships ready to reshape Europe.",
                 "svgConfig": {
@@ -486779,7 +486779,7 @@
           "title": "Enquiry 2: Appeasement & The Road to War (1933–1939)",
           "card_image": "/images/interwar_ww2/l02_b3_munich_conference_1938.jpg",
           "card_position": "center 25%",
-          "prologue": "As Mussolini invaded Abyssinia and Hitler tore up Versailles treaty limits, Britain and France pursued appeasement to avoid another war. Historians still weigh whether Neville Chamberlain foolishly rewarded aggression or bought precious time for British air defence.",
+          "prologue": "Still haunted by the trenches of 1914, British and French leaders faced aggressive dictators while rearming late. From Geneva to Munich, ministers gambled on appeasement to spare Europe another war, leaving historians fiercely divided over their choices.",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -486895,7 +486895,7 @@
               "act": 1,
               "title": "Abyssinia & The Rhineland Gamble (1935–1936)",
               "theme_heading": "Abyssinia & The Rhineland Gamble (1935–1936)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In 1935, Mussolini sent tanks and mustard gas into independent <strong>Abyssinia</strong> (modern Ethiopia). Emperor <strong>Haile Selassie</strong> warned the League of Nations that ignoring aggression would doom Europe. Britain and France feared pushing Mussolini toward Hitler, so they refused to cut off Italian oil supplies.</p><p class=\"prose-p\">Hitler watched closely. In March 1936, he gambled by marching twenty thousand troops back into the <strong>demilitarised Rhineland</strong>, breaking Versailles. German generals held orders to retreat if France fired. Yet France hesitated and Britain stayed calm, letting Hitler win without a shot.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In 1935, Mussolini sent tanks and mustard gas into <strong>Abyssinia</strong>, today’s Ethiopia. Emperor <strong>Haile Selassie</strong> warned the League of Nations that failing to stop aggression would doom Europe. Fearing Mussolini might join Hitler, Britain and France refused to cut off Italian oil.</p><p class=\"prose-p\">Hitler watched closely. In March 1936, he marched twenty thousand troops into the <strong>demilitarised Rhineland</strong>, breaking Versailles. German generals held orders to retreat if France fired, yet France held back and Britain stayed calm.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -486943,13 +486943,13 @@
               "image": "/images/interwar_ww2/l02_b1_italian_troops_abyssinia_1935.jpg",
               "image_alt": "Italian soldiers marching through occupied Abyssinia (Ethiopia) in 1935",
               "caption": "Italian forces in Abyssinia (1935): Britain and France refused to cut off oil supplies, exposing the League of Nations as toothless against dictators.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In 1935, Mussolini sent tanks and mustard gas into independent <strong>Abyssinia</strong> (modern Ethiopia). Emperor <strong>Haile Selassie</strong> warned the League of Nations that ignoring aggression would doom Europe. Britain and France feared pushing Mussolini toward Hitler, so they refused to cut off Italian oil supplies.</p><p class=\"prose-p\">Hitler watched closely. In March 1936, he gambled by marching twenty thousand troops back into the <strong>demilitarised Rhineland</strong>, breaking Versailles. German generals held orders to retreat if France fired. Yet France hesitated and Britain stayed calm, letting Hitler win without a shot.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In 1935, Mussolini sent tanks and mustard gas into <strong>Abyssinia</strong>, today’s Ethiopia. Emperor <strong>Haile Selassie</strong> warned the League of Nations that failing to stop aggression would doom Europe. Fearing Mussolini might join Hitler, Britain and France refused to cut off Italian oil.</p><p class=\"prose-p\">Hitler watched closely. In March 1936, he marched twenty thousand troops into the <strong>demilitarised Rhineland</strong>, breaking Versailles. German generals held orders to retreat if France fired, yet France held back and Britain stayed calm.</p>"
             },
             {
               "act": 2,
               "title": "Rearmament, Spain & The Austrian Anschluss (1936–1938)",
               "theme_heading": "Rearmament, Spain & The Austrian Anschluss (1936–1938)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> During the Spanish Civil War, Hitler and Mussolini tested bombers for General Franco. In April 1937, German aircraft flattened the market town of <strong>Guernica</strong>, horrifying British voters who feared London would burn next. Prime Minister <strong>Neville Chamberlain</strong> argued Britain’s air force was still too weak to fight.</p><p class=\"prose-p\">Meanwhile, Hitler rebuilt tanks and warplanes openly. In March 1938, Nazi troops crossed into Vienna to force the <strong>Anschluss</strong>—uniting Austria with Germany. Crowds cheered as Versailles vanished. By absorbing Austria, Germany surrounded democratic Czechoslovakia on three borders and edged closer to war.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> During the Spanish Civil War, Hitler and Mussolini tested bombers for General Franco. In April 1937, German planes flattened the market town of <strong>Guernica</strong>, shocking British voters who feared London would burn next. Prime Minister <strong>Neville Chamberlain</strong> argued Britain’s air force was still too weak to fight.</p><p class=\"prose-p\">At home, Hitler rebuilt tanks and warplanes openly. In March 1938, Nazi troops entered Vienna to force the <strong>Anschluss</strong>, uniting Austria with Germany. By taking Austria, Germany boxed Czechoslovakia in on three borders and edged closer to war.</p>",
               "isReversed": true,
               "sources": [
                 {
@@ -486997,7 +486997,7 @@
               "image": "/images/interwar_ww2/l02_b2_guernica_ruins_1937.jpg",
               "image_alt": "Bombed ruins of the Basque town of Guernica in Spain after the April 1937 air raid",
               "caption": "Ruins of Guernica (April 1937): Pictures of civilian terror convinced many Britons that avoiding an aerial war justified diplomatic concessions.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> During the Spanish Civil War, Hitler and Mussolini tested bombers for General Franco. In April 1937, German aircraft flattened the market town of <strong>Guernica</strong>, horrifying British voters who feared London would burn next. Prime Minister <strong>Neville Chamberlain</strong> argued Britain’s air force was still too weak to fight.</p><p class=\"prose-p\">Meanwhile, Hitler rebuilt tanks and warplanes openly. In March 1938, Nazi troops crossed into Vienna to force the <strong>Anschluss</strong>—uniting Austria with Germany. Crowds cheered as Versailles vanished. By absorbing Austria, Germany surrounded democratic Czechoslovakia on three borders and edged closer to war.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> During the Spanish Civil War, Hitler and Mussolini tested bombers for General Franco. In April 1937, German planes flattened the market town of <strong>Guernica</strong>, shocking British voters who feared London would burn next. Prime Minister <strong>Neville Chamberlain</strong> argued Britain’s air force was still too weak to fight.</p><p class=\"prose-p\">At home, Hitler rebuilt tanks and warplanes openly. In March 1938, Nazi troops entered Vienna to force the <strong>Anschluss</strong>, uniting Austria with Germany. By taking Austria, Germany boxed Czechoslovakia in on three borders and edged closer to war.</p>"
             },
             {
               "act": 3,
@@ -487108,7 +487108,7 @@
               "act": 5,
               "title": "The Invasion of Poland & Britain’s Declaration of War (1–3 Sept 1939)",
               "theme_heading": "The Invasion of Poland & Britain’s Declaration of War (1–3 Sept 1939)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> At dawn on 1 September 1939, German tanks and dive-bombers crossed into <strong>Poland</strong>. Chamberlain waited two tense days hoping Mussolini might arrange talks, while MPs in Westminster demanded action. On Sunday morning, 3 September, Chamberlain’s quiet radio broadcast told families that Britain was now at war.</p><p class=\"prose-p\">Historians still argue over those years. Early critics branded appeasers “Guilty Men” who sacrificed allies and emboldened Hitler. Later writers point to Britain’s empty factories, reluctant Dominions, and completed <strong>radar chain</strong> by 1940—leaving students to weigh folly against necessity.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> At dawn on 1 September 1939, German tanks and bombers stormed into <strong>Poland</strong>. Chamberlain waited two tense days hoping Mussolini might still broker talks, while MPs in Westminster demanded action. On Sunday 3 September, Chamberlain’s quiet radio broadcast told families that Britain was at war.</p><p class=\"prose-p\">Historians still debate those years. Early critics branded appeasers “Guilty Men” who abandoned allies and fed Hitler’s nerve. Later writers point to Britain’s empty factories, slow Dominions, and finished <strong>radar chain</strong> by 1940, keeping the judgement finely poised.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -487153,7 +487153,7 @@
                   "discussion_question": "Did Chamberlain’s refusal to trust Stalin earlier in 1939 drive Moscow into Hitler’s arms?"
                 }
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> At dawn on 1 September 1939, German tanks and dive-bombers crossed into <strong>Poland</strong>. Chamberlain waited two tense days hoping Mussolini might arrange talks, while MPs in Westminster demanded action. On Sunday morning, 3 September, Chamberlain’s quiet radio broadcast told families that Britain was now at war.</p><p class=\"prose-p\">Historians still argue over those years. Early critics branded appeasers “Guilty Men” who sacrificed allies and emboldened Hitler. Later writers point to Britain’s empty factories, reluctant Dominions, and completed <strong>radar chain</strong> by 1940—leaving students to weigh folly against necessity.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> At dawn on 1 September 1939, German tanks and bombers stormed into <strong>Poland</strong>. Chamberlain waited two tense days hoping Mussolini might still broker talks, while MPs in Westminster demanded action. On Sunday 3 September, Chamberlain’s quiet radio broadcast told families that Britain was at war.</p><p class=\"prose-p\">Historians still debate those years. Early critics branded appeasers “Guilty Men” who abandoned allies and fed Hitler’s nerve. Later writers point to Britain’s empty factories, slow Dominions, and finished <strong>radar chain</strong> by 1940, keeping the judgement finely poised.</p>"
             }
           ],
           "sources": [
@@ -487763,7 +487763,7 @@
               "focusClue": "Why did the Abyssinia and Rhineland crises shatter faith in the League?",
               "para_ref": "[2.1]",
               "paraRef": "[2.1]",
-              "prose_hash": "2a77f171ca",
+              "prose_hash": "82740cffbe",
               "heading": "Why did the Abyssinia and Rhineland crises shatter faith in the League?",
               "date": "1935–1936"
             },
@@ -487776,7 +487776,7 @@
               "focusClue": "How did Guernica and the 1938 Anschluss widen Germany’s border power?",
               "para_ref": "[2.2]",
               "paraRef": "[2.2]",
-              "prose_hash": "b3eac496f6",
+              "prose_hash": "6e86440eed",
               "heading": "How did Guernica and the 1938 Anschluss widen Germany’s border power?",
               "date": "1936–1938"
             },
@@ -487815,7 +487815,7 @@
               "focusClue": "What happened between 1 and 3 September 1939 when Britain entered the war?",
               "para_ref": "[2.5]",
               "paraRef": "[2.5]",
-              "prose_hash": "9aac66889a",
+              "prose_hash": "49f6d9edf4",
               "heading": "What happened between 1 and 3 September 1939 when Britain entered the war?",
               "date": "1–3 Sept 1939"
             }
@@ -487833,7 +487833,7 @@
                 "desc": "Britain and France avoided blocking oil to Italy in Abyssinia (1935) and left Hitler’s March 1936 Rhineland march unchallenged.",
                 "connective": "Seeing western powers hesitate taught Hitler that bold treaty-breaking met only paper protests.",
                 "question": "Why did the Abyssinia and Rhineland crises shatter faith in the League?",
-                "prose_hash": "2a77f171ca"
+                "prose_hash": "82740cffbe"
               },
               {
                 "step": 2,
@@ -487846,7 +487846,7 @@
                 "desc": "German planes bombed Guernica during the Spanish Civil War (1937), and Hitler annexed Austria in March 1938 without western resistance.",
                 "connective": "Union with Austria surrounded Czechoslovakia on three sides, setting up the 1938 Munich crisis.",
                 "question": "How did Guernica and the 1938 Anschluss widen Germany’s border power?",
-                "prose_hash": "b3eac496f6"
+                "prose_hash": "6e86440eed"
               },
               {
                 "step": 3,
@@ -487885,7 +487885,7 @@
                 "desc": "German forces invaded Poland on 1 September 1939, prompting Chamberlain to broadcast Britain’s declaration of war two days later.",
                 "connective": "Debate continues today over whether appeasement delayed disaster until Britain stood ready—or made war harder to win.",
                 "question": "What happened between 1 and 3 September 1939 when Britain entered the war?",
-                "prose_hash": "9aac66889a"
+                "prose_hash": "49f6d9edf4"
               }
             ]
           },
@@ -487916,7 +487916,7 @@
                 "stat": "1935–1936: Abyssinia & Rhineland Undefended",
                 "html": "Western refusal to block Italian oil in <strong>Abyssinia</strong> (1935) encouraged Hitler to march troops back into the <strong>Rhineland</strong> unopposed in March 1936.",
                 "spoken": "Abyssinia & Rhineland Crises. Western refusal to block Italian oil in Abyssinia (1935) encouraged Hitler to march troops back into the Rhineland unopposed in March 1936.",
-                "paired_prose_hash": "2a77f171ca",
+                "paired_prose_hash": "82740cffbe",
                 "prose_hash": "2a77f171ca",
                 "connective": "Seeing western powers hesitate taught Hitler that bold treaty-breaking met only paper protests.",
                 "svgConfig": {
@@ -487947,7 +487947,7 @@
                 "stat": "Mar 1938: German Troops Enter Vienna",
                 "html": "Bombed ruins at <strong>Guernica</strong> (1937) fuelled British dread of air raids, while Hitler’s March 1938 <strong>Anschluss</strong> absorbed Austria unopposed.",
                 "spoken": "Spain & Austrian Anschluss. Bombed ruins at Guernica (1937) fuelled British dread of air raids, while Hitler’s March 1938 Anschluss absorbed Austria unopposed.",
-                "paired_prose_hash": "b3eac496f6",
+                "paired_prose_hash": "6e86440eed",
                 "prose_hash": "b3eac496f6",
                 "connective": "Union with Austria surrounded Czechoslovakia on three sides, setting up the 1938 Munich crisis.",
                 "svgConfig": {
@@ -488049,7 +488049,7 @@
                 "stat": "3 Sept 1939: Britain Enters WWII",
                 "html": "Germany invaded <strong>Poland</strong> on 1 September 1939; Britain declared war on 3 September, leaving historians divided over whether <strong>appeasement</strong> helped or harmed Britain.",
                 "spoken": "Poland Invaded & War Declared. Germany invaded Poland on 1 September 1939; Britain declared war on 3 September, leaving historians divided over whether appeasement helped or harmed Britain.",
-                "paired_prose_hash": "9aac66889a",
+                "paired_prose_hash": "49f6d9edf4",
                 "prose_hash": "9aac66889a",
                 "connective": "Debate continues today over whether appeasement delayed disaster until Britain stood ready—or made war harder to win.",
                 "svgConfig": {
@@ -488179,7 +488179,7 @@
           "title": "Enquiry 3: 1940 Survival, Battle of Britain & The Blitz (1940–1941)",
           "card_image": "/images/interwar_ww2/l03_b3_spitfire_raf.jpg",
           "card_position": "center 25%",
-          "prologue": "In May 1940, German forces overran France and forced Allied troops onto Dunkirk’s beaches while Britain braced for invasion. Inside radar rooms, Spitfire cockpits, Bletchley huts, and city shelters, ordinary citizens forged survival—yet private diaries reveal division alongside courage.",
+          "prologue": "During 1940 and 1941, Britain faced Nazi Germany across a narrow strip of sea while cities braced for night raids. Behind official slogans of unity, survival rested on radar rooms, factories, secret codebreakers, and deeply unequal shelters.",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -488295,7 +488295,7 @@
               "act": 1,
               "title": "Blitzkrieg & The Dunkirk Evacuation (May–June 1940)",
               "theme_heading": "Blitzkrieg & The Dunkirk Evacuation (May–June 1940)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies against the French coast while France surrendered in June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender.”</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and hundreds of civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under constant Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, though heavy guns and trucks remained behind. Britain stood bruised, yet its core army lived to defend the island.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies on the coast. France surrendered in June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender.”</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, leaving heavy guns and trucks behind. Britain’s core army lived to fight on.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -488343,7 +488343,7 @@
               "image": "/images/interwar_ww2/l03_b1_dunkirk_beaches_1940.jpg",
               "image_alt": "Long queues of British and Allied soldiers waiting on the beach at Dunkirk for evacuation ships in May 1940",
               "caption": "Dunkirk beach, May 1940: Navy crews and civilian boats rescued 338,000 troops, though heavy weapons and vehicles were abandoned across France.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies against the French coast while France surrendered in June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender.”</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and hundreds of civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under constant Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, though heavy guns and trucks remained behind. Britain stood bruised, yet its core army lived to defend the island.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies on the coast. France surrendered in June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender.”</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, leaving heavy guns and trucks behind. Britain’s core army lived to fight on.</p>"
             },
             {
               "act": 2,
@@ -488505,7 +488505,7 @@
               "act": 5,
               "title": "Bletchley Park & Cracking Enigma (1940–1941)",
               "theme_heading": "Bletchley Park & Cracking Enigma (1940–1941)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> While bombs fell on cities, a quiet revolution unfolded inside wooden huts at <strong>Bletchley Park</strong>. Mathematicians <strong>Alan Turing</strong> and <strong>Joan Clarke</strong> led teams racing to decode encrypted German <strong>Enigma</strong> radio orders that changed daily.</p><p class=\"prose-p\">Supported by thousands of skilled <strong>Wrens</strong> operating clattering <strong>Bombe</strong> and <strong>Colossus</strong> machines around the clock, Bletchley Park turned hidden enemy signals into “Ultra” intelligence. Kept strictly secret for thirty years, this codebreaking helped warn convoys and guide Britain safely out of its darkest year.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Inside quiet wooden huts at <strong>Bletchley Park</strong>, a hidden battle ran day and night. Mathematicians <strong>Alan Turing</strong> and <strong>Joan Clarke</strong> led teams racing to crack German <strong>Enigma</strong> codes that reset every dawn. Skilled Wrens ran clattering Bombe and Colossus machines around the clock.</p><p class=\"prose-p\">Their secret “Ultra” intelligence warned Atlantic convoys and exposed enemy plans. Bletchley kept its work hidden for thirty years. Alongside radar, allied pilots, and Home Front grit, those secret huts helped carry Britain past 1940.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -488553,7 +488553,7 @@
               "image": "/images/interwar_ww2/l03_b5_bletchley_park_bombe.jpg",
               "image_alt": "Women of the WRNS (Wrens) operating the Colossus electronic codebreaking machine at Bletchley Park",
               "caption": "Wrens operating Colossus at Bletchley Park: Alongside Alan Turing and Joan Clarke, thousands of women decoded German ciphers in strict secrecy.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> While bombs fell on cities, a quiet revolution unfolded inside wooden huts at <strong>Bletchley Park</strong>. Mathematicians <strong>Alan Turing</strong> and <strong>Joan Clarke</strong> led teams racing to decode encrypted German <strong>Enigma</strong> radio orders that changed daily.</p><p class=\"prose-p\">Supported by thousands of skilled <strong>Wrens</strong> operating clattering <strong>Bombe</strong> and <strong>Colossus</strong> machines around the clock, Bletchley Park turned hidden enemy signals into “Ultra” intelligence. Kept strictly secret for thirty years, this codebreaking helped warn convoys and guide Britain safely out of its darkest year.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Inside quiet wooden huts at <strong>Bletchley Park</strong>, a hidden battle ran day and night. Mathematicians <strong>Alan Turing</strong> and <strong>Joan Clarke</strong> led teams racing to crack German <strong>Enigma</strong> codes that reset every dawn. Skilled Wrens ran clattering Bombe and Colossus machines around the clock.</p><p class=\"prose-p\">Their secret “Ultra” intelligence warned Atlantic convoys and exposed enemy plans. Bletchley kept its work hidden for thirty years. Alongside radar, allied pilots, and Home Front grit, those secret huts helped carry Britain past 1940.</p>"
             }
           ],
           "sources": [
@@ -489163,7 +489163,7 @@
               "focusClue": "How did Dunkirk rescue Britain’s army after France surrendered?",
               "para_ref": "[3.1]",
               "paraRef": "[3.1]",
-              "prose_hash": "a0a8468d14",
+              "prose_hash": "8b0d1c6c44",
               "heading": "How did Dunkirk rescue Britain’s army after France surrendered?",
               "date": "May–June 1940"
             },
@@ -489215,7 +489215,7 @@
               "focusClue": "Why did secret codebreaking at Bletchley Park matter to Britain’s survival?",
               "para_ref": "[3.5]",
               "paraRef": "[3.5]",
-              "prose_hash": "db4bf2056a",
+              "prose_hash": "7719c7ad67",
               "heading": "Why did secret codebreaking at Bletchley Park matter to Britain’s survival?",
               "date": "1940–1941"
             }
@@ -489233,7 +489233,7 @@
                 "desc": "German Blitzkrieg tanks split Allied armies in May 1940, yet 338,000 British and French troops escaped Dunkirk aboard warships and Little Ships.",
                 "connective": "Churchill warned wars are not won by evacuations, yet saving trained soldiers meant Britain could still resist.",
                 "question": "How did Dunkirk rescue Britain’s army after France surrendered?",
-                "prose_hash": "a0a8468d14"
+                "prose_hash": "8b0d1c6c44"
               },
               {
                 "step": 2,
@@ -489285,7 +489285,7 @@
                 "desc": "Alan Turing, Joan Clarke, and thousands of Wrens at Bletchley Park built Bombe machines that broke German Enigma codes in secret.",
                 "connective": "Breaking enemy signals let Britain protect vital Atlantic supply convoys and turn survival into global counter-attack.",
                 "question": "Why did secret codebreaking at Bletchley Park matter to Britain’s survival?",
-                "prose_hash": "db4bf2056a"
+                "prose_hash": "7719c7ad67"
               }
             ]
           },
@@ -489316,7 +489316,7 @@
                 "stat": "May–June 1940: 338,000 Troops Rescued",
                 "html": "German <strong>Blitzkrieg</strong> defeated France in six weeks, yet the <strong>Dunkirk evacuation</strong> saved <strong>338,000 Allied troops</strong> to defend Britain.",
                 "spoken": "Blitzkrieg & Dunkirk Rescue. German Blitzkrieg defeated France in six weeks, yet the Dunkirk evacuation saved 338,000 Allied troops to defend Britain.",
-                "paired_prose_hash": "a0a8468d14",
+                "paired_prose_hash": "8b0d1c6c44",
                 "prose_hash": "a0a8468d14",
                 "connective": "Churchill warned wars are not won by evacuations, yet saving trained soldiers meant Britain could still resist.",
                 "svgConfig": {
@@ -489456,7 +489456,7 @@
                 "stat": "1940–1945: Ultra Intelligence Kept Secret 30 Years",
                 "html": "<strong>Alan Turing</strong>, <strong>Joan Clarke</strong>, and thousands of <strong>Wrens</strong> at <strong>Bletchley Park</strong> cracked enemy ciphers, protecting convoys through Britain’s darkest year.",
                 "spoken": "Bletchley Park Codebreakers. Alan Turing , Joan Clarke , and thousands of Wrens at Bletchley Park cracked enemy ciphers, protecting convoys through Britain’s darkest year.",
-                "paired_prose_hash": "db4bf2056a",
+                "paired_prose_hash": "7719c7ad67",
                 "prose_hash": "db4bf2056a",
                 "connective": "Breaking enemy signals let Britain protect vital Atlantic supply convoys and turn survival into global counter-attack.",
                 "svgConfig": {
@@ -489583,7 +489583,7 @@
           "title": "Enquiry 4: Global Turning Points — Stalingrad, El Alamein & D-Day (1941–1944)",
           "card_image": "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
           "card_position": "center 25%",
-          "prologue": "In 1941, Hitler tore up his Soviet pact and Japan drew the United States into a world war. Over three brutal years, fighting across the frozen Volga, Egyptian sands, North Atlantic waves, and Normandy beaches broke Nazi military power.",
+          "prologue": "What began as a European war expanded in 1941 into a global clash stretching from frozen Russian cities to Pacific seas. Over four relentless years, battles across land, desert, and ocean finally broke Nazi Germany’s military power.",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -489699,7 +489699,7 @@
               "act": 1,
               "title": "Barbarossa & The Eastern Front (June–December 1941)",
               "theme_heading": "Barbarossa & The Eastern Front (June–December 1941)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 22 June 1941, Hitler broke his pact and launched <strong>Operation Barbarossa</strong>, sending three million Axis troops into the Soviet Union. Behind front lines, Nazi squads murdered civilians and Jewish towns—examined in full in <strong>The Shoah</strong> unit.</p><p class=\"prose-p\">German tanks reached Moscow’s edge, yet Soviet workshops moved east behind the Urals as icy mud froze German engines. In December, Japan bombed <strong>Pearl Harbor</strong>. Hitler then foolishly declared war on the <strong>United States</strong>, uniting British, Soviet, and US strength against him.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 22 June 1941, Hitler broke his Soviet pact and launched <strong>Operation Barbarossa</strong>. Three million Axis troops stormed into the Soviet Union, while mobile SS squads began the mass murder of Jewish towns and civilians behind the front.</p><p class=\"prose-p\">German tanks reached Moscow’s edge, yet Soviet workers moved tank plants east behind the Urals as icy mud froze German engines. In December, Japan bombed <strong>Pearl Harbor</strong>. Hitler then declared war on the <strong>United States</strong>, uniting British, Soviet, and US power against him.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -489744,13 +489744,13 @@
                   "discussion_question": "How did close-quarters street fighting take away Germany’s early Blitzkrieg advantages of fast tanks and dive-bombers?"
                 }
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 22 June 1941, Hitler broke his pact and launched <strong>Operation Barbarossa</strong>, sending three million Axis troops into the Soviet Union. Behind front lines, Nazi squads murdered civilians and Jewish towns—examined in full in <strong>The Shoah</strong> unit.</p><p class=\"prose-p\">German tanks reached Moscow’s edge, yet Soviet workshops moved east behind the Urals as icy mud froze German engines. In December, Japan bombed <strong>Pearl Harbor</strong>. Hitler then foolishly declared war on the <strong>United States</strong>, uniting British, Soviet, and US strength against him.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On 22 June 1941, Hitler broke his Soviet pact and launched <strong>Operation Barbarossa</strong>. Three million Axis troops stormed into the Soviet Union, while mobile SS squads began the mass murder of Jewish towns and civilians behind the front.</p><p class=\"prose-p\">German tanks reached Moscow’s edge, yet Soviet workers moved tank plants east behind the Urals as icy mud froze German engines. In December, Japan bombed <strong>Pearl Harbor</strong>. Hitler then declared war on the <strong>United States</strong>, uniting British, Soviet, and US power against him.</p>"
             },
             {
               "act": 2,
               "title": "El Alamein & Turning the Desert War (October–November 1942)",
               "theme_heading": "El Alamein & Turning the Desert War (October–November 1942)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> While battles raged across Russia, General Erwin Rommel’s German-Italian tanks drove east across North Africa toward Egypt’s <strong>Suez Canal</strong>. Losing Suez would have cut Britain’s sea lifeline to India, Australia, and Middle Eastern oilfields.</p><p class=\"prose-p\">In October 1942, General Bernard Montgomery led the multi-national <strong>Eighth Army</strong>—British, Australian, New Zealand, Indian, and South African troops—into battle at <strong>El Alamein</strong>. Backed by new American Sherman tanks and RAF air strikes, Allied guns broke Rommel’s line, sparking Britain’s first great land victory.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Far south in North Africa, General Erwin Rommel’s tanks drove east toward Egypt’s <strong>Suez Canal</strong>. Losing Suez would cut Britain’s sea lifeline to India, Australia, and vital Middle Eastern oilfields.</p><p class=\"prose-p\">In October 1942, General Bernard Montgomery led the <strong>Eighth Army</strong> into battle at <strong>El Alamein</strong>, uniting British, Australian, New Zealand, Indian, and South African troops. Backed by new American Sherman tanks and RAF strikes, Allied guns broke Rommel’s line and won Britain’s first great land victory.</p>",
               "isReversed": true,
               "sources": [
                 {
@@ -489798,13 +489798,13 @@
               "image": "/images/interwar_ww2/l04_b2_el_alamein_1942.jpg",
               "image_alt": "British and Commonwealth Crusader tanks advancing through desert dust at the Battle of El Alamein in October 1942",
               "caption": "Allied tanks advancing at El Alamein (October 1942): Victory shielded the Suez Canal and Middle Eastern oil supplies from Axis capture.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> While battles raged across Russia, General Erwin Rommel’s German-Italian tanks drove east across North Africa toward Egypt’s <strong>Suez Canal</strong>. Losing Suez would have cut Britain’s sea lifeline to India, Australia, and Middle Eastern oilfields.</p><p class=\"prose-p\">In October 1942, General Bernard Montgomery led the multi-national <strong>Eighth Army</strong>—British, Australian, New Zealand, Indian, and South African troops—into battle at <strong>El Alamein</strong>. Backed by new American Sherman tanks and RAF air strikes, Allied guns broke Rommel’s line, sparking Britain’s first great land victory.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Far south in North Africa, General Erwin Rommel’s tanks drove east toward Egypt’s <strong>Suez Canal</strong>. Losing Suez would cut Britain’s sea lifeline to India, Australia, and vital Middle Eastern oilfields.</p><p class=\"prose-p\">In October 1942, General Bernard Montgomery led the <strong>Eighth Army</strong> into battle at <strong>El Alamein</strong>, uniting British, Australian, New Zealand, Indian, and South African troops. Backed by new American Sherman tanks and RAF strikes, Allied guns broke Rommel’s line and won Britain’s first great land victory.</p>"
             },
             {
               "act": 3,
               "title": "The Battle of the Atlantic & Lifeline Convoys (1941–1943)",
               "theme_heading": "The Battle of the Atlantic & Lifeline Convoys (1941–1943)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Before any European invasion could sail, Britain had to survive at sea. German <strong>U-boat</strong> wolfpacks hunted Atlantic merchant convoys carrying wheat, steel, and oil from Canada and the USA. Thousands of brave merchant sailors froze in icy waters.</p><p class=\"prose-p\">By spring 1943, Allied teamwork closed the deadly mid-Atlantic “air gap”. <strong>Escort aircraft carriers</strong>, long-range Liberator planes, high-frequency radar, and <strong>Bletchley Park</strong> intelligence hunted submarines day and night. In May 1943, Germany lost forty-one U-boats and pulled its packs out—securing the ocean bridge to Britain.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Before any invasion of France could sail, Britain had to survive at sea. German <strong>U-boat</strong> wolfpacks hunted Atlantic merchant convoys hauling wheat, steel, and oil from Canada and the USA. Thousands of merchant sailors froze in icy waters.</p><p class=\"prose-p\">By spring 1943, Allied teamwork closed the deadly mid-Atlantic “air gap”. <strong>Escort aircraft carriers</strong>, long-range Liberator planes, sharp radar, and <strong>Bletchley Park</strong> intelligence hunted U-boats day and night. In May 1943, Germany lost forty-one U-boats and pulled its packs back, securing Britain’s ocean bridge.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -489852,13 +489852,13 @@
               "image": "/images/interwar_ww2/l04_b3_atlantic_convoy_photo_1942.jpg",
               "image_alt": "Allied escort aircraft carrier steaming through Atlantic waves to protect wartime merchant convoys in February 1943",
               "caption": "Allied escort aircraft carrier on Atlantic duty (February 1943): Long-range air cover, radar, and codebreaking ended the U-boat stranglehold in May 1943.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Before any European invasion could sail, Britain had to survive at sea. German <strong>U-boat</strong> wolfpacks hunted Atlantic merchant convoys carrying wheat, steel, and oil from Canada and the USA. Thousands of brave merchant sailors froze in icy waters.</p><p class=\"prose-p\">By spring 1943, Allied teamwork closed the deadly mid-Atlantic “air gap”. <strong>Escort aircraft carriers</strong>, long-range Liberator planes, high-frequency radar, and <strong>Bletchley Park</strong> intelligence hunted submarines day and night. In May 1943, Germany lost forty-one U-boats and pulled its packs out—securing the ocean bridge to Britain.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Before any invasion of France could sail, Britain had to survive at sea. German <strong>U-boat</strong> wolfpacks hunted Atlantic merchant convoys hauling wheat, steel, and oil from Canada and the USA. Thousands of merchant sailors froze in icy waters.</p><p class=\"prose-p\">By spring 1943, Allied teamwork closed the deadly mid-Atlantic “air gap”. <strong>Escort aircraft carriers</strong>, long-range Liberator planes, sharp radar, and <strong>Bletchley Park</strong> intelligence hunted U-boats day and night. In May 1943, Germany lost forty-one U-boats and pulled its packs back, securing Britain’s ocean bridge.</p>"
             },
             {
               "act": 4,
               "title": "Stalingrad: Breaking the German Army (Nov 1942–Feb 1943)",
               "theme_heading": "Stalingrad: Breaking the German Army (Nov 1942–Feb 1943)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> At the exact moment El Alamein turned in Egypt, the war’s bloodiest clash gripped <strong>Stalingrad</strong> on the Volga River. German bombers reduced the city to rubble, yet Soviet soldiers and factory workers fought room by room across ruined steelworks.</p><p class=\"prose-p\">In November 1942, Soviet armies trapped the entire German Sixth Army inside a freezing ring. Refusing Hitler’s orders to die fighting, ninety-one thousand starving survivors surrendered on 2 February 1943. Roughly <strong>four-fifths of German army losses</strong> happened on the <strong>Eastern Front</strong>—Germany never regained the initiative.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Even as El Alamein turned in Egypt, the war’s bloodiest clash gripped <strong>Stalingrad</strong> on the Volga River. German bombs smashed the city to rubble. Still, Soviet soldiers and factory workers fought room by room through ruined steelworks.</p><p class=\"prose-p\">In November 1942, Soviet armies trapped the German Sixth Army inside a freezing ring. Refusing Hitler’s order to die fighting, ninety-one thousand starving troops surrendered on 2 February 1943. Roughly <strong>four-fifths of German army losses</strong> fell on the <strong>Eastern Front</strong>, and Berlin never regained the lead.</p>",
               "isReversed": true,
               "sources": [
                 {
@@ -489903,13 +489903,13 @@
                   "discussion_question": "Why did Churchill and Stalin both attach huge symbolic meaning to the capture of Berlin?"
                 }
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> At the exact moment El Alamein turned in Egypt, the war’s bloodiest clash gripped <strong>Stalingrad</strong> on the Volga River. German bombers reduced the city to rubble, yet Soviet soldiers and factory workers fought room by room across ruined steelworks.</p><p class=\"prose-p\">In November 1942, Soviet armies trapped the entire German Sixth Army inside a freezing ring. Refusing Hitler’s orders to die fighting, ninety-one thousand starving survivors surrendered on 2 February 1943. Roughly <strong>four-fifths of German army losses</strong> happened on the <strong>Eastern Front</strong>—Germany never regained the initiative.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Even as El Alamein turned in Egypt, the war’s bloodiest clash gripped <strong>Stalingrad</strong> on the Volga River. German bombs smashed the city to rubble. Still, Soviet soldiers and factory workers fought room by room through ruined steelworks.</p><p class=\"prose-p\">In November 1942, Soviet armies trapped the German Sixth Army inside a freezing ring. Refusing Hitler’s order to die fighting, ninety-one thousand starving troops surrendered on 2 February 1943. Roughly <strong>four-fifths of German army losses</strong> fell on the <strong>Eastern Front</strong>, and Berlin never regained the lead.</p>"
             },
             {
               "act": 5,
               "title": "D-Day & Closing the Two-Front Vice (June 1944–May 1945)",
               "theme_heading": "D-Day & Closing the Two-Front Vice (June 1944–May 1945)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Stalin urged Western allies to open a second front in France. On <strong>6 June 1944 (D-Day)</strong>, seven thousand ships carried 156,000 British, US, and Canadian troops onto Normandy beaches. French Resistance teams cut railways across the night.</p><p class=\"prose-p\">Fierce fighting at Omaha Beach and Caen cost thousands of lives, yet floating Mulberry ports pushed Allied armies inland. As Western forces crossed the Rhine, Red Army troops stormed Berlin in April 1945. Hitler died, and Germany surrendered on <strong>8 May 1945 (VE Day)</strong>.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Stalin urged Western allies to open a second front in France. On <strong>6 June 1944, D-Day</strong>, seven thousand ships carried 156,000 British, US, and Canadian troops onto Normandy beaches. Through the night, French Resistance teams cut railways. Fierce fighting at Omaha Beach and Caen cost thousands of lives, yet floating Mulberry ports drove supplies inland.</p><p class=\"prose-p\">As Western armies crossed the Rhine, Red Army troops stormed Berlin in April 1945. Hitler died, and Germany surrendered on <strong>8 May 1945, VE Day</strong>. Together, Atlantic lifelines, Volga endurance, and Normandy closed the vice on Nazi rule.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -489957,7 +489957,7 @@
               "image": "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
               "image_alt": "Allied soldiers wading ashore from a landing craft onto Normandy beach on D-Day, 6 June 1944",
               "caption": "Normandy beach, 6 June 1944: British, American, and Canadian troops landed under heavy fire, locking Nazi Germany inside an unstoppable two-front vice.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Stalin urged Western allies to open a second front in France. On <strong>6 June 1944 (D-Day)</strong>, seven thousand ships carried 156,000 British, US, and Canadian troops onto Normandy beaches. French Resistance teams cut railways across the night.</p><p class=\"prose-p\">Fierce fighting at Omaha Beach and Caen cost thousands of lives, yet floating Mulberry ports pushed Allied armies inland. As Western forces crossed the Rhine, Red Army troops stormed Berlin in April 1945. Hitler died, and Germany surrendered on <strong>8 May 1945 (VE Day)</strong>.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Stalin urged Western allies to open a second front in France. On <strong>6 June 1944, D-Day</strong>, seven thousand ships carried 156,000 British, US, and Canadian troops onto Normandy beaches. Through the night, French Resistance teams cut railways. Fierce fighting at Omaha Beach and Caen cost thousands of lives, yet floating Mulberry ports drove supplies inland.</p><p class=\"prose-p\">As Western armies crossed the Rhine, Red Army troops stormed Berlin in April 1945. Hitler died, and Germany surrendered on <strong>8 May 1945, VE Day</strong>. Together, Atlantic lifelines, Volga endurance, and Normandy closed the vice on Nazi rule.</p>"
             }
           ],
           "sources": [
@@ -490243,17 +490243,17 @@
             },
             {
               "stage": 1,
-              "question": "Where does HistoryStep examine the Nazi mass murder of Europe’s Jewish population in full depth?",
-              "q": "Where does HistoryStep examine the Nazi mass murder of Europe’s Jewish population in full depth?",
+              "question": "Roughly how many Axis troops invaded the Soviet Union in Operation Barbarossa in June 1941?",
+              "q": "Roughly how many Axis troops invaded the Soviet Union in Operation Barbarossa in June 1941?",
               "options": [
-                "In Enquiry 1",
-                "In The Shoah unit",
-                "In Enquiry 3",
-                "In KS2 Home Front"
+                "One million",
+                "Three million",
+                "Five hundred thousand",
+                "Ten million"
               ],
-              "answer": "In The Shoah unit",
-              "a": "In The Shoah unit",
-              "explanation": "This unit cleanly signposts The Shoah unit so Holocaust history receives dedicated depth."
+              "answer": "Three million",
+              "a": "Three million",
+              "explanation": "On 22 June 1941, Hitler broke his Soviet pact and sent three million Axis troops into the Soviet Union."
             },
             {
               "stage": 2,
@@ -490562,7 +490562,7 @@
               "focusClue": "How did Hitler’s 1941 invasion of the Soviet Union transform the conflict?",
               "para_ref": "[4.1]",
               "paraRef": "[4.1]",
-              "prose_hash": "36515e6cd7",
+              "prose_hash": "7143b55d8c",
               "heading": "How did Hitler’s 1941 invasion of the Soviet Union transform the conflict?",
               "date": "1941"
             },
@@ -490575,7 +490575,7 @@
               "focusClue": "Why did the Allied victory at El Alamein matter so much in autumn 1942?",
               "para_ref": "[4.2]",
               "paraRef": "[4.2]",
-              "prose_hash": "155a3994e8",
+              "prose_hash": "31ad132053",
               "heading": "Why did the Allied victory at El Alamein matter so much in autumn 1942?",
               "date": "Oct–Nov 1942"
             },
@@ -490588,7 +490588,7 @@
               "focusClue": "How did Britain and its allies defeat the German U-boat blockade by May 1943?",
               "para_ref": "[4.3]",
               "paraRef": "[4.3]",
-              "prose_hash": "356f8696d1",
+              "prose_hash": "35e26a9385",
               "heading": "How did Britain and its allies defeat the German U-boat blockade by May 1943?",
               "date": "1941–1943"
             },
@@ -490601,7 +490601,7 @@
               "focusClue": "Why do historians call Stalingrad the decisive turning point on the Volga?",
               "para_ref": "[4.4]",
               "paraRef": "[4.4]",
-              "prose_hash": "a804f41a92",
+              "prose_hash": "a7f202d6f9",
               "heading": "Why do historians call Stalingrad the decisive turning point on the Volga?",
               "date": "1942–1943"
             },
@@ -490614,7 +490614,7 @@
               "focusClue": "How did D-Day and the Red Army advance force Germany’s May 1945 surrender?",
               "para_ref": "[4.5]",
               "paraRef": "[4.5]",
-              "prose_hash": "db58942a52",
+              "prose_hash": "e0d986fe67",
               "heading": "How did D-Day and the Red Army advance force Germany’s May 1945 surrender?",
               "date": "1944–1945"
             }
@@ -490632,7 +490632,7 @@
                 "desc": "In June 1941, Hitler launched Operation Barbarossa into the USSR while occupied Eastern Europe suffered Nazi mass murder (explored in The Shoah).",
                 "connective": "Stretched supply lines and Soviet winter resistance trapped Germany inside a giant war of attrition before the USA joined in December.",
                 "question": "How did Hitler’s 1941 invasion of the Soviet Union transform the conflict?",
-                "prose_hash": "36515e6cd7"
+                "prose_hash": "7143b55d8c"
               },
               {
                 "step": 2,
@@ -490645,7 +490645,7 @@
                 "desc": "At El Alamein in October 1942, General Montgomery’s British and Commonwealth Eighth Army defeated Rommel and shielded the Suez Canal.",
                 "connective": "Securing Egypt kept Middle Eastern oil and Indian Ocean supply lanes open while opening a road toward southern Italy.",
                 "question": "Why did the Allied victory at El Alamein matter so much in autumn 1942?",
-                "prose_hash": "155a3994e8"
+                "prose_hash": "31ad132053"
               },
               {
                 "step": 3,
@@ -490658,7 +490658,7 @@
                 "desc": "Long-range aircraft, escort carriers, radar, and Bletchley Park Enigma breaks sank forty-one U-boats in May 1943 and secured Atlantic supply lines.",
                 "connective": "Winning the Atlantic let millions of tonnes of American food, fuel, and troops reach Britain for D-Day.",
                 "question": "How did Britain and its allies defeat the German U-boat blockade by May 1943?",
-                "prose_hash": "356f8696d1"
+                "prose_hash": "35e26a9385"
               },
               {
                 "step": 4,
@@ -490671,7 +490671,7 @@
                 "desc": "Five months of bitter house-to-house fighting ended in February 1943 with 91,000 surviving German troops surrendering, permanently breaking German offensive strength.",
                 "connective": "Four-fifths of German military casualties occurred on the Eastern Front, clearing the way for Western landings.",
                 "question": "Why do historians call Stalingrad the decisive turning point on the Volga?",
-                "prose_hash": "a804f41a92"
+                "prose_hash": "a7f202d6f9"
               },
               {
                 "step": 5,
@@ -490684,7 +490684,7 @@
                 "desc": "On 6 June 1944, 156,000 Allied troops stormed Normandy beaches alongside French Resistance sabotage, squeezing Germany between East and West until Berlin fell.",
                 "connective": "With Soviet and Western soldiers meeting in shattered Berlin in May 1945, Europe’s war ended while bitter fighting raged on in Asia.",
                 "question": "How did D-Day and the Red Army advance force Germany’s May 1945 surrender?",
-                "prose_hash": "db58942a52"
+                "prose_hash": "e0d986fe67"
               }
             ]
           },
@@ -490715,7 +490715,7 @@
                 "stat": "1941: USSR & USA Join Britain’s Alliance",
                 "html": "<strong>Operation Barbarossa</strong> (June 1941) opened a colossal <strong>Eastern Front</strong>, before December’s US entry forged the Grand Alliance.",
                 "spoken": "Barbarossa & Global Shift. Operation Barbarossa (June 1941) opened a colossal Eastern Front , before December’s US entry forged the Grand Alliance.",
-                "paired_prose_hash": "36515e6cd7",
+                "paired_prose_hash": "7143b55d8c",
                 "prose_hash": "36515e6cd7",
                 "connective": "Stretched supply lines and Soviet winter resistance trapped Germany inside a giant war of attrition before the USA joined in December.",
                 "svgConfig": {
@@ -490747,7 +490747,7 @@
                 "stat": "Oct 1942: Suez Lifeline Protected",
                 "html": "British and Commonwealth troops halted Rommel at <strong>El Alamein</strong> (Oct 1942), saving the <strong>Suez Canal</strong> and opening the path toward Italy.",
                 "spoken": "El Alamein & North Africa. British and Commonwealth troops halted Rommel at El Alamein (Oct 1942), saving the Suez Canal and opening the path toward Italy.",
-                "paired_prose_hash": "155a3994e8",
+                "paired_prose_hash": "31ad132053",
                 "prose_hash": "155a3994e8",
                 "connective": "Securing Egypt kept Middle Eastern oil and Indian Ocean supply lanes open while opening a road toward southern Italy.",
                 "svgConfig": {
@@ -490778,7 +490778,7 @@
                 "stat": "May 1943: 41 U-Boats Sunk; Ocean Bridge Won",
                 "html": "<strong>Escort carriers</strong>, radar, and <strong>Ultra</strong> codebreaking beat German U-boats by May 1943, allowing US troops and supplies to flood into Britain.",
                 "spoken": "Battle of the Atlantic. Escort carriers , radar, and Ultra codebreaking beat German U-boats by May 1943, allowing US troops and supplies to flood into Britain.",
-                "paired_prose_hash": "356f8696d1",
+                "paired_prose_hash": "35e26a9385",
                 "prose_hash": "356f8696d1",
                 "connective": "Winning the Atlantic let millions of tonnes of American food, fuel, and troops reach Britain for D-Day.",
                 "svgConfig": {
@@ -490817,7 +490817,7 @@
                 "stat": "Feb 1943: 91,000 Surrender at Stalingrad",
                 "html": "After brutal street fighting, the Red Army encircled Germany’s Sixth Army at <strong>Stalingrad</strong> (Feb 1943), shattering Hitler’s offensive power forever.",
                 "spoken": "Stalingrad Shatters the Wehrmacht. After brutal street fighting, the Red Army encircled Germany’s Sixth Army at Stalingrad (Feb 1943), shattering Hitler’s offensive power forever.",
-                "paired_prose_hash": "a804f41a92",
+                "paired_prose_hash": "a7f202d6f9",
                 "prose_hash": "a804f41a92",
                 "connective": "Four-fifths of German military casualties occurred on the Eastern Front, clearing the way for Western landings.",
                 "svgConfig": {
@@ -490848,7 +490848,7 @@
                 "stat": "6 June 1944: 156,000 Land on D-Day",
                 "html": "On <strong>6 June 1944</strong>, <strong>D-Day</strong> troops opened the Western Front, squeezing Nazi Germany between Normandy and the Red Army until <strong>VE Day (8 May 1945)</strong>.",
                 "spoken": "D-Day & Allied Victory in Europe. On 6 June 1944 , D-Day troops opened the Western Front, squeezing Nazi Germany between Normandy and the Red Army until VE Day (8 May 1945) .",
-                "paired_prose_hash": "db58942a52",
+                "paired_prose_hash": "e0d986fe67",
                 "prose_hash": "db58942a52",
                 "connective": "With Soviet and Western soldiers meeting in shattered Berlin in May 1945, Europe’s war ended while bitter fighting raged on in Asia.",
                 "svgConfig": {
@@ -490953,7 +490953,7 @@
           "title": "Enquiry 5: Global Empire & Commonwealth Forces in WWII (1939–1945)",
           "card_image": "/images/interwar_ww2/l05_b3_indian_west_african_training_1944.jpg",
           "card_position": "center 25%",
-          "prologue": "Popular films often picture Britain standing alone against Germany in 1940, yet five hundred million Commonwealth subjects shared the struggle. Across Burma’s jungles, African deserts, Atlantic convoys, and British airfields, colonial service helped win victory and reshaped independence demands.",
+          "prologue": "Britain’s war effort drew strength from five hundred million subjects across Asia, Africa, the Caribbean, and the Dominions. Their sacrifice proved vital to Allied victory from Burma to Normandy, yet wartime hardship also speeded the end of British rule.",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -491069,7 +491069,7 @@
               "act": 1,
               "title": "The 2.5 Million Indian Army: North Africa, Italy & Burma (1939–1945)",
               "theme_heading": "The 2.5 Million Indian Army: North Africa, Italy & Burma (1939–1945)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong>, including Hindu, Muslim, Sikh, and Gurkha soldiers, built history’s largest volunteer army. Indian units fought beside British troops at El Alamein, Monte Cassino in Italy, and across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong>, mostly Indian and African troops, halted Japan’s push into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Subedar Lalbahadur Thapa VC drove Japanese armies back across Burma.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong> built the largest volunteer army in world history. Hindu, Muslim, Sikh, and Gurkha troops fought beside British units at El Alamein and Monte Cassino in Italy. They also held vital fronts across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong> united Indian, African, and British troops. They halted Japan’s drive into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Subedar Lalbahadur Thapa VC pushed Japanese forces back across Burma.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -491114,13 +491114,13 @@
                   "discussion_question": "How does Source A challenge the textbook phrase that “Britain stood alone” in 1940–1941?"
                 }
               },
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong>, including Hindu, Muslim, Sikh, and Gurkha soldiers, built history’s largest volunteer army. Indian units fought beside British troops at El Alamein, Monte Cassino in Italy, and across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong>, mostly Indian and African troops, halted Japan’s push into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Subedar Lalbahadur Thapa VC drove Japanese armies back across Burma.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Britain never truly stood “alone.” Between 1939 and 1945, <strong>2.5 million Indian volunteers</strong> built the largest volunteer army in world history. Hindu, Muslim, Sikh, and Gurkha troops fought beside British units at El Alamein and Monte Cassino in Italy. They also held vital fronts across Asia.</p><p class=\"prose-p\">In 1944, General Slim’s <strong>Fourteenth Army</strong> united Indian, African, and British troops. They halted Japan’s drive into India at <strong>Kohima and Imphal</strong>. Fighting through monsoon mud and steep jungle ridges, heroes like Subedar Lalbahadur Thapa VC pushed Japanese forces back across Burma.</p>"
             },
             {
               "act": 2,
               "title": "African Soldiers & Supplies: East Africa to the Chindwin (1940–1945)",
               "theme_heading": "African Soldiers & Supplies: East Africa to the Chindwin (1940–1945)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Over half a million troops from Nigeria, Ghana, Kenya, Uganda, and Sierra Leone joined the <strong>West African Frontier Force</strong> and <strong>King’s African Rifles</strong>. In 1941, African and Indian troops drove Italian armies out of Ethiopia, restoring Emperor Haile Selassie.</p><p class=\"prose-p\">From 1943, the <strong>81st West African</strong> and <strong>11th East African Divisions</strong> sailed to fight in Burma’s jungles. Carrying mortar tubes over steep tracks and crossing the Chindwin River, they held supply lines as African miners dug vital copper, tin, and rubber.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Over half a million troops from Nigeria, Ghana, Kenya, Uganda, and Sierra Leone joined the <strong>West African Frontier Force</strong> and <strong>King’s African Rifles</strong>. In 1941, these brigades fought beside Indian troops in East Africa. Together, they drove Italy out of Ethiopia and restored Emperor Haile Selassie.</p><p class=\"prose-p\">From 1943, the <strong>81st West African</strong> and <strong>11th East African Divisions</strong> sailed to Burma’s jungles. They hauled heavy mortars up steep tracks and crossed the Chindwin River. Meanwhile, local miners back home dug vital copper, tin, and rubber.</p>",
               "isReversed": true,
               "sources": [
                 {
@@ -491168,13 +491168,13 @@
               "image": "/images/interwar_ww2/l05_b2_west_african_troops_burma_1944.jpg",
               "image_alt": "West African Chindit soldiers boarding an RAF Dakota transport aircraft in Burma during Operation Thursday, 1944",
               "caption": "West African Chindits boarding an RAF Dakota in Burma (1944): African troops fought across Ethiopia, North Africa, and Burma’s hardest jungle campaigns.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Over half a million troops from Nigeria, Ghana, Kenya, Uganda, and Sierra Leone joined the <strong>West African Frontier Force</strong> and <strong>King’s African Rifles</strong>. In 1941, African and Indian troops drove Italian armies out of Ethiopia, restoring Emperor Haile Selassie.</p><p class=\"prose-p\">From 1943, the <strong>81st West African</strong> and <strong>11th East African Divisions</strong> sailed to fight in Burma’s jungles. Carrying mortar tubes over steep tracks and crossing the Chindwin River, they held supply lines as African miners dug vital copper, tin, and rubber.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Over half a million troops from Nigeria, Ghana, Kenya, Uganda, and Sierra Leone joined the <strong>West African Frontier Force</strong> and <strong>King’s African Rifles</strong>. In 1941, these brigades fought beside Indian troops in East Africa. Together, they drove Italy out of Ethiopia and restored Emperor Haile Selassie.</p><p class=\"prose-p\">From 1943, the <strong>81st West African</strong> and <strong>11th East African Divisions</strong> sailed to Burma’s jungles. They hauled heavy mortars up steep tracks and crossed the Chindwin River. Meanwhile, local miners back home dug vital copper, tin, and rubber.</p>"
             },
             {
               "act": 3,
               "title": "Caribbean Volunteers & Dominion Armies (Canada, ANZAC & West Indies)",
               "theme_heading": "Caribbean Volunteers & Dominion Armies (Canada, ANZAC & West Indies)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Across the Atlantic, ten thousand <strong>Caribbean volunteers</strong> joined the RAF, British war works, and Scottish timber camps. Trinidadian navigator <strong>Ulric Cross</strong> flew eighty raids over Germany, while <strong>Lilian Bader</strong> became a pioneering Black WAAF instrument fixer.</p><p class=\"prose-p\">Self-governing Dominions proved equally vital. Over <strong>one million Canadians</strong> joined the fight, guarding convoys and storming <strong>Juno Beach</strong> on D-Day. Australian and New Zealand troops also held Tobruk in Libya, fought at El Alamein, and battled Japan across New Guinea.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Across the Atlantic, ten thousand <strong>Caribbean volunteers</strong> joined the RAF, British war works, and Scottish timber camps. Trinidad’s <strong>Ulric Cross</strong> flew eighty raids over Germany. At RAF bases, <strong>Lilian Bader</strong> became a trailblazing Black WAAF instrument fixer.</p><p class=\"prose-p\">Dominion armies proved vital too. Over <strong>one million Canadians</strong> joined the war effort, guarding convoys and storming <strong>Juno Beach</strong> on D-Day. Australian and New Zealand troops held Tobruk in Libya, fought at El Alamein, and battled Japan across New Guinea.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -491222,7 +491222,7 @@
               "image": "/images/interwar_ww2/l05_b4_canadian_juno_beach_1944.jpg",
               "image_alt": "Canadian soldiers aboard a landing craft heading toward Juno Beach in Normandy on D-Day, 6 June 1944",
               "caption": "Canadian troops heading toward Juno Beach on D-Day (6 June 1944): Dominion forces anchored Atlantic escorts, North Africa, and Normandy.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Across the Atlantic, ten thousand <strong>Caribbean volunteers</strong> joined the RAF, British war works, and Scottish timber camps. Trinidadian navigator <strong>Ulric Cross</strong> flew eighty raids over Germany, while <strong>Lilian Bader</strong> became a pioneering Black WAAF instrument fixer.</p><p class=\"prose-p\">Self-governing Dominions proved equally vital. Over <strong>one million Canadians</strong> joined the fight, guarding convoys and storming <strong>Juno Beach</strong> on D-Day. Australian and New Zealand troops also held Tobruk in Libya, fought at El Alamein, and battled Japan across New Guinea.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Across the Atlantic, ten thousand <strong>Caribbean volunteers</strong> joined the RAF, British war works, and Scottish timber camps. Trinidad’s <strong>Ulric Cross</strong> flew eighty raids over Germany. At RAF bases, <strong>Lilian Bader</strong> became a trailblazing Black WAAF instrument fixer.</p><p class=\"prose-p\">Dominion armies proved vital too. Over <strong>one million Canadians</strong> joined the war effort, guarding convoys and storming <strong>Juno Beach</strong> on D-Day. Australian and New Zealand troops held Tobruk in Libya, fought at El Alamein, and battled Japan across New Guinea.</p>"
             },
             {
               "act": 4,
@@ -491282,7 +491282,7 @@
               "act": 5,
               "title": "Veterans Return & Reshape the Post-War World (1945–1948)",
               "theme_heading": "Veterans Return & Reshape the Post-War World (1945–1948)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> When war ended in 1945, the world stood changed forever. Britain sat deep in debt. Returning Indian, Nigerian, and Kenyan veterans asked why they had risked death to free Europe while remaining denied votes at home.</p><p class=\"prose-p\"><strong>Decolonisation</strong> moved fast. India and Pakistan won freedom in August 1947, followed soon after by Burma, Ghana, and Caribbean states. In June 1948, Caribbean RAF veterans such as <strong>Sam King</strong> sailed to Tilbury aboard <strong>HMT Empire Windrush</strong> to rebuild Britain.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Victory in 1945 left Britain deep in debt and its empire changed forever. Back home, Indian, Nigerian, and Kenyan veterans asked a sharp question. Why had they risked death to free Europe while denied votes themselves?</p><p class=\"prose-p\"><strong>Decolonisation</strong> moved fast. India and Pakistan won freedom in August 1947, followed soon after by Burma, Ghana, and Caribbean states. In June 1948, Caribbean RAF veterans like <strong>Sam King</strong> sailed to Tilbury aboard <strong>HMT Empire Windrush</strong>. Colonial service had helped win the war and remake post-war Britain.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -491330,7 +491330,7 @@
               "image": "/images/interwar_ww2/l05_b5_windrush_commonwealth_1948.jpg",
               "image_alt": "The passenger liner HMT Empire Windrush arriving in Britain in June 1948 carrying Caribbean citizens and RAF veterans",
               "caption": "HMT Empire Windrush (June 1948): Many Caribbean passengers were returning wartime RAF veterans arriving to help rebuild post-war Britain.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> When war ended in 1945, the world stood changed forever. Britain sat deep in debt. Returning Indian, Nigerian, and Kenyan veterans asked why they had risked death to free Europe while remaining denied votes at home.</p><p class=\"prose-p\"><strong>Decolonisation</strong> moved fast. India and Pakistan won freedom in August 1947, followed soon after by Burma, Ghana, and Caribbean states. In June 1948, Caribbean RAF veterans such as <strong>Sam King</strong> sailed to Tilbury aboard <strong>HMT Empire Windrush</strong> to rebuild Britain.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Victory in 1945 left Britain deep in debt and its empire changed forever. Back home, Indian, Nigerian, and Kenyan veterans asked a sharp question. Why had they risked death to free Europe while denied votes themselves?</p><p class=\"prose-p\"><strong>Decolonisation</strong> moved fast. India and Pakistan won freedom in August 1947, followed soon after by Burma, Ghana, and Caribbean states. In June 1948, Caribbean RAF veterans like <strong>Sam King</strong> sailed to Tilbury aboard <strong>HMT Empire Windrush</strong>. Colonial service had helped win the war and remake post-war Britain.</p>"
             }
           ],
           "sources": [
@@ -491716,8 +491716,8 @@
             },
             {
               "stage": 3,
-              "question": "Who served as a pioneering Black WAAF instrument fixer during the war?",
-              "q": "Who served as a pioneering Black WAAF instrument fixer during the war?",
+              "question": "Who served as a trailblazing Black WAAF instrument fixer during the war?",
+              "q": "Who served as a trailblazing Black WAAF instrument fixer during the war?",
               "options": [
                 "Joan Clarke",
                 "Lilian Bader",
@@ -491726,7 +491726,7 @@
               ],
               "answer": "Lilian Bader",
               "a": "Lilian Bader",
-              "explanation": "Lilian Bader became a pioneering Black WAAF instrument fixer in wartime Britain."
+              "explanation": "Lilian Bader became a trailblazing Black WAAF instrument fixer in wartime Britain."
             },
             {
               "stage": 3,
@@ -491937,7 +491937,7 @@
               "focusClue": "Why was the Indian Army central to Allied victories across three continents?",
               "para_ref": "[5.1]",
               "paraRef": "[5.1]",
-              "prose_hash": "f999e43775",
+              "prose_hash": "2d107fa5a5",
               "heading": "Why was the Indian Army central to Allied victories across three continents?",
               "date": "1939–1945"
             },
@@ -491950,7 +491950,7 @@
               "focusClue": "What roles did African soldiers and miners play across Ethiopia and Burma?",
               "para_ref": "[5.2]",
               "paraRef": "[5.2]",
-              "prose_hash": "821d24935d",
+              "prose_hash": "899cb5c2d9",
               "heading": "What roles did African soldiers and miners play across Ethiopia and Burma?",
               "date": "1940–1945"
             },
@@ -491963,7 +491963,7 @@
               "focusClue": "How did Caribbean and Dominion forces power Britain’s air, sea, and land war?",
               "para_ref": "[5.3]",
               "paraRef": "[5.3]",
-              "prose_hash": "6746e7b1e9",
+              "prose_hash": "a1d8f5dfcc",
               "heading": "How did Caribbean and Dominion forces power Britain’s air, sea, and land war?",
               "date": "1939–1945"
             },
@@ -491989,7 +491989,7 @@
               "focusClue": "How did wartime service speed up decolonisation and Windrush after 1945?",
               "para_ref": "[5.5]",
               "paraRef": "[5.5]",
-              "prose_hash": "760b3210c6",
+              "prose_hash": "3bb6ae3ff5",
               "heading": "How did wartime service speed up decolonisation and Windrush after 1945?",
               "date": "1945–1948"
             }
@@ -492007,7 +492007,7 @@
                 "desc": "Two and a half million Indian volunteers fought across North Africa, Italy, and Burma, winning decisive mountain battles at Kohima and Imphal in 1944.",
                 "connective": "Indian troops earned over thirty Victoria Crosses while Indian factories supplied millions of uniforms, shells, and boots.",
                 "question": "Why was the Indian Army central to Allied victories across three continents?",
-                "prose_hash": "f999e43775"
+                "prose_hash": "2d107fa5a5"
               },
               {
                 "step": 2,
@@ -492020,7 +492020,7 @@
                 "desc": "Over half a million African soldiers helped liberate Ethiopia in 1941 and crossed Burma’s Chindwin River in 1944, while mines supplied vital war metals.",
                 "connective": "Shared service across oceans exposed racial double standards inside colonial regiments and stirred post-war calls for self-rule.",
                 "question": "What roles did African soldiers and miners play across Ethiopia and Burma?",
-                "prose_hash": "821d24935d"
+                "prose_hash": "899cb5c2d9"
               },
               {
                 "step": 3,
@@ -492033,7 +492033,7 @@
                 "desc": "Ten thousand Caribbean aircrew, nurses, and forestry workers served alongside one million Canadians and Australian “Rats of Tobruk.”",
                 "connective": "At home in Britain, West Indian pioneers met both warm comradeship and stinging colour-bar prejudice.",
                 "question": "How did Caribbean and Dominion forces power Britain’s air, sea, and land war?",
-                "prose_hash": "6746e7b1e9"
+                "prose_hash": "a1d8f5dfcc"
               },
               {
                 "step": 4,
@@ -492059,7 +492059,7 @@
                 "desc": "Returning Indian, African, and Caribbean veterans rejected second-class colonial rule, winning Indian independence in 1947 and rebuilding Britain via Windrush in 1948.",
                 "connective": "Wartime promises of freedom outlived the war itself, ending old empires within a single generation.",
                 "question": "How did wartime service speed up decolonisation and Windrush after 1945?",
-                "prose_hash": "760b3210c6"
+                "prose_hash": "3bb6ae3ff5"
               }
             ]
           },
@@ -492090,7 +492090,7 @@
                 "stat": "2.5 Million Indian Volunteers Served",
                 "html": "The <strong>2.5-million-strong Indian Army</strong> fought across Africa, Italy, and Burma—halting Japan’s advance at <strong>Kohima and Imphal</strong> in 1944.",
                 "spoken": "The 2.5M Indian Volunteer Army. The 2.5-million-strong Indian Army fought across Africa, Italy, and Burma—halting Japan’s advance at Kohima and Imphal in 1944.",
-                "paired_prose_hash": "f999e43775",
+                "paired_prose_hash": "2d107fa5a5",
                 "prose_hash": "f999e43775",
                 "connective": "Indian troops earned over thirty Victoria Crosses while Indian factories supplied millions of uniforms, shells, and boots.",
                 "svgConfig": {
@@ -492122,7 +492122,7 @@
                 "stat": "500,000+ African Soldiers & Carriers Served",
                 "html": "Over <strong>500,000 African soldiers</strong> liberated Ethiopia (1941) and fought across Burma’s jungles while African workers supplied crucial metals.",
                 "spoken": "African Regiments & Global Logistics. Over 500,000 African soldiers liberated Ethiopia (1941) and fought across Burma’s jungles while African workers supplied crucial metals.",
-                "paired_prose_hash": "821d24935d",
+                "paired_prose_hash": "899cb5c2d9",
                 "prose_hash": "821d24935d",
                 "connective": "Shared service across oceans exposed racial double standards inside colonial regiments and stirred post-war calls for self-rule.",
                 "svgConfig": {
@@ -492153,7 +492153,7 @@
                 "stat": "1M+ Canadians • 10,000 Caribbean Volunteers",
                 "html": "<strong>Caribbean RAF volunteers</strong> like Ulric Cross, <strong>one million Canadians</strong> at Juno Beach, and <strong>ANZAC</strong> forces across Africa and the Pacific proved indispensable.",
                 "spoken": "Caribbean & Dominion Forces. Caribbean RAF volunteers like Ulric Cross, one million Canadians at Juno Beach, and ANZAC forces across Africa and the Pacific proved indispensable.",
-                "paired_prose_hash": "6746e7b1e9",
+                "paired_prose_hash": "a1d8f5dfcc",
                 "prose_hash": "6746e7b1e9",
                 "connective": "At home in Britain, West Indian pioneers met both warm comradeship and stinging colour-bar prejudice.",
                 "svgConfig": {
@@ -492223,7 +492223,7 @@
                 "stat": "1947–1948: Indian Independence & Windrush",
                 "html": "Returning veterans accelerated <strong>decolonisation</strong>—winning Indian independence (1947)—while Caribbean RAF veterans returned aboard <strong>Empire Windrush</strong> (1948) to rebuild Britain.",
                 "spoken": "Independence & Windrush Rebuild. Returning veterans accelerated decolonisation —winning Indian independence (1947)—while Caribbean RAF veterans returned aboard Empire Windrush (1948) to rebuild Britain.",
-                "paired_prose_hash": "760b3210c6",
+                "paired_prose_hash": "3bb6ae3ff5",
                 "prose_hash": "760b3210c6",
                 "connective": "Wartime promises of freedom outlived the war itself, ending old empires within a single generation.",
                 "svgConfig": {
@@ -492346,7 +492346,7 @@
           "title": "Enquiry 6: The Pacific War, Hiroshima & 1945 Aftermath (1941–1945)",
           "card_image": "/images/interwar_ww2/l06_b4_hiroshima_cloud_1945.jpg",
           "card_position": "center 25%",
-          "prologue": "Even after Germany fell in May 1945, brutal fighting raged across the Pacific Ocean. Examine Japan’s rapid conquests from Pearl Harbor to Singapore, the human devastation of Hiroshima and Nagasaki, and how 1945’s nuclear dawn opened the Cold War.",
+          "prologue": "After Germany surrendered in May 1945, ferocious fighting still raged across Pacific islands until two atomic blasts flattened Hiroshima and Nagasaki. Those August days brought the Second World War to a devastating end and opened the nuclear Cold War.",
           "do_now": {
             "type": "questions",
             "derived_from_prev": true,
@@ -492513,7 +492513,7 @@
               "act": 2,
               "title": "Island-Hopping & The Cost of Invasion (1942–1945)",
               "theme_heading": "Island-Hopping & The Cost of Invasion (1942–1945)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy aircraft carriers sank four Japanese carriers, turning the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>—skipping isolated Japanese garrisons and seizing key airstrips moving closer to Tokyo.</p><p class=\"prose-p\">Yet Japanese resistance grew fiercer near home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand American soldiers and over one hundred thousand Japanese troops and civilians died, alongside kamikaze attacks. US President <strong>Harry Truman</strong> was warned that invading mainland Japan could cost massive Allied and Japanese lives.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy carriers sank four Japanese warships and turned the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>, skipping strong Japanese bases to seize key airstrips closer to Tokyo.</p><p class=\"prose-p\">Resistance grew fiercer near Japan’s home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand US troops and over one hundred thousand Japanese soldiers and civilians died amid kamikaze strikes. Warnings reached President <strong>Harry Truman</strong> that invading mainland Japan could cost massive Allied and Japanese lives.</p>",
               "isReversed": true,
               "sources": [
                 {
@@ -492561,13 +492561,13 @@
               "image": "/images/interwar_ww2/l06_b2_singapore_surrender_1942.jpg",
               "image_alt": "British General Arthur Percival negotiating the surrender of Singapore with Japanese General Tomoyuki Yamashita on 15 February 1942",
               "caption": "Singapore surrender talks, 15 February 1942: Britain’s worst defeat initiated three bitter years of island-hopping before Allied ships neared Japan.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy aircraft carriers sank four Japanese carriers, turning the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>—skipping isolated Japanese garrisons and seizing key airstrips moving closer to Tokyo.</p><p class=\"prose-p\">Yet Japanese resistance grew fiercer near home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand American soldiers and over one hundred thousand Japanese troops and civilians died, alongside kamikaze attacks. US President <strong>Harry Truman</strong> was warned that invading mainland Japan could cost massive Allied and Japanese lives.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy carriers sank four Japanese warships and turned the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>, skipping strong Japanese bases to seize key airstrips closer to Tokyo.</p><p class=\"prose-p\">Resistance grew fiercer near Japan’s home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand US troops and over one hundred thousand Japanese soldiers and civilians died amid kamikaze strikes. Warnings reached President <strong>Harry Truman</strong> that invading mainland Japan could cost massive Allied and Japanese lives.</p>"
             },
             {
               "act": 3,
               "title": "Hiroshima & Nagasaki: The Atomic Dawn (6–9 August 1945)",
               "theme_heading": "Hiroshima & Nagasaki: The Atomic Dawn (6–9 August 1945)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Since 1942, British, Canadian, and US teams on the secret <strong>Manhattan Project</strong> had built the first atomic bombs. Rejecting a harmless warning blast, President Truman ordered nuclear strikes to force rapid surrender.</p><p class=\"prose-p\">At 8:15 am on 6 August 1945, an atomic bomb flattened <strong>Hiroshima</strong>, killing eighty thousand people in heat and blast waves. Three days later, a second bomb hit <strong>Nagasaki</strong>. Over two hundred thousand died by year’s end, while surviving <strong>Hibakusha</strong> bore lifelong sickness.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Since 1942, British, Canadian, and US teams on the secret <strong>Manhattan Project</strong> had built the first atomic bombs. Turning down a harmless warning blast, President Truman ordered nuclear strikes to force rapid surrender.</p><p class=\"prose-p\">At 8:15 am on 6 August 1945, an atomic bomb flattened <strong>Hiroshima</strong>, killing eighty thousand people in blinding heat and blast waves. Three days later, a second bomb struck <strong>Nagasaki</strong>. Over two hundred thousand died by year’s end, while <strong>Hibakusha</strong> survivors bore lifelong sickness.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -492615,13 +492615,13 @@
               "image": "/images/interwar_ww2/l06_b3_hiroshima_aftermath_1945.jpg",
               "image_alt": "Shattered ruins of Hiroshima city centre photographed in October 1945 two months after the atomic bombing",
               "caption": "Hiroshima ruins photographed in October 1945: Over two hundred thousand people died across Hiroshima and Nagasaki, leaving survivors scarred by radiation.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Since 1942, British, Canadian, and US teams on the secret <strong>Manhattan Project</strong> had built the first atomic bombs. Rejecting a harmless warning blast, President Truman ordered nuclear strikes to force rapid surrender.</p><p class=\"prose-p\">At 8:15 am on 6 August 1945, an atomic bomb flattened <strong>Hiroshima</strong>, killing eighty thousand people in heat and blast waves. Three days later, a second bomb hit <strong>Nagasaki</strong>. Over two hundred thousand died by year’s end, while surviving <strong>Hibakusha</strong> bore lifelong sickness.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Since 1942, British, Canadian, and US teams on the secret <strong>Manhattan Project</strong> had built the first atomic bombs. Turning down a harmless warning blast, President Truman ordered nuclear strikes to force rapid surrender.</p><p class=\"prose-p\">At 8:15 am on 6 August 1945, an atomic bomb flattened <strong>Hiroshima</strong>, killing eighty thousand people in blinding heat and blast waves. Three days later, a second bomb struck <strong>Nagasaki</strong>. Over two hundred thousand died by year’s end, while <strong>Hibakusha</strong> survivors bore lifelong sickness.</p>"
             },
             {
               "act": 4,
               "title": "Why Did Japan Surrender—and Why Did America Drop the Bomb?",
               "theme_heading": "Why Did Japan Surrender—and Why Did America Drop the Bomb?",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> On 15 August 1945, Emperor Hirohito broadcast Japan’s surrender, signed formally aboard <strong>USS Missouri</strong> on 2 September. Defenders of Truman’s choice argued the bombs spared troops from a bloody 1946 mainland invasion.</p><p class=\"prose-p\">Later scholars noted a second shock on <strong>8 August 1945</strong>, when Stalin’s Red Army smashed into Manchuria and ended Japan’s last peace hope. Others argue Washington also hoped to finish the war fast and display nuclear might to Moscow.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> On 15 August 1945, Emperor Hirohito broadcast Japan’s surrender, signed formally aboard <strong>USS Missouri</strong> on 2 September. Defenders of Truman’s choice argued the bombs spared troops from a bloody 1946 mainland invasion.</p><p class=\"prose-p\">Later historians highlighted a second blow on <strong>8 August 1945</strong>. That day, Stalin’s Red Army smashed into Manchuria and ended Japan’s last hope for peace talks. Others argue Washington also hoped to end the war fast and show nuclear strength to Moscow.</p>",
               "isReversed": true,
               "sources": [
                 {
@@ -492669,13 +492669,13 @@
               "image": "/images/interwar_ww2/l06_b4_hiroshima_cloud_1945.jpg",
               "image_alt": "Giant mushroom cloud rising over Hiroshima on 6 August 1945",
               "caption": "Mushroom cloud over Hiroshima (6 August 1945): Historians still debate whether saving invasion lives, Soviet entry, or warning Moscow mattered most.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> On 15 August 1945, Emperor Hirohito broadcast Japan’s surrender, signed formally aboard <strong>USS Missouri</strong> on 2 September. Defenders of Truman’s choice argued the bombs spared troops from a bloody 1946 mainland invasion.</p><p class=\"prose-p\">Later scholars noted a second shock on <strong>8 August 1945</strong>, when Stalin’s Red Army smashed into Manchuria and ended Japan’s last peace hope. Others argue Washington also hoped to finish the war fast and display nuclear might to Moscow.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> On 15 August 1945, Emperor Hirohito broadcast Japan’s surrender, signed formally aboard <strong>USS Missouri</strong> on 2 September. Defenders of Truman’s choice argued the bombs spared troops from a bloody 1946 mainland invasion.</p><p class=\"prose-p\">Later historians highlighted a second blow on <strong>8 August 1945</strong>. That day, Stalin’s Red Army smashed into Manchuria and ended Japan’s last hope for peace talks. Others argue Washington also hoped to end the war fast and show nuclear strength to Moscow.</p>"
             },
             {
               "act": 5,
               "title": "Yalta, Potsdam & The Cold War Handover (Feb–Aug 1945)",
               "theme_heading": "Yalta, Potsdam & The Cold War Handover (Feb–Aug 1945)",
-              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Once Nazi Germany fell, the trust linking Britain, the USA, and the USSR broke down. At <strong>Yalta</strong> in February 1945, leaders agreed to split Germany and hold “free votes” across Eastern Europe. Stalin soon broke that pledge in Poland.</p><p class=\"prose-p\">By the <strong>Potsdam Conference</strong> in July 1945, Truman replaced Roosevelt and Clement Attlee replaced Churchill midway. Truman told Stalin America held a “new weapon of unusual force.” Watching US atomic power and Stalin’s grip on Europe, the world entered the <strong>Cold War</strong>.</p>",
+              "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Once Nazi Germany fell, trust between Britain, the USA, and the USSR broke down. At <strong>Yalta</strong> in February 1945, leaders agreed to split Germany and hold “free votes” across Eastern Europe, a pledge Stalin soon broke in Poland. By the <strong>Potsdam Conference</strong> in July 1945, Truman replaced Roosevelt and Clement Attlee replaced Churchill midway.</p><p class=\"prose-p\">There, Truman told Stalin America held a “new weapon of unusual force.” As Hiroshima’s ash settled, atomic fear and Stalin’s grip on Europe ended one global war only to launch the <strong>Cold War</strong>.</p>",
               "isReversed": false,
               "sources": [
                 {
@@ -492723,7 +492723,7 @@
               "image": "/images/interwar_ww2/l06_b5_yalta_big_three_1945.jpg",
               "image_alt": "Churchill, Roosevelt, and Stalin seated together at the Yalta Conference in Crimea, February 1945",
               "caption": "Yalta Conference, February 1945: Once common enemies fell, fierce disputes over Poland and Truman’s atomic bomb opened the Cold War.",
-              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Once Nazi Germany fell, the trust linking Britain, the USA, and the USSR broke down. At <strong>Yalta</strong> in February 1945, leaders agreed to split Germany and hold “free votes” across Eastern Europe. Stalin soon broke that pledge in Poland.</p><p class=\"prose-p\">By the <strong>Potsdam Conference</strong> in July 1945, Truman replaced Roosevelt and Clement Attlee replaced Churchill midway. Truman told Stalin America held a “new weapon of unusual force.” Watching US atomic power and Stalin’s grip on Europe, the world entered the <strong>Cold War</strong>.</p>"
+              "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Once Nazi Germany fell, trust between Britain, the USA, and the USSR broke down. At <strong>Yalta</strong> in February 1945, leaders agreed to split Germany and hold “free votes” across Eastern Europe, a pledge Stalin soon broke in Poland. By the <strong>Potsdam Conference</strong> in July 1945, Truman replaced Roosevelt and Clement Attlee replaced Churchill midway.</p><p class=\"prose-p\">There, Truman told Stalin America held a “new weapon of unusual force.” As Hiroshima’s ash settled, atomic fear and Stalin’s grip on Europe ended one global war only to launch the <strong>Cold War</strong>.</p>"
             }
           ],
           "sources": [
@@ -493346,7 +493346,7 @@
               "focusClue": "How did Midway and Okinawa shape President Truman’s 1945 invasion choices?",
               "para_ref": "[6.2]",
               "paraRef": "[6.2]",
-              "prose_hash": "a33aa44fb2",
+              "prose_hash": "a478ab603f",
               "heading": "How did Midway and Okinawa shape President Truman’s 1945 invasion choices?",
               "date": "1942–1945"
             },
@@ -493359,7 +493359,7 @@
               "focusClue": "What happened at Hiroshima and Nagasaki in August 1945?",
               "para_ref": "[6.3]",
               "paraRef": "[6.3]",
-              "prose_hash": "da9d95e4ba",
+              "prose_hash": "2c91bb78eb",
               "heading": "What happened at Hiroshima and Nagasaki in August 1945?",
               "date": "6–9 Aug 1945"
             },
@@ -493372,7 +493372,7 @@
               "focusClue": "Why do historians disagree about whether the atomic bomb alone ended the war?",
               "para_ref": "[6.4]",
               "paraRef": "[6.4]",
-              "prose_hash": "148e33fdb6",
+              "prose_hash": "67083e2b63",
               "heading": "Why do historians disagree about whether the atomic bomb alone ended the war?",
               "date": "Aug–Sept 1945"
             },
@@ -493385,7 +493385,7 @@
               "focusClue": "How did Yalta and Potsdam turn wartime allies into Cold War rivals in 1945?",
               "para_ref": "[6.5]",
               "paraRef": "[6.5]",
-              "prose_hash": "c247005b5e",
+              "prose_hash": "c9f8e2e277",
               "heading": "How did Yalta and Potsdam turn wartime allies into Cold War rivals in 1945?",
               "date": "Feb–Aug 1945"
             }
@@ -493416,7 +493416,7 @@
                 "desc": "After US carriers turned the tide at Midway (1942), savage fighting at Iwo Jima and Okinawa in 1945 convinced planners an invasion of Japan could cost hundreds of thousands of lives.",
                 "connective": "Meanwhile, American codebreakers intercepted Tokyo debates showing deep resistance to unconditional surrender.",
                 "question": "How did Midway and Okinawa shape President Truman’s 1945 invasion choices?",
-                "prose_hash": "a33aa44fb2"
+                "prose_hash": "a478ab603f"
               },
               {
                 "step": 3,
@@ -493429,7 +493429,7 @@
                 "desc": "On 6 and 9 August 1945, US atomic bombs built by the Manhattan Project destroyed Hiroshima and Nagasaki, killing over 200,000 people and scarring Hibakusha survivors.",
                 "connective": "On 8 August, Soviet armies also declared war on Japan, crushing Tokyo’s last diplomatic hope.",
                 "question": "What happened at Hiroshima and Nagasaki in August 1945?",
-                "prose_hash": "da9d95e4ba"
+                "prose_hash": "2c91bb78eb"
               },
               {
                 "step": 4,
@@ -493442,7 +493442,7 @@
                 "desc": "Japan surrendered on 15 August (signed 2 September 1945), yet historians debate whether atomic shock, Soviet entry, or Cold War warning to Stalin drove the decision.",
                 "connective": "Whether meant to save lives or warn Moscow, nuclear weapons instantly changed world politics.",
                 "question": "Why do historians disagree about whether the atomic bomb alone ended the war?",
-                "prose_hash": "148e33fdb6"
+                "prose_hash": "67083e2b63"
               },
               {
                 "step": 5,
@@ -493455,7 +493455,7 @@
                 "desc": "At Yalta (Feb) and Potsdam (July 1945), distrust over Eastern Europe and Truman’s secret atomic news turned the Grand Alliance into the Cold War.",
                 "connective": "As the Second World War ended in September 1945, nuclear fear and rival superpowers opened the Cold War era.",
                 "question": "How did Yalta and Potsdam turn wartime allies into Cold War rivals in 1945?",
-                "prose_hash": "c247005b5e"
+                "prose_hash": "c9f8e2e277"
               }
             ]
           },
@@ -493517,7 +493517,7 @@
                 "stat": "Spring 1945: 110,000+ Killed on Okinawa",
                 "html": "After Midway (1942), bloody <strong>island-hopping</strong> at Iwo Jima and <strong>Okinawa</strong> (1945) left US planners fearing huge casualties in a mainland invasion.",
                 "spoken": "Island-Hopping & Okinawa Toll. After Midway (1942), bloody island-hopping at Iwo Jima and Okinawa (1945) left US planners fearing huge casualties in a mainland invasion.",
-                "paired_prose_hash": "a33aa44fb2",
+                "paired_prose_hash": "a478ab603f",
                 "prose_hash": "a33aa44fb2",
                 "connective": "Meanwhile, American codebreakers intercepted Tokyo debates showing deep resistance to unconditional surrender.",
                 "svgConfig": {
@@ -493556,7 +493556,7 @@
                 "stat": "6–9 Aug 1945: 200,000+ Dead Across Two Cities",
                 "html": "The secret <strong>Manhattan Project</strong> unleashed atomic bombs on <strong>Hiroshima</strong> and <strong>Nagasaki</strong> (Aug 1945), killing over <strong>200,000 people</strong> and scarring <strong>Hibakusha</strong>.",
                 "spoken": "Hiroshima & Nagasaki Bombings. The secret Manhattan Project unleashed atomic bombs on Hiroshima and Nagasaki (Aug 1945), killing over 200,000 people and scarring Hibakusha .",
-                "paired_prose_hash": "da9d95e4ba",
+                "paired_prose_hash": "2c91bb78eb",
                 "prose_hash": "da9d95e4ba",
                 "connective": "On 8 August, Soviet armies also declared war on Japan, crushing Tokyo’s last diplomatic hope.",
                 "svgConfig": {
@@ -493587,7 +493587,7 @@
                 "stat": "2 Sept 1945: Surrender Signed on USS Missouri",
                 "html": "Japan surrendered after both atomic strikes and <strong>Soviet entry</strong> (8 Aug), leaving historians debating whether bombs aimed at Tokyo—or at <strong>Moscow</strong>.",
                 "spoken": "Surrender & Nuclear Debate. Japan surrendered after both atomic strikes and Soviet entry (8 Aug), leaving historians debating whether bombs aimed at Tokyo—or at Moscow .",
-                "paired_prose_hash": "148e33fdb6",
+                "paired_prose_hash": "67083e2b63",
                 "prose_hash": "148e33fdb6",
                 "connective": "Whether meant to save lives or warn Moscow, nuclear weapons instantly changed world politics.",
                 "svgConfig": {
@@ -493626,7 +493626,7 @@
                 "stat": "1945: Second World War Ends; Cold War Opens",
                 "html": "Disputes over Eastern Europe at <strong>Yalta</strong> and Truman’s atomic hint to Stalin at <strong>Potsdam</strong> (July 1945) turned wartime allies into <strong>Cold War</strong> rivals.",
                 "spoken": "Yalta, Potsdam & Cold War Dawn. Disputes over Eastern Europe at Yalta and Truman’s atomic hint to Stalin at Potsdam (July 1945) turned wartime allies into Cold War rivals.",
-                "paired_prose_hash": "c247005b5e",
+                "paired_prose_hash": "c9f8e2e277",
                 "prose_hash": "c247005b5e",
                 "connective": "As the Second World War ended in September 1945, nuclear fear and rival superpowers opened the Cold War era.",
                 "svgConfig": {

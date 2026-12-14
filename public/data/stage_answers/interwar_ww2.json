@@ -116,7 +116,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "b452884b9a",
+        "prose_hash": "cc356e9692",
         "question_hash": "d61d5ed217",
         "passage": [
           {
@@ -140,13 +140,13 @@
           }
         ],
         "watch_out": "Link facts directly to the question: By summer 1933, democracies had fallen across Italy, the USSR, and Germany, leaving rival dictatorships ready to reshape Europe.",
-        "prose_fp": "68e4b975"
+        "prose_fp": "9e0f687c"
       }
     ],
     "l2_appeasement_road_to_war": [
       {
         "stage": 1,
-        "prose_hash": "8192d56ffd",
+        "prose_hash": "e442d71f4e",
         "question_hash": "9d10329af3",
         "passage": [
           {
@@ -175,11 +175,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Seeing western powers hesitate taught Hitler that bold treaty-breaking met only paper protests.",
-        "prose_fp": "f87fa599"
+        "prose_fp": "e36aa0ea"
       },
       {
         "stage": 2,
-        "prose_hash": "f9d8720c48",
+        "prose_hash": "802630058f",
         "question_hash": "a249620c4d",
         "passage": [
           {
@@ -208,7 +208,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Union with Austria surrounded Czechoslovakia on three sides, setting up the 1938 Munich crisis.",
-        "prose_fp": "466d8ccc"
+        "prose_fp": "fda27168"
       },
       {
         "stage": 3,
@@ -278,7 +278,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "acdeecdad8",
+        "prose_hash": "4a2c46b6dd",
         "question_hash": "2617e73304",
         "passage": [
           {
@@ -307,13 +307,13 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Debate continues today over whether appeasement delayed disaster until Britain stood ready—or made war harder to win.",
-        "prose_fp": "7b036c34"
+        "prose_fp": "0617bd7c"
       }
     ],
     "l3_1940_survival_and_blitz": [
       {
         "stage": 1,
-        "prose_hash": "5492985a91",
+        "prose_hash": "8f82d9c6bd",
         "question_hash": "ed09870668",
         "passage": [
           {
@@ -342,7 +342,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Churchill warned wars are not won by evacuations, yet saving trained soldiers meant Britain could still resist.",
-        "prose_fp": "de87ba28"
+        "prose_fp": "e4211a47"
       },
       {
         "stage": 2,
@@ -445,7 +445,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "2981217faf",
+        "prose_hash": "3de9ebd0d5",
         "question_hash": "eec558906a",
         "passage": [
           {
@@ -474,13 +474,13 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Breaking enemy signals let Britain protect vital Atlantic supply convoys and turn survival into global counter-attack.",
-        "prose_fp": "e1f27ec5"
+        "prose_fp": "080ac178"
       }
     ],
     "l4_global_turning_points": [
       {
         "stage": 1,
-        "prose_hash": "693f1ed591",
+        "prose_hash": "e512ae6696",
         "question_hash": "2840113e8d",
         "passage": [
           {
@@ -509,11 +509,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Stretched supply lines and winter resistance trapped Germany inside attrition before the USA joined in December.",
-        "prose_fp": "b086ce42"
+        "prose_fp": "97a5fa9d"
       },
       {
         "stage": 2,
-        "prose_hash": "8cf83c7e77",
+        "prose_hash": "3d66728198",
         "question_hash": "fb0be2f5e2",
         "passage": [
           {
@@ -542,11 +542,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Securing Egypt kept Middle Eastern oil and Indian Ocean supply lanes open while opening a road toward southern Italy.",
-        "prose_fp": "8002aff6"
+        "prose_fp": "240c2c88"
       },
       {
         "stage": 3,
-        "prose_hash": "ca4c9987e5",
+        "prose_hash": "89b15e0f9a",
         "question_hash": "727acde4b8",
         "passage": [
           {
@@ -575,11 +575,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Winning the Atlantic let millions of tonnes of American food, fuel, and troops reach Britain for D-Day.",
-        "prose_fp": "54b3201f"
+        "prose_fp": "0d329577"
       },
       {
         "stage": 4,
-        "prose_hash": "fd87652c0d",
+        "prose_hash": "48bd1ef695",
         "question_hash": "ce1a33b814",
         "passage": [
           {
@@ -608,11 +608,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Four-fifths of German military casualties occurred on the Eastern Front, clearing the way for Western landings.",
-        "prose_fp": "1b565c01"
+        "prose_fp": "9f24c5d0"
       },
       {
         "stage": 5,
-        "prose_hash": "ed2fab5910",
+        "prose_hash": "571da31c41",
         "question_hash": "9d34d8ba7e",
         "passage": [
           {
@@ -641,13 +641,13 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Soviet and Western soldiers met in Berlin in May 1945, ending Europe’s war while Asia fought on.",
-        "prose_fp": "6fa4899e"
+        "prose_fp": "375f7a06"
       }
     ],
     "l5_empire_commonwealth_victory": [
       {
         "stage": 1,
-        "prose_hash": "6c22d1058e",
+        "prose_hash": "52e6fc5d38",
         "question_hash": "a60f5b6f73",
         "passage": [
           {
@@ -676,11 +676,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Indian troops earned over thirty Victoria Crosses while Indian factories supplied millions of uniforms, shells, and boots.",
-        "prose_fp": "48941008"
+        "prose_fp": "ee2570a9"
       },
       {
         "stage": 2,
-        "prose_hash": "9145f6f145",
+        "prose_hash": "4b04ea9f51",
         "question_hash": "e05b61fea3",
         "passage": [
           {
@@ -709,11 +709,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Shared service across oceans exposed racial double standards inside colonial regiments and stirred post-war calls for self-rule.",
-        "prose_fp": "3f50c404"
+        "prose_fp": "a216d84e"
       },
       {
         "stage": 3,
-        "prose_hash": "c1d2d41a84",
+        "prose_hash": "8c463fc086",
         "question_hash": "131112172b",
         "passage": [
           {
@@ -742,7 +742,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: At home in Britain, West Indian pioneers met both warm comradeship and stinging colour-bar prejudice.",
-        "prose_fp": "ef3db54a"
+        "prose_fp": "405da983"
       },
       {
         "stage": 4,
@@ -779,7 +779,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "d20c817492",
+        "prose_hash": "a05c4b33ce",
         "question_hash": "7bd1fdfcd6",
         "passage": [
           {
@@ -808,7 +808,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Wartime promises of freedom outlived the war itself, ending old empires within a single generation.",
-        "prose_fp": "9de796dc"
+        "prose_fp": "cb8b0333"
       }
     ],
     "l6_pacific_atomic_aftermath": [
@@ -847,7 +847,7 @@
       },
       {
         "stage": 2,
-        "prose_hash": "cfd2591bb9",
+        "prose_hash": "317b633051",
         "question_hash": "ac5e99cc2f",
         "passage": [
           {
@@ -876,11 +876,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Meanwhile, American codebreakers intercepted Tokyo debates showing deep resistance to unconditional surrender.",
-        "prose_fp": "308c2a43"
+        "prose_fp": "cf857215"
       },
       {
         "stage": 3,
-        "prose_hash": "f27a504598",
+        "prose_hash": "64820dd977",
         "question_hash": "de53e0070c",
         "passage": [
           {
@@ -909,11 +909,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: On 8 August, Soviet armies also declared war on Japan, crushing Tokyo’s last diplomatic hope.",
-        "prose_fp": "3e077ab4"
+        "prose_fp": "f9f3980c"
       },
       {
         "stage": 4,
-        "prose_hash": "6dbeddfdaa",
+        "prose_hash": "f3954069b9",
         "question_hash": "e2236a2a2d",
         "passage": [
           {
@@ -942,11 +942,11 @@
           }
         ],
         "watch_out": "Link facts directly to the question: Whether meant to save lives or warn Moscow, nuclear weapons instantly changed world politics.",
-        "prose_fp": "adfae4ca"
+        "prose_fp": "ee3b23fa"
       },
       {
         "stage": 5,
-        "prose_hash": "4b65870809",
+        "prose_hash": "183ddb43c7",
         "question_hash": "307d430d7e",
         "passage": [
           {
@@ -975,7 +975,7 @@
           }
         ],
         "watch_out": "Link facts directly to the question: As the Second World War ended in September 1945, nuclear fear and rival superpowers opened the Cold War era.",
-        "prose_fp": "d4a5671f"
+        "prose_fp": "be7a1f44"
       }
     ]
   }

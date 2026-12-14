@@ -2211,7 +2211,7 @@ async function buildUnitHtml(cfg) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
   <style>${css}${
-    ['water_and_sanitation', 'australia', 'eee', 'first_british_empire', 'second_british_empire', 'the_shoah'].includes(cfg.unitId)
+    ['water_and_sanitation', 'australia', 'eee', 'first_british_empire', 'second_british_empire', 'the_shoah', 'interwar_ww2', 'us_civil_rights'].includes(cfg.unitId)
       ? `
     .page-cover .cover-top-bar,
     .page-cover .cover-top-bar *,
@@ -2383,7 +2383,7 @@ async function calibrateAndAuditInBrowser(page) {
           p.style.marginBottom = p.nextElementSibling ? st.pMb.toFixed(1) + 'px' : '0px';
         });
         secs.forEach((s) => {
-          s.style.marginBottom = s.nextElementSibling ? st.secMb.toFixed(1) + 'px' : '0px';
+          s.style.marginBottom = (!isSpreadPart1 && s.nextElementSibling) ? st.secMb.toFixed(1) + 'px' : '0px';
         });
         if (isSpread && st.hdrFs) {
           hdrTitles.forEach((el) => { el.style.fontSize = st.hdrFs.toFixed(2) + 'pt'; });
@@ -2511,13 +2511,13 @@ async function calibrateAndAuditInBrowser(page) {
             }
             step++;
           }
-          // Stage 2b: Single-axis vertical settle (never triggers column line-reflow) if a wrap cliff left gap > 65px
-          for (let vStep = 0; vStep < 22; vStep++) {
+          // Stage 2b: Single-axis vertical settle (never triggers column line-reflow) if a wrap cliff left gap > 32px
+          for (let vStep = 0; vStep < 30; vStep++) {
             const m = measureState();
-            if (m.clearance <= 65 || m.pageOverflow > 0.5 || m.horizOverflow > 2) break;
+            if (m.clearance <= 32 || m.pageOverflow > 0.5 || m.horizOverflow > 2) break;
             const next = {
               ...cur,
-              padTop: Math.min(24.0, cur.padTop + 1.0),
+              padTop: Math.min(44.0, cur.padTop + 1.0),
               secMb: Math.min(44.0, cur.secMb + 1.0),
             };
             if (next.padTop === cur.padTop && next.secMb === cur.secMb) break;
@@ -2527,7 +2527,7 @@ async function calibrateAndAuditInBrowser(page) {
               cur = next;
             } else {
               // Try padTop alone if secMb caused a column jump
-              const nextPad = { ...cur, padTop: Math.min(24.0, cur.padTop + 1.0) };
+              const nextPad = { ...cur, padTop: Math.min(44.0, cur.padTop + 1.0) };
               if (nextPad.padTop === cur.padTop) { applyState(cur); break; }
               applyState(nextPad);
               const pm = measureState();

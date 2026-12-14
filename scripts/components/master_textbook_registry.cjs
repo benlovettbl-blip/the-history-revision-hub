@@ -635,8 +635,8 @@ const TEXTBOOK_UNIT_REGISTRY = {
   interwar_ww2: {
     unitId: 'interwar_ww2',
     template: '16p_spreads',
-    seriesKicker: 'KEY STAGE 3 · CLASSROOM TEXTBOOK',
-    unitKicker: 'KEY STAGE 3 HISTORY · INTERWAR DICTATORSHIPS & WWII (1919–1945)',
+    seriesKicker: 'KEY STAGE 3 · YEAR 9 CLASSROOM TEXTBOOK',
+    unitKicker: 'YEAR 9 HISTORY · INTERWAR DICTATORSHIPS & WWII (1919–1945)',
     coverTitle: 'Interwar & WWII',
     coverSubtitle: 'Dictatorships, Appeasement, 1940 Survival, Global Turning Points & 1945',
     period: '1919–1945',

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T14:12:44.225Z",
+  "updatedAt": "2026-12-14T14:45:01.246Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -178896,18 +178896,18 @@
       "uploadedAt": "2026-12-12T22:30:44.749Z"
     },
     "audio/lessons/interwar_ww2/l1_collapse_of_democracy_b5.mp3": {
-      "sha256": "64e1ee29aa8d0f15840399adf413ff29d5ec831ce52587cc3de5b93ceb5c927f",
-      "md5": "0d387fe0dca4d2a40eec7f69a674ac9f",
-      "bytes": 151148,
-      "mtimeMs": 1797112322133,
-      "uploadedAt": "2026-12-12T22:30:40.153Z"
+      "sha256": "74e36cfcf5b75165e61ca1ce08c3f7efd14ee92f41491c7f5f437b73648f8ec3",
+      "md5": "2bf4c1cdfeb2d9b656b3df566e4f327c",
+      "bytes": 190700,
+      "mtimeMs": 1797259306966,
+      "uploadedAt": "2026-12-14T14:45:00.976Z"
     },
     "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_prologue.mp3": {
-      "sha256": "dca4c81c89dfcb044d35b361c4d231a41be4d912d60b87a401b08dfb2d687a78",
-      "md5": "feef1c235eb71fe5f9ef1d3b5df0d5e9",
-      "bytes": 79436,
-      "mtimeMs": 1797112527423,
-      "uploadedAt": "2026-12-12T22:30:40.196Z"
+      "sha256": "bb6f47f4d9063ce011de830916e3a1a29486f828ae683b1c45a368952f82f63b",
+      "md5": "902b6a061ef7e20bb48c0d33316c3a5a",
+      "bytes": 81548,
+      "mtimeMs": 1797259435547,
+      "uploadedAt": "2026-12-14T14:45:00.973Z"
     },
     "audio/lessons/interwar_ww2/l1_collapse_of_democracy_b3.mp3": {
       "sha256": "6d288bbe83a8ec256612d131447ba95e2e72770d64279f97b5cec353bd4cb5d4",
@@ -178931,25 +178931,25 @@
       "uploadedAt": "2026-12-12T22:30:40.243Z"
     },
     "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b1.mp3": {
-      "sha256": "b95b9c929d5ec20db7ed9790ce8020ca45eed83d1e8a605fb354ec6b3d3e00bb",
-      "md5": "45c77f21620d8fd33c4a0bed0d98a5be",
-      "bytes": 179948,
-      "mtimeMs": 1797112328324,
-      "uploadedAt": "2026-12-12T22:30:40.205Z"
+      "sha256": "2de15a88ed429fe96b343e85ab53e985457299141044934f9b4b00550acee629",
+      "md5": "3a5cc40b62270cd79205e805c0a82aaa",
+      "bytes": 165932,
+      "mtimeMs": 1797259309015,
+      "uploadedAt": "2026-12-14T14:45:00.929Z"
     },
     "audio/lessons/interwar_ww2/l1_collapse_of_democracy_prologue.mp3": {
-      "sha256": "7c3b5e28119582c5092b7664dccd9679d2f0eb85226d2ecbd5fa15fa707d745c",
-      "md5": "4e98c56aea4cda8151565f1d5de4d3fc",
-      "bytes": 86540,
-      "mtimeMs": 1797112525708,
-      "uploadedAt": "2026-12-12T22:30:40.131Z"
+      "sha256": "7425221ffa5c6fd0fd5744d6dcc2c24bd0ccd0660b9527b3aebf6c432773cbc7",
+      "md5": "86bd22982ec8f7a0e8f84f8cb4d828e9",
+      "bytes": 80684,
+      "mtimeMs": 1797259435197,
+      "uploadedAt": "2026-12-14T14:45:00.965Z"
     },
     "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_b2.mp3": {
-      "sha256": "d07d1bcc4b38fa2770b25aabd6daa3c8c09f1ec165bf7e81edcdfd964c7b7e47",
-      "md5": "d3b9b2569b05e2da42d0faa1b694f293",
-      "bytes": 193676,
-      "mtimeMs": 1797112325046,
-      "uploadedAt": "2026-12-12T22:30:40.143Z"
+      "sha256": "c50f49932110305e38ad2c7fc479fe8ffd021ec75971cf1d29e8ccf326fcb80a",
+      "md5": "c29de3a2d7ac06dd11737bb2ce6fd69b",
+      "bytes": 159020,
+      "mtimeMs": 1797259307947,
+      "uploadedAt": "2026-12-14T14:45:00.926Z"
     },
     "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b2.mp3": {
       "sha256": "15c8cf29c412c144c9cc8501e7f79908f54a6fb9acbc8fe02684dd98533b9c71",
@@ -178959,11 +178959,11 @@
       "uploadedAt": "2026-12-12T22:30:40.193Z"
     },
     "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_b1.mp3": {
-      "sha256": "692763022b14ca9ec03a54b279042e10dd3a599adc8d72a8c61de6930da60f30",
-      "md5": "b87879db616255362c0597f94ab2ac96",
-      "bytes": 174668,
-      "mtimeMs": 1797112323140,
-      "uploadedAt": "2026-12-12T22:30:40.146Z"
+      "sha256": "80ee35a4a99639753c6388920de4c6b748cd2affc92a47bc1591abe14f0f01f8",
+      "md5": "39b48a4db8925b416e533a48e31a08c1",
+      "bytes": 148556,
+      "mtimeMs": 1797259307469,
+      "uploadedAt": "2026-12-14T14:45:00.892Z"
     },
     "audio/lessons/interwar_ww2/l1_collapse_of_democracy_b4.mp3": {
       "sha256": "9c8c6d8507eafa2c1cb1f6de08e4914b9f742fdfc6c3b2a83a669fc5769dc89b",
@@ -178980,11 +178980,11 @@
       "uploadedAt": "2026-12-12T22:30:40.247Z"
     },
     "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_b5.mp3": {
-      "sha256": "648031a579a3284f65b01fcf48761380ab5c1cb42df517a1f862a92800ac6ab2",
-      "md5": "e70d98db3be4ab5859e31d3fbf208fde",
-      "bytes": 182348,
-      "mtimeMs": 1797112327536,
-      "uploadedAt": "2026-12-12T22:30:40.188Z"
+      "sha256": "941cb1e4eefdb1a6593b907f083dda44deacd8c460557e87634666f5d9a9f8cf",
+      "md5": "41b1a82443a8f59c0c0a60af281edd52",
+      "bytes": 163148,
+      "mtimeMs": 1797259308465,
+      "uploadedAt": "2026-12-14T14:45:01.013Z"
     },
     "audio/lessons/interwar_ww2/l2_appeasement_road_to_war_b3.mp3": {
       "sha256": "f0bad1a2b3d26e15e90d62df87e1bc5462afc4d6dd3363ce8b816759d8e40be5",
@@ -178994,32 +178994,32 @@
       "uploadedAt": "2026-12-12T22:30:40.184Z"
     },
     "audio/lessons/interwar_ww2/l4_global_turning_points_b2.mp3": {
-      "sha256": "70c9943ef4924a01cda971ef62574b3a9e27c45e4fc237ebec02fe15421ef6ff",
-      "md5": "477dc5486d94b15c6e454f2729b3eee3",
-      "bytes": 171500,
-      "mtimeMs": 1797112333478,
-      "uploadedAt": "2026-12-12T22:30:40.274Z"
+      "sha256": "cab4ae769139175161e652bdca0c49867bb3e31c1a0887c41829bb0ae7bf4c55",
+      "md5": "9ff650f6366207ce32a48454fe07d299",
+      "bytes": 149036,
+      "mtimeMs": 1797259310587,
+      "uploadedAt": "2026-12-14T14:45:01.060Z"
     },
     "audio/lessons/interwar_ww2/l4_global_turning_points_b1.mp3": {
-      "sha256": "d6a9e0d6d17d4ab7876516cc9508ca71cdc361abb8002169cda99cb585ee68f2",
-      "md5": "803a3ac60eb61c4afa60392951b3ff8c",
-      "bytes": 163820,
-      "mtimeMs": 1797112332863,
-      "uploadedAt": "2026-12-12T22:30:40.285Z"
+      "sha256": "9afdfa1d71877c86a93e9ccf332352e41c05e1cb9040efedc3b598e98e2c0e47",
+      "md5": "b46cf1e82215917b43dfc419fcc64ac2",
+      "bytes": 161708,
+      "mtimeMs": 1797259310097,
+      "uploadedAt": "2026-12-14T14:45:01.061Z"
     },
     "audio/lessons/interwar_ww2/l4_global_turning_points_b3.mp3": {
-      "sha256": "c64c0f44d73fac051d83d57af5bc920b3bbc00387c3286ff74bbe99f95b9bc74",
-      "md5": "2fad0185242c071599432e16e1d8b2a2",
-      "bytes": 183116,
-      "mtimeMs": 1797112334470,
-      "uploadedAt": "2026-12-12T22:30:40.355Z"
+      "sha256": "a4cde7c8870054b1143aaf380d0892af39ee49334f1eb80705b89be85e55bfe7",
+      "md5": "4b8afabbc3d0af70472ca06112a09c00",
+      "bytes": 174668,
+      "mtimeMs": 1797259311120,
+      "uploadedAt": "2026-12-14T14:45:00.912Z"
     },
     "audio/lessons/interwar_ww2/l4_global_turning_points_b4.mp3": {
-      "sha256": "7d1037ec6aeaa88781724d625016014cf99ef364de15787f5692aae3e261969d",
-      "md5": "9f400f53af65ba1a2c1b1308998f14d3",
-      "bytes": 170732,
-      "mtimeMs": 1797112363167,
-      "uploadedAt": "2026-12-12T22:30:40.282Z"
+      "sha256": "32ac1a830538791fd6bee7a68a600207db12a2cf007c68c89b83730cefa0e17f",
+      "md5": "31424690206e7d514a62670ea63ff720",
+      "bytes": 163052,
+      "mtimeMs": 1797259311641,
+      "uploadedAt": "2026-12-14T14:45:01.007Z"
     },
     "audio/lessons/interwar_ww2/l1_collapse_of_democracy_b2.mp3": {
       "sha256": "5e5ebf4590d5ef8bffa1e78f3936caf8f8995a8be07e4e2091dcd172cf4341e9",
@@ -179029,39 +179029,39 @@
       "uploadedAt": "2026-12-12T22:30:40.134Z"
     },
     "audio/lessons/interwar_ww2/l4_global_turning_points_b5.mp3": {
-      "sha256": "caab61ee013c95e1a20fb1896e11a238513dca9b65e086313b52fd3655f99057",
-      "md5": "4e7061bf0f1ebe6f8153d2b4106740c3",
-      "bytes": 175628,
-      "mtimeMs": 1797112363773,
-      "uploadedAt": "2026-12-12T22:30:40.349Z"
+      "sha256": "5f47e71d1fd13ad49c778d6ee0c7f79ad4865c732ba082bc1181a504674fc8eb",
+      "md5": "a67c99d4b9b9a42bf6529a4e79e8cdb8",
+      "bytes": 211148,
+      "mtimeMs": 1797259312267,
+      "uploadedAt": "2026-12-14T14:45:00.945Z"
     },
     "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b5.mp3": {
-      "sha256": "3d563c1237e35cce9388611cbbf3d894a30265717b9b08832d72f68c65fca240",
-      "md5": "87cc463f2a533517752b40cfea27fac4",
-      "bytes": 166124,
-      "mtimeMs": 1797112332070,
-      "uploadedAt": "2026-12-12T22:30:40.310Z"
+      "sha256": "044eccd5555a45ba74cc8765b698df8134ad792efc23acf09775f7537b27c107",
+      "md5": "f8ddc1f7d7ff08de150035292d164967",
+      "bytes": 164588,
+      "mtimeMs": 1797259309571,
+      "uploadedAt": "2026-12-14T14:45:01.096Z"
     },
     "audio/lessons/interwar_ww2/l4_global_turning_points_prologue.mp3": {
-      "sha256": "5ee2318fbc2c5119d4f1455ac821250cd3045bbfc13cf27a69228b837dd18fd5",
-      "md5": "0cc1930567e4a41169ebfb228d977993",
-      "bytes": 82988,
-      "mtimeMs": 1797112523996,
-      "uploadedAt": "2026-12-12T22:30:40.295Z"
+      "sha256": "1392ea3e034acf0e5766bbf99f8b881b35f8a77575ed63c87cdd7b0840f21c65",
+      "md5": "461e1248ca280611c816f187622e9530",
+      "bytes": 78188,
+      "mtimeMs": 1797259436229,
+      "uploadedAt": "2026-12-14T14:45:00.961Z"
     },
     "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_prologue.mp3": {
-      "sha256": "070dd1dd427fcc4a5bc9b5b2ae57db8e4e17a8166b2653f388b9db92572aef5d",
-      "md5": "868d5830bbe15bcf7cae13367ef40317",
-      "bytes": 94988,
-      "mtimeMs": 1797112522482,
-      "uploadedAt": "2026-12-12T22:30:40.270Z"
+      "sha256": "e776b8b6d91ca896deaa97be4706e46dc212ad44bb3e7061319ae46397cc98d0",
+      "md5": "ce115886837e8663451c42f9d204867d",
+      "bytes": 84236,
+      "mtimeMs": 1797259435887,
+      "uploadedAt": "2026-12-14T14:45:00.940Z"
     },
     "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b2.mp3": {
-      "sha256": "72e84868bb25903cf433d0022b38f1270d7f63372800fb39e02668b820d7f74b",
-      "md5": "521a48b338ade87ec4041bffe2bfac14",
-      "bytes": 161420,
-      "mtimeMs": 1797112365095,
-      "uploadedAt": "2026-12-12T22:30:40.317Z"
+      "sha256": "448b4f587e2d074611fb2c36b6c2d7c751f450bd12c7a729f98d68c01969c7fa",
+      "md5": "0faaa6d99666f09443e2b2b432839945",
+      "bytes": 165068,
+      "mtimeMs": 1797259313346,
+      "uploadedAt": "2026-12-14T14:45:01.160Z"
     },
     "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b4.mp3": {
       "sha256": "5718cd18873772852f5c47b46aca96d27c00f2a65329eaa4adccf31a503fa975",
@@ -179071,25 +179071,25 @@
       "uploadedAt": "2026-12-12T22:30:40.351Z"
     },
     "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_prologue.mp3": {
-      "sha256": "c51dcaea9e35fa076dd1d60f2ec425f0879dfd64588e5a7de058f600e9f99c7b",
-      "md5": "047167a7d040b70eb2c8cd0804a35f9c",
-      "bytes": 89708,
-      "mtimeMs": 1797112505531,
-      "uploadedAt": "2026-12-12T22:30:40.370Z"
+      "sha256": "4e9b627247bdbc7ba26a5742865383602ee42950414ec9fbff60356767575e50",
+      "md5": "324c636e7af25100e056e5ca731ad691",
+      "bytes": 81836,
+      "mtimeMs": 1797259436577,
+      "uploadedAt": "2026-12-14T14:45:01.216Z"
     },
     "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b1.mp3": {
-      "sha256": "138b374abb6f5600bd269fd203d3b9e73c788ea946438c4cba3cd18af412e7ca",
-      "md5": "aeb46c885d7e9abedb8d2578fbf4cbe6",
-      "bytes": 173996,
-      "mtimeMs": 1797112364410,
-      "uploadedAt": "2026-12-12T22:30:40.314Z"
+      "sha256": "87209372816501087ad0e88dd0f4af6d56e3718c93fb004538112a6a73fe1f2b",
+      "md5": "74348a299782da62ebda9e391ea15ff9",
+      "bytes": 179276,
+      "mtimeMs": 1797259312849,
+      "uploadedAt": "2026-12-14T14:45:01.061Z"
     },
     "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b3.mp3": {
-      "sha256": "678d6d96edfc893510f1c565091c2098b747723e03fe1cbd5208d18e08f5a597",
-      "md5": "181facb61b5f650f064fa4a0e2bd2c60",
-      "bytes": 153548,
-      "mtimeMs": 1797112365768,
-      "uploadedAt": "2026-12-12T22:30:40.343Z"
+      "sha256": "8e113e24ee9c4c992fc8ddae4ff8a71e706b7a53e234aab09d62273c721f4240",
+      "md5": "8d1e0a1d9589dce3f5c3d83025fb22ac",
+      "bytes": 145964,
+      "mtimeMs": 1797259313828,
+      "uploadedAt": "2026-12-14T14:45:01.088Z"
     },
     "audio/lessons/interwar_ww2/l1_collapse_of_democracy_b1.mp3": {
       "sha256": "40a4bd9759ebf2a6575bb314e6dce5abee2a14ebf648617856b235e1888de0d1",
@@ -179099,11 +179099,11 @@
       "uploadedAt": "2026-12-12T22:30:40.083Z"
     },
     "audio/lessons/interwar_ww2/l5_empire_commonwealth_victory_b5.mp3": {
-      "sha256": "b7a432ee91908ac157bbff1db53644d2884c9c80d2d95d6f8be7ee9d7c818941",
-      "md5": "f7ebc4080f31696e92cad7224267c3e8",
-      "bytes": 165068,
-      "mtimeMs": 1797112368420,
-      "uploadedAt": "2026-12-12T22:30:40.380Z"
+      "sha256": "245aba345d6aa1c734963ab8680ae529e6f2bbf1ac0eb165199312d833efb009",
+      "md5": "bcb0b86eb099b6380998c57dd6b69b41",
+      "bytes": 176300,
+      "mtimeMs": 1797259314347,
+      "uploadedAt": "2026-12-14T14:45:01.207Z"
     },
     "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b1.mp3": {
       "sha256": "f488e14bbd302f9476e5f9e5ca401bd24b982519e246120551c00962a65d4f41",
@@ -179113,46 +179113,46 @@
       "uploadedAt": "2026-12-12T22:30:40.397Z"
     },
     "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b4.mp3": {
-      "sha256": "b45af9bc45f47e3e8eac535de49c7eb8884a1f2e7bdde218876067ec5e94f437",
-      "md5": "7f389f8ec17429502d863feb76decc2a",
-      "bytes": 149996,
-      "mtimeMs": 1797112371858,
-      "uploadedAt": "2026-12-12T22:30:40.446Z"
+      "sha256": "4658b8056409d92a518fdf9172d4a547ab2546987922ba8ba0e1b90a5f96b2af",
+      "md5": "23999243cdf3e973e4a8a54b6b366436",
+      "bytes": 152204,
+      "mtimeMs": 1797259291883,
+      "uploadedAt": "2026-12-14T14:45:01.237Z"
     },
     "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b2.mp3": {
-      "sha256": "bd72bedbb17c3a9b2839aa10847b16d08d5beebf95ec4ce19a2fdd06455976df",
-      "md5": "b96da59497d2488cdb0bdbc35c1aac12",
-      "bytes": 187724,
-      "mtimeMs": 1797112370681,
-      "uploadedAt": "2026-12-12T22:30:40.428Z"
+      "sha256": "7f17651fd34dbe2ff5dd975b9973da891fcdd55af91962e08f1a0d4a9e8dd5cc",
+      "md5": "f3ee8cf0bbf1798cc1336f24844e669d",
+      "bytes": 165548,
+      "mtimeMs": 1797259290774,
+      "uploadedAt": "2026-12-14T14:45:01.230Z"
     },
     "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b3.mp3": {
-      "sha256": "21aadc0e430623af67e4bef8e733b5284ef58790dc65156df5c5d62bad3986e4",
-      "md5": "f23733e74d30bced20abd0b8b1fce721",
-      "bytes": 147500,
-      "mtimeMs": 1797112371278,
-      "uploadedAt": "2026-12-12T22:30:40.417Z"
+      "sha256": "c363be4e0e1d01a46ac292f21d07b64e00cef0a6f8bc30340445f1312d065139",
+      "md5": "4e3481ff3c79e92cf2a09e7fe1393675",
+      "bytes": 154892,
+      "mtimeMs": 1797259291328,
+      "uploadedAt": "2026-12-14T14:45:01.243Z"
     },
     "audio/lessons/interwar_ww2/timings.json": {
-      "sha256": "39f839e6a35f10e78f793e2cd67159965cca1eb482e144a48dbc0cfc7543b6f2",
-      "md5": "2e0b70685b4c9c3d522734b1104798b9",
-      "bytes": 11320,
-      "mtimeMs": 1797112529390,
-      "uploadedAt": "2026-12-12T22:30:40.436Z"
+      "sha256": "8657482cc80e090534cb135616b5e9fcbc61e6a32e60236be7b9bf984099580a",
+      "md5": "1160ccc49e5218c25c27425932d16f5a",
+      "bytes": 11763,
+      "mtimeMs": 1797259437656,
+      "uploadedAt": "2026-12-14T14:45:01.246Z"
     },
     "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_prologue.mp3": {
-      "sha256": "4cf6286f5b4e22dbe3d89f41b29acb34be9d3792a6141bcf7d225759039509da",
-      "md5": "a02b9832d85bfa03c5ecc1c8bc8ff1c5",
-      "bytes": 88940,
-      "mtimeMs": 1797112507754,
-      "uploadedAt": "2026-12-12T22:30:40.456Z"
+      "sha256": "bd146489d8206c190915f8032603776eea5f8174882682e1c8e2c48dc7328a54",
+      "md5": "0126ead59d26e5f36cf07a4e38e51722",
+      "bytes": 86924,
+      "mtimeMs": 1797259436932,
+      "uploadedAt": "2026-12-14T14:45:01.195Z"
     },
     "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b5.mp3": {
-      "sha256": "c855e8ac13d50a87d339b25aa1968268de7ba0fd3075e280f42d3035928c1e31",
-      "md5": "a6de1c1352fcecf36102f2032bd23c48",
-      "bytes": 158156,
-      "mtimeMs": 1797112372461,
-      "uploadedAt": "2026-12-12T22:30:40.426Z"
+      "sha256": "f64f5cb83e5df62004e274dabb3f0c42e3f304ae514556a629bea7450caa2533",
+      "md5": "32f3c33311fce16d87a0bdd321a11d26",
+      "bytes": 173228,
+      "mtimeMs": 1797259292417,
+      "uploadedAt": "2026-12-14T14:45:01.230Z"
     },
     "audio/sources/interwar_ww2/l1_collapse_of_democracy_sA.mp3": {
       "sha256": "b07ce2a2b06580909289d7b5b99d72704c231a415d87d1067f8117d14dfd9972",
@@ -191485,7 +191485,7 @@
       "sha256": "857e533d773b36ca27238ed00b896a0fe06e3cd2ae633a6553586cda43b2cdad",
       "md5": "d6da859b47860f305f217aea021433bf",
       "bytes": 6040,
-      "mtimeMs": 1797112533363,
+      "mtimeMs": 1797259441648,
       "uploadedAt": "2026-12-12T22:30:48.135Z"
     },
     "audio/sources/maos_china/lesson_10_sB.mp3": {

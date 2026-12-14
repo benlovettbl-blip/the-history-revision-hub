@@ -577,33 +577,58 @@
     }
 
     .eq-bar {
-      margin-top: 5px;
+      margin-top: 6px;
       background: var(--acc-tint);
       border: 1px solid var(--acc-soft);
-      border-left: 3.5px solid var(--acc);
+      border-left: 4px solid var(--acc);
       border-radius: 4px;
-      padding: 3.5px 8px;
+      padding: 5.5px 10px;
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 9px;
     }
     .eq-pill {
       background: var(--acc);
       color: #ffffff;
-      font-size: 6.3pt;
+      font-size: 7.0pt;
       font-weight: 900;
       letter-spacing: 0.07em;
-      padding: 1.5px 6px;
+      padding: 2.5px 7px;
       border-radius: 3px;
       white-space: nowrap;
     }
     .eq-txt {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
-      font-weight: 700;
-      font-size: 9.0pt;
+      font-weight: 800;
+      font-size: 11.4pt;
       color: var(--navy);
-      line-height: 1.25;
+      line-height: 1.24;
+    }
+    .lesson-prologue {
+      margin-top: 5px;
+      padding: 4px 2px 5px 9px;
+      border-left: 2.5px solid #000000;
+      border-bottom: 1px solid #cbd5e1;
+      background: transparent;
+    }
+    .prologue-kicker {
+      display: inline;
+      font-size: 6.4pt;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #000000;
+      margin-right: 6px;
+    }
+    .prologue-txt {
+      display: inline;
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.3pt;
+      line-height: 1.34;
+      color: #000000;
+      margin: 0;
     }
 
     .prose-wrap {
@@ -678,7 +703,7 @@
       font-size: 9.2pt;
       color: var(--acc-dark);
       margin-bottom: 4.5px;
-      line-height: 1.28;
+      line-height: 1.32;
     }
     .spread-stage-q-bottom {
       break-before: avoid;
@@ -916,7 +941,32 @@
     }
     .quiz-ol li { margin-bottom: 3px; }
     .quiz-ol li:last-child { margin-bottom: 0; }
-  </style>
+  
+    .page-cover .cover-top-bar,
+    .page-cover .cover-top-bar *,
+    .page-cover .cover-kicker,
+    .page-cover .cover-period-pill,
+    .page-cover .cover-unit-kicker,
+    .page-cover .cover-eq-pill,
+    .page-cover .triptych-tag,
+    .page-cover .triptych-cap,
+    .page-cover .meta-chip,
+    .page-cover .cover-art-cap,
+    .page-cover .syn-tag,
+    .page-cover .dir-sub-note,
+    .page-cover .dir-table th,
+    .page-cover .ftr,
+    .page:last-of-type .subpage-kicker,
+    .page:last-of-type .subpage-num small,
+    .page:last-of-type .quiz-e-pill,
+    .page:last-of-type .quiz-card-loc,
+    .page:last-of-type .ftr {
+      font-size: 7.55pt !important;
+    }
+    .page-cover .triptych-cap {
+      line-height: 1.2 !important;
+      padding: 3.5px 6px !important;
+    }</style>
 </head>
 <body>
 
@@ -1428,37 +1478,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why was segregation so hard to break, and why did 1954–55 spark mass anger?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">In 1954, state laws across the American South kept Black and white citizens apart from cradle to grave. When a Supreme Court ruling clashed with a teenager’s brutal murder in Mississippi, millions saw that paper rights alone could not bring justice.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 15mm; padding-left: 13.5mm; padding-right: 13.5mm; padding-top: 18px;">
+      <div class="prose-columns" style="column-gap: 10mm; padding-top: 41.4px;">
         
-          <div class="block-section spread-block" style="margin-bottom: 38px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[1.1] STAGE 1</span>
+              <span class="stage-pill">STAGE 1</span>
               <span class="block-title" style="font-size: 10.6pt;">Jim Crow Laws &amp; Everyday Fear</span>
               <span class="block-date">c. 1954</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 26px;">Across seventeen Southern states in 1954, <strong>Jim Crow Laws</strong> forced Black and white citizens into separate lives. White lawmakers claimed facilities were "separate but equal". In truth, Black schools got worn textbooks, fewer buses, and weak funding.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">Behind daily <strong>segregation</strong> stood total loss of the vote. White clerks used unfair reading tests and cash <strong>poll taxes</strong> to block Black voters. Without votes, Black citizens could not sit on juries or remove harsh sheriffs.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 26px;">Across seventeen Southern states in 1954, <strong>Jim Crow Laws</strong> forced Black and white citizens into separate lives. White lawmakers claimed facilities were "separate but equal". In truth, Black schools got worn textbooks, fewer buses, and weak funding.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 0px;">Behind daily <strong>segregation</strong> stood total loss of the vote. White clerks used unfair reading tests and cash <strong>poll taxes</strong> to block Black voters. Without votes, Black citizens could not sit on juries or remove harsh sheriffs.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> How did Jim Crow laws keep Black citizens powerless?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> How did Jim Crow laws keep Black citizens powerless?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[1.2] STAGE 2</span>
+              <span class="stage-pill">STAGE 2</span>
               <span class="block-title" style="font-size: 10.6pt;">Brown v. Board of Education</span>
               <span class="block-date">May 1954</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 26px;">Legal change began in America’s top court. Chief lawyer <strong>Thurgood Marshall</strong> led the <strong>NAACP</strong> team for nine-year-old Linda Brown of Topeka, Kansas. On 17 May 1954, Chief Justice Earl Warren ruled in <strong>Brown v. Board</strong> that separate schools were never equal.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">Many families hoped mixed classrooms would open that autumn. Instead, the Court told judges in May 1955 to act "with all deliberate speed". Having no firm deadline let angry governors stall for years.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 26px;">Legal change began in America’s top court. Chief lawyer <strong>Thurgood Marshall</strong> led the <strong>NAACP</strong> team for nine-year-old Linda Brown of Topeka, Kansas. On 17 May 1954, Chief Justice Earl Warren ruled in <strong>Brown v. Board</strong> that separate schools were never equal.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.96; margin-bottom: 0px;">Many families hoped mixed classrooms would open that autumn. Instead, the Court told judges in May 1955 to act "with all deliberate speed". Having no firm deadline let angry governors stall for years.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> Why was Brown v. Board a major win—yet slow to work?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> Why was Brown v. Board a major win—yet slow to work?</div>
           </div>
       </div>
     </div>
@@ -1489,46 +1544,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 24px;">
+          <div class="block-section spread-block" style="margin-bottom: 19.3px;">
             <div class="block-hdr">
-              <span class="stage-pill">[1.3] STAGE 3</span>
+              <span class="stage-pill">STAGE 3</span>
               <span class="block-title" style="font-size: 10.6pt;">White Citizens’ Councils &amp; Political Defiance</span>
               <span class="block-date">1954–1956</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 16px;">White resistance spread fast across the Deep South. Local businessmen formed <strong>White Citizens’ Councils</strong> to sack Black workers, stop bank loans, and evict farm tenants who backed change. At night, the violent Ku Klux Klan bombed homes and churches.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 0px;">Southern politicians backed this backlash openly. In March 1956, 101 lawmakers signed the <strong>Southern Manifesto</strong>, vowing to fight the court ruling by every legal step. President Dwight Eisenhower stayed silent in public, leaving Black families exposed.</p>
+              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.8; margin-bottom: 11.4px;">White resistance spread fast across the Deep South. Local businessmen formed <strong>White Citizens’ Councils</strong> to sack Black workers, stop bank loans, and evict farm tenants who backed change. At night, the violent Ku Klux Klan bombed homes and churches.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.8; margin-bottom: 0px;">Southern politicians backed this backlash openly. In March 1956, 101 lawmakers signed the <strong>Southern Manifesto</strong>, vowing to fight the court ruling by every legal step. President Dwight Eisenhower stayed silent in public, leaving Black families exposed.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>3.</strong> How did White Citizens’ Councils and lawmakers fight back in 1956?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>3.</strong> How did White Citizens’ Councils and lawmakers fight back in 1956?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 24px;">
+          <div class="block-section spread-block" style="margin-bottom: 19.3px;">
             <div class="block-hdr">
-              <span class="stage-pill">[1.4] STAGE 4</span>
+              <span class="stage-pill">STAGE 4</span>
               <span class="block-title" style="font-size: 10.6pt;">The Murder of Emmett Till</span>
               <span class="block-date">August 1955</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 16px;">In August 1955, fourteen-year-old <strong>Emmett Till</strong> left Chicago to visit relatives in Money, Mississippi. White shopkeepers Roy Bryant and J. W. Milam claimed Till whistled at Carolyn Bryant. Both men dragged the boy out at night and killed him.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 0px;">His mother, <strong>Mamie Till-Mobley</strong>, refused to hide his battered face. Crowds filed past his open casket in Chicago, and Jet magazine printed photos worldwide. Till’s great-uncle Mose Wright pointed at his killers in court, yet an all-white jury freed them in sixty-seven minutes.</p>
+              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.8; margin-bottom: 11.4px;">In August 1955, fourteen-year-old <strong>Emmett Till</strong> left Chicago to visit relatives in Money, Mississippi. White shopkeepers Roy Bryant and J. W. Milam claimed Till whistled at Carolyn Bryant. Both men dragged the boy out at night and killed him.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.8; margin-bottom: 0px;">His mother, <strong>Mamie Till-Mobley</strong>, refused to hide his battered face. Crowds filed past his open casket in Chicago, and Jet magazine printed photos worldwide. Till’s great-uncle Mose Wright pointed at his killers in court, yet an all-white jury freed them in sixty-seven minutes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>4.</strong> How did Emmett Till’s murder and trial expose Southern injustice?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>4.</strong> How did Emmett Till’s murder and trial expose Southern injustice?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[1.5] STAGE 5</span>
+              <span class="stage-pill">STAGE 5</span>
               <span class="block-title" style="font-size: 10.6pt;">Why 1954–1955 Marked a Turning Point</span>
               <span class="block-date">Late 1955</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 16px;">Together, <strong>Brown v. Board</strong> and <strong>Emmett Till’s</strong> killing taught a hard lesson. Winning a Supreme Court vote in Washington could not shield Black children in Mississippi. Local white juries, police, and governors simply ignored federal law.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 0px;">Yet the cruelty of 1955 did not break Black resolve. Instead, it fired up a new generation. Young readers who saw Emmett Till’s photo vowed never to accept <strong>lynching</strong> and <strong>segregation</strong>, and ten weeks later Montgomery riders acted.</p>
+              <p class="prose-p" style="font-size: 14.2pt; line-height: 1.8; margin-bottom: 11.4px;">Together, <strong>Brown v. Board</strong> and <strong>Emmett Till’s</strong> killing taught a hard lesson. Winning a Supreme Court vote in Washington could not shield Black children in Mississippi. Local white juries, police, and governors simply ignored federal law.</p>
+<p class="prose-p" style="font-size: 14.2pt; line-height: 1.8; margin-bottom: 0px;">Yet the cruelty of 1955 did not break Black resolve. Instead, it fired up a new generation. Young readers who saw Emmett Till’s photo vowed never to accept <strong>lynching</strong> and <strong>segregation</strong>, and ten weeks later Montgomery riders acted.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>5.</strong> Why did 1955 prove that courtrooms were not enough?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.2pt;"><strong>5.</strong> Why did 1955 prove that courtrooms were not enough?</div>
           </div>
       </div>
     </div>
@@ -1586,37 +1641,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did a city bus boycott and nine teenagers force Washington to intervene?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">In December 1955, one arrest on a Montgomery bus sparked a 381-day citywide boycott. Two years later, nine Black teenagers walking up the steps of Little Rock Central High forced a reluctant President to send in army paratroopers.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 13.25mm; padding-left: 9.45mm; padding-right: 9.45mm; padding-top: 12.6px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 36.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[2.1] STAGE 1</span>
+              <span class="stage-pill">STAGE 1</span>
               <span class="block-title" style="font-size: 10.6pt;">Rosa Parks &amp; Jo Ann Robinson’s Overnight Plan</span>
               <span class="block-date">Dec 1955</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 24.4px;">On 1 December 1955 in Montgomery, Alabama, seamstress <strong>Rosa Parks</strong> refused to give up her seat on Bus 2857. She did not act on a sudden whim. Parks was a trained <strong>NAACP</strong> branch worker who had studied non-violent protest.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">Behind the scenes, Black women had planned a boycott for months. That very night, teacher <strong>Jo Ann Robinson</strong> and the Women’s Political Council copied 52,000 leaflets at college. Their flyers urged every Black rider off city buses on Monday 5 December.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.88; margin-bottom: 16px;">On 1 December 1955 in Montgomery, Alabama, seamstress <strong>Rosa Parks</strong> refused to give up her seat on Bus 2857. She did not act on a sudden whim. Parks was a trained <strong>NAACP</strong> branch worker who had studied non-violent protest.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.88; margin-bottom: 0px;">Behind the scenes, Black women had planned a boycott for months. That very night, teacher <strong>Jo Ann Robinson</strong> and the Women’s Political Council copied 52,000 leaflets at college. Their flyers urged every Black rider off city buses on Monday 5 December.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did Rosa Parks’s arrest spark an instant boycott on 5 December?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> Why did Rosa Parks’s arrest spark an instant boycott on 5 December?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[2.2] STAGE 2</span>
+              <span class="stage-pill">STAGE 2</span>
               <span class="block-title" style="font-size: 10.6pt;">Carpools, Endurance &amp; Browder v. Gayle</span>
               <span class="block-date">1955–1956</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 24.4px;">Roughly 90 per cent of Black riders stayed off the buses, starving the bus firm of fares. Local leaders set up the <strong>Montgomery Improvement Association (MIA)</strong> under pastor <strong>Martin Luther King Jr.</strong> Volunteers ran a 300-car share network from Black churches.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">White mobs bombed King’s porch and police jailed eighty-nine leaders. Even so, walkers held out for 381 days while NAACP lawyers fought in court. In November 1956, the Supreme Court backed <strong>Browder v. Gayle</strong>, and mixed buses ran on 21 December.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.88; margin-bottom: 16px;">Roughly 90 per cent of Black riders stayed off the buses, starving the bus firm of fares. Local leaders set up the <strong>Montgomery Improvement Association (MIA)</strong> under pastor <strong>Martin Luther King Jr.</strong> Volunteers ran a 300-car share network from Black churches.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.88; margin-bottom: 0px;">White mobs bombed King’s porch and police jailed eighty-nine leaders. Even so, walkers held out for 381 days while NAACP lawyers fought in court. In November 1956, the Supreme Court backed <strong>Browder v. Gayle</strong>, and mixed buses ran on 21 December.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did Montgomery’s Black community sustain the boycott for 381 days?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> How did Montgomery’s Black community sustain the boycott for 381 days?</div>
           </div>
       </div>
     </div>
@@ -1647,46 +1707,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 20.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 17.1px;">
             <div class="block-hdr">
-              <span class="stage-pill">[2.3] STAGE 3</span>
-              <span class="block-title" style="font-size: 10.6pt;">Governor Faubus Blocks the Little Rock Nine</span>
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title" style="font-size: 10.55pt;">Governor Faubus Blocks the Little Rock Nine</span>
               <span class="block-date">Sept 1957</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 12.3px;">In September 1957, Little Rock’s school board agreed to admit nine Black teens to all-white Central High School. Seeking white votes, Governor <strong>Orval Faubus</strong> sent the Arkansas <strong>National Guard</strong> to block the <strong>Little Rock Nine</strong>.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 0px;">On 4 September, fifteen-year-old Elizabeth Eckford missed Daisy Bates’s phone call about meeting together. Alone at the school gates, she walked calmly past armed guards and a screaming white crowd. TV crews beamed those scenes worldwide, handing Soviet media an easy taunt.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 9.8px;">In September 1957, Little Rock’s school board agreed to admit nine Black teens to all-white Central High School. Seeking white votes, Governor <strong>Orval Faubus</strong> sent the Arkansas <strong>National Guard</strong> to block the <strong>Little Rock Nine</strong>.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 0px;">On 4 September, fifteen-year-old Elizabeth Eckford missed Daisy Bates’s phone call about meeting together. Alone at the school gates, she walked calmly past armed guards and a screaming white crowd. TV crews beamed those scenes worldwide, handing Soviet media an easy taunt.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>3.</strong> How did Governor Orval Faubus defy the federal court in Little Rock?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>3.</strong> How did Governor Orval Faubus defy the federal court in Little Rock?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 20.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 17.1px;">
             <div class="block-hdr">
-              <span class="stage-pill">[2.4] STAGE 4</span>
-              <span class="block-title" style="font-size: 10.6pt;">Eisenhower Sends the 101st Airborne</span>
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title" style="font-size: 10.55pt;">Eisenhower Sends the 101st Airborne</span>
               <span class="block-date">24 Sept 1957</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 12.3px;">President Eisenhower disliked stepping into racial fights, yet Faubus’s defiance challenged federal courts directly. A judge removed the Guard on 23 September. Moments later, an angry mob beat Black reporters outside Central High and forced the teens out a side door.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 0px;">That night, Eisenhower warned on TV that "mob rule cannot be allowed to override the decisions of our courts." He took federal command of the Arkansas Guard and sent 1,000 soldiers of the <strong>101st Airborne</strong> to walk the nine pupils inside.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 9.8px;">President Eisenhower disliked stepping into racial fights, yet Faubus’s defiance challenged federal courts directly. A judge removed the Guard on 23 September. Moments later, an angry mob beat Black reporters outside Central High and forced the teens out a side door.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 0px;">That night, Eisenhower warned on TV that "mob rule cannot be allowed to override the decisions of our courts." He took federal command of the Arkansas Guard and sent 1,000 soldiers of the <strong>101st Airborne</strong> to walk the nine pupils inside.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>4.</strong> Why did President Eisenhower send the 101st Airborne to Central High?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>4.</strong> Why did President Eisenhower send the 101st Airborne to Central High?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[2.5] STAGE 5</span>
-              <span class="block-title" style="font-size: 10.6pt;">What Montgomery &amp; Little Rock Proved</span>
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title" style="font-size: 10.55pt;">What Montgomery &amp; Little Rock Proved</span>
               <span class="block-date">1955–1957</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 12.3px;">Life inside Central High remained harsh. Even with soldier guards, white pupils kicked, spat on, and bullied the nine teens daily. Ernest Green became the school’s first Black graduate in May 1958, before Governor Faubus shut all Little Rock high schools for one year.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 0px;">Still, Montgomery and Little Rock reshaped tactics for good. A long <strong>bus boycott</strong> hit white business profits hard. Meanwhile, TV pictures of mob hatred forced a cautious president to send troops when crisis threatened federal law.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 9.8px;">Life inside Central High remained harsh. Even with soldier guards, white pupils kicked, spat on, and bullied the nine teens daily. Ernest Green became the school’s first Black graduate in May 1958, before Governor Faubus shut all Little Rock high schools for one year.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 0px;">Still, Montgomery and Little Rock reshaped tactics for good. A long <strong>bus boycott</strong> hit white business profits hard. Meanwhile, TV pictures of mob hatred forced a cautious president to send troops when crisis threatened federal law.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>5.</strong> What did Montgomery and Little Rock show about forcing a president to act?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>5.</strong> What did Montgomery and Little Rock show about forcing a president to act?</div>
           </div>
       </div>
     </div>
@@ -1744,37 +1804,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why did students and young activists transform the pace of civil rights protest?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">In February 1960, four college freshmen sat down at a whites-only lunch counter in Greensboro and refused to leave. Within months, thousands of young activists launched sit-ins, formed SNCC, and rode segregated buses straight into Alabama mobs.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 13.25mm; padding-left: 9.45mm; padding-right: 9.45mm; padding-top: 12.6px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 36.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[3.1] STAGE 1</span>
+              <span class="stage-pill">STAGE 1</span>
               <span class="block-title" style="font-size: 10.6pt;">The Greensboro Four &amp; Nashville Sit-Ins</span>
               <span class="block-date">Feb–May 1960</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 24.4px;">On 1 February 1960, four Black freshmen sat at the whites-only lunch counter at Woolworth’s in Greensboro, North Carolina. Dressed in neat coats and ties, Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond stayed calmly until closing time.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">Within two months, <strong>sit-in</strong> protests swept fifty-five cities across thirteen states. Roughly fifty thousand young people took part. In Nashville, student leader <strong>Diane Nash</strong> trained protesters never to hit back, so city shops served Black diners by May.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.86; margin-bottom: 16px;">On 1 February 1960, four Black freshmen sat at the whites-only lunch counter at Woolworth’s in Greensboro, North Carolina. Dressed in neat coats and ties, Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David Richmond stayed calmly until closing time.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.86; margin-bottom: 0px;">Within two months, <strong>sit-in</strong> protests swept fifty-five cities across thirteen states. Roughly fifty thousand young people took part. In Nashville, student leader <strong>Diane Nash</strong> trained protesters never to hit back, so city shops served Black diners by May.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did four students in Greensboro trigger sit-ins across 55 cities?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> Why did four students in Greensboro trigger sit-ins across 55 cities?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[3.2] STAGE 2</span>
+              <span class="stage-pill">STAGE 2</span>
               <span class="block-title" style="font-size: 10.6pt;">Ella Baker &amp; the Founding of SNCC</span>
               <span class="block-date">April 1960</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 24.4px;">Older pastors in Martin Luther King Jr.’s group hoped to fold the bold students into a youth wing. However, skilled leader <strong>Ella Baker</strong> saw the risk of depending too much on one famous male voice.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">At Easter 1960, Baker gathered over two hundred student leaders at Shaw University in Raleigh, North Carolina. She backed them in founding the <strong>Student Nonviolent Coordinating Committee (SNCC)</strong>. Students chose shared rule and fearless local action.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.86; margin-bottom: 16px;">Older pastors in Martin Luther King Jr.’s group hoped to fold the bold students into a youth wing. However, skilled leader <strong>Ella Baker</strong> saw the risk of depending too much on one famous male voice.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.86; margin-bottom: 0px;">At Easter 1960, Baker gathered over two hundred student leaders at Shaw University in Raleigh, North Carolina. She backed them in founding the <strong>Student Nonviolent Coordinating Committee (SNCC)</strong>. Students chose shared rule and fearless local action.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> Why did Ella Baker encourage students to build SNCC independently?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> Why did Ella Baker encourage students to build SNCC independently?</div>
           </div>
       </div>
     </div>
@@ -1805,46 +1870,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 21.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 17.1px;">
             <div class="block-hdr">
-              <span class="stage-pill">[3.3] STAGE 3</span>
-              <span class="block-title" style="font-size: 10.6pt;">The Freedom Rides &amp; Anniston Firebombing</span>
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title" style="font-size: 10.55pt;">The Freedom Rides &amp; Anniston Firebombing</span>
               <span class="block-date">May 1961</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 13.2px;">In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 0px;">On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them while Birmingham police stood back.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 9.8px;">In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 0px;">On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them while Birmingham police stood back.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>3.</strong> Why did CORE send interracial Freedom Riders to test Southern bus terminals?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>3.</strong> Why did CORE send interracial Freedom Riders to test Southern bus terminals?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 21.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 17.1px;">
             <div class="block-hdr">
-              <span class="stage-pill">[3.4] STAGE 4</span>
-              <span class="block-title" style="font-size: 10.6pt;">Filling the Jails &amp; Parchman Farm</span>
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title" style="font-size: 10.55pt;">Filling the Jails &amp; Parchman Farm</span>
               <span class="block-date">Summer 1961</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 13.2px;">Pro-ban leaders hoped bloody attacks in Alabama would halt the campaign. Instead, Nashville leader <strong>Diane Nash</strong> refused to let mob fear kill peaceful protest. She sent fresh <strong>SNCC</strong> riders straight into Birmingham to keep buses moving.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 0px;">Fearing Cold War shame before a superpower summit, Attorney General Robert Kennedy urged Alabama to guard the buses. Even so, Mississippi police arrested riders in Jackson. Over 300 activists chose "Jail, No Bail", packing harsh <strong>Parchman Farm</strong> prison until news spread nationwide.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 9.8px;">Pro-ban leaders hoped bloody attacks in Alabama would halt the campaign. Instead, Nashville leader <strong>Diane Nash</strong> refused to let mob fear kill peaceful protest. She sent fresh <strong>SNCC</strong> riders straight into Birmingham to keep buses moving.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 0px;">Fearing Cold War shame before a superpower summit, Attorney General Robert Kennedy urged Alabama to guard the buses. Even so, Mississippi police arrested riders in Jackson. Over 300 activists chose "Jail, No Bail", packing harsh <strong>Parchman Farm</strong> prison until news spread nationwide.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>4.</strong> How did SNCC riders turn Alabama beatings into a national crisis?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>4.</strong> How did SNCC riders turn Alabama beatings into a national crisis?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[3.5] STAGE 5</span>
-              <span class="block-title" style="font-size: 10.6pt;">The ICC Ban &amp; Youth Transformation</span>
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title" style="font-size: 10.55pt;">The ICC Ban &amp; Youth Transformation</span>
               <span class="block-date">Sept 1961</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 13.2px;">Relentless student courage finally forced Washington to enforce its own rules. Pushed by Robert Kennedy, the Interstate Commerce Commission issued its September 1961 <strong>ICC Ruling</strong>. Every bus and rail depot had to strip "White" and "Colored" signs by 1 November.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.88; margin-bottom: 0px;">By late 1961, students had changed the whole tempo of protest. Older lawyers waited years for judges to rule. In contrast, <strong>SNCC</strong> and <strong>CORE</strong> used polite sit-ins, willing arrests, and mixed bus rides to spark instant pressure across America.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 9.8px;">Relentless student courage finally forced Washington to enforce its own rules. Pushed by Robert Kennedy, the Interstate Commerce Commission issued its September 1961 <strong>ICC Ruling</strong>. Every bus and rail depot had to strip "White" and "Colored" signs by 1 November.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 0px;">By late 1961, students had changed the whole tempo of protest. Older lawyers waited years for judges to rule. In contrast, <strong>SNCC</strong> and <strong>CORE</strong> used polite sit-ins, willing arrests, and mixed bus rides to spark instant pressure across America.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>5.</strong> How did youth tactics change the speed of civil rights reform by late 1961?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>5.</strong> How did youth tactics change the speed of civil rights reform by late 1961?</div>
           </div>
       </div>
     </div>
@@ -1902,37 +1967,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did children, television, and 250,000 marchers force a federal Civil Rights Bill?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">In spring 1963, Martin Luther King entered Birmingham—the most fiercely segregated city in America—and gambled on a bold march of schoolchildren. Months later, a quarter of a million Americans stood before the Lincoln Memorial demanding Jobs and Freedom.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 10.5mm; padding-left: 4.5mm; padding-right: 4.5mm; padding-top: 6px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 30px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[4.1] STAGE 1</span>
-              <span class="block-title" style="font-size: 10.6pt;">Why Birmingham &amp; "Letter from Birmingham Jail"</span>
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title" style="font-size: 10.44pt;">Why Birmingham &amp; "Letter from Birmingham Jail"</span>
               <span class="block-date">Apr 1963</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 20px;">Birmingham, Alabama was nicknamed "Bombingham" after eighteen unsolved blasts hit Black homes and churches in six years. With bold local pastor Fred Shuttlesworth, Martin Luther King Jr. launched <strong>Project C</strong> in April 1963. Peaceful boycotts tested brutal police chief Eugene "<strong>Bull Connor</strong>".</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">Jailed on Good Friday, King answered eight white local priests who begged him to "wait". Writing on newspaper scraps, his <strong>Letter from Birmingham Jail</strong> explained why direct action could not pause: "Justice too long delayed is justice denied."</p>
+              <p class="prose-p" style="font-size: 14.8pt; line-height: 1.77; margin-bottom: 14.8px;">Birmingham, Alabama was nicknamed "Bombingham" after eighteen unsolved blasts hit Black homes and churches in six years. With bold local pastor Fred Shuttlesworth, Martin Luther King Jr. launched <strong>Project C</strong> in April 1963. Peaceful boycotts tested brutal police chief Eugene "<strong>Bull Connor</strong>".</p>
+<p class="prose-p" style="font-size: 14.8pt; line-height: 1.77; margin-bottom: 0px;">Jailed on Good Friday, King answered eight white local priests who begged him to "wait". Writing on newspaper scraps, his <strong>Letter from Birmingham Jail</strong> explained why direct action could not pause: "Justice too long delayed is justice denied."</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did civil rights leaders target Birmingham, and what did King defend in jail?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.8pt;"><strong>1.</strong> Why did civil rights leaders target Birmingham, and what did King defend in jail?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[4.2] STAGE 2</span>
-              <span class="block-title" style="font-size: 10.6pt;">The Children’s Crusade &amp; Television Shock</span>
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title" style="font-size: 10.44pt;">The Children’s Crusade &amp; Television Shock</span>
               <span class="block-date">May 1963</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 20px;">By late April 1963, adult arrests were slowing because working parents feared losing their jobs. SCLC leader James Bevel trained over a thousand Black pupils to march calmly from church. On 2 May, the <strong>Children’s Crusade</strong> began.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">The next day, <strong>Bull Connor</strong> snapped. Police set German Shepherd dogs and fierce fire hoses on the children, tearing bark off trees and bruising young bodies. Shocking front-page photos horrified President John F. Kennedy, and city shops opened mixed counters on 10 May.</p>
+              <p class="prose-p" style="font-size: 14.8pt; line-height: 1.77; margin-bottom: 14.8px;">By late April 1963, adult arrests were slowing because working parents feared losing their jobs. SCLC leader James Bevel trained over a thousand Black pupils to march calmly from church. On 2 May, the <strong>Children’s Crusade</strong> began.</p>
+<p class="prose-p" style="font-size: 14.8pt; line-height: 1.77; margin-bottom: 0px;">The next day, <strong>Bull Connor</strong> snapped. Police set German Shepherd dogs and fierce fire hoses on the children, tearing bark off trees and bruising young bodies. Shocking front-page photos horrified President John F. Kennedy, and city shops opened mixed counters on 10 May.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did the Children’s Crusade turn Bull Connor’s crackdown into victory?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.8pt;"><strong>2.</strong> How did the Children’s Crusade turn Bull Connor’s crackdown into victory?</div>
           </div>
       </div>
     </div>
@@ -1956,53 +2026,53 @@
           <div class="hdr-kt">YEAR 9 HISTORY · US CIVIL RIGHTS &amp; GLOBAL PROTEST (1954–1968)</div>
           <h2 class="hdr-h2">Birmingham and the March on Washington — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">11–12 Jun 63</div>
+        <div class="hdr-dt" style="background: var(--navy);">1963</div>
       </div>
     </div>
 
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 17.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
             <div class="block-hdr">
-              <span class="stage-pill">[4.3] STAGE 3</span>
-              <span class="block-title" style="font-size: 10.57pt;">Kennedy Calls Civil Rights a Moral Issue</span>
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title" style="font-size: 10.4pt;">Kennedy Calls Civil Rights a Moral Issue</span>
               <span class="block-date">June 1963</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.74; margin-bottom: 9.9px;">Birmingham shook Washington awake. On 11 June 1963, Alabama Governor George Wallace stood in a college doorway to block two Black students until federal troops moved him aside. That night, President Kennedy spoke live on television.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.74; margin-bottom: 0px;">For the first time, Kennedy called civil rights a "moral issue" and backed a strong <strong>Civil Rights Bill</strong> banning segregation in cafes, hotels, and jobs. Hours later, Mississippi NAACP leader <strong>Medgar Evers</strong> was shot dead in his driveway, proving white backlash stayed fierce.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">Birmingham shook Washington awake. On 11 June 1963, Alabama Governor George Wallace stood in a college doorway to block two Black students until federal troops moved him aside. That night, President Kennedy spoke live on television.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">For the first time, Kennedy called civil rights a "moral issue" and backed a strong <strong>Civil Rights Bill</strong> banning segregation in cafes, hotels, and jobs. Hours later, Mississippi NAACP leader <strong>Medgar Evers</strong> was shot dead in his driveway, proving white backlash stayed fierce.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.18pt;"><strong>3.</strong> Why did President Kennedy finally propose a strong Civil Rights Bill in June 1963?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>3.</strong> Why did President Kennedy finally propose a strong Civil Rights Bill in June 1963?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 17.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
             <div class="block-hdr">
-              <span class="stage-pill">[4.4] STAGE 4</span>
-              <span class="block-title" style="font-size: 10.57pt;">The March on Washington for Jobs and Freedom</span>
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title" style="font-size: 10.4pt;">The March on Washington for Jobs and Freedom</span>
               <span class="block-date">28 Aug 1963</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.74; margin-bottom: 9.9px;">To push Congress to pass Kennedy’s bill and demand decent jobs, union veteran A. Philip Randolph and organiser Bayard Rustin united six rights groups. Together they planned the 28 August 1963 <strong>March on Washington</strong> for Jobs and Freedom.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.74; margin-bottom: 0px;">Over 250,000 Black and white marchers filled the grass before the Lincoln Memorial, hearing gospel songs from Mahalia Jackson. Young SNCC chief John Lewis warned the bill still left Southern voters exposed, before <strong>Martin Luther King Jr.</strong> shared his "I Have a Dream" speech.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">To push Congress to pass Kennedy’s bill and demand decent jobs, union veteran A. Philip Randolph and organiser Bayard Rustin united six rights groups. Together they planned the 28 August 1963 <strong>March on Washington</strong> for Jobs and Freedom.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">Over 250,000 Black and white marchers filled the grass before the Lincoln Memorial, hearing gospel songs from Mahalia Jackson. Young SNCC chief John Lewis warned the bill still left Southern voters exposed, before <strong>Martin Luther King Jr.</strong> shared his "I Have a Dream" speech.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.18pt;"><strong>4.</strong> Why did 250,000 marchers gather at the Lincoln Memorial in August 1963?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>4.</strong> Why did 250,000 marchers gather at the Lincoln Memorial in August 1963?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[4.5] STAGE 5</span>
-              <span class="block-title" style="font-size: 10.57pt;">Birmingham Bombing &amp; Passing the 1964 Civil Rights Act</span>
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title" style="font-size: 10.4pt;">Birmingham Bombing &amp; Passing the 1964 Civil Rights Act</span>
               <span class="block-date">1963–July 64</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.74; margin-bottom: 9.9px;">Progress carried a terrible price. Eighteen days after the August 1963 march, Ku Klux Klan bombers placed dynamite under Birmingham’s Sixteenth Street Baptist Church. The Sunday morning blast killed four young girls: Addie Mae Collins, Cynthia Wesley, Carole Robertson, and Denise McNair.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.74; margin-bottom: 0px;">Two months later, President Kennedy was shot dead in Dallas. New President <strong>Lyndon B. Johnson</strong> used his Senate skill to break an eighty-three-day Southern blocking speech. On <strong>2 July 1964</strong>, he signed the <strong>Civil Rights Act</strong> banning public segregation and job bias.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">Progress carried a terrible price. Eighteen days after the August 1963 march, Ku Klux Klan bombers placed dynamite under Birmingham’s Sixteenth Street Baptist Church. The Sunday morning blast killed four young girls: Addie Mae Collins, Cynthia Wesley, Carole Robertson, and Denise McNair.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">Two months later, President Kennedy was shot dead in Dallas. New President <strong>Lyndon B. Johnson</strong> used his Senate skill to break an eighty-three-day Southern blocking speech. On <strong>2 July 1964</strong>, he signed the <strong>Civil Rights Act</strong> banning public segregation and job bias.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.18pt;"><strong>5.</strong> How did 1963 tragedy and Johnson turn a bill into law?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>5.</strong> How did 1963 tragedy and Johnson turn a bill into law?</div>
           </div>
       </div>
     </div>
@@ -2060,37 +2130,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why was winning the vote even harder than passing the 1964 Civil Rights Act?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">The 1964 Civil Rights Act opened restaurants and buses, yet white officials in Alabama and Mississippi still blocked millions of Black citizens from the ballot box. It took Freedom Summer murders, Fannie Lou Hamer’s courage, and Bloody Sunday in Selma to force the 1965 Voting Rights Act.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 12.25mm; padding-left: 7.65mm; padding-right: 7.65mm; padding-top: 10.2px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 34.2px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[5.1] STAGE 1</span>
+              <span class="stage-pill">STAGE 1</span>
               <span class="block-title" style="font-size: 10.6pt;">Why the Vote Remained Locked in 1964</span>
               <span class="block-date">Summer 1964</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 22.8px;">The July 1964 Civil Rights Act opened cafes and parks, yet left white rule over local sheriffs and school boards intact. In 1964 Mississippi, only 6.7 per cent of Black adults held votes because state rules let white clerks pick winners.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">When Black teachers or farmers went to sign up, clerks gave impossible <strong>literacy tests</strong> like counting soap bubbles. Worse still, clerks printed applicants’ names in local papers so white bosses could sack them.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.8; margin-bottom: 16px;">The July 1964 Civil Rights Act opened cafes and parks, yet left white rule over local sheriffs and school boards intact. In 1964 Mississippi, only 6.7 per cent of Black adults held votes because state rules let white clerks pick winners.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.8; margin-bottom: 0px;">When Black teachers or farmers went to sign up, clerks gave impossible <strong>literacy tests</strong> like counting soap bubbles. Worse still, clerks printed applicants’ names in local papers so white bosses could sack them.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did most Black adults still lack votes after July 1964?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>1.</strong> Why did most Black adults still lack votes after July 1964?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[5.2] STAGE 2</span>
+              <span class="stage-pill">STAGE 2</span>
               <span class="block-title" style="font-size: 10.6pt;">Freedom Summer &amp; Fannie Lou Hamer</span>
               <span class="block-date">June–Aug 1964</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 22.8px;">To break Mississippi’s wall, SNCC leader Bob Moses launched <strong>Freedom Summer</strong> in June 1964. Roughly a thousand northern Black and white students came south to run Freedom Schools and enrol voters. Days in, Klan members and police murdered James Chaney, Andrew Goodman, and Michael Schwerner.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">Thirty-seven Black churches burned that summer, yet Black residents built the Freedom Democratic Party. On national TV, sharecropper <strong>Fannie Lou Hamer</strong> described how jail guards beat her for seeking a vote.</p>
+              <p class="prose-p" style="font-size: 15.2pt; line-height: 1.8; margin-bottom: 16px;">To break Mississippi’s wall, SNCC leader Bob Moses launched <strong>Freedom Summer</strong> in June 1964. Roughly a thousand northern Black and white students came south to run Freedom Schools and enrol voters. Days in, Klan members and police murdered James Chaney, Andrew Goodman, and Michael Schwerner.</p>
+<p class="prose-p" style="font-size: 15.2pt; line-height: 1.8; margin-bottom: 0px;">Thirty-seven Black churches burned that summer, yet Black residents built the Freedom Democratic Party. On national TV, sharecropper <strong>Fannie Lou Hamer</strong> described how jail guards beat her for seeking a vote.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did Freedom Summer and Fannie Lou Hamer expose Mississippi voter terror?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 15.2pt;"><strong>2.</strong> How did Freedom Summer and Fannie Lou Hamer expose Mississippi voter terror?</div>
           </div>
       </div>
     </div>
@@ -2121,46 +2196,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 18.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 17.1px;">
             <div class="block-hdr">
-              <span class="stage-pill">[5.3] STAGE 3</span>
-              <span class="block-title" style="font-size: 10.6pt;">Selma &amp; Bloody Sunday on Edmund Pettus Bridge</span>
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title" style="font-size: 10.55pt;">Selma &amp; Bloody Sunday on Edmund Pettus Bridge</span>
               <span class="block-date">7 Mar 1965</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.78; margin-bottom: 10.9px;">In Dallas County, Alabama, roughly two per cent of Black residents held votes under Sheriff Jim Clark’s harsh rule. Local leader Amelia Boynton and SNCC called Martin Luther King Jr. to Selma in early 1965. During protests, state troopers shot dead young Jimmie Lee Jackson.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.78; margin-bottom: 0px;">On Sunday 7 March 1965, six hundred marchers under John Lewis and Hosea Williams crossed Selma’s <strong>Edmund Pettus Bridge</strong> toward Montgomery. Waiting troopers and horsemen charged with clubs, whips, and tear gas. TV networks broadcast this "<strong>Bloody Sunday</strong>" horror to millions of homes.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 9.8px;">In Dallas County, Alabama, roughly two per cent of Black residents held votes under Sheriff Jim Clark’s harsh rule. Local leader Amelia Boynton and SNCC called Martin Luther King Jr. to Selma in early 1965. During protests, state troopers shot dead young Jimmie Lee Jackson.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 0px;">On Sunday 7 March 1965, six hundred marchers under John Lewis and Hosea Williams crossed Selma’s <strong>Edmund Pettus Bridge</strong> toward Montgomery. Waiting troopers and horsemen charged with clubs, whips, and tear gas. TV networks broadcast this "<strong>Bloody Sunday</strong>" horror to millions of homes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>3.</strong> What happened on Selma’s Edmund Pettus Bridge on Bloody Sunday?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>3.</strong> What happened on Selma’s Edmund Pettus Bridge on Bloody Sunday?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 18.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 17.1px;">
             <div class="block-hdr">
-              <span class="stage-pill">[5.4] STAGE 4</span>
-              <span class="block-title" style="font-size: 10.6pt;">Turnaround Tuesday to Montgomery</span>
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title" style="font-size: 10.55pt;">Turnaround Tuesday to Montgomery</span>
               <span class="block-date">March 1965</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.78; margin-bottom: 10.9px;">Bloody Sunday backfired completely on Alabama’s pro-ban rulers. Hundreds of priests, nuns, and ordinary people flew to Selma in support. Klan violence continued, killing white minister James Reeb and volunteer driver Viola Liuzzo.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.78; margin-bottom: 0px;">On 15 March 1965, President <strong>Lyndon Johnson</strong> stunned Congress on TV by repeating the movement’s anthem: "And we shall overcome." Guarded by federal troops, twenty-five thousand marchers walked fifty-four miles down Highway 80 to Montgomery’s Capitol steps by 25 March.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 9.8px;">Bloody Sunday backfired completely on Alabama’s pro-ban rulers. Hundreds of priests, nuns, and ordinary people flew to Selma in support. Klan violence continued, killing white minister James Reeb and volunteer driver Viola Liuzzo.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 0px;">On 15 March 1965, President <strong>Lyndon Johnson</strong> stunned Congress on TV by repeating the movement’s anthem: "And we shall overcome." Guarded by federal troops, twenty-five thousand marchers walked fifty-four miles down Highway 80 to Montgomery’s Capitol steps by 25 March.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>4.</strong> How did Bloody Sunday push President Lyndon Johnson to back the march?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>4.</strong> How did Bloody Sunday push President Lyndon Johnson to back the march?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[5.5] STAGE 5</span>
-              <span class="block-title" style="font-size: 10.6pt;">The Voting Rights Act &amp; Lasting Change</span>
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title" style="font-size: 10.55pt;">The Voting Rights Act &amp; Lasting Change</span>
               <span class="block-date">1965–1966</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.78; margin-bottom: 10.9px;">The <strong>Voting Rights Act</strong> of 6 August 1965 gave federal staff power to end local blocks at once. Black citizens no longer had to sue county by county. Federal officials banned <strong>literacy tests</strong> immediately and enrolled voters across the South.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.78; margin-bottom: 0px;">Within six months, 250,000 new Black voters signed on. Mississippi’s Black voter rate jumped from under seven per cent to nearly sixty per cent by 1968. When the Supreme Court banned state <strong>poll taxes</strong> in 1966, Southern legal walls had finally fallen.</p>
+              <p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 9.8px;">The <strong>Voting Rights Act</strong> of 6 August 1965 gave federal staff power to end local blocks at once. Black citizens no longer had to sue county by county. Federal officials banned <strong>literacy tests</strong> immediately and enrolled voters across the South.</p>
+<p class="prose-p" style="font-size: 14.1pt; line-height: 1.73; margin-bottom: 0px;">Within six months, 250,000 new Black voters signed on. Mississippi’s Black voter rate jumped from under seven per cent to nearly sixty per cent by 1968. When the Supreme Court banned state <strong>poll taxes</strong> in 1966, Southern legal walls had finally fallen.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>5.</strong> Why did the 1965 Voting Rights Act succeed where earlier laws failed?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.1pt;"><strong>5.</strong> Why did the 1965 Voting Rights Act succeed where earlier laws failed?</div>
           </div>
       </div>
     </div>
@@ -2218,37 +2293,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why did many Black Americans challenge non-violence after 1965?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">In northern cities like Chicago, Detroit, and Los Angeles, there were no "White" and "Colored" signs—yet poverty, rundown schools, and harsh policing trapped Black families in segregated districts. As urban riots erupted from 1965 to 1967, Malcolm X and the Black Power movement challenged King’s non-violence.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 11.5mm; padding-left: 6.3mm; padding-right: 6.3mm; padding-top: 8.4px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 32.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[6.1] STAGE 1</span>
-              <span class="block-title" style="font-size: 10.6pt;">Malcolm X &amp; the Challenge to Non-Violence</span>
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title" style="font-size: 10.46pt;">Malcolm X &amp; the Challenge to Non-Violence</span>
               <span class="block-date">1964–1965</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 21.6px;">While King campaigned in the South, former Nation of Islam speaker <strong>Malcolm X</strong> spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left Black families unsafe, he argued.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">In his April 1964 speech "The Ballot or the Bullet", Malcolm X urged Black pride, Black-owned shops, and self-defence "by any means". Later, he broke with the Nation of Islam and visited Mecca to widen his message. Gunmen killed him in New York in February 1965.</p>
+              <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 15px;">While King campaigned in the South, former Nation of Islam speaker <strong>Malcolm X</strong> spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left Black families unsafe, he argued.</p>
+<p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 0px;">In his April 1964 speech "The Ballot or the Bullet", Malcolm X urged Black pride, Black-owned shops, and self-defence "by any means". Later, he broke with the Nation of Islam and visited Mecca to widen his message. Gunmen killed him in New York in February 1965.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did Malcolm X argue that non-violence failed Black citizens?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.85pt;"><strong>1.</strong> Why did Malcolm X argue that non-violence failed Black citizens?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[6.2] STAGE 2</span>
-              <span class="block-title" style="font-size: 10.6pt;">Northern De Facto Segregation &amp; Urban Uprisings</span>
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title" style="font-size: 10.46pt;">Northern De Facto Segregation &amp; Urban Uprisings</span>
               <span class="block-date">1965–1967</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 21.6px;">Outside the South, <strong>de facto segregation</strong> worked without written signs. Banks denied home loans to Black buyers, suburbs shut them out, and rough policing hit crowded slums. Neither the 1964 nor the 1965 law fixed northern jobs or housing.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">Six days after the Voting Rights Act passed, a police stop sparked the August 1965 Watts riot in Los Angeles, killing 34 people. In 1967, major unrest struck Newark and Detroit, where 43 died. The 1968 <strong>Kerner Commission</strong> warned America was splitting into "two societies, one black, one white".</p>
+              <p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 15px;">Outside the South, <strong>de facto segregation</strong> worked without written signs. Banks denied home loans to Black buyers, suburbs shut them out, and rough policing hit crowded slums. Neither the 1964 nor the 1965 law fixed northern jobs or housing.</p>
+<p class="prose-p" style="font-size: 14.85pt; line-height: 1.77; margin-bottom: 0px;">Six days after the Voting Rights Act passed, a police stop sparked the August 1965 Watts riot in Los Angeles, killing 34 people. In 1967, major unrest struck Newark and Detroit, where 43 died. The 1968 <strong>Kerner Commission</strong> warned America was splitting into "two societies, one black, one white".</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> Why did Watts, Newark, and Detroit erupt even after the 1964 and 1965 laws?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.85pt;"><strong>2.</strong> Why did Watts, Newark, and Detroit erupt even after the 1964 and 1965 laws?</div>
           </div>
       </div>
     </div>
@@ -2279,46 +2359,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 20.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 17.3px;">
             <div class="block-hdr">
-              <span class="stage-pill">[6.3] STAGE 3</span>
-              <span class="block-title" style="font-size: 10.6pt;">Stokely Carmichael &amp; "Black Power"</span>
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title" style="font-size: 10.58pt;">Stokely Carmichael &amp; "Black Power"</span>
               <span class="block-date">June 1966</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 12.3px;">Young Southern activists also lost patience with slow marches and broken federal promises. On 6 June 1966, a gunman shot James Meredith on Highway 51 while he walked alone to urge Black voters forward. Meredith had earlier integrated Mississippi’s main university in 1962.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 0px;">King and new SNCC chief <strong>Stokely Carmichael</strong> flew south to finish Meredith’s walk. Fresh from his twenty-seventh arrest, Carmichael told crowds in Greenwood he would no longer beg for help. He sparked chants of "<strong>Black Power!</strong>", calling for Black leadership and cultural pride.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.74; margin-bottom: 9.9px;">Young Southern activists also lost patience with slow marches and broken federal promises. On 6 June 1966, a gunman shot James Meredith on Highway 51 while he walked alone to urge Black voters forward. Meredith had earlier integrated Mississippi’s main university in 1962.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.74; margin-bottom: 0px;">King and new SNCC chief <strong>Stokely Carmichael</strong> flew south to finish Meredith’s walk. Fresh from his twenty-seventh arrest, Carmichael told crowds in Greenwood he would no longer beg for help. He sparked chants of "<strong>Black Power!</strong>", calling for Black leadership and cultural pride.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>3.</strong> Why did SNCC chief Stokely Carmichael turn toward Black Power in 1966?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>3.</strong> Why did SNCC chief Stokely Carmichael turn toward Black Power in 1966?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 20.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 17.3px;">
             <div class="block-hdr">
-              <span class="stage-pill">[6.4] STAGE 4</span>
-              <span class="block-title" style="font-size: 10.6pt;">The Black Panther Party: Patrols &amp; Survival</span>
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title" style="font-size: 10.58pt;">The Black Panther Party: Patrols &amp; Survival</span>
               <span class="block-date">1966–1968</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 12.3px;">In October 1966 in Oakland, students <strong>Huey Newton</strong> and <strong>Bobby Seale</strong> set up the <strong>Black Panther Party</strong> for Self-Defense. In black berets and leather coats, Panthers carried law books and legal unloaded guns to follow police patrols and deter harsh treatment.</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 0px;">Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools. Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities, while FBI chief J. Edgar Hoover targeted them closely.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.74; margin-bottom: 9.9px;">In October 1966 in Oakland, students <strong>Huey Newton</strong> and <strong>Bobby Seale</strong> set up the <strong>Black Panther Party</strong> for Self-Defense. In black berets and leather coats, Panthers carried law books and legal unloaded guns to follow police patrols and deter harsh treatment.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.74; margin-bottom: 0px;">Their Ten-Point Program called for far more than patrols: decent homes, full jobs, fair trials, and Black history in schools. Panthers ran Free Breakfast for Children clubs and health clinics in dozens of cities, while FBI chief J. Edgar Hoover targeted them closely.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>4.</strong> How did the Black Panthers combine armed patrols with community help?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>4.</strong> How did the Black Panthers combine armed patrols with community help?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[6.5] STAGE 5</span>
-              <span class="block-title" style="font-size: 10.6pt;">King’s Poor People’s Campaign &amp; Assassination</span>
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title" style="font-size: 10.58pt;">King’s Poor People’s Campaign &amp; Assassination</span>
               <span class="block-date">April 1968</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 12.3px;">Martin Luther King Jr. also saw that Southern laws were not enough. He moved into Chicago slums in 1966, spoke out against the Vietnam War, and planned a Poor People’s Campaign. In March 1968, he joined striking Memphis dustmen holding signs reading "I AM A MAN".</p>
-<p class="prose-p" style="font-size: 14pt; line-height: 1.84; margin-bottom: 0px;">On 4 April 1968, a gunman shot King dead on a Memphis motel balcony. Grief and fury set off riots across over a hundred cities. A week later, Congress passed the <strong>Fair Housing Act</strong> to ban racism in renting or selling homes, though deep poverty endured.</p>
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.74; margin-bottom: 9.9px;">Martin Luther King Jr. also saw that Southern laws were not enough. He moved into Chicago slums in 1966, spoke out against the Vietnam War, and planned a Poor People’s Campaign. In March 1968, he joined striking Memphis dustmen holding signs reading "I AM A MAN".</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.74; margin-bottom: 0px;">On 4 April 1968, a gunman shot King dead on a Memphis motel balcony. Grief and fury set off riots across over a hundred cities. A week later, Congress passed the <strong>Fair Housing Act</strong> to ban racism in renting or selling homes, though deep poverty endured.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>5.</strong> How did King’s final year shift—and what followed his murder in April 1968?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.15pt;"><strong>5.</strong> How did King’s final year shift—and what followed his murder in April 1968?</div>
           </div>
       </div>
     </div>
@@ -2376,37 +2456,42 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How far did US Civil Rights inspire—and connect with—protest beyond America?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">In 1963, young Black and Asian Britons in Bristol borrowed Rosa Parks’s bus boycott—and won the very day Martin Luther King spoke in Washington. From Claudia Jones’s London carnival to the 1968 Mexico City Olympics, civil rights became a shared transatlantic struggle.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns" style="column-gap: 10mm; padding-left: 3.6mm; padding-right: 3.6mm; padding-top: 4.8px;">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 28.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[7.1] STAGE 1</span>
-              <span class="block-title" style="font-size: 10.6pt;">Britain’s Unwritten Colour Bar &amp; Claudia Jones</span>
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title" style="font-size: 10.48pt;">Britain’s Unwritten Colour Bar &amp; Claudia Jones</span>
               <span class="block-date">1948–1962</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 19.2px;">Unlike the American South, post-war Britain had no written Jim Crow laws. Every newcomer on 1948’s Empire Windrush held legal British citizenship. Yet an unwritten <strong>colour bar</strong> let landlords hang "No Coloureds" signs, shut out Black workers, and fuel 1958 Notting Hill mob attacks.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">British resistance grew partly through transatlantic links. Trinidad-born activist <strong>Claudia Jones</strong> was forced out of America to London in 1955. She started the West Indian Gazette paper and ran Britain’s first indoor Caribbean carnival in 1959 to build pride and unity.</p>
+              <p class="prose-p" style="font-size: 14.9pt; line-height: 1.78; margin-bottom: 15.1px;">Unlike the American South, post-war Britain had no written Jim Crow laws. Every newcomer on 1948’s Empire Windrush held legal British citizenship. Yet an unwritten <strong>colour bar</strong> let landlords hang "No Coloureds" signs, shut out Black workers, and fuel 1958 Notting Hill mob attacks.</p>
+<p class="prose-p" style="font-size: 14.9pt; line-height: 1.78; margin-bottom: 0px;">British resistance grew partly through transatlantic links. Trinidad-born activist <strong>Claudia Jones</strong> was forced out of America to London in 1955. She started the West Indian Gazette paper and ran Britain’s first indoor Caribbean carnival in 1959 to build pride and unity.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>1.</strong> Why did Britain’s unwritten "colour bar" spark resistance in 1958–1959?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.9pt;"><strong>1.</strong> Why did Britain’s unwritten "colour bar" spark resistance in 1958–1959?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[7.2] STAGE 2</span>
-              <span class="block-title" style="font-size: 10.6pt;">The 1963 Bristol Bus Boycott</span>
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title" style="font-size: 10.48pt;">The 1963 Bristol Bus Boycott</span>
               <span class="block-date">April–August 1963</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 19.2px;">In Bristol, the bus firm and local white union workers quietly barred Black and Asian crews. In April 1963, Black British youth worker <strong>Paul Stephenson</strong> tested this ban. He booked skilled eighteen-year-old Guy Bailey an interview, which bosses cancelled once they learned Bailey was Black.</p>
-<p class="prose-p" style="font-size: 14.6pt; line-height: 1.96; margin-bottom: 0px;">Inspired openly by Rosa Parks, Stephenson, Roy Hackett, and Owen Henry launched the <strong>Bristol Bus Boycott</strong>. Backed by Bristol students, MP Tony Benn, and Learie Constantine, they won. Bristol dropped its ban on <strong>28 August 1963</strong>, the very day King spoke in Washington.</p>
+              <p class="prose-p" style="font-size: 14.9pt; line-height: 1.78; margin-bottom: 15.1px;">In Bristol, the bus firm and local white union workers quietly barred Black and Asian crews. In April 1963, Black British youth worker <strong>Paul Stephenson</strong> tested this ban. He booked skilled eighteen-year-old Guy Bailey an interview, which bosses cancelled once they learned Bailey was Black.</p>
+<p class="prose-p" style="font-size: 14.9pt; line-height: 1.78; margin-bottom: 0px;">Inspired openly by Rosa Parks, Stephenson, Roy Hackett, and Owen Henry launched the <strong>Bristol Bus Boycott</strong>. Backed by Bristol students, MP Tony Benn, and Learie Constantine, they won. Bristol dropped its ban on <strong>28 August 1963</strong>, the very day King spoke in Washington.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.2pt;"><strong>2.</strong> How did the 1963 Bristol Bus Boycott directly echo Rosa Parks?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.9pt;"><strong>2.</strong> How did the 1963 Bristol Bus Boycott directly echo Rosa Parks?</div>
           </div>
       </div>
     </div>
@@ -2437,46 +2522,46 @@
     <div class="prose-wrap">
       <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 16.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
             <div class="block-hdr">
-              <span class="stage-pill">[7.3] STAGE 3</span>
-              <span class="block-title" style="font-size: 10.47pt;">Britain’s Race Relations Acts</span>
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title" style="font-size: 10.4pt;">Britain’s Race Relations Acts</span>
               <span class="block-date">1965 &amp; 1968</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 9.4px;">Bristol proved peaceful boycotts could beat hidden racism in Britain. In September 1963, Sikh conductor Raghbir Singh became Bristol’s first non-white bus crewman. Travelling for his Nobel Prize in December 1964, Martin Luther King Jr. stopped in London and urged Black and Asian Britons to unite.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Days later, campaigners formed CARD to push for fairer laws. Backed by Bristol’s example and CARD’s work, Prime Minister Harold Wilson passed Britain’s first <strong>Race Relations Act 1965</strong>. It banned open racism in pubs and hotels, before a stronger 1968 Act covered jobs and homes.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">Bristol proved peaceful boycotts could beat hidden racism in Britain. In September 1963, Sikh conductor Raghbir Singh became Bristol’s first non-white bus crewman. Travelling for his Nobel Prize in December 1964, Martin Luther King Jr. stopped in London and urged Black and Asian Britons to unite.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">Days later, campaigners formed CARD to push for fairer laws. Backed by Bristol’s example and CARD’s work, Prime Minister Harold Wilson passed Britain’s first <strong>Race Relations Act 1965</strong>. It banned open racism in pubs and hotels, before a stronger 1968 Act covered jobs and homes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.1pt;"><strong>3.</strong> What pushed Harold Wilson to pass Britain’s 1965 Race Relations Act?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>3.</strong> What pushed Harold Wilson to pass Britain’s 1965 Race Relations Act?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 16.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.9px;">
             <div class="block-hdr">
-              <span class="stage-pill">[7.4] STAGE 4</span>
-              <span class="block-title" style="font-size: 10.47pt;">Malcolm X in Britain &amp; the 1968 Mexico City Olympics</span>
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title" style="font-size: 10.4pt;">Malcolm X in Britain &amp; the 1968 Mexico City Olympics</span>
               <span class="block-date">1965 &amp; 1968</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 9.4px;">Ideas and support crossed the Atlantic in both directions. In February 1965, nine days before his murder, Malcolm X visited Smethwick near Birmingham where racist slogans stained an election. There he backed Indian and Caribbean groups fighting Britain’s colour bar.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">On 16 October 1968 at the Mexico City Olympics, American sprinters Tommie Smith and John Carlos raised black-gloved fists for human rights. White Australian runner Peter Norman wore their rights badge beside them in global support.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">Ideas and support crossed the Atlantic in both directions. In February 1965, nine days before his murder, Malcolm X visited Smethwick near Birmingham where racist slogans stained an election. There he backed Indian and Caribbean groups fighting Britain’s colour bar.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">On 16 October 1968 at the Mexico City Olympics, American sprinters Tommie Smith and John Carlos raised black-gloved fists for human rights. White Australian runner Peter Norman wore their rights badge beside them in global support.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.1pt;"><strong>4.</strong> How did Malcolm X and the 1968 Olympics share human rights protest globally?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>4.</strong> How did Malcolm X and the 1968 Olympics share human rights protest globally?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
-              <span class="stage-pill">[7.5] STAGE 5</span>
-              <span class="block-title" style="font-size: 10.47pt;">Two-Way Exchange: Inspiration or Home-Grown Agency?</span>
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title" style="font-size: 10.4pt;">Two-Way Exchange: Inspiration or Home-Grown Agency?</span>
               <span class="block-date">1963–1968</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 9.4px;">Historians still debate how deeply US Civil Rights shaped protest abroad. Clearly, Rosa Parks inspired Bristol, King’s 1964 visit sparked CARD, and Black Power symbols spread far. Those ideas echoed from Smethwick to Mexico City, Northern Ireland, and Indigenous rights marches in Australia.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.72; margin-bottom: 0px;">Yet British and global groups never simply copied America. Long before 1963, Claudia Jones, Indian Workers’ Associations, and Caribbean dockers drew on proud anti-colonial roots. Together they turned shared ideas into home-grown wins that reshaped British law.</p>
+              <p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 9.2px;">Historians still debate how deeply US Civil Rights shaped protest abroad. Clearly, Rosa Parks inspired Bristol, King’s 1964 visit sparked CARD, and Black Power symbols spread far. Those ideas echoed from Smethwick to Mexico City, Northern Ireland, and Indigenous rights marches in Australia.</p>
+<p class="prose-p" style="font-size: 13.8pt; line-height: 1.7; margin-bottom: 0px;">Yet British and global groups never simply copied America. Long before 1963, Claudia Jones, Indian Workers’ Associations, and Caribbean dockers drew on proud anti-colonial roots. Together they turned shared ideas into home-grown wins that reshaped British law.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0px; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 9.1pt;"><strong>5.</strong> What balance explains US links versus proud anti-colonial British roots?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.8pt;"><strong>5.</strong> What balance explains US links versus proud anti-colonial British roots?</div>
           </div>
       </div>
     </div>
