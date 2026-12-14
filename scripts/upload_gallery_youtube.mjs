@@ -441,6 +441,119 @@ Archival image credit: Philip James de Loutherbourg, The Defeat of the Spanish A
 #GCSEHistory #SpanishArmada #Gravelines #ElizabethanEngland #EdexcelHistory #AQAHistory #HistoryStep`,
     tags: ['GCSE History', 'Spanish Armada', 'Battle of Gravelines', 'Loutherbourg', 'Edexcel 1HI0', 'AQA 8145', 'HistoryStep'],
   },
+  {
+    tourId: 'masterpiece_waaf_operations_room_duxford_1940',
+    privacy: 'scheduled',
+    publishAt: '2026-12-20T18:00:00Z',
+    title: 'Four Women in Wicker Chairs? | How the WAAF Won the Battle of Britain (1940) — GCSE & KS3 History',
+    description: `At first glance, RAF Duxford in autumn 1940 looks almost calm: four Women’s Auxiliary Air Force plotters in wicker chairs beside a vast map table. Look closer at the wooden counters and sweeping plotting rods — and see why Fighter Command defeated the Luftwaffe before a single Spitfire left the runway.
+
+Explore the free interactive tour and full KS3 Interwar & WWII lesson on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
+
+Curriculum links: KS3 History — Interwar & Second World War (The Battle of Britain, 1940)
+Archival image credit: Imperial War Museums (HU 106659) — Royal Air Force Official Photograph, 1940 (Crown Copyright Expired / Public Domain).
+
+#KS3History #GCSEHistory #BattleOfBritain #WAAF #WW2History #RAF #HistoryStep`,
+    tags: ['KS3 History', 'GCSE History', 'Battle of Britain', 'WAAF', 'RAF Duxford', 'Second World War', 'HistoryStep'],
+  },
+  {
+    tourId: 'masterpiece_catalan_atlas_mansa_musa_1375',
+    privacy: 'public',
+    publishAt: null,
+    title: 'Why Did a 1375 Map Give Mansa Musa a French Crown? | The Catalan Atlas — KS3 & World History',
+    description: `Look closely at Sheet 6 of the 1375 Catalan Atlas: Mansa Musa — Muslim emperor of Mali and one of history’s wealthiest rulers — wears a European gold crown, holds a French fleur-de-lis sceptre, and gazes at a hammered gold-leaf orb. Why did Jewish Majorcan mapmaker Abraham Cresques blend real Saharan merchant towns like Taghaza and Timbuktu with European royal guesswork?
+
+Explore the free interactive tour and full KS3 Mali lesson on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
+https://historystep.co.uk/medieval-world-connected-baghdad-silk-roads-crusades-mali-900-1500/
+
+Curriculum links: KS3 History — The Medieval World Connected (Mali, Timbuktu & Trans-Saharan Trade c. 1235–1450)
+Archival image credit: Abraham Cresques and workshop, Sheet 6 of the Catalan Atlas (c. 1375) — Bibliothèque nationale de France (Public Domain).
+
+#KS3History #MansaMusa #MaliEmpire #CatalanAtlas #MedievalHistory #Timbuktu #HistoryStep`,
+    tags: ['KS3 History', 'Mansa Musa', 'Catalan Atlas', 'Mali Empire', 'Timbuktu', 'Medieval Africa', 'Abraham Cresques', 'HistoryStep'],
+  },
+  {
+    tourId: 'masterpiece_david_napoleon_alps_1801',
+    privacy: 'scheduled',
+    publishAt: '2027-01-07T18:00:00Z',
+    title: 'He Actually Rode a Mule?! | David’s Napoleon Crossing the Alps (1801) — KS3 & GCSE History',
+    description: `A roaring white stallion, a dramatic wind-whipped cape, and BONAPARTE carved right above Hannibal and Charlemagne in Alpine granite. Yet Napoleon refused to sit once — and in May 1800 actually crossed the Saint-Bernard Pass wearing a plain grey overcoat aboard a steady mountain mule.
+
+Explore the free interactive tour and full Revolutions lesson on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
+
+Curriculum links: KS3 History — Age of Revolutions (Napoleon & Political Propaganda, 1799–1815)
+Archival image credit: Jacques-Louis David, Napoleon Crossing the Saint-Bernard Pass (oil on canvas, 1801) — Château de Malmaison (Public Domain).
+
+#KS3History #Napoleon #JacquesLouisDavid #FrenchRevolution #Propaganda #ArtHistory #HistoryStep`,
+    tags: ['KS3 History', 'Napoleon Bonaparte', 'Napoleon Crossing the Alps', 'Jacques-Louis David', 'French Revolution', 'Propaganda', 'HistoryStep'],
+  },
+  {
+    tourId: 'masterpiece_wolcott_belzoni_jim_crow_cinema_1939',
+    privacy: 'scheduled',
+    publishAt: '2027-01-10T18:00:00Z',
+    title: 'Look Under the Stairs | What Marion Post Wolcott Caught in 1939 Mississippi — GCSE & KS3 History',
+    description: `Start with the bright brick Dr. Pepper billboard across the top — then drop straight down the diagonal shadow beside an exposed Mississippi concrete staircase. Why did photographer Marion Post Wolcott wait across the street until a lone man climbed toward ‘Colored Admission, Ten Cents’ directly above a hidden ‘WHITE MEN ONLY’ door?
+
+Explore the free interactive tour and full Civil Rights lesson on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
+
+Exam specification links: Edexcel 1HI0/33 (USA Civil Rights, 1954–75) • AQA 8145/1A/B (America, 1920–73) • KS3 US Civil Rights
+Archival image credit: Marion Post Wolcott, Segregated Cinema Entrance, Belzoni, Mississippi, October 1939 — Library of Congress Farm Security Administration (Public Domain).
+
+#GCSEHistory #USCivilRights #JimCrow #MarionPostWolcott #Segregation #EdexcelHistory #HistoryStep`,
+    tags: ['GCSE History', 'US Civil Rights', 'Jim Crow', 'Marion Post Wolcott', 'Belzoni Mississippi', 'Edexcel 1HI0', 'HistoryStep'],
+  },
+  {
+    tourId: 'masterpiece_pentagon_flower_power_1967',
+    privacy: 'scheduled',
+    publishAt: '2027-01-14T18:00:00Z',
+    title: 'Who Actually Took This Anti-War Photo? | March on the Pentagon (1967) — GCSE History',
+    description: `One single red carnation held across a slack grass boundary line toward teenage-looking Military Police wearing white dress gloves. Look closely at the overlooked white sign tucked behind her striped sleeve — and uncover the archival twist of who actually pressed the shutter outside the Pentagon in October 1967.
+
+Explore the free interactive tour and full Vietnam lesson on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
+
+Exam specification links: AQA 8145/1B/E (Conflict and Tension in Asia, 1950–1975) • GCSE Vietnam Anti-War Protest
+Archival image credit: Sgt. Albert R. Simpson, U.S. Army, March on the Pentagon, 21 October 1967 — U.S. National Archives NARA 594360 (Public Domain).
+
+#GCSEHistory #VietnamWar #AntiWarMovement #MarchOnThePentagon #AQAHistory #PrimarySources #HistoryStep`,
+    tags: ['GCSE History', 'Vietnam War', 'March on the Pentagon', 'Flower Power', 'AQA 8145', 'Anti-War Protest', 'HistoryStep'],
+  },
+  {
+    tourId: 'masterpiece_haydon_antislavery_1840',
+    privacy: 'scheduled',
+    publishAt: '2027-01-17T18:00:00Z',
+    title: 'Why Were Women Pushed to the Edge? | Haydon’s 1840 Anti-Slavery Convention — GCSE History',
+    description: `A hundred and thirty international abolitionists packed inside London’s Exeter Hall in June 1840: 80-year-old Thomas Clarkson raises his hand while formerly enslaved Jamaican deacon Henry Beckford anchors the front row. Look carefully along the far-left and right margins to spot the bitter exclusion that sparked the transatlantic women’s rights movement.
+
+Explore the free interactive tour and full Power & the People lesson on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
+
+Exam specification links: AQA 8145/2A/B (Britain: Power and the People, c1170 to the present day) • Anti-Slavery & Women’s Rights
+Archival image credit: Benjamin Robert Haydon, The Anti-Slavery Society Convention, 1840 (oil on canvas, 1841) — National Portrait Gallery, London NPG 599 (Public Domain).
+
+#GCSEHistory #AbolitionOfSlavery #PowerAndThePeople #AQAHistory #ThomasClarkson #WomensRights #HistoryStep`,
+    tags: ['GCSE History', 'AQA Power and the People', 'Anti-Slavery Convention', 'Benjamin Haydon', 'Thomas Clarkson', 'Abolition', 'HistoryStep'],
+  },
+  {
+    tourId: 'masterpiece_kilburn_kennington_chartists_1848',
+    privacy: 'scheduled',
+    publishAt: '2027-01-21T18:00:00Z',
+    title: 'Why Is the Number 2 Backwards? | Britain’s First Crowd Photograph (1848) — GCSE & KS3 History',
+    description: `Spot the backwards painted ‘2’ on the white flag beside a muddy field — proof this is an untouched 1848 daguerreotype plate from one of Britain’s earliest crowd photographs. While barricades toppled kings across Paris, Berlin, and Vienna, why did Prince Albert and Queen Victoria buy this calm South London photograph straight for their collection?
+
+Explore the free interactive tour and full Chartism lesson on HistoryStep:
+https://historystep.co.uk/?view=masterpiece
+
+Exam specification links: AQA 8145/2A/B (Britain: Power and the People — Chartism) • KS3 Age of Revolutions
+Archival image credit: William Edward Kilburn, Daguerreotype of the Chartist Meeting on Kennington Common, 10 April 1848 — Royal Collection Trust (Public Domain).
+
+#GCSEHistory #Chartism #KenningtonCommon #1848Revolutions #EarlyPhotography #PowerAndThePeople #HistoryStep`,
+    tags: ['GCSE History', 'Chartism', 'Kennington Common', '1848', 'Power and the People', 'Daguerreotype', 'HistoryStep'],
+  },
 ];
 
 function loadClientConfig() {
@@ -688,24 +801,76 @@ async function deleteVideo(accessToken, videoId) {
 async function main() {
   const dryRun = process.argv.includes('--dry-run');
   const replaceV7 = process.argv.includes('--replace-v7');
+  const noLessonSync = process.argv.includes('--no-lesson-sync');
+  const onlyArg = process.argv.find((a) => a.startsWith('--only='));
+  const onlySet = onlyArg
+    ? new Set(
+        onlyArg
+          .slice('--only='.length)
+          .split(',')
+          .map((s) => s.trim())
+          .filter(Boolean)
+      )
+    : null;
+
   const existingReceipt = fs.existsSync(RECEIPT_PATH)
     ? JSON.parse(fs.readFileSync(RECEIPT_PATH, 'utf8'))
     : [];
   const receiptByTour = new Map(existingReceipt.map((r) => [r.tourId, r]));
-  const pendingReleases = replaceV7
-    ? GALLERY_RELEASES.filter((r) => receiptByTour.get(r.tourId)?.audioVersion !== 'v7')
-    : GALLERY_RELEASES.filter((r) => !receiptByTour.has(r.tourId));
 
-  if (!pendingReleases.length) {
+  const trackerMdPath = path.join(EXPORT_DIR, 'CHANNEL_MASTER_TRACKER.md');
+  const existingChannelTitles = new Set();
+  if (fs.existsSync(trackerMdPath)) {
+    try {
+      const md = fs.readFileSync(trackerMdPath, 'utf8');
+      for (const line of md.split(/\r?\n/)) {
+        if (!line.startsWith('|') || line.includes(':---')) continue;
+        if (line.includes('youtu.be/')) {
+          const safe = line.replace(/\\\|/g, '<<<PIPE>>>');
+          const cells = safe.split('|').map((c) => c.trim()).filter(Boolean);
+          const rawTitle = (cells[cells.length - 1] || '').replace(/<<<PIPE>>>/g, '|').trim();
+          if (rawTitle) existingChannelTitles.add(rawTitle.slice(0, 100).trim().toLowerCase());
+        }
+      }
+    } catch {
+      // ignore parse errors on optional tracker markdown
+    }
+  }
+
+  const candidateReleases = onlySet
+    ? GALLERY_RELEASES.filter((r) => onlySet.has(r.tourId))
+    : GALLERY_RELEASES;
+
+  if (onlySet && !candidateReleases.length) {
+    throw new Error(`No matching GALLERY_RELEASES for --only=${[...onlySet].join(',')}`);
+  }
+
+  const pendingMetadata = candidateReleases.filter((r) => receiptByTour.get(r.tourId)?.metadataPending === true);
+
+  const rawPending = replaceV7
+    ? candidateReleases.filter((r) => receiptByTour.get(r.tourId)?.audioVersion !== 'v7')
+    : candidateReleases.filter((r) => !receiptByTour.has(r.tourId));
+
+  const pendingReleases = [];
+  for (const rel of rawPending) {
+    const normTitle = rel.title.slice(0, 100).trim().toLowerCase();
+    if (!replaceV7 && existingChannelTitles.has(normTitle)) {
+      console.warn(`⚠️ Skipping ${rel.tourId}: title already exists live/scheduled on YouTube ("${rel.title}")`);
+      continue;
+    }
+    pendingReleases.push(rel);
+  }
+
+  if (!pendingReleases.length && !pendingMetadata.length) {
     console.log(
       replaceV7
-        ? '✅ All 20 Gallery YouTube videos are already upgraded to v7 in GALLERY_UPLOAD_RECEIPT.json.'
-        : '✅ All configured Gallery releases are already recorded in GALLERY_UPLOAD_RECEIPT.json.'
+        ? '✅ All target Gallery YouTube videos are already upgraded to v7 in GALLERY_UPLOAD_RECEIPT.json.'
+        : '✅ All target Gallery releases are already recorded or present on YouTube.'
     );
     return;
   }
 
-  for (const rel of pendingReleases) {
+  for (const rel of [...pendingMetadata, ...pendingReleases]) {
     const mp4 = path.join(EXPORT_DIR, `${rel.tourId}_1080p.mp4`);
     const thumb = path.join(EXPORT_DIR, `${rel.tourId}_thumb.jpg`);
     const srt = path.join(EXPORT_DIR, `${rel.tourId}.srt`);
@@ -715,6 +880,13 @@ async function main() {
   }
 
   if (dryRun) {
+    if (pendingMetadata.length) {
+      console.log(`🧩 DRY RUN (FINISH METADATA) — ${pendingMetadata.length} already-uploaded video(s):`);
+      for (const rel of pendingMetadata) {
+        const rec = receiptByTour.get(rel.tourId);
+        console.log(`  - ${rel.tourId} -> ${rec.videoId} (thumbnail + playlist + captions; zero re-upload)`);
+      }
+    }
     console.log(
       `🧪 DRY RUN (${replaceV7 ? 'REPLACE-V7' : 'UPLOAD'}) — ${pendingReleases.length} pending release(s) verified:`
     );
@@ -733,10 +905,45 @@ async function main() {
   const playlistId = await ensurePlaylist(accessToken, GALLERY_PLAYLIST_TITLE, playlistCache);
 
   const receipt = [...existingReceipt];
+  const saveReceiptEntry = (entry) => {
+    const idx = receipt.findIndex((r) => r.tourId === entry.tourId);
+    if (idx >= 0) receipt[idx] = entry;
+    else receipt.push(entry);
+    receiptByTour.set(entry.tourId, entry);
+    fs.writeFileSync(RECEIPT_PATH, JSON.stringify(receipt, null, 2), 'utf8');
+  };
+
   let uploadedThisRun = 0;
   let hitQuotaLimit = false;
 
+  for (const rel of pendingMetadata) {
+    const rec = receiptByTour.get(rel.tourId);
+    const thumb = path.join(EXPORT_DIR, `${rel.tourId}_thumb.jpg`);
+    const srt = path.join(EXPORT_DIR, `${rel.tourId}.srt`);
+    console.log(`\n🧩 Finishing pending metadata for ${rel.tourId} (${rec.videoId})...`);
+    try {
+      await setThumbnail(accessToken, rec.videoId, thumb);
+      if (playlistId) {
+        await addVideoToPlaylist(accessToken, playlistId, rec.videoId);
+        console.log(`   ➕ Added to playlist: ${GALLERY_PLAYLIST_TITLE}`);
+      }
+      await tryUploadCaptions(accessToken, rec.videoId, srt);
+      const updated = { ...rec, playlistId, metadataPending: false };
+      saveReceiptEntry(updated);
+      uploadedThisRun += 1;
+    } catch (err) {
+      const msg = String(err.message || err);
+      if (/quotaExceeded|uploadLimitExceeded|403|429/i.test(msg)) {
+        console.warn(`\n⏸️  YouTube API daily quota limit reached while finishing metadata for ${rec.videoId}. Stopping safely.`);
+        hitQuotaLimit = true;
+        break;
+      }
+      throw err;
+    }
+  }
+
   for (const rel of pendingReleases) {
+    if (hitQuotaLimit) break;
     const mp4 = path.join(EXPORT_DIR, `${rel.tourId}_1080p.mp4`);
     const thumb = path.join(EXPORT_DIR, `${rel.tourId}_thumb.jpg`);
     const srt = path.join(EXPORT_DIR, `${rel.tourId}.srt`);
@@ -760,19 +967,7 @@ async function main() {
     }
 
     console.log(`   ✅ New v7 video: https://youtu.be/${uploaded.id}`);
-    await setThumbnail(accessToken, uploaded.id, thumb);
-    if (playlistId) {
-      await addVideoToPlaylist(accessToken, playlistId, uploaded.id);
-      console.log(`   ➕ Added to playlist: ${GALLERY_PLAYLIST_TITLE}`);
-    }
-    await tryUploadCaptions(accessToken, uploaded.id, srt);
-
-    // Only delete the old v4 video AFTER the new v7 upload succeeded!
-    if (replaceV7 && prevEntry?.videoId && prevEntry.videoId !== uploaded.id) {
-      await deleteVideo(accessToken, prevEntry.videoId);
-    }
-
-    const nextEntry = {
+    const baseEntry = {
       tourId: rel.tourId,
       videoId: uploaded.id,
       url: `https://youtu.be/${uploaded.id}`,
@@ -783,23 +978,46 @@ async function main() {
       publishAt: rel.publishAt || 'LIVE NOW',
       title: rel.title,
       audioVersion: 'v7',
+      metadataPending: true,
       ...(prevEntry?.videoId ? { replacedOldVideoId: prevEntry.videoId } : {}),
     };
+    saveReceiptEntry(baseEntry);
 
-    const existingIdx = receipt.findIndex((r) => r.tourId === rel.tourId);
-    if (existingIdx >= 0) receipt[existingIdx] = nextEntry;
-    else receipt.push(nextEntry);
-    receiptByTour.set(rel.tourId, nextEntry);
-    fs.writeFileSync(RECEIPT_PATH, JSON.stringify(receipt, null, 2), 'utf8');
+    try {
+      await setThumbnail(accessToken, uploaded.id, thumb);
+      if (playlistId) {
+        await addVideoToPlaylist(accessToken, playlistId, uploaded.id);
+        console.log(`   ➕ Added to playlist: ${GALLERY_PLAYLIST_TITLE}`);
+      }
+      await tryUploadCaptions(accessToken, uploaded.id, srt);
+      saveReceiptEntry({ ...baseEntry, metadataPending: false });
+    } catch (err) {
+      const msg = String(err.message || err);
+      if (/quotaExceeded|uploadLimitExceeded|403|429/i.test(msg)) {
+        console.warn(`\n⏸️  YouTube API quota hit during thumbnail/playlist for ${uploaded.id}; receipt saved with metadataPending: true for resume after 08:00 UK.`);
+        hitQuotaLimit = true;
+        uploadedThisRun += 1;
+        break;
+      }
+      throw err;
+    }
+
+    // Only delete the old v4 video AFTER the new v7 upload + metadata succeeded!
+    if (replaceV7 && prevEntry?.videoId && prevEntry.videoId !== uploaded.id) {
+      await deleteVideo(accessToken, prevEntry.videoId);
+    }
+
     uploadedThisRun += 1;
   }
 
   const v7Done = receipt.filter((r) => r.audioVersion === 'v7').length;
   console.log(`\n📊 YouTube v7 status: ${v7Done}/${GALLERY_RELEASES.length} complete (${uploadedThisRun} swapped this run).`);
 
-  if (uploadedThisRun > 0) {
+  if (uploadedThisRun > 0 && !noLessonSync) {
     console.log('\n🔄 Auto-syncing updated Gallery videos into matching app lessons...');
     execSync('node scripts/sync_gallery_videos_to_lessons.cjs', { stdio: 'inherit', cwd: ROOT });
+  } else if (uploadedThisRun > 0 && noLessonSync) {
+    console.log('\n⏭️  Skipping sync_gallery_videos_to_lessons.cjs (--no-lesson-sync).');
   }
 
   if (hitQuotaLimit) {

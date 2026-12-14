@@ -24,8 +24,80 @@ const OUT_DIR = path.join(ROOT, 'exports', 'youtube');
 const WIDTH = 1920;
 const HEIGHT = 1080;
 const FPS = 30;
-const INTRO_SEC = 2.5;
-const OUTRO_SEC = 3.5;
+const INTRO_SEC = 0;
+const OUTRO_SEC = 8.5;
+
+const BRAND_INTRO_WAV = path.join(OUT_DIR, '_brand_assets', 'historystep_sonic_intro.wav');
+const BRAND_OUTRO_WAV = path.join(OUT_DIR, '_brand_assets', 'historystep_sonic_outro.wav');
+const SCORES_DIR = path.join(ROOT, 'public', 'audio', 'source_tours');
+
+const TOUR_SCORE_MAP = {
+  masterpiece_catalan_atlas_mansa_musa_1375: 'richard_and_john_unit_cover_score.mp3',
+  masterpiece_bayeux_tapestry: 'anglo_saxon_norman_unit_cover_score.mp3',
+  masterpiece_magna_carta_1215: 'richard_and_john_unit_cover_score.mp3',
+  masterpiece_armada_portrait: 'eee_unit_cover_score.mp3',
+  masterpiece_peake_elizabeth_procession: 'eee_unit_cover_score.mp3',
+  masterpiece_loutherbourg_gravelines_1588: 'eee_unit_cover_score.mp3',
+  masterpiece_charles_i_execution: 'sbe_unit_cover_score.mp3',
+  masterpiece_kitchener_wants_you: 'gw1_unit_cover_score.mp3',
+  masterpiece_werner_versailles_1871: 'gw1_unit_cover_score.mp3',
+  masterpiece_versailles_1919: 'gw2_unit_cover_score.mp3',
+  masterpiece_sargent_gassed: 'med_unit_cover_score.mp3',
+  masterpiece_wright_air_pump: 'med_unit_cover_score.mp3',
+  masterpiece_waaf_operations_room_duxford_1940: 'gw2_unit_cover_score.mp3',
+  masterpiece_wolcott_belzoni_jim_crow_cinema_1939: 'aqa_america_opportunity_unit_cover_score.mp3',
+  masterpiece_david_napoleon_alps_1801: 'gw1_unit_cover_score.mp3',
+  masterpiece_kilburn_kennington_chartists_1848: 'iae_unit_cover_score.mp3',
+  masterpiece_haydon_antislavery_1840: 'fbe_unit_cover_score.mp3',
+  masterpiece_pentagon_flower_power_1967: 'aqaca_unit_cover_score.mp3',
+};
+
+function resolveScorePath(tourId) {
+  if (process.argv.includes('--no-score')) return null;
+  const idx = process.argv.indexOf('--score');
+  if (idx !== -1 && process.argv[idx + 1]) {
+    const raw = process.argv[idx + 1];
+    const abs = path.isAbsolute(raw) ? raw : path.resolve(ROOT, raw);
+    if (!fs.existsSync(abs)) throw new Error(`Missing --score file: ${abs}`);
+    return abs;
+  }
+  const mapped = TOUR_SCORE_MAP[tourId];
+  if (mapped) {
+    const p = path.join(SCORES_DIR, mapped);
+    if (fs.existsSync(p)) return p;
+  }
+  return null;
+}
+
+function preMixMasterAudio({ audioDiskPath, durationSec, totalDur, scorePath, outWavPath }) {
+  if (!fs.existsSync(BRAND_INTRO_WAV)) throw new Error(`Missing brand asset: ${BRAND_INTRO_WAV}`);
+  if (!fs.existsSync(BRAND_OUTRO_WAV)) throw new Error(`Missing brand asset: ${BRAND_OUTRO_WAV}`);
+
+  const outroDelayMs = Math.round(Math.max(0, Number(durationSec) - 0.15) * 1000);
+  const musFadeOut = Math.max(0.5, totalDur - 1.2).toFixed(3);
+  const args = ['-y', '-loglevel', 'error', '-i', audioDiskPath, '-i', BRAND_INTRO_WAV, '-i', BRAND_OUTRO_WAV];
+
+  let filter;
+  if (scorePath) {
+    args.push('-stream_loop', '-1', '-i', scorePath);
+    filter =
+      `[0:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,highpass=f=75,apad=whole_dur=${totalDur.toFixed(3)},atrim=0:${totalDur.toFixed(3)},asplit=2[vox][sc];` +
+      `[1:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,lowpass=f=2400,equalizer=f=1800:t=q:w=1.0:g=-3,volume=0.22[s_intro];` +
+      `[2:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,lowpass=f=2800,volume=0.42,adelay=${outroDelayMs}|${outroDelayMs}[s_outro];` +
+      `[3:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,equalizer=f=1800:t=q:w=1.2:g=-4,atrim=0:${totalDur.toFixed(3)},volume='if(lt(t,2.0),0.04,0.11)':eval=frame,afade=t=in:st=1.4:d=0.8,afade=t=out:st=${musFadeOut}:d=1.1[bed_env];` +
+      `[bed_env][sc]sidechaincompress=threshold=0.015:ratio=5:attack=15:release=300[bed_duck];` +
+      `[vox][s_intro][s_outro][bed_duck]amix=inputs=4:duration=first:normalize=0,loudnorm=I=-14.5:TP=-1.2:LRA=11[out]`;
+  } else {
+    filter =
+      `[0:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,highpass=f=75,apad=whole_dur=${totalDur.toFixed(3)},atrim=0:${totalDur.toFixed(3)}[vox];` +
+      `[1:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,lowpass=f=2400,equalizer=f=1800:t=q:w=1.0:g=-3,volume=0.22[s_intro];` +
+      `[2:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,lowpass=f=2800,volume=0.42,adelay=${outroDelayMs}|${outroDelayMs}[s_outro];` +
+      `[vox][s_intro][s_outro]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14.5:TP=-1.2:LRA=11[out]`;
+  }
+
+  args.push('-filter_complex', filter, '-map', '[out]', '-t', totalDur.toFixed(3), '-ar', '48000', '-ac', '2', '-c:a', 'pcm_s16le', outWavPath);
+  execFileSync('ffmpeg', args, { stdio: 'inherit' });
+}
 
 const THUMB_CONFIG = {
   masterpiece_holbein_ambassadors: { xPct: 50, yPct: 76, zoom: 1.55, line1: 'THE HIDDEN', line2: 'SKULL' },
@@ -54,6 +126,13 @@ const THUMB_CONFIG = {
   masterpiece_brueghel_village_lawyer: { xPct: 62, yPct: 52, zoom: 1.35, line1: 'BRIBES IN', line2: 'THE OFFICE' },
   masterpiece_peake_elizabeth_procession: { xPct: 58, yPct: 36, zoom: 1.45, line1: 'THE MASK', line2: 'OF YOUTH' },
   masterpiece_loutherbourg_gravelines_1588: { xPct: 32, yPct: 50, zoom: 1.35, line1: '1588 PAINTED', line2: 'IN 1796?!' },
+  masterpiece_catalan_atlas_mansa_musa_1375: { xPct: 40, yPct: 35, zoom: 1.42, line1: 'WHY A FRENCH', line2: 'CROWN?' },
+  masterpiece_waaf_operations_room_duxford_1940: { xPct: 58, yPct: 48, zoom: 1.32, line1: 'FOUR WOMEN IN', line2: 'WICKER CHAIRS' },
+  masterpiece_wolcott_belzoni_jim_crow_cinema_1939: { xPct: 58, yPct: 54, zoom: 1.35, line1: 'LOOK UNDER', line2: 'THE STAIRS' },
+  masterpiece_david_napoleon_alps_1801: { xPct: 52, yPct: 34, zoom: 1.38, line1: 'STALLION OR', line2: 'A MULE?' },
+  masterpiece_kilburn_kennington_chartists_1848: { xPct: 38, yPct: 46, zoom: 1.45, line1: 'WHY IS THE 2', line2: 'BACKWARDS?' },
+  masterpiece_haydon_antislavery_1840: { xPct: 48, yPct: 48, zoom: 1.35, line1: 'WHO WAS KEPT', line2: 'AT THE EDGE?' },
+  masterpiece_pentagon_flower_power_1967: { xPct: 56, yPct: 48, zoom: 1.3, line1: 'WHO HELD', line2: 'THE CAMERA?' },
 };
 
 function findChromePath() {
@@ -256,14 +335,32 @@ async function main() {
   fs.writeFileSync(outSrtPath, buildSrtContent(tour), 'utf8');
   console.log(`📝 Wrote subtitles: ${outSrtPath}`);
   if (process.argv.includes('--srt-only')) return;
+  if (process.argv.includes('--thumb-only')) {
+    await renderThumbnail({ tourId, tour, imgDataUrl, outThumbPath });
+    return;
+  }
 
   await renderThumbnail({ tourId, tour, imgDataUrl, outThumbPath });
   if (process.argv.includes('--thumb-only')) return;
 
   const totalVideoSec = INTRO_SEC + Number(tour.durationSec) + OUTRO_SEC;
   const totalFrames = Math.ceil(totalVideoSec * FPS);
+  const scorePath = resolveScorePath(tourId);
+  const tmpAudioWav = path.join(OUT_DIR, `_tmp_audio_${tourId}.wav`);
+
   console.log(
-    `🎬 Rendering ${tourId} (${totalVideoSec.toFixed(1)}s, ${totalFrames} frames @ ${FPS}fps, 1920x1080)...`
+    `🎛️  Pre-mixing 48 kHz HistoryStep master audio (${scorePath ? path.basename(scorePath) : 'sonic logos only'}, -14.5 LUFS)...`
+  );
+  preMixMasterAudio({
+    audioDiskPath,
+    durationSec: tour.durationSec,
+    totalDur: totalVideoSec,
+    scorePath,
+    outWavPath: tmpAudioWav,
+  });
+
+  console.log(
+    `🎬 Rendering ${tourId} (${totalVideoSec.toFixed(1)}s, ${totalFrames} frames @ ${FPS}fps, 1920x1080, House Standard Sample D)...`
   );
 
   const browser = await puppeteer.launch({
@@ -271,10 +368,11 @@ async function main() {
     executablePath: findChromePath(),
   });
 
-  const page = await browser.newPage();
-  await page.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 1 });
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 1 });
 
-  await page.setContent(`<!doctype html>
+    await page.setContent(`<!doctype html>
 <html>
 <body style="margin:0;background:#04060b;overflow:hidden;">
 <canvas id="c" width="${WIDTH}" height="${HEIGHT}"></canvas>
@@ -290,7 +388,7 @@ window.__INIT_EXPORT__ = async (tour, imgDataUrl, introSec, outroSec) => {
   const STAGE_H = 834;
   const MATTE_TOP = 898;
   const natW = img.naturalWidth, natH = img.naturalHeight;
-  const fitRatio = Math.min((W * 0.92) / natW, (STAGE_H * 0.94) / natH);
+  const fitRatio = Math.min(W / natW, STAGE_H / natH);
   const baseW = natW * fitRatio;
   const baseH = natH * fitRatio;
 
@@ -329,8 +427,8 @@ window.__INIT_EXPORT__ = async (tour, imgDataUrl, introSec, outroSec) => {
     const oy = Math.max(0, Math.min(100, Number(beat.originY ?? 50))) / 100;
     const idealDx = (0.5 - ox) * baseW * scale;
     const idealDy = (0.5 - oy) * baseH * scale;
-    const maxDx = Math.max(0, (baseW * scale - W * 0.90) / 2);
-    const maxDy = Math.max(0, (baseH * scale - STAGE_H * 0.92) / 2);
+    const maxDx = Math.max(0, (baseW * scale - W) / 2);
+    const maxDy = Math.max(0, (baseH * scale - STAGE_H) / 2);
     return {
       scale,
       dx: Math.max(-maxDx, Math.min(maxDx, idealDx)),
@@ -340,8 +438,13 @@ window.__INIT_EXPORT__ = async (tour, imgDataUrl, introSec, outroSec) => {
 
   const beatCams = tour.beats.map(targetCam);
 
+  function easeOutCubic(x) {
+    const c = Math.max(0, Math.min(1, x));
+    return 1 - Math.pow(1 - c, 3);
+  }
   function easeInOutCubic(x) {
-    return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+    const c = Math.max(0, Math.min(1, x));
+    return c < 0.5 ? 4 * c * c * c : 1 - Math.pow(-2 * c + 2, 3) / 2;
   }
 
   function wrapLines(text, maxWidth, font) {
@@ -360,73 +463,78 @@ window.__INIT_EXPORT__ = async (tour, imgDataUrl, introSec, outroSec) => {
     return lines;
   }
 
-  function drawFrame(globalTime) {
+  function drawC1Emblem(cx, cy, sizePx, stepRevealCount = 4, alpha = 1) {
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    const sc = sizePx / 192;
+    ctx.translate(cx - sizePx / 2, cy - sizePx / 2);
+    ctx.scale(sc, sc);
+
+    ctx.fillStyle = '#ffffff';
+    ctx.beginPath();
+    ctx.moveTo(28, 134); ctx.lineTo(28, 60);
+    ctx.bezierCurveTo(52, 60, 76, 66, 92, 78);
+    ctx.lineTo(92, 150);
+    ctx.bezierCurveTo(76, 138, 52, 134, 28, 134);
+    ctx.closePath(); ctx.fill();
+
+    ctx.fillStyle = '#e2e8f0';
+    ctx.beginPath();
+    ctx.moveTo(164, 134); ctx.lineTo(164, 60);
+    ctx.bezierCurveTo(140, 60, 116, 66, 100, 78);
+    ctx.lineTo(100, 150);
+    ctx.bezierCurveTo(116, 138, 140, 134, 164, 134);
+    ctx.closePath(); ctx.fill();
+
+    ctx.fillStyle = 'rgba(148,163,184,0.58)';
+    ctx.fillRect(42, 80, 34, 6);
+    ctx.fillRect(42, 96, 28, 6);
+    ctx.fillRect(42, 112, 20, 6);
+
+    ctx.fillStyle = 'rgba(15,23,42,0.22)';
+    ctx.fillRect(92, 78, 8, 72);
+
+    const grad = ctx.createLinearGradient(62, 144, 156, 68);
+    grad.addColorStop(0, '#d97706');
+    grad.addColorStop(0.55, '#fbbf24');
+    grad.addColorStop(1, '#fef08a');
+    ctx.fillStyle = grad;
+
+    const stepRects = [
+      [62, 128, 40, 16],
+      [86, 108, 40, 20],
+      [110, 88, 40, 20],
+      [134, 68, 22, 20],
+    ];
+    for (let i = 0; i < Math.min(4, stepRevealCount); i++) {
+      const [x, y, w, h] = stepRects[i];
+      ctx.fillRect(x, y, w, h);
+    }
+    if (stepRevealCount >= 2) ctx.fillRect(86, 124, 16, 20);
+    if (stepRevealCount >= 3) ctx.fillRect(110, 104, 16, 20);
+    if (stepRevealCount >= 4) ctx.fillRect(134, 84, 16, 20);
+    ctx.restore();
+  }
+
+  function drawWordmark(x, y, px, align = 'left', alpha = 1) {
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.textAlign = 'left';
+    ctx.font = \`700 \${px}px Georgia, "Times New Roman", serif\`;
+    const w1 = ctx.measureText('History').width;
+    const w2 = ctx.measureText('Step').width;
+    const startX = align === 'center' ? x - (w1 + w2) / 2 : x;
+    ctx.fillStyle = '#ffffff';
+    ctx.fillText('History', startX, y);
+    ctx.fillStyle = '#fbbf24';
+    ctx.fillText('Step', startX + w1, y);
+    ctx.restore();
+  }
+
+  function drawStoryFrame(storyT) {
     ctx.fillStyle = '#04060b';
     ctx.fillRect(0, 0, W, H);
 
-    // Phase 1: Intro Title Card
-    if (globalTime < introSec) {
-      const p = globalTime / introSec;
-      ctx.save();
-      ctx.globalAlpha = 0.16;
-      const s = 1.04 + p * 0.03;
-      ctx.drawImage(img, (W - baseW * s) / 2, STAGE_TOP + (STAGE_H - baseH * s) / 2, baseW * s, baseH * s);
-      ctx.restore();
-
-      const fade = Math.min(1, globalTime / 0.5) * (globalTime > introSec - 0.35 ? (introSec - globalTime) / 0.35 : 1);
-      ctx.save();
-      ctx.globalAlpha = Math.max(0, fade);
-      ctx.textAlign = 'center';
-      ctx.fillStyle = '#fbbf24';
-      ctx.font = '700 22px Inter, "Segoe UI", sans-serif';
-      ctx.fillText('HISTORYSTEP  •  THE GALLERY', W / 2, H / 2 - 74);
-
-      ctx.fillStyle = '#f8fafc';
-      let titlePx = 68;
-      ctx.font = '600 ' + titlePx + 'px Georgia, "Times New Roman", serif';
-      while (titlePx > 42 && ctx.measureText(tour.title).width > W * 0.86) {
-        titlePx -= 4;
-        ctx.font = '600 ' + titlePx + 'px Georgia, "Times New Roman", serif';
-      }
-      ctx.fillText(tour.title, W / 2, H / 2 + 6);
-
-      ctx.fillStyle = '#94a3b8';
-      ctx.font = '500 30px Inter, "Segoe UI", sans-serif';
-      ctx.fillText(tour.eyebrow, W / 2, H / 2 + 64);
-      ctx.restore();
-      return canvas.toDataURL('image/jpeg', 0.9).split(',')[1];
-    }
-
-    const storyT = globalTime - introSec;
-
-    // Phase 3: Outro Card
-    if (storyT > tour.durationSec) {
-      const outT = storyT - tour.durationSec;
-      const fade = Math.min(1, outT / 0.55);
-      ctx.save();
-      ctx.globalAlpha = 0.18;
-      ctx.drawImage(img, (W - baseW) / 2, STAGE_TOP + (STAGE_H - baseH) / 2, baseW, baseH);
-      ctx.restore();
-
-      ctx.save();
-      ctx.globalAlpha = fade;
-      ctx.textAlign = 'center';
-      ctx.fillStyle = '#fbbf24';
-      ctx.font = '700 24px Inter, "Segoe UI", sans-serif';
-      ctx.fillText('LOOK CLOSER. EVERY CANVAS HIDES AN ARGUMENT.', W / 2, H / 2 - 58);
-
-      ctx.fillStyle = '#f8fafc';
-      ctx.font = '600 50px Georgia, "Times New Roman", serif';
-      ctx.fillText('Watch & explore free interactive tours', W / 2, H / 2 + 12);
-
-      ctx.fillStyle = '#38bdf8';
-      ctx.font = '700 32px Inter, "Segoe UI", sans-serif';
-      ctx.fillText('historystep.co.uk', W / 2, H / 2 + 72);
-      ctx.restore();
-      return canvas.toDataURL('image/jpeg', 0.9).split(',')[1];
-    }
-
-    // Phase 2: Main Story (Clipped Stage + Smooth Pan/Zoom + Letterbox Rolling Captions)
     let beatIdx = 0;
     for (let i = tour.beats.length - 1; i >= 0; i--) {
       if (storyT >= tour.beats[i].startSec) { beatIdx = i; break; }
@@ -437,9 +545,24 @@ window.__INIT_EXPORT__ = async (tour, imgDataUrl, introSec, outroSec) => {
     const glideDur = beat.isPullBack ? 2.4 : 1.3;
     const elapsedInBeat = Math.max(0, storyT - beat.startSec);
     const k = beatIdx === 0 ? 1 : easeInOutCubic(Math.min(1, elapsedInBeat / glideDur));
-    const camScale = prevCam.scale + (target.scale - prevCam.scale) * k;
-    const camDx = prevCam.dx + (target.dx - prevCam.dx) * k;
-    const camDy = prevCam.dy + (target.dy - prevCam.dy) * k;
+
+    let camScale, camDx, camDy;
+    const b1Start = tour.beats[1] ? Number(tour.beats[1].startSec) : 10;
+    const placardHoldEnd = Math.min(4.6, b1Start * 0.65);
+    const placardReturnEnd = Math.min(6.6, b1Start);
+    if (beatIdx === 0 && beatCams[0].scale > 1.04 && storyT < placardReturnEnd) {
+      const maxDx0 = Math.max(0, (baseW * beatCams[0].scale - W) / 2);
+      const placardDx = Math.min(maxDx0, beatCams[0].dx + W * 0.22);
+      const easeSpan = Math.max(0.5, placardReturnEnd - placardHoldEnd);
+      const tReturn = storyT <= placardHoldEnd ? 0 : easeInOutCubic(Math.min(1, (storyT - placardHoldEnd) / easeSpan));
+      camScale = beatCams[0].scale;
+      camDx = placardDx + (beatCams[0].dx - placardDx) * tReturn;
+      camDy = beatCams[0].dy;
+    } else {
+      camScale = prevCam.scale + (target.scale - prevCam.scale) * k;
+      camDx = prevCam.dx + (target.dx - prevCam.dx) * k;
+      camDy = prevCam.dy + (target.dy - prevCam.dy) * k;
+    }
 
     // Clipped Stage Region
     ctx.save();
@@ -451,19 +574,126 @@ window.__INIT_EXPORT__ = async (tour, imgDataUrl, introSec, outroSec) => {
     const drawX = (W - drawW) / 2 + camDx;
     const drawY = STAGE_TOP + (STAGE_H - drawH) / 2 + camDy;
     ctx.drawImage(img, drawX, drawY, drawW, drawH);
+
+    // Left-to-right soft scrim only while Museum Placard is visible (0.0..5.25s)
+    if (storyT <= 5.25) {
+      const scrimIn = Math.min(1, storyT / 0.35);
+      const scrimOut = storyT > 4.65 ? Math.max(0, (5.25 - storyT) / 0.6) : 1;
+      const sa = scrimIn * scrimOut;
+      const g = ctx.createLinearGradient(0, 0, W * 0.60, 0);
+      g.addColorStop(0, \`rgba(4, 6, 11, \${0.84 * sa})\`);
+      g.addColorStop(0.65, \`rgba(4, 6, 11, \${0.52 * sa})\`);
+      g.addColorStop(1, 'rgba(4, 6, 11, 0)');
+      ctx.fillStyle = g;
+      ctx.fillRect(0, STAGE_TOP, W * 0.62, STAGE_H);
+    }
     ctx.restore();
 
-    // Subtle Top Header Bar
-    ctx.fillStyle = 'rgba(4, 6, 11, 0.92)';
+    // Top Header Bar
+    ctx.fillStyle = 'rgba(4, 6, 11, 0.94)';
     ctx.fillRect(0, 0, W, STAGE_TOP);
     ctx.textAlign = 'left';
     ctx.fillStyle = '#f8fafc';
     ctx.font = '600 24px Georgia, "Times New Roman", serif';
     ctx.fillText(tour.title, 48, 40);
     const titleW = ctx.measureText(tour.title).width;
-    ctx.fillStyle = '#94a3b8';
-    ctx.font = '500 20px Inter, "Segoe UI", sans-serif';
-    ctx.fillText('•  ' + tour.eyebrow, 48 + titleW + 18, 40);
+    const eyAvail = (W - 240) - (48 + titleW + 18);
+    if (eyAvail > 120 && tour.eyebrow) {
+      let eyPx = 20;
+      let eyStr = '•  ' + tour.eyebrow;
+      ctx.font = \`500 \${eyPx}px Inter, "Segoe UI", sans-serif\`;
+      while (eyPx > 15 && ctx.measureText(eyStr).width > eyAvail) {
+        eyPx -= 1;
+        ctx.font = \`500 \${eyPx}px Inter, "Segoe UI", sans-serif\`;
+      }
+      if (ctx.measureText(eyStr).width > eyAvail) {
+        while (eyStr.length > 6 && ctx.measureText(eyStr + '…').width > eyAvail) eyStr = eyStr.slice(0, -1);
+        eyStr = eyStr.trimEnd() + '…';
+      }
+      ctx.fillStyle = '#94a3b8';
+      ctx.fillText(eyStr, 48 + titleW + 18, 40);
+    }
+
+    // Subtle Persistent Top-Right Brand Mark once Museum Placard fades (4.8s+)
+    const topRightBrandAlpha = storyT > 4.8 ? Math.min(0.85, (storyT - 4.8) / 0.6 * 0.85) : 0;
+    if (topRightBrandAlpha > 0.02) {
+      drawC1Emblem(W - 196, 32, 42, 4, topRightBrandAlpha);
+      drawWordmark(W - 168, 40, 24, 'left', topRightBrandAlpha);
+    }
+
+    // PROUD IN-SCENE MUSEUM PLACARD (0.12s -> 5.15s)
+    if (storyT >= 0.12 && storyT <= 5.15) {
+      const pIn = easeOutCubic((storyT - 0.12) / 0.42);
+      const pOut = storyT > 4.6 ? Math.max(0, (5.15 - storyT) / 0.55) : 1;
+      const alpha = pIn * pOut;
+      const px = 56 - (1 - pIn) * 44;
+      const py = 128;
+      const pw = 768;
+      const ph = 316;
+
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = 'rgba(9, 15, 30, 0.92)';
+      ctx.strokeStyle = 'rgba(251, 191, 36, 0.55)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.roundRect(px, py, pw, ph, 18);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = '#fbbf24';
+      ctx.beginPath();
+      ctx.roundRect(px, py + 18, 8, ph - 36, 4);
+      ctx.fill();
+
+      let stepsLit = 1;
+      if (storyT >= 0.42) stepsLit = 2;
+      if (storyT >= 0.72) stepsLit = 3;
+      if (storyT >= 1.02) stepsLit = 4;
+      drawC1Emblem(px + 86, py + 84, 102, stepsLit, alpha);
+      drawWordmark(px + 152, py + 84, 44, 'left', alpha);
+
+      ctx.fillStyle = 'rgba(251, 191, 36, 0.16)';
+      ctx.strokeStyle = 'rgba(251, 191, 36, 0.72)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.roundRect(px + 152, py + 102, 168, 30, 15);
+      ctx.fill();
+      ctx.stroke();
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#fbbf24';
+      ctx.font = '800 14px Inter, "Segoe UI", sans-serif';
+      ctx.fillText('THE GALLERY', px + 236, py + 122);
+
+      const divGrad = ctx.createLinearGradient(px + 38, 0, px + pw - 38, 0);
+      divGrad.addColorStop(0, 'rgba(251,191,36,0.65)');
+      divGrad.addColorStop(1, 'rgba(251,191,36,0.08)');
+      ctx.fillStyle = divGrad;
+      ctx.fillRect(px + 38, py + 156, pw - 76, 2);
+
+      // Auto-fitted Source Title + Artist/Date inside 692px inner width
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#f8fafc';
+      let cardTitlePx = 40;
+      ctx.font = \`600 \${cardTitlePx}px Georgia, "Times New Roman", serif\`;
+      while (cardTitlePx > 26 && ctx.measureText(tour.title).width > pw - 76) {
+        cardTitlePx -= 2;
+        ctx.font = \`600 \${cardTitlePx}px Georgia, "Times New Roman", serif\`;
+      }
+      ctx.fillText(tour.title, px + 38, py + 220);
+
+      let cardEyPx = 24;
+      const eyText = tour.eyebrow || '';
+      ctx.font = \`500 \${cardEyPx}px Inter, "Segoe UI", sans-serif\`;
+      while (cardEyPx > 18 && ctx.measureText(eyText).width > pw - 76) {
+        cardEyPx -= 1;
+        ctx.font = \`500 \${cardEyPx}px Inter, "Segoe UI", sans-serif\`;
+      }
+      ctx.fillStyle = '#fde68a';
+      ctx.fillText(eyText, px + 38, py + 266);
+
+      ctx.restore();
+    }
 
     // Zero-Overlap Dedicated Letterbox Matte Band
     ctx.fillStyle = '#04060b';
@@ -492,9 +722,99 @@ window.__INIT_EXPORT__ = async (tour, imgDataUrl, introSec, outroSec) => {
     ctx.fillRect(0, H - 4, W, 4);
     ctx.fillStyle = '#fbbf24';
     ctx.fillRect(0, H - 4, W * Math.min(1, storyT / tour.durationSec), 4);
+  }
 
+  function drawCleanEndScreen(localT, crossAlpha = 1) {
+    const fade = crossAlpha;
+    const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+    bgGrad.addColorStop(0, '#04060b');
+    bgGrad.addColorStop(0.55, '#0b1530');
+    bgGrad.addColorStop(1, '#091020');
+    ctx.save();
+    ctx.globalAlpha = fade;
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, W, H);
+    ctx.restore();
+
+    ctx.save();
+    ctx.globalAlpha = 0.08 * fade;
+    ctx.drawImage(img, (W - baseW * 1.1) / 2, (H - baseH * 1.1) / 2, baseW * 1.1, baseH * 1.1);
+    ctx.restore();
+
+    ctx.save();
+    ctx.globalAlpha = fade;
+    ctx.strokeStyle = 'rgba(251, 191, 36, 0.35)';
+    ctx.lineWidth = 3;
+    ctx.strokeRect(48, 48, W - 96, H - 96);
+
+    drawC1Emblem(194, 210, 134, 4, fade);
+    drawWordmark(282, 214, 62, 'left', fade);
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#fbbf24';
+    ctx.font = '800 18px Inter, "Segoe UI", sans-serif';
+    ctx.fillText('LOOK CLOSER. EVERY SOURCE HIDES AN ARGUMENT.', 282, 250);
+
+    ctx.fillStyle = '#f8fafc';
+    ctx.font = '600 36px Georgia, "Times New Roman", serif';
+    ctx.fillText('Explore free interactive tours,', 126, 376);
+    ctx.fillText('source quizzes & workbooks:', 126, 424);
+    ctx.fillStyle = '#38bdf8';
+    ctx.font = '800 34px Inter, "Segoe UI", sans-serif';
+    ctx.fillText('historystep.co.uk', 126, 484);
+
+    const subCx = 276;
+    const subCy = 720;
+    ctx.fillStyle = 'rgba(15, 23, 42, 0.72)';
+    ctx.strokeStyle = 'rgba(251, 191, 36, 0.45)';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.arc(subCx, subCy, 114, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#fde68a';
+    ctx.font = '700 20px Georgia, "Times New Roman", serif';
+    ctx.fillText('Subscribe', subCx, subCy + 6);
+
+    const cardX = 950;
+    const cardY = 264;
+    const cardW = 820;
+    const cardH = 461;
+
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#fbbf24';
+    ctx.font = '800 20px Inter, "Segoe UI", sans-serif';
+    ctx.fillText('▶  UP NEXT ON HISTORYSTEP', cardX, cardY - 22);
+
+    ctx.fillStyle = 'rgba(15, 23, 42, 0.85)';
+    ctx.strokeStyle = 'rgba(251, 191, 36, 0.72)';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.roundRect(cardX, cardY, cardW, cardH, 18);
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#e2e8f0';
+    ctx.font = '600 32px Georgia, "Times New Roman", serif';
+    ctx.fillText('Continue Exploring The Gallery →', cardX + cardW / 2, cardY + cardH / 2 + 8);
+    ctx.restore();
+  }
+
+  function drawFrame(globalTime) {
+    const storyT = Math.max(0, globalTime - introSec);
+    if (storyT <= tour.durationSec) {
+      drawStoryFrame(storyT);
+    } else {
+      const outT = storyT - tour.durationSec;
+      const crossAlpha = outT < 0.65 ? easeInOutCubic(outT / 0.65) : 1;
+      if (crossAlpha < 1) {
+        drawStoryFrame(tour.durationSec);
+      }
+      drawCleanEndScreen(outT, crossAlpha);
+    }
     return canvas.toDataURL('image/jpeg', 0.9).split(',')[1];
-  };
+  }
 
   window.__DRAW_FRAME_B64__ = drawFrame;
 };
@@ -502,79 +822,87 @@ window.__INIT_EXPORT__ = async (tour, imgDataUrl, introSec, outroSec) => {
 </body>
 </html>`);
 
-  await page.evaluate(
-    (t, dataUrl, introSec, outroSec) => window.__INIT_EXPORT__(t, dataUrl, introSec, outroSec),
-    tour,
-    imgDataUrl,
-    INTRO_SEC,
-    OUTRO_SEC
-  );
+    await page.evaluate(
+      (t, dataUrl, introSec, outroSec) => window.__INIT_EXPORT__(t, dataUrl, introSec, outroSec),
+      tour,
+      imgDataUrl,
+      INTRO_SEC,
+      OUTRO_SEC
+    );
 
-  // Spawn FFmpeg H.264 encoder reading JPEG frames from stdin and audio with 2.5s intro offset
-  const ff = spawn(
-    'ffmpeg',
-    [
-      '-y',
-      '-framerate',
-      String(FPS),
-      '-f',
-      'image2pipe',
-      '-vcodec',
-      'mjpeg',
-      '-i',
-      '-',
-      '-itsoffset',
-      String(INTRO_SEC),
-      '-i',
-      audioDiskPath,
-      '-c:v',
-      'libx264',
-      '-pix_fmt',
-      'yuv420p',
-      '-crf',
-      '18',
-      '-preset',
-      'fast',
-      '-c:a',
-      'aac',
-      '-b:a',
-      '192k',
-      '-t',
-      totalVideoSec.toFixed(2),
-      '-movflags',
-      '+faststart',
-      outMp4Path,
-    ],
-    { stdio: ['pipe', 'inherit', 'pipe'] }
-  );
+    const ff = spawn(
+      'ffmpeg',
+      [
+        '-y',
+        '-framerate',
+        String(FPS),
+        '-f',
+        'image2pipe',
+        '-vcodec',
+        'mjpeg',
+        '-i',
+        '-',
+        '-i',
+        tmpAudioWav,
+        '-map',
+        '0:v:0',
+        '-map',
+        '1:a:0',
+        '-c:v',
+        'libx264',
+        '-pix_fmt',
+        'yuv420p',
+        '-crf',
+        '18',
+        '-preset',
+        'fast',
+        '-c:a',
+        'aac',
+        '-b:a',
+        '192k',
+        '-ar',
+        '48000',
+        '-ac',
+        '2',
+        '-t',
+        totalVideoSec.toFixed(2),
+        '-movflags',
+        '+faststart',
+        outMp4Path,
+      ],
+      { stdio: ['pipe', 'inherit', 'pipe'] }
+    );
 
-  let ffErr = '';
-  ff.stderr.on('data', (d) => {
-    ffErr += d.toString();
-  });
-
-  const ffExit = new Promise((resolve, reject) => {
-    ff.on('close', (code) => {
-      if (code === 0) resolve();
-      else reject(new Error(`ffmpeg exited ${code}: ${ffErr.slice(-500)}`));
+    let ffErr = '';
+    ff.stderr.on('data', (d) => {
+      ffErr += d.toString();
     });
-  });
 
-  for (let f = 0; f < totalFrames; f++) {
-    const t = f / FPS;
-    const b64 = await page.evaluate((timeSec) => window.__DRAW_FRAME_B64__(timeSec), t);
-    const buf = Buffer.from(b64, 'base64');
-    if (!ff.stdin.write(buf)) {
-      await new Promise((r) => ff.stdin.once('drain', r));
+    const ffExit = new Promise((resolve, reject) => {
+      ff.on('close', (code) => {
+        if (code === 0) resolve();
+        else reject(new Error(`ffmpeg exited ${code}: ${ffErr.slice(-500)}`));
+      });
+    });
+
+    for (let f = 0; f < totalFrames; f++) {
+      const t = f / FPS;
+      const b64 = await page.evaluate((timeSec) => window.__DRAW_FRAME_B64__(timeSec), t);
+      const buf = Buffer.from(b64, 'base64');
+      if (!ff.stdin.write(buf)) {
+        await new Promise((r) => ff.stdin.once('drain', r));
+      }
+      if (f % 300 === 0 && f > 0) {
+        console.log(`   ...rendered ${f} / ${totalFrames} frames (${Math.round((f / totalFrames) * 100)}%)`);
+      }
     }
-    if (f % 300 === 0 && f > 0) {
-      console.log(`   ...rendered ${f} / ${totalFrames} frames (${Math.round((f / totalFrames) * 100)}%)`);
-    }
+    ff.stdin.end();
+
+    await ffExit;
+  } finally {
+    await browser.close();
+    if (fs.existsSync(tmpAudioWav)) fs.unlinkSync(tmpAudioWav);
   }
-  ff.stdin.end();
-
-  await ffExit;
-  await browser.close();
 
   const sizeMb = (fs.statSync(outMp4Path).size / (1024 * 1024)).toFixed(2);
   const probeDur = execFileSync(
