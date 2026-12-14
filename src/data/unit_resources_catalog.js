@@ -4521,13 +4521,13 @@ export const UNIT_RESOURCES_CATALOG = {
   },
 
   american_west: {
-    unitTitle: 'The American West, c1835–c1895',
+    unitTitle: 'The American West, c. 1835–1895',
     specSubtitle: 'Pearson Edexcel GCSE Paper 2 • Option P3 (1HI0/P3)',
     stage: 'gcse',
     keyTopics: [
-      { id: 'KT1', shortLabel: 'KT 1', label: 'Early Settlement of the West (c1835–c1862)' },
-      { id: 'KT2', shortLabel: 'KT 2', label: 'Development of the Plains (c1862–c1876)' },
-      { id: 'KT3', shortLabel: 'KT 3', label: 'Later Developments in the West (c1876–c1895)' },
+      { id: 'KT1', shortLabel: 'KT 1', label: 'Early Settlement of the West (c. 1835–1862)' },
+      { id: 'KT2', shortLabel: 'KT 2', label: 'Development of the Plains (c. 1862–1876)' },
+      { id: 'KT3', shortLabel: 'KT 3', label: 'Later Developments in the West (c. 1876–1895)' },
     ],
     textbook: {
       title: 'The American West Master Classroom Textbooks (28p Unified + KT1–KT3)',
@@ -4557,9 +4557,9 @@ export const UNIT_RESOURCES_CATALOG = {
       markSchemePdfUrl: '/pdfs/american_west_pupil_workbook_KT1_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
       editions: [
-        { id: 'KT1', label: 'KT1: Early Settlement, c1835–c1862 (16p)', pages: '16 Pages', htmlUrl: '/units/american_west/pupil_workbook_KT1.html', pdfUrl: '/pdfs/american_west_pupil_workbook_KT1.pdf', downloadName: 'GCSE_American_West_KT1_Pupil_Workbook.pdf', msHtmlUrl: '/units/american_west/pupil_workbook_KT1_markscheme.html', msPdfUrl: '/pdfs/american_west_pupil_workbook_KT1_markscheme.pdf', msDownloadName: 'GCSE_American_West_KT1_Workbook_Mark_Scheme.pdf' },
-        { id: 'KT2', label: 'KT2: Development of the Plains, c1862–c1876 (16p)', pages: '16 Pages', htmlUrl: '/units/american_west/pupil_workbook_KT2.html', pdfUrl: '/pdfs/american_west_pupil_workbook_KT2.pdf', downloadName: 'GCSE_American_West_KT2_Pupil_Workbook.pdf', msHtmlUrl: '/units/american_west/pupil_workbook_KT2_markscheme.html', msPdfUrl: '/pdfs/american_west_pupil_workbook_KT2_markscheme.pdf', msDownloadName: 'GCSE_American_West_KT2_Workbook_Mark_Scheme.pdf' },
-        { id: 'KT3', label: 'KT3: Later Developments, c1876–c1895 (16p)', pages: '16 Pages', htmlUrl: '/units/american_west/pupil_workbook_KT3.html', pdfUrl: '/pdfs/american_west_pupil_workbook_KT3.pdf', downloadName: 'GCSE_American_West_KT3_Pupil_Workbook.pdf', msHtmlUrl: '/units/american_west/pupil_workbook_KT3_markscheme.html', msPdfUrl: '/pdfs/american_west_pupil_workbook_KT3_markscheme.pdf', msDownloadName: 'GCSE_American_West_KT3_Workbook_Mark_Scheme.pdf' },
+        { id: 'KT1', label: 'KT1: Early Settlement, c. 1835–1862 (16p)', pages: '16 Pages', htmlUrl: '/units/american_west/pupil_workbook_KT1.html', pdfUrl: '/pdfs/american_west_pupil_workbook_KT1.pdf', downloadName: 'GCSE_American_West_KT1_Pupil_Workbook.pdf', msHtmlUrl: '/units/american_west/pupil_workbook_KT1_markscheme.html', msPdfUrl: '/pdfs/american_west_pupil_workbook_KT1_markscheme.pdf', msDownloadName: 'GCSE_American_West_KT1_Workbook_Mark_Scheme.pdf' },
+        { id: 'KT2', label: 'KT2: Development of the Plains, c. 1862–1876 (16p)', pages: '16 Pages', htmlUrl: '/units/american_west/pupil_workbook_KT2.html', pdfUrl: '/pdfs/american_west_pupil_workbook_KT2.pdf', downloadName: 'GCSE_American_West_KT2_Pupil_Workbook.pdf', msHtmlUrl: '/units/american_west/pupil_workbook_KT2_markscheme.html', msPdfUrl: '/pdfs/american_west_pupil_workbook_KT2_markscheme.pdf', msDownloadName: 'GCSE_American_West_KT2_Workbook_Mark_Scheme.pdf' },
+        { id: 'KT3', label: 'KT3: Later Developments, c. 1876–1895 (16p)', pages: '16 Pages', htmlUrl: '/units/american_west/pupil_workbook_KT3.html', pdfUrl: '/pdfs/american_west_pupil_workbook_KT3.pdf', downloadName: 'GCSE_American_West_KT3_Pupil_Workbook.pdf', msHtmlUrl: '/units/american_west/pupil_workbook_KT3_markscheme.html', msPdfUrl: '/pdfs/american_west_pupil_workbook_KT3_markscheme.pdf', msDownloadName: 'GCSE_American_West_KT3_Workbook_Mark_Scheme.pdf' },
         { id: 'MASTER', label: 'Complete Course Pupil Workbook (48p)', pages: '48 Pages', htmlUrl: '/units/american_west/pupil_workbook.html', pdfUrl: '/pdfs/american_west_pupil_workbook_master.pdf', downloadName: 'GCSE_American_West_Complete_Pupil_Workbook.pdf', msHtmlUrl: '/units/american_west/pupil_workbook_master_markscheme.html', msPdfUrl: '/pdfs/american_west_pupil_workbook_master_markscheme.pdf', msDownloadName: 'GCSE_American_West_Complete_Workbook_Mark_Scheme.pdf' },
       ],
     },

@@ -1,10 +1,10 @@
 export default {
   "id": "american_west",
-  "title": "Paper 2: The American West, c1835–c1895",
+  "title": "Paper 2: The American West, c. 1835–1895",
   "subtitle": "Pearson Edexcel GCSE (9–1) History • Option P3 (1HI0/P3)",
-  "enquiry": "How did overland migration, railroads, ranching, homesteading, and US policy transform the Great Plains and destroy traditional Indigenous ways of life between c1835 and c1895?",
-  "enquiry_question": "How did overland migration, railroads, ranching, homesteading, and US policy transform the Great Plains and destroy traditional Indigenous ways of life between c1835 and c1895?",
-  "period": "c1835–c1895",
+  "enquiry": "How did US westward expansion transform the Great Plains and destroy Indigenous ways of life?",
+  "enquiry_question": "How did US westward expansion transform the Great Plains and destroy Indigenous ways of life?",
+  "period": "c. 1835–1895",
   "edition": "Pearson Edexcel GCSE (9–1) Option P3",
   "category": "GCSE",
   "keyStage": "GCSE",
@@ -75,7 +75,7 @@ export default {
   "groupings": [
     {
       "prefix": "KT1",
-      "name": "Key Topic 1: The Early Settlement of the West, c1835–c1862",
+      "name": "Key Topic 1: The Early Settlement of the West, c. 1835–1862",
       "color": "#0284c7",
       "bg": "#f0f9ff",
       "border": "#38bdf8",
@@ -83,7 +83,7 @@ export default {
     },
     {
       "prefix": "KT2",
-      "name": "Key Topic 2: Development of the Plains, c1862–c1876",
+      "name": "Key Topic 2: Development of the Plains, c. 1862–1876",
       "color": "#b45309",
       "bg": "#fffbeb",
       "border": "#f59e0b",
@@ -91,7 +91,7 @@ export default {
     },
     {
       "prefix": "KT3",
-      "name": "Key Topic 3: Later Developments in the West, c1876–c1895",
+      "name": "Key Topic 3: Later Developments in the West, c. 1876–1895",
       "color": "#991b1b",
       "bg": "#fef2f2",
       "border": "#ef4444",
@@ -101,21 +101,21 @@ export default {
   "workbooks": [
     {
       "id": "KT1",
-      "title": "Key Topic 1: The early settlement of the West, c1835–c1862",
+      "title": "Key Topic 1: The early settlement of the West, c. 1835–1862",
       "image": "/images/american_west/l04_banner_fort_laramie_miller.jpg",
       "prefix": "KT1",
       "enquiry": "How did Indigenous peoples thrive on the Plains — and why did overland migration and 1851 treaties spark tension and lawlessness?"
     },
     {
       "id": "KT2",
-      "title": "Key Topic 2: Development of the Plains, c1862–c1876",
+      "title": "Key Topic 2: Development of the Plains, c. 1862–1876",
       "image": "/images/american_west/unit_cover_promontory_1869.jpg",
       "prefix": "KT2",
       "enquiry": "How did railroads, Homesteads, and the cattle boom reshape the Plains and trigger the 1862–68 Plains Wars?"
     },
     {
       "id": "KT3",
-      "title": "Key Topic 3: Later developments in the West, c1876–c1895",
+      "title": "Key Topic 3: Later developments in the West, c. 1876–1895",
       "image": "/images/american_west/l09_banner_oklahoma_land_rush.jpg",
       "prefix": "KT3",
       "enquiry": "How did new farm technology, the 1886–87 winter, range wars, Little Bighorn, Wounded Knee, and the Dawes Act close the frontier?"

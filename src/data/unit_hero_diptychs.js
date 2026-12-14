@@ -14,13 +14,15 @@ export const UNIT_HERO_DIPTYCHS = {
   american_west: {
     left: {
       image: '/images/american_west/portrait_sitting_bull.jpg',
-      position: 'center 12%',
+      position: 'center 20%',
+      scale: 1.28,
+      origin: 'center 45%',
       label: 'Perspective A · Plains Survival',
       caption: 'Sitting Bull (Tȟatȟáŋka Íyotake), Hunkpapa Lakota leader (1885).',
     },
     right: {
       image: '/images/american_west/unit_cover_promontory_1869.jpg',
-      position: 'center 38%',
+      position: '48% 42%',
       label: 'Perspective B · US Expansion',
       caption: 'Joining the Transcontinental Railroad at Promontory Summit, Utah (1869).',
     },

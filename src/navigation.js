@@ -586,6 +586,9 @@ export function updateHeaderBackBtn(explicitView = null) {
     href: window.location.href,
   };
   syncMobileBottomNavActiveState(activeView);
+  if (appHeader) {
+    appHeader.classList.toggle('is-unit-overview', Boolean(isUnitOverview));
+  }
 
   if (activeView === 'dashboard' || (isUnitOverview && isLocked)) {
     backBtn.style.display = 'none';

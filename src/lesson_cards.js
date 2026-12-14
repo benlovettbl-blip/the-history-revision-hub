@@ -893,7 +893,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
       periods = [
         {
           id: 'KT1',
-          title: 'Key Topic 1: The Early Settlement of the West, c1835–c1862',
+          title: 'Key Topic 1: The Early Settlement of the West, c. 1835–1862',
           prefix: 'KT 1',
           gradient: 'linear-gradient(135deg, #78350f, #b45309)',
           border: '#d97706',
@@ -903,7 +903,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         },
         {
           id: 'KT2',
-          title: 'Key Topic 2: Development of the Plains, c1862–c1876',
+          title: 'Key Topic 2: Development of the Plains, c. 1862–1876',
           prefix: 'KT 2',
           gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
           border: '#2563eb',
@@ -913,7 +913,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         },
         {
           id: 'KT3',
-          title: 'Key Topic 3: Later Developments in the West, c1876–c1895',
+          title: 'Key Topic 3: Later Developments in the West, c. 1876–1895',
           prefix: 'KT 3',
           gradient: 'linear-gradient(135deg, #0f766e, #0d9488)',
           border: '#0d9488',

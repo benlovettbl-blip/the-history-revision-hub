@@ -327,16 +327,16 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
   const staffActive = isStaffModeActive();
   const isKs2 = unitId === 'ks2_ww2' || String(unitId).startsWith('ks2');
 
-  // 1. Check last visited lesson on this device for 1-click Resume
+  // 1. Check last visited lesson on this device for 1-click Resume (or Start Lesson 1)
   let resumePillHtml = '';
-  if (typeof window !== 'undefined') {
+  const lessons = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
+  const hasL0 = lessons[0] && (lessons[0].id === 'lesson_0' || /KT\s*1\.0/i.test(lessons[0].title || ''));
+  if (typeof window !== 'undefined' && lessons.length > 0) {
     try {
       const savedIdxRaw = localStorage.getItem(`hh_last_lesson_${unitId}`);
-      const lessons = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
-      if (savedIdxRaw !== null && lessons.length > 0) {
+      if (savedIdxRaw !== null) {
         const idx = parseInt(savedIdxRaw, 10);
         if (!isNaN(idx) && idx >= 0 && idx < lessons.length) {
-          const hasL0 = lessons[0] && (lessons[0].id === 'lesson_0' || /KT\s*1\.0/i.test(lessons[0].title || ''));
           const numLabel = hasL0 ? (idx === 0 ? 'Intro' : `Lesson ${idx}`) : `Lesson ${idx + 1}`;
           resumePillHtml = `
             <button type="button" onclick="window.viewLessonDetail && window.viewLessonDetail(${idx})" style="background: #059669; color: #ffffff; border: 1px solid #34d399; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Continue where you left off (${(lessons[idx].title || '').replace(/"/g, '&quot;')})">
@@ -347,10 +347,19 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         }
       }
     } catch (e) {}
+    if (!resumePillHtml) {
+      const startLabel = hasL0 ? 'Start Intro' : 'Start Lesson 1';
+      resumePillHtml = `
+        <button type="button" onclick="window.viewLessonDetail && window.viewLessonDetail(0)" style="background: #059669; color: #ffffff; border: 1px solid #34d399; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Open ${startLabel} (${(lessons[0].title || '').replace(/"/g, '&quot;')})">
+          <i class="fa-solid fa-play" style="font-size: 0.68rem;"></i>
+          <span>${startLabel}</span>
+        </button>
+      `;
+    }
   }
 
   // 2. Key Topic instant jump pills (GCSE courses)
-  const ktPillsHtml = Array.isArray(cfg.keyTopics)
+  const ktPillsInner = Array.isArray(cfg.keyTopics)
     ? cfg.keyTopics
         .map(
           (kt) => `
@@ -360,6 +369,9 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
       `,
         )
         .join('')
+    : '';
+  const ktPillsHtml = ktPillsInner
+    ? `<span style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #94a3b8; margin-left: 6px; margin-right: 2px;">Jump to:</span>${ktPillsInner}`
     : '';
 
   // 3. Build Printable Booklets Panel
@@ -549,7 +561,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             ${!resumePillHtml && !ktPillsHtml ? `<span style="font-size: 0.76rem; font-weight: 700; color: #94a3b8; letter-spacing: 0.03em;"><i class="fa-solid fa-compass" style="color:#38bdf8;margin-right:5px;"></i>Select an enquiry below to begin</span>` : ''}
           </div>
 
-          <!-- Right: Single-Home On-Demand Resource Drawers -->
+          <!-- Right: Single-Home On-Demand Resource Drawers (Unique Unit Actions Only) -->
           <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
             ${
               bookletCards.length > 0
@@ -561,21 +573,6 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
               </button>`
                 : ''
             }
-            ${
-              hasInfographics
-                ? `
-              <button type="button" id="unit-bar-btn-infographics" onclick="window.toggleUnitResourceDrawer('infographics')" style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-                <i class="fa-solid fa-image" style="color: #38bdf8;"></i>
-                <span>Quick Stories (${rawManifestItems.length || courseInfos.length})</span>
-                <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem; opacity: 0.75;"></i>
-              </button>`
-                : ''
-            }
-            <button type="button" id="unit-bar-btn-practice" onclick="window.toggleUnitResourceDrawer('practice')" style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-              <i class="fa-solid fa-gamepad" style="color: #34d399;"></i>
-              <span>Revision &amp; Games</span>
-              <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem; opacity: 0.75;"></i>
-            </button>
             ${
               cfg.hasPrescribedSourcesVault || String(unitId).startsWith('ocr_')
                 ? `
@@ -598,20 +595,13 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                 <i class="fa-solid fa-map-location-dot" style="color: #fbbf24;"></i>
                 <span>Whitechapel Street Map</span>
               </button>`
-                  : ''
-            }
-            ${
-              hasExamHub
-                ? `
-              <button type="button" id="unit-bar-btn-revise" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${unitId}')" style="background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%); color: #ffffff; border: 1px solid #60a5fa; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);" title="Launch 10-Minute Guided Revision on this course">
-                <i class="fa-solid fa-bolt" style="color: #fde047;"></i>
-                <span>10-Min Revision</span>
-              </button>
-              <button type="button" onclick="window.switchView && window.switchView('mock-exams', '${unitId}')" style="background: #1e293b; color: #c7d2fe; border: 1px solid #6366f1; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Paper Structure, Exam Questions, Grade 9 Answers, Spec Mind Map & Mock Papers">
-                <i class="fa-solid fa-file-signature" style="color: #818cf8;"></i>
-                <span>Exam &amp; Spec Hub</span>
+                  : Array.isArray(cfg.eraAtlases) && cfg.eraAtlases.length > 0
+                    ? `
+              <button type="button" onclick="window.openUnitEraAtlasModal && window.openUnitEraAtlasModal('${unitId}', { lessonIndex: 0 })" style="background: #0c4a6e; color: #e0f2fe; border: 1px solid #38bdf8; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Interactive Unit Maps (M)">
+                <i class="fa-solid fa-map-location-dot" style="color: #38bdf8;"></i>
+                <span>Map</span>
               </button>`
-                : ''
+                    : ''
             }
             <button type="button" class="hh-hw-trigger-btn" onclick="window.openLessonHomeworkDrawer && window.openLessonHomeworkDrawer({ unitId: '${unitId}', lessonIndex: null, initialTab: 'revision' })" style="background: #1e3a8a; color: #eff6ff; border: 1px solid #60a5fa; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Set Unit Revision Homework or Homework Diary for VLE">
               <i class="fa-solid fa-clipboard-list" style="color: #93c5fd;"></i>

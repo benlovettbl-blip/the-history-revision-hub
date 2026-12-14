@@ -268,14 +268,20 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
         const rightUrl = getAssetUrl(diptych.right.image);
         const leftFullCap = sanitizeCoverCaption(`${diptych.left.label}: ${diptych.left.caption}`);
         const rightFullCap = sanitizeCoverCaption(`${diptych.right.label}: ${diptych.right.caption}`);
+        const leftScale = Number(diptych.left.scale) || 1;
+        const leftHoverScale = Number((leftScale * 1.03).toFixed(3));
+        const leftOrigin = diptych.left.origin || 'center';
+        const rightScale = Number(diptych.right.scale) || 1;
+        const rightHoverScale = Number((rightScale * 1.03).toFixed(3));
+        const rightOrigin = diptych.right.origin || 'center';
         heroMediaInnerHTML = `
           <div class="unit-home-hero-diptych-grid">
             <button type="button" class="unit-home-hero-diptych-panel" data-action="open-modal" data-src="${leftUrl}" data-caption="${leftFullCap}" aria-label="${leftFullCap}">
-              <img src="${leftUrl}" alt="${leftFullCap}" fetchpriority="high" decoding="async" style="object-position: ${diptych.left.position || 'center'};" />
+              <img src="${leftUrl}" alt="${leftFullCap}" fetchpriority="high" decoding="async" style="object-position: ${diptych.left.position || 'center'}; --diptych-scale: ${leftScale}; --diptych-hover-scale: ${leftHoverScale}; transform-origin: ${leftOrigin};" />
             </button>
             <div class="unit-home-hero-diptych-divider" aria-hidden="true"></div>
             <button type="button" class="unit-home-hero-diptych-panel" data-action="open-modal" data-src="${rightUrl}" data-caption="${rightFullCap}" aria-label="${rightFullCap}">
-              <img src="${rightUrl}" alt="${rightFullCap}" fetchpriority="high" decoding="async" style="object-position: ${diptych.right.position || 'center'};" />
+              <img src="${rightUrl}" alt="${rightFullCap}" fetchpriority="high" decoding="async" style="object-position: ${diptych.right.position || 'center'}; --diptych-scale: ${rightScale}; --diptych-hover-scale: ${rightHoverScale}; transform-origin: ${rightOrigin};" />
             </button>
           </div>
           <div class="unit-home-hero-tools no-print">${toolsInnerHTML}</div>
@@ -300,12 +306,13 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
         `;
       }
 
+      const heroEnquiryText = String(data.enquiry_question || data.enquiry || 'Unit Enquiry').trim();
       headerHtml = `
         <div class="unit-home-hero unit-home-hero-split${isKs2Hero ? ' is-ks2-unit-hero' : ''}${diptych ? ' is-diptych-hero' : ''}" data-unit-id="${activeUnitId}" ${heroActionAttrs}>
           <div class="unit-home-hero-content">
             <div class="unit-home-hero-eyebrow">${eyebrowText}</div>
-            <h1 class="enquiry-title unit-home-hero-title">
-              ${data.enquiry_question || data.enquiry || 'Unit Enquiry'}
+            <h1 class="enquiry-title unit-home-hero-title${heroEnquiryText.length > 105 ? ' is-long-title' : ''}">
+              ${heroEnquiryText}
             </h1>
             <h2 class="unit-home-hero-subtitle">
               ${data.title || ''}
