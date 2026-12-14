@@ -1177,6 +1177,7 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'escape-rooms') currentSectionLabel = 'Research Labs';
     else if (viewName === 'department-portal') currentSectionLabel = 'Department Portal';
     else if (viewName === 'homework-studio') currentSectionLabel = 'Homework Studio & Diary';
+    else if (viewName === 'cover-studio') currentSectionLabel = 'Cover Studio';
     else if (viewName === 'competitions') currentSectionLabel = 'Competitions & Awards';
     else if (viewName === 'chess') currentSectionLabel = 'Chess Club';
     else if (viewName === 'decisions') currentSectionLabel = 'Decisions Game';
@@ -1552,6 +1553,13 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   ) {
     viewName = 'homework-studio';
     param = null;
+  } else if (
+    rawView === 'cover-studio' ||
+    rawView === 'cover_studio' ||
+    rawView === 'cover'
+  ) {
+    viewName = 'cover-studio';
+    param = null;
   }
 
   if (
@@ -1591,6 +1599,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       'curriculum',
       'department-portal',
       'homework-studio',
+      'cover-studio',
       'competitions',
       'chess',
       'masterpiece',
@@ -2103,6 +2112,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName === 'curriculum' ||
     viewName === 'department-portal' ||
     viewName === 'homework-studio' ||
+    viewName === 'cover-studio' ||
     viewName === 'competitions' ||
     viewName === 'chess' ||
     viewName === 'masterpiece' ||
@@ -2151,8 +2161,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }
     }
 
-    const hideRestrictedGlobalForKs2 =
-      !isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits());
+    const isKs2NavMode = isKs2PortalSession() || hasOnlyKs2PinnedUnits();
+    const hideRestrictedGlobalForKs2 = !isStaffModeActive() && isKs2NavMode;
     ['nav-global-research-labs', 'nav-chess', 'nav-schools'].forEach((navId) => {
       const navEl = document.getElementById(navId);
       if (!navEl) return;
@@ -2166,6 +2176,19 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         }
       }
     });
+
+    const navGalleryEl = document.getElementById('nav-masterpiece');
+    if (navGalleryEl) {
+      if (isKs2NavMode) {
+        navGalleryEl.dataset.hhHiddenByKs2 = '1';
+        navGalleryEl.style.display = 'none';
+      } else {
+        delete navGalleryEl.dataset.hhHiddenByKs2;
+        if (navGalleryEl.dataset.hhHiddenBySchool !== '1') {
+          navGalleryEl.style.display = '';
+        }
+      }
+    }
 
     document
       .querySelectorAll('#sidebar-global-nav .nav-item, #sidebar-staff-section .nav-item')
@@ -2191,7 +2214,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     if (staffDetails && staffSection) {
       const isStaffActiveView = [
         'nav-department-portal',
-        'nav-masterpiece',
         'nav-competitions',
       ].includes(activeGlobalId);
       if (isStaffActiveView) staffDetails.open = true;
@@ -2455,6 +2477,16 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         prevUnitBeforeGlobal ||
         undefined,
     });
+  } else if (viewName === 'cover-studio') {
+    const { renderCoverStudioView } = await import('./cover_studio.js');
+    const mainArea = document.getElementById('main-content') || document.getElementById('content-area');
+    await renderCoverStudioView(mainArea, {
+      ...(options || {}),
+      unitId:
+        (options && options.unitId) ||
+        prevUnitBeforeGlobal ||
+        undefined,
+    });
   } else {
     const fallbackUnit = param || state.selectedUnitId || window.currentUnitId;
     if (fallbackUnit === 'ks2_ww2') {
@@ -2539,6 +2571,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
             : 'Museum Archive — HistoryStep';
       } else if (viewName === 'homework-studio') {
         document.title = 'Homework Studio & Diary — HistoryStep';
+      } else if (viewName === 'cover-studio') {
+        document.title = 'Cover Studio — HistoryStep';
       } else if (viewName === 'lessons' && unitTitleClean) {
         document.title = `${unitTitleClean} — HistoryStep`;
       }

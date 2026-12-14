@@ -460,14 +460,12 @@ export function initTeacherMode() {
         (e.key === 'C' || e.key === 'c' || e.key === 'T' || e.key === 't')
       ) {
         e.preventDefault();
-        if (isStaffModeActive()) {
-          if (typeof window.openEmergencyCoverModal === 'function') {
-            window.openEmergencyCoverModal();
+        if (staffAuthModule.hasVerifiedStaffSession()) {
+          if (typeof window.openCoverStudio === 'function') {
+            window.openCoverStudio();
           }
-        } else if (promptStaffUnlock()) {
-          if (typeof window.openEmergencyCoverModal === 'function') {
-            window.openEmergencyCoverModal();
-          }
+        } else if (typeof window.toggleVerifiedStaffLogin === 'function') {
+          window.toggleVerifiedStaffLogin();
         }
       }
     });
@@ -1041,16 +1039,16 @@ const bootHistoryHubApp = async () => {
     }
   }
 
-  // Direct Emergency Cover Generator Modal Experience
+  // Direct Cover Studio Experience
   const isCoverRequested =
     urlParams.get('cover') === 'true' ||
     urlParams.get('cover') === '1' ||
     urlParams.get('view') === 'cover';
 
-  if (isCoverRequested && typeof window.openEmergencyCoverModal === 'function') {
-    const uId = unit || 'cme_new';
+  if (isCoverRequested && typeof window.openCoverStudio === 'function') {
+    const uId = unit || undefined;
     setTimeout(() => {
-      window.openEmergencyCoverModal(uId);
+      window.openCoverStudio(uId ? { unitId: uId } : {});
     }, 150);
   }
 
@@ -1143,6 +1141,28 @@ const bootHistoryHubApp = async () => {
       }
     };
 
+    window.openCoverStudio = (opts = {}) => {
+      const resolvedOpts = { ...(opts || {}) };
+      const hasExplicitTarget = Boolean(
+        resolvedOpts.unitId || typeof resolvedOpts.lessonIndex === 'number',
+      );
+      if (!hasExplicitTarget) {
+        const activeUnitId = state.selectedUnitId || null;
+        const activeLessonIndex =
+          typeof window.currentLessonIndex === 'number' && window.currentLessonIndex >= 0
+            ? window.currentLessonIndex
+            : null;
+        if (activeUnitId) {
+          resolvedOpts.unitId = activeUnitId;
+          if (activeLessonIndex !== null) resolvedOpts.lessonIndex = activeLessonIndex;
+        }
+      }
+      if (typeof window.switchView === 'function') {
+        window.switchView('cover-studio', null, false, resolvedOpts);
+      }
+    };
+    window.openEmergencyCoverModal = (unitId) =>
+      window.openCoverStudio(unitId ? { unitId } : {});
     window.openLessonHomeworkDrawer = async (opts = {}) => {
       const m = await import('./homework_studio.js');
       return m.openLessonHomeworkDrawer(opts);

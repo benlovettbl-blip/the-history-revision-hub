@@ -981,8 +981,8 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <a href="/history_revision_hub_guidance/Guide_03_Reprographics_and_Print_Handbook.pdf" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #059669; color: #059669; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#ecfdf5'" onmouseout="this.style.background='#fff'">
             <i class="fa-solid fa-print"></i> Reprographics Guide (PDF)
           </a>
-          <button type="button" onclick="window.openEmergencyCoverModal && window.openEmergencyCoverModal()" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; background: #b45309; color: #fff; border: 1.5px solid #b45309; cursor: pointer; box-shadow: 0 2px 5px rgba(180, 83, 9, 0.25);">
-            <i class="fa-solid fa-envelope-open-text"></i> Emergency Cover
+          <button type="button" onclick="window.openCoverStudio && window.openCoverStudio()" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; background: #b45309; color: #fff; border: 1.5px solid #b45309; cursor: pointer; box-shadow: 0 2px 5px rgba(180, 83, 9, 0.25);">
+            <i class="fa-solid fa-envelope-open-text"></i> Cover Studio
           </button>
         </div>
       </div>
@@ -1375,21 +1375,21 @@ function renderGovernanceTab(container) {
           </a>
         </div>
 
-        <!-- Card 5: Cover Lesson Generator -->
+        <!-- Card 5: Cover Studio -->
         <div style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
           <div>
             <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
               <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(245,158,11,0.2); color: #fbbf24; display: flex; align-items: center; justify-content: center; font-size: 1.1rem;">
                 <i class="fa-solid fa-envelope-open-text"></i>
               </div>
-              <h4 style="margin: 0; font-size: 0.95rem; font-weight: 800; color: #ffffff;">Cover Generator</h4>
+              <h4 style="margin: 0; font-size: 0.95rem; font-weight: 800; color: #ffffff;">Cover Studio</h4>
             </div>
             <p style="margin: 0 0 14px 0; font-size: 0.82rem; color: #cbd5e1; line-height: 1.45;">
-              One-click emergency cover builder generating structured, printable or digital lesson tasks for supply teachers.
+              60-second cover builder generating Cover Manager emails, Pupil VLE posts, and printable A4 supply sheets with QR codes across all 58 units.
             </p>
           </div>
-          <button type="button" onclick="window.openEmergencyCoverModal && window.openEmergencyCoverModal()" style="width: 100%; padding: 8px 12px; background: #d97706; color: #ffffff; border: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">
-            <i class="fa-solid fa-bolt"></i> Generate Cover Lesson
+          <button type="button" onclick="window.openCoverStudio && window.openCoverStudio()" style="width: 100%; padding: 8px 12px; background: #d97706; color: #ffffff; border: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">
+            <i class="fa-solid fa-bolt"></i> Open Cover Studio
           </button>
         </div>
 
