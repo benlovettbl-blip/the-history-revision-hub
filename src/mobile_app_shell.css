@@ -2405,41 +2405,62 @@ body.ks2-mode-active #footer-schools-link-wrap {
 
 /* Inline Card-Level Pin Toggle Button */
 .hh-card-pin-btn {
-  position: absolute;
-  top: 7px;
-  right: 7px;
+  position: relative;
+  flex-shrink: 0;
   z-index: 12;
-  width: 32px;
-  height: 32px;
+  width: 24px;
+  height: 24px;
   border-radius: 999px;
-  background: rgba(15, 23, 42, 0.65);
-  color: rgba(255, 255, 255, 0.9);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  backdrop-filter: blur(4px);
+  background: #ffffff;
+  color: #64748b;
+  border: 1px solid #cbd5e1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  font-size: 0.68rem;
-  transition: transform 0.14s ease, background 0.14s ease;
+  font-size: 0.64rem;
+  transition: transform 0.14s ease, background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
 }
 
 .hh-card-pin-btn::before {
   content: '';
   position: absolute;
-  inset: -6px;
+  inset: -8px;
 }
 
 .hh-card-pin-btn:hover {
   transform: scale(1.06);
-  background: rgba(30, 58, 138, 0.85);
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-color: #93c5fd;
 }
 
 .hh-card-pin-btn.is-pinned {
   background: #2563eb;
   color: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.35);
+}
+
+[data-theme='space'] .hh-card-pin-btn,
+body.dark-mode .hh-card-pin-btn {
+  background: rgba(30, 41, 59, 0.92);
+  color: #cbd5e1;
+  border-color: rgba(148, 163, 184, 0.35);
+}
+
+[data-theme='space'] .hh-card-pin-btn:hover,
+body.dark-mode .hh-card-pin-btn:hover {
+  background: rgba(37, 99, 235, 0.35);
+  color: #ffffff;
+  border-color: #60a5fa;
+}
+
+[data-theme='space'] .hh-card-pin-btn.is-pinned,
+body.dark-mode .hh-card-pin-btn.is-pinned {
+  background: #2563eb;
+  color: #ffffff;
   border-color: #93c5fd;
-  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.45);
 }
 
 .hh-card-inline-stage-tag {
@@ -2605,6 +2626,17 @@ body.ks2-mode-active #footer-schools-link-wrap {
     gap: 10px !important;
     padding: 8px 10px !important;
     min-height: 94px !important;
+  }
+  .hh-dash-main .module-card-top-meta {
+    position: absolute;
+    top: 7px;
+    right: 7px;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    z-index: 12;
   }
   .hh-dash-main .module-card-img {
     width: 84px !important;

@@ -21,7 +21,7 @@ const unitData = {
   "bg": "linear-gradient(135deg, #2d0c18 0%, #6b1d2f 55%, #b45309 100%)",
   "cover_image": "/images/aqa_elizabethan_england/cover_unit_elizabethan.jpg",
   "cover_caption": "The Armada Portrait of Queen Elizabeth I (c. 1588, Woburn Abbey / Royal Museums Greenwich), projecting imperial crown authority after the defeat of Spain’s Armada (Public Domain).",
-  "homepage_background": "/images/aqa_elizabethan_england/cover_unit_elizabethan.jpg",
+  "homepage_background": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
   "thematic_strands": [
     {
       "id": "court_governance",
@@ -17833,7 +17833,8 @@ const unitData = {
       "prologue_audio": "/audio/lessons/aqa_elizabethan_england/lesson_13_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
-  ]
+  ],
+  "cover_image_position": "center 48%"
 }
 ;
 if (typeof window !== 'undefined') {

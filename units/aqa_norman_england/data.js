@@ -21,7 +21,7 @@ const unitData = {
   "bg": "linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #b45309 100%)",
   "cover_image": "/images/aqa_norman_england/cover_unit_norman.jpg",
   "cover_caption": "Bayeux Tapestry detail showing Norman knights and Duke William advancing during the 1066 Conquest campaign (Public Domain).",
-  "homepage_background": "/images/aqa_norman_england/cover_unit_norman.jpg",
+  "homepage_background": "/images/aqa_norman_england/l01_bayeux_halley_comet.jpg",
   "thematic_strands": [
     {
       "id": "conquest_control",
@@ -18034,7 +18034,8 @@ const unitData = {
       "prologue_audio": "/audio/lessons/aqa_norman_england/lesson_13_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
-  ]
+  ],
+  "cover_image_position": "center 45%"
 };
 if (typeof window !== 'undefined') {
   window.UNIT_DATA = unitData;

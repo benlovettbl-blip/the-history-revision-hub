@@ -7,7 +7,7 @@ export default {
     "Governor Arthur & The Black War",
     "Eureka Stockade & Federation (1901)"
   ],
-  "homepage_background": "/images/francis_fowkes_sydney_cove_1788.jpg",
+  "homepage_background": "/images/upgraded/ks3-empire-gw/aus_l4_banner_glover_river_nile_1837.jpg",
   "cover_image": "/images/prison_hulks.jpg",
   "id": "australia",
   "title": "The History of Australia: First Nations, Colonisation & Resistance (1770–1901)",
@@ -15,7 +15,7 @@ export default {
   "period": "1770–1901",
   "enquiry": "Invasion, Settlement, or Survival? How did British colonisation transform Australia?",
   "description": "From 65,000 years of continuous First Nations custodianship and Captain Cook’s voyage to the First Fleet, frontier wars, convict labour, the Gold Rush, and Aboriginal resistance, investigate how colonisation built modern Australia through dispossession and struggle.",
-  "cover_image_position": "center 30%",
+  "cover_image_position": "center 50%",
   "is_ks3": true,
   "year_group": "Key Stage 3",
   "timeline": [

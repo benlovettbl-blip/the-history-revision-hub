@@ -21,7 +21,7 @@ export default {
   "bg": "rgba(180, 83, 9, 0.12)",
   "cover_image": "/images/richard_and_john/unit_cover_richard_john_ms.jpg",
   "cover_caption": "Thirteenth-century British Library chronicle portrait of King John by Matthew Paris (Public Domain): crowned above a realm torn between papal overlordship, crusading tax burdens, and Magna Carta.",
-  "homepage_background": "/images/richard_and_john/unit_cover_richard_john_ms.jpg",
+  "homepage_background": "/images/richard_and_john/l10_banner_battle_of_bouvines_1214.jpg",
   "thematic_strands": [
     {
       "id": "feudal_kingship",
@@ -16724,5 +16724,6 @@ export default {
       "prologue_audio": "/audio/lessons/richard_and_john/lesson_12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
-  ]
+  ],
+  "cover_image_position": "center 38%"
 }

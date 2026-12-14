@@ -15,7 +15,7 @@
   "enquiry": "Why did it take so long to clean up Britain?",
   "description": "From Roman aqueducts and medieval cesspits to the Great Stink of 1858 and John Snow’s Broad Street pump, explore how two millennia of engineering triumphs, devastating epidemics, and scientific breakthroughs transformed public health in Britain.",
   "cover_image": "/images/ks3_was/was_l5_s0_snow_cholera_spot_map_1854.jpg",
-  "homepage_background": "/images/ks3_was/was_l5_s0_snow_cholera_spot_map_1854.jpg",
+  "homepage_background": "/images/upgraded/ks3-early/was_l5_banner_monster_soup_thames_water.jpg",
   "color": "#0288d1",
   "is_ks3": true,
   "year_group": "Key Stage 3",
@@ -11649,5 +11649,6 @@
       "term": "Germ Theory",
       "definition": "Louis Pasteur's 1861 scientific proof that microscopic living organisms, not foul air or spontaneous generation, cause disease."
     }
-  ]
+  ],
+  "cover_image_position": "center 45%"
 }

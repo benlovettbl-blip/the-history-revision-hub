@@ -19,7 +19,7 @@ const crimePunishmentData = {
   "bg": "rgba(153, 27, 27, 0.1)",
   "cover_image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
   "cover_caption": "The gilded bronze statue of Lady Justice holding her sword and scales atop the dome of the Central Criminal Court (Old Bailey) in London, standing on the site of medieval and Victorian Newgate Prison.",
-  "homepage_background": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
+  "homepage_background": "/images/crime_punishment/kt3_elizabeth_fry_reading_newgate.jpg",
   "thematic_strands": [
     {
       "id": "nature_crime",
@@ -29318,7 +29318,8 @@ const crimePunishmentData = {
       "prologue_audio": "/audio/lessons/crime_punishment/lesson_5_4_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
-  ]
+  ],
+  "cover_image_position": "center 32%"
 };
 
 export default crimePunishmentData;

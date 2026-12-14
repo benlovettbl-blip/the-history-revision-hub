@@ -35,7 +35,7 @@
       "prompt": "<strong>Debate:</strong> 'War is the ultimate catalyst for medical progress.' Using evidence from the trench systems and casualty clearing stations of WW1, argue for or against this statement."
     }
   ],
-  "homepage_background": "/images/pasteur_laboratory.jpg",
+  "homepage_background": "/images/med_banner_kt3_3_scutari_ward.jpg",
   "category": "GCSE",
   "desc": "Paper 1",
   "specification_file": "/data/edexcel_medicine_spec.json",
@@ -50628,5 +50628,6 @@
     "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 1 Option 11: Medicine in Britain, c1250–present and The British Sector of the Western Front, 1914–18: injuries, treatment and the trenches.",
     "disciplinary_threads": "Section A Historic Environment: Describe Two Features (4m), Source Utility (8m), Follow-Up Enquiry (4m). Section B Thematic: Similarity/Difference Across Periods (4m), Causation 'Explain why' (12m), and Evaluative Judgement 'How far do you agree' (16m + 4 SPaG).",
     "non_specialist_summary": "This unit pairs a thousand-year thematic sweep across four strict chronological eras—Medieval (c1250–c1500), Medical Renaissance (c1500–c1700), 18th and 19th Century (c1700–c1900), and Modern Britain (c1900–present)—with a primary-source depth study on medical care on the Western Front (1914–18). Across Lessons 1.1–4.5, pupils track change and continuity across three recurring strands (ideas about causes, prevention and treatment, and hospital/public health care) driven by factors such as religion, individuals, science and technology, war, and government. Lessons 5.1–5.6 shift to Section A source-enquiry skills, training pupils to pair precise battlefield medicine knowledge with provenance evaluation and archival follow-up on RAMC records."
-  }
+  },
+  "cover_image_position": "center 42%"
 }

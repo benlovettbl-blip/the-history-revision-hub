@@ -17744,5 +17744,6 @@ export default {
       "prologue_audio": "/audio/lessons/aqa_conflict_asia/lesson_12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
-  ]
+  ],
+  "cover_image_position": "center 85%"
 }

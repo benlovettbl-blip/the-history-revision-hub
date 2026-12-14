@@ -14,7 +14,7 @@ export default {
   "enquiry": "How was power won, maintained, and contested in Medieval England?",
   "description": "From the succession crisis of 1066 and Norman castle control to the murder of Thomas Becket, Magna Carta, and the catastrophe of the Black Death, explore how military force, religious authority, and popular rebellion forged the medieval realm.",
   "cover_image": "/images/ks3_med7/med7_l1_s4_bayeux_harold_death_scene57.jpg",
-  "cover_image_position": "centre 30%",
+  "cover_image_position": "center 38%",
   "is_ks3": true,
   "year_group": "Key Stage 3",
   "timeline": [
@@ -9828,7 +9828,7 @@ export default {
     }
   ],
   "edition": "3-Layer Pedagogical Architecture Gold Standard (2026)",
-  "homepage_background": "/images/ks3_med7/med7_l1_s4_bayeux_harold_death_scene57.jpg",
+  "homepage_background": "/images/upgraded/ks3-early/med_l2_banner_white_tower_thames.jpg",
   "keyStage": "KS3",
   "key_stage": "KS3",
   "yearGroup": "Key Stage 3",

@@ -26,7 +26,7 @@ const UNIT_DATA = {
   "bg": "#f8fafc",
   "cover_image": "/images/aqa_migration_empires/unit_cover_empire_windrush.jpg",
   "cover_caption": "HMT Empire Windrush (FL9448), symbol of global Commonwealth and European journeys connecting Britain to the wider world since c790 (Public Domain).",
-  "homepage_background": "/images/aqa_migration_empires/unit_cover_empire_windrush.jpg",
+  "homepage_background": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
   "thematic_strands": [
     "Conquered and Conquerors (c790–c1500)",
     "Looking West: Atlantic Empire & Migrants (c1500–c1800)",
@@ -18430,7 +18430,8 @@ const UNIT_DATA = {
       "prologue_audio": "/audio/lessons/aqa_migration_empires/lesson_16_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
-  ]
+  ],
+  "cover_image_position": "center 45%"
 }
 ;
 

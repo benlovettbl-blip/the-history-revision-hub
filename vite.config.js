@@ -1545,7 +1545,7 @@ export default defineConfig({
             },
             {
               name: 'shared-runtime',
-              test: /(?:src[\\/]data[\\/](?:seo_routes|iconic_lesson_visuals|unit_titles)|src[\\/]engine[\\/](?:speech|video_utils|assets|share_utils|hero_launchpad|home_renderer)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
+              test: /(?:src[\\/]data[\\/](?:seo_routes|iconic_lesson_visuals|unit_titles|unit_hero_diptychs)|src[\\/]engine[\\/](?:speech|video_utils|assets|share_utils|hero_launchpad|home_renderer)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
               priority: 95,
             },
             {

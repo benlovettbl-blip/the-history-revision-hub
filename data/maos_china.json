@@ -14,7 +14,7 @@
   "enquiry": "From Civil War Victory & State Control to the Great Leap Forward, Cultural Revolution & Daily Life (1945–76)",
   "desc": "Complete 16-enquiry Edexcel 1HI0/32 course covering Communist victory in the Civil War, 1950s consolidation, Agrarian Reform, Five-Year Plans and Great Famine, the Cultural Revolution, and daily life under Mao.",
   "cover_image": "/images/maos_china/cover_unit_maos_china.jpg",
-  "homepage_background": "/images/maos_china/cover_kt3_cultural_rev.jpg",
+  "homepage_background": "/images/maos_china/l10_b4_yongan_sign_smashed_1966.jpg",
   "cover_caption": "Chairman Mao Zedong proclaiming the founding of the People’s Republic of China at Tiananmen Gate, 1 October 1949 (Public Domain).",
   "textbooks": [
     {
@@ -22050,5 +22050,5 @@
     "assessment_focus": "Paper 3 (30% of GCSE): Q1 Inference (4m), Q2 Explain Why (12m), Q3a Utility (8m), Q3b–c Interpretations Difference & Why (4m + 4m), Q3d Evaluation (16m + 4 SPaG).",
     "chronology_fence": "Strictly aligned to Edexcel 1945–1976 specification bounds (brief pre-1945 Civil War/Yan’an background only; post-1976 reforms noted strictly as post-Gang-of-Four closure)."
   },
-  "cover_image_position": "center 22%"
+  "cover_image_position": "center 35%"
 }

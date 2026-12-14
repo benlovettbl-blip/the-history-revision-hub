@@ -21,7 +21,7 @@ export default {
   "bg": "rgba(124, 58, 237, 0.1)",
   "cover_image": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
   "cover_caption": "Marble portrait bust of Queen Cleopatra VII Philopator wearing the royal Hellenistic diadem and melon hairstyle (c. 40–30 BC, Altes Museum, Berlin).",
-  "homepage_background": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+  "homepage_background": "/images/ocr_ancient/cleo_edfu_temple.jpg",
   "groupings": [
     {
       "prefix": "KT1",
@@ -17983,5 +17983,6 @@ export default {
       "time_minutes": 45,
       "spag_marks": 0
     }
-  ]
+  ],
+  "cover_image_position": "center 45%"
 };

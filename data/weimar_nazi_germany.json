@@ -2,7 +2,7 @@
   "specification_file": "/data/weimar_nazi_germany_spec.json",
   "title": "Paper 3: Weimar and Nazi Germany, 1918-39",
   "enquiry_question": "From Democracy to Dictatorship: How did Hitler destroy the Weimar Republic?",
-  "homepage_background": "/images/bg_weimar_nazi_germany.jpg",
+  "homepage_background": "/images/weimar_assembly_1919.jpg",
   "category": "GCSE",
   "desc": "Paper 3",
   "enquiry": "From Democracy to Dictatorship: How did Hitler destroy the Weimar Republic?",
@@ -35137,5 +35137,6 @@
     "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 3 Option 31: Weimar and Nazi Germany, 1918–39.",
     "disciplinary_threads": "Source Inference (4m), Causation 'Explain why' (12m), Source Utility (8m), How Interpretations Differ (4m), Why Interpretations Differ (4m), and Evaluate Interpretation 'How far do you agree' (16m + 4 SPaG).",
     "non_specialist_summary": "This Modern Depth study traces four tightly connected phases: Weimar's fragile birth, crises, and Stresemann recovery (1918–29, KT1), Hitler's rise from Munich fringe agitator to legal Chancellor amid the Great Depression and conservative elite intrigue (1919–33, KT2), the construction of the Nazi police-and-propaganda dictatorship (1933–39, KT3), and everyday social, economic, youth, gender, and racial policy inside pre-war Nazi Germany (1933–39, KT4). Non-specialists must enforce Edexcel's strict chronological cut-off of August 1939—pupils gain zero credit for drifting into Second World War battles, wartime rationing, 1940s resistance plots, or Holocaust death camps—and train classes to separate Section B primary Source Utility (8m) from historians' Interpretations (4m + 4m + 16m + 4 SPaG)."
-  }
+  },
+  "cover_image_position": "center 48%"
 }

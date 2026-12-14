@@ -19,7 +19,7 @@
   "bg": "rgba(180, 83, 9, 0.1)",
   "cover_image": "/images/american_west/unit_cover_promontory_1869.jpg",
   "cover_caption": "Union Pacific and Central Pacific engineers shaking hands at the laying of the last rail at Promontory Summit, Utah on 10 May 1869 (photographed by Andrew J. Russell, Yale University Libraries), binding Atlantic to Pacific while bisecting Indigenous Plains homelands.",
-  "homepage_background": "/images/american_west/unit_cover_promontory_1869.jpg",
+  "homepage_background": "/images/american_west/l01_banner_lakota_camp.jpg",
   "thematic_strands": [
     {
       "id": "indigenous_peoples",
@@ -17746,5 +17746,6 @@
       "prologue_audio": "/audio/lessons/american_west/lesson_12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
-  ]
+  ],
+  "cover_image_position": "center 52%"
 }

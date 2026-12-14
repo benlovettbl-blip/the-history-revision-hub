@@ -15,7 +15,7 @@
   ],
   "cover_image": "/images/interwar_ww2/l03_b3_spitfire_raf.jpg",
   "cover_image_secondary": "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
-  "homepage_background": "/images/interwar_ww2/l03_b3_spitfire_raf.jpg",
+  "homepage_background": "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
   "cover_caption": "Dual-Perspective Archival Diptych: RAF Fighter Command Spitfire pilot and ground crew (1940, left) paired with Indian Army Fourteenth Army volunteers in Burma (1944, right) — Imperial War Museums.",
   "edition": "2026.1",
   "keyStage": "KS3",
@@ -8925,5 +8925,6 @@
       "pronunciation": "ˈpɒtsdæm ˈkɒnfərəns",
       "definition": "The July 1945 summit near Berlin where Truman, Stalin, and Attlee clashed over post-war Europe as atomic weapons were tested."
     }
-  ]
+  ],
+  "cover_image_position": "center 14%"
 }

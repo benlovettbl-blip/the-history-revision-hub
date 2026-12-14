@@ -21,7 +21,7 @@ window.UNIT_DATA = {
   "bg": "linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #b45309 100%)",
   "cover_image": "/images/aqa_america_opportunity/unit_cover_america_opportunity.jpg",
   "cover_caption": "Quarter of a million citizens converging on Washington DC in August 1963 to claim civil rights, jobs, and equality in modern America (NARA, Public Domain).",
-  "homepage_background": "/images/aqa_america_opportunity/unit_cover_america_opportunity.jpg",
+  "homepage_background": "/images/aqa_america_opportunity/l10_src_c_selma_march_1965.jpg",
   "thematic_strands": [
     {
       "id": "boom_divide",
@@ -15816,5 +15816,6 @@ window.UNIT_DATA = {
       "prologue_audio": "/audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l12_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
-  ]
+  ],
+  "cover_image_position": "center 52%"
 };

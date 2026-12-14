@@ -370,26 +370,37 @@ export function renderDashboard() {
     const positionFallbacks = {
       the_shoah: 'center 20%',
       monarchy_religion_power: 'center 12%',
-      first_british_empire: 'center 35%',
-      medieval_england: 'center 30%',
+      first_british_empire: 'center 52%',
+      medieval_england: 'center 38%',
       eee: 'center 10%',
-      crime_punishment: '24% 38%',
-      edexcel_medicine: 'center 22%',
+      crime_punishment: 'center 32%',
+      edexcel_medicine: 'center 42%',
       cme_new: 'center 18%',
       great_war: 'center 52%',
       great_war_part2: 'center 25%',
-      interwar_ww2: 'center 25%',
+      interwar_ww2: 'center 14%',
       medieval_world_connected: 'center 35%',
       age_of_revolutions: 'center 35%',
-      australia: 'center 70%',
-      weimar_nazi_germany: 'center 20%',
+      australia: 'center 50%',
+      weimar_nazi_germany: 'center 48%',
       russia_soviet_union: 'center 25%',
-      maos_china: 'center 20%',
+      maos_china: 'center 35%',
       usa: 'center 22%',
       cold_war: 'center 25%',
-      post_war_britain: 'center 20%',
-      us_civil_rights: 'center 25%',
+      post_war_britain: 'center 48%',
+      us_civil_rights: 'center 45%',
       ks2_crime_and_punishment: '24% 38%',
+      ks2_romans: 'center 50%',
+      american_west: 'center 52%',
+      aqa_america_opportunity: 'center 52%',
+      aqa_conflict_asia: 'center 85%',
+      aqa_elizabethan_england: 'center 48%',
+      aqa_migration_empires: 'center 45%',
+      aqa_norman_england: 'center 45%',
+      ocr_cleopatra: 'center 45%',
+      ocr_foundations_of_rome: 'center 52%',
+      richard_and_john: 'center 38%',
+      water_and_sanitation: 'center 45%',
     };
     const bgPos = String(unit.cover_image_position || positionFallbacks[unit.id] || 'center 22%').replace(/\bcentre\b/gi, 'center');
 
@@ -447,18 +458,17 @@ export function renderDashboard() {
     const isSolemnOverture = hasOverture && SOLEMN_ATROCITY_UNITS.has(unit.id);
     const trailerBadgeHtml = hasOverture
       ? isSolemnOverture
-        ? `<span class="module-card-trailer-badge is-solemn" title="Includes Solemn Archival Context Introduction" style="position: absolute; bottom: 7px; right: 7px; z-index: 10; display: inline-flex; align-items: center; gap: 4px; background: rgba(15, 23, 42, 0.9); color: #e2e8f0; border: 1px solid rgba(148, 163, 184, 0.52); font-size: 0.58rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,0.4); backdrop-filter: blur(4px); pointer-events: none;"><i class="fa-solid fa-headphones" style="font-size: 0.54rem;" aria-hidden="true"></i><span>Archival Context</span></span>`
-        : `<span class="module-card-trailer-badge" title="Includes Scored Unit Trailer" style="position: absolute; bottom: 7px; right: 7px; z-index: 10; display: inline-flex; align-items: center; gap: 4px; background: rgba(15, 23, 42, 0.88); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.5); font-size: 0.6rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,0.4); backdrop-filter: blur(4px); pointer-events: none;"><i class="fa-solid fa-play" style="font-size: 0.54rem;" aria-hidden="true"></i><span>Trailer</span></span>`
+        ? `<span class="module-card-trailer-badge is-solemn" title="Includes Solemn Archival Context Introduction"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>Archival Context</span></span>`
+        : `<span class="module-card-trailer-badge" title="Includes Scored Unit Trailer"><i class="fa-solid fa-play" aria-hidden="true"></i><span>Trailer</span></span>`
       : '';
     const cardImgHtml = imageUrl
       ? `
-        <div class="module-card-img" style="position: relative; height: 130px; overflow: hidden; background: #0a101f; margin: -12px -12px 10px -12px; border-bottom: 1px solid var(--border-glass, #e2e8f0); flex-shrink: 0;">
+        <div class="module-card-img">
           <img src="${thumbUrl}" width="320" height="180" alt="" aria-hidden="true"${bgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: ${bgPos}; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
           <img src="${thumbUrl}" width="320" height="180" alt="" aria-hidden="true"${imgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${bgPos}';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
-          ${trailerBadgeHtml}
         </div>
       `
-      : `<div class="module-card-img" style="position: relative; height: 130px; background: var(--primary); margin: -12px -12px 10px -12px;">${trailerBadgeHtml}</div>`;
+      : `<div class="module-card-img" style="background: var(--primary);"></div>`;
 
     const isPinned = pinnedSet.has(unit.id);
     const pinBtnHtml = !isLockedKs2Dash
@@ -478,10 +488,12 @@ export function renderDashboard() {
 
     return `
       <div class="module-card ${isUnlocked ? '' : 'locked'}" data-year="${meta.year || ''}" data-era="${meta.eraGroup || ''}" data-paper="${meta.paper || ''}" data-stage="${meta.stage}" style="animation-delay: ${index * 0.04}s; cursor: pointer; position: relative; ${cardTopBorder}" data-action="launch-subapp" data-unit="${unit.id}">
-        <span class="module-card-corner-badge" style="position: absolute; top: 7px; left: 7px; z-index: 10; background: ${cardBadgeBg}; color: #ffffff; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.25); backdrop-filter: blur(4px);">
-          ${badgeText}
-        </span>
-        ${pinBtnHtml}
+        <div class="module-card-top-meta">
+          <span class="module-card-corner-badge" style="background: ${cardBadgeBg};">
+            ${badgeText}
+          </span>
+          ${pinBtnHtml}
+        </div>
         ${cardImgHtml}
         <div class="module-card-body" style="position: relative; z-index: 2; padding: 0; flex-grow: 1; display: flex; flex-direction: column; min-width: 0;">
           <div style="flex-grow: 1; min-width: 0;">
@@ -490,8 +502,9 @@ export function renderDashboard() {
             <p style="margin: 0; font-size: 0.77rem; line-height: 1.38; color: var(--text-muted, #64748b); font-style: italic; min-height: 4.15em;" title="${displayEnquiry}">"${displayEnquiry}"</p>
           </div>
           <div class="module-card-footer" style="margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border-glass, #e2e8f0); display: flex; align-items: center; justify-content: space-between; font-size: 0.74rem; position: relative; z-index: 2;">
-            <span style="color: var(--text-muted, #64748b); font-size: 0.72rem; font-weight: 600;">
-              ${(unit.lessons && unit.lessons.length) ? `${unit.lessons.length} Lessons` : 'Enquiry Unit'}
+            <span class="module-card-footer-meta">
+              <span>${(unit.lessons && unit.lessons.length) ? `${unit.lessons.length} Lessons` : 'Enquiry Unit'}</span>
+              ${trailerBadgeHtml}
             </span>
             <span class="module-launch-link" style="font-weight: 700; color: ${launchColor}; display: inline-flex; align-items: center; gap: 4px; font-size: 0.75rem;">
               <span>Explore</span>
@@ -620,10 +633,12 @@ export function renderDashboard() {
       const lhHero = getAssetUrl('/units/ks2_local_history_detective/assets/banner_unit_hero.jpg', 'ks2_local_history_detective');
       html += `
         <div class="module-card" data-year="7" data-era="ks3-early" data-bridge-local="true" data-stage="ks3" style="animation-delay: ${ks3Units.length * 0.04}s; cursor: pointer; position: relative; border-top: 3.5px solid #0f766e;" data-action="launch-subapp" data-unit="ks2_local_history_detective">
-          <span class="module-card-corner-badge" style="position: absolute; top: 7px; left: 7px; z-index: 10; background: rgba(17, 94, 89, 0.95); color: #ffffff; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.25); backdrop-filter: blur(4px);">
-            KS3 &bull; Statutory Local Study
-          </span>
-          <div class="module-card-img" style="position: relative; height: 130px; overflow: hidden; background: #0a101f; margin: -12px -12px 10px -12px; border-bottom: 1px solid var(--border-glass, #e2e8f0); flex-shrink: 0;">
+          <div class="module-card-top-meta">
+            <span class="module-card-corner-badge" style="background: rgba(17, 94, 89, 0.95);">
+              KS3 &bull; Statutory Local Study
+            </span>
+          </div>
+          <div class="module-card-img">
             <img src="${lhThumb}" width="320" height="180" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${lhHero}';" style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: center 42%; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
             <img src="${lhThumb}" width="320" height="180" alt="" aria-hidden="true" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${lhHero}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='center 42%';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
           </div>
