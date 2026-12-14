@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-14T12:39:21.568Z",
+  "updatedAt": "2026-12-14T13:10:35.110Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -4008,11 +4008,11 @@
       "uploadedAt": "2026-12-13T19:15:31.051Z"
     },
     "pdfs/first_british_empire_textbook.pdf": {
-      "sha256": "4e50b1a41a0ee325dee45634f69eb1a8e1922383232dd0c62d570ef571c9fa30",
-      "md5": "869ab478d41aa8387839b28f0cd15033",
-      "bytes": 3090715,
-      "mtimeMs": 1797105238215,
-      "uploadedAt": "2026-12-12T19:55:34.583Z"
+      "sha256": "433755faafec61988e1e8b79f09aad7e29a30c5cede5c0c0469b0cb00d84dac4",
+      "md5": "f0b417369eaf63bc0b30f476d05e47d5",
+      "bytes": 3609056,
+      "mtimeMs": 1797253202477,
+      "uploadedAt": "2026-12-14T13:00:30.824Z"
     },
     "pdfs/first_british_empire/first_british_empire_lesson_02_workbook.pdf": {
       "sha256": "7879be93dec935cf55de7745796b87b738d69a0787f1e2ce9f781d00726fdba4",

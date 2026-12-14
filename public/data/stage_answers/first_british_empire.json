@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "The East India Company began in 1600 as a private London trading firm, not a branch of the British army or government.",
-        "prose_hash": "9a00bd7318",
-        "prose_fp": "68e4c2a2",
+        "prose_hash": "6cb59ddf34",
+        "prose_fp": "04d5b964",
         "question_hash": "1f200dca3a"
       },
       {
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Seventeenth-century Company factories were walled coastal warehouses run by trading agents, not industrial steam mills with machines.",
-        "prose_hash": "9b40260855",
-        "prose_fp": "a9d0196d",
+        "prose_hash": "6b2df11493",
+        "prose_fp": "702c4d85",
         "question_hash": "1ee0b824d7"
       },
       {
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "Siraj ud-Daulah did not attack Calcutta for no reason—he marched to stop a foreign firm mounting illegal cannons inside his province.",
-        "prose_hash": "26c2e478f4",
-        "prose_fp": "324350a4",
+        "prose_hash": "563b0a274a",
+        "prose_fp": "c810d9d5",
         "question_hash": "6bac79b1b6"
       },
       {
@@ -178,13 +178,13 @@
           }
         ],
         "watch_out": "Plassey was won mainly through secret bribery, Bengali banker backing, and Mir Jafar's treason rather than larger British numbers.",
-        "prose_hash": "229f0eec26",
-        "prose_fp": "813b8f9d",
+        "prose_hash": "983fb44ae0",
+        "prose_fp": "f2915efd",
         "question_hash": "8d0ebc20ef"
       },
       {
         "stage": 5,
-        "prose_hash": "dd5fa6f661",
+        "prose_hash": "41d21aec91",
         "question_hash": "3a4832025e",
         "passage": [
           {
@@ -225,13 +225,13 @@
           }
         ],
         "watch_out": "The 1770 Bengal famine was not caused by drought alone—Company collectors kept stripping land taxes from starving villages.",
-        "prose_fp": "9f335ed5"
+        "prose_fp": "4c1e22c9"
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "1c539678bf",
+        "prose_hash": "335197e5dc",
         "question_hash": "5ed99ab467",
         "passage": [
           {
@@ -272,7 +272,7 @@
           }
         ],
         "watch_out": "Triangular trade did not enrich only Caribbean planters—British factories, shipbuilders, banks, and port cities profited from every leg.",
-        "prose_fp": "24a30d2e"
+        "prose_fp": "29fcad35"
       },
       {
         "stage": 2,
@@ -315,8 +315,8 @@
           }
         ],
         "watch_out": "British slave trading was not run only by rogue pirates—the Stuart royal family personally led and profited from the Royal African Company.",
-        "prose_hash": "e5b4a8d9b9",
-        "prose_fp": "bfb28e6b",
+        "prose_hash": "a6c0a62a5e",
+        "prose_fp": "e10f3b48",
         "question_hash": "196f983057"
       },
       {
@@ -360,13 +360,13 @@
           }
         ],
         "watch_out": "Captive Africans were not passive on the Middle Passage—crews used nets and heavy chains precisely because shipboard revolts were frequent.",
-        "prose_hash": "13a07ab148",
-        "prose_fp": "650654b7",
+        "prose_hash": "5cee15380f",
+        "prose_fp": "8fe75156",
         "question_hash": "1d5ec65dc3"
       },
       {
         "stage": 4,
-        "prose_hash": "752178d4a2",
+        "prose_hash": "dd30b4f009",
         "question_hash": "11f57f7664",
         "passage": [
           {
@@ -407,11 +407,11 @@
           }
         ],
         "watch_out": "Lord Mansfield's 1772 Somerset ruling stopped forced removal onto slave ships from England, but it did not end slavery across the empire.",
-        "prose_fp": "24e7f41b"
+        "prose_fp": "d279a6d3"
       },
       {
         "stage": 5,
-        "prose_hash": "e632a5ec1f",
+        "prose_hash": "824917f38f",
         "question_hash": "317a399b32",
         "passage": [
           {
@@ -452,7 +452,7 @@
           }
         ],
         "watch_out": "The 1783 Zong hearing was an insurance dispute, not a murder trial—nobody was ever put on trial for killing the 133 captives.",
-        "prose_fp": "f00bf55b"
+        "prose_fp": "bba67610"
       }
     ],
     "lesson_3": [
@@ -497,8 +497,8 @@
           }
         ],
         "watch_out": "Jamaican Maroons did not wait for Europeans to free them—they freed themselves in 1655 and defended their towns for decades.",
-        "prose_hash": "e634bb37f5",
-        "prose_fp": "09da2d69",
+        "prose_hash": "a3383abe86",
+        "prose_fp": "7e6a5f36",
         "question_hash": "636d2c125f"
       },
       {
@@ -542,8 +542,8 @@
           }
         ],
         "watch_out": "Sugar estates were not simple farms—they ran like deadly early factories combining brutal field gangs with dangerous crushing machinery.",
-        "prose_hash": "2563a86778",
-        "prose_fp": "3c188edf",
+        "prose_hash": "8a27300ef7",
+        "prose_fp": "c799f525",
         "question_hash": "5c30ad75f9"
       },
       {
@@ -587,8 +587,8 @@
           }
         ],
         "watch_out": "Resistance did not mean only armed revolts—quiet daily sabotage and keeping West African culture alive fought slavery every single day.",
-        "prose_hash": "f10bbf1767",
-        "prose_fp": "53101b6c",
+        "prose_hash": "e739d34c12",
+        "prose_fp": "78bda9da",
         "question_hash": "a4201e5646"
       },
       {
@@ -632,8 +632,8 @@
           }
         ],
         "watch_out": "Queen Nanny was a real Asante military leader recorded in colonial letters, though British officials tried to dismiss her as a witch.",
-        "prose_hash": "b6274273ce",
-        "prose_fp": "0ed9918f",
+        "prose_hash": "8af739c6ca",
+        "prose_fp": "205ea05a",
         "question_hash": "a0990b92be"
       },
       {
@@ -677,8 +677,8 @@
           }
         ],
         "watch_out": "The 1739 treaty won real freedom for existing Maroons, yet its runaway clause also helped stabilise British plantation slavery.",
-        "prose_hash": "0f0562e620",
-        "prose_fp": "012bd0f8",
+        "prose_hash": "1f2da9cede",
+        "prose_fp": "492f9422",
         "question_hash": "a1163a82fb"
       }
     ],
@@ -724,8 +724,8 @@
           }
         ],
         "watch_out": "Winning the Seven Years' War actually weakened Britain's grip—defeating France meant colonists needed British troops less just as taxes rose.",
-        "prose_hash": "59fccfe845",
-        "prose_fp": "a1a17516",
+        "prose_hash": "d72d08175f",
+        "prose_fp": "d86283a9",
         "question_hash": "2bc2df84f5"
       },
       {
@@ -769,8 +769,8 @@
           }
         ],
         "watch_out": "Colonists did not protest only because stamps cost money—they feared any tax passed without elected colonial MPs would destroy self-rule.",
-        "prose_hash": "c5e3b1a3fa",
-        "prose_fp": "d516a67b",
+        "prose_hash": "456dbbb040",
+        "prose_fp": "61d658fe",
         "question_hash": "404c1a2165"
       },
       {
@@ -814,13 +814,13 @@
           }
         ],
         "watch_out": "Paul Revere's print was propaganda rather than a true record—it left out the snowballs, ice, and chaos to look like planned murder.",
-        "prose_hash": "62414144cd",
-        "prose_fp": "0ea9a151",
+        "prose_hash": "6656c5f761",
+        "prose_fp": "b946ac38",
         "question_hash": "cc395d8688"
       },
       {
         "stage": 4,
-        "prose_hash": "de82f9b349",
+        "prose_hash": "977fe316b3",
         "question_hash": "65799814d5",
         "passage": [
           {
@@ -861,7 +861,7 @@
           }
         ],
         "watch_out": "Colonists did not oppose the 1773 Tea Act because tea got dearer—it got cheaper, yet buying it meant accepting Parliament's right to tax.",
-        "prose_fp": "57216886"
+        "prose_fp": "24bee71e"
       },
       {
         "stage": 5,
@@ -904,8 +904,8 @@
           }
         ],
         "watch_out": "London passed the 1774 Coercive Acts to isolate Massachusetts, yet the harsh crackdown backfired by uniting the other colonies behind Boston.",
-        "prose_hash": "30f3eb41e9",
-        "prose_fp": "e60249a3",
+        "prose_hash": "b08978df28",
+        "prose_fp": "67a8e57d",
         "question_hash": "6aadf616c2"
       }
     ],
@@ -951,8 +951,8 @@
           }
         ],
         "watch_out": "Lord Dunmore was not an anti-slavery hero—his 1775 offer was a war tactic aimed only at rebel masters while Loyalists kept captives.",
-        "prose_hash": "181bc18374",
-        "prose_fp": "7d5cbb4a",
+        "prose_hash": "cca9157b36",
+        "prose_fp": "a75fffaf",
         "question_hash": "15c6f7f776"
       },
       {
@@ -996,13 +996,13 @@
           }
         ],
         "watch_out": "People in 1776 noticed this hypocrisy straight away—critics like Samuel Johnson immediately mocked slaveholders demanding liberty.",
-        "prose_hash": "c061eb7793",
-        "prose_fp": "6ab26e91",
+        "prose_hash": "ebb3a1662d",
+        "prose_fp": "04479036",
         "question_hash": "0a1c99a3f7"
       },
       {
         "stage": 3,
-        "prose_hash": "a02086bffe",
+        "prose_hash": "89b9fa0d4d",
         "question_hash": "9b02e95109",
         "passage": [
           {
@@ -1043,11 +1043,11 @@
           }
         ],
         "watch_out": "Saratoga mattered not just for one battle—it convinced France to join the war and forced Britain to defend its Caribbean sugar islands.",
-        "prose_fp": "741399db"
+        "prose_fp": "99889277"
       },
       {
         "stage": 4,
-        "prose_hash": "0f02a64abe",
+        "prose_hash": "e1ef0a04d8",
         "question_hash": "a44919d898",
         "passage": [
           {
@@ -1088,11 +1088,11 @@
           }
         ],
         "watch_out": "George Washington did not defeat Cornwallis alone—French Admiral de Grasse's 24 warships blocking the sea made Yorktown impossible to escape.",
-        "prose_fp": "6bed85aa"
+        "prose_fp": "6aa2a777"
       },
       {
         "stage": 5,
-        "prose_hash": "b29aa5f386",
+        "prose_hash": "23f2746da5",
         "question_hash": "4420f709ac",
         "passage": [
           {
@@ -1133,7 +1133,7 @@
           }
         ],
         "watch_out": "Freedom certificates saved 3,000 Black Loyalists from re-enslavement, yet broken land promises in Nova Scotia forced over 1,000 to sail to Sierra Leone.",
-        "prose_fp": "51648f79"
+        "prose_fp": "87d59055"
       }
     ],
     "lesson_6": [
@@ -1178,13 +1178,13 @@
           }
         ],
         "watch_out": "Thomas Clarkson collected trade samples as well as shackles so abolitionists could defeat pro-slavery profit arguments as well as moral ones.",
-        "prose_hash": "f2568308d4",
-        "prose_fp": "1d570ac1",
+        "prose_hash": "e229799fc2",
+        "prose_fp": "4ae7c936",
         "question_hash": "ae0cb22172"
       },
       {
         "stage": 2,
-        "prose_hash": "99edfc0bf0",
+        "prose_hash": "d1d7a70723",
         "question_hash": "73283d036c",
         "passage": [
           {
@@ -1225,7 +1225,7 @@
           }
         ],
         "watch_out": "Abolition was not pushed only by male MPs in Westminster—Black writers like Equiano and 300,000 boycotting households drove mass pressure.",
-        "prose_fp": "f60bf90b"
+        "prose_fp": "f28e78bf"
       },
       {
         "stage": 3,
@@ -1268,8 +1268,8 @@
           }
         ],
         "watch_out": "Enslaved Africans in Saint-Domingue did not wait for European politicians to free them—they won their freedom on the battlefield first.",
-        "prose_hash": "e4ca52bede",
-        "prose_fp": "fb6312f1",
+        "prose_hash": "3929039440",
+        "prose_fp": "46ebe7f8",
         "question_hash": "201f912893"
       },
       {
@@ -1313,8 +1313,8 @@
           }
         ],
         "watch_out": "Britain invaded Saint-Domingue in 1793 to seize sugar wealth and keep slavery going—not to free captives—and suffered a massive defeat.",
-        "prose_hash": "6f712097a8",
-        "prose_fp": "9a453879",
+        "prose_hash": "4d452956c4",
+        "prose_fp": "890b30dc",
         "question_hash": "eb84427770"
       },
       {
@@ -1358,8 +1358,8 @@
           }
         ],
         "watch_out": "The 1807 Act banned the transatlantic slave trade on British ships, but it did NOT free enslaved people on British plantations.",
-        "prose_hash": "b7dfa36266",
-        "prose_fp": "355b45cb",
+        "prose_hash": "81d0ef1a47",
+        "prose_fp": "68fbabc2",
         "question_hash": "f6ca542371"
       }
     ],
@@ -1405,13 +1405,13 @@
           }
         ],
         "watch_out": "Stopping slave ships off West Africa did not free enslaved families already trapped on British plantations in the Caribbean.",
-        "prose_hash": "472b6f096f",
-        "prose_fp": "156692d2",
+        "prose_hash": "2ea86be3ed",
+        "prose_fp": "88121e7a",
         "question_hash": "a1394b72c3"
       },
       {
         "stage": 2,
-        "prose_hash": "9f7202d75e",
+        "prose_hash": "1f2bd73449",
         "question_hash": "22a76ea6cd",
         "passage": [
           {
@@ -1452,7 +1452,7 @@
           }
         ],
         "watch_out": "Sam Sharpe planned a peaceful general strike for wages first—it only turned into the Baptist War after estate buildings burned.",
-        "prose_fp": "84b12bc5"
+        "prose_fp": "abea20dd"
       },
       {
         "stage": 3,
@@ -1495,13 +1495,13 @@
           }
         ],
         "watch_out": "Parliament passed the 1833 Act only after Sam Sharpe's Jamaican uprising and the 1832 Reform Act broke sugar planters' political power.",
-        "prose_hash": "00431e1ec4",
-        "prose_fp": "3a44ae1f",
+        "prose_hash": "d0dfedfd60",
+        "prose_fp": "49b659ca",
         "question_hash": "5b6e4ac962"
       },
       {
         "stage": 4,
-        "prose_hash": "7dc1473e92",
+        "prose_hash": "cc0237fa38",
         "question_hash": "5e05d36ffd",
         "passage": [
           {
@@ -1542,7 +1542,7 @@
           }
         ],
         "watch_out": "The 1833 Act did not free adults immediately—only children under six went free in 1834 while adults worked unpaid under Apprenticeship.",
-        "prose_fp": "7fbdd4c8"
+        "prose_fp": "01b8257f"
       },
       {
         "stage": 5,
@@ -1585,8 +1585,8 @@
           }
         ],
         "watch_out": "Full legal freedom across the British Caribbean arrived on 1 August 1838—not in 1807 and not for adults in 1834.",
-        "prose_hash": "91b0ff4259",
-        "prose_fp": "0d6fcb33",
+        "prose_hash": "c83861f199",
+        "prose_fp": "7a393475",
         "question_hash": "b61adbdcc1"
       }
     ]

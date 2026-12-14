@@ -891,8 +891,8 @@ async function buildUnitHtml(cfg) {
       <div class="cover-editorial-masthead" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #ffffff; border-radius: 8px; padding: 10px 15px 9px 15px; border-bottom: 3.5px solid #d97706; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
         <div style="min-width: 0; flex: 1;">
           <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 2px;">
-            <span style="background: #fbbf24; color: #0f172a; font-size: 6.8pt; font-weight: 900; letter-spacing: 0.08em; padding: 1.5px 7px; border-radius: 3px; text-transform: uppercase;">${esc(cfg.period)}</span>
-            <span style="font-size: 7.2pt; font-weight: 800; letter-spacing: 0.09em; color: #bfdbfe; text-transform: uppercase;">${esc(cfg.unitKicker)}</span>
+            <span class="cover-period-pill" style="background: #fbbf24; color: #0f172a; font-size: 6.8pt; font-weight: 900; letter-spacing: 0.08em; padding: 1.5px 7px; border-radius: 3px; text-transform: uppercase;">${esc(cfg.period)}</span>
+            <span class="cover-unit-kicker" style="font-size: 7.2pt; font-weight: 800; letter-spacing: 0.09em; color: #bfdbfe; text-transform: uppercase;">${esc(cfg.unitKicker)}</span>
           </div>
           <h1 class="cover-h1" style="font-size: 21.5pt; line-height: 1.06; letter-spacing: 0.01em;">${esc(cfg.coverTitle)}</h1>
           <p class="cover-sub" style="margin-top: 3px; font-size: 9.2pt; color: #e2e8f0;">${esc(cfg.coverSubtitle)}</p>
@@ -907,22 +907,22 @@ async function buildUnitHtml(cfg) {
         cfg.overarchingEnquiry
           ? `
       <div style="background: #fffbeb; border: 1.5px solid #d97706; border-left: 5px solid #b45309; border-radius: 6px; padding: 5.5px 11px; margin-bottom: 6px; display: flex; align-items: center; gap: 9px;">
-        <span style="background: #b45309; color: #ffffff; font-size: 6.7pt; font-weight: 900; letter-spacing: 0.08em; padding: 2.5px 7px; border-radius: 3px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">Big Unit Enquiry</span>
+        <span class="cover-eq-pill" style="background: #b45309; color: #ffffff; font-size: 6.7pt; font-weight: 900; letter-spacing: 0.08em; padding: 2.5px 7px; border-radius: 3px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">Big Unit Enquiry</span>
         <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.2pt; font-weight: 700; font-style: italic; color: #0f172a; line-height: 1.2;">“${esc(cfg.overarchingEnquiry)}”</span>
       </div>`
           : ''
       }
 
-      <div style="display: grid; grid-template-columns: 0.92fr 1.12fr 1.12fr; gap: 7px; height: 56mm; margin-bottom: 6px;">
+      <div class="cover-triptych-grid" style="display: grid; grid-template-columns: 0.92fr 1.12fr 1.12fr; gap: 7px; height: 56mm; margin-bottom: 6px;">
         ${triptychPanels
           .map(
             (p) => `
         <div style="background: #0f172a; border: 1.5px solid #0f172a; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column;">
           <div style="position: relative; flex: 1; min-height: 0; overflow: hidden; background: ${p.bg || '#0b1120'};">
             <img src="${p.uri}" alt="${esc(p.tag)}" style="width: 100%; height: 100%; object-fit: ${p.fit || 'cover'}; object-position: ${p.pos || 'center center'}; display: block;" />
-            <span style="position: absolute; top: 4px; left: 4px; background: rgba(15, 23, 42, 0.88); color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.55); font-size: 5.8pt; font-weight: 900; letter-spacing: 0.06em; padding: 1.5px 5px; border-radius: 3px; text-transform: uppercase;">${esc(p.tag)}</span>
+            <span class="triptych-tag" style="position: absolute; top: 4px; left: 4px; background: rgba(15, 23, 42, 0.88); color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.55); font-size: 5.8pt; font-weight: 900; letter-spacing: 0.06em; padding: 1.5px 5px; border-radius: 3px; text-transform: uppercase;">${esc(p.tag)}</span>
           </div>
-          <div style="background: #0f172a; color: #f1f5f9; font-size: 6.2pt; line-height: 1.24; padding: 4px 6.5px; border-top: 1.5px solid #d97706;">
+          <div class="triptych-cap" style="background: #0f172a; color: #f1f5f9; font-size: 6.2pt; line-height: 1.24; padding: 4px 6.5px; border-top: 1.5px solid #d97706;">
             ${esc(p.caption)}
           </div>
         </div>`
@@ -2211,11 +2211,16 @@ async function buildUnitHtml(cfg) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
   <style>${css}${
-    ['water_and_sanitation', 'australia', 'eee'].includes(cfg.unitId)
+    ['water_and_sanitation', 'australia', 'eee', 'first_british_empire'].includes(cfg.unitId)
       ? `
     .page-cover .cover-top-bar,
     .page-cover .cover-top-bar *,
     .page-cover .cover-kicker,
+    .page-cover .cover-period-pill,
+    .page-cover .cover-unit-kicker,
+    .page-cover .cover-eq-pill,
+    .page-cover .triptych-tag,
+    .page-cover .triptych-cap,
     .page-cover .meta-chip,
     .page-cover .cover-art-cap,
     .page-cover .syn-tag,
@@ -2228,6 +2233,10 @@ async function buildUnitHtml(cfg) {
     .page:last-of-type .quiz-card-loc,
     .page:last-of-type .ftr {
       font-size: 7.55pt !important;
+    }
+    .page-cover .triptych-cap {
+      line-height: 1.2 !important;
+      padding: 3.5px 6px !important;
     }`
       : ''
   }</style>
