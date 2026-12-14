@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "CONFLICT IN THE MIDDLE EAST • 1945–1995",
     "title": "Why has peace proved so difficult to achieve in the Middle East?",
-    "tagline": "Three Key Topics • Six Museum Mysteries • You Decide"
+    "tagline": "Three Key Topics • 1945–1995 • You Decide"
   },
   "scorePrompt": "Create a 105-second strictly instrumental deeply dignified, balanced BBC geopolitical documentary trailer score for Conflict in the Middle East (1945–1995). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh synth braaams, NO partisan clichés. Three-act dynamic arc in D minor: Act 1 (0:00–0:24) opens sparse and reflective at 68 BPM with warm acoustic solo cello and restrained plucked oud in balanced strings dialogue; Act 2 (0:24–1:14) introduces taut diplomatic tension with layered low strings, subtle muted frame-drum pulse, and measured rhythmic momentum at 86 BPM without triumphalism; Act 3 (1:14–1:45) drops percussion cleanly to quiet reflection, leaving intimate solo cello and felt piano settling onto a poised open-fifth final resolution. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
     "question": "Before we open Key Topic 1: What really drove conflict and peacemaking between 1945 and 1995—great-power diplomacy and formal treaties from above, or local survival, economic leverage, and grassroots identity from below?",
-    "tip": "Pick one archival scene or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Keep testing your verdict across all three Key Topics before unlocking the Unexpected Museum.",
-    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "tip": "Pick one archival scene or historical artefact you just glimpsed in the trailer and tell your partner your 60-second instinct. Keep testing your verdict across all three Key Topics.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "museumCta": {
       "unitId": "cme_new",
-      "label": "Preview the 6 Museum Objects"
+      "label": "Bonus: Unit Museum"
     },
     "keyTopics": [
       {
@@ -107,8 +107,8 @@
     },
     {
       "id": "b4",
-      "label": "4. Museum Mystery #2",
-      "eraBadge": "MUSEUM MYSTERY #2 • 1948",
+      "label": "4. The 1948 Banknote",
+      "eraBadge": "STATEHOOD • AUGUST 1948",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "crisp, thoughtful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
@@ -121,15 +121,15 @@
         },
         {
           "image": "/images/cme_new/museum/cme_museum_02_anglo_palestine_500_mils_1948.jpg",
-          "label": "Museum Mystery #2",
+          "label": "Tel Aviv Banknote • Aug 1948",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
-      "text": "Statehood meant more than speeches. Inside your unit museum sits this August 1948 Tel Aviv banknote—nowhere does it print ‘State of Israel’. Why?",
-      "ttsText": "Statehood meant more than speeches. Inside your unit museum sits this August nineteen forty-eight Tel Aviv banknote—nowhere does it print State of Israel. Why?"
+      "text": "Statehood meant more than speeches. Look closely at this August 1948 Tel Aviv banknote—nowhere does it print ‘State of Israel’. Why?",
+      "ttsText": "Statehood meant more than speeches. Look closely at this August nineteen forty-eight Tel Aviv banknote—nowhere does it print State of Israel. Why?"
     },
     {
       "id": "b5",
@@ -151,8 +151,8 @@
     },
     {
       "id": "b6",
-      "label": "6. Museum Mystery #3",
-      "eraBadge": "MUSEUM MYSTERY #3 • 1956–67",
+      "label": "6. UN Peacekeepers",
+      "eraBadge": "SINAI & GAZA • 1956–67",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
@@ -188,7 +188,7 @@
     },
     {
       "id": "b8",
-      "label": "8. 1973 & Museum Mystery #4",
+      "label": "8. 1973 & Oil Shock",
       "eraBadge": "YOM KIPPUR WAR • 1973–74",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
@@ -202,7 +202,7 @@
         },
         {
           "image": "/images/cme_new/museum/cme_museum_04_us_gas_rationing_stamps_1974.jpg",
-          "label": "Museum Mystery #4",
+          "label": "US Petrol Coupon • Jan 1974",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -214,7 +214,7 @@
     },
     {
       "id": "b9",
-      "label": "9. Uprising & Museum Mystery #6",
+      "label": "9. Uprising & Identity",
       "eraBadge": "CAMP DAVID TO INTIFADA • 1978–87",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
@@ -228,7 +228,7 @@
         },
         {
           "image": "/images/cme_new/museum/cme_museum_06_palestinian_intifada_thobe_1980s.jpg",
-          "label": "Museum Mystery #6",
+          "label": "Embroidered Thobe • 1980s",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -240,8 +240,8 @@
     },
     {
       "id": "b10",
-      "label": "10. The Six Objects",
-      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "label": "10. Fragile Peace, 1993–95",
+      "eraBadge": "OSLO ACCORDS • 1993–1995",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "calm, hushed, intensely focused British female curator slowing down into a mystery, clear steady broadcast volume, zero whispering",
@@ -254,8 +254,8 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Even Oslo’s 1993 handshake faltered by 1995. Six real objects wait inside your unit museum—and none agree with a simple story.",
-      "ttsText": "Even Oslo’s nineteen ninety-three handshake faltered by nineteen ninety-five. Six real objects wait inside your unit museum—and none agree with a simple story."
+      "text": "Even Oslo’s 1993 handshake faltered by 1995. From emergency banknotes to ration coupons and stitched fabric, the evidence refuses any one-sided answer.",
+      "ttsText": "Even Oslo’s nineteen ninety-three handshake faltered by nineteen ninety-five. From emergency banknotes to ration coupons and stitched fabric, the evidence refuses any one-sided answer."
     },
     {
       "id": "b11",
@@ -267,13 +267,13 @@
       "image": "/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.65,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 48,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So did great-power diplomacy shape the Middle East—or did local survival and identity force every turn? Three Key Topics, six objects—you decide."
+      "text": "So did great-power diplomacy shape the Middle East—or did local survival and identity force every turn? Three Key Topics—you decide."
     }
   ]
 }

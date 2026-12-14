@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "THE COLD WAR & GLOBAL FLASHPOINTS • 1945–1991",
     "title": "How did ideological rivalry divide the globe—and was the ‘Cold War’ ever truly cold?",
-    "tagline": "Seven Enquiries • Six Museum Mysteries • You Decide"
+    "tagline": "Seven Enquiries • 1945–1991 • You Decide"
   },
   "scorePrompt": "Create a 115-second strictly instrumental BBC espionage and geopolitical chamber documentary trailer score for the Cold War (1945–1991). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in D minor: Act 1 (0:00–0:26) opens eerie, sparse, and questioning at 70 BPM with plucked upright double bass, brooding solo cello, and restrained muted upright piano chords; Act 2 (0:26–1:22) enters with subtle sonar-like pulsing strings, crisp dry percussion, and taut rhythmic momentum accelerating steadily to 92 BPM; Act 3 (1:22–1:55) drops percussion cleanly to near-silence before a haunting open solo cello and restrained piano resolution settles onto a deep, open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
     "question": "Before we open Enquiry 1: Was 1945–1991 really a quiet ‘Long Peace’ where deterrence kept direct war at bay—or a global conflict of daily fear, proxy bloodshed, and rival survival?",
-    "tip": "Pick one archival scene or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all seven enquiries and unlock the Unexpected Museum.",
-    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "tip": "Pick one archival scene or everyday clue you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all seven enquiries.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "museumCta": {
       "unitId": "cold_war",
-      "label": "Preview the 6 Museum Objects"
+      "label": "Bonus: Unit Museum"
     },
     "enquiries": [
       {
@@ -126,8 +126,8 @@
     },
     {
       "id": "b4",
-      "label": "4. Museum Mystery #1",
-      "eraBadge": "MUSEUM MYSTERY #1",
+      "label": "4. Parcels Over Berlin",
+      "eraBadge": "BERLIN AIRLIFT • 1948–49",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
@@ -140,15 +140,15 @@
         },
         {
           "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
-          "label": "Museum Mystery #1",
+          "label": "CARE Parcel • 1948",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
-      "text": "When Stalin blockaded Berlin, Allied planes kept two million alive. Inside your unit museum sits a box stamped CARE. Why ship groceries?",
-      "ttsText": "When Stalin blockaded Berlin, Allied planes kept two million alive. Inside your unit museum sits a box stamped Care. Why ship groceries?"
+      "text": "When Stalin blockaded Berlin, Allied planes kept two million alive—even dropping cardboard boxes stamped CARE. Why fight a Cold War with groceries?",
+      "ttsText": "When Stalin blockaded Berlin, Allied planes kept two million alive—even dropping cardboard boxes stamped Care. Why fight a Cold War with groceries?"
     },
     {
       "id": "b5",
@@ -170,8 +170,8 @@
     },
     {
       "id": "b6",
-      "label": "6. Museum Mystery #2",
-      "eraBadge": "MUSEUM MYSTERY #2",
+      "label": "6. Fallout Shelters",
+      "eraBadge": "NUCLEAR FEAR • 1961–62",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
@@ -205,7 +205,7 @@
     },
     {
       "id": "b8",
-      "label": "8. Museum Mystery #3",
+      "label": "8. Vietnam & Tyre Sandals",
       "eraBadge": "VIETNAM • c. 1966",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
@@ -219,7 +219,7 @@
         },
         {
           "image": "/images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg",
-          "label": "Museum Mystery #3",
+          "label": "Tyre Sandals • c. 1966",
           "objectPosition": "50% 42%",
           "fit": "contain"
         }
@@ -230,7 +230,7 @@
     },
     {
       "id": "b9",
-      "label": "9. 1989 & Museum Mystery #5",
+      "label": "9. Berlin, November 1989",
       "eraBadge": "BERLIN • NOVEMBER 1989",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
@@ -244,7 +244,7 @@
         },
         {
           "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
-          "label": "Museum Mystery #5",
+          "label": "Berlin Wall Slab • 1989",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -256,8 +256,8 @@
     },
     {
       "id": "b10",
-      "label": "10. The Six Objects",
-      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "label": "10. Peace for All Mankind?",
+      "eraBadge": "APOLLO 11 • JULY 1969",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "calm, hushed, intensely focused British female curator slowing down into a mystery, clear steady normal broadcast volume, zero whispering",
@@ -271,7 +271,7 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Six real objects wait inside your unit museum—even a Moon plaque claiming peace for all mankind. None fit the tidy story."
+      "text": "Even the Moon carried a steel plaque claiming peace for all mankind—planted at the height of a nuclear arms race. Nothing in this era is quite what it seems."
     },
     {
       "id": "b11",
@@ -283,14 +283,14 @@
       "image": "/images/upgraded/ks3-modern/cw_l7_banner_crossroads_baker_1946.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.62,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 48,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So how did rivalry divide the globe—and was 1945 to 1991 ever a ‘Long Peace’? Seven enquiries, six objects—you decide.",
-      "ttsText": "So how did rivalry divide the globe—and was nineteen forty-five to nineteen ninety-one ever a Long Peace? Seven enquiries, six objects—you decide."
+      "text": "So how did rivalry divide the globe—and was 1945 to 1991 ever a ‘Long Peace’? Across seven enquiries, you decide.",
+      "ttsText": "So how did rivalry divide the globe—and was nineteen forty-five to nineteen ninety-one ever a Long Peace? Across seven enquiries, you decide."
     }
   ]
 }

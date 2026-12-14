@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "WATER & SANITATION THROUGH TIME • c. AD 43–PRESENT",
     "title": "Why did it take nearly two millennia to clean up Britain—and what really forced change?",
-    "tagline": "Six Enquiries • Six Museum Mysteries • You Decide"
+    "tagline": "Six Enquiries • Roman Britain to Present • You Decide"
   },
   "scorePrompt": "Create a 105-second strictly instrumental luminous BBC science-and-history documentary three-act trailer score tracing two millennia of water and public health in Britain. Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in D minor lifting warmly to F major: Act 1 (0:00–0:26) opens luminous and curious at 74 BPM with warm bowed strings and a subtle rippling marimba and acoustic harp water-pulse motif; Act 2 (0:26–1:14) enters with gentle forward momentum—a crisp chamber percussion pulse, rhythmic cello ostinato, and purposeful woodwind and string motion accelerating softly to 94 BPM; Act 3 (1:14–1:45) drops percussion cleanly to a reflective solo cello and felt piano bed before swelling warmly and resolving on an open, luminous sustained chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
     "question": "Before we open Enquiry 1: What really drove clean water and public health in Britain—grand engineering and government laws from above, or everyday habits, medical beliefs, and scientific street proof?",
-    "tip": "Pick one archival plate or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all six enquiries and unlock the Unexpected Museum.",
-    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "tip": "Pick one archival plate or everyday artefact you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all six enquiries.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "museumCta": {
       "unitId": "water_and_sanitation",
-      "label": "Preview the 6 Museum Objects"
+      "label": "Bonus: Unit Museum"
     },
     "enquiries": [
       {
@@ -121,8 +121,8 @@
     },
     {
       "id": "b4",
-      "label": "4. Museum Mystery #1",
-      "eraBadge": "MUSEUM MYSTERY #1",
+      "label": "4. Curved Roman Bronze",
+      "eraBadge": "ROMAN BATHING • 1ST–2ND C.",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
@@ -135,14 +135,14 @@
         },
         {
           "image": "/images/water_and_sanitation/museum_01_roman_bronze_strigil_met.jpg",
-          "label": "Museum Mystery #1",
+          "label": "Roman Bronze Strigil",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
-      "text": "Stone frontier latrines flushed waste away—yet inside your unit museum sits this curved bronze tool, with no sponge or soap. What was it for?"
+      "text": "Stone frontier latrines flushed waste away—yet Roman bathers also carried this curved bronze blade, with no sponge or soap. What was it for?"
     },
     {
       "id": "b5",
@@ -163,8 +163,8 @@
     },
     {
       "id": "b6",
-      "label": "6. Museum Mystery #2",
-      "eraBadge": "MUSEUM MYSTERY #2",
+      "label": "6. Medieval Handwashing",
+      "eraBadge": "MEDIEVAL HALLS • c. 1250–1300",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
@@ -199,7 +199,7 @@
     },
     {
       "id": "b8",
-      "label": "8. Museum Mystery #3",
+      "label": "8. Plague Pomanders",
       "eraBadge": "GREAT PLAGUE • 1665",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
@@ -213,7 +213,7 @@
         },
         {
           "image": "/images/water_and_sanitation/museum_03_early_modern_pomanders_wellcome.jpg",
-          "label": "Museum Mystery #3",
+          "label": "Silver Pomander • 17th C.",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -239,7 +239,7 @@
         },
         {
           "image": "/images/water_and_sanitation/museum_04_pewter_chamber_pot_wellcome.jpg",
-          "label": "Museum Mystery #4",
+          "label": "Pewter Chamber Pot • 18th C.",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -250,8 +250,8 @@
     },
     {
       "id": "b10",
-      "label": "10. The Six Objects",
-      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "label": "10. Microscopes & Clean Water",
+      "eraBadge": "GERM THEORY • 1860s",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "calm, hushed, intensely focused British female curator slowing down into a mystery over near-silence, clear steady broadcast volume, zero whispering",
@@ -265,7 +265,7 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Six real objects wait inside your unit museum—from curved Roman bronze to these gleaming twin brass tubes. None of them tell the simple story."
+      "text": "From curved Roman bronze to these gleaming twin brass microscope tubes, two thousand years of clean water took far more than clever pipes alone."
     },
     {
       "id": "b11",
@@ -277,7 +277,7 @@
       "image": "/images/upgraded/ks3-early/was_l4_banner_bazalgette_sewer_construction.jpg",
       "objectPosition": "56% 58%",
       "startScale": 1.65,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 56,
       "originY": 58,
       "cutMode": "crossfade",

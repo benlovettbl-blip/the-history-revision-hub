@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "MEDICINE IN BRITAIN • c1250–PRESENT",
     "title": "What drove British medical progress most—science and new tools, or faith, war, and organised care?",
-    "tagline": "Five Key Topics • Six Museum Mysteries • You Decide"
+    "tagline": "Five Key Topics • c1250–Present • You Decide"
   },
   "scorePrompt": "Create a 105-second strictly instrumental intimate British chamber documentary trailer score tracing British medicine from medieval times to modern science. Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in D minor resolving to warm D major: Act 1 (0:00–0:25) opens reflective and intriguing at 72 BPM with a warm solo cello and delicate clockwork pizzicato strings; Act 2 (0:25–1:14) shifts into brisk scientific urgency with rhythmic chamber string ostinatos, restrained woodwinds, and a subtle muted low timpani pulse accelerating gently to 92 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a poignant wartime-to-modern hopeful solo cello melody resolves onto a steady, resonant major chord. Mixed gently with warm low-mid clarity for voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
     "question": "Before we open Key Topic 1: What drove British medical progress most—scientific method, sharper observation, and new clinical tools, or faith, trade networks, war, and organised systems of care?",
-    "tip": "Pick one archival scene or mystery object you just glimpsed—the Gothic brass vessel, the painted jar, the hollow wooden cylinder, or the red-bordered cards—and share your 60-second instinct. Hold your verdict across all five Key Topics until you unlock the Unexpected Museum.",
-    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "tip": "Pick one archival scene or medical artefact you just glimpsed—the Gothic brass mortar, the painted jar, the wooden stethoscope, or the triage card—and share your 60-second instinct across all five Key Topics.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "museumCta": {
       "unitId": "edexcel_medicine",
-      "label": "Preview the 6 Museum Objects"
+      "label": "Bonus: Unit Museum"
     },
     "keyTopics": [
       {
@@ -117,7 +117,7 @@
     },
     {
       "id": "b4",
-      "label": "4. Museum Mystery #1",
+      "label": "4. Cast Brass & Care",
       "eraBadge": "MEDIEVAL • c1250–1500",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
@@ -131,14 +131,14 @@
         },
         {
           "image": "/images/edexcel_medicine/museum/museum_01_gothic_brass_mortar_1451.jpg",
-          "label": "Museum Mystery #1",
+          "label": "Gothic Brass Mortar • c. 1451",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
-      "text": "Monasteries promised care, not cure—yet inside your unit museum sits heavy cast brass carved with Gothic figures. Sacred church vessel, or everyday workshop tool?"
+      "text": "Monasteries promised care, not cure—yet look at this heavy cast brass carved with Gothic figures. Sacred church vessel, or everyday apothecary tool?"
     },
     {
       "id": "b5",
@@ -160,8 +160,8 @@
     },
     {
       "id": "b6",
-      "label": "6. Museum Mystery #2",
-      "eraBadge": "MUSEUM MYSTERY #2",
+      "label": "6. The Painted Apothecary Jar",
+      "eraBadge": "RENAISSANCE • c1670–1740",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
@@ -174,8 +174,8 @@
       "originY": 50,
       "cutMode": "hard",
       "pauseAfterSec": 0.12,
-      "text": "New anatomy scarcely changed everyday cures. Yet inside your museum sits a smooth-rimmed jar painted C:PAP:ERR—with no fitted lid. What did it protect?",
-      "ttsText": "New anatomy scarcely changed everyday cures. Yet inside your museum sits a smooth-rimmed jar painted C, P, A, P, E, R, R—with no fitted lid. What did it protect?"
+      "text": "New anatomy scarcely changed everyday cures. Look at this smooth-rimmed drug jar painted C:PAP:ERR—with no fitted lid. What did it protect?",
+      "ttsText": "New anatomy scarcely changed everyday cures. Look at this smooth-rimmed drug jar painted C, P, A, P, E, R, R—with no fitted lid. What did it protect?"
     },
     {
       "id": "b7",
@@ -193,7 +193,7 @@
         },
         {
           "image": "/images/edexcel_medicine/museum/museum_03_laennec_wooden_stethoscope.jpg",
-          "label": "Museum Mystery #3",
+          "label": "Wooden Stethoscope • 1851–1900",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -218,7 +218,7 @@
         },
         {
           "image": "/images/edexcel_medicine/museum/museum_04_ww1_army_book_wound_tags.jpg",
-          "label": "Museum Mystery #4",
+          "label": "WWI Triage Tag • 1914–18",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -244,7 +244,7 @@
         },
         {
           "image": "/images/edexcel_medicine/museum/museum_05_british_standard_penicillin_phial.jpg",
-          "label": "Museum Mystery #5",
+          "label": "Penicillin Vial • April 1946",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -256,8 +256,8 @@
     },
     {
       "id": "b10",
-      "label": "10. The Six Objects",
-      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "label": "10. Everyday NHS Care",
+      "eraBadge": "NHS BRITAIN • 1950s",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "calm, hushed, intensely focused British female curator slowing down into a mystery over near-silence, clear steady broadcast volume, zero whispering",
@@ -271,7 +271,7 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Six real objects sit waiting inside your unit museum—even plain pink spectacles with curved wire earhooks. None agree with a simple story."
+      "text": "Even plain pink spectacles with curved wire earhooks mark a quiet revolution in who received care. Eight hundred years of medicine never marched in one straight line."
     },
     {
       "id": "b11",
@@ -283,7 +283,7 @@
       "image": "/images/edexcel_medicine/kt4/med_kt4_1_banner_dna_sequencing_nci.jpg",
       "objectPosition": "50% 34%",
       "startScale": 1.65,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 74,
       "originY": 52,
       "cutMode": "crossfade",

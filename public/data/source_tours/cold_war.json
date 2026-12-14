@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:09)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:13)",
       "matchSourceIds": [
         "cold_war_unit_cover"
       ],
@@ -16,7 +16,7 @@
       "audio": "/audio/source_tours/cold_war_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/cold_war_unit_cover_score.mp3",
       "credit": "Archival plates & museum artefacts: US National Archives / Signal Corps (Torgau 1945, C-54 Berlin Airlift 1948, Korea 1951, Vietnam Hueys 1967, Bikini Atoll 1946), Wikimedia Commons (Potsdam 1945 CC BY-SA 4.0; Berlin Wall 1989 CC0), US Navy (1962), Smithsonian NMAH (CARE Parcel), US Civil Defense (CC0), Vietnam Military History Museum (CC0), NATO / US DoD & NASA History Archive (Public Domain)",
-      "durationSec": 128.7,
+      "durationSec": 133,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1945–1991",
         "title": "The Cold War & Global Flashpoints",
@@ -25,16 +25,16 @@
       "closingTitle": {
         "eyebrow": "THE COLD WAR & GLOBAL FLASHPOINTS • 1945–1991",
         "title": "How did ideological rivalry divide the globe—and was the ‘Cold War’ ever truly cold?",
-        "tagline": "Seven Enquiries • Six Museum Mysteries • You Decide"
+        "tagline": "Seven Enquiries • 1945–1991 • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
         "question": "Before we open Enquiry 1: Was 1945–1991 really a quiet ‘Long Peace’ where deterrence kept direct war at bay—or a global conflict of daily fear, proxy bloodshed, and rival survival?",
-        "tip": "Pick one archival scene or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all seven enquiries and unlock the Unexpected Museum.",
-        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+        "tip": "Pick one archival scene or everyday clue you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all seven enquiries.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
         "museumCta": {
           "unitId": "cold_war",
-          "label": "Preview the 6 Museum Objects"
+          "label": "Bonus: Unit Museum"
         },
         "enquiries": [
           {
@@ -137,8 +137,8 @@
         },
         {
           "id": "b4",
-          "label": "4. Museum Mystery #1",
-          "eraBadge": "MUSEUM MYSTERY #1",
+          "label": "4. Parcels Over Berlin",
+          "eraBadge": "BERLIN AIRLIFT • 1948–49",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
@@ -150,7 +150,7 @@
             },
             {
               "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
-              "label": "Museum Mystery #1",
+              "label": "CARE Parcel • 1948",
               "objectPosition": "50% 50%",
               "fit": "contain"
             }
@@ -159,13 +159,13 @@
           "pauseAfterSec": 0.1,
           "startSec": 35.79,
           "speechStartSec": 35.85,
-          "speechEndSec": 46.59,
-          "durSec": 10.8,
+          "speechEndSec": 47.94,
+          "durSec": 12.15,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "When Stalin blockaded Berlin, Allied planes kept two million alive. Inside your unit museum sits a box stamped CARE. Why ship groceries?"
+          "subtitle": "When Stalin blockaded Berlin, Allied planes kept two million alive—even dropping cardboard boxes stamped CARE. Why fight a Cold War with groceries?"
         },
         {
           "id": "b5",
@@ -178,9 +178,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "48% 58%",
           "startScale": 1.12,
-          "startSec": 46.63,
-          "speechStartSec": 46.69,
-          "speechEndSec": 55.88,
+          "startSec": 47.98,
+          "speechStartSec": 48.04,
+          "speechEndSec": 57.23,
           "durSec": 9.25,
           "isPullBack": false,
           "scale": 1.28,
@@ -190,8 +190,8 @@
         },
         {
           "id": "b6",
-          "label": "6. Museum Mystery #2",
-          "eraBadge": "MUSEUM MYSTERY #2",
+          "label": "6. Fallout Shelters",
+          "eraBadge": "NUCLEAR FEAR • 1961–62",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/cold_war/museum/museum_02_fallout_shelter_sign.jpg",
@@ -200,10 +200,10 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 55.9,
-          "speechStartSec": 55.96,
-          "speechEndSec": 65.32,
-          "durSec": 9.42,
+          "startSec": 57.25,
+          "speechStartSec": 57.31,
+          "speechEndSec": 66.66,
+          "durSec": 9.41,
           "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
@@ -221,9 +221,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "46% 78%",
           "startScale": 1.15,
-          "startSec": 65.38,
-          "speechStartSec": 65.44,
-          "speechEndSec": 75.35,
+          "startSec": 66.72,
+          "speechStartSec": 66.78,
+          "speechEndSec": 76.69,
           "durSec": 9.97,
           "isPullBack": false,
           "scale": 1.32,
@@ -233,7 +233,7 @@
         },
         {
           "id": "b8",
-          "label": "8. Museum Mystery #3",
+          "label": "8. Vietnam & Tyre Sandals",
           "eraBadge": "VIETNAM • c. 1966",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
@@ -246,16 +246,16 @@
             },
             {
               "image": "/images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg",
-              "label": "Museum Mystery #3",
+              "label": "Tyre Sandals • c. 1966",
               "objectPosition": "50% 42%",
               "fit": "contain"
             }
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
-          "startSec": 75.39,
-          "speechStartSec": 75.45,
-          "speechEndSec": 84.92,
+          "startSec": 76.73,
+          "speechStartSec": 76.79,
+          "speechEndSec": 86.26,
           "durSec": 9.53,
           "isPullBack": false,
           "scale": 1,
@@ -265,7 +265,7 @@
         },
         {
           "id": "b9",
-          "label": "9. 1989 & Museum Mystery #5",
+          "label": "9. Berlin, November 1989",
           "eraBadge": "BERLIN • NOVEMBER 1989",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
@@ -278,17 +278,17 @@
             },
             {
               "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
-              "label": "Museum Mystery #5",
+              "label": "Berlin Wall Slab • 1989",
               "objectPosition": "50% 50%",
               "fit": "contain"
             }
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 85,
-          "speechStartSec": 85.06,
-          "speechEndSec": 95.9,
-          "durSec": 10.9,
+          "startSec": 86.34,
+          "speechStartSec": 86.4,
+          "speechEndSec": 97.25,
+          "durSec": 10.91,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -297,8 +297,8 @@
         },
         {
           "id": "b10",
-          "label": "10. The Six Objects",
-          "eraBadge": "SIX UNLOCKABLE OBJECTS",
+          "label": "10. Peace for All Mankind?",
+          "eraBadge": "APOLLO 11 • JULY 1969",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg",
@@ -308,15 +308,15 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 96.38,
-          "speechStartSec": 96.7,
-          "speechEndSec": 109.35,
-          "durSec": 12.97,
+          "startSec": 97.73,
+          "speechStartSec": 98.05,
+          "speechEndSec": 113.75,
+          "durSec": 16.02,
           "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Six real objects wait inside your unit museum—even a Moon plaque claiming peace for all mankind. None fit the tidy story."
+          "subtitle": "Even the Moon carried a steel plaque claiming peace for all mankind—planted at the height of a nuclear arms race. Nothing in this era is quite what it seems."
         },
         {
           "id": "b11",
@@ -329,15 +329,15 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 48%",
           "startScale": 1.62,
-          "startSec": 109.65,
-          "speechStartSec": 110.2,
-          "speechEndSec": 124.88,
-          "durSec": 15.23,
+          "startSec": 114.05,
+          "speechStartSec": 114.6,
+          "speechEndSec": 129.16,
+          "durSec": 15.11,
           "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 48,
-          "subtitle": "So how did rivalry divide the globe—and was 1945 to 1991 ever a ‘Long Peace’? Seven enquiries, six objects—you decide."
+          "subtitle": "So how did rivalry divide the globe—and was 1945 to 1991 ever a ‘Long Peace’? Across seven enquiries, you decide."
         }
       ]
     },

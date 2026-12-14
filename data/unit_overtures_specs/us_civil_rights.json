@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "US CIVIL RIGHTS & GLOBAL PROTEST • 1954–1968",
     "title": "How did ordinary campaigners break segregation—and reshape protest across the Atlantic?",
-    "tagline": "Seven Enquiries • Six Museum Mysteries • You Decide"
+    "tagline": "Seven Enquiries • 1954–1968 • You Decide"
   },
   "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score in a warm 1950s–1960s acoustic chamber style for US Civil Rights and global protest (1954–1968). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Instrumentation: upright double bass, warm felt piano, expressive acoustic strings (cello and viola), brushed jazz-chamber snare pulse in Act 2, and subtle dignified muted brass; hopeful yet grounded, zero clichés. Three-act dynamic arc in C Dorian minor lifting gently to Eb major: Act 1 (0:00–0:24) opens tense and reflective at 72 BPM with sparse resonant piano chords and bowed upright bass; Act 2 (0:24–1:14) enters with a crisp brushed snare pulse, driving pizzicato bassline, rising strings, and warm dignified muted brass accelerating steadily to 92 BPM; Act 3 (1:14–1:45) drops percussion cleanly to a hushed, intimate solo cello and quiet felt piano bed before swelling gracefully onto a warm, hopeful open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
     "question": "Before we open Enquiry 1: What really forced change between 1954 and 1968—everyday travellers, students, and commuters organising quietly from below, or national laws, rallies, and White House signings from above?",
-    "tip": "Pick one street photograph or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all seven enquiries and unlock the Unexpected Museum.",
-    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "tip": "Pick one street photograph or everyday artefact you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all seven enquiries.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "museumCta": {
       "unitId": "us_civil_rights",
-      "label": "Preview the 6 Museum Objects"
+      "label": "Bonus: Unit Museum"
     },
     "enquiries": [
       {
@@ -125,8 +125,8 @@
     },
     {
       "id": "b4",
-      "label": "4. Museum Mystery #1",
-      "eraBadge": "MUSEUM MYSTERY #1",
+      "label": "4. The 1954 Green Book",
+      "eraBadge": "JIM CROW TRAVEL • 1954",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
@@ -139,14 +139,15 @@
         },
         {
           "image": "/images/us_civil_rights/museum_01_green_book_1954.jpg",
-          "label": "Museum Mystery #1",
+          "label": "The Green Book • 1954",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
-      "text": "Court verdicts didn’t protect a family road trip. Inside your unit museum sits this 1954 pocket guide—why wouldn’t Black parents travel without it?"
+      "text": "Court verdicts didn’t protect a family road trip. Look closely at this 1954 pocket guide—why wouldn’t Black parents drive across America without it?",
+      "ttsText": "Court verdicts didn’t protect a family road trip. Look closely at this nineteen fifty-four pocket guide—why wouldn’t Black parents drive across America without it?"
     },
     {
       "id": "b5",
@@ -168,8 +169,8 @@
     },
     {
       "id": "b6",
-      "label": "6. Museum Mystery #3",
-      "eraBadge": "MUSEUM MYSTERY #3",
+      "label": "6. Four Diner Stools",
+      "eraBadge": "GREENSBORO SIT-IN • 1960",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
@@ -203,7 +204,7 @@
     },
     {
       "id": "b8",
-      "label": "8. Museum Mystery #5",
+      "label": "8. Voting Rights Pens",
       "eraBadge": "SELMA & THE VOTE • 1965",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
@@ -217,7 +218,7 @@
         },
         {
           "image": "/images/us_civil_rights/museum_05_lbj_voting_rights_pen_1965.jpg",
-          "label": "Museum Mystery #5",
+          "label": "Signing Pens • Aug 1965",
           "objectPosition": "50% 45%",
           "fit": "contain"
         }
@@ -242,7 +243,7 @@
         },
         {
           "image": "/images/us_civil_rights/museum_06_bristol_omnibus_setright_ticket_1960.jpg",
-          "label": "Museum Mystery #6",
+          "label": "Bristol Bus Ticket • 1963",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -253,8 +254,8 @@
     },
     {
       "id": "b10",
-      "label": "10. The Six Objects",
-      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "label": "10. Memphis to the Podium",
+      "eraBadge": "1968 • UNFINISHED STRUGGLE",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "calm, hushed, intensely focused British female curator slowing down into a mystery, clear steady broadcast volume, zero whispering",
@@ -267,7 +268,8 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "By 1968, protest shook Memphis streets and an Olympic podium. Six real objects wait inside your unit museum—and none agree with the simple story."
+      "text": "By 1968, protest shook Memphis streets and an Olympic podium—proving that courtroom victories were only the beginning of the fight for equality.",
+      "ttsText": "By nineteen sixty-eight, protest shook Memphis streets and an Olympic podium—proving that courtroom victories were only the beginning of the fight for equality."
     },
     {
       "id": "b11",
@@ -279,13 +281,13 @@
       "image": "/images/usa/kt2/usa_l2_2_b3_selma_march_frontline_1965.jpg",
       "objectPosition": "50% 42%",
       "startScale": 1.62,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 62,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So how did ordinary campaigners break segregation—and how far did their struggle reshape protest across the Atlantic? Across seven enquiries and six objects, you decide."
+      "text": "So how did ordinary campaigners break segregation—and how far did their struggle reshape protest across the Atlantic? Across seven enquiries, you decide."
     }
   ]
 }

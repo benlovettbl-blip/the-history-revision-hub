@@ -16,7 +16,7 @@
       "audio": "/audio/source_tours/sbe_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/sbe_unit_cover_score.mp3",
       "credit": "Archival plates & museum artefacts: Walter Crane (1886, Boston Public Library / Leventhal Map Center), Royal Collection Trust (Portsmouth Fleet), Wellcome Collection (Indian Weaver, Rani Lakshmibai, Bellary Famine 1877), Adalbert von Rößler (Berlin Conference 1884), National Portrait Gallery (King Cetshwayo), Egyptian Press Archive (Cairo 1956), Birmingham Soho Mint, Royal Arsenal Woolwich, Science Museum / Wellcome Collection & Cooper Hewitt Smithsonian artefacts (Public Domain / CC0 / CC BY 4.0)",
-      "durationSec": 137.2,
+      "durationSec": 136.7,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1783–1965",
         "title": "The Second British Empire",
@@ -25,16 +25,16 @@
       "closingTitle": {
         "eyebrow": "THE SECOND BRITISH EMPIRE • 1783–1965",
         "title": "Workshop of the world, or age of extraction—who built and who paid for the Second Empire?",
-        "tagline": "Six Enquiries • Six Museum Mysteries • You Decide"
+        "tagline": "Six Enquiries • 1783–1965 • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
-        "question": "Before we open Enquiry 1: What really built—and reshaped—the Second British Empire: British steam, laws, and trade from above, or the colonial wealth, resistance, and everyday workers behind those six museum objects?",
-        "tip": "Pick one grand scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all six enquiries and unlock the Unexpected Museum.",
-        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+        "question": "Before we open Enquiry 1: What really built—and reshaped—the Second British Empire: British steam, laws, and trade from above, or colonial wealth, resistance, and everyday workers across continents?",
+        "tip": "Pick one grand scene or historical artefact you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all six enquiries.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
         "museumCta": {
           "unitId": "second_british_empire",
-          "label": "Preview the 6 Museum Objects"
+          "label": "Bonus: Unit Museum"
         },
         "enquiries": [
           {
@@ -132,7 +132,7 @@
         },
         {
           "id": "b4",
-          "label": "4. Museum Mystery • 1803",
+          "label": "4. Company Copper, 1803",
           "eraBadge": "INDIA & COMPANY RULE • 1803",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
@@ -145,7 +145,7 @@
             },
             {
               "image": "/images/second_british_empire/museum_02_eic_20_cash_coin_1803.jpg",
-              "label": "Museum Mystery • 1803",
+              "label": "Company Coin • 1803",
               "objectPosition": "50% 50%",
               "fit": "contain"
             }
@@ -186,7 +186,7 @@
         {
           "id": "b6",
           "label": "6. Paper Tube Mystery",
-          "eraBadge": "MUSEUM MYSTERY • 1857",
+          "eraBadge": "INDIAN UPRISING • 1857",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/second_british_empire/museum_03_enfield_cartridge_1857.jpg",
@@ -241,7 +241,7 @@
             },
             {
               "image": "/images/second_british_empire/museum_04_quinine_bottle_wellcome.jpg",
-              "label": "Museum Mystery #4",
+              "label": "Quinine Bottle • 1860–1910",
               "objectPosition": "50% 50%",
               "fit": "contain"
             }
@@ -273,7 +273,7 @@
             },
             {
               "image": "/images/second_british_empire/museum_05_bryant_may_matchbox_wellcome.jpg",
-              "label": "Museum Mystery #5",
+              "label": "Safety Matchbox • c. 1900",
               "objectPosition": "50% 50%",
               "fit": "contain"
             }
@@ -292,8 +292,8 @@
         },
         {
           "id": "b10",
-          "label": "10. The Six Objects",
-          "eraBadge": "SIX UNLOCKABLE OBJECTS",
+          "label": "10. Four Continents in Cotton",
+          "eraBadge": "GREAT EXHIBITION • 1851",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/second_british_empire/museum_06_great_exhibition_handkerchief_1851.jpg",
@@ -305,13 +305,13 @@
           "startScale": 0.94,
           "startSec": 99.58,
           "speechStartSec": 99.9,
-          "speechEndSec": 116.48,
-          "durSec": 16.9,
+          "speechEndSec": 115.27,
+          "durSec": 15.69,
           "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Six real objects wait inside your unit museum—even a bright red souvenir cloth framing four continents around two royal portraits. None tell one simple story."
+          "subtitle": "Even this bright red 1851 souvenir cloth, framing four continents around two royal portraits, hides a fierce clash between imperial pride and colonial reality."
         },
         {
           "id": "b11",
@@ -324,15 +324,15 @@
           "scoreGain": 0.14,
           "objectPosition": "62% 36%",
           "startScale": 1.65,
-          "startSec": 116.78,
-          "speechStartSec": 117.33,
-          "speechEndSec": 133.39,
-          "durSec": 16.61,
+          "startSec": 115.57,
+          "speechStartSec": 116.12,
+          "speechEndSec": 132.91,
+          "durSec": 17.34,
           "isPullBack": true,
           "scale": 1,
           "originX": 64,
           "originY": 36,
-          "subtitle": "Resistance from India to Egypt and Ghana broke imperial rule by 1965. Workshop of the world, or age of extraction? Six enquiries, six objects—you decide."
+          "subtitle": "Resistance from India to Egypt and Ghana broke imperial rule by 1965. Workshop of the world, or age of extraction? Across six enquiries, you decide."
         }
       ]
     },

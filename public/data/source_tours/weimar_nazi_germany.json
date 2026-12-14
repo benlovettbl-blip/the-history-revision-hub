@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:14)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:15)",
       "matchSourceIds": [
         "weimar_nazi_germany_unit_cover"
       ],
@@ -16,7 +16,7 @@
       "audio": "/audio/source_tours/weimar_nazi_germany_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/weimar_nazi_germany_unit_cover_score.mp3",
       "credit": "Archival plates & museum artefacts: Bundesarchiv (Potsdam 1933 CC BY-SA 3.0 DE; Berlin-Spandau 1932), US National Archives NARA (Berlin 1918–19; Nuremberg 1937), BnF Gallica (Berlin 1923), Narodowe Archiwum Cyfrowe (Nuremberg 1935), Blohm+Voss Hamburg (1936), State Porcelain Manufactory Meissen, HL-senteret Oslo (CC BY-SA 4.0), The Olympic Museum Lausanne (CC BY-SA 4.0), Auckland War Memorial Museum (CC BY 4.0), USHMM (Public Domain) & Wikimedia Commons (Reichstag Fire 1933, Public Domain)",
-      "durationSec": 133.7,
+      "durationSec": 135.2,
       "openingTitle": {
         "eyebrow": "EDEXCEL GCSE PAPER 3 • 1918–1939",
         "title": "Weimar and Nazi Germany",
@@ -25,16 +25,16 @@
       "closingTitle": {
         "eyebrow": "WEIMAR AND NAZI GERMANY • 1918–1939",
         "title": "How did Hitler destroy the Weimar Republic—and did Nazi rule rest on coercion or compliance?",
-        "tagline": "Four Key Topics • Six Museum Mysteries • You Decide"
+        "tagline": "Four Key Topics • 1918–1939 • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
         "question": "Before we open Key Topic 1: Did Weimar’s collapse and Nazi rule rest mainly on economic shock and state coercion—or on fragile loyalty, spectacle, and everyday participation?",
-        "tip": "Pick one archival plate or museum mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all four Key Topics and unlock the Unexpected Museum.",
-        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+        "tip": "Pick one archival plate or everyday artefact you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all four Key Topics.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
         "museumCta": {
           "unitId": "weimar_nazi_germany",
-          "label": "Preview the 6 Museum Objects"
+          "label": "Bonus: Unit Museum"
         },
         "keyTopics": [
           {
@@ -122,8 +122,8 @@
         },
         {
           "id": "b4",
-          "label": "4. Museum Mystery #1",
-          "eraBadge": "MUSEUM MYSTERY #1",
+          "label": "4. Clay Tram Coins, 1921",
+          "eraBadge": "INFLATION • 1921–1923",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/weimar_nazi_germany/museum/museum_01_meissen_notgeld_1921.jpg",
@@ -135,7 +135,7 @@
             },
             {
               "image": "/images/weimar_nazi_germany/museum/museum_01_meissen_notgeld_1921.jpg",
-              "label": "Museum Mystery #1",
+              "label": "Meissen Clay Coin • 1921",
               "objectPosition": "50% 50%",
               "fit": "contain"
             }
@@ -175,8 +175,8 @@
         },
         {
           "id": "b6",
-          "label": "6. Museum Mystery #3",
-          "eraBadge": "MUSEUM MYSTERY #3 • NOV 1932",
+          "label": "6. November 1932 Ballot",
+          "eraBadge": "REICHSTAG BALLOT • NOV 1932",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/weimar_nazi_germany/museum/museum_03_reichstag_ballot_nov1932.jpg",
@@ -218,7 +218,7 @@
         },
         {
           "id": "b8",
-          "label": "8. Museum Mystery #4",
+          "label": "8. Krupp’s Olympic Torch",
           "eraBadge": "PROPAGANDA & OLYMPICS • 1936–37",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
@@ -231,7 +231,7 @@
             },
             {
               "image": "/images/weimar_nazi_germany/museum/museum_04_olympic_torch_1936.jpg",
-              "label": "Museum Mystery #4",
+              "label": "1936 Olympic Torch",
               "objectPosition": "50% 42%",
               "fit": "contain"
             }
@@ -250,7 +250,7 @@
         },
         {
           "id": "b9",
-          "label": "9. Everyday Life & Museum #5",
+          "label": "9. Everyday Conformity",
           "eraBadge": "EVERYDAY LIFE • 1933–1939",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
@@ -263,7 +263,7 @@
             },
             {
               "image": "/images/weimar_nazi_germany/museum/museum_05_whw_fundraising_badge_1935.jpg",
-              "label": "Museum Mystery #5",
+              "label": "Winterhilfswerk Pin • 1935",
               "objectPosition": "50% 50%",
               "fit": "contain"
             }
@@ -282,8 +282,8 @@
         },
         {
           "id": "b10",
-          "label": "10. The Six Objects",
-          "eraBadge": "SIX UNLOCKABLE OBJECTS",
+          "label": "10. The 1939 Passport",
+          "eraBadge": "PERSECUTION • APRIL 1939",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/weimar_nazi_germany/museum/museum_06_passport_j_stamp_1939.jpg",
@@ -295,13 +295,13 @@
           "startScale": 0.94,
           "startSec": 97.69,
           "speechStartSec": 98.01,
-          "speechEndSec": 112.98,
-          "durSec": 15.29,
+          "speechEndSec": 115.27,
+          "durSec": 17.58,
           "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Six real objects sit waiting inside your unit museum—even a 1939 passport stamped with a solitary J. None fit the simple story."
+          "subtitle": "And look at this 1939 German passport, stamped in red ink with a solitary J. Behind the rallies and speeches, ordinary paperwork turned persecution into law."
         },
         {
           "id": "b11",
@@ -314,15 +314,15 @@
           "scoreGain": 0.14,
           "objectPosition": "50% 44%",
           "startScale": 1.72,
-          "startSec": 113.28,
-          "speechStartSec": 113.83,
-          "speechEndSec": 129.91,
-          "durSec": 16.63,
+          "startSec": 115.57,
+          "speechStartSec": 116.12,
+          "speechEndSec": 131.36,
+          "durSec": 15.79,
           "isPullBack": true,
           "scale": 1,
           "originX": 69,
           "originY": 40,
-          "subtitle": "So how did Hitler destroy Weimar’s democracy—and did Nazi rule rest mainly on coercion or everyday compliance? Four Key Topics, six objects—you decide."
+          "subtitle": "So how did Hitler destroy Weimar’s democracy—and did Nazi rule rest mainly on coercion or everyday compliance? Across four Key Topics, you decide."
         }
       ]
     },

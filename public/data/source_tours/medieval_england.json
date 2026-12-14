@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:13)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:09)",
       "matchSourceIds": [
         "medieval_england_unit_cover"
       ],
@@ -16,7 +16,7 @@
       "audio": "/audio/source_tours/med_unit_cover_voice.mp3",
       "scoreAudio": "/audio/source_tours/med_unit_cover_score.mp3",
       "credit": "Archival plates & museum artefacts: Bayeux Tapestry Scene 52 (c. 1070s), White Tower (CC BY-SA), Great Domesday Book (The National Archives), Harley MS 5102 & Cotton MS Augustus II.106 (British Library), King John’s Great Seal, Tournai Plague Chronicle (KBR MS 13076–77), Froissart’s Chroniques (Royal MS 18 E I) & Winchester / Salisbury / St Albans / North Lincolnshire / Frankfurt & PAS Museum artefacts",
-      "durationSec": 132.8,
+      "durationSec": 129.3,
       "openingTitle": {
         "eyebrow": "KS3 HISTORY • 1066–1485",
         "title": "Medieval England",
@@ -25,16 +25,16 @@
       "closingTitle": {
         "eyebrow": "MEDIEVAL ENGLAND • 1066–1485",
         "title": "How was power won, maintained, and contested in Medieval England?",
-        "tagline": "Five Enquiries • Six Museum Mysteries • You Decide"
+        "tagline": "Five Enquiries • 1066–1485 • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
-        "question": "Before we open Enquiry 1: Who truly shaped Medieval England—kings, tax collectors, and laws imposed from above, or the everyday townsfolk, workers, and villagers behind those six museum objects?",
-        "tip": "Pick one dramatic scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all five enquiries and unlock the Unexpected Museum.",
-        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+        "question": "Before we open Enquiry 1: Who truly shaped Medieval England—kings, tax collectors, and laws imposed from above, or the everyday townsfolk, workers, and villagers pushing back from below?",
+        "tip": "Pick one dramatic scene or medieval object you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all five enquiries.",
+        "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
         "museumCta": {
           "unitId": "medieval_england",
-          "label": "Preview the 6 Museum Objects"
+          "label": "Bonus: Unit Museum"
         },
         "enquiries": [
           {
@@ -127,8 +127,8 @@
         },
         {
           "id": "b4",
-          "label": "4. Museum Mystery #2",
-          "eraBadge": "MUSEUM MYSTERY #2",
+          "label": "4. Notched Tax Wood",
+          "eraBadge": "ROYAL TAXES • MEDIEVAL",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/medieval_england/museum_02_exchequer_tally_sticks.jpg",
@@ -140,7 +140,7 @@
             },
             {
               "image": "/images/medieval_england/museum_02_exchequer_tally_sticks.jpg",
-              "label": "Museum Mystery #2",
+              "label": "Exchequer Tally Stick",
               "objectPosition": "50% 50%",
               "fit": "contain"
             }
@@ -150,13 +150,13 @@
           "fit": "contain",
           "startSec": 35.11,
           "speechStartSec": 35.17,
-          "speechEndSec": 46.44,
-          "durSec": 11.33,
+          "speechEndSec": 47.28,
+          "durSec": 12.17,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Wait—don’t just trust royal parchment. Inside your unit museum sits a split, notched piece of timber. Why carve notches when clerks could already write?"
+          "subtitle": "Wait—don’t just trust royal parchment. Medieval tax clerks also used split, notched sticks of timber. Why carve notches when clerks could already write?"
         },
         {
           "id": "b5",
@@ -169,9 +169,9 @@
           "pauseAfterSec": 0.08,
           "objectPosition": "42% 58%",
           "startScale": 1.03,
-          "startSec": 46.48,
-          "speechStartSec": 46.54,
-          "speechEndSec": 57.42,
+          "startSec": 47.32,
+          "speechStartSec": 47.38,
+          "speechEndSec": 58.26,
           "durSec": 10.94,
           "isPullBack": false,
           "scale": 1.15,
@@ -181,8 +181,8 @@
         },
         {
           "id": "b6",
-          "label": "6. Museum Mystery #3",
-          "eraBadge": "MUSEUM MYSTERY #3",
+          "label": "6. Pilgrim Flask",
+          "eraBadge": "FAITH & PILGRIMAGE • c. 1350",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/medieval_england/museum_03_pilgrim_ampulla.jpg",
@@ -191,9 +191,9 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 57.44,
-          "speechStartSec": 57.5,
-          "speechEndSec": 67.37,
+          "startSec": 58.28,
+          "speechStartSec": 58.34,
+          "speechEndSec": 68.21,
           "durSec": 9.93,
           "isPullBack": false,
           "scale": 1.03,
@@ -212,9 +212,9 @@
           "pauseAfterSec": 0.1,
           "objectPosition": "50% 58%",
           "startScale": 1.12,
-          "startSec": 67.43,
-          "speechStartSec": 67.49,
-          "speechEndSec": 78.03,
+          "startSec": 68.27,
+          "speechStartSec": 68.33,
+          "speechEndSec": 78.87,
           "durSec": 10.6,
           "isPullBack": false,
           "scale": 1.32,
@@ -224,7 +224,7 @@
         },
         {
           "id": "b8",
-          "label": "8. Museum Mystery #4",
+          "label": "8. Everyday Seals",
           "eraBadge": "LAW & IDENTITY • 1215–1500",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
@@ -237,7 +237,7 @@
             },
             {
               "image": "/images/medieval_england/museum_04_personal_seal_matrix.jpg",
-              "label": "Museum Mystery #4",
+              "label": "Personal Seal Matrix",
               "objectPosition": "50% 50%",
               "fit": "contain"
             }
@@ -245,10 +245,10 @@
           "cutMode": "hard",
           "pauseAfterSec": 0.14,
           "fit": "contain",
-          "startSec": 78.07,
-          "speechStartSec": 78.13,
-          "speechEndSec": 88.62,
-          "durSec": 10.55,
+          "startSec": 78.91,
+          "speechStartSec": 78.97,
+          "speechEndSec": 89.45,
+          "durSec": 10.54,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -270,17 +270,17 @@
             },
             {
               "image": "/images/medieval_england/museum_05_poulaine_shoe.jpg",
-              "label": "Museum Mystery #5",
+              "label": "Pointed Poulaine Shoe • 15th C.",
               "objectPosition": "50% 50%",
               "fit": "contain"
             }
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.8,
-          "startSec": 88.7,
-          "speechStartSec": 88.76,
-          "speechEndSec": 99.09,
-          "durSec": 10.39,
+          "startSec": 89.53,
+          "speechStartSec": 89.59,
+          "speechEndSec": 99.93,
+          "durSec": 10.4,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
@@ -289,8 +289,8 @@
         },
         {
           "id": "b10",
-          "label": "10. The Six Objects",
-          "eraBadge": "SIX UNLOCKABLE OBJECTS",
+          "label": "10. Everyday Medieval Lives",
+          "eraBadge": "VILLAGE LIFE • c. 1450",
           "speaker": "Curator Lens",
           "voiceKey": "female_historian",
           "image": "/images/medieval_england/museum_06_spindle_whorl.jpg",
@@ -300,15 +300,15 @@
           "objectPosition": "50% 50%",
           "fit": "contain",
           "startScale": 0.94,
-          "startSec": 99.57,
-          "speechStartSec": 99.89,
-          "speechEndSec": 115.94,
-          "durSec": 16.37,
+          "startSec": 100.41,
+          "speechStartSec": 100.73,
+          "speechEndSec": 113.83,
+          "durSec": 13.42,
           "isPullBack": false,
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Six real objects sit waiting inside your unit museum—even tiny pierced lead discs unearthed far more often than swords. None tell the tidy royal story."
+          "subtitle": "Archaeologists unearth tiny pierced lead spindle whorls far more often than knights’ swords. Medieval England was never just a tidy royal story."
         },
         {
           "id": "b11",
@@ -321,15 +321,15 @@
           "scoreGain": 0.14,
           "objectPosition": "48% 28%",
           "startScale": 1.65,
-          "startSec": 116.24,
-          "speechStartSec": 116.79,
-          "speechEndSec": 129.03,
-          "durSec": 12.79,
+          "startSec": 114.13,
+          "speechStartSec": 114.68,
+          "speechEndSec": 125.49,
+          "durSec": 11.36,
           "isPullBack": true,
           "scale": 1,
           "originX": 48,
           "originY": 48,
-          "subtitle": "So how was power won, maintained, and contested in Medieval England? Across five enquiries and six objects, you decide."
+          "subtitle": "So how was power won, maintained, and contested in Medieval England? Across five enquiries, you decide."
         }
       ]
     },

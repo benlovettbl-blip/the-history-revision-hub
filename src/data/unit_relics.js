@@ -8590,6 +8590,1346 @@ export const UNIT_RELIC_COLLECTIONS = {
       },
     ],
   },
+  ks2_stone_to_iron_age: {
+    "unitId": "ks2_stone_to_iron_age",
+    "title": "Stone Age to Iron Age Britain",
+    "era": "c. 800,000 BC–AD 43",
+    "keyStage": "KS2",
+    "curatorDebate": {
+      "title": "Settle the History Detectives’ Debate: What Shaped Prehistoric Britain Most?",
+      "prompt": "Using these six unseen museum finds instead of big monuments and hillforts alone, pick one object that supports each claim below—then write your own Museum Label.",
+      "writtenRecordsTerm": "big monuments and hillforts",
+      "claimA": {
+        "label": "Claim A · Sacred Beliefs, Rituals & Treasured Power",
+        "text": "Prehistoric Britons poured their greatest skill into shared beliefs, sacred symbols, and glittering treasures that marked special people and ceremonies."
+      },
+      "claimB": {
+        "label": "Claim B · Everyday Craft, Art & Clever Making",
+        "text": "Ordinary artists, stone-carvers, and metalworkers shaped prehistoric life just as much through patient daily craft, storytelling art, and finely made personal objects."
+      },
+      "synthesis": "Huge monuments like Stonehenge and Maiden Castle show communities working together on a grand scale. Yet these six small museum treasures prove prehistoric Britain was rich in imagination and craft too—from Ice Age hunters scratching a horse onto a cave rib and Neolithic carvers shaping palm-sized stone balls and chalk drums, to Bronze Age goldsmiths hammering corrugated cups and sun pendants and Iron Age smiths swirling spirals onto bronze mirrors."
+    },
+    "exhibits": [
+      {
+        "id": "ks2_s2i_01",
+        "tier": 1,
+        "lessonIndex": 0,
+        "name": "Creswell Crags Engraved Horse Bone (“The Ochre Horse”)",
+        "date": "c. 10,500 BC",
+        "lessonLink": "Enquiry 1 · Ice Age Hunters & Doggerland",
+        "accreditationCue": "Complete Enquiry 1 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_stone_to_iron_age/museum/museum_01_creswell_horse_rib.jpg",
+        "archive": "The British Museum, London (Palart.855)",
+        "mysteryClues": [
+          {
+            "label": "Material",
+            "value": "Smooth pale animal rib bone found deep inside Robin Hood Cave at Creswell Crags"
+          },
+          {
+            "label": "Marks",
+            "value": "Fine lines scratched with a sharp flint point showing a wild horse’s head and mane"
+          },
+          {
+            "label": "Age",
+            "value": "Carved around 12,500 years ago—Britain’s oldest known animal picture"
+          }
+        ],
+        "mysteryPrompt": "Inside a dark Ice Age cave at Creswell Crags, someone sat by firelight with a sliver of flint and scratched faint lines into this flat rib bone. Why does this small piece of bone amaze archaeologists today?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A Roman soldier’s tally stick used to count shields at Hadrian’s Wall",
+            "isMatch": false,
+            "note": "Look closely at the scratched mane and horse muzzle—this rib bone comes from an Ice Age cave over 10,000 years before Rome."
+          },
+          {
+            "id": "b",
+            "text": "Britain’s oldest Ice Age drawing, carved onto bone with flint",
+            "isMatch": true,
+            "note": "Spot on — excavated in Robin Hood Cave in 1876, this horse head engraving is the oldest piece of animal art ever found in Britain."
+          },
+          {
+            "id": "c",
+            "text": "A Neolithic wooden flute buried beneath Stonehenge’s sarsen stones",
+            "isMatch": false,
+            "note": "Notice there are no finger holes for music—someone carefully engraved a wild horse onto an animal rib bone with flint."
+          }
+        ],
+        "placard": "Excavated in 1876 inside Robin Hood Cave at Creswell Crags in Derbyshire, this small rib bone carries the oldest figurative animal carving ever found in Britain. Using a razor-sharp flint blade, an Ice Age hunter-gatherer carefully incised the upright mane, arched neck, eye, and muzzle of a wild horse. Traces of reddish ochre dust clung to the cave floor, giving the carving its nickname.",
+        "revealHeading": "What Flint Tools Miss",
+        "revealsWhatChroniclesMiss": "Chipped handaxes show how Ice Age people hunted to stay alive, while this tiny horse engraving shows they also noticed beauty, told stories, and made art.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "We can see the skilled strokes of the flint tool, though nobody knows whether the artist carved the horse for good luck before a hunt, teaching, or fun.",
+        "whyItMatters": "Proves Ice Age Britons living in caves at Creswell Crags created expressive animal art over 12,000 years ago."
+      },
+      {
+        "id": "ks2_s2i_02",
+        "tier": 2,
+        "lessonIndex": 1,
+        "name": "Neolithic Multi-Knobbed Carved Stone Ball",
+        "date": "c. 3200–2500 BC",
+        "lessonLink": "Enquiry 2 · The First Farmers & Skara Brae",
+        "accreditationCue": "Complete Enquiry 2 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_stone_to_iron_age/museum/museum_02_neolithic_carved_stone_ball.jpg",
+        "archive": "The British Museum, London (Prehistoric Europe Gallery, Room 51)",
+        "mysteryClues": [
+          {
+            "label": "Size",
+            "value": "Fits neatly in the palm of one hand—about the size of a tennis ball"
+          },
+          {
+            "label": "Surface",
+            "value": "Dozens of smooth rounded bumps carefully pecked out of hard dark stone"
+          },
+          {
+            "label": "Origin",
+            "value": "Part of a mystery group of over 500 carved stone balls found mainly in Scotland"
+          }
+        ],
+        "mysteryPrompt": "Neolithic people spent weeks grinding hard rock with sand and stone hammers—without any metal tools—to shape this palm-sized sphere covered in neat rounded knobs. Why did Stone Age farmers in Scotland spend so long making objects like this?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A rough slingstone thrown from Iron Age hillforts like Maiden Castle",
+            "isMatch": false,
+            "note": "Slingstones were quick, smooth river pebbles—nobody spent weeks carving neat symmetrical knobs onto a stone only to hurl it away."
+          },
+          {
+            "id": "b",
+            "text": "A Bronze Age stone mould used to cast flat copper axe heads",
+            "isMatch": false,
+            "note": "Look at the round bumpy surface: this is a solid carved ball from Neolithic Scotland, long before metal-casting moulds arrived."
+          },
+          {
+            "id": "c",
+            "text": "A prized Neolithic stone symbol passed around during ceremonies",
+            "isMatch": true,
+            "note": "Yes — these carefully shaped Scottish spheres show zero battle chips, so archaeologists think elders held them as badges of pride or ceremony."
+          }
+        ],
+        "placard": "Over 500 carved stone balls—known as petrospheres—have been found across Scotland, including in Neolithic houses like Skara Brae on Orkney. Makers used harder cobbles and wet sand to peck and polish tough rock into neat balls with anywhere from three to more than a hundred bosses. None show heavy battle damage, so archaeologists think elders or community leaders held them as symbols of pride, status, or meeting rituals.",
+        "revealHeading": "What Stone Houses Miss",
+        "revealsWhatChroniclesMiss": "Stone beds and hearths show how Skara Brae families stayed warm, while this painstakingly carved ball hints at art, ceremony, and pride.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "With no written rules surviving from 3000 BC, historians still debate whether these balls were leadership badges, rolling weights, or ritual objects.",
+        "whyItMatters": "Shows the patience, geometry, and mysterious traditions of Britain’s earliest farming villages."
+      },
+      {
+        "id": "ks2_s2i_03",
+        "tier": 3,
+        "lessonIndex": 2,
+        "name": "The Folkton Drums (Carved Chalk Cylinders)",
+        "date": "c. 2600–2000 BC",
+        "lessonLink": "Enquiry 3 · Secrets of Stonehenge",
+        "accreditationCue": "Complete Enquiry 3 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_stone_to_iron_age/museum/museum_03_folkton_chalk_drums.jpg",
+        "archive": "The British Museum, London (1893,1228.15–17)",
+        "mysteryClues": [
+          {
+            "label": "Material",
+            "value": "Three solid drums carved out of soft white Yorkshire chalk"
+          },
+          {
+            "label": "Carvings",
+            "value": "Swirling spirals on top and wide staring eyebrows and eyes on the sides"
+          },
+          {
+            "label": "Findspot",
+            "value": "Buried beside a Neolithic child’s grave at Folkton in East Yorkshire"
+          }
+        ],
+        "mysteryPrompt": "Despite their name, these three solid white cylinders cannot be beaten to make music. Look closely at the carved spirals and wide staring eyes on their sides—what secrets do archaeologists think these chalk “drums” hold?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "Solid chalk sculptures with patterns linked to Stonehenge makers",
+            "isMatch": true,
+            "note": "Spot on — their carvings match Neolithic art across Britain, and their sizes even match the measuring unit used to build Stonehenge!"
+          },
+          {
+            "id": "b",
+            "text": "Hollow clay porridge pots from Must Farm’s burnt river roundhouses",
+            "isMatch": false,
+            "note": "Look closely at the white chalk cylinders: they are solid carved chalk from Yorkshire around 2500 BC, not burnt Bronze Age clay pots."
+          },
+          {
+            "id": "c",
+            "text": "Roman stone mile-markers placed along straight cobbled British roads",
+            "isMatch": false,
+            "note": "These tiny drums carry prehistoric spiral and eyebrow art from the age of Stonehenge—over 2,000 years before Roman roads."
+          }
+        ],
+        "placard": "Discovered in 1889 inside a child’s burial mound at Folkton in East Yorkshire, these three solid chalk cylinders were carved around the same time builders raised the giant stones at Stonehenge. Their zigzags, cross-hatching, and spirals match patterns carved in stone tombs from Orkney to Ireland. Amazingly, recent studies show the circumferences of the three drums divide neatly into the exact measuring unit used at Stonehenge!",
+        "revealHeading": "What Giant Stones Miss",
+        "revealsWhatChroniclesMiss": "Standing circles show huge teamwork outdoors, while these delicate chalk drums reveal shared symbols and measuring traditions linking communities hundreds of miles apart.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "Seeing the eyebrow faces and spirals tells us what symbols mattered to Neolithic people, not the exact story or blessing spoken at the child’s funeral.",
+        "whyItMatters": "Connects Stonehenge’s builders with shared art, measurement, and care across Neolithic Britain."
+      },
+      {
+        "id": "ks2_s2i_04",
+        "tier": 4,
+        "lessonIndex": 3,
+        "name": "The Ringlemere Early Bronze Age Gold Cup",
+        "date": "c. 1700–1500 BC",
+        "lessonLink": "Enquiry 4 · Bronze Age & Beaker People",
+        "accreditationCue": "Complete Enquiry 4 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_stone_to_iron_age/museum/museum_04_ringlemere_gold_cup.jpg",
+        "archive": "The British Museum, London (2003,0501.1) / Portable Antiquities Scheme",
+        "mysteryClues": [
+          {
+            "label": "Metal",
+            "value": "Thin ribbed sheet beaten out of a single precious lump of solid gold"
+          },
+          {
+            "label": "Handle",
+            "value": "Broad strap handle attached near the rim with diamond-shaped rivets"
+          },
+          {
+            "label": "Damage",
+            "value": "Squashed sideways like an accordion after 3,500 years under farm soil"
+          }
+        ],
+        "mysteryPrompt": "A metal-detectorist spotted a gleam in a Kent ploughed field in 2001 and pulled out this crumpled yellow cup. Even battered and bent, why is this object one of the greatest wonders of Britain’s Early Bronze Age?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A clay Bell Beaker drinking mug shaped on a potter’s wheel",
+            "isMatch": false,
+            "note": "Look at the gleaming metal and wavy beaten ribs—this is solid gold, not clay pottery."
+          },
+          {
+            "id": "b",
+            "text": "A rare ritual cup beaten from one piece of gold, hit by ploughs",
+            "isMatch": true,
+            "note": "Exactly right — a Bronze Age master goldsmith hammered it from one lump of gold before modern farm ploughs squashed it underground."
+          },
+          {
+            "id": "c",
+            "text": "An Iron Age chariot hub-cap made for a Celtic hillfort commander",
+            "isMatch": false,
+            "note": "Look at the handle and flared rim at the top: it is a ceremonial Early Bronze Age drinking cup dating to around 1700–1500 BC."
+          }
+        ],
+        "placard": "Crafted around 1700–1500 BC, this cup was hammered from a single solid nugget of gold into wavy horizontal ribs—a rare technique shared with goldsmiths across the English Channel. Only a handful of Early Bronze Age gold cups survive in all of Europe. Buried beside a monumental barrow at Ringlemere in Kent, it was squashed flat by modern farm ploughs before metal-detectorist Cliff Bradshaw discovered it in 2001.",
+        "revealHeading": "What Graves Miss",
+        "revealsWhatChroniclesMiss": "Skeletons show who was buried with weapons, while a beaten gold cup proves British Bronze Age metalworkers mastered extraordinary skill and cross-Channel links.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "Plough damage twisted the cup’s shape and disturbed the soil around it, making it harder to tell whether it was buried with a chief or left as a shrine gift.",
+        "whyItMatters": "Highlights Early Bronze Age goldsmith mastery and long-distance prestige across southern Britain."
+      },
+      {
+        "id": "ks2_s2i_05",
+        "tier": 5,
+        "lessonIndex": 4,
+        "name": "The Shropshire Sun Pendant (Late Bronze Age Bulla)",
+        "date": "c. 1000–750 BC",
+        "lessonLink": "Enquiry 5 · Must Farm — “Britain’s Pompeii”",
+        "accreditationCue": "Complete Enquiry 5 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_stone_to_iron_age/museum/museum_05_shropshire_sun_pendant.jpg",
+        "archive": "The British Museum, London / Portable Antiquities Scheme (HESH-43148A)",
+        "mysteryClues": [
+          {
+            "label": "Shape",
+            "value": "D-shaped hollow gold pendant—only 4.7 cm across—with loop tubes at each corner"
+          },
+          {
+            "label": "Patterns",
+            "value": "Tiny hatched triangles and curved arcs shining like rising sunbeams"
+          },
+          {
+            "label": "Era",
+            "value": "Found in wet Shropshire ground from the exact era of Must Farm (c. 1000–750 BC)"
+          }
+        ],
+        "mysteryPrompt": "Tiny enough to sit on a child’s palm, this hollow gold jewel dates to around 1000–750 BC—the very centuries when families lived in stilt houses at Must Farm. What do its glowing sun-ray patterns and boggy hiding place suggest?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A Late Bronze Age sun pendant with delicate lines on thin gold",
+            "isMatch": true,
+            "note": "Spot on — called a bulla, this 3,000-year-old jewel shows sun-ray geometry carved onto paper-thin gold without any magnifying glass."
+          },
+          {
+            "id": "b",
+            "text": "A heavy iron neck-collar worn by Celtic warriors at Maiden Castle",
+            "isMatch": false,
+            "note": "Look at its size and bright yellow glow: it is a tiny Late Bronze Age gold pendant hung on a cord, not an iron Iron Age collar."
+          },
+          {
+            "id": "c",
+            "text": "A Roman emperor’s gold coin stamped in London after AD 43 invasion",
+            "isMatch": false,
+            "note": "Notice the two hanging tubes at the top corners and geometric triangles—it was worn as a sacred Late Bronze Age pendant long before Rome."
+          }
+        ],
+        "placard": "Discovered in the Shropshire Marches in 2018, this D-shaped gold pendant—called a bulla—dates to 1000–750 BC, the Late Bronze Age world of Must Farm and Flag Fen. Without any magnifying glasses, a master craftworker engraved razor-sharp triangles and curved sun-arcs onto hollow sheet gold. Like bronze swords and shields at Flag Fen, precious objects were often placed in watery bogs as sacred gifts.",
+        "revealHeading": "What Stilt Villages Miss",
+        "revealsWhatChroniclesMiss": "Burnt pots and eel traps show everyday village life at Must Farm, while this miniature sun pendant reveals the glowing artistry and sky beliefs of the same era.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "X-rays showed dark earthy clay packed inside the hollow gold, though scientists cannot be sure whether the smith put it there to shape the gold or if wet peat slipped in later.",
+        "whyItMatters": "Connects Late Bronze Age craftsmanship with sacred wetland offerings across Britain."
+      },
+      {
+        "id": "ks2_s2i_06",
+        "tier": 6,
+        "lessonIndex": 5,
+        "isSynthesisExhibit": true,
+        "name": "The Desborough Engraved Celtic Bronze Mirror",
+        "date": "c. 50 BC–AD 50",
+        "lessonLink": "Hidden History · Enquiry 6 · Iron Age Celts & Hillforts",
+        "accreditationCue": "Complete Enquiry 6 Quick Recall (60%+) or finish the unit debate",
+        "image": "images/ks2_stone_to_iron_age/museum/museum_06_desborough_bronze_mirror.jpg",
+        "archive": "The British Museum, London (1924,0109.1)",
+        "mysteryClues": [
+          {
+            "label": "Two Sides",
+            "value": "Front side polished bright to reflect a face; back side covered in swirling art"
+          },
+          {
+            "label": "Handle",
+            "value": "Cast bronze handle shaped like curving Celtic loops and trumpet rings"
+          },
+          {
+            "label": "Detail",
+            "value": "Hundreds of tiny crisscross hatched lines etched with compass-like precision"
+          }
+        ],
+        "mysteryPrompt": "Found by ironstone diggers in Northamptonshire in 1908, this gleaming bronze circle is NOT a warrior’s shield or weapon. Look closely at the swirling trumpet curves and looped handle—what was it used for, and how does it change our picture of Iron Age Britons?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A small Celtic shield carried into battle against Roman soldiers",
+            "isMatch": false,
+            "note": "Look at the ornate bottom loop handle for holding in one hand—this delicate engraved bronze disc was a mirror, not battle armour."
+          },
+          {
+            "id": "b",
+            "text": "A Bronze Age frying pan discovered in the burnt ruins of Must Farm",
+            "isMatch": false,
+            "note": "Notice the swirling Celtic La Tène patterns on the back and polished front—it is an Iron Age mirror from around 50 BC–AD 50."
+          },
+          {
+            "id": "c",
+            "text": "An Iron Age bronze mirror showing peaceful everyday Celtic artistry",
+            "isMatch": true,
+            "note": "Brilliant — Roman writers often called Britons “barbarians”, yet this mirror proves Celtic craftworkers made breathtaking personal luxury."
+          }
+        ],
+        "placard": "Dated to c. 50 BC–AD 50, the Desborough Mirror is one of the finest works of Celtic art ever found in Britain. The front was rubbed to a bright golden reflection so its owner could check hair, braids, or face paint, while the back bursts with swirling La Tène spirals filled in with tiny compass-planned basket hatching. Roman writers called Iron Age Britons “barbarians”, yet this mirror proves Celtic workshops produced breathtaking beauty and personal luxury.",
+        "revealHeading": "What Hillfort Walls Miss",
+        "revealsWhatChroniclesMiss": "Hillfort ditches and horned helmets highlight fighting and defence, while this mirror reveals daily grooming, pride, and brilliant Celtic geometry.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "Quarry workers dug the mirror up in 1908 without recording the grave around it, so we do not know the name or life story of the person who held it.",
+        "whyItMatters": "Refutes the myth of “primitive” Iron Age life and crowns the unit with unforgettable Celtic craftsmanship."
+      }
+    ]
+  },
+  ks2_ancient_egypt: {
+    "unitId": "ks2_ancient_egypt",
+    "title": "Ancient Egypt",
+    "era": "c. 3500–30 BC",
+    "keyStage": "KS2",
+    "curatorDebate": {
+      "title": "Settle the History Detectives’ Debate: What Built Ancient Egypt’s 3,000-Year Story?",
+      "prompt": "Using these six unseen museum objects instead of temple carvings and royal statues alone, pick one object that supports each claim below—then write your own Museum Label.",
+      "writtenRecordsTerm": "temple carvings and royal statues",
+      "claimA": {
+        "label": "Claim A · Powerful Pharaohs & Sacred Beliefs",
+        "text": "Ancient Egypt lasted three thousand years because powerful pharaohs, priests, and temple builders shaped every kingdom with royal monuments and protective magic."
+      },
+      "claimB": {
+        "label": "Claim B · Everyday Hands, River Life & Ordinary People",
+        "text": "Ordinary potters, quarry workers, scribes, and grieving mourners kept Egypt alive every day through skilled craft, hard work, and care for one another."
+      },
+      "synthesis": "Royal monuments like Hatshepsut’s buried adze and turquoise Wedjat charms prove how deeply pharaohs and temple beliefs united Egypt. Yet these six museum finds reveal that everyday hands built that world too—Predynastic potters painting Nile boats before any pharaoh ruled, Old Kingdom masons swinging worn wooden mallets, scribes grinding red and black ink, and mourners weaving spring wildflowers for Tutankhamun’s funeral feast."
+    },
+    "exhibits": [
+      {
+        "id": "ks2egypt_01",
+        "tier": 1,
+        "lessonIndex": 0,
+        "name": "Predynastic Decorated Pottery Jar with Nile Boat",
+        "date": "c. 3500–3300 BC",
+        "lessonLink": "Enquiry 1 · Four River Cradles & The Gift of the Nile",
+        "accreditationCue": "Complete Enquiry 1 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_egypt/museum/museum_01_predynastic_boat_jar_met_cc0.jpg",
+        "archive": "The Metropolitan Museum of Art, New York (20.2.10)",
+        "mysteryClues": [
+          {
+            "label": "Material",
+            "value": "Rounded golden clay pot (30 cm tall) painted with dark reddish-brown lines"
+          },
+          {
+            "label": "Picture",
+            "value": "A long curved boat with dozens of oars, two square cabins, and standing people"
+          },
+          {
+            "label": "Scenery",
+            "value": "Zig-zag water bands, pointed desert hills, wild ibexes, and wading flamingos"
+          }
+        ],
+        "mysteryPrompt": "This clay jar was baked around 3500–3300 BC—hundreds of years before King Narmer united Egypt and long before any stone pyramid existed. What does the lively boat painted around its belly tell us about the earliest Nile villages?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A king’s golden honey jar buried beside the Great Sphinx",
+            "isMatch": false,
+            "note": "Look at the plain baked clay and early reddish paint—this pot dates to c. 3500–3300 BC, nearly a thousand years before the Great Sphinx was carved."
+          },
+          {
+            "id": "b",
+            "text": "A cooking pot brought from Ancient Sumer in a backpack",
+            "isMatch": false,
+            "note": "Check the painted scenery: Nile flamingos, desert ibexes, and a many-oared Egyptian river boat show local life right beside the River Nile."
+          },
+          {
+            "id": "c",
+            "text": "Early river villagers painted Nile boats before pharaohs",
+            "isMatch": true,
+            "note": "Spot on — even before Egypt had pharaohs or cities, skilled potters shaped desert marl clay and painted busy Nile boats carrying people, cargo, and tall standards along the river."
+          }
+        ],
+        "placard": "Shaped around 3500–3300 BC during Egypt’s Predynastic period, this pale marl-clay jar (30 cm tall) was painted before King Narmer wore the Double Crown. Around its sides glide multi-oared Nile boats with twin cabins, human figures, and a palm frond at the prow, framed by wavy river lines, desert triangles, horned ibexes, and rows of long-legged flamingos.",
+        "revealHeading": "What Royal Lists Miss",
+        "revealsWhatChroniclesMiss": "Later pharaohs carved king lists starting with Narmer, yet this painted jar proves Egyptians already mastered river boats, trade, and vivid art centuries earlier.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "A painted burial jar shows what boats and wildlife villagers celebrated, though it cannot tell us the exact words or songs rowers chanted on the water.",
+        "whyItMatters": "Shows how the River Nile connected villages into a thriving culture long before the first pyramids."
+      },
+      {
+        "id": "ks2egypt_02",
+        "tier": 2,
+        "lessonIndex": 1,
+        "name": "Old Kingdom Builder’s Wooden Mallet",
+        "date": "c. 2649–2100 BC",
+        "lessonLink": "Enquiry 2 · Pyramids of Giza & The Great Sphinx",
+        "accreditationCue": "Complete Enquiry 2 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_egypt/museum/museum_02_old_kingdom_mallet_met_cc0.jpg",
+        "archive": "The Metropolitan Museum of Art, New York (97.4.65)",
+        "mysteryClues": [
+          {
+            "label": "Shape",
+            "value": "One-piece carved hardwood tool (27.5 cm long) with a thick rounded head and narrow handle"
+          },
+          {
+            "label": "Damage",
+            "value": "Deep dents, gouges, and splintered wood chewed into the rounded top"
+          },
+          {
+            "label": "Age",
+            "value": "Dated to Egypt’s Old Kingdom—the exact era of the great stone pyramids"
+          }
+        ],
+        "mysteryPrompt": "Old Kingdom builders had no iron hammers, steel cranes, or power drills. Look closely at the battered, chewed-up head of this 4,500-year-old wooden club—what tough daily job left those deep marks?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A wooden mallet used to hammer stone chisels",
+            "isMatch": true,
+            "note": "Exactly right — masons swung heavy hardwood mallets like this thousands of times a day to drive soft copper chisels and wooden wedges into limestone blocks."
+          },
+          {
+            "id": "b",
+            "text": "A smooth rolling pin used by palace bakers to flatten wheat dough",
+            "isMatch": false,
+            "note": "Notice the narrow hand-grip at the bottom and the deep splintered dents across the thick head—dough never battered hard wood like that!"
+          },
+          {
+            "id": "c",
+            "text": "A royal sceptre carried inside Tutankhamun’s funeral procession",
+            "isMatch": false,
+            "note": "Royal sceptres gleamed with gold and precious stones, and Tutankhamun lived over a thousand years after this Old Kingdom tool."
+          }
+        ],
+        "placard": "Carved from a single dense piece of wood during Egypt’s Old Kingdom (c. 2649–2100 BC), this 27.5 cm mason’s mallet survives with every dent and splinter intact. Quarry workers and stone-dressers gripped the slim lower handle and brought the heavy rounded head crashing down onto copper chisels and wooden wedges to split and smooth giant limestone blocks.",
+        "revealHeading": "What Grand Pyramids Miss",
+        "revealsWhatChroniclesMiss": "Tourists admire the gleaming smooth sides of Giza’s pyramids, while a scarred wooden mallet lets us feel the sore arms and steady rhythm of ordinary stone-dressers.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "A battered wooden mallet proves how masons struck chisels by hand, yet one tool cannot show how teams hauled multi-tonne blocks up mud-brick ramps.",
+        "whyItMatters": "Makes Old Kingdom engineering real by showing the simple muscle-powered tools behind giant monuments."
+      },
+      {
+        "id": "ks2egypt_03",
+        "tier": 3,
+        "lessonIndex": 2,
+        "name": "Wooden Scribe’s Palette with Red & Black Ink and Reed Brushes",
+        "date": "c. 1002–1000 BC",
+        "lessonLink": "Enquiry 3 · Scribes, Hieroglyphs & Everyday Life",
+        "accreditationCue": "Complete Enquiry 3 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_egypt/museum/museum_03_scribe_palette_brushes_met_cc0.jpg",
+        "archive": "The Metropolitan Museum of Art, New York (47.123a–g)",
+        "mysteryClues": [
+          {
+            "label": "Colours",
+            "value": "Two solid paint blocks at one end—one jet black, one bright brick-red"
+          },
+          {
+            "label": "Tools",
+            "value": "Thin dried river reeds tucked inside a long wooden slot down the middle"
+          },
+          {
+            "label": "Writing",
+            "value": "Tiny carved hieroglyphs running neatly along the wooden side edge"
+          }
+        ],
+        "mysteryPrompt": "This sleek 48 cm wooden board belonged to a real Egyptian temple scribe. Why did its owner carry solid red and black cakes of ink—instead of liquid ink bottles—and why tuck slim river reeds inside the centre slot?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A carpenter’s flat wooden ruler marked in royal cubits",
+            "isMatch": false,
+            "note": "Look at the thick black and red ink cakes on the left end and the narrow reed pens—this was a writing kit, not a measuring stick."
+          },
+          {
+            "id": "b",
+            "text": "A scribe’s ink tray with red and black paint and reed pens",
+            "isMatch": true,
+            "note": "Spot on — scribes dipped chewed reed brushes in water to wet the black soot cake for main writing and the red-ochre cake for titles, dates, and special warnings."
+          },
+          {
+            "id": "c",
+            "text": "A painted wooden game board with ivory pieces for playing Senet",
+            "isMatch": false,
+            "note": "Senet boards have a 30-square grid; this board has ink wells and a sliding pen holder for writing on papyrus scrolls."
+          }
+        ],
+        "placard": "Carved from pale wood nearly half a metre long and inscribed for Smendes II, a High Priest of Amun at Thebes (c. 1002–1000 BC), this complete scribe’s palette still holds its original black carbon-soot cake, brick-red ochre cake, and slender rush pens. Scribes chewed the reed tips to soften the fibres like tiny paintbrushes, wet a cake with Nile water, and wrote neat columns across papyrus.",
+        "revealHeading": "What Papyrus Scrolls Miss",
+        "revealsWhatChroniclesMiss": "Finished scrolls look effortless in museum cases, whereas a dusty wooden palette shows the practical pocket pencil-case every Egyptian scribe carried to work.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "A High Priest’s inscribed palette proves how wealthy trained scribes worked, not whether village farmers could read or write a single sign.",
+        "whyItMatters": "Connects how hieroglyphs and medical scrolls were physically written using river reeds and mineral inks."
+      },
+      {
+        "id": "ks2egypt_04",
+        "tier": 4,
+        "lessonIndex": 3,
+        "name": "Faience Eye of Horus (Wedjat) Protective Amulet",
+        "date": "c. 1080–664 BC",
+        "lessonLink": "Enquiry 4 · Gods, Mummies & Weighing the Heart",
+        "accreditationCue": "Complete Enquiry 4 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_egypt/museum/museum_04_wedjat_eye_amulet_met_cc0.jpg",
+        "archive": "The Metropolitan Museum of Art, New York (26.7.1032)",
+        "mysteryClues": [
+          {
+            "label": "Colour",
+            "value": "Bright turquoise-blue glazed ceramic (6.5 cm wide) with black eyebrow and white stone eye"
+          },
+          {
+            "label": "Guardians",
+            "value": "A rearing yellow-and-blue cobra on the right and a winged lioness tucked underneath"
+          },
+          {
+            "label": "Meaning",
+            "value": "Shaped like the healed falcon-eye of sky god Horus, symbolising wholeness and safety"
+          }
+        ],
+        "mysteryPrompt": "Egyptian embalmers spent seventy days wrapping a mummy in long strips of linen—and tucked dozens of small glowing blue charms like this right inside the bandages. Why place a sky god’s eye over a person’s chest?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A blue glass bracelet worn by children swimming in the Nile",
+            "isMatch": false,
+            "note": "Notice its flat openwork square shape with no wrist loop—this fragile glazed charm was sewn or tucked inside mummy wrappings."
+          },
+          {
+            "id": "b",
+            "text": "A decorative stone tile glued onto a pyramid’s outer wall",
+            "isMatch": false,
+            "note": "At just 6.5 centimetres wide, this delicate turquoise amulet with a rearing cobra and lioness was worn on a person, not cemented onto a giant wall."
+          },
+          {
+            "id": "c",
+            "text": "A magical Eye of Horus charm tucked inside mummy wrappings",
+            "isMatch": true,
+            "note": "Brilliant — Egyptians believed the Wedjat (Eye of Horus), backed by a cobra and fierce lioness, healed wounds and shielded the soul on its journey to the Hall of Judgement."
+          }
+        ],
+        "placard": "Shining in vivid turquoise faience with a pale aragonite eye and jet-black pupil (c. 1080–664 BC), this 6.5 cm openwork Wedjat amulet represents the healed eye of the falcon god Horus. Below the eye crouch two fierce guardians—a rearing cobra (Wadjet) and a winged lioness—meant to protect both living wearers and wrapped mummies on the dangerous road to the Afterlife.",
+        "revealHeading": "What Painted Tombs Miss",
+        "revealsWhatChroniclesMiss": "Massive temple statues make Egyptian religion look distant and royal, while this palm-sized charm shows the everyday comfort families tucked beside loved ones.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "A museum amulet shows what protective symbols priests and families trusted, though it cannot tell us the name of the person buried with it.",
+        "whyItMatters": "Helps pupils connect Egyptian gods, magic charms, and the seventy-day mummification ritual."
+      },
+      {
+        "id": "ks2egypt_05",
+        "tier": 5,
+        "lessonIndex": 4,
+        "name": "Ceremonial Adze from Hatshepsut’s Hidden Temple Pit",
+        "date": "c. 1473–1458 BC",
+        "lessonLink": "Enquiry 5 · Hatshepsut, Nefertiti & Ramesses II",
+        "accreditationCue": "Complete Enquiry 5 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_egypt/museum/museum_05_hatshepsut_foundation_adze_met_cc0.jpg",
+        "archive": "The Metropolitan Museum of Art, New York (96.4.7)",
+        "mysteryClues": [
+          {
+            "label": "Parts",
+            "value": "Curved wooden handle bound tightly with crisscrossing brown leather straps to a metal blade"
+          },
+          {
+            "label": "Condition",
+            "value": "Blade shows zero carpenter wear—it was never used to chop real timber"
+          },
+          {
+            "label": "Hiding-place",
+            "value": "Dug out of a sealed pit buried deep beneath Pharaoh Hatshepsut’s cliff temple"
+          }
+        ],
+        "mysteryPrompt": "Years after female Pharaoh Hatshepsut died, workers chiselled her name and statues off temple walls across Egypt. So how did this clean wooden-and-copper builder’s tool survive intact—and why was it buried under a stone floor?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A bronze farming hoe lost beside an ordinary Nile shaduf",
+            "isMatch": false,
+            "note": "Look at its neat leather binding and sharp flat woodworker’s blade—this ceremonial adze came from a sealed temple pit at Deir el-Bahari, not a muddy field."
+          },
+          {
+            "id": "b",
+            "text": "A builder’s tool buried under Hatshepsut’s temple",
+            "isMatch": true,
+            "note": "Spot on — before raising her cliff temple at Deir el-Bahari, Hatshepsut buried miniature tools and plaques in secret corner pits, leaving underground proof of her reign."
+          },
+          {
+            "id": "c",
+            "text": "A Roman soldier’s iron axe captured near Alexandria",
+            "isMatch": false,
+            "note": "Look at the curved handle and flat copper-alloy blade—it is a traditional Egyptian woodworking adze dated c. 1473–1458 BC, 1,400 years before Rome."
+          }
+        ],
+        "placard": "Crafted from wood, dark copper alloy, and braided leather thongs around 1473–1458 BC, this ceremonial adze was buried in Foundation Deposit 1 beneath Queen Hatshepsut’s cliff-side temple at Deir el-Bahari. Builders sealed model tools, food offerings, and inscribed plaques into corner pits to bless the temple—creating underground time capsules that survived later erasures above ground.",
+        "revealHeading": "What Chiselled Walls Miss",
+        "revealsWhatChroniclesMiss": "When later rulers smashed Hatshepsut’s public statues and erased her cartouches, sealed foundation pits preserved quiet, unbreakable proof of who built the temple.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "A buried foundation tool proves Hatshepsut commissioned her temple with full royal rituals, though it cannot explain why later rulers tried to erase her name.",
+        "whyItMatters": "Shows young historians how archaeology uncovers evidence that later rulers tried to wipe away."
+      },
+      {
+        "id": "ks2egypt_06",
+        "tier": 6,
+        "lessonIndex": 5,
+        "isSynthesisExhibit": true,
+        "name": "Dried Flower & Olive-Leaf Collar from Tutankhamun’s Funeral",
+        "date": "c. 1328–1318 BC",
+        "lessonLink": "Enquiry 6 · Tutankhamun’s Tomb & Cleopatra VII",
+        "accreditationCue": "Complete Enquiry 6 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_egypt/museum/museum_06_tutankhamun_floral_collar_met_cc0.jpg",
+        "archive": "The Metropolitan Museum of Art, New York (09.184.214)",
+        "mysteryClues": [
+          {
+            "label": "Materials",
+            "value": "Real dried olive leaves, blue cornflowers, yellow petals, and berries sewn onto papyrus"
+          },
+          {
+            "label": "Fastening",
+            "value": "Twisted linen tie-cords at the top so a real guest could wear it around the neck"
+          },
+          {
+            "label": "Discovery",
+            "value": "Packed inside a pottery jar in Tutankhamun’s embalming pit—15 years before Howard Carter’s 1922 find"
+          }
+        ],
+        "mysteryPrompt": "Tutankhamun’s tomb glittered with solid gold masks and gilded chariots—yet fifteen years before Carter’s 1922 breakthrough, archaeologists found this fragile collar of real leaves and garden flowers in a nearby pit. What can dried petals reveal that solid gold hides?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "Real garden flowers and leaves woven for Tutankhamun’s funeral",
+            "isMatch": true,
+            "note": "Wonderful detective work — mourners wore fresh spring flower collars at Tutankhamun’s funeral meal before sealing them in jars, revealing both the spring season (March–April) and real human grief."
+          },
+          {
+            "id": "b",
+            "text": "A bright golden breastplate hammered for Queen Cleopatra’s crown",
+            "isMatch": false,
+            "note": "Look closely at the brittle brown olive leaves, tiny seeds, and woven papyrus backing—there is no solid gold here, and it dates 1,300 years before Cleopatra."
+          },
+          {
+            "id": "c",
+            "text": "A woven straw basket used to carry limestone blocks up Giza ramps",
+            "isMatch": false,
+            "note": "Notice the curved U-shaped neck opening, colourful beads, and delicate linen neck ties—it was worn around the shoulders at a royal funeral feast."
+          }
+        ],
+        "placard": "Over 3,300 years old, this broad collar (40 cm wide) was woven from real olive and persea leaves, cornflowers, blue lotus petals, nightshade berries, and tiny turquoise beads stitched onto papyrus. Found in Tutankhamun’s embalming cache (KV54) in 1907—before Howard Carter uncovered KV62—it was worn at the boy-pharaoh’s final funeral meal, proving by its spring blooms that he was buried in March or April.",
+        "revealHeading": "What Golden Masks Miss",
+        "revealsWhatChroniclesMiss": "Solid gold coffins and royal decrees dazzle us with power, whereas fragile dried petals reveal the exact spring month Tutankhamun was buried and the ordinary flowers people brought to say goodbye.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "A single funeral-feast collar tells us the season and ceremony of Tutankhamun’s burial, yet cannot solve how the teenage king died or how Egypt finally fell under Cleopatra VII.",
+        "whyItMatters": "Brings the entire 3,000-year Egyptian story down to real human feeling—showing ordinary petals beside royal gold."
+      }
+    ]
+  },
+  ks2_ancient_greece: {
+    "unitId": "ks2_ancient_greece",
+    "title": "Ancient Greece",
+    "era": "c. 800–146 BC",
+    "keyStage": "KS2",
+    "curatorDebate": {
+      "title": "Settle the History Detectives’ Debate: What Tells Us Most About Ancient Greece?",
+      "prompt": "Using these six unseen museum objects instead of marble temples and hero poems alone, pick one object that supports each claim below—then write your own Museum Label.",
+      "writtenRecordsTerm": "marble temples and hero poems",
+      "claimA": {
+        "label": "Claim A · Clever Skills, Trade & Inventions",
+        "text": "Ancient Greece thrived because of practical skills—sea-trading jars, hoplite gear, medical tools, and clever gear-wheel calculators."
+      },
+      "claimB": {
+        "label": "Claim B · Everyday Life, Childhood & Shared Sport",
+        "text": "Ordinary people’s daily lives—children’s toys, Olympic athletes’ training weights, and shared beliefs—tell us just as much as famous battles."
+      },
+      "synthesis": "Marble temples and hero poems show how Greeks wanted to be remembered, yet these six surviving objects reveal how Greece really worked. Sea-traders carried perfumed oil in octopus jars while children played with jointed clay dolls, Olympic jumpers swung heavy lead weights to fly further, hoplites planted inscribed spear-butts in camp, doctors warmed bronze cupping vessels, and Hellenistic engineers built gear-wheel calculators that even tracked future Olympic Games."
+    },
+    "exhibits": [
+      {
+        "id": "ks2ag_01",
+        "tier": 1,
+        "lessonIndex": 0,
+        "name": "Mycenaean Terracotta Octopus Stirrup Jar",
+        "date": "c. 1200–1100 BC",
+        "lessonLink": "Enquiry 1 · Mountains, Islands & City-States",
+        "accreditationCue": "Complete Enquiry 1 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_greece/museum/greece_museum_01_octopus_stirrup_jar_met.jpg",
+        "archive": "The Metropolitan Museum of Art, New York (53.11.6)",
+        "mysteryClues": [
+          {
+            "label": "Artwork",
+            "value": "Swirling black-brown octopus with wide ringed eyes, curling tentacles, and painted fish"
+          },
+          {
+            "label": "Top Handles",
+            "value": "Two loop handles meet a solid closed-off centre stem beside a narrow side spout"
+          },
+          {
+            "label": "Size",
+            "value": "26 cm tall rounded clay vase built to sit steady without tipping easily"
+          }
+        ],
+        "mysteryPrompt": "Look at the top of this Mycenaean clay jar: the tall middle neck between the two handles is completely sealed shut, so liquid only drips out of a tiny side spout! Why did Bronze Age Greek potters build jars like this—and paint an octopus wrapping all the way round?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A sealed sea-trader's jar built to keep oil from spilling",
+            "isMatch": true,
+            "note": "Spot on — called a “stirrup jar” because its handles look like riding stirrups, this clever narrow-spouted bottle stopped precious olive oil or scented perfume from splashing out on rocking wooden ships."
+          },
+          {
+            "id": "b",
+            "text": "A Greek soldier's water bottle carried across mountain paths",
+            "isMatch": false,
+            "note": "Look at the wide 21.5 cm belly and sea creatures painted on the clay—this 26 cm storage jar was packed inside wooden merchant ships, not clipped to a soldier's belt."
+          },
+          {
+            "id": "c",
+            "text": "A painted honey bowl left beside Mycenae's stone Lion Gate",
+            "isMatch": false,
+            "note": "Its closed-off middle stem and narrow pouring spout were designed for pouring liquid oil drop by drop rather than scooping thick honey."
+          }
+        ],
+        "placard": "Made in the Mycenaean Bronze Age around 1200–1100 BC, this rounded clay “stirrup jar” was built for life at sea. Potters sealed the tall central stem between the two loop handles and added a narrow spout on the shoulder so expensive olive oil or perfumed oil could be poured slowly without spilling on a rolling ship. Its bold octopus and darting fish celebrate the Aegean Sea that linked Greek islands and mainland ports.",
+        "revealHeading": "What Fortress Walls Miss",
+        "revealsWhatChroniclesMiss": "Stone ruins like Mycenae's Lion Gate show mighty kings, while one octopus jar proves ordinary sailors and potters turned Greece's rocky seas into busy trade highways.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "A museum jar shows how Mycenaean traders packed liquid oil, though it cannot tell us which island harbour the ship sailed from or what the buyer traded back.",
+        "whyItMatters": "Brings Bronze Age Greek sea-trade and clever everyday pottery design vividly to life."
+      },
+      {
+        "id": "ks2ag_02",
+        "tier": 2,
+        "lessonIndex": 1,
+        "name": "Corinthian Jointed Terracotta Doll",
+        "date": "5th century BC",
+        "lessonLink": "Enquiry 2 · Growing Up in Athens and Sparta",
+        "accreditationCue": "Complete Enquiry 2 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_greece/museum/greece_museum_02_corinthian_jointed_doll_met.jpg",
+        "archive": "The Metropolitan Museum of Art, New York (44.11.8)",
+        "mysteryClues": [
+          {
+            "label": "Size",
+            "value": "12 cm tall baked clay figure painted in red and dark brown patterns"
+          },
+          {
+            "label": "Joints",
+            "value": "Tiny drilled holes at both shoulders and hips where separate clay arms and legs hang"
+          },
+          {
+            "label": "Headwear",
+            "value": "Tall cylindrical headdress above painted curls and a patterned tunic"
+          }
+        ],
+        "mysteryPrompt": "Most famous stories about Athens and Sparta talk about grown men voting on the Pnyx or training for war. Look closely at this tiny 12 cm clay figure's shoulders and hips—who owned it, and why did the potter bake its arms and legs as separate pieces?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A temple statue hidden inside an Athenian voting hall",
+            "isMatch": false,
+            "note": "Look at the hanging separate arms and legs—temple statues were carved solid, while holes at the shoulders and thighs allowed limbs to swing."
+          },
+          {
+            "id": "b",
+            "text": "A wooden-style prize given to Spartan boys in the barracks",
+            "isMatch": false,
+            "note": "This tiny painted figure was made in Corinth as an articulated doll—showing childhood play that grown-up war histories rarely mention."
+          },
+          {
+            "id": "c",
+            "text": "A child's clay doll with string holes for moving limbs",
+            "isMatch": true,
+            "note": "Spot on — Greek potters pierced little holes at the shoulders and thighs so cord or wire could tie the clay arms and legs on, letting children pose and move their doll."
+          }
+        ],
+        "placard": "Crafted in Corinth in the 5th century BC—the same century Athens built its democracy and clashed with Sparta—this 12 cm terracotta doll was made to move. Potters pierced tiny holes through the shoulders and upper legs so string could hold separate clay limbs in place, letting girls pose their toy and dress it in tiny woven scraps. Greek girls sometimes dedicated their beloved childhood dolls at a temple just before getting married.",
+        "revealHeading": "What Speeches Miss",
+        "revealsWhatChroniclesMiss": "Athenian law speeches and Spartan military rules focus on adult men, whereas a jointed clay doll restores the hidden story of Greek children and girls' everyday play.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "We can see how the potter painted its dress and pierced its joints, yet we do not know the name of the girl who played with it or whether she grew up free or enslaved.",
+        "whyItMatters": "Reminds young historians that Ancient Greek city-states were full of children playing, not just politicians and soldiers."
+      },
+      {
+        "id": "ks2ag_03",
+        "tier": 3,
+        "lessonIndex": 2,
+        "name": "Pair of Ancient Greek Lead Jumping Weights (Halteres)",
+        "date": "5th century BC",
+        "lessonLink": "Enquiry 3 · Myths & The Ancient Olympics",
+        "accreditationCue": "Complete Enquiry 3 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_greece/museum/greece_museum_03_lead_jumping_weights_bm.jpg",
+        "archive": "The British Museum, London (GR 1837,0609.83)",
+        "mysteryClues": [
+          {
+            "label": "Material",
+            "value": "Heavy cast grey lead shaped into two matching curved handles"
+          },
+          {
+            "label": "Weight",
+            "value": "Slightly over 1 kilogram each—solid metal with a deep palm grip"
+          },
+          {
+            "label": "Use",
+            "value": "Carried in both hands by Olympic pentathlon athletes in the sand-pit event"
+          }
+        ],
+        "mysteryPrompt": "Wait a minute—why on earth would an Ancient Olympic long-jumper pick up two heavy curved lumps of solid lead weighing over a kilogram each before leaping into the sand pit? Wouldn't extra weight pull a jumper straight down?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "Heavy iron door handles from Zeus's stone temple",
+            "isMatch": false,
+            "note": "Look at the smooth curved grip sized cleanly for human fists—these matching lead pieces were athletic weights called halteres."
+          },
+          {
+            "id": "b",
+            "text": "Hand weights swung by Olympic athletes to leap further",
+            "isMatch": true,
+            "note": "Spot on — athletes swung heavy halteres forward as they sprang off the board, then thrust them backward mid-air to push their body further into the sand."
+          },
+          {
+            "id": "c",
+            "text": "Curved lead horseshoes nailed onto chariot ponies",
+            "isMatch": false,
+            "note": "Ancient Greek horses were usually unshod, and these 1 kg curved grips have no nail holes—they fitted right inside a runner's palms."
+          }
+        ],
+        "placard": "Called halteres (from the Greek word for leaping), these curved 5th-century BC lead weights from The British Museum helped Ancient Olympic athletes beat gravity. Long-jumpers held one weight in each hand, swung them hard forward at take-off to boost their spring, and snapped them backward just before landing. Tests by modern sports scientists prove swinging halteres really can add extra centimetres to a standing jump!",
+        "revealHeading": "What Marble Statues Miss",
+        "revealsWhatChroniclesMiss": "Grand statues of Zeus celebrate the sacred truce, while a scarred pair of lead hand-weights reveals the clever sports science and hard training behind Olympic glory.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "Holding surviving halteres shows what equipment jumpers used, not whether athletes made standing jumps or a running leap in one single bound or five.",
+        "whyItMatters": "Turns the Ancient Olympic pentathlon into a surprising, hands-on physics puzzle pupils never forget."
+      },
+      {
+        "id": "ks2ag_04",
+        "tier": 4,
+        "lessonIndex": 3,
+        "name": "Inscribed Greek Bronze Spear-Butt (Sauroter)",
+        "date": "c. 500 BC",
+        "lessonLink": "Enquiry 4 · Marathon, Thermopylae & Salamis",
+        "accreditationCue": "Complete Enquiry 4 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_greece/museum/greece_museum_04_bronze_spear_butt_met.jpg",
+        "archive": "The Metropolitan Museum of Art, New York (38.11.7)",
+        "mysteryClues": [
+          {
+            "label": "Shape",
+            "value": "42.3 cm long four-sided green-patinated bronze spike with a hollow round socket"
+          },
+          {
+            "label": "Decoration",
+            "value": "Delicate silver-inlaid ivy leaves circling the socket rim"
+          },
+          {
+            "label": "Words",
+            "value": "Carved Greek letters dedicating the weapon after battle as sacred war spoils"
+          }
+        ],
+        "mysteryPrompt": "At first glance this 42 cm pointed bronze spike looks like the front tip of a spear. Yet Greek hoplites bolted this spike onto the BOTTOM back end of their wooden spear shaft! Why put a sharp bronze point on the tail end of a spear?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A bronze spike fitted onto the back end of a hoplite spear",
+            "isMatch": true,
+            "note": "Spot on — a sauroter balanced the front iron spearhead, stuck the spear upright in camp so wood stayed dry, and worked as a spare point if the shaft snapped."
+          },
+          {
+            "id": "b",
+            "text": "A Persian archer's giant arrow tip dropped near Thermopylae",
+            "isMatch": false,
+            "note": "At 42.3 cm long and solid cast bronze, this was far too large and heavy for an arrow—it capped the wooden butt of an infantry spear."
+          },
+          {
+            "id": "c",
+            "text": "A bronze shipbuilding chisel carried aboard Athenian triremes",
+            "isMatch": false,
+            "note": "Read the carved Greek letters along its side: victorious soldiers dedicated this bronze spear-butt at a temple after capturing it in battle."
+          }
+        ],
+        "placard": "Dated around 500 BC—just ten years before the Battle of Marathon—this four-sided bronze spike is a hoplite spear-butt, nicknamed a sauroter (“lizard-killer”). Fitted to the bottom of a long wooden spear, it balanced the heavy iron tip in front, let soldiers plant spears upright in the ground at camp, and became a deadly backup point if the wooden pole broke in a phalanx push. Carved Greek letters record it was taken from the Heraeans and dedicated to twin heroes Castor and Pollux.",
+        "revealHeading": "What Battle Maps Miss",
+        "revealsWhatChroniclesMiss": "Arrows on battle maps show big troop moves, whereas a silver-inlaid spear-butt reveals both the practical design of phalanx gear and soldiers' thank-offerings after surviving war.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "A dedicated spear-butt proves Greek soldiers fought fiercely and thanked the gods with war spoils, though it cannot tell us the personal courage or fear of the fighter who carried it.",
+        "whyItMatters": "Helps pupils picture how a two-ended Greek hoplite spear actually worked inside a tight phalanx wall."
+      },
+      {
+        "id": "ks2ag_05",
+        "tier": 5,
+        "lessonIndex": 4,
+        "name": "Ancient Greek Bronze Medical Cupping Vessel",
+        "date": "c. 400–100 BC",
+        "lessonLink": "Enquiry 5 · Theatre, Philosophy, Maths & Medicine",
+        "accreditationCue": "Complete Enquiry 5 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_greece/museum/greece_museum_05_bronze_cupping_vessel_wellcome.jpg",
+        "archive": "Wellcome Collection, London (A.67418 / L0057304)",
+        "mysteryClues": [
+          {
+            "label": "Material",
+            "value": "Round-bellied hammered bronze cup with green patina and flared smooth rim"
+          },
+          {
+            "label": "Find-spot",
+            "value": "Dug up by archaeologists in Greek-settled Syracuse, Sicily, in 1926"
+          },
+          {
+            "label": "Method",
+            "value": "Doctors warmed the metal cup briefly before pressing its smooth lip against skin"
+          }
+        ],
+        "mysteryPrompt": "Around the time of Hippocrates, Greek doctors started hunting for physical causes of sickness instead of blaming angry gods. Why did a Greek healer keep this round, smooth-rimmed bronze cup—and gently warm it before pressing it onto a patient's back?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A bronze ink pot used by Athens's barefoot philosophers",
+            "isMatch": false,
+            "note": "Look at the wide flared drinking-cup rim and rounded bowl—ancient ink pots had narrow necks to keep ink from drying out."
+          },
+          {
+            "id": "b",
+            "text": "A tiny theatre bell rung before tragedies began",
+            "isMatch": false,
+            "note": "There is no clapper hook inside, and this bronze pot was excavated with ancient medical tools for treating sick patients."
+          },
+          {
+            "id": "c",
+            "text": "A doctor's heated bronze cup that created skin suction",
+            "isMatch": true,
+            "note": "Spot on — as warm air inside the bronze cup cooled against the skin, gentle suction pulled blood to the surface to try to rebalance the patient's body."
+          }
+        ],
+        "placard": "Excavated in 1926 in Syracuse—a bustling Greek city on Sicily—this battered bronze cupping vessel dates from 400–100 BC. Followers of Hippocrates believed sickness happened when the body's four natural fluids, or “humours”, fell out of balance. To treat pain or fever without magic spells, a doctor warmed the cup's inside air and pressed its wide rim onto a patient's skin; as the air cooled, gentle suction drew blood toward the surface.",
+        "revealHeading": "What Marble Busts Miss",
+        "revealsWhatChroniclesMiss": "Statues of Hippocrates honour a wise thinker, while a worn bronze cupping pot puts real Ancient Greek medical tools right inside the doctor's clinic.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "A surviving bronze cup proves Greek healers practised physical treatments, though today's doctors know balancing “four humours” did not actually cure infections.",
+        "whyItMatters": "Shows the real shift from temple prayers to hands-on observation and medical instruments in Ancient Greece."
+      },
+      {
+        "id": "ks2ag_06",
+        "tier": 6,
+        "lessonIndex": 5,
+        "isSynthesisExhibit": true,
+        "name": "The Antikythera Mechanism (Fragment A Bronze Gears)",
+        "date": "c. 150–100 BC",
+        "lessonLink": "Enquiry 6 · Alexander the Great & Legacy Today",
+        "accreditationCue": "Complete Enquiry 6 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_ancient_greece/museum/greece_museum_06_antikythera_mechanism_nama.jpg",
+        "archive": "National Archaeological Museum, Athens (X 15087)",
+        "mysteryClues": [
+          {
+            "label": "Discovery",
+            "value": "Pulled by sponge divers in 1901 from an ancient Roman-era shipwreck off Antikythera"
+          },
+          {
+            "label": "Mechanism",
+            "value": "Four-spoked bronze wheel interlocking with dozens of tiny hand-cut toothed gears"
+          },
+          {
+            "label": "Inscriptions",
+            "value": "Microscopic Greek dial letters naming months, eclipses, and Pan-Hellenic games"
+          }
+        ],
+        "mysteryPrompt": "Sponge divers found this encrusted lump of green bronze gears at the bottom of the sea in 1901. When scientists X-rayed it, they discovered over thirty interlocking toothed wheels marked with Greek months, eclipses, and Olympic years! What was this astonishing Hellenistic invention?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A rusted warship shield plate stamped with an owl",
+            "isMatch": false,
+            "note": "Look closely at the four-spoked gear wheel and stacked toothed cogs—shield plates were hammered flat rather than built like clockwork."
+          },
+          {
+            "id": "b",
+            "text": "A geared bronze calculator that tracked eclipses and games",
+            "isMatch": true,
+            "note": "Spot on — turning a side crank spun thirty bronze gears to predict sun and moon eclipses and even count down the four-year cycle of the Olympic Games."
+          },
+          {
+            "id": "c",
+            "text": "A bronze door lock from Alexandria's Great Library",
+            "isMatch": false,
+            "note": "X-rays revealed intricate planetary dials and Greek astronomical inscriptions—making this the world's oldest surviving geared computer."
+          }
+        ],
+        "placard": "Recovered from a sunken merchant ship off the Greek island of Antikythera in 1901, this green bronze fragment (c. 150–100 BC) stunned modern scientists. Inside its wooden box, over thirty precision-cut toothed bronze gears worked together when an operator turned a hand crank. Built during the Hellenistic age that followed Alexander's conquests, it combined Greek geometry and Babylonian star records to predict eclipses, moon phases, and the exact dates of the Ancient Olympic Games.",
+        "revealHeading": "What Conquerors’ Coins Miss",
+        "revealsWhatChroniclesMiss": "Coins and mosaics show Alexander's armies, while this sunken bronze gear-machine reveals how Hellenistic thinkers turned Greek maths into the world's first known mechanical computer.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "Because the wooden case rotted away and several fragments are missing, archaeologists still debate which Greek workshop—perhaps in Rhodes or Syracuse—built this exact machine.",
+        "whyItMatters": "Unites the whole unit by linking Greek maths, sea trade, the Olympics, and Hellenistic science in one breathtaking machine."
+      }
+    ]
+  },
+  ks2_romans: {
+    "unitId": "ks2_romans",
+    "title": "The Romans in Britain",
+    "era": "55 BC–AD 410",
+    "keyStage": "KS2",
+    "curatorDebate": {
+      "title": "Settle the History Detectives’ Debate: Did Rome’s Story in Britain Belong Only to Emperors & Soldiers — Or Everyday Makers & Local People Too?",
+      "prompt": "Using these six unseen museum objects instead of Roman stone forts and generals’ books alone, pick one object that supports each claim below—then write your own Museum Label.",
+      "writtenRecordsTerm": "Roman stone forts and generals’ books",
+      "claimA": {
+        "label": "Claim A · Roman Army Power, Roads & Imperial Rule",
+        "text": "Roman rule reshaped Britain through unstoppable army engineering, straight paved highways, Latin milestones, and emperors’ statues."
+      },
+      "claimB": {
+        "label": "Claim B · British Craftworkers, Resistance & Everyday Life",
+        "text": "Local Celtic makers, fierce rebels, frontier travellers, and ordinary town traders kept their own skills, voices, and daily habits alive."
+      },
+      "synthesis": "Roman pickaxes, Latin milestones, and bronze imperial statues prove how powerfully Rome’s army and laws reshaped Britain. Yet these six finds tell a richer story too: Celtic craftworkers hammered enamelled chariot rings and wall cups, rebels toppled an emperor’s head into a Suffolk river, and freedmen like Tibullus bought and sold goods in London’s muddy streets."
+    },
+    "exhibits": [
+      {
+        "id": "ks2rom_01",
+        "tier": 1,
+        "lessonIndex": 0,
+        "name": "Celtic Enamelled Bronze Chariot Terret Ring",
+        "date": "1st century AD",
+        "lessonLink": "Enquiry 1 · Celtic Britain Before the Romans",
+        "accreditationCue": "Complete Enquiry 1 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_romans/museum/museum_01_norfolk_celtic_terret_ring.jpg",
+        "archive": "The Metropolitan Museum of Art, New York (1988.79)",
+        "mysteryClues": [
+          {
+            "label": "Shape",
+            "value": "Heavy green-patinated bronze loop with a smooth, slightly curved strap bar along the bottom"
+          },
+          {
+            "label": "Enamel",
+            "value": "Carved swirls and dots filled with bright red melted glass enamel"
+          },
+          {
+            "label": "Findspot",
+            "value": "Unearthed by a farmer ploughing a field near Norwich, Norfolk, in Iceni lands"
+          }
+        ],
+        "mysteryPrompt": "Romans often wrote that Iron Age Britons were wild fighters with simple gear. Look closely at this glowing bronze and red-enamel ring ploughed up in Norfolk—why did Celtic craftworkers fasten it to a chariot yoke?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A Roman bronze bracelet worn by wealthy town governors",
+            "isMatch": false,
+            "note": "Look at the thick projecting collars and flat base bar—far too chunky for a human wrist, this looped ring bolted onto wood to guide horse reins."
+          },
+          {
+            "id": "b",
+            "text": "A Celtic bronze rein ring from a horse’s harness",
+            "isMatch": true,
+            "note": "Spot on — called a terret ring, it strapped onto a wooden chariot yoke so leather reins glided smoothly while bright red enamel flashed in the sun."
+          },
+          {
+            "id": "c",
+            "text": "A bronze door knocker from an Iron Age hillfort hut",
+            "isMatch": false,
+            "note": "Thatched roundhouses had wooden doors without metal knockers; Celtic chariot drivers relied on flanged bronze rein rings like this to steer fast horses."
+          }
+        ],
+        "placard": "Reportedly ploughed up by a farmer near Norwich in East Anglia—heartland of the Iceni tribe—this glittering ring was a terret, or rein guide, strapped to a two-horse chariot yoke. Iron Age smiths cast the heavy flanged bronze loop and inlaid carved curves with molten red glass enamel. When Julius Caesar landed in 55 BC, skilled Celtic charioteers steered fast teams using fittings just like this.",
+        "revealHeading": "What Roman Writers Miss",
+        "revealsWhatChroniclesMiss": "Julius Caesar feared Celtic war chariots in battle, while this bright red-enamelled ring proves British smiths turned everyday horse gear into dazzling art.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "Because a plough turned up this single ring by chance without the wooden chariot beside it, we do not know whether it belonged to a battle chariot or a proud tribal cart.",
+        "whyItMatters": "Shows the skill, colour, and chariot craft of Iron Age tribes in eastern Britain."
+      },
+      {
+        "id": "ks2rom_02",
+        "tier": 2,
+        "lessonIndex": 1,
+        "name": "Roman Iron Legionary Dolabra (Pickaxe-Axe)",
+        "date": "1st–2nd century AD",
+        "lessonLink": "Enquiry 2 · Emperor Claudius Invades Britain",
+        "accreditationCue": "Complete Enquiry 2 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_romans/museum/museum_02_roman_legionary_dolabra.jpg",
+        "archive": "Museo de Prehistoria de Valencia (1st–2nd c. AD)",
+        "mysteryClues": [
+          {
+            "label": "Left End",
+            "value": "Broad, flat iron axe blade sharpened for chopping thick timber"
+          },
+          {
+            "label": "Right End",
+            "value": "Long, curved iron pick blade built for breaking hard earth and stone"
+          },
+          {
+            "label": "Centre",
+            "value": "Heavy oval socket hole where a stout wooden handle slotted tightly"
+          }
+        ],
+        "mysteryPrompt": "Every Roman legionary marched 20 miles a day carrying weapons, food, and this double-ended iron tool. Why was it just as vital to Claudius’s AD 43 invasion as a sword or shield?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A Roman army pickaxe-axe for chopping and digging",
+            "isMatch": true,
+            "note": "Exactly right — called a dolabra, this clever two-in-one tool let legions chop trees, clear roads, and dig deep camp ditches every single evening."
+          },
+          {
+            "id": "b",
+            "text": "A Celtic blacksmith’s hammer for shaping heavy gold torcs",
+            "isMatch": false,
+            "note": "Gold torc smiths needed tiny fine hammers and chisels; this chunky iron head combines a woodcutter’s axe with a tough earth-breaking pick."
+          },
+          {
+            "id": "c",
+            "text": "A stone quarry chisel used to carve town statues",
+            "isMatch": false,
+            "note": "Notice the oval wooden-shaft hole in the middle—soldiers swung this heavy tool two-handed to fell trees and hack out fort trenches."
+          }
+        ],
+        "placard": "Roman legions won Britain as much with spades and axes as with swords. At the end of every day’s march, soldiers slung off their iron dolabra to fell woodland, level ground, and dig a deep defensive ditch and bank around their camp. By nightfall, 5,000 troops slept safely inside an instant wooden fortress—leaving enemy tribes nowhere easy to strike.",
+        "revealHeading": "What Battle Stories Miss",
+        "revealsWhatChroniclesMiss": "Invasion tales love charging elephants and clashing swords, while this plain iron tool shows that teamwork and camp-building won the conquest.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "Because its wooden handle rotted away centuries ago and this example survived in Spain, it shows the standard Roman kit rather than one named soldier’s camp in Kent.",
+        "whyItMatters": "Explains how Emperor Claudius’s legions marched across Britain so swiftly in AD 43."
+      },
+      {
+        "id": "ks2rom_03",
+        "tier": 3,
+        "lessonIndex": 2,
+        "name": "Severed Bronze Head of Emperor Claudius",
+        "date": "1st century AD",
+        "lessonLink": "Enquiry 3 · Boudicca’s Iceni Rebellion",
+        "accreditationCue": "Complete Enquiry 3 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_romans/museum/museum_03_claudius_bronze_head_suffolk.jpg",
+        "archive": "The British Museum, London (BEP 1965,1201.1)",
+        "mysteryClues": [
+          {
+            "label": "Face",
+            "value": "Life-size hollow cast bronze head with short hair, prominent ears, and empty eye sockets"
+          },
+          {
+            "label": "Neck",
+            "value": "Jagged, violently snapped metal edge where the head was wrenched off a body"
+          },
+          {
+            "label": "Findspot",
+            "value": "Pulled from mud in the River Alde at Rendham, Suffolk, in East Anglia"
+          }
+        ],
+        "mysteryPrompt": "In 1907, a boy digging beside a quiet Suffolk river spotted dark metal poking from the mud. Look at the jagged, snapped bronze neck—what dramatic AD 60–61 event does this torn head capture?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A Roman soldier’s bronze parade helmet worn in battles",
+            "isMatch": false,
+            "note": "Look underneath the chin—there is a rough, torn bronze neck where this solid portrait head was hacked off a full standing statue."
+          },
+          {
+            "id": "b",
+            "text": "A Celtic Druid’s temple mask carved for river prayers",
+            "isMatch": false,
+            "note": "Compare the cropped Roman hairstyle and sharp nose with Emperor Claudius’s coins—this was a Roman imperial statue, not a Celtic mask."
+          },
+          {
+            "id": "c",
+            "text": "A bronze emperor’s statue head hacked off in revolt",
+            "isMatch": true,
+            "note": "Brilliant detective work — historians think Boudicca’s rebels smashed Claudius’s statue at Camulodunum (Colchester) and dumped his head as a trophy in Iceni river waters."
+          }
+        ],
+        "placard": "Cast slightly larger than life size, this bronze portrait depicts Emperor Claudius, whose invasion brought Roman taxes to East Anglia. Its glass or stone eyes were prized out and the neck was violently hacked from a standing statue—likely outside Colchester’s Roman temple during Boudicca’s AD 60 rebellion. Carried north into Iceni territory, it ended up buried in the River Alde.",
+        "revealHeading": "What Roman Histories Miss",
+        "revealsWhatChroniclesMiss": "Roman books wrote down Boudicca’s speeches from afar, while this torn bronze head puts real rebel anger and triumph right in front of our eyes.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "No eyewitness label was buried with the statue, so historians cannot prove 100% whether it came from Colchester in AD 60 or whether it portrays young Nero instead of Claudius.",
+        "whyItMatters": "Brings the fury of Boudicca’s Iceni uprising vividly to life without any guesswork."
+      },
+      {
+        "id": "ks2rom_04",
+        "tier": 4,
+        "lessonIndex": 3,
+        "name": "The Staffordshire Moorlands Enamelled Wall Cup",
+        "date": "2nd century AD",
+        "lessonLink": "Enquiry 4 · Hadrian’s Wall & Frontier Soldiers",
+        "accreditationCue": "Complete Enquiry 4 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_romans/museum/museum_04_hadrians_wall_enamelled_cup.jpg",
+        "archive": "British Museum / Potteries / Tullie House (2005,1204.1)",
+        "mysteryClues": [
+          {
+            "label": "Colours",
+            "value": "Swirling turquoise, cobalt-blue, and red melted glass enamel patterns"
+          },
+          {
+            "label": "Letters",
+            "value": "Engraved Latin names around the rim: MAIS, COGGABATA, VXELODVNVM, CAMMOGLANNA"
+          },
+          {
+            "label": "Inscription",
+            "value": "Also names Hadrian’s frontier as VAL[L]I AELI and its owner, Draco"
+          }
+        ],
+        "mysteryPrompt": "Zoom in on the capital letters carved along this little bronze bowl’s rim. Why would a soldier or traveller carry a colourful cup printed with four real Roman fort names?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A Roman officer’s gold wine bowl imported from Italy",
+            "isMatch": false,
+            "note": "Look at the swirling Celtic-style curves and the British fort names around the rim—this was crafted in Britain, not imported from Rome."
+          },
+          {
+            "id": "b",
+            "text": "A colourful enamel souvenir cup naming Hadrian’s Wall forts",
+            "isMatch": true,
+            "note": "Spot on — just like modern holiday mugs, this enamelled cup celebrated the western forts of Hadrian’s Wall (Vali Aeli) for a proud veteran named Draco."
+          },
+          {
+            "id": "c",
+            "text": "A secret measuring scoop used for weighing silver coins",
+            "isMatch": false,
+            "note": "Read the carved words above the blue and red swirls: they spell out four real forts guarding the western edge of Hadrian’s Wall."
+          }
+        ],
+        "placard": "Found by metal detectorists in Staffordshire in 2003, this small bronze pan originally had a flat handle. Its colourful turquoise, blue, and red swirls blend traditional Celtic enamelwork with Roman Latin letters. Around the rim it lists four forts on the western end of Hadrian’s Wall—Bowness, Drumburgh, Stanwix, and Castlesteads—naming the Wall Vali Aeli after Emperor Hadrian’s family name.",
+        "revealHeading": "What Stone Ruins Miss",
+        "revealsWhatChroniclesMiss": "Grey wall stones make the frontier look bleak and lonely, while this bright cup proves soldiers kept proud souvenirs and blended Roman and Celtic tastes.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "Although the cup names Draco and four western forts, it does not tell us whether Draco marched down to Staffordshire himself or gave the cup as a gift.",
+        "whyItMatters": "Connects real Latin place names on Hadrian’s Wall to the people who lived and served there."
+      },
+      {
+        "id": "ks2rom_05",
+        "tier": 5,
+        "lessonIndex": 4,
+        "name": "Londinium Wooden Wax Writing Tablet & Iron Stylus",
+        "date": "8 January AD 57",
+        "lessonLink": "Enquiry 5 · Life in Roman Towns",
+        "accreditationCue": "Complete Enquiry 5 Quick Recall (60%+) or Quiz",
+        "image": "images/ks2_romans/museum/museum_05_londinium_wax_tablet_stylus.jpg",
+        "archive": "London Mithraeum Bloomberg SPACE (Tab.Lond.Bloomberg WT44)",
+        "mysteryClues": [
+          {
+            "label": "Board",
+            "value": "Hollowed-out wooden rectangle with a raised rim and thumb notch at the top"
+          },
+          {
+            "label": "Pen",
+            "value": "Slender iron rod with a sharp tip at one end and a flat scraper blade at the other"
+          },
+          {
+            "label": "Scratches",
+            "value": "Faint Latin marks pressed right through vanished black beeswax into the wood"
+          }
+        ],
+        "mysteryPrompt": "Paper cost too much for everyday shopping lists and business bills in Roman London. Look at the hollow wooden tray and its two-ended iron rod—how did townspeople write and erase messages on them?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A carpenter’s wooden ruler and chisel for laying floors",
+            "isMatch": false,
+            "note": "Look closely at the thin wood tray and pointed iron pen—builders used sighting tools and plumb lines, while merchants wrote notes on this."
+          },
+          {
+            "id": "b",
+            "text": "A bathhouse soap tray and bronze scraper for olive oil",
+            "isMatch": false,
+            "note": "Bathhouse scrapers (strigils) had deeply curved blades; this straight iron stylus has a writing point at one end and a wax-smoothing blade at the other."
+          },
+          {
+            "id": "c",
+            "text": "An erasable beeswax writing board and iron metal pen",
+            "isMatch": true,
+            "note": "Spot on — scribes filled the tray with soft black beeswax, scratched Latin words with the sharp point, and smoothed wax flat again with the blunt blade."
+          }
+        ],
+        "placard": "Excavated from wet mud beneath London’s financial district, this wooden tablet once held a coat of soft black beeswax. On 8 January AD 57, a formerly enslaved man named Tibullus pressed his iron stylus too hard, leaving faint scratches right into the wood underneath: an IOU promising to pay Gratus 105 silver denarii for town goods. It is the oldest dated handwritten document ever found in Britain.",
+        "revealHeading": "What Grand Forums Miss",
+        "revealsWhatChroniclesMiss": "Town plans show huge marble temples, while this everyday reusable notepad lets us hear two ordinary freedmen doing business in noisy Roman London.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "Because Tibullus’s note only lists 105 denarii for merchandise, we still do not know what exact goods—cloth, wine, pottery, or grain—changed hands that winter day.",
+        "whyItMatters": "Brings everyday Latin reading, writing, and town trade vividly to life in Londinium."
+      },
+      {
+        "id": "ks2rom_06",
+        "tier": 6,
+        "lessonIndex": 5,
+        "isSynthesisExhibit": true,
+        "name": "The Rhiwiau-uchaf Farm Romano-British Milestone",
+        "date": "AD 120–121",
+        "lessonLink": "Enquiry 6 · Farewell to the Legions & Roman Legacy",
+        "accreditationCue": "Complete Enquiry 6 Quick Recall (60%+) or finish a unit quiz",
+        "image": "images/ks2_romans/museum/museum_06_rhiwiau_roman_milestone.jpg",
+        "archive": "The British Museum, London (PRB 1883,0725.1 / RIB 2265)",
+        "mysteryClues": [
+          {
+            "label": "Shape",
+            "value": "Two-metre-tall cylindrical gritstone pillar dug out of a farm field in North Wales"
+          },
+          {
+            "label": "Words",
+            "value": "Six rows of carved capital Latin letters naming Emperor Hadrian and A KANOVIO"
+          },
+          {
+            "label": "Numbers",
+            "value": "Ends clearly at the bottom line with Roman numerals: M P VIII"
+          }
+        ],
+        "mysteryPrompt": "Farmers uncovered this two-metre-tall stone pillar beside an old North Wales route in 1883. Look at the carved Latin letters and the Roman numerals VIII at the bottom—why did Rome plant stones like this across Britain?",
+        "hypotheses": [
+          {
+            "id": "a",
+            "text": "A carved Roman stone road marker showing miles in Latin",
+            "isMatch": true,
+            "note": "Spot on — M P VIII stands for eight Roman miles from Canovium fort, showing travellers both the distance and which emperor built the road."
+          },
+          {
+            "id": "b",
+            "text": "A Celtic standing stone carved with Druids’ star charts",
+            "isMatch": false,
+            "note": "Look at the crisp Roman capital letters and the Roman numerals VIII—this was carved in Latin by Roman road engineers, not Iron Age Druids."
+          },
+          {
+            "id": "c",
+            "text": "A broken marble pillar from a noisy town bathhouse",
+            "isMatch": false,
+            "note": "Town bathhouses used smooth columns to hold up roofs; this rough gritstone pillar stood outdoors along a highway to tell travellers how many miles remained."
+          }
+        ],
+        "placard": "Found near Llanfairfechan in Gwynedd in 1883, this towering milestone stood beside the Roman road linking forts along North Wales. Carved between AD 120 and 121, its Latin inscription names Emperor Hadrian before ending with A KANOVIO M P VIII—eight Roman miles from the fort of Canovium. Even after the legions sailed away in AD 410, straight Roman highways, Latin letters, and Roman numerals I, V, and X stayed woven into British life.",
+        "revealHeading": "What Timelines Miss",
+        "revealsWhatChroniclesMiss": "Timelines end Roman Britain abruptly in AD 410, while a weathered stone pillar proves roads, forts, Latin letters, and Roman numerals endured for centuries.",
+        "limitHeading": "What This Object Can’t Prove",
+        "evidenceLimit": "One buried milestone proves how well-marked Roman highways were under Hadrian, though it cannot show how muddy or damaged that road became after AD 410.",
+        "whyItMatters": "Ties together the whole unit’s big legacy: Roman roads, forts, Latin, and Roman numerals."
+      }
+    ]
+  }
 };
 
 export const ALL_PILOT_UNIT_IDS = Object.keys(UNIT_RELIC_COLLECTIONS);

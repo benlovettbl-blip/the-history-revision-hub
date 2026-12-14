@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "MEDIEVAL ENGLAND • 1066–1485",
     "title": "How was power won, maintained, and contested in Medieval England?",
-    "tagline": "Five Enquiries • Six Museum Mysteries • You Decide"
+    "tagline": "Five Enquiries • 1066–1485 • You Decide"
   },
   "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for Medieval England (1066–1485). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in D Dorian minor: Act 1 (0:00–0:26) opens mysterious and poised at 70 BPM with delicate medieval chamber harp, warm bowed cello, and sparse lute and viola da gamba; Act 2 (0:26–1:12) enters with a crisp restrained frame drum pulse and rhythmic string momentum accelerating gently to 90 BPM; Act 3 (1:12–1:45) drops percussion cleanly to solemn resonant solo cello and warm sustained strings before resolving on a deep, open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
-    "question": "Before we open Enquiry 1: Who truly shaped Medieval England—kings, tax collectors, and laws imposed from above, or the everyday townsfolk, workers, and villagers behind those six museum objects?",
-    "tip": "Pick one dramatic scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all five enquiries and unlock the Unexpected Museum.",
-    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "question": "Before we open Enquiry 1: Who truly shaped Medieval England—kings, tax collectors, and laws imposed from above, or the everyday townsfolk, workers, and villagers pushing back from below?",
+    "tip": "Pick one dramatic scene or medieval object you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all five enquiries.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "museumCta": {
       "unitId": "medieval_england",
-      "label": "Preview the 6 Museum Objects"
+      "label": "Bonus: Unit Museum"
     },
     "enquiries": [
       {
@@ -115,8 +115,8 @@
     },
     {
       "id": "b4",
-      "label": "4. Museum Mystery #2",
-      "eraBadge": "MUSEUM MYSTERY #2",
+      "label": "4. Notched Tax Wood",
+      "eraBadge": "ROYAL TAXES • MEDIEVAL",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
@@ -130,14 +130,14 @@
         },
         {
           "image": "/images/medieval_england/museum_02_exchequer_tally_sticks.jpg",
-          "label": "Museum Mystery #2",
+          "label": "Exchequer Tally Stick",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
-      "text": "Wait—don’t just trust royal parchment. Inside your unit museum sits a split, notched piece of timber. Why carve notches when clerks could already write?"
+      "text": "Wait—don’t just trust royal parchment. Medieval tax clerks also used split, notched sticks of timber. Why carve notches when clerks could already write?"
     },
     {
       "id": "b5",
@@ -159,8 +159,8 @@
     },
     {
       "id": "b6",
-      "label": "6. Museum Mystery #3",
-      "eraBadge": "MUSEUM MYSTERY #3",
+      "label": "6. Pilgrim Flask",
+      "eraBadge": "FAITH & PILGRIMAGE • c. 1350",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
@@ -194,7 +194,7 @@
     },
     {
       "id": "b8",
-      "label": "8. Museum Mystery #4",
+      "label": "8. Everyday Seals",
       "eraBadge": "LAW & IDENTITY • 1215–1500",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
@@ -209,7 +209,7 @@
         },
         {
           "image": "/images/medieval_england/museum_04_personal_seal_matrix.jpg",
-          "label": "Museum Mystery #4",
+          "label": "Personal Seal Matrix",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -234,7 +234,7 @@
         },
         {
           "image": "/images/medieval_england/museum_05_poulaine_shoe.jpg",
-          "label": "Museum Mystery #5",
+          "label": "Pointed Poulaine Shoe • 15th C.",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -245,8 +245,8 @@
     },
     {
       "id": "b10",
-      "label": "10. The Six Objects",
-      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "label": "10. Everyday Medieval Lives",
+      "eraBadge": "VILLAGE LIFE • c. 1450",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "calm, measured, intensely focused British female curator slowing down into a mystery, clear steady warm broadcast volume, zero whispering",
@@ -260,7 +260,7 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Six real objects sit waiting inside your unit museum—even tiny pierced lead discs unearthed far more often than swords. None tell the tidy royal story."
+      "text": "Archaeologists unearth tiny pierced lead spindle whorls far more often than knights’ swords. Medieval England was never just a tidy royal story."
     },
     {
       "id": "b11",
@@ -272,13 +272,13 @@
       "image": "/images/ks3_med7/med7_l5_s4_death_wat_tyler_smithfield_froissart.jpg",
       "objectPosition": "48% 28%",
       "startScale": 1.65,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 48,
       "originY": 48,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So how was power won, maintained, and contested in Medieval England? Across five enquiries and six objects, you decide."
+      "text": "So how was power won, maintained, and contested in Medieval England? Across five enquiries, you decide."
     }
   ]
 }

@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "THE INDUSTRIAL REVOLUTION • 1750–1872",
     "title": "How did steam, factories, and the fight for democracy transform Britain?",
-    "tagline": "Five Enquiries • Six Museum Mysteries • You Decide"
+    "tagline": "Five Enquiries • 1750–1872 • You Decide"
   },
   "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for industrial Britain (1750–1872). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in D minor to F major in 18th- and 19th-century British chamber ensemble style: Act 1 (0:00–0:26) opens sparse and atmospheric at 72 BPM with solo bowed cello, muted viola, and delicate acoustic harp harmonics; Act 2 (0:26–1:12) introduces a crisp rhythmic mechanical and anvil-like acoustic percussion pulse (muted iron-strike ticks, dry frame drum, and taut staccato cello ostinato) rising gradually to 94 BPM; Act 3 (1:12–1:45) drops all percussion cleanly to a quiet solo cello sustain before swelling into humane, warm British chamber strings and resolving on a deep, resonant open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
-    "question": "Before we open Enquiry 1: Who truly built and reshaped Industrial Britain—wealthy ironmasters, inventors, and Westminster MPs from above, or the mill hands, miners, and protesters behind those six museum objects?",
-    "tip": "Pick one grand scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all five enquiries and unlock the Unexpected Museum.",
-    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "question": "Before we open Enquiry 1: Who truly built and reshaped Industrial Britain—wealthy ironmasters, inventors, and Westminster MPs from above, or the mill hands, miners, and protesters on the ground?",
+    "tip": "Pick one grand scene or industrial artefact you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all five enquiries.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "museumCta": {
       "unitId": "industrialisation_and_empire",
-      "label": "Preview the 6 Museum Objects"
+      "label": "Bonus: Unit Museum"
     },
     "enquiries": [
       {
@@ -117,7 +117,7 @@
     {
       "id": "b4",
       "label": "4. Wood & Iron Tips",
-      "eraBadge": "MUSEUM MYSTERY • FACTORY MILLS",
+      "eraBadge": "FACTORY MILLS • 19TH C.",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
@@ -130,7 +130,7 @@
         },
         {
           "image": "/images/industrialisation_and_empire/museum_02_bradford_flying_shuttles.jpg",
-          "label": "Museum Mystery",
+          "label": "Powerloom Shuttle • 19th C.",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -159,7 +159,7 @@
     {
       "id": "b6",
       "label": "6. The 1831 Notice",
-      "eraBadge": "MUSEUM MYSTERY • 1831",
+      "eraBadge": "CHOLERA OUTBREAK • 1831",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
@@ -196,7 +196,7 @@
     {
       "id": "b8",
       "label": "8. Two Hanging Holes",
-      "eraBadge": "MUSEUM MYSTERY • 1819",
+      "eraBadge": "PETERLOO • 1819",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "focused, insistent British female curator contrasting parliamentary authority with an intriguing object clue, brisk clarity, steady normal broadcast volume, zero whispering",
@@ -209,7 +209,7 @@
         },
         {
           "image": "/images/industrialisation_and_empire/museum_04_peterloo_earthenware_plaque_1819.jpg",
-          "label": "Museum Mystery • 1819",
+          "label": "Peterloo Plaque • 1819",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -234,7 +234,7 @@
         },
         {
           "image": "/images/industrialisation_and_empire/museum_05_reform_bill_medal_1832_met.jpg",
-          "label": "Museum Mystery • 1832",
+          "label": "Reform Medal • 1832",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -246,8 +246,8 @@
     },
     {
       "id": "b10",
-      "label": "10. The Six Objects",
-      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "label": "10. Beneath the Engineering",
+      "eraBadge": "INDUSTRIAL BRITAIN • 1750–1872",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "calm, measured, intensely focused British female curator slowing down into a mystery, clear steady warm broadcast volume, zero whispering",
@@ -260,7 +260,7 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Great Victorian tunnels celebrate famous engineers—yet six objects wait in your unit museum, from copper tokens to a brass flame cage. None agree with the simple story."
+      "text": "Great Victorian tunnels celebrate famous engineers—yet worn loom shuttles, copper tokens, and brass miners’ lamps tell the harder truth of who paid the price."
     },
     {
       "id": "b11",
@@ -272,13 +272,13 @@
       "image": "/images/upgraded/ks3-empire-gw/ind_l3_banner_manchester_cottonopolis_1852.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.62,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 58,
       "originY": 50,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So how did steam, factories, and the fight for democracy transform Britain—and who truly built it? Across five enquiries and six objects, you decide."
+      "text": "So how did steam, factories, and the fight for democracy transform Britain—and who truly built it? Across five enquiries, you decide."
     }
   ]
 }

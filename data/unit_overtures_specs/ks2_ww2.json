@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "WORLD WAR II & THE HOME FRONT • 1933–1945",
     "title": "How did ordinary people show courage, kindness, and teamwork from 1933 to 1945?",
-    "tagline": "Eleven Enquiries • Six Unseen Museum Clues • You Decide"
+    "tagline": "Eleven Enquiries • 1933–1945 • You Decide"
   },
   "scorePrompt": "Create a 125-second strictly instrumental warm BBC historical documentary orchestral chamber score for 1940s British Home Front history aimed at young learners. Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh brass blasts or scary horror sounds. Three-act emotional arc in G minor and B-flat major: Act 1 (0:00–0:32) opens gentle and nostalgic at 74 BPM with expressive solo piano and warm cello; Act 2 (0:32–0:85) brings in a crisp, hopeful vintage brushed snare pulse and lifting British pastoral strings building steady wartime teamwork momentum at 90 BPM; Act 3 (0:85–125) softens tenderly to solo piano and warm sustained strings with quiet compassion before resolving on a hopeful, glowing major chord. Mixed gently for crystal-clear voiceover.",
   "endDilemma": {
     "eyebrow": "UNIT LAUNCH • 60-SECOND PARTNER TALK",
     "question": "Before we open Enquiry 1: What kept people going more during World War Two—clever wartime inventions and secret machines, or the everyday kindness and courage of ordinary families?",
-    "tip": "Pick one scene or museum clue you just spotted in the trailer and tell your partner your first detective guess—then investigate all eleven enquiries and solve all six unseen objects in the Unit Museum.",
+    "tip": "Pick one scene or wartime clue you just spotted in the trailer and tell your partner your first detective guess—then investigate all eleven enquiries.",
     "bookendNote": "Start of unit: share your first detective guess. End of unit: replay this trailer and see how many clues you can now explain!",
     "museumCta": {
       "unitId": "ks2_ww2",
-      "label": "Preview the 6 Museum Clues"
+      "label": "Bonus: Unit Museum"
     },
     "enquiries": [
       {
@@ -87,9 +87,9 @@
     },
     {
       "id": "b2",
-      "label": "2. Museum Clue #1",
-      "eraBadge": "MUSEUM CLUE #1 • 1939",
-      "speaker": "Museum Detective",
+      "label": "2. Identity Card, 1939",
+      "eraBadge": "HOME FRONT • SEPT 1939",
+      "speaker": "History Detective",
       "voiceKey": "female_historian",
       "style": "bright, engaged British female curator sharing an intriguing museum clue, warm clear volume, zero whispering",
       "image": "/images/ks2_ww2/museum_01_national_registration_card_1939.jpg",
@@ -98,7 +98,8 @@
       "scale": 1.03,
       "cutMode": "hard",
       "pauseAfterSec": 0.14,
-      "text": "And inside your classroom museum sits this folded brown card. Why did every person in Britain suddenly have to carry one in September 1939?"
+      "text": "Look closely at this folded brown card from September 1939. Why did every single person in Britain suddenly have to carry one everywhere they went?",
+      "ttsText": "Look closely at this folded brown card from September nineteen thirty-nine. Why did every single person in Britain suddenly have to carry one everywhere they went?"
     },
     {
       "id": "b3",
@@ -121,7 +122,7 @@
       "id": "b4",
       "label": "4. Journeys & Protection",
       "eraBadge": "RESCUE & SAFETY • 1938–40",
-      "speaker": "Museum Detective",
+      "speaker": "History Detective",
       "voiceKey": "female_historian",
       "style": "gentle, compassionate British female curator sharing a real child's story and puzzle, warm steady volume, zero whispering",
       "image": "/images/ks2_ww2/museum_02_baby_antigas_helmet_1940.jpg",
@@ -133,7 +134,7 @@
         },
         {
           "image": "/images/ks2_ww2/museum_02_baby_antigas_helmet_1940.jpg",
-          "label": "Museum Clue #2",
+          "label": "Baby Gas Helmet • 1939–40",
           "objectPosition": "52% 62%"
         }
       ],
@@ -160,21 +161,21 @@
     },
     {
       "id": "b6",
-      "label": "6. Museum Clues #3 & #4",
+      "label": "6. Fire & Make Do",
       "eraBadge": "FIRE & RECYCLING • 1941–43",
-      "speaker": "Museum Detective",
+      "speaker": "History Detective",
       "voiceKey": "female_historian",
       "style": "curious, lively British female curator pairing two surprising everyday clues, brisk clear volume, zero whispering",
       "image": "/images/ks2_ww2/museum_03_stirrup_pump_1941.jpg",
       "compareImages": [
         {
           "image": "/images/ks2_ww2/museum_03_stirrup_pump_1941.jpg",
-          "label": "Museum Clue #3",
+          "label": "Stirrup Pump • 1941",
           "objectPosition": "62% 48%"
         },
         {
           "image": "/images/ks2_ww2/museum_04_makedo_christmas_dolls_1943.jpg",
-          "label": "Museum Clue #4",
+          "label": "Scrap-Cloth Toy • 1943",
           "fit": "contain"
         }
       ],
@@ -208,9 +209,9 @@
     },
     {
       "id": "b8",
-      "label": "8. Museum Clue #5",
+      "label": "8. Secret Code Wheel",
       "eraBadge": "TOP SECRET • BLETCHLEY PARK",
-      "speaker": "Museum Detective",
+      "speaker": "History Detective",
       "voiceKey": "female_historian",
       "style": "intrigued, excited British female curator revealing a secret code wheel, crisp engaging pace, zero whispering",
       "image": "/images/ks2_ww2/museum_05_enigma_wired_rotor_cc0.jpg",
@@ -219,7 +220,7 @@
       "scale": 1.03,
       "cutMode": "hard",
       "pauseAfterSec": 0.14,
-      "text": "And tucked inside your museum sits a secret wheel of numbered rings and green copper wires. How did cracking its code help shorten the war?"
+      "text": "And hidden at Bletchley Park spun this secret wheel of numbered rings and green copper wires. How did cracking its code help shorten the war?"
     },
     {
       "id": "b9",
@@ -241,8 +242,8 @@
     {
       "id": "b10",
       "label": "10. Clue #6 • We Also Serve",
-      "eraBadge": "SIX UNSEEN CLUES • 1933–1945",
-      "speaker": "Museum Detective",
+      "eraBadge": "COURAGE • 1939–1945",
+      "speaker": "History Detective",
       "voiceKey": "female_historian",
       "style": "quiet, thoughtful, warm British female curator slowing down into a surprising final mystery, clear steady volume, zero whispering",
       "image": "/images/ks2_ww2/museum_06_pdsa_dickin_medal_ogl.jpg",
@@ -252,7 +253,7 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Six unseen objects wait inside your classroom museum—even a bravery medal that no human soldier was ever allowed to win. Every single clue has a story."
+      "text": "Even animals earned a place in wartime history—like this bronze bravery medal that no human soldier was ever allowed to win. Every single clue has a human story."
     },
     {
       "id": "b11",
@@ -264,7 +265,7 @@
       "image": "/images/upgraded/ks2-ww2/l11_banner_lake_windermere_fells_panorama.jpg",
       "objectPosition": "50% 52%",
       "startScale": 1.48,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 52,
       "cutMode": "crossfade",

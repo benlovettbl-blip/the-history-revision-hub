@@ -2,6 +2,337 @@
   "unitId": "ks2_ancient_egypt",
   "version": 1,
   "tours": {
+    "ks2_ancient_egypt_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:35)",
+      "matchSourceIds": [
+        "ks2_ancient_egypt_unit_cover"
+      ],
+      "title": "Ancient Egypt — The Big Story (c. 3500–30 BC)",
+      "eyebrow": "KS2 HISTORY DETECTIVES • ANCIENT EGYPT",
+      "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
+      "audio": "/audio/source_tours/ks2_ancient_egypt_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/ks2_ancient_egypt_unit_cover_score.mp3",
+      "credit": "Archival site photography & museum artefacts: The Metropolitan Museum of Art (Open Access CC0), NASA Earth Observatory (Public Domain), Howard Carter / Griffith Institute & Historic Temple Sites (CC BY-SA)",
+      "durationSec": 154.7,
+      "openingTitle": {
+        "eyebrow": "KS2 HISTORY • c. 3500–30 BC",
+        "title": "Ancient Egypt",
+        "subtitle": "How did one desert river keep a kingdom thriving for three thousand years?"
+      },
+      "closingTitle": {
+        "eyebrow": "ANCIENT EGYPT • c. 3500–30 BC",
+        "title": "Who truly built Ancient Egypt’s wonder—mighty pharaohs, or everyday hands?",
+        "tagline": "Six Enquiries • c. 3500–30 BC • Look Closer"
+      },
+      "endDilemma": {
+        "eyebrow": "UNIT LAUNCH • 60-SECOND PARTNER TALK",
+        "question": "Before we open Enquiry 1: What really kept Ancient Egypt strong for three thousand years—powerful pharaohs and vast temples, or everyday farmers, scribes, and craftspeople?",
+        "tip": "Pick one temple scene or ancient clue you just spotted and tell your partner your first detective guess—then investigate all six enquiries.",
+        "bookendNote": "Start of unit: share your first detective guess. End of unit: replay this trailer and see how many clues you can now explain!",
+        "museumCta": {
+          "unitId": "ks2_ancient_egypt",
+          "label": "Bonus: Unit Museum"
+        },
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Four River Cradles & The Gift of the Nile"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Pyramids of Giza & The Great Sphinx"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Scribes, Hieroglyphs & Everyday Life"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Gods, Mummies & Weighing the Heart"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Hatshepsut, Nefertiti & Ramesses II"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "Tutankhamun’s Tomb & Cleopatra VII"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Riddle of Giza",
+          "eraBadge": "ANCIENT EGYPT • c. 2550 BC",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "56% 42%",
+          "startScale": 1.82,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 14.66,
+          "durSec": 14.66,
+          "isPullBack": false,
+          "scale": 1.46,
+          "originX": 56,
+          "originY": 42,
+          "subtitle": "How did builders without iron cranes, steel saws, or lorries stack over two million giant limestone blocks into a gleaming desert mountain?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Clue #2 • Builder’s Mallet",
+          "eraBadge": "OLD KINGDOM • c. 2500 BC",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_ancient_egypt/museum/museum_02_old_kingdom_mallet_met_cc0.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 14.7,
+          "speechStartSec": 14.76,
+          "speechEndSec": 27.01,
+          "durSec": 12.31,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Look closely—no golden crown sits here, just this battered acacia-wood mallet worn flat on one edge. Whose blistered hands swung it every morning?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Gift of the Nile",
+          "eraBadge": "NILE RIVER • c. 3500 BC",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_ancient_egypt/assets/nile_delta_satellite_space.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "50% 44%",
+          "startScale": 1.06,
+          "startSec": 27.01,
+          "speechStartSec": 27.15,
+          "speechEndSec": 41.88,
+          "durSec": 14.87,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Seen from space, a narrow ribbon of rich dark mud cuts straight across golden desert sand. Every summer flood fed grain, reeds, and river highways linking villages together."
+        },
+        {
+          "id": "b4",
+          "label": "4. Clue #1 • Desert Boat Jar",
+          "eraBadge": "PREDYNASTIC • c. 3400 BC",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_ancient_egypt/museum/museum_01_predynastic_boat_jar_met_cc0.jpg",
+          "compareImages": [
+            {
+              "image": "/images/upgraded/ks2-world/egypt_l3_banner_karnak_panorama.jpg",
+              "label": "Grand Temple Walls",
+              "objectPosition": "50% 45%"
+            },
+            {
+              "image": "/images/ks2_ancient_egypt/museum/museum_01_predynastic_boat_jar_met_cc0.jpg",
+              "label": "Painted Boat Jar • c. 3400 BC",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 42.54,
+          "speechStartSec": 42.6,
+          "speechEndSec": 56.21,
+          "durSec": 13.67,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Long before pharaohs raised huge stone columns at Karnak, artists painted a twenty-oar reed boat circling this little clay jar. Why pack a riverboat inside a desert grave?"
+        },
+        {
+          "id": "b5",
+          "label": "5. Clue #3 • Scribes & Ink",
+          "eraBadge": "SCRIBES & INK • c. 1000 BC",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks2_ancient_egypt/museum/museum_03_scribe_palette_brushes_met_cc0.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 56.27,
+          "speechStartSec": 56.33,
+          "speechEndSec": 70.06,
+          "durSec": 13.79,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Running a whole kingdom took more than farmers—it needed clever scribes who trained for years. Notice the two dried ink cakes on this cedar board: black soot for lists, and bright red ochre for what?"
+        },
+        {
+          "id": "b6",
+          "label": "6. Clue #4 • Protective Eye",
+          "eraBadge": "AFTERLIFE & BELIEFS • c. 1000 BC",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_ancient_egypt/museum/museum_04_wedjat_eye_amulet_met_cc0.jpg",
+          "compareImages": [
+            {
+              "image": "/images/upgraded/ks2-world/egypt_l6_banner_valley_of_the_kings.jpg",
+              "label": "Valley of the Kings",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/ks2_ancient_egypt/museum/museum_04_wedjat_eye_amulet_met_cc0.jpg",
+              "label": "Wedjat Eye Amulet • c. 1000 BC",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 70.12,
+          "speechStartSec": 70.18,
+          "speechEndSec": 81.68,
+          "durSec": 11.56,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Egyptians dreamed of a safe afterlife beyond silent desert cliffs. Why slip a shiny blue faience eye bead between linen mummy wrappings?"
+        },
+        {
+          "id": "b7",
+          "label": "7. Hatshepsut’s Reign",
+          "eraBadge": "NEW KINGDOM • c. 1473–1213 BC",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_ancient_egypt/assets/hatshepsut_temple_deir_el_bahari.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "50% 48%",
+          "startScale": 1.06,
+          "startSec": 81.76,
+          "speechStartSec": 81.82,
+          "speechEndSec": 94.73,
+          "durSec": 12.97,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Centuries later, woman pharaoh Hatshepsut sent trading ships sailing down the Red Sea and carved terraced limestone temples straight into western cliffs."
+        },
+        {
+          "id": "b8",
+          "label": "8. Clue #5 • Hidden Adze",
+          "eraBadge": "TEMPLE FOUNDATIONS • c. 1470 BC",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_ancient_egypt/museum/museum_05_hatshepsut_foundation_adze_met_cc0.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 94.77,
+          "speechStartSec": 94.83,
+          "speechEndSec": 105.07,
+          "durSec": 10.3,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Wait—why was a tiny wooden tool inscribed with Queen Hatshepsut’s royal name buried deliberately in a secret pit beneath her temple floor?"
+        },
+        {
+          "id": "b9",
+          "label": "9. Tutankhamun to Cleopatra",
+          "eraBadge": "TOMBS & LEGACY • 1332–30 BC",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
+          "compareImages": [
+            {
+              "image": "/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg",
+              "label": "Howard Carter • 1923",
+              "objectPosition": "48% 42%"
+            },
+            {
+              "image": "/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg",
+              "label": "Monuments of Pharaohs",
+              "objectPosition": "52% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 105.15,
+          "speechStartSec": 105.21,
+          "speechEndSec": 116.98,
+          "durSec": 11.83,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Gold shrines, Ramesses statues, and Cleopatra’s Mediterranean world all dazzle us—yet archaeologists’ best clues often look surprisingly delicate."
+        },
+        {
+          "id": "b10",
+          "label": "10. Clue #6 • Dried Flowers",
+          "eraBadge": "TUTANKHAMUN • c. 1323 BC",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_ancient_egypt/museum/museum_06_tutankhamun_floral_collar_met_cc0.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 117.46,
+          "speechStartSec": 117.78,
+          "speechEndSec": 133.97,
+          "durSec": 16.51,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Look closely at this fragile wreath of dried berries, cornflowers, and olive leaves from Tutankhamun’s funeral feast. Even three thousand years later, it pinpoints the exact season the boy king was buried."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "NILE TO PYRAMIDS • LOOK CLOSER",
+          "speaker": "The Big Question",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_ancient_egypt/assets/banner_unit_hero.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 48%",
+          "startScale": 1.46,
+          "startSec": 134.27,
+          "speechStartSec": 134.82,
+          "speechEndSec": 150.89,
+          "durSec": 16.62,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "So what kept Ancient Egypt thriving for three thousand years—famous pharaohs on their thrones, or farmers, mallet-carvers, scribes, and weavers along the Nile? Open your detective notebook and look closer."
+        }
+      ]
+    },
     "ks2_egypt_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

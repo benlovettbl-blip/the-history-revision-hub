@@ -1,111 +1,92 @@
-# HistoryStep — Museum Objects (`v2`) & Gen-2 Unit Trailers Master Rollout Plan
+# HistoryStep — Pure-History Gen-2 Unit Trailers & Optional Museum Rollout Plan
 
-> **Zero-Memory How-To:**
-> 1. **Easiest Method:** Open your pinned **`Museum Objects & Trailers Master Dispatcher`** chat and type **`Start <unit_id>`** (or **`next`** / **`status`**). It spawns a dedicated `pro` chat with the exact right Museum-v2 and/or Gen-2 Trailer prompt!
-> 2. **Strict Quality Law:** Every unit’s Museum v2 MUST have **6 genuinely unseen, 100% commercial-cleared (`PD / CC0 / OGL`) material-culture artefacts** (zero reuse of any image shown in that unit’s lessons) + a unit **`curatorDebate` (`Claim A vs Claim B`)** + `mysteryClues` + 3 varied `hypotheses`, and MUST pass **`npm run audit:museum-hypotheses`** before finishing.
-> 3. **Narrative Freeze Safety:** Upgrading a unit’s Museum (`src/data/unit_relics.js`) and Unit Trailer (`data/unit_overtures_specs/<unit_id>.json`) **never modifies** `data/<unit_id>.json`, lesson prose, TTS audio, textbooks, or workbooks.
-> 4. **Wave 4 Hook & Closer Variety Law:** Every Wave 4+ unit MUST also pass **`node scripts/audit_trailer_quality.cjs <unit_id> --strict`** (bans Beat 1 `"Picture...right?"` & Beat 10 `"simple story"`, requires Beat 10 museum object & `5+/6` objects teased, `1` `isSynthesisExhibit`, unique `lessonIndex`, `curatorDebate.title`).
+> **Zero-Memory How-To & New Commercial Strategy (Updated Dec 2026):**
+> 1. **Pure-History Trailers (All Key Stages — Zero Museum App-Plugs):** Every Gen-2 Unit Trailer is a timeless 11-beat (~2:15) BBC-style historical documentary overture using authentic archival plates, concrete artefacts, and `>= 3` visual diptychs. Trailers **MUST NEVER** mention `"your unit museum"`, `"unlockable objects"`, `"Unexpected Museum"`, `"Museum Mystery #X"`, or `"six objects"` in spoken narration, on-screen badges, or Turn & Talk text. On units that have a Museum, `endDilemma.museumCta` stays as a **quiet optional UI button** on the end screen only.
+> 2. **GCSE Decoupled from Museums:** Do **NOT** build new Museum v2 collections for the 26 remaining GCSE units. Keep the 4 completed GCSE Museums (`edexcel_medicine`, `eee`, `weimar_nazi_germany`, `cme_new`) as bonus enrichment, and build Wave 4 GCSE Gen-2 Trailers purely from authentic unit/archival plates & artefacts.
+> 3. **KS3 & KS2 Optional Museums:** All **15/15 KS3** Museums are 100% complete. For **KS2**, 5/12 Museums are complete; the remaining 7 KS2 units may optionally receive Museum v2 + Pure-History Gen-2 Trailer (zero spoken museum plugs in the trailer).
+> 4. **Strict Quality Gates:** Every Gen-2 Trailer MUST pass **`node scripts/audit_trailer_quality.cjs <unit_id> --strict`** (enforces Pure-History zero-app-plug law + Wave 4 hook/closer variety). Any unit with a Museum v2 collection MUST pass **`npm run audit:museum-hypotheses`**.
+> 5. **Narrative Freeze Safety:** Authoring/updating a unit’s Trailer (`data/unit_overtures_specs/<unit_id>.json`) or Museum (`src/data/unit_relics.js`) **never modifies** `data/<unit_id>.json`, lesson prose, TTS audio, textbooks, or workbooks.
 
 ---
 
 ## Live Rollout Summary (`58` Units Total)
 
-- **Gold Complete (Museum v2 + Gen-2 Trailer):** `20 / 57` eligible (`medieval_world_connected`, `ks2_ww2`, `interwar_ww2`, `age_of_revolutions`, `us_civil_rights`, `medieval_england`, `water_and_sanitation`, `first_british_empire`, `second_british_empire`, `industrialisation_and_empire`, `australia`, `cold_war`, `post_war_britain`, `great_war`, `monarchy_religion_power`, `great_war_part2`, `edexcel_medicine`, `eee`, `weimar_nazi_germany`, `cme_new`) — **100% of eligible KS3 & Legacy v1 units complete!**
-- **Wave 1 (Museum v2 DONE — Gen-2 Trailer Only Needed):** `0` units (`✅ Complete`)
-- **Wave 2 (Museum v2 DONE — Upgrade Gen-1 Trailer → Gen-2):** `0` units (`✅ Complete`)
-- **Wave 3 (Legacy v1 Museum — Upgrade to 6 Unseen Objects + Gen-2 Trailer):** `0` units (`✅ Complete`)
-- **Wave 4 (No Museum Yet — Build Museum v2 + Gen-2 Trailer):** `37` units (`11` KS2, `0` KS3, `26` GCSE)
+- **Pure-History Gen-2 Trailers Complete:** `24 / 57` eligible (`100%` of KS3 [15/15], `5/12` KS2, `4/30` GCSE) — all 24 de-branded so zero trailers plug the Museum in audio or badges!
+- **Wave 4A — KS2 Remaining (`7` Units):** Pure-History Gen-2 Trailer (+ optional KS2 Museum v2)
+- **Wave 4B — GCSE Remaining (`26` Units):** **Pure-History Gen-2 Trailer ONLY** (zero Museum v2 build required!)
 - **Permanently Excluded (`1` unit):** `the_shoah` (Zero Atrocity Gamification policy in `EXCLUDED_MUSEUM_UNITS`; keeps solemn Archival Context overture only)
 
 ---
 
-## Gold Complete (`20` Done)
-| Unit ID | Key Stage | Museum v2 | Gen-2 Trailer | Notes |
+## Complete — Pure-History Gen-2 Trailers (`24` Done)
+| Unit ID | Key Stage | Gen-2 Trailer (Pure History) | Optional Museum v2 | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `medieval_world_connected` | KS3 (Y7) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:15`) | Flagship pilot live on `main` (`784bf3e4d`) |
-| `ks2_ww2` | KS2 (Y5–6) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:23`) | Freeze-safe (`data/ks2_ww2.json` untouched); ready to preview & push |
-| `interwar_ww2` | KS3 (Y9) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:21`) | Wave 1 automated batch — 3 diptychs, R2 synced, Puppeteer & audits passed |
-| `age_of_revolutions` | KS3 (Y8) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:18`) | Wave 1 automated batch — 3 diptychs, R2 synced, Puppeteer & audits passed |
-| `us_civil_rights` | KS3 (Y9) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:21`) | Wave 1 automated batch — 3 diptychs, R2 synced, Puppeteer & audits passed |
-| `medieval_england` | KS3 (Y7) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:13`) | Wave 2 upgrade (`med_unit_cover`) — 3 diptychs, R2 synced, Puppeteer & audits passed |
-| `water_and_sanitation` | KS3 (Y7) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:17`) | Wave 2 upgrade (`was_unit_cover`) — 3 diptychs, R2 synced, Puppeteer & audits passed |
-| `first_british_empire` | KS3 (Y8) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:25`) | Wave 2 upgrade (`fbe_unit_cover`) — 3 diptychs, R2 synced, Puppeteer & audits passed |
-| `second_british_empire` | KS3 (Y8) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:17`) | Wave 2 upgrade (`sbe_unit_cover`) — 3 diptychs, R2 synced, Puppeteer & audits passed |
-| `industrialisation_and_empire` | KS3 (Y8) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:21`) | Wave 2 upgrade (`iae_unit_cover`) — 3 diptychs, R2 synced, Puppeteer & audits passed |
-| `australia` | KS3 (Y8) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:20`) | Wave 2 upgrade (`aus_unit_cover`) — 3 diptychs, R2 synced, Puppeteer & audits passed |
-| `cold_war` | KS3 (Y9) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:09`) | Wave 2.5 (`cold_war_unit_cover`) — 3 diptychs, R2 synced, direct Museum CTA deep-link verified |
-| `post_war_britain` | KS3 (Y9) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:26`) | Wave 2.5 (`pwb_unit_cover`) — 3 diptychs, R2 synced, direct Museum CTA deep-link verified |
-| `great_war` | KS3 (Y9) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:15`) | Wave 2.5 (`gw1_unit_cover`) — 3 diptychs, R2 synced, direct Museum CTA deep-link verified |
-| `monarchy_religion_power` | KS3 (Y8) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:24`) | Wave 3A (`mrp_unit_cover`) — 6 new commercial-cleared artefacts, Rights PDF + R2 synced, Puppeteer verified |
-| `great_war_part2` | KS3 (Y9) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:26`) | Wave 3A (`gw2_unit_cover`) — 6 new commercial-cleared artefacts, Rights PDF + R2 synced, Puppeteer verified |
-| `edexcel_medicine` | GCSE (Edexcel P1) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:26`) | Wave 3B (`edexcel_medicine_unit_cover`) — 6 new commercial-cleared artefacts, Rights PDF + R2 synced, Puppeteer verified |
-| `eee` | GCSE (Edexcel P2) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:19`) | Wave 3B (`eee_unit_cover`) — 6 new commercial-cleared artefacts, Rights PDF + R2 synced, Puppeteer verified |
-| `weimar_nazi_germany` | GCSE (Edexcel P3) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:14`) | Wave 3B (`weimar_nazi_germany_unit_cover`, 1918–1939 spec-locked) — 6 new commercial-cleared artefacts, Rights PDF + R2 synced, Puppeteer verified |
-| `cme_new` | GCSE (Edexcel P2) | ✅ v2 (6 unseen) | ✅ Gen-2 (`2:25`) | Wave 3B (`cme_new_unit_cover`, strict UK impartiality) — 6 new commercial-cleared artefacts, Rights PDF + R2 synced, Puppeteer verified |
+| `medieval_world_connected` | KS3 (Y7) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Flagship pilot; pure-history narration + quiet end-screen CTA |
+| `ks2_ww2` | KS2 (Y5–6) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Freeze-safe; pure-history narration + quiet end-screen CTA |
+| `interwar_ww2` | KS3 (Y9) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `age_of_revolutions` | KS3 (Y8) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `us_civil_rights` | KS3 (Y9) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `medieval_england` | KS3 (Y7) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `water_and_sanitation` | KS3 (Y7) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `first_british_empire` | KS3 (Y8) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `second_british_empire` | KS3 (Y8) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `industrialisation_and_empire` | KS3 (Y8) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `australia` | KS3 (Y8) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `cold_war` | KS3 (Y9) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `post_war_britain` | KS3 (Y9) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `great_war` | KS3 (Y9) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `monarchy_religion_power` | KS3 (Y8) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `great_war_part2` | KS3 (Y9) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `edexcel_medicine` | GCSE (Edexcel P1) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `eee` | GCSE (Edexcel P2) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `weimar_nazi_germany` | GCSE (Edexcel P3) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | 1918–1939 spec-locked; pure-history narration + quiet end-screen CTA |
+| `cme_new` | GCSE (Edexcel P2) | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Strict UK impartiality; pure-history narration + quiet end-screen CTA |
+| `ks2_stone_to_iron_age` | KS2 | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `ks2_ancient_egypt` | KS2 | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `ks2_ancient_greece` | KS2 | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
+| `ks2_romans` | KS2 | ✅ Gen-2 (De-branded) | ✅ Bonus v2 (6 unseen) | Pure-history narration + quiet end-screen CTA |
 
 ---
 
-## Wave 1 — ✅ Complete (`0` Remaining)
-All 3 Wave 1 units (`interwar_ww2` **MT-02**, `age_of_revolutions` **MT-03**, `us_civil_rights` **MT-04**) are now **Gold Complete** above.
-
----
-
-## Wave 2 — ✅ Complete (`0` Remaining)
-All 6 Wave 2 units (`medieval_england` **MT-05**, `water_and_sanitation` **MT-06**, `first_british_empire` **MT-07**, `second_british_empire` **MT-08**, `industrialisation_and_empire` **MT-09**, `australia` **MT-10**) are now **Gold Complete** above.
-
----
-
-## Wave 3 — ✅ Complete (`0` Remaining)
-All 8 Wave 3 units (`ks2_ww2` **MT-01**, `monarchy_religion_power` **MT-11**, `great_war` **MT-12**, `great_war_part2` **MT-13**, `edexcel_medicine` **MT-14**, `eee` **MT-15**, `weimar_nazi_germany` **MT-16**, `cme_new` **MT-17**) are now **Gold Complete** above.
-
----
-
-## Wave 4 — No Museum Yet (`37` Units: Build Museum v2 + Gen-2 Trailer)
-
-### KS2 Primary (`11` Units)
-| Unit ID | Museum | Trailer |
+## Wave 4A — KS2 Primary Remaining (`7` Units: Pure-History Trailer + Optional KS2 Museum v2)
+| Unit ID | Gen-2 Trailer | KS2 Museum v2 (Optional) |
 | :--- | :--- | :--- |
-| `ks2_stone_to_iron_age` | ⬜ NONE | ⬜ NONE |
-| `ks2_ancient_egypt` | ⬜ NONE | ⬜ NONE |
-| `ks2_ancient_greece` | ⬜ NONE | ⬜ NONE |
-| `ks2_romans` | ⬜ NONE | ⬜ NONE |
-| `ks2_anglo_saxons_vikings` | ⬜ NONE | ⬜ NONE |
-| `ks2_early_islamic_baghdad` | ⬜ NONE | ⬜ NONE |
-| `ks2_maya_civilisation` | ⬜ NONE | ⬜ NONE |
-| `ks2_kingdom_of_benin` | ⬜ NONE | ⬜ NONE |
-| `ks2_crime_and_punishment` | ⬜ NONE | ⬜ NONE |
-| `ks2_victorian_britain` | ⬜ NONE | ⬜ NONE |
-| `ks2_local_history_detective` | ⬜ NONE | ⬜ NONE |
+| `ks2_anglo_saxons_vikings` | ⬜ NONE | ⬜ Optional |
+| `ks2_early_islamic_baghdad` | ⬜ NONE | ⬜ Optional |
+| `ks2_maya_civilisation` | ⬜ NONE | ⬜ Optional |
+| `ks2_kingdom_of_benin` | ⬜ NONE | ⬜ Optional |
+| `ks2_crime_and_punishment` | ⬜ NONE | ⬜ Optional |
+| `ks2_victorian_britain` | ⬜ NONE | ⬜ Optional |
+| `ks2_local_history_detective` | ⬜ NONE | ⬜ Optional |
 
-### KS3 Remaining (`0` Units — ✅ Complete)
-Both `cold_war` (`2:09`) and `post_war_britain` (`2:26`) are now **Gold Complete** above.
+---
 
-### GCSE Remaining (`26` Units)
-| Unit ID | Museum | Current Trailer |
+## Wave 4B — GCSE Remaining (`26` Units: Pure-History Gen-2 Trailer ONLY — Zero Museum Build)
+| Unit ID | Current Trailer | Museum Policy |
 | :--- | :--- | :--- |
-| `crime_punishment` | ⬜ NONE | Gen-1 |
-| `migrants_britain` | ⬜ NONE | Gen-1 |
-| `warfare_british_society` | ⬜ NONE | Gen-1 |
-| `anglo_saxon_norman` | ⬜ NONE | Gen-1 |
-| `richard_and_john` | ⬜ NONE | Gen-1 |
-| `henry_viii_ministers` | ⬜ NONE | ⬜ NONE |
-| `gcse_cold_war` | ⬜ NONE | ⬜ NONE |
-| `american_west` | ⬜ NONE | ⬜ NONE |
-| `usa` | ⬜ NONE | ⬜ NONE |
-| `russia_soviet_union` | ⬜ NONE | Gen-1 |
-| `maos_china` | ⬜ NONE | Gen-1 |
-| `aqa_norman_england` | ⬜ NONE | Gen-1 |
-| `aqa_elizabethan_england` | ⬜ NONE | ⬜ NONE |
-| `aqa_health_people` | ⬜ NONE | ⬜ NONE |
-| `aqa_power_people` | ⬜ NONE | ⬜ NONE |
-| `aqa_migration_empires` | ⬜ NONE | ⬜ NONE |
-| `aqa_germany` | ⬜ NONE | ⬜ NONE |
-| `aqa_america_opportunity` | ⬜ NONE | Gen-1 |
-| `aqa_conflict_ww1` | ⬜ NONE | ⬜ NONE |
-| `aqa_conflict_interwar` | ⬜ NONE | ⬜ NONE |
-| `aqa_conflict_asia` | ⬜ NONE | Gen-1 |
-| `aqa_cold_war` | ⬜ NONE | Gen-1 |
-| `ocr_persian_empire` | ⬜ NONE | ⬜ NONE |
-| `ocr_alexander` | ⬜ NONE | ⬜ NONE |
-| `ocr_foundations_of_rome` | ⬜ NONE | ⬜ NONE |
-| `ocr_cleopatra` | ⬜ NONE | ⬜ NONE |
+| `crime_punishment` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `migrants_britain` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `warfare_british_society` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `anglo_saxon_norman` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `richard_and_john` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `henry_viii_ministers` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `gcse_cold_war` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `american_west` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `usa` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `russia_soviet_union` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `maos_china` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_norman_england` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_elizabethan_england` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_health_people` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_power_people` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_migration_empires` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_germany` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_america_opportunity` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_conflict_ww1` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_conflict_interwar` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_conflict_asia` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `aqa_cold_war` | Gen-1 | 🚫 Skipped (Pure-History Trailer Only) |
+| `ocr_persian_empire` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `ocr_alexander` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `ocr_foundations_of_rome` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |
+| `ocr_cleopatra` | ⬜ NONE | 🚫 Skipped (Pure-History Trailer Only) |

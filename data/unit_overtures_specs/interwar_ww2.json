@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "INTERWAR DICTATORSHIPS & WWII • 1919–1945",
     "title": "Why did democracy give way to global war—and how did the Allies win and reshape the world by 1945?",
-    "tagline": "Six Enquiries • Six Museum Mysteries • You Decide"
+    "tagline": "Six Enquiries • 1919–1945 • You Decide"
   },
   "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score in 1930s–40s British chamber and orchestral style for Interwar Europe and the Second World War (1919–1945). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in C minor: Act 1 (0:00–0:26) opens tense and questioning at 70 BPM with expressive solo cello, muted upright piano chords, and sparse clarinet shadows; Act 2 (0:26–1:12) enters with a crisp muted military snare pulse, restrained vintage horn and trombone harmonies, and driving chamber strings building urgent momentum to 92 BPM; Act 3 (1:12–1:45) drops percussion cleanly to a hushed, deeply humane solo cello and warm sustained string elegy before resolving on a solemn, resonant open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
-    "question": "Before we open Enquiry 1: Who truly decided 1919–1945—states, scientists, and high command from the top down, or the everyday citizens, soldiers, and civilian witnesses behind those six museum objects?",
-    "tip": "Pick one archival scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all six enquiries and unlock the Unexpected Museum.",
-    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "question": "Before we open Enquiry 1: Who truly decided 1919–1945—states, scientists, and high command from the top down, or the everyday citizens, soldiers, and civilian witnesses caught inside global war?",
+    "tip": "Pick one archival scene or historical artefact you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all six enquiries.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "museumCta": {
       "unitId": "interwar_ww2",
-      "label": "Preview the 6 Museum Objects"
+      "label": "Bonus: Unit Museum"
     },
     "enquiries": [
       {
@@ -120,8 +120,8 @@
     },
     {
       "id": "b4",
-      "label": "4. Museum Mystery • 1925",
-      "eraBadge": "MUSEUM MYSTERY • 1925",
+      "label": "4. Propaganda on Porcelain",
+      "eraBadge": "SOVIET UNION • 1925",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "crisp, intrigued British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
@@ -134,14 +134,15 @@
         },
         {
           "image": "/images/interwar_ww2/museum_01_soviet_agitprop_plate_1925.jpg",
-          "label": "Museum Mystery • 1925",
+          "label": "Soviet Porcelain Plate • 1925",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
-      "text": "Wait—don’t just watch the street parades. Inside your unit museum sits floral china stamped with a Soviet red star. Why paint slogans onto a dinner plate?"
+      "text": "Wait—don’t just watch the street parades. Look at this 1925 floral china stamped with a Soviet red star. Why paint slogans onto a dinner plate?",
+      "ttsText": "Wait—don’t just watch the street parades. Look at this nineteen twenty-five floral china stamped with a Soviet red star. Why paint slogans onto a dinner plate?"
     },
     {
       "id": "b5",
@@ -163,7 +164,7 @@
     {
       "id": "b6",
       "label": "6. Secret Copper Disc",
-      "eraBadge": "MUSEUM MYSTERY • 1940",
+      "eraBadge": "RADAR BREAKTHROUGH • 1940",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal volume, zero whispering",
@@ -176,7 +177,7 @@
       "originY": 50,
       "cutMode": "hard",
       "pauseAfterSec": 0.12,
-      "text": "Inside your museum rests a fist-sized block of drilled copper over handwritten notes. How did this odd little disc help turn the tide of war?"
+      "text": "Now look at this fist-sized block of drilled copper resting over handwritten notes. How did an odd little disc like this help turn the tide of war?"
     },
     {
       "id": "b7",
@@ -211,7 +212,7 @@
         },
         {
           "image": "/images/interwar_ww2/museum_04_dday_cricket_clicker_1944.jpg",
-          "label": "Museum Mystery • 1944",
+          "label": "D-Day Cricket Clicker • 1944",
           "objectPosition": "50% 52%",
           "fit": "contain"
         }
@@ -236,7 +237,7 @@
         },
         {
           "image": "/images/interwar_ww2/museum_05_airgraph_letter_1943.png",
-          "label": "Museum Mystery • 1943",
+          "label": "Airgraph Letter • Nov 1943",
           "objectPosition": "50% 48%",
           "fit": "contain"
         }
@@ -247,8 +248,8 @@
     },
     {
       "id": "b10",
-      "label": "10. The Six Objects",
-      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "label": "10. Frozen at 8:15",
+      "eraBadge": "HIROSHIMA • 6 AUGUST 1945",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "calm, hushed, deeply respectful British female curator speaking with quiet dignity over near-silence, steady clear broadcast volume, zero whispering",
@@ -262,8 +263,8 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Six real objects wait inside your unit museum—ending with a scorched wristwatch frozen at 8:15 one August morning. Each challenges the official story.",
-      "ttsText": "Six real objects wait inside your unit museum—ending with a scorched wristwatch frozen at eight-fifteen one August morning. Each challenges the official story."
+      "text": "And look at this scorched wristwatch, its hands frozen forever at 8:15 one August morning. One quiet human detail changes how we read the entire war.",
+      "ttsText": "And look at this scorched wristwatch, its hands frozen forever at eight-fifteen one August morning. One quiet human detail changes how we read the entire war."
     },
     {
       "id": "b11",
@@ -275,14 +276,14 @@
       "image": "/images/interwar_ww2/l06_b5_yalta_big_three_1945.jpg",
       "objectPosition": "50% 42%",
       "startScale": 1.65,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 42,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So why did democracy give way to global war—and how did the Allies win and reshape the world by 1945? Six enquiries, six objects—you decide.",
-      "ttsText": "So why did democracy give way to global war—and how did the Allies win and reshape the world by nineteen forty-five? Six enquiries, six objects—you decide."
+      "text": "So why did democracy give way to global war—and how did the Allies win and reshape the world by 1945? Across six enquiries, you decide.",
+      "ttsText": "So why did democracy give way to global war—and how did the Allies win and reshape the world by nineteen forty-five? Across six enquiries, you decide."
     }
   ]
 }

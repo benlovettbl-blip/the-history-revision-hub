@@ -2,6 +2,337 @@
   "unitId": "ks2_romans",
   "version": 1,
   "tours": {
+    "ks2_romans_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:58)",
+      "matchSourceIds": [
+        "ks2_romans_unit_cover"
+      ],
+      "title": "The Romans in Britain — The Big Story (55 BC–AD 410)",
+      "eyebrow": "KS2 HISTORY DETECTIVES • ROMAN BRITAIN",
+      "image": "/units/ks2_romans/assets/wheeldale_roman_road_yorkshire.jpg",
+      "audio": "/audio/source_tours/ks2_romans_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/ks2_romans_unit_cover_score.mp3",
+      "credit": "Archival site photography & museum artefacts: The British Museum (CC BY-SA 3.0 / CC BY-SA 4.0 / PD), The Metropolitan Museum of Art (Open Access CC0), Museo de Prehistoria de Valencia (CC BY-SA 4.0), London Mithraeum Bloomberg SPACE (CC0) & Historic British Sites",
+      "durationSec": 178.4,
+      "openingTitle": {
+        "eyebrow": "KS2 HISTORY • 55 BC–AD 410",
+        "title": "The Romans in Britain",
+        "subtitle": "Did Rome crush Britain—or forge a new shared world?"
+      },
+      "closingTitle": {
+        "eyebrow": "THE ROMANS IN BRITAIN • 55 BC–AD 410",
+        "title": "What really lasted in Britain—forts and force, or everyday towns, laws, and trade?",
+        "tagline": "Six Enquiries • 55 BC–AD 410 • Look Beneath the Roads"
+      },
+      "endDilemma": {
+        "eyebrow": "UNIT LAUNCH • 60-SECOND PARTNER TALK",
+        "question": "Before we open Enquiry 1: What changed Britain most between AD 43 and AD 410—Roman forts, stone walls, and marching legions, or towns, writing, roads, and trade?",
+        "tip": "Pick one archaeological site or Roman clue from the trailer and tell your partner your first detective guess—then investigate all six enquiries.",
+        "bookendNote": "Start of unit: share your first detective guess. End of unit: replay this trailer and see how many clues you can now explain!",
+        "museumCta": {
+          "unitId": "ks2_romans",
+          "label": "Bonus: Unit Museum"
+        },
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Celtic Britain Before the Romans"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Emperor Claudius Invades Britain (AD 43)"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Boudicca’s Iceni Rebellion (AD 60–61)"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Hadrian’s Wall & Frontier Soldiers"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Life in Roman Towns — Roads, Baths & Villas"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "Farewell to the Legions & Roman Legacy"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Road Across the Moor",
+          "eraBadge": "ROMAN BRITAIN • 55 BC–AD 410",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_romans/assets/wheeldale_roman_road_yorkshire.jpg",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "52% 62%",
+          "startScale": 1.78,
+          "startSec": 0,
+          "speechStartSec": 2.6,
+          "speechEndSec": 19.45,
+          "durSec": 19.45,
+          "isPullBack": false,
+          "scale": 1.44,
+          "originX": 52,
+          "originY": 62,
+          "subtitle": "Follow this ruler-straight stone highway cutting cleanly across wild Yorkshire moorland. Nearly two thousand years old, it wasn’t built by gentle kings—it marched straight into an island full of fierce Celtic hillforts."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clue #2 • Soldier’s Tool",
+          "eraBadge": "INVASION • AD 43",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_romans/museum/museum_02_roman_legionary_dolabra.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 19.49,
+          "speechStartSec": 19.55,
+          "speechEndSec": 33.79,
+          "durSec": 14.3,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Roman legions landed at Richborough in AD 43 armed with swords and shields—yet soldiers also hauled this heavy iron pickaxe-and-axe tool. Why carry a builder’s pick every mile on the march?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Across Channel Waters",
+          "eraBadge": "TWO BRITAIN WORLDS • AD 43",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks2-ancient/romans_l2_banner_white_cliffs_dover.jpg",
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.72,
+          "objectPosition": "50% 48%",
+          "startScale": 1.06,
+          "startSec": 33.79,
+          "speechStartSec": 33.93,
+          "speechEndSec": 47.41,
+          "durSec": 13.62,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "When four Roman legions crossed the sea past Dover’s white cliffs, they met British tribes with stunning skill of their own—craftsmen who forged dazzling bronze long before Rome arrived."
+        },
+        {
+          "id": "b4",
+          "label": "4. Clue #1 • Celtic Craft",
+          "eraBadge": "CELTIC CRAFT • 1ST C. AD",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_romans/museum/museum_01_norfolk_celtic_terret_ring.jpg",
+          "compareImages": [
+            {
+              "image": "/images/upgraded/ks2-ancient/romans_l1_src0_maiden_castle_ramparts.jpg",
+              "label": "Iron Age Hillforts",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/ks2_romans/museum/museum_01_norfolk_celtic_terret_ring.jpg",
+              "label": "Norfolk Enamel Ring • 1st C. AD",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "startSec": 48.07,
+          "speechStartSec": 48.13,
+          "speechEndSec": 62.85,
+          "durSec": 14.78,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Wait until you inspect this glowing ring inlaid with red enamel—ploughed from Norfolk soil. If Britons weren’t wild cave-dwellers at all, what racing war vehicle wore bronze loops like this?"
+        },
+        {
+          "id": "b5",
+          "label": "5. Hadrian’s Frontier",
+          "eraBadge": "NORTHERN BORDER • AD 122",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.1,
+          "objectPosition": "42% 48%",
+          "startScale": 1.06,
+          "startSec": 62.91,
+          "speechStartSec": 62.97,
+          "speechEndSec": 76.81,
+          "durSec": 13.9,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 42,
+          "originY": 48,
+          "subtitle": "Wait—conquest wasn’t easy! Queen Boudicca burned three Roman cities to ash, and Emperor Hadrian built a seventy-three-mile stone wall stretching clear from sea to sea."
+        },
+        {
+          "id": "b6",
+          "label": "6. Clue #3 • Severed Bronze Head",
+          "eraBadge": "BOUDICCA’S REVOLT • AD 60–61",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_romans/museum/museum_03_claudius_bronze_head_suffolk.jpg",
+          "compareImages": [
+            {
+              "image": "/images/upgraded/ks2-ancient/romans_l3_banner_colchester_roman_wall.jpg",
+              "label": "Colchester Roman Wall",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/ks2_romans/museum/museum_03_claudius_bronze_head_suffolk.jpg",
+              "label": "Bronze Head of Claudius",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 76.85,
+          "speechStartSec": 76.91,
+          "speechEndSec": 89.44,
+          "durSec": 12.59,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "And pulled centuries later from a muddy Suffolk river sits the bronze head of Emperor Claudius—hacked clean off its shoulders. How did it end up in Iceni territory?"
+        },
+        {
+          "id": "b7",
+          "label": "7. Clue #4 • Wall Souvenir",
+          "eraBadge": "HADRIAN’S WALL • 2ND C. AD",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/ks2_romans/museum/museum_04_hadrians_wall_enamelled_cup.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.12,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 89.52,
+          "speechStartSec": 89.58,
+          "speechEndSec": 104.33,
+          "durSec": 14.81,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "On Hadrian’s chilly northern wall, soldiers came from Syria, North Africa, Spain, and Gaul. Why paint glowing blue and red fort names right round the rim of a bronze cup?"
+        },
+        {
+          "id": "b8",
+          "label": "8. Clue #5 • Town Life",
+          "eraBadge": "LONDINIUM & BATHS • AD 57+",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_romans/museum/museum_05_londinium_wax_tablet_stylus.jpg",
+          "compareImages": [
+            {
+              "image": "/units/ks2_romans/assets/great_bath_aquae_sulis.jpg",
+              "label": "Baths of Aquae Sulis",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/ks2_romans/museum/museum_05_londinium_wax_tablet_stylus.jpg",
+              "label": "Londinium Wax Tablet • AD 57",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 104.39,
+          "speechStartSec": 104.45,
+          "speechEndSec": 120.26,
+          "durSec": 15.87,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Beneath steaming bathhouses and bustling Londinium shops, scratched wood hides Britain’s oldest dated signature—written in January AD 57. Who scratched an I-O-U onto dark beeswax?"
+        },
+        {
+          "id": "b9",
+          "label": "9. End of Empire",
+          "eraBadge": "FAREWELL TO LEGIONS • AD 410",
+          "speaker": "Story Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks2-ancient/romans_l6_banner_burgh_castle_fort.jpg",
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "objectPosition": "50% 48%",
+          "startScale": 1.06,
+          "startSec": 120.34,
+          "speechStartSec": 120.4,
+          "speechEndSec": 137.57,
+          "durSec": 17.23,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "At last, in AD 410, Rome recalled its legions home to defend Italy. Grass slowly covered stone baths and forts—yet Roman towns, roads, and place names never vanished."
+        },
+        {
+          "id": "b10",
+          "label": "10. Clue #6 • Road Pillar",
+          "eraBadge": "ROMAN MILESTONE • AD 120",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "image": "/images/ks2_romans/museum/museum_06_rhiwiau_roman_milestone.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 138.05,
+          "speechStartSec": 138.37,
+          "speechEndSec": 157.97,
+          "durSec": 19.92,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Found standing beside a Welsh farm track, this two-metre gritstone pillar announces miles in Latin to a lost fort called Kanovio. Every buried find reveals how deeply Rome reshaped Britain."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "55 BC–AD 410 • LOOK BENEATH THE ROADS",
+          "speaker": "The Big Question",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_romans/assets/wheeldale_roman_road_yorkshire.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 54%",
+          "startScale": 1.44,
+          "startSec": 158.27,
+          "speechStartSec": 158.82,
+          "speechEndSec": 174.6,
+          "durSec": 16.33,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "So did Roman rule survive on British soil through forts and force—or through everyday roads, towns, laws, and connected people? Open Enquiry 1 and look beneath the roads."
+        }
+      ]
+    },
     "rom_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",

@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "AGE OF REVOLUTIONS & VOTES FOR WOMEN • 1789–1928",
     "title": "How did people win rights across barricades, abolition decrees, petitions, and ballots from 1789 to 1928?",
-    "tagline": "Seven Enquiries • Six Museum Mysteries • You Decide"
+    "tagline": "Seven Enquiries • 1789–1928 • You Decide"
   },
   "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score spanning 1789 to 1928. Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in C minor to E-flat major in late-eighteenth to early-twentieth century chamber style: Act 1 (0:00–0:28) opens intimate and poised at 74 BPM with delicate classical fortepiano figures and expressive chamber strings; Act 2 (0:28–1:12) enters with a crisp taut military snare pulse, urgent rhythmic pizzicato cellos, and rising march momentum accelerating gently to 94 BPM; Act 3 (1:12–1:45) drops percussion cleanly to a hushed solo cello sustain before swelling into warm, resolute Edwardian civic strings and resolving on an open, dignified final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
     "question": "Before we open Enquiry 1: What forced rulers to yield power from 1789 to 1928—sweeping state reforms and hard-won parliamentary laws, or ordinary citizens turning streets, kitchens, and everyday pockets into pressure?",
-    "tip": "Pick one dramatic scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all seven enquiries and unlock the Unexpected Museum.",
-    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "tip": "Pick one turning point or archival detail you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all seven enquiries.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "museumCta": {
       "unitId": "age_of_revolutions",
-      "label": "Preview the 6 Museum Objects"
+      "label": "Bonus: Unit Museum"
     },
     "enquiries": [
       {
@@ -125,7 +125,7 @@
     },
     {
       "id": "b4",
-      "label": "4. Museum Mystery #1",
+      "label": "4. Revolutionary Tableware",
       "eraBadge": "REPUBLIC & EMANCIPATION • 1789–1794",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
@@ -139,7 +139,7 @@
         },
         {
           "image": "/images/age_of_revolutions/museum_01_tricolour_plate_carnavalet.jpg",
-          "label": "Museum Mystery #1",
+          "label": "Tricolour Plate • 1789–92",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -167,8 +167,8 @@
     },
     {
       "id": "b6",
-      "label": "6. Museum Mystery #3",
-      "eraBadge": "MUSEUM MYSTERY #3",
+      "label": "6. Decimal Time",
+      "eraBadge": "REVOLUTIONARY TIME • 1794",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal volume, zero whispering",
@@ -216,7 +216,7 @@
         },
         {
           "image": "/images/age_of_revolutions/museum_04_pank_a_squith_game_phm.jpg",
-          "label": "Museum Mystery #4",
+          "label": "Suffragette Board Game • c. 1909",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -241,7 +241,7 @@
         },
         {
           "image": "/images/age_of_revolutions/museum_05_holloway_brooch_1912.jpg",
-          "label": "Museum Mystery #5",
+          "label": "Holloway Brooch • 1912",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -252,8 +252,8 @@
     },
     {
       "id": "b10",
-      "label": "10. The Six Objects",
-      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "label": "10. Defiance in Copper",
+      "eraBadge": "SUFFRAGE • c. 1913",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "calm, hushed, intensely focused British female curator slowing down into a mystery, clear steady broadcast volume, zero whispering",
@@ -267,7 +267,7 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Six real objects sit waiting inside your unit museum—even an ordinary penny hammered with three defiant words. None of them fit the tidy textbook story."
+      "text": "Even an ordinary Edwardian penny could become a protest banner—hammered by hand with three defiant words. History rarely fits one tidy textbook line."
     },
     {
       "id": "b11",
@@ -279,13 +279,14 @@
       "image": "/images/age_of_revolutions/l07_banner_equal_franchise_1928.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.56,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 48,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So how did people win rights across barricades, abolition decrees, petitions, and ballots from 1789 to 1928? Across seven enquiries and six objects, you decide."
+      "text": "So how did people win rights across barricades, abolition decrees, petitions, and ballots from 1789 to 1928? Across seven enquiries, you decide.",
+      "ttsText": "So how did people win rights across barricades, abolition decrees, petitions, and ballots from seventeen eighty-nine to nineteen twenty-eight? Across seven enquiries, you decide."
     }
   ]
 }

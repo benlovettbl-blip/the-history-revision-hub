@@ -2,12 +2,19 @@
 'use strict';
 
 /**
- * Gen-2 Unit Trailer Structural & Creative Variety Auditor
+ * Gen-2 Unit Trailer Structural, Pure-History & Creative Variety Auditor
+ *
+ * Pure-History Trailer Standard (Commercial & Classroom-First):
+ *  - Unit Trailers are timeless BBC-style historical documentary overtures.
+ *  - They MAY showcase real artefacts & Monument-vs-Object diptychs, but MUST NEVER
+ *    advertise the optional Museum app feature in narration, titles, badges, or Turn & Talk text.
+ *  - On units that have a Museum v2 collection, `endDilemma.museumCta` may be included as a
+ *    quiet, optional UI button on the end screen only. GCSE Wave 4+ trailers require NO Museum.
  *
  * Usage:
- *   node scripts/audit_trailer_quality.cjs                   (structural gate on all Gen-2 trailers + Wave 4 variety gate)
- *   node scripts/audit_trailer_quality.cjs <unit_id> --strict (enforces Wave 4 variety & Beat 10 museum gates on that unit)
- *   node scripts/audit_trailer_quality.cjs --wave4-strict    (enforces Wave 4 variety & Beat 10 museum gates on ALL Gen-2 trailers)
+ *   node scripts/audit_trailer_quality.cjs                   (all Gen-2 trailers)
+ *   node scripts/audit_trailer_quality.cjs <unit_id> --strict (enforces Wave 4+ variety gates on that unit)
+ *   node scripts/audit_trailer_quality.cjs --wave4-strict    (enforces Wave 4+ variety gates on ALL Gen-2 trailers)
  */
 
 const fs = require('fs');
@@ -41,7 +48,28 @@ const FROZEN_WAVE_1_TO_3 = new Set([
   'cme_new',
 ]);
 
+// Spoken / on-screen Museum app-plug patterns strictly forbidden in Pure-History Trailers
+const BANNED_MUSEUM_PLUG_PATTERNS = [
+  { re: /\b(unit|classroom)\s+museum\b/i, label: '"unit/classroom museum" app-plug' },
+  { re: /\b(inside|in|across)\s+your\s+museum\b/i, label: '"inside/in/across your museum" app-plug' },
+  { re: /\bmuseum\s+(myster|clue|find|object|detective)/i, label: '"Museum Mystery/Clue/Find/Detective" branding' },
+  { re: /\bunexpected\s+museum\b/i, label: '"Unexpected Museum" feature plug' },
+  { re: /\bunlock(able|ing|ed)?\b/i, label: '"unlock / unlockable" gamification plug' },
+  { re: /\bsix\s+(real\s+|unseen\s+|mystery\s+|museum\s+)?(objects|clues|mysteries|finds)\b/i, label: '"six objects/clues/mysteries" Museum plug' },
+  { re: /\bMuseum\s*#\d+/i, label: '"Museum #N" badge plug' },
+];
+
 const normPath = (p) => String(p || '').replace(/^\/+/, '');
+
+function checkPureHistoryText(unitId, fieldName, value, errors) {
+  const txt = String(value || '');
+  if (!txt) return;
+  for (const { re, label } of BANNED_MUSEUM_PLUG_PATTERNS) {
+    if (re.test(txt)) {
+      errors.push(`[${unitId}] ${fieldName} contains banned ${label}: "${txt}"`);
+    }
+  }
+}
 
 async function main() {
   const args = process.argv.slice(2);
@@ -87,7 +115,7 @@ async function main() {
       (b) => Array.isArray(b.compareImages) && b.compareImages.length === 2
     ).length;
     if (diptychCount < 3) {
-      hardErrors.push(`[${unitId}] Expected >= 3 Monument-vs-Museum diptychs, found ${diptychCount}`);
+      hardErrors.push(`[${unitId}] Expected >= 3 visual comparison diptychs, found ${diptychCount}`);
     }
 
     const hasScoreDrop = beats.some((b) => b.scoreDrop === true);
@@ -95,13 +123,22 @@ async function main() {
       hardErrors.push(`[${unitId}] Missing Act III scoreDrop: true marker`);
     }
 
-    if (spec.endDilemma?.museumCta?.unitId !== unitId) {
-      hardErrors.push(
-        `[${unitId}] Missing or mismatched endDilemma.museumCta.unitId (found: ${spec.endDilemma?.museumCta?.unitId || 'none'})`
-      );
+    // Quiet optional Museum CTA check (only validate if present — NOT required!)
+    if (spec.endDilemma?.museumCta) {
+      const ctaUid = spec.endDilemma.museumCta.unitId;
+      if (ctaUid !== unitId) {
+        hardErrors.push(`[${unitId}] Mismatched endDilemma.museumCta.unitId (${ctaUid || 'none'})`);
+      } else {
+        const museumCol = UNIT_RELIC_COLLECTIONS[unitId];
+        if (!museumCol || !Array.isArray(museumCol.exhibits) || museumCol.exhibits.length === 0) {
+          hardErrors.push(`[${unitId}] endDilemma.museumCta points to missing Museum collection in unit_relics.js`);
+        }
+      }
     }
 
+    // 2. Verify all image files exist on disk
     const beatImgs = [];
+    if (spec.image) beatImgs.push(spec.image);
     for (const b of beats) {
       if (b.image) beatImgs.push(b.image);
       for (const cmp of b.compareImages || []) {
@@ -115,21 +152,24 @@ async function main() {
       }
     }
 
-    const museumCol = UNIT_RELIC_COLLECTIONS[unitId];
-    if (!museumCol || !Array.isArray(museumCol.exhibits) || museumCol.exhibits.length === 0) {
-      hardErrors.push(`[${unitId}] Missing Museum v2 collection in src/data/unit_relics.js`);
-      continue;
+    // 3. Pure-History Zero-App-Plug Gate (applies to ALL Gen-2 trailers!)
+    checkPureHistoryText(unitId, 'closingTitle.tagline', spec.closingTitle?.tagline, hardErrors);
+    checkPureHistoryText(unitId, 'endDilemma.question', spec.endDilemma?.question, hardErrors);
+    checkPureHistoryText(unitId, 'endDilemma.tip', spec.endDilemma?.tip, hardErrors);
+    checkPureHistoryText(unitId, 'endDilemma.bookendNote', spec.endDilemma?.bookendNote, hardErrors);
+
+    for (const b of beats) {
+      checkPureHistoryText(unitId, `${b.id}.label`, b.label, hardErrors);
+      checkPureHistoryText(unitId, `${b.id}.eraBadge`, b.eraBadge, hardErrors);
+      checkPureHistoryText(unitId, `${b.id}.speaker`, b.speaker, hardErrors);
+      checkPureHistoryText(unitId, `${b.id}.text`, b.text, hardErrors);
+      if (b.ttsText) checkPureHistoryText(unitId, `${b.id}.ttsText`, b.ttsText, hardErrors);
+      (b.compareImages || []).forEach((cmp, idx) => {
+        checkPureHistoryText(unitId, `${b.id}.compareImages[${idx}].label`, cmp.label, hardErrors);
+      });
     }
 
-    const museumImgSet = new Set(museumCol.exhibits.map((e) => normPath(e.image)));
-    const trailerImgSet = new Set(uniqueImgs);
-    const shownMuseumCount = Array.from(museumImgSet).filter((img) => trailerImgSet.has(img)).length;
-
-    if (shownMuseumCount < 4) {
-      hardErrors.push(`[${unitId}] Only ${shownMuseumCount}/6 museum objects teased in trailer (min hard floor: 4)`);
-    }
-
-    // 2. Creative Variety & Beat 10 checks (strict on targeted unit with --strict, Wave 4+ units, or --wave4-strict)
+    // 4. Creative Variety checks (strict on targeted unit with --strict, Wave 4+ units, or --wave4-strict)
     const enforceVariety =
       wave4AllStrict ||
       !FROZEN_WAVE_1_TO_3.has(unitId) ||
@@ -137,7 +177,6 @@ async function main() {
 
     const b1Text = String(beats[0]?.text || '').trim();
     const b10Text = String(beats[9]?.text || '').trim();
-    const b10Img = normPath(beats[9]?.image);
     const unitVarietyIssues = [];
 
     if (/^Picture\b/i.test(b1Text) && /right\?$/i.test(b1Text)) {
@@ -145,12 +184,6 @@ async function main() {
     }
     if (/simple story/i.test(b10Text)) {
       unitVarietyIssues.push(`Beat 10 uses over-templated "simple story" phrase`);
-    }
-    if (!museumImgSet.has(b10Img)) {
-      unitVarietyIssues.push(`Beat 10 image (${b10Img || 'none'}) is not one of the unit's 6 museum artefacts`);
-    }
-    if (shownMuseumCount < 5) {
-      unitVarietyIssues.push(`Trailer only teases ${shownMuseumCount}/6 museum objects (Wave 4+ target: >= 5/6)`);
     }
 
     if (unitVarietyIssues.length > 0) {
@@ -164,7 +197,7 @@ async function main() {
 
   console.log(`🎬 Audited ${gen2Count} Gen-2 unit trailer spec(s).`);
   if (advisories.length > 0) {
-    console.log(`\nℹ️ Frozen Wave 1–3 Variety Scorecard (${advisories.length} units with legacy formula/Beat-10 notes):`);
+    console.log(`\nℹ️ Frozen Wave 1–3 Variety Scorecard (${advisories.length} units with legacy Beat-1/10 notes):`);
     advisories.forEach((a) => console.log(`  - ${a}`));
   }
 
@@ -175,7 +208,7 @@ async function main() {
     process.exit(1);
   }
 
-  console.log('\n✅ Gen-2 trailer structural & Wave 4+ variety gates PASSED.');
+  console.log('\n✅ Gen-2 Pure-History trailer structural & variety gates PASSED.');
 }
 
 main().catch((err) => {

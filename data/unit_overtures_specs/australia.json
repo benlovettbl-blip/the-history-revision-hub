@@ -23,17 +23,17 @@
   "closingTitle": {
     "eyebrow": "THE HISTORY OF AUSTRALIA • 1770–1901",
     "title": "Invasion, settlement, or survival? How did British colonisation transform Australia?",
-    "tagline": "Five Enquiries • Six Museum Mysteries • You Decide"
+    "tagline": "Five Enquiries • 1770–1901 • You Decide"
   },
   "scorePrompt": "Create a 100-second strictly instrumental, deeply respectful atmospheric acoustic documentary chamber score for Australian First Nations and colonial history (1770–1901). Strictly NO vocals, NO singing, NO humming, NO choir, NO tourist clichés, and NO harsh synthetic instruments. Three-act dynamic arc in D minor: Act 1 (0:00–0:26) opens spacious and unhurried at 68 BPM with warm bowed cello, sparse acoustic chamber strings, and subtle airy woodwinds evoking vast landscapes and ancient human endurance; Act 2 (0:26–1:12) introduces a measured bowed cello ostinato, restrained acoustic pulse, and rising string momentum accelerating gently to 88 BPM across frontier conflict and survival; Act 3 (1:12–1:40) drops rhythmic drive cleanly to a hushed solo cello sustain and soft woodwind breath before resolving with quiet gravitas on a deep, resonant open-fifth final chord. Mixed gently with warm low-mid clarity for documentary voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
-    "question": "Before we open Enquiry 1: Who shaped Australia most—Britain’s governors, courts, and colonial laws from above, or the First Nations custodians, convicts, diggers, and campaigners behind those six museum objects?",
-    "tip": "Pick one archival scene or mystery object you just glimpsed in the trailer and tell your partner your 60-second instinct. Hold your verdict as you investigate all five enquiries and unlock the Unexpected Museum.",
-    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer before the Unexpected Museum Finale and test how your verdict changed.",
+    "question": "Before we open Enquiry 1: Who shaped Australia most—Britain’s governors, courts, and colonial laws from above, or First Nations custodians, convicts, diggers, and campaigners on the ground?",
+    "tip": "Pick one archival scene or everyday object you just glimpsed in the trailer and tell your partner your 60-second instinct. Test your verdict across all five enquiries.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "museumCta": {
       "unitId": "australia",
-      "label": "Preview the 6 Museum Objects"
+      "label": "Bonus: Unit Museum"
     },
     "enquiries": [
       {
@@ -115,8 +115,8 @@
     },
     {
       "id": "b4",
-      "label": "4. Museum Mystery #1",
-      "eraBadge": "MUSEUM MYSTERY #1",
+      "label": "4. Law Carved in Wood",
+      "eraBadge": "FIRST NATIONS LAW",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "crisp, incisive British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
@@ -129,14 +129,14 @@
         },
         {
           "image": "/images/australia/museum/aus_museum_message_stick.jpg",
-          "label": "Museum Mystery #1",
+          "label": "Carved Message Stick",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
       ],
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
-      "text": "British lawyers claimed Australia lacked written law. Yet inside your unit museum sits this notched hardwood strip—why was carved wood like this carried across Country?"
+      "text": "British lawyers claimed Australia lacked written law. Yet look closely at this notched hardwood strip—why was carved wood like this carried across Country?"
     },
     {
       "id": "b5",
@@ -157,8 +157,8 @@
     },
     {
       "id": "b6",
-      "label": "6. Museum Mystery #2",
-      "eraBadge": "MUSEUM MYSTERY #2",
+      "label": "6. Convict Love Token",
+      "eraBadge": "CONVICT VOICES • c. 1787–1840",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "sharp, punchy British female curator dropping an intriguing personal clue, steady normal broadcast volume, zero whispering",
@@ -206,7 +206,7 @@
         },
         {
           "image": "/images/australia/museum/aus_museum_fanny_cochrane_smith_shells.jpg",
-          "label": "Museum Mystery #4",
+          "label": "Tasmanian Shell Necklace • c. 1890s",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -231,7 +231,7 @@
         },
         {
           "image": "/images/australia/museum/aus_museum_gold_nugget_victoria.jpg",
-          "label": "Museum Mystery #5",
+          "label": "Victorian Gold Nugget",
           "objectPosition": "50% 50%",
           "fit": "contain"
         }
@@ -242,8 +242,8 @@
     },
     {
       "id": "b10",
-      "label": "10. The Six Objects",
-      "eraBadge": "SIX UNLOCKABLE OBJECTS",
+      "label": "10. The 1938 Protest",
+      "eraBadge": "DAY OF MOURNING • 1938",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
       "style": "calm, measured, intensely focused British female curator slowing down into a mystery, clear steady broadcast volume, zero whispering",
@@ -257,8 +257,8 @@
       "cutMode": "dip-black",
       "scoreDrop": true,
       "pauseAfterSec": 0.85,
-      "text": "Six real objects sit waiting inside your unit museum—ending with a faded 1930s newspaper front page. None of them agree with the simple colonial story.",
-      "ttsText": "Six real objects sit waiting inside your unit museum—ending with a faded nineteen-thirties newspaper front page. None of them agree with the simple colonial story."
+      "text": "Look closely at this faded 1938 newspaper front page, printed by Aboriginal campaigners demanding citizenship. Every surviving fragment challenges the old colonial tale.",
+      "ttsText": "Look closely at this faded nineteen thirty-eight newspaper front page, printed by Aboriginal campaigners demanding citizenship. Every surviving fragment challenges the old colonial tale."
     },
     {
       "id": "b11",
@@ -270,13 +270,13 @@
       "image": "/images/upgraded/ks3-empire-gw/aus_l5_srce_day_of_mourning_hall_1938.jpg",
       "objectPosition": "50% 15%",
       "startScale": 1.46,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 30,
       "cutMode": "crossfade",
       "scoreGain": 0.14,
       "isPullBack": true,
-      "text": "So was it invasion, settlement, or survival—and how did colonisation transform Australia? Across five enquiries and six objects, you decide."
+      "text": "So was it invasion, settlement, or survival—and how did colonisation transform Australia? Across five enquiries, you decide."
     }
   ]
 }
