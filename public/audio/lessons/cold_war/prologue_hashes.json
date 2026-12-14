@@ -2,53 +2,53 @@
   "version": 1,
   "clips": {
     "lesson_1_prologue": {
-      "hash": "ec05f412eeca1c1f",
-      "bytes": 100748,
+      "hash": "bedcd07972fafca1",
+      "bytes": 68876,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:09:31.112Z"
+      "updatedAt": "2026-12-14T11:11:16.239Z"
     },
     "lesson_2_prologue": {
-      "hash": "b98a48de762fb951",
-      "bytes": 84716,
+      "hash": "73f8a040867352d4",
+      "bytes": 69836,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:09:31.500Z"
+      "updatedAt": "2026-12-14T11:11:16.586Z"
     },
     "lesson_3_prologue": {
-      "hash": "81ea58d38d77b1d6",
-      "bytes": 81068,
+      "hash": "e9ff860c2364ab6a",
+      "bytes": 77516,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:09:31.898Z"
+      "updatedAt": "2026-12-14T11:11:17.025Z"
     },
     "lesson_4_prologue": {
-      "hash": "0f2aa5df77bdcf9a",
-      "bytes": 84140,
+      "hash": "0577a2016c725861",
+      "bytes": 67820,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:09:32.299Z"
+      "updatedAt": "2026-12-14T11:11:17.381Z"
     },
     "lesson_5_prologue": {
-      "hash": "f0468c5b0bc0b71a",
-      "bytes": 85868,
+      "hash": "d8d9a0382b0ed5ca",
+      "bytes": 71180,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:09:32.693Z"
+      "updatedAt": "2026-12-14T11:11:17.748Z"
     },
     "lesson_6_prologue": {
-      "hash": "5b72074786129eda",
-      "bytes": 94796,
+      "hash": "7623b5048183ec1f",
+      "bytes": 73676,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:09:33.079Z"
+      "updatedAt": "2026-12-14T11:11:18.090Z"
     },
     "lesson_7_prologue": {
-      "hash": "c4affbba2f984513",
-      "bytes": 86348,
+      "hash": "5c1bf200255d6f87",
+      "bytes": 76076,
       "voiceKey": "male_historian",
       "badge": "Studio Cold-Open · Historian",
-      "updatedAt": "2026-12-12T22:09:33.491Z"
+      "updatedAt": "2026-12-14T11:11:18.528Z"
     }
   }
 }

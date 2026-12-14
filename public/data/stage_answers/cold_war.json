@@ -4,7 +4,7 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "3aa90d9fd5",
+        "prose_hash": "7945a96bb2",
         "question_hash": "343567aeb7",
         "passage": [
           {
@@ -45,11 +45,11 @@
           }
         ],
         "watch_out": "Cold War rivalry did not begin in 1945. Deep distrust stretched back to Russia’s 1917 revolution and the 1918 Allied intervention.",
-        "prose_fp": "7c2ac6f3"
+        "prose_fp": "4cd44eff"
       },
       {
         "stage": 2,
-        "prose_hash": "6d78c9e231",
+        "prose_hash": "b5f6fe8e59",
         "question_hash": "f252a40b5c",
         "passage": [
           {
@@ -90,11 +90,11 @@
           }
         ],
         "watch_out": "Soviet citizens did go to voting halls, so do not say there were zero elections. The catch was that only Communist Party candidates appeared on the ballot.",
-        "prose_fp": "66a1f92a"
+        "prose_fp": "c734480a"
       },
       {
         "stage": 3,
-        "prose_hash": "b4061f84d4",
+        "prose_hash": "62d7598a01",
         "question_hash": "ab69485fd0",
         "passage": [
           {
@@ -135,7 +135,7 @@
           }
         ],
         "watch_out": "Blame ran both ways before the war. Stalin distrusted the West over 1938 Munich, while the West distrusted Stalin over the 1939 Nazi-Soviet Pact.",
-        "prose_fp": "95bf3967"
+        "prose_fp": "688f964f"
       },
       {
         "stage": 4,
@@ -178,13 +178,13 @@
           }
         ],
         "watch_out": "America’s nuclear monopoly did not last long. It ended just four years later when the USSR tested its own atomic bomb in 1949.",
-        "prose_hash": "7a962dcd94",
-        "prose_fp": "a175d301",
+        "prose_hash": "b1ee6ba53c",
+        "prose_fp": "032912bf",
         "question_hash": "8318d73351"
       },
       {
         "stage": 5,
-        "prose_hash": "e799a763e0",
+        "prose_hash": "0299fd681c",
         "question_hash": "0f777ffc19",
         "passage": [
           {
@@ -225,7 +225,7 @@
           }
         ],
         "watch_out": "Europe’s 1945 power vacuum happened because Britain, France, and Germany were exhausted by war, leaving the USA and USSR face to face.",
-        "prose_fp": "112302cc"
+        "prose_fp": "fbda6013"
       }
     ],
     "lesson_2": [
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Yalta happened in February 1945 before Nazi Germany surrendered. Do not mix up its calmer deals with the tense Potsdam summit in July.",
-        "prose_hash": "f15102d3ca",
-        "prose_fp": "bfabafbc",
+        "prose_hash": "acdfa03068",
+        "prose_fp": "241d6078",
         "question_hash": "5c3c6ad52f"
       },
       {
@@ -315,13 +315,13 @@
           }
         ],
         "watch_out": "The London Poles were democratic exiles in Britain. The Lublin Poles were pro-Soviet communists backed by Stalin.",
-        "prose_hash": "1eb46b5709",
-        "prose_fp": "054c4d64",
+        "prose_hash": "312ac90955",
+        "prose_fp": "8e3fb74a",
         "question_hash": "08a3b9fab4"
       },
       {
         "stage": 3,
-        "prose_hash": "b4a4acc886",
+        "prose_hash": "d95c2681fc",
         "question_hash": "f787dc9135",
         "passage": [
           {
@@ -362,7 +362,7 @@
           }
         ],
         "watch_out": "Only Stalin attended both Yalta and Potsdam from start to finish. Roosevelt died in April, and Attlee replaced Churchill midway through Potsdam.",
-        "prose_fp": "b9b44926"
+        "prose_fp": "980611a2"
       },
       {
         "stage": 4,
@@ -405,8 +405,8 @@
           }
         ],
         "watch_out": "Stalin stayed calm at Potsdam not because he missed Truman’s hint. Soviet spies inside America’s bomb project had already briefed him.",
-        "prose_hash": "18a7d4e4a5",
-        "prose_fp": "28e738ec",
+        "prose_hash": "a581e42ee6",
+        "prose_fp": "ddf46bad",
         "question_hash": "e4012cc61f"
       },
       {
@@ -450,8 +450,8 @@
           }
         ],
         "watch_out": "Potsdam did not create two separate German countries right away. It split reparations by zone, setting up the 1949 divide.",
-        "prose_hash": "229eed9f38",
-        "prose_fp": "3df73960",
+        "prose_hash": "5c7ffcb768",
+        "prose_fp": "8be9ccfb",
         "question_hash": "88708d9bf3"
       }
     ],
@@ -497,13 +497,13 @@
           }
         ],
         "watch_out": "Churchill’s 1946 Iron Curtain was a political border dividing Europe, not the brick-and-concrete Berlin Wall built in 1961.",
-        "prose_hash": "a568d55828",
-        "prose_fp": "3433e570",
+        "prose_hash": "b9b15d3db7",
+        "prose_fp": "ec0111fa",
         "question_hash": "ce3cd3a480"
       },
       {
         "stage": 2,
-        "prose_hash": "ba360e29d4",
+        "prose_hash": "f81ff0c62a",
         "question_hash": "05ac766e14",
         "passage": [
           {
@@ -544,11 +544,11 @@
           }
         ],
         "watch_out": "Containment did not mean invading Eastern Europe to remove communism. It meant stopping communism from spreading into any new countries.",
-        "prose_fp": "550c5f77"
+        "prose_fp": "ce1251d9"
       },
       {
         "stage": 3,
-        "prose_hash": "c1201eddc1",
+        "prose_hash": "de18816c21",
         "question_hash": "c9cf394a9b",
         "passage": [
           {
@@ -589,7 +589,7 @@
           }
         ],
         "watch_out": "Stalin’s 1948 Prague Coup backfired in Washington. Shock at Czechoslovakia’s fall convinced the US Congress to approve full Marshall Aid.",
-        "prose_fp": "4f8a319f"
+        "prose_fp": "4abc66ab"
       },
       {
         "stage": 4,
@@ -632,8 +632,8 @@
           }
         ],
         "watch_out": "The 1948–49 Berlin Blockade cut road, rail, and canal links. Do not confuse it with the concrete Berlin Wall built in 1961.",
-        "prose_hash": "1e98d13cd0",
-        "prose_fp": "840ad8a6",
+        "prose_hash": "4bf2d359ba",
+        "prose_fp": "921006fe",
         "question_hash": "3838ef8a14"
       },
       {
@@ -677,60 +677,60 @@
           }
         ],
         "watch_out": "NATO formed in 1949 during the Berlin Blockade. The Soviet Warsaw Pact formed six years later in 1955 after West Germany joined NATO.",
-        "prose_hash": "c8e4b37bc9",
-        "prose_fp": "e0725fb5",
+        "prose_hash": "106abc1a75",
+        "prose_fp": "2a0c228a",
         "question_hash": "8f2c57602d"
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
+        "prose_hash": "1c705b334e",
+        "question_hash": "0b6270874e",
         "passage": [
           {
-            "hint": "Trade ban",
-            "bullet": "Castro took state control of US sugar and oil firms → Washington’s trade ban drove Cuba to Soviet aid"
+            "hint": "Seizing US property",
+            "bullet": "Fidel Castro took power in January 1959 → seized US sugar farms, oil plants, and phone firms"
           },
           {
-            "hint": "Bay of Pigs failure",
-            "bullet": "Castro’s troops crushed the CIA-backed landing of 1,400 exiles in three days → embarrassed President Kennedy"
+            "hint": "US trade block",
+            "bullet": "Washington cut off Cuban trade → Castro turned to Khrushchev for Soviet oil and weapons"
           },
           {
-            "hint": "Asking Moscow",
-            "bullet": "Fearing a full American invasion after April 1961 → Castro asked Khrushchev for Soviet military protection"
+            "hint": "Bay of Pigs",
+            "bullet": "In April 1961 Kennedy backed an exile raid → Cuban troops crushed it in three days"
           }
         ],
         "context": [
           {
             "hint": "Ninety miles away",
-            "bullet": "Cuba lay just ninety miles south of Florida → alarmed Washington to have a Soviet ally so close"
+            "bullet": "Cuba lay ninety miles off Florida → alarmed US leaders to see a Soviet ally nearby"
           },
           {
-            "hint": "Shift to Moscow",
-            "bullet": "US trade bans and the failed invasion → pushed Castro closer to Khrushchev’s Soviet bloc"
+            "hint": "Pushed to Moscow",
+            "bullet": "Trade bans and the failed Bay of Pigs landing → drove Havana straight toward Moscow"
           }
         ],
         "stems": [
           {
-            "badge": "TRADE CLASH",
-            "stem": "After Fidel Castro took control of American-owned ____________ in Cuba, Washington blocked trade and pushed Havana toward..."
+            "badge": "REVOLUTION & SEIZURE",
+            "stem": "After toppling Batista in 1959, Castro seized US ____________ and ____________, prompting Washington to..."
+          },
+          {
+            "badge": "SOVIET SHIFT",
+            "stem": "Once the USA blocked Cuban trade, Castro swapped ____________ with ____________ for..."
           },
           {
             "badge": "BAY OF PIGS",
-            "stem": "In April 1961, the CIA-backed landing of ____________ failed within three days, leaving Kennedy..."
-          },
-          {
-            "badge": "SOVIET SHIELD",
-            "stem": "Convinced that America would invade again, Castro turned to ____________ for weapons and..."
+            "stem": "In April 1961, the failed US-backed raid at ____________ backfired by..."
           }
         ],
-        "watch_out": "The April 1961 Bay of Pigs landing used CIA-trained Cuban exiles, not regular US Army combat troops.",
-        "prose_hash": "8a39e1308c",
-        "prose_fp": "44f60196",
-        "question_hash": "0b6270874e"
+        "watch_out": "Be careful not to blame only Moscow: American trade bans and the Bay of Pigs raid drove Castro into Khrushchev’s arms.",
+        "prose_fp": "7515eba9"
       },
       {
         "stage": 2,
-        "prose_hash": "b62254d515",
+        "prose_hash": "2bff0dc3a0",
         "question_hash": "039af74a4e",
         "passage": [
           {
@@ -771,11 +771,11 @@
           }
         ],
         "watch_out": "Khrushchev did not send missiles to Cuba purely to start a war. He wanted to protect Castro and balance American Jupiter missiles in Turkey.",
-        "prose_fp": "76c6dba0"
+        "prose_fp": "045339de"
       },
       {
         "stage": 3,
-        "prose_hash": "ea1a0fbb8f",
+        "prose_hash": "5bcdc5e595",
         "question_hash": "6b8bd3a188",
         "passage": [
           {
@@ -816,7 +816,7 @@
           }
         ],
         "watch_out": "Kennedy called the naval blockade a \"quarantine\" on purpose. Under international law, a blockade counted as an act of war.",
-        "prose_fp": "c5af18f3"
+        "prose_fp": "5946ac08"
       },
       {
         "stage": 4,
@@ -859,8 +859,8 @@
           }
         ],
         "watch_out": "The crisis did not end in a one-sided Soviet surrender. Kennedy secretly traded US Jupiter missiles in Turkey to secure peace.",
-        "prose_hash": "20efc21377",
-        "prose_fp": "334a1dcc",
+        "prose_hash": "78f07ab741",
+        "prose_fp": "527497eb",
         "question_hash": "f45df32f23"
       },
       {
@@ -904,15 +904,15 @@
           }
         ],
         "watch_out": "The 1963 hotline was a fast teletype text link, not a red telephone. Also, underground nuclear tests were still allowed.",
-        "prose_hash": "32bd9858d0",
-        "prose_fp": "3c65457a",
+        "prose_hash": "bfb3e74e00",
+        "prose_fp": "947a8cd1",
         "question_hash": "46874899a4"
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "88c66ff602",
+        "prose_hash": "b3d201d158",
         "question_hash": "3b367eebc3",
         "passage": [
           {
@@ -953,7 +953,7 @@
           }
         ],
         "watch_out": "NSC-68 was a secret US strategy paper, not a treaty. It pushed America from European aid to huge global military spending.",
-        "prose_fp": "0d94e37b"
+        "prose_fp": "5b596f32"
       },
       {
         "stage": 2,
@@ -996,8 +996,8 @@
           }
         ],
         "watch_out": "The Korean War ended with a 1953 ceasefire along the Demilitarised Zone, not a final peace treaty.",
-        "prose_hash": "99eb44d833",
-        "prose_fp": "a7cec262",
+        "prose_hash": "8b19c97db5",
+        "prose_fp": "3c01c8e0",
         "question_hash": "cbe718bc95"
       },
       {
@@ -1041,13 +1041,13 @@
           }
         ],
         "watch_out": "Vietnam was split along the 17th Parallel in 1954. Do not mix it up with Korea’s 38th Parallel.",
-        "prose_hash": "5ca7bc0d36",
-        "prose_fp": "1793b9e1",
+        "prose_hash": "f150385dc6",
+        "prose_fp": "d40d7ff4",
         "question_hash": "25615cdbfe"
       },
       {
         "stage": 4,
-        "prose_hash": "99fabfa097",
+        "prose_hash": "580b7e3d4d",
         "question_hash": "33061af521",
         "passage": [
           {
@@ -1088,7 +1088,7 @@
           }
         ],
         "watch_out": "Massive US firepower did not win in Vietnam. Bombing villages drove angry farmers to support the Vietcong instead.",
-        "prose_fp": "4e4f6089"
+        "prose_fp": "f67d0665"
       },
       {
         "stage": 5,
@@ -1131,8 +1131,8 @@
           }
         ],
         "watch_out": "The 1968 Tet Offensive was a military defeat for the Vietcong, yet it became a decisive political defeat for Washington.",
-        "prose_hash": "5566218f97",
-        "prose_fp": "af106226",
+        "prose_hash": "9e3ed7ff6e",
+        "prose_fp": "247c504b",
         "question_hash": "9868b5fc30"
       }
     ],
@@ -1178,8 +1178,8 @@
           }
         ],
         "watch_out": "East Germany built the Berlin Wall to stop its own people escaping west, not to keep Western armies out.",
-        "prose_hash": "82455a1f65",
-        "prose_fp": "2a9bf698",
+        "prose_hash": "7920e1b3bb",
+        "prose_fp": "d079ef23",
         "question_hash": "c74acd339e"
       },
       {
@@ -1223,13 +1223,13 @@
           }
         ],
         "watch_out": "Reagan’s \"Star Wars\" shield was never actually built in space. Even the threat of a high-tech race drained Soviet budgets.",
-        "prose_hash": "601065ed07",
-        "prose_fp": "612a31b1",
+        "prose_hash": "1e13c46142",
+        "prose_fp": "8a0b1d7a",
         "question_hash": "44a58edc61"
       },
       {
         "stage": 3,
-        "prose_hash": "543da39f74",
+        "prose_hash": "6985599a6b",
         "question_hash": "1f18ec9c26",
         "passage": [
           {
@@ -1270,7 +1270,7 @@
           }
         ],
         "watch_out": "Gorbachev did not set out to destroy the Soviet Union. He wanted to save communism, but ending censorship and force sped its collapse.",
-        "prose_fp": "9223ac31"
+        "prose_fp": "f71dfffe"
       },
       {
         "stage": 4,
@@ -1313,8 +1313,8 @@
           }
         ],
         "watch_out": "The Berlin Wall fell in November 1989, but the Soviet Union lasted two more years until December 1991.",
-        "prose_hash": "1a8964c301",
-        "prose_fp": "8a0e4b38",
+        "prose_hash": "28718a4901",
+        "prose_fp": "c2edc41d",
         "question_hash": "abe4b2e2a9"
       },
       {
@@ -1358,15 +1358,15 @@
           }
         ],
         "watch_out": "Hardliners launched the August 1991 coup to save the USSR. Instead, their failure broke Communist Party power and sped up collapse.",
-        "prose_hash": "d6070be643",
-        "prose_fp": "fc722cb2",
+        "prose_hash": "6e464f68db",
+        "prose_fp": "0c27c850",
         "question_hash": "7d596644be"
       }
     ],
     "lesson_7": [
       {
         "stage": 1,
-        "prose_hash": "09eb61ad32",
+        "prose_hash": "cfd593712e",
         "question_hash": "3a6e4181d2",
         "passage": [
           {
@@ -1407,52 +1407,52 @@
           }
         ],
         "watch_out": "The \"Long Peace\" label only fits Europe. Across Asia, Africa, and Latin America, the Cold War brought brutal hot wars.",
-        "prose_fp": "7473b24f"
+        "prose_fp": "f6945d01"
       },
       {
         "stage": 2,
+        "prose_hash": "45c5da22fb",
+        "question_hash": "62fc374c04",
         "passage": [
           {
             "hint": "Twenty million dead",
-            "bullet": "Over twenty million people died across the Global South → including three million in Korea and two million in Vietnam"
+            "bullet": "From 1945 to 1991 over twenty million died → superpower weapons fed wars across the Global South"
           },
           {
-            "hint": "Arming local sides",
-            "bullet": "Competing for regional control, both superpowers armed dictatorships and rebel groups from Angola to Afghanistan"
+            "hint": "Asian war tolls",
+            "bullet": "Bombs and guns killed three million in Korea → over two million more died during Vietnam’s war"
           },
           {
-            "hint": "Lasting scars",
-            "bullet": "Even after foreign advisers left → newly independent nations faced ruined villages, refugee camps, and hidden landmines"
+            "hint": "Rulers and rebels",
+            "bullet": "Both giants backed harsh rulers and rebels from Congo to Angola → left landmines and ruined towns"
           }
         ],
         "context": [
           {
             "hint": "Empires ending",
-            "bullet": "European empires collapsed at peak Cold War rivalry → dragged fragile new nations into superpower fights"
+            "bullet": "Old European empires ended mid-Cold War → drew fragile new nations into superpower proxy wars"
           },
           {
-            "hint": "Civilian toll",
-            "bullet": "Heavy bombing and modern weapons → turned superpower rivalry into mass civilian suffering"
+            "hint": "Human wreckage",
+            "bullet": "Foreign weapons and heavy bombing → shifted Cold War bloodshed onto civilians outside Europe"
           }
         ],
         "stems": [
           {
-            "badge": "HUGE DEATH TOLL",
-            "stem": "Between 1945 and 1991, over ____________ people died across ____________, proving the era was far from bloodless."
+            "badge": "GLOBAL SOUTH TOLL",
+            "stem": "Between 1945 and 1991, over ____________ people died in wars across ____________ fed by..."
           },
           {
-            "badge": "ARMING RIVALS",
-            "stem": "Competing for regional control, Washington and Moscow supplied weapons to ____________ in nations from..."
+            "badge": "KOREA & VIETNAM",
+            "stem": "Heavy bombing killed ____________ million in Korea and over ____________ million in..."
           },
           {
-            "badge": "LASTING SCARS",
-            "stem": "Long after foreign advisers went home, newly independent countries were left with ____________ and..."
+            "badge": "EMPIRE FALLOUT",
+            "stem": "Competing for allies as empires ended, both superpowers armed ____________ from Congo to..."
           }
         ],
-        "watch_out": "Superpowers rarely invented local quarrels from scratch. Instead, Washington and Moscow poured modern weapons into post-colonial conflicts.",
-        "prose_hash": "38ca1d43c1",
-        "prose_fp": "01a31244",
-        "question_hash": "62fc374c04"
+        "watch_out": "Do not confuse low superpower battle deaths in Europe with global peace: local armies and civilians across the Global South paid the cost.",
+        "prose_fp": "cccaa488"
       },
       {
         "stage": 3,
@@ -1495,13 +1495,13 @@
           }
         ],
         "watch_out": "Do not mix up the KGB and the Stasi. The KGB was the Soviet intelligence agency, while the Stasi was East Germany’s secret police.",
-        "prose_hash": "4884362766",
-        "prose_fp": "fce590d9",
+        "prose_hash": "372fc24874",
+        "prose_fp": "0d8d5558",
         "question_hash": "337b9ac731"
       },
       {
         "stage": 4,
-        "prose_hash": "f69a28b26f",
+        "prose_hash": "3bd506b0e0",
         "question_hash": "78c106629f",
         "passage": [
           {
@@ -1542,7 +1542,7 @@
           }
         ],
         "watch_out": "The Space Race was not just peaceful science. The same rocket technology built stronger missiles for nuclear warheads.",
-        "prose_fp": "6246d82d"
+        "prose_fp": "e96e303e"
       },
       {
         "stage": 5,
@@ -1585,8 +1585,8 @@
           }
         ],
         "watch_out": "1970s détente eased nuclear tensions for a time, but it never stopped Cold War spying or proxy wars overseas.",
-        "prose_hash": "9d8be1ec22",
-        "prose_fp": "1c4e01ec",
+        "prose_hash": "9ccb8122ee",
+        "prose_fp": "dcd153cf",
         "question_hash": "3d008c8495"
       }
     ]

@@ -17,6 +17,7 @@
  *  - great_war (Causes of the Great War, KS3)
  *  - great_war_part2 (The Great War: Western Front & Aftermath, KS3)
  *  - interwar_ww2 (Interwar Dictatorships & The Second World War, KS3)
+ *  - cold_war (The Cold War & Global Flashpoints, KS3)
  *  - ks2_ww2 (World War II & The Home Front, KS2 Primary Pilot — KS2-fenced)
  *
  * Ethical & Provenance Guardrails:
@@ -4408,6 +4409,321 @@ export const UNIT_RELIC_COLLECTIONS = {
           'A single surviving fare ticket shows everyday revenue on city streets—not the older anti-colonial roots of Claudia Jones’s West Indian Gazette or Indian Workers’ Associations.',
         whyItMatters:
           'Crowns the 1954–1968 unit by proving how cheap everyday choices across the Atlantic linked global freedom struggles.',
+      },
+    ],
+  },
+
+  cold_war: {
+    unitId: 'cold_war',
+    title: 'The Unexpected Museum: Six Objects That Outlasted the Iron Curtain',
+    subtitle:
+      'Examine six everyday physical objects—never shown in your lesson spreads—to test whether 1945–1991 was really a quiet "Long Peace" or a tense global conflict.',
+    era: '1945–1991',
+    keyStage: 'KS3',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: Was 1945–1991 Really a Quiet “Long Peace”?',
+      prompt:
+        'Using everyday physical objects across this unit rather than treaty texts alone, pair one object for each claim below—then write your Curator’s Plaque.',
+      writtenRecordsTerm: 'official diplomatic treaties',
+      claimA: {
+        label: 'Claim A · Deterrence Kept Direct Peace (1945–1991)',
+        text: 'Nuclear fear, rival pacts, and aid parcels kept armies from fighting a third world war across Europe until calm civic change ended the divide in 1989–91.',
+      },
+      claimB: {
+        label: 'Claim B · A Global War of Fear & Proxies (1945–1991)',
+        text: 'Civil Defence shelters, recycled tyre sandals in Vietnam, consumer shortages inside East Germany, and dual-use Moon rockets prove rivalry reshaped daily survival worldwide.',
+      },
+      synthesis:
+        'Treaties signed in Vienna or Geneva suggest a quiet standoff, yet six physical objects reveal how deeply Cold War rivalry penetrated daily life: 30lb US CARE cartons brought food diplomacy to ruined cities, tin shelter signs hung on quiet main-street banks during the 1962 missile scare, hand-cut rubber sandals outmarched helicopters along jungle trails, cotton-resin Trabant cars laid bare Eastern Bloc stagnation before chisels shattered Berlin’s Wall, and Apollo’s peaceful steel plaque rode aboard converted ICBM booster rockets.',
+    },
+    exhibits: [
+      {
+        id: 'cw_01',
+        tier: 1,
+        lessonIndex: 2,
+        name: '30lb U.S. CARE Relief Parcel',
+        date: '1948–1962',
+        lessonLink: 'Enquiry 3 · Iron Curtain & Berlin Blockade',
+        accreditationCue: 'Complete Enquiry 3 Quick Check (60%+) or Gap Fill',
+        image: 'images/cold_war/museum/museum_01b_care_package.jpg',
+        archive: 'National Museum of American History (Public Domain)',
+        mysteryClues: [
+          { label: 'Stencil', value: 'Thick brown cardboard carton stamped “GR. WT. 30 LBS. • CARE • UNITED STATES OF AMERICA”' },
+          { label: 'Contents', value: 'Packed originally with 10-in-1 tinned meat, chocolate, powdered milk, coffee, and soap' },
+          { label: 'Scale', value: 'Over 100 million parcels shipped to hungry European families between 1946 and the early 1960s' },
+        ],
+        mysteryPrompt:
+          'Why did the United States ship millions of 30-pound stencilled food cartons to hungry civilians across Europe right after 1946?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Soldiers dropped ration tins only to supply frontline US bases',
+            isMatch: false,
+            note: 'US Army bases received military rations; CARE parcels went directly to ordinary European families facing hunger.',
+          },
+          {
+            id: 'b',
+            text: 'Soviet factories paid war debts back to ruined Western cities',
+            isMatch: false,
+            note: 'Check the stencil: “UNITED STATES OF AMERICA”. Moscow never sent consumer aid cartons to Western cities.',
+          },
+          {
+            id: 'c',
+            text: 'Washington used food aid so hunger would not spread communism',
+            isMatch: true,
+            note: 'Spot on — President Truman feared despair fed communism, so US relief parcels and Marshall aid rebuilt everyday trust.',
+          },
+        ],
+        placard:
+          'Before Marshall Plan freighters docked at Hamburg or Antwerp, ordinary Americans bought 30lb CARE packages for $10 each to feed hungry European families. During Stalin’s 1948–49 Berlin Blockade, US cargo crews flew thousands of these heavy cardboard boxes straight over Soviet roadblocks, turning kitchen groceries into front-line Cold War containment.',
+        revealHeading: 'What Diplomacy Summaries Miss',
+        revealsWhatChroniclesMiss:
+          'Marshall Plan billions are often taught only as industrial steel loans—this worn carton shows containment fought in crowded kitchens through soap, powdered milk, and coffee.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving CARE parcel shows Western consumer reach—not why East German ministers refused Marshall aid under Stalin’s Cominform orders.',
+        whyItMatters:
+          'Proves food and daily living standards served as decisive Cold War weapons before a shot was fired in Europe.',
+      },
+      {
+        id: 'cw_02',
+        tier: 2,
+        lessonIndex: 3,
+        name: 'U.S. Civil Defense Fallout Shelter Sign',
+        date: '1961–1962',
+        lessonLink: 'Enquiry 4 · Cuban Missile Crisis (1962)',
+        accreditationCue: 'Complete Enquiry 4 Quick Check (60%+) or Gap Fill',
+        image: 'images/cold_war/museum/museum_02_fallout_shelter_sign.jpg',
+        archive: 'National Museum of American History / Civil Defense Archive (CC0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Weatherproof painted aluminium plaque nailed onto small-town brick walls' },
+          { label: 'Symbol', value: 'Three mustard-yellow triangles inside a white disc with a blank “CAPACITY” circle' },
+          { label: 'Scale', value: 'Over 1.4 million plaques posted across US schools, basements, and bank vaults in 1961–62' },
+        ],
+        mysteryPrompt:
+          'Why did town councils bolt yellow-and-black three-triangle metal signs onto schools and bank basements during 1961–1962?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Nuclear war fears pushed towns to mark fallout bunker spaces',
+            isMatch: true,
+            note: 'Spot on — the Berlin Wall crisis and October 1962 Cuban Missile scare led Washington to mark thick basements against radioactive dust.',
+          },
+          {
+            id: 'b',
+            text: 'Electrical engineers flagged high-voltage power stations',
+            isMatch: false,
+            note: 'Look at the wording below the triangles: “FALLOUT SHELTER • CAPACITY” marked human refuge basements, not electrical grids.',
+          },
+          {
+            id: 'c',
+            text: 'Shipping crews labelled safe ports during naval trade blocks',
+            isMatch: false,
+            note: 'These plaques appeared on inland school and bank walls across America—like Madison, Minnesota—not harbour shipping docks.',
+          },
+        ],
+        placard:
+          'Bold enough to read through smoke or panic, this painted aluminium triangle emblem hung on bank cellars, schools, and post offices during the height of Berlin and Cuban missile fears. Its blank circle invited officials to stencil how many neighbours could crowd underground for two weeks behind tinned water drums and civil defence biscuits.',
+        revealHeading: 'What Summit Transcripts Miss',
+        revealsWhatChroniclesMiss:
+          'Kennedy and Khrushchev’s hotlines stayed hidden inside capitals, whereas tin shelter signs turned nuclear brinkmanship into a daily sight on small-town brick walls.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A metal shelter plaque shows official survival plans—not whether flimsy basement ceilings could genuinely withstand a hydrogen bomb blast.',
+        whyItMatters:
+          'Captures how October 1962 brought atomic fear onto ordinary streets thousands of miles from Cuba or Moscow.',
+      },
+      {
+        id: 'cw_03',
+        tier: 3,
+        lessonIndex: 4,
+        name: 'Rubber-Tyre Ho Chi Minh Sandals',
+        date: 'c. 1966',
+        lessonLink: 'Enquiry 5 · Proxy Wars in Korea & Vietnam',
+        accreditationCue: 'Complete Enquiry 5 Quick Check (60%+) or Gap Fill',
+        image: 'images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg',
+        archive: 'Vietnam Military History Museum / Hanoi Exhibition Archive (CC0)',
+        mysteryClues: [
+          { label: 'Material', value: 'Thick ridged soles carved by knife from scrap lorry and aircraft tyres' },
+          { label: 'Design', value: 'Simple crossed rubber straps slipped easily on and off beside muddy trails' },
+          { label: 'Clue', value: 'Ridged tyre treads dried rapidly in rain and wore out slowly on stone paths' },
+        ],
+        mysteryPrompt:
+          'Look closely at the grooved rubber soles. Why did Vietnamese fighters pick scrap-tyre sandals over heavy steel-capped army boots?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Paratroopers needed padded soles to jump from US cargo planes',
+            isMatch: false,
+            note: 'American helicopters and paratroopers wore tall leather combat boots; guerrillas marched silently along forest paths on foot.',
+          },
+          {
+            id: 'b',
+            text: 'Quiet, waterproof tyre sandals outlasted jungle mud and rain',
+            isMatch: true,
+            note: 'Spot on — leather boots rotted in monsoon swamps, whereas recycled rubber never decayed, dried in minutes, and gripped hills.',
+          },
+          {
+            id: 'c',
+            text: 'Soviet shoe mills shipped them south for formal military parades',
+            isMatch: false,
+            note: 'Fighters carved these sandals by hand along the Ho Chi Minh Trail from scrapped French and US lorry tyres—never factory parades.',
+          },
+        ],
+        placard:
+          'Carved from wrecked truck tyres and named after North Vietnamese leader Ho Chi Minh, rubber sandals (“dép lốp”) carried supplies down hundreds of miles of jungle mountain paths. Where US soldiers’ expensive leather boots rotted off their feet in swampy monsoon mud, scrap tyre treads stayed silent, waterproof, and cheap to repair.',
+        revealHeading: 'What Firepower Charts Miss',
+        revealsWhatChroniclesMiss:
+          'Bombing tonnage counts miss why a superpower failed to win: low-tech everyday survival kit matched tropical jungle conditions far better than heavy modern armour.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A pair of tyre sandals explains jungle endurance—not the heavy civilian suffering caused by napalm, Agent Orange, and carpet bombing.',
+        whyItMatters:
+          'Proves how determined local invention helped guerrilla armies blunt the wealth of a nuclear superpower.',
+      },
+      {
+        id: 'cw_04',
+        tier: 4,
+        lessonIndex: 5,
+        name: 'East German Trabant 601 S “Delux”',
+        date: '1988',
+        lessonLink: 'Enquiry 6 · Fall of the Wall & USSR Collapse',
+        accreditationCue: 'Complete Enquiry 6 Quick Check (60%+) or Gap Fill',
+        image: 'images/cold_war/museum/museum_04_trabant_601_nmusaf.jpg',
+        archive: 'National Museum of the U.S. Air Force Cold War Gallery (CC BY 2.0)',
+        mysteryClues: [
+          { label: 'Bodywork', value: 'Moulded from Duroplast—recycled Soviet cotton waste pressed in hard resin' },
+          { label: 'Engine', value: 'Smoky 26-horsepower two-stroke motor lacking even a fuel gauge or clean heater' },
+          { label: 'Waiting List', value: 'East German families ordered one at age eighteen and waited ten to fifteen years' },
+        ],
+        mysteryPrompt:
+          'Why did East German families wait over ten years on a list for a smoky, resin-bodied Trabant car by the late 1980s?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Command-economy shortages slowed car output behind Western tech',
+            isMatch: true,
+            note: 'Spot on — Soviet-bloc factories lacked steel and modern parts, so 1960s Trabant designs stalled while West Germans drove sleek modern cars.',
+          },
+          {
+            id: 'b',
+            text: 'Luxury racing rules made hand-built resin cars scarce in Berlin',
+            isMatch: false,
+            note: 'With only 26 horsepower and zero fuel gauge, the Trabant was built cheaply out of cotton waste because steel ran short—not for racing.',
+          },
+          {
+            id: 'c',
+            text: 'Western trade tariffs kept cheap East German cars out of Bonn',
+            isMatch: false,
+            note: 'The ten-year backlog hit ordinary East German buyers inside East Berlin and Leipzig because planned state factories lagged demand.',
+          },
+        ],
+        placard:
+          'For millions living behind the Iron Curtain, the rattling two-cylinder Trabant came to stand for Soviet-style command planning itself. Moulded from cotton scraps and resin to save scarce steel, the car barely changed between 1964 and 1989 while families waited over a decade for delivery—and promptly drove their “Trabis” across Hungary’s cut fence in September 1989.',
+        revealHeading: 'What Arms Treaties Miss',
+        revealsWhatChroniclesMiss:
+          'High-level Reagan–Gorbachev summits show diplomacy, yet a rattling Duroplast saloon explains why ordinary citizens lost faith in Soviet-bloc promises by 1989.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A museum car highlights consumer stagnation—not Mikhail Gorbachev’s decision to lift censorship under Glasnost and withdraw Soviet tanks.',
+        whyItMatters:
+          'Shows how everyday queues and outdated factory goods hollowed out East Germany before crowds touched the Berlin Wall.',
+      },
+      {
+        id: 'cw_05',
+        tier: 5,
+        lessonIndex: 5,
+        name: 'Graffiti-Painted Berlin Wall Concrete Slabs',
+        date: 'Pre-Nov 1989',
+        lessonLink: 'Enquiry 6 · Collapse of the Iron Curtain (1989)',
+        accreditationCue: 'Complete Enquiry 6 Quick Check (60%+) or Gap Fill',
+        image: 'images/cold_war/museum/museum_05_berlin_wall_segment.jpg',
+        archive: 'NATO Archives & Headquarters Collection / U.S. DoD (Public Domain)',
+        mysteryClues: [
+          { label: 'Structure', value: 'Twin 3.6-metre steel-reinforced concrete L-slabs once capped with smooth pipe' },
+          { label: 'Contrast', value: 'Right slab covered in bright Western spray paint; left inner face left stark bare concrete' },
+          { label: 'Damage', value: 'Missing lower plaster chips knocked away by hand hammers and chisels in November 1989' },
+        ],
+        mysteryPrompt:
+          'Notice one slab face is bright with spray paint while the twin face beside it stays stark grey. Why does that contrast split a single city wall?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Town planners left side streets unpainted until 1990 rebuilding',
+            isMatch: false,
+            note: 'These towering L-shaped concrete sections belonged to no ordinary street corner—note the steel lifting holes and armed border design.',
+          },
+          {
+            id: 'b',
+            text: 'West Berliners painted freely while East guards kept borders bare',
+            isMatch: true,
+            note: 'Spot on — West Berliners walked right up to spray protest art on the western side, while East Berliners faced mines and guards inside.',
+          },
+          {
+            id: 'c',
+            text: 'Rainstorms washed off graffiti on only the north-facing slabs',
+            isMatch: false,
+            note: 'The eastern face stayed bare because East German border guards shot or arrested anyone crossing the armed death strip to touch it.',
+          },
+        ],
+        placard:
+          'Each pre-cast concrete segment once stood inside West Berlin’s 155-kilometre ring, topped with rounded pipe so desperate climbers could find no fingerhold. When Günter Schabowski fumbled on live television on 9 November 1989, Berliners swarmed past bewildered guards with hammers and chisels, turning a symbol of lethal division into open pocket souvenirs overnight.',
+        revealHeading: 'What Broadcast Footage Misses',
+        revealsWhatChroniclesMiss:
+          'TV clips capture joyful crowds atop the Wall, whereas seeing its bright western graffiti beside blank eastern grey preserves the sharp unfreedom on one side.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Concrete slabs mark the Wall’s 1989 breach—not the August 1991 Moscow coup that finally ended the USSR two years later.',
+        whyItMatters:
+          'Makes Europe’s forty-year Cold War divide literally touchable inside concrete chipped apart by peaceful citizens.',
+      },
+      {
+        id: 'cw_06',
+        tier: 6,
+        lessonIndex: 6,
+        name: 'Apollo 11 Stainless Steel Lunar Plaque',
+        date: 'July 1969',
+        lessonLink: 'Enquiry 7 · Reassessing the “Cold” War (1945–91)',
+        accreditationCue: 'Complete Enquiry 7 Quick Check (60%+) or Gap Fill',
+        image: 'images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg',
+        archive: 'NASA History & Image Archive (Public Domain)',
+        mysteryClues: [
+          { label: 'Engraving', value: 'World hemispheres etched in stainless steel above the words “WE CAME IN PEACE FOR ALL MANKIND”' },
+          { label: 'Location', value: 'Bolted onto the descent stage ladder leg of Eagle left standing in the Sea of Tranquillity' },
+          { label: 'Carrier', value: 'Launched skyward atop a colossal 110-metre rocket engineered from Cold War missile designs' },
+        ],
+        mysteryPrompt:
+          'Read the famous promise etched onto this 1969 steel plate: “WE CAME IN PEACE FOR ALL MANKIND.” Why does this peaceful moon plaque sit directly inside a unit about nuclear missiles, coups, and twenty million dead?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Soviet cosmonauts left the plate behind during a joint mission',
+            isMatch: false,
+            note: 'Check the lower signatures right beneath the hemispheres—it bears the name of US President Richard Nixon alongside Armstrong, Aldrin, and Collins.',
+          },
+          {
+            id: 'b',
+            text: 'NASA banned all military rocket research immediately after Sputnik',
+            isMatch: false,
+            note: 'Far from ending missile work, Apollo’s huge rocket programme grew straight out of the military contest to throw heavier nuclear warheads farther.',
+          },
+          {
+            id: 'c',
+            text: 'Peaceful space triumph grew out of a fierce military missile race',
+            isMatch: true,
+            note: 'Spot on — Sputnik 1 and Apollo 11 won global prestige in peace, yet every orbital rocket proved long-range nuclear missile reach.',
+          },
+        ],
+        placard:
+          'Bolted to Apollo 11’s lunar module leg on 20 July 1969, this brushed steel plaque promised global unity and bore no Stars and Stripes beside its engraved map. Yet behind NASA’s peaceful motto lay fierce Cold War rivalry: the exact engineering race that carried astronauts to the Moon after Sputnik 1 also aimed intercontinental nuclear missiles between Moscow and Washington.',
+        revealHeading: 'What Pure Diplomatic Timelines Miss',
+        revealsWhatChroniclesMiss:
+          'Viewing the Space Race as detached astronomy hides how Sputnik and Apollo stood back-to-back with nuclear deterrence across the wider Cold War.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A moon plaque celebrates scientific brilliance—not the twenty million people killed in proxy wars across Korea, Vietnam, Congo, and Afghanistan.',
+        whyItMatters:
+          'Crowns Enquiry 7 by uniting both faces of 1945–1991: peaceful scientific marvels alongside global terror and hidden proxy violence.',
       },
     ],
   },

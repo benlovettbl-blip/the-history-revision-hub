@@ -1426,7 +1426,7 @@ export const SCHEMES_OF_WORK_DATA = {
         "keyFigure": "Mikhail Gorbachev & Ronald Reagan",
         "figureRole": "Last General Secretary of the USSR & 40th US President",
         "vocabulary": [
-          "Détente",
+          "Brezhnev Doctrine",
           "Glasnost",
           "Perestroika",
           "Berlin Wall",

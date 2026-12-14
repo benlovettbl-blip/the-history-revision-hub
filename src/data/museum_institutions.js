@@ -393,6 +393,34 @@ export const MUSEUM_INSTITUTIONS = [
     location: 'UN Archive · Official Collection',
     patterns: [/\bUNRWA\b/i],
   },
+  {
+    id: 'nmusaf',
+    name: 'National Museum of the U.S. Air Force',
+    url: 'https://www.nationalmuseum.af.mil/',
+    location: 'Dayton, Ohio · Official Collection',
+    patterns: [/national museum of the u\.?s\.? air force/i, /\bNMUSAF\b/i],
+  },
+  {
+    id: 'nasa_history',
+    name: 'NASA History & Image Archive',
+    url: 'https://www.nasa.gov/history/',
+    location: 'USA · Public Domain Archive',
+    patterns: [/\bNASA\b/i],
+  },
+  {
+    id: 'nato_archives',
+    name: 'NATO Archives & Headquarters Collection',
+    url: 'https://www.nato.int/cps/en/natohq/declassified.htm',
+    location: 'Brussels · Official Archive',
+    patterns: [/\bNATO\b/i],
+  },
+  {
+    id: 'vietnam_military_museum',
+    name: 'Vietnam Military History Museum',
+    url: 'https://www.baotanglichsuquansu.vn/',
+    location: 'Hanoi · Official Collection',
+    patterns: [/vietnam military history museum/i],
+  },
 ];
 
 const INSTITUTION_BY_ID = new Map(MUSEUM_INSTITUTIONS.map((inst) => [inst.id, inst]));

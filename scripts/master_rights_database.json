@@ -23669,9 +23669,121 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/",
           "asset_path": "/images/gcse_cold_war/kt2/cw_l6_b0_castro_havana_1959.jpg"
+        },
+        {
+          "lesson_num": 3,
+          "lesson_title": "The Iron Curtain & The Berlin Blockade (1946–1949)",
+          "source_id": "Workbook Blank Atlas (Enquiry 3)",
+          "artifact_title": "Blank Monochrome Outline Map of Post-War Europe (1946–1955)",
+          "date": "2026 (d3-geo Natural Earth 1949–1955 Borders)",
+          "creator": "HistoryStep Cartography Pipeline (Natural Earth Public Domain Data)",
+          "repository": "HistoryStep Cartographic Repository (Natural Earth)",
+          "accession_id": "ks3_cw_map_l3_europe_blank_outline_mono.svg",
+          "rights_status": "Public Domain Cartographic Data (Natural Earth) / HistoryStep Original SVG",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/cold_war/maps/ks3_cw_map_l3_europe_blank_outline_mono.svg"
+        },
+        {
+          "lesson_num": 5,
+          "lesson_title": "Cold War Proxy Wars in Asia: Korea & Vietnam (1950–1975)",
+          "source_id": "Workbook Blank Atlas (Enquiry 5)",
+          "artifact_title": "Blank Monochrome Outline Map of East & South-East Asia (1949–1975)",
+          "date": "2026 (d3-geo Natural Earth 1960 Historical Borders)",
+          "creator": "HistoryStep Cartography Pipeline (Natural Earth Public Domain Data)",
+          "repository": "HistoryStep Cartographic Repository (Natural Earth)",
+          "accession_id": "ks3_cw_map_l5_asia_blank_outline_mono.svg",
+          "rights_status": "Public Domain Cartographic Data (Natural Earth) / HistoryStep Original SVG",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/",
+          "asset_path": "/images/cold_war/maps/ks3_cw_map_l5_asia_blank_outline_mono.svg"
+        },
+        {
+          "lesson_num": 3,
+          "lesson_title": "Unexpected Museum Exhibit 01 (Enquiry 3)",
+          "source_id": "Museum Object 01",
+          "artifact_title": "30lb U.S. CARE Relief Parcel (Cooperative for American Remittances to Europe)",
+          "date": "1948–1962",
+          "creator": "Cooperative for American Remittances to Europe / National Museum of American History",
+          "repository": "Smithsonian National Museum of American History (via Wikimedia Commons)",
+          "accession_id": "File:CARE_(Cooperative_for_American_Remittances_to_Europe)_Package,_1962.jpg",
+          "rights_status": "Public Domain (Wikimedia Commons — Smithsonian Exhibition Object)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:CARE_(Cooperative_for_American_Remittances_to_Europe)_Package,_1962.jpg",
+          "asset_path": "/images/cold_war/museum/museum_01b_care_package.jpg"
+        },
+        {
+          "lesson_num": 4,
+          "lesson_title": "Unexpected Museum Exhibit 02 (Enquiry 4)",
+          "source_id": "Museum Object 02",
+          "artifact_title": "U.S. Civil Defense Metal Fallout Shelter Plaque (\"CAPACITY\", Madison, Minnesota)",
+          "date": "1961–1962",
+          "creator": "U.S. Office of Civil Defense / Photographer: Myotus",
+          "repository": "Wikimedia Commons / US Civil Defense Heritage Record",
+          "accession_id": "File:Fallout_shelter_sign,_Madison,_Minnesota.jpg",
+          "rights_status": "CC0 1.0 Universal Public Domain Dedication (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Fallout_shelter_sign,_Madison,_Minnesota.jpg",
+          "asset_path": "/images/cold_war/museum/museum_02_fallout_shelter_sign.jpg"
+        },
+        {
+          "lesson_num": 5,
+          "lesson_title": "Unexpected Museum Exhibit 03 (Enquiry 5)",
+          "source_id": "Museum Object 03",
+          "artifact_title": "Ho Chi Minh Rubber-Tyre Sandals (\"Dép Lốp\") Exhibited in Hanoi",
+          "date": "c. 1966",
+          "creator": "Photographer: Gary Todd (CC0)",
+          "repository": "Vietnam Military History Museum, Hanoi (via Wikimedia Commons)",
+          "accession_id": "File:Ho_Chi_Minh%27s_Sandals_Made_from_Tires_of_Shot-Down_American_Aircraft_(9753799822).jpg",
+          "rights_status": "CC0 1.0 Universal Public Domain Dedication (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh%27s_Sandals_Made_from_Tires_of_Shot-Down_American_Aircraft_(9753799822).jpg",
+          "asset_path": "/images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Unexpected Museum Exhibit 04 (Enquiry 6)",
+          "source_id": "Museum Object 04",
+          "artifact_title": "East German Trabant 601 S \"Delux\" Beside Berlin Wall Slabs (NMUSAF Cold War Gallery)",
+          "date": "1988 (exhibited 2009)",
+          "creator": "VEB Sachsenring / Photographer: Clem Tillier / NMUSAF",
+          "repository": "National Museum of the U.S. Air Force Cold War Gallery (via Wikimedia Commons)",
+          "accession_id": "File:Trabant_601_Delux_1988_with_Berlin_Wall_RSideFront_Cold_War_NMUSAF_26Sep09_(14577143136).jpg",
+          "rights_status": "CC BY 2.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Trabant_601_Delux_1988_with_Berlin_Wall_RSideFront_Cold_War_NMUSAF_26Sep09_(14577143136).jpg",
+          "asset_path": "/images/cold_war/museum/museum_04_trabant_601_nmusaf.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Unexpected Museum Exhibit 05 (Enquiry 6)",
+          "source_id": "Museum Object 05",
+          "artifact_title": "Graffiti-Painted Concrete Berlin Wall Slabs at NATO Headquarters Memorial, Brussels",
+          "date": "Pre-Nov 1989",
+          "creator": "Jim Garamone / U.S. Department of Defense Official Photograph",
+          "repository": "NATO Archives & Headquarters Collection / U.S. DoD (via Wikimedia Commons)",
+          "accession_id": "File:Berlin_Wall_at_NATO_Headquarters.jpg",
+          "rights_status": "Public Domain (Work of the US Federal Government — 17 U.S.C. § 105; Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_at_NATO_Headquarters.jpg",
+          "asset_path": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg"
+        },
+        {
+          "lesson_num": 7,
+          "lesson_title": "Unexpected Museum Exhibit 06 (Enquiry 7)",
+          "source_id": "Museum Object 06",
+          "artifact_title": "Apollo 11 Lunar Module Eagle Stainless Steel Plaque (\"We Came In Peace For All Mankind\")",
+          "date": "20 July 1969",
+          "creator": "NASA Official Lunar Surface Photography (Neil Armstrong / Buzz Aldrin)",
+          "repository": "NASA History & Image Archive (via Wikimedia Commons)",
+          "accession_id": "File:Apollo_11_plaque_closeup_on_Moon.jpg",
+          "rights_status": "Public Domain (NASA — 17 U.S.C. § 105; Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_11_plaque_closeup_on_Moon.jpg",
+          "asset_path": "/images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg"
         }
       ],
-      "total_sources": 118
+      "total_sources": 126
     },
     "great_war": {
       "unit_id": "great_war",
@@ -103967,5 +104079,6 @@
     "rights_status": "CC BY-SA 4.0",
     "commercial_use_permitted": true,
     "source_url": "https://commons.wikimedia.org/wiki/File:Setright_ticket_BOC_1960.jpg"
-  }
+  },
+  "last_updated": "2026-12-14"
 }
