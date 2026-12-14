@@ -433,11 +433,11 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
         }
       });
 
-      // SVG Doggerland Map Quality Gate (0 text overlaps, 0 edge clips, >= 9.5pt labels)
+      // SVG Native Map Quality Gate (0 text overlaps, 0 edge clips, >= 9.5pt labels)
       const mapSvgViolations = [];
-      const mapSvg = document.querySelector('.d3-doggerland-map svg');
+      const mapSvg = document.querySelector('.d3-native-map svg');
       if (!mapSvg) {
-        mapSvgViolations.push('Missing .d3-doggerland-map svg');
+        mapSvgViolations.push('Missing .d3-native-map svg');
       } else {
         const svgRect = mapSvg.getBoundingClientRect();
         const scaleFactor = svgRect.width / 700;
@@ -541,11 +541,12 @@ async function compileKs2IllustratedTextbook(unitId = 'ks2_stone_to_iron_age', o
     if (audit.refViolations.length > 0) {
       throw new Error(`Pages 14-16 font size below 10pt: ${JSON.stringify(audit.refViolations)}`);
     }
-    if (audit.nativeCardCount !== 2 || audit.nativeGraphicViolations.length > 0) {
-      throw new Error(`Native print graphic gate failed: cards=${audit.nativeCardCount}, violations=${JSON.stringify(audit.nativeGraphicViolations)}`);
+    const expectedNativeCards = unitId === 'ks2_stone_to_iron_age' ? 2 : 1;
+    if (audit.nativeCardCount !== expectedNativeCards || audit.nativeGraphicViolations.length > 0) {
+      throw new Error(`Native print graphic gate failed: cards=${audit.nativeCardCount} (expected ${expectedNativeCards}), violations=${JSON.stringify(audit.nativeGraphicViolations)}`);
     }
     if (audit.mapSvgViolations.length > 0) {
-      throw new Error(`SVG Doggerland map gate failed: ${JSON.stringify(audit.mapSvgViolations)}`);
+      throw new Error(`SVG native map gate failed: ${JSON.stringify(audit.mapSvgViolations)}`);
     }
     if (maxOverflow > 0) {
       throw new Error(`Page overflow or insufficient footer clearance (<6px) detected (${maxOverflow}px)`);

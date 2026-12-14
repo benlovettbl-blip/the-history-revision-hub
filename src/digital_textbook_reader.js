@@ -311,7 +311,7 @@ export const TEXTBOOK_CATALOG = {
       "Living Memory, Oral History and Savi",
     ],
   ),
-  ks2_romans: makeKs2TwelvePageBook(
+  ks2_romans: makeKs2SixteenPageIllustratedBook(
     'ks2_romans',
     'The Romans in Britain',
     'The Romans in Britain: Invasion, Resistance & Legacy (55 BC–AD 410)',

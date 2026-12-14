@@ -342,9 +342,162 @@ function buildDoggerlandVectorMapSvg() {
     </svg>`;
 }
 
+const ROMANS_THEME = {
+  primary: '#991b1b',
+  dark: '#1c1917',
+  ink: '#0f172a',
+  accent: '#d97706',
+  tint: '#fef2f2',
+  tintBorder: '#fecaca',
+  surface: '#fafaf9',
+  border: '#d6d3d1',
+  muted: '#57534e',
+};
+
+function buildRomanBritainVectorMapSvg() {
+  const worldPath = path.join(ROOT_DIR, 'node_modules', 'world-atlas', 'countries-50m.json');
+  const worldTopo = JSON.parse(fs.readFileSync(worldPath, 'utf8'));
+  const byName = new Map();
+  for (const g of worldTopo.objects.countries.geometries) {
+    if (g.properties && g.properties.name) byName.set(g.properties.name, g);
+  }
+
+  const proj = d3Geo.geoMercator().center([-1.15, 54.1]).scale(855).translate([326, 148]);
+  const geoPath = d3Geo.geoPath(proj);
+
+  const europeNames = ['France', 'Belgium', 'Netherlands', 'Germany', 'Luxembourg'];
+  const europeGeoms = europeNames.map((n) => byName.get(n)).filter(Boolean);
+  const europePaths = europeGeoms.length
+    ? geoPath(topojson.merge(worldTopo, europeGeoms))
+    : '';
+
+  const irelandGeom = byName.get('Ireland');
+  const irelandPath = irelandGeom ? geoPath(topojson.feature(worldTopo, irelandGeom)) : '';
+
+  const ukGeom = byName.get('United Kingdom');
+  const ukFeat = ukGeom ? topojson.feature(worldTopo, ukGeom) : null;
+  const ukPath = ukFeat ? geoPath(ukFeat) : '';
+
+  // Isolate mainland Britain + Anglesey + Isle of Wight so Northern Ireland stays shaded Outside Roman rule
+  let gbPath = ukPath;
+  if (ukFeat && ukFeat.geometry && ukFeat.geometry.type === 'MultiPolygon') {
+    const gbPolys = ukFeat.geometry.coordinates.filter((poly) => {
+      const xs = poly[0].map((c) => c[0]);
+      const ys = poly[0].map((c) => c[1]);
+      const maxLon = Math.max(...xs);
+      const minLat = Math.min(...ys);
+      // Exclude Northern Ireland (lon < -5.3, lat 54..55.4) and far northern Scottish islands (lat > 58.7)
+      const isNI = maxLon < -5.3 && minLat > 53.8;
+      const isFarNorthIsles = minLat > 58.7;
+      return !isNI && !isFarNorthIsles;
+    });
+    gbPath = geoPath({ type: 'Feature', geometry: { type: 'MultiPolygon', coordinates: gbPolys } });
+  }
+
+  const [wx1, wy1] = proj([-3.24, 54.94]);
+  const [wx2, wy2] = proj([-1.52, 55.00]);
+  const wallMidY = ((wy1 + wy2) / 2).toFixed(1);
+
+  const toLine = (coordsArr) =>
+    coordsArr
+      .map((c, idx) => {
+        const [x, y] = proj(c);
+        return `${idx === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`;
+      })
+      .join(' ');
+
+  const watlingPath = toLine([
+    [1.35, 51.30],
+    [-0.09, 51.51],
+    [-0.34, 51.75],
+    [-1.45, 52.52],
+    [-2.89, 53.19],
+  ]);
+  const erminePath = toLine([
+    [-0.09, 51.51],
+    [-0.54, 53.23],
+    [-1.08, 53.96],
+    [-2.05, 55.00],
+  ]);
+  const fossePath = toLine([
+    [-3.53, 50.72],
+    [-2.36, 51.38],
+    [-1.97, 51.72],
+    [-0.54, 53.23],
+  ]);
+
+  const leftSites = [
+    { name: "Hadrian's Wall (AD 122)", coords: [-2.45, 54.99], lx: 248, ly: 100, boxW: 168 },
+    { name: 'Chester (-chester)', coords: [-2.89, 53.19], lx: 196, ly: 218, boxW: 136 },
+    { name: 'Bath (Aquae Sulis)', coords: [-2.36, 51.38], lx: 204, ly: 256, boxW: 148 },
+  ];
+
+  const rightSites = [
+    { name: 'Lancaster (-caster)', coords: [-2.80, 54.05], rx: 396, ry: 88, boxW: 146 },
+    { name: 'York (Eboracum)', coords: [-1.08, 53.96], rx: 396, ry: 126, boxW: 136 },
+    { name: 'Colchester', coords: [0.90, 51.89], rx: 396, ry: 164, boxW: 94 },
+    { name: 'Londinium (London)', coords: [-0.09, 51.51], rx: 396, ry: 202, boxW: 152 },
+    { name: 'Richborough (AD 43)', coords: [1.35, 51.30], rx: 396, ry: 240, boxW: 152 },
+  ];
+
+  const leftSvg = leftSites
+    .map((s) => {
+      const [dx, dy] = proj(s.coords);
+      const pillX = s.lx - s.boxW;
+      const pillY = s.ly - 11;
+      return `
+        <line x1="${s.lx}" y1="${s.ly}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="#991b1b" stroke-width="1.4" />
+        <rect x="${pillX}" y="${pillY}" width="${s.boxW}" height="22" rx="4" fill="#ffffff" fill-opacity="0.95" stroke="#991b1b" stroke-width="1.1" />
+        <text x="${s.lx - 7}" y="${s.ly + 4}" text-anchor="end" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#1c1917">${esc(s.name)}</text>
+        <circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="4.3" fill="#991b1b" stroke="#ffffff" stroke-width="1.5" />`;
+    })
+    .join('\n');
+
+  const rightSvg = rightSites
+    .map((s) => {
+      const [dx, dy] = proj(s.coords);
+      const pillY = s.ry - 11;
+      return `
+        <line x1="${s.rx}" y1="${s.ry}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="#991b1b" stroke-width="1.4" />
+        <rect x="${s.rx}" y="${pillY}" width="${s.boxW}" height="22" rx="4" fill="#ffffff" fill-opacity="0.95" stroke="#991b1b" stroke-width="1.1" />
+        <text x="${s.rx + 7}" y="${s.ry + 4}" text-anchor="start" font-family="Lexend, sans-serif" font-size="13" font-weight="700" fill="#1c1917">${esc(s.name)}</text>
+        <circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="4.3" fill="#991b1b" stroke="#ffffff" stroke-width="1.5" />`;
+    })
+    .join('\n');
+
+  return `
+    <svg viewBox="0 0 700 306" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of Roman Britannia showing Hadrian's Wall, straight Roman highways, and fortress towns">
+      <defs>
+        <clipPath id="britanniaSouthOfWall">
+          <rect x="240" y="${wallMidY}" width="200" height="190" />
+        </clipPath>
+      </defs>
+      <rect x="0" y="0" width="700" height="306" fill="#dbeafe" />
+      <g>
+        <path d="${europePaths}" fill="#f1f5f9" stroke="#64748b" stroke-width="1.1" />
+        <path d="${irelandPath}" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" />
+        <path d="${ukPath}" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" />
+        <path d="${gbPath}" clip-path="url(#britanniaSouthOfWall)" fill="#fef3c7" stroke="#991b1b" stroke-width="1.4" />
+        <path d="${watlingPath}" fill="none" stroke="#b45309" stroke-width="1.8" stroke-dasharray="4 3" />
+        <path d="${erminePath}" fill="none" stroke="#b45309" stroke-width="1.8" stroke-dasharray="4 3" />
+        <path d="${fossePath}" fill="none" stroke="#b45309" stroke-width="1.8" stroke-dasharray="4 3" />
+        <line x1="${wx1.toFixed(1)}" y1="${wy1.toFixed(1)}" x2="${wx2.toFixed(1)}" y2="${wy2.toFixed(1)}" stroke="#991b1b" stroke-width="4.2" stroke-linecap="round" />
+      </g>
+      <g>
+        <text x="196" y="54" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#334155">Caledonia</text>
+        <text x="114" y="176" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#334155">Hibernia</text>
+        <text x="530" y="42" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#1e40af">North Sea</text>
+        <text x="184" y="288" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#1e40af">English Channel</text>
+        <text x="445" y="286" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13.5" font-weight="700" fill="#334155">Roman Gaul (France)</text>
+        ${leftSvg}
+        ${rightSvg}
+      </g>
+    </svg>`;
+}
+
 const NATIVE_PRINT_GRAPHICS = {
   'prehistoric_britain_doggerland_map_ks2.png': (captionText) => `
-    <figure class="native-graphic-card d3-doggerland-map">
+    <figure class="native-graphic-card d3-native-map d3-doggerland-map">
       <div class="d3-map-svg-wrap">
         ${buildDoggerlandVectorMapSvg()}
       </div>
@@ -352,6 +505,18 @@ const NATIVE_PRINT_GRAPHICS = {
         <span class="d3-key-item"><span class="d3-swatch d3-swatch-land"></span>Britain &amp; Europe today</span>
         <span class="d3-key-item"><span class="d3-swatch d3-swatch-dogger"></span>Doggerland (before 6500 BC)</span>
         <span class="d3-key-item"><span class="d3-dot-swatch"></span>Lesson 1 site</span>
+      </div>
+      <figcaption class="plate-caption">${esc(captionText)}</figcaption>
+    </figure>`,
+  'roman_britain_map_ks2.png': (captionText) => `
+    <figure class="native-graphic-card d3-native-map d3-romans-map">
+      <div class="d3-map-svg-wrap">
+        ${buildRomanBritainVectorMapSvg()}
+      </div>
+      <div class="d3-map-key">
+        <span class="d3-key-item"><span class="d3-swatch d3-swatch-britannia"></span>Roman Britannia (AD 43–410)</span>
+        <span class="d3-key-item"><span class="d3-swatch d3-swatch-outside"></span>Outside Roman rule</span>
+        <span class="d3-key-item"><span class="d3-line-swatch"></span>Hadrian’s Wall &amp; Roman roads</span>
       </div>
       <figcaption class="plate-caption">${esc(captionText)}</figcaption>
     </figure>`,
@@ -414,7 +579,7 @@ const NATIVE_PRINT_GRAPHICS = {
     </figure>`,
 };
 
-async function classifyBlockVisual(relUrl, embedAssets = 'inline') {
+async function classifyBlockVisual(relUrl, embedAssets = 'inline', unitConfig = {}) {
   const clean = String(relUrl || '').replace(/^\//, '');
   const abs = path.join(PUBLIC_DIR, clean);
   const filename = path.basename(clean).toLowerCase();
@@ -429,6 +594,8 @@ async function classifyBlockVisual(relUrl, embedAssets = 'inline') {
       isNativeGraphic: true,
       nativeRenderer: NATIVE_PRINT_GRAPHICS[filename],
       isPortrait: false,
+      useContain: false,
+      imgPos: 'center 45%',
       dataUri: '',
     };
   }
@@ -437,6 +604,10 @@ async function classifyBlockVisual(relUrl, embedAssets = 'inline') {
   const isGraphic =
     dims.ext === '.png' || /(?:map|comparison|chart|timeline|diagram)/i.test(filename);
   const isPortrait = !isGraphic && dims.aspectRatio > 0 && dims.aspectRatio < 0.85;
+  const containSet = new Set((unitConfig.containImages || []).map((n) => n.toLowerCase()));
+  const useContain = !isGraphic && !isPortrait && containSet.has(filename);
+  const imgPos = (unitConfig.imagePositions && unitConfig.imagePositions[filename]) || 'center 45%';
+  const containBg = (unitConfig.containBgColors && unitConfig.containBgColors[filename]) || '#ffffff';
 
   if (isGraphic) {
     const prepped = await prepareGraphicDataUri(relUrl, null, embedAssets);
@@ -448,6 +619,9 @@ async function classifyBlockVisual(relUrl, embedAssets = 'inline') {
       isGraphic: true,
       isNativeGraphic: false,
       isPortrait: false,
+      useContain: false,
+      imgPos: 'center center',
+      containBg: '#ffffff',
       dataUri: prepped.dataUri,
     };
   }
@@ -457,6 +631,9 @@ async function classifyBlockVisual(relUrl, embedAssets = 'inline') {
     isGraphic: false,
     isNativeGraphic: false,
     isPortrait,
+    useContain,
+    imgPos,
+    containBg,
     dataUri: await resolveImageSrc(relUrl, embedAssets),
   };
 }
@@ -662,6 +839,288 @@ const DEFAULT_STONE_AGE_BIG_IDEAS = [
   },
 ];
 
+const ROMANS_FOUR_ERAS = [
+  {
+    num: 1,
+    title: '1. Iron Age Celtic Tribes',
+    dates: 'c. 500 BC–AD 43',
+    color: '#92400e',
+    image: '/units/ks2_romans/assets/butser_iron_age_roundhouse.jpg',
+    imagePos: 'center center',
+    bullets: [
+      { label: 'Homes', text: 'Thatched wattle-and-daub roundhouses inside giant earth hillforts.' },
+      { label: 'Life & Trade', text: 'Tribes farmed wheat, twisted gold torcs, and traded tin for gold coins.' },
+      { label: 'Big Change', text: 'Julius Caesar landed twice (55–54 BC), but Britain stayed independent.' },
+    ],
+  },
+  {
+    num: 2,
+    title: '2. Roman Conquest & Rebellion',
+    dates: 'AD 43–61',
+    color: '#991b1b',
+    image: '/units/ks2_romans/assets/banner_unit_hero.jpg',
+    imagePos: 'center 35%',
+    bullets: [
+      { label: 'Army & Rule', text: '40,000 Roman legionaries invaded in AD 43 behind locked testudo shields.' },
+      { label: 'Resistance', text: 'Queen Boudicca burned three towns before losing at Watling Street.' },
+      { label: 'Big Change', text: 'Southern Britain became a Roman province paying heavy taxes.' },
+    ],
+  },
+  {
+    num: 3,
+    title: '3. Roman Towns, Baths & Frontier',
+    dates: 'AD 61–400',
+    color: '#b45309',
+    image: '/units/ks2_romans/assets/great_bath_aquae_sulis.jpg',
+    imagePos: 'center center',
+    bullets: [
+      { label: 'Towns & Roads', text: '10,000 miles of straight stone roads linked busy forums and steam baths.' },
+      { label: 'Frontier', text: "Hadrian's 73-mile stone wall was guarded by soldiers from three continents." },
+      { label: 'Countryside', text: 'Rich elites built mosaic villas, while 9 in 10 rural Britons kept roundhouses.' },
+    ],
+  },
+  {
+    num: 4,
+    title: '4. Legions Leave & Lasting Legacy',
+    dates: 'AD 410 & Today',
+    color: '#1e40af',
+    image: '/units/ks2_romans/assets/wheeldale_roman_road_yorkshire.jpg',
+    imagePos: 'center center',
+    bullets: [
+      { label: 'Leaving Britain', text: 'Coastal raids struck; in AD 410 Honorius told towns to defend themselves.' },
+      { label: 'Towns & Hoards', text: 'Bathhouses crumbled while anxious families buried silver hoards.' },
+      { label: 'Lasting Legacy', text: 'London, -chester towns, straight A-roads, ABC letters, numerals, and months.' },
+    ],
+  },
+];
+
+const ROMANS_PARTNER_CHECKS = [
+  { q: 'Why did roundhouses have a thatched roof with no chimney?', page: 'p. 3' },
+  { q: 'How did the Roman testudo ("tortoise") wall protect legionaries?', page: 'p. 5' },
+  { q: 'What buried clue in London proves Boudicca burned Roman towns?', page: 'p. 7' },
+  { q: 'Why did Emperor Hadrian build milecastles along his 73-mile wall?', page: 'p. 9' },
+  { q: 'How did hypocaust heating keep Roman bathhouses and villas warm?', page: 'p. 11' },
+  { q: 'Why did rich families bury silver hoards around AD 410?', page: 'p. 13' },
+];
+
+const ROMANS_PICTURE_WORD_BANK = [
+  {
+    term: 'Hillfort',
+    helper: 'Hill-fort',
+    def: 'Hilltop town ringed with steep earth ramparts, ditches, and wooden fences.',
+    image: '/units/ks2_romans/assets/maiden_castle_ramparts.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Roundhouse',
+    helper: 'Round-house',
+    def: 'Circular Celtic home with woven wattle-and-daub walls and a steep thatched roof.',
+    image: '/units/ks2_romans/assets/castell_henllys_roundhouse_interior.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Emperor',
+    helper: 'Em-per-or',
+    def: 'Supreme ruler of the whole Roman Empire, such as Claudius or Hadrian.',
+    image: '/units/ks2_romans/assets/emperor_claudius_bust.jpg',
+    imgStyle: 'object-fit: contain; background: #44403c;',
+  },
+  {
+    term: 'Testudo',
+    helper: 'Tes-tu-do',
+    def: 'Roman "tortoise" wall made by locking curved shields in front and overhead.',
+    image: '/units/ks2_romans/assets/roman_testudo_formation.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Chariot',
+    helper: 'Char-i-ot',
+    def: 'Fast two-wheeled horse cart driven into battle by leaders like Boudicca.',
+    image: '/units/ks2_romans/assets/boudicca_chariot_westminster.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 20%;',
+  },
+  {
+    term: 'Rebellion',
+    helper: 'Re-bel-lion',
+    def: "Open armed uprising against rulers, like Boudicca's Iceni revolt in AD 60.",
+    image: '/units/ks2_romans/assets/colchester_temple_of_claudius_castle.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Frontier',
+    helper: 'Fron-tier',
+    def: "Guarded outer border edge of an empire, marked across Britain by Hadrian's Wall.",
+    image: '/units/ks2_romans/assets/hadrians_wall_housesteads_crags.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Milecastle',
+    helper: 'Mile-cas-tle',
+    def: "Small stone gate-fort built every Roman mile along Hadrian's Wall.",
+    image: '/units/ks2_romans/assets/milecastle_39_hadrians_wall.jpg',
+    imgStyle: 'object-fit: cover; object-position: center 80%;',
+  },
+  {
+    term: 'Hypocaust',
+    helper: 'Hy-po-caust',
+    def: 'Underfloor heating system where hot furnace air flowed between stone pillars.',
+    image: '/units/ks2_romans/assets/chedworth_hypocaust_pilae.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Mosaic',
+    helper: 'Mo-sa-ic',
+    def: 'Floor picture built by pressing tiny coloured stone cubes (tesserae) into mortar.',
+    image: '/units/ks2_romans/assets/fishbourne_cupid_dolphin_mosaic.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+  {
+    term: 'Hoard',
+    helper: 'Lesson 6',
+    isLessonTag: true,
+    def: 'Secret buried chest of gold and silver coins, spoons, or dishes hidden for safety.',
+    image: '/units/ks2_romans/assets/hoxne_hoard_empress_pepper_pot.jpg',
+    imgStyle: 'object-fit: contain; background: #292524;',
+  },
+  {
+    term: 'Castra',
+    helper: 'Cas-tra',
+    def: 'Latin word for a Roman fort, giving town names like Manchester and Lancaster.',
+    image: '/units/ks2_romans/assets/arbeia_roman_gatehouse.jpg',
+    imgStyle: 'object-fit: cover;',
+  },
+];
+
+const ROMANS_MILESTONES = [
+  {
+    date: 'c. 500 BC–AD 43',
+    title: 'Celtic Tribes & Giant Hillforts',
+    pages: 'pp. 2–3',
+    desc: 'Iron Age tribes lived in smoky thatched roundhouses, guarded cattle inside Maiden Castle, twisted gold torcs, and fought off Julius Caesar in 55–54 BC.',
+  },
+  {
+    date: 'AD 43',
+    title: 'Emperor Claudius Invades Britain',
+    pages: 'pp. 4–5',
+    desc: 'Seeking glory and British metals, Claudius sent 40,000 legionaries to land at Richborough, win at the River Medway, and enter Colchester with war elephants.',
+  },
+  {
+    date: 'AD 60–61',
+    title: "Queen Boudicca's Iceni Rebellion",
+    pages: 'pp. 6–7',
+    desc: 'After Roman officers broke promises to the Iceni, Queen Boudicca burned Colchester, London, and St Albans into red clay before falling at Watling Street.',
+  },
+  {
+    date: 'AD 100–400',
+    title: "Hadrian's Wall & Frontier Soldiers",
+    pages: 'pp. 8–9',
+    desc: 'Vindolanda mud saved wooden ink letters before Hadrian ordered a 73-mile stone wall guarded by auxiliary soldiers from Europe, Syria, and North Africa.',
+  },
+  {
+    date: 'AD 43–400',
+    title: 'Roman Roads, Baths & Country Villas',
+    pages: 'pp. 10–11',
+    desc: 'Romans built 10,000 miles of straight stone roads, busy market forums, hot baths at Aquae Sulis, and mosaic villas—though 9 in 10 rural Britons kept roundhouses.',
+  },
+  {
+    date: 'AD 410 & Beyond',
+    title: 'Farewell to the Legions & Legacy',
+    pages: 'pp. 12–13',
+    desc: 'Facing coastal raids and threats to Italy, legions left and families buried silver hoards. Yet London, -chester towns, ABC letters, and Roman numerals endure.',
+  },
+];
+
+const ROMANS_BIG_IDEAS = [
+  {
+    label: '1. How Much Did Britain Really Change?:',
+    text: 'Rich town citizens enjoyed stone baths, straight roads, and hypocaust heating, while nine out of ten rural farmers still lived in thatched roundhouses. Which Roman changes reached everyone—and which did not?',
+  },
+  {
+    label: '2. Next Stop — Anglo-Saxons & Scots (AD 410–1066):',
+    text: 'When the last Roman legions sailed away in AD 410, stone towns and bathhouses fell into ruins while sea raiders landed on British shores. How will life in Britain change next?',
+  },
+];
+
+const UNIT_CONFIGS = {
+  ks2_stone_to_iron_age: {
+    theme: DEFAULT_THEME,
+    unitTitle: 'Stone Age to Iron Age Britain',
+    unitHeaderTitle: 'Stone Age to Iron Age',
+    unitSubtitle: 'Hunter-Gatherers to Hillforts • c. 800,000 BC – AD 43',
+    periodLabel: 'c. 800,000 BC – AD 43',
+    coverImagePosition: 'center 76%',
+    lessonDateFallbacks: {},
+    containImages: [],
+    imagePositions: {},
+    refStripPage14Label: 'Page 14: How Britain Changed',
+    page14: {
+      headLeft: 'The Big Picture • Four Ages',
+      headRight: 'How Britain Changed',
+      title: 'How Britain Changed',
+      subtitle: 'Compare homes, tools, and big breakthroughs across 800,000 years of prehistory.',
+      eras: DEFAULT_STONE_AGE_FOUR_AGES,
+      partnerChecks: DEFAULT_STONE_AGE_PARTNER_CHECKS,
+    },
+    page15: {
+      headLeft: 'Illustrated Glossary',
+      headRight: 'Picture Word Bank',
+      title: 'Picture Word Bank',
+      subtitle: 'Match each key prehistoric word with its real artefact or place, and clap the syllable parts aloud.',
+      cards: DEFAULT_STONE_AGE_PICTURE_WORD_BANK,
+    },
+    page16: {
+      headLeft: 'Prehistoric Britain Timeline',
+      title: 'Prehistoric Britain Timeline',
+      subtitle: 'Six Big Turning Points from Ice Age Footprints to Roman Britain',
+      milestones: DEFAULT_STONE_AGE_MILESTONES,
+      bigIdeas: DEFAULT_STONE_AGE_BIG_IDEAS,
+    },
+  },
+  ks2_romans: {
+    theme: ROMANS_THEME,
+    unitTitle: 'The Romans in Britain',
+    unitHeaderTitle: 'The Romans in Britain',
+    unitSubtitle: 'Invasion, Resistance & Lasting Legacy • 55 BC – AD 410',
+    periodLabel: '55 BC – AD 410',
+    coverImagePosition: 'center 35%',
+    lessonDateFallbacks: {
+      5: 'AD 43–400',
+    },
+    containImages: ['claudius_de_britann_coin.jpg'],
+    containBgColors: {
+      'regina_tombstone_south_shields.jpg': '#000000',
+    },
+    imagePositions: {
+      'constantine_statue_york_minster.jpg': 'center 18%',
+      'dover_roman_pharos_lighthouse.jpg': 'center 50%',
+      'colchester_balkerne_gate_1876.jpg': 'center 48%',
+    },
+    refStripPage14Label: 'Page 14: How Britain Changed',
+    page14: {
+      headLeft: 'The Big Picture • Celts to Romans',
+      headRight: 'How Britain Changed',
+      title: 'How Britain Changed',
+      subtitle: 'Compare Celtic hillforts, Roman conquest, towns, and rural life across four centuries.',
+      eras: ROMANS_FOUR_ERAS,
+      partnerChecks: ROMANS_PARTNER_CHECKS,
+    },
+    page15: {
+      headLeft: 'Illustrated Glossary',
+      headRight: 'Picture Word Bank',
+      title: 'Picture Word Bank',
+      subtitle: 'Match each key Roman Britain word with its real artefact or place, and clap the syllable parts aloud.',
+      cards: ROMANS_PICTURE_WORD_BANK,
+    },
+    page16: {
+      headLeft: 'Roman Britain Timeline',
+      title: 'Roman Britain Timeline',
+      subtitle: 'Six Big Turning Points from Celtic Tribes to Roman Legacy',
+      milestones: ROMANS_MILESTONES,
+      bigIdeas: ROMANS_BIG_IDEAS,
+    },
+  },
+};
+
 const SPEECH_BUBBLE_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;vertical-align:-2px;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>`;
 const ARROW_DOWN_SVG = `<svg width="14" height="12" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v14"/><path d="M6 11l6 6 6-6"/></svg>`;
 
@@ -673,18 +1132,18 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
   normalizeUnitLessonEnquiries(unitData);
 
   const unitId = unitData.id || options.unitId || 'ks2_stone_to_iron_age';
+  const unitConfig = UNIT_CONFIGS[unitId] || UNIT_CONFIGS.ks2_stone_to_iron_age;
   const embedAssets = options.embedAssets || 'inline';
-  const theme = { ...DEFAULT_THEME, ...(options.theme || {}) };
+  const theme = { ...unitConfig.theme, ...(options.theme || {}) };
   const fontCss = getLexendFontCss(embedAssets);
 
-  const unitCoverTitle = options.unitTitle || 'Stone Age to Iron Age Britain';
-  const unitHeaderTitle = unitData.shortTitle || 'Stone Age to Iron Age';
-  const unitSubtitle =
-    options.unitSubtitle || 'Hunter-Gatherers to Hillforts • c. 800,000 BC – AD 43';
-  const periodLabel = options.periodLabel || unitData.period || 'c. 800,000 BC – AD 43';
+  const unitCoverTitle = options.unitTitle || unitConfig.unitTitle || unitData.shortTitle || 'KS2 History';
+  const unitHeaderTitle = unitConfig.unitHeaderTitle || unitData.shortTitle || unitCoverTitle;
+  const unitSubtitle = options.unitSubtitle || unitConfig.unitSubtitle;
+  const periodLabel = options.periodLabel || unitConfig.periodLabel || unitData.period;
 
   const coverUri = await resolveImageSrc(unitData.cover_image, embedAssets);
-  const coverPos = unitData.cover_image_position || 'center 76%';
+  const coverPos = unitData.cover_image_position || unitConfig.coverImagePosition || 'center 45%';
   const coverCaption = unitData.cover_caption || '';
 
   const lessons = unitData.lessons;
@@ -696,7 +1155,12 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     const lessonNum = idx + 1;
     const leftPageNum = 2 + idx * 2;
     const rightPageNum = leftPageNum + 1;
-    const { cleanTitle, dateLabel } = cleanLessonDisplayTitle(lesson.title);
+    const parsedTitle = cleanLessonDisplayTitle(lesson.title);
+    const cleanTitle = parsedTitle.cleanTitle;
+    const dateLabel =
+      parsedTitle.dateLabel ||
+      (unitConfig.lessonDateFallbacks && unitConfig.lessonDateFallbacks[lessonNum]) ||
+      '';
     const blocks = lesson.narrative_blocks || [];
     if (blocks.length < 3) {
       throw new Error(`Lesson ${lessonNum} has fewer than 3 narrative_blocks.`);
@@ -707,9 +1171,9 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     const b2 = blocks[1];
     const b3 = blocks[2];
 
-    const v1 = await classifyBlockVisual(b1.image, embedAssets);
-    const v2 = await classifyBlockVisual(b2.image, embedAssets);
-    const v3 = await classifyBlockVisual(b3.image, embedAssets);
+    const v1 = await classifyBlockVisual(b1.image, embedAssets, unitConfig);
+    const v2 = await classifyBlockVisual(b2.image, embedAssets, unitConfig);
+    const v3 = await classifyBlockVisual(b3.image, embedAssets, unitConfig);
 
     const h1 = cleanBlockDisplayTitle(b1.title, wbs[0]?.date || wbs[0]?.dates);
     const h2 = cleanBlockDisplayTitle(b2.title, wbs[1]?.date || wbs[1]?.dates);
@@ -740,7 +1204,9 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
 
     const renderSideBySideBlock = (partNum, block, hdrObj, visual, qText, imageFirst) => {
       const mediaClass = visual.isPortrait ? 'side-media portrait-media' : 'side-media landscape-media';
-      const imgStyle = visual.isPortrait ? 'object-fit: contain;' : 'object-fit: cover;';
+      const imgStyle = visual.isPortrait || visual.useContain
+        ? `object-fit: contain; background: ${esc(visual.containBg || '#ffffff')};`
+        : `object-fit: cover; object-position: ${esc(visual.imgPos || 'center 45%')};`;
       const mediaHtml = `
         <figure class="${mediaClass}">
           <div class="side-img-wrap">
@@ -803,7 +1269,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
           ${renderPauseCheck(qText)}
           <figure class="showcase-feature">
             <div class="showcase-img-wrap">
-              <img src="${visual.dataUri}" alt="${esc(block.image_alt || cap)}" style="object-fit: cover; object-position: center 45%;" />
+              <img src="${visual.dataUri}" alt="${esc(block.image_alt || cap)}" style="object-fit: cover; object-position: ${esc(visual.imgPos || 'center 45%')};" />
             </div>
             <figcaption class="plate-caption">${esc(cap)}</figcaption>
           </figure>
@@ -844,7 +1310,10 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
         ${bigQuestionBridgeHtml}`;
     }
 
-    const p1ImgStyle = v1.isGraphic || v1.isPortrait ? 'object-fit: contain;' : 'object-fit: cover; object-position: center 45%;';
+    const p1ImgStyle = v1.isGraphic || v1.isPortrait || v1.useContain
+      ? 'object-fit: contain; background: #ffffff;'
+      : `object-fit: cover; object-position: ${esc(v1.imgPos || 'center 45%')};`;
+    const leadWrapClass = v1.useContain ? 'lead-img-wrap lead-img-contain' : 'lead-img-wrap';
 
     spreadHtmlParts.push(`
   <!-- LESSON ${lessonNum} SPREAD: PAGES ${leftPageNum}–${rightPageNum} -->
@@ -870,7 +1339,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       </div>
       ${renderPauseCheck(q1)}
       <figure class="lead-feature">
-        <div class="lead-img-wrap">
+        <div class="${leadWrapClass}">
           <img src="${v1.dataUri}" alt="${esc(b1.image_alt || b1.caption)}" style="${p1ImgStyle}" />
         </div>
         <figcaption class="plate-caption">${esc(b1.caption || b1.image_caption)}</figcaption>
@@ -909,9 +1378,10 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
   }
   const spreadsHtml = spreadHtmlParts.join('\n');
 
-  // Page 14: Visual Consolidation Spread — "How Britain Changed: Four Ages at a Glance" + "6 Quick Partner Checks"
-  const fourAges = options.fourAges || DEFAULT_STONE_AGE_FOUR_AGES;
-  const partnerChecks = options.partnerChecks || DEFAULT_STONE_AGE_PARTNER_CHECKS;
+  // Page 14: Visual Consolidation Spread
+  const page14Cfg = unitConfig.page14 || UNIT_CONFIGS.ks2_stone_to_iron_age.page14;
+  const fourAges = options.fourAges || page14Cfg.eras;
+  const partnerChecks = options.partnerChecks || page14Cfg.partnerChecks;
 
   const fourAgesHtmlParts = [];
   for (let idx = 0; idx < fourAges.length; idx++) {
@@ -921,6 +1391,14 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       idx < fourAges.length - 1
         ? `<div class="era-arrow-row" aria-hidden="true">${ARROW_DOWN_SVG}</div>`
         : '';
+    const bulletsHtml = Array.isArray(era.bullets)
+      ? era.bullets
+          .map((b) => `<div class="era-bullet"><strong>${esc(b.label)}:</strong> ${esc(b.text)}</div>`)
+          .join('\n            ')
+      : `<div class="era-bullet"><strong>Homes:</strong> ${esc(era.homes)}</div>
+            <div class="era-bullet"><strong>Food &amp; Tools:</strong> ${esc(era.tools)}</div>
+            <div class="era-bullet"><strong>Big Change:</strong> ${esc(era.change)}</div>`;
+
     fourAgesHtmlParts.push(`
       <div class="era-row" style="border-left: 5px solid ${esc(era.color)};">
         <div class="era-thumb">
@@ -932,9 +1410,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
             <span class="era-date-pill" style="background: ${esc(era.color)};">${esc(era.dates)}</span>
           </div>
           <div class="era-bullets">
-            <div class="era-bullet"><strong>Homes:</strong> ${esc(era.homes)}</div>
-            <div class="era-bullet"><strong>Food &amp; Tools:</strong> ${esc(era.tools)}</div>
-            <div class="era-bullet"><strong>Big Change:</strong> ${esc(era.change)}</div>
+            ${bulletsHtml}
           </div>
         </div>
       </div>
@@ -953,7 +1429,8 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     .join('\n');
 
   // Page 15: Illustrated Glossary — "Picture Word Bank" (12 Dual-Coded Cards >= 10pt)
-  const wordBankEntries = options.pictureWordBank || DEFAULT_STONE_AGE_PICTURE_WORD_BANK;
+  const page15Cfg = unitConfig.page15 || UNIT_CONFIGS.ks2_stone_to_iron_age.page15;
+  const wordBankEntries = options.pictureWordBank || page15Cfg.cards;
   const wordBankHtmlParts = [];
   for (const item of wordBankEntries) {
     let uri = '';
@@ -981,8 +1458,9 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
   const wordBankHtml = wordBankHtmlParts.join('\n');
 
   // Page 16: Back Cover Timeline Spine & Big Ideas (>= 10pt Lexend everywhere)
-  const milestones = options.milestones || DEFAULT_STONE_AGE_MILESTONES;
-  const bigIdeas = options.bigIdeas || DEFAULT_STONE_AGE_BIG_IDEAS;
+  const page16Cfg = unitConfig.page16 || UNIT_CONFIGS.ks2_stone_to_iron_age.page16;
+  const milestones = options.milestones || page16Cfg.milestones;
+  const bigIdeas = options.bigIdeas || page16Cfg.bigIdeas;
 
   const milestonesHtml = milestones
     .map(
@@ -1003,13 +1481,19 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
 
   const tocHtml = lessons
     .map((lesson, idx) => {
-      const { cleanTitle, dateLabel } = cleanLessonDisplayTitle(lesson.title);
+      const lessonNum = idx + 1;
+      const parsed = cleanLessonDisplayTitle(lesson.title);
+      const cleanTitle = parsed.cleanTitle;
+      const dateLabel =
+        parsed.dateLabel ||
+        (unitConfig.lessonDateFallbacks && unitConfig.lessonDateFallbacks[lessonNum]) ||
+        '';
       const pStart = 2 + idx * 2;
       const pEnd = pStart + 1;
       return `
       <div class="toc-card">
         <div class="toc-top">
-          <span class="toc-num">Lesson ${idx + 1}</span>
+          <span class="toc-num">Lesson ${lessonNum}</span>
           <span class="toc-pages">Pages ${pStart}–${pEnd}</span>
         </div>
         <div class="toc-title">${esc(cleanTitle)}</div>
@@ -1194,7 +1678,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       flex: 1;
       border: 2px solid var(--tb-tint-border);
       border-radius: 10px;
-      background: linear-gradient(180deg, #fffdf9 0%, #ffffff 55%, #fffbeb 100%);
+      background: linear-gradient(180deg, #fffdf9 0%, #ffffff 55%, var(--tb-tint) 100%);
       padding: 6.5mm 8mm;
       display: flex;
       flex-direction: column;
@@ -1530,6 +2014,10 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       background: #f5f5f4;
       overflow: hidden;
     }
+    .lead-img-wrap.lead-img-contain {
+      height: 88mm;
+      background: #ffffff;
+    }
     .lead-img-wrap img {
       width: 100%;
       height: 100%;
@@ -1746,6 +2234,22 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       background: #bbf7d0;
       border: 1.4px dashed #15803d;
     }
+    .d3-swatch-britannia {
+      background: #fef3c7;
+      border: 1.2px solid #991b1b;
+    }
+    .d3-swatch-outside {
+      background: #f1f5f9;
+      border: 1.2px solid #64748b;
+    }
+    .d3-line-swatch {
+      width: 5.5mm;
+      height: 2.5px;
+      background: #991b1b;
+      border-radius: 1px;
+      display: inline-block;
+      flex-shrink: 0;
+    }
     .d3-dot-swatch {
       width: 3mm;
       height: 3mm;
@@ -1884,6 +2388,31 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     .ng-col-stone .ng-pill { background: #fef3c7; color: #78350f; }
     .ng-col-bronze .ng-pill { background: #ffedd5; color: #9a3412; }
     .ng-col-iron .ng-pill { background: #dbeafe; color: #1e3a8a; }
+
+    .unit-ks2_romans .has-two-photos .recto-body {
+      gap: 2.8mm;
+    }
+    .unit-ks2_romans .has-two-photos .part-block {
+      gap: 1.6mm;
+    }
+    .unit-ks2_romans .has-two-photos .split-row-img-right {
+      grid-template-columns: 112mm 69mm;
+      gap: 4mm;
+    }
+    .unit-ks2_romans .has-two-photos .story-p {
+      font-size: 12.6pt;
+      line-height: 1.48;
+      margin-bottom: 1.8mm;
+    }
+    .unit-ks2_romans .has-two-photos .story-p:last-child {
+      margin-bottom: 0;
+    }
+    .unit-ks2_romans .has-two-photos .landscape-media .side-img-wrap {
+      height: 52mm;
+    }
+    .unit-ks2_romans .has-two-photos .showcase-tall .showcase-img-wrap {
+      height: 56mm;
+    }
 
     .big-q-bridge {
       margin-top: auto;
@@ -2247,7 +2776,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
     }
   </style>
 </head>
-<body>
+<body class="unit-${esc(unitId)}">
   <div class="screen-toolbar">
     <div>${esc(unitCoverTitle)} • 16-Page Illustrated KS2 Classroom Textbook</div>
     <div class="toolbar-actions">
@@ -2288,7 +2817,7 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
       </div>
 
       <div class="cover-ref-strip">
-        <span class="cover-ref-item">Page 14: How Britain Changed</span>
+        <span class="cover-ref-item">${esc(unitConfig.refStripPage14Label || 'Page 14: How Britain Changed')}</span>
         <span class="cover-ref-sep">•</span>
         <span class="cover-ref-item">Page 15: Picture Word Bank</span>
         <span class="cover-ref-sep">•</span>
@@ -2307,13 +2836,13 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
   <!-- PAGE 14: HOW BRITAIN CHANGED + 6 QUICK PARTNER CHECKS -->
   <div class="tb-page page-verso ref-page" data-page="14" id="page-14">
     <div class="tb-head">
-      <span>The Big Picture • Four Ages</span>
-      <span>How Britain Changed</span>
+      <span>${esc(page14Cfg.headLeft)}</span>
+      <span>${esc(page14Cfg.headRight)}</span>
     </div>
 
     <div class="ref-hdr-block">
-      <h2 class="ref-title">How Britain Changed</h2>
-      <p class="ref-subtitle">Compare homes, tools, and big breakthroughs across 800,000 years of prehistory.</p>
+      <h2 class="ref-title">${esc(page14Cfg.title)}</h2>
+      <p class="ref-subtitle">${esc(page14Cfg.subtitle)}</p>
     </div>
 
     <div class="four-ages-wrap">
@@ -2336,13 +2865,13 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
   <!-- PAGE 15: PICTURE WORD BANK (12 DUAL-CODED CARDS) -->
   <div class="tb-page page-recto ref-page" data-page="15" id="page-15">
     <div class="tb-head">
-      <span>Illustrated Glossary</span>
-      <span>Picture Word Bank</span>
+      <span>${esc(page15Cfg.headLeft)}</span>
+      <span>${esc(page15Cfg.headRight)}</span>
     </div>
 
     <div class="ref-hdr-block">
-      <h2 class="ref-title">Picture Word Bank</h2>
-      <p class="ref-subtitle">Match each key prehistoric word with its real artefact or place, and clap the syllable parts aloud.</p>
+      <h2 class="ref-title">${esc(page15Cfg.title)}</h2>
+      <p class="ref-subtitle">${esc(page15Cfg.subtitle)}</p>
     </div>
 
     <div class="pwb-grid">
@@ -2358,13 +2887,13 @@ async function buildKs2IllustratedTextbookHtml(unitData, options = {}) {
   <!-- PAGE 16: OUTSIDE BACK COVER — TIMELINE & BIG IDEAS -->
   <div class="tb-page page-back-cover page-verso ref-page" data-page="16" id="page-16">
     <div class="tb-head">
-      <span>Prehistoric Britain Timeline</span>
+      <span>${esc(page16Cfg.headLeft)}</span>
       <span>${esc(periodLabel)}</span>
     </div>
 
     <div class="ref-hdr-block">
-      <h2 class="ref-title">Prehistoric Britain Timeline</h2>
-      <p class="ref-subtitle">Six Big Turning Points from Ice Age Footprints to Roman Britain</p>
+      <h2 class="ref-title">${esc(page16Cfg.title)}</h2>
+      <p class="ref-subtitle">${esc(page16Cfg.subtitle)}</p>
     </div>
 
     <div class="spine-wrap">

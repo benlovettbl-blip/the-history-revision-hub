@@ -407,11 +407,11 @@ async function run() {
         }
       });
 
-      // SVG Doggerland Map Quality Gate (0 text overlaps, 0 edge clips, >= 9.5pt labels)
+      // SVG Native Map Quality Gate (0 text overlaps, 0 edge clips, >= 9.5pt labels)
       const mapSvgViolations = [];
-      const mapSvg = document.querySelector('.d3-doggerland-map svg');
+      const mapSvg = document.querySelector('.d3-native-map svg');
       if (!mapSvg) {
-        mapSvgViolations.push('Missing .d3-doggerland-map svg');
+        mapSvgViolations.push('Missing .d3-native-map svg');
       } else {
         const svgRect = mapSvg.getBoundingClientRect();
         const scaleFactor = svgRect.width / 700;
@@ -523,11 +523,12 @@ async function run() {
     if (audit.refViolations.length > 0) {
       throw new Error(`Pages 14-16 font size below 10pt: ${JSON.stringify(audit.refViolations)}`);
     }
-    if (audit.nativeCardCount !== 2 || audit.nativeGraphicViolations.length > 0) {
-      throw new Error(`Native print graphic gate failed: cards=${audit.nativeCardCount}, violations=${JSON.stringify(audit.nativeGraphicViolations)}`);
+    const expectedNativeCards = unitId === 'ks2_stone_to_iron_age' ? 2 : 1;
+    if (audit.nativeCardCount !== expectedNativeCards || audit.nativeGraphicViolations.length > 0) {
+      throw new Error(`Native print graphic gate failed: cards=${audit.nativeCardCount} (expected ${expectedNativeCards}), violations=${JSON.stringify(audit.nativeGraphicViolations)}`);
     }
     if (audit.mapSvgViolations.length > 0) {
-      throw new Error(`SVG Doggerland map gate failed: ${JSON.stringify(audit.mapSvgViolations)}`);
+      throw new Error(`SVG map gate failed: ${JSON.stringify(audit.mapSvgViolations)}`);
     }
     if (maxOverflow > 0) {
       throw new Error(`Page overflow or insufficient footer clearance (<6px) detected (${maxOverflow}px)`);
@@ -565,15 +566,16 @@ async function run() {
       pageBuffers.push(buf);
     }
 
+    const prefix = unitId === 'ks2_stone_to_iron_age' ? '' : `${unitId}_`;
     const spreadSpecs = [
-      { file: 'spread_01_cover_and_back.png', leftIdx: 15, rightIdx: 0 },
-      { file: 'spread_02_lesson1_pp2_3.png', leftIdx: 1, rightIdx: 2 },
-      { file: 'spread_03_lesson2_pp4_5.png', leftIdx: 3, rightIdx: 4 },
-      { file: 'spread_04_lesson3_pp6_7.png', leftIdx: 5, rightIdx: 6 },
-      { file: 'spread_05_lesson4_pp8_9.png', leftIdx: 7, rightIdx: 8 },
-      { file: 'spread_06_lesson5_pp10_11.png', leftIdx: 9, rightIdx: 10 },
-      { file: 'spread_07_lesson6_pp12_13.png', leftIdx: 11, rightIdx: 12 },
-      { file: 'spread_08_quiz_and_glossary_pp14_15.png', leftIdx: 13, rightIdx: 14 },
+      { file: `${prefix}spread_01_cover_and_back.png`, leftIdx: 15, rightIdx: 0 },
+      { file: `${prefix}spread_02_lesson1_pp2_3.png`, leftIdx: 1, rightIdx: 2 },
+      { file: `${prefix}spread_03_lesson2_pp4_5.png`, leftIdx: 3, rightIdx: 4 },
+      { file: `${prefix}spread_04_lesson3_pp6_7.png`, leftIdx: 5, rightIdx: 6 },
+      { file: `${prefix}spread_05_lesson4_pp8_9.png`, leftIdx: 7, rightIdx: 8 },
+      { file: `${prefix}spread_06_lesson5_pp10_11.png`, leftIdx: 9, rightIdx: 10 },
+      { file: `${prefix}spread_07_lesson6_pp12_13.png`, leftIdx: 11, rightIdx: 12 },
+      { file: `${prefix}spread_08_quiz_and_glossary_pp14_15.png`, leftIdx: 13, rightIdx: 14 },
     ];
 
     for (const sp of spreadSpecs) {
