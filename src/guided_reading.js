@@ -15,9 +15,6 @@ import {
   cancelSpeech,
   getSpeechRate,
   setSpeechRate,
-  getVoiceGender,
-  setVoiceGender,
-  getActiveVoiceDetails,
 } from './engine/speech.js';
 
 const COMFORT_STORAGE_KEY = 'hh_literary_comfort_v1';
@@ -1844,10 +1841,6 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
     const hasPlainEnglish =
       typeof readingData.plain_english === 'string' && readingData.plain_english.trim().length > 20;
     const plainEnglishText = hasPlainEnglish ? readingData.plain_english.trim() : '';
-    const plainEnglishClean = plainEnglishText
-      .replace(/<[^>]+>/g, ' ')
-      .replace(/\s+/g, ' ')
-      .trim();
     const readModeLabels = {
       aloud: isUpperKs3 ? 'Read Aloud' : 'Parent Reads Aloud',
       listen: 'Listen Together',
@@ -1993,26 +1986,12 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
               </span>
             </div>
 
-            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-              <div class="reading-voice-gender-group" style="display: inline-flex; background: rgba(0,0,0,0.3); border: 1px solid #334155; border-radius: 6px; padding: 2px; gap: 2px;">
-                ${
-                  resolvedStudioReadingUrl
-                    ? `<button type="button" class="voice-gender-btn active-voice" data-gender="studio" title="${resolvedStudioReadingLabel}" style="padding: 4px 9px; font-size: 0.74rem; font-weight: 800; border-radius: 4px; border: none; cursor: pointer; background: #d97706; color: #ffffff; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;">
-                        <i class="fa-solid fa-microphone-lines"></i> <span>Studio Cast</span>
-                      </button>`
-                    : ''
-                }
-                <button type="button" class="voice-gender-btn${resolvedStudioReadingUrl ? '' : ' active-voice'}" data-gender="female" title="UK Female Browser Voice" style="padding: 4px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: ${resolvedStudioReadingUrl ? 'transparent' : '#ec4899'}; color: ${resolvedStudioReadingUrl ? '#94a3b8' : '#ffffff'}; white-space: nowrap;">
-                  UK ♀
-                </button>
-                <button type="button" class="voice-gender-btn" data-gender="male" title="UK Male Browser Voice" style="padding: 4px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: transparent; color: #94a3b8; white-space: nowrap;">
-                  UK ♂
-                </button>
-              </div>
+            <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
+              <i class="fa-solid fa-microphone-lines" style="color: #f59e0b; font-size: 0.78rem;" aria-hidden="true"></i>
               <span id="speech-status-indicator" style="font-size: 0.75rem; color: #bae6fd; font-weight: 600;">
                 ${resolvedStudioReadingLabel}
               </span>
-              <span id="reading-voice-name-label" style="display: none;"></span>
+              <span id="reading-voice-name-label" style="display: none;">${resolvedStudioReadingLabel}</span>
             </div>
           </div>
 
@@ -2087,9 +2066,6 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
                           <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #3730a3; background: #e0e7ff; padding: 2px 9px; border-radius: 999px;">
                             Plain English Meaning
                           </span>
-                          <button type="button" id="btn-listen-plain-english" class="plain-english-listen-btn">
-                            <i class="fa-solid fa-volume-high"></i> <span id="plain-listen-label">Listen (Plain English)</span>
-                          </button>
                         </div>
                         <div id="extract-plain-english-body" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
                           ${formatExtractBlocksHTML(plainEnglishText)}
@@ -2299,21 +2275,8 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
       };
     });
 
-    // Wire 1-Tap Plain English Side-by-Side Toggle + Listen Button
+    // Wire 1-Tap Plain English Side-by-Side Toggle
     const plainToggleBtn = target.querySelector('#btn-toggle-plain-english');
-    const plainListenBtn = target.querySelector('#btn-listen-plain-english');
-    let isSpeakingPlain = false;
-
-    const resetPlainListenUI = () => {
-      isSpeakingPlain = false;
-      if (plainListenBtn) {
-        plainListenBtn.classList.remove('is-speaking');
-        const lbl = plainListenBtn.querySelector('#plain-listen-label');
-        const ico = plainListenBtn.querySelector('i');
-        if (lbl) lbl.textContent = 'Listen (Plain English)';
-        if (ico) ico.className = 'fa-solid fa-volume-high';
-      }
-    };
 
     if (plainToggleBtn && sheetEl) {
       plainToggleBtn.onclick = () => {
@@ -2323,50 +2286,6 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
         plainToggleBtn.setAttribute('aria-pressed', isOpen ? 'true' : 'false');
         const lbl = plainToggleBtn.querySelector('#plain-english-btn-label');
         if (lbl) lbl.textContent = isOpen ? 'Hide Plain English' : 'Plain English Alongside';
-        if (!isOpen && isSpeakingPlain) {
-          cancelReadingSpeech();
-          resetPlainListenUI();
-        }
-      };
-    }
-
-    if (plainListenBtn && plainEnglishClean) {
-      plainListenBtn.onclick = () => {
-        if (isSpeakingPlain) {
-          cancelReadingSpeech();
-          resetPlainListenUI();
-          return;
-        }
-        cancelReadingSpeech();
-        if (typeof window === 'undefined' || !window.speechSynthesis) return;
-        try {
-          const utter = new SpeechSynthesisUtterance(plainEnglishClean);
-          utter.lang = 'en-GB';
-          utter.rate = getSpeechRate() || 1.0;
-          const voices = window.speechSynthesis.getVoices() || [];
-          const wantMale = getVoiceGender() === 'male';
-          const ukVoices = voices.filter((v) => /en[-_]GB/i.test(v.lang));
-          const preferred =
-            ukVoices.find((v) =>
-              wantMale
-                ? /male|ryan|george|daniel|oliver/i.test(v.name)
-                : /female|sonia|libby|serena|kate|hazel/i.test(v.name)
-            ) ||
-            ukVoices.find((v) => /natural|google/i.test(v.name)) ||
-            ukVoices[0];
-          if (preferred) utter.voice = preferred;
-          isSpeakingPlain = true;
-          plainListenBtn.classList.add('is-speaking');
-          const lbl = plainListenBtn.querySelector('#plain-listen-label');
-          const ico = plainListenBtn.querySelector('i');
-          if (lbl) lbl.textContent = 'Stop Plain English';
-          if (ico) ico.className = 'fa-solid fa-stop';
-          utter.onend = resetPlainListenUI;
-          utter.onerror = resetPlainListenUI;
-          window.speechSynthesis.speak(utter);
-        } catch (_) {
-          resetPlainListenUI();
-        }
       };
     }
 
@@ -2613,76 +2532,28 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
       };
     });
 
-    // Wire Voice Selector
-    let useStudioVoiceMode = Boolean(resolvedStudioReadingUrl);
-    const voiceBtns = target.querySelectorAll('.voice-gender-btn');
+    // Wire Play/Stop (Studio narration only)
     const activeVoiceLabel = target.querySelector('#reading-voice-name-label');
     const statusText = target.querySelector('#speech-status-indicator');
-    const updateVoiceButtonsUI = () => {
-      const curGender = getVoiceGender();
-      voiceBtns.forEach((btn) => {
-        const g = btn.dataset.gender;
-        const isActive = useStudioVoiceMode ? g === 'studio' : g === curGender;
-        if (isActive) {
-          btn.classList.add('active-voice');
-          btn.style.background =
-            g === 'studio' ? '#d97706' : g === 'female' ? '#ec4899' : '#0ea5e9';
-          btn.style.color = '#ffffff';
-        } else {
-          btn.classList.remove('active-voice');
-          btn.style.background = 'transparent';
-          btn.style.color = '#94a3b8';
-        }
-      });
-      const labelStr = useStudioVoiceMode
-        ? resolvedStudioReadingLabel
-        : getActiveVoiceDetails().friendlyName;
-      if (activeVoiceLabel) activeVoiceLabel.textContent = labelStr;
-      if (statusText) statusText.textContent = labelStr;
-    };
-    updateVoiceButtonsUI();
-
-    voiceBtns.forEach((btn) => {
-      btn.onclick = () => {
-        const g = btn.dataset.gender;
-        if (g === 'studio' && resolvedStudioReadingUrl) {
-          if (!useStudioVoiceMode) cancelSpeech();
-          useStudioVoiceMode = true;
-          updateVoiceButtonsUI();
-        } else if (g === 'female' || g === 'male') {
-          if (useStudioVoiceMode) cancelSpeech();
-          useStudioVoiceMode = false;
-          setVoiceGender(g);
-          updateVoiceButtonsUI();
-        }
-      };
-    });
-
-    // Wire Play/Stop
     const playBtn = target.querySelector('#btn-read-aloud-play');
     const stopBtn = target.querySelector('#btn-read-aloud-stop');
     const extractContainer = target.querySelector('#extract-body-container');
 
     if (playBtn && extractContainer) {
       playBtn.onclick = () => {
-        if (isSpeakingPlain) {
-          cancelReadingSpeech();
-          resetPlainListenUI();
-        }
         readAloudContainer(extractContainer, {
           playBtn,
           stopBtn,
           statusEl: statusText,
           activeVoiceEl: activeVoiceLabel,
-          studioAudioUrl: useStudioVoiceMode ? resolvedStudioReadingUrl : '',
-          studioVoiceLabel: useStudioVoiceMode ? resolvedStudioReadingLabel : '',
+          studioAudioUrl: resolvedStudioReadingUrl,
+          studioVoiceLabel: resolvedStudioReadingLabel,
         });
       };
     }
     if (stopBtn) {
       stopBtn.onclick = () => {
         cancelReadingSpeech();
-        resetPlainListenUI();
       };
     }
   }
