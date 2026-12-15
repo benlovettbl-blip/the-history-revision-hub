@@ -17,7 +17,7 @@
 ## Live Progress Summary
 - **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
 - **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **6 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `richard_and_john`, 76 lessons) | **3 queued (Parked Chats Ready)** (`henry_viii_ministers`, `cme_new`, `usa`) | **21 pending**
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **7 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, 88 lessons) | **2 queued (Parked Chats Ready)** (`cme_new`, `usa`) | **21 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -28,7 +28,7 @@
 - [x] `gcse_cold_war` — Superpower Relations and the Cold War, 1941–91 (12 lessons) — **✅ v3 DONE** (Spoken-Clarity `12.8w/s` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://4f24deea-c167-494a-85ba-39c0053d3a25)
 - [x] `american_west` — The American West, c.1835–c.1895 (12 lessons, `1HI0/P3`) — **✅ v3 DONE** (Spoken-Clarity `12.3w/s`, RA `12.8` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://1b1571f9-afec-4b51-8f5c-a3d8f8b8c718)
 - [x] `anglo_saxon_norman` — Anglo-Saxon and Norman England, c.1060–88 (12 lessons, `1HI0/B1`) — **✅ v3 DONE** (Spoken-Clarity `12.6w/s`, RA `12.5` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://a75f61ff-b659-4b8d-b45d-a226fafe4cbc)
-- [ ] `henry_viii_ministers` — Henry VIII and his Ministers, 1509–40 (12 lessons, `1HI0/B3`) — **🟡 QUEUED (Parked Brief Ready)** — [Open Chat](conversation://cc359ff6-305e-4616-bf36-517e858d77b7)
+- [x] `henry_viii_ministers` — Henry VIII and his Ministers, 1509–40 (12 lessons, `1HI0/B3`) — **✅ v3 DONE** (Spoken-Clarity `11.6w/s`, RA `13.2` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://a3e00f9b-210c-4d19-b7d1-762f72d0c1a4)
 - [x] `richard_and_john` — King Richard I and King John, 1189–1216 (12 lessons, `1HI0/B2`) — **✅ v3 DONE** (Spoken-Clarity `12.2w/s`, RA `12.9` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://9dc19a78-721d-4b38-a8c3-186661411217)
 - [ ] `cme_new` — Conflict in the Middle East, 1945–95 (13 lessons, `1HI0/P5`) — **🟡 QUEUED (Parked Brief Ready)** — [Open Chat](conversation://d1a1eb8e-fb67-4796-a3d4-1bf6cf8968da)
 - [ ] `usa` — The USA, 1954–75: Conflict at Home and Abroad (16 lessons, `1HI0/33`) — **🟡 QUEUED (Parked Brief Ready)** — [Open Chat](conversation://4103ce7e-de64-4805-a43d-4d0d805bf283)
