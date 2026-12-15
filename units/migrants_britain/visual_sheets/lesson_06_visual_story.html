@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
-  <title>Key Topic 2.2 • Lesson 6: Authorities, Riots &amp; Early Modern Transformation | The History Revision Hub</title>
+  <title>Key Topic 2.2 • Lesson 6: Authorities, Riots &amp; Early Modern Transformation | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
@@ -91,21 +91,33 @@
 
     /* 2. STORY SHELL: LEFT/RIGHT ON 16:9 DESKTOP • TOP/BOTTOM ON PORTRAIT MOBILE */
     .story-shell {
-      position: fixed; inset: 0;
+      position: fixed; inset: 0; width: 100%; max-width: 100vw; overflow-x: hidden;
       display: grid;
       grid-template-rows: auto minmax(0, 1fr) auto auto;
-      background: #050811;
-      padding: 10px 20px 14px;
-      gap: 10px;
+      background: radial-gradient(circle at 18% 12%, #0f1b38 0%, #050811 66%);
+      padding: 10px 18px 12px;
+      gap: 9px;
     }
     body[data-view="cover"] .story-shell,
     body[data-view="sheet"] .story-shell { display: none; }
 
     .story-topbar {
-      max-width: 1320px; width: 100%; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      max-width: 1340px; width: 100%; min-width: 0; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
     .tb-group { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .brand-step-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #050811; border-radius: 999px; padding: 5px 12px;
+      font-size: 11px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .now-chapter-pill {
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #7dd3fc; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;
+    }
     .tb-btn {
       background: rgba(15, 23, 42, 0.8); color: #cbd5e1;
       border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px;
@@ -119,19 +131,19 @@
     }
 
     .vertical-split-workspace {
-      max-width: 1320px; width: 100%; height: 100%; min-height: 0; margin: 0 auto;
+      max-width: 1340px; width: 100%; height: 100%; min-height: 0; min-width: 0; margin: 0 auto;
       display: grid;
-      grid-template-columns: 0.94fr 1.06fr;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
       grid-template-rows: minmax(0, 1fr);
-      gap: 16px;
+      gap: 15px;
     }
 
     .top-visual-half {
       background: radial-gradient(circle at 50% 30%, #132246 0%, #090e1c 78%);
       border: 1.5px solid #1e293b; border-radius: 16px;
-      padding: clamp(14px, 2vh, 22px) clamp(16px, 2.1vw, 26px);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
-      min-height: 0; overflow: hidden; position: relative;
+      padding: clamp(12px, 1.9vh, 20px) clamp(14px, 2vw, 24px);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      min-height: 0; min-width: 0; overflow: hidden; position: relative;
     }
     .tv-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; }
     .k-badge {
@@ -148,19 +160,30 @@
     }
 
     .big-num {
-      font-size: clamp(42px, 6.6vh, 74px); font-weight: 900; line-height: 0.96;
-      letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+      font-size: clamp(36px, 6.2vh, 68px); font-weight: 900; line-height: 0.96;
+      letter-spacing: -0.03em; font-variant-numeric: tabular-nums; max-width: 100%; overflow-wrap: break-word;
     }
+    .big-num.clash-num { font-size: clamp(24px, 4.2vh, 44px); line-height: 1.08; }
     .k-step-reveal {
-      opacity: 0.22; transform: translateY(5px);
-      transition: opacity 0.45s ease, transform 0.45s ease;
+      opacity: 0; transform: translateY(10px);
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .k-step-reveal.is-lit { opacity: 1; transform: translateY(0); }
 
     .sg-stack {
       display: flex; flex-direction: column; align-items: stretch; justify-content: center;
-      gap: clamp(12px, 2vh, 20px); width: 100%; max-width: 100%; transform-origin: center center;
+      gap: clamp(10px, 1.8vh, 18px); width: 100%; max-width: 100%; transform-origin: center center;
     }
+    .sg-verdict-stack { gap: clamp(7px, 1.2vh, 11px); }
+    .verdict-exam-anchor {
+      background: rgba(15, 23, 42, 0.92); border: 1.5px solid rgba(251, 191, 36, 0.48);
+      border-radius: 12px; padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; text-align: left;
+    }
+    .vea-row { display: flex; align-items: baseline; gap: 8px; font-size: 12px; line-height: 1.32; color: #e2e8f0; }
+    .vea-pill { font-size: 9.5px; font-weight: 900; letter-spacing: 0.05em; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; }
+    .vea-pill.gold { background: #f59e0b; color: #050811; }
+    .vea-pill.sky { background: #0284c7; color: #ffffff; }
+    .vea-txt { font-weight: 600; }
     .sg-card {
       border-radius: 14px; padding: clamp(14px, 2.1vh, 22px) clamp(16px, 2vw, 24px);
       text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px;
@@ -278,13 +301,76 @@
       display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
       font-size: 12px; font-weight: 600; line-height: 1.35; color: #e2e8f0;
     }
+    .exam-finale-stage {
+      position: absolute; inset: 0; z-index: 8;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: clamp(20px, 4vh, 38px) clamp(20px, 3.6vw, 42px);
+      text-align: center; gap: clamp(12px, 2.2vh, 20px);
+      background: radial-gradient(circle at 25% 18%, rgba(30, 58, 138, 0.96) 0%, rgba(7, 11, 24, 0.98) 78%);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      cursor: pointer;
+      opacity: 0; transform: translateY(14px); pointer-events: none;
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .exam-finale-stage.is-visible {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    .exam-finale-stage:hover, .exam-finale-stage:focus-visible {
+      border-color: #fbbf24; outline: none;
+      box-shadow: 0 22px 54px rgba(245, 158, 11, 0.22);
+    }
+    .efs-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18); border: 1.5px solid rgba(251, 191, 36, 0.72);
+      color: #fde68a; font-size: clamp(11px, 1.45vh, 13px); font-weight: 900;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .efs-stem {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(1.12rem, 2.15vw, 1.62rem);
+      font-weight: 700; line-height: 1.32; color: #ffffff;
+      max-width: 28ch;
+      text-wrap: balance;
+    }
+    .efs-signpost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #bae6fd; font-size: clamp(11.5px, 1.5vh, 13.5px); font-weight: 600;
+    }
+    .efs-cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: clamp(10px, 1.6vh, 14px) clamp(18px, 2.4vw, 26px);
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      color: #050811; font-size: clamp(13px, 1.7vh, 15.5px); font-weight: 900;
+      letter-spacing: 0.01em; cursor: pointer;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.32);
+      transition: transform 0.16s ease;
+    }
+    .exam-finale-stage:hover .efs-cta { transform: translateY(-1px) scale(1.02); }
 
     .hrh-cinema-matte {
-      height: 58px; overflow: hidden; padding: 2px 20px;
+      min-height: 44px; overflow: hidden; padding: 2px 20px;
       display: flex; align-items: center; justify-content: center; text-align: center;
-      transition: opacity 0.18s ease;
     }
-    body.cc-off .hrh-cinema-matte { visibility: hidden; opacity: 0; pointer-events: none; }
+    body.cc-off .hrh-cinema-matte { display: none; }
+    .cinema-bottom-dock { max-width: 1340px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+    .scrubber-row { width: 100%; display: flex; align-items: center; gap: 10px; }
+    .scrub-track { flex: 1; height: 7px; background: rgba(148, 163, 184, 0.22); border-radius: 999px; position: relative; cursor: pointer; overflow: hidden; }
+    .scrub-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #f59e0b, #38bdf8); border-radius: 999px; transition: width 0.12s linear; }
+    .scrub-meta { font-size: 11px; font-weight: 800; color: #94a3b8; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .upnext-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      width: 100%; max-width: 780px; background: rgba(15, 23, 42, 0.96);
+      border: 1.5px solid #38bdf8; border-radius: 999px; padding: 5px 12px;
+      font-size: 12px; font-weight: 700; color: #e2e8f0; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+    }
+    .upnext-banner.is-visible { display: flex; }
     .hrh-cinema-caption {
       max-width: min(880px, 94vw);
       font-size: clamp(0.92rem, 1.28vw, 1.04rem); line-height: 1.42; color: #f1f5f9;
@@ -425,17 +511,20 @@
       .edexcel-source-card { max-height: none; }
       .edexcel-photo-stage { height: min(36vh, 260px); }
       .story-shell { padding: 8px 10px 10px; gap: 7px; }
-      .tb-title { display: none; }
+      .tb-title, .now-chapter-pill { display: none; }
       .vertical-split-workspace {
-        grid-template-columns: 1fr;
-        grid-template-rows: 0.92fr 1.08fr;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 0.92fr) minmax(0, 1.08fr);
         gap: 8px;
       }
       .top-visual-half { padding: 7px 10px 8px; gap: 4px; }
       .k-badge { font-size: 10px; padding: 3px 9px; }
       .k-date { font-size: 10px; padding: 3px 9px; }
       .tv-canvas { overflow: hidden; justify-content: center; }
-      .big-num { font-size: clamp(26px, 4.2vh, 38px); }
+      .big-num { font-size: clamp(22px, 4vh, 36px); }
+      .big-num.clash-num { font-size: clamp(19px, 5vw, 26px); }
+      .verdict-exam-anchor { padding: 5px 8px; gap: 3px; }
+      .vea-row { font-size: 10px; }
       .sg-stack { gap: 4px; }
       .sg-card { padding: 7px 10px; border-radius: 11px; gap: 2px; }
       .sg-kicker { font-size: 9.5px; }
@@ -457,6 +546,11 @@
       .sg-strip-row { padding: 5px 9px; border-radius: 9px; gap: 1px; }
       .sg-strip-title { font-size: 13px; }
       .photo-triptych { gap: 6px; padding: 6px; }
+      .exam-finale-stage { padding: 14px 16px; gap: 9px; border-radius: 11px; }
+      .efs-badge { font-size: 10px; padding: 4px 10px; }
+      .efs-stem { font-size: 1rem; line-height: 1.28; }
+      .efs-signpost { font-size: 11px; padding: 4px 10px; }
+      .efs-cta { font-size: 12.5px; padding: 8px 16px; }
       .triptych-head { padding: 5px 6px; }
       .triptych-label { font-size: 9.5px; }
       .triptych-sub { font-size: 10px; }
@@ -517,11 +611,13 @@
   <main class="story-shell">
     <header class="story-topbar">
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
+        <span class="brand-step-pill">HistoryStep • Step 6 of 20</span>
         <span class="tb-title">Authorities, Riots &amp; Early Modern Transformation (c1500–c1700)</span>
+        <span class="now-chapter-pill" id="now-chapter">Now: 1. Mercantile London Meets</span>
       </div>
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('sheet', false)">6-Card Sheet</button>
+        <button type="button" class="tb-btn" onclick="switchView('cover')">Cover</button>
+        <button type="button" class="tb-btn" onclick="switchView('sheet')">1-Page Summary</button>
         <a class="tb-btn" href="/?unit=migrants_britain" onclick="return returnToLesson(event)">Back to Lesson</a>
       </div>
     </header>
@@ -546,6 +642,12 @@
           <img class="fg" id="photo-fg-b" alt="" aria-hidden="true" draggable="false" />
           <div class="photo-triptych" id="photo-triptych" aria-hidden="true"></div>
           <div class="photo-caption-pill"><span class="photo-caption-text" id="photo-caption">Wenceslaus Hollar’s 1644 etching of London’s bustling Royal Exchange courtyard.</span></div>
+          <div class="exam-finale-stage" id="exam-finale-stage" role="button" tabindex="0" onclick="openStepExamQuestion(event)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openStepExamQuestion(event);}" aria-label="Practise exam question: ‘The most important impact of migrants in early modern England (c1500–c1700) was on the cloth industry.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]">
+                <span class="efs-badge">🎯 EXAM QUESTION • 16 MARKS</span>
+                <div class="efs-stem">‘The most important impact of migrants in early modern England (c1500–c1700) was on the cloth industry.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</div>
+                <div class="efs-signpost">← Use the 3 verdict cards on the left to build your answer</div>
+                <button type="button" class="efs-cta" onclick="event.stopPropagation();openStepExamQuestion(event);">✍️ Have a Go at This 16m Exam Q →</button>
+              </div>
         </div>
       </div>
     </section>
@@ -556,46 +658,66 @@
 
     <div class="hrh-cinema-loupe" id="cinema-loupe"></div>
 
-    <div class="hrh-cinema-bar-wrap">
-      <div class="hrh-cinema-bar">
-        <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
-          <span id="play-label">▶ Play</span>
-        </button>
-
-        <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
-
-        <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
-        <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
-        <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+    <div class="cinema-bottom-dock">
+      <div class="upnext-banner" id="upnext-bar">
+        <span id="upnext-text">Up Next: Step 7</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ Quick Check First</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('next')">▶ Play Now</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('cancel-upnext')">Cancel</button>
+        </div>
       </div>
 
-      <div class="end-choice-pills" id="end-choices">
-        <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
-        <button type="button" class="ec-btn" onclick="switchView('sheet', true)">🧠 Fill the Blanks</button>
-        <a class="ec-btn" href="/?unit=migrants_britain" onclick="return returnToLesson(event)">✍️ Full Lesson</a>
+      <div class="scrubber-row">
+        <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
+          <div class="scrub-fill" id="scrub-fill"></div>
+        </div>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 2:19</span>
+      </div>
+
+      <div class="hrh-cinema-bar-wrap">
+        <div class="hrh-cinema-bar">
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
+            <span id="play-label">▶ Play Step 6</span>
+          </button>
+
+          <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
+
+          <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
+          <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
+          <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+        </div>
+
+        <div class="end-choice-pills" id="end-choices">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
+          <button type="button" class="ec-btn" id="btn-next-step" style="display:none;" onclick="goNextStep()">▶ Next Step (Step 7)</button>
+          <button type="button" class="ec-btn" id="btn-try-exam" onclick="openStepExamQuestion(event)">✍️ Try This 16m Exam Q</button>
+        </div>
       </div>
     </div>
   </main>
 
-  <section class="overview-wrap" aria-label="6-Card Revision Sheet">
+  <section class="overview-wrap" aria-label="6-Card Revision Summary">
     <div class="mat-container" id="visual-story-sheet">
       <header class="mat-hdr">
-        <div>
-          <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">Migrants in Britain, c800–present &amp; Notting Hill, c1948–c1970 • Key Topic 2.2 • Lesson 6 (c1500–c1700)</div>
-          <h2>How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?</h2>
+        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+          <div style="background:#ffffff;padding:3px;border-radius:6px;display:flex;flex-direction:column;align-items:center;flex-shrink:0;" title="Scan for Step 6 Audio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="46" height="46" shape-rendering="crispEdges" aria-label="QR code for step audio"><rect width="41" height="41" fill="#ffffff"/><g fill="#0f172a"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="13" y="2" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="19" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="22" y="2" width="1" height="1"/><rect x="25" y="2" width="1" height="1"/><rect x="32" y="2" width="1" height="1"/><rect x="33" y="2" width="1" height="1"/><rect x="34" y="2" width="1" height="1"/><rect x="35" y="2" width="1" height="1"/><rect x="36" y="2" width="1" height="1"/><rect x="37" y="2" width="1" height="1"/><rect x="38" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="15" y="3" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="21" y="3" width="1" height="1"/><rect x="27" y="3" width="1" height="1"/><rect x="29" y="3" width="1" height="1"/><rect x="32" y="3" width="1" height="1"/><rect x="38" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="15" y="4" width="1" height="1"/><rect x="21" y="4" width="1" height="1"/><rect x="22" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="24" y="4" width="1" height="1"/><rect x="26" y="4" width="1" height="1"/><rect x="28" y="4" width="1" height="1"/><rect x="30" y="4" width="1" height="1"/><rect x="32" y="4" width="1" height="1"/><rect x="34" y="4" width="1" height="1"/><rect x="35" y="4" width="1" height="1"/><rect x="36" y="4" width="1" height="1"/><rect x="38" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="11" y="5" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="15" y="5" width="1" height="1"/><rect x="16" y="5" width="1" height="1"/><rect x="19" y="5" width="1" height="1"/><rect x="21" y="5" width="1" height="1"/><rect x="25" y="5" width="1" height="1"/><rect x="26" y="5" width="1" height="1"/><rect x="27" y="5" width="1" height="1"/><rect x="28" y="5" width="1" height="1"/><rect x="29" y="5" width="1" height="1"/><rect x="30" y="5" width="1" height="1"/><rect x="32" y="5" width="1" height="1"/><rect x="34" y="5" width="1" height="1"/><rect x="35" y="5" width="1" height="1"/><rect x="36" y="5" width="1" height="1"/><rect x="38" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="13" y="6" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="21" y="6" width="1" height="1"/><rect x="22" y="6" width="1" height="1"/><rect x="23" y="6" width="1" height="1"/><rect x="25" y="6" width="1" height="1"/><rect x="28" y="6" width="1" height="1"/><rect x="30" y="6" width="1" height="1"/><rect x="32" y="6" width="1" height="1"/><rect x="34" y="6" width="1" height="1"/><rect x="35" y="6" width="1" height="1"/><rect x="36" y="6" width="1" height="1"/><rect x="38" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="13" y="7" width="1" height="1"/><rect x="16" y="7" width="1" height="1"/><rect x="18" y="7" width="1" height="1"/><rect x="20" y="7" width="1" height="1"/><rect x="22" y="7" width="1" height="1"/><rect x="27" y="7" width="1" height="1"/><rect x="28" y="7" width="1" height="1"/><rect x="29" y="7" width="1" height="1"/><rect x="30" y="7" width="1" height="1"/><rect x="32" y="7" width="1" height="1"/><rect x="38" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="28" y="8" width="1" height="1"/><rect x="30" y="8" width="1" height="1"/><rect x="32" y="8" width="1" height="1"/><rect x="33" y="8" width="1" height="1"/><rect x="34" y="8" width="1" height="1"/><rect x="35" y="8" width="1" height="1"/><rect x="36" y="8" width="1" height="1"/><rect x="37" y="8" width="1" height="1"/><rect x="38" y="8" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="13" y="9" width="1" height="1"/><rect x="14" y="9" width="1" height="1"/><rect x="22" y="9" width="1" height="1"/><rect x="23" y="9" width="1" height="1"/><rect x="24" y="9" width="1" height="1"/><rect x="29" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="11" y="10" width="1" height="1"/><rect x="14" y="10" width="1" height="1"/><rect x="15" y="10" width="1" height="1"/><rect x="20" y="10" width="1" height="1"/><rect x="21" y="10" width="1" height="1"/><rect x="24" y="10" width="1" height="1"/><rect x="26" y="10" width="1" height="1"/><rect x="27" y="10" width="1" height="1"/><rect x="28" y="10" width="1" height="1"/><rect x="30" y="10" width="1" height="1"/><rect x="32" y="10" width="1" height="1"/><rect x="33" y="10" width="1" height="1"/><rect x="34" y="10" width="1" height="1"/><rect x="35" y="10" width="1" height="1"/><rect x="36" y="10" width="1" height="1"/><rect x="3" y="11" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="9" y="11" width="1" height="1"/><rect x="15" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="18" y="11" width="1" height="1"/><rect x="25" y="11" width="1" height="1"/><rect x="31" y="11" width="1" height="1"/><rect x="33" y="11" width="1" height="1"/><rect x="37" y="11" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="7" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="9" y="12" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="19" y="12" width="1" height="1"/><rect x="22" y="12" width="1" height="1"/><rect x="24" y="12" width="1" height="1"/><rect x="28" y="12" width="1" height="1"/><rect x="29" y="12" width="1" height="1"/><rect x="33" y="12" width="1" height="1"/><rect x="35" y="12" width="1" height="1"/><rect x="37" y="12" width="1" height="1"/><rect x="38" y="12" width="1" height="1"/><rect x="2" y="13" width="1" height="1"/><rect x="3" y="13" width="1" height="1"/><rect x="5" y="13" width="1" height="1"/><rect x="10" y="13" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="16" y="13" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="23" y="13" width="1" height="1"/><rect x="24" y="13" width="1" height="1"/><rect x="29" y="13" width="1" height="1"/><rect x="32" y="13" width="1" height="1"/><rect x="33" y="13" width="1" height="1"/><rect x="38" y="13" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="10" y="14" width="1" height="1"/><rect x="11" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="13" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="16" y="14" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="21" y="14" width="1" height="1"/><rect x="27" y="14" width="1" height="1"/><rect x="28" y="14" width="1" height="1"/><rect x="29" y="14" width="1" height="1"/><rect x="30" y="14" width="1" height="1"/><rect x="31" y="14" width="1" height="1"/><rect x="32" y="14" width="1" height="1"/><rect x="34" y="14" width="1" height="1"/><rect x="35" y="14" width="1" height="1"/><rect x="36" y="14" width="1" height="1"/><rect x="37" y="14" width="1" height="1"/><rect x="38" y="14" width="1" height="1"/><rect x="3" y="15" width="1" height="1"/><rect x="5" y="15" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="9" y="15" width="1" height="1"/><rect x="11" y="15" width="1" height="1"/><rect x="12" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="16" y="15" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="19" y="15" width="1" height="1"/><rect x="21" y="15" width="1" height="1"/><rect x="22" y="15" width="1" height="1"/><rect x="24" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="27" y="15" width="1" height="1"/><rect x="30" y="15" width="1" height="1"/><rect x="33" y="15" width="1" height="1"/><rect x="37" y="15" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="5" y="16" width="1" height="1"/><rect x="7" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="10" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="13" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="18" y="16" width="1" height="1"/><rect x="19" y="16" width="1" height="1"/><rect x="22" y="16" width="1" height="1"/><rect x="26" y="16" width="1" height="1"/><rect x="27" y="16" width="1" height="1"/><rect x="28" y="16" width="1" height="1"/><rect x="29" y="16" width="1" height="1"/><rect x="32" y="16" width="1" height="1"/><rect x="33" y="16" width="1" height="1"/><rect x="34" y="16" width="1" height="1"/><rect x="35" y="16" width="1" height="1"/><rect x="37" y="16" width="1" height="1"/><rect x="38" y="16" width="1" height="1"/><rect x="3" y="17" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="7" y="17" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="12" y="17" width="1" height="1"/><rect x="13" y="17" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="20" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="23" y="17" width="1" height="1"/><rect x="24" y="17" width="1" height="1"/><rect x="25" y="17" width="1" height="1"/><rect x="28" y="17" width="1" height="1"/><rect x="31" y="17" width="1" height="1"/><rect x="33" y="17" width="1" height="1"/><rect x="34" y="17" width="1" height="1"/><rect x="37" y="17" width="1" height="1"/><rect x="38" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="5" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="9" y="18" width="1" height="1"/><rect x="13" y="18" width="1" height="1"/><rect x="18" y="18" width="1" height="1"/><rect x="21" y="18" width="1" height="1"/><rect x="22" y="18" width="1" height="1"/><rect x="23" y="18" width="1" height="1"/><rect x="24" y="18" width="1" height="1"/><rect x="25" y="18" width="1" height="1"/><rect x="27" y="18" width="1" height="1"/><rect x="28" y="18" width="1" height="1"/><rect x="29" y="18" width="1" height="1"/><rect x="30" y="18" width="1" height="1"/><rect x="31" y="18" width="1" height="1"/><rect x="32" y="18" width="1" height="1"/><rect x="34" y="18" width="1" height="1"/><rect x="36" y="18" width="1" height="1"/><rect x="2" y="19" width="1" height="1"/><rect x="5" y="19" width="1" height="1"/><rect x="6" y="19" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="12" y="19" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="17" y="19" width="1" height="1"/><rect x="20" y="19" width="1" height="1"/><rect x="21" y="19" width="1" height="1"/><rect x="22" y="19" width="1" height="1"/><rect x="24" y="19" width="1" height="1"/><rect x="25" y="19" width="1" height="1"/><rect x="28" y="19" width="1" height="1"/><rect x="31" y="19" width="1" height="1"/><rect x="33" y="19" width="1" height="1"/><rect x="35" y="19" width="1" height="1"/><rect x="37" y="19" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="11" y="20" width="1" height="1"/><rect x="14" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="16" y="20" width="1" height="1"/><rect x="17" y="20" width="1" height="1"/><rect x="18" y="20" width="1" height="1"/><rect x="19" y="20" width="1" height="1"/><rect x="20" y="20" width="1" height="1"/><rect x="24" y="20" width="1" height="1"/><rect x="28" y="20" width="1" height="1"/><rect x="29" y="20" width="1" height="1"/><rect x="30" y="20" width="1" height="1"/><rect x="37" y="20" width="1" height="1"/><rect x="38" y="20" width="1" height="1"/><rect x="2" y="21" width="1" height="1"/><rect x="3" y="21" width="1" height="1"/><rect x="5" y="21" width="1" height="1"/><rect x="6" y="21" width="1" height="1"/><rect x="7" y="21" width="1" height="1"/><rect x="11" y="21" width="1" height="1"/><rect x="12" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="15" y="21" width="1" height="1"/><rect x="16" y="21" width="1" height="1"/><rect x="17" y="21" width="1" height="1"/><rect x="20" y="21" width="1" height="1"/><rect x="21" y="21" width="1" height="1"/><rect x="23" y="21" width="1" height="1"/><rect x="24" y="21" width="1" height="1"/><rect x="26" y="21" width="1" height="1"/><rect x="28" y="21" width="1" height="1"/><rect x="29" y="21" width="1" height="1"/><rect x="30" y="21" width="1" height="1"/><rect x="31" y="21" width="1" height="1"/><rect x="32" y="21" width="1" height="1"/><rect x="33" y="21" width="1" height="1"/><rect x="34" y="21" width="1" height="1"/><rect x="38" y="21" width="1" height="1"/><rect x="5" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="9" y="22" width="1" height="1"/><rect x="12" y="22" width="1" height="1"/><rect x="13" y="22" width="1" height="1"/><rect x="14" y="22" width="1" height="1"/><rect x="17" y="22" width="1" height="1"/><rect x="18" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="22" y="22" width="1" height="1"/><rect x="24" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="27" y="22" width="1" height="1"/><rect x="28" y="22" width="1" height="1"/><rect x="30" y="22" width="1" height="1"/><rect x="31" y="22" width="1" height="1"/><rect x="32" y="22" width="1" height="1"/><rect x="34" y="22" width="1" height="1"/><rect x="35" y="22" width="1" height="1"/><rect x="36" y="22" width="1" height="1"/><rect x="2" y="23" width="1" height="1"/><rect x="5" y="23" width="1" height="1"/><rect x="7" y="23" width="1" height="1"/><rect x="12" y="23" width="1" height="1"/><rect x="15" y="23" width="1" height="1"/><rect x="16" y="23" width="1" height="1"/><rect x="17" y="23" width="1" height="1"/><rect x="18" y="23" width="1" height="1"/><rect x="20" y="23" width="1" height="1"/><rect x="21" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="26" y="23" width="1" height="1"/><rect x="28" y="23" width="1" height="1"/><rect x="30" y="23" width="1" height="1"/><rect x="31" y="23" width="1" height="1"/><rect x="35" y="23" width="1" height="1"/><rect x="4" y="24" width="1" height="1"/><rect x="6" y="24" width="1" height="1"/><rect x="7" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="9" y="24" width="1" height="1"/><rect x="10" y="24" width="1" height="1"/><rect x="12" y="24" width="1" height="1"/><rect x="16" y="24" width="1" height="1"/><rect x="17" y="24" width="1" height="1"/><rect x="18" y="24" width="1" height="1"/><rect x="20" y="24" width="1" height="1"/><rect x="24" y="24" width="1" height="1"/><rect x="29" y="24" width="1" height="1"/><rect x="30" y="24" width="1" height="1"/><rect x="32" y="24" width="1" height="1"/><rect x="33" y="24" width="1" height="1"/><rect x="34" y="24" width="1" height="1"/><rect x="35" y="24" width="1" height="1"/><rect x="37" y="24" width="1" height="1"/><rect x="38" y="24" width="1" height="1"/><rect x="2" y="25" width="1" height="1"/><rect x="6" y="25" width="1" height="1"/><rect x="9" y="25" width="1" height="1"/><rect x="10" y="25" width="1" height="1"/><rect x="12" y="25" width="1" height="1"/><rect x="13" y="25" width="1" height="1"/><rect x="14" y="25" width="1" height="1"/><rect x="15" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="23" y="25" width="1" height="1"/><rect x="24" y="25" width="1" height="1"/><rect x="25" y="25" width="1" height="1"/><rect x="30" y="25" width="1" height="1"/><rect x="31" y="25" width="1" height="1"/><rect x="33" y="25" width="1" height="1"/><rect x="34" y="25" width="1" height="1"/><rect x="4" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="9" y="26" width="1" height="1"/><rect x="11" y="26" width="1" height="1"/><rect x="13" y="26" width="1" height="1"/><rect x="15" y="26" width="1" height="1"/><rect x="17" y="26" width="1" height="1"/><rect x="20" y="26" width="1" height="1"/><rect x="22" y="26" width="1" height="1"/><rect x="24" y="26" width="1" height="1"/><rect x="25" y="26" width="1" height="1"/><rect x="27" y="26" width="1" height="1"/><rect x="28" y="26" width="1" height="1"/><rect x="30" y="26" width="1" height="1"/><rect x="31" y="26" width="1" height="1"/><rect x="32" y="26" width="1" height="1"/><rect x="34" y="26" width="1" height="1"/><rect x="36" y="26" width="1" height="1"/><rect x="38" y="26" width="1" height="1"/><rect x="2" y="27" width="1" height="1"/><rect x="3" y="27" width="1" height="1"/><rect x="4" y="27" width="1" height="1"/><rect x="5" y="27" width="1" height="1"/><rect x="11" y="27" width="1" height="1"/><rect x="14" y="27" width="1" height="1"/><rect x="15" y="27" width="1" height="1"/><rect x="17" y="27" width="1" height="1"/><rect x="18" y="27" width="1" height="1"/><rect x="21" y="27" width="1" height="1"/><rect x="22" y="27" width="1" height="1"/><rect x="23" y="27" width="1" height="1"/><rect x="24" y="27" width="1" height="1"/><rect x="25" y="27" width="1" height="1"/><rect x="33" y="27" width="1" height="1"/><rect x="35" y="27" width="1" height="1"/><rect x="36" y="27" width="1" height="1"/><rect x="2" y="28" width="1" height="1"/><rect x="6" y="28" width="1" height="1"/><rect x="8" y="28" width="1" height="1"/><rect x="11" y="28" width="1" height="1"/><rect x="12" y="28" width="1" height="1"/><rect x="13" y="28" width="1" height="1"/><rect x="14" y="28" width="1" height="1"/><rect x="15" y="28" width="1" height="1"/><rect x="20" y="28" width="1" height="1"/><rect x="22" y="28" width="1" height="1"/><rect x="23" y="28" width="1" height="1"/><rect x="24" y="28" width="1" height="1"/><rect x="29" y="28" width="1" height="1"/><rect x="32" y="28" width="1" height="1"/><rect x="34" y="28" width="1" height="1"/><rect x="37" y="28" width="1" height="1"/><rect x="38" y="28" width="1" height="1"/><rect x="2" y="29" width="1" height="1"/><rect x="4" y="29" width="1" height="1"/><rect x="5" y="29" width="1" height="1"/><rect x="6" y="29" width="1" height="1"/><rect x="9" y="29" width="1" height="1"/><rect x="11" y="29" width="1" height="1"/><rect x="12" y="29" width="1" height="1"/><rect x="14" y="29" width="1" height="1"/><rect x="18" y="29" width="1" height="1"/><rect x="21" y="29" width="1" height="1"/><rect x="22" y="29" width="1" height="1"/><rect x="23" y="29" width="1" height="1"/><rect x="24" y="29" width="1" height="1"/><rect x="30" y="29" width="1" height="1"/><rect x="31" y="29" width="1" height="1"/><rect x="33" y="29" width="1" height="1"/><rect x="37" y="29" width="1" height="1"/><rect x="2" y="30" width="1" height="1"/><rect x="6" y="30" width="1" height="1"/><rect x="8" y="30" width="1" height="1"/><rect x="9" y="30" width="1" height="1"/><rect x="10" y="30" width="1" height="1"/><rect x="11" y="30" width="1" height="1"/><rect x="12" y="30" width="1" height="1"/><rect x="14" y="30" width="1" height="1"/><rect x="15" y="30" width="1" height="1"/><rect x="16" y="30" width="1" height="1"/><rect x="18" y="30" width="1" height="1"/><rect x="19" y="30" width="1" height="1"/><rect x="21" y="30" width="1" height="1"/><rect x="22" y="30" width="1" height="1"/><rect x="24" y="30" width="1" height="1"/><rect x="25" y="30" width="1" height="1"/><rect x="26" y="30" width="1" height="1"/><rect x="27" y="30" width="1" height="1"/><rect x="30" y="30" width="1" height="1"/><rect x="31" y="30" width="1" height="1"/><rect x="32" y="30" width="1" height="1"/><rect x="33" y="30" width="1" height="1"/><rect x="34" y="30" width="1" height="1"/><rect x="35" y="30" width="1" height="1"/><rect x="36" y="30" width="1" height="1"/><rect x="10" y="31" width="1" height="1"/><rect x="11" y="31" width="1" height="1"/><rect x="13" y="31" width="1" height="1"/><rect x="14" y="31" width="1" height="1"/><rect x="18" y="31" width="1" height="1"/><rect x="19" y="31" width="1" height="1"/><rect x="20" y="31" width="1" height="1"/><rect x="21" y="31" width="1" height="1"/><rect x="22" y="31" width="1" height="1"/><rect x="23" y="31" width="1" height="1"/><rect x="25" y="31" width="1" height="1"/><rect x="29" y="31" width="1" height="1"/><rect x="30" y="31" width="1" height="1"/><rect x="34" y="31" width="1" height="1"/><rect x="35" y="31" width="1" height="1"/><rect x="37" y="31" width="1" height="1"/><rect x="2" y="32" width="1" height="1"/><rect x="3" y="32" width="1" height="1"/><rect x="4" y="32" width="1" height="1"/><rect x="5" y="32" width="1" height="1"/><rect x="6" y="32" width="1" height="1"/><rect x="7" y="32" width="1" height="1"/><rect x="8" y="32" width="1" height="1"/><rect x="11" y="32" width="1" height="1"/><rect x="12" y="32" width="1" height="1"/><rect x="13" y="32" width="1" height="1"/><rect x="17" y="32" width="1" height="1"/><rect x="19" y="32" width="1" height="1"/><rect x="22" y="32" width="1" height="1"/><rect x="28" y="32" width="1" height="1"/><rect x="30" y="32" width="1" height="1"/><rect x="32" y="32" width="1" height="1"/><rect x="34" y="32" width="1" height="1"/><rect x="36" y="32" width="1" height="1"/><rect x="37" y="32" width="1" height="1"/><rect x="38" y="32" width="1" height="1"/><rect x="2" y="33" width="1" height="1"/><rect x="8" y="33" width="1" height="1"/><rect x="10" y="33" width="1" height="1"/><rect x="15" y="33" width="1" height="1"/><rect x="17" y="33" width="1" height="1"/><rect x="18" y="33" width="1" height="1"/><rect x="19" y="33" width="1" height="1"/><rect x="20" y="33" width="1" height="1"/><rect x="23" y="33" width="1" height="1"/><rect x="24" y="33" width="1" height="1"/><rect x="25" y="33" width="1" height="1"/><rect x="26" y="33" width="1" height="1"/><rect x="28" y="33" width="1" height="1"/><rect x="30" y="33" width="1" height="1"/><rect x="34" y="33" width="1" height="1"/><rect x="35" y="33" width="1" height="1"/><rect x="2" y="34" width="1" height="1"/><rect x="4" y="34" width="1" height="1"/><rect x="5" y="34" width="1" height="1"/><rect x="6" y="34" width="1" height="1"/><rect x="8" y="34" width="1" height="1"/><rect x="10" y="34" width="1" height="1"/><rect x="11" y="34" width="1" height="1"/><rect x="12" y="34" width="1" height="1"/><rect x="16" y="34" width="1" height="1"/><rect x="17" y="34" width="1" height="1"/><rect x="18" y="34" width="1" height="1"/><rect x="21" y="34" width="1" height="1"/><rect x="24" y="34" width="1" height="1"/><rect x="27" y="34" width="1" height="1"/><rect x="28" y="34" width="1" height="1"/><rect x="29" y="34" width="1" height="1"/><rect x="30" y="34" width="1" height="1"/><rect x="31" y="34" width="1" height="1"/><rect x="32" y="34" width="1" height="1"/><rect x="33" y="34" width="1" height="1"/><rect x="34" y="34" width="1" height="1"/><rect x="36" y="34" width="1" height="1"/><rect x="38" y="34" width="1" height="1"/><rect x="2" y="35" width="1" height="1"/><rect x="4" y="35" width="1" height="1"/><rect x="5" y="35" width="1" height="1"/><rect x="6" y="35" width="1" height="1"/><rect x="8" y="35" width="1" height="1"/><rect x="10" y="35" width="1" height="1"/><rect x="14" y="35" width="1" height="1"/><rect x="15" y="35" width="1" height="1"/><rect x="16" y="35" width="1" height="1"/><rect x="17" y="35" width="1" height="1"/><rect x="19" y="35" width="1" height="1"/><rect x="20" y="35" width="1" height="1"/><rect x="21" y="35" width="1" height="1"/><rect x="22" y="35" width="1" height="1"/><rect x="24" y="35" width="1" height="1"/><rect x="25" y="35" width="1" height="1"/><rect x="26" y="35" width="1" height="1"/><rect x="27" y="35" width="1" height="1"/><rect x="29" y="35" width="1" height="1"/><rect x="31" y="35" width="1" height="1"/><rect x="32" y="35" width="1" height="1"/><rect x="34" y="35" width="1" height="1"/><rect x="36" y="35" width="1" height="1"/><rect x="38" y="35" width="1" height="1"/><rect x="2" y="36" width="1" height="1"/><rect x="4" y="36" width="1" height="1"/><rect x="5" y="36" width="1" height="1"/><rect x="6" y="36" width="1" height="1"/><rect x="8" y="36" width="1" height="1"/><rect x="10" y="36" width="1" height="1"/><rect x="12" y="36" width="1" height="1"/><rect x="14" y="36" width="1" height="1"/><rect x="17" y="36" width="1" height="1"/><rect x="18" y="36" width="1" height="1"/><rect x="19" y="36" width="1" height="1"/><rect x="24" y="36" width="1" height="1"/><rect x="26" y="36" width="1" height="1"/><rect x="27" y="36" width="1" height="1"/><rect x="28" y="36" width="1" height="1"/><rect x="31" y="36" width="1" height="1"/><rect x="35" y="36" width="1" height="1"/><rect x="36" y="36" width="1" height="1"/><rect x="37" y="36" width="1" height="1"/><rect x="38" y="36" width="1" height="1"/><rect x="2" y="37" width="1" height="1"/><rect x="8" y="37" width="1" height="1"/><rect x="11" y="37" width="1" height="1"/><rect x="14" y="37" width="1" height="1"/><rect x="16" y="37" width="1" height="1"/><rect x="17" y="37" width="1" height="1"/><rect x="20" y="37" width="1" height="1"/><rect x="22" y="37" width="1" height="1"/><rect x="23" y="37" width="1" height="1"/><rect x="25" y="37" width="1" height="1"/><rect x="29" y="37" width="1" height="1"/><rect x="30" y="37" width="1" height="1"/><rect x="31" y="37" width="1" height="1"/><rect x="34" y="37" width="1" height="1"/><rect x="35" y="37" width="1" height="1"/><rect x="38" y="37" width="1" height="1"/><rect x="2" y="38" width="1" height="1"/><rect x="3" y="38" width="1" height="1"/><rect x="4" y="38" width="1" height="1"/><rect x="5" y="38" width="1" height="1"/><rect x="6" y="38" width="1" height="1"/><rect x="7" y="38" width="1" height="1"/><rect x="8" y="38" width="1" height="1"/><rect x="10" y="38" width="1" height="1"/><rect x="12" y="38" width="1" height="1"/><rect x="13" y="38" width="1" height="1"/><rect x="14" y="38" width="1" height="1"/><rect x="17" y="38" width="1" height="1"/><rect x="18" y="38" width="1" height="1"/><rect x="19" y="38" width="1" height="1"/><rect x="24" y="38" width="1" height="1"/><rect x="25" y="38" width="1" height="1"/><rect x="26" y="38" width="1" height="1"/><rect x="27" y="38" width="1" height="1"/><rect x="28" y="38" width="1" height="1"/><rect x="31" y="38" width="1" height="1"/><rect x="34" y="38" width="1" height="1"/><rect x="35" y="38" width="1" height="1"/><rect x="36" y="38" width="1" height="1"/><rect x="37" y="38" width="1" height="1"/><rect x="38" y="38" width="1" height="1"/></g></svg><span style="font-size:7px;font-weight:900;color:#0f172a;letter-spacing:0.04em;margin-top:1px;">AUDIO QR</span></div>
+          <div style="min-width:0;">
+            <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">HistoryStep • Step 6 of 20 • Migrants in Britain, c800–present &amp; Notting Hill, c1948–c1970 • Key Topic 2.2 • Lesson 6</div>
+            <h2>How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?</h2>
+          </div>
         </div>
         <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
-          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Story</button>
-          <button type="button" class="tb-btn" id="btn-mat-blanks" onclick="toggleMatBlanks()">🧠 Fill the Blanks</button>
+          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 6</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
-          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4</button>
+          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
         </div>
       </header>
 
       <div class="mat-grid" id="mat-grid"></div>
 
       <div class="mat-bot">
-        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ The Big Story in One Sentence</strong>
+        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ Key Takeaway &nbsp;•&nbsp; 🎯 Exam Stem: ‘The most important impact of migrants in early modern England (c1500–c1700) was on the cloth industry.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]</strong>
         Across c1500–c1700, Alsatian printer Wynkyn de Worde popularised English books on Fleet Street, artists Hans Holbein, Anthony van Dyck, and Wenceslaus Hollar defined royal portraiture and engraving, and Huguenot and Sephardic investors helped launch the Bank of England in 1694.
       </div>
     </div>
@@ -620,9 +742,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"clash","badge":"Mercantile London Meets","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1 MAY 1517<\/div>\n          <div class=\"sg-title\">Evil May Day Apprentice Riot<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">1,000 London youths smashed Flemish cobbler stalls<\/div>\n        <\/div>\n        <div class=\"sg-connector\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">ROYAL RESPONSE<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">STARK CONTROLS<\/div>\n          <div class=\"sg-title\" style=\"color:#fbbf24;\">Cannon, Gallows &amp; 1598 Closure<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">13 rioters hanged—yet <strong class=\"sg-em\">Elizabeth I<\/strong> shut the German Steelyard in 1598<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Evil May Day to 1598","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#a78bfa;\">1550 Royal Charter<\/div>\n        <div class=\"big-num\" style=\"color:#ffffff;\">London Stranger Churches<\/div>\n        <div class=\"sg-hero-sub\">Austin Friars (Dutch) &amp; Threadneedle St (French) built civic trust<\/div>\n        <div class=\"k-step-reveal sg-action-grid\" data-part=\"1\">\n          <div class=\"sg-action-tile\" style=\"background:rgba(99,102,241,0.14);border:1.5px solid #6366f1;\">\n                <div class=\"sg-kicker\" style=\"color:#a5b4fc;\">1 · WELFARE<\/div>\n                <div class=\"sg-action-title\">Welfare<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#c7d2fe;\">Supported own widows &amp; sick—<strong class=\"sg-em\">zero burden<\/strong> on parish rates.<\/div>\n              <\/div><div class=\"sg-action-tile\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · CROWN SHIELD<\/div>\n                <div class=\"sg-action-title\">Crown Shield<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Privy Council defended artisans and <strong class=\"sg-em\">Charles II<\/strong> gave free 1681 denization.<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Self-Governing Strangers","date":"c1500–c1700","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">Cornelius Vermuyden<\/div>\n        <div class=\"sg-title\">Old &amp; New Bedford Rivers<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Drained Hatfield Chase (1626) &amp; Great Level converting 40,000 acres<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">Mixed Reaction<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Grain Boom vs Fen Tigers<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Dutch celery, carrots &amp; hops thrived while local fishers broke dykes<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Draining the Fens","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">Industrial Leap<\/div>\n        <div class=\"big-num\" style=\"color:#fbbf24;\">New Draperies &amp; Metals<\/div>\n        \n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Textiles:<\/strong> Lighter <strong class=\"sg-em\">bays and says<\/strong> captured sunny Mediterranean markets.<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Heavy &amp; Fine:<\/strong> 500 French Sussex ironmasters, 400 <strong class=\"sg-em\">Keswick copper<\/strong> miners &amp; white rag-paper.<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Draperies, Copper and Cannon","date":"c1500–c1700","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">Print &amp; Canvas<\/div>\n        <div class=\"sg-title\">De Worde, Holbein &amp; Van Dyck<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Fleet Street cheap books &amp; royal Tudor-Stuart portraiture<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1694 Finance<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Bank of England<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Huguenots subscribed £100,000+; <strong class=\"sg-em\">Sir John Houblon<\/strong> first Governor<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Fleet Street to Threadneedle","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">Daily Fare<\/div>\n        <div class=\"big-num\" style=\"color:#6ee7b7;\">Quiet Cultural Traces<\/div>\n        \n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Paper:<\/strong> Henri de Portal’s <strong class=\"sg-em\">1724 Bank of England<\/strong> watermarked note paper.<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Apprentices:<\/strong> English youths eagerly mastered continental glass, silver &amp; watchmaking.<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Transformed Sectors","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">GREAT LEVEL<\/div>\n              <div class=\"sg-strip-title\">40,000 Drained Acres<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Dutch sluices &amp; market gardens fed growing cities<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">FLEET STREET<\/div>\n              <div class=\"sg-strip-title\">800+ Printed Books<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">De Worde &amp; Hollar spread Renaissance art &amp; science<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">THREADNEEDLE ST<\/div>\n              <div class=\"sg-strip-title\">1694 Bank Launch<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Refugee capital &amp; banknote paper built global credit<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Tudor–Stuart Impact","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">PROTECTED AUTONOMY<\/div>\n                <div class=\"sg-tri-title\">Stranger Churches Worked<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Self-funded welfare kept Crown support stronger than guild protests<\/div>\n                \n              <\/div>\n              \n            <\/div><div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LAND &amp; FACTORIES<\/div>\n                <div class=\"sg-tri-title\">Export Engine Built<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">New draperies, Sussex cannon &amp; drained fens diversified England<\/div>\n                \n              <\/div>\n              \n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">FINANCIAL CORE<\/div>\n                <div class=\"sg-tri-title\">City Superpower<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">After 1688, Dutch &amp; Huguenot capital anchored Britain’s global rise<\/div>\n                \n              <\/div>\n              \n            <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"clash","badge":"Mercantile London Meets","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1 MAY 1517<\/div>\n          <div class=\"sg-title\">Evil May Day Apprentice Riot<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">1,000 London youths smashed Flemish cobbler stalls<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">ROYAL RESPONSE<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">STARK CONTROLS<\/div>\n          <div class=\"sg-title\" style=\"color:#fbbf24;\">Cannon, Gallows &amp; 1598 Closure<\/div>\n          <div class=\"sg-sub\" style=\"color:#fde68a;\">13 rioters hanged—yet <strong class=\"sg-em\">Elizabeth I<\/strong> shut the German Steelyard in 1598<\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"hero_actions","badge":"Evil May Day to 1598","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">1550 Royal Charter<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">London Stranger Churches<\/div>\n          <div class=\"sg-hero-sub\">Austin Friars (Dutch) &amp; Threadneedle St (French) built civic trust<\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(99,102,241,0.14);border:1.5px solid #6366f1;\">\n                <div class=\"sg-kicker\" style=\"color:#a5b4fc;\">1 · WELFARE<\/div>\n                <div class=\"sg-action-title\">Welfare<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#c7d2fe;\">Supported own widows &amp; sick—<strong class=\"sg-em\">zero burden<\/strong> on parish rates.<\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:1.5px solid #10b981;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">2 · CROWN SHIELD<\/div>\n                <div class=\"sg-action-title\">Crown Shield<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#a7f3d0;\">Privy Council defended artisans and <strong class=\"sg-em\">Charles II<\/strong> gave free 1681 denization.<\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Self-Governing Strangers","date":"c1500–c1700","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">Cornelius Vermuyden<\/div>\n        <div class=\"sg-title\">Old &amp; New Bedford Rivers<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Drained Hatfield Chase (1626) &amp; Great Level converting 40,000 acres<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n        <div class=\"sg-kicker\" style=\"color:#fca5a5;\">Mixed Reaction<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Grain Boom vs Fen Tigers<\/div>\n        <div class=\"sg-sub\" style=\"color:#fecaca;\">Dutch celery, carrots &amp; hops thrived while local fishers broke dykes<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Draining the Fens","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#fbbf24;\">Industrial Leap<\/div>\n          <div class=\"big-num\" style=\"color:#fbbf24;\">New Draperies &amp; Metals<\/div>\n          \n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Textiles:<\/strong> Lighter <strong class=\"sg-em\">bays and says<\/strong> captured sunny Mediterranean markets.<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#fbbf24;\"><\/span><span><strong class=\"sg-em\">Heavy &amp; Fine:<\/strong> 500 French Sussex ironmasters, 400 <strong class=\"sg-em\">Keswick copper<\/strong> miners &amp; white rag-paper.<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Draperies, Copper and Cannon","date":"c1500–c1700","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">Print &amp; Canvas<\/div>\n        <div class=\"sg-title\">De Worde, Holbein &amp; Van Dyck<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Fleet Street cheap books &amp; royal Tudor-Stuart portraiture<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">+<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">1694 Finance<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Bank of England<\/div>\n        <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Huguenots subscribed £100,000+; <strong class=\"sg-em\">Sir John Houblon<\/strong> first Governor<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_bullets","badge":"Fleet Street to Threadneedle","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">Daily Fare<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">Quiet Cultural Traces<\/div>\n          \n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Paper:<\/strong> Henri de Portal’s <strong class=\"sg-em\">1724 Bank of England<\/strong> watermarked note paper.<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Apprentices:<\/strong> English youths eagerly mastered continental glass, silver &amp; watchmaking.<\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"strip3","badge":"Transformed Sectors","date":"c1500–c1700","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-strip-row k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">GREAT LEVEL<\/div>\n              <div class=\"sg-strip-title\">40,000 Drained Acres<\/div>\n              <div class=\"sg-sub\" style=\"color:#bae6fd;\">Dutch sluices &amp; market gardens fed growing cities<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div class=\"sg-kicker\" style=\"color:#fbbf24;\">FLEET STREET<\/div>\n              <div class=\"sg-strip-title\">800+ Printed Books<\/div>\n              <div class=\"sg-sub\" style=\"color:#fde68a;\">De Worde &amp; Hollar spread Renaissance art &amp; science<\/div>\n            <\/div><div class=\"sg-strip-row k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">THREADNEEDLE ST<\/div>\n              <div class=\"sg-strip-title\">1694 Bank Launch<\/div>\n              <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Refugee capital &amp; banknote paper built global credit<\/div>\n            <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Tudor–Stuart Impact","date":"c1500–c1700","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">PROTECTED AUTONOMY<\/div>\n                <div class=\"sg-tri-title\">Stranger Churches Worked<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">Self-funded welfare kept Crown support stronger than guild protests<\/div>\n                \n              <\/div>\n              \n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">LAND &amp; FACTORIES<\/div>\n                <div class=\"sg-tri-title\">Export Engine Built<\/div>\n                <div class=\"sg-sub\" style=\"color:#fde68a;\">New draperies, Sussex cannon &amp; drained fens diversified England<\/div>\n                \n              <\/div>\n              \n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">FINANCIAL CORE<\/div>\n                <div class=\"sg-tri-title\">City Superpower<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">After 1688, Dutch &amp; Huguenot capital anchored Britain’s global rise<\/div>\n                \n              <\/div>\n              \n            <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"1517–1598","num":"Evil May Day & Closing Steelyard","lbl":"1 May 1517 Evil May Day Riot & 1598 Steelyard Closure","img":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","html":"Studying the <strong>experience of migrants in England<\/strong> reveals flashpoints with the <strong>existing population<\/strong>: 1,000 apprentices looted foreign homes on <strong>Evil May Day (1517)<\/strong>, and Elizabeth I closed the Hanseatic Steelyard in 1598."},{"beatIdx":3,"date":"1550–1709","num":"Stranger Churches & Royal Backing","lbl":"1550 Stranger Churches Charter & Self-Funded Poor Relief","img":"/images/migrants_britain/l06_src_d_visscher_thames_panorama.jpg","html":"Constructive <strong>relations with the authorities<\/strong> rested on 1550 <strong>Stranger Churches<\/strong> such as London’s Dutch Church at Austin Friars, where elders funded their own poor relief and trained English apprentices."},{"beatIdx":4,"date":"1626–1650s","num":"Vermuyden & Fenland Drainage","lbl":"40,000+ Fenland Acres Reclaimed by Vermuyden’s Team","img":"/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg","html":"The <strong>impact of migrants in England<\/strong> transformed <strong>agriculture<\/strong>: Dutch engineer <strong>Cornelius Vermuyden<\/strong> drained Hatfield Chase and the East Anglian Fens, while Low Countries market-gardeners introduced new crops."},{"beatIdx":5,"date":"c1540–1700","num":"New Draperies, Mining & Ironwork","lbl":"New Draperies, Keswick Copper, Wealden Iron & Portal Paper","img":"/images/migrants_britain/cinema/mb_l06_blaeu_isle_of_ely_1648.jpg","html":"Across <strong>industry<\/strong> and <strong>trade<\/strong>, Strangers wove lighter ‘new draperies’, 400 German miners extracted Keswick copper, French ironmasters cast Wealden cannon, and Huguenot Henri de Portal made banknote paper."},{"beatIdx":6,"date":"c1500–1700","num":"Printing, Art & Bank of England","lbl":"800+ Books by Wynkyn de Worde + 1694 Bank of England","img":"/images/migrants_britain/cinema/mb_l07_weaver_loom_1568.png","html":"Migrants reshaped <strong>culture<\/strong> and <strong>trade<\/strong>: printer <strong>Wynkyn de Worde<\/strong> established Fleet Street publishing, Holbein and Van Dyck transformed royal art, and Huguenot Sir John Houblon led the 1694 Bank of England."},{"beatIdx":7,"date":"Exam Link • KT 2.2","num":"KT 2.2 Exam Link","lbl":"Paper 1 Section B • Q3 (4m) + Q5 (16m+4 SPaG)","img":"/images/migrants_britain/cinema/mb_l06_printing_press_1568.png","html":"For Paper 1 Section B (1HI0/13), connect <strong>Evil May Day, Guild Jealousy & Closing the Steelyard<\/strong> through to <strong>Printing, Court Art, Science & the Bank of England<\/strong> using precise change-and-continuity comparisons and causal factors."}];
-    const TOUR_DATA = {"unitId":"migrants_britain","lessonId":"lesson_6","coverImage":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/migrants_britain/l06_cinema.mp3?v=7037acee","durationSec":179.7,"beats":[{"id":"b0","label":"1. Mercantile London Meets","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","caption":"Wenceslaus Hollar’s 1644 etching of London’s bustling Royal Exchange courtyard.","sourceTag":"Archival Etching","sourceMeta":"Wenceslaus Hollar • 1644","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":13.37,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":48,"subtitle":"Between c1500 and 1700, how did English authorities manage anti-alien anger—and how deeply did newcomers transform farming, industry, and banking?"},{"id":"b1","label":"2. Cosmopolitan Exchange","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","caption":"Detail of cloaked foreign and English merchants bargaining beneath the Exchange arcades.","sourceTag":"Courtyard Detail","sourceMeta":"Royal Exchange, Cornhill • 1644","graphicIdx":0,"graphicPart":null,"startSec":13.37,"durSec":14.94,"isPullBack":false,"scale":1.62,"driftScale":null,"originX":50,"originY":60,"subtitle":"Zoom onto the crowded courtyard floor. Beneath Italianate arcades financed by Sir Thomas Gresham, Dutch, Spanish, French, and English traders jostle daily in London’s global marketplace."},{"id":"b2","label":"3. Evil May Day to 1598","speaker":"Historian","voiceKey":"male_historian","image":"/images/migrants_britain/l06_src_d_visscher_thames_panorama.jpg","caption":"Claes Jansz Visscher’s panoramic view across Tudor and early Stuart London wharves.","sourceTag":"Riverfront Print","sourceMeta":"Visscher • 1616","graphicIdx":1,"graphicPart":null,"startSec":28.31,"durSec":21.43,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"Street relations swung sharply. After an Easter sermon blamed foreigners for high prices, 1,000 apprentices smashed Flemish stalls on Evil May Day 1517; royal cannon halted them and thirteen hanged. Later, trade rivalry led Elizabeth I to close Germany’s Steelyard in 1598.","midImage":"/images/migrants_britain/l02_b4_london_steelyard_engraving.jpg","midAtFrac":0.56,"midCaption":"The walled German Hanseatic Steelyard compound shut by Elizabeth I in 1598.","midSourceTag":"Closed Depot","midSourceMeta":"Thames Steelyard • Closed 1598"},{"id":"b3","label":"4. Self-Governing Strangers","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg","caption":"Flint and timber courtyard of Strangers’ Hall in Norwich where Flemish civic elders gathered.","sourceTag":"Historic Hall","sourceMeta":"Norwich • 16th Century","graphicIdx":2,"graphicPart":null,"startSec":49.74,"durSec":23.55,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":46,"subtitle":"By contrast, authorities shielded Protestant refugees. Edward VI’s 1550 charter founded Dutch Austin Friars and French Threadneedle Street Stranger Churches. Elders policed conduct and funded their own poor—meaning zero parish tax drain, so Privy Councillors repeatedly overruled angry native guilds."},{"id":"b4","label":"5. Draining the Fens","speaker":"Historian","voiceKey":"male_historian","image":"/images/migrants_britain/cinema/mb_l06_blaeu_isle_of_ely_1648.jpg","caption":"Engraved map of Cambridgeshire and the Isle of Ely tracing straight cut drainage channels.","sourceTag":"Fenland Map","sourceMeta":"Isle of Ely Cartography • 18th Century","graphicIdx":3,"graphicPart":null,"startSec":73.29,"durSec":22.32,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"Dutch engineer Cornelius Vermuyden transformed eastern agriculture. Hired at Hatfield Chase (1626) and the Great Level, his Dutch, Walloon, and Scots teams cut straight Bedford Rivers turning 40,000 bog acres into wheatfields—though dispossessed “Fen Tigers” broke dykes in protest.","midImage":"/images/migrants_britain/l06_b3_hatfield_chase_drainage_map_1662.jpg","midAtFrac":0.56,"midCaption":"Survey plan showing straight dykes drained by Cornelius Vermuyden across Hatfield Chase.","midSourceTag":"Drainage Survey","midSourceMeta":"Hatfield Chase • 1662"},{"id":"b5","label":"6. Draperies, Copper and Cannon","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/migrants_britain/cinema/mb_l07_weaver_loom_1568.png","caption":"Sixteenth-century broadloom craftsman driving shuttle across warp threads (Jost Amman, 1568).","sourceTag":"Craft Woodcut","sourceMeta":"Jost Amman • 1568","graphicIdx":4,"graphicPart":null,"startSec":95.61,"durSec":22.55,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"Migrant artisans remade industry too. Flemish weavers brought lighter “new draperies”—bays and says—while 500 French ironworkers cast cannon across Kent and Sussex, 400 German miners mined Keswick copper under Daniel Höchstetter, and Lorraine craftsmen introduced clear window glass.","midImage":"/images/migrants_britain/l06_b4_vermuyden_fen_tract_1639.jpg","midAtFrac":0.56,"midCaption":"Title page of Cornelius Vermuyden’s 1642 printed treatise defending Fen drainage.","midSourceTag":"Printed Tract","midSourceMeta":"Sir Cornelius Vermuyden • 1642"},{"id":"b6","label":"7. Fleet Street to Threadneedle","speaker":"Historian","voiceKey":"male_historian","image":"/images/migrants_britain/cinema/mb_l06_printing_press_1568.png","caption":"Woodcut showing type-setters and pressmen pulling freshly inked sheets (Jost Amman, 1568).","sourceTag":"Print Woodcut","sourceMeta":"Jost Amman • 1568","graphicIdx":5,"graphicPart":null,"startSec":118.16,"durSec":20.08,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"Alsatian printer Wynkyn de Worde moved Caxton’s press to Fleet Street in 1500, issuing 800 books, while Holbein and Van Dyck remade art. In 1694 Huguenots invested £100,000 into the new Bank of England under refugee grandson Sir John Houblon.","midImage":"/images/migrants_britain/cinema/mb_l06_bank_of_england_1808.jpg","midAtFrac":0.56,"midCaption":"Great Hall of the Bank of England, launched in 1694 with Huguenot capital.","midSourceTag":"Financial Hall","midSourceMeta":"Pugin & Rowlandson / Met • 1808"},{"id":"b7","label":"8. Three Revolutions Compared","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/migrants_britain/l06_b3_hatfield_chase_drainage_map_1662.jpg","caption":"Fenland sluice channels, printing presses, and Bank of England credit contrasted.","sourceTag":"Comparative Strip","sourceMeta":"c1500–1694","graphicIdx":6,"graphicPart":null,"startSec":138.24,"durSec":14.74,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":48,"subtitle":"Taken together, early modern newcomers transformed far more than luxury shopping. They reclaimed waterlogged shires, revolutionised cheap printing, cast royal ordnance, and laid Britain’s financial foundations.","compareImages":[{"src":"/images/migrants_britain/l06_b3_hatfield_chase_drainage_map_1662.jpg","label":"Marsh to Grain","sub":"40,000 drained acres","tone":"cyan"},{"src":"/images/migrants_britain/cinema/mb_l06_printing_press_1568.png","label":"Knowledge Boom","sub":"800+ affordable books","tone":"gold"},{"src":"/images/migrants_britain/cinema/mb_l06_bank_of_england_1808.jpg","label":"National Credit","sub":"1694 Bank & banknotes","tone":"green"}]},{"id":"b8","label":"9. Mutual Interest Triumphs","speaker":"Historian","voiceKey":"male_historian","image":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","caption":"Royal Exchange merchants illustrating how state protection rewarded skilled economic growth.","sourceTag":"Synthesis Frame","sourceMeta":"Wenceslaus Hollar • 1644","graphicIdx":7,"graphicPart":null,"startSec":152.98,"durSec":12,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":48,"subtitle":"Apprentices could still erupt when prices spiked, yet Stranger Church welfare and priceless industrial know-how convinced monarchs and MPs alike to back newcomers firmly."},{"id":"b9","label":"10. Zooming Into Kent","speaker":"Close Eye","voiceKey":"female_historian","image":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","caption":"Early modern exchange network narrowing onto Kent’s coastal Cinque Port revival.","sourceTag":"Enquiry Landing","sourceMeta":"c1500–c1700","graphicIdx":7,"graphicPart":null,"startSec":164.98,"durSec":14.68,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":48,"subtitle":"To see how Stranger Churches, new draperies, and local retail rivalries played out face-to-face on cobbled streets, step straight into sixteenth-century Sandwich and Canterbury."}]};
+    const TOUR_DATA = {"unitId":"migrants_britain","lessonId":"lesson_6","stepNum":6,"stepTotal":20,"lessonIndex":5,"examQuestionId":null,"examMarks":16,"examStem":"‘The most important impact of migrants in early modern England (c1500–c1700) was on the cloth industry.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]","coverImage":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/migrants_britain/l06_cinema.mp3?v=8d6eef88","durationSec":138.9,"beats":[{"id":"b0","label":"1. Mercantile London Meets","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","caption":"Wenceslaus Hollar’s 1644 etching of London’s bustling Royal Exchange courtyard.","sourceTag":"Archival Etching","sourceMeta":"Wenceslaus Hollar • 1644","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":9.49,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":48,"subtitle":"Early modern England, from around 1500 to 1700. How did rulers curb street riots while migrants reshaped farming, craft, and banking?"},{"id":"b1","label":"2. Cosmopolitan Exchange","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","caption":"Detail of cloaked foreign and English merchants bargaining beneath the Exchange arcades.","sourceTag":"Courtyard Detail","sourceMeta":"Royal Exchange, Cornhill • 1644","graphicIdx":0,"graphicPart":null,"startSec":9.49,"durSec":15.25,"isPullBack":false,"scale":1.62,"driftScale":null,"originX":50,"originY":60,"subtitle":"Under the arches of Wenceslaus Hollar’s 1644 Royal Exchange, Dutch, Spanish, French, and English traders struck daily bargains. Sir Thomas Gresham’s courtyard made London a hub of European merchants and master crafts."},{"id":"b2","label":"3. Evil May Day to 1598","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/migrants_britain/l06_src_d_visscher_thames_panorama.jpg","caption":"Claes Jansz Visscher’s panoramic view across Tudor and early Stuart London wharves.","sourceTag":"Riverfront Print","sourceMeta":"Visscher • 1616","graphicIdx":1,"graphicPart":null,"startSec":24.74,"durSec":16.89,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"Street feelings swung sharply. On Evil May Day 1517, 1,000 apprentices smashed Flemish cobbler stalls after an angry sermon. Royal cannon stopped them, and thirteen hanged. Trade rivalry later made Elizabeth I shut Germany’s Steelyard in 1598.","midImage":"/images/migrants_britain/l02_b4_london_steelyard_engraving.jpg","midAtFrac":0.56,"midCaption":"The walled German Hanseatic Steelyard compound shut by Elizabeth I in 1598.","midSourceTag":"Closed Depot","midSourceMeta":"Thames Steelyard • Closed 1598"},{"id":"b3","label":"4. Self-Governing Strangers","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg","caption":"Flint and timber courtyard of Strangers’ Hall in Norwich where Flemish civic elders gathered.","sourceTag":"Historic Hall","sourceMeta":"Norwich • 16th Century","graphicIdx":2,"graphicPart":null,"startSec":41.63,"durSec":14.78,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":46,"subtitle":"Monarchs shielded Protestant refugees instead. Edward VI’s 1550 charter opened Dutch Austin Friars and French Threadneedle Street churches. Elders policed conduct and paid their own poor relief, winning Privy Council backing."},{"id":"b4","label":"5. Draining the Fens","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/migrants_britain/cinema/mb_l06_blaeu_isle_of_ely_1648.jpg","caption":"Engraved map of Cambridgeshire and the Isle of Ely tracing straight cut drainage channels.","sourceTag":"Fenland Map","sourceMeta":"Isle of Ely Cartography • 18th Century","graphicIdx":3,"graphicPart":null,"startSec":56.41,"durSec":14.52,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"Dutch engineer Cornelius Vermuyden reshaped eastern farming. At Hatfield Chase in 1626 and the Great Level, Dutch, Walloon, and Scots crews drained 40,000 bog acres into wheatfields. Angry Fen Tigers broke dykes in protest.","midImage":"/images/migrants_britain/l06_b3_hatfield_chase_drainage_map_1662.jpg","midAtFrac":0.56,"midCaption":"Survey plan showing straight dykes drained by Cornelius Vermuyden across Hatfield Chase.","midSourceTag":"Drainage Survey","midSourceMeta":"Hatfield Chase • 1662"},{"id":"b5","label":"6. Draperies, Copper and Cannon","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/migrants_britain/cinema/mb_l07_weaver_loom_1568.png","caption":"Sixteenth-century broadloom craftsman driving shuttle across warp threads (Jost Amman, 1568).","sourceTag":"Craft Woodcut","sourceMeta":"Jost Amman • 1568","graphicIdx":4,"graphicPart":null,"startSec":70.93,"durSec":17.43,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"Migrant craft remade industry too. Flemish weavers brought “new draperies” called bays and says, while 500 French Sussex ironmasters cast cannon. Four hundred German miners dug Keswick copper under Daniel Höchstetter, and Lorraine masters made clear glass.","midImage":"/images/migrants_britain/l06_b4_vermuyden_fen_tract_1639.jpg","midAtFrac":0.56,"midCaption":"Title page of Cornelius Vermuyden’s 1642 printed treatise defending Fen drainage.","midSourceTag":"Printed Tract","midSourceMeta":"Sir Cornelius Vermuyden • 1642"},{"id":"b6","label":"7. Fleet Street to Threadneedle","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/migrants_britain/cinema/mb_l06_printing_press_1568.png","caption":"Woodcut showing type-setters and pressmen pulling freshly inked sheets (Jost Amman, 1568).","sourceTag":"Print Woodcut","sourceMeta":"Jost Amman • 1568","graphicIdx":5,"graphicPart":null,"startSec":88.36,"durSec":16.03,"isPullBack":false,"scale":1.13,"driftScale":1.14,"originX":50,"originY":48,"subtitle":"Printer Wynkyn de Worde moved Caxton’s press to Fleet Street in 1500, printing 800 affordable books. Holbein and Van Dyck transformed court art. In 1694 Huguenots put £100,000 into the new Bank of England under governor Sir John Houblon.","midImage":"/images/migrants_britain/cinema/mb_l06_bank_of_england_1808.jpg","midAtFrac":0.56,"midCaption":"Great Hall of the Bank of England, launched in 1694 with Huguenot capital.","midSourceTag":"Financial Hall","midSourceMeta":"Pugin & Rowlandson / Met • 1808"},{"id":"b7","label":"8. Three Revolutions Compared","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/migrants_britain/l06_src_a_dutch_church_austin_friars.jpg","caption":"Austin Friars Dutch Stranger Church in London, founded under Edward VI’s 1550 charter.","sourceTag":"Comparative Strip","sourceMeta":"Austin Friars, London · CC BY 2.0","graphicIdx":6,"graphicPart":null,"startSec":104.39,"durSec":12.43,"isPullBack":false,"scale":1.12,"driftScale":null,"originX":50,"originY":48,"subtitle":"Pair Austin Friars Stranger Church with drained Fenland sluices and Bank of England credit. Newcomers turned soggy fens into grain, spread cheap print, and built Britain’s money power.","compareImages":[{"src":"/images/migrants_britain/l06_b3_hatfield_chase_drainage_map_1662.jpg","label":"Marsh to Grain","sub":"40,000 drained acres","tone":"cyan"},{"src":"/images/migrants_britain/cinema/mb_l06_printing_press_1568.png","label":"Knowledge Boom","sub":"800+ affordable books","tone":"gold"},{"src":"/images/migrants_britain/cinema/mb_l06_bank_of_england_1808.jpg","label":"National Credit","sub":"1694 Bank & banknotes","tone":"green"}]},{"id":"b8","label":"9. Mutual Interest Triumphs","speaker":"Presenter B","voiceKey":"rev_male_modern_gb","image":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","caption":"Royal Exchange merchants illustrating how state protection rewarded skilled economic growth.","sourceTag":"Synthesis Frame","sourceMeta":"Wenceslaus Hollar • 1644","graphicIdx":7,"graphicPart":null,"startSec":116.82,"durSec":9.82,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":48,"subtitle":"Apprentices still rioted when bread prices spiked. Yet self-funded Stranger Churches and vital craft skills convinced kings and MPs to defend newcomers."},{"id":"b9","label":"10. Zooming Into Kent","speaker":"Presenter A","voiceKey":"rev_female_scottish_gb","image":"/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg","caption":"Early modern exchange network narrowing onto Kent’s coastal Cinque Port revival.","sourceTag":"Enquiry Landing","sourceMeta":"c1500–c1700","graphicIdx":7,"graphicPart":null,"startSec":126.64,"durSec":12.24,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":48,"subtitle":"To watch those Stranger Churches and looms work face-to-face on cobbled lanes, we turn to Kent. Two struggling ports, Sandwich and Canterbury, were about to be reborn."}]};
     const QC = [{"q":"How did Edward VI’s 1550 Stranger Church charter prevent Protestant refugees from burdening English parish relief?","opts":["It banned refugees from owning looms or buying food inside city walls.","Stranger elders policed conduct, settled disputes, and collected charity to fund their own sick, widows, and orphans.","It sent all foreign artisans directly to drain Hatfield Chase in Yorkshire."],"ans":1,"fb":"Stranger Church elders in Austin Friars and Threadneedle Street governed conduct and funded their own poor relief without touching parish rates."},{"q":"Why did local English “Fen Tigers” sabotage Cornelius Vermuyden’s Dutch drainage dykes in the 1630s–50s?","opts":["They lost traditional common fishing, wildfowling, and summer grazing when marshes were converted into enclosed grain fields.","Dutch engineers refused to hire Scottish labourers on the Bedford Rivers.","King Charles I ordered every windmill in Cambridgeshire dismantled."],"ans":0,"fb":"While Vermuyden turned 40,000 marsh acres into arable grain land, dispossessed “Fen Tigers” saw common fishing and grazing vanish."},{"q":"Which landmark British institution opened in 1694 with over £100,000 in Huguenot investment and Sir John Houblon as first Governor?","opts":["The Royal African Company","The London Steelyard","The Bank of England"],"ans":2,"fb":"Refugee grandson Sir John Houblon served as the first Governor of the Bank of England (1694), backed by over £100,000 of Huguenot capital."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -652,6 +774,7 @@
     const tvCanvas = document.getElementById('tv-canvas');
     const kBadge = document.getElementById('k-badge');
     const kDate = document.getElementById('k-date');
+    const nowChapterEl = document.getElementById('now-chapter');
     const photoStage = document.getElementById('photo-stage');
     const photoFgA = document.getElementById('photo-fg-a');
     const photoFgB = document.getElementById('photo-fg-b');
@@ -664,22 +787,117 @@
     const dotsWrap = document.getElementById('beat-dots');
     const endChoices = document.getElementById('end-choices');
     const loupeEl = document.getElementById('cinema-loupe');
+    const scrubTrack = document.getElementById('scrub-track');
+    const scrubFill = document.getElementById('scrub-fill');
+    const scrubMeta = document.getElementById('scrub-meta');
+    const upnextBar = document.getElementById('upnext-bar');
+    const upnextText = document.getElementById('upnext-text');
+    const btnNextStep = document.getElementById('btn-next-step');
+    const examFinaleEl = document.getElementById('exam-finale-stage');
+    let finaleCardActive = false;
+
+    const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
+    const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
+    const autoOpenStory = qp.get('autoplay') === '1';
 
     const isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
     const audioUrl = !isLocalHost && String(TOUR_DATA.audio || '').startsWith('/audio/')
-      ? 'https://media.historyrevisionhub.co.uk' + TOUR_DATA.audio
+      ? 'https://media.historystep.co.uk' + TOUR_DATA.audio
       : TOUR_DATA.audio;
 
-    const audio = new Audio(audioUrl);
-    audio.preload = 'auto';
+    const audio = new Audio(hostAudioMode ? '' : audioUrl);
+    if (!hostAudioMode) audio.preload = 'auto';
 
     let currentBeatIdx = -1;
     let currentGraphicIdx = -1;
     let lastRenderedChunk = '';
     let ccEnabled = false;
     let loupeOn = false;
-    const SPEEDS = [1.0, 1.15, 0.9];
+    const SPEEDS = [1.0, 1.15, 1.25, 1.5, 0.9];
     let speedIdx = 0;
+    try {
+      const savedSpd = parseFloat(localStorage.getItem('hh_quick_story_speed_v1') || '1.0');
+      const hitSpd = SPEEDS.indexOf(savedSpd);
+      if (hitSpd >= 0) speedIdx = hitSpd;
+    } catch (_) {}
+
+    let hostState = {
+      currentTime: 0,
+      duration: Number(TOUR_DATA.durationSec || 160),
+      paused: !autoOpenStory,
+      ended: false,
+      playbackRate: SPEEDS[speedIdx],
+    };
+    let reportedWatched = false;
+
+    function postToParent(payload) {
+      try {
+        if (window.parent && window.parent !== window) {
+          const targetOrigin = location.origin && location.origin !== 'null' ? location.origin : '*';
+          window.parent.postMessage(payload, targetOrigin);
+        }
+      } catch (_) {}
+    }
+
+    function sendHostCmd(cmd, value = null) {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-player-cmd', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId, cmd, value });
+        if (cmd === 'cancel-upnext' && upnextBar) upnextBar.classList.remove('is-visible');
+      }
+    }
+
+    function saveLocalAndReportProgress(extra = {}) {
+      const result = {
+        type: 'hh-quick-story-result',
+        unitId: TOUR_DATA.unitId,
+        lessonId: TOUR_DATA.lessonId,
+        watchedToEnd: Boolean(extra.watchedToEnd || reportedWatched),
+        quickCheckScore: typeof extra.quickCheckScore === 'number' ? extra.quickCheckScore : undefined,
+        quickCheckTotal: typeof extra.quickCheckTotal === 'number' ? extra.quickCheckTotal : undefined,
+        timestamp: Date.now(),
+      };
+      try {
+        const key = 'hh_quick_story_progress_v1';
+        const store = JSON.parse(localStorage.getItem(key) || '{}');
+        if (!store[TOUR_DATA.unitId]) store[TOUR_DATA.unitId] = {};
+        const prev = store[TOUR_DATA.unitId][TOUR_DATA.lessonId] || {};
+        store[TOUR_DATA.unitId][TOUR_DATA.lessonId] = {
+          ...prev,
+          watched: Boolean(prev.watched || result.watchedToEnd),
+          ...(typeof result.quickCheckScore === 'number'
+            ? {
+                quickCheckScore: Math.max(Number(prev.quickCheckScore || 0), result.quickCheckScore),
+                quickCheckTotal: result.quickCheckTotal,
+              }
+            : {}),
+          updatedAt: result.timestamp,
+        };
+        localStorage.setItem(key, JSON.stringify(store));
+      } catch (_) {}
+      postToParent(result);
+    }
+
+    function goNextStep() {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-cinema-next-step', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId });
+      }
+    }
+
+    function openStepExamQuestion(ev) {
+      if (window.parent && window.parent !== window && TOUR_DATA.examStem) {
+        if (ev) ev.preventDefault();
+        postToParent({
+          type: 'hh-cinema-open-exam',
+          unitId: TOUR_DATA.unitId,
+          lessonId: TOUR_DATA.lessonId,
+          lessonIndex: TOUR_DATA.lessonIndex,
+          examQuestionId: TOUR_DATA.examQuestionId,
+          examStem: TOUR_DATA.examStem || '',
+        });
+        return false;
+      }
+      return returnToLesson(ev);
+    }
 
     function returnToLesson(ev) {
       try {
@@ -1046,38 +1264,190 @@
       }
     }
 
+    function getPlaybackState() {
+      if (hostAudioMode) return hostState;
+      return {
+        currentTime: audio.currentTime || 0,
+        duration: audio.duration || TOUR_DATA.durationSec || 160,
+        paused: audio.paused,
+        ended: audio.ended,
+        playbackRate: audio.playbackRate || SPEEDS[speedIdx],
+      };
+    }
+
     function renderRollingCaption(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const nextBeat = TOUR_DATA.beats[beatIdx + 1];
-      const nextStart = nextBeat ? nextBeat.startSec : audio.duration || TOUR_DATA.durationSec;
-      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, audio.duration || TOUR_DATA.durationSec);
+      const ps = getPlaybackState();
+      const nextStart = nextBeat ? nextBeat.startSec : ps.duration || TOUR_DATA.durationSec;
+      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, ps.duration || TOUR_DATA.durationSec);
       const sig = `${beatIdx}|${chunkText}`;
       if (sig === lastRenderedChunk) return;
       lastRenderedChunk = sig;
-      const isB = beat.voiceKey === 'male_historian';
+      const isB = /male/i.test(String(beat.voiceKey || ''));
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
+    }
+
+    const _revealThreshCache = new Map();
+    const _STOP_REVEAL_WORDS = new Set([
+      'that', 'this', 'with', 'from', 'into', 'over', 'after', 'before', 'about', 'under',
+      'their', 'there', 'they', 'were', 'when', 'where', 'what', 'which', 'while', 'across',
+      'between', 'behind', 'against', 'through', 'during', 'until', 'every', 'most', 'only',
+      'more', 'less', 'made', 'built', 'turned', 'gave', 'took', 'kept', 'left', 'still',
+      'early', 'late', 'first', 'second', 'third', 'main', 'core', 'keys', 'factor', 'limits',
+      'overhaul', 'party', 'nazi', 'nazis', 'hitler', 'german', 'germans', 'germany', 'weimar',
+      'republic', 'point', 'programme', 'ideology', 'press', 'muscle', 'symbol', 'purchase',
+      'control', 'sidelined', 'demands', 'army', 'guards', 'private', 'tiny', 'club', 'mass',
+      'machine', 'regional', 'sole', 'leader', 'munich', 'berlin', 'rule', 'force', 'power',
+    ]);
+    const _SYNONYM_REVEAL = {
+      newspaper: ['newspaper', 'paper'],
+      paper: ['newspaper', 'paper'],
+      jews: ['jews', 'jewish'],
+      jewish: ['jews', 'jewish'],
+      parade: ['parade', 'marching', 'marched', 'columns'],
+      marching: ['marching', 'marched', 'parade', 'columns'],
+      bavaria: ['bavaria', 'bavarian'],
+      bavarian: ['bavaria', 'bavarian'],
+      versailles: ['versailles'],
+      citizenship: ['citizenship'],
+      freikorps: ['freikorps', 'ex-soldiers'],
+      beobachter: ['beobachter', 'newspaper', 'völkischer', 'volkischer'],
+      takeover: ['takeover', 'dictator', 'führerprinzip'],
+    };
+
+    function _extractTokens(str) {
+      const words = (String(str || '').toLowerCase().match(/[a-z0-9äöüß]+/g) || []);
+      const out = [];
+      for (const w of words) {
+        if (/^(?:1[0-9]{3}|20[0-9]{2})$/.test(w)) {
+          out.push(w);
+        } else if (w.length >= 4 && !_STOP_REVEAL_WORDS.has(w)) {
+          out.push(w);
+        }
+      }
+      return out;
+    }
+
+    function _findEarliestTokenFrac(subLower, tokens) {
+      if (!subLower || !tokens.length) return -1;
+      let bestIdx = Infinity;
+      for (const tok of tokens) {
+        const candidates = _SYNONYM_REVEAL[tok] || [tok];
+        for (const c of candidates) {
+          const hit = subLower.indexOf(c);
+          if (hit >= 0 && hit < bestIdx) bestIdx = hit;
+        }
+      }
+      if (!Number.isFinite(bestIdx)) return -1;
+      const raw = bestIdx / Math.max(1, subLower.length) - 0.035;
+      return Math.max(0.10, Math.min(0.84, raw));
+    }
+
+    function getRevealThresholdsForBeat(beatIdx) {
+      const cacheKey = `${currentGraphicIdx}:${beatIdx}`;
+      if (_revealThreshCache.has(cacheKey)) return _revealThreshCache.get(cacheKey);
+      const beat = TOUR_DATA.beats[beatIdx] || {};
+      const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
+      const subLower = String(beat.subtitle || '').toLowerCase();
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
+      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const is3Part = gType === 'verdict3' || gType === 'strip3' || gType === 'hero_actions';
+      const partEls = Array.from(tvCanvas.querySelectorAll('.k-step-reveal')).filter((el) => el.dataset.part !== 'finale');
+
+      const map = new Map();
+      map.set(0, 0);
+      let prevT = 0;
+
+      const sortedParts = partEls
+        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
+        .filter((x) => x.part >= 1)
+        .sort((a, b) => a.part - b.part);
+
+      for (const { part, el } of sortedParts) {
+        if (map.has(part)) continue;
+        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
+        let frac = _findEarliestTokenFrac(subLower, headTokens);
+        if (frac < 0) {
+          const fullTokens = _extractTokens(el.textContent);
+          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        }
+        if (frac < 0) {
+          if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
+          else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
+          else frac = Math.min(0.48, midFrac);
+        }
+        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        map.set(part, finalFrac);
+        prevT = finalFrac;
+      }
+
+      const finaleFrac = is3Part ? Math.min(0.84, Math.max(0.70, prevT + 0.14)) : 0.70;
+      const result = { parts: map, finale: finaleFrac };
+      _revealThreshCache.set(cacheKey, result);
+      return result;
     }
 
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
-      const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
+      const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
-      const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
+      const lastIdx = TOUR_DATA.beats.length - 1;
+      const isLastBeat = beatIdx >= lastIdx;
+      const isPenultimateBeat = beatIdx === lastIdx - 1;
+      const hasTwoBeatVerdict =
+        gType === 'verdict3' &&
+        TOUR_DATA.beats.length >= 2 &&
+        Number(TOUR_DATA.beats[lastIdx - 1]?.graphicIdx) === Number(TOUR_DATA.beats[lastIdx]?.graphicIdx);
       const isEstablishing = beat.id === 'b0';
+      const sched = getRevealThresholdsForBeat(beatIdx);
+
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
-        const part = Number(el.dataset.part || 0);
-        if (isLastBeat) {
-          el.classList.add('is-lit');
-        } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0);
-        } else if (isEstablishing) {
-          el.classList.toggle('is-lit', part === 0);
-        } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= 0.34);
+        const partAttr = el.dataset.part;
+        if (partAttr === 'finale') {
+          const finaleCut = hasTwoBeatVerdict ? sched.finale : 0.12;
+          el.classList.toggle('is-lit', isLastBeat && prog >= finaleCut);
+          return;
         }
+        const part = Number(partAttr || 0);
+        if (part === 0) {
+          el.classList.toggle('is-lit', true);
+          return;
+        }
+        if (isEstablishing || (hasTwoBeatVerdict && isPenultimateBeat)) {
+          el.classList.toggle('is-lit', false);
+          return;
+        }
+        const cutoff = sched.parts.has(part) ? sched.parts.get(part) : 0.45;
+        el.classList.toggle('is-lit', prog >= cutoff);
       });
+
+      const showFinale =
+        Boolean(examFinaleEl) &&
+        isLastBeat &&
+        (prog >= (hasTwoBeatVerdict ? sched.finale : 0.68) || Boolean(getPlaybackState().ended));
+      if (showFinale !== finaleCardActive) {
+        finaleCardActive = showFinale;
+        examFinaleEl.classList.toggle('is-visible', showFinale);
+        if (showFinale) {
+          if (photoSourceTag) {
+            photoSourceTag.textContent = TOUR_DATA.examStem ? 'EXAM TRANSFER' : 'QUICK CHECK';
+          }
+          if (photoSourceMeta) {
+            const subLabel = TOUR_DATA.examStem
+              ? (TOUR_DATA.examMarks ? `${TOUR_DATA.examMarks} Marks • Tap Card to Practise` : 'Tap Card to Practise')
+              : 'Tap Card to Test Recall';
+            photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
+            photoSourceMeta.firstChild.textContent = subLabel;
+          }
+        } else {
+          syncPhotoHeaderAndCap(beat, activePhotoVariant === 'mid');
+        }
+      }
     }
 
     function applyBeat(idx, currentTime = 0, opts = {}) {
@@ -1086,6 +1456,8 @@
       const instant = Boolean(opts.instant);
       const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
       currentBeatIdx = idx;
+
+      if (nowChapterEl) nowChapterEl.textContent = 'Now: ' + (beat.label || `Beat ${idx + 1}`);
 
       const graphicIdx = Math.min(Number(beat.graphicIdx ?? idx), TOP_GRAPHICS.length - 1);
       if (graphicIdx !== currentGraphicIdx) {
@@ -1096,13 +1468,17 @@
         tvCanvas.innerHTML = topCfg.html;
         autoFitLeftPanel();
       }
-      updateTopStepReveal(idx, currentTime);
 
       renderTriptych(beat);
       const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
       const wantMid = Boolean(beat.midImage) && prog >= Number(beat.midAtFrac ?? 0.58);
       activePhotoVariant = wantMid ? 'mid' : 'main';
+      if (finaleCardActive) {
+        finaleCardActive = false;
+        if (examFinaleEl) examFinaleEl.classList.remove('is-visible');
+      }
       syncPhotoHeaderAndCap(beat, wantMid);
+      updateTopStepReveal(idx, currentTime);
       if (!(Array.isArray(beat.compareImages) && beat.compareImages.length)) {
         transitionPhotoTo(wantMid ? beat.midImage : beat.image, beat, { instant, pullingBack, isMidSwap: wantMid });
       }
@@ -1110,6 +1486,9 @@
       renderRollingCaption(idx, currentTime || beat.startSec);
       Array.from(dotsWrap.children).forEach((d, i) => d.classList.toggle('is-active', i === idx));
       endChoices.classList.toggle('is-visible', idx >= TOUR_DATA.beats.length - 2);
+      if (btnNextStep) {
+        btnNextStep.style.display = hostAudioMode && TOUR_DATA.stepNum < TOUR_DATA.stepTotal ? 'inline-flex' : 'none';
+      }
     }
 
     if (typeof ResizeObserver === 'function' && photoStage) {
@@ -1132,12 +1511,20 @@
     }
 
     function syncPlayUi() {
-      const playing = !audio.paused && !audio.ended;
-      const dur = audio.duration || TOUR_DATA.durationSec || 160;
+      const ps = getPlaybackState();
+      const playing = !ps.paused && !ps.ended;
+      const dur = ps.duration || TOUR_DATA.durationSec || 160;
+      const cur = Math.max(0, Math.min(dur, ps.currentTime || 0));
+      if (scrubFill) scrubFill.style.width = ((cur / Math.max(1, dur)) * 100).toFixed(2) + '%';
+      if (scrubMeta) scrubMeta.textContent = `${fmtMmSs(cur)} / ${fmtMmSs(dur)}`;
       if (playing) {
-        playLbl.textContent = `⏸ ${fmtMmSs(audio.currentTime)} / ${fmtMmSs(dur)}`;
+        playLbl.textContent = `⏸ Pause`;
       } else {
-        playLbl.textContent = audio.ended ? '↻ Replay' : audio.currentTime > 0 ? '▶ Resume' : `▶ Play (${fmtMmSs(dur)})`;
+        playLbl.textContent = ps.ended ? '↻ Replay' : cur > 0 ? '▶ Resume' : `▶ Play Step ${TOUR_DATA.stepNum || 1}`;
+      }
+      if (!reportedWatched && dur > 10 && cur / dur >= 0.85) {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
       }
     }
 
@@ -1157,26 +1544,69 @@
         b.compareImages.forEach((ci) => { const cim = new Image(); cim.src = ci.src; });
       }
     });
+    document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
     syncPlayUi();
+
+    function handleTimeProgress(curTime, isPaused) {
+      let target = 0;
+      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
+        if (curTime >= TOUR_DATA.beats[i].startSec) {
+          target = i;
+          break;
+        }
+      }
+      if (target !== currentBeatIdx) {
+        applyBeat(target, curTime);
+      } else {
+        const curBeat = TOUR_DATA.beats[currentBeatIdx];
+        if (curBeat?.midImage) {
+          const prog = (curTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
+          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
+          const nextVar = wantMid ? 'mid' : 'main';
+          if (nextVar !== activePhotoVariant) {
+            activePhotoVariant = nextVar;
+            syncPhotoHeaderAndCap(curBeat, wantMid);
+            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+          }
+        }
+        if (!isPaused) {
+          renderRollingCaption(currentBeatIdx, curTime);
+          updateTopStepReveal(currentBeatIdx, curTime);
+        }
+      }
+      syncPlayUi();
+    }
 
     function startStory() {
       document.body.dataset.view = 'story';
-      audio.currentTime = 0;
       currentBeatIdx = -1;
       currentGraphicIdx = -1;
       lastRenderedChunk = '';
+      if (upnextBar) upnextBar.classList.remove('is-visible');
       applyBeat(0, 0);
-      audio.playbackRate = SPEEDS[speedIdx];
-      audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', 0);
+        sendHostCmd('play');
+      } else {
+        audio.currentTime = 0;
+        audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+        audio.play().catch(() => {});
+      }
     }
 
     function startOrToggle() {
+      if (hostAudioMode) {
+        sendHostCmd('toggle');
+        return;
+      }
       if (audio.paused) {
         if (audio.ended || audio.currentTime === 0) {
           startStory();
           return;
         }
         audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
         audio.play().catch(() => {});
       } else {
         audio.pause();
@@ -1186,59 +1616,102 @@
     function jumpToBeat(idx, opts = {}) {
       if (!TOUR_DATA.beats[idx]) return;
       const b = TOUR_DATA.beats[idx];
-      audio.currentTime = b.startSec;
       lastRenderedChunk = '';
       applyBeat(idx, b.startSec, opts);
-      if (audio.paused && !opts.instant) {
-        audio.playbackRate = SPEEDS[speedIdx];
-        audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', b.startSec);
+        if (!opts.instant && hostState.paused) sendHostCmd('play');
+      } else {
+        audio.currentTime = b.startSec;
+        if (audio.paused && !opts.instant) {
+          audio.playbackRate = SPEEDS[speedIdx];
+          audio.play().catch(() => {});
+        }
       }
+      syncPlayUi();
     }
 
-    audio.addEventListener('timeupdate', () => {
-      if (audio.paused && audio.currentTime === 0) return;
-      let target = 0;
-      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
-        if (audio.currentTime >= TOUR_DATA.beats[i].startSec) {
-          target = i;
-          break;
+    if (scrubTrack) {
+      scrubTrack.addEventListener('click', (e) => {
+        const r = scrubTrack.getBoundingClientRect();
+        const frac = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+        const ps = getPlaybackState();
+        const t = frac * (ps.duration || TOUR_DATA.durationSec || 160);
+        if (hostAudioMode) {
+          hostState.currentTime = t;
+          sendHostCmd('seek', t);
+          handleTimeProgress(t, hostState.paused);
+        } else {
+          audio.currentTime = t;
+          handleTimeProgress(t, audio.paused);
         }
-      }
-      if (target !== currentBeatIdx) {
-        applyBeat(target, audio.currentTime);
-      } else {
-        const curBeat = TOUR_DATA.beats[currentBeatIdx];
-        if (curBeat?.midImage) {
-          const prog = (audio.currentTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
-          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
-          const nextVar = wantMid ? 'mid' : 'main';
-          if (nextVar !== activePhotoVariant) {
-            activePhotoVariant = nextVar;
-            syncPhotoHeaderAndCap(curBeat, wantMid);
-            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+      });
+    }
+
+    if (hostAudioMode) {
+      window.addEventListener('message', (ev) => {
+        if (location.origin && location.origin !== 'null' && ev.origin !== location.origin) return;
+        const msg = ev.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'hh-host-time') {
+          const wasPaused = hostState.paused;
+          hostState = {
+            currentTime: Number(msg.currentTime || 0),
+            duration: Number(msg.duration || TOUR_DATA.durationSec || 160),
+            paused: Boolean(msg.paused),
+            ended: Boolean(msg.ended),
+            playbackRate: Number(msg.playbackRate || SPEEDS[speedIdx]),
+          };
+          const spHit = SPEEDS.indexOf(hostState.playbackRate);
+          if (spHit >= 0) {
+            speedIdx = spHit;
+            document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+          }
+          if (wasPaused !== hostState.paused) {
+            if (hostState.paused) getActiveCam().pause();
+            else getActiveCam().resume();
+          }
+          if (hostState.ended) {
+            reportedWatched = true;
+            saveLocalAndReportProgress({ watchedToEnd: true });
+            getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+            endChoices.classList.add('is-visible');
+            updateTopStepReveal(TOUR_DATA.beats.length - 1, hostState.duration || TOUR_DATA.durationSec || 160);
+          }
+          handleTimeProgress(hostState.currentTime, hostState.paused);
+        } else if (msg.type === 'hh-host-show-upnext') {
+          if (upnextBar && upnextText) {
+            if (msg.visible === false) {
+              upnextBar.classList.remove('is-visible');
+            } else {
+              upnextText.textContent = `Up Next: ${msg.nextTitle || 'Next Step'} (starting in ${msg.secondsLeft ?? 5}s…)`;
+              upnextBar.classList.add('is-visible');
+            }
           }
         }
-        if (!audio.paused) {
-          renderRollingCaption(currentBeatIdx, audio.currentTime);
-          updateTopStepReveal(currentBeatIdx, audio.currentTime);
-        }
-      }
-      syncPlayUi();
-    });
-
-    audio.addEventListener('play', () => {
-      syncPlayUi();
-      getActiveCam().resume();
-    });
-    audio.addEventListener('pause', () => {
-      syncPlayUi();
-      getActiveCam().pause();
-    });
-    audio.addEventListener('ended', () => {
-      syncPlayUi();
-      getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
-      endChoices.classList.add('is-visible');
-    });
+      });
+    } else {
+      audio.addEventListener('timeupdate', () => {
+        if (audio.paused && audio.currentTime === 0) return;
+        handleTimeProgress(audio.currentTime, audio.paused);
+      });
+      audio.addEventListener('play', () => {
+        syncPlayUi();
+        getActiveCam().resume();
+      });
+      audio.addEventListener('pause', () => {
+        syncPlayUi();
+        getActiveCam().pause();
+      });
+      audio.addEventListener('ended', () => {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
+        syncPlayUi();
+        getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+        endChoices.classList.add('is-visible');
+        updateTopStepReveal(TOUR_DATA.beats.length - 1, audio.duration || TOUR_DATA.durationSec || 160);
+      });
+    }
 
     function toggleCc() {
       ccEnabled = !ccEnabled;
@@ -1248,9 +1721,16 @@
 
     function cycleSpeed() {
       speedIdx = (speedIdx + 1) % SPEEDS.length;
-      audio.playbackRate = SPEEDS[speedIdx];
-      if ('preservesPitch' in audio) audio.preservesPitch = true;
-      document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+      const spd = SPEEDS[speedIdx];
+      document.getElementById('btn-speed').textContent = `${spd}×`;
+      try { localStorage.setItem('hh_quick_story_speed_v1', String(spd)); } catch (_) {}
+      if (hostAudioMode) {
+        hostState.playbackRate = spd;
+        sendHostCmd('speed', spd);
+      } else {
+        audio.playbackRate = spd;
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+      }
     }
 
     function toggleLoupe() {
@@ -1278,19 +1758,23 @@
       loupeEl.style.backgroundPosition = `${-(relX * rect.width * zoom - 90)}px ${-(relY * rect.height * zoom - 90)}px`;
     });
 
-    function switchView(view, enableBlanks) {
-      if (view !== 'story') audio.pause();
+    function switchView(view) {
+      if (view !== 'story') {
+        if (hostAudioMode) sendHostCmd('pause');
+        else audio.pause();
+      }
       document.body.dataset.view = view;
       if (view === 'story' && currentBeatIdx < 0) applyBeat(0, 0);
       if (view === 'sheet') {
         fitMat();
-        if (enableBlanks && !blanksOn) toggleMatBlanks();
       }
     }
 
     function stopAllAudio() {
-      audio.pause();
-      audio.currentTime = 0;
+      if (!hostAudioMode) {
+        audio.pause();
+        audio.currentTime = 0;
+      }
     }
     window.stopAllAudio = stopAllAudio;
     if ('serviceWorker' in navigator) {
@@ -1310,48 +1794,15 @@
       else if (e.key.toLowerCase() === 'c') toggleCc();
     });
 
-    let blanksOn = false;
-    function makeCue(str) {
-      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or', 'v.']);
-      return str.trim().split(/\s+/).map((w) => {
-        const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
-        if (!m) return w;
-        const [, pre, core, post] = m;
-        if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
-        return pre + core[0] + '•••' + post;
-      }).join(' ');
-    }
-    function toggleMatBlanks(forceState) {
-      blanksOn = typeof forceState === 'boolean' ? forceState : !blanksOn;
-      document.body.classList.toggle('qs-blanks-active', blanksOn);
-      document.getElementById('btn-mat-blanks').textContent = blanksOn ? '👁 Show Answers' : '🧠 Fill the Blanks';
-      document.querySelectorAll('#mat-grid .m-body strong').forEach((el) => {
-        if (!el.dataset.orig) el.dataset.orig = el.textContent;
-        if (blanksOn) {
-          el.classList.add('qs-blank'); el.classList.remove('is-rev');
-          el.textContent = makeCue(el.dataset.orig);
-        } else {
-          el.classList.remove('qs-blank', 'is-rev');
-          el.textContent = el.dataset.orig;
-        }
-      });
-    }
-    window.setQuickStoryTestMe = (enabled) => {
-      if (enabled) switchView('sheet', true);
-      else toggleMatBlanks(false);
-    };
-    document.addEventListener('click', (e) => {
-      const b = e.target.closest('.qs-blank');
-      if (!b) return;
-      e.stopPropagation();
-      const rev = b.classList.toggle('is-rev');
-      b.textContent = rev ? b.dataset.orig : makeCue(b.dataset.orig);
-    }, true);
-
     let qcI = 0, qcS = 0;
     function openQuickCheck() {
       if (!QC.length) return;
-      audio.pause();
+      if (hostAudioMode) {
+        sendHostCmd('cancel-upnext');
+        sendHostCmd('pause');
+      } else {
+        audio.pause();
+      }
       qcI = 0; qcS = 0; renderQc();
       document.getElementById('qc-modal').classList.add('is-open');
     }
@@ -1378,6 +1829,9 @@
           fb.textContent = item.fb; fb.className = 'qc-fb show';
           nxt.style.display = 'inline-flex';
           nxt.textContent = qcI < QC.length - 1 ? 'Next →' : 'Done ✓';
+          if (qcI >= QC.length - 1) {
+            saveLocalAndReportProgress({ watchedToEnd: true, quickCheckScore: qcS, quickCheckTotal: QC.length });
+          }
         };
         box.appendChild(b);
       });
@@ -1385,6 +1839,11 @@
     function nextQc() {
       if (qcI < QC.length - 1) { qcI++; renderQc(); }
       else closeQuickCheck();
+    }
+
+    if (autoOpenStory) {
+      document.body.dataset.view = 'story';
+      applyBeat(0, 0, { instant: true });
     }
   </script>
 </body>

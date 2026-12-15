@@ -17,7 +17,7 @@
 ## Live Progress Summary
 - **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
 - **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **11 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, 153 lessons) | **19 pending**
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **12 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, `russia_soviet_union`, `crime_punishment`, `migrants_britain`, 173 lessons) | **18 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -34,7 +34,7 @@
 - [x] `usa` — The USA, 1954–75: Conflict at Home and Abroad (16 lessons, `1HI0/33`) — **✅ v3 DONE** (Spoken-Clarity `11.8w/s`, `maxSent` `20`, RA `12.3` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://e348fcb3-2174-406f-a517-9df56d4ac2f9)
 - [x] `russia_soviet_union` — Russia and the Soviet Union, 1917–41 (16 lessons, `1HI0/30`) — **✅ v3 DONE** (Spoken-Clarity `11.2w/s`, `maxSent` `22`, RA `13.6` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://0dda1c66-c9d1-414b-9669-f510cdfa9096)
 - [x] `crime_punishment` — Crime and Punishment in Britain, c.1000–present (20 lessons — split 2 × 10) — **✅ v3 DONE** (Spoken-Clarity `12.5w/s`, `maxSent` `23`, RA `14.0` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://f652f210-f749-4cb4-9dd3-689f6a01bfe9)
-- [ ] `migrants_britain` — Migrants in Britain, c.800–present (20 lessons — split 2 × 10) — **⬜ PENDING v3**
+- [x] `migrants_britain` — Migrants in Britain, c.800–present (20 lessons — split 2 × 10) — **✅ v3 DONE** (Spoken-Clarity `11.9w/s`, `maxSent` `22`, RA `12.6` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://90e188ba-e750-409d-9296-462d852b6a03)
 - [ ] `warfare_british_society` — Warfare and British Society, c.1250–present (22 lessons — split 2 × 11) — **⬜ PENDING v3**
 - [ ] `edexcel_medicine` — Medicine in Britain, c.1250–present (26 lessons — split 2 × 13) — **⬜ PENDING v3**
 
