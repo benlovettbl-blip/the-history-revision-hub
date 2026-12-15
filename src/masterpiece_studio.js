@@ -13,7 +13,11 @@
  */
 
 import { MASTERPIECES_DATA } from './data/masterpieces_data.js';
-import { getLessonsForMasterpiece, PENDING_STUDIO_AUDIO_IDS } from './data/lesson_masterpiece_map.js';
+import {
+  findMasterpieceByImagePath,
+  getLessonsForMasterpiece,
+  PENDING_STUDIO_AUDIO_IDS,
+} from './data/lesson_masterpiece_map.js';
 import { getAssetUrl } from './engine/assets.js';
 import {
   recordGalleryCuratorStamp,
@@ -565,9 +569,35 @@ export function buildDynamicStudioItem(payload) {
   if (!payload) return MASTERPIECES_DATA[0];
   const source = payload.source || null;
   const lesson = payload.lesson || (typeof window !== 'undefined' ? window.currentActiveLesson : null);
-  const rawTitle = (source && source.title) || payload.title || 'Historical Artwork';
-  const cleanTitle = rawTitle.replace(/^Source\s+[A-Z]:\s*/i, '').trim();
-  const image = (source && (source.image || source.url || source.src)) || payload.image || '';
+  const bannerObj =
+    payload.type === 'banner' && lesson && typeof lesson.banner === 'object' ? lesson.banner : null;
+  const rawTitle =
+    (source && source.title) ||
+    payload.title ||
+    (payload.type === 'banner' ? bannerObj?.title || lesson?.title : '') ||
+    'Historical Artwork';
+  const cleanTitle =
+    rawTitle
+      .replace(/^Source\s+[A-Z](?:\s*\([^)]*\))?\s*:\s*/i, '')
+      .replace(/^(?:Enquiry|Lesson)\s*\d+\s*:\s*/i, '')
+      .trim() || 'Historical Artwork';
+  const image =
+    (source && (source.image || source.url || source.src)) ||
+    payload.image ||
+    (payload.type === 'banner'
+      ? bannerObj?.image ||
+        lesson?.banner_image ||
+        lesson?.hero_image ||
+        (typeof lesson?.banner === 'string' ? lesson.banner : '')
+      : '') ||
+    '';
+
+  const indexedHit = image ? findMasterpieceByImagePath(image) : null;
+  if (indexedHit) {
+    const byIndex = MASTERPIECES_DATA.find((m) => m.id === indexedHit.id);
+    if (byIndex) return byIndex;
+  }
+
   const targetBase = image.split('/').pop().toLowerCase().replace(/\.[a-z0-9]+$/, '');
   const existing = MASTERPIECES_DATA.find((m) => {
     if (PENDING_STUDIO_AUDIO_IDS.has(m.id)) return false;
@@ -577,14 +607,19 @@ export function buildDynamicStudioItem(payload) {
   });
   if (existing) return existing;
 
-  const caption = (source && source.caption) || payload.caption || '';
+  const caption =
+    (source && source.caption) ||
+    payload.caption ||
+    (payload.type === 'banner' ? bannerObj?.caption || lesson?.banner_caption || lesson?.hero_caption : '') ||
+    '';
   return {
     id: 'dynamic_' + (targetBase || Date.now()),
+    _isDynamicFallback: true,
     weekTitle: 'Gallery Piece',
     title: cleanTitle,
-    artist: 'Contemporary Artist',
+    artist: (source && source.author) || payload.artist || 'Archival Artwork',
     artistDates: '',
-    date: 'Primary Visual Record',
+    date: (source && source.date) || payload.date || 'Primary Visual Record',
     medium: 'Visual Source',
     location: (source && source.citation) || payload.citation || 'Archival Collection',
     image,
@@ -595,11 +630,7 @@ export function buildDynamicStudioItem(payload) {
       { step: 2, phaseName: 'Evidence', question: 'Turn to your partner: What specific visual detail makes you say that?' },
       { step: 3, phaseName: 'Deeper Layer', question: 'What is the creator hiding, exaggerating, or leaving out?' },
     ],
-    detectiveRiddle: {
-      title: 'Curator’s Secret',
-      riddle: 'Spot the single detail that unlocks the motive behind this image.',
-      reveal: caption || 'Every framing choice directs what the viewer feels first.',
-    },
+    detectiveRiddle: null,
   };
 }
 
@@ -2414,6 +2445,7 @@ export async function openProjectorMode(targetItemOrId) {
 
   const tourId = getMasterpieceTourId(item);
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
+  const isDynamicFallback = Boolean(item._isDynamicFallback || String(item.id || '').startsWith('dynamic_'));
   const isDiptych = tour?.layout === 'diptych' && Boolean(tour?.imageA && tour?.imageB);
   const imgUrl = getAssetUrl(tour?.image || item.image);
   const imgAUrl = getAssetUrl(tour?.imageA || tour?.image || item.image);
@@ -2533,7 +2565,9 @@ export async function openProjectorMode(targetItemOrId) {
           ? `<div class="hrh-cinema-dare" data-cinema-dare style="color:#cbd5e1;font-style:italic;">${solemnPrompt}</div>`
           : dare
             ? `<div class="hrh-cinema-dare" data-cinema-dare>✨ ${dare.prompt}</div>`
-            : `<div class="hrh-cinema-dare" data-cinema-dare>${getGalleryMeta(item).hook}</div>`
+            : isDynamicFallback
+              ? `<div class="hrh-cinema-dare" data-cinema-dare>Examine every detail closely — use Free Zoom to inspect, or click Show Caption for full archival context.</div>`
+              : `<div class="hrh-cinema-dare" data-cinema-dare>${getGalleryMeta(item).hook}</div>`
       }
       <div class="hrh-cinema-caption" aria-live="polite" data-cinema-subtitle></div>
     </div>
@@ -2592,13 +2626,15 @@ export async function openProjectorMode(targetItemOrId) {
       </div>
 
       <details style="border-top:1px solid rgba(255,255,255,0.08);padding-top:8px;">
-        <summary style="cursor:pointer;font-size:0.76rem;font-weight:700;color:#fde68a;">Discussion Prompts &amp; Secret</summary>
+        <summary style="cursor:pointer;font-size:0.76rem;font-weight:700;color:#fde68a;">${isDynamicFallback ? 'Discussion Prompts &amp; Caption' : 'Discussion Prompts &amp; Secret'}</summary>
         <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;font-size:0.76rem;color:#cbd5e1;line-height:1.4;">
           ${(item.starterQuestions || []).map((q, idx) => `<div><strong>${idx + 1}.</strong> ${q.question}</div>`).join('')}
           ${
-            item.detectiveRiddle?.reveal
-              ? `<div style="margin-top:4px;padding-top:6px;border-top:1px dashed rgba(255,255,255,0.12);color:#fde68a;"><strong>Secret:</strong> ${item.detectiveRiddle.reveal}</div>`
-              : ''
+            isDynamicFallback && item.curatorHook
+              ? `<div style="margin-top:4px;padding-top:6px;border-top:1px dashed rgba(255,255,255,0.12);color:#fde68a;"><strong>Caption:</strong> ${escapeHtml(item.curatorHook)}</div>`
+              : item.detectiveRiddle?.reveal
+                ? `<div style="margin-top:4px;padding-top:6px;border-top:1px dashed rgba(255,255,255,0.12);color:#fde68a;"><strong>Secret:</strong> ${item.detectiveRiddle.reveal}</div>`
+                : ''
           }
         </div>
       </details>
@@ -2626,7 +2662,14 @@ export async function openProjectorMode(targetItemOrId) {
             <span>CC</span>
           </button>
         `
-            : `
+            : isDynamicFallback
+              ? `
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" data-reveal-secret>
+            <i class="fa-solid fa-align-left"></i>
+            <span>Show Caption</span>
+          </button>
+        `
+              : `
           <button type="button" class="hrh-cbtn hrh-cbtn-primary" data-reveal-secret>
             <i class="fa-solid fa-sparkles"></i>
             <span>Reveal Curator’s Secret</span>
@@ -3363,11 +3406,21 @@ export async function openProjectorMode(targetItemOrId) {
       shown = !shown;
       dialog.classList.toggle('has-started', shown);
       if (shown && subEl) {
-        subEl.innerHTML = `<span class="hrh-speaker-tag hrh-speaker-a">● Curator’s Secret</span>${item.detectiveRiddle?.reveal || item.curatorHook}`;
+        if (isDynamicFallback) {
+          subEl.innerHTML = `<span class="hrh-speaker-tag hrh-speaker-a">● Archival Caption</span>${escapeHtml(item.curatorHook || 'Examine every detail carefully before forming your judgement.')}`;
+        } else {
+          subEl.innerHTML = `<span class="hrh-speaker-tag hrh-speaker-a">● Curator’s Secret</span>${item.detectiveRiddle?.reveal || item.curatorHook}`;
+        }
       }
-      secretBtn.innerHTML = shown
-        ? `<i class="fa-solid fa-eye-slash"></i><span>Hide Secret</span>`
-        : `<i class="fa-solid fa-sparkles"></i><span>Reveal Curator’s Secret</span>`;
+      if (isDynamicFallback) {
+        secretBtn.innerHTML = shown
+          ? `<i class="fa-solid fa-eye-slash"></i><span>Hide Caption</span>`
+          : `<i class="fa-solid fa-align-left"></i><span>Show Caption</span>`;
+      } else {
+        secretBtn.innerHTML = shown
+          ? `<i class="fa-solid fa-eye-slash"></i><span>Hide Secret</span>`
+          : `<i class="fa-solid fa-sparkles"></i><span>Reveal Curator’s Secret</span>`;
+      }
     };
   }
 
