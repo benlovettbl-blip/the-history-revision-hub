@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">RELIGION MEETS ASTRONOMY</text>
+  <circle cx="176" cy="64" r="14" fill="#f8fafc" stroke="#111827" stroke-width="2"/>
+  <text x="176" y="67" text-anchor="middle" font-size="6.5" font-weight="800" fill="#111827">SUN</text>
+  <line x1="160" y1="74" x2="128" y2="98" stroke="#111827" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <rect x="88" y="64" width="44" height="16" fill="#111827"/>
+  <rect x="70" y="80" width="80" height="18" fill="#e2e8f0" stroke="#111827" stroke-width="1.5"/>
+  <rect x="54" y="98" width="112" height="20" fill="#cbd5e1" stroke="#111827" stroke-width="1.5"/>
+  <rect x="38" y="118" width="144" height="24" fill="#e2e8f0" stroke="#111827" stroke-width="1.5"/>
+  <polygon points="86,142 134,142 122,80 98,80" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
+  <path d="M98 86 L92 98 L98 110 L92 122 L98 134" fill="none" stroke="#111827" stroke-width="3"/>
+  <text x="110" y="158" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">4 × 91 STEPS + TOP = 365 DAYS</text>
+  <rect x="16" y="168" width="188" height="62" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="185" text-anchor="middle" font-size="7.8" font-weight="800" fill="#111827">EQUINOX SHADOW OF KUKULCÁN</text>
+  <text x="110" y="200" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Every March &amp; September 7 triangles of sunlight</text>
+  <text x="110" y="214" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">slide down to the carved serpent head below</text>
+</svg>

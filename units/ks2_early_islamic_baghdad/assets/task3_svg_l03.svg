@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">TESTING INSTEAD OF GUESSING</text>
+  <rect x="16" y="46" width="188" height="88" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="61" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">1. IBN AL-HAYTHAM (LIGHT &amp; SIGHT)</text>
+  <rect x="92" y="72" width="90" height="42" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="92" cy="93" r="3" fill="#111827"/>
+  <line x1="36" y1="82" x2="170" y2="104" stroke="#111827" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <line x1="36" y1="104" x2="170" y2="82" stroke="#111827" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <text x="48" y="76" font-size="6.8" font-weight="800" fill="#111827">Candle</text>
+  <text x="137" y="126" text-anchor="middle" font-size="6.8" font-weight="700" fill="#334155">Dark tent proved straight light rays</text>
+  <rect x="16" y="142" width="188" height="88" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="158" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">2. DOCTOR AL-RAZI (EXPERIMENTS)</text>
+  <rect x="26" y="168" width="76" height="30" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.3"/>
+  <text x="64" y="182" text-anchor="middle" font-size="6.8" font-weight="800" fill="#111827">Fresh Meat Test</text>
+  <text x="64" y="192" text-anchor="middle" font-size="6.5" fill="#475569">Cleanest air site</text>
+  <rect x="116" y="168" width="78" height="30" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.3"/>
+  <text x="155" y="182" text-anchor="middle" font-size="6.8" font-weight="800" fill="#111827">Compare Patients</text>
+  <text x="155" y="192" text-anchor="middle" font-size="6.5" fill="#475569">Notes &amp; evidence</text>
+  <text x="110" y="218" text-anchor="middle" font-size="7" font-weight="700" fill="#111827">Measure, repeat &amp; trust real proof</text>
+</svg>

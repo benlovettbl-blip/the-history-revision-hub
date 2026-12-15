@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -356,7 +382,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 1 of 2</span>
     </div>
     </div>
@@ -373,18 +399,47 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Explain how clever use of geography helped the Greeks at both Thermopylae and Salamis in 480 BC.</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "Even though King Xerxes brought far more soldiers and ships in 480 BC, the Greeks used geography cleverly..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Thermopylae</span> <span class="wb-chip"><span class="wb-box"></span>Leonidas</span> <span class="wb-chip"><span class="wb-box"></span>Strait of Salamis</span> <span class="wb-chip"><span class="wb-box"></span>triremes</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">USING NARROW GEOGRAPHY</text>
+  <rect x="16" y="46" width="188" height="84" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="61" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">1. THERMOPYLAE LAND PASS</text>
+  <polygon points="24,116 48,74 72,116" fill="#cbd5e1" stroke="#111827" stroke-width="1.5"/>
+  <rect x="148" y="88" width="48" height="28" fill="#e2e8f0" stroke="#111827" stroke-width="1.2"/>
+  <text x="172" y="105" text-anchor="middle" font-size="7" font-weight="800" fill="#111827">DEEP SEA</text>
+  <rect x="92" y="96" width="38" height="14" fill="#111827"/>
+  <text x="111" y="106" text-anchor="middle" font-size="6.8" font-weight="800" fill="#ffffff">PHALANX</text>
+  <text x="110" y="83" text-anchor="middle" font-size="6.8" font-weight="700" fill="#334155">Narrow gap blocks large army</text>
+  <rect x="16" y="138" width="188" height="92" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="153" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">2. SALAMIS NARROW STRAIT</text>
+  <path d="M26 164 L194 164 M26 206 L194 206" stroke="#111827" stroke-width="3"/>
+  <rect x="40" y="176" width="32" height="10" rx="2" fill="#111827"/>
+  <rect x="40" y="190" width="32" height="10" rx="2" fill="#111827"/>
+  <text x="56" y="173" text-anchor="middle" font-size="6.5" font-weight="800" fill="#111827">Fast Triremes</text>
+  <rect x="116" y="172" width="48" height="28" rx="3" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+  <text x="140" y="189" text-anchor="middle" font-size="6.8" font-weight="800" fill="#111827">TRAPPED</text>
+  <text x="110" y="220" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Giant Persian ships collide &amp; cannot turn</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: Narrow Bottle-Necks at Thermopylae &amp; Salamis (480 BC)</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Explain how clever use of geography helped the Greeks at both Thermopylae and Salamis in 480 BC.</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "Even though King Xerxes brought far more soldiers and ships in 480 BC, the Greeks used geography cleverly..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Thermopylae</span> <span class="wb-chip"><span class="wb-box"></span>Leonidas</span> <span class="wb-chip"><span class="wb-box"></span>Strait of Salamis</span> <span class="wb-chip"><span class="wb-box"></span>triremes</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +450,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Hoplite in the Phalanx</div>
           <div class="head-prompt">How do heavy bronze shields and narrow passes protect outnumbered Greeks?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Locked together inside our bronze phalanx in a narrow mountain pass, outnumbered Greeks could...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Trireme Oarsman at Salamis</div>
           <div class="head-prompt">How did 170 rowers and narrow straits defeat King Xerxes’ giant Persian fleet?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;In the narrow Strait of Salamis, 170 rowers steered our fast trireme to defeat Persia by...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
@@ -436,7 +491,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 2 of 2</span>
     </div>
     </div>

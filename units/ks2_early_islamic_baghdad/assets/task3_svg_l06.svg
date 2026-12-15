@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">FALL &amp; SURVIVAL OF IDEAS</text>
+  <rect x="16" y="48" width="188" height="72" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="63" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">FEBRUARY 1258: MONGOL SIEGE</text>
+  <text x="110" y="79" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">• Weakened canals &amp; split rulers</text>
+  <text x="110" y="93" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">• Hulagu Khan breached walls (catapults)</text>
+  <text x="110" y="107" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">• Many Baghdad libraries lost in Tigris</text>
+  <line x1="110" y1="120" x2="110" y2="136" stroke="#111827" stroke-width="2"/>
+  <polygon points="104,133 110,141 116,133" fill="#111827"/>
+  <rect x="16" y="142" width="188" height="86" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="158" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">SURVIVAL VIA SPAIN &amp; CAIRO</text>
+  <rect x="26" y="170" width="54" height="28" rx="4" fill="#111827"/>
+  <text x="53" y="187" text-anchor="middle" font-size="7" font-weight="800" fill="#ffffff">TOLEDO</text>
+  <line x1="82" y1="184" x2="134" y2="184" stroke="#111827" stroke-width="2"/>
+  <polygon points="131,178 139,184 131,190" fill="#111827"/>
+  <rect x="140" y="170" width="54" height="28" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+  <text x="167" y="187" text-anchor="middle" font-size="7" font-weight="800" fill="#111827">EUROPE</text>
+  <text x="110" y="216" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Arabic → Latin sparked Europe’s Renaissance</text>
+</svg>

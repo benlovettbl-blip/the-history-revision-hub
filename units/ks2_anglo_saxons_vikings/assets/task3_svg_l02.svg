@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 220 245" width="440" height="490" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">TWO DIRECTIONS OF BELIEF</text>
+  <rect x="18" y="46" width="184" height="58" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="28" y="62" font-size="8.5" font-weight="800" fill="#111827">NORTHERN ROUTE (AD 635)</text>
+  <text x="28" y="75" font-size="7.5" font-weight="700" fill="#334155">Iona &amp; Ireland → Lindisfarne</text>
+  <text x="28" y="88" font-size="7.2" fill="#475569">St Aidan • Simple timber churches</text>
+  <line x1="175" y1="54" x2="175" y2="74" stroke="#111827" stroke-width="2.5"/>
+  <line x1="167" y1="62" x2="183" y2="62" stroke="#111827" stroke-width="2.5"/>
+  <line x1="110" y1="106" x2="110" y2="124" stroke="#111827" stroke-width="2.2"/>
+  <polygon points="104,121 110,129 116,121" fill="#111827"/>
+  <rect x="46" y="130" width="128" height="34" rx="16" fill="#111827"/>
+  <text x="110" y="146" text-anchor="middle" font-size="8.5" font-weight="800" fill="#ffffff">ANGLO-SAXON</text>
+  <text x="110" y="157" text-anchor="middle" font-size="8" font-weight="700" fill="#e2e8f0">KINGDOMS</text>
+  <line x1="110" y1="184" x2="110" y2="168" stroke="#111827" stroke-width="2.2"/>
+  <polygon points="104,171 110,163 116,171" fill="#111827"/>
+  <rect x="18" y="182" width="184" height="50" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
+  <text x="28" y="198" font-size="8.5" font-weight="800" fill="#111827">SOUTHERN ROUTE (AD 597)</text>
+  <text x="28" y="211" font-size="7.5" font-weight="700" fill="#334155">Pope in Rome → Kent (Canterbury)</text>
+  <text x="28" y="224" font-size="7.2" fill="#475569">St Augustine • King Ethelbert</text>
+</svg>

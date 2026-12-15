@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -315,7 +341,7 @@
           <p class="q-item"><strong>1.</strong> Look closely at Source A and its Old English words. What does the Alfred Jewel prove mattered to Alfred besides winning battles?</p>
           <div class="starter-hint">
             <div><strong>Sentence Starter:</strong> "Looking closely at Source A, the gold inscription around the Alfred Jewel proves King Alfred cared deeply about..."</div>
-            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Alfred Jewel</span> <span class="wb-chip"><span class="wb-box"></span>Old English</span> <span class="wb-chip"><span class="wb-box"></span>reading pointer</span> <span class="wb-chip"><span class="wb-box"></span>education</span></div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Alfred Jewel</span> <span class="wb-chip"><span class="wb-box"></span>Old English</span> <span class="wb-chip"><span class="wb-box"></span>reading pointer</span> <span class="wb-chip"><span class="wb-box"></span>court schools</span></div>
           </div>
           <div class="lines-stack">
             <div class="ruled-line"></div>
@@ -356,7 +382,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 1 of 2</span>
     </div>
     </div>
@@ -373,18 +399,45 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">How did King Alfred's clever network of 33 fortified burhs and taller warships stop future Viking raids from overwhelming Wessex?</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "After AD 878, King Alfred made sure Wessex could never be caught off guard again by building..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>burhs</span> <span class="wb-chip"><span class="wb-box"></span>20 miles</span> <span class="wb-chip"><span class="wb-box"></span>Wareham</span> <span class="wb-chip"><span class="wb-box"></span>60-oar warships</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">ALFRED'S TWO-PART DEFENCE</text>
+  <rect x="18" y="46" width="184" height="102" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="61" text-anchor="middle" font-size="8.2" font-weight="800" fill="#111827">1. 33 WALLED BURH TOWNS</text>
+  <rect x="34" y="74" width="48" height="44" fill="#ffffff" stroke="#111827" stroke-width="2.5"/>
+  <line x1="58" y1="74" x2="58" y2="118" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="34" y1="96" x2="82" y2="96" stroke="#94a3b8" stroke-width="1.2"/>
+  <rect x="138" y="74" width="48" height="44" fill="#ffffff" stroke="#111827" stroke-width="2.5"/>
+  <line x1="84" y1="96" x2="136" y2="96" stroke="#111827" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="110" y="90" text-anchor="middle" font-size="7" font-weight="800" fill="#111827">20 MILES</text>
+  <text x="110" y="110" text-anchor="middle" font-size="6.8" font-weight="700" fill="#475569">Beacon + Militia</text>
+  <text x="110" y="138" text-anchor="middle" font-size="7.2" font-weight="700" fill="#334155">Safe refuge within 1 day walk anywhere</text>
+  <rect x="18" y="156" width="184" height="74" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="172" text-anchor="middle" font-size="8.2" font-weight="800" fill="#111827">2. TALLER WESSEX WARSHIPS</text>
+  <path d="M40 198 L180 198 L168 210 L52 210 Z" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <line x1="110" y1="198" x2="110" y2="178" stroke="#111827" stroke-width="2"/>
+  <text x="110" y="223" text-anchor="middle" font-size="7.2" font-weight="700" fill="#334155">60 oars • Built twice as long to guard coast</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: King Alfred’s Defence Network (AD 878–899)</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">How did King Alfred's clever network of 33 fortified burhs and taller warships stop future Viking raids from overwhelming Wessex?</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "After AD 878, King Alfred made sure Wessex could never be caught off guard again by building..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>burhs</span> <span class="wb-chip"><span class="wb-box"></span>20 miles</span> <span class="wb-chip"><span class="wb-box"></span>Wareham</span> <span class="wb-chip"><span class="wb-box"></span>60-oar warships</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +448,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Wessex Builder Under King Alfred</div>
           <div class="head-prompt">How do 33 walled burhs, ships, and English books keep Wessex safe?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;King Alfred’s thirty-three walled burhs and translated books kept Wessex safe by...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Danish Settler in the Danelaw</div>
           <div class="head-prompt">What did your treaty with Alfred give Danish families north of Watling Street?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Under King Alfred’s peace treaty, Danish families living north of Watling Street were able to...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
@@ -436,7 +489,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 2 of 2</span>
     </div>
     </div>

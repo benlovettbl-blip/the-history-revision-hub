@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -356,7 +382,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 1 of 2</span>
     </div>
     </div>
@@ -373,18 +399,57 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Explain BOTH the &quot;push reasons&quot; and &quot;pull reasons&quot; that persuaded Angles, Saxons, and Jutes to cross the North Sea after AD 410.</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "After the Roman legions left in AD 410, Angles, Saxons, and Jutes crossed the North Sea for both push and pull reasons..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>North Sea</span> <span class="wb-chip"><span class="wb-box"></span>Jutland</span> <span class="wb-chip"><span class="wb-box"></span>push reasons</span> <span class="wb-chip"><span class="wb-box"></span>fertile farmland</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff">WHY CROSS THE NORTH SEA?</text>
+  <rect x="14" y="48" width="84" height="120" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="56" y="64" text-anchor="middle" font-size="8.5" font-weight="800" fill="#111827">PUSH REASONS</text>
+  <path d="M22 86 Q34 78 46 86 T70 86 T90 86" fill="none" stroke="#111827" stroke-width="2"/>
+  <path d="M22 98 Q34 90 46 98 T70 98 T90 98" fill="none" stroke="#475569" stroke-width="1.6"/>
+  <text x="56" y="116" text-anchor="middle" font-size="7.5" font-weight="700" fill="#334155">Flooded Coast</text>
+  <polygon points="34,142 56,128 78,142" fill="#e2e8f0" stroke="#111827" stroke-width="1.4"/>
+  <rect x="40" y="142" width="32" height="16" fill="#ffffff" stroke="#111827" stroke-width="1.4"/>
+  <text x="56" y="164" text-anchor="middle" font-size="7.2" font-weight="700" fill="#475569">Crowded Land</text>
+  <rect x="122" y="48" width="84" height="120" rx="6" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+  <text x="164" y="64" text-anchor="middle" font-size="8.5" font-weight="800" fill="#111827">PULL REASONS</text>
+  <path d="M132 108 Q164 88 196 108 L196 122 L132 122 Z" fill="#e2e8f0" stroke="#111827" stroke-width="1.4"/>
+  <line x1="146" y1="98" x2="146" y2="82" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="146" cy="80" r="3" fill="#111827"/>
+  <line x1="164" y1="94" x2="164" y2="76" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="164" cy="74" r="3" fill="#111827"/>
+  <line x1="182" y1="98" x2="182" y2="82" stroke="#111827" stroke-width="1.6"/>
+  <circle cx="182" cy="80" r="3" fill="#111827"/>
+  <text x="164" y="138" text-anchor="middle" font-size="7.5" font-weight="700" fill="#111827">Rich Soil &amp; Rivers</text>
+  <text x="164" y="154" text-anchor="middle" font-size="7.2" font-weight="700" fill="#475569">Weak Roman</text>
+  <text x="164" y="163" text-anchor="middle" font-size="7.2" font-weight="700" fill="#475569">Defences</text>
+  <path d="M98 106 L120 106" stroke="#111827" stroke-width="2.5"/>
+  <polygon points="116,100 124,106 116,112" fill="#111827"/>
+  <rect x="14" y="178" width="192" height="52" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.4"/>
+  <path d="M72 206 Q110 218 148 206 L140 198 L80 198 Z" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
+  <line x1="110" y1="198" x2="110" y2="182" stroke="#111827" stroke-width="1.6"/>
+  <polygon points="110,183 130,192 110,195" fill="#111827"/>
+  <text x="110" y="224" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">NORTH SEA CROSSING (AD 410+)</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: Push &amp; Pull Factors Across the North Sea (c. AD 410)</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Explain BOTH the &quot;push reasons&quot; and &quot;pull reasons&quot; that persuaded Angles, Saxons, and Jutes to cross the North Sea after AD 410.</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "After the Roman legions left in AD 410, Angles, Saxons, and Jutes crossed the North Sea for both push and pull reasons..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>North Sea</span> <span class="wb-chip"><span class="wb-box"></span>Jutland</span> <span class="wb-chip"><span class="wb-box"></span>push reasons</span> <span class="wb-chip"><span class="wb-box"></span>fertile farmland</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +460,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Angle or Saxon Farming Settler</div>
           <div class="head-prompt">Why did your family leave flooded coastlands to build timber halls in Britain?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;My family left our flooded villages across the North Sea because...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Romano-British Villager</div>
           <div class="head-prompt">How does life feel watching newcomers settle eastern valleys after AD 410?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Watching the new settlers build timber halls in our valley made me feel...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
@@ -436,7 +501,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 2 of 2</span>
     </div>
     </div>

@@ -238,12 +238,38 @@
   .head-card {
     border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
     padding: 1.8mm 2.4mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: flex-start; min-height: 0;
   }
   .head-name {
     display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
   }
   .head-prompt {
-    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+    font-size: 8.3pt; font-weight: 500; color: #1e293b; line-height: 1.25; margin-bottom: 0.7mm;
+  }
+  .head-starter-hint {
+    font-size: 7.4pt; line-height: 1.22; color: #1e293b; background: #fffbeb;
+    border: 1px solid #fcd34d; border-radius: 3px; padding: 0.6mm 1.5mm; margin-bottom: 0.8mm; flex-shrink: 0;
+  }
+
+  /* Task 3 Visual Investigation (Carbon SVG + Scaffold) */
+  .task3-visual-grid {
+    display: grid; grid-template-columns: 54mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .task3-svg-frame {
+    border: 1.2px dashed #b45309; border-radius: 6px; background: #fdfbf7; padding: 1.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 0;
+  }
+  .task3-svg-slot {
+    width: 100%; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center;
+  }
+  .task3-svg-slot svg {
+    width: 100%; height: 100%; max-height: 48mm; display: block;
+  }
+  .task3-svg-cap {
+    font-size: 6.9pt; font-weight: 700; color: #78350f; text-align: center; line-height: 1.18; margin-top: 0.7mm; flex-shrink: 0;
+  }
+  .task3-q-col {
+    display: flex; flex-direction: column; flex: 1; min-height: 0;
   }
 
   /* Star Challenge + Primary Self-Check Bar */
@@ -356,7 +382,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 1 of 2</span>
     </div>
     </div>
@@ -373,18 +399,44 @@
       <span>KEY STAGE 2 HISTORY</span>
     </div>
 
-    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <!-- TASK 3: VISUAL INVESTIGATION / CAUSE & CONSEQUENCE -->
     <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
-      <p class="q-item">Explain how Alexander the Great and the Romans both helped Greek ideas spread across the world.</p>
-      <div class="starter-hint">
-        <div><strong>Sentence Starter:</strong> "Greek ideas did not stay trapped inside tiny Aegean city-states because both Alexander and Rome spread them..."</div>
-        <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Aristotle</span> <span class="wb-chip"><span class="wb-box"></span>Alexandria</span> <span class="wb-chip"><span class="wb-box"></span>Hellenistic</span> <span class="wb-chip"><span class="wb-box"></span>146 BC</span></div>
-      </div>
-      <div class="lines-stack">
-        <div class="ruled-line"></div>
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Visual Investigation — Inspect the Diagram Clue</div>
+      <div class="task3-visual-grid">
+        <div class="task3-svg-frame">
+          <div class="task3-svg-slot"><svg viewBox="0 0 220 245" width="100%" height="100%" font-family="Lexend, Segoe UI, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="208" height="233" rx="8" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <rect x="14" y="14" width="192" height="24" rx="4" fill="#111827"/>
+  <text x="110" y="30" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">THE TWO-STAGE RELAY</text>
+  <rect x="20" y="48" width="180" height="44" rx="6" fill="#f8fafc" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="64" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">STAGE 1: ALEXANDER THE GREAT</text>
+  <text x="110" y="78" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Built cities (Alexandria) to Egypt &amp; India</text>
+  <line x1="110" y1="92" x2="110" y2="108" stroke="#111827" stroke-width="2"/>
+  <polygon points="104,105 110,113 116,105" fill="#111827"/>
+  <rect x="20" y="114" width="180" height="48" rx="6" fill="#f1f5f9" stroke="#111827" stroke-width="1.5"/>
+  <text x="110" y="130" text-anchor="middle" font-size="8" font-weight="800" fill="#111827">STAGE 2: THE ROMANS (146 BC+)</text>
+  <text x="110" y="144" text-anchor="middle" font-size="7" font-weight="700" fill="#334155">Admired &amp; copied Greek books, art &amp; columns</text>
+  <text x="110" y="155" text-anchor="middle" font-size="6.8" fill="#475569">Carried them across Britain &amp; Europe</text>
+  <line x1="110" y1="162" x2="110" y2="178" stroke="#111827" stroke-width="2"/>
+  <polygon points="104,175 110,183 116,175" fill="#111827"/>
+  <rect x="20" y="184" width="180" height="44" rx="6" fill="#111827"/>
+  <text x="110" y="201" text-anchor="middle" font-size="8.5" font-weight="800" fill="#ffffff">OUR WORLD TODAY</text>
+  <text x="110" y="216" text-anchor="middle" font-size="7" font-weight="700" fill="#e2e8f0">Democracy • Words • Science • Sport</text>
+</svg></div>
+          <p class="task3-svg-cap">Diagram Clue: How Alexander &amp; Rome Spread Greek Ideas</p>
+        </div>
+        <div class="task3-q-col">
+          <p class="q-item">Explain how Alexander the Great and the Romans both helped Greek ideas spread across the world.</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "Greek ideas did not stay trapped inside tiny Aegean city-states because both Alexander and Rome spread them..."</div>
+            <div class="wb-row"><strong>Word Bank:</strong> <span class="wb-chip"><span class="wb-box"></span>Aristotle</span> <span class="wb-chip"><span class="wb-box"></span>Alexandria</span> <span class="wb-chip"><span class="wb-box"></span>Hellenistic</span> <span class="wb-chip"><span class="wb-box"></span>146 BC</span></div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
           <div class="ruled-line"></div>
           <div class="ruled-line"></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -395,14 +447,14 @@
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Scholar in Alexandria</div>
           <div class="head-prompt">How did Alexander’s cities blend Greek, Egyptian, and Asian science together?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;In the city of Alexandria, scholars mixed Greek, Egyptian, and Asian knowledge by...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
         <div class="head-card">
           <div class="head-name"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Pupil in Britain Today</div>
           <div class="head-prompt">Where can you see Greek democracy, words, columns, and sports around us now?</div>
-          <div class="ruled-line compact-line"></div>
+          <div class="head-starter-hint"><strong>Starter:</strong> &ldquo;Looking around Britain today, we can still spot Ancient Greek ideas in...&rdquo;</div>
           <div class="ruled-line compact-line"></div>
           <div class="ruled-line compact-line"></div>
         </div>
@@ -436,7 +488,7 @@
     </div>
 
     <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span>HistoryStep • Key Stage 2 Primary History</span>
       <span class="ws-pg">Page 2 of 2</span>
     </div>
     </div>
