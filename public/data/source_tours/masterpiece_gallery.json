@@ -11970,6 +11970,941 @@
         }
       ],
       "audioHash": "7a30a4ce34e1"
+    },
+    "masterpiece_turner_rain_steam_speed": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:39)",
+      "matchSourceIds": [
+        "masterpiece_turner_rain_steam_speed"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Rain, Steam and Speed – The Great Western Railway",
+      "eyebrow": "J.M.W. Turner · 1844",
+      "image": "/images/masterpieces/turner_rain_steam_speed.jpg",
+      "audio": "/audio/source_tours/masterpiece_turner_rain_steam_speed_v7.mp3",
+      "credit": "J.M.W. Turner, Rain, Steam and Speed – The Great Western Railway (1844), oil on canvas. The National Gallery, London, NG538 (Public Domain).",
+      "durationSec": 99.4,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the tiny wild creature sprinting down the track straight in front of the locomotive — or press Listen.",
+        "targetX": 73,
+        "targetY": 72,
+        "radius": 16,
+        "hitText": "Eagle eyes — right on Turner’s tiny fleeing hare! Listen to why he hid it there.",
+        "missText": "Close! Watch just ahead of the glowing red locomotive on the brick viaduct..."
+      },
+      "painterTrack": {
+        "id": "painter_turner",
+        "buttonLabel": "Meet Turner (0:38)",
+        "name": "Joseph Mallord William Turner",
+        "dates": "1775–1851",
+        "image": "/images/masterpieces/turner_portrait.jpg",
+        "caption": "Self-Portrait (c. 1799), Tate Britain, London.",
+        "matPrompt": "How did a London barber’s son capture the raw force of storm and steam?",
+        "audio": "/audio/source_tours/painter_turner_v2.mp3",
+        "durationSec": 38.2,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Barber’s Son",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 0,
+            "durSec": 12.35,
+            "isPullBack": false,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Look at J.M.W. Turner aged twenty-four: wild sandy hair, dark eyes, and zero polish — the Covent Garden barber’s son who entered the Royal Academy at fourteen."
+          },
+          {
+            "id": "p2",
+            "label": "2. Into the Storm",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 12.35,
+            "durSec": 12.65,
+            "isPullBack": false,
+            "scale": 1.9,
+            "originX": 48,
+            "originY": 38,
+            "subtitle": "A fellow passenger swore Turner once leaned his head straight out of a Great Western express window in pouring rain for nine minutes just to feel what fifty miles an hour looked like."
+          },
+          {
+            "id": "p3",
+            "label": "3. Pure Light",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 25,
+            "durSec": 13.25,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Traditional critics mocked his swirling paint as soapsuds and whitewash — yet three decades before Impressionism, Turner had painted the Industrial Age itself."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Is Turner celebrating Britain’s industrial genius in 1844, or warning that unstoppable iron speed is about to flatten the rural world?",
+          "tip": "Partner A defends ‘Industrial Triumph’ using the glowing engine and bridge; Partner B argues ‘Warning’ using the fleeing hare and quiet river."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Exhibited at the Royal Academy in 1844 at the height of Britain’s ‘Railway Mania’.",
+            "Shows a Great Western Railway broad-gauge locomotive crossing Isambard Kingdom Brunel’s brick Maidenhead Bridge over the Thames.",
+            "Open third-class carriages behind the engine left Victorian passengers exposed to driving rain and flying sparks."
+          ],
+          "task": "Write a punchy 3-sentence National Gallery label for teenagers. Weave in TWO historical facts above AND TWO visual clues from Turner’s canvas."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest emblem of industrial power, and Pin 2 on a fragile detail from the old pre-railway world."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 66,
+          "y": 60,
+          "cue": "Black chimney & red firebox",
+          "prompt": "Why is the locomotive painted darker and sharper than the mist around it?"
+        },
+        {
+          "num": 2,
+          "x": 73,
+          "y": 72,
+          "cue": "Fleeing hare on track",
+          "prompt": "Why pit the fastest wild animal in Britain against a steam engine?"
+        },
+        {
+          "num": 3,
+          "x": 14,
+          "y": 70,
+          "cue": "Stone bridge & rowing boat",
+          "prompt": "How does the slow Thames contrast with Brunel’s steep brick viaduct?"
+        },
+        {
+          "num": 4,
+          "x": 90,
+          "y": 68,
+          "cue": "Ploughman in the mist",
+          "prompt": "Spot the farmer in the far-right field — why is he barely visible?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. England, 1844",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 9.24,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Britain, 1844 — the exact summer Railway Mania began tearing across the English countryside."
+        },
+        {
+          "id": "b1",
+          "label": "1. Fire & Rain",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 9.24,
+          "durSec": 12.48,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 66,
+          "originY": 60,
+          "subtitle": "Look straight down that steep diagonal of wet brick: out of golden mist bursts a black iron chimney and a white-hot firebox charging directly toward us."
+        },
+        {
+          "id": "b2",
+          "label": "2. Open Carriages",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 21.72,
+          "durSec": 14.96,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 61,
+          "originY": 56,
+          "subtitle": "That is Brunel’s Great Western Railway racing across Maidenhead Bridge. Behind the tender you can just make out open third-class carriages — soaking passengers in rain and soot at fifty miles an hour."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Fleeing Hare",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 36.68,
+          "durSec": 11.62,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 73,
+          "originY": 72,
+          "subtitle": "Wait — drop your eye just ahead of the front wheels. Sprinting straight down the rails is a tiny terrified hare, racing Britain’s newest machine for its life."
+        },
+        {
+          "id": "b4",
+          "label": "4. The Old Thames",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 48.3,
+          "durSec": 14.64,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 14,
+          "originY": 70,
+          "subtitle": "Now swing across to the left: an old stone road bridge and a lone wooden rowing boat drifting on the Thames — the slow rhythm of horse and water that railways were replacing overnight."
+        },
+        {
+          "id": "b5",
+          "label": "5. Riverbank Figures",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 62.94,
+          "durSec": 11.04,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 36,
+          "originY": 72,
+          "subtitle": "Down by the flooded bank, tiny pale figures even look up in wonder — half-swallowed by Turner’s thick, glistening slabs of yellow and blue oil."
+        },
+        {
+          "id": "b6",
+          "label": "6. Ghostly Ploughman",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 73.98,
+          "durSec": 10.66,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 90,
+          "originY": 68,
+          "subtitle": "And over on the far right edge, a horse-drawn ploughman is almost dissolved into mist — as if centuries of quiet farming are fading before steam."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Age of Speed",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 84.64,
+          "durSec": 14.75,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back across the whole canvas: Turner neither cheered blindly nor looked away — he painted the exact moment Britain left the walking pace of history behind forever."
+        }
+      ]
+    },
+    "masterpiece_gentileschi_saint_catherine": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:53)",
+      "matchSourceIds": [
+        "masterpiece_gentileschi_saint_catherine"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Self-Portrait as Saint Catherine of Alexandria",
+      "eyebrow": "Artemisia Gentileschi · c. 1615–1617",
+      "image": "/images/masterpieces/gentileschi_saint_catherine.jpg",
+      "audio": "/audio/source_tours/masterpiece_gentileschi_saint_catherine_v7.mp3",
+      "credit": "Artemisia Gentileschi, Self-Portrait as Saint Catherine of Alexandria (c. 1615–1617), oil on canvas. The National Gallery, London, NG6671 (Public Domain).",
+      "durationSec": 112.8,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the spiked instrument of torture Artemisia rests her hand upon — or press Listen.",
+        "targetX": 22,
+        "targetY": 55,
+        "radius": 17,
+        "hitText": "Spot on — Saint Catherine’s spiked breaking wheel! Listen to why Artemisia painted herself holding it.",
+        "missText": "Look along the left edge below her elbow — curved wood and jagged iron spikes..."
+      },
+      "painterTrack": {
+        "id": "painter_gentileschi",
+        "buttonLabel": "Meet Artemisia (0:31)",
+        "name": "Artemisia Gentileschi",
+        "dates": "1593–c. 1656",
+        "image": "/images/masterpieces/gentileschi_portrait.jpg",
+        "caption": "Self-Portrait as the Allegory of Painting (La Pittura) (c. 1638–39), Royal Collection Trust.",
+        "matPrompt": "How did Artemisia Gentileschi conquer Europe’s male art academies — and even paint at Charles I’s London court?",
+        "audio": "/audio/source_tours/painter_gentileschi_v2.mp3",
+        "durationSec": 31.5,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. La Pittura",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 0,
+            "durSec": 9.96,
+            "isPullBack": false,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Look at Artemisia Gentileschi twenty years later in London — painting herself mid-stroke as the very spirit of Painting itself, brush raised high."
+          },
+          {
+            "id": "p2",
+            "label": "2. First Woman in Florence",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 9.96,
+            "durSec": 12.09,
+            "isPullBack": false,
+            "scale": 2.05,
+            "originX": 54,
+            "originY": 32,
+            "subtitle": "In 1616 she became the first woman ever elected to Florence’s prestigious Academy of Drawing — winning commissions from Medici dukes, kings of Spain, and Charles the First."
+          },
+          {
+            "id": "p3",
+            "label": "3. Unbroken Authority",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 22.05,
+            "durSec": 9.41,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "She once wrote to a patron: ‘You will find the spirit of Caesar in this soul of a woman’ — and every brushstroke here proves she meant it."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why would a young female painter in 1615 paint her own face onto a defiant scholar-saint gripping a broken torture wheel?",
+          "tip": "Partner A focuses on her direct gaze and posture; Partner B connects the painting to her 1612 Rome trial and Florence breakthrough."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Painted around 1615–17 in Florence, shortly after Artemisia survived a notorious 1612 Rome trial where she testified under thumb-screw torture.",
+            "In 1616 Artemisia became the first woman admitted to Florence’s elite Academy of Drawing.",
+            "Saint Catherine of Alexandria was a fearless scholar who out-debated imperial philosophers and refused to surrender."
+          ],
+          "task": "Write a 3-sentence National Gallery label for teenagers. Weave in TWO historical facts above AND TWO visual clues from the painting."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the strongest sign of unbroken defiance, and Pin 2 on a detail showing Artemisia’s sheer technical skill."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 56,
+          "y": 24,
+          "cue": "Direct fearless gaze",
+          "prompt": "Most Renaissance saints gaze meekly upward — why does Artemisia stare straight out?"
+        },
+        {
+          "num": 2,
+          "x": 64,
+          "y": 14,
+          "cue": "Turban, crown & faint halo",
+          "prompt": "Why combine a royal golden crown with a plain everyday turban?"
+        },
+        {
+          "num": 3,
+          "x": 22,
+          "y": 55,
+          "cue": "Spiked breaking wheel",
+          "prompt": "Look at how lightly her left hand rests on curved iron blades — what message does that send?"
+        },
+        {
+          "num": 4,
+          "x": 45,
+          "y": 58,
+          "cue": "Palm frond & sheer veil",
+          "prompt": "Examine the see-through silk over her crimson sleeve — how does she prove her mastery?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Florence, c. 1616",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 10.24,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Florence, around 1616 — a young woman from Rome stares out of the dark in a golden crown and crimson silk."
+        },
+        {
+          "id": "b1",
+          "label": "1. The Unflinching Gaze",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 10.24,
+          "durSec": 16.2,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 56,
+          "originY": 24,
+          "subtitle": "Forget meek saints looking politely up at heaven. Artemisia Gentileschi turns her own chin sideways and locks eyes directly with the viewer — calm, steady, and unafraid."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crown & Turban",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 26.44,
+          "durSec": 11.67,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 64,
+          "originY": 16,
+          "subtitle": "The spiked gold crown and razor-thin halo name her as Saint Catherine of Alexandria — the ancient scholar who out-argued fifty philosophers before an emperor."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Breaking Wheel",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 38.11,
+          "durSec": 15.23,
+          "isPullBack": false,
+          "scale": 2.45,
+          "originX": 22,
+          "originY": 55,
+          "subtitle": "Now follow her forearm down to the left edge: her fingers rest calmly on a jagged wooden wheel fitted with curved steel spikes — the exact torture machine built to break Catherine."
+        },
+        {
+          "id": "b4",
+          "label": "4. Steadying the Palm",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 53.34,
+          "durSec": 14.29,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 54,
+          "subtitle": "And Artemisia knew what physical agony meant firsthand. Three years earlier in Rome, she had endured thumb-screw torture in court to prove her testimony — and refused to recant a single word."
+        },
+        {
+          "id": "b5",
+          "label": "5. Velvet, Silk & Light",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 67.63,
+          "durSec": 15.98,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 54,
+          "originY": 58,
+          "subtitle": "Look at that transparent gossamer veil floating over deep red damask, spotlighted straight out of pitch darkness. It is a deliberate masterclass proving nobody out-painted her."
+        },
+        {
+          "id": "b6",
+          "label": "6. Breaking the Guild",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 83.61,
+          "durSec": 15.21,
+          "isPullBack": false,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 34,
+          "subtitle": "In 1616, Florence’s all-male Academy of Drawing bowed to that talent and admitted Artemisia as its first woman member — turning survival into international command."
+        },
+        {
+          "id": "b7",
+          "label": "7. Painting Herself Whole",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 98.82,
+          "durSec": 13.95,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back from the oak shadow: Artemisia didn’t just paint a survivor — she put her own face on endurance, and made Europe’s galleries remember her name."
+        }
+      ]
+    },
+    "masterpiece_butler_scotland_for_ever": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:41)",
+      "matchSourceIds": [
+        "masterpiece_butler_scotland_for_ever"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Scotland For Ever!",
+      "eyebrow": "Lady Elizabeth Butler · 1881",
+      "image": "/images/masterpieces/butler_scotland_for_ever.jpg",
+      "audio": "/audio/source_tours/masterpiece_butler_scotland_for_ever_v7.mp3",
+      "credit": "Lady Elizabeth Butler (Elizabeth Thompson), Scotland For Ever! (1881), oil on canvas. Leeds Art Gallery (Public Domain).",
+      "durationSec": 101.2,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the churned mud where abandoned French kit proves the infantry line has just been overrun — or press Listen.",
+        "targetX": 16,
+        "targetY": 79,
+        "radius": 16,
+        "hitText": "Sharp eyes — discarded French musket, pack, and shako trampled in the Waterloo mud!",
+        "missText": "Drop down out of the smoke to the lower-left foreground near the charging hooves..."
+      },
+      "painterTrack": {
+        "id": "painter_butler",
+        "buttonLabel": "Meet Lady Butler (0:37)",
+        "name": "Lady Elizabeth Butler (née Thompson)",
+        "dates": "1846–1933",
+        "image": "/images/masterpieces/butler_portrait.jpg",
+        "caption": "Self-Portrait (1869), National Portrait Gallery, London.",
+        "matPrompt": "How did a twenty-seven-year-old woman stun Victorian London and nearly break into the all-male Royal Academy?",
+        "audio": "/audio/source_tours/painter_butler_v2.mp3",
+        "durationSec": 37,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Mimi Thompson, 1869",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 0,
+            "durSec": 9.76,
+            "isPullBack": false,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Meet Elizabeth Thompson at twenty-three — signing her crisp self-portrait ‘Mimi’ before her battle canvases forced police cordons onto Piccadilly."
+          },
+          {
+            "id": "p2",
+            "label": "2. Shattering the Boys’ Club",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 9.76,
+            "durSec": 15.72,
+            "isPullBack": false,
+            "scale": 1.9,
+            "originX": 50,
+            "originY": 44,
+            "subtitle": "When her Crimean painting The Roll Call opened in 1874, male critics gasped that no woman could possibly paint soldiers so truthfully — and in 1879 she came within two votes of joining the Royal Academy."
+          },
+          {
+            "id": "p3",
+            "label": "3. Real Cavalry Studies",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 25.48,
+            "durSec": 11.54,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "She never guessed at war from armchairs: she hired cavalrymen to charge directly at her easel so she could feel the ground shake before lifting a brush."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Does Scotland For Ever! celebrate British military glory at Waterloo, or expose the terrifying, uncontrollable momentum of a charge about to go too far?",
+          "tip": "Partner A points to the raised sabre and roaring officer; Partner B points to the wild-eyed horses, frantic faces, and trampled mud."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Depicts the charge of the Royal Scots Greys heavy cavalry at the Battle of Waterloo on 18 June 1815.",
+            "Painted in 1881 by Lady Elizabeth Butler, Britain’s leading female battle painter, and donated to Leeds Art Gallery in 1888.",
+            "The Scots Greys broke French infantry lines crying ‘Scotland for ever!’ before suffering devastating casualties when they charged too far into French lancers."
+          ],
+          "task": "Write a 3-sentence Leeds Art Gallery wall plaque for teenagers. Weave in TWO historical facts above AND TWO visual details from Butler’s canvas."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on a detail showing pure forward momentum, and Pin 2 on a clue revealing the fear or human cost inside the line."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 45,
+          "y": 38,
+          "cue": "Officer & raised sabre",
+          "prompt": "Why aim the central sword straight up while placing the viewer directly in front of his horse?"
+        },
+        {
+          "num": 2,
+          "x": 46,
+          "y": 64,
+          "cue": "Charging white stallion",
+          "prompt": "Look at the horse’s flared nostrils and locked muscles — how does Butler make the canvas feel loud?"
+        },
+        {
+          "num": 3,
+          "x": 58,
+          "y": 40,
+          "cue": "Trumpeter & red tunics",
+          "prompt": "Scan the riders’ faces left and right — do they all look confident?"
+        },
+        {
+          "num": 4,
+          "x": 16,
+          "y": 79,
+          "cue": "Trampled French kit in mud",
+          "prompt": "What does the abandoned musket and pack in the churned earth tell us just happened?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Waterloo, 1815",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 11.03,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Waterloo, afternoon of 18 June 1815 — and two thousand pounds of grey warhorse are thundering straight out of the frame."
+        },
+        {
+          "id": "b1",
+          "label": "1. Into the Hooves",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 11.03,
+          "durSec": 13.42,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Look where Elizabeth Butler puts you: not safely up on a hill beside Wellington, but kneeling straight in the mud in front of a screaming officer waving his curved steel sabre."
+        },
+        {
+          "id": "b2",
+          "label": "2. Every Face Different",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 24.45,
+          "durSec": 12.13,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 42,
+          "subtitle": "Slide along the line: a trumpeter blows furiously beside him, some troopers roar the regiment’s battle cry, while others clamp their jaws tight with wide-eyed shock."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mud & Hooves",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 36.58,
+          "durSec": 11.52,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 46,
+          "originY": 65,
+          "subtitle": "Even the dapple-grey horses have flared nostrils and flying manes — Butler had real troopers gallop straight at her so she wouldn’t paint wooden rocking-horses."
+        },
+        {
+          "id": "b4",
+          "label": "4. Trampled Evidence",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 48.1,
+          "durSec": 12.23,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 16,
+          "originY": 79,
+          "subtitle": "Now look down in the mud on the bottom left: a discarded French musket, knapsack, and shako cap. The Scots Greys have just smashed straight through Napoleon’s infantry."
+        },
+        {
+          "id": "b5",
+          "label": "5. Gunpowder Sky",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 60.33,
+          "durSec": 10.63,
+          "isPullBack": false,
+          "scale": 2,
+          "originX": 30,
+          "originY": 20,
+          "subtitle": "Overhead, white artillery shells burst in ragged puffs against dirty yellow smoke — no neat ceremonial sunshine here."
+        },
+        {
+          "id": "b6",
+          "label": "6. The Charge Too Far",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 70.96,
+          "durSec": 14.22,
+          "isPullBack": false,
+          "scale": 2,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "And here is history’s dark irony: thrilled by their breakthrough, the Scots Greys couldn’t stop — galloping straight into French lancers and losing nearly half their men."
+        },
+        {
+          "id": "b7",
+          "label": "7. A Woman in Leeds",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 85.18,
+          "durSec": 16.03,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step back from the thundering line: donated to Leeds Art Gallery in 1888, Elizabeth Butler’s canvas proved a woman could capture the terror and momentum of war better than any general."
+        }
+      ]
+    },
+    "masterpiece_madox_brown_work": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:47)",
+      "matchSourceIds": [
+        "masterpiece_madox_brown_work"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Work",
+      "eyebrow": "Ford Madox Brown · 1852–1865",
+      "image": "/images/masterpieces/madox_brown_work.jpg",
+      "audio": "/audio/source_tours/masterpiece_madox_brown_work_v7.mp3",
+      "credit": "Ford Madox Brown, Work (1852–1865), oil on canvas. Manchester Art Gallery (Public Domain).",
+      "durationSec": 107.1,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the two famous Victorian thinkers leaning on the railing watching the street — or press Listen.",
+        "targetX": 92,
+        "targetY": 48,
+        "radius": 16,
+        "hitText": "Brilliant spot — writer Thomas Carlyle and reformer F.D. Maurice watching from the shade!",
+        "missText": "Scan across to the right-hand wooden railing beside the sunny lane..."
+      },
+      "painterTrack": {
+        "id": "painter_madox_brown",
+        "buttonLabel": "Meet Madox Brown (0:37)",
+        "name": "Ford Madox Brown",
+        "dates": "1821–1893",
+        "image": "/images/masterpieces/madox_brown_portrait.jpg",
+        "caption": "Graphite portrait by Dante Gabriel Rossetti (1867), National Portrait Gallery.",
+        "matPrompt": "Why did Ford Madox Brown spend thirteen years painting ordinary London ditch-diggers like Renaissance heroes?",
+        "audio": "/audio/source_tours/painter_madox_brown_v2.mp3",
+        "durationSec": 37.4,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Thirteen Years",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 0,
+            "durSec": 13.52,
+            "isPullBack": false,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Look at Dante Gabriel Rossetti’s 1867 drawing of Ford Madox Brown — a fiercely independent painter who spent thirteen years on a single Victorian street scene."
+          },
+          {
+            "id": "p2",
+            "label": "2. Heroes in Muddy Boots",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 13.52,
+            "durSec": 12.88,
+            "isPullBack": false,
+            "scale": 1.85,
+            "originX": 46,
+            "originY": 40,
+            "subtitle": "Most Royal Academy painters filled galleries with kings and Greek gods. Brown decided London’s Irish and English street navvies laying water pipes deserved just as much sunlit dignity."
+          },
+          {
+            "id": "p3",
+            "label": "3. Manchester’s Treasure",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 26.4,
+            "durSec": 11.01,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Bought by Manchester in 1885, Brown’s masterpiece became the defining visual map of Victorian class, labour, and conscience."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did Madox Brown put trench diggers in bright golden sunlight at the centre while pushing rich riders behind the barrier and intellectuals into the side shade?",
+          "tip": "Partner A defends ‘Honest Labour Comes First’; Partner B points out the poor orphans and homeless sleepers pushed to the margins."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Painted between 1852 and 1865 on The Mount in Hampstead, London, as navvies dug trenches for Victorian water pipes.",
+            "Every layer of Victorian society appears: barefoot flower-seller, parasol-carrying ladies, trench navvies, mounted gentleman, ragged orphans, and writers Thomas Carlyle and F.D. Maurice.",
+            "Manchester Corporation bought the painting in 1885 for Manchester Art Gallery."
+          ],
+          "task": "Write a 3-sentence Manchester Art Gallery plaque for teenagers. Weave in TWO historical facts above AND TWO visual clues from Brown’s street."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest emblem of hard physical labour, and Pin 2 on a quiet clue about poverty or class division."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 38,
+          "y": 48,
+          "cue": "Navvies in the trench",
+          "prompt": "Look at their sunlit muscles and rolled sleeves — how are they painted differently from everyone else?"
+        },
+        {
+          "num": 2,
+          "x": 53,
+          "y": 32,
+          "cue": "Beer tankard & newspaper boy",
+          "prompt": "Why include a grinning worker pausing for ale while the lad beside him sells papers?"
+        },
+        {
+          "num": 3,
+          "x": 32,
+          "y": 34,
+          "cue": "Mounted gentleman halted",
+          "prompt": "Who has to stop and wait because of the wooden trench barrier?"
+        },
+        {
+          "num": 4,
+          "x": 54,
+          "y": 72,
+          "cue": "Orphan children & baby’s black ribbon",
+          "prompt": "Notice the black mourning ribbon on the baby — what story sits right under the workers’ boots?"
+        },
+        {
+          "num": 5,
+          "x": 92,
+          "y": 48,
+          "cue": "Thomas Carlyle & F.D. Maurice",
+          "prompt": "Why place two famous Victorian thinkers leaning quietly against the right-hand fence?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Hampstead, 1852–1865",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 11.53,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Hampstead, North London, the 1850s — and Ford Madox Brown has packed every rung of Victorian society onto a single sunlit street."
+        },
+        {
+          "id": "b1",
+          "label": "1. Heroes in the Pit",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 11.53,
+          "durSec": 13.15,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 38,
+          "originY": 48,
+          "subtitle": "Start dead centre in blazing sunlight: muscular navvies swinging spades and sieves inside a water-main trench, painted with the bronze heroism of Michelangelo."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tankard & News",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 24.68,
+          "durSec": 13.78,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 54,
+          "originY": 34,
+          "subtitle": "Right behind them, one navvy tips back a foaming pewter tankard of beer while a red-waistcoated worker shouts down — Victorian public works were thirsty, loud, and booming."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rich Riders Blocked",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 38.46,
+          "durSec": 12.27,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 26,
+          "originY": 36,
+          "subtitle": "Now look behind the wooden barrier: a top-hatted gentleman on horseback and two ladies under silk parasols are literally forced to wait while the working men dig."
+        },
+        {
+          "id": "b4",
+          "label": "4. Barefoot on the Margin",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 50.73,
+          "durSec": 12.19,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 8,
+          "originY": 56,
+          "subtitle": "Squeezed onto the far-left edge stands a ragged barefoot flower-seller, clutching a basket of wild blooms beside a wealthy lady handing out moral pamphlets."
+        },
+        {
+          "id": "b5",
+          "label": "5. The Baby’s Black Ribbon",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 62.92,
+          "durSec": 13.03,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 54,
+          "originY": 72,
+          "subtitle": "And look down at the gutter in front: a bare-armed older sister struggles to hold a baby wearing a tiny black mourning ribbon — quiet proof their mother has just died."
+        },
+        {
+          "id": "b6",
+          "label": "6. The Brain-Workers",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 75.95,
+          "durSec": 15.64,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 92,
+          "originY": 48,
+          "subtitle": "Over in the right-hand shade lean two real Victorian celebrities: bearded philosopher Thomas Carlyle and reformer F.D. Maurice — the ‘brain-workers’ watching Britain’s labourers build the modern city."
+        },
+        {
+          "id": "b7",
+          "label": "7. One Divided Street",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 91.59,
+          "durSec": 15.48,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Pull back to the arched frame: Work puts manual labourers, beggars, thinkers, and landlords under one harsh sky — asking who truly earns Britain’s wealth."
+        }
+      ]
     }
   }
 }

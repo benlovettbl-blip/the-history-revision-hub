@@ -214,11 +214,18 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   industrialisation_and_empire: {
-    lesson_1: {
-      id: 'wright_air_pump',
-      shortTitle: 'The Air Pump',
-      duration: '1:35',
-    },
+    lesson_1: [
+      {
+        id: 'wright_air_pump',
+        shortTitle: 'The Air Pump',
+        duration: '1:35',
+      },
+      {
+        id: 'turner_rain_steam_speed_1844',
+        shortTitle: 'Rain, Steam and Speed',
+        duration: '1:39',
+      },
+    ],
     lesson_3: [
       {
         id: 'hogarth_gin_lane',
@@ -230,6 +237,11 @@ export const LESSON_MASTERPIECE_MAP = {
         kind: 'cartoon',
         shortTitle: 'Father Thames (1858)',
         duration: '1:51',
+      },
+      {
+        id: 'madox_brown_work_1865',
+        shortTitle: 'Work (1865)',
+        duration: '1:47',
       },
     ],
   },

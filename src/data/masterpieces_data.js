@@ -3520,6 +3520,8 @@ export const MASTERPIECES_DATA = [
     title: 'Napoleon Crossing the Alps',
     artist: 'Jacques-Louis David',
     year: '1801',
+    date: '1801',
+    location: 'Château de Malmaison, Paris',
     category: 'European Revolutions & Propaganda',
     categoryBadge: 'Oil on Canvas · Year IX (1801)',
     eraTag: 'Consular France • 1801',
@@ -3545,6 +3547,8 @@ export const MASTERPIECES_DATA = [
     title: 'The Great Chartist Meeting on Kennington Common',
     artist: 'William Edward Kilburn',
     year: '1848',
+    date: '10 April 1848',
+    location: 'Royal Collection Trust, London',
     category: 'Protest, Reform & Early Photography',
     categoryBadge: 'Daguerreotype Plate · 10 April 1848',
     eraTag: 'Victorian Britain • 1848',
@@ -3570,6 +3574,8 @@ export const MASTERPIECES_DATA = [
     title: 'The Anti-Slavery Society Convention, 1840',
     artist: 'Benjamin Robert Haydon',
     year: '1841',
+    date: '1841',
+    location: 'National Portrait Gallery, London',
     category: 'Protest, Abolition & Democratic Rights',
     categoryBadge: 'Oil on Canvas · June 1840 Gathering',
     eraTag: 'Victorian Britain • 1840–1841',
@@ -3595,6 +3601,8 @@ export const MASTERPIECES_DATA = [
     title: 'A Flower for the Military Police (March on the Pentagon)',
     artist: 'Sgt. Albert R. Simpson, U.S. Army',
     year: '1967',
+    date: '21 October 1967',
+    location: 'U.S. National Archives, Washington D.C.',
     category: 'Anti-War Protest & Media Power',
     categoryBadge: 'U.S. Army Photograph · 21 October 1967',
     eraTag: 'Vietnam Anti-War Era • 1967',
@@ -3613,6 +3621,317 @@ export const MASTERPIECES_DATA = [
         'Look right beneath the demonstrator’s outstretched striped sleeve toward the lawn edge: what overlooked white sign changes the meaning of this gentle flower gesture?',
       reveal:
         'A placard reading “FREE YAWF LEADERS JAILED FOR AIDING ANTI-WAR G.I.s” — reaching straight across the fence to serving American soldiers.',
+    },
+  },
+  {
+    id: 'turner_rain_steam_speed_1844',
+    weekTitle: 'Masterpiece Archive · Industrial Britain',
+    title: 'Rain, Steam and Speed – The Great Western Railway',
+    artist: 'J.M.W. Turner',
+    artistDates: '1775–1851',
+    date: '1844',
+    medium: 'Oil on canvas',
+    location: 'National Gallery, London (NG538)',
+    dimensions: '91 cm × 121.8 cm',
+    image: '/images/masterpieces/turner_rain_steam_speed.jpg',
+    artistPortrait: '/images/masterpieces/turner_portrait.jpg',
+    artistPortraitCaption: 'J.M.W. Turner, Self-Portrait (c. 1799), Tate Britain',
+    curatorBadge: 'British Romanticism · The Railway Revolution',
+    curatorHook:
+      'A roaring Great Western steam locomotive tears across Brunel’s brick Maidenhead Bridge through driving rain—while a tiny terrified hare races for its life on the track ahead.',
+    thematicLinks: [
+      'The Industrial Revolution & Railway Mania (1840s)',
+      'Isambard Kingdom Brunel & Victorian Engineering',
+      'Romanticism vs Machine Age Speed',
+    ],
+    artistBio: {
+      headline: 'The Painter of Light, Storm, and Industrial Fire',
+      summary:
+        'Born in Covent Garden to a London barber, Joseph Mallord William Turner transformed British landscape painting into pure elemental light and atmosphere, decades before French Impressionism.',
+      fastFacts: [
+        'Exhibited at the Royal Academy at just fifteen years old and left hundreds of works to the nation.',
+        'Painted the Great Western Railway’s broad-gauge Firefly-class engine crossing Isambard Kingdom Brunel’s Maidenhead Railway Bridge.',
+        'Reportedly stuck his head out of an express train window during a torrential downpour to feel the wind and rain firsthand.',
+      ],
+    },
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Scan both bridges and the river below: how does Turner contrast old-world transport and rural life on the left with the iron machine charging down the right diagonal?',
+        teacherHint:
+          'Point out the quiet stone road bridge, the tiny rowing boat, the riverbank figures, and the barely visible ploughman on the far right.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Turn & Talk',
+        badge: 'Paired Discussion',
+        color: '#8b5cf6',
+        icon: 'fa-comments',
+        question:
+          'Turn to your partner: Why do you think Turner blurred most of the countryside into golden mist while painting the glowing red firebox and black chimney in sharp dark strokes?',
+        teacherHint:
+          'Discuss how open third-class carriages visible behind the engine exposed Victorian passengers to rain and soot at 50 mph.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Final Verdict',
+        badge: 'Classroom Consensus',
+        color: '#ef4444',
+        icon: 'fa-gavel',
+        question:
+          'Discussion Prompt: Is Turner celebrating Britain’s industrial genius in 1844, or warning that unstoppable machine speed is about to crush the natural world?',
+        teacherHint:
+          'Use the fleeing hare on the track ahead of the locomotive as the decisive piece of visual evidence.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Peer closely at the railway track just a few centimetres ahead of the train’s glowing red front: what fast wild creature is racing straight down the viaduct?',
+      reveal:
+        'A tiny brown hare sprinting desperately ahead of the steam locomotive—a famous Turner symbol pitting nature’s fastest runner against Victorian mechanical speed.',
+    },
+  },
+  {
+    id: 'gentileschi_saint_catherine_1615',
+    weekTitle: 'Masterpiece Archive · Baroque Defiance',
+    title: 'Self-Portrait as Saint Catherine of Alexandria',
+    artist: 'Artemisia Gentileschi',
+    artistDates: '1593–c. 1656',
+    date: 'c. 1615–1617',
+    medium: 'Oil on canvas',
+    location: 'National Gallery, London (NG6671)',
+    dimensions: '71.4 cm × 69 cm',
+    image: '/images/masterpieces/gentileschi_saint_catherine.jpg',
+    artistPortrait: '/images/masterpieces/gentileschi_portrait.jpg',
+    artistPortraitCaption:
+      'Artemisia Gentileschi, Self-Portrait as the Allegory of Painting (La Pittura) (c. 1638–39), Royal Collection Trust',
+    curatorBadge: 'Italian Baroque · Women Artists & Resilience',
+    curatorHook:
+      'Using her own defiant face as the model, Rome’s trailblazing woman Baroque master grips a spiked torture wheel and challenges the viewer straight in the eye.',
+    thematicLinks: [
+      'Early Modern Europe & Baroque Naturalism',
+      'Women Artists Challenging Male Guilds',
+      'Self-Portraiture & Visual Agency',
+    ],
+    artistBio: {
+      headline: 'The First Woman Elected to Florence’s Academy of Drawing',
+      summary:
+        'Trained in her father Orazio’s Rome studio under Caravaggio’s dramatic chiaroscuro influence, Artemisia Gentileschi became one of 17th-century Europe’s most sought-after painters, working in Rome, Florence, Naples, and Charles I’s London.',
+      fastFacts: [
+        'Became the first woman admitted to the prestigious Accademia delle Arti del Disegno in Florence in 1616.',
+        'Survived a notorious 1612 Rome trial after testifying under thumb-screw torture and rebuilt a towering international career.',
+        'Travelled to London in 1638 to assist King Charles I’s court paintings—where her *La Pittura* remains in the Royal Collection.',
+      ],
+    },
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look at the lighting, her head tilt, and the three objects arranged around her body: what makes this figure look alive and confrontational rather than like a passive medieval icon?',
+        teacherHint:
+          'Note the Caravaggio-style spotlighting, the crimson silk, the spiked iron-bound wheel on the left, and the green palm frond.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Turn & Talk',
+        badge: 'Paired Discussion',
+        color: '#8b5cf6',
+        icon: 'fa-comments',
+        question:
+          'Turn to your partner: Why would a female painter in 1615 choose to paint her *own* face onto Saint Catherine—an ancient scholar who stood firm against an emperor and refused to break?',
+        teacherHint:
+          'Connect Artemisia’s recent survival of the 1612 Rome trial and her fight for recognition in Florence’s all-male art world.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Final Verdict',
+        badge: 'Classroom Consensus',
+        color: '#ef4444',
+        icon: 'fa-gavel',
+        question:
+          'Discussion Prompt: Did seventeenth-century collectors buy this canvas as a devotional religious portrait, or as a bold artistic calling card proving Artemisia’s own painterly mastery?',
+        teacherHint:
+          'Notice the subtle brushwork on the translucent veil and metallic spikes.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Look closely at the wooden curve gripped by Artemisia’s left hand: what sharp metal attachments identify who she is pretending to be?',
+      reveal:
+        'Curved iron blades bolted onto a broken wooden wheel—the spiked torture wheel of Saint Catherine of Alexandria, which according to legend shattered when she touched it.',
+    },
+  },
+  {
+    id: 'butler_scotland_for_ever_1881',
+    weekTitle: 'Masterpiece Archive · Victorian War Art',
+    title: 'Scotland For Ever!',
+    artist: 'Lady Elizabeth Butler',
+    artistDates: '1846–1933',
+    date: '1881',
+    medium: 'Oil on canvas',
+    location: 'Leeds Art Gallery',
+    dimensions: '101.6 cm × 193 cm',
+    image: '/images/masterpieces/butler_scotland_for_ever.jpg',
+    artistPortrait: '/images/masterpieces/butler_portrait.jpg',
+    artistPortraitCaption:
+      'Lady Elizabeth Butler (née Thompson), Self-Portrait (1869), National Portrait Gallery',
+    curatorBadge: 'Victorian History Painting · Battle of Waterloo',
+    curatorHook:
+      'Charging straight at the viewer at full gallop, the Royal Scots Greys roar out of the Waterloo smoke—painted by a woman artist who shattered the Royal Academy’s all-male battle monopoly.',
+    thematicLinks: [
+      'The Battle of Waterloo (1815) & British Memory',
+      'Victorian Military Painting & Empire',
+      'Women Painters Breaking Into History Art',
+    ],
+    artistBio: {
+      headline: 'Britain’s Most Celebrated Nineteenth-Century Battle Painter',
+      summary:
+        'Born Elizabeth Thompson and married to Irish-born British Army officer Sir William Butler, she stunned Victorian London in 1874 with *The Roll Call*, forcing crowds to queue behind police cordons at the Royal Academy.',
+      fastFacts: [
+        'Came within two votes of becoming the first woman elected to the Royal Academy since its 1768 founding.',
+        'Hired soldiers to pose in full 1815 bearskins and staged real cavalry charges across fields so she could study galloping hooves firsthand.',
+        'Painted ordinary troopers’ raw terror, sweat, and exhaustion rather than distant posed generals.',
+      ],
+    },
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look straight at the charging horses and the troopers’ faces: where has Butler placed the viewer, and what different expressions can you spot across the line?',
+        teacherHint:
+          'Notice the viewer is standing directly in the path of the hooves—some riders roar fiercely, others grip reins tightly with wide-eyed shock.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Turn & Talk',
+        badge: 'Paired Discussion',
+        color: '#8b5cf6',
+        icon: 'fa-comments',
+        question:
+          'Turn to your partner: Why did Victorian critics refuse to believe a woman could paint a charging cavalry regiment until they inspected her canvases up close?',
+        teacherHint:
+          'Explain how Butler staged live cavalry charges and studied military gear to achieve gritty realism.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Final Verdict',
+        badge: 'Classroom Consensus',
+        color: '#ef4444',
+        icon: 'fa-gavel',
+        question:
+          'Discussion Prompt: Does *Scotland For Ever!* glorify imperial British warfare—or does the frantic chaos and discarded kit in the mud quietly hint at the fatal cost of the Scots Greys’ over-charge?',
+        teacherHint:
+          'Remind pupils that the Royal Scots Greys cut deep into Napoleon’s lines at Waterloo before suffering catastrophic losses to French lancers.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Drop your gaze from the raised sabres down to the churned mud on the far-left foreground: what abandoned battlefield evidence hints at the enemy infantry already overrun?',
+      reveal:
+        'A discarded French flintlock musket, leather knapsack, and shako cap lying trampled in the mud beside the charging hooves.',
+    },
+  },
+  {
+    id: 'madox_brown_work_1865',
+    weekTitle: 'Masterpiece Archive · Victorian Society',
+    title: 'Work',
+    artist: 'Ford Madox Brown',
+    artistDates: '1821–1893',
+    date: '1852–1865',
+    medium: 'Oil on canvas',
+    location: 'Manchester Art Gallery',
+    dimensions: '137 cm × 197.3 cm',
+    image: '/images/masterpieces/madox_brown_work.jpg',
+    artistPortrait: '/images/masterpieces/madox_brown_portrait.jpg',
+    artistPortraitCaption:
+      'Ford Madox Brown, graphite drawing by Dante Gabriel Rossetti (1867), National Portrait Gallery',
+    curatorBadge: 'Pre-Raphaelite Realism · Victorian Class & Labour',
+    curatorHook:
+      'An entire Victorian city crammed onto one sunlit Hampstead street: muscular trench-diggers in the pit, rich riders blocked behind, ragged orphans below, and philosophers watching on the right.',
+    thematicLinks: [
+      'Victorian Class Structure & Industrial Cities',
+      'Sanitary Reform & Urban Infrastructure',
+      'Pre-Raphaelite Social Realism (1850s–1860s)',
+    ],
+    artistBio: {
+      headline: 'The Pre-Raphaelite Painter of Modern Social Conscience',
+      summary:
+        'Born in Calais to British parents and closely allied with the Pre-Raphaelite Brotherhood, Ford Madox Brown spent thirteen years painting *Work*—turning everyday London street labourers into the true heroes of Victorian Britain.',
+      fastFacts: [
+        'Set on The Mount in Hampstead, North London, where navvies were digging trenches to lay modern clean water mains.',
+        'Includes real portraits of Victorian thinkers Thomas Carlyle and Christian Socialist F.D. Maurice standing on the far right.',
+        'Purchased by Manchester Corporation in 1885, becoming the jewel of Manchester Art Gallery’s Victorian collection.',
+      ],
+    },
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Forensic Look',
+        badge: 'Silent Observation',
+        color: '#f59e0b',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Divide the street into four groups—left pavement, central trench, horseback background, and right railing. How many different social classes has Madox Brown packed into one frame?',
+        teacherHint:
+          'Spot the barefoot flower-seller, parasol-carrying ladies, trench navvies, mounted gentleman, orphan children, and watching thinkers.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Turn & Talk',
+        badge: 'Paired Discussion',
+        color: '#8b5cf6',
+        icon: 'fa-comments',
+        question:
+          'Turn to your partner: Look at who stands in bright sunlight at the very centre versus who is pushed into the shade or forced to halt behind the trench. What argument is Brown making about value in Victorian society?',
+        teacherHint:
+          'Notice the wealthy rider literally blocked by the navvies’ wooden barrier while the working men stand bathed in golden light.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Final Verdict',
+        badge: 'Classroom Consensus',
+        color: '#ef4444',
+        icon: 'fa-gavel',
+        question:
+          'Discussion Prompt: Does *Work* celebrate Victorian progress and honest toil, or expose how sharply Britain’s class divide separated labourers, orphans, and idle wealth?',
+        teacherHint:
+          'Draw attention to the baby’s black mourning ribbon held by her bare-armed older sister in the foreground.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'The Curator’s Detective Challenge',
+      riddle:
+        'Look closely at the two men leaning against the wooden railing on the far-right pavement—and at the tiny baby held by the girl in red in the foreground: what real Victorian thinkers and personal tragedy are hidden here?',
+      reveal:
+        'On the far right stand famous writer Thomas Carlyle (smiling in his wide-brimmed hat) and reformer F.D. Maurice, representing “brain-workers”—while the baby in front wears a black ribbon of mourning for a recently dead mother.',
     },
   },
 ];

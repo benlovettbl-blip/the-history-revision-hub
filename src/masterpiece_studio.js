@@ -29,6 +29,16 @@ import {
   stopActiveSourceTourAudio,
 } from './engine/source_tour_engine.js';
 import { isKs2ActiveContext, isKs2PortalSession, isKs2UnitId } from './utils/ks2_mode.js';
+import {
+  GALLERY_MEDIUMS,
+  GALLERY_ERAS,
+  resolveGalleryMedium,
+  resolveGallerySortYear,
+  formatTimelineYear,
+  resolveGalleryEra,
+  resolveGalleryMuseumLink,
+  getGalleryConversations,
+} from './data/gallery_curation_registry.js';
 
 const COMPARE_PAIRS = {
   gower_armada_portrait_1588: {
@@ -101,6 +111,10 @@ const MASTERPIECE_TOUR_IDS = {
   kilburn_kennington_chartists_1848: 'masterpiece_kilburn_kennington_chartists_1848',
   haydon_antislavery_1840: 'masterpiece_haydon_antislavery_1840',
   pentagon_flower_power_1967: 'masterpiece_pentagon_flower_power_1967',
+  turner_rain_steam_speed_1844: 'masterpiece_turner_rain_steam_speed',
+  gentileschi_saint_catherine_1615: 'masterpiece_gentileschi_saint_catherine',
+  butler_scotland_for_ever_1881: 'masterpiece_butler_scotland_for_ever',
+  madox_brown_work_1865: 'masterpiece_madox_brown_work',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -378,6 +392,26 @@ const GALLERY_CURATION_META = {
     kind: 'artefact',
     hook: 'A single red carnation held before Military Police — shot by an official U.S. Army sergeant.',
   },
+  turner_rain_steam_speed_1844: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'A roaring steam locomotive tearing across a flooded bridge — with a tiny fleeing hare on the track ahead.',
+  },
+  gentileschi_saint_catherine_1615: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'Italy’s trailblazing Baroque master locks eyes with the viewer while gripping a spiked torture wheel.',
+  },
+  butler_scotland_for_ever_1881: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'The Scots Greys thunder straight out of the Waterloo smoke — painted by a woman who broke the Academy’s gate.',
+  },
+  madox_brown_work_1865: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'Trench navvies bathed in sunlight, rich riders halted behind, and philosophers watching on one London street.',
+  },
 };
 
 function isKs2GallerySafeguardActive() {
@@ -392,6 +426,12 @@ function isKs2GallerySafeguardActive() {
 export const studioState = {
   currentId: 'holbein_ambassadors',
   activeFilter: 'all',
+  activeMedium: 'all',
+  activeEra: 'all',
+  activeStage: 'all',
+  ukFreeOnly: false,
+  searchQuery: '',
+  viewMode: 'wall',
   timerSeconds: 180,
   timerDuration: 180,
   isRunning: false,
@@ -1886,6 +1926,433 @@ function ensureGalleryStyles() {
       padding: 16px 18px;
       line-height: 1.55;
     }
+
+    /* Visually hidden status region for screen readers */
+    .hrh-gal-sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    /* 2-Tier Dark-Room Discovery Controls */
+    .hrh-gal-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .hrh-gal-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 12px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+    .hrh-gal-toolbar-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      flex: 1 1 460px;
+      min-width: 0;
+    }
+    .hrh-gal-select {
+      background: rgba(6, 9, 17, 0.9);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      min-height: 34px;
+    }
+    .hrh-gal-select:hover,
+    .hrh-gal-select:focus-visible {
+      border-color: rgba(251, 191, 36, 0.45);
+      outline: none;
+    }
+    .hrh-gal-search-wrap {
+      position: relative;
+      flex: 1 1 200px;
+      max-width: 300px;
+      min-width: 160px;
+      display: flex;
+      align-items: center;
+    }
+    .hrh-gal-search-icon {
+      position: absolute;
+      left: 12px;
+      font-size: 0.75rem;
+      color: #64748b;
+      pointer-events: none;
+    }
+    .hrh-gal-search {
+      width: 100%;
+      background: rgba(6, 9, 17, 0.9);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 7px 30px 7px 32px;
+      font-size: 0.78rem;
+      font-family: inherit;
+      min-height: 34px;
+      box-sizing: border-box;
+    }
+    .hrh-gal-search::placeholder {
+      color: #64748b;
+    }
+    .hrh-gal-search:focus-visible {
+      outline: none;
+      border-color: rgba(251, 191, 36, 0.55);
+      box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.14);
+    }
+    .hrh-gal-search-clear {
+      position: absolute;
+      right: 8px;
+      background: none;
+      border: none;
+      color: #94a3b8;
+      cursor: pointer;
+      font-size: 0.9rem;
+      line-height: 1;
+      padding: 3px 5px;
+    }
+    .hrh-gal-view-switch {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: 999px;
+      background: rgba(6, 9, 17, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .hrh-gal-view-btn {
+      background: transparent;
+      color: #94a3b8;
+      border: none;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.16s ease;
+    }
+    .hrh-gal-view-btn.is-active {
+      background: #fbbf24;
+      color: #060911;
+    }
+    .hrh-gal-status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 2px 2px 14px;
+      font-size: 0.8rem;
+      color: #94a3b8;
+    }
+    .hrh-gal-reset-btn {
+      background: rgba(251, 191, 36, 0.12);
+      color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Museum Attribution & Free Entry Pills */
+    .hrh-gal-museum-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+      font-size: 0.74rem;
+      color: #94a3b8;
+    }
+    .hrh-gal-free-pill {
+      font-size: 0.64rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #86efac;
+      background: rgba(22, 163, 74, 0.14);
+      border: 1px solid rgba(74, 222, 128, 0.32);
+      padding: 1px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .hrh-gal-hero-museum-link {
+      color: #fde68a;
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px dotted rgba(251, 191, 36, 0.45);
+    }
+    .hrh-gal-hero-museum-link:hover {
+      color: #ffffff;
+      border-bottom-color: #ffffff;
+    }
+    .hrh-gal-piece,
+    .hrh-gal-tl-node {
+      content-visibility: auto;
+      contain-intrinsic-size: 320px;
+    }
+
+    /* Chronological Timeline View */
+    .hrh-gal-era-section {
+      margin-bottom: 42px;
+    }
+    .hrh-gal-era-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      padding-bottom: 10px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid rgba(251, 191, 36, 0.24);
+    }
+    .hrh-gal-era-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.32rem;
+      font-weight: 600;
+      color: #fef3c7;
+      margin: 0;
+    }
+    .hrh-gal-era-range {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #94a3b8;
+    }
+    .hrh-gal-tl-spine {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-left: 34px;
+    }
+    .hrh-gal-tl-spine::before {
+      content: '';
+      position: absolute;
+      left: 11px;
+      top: 16px;
+      bottom: 16px;
+      width: 2px;
+      background: linear-gradient(180deg, rgba(251, 191, 36, 0.55) 0%, rgba(251, 191, 36, 0.14) 100%);
+    }
+    .hrh-gal-tl-node {
+      position: relative;
+      display: grid;
+      grid-template-columns: 92px 156px minmax(0, 1fr);
+      gap: 18px;
+      align-items: center;
+      padding: 14px 18px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(16, 23, 38, 0.85) 0%, rgba(8, 12, 22, 0.92) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      cursor: pointer;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .hrh-gal-tl-node::before {
+      content: '';
+      position: absolute;
+      left: -28px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      background: #fbbf24;
+      border: 3px solid #060911;
+      box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.5);
+    }
+    .hrh-gal-tl-node:hover {
+      transform: translateX(4px);
+      border-color: rgba(251, 191, 36, 0.42);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
+    }
+    .hrh-gal-tl-year {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #fde68a;
+      line-height: 1.15;
+    }
+    .hrh-gal-tl-thumb {
+      width: 156px;
+      height: 102px;
+      border-radius: 8px;
+      background: radial-gradient(circle at 50% 20%, #1c263b 0%, #070a12 100%);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 6px;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: clip;
+    }
+    .hrh-gal-tl-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+    .hrh-gal-tl-body {
+      min-width: 0;
+    }
+    .hrh-gal-empty {
+      text-align: center;
+      padding: 48px 20px;
+      border-radius: 14px;
+      border: 1px dashed rgba(255, 255, 255, 0.16);
+      background: rgba(15, 23, 42, 0.4);
+      color: #cbd5e1;
+    }
+
+    /* Cinema Stage Museum Link & "In Conversation With..." Drawer */
+    .hrh-cinema-museum-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(134, 239, 172, 0.32);
+      background: rgba(22, 163, 74, 0.12);
+      color: #bbf7d0;
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+    .hrh-cinema-museum-link.is-standard {
+      border-color: rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.06);
+      color: #cbd5e1;
+    }
+    .hrh-cinema-museum-link:hover {
+      background: rgba(251, 191, 36, 0.18);
+      border-color: rgba(251, 191, 36, 0.5);
+      color: #fef3c7;
+    }
+    .hrh-conv-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .hrh-conv-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .hrh-conv-top {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .hrh-conv-thumb {
+      width: 82px;
+      height: 62px;
+      flex-shrink: 0;
+      border-radius: 7px;
+      background: #070a12;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 4px;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hrh-conv-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+    .hrh-conv-thread {
+      font-size: 0.67rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #fbbf24;
+    }
+    .hrh-conv-prompt {
+      margin: 0;
+      font-size: 0.81rem;
+      color: #cbd5e1;
+      line-height: 1.45;
+    }
+    .hrh-upnext-conv-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    @media (max-width: 768px) {
+      .hrh-gal-select,
+      .hrh-gal-search {
+        font-size: 16px;
+      }
+      .hrh-gal-search-wrap {
+        max-width: none;
+        flex: 1 1 100%;
+      }
+      .hrh-gal-tl-spine {
+        padding-left: 18px;
+      }
+      .hrh-gal-tl-spine::before {
+        left: 4px;
+      }
+      .hrh-gal-tl-node {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .hrh-gal-tl-node::before {
+        left: -19px;
+        top: 22px;
+        transform: none;
+      }
+      .hrh-gal-tl-thumb {
+        width: 100%;
+        height: 140px;
+      }
+      .hrh-cinema-museum-link {
+        display: none;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hrh-gal-tl-node,
+      .hrh-gal-view-btn {
+        transition: none !important;
+      }
+    }
   `;
   document.head.appendChild(style);
 }
@@ -2427,13 +2894,32 @@ export async function openProjectorMode(targetItemOrId) {
   ensureGalleryStyles();
   await preloadUnitSourceTours('masterpiece_gallery');
 
+  const ks2Safeguard = isKs2GallerySafeguardActive();
+  const ks2AllowedSet = ks2Safeguard ? new Set(HOMEPAGE_SPOTLIGHT_POOL_KS2) : null;
+  const allowedPool = MASTERPIECES_DATA.filter((m) => {
+    if (PENDING_STUDIO_AUDIO_IDS.has(m.id)) return false;
+    if (ks2Safeguard) {
+      const k = m.kind || getGalleryMeta(m).kind || 'painting';
+      if (k === 'parallel_witness' || k === 'compare_canvas') return false;
+      return ks2AllowedSet.has(m.id);
+    }
+    return true;
+  });
+
   let item = getActiveMasterpiece();
   if (typeof targetItemOrId === 'string') {
     const found = MASTERPIECES_DATA.find((m) => m.id === targetItemOrId);
     if (found) {
-      studioState.currentId = found.id;
-      studioState.activeCustomItem = null;
-      item = found;
+      if (ks2Safeguard && !ks2AllowedSet.has(found.id)) {
+        const safeFallback = allowedPool[0] || found;
+        studioState.currentId = safeFallback.id;
+        studioState.activeCustomItem = null;
+        item = safeFallback;
+      } else {
+        studioState.currentId = found.id;
+        studioState.activeCustomItem = null;
+        item = found;
+      }
     }
   } else if (targetItemOrId && typeof targetItemOrId === 'object') {
     item = buildDynamicStudioItem(targetItemOrId);
@@ -2445,6 +2931,8 @@ export async function openProjectorMode(targetItemOrId) {
 
   const tourId = getMasterpieceTourId(item);
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
+  const museumLink = resolveGalleryMuseumLink(item);
+  const conversations = getGalleryConversations(item.id, allowedPool);
   const isDynamicFallback = Boolean(item._isDynamicFallback || String(item.id || '').startsWith('dynamic_'));
   const isDiptych = tour?.layout === 'diptych' && Boolean(tour?.imageA && tour?.imageB);
   const imgUrl = getAssetUrl(tour?.image || item.image);
@@ -2489,13 +2977,20 @@ export async function openProjectorMode(targetItemOrId) {
       <div class="hrh-cinema-stage" data-cinema-stage style="cursor:${dare ? 'crosshair' : 'default'};">
         <img class="hrh-cinema-img" src="${imgUrl}" alt="${item.title}" draggable="false" />
         ${
-          tour?.painterTrack
+          tour
             ? `<div class="hrh-upnext-card" data-upnext-card role="region" aria-live="polite" hidden></div>`
             : ''
         }
         <div class="hrh-stamp-toast" data-stamp-toast hidden style="position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:25;background:rgba(15,23,42,0.92);border:1px solid rgba(251,191,36,0.6);color:#fef3c7;padding:7px 14px;border-radius:999px;font-size:0.78rem;font-weight:800;display:none;align-items:center;gap:7px;box-shadow:0 8px 24px rgba(0,0,0,0.65);pointer-events:none;"></div>
       </div>
     `;
+
+  const museumTopPillHtml = museumLink.url
+    ? `<a class="hrh-cinema-museum-link ${museumLink.isFreeEntry ? '' : 'is-standard'}" href="${escapeHtml(museumLink.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(museumLink.label)}">
+        <i class="fa-solid fa-landmark"></i>
+        <span>${escapeHtml(museumLink.name)}${museumLink.isFreeEntry ? ' &middot; Free entry' : ''} &#8599;</span>
+      </a>`
+    : '';
 
   const topHeaderHtml = isDiptych
     ? `
@@ -2507,18 +3002,20 @@ export async function openProjectorMode(targetItemOrId) {
         <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;">
           <span data-cinema-heading style="font-family:'Playfair Display',Georgia,serif;font-size:1.02rem;font-weight:600;color:#f8fafc;">${cleanShortTitle(item.title)}</span>
           <span data-cinema-subhead style="font-size:0.78rem;color:#94a3b8;margin-left:4px;">${escapeHtml(tour.eyebrow || `${item.artist} · ${item.date}`)}</span>
+          ${museumTopPillHtml}
         </div>
       </div>
     `
     : `
-      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;">
+      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0;">
         <span data-cinema-heading style="font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;font-weight:600;color:#f8fafc;">${cleanShortTitle(item.title)}</span>
-        <span data-cinema-subhead style="font-size:0.8rem;color:#94a3b8;margin-left:6px;">${item.artist} · ${item.date}</span>
+        <span data-cinema-subhead style="font-size:0.8rem;color:#94a3b8;">${escapeHtml(item.artist)}${item.date ? ` &middot; ${escapeHtml(item.date)}` : ''}</span>
         ${
           tour?.painterTrack
             ? `<button type="button" class="hrh-cbtn hrh-painter-pill" data-toggle-painter title="45-second audio portrait of the artist">🎨 ${tour.painterTrack.buttonLabel}</button>`
             : ''
         }
+        ${museumTopPillHtml}
       </div>
     `;
 
@@ -2555,6 +3052,47 @@ export async function openProjectorMode(targetItemOrId) {
               : '<span></span>'
           }
           <button type="button" class="hrh-cbtn hrh-cbtn-primary" data-challenge-close>Close Panel</button>
+        </div>
+      </aside>
+
+      <aside class="hrh-challenge-pane hrh-conv-pane" data-conv-overlay aria-label="In Conversation With">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+          <div>
+            <div style="font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#fbbf24;">Conversing With History</div>
+            <h3 style="margin:2px 0 0;font-family:'Playfair Display',Georgia,serif;font-size:1.14rem;color:#f8fafc;">In Conversation With&hellip;</h3>
+          </div>
+          <button type="button" data-conv-close aria-label="Close Conversations" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);color:#f8fafc;width:30px;height:30px;border-radius:999px;cursor:pointer;font-size:1.05rem;">&times;</button>
+        </div>
+        <p style="margin:8px 0 0;font-size:0.78rem;color:#94a3b8;line-height:1.45;">Put <strong style="color:#f8fafc;">${escapeHtml(cleanShortTitle(item.title))}</strong> in dialogue with works from other centuries.</p>
+
+        <div class="hrh-conv-list">
+          ${conversations
+            .map((conv) => {
+              const comp = conv.item;
+              return `
+                <article class="hrh-conv-card">
+                  <div class="hrh-conv-top">
+                    <div class="hrh-conv-thumb">
+                      <img src="${getAssetUrl(comp.image)}" alt="${escapeHtml(cleanShortTitle(comp.title))}" />
+                    </div>
+                    <div style="min-width:0;flex:1;">
+                      <div class="hrh-conv-thread">${escapeHtml(conv.thread)}</div>
+                      <div style="font-family:'Playfair Display',Georgia,serif;font-size:0.96rem;font-weight:600;color:#f8fafc;line-height:1.25;margin-top:2px;">${escapeHtml(cleanShortTitle(comp.title))}</div>
+                      <div style="font-size:0.74rem;color:#94a3b8;margin-top:2px;">${escapeHtml(cleanArtistName(comp.artist))} &middot; ${escapeHtml(conv.yearLabel)} <span style="color:#fde68a;font-weight:700;">(${escapeHtml(conv.gapLabel)})</span></div>
+                    </div>
+                  </div>
+                  <p class="hrh-conv-prompt">${escapeHtml(conv.prompt)}</p>
+                  <button type="button" class="hrh-cbtn hrh-cbtn-primary" data-conv-jump="${comp.id}" style="align-self:flex-start;padding:6px 13px;font-size:0.76rem;">
+                    <span>Open in Cinema Stage &rarr;</span>
+                  </button>
+                </article>
+              `;
+            })
+            .join('')}
+        </div>
+
+        <div style="margin-top:auto;padding-top:16px;display:flex;justify-content:flex-end;">
+          <button type="button" class="hrh-cbtn" data-conv-close style="border-color:rgba(255,255,255,0.2);background:rgba(255,255,255,0.06);">Close Panel</button>
         </div>
       </aside>
     </div>
@@ -2624,6 +3162,25 @@ export async function openProjectorMode(targetItemOrId) {
           <button type="button" data-timer-reset style="padding:5px 8px;border-radius:6px;border:1px solid rgba(255,255,255,0.15);background:transparent;color:#cbd5e1;font-size:0.75rem;cursor:pointer;">Reset</button>
         </div>
       </div>
+
+      ${
+        museumLink.name
+          ? `
+      <div style="padding:10px;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.09);margin-bottom:10px;">
+        <div style="font-size:0.68rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#fbbf24;margin-bottom:3px;">See It in Person</div>
+        <div style="font-size:0.81rem;font-weight:600;color:#f8fafc;">${escapeHtml(museumLink.name)}</div>
+        ${museumLink.cityTag ? `<div style="font-size:0.72rem;color:#94a3b8;margin-top:1px;">${escapeHtml(museumLink.cityTag)}</div>` : ''}
+        ${
+          museumLink.url
+            ? `<a href="${escapeHtml(museumLink.url)}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:5px;margin-top:7px;font-size:0.75rem;font-weight:700;color:#bae6fd;text-decoration:none;">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> ${escapeHtml(museumLink.label || 'Visit Official Collection')}
+              </a>`
+            : ''
+        }
+      </div>
+      `
+          : ''
+      }
 
       <details style="border-top:1px solid rgba(255,255,255,0.08);padding-top:8px;">
         <summary style="cursor:pointer;font-size:0.76rem;font-weight:700;color:#fde68a;">${isDynamicFallback ? 'Discussion Prompts &amp; Caption' : 'Discussion Prompts &amp; Secret'}</summary>
@@ -2697,6 +3254,14 @@ export async function openProjectorMode(targetItemOrId) {
             : ''
         }
         ${
+          conversations.length > 0
+            ? `<button type="button" class="hrh-cbtn" data-open-conversations title="Compare with companion works across history">
+                <i class="fa-solid fa-comments"></i>
+                <span>In Conversation</span>
+              </button>`
+            : ''
+        }
+        ${
           tour?.classChallenge
             ? `<button type="button" class="hrh-cbtn hrh-cbtn-challenge" data-open-challenge>Next: Class Challenge ▸</button>`
             : ''
@@ -2735,6 +3300,8 @@ export async function openProjectorMode(targetItemOrId) {
   const challengeBtn = dialog.querySelector('[data-open-challenge]');
   const challengeOverlay = dialog.querySelector('[data-challenge-overlay]');
   const challengePanel = dialog.querySelector('[data-ch-panel]');
+  const convBtn = dialog.querySelector('[data-open-conversations]');
+  const convOverlay = dialog.querySelector('[data-conv-overlay]');
   const upNextCard = dialog.querySelector('[data-upnext-card]');
   const stampToast = dialog.querySelector('[data-stamp-toast]');
   const compareBtn = dialog.querySelector('[data-open-compare]');
@@ -3308,13 +3875,25 @@ export async function openProjectorMode(targetItemOrId) {
       if (!upNextCard || !tour?.painterTrack) return;
       clearUpNext(false);
       const paintingTitle = escapeHtml(cleanShortTitle(item.title));
+      const convJumpChipsHtml = conversations.length
+        ? `<div class="hrh-upnext-conv-strip">
+            <span style="font-size:0.7rem;font-weight:700;color:#fbbf24;align-self:center;">In Conversation:</span>
+            ${conversations
+              .map(
+                (c) =>
+                  `<button type="button" class="hrh-upnext-btn-stay" data-upnext-conv="${c.item.id}" style="font-size:0.72rem;padding:4px 10px;">${escapeHtml(cleanShortTitle(c.item.title))} (${escapeHtml(c.yearLabel)}) &rarr;</button>`
+              )
+              .join('')}
+          </div>`
+        : '';
+
       upNextCard.innerHTML = `
         <div class="hrh-upnext-body">
           <img class="hrh-upnext-thumb" src="${imgUrl}" alt="${paintingTitle}" />
           <div class="hrh-upnext-meta">
             <div class="hrh-upnext-kicker">Artist Portrait Complete</div>
             <div class="hrh-upnext-title">Return to ${paintingTitle}</div>
-            <p class="hrh-upnext-sub">Go back to the full canvas or launch the Class Challenge.</p>
+            <p class="hrh-upnext-sub">Go back to the full canvas, launch the Class Challenge, or follow a cross-century link.</p>
             <div class="hrh-upnext-actions">
               <button type="button" class="hrh-upnext-btn-play" data-upnext-back>
                 ← Back to Painting
@@ -3325,6 +3904,7 @@ export async function openProjectorMode(targetItemOrId) {
                   : ''
               }
             </div>
+            ${convJumpChipsHtml}
           </div>
         </div>
       `;
@@ -3348,6 +3928,70 @@ export async function openProjectorMode(targetItemOrId) {
           setChallengeOpen(true);
         };
       }
+      upNextCard.querySelectorAll('[data-upnext-conv]').forEach((btn) => {
+        btn.onclick = (e) => {
+          e.stopPropagation();
+          const tid = btn.dataset.upnextConv;
+          if (tid) openProjectorMode(tid);
+        };
+      });
+    };
+
+    const showUpNextConversations = () => {
+      if (!upNextCard || (!conversations.length && !tour?.classChallenge)) return;
+      clearUpNext(false);
+      const lead = conversations[0];
+      upNextCard.innerHTML = `
+        <div class="hrh-upnext-body">
+          <img class="hrh-upnext-thumb" src="${lead ? getAssetUrl(lead.item.image) : imgUrl}" alt="${lead ? escapeHtml(cleanShortTitle(lead.item.title)) : escapeHtml(cleanShortTitle(item.title))}" />
+          <div class="hrh-upnext-meta">
+            <div class="hrh-upnext-kicker">Conversing With History</div>
+            <div class="hrh-upnext-title">${lead ? `Next: ${escapeHtml(cleanShortTitle(lead.item.title))} (${escapeHtml(lead.gapLabel)})` : 'Story Complete'}</div>
+            <p class="hrh-upnext-sub">${lead ? escapeHtml(lead.prompt) : 'Compare this work or open the Class Challenge.'}</p>
+            <div class="hrh-upnext-actions">
+              ${
+                conversations.length
+                  ? `<button type="button" class="hrh-upnext-btn-play" data-upnext-open-conv>
+                      <i class="fa-solid fa-comments"></i> Compare ${conversations.length} Works
+                    </button>`
+                  : ''
+              }
+              ${
+                tour?.classChallenge
+                  ? '<button type="button" class="hrh-upnext-btn-stay" data-upnext-challenge>Class Challenge ▸</button>'
+                  : ''
+              }
+              <button type="button" class="hrh-upnext-btn-stay" data-upnext-stay>Stay</button>
+            </div>
+          </div>
+        </div>
+      `;
+      upNextCard.hidden = false;
+      requestAnimationFrame(() => upNextCard.classList.add('is-visible'));
+
+      const openConvBtn = upNextCard.querySelector('[data-upnext-open-conv]');
+      if (openConvBtn) {
+        openConvBtn.onclick = (e) => {
+          e.stopPropagation();
+          clearUpNext(true);
+          setConversationsOpen(true);
+        };
+      }
+      const chBtn = upNextCard.querySelector('[data-upnext-challenge]');
+      if (chBtn) {
+        chBtn.onclick = (e) => {
+          e.stopPropagation();
+          clearUpNext(true);
+          setChallengeOpen(true);
+        };
+      }
+      const stayBtn = upNextCard.querySelector('[data-upnext-stay]');
+      if (stayBtn) {
+        stayBtn.onclick = (e) => {
+          e.stopPropagation();
+          clearUpNext(true);
+        };
+      }
     };
 
     audio.addEventListener('play', syncPlayUi);
@@ -3361,6 +4005,8 @@ export async function openProjectorMode(targetItemOrId) {
       }
       if (activeTrackMode === 'main' && tour?.painterTrack) {
         showUpNextPainter();
+      } else if (activeTrackMode === 'main') {
+        showUpNextConversations();
       } else if (activeTrackMode === 'painter') {
         showPainterFinished();
       }
@@ -3568,6 +4214,24 @@ export async function openProjectorMode(targetItemOrId) {
     }
   };
 
+  const setConversationsOpen = (openState) => {
+    if (!convOverlay) return;
+    const isOpen = Boolean(openState);
+    if (isOpen) {
+      clearUpNext(true);
+      if (teacherDrawer) {
+        teacherDrawer.classList.remove('is-open');
+        if (teacherBtn) teacherBtn.classList.remove('is-on');
+      }
+      if (challengeOverlay) {
+        challengeOverlay.classList.remove('is-open');
+      }
+    }
+    convOverlay.classList.toggle('is-open', isOpen);
+    if (convBtn) convBtn.classList.toggle('is-on', isOpen);
+    dialog.classList.toggle('is-challenge-open', isOpen || Boolean(challengeOverlay?.classList.contains('is-open')));
+  };
+
   const setChallengeOpen = (openState) => {
     if (!challengeOverlay || !tour?.classChallenge) return;
     const isOpen = Boolean(openState);
@@ -3577,11 +4241,28 @@ export async function openProjectorMode(targetItemOrId) {
         teacherDrawer.classList.remove('is-open');
         if (teacherBtn) teacherBtn.classList.remove('is-on');
       }
+      if (convOverlay) {
+        convOverlay.classList.remove('is-open');
+        if (convBtn) convBtn.classList.remove('is-on');
+      }
       renderChallengeTab('verbal');
     }
     challengeOverlay.classList.toggle('is-open', isOpen);
-    dialog.classList.toggle('is-challenge-open', isOpen);
+    dialog.classList.toggle('is-challenge-open', isOpen || Boolean(convOverlay?.classList.contains('is-open')));
   };
+
+  if (convBtn) {
+    convBtn.onclick = () => setConversationsOpen(!convOverlay?.classList.contains('is-open'));
+  }
+  dialog.querySelectorAll('[data-conv-close]').forEach((b) => {
+    b.onclick = () => setConversationsOpen(false);
+  });
+  dialog.querySelectorAll('[data-conv-jump]').forEach((b) => {
+    b.onclick = () => {
+      const targetId = b.dataset.convJump;
+      if (targetId) openProjectorMode(targetId);
+    };
+  });
 
   if (challengeBtn) {
     challengeBtn.onclick = () => setChallengeOpen(!challengeOverlay?.classList.contains('is-open'));
@@ -3716,14 +4397,16 @@ function renderGalleryPieceCard(m) {
   const tourId = getMasterpieceTourId(m);
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
   const meta = getGalleryMeta(m);
-  const kind = m.kind || meta.kind || 'painting';
+  const medium = resolveGalleryMedium(m, meta);
+  const museumLink = resolveGalleryMuseumLink(m);
   const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '1:45';
   const artistName = cleanArtistName(m.artist);
   const shortTitle = cleanShortTitle(m.title);
-  const isParallel = kind === 'parallel_witness';
-  const isCompare = kind === 'compare_canvas';
-  const isCartoon = kind === 'cartoon';
-  const isArtefact = kind === 'artefact';
+  const dateDisplay = m.date || m.year || '';
+  const isParallel = medium === 'compare';
+  const isCartoon = medium === 'cartoon';
+  const isArtefact = medium === 'artefact';
+  const isPhoto = medium === 'photography';
   const isStamped = hasGalleryCuratorStamp(m.id);
 
   const frameInnerHtml = m.imageB
@@ -3734,19 +4417,26 @@ function renderGalleryPieceCard(m) {
     : `<img src="${getAssetUrl(m.image)}" alt="${escapeHtml(shortTitle)}" loading="lazy" decoding="async" />`;
 
   const badgeHtml = isParallel
-    ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-scale-balanced"></i> Parallel Witness · ${durLabel}</span>`
-    : isCompare
-      ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-scale-balanced"></i> Compare · ${durLabel}</span>`
-      : isCartoon && tourId
-        ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-newspaper"></i> Cartoon · ${durLabel}</span>`
-        : isArtefact && tourId
-          ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-landmark"></i> Artefact · ${durLabel}</span>`
+    ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-scale-balanced"></i> ${m.kind === 'compare_canvas' ? 'Compare' : 'Parallel Witness'} · ${durLabel}</span>`
+    : isCartoon && tourId
+      ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-newspaper"></i> Cartoon · ${durLabel}</span>`
+      : isArtefact && tourId
+        ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-landmark"></i> Artefact · ${durLabel}</span>`
+        : isPhoto && tourId
+          ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-camera"></i> Photo · ${durLabel}</span>`
           : tourId
             ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-headphones"></i> Two-Voice · ${durLabel}</span>`
             : `<span class="hrh-gal-story-pill is-archive"><i class="fa-solid fa-magnifying-glass"></i> Canvas Study</span>`;
 
   const stampPillHtml = isStamped
     ? `<span class="hrh-gal-stage-pill" style="color:#fde68a;border-color:rgba(251,191,36,0.45);background:rgba(251,191,36,0.12);">✓ Stamped</span>`
+    : '';
+
+  const museumLineHtml = museumLink.name
+    ? `<div class="hrh-gal-museum-line">
+        <span><i class="fa-solid fa-landmark" style="font-size:0.66rem;margin-right:4px;color:#64748b;"></i>${escapeHtml(museumLink.name)}</span>
+        ${museumLink.isUkFree ? `<span class="hrh-gal-free-pill">UK Free Entry</span>` : ''}
+      </div>`
     : '';
 
   return `
@@ -3764,7 +4454,8 @@ function renderGalleryPieceCard(m) {
           ${badgeHtml}
         </div>
         <h3 class="hrh-gal-title">${escapeHtml(shortTitle)}</h3>
-        <p class="hrh-gal-byline">${escapeHtml(artistName)}${m.date ? ` &middot; ${escapeHtml(m.date)}` : ''}</p>
+        <p class="hrh-gal-byline">${escapeHtml(artistName)}${dateDisplay ? ` &middot; ${escapeHtml(dateDisplay)}` : ''}</p>
+        ${museumLineHtml}
         <p class="hrh-gal-hook">${escapeHtml(meta.hook)}</p>
       </div>
     </article>
@@ -3783,9 +4474,10 @@ function renderGalleryHeroHtml() {
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
   const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '1:55';
   const meta = getGalleryMeta(item);
+  const museumLink = resolveGalleryMuseumLink(item);
   const shortTitle = cleanShortTitle(item.title);
   const artistName = cleanArtistName(item.artist);
-  const museumName = cleanMuseumName(item.location);
+  const museumName = museumLink.name || cleanMuseumName(item.location);
 
   return `
     <article class="hrh-gal-hero" aria-label="Exhibition Spotlight">
@@ -3804,7 +4496,15 @@ function renderGalleryHeroHtml() {
         <h2 class="hrh-gal-hero-title">${escapeHtml(shortTitle)}</h2>
         <div class="hrh-gal-hero-attr">
           ${escapeHtml(artistName)}${item.date ? ` &middot; ${escapeHtml(item.date)}` : ''}
-          ${museumName ? `<span class="hrh-gal-hero-museum">${escapeHtml(museumName)}</span>` : ''}
+          ${
+            museumName
+              ? `<span class="hrh-gal-hero-museum">${
+                  museumLink.url
+                    ? `<a class="hrh-gal-hero-museum-link" href="${escapeHtml(museumLink.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(museumName)}${museumLink.isFreeEntry ? ' · Free entry' : ''} &#8599;</a>`
+                    : escapeHtml(museumName)
+                }</span>`
+              : ''
+          }
         </div>
         <p class="hrh-gal-hero-hook">${escapeHtml(meta.hook)}</p>
         <div class="hrh-gal-hero-tags">
@@ -3825,11 +4525,9 @@ function renderGalleryHeroHtml() {
   `;
 }
 
-export function getMasterpieceStudioHtml() {
-  ensureGalleryStyles();
-  const ks2Safeguard = isKs2GallerySafeguardActive();
+function getVisibleGalleryPool(ks2Safeguard) {
   const ks2AllowedSet = ks2Safeguard ? new Set(HOMEPAGE_SPOTLIGHT_POOL_KS2) : null;
-  const visiblePool = MASTERPIECES_DATA.filter((m) => {
+  return MASTERPIECES_DATA.filter((m) => {
     if (PENDING_STUDIO_AUDIO_IDS.has(m.id)) return false;
     const kind = m.kind || getGalleryMeta(m).kind || 'painting';
     if (ks2Safeguard) {
@@ -3838,126 +4536,348 @@ export function getMasterpieceStudioHtml() {
     }
     return true;
   });
-  if (ks2Safeguard && (studioState.activeFilter === 'parallel_witness' || studioState.activeFilter === 'KS3' || studioState.activeFilter === 'GCSE')) {
-    studioState.activeFilter = 'all';
-  }
-  const totalCount = visiblePool.length;
-  const storiesCount = visiblePool.filter((m) => !!getMasterpieceTourId(m)).length;
-  const cartoonsArtefactsCount = visiblePool.filter((m) => {
-    const k = m.kind || getGalleryMeta(m).kind;
-    return k === 'cartoon' || k === 'artefact';
-  }).length;
-  if (studioState.activeFilter === 'cartoons_artefacts' && cartoonsArtefactsCount === 0) {
-    studioState.activeFilter = 'all';
-  }
-  const compareCount = visiblePool.filter((m) => (m.kind || getGalleryMeta(m).kind) === 'compare_canvas').length;
-  const parallelCount = visiblePool.filter((m) => {
-    const k = m.kind || getGalleryMeta(m).kind;
-    return k === 'parallel_witness' || k === 'compare_canvas';
-  }).length;
-  const filters = [
-    { key: 'all', label: `All (${totalCount})` },
-    { key: 'stories', label: `🎧 Audio Stories (${storiesCount})` },
-    ...(cartoonsArtefactsCount > 0
-      ? [{ key: 'cartoons_artefacts', label: `🗞️ Cartoons & Artefacts (${cartoonsArtefactsCount})` }]
-      : []),
-    ...(!ks2Safeguard && parallelCount > 0
-      ? [
-          {
-            key: 'parallel_witness',
-            label: compareCount > 0 ? `⚖️ Compare & Parallel (${parallelCount})` : `⚖️ Parallel Witness (${parallelCount})`,
-          },
-        ]
-      : []),
-    { key: 'KS2', label: 'KS2' },
-    ...(!ks2Safeguard ? [{ key: 'KS3', label: 'KS3' }, { key: 'GCSE', label: 'GCSE' }] : []),
-  ];
+}
 
-  const filtered = visiblePool.filter((m) => {
-    const k = m.kind || getGalleryMeta(m).kind;
-    if (studioState.activeFilter === 'all') return true;
-    if (studioState.activeFilter === 'stories') return !!getMasterpieceTourId(m);
-    if (studioState.activeFilter === 'cartoons_artefacts') {
-      return k === 'cartoon' || k === 'artefact';
+function sanitizeStudioFilters(visiblePool, ks2Safeguard) {
+  if (ks2Safeguard && (studioState.activeMedium === 'compare' || studioState.activeStage === 'KS3' || studioState.activeStage === 'GCSE')) {
+    studioState.activeMedium = 'all';
+    studioState.activeStage = 'all';
+  }
+  const hasMediumItems =
+    studioState.activeMedium === 'all' ||
+    visiblePool.some((m) => resolveGalleryMedium(m, getGalleryMeta(m)) === studioState.activeMedium);
+  if (!hasMediumItems) studioState.activeMedium = 'all';
+}
+
+function filterGalleryPool(visiblePool) {
+  const q = String(studioState.searchQuery || '').trim().toLowerCase();
+  return visiblePool.filter((m) => {
+    const meta = getGalleryMeta(m);
+    const medium = resolveGalleryMedium(m, meta);
+    if (studioState.activeMedium !== 'all' && medium !== studioState.activeMedium) return false;
+    if (studioState.activeEra !== 'all' && resolveGalleryEra(m) !== studioState.activeEra) return false;
+    if (studioState.activeStage !== 'all' && meta.stage !== studioState.activeStage) return false;
+    if (studioState.ukFreeOnly && !resolveGalleryMuseumLink(m).isUkFree) return false;
+    if (q) {
+      const museumLink = resolveGalleryMuseumLink(m);
+      const hay = [
+        m.title,
+        m.artist,
+        m.date,
+        m.year,
+        m.location,
+        museumLink.name,
+        m.category,
+        m.curatorHook,
+        meta.hook,
+        ...(Array.isArray(m.thematicLinks) ? m.thematicLinks : []),
+      ]
+        .filter(Boolean)
+        .join(' ')
+        .toLowerCase();
+      if (!hay.includes(q)) return false;
     }
-    if (studioState.activeFilter === 'parallel_witness') {
-      return k === 'parallel_witness' || k === 'compare_canvas';
-    }
-    return getGalleryMeta(m).stage === studioState.activeFilter;
+    return true;
   });
+}
+
+function isAnyGalleryFilterActive() {
+  return (
+    studioState.activeMedium !== 'all' ||
+    studioState.activeEra !== 'all' ||
+    studioState.activeStage !== 'all' ||
+    studioState.ukFreeOnly ||
+    Boolean(String(studioState.searchQuery || '').trim())
+  );
+}
+
+function renderGalleryTimelineHtml(filtered) {
+  if (!filtered.length) {
+    return `
+      <div class="hrh-gal-empty">
+        <p style="font-size:1rem;font-weight:600;margin:0 0 8px;">No works match this filter combination.</p>
+        <p style="font-size:0.84rem;color:#94a3b8;margin:0 0 14px;">Try clearing your search or switching back to All Eras.</p>
+        <button type="button" class="hrh-gal-reset-btn" data-gal-reset>Reset Filters</button>
+      </div>
+    `;
+  }
+
+  const sorted = [...filtered].sort((a, b) => resolveGallerySortYear(a) - resolveGallerySortYear(b));
+  return GALLERY_ERAS.map((era) => {
+    const eraItems = sorted.filter((m) => resolveGalleryEra(m) === era.key);
+    if (!eraItems.length) return '';
+    return `
+      <section class="hrh-gal-era-section" aria-label="${escapeHtml(era.label)}">
+        <header class="hrh-gal-era-header">
+          <h2 class="hrh-gal-era-title">${escapeHtml(era.shortLabel)} <span style="font-size:0.86rem;font-weight:500;color:#94a3b8;">(${eraItems.length})</span></h2>
+          <span class="hrh-gal-era-range">${escapeHtml(era.range)}</span>
+        </header>
+        <div class="hrh-gal-tl-spine">
+          ${eraItems
+            .map((m) => {
+              const meta = getGalleryMeta(m);
+              const medium = resolveGalleryMedium(m, meta);
+              const mediumLabel = GALLERY_MEDIUMS.find((x) => x.key === medium)?.shortLabel || 'Work';
+              const museumLink = resolveGalleryMuseumLink(m);
+              const tourId = getMasterpieceTourId(m);
+              const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
+              const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '';
+              const shortTitle = cleanShortTitle(m.title);
+              const artistName = cleanArtistName(m.artist);
+              const yearText = formatTimelineYear(m);
+
+              return `
+                <article class="hrh-gal-tl-node" data-open-piece="${m.id}" tabindex="0" role="button" aria-label="Open ${escapeHtml(shortTitle)} (${escapeHtml(yearText)}) in Cinema Stage">
+                  <div class="hrh-gal-tl-year">${escapeHtml(yearText)}</div>
+                  <div class="hrh-gal-tl-thumb">
+                    <img src="${getAssetUrl(m.image)}" alt="${escapeHtml(shortTitle)}" loading="lazy" decoding="async" />
+                  </div>
+                  <div class="hrh-gal-tl-body">
+                    <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+                      <span class="hrh-gal-stage-pill">${escapeHtml(mediumLabel)}</span>
+                      <span class="hrh-gal-stage-pill">${escapeHtml(meta.stage)}</span>
+                      ${
+                        tourId
+                          ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-headphones"></i> ${durLabel || 'Audio'}</span>`
+                          : ''
+                      }
+                      ${museumLink.isUkFree ? `<span class="hrh-gal-free-pill">UK Free Entry</span>` : ''}
+                    </div>
+                    <h3 class="hrh-gal-title" style="font-size:1.05rem;">${escapeHtml(shortTitle)}</h3>
+                    <p class="hrh-gal-byline" style="margin-top:2px;">${escapeHtml(artistName)}${museumLink.name ? ` &middot; ${escapeHtml(museumLink.name)}` : ''}</p>
+                    <p class="hrh-gal-hook" style="margin-top:4px;">${escapeHtml(meta.hook)}</p>
+                  </div>
+                </article>
+              `;
+            })
+            .join('')}
+        </div>
+      </section>
+    `;
+  }).join('');
+}
+
+function renderGalleryBodyHtml(visiblePool, filtered) {
+  const showStatus = isAnyGalleryFilterActive() || studioState.viewMode === 'timeline';
+  const statusBarHtml = showStatus
+    ? `<div class="hrh-gal-status-bar">
+        <span>Showing <strong style="color:#f8fafc;">${filtered.length}</strong> of ${visiblePool.length} works${studioState.viewMode === 'timeline' ? ' &middot; Chronological order (oldest first)' : ''}</span>
+        ${isAnyGalleryFilterActive() ? `<button type="button" class="hrh-gal-reset-btn" data-gal-reset>Reset Filters</button>` : ''}
+      </div>`
+    : '';
+
+  if (studioState.viewMode === 'timeline') {
+    return `${statusBarHtml}${renderGalleryTimelineHtml(filtered)}`;
+  }
+
+  if (!filtered.length) {
+    return `
+      ${statusBarHtml}
+      <div class="hrh-gal-empty">
+        <p style="font-size:1rem;font-weight:600;margin:0 0 8px;">No works match this filter combination.</p>
+        <p style="font-size:0.84rem;color:#94a3b8;margin:0 0 14px;">Try clearing your search or switching back to All Works.</p>
+        <button type="button" class="hrh-gal-reset-btn" data-gal-reset>Reset Filters</button>
+      </div>
+    `;
+  }
 
   const featured = filtered.filter((m) => !!getMasterpieceTourId(m));
-  const rest = studioState.activeFilter === 'stories' ? [] : filtered.filter((m) => !getMasterpieceTourId(m));
-  const showHero = studioState.activeFilter === 'all' || studioState.activeFilter === 'stories';
+  const rest = filtered.filter((m) => !getMasterpieceTourId(m));
+  const showHero = !isAnyGalleryFilterActive();
+
+  return `
+    ${statusBarHtml}
+    ${showHero ? renderGalleryHeroHtml() : ''}
+    ${
+      featured.length > 0
+        ? `
+          <div class="hrh-gal-wing-head">
+            <h2 class="hrh-gal-wing-title">Audio-Guided Collection (${featured.length})</h2>
+            <p class="hrh-gal-wing-note">Synchronised pan-and-zoom stories &middot; Meet the Painter &middot; Official Museum Links</p>
+          </div>
+          <div class="hrh-gal-featured">${featured.map(renderGalleryPieceCard).join('')}</div>
+        `
+        : ''
+    }
+    ${
+      rest.length > 0
+        ? `
+          <div class="hrh-gal-wing-head ${featured.length > 0 ? 'is-archive' : ''}">
+            <h2 class="hrh-gal-wing-title">Visual Archive Plates (${rest.length})</h2>
+            <p class="hrh-gal-wing-note">Uncropped full-canvas inspection &middot; 2.8&times; optical loupe &amp; Turn &amp; Talk timer</p>
+          </div>
+          <div class="hrh-gal-grid">${rest.map(renderGalleryPieceCard).join('')}</div>
+        `
+        : ''
+    }
+  `;
+}
+
+let galleryUrlHydrated = false;
+
+function hydrateGalleryFiltersFromUrl() {
+  if (galleryUrlHydrated || typeof window === 'undefined') return;
+  galleryUrlHydrated = true;
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const v = (params.get('view') || '').toLowerCase();
+    if (v && v !== 'gallery' && v !== 'masterpiece') return;
+
+    const validMediums = new Set(['all', 'painting', 'cartoon', 'artefact', 'photography', 'compare']);
+    const validEras = new Set(['all', 'ancient_medieval', 'early_modern', 'revolution_empire', 'modern']);
+    const validStages = new Set(['all', 'KS2', 'KS3', 'GCSE']);
+
+    const med = (params.get('medium') || '').toLowerCase().trim();
+    if (validMediums.has(med)) studioState.activeMedium = med;
+
+    const era = (params.get('era') || '').toLowerCase().trim();
+    if (validEras.has(era)) studioState.activeEra = era;
+
+    const stg = (params.get('stage') || '').toUpperCase().trim();
+    if (validStages.has(stg)) studioState.activeStage = stg;
+
+    const ukf = (params.get('ukfree') || '').toLowerCase().trim();
+    if (ukf === '1' || ukf === 'true') studioState.ukFreeOnly = true;
+
+    const q = params.get('q');
+    if (typeof q === 'string' && q.trim()) studioState.searchQuery = q.trim();
+
+    const mode = (params.get('mode') || params.get('viewMode') || '').toLowerCase().trim();
+    if (mode === 'timeline' || mode === 'wall') studioState.viewMode = mode;
+  } catch (_) {}
+}
+
+function syncGalleryUrlFromState() {
+  if (typeof window === 'undefined' || !window.history?.replaceState) return;
+  try {
+    const url = new URL(window.location.href);
+    const v = (url.searchParams.get('view') || '').toLowerCase();
+    if (v && v !== 'gallery' && v !== 'masterpiece') return;
+    if (!v) return;
+
+    const setOrDel = (key, val, def) => {
+      if (!val || val === def) url.searchParams.delete(key);
+      else url.searchParams.set(key, String(val));
+    };
+
+    setOrDel('medium', studioState.activeMedium, 'all');
+    setOrDel('era', studioState.activeEra, 'all');
+    setOrDel('stage', studioState.activeStage, 'all');
+    setOrDel('ukfree', studioState.ukFreeOnly ? '1' : '', '');
+    setOrDel('q', String(studioState.searchQuery || '').trim(), '');
+    setOrDel('mode', studioState.viewMode, 'wall');
+    url.searchParams.delete('viewMode');
+
+    window.history.replaceState(window.history.state || {}, '', url.toString());
+  } catch (_) {}
+}
+
+export function getMasterpieceStudioHtml() {
+  ensureGalleryStyles();
+  hydrateGalleryFiltersFromUrl();
+  const ks2Safeguard = isKs2GallerySafeguardActive();
+  const visiblePool = getVisibleGalleryPool(ks2Safeguard);
+  sanitizeStudioFilters(visiblePool, ks2Safeguard);
+
+  const mediumCounts = { all: visiblePool.length };
+  for (const m of visiblePool) {
+    const med = resolveGalleryMedium(m, getGalleryMeta(m));
+    mediumCounts[med] = (mediumCounts[med] || 0) + 1;
+  }
+  const ukFreeCount = visiblePool.filter((m) => resolveGalleryMuseumLink(m).isUkFree).length;
+  const filtered = filterGalleryPool(visiblePool);
+
+  const mediumIcons = {
+    all: '',
+    painting: 'fa-palette',
+    cartoon: 'fa-newspaper',
+    artefact: 'fa-landmark',
+    photography: 'fa-camera',
+    compare: 'fa-scale-balanced',
+  };
 
   return `
     <section class="hrh-gal-shell">
       <div class="hrh-gal-inner">
-        <header class="hrh-gal-topbar">
+        <header class="hrh-gal-topbar" style="margin-bottom:20px;padding-bottom:18px;">
           <div>
             <div class="hrh-gal-kicker">HistoryStep &middot; Two-Voice Art History</div>
             <h1 class="hrh-gal-wordmark">The Gallery<span class="hrh-gal-sub">Look closer. Every canvas hides an argument.</span></h1>
           </div>
-          <nav class="hrh-gal-pills" aria-label="Gallery filters">
-            ${filters
-              .map(
-                (f) =>
-                  `<button type="button" class="hrh-gal-pill ${studioState.activeFilter === f.key ? 'is-active' : ''}" data-gal-filter="${f.key}">${f.label}</button>`
-              )
-              .join('')}
-          </nav>
+          <div class="hrh-gal-view-switch" role="group" aria-label="Gallery layout">
+            <button type="button" class="hrh-gal-view-btn ${studioState.viewMode === 'wall' ? 'is-active' : ''}" data-gal-view="wall" aria-pressed="${studioState.viewMode === 'wall'}">
+              <i class="fa-solid fa-table-cells-large"></i> Wall
+            </button>
+            <button type="button" class="hrh-gal-view-btn ${studioState.viewMode === 'timeline' ? 'is-active' : ''}" data-gal-view="timeline" aria-pressed="${studioState.viewMode === 'timeline'}">
+              <i class="fa-solid fa-timeline"></i> Timeline
+            </button>
+          </div>
         </header>
 
-        ${showHero ? renderGalleryHeroHtml() : ''}
+        <div class="hrh-gal-controls" aria-label="Gallery discovery filters">
+          <nav class="hrh-gal-pills" aria-label="Filter by medium">
+            ${GALLERY_MEDIUMS.filter((m) => (mediumCounts[m.key] || 0) > 0)
+              .map((m) => {
+                const active = studioState.activeMedium === m.key;
+                const icon = mediumIcons[m.key] ? `<i class="fa-solid ${mediumIcons[m.key]}"></i> ` : '';
+                return `<button type="button" class="hrh-gal-pill ${active ? 'is-active' : ''}" data-gal-medium="${m.key}" aria-pressed="${active}">${icon}${escapeHtml(m.shortLabel)} (${mediumCounts[m.key] || 0})</button>`;
+              })
+              .join('')}
+          </nav>
 
-        ${
-          featured.length > 0
-            ? `
-              <div class="hrh-gal-wing-head">
-                <h2 class="hrh-gal-wing-title">Audio-Guided Collection (${featured.length})</h2>
-                <p class="hrh-gal-wing-note">Synchronised pan-and-zoom stories &middot; Meet the Painter &middot; Printable A4 Mats</p>
-              </div>
-              <div class="hrh-gal-featured">${featured.map(renderGalleryPieceCard).join('')}</div>
-            `
-            : ''
-        }
+          <div class="hrh-gal-toolbar">
+            <div class="hrh-gal-toolbar-left">
+              <select class="hrh-gal-select" data-gal-era aria-label="Filter by historical era">
+                <option value="all" ${studioState.activeEra === 'all' ? 'selected' : ''}>All Eras (539 BCE–Present)</option>
+                ${GALLERY_ERAS.map(
+                  (e) =>
+                    `<option value="${e.key}" ${studioState.activeEra === e.key ? 'selected' : ''}>${escapeHtml(e.label)}</option>`
+                ).join('')}
+              </select>
 
-        ${
-          rest.length > 0
-            ? `
-              <div class="hrh-gal-wing-head ${featured.length > 0 ? 'is-archive' : ''}">
-                <h2 class="hrh-gal-wing-title">Visual Archive Plates (${rest.length})</h2>
-                <p class="hrh-gal-wing-note">Uncropped full-canvas inspection &middot; 2.8&times; optical loupe &amp; Turn &amp; Talk timer</p>
-              </div>
-              <div class="hrh-gal-grid">${rest.map(renderGalleryPieceCard).join('')}</div>
-            `
-            : ''
-        }
+              ${
+                !ks2Safeguard
+                  ? `<select class="hrh-gal-select" data-gal-stage aria-label="Filter by Key Stage">
+                      <option value="all" ${studioState.activeStage === 'all' ? 'selected' : ''}>All Key Stages</option>
+                      <option value="KS2" ${studioState.activeStage === 'KS2' ? 'selected' : ''}>KS2 (Ages 7–11)</option>
+                      <option value="KS3" ${studioState.activeStage === 'KS3' ? 'selected' : ''}>KS3 (Ages 11–14)</option>
+                      <option value="GCSE" ${studioState.activeStage === 'GCSE' ? 'selected' : ''}>GCSE (Ages 14–16)</option>
+                    </select>`
+                  : ''
+              }
+
+              ${
+                ukFreeCount > 0
+                  ? `<button type="button" class="hrh-gal-pill ${studioState.ukFreeOnly ? 'is-active' : ''}" data-gal-ukfree aria-pressed="${studioState.ukFreeOnly}" title="Filter to works in free-entry UK public museums">
+                      <i class="fa-solid fa-landmark"></i> UK Free to Visit (${ukFreeCount})
+                    </button>`
+                  : ''
+              }
+            </div>
+
+            <div class="hrh-gal-search-wrap">
+              <i class="fa-solid fa-magnifying-glass hrh-gal-search-icon" aria-hidden="true"></i>
+              <input type="search" class="hrh-gal-search" data-gal-search value="${escapeHtml(studioState.searchQuery)}" placeholder="Search artist, museum, or topic…" aria-label="Search artworks by artist, museum, or topic" />
+              ${
+                studioState.searchQuery
+                  ? `<button type="button" class="hrh-gal-search-clear" data-gal-search-clear aria-label="Clear search">&times;</button>`
+                  : ''
+              }
+            </div>
+          </div>
+        </div>
+
+        <p class="hrh-gal-sr-only" role="status" data-gal-status></p>
+        <div data-gal-body>
+          ${renderGalleryBodyHtml(visiblePool, filtered)}
+        </div>
       </div>
     </section>
   `;
 }
 
-export function attachStudioEvents(container) {
+function bindGalleryBodyEvents(container) {
   if (!container) return;
-  ensureGalleryStyles();
-
-  // Preload tour durations once so badges show exact MM:SS
-  preloadUnitSourceTours('masterpiece_gallery').then((loadedNew) => {
-    if (loadedNew && document.body.contains(container)) {
-      container.innerHTML = getMasterpieceStudioHtml();
-      attachStudioEvents(container);
-    }
-  });
-
-  container.querySelectorAll('[data-gal-filter]').forEach((btn) => {
-    btn.onclick = () => {
-      studioState.activeFilter = btn.dataset.galFilter || 'all';
-      container.innerHTML = getMasterpieceStudioHtml();
-      attachStudioEvents(container);
-    };
-  });
-
   container.querySelectorAll('[data-hero-nav]').forEach((btn) => {
     btn.onclick = (e) => {
       e.stopPropagation();
@@ -3965,8 +4885,7 @@ export function attachStudioEvents(container) {
       const delta = Number(btn.dataset.heroNav) || 1;
       const cur = galleryHeroIdx ?? 0;
       galleryHeroIdx = (((cur + delta) % len) + len) % len;
-      container.innerHTML = getMasterpieceStudioHtml();
-      attachStudioEvents(container);
+      refreshGalleryBody(container);
     };
   });
 
@@ -3991,6 +4910,123 @@ export function attachStudioEvents(container) {
       }
     };
   });
+
+  container.querySelectorAll('[data-gal-reset]').forEach((btn) => {
+    btn.onclick = () => {
+      studioState.activeMedium = 'all';
+      studioState.activeEra = 'all';
+      studioState.activeStage = 'all';
+      studioState.ukFreeOnly = false;
+      studioState.searchQuery = '';
+      syncGalleryUrlFromState();
+      container.innerHTML = getMasterpieceStudioHtml();
+      attachStudioEvents(container);
+    };
+  });
+}
+
+function refreshGalleryBody(container, announcement = '') {
+  if (!container) return;
+  const bodyEl = container.querySelector('[data-gal-body]');
+  if (!bodyEl) return;
+  const ks2Safeguard = isKs2GallerySafeguardActive();
+  const visiblePool = getVisibleGalleryPool(ks2Safeguard);
+  sanitizeStudioFilters(visiblePool, ks2Safeguard);
+  syncGalleryUrlFromState();
+  const filtered = filterGalleryPool(visiblePool);
+  bodyEl.innerHTML = renderGalleryBodyHtml(visiblePool, filtered);
+  bindGalleryBodyEvents(container);
+  const statusEl = container.querySelector('[data-gal-status]');
+  if (statusEl) {
+    statusEl.textContent = announcement || `Showing ${filtered.length} of ${visiblePool.length} works`;
+  }
+}
+
+export function attachStudioEvents(container) {
+  if (!container) return;
+  ensureGalleryStyles();
+
+  // Preload tour durations once so badges show exact MM:SS without losing search focus
+  preloadUnitSourceTours('masterpiece_gallery').then((loadedNew) => {
+    if (loadedNew && document.body.contains(container)) {
+      refreshGalleryBody(container);
+    }
+  });
+
+  container.querySelectorAll('[data-gal-medium]').forEach((btn) => {
+    btn.onclick = () => {
+      studioState.activeMedium = btn.dataset.galMedium || 'all';
+      container.querySelectorAll('[data-gal-medium]').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      refreshGalleryBody(container);
+    };
+  });
+
+  const eraSelect = container.querySelector('[data-gal-era]');
+  if (eraSelect) {
+    eraSelect.onchange = () => {
+      studioState.activeEra = eraSelect.value || 'all';
+      refreshGalleryBody(container);
+    };
+  }
+
+  const stageSelect = container.querySelector('[data-gal-stage]');
+  if (stageSelect) {
+    stageSelect.onchange = () => {
+      studioState.activeStage = stageSelect.value || 'all';
+      refreshGalleryBody(container);
+    };
+  }
+
+  const ukFreeBtn = container.querySelector('[data-gal-ukfree]');
+  if (ukFreeBtn) {
+    ukFreeBtn.onclick = () => {
+      studioState.ukFreeOnly = !studioState.ukFreeOnly;
+      ukFreeBtn.classList.toggle('is-active', studioState.ukFreeOnly);
+      ukFreeBtn.setAttribute('aria-pressed', String(studioState.ukFreeOnly));
+      refreshGalleryBody(container);
+    };
+  }
+
+  container.querySelectorAll('[data-gal-view]').forEach((btn) => {
+    btn.onclick = () => {
+      studioState.viewMode = btn.dataset.galView === 'timeline' ? 'timeline' : 'wall';
+      container.querySelectorAll('[data-gal-view]').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      refreshGalleryBody(container, `Switched to ${studioState.viewMode} view`);
+    };
+  });
+
+  const searchInput = container.querySelector('[data-gal-search]');
+  if (searchInput) {
+    searchInput.oninput = () => {
+      studioState.searchQuery = searchInput.value || '';
+      const clearBtn = container.querySelector('[data-gal-search-clear]');
+      if (clearBtn) clearBtn.style.display = studioState.searchQuery ? '' : 'none';
+      refreshGalleryBody(container);
+    };
+  }
+
+  const searchClearBtn = container.querySelector('[data-gal-search-clear]');
+  if (searchClearBtn) {
+    searchClearBtn.onclick = () => {
+      studioState.searchQuery = '';
+      if (searchInput) {
+        searchInput.value = '';
+        searchInput.focus();
+      }
+      searchClearBtn.style.display = 'none';
+      refreshGalleryBody(container);
+    };
+  }
+
+  bindGalleryBodyEvents(container);
 }
 
 export function mountMasterpieceStudio(container) {
@@ -4048,6 +5084,10 @@ const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
   'kilburn_kennington_chartists_1848',
   'haydon_antislavery_1840',
   'pentagon_flower_power_1967',
+  'turner_rain_steam_speed_1844',
+  'gentileschi_saint_catherine_1615',
+  'butler_scotland_for_ever_1881',
+  'madox_brown_work_1865',
 ];
 const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'holbein_ambassadors',
@@ -4076,6 +5116,10 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'kilburn_kennington_chartists_1848',
   'haydon_antislavery_1840',
   'pentagon_flower_power_1967',
+  'turner_rain_steam_speed_1844',
+  'gentileschi_saint_catherine_1615',
+  'butler_scotland_for_ever_1881',
+  'madox_brown_work_1865',
 ];
 
 function getSpotlightPool(ks2Only = false) {
@@ -4098,6 +5142,7 @@ export function getHomepageGallerySpotlightHtml({ ks2Only = false } = {}) {
   const meta = getGalleryMeta(item);
   const tourId = getMasterpieceTourId(item);
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
+  const isDynamicFallback = Boolean(item._isDynamicFallback || String(item.id || '').startsWith('dynamic_'));
   const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '';
   const itemKind = item.kind || meta.kind || 'painting';
   const spotlightEyebrow =

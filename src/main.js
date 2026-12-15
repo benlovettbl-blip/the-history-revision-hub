@@ -1052,6 +1052,18 @@ const bootHistoryHubApp = async () => {
     }, 150);
   }
 
+  // Direct Gallery Artwork Deep-Link (?view=gallery&piece=holbein_ambassadors)
+  const galleryPieceParam = (urlParams.get('piece') || '').trim();
+  if (view === 'masterpiece' && galleryPieceParam) {
+    import('./masterpiece_studio.js')
+      .then((mod) => {
+        if (typeof mod.openProjectorMode === 'function') {
+          setTimeout(() => mod.openProjectorMode(galleryPieceParam), 140);
+        }
+      })
+      .catch(() => {});
+  }
+
   if (typeof window !== 'undefined') {
     window.syncVerifiedStaffUi = () => syncStaffUiState();
     window.toggleVerifiedStaffLogin = () => {

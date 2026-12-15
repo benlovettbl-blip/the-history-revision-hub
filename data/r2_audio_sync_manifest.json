@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-15T11:43:28.866Z",
+  "updatedAt": "2026-12-15T13:13:39.034Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -179169,11 +179169,11 @@
       "uploadedAt": "2026-12-12T22:30:46.283Z"
     },
     "audio/sources/interwar_ww2/l1_collapse_of_democracy_sC.mp3": {
-      "sha256": "5972a2185a4e9bc3e01eea6e0e679c7ac607de110fa9fafcd7a97091b7f76ea8",
-      "md5": "9307901c5a05dae67c5526fc378141e8",
-      "bytes": 61004,
-      "mtimeMs": 1797112526487,
-      "uploadedAt": "2026-12-12T22:30:47.863Z"
+      "sha256": "5cdae27491832771151619a62779f425a7da43e0f9242a7fc83f8e26dce41039",
+      "md5": "329ec7fefa4d9977eab1cf3e24b20548",
+      "bytes": 85104,
+      "mtimeMs": 1797336931867,
+      "uploadedAt": "2026-12-15T12:16:07.665Z"
     },
     "audio/sources/interwar_ww2/l1_collapse_of_democracy_sD.mp3": {
       "sha256": "e8902e1c25c1b916e0e2afd04ebffd0eadf7010865772dae91f23f7e290435bc",
@@ -180604,11 +180604,11 @@
       "uploadedAt": "2026-12-12T21:28:05.040Z"
     },
     "audio/source_tours/aor_enq1_awakening.mp3": {
-      "sha256": "88c3602105a8c132e52d31c1e394f1c4a0c68bce4eeb6ec8638cc545be4fe7e9",
-      "md5": "730ee9cd49dac89fd1a784c3cce83f23",
-      "bytes": 352364,
-      "mtimeMs": 1797110065331,
-      "uploadedAt": "2026-12-12T21:28:05.052Z"
+      "sha256": "7383b45cabf283fc2632bcbb6fa49b541e24d524eda6b8007f6820c6533f4f2b",
+      "md5": "cb3cc081ec8fc4aaf183591a057e9d11",
+      "bytes": 356780,
+      "mtimeMs": 1797336956912,
+      "uploadedAt": "2026-12-15T12:16:07.711Z"
     },
     "audio/source_tours/aor_enq7_1918_act.mp3": {
       "sha256": "075b81212931cb371bf735128fd4fc0753828b5ba383d735784665676e632a8e",
@@ -191482,11 +191482,11 @@
       "uploadedAt": "2026-12-12T22:30:48.126Z"
     },
     "audio/sources/interwar_ww2/timings.json": {
-      "sha256": "857e533d773b36ca27238ed00b896a0fe06e3cd2ae633a6553586cda43b2cdad",
-      "md5": "d6da859b47860f305f217aea021433bf",
-      "bytes": 6040,
-      "mtimeMs": 1797334626792,
-      "uploadedAt": "2026-12-12T22:30:48.135Z"
+      "sha256": "6ee415fe315bf225e2216ac3afcd20d9d5ada6ed2168dc551674d8e4ebb224be",
+      "md5": "9d0881c6ad9a7f7207c9935dda2d1f49",
+      "bytes": 6503,
+      "mtimeMs": 1797336932886,
+      "uploadedAt": "2026-12-15T12:16:07.648Z"
     },
     "audio/sources/maos_china/lesson_10_sB.mp3": {
       "sha256": "c7d85fcb236b7532378741df2ade55e1f0e64a6e4353c7f77863d20664a22931",
@@ -195386,6 +195386,62 @@
       "bytes": 1368236,
       "mtimeMs": 1797328770771,
       "uploadedAt": "2026-12-15T10:02:38.724Z"
+    },
+    "audio/source_tours/masterpiece_turner_rain_steam_speed_v7.mp3": {
+      "sha256": "5ae06a0c1d3740d03bcfd26d285c47903cf1c6c9c24fc79a6dc8f5c91c14012d",
+      "md5": "826a164b314570215032f22d5bb4fde7",
+      "bytes": 795884,
+      "mtimeMs": 1797340386946,
+      "uploadedAt": "2026-12-15T13:13:38.923Z"
+    },
+    "audio/source_tours/painter_turner_v2.mp3": {
+      "sha256": "52f27b2fb4b82c3a78689dc9eaefe08e48b3b73417c24ca626152aa242b6c97a",
+      "md5": "f938ff1ae1ebcc637b0dc509086ff1fa",
+      "bytes": 306668,
+      "mtimeMs": 1797340388509,
+      "uploadedAt": "2026-12-15T13:13:38.923Z"
+    },
+    "audio/source_tours/masterpiece_butler_scotland_for_ever_v7.mp3": {
+      "sha256": "8ebfb8b2aa5fcbd8cf548bca5f24584945d83a278520dcefa39f1be3d7999ec5",
+      "md5": "539f8d8db5c856e7c7a067dfa97a6265",
+      "bytes": 810284,
+      "mtimeMs": 1797340395410,
+      "uploadedAt": "2026-12-15T13:13:38.924Z"
+    },
+    "audio/source_tours/painter_gentileschi_v2.mp3": {
+      "sha256": "79995427208f6f36ca268c01a0a0473c23178dbdd5d4efde836ae1d003d4f3e6",
+      "md5": "46e387dc31cd3ed185fe320122fb6238",
+      "bytes": 252332,
+      "mtimeMs": 1797340392462,
+      "uploadedAt": "2026-12-15T13:13:38.968Z"
+    },
+    "audio/source_tours/painter_butler_v2.mp3": {
+      "sha256": "38bb977cd37f5b97b4cf827428013cf8cf77c0e01bd01ecd18777f282ad77e72",
+      "md5": "bc02ffc829d9472392a9e81ee2edf82b",
+      "bytes": 296876,
+      "mtimeMs": 1797340396425,
+      "uploadedAt": "2026-12-15T13:13:39.006Z"
+    },
+    "audio/source_tours/painter_madox_brown_v2.mp3": {
+      "sha256": "76fc0770e27ba8cb463a7e2771acac6de63b4e1b3a16b107e71f8152b35736f5",
+      "md5": "fc04c1dce8dc1a4c37fe2869d0bc4c1b",
+      "bytes": 299948,
+      "mtimeMs": 1797340399820,
+      "uploadedAt": "2026-12-15T13:13:39.008Z"
+    },
+    "audio/source_tours/masterpiece_gentileschi_saint_catherine_v7.mp3": {
+      "sha256": "3f68e79b56d3fb5a35e60ae7b384e62a206d291eac14f8ca8804dd3b07c54944",
+      "md5": "dbe1b574aa72bba1d2cf8082f48d0e25",
+      "bytes": 902828,
+      "mtimeMs": 1797340391402,
+      "uploadedAt": "2026-12-15T13:13:39.011Z"
+    },
+    "audio/source_tours/masterpiece_madox_brown_work_v7.mp3": {
+      "sha256": "bd9e4ab16f3238fd7df91dca77f7f1337189e3d56cfc63432c2bccc644eb1d84",
+      "md5": "478079e7d5286645990648f7db6b7713",
+      "bytes": 857324,
+      "mtimeMs": 1797340398825,
+      "uploadedAt": "2026-12-15T13:13:39.034Z"
     }
   }
 }

@@ -55,7 +55,7 @@ export const MUSEUM_INSTITUTIONS = [
     name: 'Royal Museums Greenwich',
     url: 'https://www.rmg.co.uk/collections',
     location: 'London · Free entry',
-    patterns: [/royal museums greenwich/i],
+    patterns: [/royal museums greenwich/i, /national maritime museum/i],
   },
   {
     id: 'london_museum',
@@ -421,6 +421,153 @@ export const MUSEUM_INSTITUTIONS = [
     location: 'Hanoi · Official Collection',
     patterns: [/vietnam military history museum/i],
   },
+  {
+    id: 'national_gallery_london',
+    name: 'The National Gallery',
+    url: 'https://www.nationalgallery.org.uk/paintings',
+    location: 'London · Free entry',
+    patterns: [/\bnational gallery\b/i],
+  },
+  {
+    id: 'national_portrait_gallery',
+    name: 'National Portrait Gallery',
+    url: 'https://www.npg.org.uk/collections/',
+    location: 'London · Free entry',
+    patterns: [/national portrait gallery/i],
+  },
+  {
+    id: 'royal_collection_trust',
+    name: 'Royal Collection Trust',
+    url: 'https://www.rct.uk/collection',
+    location: 'UK · Royal Collection',
+    patterns: [/royal collection trust/i, /hampton court palace/i],
+  },
+  {
+    id: 'parliamentary_art_collection',
+    name: 'UK Parliamentary Art Collection',
+    url: 'https://heritagecollections.parliament.uk/',
+    location: 'London · Official Collection',
+    patterns: [/palace of westminster/i, /parliamentary art collection/i, /houses of parliament/i],
+  },
+  {
+    id: 'yorkshire_museum',
+    name: 'Yorkshire Museum',
+    url: 'https://www.yorkshiremuseum.org.uk/collections/',
+    location: 'York · Official Collection',
+    patterns: [/yorkshire museum/i],
+  },
+  {
+    id: 'woburn_abbey',
+    name: 'Woburn Abbey Collection',
+    url: 'https://www.woburnabbey.co.uk/',
+    location: 'Bedfordshire · Historic Collection',
+    patterns: [/woburn abbey/i],
+  },
+  {
+    id: 'sherborne_castle',
+    name: 'Sherborne Castle',
+    url: 'https://www.sherbornecastle.com/',
+    location: 'Dorset · Historic Collection',
+    patterns: [/sherborne castle/i],
+  },
+  {
+    id: 'punch_archive',
+    name: 'Punch Historical Archive',
+    url: 'https://www.punch.co.uk/',
+    location: 'London · Historical Archive',
+    patterns: [/punch archive/i, /punch magazine/i],
+  },
+  {
+    id: 'louvre',
+    name: 'Musée du Louvre',
+    url: 'https://collections.louvre.fr/en/',
+    location: 'Paris · Official Collection',
+    patterns: [/louvre/i],
+  },
+  {
+    id: 'museo_del_prado',
+    name: 'Museo Nacional del Prado',
+    url: 'https://www.museodelprado.es/en/the-collection',
+    location: 'Madrid · Official Collection',
+    patterns: [/museo del prado/i, /\bprado\b/i],
+  },
+  {
+    id: 'royal_museums_belgium',
+    name: 'Royal Museums of Fine Arts of Belgium',
+    url: 'https://fine-arts-museum.be/en/the-collection',
+    location: 'Brussels · Official Collection',
+    patterns: [/royal museums of fine arts of belgium/i, /museum of fine arts, ghent/i],
+  },
+  {
+    id: 'bayeux_museum',
+    name: 'Bayeux Museum',
+    url: 'https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/',
+    location: 'Normandy · Official Collection',
+    patterns: [/bayeux museum/i],
+  },
+  {
+    id: 'germanisches_nationalmuseum',
+    name: 'Germanisches Nationalmuseum',
+    url: 'https://www.gnm.de/en',
+    location: 'Nuremberg · Official Collection',
+    patterns: [/germanisches nationalmuseum/i, /\buffizi\b/i],
+  },
+  {
+    id: 'bismarck_museum',
+    name: 'Otto-von-Bismarck-Stiftung',
+    url: 'https://www.bismarck-stiftung.de/en/',
+    location: 'Friedrichsruh · Official Collection',
+    patterns: [/bismarck museum/i, /deutsches historisches museum/i],
+  },
+  {
+    id: 'us_capitol',
+    name: 'Architect of the Capitol',
+    url: 'https://www.aoc.gov/explore-capitol-campus/art',
+    location: 'Washington D.C. · Free entry',
+    patterns: [/united states capitol/i, /architect of the capitol/i],
+  },
+  {
+    id: 'chateau_de_malmaison',
+    name: 'Musée national de Malmaison',
+    url: 'https://musees-nationaux-malmaison.fr/chateau-malmaison/en',
+    location: 'Paris · Official Collection',
+    patterns: [/malmaison/i],
+  },
+  {
+    id: 'national_library_israel',
+    name: 'National Library of Israel',
+    url: 'https://www.nli.org.il/en',
+    location: 'Jerusalem · Official Archive',
+    patterns: [/dan hadani archive/i, /\bNLI\b/],
+  },
+  {
+    id: 'fortepan',
+    name: 'Fortepan Archive',
+    url: 'https://fortepan.hu/en/',
+    location: 'Budapest · Open Archive',
+    patterns: [/fortepan/i],
+  },
+  {
+    id: 'brooklyn_public_library',
+    name: 'Center for Brooklyn History',
+    url: 'https://www.bklynlibrary.org/center-for-brooklyn-history',
+    location: 'New York · Public Archive',
+    patterns: [/brooklyn public library/i],
+  },
+  {
+    id: 'leeds_art_gallery',
+    name: 'Leeds Art Gallery',
+    url: 'https://museumsandgalleries.leeds.gov.uk/leeds-art-gallery/',
+    location: 'Leeds · Free entry',
+    patterns: [/leeds art gallery/i],
+  },
+  {
+    id: 'manchester_art_gallery',
+    name: 'Manchester Art Gallery',
+    url: 'https://manchesterartgallery.org/',
+    location: 'Manchester · Free entry',
+    patterns: [/manchester art gallery/i],
+  },
 ];
 
 const INSTITUTION_BY_ID = new Map(MUSEUM_INSTITUTIONS.map((inst) => [inst.id, inst]));
@@ -455,4 +602,54 @@ export function resolveMuseumInstitution(archiveText = '', explicitId = '') {
   }
 
   return matchTextAgainstInstitutions(raw);
+}
+
+const UK_INSTITUTION_IDS = new Set([
+  'british_museum',
+  'iwm',
+  'wellcome_collection',
+  'science_museum',
+  'the_national_archives',
+  'british_library',
+  'royal_museums_greenwich',
+  'london_museum',
+  'parliamentary_archives',
+  'peoples_history_museum',
+  'salisbury_museum',
+  'st_albans_museums',
+  'north_lincolnshire_museum',
+  'winchester_city_museum',
+  'bradford_industrial_museum',
+  'thinktank_birmingham',
+  'museum_of_childhood_edinburgh',
+  'national_library_of_wales',
+  'historic_england',
+  'dorset_history_centre',
+  'royal_mint_museum',
+  'portable_antiquities_scheme',
+  'national_gallery_london',
+  'national_portrait_gallery',
+  'royal_collection_trust',
+  'parliamentary_art_collection',
+  'yorkshire_museum',
+  'woburn_abbey',
+  'sherborne_castle',
+  'punch_archive',
+  'leeds_art_gallery',
+  'manchester_art_gallery',
+]);
+
+const UK_LOCATION_RE =
+  /\b(London|York|Salisbury|St Albans|Scunthorpe|Winchester|Bradford|Birmingham|Manchester|Bristol|Liverpool|Edinburgh|Aberystwyth|Llantrisant|Cardiff|Belfast|Cambridge|Oxford|Greenwich|Bedfordshire|Dorset|UK|Kew|England|Norfolk|Sussex|Portsmouth|Leicester|Sheffield|Leeds|Glasgow|Newcastle|Exeter|Bath|Canterbury)\b/i;
+
+export function isFreeEntryInstitution(inst) {
+  return Boolean(inst && /free entry/i.test(inst.location || ''));
+}
+
+export function isUkInstitution(inst) {
+  if (!inst) return false;
+  if (UK_INSTITUTION_IDS.has(inst.id)) return true;
+  const loc = String(inst.location || '');
+  if (!loc || /new york/i.test(loc)) return false;
+  return UK_LOCATION_RE.test(loc);
 }

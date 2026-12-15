@@ -122,19 +122,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. London, 1533",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Tudor London, spring 1533 — <short pause> the exact year Henry the Eighth broke with Rome."
-        },
-        {
-          "id": "b1",
           "label": "1. The Glitch",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -147,7 +134,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. The Flex",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -159,7 +146,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Silk & Swagger",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -172,7 +159,7 @@
           "pauseAfterSec": 0.7
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Owning the Sky",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -185,7 +172,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Snapped String",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -198,7 +185,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Hidden in the Curtain",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -211,7 +198,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. The Skull",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -224,7 +211,7 @@
           "pauseAfterSec": 1.3
         },
         {
-          "id": "b8",
+          "id": "b7",
           "label": "8. Second Look",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -233,7 +220,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Step right back and take in the whole room one last time. Now that you know the snapped string, the hidden crucifix, and that skull are all sitting right there, <short pause> do these two men still look powerful to you, or completely trapped?",
+          "text": "Once you’ve seen that snapped lute string, the half-buried crucifix, and the grinning skull at their feet, the velvet and gold never look the same again. <short pause> Do these two diplomats still look unstoppable — or quietly trapped?",
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 2
         }
@@ -813,19 +800,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. England, 1588",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Tudor England, autumn 1588 — <short pause> weeks after Spain’s vast invasion fleet was scattered at sea."
-        },
-        {
-          "id": "b1",
           "label": "1. Sunlit Opening",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -838,7 +812,7 @@
           "pauseAfterSec": 0.7
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Hard Cut to Wreckage",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -846,12 +820,12 @@
           "scale": 2.7,
           "originX": 84,
           "originY": 21,
-          "text": "Now snap hard across to the right-hand window — pitch-black waves smashing Spanish galleons onto jagged rocks. <short pause> Two different weeks, two different oceans, stitched into one room inside a single staged room.",
+          "text": "Now snap hard across to the right-hand window — pitch-black waves smashing Spanish galleons onto jagged rocks. <short pause> Two different weeks, two different seas, stitched together inside one staged room.",
           "pauseBeforeSec": 0.6,
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Wait — Check Her Age",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -864,7 +838,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Tudor Photoshop",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -877,7 +851,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Claiming a Continent",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -890,7 +864,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. The Golden Mermaid",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -903,7 +877,7 @@
           "pauseAfterSec": 1.25
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. The 1588 Playbook",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -1265,19 +1239,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Whitehall, 1649",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.95,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "London, 30 January 1649 — <short pause> Parliament puts an English king on trial and sentences him to death."
-        },
-        {
-          "id": "b1",
           "label": "1. Clouds Over Whitehall",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -1290,7 +1251,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. The Impossible Glitch",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -1303,7 +1264,7 @@
           "pauseAfterSec": 0.95
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Comic-Strip Time",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -1316,7 +1277,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Seats on the Roof",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -1329,7 +1290,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Groan & Collapse",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -1342,7 +1303,7 @@
           "pauseAfterSec": 1.15
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Lettered Cast List",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -1355,7 +1316,7 @@
           "pauseAfterSec": 1.3
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Regicide or Martyr?",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -1364,7 +1325,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Parliament had tried a king in open court like an ordinary citizen — yet prints like this immediately crowned Charles a martyr in Europe’s eyes. <short pause> Two minutes past two on a freezing Tuesday, and the battle over who owned the story had already begun.",
+          "text": "Parliament had tried a king in open court like an ordinary citizen — yet prints like this immediately crowned Charles a martyr in Europe’s eyes. <short pause> Two minutes past two on a freezing Tuesday in January 1649, and the battle over who owned the story had already begun.",
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 2
         }
@@ -3075,19 +3036,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Whitehall, 1689",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Whitehall, February 1689 — <short pause> painted in Victorian Parliament to commemorate the Glorious Revolution."
-        },
-        {
-          "id": "b1",
           "label": "1. Wait for the Crown",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3100,7 +3048,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. The White Parchment",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -3108,12 +3056,12 @@
           "scale": 2.3,
           "originX": 56,
           "originY": 51,
-          "text": "Standing dead-centre between them, a Parliamentary clerk reads aloud the white Declaration of Rights: <short pause> no king may suspend laws, tax citizens, or keep an army without Parliament’s consent.",
+          "text": "Standing dead-centre between them in February 1689, a Parliamentary clerk reads aloud the white Declaration of Rights: <short pause> no king may suspend laws, tax citizens, or keep an army without Parliament’s consent.",
           "pauseBeforeSec": 0.55,
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. A Daughter’s Guilt",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3126,7 +3074,7 @@
           "pauseAfterSec": 1
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. Ice-Cold Bargain",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -3139,7 +3087,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Shadow of 1649",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -3152,7 +3100,7 @@
           "pauseAfterSec": 0.9
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Careful Choreography",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -3165,7 +3113,7 @@
           "pauseAfterSec": 1.25
         },
         {
-          "id": "b7",
+          "id": "b6",
           "label": "7. Not So ‘Bloodless’ Everywhere",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4889,19 +4837,6 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Wittenberg, 1529",
-          "voiceKey": "male_historian",
-          "speaker": "Historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.85,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "text": "Wittenberg, 1529 — <short pause> twelve years after one German monk split Western Christianity in two."
-        },
-        {
-          "id": "b1",
           "label": "1. The Dragon Stamp",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -4909,12 +4844,12 @@
           "scale": 3.1,
           "originX": 7,
           "originY": 48,
-          "text": "Start on the far left edge, right beside his dark collar. <short pause> Painted in delicate pale strokes is a tiny winged serpent above the year 1529 — Lucas Cranach’s personal trademark.",
+          "text": "Look right down by his collar on the far left edge — <short pause> can you spot that tiny winged serpent above the year 1529? That’s Lucas Cranach’s Wittenberg workshop trademark, and this panel was made to carry Martin Luther’s face across Europe.",
           "pauseBeforeSec": 0.65,
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b2",
+          "id": "b1",
           "label": "2. Goodbye Monk’s Tonsure",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4927,7 +4862,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b3",
+          "id": "b2",
           "label": "3. Eyes of Conviction",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -4940,7 +4875,7 @@
           "pauseAfterSec": 0.8
         },
         {
-          "id": "b4",
+          "id": "b3",
           "label": "4. No Gold, No Velvet",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -4953,7 +4888,7 @@
           "pauseAfterSec": 0.85
         },
         {
-          "id": "b5",
+          "id": "b4",
           "label": "5. Mass-Produced Brand",
           "voiceKey": "female_historian",
           "speaker": "Painter’s Eye",
@@ -4966,7 +4901,7 @@
           "pauseAfterSec": 1.15
         },
         {
-          "id": "b6",
+          "id": "b5",
           "label": "6. Prophet or Spin?",
           "voiceKey": "male_historian",
           "speaker": "Historian",
@@ -10744,7 +10679,7 @@
           "style": "crisp, amused British historian unpacking propaganda right away",
           "pauseBeforeSec": 0,
           "pauseAfterSec": 0.24,
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 24,
           "text": "And right inside the hurricane sits Napoleon Bonaparte without a hair out of place — one gloved finger jabbing straight upward toward destiny while his stallion rears over an icy cliff."
@@ -11352,6 +11287,889 @@
           "originX": 50,
           "originY": 50,
           "text": "Before a single Tet Offensive broadcast hit living-room televisions in 1968, this unguarded confrontation showed America’s young citizens facing each other across grass — convinced loyalty meant marching, or refusing to march."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_turner_rain_steam_speed",
+      "mode": "source_tour",
+      "title": "Rain, Steam and Speed – The Great Western Railway",
+      "eyebrow": "J.M.W. Turner · 1844",
+      "image": "/images/masterpieces/turner_rain_steam_speed.jpg",
+      "credit": "J.M.W. Turner, Rain, Steam and Speed – The Great Western Railway (1844), oil on canvas. The National Gallery, London, NG538 (Public Domain).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the tiny wild creature sprinting down the track straight in front of the locomotive — or press Listen.",
+        "targetX": 73,
+        "targetY": 72,
+        "radius": 16,
+        "hitText": "Eagle eyes — right on Turner’s tiny fleeing hare! Listen to why he hid it there.",
+        "missText": "Close! Watch just ahead of the glowing red locomotive on the brick viaduct..."
+      },
+      "painterTrack": {
+        "id": "painter_turner",
+        "buttonLabel": "Meet Turner",
+        "name": "Joseph Mallord William Turner",
+        "dates": "1775–1851",
+        "image": "/images/masterpieces/turner_portrait.jpg",
+        "caption": "Self-Portrait (c. 1799), Tate Britain, London.",
+        "matPrompt": "How did a London barber’s son capture the raw force of storm and steam?",
+        "voiceKey": "female_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Barber’s Son",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "Look at J.M.W. Turner aged twenty-four: wild sandy hair, dark eyes, and zero polish — the Covent Garden barber’s son who entered the Royal Academy at fourteen."
+          },
+          {
+            "id": "p2",
+            "label": "2. Into the Storm",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1.9,
+            "originX": 48,
+            "originY": 38,
+            "text": "A fellow passenger swore Turner once leaned his head straight out of a Great Western express window in pouring rain for nine minutes just to feel what fifty miles an hour looked like."
+          },
+          {
+            "id": "p3",
+            "label": "3. Pure Light",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "isPullBack": true,
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "Traditional critics mocked his swirling paint as soapsuds and whitewash — yet three decades before Impressionism, Turner had painted the Industrial Age itself."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Is Turner celebrating Britain’s industrial genius in 1844, or warning that unstoppable iron speed is about to flatten the rural world?",
+          "tip": "Partner A defends ‘Industrial Triumph’ using the glowing engine and bridge; Partner B argues ‘Warning’ using the fleeing hare and quiet river."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Exhibited at the Royal Academy in 1844 at the height of Britain’s ‘Railway Mania’.",
+            "Shows a Great Western Railway broad-gauge locomotive crossing Isambard Kingdom Brunel’s brick Maidenhead Bridge over the Thames.",
+            "Open third-class carriages behind the engine left Victorian passengers exposed to driving rain and flying sparks."
+          ],
+          "task": "Write a punchy 3-sentence National Gallery label for teenagers. Weave in TWO historical facts above AND TWO visual clues from Turner’s canvas."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest emblem of industrial power, and Pin 2 on a fragile detail from the old pre-railway world."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 66,
+          "y": 60,
+          "cue": "Black chimney & red firebox",
+          "prompt": "Why is the locomotive painted darker and sharper than the mist around it?"
+        },
+        {
+          "num": 2,
+          "x": 73,
+          "y": 72,
+          "cue": "Fleeing hare on track",
+          "prompt": "Why pit the fastest wild animal in Britain against a steam engine?"
+        },
+        {
+          "num": 3,
+          "x": 14,
+          "y": 70,
+          "cue": "Stone bridge & rowing boat",
+          "prompt": "How does the slow Thames contrast with Brunel’s steep brick viaduct?"
+        },
+        {
+          "num": 4,
+          "x": 90,
+          "y": 68,
+          "cue": "Ploughman in the mist",
+          "prompt": "Spot the farmer in the far-right field — why is he barely visible?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. England, 1844",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Britain, 1844 — <short pause> the exact summer Railway Mania began tearing across the English countryside."
+        },
+        {
+          "id": "b1",
+          "label": "1. Fire & Rain",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, vivid British BBC Radio 4 curator zooming straight onto the oncoming engine",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.7,
+          "scale": 2.25,
+          "originX": 66,
+          "originY": 60,
+          "text": "Look straight down that steep diagonal of wet brick: out of golden mist bursts a black iron chimney and a white-hot firebox charging directly toward us."
+        },
+        {
+          "id": "b2",
+          "label": "2. Open Carriages",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, grounded British historian explaining Brunel’s railway",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.7,
+          "scale": 2.35,
+          "originX": 61,
+          "originY": 56,
+          "text": "That is Brunel’s Great Western Railway racing across Maidenhead Bridge. Behind the tender you can just make out open third-class carriages — soaking passengers in rain and soot at fifty miles an hour."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Fleeing Hare",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "curious, sharp British curator pointing to the hidden track detail",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.8,
+          "scale": 2.6,
+          "originX": 73,
+          "originY": 72,
+          "text": "Wait — drop your eye just ahead of the front wheels. Sprinting straight down the rails is a tiny terrified hare, racing Britain’s newest machine for its life."
+        },
+        {
+          "id": "b4",
+          "label": "4. The Old Thames",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "calm, reflective British historian panning to the quiet river",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.7,
+          "scale": 2.1,
+          "originX": 14,
+          "originY": 70,
+          "text": "Now swing across to the left: an old stone road bridge and a lone wooden rowing boat drifting on the Thames — the slow rhythm of horse and water that railways were replacing overnight."
+        },
+        {
+          "id": "b5",
+          "label": "5. Riverbank Figures",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "observant British curator noticing the distant spectators",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.65,
+          "scale": 2.4,
+          "originX": 36,
+          "originY": 72,
+          "text": "Down by the flooded bank, tiny pale figures even look up in wonder — half-swallowed by Turner’s thick, glistening slabs of yellow and blue oil."
+        },
+        {
+          "id": "b6",
+          "label": "6. Ghostly Ploughman",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "incisive British historian noting the disappearing agricultural world",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.7,
+          "scale": 2.25,
+          "originX": 90,
+          "originY": 68,
+          "text": "And over on the far right edge, a horse-drawn ploughman is almost dissolved into mist — as if centuries of quiet farming are fading before steam."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Age of Speed",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "clear, resonant British BBC Radio 4 closer pulling back over the whole canvas",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back across the whole canvas: Turner neither cheered blindly nor looked away — he painted the exact moment Britain left the walking pace of history behind forever."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_gentileschi_saint_catherine",
+      "mode": "source_tour",
+      "title": "Self-Portrait as Saint Catherine of Alexandria",
+      "eyebrow": "Artemisia Gentileschi · c. 1615–1617",
+      "image": "/images/masterpieces/gentileschi_saint_catherine.jpg",
+      "credit": "Artemisia Gentileschi, Self-Portrait as Saint Catherine of Alexandria (c. 1615–1617), oil on canvas. The National Gallery, London, NG6671 (Public Domain).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the spiked instrument of torture Artemisia rests her hand upon — or press Listen.",
+        "targetX": 22,
+        "targetY": 55,
+        "radius": 17,
+        "hitText": "Spot on — Saint Catherine’s spiked breaking wheel! Listen to why Artemisia painted herself holding it.",
+        "missText": "Look along the left edge below her elbow — curved wood and jagged iron spikes..."
+      },
+      "painterTrack": {
+        "id": "painter_gentileschi",
+        "buttonLabel": "Meet Artemisia",
+        "name": "Artemisia Gentileschi",
+        "dates": "1593–c. 1656",
+        "image": "/images/masterpieces/gentileschi_portrait.jpg",
+        "caption": "Self-Portrait as the Allegory of Painting (La Pittura) (c. 1638–39), Royal Collection Trust.",
+        "matPrompt": "How did Artemisia Gentileschi conquer Europe’s male art academies — and even paint at Charles I’s London court?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. La Pittura",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "Look at Artemisia Gentileschi twenty years later in London — painting herself mid-stroke as the very spirit of Painting itself, brush raised high."
+          },
+          {
+            "id": "p2",
+            "label": "2. First Woman in Florence",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume",
+            "scale": 2.05,
+            "originX": 54,
+            "originY": 32,
+            "text": "In 1616 she became the first woman ever elected to Florence’s prestigious Academy of Drawing — winning commissions from Medici dukes, kings of Spain, and Charles the First."
+          },
+          {
+            "id": "p3",
+            "label": "3. Unbroken Authority",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "She once wrote to a patron: ‘You will find the spirit of Caesar in this soul of a woman’ — and every brushstroke here proves she meant it."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why would a young female painter in 1615 paint her own face onto a defiant scholar-saint gripping a broken torture wheel?",
+          "tip": "Partner A focuses on her direct gaze and posture; Partner B connects the painting to her 1612 Rome trial and Florence breakthrough."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Painted around 1615–17 in Florence, shortly after Artemisia survived a notorious 1612 Rome trial where she testified under thumb-screw torture.",
+            "In 1616 Artemisia became the first woman admitted to Florence’s elite Academy of Drawing.",
+            "Saint Catherine of Alexandria was a fearless scholar who out-debated imperial philosophers and refused to surrender."
+          ],
+          "task": "Write a 3-sentence National Gallery label for teenagers. Weave in TWO historical facts above AND TWO visual clues from the painting."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the strongest sign of unbroken defiance, and Pin 2 on a detail showing Artemisia’s sheer technical skill."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 56,
+          "y": 24,
+          "cue": "Direct fearless gaze",
+          "prompt": "Most Renaissance saints gaze meekly upward — why does Artemisia stare straight out?"
+        },
+        {
+          "num": 2,
+          "x": 64,
+          "y": 14,
+          "cue": "Turban, crown & faint halo",
+          "prompt": "Why combine a royal golden crown with a plain everyday turban?"
+        },
+        {
+          "num": 3,
+          "x": 22,
+          "y": 55,
+          "cue": "Spiked breaking wheel",
+          "prompt": "Look at how lightly her left hand rests on curved iron blades — what message does that send?"
+        },
+        {
+          "num": 4,
+          "x": 45,
+          "y": 58,
+          "cue": "Palm frond & sheer veil",
+          "prompt": "Examine the see-through silk over her crimson sleeve — how does she prove her mastery?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Florence, c. 1616",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian setting the time and place cleanly",
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Florence, around 1616 — <short pause> a young woman from Rome stares out of the dark in a golden crown and crimson silk."
+        },
+        {
+          "id": "b1",
+          "label": "1. The Unflinching Gaze",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, gripping British BBC Radio 4 curator focusing on her eyes",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.7,
+          "scale": 2.3,
+          "originX": 56,
+          "originY": 24,
+          "text": "Forget meek saints looking politely up at heaven. Artemisia Gentileschi turns her own chin sideways and locks eyes directly with the viewer — calm, steady, and unafraid."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crown & Turban",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, authoritative British historian unpacking the iconography",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.7,
+          "scale": 2.35,
+          "originX": 64,
+          "originY": 16,
+          "text": "The spiked gold crown and razor-thin halo name her as Saint Catherine of Alexandria — the ancient scholar who out-argued fifty philosophers before an emperor."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Breaking Wheel",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp, dramatic British curator zooming onto the iron-spiked wheel",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.45,
+          "originX": 22,
+          "originY": 55,
+          "text": "Now follow her forearm down to the left edge: her fingers rest calmly on a jagged wooden wheel fitted with curved steel spikes — the exact torture machine built to break Catherine."
+        },
+        {
+          "id": "b4",
+          "label": "4. Steadying the Palm",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "incisive British historian linking the image to Artemisia’s life",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.75,
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 54,
+          "text": "And Artemisia knew what physical agony meant firsthand. Three years earlier in Rome, she had endured thumb-screw torture in court to prove her testimony — and refused to recant a single word."
+        },
+        {
+          "id": "b5",
+          "label": "5. Velvet, Silk & Light",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "observant British curator pointing to Caravaggio-like brushwork",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.7,
+          "scale": 2.25,
+          "originX": 54,
+          "originY": 58,
+          "text": "Look at that transparent gossamer veil floating over deep red damask, spotlighted straight out of pitch darkness. It is a deliberate masterclass proving nobody out-painted her."
+        },
+        {
+          "id": "b6",
+          "label": "6. Breaking the Guild",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, resonant British historian explaining her 1616 triumph",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.7,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 34,
+          "text": "In 1616, Florence’s all-male Academy of Drawing bowed to that talent and admitted Artemisia as its first woman member — turning survival into international command."
+        },
+        {
+          "id": "b7",
+          "label": "7. Painting Herself Whole",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "clear, authoritative British BBC Radio 4 closer pulling back",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back from the oak shadow: Artemisia didn’t just paint a survivor — she put her own face on endurance, and made Europe’s galleries remember her name."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_butler_scotland_for_ever",
+      "mode": "source_tour",
+      "title": "Scotland For Ever!",
+      "eyebrow": "Lady Elizabeth Butler · 1881",
+      "image": "/images/masterpieces/butler_scotland_for_ever.jpg",
+      "credit": "Lady Elizabeth Butler (Elizabeth Thompson), Scotland For Ever! (1881), oil on canvas. Leeds Art Gallery (Public Domain).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the churned mud where abandoned French kit proves the infantry line has just been overrun — or press Listen.",
+        "targetX": 16,
+        "targetY": 79,
+        "radius": 16,
+        "hitText": "Sharp eyes — discarded French musket, pack, and shako trampled in the Waterloo mud!",
+        "missText": "Drop down out of the smoke to the lower-left foreground near the charging hooves..."
+      },
+      "painterTrack": {
+        "id": "painter_butler",
+        "buttonLabel": "Meet Lady Butler",
+        "name": "Lady Elizabeth Butler (née Thompson)",
+        "dates": "1846–1933",
+        "image": "/images/masterpieces/butler_portrait.jpg",
+        "caption": "Self-Portrait (1869), National Portrait Gallery, London.",
+        "matPrompt": "How did a twenty-seven-year-old woman stun Victorian London and nearly break into the all-male Royal Academy?",
+        "voiceKey": "female_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Mimi Thompson, 1869",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "Meet Elizabeth Thompson at twenty-three — signing her crisp self-portrait ‘Mimi’ before her battle canvases forced police cordons onto Piccadilly."
+          },
+          {
+            "id": "p2",
+            "label": "2. Shattering the Boys’ Club",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume",
+            "scale": 1.9,
+            "originX": 50,
+            "originY": 44,
+            "text": "When her Crimean painting The Roll Call opened in 1874, male critics gasped that no woman could possibly paint soldiers so truthfully — and in 1879 she came within two votes of joining the Royal Academy."
+          },
+          {
+            "id": "p3",
+            "label": "3. Real Cavalry Studies",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "isPullBack": true,
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "She never guessed at war from armchairs: she hired cavalrymen to charge directly at her easel so she could feel the ground shake before lifting a brush."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Does Scotland For Ever! celebrate British military glory at Waterloo, or expose the terrifying, uncontrollable momentum of a charge about to go too far?",
+          "tip": "Partner A points to the raised sabre and roaring officer; Partner B points to the wild-eyed horses, frantic faces, and trampled mud."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Depicts the charge of the Royal Scots Greys heavy cavalry at the Battle of Waterloo on 18 June 1815.",
+            "Painted in 1881 by Lady Elizabeth Butler, Britain’s leading female battle painter, and donated to Leeds Art Gallery in 1888.",
+            "The Scots Greys broke French infantry lines crying ‘Scotland for ever!’ before suffering devastating casualties when they charged too far into French lancers."
+          ],
+          "task": "Write a 3-sentence Leeds Art Gallery wall plaque for teenagers. Weave in TWO historical facts above AND TWO visual details from Butler’s canvas."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on a detail showing pure forward momentum, and Pin 2 on a clue revealing the fear or human cost inside the line."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 45,
+          "y": 38,
+          "cue": "Officer & raised sabre",
+          "prompt": "Why aim the central sword straight up while placing the viewer directly in front of his horse?"
+        },
+        {
+          "num": 2,
+          "x": 46,
+          "y": 64,
+          "cue": "Charging white stallion",
+          "prompt": "Look at the horse’s flared nostrils and locked muscles — how does Butler make the canvas feel loud?"
+        },
+        {
+          "num": 3,
+          "x": 58,
+          "y": 40,
+          "cue": "Trumpeter & red tunics",
+          "prompt": "Scan the riders’ faces left and right — do they all look confident?"
+        },
+        {
+          "num": 4,
+          "x": 16,
+          "y": 79,
+          "cue": "Trampled French kit in mud",
+          "prompt": "What does the abandoned musket and pack in the churned earth tell us just happened?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Waterloo, 1815",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian setting the time and place cleanly",
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Waterloo, afternoon of 18 June 1815 — <short pause> and two thousand pounds of grey warhorse are thundering straight out of the frame."
+        },
+        {
+          "id": "b1",
+          "label": "1. Into the Hooves",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "energetic, vivid British BBC Radio 4 curator locking onto the central rider",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.7,
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 44,
+          "text": "Look where Elizabeth Butler puts you: not safely up on a hill beside Wellington, but kneeling straight in the mud in front of a screaming officer waving his curved steel sabre."
+        },
+        {
+          "id": "b2",
+          "label": "2. Every Face Different",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, observant British historian scanning the cavalry line",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.7,
+          "scale": 2.15,
+          "originX": 62,
+          "originY": 42,
+          "text": "Slide along the line: a trumpeter blows furiously beside him, some troopers roar the regiment’s battle cry, while others clamp their jaws tight with wide-eyed shock."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mud & Hooves",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "vivid British curator zooming onto the horses",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.7,
+          "scale": 2.25,
+          "originX": 46,
+          "originY": 65,
+          "text": "Even the dapple-grey horses have flared nostrils and flying manes — Butler had real troopers gallop straight at her so she wouldn’t paint wooden rocking-horses."
+        },
+        {
+          "id": "b4",
+          "label": "4. Trampled Evidence",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "sharp British historian pointing down to the bottom-left mud",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.75,
+          "scale": 2.5,
+          "originX": 16,
+          "originY": 79,
+          "text": "Now look down in the mud on the bottom left: a discarded French musket, knapsack, and shako cap. The Scots Greys have just smashed straight through Napoleon’s infantry."
+        },
+        {
+          "id": "b5",
+          "label": "5. Gunpowder Sky",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "tense British curator reading the shell bursts overhead",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.7,
+          "scale": 2,
+          "originX": 30,
+          "originY": 20,
+          "text": "Overhead, white artillery shells burst in ragged puffs against dirty yellow smoke — no neat ceremonial sunshine here."
+        },
+        {
+          "id": "b6",
+          "label": "6. The Charge Too Far",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "measured, tragic British historian adding the real Waterloo aftermath",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.75,
+          "scale": 2,
+          "originX": 74,
+          "originY": 48,
+          "text": "And here is history’s dark irony: thrilled by their breakthrough, the Scots Greys couldn’t stop — galloping straight into French lancers and losing nearly half their men."
+        },
+        {
+          "id": "b7",
+          "label": "7. A Woman in Leeds",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "clear, authoritative British BBC Radio 4 closer pulling back across the panorama",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back from the thundering line: donated to Leeds Art Gallery in 1888, Elizabeth Butler’s canvas proved a woman could capture the terror and momentum of war better than any general."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_madox_brown_work",
+      "mode": "source_tour",
+      "title": "Work",
+      "eyebrow": "Ford Madox Brown · 1852–1865",
+      "image": "/images/masterpieces/madox_brown_work.jpg",
+      "credit": "Ford Madox Brown, Work (1852–1865), oil on canvas. Manchester Art Gallery (Public Domain).",
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the two famous Victorian thinkers leaning on the railing watching the street — or press Listen.",
+        "targetX": 92,
+        "targetY": 48,
+        "radius": 16,
+        "hitText": "Brilliant spot — writer Thomas Carlyle and reformer F.D. Maurice watching from the shade!",
+        "missText": "Scan across to the right-hand wooden railing beside the sunny lane..."
+      },
+      "painterTrack": {
+        "id": "painter_madox_brown",
+        "buttonLabel": "Meet Madox Brown",
+        "name": "Ford Madox Brown",
+        "dates": "1821–1893",
+        "image": "/images/masterpieces/madox_brown_portrait.jpg",
+        "caption": "Graphite portrait by Dante Gabriel Rossetti (1867), National Portrait Gallery.",
+        "matPrompt": "Why did Ford Madox Brown spend thirteen years painting ordinary London ditch-diggers like Renaissance heroes?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Thirteen Years",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "Look at Dante Gabriel Rossetti’s 1867 drawing of Ford Madox Brown — a fiercely independent painter who spent thirteen years on a single Victorian street scene."
+          },
+          {
+            "id": "p2",
+            "label": "2. Heroes in Muddy Boots",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume",
+            "scale": 1.85,
+            "originX": 46,
+            "originY": 40,
+            "text": "Most Royal Academy painters filled galleries with kings and Greek gods. Brown decided London’s Irish and English street navvies laying water pipes deserved just as much sunlit dignity."
+          },
+          {
+            "id": "p3",
+            "label": "3. Manchester’s Treasure",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "Bought by Manchester in 1885, Brown’s masterpiece became the defining visual map of Victorian class, labour, and conscience."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did Madox Brown put trench diggers in bright golden sunlight at the centre while pushing rich riders behind the barrier and intellectuals into the side shade?",
+          "tip": "Partner A defends ‘Honest Labour Comes First’; Partner B points out the poor orphans and homeless sleepers pushed to the margins."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Painted between 1852 and 1865 on The Mount in Hampstead, London, as navvies dug trenches for Victorian water pipes.",
+            "Every layer of Victorian society appears: barefoot flower-seller, parasol-carrying ladies, trench navvies, mounted gentleman, ragged orphans, and writers Thomas Carlyle and F.D. Maurice.",
+            "Manchester Corporation bought the painting in 1885 for Manchester Art Gallery."
+          ],
+          "task": "Write a 3-sentence Manchester Art Gallery plaque for teenagers. Weave in TWO historical facts above AND TWO visual clues from Brown’s street."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest emblem of hard physical labour, and Pin 2 on a quiet clue about poverty or class division."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 38,
+          "y": 48,
+          "cue": "Navvies in the trench",
+          "prompt": "Look at their sunlit muscles and rolled sleeves — how are they painted differently from everyone else?"
+        },
+        {
+          "num": 2,
+          "x": 53,
+          "y": 32,
+          "cue": "Beer tankard & newspaper boy",
+          "prompt": "Why include a grinning worker pausing for ale while the lad beside him sells papers?"
+        },
+        {
+          "num": 3,
+          "x": 32,
+          "y": 34,
+          "cue": "Mounted gentleman halted",
+          "prompt": "Who has to stop and wait because of the wooden trench barrier?"
+        },
+        {
+          "num": 4,
+          "x": 54,
+          "y": 72,
+          "cue": "Orphan children & baby’s black ribbon",
+          "prompt": "Notice the black mourning ribbon on the baby — what story sits right under the workers’ boots?"
+        },
+        {
+          "num": 5,
+          "x": 92,
+          "y": 48,
+          "cue": "Thomas Carlyle & F.D. Maurice",
+          "prompt": "Why place two famous Victorian thinkers leaning quietly against the right-hand fence?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Hampstead, 1852–1865",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian setting the Victorian scene cleanly",
+          "pauseBeforeSec": 0.3,
+          "pauseAfterSec": 0.65,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Hampstead, North London, the 1850s — <short pause> and Ford Madox Brown has packed every rung of Victorian society onto a single sunlit street."
+        },
+        {
+          "id": "b1",
+          "label": "1. Heroes in the Pit",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "vivid British BBC Radio 4 curator focusing on the sunlit trench diggers",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.7,
+          "scale": 2.25,
+          "originX": 38,
+          "originY": 48,
+          "text": "Start dead centre in blazing sunlight: muscular navvies swinging spades and sieves inside a water-main trench, painted with the bronze heroism of Michelangelo."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tankard & News",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "lively British historian highlighting the beer seller and bricklayer",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.7,
+          "scale": 2.35,
+          "originX": 54,
+          "originY": 34,
+          "text": "Right behind them, one navvy tips back a foaming pewter tankard of beer while a red-waistcoated worker shouts down — Victorian public works were thirsty, loud, and booming."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rich Riders Blocked",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp British curator pointing behind the trench barrier",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.7,
+          "scale": 2.25,
+          "originX": 26,
+          "originY": 36,
+          "text": "Now look behind the wooden barrier: a top-hatted gentleman on horseback and two ladies under silk parasols are literally forced to wait while the working men dig."
+        },
+        {
+          "id": "b4",
+          "label": "4. Barefoot on the Margin",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "observant British historian moving to the ragged flower-seller",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.7,
+          "scale": 2.35,
+          "originX": 8,
+          "originY": 56,
+          "text": "Squeezed onto the far-left edge stands a ragged barefoot flower-seller, clutching a basket of wild blooms beside a wealthy lady handing out moral pamphlets."
+        },
+        {
+          "id": "b5",
+          "label": "5. The Baby’s Black Ribbon",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "tender, poignant British curator zooming onto the foreground children",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.4,
+          "originX": 54,
+          "originY": 72,
+          "text": "And look down at the gutter in front: a bare-armed older sister struggles to hold a baby wearing a tiny black mourning ribbon — quiet proof their mother has just died."
+        },
+        {
+          "id": "b6",
+          "label": "6. The Brain-Workers",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "incisive British historian revealing Carlyle and Maurice",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.75,
+          "scale": 2.3,
+          "originX": 92,
+          "originY": 48,
+          "text": "Over in the right-hand shade lean two real Victorian celebrities: bearded philosopher Thomas Carlyle and reformer F.D. Maurice — the ‘brain-workers’ watching Britain’s labourers build the modern city."
+        },
+        {
+          "id": "b7",
+          "label": "7. One Divided Street",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "clear, resonant British BBC Radio 4 closer pulling back across the arched canvas",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 1.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to the arched frame: Work puts manual labourers, beggars, thinkers, and landlords under one harsh sky — asking who truly earns Britain’s wealth."
         }
       ]
     }
