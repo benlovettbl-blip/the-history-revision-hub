@@ -270,6 +270,7 @@ body {
     color 0.3s;
   min-height: 100vh;
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .app-layout {
@@ -3527,13 +3528,13 @@ img::after {
   html,
   body {
     max-width: 100% !important;
-    overflow-x: hidden !important;
+    overflow-x: clip !important;
   }
 
   .app-layout,
   .app-body {
     max-width: 100% !important;
-    overflow-x: hidden !important;
+    overflow-x: clip !important;
     width: 100% !important;
     box-sizing: border-box !important;
   }
@@ -14671,6 +14672,8 @@ dialog.wb-map-dialog[open] {
 .whiteboard-map-canvas {
   position: relative;
   overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
   background: #0b1120;
   border: 1px solid #334155;
   border-radius: 10px;
@@ -14679,9 +14682,14 @@ dialog.wb-map-dialog[open] {
   min-height: 0;
   min-width: 0;
   box-sizing: border-box;
-  touch-action: pan-x pan-y;
+  touch-action: pan-x pan-y pinch-zoom;
   scrollbar-width: thin;
   scrollbar-color: #475569 #0b1120;
+}
+
+.whiteboard-map-canvas.is-zoomed {
+  justify-content: flex-start;
+  align-items: flex-start;
 }
 
 .whiteboard-map-stage {
@@ -14689,6 +14697,10 @@ dialog.wb-map-dialog[open] {
   margin: auto;
   line-height: 0;
   flex: 0 0 auto;
+}
+
+.whiteboard-map-canvas.is-zoomed .whiteboard-map-stage {
+  margin: 0;
 }
 
 .wb-stage-img {
@@ -14926,11 +14938,28 @@ dialog.wb-map-dialog[open] {
 }
 
 @media (max-width: 900px) {
+  dialog.wb-map-dialog::backdrop,
+  dialog.sc-map-dialog::backdrop {
+    background: rgba(7, 11, 20, 0.96);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
   dialog.wb-map-dialog[open] {
     width: 100vw;
     height: 100dvh;
     border-radius: 0;
     border: 0;
+  }
+
+  .wb-stage-img {
+    box-shadow: none;
+  }
+
+  #hotspot-whiteboard-lightbox .pin-pulse,
+  .interactive-hotspot-map-container .pin-pulse {
+    display: none !important;
+    animation: none !important;
   }
 
   .wb-lightbox-shell {

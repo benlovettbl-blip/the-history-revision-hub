@@ -2301,9 +2301,43 @@ export function buildComprehensiveVocabDict(lesson, unitData) {
  * @param {number|Object} maxPerBlockOrOptions - Max terms per block, or options { maxPerBlock, seenRoots, excludedTerms, skipInsideBold }
  * @returns {string} HTML with embedded .vocab-lens-term spans
  */
+const _sortedGlossaryCache = new WeakMap();
+
+function getPreparedGlossaryEntries(vocabDict) {
+  let cached = _sortedGlossaryCache.get(vocabDict);
+  if (cached) return cached;
+  const sortedTerms = Object.keys(vocabDict).sort((a, b) => {
+    const prioDiff = (vocabDict[b]?.priority || 1) - (vocabDict[a]?.priority || 1);
+    if (prioDiff !== 0) return prioDiff;
+    return b.length - a.length;
+  });
+  cached = [];
+  for (const term of sortedTerms) {
+    const vocabItem = vocabDict[term];
+    if (!vocabItem || !vocabItem.definition) continue;
+    const normTerm = normalizeGlossaryKey(term);
+    const rootKey = vocabItem.rootKey || normalizeGlossaryKey(vocabItem.term);
+    const isShortAcronym = term.length <= 4 && vocabItem.term.toUpperCase() === vocabItem.term;
+    cached.push({
+      term,
+      vocabItem,
+      normTerm,
+      rootKey,
+      isShortAcronym,
+      probeLower: term.toLowerCase().replace(/’/g, "'"),
+      probeUpper: isShortAcronym ? term.toUpperCase() : '',
+    });
+  }
+  _sortedGlossaryCache.set(vocabDict, cached);
+  return cached;
+}
+
 export function highlightGlossaryInProse(text, vocabDict, maxPerBlockOrOptions = 4) {
   if (!text || typeof text !== 'string') return text || '';
-  if (!vocabDict || Object.keys(vocabDict).length === 0) return text;
+  if (!vocabDict || typeof vocabDict !== 'object') return text;
+
+  const entries = getPreparedGlossaryEntries(vocabDict);
+  if (entries.length === 0) return text;
 
   const opts =
     typeof maxPerBlockOrOptions === 'object' && maxPerBlockOrOptions !== null
@@ -2316,24 +2350,21 @@ export function highlightGlossaryInProse(text, vocabDict, maxPerBlockOrOptions =
   const skipInsideBoldForBaseline = opts.skipInsideBold === true;
 
   let processedText = text;
+  const normalizedHaystackLower = text.toLowerCase().replace(/’/g, "'");
   let blockCount = 0;
-
-  // Sort by pedagogical priority FIRST (Current Lesson > Unit > Master Glossary), then phrase length
-  const sortedTerms = Object.keys(vocabDict).sort((a, b) => {
-    const prioDiff = (vocabDict[b]?.priority || 1) - (vocabDict[a]?.priority || 1);
-    if (prioDiff !== 0) return prioDiff;
-    return b.length - a.length;
-  });
 
   const matchedRootsInBlock = new Set();
 
-  for (const term of sortedTerms) {
+  for (let i = 0; i < entries.length; i++) {
     if (blockCount >= maxPerBlock) break;
-    const vocabItem = vocabDict[term];
-    if (!vocabItem || !vocabItem.definition) continue;
+    const { term, vocabItem, normTerm, rootKey, isShortAcronym, probeLower, probeUpper } = entries[i];
 
-    const normTerm = normalizeGlossaryKey(term);
-    const rootKey = vocabItem.rootKey || normalizeGlossaryKey(vocabItem.term);
+    // Fast O(n) substring pre-filter skips 99%+ of glossary terms without compiling a RegExp
+    if (isShortAcronym) {
+      if (!text.includes(probeUpper)) continue;
+    } else if (!normalizedHaystackLower.includes(probeLower)) {
+      continue;
+    }
 
     if (matchedRootsInBlock.has(rootKey)) continue;
     if (lessonSeenRoots && lessonSeenRoots.has(rootKey)) continue;
@@ -2347,7 +2378,6 @@ export function highlightGlossaryInProse(text, vocabDict, maxPerBlockOrOptions =
       .replace(/['’]/g, "['’]");
 
     // Short uppercase acronyms (2–4 chars like PLO, UN, NHS) match case-sensitively so e.g. 'un' never matches
-    const isShortAcronym = term.length <= 4 && vocabItem.term.toUpperCase() === vocabItem.term;
     const flags = isShortAcronym ? 'g' : 'gi';
     const wordPattern = isShortAcronym ? escapedTerm.toUpperCase() : escapedTerm;
 

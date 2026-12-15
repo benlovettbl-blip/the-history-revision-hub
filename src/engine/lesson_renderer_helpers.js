@@ -6077,6 +6077,13 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
 
   let currentZoom = 1;
   let stageResizeObserver = null;
+  let recalcRafId = 0;
+  let lastCanvasW = 0;
+  let lastCanvasH = 0;
+  const isTouchViewport =
+    typeof window !== 'undefined' &&
+    ((window.matchMedia && window.matchMedia('(pointer: coarse)').matches) ||
+      window.innerWidth <= 900);
 
   const isStageOverflowing = () =>
     Boolean(
@@ -6086,13 +6093,26 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
           wbStage.offsetHeight > wbCanvas.clientHeight + 2),
     );
 
-  const recalcStageSize = () => {
-    if (!wbCanvas || !wbStage || !wbImg) return;
+  const recalcStageSize = (force = false) => {
+    if (!wbCanvas || !wbStage || !wbImg || !modal.isConnected) return;
+    const cw = wbCanvas.clientWidth;
+    const ch = wbCanvas.clientHeight;
+    if (
+      !force &&
+      isTouchViewport &&
+      lastCanvasW > 0 &&
+      Math.abs(cw - lastCanvasW) < 4 &&
+      Math.abs(ch - lastCanvasH) < 90
+    ) {
+      return;
+    }
+    lastCanvasW = cw;
+    lastCanvasH = ch;
     const cs = window.getComputedStyle(wbCanvas);
     const padX = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
     const padY = (parseFloat(cs.paddingTop) || 0) + (parseFloat(cs.paddingBottom) || 0);
-    const availW = Math.max(180, wbCanvas.clientWidth - padX);
-    const availH = Math.max(140, wbCanvas.clientHeight - padY);
+    const availW = Math.max(180, cw - padX);
+    const availH = Math.max(140, ch - padY);
     const natW = wbImg.naturalWidth || 1080;
     const natH = wbImg.naturalHeight || 740;
     const scale = Math.min(availW / natW, availH / natH);
@@ -6100,7 +6120,17 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
     const fitH = Math.max(120, Math.floor(natH * scale));
     wbStage.style.width = `${Math.round(fitW * currentZoom)}px`;
     wbStage.style.height = `${Math.round(fitH * currentZoom)}px`;
-    wbCanvas.style.cursor = isStageOverflowing() ? 'grab' : 'default';
+    const overflowing = currentZoom > 1 || isStageOverflowing();
+    wbCanvas.classList.toggle('is-zoomed', overflowing);
+    wbCanvas.style.cursor = overflowing ? 'grab' : 'default';
+  };
+
+  const scheduleRecalcStageSize = (force = false) => {
+    if (recalcRafId) cancelAnimationFrame(recalcRafId);
+    recalcRafId = requestAnimationFrame(() => {
+      recalcRafId = 0;
+      recalcStageSize(force);
+    });
   };
 
   const centerOnActivePin = () => {
@@ -6112,22 +6142,22 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
     wbCanvas.scrollTo({
       left: Math.max(0, targetLeft),
       top: Math.max(0, targetTop),
-      behavior: 'smooth',
+      behavior: isTouchViewport ? 'auto' : 'smooth',
     });
   };
 
   if (wbImg) {
     if (wbImg.complete && wbImg.naturalWidth > 0) {
-      requestAnimationFrame(recalcStageSize);
+      scheduleRecalcStageSize(true);
     }
     wbImg.addEventListener('load', () => {
-      recalcStageSize();
+      scheduleRecalcStageSize(true);
     });
   }
 
   if (typeof ResizeObserver !== 'undefined' && wbCanvas) {
     stageResizeObserver = new ResizeObserver(() => {
-      recalcStageSize();
+      scheduleRecalcStageSize(false);
     });
     stageResizeObserver.observe(wbCanvas);
   }
@@ -6138,11 +6168,11 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
       const isAct = Number(btn.dataset.zoom) === zoomVal;
       btn.classList.toggle('is-active', isAct);
     });
-    recalcStageSize();
+    recalcStageSize(true);
     if (zoomVal > 1) {
       requestAnimationFrame(centerOnActivePin);
     } else if (wbCanvas) {
-      wbCanvas.scrollTo({ left: 0, top: 0, behavior: 'smooth' });
+      wbCanvas.scrollTo({ left: 0, top: 0, behavior: isTouchViewport ? 'auto' : 'smooth' });
     }
   };
 
@@ -6273,6 +6303,10 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
   };
 
   modal.addEventListener('close', () => {
+    if (recalcRafId) {
+      cancelAnimationFrame(recalcRafId);
+      recalcRafId = 0;
+    }
     if (window._activeWhiteboardKeyHandler) {
       document.removeEventListener('keydown', window._activeWhiteboardKeyHandler);
       window._activeWhiteboardKeyHandler = null;
@@ -6280,6 +6314,9 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
     if (stageResizeObserver) {
       stageResizeObserver.disconnect();
       stageResizeObserver = null;
+    }
+    if (wbImg) {
+      wbImg.removeAttribute('src');
     }
     modal.remove();
   });
