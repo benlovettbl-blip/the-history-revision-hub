@@ -8232,17 +8232,17 @@
         "auditRows": [
           {
             "dim": "Risdon Cove & Black War",
-            "prompt": "Martial law (1828) & 2,200-man Black Line",
+            "prompt": "What happened in Tasmania’s frontier clashes?",
             "lines": 2
           },
           {
             "dim": "Merino Boom & Myall Creek",
-            "prompt": "Pastoral land grab, 1838 trial & aftermath",
+            "prompt": "How did sheep expansion and colonial courts respond?",
             "lines": 2
           },
           {
             "dim": "What Official Files Miss",
-            "prompt": "Secrecy, poison & Truganini’s exile",
+            "prompt": "What evidence do official colonial records leave out?",
             "lines": 2
           }
         ],
@@ -8253,7 +8253,9 @@
           "caption": "Painted four-tier timber board nailed to Tasmanian trees showing equal hanging for Black and white killings.",
           "prompt": "Compare what Arthur’s painted board promised with his 1828 martial law order.",
           "tourId": "aus_l4_src",
-          "qrLabel": "Board Tour"
+          "qrLabel": "Board Tour",
+          "extract": "“The effect of European settlement in Australia has been almost universally disastrous to the native inhabitants. Their hunting grounds have been seized without compensation, their kangaroos destroyed by pastoral herds, and their tribes driven into barren tracts where they perish of hunger.”",
+          "attribution": "British Parliamentary Select Committee on Aborigines (1837) • Source D • Pair with Proclamation Board (QR)"
         }
       }
     },

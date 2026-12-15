@@ -75,7 +75,7 @@ const config = {
       'Commercial-cleared holdings: U.S. National Archives (NARA), Bundesarchiv, NASA, National Museum of American History & NMUSAF.',
   },
   workedStage1Model: [
-    { cue: '1917–18', note: 'Bolsheviks took Russia → West backed White foes → deep early distrust' },
+    { cue: 'Example [1.1] 1917–18', note: 'Bolsheviks took Russia → West backed White foes → deep early distrust' },
     { cue: 'Economics', note: 'US free-market profit vs Soviet command state farms, banks & factories' },
     { cue: '1945 Split', note: 'Hitler defeated → shared foe ended → two systems stood exposed' },
   ],
@@ -98,8 +98,8 @@ const config = {
         { title: 'Missing Opponents', detail: 'Spot what is completely absent—could rival parties stand alongside him in Moscow?' },
       ],
       tourId: 'cw_cf_stalin_poster_1946',
-      tourLabel: '(3 Beats · 1:13)',
-      narratorLabel: 'Guided Audio Tour · British Male Historian',
+      tourLabel: 'A',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Stalin 1946 Poster Tour',
       contextHeading: 'Historical Context',
       contextHtml:
@@ -120,12 +120,12 @@ const config = {
         'Clifford Berryman cartoon, Washington Evening Star, May 1947 (U.S. National Archives, Public Domain). Published as Congress backed containment aid.',
       clues: [
         { title: 'Aid Sack Text', detail: 'Read the dollar sum and two target countries printed on the heavy sack left.' },
-        { title: 'Hat Labels', detail: 'Match Senator Vandenberg’s hat and Truman’s chair against Wallace’s wide hat right.' },
+        { title: 'Hat Labels', detail: 'Compare the labelled hats and seated positions of the politicians on the left against the figure on the right: who looks united?' },
         { title: 'Speech Bubble Irony', detail: 'Why does cartoonist Berryman depict Wallace begging billions “for my Russian friends”?' },
       ],
       tourId: 'cw_cf_berryman_aid_1947',
-      tourLabel: '(3 Beats · 1:12)',
-      narratorLabel: 'Guided Audio Tour · British Female Historian',
+      tourLabel: 'B',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: '1947 Containment Cartoon',
       contextHeading: 'Historical Context',
       contextHtml:
@@ -154,7 +154,7 @@ const config = {
           <table class="core-table">
             <thead>
               <tr>
-                <th style="width: 34mm;">${esc(cols[0])}</th>
+                <th style="width: 28mm;">${esc(cols[0])}</th>
                 <th>${esc(cols[1])}</th>
                 <th>${esc(cols[2])}</th>
               </tr>

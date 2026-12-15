@@ -1205,7 +1205,7 @@
         "title": "How Did Trade Laws, Victory & Dockyards Build Naval Power?",
         "cornellBridge": "Use your Lesson Notes on p. 2 ([1.1]–[1.5]) to link sea laws, battles, dockyard machines, and naval policy.",
         "step1Heading": "Step 1 • Open Causation Web (Annotate Around & Link With Your Own Arrows)",
-        "canvasPrompt": "Annotate around these four turning points from [1.1–1.5], then draw labelled arrows explaining how trade, battle, and steam factories depended on each other:",
+        "canvasPrompt": "Annotate around these four turning points from your Lesson Notes, then draw labelled arrows explaining how trade, battle, and steam factories depended on each other:",
         "milestones": [
           "1. 1783 • Loss of 13 Colonies & Mercantilism",
           "2. 1805 • Trafalgar Secures Sea Lanes",
@@ -2590,7 +2590,7 @@
         "kicker": "3-Phase Economic Reversal & Weavers’ Petition • 1650–1850",
         "title": "How Did Company Rule & Tariffs Reverse India’s Textile Supremacy?",
         "cornellBridge": "Use your Lesson Notes on p. 4 ([2.1]–[2.5]) to compare Bengal’s cloth trade across three phases.",
-        "step1Heading": "Step 1 • Complete the 3-Phase Textile Reversal Matrix From Your Notes ([2.1–2.5])",
+        "step1Heading": "Step 1 • Complete the 3-Phase Textile Reversal Matrix From Your Notes",
         "columns": [
           "Economic Shift",
           "1650–1700 Mughal Workshop",
@@ -2600,7 +2600,7 @@
         "rows": [
           {
             "label": "Control of Cloth & Taxes",
-            "c1": "Mughal Bengal & Gujarat (>25% world cloth; Dhaka muslin)",
+            "c1": "",
             "c2": "",
             "c3": ""
           },
@@ -2629,7 +2629,7 @@
           "qrLabel": "1765 Diwani Oil",
           "extract": "“...Mr. Day and Bikkrum Takoor forcibly took from us and for every Rupee worth wanted to give us 8, 9, or 10 annas. ... peons were placed over us and we were forced to take advances... and obligations were demanded from us that we would furnish no other merchants with goods.”",
           "attribution": "Bengali weavers of Dacca & Santipore, 1775 • Pair with Benjamin West’s 1765 Diwani painting (Audio Tour)",
-          "prompt": "Machines vs Laws Check: Using this 1775 petition alongside tariff and city-population evidence from [2.1–2.4], explain why steam looms alone did not destroy Bengal’s weavers:",
+          "prompt": "Machines vs Laws Check: Using this 1775 petition alongside tariff and city-population evidence from your notes, explain why steam looms alone did not destroy Bengal’s weavers:",
           "lines": 3
         }
       },
@@ -4153,8 +4153,8 @@
             "marginPrompt": "Circle two civilian groups named here. How does this challenge the “cartridges only” claim?"
           }
         ],
-        "corroborationHeading": "Step 3 • Scale & Limits Check (Test Both Sides Using [3.1–3.5] & Rebellion Map QR)",
-        "corroborationPrompt": "Weigh wider long-term triggers and regional resistance in [3.1–3.4] against the rising’s geographic limits and Crown aftermath in [3.5]:",
+        "corroborationHeading": "Step 3 • Scale & Limits Check (Test Both Sides With the 1857–59 Map QR)",
+        "corroborationPrompt": "Weigh wider long-term triggers and regional resistance in your Lesson Notes against the rising’s geographic limits and Crown aftermath:",
         "evidentialFilter": "Choose Your Best Evidence: Pick ONE fact from p. 6 proving 1857 was wider than cartridges, and ONE detail showing its geographic or military limits.",
         "partnerCheck": "Partner Check: Decide whether “sepoy mutiny” or “war of resistance” better fits both sources and defend your choice in 20 seconds.",
         "verdictPrompt": "My Core Argument: Why did 1857 escalate beyond a barracks mutiny, and how did direct Crown rule reshape British governance?",
@@ -5632,7 +5632,7 @@
         "cornellBridge": "Use your Lesson Notes on p. 8 ([4.1]–[4.5]) to link European military/medical advantages with African resistance.",
         "svg_url": "/images/second_british_empire/maps/sbe_enq4_africa_partition_mono.svg",
         "mapTitle": "Step 1 • Scramble for Africa & Resistance Map (1879–1914)",
-        "mapPrompt": "Mark three major centres of African resistance from [4.4] alongside European coastal-to-inland claims.",
+        "mapPrompt": "Mark three major centres of African resistance from your notes alongside European coastal-to-inland claims.",
         "tourId": "sbe_l4_src",
         "qrLabel": "Berlin 1884",
         "accessNote": "Inspect on Class Whiteboard or scan at home",
@@ -5650,15 +5650,15 @@
         ],
         "significanceRows": [
           {
-            "criterion": "Technology & Medicine ([4.3])",
-            "prompt": "How did medical and military advantages from [4.3] tilt colonial battles?"
+            "criterion": "Technology & Medicine",
+            "prompt": "How did medical and military advantages tilt colonial battles?"
           },
           {
-            "criterion": "Paper Rules & Terror ([4.1–4.2, 4.5])",
-            "prompt": "How did conference rules and brutal resource extraction from [4.1–4.2, 4.5] speed up partition?"
+            "criterion": "Paper Rules & Terror",
+            "prompt": "How did conference rules and brutal resource extraction speed up partition?"
           },
           {
-            "criterion": "Ideology vs Sovereignty ([4.4])",
+            "criterion": "Ideology vs Sovereignty",
             "prompt": "How does Lobengula’s chameleon metaphor expose Kipling’s “burden” claim?"
           }
         ],
@@ -7013,7 +7013,7 @@
         "archetype": "historian_extract_audit",
         "kicker": "Contrasting Claims Audit & Punch Cartoon Tour • 1843–1914",
         "title": "Progress or Extraction? Auditing Claim, Tone & Silences",
-        "cornellBridge": "Use your Lesson Notes on p. 12 ([5.1]–[5.5]) and the 1778 vs 1877 Centrefold (pp. 8–9) to test both accounts.",
+        "cornellBridge": "Use your Lesson Notes on p. 12 and the 1778 vs 1877 Centrefold (pp. 10–11) to test both accounts.",
         "extracts": [
           {
             "label": "View A • Lord Curzon (Nov 1901)",
@@ -7036,22 +7036,22 @@
           "View A: Lord Curzon (1901)",
           "View B: Dadabhai Naoroji (1901)"
         ],
-        "step1Heading": "Step 1 • Audit Both Accounts Against Your Notes ([5.1–5.5])",
+        "step1Heading": "Step 1 • Audit Both Accounts Against Your Lesson Notes",
         "auditRows": [
           {
             "dim": "Main Claim & Aim",
             "prompt": "What does this account argue empire achieved?",
-            "lines": 2
+            "lines": 3
           },
           {
             "dim": "Loaded Tone Words",
             "prompt": "Quote 1–2 revealing phrases from above.",
-            "lines": 2
+            "lines": 3
           },
           {
             "dim": "Evidence Left Out",
-            "prompt": "Which facts from [5.1–5.5] does it omit?",
-            "lines": 2
+            "prompt": "Which key facts from your notes does it omit?",
+            "lines": 3
           }
         ],
         "auditLineRows": 3,
@@ -7060,19 +7060,14 @@
         "verdictPrompt": "My Core Argument: Did the Second British Empire mainly modernise its colonies or drain them? Weigh both accounts with evidence.",
         "question": "Audit Curzon (1901) against Naoroji (1901) and Punch (1843) to evaluate the costs and benefits of the Victorian Empire.",
         "bottomSource": {
-          "heading": "Step 2 • Dual-Lens Check & Punch 1843 Cartoon (Audio Tour)",
-          "accessNote": "Inspect on Class Whiteboard or scan at home",
+          "heading": "Step 2 • Matchgirls’ Strike (1888) & Punch 1843 Cartoon (Audio Tour)",
+          "accessNote": "Inspect Punch 1843 cutaway on Class Whiteboard or scan at home",
           "tourId": "sbe_l5_src",
           "qrLabel": "Punch 1843",
-          "image": "/images/ks3_sbe/sbe_l5_s2_punch_capital_and_labour_1843.jpg",
-          "imageAlt": "Punch Cartoon No. V Capital and Labour (1843)",
-          "caption": "Punch, Capital & Labour (1843)",
-          "imageWidthMm": 42,
-          "imageMaxHeightMm": 27,
-          "extract": "Compare Punch’s 1843 two-tier Britain (QR) with infrastructure claims in [5.2], famine evidence in [5.3], and protest movements in [5.5].",
-          "attribution": "John Leech, Punch Vol. V (1843) • Source C",
-          "prompt": "What does placing Punch (1843) beside Curzon and Naoroji reveal about who gained—and who paid—both overseas and in Britain?",
-          "lines": 2
+          "extract": "“Dear lady, they are trying to get the poor girls to say that it is all lies that has been printed, and trying to make them sign papers to say it is lies; dear lady, no one knows what we have to put up with, and we will not sign them.”",
+          "attribution": "Bryant & May Matchgirls to Annie Besant (14 July 1888) • Source B • Pair with Punch 1843 (Audio Tour)",
+          "prompt": "What do the Matchgirls’ letter above and Punch’s 1843 cutaway reveal about who gained—and who paid—both in Britain and overseas?",
+          "lines": 3
         }
       },
       "enquiry_question": "How and why do historians disagree fiercely over the legacy of the British Empire?",
@@ -8454,21 +8449,21 @@
         "title": "Why Did Britain’s Empire Collapse Within Twenty Years of 1945?",
         "question": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
         "cornellBridge": "Keep Page 14 open beside this task.",
-        "step1Heading": "Step 1 • Compare Three Forces Driving Decolonisation ([6.1–6.4])",
+        "step1Heading": "Step 1 • Compare Three Forces Driving Decolonisation",
         "rows": [
           {
             "label": "Anti-Colonial Protest",
-            "prompt": "Compare campaigns across India & Africa in [6.1] & [6.4]",
+            "prompt": "Compare mass campaigns across India and Africa",
             "starter": ""
           },
           {
             "label": "WWII Debt & Attlee",
-            "prompt": "Trace wartime cost & withdrawal decisions in [6.1–6.2]",
+            "prompt": "Trace wartime cost and Britain’s exit decisions",
             "starter": ""
           },
           {
             "label": "Suez Crisis (1956)",
-            "prompt": "Explain the crisis turning point & US intervention in [6.3]",
+            "prompt": "Explain the crisis turning point and US loan pressure",
             "starter": ""
           }
         ],
@@ -8487,17 +8482,10 @@
         ],
         "bottomSource": {
           "heading": "Step 3 • Visual Source Focus: Port Said, November 1956",
-          "accessNote": "Inspect on Class Whiteboard or scan at home",
+          "accessNote": "Inspect Port Said photo on Whiteboard or scan Source B QR",
           "sourceLetter": "B",
           "qrLabel": "Source B QR",
-          "image": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
-          "imageAlt": "Royal Navy aerial view of smoke rising over Port Said oil depots, November 1956",
-          "caption": "Port Said Oil Depots (5 Nov 1956, IWM MH 23509)",
-          "imageWidthMm": 44,
-          "imageMaxHeightMm": 28,
-          "extract": "Compare this 5 Nov 1956 Royal Navy photograph with Britain’s crisis response in [6.3] and imperial shifts across [6.4–6.5].",
-          "attribution": "Royal Navy Photograph, Port Said (Nov 1956, IWM MH 23509) • Source B",
-          "prompt": "How did the 1956 Suez Crisis transform Britain’s position in Africa and the Commonwealth ([6.3–6.5])?",
+          "prompt": "How did the 1956 Suez Crisis transform Britain’s position in Africa and the Commonwealth?",
           "lines": 2
         }
       },

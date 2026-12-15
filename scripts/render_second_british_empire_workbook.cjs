@@ -71,7 +71,7 @@ function renderSbeCustomTaskBody(cfg, r, helpers) {
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 34mm;">${esc(cols[0])}</th>
+              <th style="width: 26mm;">${esc(cols[0])}</th>
               <th>${esc(cols[1])}</th>
               <th>${esc(cols[2])}</th>
               <th>${esc(cols[3])}</th>
@@ -82,16 +82,10 @@ function renderSbeCustomTaskBody(cfg, r, helpers) {
               .map(
                 (row) => `
               <tr>
-                <td style="font-weight: 900; font-size: 9.1pt;">${esc(row.label)}</td>
-                <td class="${row.c1 ? '' : 'line-cell'}" style="${row.c1 ? 'font-weight: 700;' : ''}">
-                  ${row.c1 ? `<strong>Starter:</strong> ${esc(row.c1)}` : renderRuledLines(2, false)}
-                </td>
-                <td class="${row.c2 ? '' : 'line-cell'}" style="${row.c2 ? 'font-weight: 700;' : ''}">
-                  ${row.c2 ? esc(row.c2) : renderRuledLines(2, false)}
-                </td>
-                <td class="${row.c3 ? '' : 'line-cell'}" style="${row.c3 ? 'font-weight: 700;' : ''}">
-                  ${row.c3 ? esc(row.c3) : renderRuledLines(2, false)}
-                </td>
+                <td style="font-weight: 900; font-size: 9.0pt;">${esc(row.label)}</td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
               </tr>`,
               )
               .join('')}
@@ -130,8 +124,8 @@ function renderSbeCustomTaskBody(cfg, r, helpers) {
           .join('')}
       </div>
 
-      <div style="border-top: 2px solid #000000; padding-top: 4px; margin-bottom: 4px;">
-        <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;">
+      <div style="border-top: 2px solid #000000; padding-top: 4px; flex: 1; min-height: 0; display: flex; flex-direction: column;">
+        <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 2px;">
           <div style="flex: 1; min-width: 0;">
             <div class="core-step-head" style="margin-bottom: 2px;">${esc(r.corroborationHeading || 'Step 3 • Scale & Limits Check')}</div>
             <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 1px;">${esc(r.corroborationPrompt || '')}</div>
@@ -139,10 +133,8 @@ function renderSbeCustomTaskBody(cfg, r, helpers) {
           </div>
           ${renderCoreHomeworkQrBadge({ url: qrUrl, label: r.qrLabel || '1857–59 Map', sizeMm: 15 })}
         </div>
-        ${renderRuledLines(2, false)}
-      </div>
-
-      ${renderTransferFooter(2, true)}`;
+        ${renderRuledLines(4, false, true)}
+      </div>`;
   }
 
   // Enq 4 (p. 11): Borderless d3-geo Africa Map + Unboxed Paired Voices + Berlin 1884 QR + Closed 3-Row Matrix
@@ -156,8 +148,8 @@ function renderSbeCustomTaskBody(cfg, r, helpers) {
         <div class="core-step-head">${esc(r.mapTitle || 'Step 1 • Scramble for Africa & Resistance Map (1879–1914)')}</div>
         ${r.mapPrompt ? `<div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 2px;">${esc(r.mapPrompt)}</div>` : ''}
         <div style="width: 100%; overflow: hidden;">
-          <div style="width: 100%; max-height: 55mm; display: flex; justify-content: center;">
-            ${mapSvg.replace('<svg ', '<svg style="width: 100%; height: 54mm; display: block;" ')}
+          <div style="width: 100%; max-height: 51mm; display: flex; justify-content: center;">
+            ${mapSvg.replace('<svg ', '<svg style="width: 100%; height: 50mm; display: block;" ')}
           </div>
         </div>
       </div>
@@ -182,27 +174,31 @@ function renderSbeCustomTaskBody(cfg, r, helpers) {
         </div>
       </div>
 
-      <div style="margin-bottom: 4px;">
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div class="core-step-head">Step 3 &bull; Sort How Borders, Weapons &amp; Ideology Drove Partition</div>
         <table class="core-table">
+          <thead>
+            <tr>
+              <th style="width: 46mm;">Driver &amp; Focus Question</th>
+              <th>Evidence &amp; Explanation From Your Lesson Notes</th>
+            </tr>
+          </thead>
           <tbody>
             ${sigRows
               .map(
                 (sr) => `
               <tr>
-                <td style="width: 60mm; font-weight: 900; font-size: 9.0pt;">
+                <td style="font-weight: 900; font-size: 9.0pt;">
                   <div>${esc(sr.criterion)}</div>
-                  <div style="font-weight: 600; font-size: 9.0pt; line-height: 1.22;">${esc(sr.prompt)}</div>
+                  <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.22;">${esc(sr.prompt)}</div>
                 </td>
-                <td class="line-cell">${renderRuledLines(2, false)}</td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
               </tr>`,
               )
               .join('')}
           </tbody>
         </table>
-      </div>
-
-      ${renderTransferFooter(2, true)}`;
+      </div>`;
   }
 
   // Enq 6 (p. 15): 3-Zone Open-Canvas Prototype (3-Force Decolonisation Matrix + Voices & Suez Bank QR + Full-Width Canvas)
@@ -216,7 +212,7 @@ function renderSbeCustomTaskBody(cfg, r, helpers) {
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 44mm;">Force</th>
+              <th style="width: 36mm;">Force</th>
               <th>What Happened &amp; Why It Weakened British Rule</th>
             </tr>
           </thead>
@@ -229,9 +225,7 @@ function renderSbeCustomTaskBody(cfg, r, helpers) {
                   <div>${esc(row.label)}</div>
                   <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.2;">${esc(row.prompt)}</div>
                 </td>
-                <td class="line-cell">
-                  ${row.starter ? `<div style="font-size: 8.8pt; font-weight: 700; margin-bottom: 2px;"><strong>Starter:</strong> ${esc(row.starter)}</div>${renderRuledLines(2, false)}` : renderRuledLines(3, false)}
-                </td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
               </tr>`,
               )
               .join('')}
@@ -319,13 +313,13 @@ const SBE_CONFIG = {
       imageAlt: 'Spiridione Roma, The East Offering its Riches to Britannia (1778 oil ceiling painting)',
       captionHtml: '<strong>Spiridione Roma</strong>, <em>The East Offering its Riches to Britannia</em> (1778, BL Foster 245, PD)',
       clues: [
-        { title: 'Clue 1 (High Rock)', detail: 'Pale Britannia seated high beside lion &amp; pearls.' },
-        { title: 'Clue 2 (Centre Low)', detail: 'Kneeling India offering jewels; China lifting porcelain.' },
-        { title: 'Clue 3 (Right &amp; Sea)', detail: 'Mercury, porters with bales &amp; East Indiaman ship.' },
+        { title: 'Clue 1 (High Rock)', detail: 'Where is Britannia placed on the rock—and which symbols sit beside her?' },
+        { title: 'Clue 2 (Centre Low)', detail: 'Look at the posture and hands of the figures below Britannia: what are they doing?' },
+        { title: 'Clue 3 (Right &amp; Sea)', detail: 'Trace the figures, cargo bales, and sailing ship on the right: what story do they suggest?' },
       ],
       tourId: 'sbe_cf_east_riches_1778',
       tourLabel: 'A',
-      narratorLabel: 'Male Historian (~30s)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Imperial Fantasy (1778)',
       contextHeading: 'Commissioned Context (1778)',
       contextHtml: 'Painted for East India House directors—turning armed <strong>1765 Diwani</strong> taxes into “willing gifts”.',
@@ -342,13 +336,13 @@ const SBE_CONFIG = {
       imageAlt: 'Illustrated London News wood engraving of Distribution of Relief at Bellary, Madras Presidency (1877)',
       captionHtml: '<strong>Illustrated London News</strong> (&lsquo;Johnson&rsquo;, 1877), <em>Relief at Bellary, Madras</em> (Wellcome L0057038, PD)',
       clues: [
-        { title: 'Clue 1 (Raised Step)', detail: 'British officials towering above crowd with lists.' },
-        { title: 'Clue 2 (Foreground)', detail: 'Starving father cupping hands beside thin child.' },
-        { title: 'Clue 3 (Crowd)', detail: 'Waiting mothers &amp; families by thatched huts.' },
+        { title: 'Clue 1 (Raised Step)', detail: 'Where are the British officials positioned—and what objects do they hold above the crowd?' },
+        { title: 'Clue 2 (Foreground)', detail: 'Look closely at the posture and hands of the man and child in the front centre.' },
+        { title: 'Clue 3 (Crowd)', detail: 'Scan the lines of people waiting in the background: what does their number reveal?' },
       ],
       tourId: 'sbe_cf_bellary_famine_1877',
       tourLabel: 'B',
-      narratorLabel: 'Female Historian (~30s)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Bellary Famine (1877)',
       contextHeading: 'Archival Context (1877)',
       contextHtml: 'During the <strong>1876–78 Great Famines</strong>, Viceroy Lytton kept wheat exports moving while ~10 million died.',

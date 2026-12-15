@@ -1616,10 +1616,10 @@ const interwar_ww2_data = {
       "banner_caption": "Blackshirt columns marching toward Rome in October 1922, forcing King Victor Emmanuel III to appoint Benito Mussolini as Prime Minister.",
       "workbook_recto": {
         "archetype": "regime_comparison_matrix",
-        "kicker": "Comparison Matrix & Cartoon Source",
+        "kicker": "Comparison Matrix & Primary Source",
         "title": "Were Interwar Dictatorships Really the Same?",
-        "cornellBridge": "Compare [1.1] Italy, [1.3] Stalin’s USSR, and [1.4–1.5] Nazi Germany from your notes.",
-        "question": "Complete the 3-regime matrix, then examine Bernard Partridge’s February 1933 cartoon below.",
+        "cornellBridge": "Compare Italy, Stalin’s USSR, and Nazi Germany from your Lesson Notes (p. 2).",
+        "question": "Complete the 3-regime matrix, then compare Hitler’s 1933 Reichstag Fire Decree with Stalin’s rise.",
         "columns": [
           "Dimension",
           "Mussolini’s Italy",
@@ -1629,7 +1629,7 @@ const interwar_ww2_data = {
         "rows": [
           {
             "label": "Path to Power",
-            "c1": "Invited by King (Oct 1922)",
+            "c1": "",
             "c2": "",
             "c3": ""
           },
@@ -1650,17 +1650,13 @@ const interwar_ww2_data = {
         "partnerCheck": "",
         "verdictPrompt": "",
         "bottomSource": {
-          "heading": "Step 2 • Primary Source Focus: Punch Cartoon (8 February 1933)",
-          "accessNote": "View on Class Whiteboard or scan at home",
-          "image": "/images/interwar_ww2/l01_src_c_papen_hitler_punch_1933.jpg",
-          "imageAlt": "Bernard Partridge Punch cartoon The Temporary Triangle, 8 February 1933",
-          "caption": "Bernard Partridge, “The Temporary Triangle”, Punch (8 Feb 1933, PD).",
-          "sourceLetter": "C",
-          "qrLabel": "Source C",
-          "imageWidthMm": 46,
-          "imageMaxHeightMm": 58,
-          "fullWidthLines": false,
-          "prompt": "How does this February 1933 cartoon expose why conservative elites failed to “box Hitler in”—and how did Hitler’s path to power differ from Stalin’s?",
+          "heading": "Step 2 • Primary Source Focus: Reichstag Fire Decree & 1933 Tour",
+          "accessNote": "Inspect 1933 Potsdam photo on Whiteboard or scan QR",
+          "tourId": "iww2_l1_src",
+          "qrLabel": "1933 Tour",
+          "extract": "“Restrictions on personal liberty, on the right of free expression of opinion, including freedom of the press, on the right of assembly and the right of association… are permissible beyond the legal limits otherwise prescribed.”",
+          "attribution": "Article 1, Reichstag Fire Decree (28 February 1933) — signed one month after conservative elites hoped to ‘box Hitler in’.",
+          "prompt": "Using the 1933 Decree above and your matrix, explain why conservative elites failed to control Hitler—and how Hitler’s path to dictatorship differed from Stalin’s:",
           "lines": 4,
           "autoFill": true
         }
@@ -3111,26 +3107,27 @@ const interwar_ww2_data = {
         "archetype": "historian_extract_audit",
         "kicker": "Historians’ Debate",
         "title": "Appeasement: Fatal Mistake or Desperate Gamble for Time?",
-        "cornellBridge": "Test both interpretations against your Lesson Notes [2.1–2.5] (p. 4).",
-        "question": "Audit both historians’ claims, tone, and omitted 1939 evidence, then write one clear judgement paragraph.",
-        "step1Heading": "Step 1 • Audit Both Historians Against Your Notes ([2.1–2.5])",
+        "cornellBridge": "Test both interpretations against your Lesson Notes on 1936–1939 (p. 4).",
+        "question": "Audit both interpretations’ claims, tone, and omitted 1939 evidence, then weigh Chamberlain’s 1938 broadcast.",
+        "step1Heading": "Step 1 • Audit Both Interpretations Against Your Notes",
         "colHeaders": [
           "Audit Lens",
-          "1940 “Guilty Men”",
-          "Modern Archives"
+          "“Cato” / Traditional (1940)",
+          "R. A. C. Parker (1993)"
         ],
         "extracts": [
           {
-            "label": "Historian A — The Traditional View (After “Guilty Men”, 1940)",
-            "author": "Michael Foot, Frank Owen & Peter Howard (1940)",
+            "label": "Interpretation A • Traditional Critique (July 1940)",
+            "author": "Michael Foot (writing as “Cato”), Guilty Men (1940)",
             "quote": "“By throwing away Czechoslovakia’s thirty-five divisions and mountain forts at Munich, Britain’s timid ministers fed Hitler’s appetite, humiliated loyal allies, and handed Germany one full year to arm its Panzer divisions even faster.”"
           },
           {
-            "label": "Historian B — The Modern Archival View (After Secret Cabinet Papers)",
-            "author": "David Reynolds / R.A.C. Parker (Modern Archives)",
-            "quote": "“Cabinet files from 1938 reveal that Britain’s Dominions refused to fight over Prague and Fighter Command still lacked radar-guided Spitfires; however flawed morally, Munich bought eleven priceless months for air defence.”"
+            "label": "Interpretation B • Archival Revisionism (1993)",
+            "author": "R. A. C. Parker, Chamberlain and Appeasement (1993)",
+            "quote": "“Cabinet files from 1938 reveal that Britain’s Dominions refused to fight over Prague and Fighter Command still lacked radar-guided Spitfires; however flawed morally, Munich bought eleven vital months for air defence.”"
           }
         ],
+        "auditLineRows": 2,
         "auditRows": [
           {
             "dim": "Core Claim & Tone",
@@ -3138,17 +3135,24 @@ const interwar_ww2_data = {
           },
           {
             "dim": "1938 Evidence Used",
-            "prompt": "Which facts from [2.2–2.3] support this view?"
+            "prompt": "Which facts from p. 4 support this view?"
           },
           {
             "dim": "1939 Evidence Left Out",
-            "prompt": "Which facts from [2.4–2.5] weaken this case?"
+            "prompt": "Which facts from p. 4 weaken this case?"
           }
         ],
         "factorBar": null,
-        "evidentialFilter": "",
-        "partnerCheck": "Partner Check: Explain aloud why writers in 1940 and historians reading secret Cabinet files decades later judged Chamberlain so differently.",
-        "verdictPrompt": "Step 2 • Your Verdict: Write one clear paragraph judging which interpretation is more convincing and why secret 1938 files changed historians’ views."
+        "verdictPrompt": "Your Verdict: Which interpretation is more convincing, and why did declassified 1938 Cabinet papers change historians’ views?",
+        "bottomSource": {
+          "heading": "Chamberlain at Heston (1938) & 1939 Pact Tour",
+          "accessNote": "Inspect 1939 Berryman cartoon on Whiteboard or scan QR",
+          "tourId": "iww2_l2_src",
+          "qrLabel": "1939 Tour",
+          "extract": "“How horrible, fantastic, incredible it is that we should be digging trenches and trying on gas-masks here because of a quarrel in a far-away country between people of whom we know nothing…”",
+          "attribution": "Prime Minister Neville Chamberlain, BBC Radio Broadcast (27 September 1938)",
+          "prompt": "How does Chamberlain’s own September 1938 broadcast explain both British public relief at Munich and why Prague and Moscow felt betrayed?"
+        }
       },
       "prologue_audio": "/audio/lessons/interwar_ww2/l2_appeasement_road_to_war_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
@@ -4603,25 +4607,25 @@ const interwar_ww2_data = {
         "archetype": "centrepiece_source_halo",
         "kicker": "Primary Source Annotation Halo",
         "title": "Aldwych Shelter (1940) vs Churchill’s Broadcast: What Saved Britain?",
-        "cornellBridge": "Pair this official 1940 photograph with Churchill’s speech and your notes on Dunkirk, radar, WAAF plotters, and Bletchley Park ([3.1–3.5]).",
+        "cornellBridge": "Pair this official 1940 photograph with Churchill’s speech and your notes on Dunkirk, radar, WAAF plotters, and Bletchley Park (p. 6).",
         "question": "Annotate key details directly around the Aldwych Tube photograph, then weigh civilian morale against military and codebreaking shields.",
         "stepHeading": "Step 1 • Annotate the Aldwych Shelter Photograph in the Open Margins",
         "annotatePrompt": "Circle 3–4 clues on the photograph and draw arrows into the blank white margins left and right to explain what each reveals:",
         "annotateCues": [
           {
             "label": "Station wall",
-            "hint": "Aldwych sign & hanging coats"
+            "hint": "What station sign and hanging items appear along the curved wall?"
           },
           {
             "label": "Platform floor",
-            "hint": "sleepers & suitcases"
+            "hint": "How closely are families sleeping, and what everyday belongings sit beside them?"
           },
           {
-            "label": "Camera angle",
-            "hint": "official calm vs hidden strain"
+            "label": "Camera framing",
+            "hint": "Why did an official government photographer choose this calm angle—and what hardships stay hidden?"
           }
         ],
-        "accessNote": "Inspect on Class Whiteboard or scan at home to hear the 46-second Audio Tour.",
+        "accessNote": "Inspect on Class Whiteboard or scan at home for the Guided Audio Tour.",
         "image": "/images/interwar_ww2/l03_banner_tube_shelter_1940.jpg",
         "imageAlt": "Londoners sheltering on concrete platforms inside Aldwych Underground Station, October 1940",
         "caption": "Ministry of Information / Imperial War Museums (D 1568): Aldwych Underground Station Air-Raid Shelter, October 1940 (PD).",
@@ -4635,8 +4639,8 @@ const interwar_ww2_data = {
           "text": "“This wicked man... has now resolved to try to break our famous Island race by indiscriminate slaughter and destruction. What he has done is to kindle a fire in British hearts which will glow long after all traces of the conflagration in London have been removed.”",
           "attribution": "BBC Home Service Broadcast (11 Sept 1940) • Crown Copyright Expired (Public Domain)"
         },
-        "closingStepHeading": "Step 2 • Weigh Morale Against Radar, WAAF Plotters & Bletchley Park ([3.2–3.5])",
-        "closingQuestion": "Compare this photograph with Churchill’s broadcast and [3.2–3.5]: what really saved Britain in 1940, and how far does the “Blitz Spirit” hold up?",
+        "closingStepHeading": "Step 2 • Weigh Morale Against Radar, WAAF Plotters & Bletchley Park",
+        "closingQuestion": "Compare this photograph with Churchill’s broadcast and your Lesson Notes (p. 6): what really saved Britain in 1940, and how far does the “Blitz Spirit” hold up?",
         "closingLines": 5
       },
       "prologue_audio": "/audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_prologue.mp3",
@@ -6083,8 +6087,8 @@ const interwar_ww2_data = {
         "archetype": "chronological_causal_web",
         "kicker": "Open Causation Web",
         "title": "How Did Allied Turning Points Enable One Another (1941–1945)?",
-        "cornellBridge": "Draw on [4.1–4.5] (p. 8) to map how victories across Eastern Europe, North Africa, the Atlantic, and Normandy locked together.",
-        "question": "Annotate around all four turning points and draw your own labelled arrows showing how one made the next possible.",
+        "cornellBridge": "Use your Lesson Notes (p. 8) to map how victories across Eastern Europe, North Africa, the Atlantic, and Normandy locked together.",
+        "question": "Annotate around all four turning points, draw your own labelled arrows, and link Chuikov’s Stalingrad account.",
         "canvasPrompt": "Make notes around these four turning points and draw arrows showing how one shielded, supplied, or enabled another:",
         "milestones": [
           "1941 • Barbarossa & US Entry",
@@ -6092,10 +6096,17 @@ const interwar_ww2_data = {
           "May 1943 • Atlantic U-Boat Lifeline Won",
           "June 1944–May 1945 • D-Day & Two-Front Vice"
         ],
-        "counterfactual": "Step 2 • What If Check: Remove Allied victory in the Battle of the Atlantic (May 1943). Could D-Day still have succeeded in June 1944?",
-        "evidentialFilter": "",
-        "partnerCheck": "Partner Check: Point to one causal arrow on your web; your partner tests whether Nazi Germany would still have fallen without that link.",
-        "verdictPrompt": "Step 3 • Your Argument: In one paragraph, argue which turning point dealt the heaviest blow to Nazi Germany—and prove how it depended on another theatre."
+        "counterfactual": "What If Check: Remove Allied victory in the Battle of the Atlantic (May 1943). Could D-Day still have succeeded in June 1944?",
+        "verdictPrompt": "My Core Argument: Which turning point dealt the heaviest blow to Nazi Germany—and how did it depend on another theatre?",
+        "bottomSource": {
+          "heading": "Stalingrad Street Fighting (Oct 1942) & Berlin 1945 Tour",
+          "accessNote": "Inspect 1945 Reichstag photo on Whiteboard or scan QR",
+          "tourId": "iww2_l4_src",
+          "qrLabel": "1945 Tour",
+          "extract": "“Battles are fought not for streets, but for every staircase, cellar, and brick wall. In the Red October steel plant our men live thirty paces from the Germans. Yet the Volga lies at our backs—there is no land beyond it for us.”",
+          "attribution": "Lieutenant-General Vasily Chuikov, 62nd Army, Stalingrad (October 1942)",
+          "prompt": "How does Chuikov’s Stalingrad account explain why the Eastern Front bled the Wehrmacht dry before D-Day?"
+        }
       },
       "prologue_audio": "/audio/lessons/interwar_ww2/l4_global_turning_points_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian"
@@ -7546,34 +7557,31 @@ const interwar_ww2_data = {
         "archetype": "d3_geo_significance_matrix",
         "kicker": "Global Map & Audio-Tour Source",
         "title": "Why Could Britain Not Have Won Without the Empire & Commonwealth?",
-        "cornellBridge": "Use [5.1–5.5] (p. 10) to trace global Commonwealth routes onto the map, weigh victory against wartime strain, and inspect the 1944 Burma photograph.",
-        "question": "Trace three regional contributions onto the map, contrast military impact with anti-colonial fallout, and analyse the 1944 Burma coalition photograph.",
+        "cornellBridge": "Use your Lesson Notes (p. 10) to trace global Commonwealth routes onto the map, weigh victory against wartime strain, and examine East African testimony.",
+        "question": "Trace three regional contributions onto the blank map, contrast military impact with anti-colonial fallout, and analyse the 1944 East African testimony.",
         "mapTitle": "Global Commonwealth War Contribution (1939–1945)",
-        "mapPrompt": "On the map below, trace 3 routes (India/Burma, West & East Africa, Caribbean/Dominions) from [5.1–5.3] and note 1 wartime cost to colonies from [5.4] in the margin:",
+        "mapPrompt": "On the blank map below, trace 3 troop and supply routes (India/Burma, West & East Africa, Caribbean/Dominions) and note 1 wartime cost in the margin:",
         "splitColumns": [
           {
-            "heading": "Vital to Allied Victory ([5.1–5.3])",
-            "prompt": "Select two concrete facts on troop numbers, theatres, or roles ([5.1–5.3]):"
+            "heading": "Vital to Allied Victory",
+            "prompt": "Select two concrete facts on troop numbers, theatres, or roles:"
           },
           {
-            "heading": "Price of War & Independence ([5.4–5.5])",
-            "prompt": "Select two pressures, crises, or independence turning points from your notes ([5.4–5.5]):"
+            "heading": "Price of War & Independence",
+            "prompt": "Select two pressures, crises, or independence turning points from your notes:"
           }
         ],
         "evidentialFilter": "",
         "partnerCheck": "",
         "verdictPrompt": "",
         "bottomSource": {
-          "heading": "Step 3 • Audio-Tour Focus: Indian & 81st West African Troops (India, 1944)",
-          "accessNote": "View on Class Whiteboard or scan at home",
-          "image": "/images/interwar_ww2/l05_b3_indian_west_african_training_1944.jpg",
-          "imageAlt": "Indian Army soldiers and 81st West African Division troops together in India, 1944",
-          "caption": "IWM (IND 2864): Indian & West African troops training for Burma, 1944 (PD).",
+          "heading": "East African Veteran (1944) & Commonwealth Tour",
+          "accessNote": "Inspect 1944 India/Burma photo on Whiteboard or scan QR",
           "tourId": "iww2_cf_indian_african_1944",
-          "qrLabel": "Audio Tour",
-          "imageWidthMm": 46,
-          "imageMaxHeightMm": 34,
-          "prompt": "Using this 1944 photograph and your map above, explain why the claim that “Britain stood alone” is misleading—and why veterans returned home demanding freedom:",
+          "qrLabel": "1944 Tour",
+          "extract": "“We crossed the wide Chindwin in monsoon rain where white commanders told us no lorry could go. In Nairobi we read British posters calling this a fight for freedom; after Burma, we expected freedom for Kenya too.”",
+          "attribution": "11th East African Division veteran’s oral testimony (Burma campaign, December 1944)",
+          "prompt": "Using this East African veteran’s testimony and your map above, explain why the claim that ‘Britain stood alone’ is misleading—and why veterans returned home demanding independence:",
           "lines": 4,
           "autoFill": true
         }
@@ -9038,8 +9046,8 @@ const interwar_ww2_data = {
         "solemn": true,
         "kicker": "Solemn Consequence Audit & Primary Source",
         "title": "August 1945: Ending the Second World War—and Opening the Cold War",
-        "cornellBridge": "Trace immediate human tragedy, Japan’s surrender, and superpower rivalry from [6.3–6.5] (p. 12) with solemn historical care.",
-        "question": "Log immediate, post-war, and long-term ripples across the three rings, then weigh the July 1945 Potsdam source below.",
+        "cornellBridge": "Trace immediate human tragedy, Japan’s surrender, and superpower rivalry from your Lesson Notes (p. 12) with solemn historical care.",
+        "question": "Log immediate, post-war, and long-term ripples across the three rings, then weigh Setsuko Thurlow’s account alongside Truman at Potsdam.",
         "rings": [
           {
             "ring": "Ring 1 — Immediate Human & Military Shock (Aug 1945)",
@@ -9059,17 +9067,13 @@ const interwar_ww2_data = {
         "partnerCheck": "",
         "verdictPrompt": "",
         "bottomSource": {
-          "heading": "Step 2 • Primary Source: Truman & Stalin at Potsdam (July 1945)",
-          "accessNote": "View on Class Whiteboard or scan at home",
-          "image": "/images/interwar_ww2/l06_src_e_potsdam_truman_stalin_1945.jpg",
-          "imageAlt": "President Harry Truman, Joseph Stalin, and diplomats on the balcony at Cecilienhof Palace, Potsdam, July 1945",
-          "caption": "US Army Signal Corps: Truman, Stalin & Molotov at Potsdam, July 1945 (PD).",
-          "extract": "“We have a new weapon of unusual destructive force.” — President Harry Truman’s brief remark to Stalin at Potsdam, 24 July 1945.",
-          "sourceLetter": "E",
-          "qrLabel": "Source E",
-          "imageWidthMm": 46,
-          "imageMaxHeightMm": 34,
-          "prompt": "Weighing the human toll of Hiroshima and Nagasaki against Truman and Stalin’s encounter at Potsdam, how far did the atomic bomb end one war while opening the Cold War?",
+          "heading": "Step 2 • Hiroshima Survivor Voice & Potsdam (July–Aug 1945)",
+          "accessNote": "Inspect Potsdam balcony photo on Whiteboard or scan QR",
+          "tourId": "iww2_l6_src",
+          "qrLabel": "Potsdam Tour",
+          "extract": "“I was thirteen years old at school when a bluish-white flash filled the window… Crawling out past blackened, silent figures, I saw a city erased in one second.” — Setsuko Thurlow, Hiroshima survivor (1945). “We have a new weapon of unusual destructive force.” — President Harry Truman to Stalin at Potsdam (24 July 1945).",
+          "attribution": "Paired Voices: Hibakusha survivor testimony (Aug 1945) & Potsdam Conference record (July 1945)",
+          "prompt": "Weighing Setsuko Thurlow’s eyewitness account of Hiroshima against Truman’s remark to Stalin at Potsdam, how far did the atomic bomb end one war while opening the Cold War?",
           "lines": 4,
           "autoFill": true
         }

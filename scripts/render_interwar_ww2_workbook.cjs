@@ -45,7 +45,7 @@ function renderIww2CustomTaskBody(cfg, r, helpers) {
   const { renderRuledLines, renderBottomSourceQrBlock, renderOpenCanvasPromptBank } = helpers;
   const arch = r.archetype;
 
-  // Enq 1 (p. 3): Clean 3-row 3-Regime Matrix + Bottom Primary Source/QR Block (Punch Feb 1933)
+  // Enq 1 (p. 3): Clean 3-row 3-Regime Matrix + Bottom Primary Source/QR Block (1933 Decree & Tour)
   if (arch === 'regime_comparison_matrix') {
     const cols = r.columns || ['Dimension', 'Mussolini’s Italy', 'Stalin’s USSR', 'Hitler’s Germany'];
     const rows = r.rows || [];
@@ -55,7 +55,7 @@ function renderIww2CustomTaskBody(cfg, r, helpers) {
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 34mm;">${esc(cols[0])}</th>
+              <th style="width: 26mm;">${esc(cols[0])}</th>
               <th>${esc(cols[1])}</th>
               <th>${esc(cols[2])}</th>
               <th>${esc(cols[3])}</th>
@@ -67,15 +67,9 @@ function renderIww2CustomTaskBody(cfg, r, helpers) {
                 (row) => `
               <tr>
                 <td style="font-weight: 900; font-size: 9.1pt;">${esc(row.label)}</td>
-                <td class="${row.c1 ? '' : 'line-cell'}" style="${row.c1 ? 'font-weight: 700;' : ''}">
-                  ${row.c1 ? `<strong>Example:</strong> ${esc(row.c1)}` : renderRuledLines(2, false)}
-                </td>
-                <td class="${row.c2 ? '' : 'line-cell'}" style="${row.c2 ? 'font-weight: 700;' : ''}">
-                  ${row.c2 ? `<strong>Example:</strong> ${esc(row.c2)}` : renderRuledLines(2, false)}
-                </td>
-                <td class="${row.c3 ? '' : 'line-cell'}" style="${row.c3 ? 'font-weight: 700;' : ''}">
-                  ${row.c3 ? `<strong>Example:</strong> ${esc(row.c3)}` : renderRuledLines(2, false)}
-                </td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
               </tr>`,
               )
               .join('')}
@@ -102,17 +96,16 @@ function renderIww2CustomTaskBody(cfg, r, helpers) {
       </div>
       ${renderOpenCanvasPromptBank({
         heading: 'Step 2 • Written Questions',
-        accessNote: 'Inspect 1944 photo on Whiteboard or scan QR',
+        accessNote: bs.accessNote || 'Inspect 1944 photo on Whiteboard or scan QR',
+        extract: bs.extract ? { text: bs.extract, attribution: bs.attribution } : null,
         prompts: [
           { tag: 'Q1', title: (cols[0] && cols[0].heading) || 'Vital to Allied Victory', text: (cols[0] && cols[0].prompt) || '' },
           { tag: 'Q2', title: (cols[1] && cols[1].heading) || 'Price of War & Independence', text: (cols[1] && cols[1].prompt) || '' },
-          { tag: 'Q3', title: 'Indian & 81st West African Troops (India, 1944)', text: bs.prompt || '' },
+          { tag: 'Q3', title: bs.heading || 'East African Veteran (1944) & Commonwealth Tour', text: bs.prompt || '' },
         ],
         qr: { tourId: bs.tourId, qrLabel: bs.qrLabel || 'Audio Tour' },
         canvasLegendLeft: 'Q',
-        canvasLegendRight: 'Your Written Answers • Label Q1, Q2, Q3 in the Margin',
-        canvasLegendHint: 'Use your Lesson Notes on Page 10',
-        initialRows: 6,
+        initialRows: 5,
       })}`;
   }
 

@@ -13127,15 +13127,15 @@
         "auditRows": [
           {
             "dim": "European Frontier",
-            "prompt": "Berlin standoffs & NATO–Warsaw MAD"
+            "prompt": "How far did nuclear blocs keep Europe free of direct war?"
           },
           {
             "dim": "Global South Wars",
-            "prompt": "Korea, Vietnam, Congo, Angola & coups"
+            "prompt": "What happened when superpower rivalry hit Asia, Africa & Latin America?"
           },
           {
             "dim": "Science & Fear",
-            "prompt": "Sputnik, Apollo 11 & home bunkers"
+            "prompt": "How did space technology and home fears shape everyday life?"
           }
         ],
         "factorBar": {

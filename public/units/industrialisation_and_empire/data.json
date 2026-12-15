@@ -1830,12 +1830,14 @@
         "counterfactual": "What If Check: Suppose James Watt perfected rotary steam engines, yet Henry Cort never solved coal-smelted pig iron — what would still hold back British industry and the Royal Navy?",
         "verdictPrompt": "My Verdict: Which turning point mattered most in breaking Britain’s iron crisis, and why?",
         "bottomSource": {
-          "heading": "Source C • Henry Cort’s Puddling Furnace (1784)",
-          "accessNote": "Inspect cross-section on Whiteboard or scan QR at home",
+          "heading": "Primary Source • Henry Cort Patent Specification (1783–84)",
+          "accessNote": "Inspect Cort furnace cross-section on Whiteboard or scan QR",
+          "extract": "“In case thick bars, or squares, or round bolts are intended to be welded through the rollers, grooves of the shape and dimensions required for any of these uses are made in the under roller and collars in the upper roller to work exactly within such grooves, the surface of such collars being either plane for squares and flats, or concave for bolts and the like, as the case may require.",
+          "attribution": "Henry Cort, Patent Specification No. 1351 (1783) • Source D • Pair with Funtley Furnace Diagram (QR)",
           "tourId": "iae_l1_src",
           "qrLabel": "Puddling Tour",
-          "caption": "Cross-section of Henry Cort’s arched reverberatory puddling furnace design (Funtley, Hampshire, Feb 1784).",
-          "prompt": "Look closely at the arched brick roof and bridge wall in Source C: how did this design keep dirty coal smoke from spoiling the molten iron?"
+          "prompt": "How did Henry Cort’s Funtley puddling furnace and grooved rollers turn brittle coal-smelted pig iron into strong bar iron without dirty coal smoke touching the metal?",
+          "lines": 3
         }
       }
     },
@@ -8309,33 +8311,36 @@
         "extracts": [
           {
             "label": "View A • Pressure From Below",
-            "author": "Labour & Radical History Perspective",
-            "text": "“Without fiery street riots in Bristol, Francis Place’s run on the banks, and Chartism’s giant petitions, landowners would never have surrendered Old Sarum or open hustings.”"
+            "author": "E. P. Thompson, The Making of the English Working Class (1963)",
+            "text": "Argues that grassroots radical pressure—from Bristol riots and Francis Place’s run on the banks to giant Chartist petitions—forced reluctant landowners to surrender rotten boroughs and open voting."
           },
           {
             "label": "View B • Elite Self-Preservation",
-            "author": "High-Politics Establishment Perspective",
-            "text": "“Whig ministers passed the 1832 Act to bring in middle-class factory owners, shut out working men behind a £10 rule, and delayed secret voting until Gladstone’s government in 1872.”"
+            "author": "Norman Gash, Politics in the Age of Peel (1953)",
+            "text": "Argues that Whig ministers passed the 1832 Reform Act chiefly to bring in middle-class property owners, shut out working men behind a £10 rule, and delay secret voting until 1872."
           }
         ],
         "step1Heading": "Step 1 • Audit Both Views Using Evidence From Your Notes",
         "colHeaders": [
-          "Reform Stage",
-          "Evidence Backing View A (Below)",
-          "Evidence Backing View B (Above)"
+          "Audit Lens",
+          "E. P. Thompson (1963)",
+          "Norman Gash (1953)"
         ],
         "auditRows": [
           {
             "dim": "1831–1832 Crisis",
-            "prompt": "What forced the Lords to yield?"
+            "prompt": "What forced the Lords to yield?",
+            "lines": 3
           },
           {
             "dim": "1832 Voting Rules",
-            "prompt": "Who won and who was shut out?"
+            "prompt": "Who won and who was shut out?",
+            "lines": 3
           },
           {
             "dim": "Chartism to 1872",
-            "prompt": "How did ballots change elections?"
+            "prompt": "How did ballots change elections?",
+            "lines": 3
           }
         ],
         "bottomSource": {
@@ -8346,7 +8351,8 @@
           "caption": "Locked wooden ballot box stamped with red liquorice-cake wax seals at Pontefract, Yorkshire (15 August 1872).",
           "prompt": "Why was replacing shouted open hustings with a private wax-sealed booth in 1872 just as vital as winning the right to vote?",
           "lines": 3
-        }
+        },
+        "auditLineRows": 3
       }
     }
   ],

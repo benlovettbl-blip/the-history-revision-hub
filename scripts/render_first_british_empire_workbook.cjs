@@ -9,62 +9,21 @@
 const { compileCoreKs3Workbook, buildCoreKs3Html, esc } = require('./components/render_core_ks3_workbook.cjs');
 const ATLANTIC_MAP = require('./components/atlantic_triangular_map_svg.json');
 
-function renderAccurateAtlanticMapSvg(heightMm = 65) {
-  const { W, H, landPathD, eqLine, tropicLine, ports, coords } = ATLANTIC_MAP;
+function renderAccurateAtlanticMapSvg(heightMm = 58) {
+  const { W, H, landPathD, eqLine, tropicLine } = ATLANTIC_MAP;
   return `
-    <svg viewBox="0 0 ${W} ${H}" style="width: 100%; height: ${heightMm}mm; background: #ffffff; display: block;">
+    <svg viewBox="0 0 ${W} ${H}" style="width: 100%; height: ${heightMm}mm; background: #eef2f6; display: block;" role="img" aria-label="Blank monochrome Atlantic outline map for triangular trade">
       <defs>
-        <marker id="trade-arr" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto">
-          <polygon points="0,0.5 8,4 0,7.5" fill="#000000"/>
-        </marker>
-        <pattern id="land-dots" width="5" height="5" patternUnits="userSpaceOnUse">
-          <circle cx="1.5" cy="1.5" r="0.55" fill="#94a3b8"/>
-        </pattern>
+        <style type="text/css"><![CDATA[svg, svg g { opacity: 1 !important; }]]></style>
       </defs>
-
+      <rect x="0" y="0" width="${W}" height="${H}" fill="#eef2f6"/>
       <path d="${tropicLine}" fill="none" stroke="#94a3b8" stroke-width="0.7" stroke-dasharray="3 3"/>
-      <text x="14" y="167" font-family="Inter, sans-serif" font-size="6.8" font-weight="700" fill="#475569">Tropic of Cancer</text>
       <path d="${eqLine}" fill="none" stroke="#94a3b8" stroke-width="0.7" stroke-dasharray="3 3"/>
-      <text x="14" y="263" font-family="Inter, sans-serif" font-size="6.8" font-weight="700" fill="#475569">Equator (0°)</text>
-
-      <path d="${landPathD}" fill="#f1f5f9" stroke="none"/>
-      <path d="${landPathD}" fill="url(#land-dots)" stroke="#000000" stroke-width="1.05" stroke-linejoin="round"/>
-
-      <text x="404" y="14" font-family="Inter, sans-serif" font-size="8.4" font-weight="900" fill="#000000" letter-spacing="0.4" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">BRITAIN</text>
-      <text x="418" y="68" font-family="Inter, sans-serif" font-size="8.2" font-weight="800" fill="#000000" letter-spacing="0.5" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">EUROPE</text>
-      <text x="418" y="198" font-family="Inter, sans-serif" font-size="9" font-weight="900" fill="#000000" letter-spacing="0.6" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">WEST</text>
-      <text x="418" y="209" font-family="Inter, sans-serif" font-size="9" font-weight="900" fill="#000000" letter-spacing="0.6" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">AFRICA</text>
-      <text x="38" y="48" font-family="Inter, sans-serif" font-size="8.5" font-weight="900" fill="#000000" letter-spacing="0.4" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">NORTH</text>
-      <text x="38" y="58" font-family="Inter, sans-serif" font-size="8.5" font-weight="900" fill="#000000" letter-spacing="0.4" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">AMERICA</text>
-      <text x="88" y="170" font-family="Inter, sans-serif" font-size="8.2" font-weight="900" fill="#000000" letter-spacing="0.3" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">CARIBBEAN</text>
-      <text x="128" y="286" font-family="Inter, sans-serif" font-size="8.4" font-weight="900" fill="#000000" letter-spacing="0.4" paint-order="stroke" stroke="#ffffff" stroke-width="2.5">SOUTH AMERICA</text>
-      <text x="242" y="136" font-family="Inter, sans-serif" font-size="8.5" font-weight="800" font-style="italic" fill="#334155" text-anchor="middle" letter-spacing="1.2">ATLANTIC OCEAN</text>
-
+      <path d="${landPathD}" fill="#ffffff" stroke="#000000" stroke-width="1.05" stroke-linejoin="round"/>
       <g transform="translate(454, 272)">
-        <circle cx="0" cy="0" r="11" fill="#ffffff" stroke="#000000" stroke-width="1"/>
         <polygon points="0,-9 3,2 0,-1 -3,2" fill="#000000"/>
-        <text x="0" y="8.5" font-family="Inter, sans-serif" font-size="7.0" font-weight="900" text-anchor="middle" fill="#000000">N</text>
+        <text x="0" y="10" font-family="Inter, sans-serif" font-size="7.2" font-weight="900" text-anchor="middle" fill="#000000">N</text>
       </g>
-
-      ${ports
-        .map(
-          (p) => `
-        <circle cx="${p.x}" cy="${p.y}" r="2.6" fill="#000000" stroke="#ffffff" stroke-width="0.9"/>
-        <text x="${(p.x + p.dx).toFixed(1)}" y="${(p.y + p.dy).toFixed(1)}" font-family="Inter, sans-serif" font-size="7.3" font-weight="800" text-anchor="${p.anchor}" fill="#000000" paint-order="stroke" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round">${esc(p.name)}</text>`,
-        )
-        .join('')}
-
-      <path d="M ${coords.ukX - 6} ${coords.ukY + 6} C 330 105, 326 190, ${coords.waX - 8} ${coords.waY - 4}" fill="none" stroke="#000000" stroke-width="2.4" marker-end="url(#trade-arr)"/>
-      <rect x="307" y="136" width="46" height="17" rx="3" fill="#000000"/>
-      <text x="330" y="147.5" font-family="Inter, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff" text-anchor="middle">LEG 1</text>
-
-      <path d="M ${coords.waX - 18} ${coords.waY + 2} C 285 256, 205 236, ${coords.carX + 26} ${coords.carY + 12}" fill="none" stroke="#000000" stroke-width="2.7" marker-end="url(#trade-arr)"/>
-      <rect x="248" y="226" width="46" height="17" rx="3" fill="#000000"/>
-      <text x="271" y="237.5" font-family="Inter, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff" text-anchor="middle">LEG 2</text>
-
-      <path d="M ${coords.naX + 14} ${coords.naY - 6} C 185 52, 285 28, ${coords.ukX - 14} ${coords.ukY - 4}" fill="none" stroke="#000000" stroke-width="2.4" marker-end="url(#trade-arr)"/>
-      <rect x="210" y="42" width="46" height="17" rx="3" fill="#000000"/>
-      <text x="233" y="53.5" font-family="Inter, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff" text-anchor="middle">LEG 3</text>
     </svg>`;
 }
 
@@ -113,7 +72,7 @@ const FBE_CONFIG = {
     },
   ],
 
-  mapRenderer: () => renderAccurateAtlanticMapSvg(65),
+  mapRenderer: () => renderAccurateAtlanticMapSvg(58),
 
   centrefold: {
     afterLessonIndex: 4,
@@ -128,13 +87,13 @@ const FBE_CONFIG = {
       imageAlt: 'James Mason after George Robertson, Roaring River Estate, Jamaica (1778)',
       captionHtml: '<strong>James Mason after George Robertson</strong>, <em>Roaring River Estate, Jamaica</em> (1778, PD)',
       clues: [
-        { title: 'Clue 1 (Canopy)', detail: 'Sunlit royal palms &amp; lush riverside parkland.' },
-        { title: 'Clue 2 (Shallow Ford)', detail: 'Calm figures beside a basket &amp; grazing cattle.' },
-        { title: 'Clue 3 (Hidden Labour)', detail: 'Zero cane gangs, overseers, or boiling houses.' },
+        { title: 'Clue 1 (Canopy &amp; River)', detail: 'How do the sunlight, tall palms, and calm stream make this Jamaican estate look to British viewers?' },
+        { title: 'Clue 2 (Foreground Figures)', detail: 'What are the figures beside the shallow ford doing—and what is absent from their hands?' },
+        { title: 'Clue 3 (Hidden Silences)', detail: 'Scan the whole engraving: which buildings, work gangs, or tools of sugar production did Robertson omit?' },
       ],
       tourId: 'fbe_cf_roaring_river_1778',
       tourLabel: 'A',
-      narratorLabel: 'Male Historian (~40s)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Planter’s Myth (1778)',
       contextHeading: 'Commissioned Context (1778)',
       contextHtml: 'Engraved for sugar planter <strong>William Beckford</strong> to hide forced labour behind tranquil scenery.',
@@ -151,13 +110,13 @@ const FBE_CONFIG = {
       imageAlt: 'Adolphe Duperly, Destruction of the Roehampton Estate, January 1832 (Baptist War)',
       captionHtml: '<strong>Adolphe Duperly</strong>, <em>Destruction of the Roehampton Estate, Jan 1832</em> (Jamaica, PD)',
       clues: [
-        { title: 'Clue 1 (Centre Blaze)', detail: 'Sugar mill &amp; boiling works engulfed in orange flames.' },
-        { title: 'Clue 2 (Ridge)', detail: 'Enslaved fighters raising burning torches high.' },
-        { title: 'Clue 3 (Hillside)', detail: 'Conch-horn signallers, estate huts &amp; distant militia.' },
+        { title: 'Clue 1 (Centre Buildings)', detail: 'Which exact plantation buildings are burning in the middle of Duperly’s print?' },
+        { title: 'Clue 2 (Foreground &amp; Ridge)', detail: 'What are the figures along the lane and ridge carrying, and how are they organised?' },
+        { title: 'Clue 3 (Hills &amp; Distance)', detail: 'Look along the upper hillside: who else is moving through the valley, and how does the mood shift from Page 10?' },
       ],
       tourId: 'fbe_cf_roehampton_1832',
       tourLabel: 'B',
-      narratorLabel: 'Female Historian (~37s)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Roehampton (1832)',
       contextHeading: 'Archival Context (Jan 1832)',
       contextHtml: 'Drawn during <strong>Sam Sharpe’s Baptist War</strong> (60,000+ strikers), hastening the 1833 Act.',

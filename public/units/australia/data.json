@@ -7,7 +7,7 @@
     "Governor Arthur & The Black War",
     "Eureka Stockade & Federation (1901)"
   ],
-  "homepage_background": "/images/francis_fowkes_sydney_cove_1788.jpg",
+  "homepage_background": "/images/upgraded/ks3-empire-gw/aus_l4_banner_glover_river_nile_1837.jpg",
   "cover_image": "/images/prison_hulks.jpg",
   "id": "australia",
   "title": "The History of Australia: First Nations, Colonisation & Resistance (1770–1901)",
@@ -15,7 +15,7 @@
   "period": "1770–1901",
   "enquiry": "Invasion, Settlement, or Survival? How did British colonisation transform Australia?",
   "description": "From 65,000 years of continuous First Nations custodianship and Captain Cook’s voyage to the First Fleet, frontier wars, convict labour, the Gold Rush, and Aboriginal resistance, investigate how colonisation built modern Australia through dispossession and struggle.",
-  "cover_image_position": "center 30%",
+  "cover_image_position": "center 50%",
   "is_ks3": true,
   "year_group": "Key Stage 3",
   "timeline": [
@@ -8232,17 +8232,17 @@
         "auditRows": [
           {
             "dim": "Risdon Cove & Black War",
-            "prompt": "Martial law (1828) & 2,200-man Black Line",
+            "prompt": "What happened in Tasmania’s frontier clashes?",
             "lines": 2
           },
           {
             "dim": "Merino Boom & Myall Creek",
-            "prompt": "Pastoral land grab, 1838 trial & aftermath",
+            "prompt": "How did sheep expansion and colonial courts respond?",
             "lines": 2
           },
           {
             "dim": "What Official Files Miss",
-            "prompt": "Secrecy, poison & Truganini’s exile",
+            "prompt": "What evidence do official colonial records leave out?",
             "lines": 2
           }
         ],
@@ -8253,7 +8253,9 @@
           "caption": "Painted four-tier timber board nailed to Tasmanian trees showing equal hanging for Black and white killings.",
           "prompt": "Compare what Arthur’s painted board promised with his 1828 martial law order.",
           "tourId": "aus_l4_src",
-          "qrLabel": "Board Tour"
+          "qrLabel": "Board Tour",
+          "extract": "“The effect of European settlement in Australia has been almost universally disastrous to the native inhabitants. Their hunting grounds have been seized without compensation, their kangaroos destroyed by pastoral herds, and their tribes driven into barren tracts where they perish of hunger.”",
+          "attribution": "British Parliamentary Select Committee on Aborigines (1837) • Source D • Pair with Proclamation Board (QR)"
         }
       }
     },

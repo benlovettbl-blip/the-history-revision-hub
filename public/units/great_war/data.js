@@ -4943,33 +4943,36 @@ export default {
         "extracts": [
           {
             "label": "Interpretation A • German Provocation",
-            "author": "From a modern naval history of Anglo-German rivalry before 1914",
-            "text": "“Admiral von Tirpitz’s Naval Laws of 1898 and 1900 deliberately built a North Sea battlefleet aimed straight at Britain’s food lifeline. Because island Britain imported over sixty percent of its food by sea, London had no choice but to answer.”"
+            "author": "Paul Kennedy, The Rise of the Anglo-German Antagonism (1980)",
+            "text": "Argues that Admiral von Tirpitz’s 1898 and 1900 Naval Laws deliberately built a North Sea battlefleet aimed at Britain’s maritime food lifeline, leaving London little choice but to respond."
           },
           {
             "label": "Interpretation B • Shared Escalation",
-            "author": "From a modern diplomatic history of the pre-1914 European arms race",
-            "text": "“The naval race was fuelled from both sides. Britain’s launch of HMS Dreadnought in 1906 wiped out old leads overnight, while the 1909 panic (‘We want eight!’) pushed spending even before the failed 1912 Haldane talks.”"
+            "author": "Christopher Clark, The Sleepwalkers (2012)",
+            "text": "Argues that naval rivalry escalated from both sides: Britain’s 1906 launch of HMS Dreadnought wiped out old leads overnight, while the 1909 “We want eight!” panic accelerated spending before failed 1912 talks."
           }
         ],
         "step1Heading": "Step 1 • Audit Both Historians Against Your Notes",
         "colHeaders": [
           "Naval Phase",
-          "Proof Backing Interpretation A (German Challenge)",
-          "Proof Backing Interpretation B (Shared Spiral)"
+          "Proof Backing Kennedy (1980)",
+          "Proof Backing Clark (2012)"
         ],
         "auditRows": [
           {
             "dim": "Before 1906",
-            "prompt": "Two-Power rule & Tirpitz’s Risk Theory"
+            "prompt": "How did early naval laws and rivalries begin?",
+            "lines": 3
           },
           {
             "dim": "1906–1909",
-            "prompt": "HMS Dreadnought & “We want eight!”"
+            "prompt": "How did new battleships and public panic escalate spending?",
+            "lines": 3
           },
           {
             "dim": "1912–1914",
-            "prompt": "Haldane talks & North Sea redeployment"
+            "prompt": "Why did diplomacy fail to halt the naval build-up?",
+            "lines": 3
           }
         ],
         "bottomSource": {
@@ -4980,7 +4983,8 @@ export default {
           "caption": "L. M. Glackens, “No Limit” (Puck Magazine, 1909): admirals pile gold-draining dreadnought chips across a high-stakes table.",
           "prompt": "After auditing Interpretations A and B, judge which side bore greater blame for turning North Sea rivalry into war readiness by 1914.",
           "lines": 4
-        }
+        },
+        "auditLineRows": 3
       }
     },
     {
@@ -8898,9 +8902,9 @@ export default {
         {
           "id": "gw_l6_assessment_masterclass",
           "type": "extended_writing",
-          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 15 mins)",
-          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 15 mins)",
-          "question": "Why did war break out in 1914? Explain two key reasons using PEEL.",
+          "topic": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 15 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 Analytical Paragraphs • 15 mins)",
+          "question": "Why did war break out in 1914? Explain two key reasons using concrete evidence and clear causal links.",
           "stimulus": [
             "1. German unification and Bismarck (1871)",
             "2. Imperial rivalry and the Scramble for Africa (1884–1911)",

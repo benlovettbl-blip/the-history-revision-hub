@@ -64,7 +64,7 @@ function renderPwbCustomTaskBody(cfg, r, helpers) {
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 38mm;">${esc(cols[0])}</th>
+              <th style="width: 28mm;">${esc(cols[0])}</th>
               <th>${esc(cols[1])}</th>
               <th>${esc(cols[2])}</th>
             </tr>
@@ -291,7 +291,7 @@ const PWB_CONFIG = {
       ],
       tourId: 'pwb_cf_festival_britain_1951',
       tourLabel: 'A',
-      narratorLabel: 'Male Historian (~53s)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Festival of Britain (1951)',
       contextHeading: 'Archival Context (1951)',
       contextHtml:
@@ -316,7 +316,7 @@ const PWB_CONFIG = {
       ],
       tourId: 'pwb_cf_bristol_march_1963',
       tourLabel: 'B',
-      narratorLabel: 'Female Historian (~51s)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Bristol March (1963)',
       contextHeading: 'Archival Context (1963)',
       contextHtml:

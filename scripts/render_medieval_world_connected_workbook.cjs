@@ -55,7 +55,7 @@ function renderMwcCustomTaskBody(cfg, r, helpers) {
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 34mm;">${esc(cols[0])}</th>
+              <th style="width: 26mm;">${esc(cols[0])}</th>
               <th>${esc(cols[1])}</th>
               <th>${esc(cols[2])}</th>
               <th>${esc(cols[3])}</th>
@@ -66,16 +66,10 @@ function renderMwcCustomTaskBody(cfg, r, helpers) {
               .map(
                 (row) => `
               <tr>
-                <td style="font-weight: 900; font-size: 9.1pt;">${esc(row.label)}</td>
-                <td class="${row.c1 ? '' : 'line-cell'}" style="${row.c1 ? 'font-weight: 700;' : ''}">
-                  ${row.c1 ? `<strong>Example:</strong> ${esc(row.c1)}` : renderRuledLines(3, false)}
-                </td>
-                <td class="${row.c2 ? '' : 'line-cell'}" style="${row.c2 ? 'font-weight: 700;' : ''}">
-                  ${row.c2 ? `<strong>Example:</strong> ${esc(row.c2)}` : renderRuledLines(3, false)}
-                </td>
-                <td class="${row.c3 ? '' : 'line-cell'}" style="${row.c3 ? 'font-weight: 700;' : ''}">
-                  ${row.c3 ? `<strong>Example:</strong> ${esc(row.c3)}` : renderRuledLines(3, false)}
-                </td>
+                <td style="font-weight: 900; font-size: 9.0pt;">${esc(row.label)}</td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
+                <td class="line-cell">${renderRuledLines(3, false)}</td>
               </tr>`,
               )
               .join('')}
@@ -121,6 +115,7 @@ function renderMwcCustomTaskBody(cfg, r, helpers) {
       ${renderOpenCanvasPromptBank({
         heading: 'Step 2 • Written Questions',
         accessNote: 'Inspect Al-Idrisi (1154) on Whiteboard or scan QR',
+        extract: bs.extract ? { text: bs.extract, attribution: bs.attribution } : null,
         prompts: [
           { tag: 'Q1', title: (cols[0] && cols[0].heading) || 'Why “One Silk Road” Misleads', text: (cols[0] && cols[0].prompt) || '' },
           { tag: 'Q2', title: (cols[1] && cols[1].heading) || 'The Mongol Paradox', text: (cols[1] && cols[1].prompt) || '' },
@@ -128,8 +123,6 @@ function renderMwcCustomTaskBody(cfg, r, helpers) {
         ],
         qr: { tourId: bs.tourId, qrLabel: bs.qrLabel || 'Al-Idrisi Tour' },
         canvasLegendLeft: 'Q',
-        canvasLegendRight: 'Your Written Answers • Label Q1, Q2, Q3 in the Margin',
-        canvasLegendHint: 'Use your Lesson Notes on Page 4',
         initialRows: 6,
       })}`;
   }
@@ -166,8 +159,6 @@ function renderMwcCustomTaskBody(cfg, r, helpers) {
         ],
         qr: { sourceLetter: bs.sourceLetter, qrLabel: bs.qrLabel || 'Source C QR' },
         canvasLegendLeft: 'Q',
-        canvasLegendRight: 'Your Written Answers • Label Q1 & Q2 in the Margin',
-        canvasLegendHint: 'Use your Lesson Notes on Page 6',
         initialRows: 5,
       })}`;
   }
@@ -190,6 +181,7 @@ function renderMwcCustomTaskBody(cfg, r, helpers) {
       ${renderOpenCanvasPromptBank({
         heading: 'Step 2 • Written Questions',
         accessNote: 'Inspect maps on Whiteboard or scan QR',
+        extract: bs.extract ? { text: bs.extract, attribution: bs.attribution } : null,
         prompts: [
           { tag: 'Q1', title: (cols[0] && cols[0].heading) || 'Great Zimbabwe, Kilwa & Songhai', text: (cols[0] && cols[0].prompt) || '' },
           { tag: 'Q2', title: (cols[1] && cols[1].heading) || "Benin & Europe's Outer Edge", text: (cols[1] && cols[1].prompt) || '' },
@@ -197,8 +189,6 @@ function renderMwcCustomTaskBody(cfg, r, helpers) {
         ],
         qr: { tourId: bs.tourId, qrLabel: 'Map Tour' },
         canvasLegendLeft: 'Q',
-        canvasLegendRight: 'Your Written Answers • Label Q1, Q2, Q3 in the Margin',
-        canvasLegendHint: 'Use your Lesson Notes on Page 12',
         initialRows: 6,
       })}`;
   }

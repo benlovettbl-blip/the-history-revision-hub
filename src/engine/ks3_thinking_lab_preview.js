@@ -2112,6 +2112,14 @@ function normalizeMapData(sc) {
 // INTERACTIVE VIEW RENDERERS
 // =========================================================================
 
+function formatHintBody(hint, stageRef) {
+  const raw = String(hint || '').trim();
+  if (!raw || !stageRef) return raw;
+  const stripped = raw.replace(/^\s*(?:Check|Click|Look at|See|Re-read)\s+\[[^\]]+\]\s*[:—–-]\s*/i, '');
+  if (!stripped || stripped === raw) return raw;
+  return stripped.charAt(0).toUpperCase() + stripped.slice(1);
+}
+
 function applyMapScaffoldUI(card, sc) {
   const mapData = normalizeMapData(sc);
   if (!mapData) return;
@@ -2255,7 +2263,7 @@ function applyMapScaffoldUI(card, sc) {
             <i class="fa-solid ${isChecked ? 'fa-eye-slash' : 'fa-circle-check'}"></i> ${isChecked ? 'Hide Note' : 'Check Note'}
           </button>
         </div>
-        <div><strong><i class="fa-regular fa-lightbulb"></i> Clue:</strong> ${esc(selPin.hint)}</div>
+        <div><strong><i class="fa-regular fa-lightbulb"></i> Clue:</strong> ${esc(formatHintBody(selPin.hint, selPin.stageRef))}</div>
         ${isChecked ? `<div style="border-top: 1px dashed #16a34a; padding-top: 5px;"><strong style="color: #166534;"><i class="fa-solid fa-check"></i> Check Note:</strong> ${esc(selPin.answer)}</div>` : ''}
       `;
     }
@@ -2320,7 +2328,7 @@ function applyHaloScaffoldUI(card, sc) {
             <i class="fa-solid ${isChecked ? 'fa-eye-slash' : 'fa-circle-check'}"></i> ${isChecked ? 'Hide Note' : 'Check Note'}
           </button>
         </div>
-        <div><strong><i class="fa-regular fa-lightbulb"></i> Look Closely:</strong> ${esc(hs.hint)}</div>
+        <div><strong><i class="fa-regular fa-lightbulb"></i> Look Closely:</strong> ${esc(formatHintBody(hs.hint, hs.stageRef))}</div>
         ${isChecked ? `<div style="border-top: 1px dashed #16a34a; padding-top: 5px;"><strong style="color: #166534;"><i class="fa-solid fa-check"></i> Note Check:</strong> ${esc(hs.check)}</div>` : ''}
       `;
     } else {
@@ -2363,7 +2371,7 @@ function applyMatrixCellsUI(card, sc, cellMap) {
     if (state === 'clean') {
       btn.innerHTML = `<span class="ks3-tlab-cell-badge"><i class="fa-regular fa-lightbulb"></i> Tap for Hint</span><span style="font-style: italic;">Complete from Lesson Notes...</span>`;
     } else if (state === 'hint') {
-      btn.innerHTML = `<span class="ks3-tlab-cell-badge"><i class="fa-regular fa-lightbulb"></i> Hint ${entry.stageRef ? esc(entry.stageRef) : ''} (Tap to Check)</span><span>${esc(entry.hint)}</span>`;
+      btn.innerHTML = `<span class="ks3-tlab-cell-badge"><i class="fa-regular fa-lightbulb"></i> Hint ${entry.stageRef ? esc(entry.stageRef) : ''} (Tap to Check)</span><span>${esc(formatHintBody(entry.hint, entry.stageRef))}</span>`;
     } else {
       btn.innerHTML = `<span class="ks3-tlab-cell-badge"><i class="fa-solid fa-circle-check"></i> Checked Note ${entry.stageRef ? esc(entry.stageRef) : ''} (Tap to Reset)</span><span>${esc(entry.check)}</span>`;
     }
@@ -2510,7 +2518,7 @@ function applyLivingGraphUI(card, sc) {
           <i class="fa-solid ${isChecked ? 'fa-eye-slash' : 'fa-circle-check'}"></i> ${isChecked ? 'Hide Reasoning' : 'Check Stage Reasoning'}
         </button>
       </div>
-      <div><strong><i class="fa-regular fa-lightbulb"></i> Lesson Notes Clue:</strong> ${esc(pt.hint)}</div>
+      <div><strong><i class="fa-regular fa-lightbulb"></i> Lesson Notes Clue:</strong> ${esc(formatHintBody(pt.hint, pt.stageRef))}</div>
       ${isChecked ? `<div style="border-top: 1px dashed #16a34a; padding-top: 5px;"><strong style="color: #166534;"><i class="fa-solid fa-check"></i> Model Evidence:</strong> ${esc(pt.check)}</div>` : ''}
     `;
   }
@@ -2560,7 +2568,7 @@ function applyWebNodesUI(card, sc) {
       ${
         state !== 'clean'
           ? `<div class="ks3-tlab-scaffold-reveal ${state === 'check' ? 'ks3-tlab-scaffold-reveal--check' : 'ks3-tlab-scaffold-reveal--hint'}">
-               <strong>${state === 'check' ? 'Check:' : 'Hint'} ${nd.stageRef ? esc(nd.stageRef) : ''}:</strong> ${esc(state === 'check' ? nd.check : nd.hint)}
+               <strong>${state === 'check' ? 'Check' : 'Hint'}${nd.stageRef ? ` ${esc(nd.stageRef)}` : ''}:</strong> ${esc(state === 'check' ? nd.check : formatHintBody(nd.hint, nd.stageRef))}
              </div>`
           : ''
       }
@@ -2606,7 +2614,7 @@ function applySlotScaffoldUI(card, slotMap) {
       ${
         state !== 'clean'
           ? `<div class="ks3-tlab-scaffold-reveal ${state === 'check' ? 'ks3-tlab-scaffold-reveal--check' : 'ks3-tlab-scaffold-reveal--hint'}">
-               <strong>${state === 'check' ? 'Model Note' : 'Hint'}${entry.stageRef ? ` (${esc(entry.stageRef)})` : ''}:</strong> ${esc(state === 'check' ? entry.check : entry.hint)}
+               <strong>${state === 'check' ? 'Model Note' : 'Hint'}${entry.stageRef ? ` (${esc(entry.stageRef)})` : ''}:</strong> ${esc(state === 'check' ? entry.check : formatHintBody(entry.hint, entry.stageRef))}
              </div>`
           : ''
       }

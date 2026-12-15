@@ -69,7 +69,7 @@ const USCR_CONFIG = {
     },
   ],
 
-  mapRenderer: () => renderUsCivilRightsMapSvg(76),
+  mapRenderer: () => renderUsCivilRightsMapSvg(64),
 
   centrefold: {
     afterLessonIndex: 4,
@@ -90,7 +90,7 @@ const USCR_CONFIG = {
       ],
       tourId: 'uscr_cf_little_rock_1957',
       tourLabel: 'A',
-      narratorLabel: 'Male Historian (~42s)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Little Rock (1957)',
       contextHeading: 'Historical Context (Sept 1957)',
       contextHtml: 'Nine Black students entered Central High School in Little Rock, Arkansas on <strong>25 September 1957</strong>—three years after <em>Brown v. Board</em>.',
@@ -113,7 +113,7 @@ const USCR_CONFIG = {
       ],
       tourId: 'uscr_cf_selma_frontline_1965',
       tourLabel: 'B',
-      narratorLabel: 'Female Historian (~42s)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Selma Front Line (1965)',
       contextHeading: 'Historical Context (Mar 1965)',
       contextHtml: 'Photographed along US Highway 80 between Selma and Montgomery in late <strong>March 1965</strong>, two weeks after <strong>Bloody Sunday</strong>.',

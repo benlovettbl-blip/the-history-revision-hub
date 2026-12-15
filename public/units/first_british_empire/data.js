@@ -2402,8 +2402,8 @@ export default {
         "archetype": "chronological_causal_web",
         "kicker": "Causation Map",
         "title": "How Did a London Trading Company Seize Control of Bengal?",
-        "cornellBridge": "Pull key names, dates, and events from [1.1–1.5] (p. 2) to build your causation web below.",
-        "question": "Make notes around these three turning points and draw arrows showing how trade privileges, Mughal division, and Plassey betrayal linked together.",
+        "cornellBridge": "Connect key names, dates, and events from your Lesson Notes (p. 2) in the causation web below.",
+        "question": "Make notes around these three turning points, draw causal arrows, and connect them to Ghulam Husain Khan’s 1781 chronicle.",
         "canvasPrompt": "Make notes around these three turning points and draw arrows showing how one led to—and linked with—another:",
         "milestones": [
           "1600–1700 • Royal Charter & Coastal Factories",
@@ -2411,9 +2411,16 @@ export default {
           "1757–1765 • Plassey Betrayal & 1765 Diwani"
         ],
         "counterfactual": "What If Check: Remove Mughal decline after 1707. Could Clive’s small force have seized Bengal anyway?",
-        "evidentialFilter": "Choose Your Best Evidence: Circle the 3 strongest causal dates or names on your map, and cross out 1 weaker detail you do not need.",
-        "partnerCheck": "Partner Check: Point to one causal arrow on your map; your partner tests whether Plassey could have succeeded without it.",
-        "verdictPrompt": "In one paragraph, argue which single turning point mattered most in seizing Bengal—and show how it depended on another."
+        "verdictPrompt": "My Core Argument: Which single turning point mattered most in seizing Bengal, and how did it depend on another?",
+        "bottomSource": {
+          "heading": "Ghulam Husain Khan (1781) & 1765 Diwani Tour",
+          "accessNote": "Inspect 1765 Diwani painting on Whiteboard or scan QR",
+          "tourId": "fbe_l1_src",
+          "qrLabel": "Diwani Tour",
+          "extract": "“These new Rulers are quite alien to this country, both in customs and manners; and quite strangers to the methods of raising tribute, as well as to the maxims of estimating the revenues…”",
+          "attribution": "Ghulam Husain Khan Tabatabai, Seir Mutaqherin (Bengali eyewitness chronicle, 1781)",
+          "prompt": "How does Ghulam Husain Khan explain why East India Company tax rule after 1765 felt so different from earlier Mughal rule?"
+        }
       },
       "cornell_cue_prompt": "1600 Royal Charter • Mughal Firman & Factories • Plassey Bribe (Mir Jafar, 1757) • 1765 Bengal Diwani",
       "extra_videos": [
@@ -4449,19 +4456,22 @@ export default {
         "archetype": "map_and_source",
         "kicker": "Spatial Map & Forensic Court Record",
         "title": "Mapping the Triangular Engine & Interrogating the 1783 Zong Ruling",
-        "cornellBridge": "Use your Lesson Notes [2.1–2.5] on p. 4 to label each Atlantic leg and interrogate John Lee’s 1783 courtroom speech.",
-        "question": "Label the three Atlantic ocean legs beside the map, then underline two dehumanising phrases in John Lee’s 1783 courtroom record.",
+        "cornellBridge": "Use your Lesson Notes (p. 4) to locate Atlantic ports, trace all three ocean legs, and interrogate 1783 courtroom law.",
+        "question": "Locate ports and trace all three ocean legs on the blank Atlantic map, then pair John Lee’s 1783 speech with Equiano’s 1789 testimony.",
         "mapTask": {
-          "prompt": "Step 1 • Trace Each Ocean Leg & Record Who or What Crossed It From [2.1–2.3]",
+          "prompt": "Step 1 • Blank Atlantic Map (Mark Britain, West Africa, Caribbean & North America, Then Trace Legs 1–3)",
           "boxes": [
             {
-              "leg": "Leg 1"
+              "leg": "Leg 1",
+              "lines": 2
             },
             {
-              "leg": "Leg 2"
+              "leg": "Leg 2",
+              "lines": 2
             },
             {
-              "leg": "Leg 3"
+              "leg": "Leg 3",
+              "lines": 2
             }
           ],
           "map_svg_url": "/images/first_british_empire/maps/atlantic_triangular_workbook_map.svg"
@@ -4473,9 +4483,17 @@ export default {
           "attributionFooter": "— Solicitor General John Lee, Counsel for the Liverpool shipowners (May 1783).",
           "marginPrompt": "Underline two dehumanising phrases in John Lee’s speech above, then explain what language he uses to treat enslaved people as cargo rather than murder victims:"
         },
-        "evidentialFilter": "Choose Your Best Evidence: Highlight the two exact words in Lee’s speech you will quote, and link them to one Zong fact from [2.5].",
-        "partnerCheck": "Partner Check: Read your two underlined phrases to your partner; test whether each one proves chattel slavery treated people as insured cargo.",
-        "verdictPrompt": "In one paragraph, explain how the Atlantic trade routes (Step 1) and English courtroom law (Step 2) worked together to turn human lives into insured profit."
+        "bottomSource": {
+          "heading": "Step 3 • Equiano’s Testimony (1789) & Shackles Tour",
+          "accessNote": "Inspect iron shackles on Whiteboard or scan QR",
+          "tourId": "fbe_l2_src",
+          "qrLabel": "Shackles Tour",
+          "extract": "“The closeness of the place, and the heat of the climate… almost suffocated us… thus falling victims to the improvident avarice [short-sighted greed] of their purchasers.”",
+          "attribution": "Olaudah Equiano, The Interesting Narrative (London, 1789)",
+          "prompt": "Comparing Equiano’s Middle Passage testimony with John Lee’s 1783 speech above, explain how Atlantic trade routes and English insurance law turned human lives into cargo:",
+          "lines": 4,
+          "autoFill": true
+        }
       },
       "cornell_cue_prompt": "Triangular Trade • Royal African Company Guineas • Middle Passage • 1781 Zong & Granville Sharp (1783)",
       "extra_videos": [
@@ -6435,8 +6453,8 @@ export default {
         "archetype": "historian_extract_audit",
         "kicker": "Historians’ Debate",
         "title": "How Successful Was Enslaved Resistance in Eighteenth-Century Jamaica?",
-        "cornellBridge": "Compare both historians against your Lesson Notes [3.1–3.5] on daily sabotage, Queen Nanny, and the 1739 Treaty (p. 6).",
-        "question": "Audit Ragatz and Beckles for claim, tone, and omissions, then weigh which lens best captures Jamaican resistance.",
+        "cornellBridge": "Test Ragatz and Beckles against daily sabotage, Queen Nanny, and the 1739 Treaty.",
+        "question": "Audit Ragatz and Beckles for claim, tone, and omissions, then weigh Mary Prince’s testimony against planter myths.",
         "extracts": [
           {
             "label": "Historian A • Traditional Colonial-Order View (1928)",
@@ -6449,6 +6467,12 @@ export default {
             "text": "“Enslaved Africans waged an unrelenting war of resistance through daily tool-breaking, cultural survival, and brilliant guerrilla warfare. In the Blue Mountains, Queen Nanny humbled seasoned British regiments and forced an empire to sign sovereign land treaties on African terms.”"
           }
         ],
+        "colHeaders": [
+          "Audit Lens",
+          "Lowell Ragatz (1928)",
+          "Hilary Beckles (2004)"
+        ],
+        "auditLineRows": 2,
         "auditRows": [
           {
             "dim": "Main Claim",
@@ -6460,20 +6484,27 @@ export default {
           },
           {
             "dim": "Facts Omitted",
-            "prompt": "What does [3.2–3.5] show?"
+            "prompt": "What do your Lesson Notes show?"
           }
         ],
         "factorBar": {
-          "prompt": "Dual-Lens Verdict Bar: Tick which measure proves resistance achieved lasting success despite brutal plantation control:",
+          "prompt": "Dual-Lens Verdict Bar: Tick which measure best proves resistance achieved lasting success despite plantation control:",
           "options": [
-            "Guerrilla & Daily Tactics (tool-breaking, Obeah, ambushes)",
-            "Sovereign Outcome (1,500 acres & freedom in 1739)",
-            "Bitter Treaty Cost (clause returning future runaways)"
+            "Daily & Cultural Resistance",
+            "Military & Sovereign Gains",
+            "Painful Treaty Compromises"
           ]
         },
-        "evidentialFilter": "Choose Your Best Evidence: Underline one quote from each historian and circle 2 Jamaican facts from [3.2–3.5] that test their claims.",
-        "partnerCheck": "Partner Check: Name one fact from Queen Nanny’s Blue Mountain war that Ragatz leaves out; your partner names the 1739 treaty clause Beckles passes over.",
-        "verdictPrompt": "In one paragraph, explain which historian—Ragatz (1928) or Beckles (2004)—gives the more convincing verdict on Queen Nanny and the 1739 Treaty, and why."
+        "verdictPrompt": "Ragatz vs Beckles Verdict: Which historian gives the more convincing account of Queen Nanny and the 1739 Treaty, and why?",
+        "bottomSource": {
+          "heading": "Mary Prince (1831) & 1739 Peace Tour",
+          "accessNote": "Inspect 1739 treaty print on Whiteboard or scan QR",
+          "tourId": "fbe_l3_src",
+          "qrLabel": "1739 Treaty",
+          "extract": "“The man that says slaves be quite happy in slavery—that they don’t want to be free—that man is either ignorant or a lying person… All slaves want to be free—to be free is very sweet.”",
+          "attribution": "Mary Prince, The History of Mary Prince (London, 1831)",
+          "prompt": "How does Mary Prince’s firsthand testimony challenge planter claims that enslaved workers accepted plantation order?"
+        }
       },
       "cornell_cue_prompt": "1655 Jamaica Seizure • Sugar Gang System • Everyday Sabotage • Queen Nanny & 1739 Maroon Treaty"
     },
@@ -8517,8 +8548,8 @@ export default {
         "archetype": "dual_track_living_graph",
         "kicker": "Dual-Track Living Graph",
         "title": "Tracking Westminster Control vs Colonial Defiance (1763–1774)",
-        "cornellBridge": "Plot TWO lines from your Lesson Notes (p. 8) across [4.1–4.5]: solid line = British Control / Force; dashed line = Colonial Defiance.",
-        "question": "Plot both lines across 1763–1774, circle the Point of No Return on your graph, and note why trust broke permanently.",
+        "cornellBridge": "Plot TWO lines across 1763–1774 from p. 8: solid line = British Control / Force; dashed line = Colonial Defiance.",
+        "question": "Plot both lines across 1763–1774, pinpoint the turning point, and interrogate Phillis Wheatley’s 1774 letter.",
         "tracks": [
           {
             "name": "Track A (Solid Line): Westminster Control & Force",
@@ -8531,23 +8562,23 @@ export default {
         ],
         "events": [
           {
-            "stage": "[4.1] 1763",
+            "stage": "1763",
             "label": "Proclamation &\n£133m Debt"
           },
           {
-            "stage": "[4.2] 1765–66",
+            "stage": "1765–66",
             "label": "Stamp Act &\nRepeal"
           },
           {
-            "stage": "[4.3] Mar 1770",
+            "stage": "Mar 1770",
             "label": "Boston\nMassacre"
           },
           {
-            "stage": "[4.4] Dec 1773",
+            "stage": "Dec 1773",
             "label": "Boston Tea\nParty"
           },
           {
-            "stage": "[4.5] 1774",
+            "stage": "1774",
             "label": "Coercive\nActs"
           }
         ],
@@ -8561,9 +8592,15 @@ export default {
             "prompt": "Contrast how Westminster reacted to earlier boycotts versus the destruction of tea in December 1773:"
           }
         ],
-        "evidentialFilter": "Choose Your Best Evidence: Circle your Point of No Return on the graph and star 2 specific acts or protests in your notes to prove the turning point.",
-        "partnerCheck": "Partner Check: Compare where your dashed Defiance line crosses your solid Control line; defend your steepest jump using [4.2–4.5].",
-        "verdictPrompt": "In one short paragraph, explain why Britain’s response to the Boston Tea Party (1773–74) united the thirteen colonies instead of isolating Massachusetts."
+        "bottomSource": {
+          "heading": "Phillis Wheatley (Feb 1774) & Able Doctor Tour",
+          "accessNote": "Inspect 1774 cartoon on Whiteboard or scan QR",
+          "tourId": "fbe_l4_src",
+          "qrLabel": "1774 Cartoon",
+          "extract": "“In every human Breast, God has implanted a Principle, which we call Love of Freedom… How well the Cry for Liberty, and the reverse Disposition for the exercise of oppressive Power over others agree…”",
+          "attribution": "Phillis Wheatley (enslaved poet, Boston) to Mohegan minister Samson Occom (February 1774)",
+          "prompt": "Why does Phillis Wheatley’s 1774 letter expose a deep contradiction inside colonial demands for ‘liberty’ against Britain?"
+        }
       },
       "cornell_cue_prompt": "£133m War Debt & 1763 Line • 1765 Stamp Act Boycott • 1770 Boston Massacre • 342 Tea Chests (Dec 1773)",
       "extra_videos": [
@@ -10477,13 +10514,14 @@ export default {
         "archetype": "paradox_comparison_matrix",
         "kicker": "Paradox & Causation Matrix",
         "title": "Why Did Britain Lose the Thirteen Colonies — And Who Won Liberty?",
-        "cornellBridge": "Synthesise your Lesson Notes (p. 12, Stages [5.1–5.5]) to fill the Liberty Paradox matrix and weigh military causes.",
-        "question": "Compare Patriot promises against Black Loyalist reality, then weigh French naval power against American endurance.",
+        "cornellBridge": "Compare Patriot promises against Black Loyalist reality, then weigh why Britain lost.",
+        "question": "Compare Patriot promises against Black Loyalist reality, weigh French naval power against American endurance, and analyse Boston King’s 1783 memoir.",
         "columns": [
           "Group & Period",
           "Claimed Principle or Promise",
-          "Lived Reality & Evidence [5.1–5.5]"
+          "Lived Reality & Evidence"
         ],
+        "matrixLineRows": 4,
         "rows": [
           {
             "label": "Patriot Congress & Planters (1776–83)",
@@ -10499,16 +10537,22 @@ export default {
         "debateSides": [
           {
             "heading": "Case A: French Intervention (1778–1781)",
-            "prompt": "Use your Lesson Notes [5.3–5.4]:"
+            "prompt": "Explain how French entry and naval power trapped Cornwallis:"
           },
           {
             "heading": "Case B: Patriot Endurance (1775–1777)",
-            "prompt": "Use your Lesson Notes [5.1–5.3]:"
+            "prompt": "Explain how Patriot endurance at Saratoga made French support possible:"
           }
         ],
-        "evidentialFilter": "",
-        "partnerCheck": "Partner Check: Challenge your partner on the 1776 Paradox: could French ships alone explain why 3,000 Black Loyalists fled New York in 1783?",
-        "verdictPrompt": "In one paragraph, explain why historians call the 1776 Declaration and the 1783 Book of Negroes a ‘paradox of liberty’."
+        "bottomSource": {
+          "heading": "Boston King (1783) & Declaration Tour",
+          "accessNote": "Inspect 1776 Declaration painting on Whiteboard or scan QR",
+          "tourId": "fbe_l5_src",
+          "qrLabel": "1776 Tour",
+          "extract": "“Peace was restored between America and Great Britain, which diffused universal joy among all parties; except us, who had escaped from slavery… a report prevailed at New-York, that all the slaves… were to be delivered up to their masters.”",
+          "attribution": "Boston King (Black Loyalist carpenter), Memoirs (1798, recalling New York in 1783)",
+          "prompt": "How does Boston King’s terror in 1783 expose what historians call the ‘paradox of liberty’?"
+        }
       },
       "cornell_cue_prompt": "1775 Dunmore Proclamation • 1776 Jefferson Paradox • 1777 Saratoga & France • 1781 Yorktown & 3,000 Black Loyalists",
       "essay_planning": {
@@ -11759,8 +11803,8 @@ export default {
         "archetype": "three_arena_interaction_map",
         "kicker": "3-Arena Interaction Map",
         "title": "Who Really Forced Parliament to Abolish the Slave Trade in 1807?",
-        "cornellBridge": "Pull causes from [6.1–6.5] in your Lesson Notes (p. 14) to connect the three arenas forcing the 25 March 1807 Act.",
-        "question": "Trace how Caribbean revolt, British public campaigns, and parliamentary timing interacted to pass the 1807 Abolition Act.",
+        "cornellBridge": "Pull evidence from p. 14 to connect all three arenas behind the 25 March 1807 Act.",
+        "question": "Trace how Caribbean revolt, British public campaigns, and parliamentary timing combined to force the 1807 Abolition Act.",
         "arenas": [
           {
             "num": "1",
@@ -11789,9 +11833,15 @@ export default {
             "prompt": "Why did abolition finally win in 1806–1807 after eleven earlier defeats?"
           }
         ],
-        "evidentialFilter": "",
-        "partnerCheck": "Partner Check: Test the counter-claim: would Wilberforce have won in 1807 if Haiti had stayed a French slave colony?",
-        "verdictPrompt": "In one paragraph, explain why Parliament rejected abolition eleven times in the 1790s yet passed the Act on 25 March 1807."
+        "bottomSource": {
+          "heading": "Toussaint Louverture (1793) & Brookes Tour",
+          "accessNote": "Inspect Brookes ship plan on Whiteboard or scan QR",
+          "tourId": "fbe_l6_src",
+          "qrLabel": "Brookes Tour",
+          "extract": "“Brothers and friends, I am Toussaint Louverture… I want Liberty and Equality to reign in Saint-Domingue. I am working to make that happen. Unite yourselves to us, brothers, and fight with us for the same cause.”",
+          "attribution": "General Toussaint Louverture, Camp Turel Proclamation, Saint-Domingue (29 August 1793)",
+          "prompt": "Why did Haitian victory and public campaigns together break the West India Lobby in 1807 after eleven earlier defeats?"
+        }
       },
       "cornell_cue_prompt": "Clarkson’s Chest (1787) • Equiano & 300k Sugar Boycott (1791) • Toussaint Louverture & Haiti (1804) • 1807 Trade Ban",
       "tasks": [
@@ -13305,24 +13355,28 @@ export default {
         "archetype": "myth_reality_sort",
         "kicker": "Capstone Myth & Agency Audit",
         "title": "Testing Public Myths of Abolition & Judging Emancipation (1807–1838)",
-        "cornellBridge": "Draw evidence from your Lesson Notes (p. 16, Stages [7.1–7.5]) to refute each myth cleanly, then sort pressures from below vs above.",
-        "question": "Refute three common myths using [7.1–7.5], sort pressures from below against laws from above, and select a precision verb.",
+        "cornellBridge": "Refute three public myths with exact dates and names, then weigh pressure from below against Parliament.",
+        "question": "Refute three common myths, sort pressures from below against laws from above, and defend a precision verb using enslaved voices.",
+        "mythLines": 2,
         "myths": [
           {
-            "myth": "Myth 1: “Britain freed all enslaved people in 1807 out of pure generosity.”"
+            "myth": "Myth 1: “Britain freed all enslaved people in 1807 out of pure generosity.”",
+            "lines": 2
           },
           {
-            "myth": "Myth 2: “Everyone on plantations became free and paid on 1 August 1834.”"
+            "myth": "Myth 2: “Everyone on plantations became free and paid on 1 August 1834.”",
+            "lines": 2
           },
           {
-            "myth": "Myth 3: “Britain compensated formerly enslaved families for stolen labour.”"
+            "myth": "Myth 3: “Britain compensated formerly enslaved families for stolen labour.”",
+            "lines": 2
           }
         ],
         "agencySort": {
           "belowLabel": "Pressure From Below (Caribbean & Public)",
-          "belowPrompt": "Evidence from your Lesson Notes (p. 16):",
+          "belowPrompt": "Caribbean resistance & British public campaigns:",
           "aboveLabel": "Action From Above (Westminster & Law)",
-          "abovePrompt": "Evidence from your Lesson Notes (p. 16):"
+          "abovePrompt": "Westminster reforms & compensation laws:"
         },
         "precisionVerbs": [
           "forced",
@@ -13330,9 +13384,17 @@ export default {
           "delayed",
           "protected"
         ],
-        "evidentialFilter": "",
-        "partnerCheck": "Partner Check: Challenge your partner on Myth 3: who received Britain’s £20 million loan in 1833, and who paid off the debt until 2015?",
-        "verdictPrompt": "In one paragraph, defend the precision verb you ticked above using evidence from the 1831 Baptist War and the 1833–1838 Apprenticeship system."
+        "bottomSource": {
+          "heading": "Step 3 • Enslaved & Apprentice Voices + Treadmill Tour",
+          "accessNote": "Inspect 1837 treadmill print on Whiteboard or scan QR",
+          "tourId": "fbe_l7_src",
+          "qrLabel": "Treadmill Tour",
+          "extract": "“I would rather die upon yonder gallows than live in slavery.” — Samuel Sharpe (May 1832). “It was miserable to see… them flog the people as if them was flogging Cow.” — Apprentice James Williams (1837).",
+          "attribution": "Deacon Samuel Sharpe (Montego Bay Gaol, 1832) & James Williams (Jamaica, 1837)",
+          "prompt": "Using both voices above, defend the precision verb you ticked for how enslaved resistance shaped 1833–1838:",
+          "lines": 4,
+          "autoFill": true
+        }
       },
       "cornell_cue_prompt": "1823 Demerara Strike • Sam Sharpe’s Baptist War (1831) • £20m to Slaveholders / £0 to Freed • Apprenticeship & 1 Aug 1838",
       "tasks": [

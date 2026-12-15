@@ -361,12 +361,12 @@ function getCoreKs3Css(localFontsCss) {
     .footer-page-num { font-weight: 800; white-space: nowrap; font-size: 7.2pt; }
 
     /* Shared Tables: Closed Bottom Rule on EVERY Row (Zero Dangling Vertical Dividers) */
-    .core-table { width: 100%; border-collapse: collapse; font-size: 9.1pt; line-height: 1.3; }
+    .core-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 9.1pt; line-height: 1.3; }
     .core-table thead tr { background: #f1f5f9; border-bottom: 1.3px solid #000000; }
     .core-table tbody tr { border-bottom: 1.1px solid #000000; }
-    .core-table th, .core-table td { border-right: 1px solid #000000; padding: 3.5px 6px; vertical-align: top; text-align: left; }
+    .core-table th, .core-table td { border-right: 1px solid #000000; padding: 3.5px 4.5px; vertical-align: top; text-align: left; }
     .core-table th:last-child, .core-table td:last-child { border-right: none; }
-    .core-table td.line-cell { padding: 1px 6px 0 6px; vertical-align: bottom; }
+    .core-table td.line-cell { padding: 0 4.5px; vertical-align: bottom; }
     .core-table td.line-cell .wb-ruled-line:last-child { border-bottom: none; }
 
     .core-step-head {
@@ -491,6 +491,11 @@ function getAutoFillRectoLinesScript() {
           }
         });
         if (!barrier) return;
+
+        // First trim any lines that collide with the barrier (e.g., if fonts reflowed after DOMContentLoaded)
+        while (stack.children.length > 1 && stack.getBoundingClientRect().bottom > barrier.getBoundingClientRect().top - 8) {
+          stack.removeChild(stack.lastElementChild);
+        }
 
         // If this stack sits inside a flex wrapper ending cleanly before barrier, fill until < lineH remains
         for (let guard = 0; guard < 24; guard++) {
@@ -1184,7 +1189,7 @@ function renderCoreTaskBody(cfg, unitConfig) {
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 38mm;">${esc(colHeaders[0])}</th>
+              <th style="width: 32mm;">${esc(colHeaders[0])}</th>
               <th>${esc(colHeaders[1])}</th>
               <th>${esc(colHeaders[2])}</th>
             </tr>
@@ -1198,8 +1203,8 @@ function renderCoreTaskBody(cfg, unitConfig) {
                   <div style="font-weight: 900; font-size: 9.1pt;">${esc(rw.dim)}</div>
                   <div style="font-size: 8.6pt; font-weight: 600; line-height: 1.22;">${esc(rw.prompt)}</div>
                 </td>
-                <td class="line-cell">${renderRuledLines(Number(rw.lines || r.auditLineRows) || 2, false)}</td>
-                <td class="line-cell">${renderRuledLines(Number(rw.lines || r.auditLineRows) || 2, false)}</td>
+                <td class="line-cell">${renderRuledLines(Number(rw.lines || r.auditLineRows) || (!r.bottomSource && !hasFactorBar ? 3 : 2), false)}</td>
+                <td class="line-cell">${renderRuledLines(Number(rw.lines || r.auditLineRows) || (!r.bottomSource && !hasFactorBar ? 3 : 2), false)}</td>
               </tr>`,
               )
               .join('')}
@@ -1360,7 +1365,7 @@ function renderCoreTaskBody(cfg, unitConfig) {
         <table class="core-table">
           <thead>
             <tr>
-              ${cols.map((c, idx) => `<th style="${idx === 0 ? 'width: 44mm;' : ''}">${esc(c)}</th>`).join('')}
+              ${cols.map((c, idx) => `<th style="${idx === 0 ? 'width: 34mm;' : ''}">${esc(c)}</th>`).join('')}
             </tr>
           </thead>
           <tbody>
@@ -1667,7 +1672,7 @@ function renderCoreCentrefoldSpread(cf, totalPages, unitId) {
                 <div style="width: 17mm; height: 17mm; flex-shrink: 0;">${qrSvg}</div>
                 <div data-pupil-text="true" style="font-size: 9.0pt; line-height: 1.28;">
                   <div style="font-weight: 900; text-transform: uppercase;">2. LISTEN &bull; Audio Tour ${esc(sideCfg.tourLabel)}</div>
-                  <div style="font-weight: 700;">${esc(sideCfg.narratorLabel)}</div>
+                  <div style="font-weight: 700;">Play on Whiteboard or scan at home</div>
                   <div>Opens <em>${esc(sideCfg.tourShortTitle)}</em>.</div>
                 </div>
               </div>
@@ -2202,9 +2207,15 @@ function buildCoreKs3Html(unitConfig) {
     ${getCoverAutoFitScript()}
     ${getKs3BackCoverCustomizerScript()}
     ${getAutoFillRectoLinesScript()}
-    document.addEventListener('DOMContentLoaded', function () {
+    function runCoreKs3AutoFit() {
       if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
       if (typeof autoFillCoreKs3Lines === 'function') autoFillCoreKs3Lines();
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+      runCoreKs3AutoFit();
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(runCoreKs3AutoFit);
+      }
     });
   </script>
 </body>

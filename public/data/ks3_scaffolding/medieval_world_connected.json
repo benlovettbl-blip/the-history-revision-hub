@@ -34,6 +34,21 @@
           "stageRef": "[1.2, 1.5]",
           "hint": "Check [1.2, 1.5]: What do the Cairo Genizah letters reveal about Mediterranean merchants?",
           "check": "Cairo Genizah letters show Jewish, Muslim, and Christian merchants sharing credit from Spain to India."
+        },
+        "r0_c1": {
+          "stageRef": "[1.1]",
+          "hint": "Check [1.1]: what political shift hit Baghdad by 945 under Buyid commanders?",
+          "check": "Abbasid caliphs kept religious prestige while regional governors kept taxes and Buyid commanders seized army power in 945."
+        },
+        "r1_c2": {
+          "stageRef": "[1.2]",
+          "hint": "Check [1.2]: which major mosque-university did the Fatimids establish in Cairo after 969?",
+          "check": "Founded Al-Azhar mosque and college after 969 alongside vast Cairo libraries and astronomy circles."
+        },
+        "r2_c3": {
+          "stageRef": "[1.3–1.5]",
+          "hint": "Check [1.3–1.5]: how did Córdoba buy eastern manuscripts and spread paper-making westward?",
+          "check": "Bought Baghdad books directly and ran Spanish paper workshops spreading writing technology across western Europe."
         }
       },
       "prompts": [
@@ -183,8 +198,8 @@
         {
           "id": "bottomSource",
           "stageRef": "[4.4–4.5]",
-          "hint": "Check [4.4–4.5]: Recall that Richard and Saladin negotiated via envoys—and who held Cairo in 1250.",
-          "check": "14th-century English artists invented a chivalric joust because Richard and Saladin never met (signing the 1192 Jaffa treaty through envoys); Shajar al-Durr’s 1250 coin proves Mamluk Cairo defeated the Seventh Crusade and paved the way for 1291."
+          "hint": "Use Ibn Jubayr (1184) at Acre alongside the 1325–40 Luttrell Psalter joust (Source D QR) to test Runciman vs Cobb.",
+          "check": "Ibn Jubayr shows real caravans and Arabic-speaking Christian customs clerks coexisting in wartime (backing Cobb over Runciman), while Luttrell later invented a chivalric duel that never occurred."
         }
       ]
     },

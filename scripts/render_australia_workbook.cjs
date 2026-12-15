@@ -146,7 +146,7 @@ const AUS_CONFIG = {
       ],
       tourId: 'aus_cf_macarthur_estate_1824',
       tourLabel: 'A',
-      narratorLabel: 'Male Historian (0:40)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Macarthur’s Estate (c. 1824)',
       contextHeading: 'Artist & Patron (c. 1824)',
       contextHtml:
@@ -171,7 +171,7 @@ const AUS_CONFIG = {
       ],
       tourId: 'aus_cf_conciliation_1840',
       tourLabel: 'B',
-      narratorLabel: 'Female Historian (0:48)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'The Conciliation (1840)',
       contextHeading: 'Black War Aftermath (1840)',
       contextHtml:

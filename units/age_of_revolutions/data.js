@@ -1441,12 +1441,13 @@ export default {
         "counterfactualLines": 3,
         "question": "Using your notes, explain why long-term debt alone could not topple Louis XVI without Paris crowds.",
         "bottomSource": {
-          "heading": "Primary Source Focus • Visual Satire (1789)",
-          "image": "/images/age_of_revolutions/l01_b1_awakening_third_estate_1789.jpg",
-          "imageAlt": "The Awakening of the Third Estate 1789 cartoon",
-          "caption": "The Awakening of the Third Estate (1789 etching, Musée Carnavalet).",
+          "heading": "Primary Voice & Visual Satire • Abbé Sieyès (Jan 1789) & Cartoon (QR)",
+          "accessNote": "Inspect the 1789 satirical print on Whiteboard or scan QR",
+          "extract": "“What is the Third Estate? Everything! What has it been until now in politics? Nothing! What does it ask? To become something! Take away the privileged nobles, and the nation would be richer, not poorer.”",
+          "attribution": "Abbé Sieyès, What Is the Third Estate? (January 1789) • Source B • Pair with 1789 Satire (QR)",
           "tourId": "aor_enq1_awakening",
-          "prompt": "Inspect the broken chain, abandoned plough, and weapons on the ground: why did this artist warn nobles they could no longer hold the Third Estate down?"
+          "qrLabel": "1789 Satire",
+          "prompt": "How did voices like Abbé Sieyès and the 1789 satirical etching warn the nobility that the Third Estate could no longer be held down?"
         }
       },
       "key_individuals": [
@@ -4323,7 +4324,7 @@ export default {
         "kicker": "Enquiry 3 • Paradox Matrix & Goya Audio Tour",
         "title": "Heir to 1789 or European Tyrant? Measuring the Napoleon Paradox",
         "cornellBridge": "Weigh Napoleon’s reforms against imperial rule from your Lesson Notes, then examine Goya’s 1808 eyewitness art.",
-        "step1Heading": "Step 1 • The Napoleon Paradox Matrix (Compare Claims vs Reality From [3.1–3.5])",
+        "step1Heading": "Step 1 • The Napoleon Paradox Matrix (Compare Claims vs Reality)",
         "columns": [
           "Theme",
           "Heir to 1789? (Kept)",
@@ -4354,14 +4355,13 @@ export default {
           }
         ],
         "bottomSource": {
-          "heading": "Francisco Goya, The Third of May 1808 (1814)",
-          "image": "/images/age_of_revolutions/l03_b3_goya_third_of_may_1808.jpg",
-          "imageAlt": "Goya The Third of May 1808",
-          "caption": "Francisco Goya, The Third of May 1808 (1814, Museo del Prado).",
+          "heading": "Primary Statute & Goya (1808) • Code Civil (1804) & Prado Tour (QR)",
           "accessNote": "Inspect Goya painting on Whiteboard or scan QR",
+          "extract": "“Article 8: Every Frenchman shall enjoy civil rights... Article 213: The husband owes protection to his wife; the wife owes obedience to her husband. Article 217: A wife cannot give, pledge, or acquire property without her husband’s written consent.”",
+          "attribution": "Napoleon’s Code Civil (1804) • Source A • Pair with Goya’s The Third of May 1808 (QR)",
           "qrLabel": "Goya Tour",
           "tourId": "aor_enq3_goya",
-          "prompt": "Notice the glowing white shirt of the unarmed Spanish citizen opposite faceless French rifles: how does Goya answer our enquiry question?"
+          "prompt": "Putting Napoleon’s 1804 Code Civil beside Goya’s Third of May 1808 (QR), was Napoleon more heir to 1789 or new European tyrant?"
         },
         "question": "Weigh the rows above plus Goya’s canvas: was Napoleon more heir to 1789 or European tyrant?"
       },
@@ -7207,8 +7207,8 @@ export default {
         "archetype": "dual_track_living_graph",
         "kicker": "Enquiry 5 • Dual-Track Graph & Programme Tour",
         "title": "Two Paths to Parliament: Tracking 1866–1910",
-        "cornellBridge": "Plot NUWSS lawful lobbying vs WSPU militant action from Stages [5.1]–[5.5] below.",
-        "step1Heading": "Step 1 • Dual-Track Graph (Plot Both Lines 0–10 Across [5.1–5.5])",
+        "cornellBridge": "Plot NUWSS lawful lobbying vs WSPU militant action from your left-hand notes below.",
+        "step1Heading": "Step 1 • Dual-Track Graph (Plot Both Lines 0–10 Across Your Notes)",
         "legendLeft": "Upper Track · WSPU Militancy / Confrontation",
         "legendRight": "Lower Track · NUWSS Peaceful Lobbying & Law",
         "yAxisLabel": "Escalation / Momentum",
@@ -7255,12 +7255,13 @@ export default {
           }
         ],
         "bottomSource": {
-          "heading": "Primary Source Focus • Women’s Sunday (1908)",
-          "image": "/images/age_of_revolutions/l05_src_b_womens_sunday_programme_1908.jpg",
-          "imageAlt": "Official programme of Women’s Sunday June 1908",
-          "caption": "WSPU Official Programme, Women’s Sunday, 21 June 1908 (LSE Women’s Library).",
+          "heading": "Primary Voice & Women’s Sunday (1908) • Lydia Becker (1868) & Programme (QR)",
+          "accessNote": "Inspect Women’s Sunday 1908 programme on Whiteboard or scan QR",
+          "extract": "“If women are called upon to obey the laws, to pay taxes, and to hold property like their brothers, on what rule of justice are they told that politics are too high or too dirty for their hands?”",
+          "attribution": "Lydia Becker, Votes for Women speech in Manchester (April 1868) • Source A • Pair with 1908 Programme (QR)",
           "tourId": "aor_enq5_womens_sunday",
-          "prompt": "Look at the seven colour routes and twenty platforms: why did the WSPU stage massive peaceful pageantry before turning to arson after 1910?"
+          "qrLabel": "1908 Rally",
+          "prompt": "Compare Lydia Becker’s 1868 case with the WSPU’s massive 1908 Hyde Park pageant (QR): why did peaceful spectacle still turn to arson after 1910?"
         },
         "question": "Why did two wings fighting for the exact same goal choose opposite tactics by November 1910?"
       },
@@ -10149,9 +10150,9 @@ export default {
         "archetype": "three_arena_interaction_map",
         "kicker": "Enquiry 7 • Historians’ Debate & Statute Synthesis",
         "title": "Why 1918 — And Why 1928? Mapping Three Historical Forces",
-        "cornellBridge": "Connect the Traditional “War Reward” View vs the Modern View from Stages [7.1]–[7.5] below.",
+        "cornellBridge": "Connect the Traditional “War Reward” View vs the Modern View using your left-hand notes below.",
         "step1Heading": "Step 1 • Three Arenas Spidergram (Make Notes & Link Each Branch to 1918 & 1928)",
-        "step2Heading": "Step 2 • Prove How Each Arena Triggered Change From Your Lesson Notes ([7.1–7.5])",
+        "step2Heading": "Step 2 • Prove How Each Arena Triggered Change From Your Lesson Notes",
         "centreTitle": "1918 & 1928 REFORM ACTS",
         "centreSub": "Why did it take two steps?",
         "arenas": [
@@ -10174,24 +10175,25 @@ export default {
         "arenaRows": [
           {
             "label": "Pre-War Seeds + War Proof (1866–1917)",
-            "prompt": "Link pre-1914 campaign persistence with wartime home-front evidence from your notes ([7.1–7.2]):"
+            "prompt": "Link pre-1914 campaign persistence with wartime home-front evidence from your notes:"
           },
           {
             "label": "Modern View (Soldier Law & Age 30)",
-            "prompt": "Explain why wartime service forced reform in 1918—yet who remained excluded until 1928 ([7.2–7.3]):"
+            "prompt": "Explain why wartime service forced reform in 1918—yet who remained excluded until 1928:"
           },
           {
             "label": "Ten-Year Wait & Finale (1919–1928)",
-            "prompt": "Use evidence from [7.4–7.5] to show what campaigners won between 1919 and equal suffrage in 1928:"
+            "prompt": "Show what campaigners won between 1919 and equal suffrage in 1928:"
           }
         ],
         "bottomSource": {
-          "heading": "Primary Source Focus • Statute Comparison (1918 vs 1928)",
-          "image": "/images/age_of_revolutions/l07_b3_act_1918_document.jpg",
-          "imageAlt": "Representation of the People Act 1918 title page",
-          "caption": "Representation of the People Act, 6 February 1918 (Parliamentary Archives).",
+          "heading": "Primary Record • Why Parliament Set the Bar at Age 30 (1918)",
+          "accessNote": "Inspect 1918 Act archive document on Whiteboard or scan QR",
+          "extract": "Walter Long MP explained to the Commons: “Because men’s lives have been lost in the war, giving votes to all women at twenty-one would leave females outnumbering male voters by over a million. Thirty gives a fair trial.”",
+          "attribution": "Walter Long MP in House of Commons Hansard Debate (1918) • Source D • Pair with 1918 Act (QR)",
           "tourId": "aor_enq7_1918_act",
-          "prompt": "Compare the Traditional “War Reward” story with this statute’s age-30 bar: why does excluding young munitions workers support the Modern View?"
+          "qrLabel": "1918 Act",
+          "prompt": "Compare the Traditional “War Reward” story with Walter Long’s 1918 defence of the age-30 bar: why does excluding young munitions workers support the Modern View?"
         },
         "question": "Which force weighed heaviest in unlocking 1918—and why did full equality still take until 1928?"
       },

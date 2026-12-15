@@ -336,12 +336,12 @@
     .footer-page-num { font-weight: 800; white-space: nowrap; font-size: 7.2pt; }
 
     /* Shared Tables: Closed Bottom Rule on EVERY Row (Zero Dangling Vertical Dividers) */
-    .core-table { width: 100%; border-collapse: collapse; font-size: 9.1pt; line-height: 1.3; }
+    .core-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 9.1pt; line-height: 1.3; }
     .core-table thead tr { background: #f1f5f9; border-bottom: 1.3px solid #000000; }
     .core-table tbody tr { border-bottom: 1.1px solid #000000; }
-    .core-table th, .core-table td { border-right: 1px solid #000000; padding: 3.5px 6px; vertical-align: top; text-align: left; }
+    .core-table th, .core-table td { border-right: 1px solid #000000; padding: 3.5px 4.5px; vertical-align: top; text-align: left; }
     .core-table th:last-child, .core-table td:last-child { border-right: none; }
-    .core-table td.line-cell { padding: 1px 6px 0 6px; vertical-align: bottom; }
+    .core-table td.line-cell { padding: 0 4.5px; vertical-align: bottom; }
     .core-table td.line-cell .wb-ruled-line:last-child { border-bottom: none; }
 
     .core-step-head {
@@ -1817,7 +1817,7 @@
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 34mm;">Dimension</th>
+              <th style="width: 26mm;">Dimension</th>
               <th>Abbasid Baghdad</th>
               <th>Fatimid Cairo (969+)</th>
               <th>Umayyad Córdoba (929–1031)</th>
@@ -1826,40 +1826,22 @@
           <tbody>
             
               <tr>
-                <td style="font-weight: 900; font-size: 9.1pt;">Political Split</td>
-                <td class="" style="font-weight: 700;">
-                  <strong>Example:</strong> Caliphs lost army power to Buyids in 945
-                </td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
+                <td style="font-weight: 900; font-size: 9.0pt;">Political Split</td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
-                <td style="font-weight: 900; font-size: 9.1pt;">Books &amp; Learning</td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
-                <td class="" style="font-weight: 700;">
-                  <strong>Example:</strong> Founded Al-Azhar mosque &amp; college after 969
-                </td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
+                <td style="font-weight: 900; font-size: 9.0pt;">Books &amp; Learning</td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
-                <td style="font-weight: 900; font-size: 9.1pt;">Trade &amp; Shared Networks</td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
-                <td class="" style="font-weight: 700;">
-                  <strong>Example:</strong> Bought Baghdad books; Spanish paper workshops spread west
-                </td>
+                <td style="font-weight: 900; font-size: 9.0pt;">Trade &amp; Shared Networks</td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
           </tbody>
         </table>
@@ -1867,7 +1849,7 @@
       <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div class="core-step-head">Step 2 • Mechanism Analysis: Why Rivalry Did Not Stop Connection</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800; margin-bottom: 2px;">
-          Using concrete evidence from your notes, explain what linked scholars and merchants across all three rival capitals despite political division:
+          Using concrete evidence from your Lesson Notes, explain what linked scholars and merchants across all three rival capitals despite political division:
         </div>
         <div class="wb-ruled-stack" data-auto-fill-lines="true"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
       </div>
@@ -2110,15 +2092,18 @@
       </div>
       
       <div style="display: grid; grid-template-columns: 1fr 18mm; gap: 9px; align-items: start;">
-         <div>
+         <div><div style="border-left: 3px solid #000000; padding: 1px 0 1px 8px; margin-bottom: 4px;">
+         <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.3pt; line-height: 1.35;">“From the lands of the Arabs and the Somali coast come frankincense, ambergris, ivory, and pearls, brought in great merchant ships catching the seasonal monsoon winds to our harbours at Quanzhou.”</div>
+         <div data-caption="true" style="font-size: 8.3pt; font-weight: 700; font-style: italic; margin-top: 1px; color: #000000;">Zhao Rugua on Song Sea Trade (1225) • Source B • Pair with Al-Idrisi 1154 Map (Audio Tour)</div>
+       </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
-        <span class="open-prompt-tag">Q1</span><strong>Why “One Silk Road” Misleads:</strong> Give two reasons from your notes why the name “Silk Road” misleads (covering land, sea, and unintended cargo):
+        <span class="open-prompt-tag">Q1</span><strong>Why “One Silk Road” Misleads:</strong> Give two reasons from your notes why the name “Silk Road” misleads (covering land relays, sea routes, and cargo):
       </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
         <span class="open-prompt-tag">Q2</span><strong>The Mongol Paradox:</strong> Weigh Mongol destruction against how their empire helped travellers and trade cross Eurasia:
       </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
-        <span class="open-prompt-tag">Q3</span><strong>Al-Idrisi’s Tabula Rogeriana (1154):</strong> Using Al-Idrisi’s 1154 South-up map alongside Frankopan and Hansen above, explain why Eurocentric labels mislead—and whether a museum should keep or rename “The Silk Road”:
+        <span class="open-prompt-tag">Q3</span><strong>Al-Idrisi’s Tabula Rogeriana (1154):</strong> Using Zhao Rugua and Al-Idrisi’s 1154 South-up map beside Frankopan and Hansen above, why do Eurocentric labels mislead—and what should a museum name these routes?
       </div></div>
          
     <div class="core-qr-badge" style="width: 16.5mm;">
@@ -2378,7 +2363,7 @@
         
       <div style="margin-bottom: 4px; flex-shrink: 0;">
         <div class="core-step-head">Step 1 • Three Turning Points, Clashing Experiences (1095–1099)</div>
-        <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 3px;">Using your notes, explain what each stage meant for Western knights vs Byzantine Christians, Rhineland Jews, and Levantine Muslims:</div>
+        <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 3px;">Explain what each stage meant for Western knights vs Byzantine Christians, Rhineland Jews, and Levantine Muslims:</div>
         <div style="display: flex; flex-direction: column; gap: 4px;">
           
             <div style="">
@@ -2411,7 +2396,7 @@
          <div data-caption="true" style="font-size: 8.3pt; font-weight: 700; font-style: italic; margin-top: 1px; color: #000000;">Latin Crusade Chronicle (Source A) paired with Mainz Hebrew Chronicle (Source C)</div>
        </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
-        <span class="open-prompt-tag">Q1</span><strong>Seljuk–Fatimid Disunity Check:</strong> Seljuk–Fatimid Disunity Check: If Muslim lords in Damascus, Aleppo, and Fatimid Cairo had united before 1098—or if Alexios I had never appealed to Rome—would the First Crusade have taken Jerusalem?
+        <span class="open-prompt-tag">Q1</span><strong>Seljuk–Fatimid Disunity Check:</strong> If Muslim lords in Damascus, Aleppo, and Fatimid Cairo had united before 1098—or if Alexios I had never appealed to Rome—would the First Crusade have taken Jerusalem?
       </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
         <span class="open-prompt-tag">Q2</span><strong>Clermont (1095) vs Mainz (1096):</strong> Using both eyewitness voices and your notes, explain why one campaign produced both ecstatic religious zeal and sudden civilian slaughter:
@@ -2686,7 +2671,7 @@
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 38mm;">Audit Lens</th>
+              <th style="width: 32mm;">Audit Lens</th>
               <th>Steven Runciman (1951–54)</th>
               <th>Paul M. Cobb (2014)</th>
             </tr>
@@ -2698,26 +2683,26 @@
                   <div style="font-weight: 900; font-size: 9.1pt;">Evidence Each Uses</div>
                   <div style="font-size: 8.6pt; font-weight: 600; line-height: 1.22;">Name 1 war/clash OR 1 peaceful tie each fits</div>
                 </td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
                 <td>
                   <div style="font-weight: 900; font-size: 9.1pt;">1099–1291 Omitted</div>
                   <div style="font-size: 8.6pt; font-weight: 600; line-height: 1.22;">What key Outremer evidence does this historian leave out?</div>
                 </td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
           </tbody>
         </table>
       </div>
       <div style="margin-bottom: 3px; flex-shrink: 0;">
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 800;">
-          Tick the two sharpest proofs that best settle this debate, then explain below:
+          Tick the two sharpest proofs that best settle this debate, then answer below:
         </div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-top: 2px; display: flex; flex-wrap: wrap; gap: 12px;">
-          <span>&#9744; Queen Melisende’s Court</span><span>&#9744; Usama &amp; Ibn Jubayr</span><span>&#9744; Hattin 1187 &amp; Acre 1191</span><span>&#9744; 1192 Truce &amp; Mamluks</span>
+          <span>&#9744; Queen Melisende’s Court</span><span>&#9744; Usama &amp; Ibn Jubayr</span><span>&#9744; Hattin 1187 &amp; Acre 1191</span><span>&#9744; 1192 Truce &amp; Shajar al-Durr</span>
         </div>
         
       </div>
@@ -2725,13 +2710,16 @@
     <div style="border-top: 2px solid #000000; padding-top: 4px; margin-top: 4px; margin-bottom: 4px; flex-shrink: 0;">
       <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 3px;">
         <span style="font-size: 9.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25px; color: #000000;">Step 2 • Written Questions</span>
-        <span data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; font-style: italic; color: #000000;">Inspect in class or scan Source D QR</span>
+        <span data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; font-style: italic; color: #000000;">Inspect Luttrell illumination on Whiteboard or scan Source D QR</span>
       </div>
       
       <div style="display: grid; grid-template-columns: 1fr 18mm; gap: 9px; align-items: start;">
-         <div><div data-caption="true" style="font-size: 8.6pt; font-weight: 700; font-style: italic; margin-bottom: 3px; color: #000000;">Luttrell Psalter (c. 1325–40): Invented English storybook joust between King Richard I and Sultan Saladin.</div>
+         <div><div style="border-left: 3px solid #000000; padding: 1px 0 1px 8px; margin-bottom: 4px;">
+         <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.3pt; line-height: 1.35;">“One of the most astonishing things is that Muslim caravans pass safely into Frankish lands while soldiers fight elsewhere... Christian customs clerks at Acre write their accounts politely in Arabic.”</div>
+         <div data-caption="true" style="font-size: 8.3pt; font-weight: 700; font-style: italic; margin-top: 1px; color: #000000;">Ibn Jubayr’s Travelogue in Crusader Acre (1184) • Source B • Pair with Luttrell Psalter (Source D QR)</div>
+       </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
-        <span class="open-prompt-tag">Q1</span><strong>Primary Myth-Buster • Luttrell Psalter (c. 1325–40):</strong> Why did later artists invent this face-to-face duel when your notes show Richard and Saladin never met—and what does Shajar al-Durr’s 1250 dinar add to Outremer’s end?
+        <span class="open-prompt-tag">Q1</span><strong>Primary Witnesses • Ibn Jubayr (1184) &amp; Luttrell Myth (Source D QR):</strong> How do Ibn Jubayr’s 1184 observations (above) and the invented Luttrell duel (QR) test Runciman’s claim of total hatred against Cobb’s view?
       </div></div>
          
     <div class="core-qr-badge" style="width: 16.5mm;">
@@ -2993,7 +2981,7 @@
             Circle 3 details inside the painting and draw arrows into the blank left and right margins to test European imagery against Mali’s real history:
           </div>
           <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 3px; display: flex; flex-wrap: wrap; gap: 4px 12px;">
-         <span>&#9711; <strong>1. Gold Crown &amp; Orb:</strong> Painted in 1375 Mallorca—how does it feed European clichés?</span><span>&#9711; <strong>2. Silk Robes &amp; Sahara Rider:</strong> What Nile &amp; Maghribi trade links appear?</span><span>&#9711; <strong>3. Left Outside the Frame:</strong> What vital parts of Mali’s economy, builders, and oral traditions did the painter leave out?</span>
+         <span>&#9711; <strong>1. Gold Crown &amp; Orb:</strong> Painted in 1375 Mallorca—what European cliché about Africa does it feed?</span><span>&#9711; <strong>2. Silk Robes &amp; Rider:</strong> Which desert and Nile trade connections appear in the painter’s scene?</span><span>&#9711; <strong>3. Outside the Frame:</strong> Which parts of Mali’s builders, faith, and oral history are left unseen?</span>
        </div>
           <div data-pupil-text="true" style="font-size: 9.0pt; font-style: italic; line-height: 1.25; margin-top: 2px; color: #000000;">
             Inspect detail on Class Whiteboard or scan QR at home to view Mali sources.
@@ -3285,7 +3273,10 @@
       </div>
       
       <div style="display: grid; grid-template-columns: 1fr 18mm; gap: 9px; align-items: start;">
-         <div>
+         <div><div style="border-left: 3px solid #000000; padding: 1px 0 1px 8px; margin-bottom: 4px;">
+         <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.3pt; line-height: 1.35;">“The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”</div>
+         <div data-caption="true" style="font-size: 8.3pt; font-weight: 700; font-style: italic; margin-top: 1px; color: #000000;">Portuguese Royal Chronicle on Oba Ozolua’s Benin Embassy (c. 1485) • Source C • Pair with Map Tour (QR)</div>
+       </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
         <span class="open-prompt-tag">Q1</span><strong>Great Zimbabwe, Kilwa &amp; Songhai:</strong> Select two concrete examples from your notes proving wealth, engineering, or strong rule across southern, eastern, or western Africa:
       </div>
@@ -3293,7 +3284,7 @@
         <span class="open-prompt-tag">Q2</span><strong>Benin &amp; Europe’s Outer Edge:</strong> Use evidence from your notes to explain why early contact before 1500 was a “trade of equals” rather than European control:
       </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
-        <span class="open-prompt-tag">Q3</span><strong>Psalter (1265) vs Fra Mauro (1450) Map Tour:</strong> Why does moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) and 1485 Benin diplomacy prove the world had “multiple centres” before 1500?
+        <span class="open-prompt-tag">Q3</span><strong>Psalter (1265) vs Fra Mauro (1450) Map Tour:</strong> How do Oba Ozolua’s 1485 Lisbon embassy and moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) prove the world had “multiple centres” before 1500?
       </div></div>
          
     <div class="core-qr-badge" style="width: 16.5mm;">
@@ -4239,6 +4230,11 @@
         });
         if (!barrier) return;
 
+        // First trim any lines that collide with the barrier (e.g., if fonts reflowed after DOMContentLoaded)
+        while (stack.children.length > 1 && stack.getBoundingClientRect().bottom > barrier.getBoundingClientRect().top - 8) {
+          stack.removeChild(stack.lastElementChild);
+        }
+
         // If this stack sits inside a flex wrapper ending cleanly before barrier, fill until < lineH remains
         for (let guard = 0; guard < 24; guard++) {
           const stackRect = stack.getBoundingClientRect();
@@ -4267,9 +4263,15 @@
       });
     }
   
-    document.addEventListener('DOMContentLoaded', function () {
+    function runCoreKs3AutoFit() {
       if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
       if (typeof autoFillCoreKs3Lines === 'function') autoFillCoreKs3Lines();
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+      runCoreKs3AutoFit();
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(runCoreKs3AutoFit);
+      }
     });
   </script>
 </body>

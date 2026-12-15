@@ -19,6 +19,12 @@
     .tariff-chip { background: #f8fafc; color: #163a5f; border: 1px solid #cbd5e1; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
     .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #163a5f; border-radius: 5px; padding: 7px 10px; margin-bottom: 7px; font-size: 0.80rem; line-height: 1.46; break-inside: avoid; page-break-inside: avoid; }
+    .recto-q-answer:last-child { margin-bottom: 0; }
+    .recto-q-head { margin-bottom: 4px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-prompt { color: #475569; font-weight: 600; }
+    .recto-q-body { color: #1e293b; }
     .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
     .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
     .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #163a5f; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
@@ -34,7 +40,7 @@
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr { break-inside: avoid; page-break-inside: avoid; }
       .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
@@ -130,9 +136,9 @@
       </div>
       
       <div class="stem-line">Complete the 3-city matrix, then explain on the lines below how rival capitals stayed connected in learning and trade despite political division.</div>
-      <table class="level-table"><thead><tr><th>Dimension</th><th>Abbasid Baghdad</th><th>Fatimid Cairo (969+)</th><th>Umayyad Córdoba (929–1031)</th></tr></thead><tbody><tr><td style="font-weight: 700;">Political Split</td><td>Caliphs lost army power to Buyids in 945</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">Books &amp; Learning</td><td>Pupil completes from notes</td><td>Founded Al-Azhar mosque &amp; college after 969</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">Trade &amp; Shared Networks</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Bought Baghdad books; Spanish paper workshops spread west</td></tr></tbody></table>
+      <table class="level-table"><thead><tr><th>Dimension</th><th>Abbasid Baghdad</th><th>Fatimid Cairo (969+)</th><th>Umayyad Córdoba (929–1031)</th></tr></thead><tbody><tr><td style="font-weight: 700;">Political Split</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
+<tr><td style="font-weight: 700;">Books &amp; Learning</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
+<tr><td style="font-weight: 700;">Trade &amp; Shared Networks</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr></tbody></table>
       
       
     </div>
@@ -244,7 +250,7 @@
       <table class="level-table"><thead><tr><th>Concentric Ring</th><th>Expected Historical Fallout</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Ring 1: Immediate Trade Relays &amp; Pax Mongolica (c. 900–1320)</td><td>Relay caravans, monsoon dhows, white silk bolts &amp; silver Mongol paiza passes [2.1–2.3].</td></tr>
 <tr><td style="width: 34%; font-weight: 800;">Ring 2: Diplomacy, Science &amp; World Maps (1154–1294)</td><td>Al-Idrisi (1154), Arabic Dioscorides (1224), and Rabban Bar Sauma meeting Edward I (1288) [2.2, 2.4–2.5].</td></tr>
 <tr><td style="width: 34%; font-weight: 800;">Ring 3: Unintended Shocks (1258 &amp; 1340s)</td><td>1258 Baghdad sack and 1340s Black Death spreading along merchant routes to 1348 England [2.3, 2.5].</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Audio-Tour Focus • Muhammad al-Idrisi (1154):</strong> Tabula Rogeriana (1154): Drawn by Andalusi Muslim geographer al-Idrisi for Christian King Roger II of Sicily, oriented South-at-top.<div style="margin-top: 3px; font-weight: 700;">Prompt: Using Al-Idrisi’s 1154 South-up map alongside Frankopan and Hansen above, explain why Eurocentric labels mislead—and whether a museum should keep or rename “The Silk Road”:</div></div>
+      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Audio-Tour Focus • Muhammad al-Idrisi (1154):</strong> “From the lands of the Arabs and the Somali coast come frankincense, ambergris, ivory, and pearls, brought in great merchant ships catching the seasonal monsoon winds to our harbours at Quanzhou.”<div style="margin-top: 3px; font-weight: 700;">Prompt: Using Zhao Rugua and Al-Idrisi’s 1154 South-up map beside Frankopan and Hansen above, why do Eurocentric labels mislead—and what should a museum name these routes?</div></div>
       
     </div>
       
@@ -357,11 +363,11 @@
       </div>
       
       <div class="stem-line">Compare how different groups experienced each stage of 1095–1099, test the Muslim disunity counterfactual, and audit Clermont against Mainz.</div>
-      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">1 · Nov 1095 Clermont &amp; May 1096 Mainz ([3.2–3.3])</td><td>What drew Western knights to march—and what sudden catastrophe struck communities along the Rhine?</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">2 · 1097–1098 Constantinople &amp; Antioch ([3.4])</td><td>How did Byzantine rulers react to the arriving Franks, and why did trust break down between them?</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">3 · 15 July 1099 Jerusalem &amp; Ascalon ([3.5])</td><td>Why did different eyewitnesses remember July 1099 in sharply opposing ways?</td></tr></tbody></table>
-      <div class="clue-box" style="margin-bottom: 0;">Seljuk–Fatimid Disunity Check ([3.1, 3.5]): If Muslim lords in Damascus, Aleppo, and Fatimid Cairo had united before 1098—or if Alexios I had never appealed to Rome—would the First Crusade have taken Jerusalem?</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Voices • Clermont (1095) vs Mainz (1096):</strong> Fulcher of Chartres (Clermont, 1095): “Aid your brothers living in the east... Christ commands it!” | Solomon bar Simson (Mainz, May 1096): “Emico, enemy of the Jews, came against the city gate... Look at what we suffer!”<div style="margin-top: 3px; font-weight: 700;">Prompt: Using both eyewitness voices and [3.2–3.3], explain why one campaign produced both ecstatic religious zeal and sudden civilian slaughter:</div></div>
+      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">1 · Nov 1095 Clermont &amp; May 1096 Mainz</td><td>What drew Western knights to march—and what sudden catastrophe struck communities along the Rhine?</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">2 · 1097–1098 Constantinople &amp; Antioch</td><td>How did Byzantine rulers react to the arriving Franks, and why did trust break down between them?</td></tr>
+<tr><td style="width: 34%; font-weight: 800;">3 · 15 July 1099 Jerusalem &amp; Ascalon</td><td>Why did different eyewitnesses remember July 1099 in sharply opposing ways?</td></tr></tbody></table>
+      <div class="clue-box" style="margin-bottom: 0;">If Muslim lords in Damascus, Aleppo, and Fatimid Cairo had united before 1098—or if Alexios I had never appealed to Rome—would the First Crusade have taken Jerusalem?</div>
+      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Voices • Clermont (1095) vs Mainz (1096):</strong> Fulcher of Chartres (Clermont, 1095): “Aid your brothers living in the east... Christ commands it!” | Solomon bar Simson (Mainz, May 1096): “Emico, enemy of the Jews, came against the city gate... Look at what we suffer!”<div style="margin-top: 3px; font-weight: 700;">Prompt: Using both eyewitness voices and your notes, explain why one campaign produced both ecstatic religious zeal and sudden civilian slaughter:</div></div>
       
     </div>
       
@@ -471,7 +477,7 @@
       <div class="stem-line">Audit both historians below against 1099–1291 evidence, then test the Luttrell Psalter duel myth and Shajar al-Durr’s 1250 coin.</div>
       <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 700;">The Traditional View (1950s)<div style="font-weight: 600; color: #475569; margin-top: 2px;">Steven Runciman, A History of the Crusades (1951–54)</div></td><td>“Holy War was nothing more than a long act of intolerance in the name of God... Frankish knights and Muslim warriors stood locked in tragic, bitter clash across a gulf of hatred.”</td></tr>
 <tr><td style="width: 30%; font-weight: 700;">The Modern View (2014)<div style="font-weight: 600; color: #475569; margin-top: 2px;">Paul M. Cobb, The Race for Paradise (2014)</div></td><td>“Muslims and Franks fought fierce wars yet also forged shared customs ports, medical exchanges, local alliances, and routine hudna truces—with Saladin fighting Muslim rivals far longer than Crusaders.”</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Myth-Buster • Luttrell Psalter (c. 1325–40):</strong> Luttrell Psalter (c. 1325–40): Invented English storybook joust between King Richard I and Sultan Saladin.<div style="margin-top: 3px; font-weight: 700;">Prompt: Why did later artists invent this face-to-face duel when [4.4] shows Richard and Saladin never met—and what does Shajar al-Durr’s 1250 dinar [4.5] add to Outremer’s end?</div></div>
+      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Witnesses • Ibn Jubayr (1184) &amp; Luttrell Myth (Source D QR):</strong> “One of the most astonishing things is that Muslim caravans pass safely into Frankish lands while soldiers fight elsewhere... Christian customs clerks at Acre write their accounts politely in Arabic.”<div style="margin-top: 3px; font-weight: 700;">Prompt: How do Ibn Jubayr’s 1184 observations (above) and the invented Luttrell duel (QR) test Runciman’s claim of total hatred against Cobb’s view?</div></div>
       
     </div>
       
@@ -583,10 +589,10 @@
         <span class="tariff-chip">CENTREPIECE SOURCE HALO &amp; EYEWITNESS AUDIT</span>
       </div>
       
-      <div class="stem-line">Using three distinct pieces of evidence from [5.1–5.4], what does Mali reveal about power, faith, and craft beyond royal gold?</div>
+      <div class="stem-line">Using three distinct pieces of evidence from your notes, what does Mali reveal about power, faith, and craft beyond royal gold?</div>
       <div class="clue-box" style="margin-bottom: 6px;">
         <strong>Centrepiece Source:</strong> Catalan Atlas Detail (c. 1375): Mansa Musa drawn in Mallorca over 35 years after his death (BnF, Public Domain).
-        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>1. Gold Crown &amp; Orb:</strong> Painted in 1375 Mallorca—how does it feed European clichés?</li><li><strong>2. Silk Robes &amp; Sahara Rider:</strong> What Nile &amp; Maghribi trade links [5.2–5.3] appear?</li><li><strong>3. Left Outside the Frame:</strong> What vital parts of Mali’s economy, builders, and oral traditions [5.1–5.4] did the painter leave out?</li></ul>
+        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>1. Gold Crown &amp; Orb:</strong> Painted in 1375 Mallorca—what European cliché about Africa does it feed?</li><li><strong>2. Silk Robes &amp; Rider:</strong> Which desert and Nile trade connections appear in the painter’s scene?</li><li><strong>3. Outside the Frame:</strong> Which parts of Mali’s builders, faith, and oral history are left unseen?</li></ul>
       </div>
       
       
@@ -697,10 +703,10 @@
       </div>
       
       <div class="stem-line">Trace the trade networks across Afro-Eurasia, weigh Africa’s urban centres against Europe before 1500, and answer using Fra Mauro and Oba Ozolua.</div>
-      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody><tr><td style="width: 26%; font-weight: 800;">Great Zimbabwe &amp; Kilwa [6.1]</td><td>Identify concrete evidence of southern and eastern African architecture, wealth, or oceanic trade.</td></tr>
-<tr><td style="width: 26%; font-weight: 800;">Songhai &amp; Timbuktu [6.2]</td><td>Identify key rulers and how they built military and scholarly power along the Niger.</td></tr>
-<tr><td style="width: 26%; font-weight: 800;">Kingdom of Benin &amp; Europe [6.3–6.4]</td><td>Identify how Benin traded and conducted diplomacy with Europe on equal terms.</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Audio-Tour Contrast • Psalter (1265) vs Fra Mauro (1450):</strong> London Psalter Map (c. 1265, Jerusalem centred) vs Fra Mauro’s 1450 Venetian map [6.4] putting South on top.<div style="margin-top: 3px; font-weight: 700;">Prompt: Why does moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) and 1485 Benin diplomacy prove the world had “multiple centres” [6.5] before 1500?</div></div>
+      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody><tr><td style="width: 26%; font-weight: 800;">Great Zimbabwe &amp; Kilwa</td><td>Identify concrete evidence of southern and eastern African architecture, wealth, or oceanic trade.</td></tr>
+<tr><td style="width: 26%; font-weight: 800;">Songhai &amp; Timbuktu</td><td>Identify key rulers and how they built military and scholarly power along the Niger.</td></tr>
+<tr><td style="width: 26%; font-weight: 800;">Kingdom of Benin &amp; Europe</td><td>Identify how Benin traded and conducted diplomacy with Europe on equal terms.</td></tr></tbody></table>
+      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Voice &amp; Map Tour • Oba Ozolua (1485) &amp; Psalter vs Fra Mauro:</strong> “The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”<div style="margin-top: 3px; font-weight: 700;">Prompt: How do Oba Ozolua’s 1485 Lisbon embassy and moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) prove the world had “multiple centres” before 1500?</div></div>
       
     </div>
       

@@ -279,7 +279,7 @@
         "check": "At [5.3] Bloody Sunday (7 Mar 1965), federal law promised equal citizenship yet state troopers gas-bombed and beat John Lewis and Amelia Boynton in full view of cameras—a 5-point gulf."
       },
       "bottomSource": {
-        "hint": "Contrast armed gas-masked Alabama state troopers in the foreground against unarmed churchgoers in Sunday coats.",
+        "hint": "Use John Lewis on Bloody Sunday (Source C) alongside Fannie Lou Hamer (1964) and Selma Bridge [5.2–5.4].",
         "check": "The sharp visual clash between armed state power and dignified unarmed marchers shocked millions on evening TV, forcing LBJ and Congress to pass the 1965 Voting Rights Act immediately."
       }
     },
@@ -365,11 +365,11 @@
       "columns": [
         {
           "key": "s1",
-          "label": "US Influence View (A)"
+          "label": "Stephen Tuck (2014)"
         },
         {
           "key": "s2",
-          "label": "British & Global Roots (B)"
+          "label": "Kennetta Hammond Perry (2015)"
         }
       ],
       "rows": [
@@ -407,8 +407,8 @@
         "check": "'Two-Way Exchange' fits best: British pioneers brought home-grown anti-colonial organisation against an unwritten colour bar while borrowing boycotts and solidarity from US leaders."
       },
       "bottomSource": {
-        "hint": "Read the May 1963 students' 'NO COLOUR BAR' banners alongside Bristol's local boycott and Montgomery tactics [7.2, 7.5].",
-        "check": "'No Colour Bar' targets a specifically British unwritten ban (View B), yet marching behind a local bus boycott borrowed Montgomery's peaceful economic pressure (View A)."
+        "hint": "Read Paul Stephenson's 1963 testimony (Source A) alongside the Bristol March (1963) and Montgomery links [7.2, 7.5].",
+        "check": "Stephenson directly cited Montgomery and Rosa Parks (supporting Tuck) while uniting Caribbean, Asian, and local Bristol allies against Britain's unwritten colour bar (supporting Perry)."
       }
     }
   }

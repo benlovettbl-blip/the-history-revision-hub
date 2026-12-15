@@ -336,12 +336,12 @@
     .footer-page-num { font-weight: 800; white-space: nowrap; font-size: 7.2pt; }
 
     /* Shared Tables: Closed Bottom Rule on EVERY Row (Zero Dangling Vertical Dividers) */
-    .core-table { width: 100%; border-collapse: collapse; font-size: 9.1pt; line-height: 1.3; }
+    .core-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 9.1pt; line-height: 1.3; }
     .core-table thead tr { background: #f1f5f9; border-bottom: 1.3px solid #000000; }
     .core-table tbody tr { border-bottom: 1.1px solid #000000; }
-    .core-table th, .core-table td { border-right: 1px solid #000000; padding: 3.5px 6px; vertical-align: top; text-align: left; }
+    .core-table th, .core-table td { border-right: 1px solid #000000; padding: 3.5px 4.5px; vertical-align: top; text-align: left; }
     .core-table th:last-child, .core-table td:last-child { border-right: none; }
-    .core-table td.line-cell { padding: 1px 6px 0 6px; vertical-align: bottom; }
+    .core-table td.line-cell { padding: 0 4.5px; vertical-align: bottom; }
     .core-table td.line-cell .wb-ruled-line:last-child { border-bottom: none; }
 
     .core-step-head {
@@ -1828,7 +1828,7 @@
         
       <div style="margin-bottom: 4px; flex-shrink: 0;">
         <div class="core-step-head">Step 1 • Open Causation Web (Annotate Around &amp; Link With Your Own Arrows)</div>
-        <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 4px;">Annotate around these four turning points from your notes, then draw labelled arrows explaining how trade, battle, and steam factories depended on each other:</div>
+        <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 4px;">Annotate around these four turning points from your Lesson Notes, then draw labelled arrows explaining how trade, battle, and steam factories depended on each other:</div>
         <div style="position: relative; height: 62mm; width: 100%; margin: 2px 0;">
           
                 <div data-pupil-text="true" style="position: absolute; left: 2%; top: 3mm; max-width: 44%; border-bottom: 1.5px solid #000000; background: transparent; padding: 0 2px 2px 0; font-size: 9.4pt; font-weight: 900; line-height: 1.24; color: #000000;">
@@ -2123,7 +2123,7 @@
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 34mm;">Economic Shift</th>
+              <th style="width: 26mm;">Economic Shift</th>
               <th>1650–1700 Mughal Workshop</th>
               <th>1721–1765 Calico Acts &amp; Diwani</th>
               <th>1800–1850 Mills &amp; Tariff Wall</th>
@@ -2132,40 +2132,22 @@
           <tbody>
             
               <tr>
-                <td style="font-weight: 900; font-size: 9.1pt;">Control of Cloth &amp; Taxes</td>
-                <td class="" style="font-weight: 700;">
-                  <strong>Starter:</strong> Mughal Bengal &amp; Gujarat (&gt;25% world cloth; Dhaka muslin)
-                </td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
+                <td style="font-weight: 900; font-size: 9.0pt;">Control of Cloth &amp; Taxes</td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
-                <td style="font-weight: 900; font-size: 9.1pt;">Prices, Silver &amp; Tariffs</td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
+                <td style="font-weight: 900; font-size: 9.0pt;">Prices, Silver &amp; Tariffs</td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
-                <td style="font-weight: 900; font-size: 9.1pt;">Impact on Weavers</td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
-                <td class="line-cell" style="">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
+                <td style="font-weight: 900; font-size: 9.0pt;">Impact on Weavers</td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
           </tbody>
         </table>
@@ -2443,11 +2425,11 @@
           </div>
       </div>
 
-      <div style="border-top: 2px solid #000000; padding-top: 4px; margin-bottom: 4px;">
-        <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;">
+      <div style="border-top: 2px solid #000000; padding-top: 4px; flex: 1; min-height: 0; display: flex; flex-direction: column;">
+        <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 2px;">
           <div style="flex: 1; min-width: 0;">
-            <div class="core-step-head" style="margin-bottom: 2px;">Step 3 • Scale &amp; Limits Check (Test Both Sides Using your notes &amp; Rebellion Map QR)</div>
-            <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 1px;">Weigh wider long-term triggers and regional resistance in your notes against the rising’s geographic limits and Crown aftermath:</div>
+            <div class="core-step-head" style="margin-bottom: 2px;">Step 3 • Scale &amp; Limits Check (Test Both Sides With the 1857–59 Map QR)</div>
+            <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 1px;">Weigh wider long-term triggers and regional resistance in your Lesson Notes against the rising’s geographic limits and Crown aftermath:</div>
             <div data-pupil-text="true" style="font-size: 9.0pt; font-style: italic; color: #000000;">Inspect on Class Whiteboard or scan at home</div>
           </div>
           
@@ -2456,25 +2438,8 @@
       <div class="core-qr-lbl">1857–59 Map</div>
     </div>
         </div>
-        <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
+        <div class="wb-ruled-stack" data-auto-fill-lines="true"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
       </div>
-
-      
-    <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px;">
-      <div data-pupil-text="true" class="core-pupil-copy" style="padding: 2px 0 0 0;">
-               <strong>Choose Your Best Evidence:</strong> Pick ONE fact from p. 6 proving 1857 was wider than cartridges, and ONE detail showing its geographic or military limits.
-             </div>
-      <div data-pupil-text="true" class="core-pupil-copy" style="border-left: 3px solid #000000; padding: 2px 8px; font-weight: 700;">
-               Partner Check: Decide whether “sepoy mutiny” or “war of resistance” better fits both sources and defend your choice in 20 seconds.
-             </div>
-      <div style="padding: 2px 0 0 0;">
-        <div data-pupil-text="true" style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; font-weight: 900; line-height: 1.25; color: #000000; margin-bottom: 1px;">
-          My Core Argument: Why did 1857 escalate beyond a barracks mutiny, and how did direct Crown rule reshape British governance?
-        </div>
-        <div class="wb-ruled-stack" data-auto-fill-lines="true"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-      </div>
-    </div>
-    
       </div>
       <div class="page-footer-strip"><span class="footer-quip">Enquiry 3: Keep Page 6 open beside this task.</span><span class="footer-page-num">HistoryStep &bull; Page 7 of 20</span></div>
     </div>
@@ -2695,8 +2660,8 @@
         <div class="core-step-head">Step 1 • Scramble for Africa &amp; Resistance Map (1879–1914)</div>
         <div data-pupil-text="true" class="core-pupil-copy" style="font-weight: 700; margin-bottom: 2px;">Mark three major centres of African resistance from your notes alongside European coastal-to-inland claims.</div>
         <div style="width: 100%; overflow: hidden;">
-          <div style="width: 100%; max-height: 55mm; display: flex; justify-content: center;">
-            <svg style="width: 100%; height: 54mm; display: block;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 285" width="700" height="285">
+          <div style="width: 100%; max-height: 51mm; display: flex; justify-content: center;">
+            <svg style="width: 100%; height: 50mm; display: block;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 285" width="700" height="285">
   <style>svg g { opacity: 1 !important; }</style>
   <rect x="0" y="0" width="700" height="285" fill="#ffffff" stroke="none"/>
   <path d="M93.4,284L88.3,270.2L79.9,236.3L75.0,202.6L73.4,168.9L75.0,135.3L79.9,101.5L88.3,67.6L100.6,34.0L116.8,1.6L117.2,1M309.2,284L307.0,236.3L306.0,168.9L307.0,101.5L310.1,34.0L313.0,1M524.7,284L528.2,270.2L534.1,236.3L537.5,202.6L538.6,168.9L537.5,135.3L534.1,101.5L528.2,67.6L519.6,34.0L508.3,1.6L508.0,1M1,168.9L2.3,168.9L8.8,168.9L15.3,168.9L21.7,168.9L28.2,168.9L34.6,168.9L41.1,168.9L47.6,168.9L54.0,168.9L60.5,168.9L66.9,168.9L73.4,168.9L79.9,168.9L86.3,168.9L92.8,168.9L99.3,168.9L105.7,168.9L112.2,168.9L118.6,168.9L125.1,168.9L131.6,168.9L138.0,168.9L144.5,168.9L150.9,168.9L157.4,168.9L163.9,168.9L170.3,168.9L176.8,168.9L183.2,168.9L189.7,168.9L196.2,168.9L202.6,168.9L209.1,168.9L215.6,168.9L222.0,168.9L228.5,168.9L234.9,168.9L241.4,168.9L247.9,168.9L254.3,168.9L260.8,168.9L267.2,168.9L273.7,168.9L280.2,168.9L286.6,168.9L293.1,168.9L299.6,168.9L306.0,168.9L312.5,168.9L318.9,168.9L325.4,168.9L331.9,168.9L338.3,168.9L344.8,168.9L351.2,168.9L357.7,168.9L364.2,168.9L370.6,168.9L377.1,168.9L383.5,168.9L390.0,168.9L396.5,168.9L402.9,168.9L409.4,168.9L415.9,168.9L422.3,168.9L428.8,168.9L435.2,168.9L441.7,168.9L448.2,168.9L454.6,168.9L461.1,168.9L467.5,168.9L474.0,168.9L480.5,168.9L486.9,168.9L493.4,168.9L499.9,168.9L506.3,168.9L512.8,168.9L519.2,168.9L525.7,168.9L532.2,168.9L538.6,168.9L545.1,168.9L551.5,168.9L558.0,168.9L564.5,168.9L570.9,168.9L577.4,168.9L583.8,168.9L590.3,168.9L596.8,168.9L603.2,168.9L609.7,168.9L616.2,168.9L622.6,168.9L629.1,168.9L635.5,168.9L642.0,168.9L648.5,168.9L654.9,168.9L661.4,168.9L667.8,168.9L674.3,168.9L680.8,168.9L687.2,168.9L693.7,168.9L699,168.9M1,10.5L2.3,8.7L9.1,1M1,46.5L7.5,34.0L24.4,8.7L30.8,1M21.4,284L16.5,273.9L5.2,240.1L1,218.9M1,117.1L1.6,112.8L8.4,86.4L18.1,60.1L30.7,34.0L46.5,8.7L52.4,1M45.4,284L40.8,273.9L30.4,240.1L24.1,206.3L21.7,172.6L23.2,139.0L27.1,112.8L33.4,86.4L42.3,60.1L54.0,34.0L68.6,8.7L74.1,1M69.3,284L65.2,273.9L55.5,240.1L49.7,206.3L47.6,172.6L49.0,139.0L52.5,112.8L58.3,86.4L66.5,60.1L77.3,34.0L90.8,8.7L95.8,1M117.3,284L113.8,273.9L105.8,240.1L101.1,206.3L99.3,172.6L100.4,139.0L103.3,112.8L108.1,86.4L114.9,60.1L123.9,34.0L135.0,8.7L139.2,1M141.2,284L138.2,273.9L131.0,240.1L126.7,206.3L125.1,172.6L126.1,139.0L128.7,112.8L133.0,86.4L139.1,60.1L147.2,34.0L157.1,8.7L160.9,1M165.2,284L162.5,273.9L156.2,240.1L152.4,206.3L151.0,172.6L151.9,139.0L154.2,112.8L158.0,86.4L163.4,60.1L170.4,34.0L179.2,8.7L182.6,1M189.2,284L186.8,273.9L181.3,240.1L178.0,206.3L176.8,172.6L177.6,139.0L182.9,86.4L187.6,60.1L193.7,34.0L201.4,8.7L204.2,1M213.1,284L211.1,273.9L206.5,240.1L203.7,206.3L202.6,172.6L203.3,139.0L207.8,86.4L217.0,34.0L223.5,8.7L225.9,1M237.1,284L235.5,273.9L231.6,240.1L229.3,206.3L229.0,139.0L232.7,86.4L240.3,34.0L248.0,1M261.1,284L259.8,273.9L255.0,206.3L254.8,139.0L257.7,86.4L263.6,34.0L269.6,1M285.2,284L284.1,273.9L280.7,206.3L280.5,139.0L282.6,86.4L286.8,34.0L291.2,1M333.0,284L332.8,273.9L332.0,206.3L331.9,139.0L332.4,86.4L333.4,34.0L334.4,1M356.9,284L357.1,273.9L357.6,206.3L357.7,139.0L357.3,86.4L356.7,34.0L356.0,1M380.8,284L381.4,273.9L383.3,206.3L383.4,139.0L382.3,86.4L380.0,34.0L377.6,1M404.7,284L405.8,273.9L408.9,206.3L409.1,139.0L407.2,86.4L403.2,34.0L399.2,1M428.9,284L430.1,273.9L434.6,206.3L434.8,139.0L432.1,86.4L426.5,34.0L420.8,1M452.8,284L454.4,273.9L458.1,240.1L460.3,206.3L460.6,139.0L457.0,86.4L449.8,34.0L442.4,1M476.8,284L478.7,273.9L483.2,240.1L485.9,206.3L486.9,172.6L486.3,139.0L481.9,86.4L473.1,34.0L464.0,1M500.8,284L503.1,273.9L508.4,240.1L511.6,206.3L512.8,172.6L512.0,139.0L506.9,86.4L502.3,60.1L496.4,34.0L488.9,8.7L486.2,1M548.7,284L551.7,273.9L558.7,240.1L562.9,206.3L564.4,172.6L563.5,139.0L560.9,112.8L556.7,86.4L550.8,60.1L542.9,34.0L533.2,8.7L529.5,1M572.7,284L576.0,273.9L583.9,240.1L588.5,206.3L590.3,172.6L589.2,139.0L586.3,112.8L581.6,86.4L575.0,60.1L566.2,34.0L555.3,8.7L551.2,1M596.6,284L600.4,273.9L609.0,240.1L614.2,206.3L616.1,172.6L614.9,139.0L611.7,112.8L606.5,86.4L599.2,60.1L589.5,34.0L577.4,8.7L572.9,1M620.6,284L624.7,273.9L634.2,240.1L639.9,206.3L642.0,172.6L640.6,139.0L637.2,112.8L631.5,86.4L623.4,60.1L612.8,34.0L599.6,8.7L594.6,1M644.6,284L649.0,273.9L659.3,240.1L665.5,206.3L667.8,172.6L666.4,139.0L662.6,112.8L656.4,86.4L647.6,60.1L636.0,34.0L621.7,8.7L616.3,1M668.6,284L673.3,273.9L684.5,240.1L691.2,206.3L693.7,172.6L692.1,139.0L688.0,112.8L681.3,86.4L671.8,60.1L659.3,34.0L643.8,8.7L638.0,1M692.5,284L697.7,273.9L699,270.3M699,67.7L696.0,60.1L682.6,34.0L665.9,8.7L659.6,1M699,24.2L688.0,8.7L681.3,1M1,258.9L4.7,258.9L10.9,258.9L17.1,258.9L23.3,258.9L29.5,258.9L35.6,258.9L41.8,258.9L48.0,258.9L54.2,258.9L60.4,258.9L66.6,258.9L72.7,258.9L78.9,258.9L85.1,258.9L91.3,258.9L97.5,258.9L103.7,258.9L109.9,258.9L116.0,258.9L122.2,258.9L128.4,258.9L134.6,258.9L140.8,258.9L147.0,258.9L153.2,258.9L159.3,258.9L165.5,258.9L171.7,258.9L177.9,258.9L184.1,258.9L190.3,258.9L196.4,258.9L202.6,258.9L208.8,258.9L215.0,258.9L221.2,258.9L227.4,258.9L233.6,258.9L239.7,258.9L245.9,258.9L252.1,258.9L258.3,258.9L264.5,258.9L270.7,258.9L276.9,258.9L283.0,258.9L289.2,258.9L295.4,258.9L301.6,258.9L307.8,258.9L314.0,258.9L320.2,258.9L326.3,258.9L332.5,258.9L338.7,258.9L344.9,258.9L351.1,258.9L357.3,258.9L363.4,258.9L369.6,258.9L375.8,258.9L382.0,258.9L388.2,258.9L394.4,258.9L400.6,258.9L406.7,258.9L412.9,258.9L419.1,258.9L425.3,258.9L431.5,258.9L437.7,258.9L443.9,258.9L450.0,258.9L456.2,258.9L462.4,258.9L468.6,258.9L474.8,258.9L481.0,258.9L487.2,258.9L493.3,258.9L499.5,258.9L505.7,258.9L511.9,258.9L518.1,258.9L524.3,258.9L530.4,258.9L536.6,258.9L542.8,258.9L549.0,258.9L555.2,258.9L561.4,258.9L567.6,258.9L573.7,258.9L579.9,258.9L586.1,258.9L592.3,258.9L598.5,258.9L604.7,258.9L610.9,258.9L617.0,258.9L623.2,258.9L629.4,258.9L635.6,258.9L641.8,258.9L648.0,258.9L654.1,258.9L660.3,258.9L666.5,258.9L672.7,258.9L678.9,258.9L685.1,258.9L691.3,258.9L697.4,258.9L699,258.9M1,228.8L2.4,228.8L8.8,228.8L15.1,228.8L21.5,228.8L27.8,228.8L34.1,228.8L40.5,228.8L46.8,228.8L53.2,228.8L59.5,228.8L65.9,228.8L72.2,228.8L78.5,228.8L84.9,228.8L91.2,228.8L97.6,228.8L103.9,228.8L110.2,228.8L116.6,228.8L122.9,228.8L129.3,228.8L135.6,228.8L141.9,228.8L148.3,228.8L154.6,228.8L161.0,228.8L167.3,228.8L173.6,228.8L180.0,228.8L186.3,228.8L192.7,228.8L199.0,228.8L205.3,228.8L211.7,228.8L218.0,228.8L224.4,228.8L230.7,228.8L237.0,228.8L243.4,228.8L249.7,228.8L256.1,228.8L262.4,228.8L268.7,228.8L275.1,228.8L281.4,228.8L287.8,228.8L294.1,228.8L300.4,228.8L306.8,228.8L313.1,228.8L319.5,228.8L325.8,228.8L332.1,228.8L338.5,228.8L344.8,228.8L351.2,228.8L357.5,228.8L363.9,228.8L370.2,228.8L376.5,228.8L382.9,228.8L389.2,228.8L395.6,228.8L401.9,228.8L408.2,228.8L414.6,228.8L420.9,228.8L427.3,228.8L433.6,228.8L439.9,228.8L446.3,228.8L452.6,228.8L459.0,228.8L465.3,228.8L471.6,228.8L478.0,228.8L484.3,228.8L490.7,228.8L497.0,228.8L503.3,228.8L509.7,228.8L516.0,228.8L522.4,228.8L528.7,228.8L535.0,228.8L541.4,228.8L547.7,228.8L554.1,228.8L560.4,228.8L566.7,228.8L573.1,228.8L579.4,228.8L585.8,228.8L592.1,228.8L598.4,228.8L604.8,228.8L611.1,228.8L617.5,228.8L623.8,228.8L630.1,228.8L636.5,228.8L642.8,228.8L649.2,228.8L655.5,228.8L661.9,228.8L668.2,228.8L674.5,228.8L680.9,228.8L687.2,228.8L693.6,228.8L699,228.8M1,198.8L3.9,198.8L10.4,198.8L16.8,198.8L23.2,198.8L29.7,198.8L36.1,198.8L42.5,198.8L49.0,198.8L55.4,198.8L61.8,198.8L68.2,198.8L74.7,198.8L81.1,198.8L87.5,198.8L94.0,198.8L100.4,198.8L106.8,198.8L113.3,198.8L119.7,198.8L126.1,198.8L132.6,198.8L139.0,198.8L145.4,198.8L151.9,198.8L158.3,198.8L164.7,198.8L171.1,198.8L177.6,198.8L184.0,198.8L190.4,198.8L196.9,198.8L203.3,198.8L209.7,198.8L216.2,198.8L222.6,198.8L229.0,198.8L235.5,198.8L241.9,198.8L248.3,198.8L254.8,198.8L261.2,198.8L267.6,198.8L274.0,198.8L280.5,198.8L286.9,198.8L293.3,198.8L299.8,198.8L306.2,198.8L312.6,198.8L319.1,198.8L325.5,198.8L331.9,198.8L338.4,198.8L344.8,198.8L351.2,198.8L357.7,198.8L364.1,198.8L370.5,198.8L377,198.8L383.4,198.8L389.8,198.8L396.2,198.8L402.7,198.8L409.1,198.8L415.5,198.8L422.0,198.8L428.4,198.8L434.8,198.8L441.3,198.8L447.7,198.8L454.1,198.8L460.6,198.8L467.0,198.8L473.4,198.8L479.9,198.8L486.3,198.8L492.7,198.8L499.1,198.8L505.6,198.8L512.0,198.8L518.4,198.8L524.9,198.8L531.3,198.8L537.7,198.8L544.2,198.8L550.6,198.8L557.0,198.8L563.5,198.8L569.9,198.8L576.3,198.8L582.8,198.8L589.2,198.8L595.6,198.8L602.0,198.8L608.5,198.8L614.9,198.8L621.3,198.8L627.8,198.8L634.2,198.8L640.6,198.8L647.1,198.8L653.5,198.8L659.9,198.8L666.4,198.8L672.8,198.8L679.2,198.8L685.7,198.8L692.1,198.8L698.5,198.8L699,198.8M1,139.0L3.9,139.0L10.4,139.0L16.8,139.0L23.2,139.0L29.7,139.0L36.1,139.0L42.5,139.0L49.0,139.0L55.4,139.0L61.8,139.0L68.2,139.0L74.7,139.0L81.1,139.0L87.5,139.0L94.0,139.0L100.4,139.0L106.8,139.0L113.3,139.0L119.7,139.0L126.1,139.0L132.6,139.0L139.0,139.0L145.4,139.0L151.9,139.0L158.3,139.0L164.7,139.0L171.1,139.0L177.6,139.0L184.0,139.0L190.4,139.0L196.9,139.0L203.3,139.0L209.7,139.0L216.2,139.0L222.6,139.0L229.0,139.0L235.5,139.0L241.9,139.0L248.3,139.0L254.8,139.0L261.2,139.0L267.6,139.0L274.0,139.0L280.5,139.0L286.9,139.0L293.3,139.0L299.8,139.0L306.2,139.0L312.6,139.0L319.1,139.0L325.5,139.0L331.9,139.0L338.4,139.0L344.8,139.0L351.2,139.0L357.7,139.0L364.1,139.0L370.5,139.0L377,139.0L383.4,139.0L389.8,139.0L396.2,139.0L402.7,139.0L409.1,139.0L415.5,139.0L422.0,139.0L428.4,139.0L434.8,139.0L441.3,139.0L447.7,139.0L454.1,139.0L460.6,139.0L467.0,139.0L473.4,139.0L479.9,139.0L486.3,139.0L492.7,139.0L499.1,139.0L505.6,139.0L512.0,139.0L518.4,139.0L524.9,139.0L531.3,139.0L537.7,139.0L544.2,139.0L550.6,139.0L557.0,139.0L563.5,139.0L569.9,139.0L576.3,139.0L582.8,139.0L589.2,139.0L595.6,139.0L602.0,139.0L608.5,139.0L614.9,139.0L621.3,139.0L627.8,139.0L634.2,139.0L640.6,139.0L647.1,139.0L653.5,139.0L659.9,139.0L666.4,139.0L672.8,139.0L679.2,139.0L685.7,139.0L692.1,139.0L698.5,139.0L699,139.0M1,109.0L2.4,109.0L8.8,109.0L15.1,109.0L21.5,109.0L27.8,109.0L34.1,109.0L40.5,109.0L46.8,109.0L53.2,109.0L59.5,109.0L65.9,109.0L72.2,109.0L78.5,109.0L84.9,109.0L91.2,109.0L97.6,109.0L103.9,109.0L110.2,109.0L116.6,109.0L122.9,109.0L129.3,109.0L135.6,109.0L141.9,109.0L148.3,109.0L154.6,109.0L161.0,109.0L167.3,109.0L173.6,109.0L180.0,109.0L186.3,109.0L192.7,109.0L199.0,109.0L205.3,109.0L211.7,109.0L218.0,109.0L224.4,109.0L230.7,109.0L237.0,109.0L243.4,109.0L249.7,109.0L256.1,109.0L262.4,109.0L268.7,109.0L275.1,109.0L281.4,109.0L287.8,109.0L294.1,109.0L300.4,109.0L306.8,109.0L313.1,109.0L319.5,109.0L325.8,109.0L332.1,109.0L338.5,109.0L344.8,109.0L351.2,109.0L357.5,109.0L363.9,109.0L370.2,109.0L376.5,109.0L382.9,109.0L389.2,109.0L395.6,109.0L401.9,109.0L408.2,109.0L414.6,109.0L420.9,109.0L427.3,109.0L433.6,109.0L439.9,109.0L446.3,109.0L452.6,109.0L459.0,109.0L465.3,109.0L471.6,109.0L478.0,109.0L484.3,109.0L490.7,109.0L497.0,109.0L503.3,109.0L509.7,109.0L516.0,109.0L522.4,109.0L528.7,109.0L535.0,109.0L541.4,109.0L547.7,109.0L554.1,109.0L560.4,109.0L566.7,109.0L573.1,109.0L579.4,109.0L585.8,109.0L592.1,109.0L598.4,109.0L604.8,109.0L611.1,109.0L617.5,109.0L623.8,109.0L630.1,109.0L636.5,109.0L642.8,109.0L649.2,109.0L655.5,109.0L661.9,109.0L668.2,109.0L674.5,109.0L680.9,109.0L687.2,109.0L693.6,109.0L699,109.0M1,78.9L4.7,78.9L10.9,78.9L17.1,78.9L23.3,78.9L29.5,78.9L35.6,78.9L41.8,78.9L48.0,78.9L54.2,78.9L60.4,78.9L66.6,78.9L72.7,78.9L78.9,78.9L85.1,78.9L91.3,78.9L97.5,78.9L103.7,78.9L109.9,78.9L116.0,78.9L122.2,78.9L128.4,78.9L134.6,78.9L140.8,78.9L147.0,78.9L153.2,78.9L159.3,78.9L165.5,78.9L171.7,78.9L177.9,78.9L184.1,78.9L190.3,78.9L196.4,78.9L202.6,78.9L208.8,78.9L215.0,78.9L221.2,78.9L227.4,78.9L233.6,78.9L239.7,78.9L245.9,78.9L252.1,78.9L258.3,78.9L264.5,78.9L270.7,78.9L276.9,78.9L283.0,78.9L289.2,78.9L295.4,78.9L301.6,78.9L307.8,78.9L314.0,78.9L320.2,78.9L326.3,78.9L332.5,78.9L338.7,78.9L344.9,78.9L351.1,78.9L357.3,78.9L363.4,78.9L369.6,78.9L375.8,78.9L382.0,78.9L388.2,78.9L394.4,78.9L400.6,78.9L406.7,78.9L412.9,78.9L419.1,78.9L425.3,78.9L431.5,78.9L437.7,78.9L443.9,78.9L450.0,78.9L456.2,78.9L462.4,78.9L468.6,78.9L474.8,78.9L481.0,78.9L487.2,78.9L493.3,78.9L499.5,78.9L505.7,78.9L511.9,78.9L518.1,78.9L524.3,78.9L530.4,78.9L536.6,78.9L542.8,78.9L549.0,78.9L555.2,78.9L561.4,78.9L567.6,78.9L573.7,78.9L579.9,78.9L586.1,78.9L592.3,78.9L598.5,78.9L604.7,78.9L610.9,78.9L617.0,78.9L623.2,78.9L629.4,78.9L635.6,78.9L641.8,78.9L648.0,78.9L654.1,78.9L660.3,78.9L666.5,78.9L672.7,78.9L678.9,78.9L685.1,78.9L691.3,78.9L697.4,78.9L699,78.9M1,48.9L5.2,48.9L11.2,48.9L17.2,48.9L23.1,48.9L29.1,48.9L35.0,48.9L41.0,48.9L47.0,48.9L52.9,48.9L58.9,48.9L64.8,48.9L70.8,48.9L76.8,48.9L82.7,48.9L88.7,48.9L94.7,48.9L100.6,48.9L106.6,48.9L112.5,48.9L118.5,48.9L124.5,48.9L130.4,48.9L136.4,48.9L142.3,48.9L148.3,48.9L154.3,48.9L160.2,48.9L166.2,48.9L172.1,48.9L178.1,48.9L184.1,48.9L190.0,48.9L196.0,48.9L201.9,48.9L207.9,48.9L213.9,48.9L219.8,48.9L225.8,48.9L231.7,48.9L237.7,48.9L243.7,48.9L249.6,48.9L255.6,48.9L261.5,48.9L267.5,48.9L273.5,48.9L279.4,48.9L285.4,48.9L291.3,48.9L297.3,48.9L303.3,48.9L309.2,48.9L315.2,48.9L321.1,48.9L327.1,48.9L333.1,48.9L339.0,48.9L345.0,48.9L350.9,48.9L356.9,48.9L362.9,48.9L368.8,48.9L374.8,48.9L380.7,48.9L386.7,48.9L392.7,48.9L398.6,48.9L404.6,48.9L410.5,48.9L416.5,48.9L422.5,48.9L428.4,48.9L434.4,48.9L440.3,48.9L446.3,48.9L452.3,48.9L458.2,48.9L464.2,48.9L470.1,48.9L476.1,48.9L482.1,48.9L488.0,48.9L494.0,48.9L499.9,48.9L505.9,48.9L511.9,48.9L517.8,48.9L523.8,48.9L529.8,48.9L535.7,48.9L541.7,48.9L547.6,48.9L553.6,48.9L559.6,48.9L565.5,48.9L571.5,48.9L577.4,48.9L583.4,48.9L589.4,48.9L595.3,48.9L601.3,48.9L607.2,48.9L613.2,48.9L619.2,48.9L625.1,48.9L631.1,48.9L637.0,48.9L643.0,48.9L649.0,48.9L654.9,48.9L660.9,48.9L666.8,48.9L672.8,48.9L678.8,48.9L684.7,48.9L690.7,48.9L696.6,48.9L699,48.9M1,19.4L5.4,19.4L11.1,19.4L16.7,19.4L22.4,19.4L28.1,19.4L33.7,19.4L39.4,19.4L45.0,19.4L50.7,19.4L56.4,19.4L62.0,19.4L67.7,19.4L73.4,19.4L79.0,19.4L84.7,19.4L90.3,19.4L96.0,19.4L101.7,19.4L107.3,19.4L113.0,19.4L118.6,19.4L124.3,19.4L130.0,19.4L135.6,19.4L141.3,19.4L147.0,19.4L152.6,19.4L158.3,19.4L163.9,19.4L169.6,19.4L175.3,19.4L180.9,19.4L186.6,19.4L192.2,19.4L197.9,19.4L203.6,19.4L209.2,19.4L214.9,19.4L220.6,19.4L226.2,19.4L231.9,19.4L237.5,19.4L243.2,19.4L248.9,19.4L254.5,19.4L260.2,19.4L265.8,19.4L271.5,19.4L277.2,19.4L282.8,19.4L288.5,19.4L294.1,19.4L299.8,19.4L305.5,19.4L311.1,19.4L316.8,19.4L322.5,19.4L328.1,19.4L333.8,19.4L339.4,19.4L345.1,19.4L350.8,19.4L356.4,19.4L362.1,19.4L367.7,19.4L373.4,19.4L379.1,19.4L384.7,19.4L390.4,19.4L396.1,19.4L401.7,19.4L407.4,19.4L413.0,19.4L418.7,19.4L424.4,19.4L430.0,19.4L435.7,19.4L441.3,19.4L447.0,19.4L452.7,19.4L458.3,19.4L464.0,19.4L469.7,19.4L475.3,19.4L481.0,19.4L486.6,19.4L492.3,19.4L498.0,19.4L503.6,19.4L509.3,19.4L514.9,19.4L520.6,19.4L526.3,19.4L531.9,19.4L537.6,19.4L543.3,19.4L548.9,19.4L554.6,19.4L560.2,19.4L565.9,19.4L571.6,19.4L577.2,19.4L582.9,19.4L588.5,19.4L594.2,19.4L599.9,19.4L605.5,19.4L611.2,19.4L616.8,19.4L622.5,19.4L628.2,19.4L633.8,19.4L639.5,19.4L645.2,19.4L650.8,19.4L656.5,19.4L662.1,19.4L667.8,19.4L673.5,19.4L679.1,19.4L684.8,19.4L690.4,19.4L696.1,19.4L699,19.4" fill="none" stroke="#cbd5e1" stroke-width="0.55"/>
@@ -2732,52 +2697,41 @@
         </div>
       </div>
 
-      <div style="margin-bottom: 4px;">
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div class="core-step-head">Step 3 &bull; Sort How Borders, Weapons &amp; Ideology Drove Partition</div>
         <table class="core-table">
+          <thead>
+            <tr>
+              <th style="width: 46mm;">Driver &amp; Focus Question</th>
+              <th>Evidence &amp; Explanation From Your Lesson Notes</th>
+            </tr>
+          </thead>
           <tbody>
             
               <tr>
-                <td style="width: 60mm; font-weight: 900; font-size: 9.0pt;">
+                <td style="font-weight: 900; font-size: 9.0pt;">
                   <div>Technology &amp; Medicine</div>
-                  <div style="font-weight: 600; font-size: 9.0pt; line-height: 1.22;">How did medical and military advantages from your notes tilt colonial battles?</div>
+                  <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.22;">How did medical and military advantages tilt colonial battles?</div>
                 </td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
-                <td style="width: 60mm; font-weight: 900; font-size: 9.0pt;">
+                <td style="font-weight: 900; font-size: 9.0pt;">
                   <div>Paper Rules &amp; Terror</div>
-                  <div style="font-weight: 600; font-size: 9.0pt; line-height: 1.22;">How did conference rules and brutal resource extraction from your notes speed up partition?</div>
+                  <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.22;">How did conference rules and brutal resource extraction speed up partition?</div>
                 </td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
-                <td style="width: 60mm; font-weight: 900; font-size: 9.0pt;">
+                <td style="font-weight: 900; font-size: 9.0pt;">
                   <div>Ideology vs Sovereignty</div>
-                  <div style="font-weight: 600; font-size: 9.0pt; line-height: 1.22;">How does Lobengula’s chameleon metaphor expose Kipling’s “burden” claim?</div>
+                  <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.22;">How does Lobengula’s chameleon metaphor expose Kipling’s “burden” claim?</div>
                 </td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
           </tbody>
         </table>
       </div>
-
-      
-    <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px;">
-      <div data-pupil-text="true" class="core-pupil-copy" style="padding: 2px 0 0 0;">
-               <strong>Choose Your Best Evidence:</strong> Underline the single strongest weapon, rule, or quote from pp. 8–9 explaining how 90% of Africa was partitioned by 1914.
-             </div>
-      <div data-pupil-text="true" class="core-pupil-copy" style="border-left: 3px solid #000000; padding: 2px 8px; font-weight: 700;">
-               Partner Check: Compare Voice A and Voice B aloud—how did racist ideology disguise economic plunder?
-             </div>
-      <div style="padding: 2px 0 0 0;">
-        <div data-pupil-text="true" style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; font-weight: 900; line-height: 1.25; color: #000000; margin-bottom: 1px;">
-          My Core Argument: Which driver mattered most in carving up 90% of Africa by 1914—Berlin’s diplomatic rules, industrial weapons/medicine, or raw-material profits?
-        </div>
-        <div class="wb-ruled-stack" data-auto-fill-lines="true"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-      </div>
-    </div>
-    
       </div>
       <div class="page-footer-strip"><span class="footer-quip">Enquiry 4: Keep Page 8 open beside this task.</span><span class="footer-page-num">HistoryStep &bull; Page 9 of 20</span></div>
     </div>
@@ -2807,7 +2761,7 @@
                   1. LOOK &bull; Circle &amp; Label 3 Clues
                 </div>
                 <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.32;">
-                  <div style="margin-bottom: 3px;">&#9711; <strong>Clue 1 (High Rock):</strong> Pale Britannia seated high beside lion &amp; pearls.</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 2 (Centre Low):</strong> Kneeling India offering jewels; China lifting porcelain.</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 3 (Right &amp; Sea):</strong> Mercury, porters with bales &amp; East Indiaman ship.</div>
+                  <div style="margin-bottom: 3px;">&#9711; <strong>Clue 1 (High Rock):</strong> Where is Britannia placed on the rock—and which symbols sit beside her?</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 2 (Centre Low):</strong> Look at the posture and hands of the figures below Britannia: what are they doing?</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 3 (Right &amp; Sea):</strong> Trace the figures, cargo bales, and sailing ship on the right: what story do they suggest?</div>
                 </div>
               </div>
 
@@ -2815,7 +2769,7 @@
                 <div style="width: 17mm; height: 17mm; flex-shrink: 0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" shape-rendering="crispEdges" style="width: 100%; height: 100%;"><path fill="#ffffff" d="M0,0h41v41H0z"/><path fill="#000000" d="M0,0h1v1h-1z M1,0h1v1h-1z M2,0h1v1h-1z M3,0h1v1h-1z M4,0h1v1h-1z M5,0h1v1h-1z M6,0h1v1h-1z M13,0h1v1h-1z M14,0h1v1h-1z M16,0h1v1h-1z M21,0h1v1h-1z M22,0h1v1h-1z M28,0h1v1h-1z M29,0h1v1h-1z M30,0h1v1h-1z M32,0h1v1h-1z M34,0h1v1h-1z M35,0h1v1h-1z M36,0h1v1h-1z M37,0h1v1h-1z M38,0h1v1h-1z M39,0h1v1h-1z M40,0h1v1h-1z M0,1h1v1h-1z M6,1h1v1h-1z M8,1h1v1h-1z M10,1h1v1h-1z M11,1h1v1h-1z M13,1h1v1h-1z M15,1h1v1h-1z M17,1h1v1h-1z M20,1h1v1h-1z M25,1h1v1h-1z M26,1h1v1h-1z M30,1h1v1h-1z M32,1h1v1h-1z M34,1h1v1h-1z M40,1h1v1h-1z M0,2h1v1h-1z M2,2h1v1h-1z M3,2h1v1h-1z M4,2h1v1h-1z M6,2h1v1h-1z M8,2h1v1h-1z M10,2h1v1h-1z M11,2h1v1h-1z M12,2h1v1h-1z M13,2h1v1h-1z M14,2h1v1h-1z M15,2h1v1h-1z M17,2h1v1h-1z M18,2h1v1h-1z M21,2h1v1h-1z M22,2h1v1h-1z M23,2h1v1h-1z M25,2h1v1h-1z M29,2h1v1h-1z M30,2h1v1h-1z M34,2h1v1h-1z M36,2h1v1h-1z M37,2h1v1h-1z M38,2h1v1h-1z M40,2h1v1h-1z M0,3h1v1h-1z M2,3h1v1h-1z M3,3h1v1h-1z M4,3h1v1h-1z M6,3h1v1h-1z M8,3h1v1h-1z M9,3h1v1h-1z M11,3h1v1h-1z M14,3h1v1h-1z M15,3h1v1h-1z M20,3h1v1h-1z M22,3h1v1h-1z M23,3h1v1h-1z M24,3h1v1h-1z M29,3h1v1h-1z M30,3h1v1h-1z M32,3h1v1h-1z M34,3h1v1h-1z M36,3h1v1h-1z M37,3h1v1h-1z M38,3h1v1h-1z M40,3h1v1h-1z M0,4h1v1h-1z M2,4h1v1h-1z M3,4h1v1h-1z M4,4h1v1h-1z M6,4h1v1h-1z M9,4h1v1h-1z M12,4h1v1h-1z M14,4h1v1h-1z M15,4h1v1h-1z M16,4h1v1h-1z M18,4h1v1h-1z M19,4h1v1h-1z M20,4h1v1h-1z M21,4h1v1h-1z M22,4h1v1h-1z M23,4h1v1h-1z M28,4h1v1h-1z M29,4h1v1h-1z M31,4h1v1h-1z M32,4h1v1h-1z M34,4h1v1h-1z M36,4h1v1h-1z M37,4h1v1h-1z M38,4h1v1h-1z M40,4h1v1h-1z M0,5h1v1h-1z M6,5h1v1h-1z M11,5h1v1h-1z M14,5h1v1h-1z M15,5h1v1h-1z M16,5h1v1h-1z M25,5h1v1h-1z M30,5h1v1h-1z M32,5h1v1h-1z M34,5h1v1h-1z M40,5h1v1h-1z M0,6h1v1h-1z M1,6h1v1h-1z M2,6h1v1h-1z M3,6h1v1h-1z M4,6h1v1h-1z M5,6h1v1h-1z M6,6h1v1h-1z M8,6h1v1h-1z M10,6h1v1h-1z M12,6h1v1h-1z M14,6h1v1h-1z M16,6h1v1h-1z M18,6h1v1h-1z M20,6h1v1h-1z M22,6h1v1h-1z M24,6h1v1h-1z M26,6h1v1h-1z M28,6h1v1h-1z M30,6h1v1h-1z M32,6h1v1h-1z M34,6h1v1h-1z M35,6h1v1h-1z M36,6h1v1h-1z M37,6h1v1h-1z M38,6h1v1h-1z M39,6h1v1h-1z M40,6h1v1h-1z M8,7h1v1h-1z M11,7h1v1h-1z M13,7h1v1h-1z M14,7h1v1h-1z M15,7h1v1h-1z M23,7h1v1h-1z M24,7h1v1h-1z M27,7h1v1h-1z M30,7h1v1h-1z M31,7h1v1h-1z M0,8h1v1h-1z M6,8h1v1h-1z M8,8h1v1h-1z M9,8h1v1h-1z M10,8h1v1h-1z M11,8h1v1h-1z M12,8h1v1h-1z M13,8h1v1h-1z M14,8h1v1h-1z M17,8h1v1h-1z M20,8h1v1h-1z M25,8h1v1h-1z M26,8h1v1h-1z M27,8h1v1h-1z M28,8h1v1h-1z M29,8h1v1h-1z M33,8h1v1h-1z M34,8h1v1h-1z M37,8h1v1h-1z M38,8h1v1h-1z M39,8h1v1h-1z M2,9h1v1h-1z M3,9h1v1h-1z M7,9h1v1h-1z M8,9h1v1h-1z M10,9h1v1h-1z M12,9h1v1h-1z M15,9h1v1h-1z M16,9h1v1h-1z M17,9h1v1h-1z M18,9h1v1h-1z M19,9h1v1h-1z M21,9h1v1h-1z M22,9h1v1h-1z M23,9h1v1h-1z M27,9h1v1h-1z M29,9h1v1h-1z M30,9h1v1h-1z M31,9h1v1h-1z M35,9h1v1h-1z M36,9h1v1h-1z M0,10h1v1h-1z M2,10h1v1h-1z M3,10h1v1h-1z M4,10h1v1h-1z M5,10h1v1h-1z M6,10h1v1h-1z M7,10h1v1h-1z M9,10h1v1h-1z M10,10h1v1h-1z M14,10h1v1h-1z M15,10h1v1h-1z M16,10h1v1h-1z M18,10h1v1h-1z M21,10h1v1h-1z M25,10h1v1h-1z M27,10h1v1h-1z M28,10h1v1h-1z M29,10h1v1h-1z M32,10h1v1h-1z M35,10h1v1h-1z M0,11h1v1h-1z M2,11h1v1h-1z M3,11h1v1h-1z M4,11h1v1h-1z M9,11h1v1h-1z M13,11h1v1h-1z M14,11h1v1h-1z M15,11h1v1h-1z M16,11h1v1h-1z M19,11h1v1h-1z M20,11h1v1h-1z M27,11h1v1h-1z M28,11h1v1h-1z M31,11h1v1h-1z M32,11h1v1h-1z M33,11h1v1h-1z M36,11h1v1h-1z M37,11h1v1h-1z M40,11h1v1h-1z M0,12h1v1h-1z M2,12h1v1h-1z M3,12h1v1h-1z M4,12h1v1h-1z M6,12h1v1h-1z M7,12h1v1h-1z M8,12h1v1h-1z M10,12h1v1h-1z M13,12h1v1h-1z M16,12h1v1h-1z M21,12h1v1h-1z M23,12h1v1h-1z M24,12h1v1h-1z M34,12h1v1h-1z M39,12h1v1h-1z M40,12h1v1h-1z M1,13h1v1h-1z M3,13h1v1h-1z M5,13h1v1h-1z M10,13h1v1h-1z M12,13h1v1h-1z M13,13h1v1h-1z M22,13h1v1h-1z M25,13h1v1h-1z M30,13h1v1h-1z M33,13h1v1h-1z M34,13h1v1h-1z M36,13h1v1h-1z M37,13h1v1h-1z M40,13h1v1h-1z M0,14h1v1h-1z M1,14h1v1h-1z M2,14h1v1h-1z M6,14h1v1h-1z M7,14h1v1h-1z M10,14h1v1h-1z M11,14h1v1h-1z M17,14h1v1h-1z M18,14h1v1h-1z M20,14h1v1h-1z M23,14h1v1h-1z M24,14h1v1h-1z M26,14h1v1h-1z M27,14h1v1h-1z M28,14h1v1h-1z M29,14h1v1h-1z M33,14h1v1h-1z M36,14h1v1h-1z M37,14h1v1h-1z M0,15h1v1h-1z M1,15h1v1h-1z M2,15h1v1h-1z M3,15h1v1h-1z M4,15h1v1h-1z M9,15h1v1h-1z M10,15h1v1h-1z M11,15h1v1h-1z M12,15h1v1h-1z M13,15h1v1h-1z M15,15h1v1h-1z M20,15h1v1h-1z M23,15h1v1h-1z M28,15h1v1h-1z M30,15h1v1h-1z M32,15h1v1h-1z M33,15h1v1h-1z M35,15h1v1h-1z M36,15h1v1h-1z M37,15h1v1h-1z M38,15h1v1h-1z M0,16h1v1h-1z M1,16h1v1h-1z M3,16h1v1h-1z M6,16h1v1h-1z M11,16h1v1h-1z M12,16h1v1h-1z M16,16h1v1h-1z M17,16h1v1h-1z M22,16h1v1h-1z M23,16h1v1h-1z M25,16h1v1h-1z M26,16h1v1h-1z M27,16h1v1h-1z M28,16h1v1h-1z M29,16h1v1h-1z M32,16h1v1h-1z M33,16h1v1h-1z M35,16h1v1h-1z M38,16h1v1h-1z M1,17h1v1h-1z M3,17h1v1h-1z M4,17h1v1h-1z M5,17h1v1h-1z M7,17h1v1h-1z M11,17h1v1h-1z M12,17h1v1h-1z M13,17h1v1h-1z M14,17h1v1h-1z M16,17h1v1h-1z M19,17h1v1h-1z M20,17h1v1h-1z M21,17h1v1h-1z M26,17h1v1h-1z M27,17h1v1h-1z M28,17h1v1h-1z M31,17h1v1h-1z M33,17h1v1h-1z M34,17h1v1h-1z M35,17h1v1h-1z M36,17h1v1h-1z M37,17h1v1h-1z M38,17h1v1h-1z M39,17h1v1h-1z M40,17h1v1h-1z M1,18h1v1h-1z M2,18h1v1h-1z M4,18h1v1h-1z M5,18h1v1h-1z M6,18h1v1h-1z M8,18h1v1h-1z M13,18h1v1h-1z M14,18h1v1h-1z M15,18h1v1h-1z M17,18h1v1h-1z M18,18h1v1h-1z M19,18h1v1h-1z M23,18h1v1h-1z M25,18h1v1h-1z M26,18h1v1h-1z M27,18h1v1h-1z M29,18h1v1h-1z M30,18h1v1h-1z M31,18h1v1h-1z M35,18h1v1h-1z M36,18h1v1h-1z M37,18h1v1h-1z M38,18h1v1h-1z M40,18h1v1h-1z M0,19h1v1h-1z M2,19h1v1h-1z M4,19h1v1h-1z M7,19h1v1h-1z M8,19h1v1h-1z M9,19h1v1h-1z M13,19h1v1h-1z M16,19h1v1h-1z M20,19h1v1h-1z M21,19h1v1h-1z M26,19h1v1h-1z M28,19h1v1h-1z M29,19h1v1h-1z M32,19h1v1h-1z M33,19h1v1h-1z M36,19h1v1h-1z M37,19h1v1h-1z M39,19h1v1h-1z M40,19h1v1h-1z M6,20h1v1h-1z M9,20h1v1h-1z M10,20h1v1h-1z M12,20h1v1h-1z M14,20h1v1h-1z M15,20h1v1h-1z M16,20h1v1h-1z M18,20h1v1h-1z M20,20h1v1h-1z M21,20h1v1h-1z M22,20h1v1h-1z M27,20h1v1h-1z M30,20h1v1h-1z M31,20h1v1h-1z M38,20h1v1h-1z M40,20h1v1h-1z M0,21h1v1h-1z M1,21h1v1h-1z M2,21h1v1h-1z M3,21h1v1h-1z M4,21h1v1h-1z M7,21h1v1h-1z M9,21h1v1h-1z M11,21h1v1h-1z M13,21h1v1h-1z M14,21h1v1h-1z M15,21h1v1h-1z M17,21h1v1h-1z M19,21h1v1h-1z M21,21h1v1h-1z M22,21h1v1h-1z M23,21h1v1h-1z M25,21h1v1h-1z M27,21h1v1h-1z M29,21h1v1h-1z M30,21h1v1h-1z M31,21h1v1h-1z M33,21h1v1h-1z M35,21h1v1h-1z M36,21h1v1h-1z M0,22h1v1h-1z M1,22h1v1h-1z M2,22h1v1h-1z M3,22h1v1h-1z M4,22h1v1h-1z M6,22h1v1h-1z M7,22h1v1h-1z M8,22h1v1h-1z M9,22h1v1h-1z M13,22h1v1h-1z M14,22h1v1h-1z M16,22h1v1h-1z M17,22h1v1h-1z M18,22h1v1h-1z M20,22h1v1h-1z M22,22h1v1h-1z M27,22h1v1h-1z M28,22h1v1h-1z M30,22h1v1h-1z M32,22h1v1h-1z M34,22h1v1h-1z M36,22h1v1h-1z M37,22h1v1h-1z M0,23h1v1h-1z M2,23h1v1h-1z M3,23h1v1h-1z M8,23h1v1h-1z M11,23h1v1h-1z M13,23h1v1h-1z M16,23h1v1h-1z M20,23h1v1h-1z M24,23h1v1h-1z M26,23h1v1h-1z M27,23h1v1h-1z M28,23h1v1h-1z M32,23h1v1h-1z M33,23h1v1h-1z M34,23h1v1h-1z M37,23h1v1h-1z M39,23h1v1h-1z M40,23h1v1h-1z M2,24h1v1h-1z M3,24h1v1h-1z M6,24h1v1h-1z M7,24h1v1h-1z M12,24h1v1h-1z M13,24h1v1h-1z M16,24h1v1h-1z M18,24h1v1h-1z M20,24h1v1h-1z M24,24h1v1h-1z M28,24h1v1h-1z M31,24h1v1h-1z M32,24h1v1h-1z M34,24h1v1h-1z M37,24h1v1h-1z M40,24h1v1h-1z M0,25h1v1h-1z M1,25h1v1h-1z M2,25h1v1h-1z M3,25h1v1h-1z M4,25h1v1h-1z M5,25h1v1h-1z M7,25h1v1h-1z M9,25h1v1h-1z M10,25h1v1h-1z M12,25h1v1h-1z M14,25h1v1h-1z M16,25h1v1h-1z M18,25h1v1h-1z M19,25h1v1h-1z M21,25h1v1h-1z M23,25h1v1h-1z M25,25h1v1h-1z M26,25h1v1h-1z M27,25h1v1h-1z M28,25h1v1h-1z M29,25h1v1h-1z M31,25h1v1h-1z M34,25h1v1h-1z M35,25h1v1h-1z M36,25h1v1h-1z M37,25h1v1h-1z M39,25h1v1h-1z M40,25h1v1h-1z M5,26h1v1h-1z M6,26h1v1h-1z M7,26h1v1h-1z M9,26h1v1h-1z M14,26h1v1h-1z M15,26h1v1h-1z M16,26h1v1h-1z M17,26h1v1h-1z M18,26h1v1h-1z M20,26h1v1h-1z M22,26h1v1h-1z M24,26h1v1h-1z M27,26h1v1h-1z M29,26h1v1h-1z M32,26h1v1h-1z M33,26h1v1h-1z M35,26h1v1h-1z M1,27h1v1h-1z M2,27h1v1h-1z M3,27h1v1h-1z M7,27h1v1h-1z M8,27h1v1h-1z M13,27h1v1h-1z M14,27h1v1h-1z M15,27h1v1h-1z M18,27h1v1h-1z M19,27h1v1h-1z M30,27h1v1h-1z M31,27h1v1h-1z M33,27h1v1h-1z M36,27h1v1h-1z M37,27h1v1h-1z M38,27h1v1h-1z M39,27h1v1h-1z M0,28h1v1h-1z M2,28h1v1h-1z M3,28h1v1h-1z M4,28h1v1h-1z M6,28h1v1h-1z M8,28h1v1h-1z M13,28h1v1h-1z M15,28h1v1h-1z M16,28h1v1h-1z M17,28h1v1h-1z M19,28h1v1h-1z M22,28h1v1h-1z M25,28h1v1h-1z M26,28h1v1h-1z M27,28h1v1h-1z M29,28h1v1h-1z M31,28h1v1h-1z M32,28h1v1h-1z M35,28h1v1h-1z M37,28h1v1h-1z M38,28h1v1h-1z M40,28h1v1h-1z M0,29h1v1h-1z M9,29h1v1h-1z M10,29h1v1h-1z M12,29h1v1h-1z M13,29h1v1h-1z M14,29h1v1h-1z M16,29h1v1h-1z M18,29h1v1h-1z M20,29h1v1h-1z M24,29h1v1h-1z M26,29h1v1h-1z M28,29h1v1h-1z M30,29h1v1h-1z M33,29h1v1h-1z M35,29h1v1h-1z M36,29h1v1h-1z M37,29h1v1h-1z M38,29h1v1h-1z M40,29h1v1h-1z M0,30h1v1h-1z M1,30h1v1h-1z M6,30h1v1h-1z M8,30h1v1h-1z M9,30h1v1h-1z M15,30h1v1h-1z M17,30h1v1h-1z M20,30h1v1h-1z M23,30h1v1h-1z M26,30h1v1h-1z M28,30h1v1h-1z M29,30h1v1h-1z M31,30h1v1h-1z M33,30h1v1h-1z M36,30h1v1h-1z M37,30h1v1h-1z M39,30h1v1h-1z M40,30h1v1h-1z M0,31h1v1h-1z M3,31h1v1h-1z M4,31h1v1h-1z M5,31h1v1h-1z M7,31h1v1h-1z M9,31h1v1h-1z M10,31h1v1h-1z M11,31h1v1h-1z M12,31h1v1h-1z M18,31h1v1h-1z M19,31h1v1h-1z M20,31h1v1h-1z M24,31h1v1h-1z M26,31h1v1h-1z M27,31h1v1h-1z M28,31h1v1h-1z M30,31h1v1h-1z M31,31h1v1h-1z M32,31h1v1h-1z M34,31h1v1h-1z M37,31h1v1h-1z M39,31h1v1h-1z M0,32h1v1h-1z M2,32h1v1h-1z M5,32h1v1h-1z M6,32h1v1h-1z M7,32h1v1h-1z M9,32h1v1h-1z M11,32h1v1h-1z M12,32h1v1h-1z M14,32h1v1h-1z M16,32h1v1h-1z M19,32h1v1h-1z M21,32h1v1h-1z M22,32h1v1h-1z M24,32h1v1h-1z M25,32h1v1h-1z M26,32h1v1h-1z M28,32h1v1h-1z M29,32h1v1h-1z M31,32h1v1h-1z M32,32h1v1h-1z M33,32h1v1h-1z M34,32h1v1h-1z M35,32h1v1h-1z M36,32h1v1h-1z M38,32h1v1h-1z M8,33h1v1h-1z M9,33h1v1h-1z M10,33h1v1h-1z M12,33h1v1h-1z M15,33h1v1h-1z M17,33h1v1h-1z M19,33h1v1h-1z M23,33h1v1h-1z M25,33h1v1h-1z M26,33h1v1h-1z M27,33h1v1h-1z M30,33h1v1h-1z M31,33h1v1h-1z M32,33h1v1h-1z M36,33h1v1h-1z M37,33h1v1h-1z M38,33h1v1h-1z M39,33h1v1h-1z M0,34h1v1h-1z M1,34h1v1h-1z M2,34h1v1h-1z M3,34h1v1h-1z M4,34h1v1h-1z M5,34h1v1h-1z M6,34h1v1h-1z M9,34h1v1h-1z M10,34h1v1h-1z M12,34h1v1h-1z M13,34h1v1h-1z M14,34h1v1h-1z M17,34h1v1h-1z M20,34h1v1h-1z M21,34h1v1h-1z M24,34h1v1h-1z M25,34h1v1h-1z M26,34h1v1h-1z M27,34h1v1h-1z M28,34h1v1h-1z M30,34h1v1h-1z M31,34h1v1h-1z M32,34h1v1h-1z M34,34h1v1h-1z M36,34h1v1h-1z M37,34h1v1h-1z M39,34h1v1h-1z M0,35h1v1h-1z M6,35h1v1h-1z M9,35h1v1h-1z M11,35h1v1h-1z M12,35h1v1h-1z M13,35h1v1h-1z M14,35h1v1h-1z M17,35h1v1h-1z M18,35h1v1h-1z M19,35h1v1h-1z M20,35h1v1h-1z M22,35h1v1h-1z M23,35h1v1h-1z M24,35h1v1h-1z M25,35h1v1h-1z M27,35h1v1h-1z M28,35h1v1h-1z M30,35h1v1h-1z M32,35h1v1h-1z M36,35h1v1h-1z M37,35h1v1h-1z M39,35h1v1h-1z M40,35h1v1h-1z M0,36h1v1h-1z M2,36h1v1h-1z M3,36h1v1h-1z M4,36h1v1h-1z M6,36h1v1h-1z M9,36h1v1h-1z M11,36h1v1h-1z M12,36h1v1h-1z M13,36h1v1h-1z M14,36h1v1h-1z M15,36h1v1h-1z M16,36h1v1h-1z M17,36h1v1h-1z M20,36h1v1h-1z M21,36h1v1h-1z M22,36h1v1h-1z M23,36h1v1h-1z M24,36h1v1h-1z M25,36h1v1h-1z M29,36h1v1h-1z M30,36h1v1h-1z M31,36h1v1h-1z M32,36h1v1h-1z M33,36h1v1h-1z M34,36h1v1h-1z M35,36h1v1h-1z M36,36h1v1h-1z M0,37h1v1h-1z M2,37h1v1h-1z M3,37h1v1h-1z M4,37h1v1h-1z M6,37h1v1h-1z M10,37h1v1h-1z M12,37h1v1h-1z M15,37h1v1h-1z M17,37h1v1h-1z M18,37h1v1h-1z M19,37h1v1h-1z M20,37h1v1h-1z M22,37h1v1h-1z M23,37h1v1h-1z M28,37h1v1h-1z M30,37h1v1h-1z M32,37h1v1h-1z M35,37h1v1h-1z M39,37h1v1h-1z M0,38h1v1h-1z M2,38h1v1h-1z M3,38h1v1h-1z M4,38h1v1h-1z M6,38h1v1h-1z M10,38h1v1h-1z M13,38h1v1h-1z M14,38h1v1h-1z M20,38h1v1h-1z M24,38h1v1h-1z M25,38h1v1h-1z M27,38h1v1h-1z M29,38h1v1h-1z M30,38h1v1h-1z M31,38h1v1h-1z M32,38h1v1h-1z M33,38h1v1h-1z M34,38h1v1h-1z M35,38h1v1h-1z M36,38h1v1h-1z M37,38h1v1h-1z M38,38h1v1h-1z M0,39h1v1h-1z M6,39h1v1h-1z M9,39h1v1h-1z M10,39h1v1h-1z M17,39h1v1h-1z M34,39h1v1h-1z M36,39h1v1h-1z M37,39h1v1h-1z M38,39h1v1h-1z M40,39h1v1h-1z M0,40h1v1h-1z M1,40h1v1h-1z M2,40h1v1h-1z M3,40h1v1h-1z M4,40h1v1h-1z M5,40h1v1h-1z M6,40h1v1h-1z M8,40h1v1h-1z M9,40h1v1h-1z M10,40h1v1h-1z M11,40h1v1h-1z M14,40h1v1h-1z M15,40h1v1h-1z M16,40h1v1h-1z M22,40h1v1h-1z M25,40h1v1h-1z M26,40h1v1h-1z M27,40h1v1h-1z M28,40h1v1h-1z M29,40h1v1h-1z M31,40h1v1h-1z M34,40h1v1h-1z M35,40h1v1h-1z M36,40h1v1h-1z M38,40h1v1h-1z"/></svg></div>
                 <div data-pupil-text="true" style="font-size: 9.0pt; line-height: 1.28;">
                   <div style="font-weight: 900; text-transform: uppercase;">2. LISTEN &bull; Audio Tour A</div>
-                  <div style="font-weight: 700;">Male Historian (~30s)</div>
+                  <div style="font-weight: 700;">Play on Whiteboard or scan at home</div>
                   <div>Opens <em>Imperial Fantasy (1778)</em>.</div>
                 </div>
               </div>
@@ -2866,7 +2820,7 @@
                   1. LOOK &bull; Circle &amp; Label 3 Clues
                 </div>
                 <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.32;">
-                  <div style="margin-bottom: 3px;">&#9711; <strong>Clue 1 (Raised Step):</strong> British officials towering above crowd with lists.</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 2 (Foreground):</strong> Starving father cupping hands beside thin child.</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 3 (Crowd):</strong> Waiting mothers &amp; families by thatched huts.</div>
+                  <div style="margin-bottom: 3px;">&#9711; <strong>Clue 1 (Raised Step):</strong> Where are the British officials positioned—and what objects do they hold above the crowd?</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 2 (Foreground):</strong> Look closely at the posture and hands of the man and child in the front centre.</div><div style="margin-bottom: 3px;">&#9711; <strong>Clue 3 (Crowd):</strong> Scan the lines of people waiting in the background: what does their number reveal?</div>
                 </div>
               </div>
 
@@ -2874,7 +2828,7 @@
                 <div style="width: 17mm; height: 17mm; flex-shrink: 0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" shape-rendering="crispEdges" style="width: 100%; height: 100%;"><path fill="#ffffff" d="M0,0h41v41H0z"/><path fill="#000000" d="M0,0h1v1h-1z M1,0h1v1h-1z M2,0h1v1h-1z M3,0h1v1h-1z M4,0h1v1h-1z M5,0h1v1h-1z M6,0h1v1h-1z M8,0h1v1h-1z M13,0h1v1h-1z M15,0h1v1h-1z M16,0h1v1h-1z M18,0h1v1h-1z M21,0h1v1h-1z M23,0h1v1h-1z M25,0h1v1h-1z M27,0h1v1h-1z M30,0h1v1h-1z M32,0h1v1h-1z M34,0h1v1h-1z M35,0h1v1h-1z M36,0h1v1h-1z M37,0h1v1h-1z M38,0h1v1h-1z M39,0h1v1h-1z M40,0h1v1h-1z M0,1h1v1h-1z M6,1h1v1h-1z M9,1h1v1h-1z M10,1h1v1h-1z M11,1h1v1h-1z M12,1h1v1h-1z M13,1h1v1h-1z M16,1h1v1h-1z M18,1h1v1h-1z M19,1h1v1h-1z M21,1h1v1h-1z M22,1h1v1h-1z M25,1h1v1h-1z M26,1h1v1h-1z M31,1h1v1h-1z M32,1h1v1h-1z M34,1h1v1h-1z M40,1h1v1h-1z M0,2h1v1h-1z M2,2h1v1h-1z M3,2h1v1h-1z M4,2h1v1h-1z M6,2h1v1h-1z M9,2h1v1h-1z M10,2h1v1h-1z M14,2h1v1h-1z M15,2h1v1h-1z M17,2h1v1h-1z M18,2h1v1h-1z M20,2h1v1h-1z M22,2h1v1h-1z M24,2h1v1h-1z M28,2h1v1h-1z M29,2h1v1h-1z M30,2h1v1h-1z M32,2h1v1h-1z M34,2h1v1h-1z M36,2h1v1h-1z M37,2h1v1h-1z M38,2h1v1h-1z M40,2h1v1h-1z M0,3h1v1h-1z M2,3h1v1h-1z M3,3h1v1h-1z M4,3h1v1h-1z M6,3h1v1h-1z M8,3h1v1h-1z M9,3h1v1h-1z M10,3h1v1h-1z M11,3h1v1h-1z M12,3h1v1h-1z M13,3h1v1h-1z M14,3h1v1h-1z M17,3h1v1h-1z M21,3h1v1h-1z M27,3h1v1h-1z M29,3h1v1h-1z M30,3h1v1h-1z M34,3h1v1h-1z M36,3h1v1h-1z M37,3h1v1h-1z M38,3h1v1h-1z M40,3h1v1h-1z M0,4h1v1h-1z M2,4h1v1h-1z M3,4h1v1h-1z M4,4h1v1h-1z M6,4h1v1h-1z M8,4h1v1h-1z M10,4h1v1h-1z M12,4h1v1h-1z M16,4h1v1h-1z M23,4h1v1h-1z M25,4h1v1h-1z M26,4h1v1h-1z M27,4h1v1h-1z M28,4h1v1h-1z M29,4h1v1h-1z M34,4h1v1h-1z M36,4h1v1h-1z M37,4h1v1h-1z M38,4h1v1h-1z M40,4h1v1h-1z M0,5h1v1h-1z M6,5h1v1h-1z M8,5h1v1h-1z M10,5h1v1h-1z M11,5h1v1h-1z M13,5h1v1h-1z M14,5h1v1h-1z M15,5h1v1h-1z M16,5h1v1h-1z M19,5h1v1h-1z M20,5h1v1h-1z M26,5h1v1h-1z M30,5h1v1h-1z M31,5h1v1h-1z M34,5h1v1h-1z M40,5h1v1h-1z M0,6h1v1h-1z M1,6h1v1h-1z M2,6h1v1h-1z M3,6h1v1h-1z M4,6h1v1h-1z M5,6h1v1h-1z M6,6h1v1h-1z M8,6h1v1h-1z M10,6h1v1h-1z M12,6h1v1h-1z M14,6h1v1h-1z M16,6h1v1h-1z M18,6h1v1h-1z M20,6h1v1h-1z M22,6h1v1h-1z M24,6h1v1h-1z M26,6h1v1h-1z M28,6h1v1h-1z M30,6h1v1h-1z M32,6h1v1h-1z M34,6h1v1h-1z M35,6h1v1h-1z M36,6h1v1h-1z M37,6h1v1h-1z M38,6h1v1h-1z M39,6h1v1h-1z M40,6h1v1h-1z M8,7h1v1h-1z M12,7h1v1h-1z M14,7h1v1h-1z M16,7h1v1h-1z M17,7h1v1h-1z M18,7h1v1h-1z M21,7h1v1h-1z M22,7h1v1h-1z M28,7h1v1h-1z M29,7h1v1h-1z M31,7h1v1h-1z M0,8h1v1h-1z M4,8h1v1h-1z M6,8h1v1h-1z M7,8h1v1h-1z M8,8h1v1h-1z M9,8h1v1h-1z M11,8h1v1h-1z M12,8h1v1h-1z M15,8h1v1h-1z M17,8h1v1h-1z M19,8h1v1h-1z M21,8h1v1h-1z M28,8h1v1h-1z M29,8h1v1h-1z M31,8h1v1h-1z M32,8h1v1h-1z M33,8h1v1h-1z M34,8h1v1h-1z M35,8h1v1h-1z M36,8h1v1h-1z M37,8h1v1h-1z M40,8h1v1h-1z M4,9h1v1h-1z M5,9h1v1h-1z M8,9h1v1h-1z M13,9h1v1h-1z M14,9h1v1h-1z M15,9h1v1h-1z M17,9h1v1h-1z M18,9h1v1h-1z M21,9h1v1h-1z M23,9h1v1h-1z M25,9h1v1h-1z M27,9h1v1h-1z M28,9h1v1h-1z M29,9h1v1h-1z M30,9h1v1h-1z M34,9h1v1h-1z M35,9h1v1h-1z M36,9h1v1h-1z M37,9h1v1h-1z M39,9h1v1h-1z M40,9h1v1h-1z M0,10h1v1h-1z M1,10h1v1h-1z M2,10h1v1h-1z M3,10h1v1h-1z M4,10h1v1h-1z M6,10h1v1h-1z M9,10h1v1h-1z M11,10h1v1h-1z M12,10h1v1h-1z M14,10h1v1h-1z M16,10h1v1h-1z M17,10h1v1h-1z M21,10h1v1h-1z M22,10h1v1h-1z M23,10h1v1h-1z M24,10h1v1h-1z M25,10h1v1h-1z M27,10h1v1h-1z M30,10h1v1h-1z M32,10h1v1h-1z M33,10h1v1h-1z M34,10h1v1h-1z M36,10h1v1h-1z M40,10h1v1h-1z M2,11h1v1h-1z M5,11h1v1h-1z M10,11h1v1h-1z M11,11h1v1h-1z M13,11h1v1h-1z M14,11h1v1h-1z M15,11h1v1h-1z M17,11h1v1h-1z M18,11h1v1h-1z M19,11h1v1h-1z M20,11h1v1h-1z M21,11h1v1h-1z M22,11h1v1h-1z M23,11h1v1h-1z M24,11h1v1h-1z M29,11h1v1h-1z M30,11h1v1h-1z M31,11h1v1h-1z M32,11h1v1h-1z M34,11h1v1h-1z M35,11h1v1h-1z M37,11h1v1h-1z M39,11h1v1h-1z M2,12h1v1h-1z M4,12h1v1h-1z M6,12h1v1h-1z M8,12h1v1h-1z M9,12h1v1h-1z M12,12h1v1h-1z M13,12h1v1h-1z M16,12h1v1h-1z M17,12h1v1h-1z M20,12h1v1h-1z M22,12h1v1h-1z M27,12h1v1h-1z M28,12h1v1h-1z M29,12h1v1h-1z M32,12h1v1h-1z M33,12h1v1h-1z M35,12h1v1h-1z M0,13h1v1h-1z M1,13h1v1h-1z M2,13h1v1h-1z M3,13h1v1h-1z M7,13h1v1h-1z M8,13h1v1h-1z M9,13h1v1h-1z M10,13h1v1h-1z M11,13h1v1h-1z M12,13h1v1h-1z M14,13h1v1h-1z M15,13h1v1h-1z M17,13h1v1h-1z M19,13h1v1h-1z M22,13h1v1h-1z M24,13h1v1h-1z M26,13h1v1h-1z M27,13h1v1h-1z M28,13h1v1h-1z M30,13h1v1h-1z M34,13h1v1h-1z M36,13h1v1h-1z M38,13h1v1h-1z M40,13h1v1h-1z M1,14h1v1h-1z M2,14h1v1h-1z M4,14h1v1h-1z M6,14h1v1h-1z M7,14h1v1h-1z M10,14h1v1h-1z M13,14h1v1h-1z M15,14h1v1h-1z M16,14h1v1h-1z M17,14h1v1h-1z M18,14h1v1h-1z M19,14h1v1h-1z M22,14h1v1h-1z M23,14h1v1h-1z M24,14h1v1h-1z M26,14h1v1h-1z M27,14h1v1h-1z M30,14h1v1h-1z M33,14h1v1h-1z M34,14h1v1h-1z M35,14h1v1h-1z M37,14h1v1h-1z M40,14h1v1h-1z M0,15h1v1h-1z M1,15h1v1h-1z M8,15h1v1h-1z M14,15h1v1h-1z M15,15h1v1h-1z M17,15h1v1h-1z M19,15h1v1h-1z M20,15h1v1h-1z M21,15h1v1h-1z M23,15h1v1h-1z M26,15h1v1h-1z M28,15h1v1h-1z M29,15h1v1h-1z M31,15h1v1h-1z M32,15h1v1h-1z M37,15h1v1h-1z M39,15h1v1h-1z M0,16h1v1h-1z M2,16h1v1h-1z M3,16h1v1h-1z M4,16h1v1h-1z M6,16h1v1h-1z M7,16h1v1h-1z M9,16h1v1h-1z M10,16h1v1h-1z M14,16h1v1h-1z M16,16h1v1h-1z M17,16h1v1h-1z M20,16h1v1h-1z M21,16h1v1h-1z M22,16h1v1h-1z M27,16h1v1h-1z M28,16h1v1h-1z M29,16h1v1h-1z M35,16h1v1h-1z M37,16h1v1h-1z M39,16h1v1h-1z M2,17h1v1h-1z M4,17h1v1h-1z M8,17h1v1h-1z M9,17h1v1h-1z M10,17h1v1h-1z M11,17h1v1h-1z M12,17h1v1h-1z M13,17h1v1h-1z M14,17h1v1h-1z M16,17h1v1h-1z M17,17h1v1h-1z M18,17h1v1h-1z M27,17h1v1h-1z M28,17h1v1h-1z M29,17h1v1h-1z M32,17h1v1h-1z M33,17h1v1h-1z M34,17h1v1h-1z M35,17h1v1h-1z M36,17h1v1h-1z M39,17h1v1h-1z M40,17h1v1h-1z M0,18h1v1h-1z M4,18h1v1h-1z M5,18h1v1h-1z M6,18h1v1h-1z M7,18h1v1h-1z M10,18h1v1h-1z M11,18h1v1h-1z M13,18h1v1h-1z M16,18h1v1h-1z M18,18h1v1h-1z M21,18h1v1h-1z M22,18h1v1h-1z M23,18h1v1h-1z M24,18h1v1h-1z M25,18h1v1h-1z M26,18h1v1h-1z M27,18h1v1h-1z M30,18h1v1h-1z M32,18h1v1h-1z M35,18h1v1h-1z M40,18h1v1h-1z M5,19h1v1h-1z M7,19h1v1h-1z M8,19h1v1h-1z M11,19h1v1h-1z M13,19h1v1h-1z M15,19h1v1h-1z M19,19h1v1h-1z M21,19h1v1h-1z M23,19h1v1h-1z M24,19h1v1h-1z M25,19h1v1h-1z M27,19h1v1h-1z M29,19h1v1h-1z M30,19h1v1h-1z M32,19h1v1h-1z M34,19h1v1h-1z M35,19h1v1h-1z M37,19h1v1h-1z M1,20h1v1h-1z M3,20h1v1h-1z M6,20h1v1h-1z M8,20h1v1h-1z M11,20h1v1h-1z M12,20h1v1h-1z M14,20h1v1h-1z M16,20h1v1h-1z M19,20h1v1h-1z M25,20h1v1h-1z M30,20h1v1h-1z M32,20h1v1h-1z M33,20h1v1h-1z M37,20h1v1h-1z M39,20h1v1h-1z M40,20h1v1h-1z M2,21h1v1h-1z M4,21h1v1h-1z M8,21h1v1h-1z M11,21h1v1h-1z M13,21h1v1h-1z M15,21h1v1h-1z M16,21h1v1h-1z M17,21h1v1h-1z M18,21h1v1h-1z M21,21h1v1h-1z M22,21h1v1h-1z M23,21h1v1h-1z M26,21h1v1h-1z M27,21h1v1h-1z M28,21h1v1h-1z M29,21h1v1h-1z M33,21h1v1h-1z M34,21h1v1h-1z M35,21h1v1h-1z M36,21h1v1h-1z M37,21h1v1h-1z M40,21h1v1h-1z M0,22h1v1h-1z M3,22h1v1h-1z M4,22h1v1h-1z M6,22h1v1h-1z M8,22h1v1h-1z M11,22h1v1h-1z M12,22h1v1h-1z M20,22h1v1h-1z M23,22h1v1h-1z M24,22h1v1h-1z M27,22h1v1h-1z M29,22h1v1h-1z M32,22h1v1h-1z M35,22h1v1h-1z M36,22h1v1h-1z M37,22h1v1h-1z M40,22h1v1h-1z M0,23h1v1h-1z M1,23h1v1h-1z M2,23h1v1h-1z M4,23h1v1h-1z M5,23h1v1h-1z M12,23h1v1h-1z M13,23h1v1h-1z M15,23h1v1h-1z M17,23h1v1h-1z M18,23h1v1h-1z M20,23h1v1h-1z M21,23h1v1h-1z M22,23h1v1h-1z M23,23h1v1h-1z M26,23h1v1h-1z M29,23h1v1h-1z M30,23h1v1h-1z M32,23h1v1h-1z M37,23h1v1h-1z M39,23h1v1h-1z M1,24h1v1h-1z M3,24h1v1h-1z M6,24h1v1h-1z M7,24h1v1h-1z M8,24h1v1h-1z M11,24h1v1h-1z M12,24h1v1h-1z M13,24h1v1h-1z M14,24h1v1h-1z M15,24h1v1h-1z M16,24h1v1h-1z M17,24h1v1h-1z M18,24h1v1h-1z M20,24h1v1h-1z M21,24h1v1h-1z M22,24h1v1h-1z M23,24h1v1h-1z M24,24h1v1h-1z M27,24h1v1h-1z M29,24h1v1h-1z M31,24h1v1h-1z M32,24h1v1h-1z M33,24h1v1h-1z M35,24h1v1h-1z M38,24h1v1h-1z M40,24h1v1h-1z M0,25h1v1h-1z M1,25h1v1h-1z M2,25h1v1h-1z M4,25h1v1h-1z M5,25h1v1h-1z M7,25h1v1h-1z M9,25h1v1h-1z M11,25h1v1h-1z M12,25h1v1h-1z M13,25h1v1h-1z M14,25h1v1h-1z M16,25h1v1h-1z M18,25h1v1h-1z M20,25h1v1h-1z M21,25h1v1h-1z M23,25h1v1h-1z M27,25h1v1h-1z M28,25h1v1h-1z M29,25h1v1h-1z M32,25h1v1h-1z M34,25h1v1h-1z M35,25h1v1h-1z M36,25h1v1h-1z M38,25h1v1h-1z M39,25h1v1h-1z M40,25h1v1h-1z M1,26h1v1h-1z M5,26h1v1h-1z M6,26h1v1h-1z M7,26h1v1h-1z M9,26h1v1h-1z M10,26h1v1h-1z M11,26h1v1h-1z M14,26h1v1h-1z M15,26h1v1h-1z M20,26h1v1h-1z M23,26h1v1h-1z M27,26h1v1h-1z M28,26h1v1h-1z M30,26h1v1h-1z M32,26h1v1h-1z M36,26h1v1h-1z M40,26h1v1h-1z M0,27h1v1h-1z M3,27h1v1h-1z M7,27h1v1h-1z M9,27h1v1h-1z M11,27h1v1h-1z M13,27h1v1h-1z M16,27h1v1h-1z M17,27h1v1h-1z M19,27h1v1h-1z M20,27h1v1h-1z M21,27h1v1h-1z M23,27h1v1h-1z M24,27h1v1h-1z M26,27h1v1h-1z M27,27h1v1h-1z M29,27h1v1h-1z M31,27h1v1h-1z M32,27h1v1h-1z M34,27h1v1h-1z M35,27h1v1h-1z M37,27h1v1h-1z M40,27h1v1h-1z M0,28h1v1h-1z M1,28h1v1h-1z M5,28h1v1h-1z M6,28h1v1h-1z M9,28h1v1h-1z M14,28h1v1h-1z M15,28h1v1h-1z M17,28h1v1h-1z M21,28h1v1h-1z M22,28h1v1h-1z M24,28h1v1h-1z M28,28h1v1h-1z M29,28h1v1h-1z M32,28h1v1h-1z M33,28h1v1h-1z M35,28h1v1h-1z M0,29h1v1h-1z M1,29h1v1h-1z M2,29h1v1h-1z M7,29h1v1h-1z M8,29h1v1h-1z M9,29h1v1h-1z M10,29h1v1h-1z M11,29h1v1h-1z M16,29h1v1h-1z M17,29h1v1h-1z M18,29h1v1h-1z M19,29h1v1h-1z M20,29h1v1h-1z M25,29h1v1h-1z M27,29h1v1h-1z M30,29h1v1h-1z M34,29h1v1h-1z M35,29h1v1h-1z M36,29h1v1h-1z M40,29h1v1h-1z M2,30h1v1h-1z M6,30h1v1h-1z M7,30h1v1h-1z M12,30h1v1h-1z M14,30h1v1h-1z M15,30h1v1h-1z M17,30h1v1h-1z M18,30h1v1h-1z M20,30h1v1h-1z M25,30h1v1h-1z M28,30h1v1h-1z M29,30h1v1h-1z M30,30h1v1h-1z M32,30h1v1h-1z M33,30h1v1h-1z M38,30h1v1h-1z M39,30h1v1h-1z M40,30h1v1h-1z M5,31h1v1h-1z M7,31h1v1h-1z M9,31h1v1h-1z M14,31h1v1h-1z M17,31h1v1h-1z M21,31h1v1h-1z M22,31h1v1h-1z M24,31h1v1h-1z M26,31h1v1h-1z M27,31h1v1h-1z M28,31h1v1h-1z M29,31h1v1h-1z M33,31h1v1h-1z M35,31h1v1h-1z M36,31h1v1h-1z M37,31h1v1h-1z M40,31h1v1h-1z M0,32h1v1h-1z M1,32h1v1h-1z M3,32h1v1h-1z M6,32h1v1h-1z M10,32h1v1h-1z M12,32h1v1h-1z M13,32h1v1h-1z M15,32h1v1h-1z M16,32h1v1h-1z M17,32h1v1h-1z M19,32h1v1h-1z M20,32h1v1h-1z M22,32h1v1h-1z M23,32h1v1h-1z M24,32h1v1h-1z M28,32h1v1h-1z M29,32h1v1h-1z M32,32h1v1h-1z M33,32h1v1h-1z M34,32h1v1h-1z M35,32h1v1h-1z M36,32h1v1h-1z M37,32h1v1h-1z M39,32h1v1h-1z M8,33h1v1h-1z M9,33h1v1h-1z M11,33h1v1h-1z M12,33h1v1h-1z M13,33h1v1h-1z M14,33h1v1h-1z M15,33h1v1h-1z M16,33h1v1h-1z M18,33h1v1h-1z M21,33h1v1h-1z M22,33h1v1h-1z M23,33h1v1h-1z M25,33h1v1h-1z M26,33h1v1h-1z M27,33h1v1h-1z M28,33h1v1h-1z M30,33h1v1h-1z M32,33h1v1h-1z M36,33h1v1h-1z M38,33h1v1h-1z M39,33h1v1h-1z M40,33h1v1h-1z M0,34h1v1h-1z M1,34h1v1h-1z M2,34h1v1h-1z M3,34h1v1h-1z M4,34h1v1h-1z M5,34h1v1h-1z M6,34h1v1h-1z M8,34h1v1h-1z M10,34h1v1h-1z M12,34h1v1h-1z M17,34h1v1h-1z M20,34h1v1h-1z M23,34h1v1h-1z M27,34h1v1h-1z M29,34h1v1h-1z M31,34h1v1h-1z M32,34h1v1h-1z M34,34h1v1h-1z M36,34h1v1h-1z M37,34h1v1h-1z M39,34h1v1h-1z M40,34h1v1h-1z M0,35h1v1h-1z M6,35h1v1h-1z M9,35h1v1h-1z M10,35h1v1h-1z M12,35h1v1h-1z M14,35h1v1h-1z M17,35h1v1h-1z M18,35h1v1h-1z M19,35h1v1h-1z M20,35h1v1h-1z M22,35h1v1h-1z M26,35h1v1h-1z M29,35h1v1h-1z M32,35h1v1h-1z M36,35h1v1h-1z M37,35h1v1h-1z M0,36h1v1h-1z M2,36h1v1h-1z M3,36h1v1h-1z M4,36h1v1h-1z M6,36h1v1h-1z M8,36h1v1h-1z M9,36h1v1h-1z M11,36h1v1h-1z M12,36h1v1h-1z M14,36h1v1h-1z M18,36h1v1h-1z M20,36h1v1h-1z M22,36h1v1h-1z M24,36h1v1h-1z M25,36h1v1h-1z M26,36h1v1h-1z M27,36h1v1h-1z M28,36h1v1h-1z M30,36h1v1h-1z M31,36h1v1h-1z M32,36h1v1h-1z M33,36h1v1h-1z M34,36h1v1h-1z M35,36h1v1h-1z M36,36h1v1h-1z M39,36h1v1h-1z M40,36h1v1h-1z M0,37h1v1h-1z M2,37h1v1h-1z M3,37h1v1h-1z M4,37h1v1h-1z M6,37h1v1h-1z M9,37h1v1h-1z M12,37h1v1h-1z M13,37h1v1h-1z M14,37h1v1h-1z M15,37h1v1h-1z M23,37h1v1h-1z M25,37h1v1h-1z M28,37h1v1h-1z M31,37h1v1h-1z M35,37h1v1h-1z M39,37h1v1h-1z M0,38h1v1h-1z M2,38h1v1h-1z M3,38h1v1h-1z M4,38h1v1h-1z M6,38h1v1h-1z M9,38h1v1h-1z M11,38h1v1h-1z M12,38h1v1h-1z M14,38h1v1h-1z M16,38h1v1h-1z M17,38h1v1h-1z M18,38h1v1h-1z M20,38h1v1h-1z M22,38h1v1h-1z M23,38h1v1h-1z M25,38h1v1h-1z M27,38h1v1h-1z M28,38h1v1h-1z M31,38h1v1h-1z M32,38h1v1h-1z M33,38h1v1h-1z M37,38h1v1h-1z M38,38h1v1h-1z M40,38h1v1h-1z M0,39h1v1h-1z M6,39h1v1h-1z M9,39h1v1h-1z M11,39h1v1h-1z M12,39h1v1h-1z M14,39h1v1h-1z M15,39h1v1h-1z M17,39h1v1h-1z M18,39h1v1h-1z M20,39h1v1h-1z M21,39h1v1h-1z M23,39h1v1h-1z M24,39h1v1h-1z M26,39h1v1h-1z M27,39h1v1h-1z M29,39h1v1h-1z M30,39h1v1h-1z M32,39h1v1h-1z M33,39h1v1h-1z M34,39h1v1h-1z M35,39h1v1h-1z M37,39h1v1h-1z M39,39h1v1h-1z M40,39h1v1h-1z M0,40h1v1h-1z M1,40h1v1h-1z M2,40h1v1h-1z M3,40h1v1h-1z M4,40h1v1h-1z M5,40h1v1h-1z M6,40h1v1h-1z M8,40h1v1h-1z M9,40h1v1h-1z M11,40h1v1h-1z M12,40h1v1h-1z M18,40h1v1h-1z M19,40h1v1h-1z M20,40h1v1h-1z M21,40h1v1h-1z M22,40h1v1h-1z M28,40h1v1h-1z M29,40h1v1h-1z M32,40h1v1h-1z M33,40h1v1h-1z M34,40h1v1h-1z M35,40h1v1h-1z M36,40h1v1h-1z M37,40h1v1h-1z M39,40h1v1h-1z"/></svg></div>
                 <div data-pupil-text="true" style="font-size: 9.0pt; line-height: 1.28;">
                   <div style="font-weight: 900; text-transform: uppercase;">2. LISTEN &bull; Audio Tour B</div>
-                  <div style="font-weight: 700;">Female Historian (~30s)</div>
+                  <div style="font-weight: 700;">Play on Whiteboard or scan at home</div>
                   <div>Opens <em>Bellary Famine (1877)</em>.</div>
                 </div>
               </div>
@@ -3106,7 +3060,7 @@
         <div style="flex: 1;">
           <div class="wb-kicker">Enquiry 5 &bull; Contrasting Claims Audit &amp; Punch Cartoon Tour • 1843–1914</div>
           <h2 class="wb-h1" style="font-size: 12.6pt;">Progress or Extraction? Auditing Claim, Tone &amp; Silences</h2>
-          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 12):</strong> Use your Lesson Notes on p. 12 and the 1778 vs 1877 Centrefold (pp. 8–9) to test both accounts.</div>
+          <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;"><strong>From Your Notes (p. 12):</strong> Use your Lesson Notes on p. 12 and the 1778 vs 1877 Centrefold (pp. 10–11) to test both accounts.</div>
         </div>
         <div class="wb-pill-box">Notes p. 12 &rarr; Task p. 13</div>
       </div>
@@ -3126,11 +3080,11 @@
           </div>
       </div>
       <div style="margin-bottom: 5px;">
-        <div class="core-step-head">Step 1 • Audit Both Accounts Against Your Notes</div>
+        <div class="core-step-head">Step 1 • Audit Both Accounts Against Your Lesson Notes</div>
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 38mm;">Audit Lens</th>
+              <th style="width: 32mm;">Audit Lens</th>
               <th>View A: Lord Curzon (1901)</th>
               <th>View B: Dadabhai Naoroji (1901)</th>
             </tr>
@@ -3142,24 +3096,24 @@
                   <div style="font-weight: 900; font-size: 9.1pt;">Main Claim &amp; Aim</div>
                   <div style="font-size: 8.6pt; font-weight: 600; line-height: 1.22;">What does this account argue empire achieved?</div>
                 </td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
                 <td>
                   <div style="font-weight: 900; font-size: 9.1pt;">Loaded Tone Words</div>
                   <div style="font-size: 8.6pt; font-weight: 600; line-height: 1.22;">Quote 1–2 revealing phrases from above.</div>
                 </td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
                 <td>
                   <div style="font-weight: 900; font-size: 9.1pt;">Evidence Left Out</div>
-                  <div style="font-size: 8.6pt; font-weight: 600; line-height: 1.22;">Which facts from your notes does it omit?</div>
+                  <div style="font-size: 8.6pt; font-weight: 600; line-height: 1.22;">Which key facts from your notes does it omit?</div>
                 </td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
-                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
           </tbody>
         </table>
@@ -3169,19 +3123,19 @@
     <div style="border-top: 2px solid #000000; padding-top: 4px; margin-top: 4px; margin-bottom: 4px; flex-shrink: 0;">
       <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 3px;">
         <span style="font-size: 9.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25px; color: #000000;">Step 2 • Written Questions</span>
-        <span data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; font-style: italic; color: #000000;">Inspect on Class Whiteboard or scan at home</span>
+        <span data-pupil-text="true" style="font-size: 9.0pt; font-weight: 700; font-style: italic; color: #000000;">Inspect Punch 1843 cutaway on Class Whiteboard or scan at home</span>
       </div>
       
       <div style="display: grid; grid-template-columns: 1fr 18mm; gap: 9px; align-items: start;">
          <div><div style="border-left: 3px solid #000000; padding: 1px 0 1px 8px; margin-bottom: 4px;">
-         <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.3pt; line-height: 1.35;">Compare Punch’s 1843 two-tier Britain (QR) with infrastructure claims in your notes, famine evidence, and protest movements.</div>
-         <div data-caption="true" style="font-size: 8.3pt; font-weight: 700; font-style: italic; margin-top: 1px; color: #000000;">John Leech, Punch Vol. V (1843) • Source C</div>
+         <div data-pupil-text="true" class="core-extract-lora" style="font-size: 9.3pt; line-height: 1.35;">“Dear lady, they are trying to get the poor girls to say that it is all lies that has been printed, and trying to make them sign papers to say it is lies; dear lady, no one knows what we have to put up with, and we will not sign them.”</div>
+         <div data-caption="true" style="font-size: 8.3pt; font-weight: 700; font-style: italic; margin-top: 1px; color: #000000;">Bryant &amp; May Matchgirls to Annie Besant (14 July 1888) • Source B • Pair with Punch 1843 (Audio Tour)</div>
        </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
         <span class="open-prompt-tag">Q1</span><strong>My Core Argument:</strong> Did the Second British Empire mainly modernise its colonies or drain them? Weigh both accounts with evidence.
       </div>
       <div data-pupil-text="true" class="core-pupil-copy" style="font-size: 9.0pt; line-height: 1.3; margin-bottom: 3px;">
-        <span class="open-prompt-tag">Q2</span><strong>Dual-Lens Check &amp; Punch 1843 Cartoon (Audio Tour):</strong> What does placing Punch (1843) beside Curzon and Naoroji reveal about who gained—and who paid—both overseas and in Britain?
+        <span class="open-prompt-tag">Q2</span><strong>Matchgirls’ Strike (1888) &amp; Punch 1843 Cartoon (Audio Tour):</strong> What do the Matchgirls’ letter above and Punch’s 1843 cutaway reveal about who gained—and who paid—both in Britain and overseas?
       </div></div>
          
     <div class="core-qr-badge" style="width: 16.5mm;">
@@ -3440,7 +3394,7 @@
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 44mm;">Force</th>
+              <th style="width: 36mm;">Force</th>
               <th>What Happened &amp; Why It Weakened British Rule</th>
             </tr>
           </thead>
@@ -3449,29 +3403,23 @@
               <tr>
                 <td style="font-weight: 900; font-size: 9.0pt;">
                   <div>Anti-Colonial Protest</div>
-                  <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.2;">Compare campaigns across India &amp; Africa in your notes</div>
+                  <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.2;">Compare mass campaigns across India and Africa</div>
                 </td>
-                <td class="line-cell">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
                 <td style="font-weight: 900; font-size: 9.0pt;">
                   <div>WWII Debt &amp; Attlee</div>
-                  <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.2;">Trace wartime cost &amp; withdrawal decisions in your notes</div>
+                  <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.2;">Trace wartime cost and Britain’s exit decisions</div>
                 </td>
-                <td class="line-cell">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
               <tr>
                 <td style="font-weight: 900; font-size: 9.0pt;">
                   <div>Suez Crisis (1956)</div>
-                  <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.2;">Explain the crisis turning point &amp; US intervention in your notes</div>
+                  <div style="font-weight: 600; font-size: 8.6pt; line-height: 1.2;">Explain the crisis turning point and US loan pressure</div>
                 </td>
-                <td class="line-cell">
-                  <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
-                </td>
+                <td class="line-cell"><div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div></td>
               </tr>
           </tbody>
         </table>
@@ -3622,7 +3570,7 @@
     <div class="page-body-full" style="justify-content: flex-start;">
       <div class="wb-header-bar">
         <div style="flex: 1; min-width: 0;">
-          <div class="wb-kicker">The Unexpected Museum &bull; Material Culture Finale (1783–1914)</div>
+          <div class="wb-kicker">The Unexpected Museum &bull; Material Culture Finale (1783–1965)</div>
           <h2 class="wb-h1" style="font-size: 12.6pt;">Settle the Historian’s Debate: Who Built—and Who Paid For—the Second Empire?</h2>
           <div data-pupil-text="true" class="core-pupil-copy" style="margin-top: 2px;">Using the six physical objects across this unit rather than official speeches alone, pair one object that supports each claim below—then write your own Curator’s Plaque.</div>
         </div>
@@ -4518,6 +4466,11 @@
         });
         if (!barrier) return;
 
+        // First trim any lines that collide with the barrier (e.g., if fonts reflowed after DOMContentLoaded)
+        while (stack.children.length > 1 && stack.getBoundingClientRect().bottom > barrier.getBoundingClientRect().top - 8) {
+          stack.removeChild(stack.lastElementChild);
+        }
+
         // If this stack sits inside a flex wrapper ending cleanly before barrier, fill until < lineH remains
         for (let guard = 0; guard < 24; guard++) {
           const stackRect = stack.getBoundingClientRect();
@@ -4546,9 +4499,15 @@
       });
     }
   
-    document.addEventListener('DOMContentLoaded', function () {
+    function runCoreKs3AutoFit() {
       if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
       if (typeof autoFillCoreKs3Lines === 'function') autoFillCoreKs3Lines();
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+      runCoreKs3AutoFit();
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(runCoreKs3AutoFit);
+      }
     });
   </script>
 </body>

@@ -1431,25 +1431,25 @@ const UNIT_DATA = {
         "rows": [
           {
             "label": "Political Split",
-            "c1": "Caliphs lost army power to Buyids in 945",
+            "c1": "",
             "c2": "",
             "c3": ""
           },
           {
             "label": "Books & Learning",
             "c1": "",
-            "c2": "Founded Al-Azhar mosque & college after 969",
+            "c2": "",
             "c3": ""
           },
           {
             "label": "Trade & Shared Networks",
             "c1": "",
             "c2": "",
-            "c3": "Bought Baghdad books; Spanish paper workshops spread west"
+            "c3": ""
           }
         ],
-        "synthesisHeading": "Step 2 • Mechanism Analysis: Why Rivalry Did Not Stop Connection ([1.4–1.5])",
-        "synthesisPrompt": "Using concrete evidence from [1.4] and [1.5], explain what linked scholars and merchants across all three rival capitals despite political division:"
+        "synthesisHeading": "Step 2 • Mechanism Analysis: Why Rivalry Did Not Stop Connection",
+        "synthesisPrompt": "Using concrete evidence from your Lesson Notes, explain what linked scholars and merchants across all three rival capitals despite political division:"
       },
       "key_individuals": [
         {
@@ -2904,12 +2904,12 @@ const UNIT_DATA = {
         "question": "Explain why “The Silk Road” misleads historians, weigh the Mongol paradox, and test how Al-Idrisi’s 1154 world map reframes Afro-Eurasian networks.",
         "splitColumns": [
           {
-            "heading": "Why “One Silk Road” Misleads ([2.1–2.2, 2.5])",
-            "prompt": "Give two reasons from [2.1–2.2, 2.5] why the name “Silk Road” misleads (covering land, sea, and unintended cargo):"
+            "heading": "Why “One Silk Road” Misleads",
+            "prompt": "Give two reasons from your notes why the name “Silk Road” misleads (covering land relays, sea routes, and cargo):"
           },
           {
-            "heading": "The Mongol Paradox ([2.3–2.4])",
-            "prompt": "Weigh Mongol destruction against how their empire helped travellers and trade cross Eurasia ([2.3–2.4]):"
+            "heading": "The Mongol Paradox",
+            "prompt": "Weigh Mongol destruction against how their empire helped travellers and trade cross Eurasia:"
           }
         ],
         "rings": [
@@ -2938,15 +2938,12 @@ const UNIT_DATA = {
         ],
         "bottomSource": {
           "heading": "Audio-Tour Focus • Muhammad al-Idrisi (1154)",
-          "accessNote": "Inspect in class or scan QR at home",
-          "image": "/images/medieval_world_connected/l02_src_a_al_idrisi_map_1154.jpg",
-          "imageAlt": "Muhammad al-Idrisi Tabula Rogeriana world map of 1154 drawn with South at the top",
-          "imageWidthMm": 46,
-          "imageMaxHeightMm": 36,
+          "accessNote": "Inspect Al-Idrisi (1154) on Whiteboard or scan QR",
           "tourId": "mwc_cf_al_idrisi_1154",
           "qrLabel": "Al-Idrisi Tour",
-          "caption": "Tabula Rogeriana (1154): Drawn by Andalusi Muslim geographer al-Idrisi for Christian King Roger II of Sicily, oriented South-at-top.",
-          "prompt": "Using Al-Idrisi’s 1154 South-up map alongside Frankopan and Hansen above, explain why Eurocentric labels mislead—and whether a museum should keep or rename “The Silk Road”:",
+          "extract": "“From the lands of the Arabs and the Somali coast come frankincense, ambergris, ivory, and pearls, brought in great merchant ships catching the seasonal monsoon winds to our harbours at Quanzhou.”",
+          "attribution": "Zhao Rugua on Song Sea Trade (1225) • Source B • Pair with Al-Idrisi 1154 Map (Audio Tour)",
+          "prompt": "Using Zhao Rugua and Al-Idrisi’s 1154 South-up map beside Frankopan and Hansen above, why do Eurocentric labels mislead—and what should a museum name these routes?",
           "lines": 3
         }
       },
@@ -4385,22 +4382,22 @@ const UNIT_DATA = {
         "cornellBridge": "Trace shifting experiences across Clermont & Mainz [3.2–3.3], Constantinople & Antioch [3.4], and July 1099 Jerusalem [3.5].",
         "question": "Compare how different groups experienced each stage of 1095–1099, test the Muslim disunity counterfactual, and audit Clermont against Mainz.",
         "step1Heading": "Step 1 • Three Turning Points, Clashing Experiences (1095–1099)",
-        "canvasPrompt": "Using [3.2–3.5], explain what each stage meant for Western knights vs Byzantine Christians, Rhineland Jews, and Levantine Muslims:",
+        "canvasPrompt": "Explain what each stage meant for Western knights vs Byzantine Christians, Rhineland Jews, and Levantine Muslims:",
         "bands": [
           {
-            "band": "1 · Nov 1095 Clermont & May 1096 Mainz ([3.2–3.3])",
+            "band": "1 · Nov 1095 Clermont & May 1096 Mainz",
             "prompt": "What drew Western knights to march—and what sudden catastrophe struck communities along the Rhine?"
           },
           {
-            "band": "2 · 1097–1098 Constantinople & Antioch ([3.4])",
+            "band": "2 · 1097–1098 Constantinople & Antioch",
             "prompt": "How did Byzantine rulers react to the arriving Franks, and why did trust break down between them?"
           },
           {
-            "band": "3 · 15 July 1099 Jerusalem & Ascalon ([3.5])",
+            "band": "3 · 15 July 1099 Jerusalem & Ascalon",
             "prompt": "Why did different eyewitnesses remember July 1099 in sharply opposing ways?"
           }
         ],
-        "counterfactualPrompt": "Seljuk–Fatimid Disunity Check ([3.1, 3.5]): If Muslim lords in Damascus, Aleppo, and Fatimid Cairo had united before 1098—or if Alexios I had never appealed to Rome—would the First Crusade have taken Jerusalem?",
+        "counterfactualPrompt": "If Muslim lords in Damascus, Aleppo, and Fatimid Cairo had united before 1098—or if Alexios I had never appealed to Rome—would the First Crusade have taken Jerusalem?",
         "counterfactualLines": 2,
         "bottomSource": {
           "heading": "Primary Voices • Clermont (1095) vs Mainz (1096)",
@@ -4409,7 +4406,7 @@ const UNIT_DATA = {
           "attribution": "Latin Crusade Chronicle (Source A) paired with Mainz Hebrew Chronicle (Source C)",
           "sourceLetter": "C",
           "qrLabel": "Source C QR",
-          "prompt": "Using both eyewitness voices and [3.2–3.3], explain why one campaign produced both ecstatic religious zeal and sudden civilian slaughter:",
+          "prompt": "Using both eyewitness voices and your notes, explain why one campaign produced both ecstatic religious zeal and sudden civilian slaughter:",
           "lines": 3
         }
       },
@@ -5871,7 +5868,7 @@ const UNIT_DATA = {
           "Steven Runciman (1951–54)",
           "Paul M. Cobb (2014)"
         ],
-        "step1Heading": "Step 1 • Audit Both Historians Against Your Outremer Notes ([4.1–4.5])",
+        "step1Heading": "Step 1 • Audit Both Historians Against Your Outremer Notes",
         "extracts": [
           {
             "label": "The Traditional View (1950s)",
@@ -5887,36 +5884,33 @@ const UNIT_DATA = {
         "auditRows": [
           {
             "dim": "Evidence Each Uses",
-            "prompt": "Name 1 war/clash OR 1 peaceful tie each fits [4.1–4.4]",
-            "lines": 2
+            "prompt": "Name 1 war/clash OR 1 peaceful tie each fits",
+            "lines": 3
           },
           {
             "dim": "1099–1291 Omitted",
             "prompt": "What key Outremer evidence does this historian leave out?",
-            "lines": 2
+            "lines": 3
           }
         ],
         "factorBar": {
-          "prompt": "Tick the two sharpest proofs that best settle this debate, then explain below:",
+          "prompt": "Tick the two sharpest proofs that best settle this debate, then answer below:",
           "options": [
-            "Queen Melisende’s Court [4.1]",
-            "Usama & Ibn Jubayr [4.2]",
-            "Hattin 1187 & Acre 1191 [4.3–4.4]",
-            "1192 Truce & Mamluks [4.4–4.5]"
+            "Queen Melisende’s Court",
+            "Usama & Ibn Jubayr",
+            "Hattin 1187 & Acre 1191",
+            "1192 Truce & Shajar al-Durr"
           ],
           "lines": 0
         },
         "bottomSource": {
-          "heading": "Primary Myth-Buster • Luttrell Psalter (c. 1325–40)",
-          "accessNote": "Inspect in class or scan Source D QR",
-          "image": "/images/medieval_world_connected/l04_src_d_luttrell_richard_saladin.jpg",
-          "imageAlt": "Fourteenth-century Luttrell Psalter illustration showing an imagined mounted duel between Richard I and Saladin",
-          "imageWidthMm": 46,
-          "imageMaxHeightMm": 34,
+          "heading": "Primary Witnesses • Ibn Jubayr (1184) & Luttrell Myth (Source D QR)",
+          "accessNote": "Inspect Luttrell illumination on Whiteboard or scan Source D QR",
           "sourceLetter": "D",
           "qrLabel": "Source D QR",
-          "caption": "Luttrell Psalter (c. 1325–40): Invented English storybook joust between King Richard I and Sultan Saladin.",
-          "prompt": "Why did later artists invent this face-to-face duel when [4.4] shows Richard and Saladin never met—and what does Shajar al-Durr’s 1250 dinar [4.5] add to Outremer’s end?",
+          "extract": "“One of the most astonishing things is that Muslim caravans pass safely into Frankish lands while soldiers fight elsewhere... Christian customs clerks at Acre write their accounts politely in Arabic.”",
+          "attribution": "Ibn Jubayr’s Travelogue in Crusader Acre (1184) • Source B • Pair with Luttrell Psalter (Source D QR)",
+          "prompt": "How do Ibn Jubayr’s 1184 observations (above) and the invented Luttrell duel (QR) test Runciman’s claim of total hatred against Cobb’s view?",
           "lines": 3
         },
         "auditLineRows": 3
@@ -7368,15 +7362,15 @@ const UNIT_DATA = {
         "annotateCues": [
           {
             "label": "1. Gold Crown & Orb",
-            "hint": "Painted in 1375 Mallorca—how does it feed European clichés?"
+            "hint": "Painted in 1375 Mallorca—what European cliché about Africa does it feed?"
           },
           {
-            "label": "2. Silk Robes & Sahara Rider",
-            "hint": "What Nile & Maghribi trade links [5.2–5.3] appear?"
+            "label": "2. Silk Robes & Rider",
+            "hint": "Which desert and Nile trade connections appear in the painter’s scene?"
           },
           {
-            "label": "3. Left Outside the Frame",
-            "hint": "What vital parts of Mali’s economy, builders, and oral traditions [5.1–5.4] did the painter leave out?"
+            "label": "3. Outside the Frame",
+            "hint": "Which parts of Mali’s builders, faith, and oral history are left unseen?"
           }
         ],
         "accessNote": "Inspect detail on Class Whiteboard or scan QR at home to view Mali sources.",
@@ -7394,7 +7388,7 @@ const UNIT_DATA = {
             "label": "Al-Umari on Cairo (1337–38)",
             "quote": "“Mansa Musa refused to kiss the ground: I came for the Pilgrimage... Gold’s value fell against silver for twelve years, yet he had to borrow silver on his return.”",
             "attribution": "Mamluk Encyclopaedia (Source A)",
-            "prompt": "How does borrowing silver on the trip home bust the modern “$400B man” myth [5.3]?",
+            "prompt": "How does borrowing silver on the trip home bust the modern “$400B man” myth?",
             "lines": 2
           },
           {
@@ -7406,7 +7400,7 @@ const UNIT_DATA = {
           }
         ],
         "closingStepHeading": "Step 3 • Final Judgement Beyond Gold Alone",
-        "closingQuestion": "Using three distinct pieces of evidence from [5.1–5.4], what does Mali reveal about power, faith, and craft beyond royal gold?",
+        "closingQuestion": "Using three distinct pieces of evidence from your notes, what does Mali reveal about power, faith, and craft beyond royal gold?",
         "closingLines": 3
       },
       "key_individuals": [
@@ -8858,43 +8852,40 @@ const UNIT_DATA = {
         "cornellBridge": "Trace pre-1500 global hubs on the Afro-Eurasia map [6.1–6.5], then contrast London Psalter (c. 1265) with Fra Mauro (c. 1450).",
         "question": "Trace the trade networks across Afro-Eurasia, weigh Africa’s urban centres against Europe before 1500, and answer using Fra Mauro and Oba Ozolua.",
         "mapTitle": "Step 1 • Trace Pre-1500 Connected Afro-Eurasia (Natural Earth GIS)",
-        "mapPrompt": "Annotate overland relays, Saharan trails, and monsoon shipping alongside Zimbabwe, Songhai, Benin, Kilwa, and Lisbon [6.1–6.4]:",
+        "mapPrompt": "Annotate overland relays, Saharan trails, and monsoon shipping alongside Zimbabwe, Songhai, Benin, Kilwa, and Lisbon:",
         "svg_url": "/images/medieval_world_connected/maps/mwc_enq6_connected_worlds_mono.svg",
         "splitColumns": [
           {
-            "heading": "Great Zimbabwe, Kilwa & Songhai ([6.1–6.2])",
+            "heading": "Great Zimbabwe, Kilwa & Songhai",
             "prompt": "Select two concrete examples from your notes proving wealth, engineering, or strong rule across southern, eastern, or western Africa:"
           },
           {
-            "heading": "Benin & Europe’s Outer Edge ([6.3–6.4])",
+            "heading": "Benin & Europe’s Outer Edge",
             "prompt": "Use evidence from your notes to explain why early contact before 1500 was a “trade of equals” rather than European control:"
           }
         ],
         "significanceRows": [
           {
-            "criterion": "Great Zimbabwe & Kilwa [6.1]",
+            "criterion": "Great Zimbabwe & Kilwa",
             "prompt": "Identify concrete evidence of southern and eastern African architecture, wealth, or oceanic trade."
           },
           {
-            "criterion": "Songhai & Timbuktu [6.2]",
+            "criterion": "Songhai & Timbuktu",
             "prompt": "Identify key rulers and how they built military and scholarly power along the Niger."
           },
           {
-            "criterion": "Kingdom of Benin & Europe [6.3–6.4]",
+            "criterion": "Kingdom of Benin & Europe",
             "prompt": "Identify how Benin traded and conducted diplomacy with Europe on equal terms."
           }
         ],
         "bottomSource": {
-          "heading": "Audio-Tour Contrast • Psalter (1265) vs Fra Mauro (1450)",
-          "accessNote": "Compare maps in class or scan QR",
-          "image": "/images/medieval_world_connected/tour_london_psalter_map_1265.jpg",
-          "imageAlt": "London Psalter world map c. 1265 placing Jerusalem at the centre",
-          "imageWidthMm": 42,
-          "imageMaxHeightMm": 38,
+          "heading": "Primary Voice & Map Tour • Oba Ozolua (1485) & Psalter vs Fra Mauro",
+          "accessNote": "Compare Psalter (1265) & Fra Mauro (1450) on Whiteboard or scan QR",
           "tourId": "mwc_cf_psalter_map_1265",
           "qrLabel": "Map Tour",
-          "caption": "London Psalter Map (c. 1265, Jerusalem centred) vs Fra Mauro’s 1450 Venetian map [6.4] putting South on top.",
-          "prompt": "Why does moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) and 1485 Benin diplomacy prove the world had “multiple centres” [6.5] before 1500?",
+          "extract": "“The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”",
+          "attribution": "Portuguese Royal Chronicle on Oba Ozolua’s Benin Embassy (c. 1485) • Source C • Pair with Map Tour (QR)",
+          "prompt": "How do Oba Ozolua’s 1485 Lisbon embassy and moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) prove the world had “multiple centres” before 1500?",
           "lines": 3
         }
       },

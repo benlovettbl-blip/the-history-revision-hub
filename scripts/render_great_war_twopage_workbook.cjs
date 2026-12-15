@@ -195,7 +195,7 @@ const GW_CONFIG = {
       ],
       tourId: 'gw1_cf_versailles_1871',
       tourLabel: 'A',
-      narratorLabel: 'Male Historian',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Versailles (1871)',
       contextHeading: 'Commissioned Context (1871–1885)',
       contextHtml:
@@ -220,7 +220,7 @@ const GW_CONFIG = {
       ],
       tourId: 'gw1_cf_tache_noire_1887',
       tourLabel: 'B',
-      narratorLabel: 'Female Historian',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'La Tache Noire (1887)',
       contextHeading: 'Archival Context (1887)',
       contextHtml:

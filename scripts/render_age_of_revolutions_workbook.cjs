@@ -54,7 +54,7 @@ const config = {
       'Commercial-cleared holdings: Bibliothèque nationale de France, Musée du Louvre, Prado, Rijksmuseum & LSE Women’s Library.',
   },
   workedStage1Model: [
-    { cue: 'Pre-1789', note: '3 Estates: clergy/nobles dodged tax → 98% Third Estate paid dues' },
+    { cue: 'Example [1.1] Pre-1789', note: '3 Estates: clergy/nobles dodged tax → 98% Third Estate paid dues' },
     { cue: '1788–May 89', note: 'US war debt + hail famine → bread 80% wages → Estates voted 2–1' },
     { cue: 'Oct 1789', note: '7,000 women marched to Versailles → king moved inside Paris' },
   ],
@@ -77,8 +77,8 @@ const config = {
       ],
       lessonNum: 1,
       tourId: 'aor_cf_versailles_1789',
-      tourLabel: '(3 Beats · 0:38)',
-      narratorLabel: 'Guided Audio Tour · British Female Historian',
+      tourLabel: 'A',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: '5 October 1789 March',
       contextHeading: 'Historical Context',
       contextHtml:
@@ -103,8 +103,8 @@ const config = {
       ],
       lessonNum: 6,
       tourId: 'aor_cf_coronation_1911',
-      tourLabel: '(3 Beats · 0:48)',
-      narratorLabel: 'Guided Audio Tour · British Male Historian',
+      tourLabel: 'B',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: '1911 Coronation March',
       contextHeading: 'Historical Context',
       contextHtml:

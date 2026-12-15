@@ -74,7 +74,7 @@
           "label": "Control of Cloth & Taxes",
           "cells": {
             "c1": {
-              "hint": "Pre-filled benchmark cell from [2.1].",
+              "hint": "Check [2.1]: who controlled Bengal & Gujarat cloth production and taxation before 1700?",
               "check": "Mughal Bengal & Gujarat (>25% world cloth; Dhaka muslin)"
             },
             "c2": {
@@ -361,8 +361,8 @@
         "check": "Railways, canals, and telegraphs primarily served imperial army mobility and raw-crop export; paired with £30–40m annual tax drain and 10m famine deaths, extraction outweighed modernisation for ordinary Indians."
       },
       "bottomSource": {
-        "hint": "Compare John Leech's 1843 Punch 'Capital & Labour' cutaway (workers underground vs rich above) with colonial extraction [5.1–5.5].",
-        "check": "Punch (1843) shows wealth at home rested on hidden underground labour just as Crystal Palace pride ([5.1]) rested on Indian tax drain and peasant famine deaths ([5.3–5.4])."
+        "hint": "Pair the 1888 Matchgirls’ refusal to sign false denials (Source B) with Punch’s 1843 Capital & Labour cutaway.",
+        "check": "The 1888 Matchgirls’ letter proves impoverished women at home risked phossy jaw while creating Victorian wealth, matching Punch (1843) and showing ordinary workers in both Britain and India paid the price of imperial riches."
       }
     },
     "lesson_6": {

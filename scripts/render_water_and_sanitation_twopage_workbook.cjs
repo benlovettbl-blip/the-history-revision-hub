@@ -197,7 +197,7 @@ const WAS_CONFIG = {
       ],
       tourId: 'was_cf_lieferinxe_1497',
       tourLabel: 'A',
-      narratorLabel: 'Male Historian (0:33)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Marseille Plague (1497)',
       contextHeading: 'Archival Context (1497)',
       contextHtml:
@@ -217,12 +217,12 @@ const WAS_CONFIG = {
         '<strong>Albert Edelfelt</strong>, <em>Louis Pasteur in His Laboratory</em> (1885, Musée d’Orsay, Paris, Public Domain)',
       clues: [
         { title: 'Clue 1 (Centre Hands)', detail: 'What is Louis Pasteur lifting toward the window light, and what sits in his other hand?' },
-        { title: 'Clue 2 (Right Bench)', detail: 'Name three glass or brass objects arranged along the wooden workbench and shelf.' },
+        { title: 'Clue 2 (Right Bench)', detail: 'What kinds of scientific tools and containers line the wooden workbench and shelf?' },
         { title: 'Clue 3 (Room & Mood)', detail: 'How do the lighting, clothing, and calm setting differ from the crowded street on Page 8?' },
       ],
       tourId: 'was_cf_pasteur_1885',
       tourLabel: 'B',
-      narratorLabel: 'Female Historian (0:37)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Pasteur’s Lab (1885)',
       contextHeading: 'Archival Context (1885)',
       contextHtml:

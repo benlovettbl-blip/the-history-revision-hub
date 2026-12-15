@@ -66,7 +66,7 @@ function renderIndCustomTaskBody(cfg, r, helpers) {
         <table class="core-table">
           <thead>
             <tr>
-              <th style="width: 34mm;">${esc(cols[0])}</th>
+              <th style="width: 26mm;">${esc(cols[0])}</th>
               <th>${esc(cols[1])}</th>
               <th>${esc(cols[2])}</th>
               <th>${esc(cols[3])}</th>
@@ -237,7 +237,7 @@ const IND_CONFIG = {
       ],
       tourId: 'iae_cf_cottonopolis_1852',
       tourLabel: 'A',
-      narratorLabel: 'Male Historian (0:39)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Cottonopolis (1852)',
       contextHeading: 'Commissioned Context (1852)',
       contextHtml:
@@ -262,7 +262,7 @@ const IND_CONFIG = {
       ],
       tourId: 'iae_cf_over_london_1872',
       tourLabel: 'B',
-      narratorLabel: 'Female Historian (0:41)',
+      narratorLabel: 'Play on Whiteboard or scan at home',
       tourShortTitle: 'Over London (1872)',
       contextHeading: 'Archival Context (1872)',
       contextHtml:

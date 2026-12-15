@@ -5087,7 +5087,7 @@ export const UNIT_RELIC_COLLECTIONS = {
     unitId: 'second_british_empire',
     title: 'The Unexpected Museum: Six Objects of the Second Empire',
     subtitle: 'Solve each everyday artefact before looking up the official histories—then judge who built and who paid for the empire.',
-    era: '1783–1914',
+    era: '1783–1965',
     keyStage: 'KS3',
     curatorDebate: {
       title: 'Settle the Historian’s Debate: Who Built—and Who Paid For—the Second Empire?',
@@ -5405,7 +5405,7 @@ export const UNIT_RELIC_COLLECTIONS = {
     title: 'The Unexpected Museum: Six Objects of Country & Empire',
     subtitle:
       'Solve six genuine physical objects—never shown in your lesson spreads—before checking colonial files, then judge what really shaped Australia.',
-    era: '1770–1938',
+    era: '1770–1901',
     keyStage: 'KS3',
     curatorDebate: {
       title: 'Settle the Historian’s Debate: Who Shaped Modern Australia Most?',

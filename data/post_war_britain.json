@@ -2153,10 +2153,11 @@
         "counterfactual": "Counterfactual Check: If the First World War had not broken out in 1914, would women have won the vote by 1918? Give one reason from your notes.",
         "verdictPrompt": "My Core Argument: Which single factor most forced MPs to pass the 1918 Act, and why did it still leave millions of women excluded?",
         "bottomSource": {
-          "heading": "Silver WSPU Hunger Strike Medal (1912)",
+          "heading": "Step 2 • Tax Resistance (1913) & Hunger Strike Medal (1912)",
           "accessNote": "Inspect Helen MacRae’s medal on Class Whiteboard or scan QR",
-          "caption": "Silver WSPU Hunger Strike Medal awarded to Helen MacRae (1912), featuring Holloway Prison ribbons and bars for force-feeding.",
-          "prompt": "How do the medal’s silver bars and ribbons help explain why WSPU militancy kept suffrage on Britain’s front pages?",
+          "extract": "“When the women of England are enfranchised and the State acknowledges me as a citizen, I shall, of course, pay my share willingly towards its upkeep, if I am not a fit person for the purposes of representation, why should I be a fit person for taxation?”.",
+          "attribution": "Princess Sophia Duleep Singh (30 December 1913) • Source D • Pair with 1912 Medal (QR)",
+          "prompt": "How do tax resistance and Helen MacRae’s silver hunger-strike medal show why WSPU militancy kept suffrage on Britain’s front pages?",
           "tourId": "pwb_l1_src",
           "qrLabel": "1912 Medal"
         }
@@ -6162,26 +6163,27 @@
         "auditRows": [
           {
             "dim": "Legal Rights & Arrival",
-            "prompt": "1948 Act & Tilbury work",
+            "prompt": "How does each account describe legal status and arrival?",
             "lines": 2
           },
           {
             "dim": "Housing, Banks & Streets",
-            "prompt": "Landlords, loans & 1958",
+            "prompt": "What housing, credit, or street barriers does each note?",
             "lines": 2
           },
           {
             "dim": "Community Response",
-            "prompt": "Pardner clubs & Carnival",
+            "prompt": "How did Caribbean Britons organise and respond?",
             "lines": 2
           }
         ],
         "verdictPrompt": "My Core Argument: Which historian gives the more convincing verdict on the 1950s Windrush experience, and why?",
         "bottomSource": {
-          "heading": "HMT Empire Windrush Passenger Manifest (22 June 1948)",
+          "heading": "Step 2 • Claudia Jones (1959) & Windrush Manifest (1948)",
           "accessNote": "Inspect the 1948 manifest on Class Whiteboard or scan QR",
-          "caption": "Board of Trade passenger manifest listing skilled trades, addresses, and British nationality of Windrush arrivals at Tilbury Docks.",
-          "prompt": "How do the occupations and addresses recorded on the manifest challenge stereotypes faced by Caribbean newcomers?",
+          "extract": "“A people's art is the genesis of their freedom. In the face of the racial terror of Notting Hill, our answer must not be fear or retreat, but unity and cultural pride. This Carnival is our declaration to Britain that we are here to stay, that our art, our calypso, and our steel bands are an enduring gift to this country. We bring our Caribbean warmth to wash away the bitterness of hatred.”",
+          "attribution": "Claudia Jones, Caribbean Carnival Manifesto (January 1959) • Source E • Pair with 1948 Manifest (QR)",
+          "prompt": "How do Windrush passenger trades (QR) and Claudia Jones’s 1959 call for unity challenge the stereotypes described by Sheila Patterson?",
           "tourId": "pwb_l3_src",
           "qrLabel": "1948 Manifest"
         }
@@ -10586,9 +10588,9 @@
         "step2Heading": "Step 2 • Weigh Who Drove Change Across 1897–1995: Below vs Westminster",
         "agencySort": {
           "belowLabel": "Pressure From Below (Campaigners)",
-          "belowPrompt": "Best evidence from Dagenham, Pride, Grunwick, LGSM & DAN:",
+          "belowPrompt": "Select two grassroots movements or leaders from your Lesson Notes:",
           "aboveLabel": "Action From Above (Westminster)",
-          "abovePrompt": "Key laws & ministers (Castle, Jenkins, 1967, 1970, 1995):"
+          "abovePrompt": "Select two laws or parliamentary reforms from your Lesson Notes:"
         },
         "precisionPrefix": "Precision Verb: Grassroots protest",
         "precisionVerbs": [
@@ -10599,9 +10601,11 @@
         ],
         "precisionSuffix": "Westminster reform.",
         "bottomSource": {
-          "heading": "1984 Islington “Coal Not Dole” Solidarity Rally",
+          "heading": "Step 3 • Jayaben Desai (1976) & Islington Rally (1984)",
           "accessNote": "Inspect the 1984 solidarity rally photo on Whiteboard or scan QR",
-          "prompt": "How do alliances like Grunwick (1976–77) and LGSM (1984–85) prove solidarity widened British civil rights?",
+          "extract": "“What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips, others are lions who can bite your head off. We are those lions, Mr Manager!”",
+          "attribution": "Jayaben Desai, Grunwick Strike Leader (August 1976) • Source C • Pair with 1984 Rally (QR)",
+          "prompt": "How do voices like Jayaben Desai (1976) and alliances such as LGSM (1984–85) prove solidarity widened British civil rights?",
           "tourId": "pwb_l6_src_d",
           "qrLabel": "1984 Rally"
         }
