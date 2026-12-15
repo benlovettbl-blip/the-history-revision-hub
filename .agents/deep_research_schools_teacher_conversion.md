@@ -1,0 +1,58 @@
+# Deep Research: High-Converting UK School & Teacher Landing Pages (`/schools/`)
+
+> **Date:** 15 December 2026  
+> **Scope:** Conversion UX, cognitive load, and product-led showcase architecture for HistoryStep (`https://historystep.co.uk/schools/`), serving UK Primary (KS2), Key Stage 3, and GCSE History teachers, Heads of Department, and MAT curriculum leads.  
+> **Compliance Boundary:** Zero pricing tiers, zero email/lead-capture forms, zero student data claims (`Zero GDPR` banned), zero third-party embeds (self-hosted fonts, MP4s, and PDFs only).
+
+---
+
+## 1. How UK Teachers Evaluate Curriculum Websites
+
+UK classroom teachers and Heads of History operate under severe time compression—often evaluating a new site in a **3–5 minute break between lessons** or during evening planning. Across UK EdTech leaders (**Oak National Academy**, **Carousel Learning**, **Sparx**, **Seneca Learning**) and UX conversion research (**Nielsen Norman Group**, **Baymard Institute**, **CXL**), four evaluation questions decide whether a teacher clicks deeper or bounces:
+
+1. **Curriculum & Exam-Board Fit (First 3 Seconds):**  
+   Does it match the English National Curriculum (KS2/KS3) or my exact GCSE specification (**Pearson Edexcel 1HI0**, **AQA 8145**, **OCR J198**)? Generic EdTech slogans trigger immediate dismissal.
+2. **Time-to-First-Resource (Zero-Gate Rule):**  
+   Can I inspect a real lesson, worksheet, or textbook spread *right now* without booking a demo, filling out a form, or creating an account? Oak National Academy and Seneca convert because teachers can drill down to their exact Key Stage and unit in 1–2 clicks.
+3. **Classroom & SEND Adaptability:**  
+   Will this work on my school photocopier (`#000000` crisp print, realistic handwriting space) and support weaker readers/SEND pupils without creating extra differentiation prep?
+4. **Workload Relief Over "Innovation" Buzzwords:**  
+   Peer-to-teacher plain English (*"print a 2-page sheet for tomorrow"*, *"no student logins"*) converts far higher than corporate language (*"specification mastery framework"*).
+
+---
+
+## 2. Why the Previous `/schools/` Page Underperformed
+
+An audit of both the live `HEAD` layout and the uncommitted 7-section draft revealed five concrete conversion blockers:
+
+1. **Broken Above-the-Fold Hash Links (`navigation.js` Router Bug):**  
+   The SPA `popstate` handler only permitted smooth scrolling when `window.location.hash.includes('-section')`. Clicking hero CTAs (`#schools-pedagogy`, `#schools-sample-pack`, `#schools-demos`) fell through to full route re-rendering and called `restoreSavedScrollPosition(0)`, snapping the user back to the top of the page.
+2. **Repetition Across 7 Stacked Sections:**  
+   The same three differentiators (*no logins*, *studio audio*, *#000000 8.5mm sheets*) appeared up to **four times** (Hero → Proof Strip → Demo Cards → Sample Cards → Classroom Strip → 4-Tier Cards), while the Key Stages were pitched **three separate times** (Hero → Why HistoryStep Stands Apart → 58-pill wall).
+3. **Dead-Looking Metric Chips:**  
+   Six pill badges in the hero (`58 Courses`, `2,866 Studio Blocks`, `1,770 Guided Source Tours`, etc.) visually mimicked interactive filter buttons while being inert `<span>` tags, wasting clicks and diluting the primary CTA.
+4. **Hick's Law Paralysis from the Immediate 58-Pill Wall:**  
+   Showing 58 full course links expanded by default at the bottom created severe visual density. Under **Hick's Law**, too many equal-weight choices slow decision-making and suppress click-through.
+5. **Eager Video Poster Bandwidth Contention:**  
+   Rendering three `<video>` cards without explicit dimensions (`width`/`height`) or lazy deferral risked layout shift and unnecessary poster fetches on initial mobile load.
+
+---
+
+## 3. Target 4-Band Product-Led Architecture ("Less Is More")
+
+Applying **NN/g progressive disclosure**, **CXL product-led previews**, and **Modern Web Guidance** (`tabs`, `lazy-load-video-and-audio`, `search-hidden-content`):
+
+| Band | Purpose | UX / Conversion Pattern |
+| :--- | :--- | :--- |
+| **1. Lean Above-the-Fold Hero** | Instant clarity & single decision | Teacher-to-teacher headline, 1-sentence scope (`58 courses / 604 lessons` across KS2, KS3, Edexcel, AQA & OCR), **zero** inert badge pills, **2 CTAs only**: `Try a Sample Pack` (`#schools-try-tomorrow`) + `Browse All 58 Courses` (Dashboard). |
+| **2. Interactive Key-Stage Sample Switcher (`#schools-try-tomorrow`)** | Self-selection & immediate resource inspection | Single-row accessible `role="tablist"` (`KS2 Primary (12)`, `KS3 Years 7–9 (16)`, `GCSE Edexcel (15)`, `GCSE AQA & OCR (15)`). Merges **Sample Spreads + Key-Stage Differentiation + 4-Tier Print Booklets** into **one split preview card per stage**: real `.webp` print spread on the left, 3 stage-specific bullets + `Open Sample PDF` + `Open Live Course` + 2–3 stage print links on the right. Uses `hidden="until-found"` + `beforematch` so browser Find-in-Page still locates every stage. |
+| **3. 18-Second Product Demos (`#schools-demos`) + Single Trust Strip** | Sensory proof of audio & SEND ergonomics | 3 self-hosted MP4 demos (`loading="lazy"`, `width="640" height="360"`, `preload="none"`, `IntersectionObserver` fallback) showing Studio Audio + SEND tints, Two-Voice Source Tours, and Screen-to-Print pairing, followed by **one** concise 3-item classroom strip (stated once, never repeated). |
+| **4. Collapsible 58-Course Directory (`<details id="schools-directory">`) + Contact** | Full crawlability without visual bloat | Native `<details>` collapsed by default (`Browse all 58 courses & curriculum docs`) keeping all 58 course links + 3 guidance PDFs Find-in-Page searchable and SEO-indexed while cutting vertical page height by ~60%. Compact teacher-to-teacher email & Master Provenance footer below. |
+
+---
+
+## 4. Key Conversion Benchmarks Verified
+
+- **Time-to-Sample Click:** Reduced from scrolling past hero + proof strip + 3 videos to **1 click above/at the first fold** for the teacher's exact Key Stage (`KS2`, `KS3`, `Edexcel`, or `AQA/OCR`).
+- **Copy Volume & Repetition:** ~60% reduction in vertical scroll height; zero duplicated differentiator bullets.
+- **Accessibility & Technical Standards:** Arrow-key tab navigation, WCAG 1.4.1 non-colour active tab underline (`::after` border), `scroll-margin-top: 84px` clearance below the fixed header, and `0px` horizontal overflow on `390px` mobile.

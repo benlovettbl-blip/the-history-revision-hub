@@ -275,6 +275,20 @@ async function runSuite() {
 
       await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
       await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
+
+      // Test hero anchor smooth scroll (#schools-try-tomorrow) & Key-Stage tab switcher
+      await page.evaluate(() => window.scrollTo(0, 0));
+      const heroAnchorBtn = await page.$('.schools-hero-actions a[href="#schools-try-tomorrow"]');
+      if (heroAnchorBtn) {
+        await heroAnchorBtn.click();
+        await new Promise((r) => setTimeout(r, 450));
+      }
+      const afterAnchorScrollY = await page.evaluate(() => window.scrollY || document.documentElement.scrollTop || 0);
+
+      const ks3TabBtn = await page.$('#tab-ks3');
+      if (ks3TabBtn) await ks3TabBtn.click();
+      await new Promise((r) => setTimeout(r, 120));
+
       const schoolsCheck = await page.evaluate(() => {
         const text = document.querySelector('.schools-showcase-wrap')?.innerText || '';
         const banned = [
@@ -288,10 +302,16 @@ async function runSuite() {
           /Request .*Invoice/i,
         ];
         const foundBanned = banned.filter((r) => r.test(text)).map((r) => r.toString());
+        const tabCount = document.querySelectorAll('.schools-stage-tab[role="tab"]').length;
+        const ks3TabSelected = document.getElementById('tab-ks3')?.getAttribute('aria-selected') === 'true';
+        const ks3PanelVisible = !document.getElementById('panel-ks3')?.hasAttribute('hidden');
         return {
           hasCoursesCount: text.includes('58 complete courses') || text.includes('58 Courses'),
-          hasPedagogy:
-            /Why HistoryStep Stands Apart/i.test(text) && /Core KS3 Edition v2/i.test(text),
+          hasSwitcherAndStages:
+            tabCount === 4 &&
+            ks3TabSelected &&
+            ks3PanelVisible &&
+            /Core KS3 Edition v2/i.test(text),
           coursePillCount: document.querySelectorAll('.schools-course-pill').length,
           foundBanned,
         };
@@ -326,8 +346,10 @@ async function runSuite() {
         fail('/schools/ & Legal Pages', `Expected /schools/ links visible on desktop (nav=${desktopNavCheck.navVisible}, footer=${desktopNavCheck.footerVisible})`);
       } else if (!mobileNavHidden) {
         fail('/schools/ & Legal Pages', 'Expected /schools/ nav/footer entry points hidden on < 933px mobile pupil mode');
-      } else if (!schoolsCheck.hasCoursesCount || !schoolsCheck.hasPedagogy || schoolsCheck.coursePillCount !== 58) {
+      } else if (!schoolsCheck.hasCoursesCount || !schoolsCheck.hasSwitcherAndStages || schoolsCheck.coursePillCount !== 58) {
         fail('/schools/ & Legal Pages', `Schools showcase metrics mismatch: ${JSON.stringify(schoolsCheck)}`);
+      } else if (afterAnchorScrollY <= 50) {
+        fail('/schools/ & Legal Pages', `Expected #schools-try-tomorrow anchor click to scroll (scrollY=${afterAnchorScrollY})`);
       } else if (schoolsCheck.foundBanned.length > 0) {
         fail('/schools/ & Legal Pages', `Prohibited pricing/free-forever text found: ${schoolsCheck.foundBanned.join(', ')}`);
       } else if (mobileSchoolsOverflow.scrollWidth > mobileSchoolsOverflow.innerWidth + 4) {

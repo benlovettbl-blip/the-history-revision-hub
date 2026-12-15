@@ -1529,6 +1529,16 @@ export default defineConfig({
               priority: 99,
             },
             {
+              name: 'unit-relics-ks2',
+              test: /src[\\/]data[\\/]unit_relics_ks2\.js/,
+              priority: 98.6,
+            },
+            {
+              name: 'unit-relics-data',
+              test: /src[\\/]data[\\/]unit_relics\.js/,
+              priority: 98.5,
+            },
+            {
               name: 'core-boot-utils',
               test: /(?:src[\\/](?:state|storage|extension_registry)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:store|staff_auth|ios_audio_unlock|source_tour_engine|events|school_config|yield_helper))\.js/,
               priority: 98,

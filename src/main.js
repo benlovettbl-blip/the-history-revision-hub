@@ -1283,9 +1283,9 @@ const bootHistoryHubApp = async () => {
       .catch(() => {});
   }
 
-  if (window.location.hash && window.location.hash.includes('-section')) {
+  if (window.location.hash && /^#[A-Za-z][\w-]*$/.test(window.location.hash)) {
     setTimeout(() => {
-      const target = document.querySelector(window.location.hash);
+      const target = document.getElementById(window.location.hash.slice(1));
       if (target) {
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
@@ -1297,9 +1297,9 @@ const bootHistoryHubApp = async () => {
     window.addEventListener('popstate', (e) => {
       flushDraftState();
 
-    // Check if triggered by an in-page hash jump (e.g. #year11-section)
-    if (window.location.hash && window.location.hash.includes('-section')) {
-      const targetEl = document.querySelector(window.location.hash);
+    // Check if triggered by an in-page hash jump (e.g. #year11-section or #schools-try-tomorrow)
+    if (window.location.hash && /^#[A-Za-z][\w-]*$/.test(window.location.hash)) {
+      const targetEl = document.getElementById(window.location.hash.slice(1));
       if (targetEl) {
         targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
         return;
