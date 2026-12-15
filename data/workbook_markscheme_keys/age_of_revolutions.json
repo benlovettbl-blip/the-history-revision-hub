@@ -1,0 +1,305 @@
+{
+  "unitId": "age_of_revolutions",
+  "version": "1.0",
+  "lessons": {
+    "l1_fall_of_old_regime": {
+      "step1Heading": "Step 1 • How Did Pressure Escalate Across 1789? (Teacher Answer Key)",
+      "tableCols": [
+        "Turning Point / Band",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "Deep Roots (Pre-May 1789): Tax Exemption for Clergy & Nobles • American War Debt & 1788 Bread Famine",
+          "Clergy (First) and nobles (Second) outvoted the Third Estate 2–1 to protect tax exemptions despite royal debt and four-fifths of wages going on bread."
+        ],
+        [
+          "Political Stalemate (May–June 1789): Estates-General 2–1 Voting Deadlock • 20 June: Tennis Court Oath",
+          "Paris crowds stormed the Bastille for gunpowder (14 July), while peasant revolts drove the 4 August Decrees abolishing feudal dues."
+        ],
+        [
+          "Street & Village Explosion (July–Oct 1789): 14 July: Storming of the Bastille • 5 Oct: Women’s March on Versailles",
+          "Nearly 7,000 Paris market women dragged cannons to Versailles and forced Louis XVI back to the Tuileries Palace in Paris."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check",
+          "prompt": "What If Test: Had clergy and nobles accepted equal taxes in May 1789, would crowds still have stormed Versailles in October? Weigh one yes point and one no point.",
+          "answer": "Yes point: Tax fairness might have calmed middle-class deputies in May. No point: Four-fifths of wages went on bread, so hunger would still have driven crowd pressure."
+        },
+        {
+          "code": "Source",
+          "label": "Primary Voice & Visual Satire • Abbé Sieyès (Jan 1789) & Cartoon (QR)",
+          "prompt": "How did voices like Abbé Sieyès and the 1789 satirical etching warn the nobility that the Third Estate could no longer be held down?",
+          "answer": "The cartoon warns clergy and nobles that the Third Estate has thrown off feudal chains and armed itself, ending passive obedience."
+        }
+      ]
+    },
+    "l2_liberty_equality_or_terror": {
+      "step1Heading": "Step 1 • Martyrdom, Terror & Freedom: Annotating 1793–1794 (Teacher Answer Key)",
+      "tableCols": [
+        "Source Hotspot / Clue",
+        "Expected Annotation & Historical Meaning"
+      ],
+      "tableRows": [
+        [
+          "Corday’s petition note",
+          "Charlotte Corday wrote this petition claiming distress so she could enter on 13 July 1793 and stab Marat inside his medicinal bath."
+        ],
+        [
+          "Peaceful face & hanging arm",
+          "David hides Marat’s skin sores and paints him like a peaceful revolutionary saint and martyr rather than a fierce journalist."
+        ],
+        [
+          "Wooden crate & assignat note",
+          "The rough crate desk and small charity bill portray Marat as selfless, poor, and devoted to ordinary citizens."
+        ],
+        [
+          "Bloodstained knife & quill",
+          "David contrasts Corday’s murder weapon on the floor with Marat’s pen, turning his writing into martyrdom."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "voice_0",
+          "label": "voice_0",
+          "prompt": "",
+          "answer": "She compares 'mount the scaffold' (execution) with 'mount the speaker’s platform'—arguing women faced the guillotine yet were barred from political speech."
+        },
+        {
+          "code": "voice_1",
+          "label": "voice_1",
+          "prompt": "",
+          "answer": "On 4 Feb 1794, the Convention outlawed colonial slavery forever; on 5 Feb, Robespierre insisted 'terror' was needed to guard revolutionary virtue."
+        },
+        {
+          "code": "closing",
+          "label": "closing",
+          "prompt": "",
+          "answer": "Jacobin rule achieved historic abolition of colonial slavery (Feb 1794), yet the Law of Suspects and guillotine silenced dissenters including Olympe de Gouges."
+        }
+      ]
+    },
+    "l3_napoleon_bonaparte": {
+      "step1Heading": "Step 1 • Heir to 1789 or European Tyrant? Measuring the Napoleon Paradox (Teacher Answer Key)",
+      "tableCols": [
+        "Theme",
+        "Heir to 1789? (Kept)",
+        "New Tyrant? (Betrayed)"
+      ],
+      "tableRows": [
+        [
+          "Power & Politics",
+          "Promoted careers by talent rather than noble birth and ended royalist chaos after 1799.",
+          "Seized power in the Nov 1799 coup, crowned himself Emperor in 1804, and ruled as an autocrat."
+        ],
+        [
+          "Law, Rights & Colonies",
+          "1804 Code Civil guaranteed equal courts for men and legal protection for religious faiths.",
+          "Restored slavery in French colonies in 1802 and stripped legal independence from married women."
+        ],
+        [
+          "Europe & Empire",
+          "Spread the Code Civil, ended old feudal dues, and weakened absolute kings across Europe.",
+          "Imposed the 1806 Continental System, invaded Spain (1808) and Russia (1812), and triggered mass war deaths."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "debate_0",
+          "label": "debate_0",
+          "prompt": "",
+          "answer": "1) Guerrilla war in Spain ('Spanish ulcer') tied down French troops; 2) The 1812 invasion of Russia lost his core army to scorched-earth tactics and winter."
+        },
+        {
+          "code": "Source",
+          "label": "Primary Statute & Goya (1808) • Code Civil (1804) & Prado Tour (QR)",
+          "prompt": "Putting Napoleon’s 1804 Code Civil beside Goya’s Third of May 1808 (QR), was Napoleon more heir to 1789 or new European tyrant?",
+          "answer": "Goya portrays Napoleon’s troops as faceless tyrants executing ordinary civilians, siding with the 'European Tyrant' verdict."
+        }
+      ]
+    },
+    "l4_revolution_abroad_reform_home": {
+      "step1Heading": "Step 1 • Who Stood on the Barricades—and Who Wrote for Change? (Teacher Answer Key)",
+      "tableCols": [
+        "Source Hotspot / Clue",
+        "Expected Annotation & Historical Meaning"
+      ],
+      "tableRows": [
+        [
+          "Tricolore & Phrygian cap",
+          "She raises the 1789 French tricolore banned since 1815 and wears the red Phrygian cap of freed citizens."
+        ],
+        [
+          "Top-hatted man & worker",
+          "Delacroix places a middle-class man in a black top hat beside an open-shirted worker, showing cross-class alliance in July 1830."
+        ],
+        [
+          "Armed Paris boy",
+          "The young street urchin shows ordinary Paris youths fighting beside adults against Charles X’s troops."
+        ],
+        [
+          "Notre-Dame & fallen bodies",
+          "Notre-Dame’s twin towers locate the battle in central Paris while fallen royal guards and rebels show the steep human cost."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "voice_0",
+          "label": "voice_0",
+          "prompt": "",
+          "answer": "She wanted women to have power 'over themselves'—demanding equal reason and personal independence, not male dominance."
+        },
+        {
+          "code": "voice_1",
+          "label": "voice_1",
+          "prompt": "",
+          "answer": "'Leaves our cupboards bare' shows Chartist women linked voting rights directly to hunger, wages, and family survival."
+        },
+        {
+          "code": "closing",
+          "label": "closing",
+          "prompt": "",
+          "answer": "French artists used a female goddess as an abstract symbol of freedom, whereas British MPs in 1832 deliberately defined a 'person' as male to keep property-based voting exclusively male."
+        }
+      ]
+    },
+    "l5_petitions_to_deeds_not_words": {
+      "step1Heading": "Step 1 • Two Paths to Parliament: Tracking 1866–1910 (Teacher Answer Key)",
+      "tableCols": [
+        "Stage Anchor",
+        "Dual-Track Plot & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "1866–70 • Mill Petition & Local Votes",
+          "Militancy ~1 (none yet); Lawful lobbying ~3 (1,499-signature 1866 petition defeated, though women won local council/school board votes)."
+        ],
+        [
+          "1897 • NUWSS Formed",
+          "Militancy ~1; NUWSS Lawful Momentum ~5 (Fawcett united local societies into one national lawful movement)."
+        ],
+        [
+          "1903–05 • WSPU & Kenney Arrest",
+          "WSPU Militancy jumps to ~5 (1903 founding + 1905 Free Trade Hall arrest); NUWSS stays steady ~6."
+        ],
+        [
+          "1908 • Hyde Park Rally",
+          "WSPU ~7 and NUWSS ~8—mass peaceful spectacle drew huge crowds, though MPs still stalled."
+        ],
+        [
+          "Nov 1910 • Black Friday Clash",
+          "WSPU Militancy surges to ~9 after Black Friday betrayal; NUWSS dips/holds ~6 as parliamentary truce collapses."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "contrast_0",
+          "label": "contrast_0",
+          "prompt": "",
+          "answer": "Decades of polite petitions were talked out or blocked by MPs, convincing Emmeline Pankhurst that 'Deeds, not words' were needed."
+        },
+        {
+          "code": "contrast_1",
+          "label": "contrast_1",
+          "prompt": "",
+          "answer": "Asquith dropped the Conciliation Bill and 300 marchers were beaten on Black Friday, turning WSPU toward window-smashing and arson while Fawcett stayed strictly lawful."
+        }
+      ]
+    },
+    "l6_militancy_martyrdom_backlash": {
+      "step1Heading": "Step 1 • Propaganda, Prison & Epsom Downs: Help or Harm? (Teacher Answer Key)",
+      "tableCols": [
+        "Source Hotspot / Clue",
+        "Expected Annotation & Historical Meaning"
+      ],
+      "tableRows": [
+        [
+          "Top Liberal Government headline",
+          "It names 'THE LIBERAL GOVERNMENT' directly, blaming Asquith’s Cabinet for cruelty."
+        ],
+        [
+          "Snarling cat & WSPU victim",
+          "The giant cat symbolises the state letting starving prisoners leave jail only to re-arrest them once recovered."
+        ],
+        [
+          "Prison battlements behind cat",
+          "Holloway/prison walls sit beside Parliament, linking Westminster MPs directly to hunger-strike torture."
+        ],
+        [
+          "Voter call to action",
+          "'ELECTORS VOTE AGAINST HIM! KEEP THE LIBERAL OUT!' urges male voters to punish Liberal MPs at by-elections."
+        ],
+        [
+          "Clue 1 · The giant snarling cat",
+          "Her Victoria return ticket (plus plans to visit her sister) suggests she intended to protest and survive, not die."
+        ],
+        [
+          "Clue 2 · The figure in its jaws",
+          "Newsreel film shows her ducking under the rail to pin a WSPU flag onto Anmer’s bridle—bold protest, though accidental death."
+        ],
+        [
+          "Clue 3 · The bold bottom slogans",
+          "Force-feeding and Cat & Mouse aroused public sympathy, yet 1912–14 arson gave anti-suffrage MPs an excuse to block bills."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "closing",
+          "label": "closing",
+          "prompt": "",
+          "answer": "Militancy kept votes for women front-page news and won sympathy against prison cruelty, yet gave MPs an excuse to defeat suffrage bills before 1914."
+        }
+      ]
+    },
+    "l7_war_1918_and_equal_vote": {
+      "step1Heading": "Step 1 • Why 1918 — And Why 1928? Mapping Three Historical Forces (Teacher Answer Key)",
+      "tableCols": [
+        "Arena",
+        "Expected Historical Fallout & Evidence"
+      ],
+      "tableRows": [
+        [
+          "Pre-War Seeds + War Proof (1866–1917)",
+          "900,000+ women filled dangerous shell factories, nursing, and transport roles while pausing militant campaigns in 1914."
+        ],
+        [
+          "Modern View (Soldier Law & Age 30)",
+          "Soldiers fighting abroad risked losing residency-based votes, so MPs rewrote the franchise in 1918 while adding an age-30 bar to stop women outnumbering men."
+        ],
+        [
+          "Ten-Year Wait & Finale (1919–1928)",
+          "Post-war NUSEC petitions and women MPs kept pressure on until Stanley Baldwin passed the Equal Franchise Act on 2 July 1928."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "row_0",
+          "label": "row_0",
+          "prompt": "",
+          "answer": "Pre-1914 campaigns built MPs’ promises; 1914–18 munitions, nursing, and transport work made rejecting women’s citizenship look indefensible."
+        },
+        {
+          "code": "row_1",
+          "label": "row_1",
+          "prompt": "",
+          "answer": "MPs had to fix residency rules for returning soldiers and feared 1917 Russian-style unrest, yet barred women under 30 so men stayed the electoral majority."
+        },
+        {
+          "code": "row_2",
+          "label": "row_2",
+          "prompt": "",
+          "answer": "Nancy Astor entered Parliament in 1919 and NUSEC pushed bills until Baldwin’s July 1928 Equal Franchise Act gave all women equal votes at 21."
+        },
+        {
+          "code": "Source",
+          "label": "Primary Record • Why Parliament Set the Bar at Age 30 (1918)",
+          "prompt": "Compare the Traditional “War Reward” story with Walter Long’s 1918 defence of the age-30 bar: why does excluding young munitions workers support the Modern View?",
+          "answer": "Excluding under-30 'Canary Girls'—who did the heaviest war work—proves 1918 was shaped by male political caution, not pure 'gratitude'."
+        }
+      ]
+    }
+  }
+}

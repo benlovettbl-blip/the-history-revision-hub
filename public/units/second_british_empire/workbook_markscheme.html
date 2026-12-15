@@ -8,40 +8,61 @@
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #9a3412 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #9a3412 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #9a3412; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #fff7ed; color: #9a3412; border: 1px solid #fed7aa; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #9a3412; border-radius: 5px; padding: 7px 10px; margin-bottom: 7px; font-size: 0.80rem; line-height: 1.46; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #9a3412; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #fff7ed; color: #9a3412; border: 1px solid #fed7aa; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #9a3412; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
     .recto-q-answer:last-child { margin-bottom: 0; }
-    .recto-q-head { margin-bottom: 4px; color: #0f172a; }
-    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
     .recto-q-prompt { color: #475569; font-weight: 600; }
     .recto-q-body { color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #9a3412; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #9a3412; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .key-ans-tag { display: inline-block; background: #fff7ed; color: #9a3412; border: 1px solid #fed7aa; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #9a3412; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #9a3412; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #9a3412; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #9a3412; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #9a3412; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -51,42 +72,108 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Year 8 Teacher Copy &amp; Tiered WAGOLLs
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 8 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          KS3: The Second British Empire &amp; Decolonisation (1783–1965) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        KS3: The Second British Empire &amp; Decolonisation (1783–1965) — Pupil Workbook Teacher Copy
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">Year 8 &bull; 6 Enquiries</span>
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 8 &bull; 6 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Engines of Empire: Mercantilism, Naval Supremacy &amp; Portsmouth Dockyard</td>
+          <td><strong>Navigation Acts</strong> forced colonies to use British-built ships → kept raw sugar and cotton trade in British hands</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The De-industrialisation of India: The Company &amp; Handloom Crisis</td>
+          <td>In the 1600s, Mughal India led global manufacturing → made over a quarter of the world’s finished textiles</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">The 1857 Indian Rebellion: Sepoy Grievance, Rani Lakshmibai &amp; The Raj</td>
+          <td>Lord Dalhousie’s <strong>Doctrine of Lapse</strong> broke Hindu custom → seized heirless kingdoms like Jhansi, Satara, and Nagpur</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">The Scramble for Africa &amp; Imperial Ideology: Maxim Guns &amp; Plunder</td>
+          <td>German Chancellor Otto von Bismarck invited fourteen Western powers in <strong>1884</strong> → agreed rules to divide Africa peacefully</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Workshop of the World or Age of Extraction (1851–1914)</td>
+          <td>In <strong>May 1851</strong>, Queen Victoria opened the Great Exhibition → Joseph Paxton’s Crystal Palace held <strong>100,000</strong> exhibits</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
+          <td style="width: 34%; font-weight: 700;">Decolonisation: India 1947 &amp; Africa’s ‘Wind of Change’ (1930–1965)</td>
+          <td>Mahatma Gandhi scooped sea salt at Dandi in <strong>April 1930</strong> → broke the salt tax and sparked mass <strong>non-violent protest</strong></td>
+        </tr></tbody>
+        </table>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Lesson Notes checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        <div class="clue-box cf-compact-box" style="margin-bottom: calc(8px * var(--p1-s, 1));"><strong>Printed Centrefold / Visual Spreads:</strong> <strong>p. 10</strong> Look → Listen → Annotate: The East Offering its Riches to Britannia (1778) &bull; <strong>p. 11</strong> Look → Listen → Compare: Famine Relief at Bellary, Madras (1877)</div>
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; The Second British Empire &amp; Decolonisation (1783–1965) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–3</span>
         <span class="spec-pill">Enquiry 1 of 6 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 1: Engines of Empire: Mercantilism, Naval Supremacy &amp; Portsmouth Dockyard</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did naval power and Portsmouth Dockyard sustain the British Empire?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -98,59 +185,93 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1783–1805</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Navigation Acts enrich British ports through colonial trade?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Navigation Acts forced colonies to use British-built ships → kept raw sugar and cotton trade in British hands</li><li>Cheap colonial sugar and cotton fed home workshops → turned into high-value manufactured exports</li><li>Locking out Dutch and French rivals → let British merchants and bankers build huge gold reserves</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1783–1805</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Navigation Acts enrich British ports through colonial trade?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Navigation Acts</strong> forced colonies to use British-built ships → kept raw sugar and cotton trade in British hands</li><li>Cheap colonial sugar and cotton fed home workshops → turned into high-value manufactured exports</li><li>Locking out Dutch and French rivals → let British merchants and bankers build huge gold reserves</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1805–1815</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Outnumbered 27 ships to 33 at Trafalgar in 1805 → Nelson steered straight through the enemy fleet in two columns</li><li>British gunners smashed enemy flagships and captured nineteen vessels → lost zero British ships</li><li>Nelson died on deck from a musket ball → yet victory gave Britain century-long sea control called Pax Britannica</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1805–1815</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Outnumbered 27 ships to 33 at Trafalgar in <strong>1805</strong> → Nelson steered straight through the enemy fleet in two columns</li><li>British gunners smashed enemy flagships and captured nineteen vessels → lost zero British ships</li><li>Nelson died on deck from a musket ball → yet victory gave Britain century-long sea control called Pax Britannica</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1815–1850</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was Portsmouth Royal Dockyard vital to Britain’s naval power?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 10,000 shipwrights, smiths, and caulkers worked at Portsmouth → built and repaired Britain’s battle fleets</li><li>Marc Brunel installed steam block mills in 1803 → pioneered the world’s first mass-production assembly line</li><li>Nearby forges cast iron anchors, cannons, and copper hull sheets → kept wooden ships ready across distant seas</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1815–1850</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was Portsmouth Royal Dockyard vital to Britain’s naval power?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Over <strong>10,000</strong> shipwrights, smiths, and caulkers worked at Portsmouth → built and repaired Britain’s battle fleets</li><li>Marc Brunel installed steam block mills in <strong>1803</strong> → pioneered the world’s first mass-production assembly line</li><li>Nearby forges cast iron anchors, cannons, and copper hull sheets → kept wooden ships ready across distant seas</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1860</div></td>
-          <td style="width: 34%; font-weight: 700;">How did HMS Warrior make wooden battleships outdated in 1860?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Launched in 1860 to beat France’s ironclad → HMS Warrior bolted four-inch iron plates over eighteen inches of teak</li><li>Combined tall sailing masts with powerful twin steam engines → faster than any wooden warship afloat</li><li>Gunnery tests bounced shells harmlessly off her black hull → made Nelson’s wooden fleet outdated overnight</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1860</div></td>
+          <td style="width: 33%; font-weight: 700;">How did HMS Warrior make wooden battleships outdated in 1860?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Launched in <strong>1860</strong> to beat France’s ironclad → <strong>HMS Warrior</strong> bolted four-inch iron plates over eighteen inches of teak</li><li>Combined tall sailing masts with powerful twin steam engines → faster than any wooden warship afloat</li><li>Gunnery tests bounced shells harmlessly off her black hull → made Nelson’s wooden fleet outdated overnight</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1889</div></td>
-          <td style="width: 34%; font-weight: 700;">What did the 1889 Two-Power Standard require from the Royal Navy?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Worried by steel fleets in Germany, France, and Russia → MPs passed the 1889 Naval Defence Act</li><li>Made the Two-Power Standard British law → Royal Navy had to match the next two foreign fleets combined</li><li>Backed by £21.5 million, shipyards built dozens of new battleships → sparked a dangerous naval arms race</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1889</div></td>
+          <td style="width: 33%; font-weight: 700;">What did the 1889 Two-Power Standard require from the Royal Navy?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Worried by steel fleets in Germany, France, and Russia → MPs passed the <strong>1889</strong> Naval Defence Act</li><li>Made the <strong>Two-Power Standard</strong> British law → Royal Navy had to match the next two foreign fleets combined</li><li>Backed by <strong>£21.5 million</strong>, shipyards built dozens of new battleships → sparked a dangerous naval arms race</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 3 &bull; Right-Page Enquiry Task Guide &bull; How Did Trade Laws, Victory &amp; Dockyards Build Naval Power?</span>
-        <span class="tariff-chip">OPEN CAUSATION WEB &amp; SAILOR MEMOIR • 1783–1889</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 3 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">OPEN CAUSATION WEB &amp; SAILOR MEMOIR • 1783–1889</span>
+        </div>
+        <div class="stem-line">Weigh British sea-power strategy against dockyard industry—and test Walter Crane’s 1886 map against William Robinson’s 1836 memoir.</div>
       </div>
       
-      <div class="stem-line">Weigh British sea-power strategy against dockyard industry—and test Walter Crane’s 1886 map against William Robinson’s 1836 memoir.</div>
-      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Turning Point 1</td><td>1. 1783 • Loss of 13 Colonies &amp; Mercantilism</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 2</td><td>2. 1805 • Trafalgar Secures Sea Lanes</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 3</td><td>3. 1803–1860 • Portsmouth Block Mills &amp; Warrior</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 4</td><td>4. 1889 • Naval Defence Act (Two-Power Standard)</td></tr></tbody></table>
-      <div class="clue-box" style="margin-bottom: 0;">What If Check: If Portsmouth Dockyard had never mechanised pulley blocks or built ironclads like HMS Warrior, how would Trafalgar’s 1805 victory have fared by 1889?</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Lower-Deck Memoir &amp; Crane Map (Audio Tour):</strong> “...whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the hold of his mind...”<div style="margin-top: 3px; font-weight: 700;">Prompt: How does Robinson’s lower-deck memoir challenge triumphant empire maps like Walter Crane’s 1886 pink world chart (Audio Tour)?</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div><strong>Choose Your Best Evidence: Circle ONE exact date or figure on p. 2 proving sea power needed factories as well as fleets.</strong></div><div style="margin-top: 3px;">My Core Argument: Weigh British sea-power strategy against dockyard industry—which mattered more to keeping global sea lanes open?</div></div>
+      <div class="step1-caption">Step 1 • Causation Web Scaffolder (1783–1889)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Turning Point</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1. 1783 • Loss of 13 Colonies &amp; Mercantilism</td><td>After losing 13 American colonies in <strong>1783</strong>, <strong>Navigation Acts</strong> forced colonies to ship sugar and cotton in British hulls, locking out Dutch and French rivals and building gold reserves. Link → Protecting global sugar and cotton sea lanes meant defeating French and Spanish battle fleets.</td></tr>
+<tr><td style="font-weight: 700;">2. 1805 • Trafalgar Secures Sea Lanes</td><td>At Trafalgar (<strong>1805</strong>), Nelson steered 27 British ships in two columns straight through 33 enemy ships, capturing 19 with zero British ships lost—securing Pax Britannica sea control. Link → Keeping hundreds of warships seaworthy across oceans required industrial mass production at home.</td></tr>
+<tr><td style="font-weight: 700;">3. 1803–1860 • Portsmouth Block Mills &amp; Warrior</td><td><strong>10,000</strong> Portsmouth workers and Marc Brunel&#39;s <strong>1803</strong> steam block assembly line supplied wooden fleets; in <strong>1860</strong>, iron-armoured steamship HMS Warrior made wooden ships obsolete overnight. Link → When France, Germany, and Russia built steel fleets, Britain codified permanent naval dominance.</td></tr>
+<tr><td style="font-weight: 700;">4. 1889 • Naval Defence Act (Two-Power Standard)</td><td>Parliament voted <strong>£21.5m</strong> under the <strong>1889</strong> Naval Defence Act, making the <strong>Two-Power Standard</strong> law: the Royal Navy had to match the next two largest foreign fleets combined.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">What If</span>
+          <strong>Counterfactual Check</strong>
+          <span class="recto-q-prompt">&mdash; What If Check: If Portsmouth Dockyard had never mechanised pulley blocks or built ironclads like HMS Warrior, how would Trafalgar’s 1805 victory have fared by 1889?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Without Portsmouth&#39;s mass-produced blocks, copper sheathing, and ironclads like <strong>HMS Warrior</strong>, Britain could not have repaired global fleets or kept pace with French and German steel ships by <strong>1889</strong>.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; My Core Argument: Weigh British sea-power strategy against dockyard industry—which mattered more to keeping global sea lanes open?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Battlefield command at Trafalgar won sea supremacy in <strong>1805</strong>, yet industrial dockyards at Portsmouth sustained it across a full century by turning steam and iron into lasting deterrence.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 2 • Lower-Deck Memoir &amp; Crane Map (Audio Tour)</strong>
+          <span class="recto-q-prompt">&mdash; How does Robinson’s lower-deck memoir challenge triumphant empire maps like Walter Crane’s 1886 pink world chart (Audio Tour)?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Robinson&#39;s memoir exposes harsh discipline and silenced ordinary sailors beneath the glory, challenging cheerful pink imperial maps that hid the human cost of Pax Britannica.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why maritime naval supremacy and industrial dockyards were vital for sustaining the British Empire in the 19th century.</div>
         </div>
-        <div class="stem-line">Explain why maritime naval supremacy and industrial dockyards were vital for sustaining the British Empire in the 19th century.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -185,21 +306,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why was a private joint-stock corporation granted sovereign state powers to conquer territory and raise private armies?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–5</span>
         <span class="spec-pill">Enquiry 2 of 6 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 2: The De-industrialisation of India: The Company &amp; Handloom Crisis</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did East India Company rule ruin India’s world-leading textile industry?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 4 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -211,57 +334,83 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1650–1700</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Mughal India become the world’s leading cloth workshop?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In the 1600s, Mughal India led global manufacturing → made over a quarter of the world’s finished textiles</li><li>Millions of families in Bengal and Gujarat worked wooden handlooms → crafted silk, bright calicoes, and light muslin</li><li>Indian buyers wanted few rough European woollens → European traders had to pay in silver bars and gold coins</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1650–1700</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Mughal India become the world’s leading cloth workshop?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In the 1600s, Mughal India led global manufacturing → made over a quarter of the world’s finished textiles</li><li>Millions of families in Bengal and Gujarat worked wooden handlooms → crafted silk, bright calicoes, and light muslin</li><li>Indian buyers wanted few rough European woollens → European traders had to pay in silver bars and gold coins</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1700–1721</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Parliament pass the 1700 and 1721 Calico Acts against Indian cloth?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Washable, colourful Indian cottons flooded London shops → undercut heavier English wool and silk weavers</li><li>Protesting English weavers marched on Westminster in 1719 → even threw acid on women wearing calico dresses</li><li>1700 and 1721 Calico Acts outlawed selling or wearing printed Indian cottons → shielded British workshops</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1700–1721</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Parliament pass the 1700 and 1721 Calico Acts against Indian cloth?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Washable, colourful Indian cottons flooded London shops → undercut heavier English wool and silk weavers</li><li>Protesting English weavers marched on Westminster in <strong>1719</strong> → even threw acid on women wearing calico dresses</li><li><strong>1700</strong> and <strong>1721</strong> <strong>Calico Acts</strong> outlawed selling or wearing printed Indian cottons → shielded British workshops</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1765</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1765 Diwani let the Company buy Indian silk without silver?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Under the 1765 Treaty of Allahabad, Robert Clive won the Diwani → gave the Company tax power over twenty million people</li><li>Company agents bought Indian silk and cotton with Bengali land taxes → ended the need to ship silver from London</li><li>Bengali farming families paid the taxes used to buy their own country’s cloth → drained wealth straight to London</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1765</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1765 Diwani let the Company buy Indian silk without silver?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Under the <strong>1765</strong> <strong>Treaty of Allahabad</strong>, Robert Clive won the <strong>Diwani</strong> → gave the Company tax power over twenty million people</li><li>Company agents bought Indian silk and cotton with Bengali land taxes → ended the need to ship silver from London</li><li>Bengali farming families paid the taxes used to buy their own country’s cloth → drained wealth straight to London</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1813–1835</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Lancashire mills and 70% border taxes ruin Indian weavers?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Steam-powered Lancashire mills spun millions of yards cheaply → undercut handloom weavers’ prices</li><li>Britain placed a seventy percent import tax on Indian cottons → priced Indian weavers out of European markets</li><li>British machine-made cloth entered Indian ports almost tax-free → flooded local bazaars and ruined village weavers</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1813–1835</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Lancashire mills and 70% border taxes ruin Indian weavers?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Steam-powered <strong>Lancashire</strong> mills spun millions of yards cheaply → undercut <strong>handloom weavers</strong>’ prices</li><li>Britain placed a seventy percent import tax on Indian cottons → priced Indian weavers out of European markets</li><li>British machine-made cloth entered Indian ports almost tax-free → flooded local bazaars and ruined village weavers</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1834–1850</div></td>
-          <td style="width: 34%; font-weight: 700;">How did collapsing cloth exports affect weaving towns like Dhaka by 1834?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Unequal taxes caused de-industrialisation → Dhaka shrank from 150,000 residents to under 30,000 as weavers sold looms</li><li>Hundreds of thousands of ruined weavers became landless farm workers → many grew raw cotton for British mills</li><li>Even Governor-General William Bentinck admitted in 1834 → weavers’ bones were bleaching the plains of India</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1834–1850</div></td>
+          <td style="width: 33%; font-weight: 700;">How did collapsing cloth exports affect weaving towns like Dhaka by 1834?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Unequal taxes caused <strong>de-industrialisation</strong> → Dhaka shrank from <strong>150,000</strong> residents to under <strong>30,000</strong> as weavers sold looms</li><li>Hundreds of thousands of ruined weavers became landless farm workers → many grew raw cotton for British mills</li><li>Even Governor-General William Bentinck admitted in <strong>1834</strong> → weavers’ bones were bleaching the plains of India</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 5 &bull; Right-Page Enquiry Task Guide &bull; How Did Company Rule &amp; Tariffs Reverse India’s Textile Supremacy?</span>
-        <span class="tariff-chip">3-PHASE ECONOMIC REVERSAL &amp; WEAVERS’ PETITION • 1650–1850</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">3-PHASE ECONOMIC REVERSAL &amp; WEAVERS’ PETITION • 1650–1850</span>
+        </div>
+        <div class="stem-line">Machines vs Laws Check: Explain how unequal tariffs, Company coercion, and British steam looms reshaped Bengal’s textile industry.</div>
       </div>
       
-      <div class="stem-line">Machines vs Laws Check: Explain how unequal tariffs, Company coercion, and British steam looms reshaped Bengal’s textile industry.</div>
-      <table class="level-table"><thead><tr><th>Economic Shift</th><th>1650–1700 Mughal Workshop</th><th>1721–1765 Calico Acts &amp; Diwani</th><th>1800–1850 Mills &amp; Tariff Wall</th></tr></thead><tbody><tr><td style="font-weight: 700;">Control of Cloth &amp; Taxes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">Prices, Silver &amp; Tariffs</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">Impact on Weavers</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • 1775 Weavers &amp; 1765 Diwani (Audio Tour):</strong> “...Mr. Day and Bikkrum Takoor forcibly took from us and for every Rupee worth wanted to give us 8, 9, or 10 annas. ... peons were placed over us and we were forced to take advances... and obligations were demanded from us that we would furnish no other merchants with goods.”<div style="margin-top: 3px; font-weight: 700;">Prompt: Machines vs Laws Check: Using this 1775 petition alongside tariff and city-population evidence from your notes, explain why steam looms alone did not destroy Bengal’s weavers:</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">My Core Argument: Why did Bengal shift from the world’s leading cloth exporter to a raw-cotton supplier by 1850?</div></div>
+      <div class="step1-caption">Step 1 • 3-Phase Textile Reversal Scaffolder</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Dimension / Focus</th><th>1650–1700 Mughal Workshop</th><th>1721–1765 Calico Acts &amp; Diwani</th><th>1800–1850 Mills &amp; Tariff Wall</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Control of Cloth &amp; Taxes</td><td>Mughal Bengal &amp; Gujarat (&gt;25% world cloth; Dhaka muslin)</td><td><strong>1700</strong>/<strong>1721</strong> Calico Acts barred printed Indian cotton in Britain; <strong>1765</strong> Diwani gave the East India Company tax control over 20 million Bengalis [2.2–2.3].</td><td>British Crown/Company rule imposed 70% tariffs on Indian cottons while letting <strong>Lancashire</strong> machine cloth enter India almost tax-free [2.4].</td></tr>
+<tr><td style="font-weight: 700;">Prices, Silver &amp; Tariffs</td><td>Indian buyers spurned rough European woollens, forcing European traders to pay in silver bars and gold coins [2.1].</td><td>After <strong>1765</strong>, the Company bought Indian silk using Bengali land taxes instead of London silver; agents forced weavers down to 8–10 annas per Rupee [2.3].</td><td>Steam <strong>Lancashire</strong> mills undercut handlooms, 70% UK import duties blocked Indian exports, and India became a raw-cotton supplier [2.4–2.5].</td></tr>
+<tr><td style="font-weight: 700;">Impact on Weavers</td><td>Millions of skilled Bengal and Gujarat families crafted fine muslin, bright calicoes, and silk in thriving cities like Dhaka [2.1, 2.5].</td><td>Company peons guarded weavers, forced below-cost advances, and banned selling to rival merchants [2.3].</td><td>Dhaka fell from <strong>150,000</strong> to under <strong>30,000</strong> residents; ruined weavers became landless cotton growers—Bentinck noted weavers&#39; bones bleaching India&#39;s plains [2.5].</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; My Core Argument: Why did Bengal shift from the world’s leading cloth exporter to a raw-cotton supplier by 1850?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Bengal shifted from global workshop to raw-cotton exporter through political coercion first (<strong>1721</strong> Calico Acts, <strong>1765</strong> Diwani taxes, <strong>1775</strong> forced advances) and unequal 70% tariff walls paired with Lancashire steam power after 1813.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 2 • 1775 Weavers &amp; 1765 Diwani (Audio Tour)</strong>
+          <span class="recto-q-prompt">&mdash; Machines vs Laws Check: Using this 1775 petition alongside tariff and city-population evidence from your notes, explain why steam looms alone did not destroy Bengal’s weavers:</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Even before peak steam power, armed Company agents coerced weavers into below-cost advances with Bengali tax money, and 70% import duties closed European markets—proving political power crushed rivals alongside factory looms.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850.</div>
         </div>
-        <div class="stem-line">Explain why the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -296,21 +445,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Once the East India Company controlled Bengal’s tax revenues after 1765, why did it no longer need to ship British silver treasure to pay for Indian textiles?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 6–7</span>
         <span class="spec-pill">Enquiry 3 of 6 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 3: The 1857 Indian Rebellion: Sepoy Grievance, Rani Lakshmibai &amp; The Raj</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did corporate military rule spark the 1857 Rebellion and establish the British Raj?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -322,56 +473,82 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1848–1856</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Dalhousie’s Doctrine of Lapse and seizing Awadh anger Indians?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Lord Dalhousie’s Doctrine of Lapse broke Hindu custom → seized heirless kingdoms like Jhansi, Satara, and Nagpur</li><li>In 1856, Dalhousie annexed wealthy Awadh → claimed its Indian ruler governed badly</li><li>Awadh was home to 75,000 Indian Company soldiers called sepoys → angered both royal courts and army ranks</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1848–1856</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Dalhousie’s Doctrine of Lapse and seizing Awadh anger Indians?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Lord Dalhousie’s <strong>Doctrine of Lapse</strong> broke Hindu custom → seized heirless kingdoms like Jhansi, Satara, and Nagpur</li><li>In <strong>1856</strong>, Dalhousie annexed wealthy <strong>Awadh</strong> → claimed its Indian ruler governed badly</li><li><strong>Awadh</strong> was home to <strong>75,000</strong> Indian Company soldiers called <strong>sepoys</strong> → angered both royal courts and army ranks</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April–May 1857</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did greased Enfield rifle cartridges alarm Hindu and Muslim sepoys?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>New 1853 Enfield rifle forced sepoys to bite open greased paper tubes → kept gunpowder dry</li><li>Word spread that the grease mixed cow fat and pig fat → offended sacred Hindu cows and forbidden Muslim pork</li><li>Angry regiments feared British officers defiled their faiths on purpose → suspected a plot to force Christianity</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April–May 1857</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did greased Enfield rifle cartridges alarm Hindu and Muslim sepoys?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>New <strong>1853</strong> <strong>Enfield rifle</strong> forced <strong>sepoys</strong> to bite open greased paper tubes → kept gunpowder dry</li><li>Word spread that the grease mixed cow fat and pig fat → offended sacred Hindu cows and forbidden Muslim pork</li><li>Angry regiments feared British officers defiled their faiths on purpose → suspected a plot to force Christianity</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May–July 1857</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1857 Meerut mutiny and march on Delhi unite rebels?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After officers jailed 85 sepoys in heavy leg-irons at Meerut → comrades rose up on 10 May 1857 and freed them</li><li>Shooting British officers, Meerut regiments rode forty miles overnight → captured old Mughal capital Delhi</li><li>Soldiers hailed aged Emperor Bahadur Shah Zafar inside the Red Fort → forged Hindu and Muslim unity</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May–July 1857</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1857 Meerut mutiny and march on Delhi unite rebels?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After officers jailed 85 <strong>sepoys</strong> in heavy leg-irons at Meerut → comrades rose up on <strong>10 May 1857</strong> and freed them</li><li>Shooting British officers, Meerut regiments rode forty miles overnight → captured old Mughal capital Delhi</li><li>Soldiers hailed aged Emperor Bahadur Shah Zafar inside the Red Fort → forged Hindu and Muslim unity</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1857–1858</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Rani Lakshmibai of Jhansi lead rebel forces until June 1858?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After Dalhousie rejected her adopted heir → Rani Lakshmibai directed cannon fire from Jhansi’s fort walls</li><li>When British troops breached the gates at midnight → she escaped on horseback with her young son strapped to her back</li><li>She led front-line cavalry charges with a curved talwar sword → killed at Gwalior in June 1858, praised by General Rose</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1857–1858</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Rani Lakshmibai of Jhansi lead rebel forces until June 1858?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After Dalhousie rejected her adopted heir → <strong>Rani Lakshmibai</strong> directed cannon fire from Jhansi’s fort walls</li><li>When British troops breached the gates at midnight → she escaped on horseback with her young son strapped to her back</li><li>She led front-line cavalry charges with a curved talwar sword → killed at Gwalior in <strong>June 1858</strong>, praised by General Rose</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">August 1858</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Government of India Act 1858 change how Britain ruled India?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Shocked by how nearly Britain lost India → the 1858 Government of India Act dissolved East India Company rule</li><li>Power passed to direct Crown rule called the British Raj → led on the ground by a royal Viceroy</li><li>Her November 1858 proclamation pledged no more land grabs and religious tolerance → yet deep distrust stayed</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">August 1858</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Government of India Act 1858 change how Britain ruled India?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Shocked by how nearly Britain lost India → the <strong>1858</strong> Government of India Act dissolved East India Company rule</li><li>Power passed to direct Crown rule called the <strong>British Raj</strong> → led on the ground by a royal Viceroy</li><li>Her <strong>November 1858</strong> proclamation pledged no more land grabs and religious tolerance → yet deep distrust stayed</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 7 &bull; Right-Page Enquiry Task Guide &bull; Mutiny or Uprising? Testing Two Primary Voices on 1857</span>
-        <span class="tariff-chip">PRIMARY SOURCE MARGIN AUDIT &amp; 1857 MAP TOUR • 1857–1858</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 7 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">PRIMARY SOURCE MARGIN AUDIT &amp; 1857 MAP TOUR • 1857–1858</span>
+        </div>
+        <div class="stem-line">Test Barrackpore (March 1857) against Azamgarh (August 1857) and the 1857–59 map to weigh why the uprising spread and how Britain crushed it.</div>
       </div>
       
-      <div class="stem-line">Test Barrackpore (March 1857) against Azamgarh (August 1857) and the 1857–59 map to weigh why the uprising spread and how Britain crushed it.</div>
-      <table class="level-table"><thead><tr><th>Primary Source Extract</th><th>Wide-Margin Teacher Focus</th></tr></thead><tbody><tr><td style="width: 32%; font-weight: 700;">Source 1 • Barrackpore Sepoy Deposition (March 1857)</td><td>Underline the exact religious fear. Why does this source make 1857 look like a sepoy mutiny?<div style="font-style: italic; color: #334155; margin-top: 3px;">“A report has spread throughout all regiments that the paper cartridges issued with the new Enfield rifles are greased with the fat of cows and pigs. To bite the cartridge is to lose our caste and destroy our religion. We believe this is a deliberate design of the British government to make Christians of us all by forcibly violating our holy faiths.”</div></td></tr>
-<tr><td style="width: 32%; font-weight: 700;">Source 2 • The Azamgarh Proclamation (August 1857)</td><td>Circle two civilian groups named here. How does this challenge the “cartridges only” claim?<div style="font-style: italic; color: #334155; margin-top: 3px;">“It is well known to all that in this age the people of Hindostan, both Hindoos and Mohammedans, are being ruined under the tyranny and the oppression of the infidel and treacherous English... The British Government has dispossessed the ancient landlords, ruined our artisans by importing cheap foreign cloth, and excluded native gentlemen from all honourable posts in the civil and military service.”</div></td></tr></tbody></table>
+      <div class="step1-caption">Step 1 • Margin Audit Scaffolder (1857)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Primary Source Extract</th><th>Wide-Margin Expected Annotations</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Source 1 • Barrackpore Sepoy Deposition (March 1857)</td><td>Biting cow-fat and pig-fat paper cartridges violated sacred Hindu and Muslim dietary rules, convincing soldiers of a deliberate plot to break caste and convert them to Christianity.</td></tr>
+<tr><td style="font-weight: 700;">Source 2 • The Azamgarh Proclamation (August 1857)</td><td>Azamgarh appeals to dispossessed landlords (like annexed <strong>Awadh</strong>/<strong>Doctrine of Lapse</strong> victims), ruined handloom artisans undercut by British cloth, and excluded native officials—proving broad civilian anger beyond cartridges.</td></tr>
+        </tbody>
+      </table>
       
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div><strong>Choose Your Best Evidence: Pick ONE fact from p. 6 proving 1857 was wider than cartridges, and ONE detail showing its geographic or military limits.</strong></div><div style="margin-top: 3px;">My Core Argument: Why did 1857 escalate beyond a barracks mutiny, and how did direct Crown rule reshape British governance?</div></div>
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Cross-Ref</span>
+          <strong>Source Corroboration</strong>
+          <span class="recto-q-prompt">&mdash; How do the extracts support or challenge one another?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Annexing Awadh (<strong>75,000</strong> sepoys), <strong>Doctrine of Lapse</strong>, and leaders like Rani Lakshmibai of Jhansi show a wider anti-Company rising; yet fighting stayed largely inside northern/central India before the <strong>1858</strong> Government of India Act imposed direct Crown Raj.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; My Core Argument: Why did 1857 escalate beyond a barracks mutiny, and how did direct Crown rule reshape British governance?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Cartridges triggered Meerut on <strong>10 May 1857</strong>, yet Dalhousie&#39;s land grabs, artisan ruin, and allegiance to Bahadur Shah Zafar escalated it into a broad regional uprising—ending Company rule under the <strong>1858</strong> Raj.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Enquiry Writing • Judgement Essay (Agree / Disagree / Verdict • 15 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Enquiry Writing • Judgement Essay (Agree / Disagree / Verdict • 15 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">‘The events of 1857 were only a limited army mutiny over rifle cartridges.’ How far do you agree?</div>
         </div>
-        <div class="stem-line">‘The events of 1857 were only a limited army mutiny over rifle cartridges.’ How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -411,21 +588,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did the annexation of Awadh in 1856 anger both aristocratic taluqdars and ordinary peasant-soldiers serving in the East India Company’s Bengal Army?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–9</span>
         <span class="spec-pill">Enquiry 4 of 6 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 4: The Scramble for Africa &amp; Imperial Ideology: Maxim Guns &amp; Plunder</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did European industrial powers partition Africa, and how was conquest justified?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 8 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -437,57 +616,99 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1884–1885</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did fourteen Western nations meet in Berlin in 1884 with no Africans?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>German Chancellor Otto von Bismarck invited fourteen Western powers in 1884 → agreed rules to divide Africa peacefully</li><li>Diplomats drew geometric borders with rulers → sliced straight through ancient kingdoms, trade routes, and languages</li><li>Not one African king, elder, or envoy sat at the table → gave Africans no voice over their own lands</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1884–1885</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did fourteen Western nations meet in Berlin in 1884 with no Africans?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>German Chancellor Otto von Bismarck invited fourteen Western powers in <strong>1884</strong> → agreed rules to divide Africa peacefully</li><li>Diplomats drew geometric borders with rulers → sliced straight through ancient kingdoms, trade routes, and languages</li><li>Not one African king, elder, or envoy sat at the table → gave Africans no voice over their own lands</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1885</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the rule of Effective Occupation speed up inland conquest?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Berlin’s Effective Occupation rule banned paper claims → coastal forts alone no longer counted as ownership</li><li>Empires had to plant flags, march troops inland, and build tax posts → proved physical control on the ground</li><li>Between 1885 and 1914, this rule sparked a ruthless race → European armies rushed to conquer inland Africa</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1885</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the rule of Effective Occupation speed up inland conquest?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Berlin’s <strong>Effective Occupation</strong> rule banned paper claims → coastal forts alone no longer counted as ownership</li><li>Empires had to plant flags, march troops inland, and build tax posts → proved physical control on the ground</li><li>Between <strong>1885</strong> and <strong>1914</strong>, this rule sparked a ruthless race → European armies rushed to conquer inland Africa</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1885–1898</div></td>
-          <td style="width: 34%; font-weight: 700;">How did quinine medicine and Maxim guns enable conquest in Africa?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Daily quinine medicine from bitter tree bark protected troops from malaria → removed Africa’s natural disease barrier</li><li>Hiram Maxim’s water-cooled machine gun fired 600 rounds a minute → gave small columns deadly firepower</li><li>At Omdurman in 1898, Kitchener’s Maxim guns killed over 10,000 Sudanese warriors → against just 48 British dead</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1885–1898</div></td>
+          <td style="width: 33%; font-weight: 700;">How did quinine medicine and Maxim guns enable conquest in Africa?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Daily quinine medicine from bitter tree bark protected troops from malaria → removed Africa’s natural disease barrier</li><li>Hiram Maxim’s water-cooled machine gun fired 600 rounds a minute → gave small columns deadly firepower</li><li>At Omdurman in <strong>1898</strong>, Kitchener’s Maxim guns killed over <strong>10,000</strong> Sudanese warriors → against just 48 British dead</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1899</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Rudyard Kipling’s 1899 poem try to justify overseas conquest?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In February 1899, Rudyard Kipling published The White Man’s Burden in The Times → urged Britain and the US to rule</li><li>Kipling painted armed conquerors as patient teachers → tried to sell empire to voters as Christian kindness</li><li>Called colonised peoples half-devil and half-child → hid violent land grabs and diamond monopolies behind moral excuses</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1899</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Rudyard Kipling’s 1899 poem try to justify overseas conquest?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>February 1899</strong>, Rudyard Kipling published The White Man’s Burden in The Times → urged Britain and the US to rule</li><li>Kipling painted armed conquerors as patient teachers → tried to sell empire to voters as Christian kindness</li><li>Called colonised peoples half-devil and half-child → hid violent land grabs and diamond monopolies behind moral excuses</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1900–1908</div></td>
-          <td style="width: 34%; font-weight: 700;">How did King Leopold II’s rubber quotas cause terror across the Congo?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Clerk E. D. Morel checked Antwerp cargo lists → Congo ships unloaded rubber and ivory yet returned only guns and chains</li><li>King Leopold II’s armed guards burned villages and took hostages → forced impossible wild-rubber quotas</li><li>Guards collected severed hands to prove bullets were not wasted → terror killed around ten million Congolese people</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1900–1908</div></td>
+          <td style="width: 33%; font-weight: 700;">How did King Leopold II’s rubber quotas cause terror across the Congo?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Clerk E. D. Morel checked Antwerp cargo lists → Congo ships unloaded rubber and ivory yet returned only guns and chains</li><li>King Leopold II’s armed guards burned villages and took hostages → forced impossible wild-rubber quotas</li><li>Guards collected severed hands to prove bullets were not wasted → terror killed around ten million Congolese people</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 9 &bull; Right-Page Enquiry Task Guide &bull; Partition on Paper vs Sovereignty &amp; Resistance (1879–1914)</span>
-        <span class="tariff-chip">D3-GEO PARTITION MAP, PAIRED VOICES &amp; BERLIN TOUR • 1879–1914</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 9 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">D3-GEO PARTITION MAP, PAIRED VOICES &amp; BERLIN TOUR • 1879–1914</span>
+        </div>
+        <div class="stem-line">Compare Kipling (1899), Lobengula (1888), and the Berlin Conference (1884) to weigh how 90% of Africa was partitioned by 1914.</div>
       </div>
       
-      <div class="stem-line">Compare Kipling (1899), Lobengula (1888), and the Berlin Conference (1884) to weigh how 90% of Africa was partitioned by 1914.</div>
-      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody><tr><td style="width: 26%; font-weight: 800;">Technology &amp; Medicine</td><td>How did medical and military advantages tilt colonial battles?</td></tr>
-<tr><td style="width: 26%; font-weight: 800;">Paper Rules &amp; Terror</td><td>How did conference rules and brutal resource extraction speed up partition?</td></tr>
-<tr><td style="width: 26%; font-weight: 800;">Ideology vs Sovereignty</td><td>How does Lobengula’s chameleon metaphor expose Kipling’s “burden” claim?</td></tr></tbody></table>
+      <div class="step1-caption">Step 1 • Scramble for Africa Interactive Map</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Map Pin / Criterion</th><th>Expected Pupil Geography &amp; Evidence Key</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1. Berlin Conference (1884–85)</td><td>Bismarck hosted 14 Western nations (0 Africans invited); <strong>Effective Occupation</strong> rules forced empires to conquer inland rather than claim coast forts.</td></tr>
+<tr><td style="font-weight: 700;">2. Egypt &amp; Suez Corridor</td><td>Control of Egypt and Suez anchored British ambitions south along the Nile toward Sudan.</td></tr>
+<tr><td style="font-weight: 700;">3. West Africa / Ashanti Resistance</td><td>West African states like Ashanti resisted coastal-to-inland British columns armed with Maxim guns and quinine.</td></tr>
+<tr><td style="font-weight: 700;">4. Sudan / Omdurman (1898)</td><td>At Omdurman (<strong>1898</strong>), Kitchener&#39;s Maxim guns firing 600 rounds/min killed over <strong>10,000</strong> Sudanese fighters against 48 British dead.</td></tr>
+<tr><td style="font-weight: 700;">5. Ethiopia / Horn Resistance</td><td>One of the rare African states that successfully defended its independence on the battlefield against European partition.</td></tr>
+<tr><td style="font-weight: 700;">6. Congo Free State (Rubber Terror)</td><td>Leopold II&#39;s guards burned villages and severed hands for rubber quotas—E. D. Morel exposed the crime as roughly 10 million Congolese died.</td></tr>
+<tr><td style="font-weight: 700;">7. Matabeleland (King Lobengula 1888)</td><td>King Lobengula wrote to Queen Victoria exposing treaty deception: &#39;England is the chameleon and my country is that fly.&#39;</td></tr>
+<tr><td style="font-weight: 700;">Technology &amp; Medicine</td><td>Daily quinine shielded European soldiers from malaria, while Maxim machine guns (600 rounds/min) turned tiny colonial columns into overwhelming firepower—e.g. <strong>10,000</strong> vs 48 dead at Omdurman.</td></tr>
+<tr><td style="font-weight: 700;">Paper Rules &amp; Terror</td><td>Berlin&#39;s <strong>1884–85</strong> <strong>Effective Occupation</strong> rule triggered a race to plant inland flags, while Congo rubber quotas backed by hostage-taking and severed hands extracted profits at a cost of ~10 million lives.</td></tr>
+<tr><td style="font-weight: 700;">Ideology vs Sovereignty</td><td>Kipling claimed Europe bore a Christian &#39;White Man&#39;s Burden&#39;, whereas King Lobengula&#39;s chameleon metaphor exposed treaty fraud designed to seize African land and minerals.</td></tr>
+        </tbody>
+      </table>
       
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div><strong>Choose Your Best Evidence: Underline the single strongest weapon, rule, or quote from pp. 8–9 explaining how 90% of Africa was partitioned by 1914.</strong></div><div style="margin-top: 3px;">My Core Argument: Which driver mattered most in carving up 90% of Africa by 1914—Berlin’s diplomatic rules, industrial weapons/medicine, or raw-material profits?</div></div>
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Voice 1</span>
+          <strong>Voice A • Rudyard Kipling (Feb 1899)</strong>
+          <span class="recto-q-prompt">&mdash; Note Kipling&#39;s &#39;Half-devil and half-child&#39; phrasing [4.4].</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Kipling disguised violent land grabs and mineral monopolies as moral duty toward supposedly childlike peoples.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Voice 2</span>
+          <strong>Voice B • King Lobengula (Nov 1888)</strong>
+          <span class="recto-q-prompt">&mdash; Focus on Lobengula telling Victoria his treaty had been distorted.</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Lobengula exposed British deceit directly to the Crown, turning nature imagery (&#39;chameleon&#39; and &#39;fly&#39;) against imperial promises.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; My Core Argument: Which driver mattered most in carving up 90% of Africa by 1914—Berlin’s diplomatic rules, industrial weapons/medicine, or raw-material profits?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Berlin&#39;s <strong>Effective Occupation</strong> sparked the scramble, profit in rubber and minerals supplied the motive, and quinine plus Maxim guns provided the decisive physical means to conquer 90% of Africa by <strong>1914</strong>.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why European powers were able to partition and conquer 90% of Africa between 1884 and 1914.</div>
         </div>
-        <div class="stem-line">Explain why European powers were able to partition and conquer 90% of Africa between 1884 and 1914.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -522,21 +743,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did European powers carve up Africa into colonies without inviting a single African ruler or representative?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–13</span>
         <span class="spec-pill">Enquiry 5 of 6 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 5: Workshop of the World or Age of Extraction (1851–1914)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How and why do historians disagree fiercely over the legacy of the British Empire?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 12 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -548,56 +771,83 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1851</div></td>
-          <td style="width: 34%; font-weight: 700;">What did the 1851 Great Exhibition and Koh-i-Noor diamond show?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In May 1851, Queen Victoria opened the Great Exhibition → Joseph Paxton’s Crystal Palace held 100,000 exhibits</li><li>Over six million ticket holders admired roaring steam engines and powerlooms → celebrated British factory leadership</li><li>Diamond taken from twelve-year-old Maharaja Duleep Singh sat in a gilded cage → showed factory pride beside plunder</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1851</div></td>
+          <td style="width: 33%; font-weight: 700;">What did the 1851 Great Exhibition and Koh-i-Noor diamond show?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>May 1851</strong>, Queen Victoria opened the Great Exhibition → Joseph Paxton’s Crystal Palace held <strong>100,000</strong> exhibits</li><li>Over six million ticket holders admired roaring steam engines and powerlooms → celebrated British factory leadership</li><li>Diamond taken from twelve-year-old Maharaja Duleep Singh sat in a gilded cage → showed factory pride beside plunder</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1870–1900</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did British engineers build 25,000 miles of railways across India?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Engineers and Indian labourers laid 25,000 rail miles plus canals and telegraphs → linked distant Indian provinces</li><li>Tracks ran straight from inland farms to coastal ports → carried raw cotton and grain to Britain</li><li>Railways and telegraphs linked army bases → let the Raj rush soldiers swiftly to crush unrest after 1857</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1870–1900</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did British engineers build 25,000 miles of railways across India?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Engineers and Indian labourers laid <strong>25,000</strong> rail miles plus canals and telegraphs → linked distant Indian provinces</li><li>Tracks ran straight from inland farms to coastal ports → carried raw cotton and grain to Britain</li><li>Railways and telegraphs linked army bases → let the Raj rush soldiers swiftly to crush unrest after <strong>1857</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1876–1900</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did ten million Indians starve while grain was shipped to Britain?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>When monsoons failed in 1876–1878 → colonial railways carried Indian wheat straight past starving villages to export ships</li><li>Following strict free-market ideas while hosting a grand Delhi feast → Viceroy Lytton refused to cap prices or halt exports</li><li>Starving families broke stones in harsh relief camps for tiny bowls of grain → around ten million starved to death</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1876–1900</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did ten million Indians starve while grain was shipped to Britain?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>When monsoons failed in <strong>1876–1878</strong> → colonial railways carried Indian wheat straight past starving villages to export ships</li><li>Following strict free-market ideas while hosting a grand Delhi feast → Viceroy Lytton refused to cap prices or halt exports</li><li>Starving families broke stones in harsh relief camps for tiny bowls of grain → around ten million starved to death</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1867–1901</div></td>
-          <td style="width: 34%; font-weight: 700;">What did Dadabhai Naoroji’s &quot;Drain of Wealth&quot; argument prove in 1867?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Starting in 1867, Dadabhai Naoroji’s Drain of Wealth proved Britain sent millions in Indian taxes to London without return</li><li>Indian peasant taxes paid for British imperial wars and retired officials’ pensions → starved India of money for schools</li><li>Elected MP for Finsbury in 1892 → Naoroji used Parliament itself to demand Indian self-rule</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1867–1901</div></td>
+          <td style="width: 33%; font-weight: 700;">What did Dadabhai Naoroji’s &quot;Drain of Wealth&quot; argument prove in 1867?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Starting in <strong>1867</strong>, Dadabhai Naoroji’s Drain of Wealth proved Britain sent millions in Indian taxes to London without return</li><li>Indian peasant taxes paid for British imperial wars and retired officials’ pensions → starved India of money for schools</li><li>Elected MP for Finsbury in <strong>1892</strong> → Naoroji used Parliament itself to demand Indian self-rule</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1905–1914</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Swadeshi boycotts challenge British power by 1914?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>King George V sat enthroned beneath white marble pavilions before Indian princes → proclaimed lasting British rule</li><li>Angered by Bengal’s 1905 split, Swadeshi campaigners burned Lancashire cotton → spun and wore homespun khadi cloth</li><li>By 1914, Bal Gangadhar Tilak and Indian National Congress demanded Swaraj → turned cloth boycotts into self-rule protest</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1905–1914</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Swadeshi boycotts challenge British power by 1914?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>King George V sat enthroned beneath white marble pavilions before Indian princes → proclaimed lasting British rule</li><li>Angered by Bengal’s <strong>1905</strong> split, Swadeshi campaigners burned Lancashire cotton → spun and wore homespun khadi cloth</li><li>By <strong>1914</strong>, Bal Gangadhar Tilak and Indian National Congress demanded Swaraj → turned cloth boycotts into self-rule protest</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 13 &bull; Right-Page Enquiry Task Guide &bull; Progress or Extraction? Auditing Claim, Tone &amp; Silences</span>
-        <span class="tariff-chip">CONTRASTING CLAIMS AUDIT &amp; PUNCH CARTOON TOUR • 1843–1914</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">CONTRASTING CLAIMS AUDIT &amp; PUNCH CARTOON TOUR • 1843–1914</span>
+        </div>
+        <div class="stem-line">Audit Curzon (1901) against Naoroji (1901) and Punch (1843) to evaluate the costs and benefits of the Victorian Empire.</div>
       </div>
       
-      <div class="stem-line">Audit Curzon (1901) against Naoroji (1901) and Punch (1843) to evaluate the costs and benefits of the Victorian Empire.</div>
-      <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 700;">View A • Lord Curzon (Nov 1901)<div style="font-weight: 600; color: #475569; margin-top: 2px;">Viceroy of India, Speech on Imperial Purpose</div></td><td>“To me the British Empire is... under Providence the greatest instrument for good that the world has ever seen. We have stepped in to preserve peace... to substitute the impartial reign of law... and to construct railways, irrigation canals, and telegraphs that shield millions from famine.”</td></tr>
-<tr><td style="width: 30%; font-weight: 700;">View B • Dadabhai Naoroji (1901)<div style="font-weight: 600; color: #475569; margin-top: 2px;">Poverty and Un-British Rule in India</div></td><td>“The British rule in India is an exhausting, bleeding process. The European civil and military services extract vast fortunes from Indian taxation and remit them directly to England... Between thirty and forty million pounds sterling are drained from India every year without any economic return. This continuous drain of wealth is the true, fundamental cause of the recurring famines that kill millions.”</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Matchgirls’ Strike (1888) &amp; Punch 1843 Cartoon (Audio Tour):</strong> “Dear lady, they are trying to get the poor girls to say that it is all lies that has been printed, and trying to make them sign papers to say it is lies; dear lady, no one knows what we have to put up with, and we will not sign them.”<div style="margin-top: 3px; font-weight: 700;">Prompt: What do the Matchgirls’ letter above and Punch’s 1843 cutaway reveal about who gained—and who paid—both in Britain and overseas?</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">My Core Argument: Did the Second British Empire mainly modernise its colonies or drain them? Weigh both accounts with evidence.</div></div>
+      <div class="step1-caption">Step 1 • Imperial Claims Scaffolder (1851–1914)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Dimension / Focus</th><th>View A: Lord Curzon (1901)</th><th>View B: Dadabhai Naoroji (1901)</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Main Claim &amp; Aim</td><td>Claims British rule was &#39;the greatest instrument for good&#39;, bringing impartial law, peace, <strong>25,000</strong> miles of railways, telegraphs, and famine relief [5.2].</td><td>Argues British rule drained <strong>£30</strong>–40 million yearly from Indian taxes to England with zero return—causing recurring famines and starving India of schools [5.3–5.4].</td></tr>
+<tr><td style="font-weight: 700;">Loaded Tone Words</td><td>&#39;Under Providence&#39;, &#39;greatest instrument for good&#39;, &#39;impartial reign of law&#39;, &#39;shield millions from famine&#39;.</td><td>&#39;Exhausting, bleeding process&#39;, &#39;extract vast fortunes&#39;, &#39;drained from India&#39;, &#39;Un-British Rule&#39;.</td></tr>
+<tr><td style="font-weight: 700;">Evidence Left Out</td><td>Curzon omits army deployment on railways, 10 million famine deaths under Viceroy Lytton while grain exported, Koh-i-Noor plunder, and Swadeshi boycotts [5.1–5.5].</td><td>Naoroji downplays physical infrastructure built (<strong>25,000</strong> miles of track/canals) and how English law/printing also helped nationalists like Congress organise Swaraj [5.2, 5.4–5.5].</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; My Core Argument: Did the Second British Empire mainly modernise its colonies or drain them? Weigh both accounts with evidence.</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Railways, canals, and telegraphs primarily served imperial army mobility and raw-crop export; paired with <strong>£30</strong>–40m annual tax drain and 10m famine deaths, extraction outweighed modernisation for ordinary Indians.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 2 • Matchgirls’ Strike (1888) &amp; Punch 1843 Cartoon (Audio Tour)</strong>
+          <span class="recto-q-prompt">&mdash; What do the Matchgirls’ letter above and Punch’s 1843 cutaway reveal about who gained—and who paid—both in Britain and overseas?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The <strong>1888</strong> Matchgirls’ letter proves impoverished women at home risked phossy jaw while creating Victorian wealth, matching Punch (<strong>1843</strong>) and showing ordinary workers in both Britain and India paid the price of imperial riches.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Enquiry Writing • Capstone Judgement Essay (Agree / Disagree / Verdict • 15 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Enquiry Writing • Capstone Judgement Essay (Agree / Disagree / Verdict • 15 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">‘The British Empire brought modern progress, not exploitation, between 1851 and 1914.’ How far do you agree?</div>
         </div>
-        <div class="stem-line">‘The British Empire brought modern progress, not exploitation, between 1851 and 1914.’ How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -637,21 +887,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> What quantitative economic indicators do Optimist historians cite to prove that life improved for ordinary Britons?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 14–15</span>
         <span class="spec-pill">Enquiry 6 of 6 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 6: Decolonisation: India 1947 &amp; Africa’s ‘Wind of Change’ (1930–1965)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did the British Empire collapse so rapidly across Asia and Africa after 1945?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 14 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 14 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -663,53 +915,92 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1930–1946</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Gandhi’s protests and war debt weaken British rule in India?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Mahatma Gandhi scooped sea salt at Dandi in April 1930 → broke the salt tax and sparked mass non-violent protest</li><li>Millions boycotted British cloth alongside Congress while over 2.5 million Indian troops fought in WWII → raised demands for home rule</li><li>Clement Attlee formed a Labour government in 1945 with no money left → could no longer afford to police an unwilling empire</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1930–1946</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Gandhi’s protests and war debt weaken British rule in India?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Mahatma Gandhi scooped sea salt at Dandi in <strong>April 1930</strong> → broke the salt tax and sparked mass <strong>non-violent protest</strong></li><li>Millions boycotted British cloth alongside Congress while over 2.5 million Indian troops fought in WWII → raised demands for home rule</li><li>Clement Attlee formed a Labour government in <strong>1945</strong> with no money left → could no longer afford to police an unwilling empire</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Aug 1947</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the rushed 1947 Partition of India cause massive refugee suffering?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Viceroy Lord Mountbatten moved Britain’s exit ten months forward to August 1947 → left almost no time for safe planning</li><li>Lawyer Cyril Radcliffe drew the Partition line splitting India and Pakistan in five weeks without visiting → tore apart Punjab and Bengal</li><li>Jawaharlal Nehru led India and Muhammad Ali Jinnah founded Pakistan → 14 million refugees fled and roughly one million died</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Aug 1947</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the rushed 1947 Partition of India cause massive refugee suffering?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Viceroy Lord Mountbatten moved Britain’s exit ten months forward to <strong>August 1947</strong> → left almost no time for safe planning</li><li>Lawyer Cyril Radcliffe drew the <strong>Partition</strong> line splitting India and Pakistan in five weeks without visiting → tore apart Punjab and Bengal</li><li>Jawaharlal Nehru led India and Muhammad Ali Jinnah founded Pakistan → 14 million refugees fled and roughly one million died</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1956</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did President Eisenhower force Britain to retreat during the 1956 Suez Crisis?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Egyptian President Gamal Abdel Nasser took over the British-run Suez Canal in July 1956 → used canal tolls to fund the Aswan Dam</li><li>Prime Minister Anthony Eden secretly plotted with France and Israel → British troops landed at Port Said in November 1956</li><li>US President Dwight Eisenhower threatened to block loans and crash the pound → forced Eden into a swift, humiliating retreat</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1956</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did President Eisenhower force Britain to retreat during the 1956 Suez Crisis?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Egyptian President Gamal Abdel Nasser took over the British-run Suez Canal in <strong>July 1956</strong> → used canal tolls to fund the Aswan Dam</li><li>Prime Minister Anthony Eden secretly plotted with France and Israel → British troops landed at Port Said in <strong>November 1956</strong></li><li>US President Dwight Eisenhower threatened to block loans and crash the pound → forced Eden into a swift, humiliating retreat</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1957–1963</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Ghana and Kenya win independence during Africa’s wind of change?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Kwame Nkrumah led the Gold Coast to become independent Ghana in March 1957 → first Black African colony to win self-rule</li><li>During the 1952 to 1960 Kenya Emergency against Mau Mau fighters → British troops jailed tens of thousands before Jomo Kenyatta led Kenya in 1963</li><li>Prime Minister Harold Macmillan warned Cape Town in February 1960 of a wind of change → accepted Britain could not hold colonies by force</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1957–1963</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Ghana and Kenya win independence during Africa’s wind of change?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Kwame Nkrumah led the Gold Coast to become independent Ghana in <strong>March 1957</strong> → first Black African colony to win self-rule</li><li>During the <strong>1952</strong> to <strong>1960</strong> Kenya Emergency against Mau Mau fighters → British troops jailed tens of thousands before Jomo Kenyatta led Kenya in <strong>1963</strong></li><li>Prime Minister Harold Macmillan warned Cape Town in <strong>February 1960</strong> of a <strong>wind of change</strong> → accepted Britain could not hold colonies by force</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1948–1965</div></td>
-          <td style="width: 34%; font-weight: 700;">How did decolonisation reshape the Commonwealth and Britain itself after 1948?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Nigeria in 1960, Jamaica in 1962, and dozens of colonies lowered the Union flag → joined the voluntary Commonwealth of Nations</li><li>Britain stepped back from ruling a quarter of the globe → focused instead on trade with Europe and the United States</li><li>The 1948 British Nationality Act welcomed imperial citizens like Empire Windrush arrivals at Tilbury → reshaped modern Britain</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1948–1965</div></td>
+          <td style="width: 33%; font-weight: 700;">How did decolonisation reshape the Commonwealth and Britain itself after 1948?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Nigeria in <strong>1960</strong>, Jamaica in <strong>1962</strong>, and dozens of colonies lowered the Union flag → joined the voluntary <strong>Commonwealth</strong> of Nations</li><li>Britain stepped back from ruling a quarter of the globe → focused instead on trade with Europe and the United States</li><li>The <strong>1948</strong> British Nationality Act welcomed imperial citizens like Empire Windrush arrivals at Tilbury → reshaped modern Britain</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 15 &bull; Right-Page Enquiry Task Guide &bull; Why Did Britain’s Empire Collapse Within Twenty Years of 1945?</span>
-        <span class="tariff-chip">DEEP THINKING TASK • DECOLONISATION (1930–1965)</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 15 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">DEEP THINKING TASK • DECOLONISATION (1930–1965)</span>
+        </div>
+        <div class="stem-line">Why did the British Empire collapse so rapidly across Asia and Africa after 1945?</div>
       </div>
-      <div class="stem-line">Why did the British Empire collapse so rapidly across Asia and Africa after 1945?</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 3 • Visual Source Focus: Port Said, November 1956:</strong> <div style="margin-top: 3px; font-weight: 700;">Prompt: How did the 1956 Suez Crisis transform Britain’s position in Africa and the Commonwealth?</div></div>
       
+      <div class="step1-caption">Step 1 • Decolonisation Drivers Scaffolder (1930–1965)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Decolonisation Driver</th><th>Expected Pupil Evidence &amp; Causal Proof</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Anti-Colonial Protest</td><td>Gandhi&#39;s <strong>1930</strong> Salt March and cloth boycotts, Nkrumah winning Ghana&#39;s <strong>1957</strong> freedom, and the <strong>1952–60</strong> Mau Mau emergency before Kenyatta&#39;s 1963 rule made imperial policing unsustainable.</td></tr>
+<tr><td style="font-weight: 700;">WWII Debt &amp; Attlee</td><td>Exhausted and broke after WWII, Attlee&#39;s <strong>1945</strong> government could no longer police India—Mountbatten rushed exit to Aug <strong>1947</strong> and Radcliffe drew <strong>Partition</strong> in 5 weeks, displacing 14m people.</td></tr>
+<tr><td style="font-weight: 700;">Suez Crisis (1956)</td><td>After Nasser nationalised the Suez Canal (<strong>July 1956</strong>), Eden joined France and Israel at Port Said (Nov <strong>1956</strong>), until US President Eisenhower blocked loans and forced humiliating British retreat.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source 1</span>
+          <strong>Voice A • Kwame Nkrumah, Accra (6 March 1957)</strong>
+          <span class="recto-q-prompt">&mdash; Notice &#39;the battle has ended&#39;—to whom does Nkrumah credit Ghanaian independence?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Credits sustained Ghanaian political struggle and self-determination rather than voluntary British generosity.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source 2</span>
+          <strong>Voice B • Harold Macmillan, Cape Town (3 February 1960)</strong>
+          <span class="recto-q-prompt">&mdash; Look closely at &#39;whether we like it or not&#39; alongside [6.4–6.5].</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Admits African nationalism was an unstoppable force forcing London to concede self-rule before violent rebellions multiplied.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 3 • Visual Source Focus: Port Said, November 1956</strong>
+          <span class="recto-q-prompt">&mdash; How did the 1956 Suez Crisis transform Britain’s position in Africa and the Commonwealth?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Suez exposed Britain&#39;s loss of superpower money and authority under US pressure, accelerating withdrawals from Ghana (<strong>1957</strong>) through Nigeria (<strong>1960</strong>), Jamaica (<strong>1962</strong>), and Kenya (1963) into the voluntary Commonwealth.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why Britain’s empire in Asia and Africa ended so rapidly between 1947 and 1965.</div>
         </div>
-        <div class="stem-line">Explain why Britain’s empire in Asia and Africa ended so rapidly between 1947 and 1965.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -744,66 +1035,26 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did drawing the border between India and Pakistan in five weeks trigger such widespread tragedy?</div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      <div class="clue-box" style="margin-bottom: 10px;"><strong>Printed Centrefold / Visual Comparison Pages:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>p. 10:</strong> Look → Listen → Annotate: The East Offering its Riches to Britannia (1778)</li><li><strong>p. 11:</strong> Look → Listen → Compare: Famine Relief at Bellary, Madras (1877)</li></ul></div>
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
-          <td style="width: 34%; font-weight: 700;">Engines of Empire: Mercantilism, Naval Supremacy &amp; Portsmouth Dockyard</td>
-          <td>Navigation Acts forced colonies to use British-built ships → kept raw sugar and cotton trade in British hands</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
-          <td style="width: 34%; font-weight: 700;">The De-industrialisation of India: The Company &amp; Handloom Crisis</td>
-          <td>In the 1600s, Mughal India led global manufacturing → made over a quarter of the world’s finished textiles</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
-          <td style="width: 34%; font-weight: 700;">The 1857 Indian Rebellion: Sepoy Grievance, Rani Lakshmibai &amp; The Raj</td>
-          <td>Lord Dalhousie’s Doctrine of Lapse broke Hindu custom → seized heirless kingdoms like Jhansi, Satara, and Nagpur</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
-          <td style="width: 34%; font-weight: 700;">The Scramble for Africa &amp; Imperial Ideology: Maxim Guns &amp; Plunder</td>
-          <td>German Chancellor Otto von Bismarck invited fourteen Western powers in 1884 → agreed rules to divide Africa peacefully</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
-          <td style="width: 34%; font-weight: 700;">Workshop of the World or Age of Extraction (1851–1914)</td>
-          <td>In May 1851, Queen Victoria opened the Great Exhibition → Joseph Paxton’s Crystal Palace held 100,000 exhibits</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
-          <td style="width: 34%; font-weight: 700;">Decolonisation: India 1947 &amp; Africa’s ‘Wind of Change’ (1930–1965)</td>
-          <td>Mahatma Gandhi scooped sea salt at Dandi in April 1930 → broke the salt tax and sparked mass non-violent protest</td>
-        </tr></tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    HistoryStep &bull; The Second British Empire &amp; Decolonisation (1783–1965) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>

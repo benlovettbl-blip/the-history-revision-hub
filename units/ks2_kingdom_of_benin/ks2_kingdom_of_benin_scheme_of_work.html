@@ -1,64 +1,106 @@
-<!DOCTYPE html>
-<html lang="en-GB">
-<head>
+<!DOCTYPE html><html lang="en-GB"><head>
   <meta charset="UTF-8">
   <title>KS2 Kingdom of Benin • Walk-In Teacher Guide &amp; 6-Lesson Scheme of Work</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&amp;family=Inter:wght@400;600;700;800&amp;family=Lora:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
   <style>
+    :root { --ink: #0f172a; --muted: #475569; --accent: #9a3412; --dark: #271203; --gold: #f59e0b; }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     @page { size: 210mm 297mm; margin: 0; }
-    body { background: #cbd5e1; font-family: 'Inter', sans-serif; color: #0f172a; display: flex; flex-direction: column; align-items: center; }
-    .screen-toolbar { width: 100%; background: #0f172a; color: #fff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f59e0b; position: sticky; top: 0; z-index: 50; }
-    .screen-toolbar a, .screen-toolbar button { background: #9a3412; color: #fff; border: 1px solid #fbbf24; padding: 5px 12px; border-radius: 5px; font-size: 8.5pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px; }
-    .sow-page { width: 210mm; height: 297mm; max-height: 297mm; background: #fff; margin: 8mm auto; padding: 9.5mm 11.5mm; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; page-break-after: always; break-after: page; box-shadow: 0 8px 24px rgba(15,23,42,0.15); }
-    @media print { body { background: #fff; } .screen-toolbar { display: none !important; } .sow-page { margin: 0; box-shadow: none !important; } .sow-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; } }
-    .sow-head { display: flex; justify-content: space-between; border-bottom: 1.5px solid #9a3412; padding-bottom: 1.6mm; margin-bottom: 2.2mm; font-size: 7.4pt; font-weight: 800; color: #9a3412; text-transform: uppercase; }
-    .sow-foot { display: flex; justify-content: space-between; border-top: 1px solid #cbd5e1; padding-top: 1.6mm; margin-top: 2.2mm; font-size: 7.4pt; color: #64748b; font-weight: 600; }
-    .sow-pill { background: #9a3412; color: #fff; padding: 1.5px 8px; border-radius: 3px; font-weight: 800; }
-    .panel { border: 1.2px solid #cbd5e1; border-left: 4px solid #9a3412; border-radius: 5px; padding: 3mm 3.8mm; background: #f8fafc; }
-    .panel h3 { font-size: 8.8pt; font-weight: 800; margin-bottom: 1mm; color: #271203; }
-    .panel p, .panel li { font-size: 7.8pt; line-height: 1.35; color: #1e293b; }
-    .panel ul { padding-left: 4.5mm; }
+    body { background: #cbd5e1; font-family: 'Inter', system-ui, sans-serif; color: var(--ink); display: flex; flex-direction: column; align-items: center; }
+    .screen-toolbar { width: 100%; background: #0f172a; color: #ffffff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 50; }
+    .screen-toolbar a, .screen-toolbar button { background: var(--accent); color: #ffffff; border: 1px solid var(--gold); padding: 5px 12px; border-radius: 5px; font-size: 8.5pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px; }
+    .sow-page { --s: 1; width: 210mm; height: 297mm; max-height: 297mm; background: #ffffff; margin: 8mm auto; padding: 8.5mm 11mm 8mm 11mm; display: flex; flex-direction: column; justify-content: flex-start; overflow: hidden; page-break-after: always; break-after: page; box-shadow: 0 8px 24px rgba(15,23,42,0.15); }
+    @media print { body { background: #ffffff; } .screen-toolbar { display: none !important; } .sow-page { margin: 0; box-shadow: none !important; } .sow-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; } }
+    .sow-head { display: flex; justify-content: space-between; border-bottom: 1.5px solid var(--accent); padding-bottom: 1.5mm; margin-bottom: calc(3.0mm * var(--s)); font-size: 8.2pt; font-weight: 800; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; flex-shrink: 0; }
+    .sow-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #cbd5e1; padding-top: 1.6mm; margin-top: auto; font-size: 8pt; color: #64748b; font-weight: 600; flex-shrink: 0; }
+    .sow-pill { background: var(--accent); color: #ffffff; padding: 1.5px 8px; border-radius: 3px; font-weight: 800; }
+    .banner { background: linear-gradient(135deg, var(--dark) 0%, var(--accent) 100%); color: #ffffff; border-radius: 6px; padding: calc(5.2mm * var(--s)) 6.5mm; border-bottom: 3px solid var(--gold); }
+    .banner h1 { font-family: 'Cinzel', serif; font-size: calc(16.2pt * var(--s)); font-weight: 900; margin: calc(1.3mm * var(--s)) 0; }
+    .banner p { font-family: 'Lora', serif; font-style: italic; font-size: calc(9.8pt * var(--s)); color: #fef3c7; }
+    .panel { border: 1.2px solid #cbd5e1; border-left: 4px solid var(--accent); border-radius: 5px; padding: calc(3.8mm * var(--s)) 4.6mm; background: #f8fafc; }
+    .panel.green { border-left-color: #15803d; background: #f0fdf4; }
+    .panel.amber { border-left-color: #b45309; background: #fffbeb; }
+    .panel.blue { border-left-color: #1d4ed8; background: #eff6ff; }
+    .panel h3 { font-size: calc(10.6pt * var(--s)); font-weight: 800; margin-bottom: calc(1.6mm * var(--s)); color: var(--ink); }
+    .panel p, .panel li { font-size: calc(9.6pt * var(--s)); line-height: 1.44; color: #1e293b; }
+    .panel ul { padding-left: 4.8mm; }
+    .panel li + li { margin-top: calc(1.0mm * var(--s)); }
+    .p1-stack, .p2-stack, .p6-stack { flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: calc(4.8mm * var(--s)); }
+    .qs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: calc(1.8mm * var(--s)); }
+    .qs-card { background: #ffffff; border: 1px solid #cbd5e1; border-top: 3px solid var(--accent); border-radius: 5px; padding: calc(3.0mm * var(--s)) 3.4mm; }
+    .qs-card.amber { border-top-color: #d97706; }
+    .qs-card.green { border-top-color: #059669; }
+    .qs-title { font-size: calc(9.0pt * var(--s)); font-weight: 800; color: var(--ink); margin-bottom: calc(1.1mm * var(--s)); text-transform: uppercase; letter-spacing: 0.03em; }
+    .qs-card p { font-size: calc(9.2pt * var(--s)); line-height: 1.38; color: #334155; }
+    .overview-table { width: 100%; border-collapse: collapse; font-size: calc(9.8pt * var(--s)); line-height: 1.38; }
+    .overview-table th { background: #0f172a; color: #ffffff; padding: calc(3.0mm * var(--s)) 2.6mm; text-align: left; font-size: calc(9.2pt * var(--s)); }
+    .overview-table td { border-bottom: 1px solid #cbd5e1; padding: calc(3.6mm * var(--s)) 2.6mm; vertical-align: top; }
+    .overview-table tr:nth-child(even) td { background: #f8fafc; }
+    .sow-pair-stack { flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: calc(5.4mm * var(--s)); }
+    .sow-card { border: 1.2px solid #cbd5e1; border-top: 3.5px solid var(--accent); border-radius: 5px; padding: calc(3.6mm * var(--s)) 4.2mm; background: #ffffff; flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: calc(2.4mm * var(--s)); }
+    .sow-card-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #e2e8f0; padding-bottom: calc(1.2mm * var(--s)); gap: 6px; }
+    .sow-num { background: var(--accent); color: #ffffff; font-size: calc(8.4pt * var(--s)); font-weight: 800; padding: 1.5px 6px; border-radius: 3px; margin-right: 5px; display: inline-block; }
+    .sow-title { font-size: calc(10.8pt * var(--s)); font-weight: 800; color: var(--ink); }
+    .sow-ref { font-size: calc(8.4pt * var(--s)); font-weight: 700; color: #b45309; white-space: nowrap; }
+    .sow-eq { font-family: 'Lora', serif; font-size: calc(9.6pt * var(--s)); line-height: 1.32; color: var(--accent); background: #fffbeb; padding: calc(1.6mm * var(--s)) 2.6mm; border-radius: 3px; }
+    .sow-primer { background: #fdfbf7; border: 1px solid #fde68a; border-left: 3.5px solid #d97706; border-radius: 4px; padding: calc(2.0mm * var(--s)) 2.8mm; font-size: calc(9.4pt * var(--s)); line-height: 1.36; color: #1e293b; }
+    .sow-plan-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 2.6mm; }
+    .sow-step { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: calc(1.9mm * var(--s)) 2.6mm; font-size: calc(9.2pt * var(--s)); line-height: 1.34; color: #0f172a; }
+    .sow-step ul { padding-left: 4.2mm; margin-top: calc(0.8mm * var(--s)); }
+    .sow-step li + li { margin-top: calc(0.6mm * var(--s)); }
+    .listen-for { color: #065f46; font-weight: 600; margin-top: calc(0.8mm * var(--s)); }
+    .sow-wagoll { background: #f8fafc; border-top: 1px dashed #cbd5e1; padding: calc(1.9mm * var(--s)) 2.6mm calc(0.6mm * var(--s)) 2.6mm; font-size: calc(9.2pt * var(--s)); line-height: 1.35; color: #0f172a; }
   </style>
 </head>
 <body>
   <div class="screen-toolbar">
     <div style="font-size:9pt;font-weight:700;">KS2 Kingdom of Benin • Walk-In Teacher Guide &amp; 6-Lesson SOW</div>
     <div>
-      <a href="/?view=lessons&unit=ks2_kingdom_of_benin">← Back to Unit Hub</a>
-      <a href="/pdfs/ks2_kingdom_of_benin_scheme_of_work.pdf" download>⬇ Download PDF</a>
+      <a href="/?view=lessons&amp;unit=ks2_kingdom_of_benin">← Back to Unit Hub</a>
+      <a href="/pdfs/ks2_kingdom_of_benin_scheme_of_work.pdf" download="">⬇ Download PDF</a>
       <button onclick="window.print()">🖨 Print Teacher Guide</button>
     </div>
   </div>
 
-  <!-- PAGE 1: OVERVIEW & UNIVERSAL SCAFFOLDING -->
-  <div class="sow-page">
-    <div style="background:linear-gradient(135deg,#271203 0%,#9a3412 100%); color:#fff; border-radius:6px; padding:4.8mm 6mm; border-bottom:3px solid #f59e0b;">
-      <div style="font-size:7.4pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.08em;">Key Stage 2 Primary History • Walk-In Planning Pack</div>
-      <h1 style="font-family:'Cinzel',serif; font-size:14.6pt; margin:1.2mm 0;">KINGDOM OF BENIN: TEACHER GUIDE &amp; SOW</h1>
-      <p style="font-family:'Lora',serif; font-style:italic; font-size:8.8pt; color:#fef3c7;">6 Modular 3-Act Enquiries • Rainforest Earthworks, Royal Oba Court &amp; Master Bronzes (c. AD 900 – 1897) • 100% Commercially Cleared Sources</p>
-    </div>
+  <!-- PAGE 1: OVERVIEW & DESK SETUP -->
+  <div class="sow-page" data-fit-scale="1.280" data-fill-pct="91" style="--s: 1.280;">
+    <div class="p1-stack">
+      <div class="banner">
+        <div style="font-size:8pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.08em;">Key Stage 2 Primary History • Walk-In Planning Pack</div>
+        <h1>KINGDOM OF BENIN: TEACHER GUIDE &amp; SOW</h1>
+        <p>6 Modular 3-Act Enquiries • Rainforest Earthworks, Royal Oba Court &amp; Master Bronzes (c. AD 900 – 1897) • 100% Commercially Cleared Sources</p>
+      </div>
 
-    <div class="panel">
-      <h3>1. Statutory National Curriculum Alignment</h3>
-      <p>Fulfils the statutory DfE Key Stage 2 non-European contrast study: <em>“A non-European society that provides contrasts with British history — Benin (West Africa) c. AD 900–1300”</em> (extended coherently through the Golden Age bronzes, 1897 British invasion, and modern restitution).</p>
-    </div>
+      <div class="panel">
+        <h3>1. Statutory National Curriculum Alignment</h3>
+        <p>Fulfils the statutory DfE Key Stage 2 non-European contrast study: <em>“A non-European society that provides contrasts with British history — Benin (West Africa) c. AD 900–1300”</em> (extended coherently through the Golden Age bronzes, 1897 British invasion, and modern restitution).</p>
+      </div>
 
-    <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
-      <h3>2. Universal Single-Tier Historian Scaffolding Across Key Stage 2</h3>
-      <ul>
-        <li><strong>Phonetic Vocabulary &amp; Clear Primary Prose:</strong> Every enquiry opens with phonetic <strong>Syllable Key Words</strong> so every pupil can pronounce and use specialist historical terms confidently.</li>
-        <li><strong>One Universal Scaffold for All Pupils:</strong> Every extended writing task provides <strong>1 universal Sentence Starter</strong> and <strong>1 Historian Word Bank</strong>, paired with an aspirational <strong>Model Historian Answer (WAGOLL)</strong> for whole-class feedback.</li>
-      </ul>
-    </div>
+      <div class="panel green">
+        <h3>2. Universal Single-Tier Historian Scaffolding Across Key Stage 2</h3>
+        <ul>
+          <li><strong>Phonetic Vocabulary &amp; Clear Primary Prose:</strong> Every enquiry opens with phonetic <strong>Syllable Key Words</strong> so every pupil can pronounce and use specialist historical terms confidently.</li>
+          <li><strong>One Universal Scaffold for All Pupils:</strong> Every extended writing task provides <strong>1 universal Sentence Starter</strong> and <strong>1 Historian Word Bank</strong>, paired with an aspirational <strong>Model Historian Answer (WAGOLL)</strong> for whole-class feedback.</li>
+        </ul>
+      </div>
 
-    <div class="panel" style="border-left-color:#b45309; background:#fffbeb;">
-      <h3>3. Complete Print &amp; Digital Classroom Suite</h3>
-      <ul>
-        <li><strong>16-Page Illustrated Classroom Textbook:</strong> Reusable illustrated reading book (4 folded A3 sheets).</li>
-        <li><strong>16-Page Master Pupil Workbook OR 6 Standalone 2-Page A4 Worksheets:</strong> Generous primary ruled lines.</li>
-        <li><strong>4-Page Retrieval Companion (24 Questions) + Interactive Chronology Slider &amp; Oracy Arena.</strong></li>
-      </ul>
+      <div class="panel amber">
+        <h3>3. Quick-Start Classroom Setup &amp; Reprographics Checklist</h3>
+        <div class="qs-grid">
+          <div class="qs-card">
+            <div class="qs-title">1. Print for Pupils</div>
+            <p><strong>16-Page Illustrated Textbook</strong> (4 folded A3 sheets) + <strong>16-Page Illustrated Workbook</strong> (or 6 loose L01–L06 sheets) &amp; <strong>4p Retrieval Pack</strong>.</p>
+          </div>
+          <div class="qs-card amber">
+            <div class="qs-title">2. Your Answer Book</div>
+            <p>Keep the <strong>Illustrated Teacher Copy</strong> on your desk for full <strong>Tasks 1–5 answers &amp; WAGOLLs</strong>, alongside this Guide’s <strong>Listen For</strong> cues and Page 6 key.</p>
+          </div>
+          <div class="qs-card green">
+            <div class="qs-title">3. On the Whiteboard</div>
+            <p>Open <strong>HistoryStep</strong> for Studio Read-Aloud audio, <strong>Guided Source Tours</strong>, the interactive <strong>Chronology Slider</strong>, and the <strong>Oracy Arena</strong>.</p>
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="sow-foot">
@@ -68,67 +110,89 @@
   </div>
 
   <!-- PAGE 2: 6-ENQUIRY SEQUENCE AT A GLANCE -->
-  <div class="sow-page">
+  <div class="sow-page" data-fit-scale="1.025" data-fill-pct="98" style="--s: 1.025;">
     <div class="sow-head">
       <span>6-ENQUIRY SEQUENCE AT A GLANCE</span>
       <span>CHRONOLOGICAL &amp; REPROGRAPHICS MAP</span>
     </div>
-    <table style="width:100%; border-collapse:collapse; font-size:8pt; flex:1;">
-      <thead>
-        <tr style="background:#0f172a; color:#fff;">
-          <th style="padding:2.4mm; text-align:left; width:13mm;">No.</th>
-          <th style="padding:2.4mm; text-align:left; width:29mm;">Period</th>
-          <th style="padding:2.4mm; text-align:left; width:48mm;">Enquiry Title</th>
-          <th style="padding:2.4mm; text-align:left;">Central Enquiry Question</th>
-          <th style="padding:2.4mm; text-align:left; width:35mm;">Print Pages</th>
-        </tr>
-      </thead>
-      <tbody>
-        
-          <tr style="border-bottom:1px solid #cbd5e1; background:#fff;">
-            <td style="padding:2.5mm;"><strong>L01</strong></td>
-            <td style="padding:2.5mm;">c.AD 900–1180</td>
-            <td style="padding:2.5mm;"><strong>Rainforest Kingdom — Ogiso Rulers, Red-Earth Walls and Anglo-Saxon Contrast (c. AD 900–1180)</strong></td>
-            <td style="padding:2.5mm;">How did Edo communities build a vast rainforest kingdom by AD 900?</td>
-            <td style="padding:2.5mm;">TB pp.2–3 • WB pp.3–4</td>
+
+    <div class="p2-stack">
+      <table class="overview-table">
+        <thead>
+          <tr>
+            <th style="width:13mm;">No.</th>
+            <th style="width:28mm;">Period</th>
+            <th style="width:48mm;">Enquiry Title</th>
+            <th>Central Enquiry Question</th>
+            <th style="width:37mm;">Print Pages</th>
           </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#f8fafc;">
-            <td style="padding:2.5mm;"><strong>L02</strong></td>
-            <td style="padding:2.5mm;">c.AD 1180–1500</td>
-            <td style="padding:2.5mm;"><strong>From Ogiso to Oba — Ewuare the Great and Golden Benin City (c. AD 1180–1500)</strong></td>
-            <td style="padding:2.5mm;">How did Oba Ewuare the Great turn Benin City into a golden capital?</td>
-            <td style="padding:2.5mm;">TB pp.4–5 • WB pp.5–6</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#fff;">
-            <td style="padding:2.5mm;"><strong>L03</strong></td>
-            <td style="padding:2.5mm;">c.AD 1400–1700</td>
-            <td style="padding:2.5mm;"><strong>Lost-Wax Masterpieces — Igun Street Brass-Casters, Ivory and Coral (c. AD 1400–1700)</strong></td>
-            <td style="padding:2.5mm;">How did Igun Street artists cast brass plaques to record Benin’s history?</td>
-            <td style="padding:2.5mm;">TB pp.6–7 • WB pp.7–8</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#f8fafc;">
-            <td style="padding:2.5mm;"><strong>L04</strong></td>
-            <td style="padding:2.5mm;">c.AD 1500–1700</td>
-            <td style="padding:2.5mm;"><strong>Sacred Court Rituals — The Oba, Queen Mother Idia and Everyday Edo Life (c. AD 1500–1700)</strong></td>
-            <td style="padding:2.5mm;">What was life like inside the Oba’s court and Edo rainforest villages?</td>
-            <td style="padding:2.5mm;">TB pp.8–9 • WB pp.9–10</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#fff;">
-            <td style="padding:2.5mm;"><strong>L05</strong></td>
-            <td style="padding:2.5mm;">c.AD 1485–1850</td>
-            <td style="padding:2.5mm;"><strong>Global Traders — Brass Manillas, Cowrie Shells and European Visitors (c. AD 1485–1850)</strong></td>
-            <td style="padding:2.5mm;">Why were European visitors so amazed by Benin’s trade and wide streets?</td>
-            <td style="padding:2.5mm;">TB pp.10–11 • WB pp.11–12</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#f8fafc;">
-            <td style="padding:2.5mm;"><strong>L06</strong></td>
-            <td style="padding:2.5mm;">1897–Present</td>
-            <td style="padding:2.5mm;"><strong>1897 British Invasion, Looted Bronzes and Living Edo Heritage Today (1897–Present)</strong></td>
-            <td style="padding:2.5mm;">Why did Britain invade Benin in 1897, and should looted bronzes return?</td>
-            <td style="padding:2.5mm;">TB pp.12–13 • WB pp.13–14</td>
-          </tr>
-      </tbody>
-    </table>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td><strong>L01</strong></td>
+              <td>c.AD 900–1180</td>
+              <td><strong>Rainforest Kingdom — Ogiso Rulers, Red-Earth Walls and Anglo-Saxon Contrast (c. AD 900–1180)</strong></td>
+              <td>How did Edo communities build a vast rainforest kingdom by AD 900?</td>
+              <td>TB pp.2–3 • WB pp.3–4</td>
+            </tr>
+            <tr>
+              <td><strong>L02</strong></td>
+              <td>c.AD 1180–1500</td>
+              <td><strong>From Ogiso to Oba — Ewuare the Great and Golden Benin City (c. AD 1180–1500)</strong></td>
+              <td>How did Oba Ewuare the Great turn Benin City into a golden capital?</td>
+              <td>TB pp.4–5 • WB pp.5–6</td>
+            </tr>
+            <tr>
+              <td><strong>L03</strong></td>
+              <td>c.AD 1400–1700</td>
+              <td><strong>Lost-Wax Masterpieces — Igun Street Brass-Casters, Ivory and Coral (c. AD 1400–1700)</strong></td>
+              <td>How did Igun Street artists cast brass plaques to record Benin’s history?</td>
+              <td>TB pp.6–7 • WB pp.7–8</td>
+            </tr>
+            <tr>
+              <td><strong>L04</strong></td>
+              <td>c.AD 1500–1700</td>
+              <td><strong>Sacred Court Rituals — The Oba, Queen Mother Idia and Everyday Edo Life (c. AD 1500–1700)</strong></td>
+              <td>What was life like inside the Oba’s court and Edo rainforest villages?</td>
+              <td>TB pp.8–9 • WB pp.9–10</td>
+            </tr>
+            <tr>
+              <td><strong>L05</strong></td>
+              <td>c.AD 1485–1850</td>
+              <td><strong>Global Traders — Brass Manillas, Cowrie Shells and European Visitors (c. AD 1485–1850)</strong></td>
+              <td>Why were European visitors so amazed by Benin’s trade and wide streets?</td>
+              <td>TB pp.10–11 • WB pp.11–12</td>
+            </tr>
+            <tr>
+              <td><strong>L06</strong></td>
+              <td>1897–Present</td>
+              <td><strong>1897 British Invasion, Looted Bronzes and Living Edo Heritage Today (1897–Present)</strong></td>
+              <td>Why did Britain invade Benin in 1897, and should looted bronzes return?</td>
+              <td>TB pp.12–13 • WB pp.13–14</td>
+            </tr>
+        </tbody>
+      </table>
+
+      <div class="panel">
+        <h3>Curriculum Route &amp; Half-Term Teaching Map</h3>
+        <div class="qs-grid">
+          <div class="qs-card">
+            <div class="qs-title">Part 1 • Enquiries 1–3</div>
+            <p><strong>Foundations &amp; Turning Points:</strong> L01 Rainforest Kingdom — Ogiso Rulers, Red-Earth Walls and Anglo-Saxon Contrast (c. AD 900–1180) → L02 From Ogiso to Oba — Ewuare the Great and Golden Benin City (c. AD 1180–1500) → L03 Lost-Wax Masterpieces — Igun Street Brass-Casters, Ivory and Coral (c. AD 1400–1700).</p>
+          </div>
+          <div class="qs-card amber">
+            <div class="qs-title">Part 2 • Enquiries 4–6</div>
+            <p><strong>Impact &amp; Legacy:</strong> L04 Sacred Court Rituals — The Oba, Queen Mother Idia and Everyday Edo Life (c. AD 1500–1700) → L05 Global Traders — Brass Manillas, Cowrie Shells and European Visitors (c. AD 1485–1850) → L06 1897 British Invasion, Looted Bronzes and Living Edo Heritage Today (1897–Present).</p>
+          </div>
+          <div class="qs-card green">
+            <div class="qs-title">Live Desk Answer Key</div>
+            <p>Use <strong>Pages 3–5</strong> here for live <strong>Listen For</strong> cues and <strong>Page 6</strong> for instant Task 2 Chronology &amp; Page 15 Finale answers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="sow-foot">
       <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 2 of 6</span>
@@ -136,59 +200,62 @@
   </div>
 
   
-    <div class="sow-page">
+    <div class="sow-page" data-fit-scale="1.010" data-fill-pct="98" style="--s: 1.010;">
       <div class="sow-head">
         <span>WALK-IN LESSON PLANS • ENQUIRIES 1 &amp; 2</span>
         <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
       </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:3.4mm; justify-content:space-between;">
+      <div class="sow-pair-stack">
         
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #9a3412; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 1: Rainforest Kingdom — Ogiso Rulers, Red-Earth Walls and Anglo-Saxon Contrast (c. AD 900–1180)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#9a3412; white-space:nowrap;">TB pp.2–3 • WB pp.3–4</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#9a3412; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: How did Edo communities build a vast rainforest kingdom by AD 900?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This opening Key Stage 2 enquiry locates the historic Kingdom of Benin accurately in Edo State in modern southern Nigeria (carefully distinguishing it from the modern country called Republic of Benin further west). Pupils explore how rainforest resources (yams, palm oil, ivory, mahogany, and iron) supported early towns ruled by the Ogiso (&quot;Kings of the Sky&quot;), how villagers dug 16,000 kilometres of linked red-clay Iya moats and ramparts, and how AD 900 Benin contrasted with Anglo-Saxon Britain.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Locate Edo (Benin City) in modern southern Nigeria and explain how rainforest resources supported early towns.</li><li>Explain how early Ogiso rulers (&quot;Kings of the Sky&quot;) and village teams built 16,000 km of red-clay Iya earthworks.</li><li>Contrast early rainforest Benin around AD 900 with life in Anglo-Saxon Britain.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Around AD 900, both early Benin in West Africa and Anglo-Saxon Britain built defences, yet they differed sharply because of climate, crops, and scale. In southern Nigeria’s rainforest, Edo farmers grew yams and palm oil under Ogiso (&quot;Kings of the Sky&quot;) rulers and dug 16,000 kilometres of giant red-clay Iya walls—far larger than the smaller timber burhs built across Anglo-Saxon Britain!”</em>
-              </div>
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 1 (c.AD 900–1180)</span>
+              <span class="sow-title">Rainforest Kingdom — Ogiso Rulers, Red-Earth Walls and Anglo-Saxon Contrast (c. AD 900–1180)</span>
             </div>
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #9a3412; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 2: From Ogiso to Oba — Ewuare the Great and Golden Benin City (c. AD 1180–1500)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#9a3412; white-space:nowrap;">TB pp.4–5 • WB pp.5–6</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#9a3412; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: How did Oba Ewuare the Great turn Benin City into a golden capital?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This second enquiry traces how Benin transitioned around AD 1180 from the banished last Ogiso to the sacred Oba dynasty linked to Yoruba Ife (Prince Oranmiyan and his Edo-born son Oba Eweka I), before examining Oba Ewuare the Great’s (r. c. 1440–1473) sweeping transformation of Benin City: an immense inner moat with nine fortified toll gates, wide straight avenues, rainwater drains, palm-oil street lighting, red coral regalia, and specialist palace guilds.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain how Edo elders invited Prince Oranmiyan from sacred Ife around AD 1180, founding the royal dynasty under Oba Eweka I.</li><li>Describe how Oba Ewuare the Great rebuilt Benin City around 1440 with nine gates, straight avenues, and palm-oil lamps.</li><li>Identify how red coral regalia, brass palace birds, and specialist craft guilds enriched Oba Ewuare’s royal court.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“After AD 1440, Oba Ewuare the Great transformed Benin City into one of the world’s best-planned capitals by combining strong defences, clean streets, and dazzling royal art. He dug a deep inner moat with nine fortified gates, laid out broad straight avenues with drains and glowing palm-oil lamps, introduced sacred red coral beads, and organised forty specialist craft guilds!”</em>
-              </div>
+            <span class="sow-ref">TB pp.2–3 • WB pp.3–4</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> How did Edo communities build a vast rainforest kingdom by AD 900?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This opening Key Stage 2 enquiry locates the historic Kingdom of Benin accurately in Edo State in modern southern Nigeria (carefully distinguishing it from the modern country called Republic of Benin further west). Pupils explore how rainforest resources (yams, palm oil, ivory, mahogany, and iron) supported early towns ruled by the Ogiso ("Kings of the Sky"), how villagers dug <strong>16,000 </strong>kilometres of linked red-clay Iya moats and ramparts, and how <strong>AD 900</strong> Benin contrasted with Anglo-Saxon Britain.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Locate Edo (Benin City) in modern southern Nigeria and explain how rainforest resources supported early towns.</li><li>Explain how early Ogiso rulers ("Kings of the Sky") and village teams built 16,000 km of red-clay Iya earthworks.</li>
+              </ul>
             </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why must historians point to southern Nigeria rather than the modern Republic of Benin when locating Benin City?):</strong>
+              <div class="listen-for">Listen For: Trace the West African rainforest belt, River Niger Delta, and why historic Benin differs from the modern Republic of Benin.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Around <strong>AD 900</strong>, both early Benin in West Africa and Anglo-Saxon Britain built defences, yet they differed sharply because of climate, crops, and scale. In southern Nigeria’s rainforest, Edo farmers grew yams and palm oil under Ogiso ("Kings of the Sky") rulers and dug <strong>16,000 </strong>kilometres of giant red-clay Iya walls—far larger than the smaller timber burhs built across Anglo-Saxon Britain!</div>
+        </div>
+
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 2 (c.AD 1180–1500)</span>
+              <span class="sow-title">From Ogiso to Oba — Ewuare the Great and Golden Benin City (c. AD 1180–1500)</span>
+            </div>
+            <span class="sow-ref">TB pp.4–5 • WB pp.5–6</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> How did Oba Ewuare the Great turn Benin City into a golden capital?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This second enquiry traces how Benin transitioned around <strong>AD 1180</strong> from the banished last Ogiso to the sacred Oba dynasty linked to Yoruba Ife (Prince Oranmiyan and his Edo-born son Oba Eweka I), before examining Oba Ewuare the Great’s (r. <strong>c. 1440–1473</strong>) sweeping transformation of Benin City: an immense inner moat with nine fortified toll gates, wide straight avenues, rainwater drains, palm-oil street lighting, red coral regalia, and specialist palace guilds.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain how Edo elders invited Prince Oranmiyan from sacred Ife around AD 1180, founding the royal dynasty under Oba Eweka I.</li><li>Describe how Oba Ewuare the Great rebuilt Benin City around 1440 with nine gates, straight avenues, and palm-oil lamps.</li>
+              </ul>
+            </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why did linking Benin’s new royal line to sacred Ife give the Oba deep spiritual respect across West Africa?):</strong>
+              <div class="listen-for">Listen For: Trace the Uzama elders’ invitation to Ife and how Oba Eweka I began Benin’s unbroken line of sacred Obas.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> After <strong>AD 1440</strong>, Oba Ewuare the Great transformed Benin City into one of the world’s best-planned capitals by combining strong defences, clean streets, and dazzling royal art. He dug a deep inner moat with nine fortified gates, laid out broad straight avenues with drains and glowing palm-oil lamps, introduced sacred red coral beads, and organised forty specialist craft guilds!</div>
+        </div>
       </div>
       <div class="sow-foot">
         <span>HistoryStep • Walk-In Primary Teacher Guide</span>
@@ -196,59 +263,62 @@
       </div>
     </div>
   
-    <div class="sow-page">
+    <div class="sow-page" data-fit-scale="1.040" data-fill-pct="98" style="--s: 1.040;">
       <div class="sow-head">
         <span>WALK-IN LESSON PLANS • ENQUIRIES 3 &amp; 4</span>
         <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
       </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:3.4mm; justify-content:space-between;">
+      <div class="sow-pair-stack">
         
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #9a3412; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 3: Lost-Wax Masterpieces — Igun Street Brass-Casters, Ivory and Coral (c. AD 1400–1700)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#9a3412; white-space:nowrap;">TB pp.6–7 • WB pp.7–8</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#9a3412; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: How did Igun Street artists cast brass plaques to record Benin’s history?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This third enquiry explores the scientific and artistic genius of Benin’s royal guilds (c. AD 1400–1700). Pupils discover why most &quot;Benin Bronzes&quot; are actually golden brass (copper and zinc), trace the step-by-step lost-wax (cire perdue) casting process perfected on Igun Street centuries before European ships arrived, and investigate how over 900 brass pillar plaques alongside carved elephant tusks worked as Benin’s visual palace history archive.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain why most &quot;Benin Bronzes&quot; are actually cast brass and who was allowed to own them.</li><li>Sequence every step of &quot;lost-wax&quot; (cire perdue) brass casting on Igun Street.</li><li>Show how 900+ brass pillar plaques and carved elephant tusks preserved Benin’s history without paper books.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Even without printed paper books, the Kingdom of Benin preserved rich historical records for centuries by combining metal, ivory, and spoken memory. Igun Street casters nailed over 900 detailed brass plaques onto wooden palace pillars, ivory-carvers sculpted two-metre carved ivory tusks for royal altars, and trained court singers recited every Oba’s deeds aloud!”</em>
-              </div>
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 3 (c.AD 1400–1700)</span>
+              <span class="sow-title">Lost-Wax Masterpieces — Igun Street Brass-Casters, Ivory and Coral (c. AD 1400–1700)</span>
             </div>
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #9a3412; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 4: Sacred Court Rituals — The Oba, Queen Mother Idia and Everyday Edo Life (c. AD 1500–1700)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#9a3412; white-space:nowrap;">TB pp.8–9 • WB pp.9–10</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#9a3412; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: What was life like inside the Oba’s court and Edo rainforest villages?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This fourth enquiry pairs sacred royal ritual with everyday Edo village life during Benin’s sixteenth- and seventeenth-century Golden Age. Pupils explore why spotted leopards and amphibious mudfish symbolised the Oba’s link between dry land and sea-god Olokun, how Oba Esigie (r. c. 1504–1550) created the powerful office of Iyoba (Queen Mother) for his wise mother Idia, and how ordinary families farmed yams and plantains, pressed palm oil, wove cotton cloth, and celebrated the annual Igue festival.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain why spotted leopards and river mudfish were chosen as sacred symbols of the Oba and god Olokun.</li><li>Evaluate the leadership of Queen Mother (Iyoba) Idia during the reign of her son Oba Esigie.</li><li>Describe everyday family life, farming, cotton weaving, and the annual Igue festival across Edo villages.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“During Benin’s Golden Age, sacred palace rituals and everyday village families depended closely on one another because villages fed the kingdom while the court kept peace and order. While the Oba and Iyoba Idia led ceremonies beside brass ancestral altars, village families in red-clay compounds grew white yams, pressed palm oil, and wove fine cotton cloth—uniting joyfully every winter at the Igue festival!”</em>
-              </div>
+            <span class="sow-ref">TB pp.6–7 • WB pp.7–8</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> How did Igun Street artists cast brass plaques to record Benin’s history?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This third enquiry explores the scientific and artistic genius of Benin’s royal guilds (<strong>c. AD 1400</strong>–<strong>1700</strong>). Pupils discover why most "Benin Bronzes" are actually golden brass (copper and zinc), trace the step-by-step lost-wax (cire perdue) casting process perfected on Igun Street centuries before European ships arrived, and investigate how over 900 brass pillar plaques alongside carved elephant tusks worked as Benin’s visual palace history archive.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain why most "Benin Bronzes" are actually cast brass and who was allowed to own them.</li><li>Sequence every step of "lost-wax" (cire perdue) brass casting on Igun Street.</li>
+              </ul>
             </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why did polished brass plaques make the Oba’s sunlit palace courtyards gleam like gold?):</strong>
+              <div class="listen-for">Listen For: Compare golden brass (copper and zinc) with bronze, and explore the Oba’s royal guild monopoly on Igun Street.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Even without printed paper books, the Kingdom of Benin preserved rich historical records for centuries by combining metal, ivory, and spoken memory. Igun Street casters nailed over 900 detailed brass plaques onto wooden palace pillars, ivory-carvers sculpted two-metre carved ivory tusks for royal altars, and trained court singers recited every Oba’s deeds aloud!</div>
+        </div>
+
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 4 (c.AD 1500–1700)</span>
+              <span class="sow-title">Sacred Court Rituals — The Oba, Queen Mother Idia and Everyday Edo Life (c. AD 1500–1700)</span>
+            </div>
+            <span class="sow-ref">TB pp.8–9 • WB pp.9–10</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> What was life like inside the Oba’s court and Edo rainforest villages?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This fourth enquiry pairs sacred royal ritual with everyday Edo village life during Benin’s sixteenth- and seventeenth-century Golden Age. Pupils explore why spotted leopards and amphibious mudfish symbolised the Oba’s link between dry land and sea-god Olokun, how Oba Esigie (r. <strong>c. 1504–1550</strong>) created the powerful office of Iyoba (Queen Mother) for his wise mother Idia, and how ordinary families farmed yams and plantains, pressed palm oil, wove cotton cloth, and celebrated the annual Igue festival.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain why spotted leopards and river mudfish were chosen as sacred symbols of the Oba and god Olokun.</li><li>Evaluate the leadership of Queen Mother (Iyoba) Idia during the reign of her son Oba Esigie.</li>
+              </ul>
+            </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why did an animal able to swim in rivers AND wriggle across damp land make such a clever symbol for the Oba?):</strong>
+              <div class="listen-for">Listen For: Connect "Leopard of the House" (mastery of dry land) with amphibious mudfish (harmony with sea-god Olokun).</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> During Benin’s Golden Age, sacred palace rituals and everyday village families depended closely on one another because villages fed the kingdom while the court kept peace and order. While the Oba and Iyoba Idia led ceremonies beside brass ancestral altars, village families in red-clay compounds grew white yams, pressed palm oil, and wove fine cotton cloth—uniting joyfully every winter at the Igue festival!</div>
+        </div>
       </div>
       <div class="sow-foot">
         <span>HistoryStep • Walk-In Primary Teacher Guide</span>
@@ -256,59 +326,62 @@
       </div>
     </div>
   
-    <div class="sow-page">
+    <div class="sow-page" data-fit-scale="0.995" data-fill-pct="98" style="--s: 0.995;">
       <div class="sow-head">
         <span>WALK-IN LESSON PLANS • ENQUIRIES 5 &amp; 6</span>
         <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
       </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:3.4mm; justify-content:space-between;">
+      <div class="sow-pair-stack">
         
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #9a3412; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 5: Global Traders — Brass Manillas, Cowrie Shells and European Visitors (c. AD 1485–1850)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#9a3412; white-space:nowrap;">TB pp.10–11 • WB pp.11–12</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#9a3412; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: Why were European visitors so amazed by Benin’s trade and wide streets?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This fifth enquiry investigates Benin’s global trade and diplomatic standing between AD 1485 and 1850. Pupils learn how Benin met Portuguese explorer João Afonso de Aveiro (1485) and later Dutch and English merchants strictly as an independent equal at Gwato river port, how trading Benin pepper, cotton cloth, and ivory for thousands of brass manillas and cowrie shells fuelled a boom in Igun Street plaques, and how Dutch scholar Olfert Dapper’s 1668 book praised Benin City’s thirty wide, clean streets.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain how the Oba controlled European trade on Benin’s own terms after Portuguese ships arrived in 1485.</li><li>Trace how swapping Benin pepper, cloth, and ivory for brass manillas and cowrie shells boosted Benin’s economy and art.</li><li>Evaluate Olfert Dapper’s famous 1668 description of Benin City’s wide clean avenues as historical evidence.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Published in Amsterdam in 1668, Olfert Dapper’s book amazed European readers because Stuart London still had narrow, muddy lanes, whereas Benin City boasted thirty straight streets 120 feet wide, mirror-smooth polished clay walls, and a palace as big as the Dutch town of Haarlem! Careful historians value Dapper’s Dutch merchant eyewitness diaries highly while cross-checking engravings drawn in Amsterdam against real Benin plaques.”</em>
-              </div>
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 5 (c.AD 1485–1850)</span>
+              <span class="sow-title">Global Traders — Brass Manillas, Cowrie Shells and European Visitors (c. AD 1485–1850)</span>
             </div>
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #9a3412; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 6: 1897 British Invasion, Looted Bronzes and Living Edo Heritage Today (1897–Present)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#9a3412; white-space:nowrap;">TB pp.12–13 • WB pp.13–14</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#9a3412; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: Why did Britain invade Benin in 1897, and should looted bronzes return?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This synoptic finale examines why late-Victorian British trade ambitions over southern Nigeria’s palm oil and rubber collided with Oba Ovonramwen Nogbaisi (r. 1888–1914), sparking the January 1897 ambush and Britain’s February 1897 military invasion. Pupils investigate how over 4,000 royal brass plaques, heads, and carved tusks were seized and sold to over 160 museums worldwide, why those works shattered Victorian prejudices about African art, and how modern restitution returns (from Cambridge, London’s Horniman Museum, and Germany) meet vibrant Edo royal life and Igun Street casting today.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain why British Empire trade rivalry over palm oil and rubber led to the February 1897 invasion of Benin.</li><li>Describe what happened to Oba Ovonramwen, Benin’s palace, and over 4,000 sacred bronzes after February 1897.</li><li>Weigh arguments around modern museum restitution and celebrate living Edo royal culture in Nigeria today.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Historians and museum curators debating the restitution of the 1897 Benin Bronzes weigh powerful points because over four thousand artworks were seized by force from Benin’s sacred royal archive. Since 2021, Cambridge, London’s Horniman Museum, and Germany have begun rightful restitution to Nigeria, where Oba Ewuare II and working Igun Street casters keep Edo culture alive—while Nigerian-agreed loans can still share Benin’s genius worldwide!”</em>
-              </div>
+            <span class="sow-ref">TB pp.10–11 • WB pp.11–12</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> Why were European visitors so amazed by Benin’s trade and wide streets?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This fifth enquiry investigates Benin’s global trade and diplomatic standing between <strong>AD 1485</strong> and <strong>1850</strong>. Pupils learn how Benin met Portuguese explorer João Afonso de Aveiro (<strong>1485</strong>) and later Dutch and English merchants strictly as an independent equal at Gwato river port, how trading Benin pepper, cotton cloth, and ivory for thousands of brass manillas and cowrie shells fuelled a boom in Igun Street plaques, and how Dutch scholar Olfert Dapper’s 1668 book praised Benin City’s thirty wide, clean streets.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain how the Oba controlled European trade on Benin’s own terms after Portuguese ships arrived in 1485.</li><li>Trace how swapping Benin pepper, cloth, and ivory for brass manillas and cowrie shells boosted Benin’s economy and art.</li>
+              </ul>
             </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Who set the prices and rules at Gwato river port: European ship captains or the Oba of Benin?):</strong>
+              <div class="listen-for">Listen For: Follow João Afonso de Aveiro’s <strong>1485</strong> visit, Gwato river port licences, Lisbon ambassadors, and fluent Portuguese at court.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Published in Amsterdam in <strong>1668</strong>, Olfert Dapper’s book amazed European readers because Stuart London still had narrow, muddy lanes, whereas Benin City boasted thirty straight streets 120 feet wide, mirror-smooth polished clay walls, and a palace as big as the Dutch town of Haarlem! Careful historians value Dapper’s Dutch merchant eyewitness diaries highly while cross-checking engravings drawn in Amsterdam against real Benin plaques.</div>
+        </div>
+
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 6 (1897–Present)</span>
+              <span class="sow-title">1897 British Invasion, Looted Bronzes and Living Edo Heritage Today (1897–Present)</span>
+            </div>
+            <span class="sow-ref">TB pp.12–13 • WB pp.13–14</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> Why did Britain invade Benin in 1897, and should looted bronzes return?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This synoptic finale examines why late-Victorian British trade ambitions over southern Nigeria’s palm oil and rubber collided with Oba Ovonramwen Nogbaisi (r. <strong>1888–1914</strong>), sparking the January <strong>1897</strong> ambush and Britain’s February <strong>1897</strong> military invasion. Pupils investigate how over 4,000 royal brass plaques, heads, and carved tusks were seized and sold to over 160 museums worldwide, why those works shattered Victorian prejudices about African art, and how modern restitution returns (from Cambridge, London’s Horniman Museum, and Germany) meet vibrant Edo royal life and Igun…</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain why British Empire trade rivalry over palm oil and rubber led to the February 1897 invasion of Benin.</li><li>Describe what happened to Oba Ovonramwen, Benin’s palace, and over 4,000 sacred bronzes after February 1897.</li>
+              </ul>
+            </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why did British officials want control over Benin’s rainforest rivers in the 1890s?):</strong>
+              <div class="listen-for">Listen For: Trace British factory demand for palm oil and rubber, Oba Ovonramwen’s defence of Benin tolls, and the February <strong>1897</strong> military invasion.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Historians and museum curators debating the restitution of the <strong>1897</strong> Benin Bronzes weigh powerful points because over four thousand artworks were seized by force from Benin’s sacred royal archive. Since <strong>2021</strong>, Cambridge, London’s Horniman Museum, and Germany have begun rightful restitution to Nigeria, where Oba Ewuare II and working Igun Street casters keep Edo culture alive—while Nigerian-agreed loans can still share Benin’s genius…</div>
+        </div>
       </div>
       <div class="sow-foot">
         <span>HistoryStep • Walk-In Primary Teacher Guide</span>
@@ -317,12 +390,12 @@
     </div>
 
   <!-- PAGE 6: QUICK-CHECK CHRONOLOGY & FINALE MARKING KEY -->
-  <div class="sow-page">
+  <div class="sow-page" data-fit-scale="1.280" data-fill-pct="91" style="--s: 1.280;">
     <div class="sow-head">
       <span>MASTER WORKSHEET CHRONOLOGY &amp; VOCABULARY KEY</span>
       <span>FAST CLASSROOM MARKING CRIB</span>
     </div>
-    <div style="flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:2.8mm;">
+    <div class="p6-stack">
       <div class="panel">
         <h3>Task 2 Chronology Challenge Correct Numbering (1 = Earliest, 4 = Latest)</h3>
         <ul>
@@ -334,11 +407,15 @@
           <li><strong>Lesson 6:</strong> [4] Modern restitution 2021+ • [1] Ovonramwen crowned 1888 • [3] Monarchy restored 1914 • [2] British invasion Feb 1897</li>
         </ul>
       </div>
-      <div class="panel" style="border-left-color:#1d4ed8; background:#eff6ff;">
+      <div class="panel blue">
         <h3>Workbook Page 15 Finale A • Evidence Decoder Key</h3>
-        <p><strong>1. Ogiso &amp; 16,000 km Red-Clay Iya</strong> = Early Rainforest Benin &nbsp;&bull;&nbsp; <strong>2. Oba Ewuare’s 9 Gates &amp; Oil Lamps</strong> = Golden Benin City &nbsp;&bull;&nbsp; <strong>3. Igun Street Beeswax &amp; Clay Moulds</strong> = Lost-Wax Brass Plaques &nbsp;&bull;&nbsp; <strong>4. 1485 Manillas → 1897 &amp; Restitution</strong> = Global Trade &amp; Return</p>
+        <p><strong>1. Ogiso &amp; 16,000 km Red-Clay Iya</strong> = Early Rainforest Benin &nbsp;•&nbsp; <strong>2. Oba Ewuare’s 9 Gates &amp; Oil Lamps</strong> = Golden Benin City &nbsp;•&nbsp; <strong>3. Igun Street Beeswax &amp; Clay Moulds</strong> = Lost-Wax Brass Plaques &nbsp;•&nbsp; <strong>4. 1485 Manillas → 1897 &amp; Restitution</strong> = Global Trade &amp; Return</p>
       </div>
-      <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
+      <div class="panel amber">
+        <h3>Retrieval Companion &amp; Half-Term Teaching Check</h3>
+        <p>Use the <strong>4-Page Retrieval Companion (24 Spaced Questions)</strong> for quick low-stakes quizzes across the half-term—every lesson includes a QR link to the interactive Web Answer Key plus a printable Teacher Answer Key PDF.</p>
+      </div>
+      <div class="panel green">
         <h3>Commercial Copyright &amp; Provenance Assurance</h3>
         <p>Every visual plate in <em>Kingdom of Benin</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, and original HistoryStep Natural Earth Cartography). Full accession credits appear in <code>ks2_kingdom_of_benin_source_bibliography.pdf</code>.</p>
       </div>
@@ -348,5 +425,35 @@
       <span class="sow-pill">Page 6 of 6</span>
     </div>
   </div>
-</body>
-</html>
+  <script>
+    window.__autoFitSowPages = function () {
+      document.querySelectorAll('.sow-page').forEach(function (pg) {
+        var foot = pg.querySelector('.sow-foot');
+        var contentEl = foot ? foot.previousElementSibling : null;
+        if (!foot || !contentEl) return;
+        var chosen = 0.80;
+        for (var s = 1.28; s >= 0.80; s -= 0.015) {
+          pg.style.setProperty('--s', s.toFixed(3));
+          var footRect = foot.getBoundingClientRect();
+          var contentRect = contentEl.getBoundingClientRect();
+          var gapPx = footRect.top - contentRect.bottom;
+          if (pg.scrollHeight <= pg.clientHeight && gapPx >= 10) {
+            chosen = s;
+            break;
+          }
+        }
+        pg.style.setProperty('--s', chosen.toFixed(3));
+        var topY = pg.getBoundingClientRect().top;
+        var fTop = foot.getBoundingClientRect().top;
+        var cBot = contentEl.getBoundingClientRect().bottom;
+        pg.dataset.fitScale = chosen.toFixed(3);
+        pg.dataset.fillPct = String(Math.round(((cBot - topY) / Math.max(1, fTop - topY)) * 100));
+      });
+    };
+    window.__autoFitSowPages();
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(window.__autoFitSowPages);
+    }
+  </script>
+
+</body></html>

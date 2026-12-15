@@ -1,0 +1,229 @@
+{
+  "unitId": "the_shoah",
+  "version": "1.0",
+  "lessons": {
+    "lesson_1": {
+      "step1Heading": "Step 1 • Pre-War European Jewish Diversity & Ideological Shift (Teacher Key)",
+      "tableCols": [
+        "Focus Area",
+        "Expected Pupil Evidence & Solemn Distinction"
+      ],
+      "tableRows": [
+        [
+          "Eastern Europe (Poland & USSR)",
+          "Roughly 3.3 million Jews lived in Poland alongside large communities in the USSR, sustaining Yiddish press, schools, shtetls, and Warsaw theatres (350,000+ Jewish residents in Warsaw alone)."
+        ],
+        [
+          "Central Europe (Germany)",
+          "Around 525,000 Jews (<1% of Germany's population) were deeply integrated citizens; 100,000 served Germany in WWI, with 12,000 killed and 18,000 awarded Iron Crosses."
+        ],
+        [
+          "Southern Europe (Thessaloniki)",
+          "Over 55,000 Sephardic Jews spoke Ladino and anchored port and commercial life so strongly that the harbour paused weekly for the Jewish Sabbath."
+        ],
+        [
+          "Religious Anti-Judaism vs Racial Antisemitism",
+          "Medieval religious anti-Judaism targeted belief—conversion altered a person's legal status. Nineteenth-century racial antisemitism (e.g. Wilhelm Marr, 1879) falsely claimed immutable 'blood', so neither baptism nor patriotism shielded victims."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Witness",
+          "label": "Pauline Wengeroff (1910) vs Wilhelm Marr (1879)",
+          "prompt": "Why do historians begin with Pauline Wengeroff's 1910 memoir before reading Wilhelm Marr's 1879 pamphlet critically?",
+          "answer": "Wengeroff's memory of festival homes in Brest-Litovsk and Minsk establishes vibrant, diverse pre-war Jewish humanity across Europe (9.5 million people). Reading Marr's 1879 pamphlet critically afterwards shows how pseudoscientific racial ideology falsely redefined Jewish neighbours as a permanent biological threat."
+        },
+        {
+          "code": "Check",
+          "label": "Core Lesson Mastery Criteria",
+          "prompt": "What three essential points should pupils secure before moving to 1933–1939?",
+          "answer": "Pupils should cite at least two contrasting pre-war European Jewish communities, distinguish medieval religious anti-Judaism from nineteenth-century racial antisemitism, and use accurate scale figures (9.5 million across Europe; under 1% in Germany)."
+        }
+      ]
+    },
+    "lesson_2": {
+      "step1Heading": "Step 1 • Escalation Ledger & Chronological Boundary (1933–1939)",
+      "tableCols": [
+        "Stage (1933–1939)",
+        "State Measure & Human Impact (Not Yet Mass Murder)"
+      ],
+      "tableRows": [
+        [
+          "April 1933 Boycott & Civil Service Law",
+          "SA pickets intimidated shoppers outside Jewish businesses while the April 1933 Civil Service Law sacked Jewish teachers, judges, doctors, and officials from public posts."
+        ],
+        [
+          "September 1935 Nuremberg Laws",
+          "Revoked German citizenship using grandparent charts, banned marriage with non-Jews, and anchored over 400 separate decrees inflicting daily 'social death' recorded by Victor Klemperer."
+        ],
+        [
+          "November 1938 Kristallnacht & Évian",
+          "Over 1,400 synagogues were burned and 30,000 Jewish men arrested into Dachau, Buchenwald, and Sachsenhausen, while 32 nations at the July 1938 Évian Conference refused to widen refugee quotas."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Testimony",
+          "label": "Professor Victor Klemperer (1935–38) & Lore Segal (Dec 1938)",
+          "prompt": "How do Klemperer's Dresden diary and Lore Segal's Kindertransport memoir illuminate 'social death' and closed borders?",
+          "answer": "Klemperer captures 'social death' through relentless daily bans—radios, libraries, driving licences—isolating WWI veterans and scholars from neighbours. Ten-year-old Lore Segal's December 1938 suitcase shows that even when Kindertransport saved 10,000 children, strict foreign visa quotas still trapped parents behind closed borders."
+        },
+        {
+          "code": "Boundary",
+          "label": "1933–1939 Chronological Safeguard",
+          "prompt": "Why must pupils avoid projecting 1942 extermination camps onto 1933–1939 policy?",
+          "answer": "Between 1933 and 1939 Nazi policy targeted legal exclusion, economic ruin ('Aryanisation'), and forced emigration—not yet continental industrial mass murder. Understanding that step-by-step escalation shows how persecution hardened before war broke out."
+        }
+      ]
+    },
+    "lesson_3": {
+      "step1Heading": "Step 1 • Heydrich's Euphemisms & Jewish Amidah in Occupied Poland (1939–1941)",
+      "tableCols": [
+        "Perpetrator Euphemism / Policy",
+        "Historical Reality & Jewish Amidah (Steadfastness)"
+      ],
+      "tableRows": [
+        [
+          "“Final aim” (Endziel) / “stages” (Heydrich, Sept 1939)",
+          "Deliberate administrative secrecy shrouding the forced uprooting of over 2 million Polish Jews from villages into walled urban ghettos positioned beside railway junctions."
+        ],
+        [
+          "“Jewish residential district” (Warsaw, Nov 1940)",
+          "Coercive 1.3-square-mile sealed enclosure trapping 450,000 people on an official 180-calorie daily ration, engineered to spread typhus and exhaustion."
+        ],
+        [
+          "Jewish Amidah (Steadfastness & Survival)",
+          "Residents sustained humanity through child food smugglers risking gunfire, clandestine attic schools, soup kitchens, and Emanuel Ringelblum's Oyneg Shabes archive (35,000 pages buried in milk cans)."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Sources A–B",
+          "label": "Mary Berg's Diary (Jan 1941) & David Graber's Testament (Aug 1942)",
+          "prompt": "How are Sources A and B useful for investigating Warsaw Ghetto life and resistance, and what are their limits?",
+          "answer": "Sixteen-year-old Mary Berg gives immediate, concrete eyewitness evidence of the 180-calorie ration and street deaths, though her relatively sheltered family background narrowed her view. Nineteen-year-old David Graber's buried 3 August 1942 milk-can testament proves spiritual and documentary resistance (Oyneg Shabes) to alert the world even during mass deportations."
+        }
+      ]
+    },
+    "lesson_4": {
+      "step1Heading": "Step 1 • Operation Barbarossa, Einsatzgruppen & Ordinary Perpetrators (1941–1942)",
+      "tableCols": [
+        "Historical Evidence / Debate Lens",
+        "Core Claim & Empirical Test (Battalion 101 & Dubno)"
+      ],
+      "tableRows": [
+        [
+          "Hermann Graebe Affidavit 2992-PS (5 Oct 1942)",
+          "Sworn Nuremberg testimony by a German engineer documenting calm family dignity and cold, methodical SS mass shootings in Ukraine—refuting myths that mass murder was hidden from civilian witnesses."
+        ],
+        [
+          "Perpetrator Choice Safeguard (Józefów, July 1942)",
+          "Archive records confirm zero German soldiers or policemen were executed for refusing to shoot civilians: Major Wilhelm Trapp allowed objectors in Reserve Police Battalion 101 to step out, yet over 80% still chose to shoot."
+        ],
+        [
+          "Browning (1992) vs Goldhagen (1996)",
+          "Christopher Browning explains Battalion 101's participation mainly through peer conformity, careerism, and deference to authority; Daniel Goldhagen counters that entrenched German 'eliminationist antisemitism' made policemen willing killers."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Testing Browning vs Goldhagen Against Battalion 101",
+          "prompt": "Why does studying Reserve Police Battalion 101 overturn the myth that 'Hitler and the SS acted alone'?",
+          "answer": "Battalion 101 consisted of 500 middle-aged Hamburg policemen—not fanatical young SS troops—who were openly offered permission to step aside without punishment at Józefów in July 1942. Their decision to shoot anyway proves that ordinary conformity, career obedience, and pervasive antisemitic conditioning all enabled the Holocaust by Bullets."
+        }
+      ]
+    },
+    "lesson_5": {
+      "step1Heading": "Step 1 • Camp Typology, Wannsee Euphemisms & Armed Resistance (1942–1944)",
+      "tableCols": [
+        "Camp Type / Wannsee Euphemism",
+        "Historical Reality & Scale Key"
+      ],
+      "tableRows": [
+        [
+          "Concentration Camps (Dachau, Bergen-Belsen)",
+          "Forced labour, terror, and starvation camps located inside Germany—distinct from the pure industrial killing centres in occupied Poland."
+        ],
+        [
+          "Operation Reinhard (Bełżec, Sobibór, Treblinka)",
+          "Pure extermination centres with deceptive fake train stations, zero slave-labour selection, and immediate gassing—murdering roughly 1.7 million Jewish victims."
+        ],
+        [
+          "Dual-Function Complex (Auschwitz-Birkenau)",
+          "Combined brutal ramp selection for forced slave labour with industrial Zyklon B gas chambers—murdering roughly 1.1 million people at Auschwitz."
+        ],
+        [
+          "Wannsee Protocol Euphemisms (20 Jan 1942)",
+          "“Eliminated by natural diminution” disguised deliberate murder through starvation and forced labour; “treated accordingly” and “Final Solution” meant immediate industrial gassing."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Resistance",
+          "label": "Mordechai Anielewicz (23 April 1943) & Structural Barriers",
+          "prompt": "Why was armed resistance so extraordinarily difficult, yet still carried out in Warsaw, Treblinka, and Sobibór?",
+          "answer": "Victims faced deliberate Nazi deception (fake stations), starvation, almost zero firearms, isolation outside ghetto walls, and ruthless collective reprisals against families. Despite fighting with only pistols and Molotov cocktails, ŻOB commander Mordechai Anielewicz's 23 April 1943 letter shows Warsaw fighters holding off German troops for weeks to defend human dignity, alongside prisoner revolts at Treblinka and Sobibór."
+        }
+      ]
+    },
+    "lesson_6": {
+      "step1Heading": "Step 1 • Hilberg's Continuum, Vichy Euphemisms & European Complicity vs Rescue",
+      "tableCols": [
+        "Continuum Role / Police Euphemism",
+        "Verified European Evidence & Historical Guardrail"
+      ],
+      "tableRows": [
+        [
+          "Ideological Architects & Bureaucratic Collaborators",
+          "Beyond Hitler, Heydrich, and the SS, continental deportation relied on German Reichsbahn railway schedules, Hungarian gendarmes, and 9,000 Parisian Vichy police arresting 13,152 Jews (4,115 children) at the Vél d'Hiv (16–17 July 1942)."
+        ],
+        [
+          "Vichy Police Euphemisms (July 1942)",
+          "“Opération Vent Printanier” (Spring Wind) masked the mass stadium roundup of Paris families without food or water; “transit to the East” meant deportation via Drancy straight to Auschwitz-Birkenau."
+        ],
+        [
+          "Silent / Benefiting Bystanders vs Active Rescuers",
+          "Ian Kershaw noted the road to Auschwitz was paved with indifference (fear, property auctions). Active rescuers—Denmark's boat crossing (Oct 1943), Le Chambon, Chiune Sugihara, and Bishop Fuglsang-Damgaard—were a tiny, vital minority, honoured without romanticising occupied Europe."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Sources C–D",
+          "label": "Danish Church Protest (Oct 1943) vs Vél d'Hiv Police Order (July 1942)",
+          "prompt": "How do Sources C and D reveal sharply contrasting choices across occupied Europe?",
+          "answer": "Source D (the official Paris Prefecture police record) is stark, unwitting bureaucratic proof that local French municipal police arrested 13,152 Jewish civilians including 4,115 children without German troops leading the roundup. By contrast, Source C (Bishop Fuglsang-Damgaard's public 3 October 1943 pastoral protest) shows how unified civic and church leadership in Denmark helped ferry over 7,000 Danish Jews across the sea to safety in Sweden."
+        }
+      ]
+    },
+    "lesson_7": {
+      "step1Heading": "Step 1 • Liberation, Post-War Suffering & Duty of Memory (1944–1948)",
+      "tableCols": [
+        "Aftermath Strand",
+        "Verified Post-1945 Evidence (Avoiding Simplistic Endings)"
+      ],
+      "tableRows": [
+        [
+          "1. Immediate Human Crisis (1945–1948)",
+          "Liberation did not end suffering: ~14,000 prisoners died of typhus and starvation at Bergen-Belsen after liberation, 250,000 survivors lived in Displaced Persons camps (Earl G. Harrison, Aug 1945), antisemitic violence struck returning Jews in the 1946 Kielce pogrom, and refugees faced turned-back ships like SS Exodus (1947)."
+        ],
+        [
+          "2. Legal & Moral Reckoning",
+          "The Nuremberg International Military Tribunal (Article 8) ruled that 'following superior orders' was no legal defence; lawyer Raphael Lemkin coined 'genocide' (1944), leading to the 1948 UN Genocide Convention."
+        ],
+        [
+          "3. Rebuilding & Duty of Memory",
+          "Three hundred orphaned teenagers (the Windermere Children) began healing in Britain's Lake District, while witnesses—Richard Dimbleby (15 April 1945), Anita Lasker-Wallfisch, and Primo Levi—bore testimony so the world could never deny what occurred."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Dimbleby (1945), Harrison (1945) & Primo Levi (1947/76)",
+          "prompt": "Why do historians insist that 1945 liberation was NOT a simple 'happy ending'?",
+          "answer": "Richard Dimbleby's 15 April 1945 Bergen-Belsen broadcast confronted Britain with the scale of mass death, while Earl G. Harrison's August 1945 report proved survivors remained behind barbed wire in Displaced Persons camps without homes or families. Pairing ongoing post-war grief (Kielce 1946) with Nuremberg justice, the 1948 UN Genocide Convention, and Primo Levi's warning preserves historical truth with solemnity."
+        }
+      ]
+    }
+  }
+}

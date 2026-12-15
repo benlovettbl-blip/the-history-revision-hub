@@ -1,0 +1,287 @@
+{
+  "unitId": "post_war_britain",
+  "version": "1.0",
+  "lessons": {
+    "lesson_1": {
+      "step1Heading": "Step 1 • Causation Web Scaffolder (1897–1918)",
+      "tableCols": [
+        "Turning Point",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1897–1903 • NUWSS Constitutional Campaigns",
+          "Millicent Fawcett united 17 societies into the NUWSS in 1897 (over 50,000 Suffragists), using rallies, petitions, and calm lobbying to prove women were responsible citizens. Link → Forty years of polite petitions ignored by MPs pushed frustrated activists to demand direct pressure."
+        ],
+        [
+          "1903–1913 • WSPU Militant Protests",
+          "Emmeline Pankhurst founded the WSPU in Manchester in Oct 1903 ('Deeds, not words'). Heckling, chaining, tube-feeding in Holloway, the 1913 Cat and Mouse Act, and Edith Garrud's jiu-jitsu Bodyguard kept suffrage on front pages. Link → When war broke out in August 1914, suffrage leaders paused militancy to prove national loyalty."
+        ],
+        [
+          "1914–1918 • Wartime Munitions & Service",
+          "Over 1.5 million women entered munitions factories (including toxic TNT shell filling at Chilwell), farms, and hospitals, proving women carried vital national duties. Link → Combined with decades of pre-war campaigning and wartime service, MPs passed franchise reform in early 1918."
+        ],
+        [
+          "Feb 1918 • Representation of the People Act",
+          "Gave 8.4 million women aged over 30 who met property rules (or whose husbands did) the parliamentary vote, while still excluding younger working-class women until 1928."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check",
+          "prompt": "Counterfactual Check: If the First World War had not broken out in 1914, would women have won the vote by 1918? Give one reason from your notes.",
+          "answer": "Pre-1914 campaigns had already made the issue unavoidable, yet wartime service gave Conservative and Liberal MPs a respectable argument to concede without appearing to bow to militancy."
+        },
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Core Argument: Which single factor most forced MPs to pass the 1918 Act, and why did it still leave millions of women excluded?",
+          "answer": "No single factor worked alone: NUWSS persuasion and WSPU publicity forced suffrage onto Parliament's agenda, while 1914–18 war work broke political deadlock—leaving women under 30 excluded until 1928."
+        },
+        {
+          "code": "Source",
+          "label": "Step 2 • Tax Resistance (1913) & Hunger Strike Medal (1912)",
+          "prompt": "How do tax resistance and Helen MacRae’s silver hunger-strike medal show why WSPU militancy kept suffrage on Britain’s front pages?",
+          "answer": "Public awards of Holloway Prison medals turned force-feeding and the 1913 Cat and Mouse Act into heroic martyrdom, shaming Liberal ministers in the press."
+        }
+      ]
+    },
+    "lesson_2": {
+      "step1Heading": "Step 1 • Five Giants Comparison Scaffolder",
+      "tableCols": [
+        "Dimension / Focus",
+        "Britain Before 1945",
+        "Labour’s 1945–48 Welfare Reform"
+      ],
+      "tableRows": [
+        [
+          "1. Want (Poverty)",
+          "1930s dole queues, Jarrow March poverty, and harsh Victorian Poor Law workhouses left sick, elderly, and jobless families without reliable support [2.3–2.4].",
+          "1946 National Insurance funded sickness pay, unemployment benefit, and pensions; the 1948 National Assistance Act abolished workhouses forever [2.4]."
+        ],
+        [
+          "2. Disease",
+          "Families faced steep doctors' fees and medical bills; 1939 evacuees arrived in rural villages with rickets, lice, and untreated malnutrition [2.1–2.2].",
+          "On 5 July 1948, Aneurin Bevan launched the NHS—overcoming BMA doctor boycotts via private-bed pay—guaranteeing universal healthcare free at delivery [2.5]."
+        ],
+        [
+          "3. Squalor (Slums)",
+          "Crowded inner-city slums lacked clean sanitation and suffered heavy Blitz bombing across industrial cities [2.1–2.3].",
+          "Attlee's 1945 manifesto backed post-war council housing and slum clearance alongside Beveridge's plan for clean modern homes [2.2–2.3]."
+        ],
+        [
+          "4. Ignorance & Idleness",
+          "1930s mass unemployment scarred industrial towns like Jarrow, while secondary schooling was limited for working-class pupils [2.2–2.3].",
+          "Labour backed full-employment policies, public ownership of mines/key industries, and better schooling to fight Ignorance and Idleness [2.2–2.3]."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Overcoming Opposition",
+          "prompt": "",
+          "answer": "BMA doctors feared losing independence and income as state employees; Bevan allowed senior consultants to keep private beds and pay inside NHS hospitals ('stuffed their mouths with gold')."
+        },
+        {
+          "code": "Q2",
+          "label": "Most Decisive Break",
+          "prompt": "",
+          "answer": "The 1948 NHS made medical care free at the point of delivery for all citizens, while the National Assistance Act ended Victorian workhouses—together transforming lifelong security."
+        },
+        {
+          "code": "Voice 1",
+          "label": "Aneurin Bevan (1946)",
+          "prompt": "Link Bevan's moral claim ('No society can legitimately call itself civilised...') to [2.5] doctor resistance.",
+          "answer": "Bevan framed free universal healthcare as a baseline mark of civilisation, yet still had to win over objecting BMA consultants by allowing private-bed pay."
+        },
+        {
+          "code": "Voice 2",
+          "label": "Sylvia Diggory (5 July 1948)",
+          "prompt": "Notice why Bevan visited 13-year-old Sylvia Diggory in Manchester on day one [2.5].",
+          "answer": "Treating Sylvia Diggory free on 5 July 1948 symbolised replacing charity and hospital bills with a universal citizen right."
+        }
+      ]
+    },
+    "lesson_3": {
+      "step1Heading": "Step 1 • Historians’ Debate Scaffolder (1948–1959)",
+      "tableCols": [
+        "Dimension / Focus",
+        "Supports Fryer (Hostility)",
+        "Supports Patterson (Opportunity)"
+      ],
+      "tableRows": [
+        [
+          "Legal Rights & Arrival",
+          "Informal exclusion in banking, landlords, and policing undercut equal paper rights as soon as Caribbean citizens settled in Britain [3.3–3.4].",
+          "The 1948 Nationality Act granted unrestricted entry, British passports, and voting rights; ministries actively recruited workers into the NHS, London Transport, and rail [3.1–3.3]."
+        ],
+        [
+          "Housing, Banks & Streets",
+          "'No Blacks, No Dogs, No Irish' signs and bank mortgage bans forced families into damp slums; in 1958, white Teddy Boy mobs attacked Black residents in Notting Hill [3.4–3.5].",
+          "Steady unionised jobs in buses, mines, and NHS wards—plus shared neighbourhoods over time—gave pioneers economic stability despite prejudice [3.1, 3.3]."
+        ],
+        [
+          "Community Response",
+          "Bank exclusion forced families to pool weekly wages in pardner clubs to buy homes outright, while police failures in 1958 forced self-defence and led Claudia Jones to launch the West Indian Gazette [3.4–3.5].",
+          "Pardner homeownership and Claudia Jones's 1959 St Pancras Carnival built lasting civic pride, culture, and multicultural roots in London [3.4–3.5]."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Core Argument: Which historian gives the more convincing verdict on the 1950s Windrush experience, and why?",
+          "answer": "Peter Fryer's account matches 1950s housing bans, mortgage refusals, and Notting Hill policing most closely, though 1948 Nationality Act rights and public-sector hiring explain why 492 Windrush pioneers and later arrivals chose Britain."
+        },
+        {
+          "code": "Source",
+          "label": "Step 2 • Claudia Jones (1959) & Windrush Manifest (1948)",
+          "prompt": "How do Windrush passenger trades (QR) and Claudia Jones’s 1959 call for unity challenge the stereotypes described by Sheila Patterson?",
+          "answer": "The manifest lists skilled mechanics, carpenters, nurses, and RAF veterans like Sam King with UK addresses, disproving claims that arrivals lacked skills or civic ties."
+        }
+      ]
+    },
+    "lesson_4": {
+      "step1Heading": "Step 1 • Interactive Britain Protest Map (Bristol → Westminster)",
+      "tableCols": [
+        "Map Pin / Criterion",
+        "Expected Pupil Geography & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "1. Bristol (Apr–Aug 1963)",
+          "After depot bosses cancelled Guy Bailey's interview once told he was West Indian, Paul Stephenson and the WIDC launched the 30 April 1963 bus boycott until 28 Aug."
+        ],
+        [
+          "2. Bristol Students & Tony Benn (May 1963)",
+          "Hundreds of Bristol University students marched on 1 May 1963 and picketed stations alongside churches while MP Tony Benn backed the boycott publicly."
+        ],
+        [
+          "3. Westminster / London (1965 & 1968 Acts)",
+          "Harold Wilson promised anti-racism legislation in London, passing the 1965 Race Relations Act and stronger 1968 Act banning job and housing discrimination."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "1. Bristol Street & Bus Pressure",
+          "prompt": "Who organised the boycott, and how did empty buses hit company profits?",
+          "answer": "By demanding equal British citizenship rights and merit-based public-service hiring, Stephenson made racial bans appear un-British rather than a plea for charity."
+        },
+        {
+          "code": "Q2",
+          "label": "2. National Reach & Whitehall Law",
+          "prompt": "How did students, MPs, and Harold Wilson turn August 1963 into the 1965 & 1968 Acts?",
+          "answer": "The 1965 Act outlawed discrimination in public places like pubs and buses, yet left jobs and housing uncovered—pushing Parliament in 1968 to ban workplace and housing colour bars."
+        }
+      ]
+    },
+    "lesson_5": {
+      "step1Heading": "Step 1 • Nuclear Anxiety & Protest Graph Scaffolder",
+      "tableCols": [
+        "Stage & Turning Point",
+        "Expected Plot Score & Justification"
+      ],
+      "tableRows": [
+        [
+          "1952–57 • Hurricane & Grapple Tests",
+          "Suggested score 4/10: Secrets and testing (Hurricane 1952, Grapple H-bomb 1957) triggered early fallout warnings before mass street protest began."
+        ],
+        [
+          "Feb 1958 • CND & Peace Sign",
+          "Suggested score 6/10: Founding of CND in Feb 1958 and Holtom's semaphore N+D logo gave anti-nuclear protest a national voice and global badge."
+        ],
+        [
+          "Apr 1958 • Aldermaston 52-Mile March",
+          "Suggested score 7/10: Thousands walked 52 miles through freezing rain to Aldermaston, turning unilateral disarmament into a vibrant youth counter-culture."
+        ],
+        [
+          "1961–70 • York Bunker & Warning",
+          "Suggested score 6/10: State preparation peaked quietly underground (60 volunteers sealed for 30 days in metre-thick concrete bunkers tracking fallout) while marches eased."
+        ],
+        [
+          "1980–83 • Protect & Greenham 30k",
+          "Suggested score 10/10 (Peak Crisis): Absurd door-and-mattress shelter advice plus incoming US cruise missiles sparked mass CND revival and 30,000 women encircling Greenham Common (Dec 1982)."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Peak Turning Point",
+          "prompt": "",
+          "answer": "1980–83 marked peak anxiety and protest because Protect and Survive looked hopeless against US cruise missiles, mobilising 30,000 women at RAF Greenham Common in Dec 1982."
+        },
+        {
+          "code": "Q2",
+          "label": "York Bunker & Limits of Protest",
+          "prompt": "",
+          "answer": "The 1961 York bunker proves planners secretly expected catastrophic fallout while keeping public civil-defence simple; governments kept nuclear weapons for Cold War deterrence despite mass marches."
+        },
+        {
+          "code": "Voice 1",
+          "label": "UK Home Office (1980)",
+          "prompt": "Read [5.5]: why did stacking heavy doors and earth-filled bags look futile against megaton missiles?",
+          "answer": "Telling families to hide under heavy doors for 14 days made nuclear war look survivable on paper yet exposed the lack of genuine civilian protection."
+        },
+        {
+          "code": "Voice 2",
+          "label": "E. P. Thompson (1980)",
+          "prompt": "Contrast Thompson's warning of 'conditioning' with the Home Office's practical checklist [5.5].",
+          "answer": "Thompson exposed Protect and Survive as political reassurance that masked total devastation, helping ignite mass 1980s CND protests."
+        }
+      ]
+    },
+    "lesson_6": {
+      "step1Heading": "Step 1 • Myth Refutation Scaffolder (1900–1995)",
+      "tableCols": [
+        "Public Myth",
+        "Archival Reality & Proof Key"
+      ],
+      "tableRows": [
+        [
+          "Myth 1: “Once women won the vote in 1918, workplace pay equality soon followed automatically.”",
+          "False: fifty years after 1918, Ford Dagenham sewing machinists were still paid 15% less than unskilled men in 1968; their strike and Barbara Castle forced the Equal Pay Act 1970."
+        ],
+        [
+          "Myth 2: “The 1967 Sexual Offences Act ended all legal discrimination against LGBTQ+ Britons.”",
+          "False: 1967 only partly decriminalised acts in private for men over 21 in England and Wales (not Scotland/NI or Armed Forces), sparking 1972 Pride and later resistance to Section 28 (1988)."
+        ],
+        [
+          "Myth 3: “British trade unions and minority or LGBTQ+ activists always campaigned separately.”",
+          "False: union members rallied behind South Asian women led by Jayaben Desai at Grunwick (1976–78), and Lesbians and Gays Support the Miners (LGSM) funded Welsh pit villages in 1984–85."
+        ],
+        [
+          "Myth 4: “Disabled Britons received legal equality purely through medical charity from Westminster.”",
+          "False: Direct Action Network (DAN) activists blocked inaccessible buses and trains around the social model of disability, forcing Westminster to pass the Disability Discrimination Act 1995."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Agency A",
+          "label": "Pressure From Below",
+          "prompt": "Grassroots, worker, or community campaigns driving change:",
+          "answer": "1968 Dagenham machinists' strike; 1972 first London Pride march; 1976–78 Jayaben Desai's Grunwick pickets; 1984–85 LGSM pit-village fundraising; 1990s DAN bus/rail blockades."
+        },
+        {
+          "code": "Agency B",
+          "label": "Action From Above",
+          "prompt": "Parliamentary, legal, or institutional reforms:",
+          "answer": "Roy Jenkins & 1967 Sexual Offences Act; Barbara Castle & 1970 Equal Pay Act; 1988 Section 28 setback; 1995 Disability Discrimination Act."
+        },
+        {
+          "code": "Verb",
+          "label": "Precision Verb Judgement",
+          "prompt": "Which precision verb best captures how change happened, and why?",
+          "answer": "'forced' or 'accelerated' fits best: strikes, Pride marches, LGSM solidarity, and DAN blockades forced Westminster to turn campaigning into statute."
+        },
+        {
+          "code": "Source",
+          "label": "Step 3 • Jayaben Desai (1976) & Islington Rally (1984)",
+          "prompt": "How do voices like Jayaben Desai (1976) and alliances such as LGSM (1984–85) prove solidarity widened British civil rights?",
+          "answer": "Mutual support between South Asian women pickets, Welsh miners, and LGSM proved British civil rights advanced fastest when labour and minority movements joined forces."
+        }
+      ]
+    }
+  }
+}

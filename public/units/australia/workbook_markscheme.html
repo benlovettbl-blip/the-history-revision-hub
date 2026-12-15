@@ -8,40 +8,61 @@
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #047857 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #047857 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #047857; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #047857; border-radius: 5px; padding: 7px 10px; margin-bottom: 7px; font-size: 0.80rem; line-height: 1.46; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #047857; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #047857; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
     .recto-q-answer:last-child { margin-bottom: 0; }
-    .recto-q-head { margin-bottom: 4px; color: #0f172a; }
-    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
     .recto-q-prompt { color: #475569; font-weight: 600; }
     .recto-q-body { color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .key-ans-tag { display: inline-block; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #047857; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -51,42 +72,102 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Year 8 Teacher Copy &amp; Tiered WAGOLLs
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 8 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          The History of Australia: First Nations, Colonisation &amp; Resistance (1770–1901) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        The History of Australia: First Nations, Colonisation &amp; Resistance (1770–1901) — Pupil Workbook Teacher Copy
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">Year 8 &bull; 5 Enquiries</span>
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 8 &bull; 5 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1770)</td>
+          <td>Royal Society voyage officially carried Joseph Banks to Tahiti → observed Venus crossing the Sun</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The First Fleet &amp; The Convict Penal Colony (1783–1792)</td>
+          <td>American independence in <strong>1783</strong> ended transatlantic convict <strong>transportation</strong> → triggered an urgent British prison crisis</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance (1788–1802)</td>
+          <td>Practised deliberate fire-stick farming across dry grasslands → prevented destructive bushfires and regenerated wallaby grazing</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">The Frontier Wars, Pastoral Expansion &amp; The Black War (1803–1840)</td>
+          <td>Soldiers fired cannon and muskets on peaceful Palawa kangaroo hunters in <strong>1804</strong> → shattered early relations</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation (1851–Present)</td>
+          <td>Gold strikes at Ballarat and Bendigo drew <strong>500,000</strong> prospectors → tripled Australia’s population to 1.2 million</td>
+        </tr></tbody>
+        </table>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Lesson Notes checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        <div class="clue-box cf-compact-box" style="margin-bottom: calc(8px * var(--p1-s, 1));"><strong>Printed Centrefold / Visual Spreads:</strong> <strong>p. 8</strong> Look → Listen → Annotate: Macarthur’s Parramatta Estate (c. 1824) &bull; <strong>p. 9</strong> Look → Listen → Compare: The Conciliation (1840)</div>
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; The History of Australia (1770–1901) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–3</span>
         <span class="spec-pill">Enquiry 1 of 5 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 1: Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1770)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did Britain claim eastern Australia and declare the land ‘terra nullius’?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -98,59 +179,93 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1768–1769</div></td>
-          <td style="width: 34%; font-weight: 700;">What secret orders did James Cook carry aboard HMS Endeavour in 1768?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Royal Society voyage officially carried Joseph Banks to Tahiti → observed Venus crossing the Sun</li><li>Sealed Admiralty orders commanded Cook south into uncharted waters → searched for Terra Australis</li><li>Instructed to claim southern territories for King George III → beat rival European empires</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1768–1769</div></td>
+          <td style="width: 33%; font-weight: 700;">What secret orders did James Cook carry aboard HMS Endeavour in 1768?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Royal Society voyage officially carried Joseph Banks to Tahiti → observed Venus crossing the Sun</li><li>Sealed <strong>Admiralty</strong> orders commanded Cook south into uncharted waters → searched for Terra Australis</li><li>Instructed to claim southern territories for King George III → beat rival European empires</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1769–1770</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Tupaia’s star navigation and chart guide Cook’s Pacific voyage?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Tahitian high priest Tupaia read stars, swells, birds, and clouds → guided Endeavour without instruments</li><li>Drafted a sweeping Pacific chart plotting over 130 islands → filled vast gaps in European maps</li><li>Shared Polynesian language roots with Māori people → acted as vital translator in New Zealand</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1769–1770</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Tupaia’s star navigation and chart guide Cook’s Pacific voyage?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Tahitian high priest <strong>Tupaia</strong> read stars, swells, birds, and clouds → guided Endeavour without instruments</li><li>Drafted a sweeping Pacific chart plotting over 130 islands → filled vast gaps in European maps</li><li>Shared Polynesian language roots with Māori people → acted as vital translator in New Zealand</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April 1770</div></td>
-          <td style="width: 34%; font-weight: 700;">What happened when Gweagal warriors met Cook’s boats at Botany Bay?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Two Gweagal warriors of the Dharawal nation brandished spears → followed local rules to warn the British away</li><li>Cook saw their warning as an attack and fired muskets → wounded one warrior in the leg</li><li>Warriors retreated behind coastal dunes → British landing party came ashore through armed force</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April 1770</div></td>
+          <td style="width: 33%; font-weight: 700;">What happened when Gweagal warriors met Cook’s boats at Botany Bay?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Two Gweagal warriors of the Dharawal nation brandished spears → followed local rules to warn the British away</li><li>Cook saw their warning as an attack and fired muskets → wounded one warrior in the leg</li><li>Warriors retreated behind coastal dunes → British landing party came ashore through armed force</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">August 1770</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Cook break his Admiralty orders on Possession Island in 1770?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Hoisted the Union Jack on Possession Island → claimed eastern Australia for King George III</li><li>Admiralty orders permitted claiming inhabited lands only with native consent → Cook sought zero Indigenous agreement</li><li>Four months sailing north had revealed campfires and coastal peoples → proved the continent was inhabited</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">August 1770</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Cook break his Admiralty orders on Possession Island in 1770?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Hoisted the Union Jack on Possession Island → claimed eastern Australia for King George III</li><li><strong>Admiralty</strong> orders permitted claiming inhabited lands only with native consent → Cook sought zero Indigenous agreement</li><li>Four months sailing north had revealed campfires and coastal peoples → proved the continent was inhabited</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1770–1788</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the claim of terra nullius strip First Nations of land rights?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>British law equated land ownership with fences, iron ploughs, and towns → dismissed Indigenous custodianship</li><li>British lawyers declared the land terra nullius, land belonging to nobody → erased First Nations land rights</li><li>Crown refused to sign treaties with clan elders → triggered two centuries of losing land without payment</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1770–1788</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the claim of terra nullius strip First Nations of land rights?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>British law equated land ownership with fences, iron ploughs, and towns → dismissed Indigenous <strong>custodianship</strong></li><li>British lawyers declared the land <strong>terra nullius</strong>, land belonging to nobody → erased First Nations land rights</li><li>Crown refused to sign treaties with clan elders → triggered two centuries of losing land without payment</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 3 &bull; Right-Page Enquiry Task Guide &bull; From Secret Orders to Terra Nullius (1768–1788)</span>
-        <span class="tariff-chip">STEP 1 • OPEN CAUSATION WEB</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 3 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">STEP 1 • OPEN CAUSATION WEB</span>
+        </div>
+        <div class="stem-line">Keep your Lesson Notes on p. 2 open while linking all four milestones.</div>
       </div>
       
-      <div class="stem-line">From Secret Orders to Terra Nullius (1768–1788)</div>
-      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Turning Point 1</td><td>1. 1768 Secret Orders</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 2</td><td>2. 1769–70 Tupaia’s Navigation</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 3</td><td>3. Apr 1770 Kamay Defence</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 4</td><td>4. Aug 1770–1788 Bedanug &amp; Terra Nullius</td></tr></tbody></table>
-      <div class="clue-box" style="margin-bottom: 0;">Secret Orders Loophole: Read the Admiralty extract above—what rule did Cook break at Possession Island?</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Admiralty Secret Orders (30 July 1768) &amp; Tupaia’s Chart:</strong> “You are also with the Consent of the Natives to take Possession of Convenient Situations in the Country in the Name of the King of Great Britain: Or: if you find the Country uninhabited take Possession for his Majesty...”<div style="margin-top: 3px; font-weight: 700;">Prompt: Why do Polynesian star navigation and Tupaia’s chart prove the Pacific was never an “empty” sea?</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">Main Driver Verdict: Which weighed more heavily in 1770–1788—French rivalry or European property law?</div></div>
+      <div class="step1-caption">Step 1 • From Secret Orders to Terra Nullius (1768–1788) (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Turning Point / Band</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1. 1768 Secret Orders</td><td>Publicly observed Venus from Tahiti; sealed <strong>Admiralty</strong> orders told Cook to seek Terra Australis and claim land ahead of France.</td></tr>
+<tr><td style="font-weight: 700;">2. 1769–70 Tupaia’s Navigation</td><td><strong>Tupaia</strong> navigated by stars, ocean swells, and birds without instruments, charted 130+ Pacific islands, and translated in Aotearoa (New Zealand).</td></tr>
+<tr><td style="font-weight: 700;">3. Apr 1770 Kamay Defence</td><td>Two Gweagal warriors followed Dharawal law by warning outsiders off with spears; Cook fired muskets, wounding one, and forced a landing.</td></tr>
+<tr><td style="font-weight: 700;">4. Aug 1770–1788 Bedanug &amp; Terra Nullius</td><td>Despite seeing campfires and coastal peoples, Cook claimed eastern Australia without consent on 22 Aug <strong>1770</strong>; British law later declared it <strong>terra nullius</strong> (&#39;nobody’s land&#39;).</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">What If</span>
+          <strong>Counterfactual Check</strong>
+          <span class="recto-q-prompt">&mdash; Secret Orders Loophole: Read the Admiralty extract above—what rule did Cook break at Possession Island?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The orders allowed claiming inhabited land ONLY &#39;with the Consent of the Natives&#39;—Cook obtained zero consent even after encountering Gweagal warriors and coastal campfires.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; Main Driver Verdict: Which weighed more heavily in 1770–1788—French rivalry or European property law?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>French imperial rivalry launched the <strong>1768</strong> claim, while European property law (equating ownership only with fences and ploughs) supplied the <strong>1788</strong> <strong>terra nullius</strong> excuse.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Admiralty Secret Orders (30 July 1768) &amp; Tupaia’s Chart</strong>
+          <span class="recto-q-prompt">&mdash; Why do Polynesian star navigation and Tupaia’s chart prove the Pacific was never an “empty” sea?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span><strong>Tupaia</strong>’s chart plotted over 130 islands linked by regular Polynesian star-voyaging, proving the Pacific was a connected highway.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why the British Empire claimed eastern Australia and declared it terra nullius between 1768 and 1788.</div>
         </div>
-        <div class="stem-line">Explain why the British Empire claimed eastern Australia and declared it terra nullius between 1768 and 1788.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -185,21 +300,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> How does the existence of secret Admiralty orders transform our understanding of Cook’s voyage from pure science to empire?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–5</span>
         <span class="spec-pill">Enquiry 2 of 5 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 2: The First Fleet &amp; The Convict Penal Colony (1783–1792)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Whose story do we tell about the founding of the first British penal colony in Australia?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 4 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -211,53 +328,85 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1783–1786</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did losing America in 1783 lead Britain to send convicts to Botany Bay?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>American independence in 1783 ended transatlantic convict transportation → triggered an urgent British prison crisis</li><li>Harsh property laws packed rotting Thames prison hulks → bred deadly typhus and dangerous overcrowding</li><li>Prime Minister William Pitt selected distant Botany Bay → exported convicts far from London</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1783–1786</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did losing America in 1783 lead Britain to send convicts to Botany Bay?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>American independence in <strong>1783</strong> ended transatlantic convict <strong>transportation</strong> → triggered an urgent British prison crisis</li><li>Harsh property laws packed rotting Thames prison hulks → bred deadly typhus and dangerous overcrowding</li><li>Prime Minister William Pitt selected distant Botany Bay → exported convicts far from London</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1787–1788</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Arthur Phillip keep convict deaths low on the First Fleet voyage?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Governor Arthur Phillip enforced strict shipboard hygiene and deck ventilation → curbed deadly typhus outbreaks</li><li>Resupplied across 15,000 miles at Rio de Janeiro and Cape Town → kept drinking water fresh</li><li>Fewer than fifty died across eleven ships → remarkable survival for an eight-month ocean voyage</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1787–1788</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Arthur Phillip keep convict deaths low on the First Fleet voyage?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Governor Arthur Phillip enforced strict shipboard hygiene and deck ventilation → curbed deadly typhus outbreaks</li><li>Resupplied across <strong>15,000</strong> miles at Rio de Janeiro and Cape Town → kept drinking water fresh</li><li>Fewer than fifty died across eleven ships → remarkable survival for an eight-month ocean voyage</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Jan 1788</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Botany Bay had shallow water, exposed anchorage, and swampy ground → lacked a reliable freshwater river</li><li>Scouting north revealed Port Jackson’s deep, sheltered harbour → protected tall ships from ocean storms</li><li>Sydney Cove offered a flowing freshwater stream → enabled permanent camp foundation on 26 January 1788</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Jan 1788</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Botany Bay had shallow water, exposed anchorage, and swampy ground → lacked a reliable freshwater river</li><li>Scouting north revealed Port Jackson’s deep, sheltered harbour → protected tall ships from ocean storms</li><li>Sydney Cove offered a flowing freshwater stream → enabled permanent camp foundation on <strong>26 January 1788</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1788–1790</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the new penal colony nearly starve during its first two years?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Urban convicts lacked farming skills and planted spoiled English seed in sandy soil → crops failed</li><li>Cheap iron hoes and axes snapped against dense hardwood roots → stalled land clearing</li><li>HMS Guardian struck an Antarctic iceberg carrying relief stores → forced drastic ration cuts</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1788–1790</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the new penal colony nearly starve during its first two years?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Urban convicts lacked farming skills and planted spoiled English seed in sandy soil → crops failed</li><li>Cheap iron hoes and axes snapped against dense hardwood roots → stalled land clearing</li><li>HMS Guardian struck an Antarctic iceberg carrying relief stores → forced drastic ration cuts</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1788–1792</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Phillip combine harsh punishments with land grants for convicts?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Convicts quarried stone and cleared bush all day → built Sydney’s early roads and storehouses</li><li>Guards flogged offenders with the cat-o&#39;-nine-tails for drunkenness or disobedience → enforced strict penal order</li><li>Freed emancipists like James Ruse received 30-acre Rose Hill farms → grew enough grain to feed himself</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1788–1792</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Phillip combine harsh punishments with land grants for convicts?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Convicts quarried stone and cleared bush all day → built Sydney’s early roads and storehouses</li><li>Guards flogged offenders with the <strong>cat-o&#39;-nine-tails</strong> for drunkenness or disobedience → enforced strict penal order</li><li>Freed emancipists like James Ruse received 30-acre Rose Hill farms → grew enough grain to feed himself</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 5 &bull; Right-Page Enquiry Task Guide &bull; The First Fleet Voyage &amp; Gamble at Sydney Cove (1783–1792)</span>
-        <span class="tariff-chip">STEP 1 • BLANK TWO-PANEL ATLAS &amp; VOICE</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">STEP 1 • BLANK TWO-PANEL ATLAS &amp; VOICE</span>
+        </div>
+        <div class="stem-line">Keep your Lesson Notes on p. 4 open beside this blank map and letter.</div>
       </div>
-      <div class="stem-line">Keep your Lesson Notes on p. 4 open beside this blank map and letter.</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Written Questions:</strong> “I take the first opportunity… to acquaint you with our disconsolate situation in this solitary waste… the inconveniences since suffered for want of shelter, bedding, etc., are not to be imagined… we have now two streets, if four rows of the most miserable huts you can possibly conceive of deserve that name.”</div>
       
+      <div class="step1-caption">Step 1 • The First Fleet Voyage &amp; Gamble at Sydney Cove (1783–1792) (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Map Pin / Criterion</th><th>Expected Pupil Geography &amp; Evidence Key</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Portsmouth (May 1787)</td><td>Portsmouth: 11 ships carrying ~750 convicts sailed <strong>13 May 1787</strong> after US independence closed American <strong>transportation</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Rio de Janeiro</td><td>Rio de Janeiro: Fleet took on fresh water, fruit, and supplies to curb scurvy and typhus.</td></tr>
+<tr><td style="font-weight: 700;">Cape Town</td><td>Cape Town: Final supply stop across the Atlantic before crossing the Southern Indian Ocean.</td></tr>
+<tr><td style="font-weight: 700;">Kamay (Botany Bay)</td><td>Kamay (Botany Bay): Reached Jan <strong>1788</strong>, but shallow anchorage, swamp, and poor fresh water forced Phillip north.</td></tr>
+<tr><td style="font-weight: 700;">Warrane (Sydney Cove)</td><td>Warrane (Sydney Cove, Port Jackson): Deep sheltered harbour with a freshwater stream; settled 26 Jan <strong>1788</strong>.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>Q1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Botany Bay had shallow water, exposed anchorage, swampy soil, and no reliable freshwater stream; Port Jackson offered deep water and a freshwater stream.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>Q2</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Instead of an easy farm, the woman’s letter describes &#39;four rows of the most miserable huts&#39; without bedding or food as crops failed and supplies sank.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why Britain launched the First Fleet in 1787 and why survival at Sydney Cove proved so difficult between 1788 and 1790.</div>
         </div>
-        <div class="stem-line">Explain why Britain launched the First Fleet in 1787 and why survival at Sydney Cove proved so difficult between 1788 and 1790.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -292,21 +441,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why was transportation to Australia seen by the British government as a permanent solution to social unrest and rising crime in Georgian Britain?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 6–7</span>
         <span class="spec-pill">Enquiry 3 of 5 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 3: Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance (1788–1802)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Was the colonisation of Australia a story of ‘amity and kindness’ or violent frontier resistance?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -318,59 +469,74 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Pre-1788</div></td>
-          <td style="width: 34%; font-weight: 700;">How did First Nations peoples care for country for over 65,000 years?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Practised deliberate fire-stick farming across dry grasslands → prevented destructive bushfires and regenerated wallaby grazing</li><li>Over 250 language nations cared for their own ancestral lands → sustained ecosystems from Eora coast to desert</li><li>Ancient Songlines wove Dreaming stories, customary law, and navigation → bound clans to care for country</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Pre-1788</div></td>
+          <td style="width: 33%; font-weight: 700;">How did First Nations peoples care for country for over 65,000 years?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Practised deliberate fire-stick farming across dry grasslands → prevented destructive bushfires and regenerated wallaby grazing</li><li>Over 250 language nations cared for their own ancestral lands → sustained ecosystems from Eora coast to desert</li><li>Ancient <strong>Songlines</strong> wove Dreaming stories, customary law, and navigation → bound clans to care for country</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April 1789</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1789 smallpox outbreak devastate Sydney’s Eora clans?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Having no immunity to gal-galla smallpox → 50 to 70 percent of Eora people died</li><li>Mass deaths of senior elders destroyed oral law and sacred stories → shattered clan leadership</li><li>Survivors fled infected harbour camps in terror → crippled Eora capacity to resist British expansion</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April 1789</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1789 smallpox outbreak devastate Sydney’s Eora clans?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Having no immunity to gal-galla smallpox → 50 to 70 percent of Eora people died</li><li>Mass deaths of senior elders destroyed oral law and sacred stories → shattered clan leadership</li><li>Survivors fled infected harbour camps in terror → crippled Eora capacity to resist British expansion</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1789–1795</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Bennelong end up trapped between British and Indigenous worlds?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Kidnapped on Phillip’s orders in 1789 → learned English and mediated between Eora clans and colonists</li><li>Sailed with Phillip to England in 1792 → returned to Sydney after colonial attitudes hardened</li><li>Dismissed by later British officials yet cut off from his own clan → left isolated between two cultures</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1789–1795</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Bennelong end up trapped between British and Indigenous worlds?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Kidnapped on Phillip’s orders in <strong>1789</strong> → learned English and mediated between Eora clans and colonists</li><li>Sailed with Phillip to England in <strong>1792</strong> → returned to Sydney after colonial attitudes hardened</li><li>Dismissed by later British officials yet cut off from his own clan → left isolated between two cultures</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1790–1797</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Pemulwuy lead Bidjigal warriors against British farms by 1797?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>United Bidjigal and neighbouring Sydney Basin clans → waged coordinated guerrilla campaigns against colonial expansion</li><li>Burned settler crops, raided grain stores, and speared livestock → starved outlying British farms</li><li>Fought redcoats at Parramatta in 1797 and escaped hospital wounded → became a legendary resistance symbol</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1790–1797</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Pemulwuy lead Bidjigal warriors against British farms by 1797?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>United Bidjigal and neighbouring Sydney Basin clans → waged coordinated guerrilla campaigns against colonial expansion</li><li>Burned settler crops, raided grain stores, and speared livestock → starved outlying British farms</li><li>Fought redcoats at Parramatta in <strong>1797</strong> and escaped hospital wounded → became a legendary resistance symbol</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1795–1802</div></td>
-          <td style="width: 34%; font-weight: 700;">How did fighting along the Hawkesbury River end in 1802?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Hawkesbury farms fenced off Dharug yam beds and fishing reaches → sparked fierce raids on homesteads</li><li>Governor King issued shoot-on-sight orders against Indigenous warriors → legalised killing Aboriginal people without trial</li><li>Pemulwuy was shot in an 1802 ambush and decapitated → ended Sydney’s first organised frontier war</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1795–1802</div></td>
+          <td style="width: 33%; font-weight: 700;">How did fighting along the Hawkesbury River end in 1802?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Hawkesbury farms fenced off Dharug yam beds and fishing reaches → sparked fierce raids on homesteads</li><li>Governor King issued shoot-on-sight orders against Indigenous warriors → legalised killing Aboriginal people without trial</li><li>Pemulwuy was shot in an <strong>1802</strong> ambush and decapitated → ended Sydney’s first organised frontier war</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 7 &bull; Right-Page Enquiry Task Guide &bull; Bennelong, Patyegarang &amp; The Breakdown of Peace (1788–1802)</span>
-        <span class="tariff-chip">STEP 1 • MARGIN SOURCE ANNOTATION</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 7 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">STEP 1 • MARGIN SOURCE ANNOTATION</span>
+        </div>
+        <div class="stem-line">Use your Lesson Notes on p. 6 as you annotate this 1798 engraving.</div>
       </div>
       
-      <div class="stem-line">Judging by Bennelong’s isolation, Patyegarang’s warning, and Pemulwuy’s war on p. 6, how far did British policy honour “amity and kindness” by 1802?</div>
-      <div class="clue-box" style="margin-bottom: 6px;">
-        <strong>Centrepiece Source:</strong> James Neagle, “Portrait of Ben-nil-long in his European dress” (1798, State Library of NSW, PD)
-        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>Jacket &amp; Cravat:</strong> Why dress Bennelong as an English gentleman?</li><li><strong>Framed Weapons:</strong> Notice shields and barbed spears crossed behind him</li><li><strong>The Caption Above:</strong> Read the 1798 title line above the oval frame</li></ul>
+      <div class="step1-caption">Step 1 • Bennelong, Patyegarang &amp; The Breakdown of Peace (1788–1802) (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Source Hotspot / Clue</th><th>Expected Annotation &amp; Historical Meaning</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">European tailcoat &amp; cravat</td><td>James Neagle dresses Bennelong like a Georgian gentleman, reflecting his <strong>1792–95</strong> London visit and role between two worlds.</td></tr>
+<tr><td style="font-weight: 700;">Eora shields, spears &amp; clubs</td><td>Barbed spears, dotted bark shields, and waddies frame the oval, marking his Eora identity even in English clothing.</td></tr>
+<tr><td style="font-weight: 700;">1798 printed caption</td><td>British publishers presented him as a &#39;civilised&#39; curiosity for London readers—yet later colonial officials rejected him.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">closing</span>
+          <strong>closing</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Phillip’s &#39;amity and kindness&#39; failed: smallpox killed 50–70% of Eora clans, Bennelong was stranded between worlds, Patyegarang feared British guns, and King ordered Pemulwuy shot on sight in <strong>1802</strong>.</div>
       </div>
-      <div class="clue-box" style="margin-bottom: 0;"><strong>Paired Eora Voice • Patyegarang &amp; Lt William Dawes (1790–1791):</strong> <em>Asked why Cammeraygal people had grown afraid and angry between Parramatta and Sydney, young Eora woman Patyegarang replied: “Because the white men are settled here… Because of the Guns.” Elsewhere she taught Dawes the Eora word “Putuwá” — “To warm one’s hand by the fire &amp; then to squeeze gently the fingers of another person.”</em></div>
-      
-      
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events of Indigenous resistance and frontier conflict in New South Wales between 1788 and 1802.</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events of Indigenous resistance and frontier conflict in New South Wales between 1788 and 1802.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -410,21 +576,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> How does evidence of fire-stick farming prove that First Nations peoples were actively cultivating and managing the Australian landscape?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–11</span>
         <span class="spec-pill">Enquiry 4 of 5 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 4: The Frontier Wars, Pastoral Expansion &amp; The Black War (1803–1840)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did pastoral expansion and frontier conflict transform colonial Australia?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 10 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 10 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -436,56 +604,83 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1803–1824</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did British settlement in Van Diemen’s Land spark war with Palawa clans?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Soldiers fired cannon and muskets on peaceful Palawa kangaroo hunters in 1804 → shattered early relations</li><li>Sheep farmers overran fertile Tasmanian Midlands grasslands → destroyed essential Palawa kangaroo hunting grounds</li><li>Convict stockmen and sealers kidnapped Aboriginal women → provoked two decades of fierce retaliatory warfare</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1803–1824</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did British settlement in Van Diemen’s Land spark war with Palawa clans?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Soldiers fired cannon and muskets on peaceful Palawa kangaroo hunters in <strong>1804</strong> → shattered early relations</li><li>Sheep farmers overran fertile Tasmanian Midlands grasslands → destroyed essential Palawa kangaroo hunting grounds</li><li>Convict stockmen and sealers kidnapped Aboriginal women → provoked two decades of fierce retaliatory warfare</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1826–1830</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Governor Arthur’s 1830 Black Line fail to capture Palawa warriors?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Palawa warriors knew rugged Tasmanian forests intimately → slipped silently through gaps in the cordon</li><li>Rough terrain, thick scrub, and foul weather broke up the 2,200-man line → created wide openings</li><li>Seven weeks and £30,000 yielded just two captives → exposed British military failure against guerrilla tactics</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1826–1830</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Governor Arthur’s 1830 Black Line fail to capture Palawa warriors?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Palawa warriors knew rugged Tasmanian forests intimately → slipped silently through gaps in the cordon</li><li>Rough terrain, thick scrub, and foul weather broke up the <strong>2,200</strong>-man line → created wide openings</li><li>Seven weeks and <strong>£30,000</strong> yielded just two captives → exposed British military failure against guerrilla tactics</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1830–1835</div></td>
-          <td style="width: 34%; font-weight: 700;">What happened to the 200 Palawa people exiled to Wybalenna camp?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Truganini helped Robinson negotiate peace expecting temporary sanctuary → authorities instead imposed permanent Flinders Island exile</li><li>Gales, respiratory disease, and salted rations plagued Wybalenna → over 150 of 200 exiles died</li><li>Mission rules banned traditional ceremony and language → deepened grief and homesickness for ancestral country</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1830–1835</div></td>
+          <td style="width: 33%; font-weight: 700;">What happened to the 200 Palawa people exiled to Wybalenna camp?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Truganini helped Robinson negotiate peace expecting temporary sanctuary → authorities instead imposed permanent Flinders Island <strong>exile</strong></li><li>Gales, respiratory disease, and salted rations plagued Wybalenna → over <strong>150 of 200</strong> exiles died</li><li>Mission rules banned traditional ceremony and language → deepened grief and homesickness for ancestral country</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1835–1838</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Merino wool boom drive squatters onto Indigenous lands?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Booming Yorkshire textile mills hungered for fine Merino fleece → made Australian sheep grazing hugely profitable</li><li>Wealthy squatters drove millions of sheep beyond the Blue Mountains → seized vast Indigenous plains</li><li>Hard-hoofed flocks trampled yam daisy beds and fouled waterholes → forced starving clans to spear sheep</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1835–1838</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Merino wool boom drive squatters onto Indigenous lands?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Booming Yorkshire textile mills hungered for fine Merino fleece → made Australian sheep grazing hugely profitable</li><li>Wealthy squatters drove millions of sheep beyond the Blue Mountains → seized vast Indigenous plains</li><li>Hard-hoofed flocks trampled yam daisy beds and fouled waterholes → forced starving clans to spear sheep</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1838</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was the 1838 Myall Creek murder verdict a landmark in colonial law?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Stockmen slaughtered twenty-eight peaceful Wirrayaraay elders, women, and children → burned bodies to hide evidence</li><li>Governor Gipps pursued two Sydney trials → seven white killers were hanged for murdering Aboriginal people</li><li>Furious squatter backlash drove frontier violence underground → settlers used poison and secrecy to evade prosecution</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1838</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was the 1838 Myall Creek murder verdict a landmark in colonial law?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Stockmen slaughtered twenty-eight peaceful Wirrayaraay elders, women, and children → burned bodies to hide evidence</li><li>Governor Gipps pursued two Sydney trials → seven white killers were hanged for murdering Aboriginal people</li><li>Furious <strong>squatter</strong> backlash drove frontier violence underground → settlers used poison and secrecy to evade prosecution</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 11 &bull; Right-Page Enquiry Task Guide &bull; Peaceful Settlement or Frontier Warfare? (1803–1840)</span>
-        <span class="tariff-chip">STEP 1 • HISTORIANS’ DEBATE AUDIT</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 11 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">STEP 1 • HISTORIANS’ DEBATE AUDIT</span>
+        </div>
+        <div class="stem-line">Test both historians strictly against your Stage 1–5 facts on p. 10.</div>
       </div>
       
-      <div class="stem-line">Peaceful Settlement or Frontier Warfare? (1803–1840)</div>
-      <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 700;">Interpretation A • Frontier Warfare<div style="font-weight: 600; color: #475569; margin-top: 2px;">Henry Reynolds, The Other Side of the Frontier (1981)</div></td><td>“The European occupation of Australia was resisted from the beginning by Indigenous peoples using guerrilla tactics. It was not a peaceful settlement, but a protracted, bloody war that cost the lives of at least 20,000 Aboriginal people defending their lands.”</td></tr>
-<tr><td style="width: 30%; font-weight: 700;">Interpretation B • Minor Skirmishes<div style="font-weight: 600; color: #475569; margin-top: 2px;">Keith Windschuttle, The Fabrication of Aboriginal History (2002)</div></td><td>“There was no systematic warfare or frontier genocide in colonial Australia. The conflicts that occurred were uncoordinated, small-scale criminal skirmishes over stolen goods and sheep, and the death tolls cited by orthodox historians have been fabricated without proof.”</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Governor Arthur’s Proclamation Board (c. 1829):</strong> Painted four-tier timber board nailed to Tasmanian trees showing equal hanging for Black and white killings.<div style="margin-top: 3px; font-weight: 700;">Prompt: Compare what Arthur’s painted board promised with his 1828 martial law order.</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">Historian’s Judgement: Which view better explains Lutruwita (Tasmania) and New South Wales between 1803 and 1840?</div></div>
+      <div class="step1-caption">Step 1 • Peaceful Settlement or Frontier Warfare? (1803–1840) (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Audit Lens</th><th>Interpretation A • Frontier Warfare</th><th>Interpretation B • Minor Skirmishes</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Core Claim</td><td>Governor Arthur declared martial law (<strong>1828</strong>) and mobilised <strong>2,200</strong> armed men in the <strong>1830</strong> Black Line—state military war, not &#39;petty crime&#39;.</td><td>Small colonial raids took place, yet spending <strong>£30,000</strong> on <strong>2,200</strong> troops who caught only two people proves skilled guerrilla war.</td></tr>
+<tr><td style="font-weight: 700;">Tone &amp; Loaded Words</td><td>Yorkshire wool profits drove squatters across Wirrayaraay lands; stockmen massacred 28 peaceful elders, women, and children at Myall Creek.</td><td>Courts hanged seven killers in <strong>1838</strong>, yet furious <strong>squatter</strong> backlash pushed later killings into secret poisonings hidden from official files.</td></tr>
+<tr><td style="font-weight: 700;">Facts Omitted</td><td>Over <strong>150 of 200</strong> Palawa exiles died at Wybalenna, and frontier settlers hid killings with poison and silence.</td><td>Windschuttle demands paper convictions when settlers deliberately burned bodies and hid murders from official records.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; Historian’s Judgement: Which view better explains Lutruwita (Tasmania) and New South Wales between 1803 and 1840?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Reynolds is far stronger: <strong>martial law</strong>, <strong>2,200</strong> troops, and hidden massacres show sustained frontier warfare, not minor theft.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Governor Arthur’s Proclamation Board (c. 1829)</strong>
+          <span class="recto-q-prompt">&mdash; Compare what Arthur’s painted board promised with his 1828 martial law order.</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The board promised equal hanging for Black and white killers, yet <strong>1828</strong> <strong>martial law</strong> legalised shooting Aboriginal people on sight.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (15 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (15 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">‘British colonisation of Van Diemen’s Land and the Australian interior between 1803 and 1840 was peaceful settlement rather than frontier warfare.’ How far do you agree? Explain your answer.</div>
         </div>
-        <div class="stem-line">‘British colonisation of Van Diemen’s Land and the Australian interior between 1803 and 1840 was peaceful settlement rather than frontier warfare.’ How far do you agree? Explain your answer.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -525,21 +720,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did Governor Arthur resort to martial law and military cordons rather than civilian justice in Tasmania?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–13</span>
         <span class="spec-pill">Enquiry 5 of 5 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 5: The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation (1851–Present)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did the 1851 Gold Rush and the Eureka Stockade transform Australian society and democracy?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 12 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -551,57 +748,92 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1851–1853</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1851 gold rush transform Australia’s population and wealth?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Gold strikes at Ballarat and Bendigo drew 500,000 prospectors → tripled Australia’s population to 1.2 million</li><li>Free fortune-seekers from Europe, America, and China outnumbered convicts → reshaped colonial society</li><li>Vast gold exports funded railways, banks, and grand architecture → turned Melbourne into a rich imperial city</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1851–1853</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1851 gold rush transform Australia’s population and wealth?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Gold strikes at Ballarat and Bendigo drew <strong>500,000</strong> prospectors → tripled Australia’s population to 1.2 million</li><li>Free fortune-seekers from Europe, America, and China outnumbered convicts → reshaped colonial society</li><li>Vast gold exports funded railways, banks, and grand architecture → turned Melbourne into a rich imperial city</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1853–1854</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the 30-shilling monthly licence fee anger Ballarat gold diggers?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Every miner owed thirty shillings monthly even on empty shafts → bankrupted unlucky diggers</li><li>Corrupt troopers staged armed licence hunts → chained miners lacking paperwork directly to trees</li><li>Diggers paid heavy colonial taxes yet held zero voting rights → sparked Bakery Hill protests</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1853–1854</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the 30-shilling monthly licence fee anger Ballarat gold diggers?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Every miner owed thirty shillings monthly even on empty shafts → bankrupted unlucky diggers</li><li>Corrupt troopers staged armed licence hunts → chained miners lacking paperwork directly to trees</li><li>Diggers paid heavy colonial taxes yet held zero voting rights → sparked Bakery Hill protests</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Dec 1854</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1854 Eureka Stockade clash lead to democratic voting reforms?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Ballarat Reform League diggers built Eureka’s wooden stockade → swore allegiance beneath the Southern Cross flag</li><li>Nearly 300 redcoats crushed the stockade in fifteen minutes on 3 December → killed twenty-two miners</li><li>Melbourne juries cleared rebel leaders → forced officials to scrap licences and give men the vote</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Dec 1854</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1854 Eureka Stockade clash lead to democratic voting reforms?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Ballarat Reform League diggers built Eureka’s wooden stockade → swore allegiance beneath the Southern Cross flag</li><li>Nearly 300 redcoats crushed the stockade in fifteen minutes on 3 December → killed twenty-two miners</li><li>Melbourne juries cleared rebel leaders → forced officials to scrap licences and give men the vote</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1855–1901</div></td>
-          <td style="width: 34%; font-weight: 700;">How did goldfield racism lead to the 1901 White Australia Policy?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 40,000 Chinese miners worked together on abandoned claims → sparked resentful white scapegoating</li><li>White mobs attacked Chinese camps at Lambing Flat in 1861 → drove colonial anti-Chinese entry taxes</li><li>Australia’s 1901 Parliament passed the Immigration Restriction Act → used rigged dictation tests to bar non-Europeans</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1855–1901</div></td>
+          <td style="width: 33%; font-weight: 700;">How did goldfield racism lead to the 1901 White Australia Policy?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Over <strong>40,000</strong> Chinese miners worked together on abandoned claims → sparked resentful white scapegoating</li><li>White mobs attacked Chinese camps at Lambing Flat in <strong>1861</strong> → drove colonial anti-Chinese entry taxes</li><li>Australia’s <strong>1901</strong> Parliament passed the Immigration Restriction Act → used rigged dictation tests to bar non-Europeans</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1901–Present</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1992 Mabo ruling overturn the myth of terra nullius?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Federation denied Indigenous citizenship and enabled Stolen Generations child removals → locked in loss of land and rights</li><li>Activists staged the 1938 Day of Mourning in Sydney → protested 150 years of dispossession</li><li>Eddie Mabo’s 1992 High Court victory recognised Native Title → demolished the myth of terra nullius</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1901–Present</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1992 Mabo ruling overturn the myth of terra nullius?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Federation denied Indigenous citizenship and enabled <strong>Stolen Generations</strong> child removals → locked in loss of land and rights</li><li>Activists staged the <strong>1938</strong> Day of Mourning in Sydney → protested 150 years of dispossession</li><li>Eddie Mabo’s <strong>1992</strong> High Court victory recognised <strong>Native Title</strong> → demolished the myth of terra nullius</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 13 &bull; Right-Page Enquiry Task Guide &bull; Who Shared in Goldfields Democracy &amp; Nationhood? (1851–1992)</span>
-        <span class="tariff-chip">STEP 1 • DEMOCRACY &amp; EXCLUSION MATRIX</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">STEP 1 • DEMOCRACY &amp; EXCLUSION MATRIX</span>
+        </div>
+        <div class="stem-line">Keep your Lesson Notes on p. 12 open while completing each blank row.</div>
       </div>
       
-      <div class="stem-line">Who Shared in Goldfields Democracy &amp; Nationhood? (1851–1992)</div>
-      <table class="level-table"><thead><tr><th>Group</th><th>Treatment &amp; Barriers Faced</th><th>Response &amp; Long-Term Outcome</th></tr></thead><tbody><tr><td style="font-weight: 700;">1. European Gold Diggers (1851–56)</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">2. Chinese Miners (1855–1901)</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">3. First Nations Peoples (1901–92)</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Day of Mourning Protest, Sydney (26 January 1938):</strong> Delegates holding placards reading “ABORIGINES CLAIM CITIZEN RIGHTS!” on 26 January 1938.<div style="margin-top: 3px; font-weight: 700;">Prompt: How did Eddie Mabo’s 1992 High Court victory challenge both 1770 and 1901?</div></div>
+      <div class="step1-caption">Step 1 • Who Shared in Goldfields Democracy &amp; Nationhood? (1851–1992) (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Group</th><th>Treatment &amp; Barriers Faced</th><th>Response &amp; Long-Term Outcome</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1. European Gold Diggers (1851–56)</td><td>Owed 30s monthly licence fee even on empty claims, faced armed trooper hunts, and had zero voting rights.</td><td>Fought at Eureka (3 Dec <strong>1854</strong>, 22 miners killed); Melbourne juries freed leaders, winning scrap of licences and white male votes.</td></tr>
+<tr><td style="font-weight: 700;">2. Chinese Miners (1855–1901)</td><td>Faced white scapegoating, violent <strong>1861</strong> Lambing Flat riots, special entry taxes, and the <strong>1901</strong> dictation test.</td><td>Kept working abandoned claims cooperatively, yet the <strong>1901</strong> Immigration Restriction Act enforced the <strong>White Australia Policy</strong>.</td></tr>
+<tr><td style="font-weight: 700;">3. First Nations Peoples (1901–92)</td><td>Denied citizenship in <strong>1901</strong>, excluded from land ownership under terra nullius, and suffered <strong>Stolen Generations</strong> child removals.</td><td>Staged the <strong>1938</strong> Day of Mourning; Eddie Mabo’s <strong>1992</strong> High Court victory recognised <strong>Native Title</strong> and overturned terra nullius.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">debate_0</span>
+          <strong>debate_0</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>1) Replaced monthly 30s licences with cheaper miner’s rights; 2) Gave white male miners the vote and secret ballot in Victoria.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">debate_1</span>
+          <strong>debate_1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Australian democracy expanded for white men yet explicitly built racial exclusion through the <strong>1901</strong> <strong>White Australia Policy</strong> and Indigenous disenfranchisement.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Day of Mourning Protest, Sydney (26 January 1938)</strong>
+          <span class="recto-q-prompt">&mdash; How did Eddie Mabo’s 1992 High Court victory challenge both 1770 and 1901?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Mabo proved Meriam people owned and farmed their islands continuously before <strong>1788</strong>, shattering the <strong>1770</strong> terra nullius lie and <strong>1901</strong> denial of Indigenous rights.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (15 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (15 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">‘The discovery of gold and the Eureka Stockade were the most important turning points in 19th-century Australian history.’ How far do you agree? Explain your answer.</div>
         </div>
-        <div class="stem-line">‘The discovery of gold and the Eureka Stockade were the most important turning points in 19th-century Australian history.’ How far do you agree? Explain your answer.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -641,60 +873,26 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> How did the gold rush transform Australia from an isolated British penal colony into an assertive global economy?</div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      <div class="clue-box" style="margin-bottom: 10px;"><strong>Printed Centrefold / Visual Comparison Pages:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>p. 8:</strong> Look → Listen → Annotate: Macarthur’s Parramatta Estate (c. 1824)</li><li><strong>p. 9:</strong> Look → Listen → Compare: The Conciliation (1840)</li></ul></div>
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
-          <td style="width: 34%; font-weight: 700;">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1770)</td>
-          <td>Royal Society voyage officially carried Joseph Banks to Tahiti → observed Venus crossing the Sun</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
-          <td style="width: 34%; font-weight: 700;">The First Fleet &amp; The Convict Penal Colony (1783–1792)</td>
-          <td>American independence in 1783 ended transatlantic convict transportation → triggered an urgent British prison crisis</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
-          <td style="width: 34%; font-weight: 700;">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance (1788–1802)</td>
-          <td>Practised deliberate fire-stick farming across dry grasslands → prevented destructive bushfires and regenerated wallaby grazing</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
-          <td style="width: 34%; font-weight: 700;">The Frontier Wars, Pastoral Expansion &amp; The Black War (1803–1840)</td>
-          <td>Soldiers fired cannon and muskets on peaceful Palawa kangaroo hunters in 1804 → shattered early relations</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
-          <td style="width: 34%; font-weight: 700;">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation (1851–Present)</td>
-          <td>Gold strikes at Ballarat and Bendigo drew 500,000 prospectors → tripled Australia’s population to 1.2 million</td>
-        </tr></tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    HistoryStep &bull; The History of Australia (1770–1901) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>

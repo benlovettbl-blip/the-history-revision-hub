@@ -8,40 +8,61 @@
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #1d4ed8; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #1d4ed8; border-radius: 5px; padding: 7px 10px; margin-bottom: 7px; font-size: 0.80rem; line-height: 1.46; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #1d4ed8; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #1d4ed8; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
     .recto-q-answer:last-child { margin-bottom: 0; }
-    .recto-q-head { margin-bottom: 4px; color: #0f172a; }
-    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
     .recto-q-prompt { color: #475569; font-weight: 600; }
     .recto-q-body { color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #1d4ed8; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1d4ed8; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .key-ans-tag { display: inline-block; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #1d4ed8; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1d4ed8; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1d4ed8; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1d4ed8; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #1d4ed8; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -51,42 +72,108 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Year 9 Teacher Copy &amp; Tiered WAGOLLs
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 9 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          KS3: Rights, Protest, and Post-War Britain (1900–Present) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        KS3: Rights, Protest, and Post-War Britain (1900–Present) — Pupil Workbook Teacher Copy
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">Year 9 &bull; 6 Enquiries</span>
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 9 &bull; 6 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Votes for Women: Suffragists, Suffragettes &amp; 1918</td>
+          <td>Millicent Fawcett united seventeen groups into the NUWSS in <strong>1897</strong> → built a peaceful union of over <strong>50,000</strong> Suffragists</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">1945: Building the Welfare State &amp; The NHS</td>
+          <td><strong>September 1939</strong> evacuation moved 1.5 million mothers and children to villages → shocked wealthy rural hosts</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">The Empire Windrush &amp; Caribbean Pioneers (1948–1959)</td>
+          <td>Hundreds of thousands of British workers died in the war → left bombed streets, empty wards, and short-staffed garages</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">The 1963 Bristol Bus Boycott &amp; Race Relations Laws</td>
+          <td>Manager Ian Patey let Black and Asian staff clean garage pits → barred them from driver and conductor jobs</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Nuclear Fear, CND &amp; Cold War Culture in Britain (1952–1983)</td>
+          <td>Operation Hurricane in <strong>1952</strong> and Grapple in <strong>1957</strong> → made Britain the third nuclear power and guarded its prestige</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
+          <td style="width: 34%; font-weight: 700;">Equal Pay, LGBTQ+, Unions &amp; Disability (1967–1995)</td>
+          <td>Inside the loud sewing room at Ford Dagenham in <strong>June 1968</strong>, 187 female machinists stitched leather car seats</td>
+        </tr></tbody>
+        </table>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Lesson Notes checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        <div class="clue-box cf-compact-box" style="margin-bottom: calc(8px * var(--p1-s, 1));"><strong>Printed Centrefold / Visual Spreads:</strong> <strong>p. 10</strong> Look → Listen → Annotate: Festival of Britain Cover (1951) &bull; <strong>p. 11</strong> Look → Listen → Compare: Bristol Boycott March (May 1963)</div>
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; Rights, Protest &amp; Post-War Britain Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–3</span>
         <span class="spec-pill">Enquiry 1 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 1: Votes for Women: Suffragists, Suffragettes &amp; 1918</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did women’s campaigning and wartime work win the vote in 1918?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -98,59 +185,93 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1897–1903</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Millicent Fawcett’s NUWSS campaign peacefully for the vote?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Millicent Fawcett united seventeen groups into the NUWSS in 1897 → built a peaceful union of over 50,000 Suffragists</li><li>Suffragists used lawful rallies, leaflets, mass petitions, and calm lobbying → kept their campaign strictly within the law</li><li>Fawcett aimed to show women were responsible citizens → tried to convince male MPs that women deserved the vote</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1897–1903</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Millicent Fawcett’s NUWSS campaign peacefully for the vote?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Millicent Fawcett united seventeen groups into the NUWSS in <strong>1897</strong> → built a peaceful union of over <strong>50,000</strong> Suffragists</li><li>Suffragists used lawful rallies, leaflets, mass petitions, and calm lobbying → kept their campaign strictly within the law</li><li>Fawcett aimed to show women were responsible citizens → tried to convince male MPs that women deserved the vote</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1903–1914</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Emmeline Pankhurst’s WSPU adopt &quot;Deeds, not words&quot; in 1903?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>MPs ignored polite petitions for forty years → Emmeline Pankhurst founded the WSPU in Manchester in October 1903</li><li>Suffragettes heckled Liberal ministers, chained themselves to railings, and disrupted meetings → kept votes for women in the news</li><li>Organised like a disciplined army under &quot;Deeds, not words&quot; → pressured ministers directly instead of waiting politely</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1903–1914</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Emmeline Pankhurst’s WSPU adopt &quot;Deeds, not words&quot; in 1903?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>MPs ignored polite petitions for forty years → Emmeline Pankhurst founded the WSPU in Manchester in <strong>October 1903</strong></li><li>Suffragettes heckled Liberal ministers, chained themselves to railings, and disrupted meetings → kept votes for women in the news</li><li>Organised like a disciplined army under &quot;Deeds, not words&quot; → pressured ministers directly instead of waiting politely</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1909–1914</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the government respond to Suffragette hunger strikes by 1913?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Liberal ministers ordered forced tube-feeding with rubber hoses in Holloway → stopped prison deaths but shocked the public</li><li>Parliament passed the 1913 Cat and Mouse Act → released weak hunger strikers on temporary licence</li><li>Police re-arrested Suffragettes once they recovered at home → avoided prison deaths while keeping up punishment</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1909–1914</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the government respond to Suffragette hunger strikes by 1913?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Liberal ministers ordered forced tube-feeding with rubber hoses in Holloway → stopped prison deaths but shocked the public</li><li>Parliament passed the <strong>1913</strong> Cat and Mouse Act → released weak hunger strikers on temporary licence</li><li>Police re-arrested Suffragettes once they recovered at home → avoided prison deaths while keeping up punishment</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1910–1914</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Edith Garrud’s Bodyguard protect Pankhurst from police arrests?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>WSPU formed a thirty-woman unit called The Bodyguard → shielded Emmeline Pankhurst from police raids</li><li>Edith Garrud taught members Japanese jiu-jitsu in a London gym → used skill and balance to throw heavy policemen</li><li>Bodyguards hid wooden clubs under long Edwardian skirts → helped wanted speakers escape packed halls</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1910–1914</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Edith Garrud’s Bodyguard protect Pankhurst from police arrests?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>WSPU formed a thirty-woman unit called The Bodyguard → shielded Emmeline Pankhurst from police raids</li><li>Edith Garrud taught members Japanese jiu-jitsu in a London gym → used skill and balance to throw heavy policemen</li><li>Bodyguards hid wooden clubs under long Edwardian skirts → helped wanted speakers escape packed halls</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1914–1918</div></td>
-          <td style="width: 34%; font-weight: 700;">How did women’s First World War work help win the 1918 voting reform?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Suffrage leaders paused protests in August 1914 → over 1.5 million women entered factories, farms, and hospitals</li><li>Shell fillers at plants like Chilwell handled poisonous explosives → proved women could carry vital national duties</li><li>Representation of the People Act 1918 gave 8.4 million women over thirty the vote → still required property rules</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1914–1918</div></td>
+          <td style="width: 33%; font-weight: 700;">How did women’s First World War work help win the 1918 voting reform?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Suffrage</strong> leaders paused protests in <strong>August 1914</strong> → over 1.5 million women entered factories, farms, and hospitals</li><li>Shell fillers at plants like Chilwell handled poisonous explosives → proved women could carry vital national duties</li><li>Representation of the People Act <strong>1918</strong> gave 8.4 million women over thirty the vote → still required property rules</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 3 &bull; Right-Page Enquiry Task Guide &bull; What Most Caused British Women to Win the Vote in 1918?</span>
-        <span class="tariff-chip">CAUSATION WEB &amp; SOURCE FOCUS</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 3 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">CAUSATION WEB &amp; SOURCE FOCUS</span>
+        </div>
+        <div class="stem-line">Link constitutional campaigning, militancy, and First World War service to the February 1918 Act.</div>
       </div>
       
-      <div class="stem-line">What Most Caused British Women to Win the Vote in 1918?</div>
-      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Turning Point 1</td><td>1897–1903 • NUWSS Constitutional Campaigns</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 2</td><td>1903–1913 • WSPU Militant Protests</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 3</td><td>1914–1918 • Wartime Munitions &amp; Service</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 4</td><td>Feb 1918 • Representation of the People Act</td></tr></tbody></table>
-      <div class="clue-box" style="margin-bottom: 0;">Counterfactual Check: If the First World War had not broken out in 1914, would women have won the vote by 1918? Give one reason from your notes.</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Tax Resistance (1913) &amp; Hunger Strike Medal (1912):</strong> “When the women of England are enfranchised and the State acknowledges me as a citizen, I shall, of course, pay my share willingly towards its upkeep, if I am not a fit person for the purposes of representation, why should I be a fit person for taxation?”.<div style="margin-top: 3px; font-weight: 700;">Prompt: How do tax resistance and Helen MacRae’s silver hunger-strike medal show why WSPU militancy kept suffrage on Britain’s front pages?</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">My Core Argument: Which single factor most forced MPs to pass the 1918 Act, and why did it still leave millions of women excluded?</div></div>
+      <div class="step1-caption">Step 1 • Causation Web Scaffolder (1897–1918)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Turning Point</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1897–1903 • NUWSS Constitutional Campaigns</td><td>Millicent Fawcett united 17 societies into the NUWSS in <strong>1897</strong> (over <strong>50,000</strong> Suffragists), using rallies, petitions, and calm lobbying to prove women were responsible citizens. Link → Forty years of polite petitions ignored by MPs pushed frustrated activists to demand direct pressure.</td></tr>
+<tr><td style="font-weight: 700;">1903–1913 • WSPU Militant Protests</td><td>Emmeline Pankhurst founded the WSPU in Manchester in Oct <strong>1903</strong> (&#39;Deeds, not words&#39;). Heckling, chaining, tube-feeding in Holloway, the <strong>1913</strong> Cat and Mouse Act, and Edith Garrud&#39;s jiu-jitsu Bodyguard kept suffrage on front pages. Link → When war broke out in <strong>August 1914</strong>, suffrage leaders paused militancy to prove national loyalty.</td></tr>
+<tr><td style="font-weight: 700;">1914–1918 • Wartime Munitions &amp; Service</td><td>Over 1.5 million women entered munitions factories (including toxic TNT shell filling at Chilwell), farms, and hospitals, proving women carried vital national duties. Link → Combined with decades of pre-war campaigning and wartime service, MPs passed <strong>franchise</strong> reform in early <strong>1918</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Feb 1918 • Representation of the People Act</td><td>Gave 8.4 million women aged over 30 who met property rules (or whose husbands did) the parliamentary vote, while still excluding younger working-class women until <strong>1928</strong>.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">What If</span>
+          <strong>Counterfactual Check</strong>
+          <span class="recto-q-prompt">&mdash; Counterfactual Check: If the First World War had not broken out in 1914, would women have won the vote by 1918? Give one reason from your notes.</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Pre-<strong>1914</strong> campaigns had already made the issue unavoidable, yet wartime service gave Conservative and Liberal MPs a respectable argument to concede without appearing to bow to <strong>militancy</strong>.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; My Core Argument: Which single factor most forced MPs to pass the 1918 Act, and why did it still leave millions of women excluded?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>No single factor worked alone: NUWSS persuasion and WSPU publicity forced <strong>suffrage</strong> onto Parliament&#39;s agenda, while <strong>1914–18</strong> war work broke political deadlock—leaving women under 30 excluded until <strong>1928</strong>.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 2 • Tax Resistance (1913) &amp; Hunger Strike Medal (1912)</strong>
+          <span class="recto-q-prompt">&mdash; How do tax resistance and Helen MacRae’s silver hunger-strike medal show why WSPU militancy kept suffrage on Britain’s front pages?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Public awards of Holloway Prison medals turned force-feeding and the <strong>1913</strong> Cat and Mouse Act into heroic <strong>martyrdom</strong>, shaming Liberal ministers in the press.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Causal Explanation (2 PEEL Paragraphs)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Causal Explanation (2 PEEL Paragraphs)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why British women over the age of thirty were granted the parliamentary vote in 1918.</div>
         </div>
-        <div class="stem-line">Explain why British women over the age of thirty were granted the parliamentary vote in 1918.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -185,21 +306,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did Emmeline Pankhurst believe that peaceful campaigning had failed by 1903?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–5</span>
         <span class="spec-pill">Enquiry 2 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 2: 1945: Building the Welfare State &amp; The NHS</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why and how did post-war Britain create the Welfare State and free NHS?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 4 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -211,53 +334,102 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1939–1942</div></td>
-          <td style="width: 34%; font-weight: 700;">How did wartime evacuation and the Blitz unite social classes at home?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>September 1939 evacuation moved 1.5 million mothers and children to villages → shocked wealthy rural hosts</li><li>Country families saw rickets, lice, and malnutrition up close → could no longer ignore inner-city hardship</li><li>Air-raid shelters, ARP duties, and fair food rationing mixed rich and poor → built strong cross-class unity</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1939–1942</div></td>
+          <td style="width: 33%; font-weight: 700;">How did wartime evacuation and the Blitz unite social classes at home?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li><strong>September 1939</strong> evacuation moved 1.5 million mothers and children to villages → shocked wealthy rural hosts</li><li>Country families saw rickets, lice, and malnutrition up close → could no longer ignore inner-city hardship</li><li>Air-raid shelters, ARP duties, and fair food <strong>rationing</strong> mixed rich and poor → built strong cross-class unity</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Dec 1942</div></td>
-          <td style="width: 34%; font-weight: 700;">Which five social &quot;giants&quot; did Beveridge’s 1942 Report aim to defeat?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Targeted Want and Disease → aimed to end poverty and unpaid medical bills through shared national insurance</li><li>Targeted Ignorance, Squalor, and Idleness → demanded better schools, slum clearance, and full employment</li><li>Sold over 630,000 copies in December 1942 → promised lifelong security against sickness, job loss, and old age</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Dec 1942</div></td>
+          <td style="width: 33%; font-weight: 700;">Which five social &quot;giants&quot; did Beveridge’s 1942 Report aim to defeat?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Targeted Want and Disease → aimed to end poverty and unpaid medical bills through shared national insurance</li><li>Targeted Ignorance, Squalor, and Idleness → demanded better schools, slum clearance, and full employment</li><li>Sold over <strong>630,000</strong> copies in <strong>December 1942</strong> → promised lifelong security against sickness, job loss, and old age</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July 1945</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Clement Attlee’s Labour Party win a landslide in July 1945?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Voters blamed Conservatives for 1930s job losses, dole queues, and the Jarrow March → feared returning to hard times</li><li>Attlee’s Let Us Face the Future promised full employment, homes, welfare, and public mines → matched public hopes</li><li>Voters admired Churchill as war leader → trusted Labour’s 146-seat landslide to build peacetime fairness</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July 1945</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Clement Attlee’s Labour Party win a landslide in July 1945?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Voters blamed Conservatives for 1930s job losses, dole queues, and the Jarrow March → feared returning to hard times</li><li>Attlee’s Let Us Face the Future promised full employment, homes, welfare, and public mines → matched public hopes</li><li>Voters admired Churchill as war leader → trusted Labour’s 146-seat landslide to build peacetime fairness</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1946–1948</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1946 and 1948 laws replace Victorian Poor Law workhouses?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Workers, employers, and state paid weekly National Insurance → funded sickness pay, jobless benefit, and pensions</li><li>National Assistance Act 1948 abolished Victorian Poor Law workhouses → ended harsh workhouse relief forever</li><li>Provided cash support for elderly, disabled, or vulnerable people → protected those without enough insurance payments</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1946–1948</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1946 and 1948 laws replace Victorian Poor Law workhouses?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Workers, employers, and state paid weekly National Insurance → funded sickness pay, jobless benefit, and pensions</li><li>National Assistance Act <strong>1948</strong> abolished Victorian Poor Law workhouses → ended harsh workhouse relief forever</li><li>Provided cash support for elderly, disabled, or vulnerable people → protected those without enough insurance payments</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">5 July 1948</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Aneurin Bevan overcome doctor opposition to launch the NHS?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>British Medical Association doctors threatened a boycott → feared lower pay as state employees</li><li>Bevan let senior consultants keep private-bed pay → joked he had stuffed their mouths with gold</li><li>NHS opened on 5 July 1948 → guaranteed universal healthcare free at the point of delivery</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">5 July 1948</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Aneurin Bevan overcome doctor opposition to launch the NHS?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>British Medical Association doctors threatened a boycott → feared lower pay as state employees</li><li>Bevan let senior consultants keep private-bed pay → joked he had stuffed their mouths with gold</li><li>NHS opened on <strong>5 July 1948</strong> → guaranteed <strong>universal healthcare</strong> free at the point of delivery</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 5 &bull; Right-Page Enquiry Task Guide &bull; How Did Labour Attack Beveridge’s Five Giants (1945–1948)?</span>
-        <span class="tariff-chip">WELFARE STATE MATRIX &amp; PAIRED VOICES</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">WELFARE STATE MATRIX &amp; PAIRED VOICES</span>
+        </div>
+        <div class="stem-line">Use your notes on wartime unity, Beveridge’s 1942 Report, and Attlee’s 1945–48 laws to compare Britain before and after.</div>
       </div>
-      <div class="stem-line">Use your notes on wartime unity, Beveridge’s 1942 Report, and Attlee’s 1945–48 laws to compare Britain before and after.</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Written Questions (Overcoming Opposition &amp; Turning Point):</strong> </div>
       
+      <div class="step1-caption">Step 1 • Five Giants Comparison Scaffolder</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Dimension / Focus</th><th>Britain Before 1945</th><th>Labour’s 1945–48 Welfare Reform</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1. Want (Poverty)</td><td>1930s dole queues, Jarrow March poverty, and harsh Victorian Poor Law workhouses left sick, elderly, and jobless families without reliable support [2.3–2.4].</td><td><strong>1946</strong> National Insurance funded sickness pay, unemployment benefit, and pensions; the <strong>1948</strong> National Assistance Act abolished workhouses forever [2.4].</td></tr>
+<tr><td style="font-weight: 700;">2. Disease</td><td>Families faced steep doctors&#39; fees and medical bills; <strong>1939</strong> evacuees arrived in rural villages with rickets, lice, and untreated malnutrition [2.1–2.2].</td><td>On <strong>5 July 1948</strong>, Aneurin Bevan launched the NHS—overcoming BMA doctor boycotts via private-bed pay—guaranteeing <strong>universal healthcare</strong> free at delivery [2.5].</td></tr>
+<tr><td style="font-weight: 700;">3. Squalor (Slums)</td><td>Crowded inner-city slums lacked clean sanitation and suffered heavy Blitz bombing across industrial cities [2.1–2.3].</td><td>Attlee&#39;s <strong>1945</strong> manifesto backed post-war council housing and slum clearance alongside Beveridge&#39;s plan for clean modern homes [2.2–2.3].</td></tr>
+<tr><td style="font-weight: 700;">4. Ignorance &amp; Idleness</td><td>1930s mass unemployment scarred industrial towns like Jarrow, while secondary schooling was limited for working-class pupils [2.2–2.3].</td><td>Labour backed full-employment policies, public ownership of mines/key industries, and better schooling to fight Ignorance and Idleness [2.2–2.3].</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>Overcoming Opposition</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>BMA doctors feared losing independence and income as state employees; Bevan allowed senior consultants to keep private beds and pay inside NHS hospitals (&#39;stuffed their mouths with gold&#39;).</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>Most Decisive Break</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The <strong>1948</strong> NHS made medical care free at the point of delivery for all citizens, while the National Assistance Act ended Victorian workhouses—together transforming lifelong security.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Voice 1</span>
+          <strong>Aneurin Bevan (1946)</strong>
+          <span class="recto-q-prompt">&mdash; Link Bevan&#39;s moral claim (&#39;No society can legitimately call itself civilised...&#39;) to [2.5] doctor resistance.</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Bevan framed free <strong>universal healthcare</strong> as a baseline mark of civilisation, yet still had to win over objecting BMA consultants by allowing private-bed pay.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Voice 2</span>
+          <strong>Sylvia Diggory (5 July 1948)</strong>
+          <span class="recto-q-prompt">&mdash; Notice why Bevan visited 13-year-old Sylvia Diggory in Manchester on day one [2.5].</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Treating Sylvia Diggory free on <strong>5 July 1948</strong> symbolised replacing charity and hospital bills with a universal citizen right.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Causal Explanation (2 PEEL Paragraphs)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Causal Explanation (2 PEEL Paragraphs)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain the importance of the Second World War and Labour’s 1945 victory for creating the Welfare State and the NHS.</div>
         </div>
-        <div class="stem-line">Explain the importance of the Second World War and Labour’s 1945 victory for creating the Welfare State and the NHS.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -292,21 +464,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did the Blitz and rationing create an expectation that post-war society must be fundamentally more equal?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 6–7</span>
         <span class="spec-pill">Enquiry 3 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 3: The Empire Windrush &amp; Caribbean Pioneers (1948–1959)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did the Windrush generation come to Britain, and what hostility did they face?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -318,56 +492,83 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1945–1948</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did post-war Britain urgently recruit workers from the Commonwealth?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Hundreds of thousands of British workers died in the war → left bombed streets, empty wards, and short-staffed garages</li><li>Coal mines, the new NHS, London Transport, and railways → urgently needed nurses, drivers, and engineers</li><li>British ministries advertised across the Caribbean, India, and Pakistan → invited citizens to help rebuild Britain</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1945–1948</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did post-war Britain urgently recruit workers from the Commonwealth?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Hundreds of thousands of British workers died in the war → left bombed streets, empty wards, and short-staffed garages</li><li>Coal mines, the new NHS, London Transport, and railways → urgently needed nurses, drivers, and engineers</li><li>British ministries advertised across the Caribbean, India, and Pakistan → invited citizens to help rebuild Britain</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1948</div></td>
-          <td style="width: 34%; font-weight: 700;">What legal rights did the British Nationality Act 1948 grant citizens?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Created Citizens of UK and colonies status → covered 800 million people across the Empire and Commonwealth</li><li>Granted unrestricted entry rights to Britain → let Commonwealth citizens live and work there permanently</li><li>Treated newcomers as equal British citizens with British passports → gave immediate voting rights in general elections</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1948</div></td>
+          <td style="width: 33%; font-weight: 700;">What legal rights did the British Nationality Act 1948 grant citizens?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Created Citizens of UK and colonies status → covered 800 million people across the Empire and <strong>Commonwealth</strong></li><li>Granted unrestricted entry rights to Britain → let <strong>Commonwealth</strong> citizens live and work there permanently</li><li>Treated newcomers as equal British citizens with British passports → gave immediate voting rights in general elections</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">22 June 1948</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was the arrival of HMT Empire Windrush in June 1948 a milestone?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>HMT Empire Windrush docked at Tilbury on 22 June 1948 → brought 492 Caribbean passengers answering labour shortages</li><li>Included RAF veteran Sam King alongside nurses, mechanics, and carpenters → helped staff British services</li><li>Lord Kitchener sang &quot;London is the place for me&quot; on camera → became a famous symbol of multicultural Britain</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">22 June 1948</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was the arrival of HMT Empire Windrush in June 1948 a milestone?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>HMT Empire Windrush docked at Tilbury on <strong>22 June 1948</strong> → brought 492 Caribbean passengers answering labour shortages</li><li>Included RAF veteran Sam King alongside nurses, mechanics, and carpenters → helped staff British services</li><li>Lord Kitchener sang &quot;London is the place for me&quot; on camera → became a famous symbol of multicultural Britain</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1950s</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Caribbean families use &quot;pardner&quot; schemes to beat housing bans?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Window cards reading &quot;No Blacks, No Dogs, No Irish&quot; barred tenants → pushed families into damp, crowded rooms</li><li>High-street banks routinely refused mortgages to Black buyers → blocked ordinary ways of buying a home</li><li>Neighbours paid weekly wages into trusted pardner funds → let one family after another buy a house outright</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1950s</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Caribbean families use &quot;pardner&quot; schemes to beat housing bans?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Window cards reading &quot;No Blacks, No Dogs, No Irish&quot; barred tenants → pushed families into damp, crowded rooms</li><li>High-street banks routinely refused mortgages to Black buyers → blocked ordinary ways of buying a home</li><li>Neighbours paid weekly wages into trusted pardner funds → let one family after another buy a house outright</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1958–1959</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Claudia Jones respond to the 1958 Notting Hill race riots?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>White Teddy Boy gangs attacked Black residents in Notting Hill → police often arrested residents defending their homes</li><li>Claudia Jones founded the West Indian Gazette in Brixton → gave Black Britons a strong public voice</li><li>Staged an indoor Caribbean Carnival at St Pancras Town Hall → answered street terror with public joy</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1958–1959</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Claudia Jones respond to the 1958 Notting Hill race riots?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>White Teddy Boy gangs attacked Black residents in Notting Hill → police often arrested residents defending their homes</li><li>Claudia Jones founded the West Indian Gazette in Brixton → gave Black Britons a strong public voice</li><li>Staged an indoor Caribbean Carnival at St Pancras Town Hall → answered street terror with public joy</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 7 &bull; Right-Page Enquiry Task Guide &bull; Windrush Britain: Hostility &amp; Exclusion vs Gradual Integration?</span>
-        <span class="tariff-chip">HISTORIANS’ DEBATE &amp; MANIFEST AUDIT</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 7 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">HISTORIANS’ DEBATE &amp; MANIFEST AUDIT</span>
+        </div>
+        <div class="stem-line">Test both historians against the 1948 Nationality Act, housing colour bar, pardner clubs, Notting Hill, and Claudia Jones.</div>
       </div>
       
-      <div class="stem-line">Windrush Britain: Hostility &amp; Exclusion vs Gradual Integration?</div>
-      <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 700;">Interpretation 1 • Post-Colonial History<div style="font-weight: 600; color: #475569; margin-top: 2px;">Peter Fryer, Staying Power (1984)</div></td><td>“The informal 1950s colour bar in housing, banking, and policing, followed by the 1958 Notting Hill attacks, proved deep British hostility that forced Caribbean pioneers into collective self-defence.”</td></tr>
-<tr><td style="width: 30%; font-weight: 700;">Interpretation 2 • Early 1960s Sociology<div style="font-weight: 600; color: #475569; margin-top: 2px;">Sheila Patterson, Dark Strangers (1963)</div></td><td>“Post-war Britain offered Commonwealth newcomers legal equality and steady public-service jobs where initial strangeness could gradually ease into social assimilation.”</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Claudia Jones (1959) &amp; Windrush Manifest (1948):</strong> “A people&#39;s art is the genesis of their freedom. In the face of the racial terror of Notting Hill, our answer must not be fear or retreat, but unity and cultural pride. This Carnival is our declaration to Britain that we are here to stay, that our art, our calypso, and our steel bands are an enduring gift to this country. We bring our Caribbean warmth to wash away the bitterness of hatred.”<div style="margin-top: 3px; font-weight: 700;">Prompt: How do Windrush passenger trades (QR) and Claudia Jones’s 1959 call for unity challenge the stereotypes described by Sheila Patterson?</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">My Core Argument: Which historian gives the more convincing verdict on the 1950s Windrush experience, and why?</div></div>
+      <div class="step1-caption">Step 1 • Historians’ Debate Scaffolder (1948–1959)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Dimension / Focus</th><th>Supports Fryer (Hostility)</th><th>Supports Patterson (Opportunity)</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Legal Rights &amp; Arrival</td><td>Informal exclusion in banking, landlords, and policing undercut equal paper rights as soon as Caribbean citizens settled in Britain [3.3–3.4].</td><td>The <strong>1948</strong> Nationality Act granted unrestricted entry, British passports, and voting rights; ministries actively recruited workers into the NHS, London Transport, and rail [3.1–3.3].</td></tr>
+<tr><td style="font-weight: 700;">Housing, Banks &amp; Streets</td><td>&#39;No Blacks, No Dogs, No Irish&#39; signs and bank mortgage bans forced families into damp slums; in <strong>1958</strong>, white Teddy Boy mobs attacked Black residents in Notting Hill [3.4–3.5].</td><td>Steady unionised jobs in buses, mines, and NHS wards—plus shared neighbourhoods over time—gave pioneers economic stability despite prejudice [3.1, 3.3].</td></tr>
+<tr><td style="font-weight: 700;">Community Response</td><td>Bank exclusion forced families to pool weekly wages in pardner clubs to buy homes outright, while police failures in <strong>1958</strong> forced self-defence and led Claudia Jones to launch the West Indian Gazette [3.4–3.5].</td><td>Pardner homeownership and Claudia Jones&#39;s <strong>1959</strong> St Pancras Carnival built lasting civic pride, culture, and multicultural roots in London [3.4–3.5].</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; My Core Argument: Which historian gives the more convincing verdict on the 1950s Windrush experience, and why?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Peter Fryer&#39;s account matches 1950s housing bans, mortgage refusals, and Notting Hill policing most closely, though <strong>1948</strong> Nationality Act rights and public-sector hiring explain why 492 Windrush pioneers and later arrivals chose Britain.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 2 • Claudia Jones (1959) &amp; Windrush Manifest (1948)</strong>
+          <span class="recto-q-prompt">&mdash; How do Windrush passenger trades (QR) and Claudia Jones’s 1959 call for unity challenge the stereotypes described by Sheila Patterson?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The manifest lists skilled mechanics, carpenters, nurses, and RAF veterans like Sam King with UK addresses, disproving claims that arrivals lacked skills or civic ties.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Evaluating Historical Interpretations (Balanced Judgement)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Evaluating Historical Interpretations (Balanced Judgement)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">How far do you agree with Peter Fryer’s view (Interpretation 1) that the 1950s Windrush Generation mainly faced hostility and exclusion in Britain?</div>
         </div>
-        <div class="stem-line">How far do you agree with Peter Fryer’s view (Interpretation 1) that the 1950s Windrush Generation mainly faced hostility and exclusion in Britain?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -407,21 +608,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why was Caribbean migration essential for the survival of the newly founded National Health Service?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–9</span>
         <span class="spec-pill">Enquiry 4 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 4: The 1963 Bristol Bus Boycott &amp; Race Relations Laws</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did the 1963 Bristol Bus Boycott help win Britain’s first Race Relations laws?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 8 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -433,56 +636,83 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1950s–1963</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Bristol buses ban Black crews in 1963 despite staff shortages?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Manager Ian Patey let Black and Asian staff clean garage pits → barred them from driver and conductor jobs</li><li>Local TGWU union leaders backed the ban → white crews feared losing overtime pay and threatened strikes</li><li>Managers kept the colour bar despite 200 staff vacancies → let buses fail to arrive rather than hire Black crews</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1950s–1963</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Bristol buses ban Black crews in 1963 despite staff shortages?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Manager Ian Patey let Black and Asian staff clean garage pits → barred them from driver and conductor jobs</li><li>Local TGWU union leaders backed the ban → white crews feared losing overtime pay and threatened strikes</li><li>Managers kept the colour bar despite 200 staff vacancies → let buses fail to arrive rather than hire Black crews</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April 1963</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Paul Stephenson and Guy Bailey prove the bus ban was racial?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Paul Stephenson arranged an application for qualified 18-year-old clerk Guy Bailey → won a conductor interview on merit</li><li>Stephenson rang to confirm and mentioned Bailey was West Indian → depot manager cancelled the interview at once</li><li>Stephenson handed this clear proof to local reporters → exposed the racial ban across Bristol newspapers</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April 1963</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Paul Stephenson and Guy Bailey prove the bus ban was racial?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Paul Stephenson arranged an application for qualified 18-year-old clerk Guy Bailey → won a conductor interview on merit</li><li>Stephenson rang to confirm and mentioned Bailey was West Indian → depot manager cancelled the interview at once</li><li>Stephenson handed this clear proof to local reporters → exposed the racial ban across Bristol newspapers</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May 1963</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the April 1963 bus boycott pressure the Bristol Omnibus Company?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>West Indian Development Council launched the boycott on 30 April 1963 → united 3,000 West Indians and white supporters</li><li>Thousands walked to work past empty red double-deckers → cut bus ticket revenue day after day</li><li>Modelled on the 1955 Montgomery Boycott → drew national media attention to British racism</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May 1963</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the April 1963 bus boycott pressure the Bristol Omnibus Company?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>West Indian Development Council launched the <strong>boycott</strong> on <strong>30 April 1963</strong> → united <strong>3,000</strong> West Indians and white supporters</li><li>Thousands walked to work past empty red double-deckers → cut bus ticket revenue day after day</li><li>Modelled on the <strong>1955</strong> Montgomery <strong>Boycott</strong> → drew national media attention to British racism</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Summer 1963</div></td>
-          <td style="width: 34%; font-weight: 700;">How did students, Tony Benn, and Harold Wilson back the bus boycott?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Hundreds of Bristol University students marched with banners → picketed the bus station with West Indian churches</li><li>Local MP Tony Benn backed the boycott → refused to share segregated union platforms</li><li>Labour leader Harold Wilson promised anti-racism laws in London → left bus bosses isolated</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Summer 1963</div></td>
+          <td style="width: 33%; font-weight: 700;">How did students, Tony Benn, and Harold Wilson back the bus boycott?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Hundreds of Bristol University students marched with banners → picketed the bus station with West Indian churches</li><li>Local MP Tony Benn backed the <strong>boycott</strong> → refused to share segregated union platforms</li><li>Labour leader Harold Wilson promised anti-racism laws in London → left bus bosses isolated</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1963–1968</div></td>
-          <td style="width: 34%; font-weight: 700;">What changes followed the end of the bus colour bar in August 1963?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After four months of lost fares, Bristol crews voted on 28 August 1963 → ended the hiring ban</li><li>Raghbir Singh became Bristol’s first non-white conductor in September → Jamaican-born Norman Samuels soon joined him</li><li>Sparked the 1965 and 1968 Race Relations Acts under Harold Wilson → outlawed racial discrimination across Britain</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1963–1968</div></td>
+          <td style="width: 33%; font-weight: 700;">What changes followed the end of the bus colour bar in August 1963?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After four months of lost fares, Bristol crews voted on <strong>28 August 1963</strong> → ended the hiring ban</li><li>Raghbir Singh became Bristol’s first non-white conductor in September → Jamaican-born Norman Samuels soon joined him</li><li>Sparked the <strong>1965</strong> and <strong>1968</strong> Race Relations Acts under Harold Wilson → outlawed racial <strong>discrimination</strong> across Britain</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 9 &bull; Right-Page Enquiry Task Guide &bull; How Did the 1963 Bristol Boycott Turn Local Protest Into National Law?</span>
-        <span class="tariff-chip">BLANK PROTEST MAP &amp; PRIMARY RECORD</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 9 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">BLANK PROTEST MAP &amp; PRIMARY RECORD</span>
+        </div>
+        <div class="stem-line">Map Bristol’s boycott onto Britain’s political geography and weigh why peaceful pressure forced national law.</div>
       </div>
       
-      <div class="stem-line">How Did the 1963 Bristol Boycott Turn Local Protest Into National Law?</div>
-      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">1. Bristol Street &amp; Bus Pressure</td><td>Who organised the boycott, and how did empty buses hit company profits?</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">2. National Reach &amp; Whitehall Law</td><td>How did students, MPs, and Harold Wilson turn August 1963 into the 1965 &amp; 1968 Acts?</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Written Questions (Paul Stephenson &amp; May 1963 March):</strong> “We are not asking for charity or special privilege. We are demanding the simple, fundamental right of every British citizen to apply for a job without being turned away because of the colour of his skin... We will refuse to ride their buses until every Bristolian is judged on merit alone.”</div>
+      <div class="step1-caption">Step 1 • Interactive Britain Protest Map (Bristol → Westminster)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Map Pin / Criterion</th><th>Expected Pupil Geography &amp; Evidence Key</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1. Bristol (Apr–Aug 1963)</td><td>After depot bosses cancelled Guy Bailey&#39;s interview once told he was West Indian, Paul Stephenson and the WIDC launched the <strong>30 April 1963</strong> bus <strong>boycott</strong> until 28 Aug.</td></tr>
+<tr><td style="font-weight: 700;">2. Bristol Students &amp; Tony Benn (May 1963)</td><td>Hundreds of Bristol University students marched on <strong>1 May 1963</strong> and picketed stations alongside churches while MP Tony Benn backed the <strong>boycott</strong> publicly.</td></tr>
+<tr><td style="font-weight: 700;">3. Westminster / London (1965 &amp; 1968 Acts)</td><td>Harold Wilson promised anti-racism legislation in London, passing the <strong>1965</strong> <strong>Race Relations Act</strong> and stronger <strong>1968</strong> Act banning job and housing discrimination.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>1. Bristol Street &amp; Bus Pressure</strong>
+          <span class="recto-q-prompt">&mdash; Who organised the boycott, and how did empty buses hit company profits?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>By demanding equal British citizenship rights and merit-based public-service hiring, Stephenson made racial bans appear un-British rather than a plea for charity.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>2. National Reach &amp; Whitehall Law</strong>
+          <span class="recto-q-prompt">&mdash; How did students, MPs, and Harold Wilson turn August 1963 into the 1965 &amp; 1968 Acts?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The <strong>1965</strong> Act outlawed <strong>discrimination</strong> in public places like pubs and buses, yet left jobs and housing uncovered—pushing Parliament in <strong>1968</strong> to ban workplace and housing colour bars.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Causal Explanation (2 PEEL Paragraphs)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Causal Explanation (2 PEEL Paragraphs)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain the importance of the 1963 Bristol Bus Boycott for ending workplace colour bars and winning Britain’s first Race Relations Acts.</div>
         </div>
-        <div class="stem-line">Explain the importance of the 1963 Bristol Bus Boycott for ending workplace colour bars and winning Britain’s first Race Relations Acts.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -517,21 +747,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why was racial discrimination in employment completely legal in Britain before 1965?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–13</span>
         <span class="spec-pill">Enquiry 5 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 5: Nuclear Fear, CND &amp; Cold War Culture in Britain (1952–1983)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did the threat of nuclear war spark protest and shape British life?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 12 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -543,59 +775,103 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1952–1957</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Britain test its own atomic and hydrogen bombs between 1952 and 1957?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Operation Hurricane in 1952 and Grapple in 1957 → made Britain the third nuclear power and guarded its prestige</li><li>Built atomic and megaton hydrogen bombs → aimed to deter any Soviet threat against Western Europe</li><li>Attlee and Churchill funded a British bomb → feared facing Soviet threats alone if America ever hesitated</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1952–1957</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Britain test its own atomic and hydrogen bombs between 1952 and 1957?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Operation Hurricane in <strong>1952</strong> and Grapple in <strong>1957</strong> → made Britain the third nuclear power and guarded its prestige</li><li>Built atomic and megaton hydrogen bombs → aimed to deter any Soviet threat against Western Europe</li><li>Attlee and Churchill funded a British bomb → feared facing Soviet threats alone if America ever hesitated</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Feb 1958</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was CND founded in 1958, and what did Gerald Holtom’s logo mean?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Designer Gerald Holtom drew straight lines inside a circle → combined naval semaphore letters N and D</li><li>CND adopted Holtom’s uncopyrighted badge in February 1958 → anyone could paint it, making it a global peace symbol</li><li>Bertrand Russell and Canon Collins warned of radioactive fallout → urged Britain to give up nuclear weapons alone</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Feb 1958</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was CND founded in 1958, and what did Gerald Holtom’s logo mean?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Designer Gerald Holtom drew straight lines inside a circle → combined naval semaphore letters N and D</li><li>CND adopted Holtom’s uncopyrighted badge in <strong>February 1958</strong> → anyone could paint it, making it a global peace symbol</li><li>Bertrand Russell and Canon Collins warned of radioactive fallout → urged Britain to give up nuclear weapons alone</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Easter 1958</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 52-mile Aldermaston March of 1958 inspire young protesters?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Walked 52 miles from London to Aldermaston over Easter 1958 → protested where Britain designed nuclear warheads</li><li>Students, pacifists, young families, and jazz bands braved freezing rain → grew each year into huge columns</li><li>Marching together forged a lively youth counter-culture → encouraged young Britons to question government secrecy</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Easter 1958</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 52-mile Aldermaston March of 1958 inspire young protesters?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Walked <strong>52 miles</strong> from London to Aldermaston over Easter <strong>1958</strong> → protested where Britain designed nuclear warheads</li><li>Students, pacifists, young families, and jazz bands braved freezing rain → grew each year into huge columns</li><li>Marching together forged a lively youth counter-culture → encouraged young Britons to question government secrecy</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1961–1970</div></td>
-          <td style="width: 34%; font-weight: 700;">What was the purpose of the secret 1961 York Cold War Bunker?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>One of twenty-nine secret Royal Observer Corps command centres → tracked nuclear blasts and fallout clouds</li><li>Metre-thick concrete, air filters, and tinned food → kept sixty volunteer officers working sealed for thirty days</li><li>Used Geiger counters and Perspex map boards → plotted deadly fallout drifting across northern England</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1961–1970</div></td>
+          <td style="width: 33%; font-weight: 700;">What was the purpose of the secret 1961 York Cold War Bunker?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>One of twenty-nine secret Royal Observer Corps command centres → tracked nuclear blasts and fallout clouds</li><li>Metre-thick concrete, air filters, and tinned food → kept sixty volunteer officers working sealed for thirty days</li><li>Used Geiger counters and Perspex map boards → plotted deadly fallout drifting across northern England</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1980–1983</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the 1980 Protect and Survive booklet spark Greenham protests?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>1980 Protect and Survive told families to stack wooden doors and mattresses → looked absurd against nuclear missiles</li><li>Historian E. P. Thompson replied with Protest and Survive → helped revive mass CND anti-nuclear marches</li><li>30,000 women linked hands around RAF Greenham Common in December 1982 → protested incoming US cruise missiles</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1980–1983</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the 1980 Protect and Survive booklet spark Greenham protests?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li><strong>1980</strong> Protect and Survive told families to stack wooden doors and mattresses → looked absurd against nuclear missiles</li><li>Historian E. P. Thompson replied with Protest and Survive → helped revive mass CND anti-nuclear marches</li><li><strong>30,000</strong> women linked hands around RAF Greenham Common in <strong>December 1982</strong> → protested incoming US cruise missiles</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 13 &bull; Right-Page Enquiry Task Guide &bull; When Did British Nuclear Fear &amp; Anti-War Protest Peak (1952–1983)?</span>
-        <span class="tariff-chip">LIVING ANXIETY &amp; PROTEST GRAPH</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">LIVING ANXIETY &amp; PROTEST GRAPH</span>
+        </div>
+        <div class="stem-line">Plot Britain’s nuclear tests, CND marches, Cold War bunkers, and Greenham Common across 0–10.</div>
       </div>
       
-      <div class="stem-line"></div>
-      <table class="level-table"><thead><tr><th>Stage Anchor</th><th>Living Graph Turning Point (ANXIETY &amp; PROTEST (0–10))</th></tr></thead><tbody><tr><td style="width: 24%; font-weight: 800;">1952–57</td><td>Hurricane &amp; Grapple Tests</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">Feb 1958</td><td>CND &amp; Peace Sign</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">Apr 1958</td><td>Aldermaston 52-Mile March</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">1961–70</td><td>York Bunker &amp; Warning</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">1980–83</td><td>Protect &amp; Greenham 30k</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Written Questions (State Civil Defence vs Mass Protest):</strong> </div>
+      <div class="step1-caption">Step 1 • Nuclear Anxiety &amp; Protest Graph Scaffolder</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Stage &amp; Turning Point</th><th>Expected Plot Score &amp; Justification</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1952–57 • Hurricane &amp; Grapple Tests</td><td>Suggested score 4/10: Secrets and testing (Hurricane <strong>1952</strong>, Grapple H-bomb <strong>1957</strong>) triggered early fallout warnings before mass street protest began.</td></tr>
+<tr><td style="font-weight: 700;">Feb 1958 • CND &amp; Peace Sign</td><td>Suggested score 6/10: Founding of CND in Feb <strong>1958</strong> and Holtom&#39;s semaphore N+D logo gave anti-nuclear protest a national voice and global badge.</td></tr>
+<tr><td style="font-weight: 700;">Apr 1958 • Aldermaston 52-Mile March</td><td>Suggested score 7/10: Thousands walked <strong>52 miles</strong> through freezing rain to Aldermaston, turning unilateral <strong>disarmament</strong> into a vibrant youth counter-culture.</td></tr>
+<tr><td style="font-weight: 700;">1961–70 • York Bunker &amp; Warning</td><td>Suggested score 6/10: State preparation peaked quietly underground (60 volunteers sealed for 30 days in metre-thick concrete bunkers tracking fallout) while marches eased.</td></tr>
+<tr><td style="font-weight: 700;">1980–83 • Protect &amp; Greenham 30k</td><td>Suggested score 10/10 (Peak Crisis): Absurd door-and-mattress shelter advice plus incoming US cruise missiles sparked mass CND revival and <strong>30,000</strong> women encircling Greenham Common (Dec <strong>1982</strong>).</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>Peak Turning Point</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span><strong>1980–83</strong> marked peak anxiety and protest because Protect and Survive looked hopeless against US cruise missiles, mobilising <strong>30,000</strong> women at RAF Greenham Common in Dec <strong>1982</strong>.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>York Bunker &amp; Limits of Protest</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The <strong>1961</strong> York bunker proves planners secretly expected catastrophic fallout while keeping public civil-defence simple; governments kept nuclear weapons for Cold War deterrence despite mass marches.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Voice 1</span>
+          <strong>UK Home Office (1980)</strong>
+          <span class="recto-q-prompt">&mdash; Read [5.5]: why did stacking heavy doors and earth-filled bags look futile against megaton missiles?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Telling families to hide under heavy doors for 14 days made nuclear war look survivable on paper yet exposed the lack of genuine civilian protection.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Voice 2</span>
+          <strong>E. P. Thompson (1980)</strong>
+          <span class="recto-q-prompt">&mdash; Contrast Thompson&#39;s warning of &#39;conditioning&#39; with the Home Office&#39;s practical checklist [5.5].</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Thompson exposed Protect and Survive as political reassurance that masked total devastation, helping ignite mass 1980s CND protests.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Judgement Essay (Agree, Disagree &amp; Verdict)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Judgement Essay (Agree, Disagree &amp; Verdict)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“The fear of nuclear war completely transformed British domestic life and popular culture during the Cold War.” How far do you agree? Explain your answer.</div>
         </div>
-        <div class="stem-line">“The fear of nuclear war completely transformed British domestic life and popular culture during the Cold War.” How far do you agree? Explain your answer.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -635,21 +911,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why was Britain uniquely vulnerable to Soviet nuclear missile strikes during the Cold War?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 14–15</span>
         <span class="spec-pill">Enquiry 6 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 6: Equal Pay, LGBTQ+, Unions &amp; Disability (1967–1995)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did grassroots protest win equal pay, LGBTQ+, union, and disability rights (1967–1995)?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 14 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 14 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -661,53 +939,102 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1968–1970</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1968 Ford Dagenham women’s strike win the Equal Pay Act 1970?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Managers paid them 15 per cent less than unskilled men</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1968–1970</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1968 Ford Dagenham women’s strike win the Equal Pay Act 1970?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Inside the loud sewing room at Ford Dagenham in <strong>June 1968</strong>, 187 female machinists stitched leather car seats</li><li>Led by Rose Boland and Lil O’Callaghan, the women walked out, halting British car output within days</li><li>Better still, the strike pushed Parliament to pass Castle’s Equal Pay Act <strong>1970</strong>, making unequal pay for equal work unlawful</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1967–1988</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1967 Act, 1972 Pride, and Section 28 affect gay rights?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Parliament’s Sexual Offences Act 1967 partly ended that ban for men over twenty-one in England and Wales</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1967–1988</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1967 Act, 1972 Pride, and Section 28 affect gay rights?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Private love still carried prison terms</li><li>Scotland kept its ban until <strong>1980</strong>, Northern Ireland until <strong>1982</strong>, and club raids went on</li><li>When the <strong>1988</strong> <strong>Section 28</strong> law barred councils from teaching positively about gay rights, protests sparked the launch of Stonewall in <strong>1989</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1976–1978</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Jayaben Desai’s Grunwick strike change British trade unions?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Paid low wages and bullied over forced overtime, Desai told managers: &quot;What you are running here is not a factory, it is a zoo</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1976–1978</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Jayaben Desai’s Grunwick strike change British trade unions?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>“What you are running here is not a factory, it is a zoo.” On a hot August day in <strong>1976</strong></li><li>Dubbed the Strikers in Saris, Desai’s small team stood firm outside the gates for nearly two years</li><li>Though Grunwick kept union bans, Desai reshaped how British unions backed Asian and women workers</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1984–1985</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did miners lose the 1984–85 strike yet forge new solidarity with LGSM?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Violent clashes between police and flying pickets shook Orgreave in June 1984</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1984–1985</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did miners lose the 1984–85 strike yet forge new solidarity with LGSM?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Over <strong>140,000</strong> coal miners launched a bitter year-long strike in <strong>March 1984</strong> against Prime Minister Margaret Thatcher’s plan to shut twenty pits</li><li>The strike also forged new bonds</li><li>In return, Welsh miners led London Pride in <strong>1985</strong> and backed gay rights inside Labour</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1990–1995</div></td>
-          <td style="width: 34%; font-weight: 700;">How did DAN protests force Parliament to pass the 1995 Disability Act?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Campaigners championed the social model of disability, arguing that society’s barriers disabled people—not their bodies</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1990–1995</div></td>
+          <td style="width: 33%; font-weight: 700;">How did DAN protests force Parliament to pass the 1995 Disability Act?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Steep bus steps and heavy office doors still shut wheelchair users out of public life in the 1990s</li><li>From <strong>1993</strong>, DAN protesters handcuffed wheelchairs to double-decker buses and blocked Whitehall traffic, chanting “Rights not charity” and “Piss on pity”</li><li>From Edwardian banners to Whitehall bus stops, ordinary Britons had proved rights were rarely gifted — they were won</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 15 &bull; Right-Page Enquiry Task Guide &bull; Busting Four Big Myths About British Rights &amp; Protest (1900–1995)</span>
-        <span class="tariff-chip">UNIT CAPSTONE • MYTH REFUTATION &amp; AGENCY</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 15 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">UNIT CAPSTONE • MYTH REFUTATION &amp; AGENCY</span>
+        </div>
+        <div class="stem-line">Draw evidence from Ford Dagenham, Pride, Grunwick, LGSM, and DAN to challenge sweeping myths.</div>
       </div>
-      <div class="stem-line">Draw evidence from Ford Dagenham, Pride, Grunwick, LGSM, and DAN to challenge sweeping myths.</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 3 • Jayaben Desai (1976) &amp; Islington Rally (1984):</strong> “What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips, others are lions who can bite your head off. We are those lions, Mr Manager!”<div style="margin-top: 3px; font-weight: 700;">Prompt: How do voices like Jayaben Desai (1976) and alliances such as LGSM (1984–85) prove solidarity widened British civil rights?</div></div>
       
+      <div class="step1-caption">Step 1 • Myth Refutation Scaffolder (1900–1995)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Public Myth</th><th>Archival Reality &amp; Proof Key</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Myth 1: “Once women won the vote in 1918, workplace pay equality soon followed automatically.”</td><td>False: fifty years after <strong>1918</strong>, Ford Dagenham sewing machinists were still paid 15% less than unskilled men in <strong>1968</strong>; their strike and Barbara Castle forced the Equal Pay Act <strong>1970</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Myth 2: “The 1967 Sexual Offences Act ended all legal discrimination against LGBTQ+ Britons.”</td><td>False: <strong>1967</strong> only partly decriminalised acts in private for men over 21 in England and Wales (not Scotland/NI or Armed Forces), sparking <strong>1972</strong> Pride and later resistance to Section 28 (<strong>1988</strong>).</td></tr>
+<tr><td style="font-weight: 700;">Myth 3: “British trade unions and minority or LGBTQ+ activists always campaigned separately.”</td><td>False: union members rallied behind South Asian women led by Jayaben Desai at Grunwick (<strong>1976–78</strong>), and Lesbians and Gays Support the Miners (LGSM) funded Welsh pit villages in <strong>1984–85</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Myth 4: “Disabled Britons received legal equality purely through medical charity from Westminster.”</td><td>False: Direct Action Network (DAN) activists blocked inaccessible buses and trains around the <strong>social model of disability</strong>, forcing Westminster to pass the Disability Discrimination Act <strong>1995</strong>.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Agency A</span>
+          <strong>Pressure From Below</strong>
+          <span class="recto-q-prompt">&mdash; Grassroots, worker, or community campaigns driving change:</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span><strong>1968</strong> Dagenham machinists&#39; strike; <strong>1972</strong> first London Pride march; <strong>1976–78</strong> Jayaben Desai&#39;s Grunwick pickets; 1984–85 LGSM pit-village fundraising; 1990s DAN bus/rail blockades.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Agency B</span>
+          <strong>Action From Above</strong>
+          <span class="recto-q-prompt">&mdash; Parliamentary, legal, or institutional reforms:</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Roy Jenkins &amp; <strong>1967</strong> Sexual Offences Act; Barbara Castle &amp; <strong>1970</strong> Equal Pay Act; <strong>1988</strong> Section 28 setback; 1995 Disability Discrimination Act.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verb</span>
+          <strong>Precision Verb Judgement</strong>
+          <span class="recto-q-prompt">&mdash; Which precision verb best captures how change happened, and why?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>&#39;forced&#39; or &#39;accelerated&#39; fits best: strikes, Pride marches, LGSM <strong>solidarity</strong>, and DAN blockades forced Westminster to turn campaigning into statute.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 3 • Jayaben Desai (1976) &amp; Islington Rally (1984)</strong>
+          <span class="recto-q-prompt">&mdash; How do voices like Jayaben Desai (1976) and alliances such as LGSM (1984–85) prove solidarity widened British civil rights?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Mutual support between South Asian women pickets, Welsh miners, and LGSM proved British civil rights advanced fastest when labour and minority movements joined forces.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Synoptic Judgement Essay (Agree, Disagree &amp; Verdict)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 16–17 &bull; Synoptic Judgement Essay (Agree, Disagree &amp; Verdict)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“Grassroots protest from ordinary people was the main driver of civil rights progress in Britain between 1900 and 1995.” How far do you agree? Explain your answer.</div>
         </div>
-        <div class="stem-line">“Grassroots protest from ordinary people was the main driver of civil rights progress in Britain between 1900 and 1995.” How far do you agree? Explain your answer.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -747,66 +1074,26 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did 187 sewing machinists hold disproportionate economic leverage over a huge factory?</div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      <div class="clue-box" style="margin-bottom: 10px;"><strong>Printed Centrefold / Visual Comparison Pages:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>p. 10:</strong> Look → Listen → Annotate: Festival of Britain Cover (1951)</li><li><strong>p. 11:</strong> Look → Listen → Compare: Bristol Boycott March (May 1963)</li></ul></div>
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
-          <td style="width: 34%; font-weight: 700;">Votes for Women: Suffragists, Suffragettes &amp; 1918</td>
-          <td>Millicent Fawcett united seventeen groups into the NUWSS in 1897 → built a peaceful union of over 50,000 Suffragists</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
-          <td style="width: 34%; font-weight: 700;">1945: Building the Welfare State &amp; The NHS</td>
-          <td>September 1939 evacuation moved 1.5 million mothers and children to villages → shocked wealthy rural hosts</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
-          <td style="width: 34%; font-weight: 700;">The Empire Windrush &amp; Caribbean Pioneers (1948–1959)</td>
-          <td>Hundreds of thousands of British workers died in the war → left bombed streets, empty wards, and short-staffed garages</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
-          <td style="width: 34%; font-weight: 700;">The 1963 Bristol Bus Boycott &amp; Race Relations Laws</td>
-          <td>Manager Ian Patey let Black and Asian staff clean garage pits → barred them from driver and conductor jobs</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
-          <td style="width: 34%; font-weight: 700;">Nuclear Fear, CND &amp; Cold War Culture in Britain (1952–1983)</td>
-          <td>Operation Hurricane in 1952 and Grapple in 1957 → made Britain the third nuclear power and guarded its prestige</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
-          <td style="width: 34%; font-weight: 700;">Equal Pay, LGBTQ+, Unions &amp; Disability (1967–1995)</td>
-          <td>Managers paid them 15 per cent less than unskilled men</td>
-        </tr></tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    HistoryStep &bull; Rights, Protest &amp; Post-War Britain Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>

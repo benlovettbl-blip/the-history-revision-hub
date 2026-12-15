@@ -1,0 +1,336 @@
+{
+  "unitId": "cold_war",
+  "version": "1.0",
+  "lessons": {
+    "lesson_1": {
+      "step1Heading": "Step 1 • How Did Two Wartime Allies Become Locked in Rivalry by 1945? (Teacher Answer Key)",
+      "tableCols": [
+        "Turning Point / Band",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1. 1917–18: Bolsheviks & Red–White War",
+          "Western powers backed anti-Bolshevik Whites (1918), while US capitalism and multi-party democracy clashed fundamentally with Soviet one-party state planning."
+        ],
+        [
+          "2. 1938–39: Munich & Nazi-Soviet Pact",
+          "Exclusion from Munich (1938) convinced Stalin the West steered Hitler east; Stalin’s 1939 pact splitting Poland stunned the West."
+        ],
+        [
+          "3. July–Aug 1945: US Atomic Monopoly",
+          "US nuclear monopoly gave Truman atomic leverage; Stalin viewed it as blackmail and rushed a Soviet bomb."
+        ],
+        [
+          "4. 1945: Bipolar Power Vacuum",
+          "Exhausted European empires left two superpowers facing each other across Europe, kept 'cold' only by mutual nuclear fear."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check",
+          "prompt": "What If Check: Suppose Britain and France had invited Stalin to Munich in 1938—how might pre-war Soviet mistrust have changed?",
+          "answer": "Inviting Stalin to Munich might have shown collective security against Hitler, reducing Stalin’s belief that the West wanted Germany to attack the USSR."
+        },
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Verdict: Which mattered more by 1945: opposite capitalist vs communist systems or Stalin’s atomic suspicion?",
+          "answer": "Opposite systems created chronic mistrust since 1917, but America’s 1945 atomic monopoly turned suspicion into an immediate survival race."
+        },
+        {
+          "code": "Source",
+          "label": "Step 2 • The 1946 Telegrams & Lenin Tour",
+          "prompt": "How do Kennan’s words explain why defeating Nazi Germany in 1945 immediately exposed deep ideological mistrust?",
+          "answer": "Only shared Nazi survival united the Allies; once Germany fell in 1945, Kennan argued Soviet ideology treated capitalist nations as permanent enemies."
+        }
+      ]
+    },
+    "lesson_2": {
+      "step1Heading": "Step 1 • Why Did Yalta Cooperation Collapse Into Rivalry at Potsdam? (Teacher Answer Key)",
+      "tableCols": [
+        "Flashpoint",
+        "Yalta Compromise (Feb 1945)",
+        "Potsdam Clash (July 1945)"
+      ],
+      "tableRows": [
+        [
+          "Big Three Leaders",
+          "Roosevelt (USA), Churchill (UK), and Stalin (USSR) maintained cordial wartime cooperation.",
+          "Truman replaced Roosevelt (died April 1945) and Attlee replaced Churchill midway—two leaders Stalin did not trust."
+        ],
+        [
+          "Poland & Borders",
+          "Agreed to a Polish buffer zone alongside free elections under the Declaration on Liberated Europe.",
+          "Stalin arrested 16 non-communist Polish leaders and imposed the communist Lublin government, breaking Yalta pledges."
+        ],
+        [
+          "Atomic Weaponry",
+          "No operational US bomb yet—Truman needed Soviet armies to join the war against Japan.",
+          "Trinity test succeeded 16 July; Truman boasted of an 'unusual weapon' on 24 July, convincing Stalin (who knew via spies) of US bullying."
+        ],
+        [
+          "German Reparations",
+          "Agreed to split Germany and Berlin into four occupation zones with broad promises of future reparations.",
+          "Stalin demanded $20bn ($10bn for USSR); Truman and Attlee feared a Weimar-style crash, so each took reparations from its own zone."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Q1",
+          "prompt": "",
+          "answer": "Watching Hiroshima prove America’s monopoly frightened Stalin—he saw atomic power as political coercion rather than a peace tool."
+        },
+        {
+          "code": "Q2",
+          "label": "Q2",
+          "prompt": "",
+          "answer": "Arresting 16 Polish leaders proved Stalin ignored Yalta’s election promises, while separate zonal reparations made Germany’s permanent split inevitable."
+        }
+      ]
+    },
+    "lesson_3": {
+      "step1Heading": "Step 1 • How Did Containment & the Berlin Airlift Lock Europe Into Two Armed Blocs? (Teacher Answer Key)",
+      "tableCols": [
+        "Map Pin / Criterion",
+        "Expected Pupil Geography & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "West Berlin (1948–49 Airlift)",
+          "Berlin: Stalin cut land/rail links on 24 June 1948; Operation Vittles flew 2.3 million tons over 324 days until May 1949."
+        ],
+        [
+          "FRG / West Germany (1949)",
+          "FRG (West Germany, 1949): Built from US/UK/French zones; joined NATO in 1955."
+        ],
+        [
+          "GDR / East Germany (1949)",
+          "GDR (East Germany, 1949): Soviet satellite state; joined Warsaw Pact in 1955."
+        ],
+        [
+          "Prague (Feb 1948 Coup)",
+          "Prague (Czechoslovakia, Feb 1948): Armed communist coup and Jan Masaryk’s death ended Eastern Europe’s last democracy."
+        ],
+        [
+          "Greece (1947 Truman Doctrine)",
+          "Greece (1947): US containment sent funds and arms to prevent communist victory when Britain ran out of cash."
+        ],
+        [
+          "Turkey (1947 Truman Doctrine)",
+          "Turkey (1947): Guarded Mediterranean sea lanes with $400m US aid alongside Greece."
+        ],
+        [
+          "1. Shade Two Alliances",
+          "NATO (Apr 1949): US, UK, France, Italy + FRG (1955). Warsaw Pact (1955): USSR, Poland, GDR, Czechoslovakia, Hungary, Romania, Bulgaria."
+        ],
+        [
+          "2. Pin Containment Zones",
+          "Greece & Turkey (Truman Doctrine 1947); Prague (Feb 1948 communist coup); West Berlin (324-day airlift 1948–49)."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "1. Shade Two Alliances",
+          "prompt": "Mark NATO states (1949/55) vs Warsaw Pact satellite states (1955).",
+          "answer": "Abandoning West Berlin would shatter Western European faith in US containment, making neighbouring democracies fear Moscow could take them next."
+        },
+        {
+          "code": "Q2",
+          "label": "2. Pin Containment Zones",
+          "prompt": "Locate Greece, Turkey, Prague (1948), and blockaded West Berlin.",
+          "answer": "Beating the blockade sped up creating FRG and GDR in 1949 and NATO in April 1949; when West Germany joined NATO in 1955, Moscow formed the Warsaw Pact."
+        }
+      ]
+    },
+    "lesson_4": {
+      "step1Heading": "Step 1 • How Close Did October 1962 Push Humanity to Nuclear War? (Teacher Answer Key)",
+      "tableCols": [
+        "Stage & Turning Point",
+        "Expected Plot Score & Justification"
+      ],
+      "tableRows": [
+        [
+          "1959 Castro Rule",
+          "Score ~3: Diplomatic split and US trade embargo pushed Castro toward Soviet oil and arms."
+        ],
+        [
+          "Apr 61 Bay of Pigs",
+          "Score ~5: Humiliated Kennedy and convinced Castro he needed Soviet nuclear protection."
+        ],
+        [
+          "14 Oct U-2 Photos",
+          "Score ~7: Secret ExComm meetings began as chiefs demanded air strikes."
+        ],
+        [
+          "22 Oct Navy Blockade",
+          "Score ~9: Soviet ships sailed toward US warships while both sides armed nuclear bombers."
+        ],
+        [
+          "27 Oct Black Saturday",
+          "Score 10 (Peak Brink): Vasili Arkhipov refused torpedo launch aboard B-59 as secret talks struck a deal."
+        ],
+        [
+          "1963 Hotline & Test Ban",
+          "Score ~3: June 1963 Moscow–Washington Hotline and Aug 1963 Partial Test Ban Treaty."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Q1",
+          "prompt": "",
+          "answer": "Castro urged Khrushchev to strike if invaded, whereas second officer Vasili Arkhipov blocked B-59’s nuclear torpedo launch on 27 October—preventing nuclear war."
+        },
+        {
+          "code": "Q2",
+          "label": "Q2",
+          "prompt": "",
+          "answer": "Quarantine avoided immediate shooting, buying time for Robert Kennedy’s secret pledge to remove US Jupiter missiles from Turkey—leading to the 1963 Hotline."
+        }
+      ]
+    },
+    "lesson_5": {
+      "step1Heading": "Step 1 • Why Did US Firepower Halt in Korea and Fail in Vietnam? (Teacher Answer Key)",
+      "tableCols": [
+        "Map Pin / Criterion",
+        "Expected Pupil Geography & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "Beijing / PRC (Oct 1949)",
+          "PRC (Oct 1949): Mao’s victory triggered US NSC-68 defence spending and Domino Theory fears."
+        ],
+        [
+          "38th Parallel & Seoul",
+          "38th Parallel / Seoul: North invaded June 1950; 3 million died before armistice froze the border in 1953."
+        ],
+        [
+          "Inchon Landing (Sept 1950)",
+          "Inchon (Sept 1950): MacArthur’s surprise sea landing cut off North Korean forces—before China counter-attacked."
+        ],
+        [
+          "Dien Bien Phu (May 1954)",
+          "Dien Bien Phu (May 1954): Viet Minh victory forced French exit and the Geneva division at the 17th Parallel."
+        ],
+        [
+          "17th Parallel (1954 Split)",
+          "17th Parallel (1954): Geneva Accords split Vietnam pending elections that America feared Ho would win."
+        ],
+        [
+          "Saigon & Cu Chi Tunnels",
+          "Saigon & Cu Chi: Guerrillas survived bombing in 250km tunnels; Tet (1968) shattered US support and Saigon fell in 1975."
+        ],
+        [
+          "1. Shade & Divide",
+          "Communist: USSR, PRC (1949), N. Korea, N. Vietnam. US-backed: S. Korea, S. Vietnam, Japan, Taiwan, Thailand, Philippines."
+        ],
+        [
+          "2. Trace Asymmetric Trails",
+          "Inchon was a sudden conventional sea strike; the Ho Chi Minh Trail hid supplies under jungle canopy through Laos and Cambodia."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "1. Shade & Divide",
+          "prompt": "Contrast communist Norths with US-backed South Korea & South Vietnam.",
+          "answer": "Her diary shows heavy bombing and Agent Orange angered rural families and strengthened local nationalism rather than breaking willpower."
+        },
+        {
+          "code": "Q2",
+          "label": "2. Trace Asymmetric Trails",
+          "prompt": "Draw MacArthur’s Inchon sea strike and the inland Ho Chi Minh Trail.",
+          "answer": "Korea had open battlefronts where UN troops held the 38th Parallel, whereas Vietnam’s jungle tunnels, Tet 1968 TV shock, and anti-war protests forced a total US exit by 1975."
+        }
+      ]
+    },
+    "lesson_6": {
+      "step1Heading": "Step 1 • Did Outside Pressure or Inside Decay Break the Soviet Union? (Teacher Answer Key)",
+      "tableCols": [
+        "Force at Work",
+        "How It Undermined Moscow’s Control",
+        "Exact Names, Dates & Proof"
+      ],
+      "tableRows": [
+        [
+          "1. Arms & Stagnation",
+          "Brezhnev’s economy lagged behind Western tech; Afghanistan bled troops for 10 years, and 'Star Wars' crushed Soviet budgets.",
+          "Dec 1979 Afghanistan invasion (10-year war vs US-armed mujahideen); weapons swallowed ~25% of Soviet wealth; Reagan’s 1980s 'Star Wars'."
+        ],
+        [
+          "2. Gorbachev Reforms",
+          "Glasnost freed critics; Perestroika disrupted supplies; scrapping the Brezhnev Doctrine ended fear of Soviet tank intervention.",
+          "1985 Glasnost (openness) & Perestroika (restructuring); Sinatra Doctrine replaced the 1968 Brezhnev Doctrine."
+        ],
+        [
+          "3. Citizen Protests",
+          "Showed peaceful strikes and mass protests could overturn communist governments once Soviet tanks stayed away.",
+          "Solidarity (Lech Wałęsa, June 1989); Hungary opened Austria border (Sept 1989); Schabowski’s 9 Nov 1989 TV blunder opened the Berlin Wall."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "debate_0",
+          "label": "debate_0",
+          "prompt": "",
+          "answer": "Gorbachev refused to repeat 1956/1968 tank crackdowns; peaceful 'No violence!' discipline left troops no excuse to shoot."
+        },
+        {
+          "code": "debate_1",
+          "label": "debate_1",
+          "prompt": "",
+          "answer": "1989 freed satellite states, yet the USSR still existed until hardliners’ failed August 1991 coup and Yeltsin’s defence broke all 15 republics apart on 25 Dec 1991."
+        },
+        {
+          "code": "Source",
+          "label": "Step 2 • Checkpoint Charlie Tour & Collapse Verdict",
+          "prompt": "Weighing Brezhnev’s stagnation, Reagan’s Star Wars, and Gorbachev’s Sinatra Doctrine: what broke Moscow’s empire first?",
+          "answer": "Internal stagnation and Afghanistan hollowed out Soviet strength first; Reagan’s arms race sped up the cash crisis, and Gorbachev’s 'no tanks' policy let citizen protests finish it."
+        }
+      ]
+    },
+    "lesson_7": {
+      "step1Heading": "Step 1 • Should Historians Call 1945–1991 a “Long Peace”? (Teacher Answer Key)",
+      "tableCols": [
+        "Audit Lens",
+        "View A • A European “Long Peace”",
+        "View B • A Hot Global Cold War"
+      ],
+      "tableRows": [
+        [
+          "Core Claim",
+          "NATO and Warsaw Pact armies faced each other for 46 years without a direct US–Soviet shooting war in Berlin or Central Europe.",
+          "MAD spared Western capitals from war, yet East Europeans lived under Stasi surveillance, secret police, and border walls."
+        ],
+        [
+          "Tone & Loaded Words",
+          "Superpowers avoided direct nuclear clashes with each other even during regional crises.",
+          "20+ million died in proxy wars (3m Korea, 2m+ Vietnam, Congo, Angola) plus CIA coups in Iran (1953) & Guatemala (1954)."
+        ],
+        [
+          "Facts Omitted",
+          "Sputnik 1 (1957), Gagarin (1961), and Apollo 11 (1969) turned superpower rivalry into technological prestige.",
+          "Rockets carried nuclear warheads while home bunker manuals and atmospheric tests spread radiation and atomic fear worldwide."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Factor Weighing",
+          "prompt": "Tick your final historical verdict before answering below:",
+          "answer": "'Safe North, Deadly Global South' (or 'Misleading Eurocentric Myth') best fits: nuclear deterrence kept Europe cold while killing 20+ million across Asia, Africa, and Latin America."
+        },
+        {
+          "code": "Source",
+          "label": "Step 2 • Marshall Islands Petition to the UN & Civil Defence Tour",
+          "prompt": "How does this Pacific petition challenge the claim that 1950s nuclear deterrence kept humanity peacefully safe?",
+          "answer": "Even in 'peacetime', US H-bomb tests poisoned Marshallese islanders with radioactive fallout—proving deterrence harmed Pacific peoples directly."
+        }
+      ]
+    }
+  }
+}

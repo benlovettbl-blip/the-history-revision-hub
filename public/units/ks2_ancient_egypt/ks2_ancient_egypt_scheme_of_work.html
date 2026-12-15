@@ -1,64 +1,106 @@
-<!DOCTYPE html>
-<html lang="en-GB">
-<head>
+<!DOCTYPE html><html lang="en-GB"><head>
   <meta charset="UTF-8">
   <title>KS2 Ancient Egypt • Walk-In Teacher Guide &amp; 6-Lesson Scheme of Work</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&amp;family=Inter:wght@400;600;700;800&amp;family=Lora:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
   <style>
+    :root { --ink: #0f172a; --muted: #475569; --accent: #92400e; --dark: #451a03; --gold: #f59e0b; }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     @page { size: 210mm 297mm; margin: 0; }
-    body { background: #cbd5e1; font-family: 'Inter', sans-serif; color: #0f172a; display: flex; flex-direction: column; align-items: center; }
-    .screen-toolbar { width: 100%; background: #0f172a; color: #fff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f59e0b; position: sticky; top: 0; z-index: 50; }
-    .screen-toolbar a, .screen-toolbar button { background: #92400e; color: #fff; border: 1px solid #fbbf24; padding: 5px 12px; border-radius: 5px; font-size: 8.5pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px; }
-    .sow-page { width: 210mm; height: 297mm; max-height: 297mm; background: #fff; margin: 8mm auto; padding: 9.5mm 11.5mm; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; page-break-after: always; break-after: page; box-shadow: 0 8px 24px rgba(15,23,42,0.15); }
-    @media print { body { background: #fff; } .screen-toolbar { display: none !important; } .sow-page { margin: 0; box-shadow: none !important; } .sow-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; } }
-    .sow-head { display: flex; justify-content: space-between; border-bottom: 1.5px solid #92400e; padding-bottom: 1.6mm; margin-bottom: 2.2mm; font-size: 7.4pt; font-weight: 800; color: #92400e; text-transform: uppercase; }
-    .sow-foot { display: flex; justify-content: space-between; border-top: 1px solid #cbd5e1; padding-top: 1.6mm; margin-top: 2.2mm; font-size: 7.4pt; color: #64748b; font-weight: 600; }
-    .sow-pill { background: #92400e; color: #fff; padding: 1.5px 8px; border-radius: 3px; font-weight: 800; }
-    .panel { border: 1.2px solid #cbd5e1; border-left: 4px solid #92400e; border-radius: 5px; padding: 3mm 3.8mm; background: #f8fafc; }
-    .panel h3 { font-size: 8.8pt; font-weight: 800; margin-bottom: 1mm; color: #451a03; }
-    .panel p, .panel li { font-size: 7.8pt; line-height: 1.35; color: #1e293b; }
-    .panel ul { padding-left: 4.5mm; }
+    body { background: #cbd5e1; font-family: 'Inter', system-ui, sans-serif; color: var(--ink); display: flex; flex-direction: column; align-items: center; }
+    .screen-toolbar { width: 100%; background: #0f172a; color: #ffffff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 50; }
+    .screen-toolbar a, .screen-toolbar button { background: var(--accent); color: #ffffff; border: 1px solid var(--gold); padding: 5px 12px; border-radius: 5px; font-size: 8.5pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px; }
+    .sow-page { --s: 1; width: 210mm; height: 297mm; max-height: 297mm; background: #ffffff; margin: 8mm auto; padding: 8.5mm 11mm 8mm 11mm; display: flex; flex-direction: column; justify-content: flex-start; overflow: hidden; page-break-after: always; break-after: page; box-shadow: 0 8px 24px rgba(15,23,42,0.15); }
+    @media print { body { background: #ffffff; } .screen-toolbar { display: none !important; } .sow-page { margin: 0; box-shadow: none !important; } .sow-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; } }
+    .sow-head { display: flex; justify-content: space-between; border-bottom: 1.5px solid var(--accent); padding-bottom: 1.5mm; margin-bottom: calc(3.0mm * var(--s)); font-size: 8.2pt; font-weight: 800; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; flex-shrink: 0; }
+    .sow-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #cbd5e1; padding-top: 1.6mm; margin-top: auto; font-size: 8pt; color: #64748b; font-weight: 600; flex-shrink: 0; }
+    .sow-pill { background: var(--accent); color: #ffffff; padding: 1.5px 8px; border-radius: 3px; font-weight: 800; }
+    .banner { background: linear-gradient(135deg, var(--dark) 0%, var(--accent) 100%); color: #ffffff; border-radius: 6px; padding: calc(5.2mm * var(--s)) 6.5mm; border-bottom: 3px solid var(--gold); }
+    .banner h1 { font-family: 'Cinzel', serif; font-size: calc(16.2pt * var(--s)); font-weight: 900; margin: calc(1.3mm * var(--s)) 0; }
+    .banner p { font-family: 'Lora', serif; font-style: italic; font-size: calc(9.8pt * var(--s)); color: #fef3c7; }
+    .panel { border: 1.2px solid #cbd5e1; border-left: 4px solid var(--accent); border-radius: 5px; padding: calc(3.8mm * var(--s)) 4.6mm; background: #f8fafc; }
+    .panel.green { border-left-color: #15803d; background: #f0fdf4; }
+    .panel.amber { border-left-color: #b45309; background: #fffbeb; }
+    .panel.blue { border-left-color: #1d4ed8; background: #eff6ff; }
+    .panel h3 { font-size: calc(10.6pt * var(--s)); font-weight: 800; margin-bottom: calc(1.6mm * var(--s)); color: var(--ink); }
+    .panel p, .panel li { font-size: calc(9.6pt * var(--s)); line-height: 1.44; color: #1e293b; }
+    .panel ul { padding-left: 4.8mm; }
+    .panel li + li { margin-top: calc(1.0mm * var(--s)); }
+    .p1-stack, .p2-stack, .p6-stack { flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: calc(4.8mm * var(--s)); }
+    .qs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: calc(1.8mm * var(--s)); }
+    .qs-card { background: #ffffff; border: 1px solid #cbd5e1; border-top: 3px solid var(--accent); border-radius: 5px; padding: calc(3.0mm * var(--s)) 3.4mm; }
+    .qs-card.amber { border-top-color: #d97706; }
+    .qs-card.green { border-top-color: #059669; }
+    .qs-title { font-size: calc(9.0pt * var(--s)); font-weight: 800; color: var(--ink); margin-bottom: calc(1.1mm * var(--s)); text-transform: uppercase; letter-spacing: 0.03em; }
+    .qs-card p { font-size: calc(9.2pt * var(--s)); line-height: 1.38; color: #334155; }
+    .overview-table { width: 100%; border-collapse: collapse; font-size: calc(9.8pt * var(--s)); line-height: 1.38; }
+    .overview-table th { background: #0f172a; color: #ffffff; padding: calc(3.0mm * var(--s)) 2.6mm; text-align: left; font-size: calc(9.2pt * var(--s)); }
+    .overview-table td { border-bottom: 1px solid #cbd5e1; padding: calc(3.6mm * var(--s)) 2.6mm; vertical-align: top; }
+    .overview-table tr:nth-child(even) td { background: #f8fafc; }
+    .sow-pair-stack { flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: calc(5.4mm * var(--s)); }
+    .sow-card { border: 1.2px solid #cbd5e1; border-top: 3.5px solid var(--accent); border-radius: 5px; padding: calc(3.6mm * var(--s)) 4.2mm; background: #ffffff; flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: calc(2.4mm * var(--s)); }
+    .sow-card-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #e2e8f0; padding-bottom: calc(1.2mm * var(--s)); gap: 6px; }
+    .sow-num { background: var(--accent); color: #ffffff; font-size: calc(8.4pt * var(--s)); font-weight: 800; padding: 1.5px 6px; border-radius: 3px; margin-right: 5px; display: inline-block; }
+    .sow-title { font-size: calc(10.8pt * var(--s)); font-weight: 800; color: var(--ink); }
+    .sow-ref { font-size: calc(8.4pt * var(--s)); font-weight: 700; color: #b45309; white-space: nowrap; }
+    .sow-eq { font-family: 'Lora', serif; font-size: calc(9.6pt * var(--s)); line-height: 1.32; color: var(--accent); background: #fffbeb; padding: calc(1.6mm * var(--s)) 2.6mm; border-radius: 3px; }
+    .sow-primer { background: #fdfbf7; border: 1px solid #fde68a; border-left: 3.5px solid #d97706; border-radius: 4px; padding: calc(2.0mm * var(--s)) 2.8mm; font-size: calc(9.4pt * var(--s)); line-height: 1.36; color: #1e293b; }
+    .sow-plan-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 2.6mm; }
+    .sow-step { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: calc(1.9mm * var(--s)) 2.6mm; font-size: calc(9.2pt * var(--s)); line-height: 1.34; color: #0f172a; }
+    .sow-step ul { padding-left: 4.2mm; margin-top: calc(0.8mm * var(--s)); }
+    .sow-step li + li { margin-top: calc(0.6mm * var(--s)); }
+    .listen-for { color: #065f46; font-weight: 600; margin-top: calc(0.8mm * var(--s)); }
+    .sow-wagoll { background: #f8fafc; border-top: 1px dashed #cbd5e1; padding: calc(1.9mm * var(--s)) 2.6mm calc(0.6mm * var(--s)) 2.6mm; font-size: calc(9.2pt * var(--s)); line-height: 1.35; color: #0f172a; }
   </style>
 </head>
 <body>
   <div class="screen-toolbar">
     <div style="font-size:9pt;font-weight:700;">KS2 Ancient Egypt • Walk-In Teacher Guide &amp; 6-Lesson SOW</div>
     <div>
-      <a href="/?view=lessons&unit=ks2_ancient_egypt">← Back to Unit Hub</a>
-      <a href="/pdfs/ks2_ancient_egypt_scheme_of_work.pdf" download>⬇ Download PDF</a>
+      <a href="/?view=lessons&amp;unit=ks2_ancient_egypt">← Back to Unit Hub</a>
+      <a href="/pdfs/ks2_ancient_egypt_scheme_of_work.pdf" download="">⬇ Download PDF</a>
       <button onclick="window.print()">🖨 Print Teacher Guide</button>
     </div>
   </div>
 
-  <!-- PAGE 1: OVERVIEW & UNIVERSAL SCAFFOLDING -->
-  <div class="sow-page">
-    <div style="background:linear-gradient(135deg,#451a03 0%,#92400e 100%); color:#fff; border-radius:6px; padding:4.8mm 6mm; border-bottom:3px solid #f59e0b;">
-      <div style="font-size:7.4pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.08em;">Key Stage 2 Primary History • Walk-In Planning Pack</div>
-      <h1 style="font-family:'Cinzel',serif; font-size:14.6pt; margin:1.2mm 0;">ANCIENT EGYPT: TEACHER GUIDE &amp; SOW</h1>
-      <p style="font-family:'Lora',serif; font-style:italic; font-size:8.8pt; color:#fef3c7;">6 Modular 3-Act Enquiries • The River Nile, Pyramids, Pharaohs &amp; The Afterlife (c. 3100 – 30 BC) • 100% Commercially Cleared Sources</p>
-    </div>
+  <!-- PAGE 1: OVERVIEW & DESK SETUP -->
+  <div class="sow-page" data-fit-scale="1.280" data-fill-pct="85" style="--s: 1.280;">
+    <div class="p1-stack">
+      <div class="banner">
+        <div style="font-size:8pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.08em;">Key Stage 2 Primary History • Walk-In Planning Pack</div>
+        <h1>ANCIENT EGYPT: TEACHER GUIDE &amp; SOW</h1>
+        <p>6 Modular 3-Act Enquiries • The River Nile, Pyramids, Pharaohs &amp; The Afterlife (c. 3100 – 30 BC) • 100% Commercially Cleared Sources</p>
+      </div>
 
-    <div class="panel">
-      <h3>1. Statutory National Curriculum Alignment</h3>
-      <p>Fulfils the statutory DfE Key Stage 2 ancient civilisations overview AND in-depth study: <em>“The achievements of the earliest civilisations — an overview of where and when the first civilisations appeared and a depth study of Ancient Egypt”</em>.</p>
-    </div>
+      <div class="panel">
+        <h3>1. Statutory National Curriculum Alignment</h3>
+        <p>Fulfils the statutory DfE Key Stage 2 ancient civilisations overview AND in-depth study: <em>“The achievements of the earliest civilisations — an overview of where and when the first civilisations appeared and a depth study of Ancient Egypt”</em>.</p>
+      </div>
 
-    <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
-      <h3>2. Universal Single-Tier Historian Scaffolding Across Key Stage 2</h3>
-      <ul>
-        <li><strong>Phonetic Vocabulary &amp; Clear Primary Prose:</strong> Every enquiry opens with phonetic <strong>Syllable Key Words</strong> so every pupil can pronounce and use specialist historical terms confidently.</li>
-        <li><strong>One Universal Scaffold for All Pupils:</strong> Every extended writing task provides <strong>1 universal Sentence Starter</strong> and <strong>1 Historian Word Bank</strong>, paired with an aspirational <strong>Model Historian Answer (WAGOLL)</strong> for whole-class feedback.</li>
-      </ul>
-    </div>
+      <div class="panel green">
+        <h3>2. Universal Single-Tier Historian Scaffolding Across Key Stage 2</h3>
+        <ul>
+          <li><strong>Phonetic Vocabulary &amp; Clear Primary Prose:</strong> Every enquiry opens with phonetic <strong>Syllable Key Words</strong> so every pupil can pronounce and use specialist historical terms confidently.</li>
+          <li><strong>One Universal Scaffold for All Pupils:</strong> Every extended writing task provides <strong>1 universal Sentence Starter</strong> and <strong>1 Historian Word Bank</strong>, paired with an aspirational <strong>Model Historian Answer (WAGOLL)</strong> for whole-class feedback.</li>
+        </ul>
+      </div>
 
-    <div class="panel" style="border-left-color:#b45309; background:#fffbeb;">
-      <h3>3. Complete Print &amp; Digital Classroom Suite</h3>
-      <ul>
-        <li><strong>16-Page Illustrated Classroom Textbook:</strong> Reusable illustrated reading book (4 folded A3 sheets).</li>
-        <li><strong>16-Page Master Pupil Workbook OR 6 Standalone 2-Page A4 Worksheets:</strong> Generous primary ruled lines.</li>
-        <li><strong>4-Page Retrieval Companion (24 Questions) + Interactive Chronology Slider &amp; Oracy Arena.</strong></li>
-      </ul>
+      <div class="panel amber">
+        <h3>3. Quick-Start Classroom Setup &amp; Reprographics Checklist</h3>
+        <div class="qs-grid">
+          <div class="qs-card">
+            <div class="qs-title">1. Print for Pupils</div>
+            <p><strong>16-Page Illustrated Textbook</strong> (4 folded A3 sheets) + <strong>16-Page Illustrated Workbook</strong> (or 6 loose L01–L06 sheets) &amp; <strong>4p Retrieval Pack</strong>.</p>
+          </div>
+          <div class="qs-card amber">
+            <div class="qs-title">2. Your Answer Book</div>
+            <p>Keep the <strong>Illustrated Teacher Copy</strong> on your desk for full <strong>Tasks 1–5 answers &amp; WAGOLLs</strong>, alongside this Guide’s <strong>Listen For</strong> cues and Page 6 key.</p>
+          </div>
+          <div class="qs-card green">
+            <div class="qs-title">3. On the Whiteboard</div>
+            <p>Open <strong>HistoryStep</strong> for Studio Read-Aloud audio, <strong>Guided Source Tours</strong>, the interactive <strong>Chronology Slider</strong>, and the <strong>Oracy Arena</strong>.</p>
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="sow-foot">
@@ -68,67 +110,89 @@
   </div>
 
   <!-- PAGE 2: 6-ENQUIRY SEQUENCE AT A GLANCE -->
-  <div class="sow-page">
+  <div class="sow-page" data-fit-scale="1.190" data-fill-pct="97" style="--s: 1.190;">
     <div class="sow-head">
       <span>6-ENQUIRY SEQUENCE AT A GLANCE</span>
       <span>CHRONOLOGICAL &amp; REPROGRAPHICS MAP</span>
     </div>
-    <table style="width:100%; border-collapse:collapse; font-size:8pt; flex:1;">
-      <thead>
-        <tr style="background:#0f172a; color:#fff;">
-          <th style="padding:2.4mm; text-align:left; width:13mm;">No.</th>
-          <th style="padding:2.4mm; text-align:left; width:29mm;">Period</th>
-          <th style="padding:2.4mm; text-align:left; width:48mm;">Enquiry Title</th>
-          <th style="padding:2.4mm; text-align:left;">Central Enquiry Question</th>
-          <th style="padding:2.4mm; text-align:left; width:35mm;">Print Pages</th>
-        </tr>
-      </thead>
-      <tbody>
-        
-          <tr style="border-bottom:1px solid #cbd5e1; background:#fff;">
-            <td style="padding:2.5mm;"><strong>L01</strong></td>
-            <td style="padding:2.5mm;">c.3500–2700 BC</td>
-            <td style="padding:2.5mm;"><strong>Four River Cradles &amp; The Gift of the Nile (c. 3500–2700 BC)</strong></td>
-            <td style="padding:2.5mm;">Why did Ancient Egypt grow so strong beside the River Nile?</td>
-            <td style="padding:2.5mm;">TB pp.2–3 • WB pp.3–4</td>
+
+    <div class="p2-stack">
+      <table class="overview-table">
+        <thead>
+          <tr>
+            <th style="width:13mm;">No.</th>
+            <th style="width:28mm;">Period</th>
+            <th style="width:48mm;">Enquiry Title</th>
+            <th>Central Enquiry Question</th>
+            <th style="width:37mm;">Print Pages</th>
           </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#f8fafc;">
-            <td style="padding:2.5mm;"><strong>L02</strong></td>
-            <td style="padding:2.5mm;">c.2670–2490 BC</td>
-            <td style="padding:2.5mm;"><strong>Pyramids of Giza &amp; The Great Sphinx (c. 2670–2500 BC)</strong></td>
-            <td style="padding:2.5mm;">How and why did Egyptians build the giant Pyramids of Giza?</td>
-            <td style="padding:2.5mm;">TB pp.4–5 • WB pp.5–6</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#fff;">
-            <td style="padding:2.5mm;"><strong>L03</strong></td>
-            <td style="padding:2.5mm;">c.3100–196 BC</td>
-            <td style="padding:2.5mm;"><strong>Scribes, Hieroglyphs &amp; Everyday Life (c. 2500–1200 BC)</strong></td>
-            <td style="padding:2.5mm;">What was daily life like in Egypt—and how were hieroglyphs cracked?</td>
-            <td style="padding:2.5mm;">TB pp.6–7 • WB pp.7–8</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#f8fafc;">
-            <td style="padding:2.5mm;"><strong>L04</strong></td>
-            <td style="padding:2.5mm;">c.2600–1070 BC</td>
-            <td style="padding:2.5mm;"><strong>Gods, Mummies &amp; Weighing the Heart (c. 2000–1000 BC)</strong></td>
-            <td style="padding:2.5mm;">Why did Ancient Egyptians make mummies for the afterlife?</td>
-            <td style="padding:2.5mm;">TB pp.8–9 • WB pp.9–10</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#fff;">
-            <td style="padding:2.5mm;"><strong>L05</strong></td>
-            <td style="padding:2.5mm;">c.1479–1213 BC</td>
-            <td style="padding:2.5mm;"><strong>Hatshepsut, Nefertiti &amp; Ramesses II (c. 1500–1213 BC)</strong></td>
-            <td style="padding:2.5mm;">What made Hatshepsut, Nefertiti, and Ramesses II such famous rulers?</td>
-            <td style="padding:2.5mm;">TB pp.10–11 • WB pp.11–12</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#f8fafc;">
-            <td style="padding:2.5mm;"><strong>L06</strong></td>
-            <td style="padding:2.5mm;">c.1332–30 BC</td>
-            <td style="padding:2.5mm;"><strong>Tutankhamun's Tomb &amp; Cleopatra VII (1332–30 BC &amp; AD 1922)</strong></td>
-            <td style="padding:2.5mm;">Why did Tutankhamun’s treasure survive—and how did pharaonic Egypt end?</td>
-            <td style="padding:2.5mm;">TB pp.12–13 • WB pp.13–14</td>
-          </tr>
-      </tbody>
-    </table>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td><strong>L01</strong></td>
+              <td>c.3500–2700 BC</td>
+              <td><strong>Four River Cradles &amp; The Gift of the Nile (c. 3500–2700 BC)</strong></td>
+              <td>Why did Ancient Egypt grow so strong beside the River Nile?</td>
+              <td>TB pp.2–3 • WB pp.3–4</td>
+            </tr>
+            <tr>
+              <td><strong>L02</strong></td>
+              <td>c.2670–2490 BC</td>
+              <td><strong>Pyramids of Giza &amp; The Great Sphinx (c. 2670–2500 BC)</strong></td>
+              <td>How and why did Egyptians build the giant Pyramids of Giza?</td>
+              <td>TB pp.4–5 • WB pp.5–6</td>
+            </tr>
+            <tr>
+              <td><strong>L03</strong></td>
+              <td>c.3100–196 BC</td>
+              <td><strong>Scribes, Hieroglyphs &amp; Everyday Life (c. 2500–1200 BC)</strong></td>
+              <td>What was daily life like in Egypt—and how were hieroglyphs cracked?</td>
+              <td>TB pp.6–7 • WB pp.7–8</td>
+            </tr>
+            <tr>
+              <td><strong>L04</strong></td>
+              <td>c.2600–1070 BC</td>
+              <td><strong>Gods, Mummies &amp; Weighing the Heart (c. 2000–1000 BC)</strong></td>
+              <td>Why did Ancient Egyptians make mummies for the afterlife?</td>
+              <td>TB pp.8–9 • WB pp.9–10</td>
+            </tr>
+            <tr>
+              <td><strong>L05</strong></td>
+              <td>c.1479–1213 BC</td>
+              <td><strong>Hatshepsut, Nefertiti &amp; Ramesses II (c. 1500–1213 BC)</strong></td>
+              <td>What made Hatshepsut, Nefertiti, and Ramesses II such famous rulers?</td>
+              <td>TB pp.10–11 • WB pp.11–12</td>
+            </tr>
+            <tr>
+              <td><strong>L06</strong></td>
+              <td>c.1332–30 BC</td>
+              <td><strong>Tutankhamun's Tomb &amp; Cleopatra VII (1332–30 BC &amp; AD 1922)</strong></td>
+              <td>Why did Tutankhamun’s treasure survive—and how did pharaonic Egypt end?</td>
+              <td>TB pp.12–13 • WB pp.13–14</td>
+            </tr>
+        </tbody>
+      </table>
+
+      <div class="panel">
+        <h3>Curriculum Route &amp; Half-Term Teaching Map</h3>
+        <div class="qs-grid">
+          <div class="qs-card">
+            <div class="qs-title">Part 1 • Enquiries 1–3</div>
+            <p><strong>Foundations &amp; Turning Points:</strong> L01 Four River Cradles &amp; The Gift of the Nile (c. 3500–2700 BC) → L02 Pyramids of Giza &amp; The Great Sphinx (c. 2670–2500 BC) → L03 Scribes, Hieroglyphs &amp; Everyday Life (c. 2500–1200 BC).</p>
+          </div>
+          <div class="qs-card amber">
+            <div class="qs-title">Part 2 • Enquiries 4–6</div>
+            <p><strong>Impact &amp; Legacy:</strong> L04 Gods, Mummies &amp; Weighing the Heart (c. 2000–1000 BC) → L05 Hatshepsut, Nefertiti &amp; Ramesses II (c. 1500–1213 BC) → L06 Tutankhamun's Tomb &amp; Cleopatra VII (1332–30 BC &amp; AD 1922).</p>
+          </div>
+          <div class="qs-card green">
+            <div class="qs-title">Live Desk Answer Key</div>
+            <p>Use <strong>Pages 3–5</strong> here for live <strong>Listen For</strong> cues and <strong>Page 6</strong> for instant Task 2 Chronology &amp; Page 15 Finale answers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="sow-foot">
       <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 2 of 6</span>
@@ -136,59 +200,62 @@
   </div>
 
   
-    <div class="sow-page">
+    <div class="sow-page" data-fit-scale="1.025" data-fill-pct="99" style="--s: 1.025;">
       <div class="sow-head">
         <span>WALK-IN LESSON PLANS • ENQUIRIES 1 &amp; 2</span>
         <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
       </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:3.4mm; justify-content:space-between;">
+      <div class="sow-pair-stack">
         
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #92400e; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 1: Four River Cradles &amp; The Gift of the Nile (c. 3500–2700 BC)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#92400e; white-space:nowrap;">TB pp.2–3 • WB pp.3–4</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#92400e; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: Why did Ancient Egypt grow so strong beside the River Nile?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This opening Key Stage 2 enquiry places Ancient Egypt alongside the three other earliest river valley civilisations required by the National Curriculum: Ancient Sumer (Tigris/Euphrates), the Indus Valley, and the Shang Dynasty (Yellow River). Primary pupils investigate how the annual Nile inundation created fertile Kemet (Black Land) beside arid Deshret (Red Land), how farmers used shaduf levers to grow wheat, barley, flax, and papyrus, and how King Narmer united Upper and Lower Egypt around 3100 BC.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Locate Ancient Egypt alongside Ancient Sumer, the Indus Valley, and the Shang Dynasty as the four earliest river civilisations.</li><li>Explain how the Nile inundation, Kemet silt, and wooden shaduf irrigation allowed Egyptian farming to flourish.</li><li>Describe why Upper Egypt lay in the south and Lower Egypt in the north, and how King Narmer united them around 3100 BC.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Calling Ancient Egypt &quot;the Gift of the Nile&quot; makes complete historical sense because without the river Egypt would have been empty Sahara desert! Each summer, the inundation left rich black Kemet silt where villagers swung shadufs to grow wheat, barley, flax, and papyrus reeds. Just as importantly, the Nile acted as a liquid highway for wooden boats travelling north with the current and south with the wind, allowing King Narmer to unite Upper and Lower Egypt around 3100 BC under the Double Crown.”</em>
-              </div>
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 1 (c.3500–2700 BC)</span>
+              <span class="sow-title">Four River Cradles &amp; The Gift of the Nile (c. 3500–2700 BC)</span>
             </div>
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #92400e; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 2: Pyramids of Giza &amp; The Great Sphinx (c. 2670–2500 BC)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#92400e; white-space:nowrap;">TB pp.4–5 • WB pp.5–6</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#92400e; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: How and why did Egyptians build the giant Pyramids of Giza?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This second Key Stage 2 enquiry explores Old Kingdom pyramid building (c. 2670–2500 BC). Primary pupils trace why Pharaohs were revered as living gods, how architect Imhotep pioneered Pharaoh Djoser’s Step Pyramid at Saqqara, and how Pharaoh Khufu raised the 146-metre Great Pyramid at Giza using copper chisels, flood-season Nile barges, and wet-sand sledges. Crucially, pupils weigh archaeological evidence from builders’ villages (bakeries, fish rations, healed bones) to bust the myth that slaves built the pyramids, finishing at Pharaoh Khafre’s Great Sphinx.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain why Old Kingdom Pharaohs built giant stone tombs and trace the leap from Imhotep’s Step Pyramid to Khufu’s Great Pyramid.</li><li>Describe how Egyptian masons quarried, floated, and hauled 2.3 million limestone blocks without wheels, cranes, or iron.</li><li>Use archaeological clues to refute the myth that slaves built the pyramids and explain the purpose of Khafre’s Great Sphinx.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Old Kingdom Egyptians built giant stone tombs and the Great Sphinx through clever ideas and teamwork. After architect Imhotep stacked six tiers for Djoser’s Step Pyramid at Saqqara around 2670 BC, Pharaoh Khufu raised the 146-metre Great Pyramid at Giza from 2.3 million limestone blocks. Masons shaped rocks with copper chisels, floated white Tura limestone on Nile barges during the summer flood, and pulled wooden sledges over wet sand up ramps — all powered by well-fed paid workers who also carved Khafre’s Great Sphinx!”</em>
-              </div>
+            <span class="sow-ref">TB pp.2–3 • WB pp.3–4</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> Why did Ancient Egypt grow so strong beside the River Nile?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This opening Key Stage 2 enquiry places Ancient Egypt alongside the three other earliest river valley civilisations required by the National Curriculum: Ancient Sumer (Tigris/Euphrates), the Indus Valley, and the Shang Dynasty (Yellow River). Primary pupils investigate how the annual Nile inundation created fertile Kemet (Black Land) beside arid Deshret (Red Land), how farmers used shaduf levers to grow wheat, barley, flax, and papyrus, and how King Narmer united Upper and Lower Egypt around <strong>3100 BC</strong>.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Locate Ancient Egypt alongside Ancient Sumer, the Indus Valley, and the Shang Dynasty as the four earliest river civilisations.</li><li>Explain how the Nile inundation, Kemet silt, and wooden shaduf irrigation allowed Egyptian farming to flourish.</li>
+              </ul>
             </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (What geographical gift did Ancient Sumer, the Indus Valley, the Shang Dynasty, and Ancient Egypt all share?):</strong>
+              <div class="listen-for">Listen For: Compare how great rivers supplied drinking water, fertile flood silt, clay, and boat transport across Africa and Asia from <strong>c. 3500 BC</strong>.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Calling Ancient Egypt "the Gift of the Nile" makes complete historical sense because without the river Egypt would have been empty Sahara desert! Each summer, the inundation left rich black Kemet silt where villagers swung shadufs to grow wheat, barley, flax, and papyrus reeds.</div>
+        </div>
+
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 2 (c.2670–2490 BC)</span>
+              <span class="sow-title">Pyramids of Giza &amp; The Great Sphinx (c. 2670–2500 BC)</span>
+            </div>
+            <span class="sow-ref">TB pp.4–5 • WB pp.5–6</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> How and why did Egyptians build the giant Pyramids of Giza?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This second Key Stage 2 enquiry explores Old Kingdom pyramid building (<strong>c. 2670–2500</strong> BC). Primary pupils trace why Pharaohs were revered as living gods, how architect Imhotep pioneered Pharaoh Djoser’s Step Pyramid at Saqqara, and how Pharaoh Khufu raised the 146-metre Great Pyramid at Giza using copper chisels, flood-season Nile barges, and wet-sand sledges. Crucially, pupils weigh archaeological evidence from builders’ villages (bakeries, fish rations, healed bones) to bust the myth that slaves built the pyramids, finishing at Pharaoh Khafre’s Great Sphinx.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain why Old Kingdom Pharaohs built giant stone tombs and trace the leap from Imhotep’s Step Pyramid to Khufu’s Great Pyramid.</li><li>Describe how Egyptian masons quarried, floated, and hauled 2.3 million limestone blocks without wheels, cranes, or iron.</li>
+              </ul>
+            </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (How did Imhotep’s clever idea at Saqqara change royal tombs from low mud-brick benches into giant stone mountains?):</strong>
+              <div class="listen-for">Listen For: Explore Pharaohs as living gods (Horus on earth), Djoser’s Step Pyramid at Saqqara (<strong>c. 2670 BC</strong>), and Khufu’s 146m Great Pyramid at Giza.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Old Kingdom Egyptians built giant stone tombs and the Great Sphinx through clever ideas and teamwork. After architect Imhotep stacked six tiers for Djoser’s Step Pyramid at Saqqara around <strong>2670 BC</strong>, Pharaoh Khufu raised the 146-metre Great Pyramid at Giza from 2.<strong>3 million</strong> limestone blocks.</div>
+        </div>
       </div>
       <div class="sow-foot">
         <span>HistoryStep • Walk-In Primary Teacher Guide</span>
@@ -196,59 +263,62 @@
       </div>
     </div>
   
-    <div class="sow-page">
+    <div class="sow-page" data-fit-scale="1.010" data-fill-pct="98" style="--s: 1.010;">
       <div class="sow-head">
         <span>WALK-IN LESSON PLANS • ENQUIRIES 3 &amp; 4</span>
         <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
       </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:3.4mm; justify-content:space-between;">
+      <div class="sow-pair-stack">
         
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #92400e; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 3: Scribes, Hieroglyphs &amp; Everyday Life (c. 2500–1200 BC)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#92400e; white-space:nowrap;">TB pp.6–7 • WB pp.7–8</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#92400e; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: What was daily life like in Egypt—and how were hieroglyphs cracked?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This third Key Stage 2 enquiry explores social hierarchy, everyday family life, and literacy in Ancient Egypt. Primary pupils compare roles on the Egyptian social pyramid (Pharaoh, viziers/priests/scribes, craftworkers, peasant farmers), step inside whitewashed flat-roofed mud-brick homes with white linen clothes, woven reed sandals, and Senet boards, and trace how scribes wrote 700+ hieroglyphs before Jean-François Champollion decoded the Rosetta Stone (196 BC / found 1799) in 1822 using Ancient Greek and royal cartouches.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Compare the roles and responsibilities of Pharaohs, viziers, priests, scribes, craftworkers, and peasant farmers on Egypt’s social pyramid.</li><li>Explain how whitewashed mud-brick houses, flat roofs, white linen, reed sandals, and Senet shaped everyday Egyptian life.</li><li>Describe scribe school training and explain how Jean-François Champollion used the Rosetta Stone to decode hieroglyphs in 1822.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Across Egypt’s social pyramid, rich officials and peasant farmers lived very different working lives, yet shared clever desert habits. Near the top beneath the Pharaoh, viziers, priests, and trained scribes studied over 700 hieroglyphs on papyrus scrolls to run taxes and temples, while skilled craftworkers glazed treasures and millions of peasant farmers toiled in muddy fields without learning to read. Even so, families rich and poor wore cool white linen and reed sandals, sheltered in whitewashed mud-brick rooms, slept on flat roofs, and loved playing Senet!”</em>
-              </div>
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 3 (c.3100–196 BC)</span>
+              <span class="sow-title">Scribes, Hieroglyphs &amp; Everyday Life (c. 2500–1200 BC)</span>
             </div>
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #92400e; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 4: Gods, Mummies &amp; Weighing the Heart (c. 2000–1000 BC)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#92400e; white-space:nowrap;">TB pp.8–9 • WB pp.9–10</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#92400e; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: Why did Ancient Egyptians make mummies for the afterlife?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This fourth Key Stage 2 enquiry explores Ancient Egyptian religion and funerary beliefs (c. 2000–1000 BC). Primary pupils meet major deities (Ra, Osiris, Isis, Horus, Anubis, Thoth, Ma'at) and discover why preserving the physical body mattered for the twin spirit parts (ka and ba). Pupils trace 70-day mummification with natron salt, Canopic jars, heart scarabs, and shabti figurines before stepping into the Book of the Dead's Weighing of the Heart before monster Ammit and Osiris's Field of Reeds.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Identify key Ancient Egyptian gods and explain why preserving the body mattered for the soul (ka and ba).</li><li>Describe how priests preserved mummies over seventy days using natron salt, Canopic jars, amulets, and shabtis.</li><li>Explain what the Book of the Dead's Weighing of the Heart reveals about Egyptian values of truth and kindness.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Mummification and the Weighing of the Heart reveal a huge amount about Egyptian values because they show Egyptians loved Nile life so dearly they wanted it to carry on forever in the sunny Field of Reeds. Spending seventy days drying bodies in natron, carving Canopic jars, and moulding shabti servants proves how deeply families cared for loved ones. Most importantly, balancing every heart — whether pharaoh or farmer — against Ma'at's feather of truth proves Egyptians prized honesty, fairness, and kindness above gold!”</em>
-              </div>
+            <span class="sow-ref">TB pp.6–7 • WB pp.7–8</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> What was daily life like in Egypt—and how were hieroglyphs cracked?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This third Key Stage 2 enquiry explores social hierarchy, everyday family life, and literacy in Ancient Egypt. Primary pupils compare roles on the Egyptian social pyramid (Pharaoh, viziers/priests/scribes, craftworkers, peasant farmers), step inside whitewashed flat-roofed mud-brick homes with white linen clothes, woven reed sandals, and Senet boards, and trace how scribes wrote 700+ hieroglyphs before Jean-François Champollion decoded the Rosetta Stone (<strong>196 BC</strong> / found <strong>1799</strong>) in <strong>1822</strong> using Ancient Greek and royal cartouches.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Compare the roles and responsibilities of Pharaohs, viziers, priests, scribes, craftworkers, and peasant farmers on Egypt’s social pyramid.</li><li>Explain how whitewashed mud-brick houses, flat roofs, white linen, reed sandals, and Senet shaped everyday Egyptian life.</li>
+              </ul>
             </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why was the peasant farmer layer widest at the bottom of the social pyramid while the Pharaoh sat alone at the peak?):</strong>
+              <div class="listen-for">Listen For: Examine the Key Stage 2 Egyptian Social Pyramid diagram alongside glazed craftworks like "William" the faience hippo.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Across Egypt’s social pyramid, rich officials and peasant farmers lived very different working lives, yet shared clever desert habits. Near the top beneath the Pharaoh, viziers, priests, and trained scribes studied over 700 hieroglyphs on papyrus scrolls to run taxes and temples, while skilled craftworkers glazed treasures and millions of peasant farmers toiled in muddy fields without learning to read.</div>
+        </div>
+
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 4 (c.2600–1070 BC)</span>
+              <span class="sow-title">Gods, Mummies &amp; Weighing the Heart (c. 2000–1000 BC)</span>
+            </div>
+            <span class="sow-ref">TB pp.8–9 • WB pp.9–10</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> Why did Ancient Egyptians make mummies for the afterlife?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This fourth Key Stage 2 enquiry explores Ancient Egyptian religion and funerary beliefs (<strong>c. 2000–1000</strong> BC). Primary pupils meet major deities (Ra, Osiris, Isis, Horus, Anubis, Thoth, Ma'at) and discover why preserving the physical body mattered for the twin spirit parts (ka and ba). Pupils trace 70-day mummification with natron salt, Canopic jars, heart scarabs, and shabti figurines before stepping into the Book of the Dead's Weighing of the Heart before monster Ammit and Osiris's Field of Reeds.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Identify key Ancient Egyptian gods and explain why preserving the body mattered for the soul (ka and ba).</li><li>Describe how priests preserved mummies over seventy days using natron salt, Canopic jars, amulets, and shabtis.</li>
+              </ul>
+            </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why did Ancient Egyptians believe a spirit could not enjoy the afterlife if its body rotted away?):</strong>
+              <div class="listen-for">Listen For: Introduce polytheism through Ra, Osiris, Isis, Horus, Anubis, and Thoth alongside beliefs about the ka and ba.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Mummification and the Weighing of the Heart reveal a huge amount about Egyptian values because they show Egyptians loved Nile life so dearly they wanted it to carry on forever in the sunny Field of Reeds. Spending seventy days drying bodies in natron, carving Canopic jars, and moulding shabti servants proves how deeply families cared for loved ones.</div>
+        </div>
       </div>
       <div class="sow-foot">
         <span>HistoryStep • Walk-In Primary Teacher Guide</span>
@@ -256,59 +326,62 @@
       </div>
     </div>
   
-    <div class="sow-page">
+    <div class="sow-page" data-fit-scale="1.040" data-fill-pct="98" style="--s: 1.040;">
       <div class="sow-head">
         <span>WALK-IN LESSON PLANS • ENQUIRIES 5 &amp; 6</span>
         <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
       </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:3.4mm; justify-content:space-between;">
+      <div class="sow-pair-stack">
         
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #92400e; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 5: Hatshepsut, Nefertiti &amp; Ramesses II (c. 1500–1213 BC)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#92400e; white-space:nowrap;">TB pp.10–11 • WB pp.11–12</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#92400e; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: What made Hatshepsut, Nefertiti, and Ramesses II such famous rulers?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This fifth Key Stage 2 enquiry investigates power, trade, religion, and diplomacy during Egypt's New Kingdom Golden Age (c. 1550–1213 BC), centred on Thebes and Karnak. Primary pupils compare female Pharaoh Hatshepsut (her royal false beard, Red Sea trading expedition to Punt for frankincense trees, and cliff temple at Deir el-Bahari), Akhenaten and Queen Nefertiti's short-lived worship of the sun-disc Aten at Amarna, and Ramesses II's 66-year reign, chariot battle at Kadesh, c. 1259 BC peace treaty, and 20-metre cliff statues at Abu Simbel.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain how female Pharaoh Hatshepsut showed royal power and enriched Egypt through peaceful trade with Punt.</li><li>Describe how Akhenaten and Queen Nefertiti briefly changed Egyptian religion at their desert capital of Amarna.</li><li>Evaluate why Ramesses II (&quot;Ramesses the Great&quot;) is remembered for both Kadesh peace diplomacy and giant monuments like Abu Simbel.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Both Pharaoh Hatshepsut and Pharaoh Ramesses II achieved remarkable things during the New Kingdom, however each showed greatness in different ways. Hatshepsut proved a woman could govern Egypt peacefully as full pharaoh, sending Red Sea ships to Punt for frankincense trees and building graceful Deir el-Bahari. Meanwhile, Ramesses II ruled for sixty-six years, carved four twenty-metre statues into the cliffs at Abu Simbel, and wisely signed the world's oldest surviving peace treaty after Kadesh around 1259 BC — making both unforgettable leaders!”</em>
-              </div>
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 5 (c.1479–1213 BC)</span>
+              <span class="sow-title">Hatshepsut, Nefertiti &amp; Ramesses II (c. 1500–1213 BC)</span>
             </div>
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #92400e; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 6: Tutankhamun's Tomb &amp; Cleopatra VII (1332–30 BC &amp; AD 1922)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#92400e; white-space:nowrap;">TB pp.12–13 • WB pp.13–14</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#92400e; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: Why did Tutankhamun’s treasure survive—and how did pharaonic Egypt end?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This final Key Stage 2 enquiry follows the full story of Ancient Egypt from royal burial to modern discovery. Primary pupils investigate why New Kingdom rulers switched from pyramids to rock-cut tombs in the Valley of the Kings, and how boy-pharaoh Tutankhamun (died 1323 BC, aged 19) lay hidden under rubble. Pupils then move forward to Alexander the Great (332 BC), Ptolemaic Alexandria, multi-lingual Queen Cleopatra VII, and Rome's conquest in 30 BC, before jumping forward to November 1922 when Howard Carter, Hussein Abdel Rassoul, and Egyptian excavators opened KV62 (&quot;wonderful things!&quot; — over 5,000 artefacts including the 11kg gold mask).
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain why New Kingdom tombs moved to the Valley of the Kings and why Tutankhamun's tomb KV62 escaped ancient robbers.</li><li>Explain who Queen Cleopatra VII was and how Roman victory in 30 BC ended rule by the pharaohs.</li><li>Describe how Howard Carter and Egyptian excavators discovered and recorded over 5,000 treasures inside KV62 in November 1922.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Across more than three thousand years beside the River Nile, Ancient Egypt achieved astonishing wonders! Farmers turned flooded Kemet silt into rich harvests using shadufs, while Imhotep and Khufu engineered towering limestone pyramids so old that Queen Cleopatra VII lived closer in time to us today than to Giza's builders! Scribes recorded maths and medicine in hieroglyphs on papyrus, Hatshepsut traded peacefully with Punt, Ramesses II signed the oldest surviving peace treaty, and Tutankhamun's 5,000 KV62 treasures still dazzle the world!”</em>
-              </div>
+            <span class="sow-ref">TB pp.10–11 • WB pp.11–12</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> What made Hatshepsut, Nefertiti, and Ramesses II such famous rulers?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This fifth Key Stage 2 enquiry investigates power, trade, religion, and diplomacy during Egypt's New Kingdom Golden Age (<strong>c. 1550–1213</strong> BC), centred on Thebes and Karnak. Primary pupils compare female Pharaoh Hatshepsut (her royal false beard, Red Sea trading expedition to Punt for frankincense trees, and cliff temple at Deir el-Bahari), Akhenaten and Queen Nefertiti's short-lived worship of the sun-disc Aten at Amarna, and Ramesses II's 66-year reign, chariot battle at Kadesh, <strong>c. 1259 BC</strong> peace treaty, and 20-metre cliff statues at Abu Simbel.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain how female Pharaoh Hatshepsut showed royal power and enriched Egypt through peaceful trade with Punt.</li><li>Describe how Akhenaten and Queen Nefertiti briefly changed Egyptian religion at their desert capital of Amarna.</li>
+              </ul>
             </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why did Hatshepsut celebrate bringing living frankincense trees from Punt just as proudly as a battle victory?):</strong>
+              <div class="listen-for">Listen For: Examine Hatshepsut's granite sphinx, royal false beard, Red Sea ships to Punt for frankincense trees, and Deir el-Bahari temple.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Both Pharaoh Hatshepsut and Pharaoh Ramesses II achieved remarkable things during the New Kingdom, however each showed greatness in different ways. Hatshepsut proved a woman could govern Egypt peacefully as full pharaoh, sending Red Sea ships to Punt for frankincense trees and building graceful Deir el-Bahari.</div>
+        </div>
+
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 6 (c.1332–30 BC)</span>
+              <span class="sow-title">Tutankhamun's Tomb &amp; Cleopatra VII (1332–30 BC &amp; AD 1922)</span>
+            </div>
+            <span class="sow-ref">TB pp.12–13 • WB pp.13–14</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> Why did Tutankhamun’s treasure survive—and how did pharaonic Egypt end?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This final Key Stage 2 enquiry follows the full story of Ancient Egypt from royal burial to modern discovery. Primary pupils investigate why New Kingdom rulers switched from pyramids to rock-cut tombs in the Valley of the Kings, and how boy-pharaoh Tutankhamun (died <strong>1323 BC</strong>, aged 19) lay hidden under rubble.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain why New Kingdom tombs moved to the Valley of the Kings and why Tutankhamun's tomb KV62 escaped ancient robbers.</li><li>Explain who Queen Cleopatra VII was and how Roman victory in 30 BC ended rule by the pharaohs.</li>
+              </ul>
+            </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why was a short-lived teenage pharaoh's small tomb the only royal burial found nearly intact in the Valley of the Kings?):</strong>
+              <div class="listen-for">Listen For: Trace tomb robberies at Old Kingdom pyramids, hidden cliff tombs, Tutankhamun's sudden death aged 19 (<strong>1323 BC</strong>), and rubble covering KV62.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Across more than three thousand years beside the River Nile, Ancient Egypt achieved astonishing wonders! Farmers turned flooded Kemet silt into rich harvests using shadufs, while Imhotep and Khufu engineered towering limestone pyramids so old that Queen Cleopatra VII lived closer in time to us today than to Giza's builders!</div>
+        </div>
       </div>
       <div class="sow-foot">
         <span>HistoryStep • Walk-In Primary Teacher Guide</span>
@@ -317,12 +390,12 @@
     </div>
 
   <!-- PAGE 6: QUICK-CHECK CHRONOLOGY & FINALE MARKING KEY -->
-  <div class="sow-page">
+  <div class="sow-page" data-fit-scale="1.280" data-fill-pct="89" style="--s: 1.280;">
     <div class="sow-head">
       <span>MASTER WORKSHEET CHRONOLOGY &amp; VOCABULARY KEY</span>
       <span>FAST CLASSROOM MARKING CRIB</span>
     </div>
-    <div style="flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:2.8mm;">
+    <div class="p6-stack">
       <div class="panel">
         <h3>Task 2 Chronology Challenge Correct Numbering (1 = Earliest, 4 = Latest)</h3>
         <ul>
@@ -334,11 +407,15 @@
           <li><strong>Lesson 6:</strong> [4] Carter &amp; team find KV62 AD 1922 • [1] Tutankhamun crowned c.1332 BC • [3] Rome annexes Egypt 30 BC • [2] Cleopatra crowned 51 BC</li>
         </ul>
       </div>
-      <div class="panel" style="border-left-color:#1d4ed8; background:#eff6ff;">
+      <div class="panel blue">
         <h3>Workbook Page 15 Finale A • Evidence Decoder Key</h3>
-        <p><strong>1. Kemet Silt &amp; Wooden Shaduf</strong> = Nile Farming &nbsp;&bull;&nbsp; <strong>2. Imhotep, Giza &amp; Deir el-Medina</strong> = Pyramid Builders &nbsp;&bull;&nbsp; <strong>3. Papyrus, Cartouches &amp; Rosetta Stone</strong> = Egyptian Writing &nbsp;&bull;&nbsp; <strong>4. Natron Salt &amp; Feather of Ma’at</strong> = The Afterlife</p>
+        <p><strong>1. Kemet Silt &amp; Wooden Shaduf</strong> = Nile Farming &nbsp;•&nbsp; <strong>2. Imhotep, Giza &amp; Deir el-Medina</strong> = Pyramid Builders &nbsp;•&nbsp; <strong>3. Papyrus, Cartouches &amp; Rosetta Stone</strong> = Egyptian Writing &nbsp;•&nbsp; <strong>4. Natron Salt &amp; Feather of Ma’at</strong> = The Afterlife</p>
       </div>
-      <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
+      <div class="panel amber">
+        <h3>Retrieval Companion &amp; Half-Term Teaching Check</h3>
+        <p>Use the <strong>4-Page Retrieval Companion (24 Spaced Questions)</strong> for quick low-stakes quizzes across the half-term—every lesson includes a QR link to the interactive Web Answer Key plus a printable Teacher Answer Key PDF.</p>
+      </div>
+      <div class="panel green">
         <h3>Commercial Copyright &amp; Provenance Assurance</h3>
         <p>Every visual plate in <em>Ancient Egypt</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, and original HistoryStep Natural Earth Cartography). Full accession credits appear in <code>ks2_ancient_egypt_source_bibliography.pdf</code>.</p>
       </div>
@@ -348,5 +425,35 @@
       <span class="sow-pill">Page 6 of 6</span>
     </div>
   </div>
-</body>
-</html>
+  <script>
+    window.__autoFitSowPages = function () {
+      document.querySelectorAll('.sow-page').forEach(function (pg) {
+        var foot = pg.querySelector('.sow-foot');
+        var contentEl = foot ? foot.previousElementSibling : null;
+        if (!foot || !contentEl) return;
+        var chosen = 0.80;
+        for (var s = 1.28; s >= 0.80; s -= 0.015) {
+          pg.style.setProperty('--s', s.toFixed(3));
+          var footRect = foot.getBoundingClientRect();
+          var contentRect = contentEl.getBoundingClientRect();
+          var gapPx = footRect.top - contentRect.bottom;
+          if (pg.scrollHeight <= pg.clientHeight && gapPx >= 10) {
+            chosen = s;
+            break;
+          }
+        }
+        pg.style.setProperty('--s', chosen.toFixed(3));
+        var topY = pg.getBoundingClientRect().top;
+        var fTop = foot.getBoundingClientRect().top;
+        var cBot = contentEl.getBoundingClientRect().bottom;
+        pg.dataset.fitScale = chosen.toFixed(3);
+        pg.dataset.fillPct = String(Math.round(((cBot - topY) / Math.max(1, fTop - topY)) * 100));
+      });
+    };
+    window.__autoFitSowPages();
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(window.__autoFitSowPages);
+    }
+  </script>
+
+</body></html>

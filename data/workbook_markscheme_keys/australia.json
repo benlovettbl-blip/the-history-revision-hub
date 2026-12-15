@@ -1,0 +1,207 @@
+{
+  "unitId": "australia",
+  "version": "1.0",
+  "lessons": {
+    "lesson_1": {
+      "step1Heading": "Step 1 • From Secret Orders to Terra Nullius (1768–1788) (Teacher Answer Key)",
+      "tableCols": [
+        "Turning Point / Band",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1. 1768 Secret Orders",
+          "Publicly observed Venus from Tahiti; sealed Admiralty orders told Cook to seek Terra Australis and claim land ahead of France."
+        ],
+        [
+          "2. 1769–70 Tupaia’s Navigation",
+          "Tupaia navigated by stars, ocean swells, and birds without instruments, charted 130+ Pacific islands, and translated in Aotearoa (New Zealand)."
+        ],
+        [
+          "3. Apr 1770 Kamay Defence",
+          "Two Gweagal warriors followed Dharawal law by warning outsiders off with spears; Cook fired muskets, wounding one, and forced a landing."
+        ],
+        [
+          "4. Aug 1770–1788 Bedanug & Terra Nullius",
+          "Despite seeing campfires and coastal peoples, Cook claimed eastern Australia without consent on 22 Aug 1770; British law later declared it terra nullius ('nobody’s land')."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check",
+          "prompt": "Secret Orders Loophole: Read the Admiralty extract above—what rule did Cook break at Possession Island?",
+          "answer": "The orders allowed claiming inhabited land ONLY 'with the Consent of the Natives'—Cook obtained zero consent even after encountering Gweagal warriors and coastal campfires."
+        },
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "Main Driver Verdict: Which weighed more heavily in 1770–1788—French rivalry or European property law?",
+          "answer": "French imperial rivalry launched the 1768 claim, while European property law (equating ownership only with fences and ploughs) supplied the 1788 terra nullius excuse."
+        },
+        {
+          "code": "Source",
+          "label": "Admiralty Secret Orders (30 July 1768) & Tupaia’s Chart",
+          "prompt": "Why do Polynesian star navigation and Tupaia’s chart prove the Pacific was never an “empty” sea?",
+          "answer": "Tupaia’s chart plotted over 130 islands linked by regular Polynesian star-voyaging, proving the Pacific was a connected highway."
+        }
+      ]
+    },
+    "lesson_2": {
+      "step1Heading": "Step 1 • The First Fleet Voyage & Gamble at Sydney Cove (1783–1792) (Teacher Answer Key)",
+      "tableCols": [
+        "Map Pin / Criterion",
+        "Expected Pupil Geography & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "Portsmouth (May 1787)",
+          "Portsmouth: 11 ships carrying ~750 convicts sailed 13 May 1787 after US independence closed American transportation."
+        ],
+        [
+          "Rio de Janeiro",
+          "Rio de Janeiro: Fleet took on fresh water, fruit, and supplies to curb scurvy and typhus."
+        ],
+        [
+          "Cape Town",
+          "Cape Town: Final supply stop across the Atlantic before crossing the Southern Indian Ocean."
+        ],
+        [
+          "Kamay (Botany Bay)",
+          "Kamay (Botany Bay): Reached Jan 1788, but shallow anchorage, swamp, and poor fresh water forced Phillip north."
+        ],
+        [
+          "Warrane (Sydney Cove)",
+          "Warrane (Sydney Cove, Port Jackson): Deep sheltered harbour with a freshwater stream; settled 26 Jan 1788."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Q1",
+          "prompt": "",
+          "answer": "Botany Bay had shallow water, exposed anchorage, swampy soil, and no reliable freshwater stream; Port Jackson offered deep water and a freshwater stream."
+        },
+        {
+          "code": "Q2",
+          "label": "Q2",
+          "prompt": "",
+          "answer": "Instead of an easy farm, the woman’s letter describes 'four rows of the most miserable huts' without bedding or food as crops failed and supplies sank."
+        }
+      ]
+    },
+    "lesson_3": {
+      "step1Heading": "Step 1 • Bennelong, Patyegarang & The Breakdown of Peace (1788–1802) (Teacher Answer Key)",
+      "tableCols": [
+        "Source Hotspot / Clue",
+        "Expected Annotation & Historical Meaning"
+      ],
+      "tableRows": [
+        [
+          "European tailcoat & cravat",
+          "James Neagle dresses Bennelong like a Georgian gentleman, reflecting his 1792–95 London visit and role between two worlds."
+        ],
+        [
+          "Eora shields, spears & clubs",
+          "Barbed spears, dotted bark shields, and waddies frame the oval, marking his Eora identity even in English clothing."
+        ],
+        [
+          "1798 printed caption",
+          "British publishers presented him as a 'civilised' curiosity for London readers—yet later colonial officials rejected him."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "closing",
+          "label": "closing",
+          "prompt": "",
+          "answer": "Phillip’s 'amity and kindness' failed: smallpox killed 50–70% of Eora clans, Bennelong was stranded between worlds, Patyegarang feared British guns, and King ordered Pemulwuy shot on sight in 1802."
+        }
+      ]
+    },
+    "lesson_4": {
+      "step1Heading": "Step 1 • Peaceful Settlement or Frontier Warfare? (1803–1840) (Teacher Answer Key)",
+      "tableCols": [
+        "Audit Lens",
+        "Interpretation A • Frontier Warfare",
+        "Interpretation B • Minor Skirmishes"
+      ],
+      "tableRows": [
+        [
+          "Core Claim",
+          "Governor Arthur declared martial law (1828) and mobilised 2,200 armed men in the 1830 Black Line—state military war, not 'petty crime'.",
+          "Small colonial raids took place, yet spending £30,000 on 2,200 troops who caught only two people proves skilled guerrilla war."
+        ],
+        [
+          "Tone & Loaded Words",
+          "Yorkshire wool profits drove squatters across Wirrayaraay lands; stockmen massacred 28 peaceful elders, women, and children at Myall Creek.",
+          "Courts hanged seven killers in 1838, yet furious squatter backlash pushed later killings into secret poisonings hidden from official files."
+        ],
+        [
+          "Facts Omitted",
+          "Over 150 of 200 Palawa exiles died at Wybalenna, and frontier settlers hid killings with poison and silence.",
+          "Windschuttle demands paper convictions when settlers deliberately burned bodies and hid murders from official records."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "Historian’s Judgement: Which view better explains Lutruwita (Tasmania) and New South Wales between 1803 and 1840?",
+          "answer": "Reynolds is far stronger: martial law, 2,200 troops, and hidden massacres show sustained frontier warfare, not minor theft."
+        },
+        {
+          "code": "Source",
+          "label": "Governor Arthur’s Proclamation Board (c. 1829)",
+          "prompt": "Compare what Arthur’s painted board promised with his 1828 martial law order.",
+          "answer": "The board promised equal hanging for Black and white killers, yet 1828 martial law legalised shooting Aboriginal people on sight."
+        }
+      ]
+    },
+    "lesson_5": {
+      "step1Heading": "Step 1 • Who Shared in Goldfields Democracy & Nationhood? (1851–1992) (Teacher Answer Key)",
+      "tableCols": [
+        "Group",
+        "Treatment & Barriers Faced",
+        "Response & Long-Term Outcome"
+      ],
+      "tableRows": [
+        [
+          "1. European Gold Diggers (1851–56)",
+          "Owed 30s monthly licence fee even on empty claims, faced armed trooper hunts, and had zero voting rights.",
+          "Fought at Eureka (3 Dec 1854, 22 miners killed); Melbourne juries freed leaders, winning scrap of licences and white male votes."
+        ],
+        [
+          "2. Chinese Miners (1855–1901)",
+          "Faced white scapegoating, violent 1861 Lambing Flat riots, special entry taxes, and the 1901 dictation test.",
+          "Kept working abandoned claims cooperatively, yet the 1901 Immigration Restriction Act enforced the White Australia Policy."
+        ],
+        [
+          "3. First Nations Peoples (1901–92)",
+          "Denied citizenship in 1901, excluded from land ownership under terra nullius, and suffered Stolen Generations child removals.",
+          "Staged the 1938 Day of Mourning; Eddie Mabo’s 1992 High Court victory recognised Native Title and overturned terra nullius."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "debate_0",
+          "label": "debate_0",
+          "prompt": "",
+          "answer": "1) Replaced monthly 30s licences with cheaper miner’s rights; 2) Gave white male miners the vote and secret ballot in Victoria."
+        },
+        {
+          "code": "debate_1",
+          "label": "debate_1",
+          "prompt": "",
+          "answer": "Australian democracy expanded for white men yet explicitly built racial exclusion through the 1901 White Australia Policy and Indigenous disenfranchisement."
+        },
+        {
+          "code": "Source",
+          "label": "Day of Mourning Protest, Sydney (26 January 1938)",
+          "prompt": "How did Eddie Mabo’s 1992 High Court victory challenge both 1770 and 1901?",
+          "answer": "Mabo proved Meriam people owned and farmed their islands continuously before 1788, shattering the 1770 terra nullius lie and 1901 denial of Indigenous rights."
+        }
+      ]
+    }
+  }
+}

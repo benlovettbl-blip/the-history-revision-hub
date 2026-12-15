@@ -8,34 +8,61 @@
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #6d28d9 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #6d28d9 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #6d28d9; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #f5f3ff; color: #6d28d9; border: 1px solid #ddd6fe; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #6d28d9; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #6d28d9; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #6d28d9; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #f5f3ff; color: #6d28d9; border: 1px solid #ddd6fe; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #6d28d9; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
+    .recto-q-answer:last-child { margin-bottom: 0; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-prompt { color: #475569; font-weight: 600; }
+    .recto-q-body { color: #1e293b; }
+    .key-ans-tag { display: inline-block; background: #f5f3ff; color: #6d28d9; border: 1px solid #ddd6fe; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #6d28d9; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #6d28d9; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #6d28d9; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #6d28d9; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #6d28d9; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -45,42 +72,102 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Year 8 Teacher Copy &amp; Tiered WAGOLLs
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 8 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          Crown, Church, or Parliament (1517–1689) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        Crown, Church, or Parliament (1517–1689) — Pupil Workbook Teacher Copy
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Thinking Lab Guides &amp; Tiered Models
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">Year 8 &bull; 5 Enquiries</span>
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 8 &bull; 5 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">The Reformation &amp; The Break with Rome (1517–1547)</td>
+          <td>Luther&#39;s 95 arguments attacked friars selling indulgences for <strong>Purgatory</strong> → challenged the Pope&#39;s spiritual power</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Elizabeth I &amp; The Middle Way (1558–1588)</td>
+          <td>Catholic Queen Mary I burned nearly 300 Protestants as heretics → left bitter religious anger across England</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">The Spanish Armada &amp; Naval Warfare (1588)</td>
+          <td>Elizabeth sent soldiers to help Protestant Dutch rebels → angered Philip II by attacking Spanish rule in the Netherlands</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">The Civil War, Regicide &amp; The Bill of Rights (1642–1689)</td>
+          <td>Believing in the <strong>Divine Right</strong> of Kings, Charles I dismissed MPs in <strong>1629</strong> → ruled alone for eleven years</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Shifting Power: Crown, Church &amp; Parliament (1517–1689)</td>
+          <td>Henry VIII used statute laws from the Reformation Parliament to break with Rome → did not rule by royal orders alone</td>
+        </tr></tbody>
+        </table>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Cornell note checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; Crown, Church, or Parliament? Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–3</span>
         <span class="spec-pill">Enquiry 1 of 5 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 1: The Reformation &amp; The Break with Rome (1517–1547)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did Henry VIII break with Rome and destroy the monasteries?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -92,44 +179,46 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1517–1521</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Martin Luther’s 95 arguments spark the Reformation in 1517?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Luther&#39;s 95 arguments attacked friars selling indulgences for Purgatory → challenged the Pope&#39;s spiritual power</li><li>Printed copies spread rapidly from Wittenberg across Europe → turned one local protest into the Reformation</li><li>Henry VIII wrote a book defending Catholic beliefs → Pope Leo X named him Defender of the Faith</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1517–1521</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Martin Luther’s 95 arguments spark the Reformation in 1517?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Luther&#39;s 95 arguments attacked friars selling indulgences for <strong>Purgatory</strong> → challenged the Pope&#39;s spiritual power</li><li>Printed copies spread rapidly from Wittenberg across Europe → turned one local protest into the <strong>Reformation</strong></li><li>Henry VIII wrote a book defending Catholic beliefs → Pope Leo X named him Defender of the Faith</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1525–1527</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did King Henry desperately want a royal annulment by 1527?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Catherine of Aragon was past forty with only Princess Mary surviving → left Henry without a son</li><li>Having no male heir put Tudor rule at risk → rival nobles could plunge England into civil war</li><li>In love with Anne Boleyn, Henry read Leviticus → claimed marrying Catherine was cursed by God</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1525–1527</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did King Henry desperately want a royal annulment by 1527?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Catherine of Aragon was past forty with only Princess Mary surviving → left Henry without a son</li><li>Having no male heir put Tudor rule at risk → rival nobles could plunge England into civil war</li><li>In love with Anne Boleyn, Henry read Leviticus → claimed marrying Catherine was cursed by God</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1527–1529</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Pope Clement VII refuse to end Henry’s marriage to Catherine?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Emperor Charles V&#39;s troops looted Rome in May 1527 → trapped Pope Clement VII inside a fortress</li><li>Emperor Charles V was Catherine of Aragon&#39;s nephew → warned the captive Pope never to shame his aunt</li><li>Clement VII cancelled Cardinal Wolsey&#39;s London church trial → ruined Wolsey and blocked Henry&#39;s plans</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1527–1529</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Pope Clement VII refuse to end Henry’s marriage to Catherine?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Emperor Charles V&#39;s troops looted Rome in <strong>May 1527</strong> → trapped Pope Clement VII inside a fortress</li><li>Emperor Charles V was Catherine of Aragon&#39;s nephew → warned the captive Pope never to shame his aunt</li><li>Clement VII cancelled Cardinal Wolsey&#39;s London church trial → ruined Wolsey and blocked Henry&#39;s plans</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1529–1533</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Thomas Cromwell use Parliament to break Rome’s power by 1533?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Henry threatened English bishops with heavy fines → forced the clergy to bow to royal control</li><li>Cromwell&#39;s Reformation Parliament halted annates church taxes → cut off English money going to the Pope</li><li>The 1533 Act in Restraint of Appeals banned papal courts → let Archbishop Cranmer crown Anne Boleyn</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1529–1533</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Thomas Cromwell use Parliament to break Rome’s power by 1533?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Henry threatened English bishops with heavy fines → forced the clergy to bow to royal control</li><li>Cromwell&#39;s <strong>Reformation</strong> Parliament halted annates church taxes → cut off English money going to the Pope</li><li>The <strong>1533</strong> Act in Restraint of Appeals banned papal courts → let Archbishop Cranmer crown Anne Boleyn</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1534</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1534 Act of Supremacy increase King Henry’s power and wealth?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The November 1534 Act of Supremacy made Henry VIII Supreme Head of the Church of England → ended papal rule</li><li>Subjects had to swear the Oath of Supremacy → loyal Catholics like Sir Thomas More were executed for treason</li><li>Between 1536 and 1540, Cromwell closed over 800 monasteries → Crown sold their lands to local gentry for huge wealth</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1534</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1534 Act of Supremacy increase King Henry’s power and wealth?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>November 1534</strong> Act of <strong>Supremacy</strong> made Henry VIII Supreme Head of the Church of England → ended papal rule</li><li>Subjects had to swear the Oath of <strong>Supremacy</strong> → loyal Catholics like Sir Thomas More were executed for <strong>treason</strong></li><li>Between <strong>1536</strong> and <strong>1540</strong>, Cromwell closed over 800 monasteries → Crown sold their lands to local gentry for huge wealth</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why King Henry VIII broke with the Roman Catholic Church in the period 1527–1534.</div>
         </div>
-        <div class="stem-line">Explain why King Henry VIII broke with the Roman Catholic Church in the period 1527–1534.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -164,21 +253,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did printing the Bible in everyday German threaten the institutional power of Catholic priests?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–5</span>
         <span class="spec-pill">Enquiry 2 of 5 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 2: Elizabeth I &amp; The Middle Way (1558–1588)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did Elizabeth I try to settle England’s religious divisions after 1558?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 4 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -190,44 +281,46 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1558–1559</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was England bitterly divided by religion when Elizabeth became Queen?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Catholic Queen Mary I burned nearly 300 Protestants as heretics → left bitter religious anger across England</li><li>Strict Puritans returned from Europe → demanded Elizabeth strip out Catholic rituals, Latin prayers, and bishops</li><li>Devout Catholics looked toward Elizabeth&#39;s cousin Mary, Queen of Scots → threatened Elizabeth&#39;s grip on the throne</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1558–1559</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was England bitterly divided by religion when Elizabeth became Queen?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Catholic Queen Mary I burned nearly 300 Protestants as heretics → left bitter religious anger across England</li><li>Strict Puritans returned from Europe → demanded Elizabeth strip out Catholic rituals, Latin prayers, and bishops</li><li>Devout Catholics looked toward Elizabeth&#39;s cousin Mary, Queen of Scots → threatened Elizabeth&#39;s grip on the throne</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1559</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1559 Act of Supremacy help Elizabeth avoid civil war?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Elizabeth chose Supreme Governor instead of Supreme Head → calmed Catholics uneasy about a woman leading the Church</li><li>Priests and royal officials swore loyalty to Elizabeth → secured outward obedience across England</li><li>When Mary I&#39;s Catholic bishops refused the oath → Elizabeth sacked them and appointed moderate Protestants</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1559</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1559 Act of Supremacy help Elizabeth avoid civil war?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Elizabeth chose <strong>Supreme Governor</strong> instead of Supreme Head → calmed Catholics uneasy about a woman leading the Church</li><li>Priests and royal officials swore loyalty to Elizabeth → secured outward obedience across England</li><li>When Mary I&#39;s Catholic bishops refused the oath → Elizabeth sacked them and appointed moderate Protestants</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1559</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1559 Act of Uniformity create a religious Middle Way?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The 1559 Act of Uniformity brought one English prayer book → kept traditional robes and ornaments for a Middle Way</li><li>Careful communion wording suited both sides → let Protestants and moderate Catholics worship together</li><li>Missing Sunday church cost a 12d recusant fine → enforced outward obedience without policing secret thoughts</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1559</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1559 Act of Uniformity create a religious Middle Way?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1559</strong> Act of <strong>Uniformity</strong> brought one English prayer book → kept traditional robes and ornaments for a Middle Way</li><li>Careful communion wording suited both sides → let Protestants and moderate Catholics worship together</li><li>Missing Sunday church cost a 12d <strong>recusant</strong> fine → enforced outward obedience without policing secret thoughts</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1568–1570</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Northern Earls and Pope Pius V threaten Elizabeth by 1570?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1569, northern Catholic lords seized Durham Cathedral and held Mass → tried to crown Mary, Queen of Scots</li><li>Pope Pius V excommunicated Elizabeth in Regnans in Excelsis → ordered English Catholics to overthrow her</li><li>Spymaster Sir Francis Walsingham built a spy network → intercepted secret coded letters from Catholic plotters</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1568–1570</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Northern Earls and Pope Pius V threaten Elizabeth by 1570?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1569</strong>, northern Catholic lords seized Durham Cathedral and held Mass → tried to crown Mary, Queen of Scots</li><li>Pope Pius V excommunicated Elizabeth in Regnans in Excelsis → ordered English Catholics to overthrow her</li><li>Spymaster Sir Francis Walsingham built a spy network → intercepted secret coded letters from Catholic plotters</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1571–1588</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Walsingham’s spies prove Mary Stuart was plotting treason?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Anthony Babington planned to murder Elizabeth → smuggled coded letters to Mary inside wooden beer barrels</li><li>Walsingham&#39;s spies intercepted every beer barrel → codebreakers proved Mary agreed to the murder plot</li><li>Faced with clear proof of treason, Elizabeth signed the warrant → Mary was beheaded at Fotheringhay Castle</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1571–1588</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Walsingham’s spies prove Mary Stuart was plotting treason?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Anthony Babington planned to murder Elizabeth → smuggled coded letters to Mary inside wooden beer barrels</li><li>Walsingham&#39;s spies intercepted every beer barrel → codebreakers proved Mary agreed to the murder plot</li><li>Faced with clear proof of treason, Elizabeth signed the warrant → Mary was beheaded at Fotheringhay Castle</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Short Comparison • Key Difference (1 PEEL Paragraph • 5 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Short Comparison • Key Difference (1 PEEL Paragraph • 5 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain one way in which Elizabeth I’s religious policy in 1559 was different from Mary I’s religious policy (1553–1558).</div>
         </div>
-        <div class="stem-line">Explain one way in which Elizabeth I’s religious policy in 1559 was different from Mary I’s religious policy (1553–1558).</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -261,11 +354,13 @@
       </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain the importance of the Elizabethan Religious Settlement (1559) for religious stability in England.</div>
         </div>
-        <div class="stem-line">Explain the importance of the Elizabethan Religious Settlement (1559) for religious stability in England.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -300,21 +395,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did Mary’s persecution of Protestants harden resistance rather than restore Catholic loyalty?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 6–7</span>
         <span class="spec-pill">Enquiry 3 of 5 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 3: The Spanish Armada &amp; Naval Warfare (1588)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did Philip II’s Spanish Armada fail to invade England in 1588?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -326,44 +423,46 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1585–1587</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did King Philip II of Spain send an Armada to conquer England?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Elizabeth sent soldiers to help Protestant Dutch rebels → angered Philip II by attacking Spanish rule in the Netherlands</li><li>English privateers led by Sir Francis Drake raided Spanish treasure ships → damaged Spain&#39;s wealth and pride</li><li>Mary Stuart&#39;s 1587 execution won the Pope&#39;s blessing → Philip gathered the Armada to ferry Parma&#39;s army from Flanders</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1585–1587</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did King Philip II of Spain send an Armada to conquer England?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Elizabeth sent soldiers to help Protestant Dutch rebels → angered Philip II by attacking Spanish rule in the Netherlands</li><li>English privateers led by Sir Francis Drake raided Spanish treasure ships → damaged Spain&#39;s wealth and pride</li><li>Mary Stuart&#39;s <strong>1587</strong> execution won the Pope&#39;s blessing → Philip gathered the Armada to ferry Parma&#39;s army from Flanders</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1587</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Francis Drake’s 1587 raid on Cadiz weaken the Spanish fleet?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In April 1587, Sir Francis Drake raided Cadiz → destroyed thirty Spanish warships before the fleet could sail</li><li>Drake burned seasoned oak barrel staves → forced Spain to use damp green wood that rotted food and water</li><li>The raid delayed the Armada by a full year → gave England extra time to strengthen coastal defences</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1587</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Francis Drake’s 1587 raid on Cadiz weaken the Spanish fleet?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>April 1587</strong>, Sir Francis Drake raided Cadiz → destroyed thirty Spanish warships before the fleet could sail</li><li>Drake burned seasoned oak barrel staves → forced Spain to use damp green wood that rotted food and water</li><li>The raid delayed the Armada by a full year → gave England extra time to strengthen coastal defences</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July 1588</div></td>
-          <td style="width: 34%; font-weight: 700;">How did faster English ships outfight the Armada in the Channel?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>John Hawkins&#39;s sleek race-built galleons sailed faster than tall Spanish warships → stayed out of boarding reach</li><li>English crews fired rapid broadsides with brass culverins → battered tall Spanish hulls from a safe distance</li><li>Medina Sidonia&#39;s tight crescent protected slow supply ships → yet stopped Spanish soldiers boarding nimble English ships</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July 1588</div></td>
+          <td style="width: 33%; font-weight: 700;">How did faster English ships outfight the Armada in the Channel?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>John Hawkins&#39;s sleek race-built galleons sailed faster than tall Spanish warships → stayed out of boarding reach</li><li>English crews fired rapid broadsides with brass culverins → battered tall Spanish hulls from a safe distance</li><li>Medina Sidonia&#39;s tight crescent protected slow supply ships → yet stopped Spanish soldiers boarding nimble English ships</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">7–8 August 1588</div></td>
-          <td style="width: 34%; font-weight: 700;">How did burning fireships at Calais break the Spanish fleet’s shape?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Waiting off Calais for Parma&#39;s delayed army → left Spanish warships crowded in open water</li><li>At midnight, English captains steered eight fireships packed with pitch and gunpowder → drifted straight toward Spain&#39;s fleet</li><li>Terrified Spanish captains cut their anchor ropes in panic → broke their protective crescent shape forever</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">7–8 August 1588</div></td>
+          <td style="width: 33%; font-weight: 700;">How did burning fireships at Calais break the Spanish fleet’s shape?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Waiting off Calais for Parma&#39;s delayed army → left Spanish warships crowded in open water</li><li>At midnight, English captains steered eight fireships packed with pitch and gunpowder → drifted straight toward Spain&#39;s fleet</li><li>Terrified Spanish captains cut their anchor ropes in panic → broke their protective crescent shape forever</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Aug–Sept 1588</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Battle of Gravelines and fierce storms wreck Spain’s fleet?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>English warships attacked scattered Spanish ships at Gravelines → blasted wooden hulls at close range</li><li>Strong winds blocked the Channel → forced Medina Sidonia&#39;s damaged fleet north around Scotland and Ireland</li><li>Fierce storms smashed leaking, anchorless ships onto rocky cliffs → only 67 damaged ships reached Spain</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Aug–Sept 1588</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Battle of Gravelines and fierce storms wreck Spain’s fleet?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>English warships attacked scattered Spanish ships at Gravelines → blasted wooden hulls at close range</li><li>Strong winds blocked the Channel → forced Medina Sidonia&#39;s damaged fleet north around Scotland and Ireland</li><li>Fierce storms smashed leaking, anchorless ships onto rocky cliffs → only 67 damaged ships reached Spain</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Short Historical Focus • Key Feature (1 Short Paragraph • 5 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Short Historical Focus • Key Feature (1 Short Paragraph • 5 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Describe one key feature of the English race-built warships designed by Sir John Hawkins.</div>
         </div>
-        <div class="stem-line">Describe one key feature of the English race-built warships designed by Sir John Hawkins.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           <p class="wagoll-single-p">One key feature of Sir John Hawkins’s race-built warships was their lower, faster hull built for long-range cannon fire. Without high castles, these nimble galleons easily out-sailed tall Spanish ships, staying safely beyond boarding reach to fire rapid broadsides from long-range brass culverin cannons.</p>
@@ -388,11 +487,13 @@
       </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events of the Spanish Armada campaign in the summer of 1588.</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events of the Spanish Armada campaign in the summer of 1588.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -432,21 +533,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did early modern navies depend so heavily on seasoned wooden barrels for survival at sea?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–11</span>
         <span class="spec-pill">Enquiry 4 of 5 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 4: The Civil War, Regicide &amp; The Bill of Rights (1642–1689)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did conflict with Parliament cost King Charles I his head—and reshape monarchy?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 10 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 10 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -458,44 +561,46 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1629–1640</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Charles I’s eleven years of Personal Rule anger English MPs?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Believing in the Divine Right of Kings, Charles I dismissed MPs in 1629 → ruled alone for eleven years</li><li>Charles charged coastal Ship Money to inland towns → raised money without asking Parliament</li><li>MP John Hampden refused to pay inland Ship Money in 1637 → his court case stirred angry tax protests</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1629–1640</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Charles I’s eleven years of Personal Rule anger English MPs?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Believing in the <strong>Divine Right</strong> of Kings, Charles I dismissed MPs in <strong>1629</strong> → ruled alone for eleven years</li><li>Charles charged coastal <strong>Ship Money</strong> to inland towns → raised money without asking Parliament</li><li>MP John Hampden refused to pay inland <strong>Ship Money</strong> in <strong>1637</strong> → his court case stirred angry tax protests</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1640–1642</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Charles’s failed raid on the Five MPs start a civil war?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 4 January 1642, Charles marched armed guards into the Commons → tried to arrest Five MPs by force</li><li>Warned minutes earlier, the Five MPs fled by boat into London → left Charles humiliated by angry crowds</li><li>Charles fled north and raised his Royal Standard at Nottingham in August 1642 → started the Civil War</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1640–1642</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Charles’s failed raid on the Five MPs start a civil war?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>4 January 1642</strong>, Charles marched armed guards into the Commons → tried to arrest Five MPs by force</li><li>Warned minutes earlier, the Five MPs fled by boat into London → left Charles humiliated by angry crowds</li><li>Charles fled north and raised his Royal Standard at Nottingham in <strong>August 1642</strong> → started the Civil War</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1645–1648</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the New Model Army defeat Charles I at Naseby in 1645?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1645, Cromwell and Fairfax formed the New Model Army → replaced local militias that hated marching far</li><li>Soldiers and officers were promoted on merit rather than noble birth → created strict battlefield discipline</li><li>At Naseby in June 1645, Cromwell&#39;s cavalry smashed Royalist forces → captured Charles&#39;s cannons and secret letters</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1645–1648</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the New Model Army defeat Charles I at Naseby in 1645?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1645</strong>, Cromwell and Fairfax formed the <strong>New Model Army</strong> → replaced local militias that hated marching far</li><li>Soldiers and officers were promoted on merit rather than noble birth → created strict battlefield discipline</li><li>At Naseby in <strong>June 1645</strong>, Cromwell&#39;s cavalry smashed Royalist forces → captured Charles&#39;s cannons and secret letters</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1648–1649</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was King Charles I put on trial and beheaded in January 1649?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Even after defeat, Charles plotted with Scots to start a Second Civil War in 1648 → army leaders called him a man of blood</li><li>In December 1648, Colonel Pride arrested moderate MPs → left only the radical Rump Parliament</li><li>A High Court convicted Charles of high treason → he was beheaded at Whitehall on 30 January 1649</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1648–1649</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was King Charles I put on trial and beheaded in January 1649?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Even after defeat, Charles plotted with Scots to start a Second Civil War in <strong>1648</strong> → army leaders called him a man of blood</li><li>In <strong>December 1648</strong>, Colonel Pride arrested moderate MPs → left only the radical Rump Parliament</li><li>A High Court convicted Charles of <strong>high treason</strong> → he was beheaded at Whitehall on <strong>30 January 1649</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1660–1689</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Glorious Revolution and 1689 Bill of Rights limit kings?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Fearing Catholic King James II, seven nobles invited William of Orange → James fled to France in 1688</li><li>William and Mary accepted the 1689 Bill of Rights → banned kings from taxing without Parliament</li><li>Parliament&#39;s new limits ended Stuart claims to total power → absolute monarchy in England was dead</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1660–1689</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Glorious Revolution and 1689 Bill of Rights limit kings?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Fearing Catholic King James II, seven nobles invited William of Orange → James fled to France in <strong>1688</strong></li><li>William and Mary accepted the <strong>1689</strong> <strong>Bill of Rights</strong> → banned kings from taxing without Parliament</li><li>Parliament&#39;s new limits ended Stuart claims to total power → absolute monarchy in England was dead</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why Parliament put King Charles I on trial and executed him in January 1649.</div>
         </div>
-        <div class="stem-line">Explain why Parliament put King Charles I on trial and executed him in January 1649.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -530,21 +635,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did John Hampden’s refusal to pay 20 shillings in Ship Money turn into a national test case?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–13</span>
         <span class="spec-pill">Enquiry 5 of 5 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 5: Shifting Power: Crown, Church &amp; Parliament (1517–1689)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Which turning point shifted power most decisively from monarchs to Parliament?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 12 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -556,44 +663,46 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1517–1534</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Henry VIII’s Break with Rome strengthen Parliament’s role?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Henry VIII used statute laws from the Reformation Parliament to break with Rome → did not rule by royal orders alone</li><li>Inviting MPs to change religion and royal succession → turned Parliament into a vital partner in governing England</li><li>Selling dissolved monastery estates to local gentry → tied wealthy landowners to parliamentary power</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1517–1534</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Henry VIII’s Break with Rome strengthen Parliament’s role?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Henry VIII used statute laws from the Reformation Parliament to break with Rome → did not rule by royal orders alone</li><li>Inviting MPs to change religion and royal succession → turned Parliament into a vital partner in governing England</li><li>Selling dissolved monastery estates to local gentry → tied wealthy landowners to parliamentary power</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1559–1588</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Elizabeth’s settlement and the Armada unite Protestant England?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Elizabeth&#39;s 1559 Settlement built a moderate Protestant church → kept peace without harsh heresy trials</li><li>Small Sunday fines penalised stubborn Catholic recusants → kept parish order while avoiding civil war</li><li>Defeating Spain&#39;s Armada convinced English people God protected them → united Protestantism with national pride</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1559–1588</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Elizabeth’s settlement and the Armada unite Protestant England?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Elizabeth&#39;s <strong>1559</strong> Settlement built a moderate Protestant church → kept peace without harsh heresy trials</li><li>Small Sunday fines penalised stubborn Catholic recusants → kept parish order while avoiding civil war</li><li>Defeating Spain&#39;s Armada convinced English people God protected them → united Protestantism with national pride</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1603–1640</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Stuart Divine Right claims cause a clash with MPs by 1640?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Stuart kings James I and Charles I preached Divine Right → claimed kings answered only to God</li><li>Charles ruled eleven years without MPs and collected inland Ship Money → broke Tudor habits of partnership</li><li>Scottish Protestants rebelled against new prayer books → bankrupted Charles into recalling angry MPs in 1640</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1603–1640</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Stuart Divine Right claims cause a clash with MPs by 1640?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Stuart kings James I and Charles I preached Divine Right → claimed kings answered only to God</li><li>Charles ruled eleven years without MPs and collected inland Ship Money → broke Tudor habits of partnership</li><li>Scottish Protestants rebelled against new prayer books → bankrupted Charles into recalling angry MPs in <strong>1640</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1642–1649</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was the 1649 execution of Charles I a turning point for monarchy?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After winning at Naseby, Pride&#39;s Purge removed moderate MPs → left the Rump Parliament in charge</li><li>The Rump abolished both the monarchy and House of Lords → created a Commonwealth republic</li><li>Trying and executing Charles I publicly in 1649 → proved even a king had to obey the law</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1642–1649</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was the 1649 execution of Charles I a turning point for monarchy?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After winning at Naseby, Pride&#39;s Purge removed moderate MPs → left the Rump Parliament in charge</li><li>The Rump abolished both the monarchy and House of Lords → created a <strong>Commonwealth</strong> republic</li><li>Trying and executing Charles I publicly in <strong>1649</strong> → proved even a king had to obey the law</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1660–1689</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1689 Bill of Rights shift power from Crown to Parliament?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>William III and Mary II accepted the 1689 Bill of Rights → created a constitutional monarchy in Britain</li><li>The settlement ended the royal veto and unapproved taxes → shifted supreme power from Crown to Parliament</li><li>After 170 years of conflict since 1517 → Britain was ruled by King-in-Parliament rather than one king&#39;s will</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1660–1689</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1689 Bill of Rights shift power from Crown to Parliament?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>William III and Mary II accepted the <strong>1689</strong> Bill of Rights → created a <strong>constitutional monarchy</strong> in Britain</li><li>The settlement ended the royal veto and unapproved taxes → shifted supreme power from Crown to Parliament</li><li>After 170 years of conflict since <strong>1517</strong> → Britain was ruled by King-in-Parliament rather than one king&#39;s will</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the Bill of Rights passed by Parliament in 1689.</div>
         </div>
-        <div class="stem-line">Explain one consequence of the Bill of Rights passed by Parliament in 1689.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -627,11 +736,13 @@
       </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Balanced Essay + Verdict • 15 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Balanced Essay + Verdict • 15 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">‘The execution of Charles I in 1649 was the most significant turning point in the struggle between Crown and Parliament.’ How far do you agree?</div>
         </div>
-        <div class="stem-line">‘The execution of Charles I in 1649 was the most significant turning point in the struggle between Crown and Parliament.’ How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -671,60 +782,26 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why could Henry VIII not simply declare himself Supreme Head by royal decree without Parliament?</div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
-          <td style="width: 34%; font-weight: 700;">The Reformation &amp; The Break with Rome (1517–1547)</td>
-          <td>Luther&#39;s 95 arguments attacked friars selling indulgences for Purgatory → challenged the Pope&#39;s spiritual power</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
-          <td style="width: 34%; font-weight: 700;">Elizabeth I &amp; The Middle Way (1558–1588)</td>
-          <td>Catholic Queen Mary I burned nearly 300 Protestants as heretics → left bitter religious anger across England</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
-          <td style="width: 34%; font-weight: 700;">The Spanish Armada &amp; Naval Warfare (1588)</td>
-          <td>Elizabeth sent soldiers to help Protestant Dutch rebels → angered Philip II by attacking Spanish rule in the Netherlands</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
-          <td style="width: 34%; font-weight: 700;">The Civil War, Regicide &amp; The Bill of Rights (1642–1689)</td>
-          <td>Believing in the Divine Right of Kings, Charles I dismissed MPs in 1629 → ruled alone for eleven years</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
-          <td style="width: 34%; font-weight: 700;">Shifting Power: Crown, Church &amp; Parliament (1517–1689)</td>
-          <td>Henry VIII used statute laws from the Reformation Parliament to break with Rome → did not rule by royal orders alone</td>
-        </tr></tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    HistoryStep &bull; Crown, Church, or Parliament? Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>

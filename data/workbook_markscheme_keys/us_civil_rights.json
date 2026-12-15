@@ -1,0 +1,276 @@
+{
+  "unitId": "us_civil_rights",
+  "version": "1.0",
+  "lessons": {
+    "l1_jim_crow_brown_till": {
+      "step1Heading": "Step 1 • Oklahoma Water Cooler Scaffolder (1939)",
+      "tableCols": [
+        "Source Hotspot / Clue",
+        "Expected Annotation & Historical Meaning"
+      ],
+      "tableRows": [
+        [
+          "Printed 'COLORED' sign",
+          "State and city Jim Crow laws made separation legal and routine in public buildings under the false claim of 'separate but equal'."
+        ],
+        [
+          "Paper cup & water cooler",
+          "Public facilities for Black citizens were consistently underfunded and inferior, disproving the legal lie that 'separate' facilities were equal."
+        ],
+        [
+          "Separate 'WHITE / COLORED' wall signs",
+          "Physical signs policed everyday space and humiliated Black citizens daily; challenging unwritten racial rules risked white intimidation or violence, as Emmett Till's 1955 murder proved."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "Centrepiece Source Synthesis",
+          "prompt": "Using your notes on Brown v. Board (1954) and Emmett Till (1955), explain why winning one Supreme Court vote did not stop everyday separation and fear:",
+          "answer": "Although Brown v. Board (May 1954) declared school segregation illegal, White Citizens' Councils sacked and evicted activists while an all-white jury acquitted Emmett Till's killers—proving court rulings needed mass protest to enforce change."
+        }
+      ]
+    },
+    "l2_montgomery_little_rock": {
+      "step1Heading": "Step 1 • Montgomery & Little Rock Myth Scaffolder",
+      "tableCols": [
+        "Public Myth",
+        "Archival Reality & Proof Key"
+      ],
+      "tableRows": [
+        [
+          "Myth 1: \"Rosa Parks was just a tired old seamstress who refused to move by accident.\"",
+          "False: 42-year-old Parks was a trained NAACP secretary who had previously campaigned against segregation; Jo Ann Robinson's Women's Political Council had boycott leaflets ready to trigger a 381-day boycott."
+        ],
+        [
+          "Myth 2: \"Martin Luther King Jr. organised the Montgomery boycott on his own overnight.\"",
+          "False: while King led the Montgomery Improvement Association, Black churches, E. D. Nixon, Jo Ann Robinson, and disciplined 300-car carpools kept 381 days of mass walking alive until the Browder v. Gayle ruling."
+        ],
+        [
+          "Myth 3: \"President Eisenhower eagerly rushed troops to Little Rock because he championed mixed schools.\"",
+          "False: Eisenhower acted reluctantly only when Governor Orval Faubus defied federal court orders and white mobs rioted outside Central High—sending the 101st Airborne to uphold federal law and Cold War prestige."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "Step 2 • WPC Boycott Flyer (2 Dec 1955) & Bus 2857 Plan (Audio Tour)",
+          "prompt": "How do this flyer and the Bus 2857 seating plan disprove the myth that Rosa Parks sat in a whites-only front seat or sparked an unplanned boycott?",
+          "answer": "Court Exhibit A proves Rosa Parks sat in the first row of the designated 'Colored' middle section, refuting claims she broke rules by sitting in the front whites-only seats."
+        }
+      ]
+    },
+    "l3_sit_ins_freedom_rides": {
+      "step1Heading": "Step 1 • Interactive Sit-Ins & Freedom Rides Route Map",
+      "tableCols": [
+        "Map Pin / Criterion",
+        "Expected Pupil Geography & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "1. Greensboro, NC (Feb 1960)",
+          "Four Black college students (including Ezell Blair Jr.) sat calmly at Woolworth's whites-only lunch counter, sparking polite sit-ins across 55 Southern cities."
+        ],
+        [
+          "2. Nashville & Raleigh / SNCC (Apr 1960)",
+          "Non-violent workshops led by students like Diane Nash forced Nashville stores to desegregate, while Ella Baker helped students form independent SNCC (Apr 1960)."
+        ],
+        [
+          "3. Washington D.C. Launch (4 May 1961)",
+          "CORE chief James Farmer launched 13 interracial Freedom Riders south from Washington D.C. to test federal bans on segregated interstate bus terminals."
+        ],
+        [
+          "4. Anniston & Birmingham (14 May 1961)",
+          "KKK mobs firebombed a Greyhound bus in Anniston and beat riders in Birmingham for 15 minutes while police Chief Bull Connor stayed away."
+        ],
+        [
+          "5. Montgomery → Jackson, MS (Summer 1961)",
+          "Diane Nash refused to let mob terror win: hundreds of SNCC riders went 'Jail, No Bail' in Jackson and Parchman Penitentiary until Robert Kennedy secured the Sept 1961 ICC ban."
+        ],
+        [
+          "LEG 1 • Greensboro → Nashville (1960)",
+          "Four neatly dressed students sparked sit-ins across 55 cities; lost sales forced shops in Nashville and elsewhere to desegregate while Ella Baker guided students into SNCC [3.1–3.2]."
+        ],
+        [
+          "LEG 2 • D.C. → Anniston & Birmingham (May 1961)",
+          "On 14 May 1961, segregationists firebombed the CORE Greyhound bus outside Anniston and beat riders at Birmingham station while Bull Connor kept police away [3.3]."
+        ],
+        [
+          "LEG 3 • Montgomery → Jackson, MS (Summer 1961)",
+          "SNCC's 'Jail, No Bail' packed Mississippi's Parchman Penitentiary with riders, shaming Washington until Robert Kennedy pushed the Sept 1961 ICC bus-terminal ban [3.4–3.5]."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "Step 2 • SNCC Rules (1960) & Durham Sit-In Photo (Audio Tour)",
+          "prompt": "Using SNCC’s 1960 rule sheet above alongside the Durham sit-in tour, why did calm appearance and strict self-control make sit-ins so hard for segregationists to defeat?",
+          "answer": "Smartly dressed students reading textbooks while staying strictly peaceful stripped segregationists of any 'law and order' excuse and exposed violent attacks on national television."
+        }
+      ]
+    },
+    "l4_birmingham_march_washington": {
+      "step1Heading": "Step 1 • Causation Web Scaffolder (1963–1964)",
+      "tableCols": [
+        "Turning Point",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "Apr–May 1963 • Project C & Children’s Crusade",
+          "SCLC and Fred Shuttlesworth backed Project C; in jail King defended urgent action, then James Bevel trained 1,000+ pupils—Bull Connor blasted kids with fire hoses and dogs on TV. Link → Shocking images of police hoses against schoolchildren embarrassed Washington worldwide."
+        ],
+        [
+          "11 June & 28 Aug 1963 • JFK & March",
+          "On 11 June 1963, JFK moved Wallace aside and proposed a Civil Rights Bill; on 28 Aug, Philip Randolph and Bayard Rustin led 250,000 at Lincoln Memorial for King's 'I Have a Dream'. Link → Yet white supremacist bombs tested federal commitment just 18 days later before LBJ pushed Congress."
+        ],
+        [
+          "Sept 1963–July 1964 • Church Bombing & LBJ’s Act",
+          "KKK bombers killed four Black girls at 16th Street Baptist Church in Sept 1963; after JFK's assassination, President Lyndon Johnson pushed Congress to pass the 1964 Civil Rights Act."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check",
+          "prompt": "What If Check: Remove the Children’s Crusade television photos of May 1963. Would Congress have passed the 1964 Civil Rights Act as quickly?",
+          "answer": "Without May 1963 television images of dogs and fire hoses hitting schoolchildren, Southern senators could have kept blocking legislation—television turned local brutality into a presidential moral emergency."
+        },
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "",
+          "answer": "Birmingham's Children's Crusade broke national apathy, the 250,000-strong March showed peaceful mass demand, and LBJ leveraged tragedy and grief into the 1964 Civil Rights Act."
+        },
+        {
+          "code": "Source",
+          "label": "Step 2 • Letter From Birmingham Jail (16 Apr 1963)",
+          "prompt": "Why did King argue that white moderates telling Black citizens to \"wait\" were holding back freedom just as much as open racists?",
+          "answer": "King argued that white moderates praising order over justice delayed freedom indefinitely—making polite caution a bigger barrier than open extremism."
+        }
+      ]
+    },
+    "l5_selma_voting_rights": {
+      "step1Heading": "Step 1 • Dual-Track Graph Scaffolder (1964–1965)",
+      "tableCols": [
+        "Stage Anchor",
+        "Dual-Track Plot & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "[5.1] July 64 • Civil Rights Act Passed",
+          "Law (7): 1964 Act barred public segregation. Danger (8): poll taxes, impossible tests, and Klan threats blocked Black voters."
+        ],
+        [
+          "[5.2] Aug 64 • Freedom Summer & Hamer TV",
+          "Law (6): weak protection for rural workers. Danger (9): 3 Freedom Summer workers murdered and Fannie Lou Hamer beaten for registering."
+        ],
+        [
+          "[5.3] 7 Mar 65 • Bloody Sunday Selma Bridge",
+          "Law (5): Alabama troopers violently blocked peaceful marchers. Danger (10 — Peak Crisis): tear gas and clubs hospitalised marchers on live TV."
+        ],
+        [
+          "[5.4] 15 Mar 65 • LBJ Speech & Highway 80",
+          "Law (8): LBJ vowed a Voting Rights Bill and federal troops protected 25,000 Highway 80 marchers. Danger (6): local hostility remained high."
+        ],
+        [
+          "[5.5] Aug 65 • Voting Rights Act Signed",
+          "Law (10): Federal examiners banned tests and lifted Black registration dramatically. Danger (3): legal voter barriers collapsed, though intimidation lingered."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Contrast",
+          "label": "Dual-Track Contrast Note",
+          "prompt": "Contrast how the two tracks pulled against each other across the turning points:",
+          "answer": "At [5.3] Bloody Sunday (7 Mar 1965), federal law promised equal citizenship yet state troopers gas-bombed and beat John Lewis and Amelia Boynton in full view of cameras—a 5-point gulf."
+        },
+        {
+          "code": "Source",
+          "label": "Step 3 • John Lewis on Bloody Sunday (7 Mar 1965) & Selma Tour",
+          "prompt": "How do John Lewis’s eyewitness account and televised scenes from Selma explain why Congress moved rapidly to pass the 1965 Voting Rights Act?",
+          "answer": "The sharp visual clash between armed state power and dignified unarmed marchers shocked millions on evening TV, forcing LBJ and Congress to pass the 1965 Voting Rights Act immediately."
+        }
+      ]
+    },
+    "l6_malcolm_x_black_power": {
+      "step1Heading": "Step 1 • Progress Paradox Scaffolder (1964–1968)",
+      "tableCols": [
+        "Dimension / Focus",
+        "1964–65 Laws (South Focus)",
+        "Lived Reality in Northern Cities"
+      ],
+      "tableRows": [
+        [
+          "Laws & Housing",
+          "1964 & 1965 Acts outlawed legal Jim Crow signs and Southern voter bans—until Martin Luther King noted laws alone could not pay rent or buy northern homes [6.5].",
+          "Banks denied home loans and white suburbs shut out Black buyers, crowding families into dilapidated slum tenements despite federal paper laws [6.2]."
+        ],
+        [
+          "Jobs & Policing",
+          "Southern laws ended official segregation counters and polling tests, yet did not fix national wealth gaps or local police practices [6.2, 6.5].",
+          "High unemployment, rough white-dominated policing, and despair sparked Watts (1965), Newark, and Detroit (1967); Black Panthers patrolled police with law books and ran free breakfasts [6.2, 6.4]."
+        ],
+        [
+          "Protest Tactics",
+          "SCLC and early SNCC stressed non-violent civil disobedience, interracial allies, and integration into existing American institutions [6.1, 6.3].",
+          "Malcolm X rejected turning the other cheek; after James Meredith was shot (June 1966), Stokely Carmichael called for 'Black Power', and Black Panthers organised armed community patrols and free clinics [6.1, 6.3–6.4]."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Side 1",
+          "label": "Case A • Urban Poverty & Policing",
+          "prompt": "Use [6.2, 6.5]: Watts (1965), Detroit (1967), bank loan denial, Kerner/poverty shifts, and King's Poor People's focus.",
+          "answer": "Watts (1965) and Detroit (1967) erupted over slum housing, joblessness, and police brutality—proving urban economic despair drove northern anger even where segregation laws never existed."
+        },
+        {
+          "code": "Side 2",
+          "label": "Case B • Malcolm X & Black Power",
+          "prompt": "Use [6.1, 6.3–6.4]: Malcolm X's pride & self-defence, Stokely Carmichael (June 1966), and Panther 10-Point / breakfast programmes.",
+          "answer": "Malcolm X's uncompromising speech, Stokely Carmichael's 1966 Black Power slogan, and Black Panther survival programmes gave disillusioned youth a positive identity and bold new strategy."
+        },
+        {
+          "code": "Source",
+          "label": "Step 3 • Paired Voices: Malcolm X (1964) & Black Panthers (1966)",
+          "prompt": "Why did Malcolm X and the Panthers gain huge support in cities like Oakland and Detroit even among people who respected King’s Southern triumphs?",
+          "answer": "In Northern cities without Jim Crow signs, voting laws did not fix slums, police violence, or joblessness—making Malcolm X's self-defence and the Panthers' housing/jobs platform far more urgent."
+        }
+      ]
+    },
+    "l7_global_protest_bristol_mexico": {
+      "step1Heading": "Step 1 • Transatlantic Protest Scaffolder (1963–1968)",
+      "tableCols": [
+        "Dimension / Focus",
+        "Stephen Tuck (2014)",
+        "Kennetta Hammond Perry (2015)"
+      ],
+      "tableRows": [
+        [
+          "Best Proof",
+          "Paul Stephenson explicitly cited Rosa Parks's 1955 Montgomery boycott; MLK's Dec 1964 visit sparked CARD; Malcolm X visited Smethwick (Feb 1965), and Black Power salutes echoed globally in Mexico City (1968).",
+          "Commonwealth pioneers fought Britain's own unwritten colour bar from 1958–59 (Claudia Jones); WIDC and Bristol students forced bus owners to hire Sikh conductor Raghbir Singh and prompted Wilson's 1965 & 1968 Acts."
+        ],
+        [
+          "What It Misses",
+          "View A overlooks 1948 Commonwealth citizenship, Claudia Jones's 1959 Carnival, Sikh/Caribbean Bristol solidarity, and the absence of formal US-style Jim Crow laws in Britain.",
+          "View B downplays how US tactics (Montgomery boycott rules), personal visits by King (1964) and Malcolm X (1965), and 1968 Olympic Black Power symbols directly inspired British activists."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Factor Weighing",
+          "prompt": "Which View Best Explains 1960s Protest Outside America? Tick & Explain Briefly:",
+          "answer": "'Two-Way Exchange' fits best: British pioneers brought home-grown anti-colonial organisation against an unwritten colour bar while borrowing boycotts and solidarity from US leaders."
+        },
+        {
+          "code": "Source",
+          "label": "Step 3 • Paul Stephenson on Bristol (April 1963) & March Tour",
+          "prompt": "How do Paul Stephenson’s own words support both Tuck’s transatlantic argument and Perry’s emphasis on local British agency?",
+          "answer": "Stephenson directly cited Montgomery and Rosa Parks (supporting Tuck) while uniting Caribbean, Asian, and local Bristol allies against Britain's unwritten colour bar (supporting Perry)."
+        }
+      ]
+    }
+  }
+}

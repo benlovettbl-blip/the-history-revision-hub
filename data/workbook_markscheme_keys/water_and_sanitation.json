@@ -1,0 +1,207 @@
+{
+  "unitId": "water_and_sanitation",
+  "version": "1.0",
+  "lessons": {
+    "lesson_1": {
+      "step1Heading": "Step 1 • Roman Water Causation Scaffolder (AD 43–410)",
+      "tableCols": [
+        "Turning Point",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1. AD 43: Packed Walled Cities",
+          "Claudius's conquest packed thousands into crowded walled towns without drains, turning open village cesspits into lethal epidemic risks. Link → Dirty local town rivers forced Roman army engineers to search distant hillsides for fresh springs."
+        ],
+        [
+          "2. Gravity Aqueducts & Castella",
+          "Stone aqueducts carried pure spring water gently downhill into high castella settling tanks, feeding street fountains, baths, and villas via clay and lead pipes. Link → Reliable pressurised flow made large public bathhouses possible across major towns."
+        ],
+        [
+          "3. Heated Thermae & Romanitas",
+          "For a tiny coin, rich and poor scraped sweat with bronze strigils inside hypocaust-heated rooms before plunging into the icy frigidarium—built to showcase proud Romanitas. Link → Yet without germ science, bathing habits and metal pipes hid invisible dangers."
+        ],
+        [
+          "4. Lead Pipes & AD 410 Loss",
+          "Shared tersorium sponges and stagnant pools spread whipworm and dysentery while lead pipes caused plumbism; when legions left in AD 410, taxes and engineers vanished and aqueducts decayed."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check",
+          "prompt": "Survival vs Luxury Check: If Roman builders mainly wanted to showcase Romanitas rather than stop germs, how do shared sponges and warm bathwater support that?",
+          "answer": "Shared latrine sponges and stagnant warm bathpools actually spread stomach germs, proving grand marble baths prioritised social display and Romanitas prestige over fighting invisible microbes."
+        },
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Verdict: Overall, did Roman plumbing protect ordinary Britons or showcase imperial power most?",
+          "answer": "Roman aqueducts delivered clean spring drinking fountains, yet bathhouses spread waterborne worms and collapsed once imperial taxes ended—showing Romanitas power mattered as much as citizen health."
+        },
+        {
+          "code": "Source",
+          "label": "Source C • Roman Bathhouse Cutaway",
+          "prompt": "Explain how the underground furnace and tiered pools shown in Source C made bathing enjoyable yet hid invisible health dangers:",
+          "answer": "The underground furnace heated water for luxurious social bathing, yet rarely drained warm pools and shared toilet areas silently bred whipworm and dysentery."
+        }
+      ]
+    },
+    "lesson_2": {
+      "step1Heading": "Step 1 • Medieval Towns Scaffolder",
+      "tableCols": [
+        "Dimension / Focus",
+        "Traditional View",
+        "Modern View"
+      ],
+      "tableRows": [
+        [
+          "Town Streets",
+          "No underground sewers; butchers dumped offal in gutters, tanners used urine vats, and dyers fouled downstream drinking water [2.1].",
+          "Families hired night-time gong farmers, bailiffs paid street rakers in London, York, and Coventry, and Court Leet courts fined filthy householders [2.2]."
+        ],
+        [
+          "Abbey Wealth",
+          "Townspeople lacked abbeys' wealth and engineering; filthy lanes contrasted sharply with wealthy religious houses [2.1, 2.3].",
+          "Christ Church Priory piped hillside spring water through five grit-settling tanks and flushed stone toilets with diverted streams—showing skilled medieval engineering existed [2.3]."
+        ],
+        [
+          "1348 & 1388",
+          "Doctors knew nothing of Yersinia pestis rat fleas, blaming miasma, stars, and God while bonfires failed to halt 1348 deaths [2.4].",
+          "Councils enforced 40-day quarantines and Parliament's 1388 Statute of Cambridge imposed £20 river-dumping fines; boroughs lacked steady taxes and pumps, not laws [2.4–2.5]."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Factor Weighing",
+          "prompt": "Tick the main reason medieval town streets stayed dirty despite local laws:",
+          "answer": "'No steady taxes, pumps, or inspectors' matches [2.5]: small boroughs enforced laws where they could, yet lacked steady tax funding and mechanical pumps."
+        },
+        {
+          "code": "Source",
+          "label": "Source C • Canterbury Waterworks Plan (c. 1165)",
+          "prompt": "Explain how Source C backs the Modern View—and why nearby towns struggled to copy Prior Wibert’s system:",
+          "answer": "Source C proves medieval engineers understood clean settling tanks and flushing water; poor market boroughs simply lacked a rich abbey's enclosed hillside and steady revenue."
+        }
+      ]
+    },
+    "lesson_3": {
+      "step1Heading": "Step 1 • Harington 1596 Ajax Woodcut Scaffolder",
+      "tableCols": [
+        "Source Hotspot / Clue",
+        "Expected Annotation & Historical Meaning"
+      ],
+      "tableRows": [
+        [
+          "Label A (Top Cistern)",
+          "Cistern A held stored gravity water to flush the bowl, yet 1596 towns lacked pressurised street water mains—later elm pipes (1613) only reached paying homes."
+        ],
+        [
+          "Labels D & K (Seat & Brass Valve)",
+          "Pulling valve K released water downward to wash waste from the seat pan before shutting to trap foul air—a royal novelty ordinary households skipped for 200 years."
+        ],
+        [
+          "Labels m & N (Stone Pot & Cesspit)",
+          "Without street sewers, waste still dropped into an underground vault/cesspit (N) that cracked, leaked into wells, and required midnight nightsoil men—just like Pepys's flooded cellar."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "Centrepiece Source Synthesis",
+          "prompt": "Using Harington’s 1596 diagram, Myddelton’s New River, and Pepys’s 1660 diary, why did Tudor and Stuart inventions fail to stop the 1665 Great Plague?",
+          "answer": "Harington's toilet lacked street sewers, Myddelton's New River skipped poor alleys, and leaking cesspits polluted wells—meanwhile 1665 officials blamed miasma and killed cats and dogs, letting plague rat fleas multiply."
+        }
+      ]
+    },
+    "lesson_4": {
+      "step1Heading": "Step 1 • Crisis-to-Action Graph Scaffolder (1800–1865)",
+      "tableCols": [
+        "Stage & Turning Point",
+        "Expected Plot Score & Justification"
+      ],
+      "tableRows": [
+        [
+          "1800–40 • Back-to-Back Courts",
+          "Suggested urgency 3/10: horrific back-to-back cellar slums cut Manchester life spans to 19, yet Westminster did almost nothing."
+        ],
+        [
+          "1831–32 • Blue Death Cholera",
+          "Suggested urgency 5/10: panic over 52,000 'Blue Death' victims only led councils to burn useless pitch and tar barrels against foul smells."
+        ],
+        [
+          "1842–48 • Chadwick & Weak Act",
+          "Suggested urgency 6/10: Chadwick forced the 1848 Act onto paper, yet laissez-faire councils ignored optional rules to save ratepayers' money."
+        ],
+        [
+          "June 1858 • The Great Stink",
+          "Suggested urgency 10/10 (Turning Point): 200,000 water closets turned the 35°C Thames into The Great Stink; choking MPs voted £3m in 18 days."
+        ],
+        [
+          "1859–65 • Bazalgette’s Sewers",
+          "Suggested urgency 9/10: sustained engineering action built 82 miles of sloped brick intercepting sewers lifting sewage cleanly out with the tide."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "1848 Ignored vs 1858 Action",
+          "prompt": "",
+          "answer": "MPs left the 1848 Act optional because ratepayers feared taxes and cholera hit slums hardest; in June 1858, raw sewage stench invaded Parliament itself, forcing MPs to vote £3m in 18 days."
+        },
+        {
+          "code": "Q2",
+          "label": "Mayhew (1849) & King Cholera (1852)",
+          "prompt": "",
+          "answer": "Mayhew proves starving families drank straight from open sewer ditches; burning tar ignored water, while 200,000 flushing closets pushed even more cholera-laden sewage into Thames drinking water."
+        }
+      ]
+    },
+    "lesson_5": {
+      "step1Heading": "Step 1 • Interactive 1854 Soho Street Grid",
+      "tableCols": [
+        "Map Pin / Criterion",
+        "Expected Pupil Geography & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "1. Broad Street Pump (500+ deaths)",
+          "Over 500 Soho residents died in 10 days around this well; John Snow mapped the death cluster and had its handle removed on 8 Sept 1854."
+        ],
+        [
+          "2. 40 Broad Street Cesspool (Baby Frances)",
+          "Reverend Henry Whitehead traced the first case to baby Frances Lewis at No. 40; soiled nappy water seeped three feet through a cracked cesspool into the well."
+        ],
+        [
+          "3. Lion Brewery (70 workers, 0 deaths)",
+          "Every worker drank boiled/fermented free beer instead of Broad Street pump water—and all 70 survived untouched."
+        ],
+        [
+          "4. Poland St Workhouse (Own Well)",
+          "The Workhouse drew from its own separate piped well rather than Broad Street's contaminated pump, proving air miasma was not the killer."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Snow & Whitehead Detective Chain (1854)",
+          "prompt": "",
+          "answer": "Brewery workers breathing identical Soho air stayed healthy by drinking beer instead of pump water, while Whitehead proved soiled water from No. 40 leaked 3ft straight into the Broad Street well."
+        },
+        {
+          "code": "Q2",
+          "label": "Lab Proof & 1867 Votes (1861–1875)",
+          "prompt": "",
+          "answer": "Officials doubted Snow without seeing a microbe until Pasteur's 1861 swan-neck flasks; meanwhile, 1867 working-class votes pressed Disraeli to pass the compulsory 1875 Act (later sealed by Koch isolating cholera in 1884)."
+        },
+        {
+          "code": "Q3",
+          "label": "Spot Map Evidence (1854)",
+          "prompt": "",
+          "answer": "Black death bars packed around Broad Street—yet skipped the nearby Brewery and Workhouse—pinpointing the exact water source whose handle removal on 8 Sept ended the outbreak."
+        }
+      ]
+    }
+  }
+}

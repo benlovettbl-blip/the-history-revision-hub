@@ -8,34 +8,61 @@
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #7c2d12 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #7c2d12 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #7c2d12; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #fff7ed; color: #7c2d12; border: 1px solid #fed7aa; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #7c2d12; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #7c2d12; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #7c2d12; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #fff7ed; color: #7c2d12; border: 1px solid #fed7aa; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #7c2d12; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
+    .recto-q-answer:last-child { margin-bottom: 0; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-prompt { color: #475569; font-weight: 600; }
+    .recto-q-body { color: #1e293b; }
+    .key-ans-tag { display: inline-block; background: #fff7ed; color: #7c2d12; border: 1px solid #fed7aa; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #7c2d12; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #7c2d12; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #7c2d12; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #7c2d12; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #7c2d12; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -45,42 +72,102 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        The History Revision Hub &bull; Page-Matched Year 7 Teacher Copy &amp; Tiered WAGOLLs
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 7 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          Medieval England: 1066–1485 — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        Medieval England: 1066–1485 — Pupil Workbook Teacher Copy
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Thinking Lab Guides &amp; Tiered Models
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">Year 7 &bull; 5 Enquiries</span>
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 7 &bull; 5 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">1066 &amp; The Battle of Hastings</td>
+          <td>Edward the Confessor died childless on <strong>5 January 1066</strong> → left no son to inherit the English throne</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Castles, Terror &amp; The Domesday Book (1066–1086)</td>
+          <td>Using forced Saxon labour, Normans built over 500 timber castles in 8 to 14 days → secured England fast</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Crown vs Church: Henry II &amp; Thomas Becket (1154–1174)</td>
+          <td>Thomas Becket was Henry II&#39;s hunting friend and loyal Chancellor → wore silk robes and enforced royal orders</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">King John &amp; Magna Carta (1199–1225)</td>
+          <td>In 1204, King Philip II of France captured Normandy → handed King John a humiliating military defeat</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">The Black Death &amp; The Peasants’ Revolt (1348–1381)</td>
+          <td>In <strong>June 1348</strong>, a ship from Gascony docked at Melcombe Regis → brought plague-infected rats and fleas ashore</td>
+        </tr></tbody>
+        </table>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Cornell note checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; Medieval England, 1066–1485 Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–3</span>
         <span class="spec-pill">Enquiry 1 of 5 &bull; Year 7</span>
       </div>
       <div class="q-title">Enquiry 1: 1066 &amp; The Battle of Hastings</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did William of Normandy win the Battle of Hastings in 1066?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -92,44 +179,46 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Jan 1066</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the death of Edward the Confessor spark a royal crisis?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Edward the Confessor died childless on 5 January 1066 → left no son to inherit the English throne</li><li>A council of earls and bishops called the Witan elected kings → royal blood alone did not decide</li><li>The Witan crowned wealthy Earl Harold Godwinson within hours → angered rival foreign claimants</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Jan 1066</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the death of Edward the Confessor spark a royal crisis?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Edward the Confessor died childless on <strong>5 January 1066</strong> → left no son to inherit the English throne</li><li>A council of earls and bishops called the <strong>Witan</strong> elected kings → royal blood alone did not decide</li><li>The <strong>Witan</strong> crowned wealthy Earl Harold Godwinson within hours → angered rival foreign claimants</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1066</div></td>
-          <td style="width: 34%; font-weight: 700;">Who were the three rival claimants fighting for the English crown?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>King Harold II held the throne inside England → mobilised English armies to fight two foreign invaders</li><li>Duke William cited Edward&#39;s 1051 promise and Harold&#39;s 1064 oath on holy relics → won the Pope&#39;s banner</li><li>Harald Hardrada claimed England under an older royal pact → prepared a Viking attack from Scandinavia</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1066</div></td>
+          <td style="width: 33%; font-weight: 700;">Who were the three rival claimants fighting for the English crown?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>King Harold II held the throne inside England → mobilised English armies to fight two foreign invaders</li><li>Duke William cited Edward&#39;s 1051 promise and Harold&#39;s 1064 oath on holy relics → won the Pope&#39;s banner</li><li>Harald Hardrada claimed England under an older royal pact → prepared a Viking attack from Scandinavia</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Sept 1066</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Battle of Stamford Bridge weaken King Harold’s army?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Harold marched 190 miles north in four days → caught unarmoured Vikings by surprise at Stamford Bridge</li><li>Harold killed Hardrada and shattered 300 longships down to 24 → yet lost many of his best warriors</li><li>Fighting in Yorkshire left southern beaches empty → Duke William landed unopposed at Pevensey Bay</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Sept 1066</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Battle of Stamford Bridge weaken King Harold’s army?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Harold marched <strong>190 miles</strong> north in four days → caught unarmoured Vikings by surprise at Stamford Bridge</li><li>Harold killed Hardrada and shattered 300 longships down to 24 → yet lost many of his best warriors</li><li>Fighting in Yorkshire left southern beaches empty → Duke William landed unopposed at Pevensey Bay</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">14 Oct 1066</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Saxon shield wall hold back Norman charges on Senlac Hill?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Harold lined his exhausted army across steep Senlac Hill → slowed down Norman horses charging uphill</li><li>Saxons locked round wooden shields shoulder to shoulder → blocked Norman arrows and horsemen for five hours</li><li>Trained housecarls swung heavy two-handed battleaxes in front → backed up by peasant fyrd soldiers behind</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">14 Oct 1066</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Saxon shield wall hold back Norman charges on Senlac Hill?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Harold lined his exhausted army across steep Senlac Hill → slowed down Norman horses charging uphill</li><li>Saxons locked round wooden shields shoulder to shoulder → blocked Norman arrows and horsemen for five hours</li><li>Trained housecarls swung heavy two-handed battleaxes in front → backed up by peasant fyrd soldiers behind</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">14 Oct 1066</div></td>
-          <td style="width: 34%; font-weight: 700;">How did William’s feigned retreats break the Saxon shield wall?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Norman horsemen charged uphill and pretended to flee → tricked Saxon fyrd fighters into chasing downhill</li><li>Once Saxons left the ridge onto flat ground → Norman riders wheeled round to surround and cut them down</li><li>At dusk, King Harold was killed, traditionally by an arrow in the eye → William won England&#39;s crown</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">14 Oct 1066</div></td>
+          <td style="width: 33%; font-weight: 700;">How did William’s feigned retreats break the Saxon shield wall?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Norman horsemen charged uphill and pretended to flee → tricked Saxon fyrd fighters into chasing downhill</li><li>Once Saxons left the ridge onto flat ground → Norman riders wheeled round to surround and cut them down</li><li>At dusk, King Harold was killed, traditionally by an arrow in the eye → William won England&#39;s crown</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 3 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 3 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why William of Normandy achieved victory at the Battle of Hastings in 1066.</div>
         </div>
-        <div class="stem-line">Explain why William of Normandy achieved victory at the Battle of Hastings in 1066.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -164,21 +253,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> If bloodline succession was not legally established in 1066, what gave a medieval claimant true legitimacy: election, oaths, or military force?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–5</span>
         <span class="spec-pill">Enquiry 2 of 5 &bull; Year 7</span>
       </div>
       <div class="q-title">Enquiry 2: Castles, Terror &amp; The Domesday Book (1066–1086)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did fewer than 10,000 Normans control two million Anglo-Saxons?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 4 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -190,44 +281,46 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1066–1068</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Motte and Bailey castles help 10,000 Normans rule England?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Using forced Saxon labour, Normans built over 500 timber castles in 8 to 14 days → secured England fast</li><li>A steep ten-metre earth motte held a wooden watchtower → let Normans watch roads, rivers, and towns</li><li>Below the mound, a fenced bailey sheltered Norman horsemen → let small garrisons crush local rebellions fast</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1066–1068</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Motte and Bailey castles help 10,000 Normans rule England?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Using forced Saxon labour, Normans built over 500 timber castles in 8 to 14 days → secured England fast</li><li>A steep ten-metre earth motte held a wooden watchtower → let Normans watch roads, rivers, and towns</li><li>Below the mound, a fenced bailey sheltered Norman horsemen → let small garrisons crush local rebellions fast</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1069–1070</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did King William order the brutal destruction of Yorkshire in 1069?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1069, English rebels and Danish allies captured York and killed its Norman garrison → threatened William&#39;s rule</li><li>Norman troops burned crops, killed farm animals, smashed ploughs, and salted soil → left rebels nothing to eat</li><li>Orderic Vitalis wrote that over 100,000 civilians starved → terror broke northern resistance for generations</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1069–1070</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did King William order the brutal destruction of Yorkshire in 1069?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In 1069, English rebels and Danish allies captured York and killed its Norman garrison → threatened William&#39;s rule</li><li>Norman troops burned crops, killed farm animals, smashed ploughs, and salted soil → left rebels nothing to eat</li><li>Orderic Vitalis wrote that over <strong>100,000</strong> civilians starved → terror broke northern resistance for generations</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1070–1100</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the Normans replace wooden forts with giant stone keeps?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Timber castle fences rotted in damp rain and burned in attacks → Normans rebuilt them in solid stone</li><li>At Portchester Castle, masons reused Roman walls to build a four-storey limestone keep → showed lasting power</li><li>Towering over Portsmouth Harbour, Portchester protected William&#39;s warship supply lines across to Normandy</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1070–1100</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the Normans replace wooden forts with giant stone keeps?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Timber castle fences rotted in damp rain and burned in attacks → Normans rebuilt them in solid stone</li><li>At Portchester Castle, masons reused Roman walls to build a four-storey limestone keep → showed lasting power</li><li>Towering over Portsmouth Harbour, Portchester protected William&#39;s warship supply lines across to Normandy</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1085–1086</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did King William order the great Domesday Book survey in 1085?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Fearing a Danish invasion by King Cnut IV in 1085 → William needed tax money to pay hired soldiers</li><li>Royal inspectors questioned juries under oath → counted every ox, cow, pig, mill, and piece of land</li><li>Completed in 1086, the Domesday Book stopped lords hiding wealth → let the Crown tax every manor</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1085–1086</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did King William order the great Domesday Book survey in 1085?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Fearing a Danish invasion by King Cnut IV in 1085 → William needed tax money to pay hired soldiers</li><li>Royal inspectors questioned juries under oath → counted every ox, cow, pig, mill, and piece of land</li><li>Completed in 1086, the <strong>Domesday Book</strong> stopped lords hiding wealth → let the Crown tax every manor</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1086</div></td>
-          <td style="width: 34%; font-weight: 700;">What did the Domesday survey show about who owned English land?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Anglo-Saxon thegns were stripped of their estates → wiped out the old English landowning class</li><li>Over 80% of farmland passed to roughly 200 Norman tenants-in-chief → put wealth in loyal foreign hands</li><li>William owned all land and leased manors to barons → guaranteed loyal knights whenever the king needed them</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1086</div></td>
+          <td style="width: 33%; font-weight: 700;">What did the Domesday survey show about who owned English land?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Anglo-Saxon thegns were stripped of their estates → wiped out the old English landowning class</li><li>Over 80% of farmland passed to roughly 200 Norman tenants-in-chief → put wealth in loyal foreign hands</li><li>William owned all land and leased manors to barons → guaranteed loyal knights whenever the king needed them</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Describe two features of Norman motte-and-bailey castles.</div>
         </div>
-        <div class="stem-line">Describe two features of Norman motte-and-bailey castles.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -261,11 +354,13 @@
       </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 5 &bull; Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 5 &bull; Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain one consequence of the motte-and-bailey blitz for Anglo-Saxon resistance against Norman rule.</div>
         </div>
-        <div class="stem-line">Explain one consequence of the motte-and-bailey blitz for Anglo-Saxon resistance against Norman rule.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -300,21 +395,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Was a motte-and-bailey castle primarily a defensive shelter for knights, or an offensive weapon of terror designed to control the surrounding population?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 6–7</span>
         <span class="spec-pill">Enquiry 3 of 5 &bull; Year 7</span>
       </div>
       <div class="q-title">Enquiry 3: Crown vs Church: Henry II &amp; Thomas Becket (1154–1174)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did the quarrel between Henry II and Becket end in murder?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -326,44 +423,46 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1154–1162</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did King Henry II make his close friend Thomas Becket Archbishop?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Thomas Becket was Henry II&#39;s hunting friend and loyal Chancellor → wore silk robes and enforced royal orders</li><li>Church courts answered to the Pope in Rome rather than Westminster → weakened Henry&#39;s royal justice</li><li>Henry made Becket Archbishop of Canterbury in 1162 → hoped his friend would bring the Church under royal control</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1154–1162</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did King Henry II make his close friend Thomas Becket Archbishop?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Thomas Becket was Henry II&#39;s hunting friend and loyal Chancellor → wore silk robes and enforced royal orders</li><li>Church courts answered to the Pope in Rome rather than Westminster → weakened Henry&#39;s royal justice</li><li>Henry made Becket Archbishop of Canterbury in 1162 → hoped his friend would bring the Church under royal control</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1162</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Becket change his daily life once he became Archbishop in 1162?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Made Archbishop in June 1162, Becket resigned as Chancellor at once → showed he no longer served the King first</li><li>Becket ditched silk robes for a lice-ridden goat hairshirt → washed the feet of thirteen beggars every dawn</li><li>Becket declared his highest loyalty belonged to God and the Pope → became a fearless defender of the Church</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1162</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Becket change his daily life once he became Archbishop in 1162?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Made Archbishop in <strong>June 1162</strong>, Becket resigned as Chancellor at once → showed he no longer served the King first</li><li>Becket ditched silk robes for a lice-ridden goat hairshirt → washed the feet of thirteen beggars every dawn</li><li>Becket declared his highest loyalty belonged to God and the Pope → became a fearless defender of the Church</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1164</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did King Henry II and Becket clash at Clarendon in 1164?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Church courts under Canon Law banned bloodshed → priests escaped hanging simply by reading a Latin verse</li><li>Henry issued the Constitutions of Clarendon → demanded defrocked priests face royal judges for serious crimes</li><li>Becket refused to seal Henry&#39;s rules → fled across the Channel into six years of exile in France</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1164</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did King Henry II and Becket clash at Clarendon in 1164?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Church courts under <strong>Canon Law</strong> banned bloodshed → priests escaped hanging simply by reading a Latin verse</li><li>Henry issued the <strong>Constitutions of Clarendon</strong> → demanded defrocked priests face royal judges for serious crimes</li><li>Becket refused to seal Henry&#39;s rules → fled across the Channel into six years of exile in France</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">29 Dec 1170</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Henry’s angry outburst lead to murder in Canterbury Cathedral?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Returning in December 1170, Becket excommunicated bishops who backed Henry → enraged the King in Normandy</li><li>Furious Henry shouted about traitors in his household → four knights treated his rage as an order</li><li>On 29 December 1170, the four knights stormed Canterbury Cathedral → hacked Becket to death beside the altar</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">29 Dec 1170</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Henry’s angry outburst lead to murder in Canterbury Cathedral?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Returning in <strong>December 1170</strong>, Becket excommunicated bishops who backed Henry → enraged the King in Normandy</li><li>Furious Henry shouted about traitors in his household → four knights treated his rage as an order</li><li>On <strong>29 December 1170</strong>, the four knights stormed Canterbury Cathedral → hacked Becket to death beside the altar</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1170–1174</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did King Henry II walk barefoot through Canterbury in 1174?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Pilgrims reported healing miracles at Becket&#39;s bloodstained tomb → Pope Alexander III made him a saint in 1173</li><li>In July 1174, Henry walked barefoot through Canterbury → let eighty monks whip his bare back with birch rods</li><li>Public penance saved Henry&#39;s crown → yet Church courts kept their privileges for nearly four centuries</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1170–1174</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did King Henry II walk barefoot through Canterbury in 1174?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Pilgrims reported healing miracles at Becket&#39;s bloodstained tomb → Pope Alexander III made him a saint in 1173</li><li>In <strong>July 1174</strong>, Henry walked barefoot through Canterbury → let eighty monks whip his bare back with birch rods</li><li>Public penance saved Henry&#39;s crown → yet Church courts kept their privileges for nearly four centuries</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)</span>
-          <span class="tariff-chip">INTERPRETATION ANALYSIS</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)</span>
+            <span class="tariff-chip">INTERPRETATION ANALYSIS</span>
+          </div>
+          <div class="stem-line">Explain how Interpretations 1 and 2 differ on Thomas Becket’s motives and character.</div>
         </div>
-        <div class="stem-line">Explain how Interpretations 1 and 2 differ on Thomas Becket’s motives and character.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -397,11 +496,13 @@
       </div>
 
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 7 &bull; Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)</span>
-          <span class="tariff-chip">INTERPRETATION ANALYSIS</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 7 &bull; Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)</span>
+            <span class="tariff-chip">INTERPRETATION ANALYSIS</span>
+          </div>
+          <div class="stem-line">Suggest one reason why Interpretations 1 and 2 differ on Becket’s clash with King Henry II.</div>
         </div>
-        <div class="stem-line">Suggest one reason why Interpretations 1 and 2 differ on Becket’s clash with King Henry II.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -436,21 +537,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Was Henry II trying to modernise the legal system, or was he attempting an authoritarian power grab over the Catholic Church?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–11</span>
         <span class="spec-pill">Enquiry 4 of 5 &bull; Year 7</span>
       </div>
       <div class="q-title">Enquiry 4: King John &amp; Magna Carta (1199–1225)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Was Magna Carta a victory for liberty or a barons’ power grab?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 10 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 10 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -462,44 +565,46 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1199–1204</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did losing Normandy in 1204 earn King John the name &quot;Softsword&quot;?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1204, King Philip II of France captured Normandy → handed King John a humiliating military defeat</li><li>English barons lost their proud French estates → mocked John as Softsword compared to Richard the Lionheart</li><li>Obsessed with winning Normandy back → John squeezed English nobles with ruthless fines and inheritance taxes</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1199–1204</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did losing Normandy in 1204 earn King John the name &quot;Softsword&quot;?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In 1204, King Philip II of France captured Normandy → handed King John a humiliating military defeat</li><li>English barons lost their proud French estates → mocked John as Softsword compared to Richard the Lionheart</li><li>Obsessed with winning Normandy back → John squeezed English nobles with ruthless fines and inheritance taxes</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1205–1213</div></td>
-          <td style="width: 34%; font-weight: 700;">How did King John’s quarrel with Pope Innocent III punish England?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>John rejected Stephen Langton as Archbishop of Canterbury → Pope Innocent III hit England with an Interdict in 1208</li><li>Churches stayed shut, bells fell silent, and the dead were buried in ditches → terrified ordinary people</li><li>John seized £100,000 of Church land → yet French invasion threats in 1213 forced him to submit to the Pope</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1205–1213</div></td>
+          <td style="width: 33%; font-weight: 700;">How did King John’s quarrel with Pope Innocent III punish England?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>John rejected Stephen Langton as Archbishop of Canterbury → Pope Innocent III hit England with an <strong>Interdict</strong> in 1208</li><li>Churches stayed shut, bells fell silent, and the dead were buried in ditches → terrified ordinary people</li><li>John seized <strong>£100,000</strong> of Church land → yet French invasion threats in 1213 forced him to submit to the Pope</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1214</div></td>
-          <td style="width: 34%; font-weight: 700;">How did defeat at the Battle of Bouvines destroy King John’s power?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In July 1214, French troops crushed John&#39;s allies at Bouvines → ended all hope of winning Normandy back</li><li>Broke after defeat, John still demanded heavy scutage tax from barons → sparked open revolt</li><li>Led by Robert Fitzwalter, rebel barons broke their loyalty oaths and captured London in May 1215</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1214</div></td>
+          <td style="width: 33%; font-weight: 700;">How did defeat at the Battle of Bouvines destroy King John’s power?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>July 1214</strong>, French troops crushed John&#39;s allies at Bouvines → ended all hope of winning Normandy back</li><li>Broke after defeat, John still demanded heavy <strong>scutage</strong> tax from barons → sparked open revolt</li><li>Led by Robert Fitzwalter, rebel barons broke their loyalty oaths and captured London in <strong>May 1215</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">15 June 1215</div></td>
-          <td style="width: 34%; font-weight: 700;">What new legal right did Clause 39 of Magna Carta establish in 1215?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>With London lost, John met armed barons at Runnymede on 15 June 1215 → sealed the 63 clauses of Magna Carta</li><li>Clause 39 promised no free man could be jailed without lawful judgement by his equals → ended unfair arrests</li><li>Written mainly for wealthy barons → Magna Carta still placed the English king firmly beneath the law</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">15 June 1215</div></td>
+          <td style="width: 33%; font-weight: 700;">What new legal right did Clause 39 of Magna Carta establish in 1215?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>With London lost, John met armed barons at Runnymede on <strong>15 June 1215</strong> → sealed the 63 clauses of <strong>Magna Carta</strong></li><li>Clause 39 promised no free man could be jailed without lawful judgement by his equals → ended unfair arrests</li><li>Written mainly for wealthy barons → <strong>Magna Carta</strong> still placed the English king firmly beneath the law</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1215–1216</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did civil war break out right after Magna Carta was sealed?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Within ten weeks, John got Pope Innocent III to cancel Magna Carta → called it an illegal deal forced at sword-point</li><li>Furious rebel barons invited Prince Louis of France to invade in 1216 → plunged England into civil war</li><li>John lost his treasure in the Wash and died in October 1216 → William Marshal reissued Magna Carta for Henry III</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1215–1216</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did civil war break out right after Magna Carta was sealed?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Within ten weeks, John got Pope Innocent III to cancel <strong>Magna Carta</strong> → called it an illegal deal forced at sword-point</li><li>Furious rebel barons invited Prince Louis of France to invade in 1216 → plunged England into civil war</li><li>John lost his treasure in the Wash and died in <strong>October 1216</strong> → William Marshal reissued <strong>Magna Carta</strong> for Henry III</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 11 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 11 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events leading from the loss of Normandy (1204) to the sealing of Magna Carta (1215).</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events leading from the loss of Normandy (1204) to the sealing of Magna Carta (1215).</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -539,21 +644,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Was John an unusually evil king, or an unlucky administrator struggling to finance modern warfare on an outdated feudal budget?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–13</span>
         <span class="spec-pill">Enquiry 5 of 5 &bull; Year 7</span>
       </div>
       <div class="q-title">Enquiry 5: The Black Death &amp; The Peasants’ Revolt (1348–1381)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did the Black Death spark the Peasants’ Revolt of 1381?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 12 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -565,44 +672,46 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1348–1349</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Black Death arrive in 1348 and spread across England?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In June 1348, a ship from Gascony docked at Melcombe Regis → brought plague-infected rats and fleas ashore</li><li>Victims suffered high fever and agonising black buboes → most died within three to five days</li><li>Spreading along trade roads, the Black Death killed nearly half of England by 1350 → emptied villages</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1348–1349</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Black Death arrive in 1348 and spread across England?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>June 1348</strong>, a ship from Gascony docked at Melcombe Regis → brought plague-infected rats and fleas ashore</li><li>Victims suffered high fever and agonising black buboes → most died within three to five days</li><li>Spreading along trade roads, the Black Death killed nearly half of England by 1350 → emptied villages</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1349–1351</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the shortage of farm workers give surviving peasants new power?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Wiping out 35% to 50% of people caused a severe labour shortage → golden wheat rotted unharvested in fields</li><li>Desperate landlords quietly offered higher wages → gave surviving farm workers real bargaining power</li><li>Unfree villeins demanded double pay and walked off harsh estates → weakened old feudal serfdom</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1349–1351</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the shortage of farm workers give surviving peasants new power?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Wiping out 35% to 50% of people caused a severe labour shortage → golden wheat rotted unharvested in fields</li><li>Desperate landlords quietly offered higher wages → gave surviving farm workers real bargaining power</li><li>Unfree villeins demanded double pay and walked off harsh estates → weakened old feudal <strong>serfdom</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1351–1377</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Parliament’s new laws of 1351 and 1363 anger working peasants?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The 1351 Statute of Labourers froze wages at pre-plague levels → banned farmhands from leaving home villages</li><li>Defiant workers risked the stocks or a hot iron F branded on their forehead → enforced fear</li><li>The 1363 Sumptuary Laws banned commoners from wearing fur, silk, or fine cloth → deepened rural anger</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1351–1377</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Parliament’s new laws of 1351 and 1363 anger working peasants?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The 1351 <strong>Statute of Labourers</strong> froze wages at pre-plague levels → banned farmhands from leaving home villages</li><li>Defiant workers risked the stocks or a hot iron F branded on their forehead → enforced fear</li><li>The 1363 Sumptuary Laws banned commoners from wearing fur, silk, or fine cloth → deepened rural anger</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1377–1381</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the Poll Tax of 1381 spark an armed rebellion in Essex?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Three Poll Taxes charged every adult over fifteen twelve pence → rich dukes and poor farmhands paid the same</li><li>The expensive Hundred Years&#39; War emptied the royal treasury → pushed royal war debts onto poor families</li><li>On 30 May 1381, Brentwood villagers chased out tax official John Bampton with bows → sparked open revolt</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1377–1381</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the Poll Tax of 1381 spark an armed rebellion in Essex?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Three Poll Taxes charged every adult over fifteen twelve pence → rich dukes and poor farmhands paid the same</li><li>The expensive Hundred Years&#39; War emptied the royal treasury → pushed royal war debts onto poor families</li><li>On <strong>30 May 1381</strong>, Brentwood villagers chased out tax official John Bampton with bows → sparked open revolt</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">June 1381</div></td>
-          <td style="width: 34%; font-weight: 700;">What happened when King Richard II met Wat Tyler’s rebels at Smithfield?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>During tense Smithfield talks on 15 June 1381, London&#39;s Mayor stabbed rebel leader Wat Tyler dead</li><li>Fourteen-year-old King Richard II rode forward alone → promised freedom to calm the angry rebel archers</li><li>Royal judges hanged rebel leaders → yet Poll Taxes ended and English serfdom slowly died out</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">June 1381</div></td>
+          <td style="width: 33%; font-weight: 700;">What happened when King Richard II met Wat Tyler’s rebels at Smithfield?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>During tense Smithfield talks on <strong>15 June 1381</strong>, London&#39;s Mayor stabbed rebel leader Wat Tyler dead</li><li>Fourteen-year-old King Richard II rode forward alone → promised freedom to calm the angry rebel archers</li><li>Royal judges hanged rebel leaders → yet Poll Taxes ended and English <strong>serfdom</strong> slowly died out</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Page 13 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Page 13 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">‘The Black Death of 1348 was the main cause of the breakdown of the feudal system in medieval England.’ How far do you agree?</div>
         </div>
-        <div class="stem-line">‘The Black Death of 1348 was the main cause of the breakdown of the feudal system in medieval England.’ How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -642,60 +751,26 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did the Black Death empower ordinary peasant workers when kings and bishops remained in power?</div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
-          <td style="width: 34%; font-weight: 700;">1066 &amp; The Battle of Hastings</td>
-          <td>Edward the Confessor died childless on 5 January 1066 → left no son to inherit the English throne</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
-          <td style="width: 34%; font-weight: 700;">Castles, Terror &amp; The Domesday Book (1066–1086)</td>
-          <td>Using forced Saxon labour, Normans built over 500 timber castles in 8 to 14 days → secured England fast</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
-          <td style="width: 34%; font-weight: 700;">Crown vs Church: Henry II &amp; Thomas Becket (1154–1174)</td>
-          <td>Thomas Becket was Henry II&#39;s hunting friend and loyal Chancellor → wore silk robes and enforced royal orders</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
-          <td style="width: 34%; font-weight: 700;">King John &amp; Magna Carta (1199–1225)</td>
-          <td>In 1204, King Philip II of France captured Normandy → handed King John a humiliating military defeat</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
-          <td style="width: 34%; font-weight: 700;">The Black Death &amp; The Peasants’ Revolt (1348–1381)</td>
-          <td>In June 1348, a ship from Gascony docked at Melcombe Regis → brought plague-infected rats and fleas ashore</td>
-        </tr></tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    The History Revision Hub &bull; Medieval England, 1066–1485 Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>

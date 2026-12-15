@@ -1,0 +1,234 @@
+{
+  "unitId": "interwar_ww2",
+  "version": "1.0",
+  "lessons": {
+    "l1_collapse_of_democracy": {
+      "step1Heading": "Step 1 • Were Interwar Dictatorships Really the Same? (Teacher Answer Key)",
+      "tableCols": [
+        "Dimension",
+        "Mussolini’s Italy",
+        "Stalin’s USSR",
+        "Hitler’s Germany"
+      ],
+      "tableRows": [
+        [
+          "Path to Power",
+          "Blackshirts marched on Rome (Oct 1922); King Victor Emmanuel III appointed Mussolini Prime Minister before 1925 decree abolished rivals.",
+          "Seized Communist Party control after Lenin’s 1924 death; zero free multi-party elections.",
+          "Won mass votes after 1929 slump; named Chancellor by Hindenburg (30 Jan 1933), then seized dictatorship via Mar 1933 Enabling Act."
+        ],
+        [
+          "Economic Control",
+          "Kept private factory owners and banks while banning independent strikes and directing corporate state targets.",
+          "State-owned Five-Year Plans (1928+) and forced collectivisation—ending private farming and driving Ukrainian famine.",
+          "Kept private firms like Krupp while pouring state cash into autobahns, rearmament, and war jobs."
+        ],
+        [
+          "Terror & Enemies",
+          "Blackshirts beat rivals; 1925 laws banned opposition parties and free press.",
+          "NKVD secret police, Great Terror show trials, and Siberian Gulag labour camps targeted 'class enemies' and Party rivals.",
+          "SA/SS/Gestapo terror, Dachau camp (1933), and racial persecution of Jewish citizens and political foes."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "Step 2 • Primary Source Focus: Reichstag Fire Decree & 1933 Tour",
+          "prompt": "Using the 1933 Decree above and your matrix, explain why conservative elites failed to control Hitler—and how Hitler’s path to dictatorship differed from Stalin’s:",
+          "answer": "Emergency Article 1 suspended free speech and assembly overnight, proving conservative elites failed to control Hitler—whereas Stalin rose inside a single-party apparatus after Lenin’s death."
+        }
+      ]
+    },
+    "l2_appeasement_road_to_war": {
+      "step1Heading": "Step 1 • Appeasement: Fatal Mistake or Desperate Gamble for Time? (Teacher Answer Key)",
+      "tableCols": [
+        "Audit Lens",
+        "Interpretation A • Traditional Critique (July 1940)",
+        "Interpretation B • Archival Revisionism (1993)"
+      ],
+      "tableRows": [
+        [
+          "Core Claim",
+          "Claims Chamberlain’s cowardice fed Nazi aggression; uses loaded terms like 'timid ministers' and 'humiliated loyal allies'.",
+          "Argues appeasement was a rational gamble buying rearmament time when Britain’s empire and air defences were unready."
+        ],
+        [
+          "Tone & Loaded Words",
+          "Munich sacrificed Czechoslovakia’s 35 armed divisions, Škoda arms works, and Sudeten mountain forts without inviting Prague.",
+          "Secret 1938 Cabinet papers show Dominions opposed war, Fighter Command needed radar & Spitfires, and Guernica terrorised voters."
+        ],
+        [
+          "Facts Omitted",
+          "Skips Britain’s genuine 1938 radar/Dominion gaps, though accurately notes Munich alienated Stalin into the 1939 Nazi–Soviet Pact.",
+          "Downplays that Germany used those 11 months to seize Czech factories (March 1939) and seal the Aug 1939 Nazi–Soviet Pact."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "Your Verdict: Which interpretation is more convincing, and why did declassified 1938 Cabinet papers change historians’ views?",
+          "answer": "R. A. C. Parker’s 1993 archival evidence proves Britain genuinely lacked radar-guided Spitfires and Dominion support in 1938—yet Foot’s 1940 critique rightly warns Munich cost Czech forts and alienated Moscow."
+        },
+        {
+          "code": "source_chamberlain",
+          "label": "source_chamberlain",
+          "prompt": "",
+          "answer": "Calling Czechoslovakia \"a far-away country\" reassured terrified British voters in 1938, while signalling to Prague and Stalin that Britain would abandon allies."
+        }
+      ]
+    },
+    "l3_1940_survival_and_blitz": {
+      "step1Heading": "Step 1 • Aldwych Shelter (1940) vs Churchill’s Broadcast: What Saved Britain? (Teacher Answer Key)",
+      "tableCols": [
+        "Source Hotspot / Clue",
+        "Expected Annotation & Historical Meaning"
+      ],
+      "tableRows": [
+        [
+          "Aldwych roundel & posters",
+          "The 'ALDWYCH' Tube sign and West End posters show an unused Underground branch converted into an air-raid shelter."
+        ],
+        [
+          "Hanging coats & makeshift curtains",
+          "Hanging coats and blankets hung across tunnels show Londoners improvising privacy and warmth overnight without proper bunks."
+        ],
+        [
+          "Crowded sleepers & suitcases",
+          "Families lie shoulder-to-shoulder on concrete beside packed suitcases—revealing deep hardship behind calm official MoI photos."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "closing",
+          "label": "closing",
+          "prompt": "",
+          "answer": "Churchill’s broadcasts and ordinary solidarity boosted endurance, yet Britain survived 1940 because Dunkirk saved the army, radar and WAAF plotters guided RAF fighters, rationing kept families fed, and Bletchley Park cracked Enigma."
+        }
+      ]
+    },
+    "l4_global_turning_points": {
+      "step1Heading": "Step 1 • How Did Allied Turning Points Enable One Another (1941–1945)? (Teacher Answer Key)",
+      "tableCols": [
+        "Turning Point / Band",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1941 • Barbarossa & US Entry",
+          "Barbarossa opened the huge Eastern Front against the USSR while Pearl Harbor brought US industrial might into the Grand Alliance."
+        ],
+        [
+          "Oct 1942–Feb 1943 • El Alamein & Stalingrad",
+          "El Alamein saved Suez/Middle East oil (Oct–Nov 1942); Stalingrad’s street-by-street grind destroyed 91k+ German troops by Feb 1943."
+        ],
+        [
+          "May 1943 • Atlantic U-Boat Lifeline Won",
+          "Long-range Liberators, escort carriers, Huff-Duff, and Bletchley Park Enigma breaks beat U-boats by May 1943, securing Atlantic convoys."
+        ],
+        [
+          "June 1944–May 1945 • D-Day & Two-Front Vice",
+          "7,000 ships landed 156,000 Allied troops on Normandy beaches (6 June 1944) while Soviet armies drove west to Berlin by May 1945."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check",
+          "prompt": "What If Check: Remove Allied victory in the Battle of the Atlantic (May 1943). Could D-Day still have succeeded in June 1944?",
+          "answer": "No—without winning the Atlantic by May 1943, U-boats would have sunk the troops, tanks, wheat, and fuel needed in Britain to mount D-Day."
+        },
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Core Argument: Which turning point dealt the heaviest blow to Nazi Germany—and how did it depend on another theatre?",
+          "answer": "Stalingrad (1942–43) broke the Wehrmacht’s main army, yet victory relied on Atlantic convoys (May 1943) carrying US Lend-Lease trucks and enabling D-Day (1944)."
+        },
+        {
+          "code": "source_chuikov",
+          "label": "source_chuikov",
+          "prompt": "",
+          "answer": "Chuikov shows Red Army defenders turning Stalingrad into close-quarters attrition with nowhere to retreat—destroying Germany’s Sixth Army and bleeding Wehrmacht strength before D-Day."
+        }
+      ]
+    },
+    "l5_empire_commonwealth_victory": {
+      "step1Heading": "Step 1 • Why Could Britain Not Have Won Without the Empire & Commonwealth? (Teacher Answer Key)",
+      "tableCols": [
+        "Map Pin / Criterion",
+        "Expected Pupil Geography & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "Britain (London Hub)",
+          "Britain: Relied on global convoys, RAF flyers like Ulric Cross, WAAF Lilian Bader, and faced £3bn+ debt in 1945."
+        ],
+        [
+          "Canada & North Atlantic",
+          "Canada & Dominions: Escorted North Atlantic convoys, trained 131,000+ Allied aircrew, and landed at Juno Beach (1944)."
+        ],
+        [
+          "Caribbean Volunteers",
+          "Caribbean: Sent 10,000+ volunteers including Trinidadian RAF navigator Ulric Cross; veterans later boarded Empire Windrush."
+        ],
+        [
+          "West & East Africa",
+          "West & East Africa: 500,000+ soldiers fought in Ethiopia (1941) and Burma; West African miners dug vital tin and coal."
+        ],
+        [
+          "India & Burma (2.5m Army)",
+          "India & Burma: 2.5m Indian Army volunteers fought in Africa, Italy & Kohima–Imphal (1944), while 1942 Quit India and 1943 Bengal Famine (3m dead) shattered Raj authority."
+        ],
+        [
+          "Australia & New Zealand",
+          "Australia & New Zealand: Fought at Tobruk and El Alamein before defending New Guinea and the Southwest Pacific."
+        ],
+        [
+          "Vital to Allied Victory",
+          "2.5m Indian Army volunteers (Ethiopia, Italy, Kohima–Imphal); 500k+ African troops & Ulric Cross’s 80 RAF raids; Canadian escorts."
+        ],
+        [
+          "Price of War & Independence",
+          "1942 Quit India protests; 1943 Bengal Famine (~3 million dead); exhausted Britain conceded Indian independence in August 1947."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "East African Veteran (1944) & Commonwealth Tour",
+          "prompt": "Using this East African veteran’s testimony and your map above, explain why the claim that ‘Britain stood alone’ is misleading—and why veterans returned home demanding independence:",
+          "answer": "East African and 2.5m Indian troops proved Britain fought as a global multi-ethnic coalition, and after fighting under \"freedom\" slogans they returned demanding independence from colonial rule."
+        }
+      ]
+    },
+    "l6_pacific_atomic_aftermath": {
+      "step1Heading": "Step 1 • August 1945: Ending the Second World War—and Opening the Cold War (Teacher Answer Key)",
+      "tableCols": [
+        "Concentric Ring",
+        "Expected Historical Fallout & Evidence"
+      ],
+      "tableRows": [
+        [
+          "Ring 1 — Immediate Human & Military Shock (Aug 1945)",
+          "Hiroshima (6 Aug) and Nagasaki (9 Aug) killed 110,000+ immediately and ~200,000+ by late 1945; Soviet troops entered Manchuria (8 Aug) and Japan surrendered (15 Aug)."
+        ],
+        [
+          "Ring 2 — Post-War Order & Superpower Split (1945–1949)",
+          "US nuclear monopoly sparked a Soviet atomic rush, while Yalta/Potsdam clashes over Poland and Germany locked Europe into rival blocs by 1949."
+        ],
+        [
+          "Ring 3 — Long-Term Nuclear & Survivor Legacy (1949+)",
+          "Hibakusha survivors endured lifelong radiation illness and testimony, while nuclear stockpiles launched a 45-year Cold War nuclear shadow."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "Step 2 • Hiroshima Survivor Voice & Potsdam (July–Aug 1945)",
+          "prompt": "Weighing Setsuko Thurlow’s eyewitness account of Hiroshima against Truman’s remark to Stalin at Potsdam, how far did the atomic bomb end one war while opening the Cold War?",
+          "answer": "Setsuko Thurlow captures the devastating human cost of Hiroshima (6 Aug) that helped force Japan’s 15 Aug surrender, while Truman’s Potsdam remark deepened Stalin’s nuclear suspicion and accelerated the Cold War."
+        }
+      ]
+    }
+  }
+}

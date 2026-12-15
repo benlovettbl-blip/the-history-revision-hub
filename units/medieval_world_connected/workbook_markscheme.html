@@ -8,40 +8,61 @@
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #163a5f 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #163a5f 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #163a5f; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #f8fafc; color: #163a5f; border: 1px solid #cbd5e1; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #163a5f; border-radius: 5px; padding: 7px 10px; margin-bottom: 7px; font-size: 0.80rem; line-height: 1.46; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #163a5f; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #f8fafc; color: #163a5f; border: 1px solid #cbd5e1; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #163a5f; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
     .recto-q-answer:last-child { margin-bottom: 0; }
-    .recto-q-head { margin-bottom: 4px; color: #0f172a; }
-    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
     .recto-q-prompt { color: #475569; font-weight: 600; }
     .recto-q-body { color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #163a5f; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #163a5f; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .key-ans-tag { display: inline-block; background: #f8fafc; color: #163a5f; border: 1px solid #cbd5e1; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #163a5f; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #163a5f; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #163a5f; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #163a5f; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #163a5f; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -51,42 +72,108 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched KS3 Teacher Copy &amp; Tiered WAGOLLs
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched KS3 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          The Medieval World Connected: Baghdad, Silk Roads, Crusades &amp; Mali (c. 900–1500) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        The Medieval World Connected: Baghdad, Silk Roads, Crusades &amp; Mali (c. 900–1500) — Pupil Workbook Teacher Copy
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">KS3 &bull; 6 Enquiries</span>
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">KS3 &bull; 6 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 1: Baghdad, Cairo and Córdoba (c. 900–1100)</td>
+          <td>Over a hundred paper booksellers lined one shady street in Baghdad, calling out prices for star charts and poetry</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 2: Highways of Silk, Silver and Ideas (c. 900–1350)</td>
+          <td>Camels groaned beside oasis wells, shifting heavy bales one short stage at a time</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 3: The First Crusade (1095–1099)</td>
+          <td>Three rival powers split the eastern Mediterranean in 1095</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 4: Coexistence, Diplomacy and Conflict in Outremer (1099–1291)</td>
+          <td>Too few European knights stayed east after 1099 to plough fields or fill coastal towns</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 5: Mansa Musa, Mali and Timbuktu (c. 1235–1450)</td>
+          <td>Mali’s story began nearly a century before <strong>Mansa</strong> Musa rode north</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 6: Connected Worlds Before 1500: Songhai, Benin and Great Zimbabwe (c. 1350–1500)</td>
+          <td>Nearly a million granite blocks curved without mortar into eleven-metre walls at <strong>Great Zimbabwe</strong></td>
+        </tr></tbody>
+        </table>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Lesson Notes checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; The Medieval World Connected (c. 900–1500) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–3</span>
         <span class="spec-pill">Enquiry 1 of 6 &bull; KS3</span>
       </div>
       <div class="q-title">Enquiry 1: Baghdad, Cairo and Córdoba (c. 900–1100)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did ideas and trade flourish across Baghdad, Cairo and Córdoba even as political power fractured?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -98,57 +185,74 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 900–1055</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Baghdad stay a learning centre after caliphs lost army control?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Distant governors kept tax silver</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 900–1055</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Baghdad stay a learning centre after caliphs lost army control?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Over a hundred paper booksellers lined one shady street in Baghdad, calling out prices for star charts and poetry</li><li>Distant governors kept tax silver at home</li><li>Rival rulers still competed to fund new books, so doctors and poets kept teaching in the city</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">969–1100</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Fatimid Cairo turn North Africa and Egypt into a Mediterranean hub?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Fatimid conquerors from North Africa swept across Egypt and built walled Cairo, raising the grand Al-Azhar mosque and college</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">969–1100</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Fatimid Cairo turn North Africa and Egypt into a Mediterranean hub?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Spice ships bumped softly against busy Nile docks as night fell over a brand-new city in 969</li><li>Cairo soon linked the Indian Ocean and Red Sea straight to Mediterranean harbours</li><li>Nearby, weavers stitched silk robes while Muslims, Christians, and Jewish traders worked side by side</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">929–1031</div></td>
-          <td style="width: 34%; font-weight: 700;">What made Córdoba unusual compared with towns in tenth-century northern Europe?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>While northern European towns stayed small, Córdoba had paved streets, baths, and a vast Great Mosque lit by brass lamps</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">929–1031</div></td>
+          <td style="width: 33%; font-weight: 700;">What made Córdoba unusual compared with towns in tenth-century northern Europe?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Warm evening oil lamps lit paved stone streets and warm baths in Córdoba while most towns in northern Europe held timber huts</li><li>Caliph al-Hakam II bought rare books from Baghdad and Cairo for his royal library</li><li>Arabic records praised her writing, poetry, and maths</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 970–1050</div></td>
-          <td style="width: 34%; font-weight: 700;">How did cheap Arabic paper help scholars like Al-Biruni around 1030?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>One written tongue, Arabic, and cheap rag paper linked every city</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 970–1050</div></td>
+          <td style="width: 33%; font-weight: 700;">How did cheap Arabic paper help scholars like Al-Biruni around 1030?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Rulers drew sharp borders, yet scholars crossed them freely because everyone shared Arabic and cheap rag paper</li><li>Around 1030, Persian scientist Al-Biruni travelled deep into northern India</li><li>Measuring distant hills with a brass <strong>astrolabe</strong>, he worked out the size of the Earth cleanly</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1000–1100</div></td>
-          <td style="width: 34%; font-weight: 700;">What do Cairo Genizah letters show about trust across medieval faiths?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Inside Cairo’s Ben Ezra Synagogue, Jewish worshippers stored worn papers in a sealed room called the Cairo Genizah</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1000–1100</div></td>
+          <td style="width: 33%; font-weight: 700;">What do Cairo Genizah letters show about trust across medieval faiths?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Sending silk or pepper across winter storms meant trusting distant partners across rival seas</li><li>Around 1060, trader Nahray ibn Nissim saved ink letters sent from Sicily and Jerusalem</li><li>Rival thrones split the map, yet shared faith, trade, and books kept all three cities joined</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 3 &bull; Right-Page Enquiry Task Guide &bull; Three Rival Capitals, One Connected World?</span>
-        <span class="tariff-chip">COMPARISON MATRIX</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 3 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">COMPARISON MATRIX</span>
+        </div>
+        <div class="stem-line">Complete the 3-city matrix, then explain on the lines below how rival capitals stayed connected in learning and trade despite political division.</div>
       </div>
       
-      <div class="stem-line">Complete the 3-city matrix, then explain on the lines below how rival capitals stayed connected in learning and trade despite political division.</div>
-      <table class="level-table"><thead><tr><th>Dimension</th><th>Abbasid Baghdad</th><th>Fatimid Cairo (969+)</th><th>Umayyad Córdoba (929–1031)</th></tr></thead><tbody><tr><td style="font-weight: 700;">Political Split</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">Books &amp; Learning</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">Trade &amp; Shared Networks</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr></tbody></table>
+      <div class="step1-caption">Step 1 • Three Rival Capitals, One Connected World? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Dimension</th><th>Abbasid Baghdad</th><th>Fatimid Cairo (969+)</th><th>Umayyad Córdoba (929–1031)</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Political Split</td><td>Abbasid caliphs kept religious prestige while regional governors kept taxes and Buyid commanders seized army power in 945.</td><td>Shia Fatimid caliphs swept from North Africa and founded rival Cairo in 969.</td><td>Umayyad rulers declared an independent rival <strong>caliphate</strong> in Córdoba (929–1031).</td></tr>
+<tr><td style="font-weight: 700;">Books &amp; Learning</td><td>House of Wisdom traditions, cheap rag paper, and Arabic scholarship drew thinkers like al-Biruni.</td><td>Founded Al-Azhar mosque and college after 969 alongside vast Cairo libraries and astronomy circles.</td><td>Housed vast libraries, paved lit streets, and hospitals attracting Jewish, Christian, and Muslim scholars.</td></tr>
+<tr><td style="font-weight: 700;">Trade &amp; Shared Networks</td><td>Rag-paper workshops and caravan merchants linked Persian/Indian trade to Cairo and Spain.</td><td><strong>Cairo Genizah</strong> letters show Jewish, Muslim, and Christian merchants sharing credit from Spain to India.</td><td>Bought Baghdad books directly and ran Spanish paper workshops spreading writing technology across western Europe.</td></tr>
+        </tbody>
+      </table>
       
-      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">synthesis</span>
+          <strong>synthesis</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>One shared scholarly language (Arabic), cheap rag paper spreading from Baghdad to Spain, and <strong>Cairo Genizah</strong> trust networks allowed scholars and traders to cross rival borders easily.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Analytical Comparison (Claim → Evidence → Link)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Analytical Comparison (Claim → Evidence → Link)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why ideas and trade flourished across Baghdad, Cairo and Córdoba even as political power fractured.</div>
         </div>
-        <div class="stem-line">Explain why ideas and trade flourished across Baghdad, Cairo and Córdoba even as political power fractured.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -183,21 +287,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did competition between three rival caliphs help scholars and potters instead of hurting them?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–5</span>
         <span class="spec-pill">Enquiry 2 of 6 &bull; KS3</span>
       </div>
       <div class="q-title">Enquiry 2: Highways of Silk, Silver and Ideas (c. 900–1350)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Does the medieval Eurasian and Indian Ocean network deserve the name “The Silk Road”?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 4 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -209,57 +315,110 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 900–1200</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was &quot;The Silk Road&quot; neither one road nor mostly silk?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Medieval traders never marched down one paved road from China to Rome</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 900–1200</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was &quot;The Silk Road&quot; neither one road nor mostly silk?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Camels groaned beside oasis wells, shifting heavy bales one short stage at a time</li><li>Centuries later, a German writer coined “The Silk Road” in <strong>1877</strong></li><li>Traders swapped war horses, jade, spices, paper, and captives</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1154–1250</div></td>
-          <td style="width: 34%; font-weight: 700;">How did sea routes rival camel caravans by 1154 and 1225?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Driven by monsoon winds, Arab dhows and Chinese junks linked African ivory ports, Indian spice towns, and Chinese coasts</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1154–1250</div></td>
+          <td style="width: 33%; font-weight: 700;">How did sea routes rival camel caravans by 1154 and 1225?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Mountain passes slowed desert camels</li><li>Catching steady <strong>monsoon winds</strong>, Arab dhows and Chinese junks linked African ivory ports to Indian pepper towns and busy Chinese harbours</li><li>Seven decades later in 1225, Song port official Zhao Rugua listed African pearls and frankincense reaching China</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1258–1320</div></td>
-          <td style="width: 34%; font-weight: 700;">How could the same Mongol Empire bring both catastrophe in 1258 and safer trade?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>They killed tens of thousands, ended the Abbasid caliphate, and smashed canals</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1258–1320</div></td>
+          <td style="width: 33%; font-weight: 700;">How could the same Mongol Empire bring both catastrophe in 1258 and safer trade?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Catapult stones smashed Baghdad’s gates in 1258 as Mongol armies under Hulagu Khan stormed inside</li><li>Peace brought a startling twist</li><li>Carrying a metal <strong>paiza</strong> tablet brought messengers fresh horses, food, and safety across the empire</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1271–1294</div></td>
-          <td style="width: 34%; font-weight: 700;">How does Rabban Bar Sauma’s 1287–88 journey flip the usual Marco Polo story?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Scholars still debate how much he saw himself</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1271–1294</div></td>
+          <td style="width: 33%; font-weight: 700;">How does Rabban Bar Sauma’s 1287–88 journey flip the usual Marco Polo story?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>For centuries, European readers admired Venetian merchant Marco Polo for visiting Kublai Khan’s court in China during the 1270s</li><li>Around 1287, a Uyghur Turk monk named Rabban Bar Sauma rode west from near Beijing as a Mongol envoy</li><li>In 1288, he met England’s King Edward I in Bordeaux</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1224–1350</div></td>
-          <td style="width: 34%; font-weight: 700;">What unintended cargo spread along trade routes by 1348?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Arab scribes copied Greek plant medicine by Dioscorides in 1224</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1224–1350</div></td>
+          <td style="width: 33%; font-weight: 700;">What unintended cargo spread along trade routes by 1348?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Ideas travelled as briskly as silver down those dusty roads</li><li>Deadly cargo slipped aboard beside the grain</li><li>Reaching Cairo, Paris, and England by 1348, those close links carried peril alongside wealth</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 5 &bull; Right-Page Enquiry Task Guide &bull; Beyond “One Silk Road”: Relays, Silver &amp; Al-Idrisi (c. 900–1350)</span>
-        <span class="tariff-chip">NETWORK &amp; CARTOGRAPHY AUDIT</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">NETWORK &amp; CARTOGRAPHY AUDIT</span>
+        </div>
+        <div class="stem-line">Explain why “The Silk Road” misleads historians, weigh the Mongol paradox, and test how Al-Idrisi’s 1154 world map reframes Afro-Eurasian networks.</div>
       </div>
       
-      <div class="stem-line">Explain why “The Silk Road” misleads historians, weigh the Mongol paradox, and test how Al-Idrisi’s 1154 world map reframes Afro-Eurasian networks.</div>
-      <table class="level-table"><thead><tr><th>Concentric Ring</th><th>Expected Historical Fallout</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Ring 1: Immediate Trade Relays &amp; Pax Mongolica (c. 900–1320)</td><td>Relay caravans, monsoon dhows, white silk bolts &amp; silver Mongol paiza passes [2.1–2.3].</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Ring 2: Diplomacy, Science &amp; World Maps (1154–1294)</td><td>Al-Idrisi (1154), Arabic Dioscorides (1224), and Rabban Bar Sauma meeting Edward I (1288) [2.2, 2.4–2.5].</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Ring 3: Unintended Shocks (1258 &amp; 1340s)</td><td>1258 Baghdad sack and 1340s Black Death spreading along merchant routes to 1348 England [2.3, 2.5].</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Audio-Tour Focus • Muhammad al-Idrisi (1154):</strong> “From the lands of the Arabs and the Somali coast come frankincense, ambergris, ivory, and pearls, brought in great merchant ships catching the seasonal monsoon winds to our harbours at Quanzhou.”<div style="margin-top: 3px; font-weight: 700;">Prompt: Using Zhao Rugua and Al-Idrisi’s 1154 South-up map beside Frankopan and Hansen above, why do Eurocentric labels mislead—and what should a museum name these routes?</div></div>
+      <div class="step1-caption">Step 1 • Beyond “One Silk Road”: Relays, Silver &amp; Al-Idrisi (c. 900–1350) (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Concentric Ring</th><th>Expected Historical Fallout &amp; Evidence</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Ring 1: Immediate Trade Relays &amp; Pax Mongolica (c. 900–1320)</td><td>Instead of one highway, local oasis relays, monsoon dhows &amp; Chinese junks carried spices, paper, and silver under Mongol <strong>paiza</strong> passes.</td></tr>
+<tr><td style="font-weight: 700;">Ring 2: Diplomacy, Science &amp; World Maps (1154–1294)</td><td>Al-Idrisi mapped Afro-Eurasia in 1154; Arabic scribes preserved Greek medicine (1224); Beijing monk Bar Sauma met Edward I in 1288.</td></tr>
+<tr><td style="font-weight: 700;">Ring 3: Unintended Shocks (1258 &amp; 1340s)</td><td>Mongols sacked Baghdad in 1258 yet reopened safe travel—which also carried Black Death plague fleas west to England by 1348.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">split_0</span>
+          <strong>split_0</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>1) Merchants traded in short oasis relays rather than one paved road; 2) Monsoon sea routes rivalled camels; 3) Cargoes included paper, spices, astronomy, and plague.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">split_1</span>
+          <strong>split_1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Mongols destroyed Baghdad (1258), yet <strong>Pax Mongolica</strong> <strong>paiza</strong> passes kept overland roads safe enough for Bar Sauma to travel from Beijing to Bordeaux.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">view_0</span>
+          <strong>view_0</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Frankopan treats Central Asia’s trade routes as the main engine connecting empires, wealth, and ideas.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">view_1</span>
+          <strong>view_1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Hansen shows everyday goods (white silk bolts, paper, local crops) moved step by step through oasis relays and sea lanes.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Audio-Tour Focus • Muhammad al-Idrisi (1154)</strong>
+          <span class="recto-q-prompt">&mdash; Using Zhao Rugua and Al-Idrisi’s 1154 South-up map beside Frankopan and Hansen above, why do Eurocentric labels mislead—and what should a museum name these routes?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Al-Idrisi’s South-up map proves Europe was never the only centre; a museum should call it &#39;Afro-Eurasian Land &amp; Monsoon Trade Networks&#39; rather than &#39;The Silk Road&#39;.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Balanced Judgement (Agree → Disagree → Verdict)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Balanced Judgement (Agree → Disagree → Verdict)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“The medieval Eurasian and Indian Ocean network deserves the name ‘The Silk Road’.” How far do you agree?</div>
         </div>
-        <div class="stem-line">“The medieval Eurasian and Indian Ocean network deserves the name ‘The Silk Road’.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -299,21 +458,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why does Zhao Rugua’s 1225 customs record change how we picture medieval Asian trade?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 6–7</span>
         <span class="spec-pill">Enquiry 3 of 6 &bull; KS3</span>
       </div>
       <div class="q-title">Enquiry 3: The First Crusade (1095–1099)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did the First Crusade mean salvation to some and catastrophe to others?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -325,58 +486,83 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1071–1095</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Emperor Alexios I ask Pope Urban II for knights in 1095?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Seljuk Turks from Central Asia held Jerusalem and Anatolia</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1071–1095</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Emperor Alexios I ask Pope Urban II for knights in 1095?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Three rival powers split the eastern Mediterranean in 1095</li><li>Pressed hard in Constantinople, Emperor Alexios I Komnenos feared for his <strong>Byzantine Empire</strong></li><li>Alexios wanted hired troops under his command, never expecting vast armies</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Nov 1095</div></td>
-          <td style="width: 34%; font-weight: 700;">What mixed motives drove thousands of knights to take the cross after Clermont?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>He urged violent lords to stop robbing churches at home</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Nov 1095</div></td>
+          <td style="width: 33%; font-weight: 700;">What mixed motives drove thousands of knights to take the cross after Clermont?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Standing in crisp autumn air at Clermont in <strong>November 1095</strong>, Pope Urban II spoke to bishops and nobles</li><li>Urban promised warriors total forgiveness of sins if they died on the march, easing their fear of Hell</li><li>Younger noble sons joined too, chasing fame, land, and loot</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May–June 1096</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did rogue crusader bands attack Jewish communities along the Rhine in 1096?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In May 1096, rowdy mobs led by German lord Count Emicho twisted holy war into an excuse to murder peaceful Jewish neighbours</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May–June 1096</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did rogue crusader bands attack Jewish communities along the Rhine in 1096?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Spring brought terror along the Rhine river before knightly hosts even marched east</li><li>Local bishops tried hiding Jewish families inside stone halls at Speyer and Worms</li><li>In Mainz, Jewish leader Kalonymos ben Meshullam armed defenders at the gate, and Emperor Henry IV later let forced converts return to Judaism</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1097–1098</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Constantinople and Frankish lords grow to distrust each other?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Young princess Anna Komnene wrote in shock of the whole West bursting into Asia</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1097–1098</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Constantinople and Frankish lords grow to distrust each other?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Vast hosts of Western Franks, whom Arab writers called <strong>al-Ifranj</strong>, camped beneath Constantinople’s walls in 1097</li><li>Starving armies survived famine and siege at Antioch in 1098</li><li>He kept Antioch for his Frankish followers, breaking Byzantine trust forever</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1099–c. 1105</div></td>
-          <td style="width: 34%; font-weight: 700;">What actually happened in Jerusalem in July 1099, and how do sources differ?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Later writers clashed wildly</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1099–c. 1105</div></td>
+          <td style="width: 33%; font-weight: 700;">What actually happened in Jerusalem in July 1099, and how do sources differ?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Wooden siege towers rolled against Jerusalem’s walls on <strong>15 July 1099</strong> as crusaders fought inside</li><li>A real 1100 Cairo Genizah letter proves Jewish captives were ransomed at Ascalon</li><li>Holding that narrow coast had only just begun</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 7 &bull; Right-Page Enquiry Task Guide &bull; Salvation or Catastrophe? Tracking 1095–1099</span>
-        <span class="tariff-chip">DIVERGING PERSPECTIVES &amp; CAUSATION</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 7 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">DIVERGING PERSPECTIVES &amp; CAUSATION</span>
+        </div>
+        <div class="stem-line">Compare how different groups experienced each stage of 1095–1099, test the Muslim disunity counterfactual, and audit Clermont against Mainz.</div>
       </div>
       
-      <div class="stem-line">Compare how different groups experienced each stage of 1095–1099, test the Muslim disunity counterfactual, and audit Clermont against Mainz.</div>
-      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">1 · Nov 1095 Clermont &amp; May 1096 Mainz</td><td>What drew Western knights to march—and what sudden catastrophe struck communities along the Rhine?</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">2 · 1097–1098 Constantinople &amp; Antioch</td><td>How did Byzantine rulers react to the arriving Franks, and why did trust break down between them?</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">3 · 15 July 1099 Jerusalem &amp; Ascalon</td><td>Why did different eyewitnesses remember July 1099 in sharply opposing ways?</td></tr></tbody></table>
-      <div class="clue-box" style="margin-bottom: 0;">If Muslim lords in Damascus, Aleppo, and Fatimid Cairo had united before 1098—or if Alexios I had never appealed to Rome—would the First Crusade have taken Jerusalem?</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Voices • Clermont (1095) vs Mainz (1096):</strong> Fulcher of Chartres (Clermont, 1095): “Aid your brothers living in the east... Christ commands it!” | Solomon bar Simson (Mainz, May 1096): “Emico, enemy of the Jews, came against the city gate... Look at what we suffer!”<div style="margin-top: 3px; font-weight: 700;">Prompt: Using both eyewitness voices and your notes, explain why one campaign produced both ecstatic religious zeal and sudden civilian slaughter:</div></div>
+      <div class="step1-caption">Step 1 • Salvation or Catastrophe? Tracking 1095–1099 (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Turning Point / Band</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1 · Nov 1095 Clermont &amp; May 1096 Mainz</td><td>Knights took the cross for penance, land, and Papal appeal (Nov 1095); rogue mobs under Count Emicho murdered Rhineland Jewish neighbours (<strong>May 1096</strong>).</td></tr>
+<tr><td style="font-weight: 700;">2 · 1097–1098 Constantinople &amp; Antioch</td><td>Alexios wanted paid mercenaries, not vast rival armies; Bohemond kept Antioch in 1098 instead of returning it, breaking oaths.</td></tr>
+<tr><td style="font-weight: 700;">3 · 15 July 1099 Jerusalem &amp; Ascalon</td><td>Latin chroniclers praised &#39;liberation&#39;, while Muslim and Jewish sources recorded mass slaughter of civilians inside mosques and synagogues.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">What If</span>
+          <strong>Counterfactual Check</strong>
+          <span class="recto-q-prompt">&mdash; If Muslim lords in Damascus, Aleppo, and Fatimid Cairo had united before 1098—or if Alexios I had never appealed to Rome—would the First Crusade have taken Jerusalem?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Without Alexios’s 1095 appeal or if Seljuk Damascus/Aleppo and Fatimid Cairo had united, an outnumbered supply-starved Crusader army could not have held Antioch or taken Jerusalem.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Primary Voices • Clermont (1095) vs Mainz (1096)</strong>
+          <span class="recto-q-prompt">&mdash; Using both eyewitness voices and your notes, explain why one campaign produced both ecstatic religious zeal and sudden civilian slaughter:</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Papal preaching offered total forgiveness of sins (&#39;Christ commands it!&#39;), which rogue bands under Emicho twisted into murdering defenceless Jewish neighbours in Mainz.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Analytical Explanation (Claim → Evidence → Link)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Analytical Explanation (Claim → Evidence → Link)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why the First Crusade meant salvation to some and catastrophe to others.</div>
         </div>
-        <div class="stem-line">Explain why the First Crusade meant salvation to some and catastrophe to others.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -411,21 +597,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why was Anna Komnene alarmed by the arrival of Western crusaders in 1097?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–9</span>
         <span class="spec-pill">Enquiry 4 of 6 &bull; KS3</span>
       </div>
       <div class="q-title">Enquiry 4: Coexistence, Diplomacy and Conflict in Outremer (1099–1291)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Was Outremer defined more by eternal holy war or by pragmatic coexistence and exchange?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 8 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -437,56 +625,82 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1099–1161</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Queen Melisende govern Jerusalem as a mixed frontier society?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The four Crusader States, called Outremer in French, relied on local Muslim, Jewish, and Eastern Christian residents to keep farms and ports alive</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1099–1161</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Queen Melisende govern Jerusalem as a mixed frontier society?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Too few European knights stayed east after 1099 to plough fields or fill coastal towns</li><li>Local Muslim, Jewish, and Eastern Christian residents kept farms and markets alive</li><li>Her prized prayer book, the Melisende Psalter, blended Latin script, bright Greek icons, and carved Islamic ivory on its cover</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1140–1184</div></td>
-          <td style="width: 34%; font-weight: 700;">What do Usama ibn Munqidh and Ibn Jubayr prove about daily peace and trade?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Yet he also hunted beside them, swapped jokes, and admired a Frankish doctor who healed leg cuts cleanly with strong vinegar</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1140–1184</div></td>
+          <td style="width: 33%; font-weight: 700;">What do Usama ibn Munqidh and Ibn Jubayr prove about daily peace and trade?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Border raids never stopped neighbours from hunting, trading, or sharing cures</li><li>In 1184, Muslim traveller Ibn Jubayr passed through Crusader Acre and Tyre</li><li>Christian clerks kept port accounts in Arabic, and villagers praised fair Frankish rents</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1169–1187</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Saladin unite Muslim lands before capturing Jerusalem in 1187?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>He spent most of the next fifteen years fighting rival Muslim rulers in Syria and Iraq to build one strong state</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1169–1187</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Saladin unite Muslim lands before capturing Jerusalem in 1187?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Fine speeches alone could not break the Crusader States</li><li>On <strong>4 July 1187</strong>, Saladin cut knights off from water and crushed them at Hattin</li><li>Saladin set fixed ransoms without a massacre, though unpaid poor citizens were enslaved</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1191–1192</div></td>
-          <td style="width: 34%; font-weight: 700;">What really happened between Richard I and Saladin in 1191–1192?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In truth, the two leaders never met face to face</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1191–1192</div></td>
+          <td style="width: 33%; font-weight: 700;">What really happened between Richard I and Saladin in 1191–1192?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Later storybooks pictured England’s King Richard I charging straight at Saladin in shining armour</li><li>Brutal war sat beside polite talks</li><li>Both signed the <strong>September 1192</strong> Jaffa <strong>hudna</strong> truce, opening Jerusalem to peaceful Christian pilgrims</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1250–1291</div></td>
-          <td style="width: 34%; font-weight: 700;">Who was Shajar al-Durr, and how did Mamluk rule end Acre in 1291?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>When Cairo’s Sultan died, his formerly enslaved widow Shajar al-Durr hid his death</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1250–1291</div></td>
+          <td style="width: 33%; font-weight: 700;">Who was Shajar al-Durr, and how did Mamluk rule end Acre in 1291?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>French King Louis IX sailed into Egypt in 1250 just as Cairo’s Sultan lay dying</li><li>Gold coins struck that spring named Shajar al-Durr “Queen of the Muslims”</li><li>Nearly two centuries of <strong>Outremer</strong> rule faded quietly as coastal ports stayed busy</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 9 &bull; Right-Page Enquiry Task Guide &bull; Eternal Holy War or Pragmatic Coexistence in Outremer?</span>
-        <span class="tariff-chip">HISTORIANS’ DEBATE &amp; PRIMARY SOURCE AUDIT</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 9 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">HISTORIANS’ DEBATE &amp; PRIMARY SOURCE AUDIT</span>
+        </div>
+        <div class="stem-line">Audit both historians below against 1099–1291 evidence, then test the Luttrell Psalter duel myth and Shajar al-Durr’s 1250 coin.</div>
       </div>
       
-      <div class="stem-line">Audit both historians below against 1099–1291 evidence, then test the Luttrell Psalter duel myth and Shajar al-Durr’s 1250 coin.</div>
-      <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 700;">The Traditional View (1950s)<div style="font-weight: 600; color: #475569; margin-top: 2px;">Steven Runciman, A History of the Crusades (1951–54)</div></td><td>“Holy War was nothing more than a long act of intolerance in the name of God... Frankish knights and Muslim warriors stood locked in tragic, bitter clash across a gulf of hatred.”</td></tr>
-<tr><td style="width: 30%; font-weight: 700;">The Modern View (2014)<div style="font-weight: 600; color: #475569; margin-top: 2px;">Paul M. Cobb, The Race for Paradise (2014)</div></td><td>“Muslims and Franks fought fierce wars yet also forged shared customs ports, medical exchanges, local alliances, and routine hudna truces—with Saladin fighting Muslim rivals far longer than Crusaders.”</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Witnesses • Ibn Jubayr (1184) &amp; Luttrell Myth (Source D QR):</strong> “One of the most astonishing things is that Muslim caravans pass safely into Frankish lands while soldiers fight elsewhere... Christian customs clerks at Acre write their accounts politely in Arabic.”<div style="margin-top: 3px; font-weight: 700;">Prompt: How do Ibn Jubayr’s 1184 observations (above) and the invented Luttrell duel (QR) test Runciman’s claim of total hatred against Cobb’s view?</div></div>
+      <div class="step1-caption">Step 1 • Eternal Holy War or Pragmatic Coexistence in Outremer? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Audit Lens</th><th>The Traditional View (1950s)</th><th>The Modern View (2014)</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Evidence Supporting View</td><td>1187 Battle of Hattin and Richard I’s execution of <strong>2,700</strong> prisoners at Acre (1191) show fierce religious warfare.</td><td>Queen Melisende’s mixed court, Usama hunting with Frankish friends, Ibn Jubayr’s shared customs ports, and the 1192 Jaffa truce.</td></tr>
+<tr><td style="font-weight: 700;">Evidence Omitted / Limits</td><td>Omits shared Acre markets, medical exchanges (Usama), Melisende’s mixed governance, and Saladin fighting Muslim rivals longer than Franks.</td><td>Truces never erased brutal massacres at Acre (1191) or <strong>Mamluk</strong> Baybars/Khalil’s sieges ending <strong>Outremer</strong> completely in 1291.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Factor Weighing</strong>
+          <span class="recto-q-prompt">&mdash; Tick the two sharpest proofs that best settle this debate, then answer below:</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Pairing Usama &amp; Ibn Jubayr [4.2] with Hattin &amp; Acre [4.3–4.4] shows <strong>Outremer</strong> combined long periods of trade and truces with bouts of brutal war.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Primary Witnesses • Ibn Jubayr (1184) &amp; Luttrell Myth (Source D QR)</strong>
+          <span class="recto-q-prompt">&mdash; How do Ibn Jubayr’s 1184 observations (above) and the invented Luttrell duel (QR) test Runciman’s claim of total hatred against Cobb’s view?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Ibn Jubayr shows real caravans and Arabic-speaking Christian customs clerks coexisting in wartime (backing Cobb over Runciman), while Luttrell later invented a chivalric duel that never occurred.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Testing Historians (Traditional vs Modern)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Testing Historians (Traditional vs Modern)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“Life in the Crusader States was defined more by eternal holy war than by coexistence.” How far do you agree?</div>
         </div>
-        <div class="stem-line">“Life in the Crusader States was defined more by eternal holy war than by coexistence.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -526,21 +740,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why is Ibn Jubayr’s 1184 description of Acre so valuable when testing the “eternal holy war” myth?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–11</span>
         <span class="spec-pill">Enquiry 5 of 6 &bull; KS3</span>
       </div>
       <div class="q-title">Enquiry 5: Mansa Musa, Mali and Timbuktu (c. 1235–1450)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> What does Mansa Musa’s Mali reveal about power, faith and connection in West Africa?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 10 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 10 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -552,59 +768,93 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1235–1255</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Sundiata Keita unite Manden clans around 1235?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Around 1235, prince Sundiata Keita united allied clans in the Manden homeland by the upper Niger River to overthrow rival Susu kings</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1235–1255</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Sundiata Keita unite Manden clans around 1235?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Mali’s story began nearly a century before <strong>Mansa</strong> Musa rode north</li><li>Sundiata built a lasting partnership</li><li>For eight centuries, trained storytellers called griots or jeli have sung Sundiata’s deeds aloud</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1255–1353</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Mali rely on taxes, salt, and copper beside gold?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Instead, they claimed pure gold nuggets while leaving gold dust for miners</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1255–1353</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Mali rely on taxes, salt, and copper beside gold?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Royal officers never tried patrolling every riverbank pit where miners washed out gold</li><li>Officers taxed every caravan entering <strong>Bilad al-Sudan</strong></li><li>Visiting in <strong>1352–1353</strong>, North African judge Ibn Battuta praised Mali’s “complete security” along safe desert roads</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1324–1325</div></td>
-          <td style="width: 34%; font-weight: 700;">What happened during Mansa Musa’s 1324–1325 Hajj—and what is myth?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Yet Cairo witnesses quoted by al-Umari tell a far richer true story</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1324–1325</div></td>
+          <td style="width: 33%; font-weight: 700;">What happened during Mansa Musa’s 1324–1325 Hajj—and what is myth?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Gold dust shimmered across Cairo when <strong>Mansa</strong> Musa, Mali’s king from roughly 1312 to 1337, arrived on his <strong>1324–1325</strong> Hajj</li><li>Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gifts pushed silver prices down</li><li>Musa borrowed silver back from Cairo lenders for his trip home</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1325–1450</div></td>
-          <td style="width: 34%; font-weight: 700;">Who built Timbuktu’s famous mosques and manuscript tradition?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Modern digs prove that false: West Africans built sun-dried banco earthen walls centuries earlier, and al-Saheli only ran one royal hall</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1325–1450</div></td>
+          <td style="width: 33%; font-weight: 700;">Who built Timbuktu’s famous mosques and manuscript tradition?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Earthen walls lasted centuries under the desert sun when raised by skilled local hands</li><li>Al-Saheli ran only one royal hall</li><li>Town families kept rich libraries of books and scrolls on law and stars, dating from the 11th century</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1200–1375</div></td>
-          <td style="width: 34%; font-weight: 700;">What do Djenné figures and the 1375 Catalan Atlas show about Mali?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Bold clay figures from Djenné and Mali’s Niger Delta show local rituals, beads, and faiths thriving beside Muslim courts</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1200–1375</div></td>
+          <td style="width: 33%; font-weight: 700;">What do Djenné figures and the 1375 Catalan Atlas show about Mali?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Not every village inside Mali followed Islam</li><li>Around 1375, Majorcan mapmaker Abraham Cresques painted <strong>Mansa</strong> Musa holding a gold orb on the <strong>Catalan Atlas</strong></li><li>Desert trade linked Niger villages to Cairo and Europe alike</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 11 &bull; Right-Page Enquiry Task Guide &bull; Beyond the Gold Myth: Mansa Musa, Mali &amp; Timbuktu</span>
-        <span class="tariff-chip">CENTREPIECE SOURCE HALO &amp; EYEWITNESS AUDIT</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 11 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">CENTREPIECE SOURCE HALO &amp; EYEWITNESS AUDIT</span>
+        </div>
+        <div class="stem-line">Annotate the Catalan Atlas in the open margins, separate Al-Umari and Ibn Battuta facts from myth/bias, and judge what Mali reveals beyond gold.</div>
       </div>
       
-      <div class="stem-line">Using three distinct pieces of evidence from your notes, what does Mali reveal about power, faith, and craft beyond royal gold?</div>
-      <div class="clue-box" style="margin-bottom: 6px;">
-        <strong>Centrepiece Source:</strong> Catalan Atlas Detail (c. 1375): Mansa Musa drawn in Mallorca over 35 years after his death (BnF, Public Domain).
-        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>1. Gold Crown &amp; Orb:</strong> Painted in 1375 Mallorca—what European cliché about Africa does it feed?</li><li><strong>2. Silk Robes &amp; Rider:</strong> Which desert and Nile trade connections appear in the painter’s scene?</li><li><strong>3. Outside the Frame:</strong> Which parts of Mali’s builders, faith, and oral history are left unseen?</li></ul>
+      <div class="step1-caption">Step 1 • Beyond the Gold Myth: Mansa Musa, Mali &amp; Timbuktu (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Source Hotspot / Clue</th><th>Expected Annotation &amp; Historical Meaning</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Gold nugget held aloft</td><td>Kings kept pure gold nuggets while miners kept dust—yet 1375 Mallorcan artists flattened Mali into a caricature of royal gold.</td></tr>
+<tr><td style="font-weight: 700;">European crown &amp; fleur-de-lis</td><td>Painted 35+ years after Musa’s death by an artist who never visited Mali, dressing him in European royal symbols.</td></tr>
+<tr><td style="font-weight: 700;">Catalan inscription</td><td>Calls him the richest and noblest king of Guinea—reflecting Mediterranean amazement at his <strong>1324–25</strong> Cairo Hajj.</td></tr>
+<tr><td style="font-weight: 700;">Domed Timbuktu cities</td><td>West Africans built Timbuktu’s sun-dried <strong>banco</strong> earthen mosques and housed thousands of manuscripts long before European stereotypes.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">voice_0</span>
+          <strong>voice_0</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Borrowing silver at high interest for his return journey disproves viral &#39;$400B infinite wealth&#39; memes—his wealth came from real taxable trade and hospitality.</div>
       </div>
-      
-      
-      
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">voice_1</span>
+          <strong>voice_1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Proven fact: Mali enforced strict justice and road security for travellers. Outsider bias: Ibn Battuta criticised Malian women’s cultural customs because they differed from Maghribi rules.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">closing</span>
+          <strong>closing</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Beyond gold, Sundiata’s united Manden law, salt-copper tax systems, <strong>banco</strong> mosques, Timbuktu’s scholarly manuscripts, and Djenné terracotta traditions reveal a deeply organised empire.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Evidence Analysis (Sources → Myths → Judgement)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Evidence Analysis (Sources → Myths → Judgement)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">What does the story of Mansa Musa’s Mali reveal about power, faith, and connection in medieval West Africa?</div>
         </div>
-        <div class="stem-line">What does the story of Mansa Musa’s Mali reveal about power, faith, and connection in medieval West Africa?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -639,21 +889,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why is griot oral memory treated seriously alongside written Arabic chronicles?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–13</span>
         <span class="spec-pill">Enquiry 6 of 6 &bull; KS3</span>
       </div>
       <div class="q-title">Enquiry 6: Connected Worlds Before 1500: Songhai, Benin and Great Zimbabwe (c. 1350–1500)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How connected was the world before 1500—and was Western Europe really at its centre?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 12 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -665,57 +917,81 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1250–1450</div></td>
-          <td style="width: 34%; font-weight: 700;">What do Great Zimbabwe and Kilwa prove about Swahili Coast trade?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Masons laid nearly a million granite blocks without mortar into 11-metre walls for 10,000 to 18,000 people</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1250–1450</div></td>
+          <td style="width: 33%; font-weight: 700;">What do Great Zimbabwe and Kilwa prove about Swahili Coast trade?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Nearly a million granite blocks curved without mortar into eleven-metre walls at <strong>Great Zimbabwe</strong></li><li>Rich cattle herds and highland gold fed <strong>Swahili Coast</strong> ports like Kilwa on the Indian Ocean</li><li>Merchants traded ivory and gold for Indian glass beads and green Chinese celadon bowls</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1464–1500</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Songhai grow under Sonni Ali and Askia Muhammad I?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>From 1464, war leader Sonni Ali used a swift canoe fleet to take Timbuktu in 1468 and Djenné in 1475</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1464–1500</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Songhai grow under Sonni Ali and Askia Muhammad I?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Swift dugout canoe fleets turned the Niger River into a highway of power as Mali shrank</li><li>His troops took Timbuktu in 1468 and rich Djenné in 1475</li><li>Later chronicles in the Tarikh al-Sudan tell how he rode to Mecca with 500 horsemen and <strong>300,000</strong> gold coins</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1440–1486</div></td>
-          <td style="width: 34%; font-weight: 700;">What do Benin brass heads and Oba Ozolua’s 1485 envoy show?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Skilled local casters forged thin-walled brass altar heads long before later heavy European copper imports arrived</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 1440–1486</div></td>
+          <td style="width: 33%; font-weight: 700;">What do Benin brass heads and Oba Ozolua’s 1485 envoy show?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Deep in West Africa’s rainforest belt, builders under king Oba Ewuare widened tall earth walls around Benin City between 1440 and 1473</li><li>When Portuguese ships anchored off the coast around 1485, Europeans came as traders, not rulers</li><li>Mighty Oba Ozolua sent an envoy from Gwato harbour to Lisbon around <strong>1485–1486</strong> to learn more about Europe</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1450–1498</div></td>
-          <td style="width: 34%; font-weight: 700;">Why does Toby Green call early Atlantic contact a “trade of equals”?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>West African kings set port fees and used rich money systems: cowrie shells, gold dust, cloth, and copper</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1450–1498</div></td>
+          <td style="width: 33%; font-weight: 700;">Why does Toby Green call early Atlantic contact a “trade of equals”?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Historian Toby Green calls early Atlantic trade between Africa and Europe a “<strong>trade of equals</strong>”</li><li>Even European scholars knew they stood outside richer hubs</li><li>Decades before Vasco da Gama sailed, he showed ships could round Africa toward Asian spices</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 900–1500</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Western Europe sit on the outer edge in 1485–1498?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>From 900 to 1500, global wealth thrived across Baghdad, China, Mali, Songhai, and Great Zimbabwe</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">c. 900–1500</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Western Europe sit on the outer edge in 1485–1498?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Studying 900 to <strong>1500</strong> warns against <strong>Eurocentrism</strong>, which puts Europe at the centre of every story</li><li>In 1485, Western Europe sat on the outer edge, eager for pepper and gold</li><li>After Vasco da Gama rounded Africa in 1498, oceanic silver and later slavery slowly tilted world power</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 13 &bull; Right-Page Enquiry Task Guide &bull; On the Edge of the World? Connected Centres c. 1350–1500</span>
-        <span class="tariff-chip">GLOBAL MAP &amp; CARTOGRAPHIC CONTRAST</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">GLOBAL MAP &amp; CARTOGRAPHIC CONTRAST</span>
+        </div>
+        <div class="stem-line">Trace the trade networks across Afro-Eurasia, weigh Africa’s urban centres against Europe before 1500, and answer using Fra Mauro and Oba Ozolua.</div>
       </div>
       
-      <div class="stem-line">Trace the trade networks across Afro-Eurasia, weigh Africa’s urban centres against Europe before 1500, and answer using Fra Mauro and Oba Ozolua.</div>
-      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody><tr><td style="width: 26%; font-weight: 800;">Great Zimbabwe &amp; Kilwa</td><td>Identify concrete evidence of southern and eastern African architecture, wealth, or oceanic trade.</td></tr>
-<tr><td style="width: 26%; font-weight: 800;">Songhai &amp; Timbuktu</td><td>Identify key rulers and how they built military and scholarly power along the Niger.</td></tr>
-<tr><td style="width: 26%; font-weight: 800;">Kingdom of Benin &amp; Europe</td><td>Identify how Benin traded and conducted diplomacy with Europe on equal terms.</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Voice &amp; Map Tour • Oba Ozolua (1485) &amp; Psalter vs Fra Mauro:</strong> “The king of Benin sent as ambassador to King João one of his captains, a Black noble from a seaport town called Gwato [Ughoton], because he desired to learn more about Europe.”<div style="margin-top: 3px; font-weight: 700;">Prompt: How do Oba Ozolua’s 1485 Lisbon embassy and moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) prove the world had “multiple centres” before 1500?</div></div>
+      <div class="step1-caption">Step 1 • On the Edge of the World? Connected Centres c. 1350–1500 (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Map Pin / Criterion</th><th>Expected Pupil Geography &amp; Evidence Key</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Lisbon &amp; Western Europe</td><td>Lisbon &amp; W. Europe: On the western edge before <strong>1500</strong>; Benin sent a royal ambassador here in 1485 on equal diplomatic terms.</td></tr>
+<tr><td style="font-weight: 700;">Songhai &amp; Timbuktu</td><td>Songhai &amp; Timbuktu: Sonni Ali took Timbuktu (1468) and Djenné (1475); Askia Muhammad built courts and Sankoré scholarship.</td></tr>
+<tr><td style="font-weight: 700;">Kingdom of Benin</td><td>Kingdom of Benin: Master brass casters, giant earthwork moats, controlled port duties in &#39;<strong>trade of equals</strong>&#39;.</td></tr>
+<tr><td style="font-weight: 700;">Kilwa (Swahili Coast)</td><td>Kilwa (<strong>Swahili Coast</strong>): Minted copper/silver coins and linked inland gold to Indian Ocean monsoon dhows.</td></tr>
+<tr><td style="font-weight: 700;">Great Zimbabwe</td><td><strong>Great Zimbabwe</strong> (c. <strong>1250–1450</strong>): Laid nearly 1 million granite blocks without mortar; traded gold east via Kilwa.</td></tr>
+<tr><td style="font-weight: 700;">Great Zimbabwe &amp; Kilwa</td><td><strong>Great Zimbabwe</strong> built 11m mortarless granite walls for 10k–18k people; Kilwa minted coins and traded gold for Chinese porcelain.</td></tr>
+<tr><td style="font-weight: 700;">Songhai &amp; Timbuktu</td><td>Sonni Ali’s Niger canoe fleet took Timbuktu (1468) &amp; Djenné (1475); Askia Muhammad built judges, weights, and Sankoré colleges.</td></tr>
+<tr><td style="font-weight: 700;">Kingdom of Benin &amp; Europe</td><td>Benin cast intricate brass heads independently, sent an envoy to Lisbon (1485), and controlled ports using cowries, gold dust, and cloth.</td></tr>
+<tr><td style="font-weight: 700;">Great Zimbabwe, Kilwa &amp; Songhai</td><td>1m mortarless granite blocks at <strong>Great Zimbabwe</strong> (11m high); Sonni Ali’s Niger canoe fleet &amp; Askia Muhammad’s Timbuktu judges.</td></tr>
+<tr><td style="font-weight: 700;">Benin &amp; Europe’s Outer Edge</td><td>Benin kings set port taxes, traded through royal ambassadors (1485), and used strong African currencies (cowries, copper, cloth).</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Primary Voice &amp; Map Tour • Oba Ozolua (1485) &amp; Psalter vs Fra Mauro</strong>
+          <span class="recto-q-prompt">&mdash; How do Oba Ozolua’s 1485 Lisbon embassy and moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) prove the world had “multiple centres” before 1500?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Moving from Jerusalem-only 1265 maps to Fra Mauro’s global 1450 world map and equal 1485 Benin–Lisbon diplomacy proves power and knowledge belonged to multiple Afro-Eurasian centres before <strong>1500</strong>.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Synoptic Capstone (Connected Centres → Europe’s Edge → Verdict)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Synoptic Capstone (Connected Centres → Europe’s Edge → Verdict)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“Before 1500, the world was deeply connected—and Western Europe was still on its outer edge.” How far do you agree?</div>
         </div>
-        <div class="stem-line">“Before 1500, the world was deeply connected—and Western Europe was still on its outer edge.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -755,66 +1031,26 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> How do Kilwa coins and Longquan celadon defeat colonial claims that Great Zimbabwe was “isolated”?</div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 1: Baghdad, Cairo and Córdoba (c. 900–1100)</td>
-          <td>Distant governors kept tax silver</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 2: Highways of Silk, Silver and Ideas (c. 900–1350)</td>
-          <td>Medieval traders never marched down one paved road from China to Rome</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 3: The First Crusade (1095–1099)</td>
-          <td>Seljuk Turks from Central Asia held Jerusalem and Anatolia</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 4: Coexistence, Diplomacy and Conflict in Outremer (1099–1291)</td>
-          <td>The four Crusader States, called Outremer in French, relied on local Muslim, Jewish, and Eastern Christian residents to keep farms and ports alive</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 5: Mansa Musa, Mali and Timbuktu (c. 1235–1450)</td>
-          <td>Around 1235, prince Sundiata Keita united allied clans in the Manden homeland by the upper Niger River to overthrow rival Susu kings</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 6: Connected Worlds Before 1500: Songhai, Benin and Great Zimbabwe (c. 1350–1500)</td>
-          <td>Masons laid nearly a million granite blocks without mortar into 11-metre walls for 10,000 to 18,000 people</td>
-        </tr></tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    HistoryStep &bull; The Medieval World Connected (c. 900–1500) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>

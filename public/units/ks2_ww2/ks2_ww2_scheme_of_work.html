@@ -1,12 +1,10 @@
-<!DOCTYPE html>
-<html lang="en-GB">
-<head>
+<!DOCTYPE html><html lang="en-GB"><head>
   <meta charset="UTF-8">
   <title>KS2 World War II • Walk-In Teacher Guide &amp; 11-Lesson Scheme of Work</title>
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&amp;family=Inter:wght@400;500;600;700;800&amp;family=Lora:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
   <style>
     :root { --ink: #0f172a; --muted: #475569; --navy: #1e3a8a; --navy-deep: #0f172a; }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -28,11 +26,12 @@
     .screen-toolbar button.gold { background: #f59e0b; color: #0f172a; border-color: #f59e0b; }
 
     .sow-page {
+      --s: 1;
       width: 210mm; height: 297mm; max-height: 297mm;
       background: #ffffff; margin: 8mm auto;
-      padding: 10mm 12mm 9mm 12mm;
+      padding: 8.5mm 11mm 8mm 11mm;
       box-shadow: 0 8px 24px rgba(15, 23, 42, 0.15);
-      display: flex; flex-direction: column; justify-content: space-between;
+      display: flex; flex-direction: column; justify-content: flex-start;
       overflow: hidden; page-break-after: always; break-after: page;
     }
     @media print {
@@ -44,106 +43,116 @@
 
     .sow-head {
       display: flex; justify-content: space-between; align-items: center;
-      border-bottom: 1.5px solid var(--navy-deep); padding-bottom: 1.8mm; margin-bottom: 2.2mm;
-      font-size: 7.5pt; font-weight: 800; color: var(--navy); text-transform: uppercase; letter-spacing: 0.05em;
+      border-bottom: 1.5px solid var(--navy-deep); padding-bottom: 1.5mm; margin-bottom: calc(2.6mm * var(--s));
+      font-size: 8.2pt; font-weight: 800; color: var(--navy); text-transform: uppercase; letter-spacing: 0.05em;
       flex-shrink: 0;
     }
     .sow-foot {
       display: flex; justify-content: space-between; align-items: center;
-      border-top: 1px solid #cbd5e1; padding-top: 1.8mm; margin-top: 2.2mm;
-      font-size: 7.5pt; font-weight: 600; color: #64748b; flex-shrink: 0;
+      border-top: 1px solid #cbd5e1; padding-top: 1.6mm; margin-top: auto;
+      font-size: 8pt; font-weight: 600; color: #64748b; flex-shrink: 0;
     }
     .sow-pill { background: var(--navy); color: #ffffff; padding: 1.5px 8px; border-radius: 3px; font-weight: 800; }
 
     .sow-cover-banner {
       background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
-      color: #ffffff; border-radius: 6px; padding: 5mm 6mm;
+      color: #ffffff; border-radius: 6px; padding: calc(4.8mm * var(--s)) 6mm;
     }
-    .sow-cover-banner h1 { font-family: 'Cinzel', serif; font-size: 16pt; font-weight: 900; margin-top: 1mm; }
-    .sow-cover-banner p { font-family: 'Lora', serif; font-style: italic; font-size: 9pt; color: #e2e8f0; margin-top: 1mm; }
+    .sow-cover-banner h1 { font-family: 'Cinzel', serif; font-size: calc(16.4pt * var(--s)); font-weight: 900; margin-top: calc(1mm * var(--s)); }
+    .sow-cover-banner p { font-family: 'Lora', serif; font-style: italic; font-size: calc(9.4pt * var(--s)); color: #e2e8f0; margin-top: calc(1mm * var(--s)); }
 
     .info-panel {
       border: 1.2px solid #cbd5e1; border-left: 4px solid var(--navy); border-radius: 5px;
-      padding: 3mm 4mm; background: #f8fafc;
+      padding: calc(3.2mm * var(--s)) 4.2mm; background: #f8fafc;
     }
     .info-panel.amber { border-left-color: #d97706; background: #fdfbf7; }
     .info-panel.green { border-left-color: #059669; background: #f0fdf4; }
-    .info-panel h3 { font-size: 9pt; font-weight: 800; color: var(--navy-deep); margin-bottom: 1.4mm; }
-    .info-panel p, .info-panel li { font-size: 8pt; line-height: 1.36; color: #1e293b; }
+    .info-panel h3 { font-size: calc(10.0pt * var(--s)); font-weight: 800; color: var(--navy-deep); margin-bottom: calc(1.4mm * var(--s)); }
+    .info-panel p, .info-panel li { font-size: calc(9.2pt * var(--s)); line-height: 1.40; color: #1e293b; }
     .info-panel ul { padding-left: 4.5mm; }
+    .info-panel li + li { margin-top: calc(0.95mm * var(--s)); }
 
-    /* Page 1 Executive Overview Layout — eliminate vertical flex chasms */
-    #sow-page-1 { justify-content: flex-start; gap: 3.2mm; }
-    #sow-page-1 .sow-cover-banner { padding: 4.8mm 6mm; }
-    #sow-page-1 .sow-cover-banner h1 { font-size: 16pt; margin-top: 1mm; }
-    #sow-page-1 .sow-cover-banner p { font-size: 9pt; margin-top: 1.2mm; }
-    #sow-page-1 .info-panel { padding: 3.2mm 4.5mm; border-radius: 6px; }
-    #sow-page-1 .info-panel h3 { font-size: 9.5pt; margin-bottom: 1.3mm; }
-    #sow-page-1 .info-panel p,
-    #sow-page-1 .info-panel li { font-size: 8.6pt; line-height: 1.38; }
-    #sow-page-1 .info-panel li + li { margin-top: 0.9mm; }
-    #sow-page-1 .quick-start-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.6mm; margin-top: 1.5mm;
+    #sow-page-1 { gap: calc(3.6mm * var(--s)); }
+    #sow-page-1 .quick-start-grid,
+    .arc-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.8mm; margin-top: calc(1.6mm * var(--s));
     }
-    #sow-page-1 .qs-card {
+    .qs-card {
       background: #ffffff; border: 1px solid #cbd5e1; border-top: 3px solid var(--navy);
-      border-radius: 5px; padding: 2.5mm 3mm;
+      border-radius: 5px; padding: calc(2.7mm * var(--s)) 3.2mm;
     }
-    #sow-page-1 .qs-card.amber { border-top-color: #d97706; }
-    #sow-page-1 .qs-card.green { border-top-color: #059669; }
-    #sow-page-1 .qs-title {
-      font-size: 8.2pt; font-weight: 800; color: var(--navy-deep); margin-bottom: 1mm;
+    .qs-card.amber { border-top-color: #d97706; }
+    .qs-card.green { border-top-color: #059669; }
+    .qs-title {
+      font-size: calc(8.8pt * var(--s)); font-weight: 800; color: var(--navy-deep); margin-bottom: calc(1mm * var(--s));
       text-transform: uppercase; letter-spacing: 0.03em;
     }
-    #sow-page-1 .qs-card p { font-size: 8.1pt; line-height: 1.35; color: #334155; }
-    #sow-page-1 .sow-foot { margin-top: auto; }
+    .qs-card p { font-size: calc(9.0pt * var(--s)); line-height: 1.36; color: #334155; }
 
-    .overview-table { width: 100%; border-collapse: collapse; font-size: 7.6pt; flex: 1; }
+    .overview-table { width: 100%; border-collapse: collapse; font-size: calc(9.3pt * var(--s)); line-height: 1.36; }
     .overview-table th {
-      background: var(--navy-deep); color: #ffffff; padding: 2mm 2.2mm; text-align: left; font-size: 7.5pt;
+      background: var(--navy-deep); color: #ffffff; padding: calc(2.5mm * var(--s)) 2.5mm; text-align: left; font-size: calc(8.8pt * var(--s));
     }
-    .overview-table td { border-bottom: 1px solid #cbd5e1; padding: 1.8mm 2.2mm; vertical-align: top; line-height: 1.25; }
+    .overview-table td { border-bottom: 1px solid #cbd5e1; padding: calc(2.8mm * var(--s)) 2.5mm; vertical-align: top; }
     .overview-table tr:nth-child(even) td { background: #f8fafc; }
 
+    .arc-panel {
+      margin-top: calc(5.0mm * var(--s)); border: 1.2px solid #cbd5e1; border-left: 4px solid var(--navy);
+      border-radius: 5px; padding: calc(3.5mm * var(--s)) 4.2mm; background: #f8fafc;
+    }
+    .arc-panel h3 { font-size: calc(10.0pt * var(--s)); font-weight: 800; color: var(--navy-deep); margin-bottom: calc(2.0mm * var(--s)); }
+
     .sow-pair-stack {
-      flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 3mm;
+      flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: calc(5.6mm * var(--s));
     }
     .sow-card {
       border: 1.2px solid #cbd5e1; border-top: 3.5px solid var(--navy); border-radius: 5px;
-      padding: 2.5mm 3.2mm; background: #ffffff; flex: 1;
-      display: flex; flex-direction: column; justify-content: space-between;
+      padding: calc(3.5mm * var(--s)) 4.2mm; background: #ffffff; flex: 0 0 auto;
+      display: flex; flex-direction: column; justify-content: flex-start; gap: calc(2.4mm * var(--s));
     }
     .sow-card-head {
-      display: flex; justify-content: space-between; align-items: baseline;
-      border-bottom: 1px solid #e2e8f0; padding-bottom: 1mm;
+      display: flex; justify-content: space-between; align-items: baseline; gap: 6px;
+      border-bottom: 1px solid #e2e8f0; padding-bottom: calc(1.1mm * var(--s));
     }
     .sow-num {
-      background: var(--navy); color: #ffffff; font-size: 7.5pt; font-weight: 800;
-      padding: 1px 6px; border-radius: 3px; margin-right: 6px;
+      background: var(--navy); color: #ffffff; font-size: calc(8.4pt * var(--s)); font-weight: 800;
+      padding: 1.5px 6px; border-radius: 3px; margin-right: 5px; display: inline-block;
     }
-    .sow-title { font-size: 9.2pt; font-weight: 800; color: var(--navy-deep); }
-    .sow-ref { font-size: 7.5pt; font-weight: 700; color: #b45309; }
+    .sow-title { font-size: calc(10.6pt * var(--s)); font-weight: 800; color: var(--navy-deep); }
+    .sow-ref { font-size: calc(8.2pt * var(--s)); font-weight: 700; color: #b45309; white-space: nowrap; }
     .sow-eq {
-      font-family: 'Lora', serif; font-size: 8.1pt; color: var(--navy);
-      background: #eff6ff; padding: 1.2mm 2.2mm; border-radius: 3px;
+      font-family: 'Lora', serif; font-size: calc(9.5pt * var(--s)); line-height: 1.30; color: var(--navy);
+      background: #eff6ff; padding: calc(1.4mm * var(--s)) 2.5mm; border-radius: 3px;
     }
     .sow-meta-grid {
-      display: grid; grid-template-columns: 1fr 1.2fr; gap: 2.5mm; font-size: 7.5pt; line-height: 1.24; color: #334155;
+      display: grid; grid-template-columns: 1fr 1.2fr; gap: 2.5mm; font-size: calc(9.0pt * var(--s)); line-height: 1.28; color: #334155;
     }
     .sow-primer {
-      background: #fdfbf7; border: 1px solid #fde68a; border-radius: 4px;
-      padding: 1.6mm 2.2mm; font-size: 7.5pt; line-height: 1.28; color: #1e293b;
+      background: #fdfbf7; border: 1px solid #fde68a; border-left: 3.5px solid #d97706; border-radius: 4px;
+      padding: calc(1.8mm * var(--s)) 2.6mm; font-size: calc(9.1pt * var(--s)); line-height: 1.33; color: #1e293b;
     }
     .sow-plan-grid {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 2.5mm;
+      display: grid; grid-template-columns: 1fr 1fr; gap: calc(1.8mm * var(--s)) 2.5mm;
     }
     .sow-step {
-      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 3px;
-      padding: 1.3mm 2mm; font-size: 7.5pt; line-height: 1.22; color: #0f172a;
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px;
+      padding: calc(1.6mm * var(--s)) 2.4mm; font-size: calc(9.0pt * var(--s)); line-height: 1.29; color: #0f172a;
+    }
+    .listen-for {
+      color: #065f46; font-weight: 600;
     }
     .sow-bottom-row {
       display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm;
-      border-top: 1px dashed #cbd5e1; padding-top: 1.2mm; font-size: 7.5pt; line-height: 1.22; color: #334155;
+      border-top: 1px dashed #cbd5e1; padding-top: calc(1.5mm * var(--s)); font-size: calc(9.0pt * var(--s)); line-height: 1.29; color: #334155;
+    }
+    .milestone-table {
+      width: 100%; border-collapse: collapse; font-size: calc(9.0pt * var(--s)); line-height: 1.30; margin-top: 0.5mm;
+    }
+    .milestone-table th {
+      background: #065f46; color: #ffffff; padding: calc(1.6mm * var(--s)) 2.3mm; text-align: left; font-size: calc(8.6pt * var(--s));
+    }
+    .milestone-table td {
+      border: 1px solid #cbd5e1; padding: calc(1.6mm * var(--s)) 2.3mm; vertical-align: top; background: #ffffff;
     }
   </style>
 </head>
@@ -152,16 +161,16 @@
   <div class="screen-toolbar">
     <div style="font-size:9pt; font-weight:700;">KS2 World War II • Walk-In Teacher Guide &amp; 11-Lesson Scheme of Work</div>
     <div>
-      <a href="/?view=lessons&unit=ks2_ww2">← Back to KS2 Unit</a>
-      <a href="/pdfs/ks2_ww2_scheme_of_work.pdf" download>⬇ Download PDF</a>
+      <a href="/?view=lessons&amp;unit=ks2_ww2">← Back to KS2 Unit</a>
+      <a href="/pdfs/ks2_ww2_scheme_of_work.pdf" download="">⬇ Download PDF</a>
       <button class="gold" onclick="window.print()">🖨 Print Teacher Guide</button>
     </div>
   </div>
 
   <!-- PAGE 1: WALK-IN PRIMARY TEACHER OVERVIEW & REPROGRAPHICS CHECKLIST -->
-  <div class="sow-page" id="sow-page-1">
+  <div class="sow-page" id="sow-page-1" data-fit-scale="1.045" data-fill-pct="97" style="--s: 1.045;">
     <div class="sow-cover-banner">
-      <div style="font-size:7.8pt; font-weight:800; color:#fcd34d; letter-spacing:0.08em; text-transform:uppercase;">Key Stage 2 Primary History • Years 5 &amp; 6 (Ages 9–11)</div>
+      <div style="font-size:8pt; font-weight:800; color:#fcd34d; letter-spacing:0.08em; text-transform:uppercase;">Key Stage 2 Primary History • Years 5 &amp; 6 (Ages 9–11)</div>
       <h1>WORLD WAR II: TEACHER GUIDE &amp; SCHEME OF WORK</h1>
       <p>Complete Walk-In Planning Pack • 11 Chronological Enquiries (1933–1945) Fully Synced Across Textbook, Workbook, Worksheets &amp; Web App</p>
     </div>
@@ -174,7 +183,7 @@
     <div class="info-panel amber">
       <h3>2. Trauma-Informed Primary History Safeguarding Principles</h3>
       <ul>
-        <li><strong>Humanise Before Persecution:</strong> Lesson 3 begins with joyful pre-war photographs (e.g. a 1925 Jewish sports club football team &amp; 1935 family portrait) so pupils meet Jewish children as ordinary peers with hobbies and families before studying how Nazi laws removed rights step by step.</li>
+        <li><strong>Humanise Before Persecution:</strong> Lesson 3 begins with joyful pre-war photographs (e.g. a 1927 Jewish sports club team &amp; family life) so pupils meet Jewish children as ordinary peers with hobbies and families before studying how Nazi laws removed rights step by step.</li>
         <li><strong>Age-Appropriate Focus on Rescue &amp; Upstanders:</strong> Lessons 4, 5, and 11 follow nine-year-old Vera Schaufeld, Prague rescuers Nicholas Winton and Trevor Chadwick, and the post-war recovery of 300 teenagers by Lake Windermere—with <strong>zero graphic camp imagery or traumatic simulations</strong>.</li>
         <li><strong>Historical Accuracy Without Clichés:</strong> Avoids role-play distress games; contrasts British domestic evacuation (Operation Pied Piper) clearly with unaccompanied refugees fleeing persecution on the Kindertransport.</li>
       </ul>
@@ -183,10 +192,10 @@
     <div class="info-panel green">
       <h3>3. Complete Classroom Reprographics &amp; Digital Sync Checklist (All 100% Aligned)</h3>
       <ul>
-        <li><strong>28-Page Illustrated Classroom Textbook (A4 / A3 Saddle-Stitch Booklet):</strong> Pages 2–23 provide one illustrated two-page spread per lesson with Pause &amp; Check questions, flanked by Four Wartime Stages &amp; Extraordinary Courage (pp.24–25), 24-term Picture Word Bank (pp.26–27), and 1933–1945 Timeline &amp; Two Big Ideas Back Cover (p.28).</li>
-        <li><strong>Choose Either 28-Page Workbook Edition:</strong> Print the <strong>Illustrated Pupil Workbook</strong> (pp.3–24, Tasks 1–5 + source clues) <em>OR</em> the photocopier-friendly <strong>B&amp;W Spine Workbook</strong> (pp.2–25, 3-Stage Spine &amp; Tasks 1–2), <em>OR</em> individual L01–L11 A4 sheets.</li>
+        <li><strong>28-Page Illustrated Classroom Textbook (A4 / A3 Saddle-Stitch Booklet):</strong> Pages 2–23 provide one illustrated two-page spread per lesson with Pause &amp; Check questions, flanked by Four Wartime Stages &amp; Extraordinary Courage (pp.24–25), 24-term Picture Word Bank (pp.26–27), and 1933–1945 Timeline Back Cover (p.28).</li>
+        <li><strong>28-Page Illustrated Pupil Workbook &amp; 11 Loose Worksheets:</strong> Print the bound <strong>Illustrated Pupil Workbook</strong> (pp.3–24, Tasks 1–5 + source clues) <em>OR</em> individual L01–L11 A4 lesson sheets—100% matched to your <strong>Page-Matched Illustrated Teacher Copy</strong>.</li>
         <li><strong>8-Page Retrieval Companion (55 Qs) &amp; Literary Companion (16p):</strong> Spaced retrieval booklet with QR Web Answer Keys + printable Answer Key PDF, plus optional home-reading Literary Companion Anthology.</li>
-        <li><strong>Interactive Web App (/?view=lessons&amp;unit=ks2_ww2):</strong> 2-Tab <strong>Illustrated / Spine Model Answers</strong> (Tasks 1–5 + Projector Reveal), Studio Read-Aloud, Guided Source Tours, 13-Milestone Story Timeline &amp; Class Discussions.</li>
+        <li><strong>Interactive Web App (HistoryStep → KS2 World War II):</strong> Project <strong>Model Answers &amp; Projector Reveal</strong> (Tasks 1–5), Studio Read-Aloud audio, <strong>26 Guided Source Tours</strong>, 13-Milestone Story Timeline &amp; Class Discussions.</li>
       </ul>
     </div>
 
@@ -195,27 +204,27 @@
       <div class="quick-start-grid">
         <div class="qs-card">
           <div class="qs-title">1. Print for Pupils</div>
-          <p>Print the <strong>28p Illustrated Classroom Textbook</strong> (A3 folded) for shared reading, plus either the <strong>28p Illustrated</strong> or <strong>B&amp;W Spine Workbook</strong> (or single L01–L11 sheets).</p>
+          <p>Print the <strong>28p Illustrated Textbook</strong> (A3 folded) for shared reading, plus the <strong>28p Illustrated Pupil Workbook</strong> (or single L01–L11 A4 sheets).</p>
         </div>
         <div class="qs-card amber">
           <div class="qs-title">2. Your Answer Books</div>
-          <p>Keep the <strong>Spine Teacher Copy</strong> on your desk — it answers all <strong>33 Pause &amp; Check</strong> &amp; <strong>Big Questions</strong> in the 28p Textbook verbatim, alongside the <strong>Illustrated Teacher Copy</strong> &amp; <strong>55-Q Key</strong>.</p>
+          <p>Keep the <strong>Illustrated Teacher Copy</strong> on your desk for <strong>Tasks 1–5 &amp; WAGOLLs</strong>, alongside this Guide’s <strong>Listen For</strong> cues and the <strong>55-Q Retrieval Key</strong>.</p>
         </div>
         <div class="qs-card green">
           <div class="qs-title">3. On the Whiteboard</div>
-          <p>Open <strong>HistoryStep → KS2 WWII</strong> for Studio Read-Aloud audio, <strong>26 Guided Source Tours</strong>, the <strong>13-Milestone Timeline</strong> (linked to pp. 2–23), and the <strong>Unexpected Museum</strong>.</p>
+          <p>Open <strong>HistoryStep → KS2 WWII</strong> for Studio Read-Aloud audio, <strong>26 Guided Source Tours</strong>, the <strong>13-Milestone Timeline</strong> (pp. 2–23), and the <strong>Unexpected Museum</strong>.</p>
         </div>
       </div>
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 1 of 8</span>
     </div>
   </div>
 
   <!-- PAGE 2: 11-LESSON SEQUENCE AT-A-GLANCE -->
-  <div class="sow-page" id="sow-page-2">
+  <div class="sow-page" id="sow-page-2" data-fit-scale="0.985" data-fill-pct="99" style="--s: 0.985;">
     <div class="sow-head">
       <span>11-ENQUIRY SEQUENCE AT A GLANCE</span>
       <span>CHRONOLOGICAL OVERVIEW &amp; RESOURCE MAP</span>
@@ -225,448 +234,552 @@
       <thead>
         <tr>
           <th style="width:12mm;">No.</th>
-          <th style="width:22mm;">Dates</th>
-          <th style="width:46mm;">Enquiry Title</th>
+          <th style="width:23mm;">Dates</th>
+          <th style="width:49mm;">Enquiry Title</th>
           <th>Key Enquiry Question</th>
-          <th style="width:34mm;">Print Pages</th>
+          <th style="width:41mm;">Print Pages</th>
         </tr>
       </thead>
       <tbody>
-        
         <tr>
           <td><strong>L01</strong></td>
           <td>Sept 1939</td>
-          <td><strong>Outbreak 1939 & Home Front Mobilisation</strong></td>
+          <td><strong>Outbreak 1939 &amp; Home Front Mobilisation</strong></td>
           <td>Why did British families carry gas masks and black out windows in 1939?</td>
-          <td>Textbook pp.2–3 • Workbook pp.3–4</td>
+          <td style="white-space:nowrap;">TB pp.2–3 • WB pp.3–4</td>
         </tr>
         <tr>
           <td><strong>L02</strong></td>
           <td>Sept 1939</td>
           <td><strong>Operation Pied Piper &amp; British Evacuation</strong></td>
           <td>What was it like for evacuated children to be sent away in 1939?</td>
-          <td>Textbook pp.4–5 • Workbook pp.5–6</td>
+          <td style="white-space:nowrap;">TB pp.4–5 • WB pp.5–6</td>
         </tr>
         <tr>
           <td><strong>L03</strong></td>
           <td>1933–1938</td>
           <td><strong>Pre-War Jewish Life &amp; Rights Lost (1933–1938)</strong></td>
           <td>How were Jewish children’s everyday rights taken away in Nazi Germany?</td>
-          <td>Textbook pp.6–7 • Workbook pp.7–8</td>
+          <td style="white-space:nowrap;">TB pp.6–7 • WB pp.7–8</td>
         </tr>
         <tr>
           <td><strong>L04</strong></td>
           <td>1938–1939</td>
-          <td><strong>One Small Suitcase — The Kindertransport (1938–1939)</strong></td>
+          <td><strong>One Small Suitcase — The Kindertransport</strong></td>
           <td>How did 10,000 Kindertransport children travel alone to safety in Britain?</td>
-          <td>Textbook pp.8–9 • Workbook pp.9–10</td>
+          <td style="white-space:nowrap;">TB pp.8–9 • WB pp.9–10</td>
         </tr>
         <tr>
           <td><strong>L05</strong></td>
           <td>1938–1939</td>
-          <td><strong>Rescuing 669 Children from Prague (1938–1939)</strong></td>
+          <td><strong>Rescuing 669 Children from Prague</strong></td>
           <td>How did ordinary volunteers rescue 669 children from Prague before war began?</td>
-          <td>Textbook pp.10–11 • Workbook pp.11–12</td>
+          <td style="white-space:nowrap;">TB pp.10–11 • WB pp.11–12</td>
         </tr>
         <tr>
           <td><strong>L06</strong></td>
           <td>1940–1941</td>
-          <td><strong>The Blitz &amp; Air Raid Shelters (1940–1941)</strong></td>
+          <td><strong>The Blitz &amp; Air Raid Shelters</strong></td>
           <td>How did British families keep safe when bombs fell during the Blitz?</td>
-          <td>Textbook pp.12–13 • Workbook pp.13–14</td>
+          <td style="white-space:nowrap;">TB pp.12–13 • WB pp.13–14</td>
         </tr>
         <tr>
           <td><strong>L07</strong></td>
           <td>1940–1945</td>
-          <td><strong>Dig for Victory &amp; Wartime Rationing (1940–1945)</strong></td>
+          <td><strong>Dig for Victory &amp; Wartime Rationing</strong></td>
           <td>Why did Britain ration food and ask families to ‘Dig for Victory’?</td>
-          <td>Textbook pp.14–15 • Workbook pp.15–16</td>
+          <td style="white-space:nowrap;">TB pp.14–15 • WB pp.15–16</td>
         </tr>
         <tr>
           <td><strong>L08</strong></td>
           <td>1941–1945</td>
-          <td><strong>Women at War (1941–1945)</strong></td>
+          <td><strong>Women at War</strong></td>
           <td>How did women’s work on farms and in factories keep Britain fighting?</td>
-          <td>Textbook pp.16–17 • Workbook pp.17–18</td>
+          <td style="white-space:nowrap;">TB pp.16–17 • WB pp.17–18</td>
         </tr>
         <tr>
           <td><strong>L09</strong></td>
           <td>1941–1945</td>
-          <td><strong>Secret Codebreakers &amp; Bletchley Park (1941–1945)</strong></td>
+          <td><strong>Secret Codebreakers &amp; Bletchley Park</strong></td>
           <td>How did secret codebreakers at Bletchley Park help win the war?</td>
-          <td>Textbook pp.18–19 • Workbook pp.19–20</td>
+          <td style="white-space:nowrap;">TB pp.18–19 • WB pp.19–20</td>
         </tr>
         <tr>
           <td><strong>L10</strong></td>
           <td>May–Aug 1945</td>
-          <td><strong>VE Day, Rebuilding Britain &amp; Remembrance (1945)</strong></td>
+          <td><strong>VE Day, Rebuilding Britain &amp; Remembrance</strong></td>
           <td>Why did VE Day bring both street parties and sadness across Britain?</td>
-          <td>Textbook pp.20–21 • Workbook pp.21–22</td>
+          <td style="white-space:nowrap;">TB pp.20–21 • WB pp.21–22</td>
         </tr>
         <tr>
           <td><strong>L11</strong></td>
           <td>August 1945</td>
-          <td><strong>After the War — The Windermere Children (1945)</strong></td>
+          <td><strong>After the War — The Windermere Children</strong></td>
           <td>How did 300 child survivors rebuild their lives by Lake Windermere?</td>
-          <td>Textbook pp.22–23 • Workbook pp.23–24</td>
+          <td style="white-space:nowrap;">TB pp.22–23 • WB pp.23–24</td>
         </tr>
       </tbody>
     </table>
 
+    <div class="arc-panel">
+      <h3>3-Arc Curriculum Route &amp; Half-Term Teaching Map</h3>
+      <div class="arc-grid">
+        <div class="qs-card">
+          <div class="qs-title">Arc 1 • Sept 1939 (L01–02)</div>
+          <p><strong>Outbreak &amp; Evacuation:</strong> BBC radio announcement, <strong>38m gas masks</strong>, blackout rules, and <strong>1.5m evacuees</strong> sent west by rail.</p>
+        </div>
+        <div class="qs-card amber">
+          <div class="qs-title">Arc 2 • 1933–39 Rescue (L03–05)</div>
+          <p><strong>Rights Lost &amp; Kindertransport:</strong> Pre-war Jewish life, <strong>1935–38 Nazi decrees</strong>, <strong>10,000 unaccompanied children</strong>, and <strong>669</strong> saved from Prague.</p>
+        </div>
+        <div class="qs-card green">
+          <div class="qs-title">Arc 3 • 1940–45 Home &amp; Peace (L06–11)</div>
+          <p><strong>Survival &amp; Recovery:</strong> Blitz shelters, <strong>Jan 1940 rationing</strong>, women’s war work, Bletchley codebreakers, VE Day, and <strong>300 Windermere survivors</strong>.</p>
+        </div>
+      </div>
+    </div>
+
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 2 of 8</span>
     </div>
   </div>
 
-  <!-- PAGES 3–7: DETAILED LESSON PLANS (LESSONS 01–10, 2 PER PAGE) -->
-  
-  <div class="sow-page" id="sow-page-3">
+  <!-- PAGE 3: LESSONS 01 & 02 -->
+  <div class="sow-page" id="sow-page-3" data-fit-scale="1.060" data-fill-pct="97" style="--s: 1.060;">
     <div class="sow-head">
       <span>WALK-IN 60-MINUTE LESSON PLANS</span>
       <span>LESSONS 01 &amp; 02 OF 11</span>
     </div>
     <div class="sow-pair-stack">
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 01 (Sept 1939)</span>
-          <span class="sow-title">Outbreak 1939 & Home Front Mobilisation</span>
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 01 (Sept 1939)</span>
+            <span class="sow-title">Outbreak 1939 &amp; Home Front Mobilisation</span>
+          </div>
+          <span class="sow-ref">Textbook pp.2–3 • Workbook pp.3–4</span>
         </div>
-        <span class="sow-ref">Textbook pp.2–3 • Workbook pp.3–4 • Worksheet L01</span>
-      </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> Why did British families carry gas masks and black out windows in 1939?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> Home Front • Blackout • Gas Mask • ARP Warden</div>
-        <div><strong>Core Sources:</strong> Playground gas mask drill photo (IWM) & 1939 civilian rubber respirator + metal filter tin</div>
-      </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Blackout began at sunset on 1 Sept 1939 when Germany invaded Poland. On Sunday 3 Sept 1939 (11:15am), PM Neville Chamberlain announced war on BBC radio; minutes later a false-alarm siren sounded in London. 38 million gas masks were issued (including red/blue "Mickey Mouse" masks for toddlers), windows were taped against flying glass, and National Identity Cards were issued.</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: 5-question prior-knowledge starter on 1939 Britain, maps of Europe & radio news.</div><div class="sow-step">10–25m Source Enquiry: Inspect playground drill photo & rubber gas mask. Class Discussion: Why issue masks before bombs fell?</div><div class="sow-step">25–50m Application: Tasks 1–4 (Mask Detective, Sept 1939 Timeline, Home Front Kit & Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 paragraph answering the Enquiry Question + 5-question interactive quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils assume heavy bombing started on Day 1. Clarify the 8-month "Phoney War" before the 1940 Blitz.</div>
-        <div><strong>Differentiation:</strong> Support: Sentence starters & labelled gas mask diagram. Stretch: Explain why morale mattered as much as physical protection.</div>
-      </div>
-    </div>
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 02 (Sept 1939)</span>
-          <span class="sow-title">Operation Pied Piper & British Evacuation</span>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> Why did British families carry gas masks and black out windows in 1939?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> Home Front • Blackout • Gas Mask • ARP Warden</div>
+          <div><strong>Core Sources:</strong> Playground gas mask drill photo (IWM) &amp; 1939 rubber respirator</div>
         </div>
-        <span class="sow-ref">Textbook pp.4–5 • Workbook pp.5–6 • Worksheet L02 (+ Optional Suitcase Craft)</span>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Blackout began at sunset on <strong>1 Sept 1939</strong> when Germany invaded Poland. On <strong>Sunday 3 Sept 1939 (11:15am)</strong>, PM Neville Chamberlain broadcast war on BBC radio; minutes later a false-alarm siren sounded. Britain issued <strong>38 million gas masks</strong> (incl. red/blue “Mickey Mouse” masks for toddlers), taped windows against flying glass, and issued National Identity Cards.</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> 5-Q prior-knowledge starter on 1939 Britain, Europe maps &amp; radio news.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Inspect gas mask drill photo. <span class="listen-for">Listen For: People expected immediate poison-gas air raids like Spanish Civil War newsreels.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (Mask Detective, Sept 1939 Timeline, Home Front Kit, Thinking Heads). Check answers in <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 paragraph. <span class="listen-for">Listen For: Masks stopped poison gas; blackout stopped German bombers spotting city lights.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> Bombing did NOT start on Day 1 — clarify the 8-month <strong>“Phoney War”</strong> before the Sept 1940 Blitz.</div>
+          <div><strong>Differentiation:</strong> Support: Sentence starters &amp; labelled mask diagram. Stretch: Why morale mattered alongside physical safety.</div>
+        </div>
       </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> What was it like for evacuated children to be sent away in 1939?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> Evacuation • Operation Pied Piper • Reception Area • Billeting Officer</div>
-        <div><strong>Core Sources:</strong> Evacuees marching with luggage tags (Sept 1939) & UK Evacuation danger/reception map</div>
+
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 02 (Sept 1939)</span>
+            <span class="sow-title">Operation Pied Piper &amp; British Evacuation</span>
+          </div>
+          <span class="sow-ref">Textbook pp.4–5 • Workbook pp.5–6</span>
+        </div>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> What was it like for evacuated children to be sent away in 1939?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> Evacuation • Operation Pied Piper • Reception Area • Billeting Officer</div>
+          <div><strong>Core Sources:</strong> London evacuees with luggage tags (1 Sept 1939) &amp; UK reception map</div>
+        </div>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Launched on <strong>Friday 1 Sept 1939</strong>, Operation Pied Piper moved <strong>1.5 million</strong> schoolchildren, teachers, and mothers with under-fives over <strong>three days</strong> from target cities (London, Manchester, Liverpool, Glasgow) to rural reception areas (Devon, Cornwall, Wales). Billeting Officers placed children in village halls. Reminder: Rationing began in <strong>Jan 1940</strong>, so Sept 1939 evacuees did <strong>not</strong> pack ration books.</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> Recap 1 Sept Blackout, 3 Sept BBC broadcast, 38m gas masks &amp; ARP wardens.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Trace evacuation routes west. <span class="listen-for">Listen For: Moved early before raids jammed railways; Devon/Wales lay far from bomber paths.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (Label Detective, Pied Piper Timeline, Suitcase Kit, Thinking Heads). Check <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 Postcard Home. <span class="listen-for">Listen For: Mixed feelings — excitement at farms/fresh air alongside homesickness and strange routines.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> Evacuees were NOT all mistreated or all on holiday — stress <strong>mixed rural experiences</strong>.</div>
+          <div><strong>Differentiation:</strong> Support: Postcard frame &amp; suitcase cut-out. Stretch: Contrast city child vs rural host family perspectives.</div>
+        </div>
       </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Launched on Friday 1 Sept 1939, Operation Pied Piper moved 1.5 million schoolchildren, teachers, and mothers with under-fives over three days from cities (London, Manchester, Liverpool, Glasgow) to rural reception areas (Devon, Cornwall, Wales). Billeting Officers matched children with hosts in village halls. Reminder: Rationing began in Jan 1940, so Sept 1939 evacuees did NOT pack ration books.</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: Recap 1 Sept Blackout, 3 Sept broadcast, 38m gas masks & ARP wardens.</div><div class="sow-step">10–25m Map & Photo Enquiry: Trace routes west to Devon/Wales rather than Kent under bomber paths.</div><div class="sow-step">25–50m Application: Tasks 1–4 (Luggage Label Detective, Pied Piper Timeline, Sept 1939 Suitcase & Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 Postcard Home to Mum and Dad + 5-question retrieval quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils think all evacuees were mistreated OR all had a holiday. Highlight genuinely mixed countryside experiences.</div>
-        <div><strong>Differentiation:</strong> Support: Postcard writing frame & optional Sheet 3 Suitcase cut-out. Stretch: Contrast city vs rural host viewpoints.</div>
-      </div>
-    </div>
     </div>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 3 of 8</span>
     </div>
   </div>
-  <div class="sow-page" id="sow-page-4">
+
+  <!-- PAGE 4: LESSONS 03 & 04 -->
+  <div class="sow-page" id="sow-page-4" data-fit-scale="1.030" data-fill-pct="97" style="--s: 1.030;">
     <div class="sow-head">
       <span>WALK-IN 60-MINUTE LESSON PLANS</span>
       <span>LESSONS 03 &amp; 04 OF 11</span>
     </div>
     <div class="sow-pair-stack">
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 03 (1933–1938)</span>
-          <span class="sow-title">Pre-War Jewish Life &amp; Rights Lost (1933–1938)</span>
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 03 (1933–1938)</span>
+            <span class="sow-title">Pre-War Jewish Life &amp; Rights Lost</span>
+          </div>
+          <span class="sow-ref">Textbook pp.6–7 • Workbook pp.7–8</span>
         </div>
-        <span class="sow-ref">Textbook pp.6–7 • Workbook pp.7–8 • Worksheet L03</span>
-      </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> How were Jewish children’s everyday rights taken away in Nazi Germany?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> Jewish Community • Citizenship • Nuremberg Laws • Kristallnacht</div>
-        <div><strong>Core Sources:</strong> 1935 Jewish youth football team photo & c. 1935–37 German "Jews are not served here" exclusion sign</div>
-      </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> HET-aligned foundation lesson: before Jan 1933, Jewish families across Germany, Austria, and Czechoslovakia lived ordinary, settled lives as proud citizens, neighbours, and classmates. Between 1933 and 1938—in peacetime—unfair Nazi laws removed rights step by step: bans from sports clubs/parks, loss of citizenship under the Sept 1935 Nuremberg Laws, Kristallnacht attacks (9–10 Nov 1938), and expulsion of Jewish pupils from state schools (15 Nov 1938).</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: Recap Sept 1939 outbreak & evacuation, then step back on the timeline to 1933.</div><div class="sow-step">10–25m Photo Enquiry: Start with the 1935 boys’ football photo so pupils meet real children before studying persecution.</div><div class="sow-step">25–50m Application: Tasks 1–4 (Photo Detective, 1933–38 Timeline, Before vs Late 1938 & Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 reflection on why studying pre-war life matters + 5-question quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils think Jewish families lived separately or lost rights only when war began in 1939. Show the 1933–38 peacetime steps.</div>
-        <div><strong>Differentiation:</strong> Support: Clear dated timeline strip (1933, 1935, Nov 1938). Stretch: Connect Nov 1938 directly to why parents sought rescue.</div>
-      </div>
-    </div>
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 04 (1938–1939)</span>
-          <span class="sow-title">One Small Suitcase — The Kindertransport (1938–1939)</span>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> How were Jewish children’s everyday rights taken away in Nazi Germany?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> Jewish Community • Citizenship • Nuremberg Laws • Kristallnacht</div>
+          <div><strong>Core Sources:</strong> 1927 SC Hakoah Vienna football photo &amp; c.1935 exclusion sign</div>
         </div>
-        <span class="sow-ref">Textbook pp.8–9 • Workbook pp.9–10 • Worksheet L04 (+ Optional Suitcase Craft)</span>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Before Jan 1933, Jewish families across Germany, Austria, and Czechoslovakia lived ordinary, settled lives as citizens, neighbours, and classmates. Between <strong>1933 and 1938</strong>—in peacetime—Nazi laws stripped rights step by step: bans from sports clubs and park benches, loss of citizenship under the <strong>Sept 1935 Nuremberg Laws</strong>, <strong>Kristallnacht</strong> attacks (<strong>9–10 Nov 1938</strong>), and school expulsion (<strong>15 Nov 1938</strong>).</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> Recap Sept 1939 outbreak &amp; evacuation, then step back to 1933 on the timeline.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Inspect 1927 sports team photo. <span class="listen-for">Listen For: Shows ordinary teammates &amp; pride first, so pupils grasp what Nazi laws later stole.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (Photo Detective, 1933–38 Timeline, Before vs Late 1938, Thinking Heads). Check <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 reflection. <span class="listen-for">Listen For: Laws targeted daily life first (clubs, parks, schools) before Nov 1938 violence forced families to flee.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> Persecution began in <strong>peacetime (1933–38)</strong>, NOT only after WWII started in Sept 1939.</div>
+          <div><strong>Differentiation:</strong> Support: Dated strip (1933, 1935, Nov 1938). Stretch: Connect Nov 1938 school ban to parents seeking rescue.</div>
+        </div>
       </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> How did 10,000 Kindertransport children travel alone to safety in Britain?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> Kindertransport • Refugee • Sponsor Guarantee • Foster Family</div>
-        <div><strong>Core Sources:</strong> Kindertransport children arriving in Britain (Dec 1938) & European train/ferry route map</div>
+
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 04 (1938–1939)</span>
+            <span class="sow-title">One Small Suitcase — The Kindertransport</span>
+          </div>
+          <span class="sow-ref">Textbook pp.8–9 • Workbook pp.9–10</span>
+        </div>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> How did 10,000 Kindertransport children travel alone to safety in Britain?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> Kindertransport • Refugee • Sponsor Guarantee • Foster Family</div>
+          <div><strong>Core Sources:</strong> Red “J”-stamped passport (1938–39) &amp; European train/ferry route map</div>
+        </div>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Days after Kristallnacht (Nov 1938), Britain waived visas for unaccompanied refugee children under 17 with a <strong>£50 private sponsor guarantee</strong> per child—parents were <strong>not</strong> granted visas. Nearly <strong>10,000 children</strong> crossed by train over the Dutch border, sailed from Hook of Holland to <strong>Harwich</strong>, and reached London Liverpool Street. Nine-year-old <strong>Vera Löwyová (Schaufeld)</strong> left Prague in May 1939 with her doll and diary.</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> Recap 1935 Nuremberg Laws, Nov 1938 Kristallnacht &amp; school expulsion.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Inspect “J” passport &amp; Vera’s route. <span class="listen-for">Listen For: Parents chose lifelong separation because British visas excluded adults and danger grew daily.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (Passport Detective, Vera’s Timeline, One Small Suitcase, Thinking Heads). Check <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 paragraph. <span class="listen-for">Listen For: Safe arrival in Britain meant life was saved, yet children faced grief, new language, and lost parents.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> Contrast <strong>Kindertransport (1938–39 refugees from Nazi rule)</strong> vs <strong>Pied Piper (Sept 1939 UK evacuees)</strong>.</div>
+          <div><strong>Differentiation:</strong> Support: Side-by-side Pied Piper vs Kindertransport grid. Stretch: Discuss the £50 guarantee barrier.</div>
+        </div>
       </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Days after Kristallnacht (Nov 1938), Parliament waived visa delays for unaccompanied refugee children under 17 with a £50 private sponsor guarantee per child—but parents were not granted visas. Nearly 10,000 children travelled by train across the Dutch border, sailed from Hook of Holland to Harwich, and arrived at London Liverpool Street. Nine-year-old Vera Löwyová (later Vera Schaufeld) left Prague in May 1939 with her porcelain doll and autograph diary.</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: Recap 1935 Nuremberg Laws, Kristallnacht & Nov 1938 school ban.</div><div class="sow-step">10–25m Route Enquiry: Follow Vera’s map from Prague across the Dutch border (hot cocoa from volunteers) to Harwich.</div><div class="sow-step">25–50m Application: Tasks 1–4 (Neck Tag Detective, Vera’s Timeline, One Small Suitcase & Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 explaining why Kindertransport meant both safety and heartbreak + 5-Q quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils confuse British evacuation with Kindertransport. Contrast dates (1938–39 vs Sept 1939), language, and separation.</div>
-        <div><strong>Differentiation:</strong> Support: Side-by-side Pied Piper vs Kindertransport comparison prompt. Stretch: Discuss the £50 guarantee barrier.</div>
-      </div>
-    </div>
     </div>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 4 of 8</span>
     </div>
   </div>
-  <div class="sow-page" id="sow-page-5">
+
+  <!-- PAGE 5: LESSONS 05 & 06 -->
+  <div class="sow-page" id="sow-page-5" data-fit-scale="1.060" data-fill-pct="99" style="--s: 1.060;">
     <div class="sow-head">
       <span>WALK-IN 60-MINUTE LESSON PLANS</span>
       <span>LESSONS 05 &amp; 06 OF 11</span>
     </div>
     <div class="sow-pair-stack">
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 05 (1938–1939)</span>
-          <span class="sow-title">Rescuing 669 Children from Prague (1938–1939)</span>
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 05 (1938–1939)</span>
+            <span class="sow-title">Rescuing 669 Children from Prague</span>
+          </div>
+          <span class="sow-ref">Textbook pp.10–11 • Workbook pp.11–12</span>
         </div>
-        <span class="sow-ref">Textbook pp.10–11 • Workbook pp.11–12 • Worksheet L05</span>
-      </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> How did ordinary volunteers rescue 669 children from Prague before war began?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> Upstander • Bystander • Visa Permit • Rescue Scrapbook</div>
-        <div><strong>Core Sources:</strong> Nicholas Winton holding a child in Prague (1939) & Winton scrapbook 1939 foster-home newspaper appeal</div>
-      </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> In Dec 1938, 29-year-old London clerk Nicholas Winton cancelled a skiing holiday to help refugees in Prague. Working evenings in London with his mother Babette while schoolteacher Trevor Chadwick and Doreen Warriner ran operations in Prague, the team brought 669 children on 8 trains (Mar–Aug 1939). War stopped the 9th train on 1 Sept 1939. Winton kept his scrapbook in his attic until 1988.</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: Recap 10,000 Kindertransport children, £50 guarantee, Harwich & Vera Schaufeld.</div><div class="sow-step">10–25m Source Enquiry: Inspect Winton’s scrapbook appeal. Class Discussion: Why did Prague and London volunteers need each other?</div><div class="sow-step">25–50m Application: Tasks 1–4 (Scrapbook Detective, Rescue Chain, 50-Year Attic Secret & Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 defining an "upstander" using historical evidence + 5-question quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils assume Winton acted alone or was a government minister. Emphasise ordinary teamwork (Chadwick, Warriner, foster parents).</div>
-        <div><strong>Differentiation:</strong> Support: 3-link chain diagram (Prague -> Permits/£50 -> Foster Homes). Stretch: Reflect on why Winton stayed silent until 1988.</div>
-      </div>
-    </div>
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 06 (1940–1941)</span>
-          <span class="sow-title">The Blitz &amp; Air Raid Shelters (1940–1941)</span>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> How did ordinary volunteers rescue 669 children from Prague before war began?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> Upstander • Bystander • Visa Permit • Rescue Scrapbook</div>
+          <div><strong>Core Sources:</strong> Prague Alcron plaque (Warriner) &amp; Winton 1939 foster-home appeal</div>
         </div>
-        <span class="sow-ref">Textbook pp.12–13 • Workbook pp.13–14 • Worksheet L06</span>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> In <strong>Dec 1938</strong>, 29-year-old London clerk <strong>Nicholas Winton</strong> cancelled a ski trip to help refugees in Prague. Working evenings in London with his mother Babette while teacher <strong>Trevor Chadwick</strong> and <strong>Doreen Warriner</strong> ran operations in Prague, volunteers rescued <strong>669 children on 8 trains (Mar–Aug 1939)</strong>. War halted the 9th train on <strong>1 Sept 1939</strong>. Winton kept his scrapbook secret until <strong>1988</strong>.</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> Recap 10,000 Kindertransport children, £50 guarantee, Harwich &amp; Vera Schaufeld.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Inspect Alcron plaque &amp; scrapbook. <span class="listen-for">Listen For: Prague needed UK foster homes + £50 guarantors; London needed Prague lists and travel permits.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (Plaque Detective, Rescue Chain, 50-Year Secret, Thinking Heads). Check <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 “upstander” verdict. <span class="listen-for">Listen For: An upstander acts with practical courage (permits, homes, funds) rather than watching injustice pass.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> Winton did NOT act alone or as a minister — highlight <strong>ordinary teamwork</strong> (Chadwick, Warriner, foster families).</div>
+          <div><strong>Differentiation:</strong> Support: 3-link chain (Prague → Permits/£50 → UK Homes). Stretch: Why Winton kept quiet until 1988.</div>
+        </div>
       </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> How did British families keep safe when bombs fell during the Blitz?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> The Blitz • Anderson Shelter • Morrison Shelter • Incendiary Bomb</div>
-        <div><strong>Core Sources:</strong> Garden Anderson shelter family photo, London Tube shelter photo & Blitz UK Target Map</div>
+
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 06 (1940–1941)</span>
+            <span class="sow-title">The Blitz &amp; Air Raid Shelters</span>
+          </div>
+          <span class="sow-ref">Textbook pp.12–13 • Workbook pp.13–14</span>
+        </div>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> How did British families keep safe when bombs fell during the Blitz?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> The Blitz • Anderson Shelter • Morrison Shelter • Incendiary Bomb</div>
+          <div><strong>Core Sources:</strong> 1941 “Most Secret” London bomb density map &amp; Anderson/Tube shelter photos</div>
+        </div>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> From <strong>7 Sept 1940 (“Black Saturday”) to May 1941</strong>, German bombers struck London for <strong>57 straight nights</strong> alongside ports and factory cities (<strong>Coventry, Liverpool, Birmingham, Plymouth, Clydebank, Hull, Bristol, Belfast</strong>). Families sheltered in garden steel <strong>Anderson shelters</strong> (under <strong>15 inches</strong> of soil), indoor steel <strong>Morrison cages</strong> (1941), or deep Tube stations while AFS crews tackled incendiaries.</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> Recap Blackout, Sept 1939 evacuation reception zones &amp; 1938–39 Kindertransport.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Inspect “Most Secret” map. <span class="listen-for">Listen For: Bombing clustered on Thames docks/railways; Hitler shifted to break morale &amp; supply ports.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (Map Detective, Dusk-to-Dawn Raid, 15-Inch Earth Design, Thinking Heads). Check <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 survival paragraph. <span class="listen-for">Listen For: Steel curved shelters, 15in blast soil, firewatchers &amp; local rescue teams saved lives.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> Not only London was bombed — name <strong>Coventry, Liverpool &amp; Clydebank</strong>, plus indoor Morrison cages for flats.</div>
+          <div><strong>Differentiation:</strong> Support: Annotated shelter comparison table. Stretch: Why docks and railways drew heavy raids.</div>
+        </div>
       </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> From 7 Sept 1940 ("Black Saturday") to May 1941, German aircraft bombed London for 57 consecutive nights alongside UK ports and industrial cities (Coventry, Liverpool, Birmingham, Plymouth, Clydebank, Hull, Bristol, Belfast). Families used corrugated steel Anderson shelters under 15 inches of garden soil, indoor steel Morrison table cages (1941), or deep Tube platforms while AFS firefighters tackled incendiary fires.</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: Recap Blackout, evacuation reception areas & pre-war chronology.</div><div class="sow-step">10–25m Map & Shelter Enquiry: Locate bombed UK port/factory cities; compare Anderson, Morrison & Tube shelters.</div><div class="sow-step">25–50m Application: Tasks 1–4 (Shelter Detective, Dusk-to-Dawn Raid, 15-Inch Earth Design & Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 paragraph on community survival during the Blitz + 5-question quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils think only London was bombed or everyone had a garden. Highlight Coventry/Liverpool/Clydebank and indoor Morrison cages.</div>
-        <div><strong>Differentiation:</strong> Support: Annotated shelter comparison table. Stretch: Explain why ports like Liverpool were strategic targets.</div>
-      </div>
-    </div>
     </div>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 5 of 8</span>
     </div>
   </div>
-  <div class="sow-page" id="sow-page-6">
+
+  <!-- PAGE 6: LESSONS 07 & 08 -->
+  <div class="sow-page" id="sow-page-6" data-fit-scale="1.075" data-fill-pct="98" style="--s: 1.075;">
     <div class="sow-head">
       <span>WALK-IN 60-MINUTE LESSON PLANS</span>
       <span>LESSONS 07 &amp; 08 OF 11</span>
     </div>
     <div class="sow-pair-stack">
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 07 (1940–1945)</span>
-          <span class="sow-title">Dig for Victory & Wartime Rationing (1940–1945)</span>
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 07 (1940–1945)</span>
+            <span class="sow-title">Dig for Victory &amp; Wartime Rationing</span>
+          </div>
+          <span class="sow-ref">Textbook pp.14–15 • Workbook pp.15–16</span>
         </div>
-        <span class="sow-ref">Textbook pp.14–15 • Workbook pp.15–16 • Worksheet L07</span>
-      </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> Why did Britain ration food and ask families to ‘Dig for Victory’?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> Rationing • Coupon Book • Merchant Convoy • Allotment</div>
-        <div><strong>Core Sources:</strong> 1940 Ration Book coupons, Dig for Victory poster & Atlantic Convoy Lifeline Map</div>
-      </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Britain imported over two-thirds of its pre-war food by sea. As U-boats attacked Atlantic merchant convoys, the Ministry of Food introduced coupon rationing in Jan 1940 ("fair shares for all": adults received ~4oz bacon, 2oz butter, 2oz cheese, 8oz sugar, 2oz tea, and 1 fresh egg per week). Unrationed vegetables grown on 1.4 million "Dig for Victory" allotments made British children healthier than in the 1930s.</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: Recap 7 Sept 1940 Blitz, 15 inches of soil, Morrison shelters & bombed UK cities.</div><div class="sow-step">10–25m Map & Artefact Enquiry: Connect garden potatoes to saving merchant ship space on Atlantic convoys.</div><div class="sow-step">25–50m Application: Tasks 1–4 (Ration Detective, Atlantic-to-Kitchen Timeline, Weekly Ration & Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 explaining "fair shares for all" + 5-question quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils assume children starved or vegetables were rationed. Clarify that vegetables were unrationed and child health improved!</div>
-        <div><strong>Differentiation:</strong> Support: Visual weekly ration box (1 fresh egg/week). Stretch: Link Bletchley Park & Atlantic convoys to home kitchens.</div>
-      </div>
-    </div>
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 08 (1941–1945)</span>
-          <span class="sow-title">Women at War (1941–1945)</span>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> Why did Britain ration food and ask families to ‘Dig for Victory’?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> Rationing • Coupon Book • Merchant Convoy • Allotment</div>
+          <div><strong>Core Sources:</strong> 1943 Royal Navy convoy photo, 1940 Ration Book &amp; Dig for Victory poster</div>
         </div>
-        <span class="sow-ref">Textbook pp.16–17 • Workbook pp.17–18 • Worksheet L08</span>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Britain imported <strong>over two-thirds</strong> of its pre-war food by sea. As German U-boats sank Atlantic supply ships, coupon rationing began in <strong>Jan 1940</strong> (<strong>“fair shares for all”</strong>: weekly adult allowances included <strong>4oz bacon, 2oz butter, 2oz cheese, 8oz sugar, 2oz tea, and 1 fresh egg</strong>). Unrationed vegetables grown on <strong>1.4 million allotments</strong> left children healthier than in the 1930s.</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> Recap 7 Sept 1940 Blitz, 15in shelter soil, Morrison cages &amp; bombed UK ports.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Inspect Atlantic convoy photo. <span class="listen-for">Listen For: U-boats cut imports, so growing UK veg saved ship space for fuel &amp; munitions.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (Convoy Detective, Atlantic-to-Kitchen Timeline, Weekly Ration, Thinking Heads). Check <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 paragraph. <span class="listen-for">Listen For: Ration books prevented rich hoarding; allotments gave everyone vitamins without rationing veg.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> Children did NOT starve and fresh veg was NOT rationed — child nutrition actually <strong>improved</strong>.</div>
+          <div><strong>Differentiation:</strong> Support: Visual weekly ration card (1 egg/week). Stretch: Link U-boat threat at sea to garden plots at home.</div>
+        </div>
       </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> How did women’s work on farms and in factories keep Britain fighting?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> Conscription • Land Girls • Lumberjills • Canary Girls</div>
-        <div><strong>Core Sources:</strong> Wartime watercolour of Land Girls resting by a haystack & 1942 women munitions shell inspectors</div>
+
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 08 (1941–1945)</span>
+            <span class="sow-title">Women at War</span>
+          </div>
+          <span class="sow-ref">Textbook pp.16–17 • Workbook pp.17–18</span>
+        </div>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> How did women’s work on farms and in factories keep Britain fighting?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> Conscription • Land Girls • Lumberjills • Canary Girls</div>
+          <div><strong>Core Sources:</strong> “Come and Help with the Victory Harvest” poster (c.1942) &amp; munitions photos</div>
+        </div>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> In <strong>Dec 1941</strong>, Britain’s <strong>National Service Act</strong> called up unmarried women aged <strong>20–30</strong>. Over <strong>80,000 Land Girls</strong> farmed in the Women’s Land Army, <strong>Lumberjills</strong> felled pit-props in forests, nearly <strong>1 million munitions workers</strong> (“Canary Girls” stained yellow by TNT) built shells and aircraft, ATA pilots ferried planes, and women served in the <strong>ATS, WAAF, and WRNS</strong>.</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> Recap Atlantic U-boats, Jan 1940 rationing, 1 egg/week &amp; Dig for Victory.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Compare sunny harvest poster with real factories. <span class="listen-for">Listen For: Posters glamorised hard, muddy 12-hour shifts and dangerous TNT shell work.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (Poster Detective, 1939–43 Call-Up Timeline, 4 Wartime Roles, Thinking Heads). Check <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 paragraph. <span class="listen-for">Listen For: With millions of men overseas, women fed Britain, built weapons, and staffed anti-aircraft batteries.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> War work was NOT all light or voluntary — emphasise the <strong>Dec 1941 call-up</strong> and heavy/risky jobs.</div>
+          <div><strong>Differentiation:</strong> Support: 4-role card match (Land Girls, Lumberjills, Canary Girls, ATS). Stretch: Long-term shift in expectations.</div>
+        </div>
       </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> In Dec 1941, Britain passed the National Service Act calling up unmarried women aged 20–30. Over 80,000 Land Girls worked on farms in the Women's Land Army, Lumberjills in the Women's Timber Corps cut pit props for coal mines, nearly 1 million munitions workers ('Canary Girls' stained yellow by TNT) made shells and Spitfires, ATA women ferried warplanes, and hundreds of thousands served in the ATS, WAAF, and WRNS.</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: Recap Atlantic U-boats, Jan 1940 rationing, 1 egg/week & Dig for Victory.</div><div class="sow-step">10–25m Visual Enquiry: Inspect the Land Army harvest watercolour & munitions factory photograph.</div><div class="sow-step">25–50m Application: Tasks 1–4 (Visual Detective, 1939–43 Call-Up Timeline, 4 Wartime Roles & Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 explaining how women kept Britain fed and supplied + 5-question quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils think Land Girls did light summer gardening or all war work was optional. Highlight Dec 1941 call-up and heavy labour.</div>
-        <div><strong>Differentiation:</strong> Support: Role-matching grid (Land Girls, Lumberjills, Canary Girls, ATS). Stretch: Discuss post-war impact on women’s roles.</div>
-      </div>
-    </div>
     </div>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 6 of 8</span>
     </div>
   </div>
-  <div class="sow-page" id="sow-page-7">
+
+  <!-- PAGE 7: LESSONS 09 & 10 -->
+  <div class="sow-page" id="sow-page-7" data-fit-scale="1.060" data-fill-pct="99" style="--s: 1.060;">
     <div class="sow-head">
       <span>WALK-IN 60-MINUTE LESSON PLANS</span>
       <span>LESSONS 09 &amp; 10 OF 11</span>
     </div>
     <div class="sow-pair-stack">
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 09 (1941–1945)</span>
-          <span class="sow-title">Secret Codebreakers & Bletchley Park (1941–1945)</span>
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 09 (1941–1945)</span>
+            <span class="sow-title">Secret Codebreakers &amp; Bletchley Park</span>
+          </div>
+          <span class="sow-ref">Textbook pp.18–19 • Workbook pp.19–20</span>
         </div>
-        <span class="sow-ref">Textbook pp.18–19 • Workbook pp.19–20 • Worksheet L09</span>
-      </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> How did secret codebreakers at Bletchley Park help win the war?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> Cipher • Enigma Machine • Bombe Machine • Official Secrets Act</div>
-        <div><strong>Core Sources:</strong> German Enigma cipher machine & Alan Turing/Gordon Welchman Bombe machine run by Wrens</div>
-      </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> At Bletchley Park ("Station X") in Buckinghamshire, 10,000 staff—around 75% of them women—worked in total secrecy. German Enigma machines had over 158 million million million settings and reset at midnight. Building on Polish mathematicians’ work, Alan Turing and Gordon Welchman designed the spinning-drum Bombe machine to find daily settings, steering Atlantic convoys away from U-boats. Staff kept silent for 30 years.</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: Recap Dec 1941 National Service Act, Land Girls, Lumberjills & Canary Girls.</div><div class="sow-step">10–25m Machine Enquiry: Compare Enigma wheels with the Bombe. Class Discussion: Why would boasting once ruin everything?</div><div class="sow-step">25–50m Application: Tasks 1–4 (Machine Detective, Signal Pipeline, +1 Cipher & Secrecy, Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 linking Bletchley Park to saving lives at sea + 5-question quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils picture Turing working alone in a shed. Emphasise the 10,000-strong team (75% women) and Polish foundations.</div>
-        <div><strong>Differentiation:</strong> Support: Step-by-step Y-Station -> Hut 8 -> Safe Convoy flow. Stretch: Explain why total secrecy lasted until the 1970s.</div>
-      </div>
-    </div>
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 10 (May–Aug 1945)</span>
-          <span class="sow-title">VE Day, Rebuilding Britain & Remembrance (1945)</span>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> How did secret codebreakers at Bletchley Park help win the war?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> Cipher • Enigma Machine • Bombe Machine • Official Secrets Act</div>
+          <div><strong>Core Sources:</strong> 3-rotor German Enigma machine &amp; Turing/Welchman Bombe run by Wrens</div>
         </div>
-        <span class="sow-ref">Textbook pp.20–21 • Workbook pp.21–22 • Worksheet L10</span>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> At Bletchley Park (“Station X”), <strong>10,000 staff—around 75% women</strong>—worked under the Official Secrets Act. German <strong>Enigma</strong> rotors created over <strong>158 million million million</strong> settings and reset every midnight. Building on Polish mathematicians’ breakthroughs, <strong>Alan Turing &amp; Gordon Welchman</strong> designed the spinning-drum <strong>Bombe</strong> to crack daily keys and steer food convoys past U-boats.</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> Recap Dec 1941 National Service Act, Land Girls, Lumberjills &amp; Canary Girls.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Inspect Enigma rotors vs Bombe. <span class="listen-for">Listen For: Midnight resets made hand-decoding impossible; one boast would warn Germany to change machines.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (Enigma Detective, Signal Pipeline, +1 Cipher &amp; Secrecy, Thinking Heads). Check <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 verdict. <span class="listen-for">Listen For: Cracked Ultra intelligence saved Atlantic food convoys and shortened the war without revealing the secret.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> Turing did NOT work alone — highlight <strong>Polish cipher pioneers &amp; 7,500+ women</strong> (Wrens, linguists, clerks).</div>
+          <div><strong>Differentiation:</strong> Support: Flow strip (Y-Station → Hut 8 → Bombe → Safe Convoy). Stretch: Why silence lasted until the 1970s.</div>
+        </div>
       </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> Why did VE Day bring both street parties and sadness across Britain?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> VE Day • VJ Day • Rationing • Remembrance</div>
-        <div><strong>Core Sources:</strong> Crowds around a London bus on Whitehall (8 May 1945) & children at a neighbourhood VE Day street party</div>
+
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 10 (May–Aug 1945)</span>
+            <span class="sow-title">VE Day, Rebuilding Britain &amp; Remembrance</span>
+          </div>
+          <span class="sow-ref">Textbook pp.20–21 • Workbook pp.21–22</span>
+        </div>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> Why did VE Day bring both street parties and sadness across Britain?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> VE Day • VJ Day • Rationing • Remembrance</div>
+          <div><strong>Core Sources:</strong> Trafalgar Square VE Day crowds (8 May 1945) &amp; neighbourhood street party</div>
+        </div>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Germany surrendered on 7 May 1945; <strong>Tuesday 8 May 1945</strong> was <strong>VE Day</strong>. At 3:00pm Winston Churchill broadcast victory in Europe, blackout ended, and neighbours pooled coupons for street parties amid bombed ruins. Yet over <strong>450,000 UK personnel &amp; civilians</strong> had died, fighting continued in Asia until <strong>VJ Day (15 Aug 1945)</strong>, the <strong>NHS</strong> began in 1948, and rationing lasted until <strong>1954</strong>.</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> Recap Bletchley Park, Enigma rotors, Bombe drums &amp; 30-year secrecy.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Inspect Trafalgar Square photo. <span class="listen-for">Listen For: Joy at surviving 6 years of blackouts/bombs, paired with “Give Thanks by Saving” &amp; missing loved ones.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (VE Day Detective, 1945–54 Timeline, Sharing &amp; Remembrance, Thinking Heads). Check <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 paragraph. <span class="listen-for">Listen For: “Laughter through tears” — street celebrations coexisted with grief, ruins, rationing &amp; war in Asia.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> War and rationing did NOT finish on 8 May 1945 — clarify <strong>VJ Day (Aug 1945)</strong> &amp; rationing ending in <strong>1954</strong>.</div>
+          <div><strong>Differentiation:</strong> Support: Emotion sorting bank (relief, pride, grief, worry). Stretch: Note Commonwealth forces &amp; 1948 NHS.</div>
+        </div>
       </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> Germany surrendered on 7 May 1945; Tuesday 8 May 1945 was VE Day. At 3:00pm Winston Churchill broadcast peace in Europe, streetlamps came back on, and neighbours pooled coupons for street parties amid bomb-damaged streets. Yet over 450,000 UK personnel and civilians had died, troops fought on in Asia until VJ Day (15 Aug 1945), the NHS opened in 1948, and rationing lasted until July 1954.</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: Recap Bletchley Park, Enigma, Bombe drums & the Official Secrets Act.</div><div class="sow-step">10–25m Photo Enquiry: Contrast flags and smiling children with bombed buildings ("laughter through tears").</div><div class="sow-step">25–50m Application: Tasks 1–4 (VE Day Detective, 1945–54 Timeline, Sharing & Remembrance, Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 balancing joy and bereavement on 8 May 1945 + 5-question quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils think all world fighting and rationing ended on 8 May 1945. Clarify VJ Day (15 Aug 1945) and rationing ending in 1954.</div>
-        <div><strong>Differentiation:</strong> Support: Emotion sorting bank (relief, pride, grief, worry). Stretch: Include Commonwealth service and post-war rebuilding.</div>
-      </div>
-    </div>
     </div>
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 7 of 8</span>
     </div>
   </div>
 
-  <!-- PAGE 8: LESSON 11 + END-OF-UNIT ASSESSMENT & CROSS-CURRICULAR LINKS -->
-  <div class="sow-page" id="sow-page-8">
+  <!-- PAGE 8: LESSON 11 + ASSESSMENT & UNIT MILESTONE ANSWERS -->
+  <div class="sow-page" id="sow-page-8" data-fit-scale="1.015" data-fill-pct="96" style="--s: 1.015;">
     <div class="sow-head">
       <span>WALK-IN 60-MINUTE LESSON PLAN &amp; ASSESSMENT</span>
       <span>LESSON 11 OF 11 &amp; CURRICULUM LINKS</span>
     </div>
 
     <div class="sow-pair-stack">
-      
-    <div class="sow-card">
-      <div class="sow-card-head">
-        <div>
-          <span class="sow-num">LESSON 11 (August 1945)</span>
-          <span class="sow-title">After the War — The Windermere Children (1945)</span>
+      <div class="sow-card">
+        <div class="sow-card-head">
+          <div>
+            <span class="sow-num">LESSON 11 (August 1945)</span>
+            <span class="sow-title">After the War — The Windermere Children</span>
+          </div>
+          <span class="sow-ref">Textbook pp.22–23 • Workbook pp.23–24</span>
         </div>
-        <span class="sow-ref">Textbook pp.22–23 • Workbook pp.23–24 • Worksheet L11</span>
+        <div class="sow-eq"><strong>Enquiry Question:</strong> How did 300 child survivors rebuild their lives by Lake Windermere?</div>
+        <div class="sow-meta-grid">
+          <div><strong>Key Vocabulary:</strong> Calgarth Estate • Sanctuary • Survivor Testimony • ’45 Aid Society</div>
+          <div><strong>Core Sources:</strong> RAF Short Stirling airlift photo (Aug 1945) &amp; Tom Palmer’s <em>After the War</em></div>
+        </div>
+        <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> In <strong>Aug 1945</strong>, Leonard Montefiore’s charity arranged <strong>10 converted RAF Short Stirling bombers</strong> to fly <strong>300 orphaned Jewish child survivors</strong> from Prague to Carlisle and on to the <strong>Calgarth Estate</strong> by Lake Windermere. Guided by <strong>Dr Oscar Friedman</strong> and art therapist <strong>Marie Paneth</strong>, hot meals, English lessons, football, and donated bikes helped them heal and found the <strong>’45 Aid Society</strong>.</div>
+        <div class="sow-plan-grid">
+          <div class="sow-step"><strong>0–10m Do Now:</strong> Bridge Kindertransport (1938–39) &amp; VE Day (May 1945) to August 1945.</div>
+          <div class="sow-step"><strong>10–25m Source &amp; Discussion:</strong> Inspect Short Stirling doorway photo. <span class="listen-for">Listen For: Bombers were converted into rescue planes because civil aircraft were scarce after VE Day.</span></div>
+          <div class="sow-step"><strong>25–50m Workbook Tasks:</strong> Tasks 1–4 (Airlift Detective, Rescue Timeline, 1938 vs 1945 Grid, Thinking Heads). Check <strong>Teacher Copy</strong>.</div>
+          <div class="sow-step"><strong>50–60m Plenary &amp; Check:</strong> Task 5 synthesis. <span class="listen-for">Listen For: Patience (letting children hide bread under pillows), care, and community helped survivors rebuild lives.</span></div>
+        </div>
+        <div class="sow-bottom-row">
+          <div><strong>Misconception Fix:</strong> Contrast <strong>1938–39 Kindertransport trains (pre-war)</strong> vs <strong>Aug 1945 Windermere flights (post-VE Day)</strong>.</div>
+          <div><strong>Differentiation:</strong> Support: 1938–39 vs Aug 1945 comparison box. Stretch: How Tom Palmer used survivor testimony responsibly.</div>
+        </div>
       </div>
-      <div class="sow-eq"><strong>Enquiry Question:</strong> How did 300 child survivors rebuild their lives by Lake Windermere?</div>
-      <div class="sow-meta-grid">
-        <div><strong>Key Vocabulary:</strong> Calgarth Estate • Sanctuary • Survivor Testimony • ’45 Aid Society</div>
-        <div><strong>Core Sources:</strong> RAF Short Stirling airlift photo (Prague, Aug 1945), Rescue Flight Map & Tom Palmer's novel After the War</div>
-      </div>
-      <div class="sow-primer"><strong>Teacher Subject Knowledge:</strong> In August 1945, Leonard Montefiore's charity arranged for 10 converted RAF Short Stirling heavy bombers to fly 300 orphaned Jewish child survivors from Prague to Carlisle, then by coach to the Calgarth Estate beside Lake Windermere. Dr Oscar Friedman, art therapist Marie Paneth, hot meals, English lessons, football, and donated bicycles helped them heal and form the lifelong '45 Aid Society.</div>
-      <div class="sow-plan-grid">
-        <div class="sow-step">0–10m Do Now: Bridge Kindertransport (1938–39) and VE Day (May 1945) to August 1945.</div><div class="sow-step">10–25m Archive & Book Enquiry: Explore Calgarth Estate & why staff patiently let children keep bread under pillows.</div><div class="sow-step">25–50m Application: Tasks 1–4 (Novel Detective, RAF Stirling Timeline, 1938 vs 1945 Comparison & Thinking Heads).</div><div class="sow-step">50–60m Plenary: Task 5 synthesis on kindness, resilience & rebuilding lives + final 5-question quiz.</div>
-      </div>
-      <div class="sow-bottom-row">
-        <div><strong>Misconception Fix:</strong> Pupils confuse 1938–39 Kindertransport trains BEFORE war with Aug 1945 Windermere camp survivors flown AFTER VE Day.</div>
-        <div><strong>Differentiation:</strong> Support: Clear 1938–39 vs Aug 1945 comparison box. Stretch: Explore how Tom Palmer used survivor testimony responsibly.</div>
-      </div>
-    </div>
 
       <div class="sow-card" style="border-top-color:#059669;">
         <div class="sow-card-head">
           <div>
             <span class="sow-num" style="background:#059669;">ASSESSMENT &amp; ENRICHMENT</span>
-            <span class="sow-title">End-of-Unit Assessment, Oracy &amp; Cross-Curricular Links</span>
+            <span class="sow-title">End-of-Unit Assessment, Oracy &amp; Quick-Check Milestones</span>
           </div>
           <span class="sow-ref">Retrieval Companion pp.1–8 • Workbook pp.25–28</span>
         </div>
         <div class="sow-plan-grid">
-          <div class="sow-step"><strong>1. Spaced Retrieval (55 Questions):</strong> Use the 8-Page Retrieval Companion (with per-lesson QR Web Answer Keys &amp; printable Answer Key PDF) or Workbook pp.25–26 for low-stakes recall.</div>
-          <div class="sow-step"><strong>2. Classroom Oracy &amp; Debate:</strong> Each digital lesson includes a structured Four Corners speaking prompt and two-sided Team Debate with plain-English speaking starters.</div>
-          <div class="sow-step"><strong>3. English &amp; Class Novel Links:</strong> Pairs directly with Tom Palmer’s <em>After the War</em> (Lesson 11), letters/postcards home (Lesson 2), and biographical writing on Nicholas Winton or Vera Schaufeld.</div>
-          <div class="sow-step"><strong>4. Geography, Maths &amp; PSHE:</strong> UK danger/reception maps &amp; European rail/ferry routes (Geography); imperial oz weekly ration budgets (Maths); upstanders, empathy &amp; remembrance (PSHE).</div>
+          <div class="sow-step"><strong>1. Spaced Retrieval (55 Qs):</strong> Use the 8-Page Retrieval Companion (QR Web Answer Keys + printable Key PDF) or Workbook pp.25–26 for low-stakes recall.</div>
+          <div class="sow-step"><strong>2. Oracy &amp; Debate:</strong> Each digital lesson includes a structured Four Corners prompt and two-sided Team Debate with plain-English starters.</div>
+          <div class="sow-step"><strong>3. English &amp; Class Novel:</strong> Pairs directly with Tom Palmer’s <em>After the War</em> (L11), postcards home (L02), and biographies of Winton or Vera Schaufeld.</div>
+          <div class="sow-step"><strong>4. Geography, Maths &amp; PSHE:</strong> UK reception &amp; European rail maps (Geography); weekly oz ration budgets (Maths); upstanders &amp; remembrance (PSHE).</div>
         </div>
-        <div class="sow-primer"><strong>Teacher Tip for Half-Term Pacing:</strong> Teaching a 6-week half-term? Pair L01+L02 (Outbreak &amp; Evacuation), teach L03, L04, L05 sequentially (1933–39 Rescue Arc), pair L06+L07 (Blitz &amp; Rationing) and L08+L09 (Women &amp; Bletchley), and conclude with L10+L11 (VE Day &amp; Windermere Recovery).</div>
+        <table class="milestone-table">
+          <thead>
+            <tr>
+              <th style="width:28%;">End-of-Unit Check (p.15/27)</th>
+              <th>What Every Pupil Should Know &amp; Explain Cold (Teacher Desk Anchor)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Sept 1939 vs 1940–41</strong></td>
+              <td>Britain prepared in <strong>Sept 1939</strong> (Blackout, <strong>38m</strong> gas masks, <strong>1.5m</strong> evacuees) <em>before</em> the <strong>57-night Blitz</strong> began in Sept 1940.</td>
+            </tr>
+            <tr>
+              <td><strong>2. 1938–39 vs Aug 1945 Rescue</strong></td>
+              <td><strong>Kindertransport (1938–39)</strong> brought <strong>10,000</strong> children alone before war; <strong>Windermere (Aug 1945)</strong> airlifted <strong>300</strong> survivors after VE Day.</td>
+            </tr>
+            <tr>
+              <td><strong>3. Home Front &amp; Bletchley</strong></td>
+              <td><strong>Jan 1940</strong> rationing, Dig for Victory, <strong>Dec 1941</strong> women’s war work, and <strong>10,000</strong> Bletchley codebreakers (<strong>75% women</strong>) kept convoys alive.</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="sow-primer" style="border-left-color:#059669; background:#f0fdf4; border-color:#a7f3d0;"><strong>Half-Term Pacing Tip:</strong> Teaching a 6-week half-term? Pair <strong>L01+L02</strong> (Outbreak &amp; Evacuation), teach <strong>L03, L04, L05</strong> sequentially (1933–39 Rescue Arc), pair <strong>L06+L07</strong> (Blitz &amp; Rationing) and <strong>L08+L09</strong> (Women &amp; Bletchley), and finish with <strong>L10+L11</strong> (VE Day &amp; Windermere).</div>
       </div>
     </div>
 
     <div class="sow-foot">
-      <span>The History Revision Hub • Walk-In Primary Teacher Guide</span>
+      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 8 of 8</span>
     </div>
   </div>
 
-</body>
-</html>
+  <script>
+    window.__autoFitSowPages = function () {
+      document.querySelectorAll('.sow-page').forEach(function (pg) {
+        var foot = pg.querySelector('.sow-foot');
+        var contentEl = foot ? foot.previousElementSibling : null;
+        if (!foot || !contentEl) return;
+        var chosen = 0.82;
+        for (var s = 1.24; s >= 0.82; s -= 0.015) {
+          pg.style.setProperty('--s', s.toFixed(3));
+          var footRect = foot.getBoundingClientRect();
+          var contentRect = contentEl.getBoundingClientRect();
+          var gapPx = footRect.top - contentRect.bottom;
+          if (pg.scrollHeight <= pg.clientHeight && gapPx >= 10) {
+            chosen = s;
+            break;
+          }
+        }
+        pg.style.setProperty('--s', chosen.toFixed(3));
+        var topY = pg.getBoundingClientRect().top;
+        var fTop = foot.getBoundingClientRect().top;
+        var cBot = contentEl.getBoundingClientRect().bottom;
+        pg.dataset.fitScale = chosen.toFixed(3);
+        pg.dataset.fillPct = String(Math.round(((cBot - topY) / Math.max(1, fTop - topY)) * 100));
+      });
+    };
+    window.__autoFitSowPages();
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(window.__autoFitSowPages);
+    }
+  </script>
+
+
+</body></html>

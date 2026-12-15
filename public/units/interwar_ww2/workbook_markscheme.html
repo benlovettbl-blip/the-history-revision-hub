@@ -8,34 +8,61 @@
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #1e3a5f; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #f8fafc; color: #1e3a5f; border: 1px solid #cbd5e1; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #1e3a5f; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1e3a5f; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #1e3a5f; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #f8fafc; color: #1e3a5f; border: 1px solid #cbd5e1; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #1e3a5f; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
+    .recto-q-answer:last-child { margin-bottom: 0; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-prompt { color: #475569; font-weight: 600; }
+    .recto-q-body { color: #1e293b; }
+    .key-ans-tag { display: inline-block; background: #f8fafc; color: #1e3a5f; border: 1px solid #cbd5e1; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #1e3a5f; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1e3a5f; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1e3a5f; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1e3a5f; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #1e3a5f; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -45,42 +72,108 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Year 9 Teacher Copy &amp; Tiered WAGOLLs
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 9 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          Interwar Dictatorships &amp; The Second World War (1919–1945) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        Interwar Dictatorships &amp; The Second World War (1919–1945) — Pupil Workbook Teacher Copy
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">Year 9 &bull; 6 Enquiries</span>
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 9 &bull; 6 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 1: Democracy vs Dictatorship in Interwar Europe (1919–1933)</td>
+          <td>In <strong>1919</strong>, new elected councils promised free votes and peace</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 2: Appeasement &amp; The Road to War (1933–1939)</td>
+          <td>In <strong>1935</strong>, Mussolini sent tanks and mustard gas into Abyssinia, today’s Ethiopia</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 3: 1940 Survival, Battle of Britain &amp; The Blitz (1940–1941)</td>
+          <td>After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in <strong>May 1940</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 4: Global Turning Points — Stalingrad, El Alamein &amp; D-Day (1941–1944)</td>
+          <td>On <strong>22 June 1941</strong>, Hitler broke his Soviet pact and launched <strong>Operation Barbarossa</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 5: Global Empire &amp; Commonwealth Forces in WWII (1939–1945)</td>
+          <td>Britain never truly stood “alone.” Between <strong>1939</strong> and <strong>1945</strong>, 2.5 million Indian volunteers built the largest volunteer army in world history</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 6: The Pacific War, Hiroshima &amp; 1945 Aftermath (1941–1945)</td>
+          <td>Seeking oil and rubber blocked by US trade bans, Japanese planes bombed <strong>Pearl Harbor</strong> on <strong>7 December 1941</strong></td>
+        </tr></tbody>
+        </table>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Lesson Notes checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; Interwar Dictatorships &amp; The Second World War (1919–1945) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–3</span>
         <span class="spec-pill">Enquiry 1 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 1: Democracy vs Dictatorship in Interwar Europe (1919–1933)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did dictatorships triumph—and tighten their grip—across interwar Europe?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -92,57 +185,74 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1919–1925</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did King Victor Emmanuel III hand power to Mussolini in 1922?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Yet war debts, border anger, and food shortages soon split voters</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1919–1925</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did King Victor Emmanuel III hand power to Mussolini in 1922?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1919</strong>, new elected councils promised free votes and peace</li><li>Benito Mussolini built armed Blackshirt squads who beat unionists and wrecked socialist halls</li><li>Fearing civil war, King Victor Emmanuel III handed Mussolini power, and rival parties were banned by <strong>1925</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1929–1932</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1929 Wall Street Crash weaken European democracies?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In October 1929, the Wall Street Crash smashed New York share prices and wrecked world trade</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1929–1932</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1929 Wall Street Crash weaken European democracies?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Moderate leaders briefly steadied Europe in the mid-1920s using US loans</li><li>European mills shut their gates fast</li><li>Desperate voters left moderate groups for extreme movements promising jobs and pride</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1928–1938</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Joseph Stalin control the Soviet Union through plans and fear?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>From 1928, his Five-Year Plans built giant steelworks, dams, and tank plants fast</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1928–1938</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Joseph Stalin control the Soviet Union through plans and fear?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In the Soviet Union, Joseph Stalin replaced early hopes with strict one-man rule</li><li>Anyone judged disloyal faced arrest by secret police</li><li>Millions endured freezing forced labour in Siberian Gulag camps, while state posters praised Stalin as a wise father</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1929–1933</div></td>
-          <td style="width: 34%; font-weight: 700;">What promises and methods won the Nazi Party millions of German votes?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In sharp speeches, Hitler blamed the 1919 Treaty of Versailles, elected leaders, and Jewish citizens for defeat and slump</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1929–1933</div></td>
+          <td style="width: 33%; font-weight: 700;">What promises and methods won the Nazi Party millions of German votes?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>While Stalin’s terror grew in the east, Adolf Hitler offered Germans a fierce reply to hardship</li><li>Brown-shirted SA Stormtroopers fought communists in the streets</li><li>By <strong>July 1932</strong>, the Nazi Party was the largest group in parliament</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Jan–Mar 1933</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Hitler turn his 1933 appointment into a one-party dictatorship?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Yet right-wing politicians urged ageing President Hindenburg to name Hitler Chancellor on 30 January 1933</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Jan–Mar 1933</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Hitler turn his 1933 appointment into a one-party dictatorship?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Hitler never won a clear majority in a free vote</li><li>Four weeks later, fire gutted the Reichstag hall</li><li>From Rome to Moscow and Berlin, dictators triumphed by turning slump, fear, and street force into one-party control</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 3 &bull; Right-Page Enquiry Task Guide &bull; Were Interwar Dictatorships Really the Same?</span>
-        <span class="tariff-chip">COMPARISON MATRIX &amp; PRIMARY SOURCE</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 3 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">COMPARISON MATRIX &amp; PRIMARY SOURCE</span>
+        </div>
+        <div class="stem-line">Complete the 3-regime matrix, then compare Hitler’s 1933 Reichstag Fire Decree with Stalin’s rise.</div>
       </div>
       
-      <div class="stem-line">Complete the 3-regime matrix, then compare Hitler’s 1933 Reichstag Fire Decree with Stalin’s rise.</div>
-      <table class="level-table"><thead><tr><th>Dimension</th><th>Mussolini’s Italy</th><th>Stalin’s USSR</th><th>Hitler’s Germany</th></tr></thead><tbody><tr><td style="font-weight: 700;">Path to Power</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">Economic Control</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">Terror &amp; Enemies</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Primary Source Focus: Reichstag Fire Decree &amp; 1933 Tour:</strong> “Restrictions on personal liberty, on the right of free expression of opinion, including freedom of the press, on the right of assembly and the right of association… are permissible beyond the legal limits otherwise prescribed.”<div style="margin-top: 3px; font-weight: 700;">Prompt: Using the 1933 Decree above and your matrix, explain why conservative elites failed to control Hitler—and how Hitler’s path to dictatorship differed from Stalin’s:</div></div>
+      <div class="step1-caption">Step 1 • Were Interwar Dictatorships Really the Same? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Dimension</th><th>Mussolini’s Italy</th><th>Stalin’s USSR</th><th>Hitler’s Germany</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Path to Power</td><td>Blackshirts marched on Rome (Oct <strong>1922</strong>); King Victor Emmanuel III appointed Mussolini Prime Minister before <strong>1925</strong> decree abolished rivals.</td><td>Seized Communist Party control after Lenin’s <strong>1924</strong> death; zero free multi-party elections.</td><td>Won mass votes after <strong>1929</strong> slump; named Chancellor by Hindenburg (30 Jan <strong>1933</strong>), then seized dictatorship via Mar <strong>1933</strong> Enabling Act.</td></tr>
+<tr><td style="font-weight: 700;">Economic Control</td><td>Kept private factory owners and banks while banning independent strikes and directing corporate state targets.</td><td>State-owned Five-Year Plans (<strong>1928</strong>+) and forced collectivisation—ending private farming and driving Ukrainian famine.</td><td>Kept private firms like Krupp while pouring state cash into autobahns, rearmament, and war jobs.</td></tr>
+<tr><td style="font-weight: 700;">Terror &amp; Enemies</td><td>Blackshirts beat rivals; <strong>1925</strong> laws banned opposition parties and free press.</td><td>NKVD secret police, Great Terror show trials, and Siberian Gulag labour camps targeted &#39;class enemies&#39; and Party rivals.</td><td>SA/SS/Gestapo terror, Dachau camp (<strong>1933</strong>), and racial persecution of Jewish citizens and political foes.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 2 • Primary Source Focus: Reichstag Fire Decree &amp; 1933 Tour</strong>
+          <span class="recto-q-prompt">&mdash; Using the 1933 Decree above and your matrix, explain why conservative elites failed to control Hitler—and how Hitler’s path to dictatorship differed from Stalin’s:</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Emergency Article 1 suspended free speech and assembly overnight, proving conservative elites failed to control Hitler—whereas Stalin rose inside a single-party apparatus after Lenin’s death.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Analytical Comparison (Claim → Evidence → Weighing)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Analytical Comparison (Claim → Evidence → Weighing)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why dictatorships replaced democracy—and tightened their grip—across much of interwar Europe.</div>
         </div>
-        <div class="stem-line">Explain why dictatorships replaced democracy—and tightened their grip—across much of interwar Europe.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -177,21 +287,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did American bank failures in October 1929 hit Berlin factories so quickly?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–5</span>
         <span class="spec-pill">Enquiry 2 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 2: Appeasement &amp; The Road to War (1933–1939)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Was appeasement a fatal mistake or a desperate gamble for time?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 4 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -203,56 +315,83 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1935–1936</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the Abyssinia and Rhineland crises shatter faith in the League?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Emperor Haile Selassie warned the League of Nations that ignoring aggression would doom Europe</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1935–1936</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the Abyssinia and Rhineland crises shatter faith in the League?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1935</strong>, Mussolini sent tanks and mustard gas into Abyssinia, today’s Ethiopia</li><li>Hitler watched closely</li><li>German generals held orders to retreat if France fired, yet France held back and Britain stayed calm</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1936–1938</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Guernica and the 1938 Anschluss widen Germany’s border power?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In April 1937, German aircraft flattened the market town of Guernica, horrifying British voters who feared London would burn next</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1936–1938</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Guernica and the 1938 Anschluss widen Germany’s border power?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>During the Spanish Civil War, Hitler and Mussolini tested bombers for General Franco</li><li>At home, Hitler rebuilt tanks and warplanes openly</li><li>By taking Austria, Germany boxed Czechoslovakia in on three borders and edged closer to war</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Sept 1938</div></td>
-          <td style="width: 34%; font-weight: 700;">What did Chamberlain agree at Munich, and why did opinions split?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Czech border forts and thirty-five army divisions stood ready to fight</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Sept 1938</div></td>
+          <td style="width: 33%; font-weight: 700;">What did Chamberlain agree at Munich, and why did opinions split?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Next, Hitler demanded the German-speaking <strong>Sudetenland</strong> from Czechoslovakia</li><li>On <strong>29 September 1938</strong>, Chamberlain, Daladier, Mussolini, and Hitler signed the <strong>Munich Agreement</strong></li><li>Critics like Winston Churchill condemned it as a “total defeat.”</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Mar–Aug 1939</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the March 1939 invasion of Prague and August Pact make war certain?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In March 1939, German troops occupied Prague and seized the rest of non-German Czechoslovakia</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Mar–Aug 1939</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the March 1939 invasion of Prague and August Pact make war certain?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Munich’s promise lasted less than six months</li><li>Britain and France immediately promised to defend Poland next</li><li>On <strong>23 August 1939</strong>, bitter enemies signed the <strong>Nazi–Soviet Pact</strong>: promising not to attack each other while secretly planning to carve Poland in half</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1–3 Sept 1939</div></td>
-          <td style="width: 34%; font-weight: 700;">What happened between 1 and 3 September 1939 when Britain entered the war?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Chamberlain waited two tense days hoping Mussolini might arrange talks, while MPs in Westminster demanded action</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1–3 Sept 1939</div></td>
+          <td style="width: 33%; font-weight: 700;">What happened between 1 and 3 September 1939 when Britain entered the war?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>At dawn on <strong>1 September 1939</strong>, German tanks and bombers stormed into Poland</li><li>Historians still debate those years</li><li>Later writers point to Britain’s empty factories, slow Dominions, and finished radar chain by <strong>1940</strong>, keeping the judgement finely poised</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 5 &bull; Right-Page Enquiry Task Guide &bull; Appeasement: Fatal Mistake or Desperate Gamble for Time?</span>
-        <span class="tariff-chip">HISTORIANS’ DEBATE</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">HISTORIANS’ DEBATE</span>
+        </div>
+        <div class="stem-line">Audit both interpretations’ claims, tone, and omitted 1939 evidence, then weigh Chamberlain’s 1938 broadcast.</div>
       </div>
       
-      <div class="stem-line">Audit both interpretations’ claims, tone, and omitted 1939 evidence, then weigh Chamberlain’s 1938 broadcast.</div>
-      <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 700;">Interpretation A • Traditional Critique (July 1940)<div style="font-weight: 600; color: #475569; margin-top: 2px;">Michael Foot (writing as “Cato”), Guilty Men (1940)</div></td><td>“By throwing away Czechoslovakia’s thirty-five divisions and mountain forts at Munich, Britain’s timid ministers fed Hitler’s appetite, humiliated loyal allies, and handed Germany one full year to arm its Panzer divisions even faster.”</td></tr>
-<tr><td style="width: 30%; font-weight: 700;">Interpretation B • Archival Revisionism (1993)<div style="font-weight: 600; color: #475569; margin-top: 2px;">R. A. C. Parker, Chamberlain and Appeasement (1993)</div></td><td>“Cabinet files from 1938 reveal that Britain’s Dominions refused to fight over Prague and Fighter Command still lacked radar-guided Spitfires; however flawed morally, Munich bought eleven vital months for air defence.”</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Chamberlain at Heston (1938) &amp; 1939 Pact Tour:</strong> “How horrible, fantastic, incredible it is that we should be digging trenches and trying on gas-masks here because of a quarrel in a far-away country between people of whom we know nothing…”<div style="margin-top: 3px; font-weight: 700;">Prompt: How does Chamberlain’s own September 1938 broadcast explain both British public relief at Munich and why Prague and Moscow felt betrayed?</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">Your Verdict: Which interpretation is more convincing, and why did declassified 1938 Cabinet papers change historians’ views?</div></div>
+      <div class="step1-caption">Step 1 • Appeasement: Fatal Mistake or Desperate Gamble for Time? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Audit Lens</th><th>Interpretation A • Traditional Critique (July 1940)</th><th>Interpretation B • Archival Revisionism (1993)</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Core Claim</td><td>Claims Chamberlain’s cowardice fed Nazi aggression; uses loaded terms like &#39;timid ministers&#39; and &#39;humiliated loyal allies&#39;.</td><td>Argues <strong>appeasement</strong> was a rational gamble buying rearmament time when Britain’s empire and air defences were unready.</td></tr>
+<tr><td style="font-weight: 700;">Tone &amp; Loaded Words</td><td>Munich sacrificed Czechoslovakia’s 35 armed divisions, Škoda arms works, and Sudeten mountain forts without inviting Prague.</td><td>Secret <strong>1938</strong> Cabinet papers show Dominions opposed war, Fighter Command needed radar &amp; Spitfires, and Guernica terrorised voters.</td></tr>
+<tr><td style="font-weight: 700;">Facts Omitted</td><td>Skips Britain’s genuine <strong>1938</strong> radar/Dominion gaps, though accurately notes Munich alienated Stalin into the <strong>1939</strong> <strong>Nazi–Soviet Pact</strong>.</td><td>Downplays that Germany used those 11 months to seize Czech factories (<strong>March 1939</strong>) and seal the Aug <strong>1939</strong> <strong>Nazi–Soviet Pact</strong>.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; Your Verdict: Which interpretation is more convincing, and why did declassified 1938 Cabinet papers change historians’ views?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>R. A. C. Parker’s <strong>1993</strong> archival evidence proves Britain genuinely lacked radar-guided Spitfires and Dominion support in <strong>1938</strong>—yet Foot’s <strong>1940</strong> critique rightly warns Munich cost Czech forts and alienated Moscow.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">source_chamberlain</span>
+          <strong>source_chamberlain</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Calling Czechoslovakia &quot;a far-away country&quot; reassured terrified British voters in <strong>1938</strong>, while signalling to Prague and Stalin that Britain would abandon allies.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Evaluative Judgement (Agree / Disagree / Verdict)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Evaluative Judgement (Agree / Disagree / Verdict)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“British appeasement between 1935 and 1939 was a catastrophic mistake.” How far do you agree?</div>
         </div>
-        <div class="stem-line">“British appeasement between 1935 and 1939 was a catastrophic mistake.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -292,21 +431,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did Britain and France hesitate to cut off Italian oil in 1935?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 6–7</span>
         <span class="spec-pill">Enquiry 3 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 3: 1940 Survival, Battle of Britain &amp; The Blitz (1940–1941)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did Britain survive 1940—and did the &quot;Blitz Spirit&quot; really unite the nation?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -318,59 +459,74 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May–June 1940</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Dunkirk rescue Britain’s army after France surrendered?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Fast tank columns punched through the Ardennes forest, trapping Allied armies against the French coast while France surrendered in June</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May–June 1940</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Dunkirk rescue Britain’s army after France surrendered?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in <strong>May 1940</strong></li><li>New Prime Minister Winston Churchill vowed Britain would “never surrender.” In Operation Dynamo</li><li>Britain’s core army lived to fight on</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July–Oct 1940</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the RAF and Allied pilots defeat German bombers in summer 1940?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Throughout summer 1940, German bombers hit airfields and ports</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July–Oct 1940</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the RAF and Allied pilots defeat German bombers in summer 1940?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>To invade Britain, Hitler first needed control of the skies</li><li>Coastal Chain Home radar spotted raids far out at sea, while WAAF operators mapped enemy paths live</li><li>When Hitler switched raids to London in September, RAF airfields healed and invasion failed</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1941</div></td>
-          <td style="width: 34%; font-weight: 700;">How far did Blitz posters hide deeper fears and class divisions?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Neighbours pulled strangers from rubble</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1941</div></td>
+          <td style="width: 33%; font-weight: 700;">How far did Blitz posters hide deeper fears and class divisions?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>September 1940</strong> to <strong>May 1941</strong>, German Blitz bombers hit London, Coventry, Belfast, and Clydebank, killing over forty thousand civilians</li><li>Ministry of Information posters showing smiling Londoners hid sharp class divides</li><li>Private <strong>Mass Observation</strong> diaries recorded exhaustion, anger at high black-market prices, and quiet fear</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1941</div></td>
-          <td style="width: 34%; font-weight: 700;">How did women’s work and rationing keep Britain fighting during the Blitz?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Parliament brought in strict rationing of butter, meat, sugar, and petrol so families ate fairly while shops ran low</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1941</div></td>
+          <td style="width: 33%; font-weight: 700;">How did women’s work and rationing keep Britain fighting during the Blitz?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Keeping Britain alive during the Blitz demanded total effort at home</li><li>Record numbers of women stepped into wartime jobs</li><li>Pay still trailed men’s wages, yet women’s labour kept Britain’s war works open</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1941</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did secret codebreaking at Bletchley Park matter to Britain’s survival?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Mathematicians Alan Turing and Joan Clarke led teams racing to decode encrypted German Enigma radio orders that changed daily</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1941</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did secret codebreaking at Bletchley Park matter to Britain’s survival?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Inside quiet wooden huts at <strong>Bletchley Park</strong>, a hidden battle ran day and night</li><li>Their secret “Ultra” intelligence warned Atlantic convoys and exposed enemy plans</li><li>Alongside radar, allied pilots, and Home Front grit, those secret huts helped carry Britain past <strong>1940</strong></li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 7 &bull; Right-Page Enquiry Task Guide &bull; Aldwych Shelter (1940) vs Churchill’s Broadcast: What Saved Britain?</span>
-        <span class="tariff-chip">PRIMARY SOURCE ANNOTATION HALO</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 7 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">PRIMARY SOURCE ANNOTATION HALO</span>
+        </div>
+        <div class="stem-line">Annotate key details directly around the Aldwych Tube photograph, then weigh civilian morale against military and codebreaking shields.</div>
       </div>
       
-      <div class="stem-line">Compare this photograph with Churchill’s broadcast and your Lesson Notes (p. 6): what really saved Britain in 1940, and how far does the “Blitz Spirit” hold up?</div>
-      <div class="clue-box" style="margin-bottom: 6px;">
-        <strong>Centrepiece Source:</strong> Ministry of Information / Imperial War Museums (D 1568): Aldwych Underground Station Air-Raid Shelter, October 1940 (PD).
-        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>Station wall:</strong> What station sign and hanging items appear along the curved wall?</li><li><strong>Platform floor:</strong> How closely are families sleeping, and what everyday belongings sit beside them?</li><li><strong>Camera framing:</strong> Why did an official government photographer choose this calm angle—and what hardships stay hidden?</li></ul>
+      <div class="step1-caption">Step 1 • Aldwych Shelter (1940) vs Churchill’s Broadcast: What Saved Britain? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Source Hotspot / Clue</th><th>Expected Annotation &amp; Historical Meaning</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Aldwych roundel &amp; posters</td><td>The &#39;ALDWYCH&#39; Tube sign and West End posters show an unused Underground branch converted into an air-raid shelter.</td></tr>
+<tr><td style="font-weight: 700;">Hanging coats &amp; makeshift curtains</td><td>Hanging coats and blankets hung across tunnels show Londoners improvising privacy and warmth overnight without proper bunks.</td></tr>
+<tr><td style="font-weight: 700;">Crowded sleepers &amp; suitcases</td><td>Families lie shoulder-to-shoulder on concrete beside packed suitcases—revealing deep hardship behind calm official MoI photos.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">closing</span>
+          <strong>closing</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Churchill’s broadcasts and ordinary solidarity boosted endurance, yet Britain survived <strong>1940</strong> because Dunkirk saved the army, radar and WAAF plotters guided RAF fighters, rationing kept families fed, and <strong>Bletchley Park</strong> cracked Enigma.</div>
       </div>
-      <div class="clue-box" style="margin-bottom: 0;"><strong>Compare With • Winston Churchill, BBC Radio Broadcast (11 September 1940):</strong> <em>“This wicked man... has now resolved to try to break our famous Island race by indiscriminate slaughter and destruction. What he has done is to kindle a fire in British hearts which will glow long after all traces of the conflagration in London have been removed.”</em></div>
-      
-      
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Evaluative Judgement (Agree / Disagree / Verdict)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Evaluative Judgement (Agree / Disagree / Verdict)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“Britain survived 1940 mainly because of united civilian morale during the Blitz.” How far do you agree?</div>
         </div>
-        <div class="stem-line">“Britain survived 1940 mainly because of united civilian morale during the Blitz.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -410,21 +566,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why was WAAF plotting as vital to Fighter Command as Spitfire speed?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–9</span>
         <span class="spec-pill">Enquiry 4 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 4: Global Turning Points — Stalingrad, El Alamein &amp; D-Day (1941–1944)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why was the war decided at Stalingrad, El Alamein, and Normandy?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 8 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -436,59 +594,93 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1941</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Hitler’s 1941 invasion of the Soviet Union transform the conflict?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Behind front lines, Nazi squads murdered civilians and Jewish towns—examined in full in The Shoah unit</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1941</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Hitler’s 1941 invasion of the Soviet Union transform the conflict?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>22 June 1941</strong>, Hitler broke his Soviet pact and launched <strong>Operation Barbarossa</strong></li><li>German tanks reached Moscow’s edge, yet Soviet workers moved tank plants east behind the Urals as icy mud froze German engines</li><li>Hitler then declared war on the United States, uniting British, Soviet, and US power against him</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Oct–Nov 1942</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the Allied victory at El Alamein matter so much in autumn 1942?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Losing Suez would have cut Britain’s sea lifeline to India, Australia, and Middle Eastern oilfields</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Oct–Nov 1942</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the Allied victory at El Alamein matter so much in autumn 1942?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Far south in North Africa, General Erwin Rommel’s tanks drove east toward Egypt’s Suez Canal</li><li>In <strong>October 1942</strong>, General Bernard Montgomery led the Eighth Army into battle at <strong>El Alamein</strong>, uniting British, Australian, New Zealand, Indian</li><li>Backed by new American Sherman tanks and RAF strikes, Allied guns broke Rommel’s line and won Britain’s first great land victory</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1941–1943</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Britain and its allies defeat the German U-boat blockade by May 1943?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>German U-boat wolfpacks hunted Atlantic merchant convoys carrying wheat, steel, and oil from Canada and the USA</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1941–1943</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Britain and its allies defeat the German U-boat blockade by May 1943?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Before any invasion of France could sail, Britain had to survive at sea</li><li>By spring <strong>1943</strong>, Allied teamwork closed the deadly mid-Atlantic “air gap”</li><li>In <strong>May 1943</strong>, Germany lost forty-one U-boats and pulled its packs back, securing Britain’s ocean bridge</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1942–1943</div></td>
-          <td style="width: 34%; font-weight: 700;">Why do historians call Stalingrad the decisive turning point on the Volga?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>German bombers reduced the city to rubble, yet Soviet soldiers and factory workers fought room by room across ruined steelworks</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1942–1943</div></td>
+          <td style="width: 33%; font-weight: 700;">Why do historians call Stalingrad the decisive turning point on the Volga?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Even as <strong>El Alamein</strong> turned in Egypt, the war’s bloodiest clash gripped Stalingrad on the Volga River</li><li>In <strong>November 1942</strong>, Soviet armies trapped the German Sixth Army inside a freezing ring</li><li>Roughly four-fifths of German army losses fell on the <strong>Eastern Front</strong>, and Berlin never regained the lead</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1944–1945</div></td>
-          <td style="width: 34%; font-weight: 700;">How did D-Day and the Red Army advance force Germany’s May 1945 surrender?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 6 June 1944, seven thousand ships carried 156,000 British, US, and Canadian troops onto Normandy beaches</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1944–1945</div></td>
+          <td style="width: 33%; font-weight: 700;">How did D-Day and the Red Army advance force Germany’s May 1945 surrender?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Stalin urged Western allies to open a second front in France</li><li>Fierce fighting at Omaha Beach and Caen cost thousands of lives, yet floating Mulberry ports drove supplies inland</li><li>Together, Atlantic lifelines, Volga endurance, and Normandy closed the vice on Nazi rule</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 9 &bull; Right-Page Enquiry Task Guide &bull; How Did Allied Turning Points Enable One Another (1941–1945)?</span>
-        <span class="tariff-chip">OPEN CAUSATION WEB</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 9 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">OPEN CAUSATION WEB</span>
+        </div>
+        <div class="stem-line">Annotate around all four turning points, draw your own labelled arrows, and link Chuikov’s Stalingrad account.</div>
       </div>
       
-      <div class="stem-line">Annotate around all four turning points, draw your own labelled arrows, and link Chuikov’s Stalingrad account.</div>
-      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Turning Point 1</td><td>1941 • Barbarossa &amp; US Entry</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 2</td><td>Oct 1942–Feb 1943 • El Alamein &amp; Stalingrad</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 3</td><td>May 1943 • Atlantic U-Boat Lifeline Won</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 4</td><td>June 1944–May 1945 • D-Day &amp; Two-Front Vice</td></tr></tbody></table>
-      <div class="clue-box" style="margin-bottom: 0;">What If Check: Remove Allied victory in the Battle of the Atlantic (May 1943). Could D-Day still have succeeded in June 1944?</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Stalingrad Street Fighting (Oct 1942) &amp; Berlin 1945 Tour:</strong> “Battles are fought not for streets, but for every staircase, cellar, and brick wall. In the Red October steel plant our men live thirty paces from the Germans. Yet the Volga lies at our backs—there is no land beyond it for us.”<div style="margin-top: 3px; font-weight: 700;">Prompt: How does Chuikov’s Stalingrad account explain why the Eastern Front bled the Wehrmacht dry before D-Day?</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">My Core Argument: Which turning point dealt the heaviest blow to Nazi Germany—and how did it depend on another theatre?</div></div>
+      <div class="step1-caption">Step 1 • How Did Allied Turning Points Enable One Another (1941–1945)? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Turning Point / Band</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1941 • Barbarossa &amp; US Entry</td><td>Barbarossa opened the huge <strong>Eastern Front</strong> against the USSR while Pearl Harbor brought US industrial might into the Grand Alliance.</td></tr>
+<tr><td style="font-weight: 700;">Oct 1942–Feb 1943 • El Alamein &amp; Stalingrad</td><td><strong>El Alamein</strong> saved Suez/Middle East oil (Oct–Nov <strong>1942</strong>); Stalingrad’s street-by-street grind destroyed 91k+ German troops by Feb <strong>1943</strong>.</td></tr>
+<tr><td style="font-weight: 700;">May 1943 • Atlantic U-Boat Lifeline Won</td><td>Long-range Liberators, escort carriers, Huff-Duff, and Bletchley Park Enigma breaks beat U-boats by <strong>May 1943</strong>, securing Atlantic convoys.</td></tr>
+<tr><td style="font-weight: 700;">June 1944–May 1945 • D-Day &amp; Two-Front Vice</td><td><strong>7,000</strong> ships landed 156,000 Allied troops on Normandy beaches (<strong>6 June 1944</strong>) while Soviet armies drove west to Berlin by <strong>May 1945</strong>.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">What If</span>
+          <strong>Counterfactual Check</strong>
+          <span class="recto-q-prompt">&mdash; What If Check: Remove Allied victory in the Battle of the Atlantic (May 1943). Could D-Day still have succeeded in June 1944?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>No—without winning the Atlantic by <strong>May 1943</strong>, U-boats would have sunk the troops, tanks, wheat, and fuel needed in Britain to mount <strong>D-Day</strong>.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; My Core Argument: Which turning point dealt the heaviest blow to Nazi Germany—and how did it depend on another theatre?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Stalingrad (<strong>1942–43</strong>) broke the Wehrmacht’s main army, yet victory relied on Atlantic convoys (<strong>May 1943</strong>) carrying US Lend-Lease trucks and enabling D-Day (<strong>1944</strong>).</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">source_chuikov</span>
+          <strong>source_chuikov</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Chuikov shows Red Army defenders turning Stalingrad into close-quarters attrition with nowhere to retreat—destroying Germany’s Sixth Army and bleeding Wehrmacht strength before <strong>D-Day</strong>.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Causal Weighing (Claim → Evidence → Weighing)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Causal Weighing (Claim → Evidence → Weighing)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why Stalingrad, El Alamein, and D-Day worked together to defeat Nazi Germany between 1942 and 1945.</div>
         </div>
-        <div class="stem-line">Explain why Stalingrad, El Alamein, and D-Day worked together to defeat Nazi Germany between 1942 and 1945.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -523,21 +715,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did Hitler’s invasion of the USSR and Japan’s attack on Pearl Harbor change the balance of industrial power?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 10–11</span>
         <span class="spec-pill">Enquiry 5 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 5: Global Empire &amp; Commonwealth Forces in WWII (1939–1945)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why could Britain not have won without the Empire and Commonwealth?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 10 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 10 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -549,56 +743,79 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1939–1945</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was the Indian Army central to Allied victories across three continents?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>” Between 1939 and 1945, 2</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1939–1945</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was the Indian Army central to Allied victories across three continents?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Britain never truly stood “alone.” Between <strong>1939</strong> and <strong>1945</strong>, 2.5 million Indian volunteers built the largest volunteer army in world history</li><li>In <strong>1944</strong>, General Slim’s <strong>Fourteenth Army</strong> united Indian, African, and British troops</li><li>Fighting through monsoon mud and steep jungle ridges, heroes like Subedar Lalbahadur Thapa VC pushed Japanese forces back across Burma</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1945</div></td>
-          <td style="width: 34%; font-weight: 700;">What roles did African soldiers and miners play across Ethiopia and Burma?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1941, African and Indian troops drove Italian armies out of Ethiopia, restoring Emperor Haile Selassie</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1940–1945</div></td>
+          <td style="width: 33%; font-weight: 700;">What roles did African soldiers and miners play across Ethiopia and Burma?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Over <strong>half a million</strong> troops from Nigeria, Ghana, Kenya, Uganda, and Sierra Leone joined the West African Frontier Force and King’s African Rifles</li><li>From <strong>1943</strong>, the 81st West African and 11th East African Divisions sailed to Burma’s jungles</li><li>Local miners back home dug vital copper, tin, and rubber</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1939–1945</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Caribbean and Dominion forces power Britain’s air, sea, and land war?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Trinidadian navigator Ulric Cross flew eighty raids over Germany, while Lilian Bader became a pioneering Black WAAF instrument fixer</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1939–1945</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Caribbean and Dominion forces power Britain’s air, sea, and land war?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Across the Atlantic, ten thousand Caribbean volunteers joined the RAF, British war works, and Scottish timber camps</li><li>Dominion armies proved vital too</li><li>Australian and New Zealand troops held Tobruk in Libya, fought at El Alamein, and battled Japan across New Guinea</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1942–1944</div></td>
-          <td style="width: 34%; font-weight: 700;">What heavy human price did British war priorities impose on India in 1942–1943?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In August 1942, Mahatma Gandhi led the Quit India Movement, urging Britain to grant Indian freedom first</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1942–1944</div></td>
+          <td style="width: 33%; font-weight: 700;">What heavy human price did British war priorities impose on India in 1942–1943?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Imperial victory carried a heavy human price outside Europe</li><li>Worse tragedy hit in <strong>1943</strong> when the <strong>Bengal Famine</strong> killed up to three million people</li><li>Starving villages paid a bitter price</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1945–1948</div></td>
-          <td style="width: 34%; font-weight: 700;">How did wartime service speed up decolonisation and Windrush after 1945?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Britain sat deep in debt</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1945–1948</div></td>
+          <td style="width: 33%; font-weight: 700;">How did wartime service speed up decolonisation and Windrush after 1945?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Victory in <strong>1945</strong> left Britain deep in debt and its empire changed forever</li><li><strong>Decolonisation</strong> moved fast</li><li>Colonial service had helped win the war and remake post-war Britain</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 11 &bull; Right-Page Enquiry Task Guide &bull; Why Could Britain Not Have Won Without the Empire &amp; Commonwealth?</span>
-        <span class="tariff-chip">GLOBAL MAP &amp; AUDIO-TOUR SOURCE</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 11 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">GLOBAL MAP &amp; AUDIO-TOUR SOURCE</span>
+        </div>
+        <div class="stem-line">Trace three regional contributions onto the blank map, contrast military impact with anti-colonial fallout, and analyse the 1944 East African testimony.</div>
       </div>
       
-      <div class="stem-line">Trace three regional contributions onto the blank map, contrast military impact with anti-colonial fallout, and analyse the 1944 East African testimony.</div>
-      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Vital to Allied Victory</td><td>Select two concrete facts on troop numbers, theatres, or roles:</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Price of War &amp; Independence</td><td>Select two pressures, crises, or independence turning points from your notes:</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>East African Veteran (1944) &amp; Commonwealth Tour:</strong> “We crossed the wide Chindwin in monsoon rain where white commanders told us no lorry could go. In Nairobi we read British posters calling this a fight for freedom; after Burma, we expected freedom for Kenya too.”<div style="margin-top: 3px; font-weight: 700;">Prompt: Using this East African veteran’s testimony and your map above, explain why the claim that ‘Britain stood alone’ is misleading—and why veterans returned home demanding independence:</div></div>
+      <div class="step1-caption">Step 1 • Why Could Britain Not Have Won Without the Empire &amp; Commonwealth? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Map Pin / Criterion</th><th>Expected Pupil Geography &amp; Evidence Key</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Britain (London Hub)</td><td>Britain: Relied on global convoys, RAF flyers like Ulric Cross, WAAF Lilian Bader, and faced <strong>£3bn</strong>+ debt in <strong>1945</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Canada &amp; North Atlantic</td><td>Canada &amp; Dominions: Escorted North Atlantic convoys, trained <strong>131,000</strong>+ Allied aircrew, and landed at Juno Beach (<strong>1944</strong>).</td></tr>
+<tr><td style="font-weight: 700;">Caribbean Volunteers</td><td>Caribbean: Sent <strong>10,000</strong>+ volunteers including Trinidadian RAF navigator Ulric Cross; veterans later boarded Empire Windrush.</td></tr>
+<tr><td style="font-weight: 700;">West &amp; East Africa</td><td>West &amp; East Africa: <strong>500,000</strong>+ soldiers fought in Ethiopia (<strong>1941</strong>) and Burma; West African miners dug vital tin and coal.</td></tr>
+<tr><td style="font-weight: 700;">India &amp; Burma (2.5m Army)</td><td>India &amp; Burma: 2.5m Indian Army volunteers fought in Africa, Italy &amp; Kohima–Imphal (<strong>1944</strong>), while <strong>1942</strong> Quit India and <strong>1943</strong> Bengal Famine (3m dead) shattered Raj authority.</td></tr>
+<tr><td style="font-weight: 700;">Australia &amp; New Zealand</td><td>Australia &amp; New Zealand: Fought at Tobruk and El Alamein before defending New Guinea and the Southwest Pacific.</td></tr>
+<tr><td style="font-weight: 700;">Vital to Allied Victory</td><td>2.5m Indian Army volunteers (Ethiopia, Italy, Kohima–Imphal); 500k+ African troops &amp; Ulric Cross’s 80 RAF raids; Canadian escorts.</td></tr>
+<tr><td style="font-weight: 700;">Price of War &amp; Independence</td><td><strong>1942</strong> Quit India protests; <strong>1943</strong> Bengal Famine (~3 million dead); exhausted Britain conceded Indian independence in <strong>August 1947</strong>.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>East African Veteran (1944) &amp; Commonwealth Tour</strong>
+          <span class="recto-q-prompt">&mdash; Using this East African veteran’s testimony and your map above, explain why the claim that ‘Britain stood alone’ is misleading—and why veterans returned home demanding independence:</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>East African and 2.5m Indian troops proved Britain fought as a global multi-ethnic coalition, and after fighting under &quot;freedom&quot; slogans they returned demanding independence from colonial rule.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Historical Significance (Claim → Evidence → Weighing)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Historical Significance (Claim → Evidence → Weighing)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why Empire and Commonwealth forces were vital to Allied victory—and how their service transformed the post-war world.</div>
         </div>
-        <div class="stem-line">Explain why Empire and Commonwealth forces were vital to Allied victory—and how their service transformed the post-war world.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -633,21 +850,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why is the popular phrase “Britain stood alone in 1940” historically misleading?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–13</span>
         <span class="spec-pill">Enquiry 6 of 6 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 6: The Pacific War, Hiroshima &amp; 1945 Aftermath (1941–1945)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Did the atomic bomb end the Second World War—or trigger the Cold War?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 12 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -659,57 +878,74 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1941–1942</div></td>
-          <td style="width: 34%; font-weight: 700;">Why were Pearl Harbor and the loss of Singapore turning points in Asia?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Within weeks, Japanese forces swept across Malaya, Hong Kong, the Philippines, and Burma</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1941–1942</div></td>
+          <td style="width: 33%; font-weight: 700;">Why were Pearl Harbor and the loss of Singapore turning points in Asia?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Seeking oil and rubber blocked by US trade bans, Japanese planes bombed <strong>Pearl Harbor</strong> on <strong>7 December 1941</strong></li><li>Britain’s naval base at Singapore fell on <strong>15 February 1942</strong>, sending eighty thousand British, Australian, and Indian troops into brutal prison camps</li><li>Across Asia, people saw European empires could fall</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1942–1945</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Midway and Okinawa shape President Truman’s 1945 invasion choices?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Slowly, Allied forces began island-hopping —skipping isolated Japanese garrisons and seizing key airstrips moving closer to Tokyo</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1942–1945</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Midway and Okinawa shape President Truman’s 1945 invasion choices?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>At the Battle of Midway in <strong>June 1942</strong>, US Navy carriers sank four Japanese warships and turned the Pacific tide</li><li>Resistance grew fiercer near Japan’s home soil</li><li>Warnings reached President Harry Truman that invading mainland Japan could cost massive Allied and Japanese lives</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">6–9 Aug 1945</div></td>
-          <td style="width: 34%; font-weight: 700;">What happened at Hiroshima and Nagasaki in August 1945?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Rejecting a harmless warning blast, President Truman ordered nuclear strikes to force rapid surrender</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">6–9 Aug 1945</div></td>
+          <td style="width: 33%; font-weight: 700;">What happened at Hiroshima and Nagasaki in August 1945?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Since <strong>1942</strong>, British, Canadian, and US teams on the secret <strong>Manhattan Project</strong> had built the first atomic bombs</li><li>At 8:15 am on <strong>6 August 1945</strong>, an atomic bomb flattened Hiroshima, killing eighty thousand people in blinding heat and blast waves</li><li>Over two hundred thousand died by year’s end, while <strong>Hibakusha</strong> survivors bore lifelong sickness</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Aug–Sept 1945</div></td>
-          <td style="width: 34%; font-weight: 700;">Why do historians disagree about whether the atomic bomb alone ended the war?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Defenders of Truman’s choice argued the bombs spared troops from a bloody 1946 mainland invasion</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Aug–Sept 1945</div></td>
+          <td style="width: 33%; font-weight: 700;">Why do historians disagree about whether the atomic bomb alone ended the war?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>15 August 1945</strong>, Emperor Hirohito broadcast Japan’s surrender, signed formally aboard USS Missouri on 2 September</li><li>Later historians highlighted a second blow on <strong>8 August 1945</strong></li><li>Others argue Washington also hoped to end the war fast and show nuclear strength to Moscow</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Feb–Aug 1945</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Yalta and Potsdam turn wartime allies into Cold War rivals in 1945?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>At Yalta in February 1945, leaders agreed to split Germany and hold “free votes” across Eastern Europe</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Feb–Aug 1945</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Yalta and Potsdam turn wartime allies into Cold War rivals in 1945?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Once Nazi Germany fell, trust between Britain, the USA, and the USSR broke down</li><li>By the <strong>Potsdam Conference</strong> in <strong>July 1945</strong>, Truman replaced Roosevelt and Clement Attlee replaced Churchill midway</li><li>There, Truman told Stalin America held a “new weapon of unusual force.” As Hiroshima’s ash settled</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 13 &bull; Right-Page Enquiry Task Guide &bull; August 1945: Ending the Second World War—and Opening the Cold War</span>
-        <span class="tariff-chip">SOLEMN CONSEQUENCE AUDIT &amp; PRIMARY SOURCE</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">SOLEMN CONSEQUENCE AUDIT &amp; PRIMARY SOURCE</span>
+        </div>
+        <div class="stem-line">Log immediate, post-war, and long-term ripples across the three rings, then weigh Setsuko Thurlow’s account alongside Truman at Potsdam.</div>
       </div>
       
-      <div class="stem-line">Log immediate, post-war, and long-term ripples across the three rings, then weigh Setsuko Thurlow’s account alongside Truman at Potsdam.</div>
-      <table class="level-table"><thead><tr><th>Concentric Ring</th><th>Expected Historical Fallout</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Ring 1 — Immediate Human &amp; Military Shock (Aug 1945)</td><td>What happened in Hiroshima, Nagasaki, and Japan between 6 and 15 August 1945?</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Ring 2 — Post-War Order &amp; Superpower Split (1945–1949)</td><td>How did Japan’s surrender and Allied talks reshape USA–USSR relations?</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Ring 3 — Long-Term Nuclear &amp; Survivor Legacy (1949+)</td><td>How did atomic weapons reshape global politics and survivor memory after 1949?</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Hiroshima Survivor Voice &amp; Potsdam (July–Aug 1945):</strong> “I was thirteen years old at school when a bluish-white flash filled the window… Crawling out past blackened, silent figures, I saw a city erased in one second.” — Setsuko Thurlow, Hiroshima survivor (1945). “We have a new weapon of unusual destructive force.” — President Harry Truman to Stalin at Potsdam (24 July 1945).<div style="margin-top: 3px; font-weight: 700;">Prompt: Weighing Setsuko Thurlow’s eyewitness account of Hiroshima against Truman’s remark to Stalin at Potsdam, how far did the atomic bomb end one war while opening the Cold War?</div></div>
+      <div class="step1-caption">Step 1 • August 1945: Ending the Second World War—and Opening the Cold War (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Concentric Ring</th><th>Expected Historical Fallout &amp; Evidence</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Ring 1 — Immediate Human &amp; Military Shock (Aug 1945)</td><td>Hiroshima (6 Aug) and Nagasaki (9 Aug) killed <strong>110,000</strong>+ immediately and ~<strong>200,000</strong>+ by late <strong>1945</strong>; Soviet troops entered Manchuria (8 Aug) and Japan surrendered (15 Aug).</td></tr>
+<tr><td style="font-weight: 700;">Ring 2 — Post-War Order &amp; Superpower Split (1945–1949)</td><td>US nuclear monopoly sparked a Soviet atomic rush, while Yalta/Potsdam clashes over Poland and Germany locked Europe into rival blocs by <strong>1949</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Ring 3 — Long-Term Nuclear &amp; Survivor Legacy (1949+)</td><td><strong>Hibakusha</strong> survivors endured lifelong radiation illness and testimony, while nuclear stockpiles launched a 45-year Cold War nuclear shadow.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 2 • Hiroshima Survivor Voice &amp; Potsdam (July–Aug 1945)</strong>
+          <span class="recto-q-prompt">&mdash; Weighing Setsuko Thurlow’s eyewitness account of Hiroshima against Truman’s remark to Stalin at Potsdam, how far did the atomic bomb end one war while opening the Cold War?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Setsuko Thurlow captures the devastating human cost of Hiroshima (6 Aug) that helped force Japan’s 15 Aug surrender, while Truman’s Potsdam remark deepened Stalin’s nuclear suspicion and accelerated the Cold War.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 15–16 &bull; Evaluative Judgement (Agree / Disagree / Verdict)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 15–16 &bull; Evaluative Judgement (Agree / Disagree / Verdict)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“Dropping the atomic bomb mainly acted to end the Second World War rather than start the Cold War.” How far do you agree?</div>
         </div>
-        <div class="stem-line">“Dropping the atomic bomb mainly acted to end the Second World War rather than start the Cold War.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -749,66 +985,26 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did the Fall of Singapore in 1942 damage European colonial authority permanently across Asia?</div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 1: Democracy vs Dictatorship in Interwar Europe (1919–1933)</td>
-          <td>Yet war debts, border anger, and food shortages soon split voters</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 2: Appeasement &amp; The Road to War (1933–1939)</td>
-          <td>Emperor Haile Selassie warned the League of Nations that ignoring aggression would doom Europe</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 3: 1940 Survival, Battle of Britain &amp; The Blitz (1940–1941)</td>
-          <td>Fast tank columns punched through the Ardennes forest, trapping Allied armies against the French coast while France surrendered in June</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 4: Global Turning Points — Stalingrad, El Alamein &amp; D-Day (1941–1944)</td>
-          <td>Behind front lines, Nazi squads murdered civilians and Jewish towns—examined in full in The Shoah unit</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 10–11</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 5: Global Empire &amp; Commonwealth Forces in WWII (1939–1945)</td>
-          <td>” Between 1939 and 1945, 2</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 6: The Pacific War, Hiroshima &amp; 1945 Aftermath (1941–1945)</td>
-          <td>Within weeks, Japanese forces swept across Malaya, Hong Kong, the Philippines, and Burma</td>
-        </tr></tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    HistoryStep &bull; Interwar Dictatorships &amp; The Second World War (1919–1945) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>

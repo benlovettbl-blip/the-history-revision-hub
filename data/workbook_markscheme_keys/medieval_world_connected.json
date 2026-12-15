@@ -1,0 +1,267 @@
+{
+  "unitId": "medieval_world_connected",
+  "version": "1.0",
+  "lessons": {
+    "l1_baghdad_cairo_cordoba": {
+      "step1Heading": "Step 1 • Three Rival Capitals, One Connected World? (Teacher Answer Key)",
+      "tableCols": [
+        "Dimension",
+        "Abbasid Baghdad",
+        "Fatimid Cairo (969+)",
+        "Umayyad Córdoba (929–1031)"
+      ],
+      "tableRows": [
+        [
+          "Political Split",
+          "Abbasid caliphs kept religious prestige while regional governors kept taxes and Buyid commanders seized army power in 945.",
+          "Shia Fatimid caliphs swept from North Africa and founded rival Cairo in 969.",
+          "Umayyad rulers declared an independent rival caliphate in Córdoba (929–1031)."
+        ],
+        [
+          "Books & Learning",
+          "House of Wisdom traditions, cheap rag paper, and Arabic scholarship drew thinkers like al-Biruni.",
+          "Founded Al-Azhar mosque and college after 969 alongside vast Cairo libraries and astronomy circles.",
+          "Housed vast libraries, paved lit streets, and hospitals attracting Jewish, Christian, and Muslim scholars."
+        ],
+        [
+          "Trade & Shared Networks",
+          "Rag-paper workshops and caravan merchants linked Persian/Indian trade to Cairo and Spain.",
+          "Cairo Genizah letters show Jewish, Muslim, and Christian merchants sharing credit from Spain to India.",
+          "Bought Baghdad books directly and ran Spanish paper workshops spreading writing technology across western Europe."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "synthesis",
+          "label": "synthesis",
+          "prompt": "",
+          "answer": "One shared scholarly language (Arabic), cheap rag paper spreading from Baghdad to Spain, and Cairo Genizah trust networks allowed scholars and traders to cross rival borders easily."
+        }
+      ]
+    },
+    "l2_silk_roads_indian_ocean": {
+      "step1Heading": "Step 1 • Beyond “One Silk Road”: Relays, Silver & Al-Idrisi (c. 900–1350) (Teacher Answer Key)",
+      "tableCols": [
+        "Concentric Ring",
+        "Expected Historical Fallout & Evidence"
+      ],
+      "tableRows": [
+        [
+          "Ring 1: Immediate Trade Relays & Pax Mongolica (c. 900–1320)",
+          "Instead of one highway, local oasis relays, monsoon dhows & Chinese junks carried spices, paper, and silver under Mongol paiza passes."
+        ],
+        [
+          "Ring 2: Diplomacy, Science & World Maps (1154–1294)",
+          "Al-Idrisi mapped Afro-Eurasia in 1154; Arabic scribes preserved Greek medicine (1224); Beijing monk Bar Sauma met Edward I in 1288."
+        ],
+        [
+          "Ring 3: Unintended Shocks (1258 & 1340s)",
+          "Mongols sacked Baghdad in 1258 yet reopened safe travel—which also carried Black Death plague fleas west to England by 1348."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "split_0",
+          "label": "split_0",
+          "prompt": "",
+          "answer": "1) Merchants traded in short oasis relays rather than one paved road; 2) Monsoon sea routes rivalled camels; 3) Cargoes included paper, spices, astronomy, and plague."
+        },
+        {
+          "code": "split_1",
+          "label": "split_1",
+          "prompt": "",
+          "answer": "Mongols destroyed Baghdad (1258), yet Pax Mongolica paiza passes kept overland roads safe enough for Bar Sauma to travel from Beijing to Bordeaux."
+        },
+        {
+          "code": "view_0",
+          "label": "view_0",
+          "prompt": "",
+          "answer": "Frankopan treats Central Asia’s trade routes as the main engine connecting empires, wealth, and ideas."
+        },
+        {
+          "code": "view_1",
+          "label": "view_1",
+          "prompt": "",
+          "answer": "Hansen shows everyday goods (white silk bolts, paper, local crops) moved step by step through oasis relays and sea lanes."
+        },
+        {
+          "code": "Source",
+          "label": "Audio-Tour Focus • Muhammad al-Idrisi (1154)",
+          "prompt": "Using Zhao Rugua and Al-Idrisi’s 1154 South-up map beside Frankopan and Hansen above, why do Eurocentric labels mislead—and what should a museum name these routes?",
+          "answer": "Al-Idrisi’s South-up map proves Europe was never the only centre; a museum should call it 'Afro-Eurasian Land & Monsoon Trade Networks' rather than 'The Silk Road'."
+        }
+      ]
+    },
+    "l3_first_crusade_1095_1099": {
+      "step1Heading": "Step 1 • Salvation or Catastrophe? Tracking 1095–1099 (Teacher Answer Key)",
+      "tableCols": [
+        "Turning Point / Band",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1 · Nov 1095 Clermont & May 1096 Mainz",
+          "Knights took the cross for penance, land, and Papal appeal (Nov 1095); rogue mobs under Count Emicho murdered Rhineland Jewish neighbours (May 1096)."
+        ],
+        [
+          "2 · 1097–1098 Constantinople & Antioch",
+          "Alexios wanted paid mercenaries, not vast rival armies; Bohemond kept Antioch in 1098 instead of returning it, breaking oaths."
+        ],
+        [
+          "3 · 15 July 1099 Jerusalem & Ascalon",
+          "Latin chroniclers praised 'liberation', while Muslim and Jewish sources recorded mass slaughter of civilians inside mosques and synagogues."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check",
+          "prompt": "If Muslim lords in Damascus, Aleppo, and Fatimid Cairo had united before 1098—or if Alexios I had never appealed to Rome—would the First Crusade have taken Jerusalem?",
+          "answer": "Without Alexios’s 1095 appeal or if Seljuk Damascus/Aleppo and Fatimid Cairo had united, an outnumbered supply-starved Crusader army could not have held Antioch or taken Jerusalem."
+        },
+        {
+          "code": "Source",
+          "label": "Primary Voices • Clermont (1095) vs Mainz (1096)",
+          "prompt": "Using both eyewitness voices and your notes, explain why one campaign produced both ecstatic religious zeal and sudden civilian slaughter:",
+          "answer": "Papal preaching offered total forgiveness of sins ('Christ commands it!'), which rogue bands under Emicho twisted into murdering defenceless Jewish neighbours in Mainz."
+        }
+      ]
+    },
+    "l4_crusader_states_coexistence": {
+      "step1Heading": "Step 1 • Eternal Holy War or Pragmatic Coexistence in Outremer? (Teacher Answer Key)",
+      "tableCols": [
+        "Audit Lens",
+        "The Traditional View (1950s)",
+        "The Modern View (2014)"
+      ],
+      "tableRows": [
+        [
+          "Evidence Supporting View",
+          "1187 Battle of Hattin and Richard I’s execution of 2,700 prisoners at Acre (1191) show fierce religious warfare.",
+          "Queen Melisende’s mixed court, Usama hunting with Frankish friends, Ibn Jubayr’s shared customs ports, and the 1192 Jaffa truce."
+        ],
+        [
+          "Evidence Omitted / Limits",
+          "Omits shared Acre markets, medical exchanges (Usama), Melisende’s mixed governance, and Saladin fighting Muslim rivals longer than Franks.",
+          "Truces never erased brutal massacres at Acre (1191) or Mamluk Baybars/Khalil’s sieges ending Outremer completely in 1291."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Factor Weighing",
+          "prompt": "Tick the two sharpest proofs that best settle this debate, then answer below:",
+          "answer": "Pairing Usama & Ibn Jubayr [4.2] with Hattin & Acre [4.3–4.4] shows Outremer combined long periods of trade and truces with bouts of brutal war."
+        },
+        {
+          "code": "Source",
+          "label": "Primary Witnesses • Ibn Jubayr (1184) & Luttrell Myth (Source D QR)",
+          "prompt": "How do Ibn Jubayr’s 1184 observations (above) and the invented Luttrell duel (QR) test Runciman’s claim of total hatred against Cobb’s view?",
+          "answer": "Ibn Jubayr shows real caravans and Arabic-speaking Christian customs clerks coexisting in wartime (backing Cobb over Runciman), while Luttrell later invented a chivalric duel that never occurred."
+        }
+      ]
+    },
+    "l5_mansa_musa_mali_timbuktu": {
+      "step1Heading": "Step 1 • Beyond the Gold Myth: Mansa Musa, Mali & Timbuktu (Teacher Answer Key)",
+      "tableCols": [
+        "Source Hotspot / Clue",
+        "Expected Annotation & Historical Meaning"
+      ],
+      "tableRows": [
+        [
+          "Gold nugget held aloft",
+          "Kings kept pure gold nuggets while miners kept dust—yet 1375 Mallorcan artists flattened Mali into a caricature of royal gold."
+        ],
+        [
+          "European crown & fleur-de-lis",
+          "Painted 35+ years after Musa’s death by an artist who never visited Mali, dressing him in European royal symbols."
+        ],
+        [
+          "Catalan inscription",
+          "Calls him the richest and noblest king of Guinea—reflecting Mediterranean amazement at his 1324–25 Cairo Hajj."
+        ],
+        [
+          "Domed Timbuktu cities",
+          "West Africans built Timbuktu’s sun-dried banco earthen mosques and housed thousands of manuscripts long before European stereotypes."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "voice_0",
+          "label": "voice_0",
+          "prompt": "",
+          "answer": "Borrowing silver at high interest for his return journey disproves viral '$400B infinite wealth' memes—his wealth came from real taxable trade and hospitality."
+        },
+        {
+          "code": "voice_1",
+          "label": "voice_1",
+          "prompt": "",
+          "answer": "Proven fact: Mali enforced strict justice and road security for travellers. Outsider bias: Ibn Battuta criticised Malian women’s cultural customs because they differed from Maghribi rules."
+        },
+        {
+          "code": "closing",
+          "label": "closing",
+          "prompt": "",
+          "answer": "Beyond gold, Sundiata’s united Manden law, salt-copper tax systems, banco mosques, Timbuktu’s scholarly manuscripts, and Djenné terracotta traditions reveal a deeply organised empire."
+        }
+      ]
+    },
+    "l6_connected_worlds_before_1500": {
+      "step1Heading": "Step 1 • On the Edge of the World? Connected Centres c. 1350–1500 (Teacher Answer Key)",
+      "tableCols": [
+        "Map Pin / Criterion",
+        "Expected Pupil Geography & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "Lisbon & Western Europe",
+          "Lisbon & W. Europe: On the western edge before 1500; Benin sent a royal ambassador here in 1485 on equal diplomatic terms."
+        ],
+        [
+          "Songhai & Timbuktu",
+          "Songhai & Timbuktu: Sonni Ali took Timbuktu (1468) and Djenné (1475); Askia Muhammad built courts and Sankoré scholarship."
+        ],
+        [
+          "Kingdom of Benin",
+          "Kingdom of Benin: Master brass casters, giant earthwork moats, controlled port duties in 'trade of equals'."
+        ],
+        [
+          "Kilwa (Swahili Coast)",
+          "Kilwa (Swahili Coast): Minted copper/silver coins and linked inland gold to Indian Ocean monsoon dhows."
+        ],
+        [
+          "Great Zimbabwe",
+          "Great Zimbabwe (c. 1250–1450): Laid nearly 1 million granite blocks without mortar; traded gold east via Kilwa."
+        ],
+        [
+          "Great Zimbabwe & Kilwa",
+          "Great Zimbabwe built 11m mortarless granite walls for 10k–18k people; Kilwa minted coins and traded gold for Chinese porcelain."
+        ],
+        [
+          "Songhai & Timbuktu",
+          "Sonni Ali’s Niger canoe fleet took Timbuktu (1468) & Djenné (1475); Askia Muhammad built judges, weights, and Sankoré colleges."
+        ],
+        [
+          "Kingdom of Benin & Europe",
+          "Benin cast intricate brass heads independently, sent an envoy to Lisbon (1485), and controlled ports using cowries, gold dust, and cloth."
+        ],
+        [
+          "Great Zimbabwe, Kilwa & Songhai",
+          "1m mortarless granite blocks at Great Zimbabwe (11m high); Sonni Ali’s Niger canoe fleet & Askia Muhammad’s Timbuktu judges."
+        ],
+        [
+          "Benin & Europe’s Outer Edge",
+          "Benin kings set port taxes, traded through royal ambassadors (1485), and used strong African currencies (cowries, copper, cloth)."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "Primary Voice & Map Tour • Oba Ozolua (1485) & Psalter vs Fra Mauro",
+          "prompt": "How do Oba Ozolua’s 1485 Lisbon embassy and moving from Jerusalem-centred maps (1265) to Fra Mauro (1450) prove the world had “multiple centres” before 1500?",
+          "answer": "Moving from Jerusalem-only 1265 maps to Fra Mauro’s global 1450 world map and equal 1485 Benin–Lisbon diplomacy proves power and knowledge belonged to multiple Afro-Eurasian centres before 1500."
+        }
+      ]
+    }
+  }
+}

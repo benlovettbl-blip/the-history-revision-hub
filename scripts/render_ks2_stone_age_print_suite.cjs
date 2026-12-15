@@ -787,198 +787,32 @@ function buildRetrievalCompanionHtml(unitData) {
 // ============================================================================
 function buildSchemeOfWorkHtml(unitData) {
   require('./components/resolve_unit_enquiries.cjs').normalizeUnitLessonEnquiries(unitData);
-  const lessons = unitData.lessons;
-  function renderLessonPairPage(idxA, idxB, pgNum) {
-    return `
-    <div class="sow-page">
-      <div class="sow-head">
-        <span>WALK-IN LESSON PLANS • ENQUIRIES ${idxA + 1} &amp; ${idxB + 1}</span>
-        <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
-      </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:4mm; justify-content:space-between;">
-        ${[idxA, idxB]
-          .map((i) => {
-            const l = lessons[i];
-            const tn = l.teacher_notes || {};
-            const objs = (tn.objectives || []).slice(0, 3);
-            return `
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #78350f; border-radius:6px; padding:3mm 3.8mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1.2mm; margin-bottom:1.5mm;">
-                  <strong style="font-size:9pt; color:#0f172a;">${escapeHtml(l.title)}</strong>
-                  <span style="font-size:7.4pt; font-weight:800; color:#78350f;">Textbook p.${i + 4} • Workbook pp.${3 + i * 2}–${4 + i * 2}</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8.3pt; color:#78350f; background:#fffbeb; padding:1.2mm 2.2mm; border-radius:4px; margin-bottom:1.8mm;">
-                  Key Enquiry: ${escapeHtml(l.enquiryQuestion)}
-                </div>
-                <div style="font-size:7.6pt; line-height:1.32; color:#1e293b; margin-bottom:1.8mm;">
-                  <strong>Subject Knowledge Primer:</strong> ${escapeHtml(tn.primer || '')}
-                </div>
-                <div style="font-size:7.5pt; line-height:1.28; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.5mm; margin-top:0.8mm;">
-                    ${objs.map((o) => `<li>${escapeHtml(o.objective || o)}</li>`).join('')}
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.5mm; font-size:7.3pt; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“${escapeHtml((((l.tasks || []).find((t) => t.type === 'big_question') || (l.tasks && l.tasks[2]) || {}).model_answer || ''))}”</em>
-              </div>
-            </div>`;
-          })
-          .join('')}
-      </div>
-      <div class="sow-foot">
-        <span>HistoryStep • Walk-In Primary Teacher Guide</span>
-        <span class="sow-pill">Page ${pgNum} of 6</span>
-      </div>
-    </div>`;
-  }
-
-  return `<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8">
-  <title>KS2 Stone Age to Iron Age • Walk-In Teacher Guide &amp; 6-Lesson Scheme of Work</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    @page { size: 210mm 297mm; margin: 0; }
-    body { background: #cbd5e1; font-family: 'Inter', sans-serif; color: #0f172a; display: flex; flex-direction: column; align-items: center; }
-    .screen-toolbar { width: 100%; background: #0f172a; color: #fff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f59e0b; position: sticky; top: 0; z-index: 50; }
-    .screen-toolbar a, .screen-toolbar button { background: #78350f; color: #fff; border: 1px solid #fbbf24; padding: 5px 12px; border-radius: 5px; font-size: 8.5pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px; }
-    .sow-page { width: 210mm; height: 297mm; max-height: 297mm; background: #fff; margin: 8mm auto; padding: 10mm 12mm; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; page-break-after: always; break-after: page; box-shadow: 0 8px 24px rgba(15,23,42,0.15); }
-    @media print { body { background: #fff; } .screen-toolbar { display: none !important; } .sow-page { margin: 0; box-shadow: none !important; } .sow-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; } }
-    .sow-head { display: flex; justify-content: space-between; border-bottom: 1.5px solid #78350f; padding-bottom: 1.8mm; margin-bottom: 2.5mm; font-size: 7.5pt; font-weight: 800; color: #78350f; text-transform: uppercase; }
-    .sow-foot { display: flex; justify-content: space-between; border-top: 1px solid #cbd5e1; padding-top: 1.8mm; margin-top: 2.5mm; font-size: 7.5pt; color: #64748b; font-weight: 600; }
-    .sow-pill { background: #78350f; color: #fff; padding: 1.5px 8px; border-radius: 3px; font-weight: 800; }
-    .panel { border: 1.2px solid #cbd5e1; border-left: 4px solid #78350f; border-radius: 5px; padding: 3.2mm 4mm; background: #f8fafc; }
-    .panel h3 { font-size: 9pt; font-weight: 800; margin-bottom: 1.2mm; color: #431407; }
-    .panel p, .panel li { font-size: 8pt; line-height: 1.38; color: #1e293b; }
-    .panel ul { padding-left: 4.5mm; }
-  </style>
-</head>
-<body>
-  <div class="screen-toolbar">
-    <div style="font-size:9pt;font-weight:700;">KS2 Stone Age to Iron Age • Walk-In Teacher Guide &amp; 6-Lesson SOW</div>
-    <div>
-      <a href="/?view=lessons&unit=ks2_stone_to_iron_age">← Back to Unit Hub</a>
-      <a href="/pdfs/ks2_stone_to_iron_age_scheme_of_work.pdf" download>⬇ Download PDF</a>
-      <button onclick="window.print()">🖨 Print Teacher Guide</button>
-    </div>
-  </div>
-
-  <!-- PAGE 1: OVERVIEW & UNIVERSAL SCAFFOLDING -->
-  <div class="sow-page">
-    <div style="background:linear-gradient(135deg,#292524 0%,#78350f 100%); color:#fff; border-radius:6px; padding:5mm 6mm; border-bottom:3px solid #f59e0b;">
-      <div style="font-size:7.6pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.08em;">Key Stage 2 Primary History • Prehistoric Britain</div>
-      <h1 style="font-family:'Cinzel',serif; font-size:15pt; margin:1.2mm 0;">STONE AGE TO IRON AGE: TEACHER GUIDE &amp; SOW</h1>
-      <p style="font-family:'Lora',serif; font-style:italic; font-size:9pt; color:#fef3c7;">Complete Walk-In Planning Pack • 6 Modular 3-Act Enquiries (c. 800,000 BC–AD 43) • 100% Commercially Cleared Sources</p>
-    </div>
-
-    <div class="panel">
-      <h3>1. Statutory National Curriculum Alignment &amp; Chronological Launchpad</h3>
-      <p>Fulfils the statutory DfE Key Stage 2 British history study: <em>“Changes in Britain from the Stone Age to the Iron Age”</em>—covering Palaeolithic/Mesolithic hunter-gatherers and Doggerland, Neolithic farming at Skara Brae, Stonehenge, Bronze Age smelting and the Amesbury Archer, Must Farm, and Iron Age hillforts at Maiden Castle right up to AD 43.</p>
-    </div>
-
-    <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
-      <h3>2. Universal Single-Tier Historian Scaffolding Across Key Stage 2</h3>
-      <ul>
-        <li><strong>Phonetic Vocabulary &amp; Clear Primary Prose:</strong> Every enquiry opens with phonetic <strong>Syllable Key Words</strong> so every pupil can pronounce and use specialist historical terms confidently.</li>
-        <li><strong>One Universal Scaffold for All Pupils:</strong> Every extended writing task provides <strong>1 universal Sentence Starter</strong> and <strong>1 Historian Word Bank</strong>, paired with an aspirational <strong>Model Historian Answer (WAGOLL)</strong> for whole-class feedback.</li>
-      </ul>
-    </div>
-
-    <div class="panel" style="border-left-color:#b45309; background:#fffbeb;">
-      <h3>3. Complete Print &amp; Digital Classroom Suite</h3>
-      <ul>
-        <li><strong>16-Page Illustrated Classroom Textbook:</strong> Reusable illustrated reading book (4 folded A3 sheets).</li>
-        <li><strong>16-Page Master Pupil Workbook OR 6 Standalone 2-Page A4 Worksheets:</strong> Generous primary ruled lines.</li>
-        <li><strong>4-Page Retrieval Companion (24 Questions) + Interactive Chronology Slider &amp; Oracy Arena.</strong></li>
-      </ul>
-    </div>
-
-    <div class="sow-foot">
-      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
-      <span class="sow-pill">Page 1 of 6</span>
-    </div>
-  </div>
-
-  <!-- PAGE 2: 6-ENQUIRY SEQUENCE AT A GLANCE -->
-  <div class="sow-page">
-    <div class="sow-head">
-      <span>6-ENQUIRY SEQUENCE AT A GLANCE</span>
-      <span>CHRONOLOGICAL &amp; REPROGRAPHICS MAP</span>
-    </div>
-    <table style="width:100%; border-collapse:collapse; font-size:8.2pt; flex:1;">
-      <thead>
-        <tr style="background:#0f172a; color:#fff;">
-          <th style="padding:2.5mm; text-align:left; width:14mm;">No.</th>
-          <th style="padding:2.5mm; text-align:left; width:28mm;">Period</th>
-          <th style="padding:2.5mm; text-align:left; width:48mm;">Enquiry Title</th>
-          <th style="padding:2.5mm; text-align:left;">Central Enquiry Question</th>
-          <th style="padding:2.5mm; text-align:left; width:36mm;">Print Pages</th>
-        </tr>
-      </thead>
-      <tbody>
-        ${lessons
-          .map(
-            (l, i) => `
-          <tr style="border-bottom:1px solid #cbd5e1; background:${i % 2 === 0 ? '#fff' : '#f8fafc'};">
-            <td style="padding:2.8mm;"><strong>L0${i + 1}</strong></td>
-            <td style="padding:2.8mm;">${['c.800k–4000 BC', 'c.4000–2500 BC', 'c.3000–2200 BC', 'c.2500–1200 BC', 'c.1200–800 BC', 'c.800 BC–AD 43'][i]}</td>
-            <td style="padding:2.8mm;"><strong>${escapeHtml(l.title.replace(/^Enquiry\s*\d+:\s*/i, ''))}</strong></td>
-            <td style="padding:2.8mm;">${escapeHtml(l.enquiryQuestion)}</td>
-            <td style="padding:2.8mm;">TB p.${i + 4} • WB pp.${3 + i * 2}–${4 + i * 2}</td>
-          </tr>`
-          )
-          .join('')}
-      </tbody>
-    </table>
-    <div class="sow-foot">
-      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
-      <span class="sow-pill">Page 2 of 6</span>
-    </div>
-  </div>
-
-  ${renderLessonPairPage(0, 1, 3)}
-  ${renderLessonPairPage(2, 3, 4)}
-  ${renderLessonPairPage(4, 5, 5)}
-
-  <!-- PAGE 6: QUICK-CHECK CHRONOLOGY & FINALE MARKING KEY -->
-  <div class="sow-page">
-    <div class="sow-head">
-      <span>MASTER WORKSHEET CHRONOLOGY &amp; VOCABULARY KEY</span>
-      <span>FAST CLASSROOM MARKING CRIB</span>
-    </div>
-    <div style="flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:3mm;">
-      <div class="panel">
-        <h3>Task 2 Chronology Challenge Correct Numbering (1 = Earliest, 4 = Latest)</h3>
-        <ul>
-          <li><strong>Lesson 1:</strong> [3] Star Carr c.9000 BC • [1] Happisburgh c.850,000 BC • [4] Doggerland floods c.6500 BC • [2] Creswell caves c.40,000–12,000 BC</li>
-          <li><strong>Lesson 2:</strong> [4] Storm uncovers Skara Brae AD 1850 • [1] First farmers c.4000 BC • [3] Skara Brae built c.3100 BC • [2] West Kennet Long Barrow c.3650 BC</li>
-          <li><strong>Lesson 3:</strong> [2] Bluestones &amp; sarsens c.2500 BC • [1] Chalk henge ditch c.3000 BC • [4] RAF aerial photo AD 1928 • [3] Durrington feasts c.2500–2400 BC</li>
-          <li><strong>Lesson 4:</strong> [4] Amesbury Archer excavated AD 2002 • [1] Bell Beakers arrive c.2450 BC • [3] Great Orme &amp; Mold Gold Cape c.1900–1600 BC • [2] Archer buried c.2300 BC</li>
-          <li><strong>Lesson 5:</strong> [4] Must Farm dig AD 2015–16 • [1] Dover Boat c.1550 BC • [3] Must Farm fire c.850 BC • [2] Flag Fen causeway c.1300–900 BC</li>
-          <li><strong>Lesson 6:</strong> [4] Roman invasion AD 43 • [1] Iron smelting c.800 BC • [3] Snettisham torcs &amp; coins c.150–50 BC • [2] Maiden Castle expanded c.450–100 BC</li>
-        </ul>
-      </div>
-      <div class="panel" style="border-left-color:#1d4ed8; background:#eff6ff;">
-        <h3>Workbook Page 15 Finale A • Three Prehistoric Ages Decoder Key</h3>
-        <p><strong>1. Doggerland &amp; Star Carr</strong> = Mesolithic Stone Age &nbsp;&bull;&nbsp; <strong>2. Skara Brae &amp; Stonehenge</strong> = Neolithic Stone Age &nbsp;&bull;&nbsp; <strong>3. Amesbury Archer &amp; Must Farm</strong> = Bronze Age &nbsp;&bull;&nbsp; <strong>4. Maiden Castle &amp; Gold Torcs</strong> = Iron Age</p>
-      </div>
-      <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
-        <h3>Commercial Copyright &amp; Provenance Assurance</h3>
-        <p>Every visual plate in <em>Stone Age to Iron Age Britain</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, and original HistoryStep Natural Earth Cartography). Full accession credits appear in <code>ks2_stone_to_iron_age_source_bibliography.pdf</code>.</p>
-      </div>
-    </div>
-    <div class="sow-foot">
-      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
-      <span class="sow-pill">Page 6 of 6</span>
-    </div>
-  </div>
-</body>
-</html>`;
+  const { renderKs2WalkInGuideHtml } = require('./components/render_ks2_nqt_sow_template.cjs');
+  return renderKs2WalkInGuideHtml({
+    unitId: 'ks2_stone_to_iron_age',
+    shortTitle: 'Stone Age to Iron Age',
+    bannerEyebrow: 'Key Stage 2 Primary History • Prehistoric Britain',
+    bannerTitle: 'STONE AGE TO IRON AGE: TEACHER GUIDE & SOW',
+    bannerSubtitle: 'Complete Walk-In Planning Pack • 6 Modular 3-Act Enquiries (c. 800,000 BC–AD 43) • 100% Commercially Cleared Sources',
+    themePrimary: '#78350f',
+    themeDark: '#292524',
+    themeAccent: '#f59e0b',
+    ncHeading: '1. Statutory National Curriculum Alignment & Chronological Launchpad',
+    ncBodyHtml: 'Fulfils the statutory DfE Key Stage 2 British history study: <em>“Changes in Britain from the Stone Age to the Iron Age”</em>—covering Palaeolithic/Mesolithic hunter-gatherers and Doggerland, Neolithic farming at Skara Brae, Stonehenge, Bronze Age smelting and the Amesbury Archer, Must Farm, and Iron Age hillforts at Maiden Castle right up to AD 43.',
+    periods: ['c.800k–4000 BC', 'c.4000–2500 BC', 'c.3000–2200 BC', 'c.2500–1200 BC', 'c.1200–800 BC', 'c.800 BC–AD 43'],
+    lessons: unitData.lessons,
+    chronoListHtml: `
+      <li><strong>Lesson 1:</strong> [3] Star Carr c.9000 BC • [1] Happisburgh c.850,000 BC • [4] Doggerland floods c.6500 BC • [2] Creswell caves c.40,000–12,000 BC</li>
+      <li><strong>Lesson 2:</strong> [4] Storm uncovers Skara Brae AD 1850 • [1] First farmers c.4000 BC • [3] Skara Brae built c.3100 BC • [2] West Kennet Long Barrow c.3650 BC</li>
+      <li><strong>Lesson 3:</strong> [2] Bluestones &amp; sarsens c.2500 BC • [1] Chalk henge ditch c.3000 BC • [4] RAF aerial photo AD 1928 • [3] Durrington feasts c.2500–2400 BC</li>
+      <li><strong>Lesson 4:</strong> [4] Amesbury Archer excavated AD 2002 • [1] Bell Beakers arrive c.2450 BC • [3] Great Orme &amp; Mold Gold Cape c.1900–1600 BC • [2] Archer buried c.2300 BC</li>
+      <li><strong>Lesson 5:</strong> [4] Must Farm dig AD 2015–16 • [1] Dover Boat c.1550 BC • [3] Must Farm fire c.850 BC • [2] Flag Fen causeway c.1300–900 BC</li>
+      <li><strong>Lesson 6:</strong> [4] Roman invasion AD 43 • [1] Iron smelting c.800 BC • [3] Snettisham torcs &amp; coins c.150–50 BC • [2] Maiden Castle expanded c.450–100 BC</li>
+    `,
+    finaleHeading: 'Workbook Page 15 Finale A • Three Prehistoric Ages Decoder Key',
+    finaleBodyHtml: '<strong>1. Doggerland &amp; Star Carr</strong> = Mesolithic Stone Age &nbsp;&bull;&nbsp; <strong>2. Skara Brae &amp; Stonehenge</strong> = Neolithic Stone Age &nbsp;&bull;&nbsp; <strong>3. Amesbury Archer &amp; Must Farm</strong> = Bronze Age &nbsp;&bull;&nbsp; <strong>4. Maiden Castle &amp; Gold Torcs</strong> = Iron Age',
+    provenanceHtml: 'Every visual plate in <em>Stone Age to Iron Age Britain</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, and original HistoryStep Natural Earth Cartography). Full accession credits appear in <code>ks2_stone_to_iron_age_source_bibliography.pdf</code>.',
+  });
 }
 
 // ============================================================================
@@ -1066,6 +900,12 @@ async function auditAndPrintPdf(browser, htmlContent, htmlPaths, pdfPaths, pageS
       });
       const calibrated = await page.content();
       for (const hp of htmlPaths) fs.writeFileSync(hp, calibrated, 'utf8');
+    } else if (pageSelector === '.sow-page') {
+      await page.evaluate(() => {
+        if (typeof window.__autoFitSowPages === 'function') window.__autoFitSowPages();
+      });
+      const calibrated = await page.content();
+      for (const hp of htmlPaths) fs.writeFileSync(hp, calibrated, 'utf8');
     }
     const overflows = await page.evaluate((sel) => {
       const els = [...document.querySelectorAll(sel)];
@@ -1107,8 +947,20 @@ async function main() {
   const buildAll = process.argv.includes('--all');
   const textbookOnly = process.argv.includes('--textbook-only');
   const worksheetsOnly = process.argv.includes('--worksheets-only');
+  const sowOnly = process.argv.includes('--sow-only');
   const streamA = process.argv.includes('--stream-a');
   try {
+    if (sowOnly && !streamA) {
+      console.log('🖨️  Compiling 6-Page Walk-In Primary Teacher Guide & SOW (ks2_stone_to_iron_age)...');
+      await auditAndPrintPdf(
+        browser,
+        buildSchemeOfWorkHtml(unitData),
+        [path.join(PUB_UNIT_DIR, 'ks2_stone_to_iron_age_scheme_of_work.html'), path.join(SRC_UNIT_DIR, 'ks2_stone_to_iron_age_scheme_of_work.html')],
+        [path.join(PUB_PDF_DIR, 'ks2_stone_to_iron_age_scheme_of_work.pdf'), path.join(PUB_STONE_PDF_DIR, 'ks2_stone_to_iron_age_scheme_of_work.pdf')],
+        '.sow-page'
+      );
+      return;
+    }
     exportUnitTask3Svgs('ks2_stone_to_iron_age');
     if ((buildAll || textbookOnly) && !streamA) {
       console.log('🖨️  1/6 Compiling 16-Page Illustrated Classroom Textbook (v4)...');

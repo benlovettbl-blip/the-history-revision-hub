@@ -1,0 +1,211 @@
+{
+  "unitId": "industrialisation_and_empire",
+  "version": "1.0",
+  "lessons": {
+    "lesson_1": {
+      "step1Heading": "Step 1 • How Did Steam, Coal & Funtley Iron Break Britain’s Bottleneck? (Teacher Answer Key)",
+      "tableCols": [
+        "Turning Point / Band",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1. 1750: Oak Shortage & Brittle Pig Iron",
+          "Charcoal ironworks stripped oak needed for Royal Navy ships; coal sulphur made pig iron brittle, forcing 50,000 tons of Swedish imports yearly."
+        ],
+        [
+          "2. 1769–1781: Watt’s Rotary Steam",
+          "Watt’s separate condenser cut fuel waste and his 1781 rotary motion let steam engines power mills and ironworks anywhere coal could go."
+        ],
+        [
+          "3. 1775–1784: Cort’s Funtley Ironworks",
+          "Cort’s arched brick furnace bounced coal heat without smoke poisoning the iron, while 1783 grooved rollers squeezed out slag 15× faster than hammers."
+        ],
+        [
+          "4. 1787: Portsmouth Admiralty Trials",
+          "Portsmouth Dockyard smiths twisted and hammered Cort’s bars in 1787, proving British wrought iron tougher than Swedish imports for Navy anchors."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check",
+          "prompt": "What If Check: Suppose James Watt perfected rotary steam engines, yet Henry Cort never solved coal-smelted pig iron — what would still hold back British industry and the Royal Navy?",
+          "answer": "Without Cort solving brittle pig iron, steam-powered factories and Navy shipyards would still have lacked strong British wrought iron and depended on Swedish imports."
+        },
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Verdict: Which turning point mattered most in breaking Britain’s iron crisis, and why?",
+          "answer": "Cort’s puddling and rollers directly ended brittle iron and armed the Navy, yet Watt’s rotary steam powered the bellows and rolling mills—both interlocked."
+        },
+        {
+          "code": "Source",
+          "label": "Primary Source • Henry Cort Patent Specification (1783–84)",
+          "prompt": "How did Henry Cort’s Funtley puddling furnace and grooved rollers turn brittle coal-smelted pig iron into strong bar iron without dirty coal smoke touching the metal?",
+          "answer": "The arched brick roof reflected pure heat downward while the bridge wall stopped sulphurous coal ash and smoke from contaminating the molten metal."
+        }
+      ]
+    },
+    "lesson_2": {
+      "step1Heading": "Step 1 • How Did Steam Mills Reshape Daily Work — and How Far Did 1833 Help? (Teacher Answer Key)",
+      "tableCols": [
+        "Working Life",
+        "Rural Cottage Handloom",
+        "Steam Mill (Pre-1833)",
+        "1833 Factory Act Limits"
+      ],
+      "tableRows": [
+        [
+          "Hours & Control",
+          "Families worked in cottages and controlled their own hours, pace, and breaks.",
+          "5 am mill bells, 14–16 hour locked shifts in 80°F heat, zero control over pace.",
+          "Banned under-9s; capped 9–13s at 8 hours plus 2 hrs schooling, yet 14–18s worked 12 hrs and only 4 inspectors covered 4,000 mills."
+        ],
+        [
+          "Daily Risks & Fines",
+          "No steam gearing or fines, though cheap mill cloth ruined cottage pay and forced migration.",
+          "Byssinosis dust disease, fines for talking/lateness, children crushed/scalped under moving mules, beaten with straps.",
+          "Improved child hours where enforced, yet unguarded machines, dust, and faked age certificates kept risks high."
+        ],
+        [
+          "Who Held Power?",
+          "Independent parents set household pace until steam competition crushed handloom prices.",
+          "Mill owners and overlookers held total power over workers and unprotected parish apprentices.",
+          "Parliament and 4 full-time inspectors gained legal power to enter mills, though owners still resisted enforcement."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "Step 2 • Sadler Committee Testimony (4 June 1832) & Mill Tour",
+          "prompt": "Underline two phrases showing fear of the factory clock, then explain why four inspectors across four thousand mills could not end mill abuse overnight:",
+          "answer": "'Apprehension of that was so great' and 'used to run, and cry all the way' show clock terror; four inspectors across 4,000 mills could rarely check remote mills or stop false age claims."
+        }
+      ]
+    },
+    "lesson_3": {
+      "step1Heading": "Step 1 • Did Industrial Growth Make Victorian Towns Unlivable Before 1858? (Teacher Answer Key)",
+      "tableCols": [
+        "Stage & Turning Point",
+        "Expected Plot Score & Justification"
+      ],
+      "tableRows": [
+        [
+          "1800s Back-to-Back • Back-to-Back Courts",
+          "Score ~5: Cramped windowless back-to-backs and damp cellars bred constant illness."
+        ],
+        [
+          "1820s Shared Privies",
+          "Score ~7: Overflowing dunghills seeped directly into street drinking wells."
+        ],
+        [
+          "1831 Cholera Arrives",
+          "Score ~9: Fast fatal outbreaks crossed into rich districts, terrifying ratepayers."
+        ],
+        [
+          "1842 Chadwick Report",
+          "Score ~8: Hard evidence proved filth caused poverty and disease, though action stalled."
+        ],
+        [
+          "1858–65 Great Stink • Great Stink & Sewers",
+          "Score 10 (Turning Point): Great Stink finally broke laissez-faire; MPs voted £3m in 18 days for Bazalgette’s sewers."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Q1",
+          "prompt": "",
+          "answer": "Dozens shared one unlined privy and landlords skipped waste carting, so rain washed raw human sewage through loose soil straight into drinking wells."
+        },
+        {
+          "code": "Q2",
+          "label": "Q2",
+          "prompt": "",
+          "answer": "Rich leaders ignored poor St Giles residents in 1849, whereas the July 1858 Great Stink choked MPs inside Westminster itself, triggering £3m in 18 days."
+        }
+      ]
+    },
+    "lesson_4": {
+      "step1Heading": "Step 1 • Mapping Popular Protest From Northern Looms to Southern Villages (Teacher Answer Key)",
+      "tableCols": [
+        "Map Pin / Criterion",
+        "Expected Pupil Geography & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "Manchester — Peterloo (1819)",
+          "Manchester (St Peter’s Field, Aug 1819): Yeomanry cavalry charged 60,000 peaceful protesters, killing 18 and injuring 600+."
+        ],
+        [
+          "Nottingham & Yorkshire — Luddites (1811–16)",
+          "Nottingham & Yorkshire (1811–16): Masked Luddites smashed looms of pay-cutting bosses until 12,000 troops and the 1812 Frame-Breaking Act crushed them."
+        ],
+        [
+          "Hampshire & Winchester (1830 Swing)",
+          "Winchester, Hampshire (Dec 1830): Special Assize tried 300 farmworkers; 19-year-old Henry Cook was hanged and 400+ transported."
+        ],
+        [
+          "Tolpuddle, Dorset (1834)",
+          "Tolpuddle (Feb 1834): Six farmworkers convicted under a 1797 secret oaths law and sentenced to 7 years’ transportation."
+        ],
+        [
+          "Portsmouth Quays (Convict Hulks)",
+          "Portsmouth Harbour: Convict hulks held Hampshire Swing prisoners and Loveless’s companions before sailing to Australia."
+        ],
+        [
+          "London (1834 Union March)",
+          "London (1834–36): 100,000-strong march and 800,000-signature petition won full royal pardons for the Tolpuddle Martyrs in 1836."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Q1",
+          "prompt": "",
+          "answer": "'We have injured no man’s... property' and 'violated no just law'—unlike Captain Swing arsonists smashing threshing machines and burning hayricks, Tolpuddle used peaceful unionism."
+        },
+        {
+          "code": "Q2",
+          "label": "Q2",
+          "prompt": "",
+          "answer": "At Winchester (1830), courts hanged Henry Cook and transported hundreds to crush rural revolt; by 1836, 100,000 London marchers and 800,000 signatures forced royal pardons for Tolpuddle."
+        }
+      ]
+    },
+    "lesson_5": {
+      "step1Heading": "Step 1 • Was British Democracy Won From Below or Granted From Above? (Teacher Answer Key)",
+      "tableCols": [
+        "Audit Lens",
+        "View A • Pressure From Below",
+        "View B • Elite Self-Preservation"
+      ],
+      "tableRows": [
+        [
+          "Core Claim",
+          "Bristol riots burned Queen Square and Francis Place’s May 1832 gold run panicked banks—forcing Tory Lords to retreat.",
+          "King William IV threatened to create Whig peers so elites could pass controlled reform and prevent a French-style revolution."
+        ],
+        [
+          "Tone & Loaded Words",
+          "Closed 56 rotten boroughs (Old Sarum) and gave MPs to Manchester, Birmingham & Leeds, yet workers shouted 'Great Betrayal'.",
+          "Whigs kept a strict £10 householder rule, letting middle-class factory owners vote while locking out manual labourers."
+        ],
+        [
+          "Facts Omitted",
+          "Chartism’s Six Points (1838) and three mass petitions normalised working-class political organisation until 5 of 6 points became law.",
+          "MPs rejected Chartist petitions three times; elites only granted the Secret Ballot under Gladstone’s 1872 Act once urban men won votes in 1867."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "Step 2 • Source E: Britain’s First Secret Ballot Box (Pontefract, August 1872)",
+          "prompt": "Why was replacing shouted open hustings with a private wax-sealed booth in 1872 just as vital as winning the right to vote?",
+          "answer": "Before 1872, landlords with rent books and bosses watched men shout votes aloud; Pontefract’s wax-sealed booth ended eviction, sacking, and bribery."
+        }
+      ]
+    }
+  }
+}

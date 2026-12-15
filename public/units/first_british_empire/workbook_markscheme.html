@@ -8,40 +8,61 @@
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #991b1b 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #991b1b 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #991b1b; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #991b1b; border-radius: 5px; padding: 7px 10px; margin-bottom: 7px; font-size: 0.80rem; line-height: 1.46; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #991b1b; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #991b1b; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
     .recto-q-answer:last-child { margin-bottom: 0; }
-    .recto-q-head { margin-bottom: 4px; color: #0f172a; }
-    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
     .recto-q-prompt { color: #475569; font-weight: 600; }
     .recto-q-body { color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .key-ans-tag { display: inline-block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #991b1b; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -51,42 +72,114 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Year 8 Teacher Copy &amp; Tiered WAGOLLs
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 8 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          The First British Empire (1600–1838) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        The First British Empire (1600–1838) — Pupil Workbook Teacher Copy
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">Year 8 &bull; 7 Enquiries</span>
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 8 &bull; 7 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">The East India Company &amp; Mughal Bengal (1600–1757)</td>
+          <td>218 London merchants pooled <strong>£68,000</strong> → funded armed galleons without risking royal money</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">The Transatlantic Slave Trade, Middle Passage &amp; The Zong Trial (1619–1783)</td>
+          <td>Ships left Liverpool and Bristol with guns, brass pans, iron bars, and textiles for West Africa</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Plantation Reality, Queen Nanny &amp; Maroon Resistance (1655–1740)</td>
+          <td>Oliver Cromwell&#39;s <strong>1655</strong> Western Design fleet seized Jamaica from Spain → shattered Spanish control</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">The Thirteen Colonies, The Proclamation of 1763 &amp; The Boston Tea Party (1763–1773)</td>
+          <td>Winning the Seven Years&#39; War in <strong>1763</strong> left Britain <strong>£133m</strong> in debt → London sought cheaper defence</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">The American Revolution, 1776 Declaration &amp; The Black Loyalists (1775–1783)</td>
+          <td>Redcoats marched for Concord weapon stores on <strong>19 April 1775</strong> → a shot on Lexington Green started war</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
+          <td style="width: 34%; font-weight: 700;">The Haitian Revolution &amp; The 1807 Abolition Act (1787–1807)</td>
+          <td>Twelve campaigners including Granville Sharp and Thomas Clarkson formed the Abolition Society in <strong>May 1787</strong></td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
+          <td style="width: 34%; font-weight: 700;">From 1807 to Emancipation: Resistance, 1833 &amp; The £20m Price Tag (1807–1838)</td>
+          <td><strong>West Africa Squadron</strong> ships like HMS Black Joke chased illegal slavers and freed <strong>160,000</strong> captives</td>
+        </tr></tbody>
+        </table>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Lesson Notes checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        <div class="clue-box cf-compact-box" style="margin-bottom: calc(8px * var(--p1-s, 1));"><strong>Printed Centrefold / Visual Spreads:</strong> <strong>p. 10</strong> Look → Listen → Annotate: Roaring River Estate, Jamaica (1778) &bull; <strong>p. 11</strong> Look → Listen → Compare: Destruction of Roehampton Estate (1832)</div>
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; The First British Empire (1600–1838) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–3</span>
         <span class="spec-pill">Enquiry 1 of 7 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 1: The East India Company &amp; Mughal Bengal (1600–1757)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did a London trading company seize military control of Mughal Bengal?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -98,51 +191,53 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1600–1615</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Queen Elizabeth I grant London merchants a charter in 1600?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>218 London merchants pooled £68,000 → funded armed galleons without risking royal money</li><li>Elizabeth I granted an exclusive monopoly → no rival English ships could legally trade in Asia</li><li>Captain James Lancaster brought back pepper and cotton → delivered over 300% profit</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1600–1615</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Queen Elizabeth I grant London merchants a charter in 1600?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>218 London merchants pooled <strong>£68,000</strong> → funded armed galleons without risking royal money</li><li>Elizabeth I granted an exclusive <strong>monopoly</strong> → no rival English ships could legally trade in Asia</li><li>Captain James Lancaster brought back pepper and cotton → delivered over 300% profit</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1615–1700</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the East India Company build armed coastal forts in India?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Ambassador Sir Thomas Roe bowed to Emperor Jahangir → won permission to trade at Surat</li><li>Walled coastal warehouses called factories grew into armed forts at Surat, Madras, Bombay, and Calcutta</li><li>Company bosses hired and trained local Indian soldiers called sepoys → turned depots into fortresses</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1615–1700</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the East India Company build armed coastal forts in India?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Ambassador Sir Thomas Roe bowed to Emperor Jahangir → won permission to trade at Surat</li><li>Walled coastal warehouses called factories grew into armed forts at Surat, Madras, Bombay, and Calcutta</li><li>Company bosses hired and trained local Indian soldiers called sepoys → turned depots into fortresses</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1756</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Nawab Siraj ud-Daulah march 50,000 soldiers on Calcutta?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>British traders mounted heavy cannons at Fort William without permission → defied Bengal&#39;s ruler</li><li>Nawab Siraj ud-Daulah marched 50,000 soldiers on Calcutta → captured Fort William in three days</li><li>Company writers exaggerated Black Hole guardroom deaths → stirred up London calls for conquest</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1756</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Nawab Siraj ud-Daulah march 50,000 soldiers on Calcutta?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>British traders mounted heavy cannons at Fort William without permission → defied Bengal&#39;s ruler</li><li><strong>Nawab</strong> Siraj ud-Daulah marched <strong>50,000</strong> soldiers on Calcutta → captured Fort William in three days</li><li>Company writers exaggerated Black Hole guardroom deaths → stirred up London calls for conquest</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">June 1757</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Robert Clive’s secret bribes win the Battle of Plassey?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Outnumbered Robert Clive bribed Siraj&#39;s chief general Mir Jafar with the Nawab&#39;s throne</li><li>Tarpaulins kept British gunpowder dry during midday rain → Siraj&#39;s uncovered powder turned to mud</li><li>Mir Jafar kept his troops motionless on 23 June 1757 → dry British cannons won Plassey</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">June 1757</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Robert Clive’s secret bribes win the Battle of Plassey?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Outnumbered Robert Clive bribed Siraj&#39;s chief general Mir Jafar with the <strong>Nawab</strong>&#39;s throne</li><li>Tarpaulins kept British gunpowder dry during midday rain → Siraj&#39;s uncovered powder turned to mud</li><li>Mir Jafar kept his troops motionless on <strong>23 June 1757</strong> → dry British cannons won Plassey</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1765–1770</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1765 Diwani turn the Company into Bengal’s tax ruler?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After winning at Buxar, Clive met Emperor Shah Alam II in 1765 → gained the Diwani</li><li>The Diwani let a London trading firm collect land taxes across Bengal, Bihar, and Orissa</li><li>Stripping tax from drought-hit villages triggered the 1770 Bengal famine → ten million people starved</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1765–1770</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1765 Diwani turn the Company into Bengal’s tax ruler?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After winning at Buxar, Clive met Emperor Shah Alam II in <strong>1765</strong> → gained the <strong>Diwani</strong></li><li>The <strong>Diwani</strong> let a London trading firm collect land taxes across Bengal, Bihar, and Orissa</li><li>Stripping tax from drought-hit villages triggered the <strong>1770</strong> Bengal famine → ten million people starved</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 3 &bull; Right-Page Enquiry Task Guide &bull; How Did a London Trading Company Seize Control of Bengal?</span>
-        <span class="tariff-chip">CAUSATION MAP &bull; Full Answer Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 3 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">CAUSATION MAP</span>
+        </div>
+        <div class="stem-line">Make notes around these three turning points, draw causal arrows, and connect them to Ghulam Husain Khan’s 1781 chronicle.</div>
       </div>
-      <div class="stem-line">Make notes around these three turning points, draw causal arrows, and connect them to Ghulam Husain Khan’s 1781 chronicle.</div>
       
-      <div style="font-size: 0.76rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 4px 0 4px 0;">Step 1 • Causation Web — Expected Pupil Notes &amp; Causal Arrows</div>
-      <table class="level-table" style="margin-top: 2px; margin-bottom: 8px;">
-        <thead><tr><th style="width: 24%;">Turning Point</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
+      <div class="step1-caption">Step 1 • Causation Web — Expected Pupil Notes &amp; Causal Arrows</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Turning Point</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
         <tbody>
-          <tr><td style="font-weight: 700;">1600–1700 • Royal Charter &amp; Coastal Factories</td><td>218 London merchants pooled £68,000 under Elizabeth I’s 1600 monopoly; Sir Thomas Roe won Emperor Jahangir’s permission to trade at Surat (1615). Walled coastal warehouses (‘factories’) at Surat, Madras, Bombay, and Calcutta hired local Indian sepoys, turning trading posts into armed fortresses.</td></tr>
-<tr><td style="font-weight: 700;">1707–1756 • Mughal Decline &amp; Calcutta Clash</td><td>After Mughal central power fractured from 1707, regional Nawabs ruled Bengal. British traders mounted heavy cannons at Fort William without permission; Nawab Siraj ud-Daulah marched 50,000 troops on Calcutta (1756), and exaggerated London reports of the Black Hole sparked demands for conquest.</td></tr>
-<tr><td style="font-weight: 700;">1757–1765 • Plassey Betrayal &amp; 1765 Diwani</td><td>At Plassey (23 June 1757), outnumbered Robert Clive bribed Siraj’s general Mir Jafar to stay motionless while tarpaulins kept British gunpowder dry. After Buxar, Emperor Shah Alam II granted the 1765 Diwani—letting a London trading company collect Bengal’s land taxes.</td></tr>
+          <tr><td style="font-weight: 700;">1600–1700 • Royal Charter &amp; Coastal Factories</td><td>218 London merchants pooled <strong>£68,000</strong> under Elizabeth I’s <strong>1600</strong> monopoly; Sir Thomas Roe won Emperor Jahangir’s permission to trade at Surat (<strong>1615</strong>). Walled coastal warehouses (‘factories’) at Surat, Madras, Bombay, and Calcutta hired local Indian sepoys, turning trading posts into armed fortresses.</td></tr>
+<tr><td style="font-weight: 700;">1707–1756 • Mughal Decline &amp; Calcutta Clash</td><td>After Mughal central power fractured from <strong>1707</strong>, regional Nawabs ruled Bengal. British traders mounted heavy cannons at Fort William without permission; Nawab Siraj ud-Daulah marched <strong>50,000</strong> troops on Calcutta (<strong>1756</strong>), and exaggerated London reports of the Black Hole sparked demands for conquest.</td></tr>
+<tr><td style="font-weight: 700;">1757–1765 • Plassey Betrayal &amp; 1765 Diwani</td><td>At Plassey (<strong>23 June 1757</strong>), outnumbered Robert Clive bribed Siraj’s general Mir Jafar to stay motionless while tarpaulins kept British gunpowder dry. After Buxar, Emperor Shah Alam II granted the <strong>1765</strong> <strong>Diwani</strong>—letting a London trading company collect Bengal’s land taxes.</td></tr>
         </tbody>
       </table>
       
@@ -152,7 +247,7 @@
           <strong>Counterfactual Check (Remove Mughal Decline After 1707)</strong>
           <span class="recto-q-prompt">&mdash; Remove Mughal decline after 1707. Could Clive’s small force have seized Bengal anyway?</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> No. In 1615, Emperor Jahangir’s Mughal Empire was far too powerful for English traders, who had to bow politely for a single Surat trading post. Without post-1707 political fracturing and internal rivals like Mir Jafar willing to betray Siraj ud-Daulah, Clive’s small Company force could never have conquered Bengal.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>No. In <strong>1615</strong>, Emperor Jahangir’s Mughal Empire was far too powerful for English traders, who had to bow politely for a single Surat trading post. Without post-<strong>1707</strong> political fracturing and internal rivals like Mir Jafar willing to betray Siraj ud-Daulah, Clive’s small Company force could never have conquered Bengal.</div>
       </div>
 
       <div class="recto-q-answer">
@@ -161,7 +256,7 @@
           <strong>My Core Argument (Weighing Turning Points)</strong>
           <span class="recto-q-prompt">&mdash; Which single turning point mattered most in seizing Bengal, and how did it depend on another?</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> The 1757 Plassey betrayal and 1765 Diwani were the decisive takeover moments, turning traders into tax-collecting rulers. However, both depended on earlier coastal fortifications (sepoys at armed factories) and post-1707 Mughal decline, which created the political opening Clive exploited.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The <strong>1757</strong> Plassey betrayal and <strong>1765</strong> Diwani were the decisive takeover moments, turning traders into tax-collecting rulers. However, both depended on earlier coastal fortifications (sepoys at armed factories) and post-<strong>1707</strong> Mughal decline, which created the political opening Clive exploited.</div>
       </div>
 
       <div class="recto-q-answer">
@@ -170,16 +265,18 @@
           <strong>Ghulam Husain Khan (1781) &amp; 1765 Diwani Tour</strong>
           <span class="recto-q-prompt">&mdash; How does Ghulam Husain Khan explain why East India Company tax rule after 1765 felt so different from earlier Mughal rule?</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> Ghulam Husain Khan describes the British as ‘quite alien’ in customs and ‘strangers to the methods of raising tribute’. Unlike local Mughal rulers who understood harvests and village limits, the foreign Company stripped fixed land taxes even from drought-hit villages—helping trigger the 1770 Bengal famine.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Ghulam Husain Khan describes the British as ‘quite alien’ in customs and ‘strangers to the methods of raising tribute’. Unlike local Mughal rulers who understood harvests and village limits, the foreign Company stripped fixed land taxes even from drought-hit villages—helping trigger the <strong>1770</strong> Bengal famine.</div>
       </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Causal Explanation (Claim → Evidence → Link)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Causal Explanation (Claim → Evidence → Link)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why a private London trading company seized political and military control of Bengal between 1600 and 1765.</div>
         </div>
-        <div class="stem-line">Explain why a private London trading company seized political and military control of Bengal between 1600 and 1765.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -214,21 +311,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did the Mughal Emperor permit English merchants to build fortified factories along the coastline?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–5</span>
         <span class="spec-pill">Enquiry 2 of 7 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 2: The Transatlantic Slave Trade, Middle Passage &amp; The Zong Trial (1619–1783)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did the transatlantic slave trade operate, and what did the 1783 Zong trial expose?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 4 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -240,47 +339,49 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1619–1672</div></td>
-          <td style="width: 34%; font-weight: 700;">How did triangular trade link British ships, West Africa, and plantations?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Ships left Liverpool and Bristol with guns, brass pans, iron bars, and textiles for West Africa</li><li>Captains swapped factory goods for kidnapped African men, women, and children along the coast</li><li>Ships returned to Britain with slave-grown sugar, rum, tobacco, and cotton → enriched British ports</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1619–1672</div></td>
+          <td style="width: 33%; font-weight: 700;">How did triangular trade link British ships, West Africa, and plantations?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Ships left Liverpool and Bristol with guns, brass pans, iron bars, and textiles for West Africa</li><li>Captains swapped factory goods for kidnapped African men, women, and children along the coast</li><li>Ships returned to Britain with slave-grown sugar, rum, tobacco, and cotton → enriched British ports</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1672–1713</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Royal African Company and 1713 Asiento expand slave trading?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>King Charles II and James, Duke of York launched the Royal African Company monopoly in 1672</li><li>Guards locked captives in stone barracoons and branded RAC on their chests → enforced ownership</li><li>Winning the 1713 Spanish Asiento gave Britain the exclusive right to supply Spanish America</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1672–1713</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Royal African Company and 1713 Asiento expand slave trading?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>King Charles II and James, Duke of York launched the Royal African Company monopoly in <strong>1672</strong></li><li>Guards locked captives in stone barracoons and branded RAC on their chests → enforced ownership</li><li>Winning the <strong>1713</strong> Spanish <strong>Asiento</strong> gave Britain the exclusive right to supply Spanish America</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1713–1770</div></td>
-          <td style="width: 34%; font-weight: 700;">What deadly conditions did captive Africans endure below deck at sea?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Hundreds lay chained on wooden shelves with sixteen inches of width → less room than a coffin</li><li>Iron shackles in stifling, filthy holds spread terrible seasickness, deadly dysentery, and fevers</li><li>Roughly one in six captive Africans died at sea → sailors threw bodies into the Atlantic</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1713–1770</div></td>
+          <td style="width: 33%; font-weight: 700;">What deadly conditions did captive Africans endure below deck at sea?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Hundreds lay chained on wooden shelves with sixteen inches of width → less room than a coffin</li><li>Iron shackles in stifling, filthy holds spread terrible seasickness, deadly dysentery, and fevers</li><li>Roughly one in six captive Africans died at sea → sailors threw bodies into the Atlantic</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1750s–1772</div></td>
-          <td style="width: 34%; font-weight: 700;">What do 18th-century runaway notices prove about slavery inside Britain?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Returning planters, captains, and merchants brought enslaved Africans into London, Bristol, Liverpool, and Portsmouth</li><li>Over 800 British newspaper adverts offered gold guineas to catch escapees like Hannibal and Pembroke</li><li>Judge Lord Mansfield ruled masters in England could not force an escaped person onto a slave ship</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1750s–1772</div></td>
+          <td style="width: 33%; font-weight: 700;">What do 18th-century runaway notices prove about slavery inside Britain?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Returning planters, captains, and merchants brought enslaved Africans into London, Bristol, Liverpool, and Portsmouth</li><li>Over 800 British newspaper adverts offered gold guineas to catch escapees like Hannibal and Pembroke</li><li>Judge Lord Mansfield ruled masters in England could not force an escaped person onto a slave ship</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1781–1783</div></td>
-          <td style="width: 34%; font-weight: 700;">Why were 133 captives drowned off the Zong, and what did 1783 reveal?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After navigation mistakes near Jamaica in 1781, Captain Collingwood threw 133 chained captives overboard</li><li>Liverpool&#39;s Gregson owners claimed £30 per person → treated drowned human beings as insured cargo</li><li>Equiano alerted Granville Sharp → Solicitor-General John Lee compared captives to horses with zero murder charges</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1781–1783</div></td>
+          <td style="width: 33%; font-weight: 700;">Why were 133 captives drowned off the Zong, and what did 1783 reveal?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After navigation mistakes near Jamaica in <strong>1781</strong>, Captain Collingwood threw 133 chained captives overboard</li><li>Liverpool&#39;s Gregson owners claimed <strong>£30</strong> per person → treated drowned human beings as insured <strong>cargo</strong></li><li>Equiano alerted Granville Sharp → Solicitor-General John Lee compared captives to horses with zero murder charges</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 5 &bull; Right-Page Enquiry Task Guide &bull; Mapping the Triangular Engine &amp; Interrogating the 1783 Zong Ruling</span>
-        <span class="tariff-chip">SPATIAL MAP &amp; FORENSIC COURT RECORD &bull; Full Answer Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">SPATIAL MAP &amp; FORENSIC COURT RECORD</span>
+        </div>
+        <div class="stem-line">Locate ports and trace all three ocean legs on the blank Atlantic map, then pair John Lee’s 1783 speech with Equiano’s 1789 testimony.</div>
       </div>
-      <div class="stem-line">Locate ports and trace all three ocean legs on the blank Atlantic map, then pair John Lee’s 1783 speech with Equiano’s 1789 testimony.</div>
       
-      <div style="font-size: 0.76rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 4px 0 4px 0;">Step 1 • Blank Atlantic Map &amp; Triangular Trade Legs 1–3</div>
-      <table class="level-table" style="margin-top: 2px; margin-bottom: 8px;">
-        <thead><tr><th style="width: 24%;">Map Label / Leg</th><th>Expected Pupil Geography &amp; Trade Evidence</th></tr></thead>
+      <div class="step1-caption">Step 1 • Blank Atlantic Map &amp; Triangular Trade Legs 1–3</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Map Label / Leg</th><th>Expected Pupil Geography &amp; Trade Evidence</th></tr></thead>
         <tbody>
           <tr><td style="font-weight: 700;">Map Regions</td><td>Pupils mark Britain (Liverpool/Bristol), West Africa (coastal forts/barracoons), the Caribbean (e.g. Jamaica), and North America, drawing clockwise arrows across the Atlantic.</td></tr>
 <tr><td style="font-weight: 700;">Leg 1 (Britain → West Africa)</td><td>British ships sailed from Liverpool and Bristol carrying factory goods—guns, brass pans, iron bars, and textiles—to exchange along the West African coast.</td></tr>
@@ -295,7 +396,7 @@
           <strong>John Lee’s 1783 Zong Speech (Underline &amp; Explain)</strong>
           <span class="recto-q-prompt">&mdash; Underline two dehumanising phrases in John Lee’s speech, then explain what language he uses to treat enslaved people as cargo rather than murder victims.</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> Key phrases to underline: ‘chattels or goods’, ‘Blacks are goods and property’, and ‘as if wood or horses had been thrown overboard’. Lee strips the 133 drowned captives of human status, framing the case strictly as a maritime insurance claim (£30 per person) for lost property so the crew faced zero murder charges.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Key phrases to underline: ‘chattels or goods’, ‘Blacks are goods and property’, and ‘as if wood or horses had been thrown overboard’. Lee strips the 133 drowned captives of human status, framing the case strictly as a maritime insurance claim (<strong>£30</strong> per person) for lost property so the crew faced zero murder charges.</div>
       </div>
 
       <div class="recto-q-answer">
@@ -304,16 +405,18 @@
           <strong>Equiano’s Testimony (1789) &amp; Shackles Tour</strong>
           <span class="recto-q-prompt">&mdash; Comparing Equiano’s Middle Passage testimony with John Lee’s 1783 speech, explain how Atlantic trade routes and English insurance law turned human lives into cargo.</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> Equiano describes captives nearly suffocating in stifling, chained holds because of the ‘improvident avarice’ (short-sighted greed) of purchasers. Paired with John Lee’s courtroom speech comparing drowned Africans to ‘wood or horses’, both sources show how profit-driven Atlantic shipping and English insurance law legally treated human beings as replaceable commodities.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Equiano describes captives nearly suffocating in stifling, chained holds because of the ‘improvident avarice’ (short-sighted greed) of purchasers. Paired with John Lee’s courtroom speech comparing drowned Africans to ‘wood or horses’, both sources show how profit-driven Atlantic shipping and English insurance law legally treated human beings as replaceable commodities.</div>
       </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Forensic Source Analysis (1783 Zong)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Forensic Source Analysis (1783 Zong)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain what the 1783 Zong insurance trial reveals about how English law protected slave-trading profits.</div>
         </div>
-        <div class="stem-line">Explain what the 1783 Zong insurance trial reveals about how English law protected slave-trading profits.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -348,21 +451,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> How did British manufacturing cities like Manchester and Birmingham directly profit from the slave trade even if they never saw a slave ship?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 6–7</span>
         <span class="spec-pill">Enquiry 3 of 7 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 3: Plantation Reality, Queen Nanny &amp; Maroon Resistance (1655–1740)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did enslaved Africans and Queen Nanny resist plantation slavery in Jamaica?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -374,51 +479,53 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1655</div></td>
-          <td style="width: 34%; font-weight: 700;">How did England’s 1655 seizure of Jamaica create free Maroon towns?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Oliver Cromwell&#39;s 1655 Western Design fleet seized Jamaica from Spain → shattered Spanish control</li><li>Enslaved Africans seized the wartime chaos → fled into Jamaica&#39;s steep Blue Mountains</li><li>Self-liberated Maroons grew crops and built independent towns → defended their freedom for decades</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1655</div></td>
+          <td style="width: 33%; font-weight: 700;">How did England’s 1655 seizure of Jamaica create free Maroon towns?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Oliver Cromwell&#39;s <strong>1655</strong> Western Design fleet seized Jamaica from Spain → shattered Spanish control</li><li>Enslaved Africans seized the wartime chaos → fled into Jamaica&#39;s steep Blue Mountains</li><li>Self-liberated Maroons grew crops and built independent towns → defended their freedom for decades</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1670–1720</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did brutal sugar estate work cause such high death rates in Jamaica?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Armed overseers used cowhide whips to force field gangs to cut sugar cane all day</li><li>Exhausted workers laboured eighteen-hour harvest shifts → heavy iron rollers easily crushed tired hands</li><li>Starvation and brutal overwork killed thousands → rich absentee planters simply bought fresh captives yearly</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1670–1720</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did brutal sugar estate work cause such high death rates in Jamaica?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Armed overseers used cowhide whips to force field gangs to cut sugar cane all day</li><li>Exhausted workers laboured eighteen-hour harvest shifts → heavy iron rollers easily crushed tired hands</li><li>Starvation and brutal overwork killed thousands → rich absentee planters simply bought fresh captives yearly</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1680–1720</div></td>
-          <td style="width: 34%; font-weight: 700;">How did enslaved workers resist plantation slavery in daily life?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Workers broke tool handles, worked slowly, faked sickness, and cracked copper pans to cut profits</li><li>Inside cabins at night, families preserved West African songs, spiritual rituals, and herbal medicine</li><li>Elders told Anansi spider tales around fires → celebrated a small trickster outwitting cruel enemies</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1680–1720</div></td>
+          <td style="width: 33%; font-weight: 700;">How did enslaved workers resist plantation slavery in daily life?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Workers broke tool handles, worked slowly, faked sickness, and cracked copper pans to cut profits</li><li>Inside cabins at night, families preserved West African songs, spiritual rituals, and herbal medicine</li><li>Elders told Anansi spider tales around fires → celebrated a small trickster outwitting cruel enemies</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1720–1734</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Queen Nanny’s forest fighters defeat British regiments?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Asante strategist Queen Nanny led eastern Windward Maroons with military skill and spiritual authority</li><li>Fighters hid head-to-toe in living branch camouflage → ambushed redcoats along narrow forest paths</li><li>Lookouts blew coded calls on the curved abeng cow-horn → guided fast guerrilla ambushes</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1720–1734</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Queen Nanny’s forest fighters defeat British regiments?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Asante strategist Queen Nanny led eastern Windward Maroons with military skill and spiritual authority</li><li>Fighters hid head-to-toe in living branch camouflage → ambushed redcoats along narrow forest paths</li><li>Lookouts blew coded calls on the curved <strong>abeng</strong> cow-horn → guided fast guerrilla ambushes</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1739–1740</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was the 1739 Maroon peace treaty both a victory and a compromise?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Failed jungle marches and fevers forced Governor Edward Trelawny to ask for peace in 1739</li><li>The 1739 peace treaty officially recognised Maroon freedom and guaranteed 1,500 acres of mountain land</li><li>British officials insisted Maroons must help return future runaway captives who escaped plantations</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1739–1740</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was the 1739 Maroon peace treaty both a victory and a compromise?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Failed jungle marches and fevers forced Governor Edward Trelawny to ask for peace in <strong>1739</strong></li><li>The <strong>1739</strong> peace treaty officially recognised <strong>Maroon</strong> freedom and guaranteed <strong>1,500</strong> acres of mountain land</li><li>British officials insisted Maroons must help return future runaway captives who escaped plantations</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 7 &bull; Right-Page Enquiry Task Guide &bull; How Successful Was Enslaved Resistance in Eighteenth-Century Jamaica?</span>
-        <span class="tariff-chip">HISTORIANS’ DEBATE &bull; Full Answer Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 7 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">HISTORIANS’ DEBATE</span>
+        </div>
+        <div class="stem-line">Audit Ragatz and Beckles for claim, tone, and omissions, then weigh Mary Prince’s testimony against planter myths.</div>
       </div>
-      <div class="stem-line">Audit Ragatz and Beckles for claim, tone, and omissions, then weigh Mary Prince’s testimony against planter myths.</div>
       
-      <div style="font-size: 0.76rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 4px 0 4px 0;">Step 1 • Historians’ Audit Table (Ragatz 1928 vs Beckles 2004)</div>
-      <table class="level-table" style="margin-top: 2px; margin-bottom: 8px;">
-        <thead><tr><th style="width: 24%;">Audit Lens</th><th>Lowell Ragatz (1928)</th><th>Hilary Beckles (2004)</th></tr></thead>
+      <div class="step1-caption">Step 1 • Historians’ Audit Table (Ragatz 1928 vs Beckles 2004)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Audit Lens</th><th>Lowell Ragatz (1928)</th><th>Hilary Beckles (2004)</th></tr></thead>
         <tbody>
-          <tr><td style="font-weight: 700;">Main Claim</td><td>Resistance was tightly contained by colonial militias and slave codes; even the 1739 Maroon treaties ended up stabilising plantation control.</td><td>Enslaved Africans waged a relentless war of daily sabotage, cultural survival, and guerrilla warfare; Queen Nanny forced Britain to sign sovereign land treaties.</td></tr>
+          <tr><td style="font-weight: 700;">Main Claim</td><td>Resistance was tightly contained by colonial militias and slave codes; even the <strong>1739</strong> <strong>Maroon</strong> treaties ended up stabilising <strong>plantation</strong> control.</td><td>Enslaved Africans waged a relentless war of daily <strong>sabotage</strong>, cultural survival, and <strong>guerrilla warfare</strong>; Queen Nanny forced Britain to sign sovereign land treaties.</td></tr>
 <tr><td style="font-weight: 700;">Tone / Words</td><td>Top-down, planter-centred tone: ‘overwhelming force’, ‘tightly subordinated’, ‘rural auxiliaries policing runaway captives’.</td><td>Active, agency-focused tone: ‘unrelenting war of resistance’, ‘humbled seasoned British regiments’, ‘sovereign land treaties on African terms’.</td></tr>
-<tr><td style="font-weight: 700;">Facts Omitted</td><td>Omits daily resistance (tool-breaking, Anansi tales, West African songs), Queen Nanny’s Blue Mountain ambushes and abeng horn, and the military exhaustion that forced Governor Trelawny to seek peace.</td><td>Downplays the harsh reality of 18-hour cane shifts and omits the painful 1739 treaty clause requiring Maroons to return future plantation runaways.</td></tr>
+<tr><td style="font-weight: 700;">Facts Omitted</td><td>Omits daily resistance (tool-breaking, Anansi tales, West African songs), Queen Nanny’s Blue Mountain ambushes and <strong>abeng</strong> horn, and the military exhaustion that forced Governor Trelawny to seek peace.</td><td>Downplays the harsh reality of 18-hour cane shifts and omits the painful <strong>1739</strong> <strong>treaty</strong> clause requiring Maroons to return future <strong>plantation</strong> runaways.</td></tr>
         </tbody>
       </table>
       
@@ -428,7 +535,7 @@
           <strong>Dual-Lens Verdict Bar &amp; Ragatz vs Beckles Judgement</strong>
           <span class="recto-q-prompt">&mdash; Which historian gives the more convincing account of Queen Nanny and the 1739 Treaty, and why?</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> Beckles is more convincing overall because Lesson Notes confirm that Queen Nanny’s guerrilla ambushes exhausted British regiments and forced Governor Trelawny to recognise Maroon freedom and 1,500 acres of mountain land in 1739—alongside daily sabotage on estates. However, Ragatz raises one valid qualification: Britain did insert a painful compromise requiring Maroons to return future runaways.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Beckles is more convincing overall because Lesson Notes confirm that Queen Nanny’s guerrilla ambushes exhausted British regiments and forced Governor Trelawny to recognise Maroon freedom and <strong>1,500</strong> acres of mountain land in <strong>1739</strong>—alongside daily <strong>sabotage</strong> on estates. However, Ragatz raises one valid qualification: Britain did insert a painful compromise requiring Maroons to return future runaways.</div>
       </div>
 
       <div class="recto-q-answer">
@@ -437,16 +544,18 @@
           <strong>Mary Prince (1831) &amp; 1739 Peace Tour</strong>
           <span class="recto-q-prompt">&mdash; How does Mary Prince’s firsthand testimony challenge planter claims that enslaved workers accepted plantation order?</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> Mary Prince bluntly calls anyone claiming enslaved people were happy ‘either ignorant or a lying person’, insisting ‘All slaves want to be free—to be free is very sweet.’ Her firsthand voice destroys planter propaganda myths and explains why enslaved workers resisted through tool-breaking, cultural survival, and flight to the Blue Mountains.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Mary Prince bluntly calls anyone claiming enslaved people were happy ‘either ignorant or a lying person’, insisting ‘All slaves want to be free—to be free is very sweet.’ Her firsthand voice destroys planter propaganda myths and explains why enslaved workers resisted through tool-breaking, cultural survival, and flight to the Blue Mountains.</div>
       </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Comparing Historians (Ragatz vs Beckles)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Comparing Historians (Ragatz vs Beckles)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“Enslaved resistance in Jamaica before 1739 achieved little lasting success.” How far do you agree?</div>
         </div>
-        <div class="stem-line">“Enslaved resistance in Jamaica before 1739 achieved little lasting success.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -486,21 +595,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why was life expectancy on Caribbean sugar plantations significantly lower than on North American farms?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–9</span>
         <span class="spec-pill">Enquiry 4 of 7 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 4: The Thirteen Colonies, The Proclamation of 1763 &amp; The Boston Tea Party (1763–1773)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did British taxes push the Thirteen Colonies toward open rebellion by 1773?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 8 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -512,52 +623,54 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1763</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Britain’s war debt and 1763 Proclamation anger colonists?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Winning the Seven Years&#39; War in 1763 left Britain £133m in debt → London sought cheaper defence</li><li>King George III&#39;s Proclamation Line banned settlers west of the Appalachians → angered land-hungry colonists</li><li>Quartering Acts forced colonial towns to house and feed 10,000 redcoats during peacetime</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1763</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Britain’s war debt and 1763 Proclamation anger colonists?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Winning the Seven Years&#39; War in <strong>1763</strong> left Britain <strong>£133m</strong> in debt → London sought cheaper defence</li><li>King George III&#39;s Proclamation Line banned settlers west of the Appalachians → angered land-hungry colonists</li><li><strong>Quartering</strong> Acts forced colonial towns to house and feed <strong>10,000</strong> redcoats during peacetime</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1765–1766</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did American colonists boycott British goods over the 1765 Stamp Act?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The 1765 Stamp Act taxed newspapers and cards → colonists protested taxation without representation</li><li>Sons of Liberty burned tax stamps and frightened stamp collectors into quitting their jobs</li><li>Coordinated colonial import boycotts hurt British factories → forced MPs to repeal the tax in 1766</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1765–1766</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did American colonists boycott British goods over the 1765 Stamp Act?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The <strong>1765</strong> Stamp Act taxed newspapers and cards → colonists protested taxation without representation</li><li><strong>Sons of Liberty</strong> burned tax stamps and frightened stamp collectors into quitting their jobs</li><li>Coordinated colonial import boycotts hurt British factories → forced MPs to <strong>repeal</strong> the tax in <strong>1766</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">March 1770</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Paul Revere’s engraving of 1770 inflame anger in Boston?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 5 March 1770, panicked redcoats pelted with ice and shells shot five colonists dead</li><li>Paul Revere&#39;s engraving showed an ordered shooting into peaceful citizens → left out flying ice completely</li><li>Revere&#39;s print turned Crispus Attucks and four others into martyrs → inflamed anti-British fury</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">March 1770</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Paul Revere’s engraving of 1770 inflame anger in Boston?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>5 March 1770</strong>, panicked redcoats pelted with ice and shells shot five colonists dead</li><li>Paul Revere&#39;s engraving showed an ordered shooting into peaceful citizens → left out flying ice completely</li><li>Revere&#39;s print turned Crispus Attucks and four others into martyrs → inflamed anti-British fury</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May 1773</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did colonists oppose the 1773 Tea Act even though tea got cheaper?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In May 1773, MPs passed the Tea Act to sell 18 million pounds of unsold Company tea</li><li>The Company could sell straight to America cheaper than Dutch tea → bypassed local merchants</li><li>Colonists refused cheaper tea because it forced taxes without consent → crowds blocked tea ships</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May 1773</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did colonists oppose the 1773 Tea Act even though tea got cheaper?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>May 1773</strong>, MPs passed the Tea Act to sell 18 million pounds of unsold Company tea</li><li>The Company could sell straight to America cheaper than Dutch tea → bypassed local merchants</li><li>Colonists refused cheaper tea because it forced taxes without consent → crowds blocked tea ships</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Dec 1773</div></td>
-          <td style="width: 34%; font-weight: 700;">How did King George III punish Boston after 342 tea chests were dumped?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Disguised Sons of Liberty dumped 342 chests worth £10,000 into Boston Harbour on 16 December 1773</li><li>Parliament&#39;s 1774 Coercive Acts closed Boston&#39;s port to all trade until the tea was repaid</li><li>Britain shut down Massachusetts&#39;s elected government → united the other colonies behind Boston</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Dec 1773</div></td>
+          <td style="width: 33%; font-weight: 700;">How did King George III punish Boston after 342 tea chests were dumped?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Disguised Sons of Liberty dumped <strong>342 chests</strong> worth <strong>£10,000</strong> into Boston Harbour on <strong>16 December 1773</strong></li><li>Parliament&#39;s <strong>1774</strong> <strong>Coercive Acts</strong> closed Boston&#39;s port to all trade until the tea was repaid</li><li>Britain shut down Massachusetts&#39;s elected government → united the other colonies behind Boston</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 9 &bull; Right-Page Enquiry Task Guide &bull; Tracking Westminster Control vs Colonial Defiance (1763–1774)</span>
-        <span class="tariff-chip">DUAL-TRACK LIVING GRAPH &bull; Full Answer Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 9 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">DUAL-TRACK LIVING GRAPH</span>
+        </div>
+        <div class="stem-line">Plot both lines across 1763–1774, pinpoint the turning point, and interrogate Phillis Wheatley’s 1774 letter.</div>
       </div>
-      <div class="stem-line">Plot both lines across 1763–1774, pinpoint the turning point, and interrogate Phillis Wheatley’s 1774 letter.</div>
       
-      <div style="font-size: 0.76rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 4px 0 4px 0;">Step 1 • Dual-Track Living Graph Key (1763–1774)</div>
-      <table class="level-table" style="margin-top: 2px; margin-bottom: 8px;">
-        <thead><tr><th style="width: 24%;">Stage Anchor</th><th>Track A: British Control / Force (Solid)</th><th>Track B: Colonial Defiance (Dashed)</th></tr></thead>
+      <div class="step1-caption">Step 1 • Dual-Track Living Graph Key (1763–1774)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Stage Anchor</th><th>Track A: British Control / Force (Solid)</th><th>Track B: Colonial Defiance (Dashed)</th></tr></thead>
         <tbody>
-          <tr><td style="font-weight: 700;">1763 • Proclamation &amp; £133m Debt</td><td>Rises: Proclamation Line bans westward settlement; Quartering Acts station 10,000 peacetime redcoats.</td><td>Low-to-rising: Land-hungry settlers resent blocked frontier land and housing British troops.</td></tr>
-<tr><td style="font-weight: 700;">1765–66 • Stamp Act &amp; Repeal</td><td>Spikes then drops: Direct tax on paper/cards imposed, then Westminster backs down and repeals it (1766).</td><td>Jumps sharply: ‘No taxation without representation’; Sons of Liberty burn stamps and boycotts hurt British factories.</td></tr>
+          <tr><td style="font-weight: 700;">1763 • Proclamation &amp; £133m Debt</td><td>Rises: Proclamation Line bans westward settlement; <strong>Quartering</strong> Acts station <strong>10,000</strong> peacetime redcoats.</td><td>Low-to-rising: Land-hungry settlers resent blocked frontier land and housing British troops.</td></tr>
+<tr><td style="font-weight: 700;">1765–66 • Stamp Act &amp; Repeal</td><td>Spikes then drops: Direct tax on paper/cards imposed, then Westminster backs down and repeals it (<strong>1766</strong>).</td><td>Jumps sharply: ‘No taxation without representation’; <strong>Sons of Liberty</strong> burn stamps and boycotts hurt British factories.</td></tr>
 <tr><td style="font-weight: 700;">Mar 1770 • Boston Massacre</td><td>High tension: Panicked redcoats pelted with ice and shells shoot five colonists dead.</td><td>Surges: Paul Revere’s engraving turns Crispus Attucks and four victims into martyrs, inflaming fury.</td></tr>
-<tr><td style="font-weight: 700;">Dec 1773 • Boston Tea Party</td><td>Provocative: Tea Act (May 1773) tries to sell 18m lbs of Company tea with tax still attached.</td><td>Peaks: Disguised Sons of Liberty dump 342 chests (£10,000) into Boston Harbour rather than accept taxed tea.</td></tr>
+<tr><td style="font-weight: 700;">Dec 1773 • Boston Tea Party</td><td>Provocative: Tea Act (<strong>May 1773</strong>) tries to sell 18m lbs of Company tea with tax still attached.</td><td>Peaks: Disguised <strong>Sons of Liberty</strong> dump <strong>342 chests</strong> (<strong>£10,000</strong>) into Boston Harbour rather than accept taxed tea.</td></tr>
 <tr><td style="font-weight: 700;">1774 • Coercive Acts</td><td>Maximum force: Westminster closes Boston’s port and shuts down Massachusetts’s elected government.</td><td>Maximum unity: Harsh collective punishment unites the other twelve colonies behind Boston.</td></tr>
         </tbody>
       </table>
@@ -568,7 +681,7 @@
           <strong>Point of No Return (Circle One Event)</strong>
           <span class="recto-q-prompt">&mdash; Name the turning point that shattered imperial trust and note why earlier crises still left room to retreat.</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> December 1773 (Boston Tea Party) and the 1774 Coercive Acts were the point of no return. Earlier crises like the 1765 Stamp Act ended in compromise (repeal in 1766), whereas destroying £10,000 of tea and shutting down Massachusetts’s elected assembly ended all willingness to back down.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span><strong>December 1773</strong> (Boston Tea Party) and the <strong>1774</strong> Coercive Acts were the point of no return. Earlier crises like the <strong>1765</strong> Stamp Act ended in compromise (repeal in 1766), whereas destroying £10,000 of tea and shutting down Massachusetts’s elected assembly ended all willingness to back down.</div>
       </div>
 
       <div class="recto-q-answer">
@@ -577,7 +690,7 @@
           <strong>Compromise vs Rupture (1765–70 vs 1773–74)</strong>
           <span class="recto-q-prompt">&mdash; Contrast how Westminster reacted to earlier boycotts versus the destruction of tea in December 1773.</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> In 1765–66, when colonial import boycotts hurt British factories, Parliament compromised by repealing the Stamp Act. After the December 1773 Tea Party, Parliament switched to punishment—passing the 1774 Coercive Acts to close Boston’s port and suspend elected government, which united the colonies in defiance.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>In <strong>1765–66</strong>, when colonial import boycotts hurt British factories, Parliament compromised by repealing the Stamp Act. After the <strong>December 1773</strong> Tea Party, Parliament switched to punishment—passing the <strong>1774</strong> Coercive Acts to close Boston’s port and suspend elected government, which united the colonies in defiance.</div>
       </div>
 
       <div class="recto-q-answer">
@@ -586,16 +699,18 @@
           <strong>Phillis Wheatley (Feb 1774) &amp; Able Doctor Tour</strong>
           <span class="recto-q-prompt">&mdash; Why does Phillis Wheatley’s 1774 letter expose a deep contradiction inside colonial demands for ‘liberty’ against Britain?</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> Writing as an enslaved Boston poet, Wheatley points out the stark hypocrisy between white colonists’ loud ‘Cry for Liberty’ against British taxation and their simultaneous ‘oppressive Power over others’ by keeping African people in slavery.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Writing as an enslaved Boston poet, Wheatley points out the stark hypocrisy between white colonists’ loud ‘Cry for Liberty’ against British taxation and their simultaneous ‘oppressive Power over others’ by keeping African people in slavery.</div>
       </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Causal Turning-Point Account</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Causal Turning-Point Account</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Write an explanatory narrative showing how British taxes pushed the Thirteen Colonies from post-1763 tension to open resistance by 1774.</div>
         </div>
-        <div class="stem-line">Write an explanatory narrative showing how British taxes pushed the Thirteen Colonies from post-1763 tension to open resistance by 1774.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -635,21 +750,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Was it reasonable for the British government to expect American colonists to pay toward their own military defence?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–13</span>
         <span class="spec-pill">Enquiry 5 of 7 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 5: The American Revolution, 1776 Declaration &amp; The Black Loyalists (1775–1783)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did the American Revolution win independence while leaving slavery intact?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 12 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -661,50 +778,52 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1775</div></td>
-          <td style="width: 34%; font-weight: 700;">How did fighting at Lexington and Dunmore’s offer widen the war in 1775?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Redcoats marched for Concord weapon stores on 19 April 1775 → a shot on Lexington Green started war</li><li>Lord Dunmore promised freedom to enslaved Black workers who fled rebel masters to join Britain</li><li>Thousands crossed British lines → drove furious southern slaveholders to back full independence</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1775</div></td>
+          <td style="width: 33%; font-weight: 700;">How did fighting at Lexington and Dunmore’s offer widen the war in 1775?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Redcoats marched for Concord weapon stores on <strong>19 April 1775</strong> → a shot on Lexington Green started war</li><li>Lord Dunmore promised freedom to enslaved Black workers who fled rebel masters to join Britain</li><li>Thousands crossed British lines → drove furious southern slaveholders to back full independence</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July 1776</div></td>
-          <td style="width: 34%; font-weight: 700;">What contradiction lay behind Jefferson’s 1776 claim of equal rights?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Thomas Jefferson&#39;s 1776 Declaration claimed all men were created equal with rights to life and liberty</li><li>Forty-one of the fifty-six men who signed the Declaration owned enslaved people, including Jefferson</li><li>When white colonists won freedom, half a million Black people remained trapped in chattel slavery</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July 1776</div></td>
+          <td style="width: 33%; font-weight: 700;">What contradiction lay behind Jefferson’s 1776 claim of equal rights?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Thomas Jefferson&#39;s <strong>1776</strong> <strong>Declaration</strong> claimed all men were created equal with rights to life and liberty</li><li>Forty-one of the fifty-six men who signed the <strong>Declaration</strong> owned enslaved people, including Jefferson</li><li>When white colonists won freedom, <strong>half a million</strong> Black people remained trapped in chattel slavery</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1777–1780</div></td>
-          <td style="width: 34%; font-weight: 700;">How did victory at Saratoga in 1777 turn the war into a global clash?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In October 1777, American soldiers trapped a British army at Saratoga → proved rebels could win</li><li>Seeking revenge after losing Canada, France&#39;s King Louis XVI joined America with warships and troops</li><li>Britain pulled vital warships away from North America to guard richer Caribbean sugar colonies</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1777–1780</div></td>
+          <td style="width: 33%; font-weight: 700;">How did victory at Saratoga in 1777 turn the war into a global clash?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>October 1777</strong>, American soldiers trapped a British army at Saratoga → proved rebels could win</li><li>Seeking revenge after losing Canada, France&#39;s King Louis XVI joined America with warships and troops</li><li>Britain pulled vital warships away from North America to guard richer Caribbean sugar colonies</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">October 1781</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Washington and French warships trap Cornwallis at Yorktown?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In autumn 1781, Lord Cornwallis camped on a narrow Virginia coast expecting Royal Navy supply</li><li>French Admiral de Grasse blocked Chesapeake Bay with 24 warships while Washington surrounded Yorktown</li><li>Battered by cannons, Cornwallis surrendered 8,000 troops on 19 October 1781 as bands played</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">October 1781</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Washington and French warships trap Cornwallis at Yorktown?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In autumn <strong>1781</strong>, Lord Cornwallis camped on a narrow Virginia coast expecting Royal Navy supply</li><li>French Admiral de Grasse blocked Chesapeake Bay with <strong>24 warships</strong> while Washington surrounded Yorktown</li><li>Battered by cannons, Cornwallis surrendered <strong>8,000</strong> troops on <strong>19 October 1781</strong> as bands played</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1783–1792</div></td>
-          <td style="width: 34%; font-weight: 700;">What does the 1783 Book of Negroes reveal about who escaped and followed?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Sir Guy Carleton refused George Washington&#39;s 1783 demand to hand back escaped captives</li><li>New York clerks listed 3,000 free Black Loyalists including Boston King and Deborah Squash</li><li>Broken land promises in cold Nova Scotia led Thomas Peters and 1,196 settlers to found Freetown</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1783–1792</div></td>
+          <td style="width: 33%; font-weight: 700;">What does the 1783 Book of Negroes reveal about who escaped and followed?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Sir Guy Carleton refused George Washington&#39;s <strong>1783</strong> demand to hand back escaped captives</li><li>New York clerks listed <strong>3,000</strong> free Black Loyalists including Boston King and Deborah Squash</li><li>Broken land promises in cold Nova Scotia led Thomas Peters and <strong>1,196</strong> settlers to found Freetown</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 13 &bull; Right-Page Enquiry Task Guide &bull; Why Did Britain Lose the Thirteen Colonies — And Who Won Liberty?</span>
-        <span class="tariff-chip">PARADOX &amp; CAUSATION MATRIX &bull; Full Answer Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">PARADOX &amp; CAUSATION MATRIX</span>
+        </div>
+        <div class="stem-line">Compare Patriot promises against Black Loyalist reality, weigh French naval power against American endurance, and analyse Boston King’s 1783 memoir.</div>
       </div>
-      <div class="stem-line">Compare Patriot promises against Black Loyalist reality, weigh French naval power against American endurance, and analyse Boston King’s 1783 memoir.</div>
       
-      <div style="font-size: 0.76rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 4px 0 4px 0;">Step 1 • The 1776 Liberty Paradox Matrix (Teacher Answer Key)</div>
-      <table class="level-table" style="margin-top: 2px; margin-bottom: 8px;">
-        <thead><tr><th style="width: 24%;">Group &amp; Period</th><th>Claimed Principle or Promise</th><th>Lived Reality &amp; Evidence</th></tr></thead>
+      <div class="step1-caption">Step 1 • The 1776 Liberty Paradox Matrix (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Group &amp; Period</th><th>Claimed Principle or Promise</th><th>Lived Reality &amp; Evidence</th></tr></thead>
         <tbody>
-          <tr><td style="font-weight: 700;">Patriot Congress &amp; Planters (1776–83)</td><td>In the Declaration of Independence (July 1776), Thomas Jefferson and Congress declared that ‘all men were created equal’ with rights to life and liberty, rejecting King George III.</td><td>41 of the 56 men who signed the Declaration owned enslaved people (including Jefferson, served in Philadelphia by enslaved teenager Robert Hemings). Half a million Black people stayed in chattel slavery after independence, and in 1783 George Washington demanded escaped captives back.</td></tr>
-<tr><td style="font-weight: 700;">Black Loyalists (1775–83)</td><td>In November 1775, Virginia’s royal governor Lord Dunmore promised freedom to enslaved people who fled rebel Patriot masters to fight for Britain; in 1783 British commander Sir Guy Carleton refused to break wartime promises.</td><td>Thousands crossed British lines (including Boston King and Deborah Squash, who fled Washington’s own estate). After 1783 terror over rumours of being handed back, 3,000 were logged in the Book of Negroes and evacuated to cold Nova Scotia—where broken land promises led veteran Thomas Peters and 1,196 settlers to found Freetown, Sierra Leone in 1792.</td></tr>
+          <tr><td style="font-weight: 700;">Patriot Congress &amp; Planters (1776–83)</td><td>In the <strong>Declaration</strong> of Independence (<strong>July 1776</strong>), Thomas Jefferson and Congress declared that ‘all men were created equal’ with rights to life and liberty, rejecting King George III.</td><td><strong>41 of the 56</strong> men who signed the Declaration owned enslaved people (including Jefferson, served in Philadelphia by enslaved teenager Robert Hemings). <strong>Half a million</strong> Black people stayed in chattel slavery after independence, and in <strong>1783</strong> George Washington demanded escaped captives back.</td></tr>
+<tr><td style="font-weight: 700;">Black Loyalists (1775–83)</td><td>In <strong>November 1775</strong>, Virginia’s royal governor Lord Dunmore promised freedom to enslaved people who fled rebel Patriot masters to fight for Britain; in <strong>1783</strong> British commander Sir Guy Carleton refused to break wartime promises.</td><td>Thousands crossed British lines (including Boston King and Deborah Squash, who fled Washington’s own estate). After <strong>1783</strong> terror over rumours of being handed back, <strong>3,000</strong> were logged in the Book of Negroes and evacuated to cold Nova Scotia—where broken land promises led veteran Thomas Peters and 1,196 settlers to found Freetown, Sierra Leone in <strong>1792</strong>.</td></tr>
         </tbody>
       </table>
       
@@ -714,7 +833,7 @@
           <strong>Case A: French Intervention (1778–1781)</strong>
           <span class="recto-q-prompt">&mdash; Explain how French entry and naval power trapped Cornwallis:</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> France’s King Louis XVI entered the war in 1778 with warships and troops, forcing Britain to pull vital Royal Navy ships south to protect richer Caribbean sugar islands. At the Siege of Yorktown (October 1781), French Admiral de Grasse sailed 24 warships into Chesapeake Bay to block sea escape while George Washington trapped Lord Cornwallis by land, forcing 8,000 British troops to surrender.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>France’s King Louis XVI entered the war in <strong>1778</strong> with warships and troops, forcing Britain to pull vital Royal Navy ships south to protect richer Caribbean sugar islands. At the Siege of Yorktown (<strong>October 1781</strong>), French Admiral de Grasse sailed <strong>24 warships</strong> into Chesapeake Bay to block sea escape while George Washington trapped Lord Cornwallis by land, forcing 8,000 British troops to surrender.</div>
       </div>
 
       <div class="recto-q-answer">
@@ -723,7 +842,7 @@
           <strong>Case B: Patriot Endurance (1775–1777)</strong>
           <span class="recto-q-prompt">&mdash; Explain how Patriot endurance at Saratoga made French support possible:</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> From Lexington and Concord (April 1775) and Thomas Paine’s Common Sense (1776), poorly supplied Patriot troops kept fighting until they trapped a British army at Saratoga in New York (October 1777). That shock victory proved the colonists could win and persuaded France—eager for revenge after losing Canada—to join as an ally in 1778.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>From Lexington and Concord (<strong>April 1775</strong>) and Thomas Paine’s Common Sense (<strong>1776</strong>), poorly supplied Patriot troops kept fighting until they trapped a British army at Saratoga in New York (<strong>October 1777</strong>). That shock victory proved the colonists could win and persuaded France—eager for revenge after losing Canada—to join as an ally in 1778.</div>
       </div>
 
       <div class="recto-q-answer">
@@ -732,16 +851,18 @@
           <strong>Boston King (1783) &amp; Declaration Tour</strong>
           <span class="recto-q-prompt">&mdash; How does Boston King’s terror in 1783 expose what historians call the ‘paradox of liberty’?</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> The 1776 Declaration and Trumbull’s painting celebrated white Patriots winning ‘equal rights’ and ‘liberty’ as a universal triumph. Boston King’s 1783 memoir turns that upside down: while white Americans celebrated peace with ‘universal joy’, 2,000 self-liberated Black Loyalists in New York faced terror of being handed back to enslavers—proving white independence coexisted with chattel slavery for half a million Black people.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The <strong>1776</strong> Declaration and Trumbull’s painting celebrated white Patriots winning ‘equal rights’ and ‘liberty’ as a universal triumph. Boston King’s <strong>1783</strong> memoir turns that upside down: while white Americans celebrated peace with ‘universal joy’, <strong>2,000</strong> self-liberated Black Loyalists in New York faced terror of being handed back to enslavers—proving white independence coexisted with chattel slavery for half a million Black people.</div>
       </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Milestone Essay: Why Did Britain Lose America? (15 mins)</span>
-          <span class="tariff-chip">KS3 MILESTONE ESSAY • BALANCED EVALUATIVE JUDGEMENT</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Milestone Essay: Why Did Britain Lose America? (15 mins)</span>
+            <span class="tariff-chip">KS3 MILESTONE ESSAY • BALANCED EVALUATIVE JUDGEMENT</span>
+          </div>
+          <div class="stem-line">Milestone Essay: “Britain lost the American War of Independence mainly because of French intervention after Saratoga rather than Patriot resistance.” How far do you agree?</div>
         </div>
-        <div class="stem-line">Milestone Essay: “Britain lost the American War of Independence mainly because of French intervention after Saratoga rather than Patriot resistance.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -781,21 +902,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did Lord Dunmore’s offer of freedom to enslaved people cause more terror among American rebels than British cannons?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 14–15</span>
         <span class="spec-pill">Enquiry 6 of 7 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 6: The Haitian Revolution &amp; The 1807 Abolition Act (1787–1807)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Was the 1807 Abolition Act won in Westminster, British homes, or revolutionary Haiti?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 14 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 14 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -807,51 +930,53 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1787–1788</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Thomas Clarkson gather dockside proof against the slave trade?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Twelve campaigners including Granville Sharp and Thomas Clarkson formed the Abolition Society in May 1787</li><li>Clarkson rode 35,000 miles across Bristol and Liverpool measuring ships and interviewing sailors</li><li>His chest paired iron shackles with African cloth and spices alongside 8,000 Brookes ship posters</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1787–1788</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Thomas Clarkson gather dockside proof against the slave trade?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Twelve campaigners including Granville Sharp and Thomas Clarkson formed the Abolition Society in <strong>May 1787</strong></li><li>Clarkson rode <strong>35,000</strong> miles across Bristol and Liverpool measuring ships and interviewing sailors</li><li>His chest paired iron shackles with African cloth and spices alongside <strong>8,000</strong> Brookes ship posters</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1789–1792</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Olaudah Equiano and 300,000 households pressure Parliament?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Freed writer Olaudah Equiano published his 1789 bestseller describing capture and the Middle Passage firsthand</li><li>After MPs rejected abolition in 1791, women led 300,000 British households refusing slave-grown sugar</li><li>Josiah Wedgwood made famous anti-slavery medallions, and 519 petitions flooded Parliament in 1792</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1789–1792</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Olaudah Equiano and 300,000 households pressure Parliament?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Freed writer Olaudah Equiano published his <strong>1789</strong> bestseller describing capture and the Middle Passage firsthand</li><li>After MPs rejected abolition in <strong>1791</strong>, women led <strong>300,000</strong> British households refusing slave-grown sugar</li><li>Josiah Wedgwood made famous anti-slavery medallions, and <strong>519 petitions</strong> flooded Parliament in <strong>1792</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1791–1794</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Toussaint Louverture turn the 1791 revolt into victory?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Half a million enslaved Africans rose across northern Saint-Domingue, burning over 1,000 plantations</li><li>Formerly enslaved coachman Toussaint Louverture trained disciplined regiments skilled in mountain ambushes</li><li>Louverture outsmarted rival European armies and forced the French Republic to abolish slavery in 1794</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1791–1794</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Toussaint Louverture turn the 1791 revolt into victory?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Half a million</strong> enslaved Africans rose across northern <strong>Saint-Domingue</strong>, burning over <strong>1,000</strong> plantations</li><li>Formerly enslaved coachman Toussaint Louverture trained disciplined regiments skilled in mountain ambushes</li><li>Louverture outsmarted rival European armies and forced the French Republic to abolish slavery in <strong>1794</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1793–1804</div></td>
-          <td style="width: 34%; font-weight: 700;">What happened when Britain and Napoleon tried to reconquer Saint-Domingue?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Pitt&#39;s 1793 invasion lost 40,000 British troops to Louverture&#39;s army and yellow fever before retreating</li><li>Napoleon sent a fleet in 1802 to restore slavery and jailed Louverture in an icy mountain prison</li><li>General Jean-Jacques Dessalines crushed Napoleon&#39;s army and declared independent Haiti on 1 January 1804</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1793–1804</div></td>
+          <td style="width: 33%; font-weight: 700;">What happened when Britain and Napoleon tried to reconquer Saint-Domingue?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Pitt&#39;s <strong>1793</strong> invasion lost <strong>40,000</strong> British troops to Louverture&#39;s army and <strong>yellow fever</strong> before retreating</li><li>Napoleon sent a fleet in <strong>1802</strong> to restore slavery and jailed Louverture in an icy mountain prison</li><li>General Jean-Jacques Dessalines crushed Napoleon&#39;s army and declared independent Haiti on <strong>1 January 1804</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1807</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Parliament finally pass the 1807 Abolition Act—and what remained?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Rich planter MPs in the West India Lobby blocked William Wilberforce&#39;s bills eleven times</li><li>James Stephen&#39;s 1806 wartime law cleared the path for Parliament&#39;s March 1807 Abolition Act</li><li>Banning British slave ships still left 700,000 people trapped on British Caribbean plantations</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1807</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Parliament finally pass the 1807 Abolition Act—and what remained?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Rich planter MPs in the <strong>West India Lobby</strong> blocked William Wilberforce&#39;s bills eleven times</li><li>James Stephen&#39;s <strong>1806</strong> wartime law cleared the path for Parliament&#39;s <strong>March 1807</strong> Abolition Act</li><li>Banning British slave ships still left <strong>700,000</strong> people trapped on British Caribbean plantations</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 15 &bull; Right-Page Enquiry Task Guide &bull; Who Really Forced Parliament to Abolish the Slave Trade in 1807?</span>
-        <span class="tariff-chip">3-ARENA INTERACTION MAP &bull; Full Answer Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 15 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">3-ARENA INTERACTION MAP</span>
+        </div>
+        <div class="stem-line">Trace how Caribbean revolt, British public campaigns, and parliamentary timing combined to force the 1807 Abolition Act.</div>
       </div>
-      <div class="stem-line">Trace how Caribbean revolt, British public campaigns, and parliamentary timing combined to force the 1807 Abolition Act.</div>
       
-      <div style="font-size: 0.76rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 4px 0 4px 0;">Step 1 • 3-Arena Interaction Map (Teacher Answer Key)</div>
-      <table class="level-table" style="margin-top: 2px; margin-bottom: 8px;">
-        <thead><tr><th style="width: 24%;">Arena</th><th>Expected Causal Evidence &amp; Link to the 1807 Act</th></tr></thead>
+      <div class="step1-caption">Step 1 • 3-Arena Interaction Map (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Arena</th><th>Expected Causal Evidence &amp; Link to the 1807 Act</th></tr></thead>
         <tbody>
-          <tr><td style="font-weight: 700;">Arena 1 • Caribbean Revolt</td><td>Half a million enslaved Africans rose across Saint-Domingue (1791); Toussaint Louverture forced French abolition (1794), Pitt lost 40,000 British troops, and General Dessalines declared independent Haiti (1 January 1804)—convincing MPs that importing fresh captives risked uncontrollable island revolts.</td></tr>
-<tr><td style="font-weight: 700;">Arena 2 • Public Pressure</td><td>Equiano’s 1789 bestseller, Thomas Clarkson’s 35,000-mile evidence chest and 8,000 Brookes ship posters, Josiah Wedgwood’s medallions, 519 petitions (1792), and 300,000 British households led by women boycotting slave-grown sugar turned British public opinion decisively against the trade.</td></tr>
-<tr><td style="font-weight: 700;">Arena 3 • Westminster (1807)</td><td>Rich planter MPs in the West India Lobby blocked William Wilberforce’s bills eleven times, until James Stephen’s 1806 wartime law (blocking British ships from supplying enemy French colonies) cut the trade drastically and cleared the path for Parliament’s 25 March 1807 Abolition Act.</td></tr>
+          <tr><td style="font-weight: 700;">Arena 1 • Caribbean Revolt</td><td>Half a million enslaved Africans rose across Saint-Domingue (<strong>1791</strong>); Toussaint Louverture forced French abolition (<strong>1794</strong>), Pitt lost 40,000 British troops, and General Dessalines declared independent Haiti (<strong>1 January 1804</strong>)—convincing MPs that importing fresh captives risked uncontrollable island revolts.</td></tr>
+<tr><td style="font-weight: 700;">Arena 2 • Public Pressure</td><td>Equiano’s <strong>1789</strong> bestseller, Thomas Clarkson’s <strong>35,000</strong>-mile evidence chest and 8,000 Brookes ship posters, Josiah Wedgwood’s medallions, 519 petitions (<strong>1792</strong>), and 300,000 British households led by women boycotting slave-grown sugar turned British public opinion decisively against the trade.</td></tr>
+<tr><td style="font-weight: 700;">Arena 3 • Westminster (1807)</td><td>Rich planter MPs in the <strong>West India Lobby</strong> blocked William Wilberforce’s bills eleven times, until James Stephen’s <strong>1806</strong> wartime law (blocking British ships from supplying enemy French colonies) cut the trade drastically and cleared the path for Parliament’s <strong>25 March 1807</strong> Abolition Act.</td></tr>
         </tbody>
       </table>
       
@@ -861,16 +986,18 @@
           <strong>Toussaint Louverture (1793) &amp; Brookes Tour</strong>
           <span class="recto-q-prompt">&mdash; Why did Haitian victory and public campaigns together break the West India Lobby in 1807 after eleven earlier defeats?</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> Louverture’s revolutionary army and Haiti’s 1804 independence proved plantation slavery could trigger devastating revolts (costing Britain 40,000 soldiers), while Brookes ship diagrams, Equiano’s memoir, and 300,000 sugar-boycotting homes stripped away moral support at home. Combined with James Stephen’s 1806 wartime strategy, the West India Lobby lost its majority—though 700,000 people remained enslaved on British plantations.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Louverture’s revolutionary army and Haiti’s <strong>1804</strong> independence proved plantation slavery could trigger devastating revolts (costing Britain <strong>40,000</strong> soldiers), while Brookes ship diagrams, Equiano’s memoir, and 300,000 sugar-boycotting homes stripped away moral support at home. Combined with James Stephen’s <strong>1806</strong> wartime strategy, the West India Lobby lost its majority—though 700,000 people remained enslaved on British plantations.</div>
       </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Connecting Arenas of Abolition</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Connecting Arenas of Abolition</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why Britain abolished the transatlantic slave trade in 1807 through both overseas upheaval and home campaigning.</div>
         </div>
-        <div class="stem-line">Explain why Britain abolished the transatlantic slave trade in 1807 through both overseas upheaval and home campaigning.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -905,21 +1032,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why were ordinary British households harder for the West India Lobby to ignore than a handful of MPs?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 16–17</span>
         <span class="spec-pill">Enquiry 7 of 7 &bull; Year 8</span>
       </div>
       <div class="q-title">Enquiry 7: From 1807 to Emancipation: Resistance, 1833 &amp; The £20m Price Tag (1807–1838)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Was emancipation in 1833–1838 granted by Parliament, or forced from below at a £20m price?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 16 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 16 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -931,51 +1060,53 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1807–1829</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did 700,000 captives stay enslaved after 1807, and what shook Demerara?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>West Africa Squadron ships like HMS Black Joke chased illegal slavers and freed 160,000 captives</li><li>Seven hundred thousand people remained enslaved across Jamaica, Barbados, and Guiana after 1807</li><li>Ten thousand Demerara workers protested peacefully for hidden rights → colonial troops shot hundreds</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1807–1829</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did 700,000 captives stay enslaved after 1807, and what shook Demerara?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li><strong>West Africa Squadron</strong> ships like HMS Black Joke chased illegal slavers and freed <strong>160,000</strong> captives</li><li>Seven hundred thousand people remained enslaved across Jamaica, Barbados, and Guiana after <strong>1807</strong></li><li>Ten thousand Demerara workers protested peacefully for hidden rights → colonial troops shot hundreds</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1831–1832</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Sam Sharpe’s 1831 general strike turn into the Baptist War?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Enslaved Baptist deacon Samuel Sharpe used prayer meetings to plan a peaceful Christmas strike for wages</li><li>When estate buildings burned on 27 December 1831, 60,000 workers rose across 200 Jamaican plantations</li><li>Troops killed 200 in combat and hanged 344 prisoners → Sharpe chose the gallows over slavery</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1831–1832</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Sam Sharpe’s 1831 general strike turn into the Baptist War?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Enslaved Baptist deacon Samuel Sharpe used prayer meetings to plan a peaceful Christmas strike for wages</li><li>When estate buildings burned on <strong>27 December 1831</strong>, <strong>60,000</strong> workers rose across 200 Jamaican plantations</li><li>Troops killed 200 in combat and hanged 344 prisoners → Sharpe chose the gallows over slavery</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1832–1833</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1832 Reform Act and women’s petitions secure the 1833 Act?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Missionary William Knibb and Quaker writer Elizabeth Heyrick rallied women&#39;s groups for immediate emancipation</li><li>The 1832 Great Reform Act stripped 56 rotten boroughs away from absentee sugar barons</li><li>Backed by 1.3 million petition signatures, MP Thomas Fowell Buxton passed the August 1833 Act</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1832–1833</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1832 Reform Act and women’s petitions secure the 1833 Act?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Missionary William Knibb and Quaker writer Elizabeth Heyrick rallied women&#39;s groups for immediate <strong>emancipation</strong></li><li>The <strong>1832</strong> Great Reform Act stripped 56 rotten boroughs away from absentee sugar barons</li><li>Backed by 1.3 million petition signatures, MP Thomas Fowell Buxton passed the <strong>August 1833</strong> Act</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1833–1837</div></td>
-          <td style="width: 34%; font-weight: 700;">What do the 1835–37 claims reveal about who got Britain’s £20m—and who did not?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Britain borrowed £20 million — 40% of its yearly budget — to pay 46,000 slaveholders, not captives</li><li>Claims enriched MP John Gladstone, paid £106,769, plus British widows and vicars, while captives got £0</li><li>Adults worked 40+ unpaid hours weekly and faced prison treadmills until James Williams exposed it</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1833–1837</div></td>
+          <td style="width: 33%; font-weight: 700;">What do the 1835–37 claims reveal about who got Britain’s £20m—and who did not?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Britain borrowed <strong>£20 million</strong> — 40% of its yearly budget — to pay <strong>46,000</strong> slaveholders, not captives</li><li>Claims enriched MP John Gladstone, paid <strong>£106,769,</strong> plus British widows and vicars, while captives got <strong>£0</strong></li><li>Adults worked 40+ unpaid hours weekly and faced prison treadmills until James Williams exposed it</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1 August 1838</div></td>
-          <td style="width: 34%; font-weight: 700;">What ended Apprenticeship in 1838, and what challenges remained?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Williams&#39;s account, 500,000 new signatures, and Trinidad strikes ended Apprenticeship two years early</li><li>At midnight on 1 August 1838, 800,000 people celebrated full freedom and buried chains in coffins</li><li>Freed families got no land, votes, or fair pay as planters imported indentured Indian labourers</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1 August 1838</div></td>
+          <td style="width: 33%; font-weight: 700;">What ended Apprenticeship in 1838, and what challenges remained?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Williams&#39;s account, <strong>500,000</strong> new signatures, and Trinidad strikes ended <strong>Apprenticeship</strong> two years early</li><li>At midnight on <strong>1 August 1838</strong>, <strong>800,000</strong> people celebrated full freedom and buried chains in coffins</li><li>Freed families got no land, votes, or fair pay as planters imported indentured Indian labourers</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 17 &bull; Right-Page Enquiry Task Guide &bull; Testing Public Myths of Abolition &amp; Judging Emancipation (1807–1838)</span>
-        <span class="tariff-chip">CAPSTONE MYTH &amp; AGENCY AUDIT &bull; Full Answer Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 17 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">CAPSTONE MYTH &amp; AGENCY AUDIT</span>
+        </div>
+        <div class="stem-line">Refute three common myths, sort pressures from below against laws from above, and defend a precision verb using enslaved voices.</div>
       </div>
-      <div class="stem-line">Refute three common myths, sort pressures from below against laws from above, and defend a precision verb using enslaved voices.</div>
       
-      <div style="font-size: 0.76rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 4px 0 4px 0;">Step 1 • Refuting Three Public Myths (Teacher Answer Key)</div>
-      <table class="level-table" style="margin-top: 2px; margin-bottom: 8px;">
-        <thead><tr><th style="width: 24%;">Public Myth</th><th>Archival Reality &amp; Proof Key</th></tr></thead>
+      <div class="step1-caption">Step 1 • Refuting Three Public Myths (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Public Myth</th><th>Archival Reality &amp; Proof Key</th></tr></thead>
         <tbody>
-          <tr><td style="font-weight: 700;">Myth 1: “Britain freed all enslaved people in 1807 out of pure generosity.”</td><td>False. The 1807 Act banned only British slave ships, leaving 700,000 people enslaved across Jamaica, Barbados, and Guiana. Abolition followed Haitian revolt, mass British petitions/boycotts, and 1806 wartime strategy—not pure generosity.</td></tr>
-<tr><td style="font-weight: 700;">Myth 2: “Everyone on plantations became free and paid on 1 August 1834.”</td><td>False. The 1833 Act forced adults into unpaid ‘Apprenticeship’ (40+ unpaid hours a week and brutal prison treadmills) until James Williams’s 1837 memoir, 500,000 new signatures, and Trinidad strikes forced full emancipation on 1 August 1838.</td></tr>
-<tr><td style="font-weight: 700;">Myth 3: “Britain compensated formerly enslaved families for stolen labour.”</td><td>False. Britain borrowed £20 million (40% of its yearly budget) to pay 46,000 slaveholders—including MP John Gladstone (£106,769) plus British widows and vicars—while formerly enslaved families received £0, no land, and no votes.</td></tr>
+          <tr><td style="font-weight: 700;">Myth 1: “Britain freed all enslaved people in 1807 out of pure generosity.”</td><td>False. The <strong>1807</strong> Act banned only British slave ships, leaving <strong>700,000</strong> people enslaved across Jamaica, Barbados, and Guiana. Abolition followed Haitian revolt, mass British petitions/boycotts, and <strong>1806</strong> wartime strategy—not pure generosity.</td></tr>
+<tr><td style="font-weight: 700;">Myth 2: “Everyone on plantations became free and paid on 1 August 1834.”</td><td>False. The <strong>1833</strong> Act forced adults into unpaid ‘Apprenticeship’ (40+ unpaid hours a week and brutal prison treadmills) until James Williams’s <strong>1837</strong> memoir, 500,000 new signatures, and Trinidad strikes forced full emancipation on <strong>1 August 1838</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Myth 3: “Britain compensated formerly enslaved families for stolen labour.”</td><td>False. Britain borrowed <strong>£20 million</strong> (40% of its yearly budget) to pay <strong>46,000</strong> slaveholders—including MP John Gladstone (<strong>£106,769</strong>) plus British widows and vicars—while formerly enslaved families received £0, no land, and no votes.</td></tr>
         </tbody>
       </table>
       
@@ -985,7 +1116,7 @@
           <strong>Pressure From Below (Caribbean &amp; Public)</strong>
           <span class="recto-q-prompt">&mdash; Caribbean resistance &amp; British public campaigns:</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> Demerara protest (10,000 workers), Samuel Sharpe’s 1831–32 Baptist War (60,000 strikers across 200 Jamaican estates), James Williams’s 1837 treadmill exposé, Trinidad strikes, missionary William Knibb, Quaker writer Elizabeth Heyrick’s women’s groups, and 1.3 million (1833) + 500,000 (1838) petition signatures.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Demerara protest (10,000 workers), Samuel Sharpe’s <strong>1831–32</strong> Baptist War (60,000 strikers across 200 Jamaican estates), James Williams’s <strong>1837</strong> treadmill exposé, Trinidad strikes, missionary William Knibb, Quaker writer Elizabeth Heyrick’s women’s groups, and 1.3 million (<strong>1833</strong>) + 500,000 (1838) petition signatures.</div>
       </div>
 
       <div class="recto-q-answer">
@@ -994,7 +1125,7 @@
           <strong>Action From Above (Westminster &amp; Law)</strong>
           <span class="recto-q-prompt">&mdash; Westminster reforms &amp; compensation laws:</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> West Africa Squadron (HMS Black Joke freeing 160,000 captives), the 1832 Great Reform Act stripping 56 rotten boroughs from absentee sugar barons, MP Thomas Fowell Buxton’s August 1833 Act, the £20 million slaveholder compensation loan, and Parliament ending Apprenticeship two years early on 1 August 1838.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>West Africa Squadron (HMS Black Joke freeing 160,000 captives), the <strong>1832</strong> Great Reform Act stripping 56 rotten boroughs from absentee sugar barons, MP Thomas Fowell Buxton’s <strong>August 1833</strong> Act, the £20 million slaveholder compensation loan, and Parliament ending Apprenticeship two years early on <strong>1 August 1838</strong>.</div>
       </div>
 
       <div class="recto-q-answer">
@@ -1003,16 +1134,18 @@
           <strong>Enslaved &amp; Apprentice Voices + Treadmill Tour (Precision Verb)</strong>
           <span class="recto-q-prompt">&mdash; Using both voices above, defend the precision verb you ticked for how enslaved resistance shaped 1833–1838:</span>
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> Best verbs: ‘forced’ or ‘accelerated’. Samuel Sharpe’s 1831–32 Baptist War (‘I would rather die upon yonder gallows than live in slavery’) proved slavery could no longer be policed safely, forcing MPs to pass the 1833 Act once the 1832 Reform Act weakened sugar barons. Likewise, James Williams’s 1837 account of treadmill floggings exposed Apprenticeship’s cruelty and accelerated full freedom to 1838.</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Best verbs: ‘forced’ or ‘accelerated’. Samuel Sharpe’s <strong>1831–32</strong> Baptist War (‘I would rather die upon yonder gallows than live in slavery’) proved slavery could no longer be policed safely, forcing MPs to pass the <strong>1833</strong> Act once the <strong>1832</strong> Reform Act weakened sugar barons. Likewise, James Williams’s 1837 account of treadmill floggings exposed Apprenticeship’s cruelty and accelerated full freedom to 1838.</div>
       </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Synoptic Historical Verdict</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Synoptic Historical Verdict</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“Emancipation between 1833 and 1838 was forced from below by enslaved people and ordinary campaigners rather than granted from above by Parliament.” How far do you agree?</div>
         </div>
-        <div class="stem-line">“Emancipation between 1833 and 1838 was forced from below by enslaved people and ordinary campaigners rather than granted from above by Parliament.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -1052,72 +1185,26 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did Sam Sharpe’s execution in May 1832 weaken rather than strengthen Jamaican slaveholders?</div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      <div class="clue-box" style="margin-bottom: 10px;"><strong>Printed Centrefold / Visual Comparison Pages:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>p. 10:</strong> Look → Listen → Annotate: Roaring River Estate, Jamaica (1778)</li><li><strong>p. 11:</strong> Look → Listen → Compare: Destruction of Roehampton Estate (1832)</li></ul></div>
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
-          <td style="width: 34%; font-weight: 700;">The East India Company &amp; Mughal Bengal (1600–1757)</td>
-          <td>218 London merchants pooled £68,000 → funded armed galleons without risking royal money</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
-          <td style="width: 34%; font-weight: 700;">The Transatlantic Slave Trade, Middle Passage &amp; The Zong Trial (1619–1783)</td>
-          <td>Ships left Liverpool and Bristol with guns, brass pans, iron bars, and textiles for West Africa</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
-          <td style="width: 34%; font-weight: 700;">Plantation Reality, Queen Nanny &amp; Maroon Resistance (1655–1740)</td>
-          <td>Oliver Cromwell&#39;s 1655 Western Design fleet seized Jamaica from Spain → shattered Spanish control</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
-          <td style="width: 34%; font-weight: 700;">The Thirteen Colonies, The Proclamation of 1763 &amp; The Boston Tea Party (1763–1773)</td>
-          <td>Winning the Seven Years&#39; War in 1763 left Britain £133m in debt → London sought cheaper defence</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
-          <td style="width: 34%; font-weight: 700;">The American Revolution, 1776 Declaration &amp; The Black Loyalists (1775–1783)</td>
-          <td>Redcoats marched for Concord weapon stores on 19 April 1775 → a shot on Lexington Green started war</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
-          <td style="width: 34%; font-weight: 700;">The Haitian Revolution &amp; The 1807 Abolition Act (1787–1807)</td>
-          <td>Twelve campaigners including Granville Sharp and Thomas Clarkson formed the Abolition Society in May 1787</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
-          <td style="width: 34%; font-weight: 700;">From 1807 to Emancipation: Resistance, 1833 &amp; The £20m Price Tag (1807–1838)</td>
-          <td>West Africa Squadron ships like HMS Black Joke chased illegal slavers and freed 160,000 captives</td>
-        </tr></tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    HistoryStep &bull; The First British Empire (1600–1838) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>

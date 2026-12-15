@@ -1958,201 +1958,31 @@ function buildRetrievalCompanionHtml(spec, unitData) {
 
 function buildSchemeOfWorkHtml(spec, unitData) {
   require('./components/resolve_unit_enquiries.cjs').normalizeUnitLessonEnquiries(unitData);
-  const lessons = unitData.lessons;
-  const isV4Illustrated = WORLD_ILLUSTRATED_V4_UNITS.has(spec.unitId);
-  function renderLessonPairPage(idxA, idxB, pgNum) {
-    return `
-    <div class="sow-page">
-      <div class="sow-head">
-        <span>WALK-IN LESSON PLANS • ENQUIRIES ${idxA + 1} &amp; ${idxB + 1}</span>
-        <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
-      </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:3.4mm; justify-content:space-between;">
-        ${[idxA, idxB]
-          .map((i) => {
-            const l = lessons[i];
-            const tn = l.teacher_notes || {};
-            const objs = (tn.objectives || []).slice(0, 3);
-            const tbRef = isV4Illustrated ? `TB pp.${2 + i * 2}–${3 + i * 2}` : `TB p.${i + 4}`;
-            return `
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid ${spec.themePrimary}; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry ${i + 1}: ${escapeHtml(shortLessonTitle(l.title))}</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:${spec.themePrimary}; white-space:nowrap;">${tbRef} • WB pp.${3 + i * 2}–${4 + i * 2}</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:${spec.themePrimary}; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: ${escapeHtml(l.enquiryQuestion)}
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> ${escapeHtml(tn.primer || '')}
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    ${objs.map((o) => `<li>${escapeHtml(o.objective || o)}</li>`).join('')}
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“${escapeHtml((((l.tasks || []).find((t) => t.type === 'big_question') || (l.tasks && l.tasks[2]) || {}).model_answer || ''))}”</em>
-              </div>
-            </div>`;
-          })
-          .join('')}
-      </div>
-      <div class="sow-foot">
-        <span>HistoryStep • Walk-In Primary Teacher Guide</span>
-        <span class="sow-pill">Page ${pgNum} of 6</span>
-      </div>
-    </div>`;
-  }
-
+  const { renderKs2WalkInGuideHtml } = require('./components/render_ks2_nqt_sow_template.cjs');
   const decoderKeyHtml = spec.finalePairs
     .map((fp, i) => `<strong>${i + 1}. ${escapeHtml(fp.left)}</strong> = ${escapeHtml(fp.right)}`)
     .join(' &nbsp;&bull;&nbsp; ');
 
-  return `<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8">
-  <title>KS2 ${escapeHtml(spec.shortTitle)} • Walk-In Teacher Guide &amp; 6-Lesson Scheme of Work</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    @page { size: 210mm 297mm; margin: 0; }
-    body { background: #cbd5e1; font-family: 'Inter', sans-serif; color: #0f172a; display: flex; flex-direction: column; align-items: center; }
-    .screen-toolbar { width: 100%; background: #0f172a; color: #fff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid ${spec.themeAccent}; position: sticky; top: 0; z-index: 50; }
-    .screen-toolbar a, .screen-toolbar button { background: ${spec.themePrimary}; color: #fff; border: 1px solid #fbbf24; padding: 5px 12px; border-radius: 5px; font-size: 8.5pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px; }
-    .sow-page { width: 210mm; height: 297mm; max-height: 297mm; background: #fff; margin: 8mm auto; padding: 9.5mm 11.5mm; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; page-break-after: always; break-after: page; box-shadow: 0 8px 24px rgba(15,23,42,0.15); }
-    @media print { body { background: #fff; } .screen-toolbar { display: none !important; } .sow-page { margin: 0; box-shadow: none !important; } .sow-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; } }
-    .sow-head { display: flex; justify-content: space-between; border-bottom: 1.5px solid ${spec.themePrimary}; padding-bottom: 1.6mm; margin-bottom: 2.2mm; font-size: 7.4pt; font-weight: 800; color: ${spec.themePrimary}; text-transform: uppercase; }
-    .sow-foot { display: flex; justify-content: space-between; border-top: 1px solid #cbd5e1; padding-top: 1.6mm; margin-top: 2.2mm; font-size: 7.4pt; color: #64748b; font-weight: 600; }
-    .sow-pill { background: ${spec.themePrimary}; color: #fff; padding: 1.5px 8px; border-radius: 3px; font-weight: 800; }
-    .panel { border: 1.2px solid #cbd5e1; border-left: 4px solid ${spec.themePrimary}; border-radius: 5px; padding: 3mm 3.8mm; background: #f8fafc; }
-    .panel h3 { font-size: 8.8pt; font-weight: 800; margin-bottom: 1mm; color: ${spec.themeDark}; }
-    .panel p, .panel li { font-size: 7.8pt; line-height: 1.35; color: #1e293b; }
-    .panel ul { padding-left: 4.5mm; }
-  </style>
-</head>
-<body>
-  <div class="screen-toolbar">
-    <div style="font-size:9pt;font-weight:700;">KS2 ${escapeHtml(spec.shortTitle)} • Walk-In Teacher Guide &amp; 6-Lesson SOW</div>
-    <div>
-      <a href="/?view=lessons&unit=${spec.unitId}">← Back to Unit Hub</a>
-      <a href="/pdfs/${spec.unitId}_scheme_of_work.pdf" download>⬇ Download PDF</a>
-      <button onclick="window.print()">🖨 Print Teacher Guide</button>
-    </div>
-  </div>
-
-  <!-- PAGE 1: OVERVIEW & UNIVERSAL SCAFFOLDING -->
-  <div class="sow-page">
-    <div style="background:linear-gradient(135deg,${spec.themeDark} 0%,${spec.themePrimary} 100%); color:#fff; border-radius:6px; padding:4.8mm 6mm; border-bottom:3px solid ${spec.themeAccent};">
-      <div style="font-size:7.4pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.08em;">Key Stage 2 Primary History • Walk-In Planning Pack</div>
-      <h1 style="font-family:'Cinzel',serif; font-size:14.6pt; margin:1.2mm 0;">${escapeHtml(spec.shortUpper)}: TEACHER GUIDE &amp; SOW</h1>
-      <p style="font-family:'Lora',serif; font-style:italic; font-size:8.8pt; color:#fef3c7;">6 Modular 3-Act Enquiries • ${escapeHtml(spec.coverSubtitle)} • 100% Commercially Cleared Sources</p>
-    </div>
-
-    <div class="panel">
-      <h3>1. Statutory National Curriculum Alignment</h3>
-      <p>${spec.sowAlign}</p>
-    </div>
-
-    <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
-      <h3>2. Universal Single-Tier Historian Scaffolding Across Key Stage 2</h3>
-      <ul>
-        <li><strong>Phonetic Vocabulary &amp; Clear Primary Prose:</strong> Every enquiry opens with phonetic <strong>Syllable Key Words</strong> so every pupil can pronounce and use specialist historical terms confidently.</li>
-        <li><strong>One Universal Scaffold for All Pupils:</strong> Every extended writing task provides <strong>1 universal Sentence Starter</strong> and <strong>1 Historian Word Bank</strong>, paired with an aspirational <strong>Model Historian Answer (WAGOLL)</strong> for whole-class feedback.</li>
-      </ul>
-    </div>
-
-    <div class="panel" style="border-left-color:#b45309; background:#fffbeb;">
-      <h3>3. Complete Print &amp; Digital Classroom Suite</h3>
-      <ul>
-        ${isV4Illustrated
-          ? '<li><strong>16-Page Illustrated Classroom Textbook:</strong> Reusable illustrated reading book (4 folded A3 sheets).</li>'
-          : '<li><strong>12-Page Classroom Textbook:</strong> Reusable single-column reading book (3 folded A3 sheets).</li>'}
-        <li><strong>16-Page Master Pupil Workbook OR 6 Standalone 2-Page A4 Worksheets:</strong> Generous primary ruled lines.</li>
-        <li><strong>4-Page Retrieval Companion (24 Questions) + Interactive Chronology Slider &amp; Oracy Arena.</strong></li>
-      </ul>
-    </div>
-
-    <div class="sow-foot">
-      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
-      <span class="sow-pill">Page 1 of 6</span>
-    </div>
-  </div>
-
-  <!-- PAGE 2: 6-ENQUIRY SEQUENCE AT A GLANCE -->
-  <div class="sow-page">
-    <div class="sow-head">
-      <span>6-ENQUIRY SEQUENCE AT A GLANCE</span>
-      <span>CHRONOLOGICAL &amp; REPROGRAPHICS MAP</span>
-    </div>
-    <table style="width:100%; border-collapse:collapse; font-size:8pt; flex:1;">
-      <thead>
-        <tr style="background:#0f172a; color:#fff;">
-          <th style="padding:2.4mm; text-align:left; width:13mm;">No.</th>
-          <th style="padding:2.4mm; text-align:left; width:29mm;">Period</th>
-          <th style="padding:2.4mm; text-align:left; width:48mm;">Enquiry Title</th>
-          <th style="padding:2.4mm; text-align:left;">Central Enquiry Question</th>
-          <th style="padding:2.4mm; text-align:left; width:35mm;">Print Pages</th>
-        </tr>
-      </thead>
-      <tbody>
-        ${lessons
-          .map(
-            (l, i) => `
-          <tr style="border-bottom:1px solid #cbd5e1; background:${i % 2 === 0 ? '#fff' : '#f8fafc'};">
-            <td style="padding:2.5mm;"><strong>L0${i + 1}</strong></td>
-            <td style="padding:2.5mm;">${escapeHtml(spec.lessonPeriods[i])}</td>
-            <td style="padding:2.5mm;"><strong>${escapeHtml(shortLessonTitle(l.title))}</strong></td>
-            <td style="padding:2.5mm;">${escapeHtml(l.enquiryQuestion)}</td>
-            <td style="padding:2.5mm;">${isV4Illustrated ? `TB pp.${2 + i * 2}–${3 + i * 2}` : `TB p.${i + 4}`} • WB pp.${3 + i * 2}–${4 + i * 2}</td>
-          </tr>`
-          )
-          .join('')}
-      </tbody>
-    </table>
-    <div class="sow-foot">
-      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
-      <span class="sow-pill">Page 2 of 6</span>
-    </div>
-  </div>
-
-  ${renderLessonPairPage(0, 1, 3)}
-  ${renderLessonPairPage(2, 3, 4)}
-  ${renderLessonPairPage(4, 5, 5)}
-
-  <!-- PAGE 6: QUICK-CHECK CHRONOLOGY & FINALE MARKING KEY -->
-  <div class="sow-page">
-    <div class="sow-head">
-      <span>MASTER WORKSHEET CHRONOLOGY &amp; VOCABULARY KEY</span>
-      <span>FAST CLASSROOM MARKING CRIB</span>
-    </div>
-    <div style="flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:2.8mm;">
-      <div class="panel">
-        <h3>Task 2 Chronology Challenge Correct Numbering (1 = Earliest, 4 = Latest)</h3>
-        <ul>
-          ${spec.chronoKeyLines.map((line, i) => `<li><strong>Lesson ${i + 1}:</strong> ${escapeHtml(line)}</li>`).join('\n          ')}
-        </ul>
-      </div>
-      <div class="panel" style="border-left-color:#1d4ed8; background:#eff6ff;">
-        <h3>Workbook Page 15 Finale A • Evidence Decoder Key</h3>
-        <p>${decoderKeyHtml}</p>
-      </div>
-      <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
-        <h3>Commercial Copyright &amp; Provenance Assurance</h3>
-        <p>Every visual plate in <em>${escapeHtml(spec.shortTitle)}</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, and original HistoryStep Natural Earth Cartography). Full accession credits appear in <code>${spec.unitId}_source_bibliography.pdf</code>.</p>
-      </div>
-    </div>
-    <div class="sow-foot">
-      <span>HistoryStep • Walk-In Primary Teacher Guide</span>
-      <span class="sow-pill">Page 6 of 6</span>
-    </div>
-  </div>
-</body>
-</html>`;
+  return renderKs2WalkInGuideHtml({
+    unitId: spec.unitId,
+    shortTitle: spec.shortTitle,
+    bannerEyebrow: 'Key Stage 2 Primary History • Walk-In Planning Pack',
+    bannerTitle: `${spec.shortUpper}: TEACHER GUIDE & SOW`,
+    bannerSubtitle: `6 Modular 3-Act Enquiries • ${spec.coverSubtitle} • 100% Commercially Cleared Sources`,
+    themePrimary: spec.themePrimary,
+    themeDark: spec.themeDark,
+    themeAccent: spec.themeAccent,
+    ncHeading: '1. Statutory National Curriculum Alignment',
+    ncBodyHtml: spec.sowAlign,
+    periods: spec.lessonPeriods,
+    lessons: unitData.lessons,
+    chronoListHtml: spec.chronoKeyLines
+      .map((line, i) => `<li><strong>Lesson ${i + 1}:</strong> ${escapeHtml(line)}</li>`)
+      .join('\n          '),
+    finaleHeading: 'Workbook Page 15 Finale A • Evidence Decoder Key',
+    finaleBodyHtml: decoderKeyHtml,
+    provenanceHtml: `Every visual plate in <em>${escapeHtml(spec.shortTitle)}</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, and original HistoryStep Natural Earth Cartography). Full accession credits appear in <code>${spec.unitId}_source_bibliography.pdf</code>.`,
+  });
 }
 
 function buildBibliographyHtml(spec, rightsUnit) {
@@ -2238,6 +2068,12 @@ async function auditAndPrintPdf(browser, htmlContent, htmlPaths, pdfPaths, pageS
             });
           }
         });
+      });
+      const calibrated = await page.content();
+      for (const hp of htmlPaths) fs.writeFileSync(hp, calibrated, 'utf8');
+    } else if (pageSelector === '.sow-page') {
+      await page.evaluate(() => {
+        if (typeof window.__autoFitSowPages === 'function') window.__autoFitSowPages();
       });
       const calibrated = await page.content();
       for (const hp of htmlPaths) fs.writeFileSync(hp, calibrated, 'utf8');

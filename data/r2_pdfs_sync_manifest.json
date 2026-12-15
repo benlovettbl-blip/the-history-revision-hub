@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-15T14:29:38.908Z",
+  "updatedAt": "2026-12-15T14:44:33.854Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -6374,11 +6374,11 @@
       "uploadedAt": "2026-12-13T10:31:51.088Z"
     },
     "pdfs/ks2_ww2_scheme_of_work.pdf": {
-      "sha256": "d15cd107fb803f54c7565e941e15868fe6009e4784e6d85c6957cde657a2762a",
-      "md5": "50024fc850be84ed586f76e63632cc9d",
-      "bytes": 1854708,
-      "mtimeMs": 1797344677523,
-      "uploadedAt": "2026-12-15T14:29:38.766Z"
+      "sha256": "debf164dff5066a9e60da6b6a4281f0d3fc4c81d4288772c1dd5b16256acfce4",
+      "md5": "c3591a2be6e8a43ce3700f6c97e88836",
+      "bytes": 1903995,
+      "mtimeMs": 1797345813486,
+      "uploadedAt": "2026-12-15T14:44:33.769Z"
     },
     "pdfs/ks2_ww2_retrieval_companion.pdf": {
       "sha256": "3554344d02a0991c22ffeea6d34f9320f2fae434f148adff04b8333a20181ea6",
@@ -13976,11 +13976,11 @@
       "uploadedAt": "2026-12-15T00:16:10.185Z"
     },
     "pdfs/ks2_ww2/ks2_ww2_scheme_of_work.pdf": {
-      "sha256": "d15cd107fb803f54c7565e941e15868fe6009e4784e6d85c6957cde657a2762a",
-      "md5": "50024fc850be84ed586f76e63632cc9d",
-      "bytes": 1854708,
-      "mtimeMs": 1797344677525,
-      "uploadedAt": "2026-12-15T14:29:38.698Z"
+      "sha256": "debf164dff5066a9e60da6b6a4281f0d3fc4c81d4288772c1dd5b16256acfce4",
+      "md5": "c3591a2be6e8a43ce3700f6c97e88836",
+      "bytes": 1903995,
+      "mtimeMs": 1797345813488,
+      "uploadedAt": "2026-12-15T14:44:33.854Z"
     }
   }
 }

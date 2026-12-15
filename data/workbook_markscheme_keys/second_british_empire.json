@@ -1,0 +1,274 @@
+{
+  "unitId": "second_british_empire",
+  "version": "1.0",
+  "lessons": {
+    "lesson_1": {
+      "step1Heading": "Step 1 • Causation Web Scaffolder (1783–1889)",
+      "tableCols": [
+        "Turning Point",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1. 1783 • Loss of 13 Colonies & Mercantilism",
+          "After losing 13 American colonies in 1783, Navigation Acts forced colonies to ship sugar and cotton in British hulls, locking out Dutch and French rivals and building gold reserves. Link → Protecting global sugar and cotton sea lanes meant defeating French and Spanish battle fleets."
+        ],
+        [
+          "2. 1805 • Trafalgar Secures Sea Lanes",
+          "At Trafalgar (1805), Nelson steered 27 British ships in two columns straight through 33 enemy ships, capturing 19 with zero British ships lost—securing Pax Britannica sea control. Link → Keeping hundreds of warships seaworthy across oceans required industrial mass production at home."
+        ],
+        [
+          "3. 1803–1860 • Portsmouth Block Mills & Warrior",
+          "10,000 Portsmouth workers and Marc Brunel's 1803 steam block assembly line supplied wooden fleets; in 1860, iron-armoured steamship HMS Warrior made wooden ships obsolete overnight. Link → When France, Germany, and Russia built steel fleets, Britain codified permanent naval dominance."
+        ],
+        [
+          "4. 1889 • Naval Defence Act (Two-Power Standard)",
+          "Parliament voted £21.5m under the 1889 Naval Defence Act, making the Two-Power Standard law: the Royal Navy had to match the next two largest foreign fleets combined."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check",
+          "prompt": "What If Check: If Portsmouth Dockyard had never mechanised pulley blocks or built ironclads like HMS Warrior, how would Trafalgar’s 1805 victory have fared by 1889?",
+          "answer": "Without Portsmouth's mass-produced blocks, copper sheathing, and ironclads like HMS Warrior, Britain could not have repaired global fleets or kept pace with French and German steel ships by 1889."
+        },
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Core Argument: Weigh British sea-power strategy against dockyard industry—which mattered more to keeping global sea lanes open?",
+          "answer": "Battlefield command at Trafalgar won sea supremacy in 1805, yet industrial dockyards at Portsmouth sustained it across a full century by turning steam and iron into lasting deterrence."
+        },
+        {
+          "code": "Source",
+          "label": "Step 2 • Lower-Deck Memoir & Crane Map (Audio Tour)",
+          "prompt": "How does Robinson’s lower-deck memoir challenge triumphant empire maps like Walter Crane’s 1886 pink world chart (Audio Tour)?",
+          "answer": "Robinson's memoir exposes harsh discipline and silenced ordinary sailors beneath the glory, challenging cheerful pink imperial maps that hid the human cost of Pax Britannica."
+        }
+      ]
+    },
+    "lesson_2": {
+      "step1Heading": "Step 1 • 3-Phase Textile Reversal Scaffolder",
+      "tableCols": [
+        "Dimension / Focus",
+        "1650–1700 Mughal Workshop",
+        "1721–1765 Calico Acts & Diwani",
+        "1800–1850 Mills & Tariff Wall"
+      ],
+      "tableRows": [
+        [
+          "Control of Cloth & Taxes",
+          "Mughal Bengal & Gujarat (>25% world cloth; Dhaka muslin)",
+          "1700/1721 Calico Acts barred printed Indian cotton in Britain; 1765 Diwani gave the East India Company tax control over 20 million Bengalis [2.2–2.3].",
+          "British Crown/Company rule imposed 70% tariffs on Indian cottons while letting Lancashire machine cloth enter India almost tax-free [2.4]."
+        ],
+        [
+          "Prices, Silver & Tariffs",
+          "Indian buyers spurned rough European woollens, forcing European traders to pay in silver bars and gold coins [2.1].",
+          "After 1765, the Company bought Indian silk using Bengali land taxes instead of London silver; agents forced weavers down to 8–10 annas per Rupee [2.3].",
+          "Steam Lancashire mills undercut handlooms, 70% UK import duties blocked Indian exports, and India became a raw-cotton supplier [2.4–2.5]."
+        ],
+        [
+          "Impact on Weavers",
+          "Millions of skilled Bengal and Gujarat families crafted fine muslin, bright calicoes, and silk in thriving cities like Dhaka [2.1, 2.5].",
+          "Company peons guarded weavers, forced below-cost advances, and banned selling to rival merchants [2.3].",
+          "Dhaka fell from 150,000 to under 30,000 residents; ruined weavers became landless cotton growers—Bentinck noted weavers' bones bleaching India's plains [2.5]."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Core Argument: Why did Bengal shift from the world’s leading cloth exporter to a raw-cotton supplier by 1850?",
+          "answer": "Bengal shifted from global workshop to raw-cotton exporter through political coercion first (1721 Calico Acts, 1765 Diwani taxes, 1775 forced advances) and unequal 70% tariff walls paired with Lancashire steam power after 1813."
+        },
+        {
+          "code": "Source",
+          "label": "Step 2 • 1775 Weavers & 1765 Diwani (Audio Tour)",
+          "prompt": "Machines vs Laws Check: Using this 1775 petition alongside tariff and city-population evidence from your notes, explain why steam looms alone did not destroy Bengal’s weavers:",
+          "answer": "Even before peak steam power, armed Company agents coerced weavers into below-cost advances with Bengali tax money, and 70% import duties closed European markets—proving political power crushed rivals alongside factory looms."
+        }
+      ]
+    },
+    "lesson_3": {
+      "step1Heading": "Step 1 • Margin Audit Scaffolder (1857)",
+      "tableCols": [
+        "Primary Source Extract",
+        "Wide-Margin Expected Annotations"
+      ],
+      "tableRows": [
+        [
+          "Source 1 • Barrackpore Sepoy Deposition (March 1857)",
+          "Biting cow-fat and pig-fat paper cartridges violated sacred Hindu and Muslim dietary rules, convincing soldiers of a deliberate plot to break caste and convert them to Christianity."
+        ],
+        [
+          "Source 2 • The Azamgarh Proclamation (August 1857)",
+          "Azamgarh appeals to dispossessed landlords (like annexed Awadh/Doctrine of Lapse victims), ruined handloom artisans undercut by British cloth, and excluded native officials—proving broad civilian anger beyond cartridges."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Cross-Ref",
+          "label": "Source Corroboration",
+          "prompt": "How do the extracts support or challenge one another?",
+          "answer": "Annexing Awadh (75,000 sepoys), Doctrine of Lapse, and leaders like Rani Lakshmibai of Jhansi show a wider anti-Company rising; yet fighting stayed largely inside northern/central India before the 1858 Government of India Act imposed direct Crown Raj."
+        },
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Core Argument: Why did 1857 escalate beyond a barracks mutiny, and how did direct Crown rule reshape British governance?",
+          "answer": "Cartridges triggered Meerut on 10 May 1857, yet Dalhousie's land grabs, artisan ruin, and allegiance to Bahadur Shah Zafar escalated it into a broad regional uprising—ending Company rule under the 1858 Raj."
+        }
+      ]
+    },
+    "lesson_4": {
+      "step1Heading": "Step 1 • Scramble for Africa Interactive Map",
+      "tableCols": [
+        "Map Pin / Criterion",
+        "Expected Pupil Geography & Evidence Key"
+      ],
+      "tableRows": [
+        [
+          "1. Berlin Conference (1884–85)",
+          "Bismarck hosted 14 Western nations (0 Africans invited); Effective Occupation rules forced empires to conquer inland rather than claim coast forts."
+        ],
+        [
+          "2. Egypt & Suez Corridor",
+          "Control of Egypt and Suez anchored British ambitions south along the Nile toward Sudan."
+        ],
+        [
+          "3. West Africa / Ashanti Resistance",
+          "West African states like Ashanti resisted coastal-to-inland British columns armed with Maxim guns and quinine."
+        ],
+        [
+          "4. Sudan / Omdurman (1898)",
+          "At Omdurman (1898), Kitchener's Maxim guns firing 600 rounds/min killed over 10,000 Sudanese fighters against 48 British dead."
+        ],
+        [
+          "5. Ethiopia / Horn Resistance",
+          "One of the rare African states that successfully defended its independence on the battlefield against European partition."
+        ],
+        [
+          "6. Congo Free State (Rubber Terror)",
+          "Leopold II's guards burned villages and severed hands for rubber quotas—E. D. Morel exposed the crime as roughly 10 million Congolese died."
+        ],
+        [
+          "7. Matabeleland (King Lobengula 1888)",
+          "King Lobengula wrote to Queen Victoria exposing treaty deception: 'England is the chameleon and my country is that fly.'"
+        ],
+        [
+          "Technology & Medicine",
+          "Daily quinine shielded European soldiers from malaria, while Maxim machine guns (600 rounds/min) turned tiny colonial columns into overwhelming firepower—e.g. 10,000 vs 48 dead at Omdurman."
+        ],
+        [
+          "Paper Rules & Terror",
+          "Berlin's 1884–85 Effective Occupation rule triggered a race to plant inland flags, while Congo rubber quotas backed by hostage-taking and severed hands extracted profits at a cost of ~10 million lives."
+        ],
+        [
+          "Ideology vs Sovereignty",
+          "Kipling claimed Europe bore a Christian 'White Man's Burden', whereas King Lobengula's chameleon metaphor exposed treaty fraud designed to seize African land and minerals."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Voice 1",
+          "label": "Voice A • Rudyard Kipling (Feb 1899)",
+          "prompt": "Note Kipling's 'Half-devil and half-child' phrasing [4.4].",
+          "answer": "Kipling disguised violent land grabs and mineral monopolies as moral duty toward supposedly childlike peoples."
+        },
+        {
+          "code": "Voice 2",
+          "label": "Voice B • King Lobengula (Nov 1888)",
+          "prompt": "Focus on Lobengula telling Victoria his treaty had been distorted.",
+          "answer": "Lobengula exposed British deceit directly to the Crown, turning nature imagery ('chameleon' and 'fly') against imperial promises."
+        },
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Core Argument: Which driver mattered most in carving up 90% of Africa by 1914—Berlin’s diplomatic rules, industrial weapons/medicine, or raw-material profits?",
+          "answer": "Berlin's Effective Occupation sparked the scramble, profit in rubber and minerals supplied the motive, and quinine plus Maxim guns provided the decisive physical means to conquer 90% of Africa by 1914."
+        }
+      ]
+    },
+    "lesson_5": {
+      "step1Heading": "Step 1 • Imperial Claims Scaffolder (1851–1914)",
+      "tableCols": [
+        "Dimension / Focus",
+        "View A: Lord Curzon (1901)",
+        "View B: Dadabhai Naoroji (1901)"
+      ],
+      "tableRows": [
+        [
+          "Main Claim & Aim",
+          "Claims British rule was 'the greatest instrument for good', bringing impartial law, peace, 25,000 miles of railways, telegraphs, and famine relief [5.2].",
+          "Argues British rule drained £30–40 million yearly from Indian taxes to England with zero return—causing recurring famines and starving India of schools [5.3–5.4]."
+        ],
+        [
+          "Loaded Tone Words",
+          "'Under Providence', 'greatest instrument for good', 'impartial reign of law', 'shield millions from famine'.",
+          "'Exhausting, bleeding process', 'extract vast fortunes', 'drained from India', 'Un-British Rule'."
+        ],
+        [
+          "Evidence Left Out",
+          "Curzon omits army deployment on railways, 10 million famine deaths under Viceroy Lytton while grain exported, Koh-i-Noor plunder, and Swadeshi boycotts [5.1–5.5].",
+          "Naoroji downplays physical infrastructure built (25,000 miles of track/canals) and how English law/printing also helped nationalists like Congress organise Swaraj [5.2, 5.4–5.5]."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Core Argument & Judgement",
+          "prompt": "My Core Argument: Did the Second British Empire mainly modernise its colonies or drain them? Weigh both accounts with evidence.",
+          "answer": "Railways, canals, and telegraphs primarily served imperial army mobility and raw-crop export; paired with £30–40m annual tax drain and 10m famine deaths, extraction outweighed modernisation for ordinary Indians."
+        },
+        {
+          "code": "Source",
+          "label": "Step 2 • Matchgirls’ Strike (1888) & Punch 1843 Cartoon (Audio Tour)",
+          "prompt": "What do the Matchgirls’ letter above and Punch’s 1843 cutaway reveal about who gained—and who paid—both in Britain and overseas?",
+          "answer": "The 1888 Matchgirls’ letter proves impoverished women at home risked phossy jaw while creating Victorian wealth, matching Punch (1843) and showing ordinary workers in both Britain and India paid the price of imperial riches."
+        }
+      ]
+    },
+    "lesson_6": {
+      "step1Heading": "Step 1 • Decolonisation Drivers Scaffolder (1930–1965)",
+      "tableCols": [
+        "Decolonisation Driver",
+        "Expected Pupil Evidence & Causal Proof"
+      ],
+      "tableRows": [
+        [
+          "Anti-Colonial Protest",
+          "Gandhi's 1930 Salt March and cloth boycotts, Nkrumah winning Ghana's 1957 freedom, and the 1952–60 Mau Mau emergency before Kenyatta's 1963 rule made imperial policing unsustainable."
+        ],
+        [
+          "WWII Debt & Attlee",
+          "Exhausted and broke after WWII, Attlee's 1945 government could no longer police India—Mountbatten rushed exit to Aug 1947 and Radcliffe drew Partition in 5 weeks, displacing 14m people."
+        ],
+        [
+          "Suez Crisis (1956)",
+          "After Nasser nationalised the Suez Canal (July 1956), Eden joined France and Israel at Port Said (Nov 1956), until US President Eisenhower blocked loans and forced humiliating British retreat."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source 1",
+          "label": "Voice A • Kwame Nkrumah, Accra (6 March 1957)",
+          "prompt": "Notice 'the battle has ended'—to whom does Nkrumah credit Ghanaian independence?",
+          "answer": "Credits sustained Ghanaian political struggle and self-determination rather than voluntary British generosity."
+        },
+        {
+          "code": "Source 2",
+          "label": "Voice B • Harold Macmillan, Cape Town (3 February 1960)",
+          "prompt": "Look closely at 'whether we like it or not' alongside [6.4–6.5].",
+          "answer": "Admits African nationalism was an unstoppable force forcing London to concede self-rule before violent rebellions multiplied."
+        },
+        {
+          "code": "Source",
+          "label": "Step 3 • Visual Source Focus: Port Said, November 1956",
+          "prompt": "How did the 1956 Suez Crisis transform Britain’s position in Africa and the Commonwealth?",
+          "answer": "Suez exposed Britain's loss of superpower money and authority under US pressure, accelerating withdrawals from Ghana (1957) through Nigeria (1960), Jamaica (1962), and Kenya (1963) into the voluntary Commonwealth."
+        }
+      ]
+    }
+  }
+}

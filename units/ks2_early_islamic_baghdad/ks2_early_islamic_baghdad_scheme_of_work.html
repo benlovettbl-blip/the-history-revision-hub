@@ -1,64 +1,106 @@
-<!DOCTYPE html>
-<html lang="en-GB">
-<head>
+<!DOCTYPE html><html lang="en-GB"><head>
   <meta charset="UTF-8">
   <title>KS2 Early Islamic Baghdad • Walk-In Teacher Guide &amp; 6-Lesson Scheme of Work</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&amp;family=Inter:wght@400;600;700;800&amp;family=Lora:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
   <style>
+    :root { --ink: #0f172a; --muted: #475569; --accent: #065f46; --dark: #022c22; --gold: #f59e0b; }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     @page { size: 210mm 297mm; margin: 0; }
-    body { background: #cbd5e1; font-family: 'Inter', sans-serif; color: #0f172a; display: flex; flex-direction: column; align-items: center; }
-    .screen-toolbar { width: 100%; background: #0f172a; color: #fff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f59e0b; position: sticky; top: 0; z-index: 50; }
-    .screen-toolbar a, .screen-toolbar button { background: #065f46; color: #fff; border: 1px solid #fbbf24; padding: 5px 12px; border-radius: 5px; font-size: 8.5pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px; }
-    .sow-page { width: 210mm; height: 297mm; max-height: 297mm; background: #fff; margin: 8mm auto; padding: 9.5mm 11.5mm; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; page-break-after: always; break-after: page; box-shadow: 0 8px 24px rgba(15,23,42,0.15); }
-    @media print { body { background: #fff; } .screen-toolbar { display: none !important; } .sow-page { margin: 0; box-shadow: none !important; } .sow-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; } }
-    .sow-head { display: flex; justify-content: space-between; border-bottom: 1.5px solid #065f46; padding-bottom: 1.6mm; margin-bottom: 2.2mm; font-size: 7.4pt; font-weight: 800; color: #065f46; text-transform: uppercase; }
-    .sow-foot { display: flex; justify-content: space-between; border-top: 1px solid #cbd5e1; padding-top: 1.6mm; margin-top: 2.2mm; font-size: 7.4pt; color: #64748b; font-weight: 600; }
-    .sow-pill { background: #065f46; color: #fff; padding: 1.5px 8px; border-radius: 3px; font-weight: 800; }
-    .panel { border: 1.2px solid #cbd5e1; border-left: 4px solid #065f46; border-radius: 5px; padding: 3mm 3.8mm; background: #f8fafc; }
-    .panel h3 { font-size: 8.8pt; font-weight: 800; margin-bottom: 1mm; color: #022c22; }
-    .panel p, .panel li { font-size: 7.8pt; line-height: 1.35; color: #1e293b; }
-    .panel ul { padding-left: 4.5mm; }
+    body { background: #cbd5e1; font-family: 'Inter', system-ui, sans-serif; color: var(--ink); display: flex; flex-direction: column; align-items: center; }
+    .screen-toolbar { width: 100%; background: #0f172a; color: #ffffff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 50; }
+    .screen-toolbar a, .screen-toolbar button { background: var(--accent); color: #ffffff; border: 1px solid var(--gold); padding: 5px 12px; border-radius: 5px; font-size: 8.5pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px; }
+    .sow-page { --s: 1; width: 210mm; height: 297mm; max-height: 297mm; background: #ffffff; margin: 8mm auto; padding: 8.5mm 11mm 8mm 11mm; display: flex; flex-direction: column; justify-content: flex-start; overflow: hidden; page-break-after: always; break-after: page; box-shadow: 0 8px 24px rgba(15,23,42,0.15); }
+    @media print { body { background: #ffffff; } .screen-toolbar { display: none !important; } .sow-page { margin: 0; box-shadow: none !important; } .sow-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; } }
+    .sow-head { display: flex; justify-content: space-between; border-bottom: 1.5px solid var(--accent); padding-bottom: 1.5mm; margin-bottom: calc(3.0mm * var(--s)); font-size: 8.2pt; font-weight: 800; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; flex-shrink: 0; }
+    .sow-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #cbd5e1; padding-top: 1.6mm; margin-top: auto; font-size: 8pt; color: #64748b; font-weight: 600; flex-shrink: 0; }
+    .sow-pill { background: var(--accent); color: #ffffff; padding: 1.5px 8px; border-radius: 3px; font-weight: 800; }
+    .banner { background: linear-gradient(135deg, var(--dark) 0%, var(--accent) 100%); color: #ffffff; border-radius: 6px; padding: calc(5.2mm * var(--s)) 6.5mm; border-bottom: 3px solid var(--gold); }
+    .banner h1 { font-family: 'Cinzel', serif; font-size: calc(16.2pt * var(--s)); font-weight: 900; margin: calc(1.3mm * var(--s)) 0; }
+    .banner p { font-family: 'Lora', serif; font-style: italic; font-size: calc(9.8pt * var(--s)); color: #fef3c7; }
+    .panel { border: 1.2px solid #cbd5e1; border-left: 4px solid var(--accent); border-radius: 5px; padding: calc(3.8mm * var(--s)) 4.6mm; background: #f8fafc; }
+    .panel.green { border-left-color: #15803d; background: #f0fdf4; }
+    .panel.amber { border-left-color: #b45309; background: #fffbeb; }
+    .panel.blue { border-left-color: #1d4ed8; background: #eff6ff; }
+    .panel h3 { font-size: calc(10.6pt * var(--s)); font-weight: 800; margin-bottom: calc(1.6mm * var(--s)); color: var(--ink); }
+    .panel p, .panel li { font-size: calc(9.6pt * var(--s)); line-height: 1.44; color: #1e293b; }
+    .panel ul { padding-left: 4.8mm; }
+    .panel li + li { margin-top: calc(1.0mm * var(--s)); }
+    .p1-stack, .p2-stack, .p6-stack { flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: calc(4.8mm * var(--s)); }
+    .qs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: calc(1.8mm * var(--s)); }
+    .qs-card { background: #ffffff; border: 1px solid #cbd5e1; border-top: 3px solid var(--accent); border-radius: 5px; padding: calc(3.0mm * var(--s)) 3.4mm; }
+    .qs-card.amber { border-top-color: #d97706; }
+    .qs-card.green { border-top-color: #059669; }
+    .qs-title { font-size: calc(9.0pt * var(--s)); font-weight: 800; color: var(--ink); margin-bottom: calc(1.1mm * var(--s)); text-transform: uppercase; letter-spacing: 0.03em; }
+    .qs-card p { font-size: calc(9.2pt * var(--s)); line-height: 1.38; color: #334155; }
+    .overview-table { width: 100%; border-collapse: collapse; font-size: calc(9.8pt * var(--s)); line-height: 1.38; }
+    .overview-table th { background: #0f172a; color: #ffffff; padding: calc(3.0mm * var(--s)) 2.6mm; text-align: left; font-size: calc(9.2pt * var(--s)); }
+    .overview-table td { border-bottom: 1px solid #cbd5e1; padding: calc(3.6mm * var(--s)) 2.6mm; vertical-align: top; }
+    .overview-table tr:nth-child(even) td { background: #f8fafc; }
+    .sow-pair-stack { flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: calc(5.4mm * var(--s)); }
+    .sow-card { border: 1.2px solid #cbd5e1; border-top: 3.5px solid var(--accent); border-radius: 5px; padding: calc(3.6mm * var(--s)) 4.2mm; background: #ffffff; flex: 0 0 auto; display: flex; flex-direction: column; justify-content: flex-start; gap: calc(2.4mm * var(--s)); }
+    .sow-card-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #e2e8f0; padding-bottom: calc(1.2mm * var(--s)); gap: 6px; }
+    .sow-num { background: var(--accent); color: #ffffff; font-size: calc(8.4pt * var(--s)); font-weight: 800; padding: 1.5px 6px; border-radius: 3px; margin-right: 5px; display: inline-block; }
+    .sow-title { font-size: calc(10.8pt * var(--s)); font-weight: 800; color: var(--ink); }
+    .sow-ref { font-size: calc(8.4pt * var(--s)); font-weight: 700; color: #b45309; white-space: nowrap; }
+    .sow-eq { font-family: 'Lora', serif; font-size: calc(9.6pt * var(--s)); line-height: 1.32; color: var(--accent); background: #fffbeb; padding: calc(1.6mm * var(--s)) 2.6mm; border-radius: 3px; }
+    .sow-primer { background: #fdfbf7; border: 1px solid #fde68a; border-left: 3.5px solid #d97706; border-radius: 4px; padding: calc(2.0mm * var(--s)) 2.8mm; font-size: calc(9.4pt * var(--s)); line-height: 1.36; color: #1e293b; }
+    .sow-plan-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 2.6mm; }
+    .sow-step { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: calc(1.9mm * var(--s)) 2.6mm; font-size: calc(9.2pt * var(--s)); line-height: 1.34; color: #0f172a; }
+    .sow-step ul { padding-left: 4.2mm; margin-top: calc(0.8mm * var(--s)); }
+    .sow-step li + li { margin-top: calc(0.6mm * var(--s)); }
+    .listen-for { color: #065f46; font-weight: 600; margin-top: calc(0.8mm * var(--s)); }
+    .sow-wagoll { background: #f8fafc; border-top: 1px dashed #cbd5e1; padding: calc(1.9mm * var(--s)) 2.6mm calc(0.6mm * var(--s)) 2.6mm; font-size: calc(9.2pt * var(--s)); line-height: 1.35; color: #0f172a; }
   </style>
 </head>
 <body>
   <div class="screen-toolbar">
     <div style="font-size:9pt;font-weight:700;">KS2 Early Islamic Baghdad • Walk-In Teacher Guide &amp; 6-Lesson SOW</div>
     <div>
-      <a href="/?view=lessons&unit=ks2_early_islamic_baghdad">← Back to Unit Hub</a>
-      <a href="/pdfs/ks2_early_islamic_baghdad_scheme_of_work.pdf" download>⬇ Download PDF</a>
+      <a href="/?view=lessons&amp;unit=ks2_early_islamic_baghdad">← Back to Unit Hub</a>
+      <a href="/pdfs/ks2_early_islamic_baghdad_scheme_of_work.pdf" download="">⬇ Download PDF</a>
       <button onclick="window.print()">🖨 Print Teacher Guide</button>
     </div>
   </div>
 
-  <!-- PAGE 1: OVERVIEW & UNIVERSAL SCAFFOLDING -->
-  <div class="sow-page">
-    <div style="background:linear-gradient(135deg,#022c22 0%,#065f46 100%); color:#fff; border-radius:6px; padding:4.8mm 6mm; border-bottom:3px solid #f59e0b;">
-      <div style="font-size:7.4pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.08em;">Key Stage 2 Primary History • Walk-In Planning Pack</div>
-      <h1 style="font-family:'Cinzel',serif; font-size:14.6pt; margin:1.2mm 0;">EARLY ISLAMIC BAGHDAD: TEACHER GUIDE &amp; SOW</h1>
-      <p style="font-family:'Lora',serif; font-style:italic; font-size:8.8pt; color:#fef3c7;">6 Modular 3-Act Enquiries • Round City of Baghdad, Silk Roads &amp; House of Wisdom (c. AD 750 – 1258) • 100% Commercially Cleared Sources</p>
-    </div>
+  <!-- PAGE 1: OVERVIEW & DESK SETUP -->
+  <div class="sow-page" data-fit-scale="1.280" data-fill-pct="89" style="--s: 1.280;">
+    <div class="p1-stack">
+      <div class="banner">
+        <div style="font-size:8pt; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.08em;">Key Stage 2 Primary History • Walk-In Planning Pack</div>
+        <h1>EARLY ISLAMIC BAGHDAD: TEACHER GUIDE &amp; SOW</h1>
+        <p>6 Modular 3-Act Enquiries • Round City of Baghdad, Silk Roads &amp; House of Wisdom (c. AD 750 – 1258) • 100% Commercially Cleared Sources</p>
+      </div>
 
-    <div class="panel">
-      <h3>1. Statutory National Curriculum Alignment</h3>
-      <p>Fulfils the statutory DfE Key Stage 2 non-European contrast study: <em>“A non-European society that provides contrasts with British history — Early Islamic civilisation, including a study of Baghdad c. AD 900”</em>.</p>
-    </div>
+      <div class="panel">
+        <h3>1. Statutory National Curriculum Alignment</h3>
+        <p>Fulfils the statutory DfE Key Stage 2 non-European contrast study: <em>“A non-European society that provides contrasts with British history — Early Islamic civilisation, including a study of Baghdad c. AD 900”</em>.</p>
+      </div>
 
-    <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
-      <h3>2. Universal Single-Tier Historian Scaffolding Across Key Stage 2</h3>
-      <ul>
-        <li><strong>Phonetic Vocabulary &amp; Clear Primary Prose:</strong> Every enquiry opens with phonetic <strong>Syllable Key Words</strong> so every pupil can pronounce and use specialist historical terms confidently.</li>
-        <li><strong>One Universal Scaffold for All Pupils:</strong> Every extended writing task provides <strong>1 universal Sentence Starter</strong> and <strong>1 Historian Word Bank</strong>, paired with an aspirational <strong>Model Historian Answer (WAGOLL)</strong> for whole-class feedback.</li>
-      </ul>
-    </div>
+      <div class="panel green">
+        <h3>2. Universal Single-Tier Historian Scaffolding Across Key Stage 2</h3>
+        <ul>
+          <li><strong>Phonetic Vocabulary &amp; Clear Primary Prose:</strong> Every enquiry opens with phonetic <strong>Syllable Key Words</strong> so every pupil can pronounce and use specialist historical terms confidently.</li>
+          <li><strong>One Universal Scaffold for All Pupils:</strong> Every extended writing task provides <strong>1 universal Sentence Starter</strong> and <strong>1 Historian Word Bank</strong>, paired with an aspirational <strong>Model Historian Answer (WAGOLL)</strong> for whole-class feedback.</li>
+        </ul>
+      </div>
 
-    <div class="panel" style="border-left-color:#b45309; background:#fffbeb;">
-      <h3>3. Complete Print &amp; Digital Classroom Suite</h3>
-      <ul>
-        <li><strong>16-Page Illustrated Classroom Textbook:</strong> Reusable illustrated reading book (4 folded A3 sheets).</li>
-        <li><strong>16-Page Master Pupil Workbook OR 6 Standalone 2-Page A4 Worksheets:</strong> Generous primary ruled lines.</li>
-        <li><strong>4-Page Retrieval Companion (24 Questions) + Interactive Chronology Slider &amp; Oracy Arena.</strong></li>
-      </ul>
+      <div class="panel amber">
+        <h3>3. Quick-Start Classroom Setup &amp; Reprographics Checklist</h3>
+        <div class="qs-grid">
+          <div class="qs-card">
+            <div class="qs-title">1. Print for Pupils</div>
+            <p><strong>16-Page Illustrated Textbook</strong> (4 folded A3 sheets) + <strong>16-Page Illustrated Workbook</strong> (or 6 loose L01–L06 sheets) &amp; <strong>4p Retrieval Pack</strong>.</p>
+          </div>
+          <div class="qs-card amber">
+            <div class="qs-title">2. Your Answer Book</div>
+            <p>Keep the <strong>Illustrated Teacher Copy</strong> on your desk for full <strong>Tasks 1–5 answers &amp; WAGOLLs</strong>, alongside this Guide’s <strong>Listen For</strong> cues and Page 6 key.</p>
+          </div>
+          <div class="qs-card green">
+            <div class="qs-title">3. On the Whiteboard</div>
+            <p>Open <strong>HistoryStep</strong> for Studio Read-Aloud audio, <strong>Guided Source Tours</strong>, the interactive <strong>Chronology Slider</strong>, and the <strong>Oracy Arena</strong>.</p>
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="sow-foot">
@@ -68,67 +110,89 @@
   </div>
 
   <!-- PAGE 2: 6-ENQUIRY SEQUENCE AT A GLANCE -->
-  <div class="sow-page">
+  <div class="sow-page" data-fit-scale="1.190" data-fill-pct="97" style="--s: 1.190;">
     <div class="sow-head">
       <span>6-ENQUIRY SEQUENCE AT A GLANCE</span>
       <span>CHRONOLOGICAL &amp; REPROGRAPHICS MAP</span>
     </div>
-    <table style="width:100%; border-collapse:collapse; font-size:8pt; flex:1;">
-      <thead>
-        <tr style="background:#0f172a; color:#fff;">
-          <th style="padding:2.4mm; text-align:left; width:13mm;">No.</th>
-          <th style="padding:2.4mm; text-align:left; width:29mm;">Period</th>
-          <th style="padding:2.4mm; text-align:left; width:48mm;">Enquiry Title</th>
-          <th style="padding:2.4mm; text-align:left;">Central Enquiry Question</th>
-          <th style="padding:2.4mm; text-align:left; width:35mm;">Print Pages</th>
-        </tr>
-      </thead>
-      <tbody>
-        
-          <tr style="border-bottom:1px solid #cbd5e1; background:#fff;">
-            <td style="padding:2.5mm;"><strong>L01</strong></td>
-            <td style="padding:2.5mm;">c.AD 750–800</td>
-            <td style="padding:2.5mm;"><strong>Building the Round City of Baghdad (AD 750–900)</strong></td>
-            <td style="padding:2.5mm;">Why was the Round City of Baghdad built, and how big did it grow?</td>
-            <td style="padding:2.5mm;">TB pp.2–3 • WB pp.3–4</td>
+
+    <div class="p2-stack">
+      <table class="overview-table">
+        <thead>
+          <tr>
+            <th style="width:13mm;">No.</th>
+            <th style="width:28mm;">Period</th>
+            <th style="width:48mm;">Enquiry Title</th>
+            <th>Central Enquiry Question</th>
+            <th style="width:37mm;">Print Pages</th>
           </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#f8fafc;">
-            <td style="padding:2.5mm;"><strong>L02</strong></td>
-            <td style="padding:2.5mm;">c.AD 790–900</td>
-            <td style="padding:2.5mm;"><strong>Paper &amp; The House of Wisdom (c. AD 800–1000)</strong></td>
-            <td style="padding:2.5mm;">How did cheap paper and Baghdad’s House of Wisdom save world knowledge?</td>
-            <td style="padding:2.5mm;">TB pp.4–5 • WB pp.5–6</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#fff;">
-            <td style="padding:2.5mm;"><strong>L03</strong></td>
-            <td style="padding:2.5mm;">c.AD 820–1030</td>
-            <td style="padding:2.5mm;"><strong>Zero, Astrolabes &amp; Free Hospitals (c. AD 820–1050)</strong></td>
-            <td style="padding:2.5mm;">What amazing discoveries did Baghdad’s doctors and scientists make?</td>
-            <td style="padding:2.5mm;">TB pp.6–7 • WB pp.7–8</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#f8fafc;">
-            <td style="padding:2.5mm;"><strong>L04</strong></td>
-            <td style="padding:2.5mm;">c.AD 770–1000</td>
-            <td style="padding:2.5mm;"><strong>Silk Road Caravans, Dhows &amp; Viking Coins (c. AD 850–1000)</strong></td>
-            <td style="padding:2.5mm;">How did Baghdad’s traders connect the world all the way to Britain?</td>
-            <td style="padding:2.5mm;">TB pp.8–9 • WB pp.9–10</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#fff;">
-            <td style="padding:2.5mm;"><strong>L05</strong></td>
-            <td style="padding:2.5mm;">c.AD 850–1050</td>
-            <td style="padding:2.5mm;"><strong>Courtyards, Tilework &amp; Chess in Baghdad (c. AD 900)</strong></td>
-            <td style="padding:2.5mm;">What was everyday family life like in Baghdad around AD 900?</td>
-            <td style="padding:2.5mm;">TB pp.10–11 • WB pp.11–12</td>
-          </tr>
-          <tr style="border-bottom:1px solid #cbd5e1; background:#f8fafc;">
-            <td style="padding:2.5mm;"><strong>L06</strong></td>
-            <td style="padding:2.5mm;">AD 1258 &amp; Beyond</td>
-            <td style="padding:2.5mm;"><strong>The 1258 Siege of Baghdad &amp; Surviving Ideas</strong></td>
-            <td style="padding:2.5mm;">Why did Baghdad fall in 1258, and how did its ideas survive?</td>
-            <td style="padding:2.5mm;">TB pp.12–13 • WB pp.13–14</td>
-          </tr>
-      </tbody>
-    </table>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td><strong>L01</strong></td>
+              <td>c.AD 750–800</td>
+              <td><strong>Building the Round City of Baghdad (AD 750–900)</strong></td>
+              <td>Why was the Round City of Baghdad built, and how big did it grow?</td>
+              <td>TB pp.2–3 • WB pp.3–4</td>
+            </tr>
+            <tr>
+              <td><strong>L02</strong></td>
+              <td>c.AD 790–900</td>
+              <td><strong>Paper &amp; The House of Wisdom (c. AD 800–1000)</strong></td>
+              <td>How did cheap paper and Baghdad’s House of Wisdom save world knowledge?</td>
+              <td>TB pp.4–5 • WB pp.5–6</td>
+            </tr>
+            <tr>
+              <td><strong>L03</strong></td>
+              <td>c.AD 820–1030</td>
+              <td><strong>Zero, Astrolabes &amp; Free Hospitals (c. AD 820–1050)</strong></td>
+              <td>What amazing discoveries did Baghdad’s doctors and scientists make?</td>
+              <td>TB pp.6–7 • WB pp.7–8</td>
+            </tr>
+            <tr>
+              <td><strong>L04</strong></td>
+              <td>c.AD 770–1000</td>
+              <td><strong>Silk Road Caravans, Dhows &amp; Viking Coins (c. AD 850–1000)</strong></td>
+              <td>How did Baghdad’s traders connect the world all the way to Britain?</td>
+              <td>TB pp.8–9 • WB pp.9–10</td>
+            </tr>
+            <tr>
+              <td><strong>L05</strong></td>
+              <td>c.AD 850–1050</td>
+              <td><strong>Courtyards, Tilework &amp; Chess in Baghdad (c. AD 900)</strong></td>
+              <td>What was everyday family life like in Baghdad around AD 900?</td>
+              <td>TB pp.10–11 • WB pp.11–12</td>
+            </tr>
+            <tr>
+              <td><strong>L06</strong></td>
+              <td>AD 1258 &amp; Beyond</td>
+              <td><strong>The 1258 Siege of Baghdad &amp; Surviving Ideas</strong></td>
+              <td>Why did Baghdad fall in 1258, and how did its ideas survive?</td>
+              <td>TB pp.12–13 • WB pp.13–14</td>
+            </tr>
+        </tbody>
+      </table>
+
+      <div class="panel">
+        <h3>Curriculum Route &amp; Half-Term Teaching Map</h3>
+        <div class="qs-grid">
+          <div class="qs-card">
+            <div class="qs-title">Part 1 • Enquiries 1–3</div>
+            <p><strong>Foundations &amp; Turning Points:</strong> L01 Building the Round City of Baghdad (AD 750–900) → L02 Paper &amp; The House of Wisdom (c. AD 800–1000) → L03 Zero, Astrolabes &amp; Free Hospitals (c. AD 820–1050).</p>
+          </div>
+          <div class="qs-card amber">
+            <div class="qs-title">Part 2 • Enquiries 4–6</div>
+            <p><strong>Impact &amp; Legacy:</strong> L04 Silk Road Caravans, Dhows &amp; Viking Coins (c. AD 850–1000) → L05 Courtyards, Tilework &amp; Chess in Baghdad (c. AD 900) → L06 The 1258 Siege of Baghdad &amp; Surviving Ideas.</p>
+          </div>
+          <div class="qs-card green">
+            <div class="qs-title">Live Desk Answer Key</div>
+            <p>Use <strong>Pages 3–5</strong> here for live <strong>Listen For</strong> cues and <strong>Page 6</strong> for instant Task 2 Chronology &amp; Page 15 Finale answers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="sow-foot">
       <span>HistoryStep • Walk-In Primary Teacher Guide</span>
       <span class="sow-pill">Page 2 of 6</span>
@@ -136,59 +200,62 @@
   </div>
 
   
-    <div class="sow-page">
+    <div class="sow-page" data-fit-scale="1.010" data-fill-pct="99" style="--s: 1.010;">
       <div class="sow-head">
         <span>WALK-IN LESSON PLANS • ENQUIRIES 1 &amp; 2</span>
         <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
       </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:3.4mm; justify-content:space-between;">
+      <div class="sow-pair-stack">
         
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #065f46; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 1: Building the Round City of Baghdad (AD 750–900)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#065f46; white-space:nowrap;">TB pp.2–3 • WB pp.3–4</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#065f46; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: Why was the Round City of Baghdad built, and how big did it grow?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This opening Key Stage 2 enquiry introduces the rapid spread of early Islam from Arabia before focusing on Abbasid Caliph al-Mansur’s decision to found Baghdad in AD 762. Primary pupils investigate why the fertile bend between the Tigris and Euphrates was a Silk Road crossroads, how 100,000 bricklayers built the 2km circular Round City (Madinat al-Salam), and how Baghdad’s nearly one million citizens around AD 900 contrasted starkly with Anglo-Saxon Britain’s small timber towns of 5,000–10,000 people.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Locate Baghdad on the River Tigris and explain why Caliph al-Mansur chose this Silk Road crossroads in AD 762.</li><li>Describe how 100,000 builders planned and constructed the two-kilometre circular Round City of Baghdad.</li><li>Contrast daily urban life in Baghdad around AD 900 with Anglo-Saxon towns and villages in Britain.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“By AD 900, Baghdad had grown into the bustling Crossroads of the World because Caliph al-Mansur placed his AD 762 capital where Tigris and Euphrates canals met overland Silk Road caravans and sea ships from Asia and Africa. Protected by the double brick walls and four gates of Madinat al-Salam, trade and gold dinars funded paved streets, bathhouses, and grand libraries for nearly one million people. In contrast, divided Anglo-Saxon Britain had far smaller local trade networks, with towns of just 5,000 to 10,000 people living in thatched timber huts.”</em>
-              </div>
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 1 (c.AD 750–800)</span>
+              <span class="sow-title">Building the Round City of Baghdad (AD 750–900)</span>
             </div>
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #065f46; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 2: Paper &amp; The House of Wisdom (c. AD 800–1000)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#065f46; white-space:nowrap;">TB pp.4–5 • WB pp.5–6</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#065f46; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: How did cheap paper and Baghdad’s House of Wisdom save world knowledge?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This second Key Stage 2 enquiry explores how Baghdad’s House of Wisdom (*Bayt al-Hikma*) under Caliphs Harun al-Rashid and al-Ma’mun united technological innovation with cultural exchange. Primary pupils trace how rag paper-making arrived from China via Samarkand to create over 100 bookshops (while Europe still scraped expensive calfskin parchment), how Muslim, Christian, and Jewish translators like Hunayn ibn Ishaq rescued and tested Greek, Persian, and Sanskrit texts, and how women patrons Fatima al-Fihri (al-Qarawiyyin in Fez, AD 859) and Queen Zubayda (Hajj road wells) shaped the Golden Age.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain how learning rag paper-making via Samarkand transformed bookmaking in Baghdad compared with parchment in Europe.</li><li>Describe how Muslim, Christian, and Jewish scholars worked together during the Translation Movement in the House of Wisdom.</li><li>Evaluate the lasting impact of female patrons Fatima al-Fihri in Fez (AD 859) and Queen Zubayda on the Hajj road.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Rescuing and spreading Golden Age knowledge took an extraordinary team effort across the Islamic world. Caliphs Harun al-Rashid and al-Ma’mun provided royal funding to expand the House of Wisdom and send messengers for rare scrolls. Yet without skilled Muslim, Christian, and Jewish translators like Hunayn ibn Ishaq, those Greek, Persian, and Sanskrit books could never have been read, tested, and improved in Arabic on cheap rag paper. Equally important, visionary women patrons like Fatima al-Fihri — who founded al-Qarawiyyin in Fez in AD 859 — and Queen Zubayda kept students learning and travellers safe!”</em>
-              </div>
+            <span class="sow-ref">TB pp.2–3 • WB pp.3–4</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> Why was the Round City of Baghdad built, and how big did it grow?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This opening Key Stage 2 enquiry introduces the rapid spread of early Islam from Arabia before focusing on Abbasid Caliph al-Mansur’s decision to found Baghdad in <strong>AD 762</strong>. Primary pupils investigate why the fertile bend between the Tigris and Euphrates was a Silk Road crossroads, how <strong>100,000 </strong>bricklayers built the 2km circular Round City (Madinat al-Salam), and how Baghdad’s nearly one million citizens around <strong>AD 900</strong> contrasted starkly with Anglo-Saxon Britain’s small timber towns of 5,000–10,000 people.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Locate Baghdad on the River Tigris and explain why Caliph al-Mansur chose this Silk Road crossroads in AD 762.</li><li>Describe how 100,000 builders planned and constructed the two-kilometre circular Round City of Baghdad.</li>
+              </ul>
             </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why was a fertile bend between the Tigris and Euphrates rivers such a clever spot for a new capital city?):</strong>
+              <div class="listen-for">Listen For: Trace the spread of early Islam from Mecca and Medina and examine canal links between the Tigris and Euphrates.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> By <strong>AD 900</strong>, Baghdad had grown into the bustling Crossroads of the World because Caliph al-Mansur placed his <strong>AD 762</strong> capital where Tigris and Euphrates canals met overland Silk Road caravans and sea ships from Asia and Africa. Protected by the double brick walls and four gates of Madinat al-Salam, trade and gold dinars funded paved streets, bathhouses, and grand libraries for nearly one million people.</div>
+        </div>
+
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 2 (c.AD 790–900)</span>
+              <span class="sow-title">Paper &amp; The House of Wisdom (c. AD 800–1000)</span>
+            </div>
+            <span class="sow-ref">TB pp.4–5 • WB pp.5–6</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> How did cheap paper and Baghdad’s House of Wisdom save world knowledge?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This second Key Stage 2 enquiry explores how Baghdad’s House of Wisdom (*Bayt al-Hikma*) under Caliphs Harun al-Rashid and al-Ma’mun united technological innovation with cultural exchange. Primary pupils trace how rag paper-making arrived from China via Samarkand to create over 100 bookshops (while Europe still scraped expensive calfskin parchment), how Muslim, Christian, and Jewish translators like Hunayn ibn Ishaq rescued and tested Greek, Persian, and Sanskrit texts, and how women patrons Fatima al-Fihri (al-Qarawiyyin in Fez, <strong>AD 859</strong>) and Queen Zubayda (Hajj road wells)…</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain how learning rag paper-making via Samarkand transformed bookmaking in Baghdad compared with parchment in Europe.</li><li>Describe how Muslim, Christian, and Jewish scholars worked together during the Translation Movement in the House of Wisdom.</li>
+              </ul>
+            </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why could knowledge spread ten times faster once scholars wrote on cheap rag paper instead of animal skins?):</strong>
+              <div class="listen-for">Listen For: Compare cotton-and-linen rag paper mills and Baghdad’s 100+ bookshops with costly calfskin parchment.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Rescuing and spreading Golden Age knowledge took an extraordinary team effort across the Islamic world. Caliphs Harun al-Rashid and al-Ma’mun provided royal funding to expand the House of Wisdom and send messengers for rare scrolls. Yet without skilled Muslim, Christian, and Jewish translators like Hunayn ibn Ishaq, those Greek, Persian, and Sanskrit books could never have been read, tested, and improved in Arabic on cheap rag paper.</div>
+        </div>
       </div>
       <div class="sow-foot">
         <span>HistoryStep • Walk-In Primary Teacher Guide</span>
@@ -196,59 +263,62 @@
       </div>
     </div>
   
-    <div class="sow-page">
+    <div class="sow-page" data-fit-scale="1.025" data-fill-pct="99" style="--s: 1.025;">
       <div class="sow-head">
         <span>WALK-IN LESSON PLANS • ENQUIRIES 3 &amp; 4</span>
         <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
       </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:3.4mm; justify-content:space-between;">
+      <div class="sow-pair-stack">
         
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #065f46; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 3: Zero, Astrolabes &amp; Free Hospitals (c. AD 820–1050)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#065f46; white-space:nowrap;">TB pp.6–7 • WB pp.7–8</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#065f46; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: What amazing discoveries did Baghdad’s doctors and scientists make?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This third Key Stage 2 enquiry celebrates scientific, mathematical, engineering, and medical breakthroughs across the Islamic Golden Age (c. AD 820–1050 and al-Jazari’s mechanical legacy). Primary pupils investigate Muhammad al-Khwarizmi (0–9 numerals, zero/*sifr*, algebra, algorithm), Mariam al-Asturlabi’s brass astrolabes, al-Jazari’s Elephant Water Clock, Ibn al-Haytham’s pinhole *camera obscura* experiments proving how vision works, free *bimaristan* hospitals, al-Razi’s clean-air meat test and measles vs smallpox research, and al-Zahrawi’s 200 surgical tools and dissolving catgut stitches.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain how al-Khwarizmi’s Hindu-Arabic numerals (0–9), algebra, and Mariam al-Asturlabi’s astrolabes still shape modern life.</li><li>Describe how Ibn al-Haytham used a dark pinhole room (camera obscura) to prove how human eyes see light.</li><li>Explain why medieval Islamic bimaristan hospitals, al-Razi, and al-Zahrawi were centuries ahead of healthcare in Europe.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Although maths, optics, and medicine all transformed human life, I think al-Khwarizmi’s mathematics changed our modern world the most because every other science depends on it! His Hindu-Arabic numerals (0–9 including zero, sifr), algebra, and step-by-step algorithms power modern computers, engineering, and hospital machines alike. Even so, Ibn al-Haytham’s pinhole camera obscura gave us eyeglasses and cameras, while free bimaristans, al-Razi’s clinical notes, and al-Zahrawi’s 200 surgical tools and dissolving catgut stitches created the blueprint for modern healthcare!”</em>
-              </div>
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 3 (c.AD 820–1030)</span>
+              <span class="sow-title">Zero, Astrolabes &amp; Free Hospitals (c. AD 820–1050)</span>
             </div>
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #065f46; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 4: Silk Road Caravans, Dhows &amp; Viking Coins (c. AD 850–1000)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#065f46; white-space:nowrap;">TB pp.8–9 • WB pp.9–10</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#065f46; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: How did Baghdad’s traders connect the world all the way to Britain?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This fourth Key Stage 2 enquiry explores Baghdad's global trade networks between c. AD 850 and 1000. Primary pupils trace overland Silk Road camel caravans stopping every 30 km at fortified caravanserais, maritime dhow voyages from Basra across the Indian Ocean using astrolabes, and early paper cheques (sakk). Crucially, pupils connect Baghdad directly to British history through Abbasid silver dirham hoards found around Viking Jorvik (York) and Anglo-Saxon King Offa of Mercia's gold imitation dinar.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Describe what goods entered Baghdad's covered bazaars and how caravanserais protected Silk Road camel caravans.</li><li>Explain how wooden dhow ships, brass astrolabes, and paper sakk cheques transformed sea trade and banking.</li><li>Use coin evidence from Viking Jorvik (York) and King Offa of Mercia to prove Baghdad’s links with Britain.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Between AD 850 and 1000, Baghdad's traders linked three continents, and astonishing coin clues even connect them to Britain. Eastwards, camel caravans trekked the Silk Road to China while wooden dhow ships sailed from Basra across the Indian Ocean for pepper, cardamom, and pearls. Northwards, pure Abbasid silver dirhams flowed along Russian rivers to Viking traders, who buried thousands of them in hoards across Scandinavia and near Jorvik (York). Even Anglo-Saxon King Offa of Mercia minted a gold coin around AD 774 copying an Arabic dinar!”</em>
-              </div>
+            <span class="sow-ref">TB pp.6–7 • WB pp.7–8</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> What amazing discoveries did Baghdad’s doctors and scientists make?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This third Key Stage 2 enquiry celebrates scientific, mathematical, engineering, and medical breakthroughs across the Islamic Golden Age (<strong>c. AD 820</strong>–<strong>1050</strong> and al-Jazari’s mechanical legacy). Primary pupils investigate Muhammad al-Khwarizmi (0–9 numerals, zero/*sifr*, algebra, algorithm), Mariam al-Asturlabi’s brass astrolabes, al-Jazari’s Elephant Water Clock, Ibn al-Haytham’s pinhole *camera obscura* experiments proving how vision works, free *bimaristan* hospitals, al-Razi’s clean-air meat test and measles vs smallpox research, and al-Zahrawi’s 200 surgical tools and…</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain how al-Khwarizmi’s Hindu-Arabic numerals (0–9), algebra, and Mariam al-Asturlabi’s astrolabes still shape modern life.</li><li>Describe how Ibn al-Haytham used a dark pinhole room (camera obscura) to prove how human eyes see light.</li>
+              </ul>
             </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Where do we still use al-Khwarizmi’s numbers and algorithms every single day at school and home?):</strong>
+              <div class="listen-for">Listen For: Explore zero (*sifr*), *al-Jabr* (algebra), algorithms, brass astrolabes, and al-Jazari’s Elephant Water Clock.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Although maths, optics, and medicine all transformed human life, I think al-Khwarizmi’s mathematics changed our modern world the most because every other science depends on it! His Hindu-Arabic numerals (0–9 including zero, sifr), algebra, and step-by-step algorithms power modern computers, engineering, and hospital machines alike.</div>
+        </div>
+
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 4 (c.AD 770–1000)</span>
+              <span class="sow-title">Silk Road Caravans, Dhows &amp; Viking Coins (c. AD 850–1000)</span>
+            </div>
+            <span class="sow-ref">TB pp.8–9 • WB pp.9–10</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> How did Baghdad’s traders connect the world all the way to Britain?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This fourth Key Stage 2 enquiry explores Baghdad's global trade networks between <strong>c. AD 850</strong> and <strong>1000</strong>. Primary pupils trace overland Silk Road camel caravans stopping every 30 km at fortified caravanserais, maritime dhow voyages from Basra across the Indian Ocean using astrolabes, and early paper cheques (sakk). Crucially, pupils connect Baghdad directly to British history through Abbasid silver dirham hoards found around Viking Jorvik (York) and Anglo-Saxon King Offa of Mercia's gold imitation dinar.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Describe what goods entered Baghdad's covered bazaars and how caravanserais protected Silk Road camel caravans.</li><li>Explain how wooden dhow ships, brass astrolabes, and paper sakk cheques transformed sea trade and banking.</li>
+              </ul>
+            </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why did building fortified brick caravanserais a day’s camel march apart help Silk Road trade flourish?):</strong>
+              <div class="listen-for">Listen For: Explore Chinese silk and porcelain, Indian pepper and cardamom, Persian rugs, blown glass, and roadside caravanserais every 30 km.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Between <strong>AD 850</strong> and <strong>1000</strong>, Baghdad's traders linked three continents, and astonishing coin clues even connect them to Britain. Eastwards, camel caravans trekked the Silk Road to China while wooden dhow ships sailed from Basra across the Indian Ocean for pepper, cardamom, and pearls.</div>
+        </div>
       </div>
       <div class="sow-foot">
         <span>HistoryStep • Walk-In Primary Teacher Guide</span>
@@ -256,59 +326,62 @@
       </div>
     </div>
   
-    <div class="sow-page">
+    <div class="sow-page" data-fit-scale="1.025" data-fill-pct="99" style="--s: 1.025;">
       <div class="sow-head">
         <span>WALK-IN LESSON PLANS • ENQUIRIES 5 &amp; 6</span>
         <span>NON-SPECIALIST PRIMARY TEACHER GUIDE</span>
       </div>
-      <div style="flex:1; display:flex; flex-direction:column; gap:3.4mm; justify-content:space-between;">
+      <div class="sow-pair-stack">
         
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #065f46; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 5: Courtyards, Tilework &amp; Chess in Baghdad (c. AD 900)</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#065f46; white-space:nowrap;">TB pp.10–11 • WB pp.11–12</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#065f46; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: What was everyday family life like in Baghdad around AD 900?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This fifth Key Stage 2 enquiry steps inside everyday life and visual culture in Baghdad around AD 900. Primary pupils investigate passive air-cooling in shaded courtyard houses with windcatcher (badgir) towers, hammam bathhouses, soap, and rosewater, and new orchard crops (lemons, oranges, aubergines, spinach, pomegranates, almonds, cane sugar). Pupils also explore why mosque artists avoided human or animal statues in worship, mastering geometric star mosaics, arabesque vines, Arabic calligraphy, lustreware, tiraz silks, and shatranj (chess).
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain how courtyard houses, windcatcher towers, and hammams suited Iraq’s hot climate and Islamic hygiene.</li><li>Identify new foods grown and cooked in Golden Age Baghdad and explain how irrigation transformed diets.</li><li>Explain why mosque artists avoided human statues and instead excelled at geometry, arabesque, and calligraphy.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Exploring homes, kitchens, mosques, and workshops in AD 900 Baghdad proves early Islamic civilisation was inventive, clean, artistic, and globally connected. Builders engineered natural windcatcher cooling and piped water to tiled hammams where people washed with soap and rosewater. Canal orchards filled kitchens with lemons, oranges, aubergines, spinach, and cane sugar. Meanwhile, artists used geometry and calligraphy to create eight-pointed star mosaics, lustreware bowls, silk tiraz robes, and ceramic shatranj chess sets enjoyed by families at home!”</em>
-              </div>
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 5 (c.AD 850–1050)</span>
+              <span class="sow-title">Courtyards, Tilework &amp; Chess in Baghdad (c. AD 900)</span>
             </div>
-            <div style="border:1.2px solid #cbd5e1; border-top:3.5px solid #065f46; border-radius:6px; padding:2.6mm 3.4mm; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid #e2e8f0; padding-bottom:1mm; margin-bottom:1.2mm; gap:6px;">
-                  <strong style="font-size:8.6pt; color:#0f172a;">Enquiry 6: The 1258 Siege of Baghdad &amp; Surviving Ideas</strong>
-                  <span style="font-size:7.1pt; font-weight:800; color:#065f46; white-space:nowrap;">TB pp.12–13 • WB pp.13–14</span>
-                </div>
-                <div style="font-family:'Lora',serif; font-style:italic; font-size:8pt; color:#065f46; background:#fffbeb; padding:1mm 2mm; border-radius:4px; margin-bottom:1.4mm;">
-                  Key Enquiry: Why did Baghdad fall in 1258, and how did its ideas survive?
-                </div>
-                <div style="font-size:7.3pt; line-height:1.28; color:#1e293b; margin-bottom:1.4mm;">
-                  <strong>Subject Knowledge Primer:</strong> This capstone Key Stage 2 enquiry investigates both the dramatic February 1258 Mongol Siege of Baghdad under Hulagu Khan and why the Islamic Golden Age was NOT lost. Primary pupils trace how rival breakaway states left Baghdad vulnerable to Mongol counterweight trebuchets, then follow surviving manuscript copies to Cairo, Damascus, Samarkand, and Al-Andalus (Córdoba and the Alhambra), where multi-faith translators in Toledo turned Arabic maths, medicine, and optics into Latin — leaving a living legacy in modern science and everyday English words.
-                </div>
-                <div style="font-size:7.2pt; line-height:1.25; color:#334155;">
-                  <strong>Learning Objectives:</strong>
-                  <ul style="padding-left:4.2mm; margin-top:0.6mm;">
-                    <li>Explain why the weakened Abbasid capital fell to Hulagu Khan’s Mongol army in January–February 1258.</li><li>Explain why Golden Age discoveries survived 1258 in Cairo, Damascus, Samarkand, Córdoba, and Toledo.</li><li>Evaluate the lasting legacy of early Islamic science, medicine, and Arabic words in our world today.</li>
-                  </ul>
-                </div>
-              </div>
-              <div style="background:#f8fafc; border-top:1px dashed #cbd5e1; padding-top:1.2mm; font-size:7pt; line-height:1.26; color:#0f172a;">
-                <strong>Model Big Question Answer (WAGOLL):</strong> <em>“Although Hulagu Khan destroyed Baghdad’s House of Wisdom in February 1258, the Golden Age never truly disappeared because books and ideas proved tougher than brick walls! Copies already thrived in Cairo, Damascus, Samarkand, Córdoba, and the Alhambra, while Toledo’s translators shared them in Latin to spark Europe’s Renaissance. Today, every time we write 0–9, solve algebra, run a phone algorithm, focus a camera lens, or say zero, chemistry, sugar, lemon, orange, sofa, and cotton, Baghdad’s Golden Age lives on!”</em>
-              </div>
+            <span class="sow-ref">TB pp.10–11 • WB pp.11–12</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> What was everyday family life like in Baghdad around AD 900?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This fifth Key Stage 2 enquiry steps inside everyday life and visual culture in Baghdad around <strong>AD 900</strong>. Primary pupils investigate passive air-cooling in shaded courtyard houses with windcatcher (badgir) towers, hammam bathhouses, soap, and rosewater, and new orchard crops (lemons, oranges, aubergines, spinach, pomegranates, almonds, cane sugar). Pupils also explore why mosque artists avoided human or animal statues in worship, mastering geometric star mosaics, arabesque vines, Arabic calligraphy, lustreware, tiraz silks, and shatranj (chess).</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain how courtyard houses, windcatcher towers, and hammams suited Iraq’s hot climate and Islamic hygiene.</li><li>Identify new foods grown and cooked in Golden Age Baghdad and explain how irrigation transformed diets.</li>
+              </ul>
             </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (How did a tall brick windcatcher tower cool rooms down without any electricity or fans?):</strong>
+              <div class="listen-for">Listen For: Explore shaded inner courtyards, trickling fountains, rooftop badgir windcatchers, steamed hammams, soap, and rosewater.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Exploring homes, kitchens, mosques, and workshops in <strong>AD 900</strong> Baghdad proves early Islamic civilisation was inventive, clean, artistic, and globally connected. Builders engineered natural windcatcher cooling and piped water to tiled hammams where people washed with soap and rosewater. Canal orchards filled kitchens with lemons, oranges, aubergines, spinach, and cane sugar.</div>
+        </div>
+
+        <div class="sow-card">
+          <div class="sow-card-head">
+            <div>
+              <span class="sow-num">ENQUIRY 6 (AD 1258 &amp; Beyond)</span>
+              <span class="sow-title">The 1258 Siege of Baghdad &amp; Surviving Ideas</span>
+            </div>
+            <span class="sow-ref">TB pp.12–13 • WB pp.13–14</span>
+          </div>
+          <div class="sow-eq"><strong>Key Enquiry:</strong> Why did Baghdad fall in 1258, and how did its ideas survive?</div>
+          <div class="sow-primer"><strong>Subject Knowledge Primer:</strong> This capstone Key Stage 2 enquiry investigates both the dramatic February <strong>1258</strong> Mongol Siege of Baghdad under Hulagu Khan and why the Islamic Golden Age was NOT lost. Primary pupils trace how rival breakaway states left Baghdad vulnerable to Mongol counterweight trebuchets, then follow surviving manuscript copies to Cairo, Damascus, Samarkand, and Al-Andalus (Córdoba and the Alhambra), where multi-faith translators in Toledo turned Arabic maths, medicine, and optics into Latin — leaving a living legacy in modern science and everyday English words.</div>
+          <div class="sow-plan-grid">
+            <div class="sow-step">
+              <strong>Key Learning Objectives:</strong>
+              <ul>
+                <li>Explain why the weakened Abbasid capital fell to Hulagu Khan’s Mongol army in January–February 1258.</li><li>Explain why Golden Age discoveries survived 1258 in Cairo, Damascus, Samarkand, Córdoba, and Toledo.</li>
+              </ul>
+            </div>
+            <div class="sow-step">
+              <strong>Discussion &amp; Source Check (Why was Baghdad much weaker in AD 1258 than when Caliph al-Mansur and Harun al-Rashid ruled?):</strong>
+              <div class="listen-for">Listen For: Explore the breakup of Abbasid lands into rival states, Hulagu Khan’s encirclement, counterweight trebuchets, and the destruction of the House of Wisdom.</div>
+            </div>
+          </div>
+          <div class="sow-wagoll"><strong>Model Big Question Answer (WAGOLL):</strong> Although Hulagu Khan destroyed Baghdad’s House of Wisdom in February <strong>1258</strong>, the Golden Age never truly disappeared because books and ideas proved tougher than brick walls! Copies already thrived in Cairo, Damascus, Samarkand, Córdoba, and the Alhambra, while Toledo’s translators shared them in Latin to spark Europe’s Renaissance.</div>
+        </div>
       </div>
       <div class="sow-foot">
         <span>HistoryStep • Walk-In Primary Teacher Guide</span>
@@ -317,12 +390,12 @@
     </div>
 
   <!-- PAGE 6: QUICK-CHECK CHRONOLOGY & FINALE MARKING KEY -->
-  <div class="sow-page">
+  <div class="sow-page" data-fit-scale="1.280" data-fill-pct="89" style="--s: 1.280;">
     <div class="sow-head">
       <span>MASTER WORKSHEET CHRONOLOGY &amp; VOCABULARY KEY</span>
       <span>FAST CLASSROOM MARKING CRIB</span>
     </div>
-    <div style="flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:2.8mm;">
+    <div class="p6-stack">
       <div class="panel">
         <h3>Task 2 Chronology Challenge Correct Numbering (1 = Earliest, 4 = Latest)</h3>
         <ul>
@@ -334,11 +407,15 @@
           <li><strong>Lesson 6:</strong> [4] European universities AD 1300s • [1] Toledo translations AD 1150s • [2] Siege of Baghdad Feb AD 1258 • [3] Maragheh Observatory AD 1259</li>
         </ul>
       </div>
-      <div class="panel" style="border-left-color:#1d4ed8; background:#eff6ff;">
+      <div class="panel blue">
         <h3>Workbook Page 15 Finale A • Evidence Decoder Key</h3>
-        <p><strong>1. Caliph al-Mansur &amp; Four Gates</strong> = Round City (AD 762) &nbsp;&bull;&nbsp; <strong>2. Rag Paper &amp; Hunayn ibn Ishaq</strong> = House of Wisdom &nbsp;&bull;&nbsp; <strong>3. Al-Khwarizmi, Astrolabes &amp; Al-Razi</strong> = Science &amp; Medicine &nbsp;&bull;&nbsp; <strong>4. Caravanserais, Sakk &amp; Silver Dirhams</strong> = Silk Road Trade</p>
+        <p><strong>1. Caliph al-Mansur &amp; Four Gates</strong> = Round City (AD 762) &nbsp;•&nbsp; <strong>2. Rag Paper &amp; Hunayn ibn Ishaq</strong> = House of Wisdom &nbsp;•&nbsp; <strong>3. Al-Khwarizmi, Astrolabes &amp; Al-Razi</strong> = Science &amp; Medicine &nbsp;•&nbsp; <strong>4. Caravanserais, Sakk &amp; Silver Dirhams</strong> = Silk Road Trade</p>
       </div>
-      <div class="panel" style="border-left-color:#15803d; background:#f0fdf4;">
+      <div class="panel amber">
+        <h3>Retrieval Companion &amp; Half-Term Teaching Check</h3>
+        <p>Use the <strong>4-Page Retrieval Companion (24 Spaced Questions)</strong> for quick low-stakes quizzes across the half-term—every lesson includes a QR link to the interactive Web Answer Key plus a printable Teacher Answer Key PDF.</p>
+      </div>
+      <div class="panel green">
         <h3>Commercial Copyright &amp; Provenance Assurance</h3>
         <p>Every visual plate in <em>Early Islamic Baghdad</em> has been audited against Wikimedia Commons metadata and UK CDPA 1988 rules (strictly Public Domain, CC0, CC BY, CC BY-SA with attribution, and original HistoryStep Natural Earth Cartography). Full accession credits appear in <code>ks2_early_islamic_baghdad_source_bibliography.pdf</code>.</p>
       </div>
@@ -348,5 +425,35 @@
       <span class="sow-pill">Page 6 of 6</span>
     </div>
   </div>
-</body>
-</html>
+  <script>
+    window.__autoFitSowPages = function () {
+      document.querySelectorAll('.sow-page').forEach(function (pg) {
+        var foot = pg.querySelector('.sow-foot');
+        var contentEl = foot ? foot.previousElementSibling : null;
+        if (!foot || !contentEl) return;
+        var chosen = 0.80;
+        for (var s = 1.28; s >= 0.80; s -= 0.015) {
+          pg.style.setProperty('--s', s.toFixed(3));
+          var footRect = foot.getBoundingClientRect();
+          var contentRect = contentEl.getBoundingClientRect();
+          var gapPx = footRect.top - contentRect.bottom;
+          if (pg.scrollHeight <= pg.clientHeight && gapPx >= 10) {
+            chosen = s;
+            break;
+          }
+        }
+        pg.style.setProperty('--s', chosen.toFixed(3));
+        var topY = pg.getBoundingClientRect().top;
+        var fTop = foot.getBoundingClientRect().top;
+        var cBot = contentEl.getBoundingClientRect().bottom;
+        pg.dataset.fitScale = chosen.toFixed(3);
+        pg.dataset.fillPct = String(Math.round(((cBot - topY) / Math.max(1, fTop - topY)) * 100));
+      });
+    };
+    window.__autoFitSowPages();
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(window.__autoFitSowPages);
+    }
+  </script>
+
+</body></html>

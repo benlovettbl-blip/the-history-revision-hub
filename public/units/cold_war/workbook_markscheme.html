@@ -8,40 +8,61 @@
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #0f766e 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #0f766e 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #0f766e; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; border-radius: 5px; padding: 7px 10px; margin-bottom: 7px; font-size: 0.80rem; line-height: 1.46; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #0f766e; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
     .recto-q-answer:last-child { margin-bottom: 0; }
-    .recto-q-head { margin-bottom: 4px; color: #0f172a; }
-    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
     .recto-q-prompt { color: #475569; font-weight: 600; }
     .recto-q-body { color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #0f766e; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #0f766e; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .key-ans-tag { display: inline-block; background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #0f766e; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #0f766e; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #0f766e; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #0f766e; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #0f766e; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -51,42 +72,114 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Year 9 Teacher Copy &amp; Tiered WAGOLLs
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 9 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          The Cold War &amp; Global Flashpoints (1945–1991) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        The Cold War &amp; Global Flashpoints (1945–1991) — Pupil Workbook Teacher Copy
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">Year 9 &bull; 7 Enquiries</span>
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 9 &bull; 7 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Ideological Clash: Capitalism vs Communism (1945)</td>
+          <td>After Russia’s <strong>1917</strong> revolution, Britain, France, and America backed anti-Bolshevik White armies → left deep distrust</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">From Yalta to Potsdam: End of the Grand Alliance (1945)</td>
+          <td>The Big Three agreed to divide defeated Germany and Berlin → created four occupation zones</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">The Iron Curtain &amp; The Berlin Blockade (1946–1949)</td>
+          <td>Communists used rigged votes and secret police arrests → removed rival parties slice by slice across Eastern Europe</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Nuclear Brinkmanship: The Cuban Missile Crisis (1962)</td>
+          <td>Fidel Castro took power in <strong>January 1959</strong> → seized US sugar farms, oil plants, and phone firms</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Cold War Proxy Wars in Asia: Korea &amp; Vietnam (1950–1975)</td>
+          <td>The Soviet atomic bomb test and Mao Zedong’s communist victory in China → turned the Cold War global</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
+          <td style="width: 34%; font-weight: 700;">Fall of the Berlin Wall &amp; Collapse of the USSR (1989–1991)</td>
+          <td>Over 2.7 million East Germans fled west through Berlin → drained doctors, teachers, and engineers</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
+          <td style="width: 34%; font-weight: 700;">Synoptic Assessment: Reassessing the ‘Cold’ War (1945–1991)</td>
+          <td>Traditional historians like John Lewis Gaddis called <strong>1945–1991</strong> the &quot;Long Peace&quot; → nuclear deterrence prevented war in Europe</td>
+        </tr></tbody>
+        </table>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Lesson Notes checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; The Cold War &amp; Global Flashpoints Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–3</span>
         <span class="spec-pill">Enquiry 1 of 7 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 1: Ideological Clash: Capitalism vs Communism (1945)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did rival ideas turn the USA and USSR into enemies after 1945?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -98,59 +191,93 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1917–1924</div></td>
-          <td style="width: 34%; font-weight: 700;">Why were US capitalism and Soviet command socialism incompatible?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After Russia’s 1917 revolution, Britain, France, and America backed anti-Bolshevik White armies → left deep distrust</li><li>America championed free-market capitalism → private owners ran businesses for profit</li><li>Soviet command socialism ended private ownership → Moscow planners controlled every factory, farm, and bank</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1917–1924</div></td>
+          <td style="width: 33%; font-weight: 700;">Why were US capitalism and Soviet command socialism incompatible?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After Russia’s <strong>1917</strong> revolution, Britain, France, and America backed anti-Bolshevik White armies → left deep distrust</li><li>America championed free-market <strong>capitalism</strong> → private owners ran businesses for profit</li><li>Soviet command socialism ended private ownership → Moscow planners controlled every factory, farm, and bank</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1920s–1930s</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Soviet one-party rule clash with Western liberal democracy?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The United States was a liberal democracy → guaranteed multi-party elections, independent courts, and an uncensored press</li><li>The Communist Party ruled the USSR alone → voters got one approved candidate while secret police watched</li><li>Western voters saw one-party rule as tyranny → Soviet leaders called Western democracy a trick for rich owners</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1920s–1930s</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Soviet one-party rule clash with Western liberal democracy?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The United States was a liberal democracy → guaranteed multi-party elections, independent courts, and an uncensored press</li><li>The Communist Party ruled the USSR alone → voters got one approved candidate while secret police watched</li><li>Western voters saw one-party rule as tyranny → Soviet leaders called Western democracy a trick for rich owners</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1938–1939</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Munich appeasement and the 1939 Nazi-Soviet Pact breed mistrust?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Britain and France gave Czech land to Hitler without inviting Stalin → convinced Moscow they steered Hitler east</li><li>Stalin signed a shock deal with Hitler in August 1939 → stunned Western democracies</li><li>Secret clauses split Poland in half and sent Soviet oil and grain to Germany → left lasting bitterness</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1938–1939</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Munich appeasement and the 1939 Nazi-Soviet Pact breed mistrust?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Britain and France gave Czech land to Hitler without inviting Stalin → convinced Moscow they steered Hitler east</li><li>Stalin signed a shock deal with Hitler in <strong>August 1939</strong> → stunned Western democracies</li><li>Secret clauses split Poland in half and sent Soviet oil and grain to Germany → left lasting bitterness</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July–Aug 1945</div></td>
-          <td style="width: 34%; font-weight: 700;">How did America’s 1945 nuclear monopoly trigger a superpower arms race?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Bombing Hiroshima and Nagasaki in August 1945 → gave President Truman a temporary US nuclear monopoly</li><li>Stalin viewed America’s bomb as atomic blackmail → refused to back down in post-war Europe</li><li>Stalin ordered Soviet physicists to build an atom bomb fast → sparked a dangerous superpower arms race</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July–Aug 1945</div></td>
+          <td style="width: 33%; font-weight: 700;">How did America’s 1945 nuclear monopoly trigger a superpower arms race?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Bombing Hiroshima and Nagasaki in <strong>August 1945</strong> → gave President Truman a temporary US nuclear monopoly</li><li>Stalin viewed America’s bomb as atomic blackmail → refused to back down in post-war Europe</li><li>Stalin ordered Soviet physicists to build an atom bomb fast → sparked a dangerous superpower arms race</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1945–1946</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Europe’s 1945 power vacuum turn wartime allies into rivals?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Bombed cities and exhausted empires left a huge power vacuum across Central Europe → only two superpowers stood strong</li><li>World politics split into a tense bipolar rivalry → each capital read the other’s defence moves as attack plans</li><li>Total nuclear destruction risked wiping out both sides → kept rivalry cold rather than an all-out shooting war</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1945–1946</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Europe’s 1945 power vacuum turn wartime allies into rivals?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Bombed cities and exhausted empires left a huge power vacuum across Central Europe → only two superpowers stood strong</li><li>World politics split into a tense bipolar rivalry → each capital read the other’s defence moves as attack plans</li><li>Total nuclear destruction risked wiping out both sides → kept rivalry cold rather than an all-out shooting war</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 3 &bull; Right-Page Enquiry Task Guide &bull; How Did Two Wartime Allies Become Locked in Rivalry by 1945?</span>
-        <span class="tariff-chip">CAUSATION WEB &amp; 1946 DIPLOMATIC DISPATCH</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 3 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">CAUSATION WEB &amp; 1946 DIPLOMATIC DISPATCH</span>
+        </div>
+        <div class="stem-line">Connect your Lesson Notes on p. 2 to trace how ideology, 1938–39 betrayal, and atomic secrecy split Washington and Moscow.</div>
       </div>
       
-      <div class="stem-line">How Did Two Wartime Allies Become Locked in Rivalry by 1945?</div>
-      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">Turning Point 1</td><td>1. 1917–18: Bolsheviks &amp; Red–White War</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 2</td><td>2. 1938–39: Munich &amp; Nazi-Soviet Pact</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 3</td><td>3. July–Aug 1945: US Atomic Monopoly</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">Turning Point 4</td><td>4. 1945: Bipolar Power Vacuum</td></tr></tbody></table>
-      <div class="clue-box" style="margin-bottom: 0;">What If Check: Suppose Britain and France had invited Stalin to Munich in 1938—how might pre-war Soviet mistrust have changed?</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • The 1946 Telegrams &amp; Lenin Tour:</strong> “The USSR lives in a state of fierce hostility toward capitalist states... Soviet power cannot be relied upon to co-operate peacefully with Western democracy.”<div style="margin-top: 3px; font-weight: 700;">Prompt: How do Kennan’s words explain why defeating Nazi Germany in 1945 immediately exposed deep ideological mistrust?</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">My Verdict: Which mattered more by 1945: opposite capitalist vs communist systems or Stalin’s atomic suspicion?</div></div>
+      <div class="step1-caption">Step 1 • How Did Two Wartime Allies Become Locked in Rivalry by 1945? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Turning Point / Band</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1. 1917–18: Bolsheviks &amp; Red–White War</td><td>Western powers backed anti-Bolshevik Whites (<strong>1918</strong>), while US <strong>capitalism</strong> and multi-party democracy clashed fundamentally with Soviet one-party state planning.</td></tr>
+<tr><td style="font-weight: 700;">2. 1938–39: Munich &amp; Nazi-Soviet Pact</td><td>Exclusion from Munich (<strong>1938</strong>) convinced Stalin the West steered Hitler east; Stalin’s <strong>1939</strong> pact splitting Poland stunned the West.</td></tr>
+<tr><td style="font-weight: 700;">3. July–Aug 1945: US Atomic Monopoly</td><td>US nuclear monopoly gave Truman atomic leverage; Stalin viewed it as blackmail and rushed a Soviet bomb.</td></tr>
+<tr><td style="font-weight: 700;">4. 1945: Bipolar Power Vacuum</td><td>Exhausted European empires left two superpowers facing each other across Europe, kept &#39;cold&#39; only by mutual nuclear fear.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">What If</span>
+          <strong>Counterfactual Check</strong>
+          <span class="recto-q-prompt">&mdash; What If Check: Suppose Britain and France had invited Stalin to Munich in 1938—how might pre-war Soviet mistrust have changed?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Inviting Stalin to Munich might have shown collective security against Hitler, reducing Stalin’s belief that the West wanted Germany to attack the USSR.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Core Argument &amp; Judgement</strong>
+          <span class="recto-q-prompt">&mdash; My Verdict: Which mattered more by 1945: opposite capitalist vs communist systems or Stalin’s atomic suspicion?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Opposite systems created chronic mistrust since <strong>1917</strong>, but America’s <strong>1945</strong> atomic monopoly turned suspicion into an immediate survival race.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 2 • The 1946 Telegrams &amp; Lenin Tour</strong>
+          <span class="recto-q-prompt">&mdash; How do Kennan’s words explain why defeating Nazi Germany in 1945 immediately exposed deep ideological mistrust?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Only shared Nazi survival united the Allies; once Germany fell in <strong>1945</strong>, Kennan argued Soviet <strong>ideology</strong> treated capitalist nations as permanent enemies.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why rival ideologies and the 1945 nuclear monopoly turned the USA and USSR into bitter enemies.</div>
         </div>
-        <div class="stem-line">Explain why rival ideologies and the 1945 nuclear monopoly turned the USA and USSR into bitter enemies.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -185,21 +312,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did American belief in open free markets and Soviet belief in a state-planned command economy make each superpower view the other as a direct threat to its survival?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–5</span>
         <span class="spec-pill">Enquiry 2 of 7 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 2: From Yalta to Potsdam: End of the Grand Alliance (1945)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did wartime allies turn into bitter rivals between Yalta and Potsdam?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 4 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -211,53 +340,84 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Feb 1945</div></td>
-          <td style="width: 34%; font-weight: 700;">What key compromises did the Big Three agree at Yalta in February 1945?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The Big Three agreed to divide defeated Germany and Berlin → created four occupation zones</li><li>Stalin agreed to join the new United Nations → kept hopes alive for post-war peace</li><li>Stalin promised to join the war against Japan after Germany fell → met Roosevelt’s key goal in Asia</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Feb 1945</div></td>
+          <td style="width: 33%; font-weight: 700;">What key compromises did the Big Three agree at Yalta in February 1945?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The Big Three agreed to divide defeated Germany and Berlin → created four occupation zones</li><li>Stalin agreed to join the new United Nations → kept hopes alive for post-war peace</li><li>Stalin promised to join the war against Japan after Germany fell → met Roosevelt’s key goal in Asia</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Feb–Mar 1945</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did rival Polish governments fracture Allied trust after Yalta?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After 27 million Soviet wartime deaths → Stalin demanded a friendly Polish buffer zone against future invasions</li><li>Britain backed the democratic London Poles → Stalin backed the communist Lublin government instead</li><li>Stalin signed the Declaration on Liberated Europe yet arrested sixteen non-communist Polish leaders → broke Western trust</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Feb–Mar 1945</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did rival Polish governments fracture Allied trust after Yalta?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After 27 million Soviet wartime deaths → Stalin demanded a friendly Polish <strong>buffer zone</strong> against future invasions</li><li>Britain backed the democratic London Poles → Stalin backed the communist Lublin government instead</li><li>Stalin signed the Declaration on Liberated Europe yet arrested sixteen non-communist Polish leaders → broke Western trust</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July 1945</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Truman and Attlee alter diplomacy with Stalin at Potsdam?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Roosevelt died in April 1945 → plain-speaking Harry S. Truman took a far tougher line against communism</li><li>Labour’s Clement Attlee replaced Churchill midway through Potsdam → left Stalin facing two new Western leaders</li><li>With Hitler dead by July 1945 → wartime unity quickly turned into open superpower rivalry</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July 1945</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Truman and Attlee alter diplomacy with Stalin at Potsdam?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Roosevelt died in <strong>April 1945</strong> → plain-speaking Harry S. Truman took a far tougher line against communism</li><li>Labour’s Clement Attlee replaced Churchill midway through Potsdam → left Stalin facing two new Western leaders</li><li>With Hitler dead by <strong>July 1945</strong> → wartime unity quickly turned into open superpower rivalry</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July 1945</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Truman’s atomic warning at Potsdam deepen Stalin’s suspicion?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>News of the 16 July Trinity atomic test → gave Truman confidence to take a tougher line with Stalin</li><li>On 24 July Truman mentioned a new weapon of unusual destructive force → aimed to pressure Moscow</li><li>Soviet spies had already told Stalin about the bomb → Western secrecy convinced Stalin Washington planned to bully him</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">July 1945</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Truman’s atomic warning at Potsdam deepen Stalin’s suspicion?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>News of the 16 July Trinity atomic test → gave Truman confidence to take a tougher line with Stalin</li><li>On 24 July Truman mentioned a new weapon of unusual destructive force → aimed to pressure Moscow</li><li>Soviet spies had already told Stalin about the bomb → Western secrecy convinced Stalin Washington planned to bully him</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Aug 1945</div></td>
-          <td style="width: 34%; font-weight: 700;">How did disputes over German reparations fracture the Grand Alliance?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After Nazi invasion ruined western Russia → Stalin demanded $20 billion in reparations, with half for the USSR</li><li>Truman and Attlee remembered harsh 1919 reparations wrecking Weimar Germany → refused to cripple German recovery</li><li>Each power took reparations from its own zone → split Germany’s economy and ended the Grand Alliance</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Aug 1945</div></td>
+          <td style="width: 33%; font-weight: 700;">How did disputes over German reparations fracture the Grand Alliance?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After Nazi invasion ruined western Russia → Stalin demanded $20 billion in <strong>reparations</strong>, with half for the USSR</li><li>Truman and Attlee remembered harsh <strong>1919</strong> <strong>reparations</strong> wrecking Weimar Germany → refused to cripple German recovery</li><li>Each power took <strong>reparations</strong> from its own zone → split Germany’s economy and ended the <strong>Grand Alliance</strong></li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 5 &bull; Right-Page Enquiry Task Guide &bull; Why Did Yalta Cooperation Collapse Into Rivalry at Potsdam?</span>
-        <span class="tariff-chip">OPEN SUMMIT MATRIX &amp; HIROSHIMA TESTIMONY</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">OPEN SUMMIT MATRIX &amp; HIROSHIMA TESTIMONY</span>
+        </div>
+        <div class="stem-line">Compare February and July 1945 from your p. 4 Lesson Notes, then weigh Truman’s decision against Japanese eyewitness horror.</div>
       </div>
-      <div class="stem-line">Compare February and July 1945 from your p. 4 Lesson Notes, then weigh Truman’s decision against Japanese eyewitness horror.</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Potsdam Disillusion &amp; Yalta Tour:</strong> </div>
       
+      <div class="step1-caption">Step 1 • Why Did Yalta Cooperation Collapse Into Rivalry at Potsdam? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Flashpoint</th><th>Yalta Compromise (Feb 1945)</th><th>Potsdam Clash (July 1945)</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Big Three Leaders</td><td>Roosevelt (USA), Churchill (UK), and Stalin (USSR) maintained cordial wartime cooperation.</td><td>Truman replaced Roosevelt (died <strong>April 1945</strong>) and Attlee replaced Churchill midway—two leaders Stalin did not trust.</td></tr>
+<tr><td style="font-weight: 700;">Poland &amp; Borders</td><td>Agreed to a Polish <strong>buffer zone</strong> alongside free elections under the Declaration on Liberated Europe.</td><td>Stalin arrested 16 non-communist Polish leaders and imposed the communist Lublin government, breaking Yalta pledges.</td></tr>
+<tr><td style="font-weight: 700;">Atomic Weaponry</td><td>No operational US bomb yet—Truman needed Soviet armies to join the war against Japan.</td><td>Trinity test succeeded 16 July; Truman boasted of an &#39;unusual weapon&#39; on 24 July, convincing Stalin (who knew via spies) of US bullying.</td></tr>
+<tr><td style="font-weight: 700;">German Reparations</td><td>Agreed to split Germany and Berlin into four occupation zones with broad promises of future <strong>reparations</strong>.</td><td>Stalin demanded $20bn ($10bn for USSR); Truman and Attlee feared a Weimar-style crash, so each took <strong>reparations</strong> from its own zone.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>Q1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Watching Hiroshima prove America’s monopoly frightened Stalin—he saw atomic power as political coercion rather than a peace tool.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>Q2</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Arresting 16 Polish leaders proved Stalin ignored Yalta’s election promises, while separate zonal <strong>reparations</strong> made Germany’s permanent split inevitable.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing how relations between the Grand Alliance broke down between Yalta and Potsdam (February–August 1945).</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing how relations between the Grand Alliance broke down between Yalta and Potsdam (February–August 1945).</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -297,21 +457,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why was the Yalta agreement on &quot;free and unfettered elections&quot; in Poland interpreted completely differently by Roosevelt and Stalin?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 6–7</span>
         <span class="spec-pill">Enquiry 3 of 7 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 3: The Iron Curtain &amp; The Berlin Blockade (1946–1949)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How did containment and the Berlin Blockade divide Europe into rival blocs?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -323,56 +485,88 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">March 1946</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Soviet satellite states prompt Churchill’s 1946 Fulton speech?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Communists used rigged votes and secret police arrests → removed rival parties slice by slice across Eastern Europe</li><li>Churchill warned at Fulton in March 1946 that an &quot;iron curtain&quot; divided Europe → exposed Soviet satellite rule</li><li>Stalin attacked Churchill in Soviet newspapers as a Hitler-like warmonger → turned wartime allies into open rivals</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">March 1946</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Soviet satellite states prompt Churchill’s 1946 Fulton speech?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Communists used rigged votes and secret police arrests → removed rival parties slice by slice across Eastern Europe</li><li>Churchill warned at Fulton in <strong>March 1946</strong> that an &quot;<strong>iron curtain</strong>&quot; divided Europe → exposed Soviet satellite rule</li><li>Stalin attacked Churchill in Soviet newspapers as a Hitler-like warmonger → turned wartime allies into open rivals</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1947</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Truman Doctrine and Marshall Plan enact containment in 1947?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 12 March 1947 Truman pledged money and arms to threatened free nations → launched US containment against communism</li><li>Truman believed hunger and despair fed communism → saw economic recovery as vital defence</li><li>George Marshall launched over $13 billion in economic aid in June 1947 → revived Western European trade and jobs</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1947</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Truman Doctrine and Marshall Plan enact containment in 1947?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>On <strong>12 March 1947</strong> Truman pledged money and arms to threatened free nations → launched US containment against communism</li><li>Truman believed hunger and despair fed communism → saw economic recovery as vital defence</li><li>George Marshall launched over $13 billion in economic aid in <strong>June 1947</strong> → revived Western European trade and jobs</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1947–1948</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Cominform and the 1948 Prague Coup cement Stalin’s eastern bloc?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Stalin blocked Poland and Czechoslovakia from Marshall Aid → called it American economic imperialism</li><li>In September 1947 Stalin set up Cominform → kept Eastern European communist parties strictly obedient to Moscow</li><li>Armed Czech communists seized power in February 1948 and Jan Masaryk died → ended Eastern Europe’s last democracy</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1947–1948</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Cominform and the 1948 Prague Coup cement Stalin’s eastern bloc?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Stalin blocked Poland and Czechoslovakia from Marshall Aid → called it American economic imperialism</li><li>In <strong>September 1947</strong> Stalin set up Cominform → kept Eastern European communist parties strictly obedient to Moscow</li><li>Armed Czech communists seized power in <strong>February 1948</strong> and Jan Masaryk died → ended Eastern Europe’s last democracy</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1948–1949</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 324-day Berlin Airlift defeat Stalin’s 1948–49 blockade?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Creating Trizonia and launching the Deutsche Mark in June 1948 → alarmed Stalin into blockading West Berlin</li><li>On 24 June 1948 Stalin cut all road, rail, and canal links → tried to starve the Allies out</li><li>Operation Vittles flew in 2.3 million tons of food and coal → beat Stalin peacefully by May 1949</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1948–1949</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 324-day Berlin Airlift defeat Stalin’s 1948–49 blockade?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Creating Trizonia and launching the Deutsche Mark in <strong>June 1948</strong> → alarmed Stalin into blockading West Berlin</li><li>On <strong>24 June 1948</strong> Stalin cut all road, rail, and canal links → tried to starve the Allies out</li><li>Operation Vittles flew in 2.3 million tons of food and coal → beat Stalin peacefully by <strong>May 1949</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1949–1955</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the Berlin crisis lead to FRG, GDR, NATO, and the Warsaw Pact?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1949 the occupation zones split into two countries → democratic West Germany and communist East Germany</li><li>Twelve Western nations founded NATO in April 1949 → promised joint defence against any Soviet attack</li><li>When West Germany joined NATO in 1955 → Moscow answered with its own rival alliance, the Warsaw Pact</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1949–1955</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the Berlin crisis lead to FRG, GDR, NATO, and the Warsaw Pact?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1949</strong> the occupation zones split into two countries → democratic West Germany and communist East Germany</li><li>Twelve Western nations founded NATO in <strong>April 1949</strong> → promised joint defence against any Soviet attack</li><li>When West Germany joined NATO in <strong>1955</strong> → Moscow answered with its own rival alliance, the Warsaw Pact</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 7 &bull; Right-Page Enquiry Task Guide &bull; How Did Containment &amp; the Berlin Airlift Lock Europe Into Two Armed Blocs?</span>
-        <span class="tariff-chip">BLANK 1946–55 EUROPE OUTLINE ATLAS &amp; BERLIN SPEECH</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 7 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">BLANK 1946–55 EUROPE OUTLINE ATLAS &amp; BERLIN SPEECH</span>
+        </div>
+        <div class="stem-line">Shade Europe’s post-war divide directly onto the blank atlas from your p. 6 notes, then read West Berlin’s 1948 appeal.</div>
       </div>
       
-      <div class="stem-line">How Did Containment &amp; the Berlin Airlift Lock Europe Into Two Armed Blocs?</div>
-      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">1. Shade Two Alliances</td><td>Mark NATO states (1949/55) vs Warsaw Pact satellite states (1955).</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">2. Pin Containment Zones</td><td>Locate Greece, Turkey, Prague (1948), and blockaded West Berlin.</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Ernst Reuter at the Reichstag (9 September 1948):</strong> “Peoples of the world, look upon this city and recognise that you must not and cannot abandon this city and these people!”</div>
+      <div class="step1-caption">Step 1 • How Did Containment &amp; the Berlin Airlift Lock Europe Into Two Armed Blocs? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Map Pin / Criterion</th><th>Expected Pupil Geography &amp; Evidence Key</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">West Berlin (1948–49 Airlift)</td><td>Berlin: Stalin cut land/rail links on <strong>24 June 1948</strong>; Operation Vittles flew 2.3 million tons over 324 days until <strong>May 1949</strong>.</td></tr>
+<tr><td style="font-weight: 700;">FRG / West Germany (1949)</td><td>FRG (West Germany, <strong>1949</strong>): Built from US/UK/French zones; joined NATO in <strong>1955</strong>.</td></tr>
+<tr><td style="font-weight: 700;">GDR / East Germany (1949)</td><td>GDR (East Germany, <strong>1949</strong>): Soviet satellite state; joined Warsaw Pact in <strong>1955</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Prague (Feb 1948 Coup)</td><td>Prague (Czechoslovakia, Feb <strong>1948</strong>): Armed communist coup and Jan Masaryk’s death ended Eastern Europe’s last democracy.</td></tr>
+<tr><td style="font-weight: 700;">Greece (1947 Truman Doctrine)</td><td>Greece (<strong>1947</strong>): US containment sent funds and arms to prevent communist victory when Britain ran out of cash.</td></tr>
+<tr><td style="font-weight: 700;">Turkey (1947 Truman Doctrine)</td><td>Turkey (<strong>1947</strong>): Guarded Mediterranean sea lanes with $400m US aid alongside Greece.</td></tr>
+<tr><td style="font-weight: 700;">1. Shade Two Alliances</td><td>NATO (Apr <strong>1949</strong>): US, UK, France, Italy + FRG (<strong>1955</strong>). Warsaw Pact (<strong>1955</strong>): USSR, Poland, GDR, Czechoslovakia, Hungary, Romania, Bulgaria.</td></tr>
+<tr><td style="font-weight: 700;">2. Pin Containment Zones</td><td>Greece &amp; Turkey (Truman Doctrine <strong>1947</strong>); Prague (Feb <strong>1948</strong> communist coup); West Berlin (324-day airlift <strong>1948–49</strong>).</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>1. Shade Two Alliances</strong>
+          <span class="recto-q-prompt">&mdash; Mark NATO states (1949/55) vs Warsaw Pact satellite states (1955).</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Abandoning West Berlin would shatter Western European faith in US containment, making neighbouring democracies fear Moscow could take them next.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>2. Pin Containment Zones</strong>
+          <span class="recto-q-prompt">&mdash; Locate Greece, Turkey, Prague (1948), and blockaded West Berlin.</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Beating the blockade sped up creating FRG and GDR in <strong>1949</strong> and NATO in <strong>April 1949</strong>; when West Germany joined NATO in <strong>1955</strong>, Moscow formed the Warsaw Pact.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why American containment and the Berlin Blockade (1948–1949) divided Europe into permanent rival blocs.</div>
         </div>
-        <div class="stem-line">Explain why American containment and the Berlin Blockade (1948–1949) divided Europe into permanent rival blocs.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -407,21 +601,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did Stalin forbid Eastern European states such as Czechoslovakia and Poland from accepting Marshall Plan aid in 1947?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–9</span>
         <span class="spec-pill">Enquiry 4 of 7 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 4: Nuclear Brinkmanship: The Cuban Missile Crisis (1962)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> How close did Cuba bring nuclear war in 1962—and how was it avoided?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 8 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -433,60 +629,86 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1959–1961</div></td>
-          <td style="width: 34%; font-weight: 700;">How did US embargoes and the Bay of Pigs push Castro toward Khrushchev?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Fidel Castro took power in January 1959 → seized US sugar farms, oil plants, and phone firms</li><li>Washington cut off Cuban trade → Castro turned to Khrushchev for Soviet oil and weapons</li><li>In April 1961 Kennedy backed an exile raid → Cuban troops crushed it in three days</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1959–1961</div></td>
+          <td style="width: 33%; font-weight: 700;">How did US embargoes and the Bay of Pigs push Castro toward Khrushchev?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Fidel Castro took power in <strong>January 1959</strong> → seized US sugar farms, oil plants, and phone firms</li><li>Washington cut off Cuban trade → Castro turned to Khrushchev for Soviet oil and weapons</li><li>In <strong>April 1961</strong> Kennedy backed an exile raid → Cuban troops crushed it in three days</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">14–16 Oct 1962</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did U-2 photos of Soviet missiles in Cuba spark a US crisis in 1962?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In summer 1962 Khrushchev secretly shipped 40,000 troops and nuclear missiles to Cuba under Operation Anadyr</li><li>America held a 17-to-1 warhead lead and Jupiter missiles in Turkey → Cuban missiles shielded Castro and balanced US power</li><li>On 14 October Major Richard Heyser photographed launch pads at San Cristóbal → missiles could hit US cities in minutes</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">14–16 Oct 1962</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did U-2 photos of Soviet missiles in Cuba spark a US crisis in 1962?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In summer <strong>1962</strong> Khrushchev secretly shipped <strong>40,000</strong> troops and nuclear missiles to Cuba under Operation Anadyr</li><li>America held a 17-to-1 warhead lead and Jupiter missiles in Turkey → Cuban missiles shielded Castro and balanced US power</li><li>On 14 October Major Richard Heyser photographed launch pads at San Cristóbal → missiles could hit US cities in minutes</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">22–24 Oct 1962</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Kennedy choose a naval quarantine over air strikes on Cuba?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Kennedy met his twelve-member ExComm team from 16 October → military chiefs urged airstrikes and an invasion</li><li>Kennedy rejected air raids → feared killing Russian crews would spark a Soviet attack on West Berlin</li><li>On 22 October he ordered a US Navy &quot;quarantine&quot; stopping weapon ships → avoided declaring war while moving to DEFCON 2</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">22–24 Oct 1962</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Kennedy choose a naval quarantine over air strikes on Cuba?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Kennedy met his twelve-member ExComm team from 16 October → military chiefs urged airstrikes and an invasion</li><li>Kennedy rejected air raids → feared killing Russian crews would spark a Soviet attack on West Berlin</li><li>On 22 October he ordered a US Navy &quot;quarantine&quot; stopping weapon ships → avoided declaring war while moving to <strong>DEFCON</strong> 2</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">26–27 Oct 1962</div></td>
-          <td style="width: 34%; font-weight: 700;">How did secret talks over missiles in Turkey resolve the October crisis?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>After a U-2 shoot-down on 27 October, Vasili Arkhipov blocked a nuclear torpedo on submarine B-59 → averted war</li><li>Khrushchev removed Soviet missiles under UN checks → won America’s public promise never to invade Cuba</li><li>Robert Kennedy privately promised Ambassador Dobrynin to withdraw US Jupiter missiles from Turkey → sealed peace</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">26–27 Oct 1962</div></td>
+          <td style="width: 33%; font-weight: 700;">How did secret talks over missiles in Turkey resolve the October crisis?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After a U-2 shoot-down on 27 October, Vasili Arkhipov blocked a nuclear torpedo on submarine B-59 → averted war</li><li>Khrushchev removed Soviet missiles under UN checks → won America’s public promise never to invade Cuba</li><li>Robert Kennedy privately promised Ambassador Dobrynin to withdraw US Jupiter missiles from Turkey → sealed peace</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1963</div></td>
-          <td style="width: 34%; font-weight: 700;">What 1963 arms-control steps followed the Cuban Missile Crisis?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In June 1963 Washington and Moscow installed a direct &quot;hotline&quot; → replaced slow decoded messages during crises</li><li>August 1963’s Partial Test Ban Treaty outlawed nuclear blasts in the air, sea, and space → cut fallout</li><li>Coming within one step of nuclear war at DEFCON 2 → pushed both superpowers toward calmer restraint</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1963</div></td>
+          <td style="width: 33%; font-weight: 700;">What 1963 arms-control steps followed the Cuban Missile Crisis?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>June 1963</strong> Washington and Moscow installed a direct &quot;hotline&quot; → replaced slow decoded messages during crises</li><li><strong>August 1963</strong>’s Partial Test Ban Treaty outlawed nuclear blasts in the air, sea, and space → cut fallout</li><li>Coming within one step of nuclear war at <strong>DEFCON</strong> 2 → pushed both superpowers toward calmer restraint</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 9 &bull; Right-Page Enquiry Task Guide &bull; How Close Did October 1962 Push Humanity to Nuclear War?</span>
-        <span class="tariff-chip">NUCLEAR BRINKMANSHIP GRAPH &amp; SUBMARINE CRISIS VOICES</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 9 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">NUCLEAR BRINKMANSHIP GRAPH &amp; SUBMARINE CRISIS VOICES</span>
+        </div>
+        <div class="stem-line">Plot nuclear danger (0–10) from your p. 8 notes, mark the Black Saturday peak, and weigh political vs naval decisions.</div>
       </div>
       
-      <div class="stem-line"></div>
-      <table class="level-table"><thead><tr><th>Stage Anchor</th><th>Living Graph Turning Point (NUCLEAR DANGER (0–10))</th></tr></thead><tbody><tr><td style="width: 24%; font-weight: 800;">1959</td><td>Castro Rule</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">Apr 61</td><td>Bay of Pigs</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">14 Oct</td><td>U-2 Photos</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">22 Oct</td><td>Navy Blockade</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">27 Oct</td><td>Black Saturday</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">1963</td><td>Hotline &amp; Test Ban</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • U-2 Recon Tour &amp; Secret Back-Channel Deal:</strong> </div>
+      <div class="step1-caption">Step 1 • How Close Did October 1962 Push Humanity to Nuclear War? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Stage &amp; Turning Point</th><th>Expected Plot Score &amp; Justification</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1959 Castro Rule</td><td>Score ~3: Diplomatic split and US trade embargo pushed Castro toward Soviet oil and arms.</td></tr>
+<tr><td style="font-weight: 700;">Apr 61 Bay of Pigs</td><td>Score ~5: Humiliated Kennedy and convinced Castro he needed Soviet nuclear protection.</td></tr>
+<tr><td style="font-weight: 700;">14 Oct U-2 Photos</td><td>Score ~7: Secret ExComm meetings began as chiefs demanded air strikes.</td></tr>
+<tr><td style="font-weight: 700;">22 Oct Navy Blockade</td><td>Score ~9: Soviet ships sailed toward US warships while both sides armed nuclear bombers.</td></tr>
+<tr><td style="font-weight: 700;">27 Oct Black Saturday</td><td>Score 10 (Peak Brink): Vasili Arkhipov refused torpedo launch aboard B-59 as secret talks struck a deal.</td></tr>
+<tr><td style="font-weight: 700;">1963 Hotline &amp; Test Ban</td><td>Score ~3: <strong>June 1963</strong> Moscow–Washington Hotline and Aug <strong>1963</strong> Partial Test Ban Treaty.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>Q1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Castro urged Khrushchev to strike if invaded, whereas second officer Vasili Arkhipov blocked B-59’s nuclear torpedo launch on 27 October—preventing nuclear war.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>Q2</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Quarantine avoided immediate shooting, buying time for Robert Kennedy’s secret pledge to remove US Jupiter missiles from Turkey—leading to the <strong>1963</strong> Hotline.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">‘President Kennedy’s decisive leadership and naval quarantine were the main reasons the Cuban Missile Crisis was resolved peacefully.’ How far do you agree?</div>
         </div>
-        <div class="stem-line">‘President Kennedy’s decisive leadership and naval quarantine were the main reasons the Cuban Missile Crisis was resolved peacefully.’ How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -526,21 +748,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did the failed CIA-backed Bay of Pigs invasion in April 1961 push Fidel Castro directly into a military alliance with Nikita Khrushchev?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–13</span>
         <span class="spec-pill">Enquiry 5 of 7 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 5: Cold War Proxy Wars in Asia: Korea &amp; Vietnam (1950–1975)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did the Cold War turn into deadly wars in Korea and Vietnam?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 12 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -552,56 +776,88 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1949–1950</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Mao’s 1949 victory inspire NSC-68 and the US Domino Theory?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The Soviet atomic bomb test and Mao Zedong’s communist victory in China → turned the Cold War global</li><li>Early 1950 secret paper NSC-68 urged Truman to quadruple US defence spending → prepared America to fight worldwide</li><li>US leaders feared if one Asian nation fell to communism → neighbours would topple like falling dominoes</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1949–1950</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Mao’s 1949 victory inspire NSC-68 and the US Domino Theory?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>The Soviet atomic bomb test and Mao Zedong’s communist victory in China → turned the Cold War global</li><li>Early <strong>1950</strong> secret paper NSC-68 urged Truman to quadruple US defence spending → prepared America to fight worldwide</li><li>US leaders feared if one Asian nation fell to communism → neighbours would topple like falling dominoes</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1950–1953</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1950–53 Korean War end in stalemate at the 38th Parallel?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Kim Il-sung’s Soviet-armed North Korean army crossed the 38th Parallel → pinned defenders around Pusan</li><li>MacArthur’s bold Inchon sea landing drove north near China’s border → provoked a huge Chinese counter-attack</li><li>Over three million people died by July 1953 → ended in stalemate along the 38th Parallel Demilitarised Zone</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1950–1953</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1950–53 Korean War end in stalemate at the 38th Parallel?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Kim Il-sung’s Soviet-armed North Korean army crossed the 38th Parallel → pinned defenders around Pusan</li><li>MacArthur’s bold Inchon sea landing drove north near China’s border → provoked a huge Chinese counter-attack</li><li>Over three million people died by <strong>July 1953</strong> → ended in stalemate along the 38th Parallel <strong>Demilitarised Zone</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1954–1964</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the 1964 Gulf of Tonkin incident escalate US war in Vietnam?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Ho Chi Minh’s Viet Minh beat France at Dien Bien Phu in May 1954 → Geneva Accords split Vietnam</li><li>Fearing Ho would win unity elections → America backed an anti-communist government in South Vietnam</li><li>August 1964 naval clashes gave President Johnson sweeping war powers → sent over 500,000 US troops</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1954–1964</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the 1964 Gulf of Tonkin incident escalate US war in Vietnam?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Ho Chi Minh’s Viet Minh beat France at Dien Bien Phu in <strong>May 1954</strong> → Geneva Accords split Vietnam</li><li>Fearing Ho would win unity elections → America backed an anti-communist government in South Vietnam</li><li><strong>August 1964</strong> naval clashes gave President Johnson sweeping war powers → sent over <strong>500,000</strong> US troops</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1965–1968</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Vietcong tunnels and guerrilla tactics blunt US firepower?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Vietcong fighters used hidden jungle trails, ambushes, and booby traps → avoided open battles with US armies</li><li>Outside Saigon, guerrillas hid inside 250km of hand-dug Cu Chi tunnels → survived heavy American bombing</li><li>Napalm, Agent Orange, and burned villages angered rural farmers → pushed locals toward the Vietcong while TV shocked Americans</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1965–1968</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Vietcong tunnels and guerrilla tactics blunt US firepower?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li><strong>Vietcong</strong> fighters used hidden jungle trails, ambushes, and booby traps → avoided open battles with US armies</li><li>Outside Saigon, guerrillas hid inside 250km of hand-dug Cu Chi tunnels → survived heavy American bombing</li><li>Napalm, Agent Orange, and burned villages angered rural farmers → pushed locals toward the <strong>Vietcong</strong> while TV shocked Americans</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1973–1975</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the Tet Offensive and Saigon’s 1975 fall expose US limits?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Surprise Tet attacks hit over a hundred cities → televised US Embassy fighting shattered American public support</li><li>Nixon’s Vietnamisation and the 1973 Paris Peace Accords → pulled American combat troops out of Vietnam</li><li>North Vietnamese tanks entered Saigon in April 1975 → proved nuclear firepower could not beat local nationalism</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1973–1975</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the Tet Offensive and Saigon’s 1975 fall expose US limits?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Surprise Tet attacks hit over a hundred cities → televised US Embassy fighting shattered American public support</li><li>Nixon’s Vietnamisation and the <strong>1973</strong> Paris Peace Accords → pulled American combat troops out of Vietnam</li><li>North Vietnamese tanks entered Saigon in <strong>April 1975</strong> → proved nuclear firepower could not beat local nationalism</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 13 &bull; Right-Page Enquiry Task Guide &bull; Why Did US Firepower Halt in Korea and Fail in Vietnam?</span>
-        <span class="tariff-chip">BLANK 1949–75 ASIA OUTLINE ATLAS &amp; EYEWITNESS DIARIES</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">BLANK 1949–75 ASIA OUTLINE ATLAS &amp; EYEWITNESS DIARIES</span>
+        </div>
+        <div class="stem-line">Map East and South-East Asia’s Cold War borders from p. 12, then weigh Domino Theory politics against a Vietnamese doctor’s diary.</div>
       </div>
       
-      <div class="stem-line">Why Did US Firepower Halt in Korea and Fail in Vietnam?</div>
-      <table class="level-table"><thead><tr><th>Analytical Focus</th><th>Regional &amp; Evidence Proof Focus</th></tr></thead><tbody><tr><td style="width: 34%; font-weight: 800;">1. Shade &amp; Divide</td><td>Contrast communist Norths with US-backed South Korea &amp; South Vietnam.</td></tr>
-<tr><td style="width: 34%; font-weight: 800;">2. Trace Asymmetric Trails</td><td>Draw MacArthur’s Inchon sea strike and the inland Ho Chi Minh Trail.</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Cu Chi Tunnels Tour &amp; Limits of Firepower:</strong> </div>
+      <div class="step1-caption">Step 1 • Why Did US Firepower Halt in Korea and Fail in Vietnam? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Map Pin / Criterion</th><th>Expected Pupil Geography &amp; Evidence Key</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Beijing / PRC (Oct 1949)</td><td>PRC (Oct <strong>1949</strong>): Mao’s victory triggered US NSC-68 defence spending and <strong>Domino Theory</strong> fears.</td></tr>
+<tr><td style="font-weight: 700;">38th Parallel &amp; Seoul</td><td>38th Parallel / Seoul: North invaded <strong>June 1950</strong>; 3 million died before armistice froze the border in <strong>1953</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Inchon Landing (Sept 1950)</td><td>Inchon (Sept <strong>1950</strong>): MacArthur’s surprise sea landing cut off North Korean forces—before China counter-attacked.</td></tr>
+<tr><td style="font-weight: 700;">Dien Bien Phu (May 1954)</td><td>Dien Bien Phu (<strong>May 1954</strong>): Viet Minh victory forced French exit and the Geneva division at the 17th Parallel.</td></tr>
+<tr><td style="font-weight: 700;">17th Parallel (1954 Split)</td><td>17th Parallel (<strong>1954</strong>): Geneva Accords split Vietnam pending elections that America feared Ho would win.</td></tr>
+<tr><td style="font-weight: 700;">Saigon &amp; Cu Chi Tunnels</td><td>Saigon &amp; Cu Chi: Guerrillas survived bombing in 250km tunnels; Tet (<strong>1968</strong>) shattered US support and Saigon fell in <strong>1975</strong>.</td></tr>
+<tr><td style="font-weight: 700;">1. Shade &amp; Divide</td><td>Communist: USSR, PRC (<strong>1949</strong>), N. Korea, N. Vietnam. US-backed: S. Korea, S. Vietnam, Japan, Taiwan, Thailand, Philippines.</td></tr>
+<tr><td style="font-weight: 700;">2. Trace Asymmetric Trails</td><td>Inchon was a sudden conventional sea strike; the Ho Chi Minh Trail hid supplies under jungle canopy through Laos and Cambodia.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q1</span>
+          <strong>1. Shade &amp; Divide</strong>
+          <span class="recto-q-prompt">&mdash; Contrast communist Norths with US-backed South Korea &amp; South Vietnam.</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Her diary shows heavy bombing and Agent Orange angered rural families and strengthened local nationalism rather than breaking willpower.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Q2</span>
+          <strong>2. Trace Asymmetric Trails</strong>
+          <span class="recto-q-prompt">&mdash; Draw MacArthur’s Inchon sea strike and the inland Ho Chi Minh Trail.</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Korea had open battlefronts where UN troops held the 38th Parallel, whereas Vietnam’s jungle tunnels, Tet <strong>1968</strong> TV shock, and anti-war protests forced a total US exit by <strong>1975</strong>.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Write a narrative account analysing the key events in the escalation of American involvement in the Vietnam War between 1954 and 1968.</div>
         </div>
-        <div class="stem-line">Write a narrative account analysing the key events in the escalation of American involvement in the Vietnam War between 1954 and 1968.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -641,21 +897,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did UN and US forces crossing the 38th Parallel toward the Yalu River in October 1950 trigger massive Chinese military intervention?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 14–15</span>
         <span class="spec-pill">Enquiry 6 of 7 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 6: Fall of the Berlin Wall &amp; Collapse of the USSR (1989–1991)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did Soviet rule in Eastern Europe—and the USSR itself—collapse by 1991?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 14 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 14 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -667,57 +925,92 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">August 1961</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did East Germany build the Berlin Wall in August 1961?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Over 2.7 million East Germans fled west through Berlin → drained doctors, teachers, and engineers</li><li>On 13 August 1961 Walter Ulbricht’s guards sealed West Berlin → used barbed wire and concrete walls</li><li>After 1968 Moscow added the Brezhnev Doctrine → warned Soviet tanks would crush any eastern revolt</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">August 1961</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did East Germany build the Berlin Wall in August 1961?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Over 2.7 million East Germans fled west through Berlin → drained doctors, teachers, and engineers</li><li>On <strong>13 August 1961</strong> Walter Ulbricht’s guards sealed West Berlin → used barbed wire and concrete walls</li><li>After <strong>1968</strong> Moscow added the Brezhnev Doctrine → warned Soviet tanks would crush any eastern revolt</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1979–1985</div></td>
-          <td style="width: 34%; font-weight: 700;">How did stagnation, Afghanistan, and &quot;Star Wars&quot; exhaust Soviet power?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Under Brezhnev, farms missed grain targets and factories lagged behind computers → left families queueing at empty shops</li><li>Invading Afghanistan in December 1979 → trapped Soviet troops in a costly ten-year war against US-armed mujahideen</li><li>Weapons swallowed a quarter of Soviet wealth → Reagan’s &quot;Star Wars&quot; space shield stretched Moscow past breaking point</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1979–1985</div></td>
+          <td style="width: 33%; font-weight: 700;">How did stagnation, Afghanistan, and &quot;Star Wars&quot; exhaust Soviet power?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Under Brezhnev, farms missed grain targets and factories lagged behind computers → left families queueing at empty shops</li><li>Invading Afghanistan in <strong>December 1979</strong> → trapped Soviet troops in a costly ten-year war against US-armed mujahideen</li><li>Weapons swallowed a quarter of Soviet wealth → Reagan’s &quot;Star Wars&quot; space shield stretched Moscow past breaking point</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1985–1988</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Glasnost, Perestroika, and ending force weaken Soviet control?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1985 Gorbachev introduced Glasnost → eased censorship to allow free public debate and honest newspapers</li><li>Perestroika allowed small private businesses → disrupted state supplies and weakened Communist Party control</li><li>Gorbachev scrapped the Brezhnev Doctrine → let Eastern Europe choose its own path without Soviet tanks</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1985–1988</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Glasnost, Perestroika, and ending force weaken Soviet control?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In <strong>1985</strong> Gorbachev introduced <strong>Glasnost</strong> → eased censorship to allow free public debate and honest newspapers</li><li><strong>Perestroika</strong> allowed small private businesses → disrupted state supplies and weakened Communist Party control</li><li>Gorbachev scrapped the Brezhnev Doctrine → let Eastern Europe choose its own path without Soviet tanks</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">9 Nov 1989</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Solidarity and Schabowski’s blunder bring down the Wall in 1989?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Lech Wałęsa’s Solidarity union won free elections in Poland in June 1989 → proved peaceful change worked</li><li>Hungary opened its border with Austria in September 1989 → let thousands of East Germans escape west</li><li>Schabowski’s mistaken 9 November broadcast sent crowds to Berlin checkpoints → guards opened the Wall</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">9 Nov 1989</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Solidarity and Schabowski’s blunder bring down the Wall in 1989?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Lech Wałęsa’s <strong>Solidarity</strong> union won free elections in Poland in <strong>June 1989</strong> → proved peaceful change worked</li><li>Hungary opened its border with Austria in <strong>September 1989</strong> → let thousands of East Germans escape west</li><li>Schabowski’s mistaken 9 November broadcast sent crowds to Berlin checkpoints → guards opened the Wall</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1991</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the failed August 1991 coup hasten the USSR’s collapse?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Hardline plotters put Gorbachev under house arrest in August 1991 → tried to save communist rule</li><li>Russian President Boris Yeltsin climbed onto a tank outside parliament → rallied crowds and defeated the plotters</li><li>Fifteen republics broke away → Gorbachev resigned on 25 December 1991 and the Soviet flag came down</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1991</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the failed August 1991 coup hasten the USSR’s collapse?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Hardline plotters put Gorbachev under house arrest in <strong>August 1991</strong> → tried to save communist rule</li><li>Russian President Boris Yeltsin climbed onto a tank outside parliament → rallied crowds and defeated the plotters</li><li>Fifteen republics broke away → Gorbachev resigned on <strong>25 December 1991</strong> and the Soviet flag came down</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 15 &bull; Right-Page Enquiry Task Guide &bull; Did Outside Pressure or Inside Decay Break the Soviet Union?</span>
-        <span class="tariff-chip">OPEN THREE-FORCE COLLAPSE MATRIX &amp; LEIPZIG MARCH VOICE</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 15 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">OPEN THREE-FORCE COLLAPSE MATRIX &amp; LEIPZIG MARCH VOICE</span>
+        </div>
+        <div class="stem-line">Record concrete proof from your p. 14 notes across all three empty columns before weighing how peaceful protests tore down the Wall.</div>
       </div>
       
-      <div class="stem-line">Did Outside Pressure or Inside Decay Break the Soviet Union?</div>
-      <table class="level-table"><thead><tr><th>Force at Work</th><th>How It Undermined Moscow’s Control</th><th>Exact Names, Dates &amp; Proof</th></tr></thead><tbody><tr><td style="font-weight: 700;">1. Arms &amp; Stagnation</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">2. Gorbachev Reforms</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">3. Citizen Protests</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Checkpoint Charlie Tour &amp; Collapse Verdict:</strong> <div style="margin-top: 3px; font-weight: 700;">Prompt: Weighing Brezhnev’s stagnation, Reagan’s Star Wars, and Gorbachev’s Sinatra Doctrine: what broke Moscow’s empire first?</div></div>
+      <div class="step1-caption">Step 1 • Did Outside Pressure or Inside Decay Break the Soviet Union? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Force at Work</th><th>How It Undermined Moscow’s Control</th><th>Exact Names, Dates &amp; Proof</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1. Arms &amp; Stagnation</td><td>Brezhnev’s economy lagged behind Western tech; Afghanistan bled troops for 10 years, and &#39;Star Wars&#39; crushed Soviet budgets.</td><td>Dec <strong>1979</strong> Afghanistan invasion (10-year war vs US-armed mujahideen); weapons swallowed ~25% of Soviet wealth; Reagan’s 1980s &#39;Star Wars&#39;.</td></tr>
+<tr><td style="font-weight: 700;">2. Gorbachev Reforms</td><td><strong>Glasnost</strong> freed critics; <strong>Perestroika</strong> disrupted supplies; scrapping the Brezhnev Doctrine ended fear of Soviet tank intervention.</td><td><strong>1985</strong> Glasnost (openness) &amp; <strong>Perestroika</strong> (restructuring); Sinatra Doctrine replaced the <strong>1968</strong> Brezhnev Doctrine.</td></tr>
+<tr><td style="font-weight: 700;">3. Citizen Protests</td><td>Showed peaceful strikes and mass protests could overturn communist governments once Soviet tanks stayed away.</td><td>Solidarity (Lech Wałęsa, <strong>June 1989</strong>); Hungary opened Austria border (Sept <strong>1989</strong>); Schabowski’s 9 Nov <strong>1989</strong> TV blunder opened the Berlin Wall.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">debate_0</span>
+          <strong>debate_0</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Gorbachev refused to repeat <strong>1956</strong>/<strong>1968</strong> tank crackdowns; peaceful &#39;No violence!&#39; discipline left troops no excuse to shoot.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">debate_1</span>
+          <strong>debate_1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span><strong>1989</strong> freed satellite states, yet the USSR still existed until hardliners’ failed <strong>August 1991</strong> coup and Yeltsin’s defence broke all 15 republics apart on 25 Dec <strong>1991</strong>.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 2 • Checkpoint Charlie Tour &amp; Collapse Verdict</strong>
+          <span class="recto-q-prompt">&mdash; Weighing Brezhnev’s stagnation, Reagan’s Star Wars, and Gorbachev’s Sinatra Doctrine: what broke Moscow’s empire first?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Internal stagnation and Afghanistan hollowed out Soviet strength first; Reagan’s arms race sped up the cash crisis, and Gorbachev’s &#39;no tanks&#39; policy let citizen protests finish it.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">‘The reform policies of Mikhail Gorbachev were the main reason for the collapse of Soviet power in Eastern Europe between 1985 and 1989.’ How far do you agree?</div>
         </div>
-        <div class="stem-line">‘The reform policies of Mikhail Gorbachev were the main reason for the collapse of Soviet power in Eastern Europe between 1985 and 1989.’ How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -757,21 +1050,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did East German authorities call the Berlin Wall an &quot;Anti-Fascist Protection Rampart&quot; when its guards and wire faced inward toward East Berliners?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 16–17</span>
         <span class="spec-pill">Enquiry 7 of 7 &bull; Year 9</span>
       </div>
       <div class="q-title">Enquiry 7: Synoptic Assessment: Reassessing the ‘Cold’ War (1945–1991)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why do historians argue the ‘Cold War’ was never truly cold outside Europe?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 16 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 16 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -783,56 +1078,83 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">The Eurocentric Myth</div></td>
-          <td style="width: 34%; font-weight: 700;">Why do global historians challenge the Eurocentric &quot;Long Peace&quot; view?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Traditional historians like John Lewis Gaddis called 1945–1991 the &quot;Long Peace&quot; → nuclear deterrence prevented war in Europe</li><li>Modern global historians call this label Eurocentric → focuses too narrowly on quiet capitals like Paris and Berlin</li><li>Looking beyond Europe reveals deadly proxy conflicts → Washington and Moscow fuelled bloodshed across Asia, Africa, and Latin America</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">The Eurocentric Myth</div></td>
+          <td style="width: 33%; font-weight: 700;">Why do global historians challenge the Eurocentric &quot;Long Peace&quot; view?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Traditional historians like John Lewis Gaddis called <strong>1945–1991</strong> the &quot;Long Peace&quot; → nuclear deterrence prevented war in Europe</li><li>Modern global historians call this label Eurocentric → focuses too narrowly on quiet capitals like Paris and Berlin</li><li>Looking beyond Europe reveals deadly proxy conflicts → Washington and Moscow fuelled bloodshed across Asia, Africa, and Latin America</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Global Proxy Wars</div></td>
-          <td style="width: 34%; font-weight: 700;">What does the twenty-million proxy war death toll reveal about this era?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>From 1945 to 1991 over twenty million died → superpower weapons fed wars across the Global South</li><li>Bombs and guns killed three million in Korea → over two million more died during Vietnam’s war</li><li>Both giants backed harsh rulers and rebels from Congo to Angola → left landmines and ruined towns</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Global Proxy Wars</div></td>
+          <td style="width: 33%; font-weight: 700;">What does the twenty-million proxy war death toll reveal about this era?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>From <strong>1945</strong> to <strong>1991</strong> over twenty million died → <strong>superpower</strong> weapons fed wars across the Global South</li><li>Bombs and guns killed three million in Korea → over two million more died during Vietnam’s war</li><li>Both giants backed harsh rulers and rebels from Congo to Angola → left landmines and ruined towns</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Espionage &amp; Covert Ops</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the CIA, KGB, and Stasi wage covert ideological warfare?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>CIA agents ran secret coups in 1953 and 1954 → toppled elected governments in Iran and Guatemala</li><li>Moscow’s KGB ran global spy rings and secret weapon shipments → backed rebel groups overseas</li><li>East Germany’s Stasi kept huge spy files on millions → pressured neighbours to inform on friends and family</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Espionage &amp; Covert Ops</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the CIA, KGB, and Stasi wage covert ideological warfare?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>CIA agents ran secret coups in <strong>1953</strong> and <strong>1954</strong> → toppled elected governments in Iran and Guatemala</li><li>Moscow’s KGB ran global spy rings and secret weapon shipments → backed rebel groups overseas</li><li>East Germany’s Stasi kept huge spy files on millions → pressured neighbours to inform on friends and family</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Space &amp; Arms Race</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Sputnik, Apollo 11, and missile arsenals drive superpower rivalry?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Sputnik 1 in 1957 and Yuri Gagarin in 1961 → let Moscow claim a technological lead over capitalism</li><li>Washington backed NASA to land Apollo 11 on the Moon in July 1969 → later proposed Reagan’s Star Wars shield</li><li>Space rockets doubled as military tech → drove rapid advances in missiles carrying nuclear warheads</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Space &amp; Arms Race</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Sputnik, Apollo 11, and missile arsenals drive superpower rivalry?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Sputnik 1 in <strong>1957</strong> and Yuri Gagarin in <strong>1961</strong> → let Moscow claim a technological lead over capitalism</li><li>Washington backed NASA to land Apollo 11 on the Moon in <strong>July 1969</strong> → later proposed Reagan’s Star Wars shield</li><li>Space rockets doubled as military tech → drove rapid advances in missiles carrying nuclear warheads</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Nuclear Deterrence (MAD)</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Mutually Assured Destruction prevent direct superpower war?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Mutually Assured Destruction guaranteed massive nuclear retaliation → turned direct US–Soviet war into mutual suicide</li><li>Calmer 1970s détente slowed missile building → failed to stop proxy wars and covert plots</li><li>Nuclear fear kept Europe’s border cold for 46 years → pushed superpower violence onto four other continents</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Nuclear Deterrence (MAD)</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Mutually Assured Destruction prevent direct superpower war?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Mutually Assured Destruction guaranteed massive nuclear retaliation → turned direct US–Soviet war into mutual suicide</li><li>Calmer 1970s <strong>détente</strong> slowed missile building → failed to stop proxy wars and covert plots</li><li>Nuclear fear kept Europe’s border cold for 46 years → pushed <strong>superpower</strong> violence onto four other continents</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 17 &bull; Right-Page Enquiry Task Guide &bull; Should Historians Call 1945–1991 a “Long Peace”?</span>
-        <span class="tariff-chip">HISTORIANS’ DEBATE &amp; PACIFIC ATOMIC TEST PETITION</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 17 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">HISTORIANS’ DEBATE &amp; PACIFIC ATOMIC TEST PETITION</span>
+        </div>
+        <div class="stem-line">Test both historians against your p. 16 Lesson Notes, then examine a Pacific community petition silenced during Europe’s nuclear peace.</div>
       </div>
       
-      <div class="stem-line">Should Historians Call 1945–1991 a “Long Peace”?</div>
-      <table class="level-table"><thead><tr><th>Historical Interpretation</th><th>Audit Passage (Claim, Tone &amp; Omissions)</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 700;">View A • A European “Long Peace”<div style="font-weight: 600; color: #475569; margin-top: 2px;">John Lewis Gaddis, The Long Peace (1987)</div></td><td>“Without nuclear weapons and two clear superpower blocs, Europe might well have stumbled into a third world war. Fear of total ruin taught Moscow and Washington cautious limits.”</td></tr>
-<tr><td style="width: 30%; font-weight: 700;">View B • A Hot Global Cold War<div style="font-weight: 600; color: #475569; margin-top: 2px;">Odd Arne Westad, The Global Cold War (2005)</div></td><td>“Calling 1945–1991 a long peace ignores twenty million dead across Asia, Africa, and Latin America. Superpower cash, weapons, and coups turned decolonisation into bloody wars.”</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Step 2 • Marshall Islands Petition to the UN &amp; Civil Defence Tour:</strong> “The islands of Rongelap and Utirik have been poisoned by radioactive ash... We ask the United Nations to halt every nuclear bomb experiment in our ocean home.”<div style="margin-top: 3px; font-weight: 700;">Prompt: How does this Pacific petition challenge the claim that 1950s nuclear deterrence kept humanity peacefully safe?</div></div>
-      <div style="margin-top: 7px; font-size: 0.78rem; color: #334155;"><div style="margin-top: 3px;">Weighing Both Historians: Use two exact facts from p. 16 to justify the verdict you ticked above:</div></div>
+      <div class="step1-caption">Step 1 • Should Historians Call 1945–1991 a “Long Peace”? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Audit Lens</th><th>View A • A European “Long Peace”</th><th>View B • A Hot Global Cold War</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Core Claim</td><td>NATO and Warsaw Pact armies faced each other for 46 years without a direct US–Soviet shooting war in Berlin or Central Europe.</td><td>MAD spared Western capitals from war, yet East Europeans lived under Stasi surveillance, secret police, and border walls.</td></tr>
+<tr><td style="font-weight: 700;">Tone &amp; Loaded Words</td><td>Superpowers avoided direct nuclear clashes with each other even during regional crises.</td><td>20+ million died in proxy wars (3m Korea, 2m+ Vietnam, Congo, Angola) plus CIA coups in Iran (<strong>1953</strong>) &amp; Guatemala (<strong>1954</strong>).</td></tr>
+<tr><td style="font-weight: 700;">Facts Omitted</td><td>Sputnik 1 (<strong>1957</strong>), Gagarin (<strong>1961</strong>), and Apollo 11 (<strong>1969</strong>) turned superpower rivalry into technological prestige.</td><td>Rockets carried nuclear warheads while home bunker manuals and atmospheric tests spread radiation and atomic fear worldwide.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Verdict</span>
+          <strong>Factor Weighing</strong>
+          <span class="recto-q-prompt">&mdash; Tick your final historical verdict before answering below:</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>&#39;Safe North, Deadly Global South&#39; (or &#39;Misleading Eurocentric Myth&#39;) best fits: nuclear deterrence kept Europe cold while killing 20+ million across Asia, Africa, and Latin America.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Step 2 • Marshall Islands Petition to the UN &amp; Civil Defence Tour</strong>
+          <span class="recto-q-prompt">&mdash; How does this Pacific petition challenge the claim that 1950s nuclear deterrence kept humanity peacefully safe?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Even in &#39;peacetime&#39;, US H-bomb tests poisoned Marshallese islanders with radioactive fallout—proving deterrence harmed Pacific peoples directly.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">‘The Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence.’ How far do you agree?</div>
         </div>
-        <div class="stem-line">‘The Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence.’ How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -872,72 +1194,26 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why does calling 1945–1991 a &quot;Cold War&quot; make sense from the perspective of London or Berlin, yet seem deeply misleading from the perspective of Seoul, Hanoi, or Kabul?</div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
-          <td style="width: 34%; font-weight: 700;">Ideological Clash: Capitalism vs Communism (1945)</td>
-          <td>After Russia’s 1917 revolution, Britain, France, and America backed anti-Bolshevik White armies → left deep distrust</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
-          <td style="width: 34%; font-weight: 700;">From Yalta to Potsdam: End of the Grand Alliance (1945)</td>
-          <td>The Big Three agreed to divide defeated Germany and Berlin → created four occupation zones</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
-          <td style="width: 34%; font-weight: 700;">The Iron Curtain &amp; The Berlin Blockade (1946–1949)</td>
-          <td>Communists used rigged votes and secret police arrests → removed rival parties slice by slice across Eastern Europe</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
-          <td style="width: 34%; font-weight: 700;">Nuclear Brinkmanship: The Cuban Missile Crisis (1962)</td>
-          <td>Fidel Castro took power in January 1959 → seized US sugar farms, oil plants, and phone firms</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
-          <td style="width: 34%; font-weight: 700;">Cold War Proxy Wars in Asia: Korea &amp; Vietnam (1950–1975)</td>
-          <td>The Soviet atomic bomb test and Mao Zedong’s communist victory in China → turned the Cold War global</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
-          <td style="width: 34%; font-weight: 700;">Fall of the Berlin Wall &amp; Collapse of the USSR (1989–1991)</td>
-          <td>Over 2.7 million East Germans fled west through Berlin → drained doctors, teachers, and engineers</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
-          <td style="width: 34%; font-weight: 700;">Synoptic Assessment: Reassessing the ‘Cold’ War (1945–1991)</td>
-          <td>Traditional historians like John Lewis Gaddis called 1945–1991 the &quot;Long Peace&quot; → nuclear deterrence prevented war in Europe</td>
-        </tr></tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    HistoryStep &bull; The Cold War &amp; Global Flashpoints Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>

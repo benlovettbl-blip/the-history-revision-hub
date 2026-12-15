@@ -209,33 +209,105 @@ function formatModelParagraphCards(rawText, highlightTerms = []) {
     .join('\n');
 }
 
+function collectLessonTerms(lesson) {
+  const raw = [
+    ...((lesson.vocab || []).map((v) => (typeof v === 'string' ? v : v.term || v.word || ''))),
+    ...((lesson.workbook_recto && lesson.workbook_recto.wordBank) || []),
+    ...((lesson.tasks || []).flatMap((t) => t.key_terms || [])),
+  ];
+  return [...new Set(raw.map((t) => stripTags(t).replace(/\s*\([^)]*\)\s*/g, '').trim()))]
+    .filter((t) => t.length >= 5)
+    .sort((a, b) => b.length - a.length)
+    .slice(0, 12);
+}
+
+function highlightScanAnchors(rawText, extraTerms = [], maxAnchors = 3) {
+  const clean = stripTags(rawText).replace(/\s+([,.;:!?])/g, '$1');
+  if (!clean) return '';
+
+  const spans = [];
+  const overlaps = (s, e) => spans.some((x) => s < x.e && e > x.s);
+  const addMatches = (re) => {
+    let m;
+    while ((m = re.exec(clean)) !== null) {
+      if (spans.length >= maxAnchors) break;
+      const s = m.index;
+      const e = s + m[0].length;
+      if (!overlaps(s, e)) spans.push({ s, e });
+    }
+  };
+
+  // Pass 1: Key dates/years and quantitative figures
+  const dateRe = /\b(?:\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4}|(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4}|\d{4}\s*[–-]\s*\d{2,4}|1[5-9]\d{2}|20\d{2})\b/g;
+  const qtyRe = /(?:£[\d,]+(?:\.\d+)?(?:\s*(?:million|billion|m|bn))?|\b\d{1,3}(?:,\d{3})+\b|\b\d+\s+of\s+(?:the\s+)?\d+\b|\b\d+\s+(?:warships|troops|soldiers|chests|petitions|signatures|settlers|houses|acres|miles|estates|bills|men)\b|\bhalf\s+a\s+million\b)/gi;
+  addMatches(dateRe);
+  if (spans.length < maxAnchors) addMatches(qtyRe);
+
+  // Pass 2: Up to 1-2 lesson key terms
+  if (spans.length < maxAnchors && Array.isArray(extraTerms)) {
+    let termHits = 0;
+    for (const term of extraTerms) {
+      if (spans.length >= maxAnchors || termHits >= 2) break;
+      const escapedTerm = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const re = new RegExp(`\\b${escapedTerm}\\b`, 'i');
+      const m = re.exec(clean);
+      if (m) {
+        const s = m.index;
+        const e = s + m[0].length;
+        if (!overlaps(s, e)) {
+          spans.push({ s, e });
+          termHits++;
+        }
+      }
+    }
+  }
+
+  if (!spans.length) return esc(clean);
+  spans.sort((a, b) => a.s - b.s);
+
+  let out = '';
+  let cursor = 0;
+  for (const { s, e } of spans) {
+    if (s > cursor) out += esc(clean.slice(cursor, s));
+    out += `<strong>${esc(clean.slice(s, e))}</strong>`;
+    cursor = e;
+  }
+  if (cursor < clean.length) out += esc(clean.slice(cursor));
+  return out;
+}
+
 function renderStageCribTable(lesson, stageAnswers, pVerso) {
   const saArr = (stageAnswers.lessons && stageAnswers.lessons[lesson.id]) || [];
   const wbStages = lesson.workbook_stages || [];
   const isThematic = lesson.spine_mode === 'thematic';
+  const extraTerms = collectLessonTerms(lesson);
 
   const rowsHtml = wbStages
     .map((st, idx) => {
       const cribObj = saArr[idx] || {};
-      const bullets = (cribObj.passage || []).map((p) => `<li>${esc(stripTags(p.bullet))}</li>`).join('');
+      const bullets = (cribObj.passage || [])
+        .map((p) => `<li>${highlightScanAnchors(p.bullet, extraTerms)}</li>`)
+        .join('');
       const badge = isThematic
         ? st.theme || st.date || st.dates || ''
         : st.date || st.dates || st.theme || '';
       const qText = st.questionHeading || st.question || st.title || '';
       return `
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage ${idx + 1}<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">${esc(stripTags(badge))}</div></td>
-          <td style="width: 34%; font-weight: 700;">${esc(stripTags(qText))}</td>
-          <td><ul style="margin: 0; padding-left: 16px;">${bullets}</ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage ${idx + 1}<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">${esc(stripTags(badge))}</div></td>
+          <td style="width: 33%; font-weight: 700;">${esc(stripTags(qText))}</td>
+          <td><ul style="margin: 0; padding-left: 15px;">${bullets}</ul></td>
         </tr>`;
     })
     .join('\n');
 
   return `
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>${pVerso ? `Page ${pVerso} &bull; ` : ''}5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>${pVerso ? `Page ${pVerso} &bull; ` : ''}5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -275,19 +347,24 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel, rectoKey = null) {
     : stripTags(String(r.kicker || r.archetype || 'Enquiry Task').replace(/_/g, ' ').toUpperCase());
 
   if (rectoKey && (Array.isArray(rectoKey.tableRows) || Array.isArray(rectoKey.questions))) {
+    const extraTerms = collectLessonTerms(lesson);
     const cols = Array.isArray(rectoKey.tableCols) ? rectoKey.tableCols : ['Task Part', 'Expected Teacher Answer Key'];
     const tableHtml =
       Array.isArray(rectoKey.tableRows) && rectoKey.tableRows.length
         ? `
-      ${rectoKey.step1Heading ? `<div style="font-size: 0.76rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 4px 0 4px 0;">${esc(stripTags(rectoKey.step1Heading))}</div>` : ''}
-      <table class="level-table" style="margin-top: 2px; margin-bottom: 8px;">
-        <thead><tr>${cols.map((c, cIdx) => `<th${cIdx === 0 ? ' style="width: 24%;"' : ''}>${esc(stripTags(c))}</th>`).join('')}</tr></thead>
+      ${rectoKey.step1Heading ? `<div class="step1-caption">${esc(stripTags(rectoKey.step1Heading))}</div>` : ''}
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr>${cols.map((c, cIdx) => `<th${cIdx === 0 ? ' style="width: 23%;"' : ''}>${esc(stripTags(c))}</th>`).join('')}</tr></thead>
         <tbody>
           ${rectoKey.tableRows
             .map(
               (row) =>
                 `<tr>${row
-                  .map((cell, cIdx) => `<td${cIdx === 0 ? ' style="font-weight: 700;"' : ''}>${esc(stripTags(cell))}</td>`)
+                  .map((cell, cIdx) =>
+                    cIdx === 0
+                      ? `<td style="font-weight: 700;">${esc(stripTags(cell))}</td>`
+                      : `<td>${highlightScanAnchors(cell, extraTerms)}</td>`,
+                  )
                   .join('')}</tr>`,
             )
             .join('\n')}
@@ -306,7 +383,7 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel, rectoKey = null) {
           <strong>${esc(stripTags(q.label || ''))}</strong>
           ${q.prompt ? `<span class="recto-q-prompt">&mdash; ${esc(stripTags(q.prompt))}</span>` : ''}
         </div>
-        <div class="recto-q-body"><strong>Model Answer:</strong> ${esc(stripTags(q.answer || ''))}</div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>${highlightScanAnchors(q.answer || '', extraTerms)}</div>
       </div>`,
             )
             .join('\n')
@@ -314,11 +391,13 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel, rectoKey = null) {
 
     return `
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>${rectoPageLabel ? `${esc(rectoPageLabel)} &bull; ` : ''}${sectionHeader}</span>
-        <span class="tariff-chip">${esc(chipLabel)} &bull; Full Answer Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>${rectoPageLabel ? `${esc(rectoPageLabel)} &bull; ` : ''}Right-Page Answer Key</span>
+          <span class="tariff-chip">${esc(chipLabel)}</span>
+        </div>
+        <div class="stem-line">${esc(stripTags(r.question || r.cornellBridge || r.title || ''))}</div>
       </div>
-      <div class="stem-line">${esc(stripTags(r.question || r.cornellBridge || r.title || ''))}</div>
       ${tableHtml}
       ${questionsHtml}
     </div>`;
@@ -584,11 +663,13 @@ function renderTaskAndWazolls(lesson, unitMeta, taskPageLabel) {
 
       return `
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>${taskPageLabel ? `${esc(taskPageLabel)} &bull; ` : ''}${esc(cleanTitle)}</span>
-          <span class="tariff-chip">${isSolemn ? 'Non-Tariff Disciplinary Writing' : esc(stripTags(task.badge || 'Tiered KS3 Model'))}</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>${taskPageLabel ? `${esc(taskPageLabel)} &bull; ` : ''}${esc(cleanTitle)}</span>
+            <span class="tariff-chip">${isSolemn ? 'Non-Tariff Disciplinary Writing' : esc(stripTags(task.badge || 'Tiered KS3 Model'))}</span>
+          </div>
+          <div class="stem-line">${esc(cleanQuestion)}</div>
         </div>
-        <div class="stem-line">${esc(cleanQuestion)}</div>
         <div class="model-box">
           <div class="wagoll-label">${isSolemn ? 'Exemplar Disciplinary Response (Top Band):' : 'Top-Band / Mastery Model Answer (WAGOLL):'}</div>
           ${formatModelParagraphCards(topText, hlTerms)}
@@ -623,26 +704,77 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers, rectoTeacherKeys
   const cfItems = extractCentrefoldKeyRows(unitMeta.id, lessons);
   const isSolemn = Boolean(unitMeta.solemn);
 
-  let body = `
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched ${esc(unitMeta.year)} Teacher Copy &amp; Tiered WAGOLLs
-      </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        ${esc(stripTags(unitTitle))} — ${isSolemn ? 'Solemn Witness Teacher Copy' : 'Pupil Workbook Teacher Copy'}
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, ${isSolemn ? 'Primary Testimony Keys' : 'Enquiry Task Guides'} &amp; Tiered Models
-      </div>
-    </div>
+  const timelineRows = lessons
+    .map((l, idx) => {
+      const pInfo = pm[l.id] || Object.values(pm).find((e) => e.lessonIndex === idx) || {};
+      const saArr = (stageAnswers.lessons && stageAnswers.lessons[l.id]) || [];
+      const anchor = stripTags(saArr[0]?.passage?.[0]?.bullet || '');
+      const extraTerms = collectLessonTerms(l);
+      return `
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">${esc(pInfo.spread || `Enq ${idx + 1}`)}</td>
+          <td style="width: 34%; font-weight: 700;">${esc(stripTags(l.title || ''))}</td>
+          <td>${highlightScanAnchors(anchor, extraTerms)}</td>
+        </tr>`;
+    })
+    .join('\n');
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">${esc(unitMeta.year)} &bull; ${lessons.length} Enquiries</span>
+  const cfSummaryHtml = cfItems.length
+    ? `<div class="clue-box cf-compact-box" style="margin-bottom: calc(8px * var(--p1-s, 1));"><strong>Printed Centrefold / Visual Spreads:</strong> ${cfItems
+        .slice(0, 8)
+        .map((c) => `<strong>${esc(c.page)}</strong> ${esc(c.heading)}`)
+        .join(' &bull; ')}</div>`
+    : '';
+
+  let body = `
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched ${esc(unitMeta.year)} Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          ${esc(stripTags(unitTitle))} — ${isSolemn ? 'Solemn Witness Teacher Copy' : 'Pupil Workbook Teacher Copy'}
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, ${isSolemn ? 'Primary Testimony Keys' : 'Enquiry Task Guides'} &amp; Tiered Models
+        </div>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Lesson Notes checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">${esc(unitMeta.year)} &bull; ${lessons.length} Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>${timelineRows}</tbody>
+        </table>
+      </div>
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        ${cfSummaryHtml}
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; ${esc(unitMeta.label)} Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>`;
 
@@ -666,13 +798,13 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers, rectoTeacherKeys
     const classDisc = stripTags(rawClassDisc).replace(/^(?:Hinge\s+Question|Class\s+Discussion)\s*:\s*/i, '');
 
     body += `
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook ${esc(spreadText)}</span>
         <span class="spec-pill">Enquiry ${idx + 1} of ${lessons.length} &bull; ${esc(unitMeta.year)}</span>
       </div>
       <div class="q-title">Enquiry ${idx + 1}: ${esc(subTitle)}</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> ${esc(eq)}
       </div>
 
@@ -684,53 +816,6 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers, rectoTeacherKeys
     </div>`;
   }
 
-  // Centrefold / Timeline Overview Card
-  const timelineRows = lessons
-    .map((l, idx) => {
-      const pInfo = pm[l.id] || Object.values(pm).find((e) => e.lessonIndex === idx) || {};
-      const saArr = (stageAnswers.lessons && stageAnswers.lessons[l.id]) || [];
-      const anchor = stripTags(saArr[0]?.passage?.[0]?.bullet || '');
-      return `
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">${esc(pInfo.spread || `Enq ${idx + 1}`)}</td>
-          <td style="width: 34%; font-weight: 700;">${esc(stripTags(l.title || ''))}</td>
-          <td>${esc(anchor)}</td>
-        </tr>`;
-    })
-    .join('\n');
-
-  const cfSummaryHtml = cfItems.length
-    ? `<div class="clue-box" style="margin-bottom: 10px;"><strong>Printed Centrefold / Visual Comparison Pages:</strong><ul style="margin: 4px 0 0 0; padding-left: 18px;">${cfItems
-        .slice(0, 8)
-        .map((c) => `<li><strong>${esc(c.page)}:</strong> ${esc(c.heading)}</li>`)
-        .join('')}</ul></div>`
-    : '';
-
-  body += `
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      ${cfSummaryHtml}
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>${timelineRows}</tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>`;
-
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -741,40 +826,61 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers, rectoTeacherKeys
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, ${unitMeta.accent} 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, ${unitMeta.accent} 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: ${unitMeta.accent}; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: ${unitMeta.light}; color: ${unitMeta.accent}; border: 1px solid ${unitMeta.border}; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid ${unitMeta.accent}; border-radius: 5px; padding: 7px 10px; margin-bottom: 7px; font-size: 0.80rem; line-height: 1.46; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: ${unitMeta.accent}; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: ${unitMeta.light}; color: ${unitMeta.accent}; border: 1px solid ${unitMeta.border}; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid ${unitMeta.accent}; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
     .recto-q-answer:last-child { margin-bottom: 0; }
-    .recto-q-head { margin-bottom: 4px; color: #0f172a; }
-    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
     .recto-q-prompt { color: #475569; font-weight: 600; }
     .recto-q-body { color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: ${unitMeta.accent}; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid ${unitMeta.accent}; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .key-ans-tag { display: inline-block; background: ${unitMeta.light}; color: ${unitMeta.accent}; border: 1px solid ${unitMeta.border}; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: ${unitMeta.accent}; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid ${unitMeta.accent}; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: ${unitMeta.accent}; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: ${unitMeta.accent}; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: ${unitMeta.accent}; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -784,9 +890,27 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers, rectoTeacherKeys
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   ${body}
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    HistoryStep &bull; ${esc(unitMeta.label)} Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>`;
 }
@@ -794,6 +918,12 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers, rectoTeacherKeys
 async function compilePdf(browser, htmlPath, pdfPath, label) {
   const page = await browser.newPage();
   await page.goto('file:///' + htmlPath.replace(/\\/g, '/'), { waitUntil: 'networkidle0', timeout: 60000 });
+  await page.evaluateHandle('document.fonts.ready');
+  await page.setViewport({ width: 718, height: 1055, deviceScaleFactor: 1 });
+  await page.emulateMediaType('print');
+  const fitStats = await page.evaluate(() => {
+    return typeof window.__autoFitPage1 === 'function' ? window.__autoFitPage1() : null;
+  });
   const pdfBuf = await page.pdf({
     format: 'A4',
     printBackground: true,
@@ -811,7 +941,8 @@ async function compilePdf(browser, htmlPath, pdfPath, label) {
   if (szMiB >= 18) {
     throw new Error(`❌ ${label} PDF exceeded 18 MiB (${szMiB.toFixed(2)} MiB)!`);
   }
-  console.log(`✅ Compiled ${label} (${szMiB.toFixed(2)} MiB) -> ${pdfPath}`);
+  const fitTag = fitStats ? ` | P1 scale=${fitStats.p1Scale}, h=${fitStats.p1Height}px` : '';
+  console.log(`✅ Compiled ${label} (${szMiB.toFixed(2)} MiB${fitTag}) -> ${pdfPath}`);
 }
 
 async function run() {

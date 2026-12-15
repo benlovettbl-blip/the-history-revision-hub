@@ -8,40 +8,61 @@
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
-    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
-    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .p1-cover-wrap { --p1-s: 1; display: flex; flex-direction: column; }
+    .p1-cover-wrap .banner { background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); color: #ffffff; padding: calc(14px * var(--p1-s)) calc(18px * var(--p1-s)); border-radius: 9px; margin-bottom: calc(10px * var(--p1-s)); }
+    .p1-cover-wrap .banner-eyebrow { font-size: calc(8.0pt * var(--p1-s)); text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800; }
+    .p1-cover-wrap .banner h1 { margin: calc(4px * var(--p1-s)) 0 calc(3px * var(--p1-s)) 0; font-size: calc(15.2pt * var(--p1-s)); line-height: 1.22; }
+    .p1-cover-wrap .banner-sub { font-size: calc(9.2pt * var(--p1-s)); color: #f8fafc; line-height: 1.34; }
+    .overview-map-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .overview-intro { font-size: calc(9.1pt * var(--p1-s)); line-height: 1.38; color: #334155; margin-bottom: calc(7px * var(--p1-s)); }
+    .p1-progression-card { padding: calc(10px * var(--p1-s)) calc(14px * var(--p1-s)); margin-bottom: calc(6px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill-row { margin-bottom: calc(4px * var(--p1-s)); }
+    .p1-cover-wrap .page-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .spec-pill { font-size: calc(7.6pt * var(--p1-s)); padding: calc(2px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .q-title { font-size: calc(11.0pt * var(--p1-s)); }
+    .p1-cover-wrap .cf-compact-box { font-size: calc(8.4pt * var(--p1-s)); line-height: 1.32; padding: calc(5px * var(--p1-s)) calc(8px * var(--p1-s)); }
+    .p1-cover-wrap .level-table { font-size: calc(8.8pt * var(--p1-s)); line-height: 1.32; }
+    .p1-cover-wrap .level-table th, .p1-cover-wrap .level-table td { padding: calc(3.6px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .p1-footer { margin-top: calc(4px * var(--p1-s)); padding-top: calc(5px * var(--p1-s)); border-top: 1px solid #cbd5e1; font-size: calc(7.8pt * var(--p1-s)); color: #64748b; text-align: center; line-height: 1.3; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
-    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
-    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #1e3a8a; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #eff6ff; color: #1e3a8a; border: 1px solid #bfdbfe; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
-    .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
-    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
-    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #1e3a8a; border-radius: 5px; padding: 7px 10px; margin-bottom: 7px; font-size: 0.80rem; line-height: 1.46; break-inside: avoid; page-break-inside: avoid; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 3px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 6px; margin-top: 6px; }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.79rem; font-weight: 800; color: #1e3a8a; text-transform: uppercase; margin-bottom: 2px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #eff6ff; color: #1e3a8a; border: 1px solid #bfdbfe; padding: 1px 6px; border-radius: 4px; font-size: 0.70rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 9.4pt; color: #0f172a; margin-bottom: 4px; line-height: 1.32; }
+    .step1-caption { font-size: 0.75rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 2px 0 2px 0; break-after: avoid; page-break-after: avoid; }
+    .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 6px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.36; margin-bottom: 5px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #1e3a8a; border-radius: 5px; padding: 5px 8px; margin-bottom: 4px; font-size: 9.0pt; line-height: 1.34; break-inside: avoid; page-break-inside: avoid; }
     .recto-q-answer:last-child { margin-bottom: 0; }
-    .recto-q-head { margin-bottom: 4px; color: #0f172a; }
-    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-head { margin-bottom: 2px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
     .recto-q-prompt { color: #475569; font-weight: 600; }
     .recto-q-body { color: #1e293b; }
-    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
-    .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #1e3a8a; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
-    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1e3a8a; border-radius: 5px; padding: 8px 11px; margin: 0 0 9px 0; break-inside: avoid; page-break-inside: avoid; }
+    .key-ans-tag { display: inline-block; background: #eff6ff; color: #1e3a8a; border: 1px solid #bfdbfe; font-size: 0.68rem; font-weight: 800; padding: 0 5px; border-radius: 3px; margin-right: 5px; text-transform: uppercase; letter-spacing: 0.02em; }
+    .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 5px 9px; border-radius: 4px; font-size: 9.0pt; line-height: 1.34; margin-top: 6px; color: #064e3b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 7px 10px; border-radius: 7px; font-size: 9.05pt; line-height: 1.38; color: #0f172a; }
+    .wagoll-label { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #1e3a8a; margin-bottom: 5px; padding-bottom: 3px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #1e3a8a; border-radius: 5px; padding: 5px 8px; margin: 0 0 5px 0; break-inside: avoid; page-break-inside: avoid; }
     .wagoll-para:last-child { margin-bottom: 0; }
-    .wagoll-para-tag { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1e3a8a; margin-bottom: 4px; }
-    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
-    .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
-    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    .wagoll-para-tag { font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #1e3a8a; margin-bottom: 2px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.38; }
+    .level-table { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 9.0pt; line-height: 1.32; }
+    .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 3.5px 6px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
     .print-btn { background: #1e3a8a; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    @page { size: A4 portrait; margin: 11mm; }
+    @page { size: A4 portrait; margin: 9mm 10mm; }
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
+      .p1-cover-wrap { page-break-after: avoid; break-after: avoid; }
+      .enquiry-card { break-before: page; page-break-before: always; border: none; padding: 0; margin: 0; border-radius: 0; }
+      .overview-map-card, .p1-progression-card { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap, .step1-caption { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -51,42 +72,114 @@
     <button class="print-btn" onclick="window.print()">Print Teacher Copy &amp; Tiered Models</button>
   </div>
   
-    <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #e2e8f0; font-weight: 800;">
-        HistoryStep &bull; Page-Matched Year 8/9 Teacher Copy &amp; Tiered WAGOLLs
+    <div class="p1-cover-wrap">
+      <div class="banner">
+        <div class="banner-eyebrow">
+          HistoryStep &bull; Page-Matched Year 8/9 Teacher Copy &amp; Tiered WAGOLLs
+        </div>
+        <h1>
+          Age of Revolutions &amp; Votes for Women (1789–1928) — Pupil Workbook Teacher Copy
+        </h1>
+        <div class="banner-sub">
+          Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
+        </div>
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.40rem;">
-        Age of Revolutions &amp; Votes for Women (1789–1928) — Pupil Workbook Teacher Copy
-      </h1>
-      <div style="font-size: 0.88rem; color: #f8fafc;">
-        Matches Printed Key Stage 3 Pupil Workbook Page-for-Page &bull; 5-Stage Chronological Cribs, Enquiry Task Guides &amp; Tiered Models
-      </div>
-    </div>
 
-    <div class="q-card" style="padding: 12px 18px;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Differentiation Key</span>
-        <span class="spec-pill">Year 8/9 &bull; 7 Enquiries</span>
+      <div class="q-card overview-map-card">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #334155;">Teacher Overview &amp; Whole-Unit At-a-Glance Map</span>
+          <span class="spec-pill">Year 8/9 &bull; 7 Enquiries</span>
+        </div>
+        <div class="overview-intro">
+          <strong>How to Use This Teacher Copy:</strong> Each enquiry starts on a clean page and matches the printed pupil workbook spread numbers, giving you <strong>bolded 2-second scan anchors</strong> across the 5-Stage Crib, Right-Page Answer Key, and multi-paragraph Top-Band WAGOLL.
+        </div>
+        <table class="level-table" style="margin-top: 0;">
+          <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
+          <tbody>
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 1: The Fall of the Old Regime (1789)</td>
+          <td>Silk robes rustled inside gilded church halls while ragged farm families worked muddy fields just miles away</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 2: Liberty, Equality and the Terror (1791–1794)</td>
+          <td>Late on a warm June night in <strong>1791</strong>, a heavy coach slipped out of Paris toward Austrian-held borders</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 3: Napoleon Bonaparte (1799–1815)</td>
+          <td>After Robespierre fell, France’s corrupt five-man Directory stumbled through rising food bills and drifting wars while citizens longed for steady order</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 4: Revolution Abroad and Reform at Home (1792–1848)</td>
+          <td>In a quiet London room in <strong>1792</strong>, writer Mary Wollstonecraft finished Rights of Woman in six fierce weeks</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 5: From Petitions to “Deeds, Not Words” (1866–1910)</td>
+          <td>One thick scroll tied with ribbon carried <strong>1,499</strong> women’s signatures into Parliament in <strong>1866</strong> via MP John Stuart Mill</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 6: Militancy, Martyrdom &amp; Backlash (1909–1914)</td>
+          <td>Militancy did not always mean breaking glass</td>
+        </tr>
+
+        <tr>
+          <td style="width: 78px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
+          <td style="width: 34%; font-weight: 700;">Enquiry 7: War, 1918 &amp; the Ten-Year Wait (1914–1928)</td>
+          <td>Within days of war breaking out in <strong>August 1914</strong>, both NUWSS and WSPU leaders called a calm truce</td>
+        </tr></tbody>
+        </table>
       </div>
-      <div style="font-size: 0.84rem; line-height: 1.52; color: #334155;">
-        <strong>How to Use This Teacher Copy:</strong> Each enquiry card matches the pupil workbook spread numbers, provides the 5-Stage factual crib table for live Lesson Notes checking, outlines the facing-page task, and presents the <strong>multi-paragraph Top-Band WAGOLL</strong> alongside Building / Developing / Mastery assessment indicators.
+
+      <div class="q-card p1-progression-card" style="border-color: #0284c7;">
+        <div class="page-pill-row">
+          <span class="page-pill" style="background: #0284c7;">KS3 5-Band Progression &amp; Marking Key</span>
+          <span class="spec-pill">Back Cover &amp; Live Marking Reference</span>
+        </div>
+        <div class="q-title" style="margin-bottom: calc(5px * var(--p1-s, 1));">5-Band Progression Descriptors &amp; Centrefold Map</div>
+        
+        <table class="level-table">
+          <thead><tr><th style="width: 19%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
+            <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
+            <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
+            <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
+            <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p1-footer">
+        HistoryStep &bull; Age of Revolutions &amp; Votes for Women (1789–1928) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
       </div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 2–3</span>
         <span class="spec-pill">Enquiry 1 of 7 &bull; Year 8/9</span>
       </div>
       <div class="q-title">Enquiry 1: The Fall of the Old Regime (1789)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did France explode into revolution in 1789?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 2 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 2 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -98,58 +191,83 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Pre-1789</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did royal debt and unfair taxes anger the Third Estate?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>The First Estate and Second Estate owned vast lands yet dodged most direct taxes</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Pre-1789</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did royal debt and unfair taxes anger the Third Estate?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Silk robes rustled inside gilded church halls while ragged farm families worked muddy fields just miles away</li><li>Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens</li><li>Costly wars helping American rebels left King Louis XVI sinking deeply into debt</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May 1789</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did recalling the Estates-General in May 1789 fail to solve the crisis?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>By spring 1789, a Paris labourer spent four fifths of his wages just to buy loaves of bread</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">May 1789</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did recalling the Estates-General in May 1789 fail to solve the crisis?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Hailstorms in summer <strong>1788</strong> battered wheat fields across northern France, leaving bakeries half empty by winter</li><li>Short of cash for new taxes, Louis XVI called the <strong>Estates-General</strong> to Versailles in <strong>May 1789</strong></li><li>Voting by whole orders let clergy and nobles outvote the <strong>Third Estate</strong> two to one</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">20 June 1789</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was the Tennis Court Oath a turning point against royal power?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Three days later, royal guards locked their usual meeting room in Versailles</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">20 June 1789</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was the Tennis Court Oath a turning point against royal power?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Frustrated commoner lawmakers lost patience on <strong>17 June 1789</strong> and named themselves France’s true <strong>National Assembly</strong></li><li>Hundreds crowded into an echoing indoor tennis court next door instead</li><li>They vowed never to go home until France had a written constitution limiting royal power</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Jul–Aug 1789</div></td>
-          <td style="width: 34%; font-weight: 700;">How did events in Paris and the countryside destroy feudal rules in summer 1789?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 14 July 1789, Paris crowds seized muskets and stormed the medieval Bastille fortress for gunpowder</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Jul–Aug 1789</div></td>
+          <td style="width: 33%; font-weight: 700;">How did events in Paris and the countryside destroy feudal rules in summer 1789?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>When royal troops ringed Paris in <strong>July 1789</strong>, rumours warned that Louis XVI meant to crush the Assembly</li><li>News raced down country roads, sparking the rural Great Fear as peasants burned noble tax lists</li><li>Weeks later, the Assembly issued the Declaration of the Rights of Man, stating all citizens were born free and equal</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">5 Oct 1789</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did the October 1789 Women’s March change where royal power lived?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 5 October 1789, nearly seven thousand angry Paris market women marched twelve miles through rain dragging cannons</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">5 Oct 1789</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did the October 1789 Women’s March change where royal power lived?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Autumn brought empty ovens again to Paris, while angry whispers claimed royal guards had trampled the new national badge at Versailles</li><li>Bursting past palace gates, they forced Louis XVI and his family back to Paris under crowd watch</li><li>France’s king now lived inside his capital, answering to citizens rather than gilded courtiers</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 3 &bull; Right-Page Enquiry Task Guide &bull; How Did Pressure Escalate Across 1789?</span>
-        <span class="tariff-chip">ENQUIRY 1 • DEEP THINKING TASK</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 3 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">ENQUIRY 1 • DEEP THINKING TASK</span>
+        </div>
+        <div class="stem-line">Using your notes, explain why long-term debt alone could not topple Louis XVI without Paris crowds.</div>
       </div>
       
-      <div class="stem-line">Using your notes, explain why long-term debt alone could not topple Louis XVI without Paris crowds.</div>
-      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Chronological Band</th><th>Key Turning-Point Focus</th></tr></thead><tbody><tr><td style="width: 28%; font-weight: 800;">Deep Roots (Pre-May 1789)</td><td><strong>Tax Exemption for Clergy &amp; Nobles</strong> &bull; <strong>American War Debt &amp; 1788 Bread Famine</strong></td></tr>
-<tr><td style="width: 28%; font-weight: 800;">Political Stalemate (May–June 1789)</td><td><strong>Estates-General 2–1 Voting Deadlock</strong> &bull; <strong>20 June: Tennis Court Oath</strong></td></tr>
-<tr><td style="width: 28%; font-weight: 800;">Street &amp; Village Explosion (July–Oct 1789)</td><td><strong>14 July: Storming of the Bastille</strong> &bull; <strong>5 Oct: Women’s March on Versailles</strong></td></tr></tbody></table>
-      <div class="clue-box" style="margin-bottom: 0;">What If Test: Had clergy and nobles accepted equal taxes in May 1789, would crowds still have stormed Versailles in October? Weigh one yes point and one no point.</div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Voice &amp; Visual Satire • Abbé Sieyès (Jan 1789) &amp; Cartoon (QR):</strong> “What is the Third Estate? Everything! What has it been until now in politics? Nothing! What does it ask? To become something! Take away the privileged nobles, and the nation would be richer, not poorer.”<div style="margin-top: 3px; font-weight: 700;">Prompt: How did voices like Abbé Sieyès and the 1789 satirical etching warn the nobility that the Third Estate could no longer be held down?</div></div>
+      <div class="step1-caption">Step 1 • How Did Pressure Escalate Across 1789? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Turning Point / Band</th><th>Expected Pupil Evidence &amp; Causal Link</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Deep Roots (Pre-May 1789): Tax Exemption for Clergy &amp; Nobles • American War Debt &amp; 1788 Bread Famine</td><td>Clergy (First) and nobles (Second) outvoted the <strong>Third Estate</strong> 2–1 to protect tax exemptions despite royal debt and four-fifths of wages going on bread.</td></tr>
+<tr><td style="font-weight: 700;">Political Stalemate (May–June 1789): Estates-General 2–1 Voting Deadlock • 20 June: Tennis Court Oath</td><td>Paris crowds stormed the <strong>Bastille</strong> for gunpowder (14 July), while peasant revolts drove the 4 August Decrees abolishing feudal dues.</td></tr>
+<tr><td style="font-weight: 700;">Street &amp; Village Explosion (July–Oct 1789): 14 July: Storming of the Bastille • 5 Oct: Women’s March on Versailles</td><td>Nearly <strong>7,000</strong> Paris market women dragged cannons to Versailles and forced Louis XVI back to the Tuileries Palace in Paris.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">What If</span>
+          <strong>Counterfactual Check</strong>
+          <span class="recto-q-prompt">&mdash; What If Test: Had clergy and nobles accepted equal taxes in May 1789, would crowds still have stormed Versailles in October? Weigh one yes point and one no point.</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Yes point: Tax fairness might have calmed middle-class deputies in May. No point: Four-fifths of wages went on bread, so hunger would still have driven crowd pressure.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Primary Voice &amp; Visual Satire • Abbé Sieyès (Jan 1789) &amp; Cartoon (QR)</strong>
+          <span class="recto-q-prompt">&mdash; How did voices like Abbé Sieyès and the 1789 satirical etching warn the nobility that the Third Estate could no longer be held down?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>The cartoon warns clergy and nobles that the <strong>Third Estate</strong> has thrown off feudal chains and armed itself, ending passive obedience.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Analytical Explanation (Long-Term Causes → Trigger Spark)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Analytical Explanation (Long-Term Causes → Trigger Spark)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why France exploded into revolution in 1789.</div>
         </div>
-        <div class="stem-line">Explain why France exploded into revolution in 1789.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -184,21 +302,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why could Louis XVI no longer govern through royal decrees alone by May 1789?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 4–5</span>
         <span class="spec-pill">Enquiry 2 of 7 &bull; Year 8/9</span>
       </div>
       <div class="q-title">Enquiry 2: Liberty, Equality and the Terror (1791–1794)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did the French Revolution turn radical and violent?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 4 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 4 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -210,59 +330,93 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1791–1792</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the king’s 1791 escape attempt and foreign war shatter trust in 1791–1792?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Guards caught him at Varennes</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1791–1792</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the king’s 1791 escape attempt and foreign war shatter trust in 1791–1792?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Late on a warm June night in <strong>1791</strong>, a heavy coach slipped out of Paris toward Austrian-held borders</li><li>In <strong>September 1791</strong>, writer Olympe de Gouges published the bold Rights of Woman</li><li>War with Austria and Prussia began in <strong>April 1792</strong>, gripping Paris with fear</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Aug 1792–Jan 1793</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did France become a republic and execute Louis XVI in January 1793?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Their name mocked noble silk knee-breeches, since poor tradesmen wore long wool trousers</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">Aug 1792–Jan 1793</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did France become a republic and execute Louis XVI in January 1793?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>War bells rang across Paris in <strong>August 1792</strong> as armed crowds called <strong>sans-culottes</strong> stormed the Tuileries Palace under thick smoke</li><li>A newly chosen National Convention ended royal rule and set up a French Republic</li><li>Former King Louis XVI went to the <strong>guillotine</strong> on <strong>21 January 1793</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1793</div></td>
-          <td style="width: 34%; font-weight: 700;">How did civil war and war fears drive the Law of Suspects?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Closer to home, western villagers rose up in the fierce Vendée civil war</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1793</div></td>
+          <td style="width: 33%; font-weight: 700;">How did civil war and war fears drive the Law of Suspects?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>By mid-<strong>1793</strong>, Britain, Spain, and Austria attacked France’s borders at once</li><li>Maximilien Robespierre led the twelve-man <strong>Committee of Public Safety</strong> to save the state amidst war and fear</li><li>They also passed the harsh Law of Suspects to lock up doubters</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1793–1794</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Paris courts turn against Marat, feminists, and Robespierre?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Artist Jacques-Louis David painted him like a calm saint, sparking wild fury</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1793–1794</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Paris courts turn against Marat, feminists, and Robespierre?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Charlotte Corday slipped beside fiery writer Jean-Paul Marat in his bath on <strong>13 July 1793</strong>, stabbing him to stop the bloodshed</li><li>Over twelve dark months, Paris courts sent around seventeen thousand people to the blade</li><li>Fearful MPs finally turned and executed Robespierre himself in <strong>July 1794</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">4 Feb 1794</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Paris deputies vote to end slavery across French lands in 1794?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Rising in 1791, rebel troops led by Toussaint Louverture beat French planters</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">4 Feb 1794</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Paris deputies vote to end slavery across French lands in 1794?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Across Caribbean sugar plains, enslaved families in Saint-Domingue refused to wait for speeches in Paris</li><li>Deputies leaped up cheering as they voted to end slavery across every French land, making all Black people equal citizens</li><li>With Robespierre dead and wars still raging, bruised citizens wondered who could hold liberty and order together</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 5 &bull; Right-Page Enquiry Task Guide &bull; Martyrdom, Terror &amp; Freedom: Annotating 1793–1794</span>
-        <span class="tariff-chip">ENQUIRY 2 • MASTERPIECE ANNOTATION &amp; VOICES</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 5 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">ENQUIRY 2 • MASTERPIECE ANNOTATION &amp; VOICES</span>
+        </div>
+        <div class="stem-line">Connect David’s painting and these two primary voices with Stages [2.1]–[2.5] in your notes.</div>
       </div>
       
-      <div class="stem-line">Was Jacobin rule in 1793–1794 defending liberty or destroying it? Support your verdict with two clues above.</div>
-      <div class="clue-box" style="margin-bottom: 6px;">
-        <strong>Centrepiece Source:</strong> Jacques-Louis David, The Death of Marat (1793, Royal Museums of Fine Arts of Belgium).
-        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>Clue 1 · The note in his left hand:</strong> Who wrote it, and how did she get inside?</li><li><strong>Clue 2 · His face &amp; hanging arm:</strong> Does David paint him like a killer or a calm saint?</li><li><strong>Clue 3 · Wooden crate &amp; paper bill:</strong> What impression of Marat’s wealth is David creating?</li><li><strong>Clue 4 · Bottom-left floorboard:</strong> What dropped object sits beside the bath?</li></ul>
+      <div class="step1-caption">Step 1 • Martyrdom, Terror &amp; Freedom: Annotating 1793–1794 (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Source Hotspot / Clue</th><th>Expected Annotation &amp; Historical Meaning</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Corday’s petition note</td><td>Charlotte Corday wrote this petition claiming distress so she could enter on <strong>13 July 1793</strong> and stab Marat inside his medicinal bath.</td></tr>
+<tr><td style="font-weight: 700;">Peaceful face &amp; hanging arm</td><td>David hides Marat’s skin sores and paints him like a peaceful revolutionary saint and martyr rather than a fierce journalist.</td></tr>
+<tr><td style="font-weight: 700;">Wooden crate &amp; assignat note</td><td>The rough crate desk and small charity bill portray Marat as selfless, poor, and devoted to ordinary citizens.</td></tr>
+<tr><td style="font-weight: 700;">Bloodstained knife &amp; quill</td><td>David contrasts Corday’s murder weapon on the floor with Marat’s pen, turning his writing into martyrdom.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">voice_0</span>
+          <strong>voice_0</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>She compares &#39;mount the scaffold&#39; (execution) with &#39;mount the speaker’s platform&#39;—arguing women faced the <strong>guillotine</strong> yet were barred from political speech.</div>
       </div>
-      
-      
-      
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">voice_1</span>
+          <strong>voice_1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>On 4 Feb <strong>1794</strong>, the Convention outlawed colonial slavery forever; on 5 Feb, Robespierre insisted &#39;terror&#39; was needed to guard revolutionary virtue.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">closing</span>
+          <strong>closing</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span><strong>Jacobin</strong> rule achieved historic abolition of colonial slavery (Feb <strong>1794</strong>), yet the Law of Suspects and <strong>guillotine</strong> silenced dissenters including Olympe de Gouges.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Analytical Explanation (External Threats → Internal Panic &amp; Ideals)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Analytical Explanation (External Threats → Internal Panic &amp; Ideals)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why the French Revolution turned radical and violent between 1791 and 1794.</div>
         </div>
-        <div class="stem-line">Explain why the French Revolution turned radical and violent between 1791 and 1794.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -297,21 +451,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did war with Austria and Prussia make Paris workers distrust Louis XVI completely?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 6–7</span>
         <span class="spec-pill">Enquiry 3 of 7 &bull; Year 8/9</span>
       </div>
       <div class="q-title">Enquiry 3: Napoleon Bonaparte (1799–1815)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Was Napoleon the heir to the French Revolution or a new European tyrant?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 6 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 6 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -323,57 +479,83 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1799–1804</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Napoleon rise from army general to self-crowned Emperor by 1804?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In November 1799, young army hero Napoleon Bonaparte led a coup d’état and seized rule</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1799–1804</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Napoleon rise from army general to self-crowned Emperor by 1804?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After Robespierre fell, France’s corrupt five-man Directory stumbled through rising food bills and drifting wars while citizens longed for steady order</li><li>Winning peace treaties in <strong>1802</strong>, Napoleon used tightly stage-managed polls to claim massive public backing</li><li>Inside candlelit Notre-Dame on <strong>2 December 1804</strong>, as a stunned Pope Pius VII watched, Napoleon lifted the golden crown himself and became <strong>Emperor</strong></li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1802–1804</div></td>
-          <td style="width: 34%; font-weight: 700;">Why do the 1804 Code Civil and 1802 slavery law show a sharp paradox?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Men gained equal courts, faiths gained protection, and army posts went by talent rather than noble birth</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1802–1804</div></td>
+          <td style="width: 33%; font-weight: 700;">Why do the 1804 Code Civil and 1802 slavery law show a sharp paradox?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>For millions of French men, Napoleon’s <strong>1804</strong> <strong>Code Civil</strong> looked like practical revolution saved from chaos</li><li>That clear printed rulebook slammed doors shut on women and colonies</li><li>Worse, in <strong>May 1802</strong> Napoleon passed a law restoring colonial slavery, sparking bloody war in Haiti</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1805–1808</div></td>
-          <td style="width: 34%; font-weight: 700;">Why could Napoleon conquer continental capitals yet never break Britain or Spain?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Napoleon tried starving British trade with his 1806 Continental System</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1805–1808</div></td>
+          <td style="width: 33%; font-weight: 700;">Why could Napoleon conquer continental capitals yet never break Britain or Spain?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>No European army beat Napoleon on land from Berlin to Vienna</li><li>When Spain and Portugal ignored his port ban, French troops invaded in <strong>1808</strong> to crown Napoleon’s brother king</li><li>French firing squads shot Spanish rebels in darkness, as Francisco Goya painted, while local guerrilla raids bled French troops</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1812</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did invading Russia in 1812 destroy the core of Napoleon’s army?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Russian armies drew back, burned grain, and left Moscow in flames</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1812</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did invading Russia in 1812 destroy the core of Napoleon’s army?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>When Tsar Alexander I quit France’s British trade ban, Napoleon gambled everything on invading Russia in <strong>June 1812</strong></li><li>Russian armies pulled back across empty plains, burned grain barns, and left golden Moscow ablaze</li><li>Frost, starvation, and sudden raids killed over <strong>half a million</strong> soldiers</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">18 June 1815</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the Battle of Waterloo end Napoleon’s rule—and what ideas survived him?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 18 June 1815 at Waterloo, the Duke of Wellington held firm until Blücher’s Prussians broke the French flank</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">18 June 1815</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the Battle of Waterloo end Napoleon’s rule—and what ideas survived him?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Exiled to tiny Elba island after allied armies took Paris in <strong>1814</strong>, Napoleon slipped past British ships in <strong>March 1815</strong></li><li>There, the Duke of Wellington held firm until Blücher’s Prussians crushed the French flank, banishing Napoleon to remote Saint Helena until <strong>1821</strong></li><li>Millions across Europe and Haiti saw a tyrant who ended free votes, restored slavery, and bled Europe dry</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 7 &bull; Right-Page Enquiry Task Guide &bull; Heir to 1789 or European Tyrant? Measuring the Napoleon Paradox</span>
-        <span class="tariff-chip">ENQUIRY 3 • PARADOX MATRIX &amp; GOYA AUDIO TOUR</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 7 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">ENQUIRY 3 • PARADOX MATRIX &amp; GOYA AUDIO TOUR</span>
+        </div>
+        <div class="stem-line">Weigh the rows above plus Goya’s canvas: was Napoleon more heir to 1789 or European tyrant?</div>
       </div>
       
-      <div class="stem-line">Weigh the rows above plus Goya’s canvas: was Napoleon more heir to 1789 or European tyrant?</div>
-      <table class="level-table"><thead><tr><th>Theme</th><th>Heir to 1789? (Kept)</th><th>New Tyrant? (Betrayed)</th></tr></thead><tbody><tr><td style="font-weight: 700;">Power &amp; Politics</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">Law, Rights &amp; Colonies</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr>
-<tr><td style="font-weight: 700;">Europe &amp; Empire</td><td>Pupil completes from notes</td><td>Pupil completes from notes</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Statute &amp; Goya (1808) • Code Civil (1804) &amp; Prado Tour (QR):</strong> “Article 8: Every Frenchman shall enjoy civil rights... Article 213: The husband owes protection to his wife; the wife owes obedience to her husband. Article 217: A wife cannot give, pledge, or acquire property without her husband’s written consent.”<div style="margin-top: 3px; font-weight: 700;">Prompt: Putting Napoleon’s 1804 Code Civil beside Goya’s Third of May 1808 (QR), was Napoleon more heir to 1789 or new European tyrant?</div></div>
+      <div class="step1-caption">Step 1 • Heir to 1789 or European Tyrant? Measuring the Napoleon Paradox (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Theme</th><th>Heir to 1789? (Kept)</th><th>New Tyrant? (Betrayed)</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Power &amp; Politics</td><td>Promoted careers by talent rather than noble birth and ended royalist chaos after <strong>1799</strong>.</td><td>Seized power in the Nov <strong>1799</strong> coup, crowned himself <strong>Emperor</strong> in <strong>1804</strong>, and ruled as an autocrat.</td></tr>
+<tr><td style="font-weight: 700;">Law, Rights &amp; Colonies</td><td><strong>1804</strong> <strong>Code Civil</strong> guaranteed equal courts for men and legal protection for religious faiths.</td><td>Restored slavery in French colonies in <strong>1802</strong> and stripped legal independence from married women.</td></tr>
+<tr><td style="font-weight: 700;">Europe &amp; Empire</td><td>Spread the <strong>Code Civil</strong>, ended old feudal dues, and weakened absolute kings across Europe.</td><td>Imposed the <strong>1806</strong> Continental System, invaded Spain (<strong>1808</strong>) and Russia (<strong>1812</strong>), and triggered mass war deaths.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">debate_0</span>
+          <strong>debate_0</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>1) <strong>Guerrilla war</strong> in Spain (&#39;Spanish ulcer&#39;) tied down French troops; 2) The <strong>1812</strong> invasion of Russia lost his core army to scorched-earth tactics and winter.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Primary Statute &amp; Goya (1808) • Code Civil (1804) &amp; Prado Tour (QR)</strong>
+          <span class="recto-q-prompt">&mdash; Putting Napoleon’s 1804 Code Civil beside Goya’s Third of May 1808 (QR), was Napoleon more heir to 1789 or new European tyrant?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Goya portrays Napoleon’s troops as faceless tyrants executing ordinary civilians, siding with the &#39;European Tyrant&#39; verdict.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Balanced Judgement (Heir vs Tyrant → Verdict)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Balanced Judgement (Heir vs Tyrant → Verdict)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“Napoleon was a tyrant who betrayed the French Revolution.” How far do you agree?</div>
         </div>
-        <div class="stem-line">“Napoleon was a tyrant who betrayed the French Revolution.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -413,21 +595,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why could a middle-class Frenchman praise the Code Civil while French wives and Haitians saw tyranny?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 8–9</span>
         <span class="spec-pill">Enquiry 4 of 7 &bull; Year 8/9</span>
       </div>
       <div class="q-title">Enquiry 4: Revolution Abroad and Reform at Home (1792–1848)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did revolutions shake Europe (1830 &amp; 1848) while Britain chose gradual reform?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 8 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 8 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -439,59 +623,93 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1792–1830</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Paris explode behind street barricades again in July 1830?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Yet after 1815, crowned kings across Europe banned critics again</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1792–1830</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Paris explode behind street barricades again in July 1830?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In a quiet London room in <strong>1792</strong>, writer Mary Wollstonecraft finished Rights of Woman in six fierce weeks</li><li>In hot <strong>July 1830</strong>, French King Charles X shut newspapers and stripped middle-class votes</li><li>Street fighters quickly drove Charles X abroad</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1819–1832</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1832 Great Reform Act calm riots yet bar women?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In August 1819, cavalry charged sixty thousand peaceful marchers at Peterloo, killing eighteen</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1819–1832</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1832 Great Reform Act calm riots yet bar women?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Britain’s streets burned with anger too</li><li>By <strong>1831</strong>, burning buildings in Bristol made MPs dread copying Paris barricades</li><li>It wrote “male person” into law, barring women from national ballots</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1838–1848</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Chartists and Female Political Unions campaign after 1832?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>They wanted votes for all men, secret ballots, and paid MPs</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1838–1848</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Chartists and Female Political Unions campaign after 1832?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Shut out in <strong>1832</strong>, northern mill hands, weavers, and clerks launched <strong>Chartism</strong> around the <strong>1838</strong> People’s Charter</li><li>Alongside them, over a hundred Female Political Unions collected money, staged shop boycotts, and marched in clean bonnets</li><li>Parliament sneered and threw out three giant petitions in <strong>1839</strong>, <strong>1842</strong>, and <strong>1848</strong>, yet British protesters chose peaceful organisation over gunfire</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1848</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did 1848 revolts rock Paris, Vienna, and Berlin as London held firm?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Crop blight and high bread prices hit states where kings banned unions and blocked free votes</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1848</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did 1848 revolts rock Paris, Vienna, and Berlin as London held firm?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Just as British Chartists met calmly at Kennington Common in London in <strong>April 1848</strong>, Europe exploded into the <strong>Springtime of Peoples</strong></li><li>In <strong>February 1848</strong>, Paris workers tore up streets for barricades, chased out their king, and gave every French man the vote</li><li>Within weeks, revolts shook Vienna, Berlin, Prague, Budapest, and Milan before royal armies crushed them</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1832–1884</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did MPs pass the 1867 and 1884 Reform Acts slowly after 1848?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1846, they scrapped the Corn Laws to make bread cheaper</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1832–1884</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did MPs pass the 1867 and 1884 Reform Acts slowly after 1848?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Watching Paris burn in <strong>1830</strong> and <strong>1848</strong> taught cautious British MPs one clear lesson: not to block every change</li><li>Every single new British voter remained male</li><li>Over fifty years after Wollstonecraft’s <strong>1792</strong> book, Westminster’s careful compromise still left every woman waiting outside</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 9 &bull; Right-Page Enquiry Task Guide &bull; Who Stood on the Barricades—and Who Wrote for Change?</span>
-        <span class="tariff-chip">ENQUIRY 4 • MASTERPIECE ANNOTATION &amp; BRITISH VOICES</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 9 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">ENQUIRY 4 • MASTERPIECE ANNOTATION &amp; BRITISH VOICES</span>
+        </div>
+        <div class="stem-line">Connect Delacroix’s July 1830 painting with British women’s voices in Stages [4.1]–[4.5].</div>
       </div>
       
-      <div class="stem-line">Why did Paris artists paint women as symbols on barricades while British MPs legally barred real women voters in 1832?</div>
-      <div class="clue-box" style="margin-bottom: 6px;">
-        <strong>Centrepiece Source:</strong> Eugène Delacroix, Liberty Leading the People (1830, Musée du Louvre).
-        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>Clue 1 · The flag &amp; red cap:</strong> Which 1789 freedom symbols is Liberty lifting high?</li><li><strong>Clue 2 · Two armed men on the left:</strong> What do their clothes show about who joined in 1830?</li><li><strong>Clue 3 · The boy on the right:</strong> How old is he, and why did Delacroix include him?</li><li><strong>Clue 4 · The ground &amp; smoky towers:</strong> What is the human cost here, and which city is it?</li></ul>
+      <div class="step1-caption">Step 1 • Who Stood on the Barricades—and Who Wrote for Change? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Source Hotspot / Clue</th><th>Expected Annotation &amp; Historical Meaning</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Tricolore &amp; Phrygian cap</td><td>She raises the <strong>1789</strong> French tricolore banned since <strong>1815</strong> and wears the red Phrygian cap of freed citizens.</td></tr>
+<tr><td style="font-weight: 700;">Top-hatted man &amp; worker</td><td>Delacroix places a middle-class man in a black top hat beside an open-shirted worker, showing cross-class alliance in <strong>July 1830</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Armed Paris boy</td><td>The young street urchin shows ordinary Paris youths fighting beside adults against Charles X’s troops.</td></tr>
+<tr><td style="font-weight: 700;">Notre-Dame &amp; fallen bodies</td><td>Notre-Dame’s twin towers locate the battle in central Paris while fallen royal guards and rebels show the steep human cost.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">voice_0</span>
+          <strong>voice_0</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>She wanted women to have power &#39;over themselves&#39;—demanding equal reason and personal independence, not male dominance.</div>
       </div>
-      
-      
-      
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">voice_1</span>
+          <strong>voice_1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>&#39;Leaves our cupboards bare&#39; shows Chartist women linked voting rights directly to hunger, wages, and family survival.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">closing</span>
+          <strong>closing</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>French artists used a female goddess as an abstract symbol of freedom, whereas British MPs in <strong>1832</strong> deliberately defined a &#39;person&#39; as male to keep property-based voting exclusively male.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Comparative Explanation (Continental Blockade vs British Compromise)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Comparative Explanation (Continental Blockade vs British Compromise)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why revolutions rocked continental Europe in 1830 and 1848 while Britain chose gradual reform.</div>
         </div>
-        <div class="stem-line">Explain why revolutions rocked continental Europe in 1830 and 1848 while Britain chose gradual reform.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -526,21 +744,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> What does comparing Delacroix and Vernet with Kilburn’s Kennington photo tell us about why Britain stayed stable?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 12–13</span>
         <span class="spec-pill">Enquiry 5 of 7 &bull; Year 8/9</span>
       </div>
       <div class="q-title">Enquiry 5: From Petitions to “Deeds, Not Words” (1866–1910)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did the Votes for Women movement split into Suffragists and Suffragettes?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 12 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 12 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -552,60 +772,85 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1866–1896</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did polite petitions after 1866 still fail to win national votes?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>MPs voted it down, even while giving more men the ballot in 1867 and 1884</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1866–1896</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did polite petitions after 1866 still fail to win national votes?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>One thick scroll tied with ribbon carried <strong>1,499</strong> women’s signatures into Parliament in <strong>1866</strong> via MP John Stuart Mill</li><li>Manchester botanist Lydia Becker helped unmarried women ratepayers win town council votes in <strong>1869</strong> and school-board seats in <strong>1870</strong></li><li>Opponents talked out every national women’s bill year after year</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1897</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Millicent Fawcett’s Suffragists try to persuade Parliament and men voters?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Her calm wing argued only lawful pressure could win trust</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1897</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Millicent Fawcett’s Suffragists try to persuade Parliament and men voters?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>After thirty years of scattered town clubs, seventeen <strong>suffrage</strong> groups united inside the <strong>NUWSS</strong> in <strong>1897</strong> under calm leader Millicent Fawcett</li><li>Known as Suffragists, Fawcett’s members barred all violence</li><li>Slowly their steady campaign grew past fifty thousand supporters across Britain</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1903–1905</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Emmeline Pankhurst and Annie Kenney launch the militant WSPU in 1903–1905?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Her group’s bold motto cried: “Deeds, not words</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1903–1905</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Emmeline Pankhurst and Annie Kenney launch the militant WSPU in 1903–1905?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>In a Manchester parlour on <strong>10 October 1903</strong>, widow Emmeline Pankhurst launched the women-only WSPU</li><li>Her bold Suffragettes soon shattered Westminster’s silence</li><li>Both chose cold prison cells over fines, winning national front-page shock overnight</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1908–1909</div></td>
-          <td style="width: 34%; font-weight: 700;">How did 1908 Women’s Sunday and Sophia Duleep Singh widen support?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On Women’s Sunday, up to half a million gathered in Hyde Park beneath purple, white, and green flags</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1908–1909</div></td>
+          <td style="width: 33%; font-weight: 700;">How did 1908 Women’s Sunday and Sophia Duleep Singh widen support?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Before turning to arson, the WSPU dazzled London with vast peaceful pageants</li><li>Allies arrived from across the Empire too</li><li>Blocking bailiffs at her door, she declared sharply: “No vote, no tax!”</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">18 Nov 1910</div></td>
-          <td style="width: 34%; font-weight: 700;">Why did Black Friday and the failed 1910 Conciliation Bill end trust?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Instead, Prime Minister Herbert Asquith dropped the bill and called an election</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">18 Nov 1910</div></td>
+          <td style="width: 33%; font-weight: 700;">Why did Black Friday and the failed 1910 Conciliation Bill end trust?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Suffragettes paused protests through <strong>1910</strong>, hoping cross-party MPs would pass a compromise Conciliation Bill</li><li>Police and hostile men battered marchers for six brutal hours</li><li>Now, after Asquith’s broken promise and <strong>Black Friday</strong>’s police blows, militants turned toward smashed windows, prison fasts, and fiercer clashes ahead</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 13 &bull; Right-Page Enquiry Task Guide &bull; Two Paths to Parliament: Tracking 1866–1910</span>
-        <span class="tariff-chip">ENQUIRY 5 • DUAL-TRACK GRAPH &amp; PROGRAMME TOUR</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 13 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">ENQUIRY 5 • DUAL-TRACK GRAPH &amp; PROGRAMME TOUR</span>
+        </div>
+        <div class="stem-line">Why did two wings fighting for the exact same goal choose opposite tactics by November 1910?</div>
       </div>
       
-      <div class="stem-line">Why did two wings fighting for the exact same goal choose opposite tactics by November 1910?</div>
-      <table class="level-table" style="margin-bottom: 6px;"><thead><tr><th>Stage Anchor</th><th>Dual-Track Turning Point (Control vs Defiance)</th></tr></thead><tbody><tr><td style="width: 24%; font-weight: 800;">1866–70</td><td>Mill Petition &amp; Local Votes</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">1897</td><td>NUWSS Formed</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">1903–05</td><td>WSPU &amp; Kenney Arrest</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">1908</td><td>Hyde Park Rally</td></tr>
-<tr><td style="width: 24%; font-weight: 800;">Nov 1910</td><td>Black Friday Clash</td></tr></tbody></table>
-      <div class="clue-box" style="margin-bottom: 0;"><ul style="margin: 2px 0 0 0; padding-left: 18px;"><li><strong>Why 1903?</strong> Explain the exact patience gap that triggered Emmeline Pankhurst’s split.</li><li><strong>Why 1910?</strong> Mark why Black Friday permanently widened the divide between Fawcett and Pankhurst.</li></ul></div>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Voice &amp; Women’s Sunday (1908) • Lydia Becker (1868) &amp; Programme (QR):</strong> “If women are called upon to obey the laws, to pay taxes, and to hold property like their brothers, on what rule of justice are they told that politics are too high or too dirty for their hands?”<div style="margin-top: 3px; font-weight: 700;">Prompt: Compare Lydia Becker’s 1868 case with the WSPU’s massive 1908 Hyde Park pageant (QR): why did peaceful spectacle still turn to arson after 1910?</div></div>
+      <div class="step1-caption">Step 1 • Two Paths to Parliament: Tracking 1866–1910 (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Stage Anchor</th><th>Dual-Track Plot &amp; Evidence Key</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">1866–70 • Mill Petition &amp; Local Votes</td><td>Militancy ~1 (none yet); Lawful lobbying ~3 (<strong>1,499</strong>-signature <strong>1866</strong> petition defeated, though women won local council/school board votes).</td></tr>
+<tr><td style="font-weight: 700;">1897 • NUWSS Formed</td><td>Militancy ~1; <strong>NUWSS</strong> Lawful Momentum ~5 (Fawcett united local societies into one national lawful movement).</td></tr>
+<tr><td style="font-weight: 700;">1903–05 • WSPU &amp; Kenney Arrest</td><td>WSPU Militancy jumps to ~5 (<strong>1903</strong> founding + <strong>1905</strong> Free Trade Hall arrest); <strong>NUWSS</strong> stays steady ~6.</td></tr>
+<tr><td style="font-weight: 700;">1908 • Hyde Park Rally</td><td>WSPU ~7 and <strong>NUWSS</strong> ~8—mass peaceful spectacle drew huge crowds, though MPs still stalled.</td></tr>
+<tr><td style="font-weight: 700;">Nov 1910 • Black Friday Clash</td><td>WSPU Militancy surges to ~9 after <strong>Black Friday</strong> betrayal; <strong>NUWSS</strong> dips/holds ~6 as parliamentary truce collapses.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">contrast_0</span>
+          <strong>contrast_0</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Decades of polite petitions were talked out or blocked by MPs, convincing Emmeline Pankhurst that &#39;Deeds, not words&#39; were needed.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">contrast_1</span>
+          <strong>contrast_1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Asquith dropped the Conciliation Bill and 300 marchers were beaten on <strong>Black Friday</strong>, turning WSPU toward window-smashing and arson while Fawcett stayed strictly lawful.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Analytical Explanation (40 Years of Failure → 1903 Split &amp; Escalation)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Analytical Explanation (40 Years of Failure → 1903 Split &amp; Escalation)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why the Votes for Women movement split into Suffragists and Suffragettes between 1866 and 1910.</div>
         </div>
-        <div class="stem-line">Explain why the Votes for Women movement split into Suffragists and Suffragettes between 1866 and 1910.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -640,21 +885,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why did Annie Kenney choose strangeways prison in 1905 rather than wait patiently with Fawcett?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 14–15</span>
         <span class="spec-pill">Enquiry 6 of 7 &bull; Year 8/9</span>
       </div>
       <div class="q-title">Enquiry 6: Militancy, Martyrdom &amp; Backlash (1909–1914)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Did Suffragette militancy help or harm the fight for the vote?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 14 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 14 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -666,59 +913,78 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1911–1913</div></td>
-          <td style="width: 34%; font-weight: 700;">How did WSPU protests shift from the 1911 Census Boycott by 1912?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>On 2 April 1911, thousands joined the Census Boycott</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1911–1913</div></td>
+          <td style="width: 33%; font-weight: 700;">How did WSPU protests shift from the 1911 Census Boycott by 1912?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Militancy did not always mean breaking glass</li><li>Women walked Trafalgar Square until dawn or wrote boldly across count forms: “No vote, no census!” When another bill sank in <strong>1912</strong></li><li>Trainer Edith Garrud even taught thirty women <strong>jiu-jitsu</strong> to flip arresting detectives</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1909–1913</div></td>
-          <td style="width: 34%; font-weight: 700;">What did force-feeding and Constance Lytton expose inside jails?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Ministers replied with brutal force-feeding</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1909–1913</div></td>
+          <td style="width: 33%; font-weight: 700;">What did force-feeding and Constance Lytton expose inside jails?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Behind locked iron doors in Holloway Jail, artist Marion Wallace Dunlop refused food in <strong>July 1909</strong></li><li>Ministers hit back with brutal <strong>force-feeding</strong></li><li>Noblewoman Constance Lytton disguised herself as poor seamstress “Jane Warton,” exposing cruel treatment inside cells</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April 1913</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the 1913 Cat and Mouse Act work—and backfire on ministers?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>It let starving prisoners out temporarily on licence</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">April 1913</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the 1913 Cat and Mouse Act work—and backfire on ministers?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Fearing deaths in jail would make martyrs, MPs passed the <strong>April 1913</strong> <strong>Cat and Mouse Act</strong></li><li>Once strong enough, waiting police seized them again to finish jail terms</li><li>Public pity swung sharply against Liberal ministers</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">4 June 1913</div></td>
-          <td style="width: 34%; font-weight: 700;">What happened at Epsom Derby on 4 June 1913—and what clues remain?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>She stepped right into the path of King George V’s galloping horse, Anmer</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">4 June 1913</div></td>
+          <td style="width: 33%; font-weight: 700;">What happened at Epsom Derby on 4 June 1913—and what clues remain?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Under roaring hooves on <strong>4 June 1913</strong>, veteran Suffragette Emily Wilding Davison ducked beneath the crowd rail at the Epsom Derby</li><li>Caught on newsreel film, she died four days later while six thousand mourners marched behind her coffin</li><li>Clues in her purse—an unused return train ticket and rolled WSPU flags—suggest she meant to pin flags rather than die</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1912–1914</div></td>
-          <td style="width: 34%; font-weight: 700;">Did militancy help or trigger backlash before August 1914?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Voters felt disgust at police blows on Black Friday, force-feeding tubes, and Cat and Mouse chases</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1912–1914</div></td>
+          <td style="width: 33%; font-weight: 700;">Did militancy help or trigger backlash before August 1914?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>By hot <strong>July 1914</strong>, militancy left Britain torn down the middle</li><li>Loud Anti-Suffrage posters smeared militants as wild wreckers</li><li>It had also handed MPs a ready excuse to vote No, leaving Britain locked in stalemate on the eve of war</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 15 &bull; Right-Page Enquiry Task Guide &bull; Propaganda, Prison &amp; Epsom Downs: Help or Harm?</span>
-        <span class="tariff-chip">ENQUIRY 6 • POSTER HALO &amp; 1913 FORENSIC CLUES</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 15 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">ENQUIRY 6 • POSTER HALO &amp; 1913 FORENSIC CLUES</span>
+        </div>
+        <div class="stem-line">Pull prison cruelty and Derby evidence from Stages [6.1]–[6.5] around the WSPU poster below.</div>
       </div>
       
-      <div class="stem-line">Did WSPU militancy help or harm the vote by July 1914? Weigh sympathy posters against Commons defeats.</div>
-      <div class="clue-box" style="margin-bottom: 6px;">
-        <strong>Centrepiece Source:</strong> WSPU Cat and Mouse Act Poster (1914, Museum of London).
-        <ul style="margin: 4px 0 0 0; padding-left: 18px;"><li><strong>Clue 1 · The giant snarling cat:</strong> Who does the cat stand for, and why draw them like this?</li><li><strong>Clue 2 · The figure in its jaws:</strong> Who is the mouse, and what state is she in?</li><li><strong>Clue 3 · The bold bottom slogans:</strong> Who does the poster tell voters to punish?</li><li><strong>Clue 4 · The real aim:</strong> What reaction did the WSPU want from ordinary voters?</li></ul>
+      <div class="step1-caption">Step 1 • Propaganda, Prison &amp; Epsom Downs: Help or Harm? (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Source Hotspot / Clue</th><th>Expected Annotation &amp; Historical Meaning</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Top Liberal Government headline</td><td>It names &#39;THE LIBERAL GOVERNMENT&#39; directly, blaming Asquith’s Cabinet for cruelty.</td></tr>
+<tr><td style="font-weight: 700;">Snarling cat &amp; WSPU victim</td><td>The giant cat symbolises the state letting starving prisoners leave jail only to re-arrest them once recovered.</td></tr>
+<tr><td style="font-weight: 700;">Prison battlements behind cat</td><td>Holloway/prison walls sit beside Parliament, linking Westminster MPs directly to hunger-strike torture.</td></tr>
+<tr><td style="font-weight: 700;">Voter call to action</td><td>&#39;ELECTORS VOTE AGAINST HIM! KEEP THE LIBERAL OUT!&#39; urges male voters to punish Liberal MPs at by-elections.</td></tr>
+<tr><td style="font-weight: 700;">Clue 1 · The giant snarling cat</td><td>Her Victoria return ticket (plus plans to visit her sister) suggests she intended to protest and survive, not die.</td></tr>
+<tr><td style="font-weight: 700;">Clue 2 · The figure in its jaws</td><td>Newsreel film shows her ducking under the rail to pin a WSPU flag onto Anmer’s bridle—bold protest, though accidental death.</td></tr>
+<tr><td style="font-weight: 700;">Clue 3 · The bold bottom slogans</td><td><strong>Force-feeding</strong> and Cat &amp; Mouse aroused public sympathy, yet <strong>1912–14</strong> arson gave anti-suffrage MPs an excuse to block bills.</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">closing</span>
+          <strong>closing</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Militancy kept votes for women front-page news and won sympathy against prison cruelty, yet gave MPs an excuse to defeat suffrage bills before <strong>1914</strong>.</div>
       </div>
-      
-      
-      
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Balanced Judgement (Helped Awareness vs Harmed MPs → Verdict)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Balanced Judgement (Helped Awareness vs Harmed MPs → Verdict)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">“Suffragette militancy did more harm than good to the campaign for women’s votes before 1914.” How far do you agree?</div>
         </div>
-        <div class="stem-line">“Suffragette militancy did more harm than good to the campaign for women’s votes before 1914.” How far do you agree?</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -758,21 +1024,23 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why was “No vote, no census” harder for anti-suffrage MPs to dismiss as mindless crime?</div>
     </div>
-    <div class="q-card">
+    <div class="q-card enquiry-card">
       <div class="page-pill-row">
         <span class="page-pill">Printed Workbook pp. 16–17</span>
         <span class="spec-pill">Enquiry 7 of 7 &bull; Year 8/9</span>
       </div>
       <div class="q-title">Enquiry 7: War, 1918 &amp; the Ten-Year Wait (1914–1928)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
+      <div style="font-size: 0.88rem; color: #334155; margin-bottom: 8px;">
         <strong>Big Enquiry Question:</strong> Why did women win partial votes in 1918 before gaining equal votes in 1928?
       </div>
 
       
     <div class="sub-q-block" style="margin-top: 0;">
-      <div class="sub-q-header">
-        <span>Page 16 &bull; 5-Stage Chronological Spine — Teacher Factual Crib Sheet</span>
-        <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 16 &bull; 5-Stage Spine — Teacher Factual Crib</span>
+          <span class="tariff-chip">1-to-1 Stage Notes Key</span>
+        </div>
       </div>
       <table class="level-table">
         <thead>
@@ -784,57 +1052,101 @@
         </thead>
         <tbody>
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1914–1917</div></td>
-          <td style="width: 34%; font-weight: 700;">How did “Canary Girls” and 900,000 war workers challenge old excuses?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Ministers freed jailed suffragettes</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 1<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1914–1917</div></td>
+          <td style="width: 33%; font-weight: 700;">How did “Canary Girls” and 900,000 war workers challenge old excuses?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Within days of war breaking out in <strong>August 1914</strong>, both NUWSS and WSPU leaders called a calm truce</li><li>As millions of men left for the front, over <strong>900,000</strong> women stepped onto buses, farms, banks, and noisy shell floors</li><li>Toxic TNT powder dyed shell workers’ skin bright yellow as “<strong>Canary Girls</strong>”, shattering claims women were too weak for public life</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1916–1917</div></td>
-          <td style="width: 34%; font-weight: 700;">What other forces besides war work pushed MPs toward reform in 1917?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Modern scholars stress two deeper causes</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 2<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1916–1917</div></td>
+          <td style="width: 33%; font-weight: 700;">What other forces besides war work pushed MPs toward reform in 1917?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Older books called <strong>1918</strong> a simple thank-you gift for war work, yet modern scholars point to harder practical causes</li><li>At the same time, <strong>Sylvia Pankhurst</strong> split from her mother to lead East London working mothers</li><li>Watching dock strikes and Russia’s <strong>1917</strong> revolt, anxious ministers judged calm reform much safer than post-war unrest</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">6 Feb 1918</div></td>
-          <td style="width: 34%; font-weight: 700;">Why was the February 1918 Act a huge breakthrough—yet still deeply unequal?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Overnight, around 8</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 3<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">6 Feb 1918</div></td>
+          <td style="width: 33%; font-weight: 700;">Why was the February 1918 Act a huge breakthrough—yet still deeply unequal?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Ink dried on the <strong>Representation of the People Act</strong> on <strong>6 February 1918</strong>, breaking the <strong>1832</strong> male-only lock</li><li>Deep unfairness stayed inside that law</li><li>Women had to be aged thirty with property links—cruelly shutting out the young twenty-something “<strong>Canary Girls</strong>” who made war shells</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1919–1927</div></td>
-          <td style="width: 34%; font-weight: 700;">How did Nancy Astor and NUSEC push past the age-thirty barrier?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>In 1918, Constance Markievicz became the first woman elected to Parliament, though she refused her seat for Irish freedom</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 4<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">1919–1927</div></td>
+          <td style="width: 33%; font-weight: 700;">How did Nancy Astor and NUSEC push past the age-thirty barrier?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Half-won freedom did not close campaign offices</li><li>In <strong>December 1919</strong>, <strong>Nancy Astor</strong> took her seat inside the Commons</li><li>During those quiet post-war years, women also won jury duty and university degrees</li></ul></td>
         </tr>
 
         <tr>
-          <td style="width: 96px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">2 July 1928</div></td>
-          <td style="width: 34%; font-weight: 700;">How did the July 1928 Equal Franchise Act give women equal ballots?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Prime Minister Stanley Baldwin passed the Equal Franchise Act on 2 July 1928</li></ul></td>
+          <td style="width: 90px; font-weight: 800;">Stage 5<div style="font-size: 0.72rem; color: #475569; font-weight: 600;">2 July 1928</div></td>
+          <td style="width: 33%; font-weight: 700;">How did the July 1928 Equal Franchise Act give women equal ballots?</td>
+          <td><ul style="margin: 0; padding-left: 15px;"><li>Ten calm years of female ballots silenced old claims that young women would ruin British politics</li><li>Emmeline Pankhurst had died eighteen days earlier</li><li>Almost a century after <strong>1832</strong> shut women out, every adult citizen could now vote on equal terms</li></ul></td>
         </tr></tbody>
       </table>
     </div>
       
     <div class="sub-q-block">
-      <div class="sub-q-header">
-        <span>Page 17 &bull; Right-Page Enquiry Task Guide &bull; Why 1918 — And Why 1928? Mapping Three Historical Forces</span>
-        <span class="tariff-chip">ENQUIRY 7 • HISTORIANS’ DEBATE &amp; STATUTE SYNTHESIS</span>
+      <div class="sub-q-head-wrap">
+        <div class="sub-q-header">
+          <span>Page 17 &bull; Right-Page Answer Key</span>
+          <span class="tariff-chip">ENQUIRY 7 • HISTORIANS’ DEBATE &amp; STATUTE SYNTHESIS</span>
+        </div>
+        <div class="stem-line">Which force weighed heaviest in unlocking 1918—and why did full equality still take until 1928?</div>
       </div>
       
-      <div class="stem-line">Which force weighed heaviest in unlocking 1918—and why did full equality still take until 1928?</div>
-      <table class="level-table"><thead><tr><th>Arena</th><th>Causal Interaction With 1807 Act</th></tr></thead><tbody><tr><td style="width: 30%; font-weight: 800;">Pre-War Seeds + War Proof (1866–1917)</td><td>Link pre-1914 campaign persistence with wartime home-front evidence from your notes:</td></tr>
-<tr><td style="width: 30%; font-weight: 800;">Modern View (Soldier Law &amp; Age 30)</td><td>Explain why wartime service forced reform in 1918—yet who remained excluded until 1928:</td></tr>
-<tr><td style="width: 30%; font-weight: 800;">Ten-Year Wait &amp; Finale (1919–1928)</td><td>Show what campaigners won between 1919 and equal suffrage in 1928:</td></tr></tbody></table>
-      <div class="clue-box" style="margin-top: 7px; margin-bottom: 0;"><strong>Primary Record • Why Parliament Set the Bar at Age 30 (1918):</strong> Walter Long MP explained to the Commons: “Because men’s lives have been lost in the war, giving votes to all women at twenty-one would leave females outnumbering male voters by over a million. Thirty gives a fair trial.”<div style="margin-top: 3px; font-weight: 700;">Prompt: Compare the Traditional “War Reward” story with Walter Long’s 1918 defence of the age-30 bar: why does excluding young munitions workers support the Modern View?</div></div>
+      <div class="step1-caption">Step 1 • Why 1918 — And Why 1928? Mapping Three Historical Forces (Teacher Answer Key)</div>
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 7px;">
+        <thead><tr><th style="width: 23%;">Arena</th><th>Expected Historical Fallout &amp; Evidence</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight: 700;">Pre-War Seeds + War Proof (1866–1917)</td><td><strong>900,000</strong>+ women filled dangerous shell factories, nursing, and transport roles while pausing militant campaigns in <strong>1914</strong>.</td></tr>
+<tr><td style="font-weight: 700;">Modern View (Soldier Law &amp; Age 30)</td><td>Soldiers fighting abroad risked losing residency-based votes, so MPs rewrote the franchise in <strong>1918</strong> while adding an age-30 bar to stop women outnumbering men.</td></tr>
+<tr><td style="font-weight: 700;">Ten-Year Wait &amp; Finale (1919–1928)</td><td>Post-war NUSEC petitions and women MPs kept pressure on until Stanley Baldwin passed the <strong>Equal Franchise Act</strong> on <strong>2 July 1928</strong>.</td></tr>
+        </tbody>
+      </table>
       
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">row_0</span>
+          <strong>row_0</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Pre-<strong>1914</strong> campaigns built MPs’ promises; <strong>1914–18</strong> munitions, nursing, and transport work made rejecting women’s citizenship look indefensible.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">row_1</span>
+          <strong>row_1</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>MPs had to fix residency rules for returning soldiers and feared <strong>1917</strong> Russian-style unrest, yet barred women under 30 so men stayed the electoral majority.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">row_2</span>
+          <strong>row_2</strong>
+          
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Nancy Astor entered Parliament in <strong>1919</strong> and NUSEC pushed bills until Baldwin’s <strong>July 1928</strong> <strong>Equal Franchise Act</strong> gave all women equal votes at 21.</div>
+      </div>
+
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          <span class="recto-q-code">Source</span>
+          <strong>Primary Record • Why Parliament Set the Bar at Age 30 (1918)</strong>
+          <span class="recto-q-prompt">&mdash; Compare the Traditional “War Reward” story with Walter Long’s 1918 defence of the age-30 bar: why does excluding young munitions workers support the Modern View?</span>
+        </div>
+        <div class="recto-q-body"><span class="key-ans-tag">Key Answer</span>Excluding under-30 &#39;<strong>Canary Girls</strong>&#39;—who did the heaviest war work—proves <strong>1918</strong> was shaped by male political caution, not pure &#39;gratitude&#39;.</div>
+      </div>
     </div>
       
       <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 19–20 &bull; Multi-Causal Explanation (Why 1918 Happened → Why Equality Waited Until 1928)</span>
-          <span class="tariff-chip">Tiered KS3 Model</span>
+        <div class="sub-q-head-wrap">
+          <div class="sub-q-header">
+            <span>Pages 19–20 &bull; Multi-Causal Explanation (Why 1918 Happened → Why Equality Waited Until 1928)</span>
+            <span class="tariff-chip">Tiered KS3 Model</span>
+          </div>
+          <div class="stem-line">Explain why some women won the vote in 1918 — and why full equality took until 1928.</div>
         </div>
-        <div class="stem-line">Explain why some women won the vote in 1918 — and why full equality took until 1928.</div>
         <div class="model-box">
           <div class="wagoll-label">Top-Band / Mastery Model Answer (WAGOLL):</div>
           
@@ -869,72 +1181,26 @@
 
       <div class="disc-box"><strong>Class Discussion:</strong> Why does the age-30 rule in Source D make it hard to say 1918 was purely a &quot;reward&quot; to young munitions girls?</div>
     </div>
-    <div class="q-card" style="border-color: #0284c7;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Unit Chronology, Centrefold &amp; Progression Key</span>
-        <span class="spec-pill">Back Cover &amp; Mind-Map Quick Reference</span>
-      </div>
-      <div class="q-title">Whole-Unit Anchor Chronology &amp; Centrefold Map</div>
-      
-      <table class="level-table" style="margin-bottom: 12px;">
-        <thead><tr><th>Spread</th><th>Enquiry Title</th><th>Core Anchor Fact (Stage 1 Lead)</th></tr></thead>
-        <tbody>
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 2–3</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 1: The Fall of the Old Regime (1789)</td>
-          <td>The First Estate and Second Estate owned vast lands yet dodged most direct taxes</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 4–5</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 2: Liberty, Equality and the Terror (1791–1794)</td>
-          <td>Guards caught him at Varennes</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 6–7</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 3: Napoleon Bonaparte (1799–1815)</td>
-          <td>In November 1799, young army hero Napoleon Bonaparte led a coup d’état and seized rule</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 8–9</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 4: Revolution Abroad and Reform at Home (1792–1848)</td>
-          <td>Yet after 1815, crowned kings across Europe banned critics again</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 12–13</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 5: From Petitions to “Deeds, Not Words” (1866–1910)</td>
-          <td>MPs voted it down, even while giving more men the ballot in 1867 and 1884</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 14–15</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 6: Militancy, Martyrdom &amp; Backlash (1909–1914)</td>
-          <td>On 2 April 1911, thousands joined the Census Boycott</td>
-        </tr>
-
-        <tr>
-          <td style="width: 82px; font-weight: 800; white-space: nowrap;">pp. 16–17</td>
-          <td style="width: 34%; font-weight: 700;">Enquiry 7: War, 1918 &amp; the Ten-Year Wait (1914–1928)</td>
-          <td>Ministers freed jailed suffragettes</td>
-        </tr></tbody>
-      </table>
-      <div class="q-title" style="margin-top: 8px;">KS3 Back-Cover 5-Band Progression Descriptors</div>
-      <table class="level-table">
-        <thead><tr><th style="width: 22%;">Band</th><th>What to Look For When Marking Enquiry Writing</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Emerging</strong></td><td>Identifies basic historical facts and names using starter stems with simple descriptive sentences.</td></tr>
-          <tr><td><strong>Developing</strong></td><td>Describes key events accurately using chronological dates and relevant factual details from the 5-Stage Spine.</td></tr>
-          <tr><td><strong>Secure</strong></td><td>Explains causes, consequences, or change over time clearly in structured PEEL paragraphs with accurate evidence.</td></tr>
-          <tr><td><strong>Advancing</strong></td><td>Compares factors or differing historical viewpoints analytically, linking evidence smoothly across paragraphs.</td></tr>
-          <tr><td><strong>Mastery</strong></td><td>Sustains a well-supported historical judgement weighing factor significance and primary source limitations.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
-    HistoryStep &bull; Age of Revolutions &amp; Votes for Women (1789–1928) Teacher Copy &bull; Independent Key Stage 3 Curriculum Resource
-  </footer>
+  <script>
+    window.__autoFitPage1 = function () {
+      var wrap = document.querySelector('.p1-cover-wrap');
+      if (!wrap) return { p1Scale: 1, p1Height: 0 };
+      var chosen = 0.74;
+      for (var s = 1.18; s >= 0.74; s -= 0.015) {
+        wrap.style.setProperty('--p1-s', s.toFixed(3));
+        var h = wrap.getBoundingClientRect().height;
+        if (h <= 1010) {
+          chosen = s;
+          break;
+        }
+      }
+      wrap.style.setProperty('--p1-s', chosen.toFixed(3));
+      var finalH = Math.round(wrap.getBoundingClientRect().height);
+      wrap.dataset.p1Scale = chosen.toFixed(3);
+      wrap.dataset.p1Height = String(finalH);
+      return { p1Scale: Number(chosen.toFixed(3)), p1Height: finalH };
+    };
+    window.addEventListener('beforeprint', window.__autoFitPage1);
+  </script>
 </body>
 </html>
