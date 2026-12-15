@@ -758,7 +758,8 @@ function ensureTourStyles() {
       background: #1e293b;
       border-top: 1px solid rgba(148, 163, 184, 0.2);
       padding: 10px 28px;
-      min-height: 78px;
+      height: 110px;
+      min-height: 110px;
       max-height: 110px;
       flex-shrink: 0;
       box-sizing: border-box;
@@ -767,6 +768,7 @@ function ensureTourStyles() {
       flex-direction: column;
       align-items: center;
       justify-content: center;
+      justify-content: safe center;
       gap: 4px;
       text-align: center;
       font-size: 1.04rem;
@@ -1617,7 +1619,7 @@ function ensureTourStyles() {
       .hrh-tour-hold-tip { font-size: 0.76rem; line-height: 1.34; margin-bottom: 8px; }
       .hrh-tour-hold-actions { gap: 7px; }
       .hrh-tour-hold-actions .hrh-tour-btn { padding: 6px 11px; font-size: 0.78rem; }
-      .hrh-tour-subtitle-bar { font-size: 0.88rem; padding: 8px 12px; min-height: 76px; max-height: 112px; }
+      .hrh-tour-subtitle-bar { font-size: 0.86rem; line-height: 1.32; padding: 8px 12px; height: 116px; min-height: 116px; max-height: 116px; }
       .hrh-tour-music-btn span { display: none; }
       .hrh-overture-dilemma-overlay { padding: 10px 12px; }
       .hrh-overture-dilemma-card { padding: 14px 14px; border-radius: 12px; }
@@ -2889,6 +2891,7 @@ export function openSourceTour(tourId) {
 
   const renderBeatSubtitle = (beat) => {
     if (!subtitleEl || !beat) return;
+    subtitleEl.scrollTop = 0;
     if (!isOverture) {
       subtitleEl.textContent = beat.subtitle;
       return;
@@ -2947,12 +2950,35 @@ export function openSourceTour(tourId) {
     activeImgEl = newImg;
     standbyImgEl = oldImg;
 
-    // Keep oldImg's drift running smoothly while it crossfades out!
-    const startNewCam = () => {
+    const resolvedNext = getAssetUrl(nextRelSrc);
+    if (newImg.getAttribute('src') !== resolvedNext) {
+      newImg.src = resolvedNext;
+    }
+
+    // Keep oldImg's drift running smoothly while newImg decodes and crossfades in
+    let revealed = false;
+    const revealNewLayer = () => {
+      if (revealed || isCleanedUp || activeImgEl !== newImg) return;
+      revealed = true;
       newImg.style.objectPosition = beat.objectPosition || '50% 50%';
       newImg.classList.toggle('is-contain', beat.fit === 'contain');
       const startCam = computeBeatStartCam(beat, newImg);
       glideCameraTo(startCam, { instant: true, targetImg: newImg });
+
+      if (snapOpacity) {
+        newImg.style.transition = 'none';
+        oldImg.style.transition = 'none';
+      }
+      newImg.classList.remove('is-standby');
+      newImg.classList.add('is-active');
+      oldImg.classList.remove('is-active');
+      oldImg.classList.add('is-standby');
+      if (snapOpacity) {
+        void newImg.offsetWidth;
+        newImg.style.transition = '';
+        oldImg.style.transition = '';
+      }
+
       requestAnimationFrame(() => {
         if (isCleanedUp || activeImgEl !== newImg) return;
         glideCameraTo(computeBeatEndCam(beat, newImg), {
@@ -2964,30 +2990,16 @@ export function openSourceTour(tourId) {
       });
     };
 
-    newImg.style.objectPosition = beat.objectPosition || '50% 50%';
-    newImg.classList.toggle('is-contain', beat.fit === 'contain');
-    if (snapOpacity) {
-      newImg.style.transition = 'none';
-      oldImg.style.transition = 'none';
-    }
-    newImg.classList.remove('is-standby');
-    newImg.classList.add('is-active');
-    oldImg.classList.remove('is-active');
-    oldImg.classList.add('is-standby');
-    if (snapOpacity) {
-      void newImg.offsetWidth;
-      newImg.style.transition = '';
-      oldImg.style.transition = '';
-    }
-
-    const resolvedNext = getAssetUrl(nextRelSrc);
-    if (newImg.getAttribute('src') !== resolvedNext) {
-      newImg.src = resolvedNext;
-    }
-    if (newImg.complete && newImg.naturalWidth > 0) {
-      startNewCam();
+    if (instant || snapOpacity) {
+      revealNewLayer();
+    } else if (typeof newImg.decode === 'function') {
+      newImg.decode().then(revealNewLayer, revealNewLayer);
+      setTimeout(revealNewLayer, 140);
+    } else if (newImg.complete && newImg.naturalWidth > 0) {
+      revealNewLayer();
     } else {
-      newImg.addEventListener('load', startNewCam, { once: true });
+      newImg.addEventListener('load', revealNewLayer, { once: true });
+      setTimeout(revealNewLayer, 140);
     }
     return true;
   };
