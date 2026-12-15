@@ -1,0 +1,290 @@
+{
+  "unitId": "first_british_empire",
+  "version": "1.0",
+  "lessons": {
+    "lesson_1": {
+      "step1Heading": "Step 1 • Causation Web — Expected Pupil Notes & Causal Arrows",
+      "tableCols": [
+        "Turning Point",
+        "Expected Pupil Evidence & Causal Link"
+      ],
+      "tableRows": [
+        [
+          "1600–1700 • Royal Charter & Coastal Factories",
+          "218 London merchants pooled £68,000 under Elizabeth I’s 1600 monopoly; Sir Thomas Roe won Emperor Jahangir’s permission to trade at Surat (1615). Walled coastal warehouses (‘factories’) at Surat, Madras, Bombay, and Calcutta hired local Indian sepoys, turning trading posts into armed fortresses."
+        ],
+        [
+          "1707–1756 • Mughal Decline & Calcutta Clash",
+          "After Mughal central power fractured from 1707, regional Nawabs ruled Bengal. British traders mounted heavy cannons at Fort William without permission; Nawab Siraj ud-Daulah marched 50,000 troops on Calcutta (1756), and exaggerated London reports of the Black Hole sparked demands for conquest."
+        ],
+        [
+          "1757–1765 • Plassey Betrayal & 1765 Diwani",
+          "At Plassey (23 June 1757), outnumbered Robert Clive bribed Siraj’s general Mir Jafar to stay motionless while tarpaulins kept British gunpowder dry. After Buxar, Emperor Shah Alam II granted the 1765 Diwani—letting a London trading company collect Bengal’s land taxes."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "What If",
+          "label": "Counterfactual Check (Remove Mughal Decline After 1707)",
+          "prompt": "Remove Mughal decline after 1707. Could Clive’s small force have seized Bengal anyway?",
+          "answer": "No. In 1615, Emperor Jahangir’s Mughal Empire was far too powerful for English traders, who had to bow politely for a single Surat trading post. Without post-1707 political fracturing and internal rivals like Mir Jafar willing to betray Siraj ud-Daulah, Clive’s small Company force could never have conquered Bengal."
+        },
+        {
+          "code": "Verdict",
+          "label": "My Core Argument (Weighing Turning Points)",
+          "prompt": "Which single turning point mattered most in seizing Bengal, and how did it depend on another?",
+          "answer": "The 1757 Plassey betrayal and 1765 Diwani were the decisive takeover moments, turning traders into tax-collecting rulers. However, both depended on earlier coastal fortifications (sepoys at armed factories) and post-1707 Mughal decline, which created the political opening Clive exploited."
+        },
+        {
+          "code": "Source",
+          "label": "Ghulam Husain Khan (1781) & 1765 Diwani Tour",
+          "prompt": "How does Ghulam Husain Khan explain why East India Company tax rule after 1765 felt so different from earlier Mughal rule?",
+          "answer": "Ghulam Husain Khan describes the British as ‘quite alien’ in customs and ‘strangers to the methods of raising tribute’. Unlike local Mughal rulers who understood harvests and village limits, the foreign Company stripped fixed land taxes even from drought-hit villages—helping trigger the 1770 Bengal famine."
+        }
+      ]
+    },
+    "lesson_2": {
+      "step1Heading": "Step 1 • Blank Atlantic Map & Triangular Trade Legs 1–3",
+      "tableCols": [
+        "Map Label / Leg",
+        "Expected Pupil Geography & Trade Evidence"
+      ],
+      "tableRows": [
+        [
+          "Map Regions",
+          "Pupils mark Britain (Liverpool/Bristol), West Africa (coastal forts/barracoons), the Caribbean (e.g. Jamaica), and North America, drawing clockwise arrows across the Atlantic."
+        ],
+        [
+          "Leg 1 (Britain → West Africa)",
+          "British ships sailed from Liverpool and Bristol carrying factory goods—guns, brass pans, iron bars, and textiles—to exchange along the West African coast."
+        ],
+        [
+          "Leg 2 (West Africa → Americas / Middle Passage)",
+          "Captive African men, women, and children—locked in barracoons and branded (e.g. ‘RAC’ by the Royal African Company)—were chained in 16-inch spaces across the Atlantic. Roughly 1 in 6 died from dysentery, fevers, or suffocation."
+        ],
+        [
+          "Leg 3 (Americas → Britain)",
+          "Ships returned to Britain loaded with slave-grown sugar, rum, tobacco, and cotton, enriching British ports and merchants."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2",
+          "label": "John Lee’s 1783 Zong Speech (Underline & Explain)",
+          "prompt": "Underline two dehumanising phrases in John Lee’s speech, then explain what language he uses to treat enslaved people as cargo rather than murder victims.",
+          "answer": "Key phrases to underline: ‘chattels or goods’, ‘Blacks are goods and property’, and ‘as if wood or horses had been thrown overboard’. Lee strips the 133 drowned captives of human status, framing the case strictly as a maritime insurance claim (£30 per person) for lost property so the crew faced zero murder charges."
+        },
+        {
+          "code": "Step 3",
+          "label": "Equiano’s Testimony (1789) & Shackles Tour",
+          "prompt": "Comparing Equiano’s Middle Passage testimony with John Lee’s 1783 speech, explain how Atlantic trade routes and English insurance law turned human lives into cargo.",
+          "answer": "Equiano describes captives nearly suffocating in stifling, chained holds because of the ‘improvident avarice’ (short-sighted greed) of purchasers. Paired with John Lee’s courtroom speech comparing drowned Africans to ‘wood or horses’, both sources show how profit-driven Atlantic shipping and English insurance law legally treated human beings as replaceable commodities."
+        }
+      ]
+    },
+    "lesson_3": {
+      "step1Heading": "Step 1 • Historians’ Audit Table (Ragatz 1928 vs Beckles 2004)",
+      "tableCols": [
+        "Audit Lens",
+        "Lowell Ragatz (1928)",
+        "Hilary Beckles (2004)"
+      ],
+      "tableRows": [
+        [
+          "Main Claim",
+          "Resistance was tightly contained by colonial militias and slave codes; even the 1739 Maroon treaties ended up stabilising plantation control.",
+          "Enslaved Africans waged a relentless war of daily sabotage, cultural survival, and guerrilla warfare; Queen Nanny forced Britain to sign sovereign land treaties."
+        ],
+        [
+          "Tone / Words",
+          "Top-down, planter-centred tone: ‘overwhelming force’, ‘tightly subordinated’, ‘rural auxiliaries policing runaway captives’.",
+          "Active, agency-focused tone: ‘unrelenting war of resistance’, ‘humbled seasoned British regiments’, ‘sovereign land treaties on African terms’."
+        ],
+        [
+          "Facts Omitted",
+          "Omits daily resistance (tool-breaking, Anansi tales, West African songs), Queen Nanny’s Blue Mountain ambushes and abeng horn, and the military exhaustion that forced Governor Trelawny to seek peace.",
+          "Downplays the harsh reality of 18-hour cane shifts and omits the painful 1739 treaty clause requiring Maroons to return future plantation runaways."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Verdict",
+          "label": "Dual-Lens Verdict Bar & Ragatz vs Beckles Judgement",
+          "prompt": "Which historian gives the more convincing account of Queen Nanny and the 1739 Treaty, and why?",
+          "answer": "Beckles is more convincing overall because Lesson Notes confirm that Queen Nanny’s guerrilla ambushes exhausted British regiments and forced Governor Trelawny to recognise Maroon freedom and 1,500 acres of mountain land in 1739—alongside daily sabotage on estates. However, Ragatz raises one valid qualification: Britain did insert a painful compromise requiring Maroons to return future runaways."
+        },
+        {
+          "code": "Source",
+          "label": "Mary Prince (1831) & 1739 Peace Tour",
+          "prompt": "How does Mary Prince’s firsthand testimony challenge planter claims that enslaved workers accepted plantation order?",
+          "answer": "Mary Prince bluntly calls anyone claiming enslaved people were happy ‘either ignorant or a lying person’, insisting ‘All slaves want to be free—to be free is very sweet.’ Her firsthand voice destroys planter propaganda myths and explains why enslaved workers resisted through tool-breaking, cultural survival, and flight to the Blue Mountains."
+        }
+      ]
+    },
+    "lesson_4": {
+      "step1Heading": "Step 1 • Dual-Track Living Graph Key (1763–1774)",
+      "tableCols": [
+        "Stage Anchor",
+        "Track A: British Control / Force (Solid)",
+        "Track B: Colonial Defiance (Dashed)"
+      ],
+      "tableRows": [
+        [
+          "1763 • Proclamation & £133m Debt",
+          "Rises: Proclamation Line bans westward settlement; Quartering Acts station 10,000 peacetime redcoats.",
+          "Low-to-rising: Land-hungry settlers resent blocked frontier land and housing British troops."
+        ],
+        [
+          "1765–66 • Stamp Act & Repeal",
+          "Spikes then drops: Direct tax on paper/cards imposed, then Westminster backs down and repeals it (1766).",
+          "Jumps sharply: ‘No taxation without representation’; Sons of Liberty burn stamps and boycotts hurt British factories."
+        ],
+        [
+          "Mar 1770 • Boston Massacre",
+          "High tension: Panicked redcoats pelted with ice and shells shoot five colonists dead.",
+          "Surges: Paul Revere’s engraving turns Crispus Attucks and four victims into martyrs, inflaming fury."
+        ],
+        [
+          "Dec 1773 • Boston Tea Party",
+          "Provocative: Tea Act (May 1773) tries to sell 18m lbs of Company tea with tax still attached.",
+          "Peaks: Disguised Sons of Liberty dump 342 chests (£10,000) into Boston Harbour rather than accept taxed tea."
+        ],
+        [
+          "1774 • Coercive Acts",
+          "Maximum force: Westminster closes Boston’s port and shuts down Massachusetts’s elected government.",
+          "Maximum unity: Harsh collective punishment unites the other twelve colonies behind Boston."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Point of No Return (Circle One Event)",
+          "prompt": "Name the turning point that shattered imperial trust and note why earlier crises still left room to retreat.",
+          "answer": "December 1773 (Boston Tea Party) and the 1774 Coercive Acts were the point of no return. Earlier crises like the 1765 Stamp Act ended in compromise (repeal in 1766), whereas destroying £10,000 of tea and shutting down Massachusetts’s elected assembly ended all willingness to back down."
+        },
+        {
+          "code": "Q2",
+          "label": "Compromise vs Rupture (1765–70 vs 1773–74)",
+          "prompt": "Contrast how Westminster reacted to earlier boycotts versus the destruction of tea in December 1773.",
+          "answer": "In 1765–66, when colonial import boycotts hurt British factories, Parliament compromised by repealing the Stamp Act. After the December 1773 Tea Party, Parliament switched to punishment—passing the 1774 Coercive Acts to close Boston’s port and suspend elected government, which united the colonies in defiance."
+        },
+        {
+          "code": "Q3",
+          "label": "Phillis Wheatley (Feb 1774) & Able Doctor Tour",
+          "prompt": "Why does Phillis Wheatley’s 1774 letter expose a deep contradiction inside colonial demands for ‘liberty’ against Britain?",
+          "answer": "Writing as an enslaved Boston poet, Wheatley points out the stark hypocrisy between white colonists’ loud ‘Cry for Liberty’ against British taxation and their simultaneous ‘oppressive Power over others’ by keeping African people in slavery."
+        }
+      ]
+    },
+    "lesson_5": {
+      "step1Heading": "Step 1 • The 1776 Liberty Paradox Matrix (Teacher Answer Key)",
+      "tableCols": [
+        "Group & Period",
+        "Claimed Principle or Promise",
+        "Lived Reality & Evidence"
+      ],
+      "tableRows": [
+        [
+          "Patriot Congress & Planters (1776–83)",
+          "In the Declaration of Independence (July 1776), Thomas Jefferson and Congress declared that ‘all men were created equal’ with rights to life and liberty, rejecting King George III.",
+          "41 of the 56 men who signed the Declaration owned enslaved people (including Jefferson, served in Philadelphia by enslaved teenager Robert Hemings). Half a million Black people stayed in chattel slavery after independence, and in 1783 George Washington demanded escaped captives back."
+        ],
+        [
+          "Black Loyalists (1775–83)",
+          "In November 1775, Virginia’s royal governor Lord Dunmore promised freedom to enslaved people who fled rebel Patriot masters to fight for Britain; in 1783 British commander Sir Guy Carleton refused to break wartime promises.",
+          "Thousands crossed British lines (including Boston King and Deborah Squash, who fled Washington’s own estate). After 1783 terror over rumours of being handed back, 3,000 were logged in the Book of Negroes and evacuated to cold Nova Scotia—where broken land promises led veteran Thomas Peters and 1,196 settlers to found Freetown, Sierra Leone in 1792."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Q1",
+          "label": "Case A: French Intervention (1778–1781)",
+          "prompt": "Explain how French entry and naval power trapped Cornwallis:",
+          "answer": "France’s King Louis XVI entered the war in 1778 with warships and troops, forcing Britain to pull vital Royal Navy ships south to protect richer Caribbean sugar islands. At the Siege of Yorktown (October 1781), French Admiral de Grasse sailed 24 warships into Chesapeake Bay to block sea escape while George Washington trapped Lord Cornwallis by land, forcing 8,000 British troops to surrender."
+        },
+        {
+          "code": "Q2",
+          "label": "Case B: Patriot Endurance (1775–1777)",
+          "prompt": "Explain how Patriot endurance at Saratoga made French support possible:",
+          "answer": "From Lexington and Concord (April 1775) and Thomas Paine’s Common Sense (1776), poorly supplied Patriot troops kept fighting until they trapped a British army at Saratoga in New York (October 1777). That shock victory proved the colonists could win and persuaded France—eager for revenge after losing Canada—to join as an ally in 1778."
+        },
+        {
+          "code": "Q3",
+          "label": "Boston King (1783) & Declaration Tour",
+          "prompt": "How does Boston King’s terror in 1783 expose what historians call the ‘paradox of liberty’?",
+          "answer": "The 1776 Declaration and Trumbull’s painting celebrated white Patriots winning ‘equal rights’ and ‘liberty’ as a universal triumph. Boston King’s 1783 memoir turns that upside down: while white Americans celebrated peace with ‘universal joy’, 2,000 self-liberated Black Loyalists in New York faced terror of being handed back to enslavers—proving white independence coexisted with chattel slavery for half a million Black people."
+        }
+      ]
+    },
+    "lesson_6": {
+      "step1Heading": "Step 1 • 3-Arena Interaction Map (Teacher Answer Key)",
+      "tableCols": [
+        "Arena",
+        "Expected Causal Evidence & Link to the 1807 Act"
+      ],
+      "tableRows": [
+        [
+          "Arena 1 • Caribbean Revolt",
+          "Half a million enslaved Africans rose across Saint-Domingue (1791); Toussaint Louverture forced French abolition (1794), Pitt lost 40,000 British troops, and General Dessalines declared independent Haiti (1 January 1804)—convincing MPs that importing fresh captives risked uncontrollable island revolts."
+        ],
+        [
+          "Arena 2 • Public Pressure",
+          "Equiano’s 1789 bestseller, Thomas Clarkson’s 35,000-mile evidence chest and 8,000 Brookes ship posters, Josiah Wedgwood’s medallions, 519 petitions (1792), and 300,000 British households led by women boycotting slave-grown sugar turned British public opinion decisively against the trade."
+        ],
+        [
+          "Arena 3 • Westminster (1807)",
+          "Rich planter MPs in the West India Lobby blocked William Wilberforce’s bills eleven times, until James Stephen’s 1806 wartime law (blocking British ships from supplying enemy French colonies) cut the trade drastically and cleared the path for Parliament’s 25 March 1807 Abolition Act."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Source",
+          "label": "Toussaint Louverture (1793) & Brookes Tour",
+          "prompt": "Why did Haitian victory and public campaigns together break the West India Lobby in 1807 after eleven earlier defeats?",
+          "answer": "Louverture’s revolutionary army and Haiti’s 1804 independence proved plantation slavery could trigger devastating revolts (costing Britain 40,000 soldiers), while Brookes ship diagrams, Equiano’s memoir, and 300,000 sugar-boycotting homes stripped away moral support at home. Combined with James Stephen’s 1806 wartime strategy, the West India Lobby lost its majority—though 700,000 people remained enslaved on British plantations."
+        }
+      ]
+    },
+    "lesson_7": {
+      "step1Heading": "Step 1 • Refuting Three Public Myths (Teacher Answer Key)",
+      "tableCols": [
+        "Public Myth",
+        "Archival Reality & Proof Key"
+      ],
+      "tableRows": [
+        [
+          "Myth 1: “Britain freed all enslaved people in 1807 out of pure generosity.”",
+          "False. The 1807 Act banned only British slave ships, leaving 700,000 people enslaved across Jamaica, Barbados, and Guiana. Abolition followed Haitian revolt, mass British petitions/boycotts, and 1806 wartime strategy—not pure generosity."
+        ],
+        [
+          "Myth 2: “Everyone on plantations became free and paid on 1 August 1834.”",
+          "False. The 1833 Act forced adults into unpaid ‘Apprenticeship’ (40+ unpaid hours a week and brutal prison treadmills) until James Williams’s 1837 memoir, 500,000 new signatures, and Trinidad strikes forced full emancipation on 1 August 1838."
+        ],
+        [
+          "Myth 3: “Britain compensated formerly enslaved families for stolen labour.”",
+          "False. Britain borrowed £20 million (40% of its yearly budget) to pay 46,000 slaveholders—including MP John Gladstone (£106,769) plus British widows and vicars—while formerly enslaved families received £0, no land, and no votes."
+        ]
+      ],
+      "questions": [
+        {
+          "code": "Step 2A",
+          "label": "Pressure From Below (Caribbean & Public)",
+          "prompt": "Caribbean resistance & British public campaigns:",
+          "answer": "Demerara protest (10,000 workers), Samuel Sharpe’s 1831–32 Baptist War (60,000 strikers across 200 Jamaican estates), James Williams’s 1837 treadmill exposé, Trinidad strikes, missionary William Knibb, Quaker writer Elizabeth Heyrick’s women’s groups, and 1.3 million (1833) + 500,000 (1838) petition signatures."
+        },
+        {
+          "code": "Step 2B",
+          "label": "Action From Above (Westminster & Law)",
+          "prompt": "Westminster reforms & compensation laws:",
+          "answer": "West Africa Squadron (HMS Black Joke freeing 160,000 captives), the 1832 Great Reform Act stripping 56 rotten boroughs from absentee sugar barons, MP Thomas Fowell Buxton’s August 1833 Act, the £20 million slaveholder compensation loan, and Parliament ending Apprenticeship two years early on 1 August 1838."
+        },
+        {
+          "code": "Step 3",
+          "label": "Enslaved & Apprentice Voices + Treadmill Tour (Precision Verb)",
+          "prompt": "Using both voices above, defend the precision verb you ticked for how enslaved resistance shaped 1833–1838:",
+          "answer": "Best verbs: ‘forced’ or ‘accelerated’. Samuel Sharpe’s 1831–32 Baptist War (‘I would rather die upon yonder gallows than live in slavery’) proved slavery could no longer be policed safely, forcing MPs to pass the 1833 Act once the 1832 Reform Act weakened sugar barons. Likewise, James Williams’s 1837 account of treadmill floggings exposed Apprenticeship’s cruelty and accelerated full freedom to 1838."
+        }
+      ]
+    }
+  }
+}

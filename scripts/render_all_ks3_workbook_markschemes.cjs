@@ -250,7 +250,19 @@ function renderStageCribTable(lesson, stageAnswers, pVerso) {
     </div>`;
 }
 
-function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
+function loadRectoTeacherKeys(unitId) {
+  const keyPath = path.join(ROOT_DIR, 'data', 'workbook_markscheme_keys', `${unitId}.json`);
+  if (!fs.existsSync(keyPath)) return {};
+  try {
+    const parsed = JSON.parse(fs.readFileSync(keyPath, 'utf8'));
+    return parsed.lessons || {};
+  } catch (err) {
+    console.warn(`⚠️ Failed to parse ${keyPath}: ${err.message}`);
+    return {};
+  }
+}
+
+function renderRectoGuide(lesson, unitMeta, rectoPageLabel, rectoKey = null) {
   const r = lesson.workbook_recto;
   if (!r) return '';
 
@@ -261,6 +273,56 @@ function renderRectoGuide(lesson, unitMeta, rectoPageLabel) {
   const chipLabel = isSolemn
     ? stripTags(r.phaseLabel || 'Primary Testimony')
     : stripTags(String(r.kicker || r.archetype || 'Enquiry Task').replace(/_/g, ' ').toUpperCase());
+
+  if (rectoKey && (Array.isArray(rectoKey.tableRows) || Array.isArray(rectoKey.questions))) {
+    const cols = Array.isArray(rectoKey.tableCols) ? rectoKey.tableCols : ['Task Part', 'Expected Teacher Answer Key'];
+    const tableHtml =
+      Array.isArray(rectoKey.tableRows) && rectoKey.tableRows.length
+        ? `
+      ${rectoKey.step1Heading ? `<div style="font-size: 0.76rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.03em; margin: 4px 0 4px 0;">${esc(stripTags(rectoKey.step1Heading))}</div>` : ''}
+      <table class="level-table" style="margin-top: 2px; margin-bottom: 8px;">
+        <thead><tr>${cols.map((c, cIdx) => `<th${cIdx === 0 ? ' style="width: 24%;"' : ''}>${esc(stripTags(c))}</th>`).join('')}</tr></thead>
+        <tbody>
+          ${rectoKey.tableRows
+            .map(
+              (row) =>
+                `<tr>${row
+                  .map((cell, cIdx) => `<td${cIdx === 0 ? ' style="font-weight: 700;"' : ''}>${esc(stripTags(cell))}</td>`)
+                  .join('')}</tr>`,
+            )
+            .join('\n')}
+        </tbody>
+      </table>`
+        : '';
+
+    const questionsHtml =
+      Array.isArray(rectoKey.questions) && rectoKey.questions.length
+        ? rectoKey.questions
+            .map(
+              (q) => `
+      <div class="recto-q-answer">
+        <div class="recto-q-head">
+          ${q.code ? `<span class="recto-q-code">${esc(stripTags(q.code))}</span>` : ''}
+          <strong>${esc(stripTags(q.label || ''))}</strong>
+          ${q.prompt ? `<span class="recto-q-prompt">&mdash; ${esc(stripTags(q.prompt))}</span>` : ''}
+        </div>
+        <div class="recto-q-body"><strong>Model Answer:</strong> ${esc(stripTags(q.answer || ''))}</div>
+      </div>`,
+            )
+            .join('\n')
+        : '';
+
+    return `
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>${rectoPageLabel ? `${esc(rectoPageLabel)} &bull; ` : ''}${sectionHeader}</span>
+        <span class="tariff-chip">${esc(chipLabel)} &bull; Full Answer Key</span>
+      </div>
+      <div class="stem-line">${esc(stripTags(r.question || r.cornellBridge || r.title || ''))}</div>
+      ${tableHtml}
+      ${questionsHtml}
+    </div>`;
+  }
 
   let detailHtml = '';
   const a = r.archetype;
@@ -554,7 +616,7 @@ function extractCentrefoldKeyRows(unitId, lessons) {
   return cfItems;
 }
 
-function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers) {
+function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers, rectoTeacherKeys = {}) {
   const unitTitle = unitData.title || unitMeta.label;
   const lessons = unitData.lessons || [];
   const pm = WORKBOOK_PAGE_MAP[unitMeta.id] || {};
@@ -615,7 +677,7 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers) {
       </div>
 
       ${renderStageCribTable(lesson, stageAnswers, pStart)}
-      ${renderRectoGuide(lesson, unitMeta, rectoPageLabel)}
+      ${renderRectoGuide(lesson, unitMeta, rectoPageLabel, rectoTeacherKeys[lesson.id] || null)}
       ${renderTaskAndWazolls(lesson, unitMeta, taskPageLabel)}
 
       <div class="disc-box"><strong>Class Discussion:</strong> ${esc(stripTags(classDisc))}</div>
@@ -690,6 +752,12 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers) {
     .tariff-chip { background: ${unitMeta.light}; color: ${unitMeta.accent}; border: 1px solid ${unitMeta.border}; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.90rem; color: #0f172a; margin-bottom: 7px; line-height: 1.40; }
     .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.46; margin-bottom: 8px; color: #1e293b; }
+    .recto-q-answer { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid ${unitMeta.accent}; border-radius: 5px; padding: 7px 10px; margin-bottom: 7px; font-size: 0.80rem; line-height: 1.46; break-inside: avoid; page-break-inside: avoid; }
+    .recto-q-answer:last-child { margin-bottom: 0; }
+    .recto-q-head { margin-bottom: 4px; color: #0f172a; }
+    .recto-q-code { display: inline-block; background: #0f172a; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 1px 6px; border-radius: 3px; margin-right: 5px; vertical-align: 1px; }
+    .recto-q-prompt { color: #475569; font-weight: 600; }
+    .recto-q-body { color: #1e293b; }
     .disc-box { background: #f0fdf4; border-left: 4px solid #047857; padding: 7px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-top: 10px; color: #064e3b; }
     .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.86rem; line-height: 1.58; color: #0f172a; }
     .wagoll-label { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: ${unitMeta.accent}; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
@@ -705,7 +773,7 @@ function buildUnitTeacherHtml(unitMeta, unitData, stageAnswers) {
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner, .clue-box, .disc-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .disc-box, .wagoll-para, .recto-q-answer, tr { break-inside: avoid; page-break-inside: avoid; }
       .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
@@ -782,7 +850,8 @@ async function run() {
       fs.mkdirSync(pubDir, { recursive: true });
       fs.mkdirSync(unitDir, { recursive: true });
 
-      const html = buildUnitTeacherHtml(unitMeta, unitData, stageAnswers);
+      const rectoTeacherKeys = loadRectoTeacherKeys(unitMeta.id);
+      const html = buildUnitTeacherHtml(unitMeta, unitData, stageAnswers, rectoTeacherKeys);
       const pubHtml = path.join(pubDir, 'workbook_markscheme.html');
       const unitHtml = path.join(unitDir, 'workbook_markscheme.html');
       const pdfPath = path.join(PDFS_DIR, `${unitMeta.id}_pupil_workbook_markscheme.pdf`);
