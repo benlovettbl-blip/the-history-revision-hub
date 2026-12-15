@@ -680,6 +680,24 @@ export function initEventDelegation() {
         }
         break;
 
+      case 'open-aqa-he-site': {
+        const heUnit = target.dataset.heUnit || '';
+        const heYear = target.dataset.heYear || '';
+        const idx = parseInt(target.dataset.index || '12', 10);
+        if (heUnit && heYear) {
+          try {
+            localStorage.setItem(`hh_aqa_he_year_${heUnit}`, String(heYear));
+            const u = new URL(window.location.href);
+            u.searchParams.set('site', String(heYear));
+            window.history.replaceState(window.history.state, '', u.toString());
+          } catch (_) {}
+        }
+        if (window.renderLessonByIndex && !Number.isNaN(idx)) {
+          window.renderLessonByIndex(idx);
+        }
+        break;
+      }
+
       case 'read-aloud': {
         e.preventDefault();
         const parentDetails = target.closest('details.archival-drawer, details.cme-source-drawer');

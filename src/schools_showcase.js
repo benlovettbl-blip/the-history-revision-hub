@@ -183,6 +183,18 @@ export function renderSchoolsShowcase() {
   const aqaElizabethSheetPdf = resolvePdfUrl(
     '/pdfs/aqa_elizabethan_england/aqa_elizabethan_england_lesson_01_workbook.pdf',
   );
+  const aqaArmada2027PackPdf = resolvePdfUrl(
+    '/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2027_spanish_armada_pack.pdf',
+  );
+  const aqaHastings2027PackPdf = resolvePdfUrl(
+    '/pdfs/aqa_norman_england/aqa_he_norman_2027_battle_of_hastings_pack.pdf',
+  );
+  const aqaKenilworth2028PackPdf = resolvePdfUrl(
+    '/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2028_kenilworth_castle_pack.pdf',
+  );
+  const aqaWhiteTower2028PackPdf = resolvePdfUrl(
+    '/pdfs/aqa_norman_england/aqa_he_norman_2028_white_tower_pack.pdf',
+  );
 
   // Additional whole-unit & exam samples
   const sbeTextbookPdf = resolvePdfUrl('/pdfs/second_british_empire_textbook.pdf');
@@ -267,21 +279,26 @@ export function renderSchoolsShowcase() {
       label: `GCSE AQA &amp; OCR (${aqaOcrRoutes.length})`,
       stageClass: 'is-gcse',
       tag: `GCSE AQA 8145 &amp; OCR J198 &bull; ${aqaOcrRoutes.length} Courses`,
-      title: 'AQA Elizabethan England: Court &amp; Parliament',
-      thumb: '/images/schools_showcase/sample_gcse_aqa_elizabeth_spread.webp',
-      alt: 'Double-page monochrome GCSE AQA Elizabethan England Lesson 1 spread with narrative questions and 8-mark How Convincing task',
-      pdfUrl: aqaElizabethSheetPdf,
-      pdfLabel: 'Open AQA Sheet PDF',
+      title: 'AQA 2027 Historic Environment: The Spanish Armada (8-Page Pack + Audio)',
+      thumb: '/images/schools_showcase/sample_aqa_2027_armada_cover.webp',
+      thumbPortrait: true,
+      alt: 'Front cover of the HistoryStep AQA 2027 Historic Environment 8-page exam booklet for The Spanish Armada with museum painting and Studio Audio Guide QR code',
+      pdfUrl: aqaArmada2027PackPdf,
+      pdfLabel: 'Open 2027 Armada 8p Pack (PDF)',
       unitId: 'aqa_elizabethan_england',
       unitLabel: 'Open Live AQA Course',
       bullets: [
-        'Full specification word-lock for AQA History (8145) and OCR Ancient History (J198).',
-        'Dedicated 2027 Historic Environment and prescribed classical source enquiries.',
-        'Four separate booklets per course: Textbook, Workbook, Retrieval Pack &amp; Mocks.',
+        'Rotating AQA 8145 Paper 2B sites pre-built 3 exam years ahead (2027, 2028 &amp; 2029)&mdash;never rewrite a Historic Environment unit again.',
+        'Full British Historian Studio Audio Guides covering all 7 AQA criteria, interactive site pins, and 16-mark Q4 Essay Sandboxes.',
+        'Zero-prep 8-page booklets with Audio Guide QR codes, Page 8 Mark Schemes, and Level 2 &rarr; Level 4 paragraph upgrades.',
       ],
-      moreLinks: `<a href="${escapeHtml(sbeTextbookPdf)}" target="_blank" rel="noopener" class="schools-inline-link">Second Empire 16p Textbook</a>
+      moreLinks: `<a href="${escapeHtml(aqaHastings2027PackPdf)}" target="_blank" rel="noopener" class="schools-inline-link">2027 Hastings 8p Pack (PDF)</a>
         <span aria-hidden="true">&bull;</span>
-        <a href="${escapeHtml(aorTextbookPdf)}" target="_blank" rel="noopener" class="schools-inline-link">Revolutions 20p Textbook</a>
+        <a href="${escapeHtml(aqaKenilworth2028PackPdf)}" target="_blank" rel="noopener" class="schools-inline-link">2028 Kenilworth 8p Pack (PDF)</a>
+        <span aria-hidden="true">&bull;</span>
+        <a href="${escapeHtml(aqaWhiteTower2028PackPdf)}" target="_blank" rel="noopener" class="schools-inline-link">2028 White Tower 8p Pack (PDF)</a>
+        <span aria-hidden="true">&bull;</span>
+        <a href="${escapeHtml(aqaElizabethSheetPdf)}" target="_blank" rel="noopener" class="schools-inline-link">AQA Lesson 1 Spread (PDF)</a>
         <span aria-hidden="true">&bull;</span>
         <a href="${escapeHtml(wholeSchoolOverviewPdf)}" target="_blank" rel="noopener" class="schools-inline-link">Whole-School Overview (3p PDF)</a>`,
     },
@@ -369,16 +386,16 @@ export function renderSchoolsShowcase() {
                     href="${escapeHtml(tab.pdfUrl)}"
                     target="_blank"
                     rel="noopener"
-                    class="schools-spread-thumb-link"
+                    class="schools-spread-thumb-link${tab.thumbPortrait ? ' is-portrait-cover' : ''}"
                     aria-label="${escapeHtml(tab.pdfLabel)} — ${escapeHtml(tab.title.replace(/&amp;/g, '&'))}"
                   >
                     <img
                       src="${escapeHtml(tab.thumb)}"
                       alt="${escapeHtml(tab.alt)}"
-                      width="1200"
-                      height="760"
+                      width="${tab.thumbPortrait ? '900' : '1200'}"
+                      height="${tab.thumbPortrait ? '1273' : '760'}"
                       loading="${idx === 0 ? 'eager' : 'lazy'}"
-                      class="schools-spread-thumb"
+                      class="schools-spread-thumb${tab.thumbPortrait ? ' is-portrait-cover' : ''}"
                     />
                   </a>
 

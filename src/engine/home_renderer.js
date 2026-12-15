@@ -2,7 +2,7 @@ import { appStore } from './store.js';
 import { renderKeyTopicLessonsHTML } from '../lesson_cards.js';
 import { renderCoverSourcesHTML } from '../cover_sources.js';
 import { renderUnitSynopsis } from '../unit_synopses.js';
-import { getAssetUrl } from './assets.js';
+import { getAssetUrl, resolvePdfUrl } from './assets.js';
 import {
   renderHeroCurricularLaunchpad,
   renderStickyUnitResourceBar,
@@ -177,6 +177,73 @@ export function hydrateUnitHomeCoverTour(unitId, containerEl = document) {
  *   4. Optional Unit Video Library
  *   5. Uniform Key Topic / Enquiry Lesson Grid
  */
+function renderAqaHistoricEnvironmentHubBanner(data, unitId) {
+  if (unitId !== 'aqa_elizabethan_england' && unitId !== 'aqa_norman_england') {
+    return '';
+  }
+  const lessons = Array.isArray(data?.lessons) ? data.lessons : [];
+  const heLessonIdx = lessons.findIndex((l) => l && l.aqa_historic_environment);
+  if (heLessonIdx < 0) return '';
+  const heCfg = lessons[heLessonIdx].aqa_historic_environment;
+  const sites = Array.isArray(heCfg?.sites) ? heCfg.sites : [];
+  if (sites.length === 0) return '';
+
+  const site2027 = sites.find((s) => String(s.year) === '2027') || sites[0];
+  const pdf2027Url = site2027?.siteId
+    ? resolvePdfUrl(`/pdfs/${unitId}/${site2027.siteId}_pack.pdf`)
+    : '';
+
+  const pillsHtml = sites
+    .map((s) => {
+      const is2027 = String(s.year) === '2027';
+      return `
+        <button
+          type="button"
+          class="aqa-he-hub-pill${is2027 ? ' is-live' : ''}"
+          data-action="open-aqa-he-site"
+          data-he-unit="${unitId}"
+          data-he-year="${s.year}"
+          data-index="${heLessonIdx}"
+          style="appearance:none;display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:9px;border:1.5px solid ${is2027 ? '#f59e0b' : 'rgba(255,255,255,0.28)'};background:${is2027 ? '#fef3c7' : 'rgba(255,255,255,0.12)'};color:${is2027 ? '#78350f' : '#ffffff'};font-family:inherit;font-size:0.84rem;font-weight:800;cursor:pointer;line-height:1.25;"
+        >
+          <i class="fa-solid fa-headphones" aria-hidden="true"></i>
+          <span>${s.year}${is2027 ? ' &middot; Live Exam' : ''}: ${s.shortLabel || s.label}</span>
+        </button>
+      `;
+    })
+    .join('');
+
+  return `
+    <section class="aqa-he-hub-banner no-print" aria-label="AQA Rotating Historic Environment Packs 2027 to 2029" style="margin: 0 0 22px 0; background: linear-gradient(135deg, #2e1065 0%, #4c1d95 58%, #5b21b6 100%); color: #ffffff; border-radius: 14px; padding: 18px 20px; border: 1.5px solid #c4b5fd; box-shadow: 0 8px 22px rgba(46, 16, 101, 0.14);">
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:12px;">
+        <div style="flex:1 1 320px;">
+          <div style="display:inline-flex;align-items:center;gap:6px;font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.28);padding:3px 9px;border-radius:999px;margin-bottom:7px;">
+            <i class="fa-solid fa-monument" aria-hidden="true"></i>
+            <span>AQA Paper 2B Question 4 &bull; 16 Marks (10% of GCSE)</span>
+          </div>
+          <h3 style="margin:0 0 4px 0;font-family:'Playfair Display',Georgia,serif;font-size:1.22rem;font-weight:800;color:#ffffff;line-height:1.22;">
+            Rotating Historic Environment Studio &amp; 8-Page Packs (2027&ndash;2029)
+          </h3>
+          <p style="margin:0;font-size:0.87rem;line-height:1.45;color:#e9d5ff;">
+            Launch museum-grade British Historian Audio Guides, interactive site tours, and 8-page A3 print booklets built 3 exam years ahead.
+          </p>
+        </div>
+        ${
+          pdf2027Url
+            ? `<a class="aqa-he-hub-pdf-link" href="${pdf2027Url}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:9px;background:#ffffff;color:#2e1065;text-decoration:none;font-size:0.82rem;font-weight:800;border:1.5px solid #e9d5ff;white-space:nowrap;">
+                <i class="fa-solid fa-file-pdf" style="color:#dc2626;" aria-hidden="true"></i>
+                <span>2027 8-Page Booklet (PDF)</span>
+              </a>`
+            : ''
+        }
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        ${pillsHtml}
+      </div>
+    </section>
+  `;
+}
+
 export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
   const data = unitData || {};
   const activeUnitId = unitId || data.id || '';
@@ -310,6 +377,7 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
       ${stickyResourceBarHTML}
       <div class="lessons-view-body" style="padding: 22px 26px 34px 26px; border-top: 1px solid #e2e8f0; max-width: 100%; box-sizing: border-box;">
         ${renderUnitSynopsis(data, activeUnitId)}
+        ${renderAqaHistoricEnvironmentHubBanner(data, activeUnitId)}
         ${videoLibraryHTML}
         ${lessonsHTML}
       </div>

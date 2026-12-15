@@ -19,7 +19,9 @@
       "xPct": 24,
       "yPct": 44,
       "physicalFeature": "Towering in pale Barnack limestone brought from Northamptonshire, the west facade is covered in tiers of interlocking rounded Romanesque blind arches and deep chevron zigzag carvings.",
-      "widerContextLink": "Proves Cluniac monasteries prized dazzling liturgy and stone splendour to glorify God while broadcasting founder William de Warenne's immense wealth and French spiritual taste across rural Norfolk."
+      "widerContextLink": "Proves Cluniac monasteries prized dazzling liturgy and stone splendour to glorify God while broadcasting founder William de Warenne's immense wealth and French spiritual taste across rural Norfolk.",
+      "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_romanesque_west_front.mp3",
+      "guideScript": "Stand before the soaring Romanesque West Front carved in pale Barnack limestone brought via Fenland rivers, covered in tiers of interlocking rounded arches and chevron zigzag ornament. Why invest so heavily in a rural Norfolk church facade? Because Cluniac monks prized liturgical splendour to glorify God while broadcasting founder William de Warenne’s immense baronial wealth and French taste."
     },
     {
       "id": "priors_lodging",
@@ -27,7 +29,9 @@
       "xPct": 58,
       "yPct": 48,
       "physicalFeature": "Built directly beside the west end of the church, the Prior's Lodging offered private heated chambers, stone fireplaces, and a reception hall separate from the monks' shared dormitory.",
-      "widerContextLink": "Shows how a Cluniac prior acted as both spiritual leader and wealthy feudal landlord—entertaining travelling Warenne barons, bishops, and noble pilgrims while managing Norfolk estates."
+      "widerContextLink": "Shows how a Cluniac prior acted as both spiritual leader and wealthy feudal landlord—entertaining travelling Warenne barons, bishops, and noble pilgrims while managing Norfolk estates.",
+      "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_priors_lodging.mp3",
+      "guideScript": "Look beside the west end of the church at the two-storey Prior’s Lodging, equipped with private heated chambers, stone fireplaces, and a grand reception hall separate from the monks’ shared dormitory. This building proves a Cluniac prior acted as both spiritual father and wealthy feudal landlord, entertaining visiting barons and royal officials while managing Norfolk manors."
     },
     {
       "id": "cloister_chapter_house",
@@ -35,7 +39,9 @@
       "xPct": 34,
       "yPct": 57,
       "physicalFeature": "South of the nave sat a square covered cloister walk linking the church, chapter house (for daily discipline under the Rule of St Benedict), refectory dining hall, and warming room.",
-      "widerContextLink": "Reflects Lanfranc's and Cluny's drive for strict monastic order: twenty to thirty monks followed eight daily Latin prayer services, silent work, and charitable almsgiving."
+      "widerContextLink": "Reflects Lanfranc's and Cluny's drive for strict monastic order: twenty to thirty monks followed eight daily Latin prayer services, silent work, and charitable almsgiving.",
+      "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_cloister_chapter_house.mp3",
+      "guideScript": "Step into the square Cloister Garth south of the church nave, linking the chapter house, dormitory, warming room, and refectory. Here, twenty to thirty monks followed strict Cluniac and Benedictine routine—eight daily Latin prayer services, silent discipline, and study—capturing Archbishop Lanfranc’s wider drive to replace older English practices with continental monastic order."
     },
     {
       "id": "river_nar_drainage",
@@ -43,7 +49,9 @@
       "xPct": 84,
       "yPct": 68,
       "physicalFeature": "Monastic builders diverted fast-flowing water from the River Nar straight beneath the two-storey stone reredorter (latrine block) and fishponds on the valley floor.",
-      "widerContextLink": "Demonstrates sophisticated Norman engineering and monastic hygiene standards, supporting clean communal living alongside medicinal herb gardens in the infirmary."
+      "widerContextLink": "Demonstrates sophisticated Norman engineering and monastic hygiene standards, supporting clean communal living alongside medicinal herb gardens in the infirmary.",
+      "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_river_nar_drainage.mp3",
+      "guideScript": "Trace the diverted channel of the River Nar running straight beneath the two-storey stone reredorter latrines and valley fishponds. Rather than crude pits, Norman monastic builders engineered flowing hydraulic drainage—reflecting high standards of communal hygiene, medical herb care in the infirmary, and careful estate planning."
     },
     {
       "id": "monastic_gatehouse",
@@ -51,7 +59,9 @@
       "xPct": 82,
       "yPct": 56,
       "physicalFeature": "A flint-and-ashlar gatehouse guarded the northern precinct wall beside the village street, controlling entry for peasants, guests, and poor travellers seeking daily alms.",
-      "widerContextLink": "Illustrates the monastery's dual social role: feeding the local poor and educating novices in Latin while enclosing monks strictly away from secular village life."
+      "widerContextLink": "Illustrates the monastery's dual social role: feeding the local poor and educating novices in Latin while enclosing monks strictly away from secular village life.",
+      "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_monastic_gatehouse.mp3",
+      "guideScript": "Examine the flint-and-ashlar outer Gatehouse guarding the northern boundary beside the village street. This controlled portal captured the monastery’s dual social role: monks remained strictly enclosed away from secular temptation, yet daily distributed leftover bread and alms to poor Norfolk villagers and passing pilgrims."
     },
     {
       "id": "castle_priory_link",
@@ -59,7 +69,9 @@
       "xPct": 11,
       "yPct": 62,
       "physicalFeature": "Located just half a mile west of the Warenne family's massive earth-and-stone ringwork castle overlooking the Peddars Way Roman road.",
-      "widerContextLink": "Captures the classic Norman partnership between sword and prayer: the baronial castle enforced feudal lordship while the daughter priory prayed for Warenne souls."
+      "widerContextLink": "Captures the classic Norman partnership between sword and prayer: the baronial castle enforced feudal lordship while the daughter priory prayed for Warenne souls.",
+      "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_castle_priory_link.mp3",
+      "guideScript": "Finally, look half a mile west up the slope toward the Warenne family’s massive earth-and-stone Castle Acre fortress overlooking Peddars Way. Pairing castle and priory side by side captures the essence of Norman rule: the castle enforced feudal military control over conquered villagers, while the priory’s monks prayed nonstop for the conquerors’ souls."
     }
   ],
   "five_lenses": [
@@ -122,9 +134,18 @@
       "clue": "Tap the towering stone facade with stacked rounded arches (Pin 1) imported from Barnack quarries.",
       "contextPrompt": "Beat the Tour-Guide Trap: Why did Cluniac monks and the Warenne family spend fortunes on Castle Acre's ornate Romanesque West Front?",
       "contextOptions": [
-        { "text": "To glorify God through continental Cluniac splendour while broadcasting Norman baronial wealth and pious status across Norfolk.", "correct": true },
-        { "text": "To fortify the church against Viking cannon attacks from the North Sea.", "correct": false },
-        { "text": "Because Cluniac rules banned all decorated stonework and forced monks to build only turf huts.", "correct": false }
+        {
+          "text": "To glorify God through continental Cluniac splendour while broadcasting Norman baronial wealth and pious status across Norfolk.",
+          "isCorrect": true
+        },
+        {
+          "text": "To fortify the church against Viking cannon attacks from the North Sea.",
+          "isCorrect": false
+        },
+        {
+          "text": "Because Cluniac rules banned all decorated stonework and forced monks to build only turf huts.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -133,9 +154,18 @@
       "clue": "Locate the western edge (Pin 6) pointing half a mile up the valley to the Warenne family's Castle Acre fortress.",
       "contextPrompt": "What does pairing a mighty Norman castle and a Cluniac priory in one Norfolk village reveal about Norman society?",
       "contextOptions": [
-        { "text": "Conquest combined sword and soul: feudal lords built castles for earthly control and endowed monks to pray for salvation after bloodshed.", "correct": true },
-        { "text": "Local Anglo-Saxon peasants forced Norman lords out of the castle into the monastery.", "correct": false },
-        { "text": "William II Rufus banned castles everywhere near priories after 1087.", "correct": false }
+        {
+          "text": "Conquest combined sword and soul: feudal lords built castles for earthly control and endowed monks to pray for salvation after bloodshed.",
+          "isCorrect": true
+        },
+        {
+          "text": "Local Anglo-Saxon peasants forced Norman lords out of the castle into the monastery.",
+          "isCorrect": false
+        },
+        {
+          "text": "William II Rufus banned castles everywhere near priories after 1087.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -144,9 +174,18 @@
       "clue": "Inspect the central green square of the Cloister Garth and Chapter House (Pin 3) south of the priory church.",
       "contextPrompt": "How did the cloister and chapter house reflect Archbishop Lanfranc's and Cluny's monastic reforms?",
       "contextOptions": [
-        { "text": "They structured strict daily obedience, eight Latin prayer services, manual work, and separation from worldly temptations.", "correct": true },
-        { "text": "They served as a public marketplace where Norfolk farmers sold cattle on Sundays.", "correct": false },
-        { "text": "They were used solely by William II's knights as horse stables.", "correct": false }
+        {
+          "text": "They structured strict daily obedience, eight Latin prayer services, manual work, and separation from worldly temptations.",
+          "isCorrect": true
+        },
+        {
+          "text": "They served as a public marketplace where Norfolk farmers sold cattle on Sundays.",
+          "isCorrect": false
+        },
+        {
+          "text": "They were used solely by William II's knights as horse stables.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -155,9 +194,18 @@
       "clue": "Tap the roofed two-storey building adjoining the west front (Pin 2) — the Prior's Lodging.",
       "contextPrompt": "What does the scale of the Prior's Lodging prove about the role of monasteries in feudal Norman England?",
       "contextOptions": [
-        { "text": "Monasteries held vast manorial estates and welcomed noble patrons and royal officials, making the prior a major regional lord.", "correct": true },
-        { "text": "Every monk lived alone in luxury heated halls with personal servants.", "correct": false },
-        { "text": "Priories had zero land, zero income, and zero contact with Norman aristocrats.", "correct": false }
+        {
+          "text": "Monasteries held vast manorial estates and welcomed noble patrons and royal officials, making the prior a major regional lord.",
+          "isCorrect": true
+        },
+        {
+          "text": "Every monk lived alone in luxury heated halls with personal servants.",
+          "isCorrect": false
+        },
+        {
+          "text": "Priories had zero land, zero income, and zero contact with Norman aristocrats.",
+          "isCorrect": false
+        }
       ]
     },
     {
@@ -166,9 +214,18 @@
       "clue": "Locate the valley water channel on the southern side (Pin 4) feeding fishponds and the stone reredorter drain.",
       "contextPrompt": "Why was Castle Acre's River Nar valley location ideal for establishing a permanent Cluniac community?",
       "contextOptions": [
-        { "text": "Fresh running river water flushed monastic latrines cleanly, stocked Lenten fishponds, and linked Fenland waterways bringing Barnack stone.", "correct": true },
-        { "text": "The river blocked all pilgrims and farmers from ever reaching the priory.", "correct": false },
-        { "text": "Monks needed deep tidal water to launch warships against Scotland.", "correct": false }
+        {
+          "text": "Fresh running river water flushed monastic latrines cleanly, stocked Lenten fishponds, and linked Fenland waterways bringing Barnack stone.",
+          "isCorrect": true
+        },
+        {
+          "text": "The river blocked all pilgrims and farmers from ever reaching the priory.",
+          "isCorrect": false
+        },
+        {
+          "text": "Monks needed deep tidal water to launch warships against Scotland.",
+          "isCorrect": false
+        }
       ]
     }
   ],
@@ -177,25 +234,82 @@
       {
         "statement": "‘The main reason for founding and building Castle Acre Priory was to show the wealth and feudal status of the Norman aristocracy.’ How far does a study of Castle Acre Priory support this statement? [16 marks]",
         "cards": [
-          { "text": "William de Warenne II endowed vast Norfolk manors and imported Barnack limestone to carve an ornate Romanesque West Front half a mile from his castle.", "bucket": "supports", "explanation": "Shows immense baronial wealth and status display linked directly to Warenne lordship." },
-          { "text": "The grand Prior's Lodging entertained visiting nobles and bishops, acting as a prestigious showcase of Warenne patronage.", "bucket": "supports", "explanation": "Connects monastic architecture to aristocratic hospitality and prestige." },
-          { "text": "Genuine religious fear of purgatory drove William I and II de Warenne to endow Cluniac monks to chant nonstop prayers for their family's souls.", "bucket": "other", "explanation": "Alternative factor: sincere medieval piety and spiritual anxiety." },
-          { "text": "The cloister, chapter house, and piped River Nar reredorter embodied Cluniac and Lanfranc's continental monastic reforms—bringing strict Benedictine discipline, Latin liturgy, and charity.", "bucket": "other", "explanation": "Monastic reform and spiritual revival under Norman rule." },
-          { "text": "Daily charity at the gatehouse, infirmary herbs, and monastic schools served wider rural communities beyond noble founders.", "bucket": "other", "explanation": "Social, charitable, and educational functions of the priory." }
+          {
+            "text": "William de Warenne II endowed vast Norfolk manors and imported Barnack limestone to carve an ornate Romanesque West Front half a mile from his castle.",
+            "bucket": "supports",
+            "explanation": "Shows immense baronial wealth and status display linked directly to Warenne lordship."
+          },
+          {
+            "text": "The grand Prior's Lodging entertained visiting nobles and bishops, acting as a prestigious showcase of Warenne patronage.",
+            "bucket": "supports",
+            "explanation": "Connects monastic architecture to aristocratic hospitality and prestige."
+          },
+          {
+            "text": "Genuine religious fear of purgatory drove William I and II de Warenne to endow Cluniac monks to chant nonstop prayers for their family's souls.",
+            "bucket": "other",
+            "explanation": "Alternative factor: sincere medieval piety and spiritual anxiety."
+          },
+          {
+            "text": "The cloister, chapter house, and piped River Nar reredorter embodied Cluniac and Lanfranc's continental monastic reforms—bringing strict Benedictine discipline, Latin liturgy, and charity.",
+            "bucket": "other",
+            "explanation": "Monastic reform and spiritual revival under Norman rule."
+          },
+          {
+            "text": "Daily charity at the gatehouse, infirmary herbs, and monastic schools served wider rural communities beyond noble founders.",
+            "bucket": "other",
+            "explanation": "Social, charitable, and educational functions of the priory."
+          }
         ],
         "modelJudgement": "Castle Acre Priory powerfully showcases Norman aristocratic wealth and feudal status—seen unmistakably in its Barnack-stone West Front standing beside the Warennes' own castle. Yet sincere religious devotion and Cluniac monastic reform were inseparable from that status: barons spent fortunes precisely because they believed disciplined monks singing Cluny's nonstop Latin prayers would save their souls after conquest."
       },
       {
         "statement": "‘Castle Acre Priory shows how thoroughly continental monastic reform transformed religious life in Norman England.’ How far does a study of Castle Acre Priory support this statement? [16 marks]",
         "cards": [
-          { "text": "As a daughter house of Lewes Priory and Cluny in Burgundy, Castle Acre brought direct French monastic discipline, Latin chant, and strict obedience to rural Norfolk.", "bucket": "supports", "explanation": "Directly proves continental Cluniac integration replacing insular Saxon traditions." },
-          { "text": "Its planned cloister square, chapter house, Prior's Lodging, and River Nar hydraulic drainage followed universal European monastic architecture.", "bucket": "supports", "explanation": "Shows systematic continental monastic planning." },
-          { "text": "Ornate Romanesque blind arcading and Barnack stone reflected the personal patronage and wealth of Norman barons William de Warenne I and II.", "bucket": "other", "explanation": "Alternative factor: aristocratic patronage and status competition." },
-          { "text": "Building the priory beside Warenne's earth-and-stone castle linked religious life tightly to Norman feudal control over conquered English villagers.", "bucket": "other", "explanation": "Shows political and feudal lordship alongside religious change." },
-          { "text": "Like older Saxon minsters, the priory still relied on local English peasants farming monastic manors while keeping daily almsgiving at the gate.", "bucket": "other", "explanation": "Highlights underlying social continuity beneath Latin leadership." }
+          {
+            "text": "As a daughter house of Lewes Priory and Cluny in Burgundy, Castle Acre brought direct French monastic discipline, Latin chant, and strict obedience to rural Norfolk.",
+            "bucket": "supports",
+            "explanation": "Directly proves continental Cluniac integration replacing insular Saxon traditions."
+          },
+          {
+            "text": "Its planned cloister square, chapter house, Prior's Lodging, and River Nar hydraulic drainage followed universal European monastic architecture.",
+            "bucket": "supports",
+            "explanation": "Shows systematic continental monastic planning."
+          },
+          {
+            "text": "Ornate Romanesque blind arcading and Barnack stone reflected the personal patronage and wealth of Norman barons William de Warenne I and II.",
+            "bucket": "other",
+            "explanation": "Alternative factor: aristocratic patronage and status competition."
+          },
+          {
+            "text": "Building the priory beside Warenne's earth-and-stone castle linked religious life tightly to Norman feudal control over conquered English villagers.",
+            "bucket": "other",
+            "explanation": "Shows political and feudal lordship alongside religious change."
+          },
+          {
+            "text": "Like older Saxon minsters, the priory still relied on local English peasants farming monastic manors while keeping daily almsgiving at the gate.",
+            "bucket": "other",
+            "explanation": "Highlights underlying social continuity beneath Latin leadership."
+          }
         ],
         "modelJudgement": "A study of Castle Acre Priory strongly confirms that continental Cluniac reform reshaped English monasticism through French superiors, Latin worship, and disciplined stone cloisters; nevertheless, its foundation and scale depended equally on Norman aristocratic patronage and feudal lordship, linking spiritual reform permanently to the Warenne barony."
       }
     ]
+  },
+  "masterAudioGuide": {
+    "title": "Full Museum Audio Guide: Castle Acre Priory, Norfolk (2029)",
+    "voiceKey": "male_historian",
+    "voiceLabel": "British Male Historian",
+    "durationHint": "3–4 mins",
+    "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/master_guide.mp3",
+    "script": "Welcome to your Audio Guide for the 2029 AQA Historic Environment: Castle Acre Priory in rural Norfolk. Founded around 1089 by the Anglo-Norman baron William de Warenne the Second—completing the religious patronage started by his parents William and Gundrada—Castle Acre gives historians a breathtaking case study of Norman religion, monastic reform, and baronial lordship. Begin with location. After first trying to squeeze monks inside their crowded castle bailey, the Warenne family relocated the priory half a mile down into the sheltered valley of the River Nar beside the ancient Peddars Way Roman road. This valley floor supplied fast-flowing water to flush drains and feed fishponds, while nearby Fenland rivers carried pale Barnack limestone straight from Northamptonshire quarries. Understand its function and design. Castle Acre was a daughter house of England’s first Cluniac monastery at Lewes, answering directly to the great Abbey of Cluny in Burgundy. The monks’ primary duty was nonstop Latin intercessory prayer for the souls of the Warenne dynasty, backed by daily almsgiving at the outer gatehouse and manuscript learning. Towering over the church stood an ornate Romanesque West Front layered with interlocking round blind arches and deep chevron zigzag carvings. Behind it lay a classic square cloister linking the chapter house, dormitory, refectory, and a sophisticated two-storey stone reredorter latrine block flushed continuously by a diverted channel of the River Nar. Beside the church sat the spacious Prior’s Lodging, complete with private fireplaces and reception rooms. What does this reveal about key people and Norman culture? William de Warenne the First fought loyally beside Duke William at Hastings and won vast estates across Sussex and Norfolk. Like many violent Norman knights who seized land by the sword, the Warennes feared purgatory and believed disciplined French Cluniac monks chanting day and night would secure their family’s salvation. At the same time, introducing continental Cluniac obedience reinforced Archbishop Lanfranc’s sweeping monastic reforms across post-conquest England, while the Prior’s grand lodging showed how monasteries also operated as wealthy feudal landlords entertaining travelling nobles and bishops. For Paper 2B Question 4, steer clear of the Tour-Guide Trap. Never just describe blind arcading, cloister walks, or river latrines. Link every stone feature directly to Norman piety, feudal patronage beside the baronial castle, and Cluniac reform to unlock Level 4."
+  },
+  "trap_vs_upgrade": {
+    "questionFocus": "‘The main reason for founding and building Castle Acre Priory was to show the wealth and feudal status of the Norman aristocracy.’ How far does a study of Castle Acre Priory support this statement?",
+    "level2Title": "The Tour-Guide Trap (Level 2 · 6/16)",
+    "level2Paragraph": "Castle Acre Priory in Norfolk was built in 1089 by William de Warenne II near his castle. The West Front was made from pale Barnack limestone and decorated with rounded Romanesque blind arches and zigzag patterns. Inside, there was a square cloister, a chapter house, a Prior’s Lodging with fireplaces, and a reredorter latrine block with water from the River Nar flowing underneath.",
+    "level2WhyCapped": "Pure site description: naming limestone, zigzag arches, and water drains without explaining Cluniac piety, purgatory anxiety, or Lanfranc’s Church reforms keeps this at Level 2.",
+    "level4Title": "Level 4 Analytical Upgrade (15–16/16)",
+    "level4Paragraph": "Castle Acre’s towering Barnack-stone West Front and spacious Prior’s Lodging clearly advertised the immense feudal wealth and status of the Warenne barony just half a mile from their castle. Yet aristocratic display cannot be separated from genuine medieval piety and continental monastic reform. Fearing purgatory after the bloodshed of 1066, William de Warenne I and II endowed a daughter house of Lewes and Cluny so French-trained monks following strict cloister discipline would chant nonstop prayers for their family’s souls—simultaneously embedding Lanfranc’s European Church reforms into rural Norfolk.",
+    "level4WhyTopBand": "Architectural wealth (Barnack West Front, Prior’s Lodging) is directly balanced against spiritual salvation fears and continental Cluniac monastic reform."
   }
 }

@@ -10,7 +10,7 @@
  */
 
 import './aqa_historic_environment.css';
-import { resolveAudioUrl } from './engine/assets.js';
+import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
 
 const siteCache = new Map();
 let activeAudioEl = null;
@@ -24,64 +24,50 @@ function esc(val) {
     .replace(/'/g, '&#39;');
 }
 
+function formatAudioTime(sec) {
+  const s = Math.max(0, Math.floor(Number(sec) || 0));
+  const m = Math.floor(s / 60);
+  const rem = s % 60;
+  return `${m}:${String(rem).padStart(2, '0')}`;
+}
+
 function stopGuideAudio() {
   if (activeAudioEl) {
     try {
+      activeAudioEl.onended = null;
+      activeAudioEl.onerror = null;
+      activeAudioEl.ontimeupdate = null;
+      activeAudioEl.onloadedmetadata = null;
       activeAudioEl.pause();
       activeAudioEl.currentTime = 0;
     } catch (e) {}
     activeAudioEl = null;
   }
-  if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-    try {
-      window.speechSynthesis.cancel();
-    } catch (e) {}
-  }
 }
 
-function playGuideVoice({ audioUrl, script, onEnd }) {
+function playGuideVoice({ audioUrl, onEnd, onError }) {
   stopGuideAudio();
-  if (audioUrl) {
-    const audio = new Audio(resolveAudioUrl(audioUrl));
-    activeAudioEl = audio;
-    audio.onended = () => {
-      activeAudioEl = null;
-      if (typeof onEnd === 'function') onEnd();
-    };
-    audio.onerror = () => {
-      activeAudioEl = null;
-      speakFallback(script, onEnd);
-    };
-    audio.play().catch(() => speakFallback(script, onEnd));
-    return;
-  }
-  speakFallback(script, onEnd);
-}
-
-function speakFallback(text, onEnd) {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window) || !text) {
+  if (!audioUrl) {
+    if (typeof onError === 'function') onError('Audio clip is unavailable for this stop.');
     if (typeof onEnd === 'function') onEnd();
     return;
   }
-  try {
-    const utter = new SpeechSynthesisUtterance(String(text));
-    utter.lang = 'en-GB';
-    utter.rate = 0.98;
-    const voices = window.speechSynthesis.getVoices() || [];
-    const ukVoice =
-      voices.find((v) => /en-GB/i.test(v.lang) && /natural|google|serena|daniel|kate/i.test(v.name)) ||
-      voices.find((v) => /en-GB/i.test(v.lang));
-    if (ukVoice) utter.voice = ukVoice;
-    utter.onend = () => {
-      if (typeof onEnd === 'function') onEnd();
-    };
-    utter.onerror = () => {
-      if (typeof onEnd === 'function') onEnd();
-    };
-    window.speechSynthesis.speak(utter);
-  } catch (e) {
+  const audio = new Audio(resolveAudioUrl(audioUrl));
+  activeAudioEl = audio;
+  audio.onended = () => {
+    activeAudioEl = null;
     if (typeof onEnd === 'function') onEnd();
-  }
+  };
+  audio.onerror = () => {
+    activeAudioEl = null;
+    if (typeof onError === 'function') onError('Audio could not be streamed offline. Read the card notes below.');
+    if (typeof onEnd === 'function') onEnd();
+  };
+  audio.play().catch(() => {
+    activeAudioEl = null;
+    if (typeof onError === 'function') onError('Tap Play again to enable audio playback.');
+    if (typeof onEnd === 'function') onEnd();
+  });
 }
 
 async function fetchSiteJson(siteId) {
@@ -161,6 +147,13 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     zoom: 1,
     isSpeaking: false,
     autoTourRunning: false,
+    stopAudioNotice: '',
+    // Master Museum Audio Guide state
+    masterPlaying: false,
+    masterCurrentTime: 0,
+    masterDuration: 0,
+    masterRate: 1,
+    masterNotice: '',
     // Challenge state
     unlockedSeals: [],
     challengeIdx: 0,
@@ -228,6 +221,11 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     stopGuideAudio();
     studioState.isSpeaking = false;
     studioState.autoTourRunning = false;
+    studioState.stopAudioNotice = '';
+    studioState.masterPlaying = false;
+    studioState.masterCurrentTime = 0;
+    studioState.masterDuration = 0;
+    studioState.masterNotice = '';
     studioState.loadError = null;
     studioState.siteData = null;
     render();
@@ -323,6 +321,11 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           <i class="fa-solid fa-chevron-right"></i>
         </button>
       </div>
+      ${
+        studioState.stopAudioNotice
+          ? `<div class="aqa-he-audio-notice">${esc(studioState.stopAudioNotice)}</div>`
+          : ''
+      }
     `;
   }
 
@@ -599,6 +602,34 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
                 `
                 : ''
             }
+
+            ${
+              data.trap_vs_upgrade
+                ? `
+                  <details class="aqa-he-trap-upgrade" open>
+                    <summary>
+                      <i class="fa-solid fa-scale-balanced"></i>
+                      <span>Beat the Tour-Guide Trap: Level 2 vs Level 4 Paragraph Upgrade</span>
+                    </summary>
+                    <div class="aqa-he-trap-body">
+                      <div class="aqa-he-trap-focus"><strong>Exam Focus:</strong> ${esc(data.trap_vs_upgrade.questionFocus)}</div>
+                      <div class="aqa-he-trap-grid">
+                        <div class="aqa-he-trap-card is-trap">
+                          <h5><i class="fa-solid fa-triangle-exclamation"></i> ${esc(data.trap_vs_upgrade.level2Title || 'The Tour-Guide Trap (Level 2)')}</h5>
+                          <p>${esc(data.trap_vs_upgrade.level2Paragraph)}</p>
+                          <div class="aqa-he-trap-note"><strong>Why AQA caps this:</strong> ${esc(data.trap_vs_upgrade.level2WhyCapped)}</div>
+                        </div>
+                        <div class="aqa-he-trap-card is-upgrade">
+                          <h5><i class="fa-solid fa-circle-check"></i> ${esc(data.trap_vs_upgrade.level4Title || 'Level 4 Analytical Upgrade (15–16/16)')}</h5>
+                          <p>${esc(data.trap_vs_upgrade.level4Paragraph)}</p>
+                          <div class="aqa-he-trap-note"><strong>Why this hits Level 4:</strong> ${esc(data.trap_vs_upgrade.level4WhyTopBand)}</div>
+                        </div>
+                      </div>
+                    </div>
+                  </details>
+                `
+                : ''
+            }
           </div>
         `;
       }
@@ -626,7 +657,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     const meta = getActiveSiteMeta();
     const data = studioState.siteData;
     const { phase, imageUrl, imageAlt, hotspots } = getActivePhaseAndHotspots();
-    const packPdfUrl = data?.packPdfUrl || (meta?.siteId ? `/pdfs/${unitId}/${meta.siteId}_pack.pdf` : '');
+    const rawPackPdfUrl = data?.packPdfUrl || (meta?.siteId ? `/pdfs/${unitId}/${meta.siteId}_pack.pdf` : '');
+    const packPdfUrl = rawPackPdfUrl ? resolvePdfUrl(rawPackPdfUrl) : '';
 
     const yearPillsHtml = sites
       .map(
@@ -714,6 +746,60 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           }
         </div>
 
+        ${
+          data.masterAudioGuide?.audioUrl
+            ? `
+              <div class="aqa-he-master-guide" aria-label="Full Museum Audio Guide">
+                <div class="aqa-he-master-row">
+                  <button type="button" class="aqa-he-master-play-btn ${studioState.masterPlaying ? 'is-playing' : ''}" data-he-action="toggle-master-guide" aria-label="${studioState.masterPlaying ? 'Pause Full Museum Audio Guide' : 'Play Full Museum Audio Guide'}">
+                    <i class="fa-solid ${studioState.masterPlaying ? 'fa-pause' : 'fa-play'}"></i>
+                  </button>
+                  <div class="aqa-he-master-meta">
+                    <div class="aqa-he-master-badges">
+                      <span class="aqa-he-master-badge"><i class="fa-solid fa-headphones"></i> Full Museum Audio Guide</span>
+                      <span class="aqa-he-master-spec-tag">All 7 AQA Spec Lenses · ${esc(data.masterAudioGuide.voiceLabel || 'British Historian')} · ${esc(data.masterAudioGuide.durationHint || '3–4 mins')}</span>
+                    </div>
+                    <div class="aqa-he-master-title">${esc(data.masterAudioGuide.title || `${data.siteName} — Complete Audio Guide`)}</div>
+                    <div class="aqa-he-master-scrubber-row">
+                      <input
+                        id="aqa-he-master-progress"
+                        class="aqa-he-master-range"
+                        type="range"
+                        min="0"
+                        max="${studioState.masterDuration > 0 ? Math.ceil(studioState.masterDuration) : 100}"
+                        value="${studioState.masterDuration > 0 ? Math.floor(studioState.masterCurrentTime) : 0}"
+                        data-he-action="seek-master-guide"
+                        aria-label="Audio guide timeline"
+                      />
+                      <span id="aqa-he-master-time" class="aqa-he-master-time">
+                        ${formatAudioTime(studioState.masterCurrentTime)} / ${studioState.masterDuration > 0 ? formatAudioTime(studioState.masterDuration) : esc(data.masterAudioGuide.durationHint || '3–4m')}
+                      </span>
+                      <button type="button" class="aqa-he-speed-btn" data-he-action="cycle-master-rate" title="Cycle playback speed">
+                        ${studioState.masterRate}×
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                ${
+                  studioState.masterNotice
+                    ? `<div class="aqa-he-audio-notice" style="margin-top:8px;">${esc(studioState.masterNotice)}</div>`
+                    : ''
+                }
+                ${
+                  data.masterAudioGuide.script
+                    ? `
+                      <details class="aqa-he-transcript-details">
+                        <summary><i class="fa-solid fa-file-lines"></i> Read Full Audio Guide Transcript</summary>
+                        <p class="aqa-he-transcript-text">${esc(data.masterAudioGuide.script)}</p>
+                      </details>
+                    `
+                    : ''
+                }
+              </div>
+            `
+            : ''
+        }
+
         <div class="aqa-he-workspace">
           <div class="aqa-he-viewport-col">
             ${phaseBarHtml}
@@ -772,21 +858,118 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     bindEvents();
   }
 
+  function updateMasterScrubberDom() {
+    const range = container.querySelector('#aqa-he-master-progress');
+    const timeEl = container.querySelector('#aqa-he-master-time');
+    if (range && studioState.masterDuration > 0) {
+      range.max = String(Math.ceil(studioState.masterDuration));
+      range.value = String(Math.floor(studioState.masterCurrentTime));
+    }
+    if (timeEl) {
+      const durText =
+        studioState.masterDuration > 0
+          ? formatAudioTime(studioState.masterDuration)
+          : studioState.siteData?.masterAudioGuide?.durationHint || '3–4m';
+      timeEl.textContent = `${formatAudioTime(studioState.masterCurrentTime)} / ${durText}`;
+    }
+  }
+
+  function toggleMasterGuideAudio() {
+    const guide = studioState.siteData?.masterAudioGuide;
+    if (!guide?.audioUrl) return;
+
+    // Pause if currently playing master track
+    if (studioState.masterPlaying && activeAudioEl) {
+      try {
+        activeAudioEl.pause();
+      } catch (e) {}
+      studioState.masterPlaying = false;
+      render();
+      return;
+    }
+
+    // Resume if paused on same master audio instance
+    if (!studioState.masterPlaying && activeAudioEl && activeAudioEl.dataset?.heRole === 'master') {
+      activeAudioEl.playbackRate = studioState.masterRate || 1;
+      studioState.masterPlaying = true;
+      studioState.masterNotice = '';
+      render();
+      activeAudioEl.play().catch(() => {
+        studioState.masterPlaying = false;
+        studioState.masterNotice = 'Tap Play again to start the Museum Audio Guide.';
+        render();
+      });
+      return;
+    }
+
+    // Fresh start — stop any active hotspot stop audio first (Single-Stream Invariant)
+    stopGuideAudio();
+    studioState.isSpeaking = false;
+    studioState.autoTourRunning = false;
+    studioState.stopAudioNotice = '';
+    studioState.masterNotice = '';
+
+    const audio = new Audio(resolveAudioUrl(guide.audioUrl));
+    audio.dataset.heRole = 'master';
+    audio.playbackRate = studioState.masterRate || 1;
+    activeAudioEl = audio;
+
+    audio.onloadedmetadata = () => {
+      studioState.masterDuration = Number(audio.duration) || 0;
+      if (studioState.masterCurrentTime > 0 && studioState.masterCurrentTime < studioState.masterDuration) {
+        try {
+          audio.currentTime = studioState.masterCurrentTime;
+        } catch (e) {}
+      }
+      updateMasterScrubberDom();
+    };
+    audio.ontimeupdate = () => {
+      studioState.masterCurrentTime = Number(audio.currentTime) || 0;
+      if (!studioState.masterDuration && audio.duration) {
+        studioState.masterDuration = Number(audio.duration) || 0;
+      }
+      updateMasterScrubberDom();
+    };
+    audio.onended = () => {
+      studioState.masterPlaying = false;
+      studioState.masterCurrentTime = 0;
+      activeAudioEl = null;
+      render();
+    };
+    audio.onerror = () => {
+      studioState.masterPlaying = false;
+      activeAudioEl = null;
+      studioState.masterNotice = 'Audio guide could not be streamed offline — open the full transcript below.';
+      render();
+    };
+
+    studioState.masterPlaying = true;
+    render();
+    audio.play().catch(() => {
+      studioState.masterPlaying = false;
+      activeAudioEl = null;
+      studioState.masterNotice = 'Tap Play again to start the Museum Audio Guide.';
+      render();
+    });
+  }
+
   function speakCurrentStop(chainAutoTour = false) {
     const { hotspots } = getActivePhaseAndHotspots();
     const active = hotspots.find((h) => h.id === studioState.activePinId) || hotspots[0];
     if (!active) return;
 
+    // Single-Stream Invariant: stop Master Audio Guide before playing hotspot clip
+    studioState.masterPlaying = false;
+    studioState.stopAudioNotice = '';
     studioState.isSpeaking = true;
     render();
 
-    const script =
-      active.guideScript ||
-      `${active.label}. Physical feature: ${active.physicalFeature}. Wider historical context: ${active.widerContextLink}`;
-
     playGuideVoice({
       audioUrl: active.audioUrl || '',
-      script,
+      onError: (msg) => {
+        studioState.stopAudioNotice = msg;
+        studioState.autoTourRunning = false;
+      },
       onEnd: () => {
         studioState.isSpeaking = false;
         if (chainAutoTour && studioState.autoTourRunning) {
@@ -806,10 +989,36 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
   function bindEvents() {
     container.querySelectorAll('[data-he-action]').forEach((el) => {
       const action = el.getAttribute('data-he-action');
-      const evtName = el.tagName === 'SELECT' ? 'change' : 'click';
+      const evtName = el.tagName === 'SELECT' ? 'change' : action === 'seek-master-guide' ? 'input' : 'click';
       el.addEventListener(evtName, () => {
         const data = studioState.siteData;
         const { hotspots } = getActivePhaseAndHotspots();
+
+        if (action === 'toggle-master-guide') {
+          toggleMasterGuideAudio();
+          return;
+        }
+        if (action === 'seek-master-guide') {
+          const nextSec = Number(el.value || 0);
+          studioState.masterCurrentTime = nextSec;
+          if (activeAudioEl && activeAudioEl.dataset?.heRole === 'master') {
+            try {
+              activeAudioEl.currentTime = nextSec;
+            } catch (e) {}
+          }
+          updateMasterScrubberDom();
+          return;
+        }
+        if (action === 'cycle-master-rate') {
+          const rates = [0.9, 1, 1.25];
+          const curIdx = rates.indexOf(studioState.masterRate);
+          studioState.masterRate = rates[(curIdx + 1) % rates.length];
+          if (activeAudioEl && activeAudioEl.dataset?.heRole === 'master') {
+            activeAudioEl.playbackRate = studioState.masterRate;
+          }
+          render();
+          return;
+        }
 
         if (action === 'select-year') {
           const yr = el.getAttribute('data-year');
@@ -825,6 +1034,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           stopGuideAudio();
           studioState.isSpeaking = false;
           studioState.autoTourRunning = false;
+          studioState.masterPlaying = false;
+          studioState.stopAudioNotice = '';
           studioState.mode = el.getAttribute('data-mode') || 'tour';
           render();
           return;
@@ -834,6 +1045,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           stopGuideAudio();
           studioState.isSpeaking = false;
           studioState.autoTourRunning = false;
+          studioState.masterPlaying = false;
+          studioState.stopAudioNotice = '';
           studioState.phaseIdx = Number(el.getAttribute('data-phase-idx') || 0);
           const next = getActivePhaseAndHotspots();
           studioState.activePinId = next.hotspots[0]?.id || null;
@@ -863,6 +1076,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
             stopGuideAudio();
             studioState.isSpeaking = false;
             studioState.autoTourRunning = false;
+            studioState.masterPlaying = false;
+            studioState.stopAudioNotice = '';
             studioState.activePinId = pinId;
             render();
             return;
@@ -920,6 +1135,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           stopGuideAudio();
           studioState.isSpeaking = false;
           studioState.autoTourRunning = false;
+          studioState.masterPlaying = false;
+          studioState.stopAudioNotice = '';
           const idx = hotspots.findIndex((h) => h.id === studioState.activePinId);
           const nextIdx = action === 'next-stop' ? idx + 1 : idx - 1;
           if (nextIdx >= 0 && nextIdx < hotspots.length) {
@@ -935,7 +1152,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           const mission = missions[studioState.challengeIdx];
           const chosen = mission?.contextOptions?.[optIdx];
           if (!chosen) return;
-          if (chosen.isCorrect) {
+          if (Boolean(chosen.isCorrect ?? chosen.correct)) {
             const meta = getActiveSiteMeta();
             studioState.unlockedSeals = Array.from(new Set([...studioState.unlockedSeals, mission.id]));
             if (meta?.siteId) saveSeals(meta.siteId, studioState.unlockedSeals);

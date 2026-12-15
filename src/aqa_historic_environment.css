@@ -821,3 +821,260 @@
     font-size: 1.2rem;
   }
 }
+
+/* Master Museum Audio Guide Sticky Bar */
+.aqa-he-master-guide {
+  background: linear-gradient(135deg, #faf5ff 0%, #f5f3ff 65%, #eef2ff 100%);
+  border-bottom: 1.5px solid #ddd6fe;
+  padding: 13px 20px;
+}
+
+.aqa-he-master-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.aqa-he-master-play-btn {
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  background: #4c1d95;
+  color: #ffffff;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(76, 29, 149, 0.28);
+  transition: transform 0.14s ease, background 0.14s ease;
+}
+
+.aqa-he-master-play-btn:hover {
+  background: #5b21b6;
+  transform: scale(1.04);
+}
+
+.aqa-he-master-play-btn.is-playing {
+  background: #047857;
+}
+
+.aqa-he-master-meta {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.aqa-he-master-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-bottom: 3px;
+}
+
+.aqa-he-master-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #4c1d95;
+  background: #ede9fe;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.aqa-he-master-spec-tag {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.aqa-he-master-title {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: #1e1b4b;
+  margin-bottom: 5px;
+  line-height: 1.25;
+}
+
+.aqa-he-master-scrubber-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.aqa-he-master-range {
+  flex: 1 1 auto;
+  min-width: 80px;
+  accent-color: #5b21b6;
+  cursor: pointer;
+  height: 6px;
+}
+
+.aqa-he-master-time {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #334155;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.aqa-he-speed-btn {
+  appearance: none;
+  border: 1.5px solid #c4b5fd;
+  background: #ffffff;
+  color: #4c1d95;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 7px;
+  min-height: 30px;
+  cursor: pointer;
+}
+
+.aqa-he-audio-notice {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #92400e;
+  background: #fffbeb;
+  border: 1px solid #fcd34d;
+  border-radius: 8px;
+  padding: 7px 10px;
+}
+
+.aqa-he-transcript-details {
+  margin-top: 9px;
+  border-top: 1px solid #e9d5ff;
+  padding-top: 7px;
+}
+
+.aqa-he-transcript-details summary {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #4c1d95;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 0;
+}
+
+.aqa-he-transcript-text {
+  margin: 8px 0 2px 0;
+  font-size: 0.88rem;
+  line-height: 1.62;
+  color: #1e293b;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 12px 14px;
+}
+
+/* Beat the Tour-Guide Trap: Level 2 vs Level 4 Upgrade */
+.aqa-he-trap-upgrade {
+  margin-top: 16px;
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.aqa-he-trap-upgrade summary {
+  background: #f8fafc;
+  padding: 11px 15px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #1e1b4b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.aqa-he-trap-body {
+  padding: 14px 15px;
+}
+
+.aqa-he-trap-focus {
+  font-size: 0.85rem;
+  color: #334155;
+  margin-bottom: 11px;
+  line-height: 1.45;
+}
+
+.aqa-he-trap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.aqa-he-trap-card {
+  border-radius: 10px;
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.aqa-he-trap-card.is-trap {
+  background: #fffbeb;
+  border: 1.5px solid #fcd34d;
+}
+
+.aqa-he-trap-card.is-upgrade {
+  background: #ecfdf5;
+  border: 1.5px solid #6ee7b7;
+}
+
+.aqa-he-trap-card h5 {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.aqa-he-trap-card.is-trap h5 {
+  color: #92400e;
+}
+
+.aqa-he-trap-card.is-upgrade h5 {
+  color: #065f46;
+}
+
+.aqa-he-trap-card p {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.54;
+  color: #0f172a;
+}
+
+.aqa-he-trap-note {
+  margin-top: auto;
+  padding-top: 7px;
+  border-top: 1px dashed rgba(15, 23, 42, 0.16);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #334155;
+}
+
+@media (max-width: 720px) {
+  .aqa-he-master-guide {
+    padding: 12px 12px;
+  }
+  .aqa-he-master-row {
+    align-items: flex-start;
+  }
+  .aqa-he-trap-grid {
+    grid-template-columns: 1fr;
+  }
+}

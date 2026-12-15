@@ -294,6 +294,15 @@
   transition: transform 0.25s ease;
 }
 
+.schools-spread-thumb-link.is-portrait-cover {
+  background: #f1f5f9;
+  padding: 8px;
+}
+
+.schools-spread-thumb.is-portrait-cover {
+  object-fit: contain;
+}
+
 .schools-spread-thumb-link:hover .schools-spread-thumb {
   transform: scale(1.02);
 }

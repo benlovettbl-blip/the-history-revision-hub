@@ -23,6 +23,7 @@ const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
+const QRCode = require('qrcode');
 
 const ROOT = path.resolve(__dirname, '..');
 const SITES_DIR = path.join(ROOT, 'public', 'data', 'aqa_historic_environments');
@@ -52,6 +53,100 @@ function detectBrowserExecutable() {
   }
   return undefined;
 }
+
+function embedLocalFontDataUri(fileName) {
+  const full = path.join(ROOT, 'public', 'fonts', fileName);
+  if (!fs.existsSync(full)) return '';
+  return `data:font/woff2;base64,${fs.readFileSync(full).toString('base64')}`;
+}
+
+function buildPublisherFontFacesCss() {
+  const specs = [
+    { family: 'Cinzel', weight: '600 900', style: 'normal', file: 'cinzel-normal-latin-Vu7gt79mT7.woff2' },
+    { family: 'Playfair Display', weight: '400 900', style: 'normal', file: 'playfair-display-normal-latin-anPXDTzYgA.woff2' },
+    { family: 'Playfair Display', weight: '400 900', style: 'italic', file: 'playfair-display-italic-latin-PXDTnogkk7.woff2' },
+    { family: 'Lora', weight: '400 700', style: 'normal', file: 'lora-normal-latin-_JOuMwr7Iw.woff2' },
+    { family: 'Lora', weight: '400 700', style: 'italic', file: 'lora-italic-latin-OuMw_LIftL.woff2' },
+    { family: 'Inter', weight: '400 900', style: 'normal', file: 'inter-normal-latin-50SjIa1ZL7.woff2' },
+  ];
+  return specs
+    .map((s) => {
+      const uri = embedLocalFontDataUri(s.file);
+      if (!uri) return '';
+      return `@font-face { font-family: '${s.family}'; font-style: ${s.style}; font-weight: ${s.weight}; font-display: swap; src: url('${uri}') format('woff2'); }`;
+    })
+    .filter(Boolean)
+    .join('\n  ');
+}
+
+const PUBLISHER_COVER_CONFIG = {
+  aqa_he_elizabeth_2027_spanish_armada: {
+    courseLabel: 'AQA GCSE History (8145) · Paper 2B: Elizabethan England, c1568–1603',
+    displayTitle: 'The Spanish Armada',
+    subtitle: '2027 Historic Environment Study & 16-Mark Exam Pack',
+    placeDate: 'English Channel & North Sea · July–September 1588',
+    accent: '#4a154b',
+    accentSoft: '#faf5ff',
+    coverImage: '/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg',
+    coverPos: 'center 45%',
+    coverCaption: 'Sixteenth-century naval painting of the Spanish Armada in the English Channel, 1588 (Public Domain).',
+  },
+  aqa_he_elizabeth_2028_kenilworth_castle: {
+    courseLabel: 'AQA GCSE History (8145) · Paper 2B: Elizabethan England, c1568–1603',
+    displayTitle: 'Kenilworth Castle',
+    subtitle: '2028 Historic Environment Study & 16-Mark Exam Pack',
+    placeDate: 'Warwickshire · 1563–1575 Royal Progress',
+    accent: '#4a154b',
+    accentSoft: '#faf5ff',
+    coverImage: '/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg',
+    coverPos: 'center 18%',
+    coverCaption: 'Leicester’s Building, Kenilworth Castle: warm red Warwickshire sandstone pierced by Elizabethan bay windows (CC BY-SA).',
+  },
+  aqa_he_elizabeth_2029_burghleys_almshouses: {
+    courseLabel: 'AQA GCSE History (8145) · Paper 2B: Elizabethan England, c1568–1603',
+    displayTitle: 'Lord Burghley’s Almshouses',
+    subtitle: '2029 Historic Environment Study & 16-Mark Exam Pack',
+    placeDate: 'Stamford, Lincolnshire · Founded 1597',
+    accent: '#4a154b',
+    accentSoft: '#faf5ff',
+    coverImage: '/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_exterior.jpg',
+    coverPos: 'center 40%',
+    coverCaption: 'Lord Burghley’s Hospital beside Stamford Bridge: Barnack limestone range and six tall stone chimneys, 1597 (CC BY-SA 4.0).',
+  },
+  aqa_he_norman_2027_battle_of_hastings: {
+    courseLabel: 'AQA GCSE History (8145) · Paper 2B: Norman England, c1066–c1100',
+    displayTitle: 'The Battle of Hastings',
+    subtitle: '2027 Historic Environment Study & 16-Mark Exam Pack',
+    placeDate: 'Senlac Ridge, Sussex · 14 October 1066',
+    accent: '#1a365d',
+    accentSoft: '#f0f5fa',
+    coverImage: '/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg',
+    coverPos: 'center 45%',
+    coverCaption: 'The Bayeux Tapestry (c1077): Anglo-Saxon housecarls in the shieldwall meeting charging Norman cavalry (Public Domain).',
+  },
+  aqa_he_norman_2028_white_tower: {
+    courseLabel: 'AQA GCSE History (8145) · Paper 2B: Norman England, c1066–c1100',
+    displayTitle: 'The White Tower',
+    subtitle: '2028 Historic Environment Study & 16-Mark Exam Pack',
+    placeDate: 'Tower of London · Begun c1078',
+    accent: '#1a365d',
+    accentSoft: '#f0f5fa',
+    coverImage: '/images/aqa_norman_england/he_2028_white_tower_thames.jpg',
+    coverPos: 'center 28%',
+    coverCaption: 'The White Tower rising above London’s riverside defences beside the River Thames, begun c1078 (CC BY-SA).',
+  },
+  aqa_he_norman_2029_castle_acre_priory: {
+    courseLabel: 'AQA GCSE History (8145) · Paper 2B: Norman England, c1066–c1100',
+    displayTitle: 'Castle Acre Priory',
+    subtitle: '2029 Historic Environment Study & 16-Mark Exam Pack',
+    placeDate: 'River Nar Valley, Norfolk · Founded c1089',
+    accent: '#1a365d',
+    accentSoft: '#f0f5fa',
+    coverImage: '/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg',
+    coverPos: 'center 45%',
+    coverCaption: 'Castle Acre Priory, Norfolk: pale Barnack limestone Romanesque West Front and Prior’s Lodging (CC BY 3.0).',
+  },
+};
 
 function resolveLocalImageDataUri(webUrl) {
   if (!webUrl) return '';
@@ -96,14 +191,35 @@ function buildRuledLines(count) {
   return html;
 }
 
-function generateBookletHtml(site) {
+async function generateBookletHtml(site) {
   const unitId = site.unitId || 'aqa_elizabethan_england';
+  const siteId = site.siteId || 'aqa_he_site';
   const siteTitle = site.siteName || 'AQA Historic Environment Site';
   const examYear = site.examYear || '2027';
   const paperCode = site.paperCode || 'AQA 8145/2B • Question 4 (16 Marks)';
+  const coverCfg = PUBLISHER_COVER_CONFIG[siteId] || {
+    courseLabel: `AQA GCSE History (8145) · ${unitId === 'aqa_norman_england' ? 'Norman England, c1066–c1100' : 'Elizabethan England, c1568–1603'}`,
+    displayTitle: siteTitle,
+    subtitle: `${examYear} Historic Environment Study & 16-Mark Exam Pack`,
+    placeDate: paperCode,
+    accent: unitId === 'aqa_norman_england' ? '#1a365d' : '#4a154b',
+    accentSoft: unitId === 'aqa_norman_england' ? '#f0f5fa' : '#faf5ff',
+    coverImage: site.visual?.imageUrl || site.phases?.[0]?.imageUrl || '',
+    coverPos: 'center center',
+    coverCaption: site.visual?.caption || `${siteTitle} — Specified AQA Historic Environment (${examYear})`,
+  };
+  const studioDeepLink = `https://historystep.co.uk/?unit=${encodeURIComponent(unitId)}&lesson=lesson_13&site=${encodeURIComponent(examYear)}`;
+  const qrDataUri = await QRCode.toDataURL(studioDeepLink, {
+    width: 240,
+    margin: 0,
+    color: { dark: '#0b0f19', light: '#ffffff' },
+  });
+  const coverPlateImg = resolveLocalImageDataUri(coverCfg.coverImage);
   const heroImg = resolveLocalImageDataUri(
     site.visual?.imageUrl || site.phases?.[0]?.imageUrl || ''
   );
+  const fontFacesCss = buildPublisherFontFacesCss();
+  const titleFontPt = coverCfg.displayTitle.length > 22 ? 27 : 31;
   const hotspots = collectHotspots(site).slice(0, 8);
   const lenses = (Array.isArray(site.five_lenses) ? site.five_lenses : []).slice(0, 5);
   const linker = (Array.isArray(site.feature_linker) ? site.feature_linker : []).slice(0, 6);
@@ -133,6 +249,12 @@ function generateBookletHtml(site) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>${esc(siteTitle)} (${esc(examYear)}) — AQA Historic Environment Site Booklet | HistoryStep</title>
 <style>
+  ${fontFacesCss}
+  :root {
+    --accent: ${coverCfg.accent};
+    --accent-soft: ${coverCfg.accentSoft};
+    --gold: #b08d3c;
+  }
   @page {
     size: A4 portrait;
     margin: 0;
@@ -172,127 +294,285 @@ function generateBookletHtml(site) {
     .a4-page { margin: 0; box-shadow: none; }
   }
 
-  /* Page 1: Colour Master Cover */
+  /* Page 1: HistoryStep Museum-Publisher Book-Jacket Cover */
   .cover-page {
-    background: linear-gradient(180deg, #faf5ff 0%, #ffffff 38%);
-    border-top: 6mm solid #4c1d95;
-  }
-  .cover-masthead {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-bottom: 1.5pt solid #4c1d95;
-    padding-bottom: 3mm;
-    margin-bottom: 4mm;
-  }
-  .cover-brand {
-    font-size: 9pt;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #4c1d95;
-  }
-  .cover-year-pill {
-    background: #4c1d95;
-    color: #ffffff;
-    font-size: 8.5pt;
-    font-weight: 800;
-    padding: 1.5mm 3.5mm;
-    border-radius: 3mm;
-    letter-spacing: 0.04em;
-  }
-  .cover-title-block {
-    margin-bottom: 4mm;
-  }
-  .cover-kicker {
-    font-size: 8.5pt;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    color: #6d28d9;
-    margin-bottom: 1.5mm;
-  }
-  .cover-title {
-    margin: 0;
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: 24pt;
-    line-height: 1.12;
-    color: #1e1b4b;
-  }
-  .cover-summary {
-    margin: 2.5mm 0 0 0;
-    font-size: 9.8pt;
-    line-height: 1.45;
-    color: #1e293b;
-  }
-  .cover-hero-box {
-    border: 1.2pt solid #c4b5fd;
-    border-radius: 2.5mm;
+    padding: 0;
     background: #ffffff;
-    padding: 2.5mm;
-    margin: 3mm 0 4mm 0;
-    text-align: center;
   }
-  .cover-hero-img {
+  .cv-mast {
+    background: var(--accent);
+    color: #ffffff;
+    padding: 6.5mm 14mm 5.2mm 14mm;
+    border-bottom: 1.6mm solid var(--gold);
+    flex-shrink: 0;
+  }
+  .cv-mast-in {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 6mm;
+  }
+  .cv-brand {
+    font-family: 'Cinzel', Georgia, serif;
+    font-weight: 700;
+    font-size: 11.5pt;
+    letter-spacing: 3.2px;
+  }
+  .cv-series {
+    font-size: 7.8pt;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #f3e6c4;
+    text-align: right;
+  }
+  .cv-body {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 6mm 14mm 0 14mm;
+  }
+  .cv-top {
+    flex-shrink: 0;
+  }
+  .cv-eyebrow {
+    font-size: 7.9pt;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.8mm;
+  }
+  .cv-title {
+    margin: 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 800;
+    font-size: ${titleFontPt}pt;
+    line-height: 1.06;
+    color: #0b0f19;
+    letter-spacing: -0.3px;
+  }
+  .cv-sub {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 1.5mm 4.5mm;
+    margin: 2.2mm 0 0 0;
+  }
+  .cv-subtitle {
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 11.5pt;
+    color: var(--accent);
+  }
+  .cv-placedate {
+    font-size: 8.4pt;
+    font-weight: 600;
+    color: #4b5563;
+  }
+  .cv-plate {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    margin: 4.5mm -14mm 0 -14mm;
+  }
+  .cv-mat {
+    background: #14110d;
+    padding: 4.5mm 14mm;
+    border-top: 0.7mm solid var(--gold);
+    border-bottom: 0.7mm solid var(--gold);
+  }
+  .cv-frame {
+    border: 0.45mm solid rgba(176, 141, 60, 0.88);
+    padding: 1.2mm;
     width: 100%;
     height: 82mm;
-    object-fit: contain;
+    overflow: hidden;
+    background: #1c1917;
+  }
+  .cv-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     display: block;
-    margin: 0 auto;
-    background: #f8fafc;
   }
-  .cover-hero-caption {
+  .cv-plate figcaption {
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    font-size: 8.4pt;
+    line-height: 1.38;
+    color: #374151;
+    margin-top: 2mm;
+    padding: 0 14mm;
+  }
+  .cv-enq {
+    flex-shrink: 0;
+    margin-top: 4mm;
+    background: linear-gradient(90deg, var(--accent-soft) 0%, #fcfbf8 100%);
+    border-left: 1.8mm solid var(--accent);
+    border-top: 0.5pt solid var(--gold);
+    border-bottom: 0.5pt solid var(--gold);
+    border-radius: 0 1.4mm 1.4mm 0;
+    padding: 3mm 4.5mm;
+  }
+  .cv-enq-k {
+    display: block;
     font-size: 7.8pt;
-    color: #475569;
-    margin-top: 1.8mm;
-  }
-  .cover-formula-box {
-    border: 1.2pt solid #4c1d95;
-    background: #f5f3ff;
-    border-radius: 2mm;
-    padding: 3.5mm 4mm;
-    margin-bottom: 4mm;
-  }
-  .cover-formula-box h3 {
-    margin: 0 0 1.5mm 0;
-    font-size: 9.5pt;
-    color: #2e1065;
+    font-weight: 800;
+    letter-spacing: 1.7px;
     text-transform: uppercase;
-    letter-spacing: 0.04em;
+    color: var(--accent);
+    margin-bottom: 1.2mm;
   }
-  .cover-formula-box p {
+  .cv-enq p {
     margin: 0;
     font-size: 8.8pt;
-    line-height: 1.42;
-    color: #1e293b;
+    line-height: 1.44;
+    color: #111827;
   }
-  .cover-toc {
+  .cv-toc-wrap {
+    flex-shrink: 0;
+    margin-top: 4mm;
+  }
+  .cv-toc-k {
+    font-size: 7.4pt;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.6mm;
+  }
+  .cv-toc-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2mm 4mm;
-    font-size: 8.3pt;
-    border-top: 1pt solid #ddd6fe;
-    border-bottom: 1pt solid #ddd6fe;
-    padding: 2.5mm 0;
-    margin-bottom: 4mm;
+    gap: 1.4mm 6mm;
   }
-  .cover-nameplate {
-    margin-top: auto;
-    border: 1.2pt solid #1e1b4b;
-    border-radius: 2mm;
-    padding: 3mm 4mm;
-    background: #ffffff;
-    display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr;
-    gap: 3mm;
-    font-size: 8.5pt;
+  .cv-toc-row {
+    display: flex;
+    align-items: baseline;
+    gap: 2mm;
+    font-size: 8.4pt;
+    line-height: 1.32;
+    color: #1f2937;
+    border-bottom: 0.5pt dotted #cbd5e1;
+    padding-bottom: 1mm;
+  }
+  .cv-toc-row b {
+    color: var(--accent);
+    font-weight: 800;
+    min-width: 5.5mm;
+  }
+  .cv-toc-row i {
+    margin-left: auto;
+    font-style: normal;
+    font-size: 7.4pt;
     font-weight: 700;
+    color: #6b7280;
   }
-  .line {
-    display: inline-block;
-    border-bottom: 0.8pt solid #000000;
-    min-width: 26mm;
-    height: 3.5mm;
+  .cv-stats {
+    flex-shrink: 0;
+    margin-top: 4mm;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 0.6pt solid #d1d5db;
+    border-bottom: 0.6pt solid #d1d5db;
+  }
+  .cv-stat {
+    padding: 2.3mm 2.5mm;
+    border-right: 0.6pt solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .cv-stat:last-child {
+    border-right: 0;
+  }
+  .cv-stat b {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 14.5pt;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1.05;
+  }
+  .cv-stat span {
+    font-size: 7.1pt;
+    font-weight: 700;
+    color: #4b5563;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-top: 0.9mm;
+  }
+  .cv-name {
+    flex-shrink: 0;
+    margin-top: auto;
+    display: grid;
+    grid-template-columns: 2fr 1.1fr 1.1fr;
+    gap: 5mm;
+    padding: 4.5mm 0 4.5mm 0;
+  }
+  .cv-field {
+    display: flex;
+    align-items: flex-end;
+    gap: 2mm;
+    font-size: 8.8pt;
+    font-weight: 700;
+    color: #1f2937;
+  }
+  .cv-field .line {
+    flex: 1;
+    border-bottom: 0.9pt solid #111827;
+    height: 5.5mm;
+    min-width: 0;
+  }
+  .cv-foot {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 4.5mm;
+    padding: 3.6mm 14mm 5.2mm 14mm;
+    border-top: 0.6pt solid #d1d5db;
+    background: #fcfbf9;
+  }
+  .cv-qr {
+    width: 18.5mm;
+    height: 18.5mm;
+    flex-shrink: 0;
+    border: 0.5pt solid #d1d5db;
+    padding: 0.8mm;
+    background: #ffffff;
+  }
+  .cv-qr img {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .cv-foot-txt {
+    flex: 1;
+  }
+  .cv-issued {
+    font-size: 8.6pt;
+    font-weight: 700;
+    color: #111827;
+  }
+  .school-brand-target {
+    font-weight: 800;
+    color: var(--accent);
+  }
+  .cv-url {
+    font-size: 7.6pt;
+    color: #4b5563;
+    margin-top: 0.8mm;
+    line-height: 1.35;
+  }
+  .cv-ed {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 8pt;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    color: var(--gold);
+    white-space: nowrap;
   }
 
   /* Pages 2–8: Pure #000000 Monochrome Photocopier Interior */
@@ -412,61 +692,108 @@ function generateBookletHtml(site) {
 
   .wagoll-print-box {
     border: 1pt solid #000000;
-    padding: 2.8mm 3.2mm;
-    margin-top: 2.5mm;
-    font-size: 8.2pt;
-    line-height: 1.42;
+    padding: 2.4mm 3mm;
+    margin-top: 2.2mm;
+    font-size: 7.9pt;
+    line-height: 1.38;
+  }
+  .trap-print-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5mm;
+    margin-top: 2.2mm;
+  }
+  .trap-print-col {
+    border: 0.9pt solid #000000;
+    padding: 2.2mm 2.6mm;
+    font-size: 7.7pt;
+    line-height: 1.34;
+  }
+  .trap-print-col.is-upgrade {
+    border-width: 1.3pt;
+    background: #f8fafc;
   }
 </style>
 </head>
 <body>
 
-  <!-- PAGE 1: MASTER COVER (COLOUR) -->
+  <!-- PAGE 1: HISTORYSTEP MUSEUM-PUBLISHER BOOK-JACKET COVER -->
   <section class="a4-page cover-page" data-department-name="The History Department">
-    <div class="cover-masthead">
-      <div class="cover-brand">HistoryStep &bull; <span class="school-brand-target">The History Department</span></div>
-      <div class="cover-year-pill">AQA ${esc(examYear)} SITE BOOKLET</div>
+    <div class="cv-mast">
+      <div class="cv-mast-in">
+        <div class="cv-brand">HISTORYSTEP</div>
+        <div class="cv-series">AQA ${esc(examYear)} EXAM EDITION &middot; PAPER 2B</div>
+      </div>
     </div>
 
-    <div class="cover-title-block">
-      <div class="cover-kicker">${esc(paperCode)} &bull; 10% of Total GCSE</div>
-      <h1 class="cover-title">${esc(siteTitle)}</h1>
-      <p class="cover-summary">${esc(site.summary || '')}</p>
+    <div class="cv-body">
+      <div class="cv-top">
+        <div class="cv-eyebrow">${esc(coverCfg.courseLabel)}</div>
+        <h1 class="cv-title">${esc(coverCfg.displayTitle)}</h1>
+        <div class="cv-sub">
+          <span class="cv-subtitle">${esc(coverCfg.subtitle)}</span>
+          <span class="cv-placedate">&bull; ${esc(coverCfg.placeDate)}</span>
+        </div>
+      </div>
+
+      <figure class="cv-plate">
+        <div class="cv-mat">
+          <div class="cv-frame">
+            ${
+              coverPlateImg
+                ? `<img src="${coverPlateImg}" alt="${esc(coverCfg.displayTitle)}" style="object-position:${esc(coverCfg.coverPos || 'center center')};" />`
+                : `<div style="height:100%;display:flex;align-items:center;justify-content:center;color:#f3e6c4;font-weight:700;">Archival Site Plate: ${esc(coverCfg.displayTitle)}</div>`
+            }
+          </div>
+        </div>
+        <figcaption>${esc(coverCfg.coverCaption)}</figcaption>
+      </figure>
+
+      <div class="cv-enq">
+        <span class="cv-enq-k">Question 4 Strategy &middot; Beat the Tour-Guide Trap</span>
+        <p>
+          Describing physical details alone caps answers in Level 1&ndash;2. To hit <strong>Level 4 (13&ndash;16 marks)</strong>, link every feature of <em>${esc(coverCfg.displayTitle)}</em> directly to wider period themes
+          ${unitId === 'aqa_norman_england' ? '(conquest &amp; control, feudalism, law, or Church reform)' : '(court politics, religion, wealth, poverty, or defence)'}, weigh the named factor against two alternatives, and write a sustained verdict.
+        </p>
+      </div>
+
+      <div class="cv-toc-wrap">
+        <div class="cv-toc-k">Inside This 8-Page Study &amp; Exam Booklet</div>
+        <div class="cv-toc-grid">
+          <div class="cv-toc-row"><b>01</b><span>Visual Site Evidence &amp; Key</span><i>p. 2</i></div>
+          <div class="cv-toc-row"><b>05</b><span>Timed 16-Mark Q4 Writing Sheet</span><i>p. 6</i></div>
+          <div class="cv-toc-row"><b>02</b><span>The 5-Lens AQA Spec Matrix</span><i>p. 3</i></div>
+          <div class="cv-toc-row"><b>06</b><span>Alternative Exam Angles &amp; Check</span><i>p. 7</i></div>
+          <div class="cv-toc-row"><b>03</b><span>Feature &rarr; Big Picture Drill</span><i>p. 4</i></div>
+          <div class="cv-toc-row"><b>07</b><span>Mark Scheme &amp; L2&rarr;L4 Upgrade</span><i>p. 8</i></div>
+          <div class="cv-toc-row"><b>04</b><span>Q4 Planning Grid &amp; Opening</span><i>p. 5</i></div>
+          <div class="cv-toc-row"><b>08</b><span>British Historian Audio Guide</span><i>QR</i></div>
+        </div>
+      </div>
+
+      <div class="cv-stats">
+        <div class="cv-stat"><b>16 Marks</b><span>Paper 2B Q4 (0 SPaG)</span></div>
+        <div class="cv-stat"><b>10%</b><span>Of Total GCSE</span></div>
+        <div class="cv-stat"><b>All 7</b><span>AQA Spec Criteria</span></div>
+        <div class="cv-stat"><b>8 Pages</b><span>Print + Audio Guide</span></div>
+      </div>
+
+      <div class="cv-name">
+        <div class="cv-field"><span>Name:</span><span class="line"></span></div>
+        <div class="cv-field"><span>Class:</span><span class="line"></span></div>
+        <div class="cv-field"><span>Target:</span><span class="line"></span></div>
+      </div>
     </div>
 
-    <div class="cover-hero-box">
-      ${
-        heroImg
-          ? `<img class="cover-hero-img" src="${heroImg}" alt="${esc(siteTitle)}" />`
-          : `<div style="height:76mm;display:flex;align-items:center;justify-content:center;color:#4c1d95;font-weight:700;">Archival Site Plate: ${esc(siteTitle)}</div>`
-      }
-      <div class="cover-hero-caption">${esc(site.visual?.caption || `${siteTitle} — Specified AQA Historic Environment (${examYear})`)}</div>
-    </div>
-
-    <div class="cover-formula-box">
-      <h3>Beat the Tour-Guide Trap: The 16-Mark Q4 Rule</h3>
-      <p>
-        Question 4 is worth <strong>16 marks (0 SPaG · 25 minutes)</strong>. Describing physical features alone caps you in Level 1–2.
-        To reach <strong>Level 4 (13–16 marks)</strong>, link every physical detail of <em>${esc(siteTitle)}</em> directly to wider historical context
-        ${unitId === 'aqa_norman_england' ? '(conquest &amp; control, feudalism &amp; law, society, or Church &amp; monasticism)' : '(politics, religion, wealth, poverty, or warfare)'}, weigh the named factor against at least two other factors shown by the site, and write a sustained final judgement.
-      </p>
-    </div>
-
-    <div class="cover-toc">
-      <div><strong>Page 2:</strong> Visual Site Plan &amp; Feature Key</div>
-      <div><strong>Page 6:</strong> Timed 16-Mark Q4 Writing Sheet</div>
-      <div><strong>Page 3:</strong> The 5-Lens AQA Spec Breakdown</div>
-      <div><strong>Page 7:</strong> Extra Exam Statements &amp; Self-Check</div>
-      <div><strong>Page 4:</strong> Feature &rarr; Big Picture Linker Drill</div>
-      <div><strong>Page 8:</strong> Mark Scheme &amp; Level 4 WAGOLL</div>
-      <div><strong>Page 5:</strong> Q4 Essay Plan &amp; Opening Paragraph</div>
-      <div><strong>Digital Studio:</strong> Guided Audio Tour &amp; 5 Seals</div>
-    </div>
-
-    <div class="cover-nameplate">
-      <div>Name: <span class="line"></span></div>
-      <div>Class: <span class="line"></span></div>
-      <div>Exam Year: <strong>${esc(examYear)}</strong></div>
+    <div class="cv-foot">
+      <div class="cv-qr">
+        <img src="${qrDataUri}" alt="QR code to Studio Audio Guide" />
+      </div>
+      <div class="cv-foot-txt">
+        <div class="cv-issued">Issued by <span class="school-brand-target">The History Department</span> &bull; Independent Practice Pack</div>
+        <div class="cv-url">Scan with any phone or tablet for the <strong>Full British Historian Audio Guide</strong>, clickable site pins &amp; 16-mark Essay Sandbox.</div>
+      </div>
+      <div class="cv-ed">${esc(examYear)} EDITION</div>
     </div>
   </section>
 
@@ -774,23 +1101,38 @@ function generateBookletHtml(site) {
     </table>
 
     <div class="wagoll-print-box">
-      <div style="font-size:8.4pt;font-weight:800;text-transform:uppercase;margin-bottom:1.5mm;">
+      <div style="font-size:8pt;font-weight:800;text-transform:uppercase;margin-bottom:1.2mm;">
         Level 4 Sustained Judgement Model (Statement 1)
       </div>
       <p style="margin:0;">${esc(primaryStmt.modelJudgement || 'A top-level conclusion explicitly weighs the named factor against alternative factors revealed by the site, demonstrating how specific physical evidence illuminates wider historical priorities of the period.')}</p>
     </div>
 
     ${
-      altStatements[0]?.modelJudgement
+      site.trap_vs_upgrade
         ? `
+      <div class="trap-print-grid">
+        <div class="trap-print-col">
+          <div style="font-size:7.6pt;font-weight:800;text-transform:uppercase;margin-bottom:1mm;">&#9888; ${esc(site.trap_vs_upgrade.level2Title || 'The Tour-Guide Trap (Level 2)')}</div>
+          <p style="margin:0 0 1.2mm 0;">${esc(site.trap_vs_upgrade.level2Paragraph)}</p>
+          <div style="font-size:7.4pt;border-top:0.6pt dashed #000000;padding-top:1mm;"><strong>Why capped:</strong> ${esc(site.trap_vs_upgrade.level2WhyCapped)}</div>
+        </div>
+        <div class="trap-print-col is-upgrade">
+          <div style="font-size:7.6pt;font-weight:800;text-transform:uppercase;margin-bottom:1mm;">&#10003; ${esc(site.trap_vs_upgrade.level4Title || 'Level 4 Analytical Upgrade')}</div>
+          <p style="margin:0 0 1.2mm 0;">${esc(site.trap_vs_upgrade.level4Paragraph)}</p>
+          <div style="font-size:7.4pt;border-top:0.6pt dashed #000000;padding-top:1mm;"><strong>Why Level 4:</strong> ${esc(site.trap_vs_upgrade.level4WhyTopBand)}</div>
+        </div>
+      </div>
+    `
+        : altStatements[0]?.modelJudgement
+          ? `
       <div class="wagoll-print-box">
-        <div style="font-size:8.4pt;font-weight:800;text-transform:uppercase;margin-bottom:1.5mm;">
+        <div style="font-size:8pt;font-weight:800;text-transform:uppercase;margin-bottom:1.2mm;">
           Level 4 Sustained Judgement Model (Statement 2)
         </div>
         <p style="margin:0;">${esc(altStatements[0].modelJudgement)}</p>
       </div>
     `
-        : ''
+          : ''
     }
 
     <div class="page-footer">
@@ -823,7 +1165,7 @@ async function compileSitePack(siteId, browser) {
   }
   const site = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
   const unitId = site.unitId || 'aqa_elizabethan_england';
-  const html = generateBookletHtml(site);
+  const html = await generateBookletHtml(site);
 
   const unitHtmlDir = path.join(ROOT, 'units', unitId, 'site_packs');
   const publicHtmlDir = path.join(ROOT, 'public', 'units', unitId, 'site_packs');
