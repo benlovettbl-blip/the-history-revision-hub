@@ -91,21 +91,33 @@
 
     /* 2. STORY SHELL: LEFT/RIGHT ON 16:9 DESKTOP • TOP/BOTTOM ON PORTRAIT MOBILE */
     .story-shell {
-      position: fixed; inset: 0;
+      position: fixed; inset: 0; width: 100%; max-width: 100vw; overflow-x: hidden;
       display: grid;
       grid-template-rows: auto minmax(0, 1fr) auto auto;
-      background: #050811;
-      padding: 10px 20px 14px;
-      gap: 10px;
+      background: radial-gradient(circle at 18% 12%, #0f1b38 0%, #050811 66%);
+      padding: 10px 18px 12px;
+      gap: 9px;
     }
     body[data-view="cover"] .story-shell,
     body[data-view="sheet"] .story-shell { display: none; }
 
     .story-topbar {
-      max-width: 1320px; width: 100%; margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      max-width: 1340px; width: 100%; min-width: 0; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
     .tb-group { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .brand-step-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #050811; border-radius: 999px; padding: 5px 12px;
+      font-size: 11px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .now-chapter-pill {
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #7dd3fc; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px;
+    }
     .tb-btn {
       background: rgba(15, 23, 42, 0.8); color: #cbd5e1;
       border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px;
@@ -119,19 +131,19 @@
     }
 
     .vertical-split-workspace {
-      max-width: 1320px; width: 100%; height: 100%; min-height: 0; margin: 0 auto;
+      max-width: 1340px; width: 100%; height: 100%; min-height: 0; min-width: 0; margin: 0 auto;
       display: grid;
-      grid-template-columns: 0.94fr 1.06fr;
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
       grid-template-rows: minmax(0, 1fr);
-      gap: 16px;
+      gap: 15px;
     }
 
     .top-visual-half {
       background: radial-gradient(circle at 50% 30%, #132246 0%, #090e1c 78%);
       border: 1.5px solid #1e293b; border-radius: 16px;
-      padding: clamp(14px, 2vh, 22px) clamp(16px, 2.1vw, 26px);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
-      min-height: 0; overflow: hidden; position: relative;
+      padding: clamp(12px, 1.9vh, 20px) clamp(14px, 2vw, 24px);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      min-height: 0; min-width: 0; overflow: hidden; position: relative;
     }
     .tv-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-shrink: 0; }
     .k-badge {
@@ -148,19 +160,30 @@
     }
 
     .big-num {
-      font-size: clamp(42px, 6.6vh, 74px); font-weight: 900; line-height: 0.96;
-      letter-spacing: -0.03em; font-variant-numeric: tabular-nums;
+      font-size: clamp(36px, 6.2vh, 68px); font-weight: 900; line-height: 0.96;
+      letter-spacing: -0.03em; font-variant-numeric: tabular-nums; max-width: 100%; overflow-wrap: break-word;
     }
+    .big-num.clash-num { font-size: clamp(24px, 4.2vh, 44px); line-height: 1.08; }
     .k-step-reveal {
-      opacity: 0.22; transform: translateY(5px);
-      transition: opacity 0.45s ease, transform 0.45s ease;
+      opacity: 0; transform: translateY(10px);
+      transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .k-step-reveal.is-lit { opacity: 1; transform: translateY(0); }
 
     .sg-stack {
       display: flex; flex-direction: column; align-items: stretch; justify-content: center;
-      gap: clamp(12px, 2vh, 20px); width: 100%; max-width: 100%; transform-origin: center center;
+      gap: clamp(10px, 1.8vh, 18px); width: 100%; max-width: 100%; transform-origin: center center;
     }
+    .sg-verdict-stack { gap: clamp(7px, 1.2vh, 11px); }
+    .verdict-exam-anchor {
+      background: rgba(15, 23, 42, 0.92); border: 1.5px solid rgba(251, 191, 36, 0.48);
+      border-radius: 12px; padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; text-align: left;
+    }
+    .vea-row { display: flex; align-items: baseline; gap: 8px; font-size: 12px; line-height: 1.32; color: #e2e8f0; }
+    .vea-pill { font-size: 9.5px; font-weight: 900; letter-spacing: 0.05em; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; }
+    .vea-pill.gold { background: #f59e0b; color: #050811; }
+    .vea-pill.sky { background: #0284c7; color: #ffffff; }
+    .vea-txt { font-weight: 600; }
     .sg-card {
       border-radius: 14px; padding: clamp(14px, 2.1vh, 22px) clamp(16px, 2vw, 24px);
       text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px;
@@ -280,11 +303,22 @@
     }
 
     .hrh-cinema-matte {
-      height: 58px; overflow: hidden; padding: 2px 20px;
+      min-height: 44px; overflow: hidden; padding: 2px 20px;
       display: flex; align-items: center; justify-content: center; text-align: center;
-      transition: opacity 0.18s ease;
     }
-    body.cc-off .hrh-cinema-matte { visibility: hidden; opacity: 0; pointer-events: none; }
+    body.cc-off .hrh-cinema-matte { display: none; }
+    .cinema-bottom-dock { max-width: 1340px; width: 100%; margin: 0 auto; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+    .scrubber-row { width: 100%; display: flex; align-items: center; gap: 10px; }
+    .scrub-track { flex: 1; height: 7px; background: rgba(148, 163, 184, 0.22); border-radius: 999px; position: relative; cursor: pointer; overflow: hidden; }
+    .scrub-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #f59e0b, #38bdf8); border-radius: 999px; transition: width 0.12s linear; }
+    .scrub-meta { font-size: 11px; font-weight: 800; color: #94a3b8; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .upnext-banner {
+      display: none; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      width: 100%; max-width: 780px; background: rgba(15, 23, 42, 0.96);
+      border: 1.5px solid #38bdf8; border-radius: 999px; padding: 5px 12px;
+      font-size: 12px; font-weight: 700; color: #e2e8f0; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+    }
+    .upnext-banner.is-visible { display: flex; }
     .hrh-cinema-caption {
       max-width: min(880px, 94vw);
       font-size: clamp(0.92rem, 1.28vw, 1.04rem); line-height: 1.42; color: #f1f5f9;
@@ -425,17 +459,20 @@
       .edexcel-source-card { max-height: none; }
       .edexcel-photo-stage { height: min(36vh, 260px); }
       .story-shell { padding: 8px 10px 10px; gap: 7px; }
-      .tb-title { display: none; }
+      .tb-title, .now-chapter-pill { display: none; }
       .vertical-split-workspace {
-        grid-template-columns: 1fr;
-        grid-template-rows: 0.92fr 1.08fr;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 0.92fr) minmax(0, 1.08fr);
         gap: 8px;
       }
       .top-visual-half { padding: 7px 10px 8px; gap: 4px; }
       .k-badge { font-size: 10px; padding: 3px 9px; }
       .k-date { font-size: 10px; padding: 3px 9px; }
       .tv-canvas { overflow: hidden; justify-content: center; }
-      .big-num { font-size: clamp(26px, 4.2vh, 38px); }
+      .big-num { font-size: clamp(22px, 4vh, 36px); }
+      .big-num.clash-num { font-size: clamp(19px, 5vw, 26px); }
+      .verdict-exam-anchor { padding: 5px 8px; gap: 3px; }
+      .vea-row { font-size: 10px; }
       .sg-stack { gap: 4px; }
       .sg-card { padding: 7px 10px; border-radius: 11px; gap: 2px; }
       .sg-kicker { font-size: 9.5px; }
@@ -517,11 +554,13 @@
   <main class="story-shell">
     <header class="story-topbar">
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('cover')">← Cover</button>
+        <span class="brand-step-pill">HistoryStep • Step 3 of 11</span>
         <span class="tb-title">Rights Lost (1933–1938) (1933 – 1938)</span>
+        <span class="now-chapter-pill" id="now-chapter">Now: 1. Everyday Warsaw</span>
       </div>
       <div class="tb-group">
-        <button type="button" class="tb-btn" onclick="switchView('sheet', false)">4-Card Sheet</button>
+        <button type="button" class="tb-btn" onclick="switchView('cover')">Cover</button>
+        <button type="button" class="tb-btn" onclick="switchView('sheet')">1-Page Summary</button>
         <a class="tb-btn" href="/?unit=ks2_ww2" onclick="return returnToLesson(event)">Back to Lesson</a>
       </div>
     </header>
@@ -556,46 +595,66 @@
 
     <div class="hrh-cinema-loupe" id="cinema-loupe"></div>
 
-    <div class="hrh-cinema-bar-wrap">
-      <div class="hrh-cinema-bar">
-        <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
-          <span id="play-label">▶ Play</span>
-        </button>
-
-        <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
-
-        <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
-        <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
-        <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+    <div class="cinema-bottom-dock">
+      <div class="upnext-banner" id="upnext-bar">
+        <span id="upnext-text">Up Next: Step 4</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ Quick Check First</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('next')">▶ Play Now</button>
+          <button type="button" class="ec-btn" onclick="sendHostCmd('cancel-upnext')">Cancel</button>
+        </div>
       </div>
 
-      <div class="end-choice-pills" id="end-choices">
-        <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
-        <button type="button" class="ec-btn" onclick="switchView('sheet', true)">🧠 Fill the Blanks</button>
-        <a class="ec-btn" href="/?unit=ks2_ww2" onclick="return returnToLesson(event)">✍️ Full Lesson</a>
+      <div class="scrubber-row">
+        <div class="scrub-track" id="scrub-track" title="Click anywhere to seek">
+          <div class="scrub-fill" id="scrub-fill"></div>
+        </div>
+        <span class="scrub-meta" id="scrub-meta">0:00 / 1:29</span>
+      </div>
+
+      <div class="hrh-cinema-bar-wrap">
+        <div class="hrh-cinema-bar">
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" id="btn-play" onclick="startOrToggle()" title="Play / Pause (Space)">
+            <span id="play-label">▶ Play Step 3</span>
+          </button>
+
+          <div class="hrh-beat-dots" id="beat-dots" role="tablist" aria-label="Story moments"></div>
+
+          <button type="button" class="hrh-cbtn" id="btn-cc" onclick="toggleCc()" title="Toggle Subtitles (C)">CC</button>
+          <button type="button" class="hrh-cbtn" id="btn-speed" onclick="cycleSpeed()" title="Playback speed">1.0×</button>
+          <button type="button" class="hrh-cbtn" id="btn-loupe" onclick="toggleLoupe()" title="Zoom on Photograph">🔍 Zoom Photo</button>
+        </div>
+
+        <div class="end-choice-pills" id="end-choices">
+          <button type="button" class="ec-btn rec" onclick="openQuickCheck()">⚡ 60s Quick Check</button>
+          <button type="button" class="ec-btn" id="btn-next-step" style="display:none;" onclick="goNextStep()">▶ Next Step (Step 4)</button>
+          <button type="button" class="ec-btn" id="btn-try-exam" onclick="openStepExamQuestion(event)">✍️ Full Lesson</button>
+        </div>
       </div>
     </div>
   </main>
 
-  <section class="overview-wrap" aria-label="4-Card Revision Sheet">
+  <section class="overview-wrap" aria-label="4-Card Revision Summary">
     <div class="mat-container" id="visual-story-sheet">
       <header class="mat-hdr">
-        <div>
-          <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">KS2: World War II &amp; The Home Front (1933–1945) • KS2 • Enquiry 3 (1933 – 1938)</div>
-          <h2>How Were Everyday Rights Taken Away from Jewish Children After 1933?</h2>
+        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+          <div style="background:#ffffff;padding:3px;border-radius:6px;display:flex;flex-direction:column;align-items:center;flex-shrink:0;" title="Scan for Step 3 Audio"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="46" height="46" shape-rendering="crispEdges" aria-label="QR code for step audio"><rect width="41" height="41" fill="#ffffff"/><g fill="#0f172a"><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="5" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="15" y="2" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="30" y="2" width="1" height="1"/><rect x="32" y="2" width="1" height="1"/><rect x="33" y="2" width="1" height="1"/><rect x="34" y="2" width="1" height="1"/><rect x="35" y="2" width="1" height="1"/><rect x="36" y="2" width="1" height="1"/><rect x="37" y="2" width="1" height="1"/><rect x="38" y="2" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="11" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="19" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="22" y="3" width="1" height="1"/><rect x="25" y="3" width="1" height="1"/><rect x="26" y="3" width="1" height="1"/><rect x="27" y="3" width="1" height="1"/><rect x="29" y="3" width="1" height="1"/><rect x="30" y="3" width="1" height="1"/><rect x="32" y="3" width="1" height="1"/><rect x="38" y="3" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="5" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="8" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="13" y="4" width="1" height="1"/><rect x="17" y="4" width="1" height="1"/><rect x="23" y="4" width="1" height="1"/><rect x="24" y="4" width="1" height="1"/><rect x="25" y="4" width="1" height="1"/><rect x="28" y="4" width="1" height="1"/><rect x="29" y="4" width="1" height="1"/><rect x="32" y="4" width="1" height="1"/><rect x="34" y="4" width="1" height="1"/><rect x="35" y="4" width="1" height="1"/><rect x="36" y="4" width="1" height="1"/><rect x="38" y="4" width="1" height="1"/><rect x="2" y="5" width="1" height="1"/><rect x="4" y="5" width="1" height="1"/><rect x="5" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="16" y="5" width="1" height="1"/><rect x="17" y="5" width="1" height="1"/><rect x="18" y="5" width="1" height="1"/><rect x="19" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="22" y="5" width="1" height="1"/><rect x="25" y="5" width="1" height="1"/><rect x="26" y="5" width="1" height="1"/><rect x="27" y="5" width="1" height="1"/><rect x="28" y="5" width="1" height="1"/><rect x="30" y="5" width="1" height="1"/><rect x="32" y="5" width="1" height="1"/><rect x="34" y="5" width="1" height="1"/><rect x="35" y="5" width="1" height="1"/><rect x="36" y="5" width="1" height="1"/><rect x="38" y="5" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="6" width="1" height="1"/><rect x="13" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="19" y="6" width="1" height="1"/><rect x="21" y="6" width="1" height="1"/><rect x="22" y="6" width="1" height="1"/><rect x="23" y="6" width="1" height="1"/><rect x="25" y="6" width="1" height="1"/><rect x="28" y="6" width="1" height="1"/><rect x="30" y="6" width="1" height="1"/><rect x="32" y="6" width="1" height="1"/><rect x="34" y="6" width="1" height="1"/><rect x="35" y="6" width="1" height="1"/><rect x="36" y="6" width="1" height="1"/><rect x="38" y="6" width="1" height="1"/><rect x="2" y="7" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="12" y="7" width="1" height="1"/><rect x="16" y="7" width="1" height="1"/><rect x="17" y="7" width="1" height="1"/><rect x="18" y="7" width="1" height="1"/><rect x="19" y="7" width="1" height="1"/><rect x="22" y="7" width="1" height="1"/><rect x="23" y="7" width="1" height="1"/><rect x="27" y="7" width="1" height="1"/><rect x="29" y="7" width="1" height="1"/><rect x="30" y="7" width="1" height="1"/><rect x="32" y="7" width="1" height="1"/><rect x="38" y="7" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="8" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="14" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="20" y="8" width="1" height="1"/><rect x="22" y="8" width="1" height="1"/><rect x="24" y="8" width="1" height="1"/><rect x="26" y="8" width="1" height="1"/><rect x="28" y="8" width="1" height="1"/><rect x="30" y="8" width="1" height="1"/><rect x="32" y="8" width="1" height="1"/><rect x="33" y="8" width="1" height="1"/><rect x="34" y="8" width="1" height="1"/><rect x="35" y="8" width="1" height="1"/><rect x="36" y="8" width="1" height="1"/><rect x="37" y="8" width="1" height="1"/><rect x="38" y="8" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="19" y="9" width="1" height="1"/><rect x="20" y="9" width="1" height="1"/><rect x="21" y="9" width="1" height="1"/><rect x="23" y="9" width="1" height="1"/><rect x="24" y="9" width="1" height="1"/><rect x="28" y="9" width="1" height="1"/><rect x="29" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="4" y="10" width="1" height="1"/><rect x="5" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="12" y="10" width="1" height="1"/><rect x="16" y="10" width="1" height="1"/><rect x="18" y="10" width="1" height="1"/><rect x="21" y="10" width="1" height="1"/><rect x="23" y="10" width="1" height="1"/><rect x="26" y="10" width="1" height="1"/><rect x="27" y="10" width="1" height="1"/><rect x="28" y="10" width="1" height="1"/><rect x="32" y="10" width="1" height="1"/><rect x="33" y="10" width="1" height="1"/><rect x="34" y="10" width="1" height="1"/><rect x="35" y="10" width="1" height="1"/><rect x="36" y="10" width="1" height="1"/><rect x="2" y="11" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="6" y="11" width="1" height="1"/><rect x="7" y="11" width="1" height="1"/><rect x="10" y="11" width="1" height="1"/><rect x="12" y="11" width="1" height="1"/><rect x="13" y="11" width="1" height="1"/><rect x="16" y="11" width="1" height="1"/><rect x="17" y="11" width="1" height="1"/><rect x="20" y="11" width="1" height="1"/><rect x="22" y="11" width="1" height="1"/><rect x="24" y="11" width="1" height="1"/><rect x="26" y="11" width="1" height="1"/><rect x="30" y="11" width="1" height="1"/><rect x="31" y="11" width="1" height="1"/><rect x="33" y="11" width="1" height="1"/><rect x="36" y="11" width="1" height="1"/><rect x="37" y="11" width="1" height="1"/><rect x="4" y="12" width="1" height="1"/><rect x="5" y="12" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="8" y="12" width="1" height="1"/><rect x="9" y="12" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="14" y="12" width="1" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="17" y="12" width="1" height="1"/><rect x="18" y="12" width="1" height="1"/><rect x="19" y="12" width="1" height="1"/><rect x="20" y="12" width="1" height="1"/><rect x="21" y="12" width="1" height="1"/><rect x="24" y="12" width="1" height="1"/><rect x="28" y="12" width="1" height="1"/><rect x="29" y="12" width="1" height="1"/><rect x="30" y="12" width="1" height="1"/><rect x="33" y="12" width="1" height="1"/><rect x="34" y="12" width="1" height="1"/><rect x="36" y="12" width="1" height="1"/><rect x="37" y="12" width="1" height="1"/><rect x="38" y="12" width="1" height="1"/><rect x="2" y="13" width="1" height="1"/><rect x="5" y="13" width="1" height="1"/><rect x="9" y="13" width="1" height="1"/><rect x="14" y="13" width="1" height="1"/><rect x="17" y="13" width="1" height="1"/><rect x="20" y="13" width="1" height="1"/><rect x="21" y="13" width="1" height="1"/><rect x="22" y="13" width="1" height="1"/><rect x="23" y="13" width="1" height="1"/><rect x="24" y="13" width="1" height="1"/><rect x="26" y="13" width="1" height="1"/><rect x="29" y="13" width="1" height="1"/><rect x="30" y="13" width="1" height="1"/><rect x="32" y="13" width="1" height="1"/><rect x="33" y="13" width="1" height="1"/><rect x="34" y="13" width="1" height="1"/><rect x="38" y="13" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="11" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="16" y="14" width="1" height="1"/><rect x="17" y="14" width="1" height="1"/><rect x="21" y="14" width="1" height="1"/><rect x="25" y="14" width="1" height="1"/><rect x="27" y="14" width="1" height="1"/><rect x="28" y="14" width="1" height="1"/><rect x="29" y="14" width="1" height="1"/><rect x="30" y="14" width="1" height="1"/><rect x="31" y="14" width="1" height="1"/><rect x="32" y="14" width="1" height="1"/><rect x="34" y="14" width="1" height="1"/><rect x="35" y="14" width="1" height="1"/><rect x="36" y="14" width="1" height="1"/><rect x="37" y="14" width="1" height="1"/><rect x="38" y="14" width="1" height="1"/><rect x="2" y="15" width="1" height="1"/><rect x="3" y="15" width="1" height="1"/><rect x="4" y="15" width="1" height="1"/><rect x="5" y="15" width="1" height="1"/><rect x="11" y="15" width="1" height="1"/><rect x="13" y="15" width="1" height="1"/><rect x="14" y="15" width="1" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="21" y="15" width="1" height="1"/><rect x="22" y="15" width="1" height="1"/><rect x="24" y="15" width="1" height="1"/><rect x="25" y="15" width="1" height="1"/><rect x="27" y="15" width="1" height="1"/><rect x="30" y="15" width="1" height="1"/><rect x="33" y="15" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="5" y="16" width="1" height="1"/><rect x="7" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="10" y="16" width="1" height="1"/><rect x="13" y="16" width="1" height="1"/><rect x="14" y="16" width="1" height="1"/><rect x="15" y="16" width="1" height="1"/><rect x="17" y="16" width="1" height="1"/><rect x="20" y="16" width="1" height="1"/><rect x="22" y="16" width="1" height="1"/><rect x="24" y="16" width="1" height="1"/><rect x="26" y="16" width="1" height="1"/><rect x="27" y="16" width="1" height="1"/><rect x="29" y="16" width="1" height="1"/><rect x="32" y="16" width="1" height="1"/><rect x="33" y="16" width="1" height="1"/><rect x="34" y="16" width="1" height="1"/><rect x="35" y="16" width="1" height="1"/><rect x="37" y="16" width="1" height="1"/><rect x="38" y="16" width="1" height="1"/><rect x="2" y="17" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="5" y="17" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="7" y="17" width="1" height="1"/><rect x="9" y="17" width="1" height="1"/><rect x="10" y="17" width="1" height="1"/><rect x="11" y="17" width="1" height="1"/><rect x="15" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="22" y="17" width="1" height="1"/><rect x="25" y="17" width="1" height="1"/><rect x="28" y="17" width="1" height="1"/><rect x="32" y="17" width="1" height="1"/><rect x="33" y="17" width="1" height="1"/><rect x="34" y="17" width="1" height="1"/><rect x="37" y="17" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="7" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="12" y="18" width="1" height="1"/><rect x="13" y="18" width="1" height="1"/><rect x="16" y="18" width="1" height="1"/><rect x="20" y="18" width="1" height="1"/><rect x="21" y="18" width="1" height="1"/><rect x="22" y="18" width="1" height="1"/><rect x="23" y="18" width="1" height="1"/><rect x="24" y="18" width="1" height="1"/><rect x="25" y="18" width="1" height="1"/><rect x="28" y="18" width="1" height="1"/><rect x="29" y="18" width="1" height="1"/><rect x="30" y="18" width="1" height="1"/><rect x="31" y="18" width="1" height="1"/><rect x="32" y="18" width="1" height="1"/><rect x="34" y="18" width="1" height="1"/><rect x="36" y="18" width="1" height="1"/><rect x="38" y="18" width="1" height="1"/><rect x="2" y="19" width="1" height="1"/><rect x="4" y="19" width="1" height="1"/><rect x="5" y="19" width="1" height="1"/><rect x="6" y="19" width="1" height="1"/><rect x="7" y="19" width="1" height="1"/><rect x="10" y="19" width="1" height="1"/><rect x="13" y="19" width="1" height="1"/><rect x="14" y="19" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="17" y="19" width="1" height="1"/><rect x="18" y="19" width="1" height="1"/><rect x="19" y="19" width="1" height="1"/><rect x="25" y="19" width="1" height="1"/><rect x="28" y="19" width="1" height="1"/><rect x="30" y="19" width="1" height="1"/><rect x="33" y="19" width="1" height="1"/><rect x="36" y="19" width="1" height="1"/><rect x="37" y="19" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="7" y="20" width="1" height="1"/><rect x="8" y="20" width="1" height="1"/><rect x="9" y="20" width="1" height="1"/><rect x="11" y="20" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="15" y="20" width="1" height="1"/><rect x="16" y="20" width="1" height="1"/><rect x="19" y="20" width="1" height="1"/><rect x="22" y="20" width="1" height="1"/><rect x="24" y="20" width="1" height="1"/><rect x="26" y="20" width="1" height="1"/><rect x="28" y="20" width="1" height="1"/><rect x="29" y="20" width="1" height="1"/><rect x="30" y="20" width="1" height="1"/><rect x="34" y="20" width="1" height="1"/><rect x="35" y="20" width="1" height="1"/><rect x="36" y="20" width="1" height="1"/><rect x="37" y="20" width="1" height="1"/><rect x="38" y="20" width="1" height="1"/><rect x="2" y="21" width="1" height="1"/><rect x="3" y="21" width="1" height="1"/><rect x="5" y="21" width="1" height="1"/><rect x="9" y="21" width="1" height="1"/><rect x="13" y="21" width="1" height="1"/><rect x="14" y="21" width="1" height="1"/><rect x="18" y="21" width="1" height="1"/><rect x="23" y="21" width="1" height="1"/><rect x="24" y="21" width="1" height="1"/><rect x="25" y="21" width="1" height="1"/><rect x="26" y="21" width="1" height="1"/><rect x="28" y="21" width="1" height="1"/><rect x="29" y="21" width="1" height="1"/><rect x="31" y="21" width="1" height="1"/><rect x="32" y="21" width="1" height="1"/><rect x="33" y="21" width="1" height="1"/><rect x="35" y="21" width="1" height="1"/><rect x="38" y="21" width="1" height="1"/><rect x="2" y="22" width="1" height="1"/><rect x="3" y="22" width="1" height="1"/><rect x="4" y="22" width="1" height="1"/><rect x="5" y="22" width="1" height="1"/><rect x="6" y="22" width="1" height="1"/><rect x="7" y="22" width="1" height="1"/><rect x="8" y="22" width="1" height="1"/><rect x="11" y="22" width="1" height="1"/><rect x="12" y="22" width="1" height="1"/><rect x="13" y="22" width="1" height="1"/><rect x="16" y="22" width="1" height="1"/><rect x="19" y="22" width="1" height="1"/><rect x="22" y="22" width="1" height="1"/><rect x="24" y="22" width="1" height="1"/><rect x="26" y="22" width="1" height="1"/><rect x="27" y="22" width="1" height="1"/><rect x="28" y="22" width="1" height="1"/><rect x="29" y="22" width="1" height="1"/><rect x="30" y="22" width="1" height="1"/><rect x="31" y="22" width="1" height="1"/><rect x="32" y="22" width="1" height="1"/><rect x="34" y="22" width="1" height="1"/><rect x="36" y="22" width="1" height="1"/><rect x="2" y="23" width="1" height="1"/><rect x="6" y="23" width="1" height="1"/><rect x="10" y="23" width="1" height="1"/><rect x="11" y="23" width="1" height="1"/><rect x="12" y="23" width="1" height="1"/><rect x="13" y="23" width="1" height="1"/><rect x="15" y="23" width="1" height="1"/><rect x="18" y="23" width="1" height="1"/><rect x="19" y="23" width="1" height="1"/><rect x="21" y="23" width="1" height="1"/><rect x="23" y="23" width="1" height="1"/><rect x="24" y="23" width="1" height="1"/><rect x="25" y="23" width="1" height="1"/><rect x="26" y="23" width="1" height="1"/><rect x="27" y="23" width="1" height="1"/><rect x="28" y="23" width="1" height="1"/><rect x="30" y="23" width="1" height="1"/><rect x="31" y="23" width="1" height="1"/><rect x="35" y="23" width="1" height="1"/><rect x="37" y="23" width="1" height="1"/><rect x="3" y="24" width="1" height="1"/><rect x="8" y="24" width="1" height="1"/><rect x="10" y="24" width="1" height="1"/><rect x="12" y="24" width="1" height="1"/><rect x="13" y="24" width="1" height="1"/><rect x="14" y="24" width="1" height="1"/><rect x="17" y="24" width="1" height="1"/><rect x="19" y="24" width="1" height="1"/><rect x="23" y="24" width="1" height="1"/><rect x="27" y="24" width="1" height="1"/><rect x="28" y="24" width="1" height="1"/><rect x="29" y="24" width="1" height="1"/><rect x="30" y="24" width="1" height="1"/><rect x="31" y="24" width="1" height="1"/><rect x="32" y="24" width="1" height="1"/><rect x="33" y="24" width="1" height="1"/><rect x="34" y="24" width="1" height="1"/><rect x="35" y="24" width="1" height="1"/><rect x="37" y="24" width="1" height="1"/><rect x="38" y="24" width="1" height="1"/><rect x="3" y="25" width="1" height="1"/><rect x="7" y="25" width="1" height="1"/><rect x="9" y="25" width="1" height="1"/><rect x="14" y="25" width="1" height="1"/><rect x="15" y="25" width="1" height="1"/><rect x="18" y="25" width="1" height="1"/><rect x="19" y="25" width="1" height="1"/><rect x="20" y="25" width="1" height="1"/><rect x="22" y="25" width="1" height="1"/><rect x="23" y="25" width="1" height="1"/><rect x="24" y="25" width="1" height="1"/><rect x="25" y="25" width="1" height="1"/><rect x="28" y="25" width="1" height="1"/><rect x="30" y="25" width="1" height="1"/><rect x="31" y="25" width="1" height="1"/><rect x="32" y="25" width="1" height="1"/><rect x="33" y="25" width="1" height="1"/><rect x="34" y="25" width="1" height="1"/><rect x="37" y="25" width="1" height="1"/><rect x="2" y="26" width="1" height="1"/><rect x="3" y="26" width="1" height="1"/><rect x="5" y="26" width="1" height="1"/><rect x="6" y="26" width="1" height="1"/><rect x="8" y="26" width="1" height="1"/><rect x="9" y="26" width="1" height="1"/><rect x="10" y="26" width="1" height="1"/><rect x="11" y="26" width="1" height="1"/><rect x="13" y="26" width="1" height="1"/><rect x="14" y="26" width="1" height="1"/><rect x="15" y="26" width="1" height="1"/><rect x="16" y="26" width="1" height="1"/><rect x="17" y="26" width="1" height="1"/><rect x="18" y="26" width="1" height="1"/><rect x="23" y="26" width="1" height="1"/><rect x="25" y="26" width="1" height="1"/><rect x="27" y="26" width="1" height="1"/><rect x="28" y="26" width="1" height="1"/><rect x="30" y="26" width="1" height="1"/><rect x="31" y="26" width="1" height="1"/><rect x="32" y="26" width="1" height="1"/><rect x="34" y="26" width="1" height="1"/><rect x="36" y="26" width="1" height="1"/><rect x="38" y="26" width="1" height="1"/><rect x="2" y="27" width="1" height="1"/><rect x="3" y="27" width="1" height="1"/><rect x="4" y="27" width="1" height="1"/><rect x="7" y="27" width="1" height="1"/><rect x="9" y="27" width="1" height="1"/><rect x="13" y="27" width="1" height="1"/><rect x="14" y="27" width="1" height="1"/><rect x="15" y="27" width="1" height="1"/><rect x="16" y="27" width="1" height="1"/><rect x="17" y="27" width="1" height="1"/><rect x="20" y="27" width="1" height="1"/><rect x="22" y="27" width="1" height="1"/><rect x="23" y="27" width="1" height="1"/><rect x="24" y="27" width="1" height="1"/><rect x="25" y="27" width="1" height="1"/><rect x="28" y="27" width="1" height="1"/><rect x="30" y="27" width="1" height="1"/><rect x="36" y="27" width="1" height="1"/><rect x="2" y="28" width="1" height="1"/><rect x="4" y="28" width="1" height="1"/><rect x="5" y="28" width="1" height="1"/><rect x="6" y="28" width="1" height="1"/><rect x="7" y="28" width="1" height="1"/><rect x="8" y="28" width="1" height="1"/><rect x="9" y="28" width="1" height="1"/><rect x="10" y="28" width="1" height="1"/><rect x="11" y="28" width="1" height="1"/><rect x="12" y="28" width="1" height="1"/><rect x="13" y="28" width="1" height="1"/><rect x="15" y="28" width="1" height="1"/><rect x="17" y="28" width="1" height="1"/><rect x="18" y="28" width="1" height="1"/><rect x="19" y="28" width="1" height="1"/><rect x="21" y="28" width="1" height="1"/><rect x="23" y="28" width="1" height="1"/><rect x="24" y="28" width="1" height="1"/><rect x="29" y="28" width="1" height="1"/><rect x="30" y="28" width="1" height="1"/><rect x="32" y="28" width="1" height="1"/><rect x="33" y="28" width="1" height="1"/><rect x="34" y="28" width="1" height="1"/><rect x="37" y="28" width="1" height="1"/><rect x="38" y="28" width="1" height="1"/><rect x="2" y="29" width="1" height="1"/><rect x="5" y="29" width="1" height="1"/><rect x="10" y="29" width="1" height="1"/><rect x="12" y="29" width="1" height="1"/><rect x="13" y="29" width="1" height="1"/><rect x="14" y="29" width="1" height="1"/><rect x="16" y="29" width="1" height="1"/><rect x="17" y="29" width="1" height="1"/><rect x="21" y="29" width="1" height="1"/><rect x="22" y="29" width="1" height="1"/><rect x="23" y="29" width="1" height="1"/><rect x="24" y="29" width="1" height="1"/><rect x="25" y="29" width="1" height="1"/><rect x="29" y="29" width="1" height="1"/><rect x="30" y="29" width="1" height="1"/><rect x="31" y="29" width="1" height="1"/><rect x="35" y="29" width="1" height="1"/><rect x="2" y="30" width="1" height="1"/><rect x="7" y="30" width="1" height="1"/><rect x="8" y="30" width="1" height="1"/><rect x="10" y="30" width="1" height="1"/><rect x="11" y="30" width="1" height="1"/><rect x="12" y="30" width="1" height="1"/><rect x="17" y="30" width="1" height="1"/><rect x="19" y="30" width="1" height="1"/><rect x="21" y="30" width="1" height="1"/><rect x="22" y="30" width="1" height="1"/><rect x="24" y="30" width="1" height="1"/><rect x="25" y="30" width="1" height="1"/><rect x="26" y="30" width="1" height="1"/><rect x="27" y="30" width="1" height="1"/><rect x="30" y="30" width="1" height="1"/><rect x="31" y="30" width="1" height="1"/><rect x="32" y="30" width="1" height="1"/><rect x="33" y="30" width="1" height="1"/><rect x="34" y="30" width="1" height="1"/><rect x="36" y="30" width="1" height="1"/><rect x="38" y="30" width="1" height="1"/><rect x="10" y="31" width="1" height="1"/><rect x="11" y="31" width="1" height="1"/><rect x="12" y="31" width="1" height="1"/><rect x="13" y="31" width="1" height="1"/><rect x="15" y="31" width="1" height="1"/><rect x="16" y="31" width="1" height="1"/><rect x="21" y="31" width="1" height="1"/><rect x="22" y="31" width="1" height="1"/><rect x="25" y="31" width="1" height="1"/><rect x="29" y="31" width="1" height="1"/><rect x="30" y="31" width="1" height="1"/><rect x="34" y="31" width="1" height="1"/><rect x="35" y="31" width="1" height="1"/><rect x="37" y="31" width="1" height="1"/><rect x="2" y="32" width="1" height="1"/><rect x="3" y="32" width="1" height="1"/><rect x="4" y="32" width="1" height="1"/><rect x="5" y="32" width="1" height="1"/><rect x="6" y="32" width="1" height="1"/><rect x="7" y="32" width="1" height="1"/><rect x="8" y="32" width="1" height="1"/><rect x="11" y="32" width="1" height="1"/><rect x="12" y="32" width="1" height="1"/><rect x="13" y="32" width="1" height="1"/><rect x="14" y="32" width="1" height="1"/><rect x="15" y="32" width="1" height="1"/><rect x="17" y="32" width="1" height="1"/><rect x="20" y="32" width="1" height="1"/><rect x="22" y="32" width="1" height="1"/><rect x="24" y="32" width="1" height="1"/><rect x="27" y="32" width="1" height="1"/><rect x="30" y="32" width="1" height="1"/><rect x="32" y="32" width="1" height="1"/><rect x="34" y="32" width="1" height="1"/><rect x="36" y="32" width="1" height="1"/><rect x="37" y="32" width="1" height="1"/><rect x="38" y="32" width="1" height="1"/><rect x="2" y="33" width="1" height="1"/><rect x="8" y="33" width="1" height="1"/><rect x="10" y="33" width="1" height="1"/><rect x="11" y="33" width="1" height="1"/><rect x="13" y="33" width="1" height="1"/><rect x="14" y="33" width="1" height="1"/><rect x="16" y="33" width="1" height="1"/><rect x="25" y="33" width="1" height="1"/><rect x="26" y="33" width="1" height="1"/><rect x="28" y="33" width="1" height="1"/><rect x="30" y="33" width="1" height="1"/><rect x="34" y="33" width="1" height="1"/><rect x="35" y="33" width="1" height="1"/><rect x="37" y="33" width="1" height="1"/><rect x="38" y="33" width="1" height="1"/><rect x="2" y="34" width="1" height="1"/><rect x="4" y="34" width="1" height="1"/><rect x="5" y="34" width="1" height="1"/><rect x="6" y="34" width="1" height="1"/><rect x="8" y="34" width="1" height="1"/><rect x="10" y="34" width="1" height="1"/><rect x="11" y="34" width="1" height="1"/><rect x="12" y="34" width="1" height="1"/><rect x="13" y="34" width="1" height="1"/><rect x="14" y="34" width="1" height="1"/><rect x="15" y="34" width="1" height="1"/><rect x="17" y="34" width="1" height="1"/><rect x="20" y="34" width="1" height="1"/><rect x="21" y="34" width="1" height="1"/><rect x="22" y="34" width="1" height="1"/><rect x="23" y="34" width="1" height="1"/><rect x="24" y="34" width="1" height="1"/><rect x="26" y="34" width="1" height="1"/><rect x="27" y="34" width="1" height="1"/><rect x="28" y="34" width="1" height="1"/><rect x="29" y="34" width="1" height="1"/><rect x="30" y="34" width="1" height="1"/><rect x="31" y="34" width="1" height="1"/><rect x="32" y="34" width="1" height="1"/><rect x="33" y="34" width="1" height="1"/><rect x="34" y="34" width="1" height="1"/><rect x="36" y="34" width="1" height="1"/><rect x="37" y="34" width="1" height="1"/><rect x="38" y="34" width="1" height="1"/><rect x="2" y="35" width="1" height="1"/><rect x="4" y="35" width="1" height="1"/><rect x="5" y="35" width="1" height="1"/><rect x="6" y="35" width="1" height="1"/><rect x="8" y="35" width="1" height="1"/><rect x="10" y="35" width="1" height="1"/><rect x="13" y="35" width="1" height="1"/><rect x="14" y="35" width="1" height="1"/><rect x="15" y="35" width="1" height="1"/><rect x="16" y="35" width="1" height="1"/><rect x="17" y="35" width="1" height="1"/><rect x="18" y="35" width="1" height="1"/><rect x="25" y="35" width="1" height="1"/><rect x="27" y="35" width="1" height="1"/><rect x="28" y="35" width="1" height="1"/><rect x="29" y="35" width="1" height="1"/><rect x="31" y="35" width="1" height="1"/><rect x="32" y="35" width="1" height="1"/><rect x="34" y="35" width="1" height="1"/><rect x="35" y="35" width="1" height="1"/><rect x="38" y="35" width="1" height="1"/><rect x="2" y="36" width="1" height="1"/><rect x="4" y="36" width="1" height="1"/><rect x="5" y="36" width="1" height="1"/><rect x="6" y="36" width="1" height="1"/><rect x="8" y="36" width="1" height="1"/><rect x="10" y="36" width="1" height="1"/><rect x="11" y="36" width="1" height="1"/><rect x="14" y="36" width="1" height="1"/><rect x="15" y="36" width="1" height="1"/><rect x="16" y="36" width="1" height="1"/><rect x="19" y="36" width="1" height="1"/><rect x="22" y="36" width="1" height="1"/><rect x="24" y="36" width="1" height="1"/><rect x="26" y="36" width="1" height="1"/><rect x="27" y="36" width="1" height="1"/><rect x="28" y="36" width="1" height="1"/><rect x="31" y="36" width="1" height="1"/><rect x="35" y="36" width="1" height="1"/><rect x="37" y="36" width="1" height="1"/><rect x="38" y="36" width="1" height="1"/><rect x="2" y="37" width="1" height="1"/><rect x="8" y="37" width="1" height="1"/><rect x="11" y="37" width="1" height="1"/><rect x="12" y="37" width="1" height="1"/><rect x="13" y="37" width="1" height="1"/><rect x="14" y="37" width="1" height="1"/><rect x="16" y="37" width="1" height="1"/><rect x="18" y="37" width="1" height="1"/><rect x="23" y="37" width="1" height="1"/><rect x="30" y="37" width="1" height="1"/><rect x="31" y="37" width="1" height="1"/><rect x="34" y="37" width="1" height="1"/><rect x="35" y="37" width="1" height="1"/><rect x="38" y="37" width="1" height="1"/><rect x="2" y="38" width="1" height="1"/><rect x="3" y="38" width="1" height="1"/><rect x="4" y="38" width="1" height="1"/><rect x="5" y="38" width="1" height="1"/><rect x="6" y="38" width="1" height="1"/><rect x="7" y="38" width="1" height="1"/><rect x="8" y="38" width="1" height="1"/><rect x="10" y="38" width="1" height="1"/><rect x="11" y="38" width="1" height="1"/><rect x="13" y="38" width="1" height="1"/><rect x="18" y="38" width="1" height="1"/><rect x="19" y="38" width="1" height="1"/><rect x="20" y="38" width="1" height="1"/><rect x="24" y="38" width="1" height="1"/><rect x="26" y="38" width="1" height="1"/><rect x="27" y="38" width="1" height="1"/><rect x="28" y="38" width="1" height="1"/><rect x="29" y="38" width="1" height="1"/><rect x="34" y="38" width="1" height="1"/><rect x="36" y="38" width="1" height="1"/><rect x="37" y="38" width="1" height="1"/><rect x="38" y="38" width="1" height="1"/></g></svg><span style="font-size:7px;font-weight:900;color:#0f172a;letter-spacing:0.04em;margin-top:1px;">AUDIO QR</span></div>
+          <div style="min-width:0;">
+            <div style="font-size:10px; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.06em;">HistoryStep • Step 3 of 11 • KS2: World War II &amp; The Home Front (1933–1945) • KS2 • Enquiry 3</div>
+            <h2>How Were Everyday Rights Taken Away from Jewish Children After 1933?</h2>
+          </div>
         </div>
         <div style="display:flex; gap:7px; flex-shrink:0;" class="no-print">
-          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Story</button>
-          <button type="button" class="tb-btn" id="btn-mat-blanks" onclick="toggleMatBlanks()">🧠 Fill the Blanks</button>
+          <button type="button" class="tb-btn" style="background:#f8fafc; color:#050811;" onclick="startStory()">▶ Play Step 3</button>
           <button type="button" class="tb-btn" onclick="openQuickCheck()">⚡ 60s Check</button>
-          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4</button>
+          <button type="button" class="tb-btn" onclick="window.print()">🖨️ Print A4 Summary</button>
         </div>
       </header>
 
       <div class="mat-grid" id="mat-grid"></div>
 
       <div class="mat-bot">
-        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ The Big Story in One Sentence</strong>
+        <strong style="color:#1e3a8a; text-transform:uppercase; font-size:10px; letter-spacing:0.06em; display:block; margin-bottom:2px;">★ Key Takeaway</strong>
         Between 1933 and 1938, over 400 unfair Nazi laws and the November Pogrom stripped Jewish children of their civil rights, safety, and schooling.
       </div>
     </div>
@@ -620,9 +679,9 @@
   </div>
 
   <script>
-    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Normal Lives","date":"Before 1933","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">NEIGHBOURS ACROSS EUROPE<\/div>\n        <div class=\"big-num\" style=\"color:#6ee7b7;\">9 Million+<\/div>\n        <div class=\"sg-hero-sub\">Jewish citizens lived as <strong class=\"sg-em\">doctors, bakers, teachers, and friends<\/strong><\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Joyful Childhoods:<\/strong> children played in <strong class=\"sg-em\">football teams<\/strong>, biked, and loved swimming<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">First Day Cones:<\/strong> German Jewish pupils hugged colourful sweet-filled <strong class=\"sg-em\">Schultüte cones<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Family Memories","date":"1930s Poland","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">KRACOWSKI FAMILY, 1935<\/div>\n        <div class=\"sg-title\">Warm Holidays, Books &amp; Music<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Photos show <strong class=\"sg-em\">ordinary families<\/strong> laughing together in parks<\/div>\n      <\/div>\n      <div class=\"sg-connector\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">WHY START HERE?<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Real People Before Persecution<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Understanding <strong class=\"sg-em\">happy communities<\/strong> shows what unfair laws stole<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Rights Stripped","date":"1933–1937","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"sg-kicker\" style=\"color:#a78bfa;\">OVER 400 UNFAIR NAZI LAWS<\/div>\n        <div class=\"big-num\" style=\"color:#ffffff;\">400+ Laws<\/div>\n        <div class=\"sg-hero-sub\">After January <strong class=\"sg-em\">1933<\/strong>, prejudice became <strong class=\"sg-em\">written law<\/strong><\/div>\n        <div class=\"k-step-reveal sg-action-grid\" data-part=\"1\">\n          <div class=\"sg-action-tile\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1 · CITIZENSHIP LOST<\/div>\n                <div class=\"sg-action-title\">1935 Nuremberg Laws<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Jewish Germans were wrongly stripped of <strong class=\"sg-em\">equal citizenship<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">2 · BANNED FROM FUN<\/div>\n                <div class=\"sg-action-title\">No Parks, Pools or Bikes<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Cruel signs barred Jewish children from <strong class=\"sg-em\">playgrounds and cinemas<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"November 1938","date":"9–15 Nov 1938","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">KRISTALLNACHT VIOLENCE<\/div>\n          <div class=\"sg-title\">Shops Smashed &amp; Synagogues Burned<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">On <strong class=\"sg-em\">9–10 November 1938<\/strong>, organised gangs attacked homes and books<\/div>\n        <\/div>\n        <div class=\"sg-connector\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">DAYS LATER<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">15 NOVEMBER 1938<\/div>\n          <div class=\"sg-title\" style=\"color:#7dd3fc;\">Banned From State Schools<\/div>\n          <div class=\"sg-sub\" style=\"color:#bae6fd;\">Every Jewish child was forced out, urging <strong class=\"sg-em\">parents to seek refuge<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 3 Verdict","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">BEFORE 1933<\/div>\n                <div class=\"sg-tri-title\">Ordinary Loving Lives<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Jewish families shared <strong class=\"sg-em\">school cones, sports clubs<\/strong>, and vibrant streets<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">9M+ CITIZENS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">STEP BY STEP<\/div>\n                <div class=\"sg-tri-title\">400+ Unfair Restrictions<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Laws took away <strong class=\"sg-em\">parks, bikes, citizenship<\/strong>, and finally <strong class=\"sg-em\">state schools<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">400+ LAWS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BRAVE CHOICE<\/div>\n                <div class=\"sg-tri-title\">Searching for Safety<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">After <strong class=\"sg-em\">November 1938<\/strong>, loving parents looked abroad for <strong class=\"sg-em\">rescue visas<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">LATE 1938<\/span>\n            <\/div>\n      <\/div>"}];
+    const TOP_GRAPHICS = [{"type":"hero_bullets","badge":"Normal Lives","date":"Before 1933","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">NEIGHBOURS ACROSS EUROPE<\/div>\n          <div class=\"big-num\" style=\"color:#6ee7b7;\">9 Million+<\/div>\n          <div class=\"sg-hero-sub\">Jewish citizens lived as <strong class=\"sg-em\">doctors, bakers, teachers, and friends<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"width:100%;background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n          \n          <ul class=\"sg-bullets\"><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">Joyful Childhoods:<\/strong> children played in <strong class=\"sg-em\">football teams<\/strong>, biked, and loved swimming<\/span><\/li><li class=\"sg-bullet-item\"><span class=\"sg-bullet-dot\" style=\"background:#6ee7b7;\"><\/span><span><strong class=\"sg-em\">First Day Cones:<\/strong> German Jewish pupils hugged colourful sweet-filled <strong class=\"sg-em\">Schultüte cones<\/strong><\/span><\/li><\/ul>\n        <\/div>\n      <\/div>"},{"type":"pair","badge":"Family Memories","date":"1930s Poland","html":"\n    <div class=\"sg-stack\">\n      <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n        <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">KRACOWSKI FAMILY, 1935<\/div>\n        <div class=\"sg-title\">Warm Holidays, Books &amp; Music<\/div>\n        <div class=\"sg-sub\" style=\"color:#bae6fd;\">Photos show <strong class=\"sg-em\">ordinary families<\/strong> laughing together in parks<\/div>\n      <\/div>\n      <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"color:#f59e0b;\">→<\/div>\n      <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(245,158,11,0.13);border:2px solid #f59e0b;\">\n        <div class=\"sg-kicker\" style=\"color:#fbbf24;\">WHY START HERE?<\/div>\n        <div class=\"sg-title\" style=\"color:#ffffff;\">Real People Before Persecution<\/div>\n        <div class=\"sg-sub\" style=\"color:#fde68a;\">Understanding <strong class=\"sg-em\">happy communities<\/strong> shows what unfair laws stole<\/div>\n        \n      <\/div>\n    <\/div>"},{"type":"hero_actions","badge":"Rights Stripped","date":"1933–1937","html":"\n      <div class=\"sg-stack\" style=\"align-items:center;text-align:center;\">\n        <div class=\"k-step-reveal is-lit\" data-part=\"0\" style=\"width:100%;\">\n          <div class=\"sg-kicker\" style=\"color:#a78bfa;\">OVER 400 UNFAIR NAZI LAWS<\/div>\n          <div class=\"big-num\" style=\"color:#ffffff;\">400+ Laws<\/div>\n          <div class=\"sg-hero-sub\">After January <strong class=\"sg-em\">1933<\/strong>, prejudice became <strong class=\"sg-em\">written law<\/strong><\/div>\n        <\/div>\n        <div class=\"sg-action-grid\">\n          <div class=\"sg-action-tile k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:1.5px solid #ef4444;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">1 · CITIZENSHIP LOST<\/div>\n                <div class=\"sg-action-title\">1935 Nuremberg Laws<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fecaca;\">Jewish Germans were wrongly stripped of <strong class=\"sg-em\">equal citizenship<\/strong><\/div>\n              <\/div><div class=\"sg-action-tile k-step-reveal\" data-part=\"2\" style=\"background:rgba(245,158,11,0.13);border:1.5px solid #f59e0b;\">\n                <div class=\"sg-kicker\" style=\"color:#fbbf24;\">2 · BANNED FROM FUN<\/div>\n                <div class=\"sg-action-title\">No Parks, Pools or Bikes<\/div>\n                <div class=\"sg-sub sg-action-sub\" style=\"color:#fde68a;\">Cruel signs barred Jewish children from <strong class=\"sg-em\">playgrounds and cinemas<\/strong><\/div>\n              <\/div>\n        <\/div>\n      <\/div>"},{"type":"clash","badge":"November 1938","date":"9–15 Nov 1938","html":"\n      <div class=\"sg-stack\">\n        <div class=\"sg-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n          <div class=\"sg-kicker\" style=\"color:#fca5a5;\">KRISTALLNACHT VIOLENCE<\/div>\n          <div class=\"sg-title\">Shops Smashed &amp; Synagogues Burned<\/div>\n          <div class=\"sg-sub\" style=\"color:#fecaca;\">On <strong class=\"sg-em\">9–10 November 1938<\/strong>, organised gangs attacked homes and books<\/div>\n        <\/div>\n        <div class=\"sg-connector k-step-reveal\" data-part=\"1\" style=\"font-size:12.5px;background:#dc2626;color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;\">DAYS LATER<\/div>\n        <div class=\"sg-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n          <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">15 NOVEMBER 1938<\/div>\n          <div class=\"sg-title\" style=\"color:#7dd3fc;\">Banned From State Schools<\/div>\n          <div class=\"sg-sub\" style=\"color:#bae6fd;\">Every Jewish child was forced out, urging <strong class=\"sg-em\">parents to seek refuge<\/strong><\/div>\n          \n        <\/div>\n      <\/div>"},{"type":"verdict3","badge":"Detective Summary","date":"Lesson 3 Verdict","html":"\n      <div class=\"sg-stack sg-verdict-stack\">\n        <div class=\"sg-tri-card k-step-reveal is-lit\" data-part=\"0\" style=\"background:rgba(16,185,129,0.14);border:2px solid #10b981;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#6ee7b7;\">BEFORE 1933<\/div>\n                <div class=\"sg-tri-title\">Ordinary Loving Lives<\/div>\n                <div class=\"sg-sub\" style=\"color:#a7f3d0;\">Jewish families shared <strong class=\"sg-em\">school cones, sports clubs<\/strong>, and vibrant streets<\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#34d399;\">9M+ CITIZENS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"1\" style=\"background:rgba(239,68,68,0.14);border:2px solid #ef4444;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#fca5a5;\">STEP BY STEP<\/div>\n                <div class=\"sg-tri-title\">400+ Unfair Restrictions<\/div>\n                <div class=\"sg-sub\" style=\"color:#fecaca;\">Laws took away <strong class=\"sg-em\">parks, bikes, citizenship<\/strong>, and finally <strong class=\"sg-em\">state schools<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#f87171;\">400+ LAWS<\/span>\n            <\/div><div class=\"sg-tri-card k-step-reveal\" data-part=\"2\" style=\"background:rgba(56,189,248,0.13);border:2px solid #38bdf8;\">\n              <div style=\"min-width:0;flex:1;\">\n                <div class=\"sg-kicker\" style=\"color:#7dd3fc;\">BRAVE CHOICE<\/div>\n                <div class=\"sg-tri-title\">Searching for Safety<\/div>\n                <div class=\"sg-sub\" style=\"color:#bae6fd;\">After <strong class=\"sg-em\">November 1938<\/strong>, loving parents looked abroad for <strong class=\"sg-em\">rescue visas<\/strong><\/div>\n                \n              <\/div>\n              <span class=\"sg-tri-stat\" style=\"color:#7dd3fc;\">LATE 1938<\/span>\n            <\/div>\n        <div class=\"verdict-exam-anchor k-step-reveal\" data-part=\"finale\">\n            <div class=\"vea-row\"><span class=\"vea-pill gold\">★ KEY TAKEAWAY<\/span><span class=\"vea-txt\">Between 1933 and 1938, over 400 unfair Nazi laws and the November Pogrom stripped Jewish children of their civil rights, safety, and schooling.<\/span><\/div>\n            \n          <\/div>\n      <\/div>"}];
     const MAT_CARDS = [{"beatIdx":2,"date":"Before 1933","num":"Happy Childhoods Before 1933","lbl":"Over 9 Million Jewish Citizens Across Europe","img":"/units/ks2_ww2/assets/kracowski_family_bialystok_1935.jpg","html":"Before 1933, <strong>Jewish children<\/strong> across Europe played in <strong>football teams<\/strong>, rode bicycles, and carried sweet-filled <strong>school cones<\/strong> on day one."},{"beatIdx":3,"date":"1933–1937","num":"Over 400 Unfair Nazi Laws","lbl":"1935 Nuremberg Laws Strip German Citizenship","img":"/units/ks2_ww2/assets/nazi_boycott_jewish_shops_berlin_1933.jpg","html":"Nazi leaders passed over <strong>400 unfair laws<\/strong> taking away citizenship and banning Jewish children from <strong>public parks<\/strong>, pools, and <strong>bicycles<\/strong>."},{"beatIdx":4,"date":"November 1938","num":"Kristallnacht & School Bans","lbl":"15 Nov 1938: Banned from All State Schools","img":"/units/ks2_ww2/assets/kristallnacht_berlin_shopfront_1938.jpg","html":"In <strong>November 1938<\/strong>, Nazi mobs smashed <strong>Jewish shops<\/strong> and burned synagogues, then banned every Jewish child from <strong>state schools<\/strong>."},{"beatIdx":5,"date":"Late 1938","num":"Parents Search for Safe Refuge","lbl":"Loving Families Seek Foreign Rescue Visas","img":"/units/ks2_ww2/assets/hakoah_vienna_football_1925.jpg","html":"Robbed of <strong>civil rights<\/strong> and safety at home, loving parents urgently looked for <strong>rescue trains<\/strong> to send their children to <strong>Britain<\/strong>."}];
-    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_3","coverImage":"/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l03_cinema.mp3?v=cb7a58d6","durationSec":89.2,"beats":[{"id":"b0","label":"1. Everyday Warsaw","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg","caption":"Lively pre-war Jewish street scene in Warsaw around 1934 with families, stalls, and sunshine.","sourceTag":"Pre-War Life","sourceMeta":"European Jewish Community Archive","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":16.28,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Walk along this bright 1934 street filled with friendly conversations and busy shops. How were everyday childhood rights slowly taken away from Jewish children after 1933?"},{"id":"b1","label":"2. Nine Million Citizens","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg","caption":"Close view of shopkeepers and neighbours chatting peacefully outdoors before Nazi rule reached Poland.","sourceTag":"Close Eye","sourceMeta":"European Jewish Community Archive","graphicIdx":0,"graphicPart":null,"startSec":16.28,"durSec":13.24,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":58,"originY":44,"subtitle":"Look into these smiling faces! Before 1933, over nine million Jewish Europeans played in football clubs, rode bikes, and hugged sweet school cones."},{"id":"b2","label":"3. Family Together","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/kracowski_family_bialystok_1935.jpg","caption":"The Kracowski family smiling outdoors in Bialystok, 1935, enjoying peaceful days together.","sourceTag":"Family Photo","sourceMeta":"Yad Vashem Family Collection","graphicIdx":1,"graphicPart":null,"startSec":29.52,"durSec":13.14,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":52,"originY":48,"subtitle":"Meet the warm Kracowski family in 1935! Remembering ordinary days of music, reading, and picnics reminds us who these vibrant European communities truly were."},{"id":"b3","label":"4. Boycotts & Unfair Laws","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/nazi_boycott_jewish_shops_berlin_1933.jpg","caption":"Guards blocking customers outside a Jewish-owned shop in Berlin during the April 1933 boycott.","sourceTag":"1933 Boycott","sourceMeta":"German Historical Archive · CC BY-SA 3.0","graphicIdx":2,"graphicPart":null,"startSec":42.66,"durSec":15.92,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"Everything darkened when Adolf Hitler took power in 1933! Over 400 unfair Nazi laws took away citizenship and barred Jewish pupils from parks, pools, and bicycles."},{"id":"b4","label":"5. Broken Glass 1938","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/kristallnacht_berlin_shopfront_1938.jpg","caption":"Shattered shop windows in Berlin after the November 1938 attacks known as Kristallnacht.","sourceTag":"November 1938","sourceMeta":"USHMM Historical Collection · CC BY-SA 3.0","graphicIdx":3,"graphicPart":null,"startSec":58.58,"durSec":15.14,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":28,"originY":36,"subtitle":"By November 1938, mobs smashed hundreds of Jewish shops and burned prayer houses! Days later, Jewish pupils were banned from state schools, leaving families desperate."},{"id":"b5","label":"6. Seeking Safe Refuge","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg","caption":"Pre-war Jewish street life reminding us why parents searched so urgently for rescue visas in late 1938.","sourceTag":"Full Scene","sourceMeta":"European Jewish Community Archive","graphicIdx":4,"graphicPart":null,"startSec":73.72,"durSec":15.49,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Stripped of civil rights and safety at home, loving parents faced a heartbreaking decision! Before 1938 ended, they searched urgently for rescue trains to Britain."}]};
+    const TOUR_DATA = {"unitId":"ks2_ww2","lessonId":"lesson_3","stepNum":3,"stepTotal":11,"lessonIndex":2,"examQuestionId":null,"examMarks":null,"examStem":"","coverImage":"/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg","coverSourceLabel":"Key Evidence","audio":"/audio/visual_sheets/ks2_ww2/l03_cinema.mp3?v=cb7a58d6","durationSec":89.2,"beats":[{"id":"b0","label":"1. Everyday Warsaw","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg","caption":"Lively pre-war Jewish street scene in Warsaw around 1934 with families, stalls, and sunshine.","sourceTag":"Pre-War Life","sourceMeta":"European Jewish Community Archive","graphicIdx":0,"graphicPart":null,"startSec":0,"durSec":16.28,"isPullBack":false,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Walk along this bright 1934 street filled with friendly conversations and busy shops. How were everyday childhood rights slowly taken away from Jewish children after 1933?"},{"id":"b1","label":"2. Nine Million Citizens","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg","caption":"Close view of shopkeepers and neighbours chatting peacefully outdoors before Nazi rule reached Poland.","sourceTag":"Close Eye","sourceMeta":"European Jewish Community Archive","graphicIdx":0,"graphicPart":null,"startSec":16.28,"durSec":13.24,"isPullBack":false,"scale":1.56,"driftScale":null,"originX":58,"originY":44,"subtitle":"Look into these smiling faces! Before 1933, over nine million Jewish Europeans played in football clubs, rode bikes, and hugged sweet school cones."},{"id":"b2","label":"3. Family Together","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/kracowski_family_bialystok_1935.jpg","caption":"The Kracowski family smiling outdoors in Bialystok, 1935, enjoying peaceful days together.","sourceTag":"Family Photo","sourceMeta":"Yad Vashem Family Collection","graphicIdx":1,"graphicPart":null,"startSec":29.52,"durSec":13.14,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":52,"originY":48,"subtitle":"Meet the warm Kracowski family in 1935! Remembering ordinary days of music, reading, and picnics reminds us who these vibrant European communities truly were."},{"id":"b3","label":"4. Boycotts & Unfair Laws","speaker":"Close Eye","voiceKey":"ks2_storyteller_female","image":"/units/ks2_ww2/assets/nazi_boycott_jewish_shops_berlin_1933.jpg","caption":"Guards blocking customers outside a Jewish-owned shop in Berlin during the April 1933 boycott.","sourceTag":"1933 Boycott","sourceMeta":"German Historical Archive · CC BY-SA 3.0","graphicIdx":2,"graphicPart":null,"startSec":42.66,"durSec":15.92,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":48,"originY":44,"subtitle":"Everything darkened when Adolf Hitler took power in 1933! Over 400 unfair Nazi laws took away citizenship and barred Jewish pupils from parks, pools, and bicycles."},{"id":"b4","label":"5. Broken Glass 1938","speaker":"Explorer","voiceKey":"ks2_storyteller_male","image":"/units/ks2_ww2/assets/kristallnacht_berlin_shopfront_1938.jpg","caption":"Shattered shop windows in Berlin after the November 1938 attacks known as Kristallnacht.","sourceTag":"November 1938","sourceMeta":"USHMM Historical Collection · CC BY-SA 3.0","graphicIdx":3,"graphicPart":null,"startSec":58.58,"durSec":15.14,"isPullBack":false,"scale":1,"driftScale":1.13,"originX":28,"originY":36,"subtitle":"By November 1938, mobs smashed hundreds of Jewish shops and burned prayer houses! Days later, Jewish pupils were banned from state schools, leaving families desperate."},{"id":"b5","label":"6. Seeking Safe Refuge","speaker":"Storyteller","voiceKey":"ks2_storyteller_female","image":"/images/upgraded/ks2-ww2/l03_banner_prewar_jewish_warsaw_1934.jpg","caption":"Pre-war Jewish street life reminding us why parents searched so urgently for rescue visas in late 1938.","sourceTag":"Full Scene","sourceMeta":"European Jewish Community Archive","graphicIdx":4,"graphicPart":null,"startSec":73.72,"durSec":15.49,"isPullBack":true,"scale":1,"driftScale":null,"originX":50,"originY":50,"subtitle":"Stripped of civil rights and safety at home, loving parents faced a heartbreaking decision! Before 1938 ended, they searched urgently for rescue trains to Britain."}]};
     const QC = [{"q":"What happened to Jewish children's everyday rights between 1933 and 1937 in Nazi Germany?","opts":["Over 400 unfair laws barred them from parks, pools, bicycles, and citizenship","They received free tickets to British summer camps","Schools doubled their sports clubs and playtimes"],"ans":0,"fb":"Nazi persecution removed civil rights step by step, banning Jewish citizens from public life."},{"q":"What did Nazi rulers ban Jewish children from attending on 15 November 1938?","opts":["Railway ticket offices","All German state schools","Public libraries in London"],"ans":1,"fb":"Just days after the November 1938 attacks, Jewish children were barred from all German state schools."},{"q":"Why do historians study joyful photos like the 1935 Kracowski family before teaching persecution?","opts":["To prove no cars existed in Europe","To remember Jewish families as real people with ordinary dreams and communities","To show every child already wore school uniforms"],"ans":1,"fb":"Studying pre-war life honours the individuality, joy, and humanity of families before persecution struck."}];
 
     document.getElementById('mat-grid').innerHTML = MAT_CARDS.map((c, i) => `
@@ -652,6 +711,7 @@
     const tvCanvas = document.getElementById('tv-canvas');
     const kBadge = document.getElementById('k-badge');
     const kDate = document.getElementById('k-date');
+    const nowChapterEl = document.getElementById('now-chapter');
     const photoStage = document.getElementById('photo-stage');
     const photoFgA = document.getElementById('photo-fg-a');
     const photoFgB = document.getElementById('photo-fg-b');
@@ -664,22 +724,114 @@
     const dotsWrap = document.getElementById('beat-dots');
     const endChoices = document.getElementById('end-choices');
     const loupeEl = document.getElementById('cinema-loupe');
+    const scrubTrack = document.getElementById('scrub-track');
+    const scrubFill = document.getElementById('scrub-fill');
+    const scrubMeta = document.getElementById('scrub-meta');
+    const upnextBar = document.getElementById('upnext-bar');
+    const upnextText = document.getElementById('upnext-text');
+    const btnNextStep = document.getElementById('btn-next-step');
+
+    const qp = new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
+    const hostAudioMode = qp.get('playlist') === '1' && typeof window !== 'undefined' && window.parent && window.parent !== window;
+    const autoOpenStory = qp.get('autoplay') === '1';
 
     const isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
     const audioUrl = !isLocalHost && String(TOUR_DATA.audio || '').startsWith('/audio/')
       ? 'https://media.historystep.co.uk' + TOUR_DATA.audio
       : TOUR_DATA.audio;
 
-    const audio = new Audio(audioUrl);
-    audio.preload = 'auto';
+    const audio = new Audio(hostAudioMode ? '' : audioUrl);
+    if (!hostAudioMode) audio.preload = 'auto';
 
     let currentBeatIdx = -1;
     let currentGraphicIdx = -1;
     let lastRenderedChunk = '';
     let ccEnabled = false;
     let loupeOn = false;
-    const SPEEDS = [1.0, 1.15, 0.9];
+    const SPEEDS = [1.0, 1.15, 1.25, 1.5, 0.9];
     let speedIdx = 0;
+    try {
+      const savedSpd = parseFloat(localStorage.getItem('hh_quick_story_speed_v1') || '1.0');
+      const hitSpd = SPEEDS.indexOf(savedSpd);
+      if (hitSpd >= 0) speedIdx = hitSpd;
+    } catch (_) {}
+
+    let hostState = {
+      currentTime: 0,
+      duration: Number(TOUR_DATA.durationSec || 160),
+      paused: !autoOpenStory,
+      ended: false,
+      playbackRate: SPEEDS[speedIdx],
+    };
+    let reportedWatched = false;
+
+    function postToParent(payload) {
+      try {
+        if (window.parent && window.parent !== window) {
+          const targetOrigin = location.origin && location.origin !== 'null' ? location.origin : '*';
+          window.parent.postMessage(payload, targetOrigin);
+        }
+      } catch (_) {}
+    }
+
+    function sendHostCmd(cmd, value = null) {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-player-cmd', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId, cmd, value });
+        if (cmd === 'cancel-upnext' && upnextBar) upnextBar.classList.remove('is-visible');
+      }
+    }
+
+    function saveLocalAndReportProgress(extra = {}) {
+      const result = {
+        type: 'hh-quick-story-result',
+        unitId: TOUR_DATA.unitId,
+        lessonId: TOUR_DATA.lessonId,
+        watchedToEnd: Boolean(extra.watchedToEnd || reportedWatched),
+        quickCheckScore: typeof extra.quickCheckScore === 'number' ? extra.quickCheckScore : undefined,
+        quickCheckTotal: typeof extra.quickCheckTotal === 'number' ? extra.quickCheckTotal : undefined,
+        timestamp: Date.now(),
+      };
+      try {
+        const key = 'hh_quick_story_progress_v1';
+        const store = JSON.parse(localStorage.getItem(key) || '{}');
+        if (!store[TOUR_DATA.unitId]) store[TOUR_DATA.unitId] = {};
+        const prev = store[TOUR_DATA.unitId][TOUR_DATA.lessonId] || {};
+        store[TOUR_DATA.unitId][TOUR_DATA.lessonId] = {
+          ...prev,
+          watched: Boolean(prev.watched || result.watchedToEnd),
+          ...(typeof result.quickCheckScore === 'number'
+            ? {
+                quickCheckScore: Math.max(Number(prev.quickCheckScore || 0), result.quickCheckScore),
+                quickCheckTotal: result.quickCheckTotal,
+              }
+            : {}),
+          updatedAt: result.timestamp,
+        };
+        localStorage.setItem(key, JSON.stringify(store));
+      } catch (_) {}
+      postToParent(result);
+    }
+
+    function goNextStep() {
+      if (hostAudioMode) {
+        postToParent({ type: 'hh-cinema-next-step', unitId: TOUR_DATA.unitId, lessonId: TOUR_DATA.lessonId });
+      }
+    }
+
+    function openStepExamQuestion(ev) {
+      if (window.parent && window.parent !== window && TOUR_DATA.examStem) {
+        if (ev) ev.preventDefault();
+        postToParent({
+          type: 'hh-cinema-open-exam',
+          unitId: TOUR_DATA.unitId,
+          lessonId: TOUR_DATA.lessonId,
+          lessonIndex: TOUR_DATA.lessonIndex,
+          examQuestionId: TOUR_DATA.examQuestionId,
+        });
+        return false;
+      }
+      return returnToLesson(ev);
+    }
 
     function returnToLesson(ev) {
       try {
@@ -1046,36 +1198,56 @@
       }
     }
 
+    function getPlaybackState() {
+      if (hostAudioMode) return hostState;
+      return {
+        currentTime: audio.currentTime || 0,
+        duration: audio.duration || TOUR_DATA.durationSec || 160,
+        paused: audio.paused,
+        ended: audio.ended,
+        playbackRate: audio.playbackRate || SPEEDS[speedIdx],
+      };
+    }
+
     function renderRollingCaption(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
       const nextBeat = TOUR_DATA.beats[beatIdx + 1];
-      const nextStart = nextBeat ? nextBeat.startSec : audio.duration || TOUR_DATA.durationSec;
-      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, audio.duration || TOUR_DATA.durationSec);
+      const ps = getPlaybackState();
+      const nextStart = nextBeat ? nextBeat.startSec : ps.duration || TOUR_DATA.durationSec;
+      const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, ps.duration || TOUR_DATA.durationSec);
       const sig = `${beatIdx}|${chunkText}`;
       if (sig === lastRenderedChunk) return;
       lastRenderedChunk = sig;
-      const isB = beat.voiceKey === 'male_historian';
+      const isB = /male/i.test(String(beat.voiceKey || ''));
       subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker}</span> ${chunkText}`;
     }
 
     function updateTopStepReveal(beatIdx, currentTime = 0) {
       if (!TOUR_DATA.beats[beatIdx]) return;
       const beat = TOUR_DATA.beats[beatIdx];
-      const prog = (currentTime - beat.startSec) / Math.max(1, beat.durSec);
+      const prog = Math.max(0, Math.min(1, (currentTime - beat.startSec) / Math.max(1, beat.durSec)));
       const gType = TOP_GRAPHICS[currentGraphicIdx]?.type || 'pair';
       const isLastBeat = beatIdx >= TOUR_DATA.beats.length - 1;
       const isEstablishing = beat.id === 'b0';
+      const midFrac = Number(beat.midAtFrac ?? 0.46);
       tvCanvas.querySelectorAll('.k-step-reveal').forEach((el) => {
-        const part = Number(el.dataset.part || 0);
+        const partAttr = el.dataset.part;
+        if (partAttr === 'finale') {
+          el.classList.toggle('is-lit', isLastBeat && prog >= 0.12);
+          return;
+        }
+        const part = Number(partAttr || 0);
         if (isLastBeat) {
-          el.classList.add('is-lit');
+          el.classList.toggle('is-lit', part === 0 || prog >= (part === 1 ? 0.25 : 0.48));
         } else if (gType === 'verdict3') {
-          el.classList.toggle('is-lit', part === 0);
+          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
         } else if (isEstablishing) {
           el.classList.toggle('is-lit', part === 0);
+        } else if (gType === 'strip3' || gType === 'hero_actions') {
+          el.classList.toggle('is-lit', part === 0 || (part === 1 && prog >= 0.34) || (part >= 2 && prog >= 0.64));
         } else {
-          el.classList.toggle('is-lit', part === 0 || prog >= 0.34);
+          el.classList.toggle('is-lit', part === 0 || prog >= Math.min(0.48, midFrac));
         }
       });
     }
@@ -1086,6 +1258,8 @@
       const instant = Boolean(opts.instant);
       const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
       currentBeatIdx = idx;
+
+      if (nowChapterEl) nowChapterEl.textContent = 'Now: ' + (beat.label || `Beat ${idx + 1}`);
 
       const graphicIdx = Math.min(Number(beat.graphicIdx ?? idx), TOP_GRAPHICS.length - 1);
       if (graphicIdx !== currentGraphicIdx) {
@@ -1110,6 +1284,9 @@
       renderRollingCaption(idx, currentTime || beat.startSec);
       Array.from(dotsWrap.children).forEach((d, i) => d.classList.toggle('is-active', i === idx));
       endChoices.classList.toggle('is-visible', idx >= TOUR_DATA.beats.length - 2);
+      if (btnNextStep) {
+        btnNextStep.style.display = hostAudioMode && TOUR_DATA.stepNum < TOUR_DATA.stepTotal ? 'inline-flex' : 'none';
+      }
     }
 
     if (typeof ResizeObserver === 'function' && photoStage) {
@@ -1132,12 +1309,20 @@
     }
 
     function syncPlayUi() {
-      const playing = !audio.paused && !audio.ended;
-      const dur = audio.duration || TOUR_DATA.durationSec || 160;
+      const ps = getPlaybackState();
+      const playing = !ps.paused && !ps.ended;
+      const dur = ps.duration || TOUR_DATA.durationSec || 160;
+      const cur = Math.max(0, Math.min(dur, ps.currentTime || 0));
+      if (scrubFill) scrubFill.style.width = ((cur / Math.max(1, dur)) * 100).toFixed(2) + '%';
+      if (scrubMeta) scrubMeta.textContent = `${fmtMmSs(cur)} / ${fmtMmSs(dur)}`;
       if (playing) {
-        playLbl.textContent = `⏸ ${fmtMmSs(audio.currentTime)} / ${fmtMmSs(dur)}`;
+        playLbl.textContent = `⏸ Pause`;
       } else {
-        playLbl.textContent = audio.ended ? '↻ Replay' : audio.currentTime > 0 ? '▶ Resume' : `▶ Play (${fmtMmSs(dur)})`;
+        playLbl.textContent = ps.ended ? '↻ Replay' : cur > 0 ? '▶ Resume' : `▶ Play Step ${TOUR_DATA.stepNum || 1}`;
+      }
+      if (!reportedWatched && dur > 10 && cur / dur >= 0.85) {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
       }
     }
 
@@ -1157,26 +1342,69 @@
         b.compareImages.forEach((ci) => { const cim = new Image(); cim.src = ci.src; });
       }
     });
+    document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
     syncPlayUi();
+
+    function handleTimeProgress(curTime, isPaused) {
+      let target = 0;
+      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
+        if (curTime >= TOUR_DATA.beats[i].startSec) {
+          target = i;
+          break;
+        }
+      }
+      if (target !== currentBeatIdx) {
+        applyBeat(target, curTime);
+      } else {
+        const curBeat = TOUR_DATA.beats[currentBeatIdx];
+        if (curBeat?.midImage) {
+          const prog = (curTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
+          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
+          const nextVar = wantMid ? 'mid' : 'main';
+          if (nextVar !== activePhotoVariant) {
+            activePhotoVariant = nextVar;
+            syncPhotoHeaderAndCap(curBeat, wantMid);
+            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+          }
+        }
+        if (!isPaused) {
+          renderRollingCaption(currentBeatIdx, curTime);
+          updateTopStepReveal(currentBeatIdx, curTime);
+        }
+      }
+      syncPlayUi();
+    }
 
     function startStory() {
       document.body.dataset.view = 'story';
-      audio.currentTime = 0;
       currentBeatIdx = -1;
       currentGraphicIdx = -1;
       lastRenderedChunk = '';
+      if (upnextBar) upnextBar.classList.remove('is-visible');
       applyBeat(0, 0);
-      audio.playbackRate = SPEEDS[speedIdx];
-      audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', 0);
+        sendHostCmd('play');
+      } else {
+        audio.currentTime = 0;
+        audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+        audio.play().catch(() => {});
+      }
     }
 
     function startOrToggle() {
+      if (hostAudioMode) {
+        sendHostCmd('toggle');
+        return;
+      }
       if (audio.paused) {
         if (audio.ended || audio.currentTime === 0) {
           startStory();
           return;
         }
         audio.playbackRate = SPEEDS[speedIdx];
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
         audio.play().catch(() => {});
       } else {
         audio.pause();
@@ -1186,59 +1414,100 @@
     function jumpToBeat(idx, opts = {}) {
       if (!TOUR_DATA.beats[idx]) return;
       const b = TOUR_DATA.beats[idx];
-      audio.currentTime = b.startSec;
       lastRenderedChunk = '';
       applyBeat(idx, b.startSec, opts);
-      if (audio.paused && !opts.instant) {
-        audio.playbackRate = SPEEDS[speedIdx];
-        audio.play().catch(() => {});
+      if (hostAudioMode) {
+        sendHostCmd('seek', b.startSec);
+        if (!opts.instant && hostState.paused) sendHostCmd('play');
+      } else {
+        audio.currentTime = b.startSec;
+        if (audio.paused && !opts.instant) {
+          audio.playbackRate = SPEEDS[speedIdx];
+          audio.play().catch(() => {});
+        }
       }
+      syncPlayUi();
     }
 
-    audio.addEventListener('timeupdate', () => {
-      if (audio.paused && audio.currentTime === 0) return;
-      let target = 0;
-      for (let i = TOUR_DATA.beats.length - 1; i >= 0; i--) {
-        if (audio.currentTime >= TOUR_DATA.beats[i].startSec) {
-          target = i;
-          break;
+    if (scrubTrack) {
+      scrubTrack.addEventListener('click', (e) => {
+        const r = scrubTrack.getBoundingClientRect();
+        const frac = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+        const ps = getPlaybackState();
+        const t = frac * (ps.duration || TOUR_DATA.durationSec || 160);
+        if (hostAudioMode) {
+          hostState.currentTime = t;
+          sendHostCmd('seek', t);
+          handleTimeProgress(t, hostState.paused);
+        } else {
+          audio.currentTime = t;
+          handleTimeProgress(t, audio.paused);
         }
-      }
-      if (target !== currentBeatIdx) {
-        applyBeat(target, audio.currentTime);
-      } else {
-        const curBeat = TOUR_DATA.beats[currentBeatIdx];
-        if (curBeat?.midImage) {
-          const prog = (audio.currentTime - curBeat.startSec) / Math.max(1, curBeat.durSec);
-          const wantMid = prog >= Number(curBeat.midAtFrac ?? 0.58);
-          const nextVar = wantMid ? 'mid' : 'main';
-          if (nextVar !== activePhotoVariant) {
-            activePhotoVariant = nextVar;
-            syncPhotoHeaderAndCap(curBeat, wantMid);
-            transitionPhotoTo(wantMid ? curBeat.midImage : curBeat.image, curBeat, { isMidSwap: wantMid });
+      });
+    }
+
+    if (hostAudioMode) {
+      window.addEventListener('message', (ev) => {
+        if (location.origin && location.origin !== 'null' && ev.origin !== location.origin) return;
+        const msg = ev.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'hh-host-time') {
+          const wasPaused = hostState.paused;
+          hostState = {
+            currentTime: Number(msg.currentTime || 0),
+            duration: Number(msg.duration || TOUR_DATA.durationSec || 160),
+            paused: Boolean(msg.paused),
+            ended: Boolean(msg.ended),
+            playbackRate: Number(msg.playbackRate || SPEEDS[speedIdx]),
+          };
+          const spHit = SPEEDS.indexOf(hostState.playbackRate);
+          if (spHit >= 0) {
+            speedIdx = spHit;
+            document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+          }
+          if (wasPaused !== hostState.paused) {
+            if (hostState.paused) getActiveCam().pause();
+            else getActiveCam().resume();
+          }
+          if (hostState.ended) {
+            reportedWatched = true;
+            saveLocalAndReportProgress({ watchedToEnd: true });
+            getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+            endChoices.classList.add('is-visible');
+          }
+          handleTimeProgress(hostState.currentTime, hostState.paused);
+        } else if (msg.type === 'hh-host-show-upnext') {
+          if (upnextBar && upnextText) {
+            if (msg.visible === false) {
+              upnextBar.classList.remove('is-visible');
+            } else {
+              upnextText.textContent = `Up Next: ${msg.nextTitle || 'Next Step'} (starting in ${msg.secondsLeft ?? 5}s…)`;
+              upnextBar.classList.add('is-visible');
+            }
           }
         }
-        if (!audio.paused) {
-          renderRollingCaption(currentBeatIdx, audio.currentTime);
-          updateTopStepReveal(currentBeatIdx, audio.currentTime);
-        }
-      }
-      syncPlayUi();
-    });
-
-    audio.addEventListener('play', () => {
-      syncPlayUi();
-      getActiveCam().resume();
-    });
-    audio.addEventListener('pause', () => {
-      syncPlayUi();
-      getActiveCam().pause();
-    });
-    audio.addEventListener('ended', () => {
-      syncPlayUi();
-      getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
-      endChoices.classList.add('is-visible');
-    });
+      });
+    } else {
+      audio.addEventListener('timeupdate', () => {
+        if (audio.paused && audio.currentTime === 0) return;
+        handleTimeProgress(audio.currentTime, audio.paused);
+      });
+      audio.addEventListener('play', () => {
+        syncPlayUi();
+        getActiveCam().resume();
+      });
+      audio.addEventListener('pause', () => {
+        syncPlayUi();
+        getActiveCam().pause();
+      });
+      audio.addEventListener('ended', () => {
+        reportedWatched = true;
+        saveLocalAndReportProgress({ watchedToEnd: true });
+        syncPlayUi();
+        getActiveCam().glideTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+        endChoices.classList.add('is-visible');
+      });
+    }
 
     function toggleCc() {
       ccEnabled = !ccEnabled;
@@ -1248,9 +1517,16 @@
 
     function cycleSpeed() {
       speedIdx = (speedIdx + 1) % SPEEDS.length;
-      audio.playbackRate = SPEEDS[speedIdx];
-      if ('preservesPitch' in audio) audio.preservesPitch = true;
-      document.getElementById('btn-speed').textContent = `${SPEEDS[speedIdx]}×`;
+      const spd = SPEEDS[speedIdx];
+      document.getElementById('btn-speed').textContent = `${spd}×`;
+      try { localStorage.setItem('hh_quick_story_speed_v1', String(spd)); } catch (_) {}
+      if (hostAudioMode) {
+        hostState.playbackRate = spd;
+        sendHostCmd('speed', spd);
+      } else {
+        audio.playbackRate = spd;
+        if ('preservesPitch' in audio) audio.preservesPitch = true;
+      }
     }
 
     function toggleLoupe() {
@@ -1278,19 +1554,23 @@
       loupeEl.style.backgroundPosition = `${-(relX * rect.width * zoom - 90)}px ${-(relY * rect.height * zoom - 90)}px`;
     });
 
-    function switchView(view, enableBlanks) {
-      if (view !== 'story') audio.pause();
+    function switchView(view) {
+      if (view !== 'story') {
+        if (hostAudioMode) sendHostCmd('pause');
+        else audio.pause();
+      }
       document.body.dataset.view = view;
       if (view === 'story' && currentBeatIdx < 0) applyBeat(0, 0);
       if (view === 'sheet') {
         fitMat();
-        if (enableBlanks && !blanksOn) toggleMatBlanks();
       }
     }
 
     function stopAllAudio() {
-      audio.pause();
-      audio.currentTime = 0;
+      if (!hostAudioMode) {
+        audio.pause();
+        audio.currentTime = 0;
+      }
     }
     window.stopAllAudio = stopAllAudio;
     if ('serviceWorker' in navigator) {
@@ -1310,48 +1590,15 @@
       else if (e.key.toLowerCase() === 'c') toggleCc();
     });
 
-    let blanksOn = false;
-    function makeCue(str) {
-      const KEEP = new Set(['of', 'in', 'to', 'on', 'at', 'by', 'as', 'the', 'and', 'for', 'or', 'v.']);
-      return str.trim().split(/\s+/).map((w) => {
-        const m = w.match(/^([^A-Za-z0-9]*)([A-Za-z0-9][A-Za-z0-9'’.,%+-]*?)([^A-Za-z0-9%]*)$/);
-        if (!m) return w;
-        const [, pre, core, post] = m;
-        if (KEEP.has(core.toLowerCase()) || (core.length <= 2 && !/^\d+$/.test(core))) return w;
-        return pre + core[0] + '•••' + post;
-      }).join(' ');
-    }
-    function toggleMatBlanks(forceState) {
-      blanksOn = typeof forceState === 'boolean' ? forceState : !blanksOn;
-      document.body.classList.toggle('qs-blanks-active', blanksOn);
-      document.getElementById('btn-mat-blanks').textContent = blanksOn ? '👁 Show Answers' : '🧠 Fill the Blanks';
-      document.querySelectorAll('#mat-grid .m-body strong').forEach((el) => {
-        if (!el.dataset.orig) el.dataset.orig = el.textContent;
-        if (blanksOn) {
-          el.classList.add('qs-blank'); el.classList.remove('is-rev');
-          el.textContent = makeCue(el.dataset.orig);
-        } else {
-          el.classList.remove('qs-blank', 'is-rev');
-          el.textContent = el.dataset.orig;
-        }
-      });
-    }
-    window.setQuickStoryTestMe = (enabled) => {
-      if (enabled) switchView('sheet', true);
-      else toggleMatBlanks(false);
-    };
-    document.addEventListener('click', (e) => {
-      const b = e.target.closest('.qs-blank');
-      if (!b) return;
-      e.stopPropagation();
-      const rev = b.classList.toggle('is-rev');
-      b.textContent = rev ? b.dataset.orig : makeCue(b.dataset.orig);
-    }, true);
-
     let qcI = 0, qcS = 0;
     function openQuickCheck() {
       if (!QC.length) return;
-      audio.pause();
+      if (hostAudioMode) {
+        sendHostCmd('cancel-upnext');
+        sendHostCmd('pause');
+      } else {
+        audio.pause();
+      }
       qcI = 0; qcS = 0; renderQc();
       document.getElementById('qc-modal').classList.add('is-open');
     }
@@ -1378,6 +1625,9 @@
           fb.textContent = item.fb; fb.className = 'qc-fb show';
           nxt.style.display = 'inline-flex';
           nxt.textContent = qcI < QC.length - 1 ? 'Next →' : 'Done ✓';
+          if (qcI >= QC.length - 1) {
+            saveLocalAndReportProgress({ watchedToEnd: true, quickCheckScore: qcS, quickCheckTotal: QC.length });
+          }
         };
         box.appendChild(b);
       });
@@ -1385,6 +1635,11 @@
     function nextQc() {
       if (qcI < QC.length - 1) { qcI++; renderQc(); }
       else closeQuickCheck();
+    }
+
+    if (autoOpenStory) {
+      document.body.dataset.view = 'story';
+      applyBeat(0, 0, { instant: true });
     }
   </script>
 </body>

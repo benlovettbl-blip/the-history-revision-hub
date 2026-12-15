@@ -612,48 +612,48 @@
         },
         {
           "type": "hero_actions",
-          "badge": "Clinker-Built Oak Hulls",
-          "date": "8th–9th Century",
-          "kicker": "THE VIKING LONGSHIP",
-          "num": "1-Metre Keel",
-          "sub": "Overlapping **split oak planks** flexed over Atlantic waves without snapping",
+          "badge": "Gokstad Longship",
+          "date": "9th Century",
+          "kicker": "CLINKER-BUILT OAK HULLS",
+          "num": "Clinker Oak",
+          "sub": "Overlapping **riveted oak planks** flexed smoothly with ocean swells",
           "tone": "blue",
           "actions": [
             {
-              "label": "1 · SHALLOW DRAUGHT",
-              "title": "Rowed Inland Up Rivers",
-              "sub": "Needing only **one metre of water**, ships beached flat on sand or raided York",
-              "tone": "gold"
+              "label": "1 · FLEXIBLE HULL",
+              "title": "Built for Open Seas",
+              "sub": "Overlapping **clinker boards** rode Atlantic waves without snapping",
+              "tone": "blue"
             },
             {
-              "label": "2 · TWO-WAY PROWS",
-              "title": "Sail or Row Either Direction",
-              "sub": "Matched ends and **wool square sails** reached fifteen knots for lightning getaways",
-              "tone": "green"
+              "label": "2 · BEACH LANDINGS",
+              "title": "Light Enough to Row Ashore",
+              "sub": "Crews slid fast ships straight onto **sandy beaches**",
+              "tone": "gold"
             }
           ]
         },
         {
           "type": "strip3",
-          "badge": "From Raids to Conquest",
-          "date": "AD 865–877",
+          "badge": "Rivers to Conquest",
+          "date": "AD 865+",
           "rows": [
             {
-              "kicker": "AD 865: GREAT HEATHEN ARMY",
-              "title": "Combined Fleet Came to Stay",
-              "sub": "Led by **Ivar, Halfdan, and Guthrum**, thousands built winter camps like Repton",
-              "tone": "gold"
-            },
-            {
-              "kicker": "THREE KINGDOMS FELL",
-              "title": "Northumbria, East Anglia & Mercia",
-              "sub": "Vikings captured rich **York (Jorvik)** and divided conquered fields for farms",
+              "kicker": "1-METRE SHALLOW WATER",
+              "title": "York & London Reached by River",
+              "sub": "Dropped wool sails and **rowed straight up inland rivers**",
               "tone": "blue"
             },
             {
-              "kicker": "AD 877: ONE KINGDOM LEFT",
-              "title": "Only Alfred's Wessex Survived",
-              "sub": "Anglo-Saxon independence hung by a thread across **southern England**",
+              "kicker": "AD 865",
+              "title": "Great Heathen Army Landed",
+              "sub": "Came to conquer and **toppled three English kingdoms**",
+              "tone": "red"
+            },
+            {
+              "kicker": "SOUTHERN RESISTANCE",
+              "title": "Only Wessex Stood",
+              "sub": "King Alfred’s kingdom **held out** when other realms fell",
               "tone": "green"
             }
           ]

@@ -854,55 +854,55 @@
       "graphics": [
         {
           "type": "pair",
-          "badge": "Silk Road Bazaars",
-          "date": "c. AD 850–1000",
+          "badge": "Global Bazaars",
+          "date": "c. AD 762–1258",
           "top": {
-            "kicker": "EAST & WEST TRAILS",
-            "title": "Camels Carried Silk, Porcelain & Tea",
-            "sub": "Spiced markets traded **Indian pepper, Chinese silk, and blown Baghdad glass**",
+            "kicker": "SILK ROAD CARAVANS",
+            "title": "Chinese Silk & Indian Pepper",
+            "sub": "Robed merchants led **laden camels** straight into **Baghdad markets**",
             "tone": "gold"
           },
-          "connector": "→",
+          "connector": "+",
           "bottom": {
-            "kicker": "FORTIFIED DESERT INNS",
-            "title": "Walled Caravanserai Every 30 km",
-            "sub": "One day's camel march apart, inns sheltered **merchants, packs, and stables safely**",
-            "tone": "green"
+            "kicker": "INDIAN OCEAN WINDS",
+            "title": "Stitched Wooden Dhow Ships",
+            "sub": "Sailed across monsoon seas linking **Africa, India, and Iraq**",
+            "tone": "blue"
           }
         },
         {
           "type": "hero_bullets",
-          "badge": "Over Golden Dunes",
-          "date": "c. AD 850–1000",
-          "kicker": "PACK CARAVANS & DHOWS",
-          "num": "2 Routes",
-          "sub": "Merchants travelled both **scorching desert trails** and **monsoon sea routes**",
-          "tone": "blue",
+          "badge": "Smart Desert Banking",
+          "date": "Over Golden Dunes",
+          "kicker": "SAFE PAPER INSTEAD OF GOLD BAGS",
+          "num": "Sakk Notes",
+          "sub": "Traders banked coins safely instead of hauling **heavy gold across dunes**",
+          "tone": "gold",
           "bullets": [
-            "**Camel Caravans:** wide cushioned feet crossed sand carrying heavy silk and spice bundles",
-            "**Stitched Oak Dhows:** Indian Ocean sailors stitched coconut-fibre ropes and guided sails with astrolabes"
+            "**Months on the Trail:** crossing **burning golden dunes** took calm planning",
+            "**Paper Sakk Cheques:** signed paper **sakk** notes gave us our English word **cheque**"
           ]
         },
         {
           "type": "hero_actions",
-          "badge": "Smart Desert Banking",
-          "date": "c. AD 850–1000",
-          "kicker": "CARAVANSERAIS & SAKK CHEQUES",
-          "num": "Paper Cheques",
-          "sub": "Why haul heavy **treasure bags across bandit roads** when signed paper worked better?",
-          "tone": "gold",
+          "badge": "Silk Road Inns",
+          "date": "Every 30 km",
+          "kicker": "WALLED BRICK CARAVANSERAIS",
+          "num": "Every 30 km",
+          "sub": "Walled brick **caravanserais** sheltered travellers along desert highways",
+          "tone": "green",
           "actions": [
             {
-              "label": "1 · SIGNED SAKK NOTES",
-              "title": "Early Banking Cheques",
-              "sub": "Traders banked gold in Baghdad and **cashed paper sakk notes** miles away",
-              "tone": "blue"
+              "label": "1 · LOCKED AT NIGHT",
+              "title": "Safe Brick Gates",
+              "sub": "High walls and **heavy doors** kept bandits out after dark",
+              "tone": "gold"
             },
             {
-              "label": "2 · TRUSTED SILVER COIN",
-              "title": "Pure Weight & Kufic Stamps",
-              "sub": "Merchants trusted **Abbasid silver dirhams** from Basra to northern Scandinavia",
-              "tone": "green"
+              "label": "2 · TWO STOREYS",
+              "title": "Camels Below, Tales Above",
+              "sub": "Tired beasts rested **downstairs** while merchants swapped **stories upstairs**",
+              "tone": "blue"
             }
           ]
         },

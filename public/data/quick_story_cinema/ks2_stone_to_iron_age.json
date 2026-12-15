@@ -300,33 +300,33 @@
       "graphics": [
         {
           "type": "pair",
-          "badge": "Boats Bring Farms",
-          "date": "c. 4000–3500 BC",
+          "badge": "Scottish Stone Village",
+          "date": "c. 3100 BC",
           "top": {
-            "kicker": "SEAFARING FARMERS",
-            "title": "Cattle, Sheep & Wheat Seeds Arrive",
-            "sub": "Newcomers paddled wooden boats across the sea bringing **tame animals and grain**",
-            "tone": "green"
+            "kicker": "STURDY COASTAL HOMES",
+            "title": "Stone Homes in Scotland",
+            "sub": "Villagers gave up **roaming camps forever** for permanent coastal walls",
+            "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "SETTLED YEAR-ROUND",
-            "title": "Permanent Thatched Villages",
-            "sub": "Polished stone axes cleared forests for **wheat fields and sturdy houses**",
+            "kicker": "INSIDE SKARA BRAE",
+            "title": "Two-Tier Stone Dressers",
+            "sub": "Faced square **floor hearths**, displaying **prized bowls and bone pins**",
             "tone": "gold"
           }
         },
         {
           "type": "hero_bullets",
-          "badge": "Living on the Land",
-          "date": "c. 3800 BC",
-          "kicker": "NEOLITHIC TOOLS & HOMES",
-          "num": "Polished Stone",
-          "sub": "Villagers stayed in one valley to **sow, reap, and tend livestock**",
-          "tone": "blue",
+          "badge": "Boats Bring Farming",
+          "date": "c. 4000 BC",
+          "kicker": "HOW FARMING STARTED",
+          "num": "4000 BC",
+          "sub": "Newcomers paddled across with **cattle, sheep, and wheat seeds**",
+          "tone": "green",
           "bullets": [
-            "**Polished Stone Axes:** ground smooth on wet sandstone to fell oak trees fast",
-            "**Flint Sickles & Pottery:** curved blades harvested wheat while clay pots stored soup"
+            "**Polished Stone Axes:** cleared dense **oak woods** to open farm fields",
+            "**Thatched Farmhouses:** permanent homes replaced **roaming hunter camps**"
           ]
         },
         {

@@ -19,40 +19,40 @@
       "graphics": [
         {
           "type": "strip3",
-          "badge": "Place-Name Code",
-          "date": "AD 43–1086",
+          "badge": "Doorstep Fortress",
+          "date": "AD 43–1897",
           "rows": [
             {
               "kicker": "ROMAN (-CHESTER)",
               "title": "Chester = Roman Castra",
-              "sub": "From Latin **castra** (fort) guarding **sandstone city walls**",
+              "sub": "From Latin **castra** (fort), built inside red **sandstone city walls**",
               "tone": "red"
             },
             {
-              "kicker": "SAXON (-TON, -HAM)",
-              "title": "Sutton & Birmingham",
-              "sub": "**-ton** (fenced farm) and **-ham** (homestead) trace **Saxon villages**",
-              "tone": "blue"
+              "kicker": "EASTGATE CLOCK (1897)",
+              "title": "Victorian Ironwork Atop Ancient Stone",
+              "sub": "Layer upon layer proves how **historic streets** blend centuries together",
+              "tone": "gold"
             },
             {
-              "kicker": "VIKING (-BY, -THORPE)",
-              "title": "Whitby & Scunthorpe",
-              "sub": "**-by** marks **Norse farmsteads** recorded in the **1086 Domesday Book**",
-              "tone": "green"
+              "kicker": "DETECTIVE CLUE",
+              "title": "Place-Names + Old Maps",
+              "sub": "Decoding **street signs and maps** unlocks secrets on any doorstep",
+              "tone": "blue"
             }
           ]
         },
         {
           "type": "hero_bullets",
-          "badge": "Detective Key",
-          "date": "Three Languages",
-          "kicker": "EVERY ROAD SIGN IS A CLUE",
-          "num": "13,000+",
-          "sub": "Towns and villages named inside **William's 1086 survey**",
+          "badge": "Settler Map Key",
+          "date": "AD 450–1000",
+          "kicker": "DECODING BRITISH PLACE-NAMES",
+          "num": "3 Roots",
+          "sub": "Read endings to spot **Roman, Saxon, and Viking** towns",
           "tone": "gold",
           "bullets": [
-            "**Overlap Rule:** settlers stacked **Celtic rivers**, Roman forts, and Saxon farms",
-            "**Sound Clues:** check endings like **-caster, -ham, -by, and -thwaite**"
+            "**Anglo-Saxon Farms:** endings like **-ton** and **-ham** mark early farmsteads",
+            "**Viking Villages:** Norse settlers left **-by** and **-thorpe** across northern England"
           ]
         },
         {
@@ -60,16 +60,16 @@
           "badge": "First National Roll",
           "date": "1086 Survey",
           "top": {
-            "kicker": "DOMESDAY CLERKS",
-            "title": "Great & Little Domesday Books",
-            "sub": "Sent royal scribes to list **every plough, mill, and manor name**",
+            "kicker": "1086 DOMESDAY SURVEY",
+            "title": "13,000+ English Places Recorded",
+            "sub": "Norman scribes filled **Great and Little Domesday** with over **13,000 English places**",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
             "kicker": "PRESERVED AT KEW",
-            "title": "900 Years of Continuity",
-            "sub": "Spellings match **thousands of modern British postcodes** today",
+            "title": "Local Names Barely Changed",
+            "sub": "Remarkably, **most village spellings** survived for over **nine hundred years**",
             "tone": "blue"
           }
         },

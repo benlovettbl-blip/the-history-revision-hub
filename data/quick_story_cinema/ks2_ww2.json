@@ -73,19 +73,19 @@
         },
         {
           "type": "clash",
-          "badge": "Daily Shift",
+          "badge": "Home Front Shift",
           "date": "Autumn 1939",
           "top": {
-            "kicker": "PEACETIME AUGUST 1939",
-            "title": "Bright Shop Lights & Normal Routines",
-            "sub": "Families enjoyed seaside holidays and **unlit open curtains**",
-            "tone": "green"
+            "kicker": "GLASS PROTECTION",
+            "title": "Criss-Crossed Window Tape",
+            "sub": "Parents stuck **paper strips** across glass so blasts would not shatter bedrooms",
+            "tone": "gold"
           },
-          "pill": "OVERNIGHT",
+          "pill": "PLUS",
           "bottom": {
-            "kicker": "HOME FRONT AUTUMN 1939",
-            "title": "Sirens, Boxes & Blackout Patrols",
-            "sub": "Modern war reached **every kitchen table, schoolyard, and railway station**",
+            "kicker": "EVERYWHERE THEY WENT",
+            "title": "Gas-Mask Boxes on Every Shoulder",
+            "sub": "Carrying **cardboard boxes** showed modern war now gripped **ordinary families**",
             "tone": "red"
           }
         },
@@ -2661,79 +2661,79 @@
       "graphics": [
         {
           "type": "hero_bullets",
-          "badge": "Mercy Flight",
-          "date": "14 August 1945",
-          "kicker": "BOMBERS BECAME PLANES OF PEACE",
-          "num": "300 Kids",
-          "sub": "Ten converted **RAF Short Stirling bombers** flew from **Prague**",
+          "badge": "Lake Sanctuary",
+          "date": "August 1945",
+          "kicker": "CALM CUMBRIA FELLS",
+          "num": "300 Children",
+          "sub": "After years of **persecution and loss**, Windermere offered **gentle safety**",
           "tone": "green",
           "bullets": [
-            "**Orphaned Survivors:** children aged 3 to 16 who had survived **terrible loss** in Europe",
-            "**Warm Landing:** RAF Carlisle officers met them with **sandwiches, soup, and kind smiles**"
+            "**Lake Dawn:** misty water and **green Cumbria hills** welcomed 300 orphaned survivors",
+            "**Quiet Breeze:** stepping off noisy planes into **peaceful lakeside safety**"
           ]
         },
         {
           "type": "pair",
-          "badge": "Flight to Sanctuary",
-          "date": "Prague → Cumbria",
+          "badge": "Mercy Airlift",
+          "date": "14 August 1945",
           "top": {
-            "kicker": "TORN EUROPE (SUMMER 1945)",
-            "title": "Tired, Hungry & Alone",
-            "sub": "Most children had **no parents or home** left to return to",
-            "tone": "red"
+            "kicker": "PRAGUE → CUMBRIA",
+            "title": "10 RAF Short Stirling Bombers",
+            "sub": "Britain cleared **ten converted warplanes** for a sky bridge across Europe",
+            "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "CALGARTH ESTATE, WINDERMERE",
-            "title": "Green Fells & Quiet Waters",
-            "sub": "Former **flying-boat huts** turned into a gentle mountain sanctuary",
+            "kicker": "STRAIGHT INTO PEACE",
+            "title": "Orphaned Survivors Flown Safe",
+            "sub": "Children flew from **Prague** straight into calm **Cumbria** hills",
             "tone": "green"
           }
         },
         {
           "type": "hero_actions",
-          "badge": "Healing Gently",
-          "date": "Autumn 1945",
-          "kicker": "GENTLE CARERS RESTORED TRUST",
-          "num": "Red Bikes",
-          "sub": "**Oscar Friedmann** and **Alice Goldberger** met trauma with patience",
+          "badge": "Aeroplanes of Mercy",
+          "date": "Calgarth Estate",
+          "kicker": "WARPLANES TURNED TO PEACE",
+          "num": "Safe & Fed",
+          "sub": "Patient carers at **Calgarth Estate** helped frightened children **trust again**",
           "tone": "gold",
           "actions": [
             {
-              "label": "1 · BREAD UNDER PILLOWS",
-              "title": "Never Forced to Rush",
-              "sub": "When hungry children hid bread, carers simply **put out fresh loaves**",
-              "tone": "gold"
+              "label": "1 · AEROPLANES OF MERCY",
+              "title": "Bombers of Peace",
+              "sub": "Planes built for **battles** carried youngsters away from **danger**",
+              "tone": "blue"
             },
             {
-              "label": "2 · PAINT, FOOTBALL & BIKES",
-              "title": "Local Donations Poured In",
-              "sub": "Cumbria neighbours gifted **red bicycles** and cheered lakeside **football**",
-              "tone": "blue"
+              "label": "2 · BREAD UNDER PILLOWS",
+              "title": "Food Promised Forever",
+              "sub": "When frightened children **hid dinner bread**, patient carers reassured them gently",
+              "tone": "gold"
             }
           ]
         },
         {
           "type": "strip3",
-          "badge": "Friends for Life",
-          "date": "1963 to Today",
+          "badge": "Bikes & Lifelong Bonds",
+          "date": "1945 → 1963",
           "rows": [
             {
-              "kicker": "THE BOYS",
-              "title": "A Chosen Family Forever",
-              "sub": "Survivors like **Sir Ben Helfgott** called their close circle **The Boys**",
+              "kicker": "LOCAL KINDNESS",
+              "title": "Red Bicycles, Paints & Footballs",
+              "sub": "Cumbria neighbours **donated toys** to bring back **childhood joy**",
+              "tone": "red"
+            },
+            {
+              "kicker": "LIFELONG BONDS",
+              "title": "Friends for Life",
+              "sub": "Young survivors formed **unbreakable bonds** as they grew up together",
               "tone": "blue"
             },
             {
-              "kicker": "1963 CHARITY",
+              "kicker": "FOUNDED IN 1963",
               "title": "The '45 Aid Society",
-              "sub": "Grown survivors funded **fellowships and mutual support** for each other",
-              "tone": "gold"
-            },
-            {
-              "kicker": "LIVING HISTORY",
-              "title": "Shared Oral Memories",
-              "sub": "Olympians, doctors, and **artists** visited British schools to teach kindness",
+              "sub": "Grown survivors visited **British schools** to teach **real history**",
               "tone": "green"
             }
           ]

@@ -20,32 +20,32 @@
         {
           "type": "pair",
           "badge": "Two Egyptian Lands",
-          "date": "c. 3500 BC",
+          "date": "Around 3500 BC",
           "top": {
-            "kicker": "THE BLACK LAND (KEMET)",
-            "title": "Rich Flood Mud for Farming",
-            "sub": "Every summer, Nile floods dropped **fertile dark silt** along both riverbanks",
+            "kicker": "SEEN FROM SPACE",
+            "title": "Green Nile Delta Triangle",
+            "sub": "Fertile river banks fan out into the **bright blue sea**",
             "tone": "green"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "THE RED LAND (DESHRET)",
-            "title": "Dry Desert Wall of Safety",
-            "sub": "Harsh sand deserts **kept out invaders** and held gold and stone",
+            "kicker": "BORDER OF SAND",
+            "title": "Dry Golden Desert Sand",
+            "sub": "Stretches all around where **almost nothing** can grow",
             "tone": "gold"
           }
         },
         {
           "type": "hero_bullets",
           "badge": "Summer Floods",
-          "date": "3 Seasons",
-          "kicker": "THE NILE FARMING YEAR",
-          "num": "3 Seasons",
-          "sub": "Egyptians measured the whole year by **how high the river rose**",
+          "date": "Black Land & Red Land",
+          "kicker": "EACH SUMMER BROUGHT LIFE-GIVING MUD",
+          "num": "2 Lands",
+          "sub": "Every summer the **Nile flooded** and left **rich dark mud**",
           "tone": "blue",
           "bullets": [
-            "**Akhet (Flooding):** river water soaked fields with dark silt",
-            "**Peret (Growing) & Shemu (Harvest):** farmers grew wheat and barley"
+            "**The Black Land:** fertile dark mud along river banks fed **Egyptian farms**",
+            "**The Red Land:** fiery dry desert beyond acted as a **natural shield**"
           ]
         },
         {
@@ -282,54 +282,54 @@
       "graphics": [
         {
           "type": "pair",
-          "badge": "From Steps to Smooth Sides",
-          "date": "c. 2670–2560 BC",
+          "badge": "Royal Tombs at Giza",
+          "date": "c. 2560 BC",
           "top": {
-            "kicker": "SAQQARA STEP PYRAMID",
-            "title": "Imhotep Stacked Six Tiers",
-            "sub": "Built around **2670 BC** as the world’s earliest giant stone building",
+            "kicker": "TOWERING OVER GIZA",
+            "title": "Royal Tombs at Giza",
+            "sub": "Gleaming stone mountains built as **tombs for powerful pharaohs**",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "GIZA GREAT PYRAMID",
-            "title": "Khufu’s Smooth White Mountain",
-            "sub": "Reached **146 metres high**—tallest on Earth for 3,800 years",
+            "kicker": "LOOK UP TO THE TIP",
+            "title": "Bright White Limestone Caps",
+            "sub": "All three pyramids once shone **bright white** from top to bottom",
             "tone": "blue"
           }
         },
         {
           "type": "hero_bullets",
-          "badge": "Amazing Maths",
-          "date": "c. 2560 BC",
-          "kicker": "KHUFU’S GREAT PYRAMID",
-          "num": "2.3 Million",
-          "sub": "Hand-cut limestone blocks stacked **without iron tools or cranes**",
+          "badge": "First Pyramid",
+          "date": "c. 2650 BC · Saqqara",
+          "kicker": "IMHOTEP AT SAQQARA",
+          "num": "6 Steps",
+          "sub": "At **Saqqara**, architect **Imhotep** built Egypt’s earliest stone pyramid",
           "tone": "gold",
           "bullets": [
-            "Aligned almost **dead-on to north, south, east, and west**",
-            "Built to guard the **pharaoh’s body and treasures** for the afterlife"
+            "**Six Giant Tiers:** stacked stone steps upward like a **stairway to the stars**",
+            "**Built for King Djoser:** inspired every towering pyramid that followed"
           ]
         },
         {
           "type": "hero_actions",
-          "badge": "Clever Engineering",
-          "date": "2560 BC",
-          "kicker": "MOVING GIANT STONES",
-          "num": "2 Tricks",
-          "sub": "Teams used **water, sand, and river barges** instead of wheels",
+          "badge": "Khufu's Builders",
+          "date": "No Iron or Wheels",
+          "kicker": "OVER TWO MILLION LIMESTONE BLOCKS",
+          "num": "2M+ Blocks",
+          "sub": "Teams moved giant **limestone blocks** without iron tools or wheels",
           "tone": "blue",
           "actions": [
             {
-              "label": "1 · COPPER CHISELS",
-              "title": "Split Soft Limestone",
-              "sub": "Quarry crews shaped **square blocks** and floated them during floods",
+              "label": "1 · COPPER & BARGES",
+              "title": "Cut & Floated by Nile",
+              "sub": "Workers shaped blocks with **copper chisels** and sailed **river barges**",
               "tone": "gold"
             },
             {
-              "label": "2 · WET SAND SLEDS",
-              "title": "Cut Friction in Half",
-              "sub": "Pouring **water ahead of wooden sledges** let crews haul stones smoothly",
+              "label": "2 · WET SAND TRICK",
+              "title": "Wooden Sledges Glided",
+              "sub": "Pouring water on sand let teams pull **heavy stones smoothly**",
               "tone": "green"
             }
           ]

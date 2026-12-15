@@ -286,15 +286,15 @@
       "graphics": [
         {
           "type": "hero_bullets",
-          "badge": "From Ogiso to Oba",
-          "date": "c. AD 1180–1500",
-          "kicker": "EWUARE'S PLANNED CAPITAL",
-          "num": "9 Gates",
-          "sub": "An 800-year royal **Oba dynasty** rebuilt Edo into a glittering capital",
+          "badge": "Golden Capital",
+          "date": "AD 1180–1500",
+          "kicker": "OBA EWUARE’S BENIN CITY",
+          "num": "AD 1180–1500",
+          "sub": "Oba Ewuare turned a forest town into **West Africa’s shining capital**",
           "tone": "gold",
           "bullets": [
-            "**AD 1180 Turning Point:** Prince Oranmiyan came from **Ife**, and son **Oba Eweka I** began the Oba line",
-            "**AD 1440 Design:** Oba Ewuare built **nine strong gates** and straight drained avenues"
+            "**Palace Spires:** gleaming **cast-brass birds** perched atop tall pointed timber roofs",
+            "**Walled Heart:** high **red-earth walls** guarded Benin City’s royal courts"
           ]
         },
         {
@@ -1354,54 +1354,54 @@
       "graphics": [
         {
           "type": "hero_bullets",
-          "badge": "1897 Invasion",
-          "date": "1888–Present",
-          "kicker": "FROM LOOTING TO RESTITUTION",
-          "num": "4,000+ Works",
-          "sub": "Britain seized Benin's **sacred royal archive** — today museums debate returning them",
-          "tone": "red",
+          "badge": "Living Royal Court",
+          "date": "1897 → Today",
+          "kicker": "TRADITIONS CONTINUE TODAY",
+          "num": "1897 → Today",
+          "sub": "Beneath Benin City’s portico, **Oba Ewuare II** leads living traditions",
+          "tone": "gold",
           "bullets": [
-            "**Trade Clash:** Britain pushed **Oba Ovonramwen** over palm oil, rubber, and forest tariffs",
-            "**Today's Living City:** **Oba Ewuare II** and **Igun Street** artists proudly carry traditions on"
+            "**Ceremonial Robes:** palace officials still gather proudly in **modern Nigeria**",
+            "**Key Question:** why did Britain invade in **1897**, and why are bronzes returning home?"
           ]
         },
         {
           "type": "pair",
           "badge": "February 1897",
-          "date": "Colonial Invasion",
+          "date": "Trade & Invasion",
           "top": {
-            "kicker": "1,200 BRITISH SOLDIERS",
-            "title": "Trade Clash Turns to Conquest",
-            "sub": "After a British party broke sacred **Igue festival rules** and clashed, troops invaded Benin",
-            "tone": "red"
+            "kicker": "PALM OIL & RUBBER",
+            "title": "Palm-Oil & Rubber Clash",
+            "sub": "British officials marched in during sacred **Igue rituals** and fighting erupted",
+            "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "OBA EXILED",
-            "title": "Palace Burned & 4,000 Works Looted",
-            "sub": "Soldiers stripped brass plaques, ivory, and **royal regalia** for London sales",
-            "tone": "gold"
+            "kicker": "FEBRUARY 1897",
+            "title": "1,200 Soldiers Invaded",
+            "sub": "Britain launched a fierce **military invasion** against Benin City",
+            "tone": "red"
           }
         },
         {
           "type": "hero_actions",
-          "badge": "Global Debate",
-          "date": "160+ Museums",
-          "kicker": "WHERE SHOULD THEY BELONG?",
-          "num": "Restitution",
-          "sub": "People ask a fair question about **sacred looted art**",
-          "tone": "blue",
+          "badge": "Palace Looted",
+          "date": "Over 4,000 Artworks",
+          "kicker": "CARRIED AWAY AFTER CONQUEST",
+          "num": "4,000+ Works",
+          "sub": "Troops exiled **Oba Ovonramwen** and stripped sacred art from the **burned palace**",
+          "tone": "red",
           "actions": [
             {
-              "label": "1 · CASE FOR RETURN",
-              "title": "Belong to Living Edo Descendants",
-              "sub": "Looted violently during war; sacred **ancestral memory** belongs at home",
-              "tone": "green"
+              "label": "1 · EXILED KING",
+              "title": "Oba Ovonramwen Removed",
+              "sub": "British forces ended the kingdom’s independence after **1897**",
+              "tone": "red"
             },
             {
-              "label": "2 · SHARED WORLD ACCESS",
-              "title": "Loans & New Nigeria Museums",
-              "sub": "Horniman, Cambridge, and Germany return titles while **sharing exhibitions**",
+              "label": "2 · GLOBAL SCATTER",
+              "title": "160 World Museums",
+              "sub": "Auctioned in London, **Benin Bronzes** spread across continents",
               "tone": "blue"
             }
           ]

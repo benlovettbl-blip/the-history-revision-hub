@@ -547,21 +547,21 @@
       },
       "graphics": [
         {
-          "type": "clash",
-          "badge": "Harsh Control vs Reform",
-          "date": "1066–1215",
+          "type": "pair",
+          "badge": "Norman Royal Power",
+          "date": "1066–1485",
           "top": {
-            "kicker": "NORMAN FOREST LAWS (1066+)",
-            "title": "Peasants Banned From Hunting Deer",
-            "sub": "William I took court fines and punished **poaching** with blinding or harsh penalties",
-            "tone": "red"
+            "kicker": "WESTMINSTER HALL OAK",
+            "title": "Kept Saxon Tithings",
+            "sub": "Norman rulers kept local village **tithing** watch groups after 1066",
+            "tone": "gold"
           },
-          "pill": "→",
+          "connector": "→",
           "bottom": {
-            "kicker": "HENRY II & MAGNA CARTA",
-            "title": "12-Person Juries & Common Law",
-            "sub": "Travelling royal judges replaced **hot-iron guesswork** with real witness trials",
-            "tone": "green"
+            "kicker": "ROYAL COURTS GREW",
+            "title": "Pulled Power Into Royal Courts",
+            "sub": "Judges collected **silver court fines** directly for the Crown",
+            "tone": "blue"
           }
         },
         {
