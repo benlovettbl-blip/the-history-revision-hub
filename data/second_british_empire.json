@@ -3959,7 +3959,7 @@
           "type": "painting",
           "image": "/images/upgraded/ks3-empire-gw/sbe_l3_srcb_rani_lakshmibai_sword_shield.jpg",
           "caption": "Nineteenth-century Indian portrait of Rani Lakshmibai of Jhansi armed with a Maratha gauntlet-sword (pata), a waistband pistol, and a scalloped four-bossed dhal shield; British commander Sir Hugh Rose called her 'the bravest and best military leader of the rebels'.",
-          "text": "This nineteenth-century Indian portrait shows Rani Lakshmibai of Jhansi in royal attire, holding a raised curved talwar sword in her right hand and a round four-bossed shield (dhal) in her left as a symbol of sovereign defiance after the East India Company annexed Jhansi under the Doctrine of Lapse.",
+          "text": "This nineteenth-century Indian portrait shows Rani Lakshmibai of Jhansi in royal attire, holding a raised Maratha gauntlet-sword (pata) in her right hand and a round four-bossed shield (dhal) in her left as a symbol of sovereign defiance after the East India Company annexed Jhansi under the Doctrine of Lapse.",
           "provenance": "Preserved in the Central Museum, Gwalior; contemporary portrait celebrating the legendary leader of the Central Indian rebellion.",
           "question": "How does this portrait portray Rani Lakshmibai's leadership and defiance during the siege of Jhansi?",
           "letter": "B",
@@ -6871,7 +6871,7 @@
           "question": "How does the cartoonist use visual contrast to show who truly benefited from Britain's wealth?",
           "question_badge": "Symbolism & Social Satire",
           "question_type": "Symbolism & Social Satire",
-          "model_answer": "The cartoon splits the page in half, showing wealthy factory owners lounging in luxury on the left while starving, ragged miners and child workers sweat in the dark on the right.",
+          "model_answer": "The cartoon splits the page horizontally, showing wealthy figures lounging in luxury at the top while starving, ragged miners and child workers sweat in the dark underground pit below.",
           "citation": "John Leech • Punch, or the London Charivari, Volume 5, 1843 / British Library.",
           "source_context": "John Leech's celebrated 1843 engraving visually divided Victorian society into two distinct worlds: the gilded, lavish salon of the capitalist bourgeoisie above, and the dark, subterranean pit of working-class toil below.",
           "teacher_notes": {
