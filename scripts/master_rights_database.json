@@ -32489,7 +32489,7 @@
           "lesson_num": 3,
           "lesson_title": "lesson_3",
           "source_id": "Archival Plate",
-          "artifact_title": "Portrait of Rani Lakshmibai of Jhansi Armed with Talwar Sword and Four-Bossed Dhal Shield",
+          "artifact_title": "Portrait of Rani Lakshmibai of Jhansi Armed with Maratha Gauntlet-Sword (Pata) and Four-Bossed Dhal Shield",
           "date": "c. 1857 (reproduced 1909/1947)",
           "creator": "Anonymous 19th-Century Indian Court Artist",
           "repository": "Central Museum, Gwalior / V.D. Savarkar, The Indian War of Independence 1857",
@@ -32498,7 +32498,7 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Rani_Lakshmibai_from_a_painting.jpg",
           "asset_path": "/images/upgraded/ks3-empire-gw/sbe_l3_srcb_rani_lakshmibai_sword_shield.jpg",
-          "visual_inspection_verified": "Verified 1296x1959 high-resolution archival scan of the exact portrait of Rani Lakshmibai holding a raised curved talwar sword in her right hand and a round four-bossed dhal shield in her left; sharp contrast, zero watermarks."
+          "visual_inspection_verified": "Verified 1296x1959 high-resolution archival scan of the exact portrait of Rani Lakshmibai holding a raised straight Maratha gauntlet-sword (pata) in her right hand, a waistband pistol, and a round four-bossed dhal shield in her left; sharp contrast, zero watermarks."
         },
         {
           "lesson_num": 4,
@@ -71643,7 +71643,7 @@
       "exam_board": "AQA GCSE (9-1) History Paper 2 Section B Option BC (8145/2B/C)",
       "legal_notice": "100% Commercial Use Permitted (Public Domain / CC0 / CC BY / CC BY-SA / OGL / Hub Original d3-geo Cartography — Zero AI Imagery)",
       "total_lessons": 13,
-      "total_sources": 103,
+      "total_sources": 132,
       "sources": [
         {
           "unit_id": "aqa_elizabethan_england",
@@ -73740,6 +73740,22 @@
           "rights_status": "Public Domain (Pre-1900 Historical Engraving)",
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/Category:Spanish_Armada"
+        },
+        {
+          "unit_id": "aqa_elizabethan_england",
+          "lesson_num": 13,
+          "lesson_title": "KT 4.1: Historic Environment Studio Hub — Armada, Kenilworth & Burghley’s Almshouses",
+          "source_id": "Layer 3 Source B_focused",
+          "image_path": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_plan.jpg",
+          "artifact_title": "Tightly cropped aerial photograph of Kenilworth Castle ruins, inner bailey, curtain walls, and Great Mere meadow (2018)",
+          "date": "Historical Archival Plate",
+          "creator": "Wikimedia Commons Archival Collection",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Kenilworth aerial view, 2018.jpg",
+          "rights_status": "CC BY-SA 2.0 (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kenilworth_aerial_view,_2018.jpg",
+          "asset_path": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_focused.jpg"
         }
       ]
     },

@@ -24,18 +24,20 @@
         {
           "id": "pevensey_landing",
           "label": "Pevensey Roman Fort & Hastings Base",
-          "xPct": 55,
-          "yPct": 68,
+          "xPct": 52,
+          "yPct": 69,
           "physicalFeature": "On 28 September 1066 William's fleet landed unopposed inside the ruined Roman walls of Pevensey before raising a wooden motte-and-bailey fort at Hastings.",
           "widerContextLink": "Immediate coastal fortification protected William's supply line back to Normandy and provoked Harold into risking a decisive battle quickly rather than starving the Normans out.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_pevensey_landing.mp3",
-          "guideScript": "Begin at Pevensey on the twenty-eighth of September 1066, where William’s fleet landed unopposed inside ruined Roman stone walls before throwing up a wooden motte-and-bailey fort at Hastings. Why did coastal fortification matter? It protected William’s supply lifeline back to Normandy and baited Harold into risking a rapid decisive battle rather than starving the invaders out."
+          "guideScript": "Begin at Pevensey on the twenty-eighth of September 1066, where William’s fleet landed unopposed inside ruined Roman stone walls before throwing up a wooden motte-and-bailey fort at Hastings. Why did coastal fortification matter? It protected William’s supply lifeline back to Normandy and baited Harold into risking a rapid decisive battle rather than starving the invaders out.",
+          "closeupImage": "/images/aqa_norman_england/l02_pevensey_castle.jpg",
+          "closeupCaption": "Surviving Roman and Norman masonry at Pevensey Castle, where Duke William’s fleet landed unopposed on 28 September 1066 (CC BY-SA)."
         },
         {
           "id": "stamford_march",
           "label": "Forced March from Stamford Bridge",
           "xPct": 49,
-          "yPct": 22,
+          "yPct": 21,
           "physicalFeature": "Harold's army marched roughly 190 miles north to crush Hardrada on 25 September, then raced back via London in under two weeks.",
           "widerContextLink": "Exhausted housecarls and depleted ranks meant Harold fought at Hastings without fresh northern levies under Earls Edwin and Morcar.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_stamford_march.mp3",
@@ -44,8 +46,8 @@
         {
           "id": "senlac_bottleneck",
           "label": "Senlac Ridge Road Bottleneck",
-          "xPct": 56,
-          "yPct": 66,
+          "xPct": 64,
+          "yPct": 59,
           "physicalFeature": "On 13 October Harold deployed along a 750-metre east-west sandstone ridge blocking the only dry track emerging from the Sussex coast toward London.",
           "widerContextLink": "Harold chose ground deliberately so William could not bypass him toward London, forcing an uphill Norman assault.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_senlac_bottleneck.mp3",
@@ -65,16 +67,18 @@
           "id": "senlac_shieldwall",
           "label": "Senlac Ridge & Housecarl Shieldwall",
           "xPct": 51,
-          "yPct": 44,
+          "yPct": 41,
           "physicalFeature": "Standing shoulder to shoulder along the 200-foot ridge crest, housecarls locked kite shields and swung two-handed Danish axes downward at climbing knights.",
           "widerContextLink": "The steep slope neutralised Norman cavalry momentum for hours, proving traditional Anglo-Saxon infantry tactics remained formidable on strong terrain.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_senlac_shieldwall.mp3",
-          "guideScript": "At the crest of the two-hundred-foot ridge, Harold’s elite housecarls locked kite shields shoulder to shoulder and swung two-handed Danish axes downward at climbing knights. For hours, Senlac’s steep incline blunted heavy Norman cavalry momentum, proving traditional Anglo-Saxon infantry tactics remained deadly when anchored on strong high ground."
+          "guideScript": "At the crest of the two-hundred-foot ridge, Harold’s elite housecarls locked kite shields shoulder to shoulder and swung two-handed Danish axes downward at climbing knights. For hours, Senlac’s steep incline blunted heavy Norman cavalry momentum, proving traditional Anglo-Saxon infantry tactics remained deadly when anchored on strong high ground.",
+          "closeupImage": "/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg",
+          "closeupCaption": "The Bayeux Tapestry (c1077): Anglo-Saxon housecarls locking kite shields atop the ridge against charging Norman knights (Public Domain)."
         },
         {
           "id": "marshy_flanks",
           "label": "Marshy Streams & Steep Approaches",
-          "xPct": 51,
+          "xPct": 64,
           "yPct": 52,
           "physicalFeature": "Boggy ground and narrow steep stream valleys hemmed both left and right ends of Senlac Ridge, while dense Anderida Weald forest guarded Harold's rear.",
           "widerContextLink": "Because flanking manoeuvres bogged down in mud, William's Norman, Breton, and Franco-Flemish divisions were funnelled into costly frontal charges.",
@@ -84,12 +88,14 @@
         {
           "id": "breton_rumour",
           "label": "Breton Left-Flank Break & Helmet Rally",
-          "xPct": 48,
-          "yPct": 48,
+          "xPct": 38,
+          "yPct": 52,
           "physicalFeature": "When Breton cavalry on the lower slope broke downhill under heavy missile and axe fire, panic spread that Duke William had fallen.",
           "widerContextLink": "William lifted his nasal helmet to prove he lived and counter-attacked isolated Saxon pursuers—inspiring the decisive feigned retreats later that day.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_breton_rumour.mp3",
-          "guideScript": "Early in the afternoon, Breton horsemen on William’s left slope recoiled downhill under heavy missiles and axes, sparking panic that Duke William had been killed. William rode forward and lifted his nasal helmet to prove he lived, cutting down isolated Saxon pursuers. That crisis taught William how fatal downhill pursuit could be to Harold’s wall."
+          "guideScript": "Early in the afternoon, Breton horsemen on William’s left slope recoiled downhill under heavy missiles and axes, sparking panic that Duke William had been killed. William rode forward and lifted his nasal helmet to prove he lived, cutting down isolated Saxon pursuers. That crisis taught William how fatal downhill pursuit could be to Harold’s wall.",
+          "closeupImage": "/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg",
+          "closeupCaption": "Bayeux Tapestry: Duke William lifting his nasal helmet mid-battle to rally panicking Norman and Breton cavalry (Public Domain)."
         }
       ]
     },
@@ -104,8 +110,8 @@
         {
           "id": "feigned_retreats",
           "label": "Feigned Retreats & Combined Arms",
-          "xPct": 60,
-          "yPct": 72,
+          "xPct": 74,
+          "yPct": 62,
           "physicalFeature": "Norman cavalry pretended to flee down Senlac's muddy slopes twice more, drawing part-time fyrd soldiers out of the protective ridge wall before wheeling to cut them down.",
           "widerContextLink": "Combining disciplined cavalry tactics with high-angle archers shooting over raised shields gradually thinned Harold's line until knights breached the crest.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_feigned_retreats.mp3",
@@ -115,11 +121,13 @@
           "id": "battle_abbey_altar",
           "label": "Harold's Death & Battle Abbey High Altar",
           "xPct": 60,
-          "yPct": 72,
+          "yPct": 73,
           "physicalFeature": "Harold was killed late in the day near the dragon standard on the ridge; years later William built Battle Abbey with its high altar placed directly over the spot where Harold fell.",
           "widerContextLink": "Building a Benedictine abbey on Senlac Ridge turned battlefield bloodshed into royal penance and permanent Norman religious propaganda backed by papal approval.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2027_battle_of_hastings/stop_battle_abbey_altar.mp3",
-          "guideScript": "Near dusk, King Harold fell beside the dragon banner on the ridge summit. Years later, King William built Benedictine Battle Abbey with its high altar anchored directly over the exact spot where Harold died—turning battlefield slaughter into royal penance and enduring Norman religious propaganda backed by papal approval."
+          "guideScript": "Near dusk, King Harold fell beside the dragon banner on the ridge summit. Years later, King William built Benedictine Battle Abbey with its high altar anchored directly over the exact spot where Harold died—turning battlefield slaughter into royal penance and enduring Norman religious propaganda backed by papal approval.",
+          "closeupImage": "/images/aqa_norman_england/he_2027_battle_abbey_senlac_ridge.jpg",
+          "closeupCaption": "View uphill toward Senlac Ridge and the ruins of Battle Abbey, whose high altar stood over the spot where King Harold fell (CC BY-SA)."
         },
         {
           "id": "berkhamsted_coronation",

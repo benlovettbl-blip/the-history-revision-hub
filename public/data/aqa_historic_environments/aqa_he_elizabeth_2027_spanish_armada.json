@@ -25,7 +25,7 @@
           "id": "plymouth_breakout",
           "label": "Plymouth Sound & Weather Gauge",
           "xPct": 30,
-          "yPct": 55,
+          "yPct": 56,
           "physicalFeature": "On 30 July Howard and Drake hauled ships out of Plymouth at night against the tide to sail upwind behind Spain.",
           "widerContextLink": "Holding the 'weather gauge' proved Hawkins's sleek 'race-built' galleons could dictate range against tall Spanish transports.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_plymouth_breakout.mp3",
@@ -34,17 +34,19 @@
         {
           "id": "crescent_formation",
           "label": "7-Mile Spanish Crescent",
-          "xPct": 45,
+          "xPct": 46,
           "yPct": 48,
           "physicalFeature": "Medina Sidonia formed 130 ships into a tight crescent off Portland Bill, shielding slow supply hulks inside.",
           "widerContextLink": "The convoy shape reflects Philip II's strategy: escorting Parma's Flanders army rather than hunting English warships.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_crescent_formation.mp3",
-          "guideScript": "Now trace Medina Sidonia’s disciplined seven-mile crescent off Portland Bill, shielding slow supply hulks safely in the centre. Why did Spain sail in this defensive shape? Because Philip the Second’s strategy relied on escorting Parma’s Flanders army intact rather than fighting a naval duel, forcing English crews to probe carefully from long range."
+          "guideScript": "Now trace Medina Sidonia’s disciplined seven-mile crescent off Portland Bill, shielding slow supply hulks safely in the centre. Why did Spain sail in this defensive shape? Because Philip the Second’s strategy relied on escorting Parma’s Flanders army intact rather than fighting a naval duel, forcing English crews to probe carefully from long range.",
+          "closeupImage": "/images/aqa_elizabethan_england/l12_pine_armada_crescent.jpg",
+          "closeupCaption": "John Pine’s 1739 engraving after the Armada Tapestries showing the tight Spanish crescent facing nimble English squadrons (Public Domain)."
         },
         {
           "id": "isle_of_wight",
           "label": "Isle of Wight Repulse (3–4 Aug)",
-          "xPct": 57,
+          "xPct": 58,
           "yPct": 45,
           "physicalFeature": "On 3–4 August Medina Sidonia probed sheltered Solent waters near the Isle of Wight for a temporary base.",
           "widerContextLink": "English broadsides drove Spain into the Dover Strait, exposing the lack of a friendly northern deep-water port.",
@@ -69,12 +71,14 @@
           "physicalFeature": "Just after midnight on 7–8 August, eight pitch-soaked English hulks drifted downwind into Spain's crowded Calais anchorage.",
           "widerContextLink": "No Spanish ship burned, yet panicked captains hacked anchor cables—shattering the crescent and losing heavy storm anchors.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_calais_fireships.mp3",
-          "guideScript": "Picture midnight on the seventh of August at Calais Roads. Eight pitch-soaked English hulks drifted downwind straight into the crowded Spanish anchorage. Not a single Spanish vessel burned, yet terrified captains hacked through their anchor cables to escape. That moment shattered the protective crescent and left the Armada without heavy anchors when Atlantic gales struck later."
+          "guideScript": "Picture midnight on the seventh of August at Calais Roads. Eight pitch-soaked English hulks drifted downwind straight into the crowded Spanish anchorage. Not a single Spanish vessel burned, yet terrified captains hacked through their anchor cables to escape. That moment shattered the protective crescent and left the Armada without heavy anchors when Atlantic gales struck later.",
+          "closeupImage": "/images/aqa_elizabethan_england/l12_pine_armada_calais.jpg",
+          "closeupCaption": "John Pine engraving of the midnight English fireship attack breaking the Armada’s anchorage off Calais, August 1588 (Public Domain)."
         },
         {
           "id": "dutch_blockade",
           "label": "Flemish Shoals & Dunkirk Blockade",
-          "xPct": 59,
+          "xPct": 60,
           "yPct": 46,
           "physicalFeature": "Shallow coastal sandbanks blocked deep Spanish galleons while Justin of Nassau's flat-bottomed Dutch flyboats patrolled Dunkirk.",
           "widerContextLink": "Elizabeth's 1585 Treaty of Nonsuch alliance with Dutch rebels trapped Parma's 17,000 troops ashore with no rendezvous.",
@@ -94,22 +98,26 @@
         {
           "id": "gravelines_broadsides",
           "label": "Battle of Gravelines (8 Aug)",
-          "xPct": 66,
-          "yPct": 80,
+          "xPct": 68,
+          "yPct": 81,
           "physicalFeature": "Off Gravelines sands, English crews closed range and reloaded rapidly using compact four-wheeled naval gun carriages.",
           "widerContextLink": "Superior gunnery speed outmatched heavy Spanish siege carriages, sinking or beaching five ships and ending invasion hopes.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_gravelines_broadsides.mp3",
-          "guideScript": "Off Gravelines on the eighth of August, English captains finally closed range without fear of boarding. Thanks to compact four-wheeled naval gun carriages, English gunners reloaded rapidly and battered scattered Spanish hulls, sinking or beaching five ships. Here, Tudor naval engineering turned tactical courage into decisive strategic defeat."
+          "guideScript": "Off Gravelines on the eighth of August, English captains finally closed range without fear of boarding. Thanks to compact four-wheeled naval gun carriages, English gunners reloaded rapidly and battered scattered Spanish hulls, sinking or beaching five ships. Here, Tudor naval engineering turned tactical courage into decisive strategic defeat.",
+          "closeupImage": "/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg",
+          "closeupCaption": "Sixteenth-century English painting of close-range broadsides during the Battle of Gravelines, 8 August 1588 (Public Domain)."
         },
         {
           "id": "tilbury_militia",
           "label": "Tilbury Fort & Thames Militia",
-          "xPct": 61,
-          "yPct": 77,
+          "xPct": 55,
+          "yPct": 73,
           "physicalFeature": "At Tilbury on the narrow Thames estuary, Leicester rallied 16,000 militia behind earthworks and a river chain boom.",
           "widerContextLink": "Elizabeth's 9 August Tilbury speech turned coastal defence into Protestant royal propaganda uniting the realm.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_tilbury_militia.mp3",
-          "guideScript": "Across the Thames estuary at Tilbury, the Earl of Leicester assembled sixteen thousand militia behind earthworks and a river chain boom. When Elizabeth rode among her troops on the ninth of August, she transformed coastal defence into unforgettable Protestant royal propaganda, projecting courage and national unity across Europe."
+          "guideScript": "Across the Thames estuary at Tilbury, the Earl of Leicester assembled sixteen thousand militia behind earthworks and a river chain boom. When Elizabeth rode among her troops on the ninth of August, she transformed coastal defence into unforgettable Protestant royal propaganda, projecting courage and national unity across Europe.",
+          "closeupImage": "/images/aqa_elizabethan_england/l12_elizabeth_tilbury_speech.jpg",
+          "closeupCaption": "Queen Elizabeth I addressing assembled militia troops at Tilbury Fort on the Thames estuary, 9 August 1588 (Public Domain)."
         },
         {
           "id": "irish_storm_wrecks",

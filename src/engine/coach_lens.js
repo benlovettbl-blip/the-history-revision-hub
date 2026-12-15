@@ -351,7 +351,7 @@ export async function buildCoachRequestPayload(meta, pupilAnswer) {
     sourceExtract = matched.sources
       .map((s) => {
         const prov = s.provenance || s.caption || s.attribution || s.origin || '';
-        const body = s.content || s.text || s.extract || '';
+        const body = s.content || s.text || s.extract || s.quote || '';
         return `${s.title || ''}${prov ? ` (${prov})` : ''}: ${body}`;
       })
       .map(stripHtml)

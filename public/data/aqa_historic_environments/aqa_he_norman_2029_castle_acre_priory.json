@@ -21,7 +21,9 @@
       "physicalFeature": "Towering in pale Barnack limestone brought from Northamptonshire, the west facade is covered in tiers of interlocking rounded Romanesque blind arches and deep chevron zigzag carvings.",
       "widerContextLink": "Proves Cluniac monasteries prized dazzling liturgy and stone splendour to glorify God while broadcasting founder William de Warenne's immense wealth and French spiritual taste across rural Norfolk.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_romanesque_west_front.mp3",
-      "guideScript": "Stand before the soaring Romanesque West Front carved in pale Barnack limestone brought via Fenland rivers, covered in tiers of interlocking rounded arches and chevron zigzag ornament. Why invest so heavily in a rural Norfolk church facade? Because Cluniac monks prized liturgical splendour to glorify God while broadcasting founder William de Warenne’s immense baronial wealth and French taste."
+      "guideScript": "Stand before the soaring Romanesque West Front carved in pale Barnack limestone brought via Fenland rivers, covered in tiers of interlocking rounded arches and chevron zigzag ornament. Why invest so heavily in a rural Norfolk church facade? Because Cluniac monks prized liturgical splendour to glorify God while broadcasting founder William de Warenne’s immense baronial wealth and French taste.",
+      "closeupImage": "/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg",
+      "closeupCaption": "Close-up of Castle Acre Priory’s Barnack-stone Romanesque West Front layered with interlocking blind arches and chevron carving (CC BY 3.0)."
     },
     {
       "id": "priors_lodging",
@@ -31,7 +33,9 @@
       "physicalFeature": "Built directly beside the west end of the church, the Prior's Lodging offered private heated chambers, stone fireplaces, and a reception hall separate from the monks' shared dormitory.",
       "widerContextLink": "Shows how a Cluniac prior acted as both spiritual leader and wealthy feudal landlord—entertaining travelling Warenne barons, bishops, and noble pilgrims while managing Norfolk estates.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_priors_lodging.mp3",
-      "guideScript": "Look beside the west end of the church at the two-storey Prior’s Lodging, equipped with private heated chambers, stone fireplaces, and a grand reception hall separate from the monks’ shared dormitory. This building proves a Cluniac prior acted as both spiritual father and wealthy feudal landlord, entertaining visiting barons and royal officials while managing Norfolk manors."
+      "guideScript": "Look beside the west end of the church at the two-storey Prior’s Lodging, equipped with private heated chambers, stone fireplaces, and a grand reception hall separate from the monks’ shared dormitory. This building proves a Cluniac prior acted as both spiritual father and wealthy feudal landlord, entertaining visiting barons and royal officials while managing Norfolk manors.",
+      "closeupImage": "/images/aqa_norman_england/he_2029_castle_acre_priors_lodging.jpg",
+      "closeupCaption": "Interior of the Prior’s Lodging: private fireplace and heated timber-roofed upper hall for entertaining noble Warenne patrons (CC BY-SA)."
     },
     {
       "id": "cloister_chapter_house",
@@ -41,7 +45,9 @@
       "physicalFeature": "South of the nave sat a square covered cloister walk linking the church, chapter house (for daily discipline under the Rule of St Benedict), refectory dining hall, and warming room.",
       "widerContextLink": "Reflects Lanfranc's and Cluny's drive for strict monastic order: twenty to thirty monks followed eight daily Latin prayer services, silent work, and charitable almsgiving.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_cloister_chapter_house.mp3",
-      "guideScript": "Step into the square Cloister Garth south of the church nave, linking the chapter house, dormitory, warming room, and refectory. Here, twenty to thirty monks followed strict Cluniac and Benedictine routine—eight daily Latin prayer services, silent discipline, and study—capturing Archbishop Lanfranc’s wider drive to replace older English practices with continental monastic order."
+      "guideScript": "Step into the square Cloister Garth south of the church nave, linking the chapter house, dormitory, warming room, and refectory. Here, twenty to thirty monks followed strict Cluniac and Benedictine routine—eight daily Latin prayer services, silent discipline, and study—capturing Archbishop Lanfranc’s wider drive to replace older English practices with continental monastic order.",
+      "closeupImage": "/images/aqa_norman_england/he_2029_castle_acre_cloister.jpg",
+      "closeupCaption": "The square Cloister Garth and monastic precinct walls south of Castle Acre’s church nave (CC BY-SA)."
     },
     {
       "id": "river_nar_drainage",

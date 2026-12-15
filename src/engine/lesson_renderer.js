@@ -1504,7 +1504,7 @@ export function renderLesson(lesson) {
         );
         const rawSrc = source.image || source.src || source.source;
         const sourceImgUrl = rawSrc ? getAssetUrl(rawSrc) : '';
-        const sourceText = (source.text || source.content || '').trim();
+        const sourceText = (source.text || source.content || source.quote || '').trim();
         let contextText = source.source_context || source.context || '';
         let hingeText = source.hinge_question || source.question || '';
         if (
@@ -1732,8 +1732,8 @@ export function renderLesson(lesson) {
                 </div>
                 <div class="archival-source-details-col">
                   <div>
-                    ${source.text
-              ? renderArchivalSourceBody(source.text, source, { maxHeight: '280px', fontSize: '1.02rem', lineHeight: '1.65', padding: '12px 16px', marginBottom: '14px', accentColor: '#b45309' })
+                    ${(source.text || source.content || source.quote)
+              ? renderArchivalSourceBody((source.text || source.content || source.quote || '').trim(), source, { maxHeight: '280px', fontSize: '1.02rem', lineHeight: '1.65', padding: '12px 16px', marginBottom: '14px', accentColor: '#b45309' })
               : ''
             }
                     ${source.caption
@@ -1766,8 +1766,8 @@ export function renderLesson(lesson) {
               </div>
             `
             : `
-              ${source.text
-              ? renderArchivalSourceBody(source.text, source, { maxHeight: '350px', fontSize: '1.05rem', lineHeight: '1.7', padding: '16px 20px', marginBottom: '14px', accentColor: '#b45309' })
+              ${(source.text || source.content || source.quote)
+              ? renderArchivalSourceBody((source.text || source.content || source.quote || '').trim(), source, { maxHeight: '350px', fontSize: '1.05rem', lineHeight: '1.7', padding: '16px 20px', marginBottom: '14px', accentColor: '#b45309' })
               : ''
             }
               ${source.caption
@@ -5301,11 +5301,11 @@ export function renderLesson(lesson) {
             : '') ||
           '';
 
-        const sourceText = (rawSource.content || rawSource.text || '').trim();
+        const sourceText = (rawSource.content || rawSource.text || rawSource.quote || '').trim();
         const hasImage = Boolean(rawImgSrc);
 
         const isWrittenSource =
-          rawSource.type === 'written' || (!hasImage && Boolean(sourceText)) || !hasImage;
+          rawSource.type === 'written' || rawSource.type === 'text' || (!hasImage && Boolean(sourceText)) || !hasImage;
 
         getSourceMatchKeys(rawSource).forEach((k) => renderedSourceKeys.add(k));
         const bLetterMatch = (rawSource.title || '').match(/(?:Source|Map|Diagram)\s+([A-Z0-9]+)/i);
@@ -5817,7 +5817,8 @@ export function renderLesson(lesson) {
         );
         const clearLegacyMedia =
           matched.type === 'written' ||
-          (!matchedHasOwnMedia && Boolean(matched.text || matched.content));
+          matched.type === 'text' ||
+          (!matchedHasOwnMedia && Boolean(matched.text || matched.content || matched.quote));
         return {
           ...src,
           ...matched,
@@ -5826,6 +5827,7 @@ export function renderLesson(lesson) {
             : {}),
           text: matched.text || src.text || '',
           content: matched.content || src.content || '',
+          quote: matched.quote || src.quote || '',
           caption: matched.caption || src.caption || '',
           attribution: matched.attribution || src.attribution || '',
           citation: matched.citation || src.citation || '',
@@ -5849,7 +5851,7 @@ export function renderLesson(lesson) {
           type: 'written',
           title: block.archival_source.title,
           shelfmark: block.archival_source.shelfmark,
-          content: block.archival_source.text || block.archival_source.content || '',
+          content: block.archival_source.text || block.archival_source.content || block.archival_source.quote || '',
           citation: block.archival_source.citation || '',
           source_context:
             block.archival_source.source_context || block.archival_source.context || '',

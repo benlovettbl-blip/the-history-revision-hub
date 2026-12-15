@@ -287,6 +287,123 @@ const ENRICHMENTS = {
   },
 };
 
+const VISUAL_OVERRIDES = {
+  aqa_he_elizabeth_2028_kenilworth_castle: {
+    imageUrl: '/images/aqa_elizabethan_england/he_2028_kenilworth_castle_focused.jpg',
+    caption:
+      'Kenilworth Castle, Warwickshire (focused aerial): Norman Keep, John of Gaunt’s Great Hall, Leicester’s Building, outer Gatehouse, and green Great Mere valley (CC BY-SA 2.0).',
+  },
+};
+
+const COORDS_OVERRIDES = {
+  aqa_he_elizabeth_2027_spanish_armada: {
+    plymouth_breakout: [30, 56],
+    crescent_formation: [46, 48],
+    isle_of_wight: [58, 45],
+    calais_fireships: [46, 56],
+    dutch_blockade: [60, 46],
+    gravelines_broadsides: [68, 81],
+    tilbury_militia: [55, 73],
+    irish_storm_wrecks: [35, 60],
+  },
+  aqa_he_elizabeth_2028_kenilworth_castle: {
+    leicesters_building: [65, 34],
+    leicesters_gatehouse: [86, 38],
+    great_mere: [29, 68],
+    norman_keep: [51, 24],
+    great_hall: [40, 34],
+    privy_garden: [33, 21],
+  },
+  aqa_he_elizabeth_2029_burghleys_almshouses: {
+    stamford_bridge_site: [37, 83],
+    stone_mullioned_windows: [54, 68],
+  },
+  aqa_he_norman_2027_battle_of_hastings: {
+    pevensey_landing: [52, 69],
+    stamford_march: [49, 21],
+    senlac_bottleneck: [64, 59],
+    senlac_shieldwall: [51, 41],
+    marshy_flanks: [64, 52],
+    breton_rumour: [38, 52],
+    feigned_retreats: [74, 62],
+    battle_abbey_altar: [60, 73],
+    berkhamsted_coronation: [42, 35],
+  },
+};
+
+const CLOSEUP_OVERRIDES = {
+  aqa_he_elizabeth_2027_spanish_armada: {
+    crescent_formation: {
+      closeupImage: '/images/aqa_elizabethan_england/l12_pine_armada_crescent.jpg',
+      closeupCaption: 'John Pine’s 1739 engraving after the Armada Tapestries showing the tight Spanish crescent facing nimble English squadrons (Public Domain).',
+    },
+    calais_fireships: {
+      closeupImage: '/images/aqa_elizabethan_england/l12_pine_armada_calais.jpg',
+      closeupCaption: 'John Pine engraving of the midnight English fireship attack breaking the Armada’s anchorage off Calais, August 1588 (Public Domain).',
+    },
+    gravelines_broadsides: {
+      closeupImage: '/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg',
+      closeupCaption: 'Sixteenth-century English painting of close-range broadsides during the Battle of Gravelines, 8 August 1588 (Public Domain).',
+    },
+    tilbury_militia: {
+      closeupImage: '/images/aqa_elizabethan_england/l12_elizabeth_tilbury_speech.jpg',
+      closeupCaption: 'Queen Elizabeth I addressing assembled militia troops at Tilbury Fort on the Thames estuary, 9 August 1588 (Public Domain).',
+    },
+  },
+  aqa_he_elizabeth_2028_kenilworth_castle: {
+    leicesters_building: {
+      closeupImage: '/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg',
+      closeupCaption: 'Close-up of Leicester’s Building (1571): four storeys of warm red Warwickshire sandstone pierced by vast clear glass mullioned bay windows (CC BY-SA).',
+    },
+  },
+  aqa_he_norman_2027_battle_of_hastings: {
+    pevensey_landing: {
+      closeupImage: '/images/aqa_norman_england/l02_pevensey_castle.jpg',
+      closeupCaption: 'Surviving Roman and Norman masonry at Pevensey Castle, where Duke William’s fleet landed unopposed on 28 September 1066 (CC BY-SA).',
+    },
+    senlac_shieldwall: {
+      closeupImage: '/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg',
+      closeupCaption: 'The Bayeux Tapestry (c1077): Anglo-Saxon housecarls locking kite shields atop the ridge against charging Norman knights (Public Domain).',
+    },
+    breton_rumour: {
+      closeupImage: '/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg',
+      closeupCaption: 'Bayeux Tapestry: Duke William lifting his nasal helmet mid-battle to rally panicking Norman and Breton cavalry (Public Domain).',
+    },
+    battle_abbey_altar: {
+      closeupImage: '/images/aqa_norman_england/he_2027_battle_abbey_senlac_ridge.jpg',
+      closeupCaption: 'View uphill toward Senlac Ridge and the ruins of Battle Abbey, whose high altar stood over the spot where King Harold fell (CC BY-SA).',
+    },
+  },
+  aqa_he_norman_2028_white_tower: {
+    st_johns_chapel: {
+      closeupImage: '/images/aqa_norman_england/he_2028_st_johns_chapel.jpg',
+      closeupCaption: 'Inside St John’s Chapel: heavy cylindrical Romanesque piers and rounded Caen limestone arches inside the White Tower (CC BY-SA).',
+    },
+    thick_caen_walls: {
+      closeupImage: '/images/aqa_norman_england/he_2028_white_tower_thames.jpg',
+      closeupCaption: 'The White Tower rising behind London’s riverside defences beside the Thames, faced with pale imported Caen stone (CC BY-SA).',
+    },
+    spiral_staircases: {
+      closeupImage: '/images/aqa_norman_england/he_2028_white_tower_exterior.jpg',
+      closeupCaption: 'Exterior corner stair turret and Caen stone buttresses of the White Tower keep (CC BY 2.0).',
+    },
+  },
+  aqa_he_norman_2029_castle_acre_priory: {
+    romanesque_west_front: {
+      closeupImage: '/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg',
+      closeupCaption: 'Close-up of Castle Acre Priory’s Barnack-stone Romanesque West Front layered with interlocking blind arches and chevron carving (CC BY 3.0).',
+    },
+    priors_lodging: {
+      closeupImage: '/images/aqa_norman_england/he_2029_castle_acre_priors_lodging.jpg',
+      closeupCaption: 'Interior of the Prior’s Lodging: private fireplace and heated timber-roofed upper hall for entertaining noble Warenne patrons (CC BY-SA).',
+    },
+    cloister_chapter_house: {
+      closeupImage: '/images/aqa_norman_england/he_2029_castle_acre_cloister.jpg',
+      closeupCaption: 'The square Cloister Garth and monastic precinct walls south of Castle Acre’s church nave (CC BY-SA).',
+    },
+  },
+};
+
 let totalHotspotsUpdated = 0;
 for (const [siteId, extra] of Object.entries(ENRICHMENTS)) {
   const filePath = path.join(SITES_DIR, `${siteId}.json`);
@@ -294,6 +411,12 @@ for (const [siteId, extra] of Object.entries(ENRICHMENTS)) {
 
   data.masterAudioGuide = extra.masterAudioGuide;
   data.trap_vs_upgrade = extra.trap_vs_upgrade;
+  if (VISUAL_OVERRIDES[siteId] && data.visual) {
+    Object.assign(data.visual, VISUAL_OVERRIDES[siteId]);
+  }
+
+  const coordsMap = COORDS_OVERRIDES[siteId] || {};
+  const closeupsMap = CLOSEUP_OVERRIDES[siteId] || {};
 
   const updateHotspot = (h) => {
     const script = extra.hotspotScripts[h.id];
@@ -302,6 +425,14 @@ for (const [siteId, extra] of Object.entries(ENRICHMENTS)) {
     }
     h.audioUrl = `/audio/aqa_historic_environments/${siteId}/stop_${h.id}.mp3`;
     h.guideScript = script;
+    if (Array.isArray(coordsMap[h.id])) {
+      h.xPct = coordsMap[h.id][0];
+      h.yPct = coordsMap[h.id][1];
+    }
+    if (closeupsMap[h.id]) {
+      h.closeupImage = closeupsMap[h.id].closeupImage;
+      h.closeupCaption = closeupsMap[h.id].closeupCaption;
+    }
     totalHotspotsUpdated += 1;
   };
 

@@ -8406,7 +8406,7 @@ export const buildUnifiedEdexcelSourceHeader = (stim, fallbackTitle = '') => {
           }
         }
 
-        const hasTxt = Boolean(String(stim.content || stim.text || stim.extract || '').trim());
+        const hasTxt = Boolean(String(stim.content || stim.text || stim.extract || stim.quote || '').trim());
         const hasImg = Boolean(stim.image || stim.src || stim.image_url || stim.asset_path);
 
         // Written extract accompanied by an author/subject portrait: keep the written document attribution

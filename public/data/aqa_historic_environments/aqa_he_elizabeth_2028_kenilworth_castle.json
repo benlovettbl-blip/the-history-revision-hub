@@ -8,26 +8,28 @@
   "summary": "Investigate how Robert Dudley, Earl of Leicester transformed a medieval stone fortress in Warwickshire into a glittering Renaissance pleasure palace for Queen Elizabeth I's legendary 19-day 1575 Royal Progress—linking glass windows, gardens, and waterworks to court patronage and marriage politics.",
   "packPdfUrl": "/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2028_kenilworth_castle_pack.pdf",
   "visual": {
-    "imageUrl": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_plan.jpg",
+    "imageUrl": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_focused.jpg",
     "imageAlt": "Aerial view of Kenilworth Castle in Warwickshire showing the Norman Keep, Great Hall, Leicester's Building, Gatehouse, and surrounding Great Mere hollow",
-    "caption": "Kenilworth Castle, Warwickshire: medieval defensive keep fused with Robert Dudley's towering Renaissance apartments and artificial Great Mere (CC BY-SA 2.0)."
+    "caption": "Kenilworth Castle, Warwickshire (focused aerial): Norman Keep, John of Gaunt’s Great Hall, Leicester’s Building, outer Gatehouse, and green Great Mere valley (CC BY-SA 2.0)."
   },
   "hotspots": [
     {
       "id": "leicesters_building",
       "label": "Leicester’s Building (1571 State Tower)",
-      "xPct": 64,
-      "yPct": 58,
+      "xPct": 65,
+      "yPct": 34,
       "physicalFeature": "Rising four storeys in warm red Warwickshire sandstone on the south-east corner of the inner court, Leicester's Building broke through old defensive walls with vast grids of shimmering clear glass mullioned bay windows.",
       "widerContextLink": "Replacing arrow slits with fragile luxury glass proves Elizabethan England's relative domestic peace and the 'Great Rebuilding': Robert Dudley spent roughly £60,000 turning defence into royal display to woo Elizabeth's favour.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_leicesters_building.mp3",
-      "guideScript": "Look up at Leicester’s Building, rising four storeys in warm red sandstone on the south-east corner of the courtyard. Dudley punched huge grids of shimmering clear glass mullioned windows straight through old castle lines. Why does fragile glass matter in 1571? It proves Elizabethan England’s growing domestic peace and the Great Rebuilding, as nobles traded thick defensive stone for royal comfort and luxury display."
+      "guideScript": "Look up at Leicester’s Building, rising four storeys in warm red sandstone on the south-east corner of the courtyard. Dudley punched huge grids of shimmering clear glass mullioned windows straight through old castle lines. Why does fragile glass matter in 1571? It proves Elizabethan England’s growing domestic peace and the Great Rebuilding, as nobles traded thick defensive stone for royal comfort and luxury display.",
+      "closeupImage": "/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg",
+      "closeupCaption": "Close-up of Leicester’s Building (1571): four storeys of warm red Warwickshire sandstone pierced by vast clear glass mullioned bay windows (CC BY-SA)."
     },
     {
       "id": "leicesters_gatehouse",
       "label": "Leicester’s Twin-Turreted Gatehouse",
-      "xPct": 69,
-      "yPct": 59,
+      "xPct": 86,
+      "yPct": 38,
       "physicalFeature": "Dudley erected a grand new northern Gatehouse crowned with tall octagonal turrets, ornamental battlements, and his carved ragged-staff badge, turning the castle's old rear wall into a dramatic processional entrance from Coventry.",
       "widerContextLink": "Reversing the castle's approach signalled courtly patronage and gentry status: Dudley wanted Queen Elizabeth's royal cortege to ride smoothly into a Renaissance showpiece rather than cross a cramped military moat.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_leicesters_gatehouse.mp3",
@@ -36,8 +38,8 @@
     {
       "id": "great_mere",
       "label": "The Great Mere & Tiltyard Causeway",
-      "xPct": 44,
-      "yPct": 71,
+      "xPct": 29,
+      "yPct": 68,
       "physicalFeature": "A huge artificial lake (roughly half a mile wide) held back by a fortified stone dam and 140-metre Tiltyard causeway along the southern and western flanks, where mechanical barges and costumed sea-nymphs floated during 1575.",
       "widerContextLink": "During the 19-day July 1575 Royal Progress, Dudley staged elaborate water pageants on the Great Mere portraying Arthurian legends and marriage symbolism—attempting one last romantic bid for Elizabeth's hand while demonstrating royal majesty.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_great_mere.mp3",
@@ -46,8 +48,8 @@
     {
       "id": "norman_keep",
       "label": "Norman Great Tower (Caesar’s Tower)",
-      "xPct": 57,
-      "yPct": 51,
+      "xPct": 51,
+      "yPct": 24,
       "physicalFeature": "Built in the twelfth century with four-metre-thick red sandstone walls, the massive Norman Keep still anchored the core of the castle—though Dudley inserted tall Tudor stone-mullioned windows into its south and east faces.",
       "widerContextLink": "Preserving ancient Norman stonework alongside fashionable Renaissance glass projected deep ancestral legitimacy: Dudley, whose father and grandfather had been executed for treason, used medieval chivalry to anchor his place at Elizabeth's court.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_norman_keep.mp3",
@@ -56,8 +58,8 @@
     {
       "id": "great_hall",
       "label": "John of Gaunt’s Great Hall & State Rooms",
-      "xPct": 51,
-      "yPct": 57,
+      "xPct": 40,
+      "yPct": 34,
       "physicalFeature": "Standing at the heart of the inner bailey, the towering Gothic Great Hall featured vaulted timber ceilings, soaring traceried windows, and grand ceremonial stairs leading into Tudor banqueting chambers.",
       "widerContextLink": "Banquets, masques, and Privy Council business inside the Great Hall demonstrate how Elizabethan governance travelled with the Queen on summer progresses—binding local Warwickshire gentry and nobles directly to the Crown.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_great_hall.mp3",
@@ -66,8 +68,8 @@
     {
       "id": "privy_garden",
       "label": "The Elizabethan Privy Garden",
-      "xPct": 56,
-      "yPct": 48,
+      "xPct": 33,
+      "yPct": 21,
       "physicalFeature": "Laid out immediately below the Queen's first-floor windows along a raised terrace outside the castle walls, featuring symmetrical gravel walks, geometric knot beds, an ornate marble fountain, and a gilded aviary.",
       "widerContextLink": "The private garden reflects Renaissance fashion and the intimate politics of access at court: only Elizabeth and trusted courtiers could walk this enclosed space, symbolising order, wealth, and royal control.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2028_kenilworth_castle/stop_privy_garden.mp3",
