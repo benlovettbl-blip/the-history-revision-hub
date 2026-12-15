@@ -477,6 +477,7 @@ function renderSinglePageLessonHtml(cfg, lesson, lIdx, pageNum, totalPages, isKs
   const isThematic = lesson.spine_mode === 'thematic';
   const lessonDate = deriveLessonPeriod(rawTitle, wbStages, cfg.period);
   const eq = getShortEnquiryQuestion(lesson, dispTitle);
+  const cleanPrologue = stripTags(lesson.prologue || lesson.hook_text || lesson.blurb || '');
 
   const flowCells = blocks
     .map((b, bIdx) => {

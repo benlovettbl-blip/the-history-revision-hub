@@ -136,13 +136,13 @@
     },
     {
       "asset_path": "/images/medieval_world_connected/l01_src_b_pyxis_met.jpg",
-      "commons_title": "File:Cylindrical Box (Pyxis) MET DP217219.jpg",
-      "description_url": "https://commons.wikimedia.org/wiki/File:Cylindrical_Box_(Pyxis)_MET_DP217219.jpg",
-      "license": "CC0",
-      "artist": "Historical / Archival Creator",
-      "date": "10th centurydate QS:P571,+950-00-00T00:00:00Z/7",
-      "desc": "Box; Ivories and Bone",
-      "bytes": 215198
+      "commons_title": "File:Pyxid Al Mughira OA 4068.jpg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:Pyxid_Al_Mughira_OA_4068.jpg",
+      "license": "Public domain",
+      "artist": "Workshop at the court of Madinat al-Zahra (Umayyad Córdoba)",
+      "date": "968 CE",
+      "desc": "Pyxis of al-Mughira (Musée du Louvre, OA 4068), carved ivory box bearing the name of Prince al-Mughira, son of Caliph Abd al-Rahman III.",
+      "bytes": 264094
     },
     {
       "asset_path": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
