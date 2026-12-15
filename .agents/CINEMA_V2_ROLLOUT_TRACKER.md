@@ -17,7 +17,7 @@
 ## Live Progress Summary
 - **Audio Compiled (Cinema JSON + Studio TTS):** **43 / 43 units**
 - **Web App Manifest Wired (`cinemaMode: true`, v3 Player + Non-Source Exam Stem Matcher):** **42 / 43 units** (`us_civil_rights` un-synced due to 4-bridge/6-card schema mismatch in `data/us_civil_rights.json`; **0 Source/Interpretation/Passage stem leaks** across all `431` GCSE sheets)
-- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **8 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, 101 lessons) | **1 queued (Parked Chat Ready)** (`usa`) | **21 pending**
+- **v3 Spoken-Clarity + Rotating Cast A/B Rollout (GCSE, 27 Cinema units + 3 unbuilt):** **9 / 30 done** (`weimar_nazi_germany`, `eee`, `gcse_cold_war`, `american_west`, `anglo_saxon_norman`, `henry_viii_ministers`, `richard_and_john`, `cme_new`, `usa`, 117 lessons) | **21 pending**
 - **Dispatcher Chat (Pinned):** [HistoryStep Cinema v3 - GCSE Dispatcher & Weimar Pilot](conversation://3a366f4e-b77d-43af-965c-d2ef168577db)
 
 ---
@@ -31,7 +31,7 @@
 - [x] `henry_viii_ministers` — Henry VIII and his Ministers, 1509–40 (12 lessons, `1HI0/B3`) — **✅ v3 DONE** (Spoken-Clarity `11.6w/s`, RA `13.2` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://a3e00f9b-210c-4d19-b7d1-762f72d0c1a4)
 - [x] `richard_and_john` — King Richard I and King John, 1189–1216 (12 lessons, `1HI0/B2`) — **✅ v3 DONE** (Spoken-Clarity `12.2w/s`, RA `12.9` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://9dc19a78-721d-4b38-a8c3-186661411217)
 - [x] `cme_new` — Conflict in the Middle East, 1945–95 (13 lessons, `1HI0/P5`) — **✅ v3 DONE** (Spoken-Clarity `12.1w/s`, RA `13.4` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://3bcc53ed-bf72-4bed-b00f-bbc211b97585)
-- [ ] `usa` — The USA, 1954–75: Conflict at Home and Abroad (16 lessons, `1HI0/33`) — **🟡 QUEUED (Parked Brief Ready)** — [Open Chat](conversation://4103ce7e-de64-4805-a43d-4d0d805bf283)
+- [x] `usa` — The USA, 1954–75: Conflict at Home and Abroad (16 lessons, `1HI0/33`) — **✅ v3 DONE** (Spoken-Clarity `11.8w/s`, `maxSent` `20`, RA `12.3` + Rotating Cast A/B + 0 strict-visuals violations, 2026-12-15) — [Open Chat](conversation://e348fcb3-2174-406f-a517-9df56d4ac2f9)
 - [ ] `russia_soviet_union` — Russia and the Soviet Union, 1917–41 (16 lessons) — **⬜ PENDING v3**
 - [ ] `crime_punishment` — Crime and Punishment in Britain, c.1000–present (20 lessons — split 2 × 10) — **⬜ PENDING v3**
 - [ ] `migrants_britain` — Migrants in Britain, c.800–present (20 lessons — split 2 × 10) — **⬜ PENDING v3**
